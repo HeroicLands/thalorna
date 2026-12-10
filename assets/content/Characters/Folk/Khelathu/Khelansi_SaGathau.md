@@ -62,7 +62,7 @@ Khelansi Sa'Gathau is the Halzi'a of [[affiliation-capitalselat|The Capital Sela
 
 **Formation.** He is the second son of a scribal Zabu household, sent to the scribal schools of [[place-khelunu|Khelunu]] and brought home reckoning. He measured fields after the flood for the bureaus through his twenties.
 
-**The office.** In his thirties he served as Halzi'a's Steward of the Capital Selat and learned the granaries that feed the capital between floods. The Gar-Au named him Halzi'a in 714 AF, passing over two Zabu of older houses.
+**The office.** In his thirties he served as Halzi'a's Steward of the Capital Selat and learned the granaries that feed the capital between floods. The Gar-Au named him Halzi'a in 634 AF, passing over two Zabu of older houses.
 
 **What he holds.** The capital's granaries, the canals round the sacred island, the city guard of the Meglai and, across the river, the guard of [[place-zugezer|Zu-Gezer]]. Two low floods have turned his routine reckoning into evidence.
 

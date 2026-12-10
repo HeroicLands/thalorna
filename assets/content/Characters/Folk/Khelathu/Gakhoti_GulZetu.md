@@ -59,7 +59,7 @@ Gakhoti Gul'Zetu is the Overseer of the Sea-Gate of [[affiliation-deltaselatu|Th
 
 **Formation.** He is the youngest son of a delta house that lives by the quays, and he learned the Bethuan, Vilérian and Khelathi weights as a boy in a factor's counting-room.
 
-**The office.** The Gar-Au named him Overseer in 711 AF. He raised the duty collected by pricing the foreign warehouses honestly, and the treasury he built outweighs most Halzi'a's.
+**The office.** The Gar-Au named him Overseer in 631 AF. He raised the duty collected by pricing the foreign warehouses honestly, and the treasury he built outweighs most Halzi'a's.
 
 **What he holds.** The customs rolls of every delta quay and the licenses of the foreign factors, who treat him as the empire's face. A low flood leaves the duty untouched and the throne needing it more.
 

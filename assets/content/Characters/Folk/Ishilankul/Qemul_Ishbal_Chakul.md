@@ -47,7 +47,7 @@ Q'emul Ish'bal Ch'akul is a 52-year-old man who stands 5'3" tall with a medium b
 
 **Age 52. Master of the Living Flame at Kul'taq'an. Wants a cloudless dawn on the day of the fire.**
 
-Q'emul Ish'bal Ch'akul is the Master of the Living Flame, of both [[affiliation-itzanpnthn|the Itsani Pantheon]] and [[affiliation-kayikchalix|the Faith of K'ayik Ch'alish]]. He holds the obsidian mirrors and jade lenses with which the new fire is drawn from the rising sun at [[place-kultaqan|Kul'taq'an]], and he keeps the roster of the runners who carry it. The fire next falls at the winter solstice of 722.
+Q'emul Ish'bal Ch'akul is the Master of the Living Flame, of both [[affiliation-itzanpnthn|the Itsani Pantheon]] and [[affiliation-kayikchalix|the Faith of K'ayik Ch'alish]]. He holds the obsidian mirrors and jade lenses with which the new fire is drawn from the rising sun at [[place-kultaqan|Kul'taq'an]], and he keeps the roster of the runners who carry it. The fire next falls at the winter solstice of 642.
 
 ## Background
 

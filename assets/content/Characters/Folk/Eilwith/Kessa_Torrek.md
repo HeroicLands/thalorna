@@ -45,7 +45,7 @@ Kessa Torrek is a 47-year-old woman of 5'4" and light build, with light, clear s
 
 Kessa is of one of the four tally families of [[place-barakth|Hudakal]], which have kept the reckoning of the valleys for longer than the [[affiliation-kngdmldrth|Kingdom of Aldorath]] has had kings. As Tally-Keeper she keeps the count of every delivery owed up the mountain and every consignment coming down before it reaches [[place-vargate|Vargeit]], and when a conduit fails or a granary does not keep, she is the one who sends word up to the Gate. The Khazari have never once queried a figure of hers.
 
-At the autumn tally of 719 the Reeve, [[being-davrimhssk|Davrim Hessek]], gave the Speaker at the Gate a number for how many more mouths the granaries would carry. Kessa has not said whether her tallies agree with it.
+At the autumn tally of 639 the Reeve, [[being-davrimhssk|Davrim Hessek]], gave the Speaker at the Gate a number for how many more mouths the granaries would carry. Kessa has not said whether her tallies agree with it.
 
 ## Psyche
 

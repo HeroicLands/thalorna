@@ -44,7 +44,7 @@ Gnarthorv Dvalgidrok is a 53-year-old man of 6'1" and heavy build, with fair, sc
 
 Gnarthorv Dvalgidrok holds the peace declared for the common moot of the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] at [[place-stormveil|Stormveil]]. While the moot sits, any man who draws a weapon on the moot-field answers to him, and the law lets him kill to keep the peace. He was elected to the office by the moot, and has held it for eighteen years.
 
-He was on the moot-field in 709, when the High Jarl's household men held it against a rival's, and he did not stop them. This year the jarl of Drasknes means to ask the moot for a new High Jarl, and Gnarthorv has said he will hold the moot's peace against any hall, the High Jarl's included.
+He was on the moot-field in 629, when the High Jarl's household men held it against a rival's, and he did not stop them. This year the jarl of Drasknes means to ask the moot for a new High Jarl, and Gnarthorv has said he will hold the moot's peace against any hall, the High Jarl's included.
 
 ## Psyche
 
@@ -54,7 +54,7 @@ Gnarthorv is grim, deliberate and hard to provoke. He speaks seldom, because spe
 
 ### Motivation
 
-He wants to make up for 709 by keeping this moot clean.
+He wants to make up for 629 by keeping this moot clean.
 
 ### Strengths
 
@@ -85,4 +85,4 @@ None, until Midsomar.
 ## Plot Hooks
 
 1. **Men for the field.** Gnarthorv wants a few hands from outside the Jarldom to stand with him at the edges of the moot-field, men no hall can claim.
-2. **The 709 field.** Gnarthorv wants to know which of the jarls who held the moot-field in 709 are still alive and which hall they serve now.
+2. **The 629 field.** Gnarthorv wants to know which of the jarls who held the moot-field in 629 are still alive and which hall they serve now.

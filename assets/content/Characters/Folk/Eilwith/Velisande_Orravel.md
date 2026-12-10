@@ -51,7 +51,7 @@ Velisande Orravel presides over the closed session of the [[affiliation-dunavars
 
 She came to the session as a marendos of [[affiliation-ordoarcanis|the Order]] who kept the realm's harbors well, and she was raised to the Prime's chair for a quality the session values above any other: she does not lose her temper. She has held it through the embassy to Tantsou, which she carried against half the session, and through the Order's demand for a final campaign into [[place-teilvari|Teilvari]], which the session has not yet decided.
 
-The war on the [[affiliation-saelvri|Seilvri]] was ordered before she sat in the session ([[lore-saelvricrusade|The Seilvri Crusade]]). The Elder Marendos who argued for it in about 694 are dead, and the session's record of their reasons is not among the papers the archive has given her. She has asked the Chancellor to find it. She has never spoken against the war, and the Bursar's question of how many more summers it needs is now hers to answer.
+The war on the [[affiliation-saelvri|Seilvri]] was ordered before she sat in the session ([[lore-saelvricrusade|The Seilvri Crusade]]). The Elder Marendos who argued for it in about 614 are dead, and the session's record of their reasons is not among the papers the archive has given her. She has asked the Chancellor to find it. She has never spoken against the war, and the Bursar's question of how many more summers it needs is now hers to answer.
 
 ## Psyche
 
@@ -93,5 +93,5 @@ None she names. [[being-orvandkthvl|Sir Orvand Kéthavel]], the Knight-Marshal, 
 
 ## Plot Hooks
 
-1. **The session's reasons.** Velisande wants the record of the session that declared the Seilvri a danger in about 694, and she wants it found by someone the Synod does not employ.
+1. **The session's reasons.** Velisande wants the record of the session that declared the Seilvri a danger in about 614, and she wants it found by someone the Synod does not employ.
 2. **A writ she did not seal.** A writ under the Synod's seal has reached a steward on the western estates, and the Prime says the session never decided it.

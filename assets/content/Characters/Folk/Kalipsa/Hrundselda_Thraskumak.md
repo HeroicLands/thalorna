@@ -45,9 +45,9 @@ Hrundselda Thraskumak is a 57-year-old woman who stands five feet eight inches t
 
 **Age 57. Harbormaster of Kalipsa and head of Thraskumak. Wants the census counted so that nobody can say she counted it for her house.**
 
-Hrundselda Thraskumak is the Harbormaster of [[affiliation-calypsa|Kalipsa]], elected by the [[affiliation-captnscncl|Captains' Council]] at the spring sitting of 717 for the single three-year term the office allows. She holds the harbor, the forts, the customs and the navy between the Council's sittings, and she calls and keeps the sittings themselves. She is also the head of [[affiliation-hsethraskumak|Thraskumak]], the shipwrights' house whose yards build the navy's hulls below the old city of [[place-calypsacity|Kalipsa]].
+Hrundselda Thraskumak is the Harbormaster of [[affiliation-calypsa|Kalipsa]], elected by the [[affiliation-captnscncl|Captains' Council]] at the spring sitting of 637 for the single three-year term the office allows. She holds the harbor, the forts, the customs and the navy between the Council's sittings, and she calls and keeps the sittings themselves. She is also the head of [[affiliation-hsethraskumak|Thraskumak]], the shipwrights' house whose yards build the navy's hulls below the old city of [[place-calypsacity|Kalipsa]].
 
-She was apprenticed in the yards at nine and could lay a keel before she could sit a Council sitting. The Council chose her because she belonged to neither party, and because a shipwright Harbormaster could tell them to the plank what the squadrons cost. Her term ends at the spring sitting of 720, and the last thing it asks of her is the census that decides who follows her.
+She was apprenticed in the yards at nine and could lay a keel before she could sit a Council sitting. The Council chose her because she belonged to neither party, and because a shipwright Harbormaster could tell them to the plank what the squadrons cost. Her term ends at the spring sitting of 640, and the last thing it asks of her is the census that decides who follows her.
 
 ## Psyche
 

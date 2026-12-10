@@ -3,7 +3,7 @@ shortcode: ulthorvhrnd
 name: {full: Ulthorv Hrindaruk, en: [High Jarl Ulthorv, The High Jarl]}
 type: being
 subType: npc
-description: "The High Jarl of Stormveld and jarl of Stormveil, elected by the jarls in 709, who answered a rival's pact with one of his own and now faces a call to put his seat to the jarls at Midsomar."
+description: "The High Jarl of Stormveld and jarl of Stormveil, elected by the jarls in 629, who answered a rival's pact with one of his own and now faces a call to put his seat to the jarls at Midsomar."
 tags: []
 data:
   icon: icon-person
@@ -45,9 +45,9 @@ Ulthorv Hrindaruk is a 58-year-old man of 6'2" and heavy build, with fair, weath
 
 **Age 58. High Jarl of Stormveld. Wants to keep the seat, and to be paid for what the cattle pact cost him.**
 
-Ulthorv Hrindaruk was born on the plain the year after the Nordmen took it, the son of a Nordheim sworn man who was given land at [[place-stormveil|Stormveil]], and he has been jarl of Stormveil and its plain for thirty years. The jarls elected him [[lore-highjarlrnk|High Jarl]] at the Midsomar moot of 709, after his household men held the moot-field against a rival's, and he has held the seat since by settling the jarls' quarrels and leaving their ground alone.
+Ulthorv Hrindaruk was born on the plain the year after the Nordmen took it, the son of a Nordheim sworn man who was given land at [[place-stormveil|Stormveil]], and he has been jarl of Stormveil and its plain for thirty years. The jarls elected him [[lore-highjarlrnk|High Jarl]] at the Midsomar moot of 629, after his household men held the moot-field against a rival's, and he has held the seat since by settling the jarls' quarrels and leaving their ground alone.
 
-In the spring of 719 a forest tribe answered the cattle pact of the jarls of [[place-vuldstead|Vuldstead]] and [[place-drasknes|Drasknes]] by burning four steadings of Ulthorv's sworn men in the western Nordfells. The moot awarded him nothing, and he paid his men's losses himself. In the autumn he swore a pact of his own with [[being-vrithorvmrvd|Vrithorv Marvidrok]] of Vuldstead, to close the northern inlets to the free coasters, and their ships took a Thornburi coaster within the month. The coasters are Drasknes's trade, and its jarl, [[being-draskmilglrv|Draskmil Glarvendik]], has called for the seat to be put to the jarls at Midsomar.
+In the spring of 639 a forest tribe answered the cattle pact of the jarls of [[place-vuldstead|Vuldstead]] and [[place-drasknes|Drasknes]] by burning four steadings of Ulthorv's sworn men in the western Nordfells. The moot awarded him nothing, and he paid his men's losses himself. In the autumn he swore a pact of his own with [[being-vrithorvmrvd|Vrithorv Marvidrok]] of Vuldstead, to close the northern inlets to the free coasters, and their ships took a Thornburi coaster within the month. The coasters are Drasknes's trade, and its jarl, [[being-draskmilglrv|Draskmil Glarvendik]], has called for the seat to be put to the jarls at Midsomar.
 
 :::secret {title="The sailing days"}
 Ulthorv chose the Thornburi coaster because a factor at Stormveil sold him its sailing day. The factor serves the shipping house of [[being-harwingrymr|Harwin Greimor]], the First Senator of Ondareth, and the coaster belonged to a rival house. Ulthorv has bought two more sailing days for the spring.

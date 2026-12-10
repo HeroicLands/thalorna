@@ -45,7 +45,7 @@ Ne'ok Ish Ts'ultel is a 28-year-old man who stands 5'8" tall with a medium build
 
 **Age 28. Kindler of the Faith of K'ayik Ch'alish at Kul'taq'an. Wants to carry the flame the whole way.**
 
-Ne'ok Ish Ts'ultel is the Kindler of [[affiliation-kayikchalix|the Faith of K'ayik Ch'alish]]. He is a Tq'an'ik of [[place-kultaqan|Kul'taq'an]] chosen a year in advance to carry the sacred fire down from the pyramid to the first hearths when the new flame catches at the next turning, in 722.
+Ne'ok Ish Ts'ultel is the Kindler of [[affiliation-kayikchalix|the Faith of K'ayik Ch'alish]]. He is a Tq'an'ik of [[place-kultaqan|Kul'taq'an]] chosen a year in advance to carry the sacred fire down from the pyramid to the first hearths when the new flame catches at the next turning, in 642.
 
 ## Background
 

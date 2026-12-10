@@ -62,7 +62,7 @@ Zinuri Les'Leretu is the Overseer of the Granaries of [[affiliation-upperrivrslt
 
 **The rank.** A Zelar by birth, he married into the titled house of Les'Leretu and bears its name, which makes him a Zabu by marriage and gives him the standing the office requires.
 
-**The office.** The Gar-Au named him Overseer of the Upper River selatu in 716 AF, on the strength of his sums and not of his house. The Halzi'a of the upper river have not forgotten that he was born a Zelar.
+**The office.** The Gar-Au named him Overseer of the Upper River selatu in 636 AF, on the strength of his sums and not of his house. The Halzi'a of the upper river have not forgotten that he was born a Zelar.
 
 **What he holds.** The render rolls of eighteen selatu, which after two low floods no longer agree with the flood's height. He has the only complete account of who sent what.
 

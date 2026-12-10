@@ -3,7 +3,7 @@ shortcode: knilthtvrn
 name: {full: Knilthorv Tvarnidrok}
 type: being
 subType: npc
-description: "The head of Tvarnidrok, the oldest house on Kalipsa's Captains' Council, who leads the old houses' party and means to be elected Harbormaster at the spring sitting of 720."
+description: "The head of Tvarnidrok, the oldest house on Kalipsa's Captains' Council, who leads the old houses' party and means to be elected Harbormaster at the spring sitting of 640."
 tags: []
 data:
   icon: icon-person
@@ -42,7 +42,7 @@ Knilthorv Tvarnidrok is a 61-year-old man who stands six feet two inches tall an
 
 # Dossier {#dossier}
 
-**Age 61. Head of Tvarnidrok and of the old houses' party. Wants the Harbormaster's chain at the spring sitting of 720.**
+**Age 61. Head of Tvarnidrok and of the old houses' party. Wants the Harbormaster's chain at the spring sitting of 640.**
 
 Knilthorv Tvarnidrok is the head of [[affiliation-hsetvarnidrok|Tvarnidrok]], the oldest seafaring house on the [[affiliation-captnscncl|Captains' Council]] of [[affiliation-calypsa|Kalipsa]], and he sits for it on the Council. He keeps the house's hall at the top of the old city of [[place-calypsacity|Kalipsa]], its deep berths on the inner quay of [[place-oldmole|the Old Mole]], its shares in the Malagnan trade and its part of the book of [the Syndicate of the Two Ships]{.name data-type="affiliation/venture"}. At every feast of the house he recites its line back to the Nordmen who first tied up in the harbor.
 

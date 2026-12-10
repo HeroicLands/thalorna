@@ -3,7 +3,7 @@ shortcode: skruldhvrn
 name: {full: Skruldthann Hvarnumak}
 type: being
 subType: npc
-description: "The eldest of Kalipsa's Past Harbormasters, Harbormaster from 714 to 717 and head of the old house of Hvarnumak, who speaks first after the Harbormaster at every sitting of the Captains' Council."
+description: "The eldest of Kalipsa's Past Harbormasters, Harbormaster from 634 to 637 and head of the old house of Hvarnumak, who speaks first after the Harbormaster at every sitting of the Captains' Council."
 tags: []
 data:
   icon: icon-person
@@ -39,7 +39,7 @@ Skruldthann Hvarnumak is a 72-year-old man who stands five feet seven inches tal
 
 **Age 72. Past Harbormaster and head of Hvarnumak. Wants his last years on the Council to be spent as the voice it listens to first.**
 
-Skruldthann Hvarnumak was Harbormaster of [[affiliation-calypsa|Kalipsa]] from the spring sitting of 714 to the spring of 717, when he passed the chain to [[being-hrundthrsk|Hrundselda Thraskumak]]. He is the eldest of the Past Harbormasters living, and by the custom of the [[affiliation-captnscncl|Captains' Council]] he speaks first after the Harbormaster on every question. He is also the head of [Hvarnumak]{.name data-type="affiliation/lineage"}, an old house of the old city of [[place-calypsacity|Kalipsa]] that sails a handful of hulls in the wine trade to the south and has sat on the Council for as long as Tvarnidrok has.
+Skruldthann Hvarnumak was Harbormaster of [[affiliation-calypsa|Kalipsa]] from the spring sitting of 634 to the spring of 637, when he passed the chain to [[being-hrundthrsk|Hrundselda Thraskumak]]. He is the eldest of the Past Harbormasters living, and by the custom of the [[affiliation-captnscncl|Captains' Council]] he speaks first after the Harbormaster on every question. He is also the head of [Hvarnumak]{.name data-type="affiliation/lineage"}, an old house of the old city of [[place-calypsacity|Kalipsa]] that sails a handful of hulls in the wine trade to the south and has sat on the Council for as long as Tvarnidrok has.
 
 His term is remembered for the levy. He raised it twice to pay for the squadrons' new hulls, and the houses that pay it have not forgiven him. He sits with the old houses and dines in the Tvarnidrok hall, and the Council takes his first word on any question as the old houses' first word too.
 

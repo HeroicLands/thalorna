@@ -3,7 +3,7 @@ shortcode: chklktsmisht
 name: {full: "Ch'akul Ts'uma Ishtem"}
 type: being
 subType: npc
-description: "The Q'emul Tq'an, supreme high priest of the Itsani Hierarchy at Kul'taq'an, a very old man chosen at the Living Flame of 670 whose round ends with the fire of 722."
+description: "The Q'emul Tq'an, supreme high priest of the Itsani Hierarchy at Kul'taq'an, a very old man chosen at the Living Flame of 590 whose round ends with the fire of 642."
 tags: []
 data:
   icon: icon-person
@@ -49,7 +49,7 @@ Ch'akul Ts'uma Ishtem is the Q'emul Tq'an, the Supreme Boundary, of [[affiliatio
 
 ## Background
 
-He was Presiding Ch'alish Tq'an of [[place-ixilankul2|Ish'ilankul]] when the conclave chose him after the Living Flame of 670, and he has held the seat for the whole round. He has outlived most of the hierarchs who chose him. The next [[lore-itsaniclndr#round|Living Flame]] falls at the winter solstice of 722, and the conclave after it chooses again. [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]] presses at every conclave for a Q'emul Tq'an from the south, and the heartland's high priests choose one of their own. If he dies before the fire, the Presiding Ch'alish Tq'an of Kul'taq'an holds the seat until it, and the conclave is usually asked to confirm him.
+He was Presiding Ch'alish Tq'an of [[place-ixilankul2|Ish'ilankul]] when the conclave chose him after the Living Flame of 590, and he has held the seat for the whole round. He has outlived most of the hierarchs who chose him. The next [[lore-itsaniclndr#round|Living Flame]] falls at the winter solstice of 642, and the conclave after it chooses again. [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]] presses at every conclave for a Q'emul Tq'an from the south, and the heartland's high priests choose one of their own. If he dies before the fire, the Presiding Ch'alish Tq'an of Kul'taq'an holds the seat until it, and the conclave is usually asked to confirm him.
 
 :::secret {title="The extra copy"}
 The sealed archive under the central dispatch, which holds a copy of every cord the Speaking Road has carried in the round, is kept by his inner circle. He has the cords that the hierarchs of the other cities send one another about the coming conclave read to him every evening, and he knows which of them mean to choose whom.

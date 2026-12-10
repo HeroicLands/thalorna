@@ -42,7 +42,7 @@ Neilwa is a 67-year-old woman of 5'3" and light build, with brown, deeply lined 
 
 Neilwa is the Elder of the [[affiliation-saelvri|Seilvri]], chosen by the households for life. She speaks for the people at their gathering in the heart of [[place-teilvari|Teilvari]], keeps the names of the woods and settles quarrels between households. She also keeps the rite of the dead, which a Seilvri elder performs over three nights in the wood where the dead lie.
 
-She was at [[place-hushwood|the Hùshwùd]] about 703 and came out of it ([[lore-saelvricrusade|The Seilvri Crusade]]). The dead of that wood have lain unsettled since, because no Seilvri has been able to reach them past the Synod's posts and the Order's patrols. She holds that the people's first duty is to them. The war-leader, [[being-arvanir|Arvanir]], holds that the living must come first, and the gathering is divided between them.
+She was at [[place-hushwood|the Hùshwùd]] about 623 and came out of it ([[lore-saelvricrusade|The Seilvri Crusade]]). The dead of that wood have lain unsettled since, because no Seilvri has been able to reach them past the Synod's posts and the Order's patrols. She holds that the people's first duty is to them. The war-leader, [[being-arvanir|Arvanir]], holds that the living must come first, and the gathering is divided between them.
 
 ## Psyche
 

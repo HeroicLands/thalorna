@@ -49,7 +49,7 @@ Shelem Ne'ok P'enqal is the Envoy to Kul'taq'an of [[affiliation-ishilanshulum|t
 
 ## Background
 
-He was a Table-Maker before the house sent him to the plateau, and he is the most courtly reckoner it has. The conclave of 722 has brought envoys of a dozen cities to Kul'taq'an, and they all ask him the same question: which days the new round's tables open for the choosing. He answers that the house has not computed them.
+He was a Table-Maker before the house sent him to the plateau, and he is the most courtly reckoner it has. The conclave of 642 has brought envoys of a dozen cities to Kul'taq'an, and they all ask him the same question: which days the new round's tables open for the choosing. He answers that the house has not computed them.
 
 ## Psyche
 

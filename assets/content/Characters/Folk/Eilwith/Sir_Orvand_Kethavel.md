@@ -50,7 +50,7 @@ Sir Orvand Kéthavel is a 59-year-old man of 6'1" and heavy build, with fair, we
 
 Sir Orvand Kéthavel is the Knight-Marshal of the [[affiliation-justbladeordr|Order of the Just Blade]], chosen by its Knight-Captains for life, and by the Synod's appointment Captain-General of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]]. He keeps the Order's commandery at [[place-kelivren|Kelivren]] and its roll, and each spring he presides over the [[lore-kelivrentrny|Royal Kelivren Tournament of Chivalry]] and names its champion.
 
-He has fought the war on the [[affiliation-saelvri|Seilvri]] since its first year, and he commanded the Order at [[place-hushwood|the Hùshwùd]] about 703 ([[lore-saelvricrusade|The Seilvri Crusade]]). He holds the war to be Árdavon's work and the Order's duty, and he means to finish it. This year he has asked the Synod for the largest muster since the Hùshwùd and a final campaign into the heart of [[place-teilvari|Teilvari]], and the Bursar has asked him what it will cost.
+He has fought the war on the [[affiliation-saelvri|Seilvri]] since its first year, and he commanded the Order at [[place-hushwood|the Hùshwùd]] about 623 ([[lore-saelvricrusade|The Seilvri Crusade]]). He holds the war to be Árdavon's work and the Order's duty, and he means to finish it. This year he has asked the Synod for the largest muster since the Hùshwùd and a final campaign into the heart of [[place-teilvari|Teilvari]], and the Bursar has asked him what it will cost.
 
 ## Psyche
 

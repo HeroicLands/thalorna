@@ -3,7 +3,7 @@ shortcode: bronnakh
 name: {full: Bronnakh, en: [The War-Leader of the Kelgar]}
 type: being
 subType: npc
-description: "War-Leader of the Kelgar of the Stormwùd, whose clan's herds Stormveld's jarls took in 718 and who led the burning of the High Jarl's steadings in the Nordfells in 719."
+description: "War-Leader of the Kelgar of the Stormwùd, whose clan's herds Stormveld's jarls took in 638 and who led the burning of the High Jarl's steadings in the Nordfells in 639."
 tags: []
 data:
   icon: icon-person
@@ -44,9 +44,9 @@ Bronnakh is a 35-year-old man of 6'0" and heavy build, with fair, weathered and 
 
 **Age 35. War-Leader of the Kelgar. Wants his clan's thirty people back from the thrall-halls, and the jarls of the plain to stop counting the Stormwùd as theirs to raid.**
 
-Bronnakh is war-chief of the Kelgar clan whose glen lay nearest [[place-stormplain|the Stormplein]], and War-Leader of [[affiliation-kelgar|the Kelgar]], named by the shamans at the midsummer gathering of 718. That summer the men of [[place-vuldstead|Vuldstead]] and [[place-drasknes|Drasknes]] raided his clan's pastures under their jarls' pact, took most of its herd and thirty of its people, and left its glen empty.
+Bronnakh is war-chief of the Kelgar clan whose glen lay nearest [[place-stormplain|the Stormplein]], and War-Leader of [[affiliation-kelgar|the Kelgar]], named by the shamans at the midsummer gathering of 638. That summer the men of [[place-vuldstead|Vuldstead]] and [[place-drasknes|Drasknes]] raided his clan's pastures under their jarls' pact, took most of its herd and thirty of its people, and left its glen empty.
 
-In the spring of 719 he led the Kelgar's answer across the forest into the western [[place-nordfells|Nordfells]] and burned four steadings held by the High Jarl's sworn men. The moot of the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] awarded the High Jarl nothing for them. Bronnakh has said he will take the war to Vuldstead next, and he has also sent a shaman north to learn what a Nordman hall will pay for its own people.
+In the spring of 639 he led the Kelgar's answer across the forest into the western [[place-nordfells|Nordfells]] and burned four steadings held by the High Jarl's sworn men. The moot of the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] awarded the High Jarl nothing for them. Bronnakh has said he will take the war to Vuldstead next, and he has also sent a shaman north to learn what a Nordman hall will pay for its own people.
 
 ## Psyche
 
@@ -60,7 +60,7 @@ He wants his thirty people home and his clan's glen grazed again.
 
 ### Strengths
 
-He knows the Stormwùd and the Nordfells' western slopes as well as any man living, and the clans follow him because the burning of 719 went well.
+He knows the Stormwùd and the Nordfells' western slopes as well as any man living, and the clans follow him because the burning of 639 went well.
 
 ### Weaknesses
 
@@ -90,5 +90,5 @@ None. The shamans named him, and the clans follow him while the war goes well.
 2. **The pastures.** Bronnakh needs the Bradhar off his back before he strikes Vuldstead, and he will pay in cattle for a go-between who can carry word to the Bradhar's War-Leader without either tribe losing face.
 
 :::secret {title="The man from Drasknes"}
-The Kelgar did not choose the Nordfells by chance. In the winter of 718 a thrall who had run from Drasknes came to Bronnakh's fire with word, from a man of the jarl's hall, of which steadings in the western Nordfells were held by the High Jarl's sworn men and how few watched them. Bronnakh does not know who sent it, or why a hall of the cattle pact would point the Kelgar at the High Jarl. He has kept the thrall at his fire.
+The Kelgar did not choose the Nordfells by chance. In the winter of 638 a thrall who had run from Drasknes came to Bronnakh's fire with word, from a man of the jarl's hall, of which steadings in the western Nordfells were held by the High Jarl's sworn men and how few watched them. Bronnakh does not know who sent it, or why a hall of the cattle pact would point the Kelgar at the High Jarl. He has kept the thrall at his fire.
 :::

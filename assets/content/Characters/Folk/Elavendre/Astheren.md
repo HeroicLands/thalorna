@@ -45,5 +45,5 @@ When poachers took the casket and fled into the Hunter's Ring, Ástheren kept th
 
 He hangs now in the cradles of the tree at the ring's heart, with a spear-head broken off in his back. The hunter walks in his shape, and calls his last words from the trees ([[place-hntrsrng#truth|the truth of the Hunter's Ring]]).
 
-He died at that second dusk, in the last days of 719, one day after [[being-torlanslrth|Torlan]] was taken.
+He died at that second dusk, in the last days of 639, one day after [[being-torlanslrth|Torlan]] was taken.
 :::

@@ -44,7 +44,7 @@ Nelush Puq'em Ish'bal is a 50-year-old man who stands 5'9" tall and is of heavy 
 
 Nelush Puq'em Ish'bal is the Ts'enmah of [[place-ixilankul2|Ish'ilankul]], chosen from its royal line by the four P'eshalmah and confirmed by the city's Presiding Ch'alish Tq'an. He is the Q'emulmah, first of the Sun Lords, because his city holds the respect of [[affiliation-itsanihierarchy|the Itsani Hierarchy]], and he holds that standing only as long as the respect lasts. His Ch'ikalmah, the Lord Within, holds the city when he is away at the head of the tribute-armies, hears appeals and keeps the granaries and the treasury.
 
-No cord reaches him except through the priests' hands, because the Speaking Road is run from [[place-kultaqan|Kul'taq'an]]. His court is divided this year over [[affiliation-kankul|K'ankul]]: the captains of the captive-hunts and two of the four P'eshalmah want its standing reduced to plain tribute before the Living Flame of 722, and the Ch'eshmah answer that a realm which computes every city's days cannot be made to pay for them.
+No cord reaches him except through the priests' hands, because the Speaking Road is run from [[place-kultaqan|Kul'taq'an]]. His court is divided this year over [[affiliation-kankul|K'ankul]]: the captains of the captive-hunts and two of the four P'eshalmah want its standing reduced to plain tribute before the Living Flame of 642, and the Ch'eshmah answer that a realm which computes every city's days cannot be made to pay for them.
 
 ## Background
 

@@ -3,7 +3,7 @@ shortcode: taskain
 name: {full: Taskain, en: [The War-Leader of the Bradhar]}
 type: being
 subType: npc
-description: "War-Leader of the Bradhar of the Haiwùd, a hill-clan war-chief who burned two of Ondareth's watch-burgs north of Kaermauth in the autumn of 719 and means to meet the legion in the pines."
+description: "War-Leader of the Bradhar of the Haiwùd, a hill-clan war-chief who burned two of Ondareth's watch-burgs north of Kaermauth in the autumn of 639 and means to meet the legion in the pines."
 tags: []
 data:
   icon: icon-person
@@ -40,7 +40,7 @@ Taskain is a 29-year-old woman of 5'7" and light build, with tanned, weathered s
 
 **Age 29. War-Leader of the Bradhar. Wants the legion out of the Haiwùd and the burned ground to stop growing.**
 
-Taskain is war-chief of a hill clan of the high moor and War-Leader of [[affiliation-bradhar|the Bradhar]], named at the autumn gathering of 719. In the summer the legion at [[place-kaermouth|Kaermauth]] burned the forest edge a mile further north, across the lower end of a glen where the river clans winter their cattle. In the autumn she took her clan and two others across the ash at night, took two watch-burgs, killed their crews and burned them.
+Taskain is war-chief of a hill clan of the high moor and War-Leader of [[affiliation-bradhar|the Bradhar]], named at the autumn gathering of 639. In the summer the legion at [[place-kaermouth|Kaermauth]] burned the forest edge a mile further north, across the lower end of a glen where the river clans winter their cattle. In the autumn she took her clan and two others across the ash at night, took two watch-burgs, killed their crews and burned them.
 
 The legion is coming into the [[place-highwood|Haiwùd]] in the spring. Taskain means to meet it in the pines, where it cannot form, and she needs the river clans nearest Kaermauth to do it. They live by the trade at the forest edge, and their shamans have not agreed to follow her.
 

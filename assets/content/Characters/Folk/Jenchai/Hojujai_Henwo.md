@@ -3,7 +3,7 @@ shortcode: henwohojujai
 name: {full: Hojujai Henwo, en: [Henwo, Lord Henwo, Tiger Warrior]}
 type: being
 subType: npc
-description: "The late Dauzhwo of Hojujai and last Teng Ja, who held Heaven's Blade from 693 AF until his death in 709 AF, and whose widow and child keep the mountain and the claim to his office."
+description: "The late Dauzhwo of Hojujai and last Teng Ja, who held Heaven's Blade from 613 AF until his death in 629 AF, and whose widow and child keep the mountain and the claim to his office."
 tags: []
 data:
   icon: icon-person
@@ -42,7 +42,7 @@ Hojujai Henwo was a 46-year-old man when he died, who stood six feet tall and wa
 
 # Dossier {#dossier}
 
-Hojujai Henwo (Tiger Warrior) was the Dauzhwo of the [[affiliation-hojujaidmn|Hojujai Domain]] and the last Teng Ja, Heaven's Blade. The Emperor conferred the office on him in 693 AF, and for sixteen years he was the lord the other lords obeyed. He spoke for the Emperor to the houses, kept the peace between them by force and forwarded the rice of the court estates to the court that depended on him. He died in 709 AF, and the office, which lapses with its holder, has stood vacant since.
+Hojujai Henwo (Tiger Warrior) was the Dauzhwo of the [[affiliation-hojujaidmn|Hojujai Domain]] and the last Teng Ja, Heaven's Blade. The Emperor conferred the office on him in 613 AF, and for sixteen years he was the lord the other lords obeyed. He spoke for the Emperor to the houses, kept the peace between them by force and forwarded the rice of the court estates to the court that depended on him. He died in 629 AF, and the office, which lapses with its holder, has stood vacant since.
 
 He left a widow, [[being-reweihojujai|Hojujai Rewei]], and a son of three, [[being-zijahojujai|Hojujai Zija]].
 
@@ -50,11 +50,11 @@ He left a widow, [[being-reweihojujai|Hojujai Rewei]], and a son of three, [[bei
 
 **The formation.** He was born at [[place-yanwu|Yanwu]], heir of the burning mountain. The retainers of the house taught him the sword, and the shrine's Tanchei taught him the mountain's signs.
 
-**The conferral.** He held Hojai by patent when the Emperor conferred the office of Teng Ja on him in 693 AF, at thirty. The retainers of Yanwu became the household of the Teng Ja, and the Nine had peace between the houses for as long as he held the office.
+**The conferral.** He held Hojai by patent when the Emperor conferred the office of Teng Ja on him in 613 AF, at thirty. The retainers of Yanwu became the household of the Teng Ja, and the Nine had peace between the houses for as long as he held the office.
 
-**The marriage.** He married Rewei, eighteen years his junior, and their son Zija was born in 705 AF, when Henwo was forty-two.
+**The marriage.** He married Rewei, eighteen years his junior, and their son Zija was born in 625 AF, when Henwo was forty-two.
 
-**The death.** He died in 709 AF, leaving the court to decide whether to confer the office on a regency. Shuiwojai and Wojai pressed it not to, and the War of the Empty Seat followed. His house keeps the mountain and the claim to the office.
+**The death.** He died in 629 AF, leaving the court to decide whether to confer the office on a regency. Shuiwojai and Wojai pressed it not to, and the War of the Empty Seat followed. His house keeps the mountain and the claim to the office.
 
 ## Social
 
@@ -66,7 +66,7 @@ He left a widow, [[being-reweihojujai|Hojujai Rewei]], and a son of three, [[bei
 ### Affiliations
 
 - **[[affiliation-hojujaidmn|Hojujai Domain]]**: Dauzhwo until his death, holding Hojai by the Emperor's patent.
-- **[[affiliation-jenchaiempr|Jenchai Empire]]**: Teng Ja, Heaven's Blade, from 693 AF to 709 AF.
+- **[[affiliation-jenchaiempr|Jenchai Empire]]**: Teng Ja, Heaven's Blade, from 613 AF to 629 AF.
 
 ## Plot Hooks
 

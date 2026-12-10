@@ -3,7 +3,7 @@ shortcode: sennog
 name: {full: Sennog, en: [The War-Leader of the Lonagar]}
 type: being
 subType: npc
-description: "War-Leader of the Lonagar of the Nordmuur, the tribe's oldest war-chief, named at midwinter 719 after Stormveld's ships burned his clan's boats on its strand."
+description: "War-Leader of the Lonagar of the Nordmuur, the tribe's oldest war-chief, named at midwinter 639 after Stormveld's ships burned his clan's boats on its strand."
 tags: []
 data:
   icon: icon-person
@@ -42,7 +42,7 @@ Sennog is a 56-year-old man of 5'8" and medium build, with light skin weathered 
 
 **Age 56. War-Leader of the Lonagar. Wants the coasters back at his inlets and salt in his clans' stores before spring.**
 
-Sennog has been war-chief of a Lonagar clan of the easternmost inlet for thirty years, and has made its bargains with the coasters' masters for all of them. In the autumn of 719 the ships of the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]]'s inlet pact took a Thornburi coaster off the [[place-nordfells|Nordfells]] with the Lonagar's winter salt aboard, and before the snow they put men ashore at his inlet and burned his clan's boats on the strand. The shamans named him War-Leader of [[affiliation-lonagar|the Lonagar]] at midwinter.
+Sennog has been war-chief of a Lonagar clan of the easternmost inlet for thirty years, and has made its bargains with the coasters' masters for all of them. In the autumn of 639 the ships of the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]]'s inlet pact took a Thornburi coaster off the [[place-nordfells|Nordfells]] with the Lonagar's winter salt aboard, and before the snow they put men ashore at his inlet and burned his clan's boats on the strand. The shamans named him War-Leader of [[affiliation-lonagar|the Lonagar]] at midwinter.
 
 He has no ships to fight the jarls on the water. He has sent his fighters east along the cliffs to kill the crews of any of the pact's ships that land, and has sent word south to [[affiliation-kelgar|the Kelgar]], who are at war with the same Jarldom.
 

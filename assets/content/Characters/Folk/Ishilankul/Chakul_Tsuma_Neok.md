@@ -49,7 +49,7 @@ Ch'akul Ts'uma Ne'ok is the Master of the Dispatch of [[affiliation-chumishlan|t
 
 ## Background
 
-He ran the fast net as a young Ch'umbal, became a Reader of the Cords when he learned to read, and has held the dispatch for fifteen years. The sun's branch holds that any message touching the count, a war, a succession or a closed day belongs to the fast net, wherever its sender took it, and with the conclave of 722 coming, nearly every message on the plateau touches a succession.
+He ran the fast net as a young Ch'umbal, became a Reader of the Cords when he learned to read, and has held the dispatch for fifteen years. The sun's branch holds that any message touching the count, a war, a succession or a closed day belongs to the fast net, wherever its sender took it, and with the conclave of 642 coming, nearly every message on the plateau touches a succession.
 
 :::secret {title="The extra copy"}
 Every cord through his hall is copied once more than its sender knows, and the extra copy goes down the stair under the hall to the sealed archive kept by the Q'emul Tq'an's inner circle. The Master of the Dispatch chooses the scribes who make the extra copies, and he is the only man outside the inner circle who knows the archive exists.

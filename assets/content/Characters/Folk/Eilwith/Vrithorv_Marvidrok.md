@@ -3,7 +3,7 @@ shortcode: vrithorvmrvd
 name: {full: Vrithorv Marvidrok, en: [Jarl Vrithorv, The Jarl of Vuldstead]}
 type: being
 subType: npc
-description: "Jarl of Vuldstead on the western edge of the Stormplein, who swore the cattle pact against a forest tribe with the jarl of Drasknes in 718 and the inlet pact with the High Jarl in 719."
+description: "Jarl of Vuldstead on the western edge of the Stormplein, who swore the cattle pact against a forest tribe with the jarl of Drasknes in 638 and the inlet pact with the High Jarl in 639."
 tags: []
 data:
   icon: icon-person
@@ -44,7 +44,7 @@ Vrithorv Marvidrok is a 44-year-old man of 5'11" and medium build, with fair, fr
 
 Vrithorv Marvidrok is the jarl of [[place-vuldstead|Vuldstead]], the hall-town of the western [[place-stormplain|Stormplein]] where the grain land runs up to the [[place-pshtrwldrns|Peshtar forest]]. His grandfather was given the western plain at the taking, and the jarls of Vuldstead have pushed the fields west into the forest ever since.
 
-In the spring of 718 he and [[being-draskmilglrv|Draskmil Glarvendik]] of Drasknes swore a pact against a tribe of the forest west of the plain. That summer their men raided the tribe's pastures together and divided five hundred cattle and thirty captives. The tribe's answer fell the next spring on the High Jarl's steadings in the Nordfells, not on Vuldstead's. In the autumn of 719 Vrithorv swore a second pact, with the High Jarl, [[being-ulthorvhrnd|Ulthorv Hrindaruk]], to close the northern inlets to the free coasters, which turned Draskmil against them both.
+In the spring of 638 he and [[being-draskmilglrv|Draskmil Glarvendik]] of Drasknes swore a pact against a tribe of the forest west of the plain. That summer their men raided the tribe's pastures together and divided five hundred cattle and thirty captives. The tribe's answer fell the next spring on the High Jarl's steadings in the Nordfells, not on Vuldstead's. In the autumn of 639 Vrithorv swore a second pact, with the High Jarl, [[being-ulthorvhrnd|Ulthorv Hrindaruk]], to close the northern inlets to the free coasters, which turned Draskmil against them both.
 
 ## Psyche
 

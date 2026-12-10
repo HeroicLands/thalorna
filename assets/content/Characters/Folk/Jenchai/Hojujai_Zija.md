@@ -396,7 +396,7 @@ The loyalist bloc wants his father's office for him when he comes of age, or for
 
 ## Background
 
-**The birth.** He was born at [[place-yanwu|Yanwu]] in 705 AF, the only son of the Teng Ja.
+**The birth.** He was born at [[place-yanwu|Yanwu]] in 625 AF, the only son of the Teng Ja.
 
 **The loss.** His father died when he was three, and he has held the mountain by patent in his own name since.
 

@@ -52,7 +52,7 @@ Ishkul Ts'alam Ne' is the Keeper of the Great Tables of [[affiliation-ishilanshu
 
 ## Background
 
-He came to the house as a Child of the Steps from a potter's household of K'ankul and has kept the masters for twenty years. The house keeps one error in one place so that it can be found, and the place is his table room. The Living Flame of 722 begins a new round, and every master table has to be carried forward into it, a task the house performs once in a lifetime.
+He came to the house as a Child of the Steps from a potter's household of K'ankul and has kept the masters for twenty years. The house keeps one error in one place so that it can be found, and the place is his table room. The Living Flame of 642 begins a new round, and every master table has to be carried forward into it, a task the house performs once in a lifetime.
 
 ## Psyche
 
@@ -96,4 +96,4 @@ None.
 ## Plot Hooks
 
 1. **A missing master.** One leaf of the master table of the moon's count is not where he left it, and the Keeper wants it found inside the house before the First is told.
-2. **The new round.** The Keeper wants an old copy of the round's first tables, made in 670 for a city of the south, brought back to compare with his masters.
+2. **The new round.** The Keeper wants an old copy of the round's first tables, made in 590 for a city of the south, brought back to compare with his masters.

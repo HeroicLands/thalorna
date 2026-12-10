@@ -399,13 +399,13 @@ Weileng (Jade Dawn) is the Emperor of [[affiliation-jenchaiempr|Jenchai Empire]]
 
 ## Background
 
-**The child.** He was enthroned in 712 AF at eleven, when his father abdicated as the price of the peace that ended the [[lore-empseatwar|War of the Empty Seat]].
+**The child.** He was enthroned in 632 AF at eleven, when his father abdicated as the price of the peace that ended the [[lore-empseatwar|War of the Empty Seat]].
 
 **The schooling.** Scribes and ritualists raised him on patents, dignities and the Dawn Rite's seating. He learned to wait, because the one who speaks first in an audience has asked for something.
 
-**The throne.** He issues the patent of every mountain and has a household guard and no other force. The court received 4,100 bales in 719 AF against the 9,000 it spends.
+**The throne.** He issues the patent of every mountain and has a household guard and no other force. The court received 4,100 bales in 639 AF against the 9,000 it spends.
 
-**The office.** Teng Ja, Heaven's Blade, has stood vacant since 709 AF. Conferring it is the one power no lord can take from the throne.
+**The office.** Teng Ja, Heaven's Blade, has stood vacant since 629 AF. Conferring it is the one power no lord can take from the throne.
 
 **The petition.** [[being-henzoshuiwo|Shuiwojai Henzo]], whose silver has covered the court's shortfall for three years, has petitioned for the office. Weileng has answered with a sealed letter that only he and the hands that sealed it have read.
 

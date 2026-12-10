@@ -39,7 +39,7 @@ Mirla Tessem is a 69-year-old woman of 5'2" and light build, stooped from fifty 
 
 **Age 69. Keeper of the Dead at Threndeil. Wants every one of the last free generation buried by someone who remembers Vardanriich.**
 
-Mirla keeps [[place-threndale|Threndeil]], the burial valley where the dead of all [[place-vardainvalleys|the Vardain Valleys]] are brought, and she buries them. She was ten when the Nordmen took the plain in 660, and she came up the passes with her grandmother. She is one of the last living Vardain born free in [[place-vardanreach|Vardanriich]], and the graves of that generation are still being added to, a few each winter.
+Mirla keeps [[place-threndale|Threndeil]], the burial valley where the dead of all [[place-vardainvalleys|the Vardain Valleys]] are brought, and she buries them. She was ten when the Nordmen took the plain in 580, and she came up the passes with her grandmother. She is one of the last living Vardain born free in [[place-vardanreach|Vardanriich]], and the graves of that generation are still being added to, a few each winter.
 
 She keeps the valleys' rites for the dead, which are older than the valleys' worship of the [[affiliation-arldnpnthn|Aureldian Pantheon]], and she keeps the names of the villages on the plain that the conquerors renamed.
 

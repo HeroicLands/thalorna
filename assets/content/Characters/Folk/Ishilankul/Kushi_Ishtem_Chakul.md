@@ -51,7 +51,7 @@ K'ushi Ishtem Ch'akul is a Reader of the Cords of [[affiliation-chumishlan|the C
 She is a scribe of the temple schools, the daughter of a ward scribe of the plateau. The sun's branch holds that any message touching the count, a war, a succession or a closed day belongs to the fast net, wherever its sender took it, and its Readers sometimes take a letter off the road priests' slow post at a shrine near a dispatch hall, read it and send it on by runner. The road priests call that theft. She is the Reader the dispatch sends.
 
 :::secret {title="The pilgrim at the shrine"}
-She takes letters off the Carried Road in the dress of a pilgrim, at shrines whose keepers do not know her face, and she opens sealed bundles that the road priests never open and reseals them with a hand they cannot tell from the sender's. What she reads goes to the Master of the Dispatch. What concerns the conclave of 722 she also copies for herself.
+She takes letters off the Carried Road in the dress of a pilgrim, at shrines whose keepers do not know her face, and she opens sealed bundles that the road priests never open and reseals them with a hand they cannot tell from the sender's. What she reads goes to the Master of the Dispatch. What concerns the conclave of 642 she also copies for herself.
 :::
 
 ## Psyche

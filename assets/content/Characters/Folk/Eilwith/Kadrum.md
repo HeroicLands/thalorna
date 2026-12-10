@@ -3,7 +3,7 @@ shortcode: kadrum
 name: {full: Kadrum, en: [The War-Leader of the Durrask]}
 type: being
 subType: npc
-description: "War-Leader of the Durrask of the Thornwold, sworn for a third year at the autumn fire of 719, whose raiders strike Aldorath's lake-shore manors, Dúnavarre's western estates and Ondareth's eastern horse-grazing at once."
+description: "War-Leader of the Durrask of the Thornwold, sworn for a third year at the autumn fire of 639, whose raiders strike Aldorath's lake-shore manors, Dúnavarre's western estates and Ondareth's eastern horse-grazing at once."
 tags: []
 data:
   icon: icon-person
@@ -43,9 +43,9 @@ Kadrum is a 32-year-old man of 5'10" and heavy build, with tanned, weathered ski
 
 **Age 32. War-Leader of the Durrask. Wants the count paid down, his brother's killers named, and a fourth year sworn to him.**
 
-Kadrum is the War-Leader of [[affiliation-durrask|the Durrask]], sworn by the spears of the steads at the autumn fire of [[place-thornwold|the Thornwold]] in 717, 718 and 719. Few War-Leaders are sworn to three times, and Kadrum has done it by raiding all three realms the Durrask can reach and bringing most of his spears home.
+Kadrum is the War-Leader of [[affiliation-durrask|the Durrask]], sworn by the spears of the steads at the autumn fire of [[place-thornwold|the Thornwold]] in 637, 638 and 639. Few War-Leaders are sworn to three times, and Kadrum has done it by raiding all three realms the Durrask can reach and bringing most of his spears home.
 
-In the autumn of 719 his raiders burned a mill on Aldorath's shore of [[place-eilissa|Lake Eilìssa]] a morning's ride from [[place-dunmere|Dùnmir]] and drove off the plow-oxen of three manors of the [[affiliation-kngdmldrth|Kingdom of Aldorath]]. The knights of the [[affiliation-justbladeordr|Order of the Just Blade]] hanged five of his raiders on a western estate of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]], and he has raided the estates twice since. In the summer his brother rode with the raid that took forty brood mares from the [[affiliation-repblcndrth|Republic of Ondareth]]'s southern highland grazing, and the herdsmen who followed killed him at a ford.
+In the autumn of 639 his raiders burned a mill on Aldorath's shore of [[place-eilissa|Lake Eilìssa]] a morning's ride from [[place-dunmere|Dùnmir]] and drove off the plow-oxen of three manors of the [[affiliation-kngdmldrth|Kingdom of Aldorath]]. The knights of the [[affiliation-justbladeordr|Order of the Just Blade]] hanged five of his raiders on a western estate of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]], and he has raided the estates twice since. In the summer his brother rode with the raid that took forty brood mares from the [[affiliation-repblcndrth|Republic of Ondareth]]'s southern highland grazing, and the herdsmen who followed killed him at a ford.
 
 ## Psyche
 

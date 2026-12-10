@@ -3,7 +3,7 @@ shortcode: pnqlishktslm
 name: {full: "P'enqal Ishkul Ts'alam"}
 type: being
 subType: npc
-description: "The Steward of the Sacred Foundation, who keeps the estates and hostels of Ts'omal Ch'alish and is raising new hostels on the lower slopes of Kul'taq'an for the conclave of 722."
+description: "The Steward of the Sacred Foundation, who keeps the estates and hostels of Ts'omal Ch'alish and is raising new hostels on the lower slopes of Kul'taq'an for the conclave of 642."
 tags: []
 data:
   icon: icon-person
@@ -43,13 +43,13 @@ P'enqal Ishkul Ts'alam is a 60-year-old woman who stands 5'2" tall with a medium
 
 # Dossier {#dossier}
 
-**Age 60. Steward of the Sacred Foundation. Wants every hierarch and his household housed and fed for the conclave of 722.**
+**Age 60. Steward of the Sacred Foundation. Wants every hierarch and his household housed and fed for the conclave of 642.**
 
 P'enqal Ishkul Ts'alam is the Steward of the Sacred Foundation of [[affiliation-itsanihierarchy|the Itsani Hierarchy]]. She administers the estates of [[place-tzomalchalix|the Sacred Foundation]] at [[place-kultaqan|Kul'taq'an]], on which the Q'emul Tq'an's household and the pilgrims' hostels subsist, and the hostels and the fields that feed them owe nothing to the city's lords.
 
 ## Background
 
-She was a reckoner of tribute in a temple of the agricultural branch before she came to the precinct, and she runs its estates as she ran its storehouses: by the count. For the conclave of 722 she is raising new hostels on the lower slopes, and the wards of Kul'taq'an are called out by turns to carry stone for them. The Ts'enmah of the city, [[being-tshlishtmtsl|Toshel Ishtem Ts'ultel]], holds the wards and their levies, and every turn of stone-carrying the precinct calls is a turn his wards do not work his own fields.
+She was a reckoner of tribute in a temple of the agricultural branch before she came to the precinct, and she runs its estates as she ran its storehouses: by the count. For the conclave of 642 she is raising new hostels on the lower slopes, and the wards of Kul'taq'an are called out by turns to carry stone for them. The Ts'enmah of the city, [[being-tshlishtmtsl|Toshel Ishtem Ts'ultel]], holds the wards and their levies, and every turn of stone-carrying the precinct calls is a turn his wards do not work his own fields.
 
 ## Psyche
 

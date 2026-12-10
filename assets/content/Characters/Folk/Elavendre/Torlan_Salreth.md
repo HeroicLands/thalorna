@@ -42,5 +42,5 @@ Torlan Salreth was a charcoal-burner's son of [[place-elanmere|Elanmere]] who we
 :::secret {title="The first night"}
 On the first night after the band robbed the envoy, Torlan stepped away from the band's fire in the Hunter's Ring and was taken. The next dusk he walked back to the keepers' lodge in his own red-patched cloak and called [[being-norvenhalren|Norven Halren]] by name through the door. The hunter wears him still.
 
-He was taken in the last days of 719, one night before [[being-astherenwrdn|Ástheren]] died.
+He was taken in the last days of 639, one night before [[being-astherenwrdn|Ástheren]] died.
 :::

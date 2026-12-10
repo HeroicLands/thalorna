@@ -3,7 +3,7 @@ shortcode: fuzoretired
 name: {full: Fuzo, en: [Fuzo the Retired Emperor, The Retired Emperor of Jenchai, Calm Dragon]}
 type: being
 subType: npc
-description: "The father of Emperor Weileng, who abdicated in 712 AF as the price of the peace and took the vow name Fuzo, and whose household in Lengwou is a cost the court cannot meet."
+description: "The father of Emperor Weileng, who abdicated in 632 AF as the price of the peace and took the vow name Fuzo, and whose household in Lengwou is a cost the court cannot meet."
 tags: []
 data:
   icon: icon-person
@@ -396,15 +396,15 @@ Fuzo is a 54-year-old man who stands 5'9" tall and is of light build. He has gol
 
 # Dossier {#dossier}
 
-Fuzo (Calm Dragon) was Emperor of [[affiliation-jenchaiempr|Jenchai Empire]] until he abdicated in 712 AF, the price of the peace that ended the [[lore-empseatwar|War of the Empty Seat]]. He took vows and a new name, and the old name is not used. He keeps a household in [[place-lengwou|Lengwou]], below the palace where his son [[being-weilengjnch|Weileng]] reigns. The Dauzhwo resent a retired Son of Heaven who eats while the throne goes short.
+Fuzo (Calm Dragon) was Emperor of [[affiliation-jenchaiempr|Jenchai Empire]] until he abdicated in 632 AF, the price of the peace that ended the [[lore-empseatwar|War of the Empty Seat]]. He took vows and a new name, and the old name is not used. He keeps a household in [[place-lengwou|Lengwou]], below the palace where his son [[being-weilengjnch|Weileng]] reigns. The Dauzhwo resent a retired Son of Heaven who eats while the throne goes short.
 
 ## Background
 
-**The reign.** Born in the palace above Lengwou, he came to the throne young and held it for decades. In 693 AF he conferred the office of Teng Ja on [[being-henwohojujai|Hojujai Henwo]], and the houses kept the peace for sixteen years.
+**The reign.** Born in the palace above Lengwou, he came to the throne young and held it for decades. In 613 AF he conferred the office of Teng Ja on [[being-henwohojujai|Hojujai Henwo]], and the houses kept the peace for sixteen years.
 
-**The abdication.** In 712 AF the lords made a Son of Heaven step down to pay for their quarrel, and the Nine count that their own sin. Fuzo is the evidence. He took his vows that year and left the throne to his eleven-year-old son.
+**The abdication.** In 632 AF the lords made a Son of Heaven step down to pay for their quarrel, and the Nine count that their own sin. Fuzo is the evidence. He took his vows that year and left the throne to his eleven-year-old son.
 
-**The household.** Attendants, scribes, cooks and a small guard who do not answer to the court live in it, at part of the 9,000 bales the court spends against the 4,100 it received in 719 AF.
+**The household.** Attendants, scribes, cooks and a small guard who do not answer to the court live in it, at part of the 9,000 bales the court spends against the 4,100 it received in 639 AF.
 
 :::secret {title="The household's unpaid bills"}
 The household owes the rice factor in Lengwou for months of deliveries, and it hides the bills from the Dauzhwo. If the factor stops delivering or talks, every lord learns that the court's poverty has reached the Retired Emperor's table.

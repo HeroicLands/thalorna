@@ -400,7 +400,7 @@ Muwojai Chaiwo (Mountain Warrior) is the Dauzhwo of the [[affiliation-muwojaidmn
 
 **The offices.** Under his father he held the ferry at [Zuju]{.name data-type="place/settlement"} and then the garrisons of the passes, and learned who comes to the Emperor.
 
-**The succession.** He became Dauzhwo in 695 AF, at thirty-seven. His father left him the patent, the roads, and the [Weiju]{.name data-type="affiliation/lineage"}, who keep the court's strongroom at [Tsaimu]{.name data-type="place/settlement"}.
+**The succession.** He became Dauzhwo in 615 AF, at thirty-seven. His father left him the patent, the roads, and the [Weiju]{.name data-type="affiliation/lineage"}, who keep the court's strongroom at [Tsaimu]{.name data-type="place/settlement"}.
 
 **The war.** He held the passes for the loyalists through the War of the Empty Seat and took the scar on his neck there.
 

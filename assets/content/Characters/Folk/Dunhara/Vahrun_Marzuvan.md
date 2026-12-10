@@ -50,9 +50,9 @@ Thieves are coming south for [[miscgear-crwnvahrun|his iron crown]], because a f
 
 **The lineage.** Vahrun was born into a storm-walking lineage of the _ghuzmogar_ and walked his first storm before he was grown. He rose to ruzhogar of his lineage in middle life, by readings that proved true and a hand that could bring a bolt down where he pointed.
 
-**The Floor.** In the years before about 690 AF he gathered the cults' youngest and boldest on the [[place-palefloor|Pale Floor]] and taught them to call the lightning down on purpose, to a spike and a place, and to read what he held to be the god's mood from where it fell. He took the title of Master of the Tower for the man who could do it.
+**The Floor.** In the years before about 610 AF he gathered the cults' youngest and boldest on the [[place-palefloor|Pale Floor]] and taught them to call the lightning down on purpose, to a spike and a place, and to read what he held to be the god's mood from where it fell. He took the title of Master of the Tower for the man who could do it.
 
-**The denunciation.** About 690, near fifty, he claimed to be a vessel of [[lore-bazhramisdty|Bazhrámish]] without the assent of the gathered elders, and the Council denounced him ([[lore-vahrundenun|The Denunciation of Vahrun Marzuvan]]). The iron torc of a vessel was never given to him, so he wore a crown of his own forging in its place.
+**The denunciation.** About 610, near fifty, he claimed to be a vessel of [[lore-bazhramisdty|Bazhrámish]] without the assent of the gathered elders, and the Council denounced him ([[lore-vahrundenun|The Denunciation of Vahrun Marzuvan]]). The iron torc of a vessel was never given to him, so he wore a crown of his own forging in its place.
 
 **The storm.** Soon after, a great storm came up out of a clear sky, and Vahrun climbed to the gallery of the [[place-twrlghtnmrkd|Tower of the Lightning-Marked]] alone. The bolt took the tower and the storm did not leave with it. In the morning he was gone, with no body, no ash and no crown.
 

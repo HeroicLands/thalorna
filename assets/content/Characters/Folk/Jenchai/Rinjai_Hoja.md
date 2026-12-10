@@ -396,7 +396,7 @@ Rinjai Hoja (Fire Blade) is the Dauzhwo of the [[affiliation-rinjaidmn|Rinjai Do
 
 ## Background
 
-**The formation.** He was born at [[place-rinwu|Rinwu]] in 690 AF and raised among hulls, and went to sea as a boy.
+**The formation.** He was born at [[place-rinwu|Rinwu]] in 610 AF and raised among hulls, and went to sea as a boy.
 
 **The captain.** He commanded raiding ships on Tantsou's southern coast before he held the mountain, and the captains who followed him then are his retainers now.
 

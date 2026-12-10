@@ -50,7 +50,7 @@ Ne' Ts'alam Ish'bal is the Keeper of the Traveler Rolls of [[affiliation-chumish
 
 ## Background
 
-She was a shrine keeper's daughter and a shrine keeper before the branch brought her to the rolls, and she has made them the richest source of income the road priests have. With the conclave of 722 coming, every envoy on the plateau wants to know who has been traveling to whom, and she has more buyers than she has rolls. She has also noticed that letters near the dispatch halls reach their shrines late.
+She was a shrine keeper's daughter and a shrine keeper before the branch brought her to the rolls, and she has made them the richest source of income the road priests have. With the conclave of 642 coming, every envoy on the plateau wants to know who has been traveling to whom, and she has more buyers than she has rolls. She has also noticed that letters near the dispatch halls reach their shrines late.
 
 ## Psyche
 

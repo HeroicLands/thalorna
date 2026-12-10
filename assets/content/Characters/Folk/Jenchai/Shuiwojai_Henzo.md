@@ -401,9 +401,9 @@ Shuiwojai Henzo (Tiger Lord) is the Dauzhwo of the [[affiliation-shuiwojaidmn|Sh
 
 **The formation.** He was born at [[place-hawu|Hawu]], and grew up in the granary and the yards, where he learned salt, ships and what a creditor can ask.
 
-**The mountain.** He became Dauzhwo in 700 AF, at twenty-eight, and built the largest fleet of the eight houses.
+**The mountain.** He became Dauzhwo in 620 AF, at twenty-eight, and built the largest fleet of the eight houses.
 
-**The quarrel of 709.** He stood with Wojai against conferring the office on a regency, and the War of the Empty Seat followed.
+**The quarrel of 629.** He stood with Wojai against conferring the office on a regency, and the War of the Empty Seat followed.
 
 **The silver.** For three years his silver has covered the shortfall in the court's budget, and the court is in his debt.
 

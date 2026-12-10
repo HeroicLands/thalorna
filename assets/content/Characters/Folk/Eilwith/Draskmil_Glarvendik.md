@@ -3,7 +3,7 @@ shortcode: draskmilglrv
 name: {full: Draskmil Glarvendik, en: [Jarl Draskmil, The Jarl of Drasknes]}
 type: being
 subType: npc
-description: "Jarl of Drasknes, the one harbor of the Nordfells, who swore the cattle pact with the jarl of Vuldstead in 718, lost his coasting trade to the inlet pact in 719, and has called for the High Jarl's seat to be put to the jarls."
+description: "Jarl of Drasknes, the one harbor of the Nordfells, who swore the cattle pact with the jarl of Vuldstead in 638, lost his coasting trade to the inlet pact in 639, and has called for the High Jarl's seat to be put to the jarls."
 tags: []
 data:
   icon: icon-person
@@ -47,7 +47,7 @@ Draskmil Glarvendik is a 39-year-old man of 5'10" and medium build, with fair, w
 
 Draskmil Glarvendik is the jarl of [[place-drasknes|Drasknes]], the one harbor of [[place-nordfells|the Nordfells]], on Stormveld's northern coast. His hall lives on the free coasters who put in there rather than at [[place-stormveil|Stormveil]], from Ondareth, from Nordheim and from the fells' own inlets, and he takes his toll from them and asks them nothing else.
 
-In 718 he swore the cattle pact with [[being-vrithorvmrvd|Vrithorv Marvidrok]] of Vuldstead, and raided a forest tribe beside him. In the autumn of 719 Vrithorv swore a second pact, with the High Jarl, [[being-ulthorvhrnd|Ulthorv Hrindaruk]], to close the northern inlets to the coasters, and no coaster has put in at Drasknes since. Draskmil has called for the High Jarl's seat to be put to the jarls at the Midsomar moot. His charge is that Ulthorv has made the High Jarl's household his son's.
+In 638 he swore the cattle pact with [[being-vrithorvmrvd|Vrithorv Marvidrok]] of Vuldstead, and raided a forest tribe beside him. In the autumn of 639 Vrithorv swore a second pact, with the High Jarl, [[being-ulthorvhrnd|Ulthorv Hrindaruk]], to close the northern inlets to the coasters, and no coaster has put in at Drasknes since. Draskmil has called for the High Jarl's seat to be put to the jarls at the Midsomar moot. His charge is that Ulthorv has made the High Jarl's household his son's.
 
 ## Psyche
 

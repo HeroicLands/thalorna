@@ -3,7 +3,7 @@ shortcode: davrimhssk
 name: {full: Davrim Hessek, en: [The Reeve of the Valleys]}
 type: being
 subType: npc
-description: "Reeve of the Vardain Valleys, a factor of Vargeit carried up from the plain as a child in 660 and speaks for the free Vardain at the Weighing Yard below Vorgald's Gate."
+description: "Reeve of the Vardain Valleys, a factor of Vargeit carried up from the plain as a child in 580 and speaks for the free Vardain at the Weighing Yard below Vorgald's Gate."
 tags: []
 data:
   icon: icon-person
@@ -40,9 +40,9 @@ Davrim Hessek is a 64-year-old man of 5'9" and medium build, with fair, weathere
 
 **Age 64. Reeve of the Valleys. Wants every Vardain who reaches the passes taken in, and the valleys to come through the winter with all of them.**
 
-Davrim was a child of five when the Nordmen took the plain in 660, and his mother carried him up over [[place-sunderfells|the Sùndòrfells]] to [[place-vardainvalleys|the valleys]]. He grew up in a factor family of [[place-vargate|Vargeit]], and has traded Khazari work to the caravans from [[place-ashford|Ashford]] and [[place-greywater|Greiwater]] all his life. At the autumn tally of 716 the elders of the nine settlements chose him Reeve of the Valleys, to speak for them at the Weighing Yard and to answer to the Speaker at the Gate, [[being-valdantnvgrz|Valdan Tanv-guráz]].
+Davrim was a child of five when the Nordmen took the plain in 580, and his mother carried him up over [[place-sunderfells|the Sùndòrfells]] to [[place-vardainvalleys|the valleys]]. He grew up in a factor family of [[place-vargate|Vargeit]], and has traded Khazari work to the caravans from [[place-ashford|Ashford]] and [[place-greywater|Greiwater]] all his life. At the autumn tally of 636 the elders of the nine settlements chose him Reeve of the Valleys, to speak for them at the Weighing Yard and to answer to the Speaker at the Gate, [[being-valdantnvgrz|Valdan Tanv-guráz]].
 
-At the autumn tally of 719 the Speaker asked him how many more mouths the granaries would carry through a snowbound winter, because people still come over the passes from the thrall-fields. Davrim gave him a number.
+At the autumn tally of 639 the Speaker asked him how many more mouths the granaries would carry through a snowbound winter, because people still come over the passes from the thrall-fields. Davrim gave him a number.
 
 ## Psyche
 

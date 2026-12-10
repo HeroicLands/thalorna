@@ -406,7 +406,7 @@ Wojai Doja, called Great Blade, is the Dauzhwo of the [[affiliation-wojaidmn|Woj
 
 **The harbor.** Doja has spent his life learning what each cargo, berth and toll is worth. The [Woju]{.name data-type="affiliation/lineage"} keep the roll of every mooring, and he reads it himself.
 
-**The war.** In 709 AF, in his middle forties, he joined [[affiliation-shuiwojaidmn|Shuiwojai Domain]] in pressing the court not to confer the office of Teng Ja on a regency, and he stood against the loyalists through the three years that followed. Since the peace he has kept Wojai out of both blocs.
+**The war.** In 629 AF, in his middle forties, he joined [[affiliation-shuiwojaidmn|Shuiwojai Domain]] in pressing the court not to confer the office of Teng Ja on a regency, and he stood against the loyalists through the three years that followed. Since the peace he has kept Wojai out of both blocs.
 
 **The bell.** The court pawned the bronze bell of the [Dawn Rite]{.name data-type="lore/custom"} to a merchant house of Yuwu. Doja can redeem it himself, and he is choosing which house to let do it.
 

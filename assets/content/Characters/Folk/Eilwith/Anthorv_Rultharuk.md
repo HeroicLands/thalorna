@@ -42,7 +42,7 @@ Anthorv Rultharuk is a 41-year-old man of 5'9" and light build, with tanned, lea
 
 Anthorv Rultharuk leads the men of the forest-edge district under [[place-vuldstead|Vuldstead]] to the muster and speaks for them at the jarl's moot, by their continued consent. His clan has kept the steadings nearest the [[place-pshtrwldrns|Peshtar forest]] since the taking, and he knows the forest edge as a hunter knows it.
 
-His men did most of the fighting in the cattle raid of 718, and since the tribe's answer burned the High Jarl's steadings in the Nordfells, they have stood to arms on the forest edge through every season. He has asked the jarl, [[being-vrithorvmrvd|Vrithorv Marvidrok]], how long the district must keep the watch for cattle the hall has already eaten.
+His men did most of the fighting in the cattle raid of 638, and since the tribe's answer burned the High Jarl's steadings in the Nordfells, they have stood to arms on the forest edge through every season. He has asked the jarl, [[being-vrithorvmrvd|Vrithorv Marvidrok]], how long the district must keep the watch for cattle the hall has already eaten.
 
 ## Psyche
 
