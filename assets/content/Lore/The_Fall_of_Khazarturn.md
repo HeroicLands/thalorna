@@ -348,7 +348,7 @@ What drove him, never offered, defended or disputed. Where the [[miscgear-second
 from, nothing whatever.
 
 Which produces the strange shape of what the world knows: vivid, lyrical, minutely detailed descriptions
-of a city nobody alive has seen, and almost nothing about the atrocity that ended it. The beauty survived
+of a city no living human has seen, and almost nothing about the atrocity that ended it. The beauty survived
 the telling. The crime was edited out of it by the only people who could have told it—and they have
 never explained that either.
 

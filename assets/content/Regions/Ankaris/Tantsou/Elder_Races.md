@@ -81,7 +81,7 @@ The Elder peoples mostly fight for the empire on their own ground. In a great wa
 
 ## Marriage
 
-Marriages between humans and the Elder peoples are rare and almost always political, made to seal a peace or bind a house to an enclave. A Senalian match is sought to bring Senalian counsel into a human household, and the match is a bond of households only. A Khazárian match is rarer still and usually made for access to Khazárian ore or skill, and the gap between the two peoples' ways of life strains it from the first day. No such marriage has children: the Senali and the Khazari are different kinds from humans, and no half-Senalo or half-Khazár exists.
+Marriages between humans and the Elder peoples are rare and almost always political, made to seal a peace or bind a house to an enclave. A Senalian match is sought to bring Senalian counsel into a human household, and the match is a bond of households only: the Senalo stays in the forest, and the counsel comes to the household by visit and by letter. A Khazárian match is rarer still and usually made for access to Khazárian ore or skill, and the gap between the two peoples' ways of life strains it from the first day. No such marriage has children: the Senali and the Khazari are different kinds from humans, and no half-Senalo or half-Khazár exists.
 
 ## The Elder Dead
 

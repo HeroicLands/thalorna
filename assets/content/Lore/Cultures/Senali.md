@@ -11,7 +11,7 @@ data:
     - {name: "luuro", definition: "Sing", common: true}
     - {name: "nuuva", definition: "Starlight", common: true}
     - {name: "senalo", definition: "One of the Senali", common: true}
-    - {name: "Senali", definition: "The Firstborn; the people"}
+    - {name: "Senali", definition: "The people, by their own name"}
     - {name: "Senalian", definition: "Of or belonging to the Senali"}
     - name: "Ansorun"
       definition: "One who keeps the long watch: a priest of Aulveira's faith, entrusted with the rites, the care of the faithful and the stewardship of sacred places, every Ansorun equal in standing; the Faith of Bjart takes the same structure"
@@ -74,7 +74,7 @@ data:
     - name: "tirvali"
       definition: "The long road, and the title of The Long Road, the funny story the Senali who hold office in Tantsou tell the newest of them on the evening she is first entered on an imperial roll"
     - name: "veldikko"
-      definition: "The starlight-hand, the Senali script; built from veldi (writing, the written hand) and -kko (a gathering of it)"
+      definition: "The written hand, the Senali script; built from veldi (writing, the written hand) and -kko (a gathering of it)"
     - name: "vyerka"
       definition: "An outlaw: one the keeper or lord of an enclave drives out, given no standing or shelter by it"
   appearanceProfile:
@@ -91,33 +91,39 @@ data:
     nose: {straight: 6, narrow: 3, aquiline: 1}
     brow: {arched: 5, straight: 3, thin: 2}
     mouth: {thin: 4, full: 3, small: 2}
-    height: {female: {min: 5' 9", max: 6' 6"}, male: {min: 6' 0", max: 6' 9"}}
+    height: {female: {min: 4' 11", max: 5' 8"}, male: {min: 5' 2", max: 5' 11"}}
   english: {demonym: "Senali", reading: "seh-NAH-lee", adjective: "Senalian", plural: "Senali"}
 ---
 
-The Senali are the Firstborn, the eldest of the speaking peoples, and they carry themselves as a people who were old before there was anyone to be old beside. They came to [[place-worldthlrn|Thalorna]] from a prior realm roughly eight thousand years ago, and of that realm they tell outsiders nothing. Fewer than one in ten thousand of the world's people is a Senalo, so for nearly everyone the Senali are a rumor: a grandmother's story of a figure at the edge of a forest at twilight. They are real, and they have no interest in being found.
+Every Senalo lives inside a forest that is half of the Senalo. The grove, a single web of root and fungus under an old wood, bears the Senali, holds them, and lets them go only so far and for so long; a Senalo away from it too long sickens and dies, and a grove that is felled takes its people with it. Everything else about the Senali follows from that bond: why they keep no cities of their own, why they are born so rarely, why the young are the only ones humans meet, and why no dead thing walks where they live.
 
-This note is about how the Senali orient themselves toward the world and toward the younger peoples in it. Most of what is known comes from the few human peoples who live near them, and from what the Senali have chosen to let stand as legend.
+By their own account they are the eldest of the speaking peoples, and they came to [[place-worldthlrn|Thalorna]] from a prior realm roughly eight thousand years ago, of which they tell outsiders nothing. Fewer than one in ten thousand of the world's people is a Senalo, so for nearly everyone the Senali are a rumor: a figure at the edge of an old wood, a path that was not there the day before. They are real, and they stay where they are because they cannot stay away for long.
 
-## The Firstborn
+This note is about how the Senali live, and how they orient themselves toward the world and the younger peoples in it. Most of what is known comes from the few human peoples who live near them, and from what the Senali have chosen to let stand as legend.
 
-The Senali call themselves Senali; one of them is a Senalo, and the adjective is Senalian. Humans know them by older names as well: the Elder Folk, the Star-Kindled, the Twilight People. A Senalo carries a given name and a lineage name, the name of the hearth that keeps it, and is called by the whole given name always. An epithet is added after it and never replaces it.
+## Names and the First Claim
 
-They hold that they were the first of the speaking peoples to walk Thalorna, and the claim has no rival. For a time they shared the continents only with the creatures and spirits that humans later called fae, and with scattered human bands who lived without cities, letters or settled tongues. The Senali call this their [Age of Stars]{.name data-type="lore/history"}. They remember it in song and describe it to no one.
+The Senali call themselves Senali; one of them is a Senalo, and the adjective is Senalian. Humans know them by older names as well: the Elder Folk, and the Firstborn, a name taken from the Senali's own claim to have come first. A Senalo carries a given name and a lineage name, the name of the hearth that keeps it, and is called by the whole given name always. An epithet is added after it and never replaces it.
+
+They hold that they were the first of the speaking peoples to walk Thalorna. The claim is theirs: humans were already on the continents when they came, and the people they call the Earlier Strangers were older still. By their account, for a time they shared the continents only with the creatures and spirits that humans later called fae, and with scattered human bands who lived without cities, letters or settled tongues. The Senali call this their [Age of Stars]{.name data-type="lore/history"}. They remember it in song and describe it to no one.
 
 The date of their arrival, about 7500 BF, is held no more closely than a century, and the Senali hold it least closely of all, because they do not share their reckoning of years with outsiders. Where they made landfall is not recorded.
 
-## Forest and Starlight
+## A People and a Grove
 
-The Senali are tall, slender and very long-lived, so long-lived that a generation, as humans mean the word, has no meaning for them. Humans find their beauty unsettling rather than attractive: too perfect, too still, too aware. Their kinship with the living world runs deeper than any human tradition of the groves. It is nearer to family than to worship, and the forests they inhabit answer it. Paths appear and vanish, distances shift, and the light changes in ways the angle of the sun does not explain.
+A Senalo is slight, light in the bone and narrow in the hand, of a height with a human or a little under. The skin has a grain: a faint pattern under it like bark or the pale threads of a fungus, plainest at the wrist, the temple and the throat. The pattern is the grove's. Each enclave is a people and its forest together, one living thing in two kinds, and the web of root and fungus that runs under the whole wood, the grove-body, runs into the Senali as well. The forests they live in behave in ways humans read as enchantment: paths close behind a traveler, distances lie, and the light moves under the canopy. The network does it, growing ways and closing them and herding whoever walks in it, and the Senali steer it.
 
-Their arts are not sorted into schools or set down in texts. The power is woven into their nature and cannot be separated from their songs, their craft and their relationship with the living world. The [[affiliation-ordoarcanis|Thordimalon]] has tried at various points to study and classify it and has failed completely. The Senali find these attempts somewhere between amusing and insulting.
+A Senalo lives for thousands of years while the grove lives, and away from it sickens and dies. The bond tightens with age. The young can travel for years at a stretch; by a thousand years a Senalo can be away for a season; past about two thousand a Senalo goes no further than the grove's edge, and the oldest do not go to the edge at all. A Senalo in long service abroad, as some scholars in Tantsou's halls are, plants a cutting beside the place of service; it slows the pull without stopping it, so the Senalo still goes home between spells of service, none past about two thousand years takes such service, and if the cutting dies the pull returns at once. [[lore-flksenali#the-pull|Senali Folk]] sets out the pull, its stages and the cuttings a traveler carries to ease it.
+
+Their arts are not sorted into schools or set down in texts. The power is woven into their nature and cannot be separated from their songs, their craft and the grove. The [[affiliation-ordoarcanis|Thordimalon]] has tried at various points to study and classify it and has failed completely, since its own workings fall silent inside a grove. The Senali find these attempts somewhere between amusing and insulting.
 
 ## A People Who Sing
 
-The Senali build rarely, and rarely in stone, and never with the [[lore-flkkhazar|Khazár Folk]]'s passion for it. Oriented toward the forest and living things, they prefer to craft or to grow their architecture in accordance with nature, and what they make they sing. They can raise fine stone buildings when they must. In the song [[lore-seventowers|The Seven Towers]] they say that they do not build, and that the forest builds itself; the same song records their highest measure of praise, that nothing is said more highly of a work than that it left them standing a long while in silence.
+The Senali build rarely, and rarely in stone, and never with the [[lore-flkkhazar|Khazár Folk]]'s passion for it. A people that cannot leave its forest grows what it lives in: dwellings worked into living trees, water-courts, tended ground. They can raise fine stone buildings when they must. In the song [[lore-seventowers|The Seven Towers]] they say that they do not build, and that the forest builds itself; the same song records their highest measure of praise, that nothing is said more highly of a work than that it left them standing a long while in silence.
 
 The song is a Senalian elegy for a city of light cut into a cliff, with its halls, its water and its birds, and for the night a horde came up the valley. It never names the city or the people who made it, and it breaks off at the word that would name the renegade. The Senali have neither confirmed the bards' reading of it nor corrected it.
+
+A Senalo forgets nothing, across a life of thousands of years, and the songs are how the Senali bear it. A memory set into a song, sung whole and given to a second mouth to hold, can be left alone, and an enclave keeps its heaviest memories in its oldest songs. What humans took from them as the practice of keeping lore is, among the Senali, the management of memory. Humans can forget, and now and then a Senalo asks a human to keep a memory too heavy to carry.
 
 The same habit shows in the language. Their words for the world are words for particular moments and places: the first thaw, the still hour, the long dusk, the split log, the lifted stone. The [[skill-senalilng|Senali language]] and its [[skill-senalilng#lexicon|lexicon]] hold the whole word-hoard.
 
@@ -136,19 +142,39 @@ The Senali keep their songs in mouths, and the few that have reached human hands
 
 ## Where They Live
 
-The Senali live in enclaves: hidden communities in deep forests, mist-filled valleys and island sanctuaries, placed far from human settlement and shown on no human map. An enclave is a place, never a city, where the boundary between the natural world and something older grows thin, where the trees are impossibly ancient and the water impossibly clear.
+The Senali live in enclaves, and an enclave is a grove and its people: an old forest, awake, far from human settlement, and a forest that does not let a stranger leave by the way he came. The Senali keep no cities of their own. The trees are older than the land around them suggests, the water runs clear through the roots, and the wood attends to every step a visitor takes.
 
-Walls and armies do not protect an enclave. The land does. A path that leads to one uninvited leads somewhere else, and a traveler who approaches without welcome walks in circles, loses track of time, or is overcome by the conviction that turning back is right. None of this is hostile. The Senali have no interest in harming lost travelers, and the protection is absolute all the same.
+Walls and armies do not protect an enclave. The forest does. A path that leads to one uninvited leads somewhere else, because the network closes it and opens another, and a traveler who approaches without welcome walks in circles, loses track of time, or comes out at the edge again without having seen anyone. None of this is hostile. The Senali have no interest in harming lost travelers, and a grove they steer turns a stranger out unhurt.
 
-Human scholars have confirmed perhaps a dozen enclaves, in the forests of [[place-elavendre|Élavendre]], in [[place-hallowwood|Seirasto]] of [[place-eilwith|Eilwìth]], in the deep woods of [[place-vrystwald|Vristwald]] and in remote corners of other continents. There are certainly more. The ones humans know are probably the ones the Senali consider least important.
+Inside a grove two rules hold for everyone. Workings that are not the Senali's own do not take hold there: a mage's working does not start, with no misfire and no backlash, only silence, so the Thordimalon can neither work nor police anyone past the edge. And the dead cannot enter: no walking dead crosses the edge, and no corpse laid inside rises. Both rules make a grove coveted ground, and [[lore-flksenali#inside-a-grove|Senali Folk]] gives what follows from them.
 
-Not every enclave endures. [[place-haulonna|Thalmdal]] (Haulonna), deep in the interior of the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], was destroyed by a tereb necromancer in the service of [[lore-nahilddty|Nahild]], and the spirits of its people are held captive. The Senali call this an open wound, and they have not forgotten it. In Seirasto it is sung as [[lore-lamenthaulonna|the Lament of Haulonna]] whenever word comes down from the north, and each of the five dead it calls is answered with the same lines: [The call goes north over the water./.The call goes north, and no one turns.]{.verse}
+A grove grows new ground slowly, over centuries, and a Senali child is born only on new ground. Cutting a grove cuts its people's future, and a grove cut back far enough loses the Senali bound to it, the old first. Wherever Senali live far from their kin, someone once carried a cutting there and planted it in time, and the cutting grew into a grove of its own.
+
+Human scholars have confirmed perhaps a dozen enclaves, in the forests of [[place-elavendre|Élavendre]], in [[place-hallowwood|Seirasto]] of [[place-eilwith|Eilwìth]], in the deep woods of [[place-vrystwald|Vristwald]] and in remote corners of other continents. There are certainly more. A grove that does not want to be found turns its visitors out at its edge.
+
+Not every grove keeps its people. An abandoned grove still works, and it fades: the dead still cannot enter it, its paths still move without anyone to steer them, and its edge creeps inward year by year. It is the one kind of grove a human can enter without asking, and humans go into them for the shelter they give. Why a grove was abandoned is seldom known outside it, and the Senali confirm no account of one.
+
+Not every grove endures. [[place-haulonna|Thalmdal]] (Haulonna), deep in the interior of the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], was destroyed by a tereb necromancer in the service of [[lore-nahilddty|Nahild]], and the spirits of its people are held captive. The Senali call this an open wound, and they have not forgotten it. In Seirasto it is sung as [[lore-lamenthaulonna|the Lament of Haulonna]] whenever word comes down from the north, and each of the five dead it calls is answered with the same lines: [The call goes north over the water./.The call goes north, and no one turns.]{.verse}
+
+## A Life in the Grove
+
+A Senalo is born on new ground. A grove takes centuries to grow it, so a child is the event of a century in an enclave, and the child belongs to a hearth, the lineage whose name it carries after its given name. Every voice of the hearths raises an enclave's keeper, and raises lords for things done, and the hearths gather at the heart of the wood to decide.
+
+The work of every day is the grove's. The Senali tend it as gardeners tend a garden that is also their body: they watch the water, find the failing tree, mend the ground after a storm, and steer the paths at the edge. At Aelirosse the Oak-Wardens teach their pupils to tend a grove, sit at a sickbed, read a dream and keep a silence, and the same four tasks fill much of a Senali day.
+
+The young go out. In their first centuries they are the envoys, the carriers of cuttings and the Senali humans meet; they walk the roads with a cutting in a box of the grove's earth, plant new ground where they can, and come home to recover. As the years pass the grove grows further into them, their journeys shorten, and they move inward. The old sit at the heart, hold the songs and decide, and every enclave carries a standing quarrel between those who know the world outside and those who rule.
+
+A Senalo who dies is laid in the grove's earth and a tree is planted over the place, and the grove takes the body. The dead of a grove stay in it. A Senalo who dies abroad is carried home if anyone can carry the body. The worst fate a Senalo can meet is to be barred from the grove for good: an outlaw, _vyerka_, driven out by the lord, loses the grove and in time the life it holds.
+
+No two groves answer these things alike. Groves keep old feuds, quarrel over new ground and over who should reclaim a grove its people left. Some trade and teach, as the groves of Élavendre do; some treat every human as an axe; and some Senali live abroad by choice and pay for it in years.
 
 ## Restraint
 
 The Senali bear humanity no hostility and take no interest in human politics, wars, religions and commerce, which they regard as the concerns of a younger people working through problems the Senali settled or abandoned long ago. Folk say the Senali do not recognize human political structures, and the saying stands as a belief. The Senali have kings, queens and lords of their own, who do not work as human ones do. To ask a Senalo to take sides in a human quarrel is to ask a grandparent to adjudicate between toddlers. The Senali might do it, but they would rather not.
 
-This disengagement is older than any human memory of it. When they came to Thalorna, humans were already here, and the Senali chose then to let that younger people find its own way, neither shepherding its rise nor opposing it. That choice is the custom of guest-right, and [[lore-ellevirsa|Guest-Right]], the song cut at Sirmenne, gives it as the saying the first council in the valley agreed to: [Nobody asked us in./.Nobody turned us out./What was done for us, we do./.What was not done to us, we do not do.]{.verse} Individual Senali do occasionally meet individual humans: a traveler is given shelter, a scholar a cryptic answer, a lost child is guided home. These meetings are rare, unpredictable and always on the Senali's terms, and the Senali let the legends that follow them stand.
+This disengagement is older than any human memory of it. When they came to Thalorna, humans were already here, and the Senali chose then to let that younger people find its own way, neither shepherding its rise nor opposing it. That choice is the custom of guest-right, and [[lore-ellevirsa|Guest-Right]], the song cut at Sirmenne, gives it as the saying the first council in the valley agreed to: [Nobody asked us in./.Nobody turned us out./What was done for us, we do./.What was not done to us, we do not do.]{.verse} Individual Senali do occasionally meet individual humans: a traveler is given shelter, a scholar a cryptic answer, a lost child is guided home. These meetings are rare, unpredictable and always on the Senali's terms, and the Senalo is nearly always one of the young. The Senali let the legends that follow them stand.
+
+Restraint has a practical side. Humans hold the axe, the fire and the roads, and a grove cannot move out of their way. The Senali need humans to carry, to defend new ground and above all to leave the groves uncut; humans need timber and land, and covet ground where their dead cannot rise.
 
 Restraint did not keep humanity from learning. Humans watched the Senali and took what they saw, and [[lore-longnhrtnc|the Long Inheritance]] is the name for that. An Oak-Pupil of Aelirosse learns how to stand toward it from [[lore-saunari|the Oak-Warden's Sayings]]: [.There is a human child at the edge of the grove, watching us./.Teach her nothing. She learns anyway. See that what she learns is true.]{.verse} Its Senalian channel is the immaterial one: song and the forms of poetry, the practice of keeping lore rather than merely remembering it, healing, and the idea that magic can be studied and answers to discipline rather than only to accident and terror. Whether any Senalo ever said so to a human is the point in dispute. The evidence is resemblance, a mode of thought and a shape of practice, and resemblance proves nothing. [[affiliation-bardicolgs|The Bardic Colleges]] concede the debt freely, and the people who believe it most readily are those who have met a Senalo.
 
@@ -156,7 +182,7 @@ Beyond the general policy, individual Senali act as they see fit. A student who 
 
 ## The Numinous
 
-The Senali do not set magic apart from the natural, and their dealings with the world are not divided into the magical and the ordinary. They are of the numinous, and it is closed to humans except at its outer fringe. [[lore-flksenali#the-numinous|Senali Folk]] describes what it takes in.
+The Senali do not set magic apart from the natural, and their dealings with the world are not divided into the magical and the ordinary. They are of the numinous, and they sense it through the grove: inside, the whole state of the forest at once; outside, less with every mile. It is closed to humans except at its outer fringe, because a human has no grove. [[lore-flksenali#the-numinous|Senali Folk]] describes what it takes in.
 
 ## Those Who Carry
 
@@ -180,7 +206,7 @@ Elsewhere the welcome is thinner, and each place is its own case.
 
 On Eilwìth the Senali of the [[place-hallowwood|Seirasto]] tolerate embassies from [[affiliation-kingdmdnvr|Dúnavarre]], welcome Élavendre and receive the Áelendan above all. After the break they held the whole island under a Senali king, together with the Khazari, until he was killed at [[place-threesisters|the Three Sisters]]. His praise-song, [[lore-onewhostays|The Praise of the One Who Stays]], closes every deed it counts on the same line, [He stays. We stay.]{.verse}, and it is sung today in the valleys beneath [[place-vorgald|Vorgald]] by [[lore-vardain|the Vardain]], since Seirasto does not sing it. The Khazari keep to the mountains. Enclaves are also known in Vristwald.
 
-In the [[affiliation-tantsouempr|Empire of Tantsou]] the Senali keep a formal contact with the imperial court that exists nowhere else, and outside observers take it to rest on coercion or obligation rather than affinity. The Senali of Tantsou are a case of their own. The empire files them in its caste order by function: scholars among them are Tanchei advisers, and a very few are nobility. The Senali accept the arrangement pragmatically, keep their own self-understanding inside their enclaves, and go on with their work. The Senali are among the Elder peoples who first raised [[place-tantsouwall|the Palewall]]. On the evening a new Senali scholar is entered on a hall's roll, the eldest Senalo present tells the newest [[lore-longroad|The Long Road]], the story of a scholar whose four-syllable name a clerk cut to the roll's three cells, and the line it is told for is her answer to the clerk: "Then you have registered a road." Nobody outside knows how it began, and the Senali will not say.
+In the [[affiliation-tantsouempr|Empire of Tantsou]] the Senali keep a formal contact with the imperial court that exists nowhere else, and outside observers take it to rest on coercion or obligation, not affinity. A grove cannot move, and an empire that holds the fire and the roads around it holds the people in it. The Senali of Tantsou are a case of their own. The empire files them in its caste order by function: scholars among them are Tanchei advisers, and a very few are nobility. The Senali accept the arrangement pragmatically, keep their own self-understanding inside their enclaves, and go on with their work. The Senali are among the Elder peoples who first raised [[place-tantsouwall|the Palewall]]. On the evening a new Senali scholar is entered on a hall's roll, the eldest Senalo present tells the newest [[lore-longroad|The Long Road]], the story of a scholar whose four-syllable name a clerk cut to the roll's three cells, and the line it is told for is her answer to the clerk: "Then you have registered a road." Nobody outside knows how it began, and the Senali will not say.
 
 In [[place-kiichchik|Kì'ìch'chik]] the Senali keep three conclaves: [[place-hersellonku|Hersellonku]] in a deep pine forest of the north, [[place-lirnasto|Lirnasto]] in the jungle of the central lowlands and [[place-ilkaivesto|Ilkaivesto]] in a swamp of the south, just north of the wastes. They have little to do with the peoples around them and give their attention to the forest, jungle and swamp they live in. The one standing arrangement is the realm of [[affiliation-kankul|K'ankul]]'s understanding with Lirnasto, by which its people stay out of the conclave's jungle and do not disturb those who live there.
 
@@ -198,7 +224,7 @@ The Senali had met the island's teachers elsewhere, soon after they came to [[pl
 
 :::secret
 
-On [[affiliation-kalihara|Kalihara]], Senalian wayfarers found a human civilization already established on the teachings of an older people who were still in the world. The Kaliharans received them with courtesy and refused them settlement. The Senali have never given a public account of it.
+On [[affiliation-kalihara|Kalihara]], Senalian wayfarers found a human civilization already established on the teachings of an older people who had left the island by then. The Kaliharans received them with courtesy and refused them settlement. The Senali have never given a public account of it.
 
 Earlier and elsewhere, Senalian wayfarers came upon the people their own account calls _Ennosulkas Vennas_, “the Earlier Strangers.” They remember courtesy and the impression that they were found quaint; they have never said where the meeting happened. Senali accounts also say they received works from these strangers, without explaining the receipt or the works' purpose. See [[lore-itharicntc|the meeting with the Earlier Strangers]].
 
@@ -206,33 +232,34 @@ Earlier and elsewhere, Senalian wayfarers came upon the people their own account
 
 ## The Second Elder Race
 
-After the Senali came the Khazari, the Deep Folk, a people unlike them in form and temperament but kindred in spirit. The Senali worked in forest and starlight and the Khazari in stone and flame, and for a time the two lived in concert, under a single accord, and made wonders neither could have made alone.
+After the Senali came the Khazari, the Deep Folk, a people unlike them in body and in what their bodies need. For twenty-eight centuries the two held ground together under [[lore-oldcompact|the Old Compact]], and the Senali side of it is plain. Their groves bear children only on new ground and cannot walk to it, and Khazari parties cut the ways through the mountains, carried cuttings across them and guarded a grove's borders. Together they made works neither could have made alone.
 
 Then the two separated, long before any human city. Apart from one attempt on Eilwìth and the enclaves and holds of Tantsou, they do not speak, they do not trade, and they acknowledge each other only in the most oblique terms. In Tantsou, cut off alike from their kindred across the wider world, the Senali and the Khazari have a bond with each other and are close neighbors; see [[lore-elderraces|Elder Races]]. What broke the accord was [[lore-khazarturn|Khazartúrn]]. In 2427 BF a Senali outlaw took up [[miscgear-secondvoice|the Second Voice]], a relic the Senali knew of and had never thought worth mentioning, because a weapon that commands [[lore-grukarfolk|Grukar]] is a weapon against cities and the Senali keep none. He used it to destroy the greatest city the Khazari ever raised, and thirty thousand died. The Senali hunted him down themselves, took a long time over it, and afterward handed over nothing and explained nothing.
 
-Each people guards the secret for its own reason. The Khazari guard it as their humiliation. The Senali guard it because one of their own did it, and because of what they had failed to say beforehand.
+Each people guards the secret for its own reason. The Khazari guard it as their humiliation. The Senali guard it because one of their own did it, and because of what they had failed to say beforehand. Theirs is an elders' silence, kept by Senali who never left their groves and who remember exactly what they knew, and those who remember disagree whether it should ever be broken, and to whom. The break also cost the Senali their carriers, and without them the groves spread more slowly and began, slowly, to shrink.
 
 On Eilwìth the break was later attempted in earnest. A sub-group of the Senali and a sub-group of the Khazari joined in a single kingdom governing the whole island, before the [[lore-pelwarpepl|Pelwar]] arrived there. When the Senali king was killed at the Three Sisters, the Senali abandoned the field, and the Khazari took it very poorly. Both peoples meet a scholar's question on it with a silence so cold that it is not asked twice.
 
 ## What the Senali Keep Closed
 
-Several things are held entirely inside the Senali and are not supplied here:
+Several things the Senali keep to themselves, and they are not supplied here:
 
 - Where the Senali came from, and whether it is the realm the Khazari left.
 - Their own reckoning of years.
 - The full history of the Senali as a people, which only the Senali know.
-- How they conduct a life, from birth through age and death, what they hold to be good or evil, and what they hold a person owes. The sources that exist describe what the Senali do toward others, not how they live among themselves.
+- What they hold to be good or evil, and what they hold a person owes. The sources that exist describe how the grove shapes a Senali life from birth to burial, and what the Senali do toward others, and say little of what they believe among themselves.
 - Their faith. The folk note's glossary records a Senali word for the open convocation of the faith and a Senali name for [[lore-goddreams|the God of Dreams]], and says nothing more.
 
 ## What Passes Between Peoples
 
 Three groups stand on what the Senali give or withhold. The Áelendan carry their words and receive their songs. The Bardic Colleges sing the songs at three and four removes from any Senalo who sang them. The Thordimalon (the Arcane Order) has an institutional interest in the answer to where magic came from: a tradition that was inherited rather than discovered has a source that might still be consulted.
 
-For a player, the one thing to understand first is that a character does not deal with the Senali. A character deals with the people the Senali trust to carry, and those people carry exactly. The [[doc-senaliadvguide|Senali Adventurer's Guide]] covers what a stranger meets first, what gets a stranger into trouble, and the ways a campaign reaches them.
+For a player, the one thing to understand first is that the wood is the people. A character may meet a young Senalo on the road or at a grove's edge, but the old decide, and what they decide reaches humans through the people the Senali trust to carry, who carry exactly. The [[doc-senaliadvguide|Senali Adventurer's Guide]] covers what a stranger meets first, what gets a stranger into trouble, and the ways a campaign reaches them.
 
 ## See Also {#see-also}
 
-- [[lore-flksenali|Senali Folk]]—their nature, their history and their dealings with humanity
+- [[lore-flksenali|Senali Folk]]—their nature, their groves, their history and their dealings with humanity
+- [[lore-oldcompact|The Old Compact]]—the accord with the Khazari, and what each people needed from it
 - [[lore-senaliarrv|The Coming of the Senali]]—the arrival at about 7500 BF
 - [[lore-longnhrtnc|The Long Inheritance]]—what humanity learned by watching
 - [[lore-aelendnppl|Áelendan People]]—the people who carry

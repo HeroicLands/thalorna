@@ -78,7 +78,7 @@ The Áelendan are a human people of the high interior of [[place-elavendre|Élav
 
 The Áelendan are human and not of the numinous, and they know it. Their descent is Proto-Pelwar: they are the last of a line pushed west camp by camp ahead of [[lore-pelwarmigr|the Pelwar Migration]], and they reckon their people from the night their chiefs died in the far grassland and a herdsman, [Dhargan]{.name data-type="being/npc"}, told the survivors to take the children and the seed and go ([[lore-nelgancross|The Crossing of Nelgan]]). They teach their children that the people were driven, not invited. Every flock in the highlands is held to descend from the lamb that Dhargan's daughter [Nela]{.name data-type="being/npc"} carried over the pass in her coat.
 
-Their closeness to the Senali does not blur the line. The wood was given to them by a people who are older, taller and stiller than they are, and the account they tell of it begins with a man sitting at its edge with his hands open, because a human cannot walk into it as of right.
+Their closeness to the Senali does not blur the line. The wood was given to them by a people who are older and stiller than they are, and the account they tell of it begins with a man sitting at its edge with his hands open, because a human cannot walk into it as of right.
 
 ## The Unchanging {#the-unchanging}
 

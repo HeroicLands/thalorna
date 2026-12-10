@@ -14,7 +14,7 @@ data:
       depth: world
       sources: [lore-flksenali, place-ankrscntnnt]
       summary: >-
-        The Senali reach Thalorna from a prior realm they do not disclose, the first of the Elder Races and the first of the speaking peoples to walk the world. The human bands described in their account live by hunting and gathering, without cities, letters or settled tongues. The Senali observe the human bands and leave them to their own becoming.
+        The Senali reach Thalorna from a prior realm they do not disclose, the first of the Elder Races and, by their own account, the first of the speaking peoples to walk the world. The human bands described in their account live by hunting and gathering, without cities, letters or settled tongues. The Senali observe the human bands and leave them to their own becoming.
       standing: single-source
       names:
         - name: the Age of Stars
@@ -86,4 +86,4 @@ Humans meet the Firstborn in only a few places. In [[place-elavendre|Élavendre]
 : what humanity learned by watching them
 
 [[lore-khazararrv|The Coming of the Khazari]]
-: the second Elder Race, two thousand years later
+: the second Elder Race, some twenty-two centuries later

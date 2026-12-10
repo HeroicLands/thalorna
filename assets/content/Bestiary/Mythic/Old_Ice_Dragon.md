@@ -357,7 +357,7 @@ The ice sheet runs white to every horizon, and the katabatic wind has dropped fo
 
 # Dossier {#dossier}
 
-The Old Ice Dragon is an ice dragon of four to eight centuries or more: thirty-two to forty-eight feet long, with wings of sixty feet and more, and eight thousand pounds of patience and cold. It has outlived whole bloodlines of the heroes who came to kill it, and it moves with the slowness of a thing that has time. Its breath flash-freezes living flesh, its cold kills at two hundred feet, and it is old enough that the oldest of its kind may remember the dragons' war in the west and the betrayal that followed it. Like every dragon it is a mortal creature with a vast soul, and magic does not hold near it. One lives in the interior of [[place-isrncntnnt|Iseron]], the ice continent at the southern pole, the least known country in the world, and the few expeditions that have returned from Iseron bring back the rumor of it with the rumors of ruins under the ice.
+The Old Ice Dragon is an ice dragon of four to eight centuries or more: thirty-two to forty-eight feet long, with wings of sixty feet and more, and eight thousand pounds of patience and cold. It has outlived whole bloodlines of the heroes who came to kill it, and it moves with the slowness of a thing that has time. Its breath flash-freezes living flesh, its cold kills at two hundred feet, and it is old enough that the oldest of its kind may remember the dragons' war in the west and the betrayal that followed it. Like every dragon it is a mortal creature with a vast soul, and magic does not hold near it. The few expeditions that have returned from [[place-isrncntnnt|Iseron]], the ice continent at the southern pole and the least known country in the world, say that one lives in its interior, and they bring back the rumor of it with the rumors of ruins under the ice.
 
 ## Presentation
 
@@ -365,7 +365,7 @@ An old ice dragon is colossal and heavy, built more like a glacier than an anima
 
 ## In the Land
 
-Iseron is a continent of ice, a sheet covering the interior broken by nunatak peaks where buried mountain ranges break through, with glaciers flowing to coasts that show bare rock only in the brief southern summer. The old ice dragon holds the interior, the ice plains and the nunataks, and its lair is said to be in a great cavern under the ice beneath a ring of black peaks. It hunts the coasts in summer, seals, whales, the great seabird colonies, and in winter it sleeps or broods in the dark. Whether its lair has anything to do with the ruins rumored under Iseron's ice, nobody who has come back can say. It has had centuries to move glaciers by small increments of will, and the expedition masters say the ice of the interior is not where the charts left it.
+Iseron is a continent of ice, a sheet covering the interior broken by nunatak peaks where buried mountain ranges break through, with glaciers flowing to coasts that show bare rock only in the brief southern summer. By the expedition masters' account, an old ice dragon holds the interior, the ice plains and the nunataks, and its lair is in a great cavern under the ice beneath a ring of black peaks. It hunts the coasts in summer, seals, whales, the great seabird colonies, and in winter it sleeps or broods in the dark. Whether its lair has anything to do with the ruins rumored under Iseron's ice, nobody who has come back can say. It has had centuries to move glaciers by small increments of will, and the expedition masters say the ice of the interior is not where the charts left it.
 
 ## Key Behaviors
 

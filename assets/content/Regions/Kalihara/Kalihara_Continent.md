@@ -78,7 +78,7 @@ The Senali had met the island's teachers before. The people the Senali call the 
 
 :::secret
 
-The islanders place the Senali visit after the teachers' departure and the Khazari visit later still. The teachers had left the island but were still in the world when the wayfarers came. The islanders' inherited account does not tell of the Senali meeting with them ([[lore-itharicntc|The Senali Meet the Earlier Strangers]]). The private records of [[lore-ithariarrv|The Coming of the Teachers]], [[lore-kaliharupl|The Raising of Kalihara]] and [[lore-itharidprt|The Departure of the Teachers]] give the account's dating limits.
+The islanders place the Senali visit after the teachers' departure and the Khazari visit later still. The Senali had met the teachers before that departure, soon after reaching Thalorna, at a place their account does not name. The teachers were gone when the wayfarers came to the island. The islanders' inherited account does not tell of the Senali meeting with them ([[lore-itharicntc|The Senali Meet the Earlier Strangers]]). The private records of [[lore-ithariarrv|The Coming of the Teachers]], [[lore-kaliharupl|The Raising of Kalihara]] and [[lore-itharidprt|The Departure of the Teachers]] give the account's dating limits.
 
 :::
 

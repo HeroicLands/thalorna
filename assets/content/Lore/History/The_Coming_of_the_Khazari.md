@@ -3,7 +3,7 @@ shortcode: khazararrv
 name: {full: The Coming of the Khazari, en: [The Arrival of the Seven Clans]}
 type: lore
 subType: history
-description: "The Khazari reach Thalorna around 5300 BF as seven clans, two thousand years after the Senali, and find a world whose humans are hunter-gatherers and cannot provision a hold."
+description: "The Khazari reach Thalorna around 5300 BF as seven clans, some twenty-two centuries after the Senali, and find a world whose humans are hunter-gatherers and cannot provision a hold."
 tags: [history, spine]
 data:
   packFolder: settinglore
@@ -13,7 +13,7 @@ data:
       depth: world
       sources: [lore-flkkhazar, place-ankrscntnnt, lore-vardain, lore-khazarturn]
       summary: >-
-        The Khazari reach Thalorna from Humadan, a realm they seldom speak of, two thousand years after the Senali and as seven clans fleeing with their god Lubát. They take to the mountains and begin cutting holds. A hold grows nothing and will not be supplied by strangers, and the humans they find are hunter-gatherers who cannot provision anybody.
+        The Khazari reach Thalorna from Humadan, a realm they seldom speak of, some twenty-two centuries after the Senali and as seven clans fleeing with their god Lubát. They take to the mountains and begin cutting holds. A hold grows nothing and will not be supplied by strangers, and the humans they find are hunter-gatherers who cannot provision anybody.
       standing: single-source
       where: {locus: [place-worldthlrn]}
       who: [{ref: lore-flkkhazar, role: actor}]
@@ -27,7 +27,7 @@ data:
           says: Nothing. The Senali will not speak of the Khazari at all.
           agrees: silent
       unresolved:
-        - how long after the Senali they followed, which the oldest mountain traditions put at roughly two thousand years and nobody holds more closely
+        - how long after the Senali they followed, which the oldest mountain traditions put at roughly two thousand years
 ---
 
 The [[lore-flkkhazar|Khazari]] came after the [[lore-flksenali|Senali]]—the Second People, as some

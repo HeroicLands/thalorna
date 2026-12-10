@@ -48,7 +48,7 @@ data:
       follows:
         - event: lore-khazararrv
           how: enabled
-          note: the seven clans reach Thalorna two thousand years after the Senali
+          note: the seven clans reach Thalorna some twenty-two centuries after the Senali
       accounts:
         - by: affiliation-kalihara
           says: >-
@@ -84,7 +84,7 @@ The Kaliharans place the Senali visit after [[lore-itharidprt|the Departure of t
 
 The custodians' record keeps one thing more of the Senali visit: the Senali recognized something familiar in [[affiliation-tharivaan|Thari-vaan]]. No Kaliharan source says what it was, and it did not persuade the custodians to open the island any wider. [[lore-senalircgnzd|What the Senali Recognized]] holds that record and its limits.
 
-The Senali keep their own account of the visit and do not tell it to outsiders. The older people whose teaching the island keeps had left Kalihara but were still in the world when the wayfarers came ([[lore-itharicntc|The Senali Meet the Earlier Strangers]]). The island has shared its own account with neither elder people.
+The Senali keep their own account of the visit and do not tell it to outsiders. The Senali had met the older people whose teaching the island keeps before those teachers left Kalihara ([[lore-itharicntc|The Senali Meet the Earlier Strangers]]). The island has shared its own account with neither elder people.
 :::
 
 ## See Also {#see-also}

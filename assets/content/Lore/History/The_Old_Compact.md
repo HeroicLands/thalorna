@@ -71,6 +71,13 @@ Khazárian craft. Humans meet these as ruins and as priceless curiosities from a
 humanity, and cannot reproduce either half of one. They are not usually recognized as the work of two
 hands.
 
+What the Senali needed from the accord is plainer than any term, because it can be read in their
+bodies. A Senali child is born only where a grove has grown new ground, a grove takes centuries to
+grow it, and a grove can neither walk to better country nor defend its own edge. Under the accord
+Khazari parties cut the ways through the mountains, carried living cuttings across them and guarded a
+new grove's borders while it took. For the Senali the accord was a means of surviving and of bearing
+children, and the joint works stand where that need met the Khazari's own.
+
 It reached further than craft. Both peoples honored [[lore-goddreams|the god of dreams]] together, or at
 least in parallel, under the accord's terms—and when the accord shattered, the shared rites shattered
 with it. The Khazari also venerate the god's servant
@@ -81,7 +88,9 @@ open question, and one neither race has any interest in answering.
 
 The end is not gradual. It is [[lore-fallkhazturn|the Fall of Khazartúrn]], and the two events are
 one moment seen from two sides: the Khazari lose their greatest city and thirty thousand of their
-people, and the world loses the only arrangement the Elder Races ever made with one another. They do
+people, and the world loses the only arrangement the Elder Races ever made with one another. The
+Senali lose the carriers who took their groves to new ground, and from that day the groves spread more
+slowly, bear fewer children and begin, slowly, to shrink. The two peoples do
 not speak. They do not trade. They do not enter each other's territories. On
 [[place-eilwith|Eilwìth]], where both peoples were already living on the same ground, the estrangement
 was resisted for six centuries by a joint crown, and that is the only place anyone tried.

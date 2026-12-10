@@ -17,7 +17,7 @@ Self-Name
 : Khazari (singular: _Khazár_; adjective: _Khazárian_)
 
 Origins
-: [Humadan]{.name data-type="place/world"}, "the middle place", a realm they seldom speak of; arrived on [[place-worldthlrn|Thalorna]] roughly six millennia ago (~5300 BF), about two thousand years after the [[lore-flksenali|Senali]]—in a period when most human populations were still hunter-gatherers
+: [Humadan]{.name data-type="place/world"}, "the middle place", a realm they seldom speak of; arrived on [[place-worldthlrn|Thalorna]] roughly six millennia ago (~5300 BF), about twenty-two centuries after the [[lore-flksenali|Senali]]—in a period when most human populations were still hunter-gatherers
 
 Population
 : Vanishingly rare (<0.01% of world population). Most humans have never seen one.

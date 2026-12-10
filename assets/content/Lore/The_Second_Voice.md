@@ -84,7 +84,7 @@ not concern them. That unconcern was itself a failure to take another people's w
 enough to imagine what it had at stake, and it is the same blindness that later let one of their own
 decide a Khazari city did not much signify.
 
-**They dealt with him themselves.** It took a long time—an immortal with a Grukar army is not
+**They dealt with him themselves.** It took a long time—a Senalo with a Grukar army is not
 concluded quickly—and the Khazari spent that time watching them not manage it. When it was finished
 the Senali handed over nothing, explained nothing, and offered no accounting of any kind.
 
