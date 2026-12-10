@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Molluvo Kelkasinto is a man of 1,050 years who stands 6' 2" tall and is of light, wiry build. His black hair is cropped short, his eyes are brown and his skin is tanned and weathered. The tip of his left ear is gone. He wears a brown-green tunic and a quiver on the hip, and he moves without sound.
+Molluvo Kelkasinto is a man of 970 years who stands 6' 2" tall and is of light, wiry build. His black hair is cropped short, his eyes are brown and his skin is tanned and weathered. The tip of his left ear is gone. He wears a brown-green tunic and a quiver on the hip, and he moves without sound.
 
 # Dossier {#dossier}
 
-**Age 1,050. Lord of Orvakkasto. Wants the scouts' routes through the torn half kept in the scouts' heads and no human officer trusted with a map.**
+**Age 970. Lord of Orvakkasto. Wants the scouts' routes through the torn half kept in the scouts' heads and no human officer trusted with a map.**
 
 Molluvo Kelkasinto is a lord of the [[affiliation-nclvrvkkst|Enclave of Orvakkasto]], raised by the hearths for things done at the edge of the torn half. A lord holds no ground and governs nothing by the standing. He leads the enclave's scouts, who know the broken country, and the empire's rolls carry him as [[lore-wohou|Wohou]]. An imperial company that wants a guide into the torn half asks for him by name. His hearth is Kelkasinto, the hearth of the cold spring.
 

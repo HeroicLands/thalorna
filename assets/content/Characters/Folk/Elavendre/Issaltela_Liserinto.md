@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Issaltela Liserinto is a 2,406-year-old woman who stands 6'2" tall and is of light build. Her pale gold hair is worn long under a gray hood, and her green eyes are bright. Her speaking voice is quiet, and her singing voice fills the court of worked stone.
+Issaltela Liserinto is a 2,326-year-old woman who stands 6'2" tall and is of light build. Her pale gold hair is worn long under a gray hood, and her green eyes are bright. Her speaking voice is quiet, and her singing voice fills the court of worked stone.
 
 # Dossier {#dossier}
 

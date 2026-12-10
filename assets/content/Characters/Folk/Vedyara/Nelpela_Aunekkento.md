@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Nelpela Aunekkento is a woman of 830 years who stands 5' 11" tall, short for her people, and is of light build. Her dark brown hair is braided and pinned up out of the way, her eyes are brown, and her skin is light and clear. Her fingertips are stained green by crushed leaves. She carries a satchel of herbs wrapped in leaves and smells faintly of crushed mint.
+Nelpela Aunekkento is a woman of 750 years who stands 5' 11" tall, short for her people, and is of light build. Her dark brown hair is braided and pinned up out of the way, her eyes are brown, and her skin is light and clear. Her fingertips are stained green by crushed leaves. She carries a satchel of herbs wrapped in leaves and smells faintly of crushed mint.
 
 # Dossier {#dossier}
 
-**Age 830. Healer of the Hollow. Wants the sitters at the stone kept alive.**
+**Age 750. Healer of the Hollow. Wants the sitters at the stone kept alive.**
 
 Nelpela Aunekkento is the healer of the [[affiliation-nclvhlsst|Enclave of Helsaisto]], at the head of the valley the upper Bharava calls [[place-hermitshollw|the Hermits' Hollow]]. She tends the hearths, and she tends the renunciants at the stone too, with herbs she leaves among the fruit where a sitter finds them without seeing who set them there. Her hearth is Aunekkento, the hearth of the valley.
 

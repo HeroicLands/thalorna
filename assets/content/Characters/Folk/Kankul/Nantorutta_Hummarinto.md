@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Nantorutta Hummarinto is a woman of 1,090 years who stands 6' 0" tall and is of light build. Her black hair is braided and pinned in a crown, her eyes are brown, and her olive skin is faintly translucent. A line of small leaf marks runs along the inside of her left arm, one for each path she has walked. She wears a tunic of dyed bark-cloth in the greens of the forest floor, and she is almost always barefoot.
+Nantorutta Hummarinto is a woman of 1,010 years who stands 6' 0" tall and is of light build. Her black hair is braided and pinned in a crown, her eyes are brown, and her olive skin is faintly translucent. A line of small leaf marks runs along the inside of her left arm, one for each path she has walked. She wears a tunic of dyed bark-cloth in the greens of the forest floor, and she is almost always barefoot.
 
 # Dossier {#dossier}
 
-**Age 1,090. Lord of Lirnasto. Wants the edge kept and the hearths told truly what lies beyond it.**
+**Age 1,010. Lord of Lirnasto. Wants the edge kept and the hearths told truly what lies beyond it.**
 
 Nantorutta Hummarinto is a lord of the [[affiliation-nclvlrnst|Enclave of Lirnasto]]. Her standing is respect and holds no land, hearth or office. Her hearth is Hummarinto, the hearth of the heavy vine. She keeps the edge of the conclave's country, where the old trees begin.
 

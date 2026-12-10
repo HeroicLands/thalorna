@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Toimuvo Ressinto is a man of 1,370 years who stands 6' 1" tall and is of light build. His gray hair is tied at the nape, his eyes are gray and his pale skin is smooth. He wears a bone thimble on his right thumb and carries a roll of woven bands at his belt. His voice is soft, and he finishes a sentence only when he is certain it is the right one.
+Toimuvo Ressinto is a man of 1,290 years who stands 6' 1" tall and is of light build. His gray hair is tied at the nape, his eyes are gray and his pale skin is smooth. He wears a bone thimble on his right thumb and carries a roll of woven bands at his belt. His voice is soft, and he finishes a sentence only when he is certain it is the right one.
 
 # Dossier {#dossier}
 
-**Age 1,370. Weaver and healer. Wants the Wandwo kept from the forest's edge villages and the hearths' sick tended without being asked about it.**
+**Age 1,290. Weaver and healer. Wants the Wandwo kept from the forest's edge villages and the hearths' sick tended without being asked about it.**
 
 Toimuvo Ressinto is a Senalo of the [[affiliation-nclvnlpst|Enclave of Nelpesto]] who weaves the packs and bands in which the forest's herbs go to the empire and heals the hearths' sick. The empire's rolls carry him as [[lore-tsaihuo|Tsaihwo]], an artisan. He walks the forest's edge each week and hears what the Nouwen of the villages say about the [[lore-wanduo|Wandwo]] posted there. Their questions to the villagers are the questions of men looking for magic leaving the wood. His hearth is Ressinto, the hearth of the plaited mat.
 

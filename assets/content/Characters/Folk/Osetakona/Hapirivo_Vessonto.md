@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Hapirivo Vessonto is a man of 1,180 years who stands 6' 6" tall and is of light build. His silver hair is braided in two plaits that hang over his shoulders, his eyes are green, and his fair skin is weathered at the cheek and hands. The nail of his right forefinger is gone. He wears a hooded cloak of tight-woven wool and carries a stick of pine with a split top, which he sets in the ground when he stands to speak.
+Hapirivo Vessonto is a man of 1,100 years who stands 6' 6" tall and is of light build. His silver hair is braided in two plaits that hang over his shoulders, his eyes are green, and his fair skin is weathered at the cheek and hands. The nail of his right forefinger is gone. He wears a hooded cloak of tight-woven wool and carries a stick of pine with a split top, which he sets in the ground when he stands to speak.
 
 # Dossier {#dossier}
 
-**Age 1,180. Lord of Hersellonku. Wants the far lakes walked by someone who knows each one.**
+**Age 1,100. Lord of Hersellonku. Wants the far lakes walked by someone who knows each one.**
 
 Hapirivo Vessonto is a lord of the [[affiliation-nclvhrsllnk|Enclave of Hersellonku]], raised by every voice of the hearths for one deed. The standing is respect and holds no land, hearth or office. He lives in his mother's hearth of Vessonto, the hearth of the needle floor.
 

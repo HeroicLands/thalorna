@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Kalpitti Lovanto is a man of 1,390 years who stands 6' 0" tall and is of light but strong build. His brown hair is cropped, his eyes are blue and his skin is tanned. His forearms are marked with small old burns. He wears a leather apron over a gray tunic and works at a small forge of clay and living wood.
+Kalpitti Lovanto is a man of 1,310 years who stands 6' 0" tall and is of light but strong build. His brown hair is cropped, his eyes are blue and his skin is tanned. His forearms are marked with small old burns. He wears a leather apron over a gray tunic and works at a small forge of clay and living wood.
 
 # Dossier {#dossier}
 
-**Age 1,390. Arrowsmith. Wants his arrows kept in the hands of the enclave and not sold at any price.**
+**Age 1,310. Arrowsmith. Wants his arrows kept in the hands of the enclave and not sold at any price.**
 
 Kalpitti Lovanto is a Senalo of the [[affiliation-nclvrvkkst|Enclave of Orvakkasto]] who makes the enclave's arrows and blades. His heads are the few that pierce a Chaizho's hide reliably, and every imperial company that comes north asks for them. The empire's rolls carry him as [[lore-tsaihuo|Tsaihwo]], an artisan. His hearth is Lovanto, the hearth of the far bank.
 

@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Unturotti Olmasinto is a man of 1,480 years who stands 6' 2" tall and is of light build. His white hair is tied behind in the court's fashion, his eyes are blue and his pale skin is smooth. He wears a Tanchei robe of sober gray over his own long coat, and the jade seal ring of the hall he advised is on his right hand. He holds himself like a man who has learned how to be looked at.
+Unturotti Olmasinto is a man of 1,400 years who stands 6' 2" tall and is of light build. His white hair is tied behind in the court's fashion, his eyes are blue and his pale skin is smooth. He wears a Tanchei robe of sober gray over his own long coat, and the jade seal ring of the hall he advised is on his right hand. He holds himself like a man who has learned how to be looked at.
 
 # Dossier {#dossier}
 
-**Age 1,480. Lord of Eikkasto and sage. Wants the hall that kept him to learn what its counsel is worth, and the claim of the chroniclers answered by someone other than himself.**
+**Age 1,400. Lord of Eikkasto and sage. Wants the hall that kept him to learn what its counsel is worth, and the claim of the chroniclers answered by someone other than himself.**
 
 Unturotti Olmasinto is a lord of the [[affiliation-nclvkkst|Enclave of Eikkasto]], raised for things done at court. A lord holds no ground and governs nothing by the standing. For two centuries he has advised a human hall of the capital, and the empire's rolls carry him as [[lore-tanchei|Tanchei]]. Since a young Tanchei repeated the chroniclers' claim in his hearing, he has been in the wood and has not written to the hall. His hearth is Olmasinto, the hearth of moss on stone.
 

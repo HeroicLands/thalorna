@@ -38,11 +38,11 @@ data:
 
 # Appearance {#appearance}
 
-Olmarnala Talvento is a woman of 2,700 years who stands 6' 3" tall and is of light build. Her white hair falls long and straight, her eyes are gray, and her pale skin is so fine that the veins show blue at her temples. She wears a long gray robe the color of the fog and no ornament, and she speaks so quietly that the hearths lean in to hear her.
+Olmarnala Talvento is a woman of 2,620 years who stands 6' 3" tall and is of light build. Her white hair falls long and straight, her eyes are gray, and her pale skin is so fine that the veins show blue at her temples. She wears a long gray robe the color of the fog and no ornament, and she speaks so quietly that the hearths lean in to hear her.
 
 # Dossier {#dossier}
 
-**Age 2,700. Talvenno of Talvesto. Wants the valley kept apart and the band on the salt path gone on its way.**
+**Age 2,620. Talvenno of Talvesto. Wants the valley kept apart and the band on the salt path gone on its way.**
 
 Olmarnala Talvento is the Talvenno, the Keeper of the Low Fog, of the [[affiliation-nclvtalvst|Enclave of Talvesto]], the Senali of a valley in the eastern reach of [[place-cntrlrnfrsts|the Central Rainforests]]. The hearths raised her to the office by every voice, and she holds it for as long as they do not raise another. Her hearth is Talvento, the hearth of the low fog, the same word the enclave takes its name from.
 

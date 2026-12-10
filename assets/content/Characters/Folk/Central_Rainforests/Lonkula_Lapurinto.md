@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Lonkula Lapurinto is a woman of 1,800 years who stands 6' tall and is of light build. Her white hair is braided and wound about her head, her eyes are pale blue, and her light skin is smooth. She wears a plain gray robe that is always damp at the hem, and she walks the springs each dawn with a staff of pale wood.
+Lonkula Lapurinto is a woman of 1,720 years who stands 6' tall and is of light build. Her white hair is braided and wound about her head, her eyes are pale blue, and her light skin is smooth. She wears a plain gray robe that is always damp at the hem, and she walks the springs each dawn with a staff of pale wood.
 
 # Dossier {#dossier}
 
-**Age 1,800. Keeper of the Springs. Wants the old restraint kept and the tribe left to its own forest.**
+**Age 1,720. Keeper of the Springs. Wants the old restraint kept and the tribe left to its own forest.**
 
 Lonkula Lapurinto is a member of the [[affiliation-nclvslmrst|Enclave of Solmeristo]] who keeps the springs of the tract. Her hearth is Lapurinto, the hearth of running water.
 
@@ -99,5 +99,5 @@ None.
 3. **The stream out of the tract.** A stream runs out of the tract into the hungry tribe's range, and its women have begun to draw water there. Lonkula wants to know whether the bands mean to follow it in.
 
 :::secret
-The springs are lower this dry season than Lonkula has known them in eighteen centuries. The dry season that moved the elephants out of the tribe's range reaches the tract too, and the tract's game is plentiful only because the springs still hold. She believes the tract cannot feed the tribe and its own hearths both through a long dry season, and that is her true reason for the restraint. She has told only Tellakila, and has asked her to keep it from the hearths, because a reason of need would make the custom look like an excuse.
+The springs are lower this dry season than Lonkula has known them in seventeen centuries. The dry season that moved the elephants out of the tribe's range reaches the tract too, and the tract's game is plentiful only because the springs still hold. She believes the tract cannot feed the tribe and its own hearths both through a long dry season, and that is her true reason for the restraint. She has told only Tellakila, and has asked her to keep it from the hearths, because a reason of need would make the custom look like an excuse.
 :::

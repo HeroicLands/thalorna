@@ -37,11 +37,11 @@ data:
 
 # Appearance {#appearance}
 
-Ossendatta Haundento is a woman of 2,380 years who stands 6' 3" tall and is of light build. Her silver hair falls loose to her waist, her eyes are a clear gray, and her olive skin is without a line. She wears a ring of braided grass on her left wrist, replaced each spring, and a long robe of undyed cloth the color of bark. She speaks quietly and seldom first.
+Ossendatta Haundento is a woman of 2,300 years who stands 6' 3" tall and is of light build. Her silver hair falls loose to her waist, her eyes are a clear gray, and her olive skin is without a line. She wears a ring of braided grass on her left wrist, replaced each spring, and a long robe of undyed cloth the color of bark. She speaks quietly and seldom first.
 
 # Dossier {#dossier}
 
-**Age 2,380. Tilvainno of Tilvaisto. Wants the ridge kept as the hearths have always kept it.**
+**Age 2,300. Tilvainno of Tilvaisto. Wants the ridge kept as the hearths have always kept it.**
 
 Ossendatta Haundento is the Tilvainno, the Keeper of the Seam of Light, of the [[affiliation-nclvtlvst|Enclave of Tilvaisto]], the Senali on the ridge in [[place-forestnoroad|the Forest of No Road]] that the gatherers of the upper Bharava call [[place-standlights|the Standing Lights]]. The hearths raised her to the office by every voice, and she holds it for as long as they do not raise another. Her hearth is Haundento, the hearth of the hidden.
 

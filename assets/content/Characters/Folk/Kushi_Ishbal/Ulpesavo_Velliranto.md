@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Ulpesavo Velliranto is a man of 1,500 years who stands 6' 3" tall and is of light build. His long white hair is bound at the nape with a heron's quill, his eyes are gray, a thin pale scar runs through his left eyebrow, and his pale skin is almost without color. He wears a long robe of woven reed and sits at the lagoon's edge every evening, motionless, until the last flight has gone up.
+Ulpesavo Velliranto is a man of 1,420 years who stands 6' 3" tall and is of light build. His long white hair is bound at the nape with a heron's quill, his eyes are gray, a thin pale scar runs through his left eyebrow, and his pale skin is almost without color. He wears a long robe of woven reed and sits at the lagoon's edge every evening, motionless, until the last flight has gone up.
 
 # Dossier {#dossier}
 
-**Age 1,500. Seer of the Herons. Wants the flights read as they are.**
+**Age 1,420. Seer of the Herons. Wants the flights read as they are.**
 
 Ulpesavo Velliranto is the seer of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]]. Every evening the herons rise from the deep swamp in flights larger than anywhere else on the lowland, and he reads them: the order they rise in, the direction they turn, the hour. His hearth is Velliranto, the hearth of the heron's call, and he is kin of the lord [[being-tessikalavllrn|Tessikala Velliranto]]. Whatever the hearths do with his readings is theirs to decide.
 

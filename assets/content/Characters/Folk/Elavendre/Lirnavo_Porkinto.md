@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Lirnavo Porkinto is a 1,128-year-old man who stands 6'3" tall and is of medium build, broad in the shoulder for a Senalo. His white hair is cut short, and his gray eyes are steady. His long fingers are stained gray-green with sap.
+Lirnavo Porkinto is a 1,048-year-old man who stands 6'3" tall and is of medium build, broad in the shoulder for a Senalo. His white hair is cut short, and his gray eyes are steady. His long fingers are stained gray-green with sap.
 
 # Dossier {#dossier}
 

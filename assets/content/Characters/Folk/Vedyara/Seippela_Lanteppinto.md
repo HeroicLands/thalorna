@@ -35,11 +35,11 @@ data:
 
 # Appearance {#appearance}
 
-Seippela Lanteppinto is a woman of 940 years who stands 6' 2" tall and is of light build. Her white hair hangs long and straight, with a single thread of blue dye tied in it at the left temple, her eyes are violet, and her olive skin is clear. She wears a gray-green cloak that is hard to see against the trees and goes barefoot on the forest floor.
+Seippela Lanteppinto is a woman of 860 years who stands 6' 2" tall and is of light build. Her white hair hangs long and straight, with a single thread of blue dye tied in it at the left temple, her eyes are violet, and her olive skin is clear. She wears a gray-green cloak that is hard to see against the trees and goes barefoot on the forest floor.
 
 # Dossier {#dossier}
 
-**Age 940. Keeper of the Paths. Wants the margin quiet and the gatherers content to go home.**
+**Age 860. Keeper of the Paths. Wants the margin quiet and the gatherers content to go home.**
 
 Seippela Lanteppinto is a member of the [[affiliation-nclvtlvst|Enclave of Tilvaisto]] who keeps the paths at the foot of the ridge the upper Bharava calls [[place-standlights|the Standing Lights]]. A traveler who walks toward the lamps of the crest and comes down at dusk on the bank he left has been walked there by her keeping. Her hearth is Lanteppinto, the hearth of the river.
 

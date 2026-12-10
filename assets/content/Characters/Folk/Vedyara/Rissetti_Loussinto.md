@@ -38,11 +38,11 @@ data:
 
 # Appearance {#appearance}
 
-Rìssetti Loussinto is a man of 2,610 years who stands 6' 4" tall and is of light build. His silver hair falls long and straight, his eyes are gray, and his pale skin is unlined. He wears a cord of dried rowan berries at his throat and a long robe the dark green of shade under leaves, and he walks so slowly that the young of the enclave match their pace to his without noticing.
+Rìssetti Loussinto is a man of 2,530 years who stands 6' 4" tall and is of light build. His silver hair falls long and straight, his eyes are gray, and his pale skin is unlined. He wears a cord of dried rowan berries at his throat and a long robe the dark green of shade under leaves, and he walks so slowly that the young of the enclave match their pace to his without noticing.
 
 # Dossier {#dossier}
 
-**Age 2,610. Helsainno of Helsaisto. Wants guest-right kept for whoever sits and asks nothing, and for nobody who comes asking.**
+**Age 2,530. Helsainno of Helsaisto. Wants guest-right kept for whoever sits and asks nothing, and for nobody who comes asking.**
 
 Rìssetti Loussinto is the Helsainno, the Keeper of the Shade, of the [[affiliation-nclvhlsst|Enclave of Helsaisto]], the Senali at the head of the valley in [[place-forestnoroad|the Forest of No Road]] that the hostel-keepers of the upper Bharava call [[place-hermitshollw|the Hermits' Hollow]]. The hearths raised him to the office by every voice, and he holds it for as long as they do not raise another. His hearth is Loussinto, the hearth of the thing left for another.
 

@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Ilsettivo Unturonto is a 951-year-old man who stands 6'4" tall and is of light build. His black hair is cropped close, and his green eyes are never still. There is a notch in the rim of his right ear. He wears gray and moss-green and carries a short bow he has rarely drawn at anything but a deer.
+Ilsettivo Unturonto is an 871-year-old man who stands 6'4" tall and is of light build. His black hair is cropped close, and his green eyes are never still. There is a notch in the rim of his right ear. He wears gray and moss-green and carries a short bow he has rarely drawn at anything but a deer.
 
 # Dossier {#dossier}
 

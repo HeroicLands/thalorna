@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Orvakkatti Nìlkinte is a 3,699-year-old man who stands 6'8" tall and is of light build. His silver hair falls loose to his waist, and his gray eyes are deep-set and slow to move. A thin ring of old scarring circles his right wrist. He wears gray, with a cloak the soft green of birch leaves in early summer.
+Orvakkatti Nìlkinte is a 3,619-year-old man who stands 6'8" tall and is of light build. His silver hair falls loose to his waist, and his gray eyes are deep-set and slow to move. A thin ring of old scarring circles his right wrist. He wears gray, with a cloak the soft green of birch leaves in early summer.
 
 # Dossier {#dossier}
 

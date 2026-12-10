@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Eikkala Vettisento is a woman of 1,210 years who stands 6' 0" tall and is of light build. Her auburn hair is braided in a single plait down her back, her eyes are green, and her pale skin is smooth. Her palms are stained brown by bark and sap. She wears a plain tunic of undyed cloth and hums under her breath when she thinks nobody is listening.
+Eikkala Vettisento is a woman of 1,130 years who stands 6' 0" tall and is of light build. Her auburn hair is braided in a single plait down her back, her eyes are green, and her pale skin is smooth. Her palms are stained brown by bark and sap. She wears a plain tunic of undyed cloth and hums under her breath when she thinks nobody is listening.
 
 # Dossier {#dossier}
 
-**Age 1,210. Singer of the Crest. Wants the old trees of the crest unharmed.**
+**Age 1,130. Singer of the Crest. Wants the old trees of the crest unharmed.**
 
 Eikkala Vettisento is a member of the [[affiliation-nclvtlvst|Enclave of Tilvaisto]] who sings the old trees of the crest into the shapes of hearths, on the ridge the upper Bharava calls [[place-standlights|the Standing Lights]]. The [[lore-flksenali|Senali]] would rather grow what they need than build it, and the hearths of the ridge stand in trees she and the singers before her led into rooms. Her hearth is Vettisento, the hearth of the willow.
 

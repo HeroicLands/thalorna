@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Lorramila Nwominto is a woman of 2,210 years who stands 6' 0" tall and is of light build. Her white hair is pinned flat at the crown and falls loose behind, her eyes are violet and her pale skin is faintly translucent, creased only about the eyes. She wears a gray wool robe and carries a notched tally-stick of birch at her belt. She holds a leaf as if it were made of glass.
+Lorramila Nwominto is a woman of 2,130 years who stands 6' 0" tall and is of light build. Her white hair is pinned flat at the crown and falls loose behind, her eyes are violet and her pale skin is faintly translucent, creased only about the eyes. She wears a gray wool robe and carries a notched tally-stick of birch at her belt. She holds a leaf as if it were made of glass.
 
 # Dossier {#dossier}
 
-**Age 2,210. Keeper of the Clearing Calendar. Wants the plants named truly, the calendar kept and the court's physicians taught nothing the forest has not offered.**
+**Age 2,130. Keeper of the Clearing Calendar. Wants the plants named truly, the calendar kept and the court's physicians taught nothing the forest has not offered.**
 
 Lorramila Nwominto is a Senalo of the [[affiliation-nclvnlpst|Enclave of Nelpesto]] and one of the eldest of its hearths. She keeps the calendar of the forest's clearings, which season each plant is gathered, which clearing is rested and which is not, and she advises the Nelpenno on which of them may be sent to the empire. The empire's rolls carry her as [[lore-tanchei|Tanchei]], a sage of the natural world, and the court's physicians write to her when two of them disagree about a plant. Her hearth is Nwominto, the hearth of the still hour.
 

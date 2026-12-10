@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Seittavo Nwominto is a 2,625-year-old man who stands 6'6" tall and is of light build. His black hair is cut level at the shoulder, and his eyes are a pale, clear blue. He wears a gray cloak over gray, and he carries nothing, not even a staff.
+Seittavo Nwominto is a 2,545-year-old man who stands 6'6" tall and is of light build. His black hair is cut level at the shoulder, and his eyes are a pale, clear blue. He wears a gray cloak over gray, and he carries nothing, not even a staff.
 
 # Dossier {#dossier}
 

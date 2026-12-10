@@ -34,13 +34,13 @@ data:
 
 # Appearance {#appearance}
 
-Unturovo Kilpente is a man of 2,608 years who stands 6'5" tall and is of light build. His silver hair
+Unturovo Kilpente is a man of 2,528 years who stands 6'5" tall and is of light build. His silver hair
 is long and unbound, his eyes are violet, and his pale skin is clear. His eyes do not reflect
 firelight. He wears a robe of undyed wool and walks with a staff of pale birch he does not need.
 
 # Dossier {#dossier}
 
-**Age 2,608. Seer, _iltorin_, of Seirasto. Wants the dead of the wood gathered and the dead of
+**Age 2,528. Seer, _iltorin_, of Seirasto. Wants the dead of the wood gathered and the dead of
 Haulonna loosed.**
 
 Unturovo Kilpente is the seer (_iltorin_) of the [[affiliation-nclvhllwwd|Enclave of Seirasto]],

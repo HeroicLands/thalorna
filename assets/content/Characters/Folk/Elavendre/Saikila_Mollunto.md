@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Saikila Mollunto is a 1,323-year-old woman who stands 6'1" tall and is of light build. Her black hair is worn in a crown of braids, and her eyes are violet. She dresses in gray, and in a white mantle on the nights she sings.
+Saikila Mollunto is a 1,243-year-old woman who stands 6'1" tall and is of light build. Her black hair is worn in a crown of braids, and her eyes are violet. She dresses in gray, and in a white mantle on the nights she sings.
 
 # Dossier {#dossier}
 

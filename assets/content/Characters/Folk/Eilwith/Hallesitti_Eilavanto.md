@@ -34,14 +34,14 @@ data:
 
 # Appearance {#appearance}
 
-Hallesitti Eilavanto is a man of 2,420 years who stands 6'7" tall and is of light build. His silver
+Hallesitti Eilavanto is a man of 2,340 years who stands 6'7" tall and is of light build. His silver
 hair is cut short, his eyes are a pale blue, and his fair skin is smooth. The last two fingers of his
 right hand are gone at the second joint. He dresses in plain undyed wool, and he carries a long knife
 at his belt and nothing else.
 
 # Dossier {#dossier}
 
-**Age 2,420. Tellamesa, lord of Seirasto. Wants the hearths kept safe inside the wood, and
+**Age 2,340. Tellamesa, lord of Seirasto. Wants the hearths kept safe inside the wood, and
 never sent out of it again.**
 
 Hallesitti Eilavanto is a lord of the [[affiliation-nclvhllwwd|Enclave of Seirasto]], and a

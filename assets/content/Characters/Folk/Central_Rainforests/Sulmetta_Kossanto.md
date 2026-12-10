@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Sulmetta Kossanto is a woman of 900 years who stands 5' 11" tall, short for her people, and is of light build. Her auburn hair is tied back with a strip of bark-cloth, her eyes are hazel, and her olive skin is smooth and freckled across the nose. She wears a short brown robe and a carrying net at her shoulder, and she speaks the forest tongue slowly and with care.
+Sulmetta Kossanto is a woman of 820 years who stands 5' 11" tall, short for her people, and is of light build. Her auburn hair is tied back with a strip of bark-cloth, her eyes are hazel, and her olive skin is smooth and freckled across the nose. She wears a short brown robe and a carrying net at her shoulder, and she speaks the forest tongue slowly and with care.
 
 # Dossier {#dossier}
 
-**Age 900. Keeper of Guest-right. Wants the tract's guest-right kept as it always has been.**
+**Age 820. Keeper of Guest-right. Wants the tract's guest-right kept as it always has been.**
 
 Sulmetta Kossanto is a member of the [[affiliation-nclvslmrst|Enclave of Solmeristo]] who keeps the tract's guest-right. Her hearth is Kossanto, the hearth of the sunken pool.
 

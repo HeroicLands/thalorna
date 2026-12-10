@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Pallevotta Kossanto is a woman of 1,300 years who stands 5' 10" tall and is of light build. Her silver hair falls loose past her knees, her eyes are a pale gray that seem to rest on something just beyond the speaker, and her skin is white as the limestone she kneels on. A thin mark crosses her throat. She wears a plain gown and kneels at the pools barefoot in the wet.
+Pallevotta Kossanto is a woman of 1,220 years who stands 5' 10" tall and is of light build. Her silver hair falls loose past her knees, her eyes are a pale gray that seem to rest on something just beyond the speaker, and her skin is white as the limestone she kneels on. A thin mark crosses her throat. She wears a plain gown and kneels at the pools barefoot in the wet.
 
 # Dossier {#dossier}
 
-**Age 1,300. Seer of the Pools. Wants to read what the water gives.**
+**Age 1,220. Seer of the Pools. Wants to read what the water gives.**
 
 Pallevotta Kossanto is the seer of the [[affiliation-nclvlrnst|Enclave of Lirnasto]]. She reads the sacred pools that open in the limestone of the old jungle, the pools in which no priest of the realm has ever poured an offering. Her hearth is Kossanto, the hearth of the sunken pool, and she is the elder kin of the warden [[being-kelsipavokssnt|Kelsipavo Kossanto]].
 

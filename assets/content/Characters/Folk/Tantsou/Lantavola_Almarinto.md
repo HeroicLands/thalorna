@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Lantavola Almarinto is a woman of 940 years who stands 5' 11" tall and is of light build. Her dark brown hair is braided back, her eyes are green and her skin is tanned. A cord of knots is tied at her left wrist. She wears a gray-green cloak, and her bow is never out of reach.
+Lantavola Almarinto is a woman of 860 years who stands 5' 11" tall and is of light build. Her dark brown hair is braided back, her eyes are green and her skin is tanned. A cord of knots is tied at her left wrist. She wears a gray-green cloak, and her bow is never out of reach.
 
 # Dossier {#dossier}
 
-**Age 940. Watcher of the Edge. Wants the count of the packs made true and carried to someone who will act on it.**
+**Age 860. Watcher of the Edge. Wants the count of the packs made true and carried to someone who will act on it.**
 
 Lantavola Almarinto is a Senalo of the [[affiliation-nclvrvkkst|Enclave of Orvakkasto]], one of its youngest elders, who watches the edge between the standing half and the torn. The empire's rolls carry her as [[lore-tsaihuo|Tsaihwo]], a common warrior. Each dawn she counts the packs in the torn half and gives the count to the Orvakkanno. Her hearth is Almarinto, the hearth of the cupped hand.
 

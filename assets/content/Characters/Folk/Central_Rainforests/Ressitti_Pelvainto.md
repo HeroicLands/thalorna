@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Ressitti Pelvainto is a man of 1,500 years who stands 6' 5" tall and is of medium build. His gray hair is tied back at the neck, his eyes are violet, and his light skin is smooth, but a pale scar crosses the back of his left hand. He wears a gray-green cloak beaded with damp and carries a staff, and he moves through the fog as if it were clear air.
+Ressitti Pelvainto is a man of 1,420 years who stands 6' 5" tall and is of medium build. His gray hair is tied back at the neck, his eyes are violet, and his light skin is smooth, but a pale scar crosses the back of his left hand. He wears a gray-green cloak beaded with damp and carries a staff, and he moves through the fog as if it were clear air.
 
 # Dossier {#dossier}
 
-**Age 1,500. Lord of Talvesto. Wants nobody hurt on the ridge side of the fog.**
+**Age 1,420. Lord of Talvesto. Wants nobody hurt on the ridge side of the fog.**
 
 Ressitti Pelvainto is a lord of the [[affiliation-nclvtalvst|Enclave of Talvesto]], raised to the enclave's respect by every voice of the hearths. He tends the ridge side of the fog. His hearth is Pelvainto, the hearth of the low cloud.
 

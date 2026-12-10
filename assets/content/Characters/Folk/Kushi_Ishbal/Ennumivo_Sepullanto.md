@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Ennumivo Sepullanto is a man of 1,350 years who stands 6' 4" tall and is of light build. His silver hair is braided and tied up out of the water, his eyes are blue, and his fair skin is weathered brown on the backs of the hands. A scar of old webbing lies between the first two fingers of his left hand. He wears a short tunic of woven reed and carries a long pole of grown wood.
+Ennumivo Sepullanto is a man of 1,270 years who stands 6' 4" tall and is of light build. His silver hair is braided and tied up out of the water, his eyes are blue, and his fair skin is weathered brown on the backs of the hands. A scar of old webbing lies between the first two fingers of his left hand. He wears a short tunic of woven reed and carries a long pole of grown wood.
 
 # Dossier {#dossier}
 
-**Age 1,350. Lord of Ilkaivesto. Wants nothing done to the herons that has not been paid for.**
+**Age 1,270. Lord of Ilkaivesto. Wants nothing done to the herons that has not been paid for.**
 
 Ennumivo Sepullanto is a lord of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]]. The standing is respect and holds no land, hearth or office. His hearth is Sepullanto, the hearth of the floating weed. He is as often in a canoe as on a bank.
 

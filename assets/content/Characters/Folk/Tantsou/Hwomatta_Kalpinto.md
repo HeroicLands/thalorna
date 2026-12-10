@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Hwomatta Kalpinto is a woman of 1,150 years who stands 5' 10" tall and is of light build. Her brown hair is braided and wound about her head, her eyes are hazel and her fair skin is freckled. A pale old burn from pitch crosses her left palm. She wears a green tunic and a long leather apron, and her sleeves are pushed back to the elbow.
+Hwomatta Kalpinto is a woman of 1,070 years who stands 5' 10" tall and is of light build. Her brown hair is braided and wound about her head, her eyes are hazel and her fair skin is freckled. A pale old burn from pitch crosses her left palm. She wears a green tunic and a long leather apron, and her sleeves are pushed back to the elbow.
 
 # Dossier {#dossier}
 
-**Age 1,150. Yew Carver. Wants her carvings sold fairly, and the hearths kept from knowing how much she likes the human trade.**
+**Age 1,070. Yew Carver. Wants her carvings sold fairly, and the hearths kept from knowing how much she likes the human trade.**
 
 Hwomatta Kalpinto is a Senalo of the [[affiliation-nclvkkst|Enclave of Eikkasto]] who carves bows, boxes and combs from fallen yew and sells them at the forest's edge for the hearths. The empire's rolls carry her as [[lore-tsaihuo|Tsaihwo]], an artisan. She is the Senalo the edge villages know by name, and the only one whose goods carry no seal. Her hearth is Kalpinto, the hearth of pale wood.
 

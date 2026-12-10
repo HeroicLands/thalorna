@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Porkitta Lorraminto is a woman of 1,610 years who stands 6' 0" tall and is of light, wiry build. Her auburn hair is braided close, her eyes are green and her skin is tanned and weathered. A claw scar crosses her right shoulder. She wears a green-gray tunic and carries a short bow slung across her back.
+Porkitta Lorraminto is a woman of 1,530 years who stands 6' 0" tall and is of light, wiry build. Her auburn hair is braided close, her eyes are green and her skin is tanned and weathered. A claw scar crosses her right shoulder. She wears a green-gray tunic and carries a short bow slung across her back.
 
 # Dossier {#dossier}
 
-**Age 1,610. Orvakkanno, Keeper of the Living Wood. Wants the standing half held, the court's count of the packs corrected, and nobody sent into the torn half who has not been taught it.**
+**Age 1,530. Orvakkanno, Keeper of the Living Wood. Wants the standing half held, the court's count of the packs corrected, and nobody sent into the torn half who has not been taught it.**
 
 Porkitta Lorraminto is the Orvakkanno of the [[affiliation-nclvrvkkst|Enclave of Orvakkasto]], raised by every voice of the hearths to keep what the Earthshatter left standing. She keeps the standing forest, says aloud what the hearths agree and nothing they have not, and drives out an outlaw when they ask it. The empire's rolls carry her as [[lore-wohou|Wohou]], and she is the only keeper of the three enclaves who has drawn a bow against the Chaizho. Her hearth is Lorraminto, the hearth of woven cloth.
 

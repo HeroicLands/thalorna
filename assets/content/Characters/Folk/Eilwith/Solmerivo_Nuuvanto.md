@@ -34,14 +34,14 @@ data:
 
 # Appearance {#appearance}
 
-Solmerivo Nuuvanto is a man of 928 years who stands 6'2" tall and is of medium build, broad in the
+Solmerivo Nuuvanto is a man of 848 years who stands 6'2" tall and is of medium build, broad in the
 shoulder for a Senalo. His black hair is tied up out of the way, his eyes are gray, and his light skin
 is smooth, though his hands are stained green-brown to the wrist from bark and sap. He wears a leather
 apron over plain wool, and he smells of cut wood.
 
 # Dossier {#dossier}
 
-**Age 928. Tree-shaper and bowyer. Wants the wood's living work kept as well as it was made.**
+**Age 848. Tree-shaper and bowyer. Wants the wood's living work kept as well as it was made.**
 
 Solmerivo Nuuvanto is a tree-shaper of the [[affiliation-nclvhllwwd|Enclave of Seirasto]], of
 the hearth of Nuuvanto, the hearth of starlight. He grows the wood's dwellings into living oak and

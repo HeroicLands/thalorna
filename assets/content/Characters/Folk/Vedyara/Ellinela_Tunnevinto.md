@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Ellinela Tunnevinto is a woman of 1,450 years who stands 6' 1" tall and is of light build. Her black hair is braided in many fine plaits gathered at the nape, her eyes are a deep blue, and her olive skin is clear. A small pipe of pale wood hangs from a cord at her belt. Her speaking voice is low, and the hollow goes quiet when she sings.
+Ellinela Tunnevinto is a woman of 1,370 years who stands 6' 1" tall and is of light build. Her black hair is braided in many fine plaits gathered at the nape, her eyes are a deep blue, and her olive skin is clear. A small pipe of pale wood hangs from a cord at her belt. Her speaking voice is low, and the hollow goes quiet when she sings.
 
 # Dossier {#dossier}
 
-**Age 1,450. Lord of Helsaisto. Wants the hollow closed until the crowd at the hostel has gone home.**
+**Age 1,370. Lord of Helsaisto. Wants the hollow closed until the crowd at the hostel has gone home.**
 
 Ellinela Tunnevinto is a lord of the [[affiliation-nclvhlsst|Enclave of Helsaisto]], raised by every voice of the hearths for her singing, at the head of the valley the upper Bharava calls [[place-hermitshollw|the Hermits' Hollow]]. The standing is respect and holds no land, hearth or office. Her hearth is Tunnevinto, the hearth of the refrain.
 

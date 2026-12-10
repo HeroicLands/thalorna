@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Ruvalitta Nurellanto is a woman of 830 years who stands 5' 8" tall and is of light build. Her auburn hair is braided with a strand of green cord, her eyes are a clear blue, and her fair skin is freckled at the nose. Her palms are ridged with calluses from cord work. She wears a plain gown of bark-cloth and has a hank of vine cord looped at her belt that she knots without looking.
+Ruvalitta Nurellanto is a woman of 750 years who stands 5' 8" tall and is of light build. Her auburn hair is braided with a strand of green cord, her eyes are a clear blue, and her fair skin is freckled at the nose. Her palms are ridged with calluses from cord work. She wears a plain gown of bark-cloth and has a hank of vine cord looped at her belt that she knots without looking.
 
 # Dossier {#dossier}
 
-**Age 830. Weaver of Living Cord. Wants every knot to be one the hearths would own.**
+**Age 750. Weaver of Living Cord. Wants every knot to be one the hearths would own.**
 
 Ruvalitta Nurellanto is the cord-weaver of the [[affiliation-nclvlrnst|Enclave of Lirnasto]]. Her work is the living vine: she spins it into cord and rope and knots into it the signs the hearths use to mark the edge of their country. Her hearth is Nurellanto, the hearth of the hanging moss.
 
@@ -62,7 +62,7 @@ She wants every knot she ties to be one the hearths would own.
 
 ### Strengths
 
-She never mis-ties a knot, and she remembers every cord she has handled in eight centuries.
+She never mis-ties a knot, and she remembers every cord she has handled in seven centuries.
 
 ### Weaknesses
 

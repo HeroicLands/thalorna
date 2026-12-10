@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Lapurila Nuuvanto is a woman of 2,340 years who stands 6' 0" tall and is of light build. Her silver hair hangs loose to the waist, her eyes are violet and her pale skin is thin as paper at the temples. She wears a gray cloak against the ridge wind and carries nothing. When she reads the sky she does not blink.
+Lapurila Nuuvanto is a woman of 2,260 years who stands 6' 0" tall and is of light build. Her silver hair hangs loose to the waist, her eyes are violet and her pale skin is thin as paper at the temples. She wears a gray cloak against the ridge wind and carries nothing. When she reads the sky she does not blink.
 
 # Dossier {#dossier}
 
-**Age 2,340. Reader of the Stars. Wants the court's astrologers taught what the sky says and nothing it does not.**
+**Age 2,260. Reader of the Stars. Wants the court's astrologers taught what the sky says and nothing it does not.**
 
 Lapurila Nuuvanto is a Senalo of the [[affiliation-nclvkkst|Enclave of Eikkasto]] who reads the stars from the open ridge above the wood. The empire's rolls carry her as [[lore-tanchei|Tanchei]], and the court's astrologers write to her when their reckonings and the sky disagree. Her hearth is Nuuvanto, the hearth of starlight.
 

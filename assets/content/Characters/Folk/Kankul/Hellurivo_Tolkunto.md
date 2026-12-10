@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Hellurivo Tolkunto is a man of 1,760 years who stands 6' 5" tall and is of light build. His white hair hangs loose to the middle of his back, his eyes are a deep leaf-green, and his tanned skin is smooth as a young man's. Both palms are stained green to the wrist. He wears a tunic of undyed bark-cloth and carries a staff of grown wood that bears no mark of a blade.
+Hellurivo Tolkunto is a man of 1,680 years who stands 6' 5" tall and is of light build. His white hair hangs loose to the middle of his back, his eyes are a deep leaf-green, and his tanned skin is smooth as a young man's. Both palms are stained green to the wrist. He wears a tunic of undyed bark-cloth and carries a staff of grown wood that bears no mark of a blade.
 
 # Dossier {#dossier}
 
-**Age 1,760. Lord of Lirnasto. Wants the old jungle left as it is.**
+**Age 1,680. Lord of Lirnasto. Wants the old jungle left as it is.**
 
 Hellurivo Tolkunto is a lord of the [[affiliation-nclvlrnst|Enclave of Lirnasto]], raised by every voice of the hearths. His hearth is Tolkunto, the hearth of the buttress root. He has never come to an edge town of [[affiliation-kankul|K'ankul]] and has never been asked to.
 

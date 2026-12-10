@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Rukkola Elvìrinte is a 4,130-year-old woman who stands 6'3" tall and is of light build. Her hair is white and worn loose, and her gray eyes are the gray of the sea under cloud. She dresses in undyed gray, as the Senali of Serenthale do, and goes barefoot on every ground. She is very still, and when she turns her head the whole of her attention turns with it.
+Rukkola Elvìrinte is a 4,050-year-old woman who stands 6'3" tall and is of light build. Her hair is white and worn loose, and her gray eyes are the gray of the sea under cloud. She dresses in undyed gray, as the Senali of Serenthale do, and goes barefoot on every ground. She is very still, and when she turns her head the whole of her attention turns with it.
 
 # Dossier {#dossier}
 

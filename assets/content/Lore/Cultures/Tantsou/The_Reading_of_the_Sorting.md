@@ -140,7 +140,7 @@ It is entered.
 
 [The reader:]{.speaker}/
 The earth wants an official./
-Six thousand nine hundred and fifty-eight years ago/
+Six thousand eight hundred and seventy-eight years ago/
 every star stood in its own rank,/
 the five had their ranks, every bureau had its officials, and the bureaus of heaven opened./
 It is the zero of every bureau./

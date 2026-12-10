@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Nuuvala Hwomanto is a woman of 2,180 years who stands 5' 11" tall and is of light build. Her white hair hangs loose, her eyes are gray and her pale skin is faintly translucent. She wears a green wool robe and a pouch of herbs at the belt. Her hands are warm in any weather.
+Nuuvala Hwomanto is a woman of 2,100 years who stands 5' 11" tall and is of light build. Her white hair hangs loose, her eyes are gray and her pale skin is faintly translucent. She wears a green wool robe and a pouch of herbs at the belt. Her hands are warm in any weather.
 
 # Dossier {#dossier}
 
-**Age 2,180. Healer of the Wood. Wants the standing half mended, and the archers who come back from the torn half given time before they go again.**
+**Age 2,100. Healer of the Wood. Wants the standing half mended, and the archers who come back from the torn half given time before they go again.**
 
 Nuuvala Hwomanto is a Senalo of the [[affiliation-nclvrvkkst|Enclave of Orvakkasto]] who tends the trees at the edge of the torn half, binding the roots the Earthshatter bared, and heals the archers who come back wounded. The empire's rolls carry her as [[lore-tanchei|Tanchei]], a sage of the natural world. Her hearth is Hwomanto, the hearth of the first warmth.
 

@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Almaritti Unturonto is a man of 1,730 years who stands 6' 2" tall and is of light build. His gray hair is bound with a leather thong, his eyes are gray and his pale skin is lightly creased. He wears a gray coat and carries a short staff of yew. His voice carries across a clearing without being raised.
+Almaritti Unturonto is a man of 1,650 years who stands 6' 2" tall and is of light build. His gray hair is bound with a leather thong, his eyes are gray and his pale skin is lightly creased. He wears a gray coat and carries a short staff of yew. His voice carries across a clearing without being raised.
 
 # Dossier {#dossier}
 
-**Age 1,730. Keeper of the Tellings. Wants the tellings given to the young whole and withheld from the court.**
+**Age 1,650. Keeper of the Tellings. Wants the tellings given to the young whole and withheld from the court.**
 
 Almaritti Unturonto is a Senalo of the [[affiliation-nclvkkst|Enclave of Eikkasto]] who keeps the hearths' tellings, the accounts the enclave tells itself, and teaches them to the young. The empire's rolls carry him as [[lore-tanchei|Tanchei]]. Every solstice a sage at court asks what the hearths remember of the wall's raising, and each year he gives the same answer. His hearth is Unturonto, the hearth of winter.
 

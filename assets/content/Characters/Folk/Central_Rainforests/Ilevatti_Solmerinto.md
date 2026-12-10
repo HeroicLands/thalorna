@@ -37,11 +37,11 @@ data:
 
 # Appearance {#appearance}
 
-Ilevatti Solmerinto is a man of 1,300 years who stands 6' 4" tall and is of light build. His black hair is worn in a single braid down his back, his eyes are green, and his tanned skin is smooth. He wears a short tunic of undyed bark-cloth and goes barefoot, and he paces while he argues.
+Ilevatti Solmerinto is a man of 1,220 years who stands 6' 4" tall and is of light build. His black hair is worn in a single braid down his back, his eyes are green, and his tanned skin is smooth. He wears a short tunic of undyed bark-cloth and goes barefoot, and he paces while he argues.
 
 # Dossier {#dossier}
 
-**Age 1,300. Lord of Solmeristo. Wants the hungry tribe fed before its hunger becomes a story told at the river.**
+**Age 1,220. Lord of Solmeristo. Wants the hungry tribe fed before its hunger becomes a story told at the river.**
 
 Ilevatti Solmerinto is a lord of the [[affiliation-nclvslmrst|Enclave of Solmeristo]], raised to the enclave's respect by every voice of the hearths. His hearth is Solmerinto, the hearth of the smell of rain, the same word the enclave takes its name from.
 

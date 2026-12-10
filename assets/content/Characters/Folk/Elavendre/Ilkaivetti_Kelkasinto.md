@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Ilkaivetti Kelkasinto is a 1,588-year-old man who stands 6'2" tall and is of light build. His dark brown hair is tied back from a face that has stood in a great deal of wind, and his eyebrows are white with salt. His gray eyes rarely rest on anything near.
+Ilkaivetti Kelkasinto is a 1,508-year-old man who stands 6'2" tall and is of light build. His dark brown hair is tied back from a face that has stood in a great deal of wind, and his eyebrows are white with salt. His gray eyes rarely rest on anything near.
 
 # Dossier {#dossier}
 

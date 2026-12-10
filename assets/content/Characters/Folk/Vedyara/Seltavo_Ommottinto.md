@@ -37,11 +37,11 @@ data:
 
 # Appearance {#appearance}
 
-Seltavo Ommottinto is a man of 1,620 years who stands 6' 5" tall and is of medium build, broader in the shoulder than most of his people. His black hair is braided close to his head, his eyes are a dark green, and his skin is tanned by long seasons in the open hollows. Both forearms carry old burn scars, pale against the brown. He wears a leather jerkin blackened at the cuffs and carries a long knife and a pot of banked embers on a cord.
+Seltavo Ommottinto is a man of 1,540 years who stands 6' 5" tall and is of medium build, broader in the shoulder than most of his people. His black hair is braided close to his head, his eyes are a dark green, and his skin is tanned by long seasons in the open hollows. Both forearms carry old burn scars, pale against the brown. He wears a leather jerkin blackened at the cuffs and carries a long knife and a pot of banked embers on a cord.
 
 # Dossier {#dossier}
 
-**Age 1,620. Lord of Tilvaisto. Wants the deep hollow burned out before it kills again.**
+**Age 1,540. Lord of Tilvaisto. Wants the deep hollow burned out before it kills again.**
 
 Seltavo Ommottinto is a lord of the [[affiliation-nclvtlvst|Enclave of Tilvaisto]], raised by every voice of the hearths for the hollows he has burned clean of [[being-glowvine|glowvines]] below the ridge the upper Bharava calls [[place-standlights|the Standing Lights]]. The standing is respect and holds no land, hearth or office. His hearth is Ommottinto, the hearth of the hollow.
 

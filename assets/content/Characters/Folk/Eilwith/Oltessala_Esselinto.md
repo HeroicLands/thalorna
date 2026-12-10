@@ -37,14 +37,14 @@ data:
 
 # Appearance {#appearance}
 
-Oltessala Esselinto is a woman of 3,028 years who stands 6'3" tall and is of light build. Her hair is
+Oltessala Esselinto is a woman of 2,948 years who stands 6'3" tall and is of light build. Her hair is
 white and falls loose to her waist, her eyes are gray and very steady, and her pale skin is clear and
 unlined. A thin white scar crosses the palm of her left hand. She wears a long gray-green robe and goes
 barefoot in the wood in every season.
 
 # Dossier {#dossier}
 
-**Age 3,028. The Lonkunno, Keeper of the Wood. Wants Seirasto kept, and kept to itself.**
+**Age 2,948. The Lonkunno, Keeper of the Wood. Wants Seirasto kept, and kept to itself.**
 
 Oltessala Esselinto is the **Lonkunno** of the [[affiliation-nclvhllwwd|Enclave of Seirasto]],
 the Keeper of the Wood, raised by every voice of the hearths at the heart of the wood. She holds the

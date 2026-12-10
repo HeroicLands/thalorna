@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Miskotta Okkelanto is a woman of 980 years who stands 5' 7" tall and is of light build. Her brown hair is braided with a green reed, her eyes are green, and her olive skin is scored at the fingers with a hundred small white scars from reed edges. She wears a short gown woven of fine reed and goes barefoot in the shallows.
+Miskotta Okkelanto is a woman of 900 years who stands 5' 7" tall and is of light build. Her brown hair is braided with a green reed, her eyes are green, and her olive skin is scored at the fingers with a hundred small white scars from reed edges. She wears a short gown woven of fine reed and goes barefoot in the shallows.
 
 # Dossier {#dossier}
 
-**Age 980. Weaver of Living Reed. Wants her work to outlast the reeds.**
+**Age 900. Weaver of Living Reed. Wants her work to outlast the reeds.**
 
 Miskotta Okkelanto is the reed-weaver of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]]. The [[lore-flksenali|Senali]] would rather grow what they need than build it, and her work is the reed: she sings the living reed into whatever the hearths ask and weaves it fine enough for cloth. Her hearth is Okkelanto, the hearth of the heron's perch.
 

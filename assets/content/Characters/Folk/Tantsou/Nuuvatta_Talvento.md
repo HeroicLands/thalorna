@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Nuuvatta Talvento is a woman of 1,840 years who stands 6' 2" tall and is of light build. Her silver hair falls straight to her knees, her eyes are gray and her pale skin is smooth and faintly translucent. She wears a robe of undyed linen with a sash, and a sprig of dried yarrow is always tucked into the sash. In the court's presence she wears the silk the empire gave the office, and she wears it as if borrowing it.
+Nuuvatta Talvento is a woman of 1,760 years who stands 6' 2" tall and is of light build. Her silver hair falls straight to her knees, her eyes are gray and her pale skin is smooth and faintly translucent. She wears a robe of undyed linen with a sash, and a sprig of dried yarrow is always tucked into the sash. In the court's presence she wears the silk the empire gave the office, and she wears it as if borrowing it.
 
 # Dossier {#dossier}
 
-**Age 1,840. Nelpenno, Keeper of the Herbs. Wants the forest left to the hearths and the court answered in a way that costs the hearths nothing they have not agreed to give.**
+**Age 1,760. Nelpenno, Keeper of the Herbs. Wants the forest left to the hearths and the court answered in a way that costs the hearths nothing they have not agreed to give.**
 
 Nuuvatta Talvento is the Nelpenno of the [[affiliation-nclvnlpst|Enclave of Nelpesto]], raised by every voice of the hearths to keep the Herb Wood. She keeps the forest, says aloud what the hearths agree and nothing they have not, and drives out an outlaw when they ask it. The empire's rolls carry her as [[lore-zhazho|Zhazho]], one of the very few Elder lords it ranks so, and the rank makes her the Senalo who deals with the throne. Her hearth is Talvento, the hearth of the low fog.
 

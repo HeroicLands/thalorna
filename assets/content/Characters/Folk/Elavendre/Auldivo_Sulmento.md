@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Auldivo Sulmento is an 813-year-old man who stands 6'5" tall and is of light build. His dark brown hair is tied back, and his blue eyes are far-sighted and seldom blink. He wears gray and green and sits very still, often for a whole day.
+Auldivo Sulmento is a 733-year-old man who stands 6'5" tall and is of light build. His dark brown hair is tied back, and his blue eyes are far-sighted and seldom blink. He wears gray and green and sits very still, often for a whole day.
 
 # Dossier {#dossier}
 

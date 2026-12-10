@@ -38,11 +38,11 @@ data:
 
 # Appearance {#appearance}
 
-Tellakila Hummarinto is a woman of 2,400 years who stands 6' 2" tall and is of light build. Her silver hair falls long and straight to her waist, her eyes are gray, and her olive skin is smooth. She wears a long robe the green of wet moss and a cord of braided vine at her wrist, and she stands so still while others speak that a speaker forgets she is there.
+Tellakila Hummarinto is a woman of 2,320 years who stands 6' 2" tall and is of light build. Her silver hair falls long and straight to her waist, her eyes are gray, and her olive skin is smooth. She wears a long robe the green of wet moss and a cord of braided vine at her wrist, and she stands so still while others speak that a speaker forgets she is there.
 
 # Dossier {#dossier}
 
-**Age 2,400. Solmerinno of Solmeristo. Wants the hearths to agree before anything is done at the edge.**
+**Age 2,320. Solmerinno of Solmeristo. Wants the hearths to agree before anything is done at the edge.**
 
 Tellakila Hummarinto is the Solmerinno, the Keeper of the Smell of Rain, of the [[affiliation-nclvslmrst|Enclave of Solmeristo]], the Senali of the tract between the great rivers of [[place-cntrlrnfrsts|the Central Rainforests]]. The hearths raised her to the office by every voice, and she holds it for as long as they do not raise another. Her hearth is Hummarinto, the hearth of the heavy vine.
 

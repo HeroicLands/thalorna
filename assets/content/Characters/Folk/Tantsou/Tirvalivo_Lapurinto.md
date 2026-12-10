@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Tirvalivo Lapurinto is a man of 1,120 years who stands 6' 3" tall and is of light, wiry build. His brown hair is braided and wound about the head, his eyes are green and his skin is tanned from the open edge of the wood. He wears a green-gray tunic and leggings cut for walking, and he carries an unstrung long bow stave as another man carries a staff.
+Tirvalivo Lapurinto is a man of 1,040 years who stands 6' 3" tall and is of light, wiry build. His brown hair is braided and wound about the head, his eyes are green and his skin is tanned from the open edge of the wood. He wears a green-gray tunic and leggings cut for walking, and he carries an unstrung long bow stave as another man carries a staff.
 
 # Dossier {#dossier}
 
-**Age 1,120. Lord of Nelpesto. Wants no archer of the hearths sent beyond what the hearths have agreed, and the imperial officers taught that the wood has a boundary.**
+**Age 1,040. Lord of Nelpesto. Wants no archer of the hearths sent beyond what the hearths have agreed, and the imperial officers taught that the wood has a boundary.**
 
 Tirvalivo Lapurinto is a lord of the [[affiliation-nclvnlpst|Enclave of Nelpesto]], raised by the hearths for things done at the forest's edge. A lord holds no ground and governs nothing by the standing. He speaks for the hearths' archers and scouts, and the empire's rolls carry him as [[lore-wohou|Wohou]], an officer. Human commanders count Senalian archers unreliable for holding back. He is the one who tells them why.
 

@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Aldessevo Lapurinto is a 2,020-year-old man who stands 6'7" tall and is of light build. His white hair is long and loose, and his gray eyes are pale as ash. An old burn crosses the back of his left hand, the only scar on him.
+Aldessevo Lapurinto is a 1,940-year-old man who stands 6'7" tall and is of light build. His white hair is long and loose, and his gray eyes are pale as ash. An old burn crosses the back of his left hand, the only scar on him.
 
 # Dossier {#dossier}
 

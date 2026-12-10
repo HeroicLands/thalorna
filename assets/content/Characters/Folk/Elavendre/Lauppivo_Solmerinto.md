@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Lauppivo Solmerinto is a 2,258-year-old man who stands 6'5" tall and is of light build. His fair hair is long and braided with birch catkins in spring, and his blue eyes are quick to smile. He wears gray, and an Áelendan cloak-pin of carved horn given to him by a chief of the forest's edge.
+Lauppivo Solmerinto is a 2,178-year-old man who stands 6'5" tall and is of light build. His fair hair is long and braided with birch catkins in spring, and his blue eyes are quick to smile. He wears gray, and an Áelendan cloak-pin of carved horn given to him by a chief of the forest's edge.
 
 # Dossier {#dossier}
 

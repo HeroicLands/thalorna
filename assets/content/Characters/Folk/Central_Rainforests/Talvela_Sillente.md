@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Talvela Sìllente is a woman of 1,100 years who stands 6' tall and is of light build. Her black hair is braided with strands of gray moss, her eyes are blue, and her pale skin is smooth. She wears a dark green robe and goes barefoot, and when she is not singing she hums under her breath without seeming to know it.
+Talvela Sìllente is a woman of 1,020 years who stands 6' tall and is of light build. Her black hair is braided with strands of gray moss, her eyes are blue, and her pale skin is smooth. She wears a dark green robe and goes barefoot, and when she is not singing she hums under her breath without seeming to know it.
 
 # Dossier {#dossier}
 
-**Age 1,100. Keeper of the Songs. Wants the songs of Talvesto kept whole.**
+**Age 1,020. Keeper of the Songs. Wants the songs of Talvesto kept whole.**
 
 Talvela Sìllente is a member of the [[affiliation-nclvtalvst|Enclave of Talvesto]] who keeps the enclave's songs. Her hearth is Sìllente, the hearth of the rising note.
 

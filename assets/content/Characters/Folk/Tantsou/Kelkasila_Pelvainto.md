@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Kelkasila Pelvainto is a woman of 1,540 years who stands 5' 11" tall and is of light build. Her chestnut hair is braided and pinned under a wide straw hat, her eyes are brown and her fair skin is freckled across the nose. Her fingers are stained green to the first knuckle. She wears a leather apron over a green tunic, and a pair of small bronze shears hangs at her belt.
+Kelkasila Pelvainto is a woman of 1,460 years who stands 5' 11" tall and is of light build. Her chestnut hair is braided and pinned under a wide straw hat, her eyes are brown and her fair skin is freckled across the nose. Her fingers are stained green to the first knuckle. She wears a leather apron over a green tunic, and a pair of small bronze shears hangs at her belt.
 
 # Dossier {#dossier}
 
-**Age 1,540. Keeper of the Clearings. Wants the forest's herbs gathered as the calendar says and the factor at the edge given what he has paid for and no more.**
+**Age 1,460. Keeper of the Clearings. Wants the forest's herbs gathered as the calendar says and the factor at the edge given what he has paid for and no more.**
 
 Kelkasila Pelvainto is a Senalo of the [[affiliation-nclvnlpst|Enclave of Nelpesto]] who tends the clearings where the herbs are grown and gathered. She meets the empire's factor at the forest's edge, hands over what the hearths have agreed to send and takes the empire's payment, which the hearths do not need and accept. The empire's rolls carry her as [[lore-tsaihuo|Tsaihwo]], an artisan of herbs. Her hearth is Pelvainto, the hearth of the low cloud.
 

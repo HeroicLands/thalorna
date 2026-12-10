@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Esselitta Toimunto is a woman of 1,920 years who stands 6' 1" tall and is of light build. Her silver hair is bound at the neck with a cord, her eyes are gray and her pale skin is smooth and still. She wears a gray robe, and a ring of polished yew is on her left hand. She sits very straight and listens with her whole face.
+Esselitta Toimunto is a woman of 1,840 years who stands 6' 1" tall and is of light build. Her silver hair is bound at the neck with a cord, her eyes are gray and her pale skin is smooth and still. She wears a gray robe, and a ring of polished yew is on her left hand. She sits very straight and listens with her whole face.
 
 # Dossier {#dossier}
 
-**Age 1,920. Eikkanno, Keeper of the Yew. Wants the wood left in peace and the sages kept from the quarrels of the halls they advise.**
+**Age 1,840. Eikkanno, Keeper of the Yew. Wants the wood left in peace and the sages kept from the quarrels of the halls they advise.**
 
 Esselitta Toimunto is the Eikkanno of the [[affiliation-nclvkkst|Enclave of Eikkasto]], raised by every voice of the hearths to keep the Yew Wood. She keeps the forest, says aloud what the hearths agree and nothing they have not, and drives out an outlaw when they ask it. The empire's rolls carry her as [[lore-tanchei|Tanchei]], and she answers for the sages the enclave sends to advise human halls at court. Her hearth is Toimunto, the hearth of the turning year.
 

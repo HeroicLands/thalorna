@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Lauhitta Peskonto is a woman of 900 years who stands 5' 11" tall and is of light build. Her black hair is braided and pinned up in a coil, her eyes are brown, and her olive skin is lined at the corners of the eyes. Her hands are stained green with pitch to the wrist and cannot be washed clean. She wears a long apron of oiled leather over a plain gown and carries a knife made of a single horn.
+Lauhitta Peskonto is a woman of 820 years who stands 5' 11" tall and is of light build. Her black hair is braided and pinned up in a coil, her eyes are brown, and her olive skin is lined at the corners of the eyes. Her hands are stained green with pitch to the wrist and cannot be washed clean. She wears a long apron of oiled leather over a plain gown and carries a knife made of a single horn.
 
 # Dossier {#dossier}
 
-**Age 900. Singer of the Pines. Wants the pines to grow the way they are asked.**
+**Age 820. Singer of the Pines. Wants the pines to grow the way they are asked.**
 
 Lauhitta Peskonto is a member of the [[affiliation-nclvhrsllnk|Enclave of Hersellonku]] who sings the living pine. The [[lore-flksenali|Senali]] would rather grow what they need than build it, and she is the one the hearths ask when a pine is to be grown into a shape. Her own hearth is Peskonto, the hearth of the thin smoke.
 

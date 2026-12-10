@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Raltila Oltessanto is a 2,932-year-old woman who stands 6'4" tall and is of light build. Her silver hair is bound at the nape with a cord of plaited grass, and her violet eyes are steady and unhurried. She wears plain gray and no ornament.
+Raltila Oltessanto is a 2,852-year-old woman who stands 6'4" tall and is of light build. Her silver hair is bound at the nape with a cord of plaited grass, and her violet eyes are steady and unhurried. She wears plain gray and no ornament.
 
 # Dossier {#dossier}
 

@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Auverila Halkorinto is a woman of 1,420 years who stands 5' 9" tall and is of light build. Her long gray hair is loose and unbound, her skin is pale and fine as paper, and her left eye is clouded the color of lake ice. Her right eye is a clear gray. She wears a long gown of undyed linen and sits for hours at the edge of a lake with her feet in the water.
+Auverila Halkorinto is a woman of 1,340 years who stands 5' 9" tall and is of light build. Her long gray hair is loose and unbound, her skin is pale and fine as paper, and her left eye is clouded the color of lake ice. Her right eye is a clear gray. She wears a long gown of undyed linen and sits for hours at the edge of a lake with her feet in the water.
 
 # Dossier {#dossier}
 
-**Age 1,420. Seer of the Lakes. Wants to read what the water shows and to say it plainly.**
+**Age 1,340. Seer of the Lakes. Wants to read what the water shows and to say it plainly.**
 
 Auverila Halkorinto is the seer of the [[affiliation-nclvhrsllnk|Enclave of Hersellonku]]. She reads the still surface of the far lakes, a craft the Senali keep among the oldest they have, and gives what she has read and not what she thinks of it. Her hearth is Halkorinto, the hearth of the cold shore.
 

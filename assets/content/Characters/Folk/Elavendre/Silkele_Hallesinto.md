@@ -34,7 +34,7 @@ data:
 
 # Appearance {#appearance}
 
-Sìlkele Hallesinto is a 3,368-year-old woman who stands 6'0" tall and is of light build. Her silver hair is braided in one long rope, and her eyes are green. Her voice is low in speech and carries a long way in song.
+Sìlkele Hallesinto is a 3,288-year-old woman who stands 6'0" tall and is of light build. Her silver hair is braided in one long rope, and her eyes are green. Her voice is low in speech and carries a long way in song.
 
 # Dossier {#dossier}
 
