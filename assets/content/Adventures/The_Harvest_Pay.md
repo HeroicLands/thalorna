@@ -35,7 +35,7 @@ data:
   packFolder: adventures
 ---
 
-In the [[place-velanthrgn|Velanthia Region]] the Hosts are paid at harvest. The riders who hold the grass, the passes and the toll roads serve a river-prince for grain and silver, and they can walk away; in 697 AF the [[affiliation-hsttrvl|Tarvál Host]] took the port's pay instead of the lowland prince's after a short harvest ([[lore-tarvalturn|The Tarvál Host Changes Sides]]), and every prince has feared a change of sides since. This year the rain came late to the eastern fields. This frame runs from the late rain to the snow on the passes. Through that season every prince must find his Hosts' pay, every Host must decide what its prince's promise is worth, and every barn, ledger and fort in the land is asked to give up what it holds.
+In the [[place-velanthrgn|Velanthia Region]] the Hosts are paid at harvest. The riders who hold the grass, the passes and the toll roads serve a river-prince for grain and silver, and they can walk away; in 617 AF the [[affiliation-hsttrvl|Tarvál Host]] took the port's pay instead of the lowland prince's after a short harvest ([[lore-tarvalturn|The Tarvál Host Changes Sides]]), and every prince has feared a change of sides since. This year the rain came late to the eastern fields. This frame runs from the late rain to the snow on the passes. Through that season every prince must find his Hosts' pay, every Host must decide what its prince's promise is worth, and every barn, ledger and fort in the land is asked to give up what it holds.
 
 ## The Situation and the Stakes {#the-situation}
 

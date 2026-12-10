@@ -17,7 +17,7 @@ data:
 
 ## Overview {#overview}
 
-The [[place-bldfldyharvalen|Blood-field of Yarvalen]] is the worst of Provénzia's [[lore-bloodfields|blood-fields]], a withering made when the Nordheim fleets threw down [[place-yharvalenhenge|Yarvalen Henge]] about 520 AF. It lay quiet for two centuries. Now it is awake, and the harm spreads outward from the broken stones every season: crops fail, beasts sicken and the soil sours. The farms nearest it are being given up, and the families who leave them walk to [[place-batarencity|Bataren City]] with nothing to sell.
+The [[place-bldfldyharvalen|Blood-field of Yarvalen]] is the worst of Provénzia's [[lore-bloodfields|blood-fields]], a withering made when the Nordheim fleets threw down [[place-yharvalenhenge|Yarvalen Henge]] about 440 AF. It lay quiet for two centuries. Now it is awake, and the harm spreads outward from the broken stones every season: crops fail, beasts sicken and the soil sours. The farms nearest it are being given up, and the families who leave them walk to [[place-batarencity|Bataren City]] with nothing to sell.
 
 [[affiliation-sacredforge|The Sacred Forge]] says from every pulpit in the north that the cult of [[affiliation-blackflame|the Black Flame]] is rousing the field on purpose. Nobody with authority believes the Forge, which is an interested party, and the most senior Flame lord in the kingdom is [[being-avaarlzlvrn|Avaarl Zilavren]], Earl of Hárivren, whom nobody can touch. The [[affiliation-aelndntrbs|Áelendan]] watch the broken henge from the mountains.
 

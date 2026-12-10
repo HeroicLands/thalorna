@@ -25,7 +25,7 @@ data:
   packFolder: adventures
 ---
 
-[[being-hrundthrsk|Hrundselda Thraskumak]] was elected Harbormaster of [[affiliation-calypsa|Kalipsa]] at the spring sitting of 717 for a single three-year term, and at the spring sitting of 720 it ends. She may not stand again. The [[affiliation-captnscncl|Captains' Council]] elects her successor from among its own members, by voices weighted by the tonnage each house brought to the spring census, and the two houses that want the office are counting the same hulls. This frame runs through the year to the sitting. The party leaders hire outsiders to find leverage, votes and tonnage, and the campaign is one of intrigue that ends when the Council puts the question.
+[[being-hrundthrsk|Hrundselda Thraskumak]] was elected Harbormaster of [[affiliation-calypsa|Kalipsa]] at the spring sitting of 637 for a single three-year term, and at the spring sitting of 640 it ends. She may not stand again. The [[affiliation-captnscncl|Captains' Council]] elects her successor from among its own members, by voices weighted by the tonnage each house brought to the spring census, and the two houses that want the office are counting the same hulls. This frame runs through the year to the sitting. The party leaders hire outsiders to find leverage, votes and tonnage, and the campaign is one of intrigue that ends when the Council puts the question.
 
 ## The Situation and the Stakes {#the-situation}
 
@@ -54,7 +54,7 @@ The stakes are who holds the harbor, the forts, the customs and the navy for the
 : Leader of the newer houses, who wants proof that the pilots' boat was off its station and proof that the old houses have bought an arbitrator.
 
 [[being-skruldhvrn|Skruldthann Hvarnumak]], eldest living Past Harbormaster
-: Harbormaster from 714 to 717, who speaks before the others at every sitting.
+: Harbormaster from 634 to 637, who speaks before the others at every sitting.
 
 [[being-mirvirnlth|Mirvir Nulthumak]], Clerk of the Council
 : A salaried officer, not a Councilor, who keeps the census roll and the record of every sitting, and counts the voices when the Harbormaster puts the question.

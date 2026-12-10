@@ -445,7 +445,7 @@ None he names.
 2. **The dinner for the hosts.** At [[place-beravel|Péravel]], the ambassador means to return the Loremaster's hospitality with a dinner, and Geldar needs what the town's cooks will not sell to a rival kitchen. He asks the party to find another seller.
 
 :::secret {title="What the Game Master knows"}
-Geldar is an acolyte and spy of the [[affiliation-selmoros|Faith of Sélmoros]], a Novice of the Silent Watch who reports to the faith on the households he serves. In 717 he cooked in the house of the Ondarethan senator [[being-balothnemirina|Baloth Nemirina]] at [[place-thornbury|Thornburi]], and he let in the men who kidnapped and murdered the senator. That past can be used against him, and he may use it himself, as a bargaining chip or to raise his standing among the Sélmorans. He may be planning poisonings or sabotage.
+Geldar is an acolyte and spy of the [[affiliation-selmoros|Faith of Sélmoros]], a Novice of the Silent Watch who reports to the faith on the households he serves. In 637 he cooked in the house of the Ondarethan senator [[being-balothnemirina|Baloth Nemirina]] at [[place-thornbury|Thornburi]], and he let in the men who kidnapped and murdered the senator. That past can be used against him, and he may use it himself, as a bargaining chip or to raise his standing among the Sélmorans. He may be planning poisonings or sabotage.
 
 **Hook: a face from Thornburi.** A traveler from Thornburi who knew the senator's household recognizes the cook. Exposed, Geldar bargains, runs or turns to sabotage.
 :::

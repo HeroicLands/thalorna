@@ -43,7 +43,7 @@ Baloth Nemirina sat in the [[affiliation-senatondrth|Senate of Ondareth]] for el
 
 He came to it by service in the levy of the [[affiliation-repblcndrth|Republic of Ondareth]], as the Republic's law holds an officer should, and he held land outside [[place-thornbury|Thornburi]] and a town house inside its walls. In the Senate he sat on the middle benches and spoke on roads, drains and the building of the town.
 
-In 717 he was taken from his town house at night, and his body was found nine days later outside the walls. The Senate's inquiry named no one, and the killing is unsolved. His family still pays for any word of who took him.
+In 637 he was taken from his town house at night, and his body was found nine days later outside the walls. The Senate's inquiry named no one, and the killing is unsolved. His family still pays for any word of who took him.
 
 ## Psyche
 

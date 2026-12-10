@@ -17,7 +17,7 @@ data:
 
 ## Overview {#overview}
 
-Forty brood mares leave the southern highland grazing in a Durrask raid during the summer of 719. The herdsmen who pursue kill [[being-kadrum|Kadrum]]’s brother at a ford. Now [[place-stonyford|Stoniford]] needs its breeding stock, the levy draws away the riders, and Kadrum offers horses for the killers’ names. The party can recover property, carry testimony or sell a name; those are different acts with different victims.
+Forty brood mares leave the southern highland grazing in a Durrask raid during the summer of 639. The herdsmen who pursue kill [[being-kadrum|Kadrum]]’s brother at a ford. Now [[place-stonyford|Stoniford]] needs its breeding stock, the levy draws away the riders, and Kadrum offers horses for the killers’ names. The party can recover property, carry testimony or sell a name; those are different acts with different victims.
 
 ## What Is Really Happening {#what-is-really-happening}
 

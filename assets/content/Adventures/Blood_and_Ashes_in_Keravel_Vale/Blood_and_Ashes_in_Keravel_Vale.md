@@ -37,7 +37,7 @@ data:
 
 **Ilovren.** [[being-kilanilvrl|Kilan Ilovrel na Ilovren]], lord of the neighboring lordship, offers the Marshal his men and his advice, and his advice is that Belsaren needs a new lord.
 
-**The hills.** East of Belsaren rise [[place-bloodhills|the Blood Hills]], the blood-field of [[lore-bloodhillsbtl|the battle]] in which the Cohorts of Gashang and the Knights of the Sacred Forge destroyed each other about 248 AF. The legend puts the Black Flame's maul in a trapped cave shrine there, and the Flame's keepers at the shrine are more numerous this year than the Forge's knights can remember. Beyond the vale to the northeast, [[being-kaldinlnvl|Kaldin al Lénavel na Leravren]], a lord of the Zuravel clan and an open adherent of [[affiliation-blackflame|the Black Flame]], holds [[place-leravren|Leravren]] and the road to the mountains.
+**The hills.** East of Belsaren rise [[place-bloodhills|the Blood Hills]], the blood-field of [[lore-bloodhillsbtl|the battle]] in which the Cohorts of Gashang and the Knights of the Sacred Forge destroyed each other about 168 AF. The legend puts the Black Flame's maul in a trapped cave shrine there, and the Flame's keepers at the shrine are more numerous this year than the Forge's knights can remember. Beyond the vale to the northeast, [[being-kaldinlnvl|Kaldin al Lénavel na Leravren]], a lord of the Zuravel clan and an open adherent of [[affiliation-blackflame|the Black Flame]], holds [[place-leravren|Leravren]] and the road to the mountains.
 
 The stakes are who holds Belsaren when the season ends, whether its Tanevar village survives the holding, and whose hands the [[scenario-maulgashng|Maul of Gashang]] comes out of the hills in, if it comes out at all.
 

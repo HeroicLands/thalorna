@@ -51,7 +51,7 @@ Every twelve years a quarter of a million people stand on [[place-melkaground|th
 
 **The day.** The Surta temple's sighting of the year fixes the Melka's date. [[affiliation-ganokashalda|The Reckoners' College]] computes the year instead, and the two methods have differed by a day for as long as anyone has checked. A day moves the opening of the thirty days, and a court states which method it follows.
 
-**The roll.** The roll at Sangema is the confederation's standing argument. Which circuit a border janpoda belongs to has gone to litigation for generations. The descendants of [Tirnugram]{.name data-type="affiliation/polity"}, burned in its own hall by the conch-door adventurer and mourned at the Melka of 320, have never accepted the division of its land.
+**The roll.** The roll at Sangema is the confederation's standing argument. Which circuit a border janpoda belongs to has gone to litigation for generations. The descendants of [Tirnugram]{.name data-type="affiliation/polity"}, burned in its own hall by the conch-door adventurer and mourned at the Melka of 240, have never accepted the division of its land.
 
 The stakes are who speaks for the confederation, whether a kingdom can become a janpoda again, and where the subcontinent's gold is counted.
 
@@ -124,7 +124,7 @@ Surtamoya and Bharanamoya have not agreed on a successor, and each is preparing 
 : the ground and the temple that convenes it
 
 [[lore-thirdcmpct|The Third Compact]] · [[lore-silenthall|the Silenced Hall]]
-: the Melka of 320 and the janpoda it mourned
+: the Melka of 240 and the janpoda it mourned
 
 [[lore-mdstncnt|The Madustan Count]]
 : the year whose day decides the opening

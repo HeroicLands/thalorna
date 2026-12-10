@@ -17,7 +17,7 @@ data:
 
 ## Overview {#overview}
 
-[[place-menavarabbey|Ménavar Abbey]] was a great house of the [[affiliation-arldnpnthn|Twelve]] on the low country of [[place-sathvothe|Satvote]], with a library, a school and an endowment, until the Nordheim fleets gutted it about 520 AF. It was never refounded. Every attempt to reoccupy it was abandoned within a season, and it is said to be haunted by the brothers who died defending it.
+[[place-menavarabbey|Ménavar Abbey]] was a great house of the [[affiliation-arldnpnthn|Twelve]] on the low country of [[place-sathvothe|Satvote]], with a library, a school and an endowment, until the Nordheim fleets gutted it about 440 AF. It was never refounded. Every attempt to reoccupy it was abandoned within a season, and it is said to be haunted by the brothers who died defending it.
 
 Something was kept there that was not carried out: a relic rumored to heal. Its place in the ruins is genuinely uncertain, because the abbey's plans survive in three versions that disagree exactly where it matters. With the country around [[place-bldfldyharvalen|Yarvalen]] withering a day's march away, a healing relic has become a question of politics as well as faith, and four parties want it.
 

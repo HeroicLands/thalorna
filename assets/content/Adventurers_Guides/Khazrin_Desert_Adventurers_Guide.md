@@ -86,7 +86,7 @@ Other ruins belong to no story anyone tells. The caverns of [[place-ruweq|Uruvaq
 A kedok (blood-field) is ground where a great many died at once and nobody performed their rite. Four are known. Two are vesuk (thin blood-fields), where the hunters the tribes call [[being-yiqnotud|Yiqnotud]] cross in half-material form and kill.
 
 - [[place-jilaq|Jilaq]], chief of the Tower Cities, was killed by the first orghun about 190 BF. Its towers light themselves on still nights, and the road bends three days south round it.
-- [[place-qimod|Qiimod]], a caravan town on the spur, died in its market week about 548 AF. No sound carries in its lanes, no fire stays lit, and whoever sleeps inside is taken by the throat.
+- [[place-qimod|Qiimod]], a caravan town on the spur, died in its market week about 468 AF. No sound carries in its lanes, no fire stays lit, and whoever sleeps inside is taken by the throat.
 - [[place-wemaq|Vomek]], the best water on the road, is moderate: palms fruit twice a year, and everyone who sleeps there dreams the second orghun's massacre and keeps hearing it. [[lore-wemaqcalling|The Calling at Vomek]] ends on the warning: [The pool is a day's ride. The dates are on the palm. Do not eat them./Do not sleep in sight of the trees. Fill your skins by day and go.]{.verse}
 - [[place-henhulpedin|Henhutpedin]], outside [[place-zargandur|Zargandur]], is where the Tellumi war-house died in the [Breaking]{.name data-type="lore/history"}. Hooves gallop over it every night.
 

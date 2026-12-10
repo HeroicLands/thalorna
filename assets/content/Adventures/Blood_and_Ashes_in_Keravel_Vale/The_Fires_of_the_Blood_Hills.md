@@ -17,7 +17,7 @@ data:
 
 ## Overview {#overview}
 
-East of [[place-belsaren|Belsaren]] the hills rise in long bare ridges that nobody grazes. They are [[place-bloodhills|the Blood Hills]], the blood-field of [[lore-bloodhillsbtl|the battle]] in which the Cohorts of Gashang and the Knights of the Sacred Forge destroyed each other about 248 AF, and somewhere in them is the cave shrine where the Black Flame's zealots hid the [[scenario-maulgashng|Maul of Gashang]]. The party has [[being-kilanilvrl|Kilan]]'s map. So, by now, does the Black Flame lord of Leravren.
+East of [[place-belsaren|Belsaren]] the hills rise in long bare ridges that nobody grazes. They are [[place-bloodhills|the Blood Hills]], the blood-field of [[lore-bloodhillsbtl|the battle]] in which the Cohorts of Gashang and the Knights of the Sacred Forge destroyed each other about 168 AF, and somewhere in them is the cave shrine where the Black Flame's zealots hid the [[scenario-maulgashng|Maul of Gashang]]. The party has [[being-kilanilvrl|Kilan]]'s map. So, by now, does the Black Flame lord of Leravren.
 
 The party crosses the threshold the Twinblades keep, climbs into a field that fills a traveler with the certainty that the line is about to break, survives an ambush by the Flame's soldiers, and reaches the shrine on the night the Forge keeps its vigil and the Flame keeps its own. The adventure ends at the shrine's gate. What lies past it is [[scenario-maulgashng|Maul of Gashang]].
 
