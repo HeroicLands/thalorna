@@ -30,7 +30,7 @@ Khelaga lives by the division of the river. Every boat bound for the sea passes 
 
 ## Who Rules and Keeps Order {#who-rules}
 
-The Halzi'a of Khelaga governs from the seat, a hereditary office held by a Zabu that commands the levies, collects the taxes and dispenses justice. The Customs-Scribe enters every bale and jar that crosses the fork. The Dike-Warden keeps the channel-cuts and the Canal-Warden the sluices on which the estates' fields depend. The priests of Uqa'a keep the old shrines and watch the river's division. The danger lies down the western channel, where [[place-chariotfld|the Chariot Field]], the blood-field of the chariot corps broken by a Vilérian army in 377 AF, stands within the selat. Standing water along its bank stirs it, and a Reading held at the edge quiets it for one night only.
+The Halzi'a of Khelaga governs from the seat, a hereditary office held by a Zabu that commands the levies, collects the taxes and dispenses justice. The Customs-Scribe enters every bale and jar that crosses the fork. The Dike-Warden keeps the channel-cuts and the Canal-Warden the sluices on which the estates' fields depend. The priests of Uqa'a keep the old shrines and watch the river's division. The danger lies down the western channel, where [[place-chariotfld|the Chariot Field]], the blood-field of the chariot corps broken by a Vilérian army in 297 AF, stands within the selat. Standing water along its bank stirs it, and a Reading held at the edge quiets it for one night only.
 
 ## The Present {#present}
 
@@ -40,7 +40,7 @@ The apex is where the river first shows how short the water is. The channels run
 
 The victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts the standard of [[affiliation-selatkhelaga|the Selat of Khelaga]] among the fourteen standards of the selatu taken up from the field below [[place-lenennezut|Lenen-Nezut]], where the [[affiliation-thaulgau|Tha'Ulgau]] destroyed the last army of [[place-galezkara|Galezkara]] in 1612 ST (499 BF) ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]; [[lore-thaulgau|The Coming of the Tha'Ulgau]]).
 
-The forts and customs-stations at the apex rose in the reign that followed the closing of the sea-raiders' house in 1990 ST (121 BF) ([[lore-seahouse|The Closing of the Sea House]]). A Vilérian army met the chariot corps at the apex in 2487 ST (377 AF), and the corps broke on its line ([[lore-vylconquest|The Vilérian Conquest]]). About 398 AF the house raised after the foreign house closed starved the Vilérian garrisons out of the delta forts, and the forts returned to the Halzi'a of Khelaga and the delta selatu ([[lore-foreignhs|The Closing of the Foreign House]]).
+The forts and customs-stations at the apex rose in the reign that followed the closing of the sea-raiders' house in 1990 ST (121 BF) ([[lore-seahouse|The Closing of the Sea House]]). A Vilérian army met the chariot corps at the apex in 2407 ST (297 AF), and the corps broke on its line ([[lore-vylconquest|The Vilérian Conquest]]). About 318 AF the house raised after the foreign house closed starved the Vilérian garrisons out of the delta forts, and the forts returned to the Halzi'a of Khelaga and the delta selatu ([[lore-foreignhs|The Closing of the Foreign House]]).
 
 ## See Also {#see-also}
 

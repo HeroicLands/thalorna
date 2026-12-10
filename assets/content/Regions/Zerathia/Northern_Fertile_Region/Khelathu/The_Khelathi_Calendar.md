@@ -50,7 +50,7 @@ A [[lore-khelathiclt|Khelathi]] seldom asks what month it is; he asks what the r
 
 ## Three Counts
 
-Three counts run side by side in [[affiliation-empireakhlth|Au'Khelathu]], and a document uses one of them. Everyday business runs on regnal years: contracts, tax rolls and lawsuits are dated from Year 1 of the reigning [[lore-garauu|Gar-Au]], and the count starts again with each reign; the [[lore-garauu|king-list]] gives the year each reign began in the older count below, so any regnal date can be placed in it. History and theology run on [[lore-qettelgu|the Qet Telgu]], [[lore-firstoccasion|the First Occasion]] some 2,830 years gone, so that the present year is 2830 ST, or 720 AF in the western calendar. The month-and-season count described here is neither of those. It is the working year underneath both, and it is what a farmer, a priest and a tax-scribe all mean when they say a season has turned. The Empire of Au'Khelathu dates no document by it.
+Three counts run side by side in [[affiliation-empireakhlth|Au'Khelathu]], and a document uses one of them. Everyday business runs on regnal years: contracts, tax rolls and lawsuits are dated from Year 1 of the reigning [[lore-garauu|Gar-Au]], and the count starts again with each reign; the [[lore-garauu|king-list]] gives the year each reign began in the older count below, so any regnal date can be placed in it. History and theology run on [[lore-qettelgu|the Qet Telgu]], [[lore-firstoccasion|the First Occasion]] some 2,750 years gone, so that the present year is 2750 ST, or 640 AF in the western calendar. The month-and-season count described here is neither of those. It is the working year underneath both, and it is what a farmer, a priest and a tax-scribe all mean when they say a season has turned. The Empire of Au'Khelathu dates no document by it.
 
 ## The Seasons
 
@@ -62,7 +62,7 @@ Three counts run side by side in [[affiliation-empireakhlth|Au'Khelathu]], and a
 
 ## The Ages of the Count
 
-The Qet Telgu runs on unbroken from its first year, and in running prose a Khelathi date gives the year of the count and nothing else: the judgment of the struck king is 2378 ST, and the present is 2830 ST. The Keepers of the King-Lists divide the count into ages, the way a reader divides a long scroll into its columns, and every schoolroom in the valley learns them in order. An age takes its name from what the throne did in it, it opens and closes on an event the king-list enters, and it has a mark of two letters that a formal entry writes after the year in place of ST: the king-list and the temple annals give the judgment as 2378 PT, the year 2378 of the count, in [[lore-akhpriestthr|the Priests' Thrones]]. The year is the same number under either writing, because the count never starts again; the mark only says which column of the scroll it stands in. A year before the count is written BST and counted back from the Occasion.
+The Qet Telgu runs on unbroken from its first year, and in running prose a Khelathi date gives the year of the count and nothing else: the judgment of the struck king is 2298 ST, and the present is 2750 ST. The Keepers of the King-Lists divide the count into ages, the way a reader divides a long scroll into its columns, and every schoolroom in the valley learns them in order. An age takes its name from what the throne did in it, it opens and closes on an event the king-list enters, and it has a mark of two letters that a formal entry writes after the year in place of ST: the king-list and the temple annals give the judgment as 2298 PT, the year 2298 of the count, in [[lore-akhpriestthr|the Priests' Thrones]]. The year is the same number under either writing, because the count never starts again; the mark only says which column of the scroll it stands in. A year before the count is written BST and counted back from the Occasion.
 
 | Age                                         | Mark | Its years (ST)            | Vilérian reckoning |
 | ------------------------------------------- | ---- | ------------------------- | ------------------ |
@@ -71,12 +71,12 @@ The Qet Telgu runs on unbroken from its first year, and in running prose a Khela
 | [[lore-akhsunroad\|The Sun's Road]]         | SR   | 1006 to 1390              | 1105 to 721 BF     |
 | [[lore-akhdivriver\|The Divided River]]     | DR   | 1390 to 1671              | 721 to 440 BF      |
 | [[lore-akhrestcrown\|The Restored Crown]]   | RC   | 1671 to 1990              | 440 to 121 BF      |
-| [[lore-akhcountmon\|The Count of Months]]   | CM   | 1990 to 2281              | 121 BF to 171 AF   |
-| [[lore-akhstruckhs\|The Struck House]]      | SH   | 2281 to 2378              | 171 to 268 AF      |
-| [[lore-akhpriestthr\|The Priests' Thrones]] | PT   | 2378 to 2580              | 268 to 470 AF      |
-| [[lore-akhhsmeqes\|The House of Meqes]]     | HM   | 2580 to the present, 2830 | 470 to 720 AF      |
+| [[lore-akhcountmon\|The Count of Months]]   | CM   | 1990 to 2201              | 121 BF to 91 AF    |
+| [[lore-akhstruckhs\|The Struck House]]      | SH   | 2201 to 2298              | 91 to 188 AF       |
+| [[lore-akhpriestthr\|The Priests' Thrones]] | PT   | 2298 to 2500              | 188 to 390 AF      |
+| [[lore-akhhsmeqes\|The House of Meqes]]     | HM   | 2500 to the present, 2750 | 390 to 640 AF      |
 
-An age shares its last year with the first year of the next, because the event that closes one opens the other, as a reign shares its last year with its successor's first; the shared year takes the mark of the age it opens, so the judgment of 2378 is entered under PT and the battle at the granaries that same spring with it. To carry a year of the count to [[lore-commoncal|the Vilérian Calendar]], subtract 2,110 for a year after the Founding and subtract the count from 2,111 for a year before it, since the western reckoning has no year zero.
+An age shares its last year with the first year of the next, because the event that closes one opens the other, as a reign shares its last year with its successor's first; the shared year takes the mark of the age it opens, so the judgment of 2298 is entered under PT and the battle at the granaries that same spring with it. To carry a year of the count to [[lore-commoncal|the Vilérian Calendar]], subtract 2,110 for a year after the Founding and subtract the count from 2,111 for a year before it, since the western reckoning has no year zero.
 
 **Before the Occasion.** The temple will not date it, and says so plainly: what cannot be counted is not history. The First Occasion calls it chaos, the dark and the serpent and the water without a bank. What the valley shows of it nonetheless is a country of several polities ("the valley was many"), farming and water-works whose first teachers no human record remembers, and carved stones in a script older than Khelathi reading: the [[place-anlaghura|Anlaghura]] monolith, and [[place-drownstones|the Drowned Stones]] under the southern marsh.
 
@@ -88,13 +88,13 @@ An age shares its last year with the first year of the next, because the event t
 
 [[lore-akhrestcrown|The Restored Crown]] (1671 to 1990 ST) is the longest stretch of unity before [The Near Count]{.name data-type="lore/history"}. A house of the sun builds [[place-maguathen|Magu-Thelqen]] and rules from it for a generation, the same generation's venture to make the Okharik temple-cities tributary collapses, and sea-raiders take the throne in 1960 and hold it for thirty years.
 
-[[lore-akhcountmon|The Count of Months]] (1990 to 2281 ST) is the clerks' age: the king-list begins to give months, the bureaus' alphabet is reduced from the sacred hand, and the delta's weigh-house rule and its homebound navy date from its opening.
+[[lore-akhcountmon|The Count of Months]] (1990 to 2201 ST) is the clerks' age: the king-list begins to give months, the bureaus' alphabet is reduced from the sacred hand, and the delta's weigh-house rule and its homebound navy date from its opening.
 
-[[lore-akhstruckhs|The Struck House]] (2281 to 2378 ST) is a century of six reigns, ending with the [[being-falseuqaa|False Uqa'a]]: the floods fail, the granaries are held shut, and the rising and the judgment of 2378 strike his house from every wall.
+[[lore-akhstruckhs|The Struck House]] (2201 to 2298 ST) is a century of six reigns, ending with the [[being-falseuqaa|False Uqa'a]]: the floods fail, the granaries are held shut, and the rising and the judgment of 2298 strike his house from every wall.
 
-The Priests' Thrones (2378 to 2580 ST) are two centuries of priest-raised houses, children crowned and regents crowned after them. [[lore-hndrdbnnrs|The Storm of the Hundred Banners]] reaches the eastern road in 2425, and a Vilérian army takes the throne in 2487.
+The Priests' Thrones (2298 to 2500 ST) are two centuries of priest-raised houses, children crowned and regents crowned after them. [[lore-hndrdbnnrs|The Storm of the Hundred Banners]] reaches the eastern road in 2345, and a Vilérian army takes the throne in 2407.
 
-[[lore-akhhsmeqes|The House of Meqes]] (2580 ST to the present) opens when a regent is crowned in his ward's second year. Every Gar-Au since has been crowned Meqes, and the sixteenth reigns now.
+[[lore-akhhsmeqes|The House of Meqes]] (2500 ST to the present) opens when a regent is crowned in his ward's second year. Every Gar-Au since has been crowned Meqes, and the sixteenth reigns now.
 
 ## See Also {#see-also}
 

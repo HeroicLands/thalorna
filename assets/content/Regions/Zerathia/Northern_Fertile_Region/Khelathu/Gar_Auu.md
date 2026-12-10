@@ -72,9 +72,9 @@ The regnal year turns with the calendar year, on the first day of [[lore-azletss
 
 To date a document, find its reign in the list and count: the year in the count from the Qet Telgu is the crowning year plus the regnal year, less one, and the western year is that figure less 2,110. For a year before the Founding, subtract the count from 2,111 instead, because the western reckoning has no year zero: 1006 ST is 1105 BF.
 
-A lease of farmland in the Zu-Ger flood-basins is dated "Year 9 of Gar-Au [Gez'el'Psaqa I]{.name data-type="being/npc"}, the second month of [[lore-geletssn|Gelet]]." Gez'el'Psaqa I was crowned in 2535 of the count, so Year 9 is 2543, which is 433 AF in the western calendar. The same lease dated "Year 9 of Gez'el'Psaqa" with no numeral is a lease nobody can place until someone has checked which Gez'el'Psaqa was meant, and in a dispute that question is itself the dispute.
+A lease of farmland in the Zu-Ger flood-basins is dated "Year 9 of Gar-Au [Gez'el'Psaqa I]{.name data-type="being/npc"}, the second month of [[lore-geletssn|Gelet]]." Gez'el'Psaqa I was crowned in 2455 of the count, so Year 9 is 2463, which is 353 AF in the western calendar. The same lease dated "Year 9 of Gez'el'Psaqa" with no numeral is a lease nobody can place until someone has checked which Gez'el'Psaqa was meant, and in a dispute that question is itself the dispute.
 
-A document of the struck house carries the name the list no longer gives. The temples scraped the name from the copies they held and left the years, so a temple record reads "Year 6 of the struck one, the sixth reign of the struck house," which is 2370 of the count and 260 AF. A private contract that escaped the scraping still carries the name whole. It is valid as a contract and dangerous to own.
+A document of the struck house carries the name the list no longer gives. The temples scraped the name from the copies they held and left the years, so a temple record reads "Year 6 of the struck one, the sixth reign of the struck house," which is 2290 of the count and 180 AF. A private contract that escaped the scraping still carries the name whole. It is valid as a contract and dangerous to own.
 
 ## The Near Count
 
@@ -82,7 +82,7 @@ The tables give each reign as the list enters it: the throne name, the crowning 
 
 ### The Struck House
 
-The house the necropolis calls Gar-Zin'el'Relu stood barely a century, from 2281 to 2378 of the count. The list keeps its six reigns as years under struck names: 31, 22, 4, 19, 13 and 14. The last of them is the False Uqa'a, crowned in 2365 and thrown down in 2378, which is 268 AF—four and a half centuries before the present Gar-Au. His reign is [[lore-failfloods|the Failing Floods]]; its end is [[lore-sealedgran|the Battle of the Sealed Granaries]] and [[lore-judgfalseuq|the Judgment of the False Uqa'a]]. The list gives no name for any of the six and no name for the house; it enters the house's close as _the house is closed, and its name with it_.
+The house the necropolis calls Gar-Zin'el'Relu stood barely a century, from 2201 to 2298 of the count. The list keeps its six reigns as years under struck names: 31, 22, 4, 19, 13 and 14. The last of them is the False Uqa'a, crowned in 2285 and thrown down in 2298, which is 188 AF—four and a half centuries before the present Gar-Au. His reign is [[lore-failfloods|the Failing Floods]]; its end is [[lore-sealedgran|the Battle of the Sealed Granaries]] and [[lore-judgfalseuq|the Judgment of the False Uqa'a]]. The list gives no name for any of the six and no name for the house; it enters the house's close as _the house is closed, and its name with it_.
 
 ### From the Fall to the Reigning House
 
@@ -90,54 +90,54 @@ The priesthood of Uqa'a raised the first of these houses in the year of the fall
 
 | House             | Throne name            | Crowned (ST) | Years |  AF | The list enters                                                                      |
 | ----------------- | ---------------------- | -----------: | ----: | --: | ------------------------------------------------------------------------------------ |
-| **Qelt'Leru**     | **Waz'el'Qar I**       |         2378 |    16 | 268 | went to the West in his sixteenth year                                               |
-|                   | **Waz'el'Qar II**      |         2393 |     8 | 283 | went to the West in his eighth year                                                  |
-|                   | **Waz'el'Qar III**     |         2400 |     2 | 290 | a child of five floods; Gul'Zetu stood beside him                                    |
-| Gul'Zetu          | **Gez'el'Qar I**       |         2401 |    19 | 291 | the throne passed to the one who stood beside it                                     |
-|                   | **Gez'el'Qar II**      |         2419 |     7 | 309 | went to the West in the night                                                        |
-| **Shethes'Ralu**  | **Kuz'Uqa II**         |         2425 |     1 | 315 | his year was not completed; the house is closed                                      |
-| **Let'Thariu**    | **Legir'el'Retha I**   |         2425 |    20 | 315 | went to the West in his twentieth year                                               |
-|                   | **Legir'el'Retha II**  |         2444 |     7 | 334 | went to the West in his seventh year                                                 |
-|                   | **Legir'el'Retha III** |         2450 |     2 | 340 | a child of four floods; **Sa'Muku** stood beside him                                 |
-| Sa'Muku           | **Amqel'el'Qar I**     |         2451 |    17 | 341 | the throne passed to the one who stood beside it                                     |
-|                   | **Amqel'el'Qar II**    |         2467 |     4 | 357 | went to the West in the night                                                        |
-| **Zu'Letetu**     | **Zab'Uzner II**       |         2470 |    10 | 360 | went to the West in her tenth year                                                   |
-|                   | **Zab'Uzner III**      |         2479 |     9 | 369 | went to the West in his ninth year; the house is closed                              |
-| **Amralo'Methu**  | **Zab'el'Qar I**       |         2487 |    12 | 377 | stood upon the mound; the list says nothing of whence he came                        |
-|                   | **Zab'el'Qar II**      |         2498 |     8 | 388 | went to the West in the night; the house is closed                                   |
-| **Anlagh'Zeketu** | **Anlagh'Uqa I**       |         2505 |    24 | 395 | went to the West in his twenty-fourth year                                           |
-|                   | **Anlagh'Uqa II**      |         2528 |     8 | 418 | went to the West in his eighth year; the house is closed                             |
-| **Gez'Gathu**     | **Gul'el'Retha II**    |         2535 |     1 | 425 | his year was not completed; the house is closed                                      |
-| **Zu'Gezaru**     | Gez'el'Psaqa I         |         2535 |    20 | 425 | went to the West in his twentieth year                                               |
-|                   | **Gez'el'Psaqa II**    |         2554 |     6 | 444 | went to the West in the night                                                        |
-| **Qelt'Gultau**   | **Kuz'el'Retha I**     |         2559 |    18 | 449 | went to the West in her eighteenth year                                              |
-|                   | **Kuz'el'Retha II**    |         2576 |     4 | 466 | went to the West in his fourth year                                                  |
-|                   | **Kuz'el'Retha III**   |         2579 |     2 | 469 | a child of three floods; **Zu'Meku** stood beside him; went to the West in the night |
+| **Qelt'Leru**     | **Waz'el'Qar I**       |         2298 |    16 | 188 | went to the West in his sixteenth year                                               |
+|                   | **Waz'el'Qar II**      |         2313 |     8 | 203 | went to the West in his eighth year                                                  |
+|                   | **Waz'el'Qar III**     |         2320 |     2 | 210 | a child of five floods; Gul'Zetu stood beside him                                    |
+| Gul'Zetu          | **Gez'el'Qar I**       |         2321 |    19 | 211 | the throne passed to the one who stood beside it                                     |
+|                   | **Gez'el'Qar II**      |         2339 |     7 | 229 | went to the West in the night                                                        |
+| **Shethes'Ralu**  | **Kuz'Uqa II**         |         2345 |     1 | 235 | his year was not completed; the house is closed                                      |
+| **Let'Thariu**    | **Legir'el'Retha I**   |         2345 |    20 | 235 | went to the West in his twentieth year                                               |
+|                   | **Legir'el'Retha II**  |         2364 |     7 | 254 | went to the West in his seventh year                                                 |
+|                   | **Legir'el'Retha III** |         2370 |     2 | 260 | a child of four floods; **Sa'Muku** stood beside him                                 |
+| Sa'Muku           | **Amqel'el'Qar I**     |         2371 |    17 | 261 | the throne passed to the one who stood beside it                                     |
+|                   | **Amqel'el'Qar II**    |         2387 |     4 | 277 | went to the West in the night                                                        |
+| **Zu'Letetu**     | **Zab'Uzner II**       |         2390 |    10 | 280 | went to the West in her tenth year                                                   |
+|                   | **Zab'Uzner III**      |         2399 |     9 | 289 | went to the West in his ninth year; the house is closed                              |
+| **Amralo'Methu**  | **Zab'el'Qar I**       |         2407 |    12 | 297 | stood upon the mound; the list says nothing of whence he came                        |
+|                   | **Zab'el'Qar II**      |         2418 |     8 | 308 | went to the West in the night; the house is closed                                   |
+| **Anlagh'Zeketu** | **Anlagh'Uqa I**       |         2425 |    24 | 315 | went to the West in his twenty-fourth year                                           |
+|                   | **Anlagh'Uqa II**      |         2448 |     8 | 338 | went to the West in his eighth year; the house is closed                             |
+| **Gez'Gathu**     | **Gul'el'Retha II**    |         2455 |     1 | 345 | his year was not completed; the house is closed                                      |
+| **Zu'Gezaru**     | Gez'el'Psaqa I         |         2455 |    20 | 345 | went to the West in his twentieth year                                               |
+|                   | **Gez'el'Psaqa II**    |         2474 |     6 | 364 | went to the West in the night                                                        |
+| **Qelt'Gultau**   | **Kuz'el'Retha I**     |         2479 |    18 | 369 | went to the West in her eighteenth year                                              |
+|                   | **Kuz'el'Retha II**    |         2496 |     4 | 386 | went to the West in his fourth year                                                  |
+|                   | **Kuz'el'Retha III**   |         2499 |     2 | 389 | a child of three floods; **Zu'Meku** stood beside him; went to the West in the night |
 
-The one-reign house of [Shethes'Ralu]{.name data-type="affiliation/lineage"} is a frontier commander crowned in the year of [[lore-eastroad|the Storm on the Eastern Road]]. The [Amralo'Methu]{.name data-type="affiliation/lineage"} are the Vilérian occupation ([[lore-vylconquest|the Vilérian Conquest]]). A Vilérian army at the height of the [[affiliation-vylarinmpr|Vilérian Empire]]'s reach took the throne in 377 AF, and the priesthood crowned its commander [Zab'el'Qar I]{.name data-type="being/npc"}—"lord in order," a name that told the valley what was expected of him. His son reigned after him as a Khelathi, and when he went to the West in the night the house was closed and no Vilérian claimed it ([[lore-foreignhs|the Closing of the Foreign House]]). The list gives the commander's throne name and nothing else, and no Khelathi record gives the name he was born to.
+The one-reign house of [Shethes'Ralu]{.name data-type="affiliation/lineage"} is a frontier commander crowned in the year of [[lore-eastroad|the Storm on the Eastern Road]]. The [Amralo'Methu]{.name data-type="affiliation/lineage"} are the Vilérian occupation ([[lore-vylconquest|the Vilérian Conquest]]). A Vilérian army at the height of the [[affiliation-vylarinmpr|Vilérian Empire]]'s reach took the throne in 297 AF, and the priesthood crowned its commander [Zab'el'Qar I]{.name data-type="being/npc"}—"lord in order," a name that told the valley what was expected of him. His son reigned after him as a Khelathi, and when he went to the West in the night the house was closed and no Vilérian claimed it ([[lore-foreignhs|the Closing of the Foreign House]]). The list gives the commander's throne name and nothing else, and no Khelathi record gives the name he was born to.
 
 ### The Reigning House
 
-The house of [[affiliation-zumeku|Zu'Meku]] took the throne in 470 AF, when its head, [Meqes I]{.name data-type="being/npc"}, stood beside the child [Kuz'el'Retha III]{.name data-type="being/npc"} and was crowned in the child's second year ([[lore-childfloods|the Child of Three Floods]]). He kept his own given name as his throne name, and every Gar-Au of the house since has been crowned Meqes. The house is two and a half centuries old, the longest-lived in the Near Count, and at the height of its power [Meqes VI]{.name data-type="being/npc"} carried the older houses out from the river-front of the royal necropolis at [[place-zugezer|Zu-Gezer]] by [[lore-greatremovl|the Great Removal]] and set the house's own Way at the head of the death-road.
+The house of [[affiliation-zumeku|Zu'Meku]] took the throne in 390 AF, when its head, [Meqes I]{.name data-type="being/npc"}, stood beside the child [Kuz'el'Retha III]{.name data-type="being/npc"} and was crowned in the child's second year ([[lore-childfloods|the Child of Three Floods]]). He kept his own given name as his throne name, and every Gar-Au of the house since has been crowned Meqes. The house is two and a half centuries old, the longest-lived in the Near Count, and at the height of its power [Meqes VI]{.name data-type="being/npc"} carried the older houses out from the river-front of the royal necropolis at [[place-zugezer|Zu-Gezer]] by [[lore-greatremovl|the Great Removal]] and set the house's own Way at the head of the death-road.
 
 | Throne name    | Crowned (ST) | Years |  AF | The list enters                                                                            |
 | -------------- | -----------: | ----: | --: | ------------------------------------------------------------------------------------------ |
-| Meqes I        |         2580 |    14 | 470 | the throne passed to the one who stood beside it; went to the West in his fourteenth year  |
-| **Meqes II**   |         2593 |    13 | 483 | went to the West in his thirteenth year                                                    |
-| **Meqes III**  |         2605 |     1 | 495 | his year was not completed; went to the West in the night                                  |
-| **Meqes IV**   |         2605 |    26 | 495 | went to the West in his twenty-sixth year                                                  |
-| **Meqes V**    |         2630 |    10 | 520 | went to the West in his tenth year                                                         |
-| Meqes VI       |         2639 |    27 | 529 | went to the West in his twenty-seventh year                                                |
-| **Meqes VII**  |         2665 |    14 | 555 | went to the West in her fourteenth year                                                    |
-| **Meqes VIII** |         2678 |     2 | 568 | a child of four floods; her uncle stood beside her                                         |
-| **Meqes IX**   |         2679 |    19 | 569 | the throne passed to the one who stood beside it                                           |
-| **Meqes X**    |         2697 |    14 | 587 | went to the West in his fourteenth year                                                    |
-| **Meqes XI**   |         2710 |    29 | 600 | went to the West in her twenty-ninth year                                                  |
-| **Meqes XII**  |         2738 |    13 | 628 | went to the West in his thirteenth year                                                    |
-| **Meqes XIII** |         2750 |    26 | 640 | went to the West in his twenty-sixth year                                                  |
-| **Meqes XIV**  |         2775 |     1 | 665 | a child of two floods, his uncle beside him; his year was not completed                    |
-| **Meqes XV**   |         2775 |    45 | 665 | the throne passed to the one who stood beside it; went to the West in his forty-fifth year |
-| Meqes XVI      |         2819 |     — | 709 | reigns; this is her twelfth year                                                           |
+| Meqes I        |         2500 |    14 | 390 | the throne passed to the one who stood beside it; went to the West in his fourteenth year  |
+| **Meqes II**   |         2513 |    13 | 403 | went to the West in his thirteenth year                                                    |
+| **Meqes III**  |         2525 |     1 | 415 | his year was not completed; went to the West in the night                                  |
+| **Meqes IV**   |         2525 |    26 | 415 | went to the West in his twenty-sixth year                                                  |
+| **Meqes V**    |         2550 |    10 | 440 | went to the West in his tenth year                                                         |
+| Meqes VI       |         2559 |    27 | 449 | went to the West in his twenty-seventh year                                                |
+| **Meqes VII**  |         2585 |    14 | 475 | went to the West in her fourteenth year                                                    |
+| **Meqes VIII** |         2598 |     2 | 488 | a child of four floods; her uncle stood beside her                                         |
+| **Meqes IX**   |         2599 |    19 | 489 | the throne passed to the one who stood beside it                                           |
+| **Meqes X**    |         2617 |    14 | 507 | went to the West in his fourteenth year                                                    |
+| **Meqes XI**   |         2630 |    29 | 520 | went to the West in her twenty-ninth year                                                  |
+| **Meqes XII**  |         2658 |    13 | 548 | went to the West in his thirteenth year                                                    |
+| **Meqes XIII** |         2670 |    26 | 560 | went to the West in his twenty-sixth year                                                  |
+| **Meqes XIV**  |         2695 |     1 | 585 | a child of two floods, his uncle beside him; his year was not completed                    |
+| **Meqes XV**   |         2695 |    45 | 585 | the throne passed to the one who stood beside it; went to the West in his forty-fifth year |
+| Meqes XVI      |         2739 |     — | 629 | reigns; this is her twelfth year                                                           |
 
 The chartered guilds date themselves by this house: [[affiliation-garnul|Gar'Nul]] holds its charter from [Meqes VII]{.name data-type="being/npc"}, the seventh Gar-Au of the house, and [[affiliation-garmelnu|Gar'Melnu]] from [Meqes XI]{.name data-type="being/npc"}, the eleventh. Meqes XVI is [Meqes XV]{.name data-type="being/npc"}'s daughter, crowned at thirty-five. Her nephew [[being-anlaghur|Anlaghur]] stands near enough the succession that the court asks the question seriously, and the house has two children's reigns in its own list, and the one it ended to take the throne, to remind it what a succession can cost.
 
@@ -154,7 +154,7 @@ The Keepers abstract the older list for the scholars who ask for it, and the abs
 | 1612–1671  |      1 |      4 | **Tha'Ulgau**, the hill-nomads of the western margins, the first of them crowned **Kuz'Uqa**; the fourth and last, **Legir'Uzner I** (crowned 1648), went to the West in 1671                                                                                                                                                                            |
 | 1671–1960  |     12 |     61 | Houses at Galezkara again; one house of the sun lays out [[place-maguathen\|Magu-Thelqen]] and rules from it for a generation. **Azlet'Ralu**: **Gez'el'Retha III** (crowned 1671). **Thelqen'Relu**, the house of the sun: **Anleth'Uqa I** (crowned 1790), **Anleth'Uqa II** (crowned 1808)                                                            |
 | 1960–1990  |      1 |      3 | **Malu'Thenoru**, the sea-raiders out of the north, the first of them crowned **Gul'el'Retha**                                                                                                                                                                                                                                                           |
-| 1990–2281  |     14 |     64 | Houses at Galezkara; the list begins to give a reign's months beside its years. **Gezer'Kuru**: **Gez'Uzner I** (crowned 1990). **Amqelu'Gatau**: the queen **Gith'el'Retha I** (crowned 2025)                                                                                                                                                           |
+| 1990–2201  |     14 |     64 | Houses at Galezkara; the list begins to give a reign's months beside its years. **Gezer'Kuru**: **Gez'Uzner I** (crowned 1990). **Amqelu'Gatau**: the queen **Gith'el'Retha I** (crowned 2025)                                                                                                                                                           |
 
 Only the houses that ruled from [[place-galezkara|Galezkara]] lie in the royal necropolis across the river from it. [The First House]{.name data-type="affiliation/lineage"} and [[affiliation-azletkutu|Azlet'Kutu]] lie at Zu-Ger, the house of [[place-lenennezut|Lenen-Nezut]] in its own old capital, and the house of [[place-maguathen|Magu-Thelqen]] in its own half-empty city, so the row of Ways at Zu-Gezer is the list with whole stretches missing.
 

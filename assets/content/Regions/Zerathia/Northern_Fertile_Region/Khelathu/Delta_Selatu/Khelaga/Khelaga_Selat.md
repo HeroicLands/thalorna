@@ -23,7 +23,7 @@ Khelaga Selat is the land of [[affiliation-selatkhelaga|the Selat of Khelaga]], 
 
 ## Character
 
-Old shrines and customs-stations mark the apex, and boats going down to the sea pass them. Away from the water the villages and temple estates grow grain; a share goes to the granaries, and the villagers' labor goes to the canals. The chief temple of [[affiliation-uqaa|Uqa'a]] and its estates hold much of the land. The forts and customs-stations date from the sea-raiders' going ([[lore-seahouse|the Closing of the Sea House]]), and the western channel below the apex runs past [[place-chariotfld|the Chariot Field]], a blood-field from the Vilérian conquest of 377 AF.
+Old shrines and customs-stations mark the apex, and boats going down to the sea pass them. Away from the water the villages and temple estates grow grain; a share goes to the granaries, and the villagers' labor goes to the canals. The chief temple of [[affiliation-uqaa|Uqa'a]] and its estates hold much of the land. The forts and customs-stations date from the sea-raiders' going ([[lore-seahouse|the Closing of the Sea House]]), and the western channel below the apex runs past [[place-chariotfld|the Chariot Field]], a blood-field from the Vilérian conquest of 297 AF.
 
 ## Current Situation {#present}
 

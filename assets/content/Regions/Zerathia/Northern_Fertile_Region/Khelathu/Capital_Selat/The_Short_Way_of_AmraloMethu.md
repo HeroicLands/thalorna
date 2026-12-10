@@ -38,7 +38,7 @@ The Short Way is not a blood-field. It holds two bodies, buried with rites, and 
 
 ## Layers {#history}
 
-The Way holds the two tombs of the Vilérian house of Amralo'Methu, which held the throne from 2487 ST (377 AF) after a Vilérian army broke the chariot corps ([[lore-vylconquest|the Vilérian Conquest]], [[lore-foreignhs|the Closing of the Foreign House]]).
+The Way holds the two tombs of the Vilérian house of Amralo'Methu, which held the throne from 2407 ST (297 AF) after a Vilérian army broke the chariot corps ([[lore-vylconquest|the Vilérian Conquest]], [[lore-foreignhs|the Closing of the Foreign House]]).
 
 ## What Is There Now {#present}
 

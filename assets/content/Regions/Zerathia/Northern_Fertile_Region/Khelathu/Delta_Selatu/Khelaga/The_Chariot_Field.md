@@ -3,7 +3,7 @@ shortcode: chariotfld
 name: {full: The Chariot Field}
 type: place
 subType: site
-description: "The reed-flat below Khelaga where the chariot corps broke against a Vilérian army in 377 AF: a thin blood-field of recurrence on the water, a zelalgit whose hunters kill, and the one the chariot families keep a vigil of lamps beside."
+description: "The reed-flat below Khelaga where the chariot corps broke against a Vilérian army in 297 AF: a thin blood-field of recurrence on the water, a zelalgit whose hunters kill, and the one the chariot families keep a vigil of lamps beside."
 tags: [battlefield, haunted, river]
 data:
   banner: khelathubnr
@@ -20,7 +20,7 @@ It is a _zelalgit_ (a thin blood-field, "the place of [Algit]{.name data-type="b
 
 ## How It Was Made
 
-In 2487 ST (377 AF) the chariot corps met a Vilérian army on the flat ground below the town ([[lore-vylconquest|the Vilérian Conquest]]). The corps broke against the legions' line and its dead lay where they fell, the sons of the military aristocracy with their commander and their king, because the army held the field and the families were not let through to read the names. The Vilérians buried their own in a pit beside them without the rite that places a Vilérian in the keeping of [[lore-selmorosdty|Sélmoros]]. Both sets of dead went unreceived.
+In 2407 ST (297 AF) the chariot corps met a Vilérian army on the flat ground below the town ([[lore-vylconquest|the Vilérian Conquest]]). The corps broke against the legions' line and its dead lay where they fell, the sons of the military aristocracy with their commander and their king, because the army held the field and the families were not let through to read the names. The Vilérians buried their own in a pit beside them without the rite that places a Vilérian in the keeping of [[lore-selmorosdty|Sélmoros]]. Both sets of dead went unreceived.
 
 ## What Is There
 
@@ -41,7 +41,7 @@ A Reading held at the edge for the unnamed quiets the field for the night it is 
 
 ## Layers {#history}
 
-The chariot corps broke here against a Vilérian army in 2487 ST (377 AF), and the field is the third blood-field in Khelathi memory and the only thin one ([[lore-vylconquest|the Vilérian Conquest]], [[lore-akhpriestthr|The Priests' Thrones]]).
+The chariot corps broke here against a Vilérian army in 2407 ST (297 AF), and the field is the third blood-field in Khelathi memory and the only thin one ([[lore-vylconquest|the Vilérian Conquest]], [[lore-akhpriestthr|The Priests' Thrones]]).
 
 ## What Is There Now {#present}
 
