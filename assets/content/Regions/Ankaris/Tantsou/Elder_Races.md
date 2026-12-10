@@ -69,11 +69,27 @@ The Elder peoples are inside the caste system and remain distinct from it, and t
 
 **The human view.** The ruling castes fear that the Elder peoples could unsettle the human order, and laws and customs limit their power and influence, some openly and many quietly.
 
-**The Elder view.** The Senali and Khazari deal carefully with humans, knowing they live in an empire that could turn on them if it felt threatened. They keep to themselves and take part in the empire's affairs only as far as they must.
+**The Elder view.** The Senali and Khazari deal carefully with humans, knowing they live in an empire that could turn on them if it felt threatened. They take part in the empire's affairs as far as the arrangement requires, and inside it they bargain hard.
 
 **The bond between them.** Elsewhere in the world the two peoples keep apart, but the Senali and Khazari of Tantsou, cut off alike from their kindred across the wider world, have a bond with each other. Enclaves and holds are close neighbors that speak and trade, and both peoples are tight-lipped about the old tale of [[being-lanteppivolkn|Lanteppivo Ìlkenne]].
 
-**Magic.** The Elder peoples keep their magic within their own lands, under an agreement that has never been written down, and the empire watches that it stays there. The Wandwo are always on guard for Senalian or Khazárian influence, because Elder magic is the one power in the empire their monopoly cannot reach.
+**Magic.** The Elder peoples keep their magic within their own lands, under an agreement of which the court keeps no written copy, and the empire watches that it stays there. The Wandwo are always on guard for Senalian or Khazárian influence, because Elder magic is the one power in the empire their monopoly cannot reach.
+
+## What Each Side Holds {#what-each-side-holds}
+
+Each side of the arrangement holds something the other cannot do without. The imperial granaries fill the storehouses a Khazari stronghold wakes on, so a shipment sent late is a waking put off, and the empire's villages, roads and fire ring every Senalian forest, which cannot move. The Khazari keep the wall's gates and its northern stretch, the Senalian forests behind the wall are ground the dead of the north cannot cross (see [[lore-flksenali#inside-a-grove|Inside a Grove]]), and the strongholds forge weapons no human smithy matches. A few hundred Senali and a few thousand Khazari, most of the Khazari asleep in any given year, hold up their side against an empire whose northern province alone counts about twenty million people.
+
+**Not of one mind.** Neither people answers the court with one voice. Among the Senali the young, who carry the cuttings and the court's letters, want a say in what the old decide; among the Khazari a waking stronghold and a sleeping one want different things of the same granaries, and the strongholds that send their people to the wall by turns quarrel over who bears the north. Each enclave and each hold weighs the court's requests against its own wants and answers for itself.
+
+:::secret
+The arrangement rests on the oath the Elder peoples swore with the high lord who became the first Emperor, when the rest of the white artifact, Bwigau at court, passed into his keeping (see [[being-lanteppivolkn|Lanteppivo Ìlkenne]]). The [Bureau of Records]{.name data-type="affiliation/governmental"} holds no copy, since its archive opens on a dynasty already reigning. The Senali of Tantsou hold the oath's words in a song sung whole from one mouth to the next, the Khazari keep them in the archive of every hold on the line, and each people holds its own text to be exact. The two differ at one word, the word for how the artifact passed to the Emperor. The Senali song has a word for a thing put into another's keeping; the Khazari archive has one that means both a keeping and an offering, and the keepers of the Khazari record disagree over which was meant. By the Senali account the artifact went into the Emperor's keeping and not his ownership, and the Elder lands are theirs for as long as it is kept inside the wall. Where the court remembers the oath at all, it remembers it as the [[lore-celestlrdr|Celestial Order]] teaches every bond with the throne: a submission to the Mandate, with the artifact as its tribute. The Senali and the Khazari of Tantsou do not raise the difference with each other, and nothing settles which account is right.
+:::
+
+:::secret
+The empire holds the white artifact, which the Senali and Khazari leadership watch over for the White Prophecy and, by their own account of the oath, cannot take back. It holds the grain a stronghold wakes on and the fire and roads around every forest. The Elder peoples hold the northern sigils: the Khazari say a sigil holds only while those taught to keep it keep it, no human has been taught, and the court cannot test the claim without risking the north. They also hold the oath's words, of which the court has none, the groves the dead cannot enter and the craft the companies march north with.
+
+The work the empire needs from the Elder peoples does not take numbers: keeping the sigils, holding groves behind the wall and keeping the oath. Humans build and man the rest of the wall, so a few thousand Elders are enough, and the throne tolerates them because nobody else can do their part of the work. The Elder leadership keeps up its side of the work for the artifact's sake and does not withhold it: the dead of the north seek the artifact, a lost north would put the empire that keeps it within their reach, and the leadership cannot measure how much the court understands of what it keeps. What [[affiliation-nclvnlpst|the Enclave of Nelpesto]] and [[affiliation-nalpnugarhld|Nalp-nugár Hold]] are doing about their side of the bargain is in their own notes.
+:::
 
 ## In War
 

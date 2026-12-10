@@ -87,7 +87,7 @@ None. The commanders who call the hearths' archers unreliable are not enemies, o
 
 ## Plot Hooks
 
-1. **The scouts the court wants.** An imperial Wohou officer has asked for six scouts to lead his company through the torn country. The lord wants a party to carry the hearths' answer, which is two, and to explain it.
+1. **The scouts the court wants.** An imperial Wohou officer has asked for six scouts to lead his company through the torn country. The lord wants a party to carry the hearths' answer, which is two, to bring the company along the forest's edge and no farther, and to explain it.
 2. **The captain who came out.** A Wohou captain who asked the lord for scouts has been recalled to the capital. The lord wants to know whether the captain is to be questioned about the forest.
 3. **The strayed pack.** A single Chaizho has been seen at the edge of the wood. The lord wants it killed without the court learning that it came this far south.
 

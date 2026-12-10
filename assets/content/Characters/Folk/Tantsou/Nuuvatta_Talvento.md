@@ -95,4 +95,6 @@ None. The hearths raised her.
 
 :::secret
 In a clearing at the heart of the wood grows a plant that stops the wasting of the lungs. The hearths have never sent it to the court and the court has never asked for it by name. The physician's request is close enough to it that she suspects he knows, and she has decided that her answer is no.
+
+The elder hearths give their voice to sending archers north only for a court order that leaves the edge fields fallow, and the younger want the archers sent now. Until every voice agrees she says nothing of either to the court. The hearths also hold in song the words of the oath the Elder peoples swore with the first Emperor, of which the court has no copy, and she has never sung it to the court.
 :::

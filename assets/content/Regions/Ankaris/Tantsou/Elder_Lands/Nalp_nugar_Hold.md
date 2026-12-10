@@ -80,6 +80,22 @@ The council's Speaker is [[being-burthunblgtmk|Burthun Balg-tumák]], among the 
 
 - **The north.** The riders of [[being-wogenhenzhuo|Wogen Henzhwo]], the raids of the [[lore-grukarfolk|Grukar]] and the undead hordes press the stretch of the wall below the hold, and the garrisons along it are thin.
 - **The Wandwo.** The [[lore-wanduo|Wandwo]] posted at every garrison on the stretch are on guard for Elder magic, and the hold is in sight of them all year.
+- **The stores.** The valleys send their share of barley to the gate, and the deep storehouses that carry the hold through a waking are filled from the imperial granaries, as every stronghold's are in Tantsou.
+
+:::secret
+The council knows from its Speaker, Burthun, that the sigils on the stretch below the hold must be renewed in his lifetime, and that he knows how; how much more he knows, he has not told it. The council means to set the hold's price before the court learns the renewal is due: the Wandwo withdrawn out of sight of the hold, and its archive, which keeps the hold's record of the oath with the first Emperor, closed to every officer by the throne's own decree. The [[lore-zhazho|Zhazho]] houses that man the garrisons with their Wandwo would lose the posts from which they watch an Elder hold every day of the year.
+
+So that the court cannot answer by holding back the grain, the council is laying down a store of its own valleys' barley in a deep chamber the imperial factors do not count, enough to carry one waking without the granaries. The officers of [[affiliation-kwozhengprv|Kwozheng Province]] requisition any store they find for the garrisons below the hold, which are short of food as well as men, and they have not found this one.
+
+The hold is divided over it. [[being-halabhmkdnk|Halab Hamk-dunák]] wants the north held first and the price set after, and calls the bargaining a delay the garrisons cannot afford. The councils of [[affiliation-garngurazhld|Garn-guráz Hold]] and [[affiliation-tanvdurakhhld|Tanv-durákh Hold]], whose people keep the sigils by turns, have not been told that the renewal is due or that Nalp-nugár is bargaining with it.
+:::
+
+:::secret {title="Hooks"}
+
+- **The barley.** A village head below the hold has been asked to send more barley to the gate than in any year he remembers, and a garrison quartermaster wants to know why the village has none to sell. [[being-burthunblgtmk|Burthun Balg-tumák]], who hears the valleys at the gate, wants a party to answer the quartermaster before the village head does.
+- **The decree.** A Zhazho house whose Wandwo serve below the hold has heard that the hold wants them withdrawn. [[being-halabhmkdnk|Halab Hamk-dunák]] wants a party to learn who told the house before the council learns that it knows.
+
+:::
 
 ## Arms {#arms}
 

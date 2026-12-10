@@ -393,7 +393,7 @@ Burthun Balg-tumák (_BOOR-thoon bahlg-too-MAHK_) is a Khazár man of 4'6" and m
 
 **Speaker at the Gate of [[affiliation-nalpnugarhld|Nalp-nugár Hold]]. Wants the garrisons below the hold answered fairly and the archive kept closed to every officer the Wandwo send.**
 
-Burthun is an elder of the house of [Balg-tumák]{.name data-type="affiliation/lineage"}, the trust of copper, and sits for it at the council of Nalp-nugár Hold. The council sends him to the gate as its Speaker, to hear the valleys and the officers of the wall's garrisons and to give them the hold's answer. He is among the oldest Khazari living, past four hundred and forty, and the empire carries him as [[lore-tsaihuo|Tsaihwo]], an artisan.
+Burthun is an elder of the house of [Balg-tumák]{.name data-type="affiliation/lineage"}, the trust of copper, and sits for it at the council of Nalp-nugár Hold. The council sends him to the gate as its Speaker, to hear the valleys and the officers of the wall's garrisons and to give them the hold's answer. He is among the oldest Khazari living, past four hundred and forty years of the calendar: the long northern winters have stretched Nalp-nugár's slumbers past their twenty years more often than any other hold's on the line, and he is near the end of his years awake. The empire carries him as [[lore-tsaihuo|Tsaihwo]], an artisan.
 
 ## Background
 

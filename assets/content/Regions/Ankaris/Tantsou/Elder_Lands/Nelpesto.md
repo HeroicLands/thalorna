@@ -70,3 +70,14 @@ A party with papers can walk the Nouwen villages along the forest's edge, where 
 **The enclave.** The hearths of Nelpesto stand among the oldest trees of the forest, grown from the living wood and tied with cord, and no stone is laid among them. The herbs the empire receives are grown and gathered in the forest's clearings.
 
 **The paths.** The paths that turn a traveler back are the forest's keeping, the same that every enclave has, and they harm nobody.
+
+**The edge.** The Nouwen villages have plowed to the trees along the forest's southern edge, and the grove has grown no new ground since, so the enclave has borne no child. The hearths want the edge fields left to the wood. The villages pay their tax on those fields, and the provincial registry counts every one.
+
+**The archers.** The commanders who count Senalian archers unreliable read the delay over the call north as Senali nature. At Nelpesto it is the rule of every voice. The hearths have agreed to send two scouts with a company along the forest's edge and no farther, and nobody goes north until every hearth agrees. The elder hearths give their voice only for a court order that leaves the edge fields fallow. The younger, whose kin carry the herb-packs past the edge villages, want the archers sent now and the fields asked for after, because the [[lore-chaizho|Chaizho]] packs in the broken country grow every season. The Nelpenno says aloud only what every hearth agrees, so the court has been told neither the price nor the quarrel.
+
+**The oath.** The hearths hold in song the words of the oath the Elder peoples swore with the first Emperor, and the court holds no copy (see [[lore-elderraces|Elder Races]]). The Nelpenno has never sung it to the court.
+
+**Hooks.**
+
+- **The fallow strip.** The head of an edge village has asked [[being-kelkasilaplvnt|Kelkasila Pelvainto]], who meets the empire's factor at the forest's edge, what the hearths would give for the strip nearest the trees left unplowed. Kelkasila wants a party to learn first whether the registry's assessor taxes a strip left fallow.
+- **The price.** A Wohou officer refused archers at the Herb Wood has heard that the refusal has a price. [[being-tirvalivolprnt|Tirvalivo Lapurinto]], who gave him the refusal, wants a party to learn who told him before the officer carries it to the court.
