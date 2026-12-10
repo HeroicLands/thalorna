@@ -37,6 +37,7 @@ languages:
     pesh: { tag: art-x-pesh, note: skill-peshtarilng }
     prov: { tag: art-x-prov, note: skill-provnzlng }
     shuq: { tag: art-x-shuq, note: skill-shuqashlng }
+    selw: { tag: art-x-selw, note: skill-selowelng }
     sina: { tag: art-x-sina, note: skill-senalilng }
     sovi: { tag: art-x-sovi, note: skill-sowideslng }
     tali: { tag: art-x-tali, note: skill-talimarilng }

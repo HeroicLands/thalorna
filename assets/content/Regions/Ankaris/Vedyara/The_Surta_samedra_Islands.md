@@ -21,6 +21,8 @@ On a dozen of the islands there is a Vedyari merchant colony, planted for the sp
 
 The [[skill-vedyarlng|Vedyari]] spoken in the colonies is the Eastern Outlier dialect and has drifted furthest of any. Case and agreement have gone, the gender distinctions are going, and a second and a third language are mixed into ordinary speech. A scholar of the northern dialect can follow a colony merchant's letter and cannot follow his household.
 
+Beyond the chain to the east and south, three to six days by canoe from the nearest king's port, lie [[place-seloweislnds|the Selowe Islands]], the low islands of the [[lore-seloweclt|Selowe]]. Their canoes come west each dry season with mats, cord, turtle shell and pearls for iron and cloth, and the colony houses pay their navigators for news of the sea.
+
 ## Current Situation {#present}
 
 The colonies stand on the island kings' terms and not on any mainland authority. A colony answers to its king in everything but its own disputes, and no mainland polity has sent an official to any of them. Vedyara knows the chain only through its own shipping, on charts that belong to the houses that drew them, and the colonies' Vedyari is still drifting from the mainland's.
@@ -59,6 +61,9 @@ The query names the settlements of the chain. A merchant colony is a quarter of 
 
 [[place-vedyarargn|Vedyara Region]]
 : the mainland the colonies trade to
+
+[[place-seloweislnds|The Selowe Islands]]
+: the low islands of the sea-road people, beyond the chain
 
 [[skill-vedyarlng|Vedyari]]
 : the language and its Eastern Outlier dialect
