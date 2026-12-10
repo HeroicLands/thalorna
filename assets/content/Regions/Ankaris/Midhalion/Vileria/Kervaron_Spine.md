@@ -103,6 +103,9 @@ The clans hold the passes, and the empire lists them. The [[affiliation-seldan|S
 [[being-lthgnt|Lithogiant]]
 : the walker of the range
 
+[[place-kervaronpss|The Kervaron Passes]]
+: the mule road over the range, stage by stage
+
 # The Truth of the Kervaron {#truth .secret}
 
 The chancery counts twelve passes, and so do the caravan masters. The clans use a thirteenth. It is a high summer route over the ice between two of the listed passes, too steep for a mule and open for perhaps six weeks a year, and no clan escort has ever taken a stranger over it. It is how the clans close a pass behind a column: while a legion climbs the listed road, a war-band goes over the ice and comes down behind it, and the pass is shut from above before the column's rear knows anyone is there. It is also how Áelendan war-bands have come down into the Vilérian frontier districts in retaliation and gone home again without passing a single boundary-stone.

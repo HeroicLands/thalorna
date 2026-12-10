@@ -147,3 +147,6 @@ Around 650 BF the patrician Republic of Viléria began its growth from a city-st
 
 [[place-xerathia|Zerathia]]
 : the southern continent
+
+[[place-vylrnsealns|The Vilérian Sea-Lanes]]
+: the lanes a master sails, and what waits on each

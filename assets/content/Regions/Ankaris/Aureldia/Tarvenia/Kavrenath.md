@@ -12,7 +12,9 @@ data:
   population: {actual: 10000}
   type: town
   market: regional
-  routes: [{to: kervaron, bearing: E, mode: land, days: 3, terrain: [road, mountains]}]
+  routes:
+    - {to: kervaron, bearing: E, mode: land, days: 3, terrain: [road, mountains]}
+    - {to: kervaronpss, bearing: E, mode: land, days: 3, terrain: [road, mountains]}
   packFolder: tarvenia
   government: kngdmstrth
   notes: "The frontier town at Asturath's eastern edge, where the road climbs toward the Kervaron Spine and the imperial frontier, home of the Warden of the March and of the crossbow companies of the valleys above it."

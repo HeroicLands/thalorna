@@ -59,3 +59,6 @@ The ground is held and nobody has decided what to do with it. A border patrol ho
 
 [[affiliation-vylrnmltry|Vilérian Military]]
 : the eagle, and what a legion owes it
+
+[[place-kervaronpss|The Kervaron Passes]]
+: the mule road whose Beech Stair passes the side valley to the fort

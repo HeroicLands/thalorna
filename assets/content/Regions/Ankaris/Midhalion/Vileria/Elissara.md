@@ -13,7 +13,9 @@ data:
   market: international
   type: city
   government: tevranaelissium
-  routes: [{to: orzara, bearing: N, mode: land, days: 5, terrain: [road]}]
+  routes:
+    - {to: orzara, bearing: N, mode: land, days: 5, terrain: [road]}
+    - {to: vylrnsealns, bearing: SE, mode: ship, days: 1, terrain: [coast, open-sea]}
   packFolder: vylaria
   notes: "A chartered free city of about 40,000 at the mouth of the River Vilaris, outside the provinces, where the capital's sea-borne supply goes from ship to barge and the trade guilds govern under the Orzas's charter."
 ---

@@ -47,10 +47,39 @@ The dead are still uncalled, and the march would rather keep it so. A Shaman of 
 - **Deserters**, who hide in the reeds because the patrols will not follow.
 - **[[affiliation-ordoarcanis|Arcane Order]] surveyors**, who want to measure it.
 
+## Dangerous Neighbors {#dangerous-neighbors}
+
+The marsh lies at the foot of [[place-dolvar|Dolvar]]'s valley, and the fortress looks down on it from its shoulder half a day's walk above. The legion's patrols ride the road along its southern edge by daylight and stop at the reeds. Above the marsh the valley climbs to the passes of [[place-vandstein|Vandstein]], and the nearest Varokh village across them is [[place-vandgrund|Vandgrund]], whose War Chief's men come over the pass above Dolvar in a bad year.
+
+The herders of the border say that pale wolves run along the edge of the reeds on winter nights, wolves that cast no shadow and leave no prints in snow, and that the cattle face the marsh together on a still night before anyone sees them. The Varokh call them the hungry spirits, the hunters of the souls nobody called home. The watch of the Causeway Tower says it has seen nothing, and on winter nights it sleeps against the rock face of the shoulder above its tower and not inside the tower.
+
+## What a Party Finds {#what-a-party-finds}
+
+The marsh is about two miles long and a mile across at its widest, a flat of reed, sedge and black water with the valley's river running slow through the middle of it. A party meets it in this order coming down the valley from Dolvar.
+
+The Causeway and its Tower
+: A raised road of logs laid on stone crosses the marsh at its narrow southern neck, a quarter of a mile of timber with water on both sides. The Causeway Tower stands at its southern end, a squat tower of three floors whose watch counts the forest's smoke at dusk with its back to the reeds. A work party relays the causeway's rotten timbers each spring and finishes before noon. Nobody crosses after sunset, and a traveler who arrives late waits under the tower wall until morning.
+
+The Food Stones
+: On the eastern margin, where the steads of the half-Varokh border are nearest, a line of flat stones lies along the edge of the reeds. In the winter months the border villages leave bread, cheese and a little meat on them at dusk, and the food is gone by morning, eaten by foxes and ravens or by nothing at all.
+
+The Reed Beds
+: The reeds stand higher than a man along the whole western side, cut by channels a boat can barely use. The deserters' camps are here, a quarter of a mile in, where the ground is just firm enough for a fire: a bed of cut reed, a pot, a few days' food and the ashes of a fire allowed to go out before dusk. The legion's patrols follow a deserter to the edge of the reeds and no farther.
+
+The Black Water
+: The middle of the marsh is open pools between reed islands, dark with peat and deeper than they look, with a mud bottom that takes a man to the waist and holds him. This is where the host was driven. The mud keeps what went into it: a party that probes the bottom with a pole brings up rusted mail, spearheads and bone, and the [[affiliation-ordoarcanis|Arcane Order]]'s surveyors have left a line of painted stakes across it from an earlier attempt to measure the dread.
+
+The Firm Ground
+: Near the northern end, where the valley closes, a low island of firm turf rises out of the black water, about fifty paces across, ringed with alder. A deserter who slept there once describes it as the only dry bed in the marsh. It is where the host stood last, with the legion on the ridges above it and the water on every other side, and the turf is full of what it carried: arms, harness, the iron of shields and the small things a war-band takes south. The dread is strongest here, and the lights move here first on a windless night.
+
+The Korvan's Cairn
+: On the ridge above the marsh's western side, where the [Karsan Soldan Korvan]{.name data-type="affiliation"} held the valley closed, a cairn of piled stone marks where the legion's eagle-bearer stood on the day. The Korvan sends a detail to set a fresh stone on it each spring. From the cairn the whole marsh lies in view, and so does the pass the host came down.
+
 ## Hooks {#hooks}
 
 - A Varokh Shaman of [Gargrund]{.name data-type="place/settlement"} asks a party bound north to carry her to the marsh, and a garrison officer would rather the dead stay where they are.
 - A deserter's account of the reeds names a place where the ground is firm, and the firm ground is where the host stood last.
+- An Arcane Order surveyor wants a party to hold a lamp for him on the Firm Ground through one night while he measures the dread, and the Shaman of Gargrund has said she will not call the dead home with a Vilérian mage on the ground.
 
 ## See Also {#see-also}
 
@@ -65,3 +94,23 @@ The dead are still uncalled, and the march would rather keep it so. A Shaman of 
 
 [[place-moktur|Moktur]]
 : the province it lies in
+
+[[place-nrthmarch|The Northern March]]
+: the debatable land round it
+
+# The Truth of the Black Marsh {#truth .secret}
+
+**The hungry spirits are a pack of six [[being-spctrwlf|Specterwolf]].** They gathered on the marsh because its dead were never called home, and on a field this thin they cross into the world any night of the year. In the thaw, when the water stands highest, they range out for miles, and that is when the march finds its gray-faced dead at the reed edge. They pass through the Causeway Tower's walls as through air, and living rock and undug earth stop them, which is why the tower's watch sleeps against the rock face of the shoulder. Killing the pack on the marsh does not end it: the wolves gather again within days.
+
+**What the dead are.** The lights and the breathing are the host's dead, worn down to the one thing left in them: a column looking for the road home. They do the living no harm by themselves. The dread they carry does the harm, driving whoever lingers to run, and a man who runs in the marsh at night runs into the black water.
+
+**What the Firm Ground costs.** The arms and goods on the Firm Ground belong to the host's dead by Varokh custom, the goods a warrior is burned with, and they were never burned. The pack follows whoever carries anything away from the Firm Ground, as a pack follows any prey it has chosen, and it follows the carrier for days, beyond the marsh and as far as the carrier goes. The deserters of the reeds know a story to match it and do not take so much as a buckle.
+
+**What calling the dead home would do.** The Varokh settlement rite is a Shaman calling the dead home to their totems, and like every people's rite it works perhaps half the time. The setting fixes no outcome; these are the readings a GM can choose from, each with its consequence for play.
+
+- **The field ends.** The dead go home, the lights and the breathing stop, and the pack has nothing left to gather on and is gone within the month. The valley floor below Dolvar becomes ground a war-band can cross by night, which is exactly what the garrison officers fear, and Gargrund owes whoever brought its Shaman down.
+- **The field is half-settled.** The rite quiets the northern end, where the host stood, and not the southern neck. The pack hunts a smaller ground more closely, and the Causeway Tower is now inside it.
+- **The rite fails.** The Shaman calls and nothing answers, and the field returns no gentler. Gargrund blames the Vilérian mages on the ground, or the garrison, or the party, and the truce field hears of it that summer.
+
+> [!TIP]
+> Let the party learn the readings as the march argues them: the Shaman is sure of the first, the officers fear it, the Order's surveyors expect the third and want to watch it happen.

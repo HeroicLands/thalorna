@@ -15,6 +15,7 @@ data:
     - {to: moktur, bearing: N}
     - {to: hylen, bearing: E}
     - {to: salkhalon, bearing: S}
+  routes: [{to: kervaronpss, bearing: W, mode: land, days: 2, terrain: [mountains, road]}]
   packFolder: vylaria
   government: provinclys
 ---

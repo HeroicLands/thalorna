@@ -90,6 +90,9 @@ The lower town has three taverns with beds, and the best of them is the [Gold Ba
 [[place-vandgrund|Vandgrund]]
 : a Vandstein village under the truce
 
+[[place-nrthmarch|The Northern March]]
+: the towers, valleys and marsh in front of the fortress
+
 [[scenario-lttrnbdypnd|The Letter Nobody Opened]]{.show}
 : a scenario set here
 
