@@ -55,7 +55,7 @@ The one recorded attempt to bring Okharis under the empire's hand came in the ye
 
 ## The Eastern Clans and Bethua
 
-The frontier clans of the east pay tribute to the authorities of Bethua in exchange for grazing rights. Bethua won its independence from Pelagora about 615 AF with Khelathi gold and engineers ([[lore-bethuasep|the Separation of Bethua]]), and the patronage that war created is Bethua's own; Okharis keeps no patron.
+The frontier clans of the east pay tribute to the authorities of Bethua in exchange for grazing rights. Bethua won its independence from Pelagora about 535 AF with Khelathi gold and engineers ([[lore-bethuasep|the Separation of Bethua]]), and the patronage that war created is Bethua's own; Okharis keeps no patron.
 
 ## What It Left {#what-it-left}
 

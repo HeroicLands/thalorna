@@ -28,7 +28,7 @@ The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] holds court
 
 Anlagh-Zetun is not a glamorous city, and it is one of the most important in the empire. When the harvest fails elsewhere, its granaries decide who eats.
 
-The Halzi'a's house is [[affiliation-anlaghetzaru|Anlaghet'Zaru]], which raised the upper river in 2378 ST (268 AF) and broke the god-king's guard at the granary gates ([[lore-sealedgran|the Battle of the Sealed Granaries]]). At the end of the granary row stands the bricked dome of [[place-eleventhgran|the Eleventh Granary]], and each anniversary the selat throws bread over its wall.
+The Halzi'a's house is [[affiliation-anlaghetzaru|Anlaghet'Zaru]], which raised the upper river in 2298 ST (188 AF) and broke the god-king's guard at the granary gates ([[lore-sealedgran|the Battle of the Sealed Granaries]]). At the end of the granary row stands the bricked dome of [[place-eleventhgran|the Eleventh Granary]], and each anniversary the selat throws bread over its wall.
 
 ## Politics {#present}
 
@@ -47,7 +47,7 @@ The city grows no bread of its own. About 80,000 people eat what the basin villa
 
 ## History {#history}
 
-In 2378 ST (268 AF) the Halzi'a of the selat raised the upper river against the god-king's guard at the granary gates ([[lore-sealedgran|the Battle of the Sealed Granaries]]).
+In 2298 ST (188 AF) the Halzi'a of the selat raised the upper river against the god-king's guard at the granary gates ([[lore-sealedgran|the Battle of the Sealed Granaries]]).
 
 ## See Also {#see-also}
 

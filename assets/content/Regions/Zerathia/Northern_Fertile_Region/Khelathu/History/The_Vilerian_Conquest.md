@@ -3,7 +3,7 @@ shortcode: vylconquest
 name: {full: The Vilérian Conquest}
 type: lore
 subType: history
-description: "In 377 AF a Vilérian army met the chariot corps at the delta apex, held its line while the corps broke, and had its commander crowned Gar-Au; the field is the Chariot Field, the one thin blood-field in Au'Khelathu."
+description: "In 297 AF a Vilérian army met the chariot corps at the delta apex, held its line while the corps broke, and had its commander crowned Gar-Au; the field is the Chariot Field, the one thin blood-field in Au'Khelathu."
 tags: [history, khelathu]
 data:
   culture: khelathiclt
@@ -15,7 +15,7 @@ data:
       depth: region
       sources: [affiliation-empireakhlth, affiliation-vylarinmpr, place-khelaga, lore-garauu]
       summary: >-
-        A Vilérian army at the height of Viléria's reach lands in the delta and meets the chariot corps at Khelaga, where the river first divides. The legions' heavy infantry holds and the chariot corps breaks; the Gar-Au Zab'Uzner III dies on the field with the corps' commander Amqelzinet, and the Khelathi enter him as having gone to the West in his ninth year. The priesthood crowns the Vilérian commander under the throne name Zab'el'Qar and enters his line as a house of the Gar-Auu, Amralo'Methu; his son reigns after him as a Khelathi, and the house is closed in 395 AF.
+        A Vilérian army at the height of Viléria's reach lands in the delta and meets the chariot corps at Khelaga, where the river first divides. The legions' heavy infantry holds and the chariot corps breaks; the Gar-Au Zab'Uzner III dies on the field with the corps' commander Amqelzinet, and the Khelathi enter him as having gone to the West in his ninth year. The priesthood crowns the Vilérian commander under the throne name Zab'el'Qar and enters his line as a house of the Gar-Auu, Amralo'Methu; his son reigns after him as a Khelathi, and the house is closed in 315 AF.
       standing: attested
       where:
         locus: [place-khelagaselat]
@@ -54,7 +54,7 @@ The Vilérian Conquest was fought on that ground, and the corps has never forgot
 
 ## What Happened
 
-In 2487 ST (377 AF) a Vilérian army landed in the delta at the height of the [[affiliation-vylarinmpr|Vilérian Empire]]'s reach and marched on the apex, where the river first divides and the delta's old shrines and customs-stations stand. The Gar-Au [Zab'Uzner III]{.name data-type="being/npc"} met it there with the chariot corps, the elite striking force of the empire, drawn from the sons of the military aristocracy and commanded by [Amqelzinet]{.name data-type="being/npc"}.
+In 2407 ST (297 AF) a Vilérian army landed in the delta at the height of the [[affiliation-vylarinmpr|Vilérian Empire]]'s reach and marched on the apex, where the river first divides and the delta's old shrines and customs-stations stand. The Gar-Au [Zab'Uzner III]{.name data-type="being/npc"} met it there with the chariot corps, the elite striking force of the empire, drawn from the sons of the military aristocracy and commanded by [Amqelzinet]{.name data-type="being/npc"}.
 
 The ground was flat and dry, which a chariot wants. The Vilérian heavy infantry did not break. It held its line against the first charge and the next, and when the corps came back on a third the line was still there. The chariots, which cannot fight at a stand, began to break up on it, and the corps went to pieces on the field below the town. Amqelzinet fell, and Zab'Uzner III fell with him, in the ninth year of his reign. The list enters the king as having gone to the West in his ninth year, and closes the house.
 
@@ -64,7 +64,7 @@ The Khelathi dead lay where they fell. The Vilérian army held the field, and th
 
 The priesthood did what it does with every conqueror. It crowned the army's commander on the mound under a throne name, [Zab'el'Qar I]{.name data-type="being/npc"}, "lord in order," and entered his line as a house. The list gives his throne name and the formula _stood upon the mound; the list says nothing of whence he came_. No Khelathi record holds the name he was born to.
 
-His son reigned after him as a Khelathi, and the occupation closed with that reign in 2505 ST (395 AF) ([[lore-foreignhs|the Closing of the Foreign House]]). The Vilérian record says the legions took the apex in a single battle and that the province was held for the Orzas as long as men could be spared, and the two accounts agree on that much.
+His son reigned after him as a Khelathi, and the occupation closed with that reign in 2425 ST (315 AF) ([[lore-foreignhs|the Closing of the Foreign House]]). The Vilérian record says the legions took the apex in a single battle and that the province was held for the Orzas as long as men could be spared, and the two accounts agree on that much.
 
 ## What It Left {#what-it-left}
 

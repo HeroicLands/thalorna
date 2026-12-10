@@ -3,7 +3,7 @@ shortcode: eastroad
 name: {full: The Storm on the Eastern Road}
 type: lore
 subType: history
-description: "In 315 AF the steppe host of the Storm of the Hundred Banners crossed Dunhara and struck the wells of Au'Khelathu's eastern road; a frontier commander seized the throne to meet it and did not complete his year, and the empire walled the wells in the decades after."
+description: "In 235 AF the steppe host of the Storm of the Hundred Banners crossed Dunhara and struck the wells of Au'Khelathu's eastern road; a frontier commander seized the throne to meet it and did not complete his year, and the empire walled the wells in the decades after."
 tags: [history, khelathu]
 data:
   culture: khelathiclt
@@ -20,7 +20,7 @@ data:
         - affiliation-dunhartrbs
         - lore-garauu
       summary: >-
-        In the spring of 315 the steppe host of the Storm of the Hundred Banners overruns the march of Vedyara. The same year it crosses Dunhara and strikes the wells of Au'Khelathu's eastern road; refugees come down on the wells, raiders follow in the host's wake, and the caravans stop. A frontier commander of Shethes'Ralu seizes the throne to meet the danger and is crowned Kuz'Uqa II, a name that recalls the nomad conqueror. He does not complete his year, and Let'Thariu is raised the same year. The host reaches the walls of Amradad late in 315 and breaks up over the winter. In the decades after, the empire walls the wells of Khuqet-Miglet.
+        In the spring of 235 the steppe host of the Storm of the Hundred Banners overruns the march of Vedyara. The same year it crosses Dunhara and strikes the wells of Au'Khelathu's eastern road; refugees come down on the wells, raiders follow in the host's wake, and the caravans stop. A frontier commander of Shethes'Ralu seizes the throne to meet the danger and is crowned Kuz'Uqa II, a name that recalls the nomad conqueror. He does not complete his year, and Let'Thariu is raised the same year. The host reaches the walls of Amradad late in 235 and breaks up over the winter. In the decades after, the empire walls the wells of Khuqet-Miglet.
       standing: single-source
       where:
         locus: [place-khuqetmiglet]
@@ -67,7 +67,7 @@ The Storm on the Eastern Road is the year that gave the wells their name.
 
 ## The Year of the Storm
 
-In the spring of 315 a steppe host under one khan came down [[place-wstrndscnt|the Western Descent]] and overran the march of the [[place-vedyarargn|Vedyara Region]] ([[lore-hndrdbnnrs|The Storm of the Hundred Banners]]). The same year it crossed [[place-dunharargn|Dunhara]]. The first the Khelathi knew of it was the Dunhari families coming in ahead of it.
+In the spring of 235 a steppe host under one khan came down [[place-wstrndscnt|the Western Descent]] and overran the march of the [[place-vedyarargn|Vedyara Region]] ([[lore-hndrdbnnrs|The Storm of the Hundred Banners]]). The same year it crossed [[place-dunharargn|Dunhara]]. The first the Khelathi knew of it was the Dunhari families coming in ahead of it.
 
 The host did not enter the valley. It struck the eastern road, the line of wells that carries the empire's trade to the desert and the [[place-khzryndsrtrgn|Khazrin]], and it did so as a host does on any road: its riders took the northern wells for water, the Dunhari families ahead of it fled onto the garrisons, and refugees and herds crowded the wells of [[place-khuqetmiglet|Khuqet-Miglet]] until the caravans stopped. Some of the western Dunhari clans raided in the host's wake, taking what it dropped. Most stood out of its way. The wells at [[place-zuletqar|Zulet'Qar]], where by long custom no blood is shed, were left alone, and the truce there held through the year.
 
@@ -75,7 +75,7 @@ The host did not enter the valley. It struck the eastern road, the line of wells
 
 The list enters what followed in its own formulas. The Gar-Au [Gez'el'Qar II]{.name data-type="being/npc"} went to the West in the night, and a frontier commander of [Shethes'Ralu]{.name data-type="affiliation/lineage"} was crowned in his place as [Kuz'Uqa II]{.name data-type="being/npc"}, a name that recalls the hill-nomad who first took the throne. He had taken the throne to meet the host, and the list says only that his year was not completed. The priesthood of [[affiliation-uqaa|Uqa'a]] raised [Let'Thariu]{.name data-type="affiliation/lineage"} in the same year, and its first Gar-Au, [Legir'el'Retha I]{.name data-type="being/npc"}, reigned twenty years.
 
-Late in 315 the host reached the walls of [[affiliation-kngdmmrdd|Amradad]], the side nobody had built them to face, and over the winter it broke up on its khan's death.
+Late in 235 the host reached the walls of [[affiliation-kngdmmrdd|Amradad]], the side nobody had built them to face, and over the winter it broke up on its khan's death.
 
 ## What It Left {#what-it-left}
 

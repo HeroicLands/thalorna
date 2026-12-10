@@ -111,7 +111,7 @@ The Selat of Anlagh-Zetun holds the land of [[place-anlaghztnslt|Anlagh-Zetun Se
 
 ## Character
 
-The great families of the selat have farmed the same flood-basins for longer than the current dynasty has existed. They guard their land, their grain-rents and their ancient privileges with the patience of men who measure time in floods rather than reigns. The selat's patron is Qe'aret, goddess of order, truth and right measure, a fit patron for a country whose life turns on the survey of fields, the assessment of harvests and the honest filling of granaries. The house that holds the Halzi'a's seat is [[affiliation-anlaghetzaru|Anlaghet'Zaru]], whose head raised the upper river in 2378 ST (268 AF) ([[lore-sealedgran|the Battle of the Sealed Granaries]]); the house keeps [[place-eleventhgran|the Eleventh Granary]] shut by order, and the selat marks the anniversary each year with the [Bread for the Gate]{.name data-type="lore/custom"}.
+The great families of the selat have farmed the same flood-basins for longer than the current dynasty has existed. They guard their land, their grain-rents and their ancient privileges with the patience of men who measure time in floods rather than reigns. The selat's patron is Qe'aret, goddess of order, truth and right measure, a fit patron for a country whose life turns on the survey of fields, the assessment of harvests and the honest filling of granaries. The house that holds the Halzi'a's seat is [[affiliation-anlaghetzaru|Anlaghet'Zaru]], whose head raised the upper river in 2298 ST (188 AF) ([[lore-sealedgran|the Battle of the Sealed Granaries]]); the house keeps [[place-eleventhgran|the Eleventh Granary]] shut by order, and the selat marks the anniversary each year with the [Bread for the Gate]{.name data-type="lore/custom"}.
 
 ## Current Situation {#present}
 
@@ -129,7 +129,7 @@ Anlagh-Zetun uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]], but its econom
 
 ## History {#history}
 
-In the failing floods of about 256 to 268 AF the domes of the great granaries at [[place-anlaghzetun|Anlagh-Zetun]] stood full while the villages around them ate their seed-corn ([[lore-failfloods|The Failing Floods]]). The rising that broke the god-king's guard at the granary gates ([[lore-sealedgran|The Battle of the Sealed Granaries]]) is told in [[place-anlaghzetun#history|Anlagh-Zetun's history]].
+In the failing floods of about 176 to 188 AF the domes of the great granaries at [[place-anlaghzetun|Anlagh-Zetun]] stood full while the villages around them ate their seed-corn ([[lore-failfloods|The Failing Floods]]). The rising that broke the god-king's guard at the granary gates ([[lore-sealedgran|The Battle of the Sealed Granaries]]) is told in [[place-anlaghzetun#history|Anlagh-Zetun's history]].
 
 ## See Also {#see-also}
 
