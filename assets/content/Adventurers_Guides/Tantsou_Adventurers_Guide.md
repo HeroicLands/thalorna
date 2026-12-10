@@ -115,6 +115,7 @@ ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 - At Jenshou, [[place-jenshouhall|The District Hall of Jenshou]] keeps the district's register, its annal and its seal, and [[place-tabletbank|The Tablet Bank]] carries the sealed boundary-stones of the upper villages and holds the river off the upper town.
 - The western passes toward the [[place-khzryndsrtrgn|Khazrin]], where [[lore-celestialroad|the Celestial Road]] ends at a gate of the wall, are quiet and expensively garrisoned.
 - The port cities keep foreign merchants in walled, watched and taxed quarters, such as [[place-wongsenfrgnqrtr|The Foreign Quarter of Wongsen]].
+- In the remote northwest, inside the wall, the [[lore-chaizho|Chaizho]] hunt the country the great earthquake broke, in packs that turn ordinary steel. The soldiers who come back from the companies sent north say the Wandwo cannot pin them down, and some say the ground there has come loose from heaven's order.
 - [[affiliation-jenchaiempr|Jenchai]], the island realm across [[place-easternstrt|The Eastern Strait]], has raided the coast for more than a thousand years while the Empire calls it a rebellious province.
 - [[affiliation-haluozhao|The Black Lotus Society]] trades in forged tablets, and the Jade Fan Dance draws in anyone useful.
 

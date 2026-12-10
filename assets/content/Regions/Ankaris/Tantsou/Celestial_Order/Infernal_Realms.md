@@ -35,7 +35,16 @@ The Princes of the [[lore-zhazho|Zhazho]] are the empire's first defense against
 
 Whether the threat is as near as the ruling castes say, or swollen to justify their power, is a question a few people ask, and only in private. The empire's growing troubles—plague, war on its borders, whispers that the [[lore-mandatehvn|Mandate of Heaven]] is failing—may mean the classification is truly fraying, or may be the ordinary friction of a vast administration straining under its own weight. A great deal turns on which, and the Tanchei are divided.
 
+## The Crack in the Northwest {#northwest}
+
+The argument has one place on the map. In the remote northwest the [Kwojen Touhwen]{.name data-type="lore/history"}, the Earthshatter, broke the country inside the wall, and the [[lore-chaizho|Chaizho]] came up out of its fissures. The registrars of the capital file them with the [[lore-dreadspawncrtr|khezmelu]] as the Bureau of Creation's work. A school of the provincial Tanchei, and most of the Wandwo who have gone north with the imperial companies, read them as the Hwenlei itself, pressing up through a margin the earthquake opened. Their evidence is the Wandwo's own: no assessment of a Chaizho holds from one day to the next, and a petition framed on one reading does not bite on the next. No petition compels a demon either.
+
+The reading carries a duty with it. If the broken country is a margin of the Youweng opened inside the empire, it is an incursion, and the Princes of the Zhazho owe the north their armies. The court's party that holds the northwest to be the [[lore-flksenali|Senali]]'s and the [[lore-flkkhazar|Khazari]]'s own affair rejects the reading for that reason. The orthodox lecturers of the capital reject it as well: in their teaching the Youweng lies wherever classification fails, never at a place that can be marched to.
+
 ## See Also {#see-also}
+
+[[lore-chaizho|Chaizho]]
+: the hunters of the broken northwest, read by some as the Unclassified pressing up
 
 [[affiliation-youweng|Youweng]]
 : the Infernal Realm, its Demon Lords and those who know their forms

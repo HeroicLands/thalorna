@@ -83,6 +83,28 @@ To the **south**, Jenchai trading ships reach Vedyara and sometimes Zerathian po
 
 To the **north**, the archipelago's outer islands trail off into frozen seas the Jenchai rarely cross. What lies beyond is mostly legend.
 
+## What the Mountains Keep {#dangers}
+
+Every summit shrine enters its mountain's year in the mountain record, and every record holds entries that its Tanchei cannot read as ordinary weather. The islands live beside them, and each mountain keeps its own custom for them.
+
+- **Hojai's fire.** When [[place-hojai|Hojai]] erupts, a [[being-pyrclsm|Pyroclasm]] can walk out of the crater and down toward the sea, burning everything in its path, and the lord's retainers clear the villages before it. The mountain sickness that calls a girl to the [[affiliation-ninwo|Ninwo]] takes more of the sulfur-diggers' daughters at Hojai's vents than on any other mountain of the Nine.
+- **Tsuijai's knocking.** The miners of [[place-tsuijai|Tsuijai]] hear knocking from below the lowest gallery: slow, in threes, from rock nobody has cut. Their custom is to knock back in threes before a shift comes up. Tsuijai's record enters a tremor after each season in which the foremen report knocking that went unanswered, and the foremen closed the lowest gallery after one such season. The [Jaju]{.name data-type="affiliation/lineage"} hold that its ore made the best iron the mountain gives. The forge-yard of the Jaju above the castle town keeps its own guard, a bound [[being-embrhnd|Emberhound]] across its gate.
+- **Wejai's reef.** After each typhoon the reefs below the cape of [Wewo]{.name data-type="place/settlement"} on [[place-wejai|Wejai]] give up old wreckage that has lain years under water. Some of it is the planking of hulls of no make the shipwrights of the Nine know, pinned with wood instead of iron. The lord's officers take it under wreck-right, and the Tanchei of the summit enter it as the sea's tribute.
+- **Zenjai's watch.** Zenjai's record holds a standing order that a watch of the levy keep the north shore of [[place-zenjai|Zenjai]] through the months of ice. No entry in the record at [[place-buiwu|Buiwu]] says why, and each lord has kept it because the record orders it. The shore villages light no fire on the side that faces the ice in winter, and the watch reports lights far out on the ice in the deepest cold, where nobody lives.
+- **Zojai's quiet.** The court's record of [[place-zojai|Zojai]] enters tremors in every reign and no eruption since it opens. The shrines teach that the dragon whose name the mountain shares sleeps under it while the Emperor keeps to it, and that this is why the imperial person may not leave the mountain. The record school of the Tanchei says that Zojai is a spent mountain and that the custom grew from the name. The court has never tested either.
+- **The drowned.** The strait has wrecked every fleet the mainland has sent, and its pilots say that the dead of those fleets keep it. [[place-easternstrt|The Eastern Strait]] gives what the coasts have seen and the readings they argue.
+
+The Nine do not agree on what any of this is. The shrines read each entry as the mountain or the lord's dead speaking, the record school reads it as rock, water and weather entered faithfully, and the mainland reads all of it as the disorder of a rebel province. The islands have no Wandwo at the center to classify it. A lord's Wandwo retainers serve his house, and the fishermen take their questions to the Ninwo of the islets.
+
+:::secret
+The page of Buiwu's record that set the north-shore watch is missing. The court's copy of the northern records on Zojai survives, and its Tanchei have never been asked for it: the watch was set after a winter when two villages of the north shore were found empty in the spring, their doors barred from inside and their boats drawn up, with tracks on the ice coming in to the shore and none going out. The copy names no cause, and the Game Master chooses what made the tracks.
+:::
+
+## Hooks {#hooks}
+
+- **The watch on the ice.** [[being-zenjaitsuiwo|Zenjai Tsuiwo]] wants the north-shore watch brought home to feed its men from the levy's rice, and the summit Tanchei of Zenjai will not strike the order from the record without a reason the record can hold.
+- **The lowest gallery.** [[being-tsuijairezo|Tsuijai Rezo]] wants the lowest gallery of his mines reopened for its ore, since his smiths have been asked for the blade of the next Teng Ja, and the miners will not go down without someone to answer the knocking.
+
 ## See Also {#see-also}
 
 [[affiliation-jenchaiempr|Jenchai]]

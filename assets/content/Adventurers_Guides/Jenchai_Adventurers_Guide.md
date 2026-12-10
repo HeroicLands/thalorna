@@ -143,6 +143,7 @@ Behind the lords stand their retainers and their lineages: the [Weiju]{.name dat
 - **Keep an oath, or do not give it.** A lord's word holds for generations, and so does your breach.
 - **Mind which side of the shrine gate you stand on.** Inside it you speak to a Ninwo as to a lord, and you never interrupt the voice. Outside it, greeting her as a great lady embarrasses her and the retainer beside you.
 - **Say where you sailed from.** The Jenchai despise the mainland and trade with it, and if you sail a hull from the Tantsou coast it is watched from the first headland to the last.
+- **Leave the mainland's drowned where they lie.** In the storm months no strait pilot will carry a mainland soldier's sword or a company seal across [[place-easternstrt|the Eastern Strait]], and a crew that finds one aboard puts it over the side at the first headland.
 
 ## Ways In
 

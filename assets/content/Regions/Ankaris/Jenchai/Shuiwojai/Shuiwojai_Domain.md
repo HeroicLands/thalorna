@@ -134,6 +134,14 @@ The letter must leave [[place-zojai|Zojai]] by the roads that Muwojai keeps and 
 
 He has named a price to Zenjai and Wojai, because either house joining the Strait bloc ends the balance in his favor, and the Hojujai regent has named a price to the same two. The fleet at Hawu and the raiders of Rinjai keep the strait, and the mainland's coastal magistrates want the raids that sail from it stopped.
 
+:::secret
+House Shuiwojai keeps a bargain with the strait that its Tanchei keep out of Rojai's record. Every year in the Month of Winds the yards at Kowo fit out one sound hull with a full hold of rice and salt, and a crew rows it past the last headland and leaves it there, unmanned, for the water to take. The terms came generations ago from a [[affiliation-ninwo|Ninwo]] whom no summit shrine took in, on an islet off Rojai, in a voice that named itself as the strait. The house has fed the women of that islet ever since, and the voice still comes on them. In the years the terms have been kept the house's fleet has lost no hull to a storm, and Henzo's claim to heaven's favor rests on Rojai's year read as a year of storms. The yard's roll enters each abandoned hull as lost to weather. Whether the strait keeps a bargain, the islet reads the weather well or the house's pilots are the best on the water is the Game Master's choice.
+:::
+
+:::secret {title="Hooks"}
+[[being-henzoshuiwo|Shuiwojai Henzo]] is bidding for Zenjai's spears in rice he does not have, and this year's hull carries a full hold of it to the strait. The Hojujai envoy at [[place-hawu|Hawu]] has noticed that the yard's roll loses one hull every Month of Winds, and Henzo wants a crew for the hull that will not talk.
+:::
+
 ## History {#history}
 
 Shuiwojai stood with Wojai against conferring the office of Teng Ja on a regency, and the quarrel became the [[lore-empseatwar|War of the Empty Seat]] ([[lore-hstryjenchai|The History of Jenchai]]).

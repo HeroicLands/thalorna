@@ -25,7 +25,37 @@ The packs are confined, for now, to the country the earthquake broke. The Senali
 
 The court is divided. One party holds that the northwest is the Elder peoples' land and its troubles theirs to settle. The other has looked at a map and seen that the only things between the Chaizho and the rice basins are the Elder holds and a stretch of mountain no pack has yet tried to cross. The Emperor has taken the second view without announcing it, and small companies of imperial soldiers armed with Khazárian-forged weapons are already marching north to fight beside the Elders.
 
+## What the Line Can Count {#counted}
+
+The people who hold the line agree on what they have seen, and they disagree on what it means.
+
+- **No young.** No pack has been seen with a young one, an egg or a nest, and every Chaizho killed has been full-grown. The [[lore-dreadspawncrtr|khezmelu]], the living made creatures, show the same lack.
+- **The count follows the ground.** The sentries of [[place-garnguraz|Garn-guráz]] keep a tally of the packs on the ridges, and it climbs hardest in the season after the ground moves. After each aftershock, fresh tracks come out of fissures that were closed before it.
+- **They keep to the broken ground.** The packs den in the fissures and in the open halls of the fallen holds, and they hunt the country the Earthshatter cracked. A lone animal strays now and then to the edge of the standing woods, and none has been seen to den beyond it.
+- **No assessment holds.** The [[lore-wanduo|Wandwo]] who have gone north with the companies report that a Chaizho's affinities read differently from one animal to the next and from one day to the next. A petition framed on one reading does not bite on the next.
+
+## What They Are Held to Be {#readings}
+
+Four readings of the Chaizho are argued in the empire and along the line, and each one changes what the court owes the north.
+
+- **An open commission.** The registrars of the capital file the Chaizho with the khezmelu as _Tsai Wo Zha_, "Sacred-Creation Life": new work the [[lore-dreadspawncrtr#open-commissions|Bureau of Creation]] has opened, as every bureau opens new files at an accession. On this reading the packs are a burden the empire shares with the Elders, and the court sends companies to help them carry it.
+- **Woken files.** A party of the provincial [[lore-tanchei|Tanchei]] holds that the Chaizho are old work, filed and forgotten in the deep ground, and that the Earthshatter woke them. In their reading every aftershock wakes another file, and the count rises only while the ground moves.
+- **The Unclassified.** The Wandwo with the companies and a school of the provincial Tanchei hold that the Chaizho are no commission at all. In their reading the Earthshatter cracked the margin of the Great Sorting, and what comes up through the crack is the [Hwenlei]{.name data-type="lore/cosmology"}, the Unclassified of the [[lore-infrnlrlms|Infernal Realms]]. They point to the assessments that will not hold, and they say that a thing never sorted has no pattern to breed by. If they are right, the broken country is an incursion inside the empire, and holding it is the duty of the Princes of the [[lore-zhazho|Zhazho]] and not of the Elder peoples. The court's party that calls the northwest the Elders' affair rejects the reading for that reason.
+- **Kept by the stone.** The Khazari of Garn-guráz name no maker and argue no file. They say the mountain held the Chaizho until the mountain broke, and that what the mountain held is the mountain's business. The archive of [[place-sarvrumak|Sarv-rumák]] lies in deep rooms nobody has reached since the Earthshatter, and the Khazari of the line hold that whatever the hold knew of the deep ground is written there.
+
+The Senali of [[place-orvakkasto|Orvakkasto]] keep to what they can see and argue none of the four. They burn the Chaizho they kill, and they hold that nothing grows where one has denned.
+
+:::secret
+The bone plates under a Chaizho's hide are veined with the grey metal of the seam that [[being-kalpittilvnt|Kalpitti Lovanto]] works inside the torn half, the metal of the few arrowheads that pierce them. The seam opened in the same fissures the Chaizho came up through. Kalpitti has cut a plate open and told nobody, because the court would send its own miners to the seam. Each of the four readings can hold the fact, and the Game Master chooses which of them it serves.
+:::
+
 ## See Also {#see-also}
+
+[[being-chaizhobst|Chaizho]]
+: the hunter's bestiary entry, with its attributes and its attacks
+
+[[lore-infrnlrlms|Infernal Realms]]
+: the margins of the Great Sorting, where the Unclassified waits
 
 [[lore-dreadspawncrtr|Khezmelu]]
 : the made creatures appearing in the empire

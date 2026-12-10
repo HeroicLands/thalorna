@@ -19,6 +19,8 @@ Zenjai (Snow Peak) stands in the north of the great island, where the cold is ha
 
 The mountain is under snow for much of the year. The terraces at its foot take one harvest a year, barley and a late rice that ripens only in a warm summer, at [Chonu]{.name data-type="place/settlement"}. Above them the slopes are forest, cut for timber and burned for charcoal at [Buimu]{.name data-type="place/settlement"}, and the high pastures of [Maidu]{.name data-type="place/settlement"} raise horses. The castle town of [[place-buiwu|Buiwu]] stands on the lower slope. The roads of the north run south over the shoulders of the mountain, and the snow closes them in winter.
 
+Through the months of ice a watch of the levy keeps the north shore, because a standing order in the mountain record says it must, and no entry says why. The shore villages light no fire on the side that faces the ice in winter, and the watch reports lights far out on the ice in the deepest cold, where nobody lives.
+
 The summit shrine is kept by the domain's Tanchei, who hold the mountain record of eruptions, earthquakes and springs. Zenjai's [Festival of the Mountain]{.name data-type="lore/gathering"} (_Chai Jwi_) falls late, when the harvest is in and the assessment paid, and the lord climbs to the shrine through the first snow.
 
 52,000 people live on Zenjai: the whole of the [[affiliation-zenjaidmn|Zenjai Domain]], which holds the castle town of [[place-buiwu|Buiwu]] (2,800 people) and the villages of its roll.
