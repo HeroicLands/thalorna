@@ -3,7 +3,7 @@ shortcode: olcassafld
 name: {full: The Blood-field of Olkassa, en: [The Field of Both Eagles], vyl: [Olkassa]}
 type: place
 subType: site
-description: "The wheat-field on the Olkassa estate in Hilen where Vilérian legions killed one another about 401 AF: a moderate quickening that brings the grain in a fortnight early and half again as heavy, farmed in silence and sold into the state granaries that feed the capital."
+description: "The wheat-field on the Olkassa estate in Hilen where Vilérian legions killed one another about 321 AF: a moderate quickening that brings the grain in a fortnight early and half again as heavy, farmed in silence and sold into the state granaries that feed the capital."
 tags: [vylaria, hylen, farmland, battlefield]
 data:
   demonym: null
@@ -17,7 +17,7 @@ data:
 
 A grain factor of one of the great houses, riding the [[place-hylen|Hilen]] estates in the week before harvest, makes a point of reaching Olkassa last. "It is cut by the time I get there," he says, "and the sheaves are heavier than anyone else's, and I have never asked the steward why. The wheat comes off the field of both eagles a fortnight before the neighbors' and sells to the state granaries at the top of the price. Do not ask the tenants. They know, and they will not tell you."
 
-The **Blood-field of Olkassa** is a [[lore-bloodfield|blood-field]] on the Olkassa estate, one of the great holdings of Hilen. It is where the army of [[affiliation-seldan|Seldan]] (the Senate) and the [[place-moktur|Moktur]] legions killed one another about 401 AF ([[lore-olcassabtl|The Battle of Olkassa]]), under the same eagle and with no quarter given. Its kind is a **quickening**, and it is among the best farmland in the province.
+The **Blood-field of Olkassa** is a [[lore-bloodfield|blood-field]] on the Olkassa estate, one of the great holdings of Hilen. It is where the army of [[affiliation-seldan|Seldan]] (the Senate) and the [[place-moktur|Moktur]] legions killed one another about 321 AF ([[lore-olcassabtl|The Battle of Olkassa]]), under the same eagle and with no quarter given. Its kind is a **quickening**, and it is among the best farmland in the province.
 
 ## The Quickening
 
@@ -33,7 +33,7 @@ The clergy of the [[affiliation-selmoros|Faith of Sélmoros]] and the [[affiliat
 
 ## Layers {#history}
 
-The field was wheat-land of the Olkassa estate before the empire's legions met there. About 401 AF, in [[lore-brkensuccsn|the Broken Succession]], the army of the Seldan and the Moktur legions fought on it under the same eagle and gave no quarter ([[lore-olcassabtl|The Battle of Olkassa]]). The ground has quickened since. The estate went on farming it, the Imperial Cult raised its shrine to both armies' Orzoi at the edge, and the tenants began leaving the last sheaf standing.
+The field was wheat-land of the Olkassa estate before the empire's legions met there. About 321 AF, in [[lore-brkensuccsn|the Broken Succession]], the army of the Seldan and the Moktur legions fought on it under the same eagle and gave no quarter ([[lore-olcassabtl|The Battle of Olkassa]]). The ground has quickened since. The estate went on farming it, the Imperial Cult raised its shrine to both armies' Orzoi at the edge, and the tenants began leaving the last sheaf standing.
 
 ## What Is There Now {#present}
 

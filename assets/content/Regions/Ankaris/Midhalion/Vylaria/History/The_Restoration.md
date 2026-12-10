@@ -3,7 +3,7 @@ shortcode: restorehouse
 name: {full: The Restoration, en: [The Accession of Makandas, House Helarkales]}
 type: lore
 subType: history
-description: "About 406 AF Makandas takes Orzara from the north, the Senate acclaims him, the Sorvan hands over its claimant and Sylarion dies in the Offices; he founds House Helarkales, forgives the legions that fought him and pays them, and rules twelve years."
+description: "About 326 AF Makandas takes Orzara from the north, the Senate acclaims him, the Sorvan hands over its claimant and Sylarion dies in the Offices; he founds House Helarkales, forgives the legions that fought him and pays them, and rules twelve years."
 tags: [history, vylaria, restoration]
 data:
   culture: vylarianclt
@@ -68,7 +68,7 @@ A restoration guild's master mason, asked who built the colonnade of the [Circle
 
 ## The City Taken
 
-By 405 [[place-orzara|Orzara]] was a burned city under a hungry [[affiliation-seldan|Seldan]] (the Senate), and the Senate's Orzas, [Sylarion]{.name data-type="being/npc"}, had an empty treasury and no legions. Makandas marched south from the north with the army that had won [[lore-olcassabtl|the Battle of Olkassa]]. About 406 he took the city.
+By 325 [[place-orzara|Orzara]] was a burned city under a hungry [[affiliation-seldan|Seldan]] (the Senate), and the Senate's Orzas, [Sylarion]{.name data-type="being/npc"}, had an empty treasury and no legions. Makandas marched south from the north with the army that had won [[lore-olcassabtl|the Battle of Olkassa]]. About 326 he took the city.
 
 The Senate acclaimed him within the week. [[affiliation-sorvan|The Sorvan]] handed over its claimant, [Kadelos]{.name data-type="being/npc"}, and Sylarion died in the [[affiliation-imperialoffices|Imperial Offices]], in a room whose door was not opened for two days. The three eagles were reduced to one.
 

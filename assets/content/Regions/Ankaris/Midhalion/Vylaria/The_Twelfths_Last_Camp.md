@@ -3,7 +3,7 @@ shortcode: twelfthcamp
 name: {full: The Twelfth's Last Camp, en: [The Kervaron Fort, The Wintering Fort]}
 type: place
 subType: site
-description: "A ruined frontier fort below the Kervaron passes where the last cohorts of the Doran Hilvan wintered about 680 AF, recently cleared of the undead by a border patrol; the legion's lost eagle may lie in it."
+description: "A ruined frontier fort below the Kervaron passes where the last cohorts of the Doran Hilvan wintered about 600 AF, recently cleared of the undead by a border patrol; the legion's lost eagle may lie in it."
 tags: [vylaria, frontier, ruin, fortress]
 data:
   demonym: null
@@ -27,7 +27,7 @@ The patrol found the dead in the barracks, in the formation of a watch change. T
 
 ## Layers {#history}
 
-The fort was raised on the Vilérian side of the range as the winter camp of the [Doran Hilvan]{.name data-type="affiliation"}'s rear cohorts when the legion went up into the Kervaron about 680 ([[lore-twelfthloss|The Loss of the Twelfth]]). The legion did not come back down, and the camp fell to ruin: its gate burned and its barracks roofs fell. Its eagle was never recovered. This autumn a border patrol cleared the fort of eleven undead legionaries standing a watch change in the barracks.
+The fort was raised on the Vilérian side of the range as the winter camp of the [Doran Hilvan]{.name data-type="affiliation"}'s rear cohorts when the legion went up into the Kervaron about 600 ([[lore-twelfthloss|The Loss of the Twelfth]]). The legion did not come back down, and the camp fell to ruin: its gate burned and its barracks roofs fell. Its eagle was never recovered. This autumn a border patrol cleared the fort of eleven undead legionaries standing a watch change in the barracks.
 
 ## What Is There Now {#present}
 

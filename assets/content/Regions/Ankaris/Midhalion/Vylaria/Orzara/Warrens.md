@@ -53,7 +53,7 @@ The Warrens keep their own order first. Each stair has a man whose word counts o
 
 ## History {#history}
 
-The Warrens filled every valley and lower slope the grander quarters left as the city outgrew its hills. Since [[lore-veteranslaw|the Veterans' Law]] made the citizenship a soldier's reward, the men who served their twenty years have come home to the capital by the thousand and taken the stairs by legion, so that a stair on Nerval is still known by the legion whose men first filled it. Fire has run through the lanes again and again, and each blank fire-wall between the wards was built after one of them; [[lore-greatburnng|the Great Burning]] of about 403 is the one every ward remembers. As the empire receded, wards burned in lean decades were rebuilt cheaper and higher, in more timber, and the dole that keeps the stairs paying their rent came to be paid with borrowed money.
+The Warrens filled every valley and lower slope the grander quarters left as the city outgrew its hills. Since [[lore-veteranslaw|the Veterans' Law]] made the citizenship a soldier's reward, the men who served their twenty years have come home to the capital by the thousand and taken the stairs by legion, so that a stair on Nerval is still known by the legion whose men first filled it. Fire has run through the lanes again and again, and each blank fire-wall between the wards was built after one of them; [[lore-greatburnng|the Great Burning]] of about 323 is the one every ward remembers. As the empire receded, wards burned in lean decades were rebuilt cheaper and higher, in more timber, and the dole that keeps the stairs paying their rent came to be paid with borrowed money.
 
 ## What the Warrens Fear {#present}
 

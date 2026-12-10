@@ -26,13 +26,13 @@ The Guard Camp is built to the legionary pattern but turned inward, a compact st
 
 ### The Armed Heart of the Court
 
-To hold the Guard Camp is, in a real sense, to hold the capital. The body best placed to defend an Orzas is also the body best placed to unmake one, and more than one reign in Vilérian history has turned on which way the gates of the Guard Camp opened on a decisive night, the first of them in 389 ([[lore-brkensuccsn|The Broken Succession]]). Every reigning Orzas therefore courts the guard with care—with donatives, with privileges, with the careful cultivation of the officers who command the watches—and a wise throne keeps a close and personal eye on who rises within these walls. The Guard Camp's politics are the court's politics in their most concentrated and dangerous form.
+To hold the Guard Camp is, in a real sense, to hold the capital. The body best placed to defend an Orzas is also the body best placed to unmake one, and more than one reign in Vilérian history has turned on which way the gates of the Guard Camp opened on a decisive night, the first of them in 309 ([[lore-brkensuccsn|The Broken Succession]]). Every reigning Orzas therefore courts the guard with care—with donatives, with privileges, with the careful cultivation of the officers who command the watches—and a wise throne keeps a close and personal eye on who rises within these walls. The Guard Camp's politics are the court's politics in their most concentrated and dangerous form.
 
 The guard's writ, and the Guard Camp's reach, stop at the Inner Wall. The policing of the city beyond is no part of their charge; that falls to the [[affiliation-citywatchorz|City Watch]], whose watch-houses ring the Twelve Circles below and whose watchmen the guardsmen of the Guard Camp regard with lordly contempt. A veteran of the Watch, who has spent his working life on the street side of that gate, puts the arrangement in a sentence: "The Guard Camp's gate does not open for us, and we do not knock." Within the Inner City, however, order and justice are the guard's to keep, and the Guard Camp is where that authority is mustered, drilled, and—when the throne requires it—unleashed.
 
 ## History {#history}
 
-The guard's fortress was raised inside the Inner Wall, the only true camp there, beside the palace whose master it guards. More than one reign has turned on which way its gates opened, the first in 389, when the Orzas Barnakis died with no heir named and the guard carried an eagle before an Orzas of its own ([[lore-brkensuccsn|The Broken Succession]]). Every reign since has courted the guard with donatives and privileges.
+The guard's fortress was raised inside the Inner Wall, the only true camp there, beside the palace whose master it guards. More than one reign has turned on which way its gates opened, the first in 309, when the Orzas Barnakis died with no heir named and the guard carried an eagle before an Orzas of its own ([[lore-brkensuccsn|The Broken Succession]]). Every reign since has courted the guard with donatives and privileges.
 
 ## Current Situation {#present}
 

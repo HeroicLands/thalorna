@@ -3,7 +3,7 @@ shortcode: westernwars
 name: {full: The Western Wars, en: [The Three Centuries of Conquest]}
 type: lore
 subType: history
-description: "From about 140 AF to the edict of about 418 AF the Empire's legions fight west and north-west: the Tarvénian lowlands and Lyenrik are taken, Provénzia is made a province, Élavendre is made a tributary, the Kervaron passes are marked with boundary-stones, and the western strait is fortified."
+description: "From about 60 AF to the edict of about 338 AF the Empire's legions fight west and north-west: the Tarvénian lowlands and Lyenrik are taken, Provénzia is made a province, Élavendre is made a tributary, the Kervaron passes are marked with boundary-stones, and the western strait is fortified."
 tags: [history, vylaria, ageconquest]
 data:
   culture: vylarianclt
@@ -70,11 +70,11 @@ data:
         - how many of the stones at the Kervaron passes were planted by the same expedition
 ---
 
-A chancery clerk, copying a map of the western provinces for the fourth time, runs his finger down the legend. "It is marked with what the [[affiliation-vylarinmpr|Empire]] has held," he says. "There is a second map in a locked drawer, marked with what it said it held, and the two have not agreed since the second century."
+A chancery clerk, copying a map of the western provinces for the fourth time, runs his finger down the legend. "It is marked with what the [[affiliation-vylarinmpr|Empire]] has held," he says. "There is a second map in a locked drawer, marked with what it said it held, and the two have not agreed since the first century."
 
 ## The Lowlands and Lyenrik
 
-The legions came west in earnest about the middle of the second century. They took the lowlands of [[place-tarvenirgn|Tarvénia]] and the southern coast, and held [[place-leonrik|Lyenrik]] as an occupied march with walled towns and a chain of watchtowers to give warning of risings. [[place-asturath|Asturath]] they never took. Four expeditions went into its mountains, and the worst of them, in the reign of the Orzas [Zoranthos]{.name data-type="being/npc"}, was lost there. After that the Empire held the lowland approaches and left the mountains alone.
+The legions came west in earnest about the middle of the first century. They took the lowlands of [[place-tarvenirgn|Tarvénia]] and the southern coast, and held [[place-leonrik|Lyenrik]] as an occupied march with walled towns and a chain of watchtowers to give warning of risings. [[place-asturath|Asturath]] they never took. Four expeditions went into its mountains, and the worst of them, in the reign of the Orzas [Zoranthos]{.name data-type="being/npc"}, was lost there. After that the Empire held the lowland approaches and left the mountains alone.
 
 ## Provénzia and Élavendre
 

@@ -62,7 +62,7 @@ The Zerazendis Inn, two streets back from the Long Quay, is the inn for traveler
 
 No account dates Elissara's founding or the first grant of its charter, and the city's history is told by its charter's custom: every Orzas seals it anew, and the [[affiliation-tevranaelissium|Tevran of Elissara]] governs under it with no _therkos_ inside the walls. The city's place in the Empire has been the river mouth's. Whatever the capital bought over the sea came up the Vilaris from Elissara's quays, and the city lived on everything else that passed them.
 
-Between about 418 and 425 the Orzas Arzanas founded [[affiliation-tevran|the Tevran Maldor]], the college that charters each of the city's guilds, and made the Tarmeks the central bank of the note system ([[lore-arzanasedict|The Edicts of Arzanas]]); the Danvar, its chartered moneylenders, keep one of their largest chapterhouses beside the Charter Hall. Through the decline that followed, the throne came to pay the dole with borrowed money ([[lore-empirdclne|The Decline of the Vilérian Empire]]), and the customs of Elissara are now among what it borrows against.
+Between about 338 and 345 the Orzas Arzanas founded [[affiliation-tevran|the Tevran Maldor]], the college that charters each of the city's guilds, and made the Tarmeks the central bank of the note system ([[lore-arzanasedict|The Edicts of Arzanas]]); the Danvar, its chartered moneylenders, keep one of their largest chapterhouses beside the Charter Hall. Through the decline that followed, the throne came to pay the dole with borrowed money ([[lore-empirdclne|The Decline of the Vilérian Empire]]), and the customs of Elissara are now among what it borrows against.
 
 ## Hooks {#hooks}
 

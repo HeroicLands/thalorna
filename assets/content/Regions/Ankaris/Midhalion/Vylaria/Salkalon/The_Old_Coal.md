@@ -2,7 +2,7 @@
 shortcode: oldcoal
 name: {full: The Old Coal, en: [Old Coal, The Coal of Bralvik]}
 type: miscgear
-description: "The banked fire of Bralvik, kept in the Salken smokehouse and held by the town never to have gone out since a stranded northern crew banked it on the headland in 523 AF; every smokehouse lights its autumn fire from it, and only those may burn the rune brand on their barrels."
+description: "The banked fire of Bralvik, kept in the Salken smokehouse and held by the town never to have gone out since a stranded northern crew banked it on the headland in 443 AF; every smokehouse lights its autumn fire from it, and only those may burn the rune brand on their barrels."
 tags: [artifact, vylaria]
 data:
   kind: miscgear
@@ -15,7 +15,7 @@ sohl: {system: {weightBase: 0.5, valueBase: 0, qualityBase: 0, durabilityBase: 1
 
 ## Overview {#overview}
 
-The Old Coal is the fire of [[place-braldvik|Bralvik]]. It lives banked in the Salken smokehouse, and the town holds that it has not gone out since [Dvilgvir]{.name data-type="being/npc"} first banked it on [[place-hvirnmilhd|Hvirnmil's Head]] in the winter of 523. On Coal Night, the night before 1 [Karnavar]{.name data-type="lore/calendar"}, its keeper carries it through the town in an iron helm, and every smokehouse in Bralvik lights its autumn fire from it.
+The Old Coal is the fire of [[place-braldvik|Bralvik]]. It lives banked in the Salken smokehouse, and the town holds that it has not gone out since [Dvilgvir]{.name data-type="being/npc"} first banked it on [[place-hvirnmilhd|Hvirnmil's Head]] in the winter of 443. On Coal Night, the night before 1 [Karnavar]{.name data-type="lore/calendar"}, its keeper carries it through the town in an iron helm, and every smokehouse in Bralvik lights its autumn fire from it.
 
 ## Who Holds It {#who-holds-it}
 
@@ -23,7 +23,7 @@ The keeper is [[being-sorimasalk|Sorima Salken]], a smokehouse mistress of sixty
 
 ## Its Story {#its-story}
 
-The town tells it as the story of its name ([[lore-bankedfire|The Winter of the Banked Fire]]). In 523 a raiding crew out of [[place-malagna|Malagna]], their galley burned, held the headland above a village the fleet had burned, and the imperial _felzos_ chose to starve them both. The crew kept a fire banked under a smoke-rack every night, as northern halls keep a winter's fish, and the widow [Ilthera Salken]{.name data-type="being/npc"} carried a basket of fish up the slope and brought it down smoked. The trade went on all winter under the pickets' eyes.
+The town tells it as the story of its name ([[lore-bankedfire|The Winter of the Banked Fire]]). In 443 a raiding crew out of [[place-malagna|Malagna]], their galley burned, held the headland above a village the fleet had burned, and the imperial _felzos_ chose to starve them both. The crew kept a fire banked under a smoke-rack every night, as northern halls keep a winter's fish, and the widow [Ilthera Salken]{.name data-type="being/npc"} carried a basket of fish up the slope and brought it down smoked. The trade went on all winter under the pickets' eyes.
 
 In the spring the crew went to the oars of the Kastamar fleet. Dvilgvir, who had kept the fire, stayed by the governor's leave and married Ilthera, and the captain gave him his helm on the beach. Dvilgvir carried the fire down into the village, branded the first barrels of smoke-fish with a line of runes, and sold them in [[place-mercavia|Delalara]] as fish from the Northmen's fire. The Salken smokehouse has kept the coal since, and the town's word for itself is the crew's word for the bay.
 

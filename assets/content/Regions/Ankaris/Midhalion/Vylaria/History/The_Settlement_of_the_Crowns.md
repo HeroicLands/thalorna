@@ -5,7 +5,7 @@ name:
   en: [The Post-Imperial Settlement, The Settlement of Azénales]
 type: lore
 subType: history
-description: "About 619 AF, the year after Provénzia's charter war ended, the Orzas Azénales settles with the envoys of the Aureldian crowns and the Bizarian League what the Empire still is: Provénzia's Charter recognized, the crowns free of imperial governance and tax but inside the note system at a two-percent issuance fee, the League a province in law, Helionis a province on paper, and the far forts' commissions unpaid."
+description: "About 539 AF, the year after Provénzia's charter war ended, the Orzas Azénales settles with the envoys of the Aureldian crowns and the Bizarian League what the Empire still is: Provénzia's Charter recognized, the crowns free of imperial governance and tax but inside the note system at a two-percent issuance fee, the League a province in law, Helionis a province on paper, and the far forts' commissions unpaid."
 tags: [history, vylaria, thedrift]
 data:
   packFolder: vylaria

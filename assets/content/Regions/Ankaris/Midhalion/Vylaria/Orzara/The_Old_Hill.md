@@ -19,7 +19,7 @@ A city guide who takes visitors round the [[place-sixhillsvyl|Six Hills]] in a d
 
 ## The Hill Today
 
-The early monuments weather unrepaired. The great families began moving to [[place-selvin|Selvin]] after the Senate's move, and the six days of fire that ran over the hill about 403 finished the migration ([[lore-greatburnng|The Great Burning]]). The hill's once-proud Circle has gone shabby, dignified still and visibly fading. A few old houses are kept up by families too proud or too poor to leave. The rest are let by the room, and the Old Hill's lanes hold the city's antiquarians, its retired clerks and a growing number of squatters in the houses nobody claims.
+The early monuments weather unrepaired. The great families began moving to [[place-selvin|Selvin]] after the Senate's move, and the six days of fire that ran over the hill about 323 finished the migration ([[lore-greatburnng|The Great Burning]]). The hill's once-proud Circle has gone shabby, dignified still and visibly fading. A few old houses are kept up by families too proud or too poor to leave. The rest are let by the room, and the Old Hill's lanes hold the city's antiquarians, its retired clerks and a growing number of squatters in the houses nobody claims.
 
 The old Senate hall stands on the crown of the hill, empty. The Seldan's clerks sweep it on the Republic's feast days and lock it again, and the cellars below it have not been opened in living memory.
 

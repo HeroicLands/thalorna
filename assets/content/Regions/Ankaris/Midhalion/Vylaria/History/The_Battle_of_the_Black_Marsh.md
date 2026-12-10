@@ -3,7 +3,7 @@ shortcode: blackmarshbtl
 name: {full: The Battle of the Black Marsh, en: [The Black Marsh, The Recovery of the Eagle]}
 type: lore
 subType: history
-description: "In the spring of 520 AF the Karsan Soldan Korvan pins the largest Varokh host the hunger raids sent south against the water below the Moktur passes and destroys it to the last man, recovering the Pelsan Hilvan's eagle and earning the gold band its name carries."
+description: "In the spring of 440 AF the Karsan Soldan Korvan pins the largest Varokh host the hunger raids sent south against the water below the Moktur passes and destroys it to the last man, recovering the Pelsan Hilvan's eagle and earning the gold band its name carries."
 tags: [history, vylaria, thedrift]
 data:
   packFolder: vylaria
@@ -67,9 +67,9 @@ A sergeant of the watch at [[place-dolvar|Dolvar]], teaching a recruit to count 
 
 ## The Eagle in the Forest
 
-In 518 a Varokh war-band burned the camp of the [Pelsan Hilvan]{.name data-type="affiliation"} in a Mokturan valley and carried the legion's eagle north over the passes ([[lore-hungerraids|The Hunger Raids]]). No legion had lost its orkaima to barbarians before, and the army's manual disbands a legion that loses one. The chancery held the Fourth's name on the roll for two years, because the eagle was known to hang in the forest and the legion meant to have it back.
+In 438 a Varokh war-band burned the camp of the [Pelsan Hilvan]{.name data-type="affiliation"} in a Mokturan valley and carried the legion's eagle north over the passes ([[lore-hungerraids|The Hunger Raids]]). No legion had lost its orkaima to barbarians before, and the army's manual disbands a legion that loses one. The chancery held the Fourth's name on the roll for two years, because the eagle was known to hang in the forest and the legion meant to have it back.
 
-In the spring of 520 the eagle came south again. The hunger that followed [[lore-threewinters|the Three Winters]] had gathered war-bands from a dozen villages into one host, the largest the passes had seen, and it carried the eagle at its head.
+In the spring of 440 the eagle came south again. The hunger that followed [[lore-threewinters|the Three Winters]] had gathered war-bands from a dozen villages into one host, the largest the passes had seen, and it carried the eagle at its head.
 
 ## The Valley and the Water
 

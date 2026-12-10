@@ -55,7 +55,7 @@ The Six Hills quarrel over water, over height and over the proclamation every on
 
 ## History {#history}
 
-The [Vilérian Republic]{.name data-type="affiliation/polity"} built its city on Antel and left Arvel bare above the sealed galleries of the [[place-eyriearvel|Eyrie of the Dragon Riders]]. The first Orzas walled Arvel's crown, moved the Senate up from Antel and consecrated the thrima around all six hills, and from then the name Orzara covered everything the line enclosed ([[lore-eaglecityrse|The Raising of the Eagle City]]). Antel lost the Senate and, over a few generations, most of its great families, and the six days of fire that ran from the Warrens over Antel about 403 sent most of the rest to Selvin ([[lore-greatburnng|The Great Burning]]). The fire-walls, the Clearance around the city and the district law that keeps forges and foul trades beyond the line are all the rebuilding's statutes.
+The [Vilérian Republic]{.name data-type="affiliation/polity"} built its city on Antel and left Arvel bare above the sealed galleries of the [[place-eyriearvel|Eyrie of the Dragon Riders]]. The first Orzas walled Arvel's crown, moved the Senate up from Antel and consecrated the thrima around all six hills, and from then the name Orzara covered everything the line enclosed ([[lore-eaglecityrse|The Raising of the Eagle City]]). Antel lost the Senate and, over a few generations, most of its great families, and the six days of fire that ran from the Warrens over Antel about 323 sent most of the rest to Selvin ([[lore-greatburnng|The Great Burning]]). The fire-walls, the Clearance around the city and the district law that keeps forges and foul trades beyond the line are all the rebuilding's statutes.
 
 ## Hooks {#hooks}
 

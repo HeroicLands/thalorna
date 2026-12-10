@@ -3,7 +3,7 @@ shortcode: braldvik
 name: {full: Bralvik}
 type: place
 subType: settlement
-description: "Salkalon's largest fishing town, famous for its smoke-fish, and the one place on the Vilérian coast with a Nordmal name, given by a raiding crew stranded there in 523 AF."
+description: "Salkalon's largest fishing town, famous for its smoke-fish, and the one place on the Vilérian coast with a Nordmal name, given by a raiding crew stranded there in 443 AF."
 tags: [town, fishing]
 data:
   demonym: null
@@ -14,7 +14,7 @@ data:
   type: town
   packFolder: vylaria
   government: provincvld
-  notes: "Salkalon's largest fishing town, famous for its smoke-fish, and the one place on the Vilérian coast with a Nordmal name, given by a raiding crew stranded there in 523 AF."
+  notes: "Salkalon's largest fishing town, famous for its smoke-fish, and the one place on the Vilérian coast with a Nordmal name, given by a raiding crew stranded there in 443 AF."
 ---
 
 ## Overview {#overview}
@@ -25,13 +25,13 @@ The catch is smoked rather than salted, and a smokehouse hand tells a new boy wh
 
 ## The Winter of the Banked Fire
 
-Nine days before the autumn equinox of 523 AF, 237 HF by [[lore-domseycount|the Domsei count]], a Provénzian merchant galley came into the bay with a crew of forty Malagna men at her oars. Their captain, [Hvirnmil]{.name data-type="being/npc"}, had sailed south with [[lore-southrnfleets|the Southern Fleets]] and taken the galley and her pilot in the [[place-batarengulf|Gulf of Bataren]], and then he did not go home: the pilot had told him of a warm sea beyond the western strait with the [[affiliation-vylarinmpr|Vilérian Empire]]'s heartland on its shore. The crew took the galley down the ocean coast, through the strait under her own imperial colors, and east along the northern shore for the rest of the summer. The fishing village on this bay was the first place they came ashore. They took its stores and its smokehouse, killed four men who stood against them on the shingle, and held it for nine days (see [[lore-bankedfire|the Winter of the Banked Fire]]).
+Nine days before the autumn equinox of 443 AF, 237 HF by [[lore-domseycount|the Domsei count]], a Provénzian merchant galley came into the bay with a crew of forty Malagna men at her oars. Their captain, [Hvirnmil]{.name data-type="being/npc"}, had sailed south with [[lore-southrnfleets|the Southern Fleets]] and taken the galley and her pilot in the [[place-batarengulf|Gulf of Bataren]], and then he did not go home: the pilot had told him of a warm sea beyond the western strait with the [[affiliation-vylarinmpr|Vilérian Empire]]'s heartland on its shore. The crew took the galley down the ocean coast, through the strait under her own imperial colors, and east along the northern shore for the rest of the summer. The fishing village on this bay was the first place they came ashore. They took its stores and its smokehouse, killed four men who stood against them on the shingle, and held it for nine days (see [[lore-bankedfire|the Winter of the Banked Fire]]).
 
 On the ninth night, the eve of 1 [Karnavar]{.name data-type="lore/calendar"} and by the crew's own count the eve of [[lore-veturnetur|Veturnetur]], when the north honors its dead, a squadron came along the coast from Kastamar. Its commander, [Holvethos Marendates]{.name data-type="being/npc"}, sent fire-pots into the galley at her moorings, and the wind off the sea carried the fire up the beach into the village's own boats, forty-one of them drawn up on the shingle, and into the net-lofts behind them. By morning the bay had burned from one end to the other. The raiders, with no ship and the whole western ocean between them and home, went up onto the north headland and dug in. The town calls it [[place-hvirnmilhd|Hvirnmil's Head]].
 
 The _felzos_ (legate) who came with the soldiers chose to starve them out rather than climb to them, and the village starved alongside. It had no boats, no stores, and no salt to keep the little the men caught from rafts and borrowed skiffs. On the headland the crew kept a fire banked in a pit-house every night, the only light on that stretch of coast all winter, and in the north a banked fire under a smoke-rack is how a winter's fish is kept. [Ilthera Salken]{.name data-type="being/npc"}, who had lost her husband on the shingle and his boat in the fire, climbed the headland in the first month of winter with a basket of fish and came down with it smoked. For the rest of the winter the village carried fish up and the crew sent it down cured, keeping a share, and the _felzos_'s pickets let the baskets through, because stopping them meant feeding the village from the legion's own stores.
 
-In the spring of 524 the _therkos_ (governor), [Zenothas Varelis]{.name data-type="being/npc"}, came from Delalara with terms. The crew would row in the Kastamar fleet for seven years and then be given passage home, and their captain would row with them. Nine had died in the winter. Of the thirty-one who walked down from the headland, twenty-eight went to the oars and three stayed in the village by the _therkos_'s leave. One of the three was [Dvilgvir]{.name data-type="being/npc"}, who had kept the fire banked through the winter. He married Ilthera the next year, and their children grew up in her house and carried its name. On the beach, before he went to the oars, Hvirnmil gave Dvilgvir his iron helm.
+In the spring of 444 the _therkos_ (governor), [Zenothas Varelis]{.name data-type="being/npc"}, came from Delalara with terms. The crew would row in the Kastamar fleet for seven years and then be given passage home, and their captain would row with them. Nine had died in the winter. Of the thirty-one who walked down from the headland, twenty-eight went to the oars and three stayed in the village by the _therkos_'s leave. One of the three was [Dvilgvir]{.name data-type="being/npc"}, who had kept the fire banked through the winter. He married Ilthera the next year, and their children grew up in her house and carried its name. On the beach, before he went to the oars, Hvirnmil gave Dvilgvir his iron helm.
 
 ## How the Name Stayed
 
@@ -47,7 +47,7 @@ The present keeper is [[being-sorimasalk|Sorima Salken]], a smokehouse mistress 
 
 ## The Boat-Bill
 
-The morning after [Coal Night]{.name data-type="lore/gathering"} a Bralvik boat sails to Kastamar, and its master hands the admiralty a bill: forty-one fishing boats with their nets and lofts, burned by the squadron of Holvethos Marendates on the night before 1 Karnavar 523, with a year's interest added. The wording has not changed since 524. The sum has grown past anything the fleet could pay, and the admiralty files every copy and pays none. Bralvik crews sail for the merchant houses and for [[place-tholkezora|Tholkezora]]'s smugglers but seldom for the fleet, and a Kastamar marine in a Bralvik tavern on Coal Night drinks alone. The town keeps its grudge for the navy that burned its boats to kill forty men. It keeps none for the men.
+The morning after [Coal Night]{.name data-type="lore/gathering"} a Bralvik boat sails to Kastamar, and its master hands the admiralty a bill: forty-one fishing boats with their nets and lofts, burned by the squadron of Holvethos Marendates on the night before 1 Karnavar 443, with a year's interest added. The wording has not changed since 444. The sum has grown past anything the fleet could pay, and the admiralty files every copy and pays none. Bralvik crews sail for the merchant houses and for [[place-tholkezora|Tholkezora]]'s smugglers but seldom for the fleet, and a Kastamar marine in a Bralvik tavern on Coal Night drinks alone. The town keeps its grudge for the navy that burned its boats to kill forty men. It keeps none for the men.
 
 ## The Present {#present}
 

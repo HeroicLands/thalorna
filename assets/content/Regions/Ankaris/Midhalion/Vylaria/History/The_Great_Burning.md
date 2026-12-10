@@ -3,7 +3,7 @@ shortcode: greatburnng
 name: {full: The Great Burning, en: [The Six Days, The Burning of the Old Hill]}
 type: lore
 subType: history
-description: "About 403 AF the dole fails in Orzara, the Circles riot, the Watch loses the valley wards and fire runs from the Warrens over Antel for six days; the Old Hill's families move to Selvin and do not go back."
+description: "About 323 AF the dole fails in Orzara, the Circles riot, the Watch loses the valley wards and fire runs from the Warrens over Antel for six days; the Old Hill's families move to Selvin and do not go back."
 tags: [history, vylaria, threeeagles]
 data:
   culture: vylarianclt
@@ -58,7 +58,7 @@ A Watch sergeant, showing a new recruit round the lanes of the lower wards of [[
 
 ## The Failed Dole
 
-[[place-orzara|Orzara]] is fed from [[place-hylen|Hilen]], and Hilen's harvests were lost to the war ([[lore-olcassabtl|The Battle of Olkassa]]). About 403 the bread ran short, and in the same months the treasury, spent on the war, did not pay the dole. A veteran's pension is the bargain at the heart of the [[affiliation-vylarinmpr|Empire]] ([[lore-veteranslaw|The Veterans' Law]]), bread is what the whole city lives on, and the capital lost both at once.
+[[place-orzara|Orzara]] is fed from [[place-hylen|Hilen]], and Hilen's harvests were lost to the war ([[lore-olcassabtl|The Battle of Olkassa]]). About 323 the bread ran short, and in the same months the treasury, spent on the war, did not pay the dole. A veteran's pension is the bargain at the heart of the [[affiliation-vylarinmpr|Empire]] ([[lore-veteranslaw|The Veterans' Law]]), bread is what the whole city lives on, and the capital lost both at once.
 
 ## The Fire
 

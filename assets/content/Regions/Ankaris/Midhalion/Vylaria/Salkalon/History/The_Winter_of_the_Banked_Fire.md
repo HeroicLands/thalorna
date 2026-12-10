@@ -3,7 +3,7 @@ shortcode: bankedfire
 name: {full: The Winter of the Banked Fire, en: [The Burning of the Bay, Hvirnmil's Door-Faring]}
 type: lore
 subType: history
-description: "In 523 AF a Malagna crew from the Southern Fleets sailed a captured galley through the western strait to the Salkalon coast, lost it to a fire that burned the bay, wintered on the headland, and in 524 went to the oars of the imperial fleet; the bay kept their name for it, Bralvik."
+description: "In 443 AF a Malagna crew from the Southern Fleets sailed a captured galley through the western strait to the Salkalon coast, lost it to a fire that burned the bay, wintered on the headland, and in 444 went to the oars of the imperial fleet; the bay kept their name for it, Bralvik."
 tags: [history, thedrift]
 data:
   culture: vylarianclt
@@ -63,7 +63,7 @@ data:
       stated: {calendar: domseycount, text: "238 HF"}
       sources: [place-braldvik, affiliation-provincvld]
       summary: >-
-        The therkos of Salkalon, Zenothas Varelis, gives the thirty-one survivors terms: seven years at the oars of the Kastamar fleet, the captain with them, and passage home at the end. Twenty-eight go to the oars and three stay in the village by his leave, among them Dvilgvir, who kept the fire. About eighteen of the rowers come home to Malagna in 532 AF.
+        The therkos of Salkalon, Zenothas Varelis, gives the thirty-one survivors terms: seven years at the oars of the Kastamar fleet, the captain with them, and passage home at the end. Twenty-eight go to the oars and three stay in the village by his leave, among them Dvilgvir, who kept the fire. About eighteen of the rowers come home to Malagna in 452 AF.
       standing: single-source
       where:
         locus: [place-braldvik]
@@ -90,7 +90,7 @@ data:
 
 ## The Door-Faring
 
-In the summer of 523 AF, 237 HF by [[lore-domseycount|the Domsei count]], a Malagna captain named [Hvirnmil]{.name data-type="being/npc"} took a Provénzian merchant galley in the [[place-batarengulf|Gulf of Bataren]], and her pilot told him what lay beyond the western strait. The skalds of the [[affiliation-kingdomlgn|Kingdom of Malagna]] call the voyage that followed his Door-Faring, after the sailors' name for the strait, the one door of the warm sea. The crew sailed the galley south down the ocean coast, passed the strait forts under her imperial colors, and worked east along the northern shore through the end of summer. They came ashore at a fishing village on a deep bay in [[place-salkhalon|Salkalon]], took its stores and its smokehouse, and held it.
+In the summer of 443 AF, 237 HF by [[lore-domseycount|the Domsei count]], a Malagna captain named [Hvirnmil]{.name data-type="being/npc"} took a Provénzian merchant galley in the [[place-batarengulf|Gulf of Bataren]], and her pilot told him what lay beyond the western strait. The skalds of the [[affiliation-kingdomlgn|Kingdom of Malagna]] call the voyage that followed his Door-Faring, after the sailors' name for the strait, the one door of the warm sea. The crew sailed the galley south down the ocean coast, passed the strait forts under her imperial colors, and worked east along the northern shore through the end of summer. They came ashore at a fishing village on a deep bay in [[place-salkhalon|Salkalon]], took its stores and its smokehouse, and held it.
 
 On the ninth night, the eve of the autumn equinox and of [[lore-veturnetur|Veturnetur]] by the crew's own count, a squadron from [[place-castamar|Kastamar]] under [Holvethos Marendates]{.name data-type="being/npc"} fired the galley at her moorings. The wind carried the fire up the shingle into the village's forty-one boats and its net-lofts, and by morning the bay had burned. The crew went up the north headland with what they could carry.
 
@@ -100,13 +100,13 @@ The _felzos_ (legate) chose to starve the headland rather than storm it, and the
 
 ## The Terms
 
-In the spring of 524, 238 HF, the _therkos_ (governor) of [[affiliation-provincvld|Salkalon]], [Zenothas Varelis]{.name data-type="being/npc"}, offered terms rather than an assault: seven years at the oars of the Kastamar fleet, the captain rowing with his men, and passage home at the end of them. Twenty-eight went to the oars and three stayed in the village by the _therkos_'s leave. One of the three, [Dvilgvir]{.name data-type="being/npc"}, who had kept the fire, married Ilthera the next year. About eighteen of the rowers, Hvirnmil among them, came home to Malagna in 532 AF, the year of the thirty-sixth sitting on [[place-domsey|Domsei]], with imperial pay in their purses and the first account the north had of the [[affiliation-vylarinmpr|Vilérian Empire]]'s own coast.
+In the spring of 444, 238 HF, the _therkos_ (governor) of [[affiliation-provincvld|Salkalon]], [Zenothas Varelis]{.name data-type="being/npc"}, offered terms rather than an assault: seven years at the oars of the Kastamar fleet, the captain rowing with his men, and passage home at the end of them. Twenty-eight went to the oars and three stayed in the village by the _therkos_'s leave. One of the three, [Dvilgvir]{.name data-type="being/npc"}, who had kept the fire, married Ilthera the next year. About eighteen of the rowers, Hvirnmil among them, came home to Malagna in 452 AF, the year of the thirty-sixth sitting on [[place-domsey|Domsei]], with imperial pay in their purses and the first account the north had of the [[affiliation-vylarinmpr|Vilérian Empire]]'s own coast.
 
 ## What It Left {#what-it-left}
 
 - **A name.** The crew called the bay [[place-braldvik|Bralvik]], the inlet of the banked fire, and the village kept the name because the [[place-mercavia|Delalara]] factors bought its first smoke-fish under it.
 - **A fire.** The [[miscgear-oldcoal|Old Coal]], banked in the Salken smokehouse and carried in Hvirnmil's helm on the eve of 1 [Karnavar]{.name data-type="lore/calendar"}, lights every smokehouse in the town.
-- **A bill.** Bralvik has sent the Kastamar admiralty a bill for its forty-one boats every autumn since 524, and the admiralty has paid none of them.
+- **A bill.** Bralvik has sent the Kastamar admiralty a bill for its forty-one boats every autumn since 444, and the admiralty has paid none of them.
 - **A claim.** The town holds that the crew off [[place-hvirnmilhd|Hvirnmil's Head]] were the first Nordmen the empire ever paid, a generation before [[lore-compactsignd|the Signing of the Compact]] (the hiring of the Nordmen). The rowers drew pay for their seven years; whether a term of oars set as a surrender counts as hire is a question the empire's chroniclers answer differently.
 
 ## See Also {#see-also}

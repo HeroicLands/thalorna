@@ -59,7 +59,7 @@ Four days in the year are fixed and never move: the vernal equinox on **1 Lizela
 
 The seasons are a different division from the quarter days, and confusing the two is the commonest error in reading a Vilérian date. A season is a plain quarter of the year's days, counted off from **1 Lizelandi**: spring takes the first ninety-one, summer the next ninety-one, fall the ninety-one after that, winter the rest. A quarter day is an event of the sky, and it lands where the sky puts it—**1 Thumbandi** a month into summer, **1 Karnavar** a month into fall. The tax year runs on the seasons, the temple year on the quarter days. "Midsummer" therefore names two different weeks depending on which office says it.
 
-Years are reckoned **[After the Founding]{.name data-type="lore/calendar"} (AF)**, from the year [[affiliation-seldan|Seldan]], the Senate of the [[affiliation-vylarinmpr|Vilérian Empire]], gave way to its first Emperor. That year is **1 AF**; the present year is **720 AF**. An event before it is dated **[Before the Founding]{.name data-type="lore/calendar"} (BF)**.
+Years are reckoned **[After the Founding]{.name data-type="lore/calendar"} (AF)**, from the year [[affiliation-seldan|Seldan]], the Senate of the [[affiliation-vylarinmpr|Vilérian Empire]], gave way to its first Emperor. That year is **1 AF**; the present year is **640 AF**. An event before it is dated **[Before the Founding]{.name data-type="lore/calendar"} (BF)**.
 
 ## Who Keeps It
 

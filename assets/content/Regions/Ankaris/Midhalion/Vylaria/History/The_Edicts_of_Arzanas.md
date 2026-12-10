@@ -3,7 +3,7 @@ shortcode: arzanasedict
 name: {full: The Edicts of Arzanas, en: [The Great Refounding, The Refounding of Arzanas]}
 type: lore
 subType: history
-description: "Between about 418 and 425 AF the second Orzas of the Restoration, Arzanas, closes the western conquests by edict and founds the Tevran Maldor, constitutes the Tolvan, makes the Tarmeks the central bank of the note system, rebuilds the Palvar and lines the Paldor with three centuries of trophies."
+description: "Between about 338 and 345 AF the second Orzas of the Restoration, Arzanas, closes the western conquests by edict and founds the Tevran Maldor, constitutes the Tolvan, makes the Tarmeks the central bank of the note system, rebuilds the Palvar and lines the Paldor with three centuries of trophies."
 tags: [history, vylaria, restoration]
 data:
   culture: vylarianclt
@@ -69,7 +69,7 @@ A junior clerk of [[affiliation-tevran|the Tevran Maldor]], copying the preamble
 
 ## The Closing of the Conquests
 
-About 418 the second Orzas of the Restoration house ([[lore-restorehouse|The Restoration]]), [Arzanas]{.name data-type="being/npc"}, ended the wars of three centuries ([[lore-westernwars|The Western Wars]]) by edict. The legions held what they held, and the chancery's maps held the rest. Arzanas was the first Orzas of his house to rule long enough to build, and the edict that closed the frontier opened the work.
+About 338 the second Orzas of the Restoration house ([[lore-restorehouse|The Restoration]]), [Arzanas]{.name data-type="being/npc"}, ended the wars of three centuries ([[lore-westernwars|The Western Wars]]) by edict. The legions held what they held, and the chancery's maps held the rest. Arzanas was the first Orzas of his house to rule long enough to build, and the edict that closed the frontier opened the work.
 
 ## The Machinery
 

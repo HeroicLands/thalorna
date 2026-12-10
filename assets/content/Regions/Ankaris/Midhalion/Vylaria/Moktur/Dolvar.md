@@ -48,7 +48,7 @@ The legion's centurions keep order in the town as they keep it in the camp. A ta
 
 ## History {#history}
 
-The fortress was raised in the hunger raids to hold a legion on the march, and the lower town grew against its wall. In 520 a Varokh host was driven into the marsh at the valley's foot and died there to the last man ([[lore-blackmarshbtl|The Battle of the Black Marsh]]). Since the truce with the nearest Vandstein villages was sworn, their War Chiefs' sons have lived in the House of Guests and the market below the town has run every summer. Satheras Kiramaris took command eight years ago.
+The fortress was raised in the hunger raids to hold a legion on the march, and the lower town grew against its wall. In 440 a Varokh host was driven into the marsh at the valley's foot and died there to the last man ([[lore-blackmarshbtl|The Battle of the Black Marsh]]). Since the truce with the nearest Vandstein villages was sworn, their War Chiefs' sons have lived in the House of Guests and the market below the town has run every summer. Satheras Kiramaris took command eight years ago.
 
 ## Current Situation {#present}
 

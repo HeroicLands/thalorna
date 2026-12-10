@@ -55,7 +55,7 @@ Geography sets Salkalon's pattern: two great cities and a working coast of fishi
 : salt-fish and curing.
 
 [[place-braldvik|Bralvik]] (~9,000)
-: the largest, deep-bay fishing and smoke-fish, and the one Nordmal name on the coast, left by a raiding crew stranded there in 523.
+: the largest, deep-bay fishing and smoke-fish, and the one Nordmal name on the coast, left by a raiding crew stranded there in 443.
 
 [[place-tholkezora|Tholkezora]] (~7,000)
 : deep-water crews and sea-beast oil.

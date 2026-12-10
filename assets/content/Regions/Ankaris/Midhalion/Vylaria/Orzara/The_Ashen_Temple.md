@@ -24,7 +24,7 @@ The temple is amply attended. Its creed of purification by fire and the rightful
 
 ## Founding {#founding}
 
-The Black Flame has kept temples in Orzara since the [[lore-ustaranschism|Ústaran Schism]] split the Forge-Lord's faith, about 220 AF. When the orthodox clergy of the Empire asked the Orzas [Karomfos]{.name data-type="being/npc"} to proscribe the new faith, he refused: it had temples in his capital and officers in his legions, and the Empire's law permits every faith that does not threaten the stability of the state. The high priesthood of [[place-nartum|Nartun]] broke with the Empire over that refusal about 224 ([[lore-nartumrefuse|Nartun Refuses the Empire]]). The Ashen Temple stands in the Vanor beside the temples of the pantheon whose clergy asked the throne to close it, and it has stood there for five centuries.
+The Black Flame has kept temples in Orzara since the [[lore-ustaranschism|Ústaran Schism]] split the Forge-Lord's faith, about 140 AF. When the orthodox clergy of the Empire asked the Orzas [Karomfos]{.name data-type="being/npc"} to proscribe the new faith, he refused: it had temples in his capital and officers in his legions, and the Empire's law permits every faith that does not threaten the stability of the state. The high priesthood of [[place-nartum|Nartun]] broke with the Empire over that refusal about 144 ([[lore-nartumrefuse|Nartun Refuses the Empire]]). The Ashen Temple stands in the Vanor beside the temples of the pantheon whose clergy asked the throne to close it, and it has stood there for five centuries.
 
 ## The Present {#present}
 

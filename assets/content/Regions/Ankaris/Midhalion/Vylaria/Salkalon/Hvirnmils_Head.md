@@ -3,7 +3,7 @@ shortcode: hvirnmilhd
 name: {full: Hvirnmil's Head}
 type: place
 subType: feature
-description: "The north headland of Bralvik bay, where a stranded Malagna crew dug in and kept a fire banked through the winter of 523 AF; a grassed hollow, nine rune-stones and the town's sea-mark."
+description: "The north headland of Bralvik bay, where a stranded Malagna crew dug in and kept a fire banked through the winter of 443 AF; a grassed hollow, nine rune-stones and the town's sea-mark."
 tags: [coast, headland]
 data:
   demonym: null
@@ -59,6 +59,6 @@ The Head is the town's sea-mark and the Salken family's charge, and strangers ar
 
 # The Truth of the Head {#truth .secret}
 
-The crew carried more up the headland than food. When the galley burned at her moorings the men on watch saved what they could reach, and what they could reach was the galley's strongbox: the Provénzian owner's coin for the voyage and the silver the crew had taken in the [[place-batarengulf|Gulf of Bataren]]. They buried it under the floor of the pit-house in the first week, and when the _therkos_ (governor) offered terms in the spring nobody mentioned it. Hvirnmil meant to come back for it at the end of his seven years. About eighteen of the rowers came home to [[place-malagna|Malagna]] in 532 AF, and none of them has been back to the Salkalon coast.
+The crew carried more up the headland than food. When the galley burned at her moorings the men on watch saved what they could reach, and what they could reach was the galley's strongbox: the Provénzian owner's coin for the voyage and the silver the crew had taken in the [[place-batarengulf|Gulf of Bataren]]. They buried it under the floor of the pit-house in the first week, and when the _therkos_ (governor) offered terms in the spring nobody mentioned it. Hvirnmil meant to come back for it at the end of his seven years. About eighteen of the rowers came home to [[place-malagna|Malagna]] in 452 AF, and none of them has been back to the Salkalon coast.
 
 The box is still there, under the black floor of the hollow, at about the depth of a man's arm below the ash. The ninth stone says as much in its runes, and the man with the lantern has bought a copy of a Malagna skald's verse about the Door-Faring that says it too, in a line about silver sleeping under the fire. Dvilgvir knew, and never dug, and nobody in Bralvik has ever had the stones read.

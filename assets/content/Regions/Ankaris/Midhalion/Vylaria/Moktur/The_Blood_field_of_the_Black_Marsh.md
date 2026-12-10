@@ -3,7 +3,7 @@ shortcode: blackmarshfld
 name: {full: The Blood-field of the Black Marsh, en: [The Black Marsh]}
 type: place
 subType: site
-description: "The marsh at the foot of a Moktur valley where a Varokh host died to the last man in 520 AF with no Shaman to call them home: a thin dread that puts the terror of men with nowhere to go into anyone who lingers past dusk."
+description: "The marsh at the foot of a Moktur valley where a Varokh host died to the last man in 440 AF with no Shaman to call them home: a thin dread that puts the terror of men with nowhere to go into anyone who lingers past dusk."
 tags: [vylaria, moktur, marsh, battlefield]
 data:
   demonym: null
@@ -17,7 +17,7 @@ data:
 
 A deserter from a Mokturan garrison, caught by a patrol that would not follow him the last mile, explained where he had been sleeping. "The marsh," he said. "Nobody comes for you in the marsh. You lie in the reeds and you want to run, and you cannot say why, and in the morning you are glad of a wall."
 
-The **Black Marsh** is a [[lore-bloodfield|blood-field]] in the valleys of northern [[place-moktur|Moktur]], below the passes of the [[place-vandstein|Vandstein]]. It is where a Varokh host of the hunger raids was driven into the water and died to the last man in 520 AF ([[lore-blackmarshbtl|The Battle of the Black Marsh]]). Its kind is a **dread**, and it runs thin.
+The **Black Marsh** is a [[lore-bloodfield|blood-field]] in the valleys of northern [[place-moktur|Moktur]], below the passes of the [[place-vandstein|Vandstein]]. It is where a Varokh host of the hunger raids was driven into the water and died to the last man in 440 AF ([[lore-blackmarshbtl|The Battle of the Black Marsh]]). Its kind is a **dread**, and it runs thin.
 
 ## The Dread
 
@@ -35,7 +35,7 @@ The Varokh villages of Vandstein that sent the host keep an empty place for each
 
 ## Layers {#history}
 
-The marsh lay below the Vandstein passes before the empire came north. In 520 AF a Varokh host of the hunger raids was driven into it and died there to the last man with no Shaman to call them home, and the Fourth's eagle was carried back out of the reeds ([[lore-blackmarshbtl|The Battle of the Black Marsh]]). The dread has held the ground since, and the garrisons of the march learned to keep their eyes on the forest.
+The marsh lay below the Vandstein passes before the empire came north. In 440 AF a Varokh host of the hunger raids was driven into it and died there to the last man with no Shaman to call them home, and the Fourth's eagle was carried back out of the reeds ([[lore-blackmarshbtl|The Battle of the Black Marsh]]). The dread has held the ground since, and the garrisons of the march learned to keep their eyes on the forest.
 
 ## What Is There Now {#present}
 

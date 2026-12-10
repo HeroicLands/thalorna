@@ -3,7 +3,7 @@ shortcode: commissioncmp
 name: {full: The Commission Compromise, en: [The Examination Reform, Under Continuing Review]}
 type: lore
 subType: history
-description: "About 710 AF, after the Dukran's report on the Taruzelian war leaks to the senatorial houses, the senior ethlen of his generation brokers a reform that tightens the commoner track's road to Vallar with an examination, leaving purchased commissions untouched."
+description: "About 630 AF, after the Dukran's report on the Taruzelian war leaks to the senatorial houses, the senior ethlen of his generation brokers a reform that tightens the commoner track's road to Vallar with an examination, leaving purchased commissions untouched."
 tags: [history, vylaria, aftershoals]
 data:
   packFolder: vylaria
@@ -56,7 +56,7 @@ The [Conservative Faction]{.name data-type="affiliation"} included most of the _
 
 ## The Compromise
 
-About 710 the two sides settled.
+About 630 the two sides settled.
 
 - **Vallar.** A candidate raised from the commoner track must pass an examination set jointly by the Dukran and a panel of serving Magnars. The examination is rigorous, and the rate of elevation fell.
 - **Noble commissions.** They remained purchasable on the earlier basis, and no examination is required for any noble rank.

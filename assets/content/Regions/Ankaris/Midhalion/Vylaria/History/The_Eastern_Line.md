@@ -3,7 +3,7 @@ shortcode: easternline
 name: {full: The Eastern Line, en: [The Hill Forts of Taruzel]}
 type: lore
 subType: history
-description: "From about 316 AF to about 330 AF the eastern legions answer the breaking of the Storm of the Hundred Banners by raising a line of hill forts and a military road across the interior of Taruzel's larger islands, garrisoned by hill horsemen the Empire pays."
+description: "From about 236 AF to about 250 AF the eastern legions answer the breaking of the Storm of the Hundred Banners by raising a line of hill forts and a military road across the interior of Taruzel's larger islands, garrisoned by hill horsemen the Empire pays."
 tags: [history, vylaria, ageconquest]
 data:
   culture: vylarianclt
@@ -54,7 +54,7 @@ A hill-country mule-driver on the old military road, asked who built it, does no
 
 ## The Storm Breaks
 
-[[lore-hndrdbnnrs|The Storm of the Hundred Banners]] came down [[place-wstrndscnt|the Western Descent]] in 315, crossed [[place-dunharargn|Dunhara]] and reached the eastern walls of [[affiliation-kngdmmrdd|Amradad]], and there it broke up when its khan died. Its bands scattered over the Amradi shore. The eastern legions, garrisoned on the islands of [[place-taruzelrgn|Taruzel]] across a strait forty to eighty miles wide, could not know which way they would go.
+[[lore-hndrdbnnrs|The Storm of the Hundred Banners]] came down [[place-wstrndscnt|the Western Descent]] in 235, crossed [[place-dunharargn|Dunhara]] and reached the eastern walls of [[affiliation-kngdmmrdd|Amradad]], and there it broke up when its khan died. Its bands scattered over the Amradi shore. The eastern legions, garrisoned on the islands of [[place-taruzelrgn|Taruzel]] across a strait forty to eighty miles wide, could not know which way they would go.
 
 ## The Line
 
