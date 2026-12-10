@@ -47,7 +47,7 @@ She matters now for two reasons: because her brother does what he does in her na
 
 **The illness.** When she fell ill, Domrithas gave up the ordinary life ahead of him and threw himself into finding a cure. He read texts the guild called forbidden and made substances its doctrine said could not work.
 
-**The reported death.** She was believed to have died despite him, in the summer of 704. In the moments before her apparent death she seemed to recognize something in his work, as if he were close to a terrible truth. He has never stopped trying to reach it.
+**The reported death.** She was believed to have died despite him, in the summer of 624. In the moments before her apparent death she seemed to recognize something in his work, as if he were close to a terrible truth. He has never stopped trying to reach it.
 
 ## Psyche
 

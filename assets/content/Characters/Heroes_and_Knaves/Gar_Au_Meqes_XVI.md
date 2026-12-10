@@ -65,7 +65,7 @@ Meqes XVI is the reigning Gar-Au of the [[affiliation-empireakhlth|Empire of Au'
 
 **Formation.** She is the daughter of [Meqes XV]{.name data-type="being/npc"}, who held the throne for forty-five years. She grew up among the scribes of the [[affiliation-rethsaar|Faith of Reth'Sa'ar]], and she learned the render of every selat before she learned a prayer.
 
-**The throne.** She was crowned in 709 AF at thirty-five. She trusts astrologers further than her councilors do, listens to [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]] on what the stars allow, and leans on the auguries of [[being-anlaghafu|Anlaghafu]], high priest of the [[affiliation-qearet|Faith of Qe'aret]], against the faction leaders who press her to act.
+**The throne.** She was crowned in 629 AF at thirty-five. She trusts astrologers further than her councilors do, listens to [[being-amqltzlmlglq|Amqelet-Zelemu Legulu’akun]] on what the stars allow, and leans on the auguries of [[being-anlaghafu|Anlaghafu]], high priest of the [[affiliation-qearet|Faith of Qe'aret]], against the faction leaders who press her to act.
 
 **Now.** [[place-themeasure|The Measure]] has read short at two Inundations, and the reckonings from the selatu run smaller than the flood explains. She has answered no Halzi'a in writing.
 

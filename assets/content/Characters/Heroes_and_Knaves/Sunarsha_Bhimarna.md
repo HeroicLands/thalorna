@@ -425,9 +425,9 @@ A Samonta with land in both countries is the man both courts send for when somet
 
 ## The Gold Treaty
 
-Bharyastan is bound by standing treaty to send military assistance to Suvargeri in exchange for an annual gold tribute. The treaty is eight hundred years old, and it has been renewed without argument at every succession on either side since [Dursabira]{.name data-type="being/npc"} swore it after [[lore-lastgldrd|the Last Gold Raid]]. Bharyastan keeps four hundred horse it could not otherwise afford. Suvargeri keeps three hundred guards of its own and would rather not keep three thousand.
+Bharyastan is bound by standing treaty to send military assistance to Suvargeri in exchange for an annual gold tribute. The treaty is seven hundred years old, and it has been renewed without argument at every succession on either side since [Dursabira]{.name data-type="being/npc"} swore it after [[lore-lastgldrd|the Last Gold Raid]]. Bharyastan keeps four hundred horse it could not otherwise afford. Suvargeri keeps three hundred guards of its own and would rather not keep three thousand.
 
-The weight of the tribute has not changed in eight hundred years. The cost of the horse has. Grain for the muster is bought from the plain at the plain's price, remounts come from the march at the march's price, and Shikhalayan steel goes up every decade. The difference between the tribute and the cost of the horse is paid by the valleys, in barley, walnut timber and their young men's service, and Sunarsha's valley pays more of it than any other, because it is the one nearest the plain.
+The weight of the tribute has not changed in seven hundred years. The cost of the horse has. Grain for the muster is bought from the plain at the plain's price, remounts come from the march at the march's price, and Shikhalayan steel goes up every decade. The difference between the tribute and the cost of the horse is paid by the valleys, in barley, walnut timber and their young men's service, and Sunarsha's valley pays more of it than any other, because it is the one nearest the plain.
 
 He has been doing the arithmetic for thirty years, and he has done it in front of the martial council twice.
 

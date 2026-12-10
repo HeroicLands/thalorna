@@ -450,7 +450,7 @@ sohl:
 
 ### Early Years
 
-Born in 669 on the winter solstice, Órashkar was raised in the busy port settlements of the [[affiliation-byzarianlg|Bizarian League]], the son of a minor merchant family with deep roots in the trading guilds. From his youth, he showed an uncommon affinity with beasts and an intuitive sense for navigation, talents he cultivated under the watchful eye of his father and the grizzled veterans of the merchant caravans. By his teens, Órashkar had already embarked on his first trade runs, learning to manage teams of draft animals and to supply a long-distance caravan.
+Born in 589 on the winter solstice, Órashkar was raised in the busy port settlements of the [[affiliation-byzarianlg|Bizarian League]], the son of a minor merchant family with deep roots in the trading guilds. From his youth, he showed an uncommon affinity with beasts and an intuitive sense for navigation, talents he cultivated under the watchful eye of his father and the grizzled veterans of the merchant caravans. By his teens, Órashkar had already embarked on his first trade runs, learning to manage teams of draft animals and to supply a long-distance caravan.
 
 ### Mastery and Reputation
 

@@ -42,11 +42,11 @@ Domrik was a man of 6'3" and 187 pounds, of medium build, with weathered fair sk
 
 # Dossier {#dossier}
 
-**Died 708, aged 38. Elder son of the War Chief of [[place-eichengrnd|Eichengrund]], and the man the village expected to follow his father.**
+**Died 628, aged 38. Elder son of the War Chief of [[place-eichengrnd|Eichengrund]], and the man the village expected to follow his father.**
 
 Domrik was the elder son of [Vorthgar ira Vithrúnd]{.name data-type="being/npc"}, War Chief of Eichengrund, and the older brother of [[being-athlwvthrnd|Athalwa ira Vithrúnd wur Eichengrund]]. He showed an early aptitude for the War Chief's seat: the war-band followed him before he had a band of his own, and the elders spoke of him as his father's successor long before the seat fell empty.
 
-He died while hunting in 708, and the village has never agreed how. With him gone, the elders suggested a cousin for the seat and Athalwa took it by the war-band's acclamation, and the quarrel over her seat began with his death.
+He died while hunting in 628, and the village has never agreed how. With him gone, the elders suggested a cousin for the seat and Athalwa took it by the war-band's acclamation, and the quarrel over her seat began with his death.
 
 ## Social
 

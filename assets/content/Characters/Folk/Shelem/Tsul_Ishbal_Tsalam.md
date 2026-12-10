@@ -49,7 +49,7 @@ Tsul Ish'bal Ts'alam is the Shok'almah, the war-leader, of [[affiliation-xelem|S
 
 ## Background
 
-He is a younger son of a lord-house and a warrior-noble, and he took his first captive in a hunt against the interior peoples at eighteen. The price of plumes is rising before the Living Flame of 722, and the canoes going downriver carry more value than the city has ever sent at once. Raiders from the interior have struck the river twice this year.
+He is a younger son of a lord-house and a warrior-noble, and he took his first captive in a hunt against the interior peoples at eighteen. The price of plumes is rising before the Living Flame of 642, and the canoes going downriver carry more value than the city has ever sent at once. Raiders from the interior have struck the river twice this year.
 
 ## Psyche
 

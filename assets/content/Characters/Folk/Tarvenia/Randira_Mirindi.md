@@ -40,7 +40,7 @@ Rándira Mirindi is a 58-year-old woman who stands 5'4" tall and is of light bui
 
 Rándira Mirindi is the head of her hearth at [[place-mirgonlodge|Mirgon Lodge]], the winter lodge of the Mirindi in the western arm of the [[place-toravarrange|Toravar Range]], and the eldest voice of the lodge's Council of Elders. She has spoken for her hearth for thirty years. The council does not vote; it talks until it is agreed, and it waits for Rándira before it is.
 
-She has buried a husband and a son, the son in the autumn of 694, when a baron's loggers came past the boundary cairn and the clan fought his valley through one autumn on the slopes below the grove. She does not want another such autumn, and she says so to the young men who do.
+She has buried a husband and a son, the son in the autumn of 614, when a baron's loggers came past the boundary cairn and the clan fought his valley through one autumn on the slopes below the grove. She does not want another such autumn, and she says so to the young men who do.
 
 This spring she has held the clan's young men back from the cairn once. Men of a valley of the [[place-westernmrch|Western March]] have come up the shepherds' way twice since the thaw, past the cairn and onto the high pasture below the grove, and the young men wanted to meet them there with spears. Rándira told them to wait until [[being-tergadanmiri|Térgadan Mirindi]] has spoken with the barons. She has not promised to tell them so a second time.
 

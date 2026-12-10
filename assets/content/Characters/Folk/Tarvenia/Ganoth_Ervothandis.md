@@ -3,7 +3,7 @@ shortcode: ganothervo
 name: {full: Ganoth Ervothandis, en: [King Ganoth]}
 type: being
 subType: npc
-description: The careful king of Galvaren, of the house of Ervothandis, who came to the throne in 712 and sits at the head of the Long Table at Durvolka.
+description: The careful king of Galvaren, of the house of Ervothandis, who came to the throne in 632 and sits at the head of the Long Table at Durvolka.
 tags: []
 data:
   icon: icon-person
@@ -37,7 +37,7 @@ Ganoth Ervothandis is a 56-year-old man who stands 5'10" tall and is of medium b
 
 # Dossier {#dossier}
 
-Ganoth Ervothandis is the king of Galvaren, of the house of Ervothandis. He came to the throne in 712 AF and is a careful man with the crown's money. He rules from the Headland at [[place-durvolka|Durvolka]] and presides at the Long Table, the royal council, where the landed lords of the valleys sit along one side by right and the shipmasters of the harbors sit along the other, elected each autumn.
+Ganoth Ervothandis is the king of Galvaren, of the house of Ervothandis. He came to the throne in 632 AF and is a careful man with the crown's money. He rules from the Headland at [[place-durvolka|Durvolka]] and presides at the Long Table, the royal council, where the landed lords of the valleys sit along one side by right and the shipmasters of the harbors sit along the other, elected each autumn.
 
 He owes the High King of Tarvénia his presence at an election and his levy when the ban is called, and he owes him nothing else. The Table advises and the king decides, and Ganoth has learned that a king who decides against both sides of the Table at once seldom does it twice.
 

@@ -34,7 +34,7 @@ He wants crews at sea, but fewer than twenty ships occupy a quay built for sixty
 
 **The naval house.** He grows up among people for whom service in the fleet is both a profession and a claim to public standing. He learns to present the yards’ needs to senators who never inspect a slipway.
 
-**The Shoals.** The defeat of 708 takes his son and much of the empire’s eastern squadron. He carries that loss into his argument for restoring the fleet.
+**The Shoals.** The defeat of 628 takes his son and much of the empire’s eastern squadron. He carries that loss into his argument for restoring the fleet.
 
 **The command.** Five years as admiral make him responsible for late quarters, unfinished hulls and the crews’ willingness to accept another note. His patience at the pay table does not moderate his demand for war.
 

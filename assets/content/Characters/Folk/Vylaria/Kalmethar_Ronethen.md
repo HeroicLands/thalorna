@@ -24,7 +24,7 @@ Kalmethar Ronethen is an old man with gray hair and a carefully mended garrison 
 
 # Dossier {#dossier}
 
-Kalmethar Ronethen holds the hereditary commission of the [[affiliation-cmmndnpdfrt|Command of the Unpaid Fort]] in the mountains of [[place-heladrgn|Hellád]]. The commission passes from parent to child. Its pay stopped in 619 AF, long before his own tenure, but it was never revoked. He governs [[place-unpaidfort|the fort]], its pass and the households under its walls as an imperial garrison, on its grain and tolls.
+Kalmethar Ronethen holds the hereditary commission of the [[affiliation-cmmndnpdfrt|Command of the Unpaid Fort]] in the mountains of [[place-heladrgn|Hellád]]. The commission passes from parent to child. Its pay stopped in 539 AF, long before his own tenure, but it was never revoked. He governs [[place-unpaidfort|the fort]], its pass and the households under its walls as an imperial garrison, on its grain and tolls.
 
 Each spring he sends the chancery at [[place-orzara|Orzara]] a report of the pass, stores and garrison. Each autumn the rider returns without an answer. Kalmethar keeps the drill and the accounts because those are the duties the commission gives him, whether the Empire pays or not.
 

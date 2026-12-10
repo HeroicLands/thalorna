@@ -49,7 +49,7 @@ Ishtem Ch'akul Ne' is a Kulmah, a subordinate lord, of [[affiliation-xelem|Shele
 
 ## Background
 
-His house has held the slopes for the royal house for four generations. The cacao goes down the river through the city's merchant families, the P'ik'ulmah, and their canoes take the larger share of its price. With the Living Flame of 722 coming, the price of everything the north wants from Shelem is rising, and he wants the slopes' share to rise with it.
+His house has held the slopes for the royal house for four generations. The cacao goes down the river through the city's merchant families, the P'ik'ulmah, and their canoes take the larger share of its price. With the Living Flame of 642 coming, the price of everything the north wants from Shelem is rising, and he wants the slopes' share to rise with it.
 
 ## Psyche
 

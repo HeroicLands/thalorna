@@ -48,7 +48,7 @@ Venthelen Kaldremis was captain of the merchant ship _[Seaflower]{.name data-typ
 
 **The informal rank.** Venthelen never gave Branalenis a formal rank. A young woman of common birth promoted openly would have set the fleet against her, so Venthelen kept her advancement informal and unofficial, and so less threatening to the men who held rank.
 
-**The illness.** The wasting illness took her ashore in Delalara, and she died there in 716.
+**The illness.** The wasting illness took her ashore in Delalara, and she died there in 636.
 
 ## Psyche
 

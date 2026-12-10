@@ -441,7 +441,7 @@ Vrinnati was on the Bharyastani bank that night with a lance and nothing to do w
 
 ## One Captain
 
-She wants one captain for the tribute escort the treaty says nobody commands, and she wants that captain to be herself. She has said so to her own officers, who laughed, and to Satuni, who did not. A single command is the one thing both courts agreed eight centuries ago never to allow, and she has no standing to ask either court to change it.
+She wants one captain for the tribute escort the treaty says nobody commands, and she wants that captain to be herself. She has said so to her own officers, who laughed, and to Satuni, who did not. A single command is the one thing both courts agreed seven centuries ago never to allow, and she has no standing to ask either court to change it.
 
 She has one thing in her favor. The treaty is renewed at every succession on either side, and the next renewal is coming, because the Maharava is old. [[being-snrshbhmrn|Sunarsha Bhimarna]], the Samonta of the lowest valley, has been saying at fires that the tribute's weight must rise or the treaty lapse. Vrinnati thinks the treaty must stand. She also thinks that a renewal that has to be argued over is a renewal at which a clause about the escort might be argued too.
 

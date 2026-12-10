@@ -74,5 +74,5 @@ The Verdan Maldor can demand his account of the commission. The regional office 
 3. **The lawful rite.** A temple asks for help after a hunter treats worship as proof of unsanctioned magic. Kiramos will hear evidence of what was actually performed, and the party must bring an account that distinguishes the rite from the hunter’s accusation.
 
 :::secret {title="The First File"}
-Kiramos keeps the First File in his own keeping at Orzara. It holds the commission’s first clause, the roll of the Therona’s dead, the inventory taken after the fire and the notes the heads of the office add across nearly eight centuries. The inventory does not state what it is short of, and the first clause does not name what the inquiry seeks. A sekeros sent a copy receives it with the second clause and everything after it struck through.
+Kiramos keeps the First File in his own keeping at Orzara. It holds the commission’s first clause, the roll of the Therona’s dead, the inventory taken after the fire and the notes the heads of the office add across more than seven centuries. The inventory does not state what it is short of, and the first clause does not name what the inquiry seeks. A sekeros sent a copy receives it with the second clause and everything after it struck through.
 :::

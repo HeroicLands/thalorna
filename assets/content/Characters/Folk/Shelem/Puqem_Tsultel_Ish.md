@@ -48,7 +48,7 @@ Puq'em Ts'ultel Ish is the Kulumbal, the keeper of the stones, of [[affiliation-
 
 ## Background
 
-She is the Ts'enmah [[being-nepuqemqemul|Ne' Puq'em Q'emul]]'s father's sister and has kept the stones through two reigns. She cut the stone of the Ts'enilbal's naming and the stone of the Kulmah's installation. The next stone falls at the Living Flame of 722, and every family that matters in the city wants to be on it.
+She is the Ts'enmah [[being-nepuqemqemul|Ne' Puq'em Q'emul]]'s father's sister and has kept the stones through two reigns. She cut the stone of the Ts'enilbal's naming and the stone of the Kulmah's installation. The next stone falls at the Living Flame of 642, and every family that matters in the city wants to be on it.
 
 ## Psyche
 
