@@ -17,7 +17,7 @@ data:
         The Senali reach Thalorna from a prior realm they do not disclose, the first of the Elder Races and, by their own account, the first of the speaking peoples to walk the world. The human bands described in their account live by hunting and gathering, without cities, letters or settled tongues. The Senali observe the human bands and leave them to their own becoming.
       standing: single-source
       names:
-        - name: the Age of Stars
+        - name: the Age of the Deep Wood
           by: lore-flksenali
           gloss: what the Senali call the era their arrival opens, remembered in song and never described
       where:
@@ -71,7 +71,7 @@ humanity from learning a great deal simply by watching them back. That is the be
 [[lore-longnhrtnc|The Long Inheritance]], which neither Elder Race admits to and which is visible in
 every human craft that improved for a thousand years after appearing suddenly and badly.
 
-The Senali call the era their arrival opens the Age of Stars, and they remember it in song without describing it. Where they made landfall is not recorded, and the date is approximate: nobody holds it more closely
+The Senali call the era their arrival opens the Age of the Deep Wood, and they remember it in song without describing it. Where they made landfall is not recorded, and the date is approximate: nobody holds it more closely
 than a century, the Senali least of all, since they do not share their reckoning of years with
 outsiders.
 
