@@ -131,7 +131,7 @@ The Khazari keep no founding scripture, but a handful of records and songs are r
 - [[lore-longtunnel|The Long Tunnel]] is the account of a water-line cut along the grain at [[place-magarthubad|Magar-thubád]]{.show} with no prop in it, told to apprentices who want the hammer too soon.
 - [[lore-vargfukar|The Finding at the Far Edge]] is Vorgald's founding account, read in its refuge on the day of the finding, and it tells of a finder proved right against her elders' entry, and of a hold that readied its refuge before its homes.
 - [[lore-clansquarrel|The Quarrel of the Clans]] tells how Khazartúrn's council came to sit with no first seat, and every new elder hears it read in the council-hall before her oath is cut.
-- [[lore-sealingcity|The Sealing of the City]] is the lament the old sing below after the account of Khazartúrn's fall is read, laying the city's dead in their chambers tower by tower.
+- [[lore-sealingcity|The Sealing of the City]] is the lament the old sing below after the account of Khazartúrn's fall is read: the lament of the guardians who were outside the city when it fell, carrying the fallen guardians up from the refuge to their chambers while the sleepers lie where they lay.
 - [[lore-balvfunad|The Going of the Exile]] is the song of Gisvin put out of the rock, never sung below, and some holds read it to workers the night before their first oath so that they know what an oath costs.
 
 ## Running a Hold Asleep and Awake
