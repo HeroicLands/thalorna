@@ -54,6 +54,8 @@ The Khazrin measures about 2,350 miles from west to east and 1,400 from north to
 
 One road crosses it. [[lore-celestialroad|The Celestial Road]] carries the silk of Tantsou west and the silver of [[place-midhalnrgn|Midhalión]] east, on camels only, and the independent tribes through whose ranges it runs sell passage over it a stretch at a time. The crossing takes more than four months. That price, and the fortunes it makes, are what outsiders remember the Khazrin for.
 
+The desert's name and the name of the [[lore-flkkhazar|Khazari]], the Elder people of the cliff holds along the [[place-tantsouwall|Palewall]], sound alike, and no record joins them. The Khazrin is a country and its tribes; the Khazari are a people of the mountain holds.
+
 ## Scale and Sub-regions
 
 The region falls into six zones, five of them named in the tongue of the tribes and one in the tongue of the south. No border separates them. Each shades into the next over a hundred miles or more of changing ground, and the tribes who graze one zone follow their herds into its neighbors.
@@ -159,8 +161,8 @@ The Khazrin's past comes in layers, and the oldest have no names. The tribes kee
 - **About 2600 BF.** A people with no name for themselves farm the shores of a great lake in the heart of the region, cut canals and dig stair-wells far below the water. The lake fails over some five centuries, from about 2200 BF to about 1700 BF, and the people fall with it ([[lore-basinbldrs|The Basin Builders]]).
 - **About 2300 BF.** The first Tellumi come down from the Grazian Mountains to the great springs of the belt, one lineage after another, and in time build the seven cities ([[lore-comingdown|The Coming Down]]).
 - **About 1000 BF.** [[lore-towercities|The Tower League]], a chain of caravan cities lit by towers, rises along the first road across the waste and digs the deep wells the road still drinks from.
-- **158 BF.** A great host from the steppe crosses the eastern passes of Hellád and dies on the spring-forts of the foothills ([[lore-heladwells|The Battle of the Wells]]).
 - **About 190 BF.** The steppe is forced together for the first time. [[lore-frstorqwnq|The First Orghunoq]] demands tribute of the league, kills Jilaq when it refuses, and ends the league. The wells pass to the tribes, and the steppe's count of years begins ([[lore-swdsclndr|The Sovidur Reckoning]]).
+- **158 BF.** A great host from the steppe crosses the eastern passes of Hellád and dies on the spring-forts of the foothills ([[lore-heladwells|The Battle of the Wells]]).
 - **About 232 to 235 AF.** The orghun who raises the second great union kills the last tribe that refuses his banner at the Green Oasis ([[lore-wemaqbattle|The Battle of Vomek]]). [[lore-hndrdbnnrs|The Storm of the Hundred Banners]] goes round the western end of the Grazian wall, overruns Vedyara's northwestern march, crosses Dunhara to the walls of Amradad and breaks up on its orghun's death.
 - **About 468 AF.** [[lore-thrdorqwnq|The Third Orghunoq]] kills everyone in Qiimod in the week of the autumn market and overruns the eastern fringe of Velanthia. The tribes hold that it is the last union to rise and expect a fourth.
 - **About 539 to 550 AF.** The Atarzád take four of the seven Tellumi cities in the war the Tellumi call the Breaking ([[lore-turembrkng|The Breaking]]), and the Tellumi princely houses of those cities go into exile in Amradad ([[lore-exilecoming|The Exile Houses Come to Amradad]]).

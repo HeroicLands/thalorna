@@ -303,7 +303,7 @@ Against the order stand the [[lore-infrnlrlms|Infernal Realms]], the zones where
 
 ## Trade and the Frontiers
 
-The Empire's external trade is enormous. It flows west along [[lore-celestialroad|the Celestial Roads]] through the Khazrin toward [[place-midhalnrgn|Midhalión]], and by sea south toward [[place-vedyarargn|Vedyara]]. The bureaucracy taxes, documents and classifies every significant movement of goods; smuggling is a highly developed profession; the port cities keep large foreign merchant quarters, carefully walled and watched.
+The Empire's external trade is enormous. It flows west along [[lore-celestialroad|the Celestial Road]] through the Khazrin toward [[place-midhalnrgn|Midhalión]], and by sea south toward [[place-vedyarargn|Vedyara]]. The bureaucracy taxes, documents and classifies every significant movement of goods; smuggling is a highly developed profession; the port cities keep large foreign merchant quarters, carefully walled and watched.
 
 On land the empire ends at the Palewall, and the laws and rules of Tantsou end with it. Its gates stand near the major transit roads, each with a garrison, and nobody passes them, in or out, without papers and approvals. The northern frontier toward the far-northern [[lore-grukarfolk|Grukar]] nests is a marchland of watchtowers and garrison colonies that needs constant attention, and there the wall also keeps out the undead hordes. The western passes into the [[place-khzryndsrtrgn|Khazrin]] are quiet and expensively garrisoned. Within the empire, caste revolts, Wandwo conspiracies and the manipulations of the [[lore-weizhairui|Wei Zhai Rwi]] occupy the court without pause.
 

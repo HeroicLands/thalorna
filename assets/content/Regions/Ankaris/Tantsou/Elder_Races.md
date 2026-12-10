@@ -33,7 +33,7 @@ The empire places the Elder peoples by function. The placement is binding in law
 
 ## The Enclaves
 
-The empire recognizes the lands of the Senali and the Khazari, which lie along the north-western mountain line, facing the Khazrin and [[place-blackwilds|the Black Wilds]]. Within them the Elder peoples govern themselves, magic included, and the empire watches the enclaves closely for any sign of rebellion.
+The empire recognizes the lands of the Senali and the Khazari, which lie along the north-western mountain line, facing the Khazrin and [[place-blackwilds|the Black Wilds]]. Within them the Elder peoples govern themselves, magic included, and the empire watches the enclaves closely for any sign of rebellion. The Khazari and the desert they face have names that sound alike, and no record joins them: the Khazrin is a country of tribes and wells, and the Khazari are an Elder people of the mountain holds.
 
 The Palewall, the great wall on the empire's boundary, stands beyond the northern enclaves, which lie inside it and south of the Black Wilds. The Elder peoples were among those who first raised it, as they raised the enclaves. The wall is long and the Khazari are few: they keep and maintain its key parts—the gates on the major transit roads, the stretches near the capital and the north—and humans alone build and maintain the great majority of it. The Khazari who keep its gates and the north live in the strongholds of [[place-garnguraz|Garn-guráz]] and [[place-tanvdurakh|Tanv-durákh]] and serve on the wall by turns.
 

@@ -175,7 +175,7 @@ The Emperors of the Nine descend from the imperial governor who led the island p
 
 ## Relationship with Tantsou
 
-Jenchai's attitude toward the empire is a tangle of resentment, cultural debt, and fierce superiority. The islanders acknowledge their Tantsou heritage—they could hardly deny it, given the shared script, religious framework, and caste echoes—but insist that they have purified and elevated what the mainland corrupted. They view the empire as bloated, decadent, and spiritually fallen, a civilization that lost the [[lore-mandatehvn|Mandate of Heaven]] centuries ago and is too proud to admit it.
+Jenchai's attitude toward the empire is a tangle of resentment, cultural debt, and fierce superiority. The islanders acknowledge their Tantsou heritage—they could hardly deny it, given the shared script, religious framework, and caste echoes—but insist that they have purified and elevated what the mainland corrupted. They view the empire as bloated, decadent, and spiritually fallen, a civilization that lost the [[lore-mandatehvn|Mandate of Heaven]] in its broken dynasties and is too proud to admit it.
 
 The core of this belief is religious: the Jenchai hold that when their ancestors broke away, heaven itself blessed the act. The original secession is framed not as rebellion but as a divine calling—the gods withdrew their favor from the empire and bestowed it upon the Nine Mountains. The Emperor's unbroken lineage is offered as proof: where Tantsou's imperial line has been interrupted by conquest and civil war, Jenchai's has endured. To the islanders, this is evidence that they are heaven's chosen people, and the mainland is a fallen realm.
 

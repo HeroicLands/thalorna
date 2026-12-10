@@ -17,7 +17,7 @@ data:
 
 ## Overview {#overview}
 
-The Palewall is the great wall of the [[affiliation-tantsouempr|Empire of Tantsou]], and it defines the empire's boundary. It runs thousands of miles, from the far northern frontiers to the far south, where it ends at [[place-graznmntns|the Grazian Mountains]]. Inside it is the sorted world of the castes, the registers, the [[lore-castelaws|Caste Laws]] and the [Teng Lou]{.name data-type="lore/law"}. Outside its gates are the barbarian lands, the [[place-khzryndsrtrgn|Khazrin Desert]] and the peoples who live there, and the laws and rules of Tantsou end at the wall.
+The Palewall is the great wall of the [[affiliation-tantsouempr|Empire of Tantsou]], and it defines the empire's boundary. It runs thousands of miles, from the far northern frontiers to the far south, where it ends at [[place-graznmntns|the Grazian Mountains]]. Inside it is the sorted world of the castes, the registers, the [[lore-castelaws|Caste Laws]] and the [Teng Lou]{.name data-type="lore/law"}. Outside its gates are the barbarian lands, the [[place-khzryndsrtrgn|Khazrin Desert]] and the peoples who live there, and the laws and rules of Tantsou end at the wall. The Khazrin takes its name from no one who keeps the wall: the [[lore-flkkhazar|Khazari]] of its gates are an Elder people of the mountain holds, and the two names sound alike without any record joining them.
 
 The name comes from the color of its walls, which are pale and shimmer in moonlight, and from its place as the last bastion of the living: beyond it lies the north. In the tongues of the peoples who keep it, the wall is Bwizheng in Tantsou, Malíz-zald in Khazari and Syekkekostemi in Senali.
 

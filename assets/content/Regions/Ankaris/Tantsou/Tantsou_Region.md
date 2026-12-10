@@ -61,6 +61,8 @@ data:
 # terran_analog: "China, Korea, and mainland Southeast Asia (Vietnam, Laos, Thailand, Cambodia, Myanmar)—the great eastern imperial sphere of celestial bureaucracy, mountain-fringed river civilizations, and tributary kingdoms."
 ---
 
+Tantsou holds that the world was sorted once and that the sorting was never finished. What was left unsorted presses on the empire's borders, and along the northern Palewall the dead press against the stones. The registers, the eight castes and the porcelain are the sorted world's side of that wall.
+
 > At [[place-kwisen|Kwisen]], the frontier way-station beyond [[place-jnanadvar|the Scholars' Door]], the registrar's second daughter, a Tanchei in a scholar's blue robe, walks a newly classified merchant to the eastern gate and points down the valley with her closed fan. "Everything below us is written down," she says. "Every terrace has a lineage, every lineage has a page, and every page has a seal. You are on the page now. Do not step off it."
 
 ## Overview {#overview}
@@ -107,7 +109,7 @@ Every frontier is pressed at once. The warlord [[being-wogenhenzhuo|Wogen Henzhw
 
 ## Trade
 
-The region stands at the eastern end of the Celestial Roads, the overland routes that run west through the Khazrin and reach [[place-midhalnrgn|Midhalión]] at last. Silk, porcelain, tea, lacquer, jade, spices and finished metalwork go west; silver, gold, amber, coral, glass and horses come east. The imperial bureaucracy taxes, documents and classifies every significant movement of goods, so smuggling is a highly developed profession.
+The region stands at the eastern end of the Celestial Road, the overland route that runs west through the Khazrin and reaches [[place-midhalnrgn|Midhalión]] at last. Silk, porcelain, tea, lacquer, jade, spices and finished metalwork go west; silver, gold, amber, coral, glass and horses come east. The imperial bureaucracy taxes, documents and classifies every significant movement of goods, so smuggling is a highly developed profession.
 
 Coastal trade carries less prestige and far more volume. Tantsou trading ships work the southern ports and reach Vedyara's outport at [[place-nilatir|Nilatir]] and the northern coasts of [[place-xerathia|Zerathia]]. The port cities hold large foreign merchant quarters, carefully walled, carefully watched and carefully taxed.
 
