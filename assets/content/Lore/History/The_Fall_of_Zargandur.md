@@ -3,7 +3,7 @@ shortcode: zargandfall
 name: {full: The Fall of Zargandur, en: [The Sortie from the North Gate]}
 type: lore
 subType: history
-description: "In the second year of the Breaking, about 620 AF, the war-house of Zargandur rides out of the north gate to meet the Atarzád host and dies to the last rider; the city falls by noon and the pasture becomes the blood-field of Henhutpedin."
+description: "In the second year of the Breaking, about 540 AF, the war-house of Zargandur rides out of the north gate to meet the Atarzád host and dies to the last rider; the city falls by noon and the pasture becomes the blood-field of Henhutpedin."
 tags: [history]
 data:
   packFolder: settinglore
@@ -41,7 +41,7 @@ data:
 
 ## The Last Morning
 
-In the second year of [[lore-turembrkng|the Breaking]], _Turem_, about 620 AF, the war-house's cavalry rode out of the north gate to meet the [Zhoqarod]{.name data-type="affiliation/polity"} host on the pasture. It was the strongest cavalry in the belt. It was killed there to the last rider, the house's princes among them, and the city fell by noon.
+In the second year of [[lore-turembrkng|the Breaking]], _Turem_, about 540 AF, the war-house's cavalry rode out of the north gate to meet the [Zhoqarod]{.name data-type="affiliation/polity"} host on the pasture. It was the strongest cavalry in the belt. It was killed there to the last rider, the house's princes among them, and the city fell by noon.
 
 ## What Was Left
 

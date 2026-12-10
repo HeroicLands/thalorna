@@ -3,7 +3,7 @@ shortcode: thrdorqwnq
 name: {full: The Third Orghunoq, en: [The Silent Market Union]}
 type: lore
 subType: history
-description: "About 548 AF the third great union of the steppe rides south down the spur in the week of the autumn market and kills every soul in Qiimod, then overruns the eastern fringe of Velanthia before it breaks up on its orghun's death."
+description: "About 468 AF the third great union of the steppe rides south down the spur in the week of the autumn market and kills every soul in Qiimod, then overruns the eastern fringe of Velanthia before it breaks up on its orghun's death."
 tags: [history]
 data:
   packFolder: settinglore
@@ -60,7 +60,7 @@ The Third Orghunoq is the third of the steppe's great unions, named for a town t
 
 ## The Union
 
-About 548 AF an orghun forced the independent tribes of the [[place-khzryndsrtrgn|Khazrin]] together for the third time. The union overran the eastern fringe of [[place-velanthrgn|Velanthia]], as the steppe has done more than once, and it never came near enough to [[place-tantsouregin|Tantsou]] to threaten it. It broke up when its orghun died, and the tribes went back to their wells.
+About 468 AF an orghun forced the independent tribes of the [[place-khzryndsrtrgn|Khazrin]] together for the third time. The union overran the eastern fringe of [[place-velanthrgn|Velanthia]], as the steppe has done more than once, and it never came near enough to [[place-tantsouregin|Tantsou]] to threaten it. It broke up when its orghun died, and the tribes went back to their wells.
 
 ## The Fair
 

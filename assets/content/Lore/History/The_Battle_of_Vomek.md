@@ -3,7 +3,7 @@ shortcode: wemaqbattle
 name: {full: The Battle of Vomek, en: [The Green Oasis]}
 type: lore
 subType: history
-description: "About 312 AF the orghun who will lead the Storm of the Hundred Banners comes to the Green Oasis and puts to the sword the last tribe that refused his banner; the union begins its count the same year."
+description: "About 232 AF the orghun who will lead the Storm of the Hundred Banners comes to the Green Oasis and puts to the sword the last tribe that refused his banner; the union begins its count the same year."
 tags: [history]
 data:
   packFolder: settinglore
@@ -30,7 +30,7 @@ data:
       unresolved: [the name of the dovaq made to watch, which tribe the dead belonged to]
 ---
 
-The best water on [[lore-celestialroad|the Celestial Road]] is [[place-wemaq|Vomek]], and nobody camps at it. The Battle of Vomek is the reason: one morning about 312 AF, the second great orghun came to it.
+The best water on [[lore-celestialroad|the Celestial Road]] is [[place-wemaq|Vomek]], and nobody camps at it. The Battle of Vomek is the reason: one morning about 232 AF, the second great orghun came to it.
 
 ## The Last Refusal
 

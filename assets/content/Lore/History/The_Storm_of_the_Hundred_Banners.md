@@ -3,7 +3,7 @@ shortcode: hndrdbnnrs
 name: {full: The Storm of the Hundred Banners}
 type: lore
 subType: history
-description: "About 315 AF a steppe orghunoq goes round the western end of the Grazian wall, overruns Vedyara's northwestern march, crosses Dunhara to the walls of Amradad, and breaks up on its orghun's death—without forcing a single pass."
+description: "About 235 AF a steppe orghunoq goes round the western end of the Grazian wall, overruns Vedyara's northwestern march, crosses Dunhara to the walls of Amradad, and breaks up on its orghun's death—without forcing a single pass."
 tags: [history, spine]
 data:
   packFolder: settinglore
@@ -81,7 +81,7 @@ data:
         - what the other two steppe unifications of recorded history were, and when
 ---
 
-**The Storm of the Hundred Banners** is the reason every fort on [[place-marchroad|the March Road]] in [[place-vedyarargn|Vedyara Region]] was built, and it is the most famous of the three times in recorded history that the steppe has united behind one orghun. About 315 AF a charismatic warlord drew the independent tribes of the [[place-khzryndsrtrgn|Khazrin]] into a single orghunoq, and the orghunoq went south.
+**The Storm of the Hundred Banners** is the reason every fort on [[place-marchroad|the March Road]] in [[place-vedyarargn|Vedyara Region]] was built, and it is the most famous of the three times in recorded history that the steppe has united behind one orghun. About 235 AF a charismatic warlord drew the independent tribes of the [[place-khzryndsrtrgn|Khazrin]] into a single orghunoq, and the orghunoq went south.
 
 It took the one road a horde can take. [[place-graznmntns|The Grazian Mountains]] close the south off from the steppe, and their passes carry a few caravans a season under hereditary guides; no host can cross them, and none ever has. The orghunoq went round instead. It came down [[place-wstrndscnt|the Western Descent]], where the wall comes apart into dry foothills at its western end, and turned onto the march road.
 
@@ -89,7 +89,7 @@ What followed is told in four regions in nearly the same words. The host overran
 
 On the [[lore-vedyariclt|Vedyari]] side the march has been arranged around that season ever since. [[affiliation-bhumipal|Bhumipal]] built every fort on the road afterward, and with the host in mind, and the kingdom's court, companies and customs all stand on the fact that the march road is the one frontier of the subcontinent a loaded camel—or a steppe host—crosses without climbing. In the passes, [[affiliation-shikhalaya|Shikhalaya]] keeps the other half of the record: no horde has ever forced a Grazian pass.
 
-The storm opened a hard generation for Vedyara. While the kingdoms were looking west, an adventurer came through the conch-door (see [[lore-conchdoor|the Conch-Door Incursion]]) in the east, and within a few years the polities signed [[lore-thirdcmpct|the Third Compact]] at the Melka of 320 AF.
+The storm opened a hard generation for Vedyara. While the kingdoms were looking west, an adventurer came through the conch-door (see [[lore-conchdoor|the Conch-Door Incursion]]) in the east, and within a few years the polities signed [[lore-thirdcmpct|the Third Compact]] at the Melka of 240 AF.
 
 ## See Also {#see-also}
 

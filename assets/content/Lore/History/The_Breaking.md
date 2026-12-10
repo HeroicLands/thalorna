@@ -3,7 +3,7 @@ shortcode: turembrkng
 name: {full: The Breaking, en: [The War of the Twelve Years]}
 type: lore
 subType: history
-description: "From about 619 to 630 AF the Tribes of Atarzád, received as guests by the Tellumi cities, take four of the seven in a religious war: Zargandur, Ashkarad, Kethramír and, last, the holy seat of Shirvan."
+description: "From about 539 to 550 AF the Tribes of Atarzád, received as guests by the Tellumi cities, take four of the seven in a religious war: Zargandur, Ashkarad, Kethramír and, last, the holy seat of Shirvan."
 tags: [history]
 data:
   packFolder: settinglore
@@ -65,7 +65,7 @@ The [[lore-khazrynclt|Tellumi]] call the war **Turem**, the Breaking, and recite
 
 ## The Four Cities
 
-The Atarzád took the cities in order. [[place-zargandur|Zargandur]] fell in the second year, about 620 AF ([[lore-zargandfall|The Fall of Zargandur]]), [[place-ashkarad|Ashkarad]] in the fifth, [[place-kethramir|Kethramír]] in the eighth and the [[place-oasishirvn|Oasis of Shirvan]] in the eleventh. Mernagord and Ushtra-ber were not taken.
+The Atarzád took the cities in order. [[place-zargandur|Zargandur]] fell in the second year, about 540 AF ([[lore-zargandfall|The Fall of Zargandur]]), [[place-ashkarad|Ashkarad]] in the fifth, [[place-kethramir|Kethramír]] in the eighth and the [[place-oasishirvn|Oasis of Shirvan]] in the eleventh. Mernagord and Ushtra-ber were not taken.
 
 ## What It Left {#what-it-left}
 
