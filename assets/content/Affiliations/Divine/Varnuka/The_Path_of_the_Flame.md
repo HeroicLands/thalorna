@@ -142,4 +142,4 @@ The [Order of the Broken Ring]{.name data-type="affiliation/order"} is the most 
 
 ### Where They Are Found
 
-Flame-priests are found everywhere the road leads. The sect's recognized chapters sit in the smaller cities and the frontier towns, where its work is more welcome. The great Vedyaran capitals admit the priests and rarely allow them a permanent chapter-house. A city big enough to want a settled chapter, the saying goes, is past the point where the sect could have done it any good.
+Flame-priests are found everywhere the road leads, and they carry songs as well as embers. Many Jvelitas learned the songs of [[affiliation-quietsong|the Quiet Song]] at Outcaste deathbeds on the road and sing them wherever they are asked to sit; the sect offers that movement's song-keepers the Purgation, and the song-keepers decline it. The sect's recognized chapters sit in the smaller cities and the frontier towns, where its work is more welcome. The great Vedyaran capitals admit the priests and rarely allow them a permanent chapter-house. A city big enough to want a settled chapter, the saying goes, is past the point where the sect could have done it any good.

@@ -325,4 +325,7 @@ Local Worship
 [[affiliation-thresholdkeepers|The Threshold-keepers]]
 : the licensed practice of putting one question to the newly dead before the pyre
 
+[[affiliation-quietsong|The Quiet Song]]
+: the Lamp-sitters of every station, begun among the Outcastes, who sit with the dying who have nobody
+
 **Region:** [[place-vedyarargn|Vedyara Region]]

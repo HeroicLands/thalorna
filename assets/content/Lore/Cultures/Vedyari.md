@@ -71,6 +71,8 @@ The mark is the document. A temple gate asks to see the wrist, and so does a sab
 
 A foreigner's bare wrist is read as well. It carries no station, so it says nothing about where its owner may draw water or sit, and the safe course for a traveler is to wait to be shown: to the well, to a seat, to the dish. Asking is no discourtesy here; guessing wrong is.
 
+Some peoples inside Vedyara's borders carry no wrist-line at all: the [[lore-hvarnclt|Hvarn]] and the [[lore-osketclt|Osket]], the guide-peoples above [[place-pssshrines|the Pass-Shrines]], and [[lore-erthgvnclt|the Earth-given]], the gathering peoples of the Bharava forest, who bury their dead. A gatherer at the forest's margin is not asked to show a wrist. A gatherer in a plains town is an **Outcaste** the moment somebody asks.
+
 Hiding a station means wrapping the wrist. It is common, and it is no offense in itself. A ship's master does not ask. Neither does a pass-guide, and the guide-peoples of the wall carry no mark of their own to compare it with. [[affiliation-twilighths|The Twilight House]] teaches the wrap as a fashion, which is exactly why a wrapped wrist in a city means less than it would in a village.
 
 ## The Stations
@@ -128,6 +130,12 @@ The temple school teaches names next, and its Ritrija gives the lesson as a warn
 The village well is the plainest reading of the order. Who may draw, who may draw only after, and who may not approach are all settled and all known, and a stranger who gets it wrong is corrected once and watched afterward. Cooked food passes downward in the order freely and upward not at all; uncooked grain passes either way. An Outcaste's touch on a vessel ends the vessel.
 
 None of this is held to be cruelty by the people who keep it. It is held to be the shape of a world in which a birth follows from a life already lived, and in which the duties of a station are the road out of it—not in this life, but in the next.
+
+## The Order from Below
+
+The people the order is kept against hold views of their own, and they do not hold one view. The stone-setters outside a janpoda's boundary stones point out that the order trusts their hands with the stones every village quarrels over and not with a cup at the well. The hamlet below Rajepur passes its own cup outside the precinct wall while the town inside hears the decree that ended its kings, and its eldest wants no citizenship that a sabhra can withhold. The sounding-boats of [[place-chandrmukha|the Moon-Mouth]] keep a custom that rests on nobody having asked about it, and their head has twice turned away a Ritrija who offered to ask. Some Outcastes take the Agmi-pantra's Purgation and are inside the order in half the subcontinent. Many more hold that a station they were born outside is no road of theirs, in this life or the next.
+
+One answer from below is sung. [[affiliation-quietsong|The Quiet Song]] began among the Outcaste stone-setters of the Mahanodi in the time of its present elders' grandmothers, and its Lamp-sitters of every station sit the threshold lamp for anyone who would otherwise die with nobody at it. Its founder's songs hold that the gap a death leaves has no station in it, and that Kalavrata's door reads no wrist.
 
 ## The Man Admired
 
@@ -230,7 +238,7 @@ Asked what a person owes, a Vedyari answers in the order the debts fall due: the
 
 In return the household owes its members the hearth, the lamp and a place in the kulpa's account. The kulpa owes its members its elders' judgment and a marriage within the lineage. The village owes a Karmija use-rights, a turn in the sabhra and the well; the temple owes the household its record, its granary in a lean year, the school and the court; the janpoda owes its villages the water they are entitled to; the king owes only what he has guaranteed, and the plateau's wells show what the lineages do when he does not. The Melka owes the janpodas a place to be heard.
 
-Revolt against the order is rare to the point of curiosity. Reform inside it is constant, loud, and conducted mostly by Ritrijas.
+Revolt against the order is rare to the point of curiosity. Reform inside it is constant, loud, and conducted mostly by Ritrijas. The other reform is quiet and comes from below: the Quiet Song asks no sabhra for anything, refuses the Purgation, and cords a Ritrija who has sat an Outcaste's lamp as it cords anyone, with the songs taught to him by an Outcaste song-keeper.
 
 ## The Weak
 
@@ -253,6 +261,8 @@ Defense is the janpoda's own militia, raised from its villages at need, with Sen
 ## What the Order Does Not See
 
 The Outcaste, the one born outside the order, has no seat in it, no station to practice and no road to walk. The teaching holds that a station is a road out of itself, in the next life, and some Vedyari ask whether a teaching that makes every duty a road can leave the born-outside's duty without one.
+
+The order does not see its own forest either. The Earth-given bury their dead on the Bharava forest's rim, uncounted and unmarked, and the plains towns call them the unburned. No blood-field has opened on the rim, and the orthodox temples have no account of why.
 
 The sin is the unburned dead. A king at the ford of [[place-olurtaran|Olurtaran]] forbade the pyre for the villages that came down to be heard, and the ground stands cursed to this day. The orthodox temples did not light it afterward. When the Agmi-pantra's founder spent a season burning the ford, the temples held that the unburned dead were Kalavrata's affair, and the cities put his priests out. Some centuries later the kings of [[lore-hundredcrwn|the Hundred Crowns]] forbade the sect to touch [[place-gajastal|Gajastal]], and three capitals banned its priests for going anyway. The ground is a recurrence still, and the villages along its foot have built its bones into well-heads and walls. A people whose whole rite is to see the dead off within the day left a field of dead standing in the doorway for centuries, and the orthodox account is that it was never theirs to light.
 
@@ -296,6 +306,12 @@ The sin is the unburned dead. A king at the ford of [[place-olurtaran|Olurtaran]
 
 [[affiliation-thresholdkeepers|The Threshold-keepers]]
 : the one question put at the threshold
+
+[[affiliation-quietsong|The Quiet Song]]
+: the Lamp-sitters of every station, begun from below
+
+[[lore-erthgvnclt|Earth-given]]
+: the gathering peoples of the Bharava forest, who carry no mark and bury their dead
 
 [[lore-widowaccl|The Widow's Acclamation]]
 : the precedent each council of Shikhalaya argues from

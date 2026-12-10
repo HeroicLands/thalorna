@@ -10,9 +10,8 @@ data:
   templatePriority: null
   archetypes: [woodsman]
   occupation: Gatherer
-  tarona: Outcaste
   lore: []
-  culture: vedyariclt
+  culture: erthgvnclt
   homes: [bharavaban]
   affiliations: {vrnkpnthn: {rank: 1}}
   gender: female
@@ -425,7 +424,7 @@ Valsi is a small, wiry woman of thirty-eight, 5'3", with dark brown skin, a brai
 
 ## The Gatherers
 
-Valsi belongs to the gathering peoples who work the edge of [[place-bharavaban|the Bharava Forest]] for resin, wax and lac, and sell what they take to the licensed buyers on the river. Her people bury their dead at the forest's rim, and the villages at the edge lost their dead last season: the graves were open when the rains ended. Her grandmother says where the dead went.
+Valsi is one of [[lore-erthgvnclt|the Earth-given]], the gathering peoples who work the edge of [[place-bharavaban|the Bharava Forest]] for resin, wax and lac, and sell what they take to the licensed buyers on the river. Her people bury their dead at the forest's rim, and the villages at the edge lost their dead last season: the graves were open when the rains ended. Her grandmother says where the dead went.
 
 She knows the first rule of the road to [[place-sorhupur|Sorhupur]]: no flame carried in may be lit from the city's, and none carried out burns true. She guides a party along the causeway and turns back at the posts.
 

@@ -7,7 +7,7 @@ description: "The southern tropical interior of Vedyara—six hundred miles of f
 tags: [region, endowed]
 data:
   demonym: Bharavan
-  lore: [vedyariclt]
+  lore: [vedyariclt, erthgvnclt]
   parents: [vedyarargn]
   population: {actual: 2400000}
   packFolder: vedyara
@@ -34,7 +34,7 @@ The yield is reckoned by estate and not by village, and it is the only wealth in
 
 ## The Gathering Peoples
 
-The people who do the gathering are not the people who hold the forest. They live in the interior in small mobile groups, they take the estates' licenses and turn their season's gathering in at the margin, and the lowland records name them collectively and individually not at all.
+The people who do the gathering are not the people who hold the forest. They call themselves [[lore-erthgvnclt|the Earth-given]], and they carry their dead out to the forest's rim and bury them there. They live in the interior in small mobile groups, they take the estates' licenses and turn their season's gathering in at the margin, and the lowland records name them collectively and individually not at all.
 
 They are outside the tarona rather than at the bottom of it, which the estates find convenient and the orthodox temples of the plains find scandalous when it is put to them. In practice a gatherer at a forest margin is received, paid and not asked to show a wrist, and a gatherer who walks out to a plains town is an **Outcaste** the moment somebody does ask.
 
