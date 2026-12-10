@@ -38,7 +38,7 @@ The count is losing ground at home while he holds it at court. His kin dispute t
 
 ## History {#history}
 
-[[being-kingvelarikiii|Vélarik III]] gave the great seal to Velzore Aitevis in 704 AF, and from then the rivalry between Atavel and Degavel took the shape it has in the Council now ([[lore-velarikreign|The Reign of Vélarik III]]). Velzore's father divided the county by his will, and the quarrel between his sons began at his death.
+[[being-kingvelarikiii|Vélarik III]] gave the great seal to Velzore Aitevis in 624 AF, and from then the rivalry between Atavel and Degavel took the shape it has in the Council now ([[lore-velarikreign|The Reign of Vélarik III]]). Velzore's father divided the county by his will, and the quarrel between his sons began at his death.
 
 ## See Also {#see-also}
 

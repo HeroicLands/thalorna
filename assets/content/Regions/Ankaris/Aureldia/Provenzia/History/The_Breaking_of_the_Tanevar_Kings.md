@@ -3,7 +3,7 @@ shortcode: tiravlenbattle
 name: {full: The Breaking of the Tanevar Kings, prov: [Tiravlen]}
 type: lore
 subType: history
-description: "About 152 AF the legions landed below Aurelane and marched up the river roads, the Tanevar kings gathered their hosts on the shore of Lake Tiravel and were broken there, and the province of the West was made with Aurelane as its capital."
+description: "About 72 AF the legions landed below Aurelane and marched up the river roads, the Tanevar kings gathered their hosts on the shore of Lake Tiravel and were broken there, and the province of the West was made with Aurelane as its capital."
 tags: [history]
 data:
   packFolder: provenzia
@@ -58,11 +58,11 @@ data:
         - how many of the Tanevar kings were taken alive
 ---
 
-The anniversary of [[place-bldfldtiravlen|Tiravlen]] is kept indoors by the villages of [[place-tiravellake|Lake Tiravel]], and they cannot say what it commemorates. The Vilérian dispatch that named the battle burned with the imperial archive on [[place-arvel|Arvel]] in about 318 AF, and the Tanevar kings who fought it left no record of their own. The ground kept the name and the villages kept the night.
+The anniversary of [[place-bldfldtiravlen|Tiravlen]] is kept indoors by the villages of [[place-tiravellake|Lake Tiravel]], and they cannot say what it commemorates. The Vilérian dispatch that named the battle burned with the imperial archive on [[place-arvel|Arvel]] in about 238 AF, and the Tanevar kings who fought it left no record of their own. The ground kept the name and the villages kept the night.
 
 ## The March
 
-The legions came ashore below [[place-aureliane|Aurelane]] about 152 AF. The colony on the great road had been a town of Vilérian settlers for two centuries, and it gave them a landing, a road and a gate. They marched north-east up the river roads toward the uplands, where the Tanevar kings held the richest basin they had, the shore of [[place-tiravellake|Lake Tiravel]]. It was the one place worth the cost of fighting for, and the kings gathered their hosts there rather than let it be taken.
+The legions came ashore below [[place-aureliane|Aurelane]] about 72 AF. The colony on the great road had been a town of Vilérian settlers for two centuries, and it gave them a landing, a road and a gate. They marched north-east up the river roads toward the uplands, where the Tanevar kings held the richest basin they had, the shore of [[place-tiravellake|Lake Tiravel]]. It was the one place worth the cost of fighting for, and the kings gathered their hosts there rather than let it be taken.
 
 ## The Shore
 

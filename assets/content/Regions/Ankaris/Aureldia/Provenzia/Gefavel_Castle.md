@@ -26,7 +26,7 @@ Torvila Gefavel is the stronghold of the Princess of [[place-gwefavel|Gefavel]],
 
 ## History {#history}
 
-The princes of Gefavel held their stronghold and its lands by inheritance and held crown lands besides by grant. In 688 AF [[being-kingvelarikiii|Vélarik III]] resumed the grants and took the great seal from the Gefavel prince, and the stronghold lost the revenue that had kept its state ([[lore-velarikreign|The Reign of Vélarik III]]). The prince died without recovering either, and his daughter has held Gefavel since she was seventeen. The town calls the Resumption the Taking.
+The princes of Gefavel held their stronghold and its lands by inheritance and held crown lands besides by grant. In 608 AF [[being-kingvelarikiii|Vélarik III]] resumed the grants and took the great seal from the Gefavel prince, and the stronghold lost the revenue that had kept its state ([[lore-velarikreign|The Reign of Vélarik III]]). The prince died without recovering either, and his daughter has held Gefavel since she was seventeen. The town calls the Resumption the Taking.
 
 ## Current Situation {#present}
 

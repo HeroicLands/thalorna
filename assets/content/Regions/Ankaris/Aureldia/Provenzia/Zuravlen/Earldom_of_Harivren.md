@@ -150,7 +150,7 @@ The march follows the [[affiliation-arldnpnthn|Aureldian Pantheon]] like the res
 
 ## History {#history}
 
-Hárivren is older than Provénzia. It was a stronghold on its river crossing long before any crown claimed it, and its walls follow the line the first ones did. The march became an earldom under the crown, and the Zilavren family has held it for at least four generations, shaping the ceremonies of the Lordeme toward fire throughout. Avaarl succeeded his father as Earl in 690 AF, and the Forge's protests began with him, because he was the first Earl to keep the Flame without concealing it.
+Hárivren is older than Provénzia. It was a stronghold on its river crossing long before any crown claimed it, and its walls follow the line the first ones did. The march became an earldom under the crown, and the Zilavren family has held it for at least four generations, shaping the ceremonies of the Lordeme toward fire throughout. Avaarl succeeded his father as Earl in 610 AF, and the Forge's protests began with him, because he was the first Earl to keep the Flame without concealing it.
 
 ## Relations {#relations}
 

@@ -35,7 +35,7 @@ only quiet. That has ended.
 ## Layers {#history}
 
 **The henge.** Yarvalen is unusual in that the killing was not the whole of the injury. [[lore-southrnfleets|The Southern Fleets]], the Nordheim raids that swept
-through northern Provénzia from 519 to 530 AF, **threw down the henge** about 520 as well as killing the men who stood on it, and
+through northern Provénzia from 439 to 450 AF, **threw down the henge** about 440 as well as killing the men who stood on it, and
 the standing opinion among those who study such things is that a blood-field made on the ruins of a
 sacred circle is a different and worse proposition than one made in an open field—that the boundary
 there was already answerable to the stones, and that breaking both at once left nothing to hold it.

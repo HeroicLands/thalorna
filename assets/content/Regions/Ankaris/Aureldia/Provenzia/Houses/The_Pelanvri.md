@@ -87,7 +87,7 @@ The treason charge against Dirave's house was fabricated. The Marshal brought it
 
 ## History as Told {#history}
 
-The Pélanvri tell their history as a list of what they have held: Degavel and its castle, of the crown, for generations; a son at the frontier in every generation; and the First Peer's office whenever the Council would give it. The rivalry with Atavel took its present shape in 704 AF, when [[being-kingvelarikiii|Vélarik III]] gave the great seal to the Count of Atavel and not to a Pélanvri ([[lore-velarikreign|The Reign of Vélarik III]]). The house has spent the years since making the Council the place where the seal is answered.
+The Pélanvri tell their history as a list of what they have held: Degavel and its castle, of the crown, for generations; a son at the frontier in every generation; and the First Peer's office whenever the Council would give it. The rivalry with Atavel took its present shape in 624 AF, when [[being-kingvelarikiii|Vélarik III]] gave the great seal to the Count of Atavel and not to a Pélanvri ([[lore-velarikreign|The Reign of Vélarik III]]). The house has spent the years since making the Council the place where the seal is answered.
 
 ## Hooks {#hooks}
 

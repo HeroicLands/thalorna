@@ -48,7 +48,7 @@ The mountain road is the frontier's back door, and in the raiding season it is w
 
 ## History {#history}
 
-The road through Leravren is the march's oldest way into the mountains, and its lords have taken toll on it for as long as the vale has been settled. The Lénavel hold it as a branch of the Zuravel clan, the western seaboard's house, and they have kept the Flame there while the clan's line in the west turned to the Order and the Forge. The Battle of the Blood Hills was fought on the lordship's edge about 248 AF ([[lore-bloodhillsbtl|The Battle of the Blood Hills]]), and the Forge's knights have kept their vigil there since.
+The road through Leravren is the march's oldest way into the mountains, and its lords have taken toll on it for as long as the vale has been settled. The Lénavel hold it as a branch of the Zuravel clan, the western seaboard's house, and they have kept the Flame there while the clan's line in the west turned to the Order and the Forge. The Battle of the Blood Hills was fought on the lordship's edge about 168 AF ([[lore-bloodhillsbtl|The Battle of the Blood Hills]]), and the Forge's knights have kept their vigil there since.
 
 ## See Also {#see-also}
 

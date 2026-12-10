@@ -63,7 +63,7 @@ The grinding has started to draw blood. This year an Élavendren merchant was be
 
 Élavendren settlers came down into these borderlands centuries before the present arrangement of crowns, and the town on the gulf was theirs before it was the Empire's. The province of the West took the gulf for its harbor and governed the town through its own officers without much troubling its customs.
 
-The Nordheim fleets came into the gulf from 519 to 530 AF ([[lore-southrnfleets|The Southern Fleets]]), threw down [[place-yharvalenhenge|Yarvalen Henge]] a day's march inland and sacked [[place-menavarabbey|Ménavar Abbey]], and the province's failure to defend the north is still remembered in the city. When the kingdom took the province's place after [[lore-charterwar|the War of the Charter]], the crown's officers brought Provénzian law to a city that had kept its own, and the quarrels over inheritance, observance and title that grind in Bataren today began with the first of them.
+The Nordheim fleets came into the gulf from 439 to 450 AF ([[lore-southrnfleets|The Southern Fleets]]), threw down [[place-yharvalenhenge|Yarvalen Henge]] a day's march inland and sacked [[place-menavarabbey|Ménavar Abbey]], and the province's failure to defend the north is still remembered in the city. When the kingdom took the province's place after [[lore-charterwar|the War of the Charter]], the crown's officers brought Provénzian law to a city that had kept its own, and the quarrels over inheritance, observance and title that grind in Bataren today began with the first of them.
 
 ## See Also {#see-also}
 

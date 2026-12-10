@@ -14,7 +14,7 @@ sohl: {system: {weightBase: 3, valueBase: 0, qualityBase: 0, durabilityBase: 10}
 
 ## Who Holds It {#who-holds-it}
 
-Nobody holds it. It was not carried out when the Nordheim fleets gutted the abbey about 520 AF, and it lies somewhere in the ruins on the low country of [[place-sathvothe|Satvote]], a day's march from the [[place-batarengulf|Gulf of Bataren]]. The abbey's own plans survive in three versions that disagree exactly where it matters. The ruins are said to be haunted by the brothers who died defending them, and at least one expedition after the relic has failed.
+Nobody holds it. It was not carried out when the Nordheim fleets gutted the abbey about 440 AF, and it lies somewhere in the ruins on the low country of [[place-sathvothe|Satvote]], a day's march from the [[place-batarengulf|Gulf of Bataren]]. The abbey's own plans survive in three versions that disagree exactly where it matters. The ruins are said to be haunted by the brothers who died defending them, and at least one expedition after the relic has failed.
 
 :::secret {title="Where it is"}
 The reliquary is behind the east wall of the chapter house, in a niche the brothers bricked up the night before the abbey fell, wrapped in a rotten cloth with a brother's note in the old hand asking the finder to carry it where it is needed. All three plans draw that wall as solid, and it is the one thing they agree on. The dead brothers in the cloister turn back anyone who comes armed or digging, and let through a party that comes unarmed, at dusk, and asks.

@@ -28,7 +28,7 @@ Torvila Leravren is the castle town of [[place-leravren|Leravren]], the lordship
 
 ## History {#history}
 
-The Lénavel branch of the [Zuravel]{.name data-type="affiliation/lineage"} clan has held the castle and the toll on the mountain road for as long as the vale has been settled, and the town grew up below the castle to serve the road. The lords of Leravren kept the Flame there while the clan's line in the west turned to the Forge, and the Battle of the Blood Hills, fought on the lordship's edge about 248 AF ([[lore-bloodhillsbtl|The Battle of the Blood Hills]]), brought the Forge's knights to the edge of their land, where they have kept a vigil every year since.
+The Lénavel branch of the [Zuravel]{.name data-type="affiliation/lineage"} clan has held the castle and the toll on the mountain road for as long as the vale has been settled, and the town grew up below the castle to serve the road. The lords of Leravren kept the Flame there while the clan's line in the west turned to the Forge, and the Battle of the Blood Hills, fought on the lordship's edge about 168 AF ([[lore-bloodhillsbtl|The Battle of the Blood Hills]]), brought the Forge's knights to the edge of their land, where they have kept a vigil every year since.
 
 ## Current Situation {#present}
 

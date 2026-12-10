@@ -67,11 +67,11 @@ Cadet branch
 
 ## The House Now {#the-house-now}
 
-The head of the house is the king, [[being-kralenldrvn|Kralen Lédravren]], who succeeded his uncle [[being-kingvelarikiii|Vélarik III]] in 709 AF. He is the son of Vélarik's younger brother and was raised a prince of the blood with no expectation of the crown. He has no child and has named no heir.
+The head of the house is the king, [[being-kralenldrvn|Kralen Lédravren]], who succeeded his uncle [[being-kingvelarikiii|Vélarik III]] in 629 AF. He is the son of Vélarik's younger brother and was raised a prince of the blood with no expectation of the crown. He has no child and has named no heir.
 
 ### The Gefavel Branch {#gefavel-branch}
 
-The princes of Gefavel descend from a younger son of the house. They held crown lands by grant and, in the last prince's time, the great seal as Chancellor, and they hold Gefavel in the [[place-sathvothe|Satvote]] from [[place-gefavelcstl|Gefavel Castle]]. In 688 AF Vélarik III resumed the grants and took the seal, and the branch lost its standing at court ([[lore-velarikreign|The Reign of Vélarik III]]). The court calls it the Resumption, and Gefavel calls it the Taking.
+The princes of Gefavel descend from a younger son of the house. They held crown lands by grant and, in the last prince's time, the great seal as Chancellor, and they hold Gefavel in the [[place-sathvothe|Satvote]] from [[place-gefavelcstl|Gefavel Castle]]. In 608 AF Vélarik III resumed the grants and took the seal, and the branch lost its standing at court ([[lore-velarikreign|The Reign of Vélarik III]]). The court calls it the Resumption, and Gefavel calls it the Taking.
 
 The branch's head is [[being-itrolaldrvn|Itrola Lédravren]], Princess of Gefavel, who has held it since her father died without recovering either the lands or the seal. She sits in the [[affiliation-councilpeers|Council of Peers]] by right of her blood and keeps a house at Jalnasdal for its sittings.
 
@@ -92,11 +92,11 @@ The branch's head is [[being-itrolaldrvn|Itrola Lédravren]], Princess of Gefave
 
 ## History as Told {#history}
 
-The estates fought the _therkos_ of the [[affiliation-vylarinmpr|Vilérian Empire]] for nine years, and the peace gave them a Charter that needed a holder. They chose [Ilarven Lédravren]{.name data-type="being/npc"} from among themselves, and he took the crown about 618 AF on the Charter's terms. He kept the estates together by letting each keep its faith and by sharing power between the great houses and the local lords, and the house has held to that tolerance since.
+The estates fought the _therkos_ of the [[affiliation-vylarinmpr|Vilérian Empire]] for nine years, and the peace gave them a Charter that needed a holder. They chose [Ilarven Lédravren]{.name data-type="being/npc"} from among themselves, and he took the crown about 538 AF on the Charter's terms. He kept the estates together by letting each keep its faith and by sharing power between the great houses and the local lords, and the house has held to that tolerance since.
 
-[Padran Lédravren]{.name data-type="being/npc"} reigned from 647 and died in 653 without naming an heir. Two princes of the blood each held a party, one backed by the centralizing houses of the coast and one by the Tanevar country and the regional lords, and the house fought itself across [[place-ceravelvale|Keravel Vale]] for two years. The moderate houses ended it by crowning a third man of the house, [Dalenar Lédravren]{.name data-type="being/npc"}, who confirmed the Charter and left the succession where it had been.
+[Padran Lédravren]{.name data-type="being/npc"} reigned from 567 and died in 573 without naming an heir. Two princes of the blood each held a party, one backed by the centralizing houses of the coast and one by the Tanevar country and the regional lords, and the house fought itself across [[place-ceravelvale|Keravel Vale]] for two years. The moderate houses ended it by crowning a third man of the house, [Dalenar Lédravren]{.name data-type="being/npc"}, who confirmed the Charter and left the succession where it had been.
 
-From Dalenar on, each king of the house strengthened the crown inside the Charter's forms, through offices, marriages, loans and the placing of relatives. [[being-kingvelarikiii|Vélarik III]] came to the crown in 688 and took the grants and the seal from his own cadet branch in his first months. He died in 709 without a son, and his nephew Kralen succeeded him without a quarrel.
+From Dalenar on, each king of the house strengthened the crown inside the Charter's forms, through offices, marriages, loans and the placing of relatives. [[being-kingvelarikiii|Vélarik III]] came to the crown in 608 and took the grants and the seal from his own cadet branch in his first months. He died in 629 without a son, and his nephew Kralen succeeded him without a quarrel.
 
 ## Hooks {#hooks}
 

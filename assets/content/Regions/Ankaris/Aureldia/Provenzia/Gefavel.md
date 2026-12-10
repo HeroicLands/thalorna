@@ -37,7 +37,7 @@ The princess is back at court and means to be counted. [[being-kralenldrvn|Krale
 
 ## History {#history}
 
-The princes of Gefavel descend from a younger son of House Lédravren. They held crown lands by grant and, in the last prince's time, the great seal as Chancellor. In 688 AF [[being-kingvelarikiii|Vélarik III]] resumed the grants and took the seal, and the branch lost its standing at court ([[lore-velarikreign|The Reign of Vélarik III]]). The court calls it the Resumption, and Gefavel calls it the Taking. The prince died without recovering either, and Itrola has held Gefavel since she was seventeen.
+The princes of Gefavel descend from a younger son of House Lédravren. They held crown lands by grant and, in the last prince's time, the great seal as Chancellor. In 608 AF [[being-kingvelarikiii|Vélarik III]] resumed the grants and took the seal, and the branch lost its standing at court ([[lore-velarikreign|The Reign of Vélarik III]]). The court calls it the Resumption, and Gefavel calls it the Taking. The prince died without recovering either, and Itrola has held Gefavel since she was seventeen.
 
 ## See Also {#see-also}
 

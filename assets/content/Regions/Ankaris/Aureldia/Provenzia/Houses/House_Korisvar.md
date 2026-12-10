@@ -60,7 +60,7 @@ Head
 
 ## The House Now {#the-house-now}
 
-The head of the house is [[being-arnelkrsvr|Arnela Kórisvar]], who inherited in 704 AF from her father, [[being-lordhemekoris|Dolvere Kórisvar]], a cautious man who left her an estate that was solvent and unremarkable. She sits on Lizela's charter council, chairs its harbor commission and keeps a small school of navigation, natural philosophy and commercial law, and she has made a house that spent generations avoiding notice interesting to everyone. She has never married, and the main line has no heir.
+The head of the house is [[being-arnelkrsvr|Arnela Kórisvar]], who inherited in 624 AF from her father, [[being-lordhemekoris|Dolvere Kórisvar]], a cautious man who left her an estate that was solvent and unremarkable. She sits on Lizela's charter council, chairs its harbor commission and keeps a small school of navigation, natural philosophy and commercial law, and she has made a house that spent generations avoiding notice interesting to everyone. She has never married, and the main line has no heir.
 
 The cadet lines serve. [[being-arislkrsvr|Arisla Kórisvar]] is the herald of the Warden of the Talote at [[place-durvalis|Durvalis]], and her cousin [[being-chynrkrsvr|Chinara Kórisvar]] salts the garrison's meat and fish in a salting-house inside the walls there.
 

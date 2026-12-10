@@ -3,7 +3,7 @@ shortcode: velarikreign
 name: {full: The Reign of Vélarik III}
 type: lore
 subType: history
-description: "From 688 to 709 AF Vélarik III strengthened the crown of Provénzia by resuming the Gefavel princes' grants and taking the great seal from them; he died without a son, and his nephew Kralen Lédravren succeeded him without a quarrel."
+description: "From 608 to 629 AF Vélarik III strengthened the crown of Provénzia by resuming the Gefavel princes' grants and taking the great seal from them; he died without a son, and his nephew Kralen Lédravren succeeded him without a quarrel."
 tags: [history]
 data:
   packFolder: provenzia
@@ -68,21 +68,21 @@ data:
           agrees: full
 ---
 
-[[being-kingvelarikiii|Vélarik III]] reigned over the [[affiliation-kngdmprvnz|Kingdom of Provénzia]] from 688 to 709 AF, and his reign is the last turn of the long strengthening of the crown that began after [[lore-warprinces|the War of the Princes]]. He made the crown richer by taking from his own blood, and he left the kingdom the quarrel it argues now.
+[[being-kingvelarikiii|Vélarik III]] reigned over the [[affiliation-kngdmprvnz|Kingdom of Provénzia]] from 608 to 629 AF, and his reign is the last turn of the long strengthening of the crown that began after [[lore-warprinces|the War of the Princes]]. He made the crown richer by taking from his own blood, and he left the kingdom the quarrel it argues now.
 
 ## The Resumption
 
-Vélarik came to the crown in 688 at forty-three. In the first months of his reign he resumed the crown lands that the princes of [[place-gwefavel|Gefavel]] held by grant. The Gefavel princes were a cadet branch of [[affiliation-hseledravren|House Lédravren]], descended from a younger son of the house, and they held those grants and, in that generation, the great seal as Chancellor. The king took the seal from the Gefavel prince with the lands.
+Vélarik came to the crown in 608 at forty-three. In the first months of his reign he resumed the crown lands that the princes of [[place-gwefavel|Gefavel]] held by grant. The Gefavel princes were a cadet branch of [[affiliation-hseledravren|House Lédravren]], descended from a younger son of the house, and they held those grants and, in that generation, the great seal as Chancellor. The king took the seal from the Gefavel prince with the lands.
 
 The court calls it the Resumption. Gefavel calls it the Taking. The resumed lands paid for the king's household for twenty years, and the crown needed the Council of Peers less for it. The Gefavel prince died without recovering either the lands or the seal, and his daughter [[being-itrolaldrvn|Itrola Lédravren]] has held Gefavel since. Whether Vélarik put the writ of resumption to the [[affiliation-councilpeers|Council of Peers]], as the [[lore-chrtrrghts|Charter of Rights]] requires for the crown's grants, is the question her petition turns on.
 
 ## The Long Reign
 
-The rest of the reign was quiet by Provénzian measure. Vélarik never asked the Council for a levy he could do without, so it had little to refuse him. He gave the great seal in 704 to [[being-velzoreaitv|Velzore Aitevis]], Count of [[place-athavel|Atavel]], and the rivalry between Atavel and [[place-degavel|Degavel]] settled into the shape it has in the Council now.
+The rest of the reign was quiet by Provénzian measure. Vélarik never asked the Council for a levy he could do without, so it had little to refuse him. He gave the great seal in 624 to [[being-velzoreaitv|Velzore Aitevis]], Count of [[place-athavel|Atavel]], and the rivalry between Atavel and [[place-degavel|Degavel]] settled into the shape it has in the Council now.
 
 ## The Succession
 
-Vélarik had no son. When he died in 709 at sixty-four, his nephew [[being-kralenldrvn|Kralen Lédravren]], the son of his younger brother, was his nearest kin, and the Peers, the cities and the great officers sent their oaths within the month. Nobody put up another claimant. Kralen kept his uncle's Chancellor and his uncle's lands.
+Vélarik had no son. When he died in 629 at sixty-four, his nephew [[being-kralenldrvn|Kralen Lédravren]], the son of his younger brother, was his nearest kin, and the Peers, the cities and the great officers sent their oaths within the month. Nobody put up another claimant. Kralen kept his uncle's Chancellor and his uncle's lands.
 
 ## What It Left {#what-it-left}
 

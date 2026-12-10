@@ -10,7 +10,7 @@ data: {packFolder: provenzia}
 
 ## Overview
 
-The Charter of Rights is the constitution of the [[affiliation-kngdmprvnz|Kingdom of Provénzia]]. The estates of the old province of the West won it in [[lore-charterwar|the War of the Charter]], which ended about 618 AF, and it was a settlement rather than a victory: the estates agreed to a king so that the Charter would have a holder, and chose one from among themselves, [Ilarven Lédravren]{.name data-type="being/npc"}. The [[affiliation-vylarinmpr|Vilérian Empire]] recognized it, and its chancery stopped sending _therkoi_ to the province ([[lore-crownssettle|The Settlement of the Crowns]]). Nobody declared a kingdom. The Provénzians do not date one; they date the Charter.
+The Charter of Rights is the constitution of the [[affiliation-kngdmprvnz|Kingdom of Provénzia]]. The estates of the old province of the West won it in [[lore-charterwar|the War of the Charter]], which ended about 538 AF, and it was a settlement rather than a victory: the estates agreed to a king so that the Charter would have a holder, and chose one from among themselves, [Ilarven Lédravren]{.name data-type="being/npc"}. The [[affiliation-vylarinmpr|Vilérian Empire]] recognized it, and its chancery stopped sending _therkoi_ to the province ([[lore-crownssettle|The Settlement of the Crowns]]). Nobody declared a kingdom. The Provénzians do not date one; they date the Charter.
 
 Every king since Ilarven has held the crown under it, and [[being-kralenldrvn|Kralen Lédravren]] holds it now. A Provénzian names his city before his family and the Charter before his king.
 
@@ -28,7 +28,7 @@ The Charter is short, and its force lies in what each clause forbids the king to
 
 ## What It Does Not Say
 
-The Charter says nothing about the succession. It made a king for the estates and gave his house the crown, and it left the question of who follows a king who dies without a clear heir to nobody. That silence was fought over in [[lore-warprinces|the War of the Princes]], from 653 to 655 AF, and the compromise king who ended the war confirmed the Charter and left the question where it was. Kralen Lédravren has no child.
+The Charter says nothing about the succession. It made a king for the estates and gave his house the crown, and it left the question of who follows a king who dies without a clear heir to nobody. That silence was fought over in [[lore-warprinces|the War of the Princes]], from 573 to 575 AF, and the compromise king who ended the war confirmed the Charter and left the question where it was. Kralen Lédravren has no child.
 
 The Charter also does not speak for the country. The Tanevar of the old valleys hold that it was the cities' charter and that the country was not asked, and they keep that grievance in every generation ([[lore-provenzianclt|Provénzian]]).
 

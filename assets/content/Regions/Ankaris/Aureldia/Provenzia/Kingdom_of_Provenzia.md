@@ -332,7 +332,7 @@ The Count of [[place-ravenshold|Ravenshold]] also sits among the Peers. The riva
 
 ## Current Situation {#present}
 
-Kralen Lédravren has reigned since 709 AF, when his uncle Vélarik III died without a son and the succession passed to him without a quarrel ([[lore-velarikreign|The Reign of Vélarik III]]). He is a pragmatic king whose work is to hold together a kingdom that the Charter, the Council of Peers and the great houses all pull on at once. Each king since [[lore-warprinces|the War of the Princes]] has worked to strengthen the crown, and the balance between the crown, the nobles and the local leaders remains precarious.
+Kralen Lédravren has reigned since 629 AF, when his uncle Vélarik III died without a son and the succession passed to him without a quarrel ([[lore-velarikreign|The Reign of Vélarik III]]). He is a pragmatic king whose work is to hold together a kingdom that the Charter, the Council of Peers and the great houses all pull on at once. Each king since [[lore-warprinces|the War of the Princes]] has worked to strengthen the crown, and the balance between the crown, the nobles and the local leaders remains precarious.
 
 - **The Council.** The Earl of Degavel holds the Council as First Peer, and the Count of Atavel holds the seal. The Peers choose the First Peer again at the first sitting of each year, and the Atavel party needs one more voice to take the office. The Earl of Hárivren belongs to neither party, and both are bidding for him.
 - **Gefavel.** Itrola Lédravren's petition for her branch's grants and the great seal stands before the Council. The king keeps the resumed lands because they pay for his household, and he has no child; the Charter gives the Council no ruling on who follows him.
@@ -400,31 +400,31 @@ Provénzians hold that civilization's highest expression is artistic and intelle
 
 ## History {#history}
 
-### The Province of the West (to about 609 AF)
+### The Province of the West (to about 529 AF)
 
-For nearly five centuries the land was the Empire's province of the West, governed by _therkoi_ from Aurelane with the advice of the estates, the assemblies of nobles, towns and guilds. The Tanevar kings of the country had been broken at Tiravlen long before ([[lore-tiravlenbattle|The Breaking of the Tanevar Kings]]), and the Nordheim fleets that struck the coast from 519 to 530 AF showed how little the _therkoi_ could defend it ([[lore-southrnfleets|The Southern Fleets]]).
+For nearly five centuries the land was the Empire's province of the West, governed by _therkoi_ from Aurelane with the advice of the estates, the assemblies of nobles, towns and guilds. The Tanevar kings of the country had been broken at Tiravlen long before ([[lore-tiravlenbattle|The Breaking of the Tanevar Kings]]), and the Nordheim fleets that struck the coast from 439 to 450 AF showed how little the _therkoi_ could defend it ([[lore-southrnfleets|The Southern Fleets]]).
 
-### The War of the Charter (about 609 to 618 AF)
+### The War of the Charter (about 529 to 538 AF)
 
 The estates refused the _therkos_ a levy, then refused his legion, and fought it for nine years. The peace gave them the Charter of Rights, held by a king they chose from among themselves, [Ilarven Lédravren]{.name data-type="being/npc"} of the Korvatis House of Lédravren, and the Empire stopped sending _therkoi_ ([[lore-charterwar|The War of the Charter]]). Ilarven settled his court at Jalnasdal, where the money was, and left the law and the learning at Aurelane.
 
-### The Charter Kings (618 to 653 AF)
+### The Charter Kings (538 to 573 AF)
 
-Ilarven's house held the crown and the Charter held the house. The first kings kept the estates together by letting each keep its faith and by sharing power between the great houses and the local lords. [Padran Lédravren]{.name data-type="being/npc"} reigned from 647 and died in 653 without naming an heir.
+Ilarven's house held the crown and the Charter held the house. The first kings kept the estates together by letting each keep its faith and by sharing power between the great houses and the local lords. [Padran Lédravren]{.name data-type="being/npc"} reigned from 567 and died in 573 without naming an heir.
 
-### The War of the Princes (653 to 655 AF)
+### The War of the Princes (573 to 575 AF)
 
 Two princes of the blood fought for the crown, one backed by the centralizing houses of the coast and one by the Tanevar country and the regional lords, and Keravel Vale was the battlefield. House Dorgal was broken, and a Tarvénian host walked the eastern road unopposed. The moderate houses ended it by crowning a third man, [Dalenar Lédravren]{.name data-type="being/npc"}, who confirmed the Charter and left the succession where it had been ([[lore-warprinces|The War of the Princes]]). Durvalis was built after the war to hold that road.
 
-### The Strengthening Crown (655 to 688 AF)
+### The Strengthening Crown (575 to 608 AF)
 
 From Dalenar on, each king worked to strengthen the crown inside the Charter's forms, and the crown and the Council of Peers began the long contest over prerogative, taxation and appointment that the court has not finished. It was conducted through offices, marriages, loans and the placing of relatives.
 
-### Vélarik III (688 to 709 AF)
+### Vélarik III (608 to 629 AF)
 
-[[being-kingvelarikiii|Vélarik III]] took the crown in 688 and at once resumed the crown lands the princes of Gefavel held by grant and took the great seal from their prince. The lands paid for his household for twenty years, and the Gefavel branch lost its standing. He gave the seal in 704 to Velzore Aitevis, and he died in 709 without a son ([[lore-velarikreign|The Reign of Vélarik III]]).
+[[being-kingvelarikiii|Vélarik III]] took the crown in 608 and at once resumed the crown lands the princes of Gefavel held by grant and took the great seal from their prince. The lands paid for his household for twenty years, and the Gefavel branch lost its standing. He gave the seal in 624 to Velzore Aitevis, and he died in 629 without a son ([[lore-velarikreign|The Reign of Vélarik III]]).
 
-### Kralen (from 709 AF)
+### Kralen (from 629 AF)
 
 Vélarik's nephew Kralen Lédravren succeeded him without a quarrel, kept the resumed lands and the Chancellor, and reigns now.
 

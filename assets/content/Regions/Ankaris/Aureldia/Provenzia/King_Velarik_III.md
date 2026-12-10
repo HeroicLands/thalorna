@@ -3,7 +3,7 @@ shortcode: kingvelarikiii
 name: {full: King Vélarik III}
 type: being
 subType: npc
-description: "The king of Provénzia from 688 to 709 AF, who strengthened the crown by resuming the Gefavel princes' grants and taking the great seal from them, and who died without a son."
+description: "The king of Provénzia from 608 to 629 AF, who strengthened the crown by resuming the Gefavel princes' grants and taking the great seal from them, and who died without a son."
 tags: []
 data:
   icon: icon-person
@@ -37,13 +37,13 @@ Vélarik III was a heavy, broad man of 5'9", olive-skinned and ruddy, with gray 
 
 # Dossier {#dossier}
 
-**Died 709 AF, aged 64. King of Provénzia from 688. Wanted a crown that answered to its own revenue and not to its cousins.**
+**Died 629 AF, aged 64. King of Provénzia from 608. Wanted a crown that answered to its own revenue and not to its cousins.**
 
-Vélarik III of [[affiliation-hseledravren|House Lédravren]] reigned over the [[affiliation-kngdmprvnz|Kingdom of Provénzia]] from 688 AF until his death in 709, from [[place-jalnazdal|Jalnasdal]]. He came to the crown at forty-three, a grown man with a settled opinion of the great houses, and he spent his reign making the crown less dependent on them.
+Vélarik III of [[affiliation-hseledravren|House Lédravren]] reigned over the [[affiliation-kngdmprvnz|Kingdom of Provénzia]] from 608 AF until his death in 629, from [[place-jalnazdal|Jalnasdal]]. He came to the crown at forty-three, a grown man with a settled opinion of the great houses, and he spent his reign making the crown less dependent on them.
 
-His first act set the reign's course. In 688 he resumed the crown lands that the princes of [[place-gwefavel|Gefavel]], a cadet branch of his own house, held by grant, and he took the great seal from the Gefavel prince who held it as Chancellor ([[lore-velarikreign|The Reign of Vélarik III]]). The lands paid for his household for twenty years, and the Gefavel branch lost its standing at court. The prince died without recovering either, and his daughter [[being-itrolaldrvn|Itrola Lédravren]] holds Gefavel now and wants both back.
+His first act set the reign's course. In 608 he resumed the crown lands that the princes of [[place-gwefavel|Gefavel]], a cadet branch of his own house, held by grant, and he took the great seal from the Gefavel prince who held it as Chancellor ([[lore-velarikreign|The Reign of Vélarik III]]). The lands paid for his household for twenty years, and the Gefavel branch lost its standing at court. The prince died without recovering either, and his daughter [[being-itrolaldrvn|Itrola Lédravren]] holds Gefavel now and wants both back.
 
-Vélarik had no son. His nephew [[being-kralenldrvn|Kralen Lédravren]] succeeded him in 709 without a quarrel and kept the resumed lands.
+Vélarik had no son. His nephew [[being-kralenldrvn|Kralen Lédravren]] succeeded him in 629 without a quarrel and kept the resumed lands.
 
 ## Psyche
 
@@ -79,7 +79,7 @@ The princes of Gefavel never forgave the resumption, and Itrola Lédravren's pet
 
 ### Affiliations
 
-- **[[affiliation-kngdmprvnz|Kingdom of Provénzia]]**: Vélarik held the crown as King from 688 AF until his death in 709.
+- **[[affiliation-kngdmprvnz|Kingdom of Provénzia]]**: Vélarik held the crown as King from 608 AF until his death in 629.
 
 ## Plot Hooks
 

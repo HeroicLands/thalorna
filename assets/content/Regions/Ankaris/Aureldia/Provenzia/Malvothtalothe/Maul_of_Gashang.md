@@ -67,7 +67,7 @@ Nobody holds it. The Flame's zealots carried it to a cave shrine in [[place-bloo
 
 ## Its Story {#its-story}
 
-The Ashlord [Hazarak Bloodhand]{.name data-type="being/npc"} carried it at the head of the Cohorts of Gashang at [[lore-bloodhillsbtl|the Battle of the Blood Hills]] about 248 AF, and the knights of the Sacred Forge who faced him faltered before it. He fell with it, a storm ended the fighting, and the maul stayed where it had fallen until the Flame's loyalists found it and moved it to the shrine.
+The Ashlord [Hazarak Bloodhand]{.name data-type="being/npc"} carried it at the head of the Cohorts of Gashang at [[lore-bloodhillsbtl|the Battle of the Blood Hills]] about 168 AF, and the knights of the Sacred Forge who faced him faltered before it. He fell with it, a storm ended the fighting, and the maul stayed where it had fallen until the Flame's loyalists found it and moved it to the shrine.
 
 The vale's legend says each of the eight blades stands for a battle or a sacrifice offered to the Flame, that the maul was forged in the heart of a volcano and its spikes cooled in the blood of enemies, and that the red leather of its handle was flayed from priests of [[affiliation-sacredforge|the Sacred Forge]].
 

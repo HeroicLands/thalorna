@@ -24,7 +24,7 @@ Torvila Atavel is the castle town of [[place-athavel|Atavel]], a county of the [
 
 ## History {#history}
 
-The castle is the counts' seat and the place the county's courts sit. Velzore's father divided the county by his will, leaving the richest manors to his younger son, and since his death the town has had two courts: the count's, kept in the castle by his steward, and his brother's, kept in the brother's manor house across the market. [[being-kingvelarikiii|Vélarik III]] gave Velzore the great seal in 704 AF, and from then the count has governed the county from [[place-jalnazdal|Jalnasdal]] by letter.
+The castle is the counts' seat and the place the county's courts sit. Velzore's father divided the county by his will, leaving the richest manors to his younger son, and since his death the town has had two courts: the count's, kept in the castle by his steward, and his brother's, kept in the brother's manor house across the market. [[being-kingvelarikiii|Vélarik III]] gave Velzore the great seal in 624 AF, and from then the count has governed the county from [[place-jalnazdal|Jalnasdal]] by letter.
 
 ## Current Situation {#present}
 

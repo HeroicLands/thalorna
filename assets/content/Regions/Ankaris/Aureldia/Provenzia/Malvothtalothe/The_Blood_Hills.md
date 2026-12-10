@@ -3,7 +3,7 @@ shortcode: bloodhills
 name: {full: The Blood Hills, en: [Keravel's Blood Hills]}
 type: place
 subType: site
-description: "The blood-field east of Keravel where the Black Flame and the Knights of the Sacred Forge fought about 248 AF, a dread that returns the unease of a line that knew it was losing."
+description: "The blood-field east of Keravel where the Black Flame and the Knights of the Sacred Forge fought about 168 AF, a dread that returns the unease of a line that knew it was losing."
 tags: [hill, haunted]
 data:
   demonym: null
@@ -18,7 +18,7 @@ East of [[place-belsaren|Belsaren]], the hills rise in long bare ridges grazed b
 
 ## Layers {#history}
 
-**The battle.** About 248 AF the Cohorts of Gashang and the Knights of the Sacred Forge destroyed each other on these slopes, a storm ended the fighting, and the Black Flame's Ashlord fell with his maul beside him ([[lore-bloodhillsbtl|The Battle of the Blood Hills]]).
+**The battle.** About 168 AF the Cohorts of Gashang and the Knights of the Sacred Forge destroyed each other on these slopes, a storm ended the fighting, and the Black Flame's Ashlord fell with his maul beside him ([[lore-bloodhillsbtl|The Battle of the Blood Hills]]).
 
 **The shrine.** The Flame's loyalists are said to have carried the maul to a cave shrine nearby and set traps around it for a worthy successor. The Flame has kept a shrine in the hills on the night of the battle since.
 
@@ -26,7 +26,7 @@ East of [[place-belsaren|Belsaren]], the hills rise in long bare ridges grazed b
 
 ## The Field
 
-The **Blood Hills** are a [[lore-bloodfield|blood-field]] made by [[lore-bloodhillsbtl|the battle]] in which the [Cohorts of Gashang]{.name data-type="affiliation"} of [[affiliation-blackflame|the Black Flame]] and the [Knights of the Sacred Forge]{.name data-type="affiliation/order"} destroyed each other about 248 AF. Its kind is a **dread**: the field returns what was felt on it, and what was felt on these slopes was the unease of a line that knew it was losing and could not leave.
+The **Blood Hills** are a [[lore-bloodfield|blood-field]] made by [[lore-bloodhillsbtl|the battle]] in which the [Cohorts of Gashang]{.name data-type="affiliation"} of [[affiliation-blackflame|the Black Flame]] and the [Knights of the Sacred Forge]{.name data-type="affiliation/order"} destroyed each other about 168 AF. Its kind is a **dread**: the field returns what was felt on it, and what was felt on these slopes was the unease of a line that knew it was losing and could not leave.
 
 The field is moderately thin. A traveler who lingers on the ridges feels ranks drawn up on the slope above him and does not see them, and by dusk the feeling has become a conviction that the line will break in his direction. On the slope the legend gives the [[scenario-maulgashng|maul]]{.show}, ember-lights show after dark, flickering where nothing burns. Around the cave shrine, where the Flame still keeps the night of the battle, the field is thin enough that the lights have been followed.
 

@@ -68,7 +68,7 @@ Rector
 
 ## History {#history}
 
-The academy began as the schools of rhetoric of the provincial capital. When the Empire made Aurelane the capital of the province of the West after [[lore-tiravlenbattle|Tiravlen]], about 152 AF, the _therkoi_ needed clerks and advocates who could speak and write [[skill-vylarilng|Vilari]], and the schools of the basilica quarter trained them. In [[lore-charterwar|the War of the Charter]] the peace kept Aurelane's courts and its academies and gave the crown to the coast, and the first kings confirmed the academy's charter rather than move it. The court has been at [[place-jalnazdal|Jalnasdal]] since, and the academy teaches the sons of the capital how to argue against it.
+The academy began as the schools of rhetoric of the provincial capital. When the Empire made Aurelane the capital of the province of the West after [[lore-tiravlenbattle|Tiravlen]], about 72 AF, the _therkoi_ needed clerks and advocates who could speak and write [[skill-vylarilng|Vilari]], and the schools of the basilica quarter trained them. In [[lore-charterwar|the War of the Charter]] the peace kept Aurelane's courts and its academies and gave the crown to the coast, and the first kings confirmed the academy's charter rather than move it. The court has been at [[place-jalnazdal|Jalnasdal]] since, and the academy teaches the sons of the capital how to argue against it.
 
 ## The Present Quarrel {#present}
 

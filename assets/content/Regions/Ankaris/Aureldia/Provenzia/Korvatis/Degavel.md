@@ -38,7 +38,7 @@ The earl's family carries the frontier, and the frontier is going badly for it. 
 
 ## History {#history}
 
-The Pélanvri are the greatest of the houses that hold the country between the cities of the south. The rivalry between Degavel and Atavel took the shape it has in the Council now after [[being-kingvelarikiii|Vélarik III]] gave the great seal to the Count of Atavel in 704 AF ([[lore-velarikreign|The Reign of Vélarik III]]). Two summers ago the Marshal deposed the Tanevar house of Belsaren and gave the lordship to his kinsman, and the family's present trouble on the frontier runs from that day.
+The Pélanvri are the greatest of the houses that hold the country between the cities of the south. The rivalry between Degavel and Atavel took the shape it has in the Council now after [[being-kingvelarikiii|Vélarik III]] gave the great seal to the Count of Atavel in 624 AF ([[lore-velarikreign|The Reign of Vélarik III]]). Two summers ago the Marshal deposed the Tanevar house of Belsaren and gave the lordship to his kinsman, and the family's present trouble on the frontier runs from that day.
 
 ## See Also {#see-also}
 

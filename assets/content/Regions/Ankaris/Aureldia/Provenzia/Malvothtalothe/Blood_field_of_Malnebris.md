@@ -14,12 +14,12 @@ data:
 ---
 
 High on the Tarvénian frontier, where the passes come down out of the cold mountains, lies the
-**Blood-field of Malnebris**, made by the first great raid on the province in about 556 AF ([[lore-malnebris|Malnebris]])—and it is the only one of the [[place-provenzrgn|Provénzia Region]]'s [[lore-bloodfields|blood-fields]]
+**Blood-field of Malnebris**, made by the first great raid on the province in about 476 AF ([[lore-malnebris|Malnebris]])—and it is the only one of the [[place-provenzrgn|Provénzia Region]]'s [[lore-bloodfields|blood-fields]]
 that is not finished.
 
 ## Layers {#history}
 
-**The first great raid.** About 556 AF the second High King of Tarvénia brought a host down the pass, and the provincial levy held the road at Malnebris for a day and a night before it broke ([[lore-malnebris|Malnebris]]). Both sides left more dead on the road than either could carry.
+**The first great raid.** About 476 AF the second High King of Tarvénia brought a host down the pass, and the provincial levy held the road at Malnebris for a day and a night before it broke ([[lore-malnebris|Malnebris]]). Both sides left more dead on the road than either could carry.
 
 **The undeclared war.** Every raid since has come by the same road, and the border families have fought and died on the same ground in every generation.
 

@@ -31,7 +31,7 @@ and laid out by somebody who had read the Vilérian manuals and believed them.
 
 ## History {#history}
 
-The road below the passes has been raided since the first great raid came down it at [[lore-malnebris|Malnebris]] about 556 AF, and for a century the province and then the kingdom held it with the levy and a few towers. In the second year of [[lore-warprinces|the War of the Princes]] a Tarvénian host walked down it unopposed, because every man who might have stopped it was fighting for one prince or the other in [[place-ceravelvale|Keravel Vale]].
+The road below the passes has been raided since the first great raid came down it at [[lore-malnebris|Malnebris]] about 476 AF, and for a century the province and then the kingdom held it with the levy and a few towers. In the second year of [[lore-warprinces|the War of the Princes]] a Tarvénian host walked down it unopposed, because every man who might have stopped it was fighting for one prince or the other in [[place-ceravelvale|Keravel Vale]].
 
 The crown that ended the war resolved that it would not happen again. Durvalis was laid out after the peace on open ground below the passes, walled to the Vilérian manuals, and given a permanent garrison and the march's muster. The Winter Assize came to sit in it because the march's officers wintered there, and the town has been the frontier's seat since.
 

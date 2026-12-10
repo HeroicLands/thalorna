@@ -19,14 +19,14 @@ since the lake road runs along its edge and nobody has ever thought to move the 
 
 ## Layers {#history}
 
-**The battle.** The legions broke the Tanevar kings on this shore about 152 AF, and the ones who ran went into the water ([[lore-tiravlenbattle|Tiravlen]]). The Vilérian dispatch that named the battle burned with the imperial archive, and the kings left no record of their own.
+**The battle.** The legions broke the Tanevar kings on this shore about 72 AF, and the ones who ran went into the water ([[lore-tiravlenbattle|Tiravlen]]). The Vilérian dispatch that named the battle burned with the imperial archive, and the kings left no record of their own.
 
 **The custom.** The villages have kept the anniversary as an observance for longer than any of them can count, and they call the ground by its name without saying whose battle it was.
 
 ## A Recurrence
 
 Tiravlen replays, and it replays **over the water**, which is what makes it locally famous. The battle
-that made it, [[lore-tiravlenbattle|Tiravlen]] (the breaking of the Tanevar kings) in about 152 AF, is known to the villages by the ground's name alone. On the
+that made it, [[lore-tiravlenbattle|Tiravlen]] (the breaking of the Tanevar kings) in about 72 AF, is known to the villages by the ground's name alone. On the
 anniversary, the night of 9 [Karnavar]{.name data-type="lore/calendar"}, and on a scatter of other nights that follow no pattern anyone has established, lights
 move out across the lake in ranks, and sound carries off the surface with the particular clarity that
 water gives it—orders, horses, the noise of a line breaking—all of it perfectly audible from

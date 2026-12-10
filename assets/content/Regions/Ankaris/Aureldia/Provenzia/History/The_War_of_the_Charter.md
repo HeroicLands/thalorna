@@ -3,7 +3,7 @@ shortcode: charterwar
 name: {full: The War of the Charter, en: [The Nine Years' Refusal]}
 type: lore
 subType: history
-description: "From about 609 to 618 AF the estates of the province of the West refused the Empire's therkos and fought his legion for nine years; the peace gave them a Charter of Rights held by a king of their choosing, and the Empire stopped sending therkoi."
+description: "From about 529 to 538 AF the estates of the province of the West refused the Empire's therkos and fought his legion for nine years; the peace gave them a Charter of Rights held by a king of their choosing, and the Empire stopped sending therkoi."
 tags: [history]
 data:
   packFolder: provenzia
@@ -67,11 +67,11 @@ data:
         - what the Orzas's chancery thought it had granted
 ---
 
-The War of the Charter made a province of the Empire into the [[affiliation-kngdmprvnz|Kingdom of Provénzia]], and nobody ever declared the kingdom. From about 609 to 618 AF the province's estates fought the Empire's governor for nine years, and the peace gave them a charter held by a king of their own choosing.
+The War of the Charter made a province of the Empire into the [[affiliation-kngdmprvnz|Kingdom of Provénzia]], and nobody ever declared the kingdom. From about 529 to 538 AF the province's estates fought the Empire's governor for nine years, and the peace gave them a charter held by a king of their own choosing.
 
 ## The Refusal
 
-The [province of the West]{.name data-type="affiliation/polity"} had been a province for nearly five centuries. The Nordheim fleets that struck its coast from 519 to 530 AF had shown how little the _therkoi_ could defend it ([[lore-southrnfleets|The Southern Fleets]]). By about 609 AF it paid for a frontier it could not see and a distant Orzas it never met, in levies and taxes that rose with every year the [[affiliation-vylarinmpr|Empire]]'s grip loosened. The estates, the assemblies of nobles, towns and guilds that had advised the _therkoi_ (governors) since the first century of the province, refused the _therkos_ a levy. When he sent his legion to collect it, they refused the legion.
+The [province of the West]{.name data-type="affiliation/polity"} had been a province for nearly five centuries. The Nordheim fleets that struck its coast from 439 to 450 AF had shown how little the _therkoi_ could defend it ([[lore-southrnfleets|The Southern Fleets]]). By about 529 AF it paid for a frontier it could not see and a distant Orzas it never met, in levies and taxes that rose with every year the [[affiliation-vylarinmpr|Empire]]'s grip loosened. The estates, the assemblies of nobles, towns and guilds that had advised the _therkoi_ (governors) since the first century of the province, refused the _therkos_ a levy. When he sent his legion to collect it, they refused the legion.
 
 ## Nine Years
 

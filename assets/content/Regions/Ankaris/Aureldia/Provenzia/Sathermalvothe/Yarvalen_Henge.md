@@ -29,7 +29,7 @@ and an army could march inland from it in a day.
 [[affiliation-firstgods|The First Gods]] and kept for an age nobody now measures—and it stood, as such
 circles tend to, on open ground within reach of the sea rather than in the defensible hills.
 
-**The breaking.** About 520 AF it was destroyed during [[lore-southrnfleets|the Southern Fleets]], the Nordheim raids that swept through northern Provénzia. The stones
+**The breaking.** About 440 AF it was destroyed during [[lore-southrnfleets|the Southern Fleets]], the Nordheim raids that swept through northern Provénzia. The stones
 were thrown down and broken, and whatever the circle had been holding was not holding afterward.
 
 **The quiet.** The land around the henge became the Blood-field of Yarvalen: cursed, dying, and avoided. For

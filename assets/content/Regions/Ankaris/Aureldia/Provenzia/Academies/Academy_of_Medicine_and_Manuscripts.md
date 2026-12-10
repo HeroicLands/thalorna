@@ -68,7 +68,7 @@ Rector
 
 ## History {#history}
 
-The academy began as the physicians' school of the provincial capital. After [[lore-tiravlenbattle|Tiravlen]], about 152 AF, the Empire governed the province of the West from Aurelane, and its legion and its officials needed physicians, and its courts and schools needed books. The copyists who served the schools of rhetoric and of law set up beside the physicians, who had the only rooms in the basilica quarter dry enough for a library, and the two trades have kept one academy since. In [[lore-charterwar|the War of the Charter]] the peace kept Aurelane's academies, and the scriptorium copied the Charter of Rights for every chartered city.
+The academy began as the physicians' school of the provincial capital. After [[lore-tiravlenbattle|Tiravlen]], about 72 AF, the Empire governed the province of the West from Aurelane, and its legion and its officials needed physicians, and its courts and schools needed books. The copyists who served the schools of rhetoric and of law set up beside the physicians, who had the only rooms in the basilica quarter dry enough for a library, and the two trades have kept one academy since. In [[lore-charterwar|the War of the Charter]] the peace kept Aurelane's academies, and the scriptorium copied the Charter of Rights for every chartered city.
 
 ## The Present Quarrel {#present}
 

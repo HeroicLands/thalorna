@@ -58,7 +58,7 @@ At the same time an inheritance suit between two old houses has reached the cour
 
 ## History {#history}
 
-The Vilérian Republic planted the colony on the great road about 110 BF ([[lore-aurelianefound|The Founding of Aurelane]]), withdrew its garrison about 80 BF, and left a town of settlers who married into Tanevar houses. When the legions came ashore below it about 152 AF and broke the Tanevar kings at [[lore-tiravlenbattle|Tiravlen]], the Empire made Aurelane the capital of the province of the West, and for four and a half centuries the _therkoi_ governed the west from its basilica.
+The Vilérian Republic planted the colony on the great road about 110 BF ([[lore-aurelianefound|The Founding of Aurelane]]), withdrew its garrison about 80 BF, and left a town of settlers who married into Tanevar houses. When the legions came ashore below it about 72 AF and broke the Tanevar kings at [[lore-tiravlenbattle|Tiravlen]], the Empire made Aurelane the capital of the province of the West, and for four and a half centuries the _therkoi_ governed the west from its basilica.
 
 In [[lore-charterwar|the War of the Charter]] the _therkos_'s legion held the great road and Aurelane, and the city was the last place in the west where the Empire's writ ran. The peace kept its courts and its academies and gave the crown to the coast. Aurelane accepted the first and has never accepted the second, and it has kept the law of the kingdom since as a consolation it takes very seriously.
 

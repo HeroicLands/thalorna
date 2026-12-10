@@ -68,7 +68,7 @@ Rector
 
 ## History {#history}
 
-The academy grew up around the provincial courts. When the Empire made Aurelane the capital of the province of the West after [[lore-tiravlenbattle|Tiravlen]], about 152 AF, the _therkoi_ tried the province's great cases in the basilica, and the advocates who pleaded there taught the next ones in its porches. In [[lore-charterwar|the War of the Charter]] the peace kept Aurelane's courts and academies and gave the crown to the coast. The academy has taught the Charter of Rights as the kingdom's first law since, and the high courts have never sat anywhere else.
+The academy grew up around the provincial courts. When the Empire made Aurelane the capital of the province of the West after [[lore-tiravlenbattle|Tiravlen]], about 72 AF, the _therkoi_ tried the province's great cases in the basilica, and the advocates who pleaded there taught the next ones in its porches. In [[lore-charterwar|the War of the Charter]] the peace kept Aurelane's courts and academies and gave the crown to the coast. The academy has taught the Charter of Rights as the kingdom's first law since, and the high courts have never sat anywhere else.
 
 ## The Present Quarrel {#present}
 
