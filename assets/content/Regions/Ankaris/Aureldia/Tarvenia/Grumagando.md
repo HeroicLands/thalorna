@@ -18,7 +18,7 @@ data:
 
 ## Overview {#overview}
 
-**Grumagando** is the war pass, the chief of the passes over the western arm of the [[place-toravarrange|Toravar Range]] and the road [Mórezan]{.name data-type="being/npc"}'s host came down about 556 AF ([[lore-malnebris|The First Great Raid]]). Its name is plain Tarveni for what it is. It leaves the valleys of Tarvénia's [[place-westernmrch|Western March]] under the gate of [[place-kemthoza|Kemthoza]], climbs to a high saddle, and goes down the far side into [[place-talothe|the Talote]], past the field of [[place-bldfldmalnebris|Malnebris]] to the walls of [[place-durvalis|Durvalis]]. From the fort to the walls is about three days on foot.
+**Grumagando** is the war pass, the chief of the passes over the western arm of the [[place-toravarrange|Toravar Range]] and the road [Mórezan]{.name data-type="being/npc"}'s host came down about 476 AF ([[lore-malnebris|The First Great Raid]]). Its name is plain Tarveni for what it is. It leaves the valleys of Tarvénia's [[place-westernmrch|Western March]] under the gate of [[place-kemthoza|Kemthoza]], climbs to a high saddle, and goes down the far side into [[place-talothe|the Talote]], past the field of [[place-bldfldmalnebris|Malnebris]] to the walls of [[place-durvalis|Durvalis]]. From the fort to the walls is about three days on foot.
 
 It is the road of [[lore-summerwar|The Summer War]]. The March's hosts go down it when the snow clears and come home up it when the snow returns, and the border families of the Talote come up it the other way for stock and ransom. Nothing else uses it in the season that can go round.
 
@@ -66,7 +66,7 @@ This spring the fort is watching the snow go off the saddle, and two barons want
 
 ## History {#history}
 
-Mórezan, the second High King, led the first host down the pass about 556 AF, and the Talote's levy held the road at Malnebris for a day and a night before it broke ([[lore-malnebris|The First Great Raid]]). The March has gone down the pass every season the snow allows since. In the second year of [[lore-warprinces|The War of the Princes]], in 654, a host came down it and went through [[place-ceravelvale|Keravel Vale]] unopposed, and afterward Provénzia raised Durvalis at the foot of the road to hold it.
+Mórezan, the second High King, led the first host down the pass about 476 AF, and the Talote's levy held the road at Malnebris for a day and a night before it broke ([[lore-malnebris|The First Great Raid]]). The March has gone down the pass every season the snow allows since. In the second year of [[lore-warprinces|The War of the Princes]], in 574, a host came down it and went through [[place-ceravelvale|Keravel Vale]] unopposed, and afterward Provénzia raised Durvalis at the foot of the road to hold it.
 
 ## Hooks {#hooks}
 

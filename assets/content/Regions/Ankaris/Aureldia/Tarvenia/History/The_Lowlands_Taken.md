@@ -3,7 +3,7 @@ shortcode: lowlandstaken
 name: {full: The Lowlands Taken, en: [The Occupation of Lyenrik]}
 type: lore
 subType: history
-description: "From about 140 to about 160 AF the legions took Tarvénia's southern coast and central lowlands, made Valthari an imperial port, and held Lyenrik as an occupied march, while a therkos who tried to rule Eskarath directly lost his escort in the high meadows."
+description: "From about 60 to about 80 AF the legions took Tarvénia's southern coast and central lowlands, made Valthari an imperial port, and held Lyenrik as an occupied march, while a therkos who tried to rule Eskarath directly lost his escort in the high meadows."
 tags: [history]
 data:
   packFolder: tarvenia
@@ -59,11 +59,11 @@ data:
       unresolved: [how many of Lyenrik's lords took the Empire's offices and how many refused them]
 ---
 
-The Lowlands Taken, the legions' conquest of Tarvénia's coast and lowlands from about 140 to about 160 AF, left the lords of the [[affiliation-kingdmlnrk|Kingdom of Lyenrik]] with an order of precedence the occupation taught them, and the kingdom does not acknowledge where it came from. The watchtowers across the lowlands are the other half of the lesson.
+The Lowlands Taken, the legions' conquest of Tarvénia's coast and lowlands from about 60 to about 80 AF, left the lords of the [[affiliation-kingdmlnrk|Kingdom of Lyenrik]] with an order of precedence the occupation taught them, and the kingdom does not acknowledge where it came from. The watchtowers across the lowlands are the other half of the lesson.
 
 ## The Coast and the Lowlands
 
-The legions came west about 140 AF, the first great wave of [[lore-westernwars|the Western Wars]], and took the southern coast of the Tarvénian peninsula first. The harbors there were the best on the western side of the [[place-vylarianse|Vilérian Sea]], and the [[affiliation-vylarinmpr|Empire]] made one of them, [[place-valthari|Valthari]], an imperial port. The central lowlands followed, farm country the legions could march across and keep. The mountainous [[affiliation-kngdmstrth|Kingdom of Asturath]] was beyond them, and the legions never held it ([[lore-horngorgebtl|The Battle of the Horn Gorge]]).
+The legions came west about 60 AF, the first great wave of [[lore-westernwars|the Western Wars]], and took the southern coast of the Tarvénian peninsula first. The harbors there were the best on the western side of the [[place-vylarianse|Vilérian Sea]], and the [[affiliation-vylarinmpr|Empire]] made one of them, [[place-valthari|Valthari]], an imperial port. The central lowlands followed, farm country the legions could march across and keep. The mountainous [[affiliation-kngdmstrth|Kingdom of Asturath]] was beyond them, and the legions never held it ([[lore-horngorgebtl|The Battle of the Horn Gorge]]).
 
 ## Lyenrik
 

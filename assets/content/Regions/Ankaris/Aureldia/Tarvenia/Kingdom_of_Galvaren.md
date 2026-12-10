@@ -206,7 +206,7 @@ The Kingdom of Galvaren holds the land of [[place-galvaren|Galvaren]], the fog-b
 
 ## The King and the Long Table
 
-The crown belongs to the house of Ervothandis and passes to the late king's eldest son, or failing sons to his eldest daughter. The present king, [[being-ganothervo|Ganoth Ervothandis]], came to the throne in 712 AF. He owes the High King of Tarvénia his presence at an election and his levy when the ban is called, and he owes him nothing else. The office of Queen is held only when the crown has passed to a daughter, and it stands empty while a king reigns.
+The crown belongs to the house of Ervothandis and passes to the late king's eldest son, or failing sons to his eldest daughter. The present king, [[being-ganothervo|Ganoth Ervothandis]], came to the throne in 632 AF. He owes the High King of Tarvénia his presence at an election and his levy when the ban is called, and he owes him nothing else. The office of Queen is held only when the crown has passed to a daughter, and it stands empty while a king reigns.
 
 The king governs through the [Long Table]{.name data-type="affiliation/governmental"}, the royal council, which meets in the hall of the Headland at Durvolka four times a year and whenever the king summons it. The landed lords of the valleys sit along one side by right of their lordships. The shipmasters sit along the other, elected each autumn by the rolls of masters of the harbors: three from Durvolka, two from [[place-ulhera|Ulhera]], and one from each lesser harbor, about a dozen in all. A master keeps his seat for the year and stands again if he wants it.
 
@@ -230,7 +230,7 @@ Galvaren and Lyenrik are rivals and each other's best customers. Lyenrik's grain
 
 ## Current Situation {#present}
 
-[[being-ganothervo|Ganoth Ervothandis]] has held the crown since 712 AF, and the Long Table is divided over salt. The Keeper of the Salt has raised the crown's price for the second year running, the curing-house mistresses of Durvolka's Strand have begun buying from a [[place-valthari|Valthari]] ship that anchors outside the bay at night, and [[being-korvaththal|Korvath Thaluris]] of [[place-ulhera|Ulhera]] is the loudest voice at the Table against the price. [[being-brazemabetsu|Brazema Betsuris]], the Master of the Fleet, wants her galleys sent against the pirates on the southern salt route, and the king, who is careful with the crown's money, has not given the order.
+[[being-ganothervo|Ganoth Ervothandis]] has held the crown since 632 AF, and the Long Table is divided over salt. The Keeper of the Salt has raised the crown's price for the second year running, the curing-house mistresses of Durvolka's Strand have begun buying from a [[place-valthari|Valthari]] ship that anchors outside the bay at night, and [[being-korvaththal|Korvath Thaluris]] of [[place-ulhera|Ulhera]] is the loudest voice at the Table against the price. [[being-brazemabetsu|Brazema Betsuris]], the Master of the Fleet, wants her galleys sent against the pirates on the southern salt route, and the king, who is careful with the crown's money, has not given the order.
 
 At [[place-ezkoba|Ezkoba]], [[being-nelmaular|Nelma Ularris]], the senior harbor teller of the [[affiliation-drownedroad|Drowned Road]], is failing and has not named who will keep the coast's rolls after her. The courts of the kingdom take a teller's calling-in as proof of death, so the choice of her successor is also a choice about who is a widow.
 
@@ -248,9 +248,9 @@ The standing stones, stone rings and passage graves of the coast are older than 
 
 The house of Ervothandis holds the crown, and it passes to the late king's eldest son, or failing sons to his eldest daughter. The Long Table puts the landed lords of the valleys on one side and the elected shipmasters of the harbors on the other, and every king of Galvaren has governed by keeping the two sides arguing with each other. When the occupied lowlands stopped paying the Empire and the mountain lords elected the first High King ([[lore-tarvfallsawy|Tarvénia Falls Away]]), the electors of the High King came to be the lords of the three kingdoms, and Galvaren owes an election its presence and the High King its levy when the ban is called.
 
-### The Present Reign (from 712 AF)
+### The Present Reign (from 632 AF)
 
-Ganoth Ervothandis came to the throne in 712 AF. His reign has been a careful one, spent in keeping the crown solvent on the price of salt.
+Ganoth Ervothandis came to the throne in 632 AF. His reign has been a careful one, spent in keeping the crown solvent on the price of salt.
 
 ## See Also
 

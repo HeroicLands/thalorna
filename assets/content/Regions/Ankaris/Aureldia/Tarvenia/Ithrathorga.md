@@ -49,7 +49,7 @@ King [[being-zenotholtr|Zenoth Oltris]] means to stand at the next election of a
 
 ## History {#history}
 
-The legions built the chain while they held the lowlands ([[lore-lowlandstaken|The Lowlands Taken]]), from about 140 AF, with the walled towns and the bridge at Bruthena. Their towers faced north, and their beacons were meant to bring the garrisons out against the mountains. When the lowlands stopped paying the Empire from about 538 AF and the mountain lords elected a High King to drive the garrisons out ([[lore-tarvfallsawy|Tarvénia Falls Away]]), the Liénriki took the towers whole and turned them to face the coast. The first kings of Lyenrik gave each tower to a family to keep by inheritance, with the light-due for its keep, and raised the castle at Bruthena to hold the chain's foot and the bridge.
+The legions built the chain while they held the lowlands ([[lore-lowlandstaken|The Lowlands Taken]]), from about 60 AF, with the walled towns and the bridge at Bruthena. Their towers faced north, and their beacons were meant to bring the garrisons out against the mountains. When the lowlands stopped paying the Empire from about 458 AF and the mountain lords elected a High King to drive the garrisons out ([[lore-tarvfallsawy|Tarvénia Falls Away]]), the Liénriki took the towers whole and turned them to face the coast. The first kings of Lyenrik gave each tower to a family to keep by inheritance, with the light-due for its keep, and raised the castle at Bruthena to hold the chain's foot and the bridge.
 
 ## Hooks {#hooks}
 

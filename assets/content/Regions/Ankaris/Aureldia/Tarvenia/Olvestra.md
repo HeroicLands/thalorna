@@ -59,7 +59,7 @@ The Sealed Word's mother-house holds the order's archives, and the heart of them
 
 ## History {#history}
 
-About 421 AF, when the Edicts of Arzanas closed the western wars and the crowns of Aureldia lost the legions that had kept oaths between them, Árdavon's priesthood chartered a sworn order at Ólvestra to ride to broken oaths, hear them and compel the remedy ([[lore-sealedwordfnd|The Founding of the Sealed Word]]). The Order of the Sealed Word keeps its mother-house and its register here. Seven years ago the order's Ólvestran Marendos died before he could issue his writ against a baron of the hills.
+About 341 AF, when the Edicts of Arzanas closed the western wars and the crowns of Aureldia lost the legions that had kept oaths between them, Árdavon's priesthood chartered a sworn order at Ólvestra to ride to broken oaths, hear them and compel the remedy ([[lore-sealedwordfnd|The Founding of the Sealed Word]]). The Order of the Sealed Word keeps its mother-house and its register here. Seven years ago the order's Ólvestran Marendos died before he could issue his writ against a baron of the hills.
 
 ## Hooks {#hooks}
 

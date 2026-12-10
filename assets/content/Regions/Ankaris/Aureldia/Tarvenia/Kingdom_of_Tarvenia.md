@@ -112,7 +112,7 @@ The Kingdom of Tarvénia is less a unified state than a political idea—a loose
 
 ## Government
 
-The High King is elected by a council of the major lords—a process that produces as much warfare as governance. The first election, about 540 AF, was held to drive out the Vilérian garrisons ([[lore-tarvfallsawy|Tarvénia Falls Away]]). The crown carries the right to call the ban (a general military levy) and to adjudicate disputes between lords, but the High King has no standing army, no central bureaucracy, and limited revenue beyond his own estates. Attempts to centralize power have historically ended with the ambitious king deposed, exiled, or dead.
+The High King is elected by a council of the major lords—a process that produces as much warfare as governance. The first election, about 460 AF, was held to drive out the Vilérian garrisons ([[lore-tarvfallsawy|Tarvénia Falls Away]]). The crown carries the right to call the ban (a general military levy) and to adjudicate disputes between lords, but the High King has no standing army, no central bureaucracy, and limited revenue beyond his own estates. Attempts to centralize power have historically ended with the ambitious king deposed, exiled, or dead.
 
 The crown's officers are few. The Keeper of the Hall lives at [[place-lezkorahall|the High Hall]] at Lezkora, keeps it and its hearth, and opens it to the lords, and the crown's heralds carry the High King's word to them. The gate the electors climb through belongs to the [[affiliation-kngdmstrth|Kingdom of Asturath]], whose Warden of the Plateau Gate counts them through, and the hall's roll is kept by the [[affiliation-ordrsldwrd|Order of the Sealed Word]].
 
@@ -182,21 +182,21 @@ The Kingdom of Tarvénia uses the [[lore-vylrncrncy|Vilérian currency]] (Solden
 
 ## History {#history}
 
-### The Occupation (about 140 to 538 AF)
+### The Occupation (about 60 to 458 AF)
 
-Between about 140 and 160 AF the legions of the [[affiliation-vylarinmpr|Vilérian Empire]] took Tarvénia's southern coast and central lowlands, made Valthari an imperial port and held Lyenrik as an occupied march ([[lore-lowlandstaken|The Lowlands Taken]]). The mountains of Asturath were never taken, and after the legion lost in [[lore-horngorgebtl|the Horn Gorge]] about 143 AF the Empire held the lowland approaches and left the mountains alone.
+Between about 60 and 80 AF the legions of the [[affiliation-vylarinmpr|Vilérian Empire]] took Tarvénia's southern coast and central lowlands, made Valthari an imperial port and held Lyenrik as an occupied march ([[lore-lowlandstaken|The Lowlands Taken]]). The mountains of Asturath were never taken, and after the legion lost in [[lore-horngorgebtl|the Horn Gorge]] about 63 AF the Empire held the lowland approaches and left the mountains alone.
 
-### The First High Kings (about 538 to 605 AF)
+### The First High Kings (about 458 to 525 AF)
 
-From about 538 AF the occupied lowlands stopped paying the Empire, and about 540 the mountain lords met at Lezkora and elected [Garvaneth]{.name data-type="being/npc"} of Asturath the first High King to drive the garrisons out ([[lore-tarvfallsawy|Tarvénia Falls Away]]). The garrisons were out within seven years. Garvaneth had no silver to pay the lords who had elected him, and he sold Valthari a charter of self-government for a yearly tribute. About 556 AF the second High King, [Mórezan]{.name data-type="being/npc"}, took a host down the western pass into Provénzia ([[lore-malnebris|The First Great Raid]]), and the High Kings and the lords of the Western March have gone down the passes every season the snow allows since ([[lore-summerwar|The Summer War]]).
+From about 458 AF the occupied lowlands stopped paying the Empire, and about 460 the mountain lords met at Lezkora and elected [Garvaneth]{.name data-type="being/npc"} of Asturath the first High King to drive the garrisons out ([[lore-tarvfallsawy|Tarvénia Falls Away]]). The garrisons were out within seven years. Garvaneth had no silver to pay the lords who had elected him, and he sold Valthari a charter of self-government for a yearly tribute. About 476 AF the second High King, [Mórezan]{.name data-type="being/npc"}, took a host down the western pass into Provénzia ([[lore-malnebris|The First Great Raid]]), and the High Kings and the lords of the Western March have gone down the passes every season the snow allows since ([[lore-summerwar|The Summer War]]).
 
-### The Contested Crown (from about 605 AF)
+### The Contested Crown (from about 525 AF)
 
-The lords of Lyenrik have contested the crown more often than anyone, and [Estaril]{.name data-type="being/npc"} of Lyenrik held it from about 605 AF, the first of several Liénriki High Kings. The High King has still most often been an Astúrathi lord, and the present one is.
+The lords of Lyenrik have contested the crown more often than anyone, and [Estaril]{.name data-type="being/npc"} of Lyenrik held it from about 525 AF, the first of several Liénriki High Kings. The High King has still most often been an Astúrathi lord, and the present one is.
 
-### The Present Reign (from about 709 AF)
+### The Present Reign (from about 629 AF)
 
-About 709 AF the hearth of the High Hall went out, and the greater candidates, the king of Lyenrik, [[being-zenotholtr|Zenoth Oltris]], among them, could each block the others. The lords gave their voices instead to [[being-ularrekgarr|Ularrek Garrundeta]], an old lord of Asturath's high valleys, who swore the terms and lit the hearth ([[lore-ularrekelect|The Election of Ularrek]]). He holds the crown still, as the guest of the king of Asturath at Lezkora, and the next election is already being bought.
+About 629 AF the hearth of the High Hall went out, and the greater candidates, the king of Lyenrik, [[being-zenotholtr|Zenoth Oltris]], among them, could each block the others. The lords gave their voices instead to [[being-ularrekgarr|Ularrek Garrundeta]], an old lord of Asturath's high valleys, who swore the terms and lit the hearth ([[lore-ularrekelect|The Election of Ularrek]]). He holds the crown still, as the guest of the king of Asturath at Lezkora, and the next election is already being bought.
 
 ## See Also {#see-also}
 

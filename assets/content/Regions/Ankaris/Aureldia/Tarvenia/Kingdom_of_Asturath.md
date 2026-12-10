@@ -224,7 +224,7 @@ The ban is for defense. When the High King calls the ban of Tarvénia against a 
 
 Asturath is the most martial and conservative of the Tarvenan regions. Its people are mountain folk—tough, proud and attached to the old ways—and its social order rests on bonds between lord and sworn man, kept in person. Most of the kingdom's coin comes home in the purses of men who went abroad under contract, and nearly every household has had a man in a company. Asturath gives the companies their reputation, and the companies give Asturath its silver.
 
-Invading armies that have ventured into Asturath's mountains have regretted it. The Vilérian legions, after several disastrous campaigns, the worst of them lost in [[lore-horngorgebtl|the Horn Gorge]] about 143 AF, settled for holding the lowland approaches and leaving the mountains alone, and the Astúrathi have never tired of celebrating it. The first High King, [Garvaneth]{.name data-type="being/npc"} of Asturath, was elected at Lezkora about 540 AF to drive the garrisons out of the lowlands ([[lore-tarvfallsawy|Tarvénia Falls Away]]), and the High King has most often been an Astúrathi lord since.
+Invading armies that have ventured into Asturath's mountains have regretted it. The Vilérian legions, after several disastrous campaigns, the worst of them lost in [[lore-horngorgebtl|the Horn Gorge]] about 63 AF, settled for holding the lowland approaches and leaving the mountains alone, and the Astúrathi have never tired of celebrating it. The first High King, [Garvaneth]{.name data-type="being/npc"} of Asturath, was elected at Lezkora about 460 AF to drive the garrisons out of the lowlands ([[lore-tarvfallsawy|Tarvénia Falls Away]]), and the High King has most often been an Astúrathi lord since.
 
 ## Asturath and the Crown
 
@@ -246,17 +246,17 @@ The Kingdom of Asturath uses the [[lore-vylrncrncy|Vilérian currency]] (Solden 
 
 ## History {#history}
 
-### The Mountains Never Taken (about 143 AF)
+### The Mountains Never Taken (about 63 AF)
 
-The legions of the [[affiliation-vylarinmpr|Vilérian Empire]] took the lowlands about 140 AF and sent expeditions into the mountains. The fourth, the worst of them, was let into the gorge below Lezkora by the mountain lord [Tórsaro]{.name data-type="being/npc"}, who closed both ends of it, and the legion died there in two days ([[lore-horngorgebtl|The Battle of the Horn Gorge]]). The Empire held the lowland approaches thereafter and left the mountains alone.
+The legions of the [[affiliation-vylarinmpr|Vilérian Empire]] took the lowlands about 60 AF and sent expeditions into the mountains. The fourth, the worst of them, was let into the gorge below Lezkora by the mountain lord [Tórsaro]{.name data-type="being/npc"}, who closed both ends of it, and the legion died there in two days ([[lore-horngorgebtl|The Battle of the Horn Gorge]]). The Empire held the lowland approaches thereafter and left the mountains alone.
 
-### The First High King (about 538 to 556 AF)
+### The First High King (about 458 to 476 AF)
 
-With the lowlands in revolt against the Empire, the mountain lords met at Lezkora about 540 AF and elected [Garvaneth]{.name data-type="being/npc"} of Asturath the first High King to drive the garrisons out ([[lore-tarvfallsawy|Tarvénia Falls Away]]). His successor [Mórezan]{.name data-type="being/npc"} took a host down the western pass about 556 AF, and the lords of Tarvénia have gone down the passes into Provénzia every season the snow allows since ([[lore-summerwar|The Summer War]]).
+With the lowlands in revolt against the Empire, the mountain lords met at Lezkora about 460 AF and elected [Garvaneth]{.name data-type="being/npc"} of Asturath the first High King to drive the garrisons out ([[lore-tarvfallsawy|Tarvénia Falls Away]]). His successor [Mórezan]{.name data-type="being/npc"} took a host down the western pass about 476 AF, and the lords of Tarvénia have gone down the passes into Provénzia every season the snow allows since ([[lore-summerwar|The Summer War]]).
 
-### The Crown at Lezkora (from about 605 AF)
+### The Crown at Lezkora (from about 525 AF)
 
-The lords of Lyenrik took the High Kingship from about 605 AF and have contested it at every election since. The High King has still most often been an Astúrathi lord, and the present one is.
+The lords of Lyenrik took the High Kingship from about 525 AF and have contested it at every election since. The High King has still most often been an Astúrathi lord, and the present one is.
 
 ## See Also {#see-also}
 

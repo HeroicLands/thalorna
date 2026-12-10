@@ -3,7 +3,7 @@ shortcode: summerwar
 name: {full: The Summer War}
 type: lore
 subType: history
-description: "From about 556 AF the lords of Tarvénia's Western March go down the passes into Provénzia's eastern march every season the snow allows, in a war neither crown declares; the March counts it from Mórezan's raid and fights it still."
+description: "From about 476 AF the lords of Tarvénia's Western March go down the passes into Provénzia's eastern march every season the snow allows, in a war neither crown declares; the March counts it from Mórezan's raid and fights it still."
 tags: [history]
 data:
   packFolder: tarvenia
@@ -61,7 +61,7 @@ data:
         - who led the host that went through Keravel Vale in the second year of the War of the Princes
 ---
 
-In the [[place-westernmrch|Western March]] the war with [[place-provenzrgn|Provénzia]] has a name and a season, and neither crown has ever declared it. The March calls it the Summer War, because it is fought only while the passes are open, and counts it from the raid that [Mórezan]{.name data-type="being/npc"}, the second High King, led down the pass about 556 AF ([[lore-malnebris|The First Great Raid]]).
+In the [[place-westernmrch|Western March]] the war with [[place-provenzrgn|Provénzia]] has a name and a season, and neither crown has ever declared it. The March calls it the Summer War, because it is fought only while the passes are open, and counts it from the raid that [Mórezan]{.name data-type="being/npc"}, the second High King, led down the pass about 476 AF ([[lore-malnebris|The First Great Raid]]).
 
 ## The Season
 
@@ -71,9 +71,9 @@ The war took the shape of the mountains. It was fought over pasture, over the pa
 
 ## The Hosts
 
-The province's troubles were the March's opportunities. From about 609 to 618 the province's estates fought their _therkos_ for nine years ([[lore-charterwar|The War of the Charter]]), the eastern march was left to defend itself, and the Tarvénian hosts pressed it every season of the nine.
+The province's troubles were the March's opportunities. From about 529 to 538 the province's estates fought their _therkos_ for nine years ([[lore-charterwar|The War of the Charter]]), the eastern march was left to defend itself, and the Tarvénian hosts pressed it every season of the nine.
 
-In 653 the kingdom of Provénzia fell into a war over its succession ([[lore-warprinces|The War of the Princes]]), and [[place-ceravelvale|Keravel Vale]], on the road from the east, became its battleground. In the second year a Tarvénian host came down the passes and went through the vale unopposed, because there was no army to oppose it.
+In 573 the kingdom of Provénzia fell into a war over its succession ([[lore-warprinces|The War of the Princes]]), and [[place-ceravelvale|Keravel Vale]], on the road from the east, became its battleground. In the second year a Tarvénian host came down the passes and went through the vale unopposed, because there was no army to oppose it.
 
 ## The Walls
 

@@ -61,7 +61,7 @@ The town's faith is the plain's. The temple of Lusinia stands at the ford beside
 
 ## History {#history}
 
-The ford was a market before the legions came, where the herdsmen of the hills met the grain farmers of the plain, and it went on paying through the occupation while the Empire governed the march from [[place-ronetho|Ornetho]] ([[lore-lowlandstaken|The Lowlands Taken]]). When the garrisons were driven out ([[lore-tarvfallsawy|Tarvénia Falls Away]]), the lords of the lowlands chose a king of the house of Oltris, who set his hall on the rise above the ford, and the Court of Pleas has kept its rolls there from the kingdom's founding. The brick walls were raised after the occupation, and the town has since outgrown them along the river. From about 605 AF the kings and lords of Lyenrik have contested the High Kingship of Tarvénia, and Torvaleth has been the seat of that claim at every election since.
+The ford was a market before the legions came, where the herdsmen of the hills met the grain farmers of the plain, and it went on paying through the occupation while the Empire governed the march from [[place-ronetho|Ornetho]] ([[lore-lowlandstaken|The Lowlands Taken]]). When the garrisons were driven out ([[lore-tarvfallsawy|Tarvénia Falls Away]]), the lords of the lowlands chose a king of the house of Oltris, who set his hall on the rise above the ford, and the Court of Pleas has kept its rolls there from the kingdom's founding. The brick walls were raised after the occupation, and the town has since outgrown them along the river. From about 525 AF the kings and lords of Lyenrik have contested the High Kingship of Tarvénia, and Torvaleth has been the seat of that claim at every election since.
 
 ## See Also {#see-also}
 

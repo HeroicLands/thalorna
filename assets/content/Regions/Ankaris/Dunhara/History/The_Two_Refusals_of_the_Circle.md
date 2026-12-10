@@ -3,7 +3,7 @@ shortcode: circlrefusl
 name: {full: The Two Refusals of the Circle}
 type: lore
 subType: history
-description: "Twice the Warrior's Circle at the Stone of Ranaz was petitioned to ride against a Dunhari tribe, about 575 AF against a sheikh who killed guests who had eaten his salt and about 665 against a tribe that fouled a shared well, and twice it refused under the Old Promise; the first tribe became a vassal of the Tellumi and the second was swallowed by its neighbors within a generation."
+description: "Twice the Warrior's Circle at the Stone of Ranaz was petitioned to ride against a Dunhari tribe, about 495 AF against a sheikh who killed guests who had eaten his salt and about 585 against a tribe that fouled a shared well, and twice it refused under the Old Promise; the first tribe became a vassal of the Tellumi and the second was swallowed by its neighbors within a generation."
 tags: [history, dunhara]
 data:
   culture: dunhariclt
@@ -64,7 +64,7 @@ The [[affiliation-wrrscrcldnhrtrbs|Warrior's Circle]] exists to keep one oath, t
 
 ## The Guest-Killer
 
-About 575 AF a sheikh of one of the northern tribes killed guests in his own tents after they had eaten his salt. Salt is the first law of the desert, and every tribe that heard of it wanted the tribe punished. The tribes of the northern circuits brought the case to the [[place-stoneofranaz|Stone of Ranaz]] at the next season-turn and asked the Circle to ride.
+About 495 AF a sheikh of one of the northern tribes killed guests in his own tents after they had eaten his salt. Salt is the first law of the desert, and every tribe that heard of it wanted the tribe punished. The tribes of the northern circuits brought the case to the [[place-stoneofranaz|Stone of Ranaz]] at the next season-turn and asked the Circle to ride.
 
 That year [[lore-sowidesclt|Sovidur]] raiders were at the northern wells, as they are most years. The Circle ruled that an outside enemy walked the land while they were there, and that the Promise therefore held: no Dunhari blade against a Dunhari, whatever he had done. It refused the petition.
 
@@ -72,7 +72,7 @@ The tribe was punished all the same. No well received it and no tribe would sell
 
 ## The Fouled Well
 
-About 665 tribes of the central circuits brought a second case. A tribe whose men had quarreled with theirs over grazing had fouled a well they all shared, against the [Laws of the Well]{.name data-type="lore/law"} that even blood enemies keep. The petitioners asked the Circle to ride against it.
+About 585 tribes of the central circuits brought a second case. A tribe whose men had quarreled with theirs over grazing had fouled a well they all shared, against the [Laws of the Well]{.name data-type="lore/law"} that even blood enemies keep. The petitioners asked the Circle to ride against it.
 
 The Circle had its own precedent to go by. Sovidur raiders and contested wells held the north, an outside enemy walked the land, and the Circle refused again in the words of its first ruling. The petitioners took the matter into their own feuds. Within a generation the fouling tribe's wells and herds had been divided among its neighbors, its households had married into theirs, and its name was recited only as a lineage inside other tribes' genealogies. This is the Circle's account of the second refusal; the poets tell it differently.
 

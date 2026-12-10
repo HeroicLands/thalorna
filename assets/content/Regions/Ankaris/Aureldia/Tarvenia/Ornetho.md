@@ -51,7 +51,7 @@ The city's faith keeps a soldier's shape. [[lore-ardavondty|Árdavon]] of gates 
 
 ## History {#history}
 
-The Empire built Ornetho after it took the lowlands about 140 AF ([[lore-lowlandstaken|The Lowlands Taken]]), and it was the garrison city of the occupied march for four centuries, the seat from which the Empire governed Lyenrik and watched the mountains. When the lowlands stopped paying and the garrisons were driven out ([[lore-tarvfallsawy|Tarvénia Falls Away]]), the new kings of Lyenrik took the city whole, kept the legions' rule of twelve at its gates and turned every tower of the chain but the north gate's to face the coast. The castellancy has gone to a son or a brother of the king since the kingdom was founded.
+The Empire built Ornetho after it took the lowlands about 60 AF ([[lore-lowlandstaken|The Lowlands Taken]]), and it was the garrison city of the occupied march for four centuries, the seat from which the Empire governed Lyenrik and watched the mountains. When the lowlands stopped paying and the garrisons were driven out ([[lore-tarvfallsawy|Tarvénia Falls Away]]), the new kings of Lyenrik took the city whole, kept the legions' rule of twelve at its gates and turned every tower of the chain but the north gate's to face the coast. The castellancy has gone to a son or a brother of the king since the kingdom was founded.
 
 ## See Also {#see-also}
 

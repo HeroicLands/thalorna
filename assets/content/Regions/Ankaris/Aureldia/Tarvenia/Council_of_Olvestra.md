@@ -67,7 +67,7 @@ The imperial treasury, [[affiliation-tarmex|the Tarmeks]], has suspended one of 
 
 ## History {#history}
 
-About 421 AF, when the Edicts of Arzanas closed the western wars, Árdavon's priesthood chartered [[affiliation-ordrsldwrd|the Order of the Sealed Word]] at Ólvestra, and the order has kept its mother-house and its master register there since ([[lore-sealedwordfnd|The Founding of the Sealed Word]]). The city's charter is a High King's, so it is no older than the High Kingship, which the lords elected about 540 AF to drive the imperial garrisons out of the lowlands ([[lore-tarvfallsawy|Tarvénia Falls Away]]). Like Valthari's, it has been renewed by each High King in turn.
+About 341 AF, when the Edicts of Arzanas closed the western wars, Árdavon's priesthood chartered [[affiliation-ordrsldwrd|the Order of the Sealed Word]] at Ólvestra, and the order has kept its mother-house and its master register there since ([[lore-sealedwordfnd|The Founding of the Sealed Word]]). The city's charter is a High King's, so it is no older than the High Kingship, which the lords elected about 460 AF to drive the imperial garrisons out of the lowlands ([[lore-tarvfallsawy|Tarvénia Falls Away]]). Like Valthari's, it has been renewed by each High King in turn.
 
 Seven years ago the Ólvestran Marendos of the Sealed Word died three days before he was to issue a writ against a baron of the hills. The death was ruled natural, and the city has not stopped talking about it. The suspension of one of its great houses by [[affiliation-tarmex|the Tarmeks]] is the council's present trouble.
 

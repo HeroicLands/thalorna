@@ -3,7 +3,7 @@ shortcode: vahrundenun
 name: {full: The Denunciation of Vahrun Marzuvan}
 type: lore
 subType: history
-description: "About 690 AF the storm-walker Vahrun Marzuvan, who had taken the title Master of the Tower for himself on the Pale Floor, claimed to be a vessel of Bazhrámish without the gathered elders' assent, and the storm cults' Council of Elders at the Stone of Ranaz denounced him; the Lightning-Marked say he climbed into a storm at the Tower soon after and was gone by morning."
+description: "About 610 AF the storm-walker Vahrun Marzuvan, who had taken the title Master of the Tower for himself on the Pale Floor, claimed to be a vessel of Bazhrámish without the gathered elders' assent, and the storm cults' Council of Elders at the Stone of Ranaz denounced him; the Lightning-Marked say he climbed into a storm at the Tower soon after and was gone by morning."
 tags: [history, dunhara]
 data:
   culture: dunhariclt
@@ -54,13 +54,13 @@ The [[affiliation-strmcltsbzhrms|Storm Cults of Bazhrámish]] are five lineages 
 
 ## The Master of the Tower
 
-[[being-vhrnmrzvn|Vahrun Marzuvan]] was a storm-walker of the _ghuzmogar_ and a ruzhogar in his own lineage. In the years before about 690 AF he gathered the cults' youngest and boldest on the [[place-palefloor|Pale Floor]] and taught them to call the lightning down on purpose, to the iron spike at the summit of the [[place-twrlghtnmrkd|Tower of the Lightning-Marked]], and to read what he held to be the god's mood from where it fell. He called himself the _Master of the Tower_. No body conferred the title, and the lineages have no office of that name.
+[[being-vhrnmrzvn|Vahrun Marzuvan]] was a storm-walker of the _ghuzmogar_ and a ruzhogar in his own lineage. In the years before about 610 AF he gathered the cults' youngest and boldest on the [[place-palefloor|Pale Floor]] and taught them to call the lightning down on purpose, to the iron spike at the summit of the [[place-twrlghtnmrkd|Tower of the Lightning-Marked]], and to read what he held to be the god's mood from where it fell. He called himself the _Master of the Tower_. No body conferred the title, and the lineages have no office of that name.
 
 Then he claimed to be a vessel of [[lore-bazhramisdty|Bazhrámish]], one in whom the storm god speaks. A vessel is recognized only by the assent of the gathered elders of all five lineages, and the recognition binds every one of them. Vahrun did not ask for it.
 
 ## Before the Council
 
-About 690 the [Council of Elders]{.name data-type="affiliation/governmental"} sat at the [[place-stoneofranaz|Stone of Ranaz]] at a season-turn, with the lineages gathered and the [[affiliation-wrrscrcldnhrtrbs|Warrior's Circle]] meeting on the same days. It gave him no assent. It denounced him, and the iron torc that a recognized vessel wears at the throat was never given to him. He wore a crown of iron he had forged himself in its place ([[miscgear-crwnvahrun|The Iron Crown of Vahrun Marzuvan]]).
+About 610 the [Council of Elders]{.name data-type="affiliation/governmental"} sat at the [[place-stoneofranaz|Stone of Ranaz]] at a season-turn, with the lineages gathered and the [[affiliation-wrrscrcldnhrtrbs|Warrior's Circle]] meeting on the same days. It gave him no assent. It denounced him, and the iron torc that a recognized vessel wears at the throat was never given to him. He wore a crown of iron he had forged himself in its place ([[miscgear-crwnvahrun|The Iron Crown of Vahrun Marzuvan]]).
 
 ## Into the Storm
 

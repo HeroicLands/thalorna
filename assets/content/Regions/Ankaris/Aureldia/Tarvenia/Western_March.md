@@ -17,7 +17,7 @@ data:
 
 ## Overview {#overview}
 
-The Western March is [[place-tarvenirgn|Tarvénia]]'s side of its frontier with [[place-provenzrgn|Provénzia]]: the high valleys under the western arm of the [[place-toravarrange|Toravar Range]], where the passes go over into [[place-talothe|the Talote]], Provénzia's eastern march. Its barons have fought the same quarrel with the border families on the far side of the passes since about 556 AF, when [Mórezan]{.name data-type="being/npc"}, the second High King, took a host down the pass ([[lore-malnebris|The First Great Raid]]). The March calls that quarrel [[lore-summerwar|The Summer War]]. It has a season, because the passes close: the hosts go down when the snow clears and come home when it returns.
+The Western March is [[place-tarvenirgn|Tarvénia]]'s side of its frontier with [[place-provenzrgn|Provénzia]]: the high valleys under the western arm of the [[place-toravarrange|Toravar Range]], where the passes go over into [[place-talothe|the Talote]], Provénzia's eastern march. Its barons have fought the same quarrel with the border families on the far side of the passes since about 476 AF, when [Mórezan]{.name data-type="being/npc"}, the second High King, took a host down the pass ([[lore-malnebris|The First Great Raid]]). The March calls that quarrel [[lore-summerwar|The Summer War]]. It has a season, because the passes close: the hosts go down when the snow clears and come home when it returns.
 
 ## The Land {#the-land}
 
@@ -63,7 +63,7 @@ The dead of the first raid still lie on the road below Grumagando. A Tarvenan ho
 
 ## History {#history}
 
-The war began with Mórezan's raid about 556 AF ([[lore-malnebris|The First Great Raid]]). Tarvénian hosts pressed the march while the province fought its _therkos_ from about 609 to 618 ([[lore-charterwar|The War of the Charter]]), and in 654 a host went through [[place-ceravelvale|Keravel Vale]] unopposed ([[lore-warprinces|The War of the Princes]]), after which Provénzia raised Durvalis to hold the road. [[lore-summerwar|The Summer War]] tells the quarrel from the March's side.
+The war began with Mórezan's raid about 476 AF ([[lore-malnebris|The First Great Raid]]). Tarvénian hosts pressed the march while the province fought its _therkos_ from about 529 to 538 ([[lore-charterwar|The War of the Charter]]), and in 574 a host went through [[place-ceravelvale|Keravel Vale]] unopposed ([[lore-warprinces|The War of the Princes]]), after which Provénzia raised Durvalis to hold the road. [[lore-summerwar|The Summer War]] tells the quarrel from the March's side.
 
 ## See Also {#see-also}
 

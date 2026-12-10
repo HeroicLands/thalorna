@@ -3,7 +3,7 @@ shortcode: sealedwordfnd
 name: {full: The Founding of the Sealed Word, en: [The Chartering at Ólvestra]}
 type: lore
 subType: history
-description: "About 421 AF, when the Edicts of Arzanas closed the western wars, Árdavon's priesthood chartered a sworn order at Ólvestra to ride to broken oaths, hear them and compel the remedy."
+description: "About 341 AF, when the Edicts of Arzanas closed the western wars, Árdavon's priesthood chartered a sworn order at Ólvestra to ride to broken oaths, hear them and compel the remedy."
 tags: [history]
 data:
   packFolder: tarvenia
@@ -60,7 +60,7 @@ The first entry in the master register at [[place-olvestria|Ólvestra]] is a bou
 
 ## The Gap
 
-For three centuries the legions had kept the peace between the crowns of [[place-aureldirgn|Aureldia]], in the sense that no crown could break an oath with another without the [[affiliation-vylarinmpr|Empire]] noticing. The Edicts of Arzanas closed the western wars about 418 AF ([[lore-arzanasedict|The Edicts of Arzanas]]), and with them closed the Empire's willingness to be the court of last appeal. Oaths sworn between lords, between cities and between crowns were now guaranteed by nothing except the swearer's honor.
+For three centuries the legions had kept the peace between the crowns of [[place-aureldirgn|Aureldia]], in the sense that no crown could break an oath with another without the [[affiliation-vylarinmpr|Empire]] noticing. The Edicts of Arzanas closed the western wars about 338 AF ([[lore-arzanasedict|The Edicts of Arzanas]]), and with them closed the Empire's willingness to be the court of last appeal. Oaths sworn between lords, between cities and between crowns were now guaranteed by nothing except the swearer's honor.
 
 ## The Charter
 

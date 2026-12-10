@@ -197,7 +197,7 @@ The Kingdom of Lyenrik holds the land of [[place-leonrik|Lyenrik]]. Its rich far
 
 ## Character
 
-Lyenrik has the most conventional feudal structure of any Tarvenan region. Its lords hold their lands from the king, who in turn owes nominal allegiance to the High King of [[affiliation-kingdmtrvn|Tarvénia]]. In practice, Liénriki nobles are among the most politically active in the kingdom—their wealth gives them ambitions that the mountain lords of [[affiliation-kngdmstrth|Asturath]] and the shipmasters of [[affiliation-kngdmglvrn|Galvaren]] cannot easily match. Liénriki lords have contested the High Kingship more often than anyone, and several have worn the crown; the first, [Estaril]{.name data-type="being/npc"}, held it from about 605 AF, while [[place-provenzrgn|Provénzia]] fought its _therkos_ (governor) and the Tarvénian hosts pressed west.
+Lyenrik has the most conventional feudal structure of any Tarvenan region. Its lords hold their lands from the king, who in turn owes nominal allegiance to the High King of [[affiliation-kingdmtrvn|Tarvénia]]. In practice, Liénriki nobles are among the most politically active in the kingdom—their wealth gives them ambitions that the mountain lords of [[affiliation-kngdmstrth|Asturath]] and the shipmasters of [[affiliation-kngdmglvrn|Galvaren]] cannot easily match. Liénriki lords have contested the High Kingship more often than anyone, and several have worn the crown; the first, [Estaril]{.name data-type="being/npc"}, held it from about 525 AF, while [[place-provenzrgn|Provénzia]] fought its _therkos_ (governor) and the Tarvénian hosts pressed west.
 
 Lyenrik bore the brunt of Vilérian occupation during the imperial era ([[lore-lowlandstaken|The Lowlands Taken]]), and its architecture reflects this: fortified manor houses, walled towns, and a network of watchtowers that served as an early-warning system against risings and, once the garrisons were driven out, were turned to face the coast ([[lore-tarvfallsawy|Tarvénia Falls Away]]). The families who keep the towers charge for the light. The occupation left a lasting mark on Liénriki culture. The kingdom's administrative traditions are more sophisticated than those of its neighbors, its legal codes more formalized, and its nobility more conscious of lineage and precedence—all legacies of Vilérian influence.
 
@@ -231,17 +231,17 @@ The Kingdom of Lyenrik uses the [[lore-vylrncrncy|Vilérian currency]] (Solden /
 
 ## History {#history}
 
-### The Occupation (about 140 to 538 AF)
+### The Occupation (about 60 to 458 AF)
 
-About 140 AF the legions of the [[affiliation-vylarinmpr|Vilérian Empire]] took the central lowlands and held Lyenrik as an occupied march ([[lore-lowlandstaken|The Lowlands Taken]]). The lords were watched from a chain of watchtowers and walled towns rather than dispossessed. They built fortified manors, learned the Empire's law in its courts, and took from it a precedence that the Roll of Houses still keeps. Some took the Empire's offices and some refused them, and which houses did which is still disputed. The legion lost in [[lore-horngorgebtl|the Horn Gorge]] about 143 AF stopped the Empire at the foot of the mountains.
+About 60 AF the legions of the [[affiliation-vylarinmpr|Vilérian Empire]] took the central lowlands and held Lyenrik as an occupied march ([[lore-lowlandstaken|The Lowlands Taken]]). The lords were watched from a chain of watchtowers and walled towns rather than dispossessed. They built fortified manors, learned the Empire's law in its courts, and took from it a precedence that the Roll of Houses still keeps. Some took the Empire's offices and some refused them, and which houses did which is still disputed. The legion lost in [[lore-horngorgebtl|the Horn Gorge]] about 63 AF stopped the Empire at the foot of the mountains.
 
-### The Falling Away (about 538 to 545 AF)
+### The Falling Away (about 458 to 465 AF)
 
-From about 538 AF, with the legions drawn north, the lowlands stopped paying the Empire. The mountain lords elected a High King at Lezkora to drive the garrisons out, and the Liénriki turned the Empire's watchtowers from the highlands to the coast ([[lore-tarvfallsawy|Tarvénia Falls Away]]). The kingdom of Lyenrik was founded in these years, and the house of Oltris has held its crown since.
+From about 458 AF, with the legions drawn north, the lowlands stopped paying the Empire. The mountain lords elected a High King at Lezkora to drive the garrisons out, and the Liénriki turned the Empire's watchtowers from the highlands to the coast ([[lore-tarvfallsawy|Tarvénia Falls Away]]). The kingdom of Lyenrik was founded in these years, and the house of Oltris has held its crown since.
 
-### The Contested Crown (from about 605 AF)
+### The Contested Crown (from about 525 AF)
 
-[Estaril]{.name data-type="being/npc"} of Lyenrik held the High Kingship from about 605 AF, the first of several Liénriki High Kings, and the lords of Lyenrik have contested the crown at every election since. The High King has still most often been an Astúrathi lord, and the present one is.
+[Estaril]{.name data-type="being/npc"} of Lyenrik held the High Kingship from about 525 AF, the first of several Liénriki High Kings, and the lords of Lyenrik have contested the crown at every election since. The High King has still most often been an Astúrathi lord, and the present one is.
 
 ## See Also {#see-also}
 

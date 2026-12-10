@@ -25,9 +25,9 @@ Tahrodan is the toll fortress at the crossroads of the caravan roads and the lar
 
 ## History {#history}
 
-The crossroads had an oasis and a caravanserai before it had a fortress. The Kingdom's first walls faced the desert edge and the shore, and in 315 [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came across the desert from the Vedyaran march and reached them from the east, the side nobody had built them to face. The host broke up at the walls when its orghun died. The Shebarader of the time raised the citadel over the meeting of the roads and walled the town around it, every wall facing a road, and set a toll-house inside its gate ([[lore-amradfndng|The Founding of Amradad]]).
+The crossroads had an oasis and a caravanserai before it had a fortress. The Kingdom's first walls faced the desert edge and the shore, and in 235 [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came across the desert from the Vedyaran march and reached them from the east, the side nobody had built them to face. The host broke up at the walls when its orghun died. The Shebarader of the time raised the citadel over the meeting of the roads and walled the town around it, every wall facing a road, and set a toll-house inside its gate ([[lore-amradfndng|The Founding of Amradad]]).
 
-The toll made the town. About 325 the [[affiliation-bhumipal|Bhumipal]] swore their first treaty with the Kingdom and began the forts of [[place-marchroad|the March Road]] ([[lore-bhmplraise|the Raising of Bhumipal]]), and the wagons of that road have come to Tahrodan since. The town grew into the largest city of the realm on the silver taken at its gate and on the grain that silver buys, and the fire-temples gathered estates in the oases around it whose endowments let a load under a temple's seal pass the gate untaxed.
+The toll made the town. About 245 the [[affiliation-bhumipal|Bhumipal]] swore their first treaty with the Kingdom and began the forts of [[place-marchroad|the March Road]] ([[lore-bhmplraise|the Raising of Bhumipal]]), and the wagons of that road have come to Tahrodan since. The town grew into the largest city of the realm on the silver taken at its gate and on the grain that silver buys, and the fire-temples gathered estates in the oases around it whose endowments let a load under a temple's seal pass the gate untaxed.
 
 ## Current Situation {#present}
 

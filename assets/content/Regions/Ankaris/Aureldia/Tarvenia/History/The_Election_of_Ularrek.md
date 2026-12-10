@@ -3,7 +3,7 @@ shortcode: ularrekelect
 name: {full: The Election of Ularrek, en: [The Blocking Election]}
 type: lore
 subType: history
-description: "About 709 AF the lords of Tarvénia met in the High Hall at Lezkora and, because each of the greater candidates could block the others, elected Ularrek Garrundeta, an old lord of Asturath's high valleys, High King; his reign is the present one."
+description: "About 629 AF the lords of Tarvénia met in the High Hall at Lezkora and, because each of the greater candidates could block the others, elected Ularrek Garrundeta, an old lord of Asturath's high valleys, High King; his reign is the present one."
 tags: [history]
 data:
   packFolder: tarvenia
@@ -53,7 +53,7 @@ data:
       unresolved: [how many voices were bought on the last morning, and by whom]
 ---
 
-In [[affiliation-kingdmtrvn|Tarvénia]] the present reign began with a deadlock. About 709 AF the hearth of [[place-lezkorahall|the High Hall]] went out, the crown's heralds rode to the lords, and the lords of the three kingdoms climbed to [[place-lezkora|Lezkora]] to elect a High King.
+In [[affiliation-kingdmtrvn|Tarvénia]] the present reign began with a deadlock. About 629 AF the hearth of [[place-lezkorahall|the High Hall]] went out, the crown's heralds rode to the lords, and the lords of the three kingdoms climbed to [[place-lezkora|Lezkora]] to elect a High King.
 
 ## The Deadlock
 

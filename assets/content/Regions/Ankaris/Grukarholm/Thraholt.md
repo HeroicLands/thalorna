@@ -27,7 +27,7 @@ The tribe is a few dozen gathered round a spawner that woke here when a faction 
 
 ## Layers {#history}
 
-A Grukar tribe woke a nest in this thicket about 532 AF and took three Varokh villages in a winter. In 536 the Skathwald villages came in over the ice and burned the nest with its spawner in it ([[lore-grimakburning|The Burning at Grimak]]). The thicket grew back as thorn over the stumps, and nothing sings in it. The tribe at its edge is new, and nobody in Skathwald can say whether the place drew it or whether it found unclaimed ground there, as the first one did.
+A Grukar tribe woke a nest in this thicket about 452 AF and took three Varokh villages in a winter. In 456 the Skathwald villages came in over the ice and burned the nest with its spawner in it ([[lore-grimakburning|The Burning at Grimak]]). The thicket grew back as thorn over the stumps, and nothing sings in it. The tribe at its edge is new, and nobody in Skathwald can say whether the place drew it or whether it found unclaimed ground there, as the first one did.
 
 ## What Is There Now {#present}
 

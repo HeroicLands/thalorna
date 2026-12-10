@@ -38,7 +38,7 @@ The Dunhara Region is the great southern desert of the [[place-ankrscntnnt|Ankar
 
 About three million people live in it. Some two million are Amradi, subjects of the Shebarader, and most of them live in the oasis villages, along the wadis and in the herders' camps of the dry pasture around its towns and two cities: [[place-shebarakhend|Shebarakhend]], the seat of the court, and [[place-tahrodan|Tahrodan]], the toll fortress at the crossroads. About a million belong to the tribes.
 
-The two halves share one blood, one faith and one tongue, and they live off each other. The caravan roads of the interior cross the tribes' country, pay their toll at Tahrodan and come down to the sea at [[place-valmakhend|Valmakhend]], and the Kingdom buys the tribes' herds and escorts with grain and iron. The Shebarader claims authority over every Dunhari people, and the tribes have never granted it. A sovereign kingdom beside independent tribes is the arrangement both live by, and it has held since the Kingdom was founded about 220 AF.
+The two halves share one blood, one faith and one tongue, and they live off each other. The caravan roads of the interior cross the tribes' country, pay their toll at Tahrodan and come down to the sea at [[place-valmakhend|Valmakhend]], and the Kingdom buys the tribes' herds and escorts with grain and iron. The Shebarader claims authority over every Dunhari people, and the tribes have never granted it. A sovereign kingdom beside independent tribes is the arrangement both live by, and it has held since the Kingdom was founded about 140 AF.
 
 ## Geography {#the-land}
 
@@ -120,7 +120,7 @@ Amradad taxes the caravans that pass through its cities and spends the revenue o
 : the people, their customs and what they owe
 
 [[lore-hstrydunhara|The History of Dunhara]]
-: the land's history, from the founding of Amradad to the stalled councils of 720
+: the land's history, from the founding of Amradad to the stalled councils of 640
 
 [[affiliation-strmcltsbzhrms|Storm Cults of Bazhrámish]]
 : the storm-readers who travel with the tribes

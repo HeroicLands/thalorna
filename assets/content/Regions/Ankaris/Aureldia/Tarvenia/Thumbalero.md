@@ -69,7 +69,7 @@ This spring more pilgrims than usual are on the path, and they are not the usual
 
 ## History {#history}
 
-The path is older than the mule road over the plateau's shoulder, and older than anything written about Lezkora. The priests of the fire say pilgrims walked it before the Empire came west, and the houses' account is that it was the only way up to the fire for anyone who did not belong to the plateau. About 143 AF the legion that came up toward Lezkora died in the gorge below the traverse ([[lore-horngorgebtl|The Battle of the Horn Gorge]]), and the Astúrathi raised their cairn at its upper end, below the ledge. Ithrakemtho was raised on the shoulder at the end of the traverse in the generations after the battle, and Hrethumba at the ford later still. The path has had two houses since, and the faith has kept both open in every year of which the houses keep a record.
+The path is older than the mule road over the plateau's shoulder, and older than anything written about Lezkora. The priests of the fire say pilgrims walked it before the Empire came west, and the houses' account is that it was the only way up to the fire for anyone who did not belong to the plateau. About 63 AF the legion that came up toward Lezkora died in the gorge below the traverse ([[lore-horngorgebtl|The Battle of the Horn Gorge]]), and the Astúrathi raised their cairn at its upper end, below the ledge. Ithrakemtho was raised on the shoulder at the end of the traverse in the generations after the battle, and Hrethumba at the ford later still. The path has had two houses since, and the faith has kept both open in every year of which the houses keep a record.
 
 ## Hooks {#hooks}
 

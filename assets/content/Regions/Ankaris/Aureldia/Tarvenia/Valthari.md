@@ -70,7 +70,7 @@ The inns of the quay streets are many, loud and cheap, and full of seamen and me
 
 ## History {#history}
 
-The legions took the southern coast about 140 AF and made Valthari an imperial port, and its harbor and its crowd of tongues became its fortune ([[lore-lowlandstaken|The Lowlands Taken]]). The harbor pidgin of the whole inner sea took its first fixed form on its quays. When the lowlands fell away from the Empire, about 538 to 545, the first High King of [[affiliation-kingdmtrvn|Tarvénia]] had no silver to pay the lords who had elected him and sold the port a charter of self-government for a yearly tribute ([[lore-tarvfallsawy|Tarvénia Falls Away]]). The Konsezarath has governed it under that charter ever since.
+The legions took the southern coast about 60 AF and made Valthari an imperial port, and its harbor and its crowd of tongues became its fortune ([[lore-lowlandstaken|The Lowlands Taken]]). The harbor pidgin of the whole inner sea took its first fixed form on its quays. When the lowlands fell away from the Empire, about 458 to 465, the first High King of [[affiliation-kingdmtrvn|Tarvénia]] had no silver to pay the lords who had elected him and sold the port a charter of self-government for a yearly tribute ([[lore-tarvfallsawy|Tarvénia Falls Away]]). The Konsezarath has governed it under that charter ever since.
 
 ## Hooks {#hooks}
 

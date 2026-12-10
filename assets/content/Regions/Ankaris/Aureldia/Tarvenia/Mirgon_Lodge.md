@@ -61,9 +61,9 @@ The way up from Kemthoza's valley is the herders' path, a day's climb through be
 
 ## History {#history}
 
-The Mirindi's Tradition Keepers hold the clan's line back to the people who came over the eastern pass in the snow ([[lore-nelgancross|The Crossing of Nelgan]]), and they say the clan has wintered in this fold for as long as the line is kept. The barons' valleys below are younger than the lodge. Since about 556 AF the March's hosts have gone down Grumagando every season the snow allows ([[lore-summerwar|The Summer War]]), and the clan has watched them go from the ridge.
+The Mirindi's Tradition Keepers hold the clan's line back to the people who came over the eastern pass in the snow ([[lore-nelgancross|The Crossing of Nelgan]]), and they say the clan has wintered in this fold for as long as the line is kept. The barons' valleys below are younger than the lodge. Since about 476 AF the March's hosts have gone down Grumagando every season the snow allows ([[lore-summerwar|The Summer War]]), and the clan has watched them go from the ridge.
 
-The clan has had one mountain-war in living memory. In the autumn of 694 a baron of the March sent loggers past the cairn into the fir wood under the grove, the young men burned the loggers' camp, and the baron's valley and the clan fought through one autumn on the slopes between. The crown of [[affiliation-kingdmtrvn|Tarvénia]] settled it before the snow through Élavendri intermediaries, as it settles every such war, and the cairn was restacked where it had stood.
+The clan has had one mountain-war in living memory. In the autumn of 614 a baron of the March sent loggers past the cairn into the fir wood under the grove, the young men burned the loggers' camp, and the baron's valley and the clan fought through one autumn on the slopes between. The crown of [[affiliation-kingdmtrvn|Tarvénia]] settled it before the snow through Élavendri intermediaries, as it settles every such war, and the cairn was restacked where it had stood.
 
 ## Hooks {#hooks}
 

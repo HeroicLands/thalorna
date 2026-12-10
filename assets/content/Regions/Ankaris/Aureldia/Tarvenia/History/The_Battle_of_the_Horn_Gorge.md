@@ -3,7 +3,7 @@ shortcode: horngorgebtl
 name: {full: The Battle of the Horn Gorge, en: [The Fourth Expedition]}
 type: lore
 subType: history
-description: "About 143 AF the fourth Vilérian expedition into Asturath, the worst under the Orzas Zoranthos, was let into the gorge below the plateau of Lezkora by the mountain lord Tórsaro, who closed both ends, and the legion died there in two days."
+description: "About 63 AF the fourth Vilérian expedition into Asturath, the worst under the Orzas Zoranthos, was let into the gorge below the plateau of Lezkora by the mountain lord Tórsaro, who closed both ends, and the legion died there in two days."
 tags: [history]
 data:
   packFolder: tarvenia
@@ -62,7 +62,7 @@ The shepherds of [[place-asturath|Asturath]] do not drive their flocks through t
 
 ## The Fourth Expedition
 
-The legions had taken the lowlands ([[lore-lowlandstaken|The Lowlands Taken]]) and they wanted the mountains above them. Three expeditions had gone into the ranges of Asturath and come out again with nothing. The fourth went up in the reign of the Orzas [Zoranthos]{.name data-type="being/npc"} about 143 AF, under his _felzos_ (legate), with the intention of climbing to the plateau of Lezkora and putting a garrison on it.
+The legions had taken the lowlands ([[lore-lowlandstaken|The Lowlands Taken]]) and they wanted the mountains above them. Three expeditions had gone into the ranges of Asturath and come out again with nothing. The fourth went up in the reign of the Orzas [Zoranthos]{.name data-type="being/npc"} about 63 AF, under his _felzos_ (legate), with the intention of climbing to the plateau of Lezkora and putting a garrison on it.
 
 ## The Gorge
 

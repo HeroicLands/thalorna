@@ -46,11 +46,11 @@ The two courts are courteous to each other. The arrangement is old, the High Kin
 
 ## The Defense
 
-The plateau has never been taken, and the city's whole defense is the cliff and the gate. A Vilérian legion that climbed toward it about 143 AF died in the gorge below before it reached the road ([[lore-horngorgebtl|The Battle of the Horn Gorge]]). The Astúrathi say the plateau has stores for a year's siege, and nobody has tested the claim.
+The plateau has never been taken, and the city's whole defense is the cliff and the gate. A Vilérian legion that climbed toward it about 63 AF died in the gorge below before it reached the road ([[lore-horngorgebtl|The Battle of the Horn Gorge]]). The Astúrathi say the plateau has stores for a year's siege, and nobody has tested the claim.
 
 ## History {#history}
 
-Lezkora is older than anything written about it, and its name is a word of the old mountain speech. The kings of Asturath held it through the occupation, when the legions took the lowlands and left the mountains alone after the [[lore-horngorgebtl|Battle of the Horn Gorge]] about 143 AF. About 540 AF the mountain lords met here to elect [Garvaneth]{.name data-type="being/npc"} of Asturath the first High King ([[lore-tarvfallsawy|Tarvénia Falls Away]]), and every High King since has been elected in [[place-lezkorahall|the High Hall]] on the plateau's lip. The crown has gone to the lords of Lyenrik several times since about 605 AF, and each of those kings lived at Lezkora as the guest of Asturath. The present High King, Ularrek Garrundeta, is an Astúrathi lord who is not Asturath's king, and the city has held two courts since his election.
+Lezkora is older than anything written about it, and its name is a word of the old mountain speech. The kings of Asturath held it through the occupation, when the legions took the lowlands and left the mountains alone after the [[lore-horngorgebtl|Battle of the Horn Gorge]] about 63 AF. About 460 AF the mountain lords met here to elect [Garvaneth]{.name data-type="being/npc"} of Asturath the first High King ([[lore-tarvfallsawy|Tarvénia Falls Away]]), and every High King since has been elected in [[place-lezkorahall|the High Hall]] on the plateau's lip. The crown has gone to the lords of Lyenrik several times since about 525 AF, and each of those kings lived at Lezkora as the guest of Asturath. The present High King, Ularrek Garrundeta, is an Astúrathi lord who is not Asturath's king, and the city has held two courts since his election.
 
 ## Hooks {#hooks}
 

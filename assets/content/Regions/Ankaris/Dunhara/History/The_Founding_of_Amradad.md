@@ -3,7 +3,7 @@ shortcode: amradfndng
 name: {full: The Founding of Amradad}
 type: lore
 subType: history
-description: "About 220 AF a confederation of the northern circuits settled for good at the great oases behind the Vilérian shore, walled the water and built in stone, and its war-leader became the first Shebarader of the Kingdom of Amradad; after the Storm of the Hundred Banners reached its walls in 315, the Kingdom raised Tahrodan to face every road."
+description: "About 140 AF a confederation of the northern circuits settled for good at the great oases behind the Vilérian shore, walled the water and built in stone, and its war-leader became the first Shebarader of the Kingdom of Amradad; after the Storm of the Hundred Banners reached its walls in 235, the Kingdom raised Tahrodan to face every road."
 tags: [history, dunhara]
 data:
   culture: dunhariclt
@@ -65,19 +65,19 @@ data:
       who: [{ref: affiliation-kngdmmrdd, role: actor}]
 ---
 
-The Kingdom of Amradad dates itself from the season a confederation of the northern circuits stopped walking. **The Founding of Amradad**, about 220 AF, made the one settled realm of the [[place-dunharargn|Dunhara]], and the Storm that reached its walls a century later fixed where the Kingdom keeps its strength.
+The Kingdom of Amradad dates itself from the season a confederation of the northern circuits stopped walking. **The Founding of Amradad**, about 140 AF, made the one settled realm of the [[place-dunharargn|Dunhara]], and the Storm that reached its walls a century later fixed where the Kingdom keeps its strength.
 
 ## The Confederation at the Oases
 
-The great oases behind the [[place-vylarianse|Vilérian]] shore are the wettest ground in the desert. A confederation of the northern circuits wintered at them for generations, as other tribes did, and moved on with the grass in spring. About 220 AF it stayed. Its tribes walled the springs, cut stone channels from them to the gardens, and built on the highest ground of the largest oasis a court for their war-leader, who took the title of **Shebarader**. The place became [[place-shebarakhend|Shebarakhend]], the seat of the court.
+The great oases behind the [[place-vylarianse|Vilérian]] shore are the wettest ground in the desert. A confederation of the northern circuits wintered at them for generations, as other tribes did, and moved on with the grass in spring. About 140 AF it stayed. Its tribes walled the springs, cut stone channels from them to the gardens, and built on the highest ground of the largest oasis a court for their war-leader, who took the title of **Shebarader**. The place became [[place-shebarakhend|Shebarakhend]], the seat of the court.
 
 The first Shebarader had led many tribes in war before he settled, and the Amradi say he settled as war-leader of them all. The tribes of the open desert remember the founding differently. Their poets say the confederation walled water that every tribe had drunk from under the [Laws of the Well]{.name data-type="lore/law"}, and that a war-leader chosen for one season named himself king for good. The two accounts agree on what happened and disagree on what it meant, and the arrangement they describe, a sovereign kingdom beside independent tribes, has held since.
 
 ## The Walls That Face Every Road
 
-The Kingdom's first walls were built against raiders of the desert edge, and none faced east. In 315 [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came across the desert from the march of [[place-vedyarargn|Vedyara]] and reached them from that side. It broke up under the walls when its orghun died, and its bands scattered along the Amradi shore ([[lore-easternline|The Eastern Line]]).
+The Kingdom's first walls were built against raiders of the desert edge, and none faced east. In 235 [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came across the desert from the march of [[place-vedyarargn|Vedyara]] and reached them from that side. It broke up under the walls when its orghun died, and its bands scattered along the Amradi shore ([[lore-easternline|The Eastern Line]]).
 
-The Shebarader of the time drew the lesson. At the crossroads where the roads from [[place-byzariargn|Bizaria]], from Vedyara and from the [[place-khzryndsrtrgn|Khazrin]] meet, he raised a citadel and walled [[place-tahrodan|Tahrodan]] around it, with walls facing every road. Every caravan from the interior passed under it on the way to the sea, and the toll taken at its gate became the Kingdom's great revenue. About 325 the new masters of the Vedyaran march, the [[affiliation-bhumipal|Bhumipal]], swore their first treaty with the Kingdom ([[lore-bhmplraise|the Raising of Bhumipal]]), and the caravan road from Vedyara to the sea has run through Tahrodan since.
+The Shebarader of the time drew the lesson. At the crossroads where the roads from [[place-byzariargn|Bizaria]], from Vedyara and from the [[place-khzryndsrtrgn|Khazrin]] meet, he raised a citadel and walled [[place-tahrodan|Tahrodan]] around it, with walls facing every road. Every caravan from the interior passed under it on the way to the sea, and the toll taken at its gate became the Kingdom's great revenue. About 245 the new masters of the Vedyaran march, the [[affiliation-bhumipal|Bhumipal]], swore their first treaty with the Kingdom ([[lore-bhmplraise|the Raising of Bhumipal]]), and the caravan road from Vedyara to the sea has run through Tahrodan since.
 
 ## What It Left {#what-it-left}
 

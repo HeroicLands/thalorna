@@ -67,9 +67,9 @@ The Grukar keep no records, and Grukarholm has no kings, wars of its own or foun
 
 Two events in the country reached the people who write things down.
 
-**The nest at Grimak.** The Varokh of Skathwald keep this account. About 532 AF a tribe budded into the Skathwald forest while the famine of the Three Winters had emptied it of watchers, and took three Varokh villages in one winter. About 536 the villages mustered together for the first time and burned the nest with its spawner in it. What the burning left is a silent thicket and a mound with nobody in it ([[lore-grimakburning|The Burning at Grimak]], [[place-grimak|Grimak]]).
+**The nest at Grimak.** The Varokh of Skathwald keep this account. About 452 AF a tribe budded into the Skathwald forest while the famine of the Three Winters had emptied it of watchers, and took three Varokh villages in one winter. About 456 the villages mustered together for the first time and burned the nest with its spawner in it. What the burning left is a silent thicket and a mound with nobody in it ([[lore-grimakburning|The Burning at Grimak]], [[place-grimak|Grimak]]).
 
-**The horde.** The watch of Targud keeps this account, and calls the thing a horde. From 604 to 614 one tribe from the marsh country, a Sha planning and a Hushk leading, raised a horde of Uk and burned the east of Targud, until the horde broke up in its own quarrels. Which nest raised it is not known; that a single tribe raised it is ([[lore-burningeast|The Burning of the East]]).
+**The horde.** The watch of Targud keeps this account, and calls the thing a horde. From 524 to 534 one tribe from the marsh country, a Sha planning and a Hushk leading, raised a horde of Uk and burned the east of Targud, until the horde broke up in its own quarrels. Which nest raised it is not known; that a single tribe raised it is ([[lore-burningeast|The Burning of the East]]).
 
 ## The Layers Under Them
 

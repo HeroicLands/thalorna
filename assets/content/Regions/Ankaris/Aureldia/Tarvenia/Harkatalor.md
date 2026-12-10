@@ -46,7 +46,7 @@ Alzemo has asked his Keeper of the Roll for a count of every valley's men, at ho
 
 ## History {#history}
 
-The shelter under the north tower is older than anything written about Lezkora, and the castle grew over it. The kings of Asturath held it through the occupation, when the legions took the lowlands and left the mountains alone after [[lore-horngorgebtl|The Battle of the Horn Gorge]] about 143 AF. About 540 AF the mountain lords met on the plateau to elect [Garvaneth]{.name data-type="being/npc"} of Asturath the first High King ([[lore-tarvfallsawy|Tarvénia Falls Away]]), and the High King has kept his court in the High Hall since, in the castle's city. Every king of Asturath since the kingdom's own record begins has waited at the oath stone in the yard for the council's grip, some of them for a day.
+The shelter under the north tower is older than anything written about Lezkora, and the castle grew over it. The kings of Asturath held it through the occupation, when the legions took the lowlands and left the mountains alone after [[lore-horngorgebtl|The Battle of the Horn Gorge]] about 63 AF. About 460 AF the mountain lords met on the plateau to elect [Garvaneth]{.name data-type="being/npc"} of Asturath the first High King ([[lore-tarvfallsawy|Tarvénia Falls Away]]), and the High King has kept his court in the High Hall since, in the castle's city. Every king of Asturath since the kingdom's own record begins has waited at the oath stone in the yard for the council's grip, some of them for a day.
 
 ## Hooks {#hooks}
 
