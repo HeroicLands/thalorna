@@ -34,7 +34,7 @@ Kowu is the seat of the house that stood with Hojujai for the regency in the [[l
 
 ## Current Situation {#present}
 
-In 720 AF Kowu is the gate every bloc wants to hold. [[being-chaiwomuwoj|Muwojai Chaiwo]] is sixty-one and has no grown heir, and each bloc is courting the men who would succeed him: the Strait to learn what crosses the ferry at [Zuju]{.name data-type="place/settlement"}, the loyalists to keep the gate shut, and the independent houses to be admitted without being watched.
+In 640 AF Kowu is the gate every bloc wants to hold. [[being-chaiwomuwoj|Muwojai Chaiwo]] is sixty-one and has no grown heir, and each bloc is courting the men who would succeed him: the Strait to learn what crosses the ferry at [Zuju]{.name data-type="place/settlement"}, the loyalists to keep the gate shut, and the independent houses to be admitted without being watched.
 
 The Emperor's sealed letter to Shuiwojai crosses the domain's ferry on its way to the Strait, and the loyalist garrisons that hold the roads see its courier go by.
 

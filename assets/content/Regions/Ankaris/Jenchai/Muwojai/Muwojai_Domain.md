@@ -124,7 +124,7 @@ The muster is 750 men, and none of them sails. Most of them garrison the roads a
 
 ## Current Situation {#present}
 
-In 720 AF every bloc wants something from the road that Muwojai keeps. [[being-chaiwomuwoj|Muwojai Chaiwo]] is sixty-one and has no grown heir. Whoever succeeds him will hold the gate to the Emperor, and every bloc is courting the candidates in advance: [The Strait]{.name data-type="affiliation"} bloc to learn what passes over the ferry, the loyalists to keep the gate shut, and the independent houses to be admitted without being watched. Chaiwo cannot tell which of his own retainers has been courted.
+In 640 AF every bloc wants something from the road that Muwojai keeps. [[being-chaiwomuwoj|Muwojai Chaiwo]] is sixty-one and has no grown heir. Whoever succeeds him will hold the gate to the Emperor, and every bloc is courting the candidates in advance: [The Strait]{.name data-type="affiliation"} bloc to learn what passes over the ferry, the loyalists to keep the gate shut, and the independent houses to be admitted without being watched. Chaiwo cannot tell which of his own retainers has been courted.
 
 Each bloc's courier meets his toll-keepers at the ferry, and the Emperor's sealed letter to Shuiwojai crosses it on its way to the Strait. While the office of Teng Ja stays unconferred, Henzo's petition is pending and the courier's road matters to every bloc.
 

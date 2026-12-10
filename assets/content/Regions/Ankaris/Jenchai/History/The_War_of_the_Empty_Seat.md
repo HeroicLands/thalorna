@@ -3,7 +3,7 @@ shortcode: empseatwar
 name: {full: The War of the Empty Seat, en: [War of the Empty Seat]}
 type: lore
 subType: history
-description: "From 709 to 712 AF the houses of the Nine Mountains fought over whether a dead Teng Ja's office could pass to a regency, and the peace was bought with the throne: the Emperor abdicated and his eleven-year-old son took his place."
+description: "From 629 to 632 AF the houses of the Nine Mountains fought over whether a dead Teng Ja's office could pass to a regency, and the peace was bought with the throne: the Emperor abdicated and his eleven-year-old son took his place."
 tags: [history, jenchai]
 data:
   culture: jenchaiclt
@@ -154,7 +154,7 @@ data:
       who: [{ref: affiliation-jenchaiempr, role: ruler}]
 ---
 
-The War of the Empty Seat began with a funeral and a question about who might inherit a sword. [[being-henwohojujai|Hojujai Henwo]], the last Teng Ja, died in 709 AF, and the war that followed ran until 712 AF. It is the last time the balance among the Nine Mountains collapsed, and the way it was ended is why the realm has an Emperor who was crowned at eleven and no Teng Ja at his side.
+The War of the Empty Seat began with a funeral and a question about who might inherit a sword. [[being-henwohojujai|Hojujai Henwo]], the last Teng Ja, died in 629 AF, and the war that followed ran until 632 AF. It is the last time the balance among the Nine Mountains collapsed, and the way it was ended is why the realm has an Emperor who was crowned at eleven and no Teng Ja at his side.
 
 ## The Quarrel
 
@@ -170,13 +170,13 @@ Records of the individual fights were not kept, or have not been shared by the h
 
 ## The Peace
 
-The peace was bought with the throne. The Emperor abdicated, took vows and was renamed, as a lord or retainer of the islands does at the end of a long life, and he keeps a household in Lengwou. His son [[being-weilengjnch|Weileng]], eleven years old, was enthroned on Zojai in 712 AF and took the style _Rongleng Tengzhei_. The Emperor of the Nine had been made to step down to pay for his lords' quarrel. The office of Teng Ja, which had started the war, was left unconferred, and the new Emperor has conferred it on nobody since.
+The peace was bought with the throne. The Emperor abdicated, took vows and was renamed, as a lord or retainer of the islands does at the end of a long life, and he keeps a household in Lengwou. His son [[being-weilengjnch|Weileng]], eleven years old, was enthroned on Zojai in 632 AF and took the style _Rongleng Tengzhei_. The Emperor of the Nine had been made to step down to pay for his lords' quarrel. The office of Teng Ja, which had started the war, was left unconferred, and the new Emperor has conferred it on nobody since.
 
 The settlement left both blocs standing. Hojujai kept its mountain under the widow's regency, and the Strait kept its fleet and its silver. Wojai has stood apart from both since.
 
 ## What It Left {#what-it-left}
 
-- **An empty office.** Teng Ja has stood vacant since 709 AF, and the race to fill it, between the loyalists and the Strait, drives the politics of the eight domains ([[lore-hstryjenchai|The History of Jenchai]]).
+- **An empty office.** Teng Ja has stood vacant since 629 AF, and the race to fill it, between the loyalists and the Strait, drives the politics of the eight domains ([[lore-hstryjenchai|The History of Jenchai]]).
 - **A Retired Emperor.** His household in Lengwou is part of the cost the court cannot meet, and the Dawn Rite is kept each year with him watching.
 - **An Emperor crowned young.** Weileng has ruled since he was eleven. The houses now test whether he rules or is ruled.
 - **The sin of the Nine.** The islands hold that the mainland lost the Mandate because its line of emperors broke, and that the lords kept their own line unbroken only by making a Son of Heaven step down to pay for their quarrel, which is the sin the islands name as their own ([[lore-jenchaiscs|The Secession of Jenchai]]).

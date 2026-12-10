@@ -103,7 +103,7 @@ Jenchai's culture is shaped by its Tantsou origins—the caste structures, the w
 
 Jenchai maintains an Emperor—the **Rongleng Tengzhei** ("Son of Heaven of Ten Thousand Dawns")—who claims an unbroken line of descent from the last imperial governor who led the secession. The Emperor performs elaborate seasonal rituals, receives foreign ambassadors in his palace above [[place-lengwou|Lengwou]], and seats the lords' envoys at the rites of the court. His court runs on protocol and precedence.
 
-In practice, the Emperor commands almost nothing. He has no standing army, controls no territory beyond the imperial capital district, and depends on the great lords for his household's upkeep. He is nineteen years old, styled [[being-weilengjnch|Weileng]] in his reign, and was enthroned in 712 AF at eleven, when his father abdicated as the price of the peace that ended the [[lore-empseatwar|War of the Empty Seat]]. The court's real function is as a stage for the lords to compete for prestige and proximity to divine legitimacy—being named Celestial Minister or receiving a court title carries immense social weight, even though the titles confer no actual authority. The Emperor's power lies entirely in this ability to grant or withhold honor, a currency the warrior lords value above gold.
+In practice, the Emperor commands almost nothing. He has no standing army, controls no territory beyond the imperial capital district, and depends on the great lords for his household's upkeep. He is nineteen years old, styled [[being-weilengjnch|Weileng]] in his reign, and was enthroned in 632 AF at eleven, when his father abdicated as the price of the peace that ended the [[lore-empseatwar|War of the Empty Seat]]. The court's real function is as a stage for the lords to compete for prestige and proximity to divine legitimacy—being named Celestial Minister or receiving a court title carries immense social weight, even though the titles confer no actual authority. The Emperor's power lies entirely in this ability to grant or withhold honor, a currency the warrior lords value above gold.
 
 ## The Great Lords
 
@@ -111,7 +111,7 @@ True power in Jenchai resides with the **Dauzhwo** ("Great Lords"), who each hol
 
 Below the Dauzhwo sit the **Shwizhwo** ("Lesser Lords"), minor feudal holders who pledge loyalty to a Great Lord in exchange for land and protection. This cascading web of personal oaths and obligations holds the realm together—barely. Feuds between the Great Lords are constant, ranging from trade wars and border skirmishes to full-scale campaigns that can engulf entire provinces. The Emperor occasionally attempts to mediate, but his rulings carry weight only when backed by a Great Lord willing to enforce them.
 
-The current balance of power rests on three or four Great Lords of roughly equal strength, none willing to risk open war against a coalition of the others. This equilibrium is fragile, and every generation or so it collapses into a period of open warfare before a new balance emerges. The last collapse was the [[lore-empseatwar|War of the Empty Seat]], 709–712 AF.
+The current balance of power rests on three or four Great Lords of roughly equal strength, none willing to risk open war against a coalition of the others. This equilibrium is fragile, and every generation or so it collapses into a period of open warfare before a new balance emerges. The last collapse was the [[lore-empseatwar|War of the Empty Seat]], 629–632 AF.
 
 Eight houses hold the eight domains on the great island and the lesser. Each domain is named for its house, and each house for a feature of its mountain:
 
@@ -136,7 +136,7 @@ A **bale** is rice enough to feed one adult for a year, and it is the unit of ev
 
 The Emperor does not leave the Dragon's Mountain, [[place-zojai|Zojai]]. The imperial person may not set foot beyond Zojai, so the realm comes to him: every lord's envoy, every petition and every bale of rice. He can go nowhere to collect, and this is the hinge of his poverty. The imperial district is Zojai and the capital on its lowest slope, Lengwou, the Dawn Court, a town of 9,000 below the Emperor's palace, in a district of 20,000 people assessed at 6,000 bales. Foreign ambassadors come as far as Lengwou, and the upper slope is closed to them.
 
-The court's nominal income is 6,880 bales a year: four parts in ten of its own district's assessment, plus four parts in ten of eight **court estates**, one village in each domain whose share is owed to the Emperor. Each Dauzhwo collects his court estate through his own granary and forwards what he chooses. In 719 AF the court received 4,100 bales against the 9,000 it spends, and the household of [[being-fuzoretired|Fuzo]], the Retired Emperor, in Lengwou is part of that cost. Silver from Shuiwojai has covered the gap for three years, and the court is in his debt. The court's strongroom stands at [Tsaimu]{.name data-type="place/settlement"} in Muwojai ground, in the keeping of that house's [Weiju]{.name data-type="affiliation/lineage"}.
+The court's nominal income is 6,880 bales a year: four parts in ten of its own district's assessment, plus four parts in ten of eight **court estates**, one village in each domain whose share is owed to the Emperor. Each Dauzhwo collects his court estate through his own granary and forwards what he chooses. In 639 AF the court received 4,100 bales against the 9,000 it spends, and the household of [[being-fuzoretired|Fuzo]], the Retired Emperor, in Lengwou is part of that cost. Silver from Shuiwojai has covered the gap for three years, and the court is in his debt. The court's strongroom stands at [Tsaimu]{.name data-type="place/settlement"} in Muwojai ground, in the keeping of that house's [Weiju]{.name data-type="affiliation/lineage"}.
 
 The Emperor grants four things, and each costs him nothing:
 
@@ -149,11 +149,11 @@ The Emperor grants four things, and each costs him nothing:
 
 **Teng Ja**, Heaven's Blade, is the Emperor's sword-arm: the holder of the force the Emperor has none of. The Emperor confers the office on a Dauzhwo who has brought enough of the others to heel, and an Emperor who refuses a lord with the realm in his fist does not refuse long. The holder speaks for the Emperor to the other lords, keeps the peace between them by force, and receives the rice of the court estates to forward, which makes the Emperor dependent on him. The office lapses with its holder and is not inherited.
 
-Since 709 AF it stands vacant. The last Teng Ja, [[being-henwohojujai|Hojujai Henwo]], held it from 693 AF until his death ([[lore-hstryjenchai|The History of Jenchai]]). The race for the office is the realm's central contest.
+Since 629 AF it stands vacant. The last Teng Ja, [[being-henwohojujai|Hojujai Henwo]], held it from 613 AF until his death ([[lore-hstryjenchai|The History of Jenchai]]). The race for the office is the realm's central contest.
 
 ## Current Situation {#present}
 
-In 720 AF the realm waits on one act. [[being-weilengjnch|Weileng]] is nineteen and of age, and the eight Dauzhwo are testing whether he rules or is ruled. The office of Teng Ja stands vacant, only the Emperor can confer it, and he has not conferred it. The Strait bloc and the loyalists both bid for it. The court's poverty and [[being-henzoshuiwo|Shuiwojai Henzo]]'s silver press him to decide, and Henzo has petitioned for the office. [[being-fuzoretired|Fuzo]], the Retired Emperor, advises and holds no authority; the lords resent the cost of his household, and a house that wins his ear is heard at the throne.
+In 640 AF the realm waits on one act. [[being-weilengjnch|Weileng]] is nineteen and of age, and the eight Dauzhwo are testing whether he rules or is ruled. The office of Teng Ja stands vacant, only the Emperor can confer it, and he has not conferred it. The Strait bloc and the loyalists both bid for it. The court's poverty and [[being-henzoshuiwo|Shuiwojai Henzo]]'s silver press him to decide, and Henzo has petitioned for the office. [[being-fuzoretired|Fuzo]], the Retired Emperor, advises and holds no authority; the lords resent the cost of his household, and a house that wins his ear is heard at the throne.
 
 Both blocs are bidding for [[affiliation-zenjaidmn|Zenjai]] and [[affiliation-wojaidmn|Wojai]], the two independent houses that can break the balance. Henzo's silver and the Hojujai regent [[being-reweihojujai|Hojujai Rewei]] have each named a price to Zenjai and Wojai. Zenjai wants grain, and Wojai has named its price to neither bloc. Wejai and Tsuijai have named theirs to no one. If Zenjai or Wojai joins either bloc, the balance of the Nine ends.
 
@@ -169,7 +169,7 @@ The Jenchai use the mainland's word for the ordered death, [Rwising]{.name data-
 
 ## History {#history}
 
-The Emperors of the Nine descend from the imperial governor who led the island province out of the Empire of Tantsou ([[lore-jenchaiscs|The Secession of Jenchai]]). Within the realm the great events are the sixteen years in which [[being-henwohojujai|Hojujai Henwo]] held the office of Teng Ja, 693 to 709 AF, and the war over the office after his death ([[lore-hstryjenchai|The History of Jenchai]]; [[lore-empseatwar|The War of the Empty Seat]]).
+The Emperors of the Nine descend from the imperial governor who led the island province out of the Empire of Tantsou ([[lore-jenchaiscs|The Secession of Jenchai]]). Within the realm the great events are the sixteen years in which [[being-henwohojujai|Hojujai Henwo]] held the office of Teng Ja, 613 to 629 AF, and the war over the office after his death ([[lore-hstryjenchai|The History of Jenchai]]; [[lore-empseatwar|The War of the Empty Seat]]).
 
 ## Relationship with Tantsou
 

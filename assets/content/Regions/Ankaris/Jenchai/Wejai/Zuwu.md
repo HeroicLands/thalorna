@@ -34,7 +34,7 @@ Zuwu is the seat of a house that has belonged to neither bloc since the [[lore-e
 
 ## Current Situation {#present}
 
-In 720 AF Zuwu is the seat of Wejai Rowo, forty years old, whose house belongs to neither bloc. The office of Teng Ja stands vacant. The Strait bloc and the loyalists are both bidding for the [[affiliation-zenjaidmn|Zenjai Domain]] and the [[affiliation-wojaidmn|Wojai Domain]]. Wejai has the fewest people of the four independent houses, and Rowo has named his price to neither bloc. He wants to be asked next, and he wants a better seat at the [Dawn Rite]{.name data-type="lore/custom"} than his muster has bought.
+In 640 AF Zuwu is the seat of Wejai Rowo, forty years old, whose house belongs to neither bloc. The office of Teng Ja stands vacant. The Strait bloc and the loyalists are both bidding for the [[affiliation-zenjaidmn|Zenjai Domain]] and the [[affiliation-wojaidmn|Wojai Domain]]. Wejai has the fewest people of the four independent houses, and Rowo has named his price to neither bloc. He wants to be asked next, and he wants a better seat at the [Dawn Rite]{.name data-type="lore/custom"} than his muster has bought.
 
 A typhoon drove a foreign hull onto [[place-weworeefs|The Wewo Reefs]], and the wreck-officers have brought its cargo to the hall. A survivor claims to be an envoy to the court, and his letters are in the cargo. By wreck-right they are the lord's. If Rowo keeps them, he knows what no other house knows. If he sends the man to [[place-zojai|Zojai]], the letters cross the roads of the [[affiliation-muwojaidmn|Muwojai Domain]].
 

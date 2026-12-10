@@ -32,7 +32,7 @@ Tsuiwu is the seat of a house that has belonged to neither bloc since the [[lore
 
 ## Current Situation {#present}
 
-In 720 AF Tsuiwu is the seat of Tsuijai Rezo, fifty-two years old, who still works the forge at [Tsaigen]{.name data-type="place/settlement"} himself. His house belongs to neither bloc. The office of Teng Ja stands vacant, and the Strait bloc and the loyalists each send envoys to the town.
+In 640 AF Tsuiwu is the seat of Tsuijai Rezo, fifty-two years old, who still works the forge at [Tsaigen]{.name data-type="place/settlement"} himself. His house belongs to neither bloc. The office of Teng Ja stands vacant, and the Strait bloc and the loyalists each send envoys to the town.
 
 Rezo has named his price to neither bloc: it is the forging of the blade a new Teng Ja receives, whoever carries it. The smiths will not begin the blade until the Emperor names a holder. Someone has asked them to begin early, and the Jaju have not said who. Rezo wants to learn who it was.
 

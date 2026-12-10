@@ -124,7 +124,7 @@ The muster is 1,950 men and 60 ships. The yards at [Kowo]{.name data-type="place
 
 ## Current Situation {#present}
 
-In 720 AF Henzo wants the office of Teng Ja and is the favorite for it. His silver has covered the shortfall in the court's budget for three years, so the court is in his debt, and the other houses fear an office bought with money. He has petitioned for it, and [[being-weilengjnch|Weileng]] has answered with a sealed letter. What the letter says is known to the Emperor and to the hands that sealed it.
+In 640 AF Henzo wants the office of Teng Ja and is the favorite for it. His silver has covered the shortfall in the court's budget for three years, so the court is in his debt, and the other houses fear an office bought with money. He has petitioned for it, and [[being-weilengjnch|Weileng]] has answered with a sealed letter. What the letter says is known to the Emperor and to the hands that sealed it.
 
 :::secret {title="What the Sealed Letter asks"}
 The letter withholds the office and asks Henzo for more silver toward the court's budget, and it names no price at which the office would follow. It is Weileng's way of deferring: while the office stays unconferred, both blocs need him.

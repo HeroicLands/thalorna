@@ -27,7 +27,7 @@ When the mountain erupts, the retainers of the house clear the villages in its p
 
 ## Current Situation {#present}
 
-In 720 AF Hojai rumbles, and every tremor is entered in the mountain record against the regency of [[being-reweihojujai|Hojujai Rewei]], who holds the house for her son [[being-zijahojujai|Hojujai Zija]], fourteen years old. The omen-readers are divided on whether the mountain condemns a widow's rule. An eruption before Zija comes of age would settle the argument against his mother, and until he does she holds the house on a reading that the next tremor can reverse.
+In 640 AF Hojai rumbles, and every tremor is entered in the mountain record against the regency of [[being-reweihojujai|Hojujai Rewei]], who holds the house for her son [[being-zijahojujai|Hojujai Zija]], fourteen years old. The omen-readers are divided on whether the mountain condemns a widow's rule. An eruption before Zija comes of age would settle the argument against his mother, and until he does she holds the house on a reading that the next tremor can reverse.
 
 While [[being-weilengjnch|Weileng]] has not conferred the office of Teng Ja, the house's claim to it stays open. The Shuiwojai envoy at [[place-yanwu|Yanwu]] sends word to [[place-hawu|Hawu]] after every shock, so the lords of the Strait learn the mountain's mood as soon as the house does.
 

@@ -34,7 +34,7 @@ Buiwu is the seat of a house that has belonged to neither bloc since the [[lore-
 
 ## Current Situation {#present}
 
-In 720 AF Buiwu is the seat of Zenjai Tsuiwo, thirty-three years old, whose house belongs to neither bloc. The office of Teng Ja stands vacant. Tsuiwo's 1,520 men tip the balance of the Nine, and both the Strait bloc and the loyalists are bidding for them. Both bids are in rice, and neither bloc has the rice to deliver.
+In 640 AF Buiwu is the seat of Zenjai Tsuiwo, thirty-three years old, whose house belongs to neither bloc. The office of Teng Ja stands vacant. Tsuiwo's 1,520 men tip the balance of the Nine, and both the Strait bloc and the loyalists are bidding for them. Both bids are in rice, and neither bloc has the rice to deliver.
 
 The north came through last winter on half rations. Tsuiwo knows the cost village by village, and his price is grain: he will put 1,500 spears behind whichever bloc feeds his province. He wants the granaries full before the first snow, and the question of who holds the office matters less to him.
 
