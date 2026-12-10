@@ -85,6 +85,17 @@ Tijodkharu has told the riders the tribe swears to no one who closes its feuds u
 
 The Tijodur hold that they have buried their unavenged at Kuyad since before the first banner, and the oldest mounds there are older than any count of the tribe's dovaqs. When the last union broke, the tribe opened more mounds in one summer than in the generation before, as the feuds the union had closed came due.
 
+## The People of the Tribe
+
+The office-holders of the Tijodur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                       | Office       | Wants                                                           |
+| -------------------------------------------- | ------------ | --------------------------------------------------------------- |
+| [[being-tijodkharutjdr\|Tijodkharu Tijodur]] | Dovaq        | His father's mound opened, and no peace while it stands         |
+| [[being-rukjibuntjdr\|Rukjibun Tijodur]]     | War Captain  | His uncle's mound paid and opened                               |
+| [[being-moltoliztjdr\|Moltoliz Tijodur]]     | Mound-Keeper | Each mound opened by the payment due for it                     |
+| [[being-sharluntjdr\|Sharlun Tijodur]]       | Marker       | Every child marked rightly, so every debt of blood has its line |
+
 ## Hooks {#hooks}
 
 - The mound-keeper wants the two Tijodur heads brought home from the Khaaqidur well, and will open both mounds for whoever brings them, whatever it costs the one who does.

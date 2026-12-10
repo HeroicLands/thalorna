@@ -83,6 +83,18 @@ The Atarzád have heard of the gathering too, and [[affiliation-cncltwelve|the C
 
 The oldest rows at Khamaq are worn round and lean, and the stone-setter names the dead each one answers for back to his grandfather's grandfather. The Atarzád stones are the newest rows on both slopes.
 
+## The People of the Tribe
+
+The office-holders of the Diqrakur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                         | Office       | Wants                                                                              |
+| ---------------------------------------------- | ------------ | ---------------------------------------------------------------------------------- |
+| [[being-atazyaqnardqrkr\|Atazyaqnar Diqrakur]] | Dovaq        | A host strong enough to clear the Atarzád off the plateau's slopes                 |
+| [[being-rukjilaqdqrkr\|Rukjilaq Diqrakur]]     | War Captain  | His row longer than the dovaq's                                                    |
+| [[being-tavaqkharudqrkr\|Tavaqkharu Diqrakur]] | Stone-Setter | A stone for every witnessed kill and for nothing else                              |
+| [[being-zhavkenoddqrkr\|Zhavkenod Diqrakur]]   | Elder        | The feud with the Burqalod kept open until his promised row is long enough         |
+| [[being-molyaqnardqrkr\|Molyaqnar Diqrakur]]   | Escort       | His string through unraided, and a secret way onto the plateau sold only for trust |
+
 ## Hooks {#hooks}
 
 - Atazyaqnar wants an outsider to carry his offer north to the gathering man, because a Diqrakur rider who goes himself can be followed, and the Burqalod are watching the plateau's northern trails.

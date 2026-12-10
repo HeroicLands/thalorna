@@ -71,6 +71,28 @@ WHERE type = 'affiliation'
 ORDER BY name.full COLLATE NOCASE
 ```
 
+## Six Tribes to Begin With
+
+The tribes with notes of their own are too many to meet at once. These six are the ones to use first: their quarrels run into each other, they sit on the road or the frontier a party crosses, and each has a full cast. Every other tribe's note keeps its people in a roster, one line each with what they want.
+
+[[affiliation-jbzrtrb|Jobizur]]
+: The largest tribe of the central steppe, which grows by taking in broken families and is in quiet talks to take the Koserur too. Its people: the dovaq [[being-khilodlunbii|Khilodlun Biilokur]], the shamans [[being-rznshmrvrn|Razanash Mervaran]] and [[being-tijodorquns|Tijodorghun Savaghur]], the war captain [[being-heshbiiloqjbzr|Heshbiiloq Jobizur]], the Keeper of the Feud [[being-zhavtolizjbzr|Zhavtoliz Jobizur]] and the water-warden [[being-yovkharujbzr|Yovkharu Jobizur]].
+
+[[affiliation-ksrrtrb|Koserur]]
+: A three-well tribe boxed in by stronger neighbors, whose dovaq weighs its independence against its survival while its war band rides for the captives the Kenodur hold. Its people: the dovaq [[being-ghotazkharu|Ghotazkharu Koserur]], the Keeper of the Feud [[being-tavaqkharuksrr|Tavaqkharu Koserur]], the shaman [[being-sharlunksrr|Sharlun Koserur]], the guide and water-warden [[being-moltolizksrr|Moltoliz Koserur]], and the war captain [[being-orqazkenodksrr|Orqazkenod Koserur]] with his band, the [[affiliation-tghsvrnksrr|Tigh'Savaran of the Koserur]], whose riders are [[being-shirvandkhrznd|Koyozdovaq Koserur]], [[being-kavezhanmhvrn|Jiboqyemok Koserur]], [[being-parvuzhanszdr|Soqritjibun Koserur]], [[being-ashudarkhvndr|Iqodbiiloq Koserur]], [[being-razasharvrdn|Vuraqtoliz Koserur]], [[being-rostadartvrd|Koduyaqnar Koserur]] and [[being-nersadbrkrn|Numaqyitboq Koserur]].
+
+[[affiliation-kndrtrb|Kenodur]]
+: The raiders of the southern steppe who take captives for ransom and never lower a price. Its people: the dovaq [[being-kharulunkndr|Kharulun Kenodur]], the war captain [[being-rukkenodkndr|Rukkenod Kenodur]], the Keeper of the Feud [[being-atazjilaqkndr|Atazjilaq Kenodur]], the shaman [[being-sharbiiloqkndr|Sharbiiloq Kenodur]] and the water-warden [[being-dunlunkndr|Dunlun Kenodur]].
+
+[[affiliation-qbdrtrb|Qibudur]]
+: The horse traders of the eastern grass, who hold debts across the steppe and drove off a third of the Koserur horses in a dry year. Its people: the dovaq [[being-kodutolizqbdr|Kodutoliz Qibudur]], the war captain [[being-rukkenodqbdr|Rukkenod Qibudur]], the Keeper of the Feud [[being-kodujibunqbdr|Kodujibun Qibudur]], the shaman [[being-sharbiiloqqbdr|Sharbiiloq Qibudur]], the guide and water-warden [[being-yovjibunqbdr|Yovjibun Qibudur]], the elder [[being-zhavtolizqbdr|Zhavtoliz Qibudur]] and the animal trainer [[being-bazdrshhrn|Yovaqbeyuk Qibudur]], settled in the oasis country of Shirvan.
+
+[[affiliation-rwlstrb|Uruvolur]]
+: The kin-bands of the deep sands who keep waters nobody else knows and hire out as guides on the road. Its people: the dovaq [[being-numaqtolizrwls|Numaqtoliz Uruvolur]], the war captain [[being-rukyitboqrwls|Rukyitboq Uruvolur]], the guide [[being-uruvolun|Uruvolun]], the water-warden [[being-yovlunrwls|Yovlun Uruvolur]], the shaman [[being-sharbiiloqrwls|Sharbiiloq Uruvolur]] and the Keeper of the Feud [[being-zhavkharurwls|Zhavkharu Uruvolur]].
+
+[[affiliation-sqrtrtrb|Soqritur]]
+: The tribe that holds a river village on the Velanthian frontier under a second law of its own and wants no part of the northern union. Its people: the dovaq [[being-sqrtlnsqrtr|Soqritlun Soqritur]], the river-warden [[being-vrnshsqrtr|Vorneshai Soqritur]], the war captain [[being-dunkharusqrtr|Dunkharu Soqritur]], the rider [[being-khlvnsqrtr|Khelvun Soqritur]] and [[being-byknsmkrv|Beyukan Semukarov]], the headman of the river village the tribe holds.
+
 ## The Tellumel
 
 Where the snowmelt reaches, the country turns within a day's ride to canals, date groves and walled cities older than any tribe's memory. The Tellumi came down from the Grazian peaks and kept two thousand years of records on clay, and ninety years ago the [[affiliation-tribestrzd|Atarzád]] took four of their seven cities. The southern spur reaches them from Qiiso in about twenty days, and at the first gate a clerk presses your name into a tenyut (clay tablet) as it sounded to him. The [[doc-tellumiadvguide|Tellumi Adventurer's Guide]] takes you inside.
@@ -104,19 +126,22 @@ The Grazian Mountains close the south: year-round glaciers and enormous peaks, s
 
 ## People to Meet
 
-The dovaq who salts your tongue, the rider who answers for your caravan with his life and the shaman who reads the weather all have lives beyond a party's errand:
+The dovaq who salts your tongue, the rider who answers for your caravan with his life and the shaman who reads the weather all have lives beyond a party's errand. The casts of the six tribes above come first, and every other tribe's people stand in the roster of its own note. A few of the road's people stand outside the tribes above and their rosters:
 
-```sql
-SELECT address.slug AS _ref,
-       name.full AS "Person",
-       data.occupation AS "Occupation"
-FROM notes
-WHERE type = 'being'
-  AND data.culture = 'thalorna-note-lore-sowidesclt'
-  AND subType IN ('npc', 'character')
-  AND state = 'full'
-ORDER BY name.full COLLATE NOCASE
-```
+[[being-gorenghakhiq|Gorenghakhiq]]
+: a careful guide of the grass who has crossed the Ghoshiqor many times and never lost a string
+
+[[being-voghalyemok|Voghalyemok]]
+: a guide who takes travelers along the road to [[place-talbemsirvel|Tashbemsirvesh]], the dead-tower north of [[place-ashkarad|Ashkarad]], as far as the marker-stone and no farther
+
+[[being-numaqlun|Numaqlun]]
+: the water-warden's wife at the twelve palms of [[place-qelodwatri|Kelodvotri]], who offers guest-right at once and keeps what she knows
+
+[[being-bulaqsovidyo|Bulachsovid Yovakur]]
+: the headman of a town of settled steppe families in the oasis country of [[place-oasishirvn|Shirvan]]
+
+[[being-hosikqenod|Hosikqenod]]
+: the branded chief of a band of grave-robbers who have dug into a princes' household at Zargandur
 
 ## What Gets a Newcomer into Trouble
 

@@ -110,6 +110,19 @@ The Jobizur raid seldom, and only to answer a raid. They fear three things: a wi
 
 The Jobizur have held the northern grass and the wells round Ekon as long as their tellings run, and their tellings are of the families they took in. The Biilokur came in to them in a bad winter of the present dovaq's grandmother's youth, three Koserur families came in the last bad year, and four [[affiliation-svghrtrb|Savaghur]] families came in after the ice winter.
 
+## The People of the Tribe
+
+The office-holders of the Jobizur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                       | Office                    | Wants                                                                                         |
+| -------------------------------------------- | ------------------------- | --------------------------------------------------------------------------------------------- |
+| [[being-khilodlunbii\|Khilodlun Biilokur]]   | Dovaq                     | A tribe too large for any drought to break, and the old families' consent to a taken-in dovaq |
+| [[being-heshbiiloqjbzr\|Heshbiiloq Jobizur]] | War Captain               | No rider lost, even if it means turning away a family that brings its feud                    |
+| [[being-zhavtolizjbzr\|Zhavtoliz Jobizur]]   | Elder, Keeper of the Feud | Every debt counted, the taken-in families' too                                                |
+| [[being-yovkharujbzr\|Yovkharu Jobizur]]     | Guide, Water-Warden       | The overdue fur party found, because his only son rides with it                               |
+| [[being-tijodorquns\|Tijodorghun Savaghur]]  | Elder Shaman              | The rites kept as they were, and Razanash ready to lead the circle after him                  |
+| [[being-rznshmrvrn\|Razanash Mervaran]]      | Shaman                    | To master her gift, and to find others like herself and train them without her suffering      |
+
 ## Hooks {#hooks}
 
 - Khilodlun wants a witness from outside the steppe to the spoken terms of the Koserur protection, because the Koserur trust no witness from another tribe. A witness who hears the terms becomes a party to them, and the Koserur warband will want to know what was said.

@@ -33,7 +33,7 @@ The toll made the town. About 245 the [[affiliation-bhumipal|Bhumipal]] swore th
 
 A temple's seal is worth more in Tahrodan than anywhere else in the realm. The fire-temples hold estates in the oases around Tahrodan, and by the right of their endowments what comes in under a temple's seal pays no toll. A priest will lend his seal to a bale of silk for a share of its price, the caravan-masters know which priests, and the toll-house loses more to sealed loads than to smugglers. The governor wants the seals opened and checked at the gate. The priests call it sacrilege to search an offering, and they hold the rites the governor must be seen to keep.
 
-The tribes are the other edge. Tribal escorts bring the desert caravans to a well a day out, where the city's riders take them over, and the handover runs on old agreements and a fee paid in grain and iron. One tribe holds a blood-debt against a family in the garrison and refuses to hand over to any troop with that family's men in it, and the governor must choose between moving the men and moving the well.
+The tribes are the other edge. Tribal escorts bring the desert caravans to a well a day out, where the city's riders take them over, and the handover runs on old agreements and a fee paid in grain and iron. The [[affiliation-drkrncnfd|Darkaran]] hold a blood-debt against a family in the garrison and refuse to hand over to any troop with that family's men in it, and the governor must choose between moving the men and moving the well.
 
 ## The Holder {#holder}
 

@@ -81,6 +81,18 @@ The rim is the younger horde's secret. This season a salt-cutter's son of the yo
 
 The Mirjolur count themselves from three brothers who divided their father's herds at Voyer, the eldest taking the grass, the middle the gravel and the youngest the shore of the lake. The younger horde has cut salt on the western rim since before the first banner, and its quarrel with the Khilodur is as old as its cuttings.
 
+## The People of the Tribe
+
+The office-holders of the Mirjolur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                       | Office      | Wants                                                                             |
+| -------------------------------------------- | ----------- | --------------------------------------------------------------------------------- |
+| [[being-mirjoltoliz\|Mirjoltoliz Mirjolur]]  | Dovaq       | No feud and no banner                                                             |
+| [[being-orqazjilaq\|Orqazjilaq Mirjolur]]    | Horde Head  | The whole western rim for his horde, and a banner the elder horde cannot give him |
+| [[being-kodubeyukmrjlr\|Kodubeyuk Mirjolur]] | Speaker     | The three hordes kept one tribe                                                   |
+| [[being-yovlunmrjlr\|Yovlun Mirjolur]]       | Salt-Master | The dead rider's killer named, even at the price of the stair                     |
+| [[being-orqazdovaq\|Orqazdovaq Mirjolur]]    | Rider       | To prove himself fit to hold the western cuttings after his father                |
+
 ## Hooks {#hooks}
 
 - The younger horde is sure the Khilodur killed its rider and wants outsiders to carry its demand for blood to the Khilodur well, since none of its own can go there and come back: [[scenario-sltnthmth|Salt in the Mouth]]{.show}.

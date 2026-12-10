@@ -89,6 +89,17 @@ The garrison has its own count. The Budakur have told it that the Khaaqidur are 
 
 The Khaaqidur count their dovaqs back to the one into whose camp the sky-gold fell, and the count runs youngest child to youngest child. They hold that they wintered at Dujar before the first banner. The feud with the Budakur is as old as the Empire's pay, and the Khaaqidur date it from the year the Budakur first took silk.
 
+## The People of the Tribe
+
+The office-holders of the Khaaqidur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                          | Office     | Wants                                                                    |
+| ----------------------------------------------- | ---------- | ------------------------------------------------------------------------ |
+| [[being-khaaqidlunkhqdr\|Khaaqidlun Khaaqidur]] | Dovaq      | The Budakur winter grazing, and a bargain before the tribe rides         |
+| [[being-atazbiiloqkhqdr\|Atazbiiloq Khaaqidur]] | Elder Kin  | The young dovaq to keep the tribe whole against her elder brothers       |
+| [[being-sharkenodkhqdr\|Sharkenod Khaaqidur]]   | Shaman     | The sky's word kept the last word at the moot                            |
+| [[being-yovtolizkhqdr\|Yovtoliz Khaaqidur]]     | Cup-Holder | The Budakur grass taken, so the guest he killed was killed for something |
+
 ## Hooks {#hooks}
 
 - A Tantsou officer wants a guide to Dujar and offers the price of a caravan's passage. The only guides who know the way are Budakur, and they want a cup back.

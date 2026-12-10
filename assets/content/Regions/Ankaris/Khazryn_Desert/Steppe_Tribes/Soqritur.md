@@ -89,6 +89,18 @@ Soqritlun offers the ataman the village: his Host takes it under its protection,
 
 The Soqritur hold that they have grazed the river grass since before the first banner. When the last union broke, the tribe took the village at the bend, the river law came under the riders' law, and the first-fish feast is as old as that holding.
 
+## The People of the Tribe
+
+The office-holders of the Soqritur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                     | Office       | Wants                                                                                  |
+| ------------------------------------------ | ------------ | -------------------------------------------------------------------------------------- |
+| [[being-sqrtlnsqrtr\|Soqritlun Soqritur]]  | Dovaq        | The share of fish and the first-fish feast kept, and no northern union                 |
+| [[being-vrnshsqrtr\|Vorneshai Soqritur]]   | River-Warden | The share paid and the villagers' law kept beside the riders'                          |
+| [[being-dunkharusqrtr\|Dunkharu Soqritur]] | War Captain  | No blade drawn at the road this year, as he promised the village                       |
+| [[being-byknsmkrv\|Beyukan Semukarov]]     | Headman      | The tolls on the river come to one, so the river law is the only law his people answer |
+| [[being-khlvnsqrtr\|Khelvun Soqritur]]     | Rider        | A death-price paid without his name spoken as a murderer                               |
+
 ## Hooks {#hooks}
 
 - Soqritlun wants someone who is neither rider nor Velanthian to carry her terms to the ataman, because the Vurakur are watching the river road.

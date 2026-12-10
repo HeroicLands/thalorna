@@ -83,6 +83,17 @@ The rim makes it urgent. Word has come round the salt that a stair has been foun
 
 The Khilodur hold that they have cut salt on the southern rim since before the first banner. Their tellings say nothing of the lake when it held water, and their elders refuse to speak of the builders at all.
 
+## The People of the Tribe
+
+The office-holders of the Khilodur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                           | Office     | Wants                                                                           |
+| ------------------------------------------------ | ---------- | ------------------------------------------------------------------------------- |
+| [[being-iqodlunkhil\|Iqodlun Khilodur]]          | Dovaq      | The tribe out of the Mirjolur's quarrel and counted inside the union            |
+| [[being-mirqkenodkhldr\|Mirqkenod Khilodur]]     | Elder      | No close-kin marriage, and nobody counting the tribe as the builders' people    |
+| [[being-voghaljilaqkhldr\|Voghaljilaq Khilodur]] | Lot-Keeper | The salt-lot never drawn crooked, even if his own household is the cheat        |
+| [[being-dunlunkhldr\|Dunlun Khilodur]]           | Salt-Guide | The salt strings through, and the tribe clear of the stair under the canal bank |
+
 ## Hooks {#hooks}
 
 - Iqodlun wants an outsider to carry the Khilodur's offer to the gathering man, because she doubts the man's camp lets a Khilodur rider speak.

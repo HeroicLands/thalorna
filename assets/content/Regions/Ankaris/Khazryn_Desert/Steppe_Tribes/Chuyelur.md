@@ -78,6 +78,17 @@ The Naqkhakur feud is the other half of it. A Chuyelur warband riding under a ba
 
 The Chuyelur's own account is the singer's, and it is a run of raids, each with its rider's name, back to the first banner. Nothing in it is older, and the singer says nothing is.
 
+## The People of the Tribe
+
+The office-holders of the Chuyelur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                       | Office      | Wants                                                                                   |
+| -------------------------------------------- | ----------- | --------------------------------------------------------------------------------------- |
+| [[being-atazdovaqchylr\|Atazdovaq Chuyelur]] | Dovaq       | The raids the northern union offers, without crossing the singer who refuses to sing it |
+| [[being-koyozlunchylr\|Koyozlun Chuyelur]]   | Singer      | The song kept whole, and the tribe sung for what it did and not for what a banner took  |
+| [[being-rukbiiloqchylr\|Rukbiiloq Chuyelur]] | War Captain | The union's war, for a song the singer has not refused                                  |
+| [[being-sharkenodchylr\|Sharkenod Chuyelur]] | Elder       | No raid added to the tribe's account that the singer has not sung                       |
+
 ## Hooks {#hooks}
 
 - Koyozlun wants a stranger who has seen the gathering man to describe him to her, word for word and with nothing added, before she gives the moot her judgment.

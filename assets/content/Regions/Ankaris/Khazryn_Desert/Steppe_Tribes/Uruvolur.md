@@ -114,6 +114,19 @@ The Uruvolur stay out of the quarrels of the grass tribes. A band that refuses t
 
 The bands raid nobody, and a band is too small to fight a grass tribe. What they fear is a stranger who can find the water again, a rim tribe that has decided it needs a band's water more than its guides, and a caravan lost on a guide's stretch, which shames the whole band.
 
+## The People of the Tribe
+
+The office-holders of the Uruvolur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                        | Office                    | Wants                                                                         |
+| --------------------------------------------- | ------------------------- | ----------------------------------------------------------------------------- |
+| [[being-numaqtolizrwls\|Numaqtoliz Uruvolur]] | Dovaq                     | The band's water secret and no caravan lost by its guides                     |
+| [[being-rukyitboqrwls\|Rukyitboq Uruvolur]]   | War Captain               | The water unfound, at the cost of his own standing                            |
+| [[being-sharbiiloqrwls\|Sharbiiloq Uruvolur]] | Shaman                    | Every well holding for its days, though a Bizarian factor's silver tempts him |
+| [[being-yovlunrwls\|Yovlun Uruvolur]]         | Water-Warden              | An apprentice to carry the waters if she is taken                             |
+| [[being-zhavkharurwls\|Zhavkharu Uruvolur]]   | Elder, Keeper of the Feud | The bands out of every feud, his own line's old debt paid first               |
+| [[being-uruvolun\|Uruvolun]]                  | Guide                     | Her band's name known, its wells secret, and her fee                          |
+
 ## Hooks {#hooks}
 
 - A guide of Numaqtoliz's band is selling a Bizarian master the way to the band's own water, and the master does not know what he is buying. The band knows a sale is being made and does not know which guide is making it.

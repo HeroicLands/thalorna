@@ -83,6 +83,17 @@ Savaghbiiloq knows what each offer costs. To go in to the Jobizur family by fami
 
 The Savaghur have held the northern grass at the forest's edge as long as their tellings run, and their tellings are of winters: which ones closed the grass, which camps went in to the Jobizur, and which came back.
 
+## The People of the Tribe
+
+The office-holders of the Savaghur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                             | Office      | Wants                                                                 |
+| -------------------------------------------------- | ----------- | --------------------------------------------------------------------- |
+| [[being-savaghbiiloqsvghr\|Savaghbiiloq Savaghur]] | Dovaq       | The tribe through the summer whole, and not become a name             |
+| [[being-savaghjilaq\|Savaghjilaq Savaghur]]        | Camp Head   | His broken camp alive at the thaw, with its name                      |
+| [[being-rukkharusvghr\|Rukkharu Savaghur]]         | War Captain | The gathering man's war, so the tribe raids at someone else's cost    |
+| [[being-atazlunsvghr\|Atazlun Savaghur]]           | Shaman      | The tribe on its own grass and never gone in to the Jobizur as a body |
+
 ## Hooks {#hooks}
 
 - Savaghbiiloq wants someone who belongs to neither offer to ride to the Jobizur grass and ask Tijodorghun Savaghur what the sky says, because the camps hold that the Savaghur shaman read the ice winter wrong.

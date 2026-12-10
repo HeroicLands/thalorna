@@ -108,6 +108,20 @@ The Qibudur raid in a dry year and trade in a wet one. In a dry year their trade
 
 Bulach held through the drought that dried the [[affiliation-ksrrtrb|Koserur]] seasonal water, and the Qibudur came out of that year with their herds whole and nearly a third of the Koserur horses added to them.
 
+## The People of the Tribe
+
+The office-holders of the Qibudur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                       | Office              | Wants                                                                         |
+| -------------------------------------------- | ------------------- | ----------------------------------------------------------------------------- |
+| [[being-kodutolizqbdr\|Kodutoliz Qibudur]]   | Dovaq               | The herds whole and one sure seep, even at the price of the Koserur insult    |
+| [[being-rukkenodqbdr\|Rukkenod Qibudur]]     | War Captain         | No Qibudur rider lost to a Koserur answer for the raid he led                 |
+| [[being-kodujibunqbdr\|Kodujibun Qibudur]]   | Keeper of the Feud  | The Koserur wells and the Kenodur well at Qiimod, paid for in debts           |
+| [[being-sharbiiloqqbdr\|Sharbiiloq Qibudur]] | Shaman              | The dry year he sees named at the moot before the fodder is sold              |
+| [[being-yovjibunqbdr\|Yovjibun Qibudur]]     | Guide, Water-Warden | The lost dry-year string charged to the trader and not the drivers            |
+| [[being-zhavtolizqbdr\|Zhavtoliz Qibudur]]   | Elder               | Every disputed brand settled by the stallion lines                            |
+| [[being-bazdrshhrn\|Yovaqbeyuk Qibudur]]     | Animal Trainer      | The old horse-lore kept in a settled town whose headman wants it written down |
+
 ## Hooks {#hooks}
 
 - Kodujibun Qibudur offers a party Qibudur horses on credit, a string of the best on the grass. The debt is a service he will name later, at a time he will choose, and no silver settles it.

@@ -82,6 +82,17 @@ The seeps make the choice harder. The Guredur believe the Qibudur are bargaining
 
 The Guredur count their camps back to Uruchaq and to no other water, and they hold that the well was theirs before the first banner. The deep wells of the road that they draw from were cut by the builders of [[lore-towercities|the Tower Cities]], and passed to the tribes when the league fell.
 
+## The People of the Tribe
+
+The office-holders of the Guredur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                       | Office      | Wants                                                                                       |
+| -------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------- |
+| [[being-guredkenodgrdr\|Guredkenod Guredur]] | Dovaq       | To sell to every side, swear to none, and win back two brother-camps without a raid         |
+| [[being-ruklungrdr\|Ruklun Guredur]]         | Camp Head   | Camels sold to every side, and her camp's name on the dovaq's seat                          |
+| [[being-tavaqjibungrdr\|Tavaqjibun Guredur]] | Raid Leader | The Guredur mark on Jibun and the office past one raid                                      |
+| [[being-moltolizgrdr\|Moltoliz Guredur]]     | Guide       | His record intact and the Guredur still the tribe a caravan is handed to at the sand's edge |
+
 ## Hooks {#hooks}
 
 - Guredkenod wants the two brother-camps that stopped paying brought back to the share without a raid, and he wants the go-between to be nobody's kin.

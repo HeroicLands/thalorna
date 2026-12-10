@@ -166,6 +166,9 @@ The march matters to the factions at court mostly as a posting: a commander who 
 [[affiliation-seltkhqtmntq|The Selat of Khuqet-Imntiqa]]
 : the western desert-march whose name it mirrors
 
+[[affiliation-shzdcnfd|Ashazad Confederation]]
+: the western Dunhari clans that water at the march's wells
+
 [[affiliation-borderselatu|The Border Selatu]]
 : the selatu the march is not one of
 

@@ -85,6 +85,17 @@ A dovaq of the northern steppe is gathering tribes by victory and by marriage, a
 
 The Vurakur hold that they have grazed the northern margin since before the first banner. When the last union overran the eastern fringe of Velanthia, the frontier communities answered to it; when it broke, they answered to the tribes again, and the Vurakur were the strongest of the tribes on that stretch. Their tellings are of marriages, which houses took Vurakur brides, and which sent them home.
 
+## The People of the Tribe
+
+The office-holders of the Vurakur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                     | Office        | Wants                                                                       |
+| ------------------------------------------ | ------------- | --------------------------------------------------------------------------- |
+| [[being-vuraqlunvrkr\|Vuraqlun Vurakur]]   | Dovaq         | The frontier paying and the clan heads dependent on her hand                |
+| [[being-mirqtolizvrkr\|Mirqtoliz Vurakur]] | Clan Head     | The largest share of the silver, and one day the dovaq's place for his line |
+| [[being-barlunvrkr\|Barlun Vurakur]]       | Bride-Speaker | The marriages holding the paying communities to the tribe                   |
+| [[being-moljilaqvrkr\|Moljilaq Vurakur]]   | Silver-Rider  | The silver counted each year and the dovaq satisfied                        |
+
 ## Hooks {#hooks}
 
 - Vuraqlun wants a party to ride with the silver-rider to a community that has stopped paying, because a stranger at his side looks like a sign that the asking has friends.

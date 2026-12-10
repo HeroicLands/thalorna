@@ -83,6 +83,17 @@ The Guredur are selling the same man camels at their well, and the Bodekur belie
 
 The Bodekur hold that Akhaq was theirs before the first banner. When the last union rose, the tribe left its wells and rode away rather than swear, and it came back when the union broke. The clans swore the Word at Akhaq on their return, and the feud over Jibun began the same year.
 
+## The People of the Tribe
+
+The office-holders of the Bodekur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                       | Office      | Wants                                                                                             |
+| -------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------------- |
+| [[being-bodeklunbodekr\|Bodeklun Bodekur]]   | Dovaq       | The Word kept whole and the Guredur marks off Jibun                                               |
+| [[being-atazkenodbodekr\|Atazkenod Bodekur]] | Word-Keeper | The Word said as it was sworn, so a quarrel ends in a payment and never a feud                    |
+| [[being-dunyemokbodekr\|Dunyemok Bodekur]]   | Clan Head   | No bargain struck over Jibun, and the Word kept to the syllable                                   |
+| [[being-sharlunbodekr\|Sharlun Bodekur]]     | Well-Cutter | The clan's mark standing on Jibun without a feud killing, and an outside witness to the recutting |
+
 ## Hooks {#hooks}
 
 - Bodeklun wants a witness from outside the steppe at Jibun when the Bodekur well-cutter recuts the mark this autumn, because a witness the Guredur cannot call kin is the only one both tribes might hear.

@@ -28,7 +28,7 @@ The salt lies in a crust a hand thick over gray mud, cracked into plates that ri
 
 The Floor belongs to no tribe. [The Lightning-Marked]{.name data-type="affiliation"}, the lineage of the [[affiliation-strmcltsbzhrms|Storm Cults of Bazhrámish]] held to have been touched by the god, keep a toll tent at its northern edge. Their apprentices, the _hamelogar_, read the sky for each caravan and name the day it is safe to go, and take one load in twenty of the salt the caravans cut from the flat as they cross. The tribes count the toll a hospitality gift in the old sense, the same as a sheikh's; the merchants of the walled cities count it extortion and pay it all the same. The salt goes north with the caravans to the oasis markets and comes back as dates, grain, cloth and the water the apprentices drink.
 
-The [[affiliation-kngdmmrdd|Kingdom of Amradad]] keeps the Kinless Watch on the western edge, and the herders at the edges graze what the salt allows and drive their goats a long way north to the last wells to water them.
+The [[affiliation-kngdmmrdd|Kingdom of Amradad]] keeps the Kinless Watch on the western edge, and the [[affiliation-shvndcnfd|Shavend]] herders at the edges graze what the salt allows and drive their goats a long way north to the last wells to water them.
 
 ## Dangers {#dangers}
 
@@ -47,7 +47,7 @@ Thieves are crossing as well. A fence in [[place-qarvelakhend|Qarvelakhend]] pay
 ## Hooks {#hooks}
 
 - **The named day.** A caravan-master in a hurry wants to cross two days before the day the apprentices have named, and offers the party a share of his salt to guide him.
-- **The missing.** A herding camp at the Floor's edge has lost a daughter to the voice in the storm, and her father wants her brought back, or her body, before the season-turn.
+- **The missing.** A herding camp at the Floor's edge has lost a daughter who walked out onto the salt in a storm, and her father wants her brought back, or her body, before the season-turn.
 - **The toll's ledger.** The Wind-Readers want proof of how much salt the Lightning-Marked take and where it goes, and a party that sits a night at the toll tent can count it.
 
 ## See Also {#see-also}

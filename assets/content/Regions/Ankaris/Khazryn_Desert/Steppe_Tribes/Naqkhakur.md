@@ -79,6 +79,18 @@ The Chuyelur raids make it worse. A Chuyelur warband that rides under the gather
 
 The Naqkhakur tell no tale of the year they first sowed. The hard tribes say the Vilérian forts on the margin taught them, when the [[affiliation-vylarinmpr|Vilérian Empire]] held a handful of outposts on the grass, and the Naqkhakur say the clay pans did.
 
+## The People of the Tribe
+
+The office-holders of the Naqkhakur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                         | Office       | Wants                                                                         |
+| ---------------------------------------------- | ------------ | ----------------------------------------------------------------------------- |
+| [[being-vilaqlunnqkhkr\|Vilaqlun Naqkhakur]]   | Dovaq        | The grain trade whole, and a place at the union's table bought with barley    |
+| [[being-barkenodnqkhkr\|Barkenod Naqkhakur]]   | Housemaster  | Jonkhiq's barley safe from every banner, and no blade drawn for grain         |
+| [[being-rukyaqnarnqkhkr\|Rukyaqnar Naqkhakur]] | War Captain  | The truth of the burned pan before the feud, whoever's kin the culprit is     |
+| [[being-moljibunnqkhkr\|Moljibun Naqkhakur]]   | Grain-Factor | The gathering man paid in barley and not in riders                            |
+| [[being-sharlunnqkhkr\|Sharlun Naqkhakur]]     | Guide        | The grain to Qiiso whole, never by a road where she cannot see the next water |
+
 ## Hooks {#hooks}
 
 - Vilaqlun wants an escort for the barley she means to offer the gathering man, and wants it to reach his riders before a Chuyelur warband reaches the barley.

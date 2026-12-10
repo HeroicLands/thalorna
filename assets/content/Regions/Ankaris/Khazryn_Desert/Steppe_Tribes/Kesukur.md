@@ -81,6 +81,17 @@ The Voghalur feud sharpens it. The Voghalur want the union more than any tribe o
 
 About 232 AF the survivors of Vomek came over the dunes to the Kesukur, and the Khuvanur dovaq walked in after them on foot, said the names from dawn to dawn, and died on the Kesukur laying-out ground. The elders spoke their witnessed word at Todva in the first year of [[lore-hndrdbnnrs|the Hundred Banners]], and every eldest since has repeated it.
 
+## The People of the Tribe
+
+The office-holders of the Kesukur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                         | Office        | Wants                                                                           |
+| ---------------------------------------------- | ------------- | ------------------------------------------------------------------------------- |
+| [[being-khuvankharukskr\|Khuvankharu Kesukur]] | Dovaq         | The names and the calling kept, and no banner that has not stood at the pool    |
+| [[being-mirqlunkskr\|Mirqlun Kesukur]]         | Eldest, Elder | The names of the killed of Vomek kept whole and used by nobody for its own ends |
+| [[being-voghalkharukskr\|Voghalkharu Kesukur]] | War Captain   | No war fought for a grievance the names were never meant to carry               |
+| [[being-orvlunkskr\|Orvlun Kesukur]]           | Guide         | The tribe's stretch of road kept honest, and every string past Vomek by day     |
+
 ## Hooks {#hooks}
 
 - The eldest wants a witness who belongs to no tribe at Vomek on the day the Kesukur say the names there, if that day comes, and wants to know first how the gathering man's riders would take it.

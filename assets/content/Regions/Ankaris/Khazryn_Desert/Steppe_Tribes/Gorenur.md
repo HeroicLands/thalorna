@@ -86,6 +86,18 @@ Gorenyemok means the first raid of this spring to be a gift to the gathering man
 
 The Gorenur count themselves from one father, whose five sons founded the five lines, and their line-tellers say the lines back to him by name. They hold that they have watered at Khelid since before the first banner. Their raids on the March are as old as its herds, and the feud with the Bujalur dates from the camp the March burned for a Gorenur raid.
 
+## The People of the Tribe
+
+The office-holders of the Gorenur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                        | Office      | Wants                                                                                       |
+| --------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------- |
+| [[being-gorenyemok\|Gorenyemok Gorenur]]      | Dovaq       | A place under the gathering man's banner, and the March's whole herd with it                |
+| [[being-khvnghkhqgrn\|Khuvanghakhiq Gorenur]] | White-Beard | No union, no war with the Eastern March, and his line's spring grass kept                   |
+| [[being-zhavtolizgrnr\|Zhavtoliz Gorenur]]    | Line-Teller | No man counted of the line who cannot name his fathers                                      |
+| [[being-grnrwvr\|Gorenur Weaver]]             | Weaver      | A good price, and her line's mark known on the grass                                        |
+| [[being-grnrrdr\|Gorenur Raider]]             | Raider      | The March's herd driven east in the first spring storm, kept only while it is worth a fight |
+
 ## Hooks {#hooks}
 
 - A Gorenur weaver will sell a door-felt with another line's mark on it to whoever pays enough, and the felt makes a tent look Gorenur to anyone who reads marks: [[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}.

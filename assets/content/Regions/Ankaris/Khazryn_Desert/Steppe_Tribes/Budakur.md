@@ -82,6 +82,18 @@ The clan heads do not agree. Two of them want to take the garrison's pay to coun
 
 Tantsou has treated the tribes of its western frontier as a standing problem for centuries, giving gifts and titles to some chiefs and paying others to keep the pass clear. The Budakur are among the paid, and no Budakur elder remembers a year without the pay.
 
+## The People of the Tribe
+
+The office-holders of the Budakur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                       | Office      | Wants                                                                                            |
+| -------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------------ |
+| [[being-budaqjilaqbdkr\|Budaqjilaq Budakur]] | Dovaq       | The Empire's pay to continue and no clan to choose a union while he holds the sureties           |
+| [[being-heshbiiloqbdkr\|Heshbiiloq Budakur]] | War Captain | The pass kept and his riders alive, and never to choose between the garrison and a Budakur rider |
+| [[being-molyitboqbdkr\|Molyitboq Budakur]]   | Surety      | To go home when another son takes his place, and news of the horses meanwhile                    |
+| [[being-rukkharubdkr\|Rukkharu Budakur]]     | Clan Head   | His clan's share of the pay unbroken and his son home from the garrison                          |
+| [[being-zhavlunbdkr\|Zhavlun Budakur]]       | Guide       | The surety who ran found by his clan before the garrison finds him                               |
+
 ## Hooks {#hooks}
 
 - A Budakur surety at the garrison has run, and his clan head needs him found before the officer notices that a son is missing and the clan's share of the pay with him.

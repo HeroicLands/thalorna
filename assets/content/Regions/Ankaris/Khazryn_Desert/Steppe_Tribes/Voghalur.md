@@ -83,6 +83,18 @@ The young riders do not want to wait. They talk of riding east against the Tants
 
 The Voghalur hold that their dovaq swore under every one of the three banners and that the three stones mark those oaths. The tribes they rode beside tell it otherwise, and the stones carry signs and no words.
 
+## The People of the Tribe
+
+The office-holders of the Voghalur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                               | Office       | Wants                                                                            |
+| ---------------------------------------------------- | ------------ | -------------------------------------------------------------------------------- |
+| [[being-voghalghakhiqvghlr\|Voghalghakhiq Voghalur]] | Dovaq        | A union worth the three banners, and no swearing to less                         |
+| [[being-tavaqbiiloqvghlr\|Tavaqbiiloq Voghalur]]     | Stone-Keeper | The words kept exactly, even when the rider who broke them is his sister's son   |
+| [[being-rukdovaqvghlr\|Rukdovaq Voghalur]]           | War Captain  | The riders ready for a banner worth swearing to                                  |
+| [[being-sharkenodvghlr\|Sharkenod Voghalur]]         | Elder        | The young told how the last winter ended before they ride, his own part included |
+| [[being-yovlunvghlr\|Yovlun Voghalur]]               | Guide        | The stone desert crossed on the tribe's terms and no Tantsou seal on its ground  |
+
 ## Hooks {#hooks}
 
 - Voghalghakhiq wants an outsider, who carries no tribe's quarrel, to ride west and bring back the gathering man's terms, word for word, as a witness would say them at the stones.

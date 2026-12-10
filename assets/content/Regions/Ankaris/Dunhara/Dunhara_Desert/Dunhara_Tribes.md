@@ -141,6 +141,10 @@ Every tribe traces its descent from an ancestor of legend, and every tribe is a 
 
 The Dunhari are master riders and pathfinders. They know where the hidden water lies, which pastures green in which month and which sand seas swallow the careless, and they hand that knowledge down by word of mouth and guard it closely. A Dunhari guide is the most valuable thing a caravan crossing the desert can hire, and his price says so.
 
+## The Confederations
+
+Four confederations are the ones a caravan or a stranger meets first, three of them among the great and one among the poorest. The [[affiliation-gvndrcnfd|Gavandar]] of the northern circuits sell their lambs at the Amradi pens, eat the Kingdom's grain every winter and want its compact sworn. The [[affiliation-drkrncnfd|Darkaran]] below [[place-tahrodan|Tahrodan]] are bound together by a tally of blood the Kingdom owes them and has no way to pay. The [[affiliation-shvndcnfd|Shavend]] graze the edges of the [[place-palefloor|Pale Floor]], hold no well, and lose their own people onto the salt in the storm season. The [[affiliation-shzdcnfd|Ashazad]] water at the walled wells of [[place-khuqetmiglet|Khuqet-Miglet]] and renew a peace with the garrison of [[affiliation-empireakhlth|Au'Khelathu]] every year. Each is divided within itself as sharply as it is set against its neighbors.
+
 ## Governance {#how-it-is-ruled}
 
 No one rules the tribes. A tribe is led by its **sheikh**, who holds his place by descent and by the consent of his elders together, and loses it when either fails. Beneath him the **householders** speak for their tents and herds, the **elders** settle what the young dispute by their memory of custom, and the **Keeper of the Feud** records blood owed and blood paid, without whom no settlement can be reckoned.
@@ -207,6 +211,18 @@ The tribes trade almost entirely through [[lore-bartercnmy|the Barter Economy]] 
 
 [[affiliation-ashanpnthn|Ashaian Pantheon]]
 : the faith of fire and light
+
+[[affiliation-gvndrcnfd|Gavandar Confederation]]
+: the sheep people of the northern circuits, who want the compact
+
+[[affiliation-drkrncnfd|Darkaran Confederation]]
+: the camel tribes below Tahrodan and their tally of Amradi blood
+
+[[affiliation-shvndcnfd|Shavend Confederation]]
+: the goat-herders of the Pale Floor's edges
+
+[[affiliation-shzdcnfd|Ashazad Confederation]]
+: the western clans of the Khuqet-Miglet wells
 
 [[affiliation-trbtvrzvd|Tribe of Tevrazavad]]
 : the tribe that holds the [[place-oasistvrzvd|Oasis of Tevrazavad]] and governs itself through a council

@@ -87,6 +87,17 @@ A dovaq of the northern steppe is gathering tribes by victory and by marriage, a
 
 The Ghotakur hold that their fathers kept the wall before the first banner, and their tellings name the men who went north and did not come back, valley by valley and winter by winter. They do not say who built it. Their tellings of the feud begin with a winter the Savaghur took a valley and a summer the Ghotakur took it back, and no two camps agree which came first.
 
+## The People of the Tribe
+
+The office-holders of the Ghotakur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                           | Office        | Wants                                                                  |
+| ------------------------------------------------ | ------------- | ---------------------------------------------------------------------- |
+| [[being-ghotaqtolizghtkr\|Ghotaqtoliz Ghotakur]] | Dovaq         | The wall in the forest kept, because his fathers kept it               |
+| [[being-jiboqlunght\|Jiboqlun Ghotakur]]         | Valley-Mother | The valley held and grass waiting when the men come home from the wall |
+| [[being-shardovaqghtkr\|Shardovaq Ghotakur]]     | Shaman        | A man from every household north each winter, and every one home again |
+| [[being-voghaltolizghtkr\|Voghaltoliz Ghotakur]] | Wall-Sworn    | The wall closed before the snow and his men home at the thaw           |
+
 ## Hooks {#hooks}
 
 - Ghotaqtoliz wants outsiders to hold a valley camp through the first weeks of the cold, because every man the valley can spare is going north: [[scenario-vllysfrstfrst|The Valleys at First Frost]]{.show}.

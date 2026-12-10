@@ -110,6 +110,18 @@ The Kenodur raid the Koserur's southern graze and any tribe's distant herds that
 
 The quarrel with the [[affiliation-ksrrtrb|Koserur]] took its present shape after the drought that dried the Koserur seasonal water, when a Kenodur riding party took eight of their people from a southern graze.
 
+## The People of the Tribe
+
+The office-holders of the Kenodur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                       | Office                    | Wants                                                                                    |
+| -------------------------------------------- | ------------------------- | ---------------------------------------------------------------------------------------- |
+| [[being-kharulunkndr\|Kharulun Kenodur]]     | Dovaq                     | Every price paid in full, and her son's marriage to end the Koserur quarrel on her terms |
+| [[being-rukkenodkndr\|Rukkenod Kenodur]]     | War Captain               | The youngest Koserur captive's price kept as named, even against the dovaq               |
+| [[being-atazjilaqkndr\|Atazjilaq Kenodur]]   | Elder, Keeper of the Feud | Every ransom paid in the end and every count kept true                                   |
+| [[being-sharbiiloqkndr\|Sharbiiloq Kenodur]] | Shaman                    | Every captive he treats alive, and no raid under a turning sky                           |
+| [[being-dunlunkndr\|Dunlun Kenodur]]         | Guide, Water-Warden       | The tribe's right to charge for the well at Qiimod to stand                              |
+
 ## Hooks {#hooks}
 
 - Kharulun will let the youngest of the Koserur captives go free with any outsider who carries her terms to the Koserur and brings back their answer before the named day. The Koserur warband watches Lushiq, and a stranger riding out of it with a Kenodur child looks like a Kenodur go-between.

@@ -6683,6 +6683,40 @@ data:
     - {name: zamirad, tongue: dunhari, kind: given}
     - {name: zandarud, tongue: dunhari, kind: given}
     - {name: zarmav, tongue: dunhari, kind: given}
+    - {name: gavandar, tongue: dunhari, kind: byname}
+    - {name: darkaran, tongue: dunhari, kind: byname}
+    - {name: shavend, tongue: dunhari, kind: byname}
+    - {name: ashazad, tongue: dunhari, kind: byname}
+    - {name: valdun, tongue: dunhari, kind: byname}
+    - {name: goshanad gavandar, tongue: dunhari, kind: given}
+    - {name: arshanak gavandar, tongue: dunhari, kind: given}
+    - {name: shavineh gavandar, tongue: dunhari, kind: given}
+    - {name: bafraz darkaran, tongue: dunhari, kind: given}
+    - {name: mehrunash darkaran, tongue: dunhari, kind: given}
+    - {name: nahedan darkaran, tongue: dunhari, kind: given}
+    - {name: jamrosh shavend, tongue: dunhari, kind: given}
+    - {name: durnash shavend, tongue: dunhari, kind: given}
+    - {name: dashir shavend, tongue: dunhari, kind: given}
+    - {name: parivin, tongue: dunhari, kind: given}
+    - {name: azarvan ashazad, tongue: dunhari, kind: given}
+    - {name: shirnah ashazad, tongue: dunhari, kind: given}
+    - {name: Gavandar Confederation, tongue: translation}
+    - {name: Darkaran Confederation, tongue: translation}
+    - {name: Shavend Confederation, tongue: translation}
+    - {name: Ashazad Confederation, tongue: translation}
+    - {name: Sheikh, tongue: translation}
+    - {name: Shepherd, tongue: translation}
+    - {name: Flock-Master, tongue: translation}
+    - {name: Wool-Counter, tongue: translation}
+    - {name: Reciter of the Circuits, tongue: translation}
+    - {name: Escort Captain, tongue: translation}
+    - {name: Keeper of the Tally, tongue: translation}
+    - {name: Brand-Lender, tongue: translation}
+    - {name: Gone Out, tongue: translation}
+    - {name: Guest-Speaker, tongue: translation}
+    - {name: Keeper of the Gone, tongue: translation}
+    - {name: Hearer of the Terms, tongue: translation}
+    - {name: Guide-Master, tongue: translation}
   retired:
     - {form: Qadi, instead: Vazhmader, why: "an Earth word, the judge of a city"}
     - {form: qadi, instead: vazhmader, why: "an Earth word, the judge of a city"}

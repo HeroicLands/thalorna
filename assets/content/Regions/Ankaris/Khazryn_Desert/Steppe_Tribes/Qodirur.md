@@ -83,6 +83,18 @@ The Diqrakur are using the moment. They raided a client camp at the turn of the 
 
 The Qodirur say the ring was raised when the tribe came onto the plateau, and they give no year for it. The client families have herded for the ring for as long as their own heads remember.
 
+## The People of the Tribe
+
+The office-holders of the Qodirur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                       | Office      | Wants                                                                         |
+| -------------------------------------------- | ----------- | ----------------------------------------------------------------------------- |
+| [[being-diqkhunlunqdrr\|Diqkhunlun Qodirur]] | Dovaq       | The ring whole and the clients held without a war                             |
+| [[being-tavaqjibunqdrr\|Tavaqjibun Qodirur]] | Ring-Warden | The count right and the gate shut at dusk, and the stolen sheep only sheep    |
+| [[being-rukbiiloqqdrr\|Rukbiiloq Qodirur]]   | War Captain | His cousin back inside the ring before the warband must treat him as an enemy |
+| [[being-sharkharuqdrr\|Sharkharu Qodirur]]   | Elder       | The clients kept inside the ring's protection, at the cost of his seat        |
+| [[being-mollunqdrr\|Mollun Qodirur]]         | Escort      | No master forced to the ring, though she pays the water herself               |
+
 ## Hooks {#hooks}
 
 - Diqkhunlun wants the two client heads who kept back their gifts brought to the ring to explain themselves, and the clients want a stranger present who carries no tribe's word.

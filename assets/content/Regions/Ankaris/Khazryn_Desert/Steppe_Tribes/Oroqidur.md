@@ -116,6 +116,20 @@ The Oroqidur sell nothing on [[lore-celestialroad|the Celestial Road]] and take 
 
 The Oroqidur raid nobody, and nobody raids a tribe that nobody can find. What they fear is being found. A stranger who has seen the water and might find it again is the one danger the tribe takes steps against, and a rescued guest is watched for years after he leaves.
 
+## The People of the Tribe
+
+The office-holders of the Oroqidur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                    | Office              | Wants                                                                        |
+| ----------------------------------------- | ------------------- | ---------------------------------------------------------------------------- |
+| [[being-evurlunrqdr\|Evurlun Oroqidur]]   | Dovaq               | The water hidden, and to know who else has read the Buried Water             |
+| [[being-tavaqlunrqdr\|Tavaqlun Oroqidur]] | Shaman, Elder       | The prophecies sung true and no stranger's reading proving one wrong         |
+| [[being-rukjilaqrqdr\|Rukjilaq Oroqidur]] | War Captain         | Every lost traveler found alive and sent home under oath                     |
+| [[being-atazlunrqdr\|Atazlun Oroqidur]]   | Keeper of the Feud  | The tribe's feuds few and closed, though she has few horses left to pay with |
+| [[being-moltolizrqdr\|Moltoliz Oroqidur]] | Guide, Water-Warden | The water hidden and every guest sent home under oath                        |
+| [[being-atenhershr\|Atazkharu Oroqidur]]  | Hunter              | The peace of the water kept at Kherzulakhem between his journeys             |
+| [[being-narisahrvn\|Dujarlun Oroqidur]]   | Shaman              | A balance kept across the southern sea that her visions show threatened      |
+
 ## Hooks {#hooks}
 
 - A traveler the Oroqidur carried to their water and sent home under oath has been offered a fortune at [[place-qisomrktcmp|Qiiso]] for the way back. He has asked a party to help him refuse, and the buyer has asked the same party to help him accept.

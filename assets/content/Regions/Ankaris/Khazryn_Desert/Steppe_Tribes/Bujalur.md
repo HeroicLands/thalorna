@@ -80,6 +80,20 @@ The tribe has answered the gathering man's riders that the Bujalur winter in the
 
 The Bujalur hold that they have wintered in the foothills under one truce or another since before the March had walls. Their tellings of the League are of horse fairs, of truces sworn at the spring-forts, and of the winters when a union rose and the March turned the camps out.
 
+## The People of the Tribe
+
+The office-holders of the Bujalur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                       | Office       | Wants                                                                                |
+| -------------------------------------------- | ------------ | ------------------------------------------------------------------------------------ |
+| [[being-bujalqiimod\|Bujalqiimod Bujalur]]   | Dovaq        | The League's truce kept and the foothill grass his tribe's next winter               |
+| [[being-bujalyitboq\|Bujalyitboq Bujalur]]   | Camp Head    | His camp's herds grown and the camp raised above its place at the end of the line    |
+| [[being-evodlunbjlr\|Evodlun Bujalur]]       | Householder  | Every guest fed at her fire, and a witness that a disputed mare was bred in the camp |
+| [[being-bjlrcmphd\|Bujalur Camp Head]]       | Camp Head    | The foothill grass for his camp next winter                                          |
+| [[being-tavaqyemokbjlr\|Tavaqyemok Bujalur]] | Truce-Rider  | Every camp sworn in, and a promise to a truce-breaking camp kept at the count        |
+| [[being-dunlunbjlr\|Dunlun Bujalur]]         | Horse-Seller | The camp's name clean with the League's quartermaster after a branded horse was sold |
+| [[being-bjlrrdr\|Bujalur Rider]]             | Herder       | A good price at the horse fair and the camp's herd safe at night                     |
+
 ## Hooks {#hooks}
 
 - Bujalqiimod wants someone the March trusts to stand beside his truce-rider when the Lord Commander's officers come to count the camps, because the count is the first step of something: [[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}.

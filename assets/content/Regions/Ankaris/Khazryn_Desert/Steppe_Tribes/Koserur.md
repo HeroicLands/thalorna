@@ -110,6 +110,25 @@ The Koserur have held their three wells for generations by marrying a daughter w
 
 The Koserur raid nobody this year, because they have no riders to spare from the wells. What they fear is plain to every tent: a second dry year, which would leave them three wells for herds that need four; a Qibudur party at Idvaqkelod in the night; and the day the moot agrees to the Jobizur's terms and the Koserur become a name that families give when asked where they came from.
 
+## The People of the Tribe
+
+The office-holders of the Koserur and the others a party meets first, with what each wants now. Each has a note of their own.
+
+| Person                                       | Office                                  | Wants                                                                             |
+| -------------------------------------------- | --------------------------------------- | --------------------------------------------------------------------------------- |
+| [[being-ghotazkharu\|Ghotazkharu Koserur]]   | Dovaq                                   | The people to last even if the name does not, under Jobizur protection if need be |
+| [[being-orqazkenodksrr\|Orqazkenod Koserur]] | War Captain                             | The eight captives home from the Kenodur, and the Koserur kept the Koserur        |
+| [[being-tavaqkharuksrr\|Tavaqkharu Koserur]] | Elder, Keeper of the Feud               | The feuds paid in the tribe's own coin before it pays in its independence         |
+| [[being-sharlunksrr\|Sharlun Koserur]]       | Shaman                                  | The tribe's due from the storm, and who owed it                                   |
+| [[being-moltolizksrr\|Moltoliz Koserur]]     | Guide, Water-Warden                     | No second dry year, and the three wells holding for every herd left               |
+| [[being-shirvandkhrznd\|Koyozdovaq Koserur]] | Second of the Tigh'Savaran              | His daughter back from the Kenodur, riding alone if the captain waits             |
+| [[being-kavezhanmhvrn\|Jiboqyemok Koserur]]  | Scout of the Tigh'Savaran               | To learn which of two Kenodur camps holds the captives                            |
+| [[being-parvuzhanszdr\|Soqritjibun Koserur]] | Scout of the Tigh'Savaran               | Caution heard, and a track he has found followed                                  |
+| [[being-ashudarkhvndr\|Iqodbiiloq Koserur]]  | Scout of the Tigh'Savaran               | To ride into a Kenodur camp by night with fire arrows                             |
+| [[being-razasharvrdn\|Vuraqtoliz Koserur]]   | Master Archer of the Tigh'Savaran       | His debt to a Qibudur horse-trader cleared before the strike                      |
+| [[being-rostadartvrd\|Koduyaqnar Koserur]]   | Horse-Master of the Tigh'Savaran        | A witness to his reading of the wind before the strike                            |
+| [[being-nersadbrkrn\|Numaqyitboq Koserur]]   | Keeper of the Songs of the Tigh'Savaran | The names of the eight, so he can sing them rightly                               |
+
 ## Hooks {#hooks}
 
 - Ghotazkharu Koserur asks a party of guests, who owe no tribe anything, to carry his terms to the Jobizur dovaq and bring back her answer. A Koserur rider seen riding north would tell the warband what its dovaq is doing.
