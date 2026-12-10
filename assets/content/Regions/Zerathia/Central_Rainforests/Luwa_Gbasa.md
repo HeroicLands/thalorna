@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-The Luwa Gbasa is a river of black water, stained by the leaf-litter of the forest it drains, that flows south through the interior to the flooded forest and the grass beyond. Its current slackens into a drowned plain of standing trunks in the north, where [[place-drwndzgrt|the Drowned Ziggurat]] stands. Below that the [[affiliation-luwalatribe|Luwala Tribe]] hold the river, and at its southern end the [[affiliation-balolatribe|Balola Tribe]] hold the edge where the flooded forest meets the savannah.
+The Luwa Gbasa is a river of black water, stained by the leaf-litter of the forest it drains, that flows south through the interior to the flooded forest and the grass beyond. It rises in the valley of [[place-lpdkngcrt|the Leopard King's Court]], where its head and the head of the [[place-luwabolu|Luwa Bolu]] spill from one marsh. Its current slackens into a drowned plain of standing trunks in the north, where [[place-drwndzgrt|the Drowned Ziggurat]] stands. Below that the [[affiliation-luwalatribe|Luwala Tribe]] hold the river, and at its southern end the [[affiliation-balolatribe|Balola Tribe]] hold the edge where the flooded forest meets the savannah.
 
 ## The Land {#the-land}
 
@@ -37,7 +37,7 @@ The Luwala say the river took the dead of the court above them and gave them bac
 
 ## Converging Interests {#present}
 
-Salvage crews have reached the Dark River in greater numbers than in other years. The Luwala elders are divided on whether to bar the river or to sell guides to the lower plain, the Sewila have named the wrong river to every stranger who has found their pool, and the Balola have watched a Ruwozi rider ask for a guide where the swamp ends.
+The black water stands higher on the piles of the Luwala than their elders remember, and the drowned plain has spread into forest that was dry ground. Salvage crews have reached the Dark River in greater numbers than in other years. The Luwala elders are divided on whether to bar the river or to sell guides to the lower plain, the Sewila have named the wrong river to every stranger who has found their pool, and the Balola have watched a Ruwozi rider ask for a guide where the swamp ends.
 
 ## Hooks {#hooks}
 
@@ -58,3 +58,9 @@ Salvage crews have reached the Dark River in greater numbers than in other years
 
 [[place-cntrlrnfrsts|Central Rainforests]]
 : the forest it crosses
+
+[[place-lpdkngcrt|The Leopard King's Court]]
+: the valley where it rises
+
+[[place-luwabolu|Luwa Bolu]]
+: the Old River, which spills from the same marsh

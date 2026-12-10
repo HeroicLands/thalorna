@@ -65,7 +65,7 @@ Two [[lore-flksenali|Senali]] enclaves stand in the forest: [[affiliation-nclvsl
 
 ## The Rivers and the Tribes {#places}
 
-Two rivers carry most of what is known of the forest. The [[place-luwabolu|Luwa Bolu]], the Old River, rises beside [[place-lpdkngcrt|the Leopard King's Court]] and runs north through the gorge and out of the forest at its northern edge, and the [[place-luwagbasa|Luwa Gbasa]], the Dark River, runs south through the black water of the drowned plain to the flooded forest and the savannah's edge.
+Two rivers carry most of what is known of the forest. The [[place-luwabolu|Luwa Bolu]], the Old River, rises beside [[place-lpdkngcrt|the Leopard King's Court]] and runs north through the gorge and out of the forest at its northern edge, and the [[place-luwagbasa|Luwa Gbasa]], the Dark River, runs south through the black water of the drowned plain to the flooded forest and the savannah's edge. The two rivers share a head: the marsh on the floor of the Court's valley spills north into the Old River and south into the Dark River. Beyond the forest's northern edge the Old River cuts through the Northern Spurs and comes down through the cataract country to the [[affiliation-empireakhlth|Empire of Au'Khelathu]], where it is [[place-zumeleshrvr|the Zumelesh]] and its flood feeds the valley.
 
 The forest holds many tribes of a few hundred people each, every one a polity of one leader with four standings and nothing above it. Ten of them, by tradition:
 
@@ -80,7 +80,7 @@ The forest peoples and the traders also name places that no tribe keeps. Deep be
 
 ## The Present {#present}
 
-Salvage crews from the northern river-ports are coming up the Dark River in greater numbers than in other years, each with a story of a roof of green stone, and the river-tribes are divided on whether to bar them or to sell them guides. At the Leopard King's Court, gift-bearers report that no delegation has met the King in two seasons, and the iron that comes through the south is late this season.
+Salvage crews from the northern river-ports are coming up the Dark River in greater numbers than in other years, each with a story of a roof of green stone, and the river-tribes are divided on whether to bar them or to sell them guides. At the Leopard King's Court, gift-bearers report that no delegation has met the King in two seasons, and the iron that comes through the south is late this season. The Old River has run low through the last two rains, and the Lihola weirs stand dry in the season they should stand under water, while the black water of the Dark River stands higher on the piles of the Luwala.
 
 ## Religion
 
@@ -114,6 +114,10 @@ To the **east and west** the forests fade gradually into coastal terrain that ha
 [[place-greenhuts|The Green Huts]] is a dry-season camp of the Senali, long abandoned, and [[place-brokenstair|the Broken Stair]] is a closed hunting lodge of Magar-thubád.
 :::
 
+:::secret
+What the low Old River and the high Dark River mean for the flood of Au'Khelathu is set out for the GM in [[doc-zumeleshgm|Where the Zumelesh Rises (GM)]].
+:::
+
 ## See Also {#see-also}
 
 [[place-xerathia|Zerathia Continent]]
@@ -136,6 +140,9 @@ To the **east and west** the forests fade gradually into coastal terrain that ha
 
 [[place-luwabolu|Luwa Bolu]] · [[place-luwagbasa|Luwa Gbasa]]
 : the two named rivers
+
+[[place-zumeleshrvr|The Zumelesh]]
+: the river the Old River becomes below the first cataract
 
 [[lore-gorgfolkclt|Gorge-folk]]
 : the portage tribes of the gorge
