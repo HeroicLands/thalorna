@@ -14,7 +14,7 @@ data:
       depth: region
       sources: [affiliation-vyalendra2, place-vyalendra3, lore-vylndrkngs]
       summary: >-
-        Nilapati, a master of the indigo valleys, takes the cloth city and is crowned in it. His line lays out the palace quarter, the audience hall and the street-plan the shrena republic still lives in, and reigns for eleven kings, until about 150 AF. The shrenis' pattern-book rule is older than the crown.
+        Nilapati, a master of the indigo valleys, takes the cloth city and is crowned in it. His line lays out the palace quarter, the audience hall and the street-plan the shrena republic still lives in, and reigns for eleven kings, until about 70 AF. The shrenis' pattern-book rule is older than the crown.
       standing: single-source
       where:
         locus: [place-vyalendra3]

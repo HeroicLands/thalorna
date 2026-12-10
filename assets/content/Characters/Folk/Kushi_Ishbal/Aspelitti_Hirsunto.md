@@ -34,11 +34,11 @@ data:
 
 # Appearance {#appearance}
 
-Aspelitti Hirsunto is a man of 710 years who stands 6' 1" tall and is of medium build. His dark brown hair is cropped close, his eyes are brown, and his tanned skin is stained dark on the shins and feet by the swamp. He wears a short kilt of woven reed and a belt with a long knife, and he carries a light pole of grown wood. He moves through water without sound.
+Aspelitti Hirsunto is a man of 630 years who stands 6' 1" tall and is of medium build. His dark brown hair is cropped close, his eyes are brown, and his tanned skin is stained dark on the shins and feet by the swamp. He wears a short kilt of woven reed and a belt with a long knife, and he carries a light pole of grown wood. He moves through water without sound.
 
 # Dossier {#dossier}
 
-**Age 710. Warden of the Channels. Wants the channels clear and the herons undisturbed.**
+**Age 630. Warden of the Channels. Wants the channels clear and the herons undisturbed.**
 
 Aspelitti Hirsunto is a warden of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]], a hunter and a poler, who keeps the channels of the deep swamp. His hearth is Hirsunto, the hearth of the reed bed. He poles the channels in every season, clears what the floods choke and knows which of them a canoe from the rim can reach.
 

@@ -2067,11 +2067,11 @@ data:
       field: "Time: age, season, waiting and the long view"
       gloss: "patience"
       built: [sennevi, "-rsa"]
-    - form: nuuvatalkaro
+    - form: lonkutalkaro
       class: "n"
       field: "Time: age, season, waiting and the long view"
-      gloss: "the Age of Stars"
-      built: [nuuva, talkaro]
+      gloss: "the Age of the Deep Wood"
+      built: [lonku, talkaro]
     - form: koustorsa
       class: "n"
       field: "Time: age, season, waiting and the long view"
@@ -8717,7 +8717,7 @@ Three moves make regular built words in this lexicon. Fixed lexical forms are le
 
 **A suffix.** A word takes one of the derivational suffixes the language page lists, in the form its vowels call for. _Lorrami_ "woven cloth" holds back and neutral vowels and takes _-nno_ to give _lorraminno_ "a weaver"; _sìmme_ "the art" holds front vowels and takes _-nne_ to give _sìmmenne_ "one who works the art".
 
-**A compound.** Two words make one: the first describes the second and wears, the second keeps its own shape. _Kalpi_ "pale wood" and _lonku_ "the deep wood" give _halpilonku_ "a birch stand within the forest", the _k_ of the first worn to _h_. Nuuva "starlight" and _talkaro_ "an age" give _nuuvatalkaro_ "the Age of Stars"; nuuva opens on _n_, which is worn already, and does not change. Where the two words meet on two consonants the cluster table does not pair, they take the joining _e_ the language page sets out, as _patten_ and _leesì_ give _vatteneleesì_ "a way back".
+**A compound.** Two words make one: the first describes the second and wears, the second keeps its own shape. _Kalpi_ "pale wood" and _lonku_ "the deep wood" give _halpilonku_ "a birch stand within the forest", the _k_ of the first worn to _h_. _Lonku_ "the deep wood" and _talkaro_ "an age" give _lonkutalkaro_ "the Age of the Deep Wood"; _lonku_ opens on _l_, which is worn already, and does not change. Where the two words meet on two consonants the cluster table does not pair, they take the joining _e_ the language page sets out, as _patten_ and _leesì_ give _vatteneleesì_ "a way back".
 
 **A name.** A given name is a word in its plain form with a naming ending; a lineage name is the same word with the hearth ending. _Tirvali_ "the long road" gives the given names _Tirvalitti_ and _Tirvalitta_ and the lineage name _Tirvalinto_, "the hearth of the long road". The ending _-la_ is not used on _tirvali_, which already ends on _l_.
 

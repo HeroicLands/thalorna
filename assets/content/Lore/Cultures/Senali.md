@@ -50,7 +50,7 @@ data:
     - name: "Nelpenno"
       definition: "The Keeper of the Herbs, head office of the Enclave of Nelpesto, raised by every voice of the hearths; says aloud what the hearths agree and nothing they have not, and the empire classes the office Zhazho and deals with the enclave through it; built from nelpe (herbs) and -nno (the one who does it)"
     - name: "oltandiren aulirakko"
-      definition: "The Gathering on the End: the account of the Aulirakko called in the Age of Stars on how the world ends, which has never reached accord and so has never closed; built from oltandi (the end) and aulirakko"
+      definition: "The Gathering on the End: the account of the Aulirakko called in the Age of the Deep Wood on how the world ends, which has never reached accord and so has never closed; built from oltandi (the end) and aulirakko"
     - name: "Orvakkanno"
       definition: "The Keeper of the Living Wood, head office of the Enclave of Orvakkasto, raised by every voice of the hearths; keeps the standing forest and says aloud what the hearths agree; built from orvakka (the living wood) and -nno (the one who does it)"
     - name: "sendeppinnoren tellame"
@@ -105,7 +105,7 @@ This note is about how the Senali live, and how they orient themselves toward th
 
 The Senali call themselves Senali; one of them is a Senalo, and the adjective is Senalian. Humans know them by older names as well: the Elder Folk, and the Firstborn, a name taken from the Senali's own claim to have come first. A Senalo carries a given name and a lineage name, the name of the hearth that keeps it, and is called by the whole given name always. An epithet is added after it and never replaces it.
 
-They hold that they were the first of the speaking peoples to walk Thalorna. The claim is theirs: humans were already on the continents when they came, and the people they call the Earlier Strangers were older still. By their account, for a time they shared the continents only with the creatures and spirits that humans later called fae, and with scattered human bands who lived without cities, letters or settled tongues. The Senali call this their [Age of Stars]{.name data-type="lore/history"}. They remember it in song and describe it to no one.
+They hold that they were the first of the speaking peoples to walk Thalorna. The claim is theirs: humans were already on the continents when they came, and the people they call the Earlier Strangers were older still. By their account, for a time they shared the continents only with the creatures and spirits that humans later called fae, and with scattered human bands who lived without cities, letters or settled tongues. The Senali call this their [Age of the Deep Wood]{.name data-type="lore/history"}. They remember it in song and describe it to no one.
 
 The date of their arrival, about 7500 BF, is held no more closely than a century, and the Senali hold it least closely of all, because they do not share their reckoning of years with outsiders. Where they made landfall is not recorded.
 
@@ -134,7 +134,7 @@ The Senali keep their songs in mouths, and the few that have reached human hands
 - [[lore-ellevirsa|Guest-Right]] is the origin song cut into the standing stone at [[place-sirmenne|Sirmenne]] and sung at Aelirosse over a guest on the first night the guest sleeps there; its saying is the custom of guest-right itself, the welcome a guest owes to whoever comes after.
 - [[lore-saunari|The Oak-Warden's Sayings]] are the sayings an Oak-Warden of Aelirosse gave the Oak-Pupil he taught, in the grove, at the sickbed and at the ford, and an Oak-Pupil learns from them how to tend a grove, sit at a sickbed, read a dream and keep a silence.
 - [[lore-lamenthaulonna|The Lament of Haulonna]] is sung in Seirasto each time a traveler brings word from the north, calls five of Haulonna's dead by name, and leaves unsung the line that ends every other lament, because those dead are not yet gathered.
-- [[lore-gatheringend|The Gathering on the End]] is the account of the open convocation called in the Age of Stars on how the world ends, which has never agreed and so has never closed, and it is sung whole only when someone rises to add a speech to it.
+- [[lore-gatheringend|The Gathering on the End]] is the account of the open convocation called in the Age of the Deep Wood on how the world ends, which has never agreed and so has never closed, and it is sung whole only when someone rises to add a speech to it.
 - [[lore-theasking|The Asking]] is the Senali lay of the herdsman Dhargan, who sat four days at the wood's edge and asked, and of how his people came to keep the wood and to set the watch the Wardens walk.
 - [[lore-onewhostays|The Praise of the One Who Stays]] is the praise-song of the king who held the one crown of Eilwìth, one deed to a stanza and the king never named, and it shows how the Senali raise a lord: for things done, by every voice.
 - [[lore-seventowers|The Seven Towers]] is the elegy for the city of light cut into a cliff, and it breaks off at the word that would name the renegade's people.

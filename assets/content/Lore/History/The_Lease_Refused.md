@@ -45,7 +45,7 @@ data:
       accounts:
         - by: place-helionis
           says: >-
-            There were no dragons. None has been seen in western Ankaris in nearly eight centuries, the mounts were never displayed in any triumph, the galleries are the wrong size, and magic failing on a battlefield is exactly what a large working does. The Riders screened a corps of turncoats working suppression, and the records are missing because there is nothing in them.
+            There were no dragons. None has been seen in western Ankaris in nearly seven centuries, the mounts were never displayed in any triumph, the galleries are the wrong size, and magic failing on a battlefield is exactly what a large working does. The Riders screened a corps of turncoats working suppression, and the records are missing because there is nothing in them.
           agrees: denies
         - by: lore-aelendnppl
           says: >-
@@ -62,7 +62,7 @@ data:
           agrees: silent
       unresolved:
         - where the mounts were housed, the galleries under Arvel being rooms for men and a chest
-        - whether the ancestor pool will still receive what is held, after more than ten centuries out of it
+        - whether the ancestor pool will still receive what is held, after nearly ten centuries out of it
         - where the one binding went that the Therona's count came up short of
 ---
 

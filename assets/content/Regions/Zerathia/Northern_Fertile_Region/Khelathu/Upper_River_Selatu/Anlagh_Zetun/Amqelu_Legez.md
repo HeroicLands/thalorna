@@ -32,7 +32,7 @@ Two low floods have left the basin's harvest short and the granaries of [[place-
 
 ## History {#history}
 
-In 2378 ST (268 AF) the barges of the port carried the levies of [[affiliation-selatnlghztn|the Selat of Anlagh-Zetun]] down from the basin and brought the first sacks of freed grain back up, when the Halzi'a raised the upper river against the guard that held the granaries sealed ([[lore-sealedgran|The Battle of the Sealed Granaries]]).
+In 2298 ST (188 AF) the barges of the port carried the levies of [[affiliation-selatnlghztn|the Selat of Anlagh-Zetun]] down from the basin and brought the first sacks of freed grain back up, when the Halzi'a raised the upper river against the guard that held the granaries sealed ([[lore-sealedgran|The Battle of the Sealed Granaries]]).
 
 ## See Also {#see-also}
 

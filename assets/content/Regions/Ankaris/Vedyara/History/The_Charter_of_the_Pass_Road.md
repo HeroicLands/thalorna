@@ -3,14 +3,14 @@ shortcode: passcharter
 name: {full: The Charter of the Pass-Road}
 type: lore
 subType: history
-description: "About 60 AF the clans of the northern highlands and the Pass-Shrine line chartered a king, Himabira, to hold the road through Suryadvar; the smithing clans hold that the grant was the road and not the rock, and two centuries later the Priestly Court won its own hall at Suryagarha."
+description: "About 20 BF the clans of the northern highlands and the Pass-Shrine line chartered a king, Himabira, to hold the road through Suryadvar; the smithing clans hold that the grant was the road and not the rock, and two centuries later the Priestly Court won its own hall at Suryagarha."
 tags: [history, vedyara]
 data:
   culture: vedyariclt
   packFolder: vedyara
   events:
     - id: founding
-      when: ~60
+      when: ~-20
       kind: founding
       depth: region
       sources: [affiliation-shikhalaya, place-suryagarha, place-slvrgorges, place-estrnreach]
@@ -54,7 +54,7 @@ Forty paces separate the two council halls at [[place-suryagarha|Suryagarha]], a
 
 ## The Charter
 
-About 60 AF the clans of the northern highlands had a pass worth holding and no one to hold it. [[place-suryadvar|Suryadvar]] is the greatest of the crossings of the wall, with drinkable water through the winter below the spring at [[place-chandrprbh|Chandraprabhava]], and every caravan that used it paid whoever stood at the throat. The clans and [[affiliation-passshrineushtakas|the line of the Pass-Shrines]] chartered a king to stand there: [Himabira]{.name data-type="being/npc"}, a chieftain of one of the clans, given the road, the duty of building a citadel across its throat, and the customs of the traffic.
+About 20 BF the clans of the northern highlands had a pass worth holding and no one to hold it. [[place-suryadvar|Suryadvar]] is the greatest of the crossings of the wall, with drinkable water through the winter below the spring at [[place-chandrprbh|Chandraprabhava]], and every caravan that used it paid whoever stood at the throat. The clans and [[affiliation-passshrineushtakas|the line of the Pass-Shrines]] chartered a king to stand there: [Himabira]{.name data-type="being/npc"}, a chieftain of one of the clans, given the road, the duty of building a citadel across its throat, and the customs of the traffic.
 
 He built the citadel, and the hall of the [Martial Council]{.name data-type="affiliation/governmental"} of clan-chieftains was raised beside it. The kingdom was the clans' creature from the first day, and its succession still needs the Martial Council's acclamation.
 
@@ -64,7 +64,7 @@ The smithing clans of [[place-slvrgorges|the Silver Gorges]] were working lapis 
 
 ## The Second Hall
 
-About 260 AF the ushtakas of the great temple-complexes won a voice the charter had not given them, and the [Priestly Court]{.name data-type="affiliation/governmental"} got its hall: a temple court with a hall attached, raised forty paces from the Martial Council's door. In the same years the Martial Council acclaimed a younger brother over the expected heir, the first of the acclamations the kingdom remembers.
+About 180 AF the ushtakas of the great temple-complexes won a voice the charter had not given them, and the [Priestly Court]{.name data-type="affiliation/governmental"} got its hall: a temple court with a hall attached, raised forty paces from the Martial Council's door. In the same years the Martial Council acclaimed a younger brother over the expected heir, the first of the acclamations the kingdom remembers.
 
 ## What It Left {#what-it-left}
 

@@ -68,7 +68,7 @@ data:
             Men out of the water burned the Dawn Place, and nobody on the shore knows what they are or what they want.
           agrees: partly
       unresolved:
-        - whether the men who came in 699 and the men who came in 719 are one people
+        - whether the men who came in 619 and the men who came in 639 are one people
         - whether they will come again
 ---
 

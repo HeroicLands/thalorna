@@ -3,7 +3,7 @@ shortcode: clthndscrpt
 name: {full: Veldikko Script}
 type: skill
 subType: script
-description: "The starlight-hand of the Senali—a calligraphy in which the writing of a thing and the making of a thing are not held to be different acts."
+description: "The written hand of the Senali—a calligraphy in which the writing of a thing and the making of a thing are not held to be different acts."
 tags: []
 data:
   icon: icon-speaking
@@ -21,7 +21,7 @@ sohl:
   flags: {"thalorna": {script_family: Featural}}
 ---
 
-The Veldikko—the starlight-hand—is the writing of the [[lore-flksenali|Senali]]: organic, curved, fully connected letterforms that run right to left and give a page the look of vine-growth or moving water. Ligatures are constant rather than occasional; the vowels are marks above the consonant they follow, carrying length, pitch and stress, and because pitch does in Senali the work that stress does in other tongues, those marks are not ornament. They carry the rise of a question and the warmth or reproach laid over a called name, and with them a page can be heard as well as read. Ordinary writing leaves pitch out, and a poem may write it.
+The Veldikko—the written hand—is the writing of the [[lore-flksenali|Senali]]: organic, curved, fully connected letterforms that run right to left and give a page the look of vine-growth or moving water. Ligatures are constant rather than occasional; the vowels are marks above the consonant they follow, carrying length, pitch and stress, and because pitch does in Senali the work that stress does in other tongues, those marks are not ornament. They carry the rise of a question and the warmth or reproach laid over a called name, and with them a page can be heard as well as read. Ordinary writing leaves pitch out, and a poem may write it.
 
 The Veldikko is the Senali's own script, made for Senali. It is featural: each of the three places of articulation has its own family of letters, and within a family the stop, the fricative and the nasal share one shape at three grades. Its signs are not those of the [[skill-semrnscrpt|Semaron]], and the letter-for-sound mapping is set out in the [[skill-senalilng|Senali]] note.
 

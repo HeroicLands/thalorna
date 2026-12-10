@@ -3,7 +3,7 @@ shortcode: eleventhgran
 name: {full: The Eleventh Granary}
 type: place
 subType: site
-description: "The sealed granary of Anlagh-Zetun where the dead of the granary rising lie without rites since 268 AF: a withering, contained blood-field of moderate thinness that is worse in lean years, and the reason a festival throws bread over a wall."
+description: "The sealed granary of Anlagh-Zetun where the dead of the granary rising lie without rites since 188 AF: a withering, contained blood-field of moderate thinness that is worse in lean years, and the reason a festival throws bread over a wall."
 tags: [granary, haunted, sacred]
 data:
   banner: khelathubnr
@@ -20,7 +20,7 @@ The Eleventh Granary stands at the end of the granary row of [[place-anlaghzetun
 
 ## How It Was Made
 
-In 2378 ST (268 AF) the Halzi'a of the selat broke the god-king's guard at the granary gates ([[lore-sealedgran|the Battle of the Sealed Granaries]]). Several thousand lay dead between the domes, the guard and the levies together, and the living had no grain to pay the embalmers. One granary had been emptied to feed the guard, and the dead of both sides were thrown into it and shut in, with no rite said and no name entered. The selat meant to open it when the rites could be paid for. It never has.
+In 2298 ST (188 AF) the Halzi'a of the selat broke the god-king's guard at the granary gates ([[lore-sealedgran|the Battle of the Sealed Granaries]]). Several thousand lay dead between the domes, the guard and the levies together, and the living had no grain to pay the embalmers. One granary had been emptied to feed the guard, and the dead of both sides were thrown into it and shut in, with no rite said and no name entered. The selat meant to open it when the rites could be paid for. It never has.
 
 ## What Is There
 
@@ -43,7 +43,7 @@ A Reading held for the unnamed at the edge quiets the field for the night it is 
 
 ## Layers {#history}
 
-The granary was sealed in 2378 ST (268 AF), when the Halzi'a of the selat broke the god-king's guard at its gates and the dead of both sides were shut inside without rites ([[lore-sealedgran|the Battle of the Sealed Granaries]]).
+The granary was sealed in 2298 ST (188 AF), when the Halzi'a of the selat broke the god-king's guard at its gates and the dead of both sides were shut inside without rites ([[lore-sealedgran|the Battle of the Sealed Granaries]]).
 
 ## What Is There Now {#present}
 

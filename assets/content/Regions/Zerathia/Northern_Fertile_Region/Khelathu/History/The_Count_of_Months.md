@@ -3,7 +3,7 @@ shortcode: akhcountmon
 name: {full: The Count of Months}
 type: lore
 subType: history
-description: "1990 ST (121 BF) to 2281 ST (171 AF): the age of the clerks, in which the king-list begins to give a reign's months, the bureaus' alphabet is reduced from the sacred hand, and the bureaus of Galezkara take the shape they keep."
+description: "1990 ST (121 BF) to 2201 ST (91 AF): the age of the clerks, in which the king-list begins to give a reign's months, the bureaus' alphabet is reduced from the sacred hand, and the bureaus of Galezkara take the shape they keep."
 tags: [history, khelathu]
 data:
   packFolder: regkhhist
@@ -49,7 +49,7 @@ The age holds fourteen houses in all. The Keepers give the rest as the list give
 
 ## Its End
 
-The age closes in 2281 ST (171 AF), when the priesthood crowns the house the necropolis calls [[affiliation-garzinelrelu|Gar-Zin'el'Relu]], the struck house. From that crowning the list gives every reign whole ([[lore-akhstruckhs|the Struck House]]).
+The age closes in 2201 ST (91 AF), when the priesthood crowns the house the necropolis calls [[affiliation-garzinelrelu|Gar-Zin'el'Relu]], the struck house. From that crowning the list gives every reign whole ([[lore-akhstruckhs|the Struck House]]).
 
 ## See Also {#see-also}
 

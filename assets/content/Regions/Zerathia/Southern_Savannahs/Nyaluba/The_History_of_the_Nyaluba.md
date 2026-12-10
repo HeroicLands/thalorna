@@ -51,9 +51,9 @@ The clans did not fight each other between the Pact and the present war. They fo
 
 The Pact is renewed in person every fourth dry season at [[place-hetolubemo|Heto Lubemo]], the one Old Heto the Ngonzi open, and the Lobwezi griots carry the memory of each renewal. The Lubemo decides by the convergence of the five paramounts and never by vote, and a matter on which they cannot agree waits four years ([[affiliation-greatlubemo|the Great Lubemo]]).
 
-## The Pact in 720 AF
+## The Pact in 640 AF
 
-The Lubemo is being convened in 720 AF, and the matter the paramounts could not settle is a war begun since the last one: the Ruwozi against the Kolembozi. The convener is a party to it, and the Ngonzi, Sengala and Lobwezi must choose sides or hold the Pact by convergence ([[affiliation-greatlubemo#present|the Great Lubemo, The Present]]).
+The Lubemo is being convened in 640 AF, and the matter the paramounts could not settle is a war begun since the last one: the Ruwozi against the Kolembozi. The convener is a party to it, and the Ngonzi, Sengala and Lobwezi must choose sides or hold the Pact by convergence ([[affiliation-greatlubemo#present|the Great Lubemo, The Present]]).
 
 ## What It Left {#what-it-left}
 

@@ -14,7 +14,7 @@ data:
       depth: region
       sources: [lore-conchdoor, place-sangema, affiliation-janpdsvdyr]
       summary: >-
-        Taking the eastern janpodas one at a time, the conch-door adventurer makes an example of the one that will not submit: he shuts the sabhra of Tirnugram in its temple hall and fires the roof. The hall is its own pyre, so the dead pass, but the janpoda's record, survey and genealogies burn with it and the janpoda does not survive. The Melka of 320 mourns it on the roll in the same ten days it swears the Third Compact, divides its land among its neighbors, bricks up the hall, and the priests strike the adventurer's name from their speech.
+        Taking the eastern janpodas one at a time, the conch-door adventurer makes an example of the one that will not submit: he shuts the sabhra of Tirnugram in its temple hall and fires the roof. The hall is its own pyre, so the dead pass, but the janpoda's record, survey and genealogies burn with it and the janpoda does not survive. The Melka of 240 mourns it on the roll in the same ten days it swears the Third Compact, divides its land among its neighbors, bricks up the hall, and the priests strike the adventurer's name from their speech.
       standing: single-source
       where:
         locus: [place-tirnuhall]
