@@ -40,7 +40,7 @@ The admiralty's galleys guard the eastern trade that the city lives on, and the 
 
 ## History {#history}
 
-In [[lore-heladeastwar|the Eastern War]] of about 209 AF a fleet from the Vilérian coast took the harbors in a season, and the League, Nesthiros with it, was annexed as a province.
+In [[lore-heladeastwar|the Eastern War]] of about 129 AF a fleet from the Vilérian coast took the harbors in a season, and the League, Nesthiros with it, was annexed as a province.
 
 ## See Also {#see-also}
 

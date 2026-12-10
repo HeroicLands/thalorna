@@ -129,7 +129,7 @@ The silver of the peaks pays for the pass and the joint army, and the other four
 
 ## History {#history}
 
-The town held out for two years of siege about 212 AF ([[lore-heladcitadel|the Siege of the Silver Citadel]]), and the imperial _usos_'s office it accepted in the settlement survives as the military governor's seat.
+The town held out for two years of siege about 132 AF ([[lore-heladcitadel|the Siege of the Silver Citadel]]), and the imperial _usos_'s office it accepted in the settlement survives as the military governor's seat.
 
 ## See Also
 

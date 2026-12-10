@@ -54,7 +54,7 @@ The Black Flame is the faith of the holds, carried there by the cohort's officer
 
 ## History {#history}
 
-About 226 AF, six years after [[lore-ustaranschism|the Ústaran Schism]], a cohort of the legions in the east lost its officers to the Black Flame. The Orzas who would not proscribe the faith would not discipline them either, and settled the cohort on the high passes above Órashion as frontier colonists under its centurion, [Vezhnurikos]{.name data-type="being/npc"} ([[lore-heladvezhnur|The Vezhnur Settlement]]). The cohort married into the pass villages, its sons were raised to arms, and no one recalled it. The holds became a clan-country outside the charter of any city and have stayed outside it, and the League keeps them as a shield because the clans fight the raiders so that the League need not.
+About 146 AF, six years after [[lore-ustaranschism|the Ústaran Schism]], a cohort of the legions in the east lost its officers to the Black Flame. The Orzas who would not proscribe the faith would not discipline them either, and settled the cohort on the high passes above Órashion as frontier colonists under its centurion, [Vezhnurikos]{.name data-type="being/npc"} ([[lore-heladvezhnur|The Vezhnur Settlement]]). The cohort married into the pass villages, its sons were raised to arms, and no one recalled it. The holds became a clan-country outside the charter of any city and have stayed outside it, and the League keeps them as a shield because the clans fight the raiders so that the League need not.
 
 Whether the settlement was ordered or only allowed is not recorded.
 

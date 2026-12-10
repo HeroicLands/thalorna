@@ -3,7 +3,7 @@ shortcode: heladconcordat
 name: {full: The Concordat of Theory, en: [The Line of Practice]}
 type: lore
 subType: history
-description: "In the years after the Settlement of the Crowns, about 625 AF, the councils of Thirenae and Theradon agree with the Thordimalon's Helionis chapter the arrangement that holds today: a philosopher may study, teach and dispute arcane theory without belonging to the Order, so long as he does not practice."
+description: "In the years after the Settlement of the Crowns, about 545 AF, the councils of Thirenae and Theradon agree with the Thordimalon's Helionis chapter the arrangement that holds today: a philosopher may study, teach and dispute arcane theory without belonging to the Order, so long as he does not practice."
 tags: [history, hellad, freecitiesage]
 data:
   packFolder: helionis
@@ -64,7 +64,7 @@ A teacher of the [[affiliation-panepistmm|Epistémion]] (the Academy of Knowledg
 
 ## The Occasion
 
-[[lore-crownssettle|The Settlement of the Crowns]] left [[place-helionis|Helionis]] on the chancery's roll as a province whose cities kept their own magistrates. The Order's chapter in Helionis, among the most prestigious in the order, now treated with the cities' councils and not with an imperial _therkos_ (governor). In the years that followed, about 625, the councils of [[affiliation-thyrenae|Thirenae]] and [[affiliation-theradon|Theradon]], the cities with the oldest colleges, sat down with the chapter and wrote out terms.
+[[lore-crownssettle|The Settlement of the Crowns]] left [[place-helionis|Helionis]] on the chancery's roll as a province whose cities kept their own magistrates. The Order's chapter in Helionis, among the most prestigious in the order, now treated with the cities' councils and not with an imperial _therkos_ (governor). In the years that followed, about 545, the councils of [[affiliation-thyrenae|Thirenae]] and [[affiliation-theradon|Theradon]], the cities with the oldest colleges, sat down with the chapter and wrote out terms.
 
 ## The Terms
 

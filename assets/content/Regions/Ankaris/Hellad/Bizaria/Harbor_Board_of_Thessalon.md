@@ -45,4 +45,4 @@ The **Harbor Board of Thessalon** governs [[place-thessalon|Thessalon]], a harbo
 
 ## History {#history}
 
-The board answers to the Bizarian League, which the Eastern War annexed to the empire about 209 AF, and Thessalon's harbormaster has run the harbor day to day under it.
+The board answers to the Bizarian League, which the Eastern War annexed to the empire about 129 AF, and Thessalon's harbormaster has run the harbor day to day under it.

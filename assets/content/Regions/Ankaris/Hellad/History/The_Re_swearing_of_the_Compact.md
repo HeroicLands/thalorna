@@ -3,7 +3,7 @@ shortcode: heladreswear
 name: {full: The Re-swearing of the Compact, en: [The Garrison Oath]}
 type: lore
 subType: history
-description: "About 571 AF, with the imperial garrisons in the passes at a third of their strength and unpaid, the five cities' councils meet in the Merchant Hall of Krusteikhos, re-swear the Compact of 157 BF from the old text, pay the frontier forts' garrisons themselves, and take the three frontier districts as common territory under lords they commission."
+description: "About 491 AF, with the imperial garrisons in the passes at a third of their strength and unpaid, the five cities' councils meet in the Merchant Hall of Krusteikhos, re-swear the Compact of 157 BF from the old text, pay the frontier forts' garrisons themselves, and take the three frontier districts as common territory under lords they commission."
 tags: [history, hellad, driftage]
 data:
   packFolder: byzaria
@@ -81,7 +81,7 @@ No city could pay the forts alone. No city would let another pay them, because a
 
 ## The Hall
 
-In about 571 the councils of the five cities met in the Merchant Hall of [[place-khryshteikhos2|Krusteikhos]] under [Kerdhanáhr Fótamikot]{.name data-type="being/npc"}, the chair of the council, and had the old copy of the [[lore-heladcompact|Compact]] brought out and read. The edict of the Orzas that had dissolved it was on the chancery's roll and nowhere else. The councils swore the old text over again, in the order of the old text, and in the Hall where the five had first met.
+In about 491 the councils of the five cities met in the Merchant Hall of [[place-khryshteikhos2|Krusteikhos]] under [Kerdhanáhr Fótamikot]{.name data-type="being/npc"}, the chair of the council, and had the old copy of the [[lore-heladcompact|Compact]] brought out and read. The edict of the Orzas that had dissolved it was on the chancery's roll and nowhere else. The councils swore the old text over again, in the order of the old text, and in the Hall where the five had first met.
 
 They did three things. They paid the garrisons themselves, from a common treasury the five filled in proportion to their trade, and raised the conscripts to staff them. They took the three frontier districts as common territory, outside any city's charter, because each city would sooner see a district belong to none than to another. And they set a lord over each district by commission of the council, answerable to the council for the paying and the staffing of the forts. Imperial officers still held the passes, the tariffs and the muster in law, and set the rolls and the tariff.
 

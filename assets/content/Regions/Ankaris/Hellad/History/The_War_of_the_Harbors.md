@@ -3,7 +3,7 @@ shortcode: heladharbors
 name: {full: The War of the Harbors, en: [The Three Summers]}
 type: lore
 subType: history
-description: "From about 548 to about 551 AF Pelagora closes the coast to Thirenaean and Kalidrian ships that will not pay its dues, and the Helionite cities fight each other for the first time in eight and a half centuries: three summers of battle end with no border moved, every herald crossing every field and every city taking its dead home."
+description: "From about 468 to about 471 AF Pelagora closes the coast to Thirenaean and Kalidrian ships that will not pay its dues, and the Helionite cities fight each other for the first time in eight and a half centuries: three summers of battle end with no border moved, every herald crossing every field and every city taking its dead home."
 tags: [history, hellad, driftage]
 data:
   packFolder: helionis
@@ -75,11 +75,11 @@ At the edge of a ridge in the Helionite hills there is a stone, left by The War 
 
 When the legions went north in the years after [[lore-threewinters|the Three Winters]], the cities of [[place-helionis|Helionis]] found that nobody was left to forbid them to fight. The [[affiliation-vylarinmpr|Empire]] kept its name on the chancery's roll and took its soldiers home, and the councils of the cities took up their own levies for the first time since the [Vilérian Republic]{.name data-type="affiliation/polity"}'s conquest.
 
-[[affiliation-pelagora|Pelagora]] held the harbors, and since its separate peace it had held them as the Republic's naval ally, with no one to ask what it charged. In about 548 its assembly, led by the strátimor [Rhézamos Férandides]{.name data-type="being/npc"}, voted a schedule of dues on every hull that used a Pelagoran harbor, and closed the coast to the Thirenaean and Kalidrian ships that would not pay it.
+[[affiliation-pelagora|Pelagora]] held the harbors, and since its separate peace it had held them as the Republic's naval ally, with no one to ask what it charged. In about 468 its assembly, led by the strátimor [Rhézamos Férandides]{.name data-type="being/npc"}, voted a schedule of dues on every hull that used a Pelagoran harbor, and closed the coast to the Thirenaean and Kalidrian ships that would not pay it.
 
 ## The Three Summers
 
-The war lasted from about 548 to about 551 and was fought in the summers. Pelagora's fleet held the coast, [[affiliation-thyrenae|Thirenae]] and [[affiliation-kalydria|Kalidria]] raised levies and marched on the Pelagoran hinterland, and the armies met twice in the hills and once on the coast road. The first battle went to the fleet's marines and the second to the levies. The third was a draw in which neither side could hold the ground it won.
+The war lasted from about 468 to about 471 and was fought in the summers. Pelagora's fleet held the coast, [[affiliation-thyrenae|Thirenae]] and [[affiliation-kalydria|Kalidria]] raised levies and marched on the Pelagoran hinterland, and the armies met twice in the hills and once on the coast road. The first battle went to the fleet's marines and the second to the levies. The third was a draw in which neither side could hold the ground it won.
 
 It was the first war among the Helionite cities in the eight and a half centuries since the conquest, and nobody knew how to fight it. Both sides sent their heralds across the field after each battle to ask for the dead, as the custom of [[lore-firstgames|the First Games]] required, and both sides gave the dead up. The custom held with no imperial officer present to enforce it.
 

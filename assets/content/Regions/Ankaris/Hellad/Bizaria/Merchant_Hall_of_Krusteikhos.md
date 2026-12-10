@@ -36,11 +36,11 @@ The Hall's reach runs into the hinterland. It appoints the prefect who holds [[p
 
 ## History {#history}
 
-The councils of the five cities met at the plateau's edge in 157 BF and swore the Compact, and the Hall was built where they met. The League council met in it until [[lore-heladeastwar|the Eastern War]] annexed the League about 209 AF, when the Orzas's edict dissolved the Compact and the council ceased to meet.
+The councils of the five cities met at the plateau's edge in 157 BF and swore the Compact, and the Hall was built where they met. The League council met in it until [[lore-heladeastwar|the Eastern War]] annexed the League about 129 AF, when the Orzas's edict dissolved the Compact and the council ceased to meet.
 
-About 455 AF the city weigher of Krusteikhos had the tax-farmers' brass standard carried into the Hall and weighed it against the city's own, in front of the council, the guilds and the whole floor, and proved it heavy. The concession that followed left each city keeping its standard in its own merchant hall under a Warden of the Weights it elects ([[lore-heladweighing|The Weighing at Krusteikhos]]).
+About 375 AF the city weigher of Krusteikhos had the tax-farmers' brass standard carried into the Hall and weighed it against the city's own, in front of the council, the guilds and the whole floor, and proved it heavy. The concession that followed left each city keeping its standard in its own merchant hall under a Warden of the Weights it elects ([[lore-heladweighing|The Weighing at Krusteikhos]]).
 
-About 571 AF, with the imperial garrisons in the passes unpaid, the councils met in the Hall again, had the old copy of the Compact brought out and read, and swore it a second time ([[lore-heladreswear|The Re-swearing of the Compact]]). The custom of reading the Compact at the opening of each session dates from that afternoon. The council met in the Hall about 584 AF to pass [[lore-heladordinance|the Ordinance of Arbiters]].
+About 491 AF, with the imperial garrisons in the passes unpaid, the councils met in the Hall again, had the old copy of the Compact brought out and read, and swore it a second time ([[lore-heladreswear|The Re-swearing of the Compact]]). The custom of reading the Compact at the opening of each session dates from that afternoon. The council met in the Hall about 504 AF to pass [[lore-heladordinance|the Ordinance of Arbiters]].
 
 ## Hooks {#hooks}
 

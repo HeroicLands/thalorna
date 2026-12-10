@@ -123,7 +123,7 @@ The guilds and the merchant-princes share the council, and the guilds decide how
 
 ## History {#history}
 
-Órashion entered the Compact of the Five with the other four cities about 157 BF. The Eastern War of about 209 AF annexed the League as a province, and the guild council kept its seat.
+Órashion entered the Compact of the Five with the other four cities about 157 BF. The Eastern War of about 129 AF annexed the League as a province, and the guild council kept its seat.
 
 ## See Also
 

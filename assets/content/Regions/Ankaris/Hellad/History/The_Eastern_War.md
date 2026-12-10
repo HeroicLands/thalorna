@@ -3,7 +3,7 @@ shortcode: heladeastwar
 name: {full: The Eastern War, en: [The Annexation of the League]}
 type: lore
 subType: history
-description: "Between about 209 and about 214 AF, in the Age of Conquest under the Orzas Karomfos, the legions come over the mountains from Helionis, a fleet takes the harbors in a season and the Bizarian League is annexed as a province, its Compact dissolved by edict and its passes, tariffs and muster passed to imperial officers."
+description: "Between about 129 and about 134 AF, in the Age of Conquest under the Orzas Karomfos, the legions come over the mountains from Helionis, a fleet takes the harbors in a season and the Bizarian League is annexed as a province, its Compact dissolved by edict and its passes, tariffs and muster passed to imperial officers."
 tags: [history, hellad, peaceage]
 data:
   packFolder: byzaria
@@ -61,7 +61,7 @@ data:
 
 ## The Legions
 
-The Orzas [Karomfos]{.name data-type="being/npc"} reigned over the [[affiliation-vylarinmpr|Vilérian Empire]] in [The Age of Conquest]{.name data-type="lore/calendar"}, from about 209, and in the first years of his reign the legions that were fighting in the west were not the only ones he sent out. A force came over the mountains from [[place-helionis|Helionis]], where the [Vilérian Republic]{.name data-type="affiliation/polity"}'s old province had given the Empire a road, and a fleet from the Vilérian coast took the harbors of the eastern straits in a single season. The five cities of the [[affiliation-byzarianlg|League]] were cut from the sea and then from each other.
+The Orzas [Karomfos]{.name data-type="being/npc"} reigned over the [[affiliation-vylarinmpr|Vilérian Empire]] in [The Age of Conquest]{.name data-type="lore/calendar"}, from about 129, and in the first years of his reign the legions that were fighting in the west were not the only ones he sent out. A force came over the mountains from [[place-helionis|Helionis]], where the [Vilérian Republic]{.name data-type="affiliation/polity"}'s old province had given the Empire a road, and a fleet from the Vilérian coast took the harbors of the eastern straits in a single season. The five cities of the [[affiliation-byzarianlg|League]] were cut from the sea and then from each other.
 
 ## The Edict
 

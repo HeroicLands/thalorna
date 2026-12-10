@@ -32,7 +32,7 @@ Krusteikhos grows little on the edge of the plateau and eats what the villages o
 
 ## History {#history}
 
-The councils of the five cities met at the plateau's edge in 157 BF to swear [[lore-heladcompact|the Compact of the Five]], and the Merchant Hall stands where they met. The League council ceased to meet in the Hall when [[lore-heladeastwar|the Eastern War]] annexed the League about 209 AF. The city weigher proved the tax-farmers' brass standard heavy in the Hall about 455 AF ([[lore-heladweighing|The Weighing at Krusteikhos]]), and the councils swore the Compact again in the Hall about 571 AF ([[lore-heladreswear|The Re-swearing of the Compact]]).
+The councils of the five cities met at the plateau's edge in 157 BF to swear [[lore-heladcompact|the Compact of the Five]], and the Merchant Hall stands where they met. The League council ceased to meet in the Hall when [[lore-heladeastwar|the Eastern War]] annexed the League about 129 AF. The city weigher proved the tax-farmers' brass standard heavy in the Hall about 375 AF ([[lore-heladweighing|The Weighing at Krusteikhos]]), and the councils swore the Compact again in the Hall about 491 AF ([[lore-heladreswear|The Re-swearing of the Compact]]).
 
 ## Current Situation {#present}
 

@@ -131,7 +131,7 @@ The caravansary masters and the village councils of the Southern March keep the 
 
 ## History {#history}
 
-The Compact of the Five joined Karvashion to the other four cities about 157 BF, and the Eastern War of about 209 AF left its council of caravansary masters in place.
+The Compact of the Five joined Karvashion to the other four cities about 157 BF, and the Eastern War of about 129 AF left its council of caravansary masters in place.
 
 ## See Also
 

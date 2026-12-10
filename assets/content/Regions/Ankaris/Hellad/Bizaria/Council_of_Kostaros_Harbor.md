@@ -45,4 +45,4 @@ The **Council of Kostaros Harbor** governs [[place-kostaros|Kostaros]], one of t
 
 ## History {#history}
 
-The harbor was planted as the daughter-port of the Helionite city-state of Kostaros in the colonizing centuries, and its council answers to the Bizarian League, which the Eastern War annexed to the empire as a province about 209 AF.
+The harbor was planted as the daughter-port of the Helionite city-state of Kostaros in the colonizing centuries, and its council answers to the Bizarian League, which the Eastern War annexed to the empire as a province about 129 AF.

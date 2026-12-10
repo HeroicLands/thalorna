@@ -3,7 +3,7 @@ shortcode: heladordinance
 name: {full: The Ordinance of Arbiters, en: [The Burnt Yards Ordinance]}
 type: lore
 subType: history
-description: "About 584 AF a feud between two shipping houses of Nesthiros burns the yards and half the harbor district in a night, and the League council answers with an ordinance: a dispute between chartered men goes to an arbiter both sides name, the guilds enforce the ruling, and a man who takes private revenge loses his charter and his contracts."
+description: "About 504 AF a feud between two shipping houses of Nesthiros burns the yards and half the harbor district in a night, and the League council answers with an ordinance: a dispute between chartered men goes to an arbiter both sides name, the guilds enforce the ruling, and a man who takes private revenge loses his charter and his contracts."
 tags: [history, hellad, driftage]
 data:
   packFolder: byzaria
@@ -59,7 +59,7 @@ A Bizarian asked why his country has so little feud answers that it is cheaper n
 
 ## The Fire
 
-About 584 two shipping houses of [[place-nesthiros2|Nesthiros]] fell out over a contract for the carriage of silver, and each house decided that the other's ships were the proper price of the quarrel. On one night in that year the yards where both houses built and mended their hulls burned, and the fire took half the harbor district with it. The city's admiralty could not say which house had set it, and neither house would say.
+About 504 two shipping houses of [[place-nesthiros2|Nesthiros]] fell out over a contract for the carriage of silver, and each house decided that the other's ships were the proper price of the quarrel. On one night in that year the yards where both houses built and mended their hulls burned, and the fire took half the harbor district with it. The city's admiralty could not say which house had set it, and neither house would say.
 
 ## The Ordinance
 

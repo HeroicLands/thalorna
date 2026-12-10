@@ -45,4 +45,4 @@ The **Magistracy of Thálassos** is the office of the town's magistrate, [[being
 
 ## History {#history}
 
-The magistracy answers to the Bizarian League, which the Eastern War annexed to the empire about 209 AF. The town's protected natural harbor is what made it a refuge for ships caught by seasonal storms.
+The magistracy answers to the Bizarian League, which the Eastern War annexed to the empire about 129 AF. The town's protected natural harbor is what made it a refuge for ships caught by seasonal storms.

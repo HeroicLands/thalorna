@@ -30,7 +30,7 @@ Heralds touch the stone before each war season, and the city-states whose herald
 
 ## History {#history}
 
-The war lasted from about 548 to about 551 AF and was fought in the summers. After the last battle the heralds of the three cities met on the field and exchanged the dead across a ridge, and the stone was set where they met. Because every city took its dead home, the war left no blood-field, which is why the Helionite hills have only [[place-sourplain|the Sour Plain]]: the one battle in Helionis where no herald could cross.
+The war lasted from about 468 to about 471 AF and was fought in the summers. After the last battle the heralds of the three cities met on the field and exchanged the dead across a ridge, and the stone was set where they met. Because every city took its dead home, the war left no blood-field, which is why the Helionite hills have only [[place-sourplain|the Sour Plain]]: the one battle in Helionis where no herald could cross.
 
 Where the dead were exchanged after the last battle is unresolved. The Pelagoran and the Thirenaean heralds place it on different sides of the same ridge ([[lore-heladharbors|the War of the Harbors]]).
 

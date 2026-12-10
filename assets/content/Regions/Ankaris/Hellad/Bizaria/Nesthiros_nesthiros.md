@@ -139,7 +139,7 @@ The council and the admiralty share one table, and the fleet that keeps pirates 
 
 ## History {#history}
 
-The captains of Nesthiros have traded with the coasts of Midhalión and Zerathia for a thousand years, and the Eastern War of about 209 AF brought the city-state into the empire with the rest of the League.
+The captains of Nesthiros have traded with the coasts of Midhalión and Zerathia for a thousand years, and the Eastern War of about 129 AF brought the city-state into the empire with the rest of the League.
 
 ## See Also
 

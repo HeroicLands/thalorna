@@ -43,7 +43,7 @@ The ramp stays because the city has never cut it. A city that keeps its granarie
 
 ## History {#history}
 
-When the legions came over the mountains about 212 AF the commander of the Citadel, [Mathirkar Gheranikot]{.name data-type="being/npc"}, shut the gates and cut the road below the west gate. The legions built their ramp up the mountainside below the walls and their two camps beside it, and for two years they did not move. The city was fed through the mine tunnels, and at the end of the second winter it surrendered on terms that left it its walls, its own garrison and an imperial _usos_ of the pass sitting with its council. The legions marched away and left the ramp where it stood.
+When the legions came over the mountains about 132 AF the commander of the Citadel, [Mathirkar Gheranikot]{.name data-type="being/npc"}, shut the gates and cut the road below the west gate. The legions built their ramp up the mountainside below the walls and their two camps beside it, and for two years they did not move. The city was fed through the mine tunnels, and at the end of the second winter it surrendered on terms that left it its walls, its own garrison and an imperial _usos_ of the pass sitting with its council. The legions marched away and left the ramp where it stood.
 
 ## Hooks {#hooks}
 

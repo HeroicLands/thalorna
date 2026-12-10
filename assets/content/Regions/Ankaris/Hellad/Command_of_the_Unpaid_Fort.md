@@ -3,7 +3,7 @@ shortcode: cmmndnpdfrt
 name: {full: Command of the Unpaid Fort, en: [The Fort's Commission]}
 type: affiliation
 subType: polity
-description: "The hereditary garrison command that holds the Unpaid Fort and its pass, keeping an imperial commission nobody has paid since 619 AF."
+description: "The hereditary garrison command that holds the Unpaid Fort and its pass, keeping an imperial commission nobody has paid since 539 AF."
 tags: []
 data:
   culture: vylarianclt
@@ -71,7 +71,7 @@ The commander is old, and the heir will not take the commission unless the chanc
 
 ## History {#history}
 
-The [[affiliation-vylarinmpr|Empire]]'s engineers built the fort to hold the pass in the years when a legion garrisoned Hellád and the road between the two halves of the province ran through it, and its commander held a commission signed by the Orzas's chancery and paid from [[affiliation-tarmex|The Tarmeks Orzan]]. About 619 AF [[lore-crownssettle|the Settlement of the Crowns]] left the far forts' commissions unpaid without revoking them, and the commission has passed within the commander's house from parent to child since, with a report sent to the chancery every spring.
+The [[affiliation-vylarinmpr|Empire]]'s engineers built the fort to hold the pass in the years when a legion garrisoned Hellád and the road between the two halves of the province ran through it, and its commander held a commission signed by the Orzas's chancery and paid from [[affiliation-tarmex|The Tarmeks Orzan]]. About 539 AF [[lore-crownssettle|the Settlement of the Crowns]] left the far forts' commissions unpaid without revoking them, and the commission has passed within the commander's house from parent to child since, with a report sent to the chancery every spring.
 
 ## Hook
 

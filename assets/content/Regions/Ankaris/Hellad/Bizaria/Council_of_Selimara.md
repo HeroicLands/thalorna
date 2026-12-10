@@ -45,4 +45,4 @@ The **Council of Selímara** governs the market town of [[place-selimara|Selíma
 
 ## History {#history}
 
-The council sits under the Bizarian League, whose Compact of the Five dates from about 157 BF and which the Eastern War annexed to the empire about 209 AF. The League's ledgers record the town only as tolls collected.
+The council sits under the Bizarian League, whose Compact of the Five dates from about 157 BF and which the Eastern War annexed to the empire about 129 AF. The League's ledgers record the town only as tolls collected.

@@ -78,9 +78,9 @@ An age begins on a Vilérian year, and a year of the age is counted from there. 
 - A year of the Daughter-Cities, _m_, is the year 801 - _m_ BF, so year 1 is 800 BF and year 400 is 401 BF.
 - A year of the Federation and the Fire is the year 401 - _m_ BF.
 - A year of [The Province and the Compact]{.name data-type="lore/calendar"} is the year 313 - _m_ BF up to year 312, which is 1 BF; year 313 is 1 AF, and from there the year is _m_ - 312 AF.
-- A year of [The Imperial Peace]{.name data-type="lore/calendar"} is the year 208 + _m_ AF, of [The Drift]{.name data-type="lore/calendar"} 511 + _m_ AF, and of [The Free Cities]{.name data-type="lore/calendar"} 619 + _m_ AF.
+- A year of [The Imperial Peace]{.name data-type="lore/calendar"} is the year 128 + _m_ AF, of [The Drift]{.name data-type="lore/calendar"} 431 + _m_ AF, and of [The Free Cities]{.name data-type="lore/calendar"} 539 + _m_ AF.
 
-So 1 [Lizelandi]{.name data-type="lore/calendar"} 571 in the Vilérian Calendar is 1 [Anthir]{.name data-type="lore/calendar"} 60 HR, the first morning of the sixtieth year of the Drift, and the present year, 720 AF, is the hundred and first of the Free Cities.
+So 1 [Lizelandi]{.name data-type="lore/calendar"} 491 in the Vilérian Calendar is 1 [Anthir]{.name data-type="lore/calendar"} 60 HR, the first morning of the sixtieth year of the Drift, and the present year, 640 AF, is the hundred and first of the Free Cities.
 
 ## The Seven Ages
 
@@ -89,10 +89,10 @@ So 1 [Lizelandi]{.name data-type="lore/calendar"} 571 in the Vilérian Calendar 
 | The Landings                 | HL      | about 1300 BF to about 801 BF | ships from the north-west, the first sanctuaries, and the first Games                        |
 | The Daughter-Cities          | HD      | about 800 BF to about 401 BF  | the cities send colonists over the sea and up onto the eastern plateau                       |
 | The Federation and the Fire  | HF      | about 400 BF to 313 BF        | the Epistémion federates the schools, and the Republic's war breaks them                     |
-| The Province and the Compact | HP      | 312 BF to about 208 AF        | Helionis keeps its councils under the Republic, and the five eastern cities bind themselves  |
-| The Imperial Peace           | HI      | 209 to 511                    | Bizaria annexed, the Celestial Road at its busiest, and Helionis the empire's cultural heart |
-| The Drift                    | HR      | 512 to 619                    | the legions leave, the cities defend themselves, and the Compact is sworn again              |
-| The Free Cities              | HC      | 620 to the present, 720       | a province on paper, a neutral League, and forts the empire no longer pays                   |
+| The Province and the Compact | HP      | 312 BF to about 128 AF        | Helionis keeps its councils under the Republic, and the five eastern cities bind themselves  |
+| The Imperial Peace           | HI      | 129 to 431                    | Bizaria annexed, the Celestial Road at its busiest, and Helionis the empire's cultural heart |
+| The Drift                    | HR      | 432 to 539                    | the legions leave, the cities defend themselves, and the Compact is sworn again              |
+| The Free Cities              | HC      | 540 to the present, 640       | a province on paper, a neutral League, and forts the empire no longer pays                   |
 
 ### The Landings, about 1300 BF to about 801 BF
 
@@ -106,19 +106,19 @@ Cities short of land send out colonists: [[affiliation-pelagora|Pelagora]] plant
 
 Some sixty-five years of the Epistémion (the Academy of Knowledge) are followed by the [Vilérian Republic]{.name data-type="affiliation/polity"}'s war on [[place-helionis|Helionis]] ([[lore-helionscnq|The Conquest of Helionis]]). A Korinthean mage-warlord's working turns on his own levy ([[lore-heladturnedwrk|The Turned Working]]), Pelagora makes a separate peace ([[lore-heladpelagtrty|The Pelagoran Treaty]]), and Thirenae falls ([[lore-heladthyrsiege|The Siege of Thirenae]]). It ends when the commissioners of [[affiliation-seldan|Seldan]], the Senate, walk into the colleges.
 
-### The Province and the Compact, 312 BF to about 208 AF
+### The Province and the Compact, 312 BF to about 128 AF
 
 Helionis is a province whose cities keep their councils and teach their conquerors; the [[affiliation-slvrvlacdmy|Academy of the Silver Veil]] is founded to win by influence what was lost by arms ([[lore-heladsilverveil|The Founding of the Silver Veil]]). In the east the five cities break a steppe host at the springs ([[lore-heladwells|The Battle of the Wells]]) and bind themselves ([[lore-heladcompact|The Compact of the Five]]). It ends when the legions come over the mountains into [[place-byzariargn|Bizaria]] ([[lore-heladeastwar|The Eastern War]]).
 
-### The Imperial Peace, 209 to 511
+### The Imperial Peace, 129 to 431
 
 Bizaria is annexed after a two-year siege of [[place-argyrteikhos2|Argirteikhos]], the Silver Citadel ([[lore-heladcitadel|The Siege of the Silver Citadel]]), and a [[affiliation-blackflame|Black Flame cohort]] is settled on the high passes ([[lore-heladvezhnur|The Vezhnur Settlement]]). [[lore-celestialroad|The Celestial Road]] fills the ports with every tongue, and the city weigher of [[place-khryshteikhos2|Krusteikhos]] proves the tax-farmers' standard false ([[lore-heladweighing|The Weighing at Krusteikhos]]). It ends when three winters run together in the north and the legions march away from the east.
 
-### The Drift, 512 to 619
+### The Drift, 432 to 539
 
 The cities defend themselves. Helionis fights its first war among its own cities in eight and a half centuries ([[lore-heladharbors|The War of the Harbors]]) and invents the rules that keep the next one small ([[lore-heladtruce|The Truce of the Games]]). The five re-swear the Compact ([[lore-heladreswear|The Re-swearing of the Compact]]) and ban private revenge ([[lore-heladordinance|The Ordinance of Arbiters]]). It ends when [[lore-crownssettle|the Settlement of the Crowns]] writes down what the cities have already taken.
 
-### The Free Cities, 620 to the present
+### The Free Cities, 540 to the present
 
 The present: Helionis a province on paper with its own magistrates, the [[affiliation-byzarianlg|League]] neutral and indispensable, unpaid forts in the interior, and the arrangement between the philosophers and the [[affiliation-ordoarcanis|Arcane Order]] that still holds ([[lore-heladconcordat|The Concordat of Theory]]).
 

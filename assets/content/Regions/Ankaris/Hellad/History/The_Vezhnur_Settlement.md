@@ -3,7 +3,7 @@ shortcode: heladvezhnur
 name: {full: The Vezhnur Settlement, en: [The Cohort in the Passes]}
 type: lore
 subType: history
-description: "About 226 AF, six years after the Ústaran Schism, a cohort whose officers have gone over to the Black Flame is settled on the high passes above Órashion as frontier colonists under its centurion Vezhnurikos by an Orzas who will not proscribe the faith, marries into the pass villages and is never recalled."
+description: "About 146 AF, six years after the Ústaran Schism, a cohort whose officers have gone over to the Black Flame is settled on the high passes above Órashion as frontier colonists under its centurion Vezhnurikos by an Orzas who will not proscribe the faith, marries into the pass villages and is never recalled."
 tags: [history, hellad, peaceage]
 data:
   packFolder: byzaria
@@ -62,7 +62,7 @@ The [[affiliation-byzarianlg|League]] tolerates the clans above [[place-orashion
 
 ## The Cohort
 
-About 226, six years after [[lore-ustaranschism|the Ústaran Schism]] split the [[lore-ustarondty|Forge-Lord's faith]], a cohort of the legions stationed in the east lost its officers to [[affiliation-blackflame|the Black Flame]]. The officers were the kind of men a general disciplines or a throne proscribes. The Orzas [Karomfos]{.name data-type="being/npc"}, who would not proscribe the faith ([[lore-nartumrefuse|Nartun Refuses the Empire]]), would not discipline them either, and in the far passes above Órashion, at the edge of the province the legions had just won, he found a use for them.
+About 146, six years after [[lore-ustaranschism|the Ústaran Schism]] split the [[lore-ustarondty|Forge-Lord's faith]], a cohort of the legions stationed in the east lost its officers to [[affiliation-blackflame|the Black Flame]]. The officers were the kind of men a general disciplines or a throne proscribes. The Orzas [Karomfos]{.name data-type="being/npc"}, who would not proscribe the faith ([[lore-nartumrefuse|Nartun Refuses the Empire]]), would not discipline them either, and in the far passes above Órashion, at the edge of the province the legions had just won, he found a use for them.
 
 He settled the cohort on the high passes as frontier colonists under its centurion, [Vezhnurikos]{.name data-type="being/npc"}. The passes needed holding and the men needed a place, and no one in the capital asked how the two were being reconciled.
 

@@ -147,7 +147,7 @@ The bankers who sit in the Merchant Hall also hold the grain contracts with Vela
 
 ## History {#history}
 
-The Compact of the Five bound the five cities about 157 BF. The Eastern War of about 209 AF dissolved it by edict and annexed the League as a province, and the city councils stayed in place.
+The Compact of the Five bound the five cities about 157 BF. The Eastern War of about 129 AF dissolved it by edict and annexed the League as a province, and the city councils stayed in place.
 
 ## See Also
 
