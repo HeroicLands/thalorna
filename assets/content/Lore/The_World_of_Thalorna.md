@@ -34,7 +34,7 @@ The solar year is 365 days, with no leap year and no drift, and it never has had
 
 Every people on Thalorna divides these 365 days differently. [[lore-commoncal|The Vilérian Calendar]], [[lore-khzrnclndr|the Tellumi Calendar]], [[lore-khelathclndr|the Khelathi Calendar]] and the calendar of the [[affiliation-tantsouempr|Empire of Tantsou]] (see [[lore-clndrstrlgy|Calendar and Astrology]]) each cut the same year into their own months, and none of them is wrong for doing it differently. The year is the world's; what a people does with it is theirs.
 
-The present, and the date this corpus states as canon, is the year **720**. Everything at or before it belongs to the setting; everything after belongs to the table it is played at.
+The present, and the date this corpus states as canon, is the year **640**. Everything at or before it belongs to the setting; everything after belongs to the table it is played at.
 
 ## Continents
 

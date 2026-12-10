@@ -298,7 +298,7 @@ Before a raiding season, sworn fighters may become oath-friends by passing benea
 
 Settlers making a land-taking carry posts from their former hall, set them where the draft animals stop, and walk the claimed bounds with fire before the next sunset. A woman may lead a heifer around land she means to hold. The walk gives witnesses a boundary to remember; it does not silence another household's earlier claim. On the [[place-vrystwald|Vristwald]] frontier, walking fire around a grove claimed by a [[lore-varokhiclt|Varokhi]] clan brings two accounts of rightful land before people who may not recognize the same witnesses.
 
-At Veturnetur the hall's _buvordur_ seats its honored old by the door and serves them first. Tellers connect the door-seat to [[lore-threewinters|the Three Winters]] of 512 to 514 and the kin-fell: a place near the way out became a place of honor when people swore they would feed the old. The tellers differ over the oath; the custom itself is plain to every guest. A hall unable to provision its elders must seek help from other kin and halls; the obligation may enter hall credit and diminish a house that leaves it unpaid.
+At Veturnetur the hall's _buvordur_ seats its honored old by the door and serves them first. Tellers connect the door-seat to [[lore-threewinters|the Three Winters]] of 432 to 434 and the kin-fell: a place near the way out became a place of honor when people swore they would feed the old. The tellers differ over the oath; the custom itself is plain to every guest. A hall unable to provision its elders must seek help from other kin and halls; the obligation may enter hall credit and diminish a house that leaves it unpaid.
 
 ## The Reckoning after Death
 

@@ -217,7 +217,7 @@ The sin is what the Circle did with it. Twice the Circle was petitioned to act a
 
 ## The Amradi {#the-amradi}
 
-The Amradi are the settled Dunhari of the [[affiliation-kngdmmrdd|Kingdom of Amradad]], and they still count themselves part of the wider Dunhari world. A confederation of the northern circuits stopped walking at the great oases behind the Vilérian shore about 220 AF, walled the springs and made its war-leader the first Shebarader ([[lore-amradfndng|The Founding of Amradad]]). The tribes count the Amradi as cousins who closed the water and went soft behind it, and the Amradi think the tribes magnificent and impossible. Most Amradi never live behind a wall: they farm the oasis villages and the wadis, herd the dry pasture, and come to a town to sell, to pray at a great temple or to stand before a judge.
+The Amradi are the settled Dunhari of the [[affiliation-kngdmmrdd|Kingdom of Amradad]], and they still count themselves part of the wider Dunhari world. A confederation of the northern circuits stopped walking at the great oases behind the Vilérian shore about 140 AF, walled the springs and made its war-leader the first Shebarader ([[lore-amradfndng|The Founding of Amradad]]). The tribes count the Amradi as cousins who closed the water and went soft behind it, and the Amradi think the tribes magnificent and impossible. Most Amradi never live behind a wall: they farm the oasis villages and the wadis, herd the dry pasture, and come to a town to sell, to pray at a great temple or to stand before a judge.
 
 **Dress and hearth.** At the northern markets the tribes' drivers wear dust-colored headcloths and the Amradi drover a striped coat, and an Amradi soldier crops his hair short. A tent's fire needs no priest; in the cities every household keeps a flame lit from a temple's. The dead go to the temple too: in Amradad the body is carried to an Expositor of the [[affiliation-azravan|Faith of Azravan]] and borne up the stairs of a Tower of Silence, where the tribes carry theirs into the deep desert and leave no grave.
 
@@ -229,7 +229,7 @@ The Amradi are the settled Dunhari of the [[affiliation-kngdmmrdd|Kingdom of Amr
 
 **Speech.** The two understand each other. The court and the cities speak the courtly register the court poets set at the founding, which the Dunhari call Amradi: it softens the _kh_ and _gh_ of the poets' tongue, carries elaborate honorifics, and opens a diplomatic introduction with a long recital of clan names and ancestors. Where Dunhari is written at all, it is written chiefly in the courts and cities of Amradad, in [[skill-qalzscrscrpt|Qalezu Script]].
 
-The Amradi share their capital with strangers. Four princely houses of the [[affiliation-khzrncnfdrtn|Tellumi]] came to Shebarakhend in the years about 620 to 629 and keep their exile courts there as guests of the throne ([[lore-exilecoming|The Exile Houses Come to Amradad]]). The Tellumi of their quarter stand at law as Amradi subjects, and their princes stand nowhere on the Kingdom's ladder.
+The Amradi share their capital with strangers. Four princely houses of the [[affiliation-khzrncnfdrtn|Tellumi]] came to Shebarakhend in the years about 540 to 549 and keep their exile courts there as guests of the throne ([[lore-exilecoming|The Exile Houses Come to Amradad]]). The Tellumi of their quarter stand at law as Amradi subjects, and their princes stand nowhere on the Kingdom's ladder.
 
 ## See Also {#see-also}
 

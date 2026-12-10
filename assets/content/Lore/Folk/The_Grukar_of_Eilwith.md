@@ -186,7 +186,7 @@ The [[place-nordfells|Nordfells]] hold nests in their high folds and old working
   - _Now:_ a hard winter killed the fell sheep and left the steadings little to take. Its raiders go farther down toward the plain's edge, and the Jarldom books its losses as raids by the uplanders who acknowledge no jarl.
 - **Koldfell**, crag caves in the western Nordfells, above the High Jarl's burned steadings.
   - _Territory:_ the western fells and the ground of the four steadings the Kelgar burned.
-  - _Covets:_ the burned steadings' ground, empty since the spring of 719.
+  - _Covets:_ the burned steadings' ground, empty since the spring of 639.
   - _Enemy:_ Grimfold, and the Kelgar war-bands that cross its range.
   - _Now:_ the High Jarl's men want to rebuild the steadings, and the Kelgar come over the ridges to stop them. The nest takes stragglers of both.
 

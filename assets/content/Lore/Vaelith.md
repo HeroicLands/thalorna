@@ -3,7 +3,7 @@ shortcode: vaelith
 name: {full: Vaelith}
 type: place
 subType: world
-description: "Thalorna's one moon: a large body on a circular, inclined orbit, new on the first day of spring in the year 720, with a thirty-day cycle every calendar on the world can be read against."
+description: "Thalorna's one moon: a large body on a circular, inclined orbit, new on the first day of spring in the year 640, with a thirty-day cycle every calendar on the world can be read against."
 tags: [reference]
 data:
   lore: []
@@ -17,7 +17,7 @@ Vaelith is the only moon of [[place-worldthlrn|the World of Thalorna]], 3,800 ki
 
 ## The Cycle
 
-Vaelith turns new to new in exactly thirty days, and it was new on **720/1/1**, the same day [[lore-commoncal|the Vilérian Calendar]] opens its year and the day the setting's present begins.
+Vaelith turns new to new in exactly thirty days, and it was new on **640/1/1**, the same day [[lore-commoncal|the Vilérian Calendar]] opens its year and the day the setting's present begins.
 
 :::secret
 **For the GM:** A campaign that opens on that date begins under a new moon, on the first morning of spring.
@@ -29,7 +29,7 @@ The orbit's circularity keeps the tides regular—no month runs a stronger tide 
 
 Twelve lunations of thirty days come to 360 days. The solar year is 365. The five days left over are precisely the five days that [[lore-khzrnclndr|the Tellumi]] and [[lore-khelathclndr|the Khelathi Calendar]] each keep outside their twelve months, and that [[lore-itsaniclndr|the Itsani Calendar]] keeps outside the eighteen twenty-day months of its solar count—three peoples with three unrelated calendars, each observing the same astronomical fact.
 
-The same five-day remainder, carried across years instead of months, gives Thalorna a six-year lunar cycle. The moon's phase on any calendar date advances five days each year and returns to where it started after six. A new moon opens year 720; three years later, at the cycle's midpoint, the first day of spring falls under a full moon; three years after that, the cycle closes on a new moon again, on the first day of spring once more. Nobody had to design this. It falls out of a thirty-day moon turning against a 365-day year.
+The same five-day remainder, carried across years instead of months, gives Thalorna a six-year lunar cycle. The moon's phase on any calendar date advances five days each year and returns to where it started after six. A new moon opens year 640; three years later, at the cycle's midpoint, the first day of spring falls under a full moon; three years after that, the cycle closes on a new moon again, on the first day of spring once more. Nobody had to design this. It falls out of a thirty-day moon turning against a 365-day year.
 
 ## What Each People Calls It
 

@@ -40,7 +40,7 @@ Knights come to Kelivren from every court on the island: Dúnavarre's own, the b
 2. **The melee.** Two companies on foot with blunted swords, held on the fourth day, in which the knights of the Order fight as one company against all comers.
 3. **The trial of the sword.** On the last day the best of the jousts meet singly on foot, and the last standing is named champion.
 
-The Knight-Marshal, [[being-orvandkthvl|Sir Orvand Kéthavel]], names the champion before the stands and gives the champion a sword blessed at the Sanctification. The champion of 719 is [[being-arrenthabavel|Sir Arren Thábavel]], who rides with the Synod's embassy to Tantsou.
+The Knight-Marshal, [[being-orvandkthvl|Sir Orvand Kéthavel]], names the champion before the stands and gives the champion a sword blessed at the Sanctification. The champion of 639 is [[being-arrenthabavel|Sir Arren Thábavel]], who rides with the Synod's embassy to Tantsou.
 
 ## After the Week
 

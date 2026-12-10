@@ -41,7 +41,7 @@ The raid
 The war
 : is for blood. It begins when a killing goes unpaid or when a people takes Kelgar captive, and it is answered by the shamans naming a War-Leader. A war is fought until the blood is paid, and it is the one time the Kelgar fight to kill.
 
-The steadings of the forest edge lived under the first word for two generations. The jarls' pact of 718, which took thirty Kelgar as thralls, brought the second.
+The steadings of the forest edge lived under the first word for two generations. The jarls' pact of 638, which took thirty Kelgar as thralls, brought the second.
 
 ## Taking and Giving
 
