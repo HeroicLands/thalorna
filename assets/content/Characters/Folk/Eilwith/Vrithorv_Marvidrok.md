@@ -20,7 +20,7 @@ data:
     being-anthorvrlthr: dependent
   gender: male
   species: humanflk
-  born: "675.200"
+  born: "595.200"
   died: null
   height: 5' 11"
   weight: 185 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {kanixhakan: {rank: 3, office: [Ch'alish, Speaker of the Sheaves]}}
   gender: female
   species: humanflk
-  born: "660.020"
+  born: "580.020"
   died: null
   height: 5' 1"
   weight: 135 lbs

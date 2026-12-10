@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmldrth: {rank: 2}, lizelas: {rank: 1}}
   gender: male
   species: humanflk
-  born: "667.60"
+  born: "587.60"
   height: 5' 11"
   weight: 176 lbs
   frame: heavy

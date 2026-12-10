@@ -16,7 +16,7 @@ data:
   affiliations: {bharyastan: {rank: 5, office: Purohata}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "650.169"
+  born: "570.169"
   height: 5' 5"
   weight: 130 lbs
   frame: light

@@ -15,7 +15,7 @@ data:
   affiliations: {okharis: {rank: 5}, nkaruthar: {office: Keeper of the Three Flames}}
   gender: male
   species: humanflk
-  born: 679.267
+  born: 599.267
   height: 5' 4"
   weight: 142 lbs
   frame: medium

@@ -8,7 +8,7 @@ tags: [history, hellad, freecitiesage]
 data:
   packFolder: helionis
   events:
-    - when: ~625
+    - when: ~545
       kind: charter
       depth: region
       sources:

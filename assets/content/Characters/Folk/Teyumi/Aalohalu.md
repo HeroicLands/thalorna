@@ -16,7 +16,7 @@ data:
   affiliations: {teyumi: {rank: 3, office: kwatuyo}}
   gender: male
   species: humanflk
-  born: "674.280"
+  born: "594.280"
   died: null
   height: 5' 4"
   weight: 113 lbs

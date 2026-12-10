@@ -40,7 +40,7 @@ data:
           agrees: disputes
       unresolved: ["the wording of the charter on the rock, which neither side has tested"]
     - id: foundingsecond
-      when: ~260
+      when: ~180
       kind: founding
       depth: region
       sources: [place-suryagarha, affiliation-shikhalaya]

@@ -17,7 +17,7 @@ data:
   socialTies: {being-zenjaitsuiwo: rival}
   gender: male
   species: humanflk
-  born: "663.140"
+  born: "583.140"
   died: null
   height: 5' 7"
   weight: 158 lbs

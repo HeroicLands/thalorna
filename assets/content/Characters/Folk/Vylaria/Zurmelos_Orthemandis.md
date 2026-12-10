@@ -17,7 +17,7 @@ data:
   socialTies: {being-ganothisdora: rival, being-xenoksbrds: acquaintance}
   gender: male
   species: humanflk
-  born: "680.339"
+  born: "600.339"
   died: null
   height: 5' 11"
   weight: 179 lbs

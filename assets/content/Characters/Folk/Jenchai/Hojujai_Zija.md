@@ -16,7 +16,7 @@ data:
   affiliations: {hojujaidmn: {rank: 4, office: Dauzhwo}, jenchaiempr: {rank: 7}}
   gender: male
   species: humanflk
-  born: "705.250"
+  born: "625.250"
   died: null
   height: 5' 4"
   weight: 106 lbs

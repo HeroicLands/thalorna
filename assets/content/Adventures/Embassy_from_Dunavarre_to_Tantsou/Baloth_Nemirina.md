@@ -16,8 +16,8 @@ data:
   affiliations: {repblcndrth: {rank: 6}, senatondrth: {rank: 2}}
   gender: male
   species: humanflk
-  born: "671.30"
-  died: "717.250"
+  born: "591.30"
+  died: "637.250"
   height: 5' 10"
   weight: 175 lbs
   frame: medium

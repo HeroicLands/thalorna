@@ -16,7 +16,7 @@ data:
   affiliations: {vrystwldtrbs: {rank: 4}, vrystwldvlgcncl: {rank: 1, office: Theodár}}
   gender: male
   species: humanflk
-  born: "672.210"
+  born: "592.210"
   died: null
   height: 5' 10"
   weight: 172 lbs

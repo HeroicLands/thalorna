@@ -16,7 +16,7 @@ data:
   affiliations: {dqrkrtrb: {rank: 3, office: Escort}}
   gender: male
   species: humanflk
-  born: "690.325"
+  born: "610.325"
   died: null
   height: 5' 8"
   weight: 135 lbs

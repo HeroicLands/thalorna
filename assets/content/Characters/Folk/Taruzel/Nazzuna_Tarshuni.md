@@ -17,7 +17,7 @@ data:
   socialTies: {being-ashurazhitus: nemesis, being-rzznpddn: friend, being-dlzrtndn: rival}
   gender: female
   species: humanflk
-  born: "681.044"
+  born: "601.044"
   died: null
   height: 5' 8"
   weight: 139 lbs

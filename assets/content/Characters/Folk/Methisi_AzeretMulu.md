@@ -22,7 +22,7 @@ data:
     being-sthmrrdln: nemesis
   gender: male
   species: humanflk
-  born: "670.44"
+  born: "590.44"
   died: null
   height: 5' 9"
   weight: 152 lbs

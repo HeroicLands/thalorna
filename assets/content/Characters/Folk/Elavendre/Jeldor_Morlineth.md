@@ -17,7 +17,7 @@ data:
   socialTies: {being-elenorthaurn: acquaintance}
   gender: male
   species: humanflk
-  born: "684.90"
+  born: "604.90"
   died: null
   height: 5' 9"
   weight: 176 lbs

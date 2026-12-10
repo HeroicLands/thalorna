@@ -16,7 +16,7 @@ data:
   affiliations: {neokbaate: {rank: 6, office: "Ts'enilbal"}}
   gender: male
   species: humanflk
-  born: "708.120"
+  born: "628.120"
   died: null
   height: 5' 4"
   weight: 167 lbs

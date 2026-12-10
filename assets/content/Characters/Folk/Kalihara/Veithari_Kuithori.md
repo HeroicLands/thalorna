@@ -20,7 +20,7 @@ data:
     being-mahituatheil: rival
   gender: male
   species: humanflk
-  born: "668.300"
+  born: "588.300"
   died: null
   height: 5' 10"
   weight: 175 lbs

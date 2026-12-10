@@ -16,7 +16,7 @@ data:
   affiliations: {wallsworn: {rank: 2, office: [First of the Wall, Guide of the Flats]}}
   gender: male
   species: humanflk
-  born: "669.095"
+  born: "589.095"
   died: null
   height: 5' 0"
   weight: 112 lbs

@@ -10,8 +10,8 @@ data:
   packFolder: elavendre
   events:
     - id: burning
-      when: 519
-      until: 530
+      when: 439
+      until: 450
       kind: war
       depth: region
       sources:
@@ -43,7 +43,7 @@ data:
           agrees: full
       unresolved: [how many villages of the shore were burned and never rebuilt]
     - id: stone
-      when: ~535
+      when: ~455
       kind: founding
       depth: region
       sources:

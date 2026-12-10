@@ -17,7 +17,7 @@ data:
   socialTies: {being-prynbrmndn: rival}
   gender: male
   species: humanflk
-  born: "660.240"
+  born: "580.240"
   died: null
   height: 6' 3"
   weight: 221 lbs

@@ -17,7 +17,7 @@ data:
   socialTies: {being-sinapitak: friend}
   gender: male
   species: humanflk
-  born: "671.300"
+  born: "591.300"
   died: null
   height: 5' 7"
   weight: 162 lbs

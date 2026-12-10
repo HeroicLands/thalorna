@@ -16,7 +16,7 @@ data:
   affiliations: {kalydria: {rank: 4}, brazemas: {rank: 1}}
   gender: male
   species: humanflk
-  born: 678.58
+  born: 598.58
   height: 6' 3"
   weight: 196 lbs
   frame: heavy

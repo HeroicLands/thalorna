@@ -16,7 +16,7 @@ data:
   affiliations: {itzanpnthn: {rank: 3, office: [Ch'alish, Master of the Liminal Days]}}
   gender: female
   species: humanflk
-  born: "668.100"
+  born: "588.100"
   died: null
   height: 5' 4"
   weight: 100 lbs

@@ -8,7 +8,7 @@ tags: [history, hellad, driftage]
 data:
   packFolder: helionis
   events:
-    - when: ~552
+    - when: ~472
       kind: treaty
       depth: region
       sources:

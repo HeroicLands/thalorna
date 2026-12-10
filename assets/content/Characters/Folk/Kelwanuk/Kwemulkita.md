@@ -17,7 +17,7 @@ data:
   socialTies: {being-tsiskapala: acquaintance}
   gender: male
   species: humanflk
-  born: "670.88"
+  born: "590.88"
   died: null
   height: 5' 8"
   weight: 160 lbs

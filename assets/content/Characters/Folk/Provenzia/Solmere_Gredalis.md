@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmprvnz: {rank: 3}, ordoarcanis: {rank: 2}}
   gender: male
   species: humanflk
-  born: "683.170"
+  born: "603.170"
   died: null
   height: 5' 9"
   weight: 150 lbs

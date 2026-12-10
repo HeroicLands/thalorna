@@ -16,7 +16,7 @@ data:
   affiliations: {ksrrtrb: {rank: 3}, tghsvrnksrr: {rank: 3, office: Scout}}
   gender: male
   species: humanflk
-  born: "679.300"
+  born: "599.300"
   died: null
   height: 5' 6"
   weight: 145 lbs

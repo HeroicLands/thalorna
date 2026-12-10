@@ -17,7 +17,7 @@ data:
     thalorna-note-affiliation-imperialoffices: {rank: 3}
   gender: male
   species: humanflk
-  born: "657.301"
+  born: "577.301"
   died: null
   packFolder: midhalionvylaria
 ---

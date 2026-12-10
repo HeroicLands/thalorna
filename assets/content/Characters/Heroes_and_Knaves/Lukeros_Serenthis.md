@@ -17,7 +17,7 @@ data:
   affiliations: {thetamzir: {rank: 2}, vylarinmpr: {rank: 5}}
   gender: male
   species: humanflk
-  born: 693.282
+  born: 613.282
   height: 5' 10"
   weight: 160 lbs
   frame: medium

@@ -19,7 +19,7 @@ data:
     ixilanchalix: {rank: 4, office: Ish'tq'an}
   gender: female
   species: humanflk
-  born: "666.300"
+  born: "586.300"
   died: null
   height: 5' 1"
   weight: 115 lbs

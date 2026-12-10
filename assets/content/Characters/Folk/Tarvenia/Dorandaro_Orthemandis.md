@@ -17,7 +17,7 @@ data:
   socialTies: {being-alethraornet: friend, being-gulmalenothel: rival}
   gender: male
   species: humanflk
-  born: "669.50"
+  born: "589.50"
   died: null
   height: 5' 11"
   weight: 193 lbs

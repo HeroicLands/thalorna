@@ -16,7 +16,7 @@ data:
   affiliations: {jrldmfhvlgdl: {rank: 1, office: Steward of Harvests}}
   gender: male
   species: humanflk
-  born: "671.2"
+  born: "591.2"
   died: null
   packFolder: nordlands
 ---

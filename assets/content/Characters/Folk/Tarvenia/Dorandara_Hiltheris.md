@@ -20,7 +20,7 @@ data:
     being-tholmarvolk: acquaintance
   gender: female
   species: humanflk
-  born: "662.301"
+  born: "582.301"
   died: null
   height: 5' 5"
   weight: 130 lbs

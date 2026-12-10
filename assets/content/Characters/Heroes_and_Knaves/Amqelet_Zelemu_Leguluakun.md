@@ -17,7 +17,7 @@ data:
   affiliations: {empireakhlth: {rank: 2}, rethsaar: {rank: 1}}
   gender: male
   species: humanflk
-  born: 677.195
+  born: 597.195
   height: 5' 9"
   weight: 160 lbs
   frame: medium

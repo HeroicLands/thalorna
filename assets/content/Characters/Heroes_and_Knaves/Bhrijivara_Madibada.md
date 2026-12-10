@@ -19,7 +19,7 @@ data:
     triyangasampradeya: {rank: 3, office: Achorya}
   gender: male
   species: humanflk
-  born: "655.10"
+  born: "575.10"
   height: 5' 8"
   weight: 139 lbs
   frame: light

@@ -10,8 +10,8 @@ data:
   culture: khelathiclt
   events:
     - id: garzinelrelu
-      when: 171
-      stated: {calendar: khelathclndr, text: "2281 SH"}
+      when: 91
+      stated: {calendar: khelathclndr, text: "2201 SH"}
       kind: accession
       depth: region
       sources: [lore-garauu, affiliation-garzinelrelu]
@@ -21,8 +21,8 @@ data:
       where: {locus: [place-galezkara]}
       who: [{ref: affiliation-garzinelrelu, role: actor}]
     - id: falseuqaa
-      when: 255
-      stated: {calendar: khelathclndr, text: "2365 SH"}
+      when: 175
+      stated: {calendar: khelathclndr, text: "2285 SH"}
       kind: accession
       depth: region
       sources: [affiliation-garzinelrelu, being-falseuqaa, place-greattempluqaa]

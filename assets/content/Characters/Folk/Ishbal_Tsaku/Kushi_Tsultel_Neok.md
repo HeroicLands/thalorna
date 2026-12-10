@@ -16,7 +16,7 @@ data:
   affiliations: {ixbaltzaku: {rank: 2, office: "K'otselbal"}}
   gender: female
   species: humanflk
-  born: "679.340"
+  born: "599.340"
   died: null
   height: 5' 4"
   weight: 120 lbs

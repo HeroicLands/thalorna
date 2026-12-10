@@ -16,7 +16,7 @@ data:
   affiliations: {rwlstrb: {rank: 4, office: Water-Warden}}
   gender: female
   species: humanflk
-  born: "669.341"
+  born: "589.341"
   died: null
   height: 5' 4"
   weight: 122 lbs

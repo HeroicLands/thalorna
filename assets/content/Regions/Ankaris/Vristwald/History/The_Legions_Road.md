@@ -10,8 +10,8 @@ data:
   packFolder: vrystwald
   events:
     - id: road
-      when: ~120
-      until: ~180
+      when: ~40
+      until: ~100
       kind: making
       depth: region
       stated: {calendar: wintertally, text: "1 LR"}
@@ -43,8 +43,8 @@ data:
           withholds: that the peace reached exactly as far as the nearest post's walls
       unresolved: [how far north the last post stood before the Moldún]
     - id: chiefs
-      when: ~200
-      until: ~260
+      when: ~120
+      until: ~180
       kind: treaty
       depth: region
       stated: {calendar: wintertally, text: "81 LR"}
@@ -78,7 +78,7 @@ data:
           agrees: disputes
       unresolved: []
     - id: posts
-      when: ~340
+      when: ~260
       kind: loss
       depth: region
       stated: {calendar: wintertally, text: "1 SR"}

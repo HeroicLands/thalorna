@@ -24,7 +24,7 @@ data:
     being-kulaneiavolut: rival
   gender: male
   species: humanflk
-  born: "653.301"
+  born: "573.301"
   died: null
   height: 5' 9"
   weight: 150 lbs

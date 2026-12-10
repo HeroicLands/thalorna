@@ -16,7 +16,7 @@ data:
   affiliations: {twilighths: {rank: 4, office: Mistress of the Long Evening}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "642.136"
+  born: "562.136"
   height: 5' 4"
   weight: 106 lbs
   frame: light

@@ -17,7 +17,7 @@ data:
   socialTies: {being-velarithrl: friend}
   gender: female
   species: humanflk
-  born: "659.50"
+  born: "579.50"
   died: null
   height: 5' 5"
   weight: 125 lbs

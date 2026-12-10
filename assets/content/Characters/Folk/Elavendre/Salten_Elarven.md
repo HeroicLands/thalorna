@@ -17,7 +17,7 @@ data:
   socialTies: {being-orlensalthar: acquaintance, being-morenothral: acquaintance}
   gender: male
   species: humanflk
-  born: "676.200"
+  born: "596.200"
   died: null
   height: 5' 10"
   weight: 176 lbs

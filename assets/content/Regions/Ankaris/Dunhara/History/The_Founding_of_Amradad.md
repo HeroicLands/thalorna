@@ -10,7 +10,7 @@ data:
   packFolder: dunhara
   events:
     - id: founding
-      when: ~220
+      when: ~140
       kind: founding
       depth: region
       sources: [affiliation-kngdmmrdd, place-shebarakhend, place-amradadrgn]
@@ -44,7 +44,7 @@ data:
         - which tribes of the confederation settled and which went back to the circuits
         - whether the first Shebarader was ever chosen war-leader by any tribe outside his own confederation
     - id: walls
-      when: ~316
+      when: ~236
       kind: raising
       depth: region
       sources: [affiliation-kngdmmrdd, place-tahrodan]

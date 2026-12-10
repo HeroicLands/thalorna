@@ -20,7 +20,7 @@ data:
     svartbrandur: {rank: 1}
   gender: male
   species: humanflk
-  born: "690.36"
+  born: "610.36"
   height: 5' 7"
   weight: 140 lbs
   frame: light

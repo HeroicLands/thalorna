@@ -17,7 +17,7 @@ data:
   socialTies: {being-zoriladmvr: patron}
   gender: male
   species: humanflk
-  born: "686.144"
+  born: "606.144"
   died: null
   height: 5' 11"
   weight: 179 lbs

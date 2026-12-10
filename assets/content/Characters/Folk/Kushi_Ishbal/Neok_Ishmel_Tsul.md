@@ -16,7 +16,7 @@ data:
   affiliations: {kuxiixbal: {rank: 5, office: "Ch'almah"}}
   gender: female
   species: humanflk
-  born: "672.100"
+  born: "592.100"
   died: null
   height: 5' 5"
   weight: 112 lbs

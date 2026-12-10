@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmmrdd: {rank: 5, office: Shebarader}, ahurdaen: {rank: 1}}
   gender: male
   species: humanflk
-  born: "661.150"
+  born: "581.150"
   died: null
   height: 5' 10"
   weight: 168 lbs

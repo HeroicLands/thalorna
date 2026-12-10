@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmlvndr: {rank: 2}, lusinia: {rank: 1}}
   gender: female
   species: humanflk
-  born: "687.12"
+  born: "607.12"
   height: 5' 8"
   weight: 154 lbs
   frame: medium

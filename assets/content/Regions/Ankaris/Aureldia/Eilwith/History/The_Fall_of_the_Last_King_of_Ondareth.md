@@ -9,7 +9,7 @@ data:
   culture: aelwythanclt
   packFolder: eilwith
   events:
-    - when: ~440
+    - when: ~360
       kind: revolt
       depth: region
       sources: [affiliation-repblcndrth, place-thornbury, place-ondareth]

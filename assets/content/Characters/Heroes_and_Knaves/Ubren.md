@@ -16,7 +16,7 @@ data:
   affiliations: {osketguides: {rank: 4}}
   gender: male
   species: humanflk
-  born: "686.150"
+  born: "606.150"
   height: 5' 9"
   weight: 165 lbs
   frame: medium

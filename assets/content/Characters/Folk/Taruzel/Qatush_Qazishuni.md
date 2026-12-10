@@ -15,7 +15,7 @@ data:
   affiliations: {hillcouncil: {rank: 2, office: "Lawspeaker"}}
   gender: male
   species: humanflk
-  born: "647.233"
+  born: "567.233"
   died: null
   packFolder: midhaliontaruzel
 ---

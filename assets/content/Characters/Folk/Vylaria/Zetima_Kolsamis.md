@@ -17,7 +17,7 @@ data:
   socialTies: {being-dmrthsvshrds: nemesis, being-kalmethartha: rival}
   gender: female
   species: humanflk
-  born: "688.101"
+  born: "608.101"
   died: null
   height: 5' 8"
   weight: 136 lbs

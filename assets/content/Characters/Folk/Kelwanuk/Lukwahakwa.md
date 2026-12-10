@@ -16,7 +16,7 @@ data:
   affiliations: {eaglehouse: {rank: 4, office: hemkis}, kelwanuk: {rank: 3, office: kenwatukwa}}
   gender: male
   species: humanflk
-  born: "662.77"
+  born: "582.77"
   died: null
   height: 5' 7"
   weight: 167 lbs

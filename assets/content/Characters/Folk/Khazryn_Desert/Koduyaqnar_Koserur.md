@@ -16,7 +16,7 @@ data:
   affiliations: {ksrrtrb: {rank: 3}, tghsvrnksrr: {rank: 3, office: Horse-Master}}
   gender: male
   species: humanflk
-  born: "692.270"
+  born: "612.270"
   died: null
   height: 5' 7"
   weight: 140 lbs

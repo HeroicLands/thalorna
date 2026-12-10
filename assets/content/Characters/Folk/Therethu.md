@@ -16,7 +16,7 @@ data:
   affiliations: {garqelti: {rank: 2}}
   gender: "female"
   species: humanflk
-  born: "675.172"
+  born: "595.172"
   died: null
   height: 5' 1"
   weight: 93 lbs

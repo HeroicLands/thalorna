@@ -25,7 +25,7 @@ data:
     affiliation-kngdmmrdd: patron
   gender: male
   species: humanflk
-  born: "656.330"
+  born: "576.330"
   died: null
   height: 5' 9"
   weight: 181 lbs

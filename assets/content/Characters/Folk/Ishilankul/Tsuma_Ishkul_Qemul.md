@@ -16,7 +16,7 @@ data:
   affiliations: {kanixhakan: {rank: 3, office: Ch'alish Ha'kan}}
   gender: male
   species: humanflk
-  born: "658.101"
+  born: "578.101"
   died: null
   height: 5' 4"
   weight: 145 lbs

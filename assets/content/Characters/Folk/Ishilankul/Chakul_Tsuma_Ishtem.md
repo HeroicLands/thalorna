@@ -16,7 +16,7 @@ data:
   affiliations: {itsanihierarchy: {rank: 4, office: Q'emul Tq'an}}
   gender: male
   species: humanflk
-  born: "634.051"
+  born: "554.051"
   died: null
   height: 5' 3"
   weight: 110 lbs

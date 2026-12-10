@@ -17,7 +17,7 @@ data:
   socialTies: {being-nelushishtem: patron}
   gender: female
   species: humanflk
-  born: "703.300"
+  born: "623.300"
   died: null
   height: 5' 1"
   weight: 104 lbs

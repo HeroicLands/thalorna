@@ -16,7 +16,7 @@ data:
   affiliations: {slntlncmpny: {rank: 3}, kngdmlvndr: {rank: 2}, marendas: {rank: 1}}
   gender: female
   species: humanflk
-  born: 693.329
+  born: 613.329
   height: 5' 6"
   weight: 130 lbs
   frame: light

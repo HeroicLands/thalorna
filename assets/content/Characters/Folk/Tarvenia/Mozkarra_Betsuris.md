@@ -17,7 +17,7 @@ data:
   socialTies: {being-dalenavlrn: friend, being-klrthdlvnr: dependent}
   gender: female
   species: humanflk
-  born: "672.105"
+  born: "592.105"
   died: null
   height: 5' 8"
   weight: 150 lbs

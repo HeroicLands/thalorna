@@ -16,7 +16,7 @@ data:
   affiliations: {vrystwldtrbs: {rank: 3}, ardavon: {rank: 3}}
   gender: female
   species: humanflk
-  born: "689.8"
+  born: "609.8"
   height: 6'
   weight: 181 lbs
   frame: light

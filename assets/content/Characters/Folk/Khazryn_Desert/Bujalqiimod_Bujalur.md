@@ -20,7 +20,7 @@ data:
     affiliation-grnrtrb: nemesis
   gender: male
   species: humanflk
-  born: "664.040"
+  born: "584.040"
   died: null
   height: null
   weight: null

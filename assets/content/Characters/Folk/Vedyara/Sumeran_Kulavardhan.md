@@ -16,7 +16,7 @@ data:
   affiliations: {chendrapur: {rank: 3, office: Kulena}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "670.207"
+  born: "590.207"
   height: 5' 11"
   weight: 172 lbs
   frame: medium

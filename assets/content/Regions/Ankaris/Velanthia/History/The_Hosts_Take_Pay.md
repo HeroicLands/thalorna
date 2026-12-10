@@ -10,7 +10,7 @@ data:
   packFolder: velanthia
   events:
     - id: hostsform
-      when: ~470
+      when: ~390
       kind: founding
       depth: region
       sources: [place-velanthrgn, affiliation-hsttrvl, affiliation-hstsvrt, affiliation-hstkhrd]
@@ -34,8 +34,8 @@ data:
           agrees: partly
       unresolved: [which of the three Hosts was the first to take a prince's pay]
     - id: fringeretaken
-      when: ~560
-      until: ~600
+      when: ~480
+      until: ~520
       kind: migration
       depth: region
       sources:

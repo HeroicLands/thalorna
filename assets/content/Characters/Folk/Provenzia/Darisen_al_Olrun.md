@@ -17,7 +17,7 @@ data:
   socialTies: {being-jarvelplnvr: acquaintance}
   gender: male
   species: humanflk
-  born: "662.40"
+  born: "582.40"
   died: null
   height: 5' 7"
   weight: 140 lbs

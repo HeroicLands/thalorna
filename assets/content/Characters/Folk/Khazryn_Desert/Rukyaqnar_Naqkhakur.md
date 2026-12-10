@@ -16,7 +16,7 @@ data:
   affiliations: {nqkhkrtrb: {rank: 3, office: War Captain}}
   gender: male
   species: humanflk
-  born: "685.098"
+  born: "605.098"
   died: null
   height: 5' 5"
   weight: 151 lbs

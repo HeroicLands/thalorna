@@ -16,7 +16,7 @@ data:
   affiliations: {osetakona: {rank: 2, office: katirohen}}
   gender: male
   species: humanflk
-  born: "681.96"
+  born: "601.96"
   died: null
   height: 5' 8"
   weight: 136 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {ixilankul: {rank: 4, office: Ch'eshmah}}
   gender: female
   species: humanflk
-  born: "659.170"
+  born: "579.170"
   died: null
   height: 5' 2"
   weight: 133 lbs

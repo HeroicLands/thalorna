@@ -17,7 +17,7 @@ data:
   socialTies: {being-kelnstylgn: dependent}
   gender: male
   species: humanflk
-  born: "659.355"
+  born: "579.355"
   died: null
   height: 6' 0"
   weight: 150 lbs

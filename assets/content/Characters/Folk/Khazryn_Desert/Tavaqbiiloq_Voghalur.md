@@ -16,7 +16,7 @@ data:
   affiliations: {vghlrtrb: {rank: 3, office: Stone-Keeper}}
   gender: male
   species: humanflk
-  born: "648.333"
+  born: "568.333"
   died: null
   height: 5' 8"
   weight: 184 lbs

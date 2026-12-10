@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmlvndr: {rank: 2}, clgwoodsng: {rank: 2}, lusinia: {rank: 1}}
   gender: female
   species: humanflk
-  born: 692.114
+  born: 612.114
   height: 5' 11"
   weight: 161 lbs
   frame: light

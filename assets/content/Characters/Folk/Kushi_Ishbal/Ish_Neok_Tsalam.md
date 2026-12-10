@@ -16,7 +16,7 @@ data:
   affiliations: {kuxiixbal: {rank: 2, office: "Ts'obmah"}}
   gender: male
   species: humanflk
-  born: "683.045"
+  born: "603.045"
   died: null
   height: 5' 7"
   weight: 140 lbs

@@ -19,7 +19,7 @@ data:
     odvar: {rank: 1}
   gender: male
   species: humanflk
-  born: 677.138
+  born: 597.138
   height: 5' 10"
   weight: 172 lbs
   frame: medium

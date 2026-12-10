@@ -16,7 +16,7 @@ data:
   affiliations: {cnclhrthm: {rank: 3, office: First of the Council}}
   gender: male
   species: humanflk
-  born: "671.100"
+  born: "591.100"
   died: null
   height: 5' 9"
   weight: 178 lbs

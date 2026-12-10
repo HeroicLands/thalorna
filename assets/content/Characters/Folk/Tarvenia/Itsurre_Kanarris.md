@@ -17,7 +17,7 @@ data:
   socialTies: {being-ganothervo: patron, being-zurgadekaldr: acquaintance}
   gender: female
   species: humanflk
-  born: "679.22"
+  born: "599.22"
   died: null
   height: 5' 7"
   weight: 135 lbs

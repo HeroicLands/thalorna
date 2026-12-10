@@ -17,7 +17,7 @@ data:
   socialTies: {being-denrikrnkrs: patron}
   gender: male
   species: humanflk
-  born: "672.300"
+  born: "592.300"
   died: null
   height: 6' 1"
   weight: 220 lbs

@@ -10,7 +10,7 @@ data:
   packFolder: kalihara
   events:
     - id: rise
-      when: ~670
+      when: ~590
       kind: catastrophe
       depth: region
       sources:
@@ -40,7 +40,7 @@ data:
           agrees: partly
       unresolved: ["whether the sill works badly, keeps the lake at all, or neither"]
     - id: drowned
-      when: ~692
+      when: ~612
       kind: loss
       depth: region
       sources: [place-koathevoi, being-ithavaokoath, place-klhrestrrc]
@@ -52,7 +52,7 @@ data:
       accounts: []
       unresolved: []
     - id: firsttremor
-      when: ~710
+      when: ~630
       kind: catastrophe
       depth: region
       sources: [place-klhrring, place-veshvaan, place-itharisari, place-sulvaan]
@@ -72,7 +72,7 @@ data:
       unresolved:
         - whether the tremor has anything to do with the Warm, which the custodians hold keeps the Ring asleep
     - id: secondtremor
-      when: ~719
+      when: ~639
       kind: catastrophe
       depth: region
       sources: [place-klhrring, place-veshvaan, place-sulvaan]

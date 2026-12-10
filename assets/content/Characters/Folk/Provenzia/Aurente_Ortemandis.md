@@ -17,7 +17,7 @@ data:
   socialTies: {being-arnelkrsvr: rival}
   gender: male
   species: humanflk
-  born: "682.264"
+  born: "602.264"
   died: null
   height: 5' 7"
   weight: 131 lbs

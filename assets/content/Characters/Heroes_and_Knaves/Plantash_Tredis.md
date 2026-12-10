@@ -16,7 +16,7 @@ data:
   affiliations: {byzarianlg: {rank: 3}, pozeras: {rank: 1}}
   gender: male
   species: humanflk
-  born: 694.182
+  born: 614.182
   height: 6' 2"
   weight: 196 lbs
   frame: heavy

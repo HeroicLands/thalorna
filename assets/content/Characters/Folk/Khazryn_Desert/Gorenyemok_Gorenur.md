@@ -17,7 +17,7 @@ data:
   socialTies: {affiliation-bjlrtrb: nemesis, being-mazitosrekha: rival}
   gender: male
   species: humanflk
-  born: "684.090"
+  born: "604.090"
   died: null
   height: null
   weight: null

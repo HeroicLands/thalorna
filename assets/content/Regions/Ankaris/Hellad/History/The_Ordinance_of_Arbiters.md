@@ -8,7 +8,7 @@ tags: [history, hellad, driftage]
 data:
   packFolder: byzaria
   events:
-    - when: ~584
+    - when: ~504
       kind: law
       depth: region
       sources:

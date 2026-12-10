@@ -21,7 +21,7 @@ data:
     being-theimanukuom: acquaintance
   gender: male
   species: humanflk
-  born: "662.190"
+  born: "582.190"
   died: null
   height: 5' 9"
   weight: 181 lbs

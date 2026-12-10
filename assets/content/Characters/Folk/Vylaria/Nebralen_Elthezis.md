@@ -17,7 +17,7 @@ data:
   socialTies: {being-grmdnshrndns: dependent, being-talotharzeno: acquaintance}
   gender: male
   species: humanflk
-  born: "665.100"
+  born: "585.100"
   died: null
   height: 5' 7"
   weight: 167 lbs

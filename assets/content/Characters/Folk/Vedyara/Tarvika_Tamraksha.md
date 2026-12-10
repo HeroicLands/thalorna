@@ -20,7 +20,7 @@ data:
     assmblycmpct: {rank: 1, office: Standards Committee}
   gender: female
   species: humanflk
-  born: "675.310"
+  born: "595.310"
   height: 5' 6"
   weight: 139 lbs
   frame: medium

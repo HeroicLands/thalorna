@@ -16,7 +16,7 @@ data:
   affiliations: {twilighths: {rank: 4, office: Keeper of the Ledger}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "670.34"
+  born: "590.34"
   height: 5' 7"
   weight: 138 lbs
   frame: light

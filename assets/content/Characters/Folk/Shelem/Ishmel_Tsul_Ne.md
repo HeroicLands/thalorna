@@ -16,7 +16,7 @@ data:
   affiliations: {chumishlan: {rank: 2, office: Keeper of the Way-Station}}
   gender: male
   species: humanflk
-  born: "676.200"
+  born: "596.200"
   died: null
   height: 5' 7"
   weight: 140 lbs

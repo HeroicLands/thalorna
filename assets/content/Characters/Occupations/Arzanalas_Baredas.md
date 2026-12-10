@@ -16,7 +16,7 @@ data:
   affiliations: {vylarinmpr: {rank: 3}, brazemas: {rank: 1}}
   gender: male
   species: humanflk
-  born: 670.45
+  born: 590.45
   height: 6' 2"
   weight: 187 lbs
   frame: heavy

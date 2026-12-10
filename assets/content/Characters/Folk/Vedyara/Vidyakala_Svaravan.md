@@ -16,7 +16,7 @@ data:
   affiliations: {twilighths: {rank: 4, office: Mistress of Instruction}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "665.192"
+  born: "585.192"
   height: 5' 0"
   weight: 90 lbs
   frame: light

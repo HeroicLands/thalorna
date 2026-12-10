@@ -20,7 +20,7 @@ data:
     being-ulthorvhrnd: acquaintance
   gender: male
   species: humanflk
-  born: "666.250"
+  born: "586.250"
   died: null
   height: 6' 1"
   weight: 205 lbs

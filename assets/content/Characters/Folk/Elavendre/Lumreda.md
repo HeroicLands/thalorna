@@ -17,7 +17,7 @@ data:
   socialTies: {being-norgathathan: friend}
   gender: female
   species: humanflk
-  born: "654.200"
+  born: "574.200"
   died: null
   height: 5' 6"
   weight: 144 lbs

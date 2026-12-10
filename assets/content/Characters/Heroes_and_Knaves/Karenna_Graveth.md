@@ -16,7 +16,7 @@ data:
   affiliations: {kingdmtrvn: {rank: 3, office: Herald of the Crown}, pozeras: {rank: 1}}
   gender: female
   species: humanflk
-  born: 688.111
+  born: 608.111
   height: 6'
   weight: 167 lbs
   frame: light

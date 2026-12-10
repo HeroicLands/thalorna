@@ -17,7 +17,7 @@ data:
   socialTies: {being-keldiradhar: acquaintance, being-taldorpardal: friend}
   gender: female
   species: humanflk
-  born: "660.30"
+  born: "580.30"
   died: null
   height: 5' 7"
   weight: 188 lbs

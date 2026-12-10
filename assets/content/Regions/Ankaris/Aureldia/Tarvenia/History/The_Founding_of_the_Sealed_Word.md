@@ -8,7 +8,7 @@ tags: [history]
 data:
   packFolder: tarvenia
   events:
-    - when: ~421
+    - when: ~341
       kind: founding
       depth: region
       sources:

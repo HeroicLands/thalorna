@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmmrdd: {rank: 3}, mizhara: {rank: 1}}
   gender: male
   species: humanflk
-  born: "674.22"
+  born: "594.22"
   height: 5' 11"
   weight: 163 lbs
   frame: medium

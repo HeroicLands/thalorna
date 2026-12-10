@@ -16,7 +16,7 @@ data:
   affiliations: {naliktzuqal: {rank: 3, office: Master of Draughts}}
   gender: male
   species: humanflk
-  born: "667.288"
+  born: "587.288"
   died: null
   height: 5' 9"
   weight: 130 lbs

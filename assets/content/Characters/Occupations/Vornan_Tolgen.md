@@ -17,7 +17,7 @@ data:
   socialTies: {being-tulemeserdal: nemesis}
   gender: male
   species: humanflk
-  born: 674.246
+  born: 594.246
   height: 5' 8"
   weight: 148 lbs
   frame: heavy

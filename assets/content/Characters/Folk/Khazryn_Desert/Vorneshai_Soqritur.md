@@ -16,7 +16,7 @@ data:
   affiliations: {sqrtrtrb: {rank: 2, office: River-Warden}}
   gender: male
   species: humanflk
-  born: "665.60"
+  born: "585.60"
   died: null
   height: 5' 9"
   weight: 160 lbs

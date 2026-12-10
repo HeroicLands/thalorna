@@ -21,7 +21,7 @@ data:
     being-gredalekalv: acquaintance
   gender: male
   species: humanflk
-  born: "679.300"
+  born: "599.300"
   died: null
   height: 5' 10"
   weight: 165 lbs

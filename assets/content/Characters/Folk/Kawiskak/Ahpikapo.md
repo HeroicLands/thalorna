@@ -17,7 +17,7 @@ data:
   socialTies: {being-osipisa: friend, being-yahkinisa: friend, being-pastokitak: acquaintance}
   gender: male
   species: humanflk
-  born: "684.150"
+  born: "604.150"
   died: null
   height: 5' 8"
   weight: 155 lbs

@@ -20,7 +20,7 @@ data:
     zarkedis: {rank: 2, office: Heir}
   gender: male
   species: humanflk
-  born: 686.89
+  born: 606.89
   height: 6' 2"
   weight: 190 lbs
   frame: medium

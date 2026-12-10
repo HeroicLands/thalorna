@@ -18,7 +18,7 @@ data:
     empireakhlth: {rank: 2, office: Overseer of Scribes}
   gender: female
   species: humanflk
-  born: "670.045"
+  born: "590.045"
   died: null
   height: 5' 5"
   weight: 140 lbs

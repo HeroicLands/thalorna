@@ -16,7 +16,7 @@ data:
   affiliations: {nylbtrblntn: {rank: 3}, nyalbleop: {rank: 1}}
   gender: male
   species: humanflk
-  born: "692.32"
+  born: "612.32"
   height: 6' 2"
   weight: 200 lbs
   frame: heavy

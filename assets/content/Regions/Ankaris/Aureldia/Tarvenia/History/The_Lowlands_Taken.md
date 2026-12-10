@@ -8,8 +8,8 @@ tags: [history]
 data:
   packFolder: tarvenia
   events:
-    - when: ~140
-      until: ~160
+    - when: ~60
+      until: ~80
       kind: conquest
       depth: region
       sources:

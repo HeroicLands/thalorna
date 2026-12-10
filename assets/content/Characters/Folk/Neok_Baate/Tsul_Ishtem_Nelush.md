@@ -16,7 +16,7 @@ data:
   affiliations: {naliktzuqal: {rank: 3, office: Keeper of the Sleepers}}
   gender: male
   species: humanflk
-  born: "662.350"
+  born: "582.350"
   died: null
   height: 5' 3"
   weight: 185 lbs

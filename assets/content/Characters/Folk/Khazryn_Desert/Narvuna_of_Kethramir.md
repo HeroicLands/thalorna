@@ -25,7 +25,7 @@ data:
     affiliation-tribestrzd: rival
   gender: female
   species: humanflk
-  born: "666.15"
+  born: "586.15"
   died: null
   height: 5' 4"
   weight: 118 lbs

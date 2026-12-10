@@ -16,7 +16,7 @@ data:
   affiliations: {byzarianlg: {rank: 3}, ardavon: {rank: 1}}
   gender: male
   species: humanflk
-  born: "678.60"
+  born: "598.60"
   height: 6'
   weight: 178 lbs
   frame: heavy

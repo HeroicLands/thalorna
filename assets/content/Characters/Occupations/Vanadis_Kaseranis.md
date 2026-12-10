@@ -16,7 +16,7 @@ data:
   affiliations: {vylarinmpr: {rank: 3}, olvenia: {rank: 1}}
   gender: female
   species: humanflk
-  born: 692.288
+  born: 612.288
   height: 5' 7"
   weight: 132 lbs
   frame: light

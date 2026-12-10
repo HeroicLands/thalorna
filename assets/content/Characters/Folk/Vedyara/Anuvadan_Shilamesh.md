@@ -16,7 +16,7 @@ data:
   affiliations: {bhumipal: {rank: 5, office: Rajagorva}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "649.177"
+  born: "569.177"
   height: 5' 11"
   weight: 172 lbs
   frame: medium

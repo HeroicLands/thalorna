@@ -17,7 +17,7 @@ data:
   socialTies: {being-urnathdorkim: nemesis}
   gender: male
   species: humanflk
-  born: "654.200"
+  born: "574.200"
   died: null
   height: 5' 8"
   weight: 150 lbs

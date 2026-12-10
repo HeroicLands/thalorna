@@ -17,7 +17,7 @@ data:
   socialTies: {being-glyencrdth: rival, being-kenrelkardet: friend}
   gender: male
   species: humanflk
-  born: "692.50"
+  born: "612.50"
   died: null
   height: 5' 11"
   weight: 144 lbs

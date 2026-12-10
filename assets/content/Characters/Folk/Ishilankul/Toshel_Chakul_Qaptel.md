@@ -16,7 +16,7 @@ data:
   affiliations: {kayikchalix: {rank: 3, office: Master of the Scars}}
   gender: male
   species: humanflk
-  born: "659.240"
+  born: "579.240"
   died: null
   height: 5' 3"
   weight: 130 lbs

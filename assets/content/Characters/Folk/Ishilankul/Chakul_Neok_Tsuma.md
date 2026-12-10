@@ -16,7 +16,7 @@ data:
   affiliations: {naliktzuqal: {rank: 3, office: Master of the Word-Offering}}
   gender: female
   species: humanflk
-  born: "674.040"
+  born: "594.040"
   died: null
   height: 5' 6"
   weight: 112 lbs

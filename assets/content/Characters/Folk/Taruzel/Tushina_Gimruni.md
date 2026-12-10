@@ -15,7 +15,7 @@ data:
   affiliations: {yamuzel: {rank: 3, office: [Councilor, First of the Council]}}
   gender: female
   species: humanflk
-  born: "663.194"
+  born: "583.194"
   died: null
   packFolder: midhaliontaruzel
 ---

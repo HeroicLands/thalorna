@@ -16,7 +16,7 @@ data:
   affiliations: {kingdmtrvn: {rank: 2}, pozeras: {rank: 1}}
   gender: male
   species: humanflk
-  born: "683.200"
+  born: "603.200"
   died: null
   height: 5' 10"
   weight: 172 lbs

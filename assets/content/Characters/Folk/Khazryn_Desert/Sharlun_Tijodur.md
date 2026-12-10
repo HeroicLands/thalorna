@@ -16,7 +16,7 @@ data:
   affiliations: {tjdrtrb: {rank: 3, office: Marker}}
   gender: female
   species: humanflk
-  born: "673.144"
+  born: "593.144"
   died: null
   height: 5' 7"
   weight: 157 lbs

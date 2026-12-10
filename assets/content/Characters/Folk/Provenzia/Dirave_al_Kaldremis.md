@@ -17,7 +17,7 @@ data:
   socialTies: {being-tarlasplnvr: nemesis, being-jarvelplnvr: nemesis, being-sateretrvl: friend}
   gender: male
   species: humanflk
-  born: "687.300"
+  born: "607.300"
   died: null
   height: 5' 11"
   weight: 175 lbs

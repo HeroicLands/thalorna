@@ -16,7 +16,7 @@ data:
   affiliations: {provincvld: {rank: 5, office: Therkos}, vylarinmpr: {rank: 6}}
   gender: male
   species: humanflk
-  born: "671.032"
+  born: "591.032"
   died: null
   height: 5' 9"
   weight: 175 lbs

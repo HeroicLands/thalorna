@@ -9,7 +9,7 @@ data:
   culture: vedyariclt
   packFolder: vedyara
   events:
-    - when: ~325
+    - when: ~245
       kind: raising
       depth: region
       sources: [affiliation-bhumipal, place-sandyapur, place-marchroad]

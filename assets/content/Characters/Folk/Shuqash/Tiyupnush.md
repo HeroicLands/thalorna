@@ -16,7 +16,7 @@ data:
   affiliations: {canoekin: {rank: 3, office: Keeper of the Paddle}, shuqash: {rank: 1}}
   gender: male
   species: humanflk
-  born: "654.300"
+  born: "574.300"
   died: null
   height: 5' 4"
   weight: 130 lbs

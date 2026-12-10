@@ -17,7 +17,7 @@ data:
   socialTies: {being-alzemozold: rival, being-ularrekgarr: rival}
   gender: male
   species: humanflk
-  born: "675.45"
+  born: "595.45"
   died: null
   height: 5' 11"
   weight: 205 lbs

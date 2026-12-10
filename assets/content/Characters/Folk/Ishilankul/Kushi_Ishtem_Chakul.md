@@ -16,7 +16,7 @@ data:
   affiliations: {chumishlan: {rank: 2, office: Reader of the Cords}}
   gender: female
   species: humanflk
-  born: "681.044"
+  born: "601.044"
   died: null
   height: 5' 3"
   weight: 120 lbs

@@ -17,7 +17,7 @@ data:
   socialTies: {being-norvenhalren: friend}
   gender: male
   species: humanflk
-  born: "690.15"
+  born: "610.15"
   died: null
   height: 5' 10"
   weight: 158 lbs

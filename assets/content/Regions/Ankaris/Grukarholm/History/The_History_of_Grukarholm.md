@@ -10,8 +10,8 @@ data:
   packFolder: grukarholm
   events:
     - id: nestatgrimak
-      when: ~532
-      until: ~536
+      when: ~452
+      until: ~456
       kind: catastrophe
       depth: region
       sources:
@@ -35,8 +35,8 @@ data:
       unresolved:
         - whether the tribe budding at the thicket's edge was drawn by the place or found unclaimed ground
     - id: marshhorde
-      when: 604
-      until: 614
+      when: 524
+      until: 534
       kind: war
       depth: region
       sources:

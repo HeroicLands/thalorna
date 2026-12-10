@@ -16,7 +16,7 @@ data:
   affiliations: {xilanixlan: {rank: 3, office: [Warden of the White Roads, Master of the Fair]}}
   gender: female
   species: humanflk
-  born: "670.156"
+  born: "590.156"
   died: null
   height: 5' 4"
   weight: 140 lbs

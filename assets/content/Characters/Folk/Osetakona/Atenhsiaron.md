@@ -16,7 +16,7 @@ data:
   affiliations: {hanalxilanmktcncl: {rank: 2, office: Market Warden}}
   gender: male
   species: humanflk
-  born: "682.200"
+  born: "602.200"
   died: null
   height: 5' 10"
   weight: 185 lbs

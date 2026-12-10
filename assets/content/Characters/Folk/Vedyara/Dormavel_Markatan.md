@@ -16,7 +16,7 @@ data:
   affiliations: {chayavreta: {rank: 2, office: Broker}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "677.308"
+  born: "597.308"
   height: 5' 5"
   weight: 148 lbs
   frame: medium

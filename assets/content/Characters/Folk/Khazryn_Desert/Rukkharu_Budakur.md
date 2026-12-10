@@ -16,7 +16,7 @@ data:
   affiliations: {bdkrtrb: {rank: 3, office: Clan Head}}
   gender: male
   species: humanflk
-  born: "667.031"
+  born: "587.031"
   died: null
   height: 5' 10"
   weight: 134 lbs

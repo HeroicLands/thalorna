@@ -16,7 +16,7 @@ data:
   affiliations: {tzumaqkalanil: {rank: 4, office: Reckoner of the Failed}}
   gender: male
   species: humanflk
-  born: "674.200"
+  born: "594.200"
   died: null
   height: 5' 7"
   weight: 138 lbs

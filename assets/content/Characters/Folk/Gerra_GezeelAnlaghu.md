@@ -19,7 +19,7 @@ data:
     empireakhlth: {rank: 3}
   gender: "male"
   species: humanflk
-  born: "678.012"
+  born: "598.012"
   died: null
   height: 6'
   weight: 154 lbs

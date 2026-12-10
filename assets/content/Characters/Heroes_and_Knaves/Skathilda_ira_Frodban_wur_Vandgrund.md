@@ -20,7 +20,7 @@ data:
   affiliations: {blckpnwlvs: {rank: 1}, vrystwldtrbs: {rank: 0}}
   gender: female
   species: humanflk
-  born: "692.9"
+  born: "612.9"
   height: 5' 3"
   weight: 115 lbs
   frame: scant

@@ -16,7 +16,7 @@ data:
   affiliations: {grnrtrb: {rank: 3, office: Line-Teller}}
   gender: male
   species: humanflk
-  born: "645.305"
+  born: "565.305"
   died: null
   height: 5' 4"
   weight: 148 lbs

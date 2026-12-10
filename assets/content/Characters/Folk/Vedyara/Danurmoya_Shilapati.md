@@ -16,7 +16,7 @@ data:
   affiliations: {dnrktjnpd: {rank: 5, office: Sabhapavi}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "657.134"
+  born: "577.134"
   height: 5' 5"
   weight: 165 lbs
   frame: heavy

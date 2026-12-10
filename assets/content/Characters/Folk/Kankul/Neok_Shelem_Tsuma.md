@@ -16,7 +16,7 @@ data:
   affiliations: {ishilanshulum: {rank: 4, office: Examiner of Predictions}}
   gender: female
   species: humanflk
-  born: "670.250"
+  born: "590.250"
   died: null
   height: 5' 4"
   weight: 130 lbs

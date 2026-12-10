@@ -20,7 +20,7 @@ data:
   socialTies: {being-kiramailthor: patron, being-aurentheorth: rival}
   gender: female
   species: humanflk
-  born: 678.164
+  born: 598.164
   height: 5' 6"
   weight: 134 lbs
   frame: medium

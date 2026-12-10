@@ -9,7 +9,7 @@ data:
   culture: khelathiclt
   packFolder: regkhhist
   events:
-    - when: ~615
+    - when: ~535
       kind: secession
       depth: region
       sources:

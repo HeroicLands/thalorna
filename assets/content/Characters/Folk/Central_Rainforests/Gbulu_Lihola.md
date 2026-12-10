@@ -16,7 +16,7 @@ data:
   affiliations: {liholatribe: {rank: 3, office: Kpaso}}
   gender: female
   species: humanflk
-  born: "667.60"
+  born: "587.60"
   died: null
   height: 5' 3"
   weight: 128 lbs

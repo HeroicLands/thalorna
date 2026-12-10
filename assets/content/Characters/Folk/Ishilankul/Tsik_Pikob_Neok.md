@@ -16,7 +16,7 @@ data:
   affiliations: {shaqalob: {rank: 3, office: Examiner of Foreigners}}
   gender: male
   species: humanflk
-  born: "673.090"
+  born: "593.090"
   died: null
   height: 5' 9"
   weight: 134 lbs

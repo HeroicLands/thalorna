@@ -16,7 +16,7 @@ data:
   affiliations: {balolatribe: {rank: 3, office: Kpaso}}
   gender: male
   species: humanflk
-  born: "669.45"
+  born: "589.45"
   died: null
   height: 5' 6"
   weight: 144 lbs

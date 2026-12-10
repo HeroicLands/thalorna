@@ -21,7 +21,7 @@ data:
   socialTies: {being-rutalplnvr: patron, being-talvenekmrl: rival}
   gender: male
   species: humanflk
-  born: "673.180"
+  born: "593.180"
   died: null
   height: 5' 11"
   weight: 175 lbs

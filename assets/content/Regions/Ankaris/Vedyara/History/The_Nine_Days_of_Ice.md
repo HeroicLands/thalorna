@@ -9,7 +9,7 @@ data:
   culture: vedyariclt
   packFolder: vedyara
   events:
-    - when: 718
+    - when: 638
       kind: catastrophe
       depth: region
       sources: [place-chandrprbh, place-himashila, place-surtatempl]

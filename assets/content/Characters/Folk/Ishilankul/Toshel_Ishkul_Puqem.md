@@ -18,7 +18,7 @@ data:
     xilanixlan: {rank: 3, office: Road Shrine Keeper}
   gender: male
   species: humanflk
-  born: "664.300"
+  born: "584.300"
   died: null
   height: 5' 5"
   weight: 165 lbs

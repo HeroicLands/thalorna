@@ -18,7 +18,7 @@ data:
     khryshteikhos: {rank: 3, office: House Head}
   gender: male
   species: humanflk
-  born: "659.210"
+  born: "579.210"
   died: null
   height: 5' 9"
   weight: 172 lbs

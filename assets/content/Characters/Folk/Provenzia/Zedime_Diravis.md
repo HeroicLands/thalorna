@@ -17,7 +17,7 @@ data:
   socialTies: {being-velzoreaitv: patron}
   gender: male
   species: humanflk
-  born: "671.88"
+  born: "591.88"
   died: null
   height: 5' 10"
   weight: 158 lbs

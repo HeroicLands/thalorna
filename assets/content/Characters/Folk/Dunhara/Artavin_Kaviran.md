@@ -17,7 +17,7 @@ data:
   socialTies: {being-darzshshvn: dependent}
   gender: male
   species: humanflk
-  born: "646.310"
+  born: "566.310"
   died: null
   height: 6' 2"
   weight: 176 lbs

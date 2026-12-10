@@ -20,7 +20,7 @@ data:
     being-kireshay: acquaintance
   gender: male
   species: humanflk
-  born: "670.150"
+  born: "590.150"
   died: null
   height: 5' 11"
   weight: 165 lbs

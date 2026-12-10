@@ -16,7 +16,7 @@ data:
   affiliations: {ixilanchalix: {rank: 3, office: Scribe-Master}}
   gender: female
   species: humanflk
-  born: "665.145"
+  born: "585.145"
   died: null
   height: 5' 6"
   weight: 142 lbs

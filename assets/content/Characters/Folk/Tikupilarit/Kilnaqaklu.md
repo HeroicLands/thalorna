@@ -16,7 +16,7 @@ data:
   affiliations: {tikupilarit: {rank: 3, office: kalviaqtiq}}
   gender: male
   species: humanflk
-  born: "674.290"
+  born: "594.290"
   died: null
   height: 5' 3"
   weight: 135 lbs

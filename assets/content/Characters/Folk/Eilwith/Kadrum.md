@@ -20,7 +20,7 @@ data:
     affiliation-justbladeordr: nemesis
   gender: male
   species: humanflk
-  born: "687.310"
+  born: "607.310"
   died: null
   height: 5' 10"
   weight: 175 lbs

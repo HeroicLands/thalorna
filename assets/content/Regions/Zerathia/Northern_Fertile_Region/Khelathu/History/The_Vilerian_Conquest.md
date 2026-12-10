@@ -9,8 +9,8 @@ data:
   culture: khelathiclt
   packFolder: regkhhist
   events:
-    - when: 377
-      stated: {calendar: khelathclndr, text: "2487 PT"}
+    - when: 297
+      stated: {calendar: khelathclndr, text: "2407 PT"}
       kind: conquest
       depth: region
       sources: [affiliation-empireakhlth, affiliation-vylarinmpr, place-khelaga, lore-garauu]

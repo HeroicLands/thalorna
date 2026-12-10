@@ -10,8 +10,8 @@ data:
   packFolder: taruzel
   events:
     - id: battle
-      when: "708.104"
-      until: "708.105"
+      when: "628.104"
+      until: "628.105"
       kind: battle
       depth: region
       sources:
@@ -74,7 +74,7 @@ data:
         - whether the Taruzelian pilots hired by the squadron steered its leading ships onto the sand
         - whether the admiral's ship was among those taken, or where she lies
     - id: recognition
-      when: ~709
+      when: ~629
       kind: treaty
       depth: region
       sources: [affiliation-cnfdrtntrzlnstts, affiliation-vylarinmpr, lore-empirdclne]

@@ -16,7 +16,7 @@ data:
   affiliations: {rqdrtrb: {rank: 4, office: Keeper of the Feud}}
   gender: female
   species: humanflk
-  born: "657.100"
+  born: "577.100"
   died: null
   height: 5' 3"
   weight: 114 lbs

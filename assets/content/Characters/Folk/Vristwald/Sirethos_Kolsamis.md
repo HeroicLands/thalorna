@@ -16,7 +16,7 @@ data:
   affiliations: {sonsmuspell: {rank: 1, office: Blazewarden}}
   gender: male
   species: humanflk
-  born: "681.50"
+  born: "601.50"
   died: null
   height: 5' 9"
   weight: 155 lbs

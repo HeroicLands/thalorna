@@ -9,7 +9,7 @@ data:
   culture: khelathiclt
   packFolder: regkhhist
   events:
-    - when: ~540
+    - when: ~460
       kind: making
       depth: region
       sources: [lore-garauu, place-zugezer, affiliation-wethur]

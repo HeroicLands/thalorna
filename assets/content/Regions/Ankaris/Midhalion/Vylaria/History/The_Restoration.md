@@ -10,7 +10,7 @@ data:
   packFolder: vylaria
   events:
     - id: restoration
-      when: ~406
+      when: ~326
       kind: accession
       depth: region
       sources:

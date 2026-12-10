@@ -16,7 +16,7 @@ data:
   affiliations: {pikob: {rank: 3, office: Keeper of the Sacred Groves}}
   gender: male
   species: humanflk
-  born: "660.066"
+  born: "580.066"
   died: null
   height: 5' 8"
   weight: 179 lbs

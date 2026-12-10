@@ -16,7 +16,7 @@ data:
   affiliations: {bnchvzhmvd: {rank: 2, office: Holder of the Oasis}}
   gender: male
   species: humanflk
-  born: "664.90"
+  born: "584.90"
   died: null
   height: 5' 11"
   weight: 138 lbs

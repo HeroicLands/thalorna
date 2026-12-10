@@ -17,7 +17,7 @@ data:
   socialTies: {being-belrkflwyn: acquaintance}
   gender: female
   species: humanflk
-  born: "698.50"
+  born: "618.50"
   died: null
   height: 5' 5"
   weight: 130 lbs

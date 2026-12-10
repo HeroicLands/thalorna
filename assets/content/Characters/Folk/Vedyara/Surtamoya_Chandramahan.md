@@ -18,7 +18,7 @@ data:
     vrnkpnthn: {rank: 1}
   gender: female
   species: humanflk
-  born: "657.124"
+  born: "577.124"
   height: 5' 7"
   weight: 136 lbs
   frame: medium

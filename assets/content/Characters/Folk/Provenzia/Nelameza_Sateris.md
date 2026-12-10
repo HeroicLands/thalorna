@@ -20,7 +20,7 @@ data:
     being-kiramailthor: acquaintance
   gender: female
   species: humanflk
-  born: "661.212"
+  born: "581.212"
   died: null
   height: 5' 6"
   weight: 130 lbs

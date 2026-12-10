@@ -16,7 +16,7 @@ data:
   affiliations: {tsumulob: {rank: 2, office: Master of Ishtal'hun}}
   gender: male
   species: humanflk
-  born: "663.200"
+  born: "583.200"
   died: null
   height: 5' 11"
   weight: 182 lbs

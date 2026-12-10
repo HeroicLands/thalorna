@@ -10,8 +10,8 @@ data:
   packFolder: vylaria
   events:
     - id: succession
-      when: ~389
-      until: ~405
+      when: ~309
+      until: ~325
       kind: accession
       depth: region
       sources:

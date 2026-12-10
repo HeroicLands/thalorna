@@ -16,7 +16,7 @@ data:
   affiliations: {shaqalob: {rank: 3, office: Warden of the Severed}}
   gender: male
   species: humanflk
-  born: "668.133"
+  born: "588.133"
   died: null
   height: 5' 5"
   weight: 130 lbs

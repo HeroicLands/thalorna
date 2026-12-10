@@ -16,7 +16,7 @@ data:
   affiliations: {osketguides: {rank: 5, office: Speaker of the Cols}}
   gender: male
   species: humanflk
-  born: "659.137"
+  born: "579.137"
   height: 5' 5"
   weight: 148 lbs
   frame: medium

@@ -23,7 +23,7 @@ data:
     being-knilthndbrld: acquaintance
   gender: male
   species: humanflk
-  born: "661.100"
+  born: "581.100"
   died: null
   height: 6' 2"
   weight: 215 lbs

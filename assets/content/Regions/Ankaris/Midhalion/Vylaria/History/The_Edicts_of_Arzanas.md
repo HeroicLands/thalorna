@@ -10,8 +10,8 @@ data:
   packFolder: vylaria
   events:
     - id: edicts
-      when: ~418
-      until: ~425
+      when: ~338
+      until: ~345
       kind: charter
       depth: region
       sources:

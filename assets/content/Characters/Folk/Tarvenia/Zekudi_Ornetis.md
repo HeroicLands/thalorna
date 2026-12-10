@@ -17,7 +17,7 @@ data:
   socialTies: {being-garrutsagalt: patron, being-hldndrgn: dependent}
   gender: male
   species: humanflk
-  born: "685.14"
+  born: "605.14"
   died: null
   height: 6' 0"
   weight: 167 lbs

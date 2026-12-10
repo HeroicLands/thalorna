@@ -16,7 +16,7 @@ data:
   affiliations: {puqilchaqun: {rank: 3, office: Reckoner of Ages}}
   gender: male
   species: humanflk
-  born: "645.233"
+  born: "565.233"
   died: null
   height: 5' 6"
   weight: 157 lbs

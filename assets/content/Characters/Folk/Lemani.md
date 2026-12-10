@@ -16,7 +16,7 @@ data:
   affiliations: {linzamlkhlth: {rank: 2}}
   gender: "female"
   species: humanflk
-  born: "670.151"
+  born: "590.151"
   died: null
   height: 5' 7"
   weight: 168 lbs

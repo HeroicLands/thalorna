@@ -17,7 +17,7 @@ data:
   socialTies: {being-ularrekgarr: patron, being-oztukilthe: acquaintance}
   gender: male
   species: humanflk
-  born: "665.70"
+  born: "585.70"
   died: null
   height: 5' 8"
   weight: 178 lbs

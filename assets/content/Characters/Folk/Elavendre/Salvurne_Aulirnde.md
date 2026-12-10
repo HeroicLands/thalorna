@@ -17,7 +17,7 @@ data:
   socialTies: {being-arevynlydr: nemesis}
   gender: female
   species: humanflk
-  born: "687.335"
+  born: "607.335"
   died: null
   height: 5' 8"
   weight: 138 lbs

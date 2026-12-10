@@ -16,7 +16,7 @@ data:
   affiliations: {tzumaqkalanil: {rank: 5, office: Reclaimer}}
   gender: female
   species: humanflk
-  born: "670.200"
+  born: "590.200"
   died: null
   height: 5' 2"
   weight: 120 lbs

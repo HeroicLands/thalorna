@@ -20,7 +20,7 @@ data:
     being-dilmaravlch: acquaintance
   gender: male
   species: humanflk
-  born: "669.320"
+  born: "589.320"
   died: null
   height: 6' 0"
   weight: 185 lbs

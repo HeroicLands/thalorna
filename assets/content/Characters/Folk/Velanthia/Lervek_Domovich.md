@@ -16,7 +16,7 @@ data:
   affiliations: {prncdmbrlvsh: {rank: 1, office: Clerk of the Mint}}
   gender: male
   species: humanflk
-  born: "697.15"
+  born: "617.15"
   died: null
   height: 5' 8"
   weight: 140 lbs

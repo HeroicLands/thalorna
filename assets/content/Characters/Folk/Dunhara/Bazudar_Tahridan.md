@@ -17,7 +17,7 @@ data:
   socialTies: {being-narvunakethr: patron}
   gender: male
   species: humanflk
-  born: "690.75"
+  born: "610.75"
   died: null
   height: 5' 9"
   weight: 152 lbs

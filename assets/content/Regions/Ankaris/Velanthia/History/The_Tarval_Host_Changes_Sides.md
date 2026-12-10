@@ -10,7 +10,7 @@ data:
   packFolder: velanthia
   events:
     - id: turn
-      when: 697
+      when: 617
       kind: treaty
       depth: region
       sources:

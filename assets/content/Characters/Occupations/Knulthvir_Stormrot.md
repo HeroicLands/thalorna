@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 4, office: Landvordur}, eidgar: {rank: 1}}
   gender: male
   species: humanflk
-  born: 686.98
+  born: 606.98
   height: 5' 6"
   weight: 139 lbs
   frame: medium

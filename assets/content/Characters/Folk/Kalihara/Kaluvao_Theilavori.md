@@ -17,7 +17,7 @@ data:
   socialTies: {being-thulianeikoat: acquaintance}
   gender: male
   species: humanflk
-  born: "658.250"
+  born: "578.250"
   died: null
   height: 5' 6"
   weight: 138 lbs

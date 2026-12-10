@@ -16,7 +16,7 @@ data:
   affiliations: {pikob: {rank: 3, office: Teacher of Dissolution}}
   gender: female
   species: humanflk
-  born: "650.255"
+  born: "570.255"
   died: null
   height: 5' 4"
   weight: 149 lbs

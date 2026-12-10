@@ -16,7 +16,7 @@ data:
   affiliations: {chendrapur: {rank: 4, office: Dutsa}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "673.104"
+  born: "593.104"
   height: 5' 5"
   weight: 130 lbs
   frame: light

@@ -20,7 +20,7 @@ data:
     being-dunrikbrndw: acquaintance
   gender: female
   species: humanflk
-  born: "668.040"
+  born: "588.040"
   died: null
   height: 5' 4"
   weight: 140 lbs

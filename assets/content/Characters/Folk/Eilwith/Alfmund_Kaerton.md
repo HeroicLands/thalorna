@@ -20,7 +20,7 @@ data:
     being-harwingrymr: acquaintance
   gender: male
   species: humanflk
-  born: "675.40"
+  born: "595.40"
   died: null
   height: 5' 10"
   weight: 165 lbs

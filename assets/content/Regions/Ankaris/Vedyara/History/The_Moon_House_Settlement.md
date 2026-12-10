@@ -9,7 +9,7 @@ data:
   culture: vedyariclt
   packFolder: vedyara
   events:
-    - when: ~312
+    - when: ~232
       kind: accession
       depth: region
       sources: [affiliation-chendrapur, place-chendrapur2, place-moonhouse]

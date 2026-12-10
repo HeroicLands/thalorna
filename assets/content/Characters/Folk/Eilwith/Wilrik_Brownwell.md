@@ -20,7 +20,7 @@ data:
     being-dunmundadly: acquaintance
   gender: male
   species: humanflk
-  born: "681.70"
+  born: "601.70"
   died: null
   height: 5' 9"
   weight: 155 lbs

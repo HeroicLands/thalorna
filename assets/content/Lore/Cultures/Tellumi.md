@@ -83,8 +83,8 @@ data:
         - whether the Tenhurmi are the lineages that stayed, as they say
         - which lineage settled which spring
     - id: conquest
-      when: ~619
-      until: ~630
+      when: ~539
+      until: ~550
       kind: conquest
       depth: region
       sources: [affiliation-khzrncnfdrtn, affiliation-tribestrzd, place-swoasisbelt]

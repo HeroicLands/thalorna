@@ -19,7 +19,7 @@ data:
     ganokashalda: {rank: 3, office: Court Ganoka}
   gender: female
   species: humanflk
-  born: "683.77"
+  born: "603.77"
   height: 5' 5"
   weight: 124 lbs
   frame: light

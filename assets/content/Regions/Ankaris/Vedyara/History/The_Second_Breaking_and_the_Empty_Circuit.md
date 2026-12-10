@@ -9,8 +9,8 @@ data:
   culture: vedyariclt
   packFolder: vedyara
   events:
-    - when: ~440
-      until: ~540
+    - when: ~360
+      until: ~460
       kind: loss
       depth: region
       sources: [affiliation-gomarga, place-vandyabhumi]

@@ -10,8 +10,8 @@ data:
   packFolder: vrystwald
   events:
     - id: shore
-      when: ~715
-      until: 720
+      when: ~635
+      until: 640
       kind: war
       depth: region
       stated: {calendar: wintertally, text: "8 PH"}

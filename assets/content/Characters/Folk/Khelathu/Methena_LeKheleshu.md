@@ -18,7 +18,7 @@ data:
     linzethkhlth: {rank: 1, office: Keeper of Lut-Zethu}
   gender: female
   species: humanflk
-  born: "662.300"
+  born: "582.300"
   died: null
   height: 5' 4"
   weight: 128 lbs

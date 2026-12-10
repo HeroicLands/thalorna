@@ -17,7 +17,7 @@ data:
   socialTies: {being-ithavaokoath: rival, being-veithanuluani: acquaintance}
   gender: male
   species: humanflk
-  born: "676.30"
+  born: "596.30"
   died: null
   height: 5' 8"
   weight: 156 lbs

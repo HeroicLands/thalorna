@@ -16,7 +16,7 @@ data:
   affiliations: {bharyastan: {rank: 4, office: Dutsa}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "674.6"
+  born: "594.6"
   height: 5' 6"
   weight: 169 lbs
   frame: heavy

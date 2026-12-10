@@ -17,7 +17,7 @@ data:
     tzenultqan: {rank: 3, office: [Ch'alish, Keeper of the Binding, Master of the Channels]}
   gender: male
   species: humanflk
-  born: "662.264"
+  born: "582.264"
   died: null
   height: 5' 9"
   weight: 160 lbs

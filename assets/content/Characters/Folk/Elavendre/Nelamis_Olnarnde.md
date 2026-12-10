@@ -17,7 +17,7 @@ data:
   socialTies: {being-veldrblthl: dependent}
   gender: female
   species: humanflk
-  born: "679.50"
+  born: "599.50"
   died: null
   height: 5' 9"
   weight: 148 lbs

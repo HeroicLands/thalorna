@@ -16,7 +16,7 @@ data:
   affiliations: {kingdomlgn: {rank: 4, office: Hirvman}, thrunvald: {rank: 1}}
   gender: male
   species: humanflk
-  born: 678.58
+  born: 598.58
   height: 6' 3"
   weight: 197 lbs
   frame: heavy

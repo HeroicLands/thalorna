@@ -18,7 +18,7 @@ data:
     itsanihierarchy: {rank: 4, office: Presiding Ch'alish Tq'an}
   gender: male
   species: humanflk
-  born: "656.010"
+  born: "576.010"
   died: null
   height: 5' 4"
   weight: 125 lbs

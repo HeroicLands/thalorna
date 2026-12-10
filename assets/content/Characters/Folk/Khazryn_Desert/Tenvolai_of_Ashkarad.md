@@ -16,7 +16,7 @@ data:
   affiliations: {hseashkarad: {rank: 3, office: Keeper of the Adze}, khzrncnfdrtn: {rank: 5}}
   gender: male
   species: humanflk
-  born: "647.312"
+  born: "567.312"
   died: null
   height: 5' 11"
   weight: 183 lbs

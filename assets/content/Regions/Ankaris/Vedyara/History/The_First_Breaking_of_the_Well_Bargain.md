@@ -9,7 +9,7 @@ data:
   culture: vedyariclt
   packFolder: vedyara
   events:
-    - when: ~265
+    - when: ~185
       kind: conquest
       depth: region
       sources: [affiliation-gomarga, place-vandyabhumi]

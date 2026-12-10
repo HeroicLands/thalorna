@@ -16,7 +16,7 @@ data:
   affiliations: {vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "668.20"
+  born: "588.20"
   height: 5' 8"
   weight: 152 lbs
   frame: light

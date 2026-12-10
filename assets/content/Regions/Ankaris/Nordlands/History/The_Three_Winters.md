@@ -10,8 +10,8 @@ data:
   packFolder: nordlands
   events:
     - id: winters
-      when: 512
-      until: 514
+      when: 432
+      until: 434
       kind: famine
       depth: region
       stated: {calendar: domseycount, text: "226 HF"}
@@ -56,7 +56,7 @@ data:
         - who went over the svelthfell and whether anyone was sent, which the halls have argued for two centuries
         - whether the famine began in the north or came up from the south with the failed trade
     - id: oath
-      when: 518
+      when: 438
       kind: treaty
       depth: region
       stated: {calendar: domseycount, text: "232 HF"}

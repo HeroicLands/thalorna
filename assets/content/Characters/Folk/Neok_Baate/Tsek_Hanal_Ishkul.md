@@ -16,7 +16,7 @@ data:
   affiliations: {puqilchaqun: {rank: 3, office: Master of the Rain-Calling}}
   gender: male
   species: humanflk
-  born: "668.140"
+  born: "588.140"
   died: null
   height: 5' 7"
   weight: 150 lbs

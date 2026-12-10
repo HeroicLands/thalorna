@@ -16,7 +16,7 @@ data:
   affiliations: {tsumulob: {rank: 2, office: Bearer of the Tables}}
   gender: female
   species: humanflk
-  born: "686.200"
+  born: "606.200"
   died: null
   height: 5' 4"
   weight: 124 lbs

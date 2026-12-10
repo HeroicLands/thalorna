@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 4, office: Hirvman}, eidgar: {rank: 1}}
   gender: male
   species: humanflk
-  born: 669.94
+  born: 589.94
   height: 6'
   weight: 172 lbs
   frame: heavy

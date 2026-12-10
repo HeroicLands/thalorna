@@ -16,7 +16,7 @@ data:
   affiliations: {kankul: {rank: 5, office: Ts'obanal}}
   gender: female
   species: humanflk
-  born: "666.077"
+  born: "586.077"
   died: null
   height: 5' 0"
   weight: 122 lbs

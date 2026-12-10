@@ -16,7 +16,7 @@ data:
   affiliations: {korinthea: {rank: 4}, pozeras: {rank: 1}}
   gender: male
   species: humanflk
-  born: 694.177
+  born: 614.177
   height: 6' 3"
   weight: 205 lbs
   frame: heavy

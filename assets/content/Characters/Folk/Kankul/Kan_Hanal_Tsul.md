@@ -16,7 +16,7 @@ data:
   affiliations: {pikultzumaq: {rank: 3, office: Guide of the Newly Dead}}
   gender: male
   species: humanflk
-  born: "689.099"
+  born: "609.099"
   died: null
   height: 5' 8"
   weight: 179 lbs

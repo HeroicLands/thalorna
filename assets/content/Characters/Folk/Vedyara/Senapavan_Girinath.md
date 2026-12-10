@@ -16,7 +16,7 @@ data:
   affiliations: {rajeprjnpd: {rank: 4, office: Senoni}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "673.183"
+  born: "593.183"
   height: 5' 6"
   weight: 169 lbs
   frame: heavy

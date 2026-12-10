@@ -17,7 +17,7 @@ data:
   socialTies: {being-nantoruttahmmr: friend, being-ruvalittanrlln: acquaintance}
   gender: male
   species: flksenali
-  born: "159.50"
+  born: "79.50"
   died: null
   height: 6' 3"
   weight: 170 lbs

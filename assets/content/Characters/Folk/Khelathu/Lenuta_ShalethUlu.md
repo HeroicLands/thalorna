@@ -16,7 +16,7 @@ data:
   affiliations: {empireakhlth: {rank: 2}}
   gender: female
   species: humanflk
-  born: "677.045"
+  born: "597.045"
   died: null
   height: 5' 6"
   weight: 128 lbs

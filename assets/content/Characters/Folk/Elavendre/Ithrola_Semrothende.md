@@ -17,7 +17,7 @@ data:
   socialTies: {being-alyrklmrth: acquaintance}
   gender: female
   species: humanflk
-  born: "695.50"
+  born: "615.50"
   died: null
   height: 5' 9"
   weight: 174 lbs

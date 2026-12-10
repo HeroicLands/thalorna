@@ -17,7 +17,7 @@ data:
     thalorna-note-affiliation-vylarinmpr: {rank: 6}
   gender: male
   species: humanflk
-  born: "661.087"
+  born: "581.087"
   died: null
   packFolder: midhalionvylaria
 ---

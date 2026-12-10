@@ -19,7 +19,7 @@ data:
     nyalbleop: {rank: 1}
   gender: male
   species: humanflk
-  born: "674.60"
+  born: "594.60"
   died: null
   height: 6' 0"
   weight: 175 lbs

@@ -15,7 +15,7 @@ data:
   affiliations: {calypsa: {rank: 4}}
   gender: female
   species: humanflk
-  born: "681.220"
+  born: "601.220"
   died: null
   height: null
   weight: null

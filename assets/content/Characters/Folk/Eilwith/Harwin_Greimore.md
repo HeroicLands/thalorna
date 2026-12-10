@@ -24,7 +24,7 @@ data:
     being-aldrunsmrl: dependent
   gender: male
   species: humanflk
-  born: "659.200"
+  born: "579.200"
   died: null
   height: 5' 8"
   weight: 200 lbs

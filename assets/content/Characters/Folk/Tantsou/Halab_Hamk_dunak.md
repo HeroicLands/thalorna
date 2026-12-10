@@ -19,7 +19,7 @@ data:
   socialTies: {being-burthunblgtmk: rival}
   gender: female
   species: flkkhazar
-  born: "419.275"
+  born: "339.275"
   died: null
   height: 4' 8"
   weight: 150 lbs

@@ -18,7 +18,7 @@ data:
     itzanpnthn: {rank: 3, office: [Ch'alish, Steward of the Temple Estates]}
   gender: female
   species: humanflk
-  born: "659.088"
+  born: "579.088"
   died: null
   height: 5' 2"
   weight: 140 lbs

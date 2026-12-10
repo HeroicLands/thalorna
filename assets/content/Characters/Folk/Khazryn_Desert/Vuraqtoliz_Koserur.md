@@ -16,7 +16,7 @@ data:
   affiliations: {ksrrtrb: {rank: 2}, tghsvrnksrr: {rank: 3, office: Master Archer}}
   gender: male
   species: humanflk
-  born: "690.088"
+  born: "610.088"
   died: null
   height: 5' 6"
   weight: 139 lbs

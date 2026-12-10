@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmprvnz: {rank: 2}, zunelas: {rank: 3}}
   gender: male
   species: humanflk
-  born: 658.194
+  born: 578.194
   height: 5' 6"
   weight: 137 lbs
   frame: medium

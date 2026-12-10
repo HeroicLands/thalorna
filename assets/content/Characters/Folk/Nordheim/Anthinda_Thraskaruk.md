@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 4, office: Skipstjori}}
   gender: female
   species: humanflk
-  born: "688.191"
+  born: "608.191"
   died: null
   height: 5' 6"
   weight: 134 lbs

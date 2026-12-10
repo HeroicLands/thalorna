@@ -15,7 +15,7 @@ data:
   affiliations: {"danvar": {"rank": 3, "office": "Danvor Maldor"}}
   gender: female
   species: humanflk
-  born: "661.305"
+  born: "581.305"
   died: null
   packFolder: midhalionvylaria
 ---

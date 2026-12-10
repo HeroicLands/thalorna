@@ -16,7 +16,7 @@ data:
   affiliations: {naliktzuqal: {rank: 3, office: Warden of the Dark Moon}}
   gender: male
   species: humanflk
-  born: "660.125"
+  born: "580.125"
   died: null
   height: 5' 3"
   weight: 165 lbs

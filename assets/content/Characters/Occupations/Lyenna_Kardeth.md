@@ -19,7 +19,7 @@ data:
     hsekardeth: {rank: 2, office: Head of the House of Kardeth}
   gender: female
   species: humanflk
-  born: 692.86
+  born: 612.86
   height: 5' 11"
   weight: 168 lbs
   frame: medium

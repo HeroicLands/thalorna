@@ -20,7 +20,7 @@ data:
   socialTies: {being-mahituatheil: nemesis, being-theimanukuom: rival, being-arovaelthein: rival}
   gender: male
   species: humanflk
-  born: "655.260"
+  born: "575.260"
   died: null
   height: 5' 6"
   weight: 146 lbs

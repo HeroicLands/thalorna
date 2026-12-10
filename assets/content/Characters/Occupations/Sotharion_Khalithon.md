@@ -16,7 +16,7 @@ data:
   affiliations: {kostaros2: {rank: 4}, ardavon: {rank: 1}}
   gender: male
   species: humanflk
-  born: 676.111
+  born: 596.111
   height: 6' 2"
   weight: 187 lbs
   frame: heavy

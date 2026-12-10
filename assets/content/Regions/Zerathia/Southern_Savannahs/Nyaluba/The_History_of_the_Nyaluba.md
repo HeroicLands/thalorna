@@ -9,7 +9,7 @@ data:
   packFolder: politiesnyaluba
   culture: nyalubaclt
   events:
-    - when: ~470
+    - when: ~390
       kind: treaty
       depth: region
       sources: [affiliation-nylbtrblntn, lore-swearbaobab, affiliation-greatlubemo]

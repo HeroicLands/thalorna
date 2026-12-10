@@ -22,7 +22,7 @@ data:
     affiliation-tolvan: acquaintance
   gender: female
   species: humanflk
-  born: "675.260"
+  born: "595.260"
   died: null
   height: 5' 4"
   weight: 150 lbs

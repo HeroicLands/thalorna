@@ -18,7 +18,7 @@ data:
     byzarianlg: {rank: 3}
   gender: male
   species: humanflk
-  born: "684.210"
+  born: "604.210"
   died: null
   height: 5' 9"
   weight: 158 lbs

@@ -20,7 +20,7 @@ data:
   socialTies: {being-zorganotsan: acquaintance}
   gender: female
   species: humanflk
-  born: "662.320"
+  born: "582.320"
   died: null
   height: 5' 4"
   weight: 125 lbs

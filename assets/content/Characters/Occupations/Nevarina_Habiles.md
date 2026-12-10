@@ -16,7 +16,7 @@ data:
   affiliations: {theradon: {rank: 4}, olvenia: {rank: 1}}
   gender: female
   species: humanflk
-  born: 690.263
+  born: 610.263
   height: 5' 11"
   weight: 150 lbs
   frame: medium

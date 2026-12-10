@@ -16,7 +16,7 @@ data:
   affiliations: {kingdmtrvn: {rank: 4}, brazemas: {rank: 1}}
   gender: male
   species: humanflk
-  born: 676.282
+  born: 596.282
   height: 6' 1"
   weight: 220 lbs
   frame: heavy

@@ -16,7 +16,7 @@ data:
   affiliations: {tzumaqkalanil: {rank: 4, office: Cell-Master}}
   gender: male
   species: humanflk
-  born: "662.200"
+  born: "582.200"
   died: null
   height: 5' 7"
   weight: 149 lbs

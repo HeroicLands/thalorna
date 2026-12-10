@@ -16,7 +16,7 @@ data:
   affiliations: {kayikchalix: {rank: 3, office: Ch'alish Ch'ayik}}
   gender: male
   species: humanflk
-  born: "655.090"
+  born: "575.090"
   died: null
   height: 5' 5"
   weight: 118 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {selmoros: {rank: 3, office: Limor}, kngdmprvnz: {rank: 2}}
   gender: female
   species: humanflk
-  born: "671.250"
+  born: "591.250"
   died: null
   height: 5' 6"
   weight: 128 lbs

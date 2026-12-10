@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmmrdd: {rank: 3}, ahurdaen: {rank: 1}}
   gender: female
   species: humanflk
-  born: 690.83
+  born: 610.83
   height: 5' 9"
   weight: 148 lbs
   frame: medium

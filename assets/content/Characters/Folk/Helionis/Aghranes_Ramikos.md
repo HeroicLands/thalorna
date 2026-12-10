@@ -17,7 +17,7 @@ data:
   socialTies: {being-orsmkhlvrs: friend, affiliation-blackflame: rival}
   gender: male
   species: humanflk
-  born: "668.142"
+  born: "588.142"
   died: null
   height: 5' 7"
   weight: 150 lbs

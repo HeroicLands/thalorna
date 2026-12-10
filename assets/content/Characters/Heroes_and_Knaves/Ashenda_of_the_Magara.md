@@ -20,7 +20,7 @@ data:
     yenorzhrng: {rank: 1}
   gender: female
   species: humanflk
-  born: 683.162
+  born: 603.162
   height: 5' 9"
   weight: 190 lbs
   frame: heavy

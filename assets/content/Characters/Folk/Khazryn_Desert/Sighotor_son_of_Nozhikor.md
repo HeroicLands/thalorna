@@ -17,7 +17,7 @@ data:
   socialTies: {being-narvunakethr: acquaintance, affiliation-cncltwelve: acquaintance}
   gender: male
   species: humanflk
-  born: "639.180"
+  born: "559.180"
   died: null
   height: 5' 8"
   weight: 121 lbs

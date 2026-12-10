@@ -15,7 +15,7 @@ data:
   affiliations: {"tolvan": {"rank": 5, "office": "Talkor of the Tolvan"}}
   gender: male
   species: humanflk
-  born: "653.156"
+  born: "573.156"
   died: null
   packFolder: midhalionvylaria
 ---

@@ -17,7 +17,7 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: "674.50"
+  born: "594.50"
   died: null
   height: 5' 6"
   weight: 155 lbs

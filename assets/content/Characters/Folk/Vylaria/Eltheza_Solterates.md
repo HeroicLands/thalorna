@@ -17,7 +17,7 @@ data:
   socialTies: {being-lothnhrlns: rival}
   gender: female
   species: humanflk
-  born: "672.324"
+  born: "592.324"
   died: null
   height: 5' 5"
   weight: 126 lbs

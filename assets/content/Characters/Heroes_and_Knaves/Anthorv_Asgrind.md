@@ -17,7 +17,7 @@ data:
   socialTies: {affiliation-wazulu: rival}
   gender: male
   species: humanflk
-  born: 670.292
+  born: 590.292
   height: 6'
   weight: 165 lbs
   frame: medium

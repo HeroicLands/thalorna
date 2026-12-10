@@ -16,7 +16,7 @@ data:
   affiliations: {itzanpnthn: {rank: 3, office: [Ch'alish, Keeper of the Codices]}}
   gender: male
   species: humanflk
-  born: "666.300"
+  born: "586.300"
   died: null
   height: 5' 5"
   weight: 165 lbs

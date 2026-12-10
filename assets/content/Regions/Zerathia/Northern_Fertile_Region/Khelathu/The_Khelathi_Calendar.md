@@ -33,13 +33,13 @@ data:
     - {shortcode: divriver, name: The Divided River, abbreviation: DR, marker: KDR, start: 1390}
     - {shortcode: restcrown, name: The Restored Crown, abbreviation: RC, marker: KRC, start: 1671}
     - {shortcode: countmon, name: The Count of Months, abbreviation: CM, marker: KCM, start: 1990}
-    - {shortcode: struckhs, name: The Struck House, abbreviation: SH, marker: KSH, start: 2281}
+    - {shortcode: struckhs, name: The Struck House, abbreviation: SH, marker: KSH, start: 2201}
     - shortcode: priestthr
       name: The Priests' Thrones
       abbreviation: PT
       marker: KPT
-      start: 2378
-    - {shortcode: hsmeqes, name: The House of Meqes, abbreviation: HM, marker: KHM, start: 2580}
+      start: 2298
+    - {shortcode: hsmeqes, name: The House of Meqes, abbreviation: HM, marker: KHM, start: 2500}
   formats: {std: "D MMMM Y GGG", full: "D MMMM [in the] QQQQ, Y [of the count,] GGGG"}
   packFolder: regkhcal
 ---

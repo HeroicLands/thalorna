@@ -10,7 +10,7 @@ data:
   packFolder: jenchai
   events:
     - id: regency
-      when: 709
+      when: 629
       kind: council
       depth: region
       sources:
@@ -51,8 +51,8 @@ data:
             Faith is owed to a lord's heir before every other virtue, and the heir of the last Teng Ja was refused his father's office for being a child.
           agrees: partly
     - id: war
-      when: 709
-      until: 712
+      when: 629
+      until: 632
       kind: war
       depth: region
       sources:
@@ -101,7 +101,7 @@ data:
         - which of the other houses fought, and on which side, before the peace
         - how many died, and how much of either island's terraces were burned
     - id: peace
-      when: 712
+      when: 632
       kind: treaty
       depth: region
       sources: [affiliation-jenchaiempr, affiliation-shuiwojaidmn, affiliation-hojujaidmn]
@@ -133,7 +133,7 @@ data:
         - who first named the abdication as the price
         - whether the Emperor chose to step down or was made to
     - id: enthronement
-      when: 712
+      when: 632
       kind: accession
       depth: region
       sources: [affiliation-jenchaiempr, place-zojai]

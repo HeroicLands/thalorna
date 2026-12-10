@@ -16,7 +16,7 @@ data:
   affiliations: {dunhartrbs: {rank: 4}, aravesta: {rank: 1}}
   gender: male
   species: humanflk
-  born: "671.150"
+  born: "591.150"
   height: 5' 9"
   weight: 162 lbs
   frame: medium

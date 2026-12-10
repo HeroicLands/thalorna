@@ -20,7 +20,7 @@ data:
   affiliations: {kingdmnrgd: {rank: 3}, svartbrandur: {rank: 1}}
   gender: male
   species: humanflk
-  born: 692.94
+  born: 612.94
   height: 6' 1"
   weight: 175 lbs
   frame: light

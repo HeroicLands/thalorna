@@ -16,7 +16,7 @@ data:
   affiliations: {ganokashalda: {rank: 3, office: Keeper of the Tables}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "653.137"
+  born: "573.137"
   height: 5' 8"
   weight: 142 lbs
   frame: light

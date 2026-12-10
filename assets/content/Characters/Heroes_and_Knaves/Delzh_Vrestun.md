@@ -16,7 +16,7 @@ data:
   affiliations: {hvarnguides: {rank: 5, office: [Hearth-head, Turn-keeper]}}
   gender: female
   species: humanflk
-  born: "679.302"
+  born: "599.302"
   height: 5' 4"
   weight: 132 lbs
   frame: medium

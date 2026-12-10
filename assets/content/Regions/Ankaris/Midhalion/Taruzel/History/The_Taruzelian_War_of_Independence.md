@@ -12,8 +12,8 @@ data:
   packFolder: taruzel
   events:
     - id: war
-      when: 707
-      until: 708
+      when: 627
+      until: 628
       kind: war
       depth: region
       sources:

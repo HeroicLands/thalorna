@@ -17,7 +17,7 @@ data:
   socialTies: {being-kralenldrvn: patron, being-gredalekalv: rival}
   gender: female
   species: humanflk
-  born: "676.240"
+  born: "596.240"
   died: null
   height: 5' 7"
   weight: 140 lbs

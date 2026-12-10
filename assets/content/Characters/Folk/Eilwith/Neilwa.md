@@ -17,7 +17,7 @@ data:
   socialTies: {being-arvanir: friend, being-merraddovvrn: nemesis, being-edrintalvvl: rival}
   gender: female
   species: humanflk
-  born: "652.180"
+  born: "572.180"
   died: null
   height: 5' 3"
   weight: 110 lbs

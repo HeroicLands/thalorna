@@ -15,7 +15,7 @@ data:
   affiliations: {qudumel: {rank: 3, office: [Councilor, First of the Council]}}
   gender: male
   species: humanflk
-  born: "672.086"
+  born: "592.086"
   died: null
   packFolder: midhaliontaruzel
 ---

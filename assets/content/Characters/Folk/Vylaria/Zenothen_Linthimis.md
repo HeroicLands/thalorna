@@ -15,7 +15,7 @@ data:
   affiliations: {"tevranaelissium": {"rank": 2, "office": "Holkelros"}}
   gender: male
   species: humanflk
-  born: "665.082"
+  born: "585.082"
   died: null
   packFolder: midhalionvylaria
 ---

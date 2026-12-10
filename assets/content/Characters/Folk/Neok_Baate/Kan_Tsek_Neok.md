@@ -16,7 +16,7 @@ data:
   affiliations: {piqalkulqat: {rank: 3, office: Master of the Cord}}
   gender: male
   species: humanflk
-  born: "681.180"
+  born: "601.180"
   died: null
   height: 5' 9"
   weight: 142 lbs

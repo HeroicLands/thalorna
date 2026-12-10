@@ -16,7 +16,7 @@ data:
   affiliations: {tikupilarit: {rank: 1, office: malutiq}}
   gender: male
   species: humanflk
-  born: "700.80"
+  born: "620.80"
   died: null
   height: 5' 4"
   weight: 123 lbs

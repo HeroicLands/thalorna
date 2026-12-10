@@ -16,7 +16,7 @@ data:
   affiliations: {sewilatribe: {rank: 2, office: Kelendo}}
   gender: male
   species: humanflk
-  born: "645.110"
+  born: "565.110"
   died: null
   height: 4' 11"
   weight: 96 lbs

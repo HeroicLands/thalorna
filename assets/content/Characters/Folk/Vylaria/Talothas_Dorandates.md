@@ -17,7 +17,7 @@ data:
     "sorvan": {rank: 3, office: Thaurusos}
   gender: male
   species: humanflk
-  born: "662.193"
+  born: "582.193"
   died: null
   packFolder: midhalionvylaria
 ---

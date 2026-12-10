@@ -22,7 +22,7 @@ data:
     being-zelegezu2: rival
   gender: female
   species: humanflk
-  born: 693.167
+  born: 613.167
   height: 5' 8"
   weight: 143 lbs
   frame: light

@@ -16,7 +16,7 @@ data:
   affiliations: {chendrapur: {rank: 5, office: Ganoka}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "661.357"
+  born: "581.357"
   height: 5' 3"
   weight: 137 lbs
   frame: heavy

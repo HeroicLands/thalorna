@@ -17,7 +17,7 @@ data:
   socialTies: {being-azendsdmtr: friend}
   gender: male
   species: humanflk
-  born: "645.50"
+  born: "565.50"
   died: null
   height: 6' 0"
   weight: 195 lbs

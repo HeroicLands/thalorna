@@ -17,7 +17,7 @@ data:
   socialTies: {being-sarenprdln: dependent}
   gender: female
   species: humanflk
-  born: "657.50"
+  born: "577.50"
   died: null
   height: 5' 7"
   weight: 129 lbs

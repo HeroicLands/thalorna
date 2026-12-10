@@ -17,7 +17,7 @@ data:
   socialTies: {being-bedarrekmozk: rival}
   gender: female
   species: humanflk
-  born: "673.250"
+  born: "593.250"
   died: null
   height: 5' 4"
   weight: 150 lbs

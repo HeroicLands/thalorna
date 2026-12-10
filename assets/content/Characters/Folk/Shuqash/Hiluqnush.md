@@ -16,7 +16,7 @@ data:
   affiliations: {canoekin: {rank: 4, office: alsulik}, shuqash: {rank: 1, office: alsulik}}
   gender: male
   species: humanflk
-  born: "661.080"
+  born: "581.080"
   died: null
   height: 5' 5"
   weight: 155 lbs

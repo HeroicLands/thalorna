@@ -16,7 +16,7 @@ data:
   affiliations: {twilighths: {rank: 4, office: Elder of the House}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "648.166"
+  born: "568.166"
   height: 5' 4"
   weight: 124 lbs
   frame: medium

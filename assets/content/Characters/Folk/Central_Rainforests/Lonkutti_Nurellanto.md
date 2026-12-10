@@ -17,7 +17,7 @@ data:
   socialTies: {being-talvelasllnt: friend, being-olmarnalatlvnt: acquaintance}
   gender: male
   species: flksenali
-  born: "409.200"
+  born: "329.200"
   died: null
   height: 6' 2"
   weight: 140 lbs

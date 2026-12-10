@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 3}, eidgar: {rank: 1}}
   gender: male
   species: humanflk
-  born: 668.59
+  born: 588.59
   height: 5' 11"
   weight: 180 lbs
   frame: heavy

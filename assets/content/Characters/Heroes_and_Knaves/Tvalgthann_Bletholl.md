@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmvthgrd: {rank: 4}, thrunvald: {rank: 1}}
   gender: male
   species: humanflk
-  born: 690.76
+  born: 610.76
   height: 5' 7"
   weight: 143 lbs
   frame: light

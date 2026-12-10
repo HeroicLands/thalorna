@@ -16,7 +16,7 @@ data:
   affiliations: {vylarinmpr: {rank: 3}, pozeras: {rank: 1}, seamensgld: {rank: 1}}
   gender: male
   species: humanflk
-  born: 687.101
+  born: 607.101
   height: 6' 4"
   weight: 196 lbs
   frame: heavy

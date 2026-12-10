@@ -20,7 +20,7 @@ data:
     being-osrithgrydn: acquaintance
   gender: male
   species: humanflk
-  born: "653.120"
+  born: "573.120"
   died: null
   height: 5' 7"
   weight: 140 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {osketguides: {rank: 5, office: Fee-reckoner}}
   gender: male
   species: humanflk
-  born: "669.283"
+  born: "589.283"
   height: 5' 11"
   weight: 172 lbs
   frame: medium

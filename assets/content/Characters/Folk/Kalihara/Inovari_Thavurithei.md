@@ -17,7 +17,7 @@ data:
   socialTies: {being-kulaneiavolut: rival, being-mahituatheil: rival}
   gender: female
   species: humanflk
-  born: "672.95"
+  born: "592.95"
   died: null
   height: 5' 4"
   weight: 140 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {ixilanchalix: {rank: 3, office: Warden of the Moon-Houses}}
   gender: male
   species: humanflk
-  born: "671.310"
+  born: "591.310"
   died: null
   height: 5' 4"
   weight: 130 lbs

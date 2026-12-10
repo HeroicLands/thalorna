@@ -16,7 +16,7 @@ data:
   affiliations: {qapteltzakl: {rank: 3, office: "K'otselbal"}}
   gender: female
   species: humanflk
-  born: "678.015"
+  born: "598.015"
   died: null
   height: 5' 3"
   weight: 120 lbs

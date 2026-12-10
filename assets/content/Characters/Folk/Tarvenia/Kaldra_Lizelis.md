@@ -17,7 +17,7 @@ data:
   socialTies: {being-orthemoulmis: patron}
   gender: female
   species: humanflk
-  born: "684.150"
+  born: "604.150"
   died: null
   height: 5' 6"
   weight: 140 lbs

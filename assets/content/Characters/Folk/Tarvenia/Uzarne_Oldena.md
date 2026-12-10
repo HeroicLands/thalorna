@@ -20,7 +20,7 @@ data:
   socialTies: {being-elutsaribot: acquaintance}
   gender: female
   species: humanflk
-  born: "667.95"
+  born: "587.95"
   died: null
   height: 5' 9"
   weight: 150 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {qapteltzakl: {rank: 2, office: Nalashmah}}
   gender: female
   species: humanflk
-  born: "668.300"
+  born: "588.300"
   died: null
   height: 5' 1"
   weight: 120 lbs

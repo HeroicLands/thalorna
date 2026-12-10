@@ -9,7 +9,7 @@ data:
   culture: vedyariclt
   packFolder: vedyara
   events:
-    - when: ~660
+    - when: ~580
       kind: schism
       depth: region
       sources: [affiliation-adanshreni]

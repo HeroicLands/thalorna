@@ -17,7 +17,7 @@ data:
   socialTies: {being-bujalqiimod: acquaintance, affiliation-grnrtrb: nemesis}
   gender: male
   species: humanflk
-  born: "679.150"
+  born: "599.150"
   died: null
   height: null
   weight: null

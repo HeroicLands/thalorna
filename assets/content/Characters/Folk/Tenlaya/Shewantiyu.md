@@ -16,7 +16,7 @@ data:
   affiliations: {tenlaya: {rank: 3, office: moshenka}}
   gender: female
   species: humanflk
-  born: "664.140"
+  born: "584.140"
   died: null
   height: 5' 3"
   weight: 130 lbs

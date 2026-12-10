@@ -16,7 +16,7 @@ data:
   affiliations: {khqdrtrb: {rank: 3, office: Cup-Holder}}
   gender: male
   species: humanflk
-  born: "675.030"
+  born: "595.030"
   died: null
   height: 5' 9"
   weight: 182 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {naliktzuqal: {rank: 3, office: Master of the Dream-Chambers}}
   gender: female
   species: humanflk
-  born: "672.320"
+  born: "592.320"
   died: null
   height: 5' 6"
   weight: 142 lbs

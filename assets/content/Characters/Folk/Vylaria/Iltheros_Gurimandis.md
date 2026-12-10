@@ -15,7 +15,7 @@ data:
   affiliations: {"vylarinmpr": {"rank": 5}, "provinclys": {"rank": 5, "office": "Tavemos"}}
   gender: male
   species: humanflk
-  born: "655.061"
+  born: "575.061"
   died: null
   packFolder: midhalionvylaria
 ---

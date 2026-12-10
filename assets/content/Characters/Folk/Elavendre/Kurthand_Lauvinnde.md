@@ -20,7 +20,7 @@ data:
   socialTies: {being-ielaraskir: acquaintance}
   gender: male
   species: humanflk
-  born: "658.270"
+  born: "578.270"
   died: null
   height: 5' 9"
   weight: 152 lbs

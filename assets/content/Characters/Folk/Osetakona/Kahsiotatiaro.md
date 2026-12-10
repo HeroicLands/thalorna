@@ -17,7 +17,7 @@ data:
   socialTies: {being-kenrisatsiotie: patron, being-tiahwentahkon: patron}
   gender: male
   species: humanflk
-  born: "699.210"
+  born: "619.210"
   died: null
   height: 5' 9"
   weight: 150 lbs

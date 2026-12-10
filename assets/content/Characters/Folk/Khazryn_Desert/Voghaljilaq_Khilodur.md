@@ -16,7 +16,7 @@ data:
   affiliations: {khldrtrb: {rank: 3, office: Lot-Keeper}}
   gender: male
   species: humanflk
-  born: "663.338"
+  born: "583.338"
   died: null
   height: 5' 5"
   weight: 145 lbs

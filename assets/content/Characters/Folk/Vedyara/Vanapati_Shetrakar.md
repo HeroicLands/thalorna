@@ -16,7 +16,7 @@ data:
   affiliations: {bhrvdvbhon: {rank: 5, office: Shetrapalda}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "661.39"
+  born: "581.39"
   height: 5' 9"
   weight: 181 lbs
   frame: heavy

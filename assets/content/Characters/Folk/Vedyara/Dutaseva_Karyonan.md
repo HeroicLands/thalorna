@@ -16,7 +16,7 @@ data:
   affiliations: {gomarga: {rank: 4, office: Dutsa}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "671.338"
+  born: "591.338"
   height: 5' 11"
   weight: 154 lbs
   frame: light

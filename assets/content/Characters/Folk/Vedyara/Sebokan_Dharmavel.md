@@ -16,7 +16,7 @@ data:
   affiliations: {triyangasampradeya: {rank: 2, office: Seboka}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "696.178"
+  born: "616.178"
   height: 5' 4"
   weight: 144 lbs
   frame: medium

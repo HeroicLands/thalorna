@@ -17,7 +17,7 @@ data:
   socialTies: {being-nelmaular: patron, being-betsakorvath: friend}
   gender: male
   species: humanflk
-  born: "660.250"
+  born: "580.250"
   died: null
   height: 5' 6"
   weight: 150 lbs

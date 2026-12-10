@@ -16,7 +16,7 @@ data:
   affiliations: {eaglehouse: {rank: 3}, kelwanuk: {rank: 2}}
   gender: female
   species: humanflk
-  born: "684.162"
+  born: "604.162"
   died: null
   height: 5' 2"
   weight: 148 lbs

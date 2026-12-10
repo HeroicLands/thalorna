@@ -18,7 +18,7 @@ data:
     khzrncnfdrtn: {rank: 4, office: Keeper of the Tablets}
   gender: male
   species: humanflk
-  born: "659.227"
+  born: "579.227"
   died: null
   height: 5' 6"
   weight: 147 lbs

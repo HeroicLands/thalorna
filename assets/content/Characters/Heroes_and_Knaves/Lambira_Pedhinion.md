@@ -16,7 +16,7 @@ data:
   affiliations: {mtrrchybth: {rank: 2}, ardavon: {rank: 1}}
   gender: female
   species: humanflk
-  born: 692.338
+  born: 612.338
   height: 5' 7"
   weight: 150 lbs
   frame: heavy

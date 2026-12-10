@@ -17,7 +17,7 @@ data:
   socialTies: {being-theimanukuom: friend, being-kuaelitheinao: acquaintance}
   gender: male
   species: humanflk
-  born: "677.20"
+  born: "597.20"
   died: null
   height: 5' 7"
   weight: 162 lbs

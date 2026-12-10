@@ -17,7 +17,7 @@ data:
   socialTies: {being-ganothervo: acquaintance}
   gender: male
   species: humanflk
-  born: "671.60"
+  born: "591.60"
   died: null
   height: 5' 8"
   weight: 170 lbs

@@ -23,7 +23,7 @@ data:
           how: caused
           note: the doctrine the founder's season taught is the doctrine the temples refused
     - id: schismsecond
-      when: ~280
+      when: ~200
       kind: schism
       depth: region
       sources: [affiliation-agmipantra]
@@ -33,7 +33,7 @@ data:
       where: {locus: [place-gajastal]}
       follows: [{event: lore-fieldelephnt, how: caused, note: the field the kings forbade}]
     - id: schismthird
-      when: ~560
+      when: ~480
       kind: schism
       depth: region
       sources: [affiliation-agmipantra, affiliation-vyalendra2, place-vyalendra3]

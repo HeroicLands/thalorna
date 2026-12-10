@@ -21,7 +21,7 @@ data:
     affiliation-ksrrtrb: dependent
   gender: female
   species: humanflk
-  born: "665.45"
+  born: "585.45"
   died: null
   height: 5' 7"
   weight: 139 lbs

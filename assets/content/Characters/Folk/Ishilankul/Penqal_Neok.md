@@ -19,7 +19,7 @@ data:
   socialTies: {being-tsekshelem: dependent}
   gender: male
   species: humanflk
-  born: "663.012"
+  born: "583.012"
   died: null
   height: 5' 5"
   weight: 165 lbs

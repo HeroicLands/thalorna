@@ -21,7 +21,7 @@ data:
     being-branwldrgr: dependent
   gender: male
   species: humanflk
-  born: "683.212"
+  born: "603.212"
   died: null
   height: 5' 8"
   weight: 170 lbs

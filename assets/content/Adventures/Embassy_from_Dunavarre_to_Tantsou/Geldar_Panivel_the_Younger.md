@@ -17,7 +17,7 @@ data:
   socialTies: {being-baridanalendavel: patron, being-rickarluavel: acquaintance}
   gender: male
   species: humanflk
-  born: "688.200"
+  born: "608.200"
   died: null
   height: 5' 9"
   weight: 175 lbs

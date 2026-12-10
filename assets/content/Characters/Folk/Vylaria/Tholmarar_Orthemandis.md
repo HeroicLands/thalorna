@@ -17,7 +17,7 @@ data:
   socialTies: {being-azatodmzns: nemesis}
   gender: female
   species: humanflk
-  born: "665.010"
+  born: "585.010"
   died: null
   height: 5' 9"
   weight: 156 lbs

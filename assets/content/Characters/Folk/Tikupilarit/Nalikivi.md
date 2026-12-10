@@ -17,7 +17,7 @@ data:
   socialTies: {being-aqtukuvla: friend, being-osipisa: patron, being-pinaqkali: dependent}
   gender: female
   species: humanflk
-  born: "689.040"
+  born: "609.040"
   died: null
   height: 5' 0"
   weight: 112 lbs

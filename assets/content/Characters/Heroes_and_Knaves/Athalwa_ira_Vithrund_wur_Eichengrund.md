@@ -16,7 +16,7 @@ data:
   affiliations: {vrystwldtrbs: {rank: 4}, vrystwldvlgcncl: {rank: 1, office: Harthúl}}
   gender: female
   species: humanflk
-  born: 678.152
+  born: 598.152
   height: 5' 10"
   weight: 172 lbs
   frame: medium

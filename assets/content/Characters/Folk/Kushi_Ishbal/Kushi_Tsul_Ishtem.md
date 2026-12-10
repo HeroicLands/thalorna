@@ -16,7 +16,7 @@ data:
   affiliations: {tzuqilixbal: {rank: 3, office: [Ch'alish Ish'bal, Master of the Descent]}}
   gender: male
   species: humanflk
-  born: "660.072"
+  born: "580.072"
   died: null
   height: 5' 8"
   weight: 145 lbs

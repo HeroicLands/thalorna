@@ -17,7 +17,7 @@ data:
   socialTies: {being-ryldnbrnwyld: rival}
   gender: female
   species: humanflk
-  born: 690.81
+  born: 610.81
   height: 5' 7"
   weight: 146 lbs
   frame: light

@@ -16,7 +16,7 @@ data:
   affiliations: {osetakona: {rank: 3, office: kontiesa}}
   gender: female
   species: humanflk
-  born: "644.110"
+  born: "564.110"
   died: null
   height: 5' 3"
   weight: 132 lbs

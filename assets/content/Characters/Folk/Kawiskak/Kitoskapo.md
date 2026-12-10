@@ -16,7 +16,7 @@ data:
   affiliations: {kopiskak: {rank: 2, office: Trail-breaker}}
   gender: male
   species: humanflk
-  born: "678.40"
+  born: "598.40"
   died: null
   height: 5' 5"
   weight: 139 lbs

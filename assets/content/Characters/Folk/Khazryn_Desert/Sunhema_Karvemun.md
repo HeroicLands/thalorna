@@ -17,7 +17,7 @@ data:
   socialTies: {being-kharnhkhfr: acquaintance, being-hemvanaymern: patron}
   gender: female
   species: humanflk
-  born: "668.330"
+  born: "588.330"
   died: null
   height: 5' 5"
   weight: 144 lbs

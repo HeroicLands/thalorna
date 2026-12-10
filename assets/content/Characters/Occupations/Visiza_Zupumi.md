@@ -16,7 +16,7 @@ data:
   affiliations: {cnfdrtntrzlnstts: {rank: 3}, brazemas: {rank: 1}}
   gender: female
   species: humanflk
-  born: "695.15"
+  born: "615.15"
   height: 6' 3"
   weight: 190 lbs
   frame: medium

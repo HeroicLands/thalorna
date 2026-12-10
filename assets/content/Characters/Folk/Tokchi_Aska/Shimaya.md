@@ -16,7 +16,7 @@ data:
   affiliations: {tokchiaska: {rank: 4, office: Hayo Hanna}}
   gender: female
   species: humanflk
-  born: "651.40"
+  born: "571.40"
   died: null
   height: 5' 2"
   weight: 114 lbs

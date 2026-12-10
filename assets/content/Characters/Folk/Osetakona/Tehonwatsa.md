@@ -16,7 +16,7 @@ data:
   affiliations: {osetakona: {rank: 2}, redstncmpct: {rank: 1, office: Peace Warden}}
   gender: male
   species: humanflk
-  born: "676.111"
+  born: "596.111"
   died: null
   height: 5' 6"
   weight: 157 lbs

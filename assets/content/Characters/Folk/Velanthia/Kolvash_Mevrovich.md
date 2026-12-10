@@ -16,7 +16,7 @@ data:
   affiliations: {prncdmbrlvsh: {rank: 2, office: Master Mill-Wright}}
   gender: male
   species: humanflk
-  born: "674.220"
+  born: "594.220"
   died: null
   height: 5' 10"
   weight: 195 lbs

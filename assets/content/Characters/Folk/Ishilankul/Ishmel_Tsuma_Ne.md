@@ -16,7 +16,7 @@ data:
   affiliations: {kayikchalix: {rank: 3, office: Warden of the Eternal Flame}}
   gender: male
   species: humanflk
-  born: "649.020"
+  born: "569.020"
   died: null
   height: 5' 10"
   weight: 145 lbs

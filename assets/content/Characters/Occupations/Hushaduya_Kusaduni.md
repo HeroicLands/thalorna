@@ -16,7 +16,7 @@ data:
   affiliations: {cnfdrtntrzlnstts: {rank: 3}, sacredforge: {rank: 1}}
   gender: female
   species: humanflk
-  born: 687.107
+  born: 607.107
   height: 5' 8"
   weight: 157 lbs
   frame: medium

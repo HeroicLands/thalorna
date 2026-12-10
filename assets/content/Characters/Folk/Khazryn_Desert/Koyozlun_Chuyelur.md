@@ -16,7 +16,7 @@ data:
   affiliations: {chylrtrb: {rank: 3, office: Singer}}
   gender: female
   species: humanflk
-  born: "651.018"
+  born: "571.018"
   died: null
   height: 5' 1"
   weight: 156 lbs

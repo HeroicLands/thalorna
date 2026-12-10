@@ -18,7 +18,7 @@ data:
     byzarianlg: {rank: 3, office: League Councilor}
   gender: male
   species: humanflk
-  born: "666.233"
+  born: "586.233"
   died: null
   height: 6' 0"
   weight: 190 lbs

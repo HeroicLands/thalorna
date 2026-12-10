@@ -16,7 +16,7 @@ data:
   affiliations: {ngorashatrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: male
   species: humanflk
-  born: "674.180"
+  born: "594.180"
   died: null
   height: 5' 9"
   weight: 160 lbs

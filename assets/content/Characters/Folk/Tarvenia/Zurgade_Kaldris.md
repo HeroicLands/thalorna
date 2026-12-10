@@ -17,7 +17,7 @@ data:
   socialTies: {being-ganothervo: patron, being-korvaththal: nemesis}
   gender: male
   species: humanflk
-  born: "670.333"
+  born: "590.333"
   died: null
   height: 5' 9"
   weight: 185 lbs

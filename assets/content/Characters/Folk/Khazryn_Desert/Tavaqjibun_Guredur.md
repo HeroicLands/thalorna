@@ -16,7 +16,7 @@ data:
   affiliations: {grdrtrb: {rank: 3, office: Raid Leader}}
   gender: male
   species: humanflk
-  born: "684.075"
+  born: "604.075"
   died: null
   height: 5' 6"
   weight: 185 lbs

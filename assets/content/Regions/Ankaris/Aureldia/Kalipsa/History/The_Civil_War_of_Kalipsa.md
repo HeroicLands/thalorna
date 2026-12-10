@@ -9,7 +9,7 @@ data:
   culture: kalipsanclt
   packFolder: calypsa
   events:
-    - when: ~470
+    - when: ~390
       kind: war
       depth: region
       sources:

@@ -16,8 +16,8 @@ data:
   affiliations: {kngdmprvnz: {rank: 5}, hsekorisvar: {rank: 2}}
   gender: male
   species: humanflk
-  born: "645.030"
-  died: "704.200"
+  born: "565.030"
+  died: "624.200"
   height: 6' 0"
   weight: 187 lbs
   frame: heavy

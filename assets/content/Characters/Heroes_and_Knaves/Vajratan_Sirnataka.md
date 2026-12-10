@@ -16,7 +16,7 @@ data:
   affiliations: {chendrapur: {rank: 0, office: Nau-senapavi}}
   gender: male
   species: humanflk
-  born: "670.31"
+  born: "590.31"
   height: 5' 10"
   weight: 182 lbs
   frame: heavy

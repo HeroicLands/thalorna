@@ -16,7 +16,7 @@ data:
   affiliations: {riverhouses: {rank: 3, office: Factor of the North}}
   gender: male
   species: humanflk
-  born: "681.105"
+  born: "601.105"
   died: null
   height: 5' 6"
   weight: 155 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {vrystwldtrbs: {rank: 4}, vrystwldvlgcncl: {rank: 1, office: Weskár}}
   gender: female
   species: humanflk
-  born: "666.40"
+  born: "586.40"
   died: null
   height: 5' 4"
   weight: 140 lbs

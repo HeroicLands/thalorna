@@ -17,7 +17,7 @@ data:
   socialTies: {being-tsuijairezo: acquaintance}
   gender: male
   species: humanflk
-  born: "679.60"
+  born: "599.60"
   died: null
   height: 5' 9"
   weight: 166 lbs

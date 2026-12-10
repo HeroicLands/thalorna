@@ -16,7 +16,7 @@ data:
   affiliations: {byzarianlg: {rank: 3}, lizelas: {rank: 1}}
   gender: female
   species: humanflk
-  born: 658.162
+  born: 578.162
   height: 5' 5"
   weight: 114 lbs
   frame: scant

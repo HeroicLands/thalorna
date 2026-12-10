@@ -16,7 +16,7 @@ data:
   affiliations: {agmipantra: {rank: 4}, vrnkpnthn: {rank: 3}}
   gender: male
   species: humanflk
-  born: "684.20"
+  born: "604.20"
   height: 5' 10"
   weight: 150 lbs
   frame: light

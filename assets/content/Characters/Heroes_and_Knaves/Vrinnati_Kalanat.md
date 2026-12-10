@@ -16,7 +16,7 @@ data:
   affiliations: {bharyastan: {rank: 4}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "694.66"
+  born: "614.66"
   height: 5' 7"
   weight: 140 lbs
   frame: medium

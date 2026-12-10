@@ -16,7 +16,7 @@ data:
   affiliations: {ctysttshlns: {rank: 1, office: [Keeper of the Tablets, Priest of the Sanctuary]}}
   gender: male
   species: humanflk
-  born: "651.032"
+  born: "571.032"
   died: null
   height: 5' 7"
   weight: 132 lbs

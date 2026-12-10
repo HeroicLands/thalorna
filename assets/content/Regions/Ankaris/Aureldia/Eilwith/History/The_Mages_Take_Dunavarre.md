@@ -9,8 +9,8 @@ data:
   culture: aelwythanclt
   packFolder: eilwith
   events:
-    - when: ~450
-      until: ~490
+    - when: ~370
+      until: ~410
       kind: dissolution
       depth: region
       sources:

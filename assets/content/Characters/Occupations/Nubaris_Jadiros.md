@@ -16,7 +16,7 @@ data:
   affiliations: {theradon: {rank: 4}, ardavon: {rank: 1}}
   gender: female
   species: humanflk
-  born: 684.276
+  born: 604.276
   height: 5' 7"
   weight: 141 lbs
   frame: light

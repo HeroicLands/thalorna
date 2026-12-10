@@ -8,7 +8,7 @@ tags: [history]
 data:
   packFolder: tarvenia
   events:
-    - when: ~556
+    - when: ~476
       kind: war
       depth: region
       sources:

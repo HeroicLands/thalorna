@@ -16,7 +16,7 @@ data:
   affiliations: {osetakona: {rank: 2, office: otekwahen}}
   gender: female
   species: humanflk
-  born: "667.060"
+  born: "587.060"
   died: null
   height: 5' 3"
   weight: 135 lbs

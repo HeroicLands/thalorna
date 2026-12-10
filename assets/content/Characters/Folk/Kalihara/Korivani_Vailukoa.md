@@ -17,7 +17,7 @@ data:
   socialTies: {being-luathenvaeluk: patron}
   gender: female
   species: humanflk
-  born: "684.170"
+  born: "604.170"
   died: null
   height: 5' 7"
   weight: 139 lbs

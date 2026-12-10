@@ -16,7 +16,7 @@ data:
   affiliations: {provincvld: {rank: 3}, ardavon: {rank: 1}}
   gender: female
   species: humanflk
-  born: 693.93
+  born: 613.93
   height: 5' 10"
   weight: 155 lbs
   frame: light

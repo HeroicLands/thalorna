@@ -16,7 +16,7 @@ data:
   affiliations: {hsekethramir: {rank: 1, office: Copyist of the Court}, khzrncnfdrtn: {rank: 3}}
   gender: female
   species: humanflk
-  born: "680.101"
+  born: "600.101"
   died: null
   height: 5' 4"
   weight: 122 lbs

@@ -9,8 +9,8 @@ data:
   culture: khelathiclt
   packFolder: regkhhist
   events:
-    - when: 256
-      until: 268
+    - when: 176
+      until: 188
       kind: catastrophe
       depth: region
       sources:

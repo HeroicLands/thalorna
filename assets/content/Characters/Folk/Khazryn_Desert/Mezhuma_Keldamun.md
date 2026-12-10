@@ -16,7 +16,7 @@ data:
   affiliations: {khzrncnfdrtn: {rank: 1, office: Agent in the Lost Cities}}
   gender: female
   species: humanflk
-  born: "676.116"
+  born: "596.116"
   died: null
   height: 5' 3"
   weight: 122 lbs

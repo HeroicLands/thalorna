@@ -15,7 +15,7 @@ data:
   affiliations: {ethloi: {rank: 3, office: Master of the Golds}, vylarinmpr: {rank: 5}}
   gender: male
   species: humanflk
-  born: "672.098"
+  born: "592.098"
   died: null
   packFolder: midhalionvylaria
 ---

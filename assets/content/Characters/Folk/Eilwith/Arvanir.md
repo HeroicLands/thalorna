@@ -17,7 +17,7 @@ data:
   socialTies: {being-neilwa: patron, being-merraddovvrn: nemesis, being-orvandkthvl: nemesis}
   gender: male
   species: humanflk
-  born: "690.60"
+  born: "610.60"
   died: null
   height: 5' 10"
   weight: 155 lbs

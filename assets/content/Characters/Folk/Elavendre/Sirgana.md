@@ -17,7 +17,7 @@ data:
   socialTies: {being-astherenwrdn: friend}
   gender: female
   species: humanflk
-  born: "688.170"
+  born: "608.170"
   died: null
   height: 5' 7"
   weight: 135 lbs

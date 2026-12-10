@@ -16,7 +16,7 @@ data:
   affiliations: {tenlaya: {rank: 3, office: hoyanka}}
   gender: male
   species: humanflk
-  born: "669.290"
+  born: "589.290"
   died: null
   height: 5' 11"
   weight: 177 lbs

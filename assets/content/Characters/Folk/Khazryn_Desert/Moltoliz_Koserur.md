@@ -16,7 +16,7 @@ data:
   affiliations: {ksrrtrb: {rank: 4, office: [Guide, Water-Warden]}}
   gender: male
   species: humanflk
-  born: "671.249"
+  born: "591.249"
   died: null
   height: 5' 4"
   weight: 182 lbs

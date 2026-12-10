@@ -16,7 +16,7 @@ data:
   affiliations: {bjlrtrb: {rank: 3, office: Horse-Seller}}
   gender: female
   species: humanflk
-  born: "679.143"
+  born: "599.143"
   died: null
   height: 5' 6"
   weight: 124 lbs

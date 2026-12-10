@@ -17,7 +17,7 @@ data:
   socialTies: {being-aldrikdrthng: patron, being-godwaldstrl: acquaintance}
   gender: female
   species: humanflk
-  born: "685.300"
+  born: "605.300"
   died: null
   height: 5' 6"
   weight: 125 lbs

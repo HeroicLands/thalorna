@@ -21,7 +21,7 @@ data:
   socialTies: {being-taerenhalvir: patron, being-kurthandlauv: acquaintance}
   gender: female
   species: humanflk
-  born: "684.120"
+  born: "604.120"
   died: null
   height: 5' 10"
   weight: 140 lbs

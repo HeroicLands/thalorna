@@ -17,7 +17,7 @@ data:
   socialTies: {being-gunistalwa: patron, being-kwemulkita: acquaintance}
   gender: male
   species: humanflk
-  born: "706.180"
+  born: "626.180"
   died: null
   height: 4' 11"
   weight: 84 lbs

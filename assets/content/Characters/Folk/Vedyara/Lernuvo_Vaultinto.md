@@ -20,7 +20,7 @@ data:
     being-rissettilssnt: acquaintance
   gender: male
   species: flksenali
-  born: "390.45"
+  born: "310.45"
   died: null
   height: 6' 3"
   weight: 165 lbs

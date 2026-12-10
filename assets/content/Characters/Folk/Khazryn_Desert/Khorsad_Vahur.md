@@ -21,7 +21,7 @@ data:
   socialTies: {being-nartemayusht: rival, being-hemvanaymern: friend}
   gender: male
   species: humanflk
-  born: "673.260"
+  born: "593.260"
   died: null
   height: 5' 7"
   weight: 152 lbs

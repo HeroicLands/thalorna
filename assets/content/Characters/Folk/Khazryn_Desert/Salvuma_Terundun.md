@@ -18,7 +18,7 @@ data:
     khzrncnfdrtn: {rank: 3, office: Warden of the Oasis}
   gender: female
   species: humanflk
-  born: "664.330"
+  born: "584.330"
   died: null
   height: 5' 1"
   weight: 158 lbs

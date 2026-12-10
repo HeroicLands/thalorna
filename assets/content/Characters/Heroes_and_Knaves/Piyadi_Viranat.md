@@ -16,7 +16,7 @@ data:
   affiliations: {shikhalaya: {rank: 0}}
   gender: female
   species: humanflk
-  born: "694.211"
+  born: "614.211"
   height: 5' 2"
   weight: 112 lbs
   frame: light

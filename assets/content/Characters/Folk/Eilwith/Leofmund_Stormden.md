@@ -17,7 +17,7 @@ data:
   socialTies: {being-harwingrymr: patron, being-edstanbrnwk: rival, being-godstanhrdl: rival}
   gender: male
   species: humanflk
-  born: "667.15"
+  born: "587.15"
   died: null
   height: 5' 9"
   weight: 170 lbs

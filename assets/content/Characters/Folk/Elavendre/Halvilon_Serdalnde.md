@@ -17,7 +17,7 @@ data:
   socialTies: {being-aurenthekir: patron, being-thorenveldar: friend, being-nsvrskelvas: rival}
   gender: male
   species: humanflk
-  born: "666.140"
+  born: "586.140"
   died: null
   height: 5' 11"
   weight: 170 lbs

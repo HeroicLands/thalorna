@@ -16,8 +16,8 @@ data:
   eras:
     - {shortcode: bfu, name: Before the Lantern Union, abbreviation: BLU, marker: BLU, start: null}
     - {shortcode: lu, name: The Lantern Union, abbreviation: LU, marker: SLU, start: 1}
-    - {shortcode: hb, name: The Hundred Banners, abbreviation: HB, marker: SHB, start: 502}
-    - {shortcode: sm, name: The Silent Market, abbreviation: SM, marker: SSM, start: 738}
+    - {shortcode: hb, name: The Hundred Banners, abbreviation: HB, marker: SHB, start: 422}
+    - {shortcode: sm, name: The Silent Market, abbreviation: SM, marker: SSM, start: 658}
   formats: {std: "D MMMM [yearInEra] GGG"}
   packFolder: khazryndesert
 ---

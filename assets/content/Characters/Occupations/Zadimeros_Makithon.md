@@ -16,7 +16,7 @@ data:
   affiliations: {thyrenae: {rank: 4}, marendas: {rank: 1}}
   gender: male
   species: humanflk
-  born: 675.281
+  born: 595.281
   height: 5' 6"
   weight: 130 lbs
   frame: medium

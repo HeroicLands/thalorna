@@ -16,7 +16,7 @@ data:
   affiliations: {shikhalaya: {rank: 4, office: Dandanayeka}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "672.17"
+  born: "592.17"
   height: 5' 7"
   weight: 156 lbs
   frame: medium

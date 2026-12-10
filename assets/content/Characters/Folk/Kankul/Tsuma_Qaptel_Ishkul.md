@@ -16,7 +16,7 @@ data:
   affiliations: {naliktzuqal: {rank: 3, office: Reader of Symbols}}
   gender: female
   species: humanflk
-  born: "670.210"
+  born: "590.210"
   died: null
   height: 5' 6"
   weight: 135 lbs

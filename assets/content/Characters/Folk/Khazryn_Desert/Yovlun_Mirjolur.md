@@ -16,7 +16,7 @@ data:
   affiliations: {mrjlrtrb: {rank: 3, office: Salt-Master}}
   gender: female
   species: humanflk
-  born: "672.227"
+  born: "592.227"
   died: null
   height: 5' 2"
   weight: 123 lbs

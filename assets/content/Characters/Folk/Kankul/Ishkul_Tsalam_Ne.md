@@ -19,7 +19,7 @@ data:
     ixilanchalix: {rank: 3, office: [Ch'alish, Reckoner of Conjunctions]}
   gender: male
   species: humanflk
-  born: "657.140"
+  born: "577.140"
   died: null
   height: 5' 4"
   weight: 140 lbs

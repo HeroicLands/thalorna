@@ -16,7 +16,7 @@ data:
   affiliations: {qdrrtrb: {rank: 3, office: Ring-Warden}}
   gender: male
   species: humanflk
-  born: "663.351"
+  born: "583.351"
   died: null
   height: 5' 10"
   weight: 181 lbs

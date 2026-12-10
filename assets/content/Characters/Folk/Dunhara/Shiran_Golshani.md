@@ -17,7 +17,7 @@ data:
   socialTies: {being-darzshshvn: dependent, being-ahrashtamira: acquaintance}
   gender: female
   species: humanflk
-  born: "662.20"
+  born: "582.20"
   died: null
   height: 6' 0"
   weight: 190 lbs

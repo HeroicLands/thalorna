@@ -10,8 +10,8 @@ data:
   packFolder: nordlands
   events:
     - id: fleets
-      when: 519
-      until: 530
+      when: 439
+      until: 450
       kind: war
       depth: region
       stated: {calendar: domseycount, text: "233 HF"}

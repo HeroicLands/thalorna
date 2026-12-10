@@ -25,7 +25,7 @@ data:
     affiliation-sacredforge: rival
   gender: male
   species: humanflk
-  born: "661.140"
+  born: "581.140"
   died: null
   height: 6' 1"
   weight: 170 lbs

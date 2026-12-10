@@ -16,7 +16,7 @@ data:
   affiliations: {ixilankul: {rank: 6, office: P'eshalmah}}
   gender: male
   species: humanflk
-  born: "667.080"
+  born: "587.080"
   died: null
   height: 5' 5"
   weight: 140 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmvthgrd: {rank: 3}, solrun: {rank: 1}}
   gender: male
   species: humanflk
-  born: 690.45
+  born: 610.45
   height: 6' 2"
   weight: 184 lbs
   frame: medium

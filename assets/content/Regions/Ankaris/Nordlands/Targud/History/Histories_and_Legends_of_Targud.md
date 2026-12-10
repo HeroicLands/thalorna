@@ -10,7 +10,7 @@ data:
   packFolder: targud
   events:
     - id: vrellbrandur
-      when: ~590
+      when: ~510
       kind: making
       depth: region
       stated: {calendar: domseycount, text: "304 BG"}
@@ -22,7 +22,7 @@ data:
       where: {locus: [place-targud]}
       unresolved: ["who made the sword and why, which no telling agrees on"]
     - id: beacons
-      when: ~640
+      when: ~560
       kind: raising
       depth: region
       stated: {calendar: domseycount, text: "354 BG"}

@@ -17,7 +17,7 @@ data:
   socialTies: {being-ugarrektsol: patron, being-brazemougar: friend}
   gender: female
   species: humanflk
-  born: "686.140"
+  born: "606.140"
   died: null
   height: 5' 5"
   weight: 130 lbs

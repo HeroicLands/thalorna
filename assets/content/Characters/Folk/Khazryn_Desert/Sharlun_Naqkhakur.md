@@ -16,7 +16,7 @@ data:
   affiliations: {nqkhkrtrb: {rank: 3, office: Guide}}
   gender: female
   species: humanflk
-  born: "678.051"
+  born: "598.051"
   died: null
   height: 5' 2"
   weight: 154 lbs

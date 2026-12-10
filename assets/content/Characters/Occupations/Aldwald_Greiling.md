@@ -16,7 +16,7 @@ data:
   affiliations: {kingdmdnvr: {rank: 2}, morvana: {rank: 1}}
   gender: male
   species: humanflk
-  born: "672.270"
+  born: "592.270"
   height: 6'
   weight: 172 lbs
   frame: medium

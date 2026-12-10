@@ -16,7 +16,7 @@ data:
   affiliations: {riverhouses: {rank: 4, office: P'ik'ulmah}, xelem: {rank: 6, office: P'ik'ulmah}}
   gender: female
   species: humanflk
-  born: "678.133"
+  born: "598.133"
   died: null
   height: 4' 11"
   weight: 97 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {provinclys: {rank: 4}, blackflame: {rank: 1}}
   gender: male
   species: humanflk
-  born: "687.110"
+  born: "607.110"
   height: 5' 11"
   weight: 172 lbs
   frame: heavy

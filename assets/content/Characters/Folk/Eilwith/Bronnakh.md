@@ -21,7 +21,7 @@ data:
     being-taskain: rival
   gender: male
   species: humanflk
-  born: "684.200"
+  born: "604.200"
   died: null
   height: 6' 0"
   weight: 190 lbs

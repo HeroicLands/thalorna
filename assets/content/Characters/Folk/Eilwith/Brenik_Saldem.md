@@ -17,7 +17,7 @@ data:
   socialTies: {being-davrimhssk: patron, being-kadlisvrrm: friend}
   gender: male
   species: humanflk
-  born: "690.230"
+  born: "610.230"
   died: null
   height: 5' 11"
   weight: 200 lbs

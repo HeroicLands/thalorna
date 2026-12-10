@@ -16,7 +16,7 @@ data:
   affiliations: {bethuanflt: {rank: 4, office: Warrant-Captain}, mtrrchybth: {rank: 3}}
   gender: female
   species: humanflk
-  born: "683.200"
+  born: "603.200"
   died: null
   height: 5' 7"
   weight: 134 lbs

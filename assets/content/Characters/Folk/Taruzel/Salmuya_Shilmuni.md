@@ -15,7 +15,7 @@ data:
   affiliations: {bazunel: {rank: 3, office: First of the Council}}
   gender: female
   species: humanflk
-  born: "665.132"
+  born: "585.132"
   died: null
   packFolder: midhaliontaruzel
 ---

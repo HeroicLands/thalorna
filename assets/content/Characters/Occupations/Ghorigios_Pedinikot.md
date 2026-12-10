@@ -16,7 +16,7 @@ data:
   affiliations: {byzarianlg: {rank: 3}, arldnpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: 681.45
+  born: 601.45
   height: 5' 10"
   weight: 161 lbs
   frame: medium

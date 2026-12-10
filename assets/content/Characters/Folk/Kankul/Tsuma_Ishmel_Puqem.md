@@ -16,7 +16,7 @@ data:
   affiliations: {kankul: {rank: 5, office: "Kulumbal"}}
   gender: female
   species: humanflk
-  born: "667.099"
+  born: "587.099"
   died: null
   height: 5' 4"
   weight: 100 lbs

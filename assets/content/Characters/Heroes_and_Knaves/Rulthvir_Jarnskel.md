@@ -17,7 +17,7 @@ data:
   socialTies: {}
   gender: male
   species: humanflk
-  born: 675.83
+  born: 595.83
   height: 6' 1"
   weight: 189 lbs
   frame: heavy

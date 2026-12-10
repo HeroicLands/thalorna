@@ -17,7 +17,7 @@ data:
   socialTies: {being-azatodmzns: acquaintance}
   gender: male
   species: humanflk
-  born: "650.200"
+  born: "570.200"
   died: null
   height: 5' 9"
   weight: 147 lbs

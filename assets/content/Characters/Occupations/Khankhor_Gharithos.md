@@ -16,7 +16,7 @@ data:
   affiliations: {theradon: {rank: 4}, lizelas: {rank: 1}}
   gender: male
   species: humanflk
-  born: 682.39
+  born: 602.39
   height: 6' 3"
   weight: 190 lbs
   frame: heavy

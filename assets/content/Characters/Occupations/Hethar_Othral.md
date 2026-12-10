@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmlvndr: {rank: 2}, sacredforge: {rank: 1}}
   gender: male
   species: humanflk
-  born: "684.70"
+  born: "604.70"
   height: 6' 1"
   weight: 172 lbs
   frame: medium

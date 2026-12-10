@@ -18,7 +18,7 @@ data:
     ixilanchalix: {rank: 3, office: [Ch'alish, Keeper of the First Codex]}
   gender: female
   species: humanflk
-  born: "661.030"
+  born: "581.030"
   died: null
   height: 5' 3"
   weight: 125 lbs

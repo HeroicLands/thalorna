@@ -16,7 +16,7 @@ data:
   affiliations: {hlykngdmnrtm: {rank: 2}, olvenia: {rank: 1}}
   gender: male
   species: humanflk
-  born: 682.263
+  born: 602.263
   height: 6' 1"
   weight: 172 lbs
   frame: medium

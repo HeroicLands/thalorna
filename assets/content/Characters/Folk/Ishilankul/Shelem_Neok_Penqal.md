@@ -16,7 +16,7 @@ data:
   affiliations: {ishilanshulum: {rank: 4, office: [Examiner of Predictions, Envoy to Kul'taq'an]}}
   gender: male
   species: humanflk
-  born: "672.180"
+  born: "592.180"
   died: null
   height: 5' 7"
   weight: 155 lbs

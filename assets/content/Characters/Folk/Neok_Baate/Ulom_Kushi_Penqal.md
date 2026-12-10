@@ -16,7 +16,7 @@ data:
   affiliations: {neokbaate: {rank: 4, office: "Shok'almah"}}
   gender: male
   species: humanflk
-  born: "686.015"
+  born: "606.015"
   died: null
   height: 5' 9"
   weight: 142 lbs

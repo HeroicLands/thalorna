@@ -17,7 +17,7 @@ data:
   socialTies: {being-laradhluavel: patron, being-rickarluavel: friend}
   gender: female
   species: humanflk
-  born: "701.140"
+  born: "621.140"
   died: null
   height: 5' 4"
   weight: 118 lbs

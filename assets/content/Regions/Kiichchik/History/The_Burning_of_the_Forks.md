@@ -10,7 +10,7 @@ data:
   packFolder: kiichchik
   events:
     - id: forksburned
-      when: ~720
+      when: ~640
       kind: battle
       depth: region
       sources: [affiliation-tokchiaska, affiliation-tenlaya, place-henushewan]
@@ -40,7 +40,7 @@ data:
           agrees: partly
       unresolved: [whether the war party knew the Coyote band was a hundred miles away]
     - id: coyoteraids
-      when: ~719
+      when: ~639
       kind: battle
       depth: region
       sources: [affiliation-tenlaya, affiliation-tokchiaska]

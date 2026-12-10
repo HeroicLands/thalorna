@@ -17,7 +17,7 @@ data:
   socialTies: {being-thblsyssrs: rival, being-nmdrsafrs: friend, affiliation-ordoarcanis: rival}
   gender: male
   species: humanflk
-  born: "660.311"
+  born: "580.311"
   died: null
   height: 5' 6"
   weight: 145 lbs

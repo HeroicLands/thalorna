@@ -20,7 +20,7 @@ data:
     assmblycmpct: {rank: 1, office: Foreign Trade Committee}
   gender: male
   species: humanflk
-  born: "670.200"
+  born: "590.200"
   height: 5' 9"
   weight: 158 lbs
   frame: medium

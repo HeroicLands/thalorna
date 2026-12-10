@@ -16,7 +16,7 @@ data:
   affiliations: {kuxiixbal: {rank: 3, office: "Pel'ushmah"}}
   gender: male
   species: humanflk
-  born: "673.150"
+  born: "593.150"
   died: null
   height: 5' 10"
   weight: 185 lbs

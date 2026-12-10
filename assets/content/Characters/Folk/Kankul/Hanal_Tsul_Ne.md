@@ -16,7 +16,7 @@ data:
   affiliations: {xaqikhanal: {rank: 3, office: [Ch'alish Ha'nal, Master of the Moon Water]}}
   gender: female
   species: humanflk
-  born: "661.041"
+  born: "581.041"
   died: null
   height: 5' 3"
   weight: 130 lbs

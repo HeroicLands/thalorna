@@ -16,7 +16,7 @@ data:
   affiliations: {grdrtrb: {rank: 3, office: Camp Head}}
   gender: female
   species: humanflk
-  born: "673.341"
+  born: "593.341"
   died: null
   height: 5' 4"
   weight: 122 lbs

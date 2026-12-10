@@ -9,7 +9,7 @@ data:
   packFolder: settinglore
   events:
     - id: raising
-      when: ~548
+      when: ~468
       kind: raising
       depth: region
       sources: [place-khzryndsrtrgn, place-velanthrgn, place-tantsouregin, lore-swdsclndr]
@@ -40,7 +40,7 @@ data:
         - the founding orghun's name and tribe
         - how long the union held before the orghun died
     - id: fall
-      when: ~548
+      when: ~468
       kind: fall
       depth: region
       sources: [place-qimod, lore-bloodfield]

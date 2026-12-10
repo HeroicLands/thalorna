@@ -16,7 +16,7 @@ data:
   affiliations: {pikob: {rank: 3, office: Reader of the Birds}}
   gender: female
   species: humanflk
-  born: "690.130"
+  born: "610.130"
   died: null
   height: 5' 6"
   weight: 137 lbs

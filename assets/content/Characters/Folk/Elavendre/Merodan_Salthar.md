@@ -16,7 +16,7 @@ data:
   affiliations: {univperavel: {rank: 3, office: Proctor}}
   gender: male
   species: humanflk
-  born: "667.70"
+  born: "587.70"
   died: null
   height: 5' 9"
   weight: 175 lbs

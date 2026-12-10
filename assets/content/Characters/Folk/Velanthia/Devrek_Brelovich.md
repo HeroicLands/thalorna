@@ -16,7 +16,7 @@ data:
   affiliations: {prncdmbrlvsh: {rank: 1, office: Fur Grader}}
   gender: male
   species: humanflk
-  born: "695.60"
+  born: "615.60"
   died: null
   height: 5' 9"
   weight: 148 lbs

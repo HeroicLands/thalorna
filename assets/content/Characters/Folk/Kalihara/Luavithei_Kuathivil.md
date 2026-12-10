@@ -17,7 +17,7 @@ data:
   socialTies: {being-veithunaimaet: acquaintance}
   gender: female
   species: humanflk
-  born: "689.200"
+  born: "609.200"
   died: null
   height: 5' 3"
   weight: 124 lbs

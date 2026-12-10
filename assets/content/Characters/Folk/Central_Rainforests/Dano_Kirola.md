@@ -16,7 +16,7 @@ data:
   affiliations: {kirolatribe: {rank: 3, office: Kpaso}}
   gender: male
   species: humanflk
-  born: "675.210"
+  born: "595.210"
   died: null
   height: 5' 7"
   weight: 148 lbs

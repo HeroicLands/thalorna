@@ -16,7 +16,7 @@ data:
   affiliations: {ixbaltzaku: {rank: 4}}
   gender: male
   species: humanflk
-  born: "675.180"
+  born: "595.180"
   died: null
   height: 5' 6"
   weight: 150 lbs

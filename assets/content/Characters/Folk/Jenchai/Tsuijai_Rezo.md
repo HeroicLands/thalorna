@@ -17,7 +17,7 @@ data:
   socialTies: {being-wejairowo: acquaintance}
   gender: male
   species: humanflk
-  born: "667.310"
+  born: "587.310"
   died: null
   height: 5' 5"
   weight: 138 lbs

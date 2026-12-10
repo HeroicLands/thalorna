@@ -17,7 +17,7 @@ data:
   socialTies: {being-hosikqenod: dependent}
   gender: male
   species: humanflk
-  born: "669.222"
+  born: "589.222"
   died: null
   height: 5' 6"
   weight: 128 lbs

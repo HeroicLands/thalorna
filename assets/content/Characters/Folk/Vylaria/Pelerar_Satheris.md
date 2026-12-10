@@ -17,7 +17,7 @@ data:
   socialTies: {being-krmdnsbrkrtys: friend, being-thelvarosbar: acquaintance}
   gender: male
   species: humanflk
-  born: "640.200"
+  born: "560.200"
   died: null
   height: 6' 1"
   weight: 173 lbs

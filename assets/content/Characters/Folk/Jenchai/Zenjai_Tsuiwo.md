@@ -17,7 +17,7 @@ data:
   socialTies: {being-wojaidoja: rival}
   gender: male
   species: humanflk
-  born: "686.250"
+  born: "606.250"
   died: null
   height: 5' 10"
   weight: 172 lbs

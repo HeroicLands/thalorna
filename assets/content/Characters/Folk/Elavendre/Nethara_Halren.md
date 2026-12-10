@@ -20,7 +20,7 @@ data:
   socialTies: {affiliation-groveconcl: nemesis}
   gender: female
   species: humanflk
-  born: "664.250"
+  born: "584.250"
   died: null
   height: 5' 6"
   weight: 132 lbs

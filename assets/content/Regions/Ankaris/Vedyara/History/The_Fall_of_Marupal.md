@@ -9,7 +9,7 @@ data:
   culture: vedyariclt
   packFolder: vedyara
   events:
-    - when: ~315
+    - when: ~235
       kind: fall
       depth: region
       sources: [lore-hndrdbnnrs, affiliation-bhumipal, place-marchroad, place-wstrndscnt]

@@ -16,7 +16,7 @@ data:
   affiliations: {puqilchaqun: {rank: 3, office: Ch'alish Ne'tq'an}}
   gender: male
   species: humanflk
-  born: "655.100"
+  born: "575.100"
   died: null
   height: 5' 10"
   weight: 159 lbs

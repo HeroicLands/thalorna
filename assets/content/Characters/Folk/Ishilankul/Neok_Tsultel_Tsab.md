@@ -16,7 +16,7 @@ data:
   affiliations: {tzenultqan: {rank: 3, office: [Ch'alish, Warden of the Debt]}}
   gender: female
   species: humanflk
-  born: "664.210"
+  born: "584.210"
   died: null
   height: 5' 1"
   weight: 100 lbs

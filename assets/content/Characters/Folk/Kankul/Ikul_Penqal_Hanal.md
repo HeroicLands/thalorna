@@ -16,7 +16,7 @@ data:
   affiliations: {pikob: {rank: 3, office: Keeper of the Bone}}
   gender: male
   species: humanflk
-  born: "686.022"
+  born: "606.022"
   died: null
   height: 5' 10"
   weight: 155 lbs

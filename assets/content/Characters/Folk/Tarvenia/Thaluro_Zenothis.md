@@ -17,7 +17,7 @@ data:
   socialTies: {being-frstrndrvs: patron, being-zedimazenoth: friend}
   gender: male
   species: humanflk
-  born: "661.50"
+  born: "581.50"
   died: null
   height: 5' 11"
   weight: 177 lbs

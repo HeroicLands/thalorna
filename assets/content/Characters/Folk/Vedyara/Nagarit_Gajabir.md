@@ -16,7 +16,7 @@ data:
   affiliations: {vyalendra2: {rank: 4, office: Commander of the Watch}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "672.140"
+  born: "592.140"
   height: 6' 0"
   weight: 176 lbs
   frame: medium

@@ -16,7 +16,7 @@ data:
   affiliations: {pelagora: {rank: 4}, olvenia: {rank: 1}}
   gender: male
   species: humanflk
-  born: "668.100"
+  born: "588.100"
   height: 5' 9"
   weight: 150 lbs
   frame: medium

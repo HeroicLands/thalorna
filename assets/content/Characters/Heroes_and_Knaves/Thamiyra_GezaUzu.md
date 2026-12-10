@@ -17,7 +17,7 @@ data:
   affiliations: {empireakhlth: {rank: 2}, thubai: {rank: 1}, genzetqelunu: {rank: 1, secret: true}}
   gender: female
   species: humanflk
-  born: 684.261
+  born: 604.261
   height: 5' 3"
   weight: 123 lbs
   frame: light

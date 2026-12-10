@@ -19,7 +19,7 @@ data:
   socialTies: {being-ghazrelortoz: friend, being-dokhimorozhm: rival}
   gender: male
   species: humanflk
-  born: "662.110"
+  born: "582.110"
   died: null
   height: 5' 7"
   weight: 175 lbs

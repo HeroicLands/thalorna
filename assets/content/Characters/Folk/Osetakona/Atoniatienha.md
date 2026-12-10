@@ -16,7 +16,7 @@ data:
   affiliations: {osetakona: {rank: 2}}
   gender: male
   species: humanflk
-  born: "691.150"
+  born: "611.150"
   died: null
   height: 5' 7"
   weight: 152 lbs

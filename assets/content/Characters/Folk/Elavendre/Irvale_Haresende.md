@@ -20,7 +20,7 @@ data:
     being-maerendilsev: acquaintance
   gender: female
   species: humanflk
-  born: "674.150"
+  born: "594.150"
   died: null
   height: 5' 10"
   weight: 155 lbs

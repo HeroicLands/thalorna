@@ -16,7 +16,7 @@ data:
   affiliations: {byzarianlg: {rank: 3}, lusinia: {rank: 1}}
   gender: female
   species: humanflk
-  born: 686.115
+  born: 606.115
   height: 5' 10"
   weight: 162 lbs
   frame: medium

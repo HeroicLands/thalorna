@@ -16,7 +16,7 @@ data:
   affiliations: {shaqalob: {rank: 3, office: [Inspector, Examiner of Ledgers]}}
   gender: male
   species: humanflk
-  born: "671.017"
+  born: "591.017"
   died: null
   height: 5' 10"
   weight: 155 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmldrth: {rank: 2}, selmoros: {rank: 1}}
   gender: male
   species: humanflk
-  born: "679.9"
+  born: "599.9"
   height: 5' 7"
   weight: 141 lbs
   frame: medium

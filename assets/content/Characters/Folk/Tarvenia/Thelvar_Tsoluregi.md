@@ -17,7 +17,7 @@ data:
   socialTies: {being-alzemozold: patron, being-hiltheratsol: friend}
   gender: male
   species: humanflk
-  born: "666.130"
+  born: "586.130"
   died: null
   height: 5' 9"
   weight: 172 lbs

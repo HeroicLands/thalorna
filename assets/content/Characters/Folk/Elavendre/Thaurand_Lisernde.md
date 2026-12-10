@@ -21,7 +21,7 @@ data:
     being-lenirasrdln: dependent
   gender: male
   species: humanflk
-  born: "673.60"
+  born: "593.60"
   died: null
   height: 6' 0"
   weight: 190 lbs

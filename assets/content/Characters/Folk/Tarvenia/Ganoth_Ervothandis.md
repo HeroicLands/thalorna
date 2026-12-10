@@ -17,7 +17,7 @@ data:
   socialTies: {being-korvaththal: acquaintance}
   gender: male
   species: humanflk
-  born: "663.120"
+  born: "583.120"
   died: null
   height: 5' 10"
   weight: 168 lbs

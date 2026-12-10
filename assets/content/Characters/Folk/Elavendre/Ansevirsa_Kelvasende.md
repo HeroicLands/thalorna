@@ -20,7 +20,7 @@ data:
     being-lotrenilther: dependent
   gender: female
   species: humanflk
-  born: "671.88"
+  born: "591.88"
   died: null
   height: 5' 4"
   weight: 140 lbs

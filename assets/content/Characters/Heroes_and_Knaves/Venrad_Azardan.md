@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmmrdd: {rank: 3}, bazhramis: {rank: 1}}
   gender: male
   species: humanflk
-  born: 685.304
+  born: 605.304
   height: 5' 7"
   weight: 158 lbs
   frame: light

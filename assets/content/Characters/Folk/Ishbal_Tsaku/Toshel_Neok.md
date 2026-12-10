@@ -18,7 +18,7 @@ data:
     ixbaltzaku: {rank: 2, office: Nalashmah}
   gender: female
   species: humanflk
-  born: "658.288"
+  born: "578.288"
   died: null
   height: 5' 1"
   weight: 101 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {mrjlrtrb: {rank: 3, office: Speaker}}
   gender: male
   species: humanflk
-  born: "661.351"
+  born: "581.351"
   died: null
   height: 5' 10"
   weight: 182 lbs

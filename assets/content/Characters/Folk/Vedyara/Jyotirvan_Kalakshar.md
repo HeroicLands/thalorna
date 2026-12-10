@@ -16,7 +16,7 @@ data:
   affiliations: {bharyastan: {rank: 5, office: Ganoka}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "662.74"
+  born: "582.74"
   height: 5' 5"
   weight: 165 lbs
   frame: heavy

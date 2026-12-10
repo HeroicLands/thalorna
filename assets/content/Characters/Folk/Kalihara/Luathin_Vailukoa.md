@@ -23,7 +23,7 @@ data:
     being-thaelaniithr: patron
   gender: male
   species: humanflk
-  born: "661.155"
+  born: "581.155"
   died: null
   height: 5' 11"
   weight: 172 lbs

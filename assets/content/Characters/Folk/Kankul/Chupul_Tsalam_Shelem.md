@@ -16,7 +16,7 @@ data:
   affiliations: {kayikchalix: {rank: 3, office: Keeper of the Ash}}
   gender: female
   species: humanflk
-  born: "662.099"
+  born: "582.099"
   died: null
   height: 5' 1"
   weight: 100 lbs

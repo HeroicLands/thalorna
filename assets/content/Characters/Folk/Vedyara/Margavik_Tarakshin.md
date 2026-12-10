@@ -16,7 +16,7 @@ data:
   affiliations: {adanshreni: {rank: 4, office: Margapala}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "670.195"
+  born: "590.195"
   height: 5' 6"
   weight: 134 lbs
   frame: light

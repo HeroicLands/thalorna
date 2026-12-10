@@ -17,7 +17,7 @@ data:
   affiliations: {empireakhlth: {rank: 2}, chaqur: {rank: 1}}
   gender: female
   species: humanflk
-  born: 686.143
+  born: 606.143
   height: 5' 7"
   weight: 135 lbs
   frame: light

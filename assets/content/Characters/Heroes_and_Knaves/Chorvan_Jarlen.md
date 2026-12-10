@@ -17,7 +17,7 @@ data:
   socialTies: {being-melvrelvns: patron, being-kalzothegain: nemesis}
   gender: male
   species: humanflk
-  born: 695.95
+  born: 615.95
   height: 6' 1"
   weight: 172 lbs
   frame: medium

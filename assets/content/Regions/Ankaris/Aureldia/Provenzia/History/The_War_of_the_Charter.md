@@ -8,8 +8,8 @@ tags: [history]
 data:
   packFolder: provenzia
   events:
-    - when: ~609
-      until: ~618
+    - when: ~529
+      until: ~538
       kind: war
       depth: region
       sources:

@@ -16,7 +16,7 @@ data:
   affiliations: {qapteltzakl: {rank: 2, office: "Ts'ikmah"}}
   gender: male
   species: humanflk
-  born: "670.088"
+  born: "590.088"
   died: null
   height: 5' 5"
   weight: 145 lbs

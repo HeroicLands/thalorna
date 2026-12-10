@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmvthgrd: {rank: 4, office: Hirvman}, motefnir: {rank: 1}}
   gender: male
   species: humanflk
-  born: 685.182
+  born: 605.182
   height: 6' 2"
   weight: 194 lbs
   frame: heavy

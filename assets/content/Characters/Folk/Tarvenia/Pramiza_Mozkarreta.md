@@ -16,7 +16,7 @@ data:
   affiliations: {cnclhrthm: {rank: 2}, kingdmtrvn: {rank: 2}, kraveldo: {rank: 2, office: Captain}}
   gender: female
   species: humanflk
-  born: "679.40"
+  born: "599.40"
   died: null
   height: 5' 10"
   weight: 168 lbs

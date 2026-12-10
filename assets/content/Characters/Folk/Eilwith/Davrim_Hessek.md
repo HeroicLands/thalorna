@@ -17,7 +17,7 @@ data:
   socialTies: {being-valdantnvgrz: patron, being-kessatrrk: rival, being-doskinvrrl: friend}
   gender: male
   species: humanflk
-  born: "655.90"
+  born: "575.90"
   died: null
   height: 5' 9"
   weight: 160 lbs

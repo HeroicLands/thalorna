@@ -17,7 +17,7 @@ data:
   socialTies: {being-tenralsaltha: patron, being-saltenelarve: rival, being-morenothral: friend}
   gender: male
   species: humanflk
-  born: "681.70"
+  born: "601.70"
   died: null
   height: 5' 10"
   weight: 172 lbs

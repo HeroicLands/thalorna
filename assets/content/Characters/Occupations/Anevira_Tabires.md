@@ -16,7 +16,7 @@ data:
   affiliations: {thyrenae: {rank: 4}, olvenia: {rank: 1}}
   gender: female
   species: humanflk
-  born: "688.120"
+  born: "608.120"
   height: 5' 7"
   weight: 143 lbs
   frame: light

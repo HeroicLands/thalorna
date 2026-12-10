@@ -16,7 +16,7 @@ data:
   affiliations: {thresholdkeepers: {rank: 3, office: Framer of the Question}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "671.321"
+  born: "591.321"
   height: 5' 2"
   weight: 98 lbs
   frame: light

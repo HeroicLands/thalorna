@@ -16,7 +16,7 @@ data:
   affiliations: {takingsocs: {rank: 3, office: Keeper of the Count of Captives}}
   gender: male
   species: humanflk
-  born: "656.200"
+  born: "576.200"
   died: null
   height: 5' 5"
   weight: 139 lbs

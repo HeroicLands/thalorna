@@ -20,7 +20,7 @@ data:
   socialTies: {being-kurthandlauv: rival}
   gender: male
   species: humanflk
-  born: "666.30"
+  born: "586.30"
   died: null
   height: 6' 0"
   weight: 170 lbs

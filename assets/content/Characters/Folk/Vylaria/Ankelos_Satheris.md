@@ -22,7 +22,7 @@ data:
     affiliation-blackflame: nemesis
   gender: male
   species: humanflk
-  born: "678.42"
+  born: "598.42"
   died: null
   height: 6' 0"
   weight: 162 lbs

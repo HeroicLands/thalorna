@@ -20,7 +20,7 @@ data:
     being-valdantnvgrz: acquaintance
   gender: female
   species: humanflk
-  born: "672.18"
+  born: "592.18"
   died: null
   height: 5' 4"
   weight: 125 lbs

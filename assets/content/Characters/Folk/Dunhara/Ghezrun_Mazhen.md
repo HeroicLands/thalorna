@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmmrdd: {rank: 4, office: Tagemader}, ahurdaen: {rank: 1}}
   gender: male
   species: humanflk
-  born: "671.220"
+  born: "591.220"
   died: null
   height: 5' 9"
   weight: 161 lbs

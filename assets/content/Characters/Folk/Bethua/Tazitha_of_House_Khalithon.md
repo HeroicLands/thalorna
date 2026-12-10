@@ -16,7 +16,7 @@ data:
   affiliations: {mtrrchybth: {rank: 3, office: Matriarch}, councilhouses: {rank: 1}}
   gender: female
   species: humanflk
-  born: "672.80"
+  born: "592.80"
   died: null
   height: 5' 9"
   weight: 152 lbs

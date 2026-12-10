@@ -9,8 +9,8 @@ data:
   culture: aelwythanclt
   packFolder: eilwith
   events:
-    - when: ~694
-      until: 720
+    - when: ~614
+      until: 640
       kind: war
       depth: region
       sources:

@@ -20,7 +20,7 @@ data:
     affiliation-alndnwrdns: nemesis
   gender: male
   species: humanflk
-  born: "676.230"
+  born: "596.230"
   died: null
   height: 5' 9"
   weight: 175 lbs

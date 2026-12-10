@@ -16,7 +16,7 @@ data:
   affiliations: {gomarga: {rank: 4, office: Yuvarava}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "697.42"
+  born: "617.42"
   height: 5' 9"
   weight: 181 lbs
   frame: heavy

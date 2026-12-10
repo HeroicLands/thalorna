@@ -16,7 +16,7 @@ data:
   affiliations: {wambuchitrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: female
   species: humanflk
-  born: "678.300"
+  born: "598.300"
   died: null
   height: 5' 7"
   weight: 144 lbs

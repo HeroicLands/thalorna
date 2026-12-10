@@ -8,7 +8,7 @@ tags: [history, hellad, driftage]
 data:
   packFolder: byzaria
   events:
-    - when: ~571
+    - when: ~491
       kind: founding
       depth: region
       sources:

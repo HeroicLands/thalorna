@@ -16,7 +16,7 @@ data:
   affiliations: {hojujaidmn: {rank: 1, office: Regent}}
   gender: female
   species: humanflk
-  born: "681.060"
+  born: "601.060"
   died: null
   height: 5' 5"
   weight: 122 lbs

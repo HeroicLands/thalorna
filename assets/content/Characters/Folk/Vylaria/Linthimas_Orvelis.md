@@ -17,7 +17,7 @@ data:
   socialTies: {affiliation-ganothandis: acquaintance, being-ylzmsmlvrts: acquaintance}
   gender: male
   species: humanflk
-  born: "668.250"
+  born: "588.250"
   died: null
   height: 5' 10"
   weight: 162 lbs

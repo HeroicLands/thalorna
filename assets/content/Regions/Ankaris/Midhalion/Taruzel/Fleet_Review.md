@@ -10,7 +10,7 @@ data:
   packFolder: taruzel
   events:
     - id: review
-      when: "709.105"
+      when: "629.105"
       recurs: {every: 1}
       depth: region
       sources:

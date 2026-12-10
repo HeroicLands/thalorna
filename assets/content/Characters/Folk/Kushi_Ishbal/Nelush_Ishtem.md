@@ -17,7 +17,7 @@ data:
   socialTies: {being-shilantsuma: dependent}
   gender: male
   species: humanflk
-  born: "648.355"
+  born: "568.355"
   died: null
   height: 5' 6"
   weight: 131 lbs

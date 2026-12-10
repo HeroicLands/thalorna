@@ -17,7 +17,7 @@ data:
     pikob: {rank: 3, office: [Keeper of the Sacred Groves, Warden of the Abandoned Temple]}
   gender: male
   species: humanflk
-  born: "668.040"
+  born: "588.040"
   died: null
   height: 5' 3"
   weight: 152 lbs

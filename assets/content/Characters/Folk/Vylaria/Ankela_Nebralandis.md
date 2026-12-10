@@ -15,7 +15,7 @@ data:
   affiliations: {"imprlscrblgld": {rank: 4, office: High Hand}, "tevran": {"rank": 4}}
   gender: female
   species: humanflk
-  born: "660.114"
+  born: "580.114"
   died: null
   packFolder: midhalionvylaria
 ---

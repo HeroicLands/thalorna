@@ -17,7 +17,7 @@ data:
   socialTies: {being-kanwewiwe: patron}
   gender: male
   species: humanflk
-  born: "694.150"
+  born: "614.150"
   died: null
   height: 5' 9"
   weight: 155 lbs

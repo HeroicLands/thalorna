@@ -16,7 +16,7 @@ data:
   affiliations: {tokchiaska: {rank: 2, office: Tako Wasilo}}
   gender: male
   species: humanflk
-  born: "699.060"
+  born: "619.060"
   died: null
   height: 5' 8"
   weight: 145 lbs

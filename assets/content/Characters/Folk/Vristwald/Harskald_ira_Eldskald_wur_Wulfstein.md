@@ -16,7 +16,7 @@ data:
   affiliations: {vrystwldtrbs: {rank: 4, office: Hildskald}}
   gender: male
   species: humanflk
-  born: "663.300"
+  born: "583.300"
   died: null
   height: 5' 9"
   weight: 150 lbs

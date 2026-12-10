@@ -19,7 +19,7 @@ data:
     zurathra: {rank: 1}
   gender: male
   species: humanflk
-  born: 664.353
+  born: 584.353
   height: 6' 2"
   weight: 189 lbs
   frame: heavy

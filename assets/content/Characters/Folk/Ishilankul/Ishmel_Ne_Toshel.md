@@ -18,7 +18,7 @@ data:
     tzenultqan: {rank: 4, office: Voice of Succession}
   gender: female
   species: humanflk
-  born: "657.055"
+  born: "577.055"
   died: null
   height: 5' 3"
   weight: 120 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {frtrtryskrth: {rank: 5}, eskrthsprts: {rank: 1}}
   gender: male
   species: humanflk
-  born: "654.150"
+  born: "574.150"
   died: null
   height: 5' 6"
   weight: 140 lbs

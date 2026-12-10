@@ -24,7 +24,7 @@ data:
     being-ylzmsmlvrts: acquaintance
   gender: male
   species: humanflk
-  born: "653.288"
+  born: "573.288"
   died: null
   height: 5' 11"
   weight: 162 lbs

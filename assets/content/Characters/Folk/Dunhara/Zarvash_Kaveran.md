@@ -17,7 +17,7 @@ data:
   socialTies: {being-delnshfrdn: nemesis}
   gender: male
   species: humanflk
-  born: "660.110"
+  born: "580.110"
   died: null
   height: 6' 1"
   weight: 160 lbs

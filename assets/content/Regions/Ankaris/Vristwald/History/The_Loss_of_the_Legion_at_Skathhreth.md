@@ -10,7 +10,7 @@ data:
   packFolder: vrystwald
   events:
     - id: legion
-      when: ~291
+      when: ~211
       kind: battle
       depth: region
       stated: {calendar: wintertally, text: "172 LR"}
@@ -56,7 +56,7 @@ data:
         - where in the riverbed the eagle went down
         - how many of the legion were taken alive, and what became of them
     - id: talisman
-      when: ~292
+      when: ~212
       kind: dissolution
       depth: region
       stated: {calendar: wintertally, text: "173 LR"}

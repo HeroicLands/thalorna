@@ -16,7 +16,7 @@ data:
   affiliations: {ksrrtrb: {rank: 4, office: Shaman}}
   gender: female
   species: humanflk
-  born: "660.066"
+  born: "580.066"
   died: null
   height: 5' 1"
   weight: 154 lbs

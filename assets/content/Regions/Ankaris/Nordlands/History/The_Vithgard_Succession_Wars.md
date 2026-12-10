@@ -10,7 +10,7 @@ data:
   packFolder: nordlands
   events:
     - id: outbreak
-      when: 694
+      when: 614
       kind: war
       depth: region
       stated: {calendar: domseycount, text: "408 SG"}
@@ -37,7 +37,7 @@ data:
       unresolved:
         - which brother Tvarnthann meant to name, since he named neither and the velva who sat with him will not say
     - id: truce
-      when: 701
+      when: 621
       kind: treaty
       depth: region
       stated: {calendar: domseycount, text: "415 PR"}

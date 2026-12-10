@@ -17,7 +17,7 @@ data:
   affiliations: {empireakhlth: {rank: 2}, thubai: {rank: 1}}
   gender: female
   species: humanflk
-  born: 688.161
+  born: 608.161
   height: 5' 9"
   weight: 144 lbs
   frame: light

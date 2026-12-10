@@ -20,7 +20,7 @@ data:
     rasikara: {rank: 2}
   gender: female
   species: humanflk
-  born: "670.255"
+  born: "590.255"
   height: 5' 8"
   weight: 177 lbs
   frame: heavy

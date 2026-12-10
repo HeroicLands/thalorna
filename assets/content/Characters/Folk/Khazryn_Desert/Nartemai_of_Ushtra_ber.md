@@ -24,7 +24,7 @@ data:
     being-mureshashirv: acquaintance
   gender: male
   species: humanflk
-  born: "669.4"
+  born: "589.4"
   died: null
   height: 5' 10"
   weight: 158 lbs

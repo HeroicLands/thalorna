@@ -41,10 +41,10 @@ data:
         - whether any ember was kept through the dark
         - whether the Reckoner of Ages was wrong, or the cloud was only a cloud
     - id: lastflame
-      when: 670
+      when: 590
       kind: council
       depth: region
-      stated: {calendar: itsaniclndr, text: "4109 FA"}
+      stated: {calendar: itsaniclndr, text: "4029 FA"}
       sources: [affiliation-kayikchalix, affiliation-itzanpnthn]
       summary: >-
         The Living Flame at the winter solstice closes the seventy-ninth round of the Fifth Age. Every temple fire of every city goes out and is drawn again from the sun, and the Presiding Ch'alish Tq'an of the cities come to Kul'taq'an and choose the Q'emul Tq'an who holds the hierarchy until the next flame.

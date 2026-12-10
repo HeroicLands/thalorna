@@ -10,7 +10,7 @@ data:
   packFolder: malagna
   events:
     - id: wergild
-      when: ~645
+      when: ~565
       kind: treaty
       depth: region
       stated: {calendar: domseycount, text: "359 BG"}

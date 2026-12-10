@@ -17,7 +17,7 @@ data:
   socialTies: {being-avaelithkueth: patron}
   gender: male
   species: humanflk
-  born: "690.212"
+  born: "610.212"
   died: null
   height: 5' 6"
   weight: 134 lbs

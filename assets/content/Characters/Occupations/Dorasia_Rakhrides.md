@@ -16,7 +16,7 @@ data:
   affiliations: {kalydria: {rank: 4}, olvenia: {rank: 1}}
   gender: female
   species: humanflk
-  born: "690.90"
+  born: "610.90"
   height: 5' 11"
   weight: 161 lbs
   frame: medium

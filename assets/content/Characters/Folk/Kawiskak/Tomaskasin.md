@@ -17,7 +17,7 @@ data:
   socialTies: {being-kitoskapo: friend, being-wipikwomin: acquaintance}
   gender: male
   species: humanflk
-  born: "690.95"
+  born: "610.95"
   died: null
   height: 5' 11"
   weight: 182 lbs

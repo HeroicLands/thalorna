@@ -16,7 +16,7 @@ data:
   affiliations: {shaqalob: {rank: 3, office: Keeper of the Burned}}
   gender: female
   species: humanflk
-  born: "655.244"
+  born: "575.244"
   died: null
   height: 5' 5"
   weight: 122 lbs

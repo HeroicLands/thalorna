@@ -16,7 +16,7 @@ data:
   affiliations: {ngotolatribe: {rank: 3, office: Kpaso}}
   gender: male
   species: humanflk
-  born: "661.30"
+  born: "581.30"
   died: null
   height: 4' 11"
   weight: 104 lbs

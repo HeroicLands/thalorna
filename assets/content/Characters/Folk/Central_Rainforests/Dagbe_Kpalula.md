@@ -16,7 +16,7 @@ data:
   affiliations: {kpalulatribe: {rank: 2, office: Speaker}}
   gender: female
   species: humanflk
-  born: "656.140"
+  born: "576.140"
   died: null
   height: 5' 2"
   weight: 118 lbs

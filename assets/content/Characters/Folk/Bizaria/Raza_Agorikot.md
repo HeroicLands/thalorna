@@ -16,7 +16,7 @@ data:
   affiliations: {vllgcnclmrshfld: {rank: 1, office: Elder Magistrate}}
   gender: female
   species: humanflk
-  born: "655.50"
+  born: "575.50"
   died: null
   height: 5' 7"
   weight: 182 lbs

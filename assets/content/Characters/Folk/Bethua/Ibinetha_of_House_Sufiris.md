@@ -16,7 +16,7 @@ data:
   affiliations: {mtrrchybth: {rank: 3, office: [Matriarch, Hégissa]}, councilhouses: {rank: 1}}
   gender: female
   species: humanflk
-  born: "676.250"
+  born: "596.250"
   died: null
   height: 5' 8"
   weight: 148 lbs

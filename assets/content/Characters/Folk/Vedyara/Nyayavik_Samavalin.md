@@ -16,7 +16,7 @@ data:
   affiliations: {assmblycmpct: {rank: 1, office: Disputes Committee}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "663.340"
+  born: "583.340"
   height: 5' 2"
   weight: 98 lbs
   frame: light

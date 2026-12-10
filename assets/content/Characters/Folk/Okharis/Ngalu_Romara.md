@@ -16,7 +16,7 @@ data:
   affiliations: {okharis: {rank: 4, office: Captain of the Host}}
   gender: male
   species: humanflk
-  born: "684.60"
+  born: "604.60"
   died: null
   height: 5' 11"
   weight: 172 lbs

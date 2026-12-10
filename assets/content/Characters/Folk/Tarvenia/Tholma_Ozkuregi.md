@@ -16,7 +16,7 @@ data:
   affiliations: {menutsa: {rank: 1}, kngdmstrth: {rank: 1}}
   gender: female
   species: humanflk
-  born: "650.320"
+  born: "570.320"
   died: null
   height: 5' 3"
   weight: 118 lbs

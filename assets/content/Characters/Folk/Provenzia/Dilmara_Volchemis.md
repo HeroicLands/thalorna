@@ -22,7 +22,7 @@ data:
     being-jarvelplnvr: rival
   gender: female
   species: humanflk
-  born: "675.105"
+  born: "595.105"
   died: null
   height: 5' 5"
   weight: 135 lbs

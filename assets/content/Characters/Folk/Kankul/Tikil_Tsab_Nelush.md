@@ -16,7 +16,7 @@ data:
   affiliations: {pikob: {rank: 3, office: [Master of the Platforms, Warden of the Drifting]}}
   gender: female
   species: humanflk
-  born: "666.005"
+  born: "586.005"
   died: null
   height: 5' 6"
   weight: 139 lbs

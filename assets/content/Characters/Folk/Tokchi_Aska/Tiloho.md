@@ -16,7 +16,7 @@ data:
   affiliations: {tokchiaska: {rank: 3}}
   gender: male
   species: humanflk
-  born: "664.170"
+  born: "584.170"
   died: null
   height: 5' 7"
   weight: 148 lbs

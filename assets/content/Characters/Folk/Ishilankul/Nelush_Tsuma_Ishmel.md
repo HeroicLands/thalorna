@@ -16,7 +16,7 @@ data:
   affiliations: {tzenultqan: {rank: 3, office: Dedicator of Captives}}
   gender: male
   species: humanflk
-  born: "673.047"
+  born: "593.047"
   died: null
   height: 5' 10"
   weight: 180 lbs

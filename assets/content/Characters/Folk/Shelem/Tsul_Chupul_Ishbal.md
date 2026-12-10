@@ -16,7 +16,7 @@ data:
   affiliations: {tzumaqkalanil: {rank: 6, office: Keeper of the Ritual}}
   gender: male
   species: humanflk
-  born: "657.200"
+  born: "577.200"
   died: null
   height: 5' 8"
   weight: 141 lbs

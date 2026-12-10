@@ -16,7 +16,7 @@ data:
   affiliations: {tenlaya: {rank: 3, office: machonka}}
   gender: female
   species: humanflk
-  born: "671.240"
+  born: "591.240"
   died: null
   height: 5' 4"
   weight: 140 lbs

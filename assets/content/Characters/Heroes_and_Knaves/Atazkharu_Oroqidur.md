@@ -24,7 +24,7 @@ data:
     korsadra: {rank: 1}
   gender: male
   species: humanflk
-  born: 679.59
+  born: 599.59
   height: 6' 2"
   weight: 170 lbs
   frame: medium

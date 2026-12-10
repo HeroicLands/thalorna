@@ -16,7 +16,7 @@ data:
   affiliations: {hvarnguides: {rank: 5, office: Fort-carrier}}
   gender: male
   species: humanflk
-  born: "673.264"
+  born: "593.264"
   height: 5' 8"
   weight: 160 lbs
   frame: medium

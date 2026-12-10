@@ -17,7 +17,7 @@ data:
   affiliations: {empireakhlth: {rank: 2}, gewaatis: {rank: 1}}
   gender: female
   species: humanflk
-  born: "674.100"
+  born: "594.100"
   height: 6'
   weight: 158 lbs
   frame: medium

@@ -16,7 +16,7 @@ data:
   affiliations: {talumengtrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: male
   species: humanflk
-  born: "665.10"
+  born: "585.10"
   died: null
   height: 6' 0"
   weight: 184 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {bhumipal: {rank: 4, office: Dandanayeka}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "668.89"
+  born: "588.89"
   height: 5' 4"
   weight: 126 lbs
   frame: light

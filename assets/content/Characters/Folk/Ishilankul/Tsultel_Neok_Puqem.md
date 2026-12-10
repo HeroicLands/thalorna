@@ -16,7 +16,7 @@ data:
   affiliations: {tzenultqan: {rank: 3, office: [Ch'alish, Ts'enbal, Master of Ascent]}}
   gender: male
   species: humanflk
-  born: "665.179"
+  born: "585.179"
   died: null
   height: 5' 5"
   weight: 145 lbs

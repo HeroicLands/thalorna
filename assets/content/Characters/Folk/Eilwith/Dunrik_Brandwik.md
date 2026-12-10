@@ -17,7 +17,7 @@ data:
   socialTies: {being-aldrithwlfl: acquaintance, being-aldrikdrthng: patron}
   gender: male
   species: humanflk
-  born: "681.090"
+  born: "601.090"
   died: null
   height: 5' 11"
   weight: 170 lbs

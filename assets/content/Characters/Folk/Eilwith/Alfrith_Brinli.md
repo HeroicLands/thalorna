@@ -20,7 +20,7 @@ data:
     being-merraddovvrn: acquaintance
   gender: female
   species: humanflk
-  born: "679.250"
+  born: "599.250"
   died: null
   height: 5' 6"
   weight: 160 lbs

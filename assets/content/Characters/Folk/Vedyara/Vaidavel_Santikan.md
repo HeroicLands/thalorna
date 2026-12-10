@@ -16,7 +16,7 @@ data:
   affiliations: {twilighths: {rank: 3, office: House Physician}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "666.20"
+  born: "586.20"
   height: 5' 6"
   weight: 132 lbs
   frame: medium

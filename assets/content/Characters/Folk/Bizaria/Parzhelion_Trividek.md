@@ -16,7 +16,7 @@ data:
   affiliations: {irnwlvscmpny: {rank: 4, office: Officer}}
   gender: male
   species: humanflk
-  born: "669.108"
+  born: "589.108"
   died: null
   height: 6' 1"
   weight: 239 lbs

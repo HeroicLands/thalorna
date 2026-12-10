@@ -16,7 +16,7 @@ data:
   affiliations: {teyumi: {rank: 2}}
   gender: female
   species: humanflk
-  born: "681.110"
+  born: "601.110"
   died: null
   height: 5' 2"
   weight: 115 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {tzuqilixbal: {rank: 3, office: [Keeper of the Codices, Speaker of the Trials]}}
   gender: female
   species: humanflk
-  born: "669.145"
+  born: "589.145"
   died: null
   height: 5' 3"
   weight: 125 lbs

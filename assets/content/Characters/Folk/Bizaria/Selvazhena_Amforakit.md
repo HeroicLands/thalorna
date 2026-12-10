@@ -19,7 +19,7 @@ data:
   socialTies: {being-sudinmargara: rival}
   gender: female
   species: humanflk
-  born: "677.019"
+  born: "597.019"
   died: null
   height: 5' 4"
   weight: 128 lbs

@@ -17,7 +17,7 @@ data:
   socialTies: {being-korevanivaeluk: friend, being-koamanuvaeluk: rival}
   gender: male
   species: humanflk
-  born: "674.140"
+  born: "594.140"
   died: null
   height: 5' 9"
   weight: 160 lbs

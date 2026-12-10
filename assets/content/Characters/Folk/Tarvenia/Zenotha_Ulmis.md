@@ -17,7 +17,7 @@ data:
   socialTies: {being-nizelganotis: friend, being-frstrndrvs: nemesis}
   gender: female
   species: humanflk
-  born: "660.169"
+  born: "580.169"
   died: null
   height: 5' 9"
   weight: 149 lbs

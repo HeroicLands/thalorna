@@ -16,7 +16,7 @@ data:
   affiliations: {suvrgrjnpd: {rank: 3, office: The Twenty-Eight}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "645.60"
+  born: "565.60"
   height: 6' 1"
   weight: 147 lbs
   frame: light

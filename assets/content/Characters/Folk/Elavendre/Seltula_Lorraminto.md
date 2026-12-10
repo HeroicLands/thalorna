@@ -17,7 +17,7 @@ data:
   socialTies: {being-silkelehalle: friend}
   gender: female
   species: flksenali
-  born: "112.150"
+  born: "32.150"
   died: null
   height: 5' 11"
   weight: 130 lbs

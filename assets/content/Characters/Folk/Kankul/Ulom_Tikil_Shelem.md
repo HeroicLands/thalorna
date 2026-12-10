@@ -19,7 +19,7 @@ data:
       office: [Ch'alish, Warden of the Sacred Pools, Keeper of the Healing Archives]
   gender: female
   species: humanflk
-  born: "667.300"
+  born: "587.300"
   died: null
   height: 5' 5"
   weight: 140 lbs

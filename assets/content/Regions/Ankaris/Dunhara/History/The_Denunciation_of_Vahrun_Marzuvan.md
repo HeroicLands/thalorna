@@ -10,7 +10,7 @@ data:
   packFolder: dunhara
   events:
     - id: denunciation
-      when: ~690
+      when: ~610
       kind: council
       depth: region
       sources: [affiliation-strmcltsbzhrms, place-stoneofranaz, place-twrlghtnmrkd]
@@ -32,7 +32,7 @@ data:
           agrees: full
       unresolved: [what Vahrun read in the lightning that he would not bring before the Council]
     - id: storm
-      when: ~691
+      when: ~611
       kind: loss
       depth: region
       sources: [place-twrlghtnmrkd, miscgear-crwnvahrun]

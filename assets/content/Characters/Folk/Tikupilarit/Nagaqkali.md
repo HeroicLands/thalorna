@@ -16,7 +16,7 @@ data:
   affiliations: {tikupilarit: {rank: 0}}
   gender: female
   species: humanflk
-  born: "683.110"
+  born: "603.110"
   died: null
   height: 5' 0"
   weight: 127 lbs

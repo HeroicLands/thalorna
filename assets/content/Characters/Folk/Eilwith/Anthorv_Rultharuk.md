@@ -17,7 +17,7 @@ data:
   socialTies: {being-vrithorvmrvd: patron}
   gender: male
   species: humanflk
-  born: "678.30"
+  born: "598.30"
   died: null
   height: 5' 9"
   weight: 160 lbs

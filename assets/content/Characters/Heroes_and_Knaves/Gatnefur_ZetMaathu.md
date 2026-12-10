@@ -17,7 +17,7 @@ data:
   affiliations: {empireakhlth: {rank: 2}, uqaa: {rank: 1}}
   gender: male
   species: humanflk
-  born: 685.159
+  born: 605.159
   height: 5' 7"
   weight: 138 lbs
   frame: medium

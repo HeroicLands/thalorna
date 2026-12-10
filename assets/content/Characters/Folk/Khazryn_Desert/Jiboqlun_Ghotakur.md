@@ -17,7 +17,7 @@ data:
   socialTies: {being-savaghjilaq: nemesis}
   gender: female
   species: humanflk
-  born: "657.300"
+  born: "577.300"
   died: null
   height: 5' 0"
   weight: 104 lbs

@@ -18,7 +18,7 @@ data:
     khzrncnfdrtn: {rank: 2, office: Captain of the Household Guard}
   gender: male
   species: humanflk
-  born: "673.189"
+  born: "593.189"
   died: null
   height: 5' 8"
   weight: 182 lbs

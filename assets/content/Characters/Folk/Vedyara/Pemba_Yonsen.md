@@ -16,7 +16,7 @@ data:
   affiliations: {osketguides: {rank: 4, office: Snow-watcher}}
   gender: male
   species: humanflk
-  born: "671.103"
+  born: "591.103"
   height: 5' 5"
   weight: 148 lbs
   frame: medium

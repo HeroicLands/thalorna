@@ -16,7 +16,7 @@ data:
   affiliations: {hsttrvl: {rank: 2, office: Toll-Keeper}}
   gender: male
   species: humanflk
-  born: "680.50"
+  born: "600.50"
   died: null
   height: 5' 9"
   weight: 175 lbs

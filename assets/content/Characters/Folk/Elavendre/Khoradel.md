@@ -17,7 +17,7 @@ data:
   socialTies: {being-ulmeraosseln: friend}
   gender: male
   species: humanflk
-  born: "657.90"
+  born: "577.90"
   died: null
   height: 5' 9"
   weight: 160 lbs

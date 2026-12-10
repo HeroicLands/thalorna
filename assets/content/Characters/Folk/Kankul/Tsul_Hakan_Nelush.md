@@ -16,7 +16,7 @@ data:
   affiliations: {pikultzumaq: {rank: 4, office: Reclaimer}}
   gender: male
   species: humanflk
-  born: "666.012"
+  born: "586.012"
   died: null
   height: 5' 8"
   weight: 173 lbs

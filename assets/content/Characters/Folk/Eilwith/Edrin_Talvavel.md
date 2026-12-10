@@ -24,7 +24,7 @@ data:
     being-neilwa: rival
   gender: male
   species: humanflk
-  born: "670.33"
+  born: "590.33"
   died: null
   height: 5' 9"
   weight: 160 lbs

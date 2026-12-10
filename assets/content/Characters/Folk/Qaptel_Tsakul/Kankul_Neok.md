@@ -16,7 +16,7 @@ data:
   affiliations: {qapteltzakl: {rank: 3, office: Ts'opilbal}}
   gender: female
   species: humanflk
-  born: "661.260"
+  born: "581.260"
   died: null
   height: 5' 2"
   weight: 110 lbs

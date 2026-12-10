@@ -17,7 +17,7 @@ data:
   socialTies: {being-sevnmyrkls: dependent}
   gender: female
   species: humanflk
-  born: "685.316"
+  born: "605.316"
   died: null
   height: 5' 9"
   weight: 162 lbs

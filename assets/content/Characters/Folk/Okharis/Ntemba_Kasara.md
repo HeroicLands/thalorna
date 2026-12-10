@@ -16,7 +16,7 @@ data:
   affiliations: {shokumatrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: male
   species: humanflk
-  born: "669.50"
+  born: "589.50"
   died: null
   height: 5' 11"
   weight: 188 lbs

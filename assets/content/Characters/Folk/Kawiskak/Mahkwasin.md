@@ -16,7 +16,7 @@ data:
   affiliations: {tapiskak: {rank: 3, office: Trail-breaker}}
   gender: male
   species: humanflk
-  born: "655.020"
+  born: "575.020"
   died: null
   height: 5' 6"
   weight: 140 lbs

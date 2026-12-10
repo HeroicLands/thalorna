@@ -16,7 +16,7 @@ data:
   affiliations: {shikhalaya: {rank: 4, office: Dutsa}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "677.10"
+  born: "597.10"
   height: 5' 6"
   weight: 132 lbs
   frame: medium

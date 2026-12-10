@@ -20,7 +20,7 @@ data:
   socialTies: {being-velisndorrvl: patron, being-neilwa: rival, being-orvandkthvl: acquaintance}
   gender: male
   species: humanflk
-  born: "671.200"
+  born: "591.200"
   died: null
   height: 5' 10"
   weight: 150 lbs

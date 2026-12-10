@@ -16,7 +16,7 @@ data:
   affiliations: {sacredforge: {rank: 3}}
   gender: female
   species: humanflk
-  born: "654.127"
+  born: "574.127"
   died: null
   height: 6' 0"
   weight: 203 lbs

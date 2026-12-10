@@ -17,7 +17,7 @@ data:
   socialTies: {being-brakshrlns: nemesis, being-khaurenilthe: rival}
   gender: female
   species: humanflk
-  born: "686.69"
+  born: "606.69"
   died: null
   height: 5' 6"
   weight: 124 lbs

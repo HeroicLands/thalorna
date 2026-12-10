@@ -16,7 +16,7 @@ data:
   affiliations: {takingsocs: {rank: 4, office: Elder of the Red Cords}}
   gender: male
   species: humanflk
-  born: "675.200"
+  born: "595.200"
   died: null
   height: 5' 9"
   weight: 171 lbs

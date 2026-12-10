@@ -16,7 +16,7 @@ data:
   affiliations: {byzarianlg: {rank: 3}, sacredforge: {rank: 1}}
   gender: male
   species: humanflk
-  born: 678.76
+  born: 598.76
   height: 5' 7"
   weight: 142 lbs
   frame: medium

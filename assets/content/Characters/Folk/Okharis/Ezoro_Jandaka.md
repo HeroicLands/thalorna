@@ -16,7 +16,7 @@ data:
   affiliations: {yeshirotrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: male
   species: humanflk
-  born: "686.120"
+  born: "606.120"
   died: null
   height: 5' 8"
   weight: 158 lbs

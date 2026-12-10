@@ -16,7 +16,7 @@ data:
   affiliations: {byzarianlg: {rank: 3}, marendas: {rank: 1}}
   gender: male
   species: humanflk
-  born: "668.32"
+  born: "588.32"
   height: 6'
   weight: 177 lbs
   frame: heavy

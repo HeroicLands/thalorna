@@ -16,7 +16,7 @@ data:
   affiliations: {kayikchalix: {rank: 3, office: Reckoner of the Feeding}}
   gender: female
   species: humanflk
-  born: "669.205"
+  born: "589.205"
   died: null
   height: 5' 5"
   weight: 112 lbs

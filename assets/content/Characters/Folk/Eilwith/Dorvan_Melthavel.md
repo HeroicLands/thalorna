@@ -20,7 +20,7 @@ data:
   socialTies: {being-nerisekvlrn: friend, being-velisndorrvl: patron}
   gender: male
   species: humanflk
-  born: "676.12"
+  born: "596.12"
   died: null
   height: 6' 0"
   weight: 185 lbs

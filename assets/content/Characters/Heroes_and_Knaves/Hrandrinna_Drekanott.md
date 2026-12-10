@@ -16,7 +16,7 @@ data:
   affiliations: {kingdomlgn: {rank: 3}, thrunvald: {rank: 1}}
   gender: female
   species: humanflk
-  born: 686.81
+  born: 606.81
   height: 5' 7"
   weight: 146 lbs
   frame: light

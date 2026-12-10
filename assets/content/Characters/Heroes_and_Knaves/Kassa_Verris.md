@@ -16,7 +16,7 @@ data:
   affiliations: {vylarinmpr: {rank: 5}}
   gender: female
   species: humanflk
-  born: 677.41
+  born: 597.41
   height: 5' 7"
   weight: 146 lbs
   frame: medium

@@ -16,7 +16,7 @@ data:
   affiliations: {groveconcl: {rank: 3}, kngdmlvndr: {rank: 2}}
   gender: female
   species: humanflk
-  born: "666.190"
+  born: "586.190"
   died: null
   height: 5' 6"
   weight: 145 lbs

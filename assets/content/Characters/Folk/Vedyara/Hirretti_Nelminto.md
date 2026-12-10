@@ -20,7 +20,7 @@ data:
     being-seippelalntpp: acquaintance
   gender: male
   species: flksenali
-  born: "110.212"
+  born: "30.212"
   died: null
   height: 6' 1"
   weight: 165 lbs

@@ -18,7 +18,7 @@ data:
     frctyvlthr: {rank: 3, office: [Councilor, First of the Council]}
   gender: female
   species: humanflk
-  born: "672.80"
+  born: "592.80"
   died: null
   height: 5' 6"
   weight: 141 lbs

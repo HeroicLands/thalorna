@@ -16,7 +16,7 @@ data:
   affiliations: {ganokashalda: {rank: 3, office: Reckoner of the Hall}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "665.68"
+  born: "585.68"
   height: 5' 3"
   weight: 102 lbs
   frame: light

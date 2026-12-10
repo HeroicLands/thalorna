@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmldrth: {rank: 5}, ardavon: {rank: 1}}
   gender: male
   species: humanflk
-  born: 671.99
+  born: 591.99
   height: 6' 5"
   weight: 216 lbs
   frame: heavy

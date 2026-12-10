@@ -16,7 +16,7 @@ data:
   affiliations: {shikhalaya: {rank: 4, office: Samonta}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "681.88"
+  born: "601.88"
   height: 5' 6"
   weight: 138 lbs
   frame: medium

@@ -17,7 +17,7 @@ data:
   socialTies: {being-rnthrprdln: friend, being-ulmeraosseln: friend}
   gender: female
   species: humanflk
-  born: "643.50"
+  born: "563.50"
   died: null
   height: 5' 9"
   weight: 154 lbs

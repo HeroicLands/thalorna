@@ -16,7 +16,7 @@ data:
   affiliations: {xelem: {rank: 6, office: "Ha'nalmah"}}
   gender: male
   species: humanflk
-  born: "675.150"
+  born: "595.150"
   died: null
   height: 5' 5"
   weight: 150 lbs

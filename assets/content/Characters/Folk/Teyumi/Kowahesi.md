@@ -16,7 +16,7 @@ data:
   affiliations: {teyumi: {rank: 1, office: kowayo}}
   gender: male
   species: humanflk
-  born: "653.200"
+  born: "573.200"
   died: null
   height: 5' 4"
   weight: 136 lbs

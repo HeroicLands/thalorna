@@ -16,7 +16,7 @@ data:
   affiliations: {hvarnguides: {rank: 4, office: Bone-bringer}}
   gender: male
   species: humanflk
-  born: "662.147"
+  born: "582.147"
   height: 5' 4"
   weight: 144 lbs
   frame: medium

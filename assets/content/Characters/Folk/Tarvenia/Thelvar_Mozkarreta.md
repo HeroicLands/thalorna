@@ -16,7 +16,7 @@ data:
   affiliations: {cnclthrgl: {rank: 2, office: Horse-Judge}}
   gender: male
   species: humanflk
-  born: "663.30"
+  born: "583.30"
   died: null
   height: 5' 7"
   weight: 152 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {ixbaltzaku: {rank: 6, office: "Ts'enmah"}}
   gender: male
   species: humanflk
-  born: "664.088"
+  born: "584.088"
   died: null
   height: 5' 8"
   weight: 118 lbs

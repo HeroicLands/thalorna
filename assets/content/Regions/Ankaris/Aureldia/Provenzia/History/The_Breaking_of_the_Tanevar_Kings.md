@@ -8,7 +8,7 @@ tags: [history]
 data:
   packFolder: provenzia
   events:
-    - when: ~152
+    - when: ~72
       kind: battle
       depth: region
       sources:

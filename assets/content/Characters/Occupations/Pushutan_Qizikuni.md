@@ -16,7 +16,7 @@ data:
   affiliations: {cnfdrtntrzlnstts: {rank: 3}, qizikuni: {rank: 2}, marendas: {rank: 1}}
   gender: male
   species: humanflk
-  born: 679.286
+  born: 599.286
   height: 5' 7"
   weight: 141 lbs
   frame: medium

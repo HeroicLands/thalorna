@@ -16,7 +16,7 @@ data:
   affiliations: {hvarnguides: {rank: 5, office: Winter-speaker}}
   gender: male
   species: humanflk
-  born: "656.335"
+  born: "576.335"
   height: 5' 10"
   weight: 185 lbs
   frame: heavy

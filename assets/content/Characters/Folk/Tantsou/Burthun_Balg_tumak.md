@@ -19,7 +19,7 @@ data:
   socialTies: {being-halabhmkdnk: rival}
   gender: male
   species: flkkhazar
-  born: "273.150"
+  born: "193.150"
   died: null
   height: 4' 6"
   weight: 135 lbs

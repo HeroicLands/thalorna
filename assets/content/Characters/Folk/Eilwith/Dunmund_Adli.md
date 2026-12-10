@@ -17,7 +17,7 @@ data:
   socialTies: {being-harwingrymr: patron, being-wilrikbrnwl: acquaintance}
   gender: male
   species: humanflk
-  born: "688.200"
+  born: "608.200"
   died: null
   height: 5' 11"
   weight: 165 lbs

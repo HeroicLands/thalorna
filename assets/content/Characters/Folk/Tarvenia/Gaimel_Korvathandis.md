@@ -17,7 +17,7 @@ data:
   socialTies: {being-palnsnrcth: rival, being-thelvaravolk: acquaintance}
   gender: male
   species: humanflk
-  born: "656.50"
+  born: "576.50"
   died: null
   height: 5' 9"
   weight: 148 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {kelwanuk: {rank: 2, office: kalumis}}
   gender: female
   species: humanflk
-  born: "660.141"
+  born: "580.141"
   died: null
   height: 5' 1"
   weight: 117 lbs

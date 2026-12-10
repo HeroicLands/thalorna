@@ -16,7 +16,7 @@ data:
   affiliations: {bjlrtrb: {rank: 3, office: Truce-Rider}}
   gender: male
   species: humanflk
-  born: "686.331"
+  born: "606.331"
   died: null
   height: 5' 6"
   weight: 131 lbs

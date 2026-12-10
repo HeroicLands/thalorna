@@ -17,7 +17,7 @@ data:
   socialTies: {being-shiyawlesh: patron, being-shiyawliq: friend}
   gender: male
   species: humanflk
-  born: "701.75"
+  born: "621.75"
   died: null
   height: 5' 7"
   weight: 138 lbs

@@ -15,7 +15,7 @@ data:
   affiliations: {besikar: {rank: 4, office: [Elder, First of the Council]}}
   gender: male
   species: humanflk
-  born: "658.249"
+  born: "578.249"
   died: null
   packFolder: midhaliontaruzel
 ---

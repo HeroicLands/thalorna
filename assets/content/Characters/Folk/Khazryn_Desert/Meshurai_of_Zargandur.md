@@ -16,7 +16,7 @@ data:
   affiliations: {hsezargandur: {rank: 2, office: Captain of the Retinue}, khzrncnfdrtn: {rank: 2}}
   gender: male
   species: humanflk
-  born: "681.087"
+  born: "601.087"
   died: null
   height: 5' 10"
   weight: 184 lbs

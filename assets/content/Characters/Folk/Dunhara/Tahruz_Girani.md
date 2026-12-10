@@ -17,7 +17,7 @@ data:
   socialTies: {being-venradzrdn: friend}
   gender: male
   species: humanflk
-  born: "650.300"
+  born: "570.300"
   died: null
   height: 6' 1"
   weight: 166 lbs

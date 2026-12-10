@@ -14,7 +14,7 @@ data:
   affiliations: {vylrnmltry: {office: Dukran}}
   gender: male
   species: humanflk
-  born: 662.211
+  born: 582.211
   packFolder: midhalionvylaria
 ---
 

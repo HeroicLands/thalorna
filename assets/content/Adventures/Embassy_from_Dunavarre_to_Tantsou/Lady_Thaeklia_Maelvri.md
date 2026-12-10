@@ -20,7 +20,7 @@ data:
     being-kadylemcudavel: acquaintance
   gender: female
   species: humanflk
-  born: "690.33"
+  born: "610.33"
   died: null
   height: 5' 6"
   weight: 128 lbs

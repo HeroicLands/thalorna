@@ -16,7 +16,7 @@ data:
   affiliations: {twilighths: {rank: 2}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "676.10"
+  born: "596.10"
   height: 5' 9"
   weight: 145 lbs
   frame: light

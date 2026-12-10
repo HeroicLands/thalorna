@@ -17,7 +17,7 @@ data:
   socialTies: {being-ithovalimarth: acquaintance, being-luathenvaeluk: acquaintance}
   gender: female
   species: humanflk
-  born: "672.250"
+  born: "592.250"
   died: null
   height: 5' 5"
   weight: 117 lbs

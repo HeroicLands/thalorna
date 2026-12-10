@@ -16,7 +16,7 @@ data:
   affiliations: {hseashkarad: {rank: 2, office: Factor of the House}, khzrncnfdrtn: {rank: 2}}
   gender: female
   species: humanflk
-  born: "672.009"
+  born: "592.009"
   died: null
   height: 5' 0"
   weight: 157 lbs

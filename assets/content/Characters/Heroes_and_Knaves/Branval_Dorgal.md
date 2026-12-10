@@ -21,7 +21,7 @@ data:
     being-dornsyndlr: friend
   gender: male
   species: humanflk
-  born: 686.77
+  born: 606.77
   height: 6' 1"
   weight: 181 lbs
   frame: medium

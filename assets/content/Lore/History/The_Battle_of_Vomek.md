@@ -8,7 +8,7 @@ tags: [history]
 data:
   packFolder: settinglore
   events:
-    - when: ~312
+    - when: ~232
       kind: battle
       depth: region
       sources: [place-wemaq, lore-hndrdbnnrs, lore-celestialroad, lore-swdsclndr]

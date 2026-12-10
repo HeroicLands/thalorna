@@ -8,7 +8,7 @@ tags: [history]
 data:
   packFolder: provenzia
   events:
-    - when: ~556
+    - when: ~476
       kind: battle
       depth: region
       sources: [place-bldfldmalnebris, place-talothe, place-tarvenirgn, place-durvalis]

@@ -17,7 +17,7 @@ data:
   socialTies: {being-arislkrsvr: friend, being-zalrnlyskl: friend}
   gender: female
   species: humanflk
-  born: 691.81
+  born: 611.81
   height: 6' 1"
   weight: 174 lbs
   frame: medium

@@ -16,7 +16,7 @@ data:
   affiliations: {vyalendra2: {rank: 3}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: 694.246
+  born: 614.246
   height: 5' 9"
   weight: 147 lbs
   frame: light

@@ -26,7 +26,7 @@ data:
     affiliation-varkalenis: nemesis
   gender: male
   species: humanflk
-  born: "668.140"
+  born: "588.140"
   died: null
   height: 5' 10"
   weight: 196 lbs

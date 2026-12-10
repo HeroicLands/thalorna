@@ -22,7 +22,7 @@ data:
     being-ardmsvlthmn: acquaintance
   gender: male
   species: humanflk
-  born: "665.77"
+  born: "585.77"
   died: null
   height: 5' 11"
   weight: 182 lbs

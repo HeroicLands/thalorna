@@ -17,7 +17,7 @@ data:
   socialTies: {being-taldorpardal: rival, being-dorlenkirs: acquaintance}
   gender: male
   species: humanflk
-  born: "679.320"
+  born: "599.320"
   died: null
   height: 5' 11"
   weight: 150 lbs

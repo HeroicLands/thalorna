@@ -8,7 +8,7 @@ tags: [history]
 data:
   packFolder: tarvenia
   events:
-    - when: ~709
+    - when: ~629
       kind: accession
       depth: region
       sources:

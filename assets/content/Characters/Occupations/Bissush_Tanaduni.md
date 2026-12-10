@@ -16,7 +16,7 @@ data:
   affiliations: {cnfdrtntrzlnstts: {rank: 3}, tanaduni: {rank: 2}, lizelas: {rank: 1}}
   gender: male
   species: humanflk
-  born: 686.69
+  born: 606.69
   height: 5' 10"
   weight: 165 lbs
   frame: medium

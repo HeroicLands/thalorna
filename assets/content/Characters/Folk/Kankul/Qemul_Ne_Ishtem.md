@@ -16,7 +16,7 @@ data:
   affiliations: {kankul: {rank: 6, office: Kulmah}}
   gender: male
   species: humanflk
-  born: "668.120"
+  born: "588.120"
   died: null
   height: 5' 6"
   weight: 118 lbs

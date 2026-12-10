@@ -16,7 +16,7 @@ data:
   affiliations: {athenikos: {rank: 4}, sacredforge: {rank: 1}}
   gender: female
   species: humanflk
-  born: 696.39
+  born: 616.39
   height: 6' 1"
   weight: 172 lbs
   frame: medium

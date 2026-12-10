@@ -16,7 +16,7 @@ data:
   affiliations: {ixbaltzaku: {rank: 3, office: Ne'kalmah}}
   gender: male
   species: humanflk
-  born: "672.301"
+  born: "592.301"
   died: null
   height: 5' 9"
   weight: 158 lbs

@@ -10,8 +10,8 @@ data:
   packFolder: nordlands
   events:
     - id: acclamations
-      when: 260
-      until: 285
+      when: 180
+      until: 205
       kind: accession
       depth: region
       sources: [place-hringstead, skill-nordmalng, place-ankrscntnnt, place-vrystwald]
@@ -30,7 +30,7 @@ data:
             knowledge: named
       unresolved: [which of the five tings acclaimed first; every kingdom's skalds say their own]
     - id: slaughter
-      when: 287
+      when: 207
       kind: battle
       depth: region
       stated: {calendar: domseycount, text: "1 FC"}

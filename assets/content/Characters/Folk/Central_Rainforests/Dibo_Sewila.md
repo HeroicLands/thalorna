@@ -16,7 +16,7 @@ data:
   affiliations: {sewilatribe: {rank: 3, office: Kpaso}}
   gender: female
   species: humanflk
-  born: "680.12"
+  born: "600.12"
   died: null
   height: 5' 0"
   weight: 108 lbs

@@ -9,7 +9,7 @@ data:
   packFolder: vylaria
   events:
     - id: compromise
-      when: ~710
+      when: ~630
       kind: law
       depth: region
       sources: [affiliation-vylrnmltry, affiliation-vylarinmpr, place-orzara]

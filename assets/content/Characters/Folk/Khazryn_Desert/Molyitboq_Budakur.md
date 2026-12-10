@@ -16,7 +16,7 @@ data:
   affiliations: {bdkrtrb: {rank: 1, office: Surety}}
   gender: male
   species: humanflk
-  born: "705.012"
+  born: "625.012"
   died: null
   height: 4' 10"
   weight: 95 lbs

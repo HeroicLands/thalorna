@@ -17,7 +17,7 @@ data:
   socialTies: {being-nhelynvelthravel: acquaintance, being-arancelavren: patron}
   gender: male
   species: humanflk
-  born: "684.122"
+  born: "604.122"
   died: null
   height: 5' 8"
   weight: 146 lbs

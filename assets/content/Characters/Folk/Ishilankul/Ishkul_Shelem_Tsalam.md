@@ -16,7 +16,7 @@ data:
   affiliations: {itzanpnthn: {rank: 3, office: [Ch'alish, Master of Initiates]}}
   gender: male
   species: humanflk
-  born: "663.240"
+  born: "583.240"
   died: null
   height: 5' 4"
   weight: 140 lbs

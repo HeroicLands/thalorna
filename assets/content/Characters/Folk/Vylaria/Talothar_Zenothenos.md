@@ -20,7 +20,7 @@ data:
     being-nebralenelth: acquaintance
   gender: male
   species: humanflk
-  born: "676.232"
+  born: "596.232"
   died: null
   height: 5' 10"
   weight: 186 lbs

@@ -10,7 +10,7 @@ data:
   packFolder: dunhara
   events:
     - id: salt
-      when: ~575
+      when: ~495
       kind: council
       depth: region
       sources: [affiliation-wrrscrcldnhrtrbs, place-stoneofranaz]
@@ -34,7 +34,7 @@ data:
           agrees: full
       unresolved: [what became of the vassal tribe when the Tellumi cities fell in the Breaking]
     - id: well
-      when: ~665
+      when: ~585
       kind: council
       depth: region
       sources: [affiliation-wrrscrcldnhrtrbs, place-stoneofranaz, affiliation-dunhartrbs]

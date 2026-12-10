@@ -19,7 +19,7 @@ data:
     genzetgarau: {rank: 3, office: Gar-Au}
   gender: female
   species: humanflk
-  born: "673.350"
+  born: "593.350"
   died: null
   height: 5' 7"
   weight: 141 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {bhumipal: {rank: 5}, vrnkpnthn: {rank: 3}, svapnasarisameja: {rank: 3}}
   gender: male
   species: humanflk
-  born: 666.244
+  born: 586.244
   height: 5' 8"
   weight: 139 lbs
   frame: light

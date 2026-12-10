@@ -18,7 +18,7 @@ data:
     tghsvrnksrr: {rank: 3, office: War Captain}
   gender: male
   species: humanflk
-  born: "683.155"
+  born: "603.155"
   died: null
   height: 5' 6"
   weight: 148 lbs

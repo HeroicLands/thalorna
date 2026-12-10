@@ -10,7 +10,7 @@ data:
   packFolder: nordlands
   events:
     - id: hiring
-      when: ~550
+      when: ~470
       kind: contact
       depth: region
       stated: {calendar: domseycount, text: "264 HF"}
@@ -33,7 +33,7 @@ data:
       unresolved:
         - which Orzas first paid a Nordmen captain, which the north never asked and the empire's chroniclers date differently
     - id: signing
-      when: ~560
+      when: ~480
       kind: charter
       depth: region
       stated: {calendar: domseycount, text: "274 HF"}

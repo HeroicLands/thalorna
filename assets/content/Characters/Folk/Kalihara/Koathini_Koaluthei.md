@@ -17,7 +17,7 @@ data:
   socialTies: {being-luoritheiluak: acquaintance}
   gender: female
   species: humanflk
-  born: "678.220"
+  born: "598.220"
   died: null
   height: 5' 5"
   weight: 134 lbs

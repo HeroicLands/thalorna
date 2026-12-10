@@ -17,8 +17,8 @@ data:
   socialTies: {being-azatodmzns: rival}
   gender: female
   species: humanflk
-  born: "652.040"
-  died: "704.090"
+  born: "572.040"
+  died: "624.090"
   height: 5' 8"
   weight: 160 lbs
   frame: medium

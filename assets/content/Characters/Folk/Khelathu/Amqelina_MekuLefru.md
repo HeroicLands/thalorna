@@ -16,7 +16,7 @@ data:
   affiliations: {lutuznera: {rank: 3}, genzetuznera: {rank: 1, office: Thaz'Lekhau}}
   gender: female
   species: humanflk
-  born: "657.060"
+  born: "577.060"
   died: null
   height: 5' 3"
   weight: 132 lbs

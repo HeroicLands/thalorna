@@ -17,7 +17,7 @@ data:
   socialTies: {being-naometheinariv: friend, being-veithunaimaet: acquaintance}
   gender: male
   species: humanflk
-  born: "654.130"
+  born: "574.130"
   died: null
   height: 5' 7"
   weight: 142 lbs

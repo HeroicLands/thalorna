@@ -15,7 +15,7 @@ data:
   affiliations: {"tevran": {"rank": 4, "office": "Tevraks"}}
   gender: male
   species: humanflk
-  born: "658.226"
+  born: "578.226"
   died: null
   packFolder: midhalionvylaria
 ---

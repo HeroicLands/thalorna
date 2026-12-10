@@ -20,7 +20,7 @@ data:
     being-elfrunthrnl: acquaintance
   gender: male
   species: humanflk
-  born: "659.120"
+  born: "579.120"
   died: null
   height: 5' 7"
   weight: 150 lbs

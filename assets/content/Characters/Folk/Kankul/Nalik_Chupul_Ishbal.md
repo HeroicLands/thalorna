@@ -16,7 +16,7 @@ data:
   affiliations: {pikultzumaq: {rank: 4, office: [Owl-Spoken, Speaker for the Owl]}}
   gender: female
   species: humanflk
-  born: "671.190"
+  born: "591.190"
   died: null
   height: 5' 4"
   weight: 147 lbs

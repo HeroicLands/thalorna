@@ -18,7 +18,7 @@ data:
     xilanixlan: {rank: 3, office: [Ch'alish, Keeper of the Traveler Rolls]}
   gender: female
   species: humanflk
-  born: "667.123"
+  born: "587.123"
   died: null
   height: 5' 4"
   weight: 145 lbs

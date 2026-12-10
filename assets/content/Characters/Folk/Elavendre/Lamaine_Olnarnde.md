@@ -17,7 +17,7 @@ data:
   socialTies: {being-naldorkardet: rival}
   gender: female
   species: humanflk
-  born: "662.200"
+  born: "582.200"
   died: null
   height: 5' 6"
   weight: 128 lbs

@@ -17,7 +17,7 @@ data:
   socialTies: {being-nerisekvlrn: acquaintance, being-halvrasenvl: acquaintance}
   gender: male
   species: humanflk
-  born: "666.180"
+  born: "586.180"
   died: null
   height: 5' 8"
   weight: 150 lbs

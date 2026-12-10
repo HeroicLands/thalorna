@@ -16,7 +16,7 @@ data:
   affiliations: {wenelatribe: {rank: 3, office: Kpaso}}
   gender: female
   species: humanflk
-  born: "672.150"
+  born: "592.150"
   died: null
   height: 4' 8"
   weight: 98 lbs

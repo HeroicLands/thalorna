@@ -16,7 +16,7 @@ data:
   affiliations: {korinthea: {rank: 4}, brazemas: {rank: 1}}
   gender: female
   species: humanflk
-  born: 698.94
+  born: 618.94
   height: 5' 8"
   weight: 139 lbs
   frame: light

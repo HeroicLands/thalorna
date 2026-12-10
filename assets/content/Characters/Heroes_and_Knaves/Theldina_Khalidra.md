@@ -17,7 +17,7 @@ data:
   affiliations: {thetamzir: {rank: 2}, theradon: {rank: 4}}
   gender: female
   species: humanflk
-  born: "693.300"
+  born: "613.300"
   height: 5' 8"
   weight: 138 lbs
   frame: light

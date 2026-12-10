@@ -17,7 +17,7 @@ data:
   socialTies: {being-loristaravel: acquaintance, being-arancelavren: patron}
   gender: male
   species: humanflk
-  born: "693.75"
+  born: "613.75"
   died: null
   height: 5' 7"
   weight: 132 lbs

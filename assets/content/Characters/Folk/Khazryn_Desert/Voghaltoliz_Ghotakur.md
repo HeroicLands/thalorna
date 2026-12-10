@@ -16,7 +16,7 @@ data:
   affiliations: {ghtkrtrb: {rank: 3, office: Wall-Sworn}}
   gender: male
   species: humanflk
-  born: "689.248"
+  born: "609.248"
   died: null
   height: 5' 11"
   weight: 147 lbs

@@ -20,7 +20,7 @@ data:
     affiliation-velvethand: rival
   gender: female
   species: humanflk
-  born: "667.190"
+  born: "587.190"
   died: null
   height: 5' 6"
   weight: 130 lbs

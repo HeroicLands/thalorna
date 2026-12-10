@@ -17,7 +17,7 @@ data:
   socialTies: {being-naeluvaothein: acquaintance}
   gender: male
   species: humanflk
-  born: "657.180"
+  born: "577.180"
   died: null
   height: 5' 8"
   weight: 148 lbs

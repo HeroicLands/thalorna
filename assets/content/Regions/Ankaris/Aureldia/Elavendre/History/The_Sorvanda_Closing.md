@@ -9,7 +9,7 @@ data:
   culture: elavendriclt
   packFolder: elavendre
   events:
-    - when: ~320
+    - when: ~240
       kind: law
       depth: region
       sources:

@@ -16,7 +16,7 @@ data:
   affiliations: {dnrktjnpd: {rank: 5, office: Koshadyoksha}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "666.172"
+  born: "586.172"
   height: 5' 8"
   weight: 160 lbs
   frame: medium

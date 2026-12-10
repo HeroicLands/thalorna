@@ -18,7 +18,7 @@ data:
     khzrncnfdrtn: {rank: 5}
   gender: female
   species: humanflk
-  born: "639.097"
+  born: "559.097"
   died: null
   height: 5' 0"
   weight: 111 lbs

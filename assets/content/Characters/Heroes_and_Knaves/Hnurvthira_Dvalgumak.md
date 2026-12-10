@@ -16,7 +16,7 @@ data:
   affiliations: {kingdmnrgd: {rank: 3}, motefnir: {rank: 1}}
   gender: female
   species: humanflk
-  born: 690.83
+  born: 610.83
   height: 5' 6"
   weight: 128 lbs
   frame: light

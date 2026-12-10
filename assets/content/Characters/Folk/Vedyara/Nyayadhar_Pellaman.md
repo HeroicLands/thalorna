@@ -16,7 +16,7 @@ data:
   affiliations: {bharyastan: {rank: 4, office: Dandanayeka}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "667.302"
+  born: "587.302"
   height: 5' 10"
   weight: 168 lbs
   frame: medium

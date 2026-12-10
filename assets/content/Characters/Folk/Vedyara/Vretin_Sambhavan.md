@@ -16,7 +16,7 @@ data:
   affiliations: {vrnkpnthn: {rank: 2, office: Vreta-Holder}}
   gender: male
   species: humanflk
-  born: "681.313"
+  born: "601.313"
   height: 5' 9"
   weight: 181 lbs
   frame: heavy

@@ -17,7 +17,7 @@ data:
   socialTies: {being-draskmilglrv: patron}
   gender: male
   species: humanflk
-  born: "684.100"
+  born: "604.100"
   died: null
   height: 5' 10"
   weight: 180 lbs

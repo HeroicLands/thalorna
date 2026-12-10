@@ -10,8 +10,8 @@ data:
   packFolder: nordlands
   events:
     - id: horde
-      when: 604
-      until: 614
+      when: 524
+      until: 534
       kind: war
       depth: region
       stated: {calendar: domseycount, text: "318 BG"}
@@ -39,7 +39,7 @@ data:
       unresolved:
         - what the Sha wanted, since a Grukar horde that takes nothing it can hold is a horde with a reason the watch never learned
     - id: dvulgvangur
-      when: 613
+      when: 533
       kind: battle
       depth: region
       stated: {calendar: domseycount, text: "327 BG"}

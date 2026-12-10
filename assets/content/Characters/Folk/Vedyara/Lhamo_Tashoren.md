@@ -16,7 +16,7 @@ data:
   affiliations: {osketguides: {rank: 3, office: Hearth-warden}}
   gender: female
   species: humanflk
-  born: "663.115"
+  born: "583.115"
   height: 5' 3"
   weight: 120 lbs
   frame: medium

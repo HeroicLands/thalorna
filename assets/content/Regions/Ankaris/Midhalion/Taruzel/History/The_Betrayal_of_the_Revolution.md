@@ -10,7 +10,7 @@ data:
   packFolder: taruzel
   events:
     - id: charter
-      when: ~709
+      when: ~629
       kind: charter
       depth: region
       sources:
@@ -59,7 +59,7 @@ data:
             Four things were promised and a purse of silver was paid, and the guilds keep the difference.
           agrees: full
     - id: outlawry
-      when: ~710
+      when: ~630
       kind: law
       depth: region
       sources:

@@ -26,7 +26,7 @@ data:
     affiliation-varkalenis: rival
   gender: male
   species: humanflk
-  born: "656.31"
+  born: "576.31"
   died: null
   height: 5' 6"
   weight: 140 lbs

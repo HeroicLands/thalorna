@@ -16,7 +16,7 @@ data:
   affiliations: {kostaros2: {rank: 4}, pozeras: {rank: 1}}
   gender: male
   species: humanflk
-  born: 694.45
+  born: 614.45
   height: 6' 2"
   weight: 183 lbs
   frame: medium

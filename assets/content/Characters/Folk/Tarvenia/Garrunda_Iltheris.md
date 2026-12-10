@@ -17,7 +17,7 @@ data:
   socialTies: {being-nizelaorthem: friend}
   gender: female
   species: humanflk
-  born: "677.260"
+  born: "597.260"
   died: null
   height: 5' 5"
   weight: 138 lbs

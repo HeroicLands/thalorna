@@ -17,7 +17,7 @@ data:
   socialTies: {being-tharozozurg: patron}
   gender: male
   species: humanflk
-  born: "676.140"
+  born: "596.140"
   died: null
   height: 5' 7"
   weight: 140 lbs

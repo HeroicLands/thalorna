@@ -21,7 +21,7 @@ data:
     being-trzmsbrkrts: nemesis
   gender: female
   species: humanflk
-  born: "653.211"
+  born: "573.211"
   died: null
   height: 5' 6"
   weight: 128 lbs

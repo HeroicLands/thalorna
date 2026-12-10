@@ -16,7 +16,7 @@ data:
   affiliations: {teyumi: {rank: 3, office: lumamota}}
   gender: male
   species: humanflk
-  born: "664.200"
+  born: "584.200"
   died: null
   height: 5' 5"
   weight: 131 lbs

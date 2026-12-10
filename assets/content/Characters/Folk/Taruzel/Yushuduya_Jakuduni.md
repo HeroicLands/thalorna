@@ -20,7 +20,7 @@ data:
     being-dnshkmn: acquaintance
   gender: female
   species: humanflk
-  born: "661.031"
+  born: "581.031"
   died: null
   height: 5' 7"
   weight: 116 lbs

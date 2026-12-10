@@ -16,7 +16,7 @@ data:
   affiliations: {kskrtrb: {rank: 3, office: [Eldest, Elder]}}
   gender: female
   species: humanflk
-  born: "646.032"
+  born: "566.032"
   died: null
   height: 5' 7"
   weight: 123 lbs

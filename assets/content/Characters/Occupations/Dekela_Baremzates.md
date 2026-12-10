@@ -16,7 +16,7 @@ data:
   affiliations: {vylarinmpr: {rank: 3}, sacredforge: {rank: 1}}
   gender: female
   species: humanflk
-  born: 692.45
+  born: 612.45
   height: 5' 11"
   weight: 163 lbs
   frame: medium

@@ -16,7 +16,7 @@ data:
   affiliations: {kankul: {rank: 6, office: Ts'enilbal}}
   gender: male
   species: humanflk
-  born: "686.150"
+  born: "606.150"
   died: null
   height: 5' 4"
   weight: 155 lbs

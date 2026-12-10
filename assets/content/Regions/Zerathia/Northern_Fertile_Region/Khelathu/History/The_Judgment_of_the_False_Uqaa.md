@@ -9,8 +9,8 @@ data:
   culture: khelathiclt
   packFolder: regkhhist
   events:
-    - when: 268
-      stated: {calendar: khelathclndr, text: "2378 PT"}
+    - when: 188
+      stated: {calendar: khelathclndr, text: "2298 PT"}
       kind: fall
       depth: region
       sources:

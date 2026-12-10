@@ -16,7 +16,7 @@ data:
   affiliations: {kpalulatribe: {rank: 1, office: Leader of the Spotted Guard}}
   gender: male
   species: humanflk
-  born: "692.20"
+  born: "612.20"
   died: null
   height: 5' 8"
   weight: 152 lbs

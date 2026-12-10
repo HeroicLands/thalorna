@@ -20,7 +20,7 @@ data:
     being-chzltolmrs: dependent
   gender: male
   species: humanflk
-  born: "670.210"
+  born: "590.210"
   died: null
   height: 5' 11"
   weight: 176 lbs

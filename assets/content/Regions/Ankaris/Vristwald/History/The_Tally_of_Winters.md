@@ -22,18 +22,18 @@ data:
     - {shortcode: beforekin, name: Before the Kindreds, abbreviation: BK, marker: VBK, start: null}
     - {shortcode: takingwd, name: The Taking of the Wood, abbreviation: TW, marker: VTW, start: 1}
     - {shortcode: moundcent, name: The Mound Centuries, abbreviation: MC, marker: VMC, start: 151}
-    - {shortcode: legionrd, name: The Legions' Road, abbreviation: LR, marker: VLR, start: 1370}
+    - {shortcode: legionrd, name: The Legions' Road, abbreviation: LR, marker: VLR, start: 1290}
     - shortcode: southraid
       name: The Southern Raiding
       abbreviation: SR
       marker: VSR
-      start: 1590
-    - {shortcode: thrallriv, name: The Thrall Rivers, abbreviation: TR, marker: VTR, start: 1910}
+      start: 1510
+    - {shortcode: thrallriv, name: The Thrall Rivers, abbreviation: TR, marker: VTR, start: 1830}
     - shortcode: hrindposts
       name: The Posts at Hrindstead
       abbreviation: PH
       marker: VPH
-      start: 1958
+      start: 1878
   formats: {std: "D MMMM [yearInEra] GGG"}
   packFolder: vrystwald
 ---

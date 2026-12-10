@@ -17,7 +17,7 @@ data:
   socialTies: {being-kavalannlpfrd: friend, being-darakhtnvgrz: rival}
   gender: female
   species: flkkhazar
-  born: "380.140"
+  born: "300.140"
   died: null
   height: 4' 7"
   weight: 145 lbs

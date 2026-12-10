@@ -17,7 +17,7 @@ data:
   socialTies: {being-khorsadvahur: acquaintance}
   gender: male
   species: humanflk
-  born: "661.100"
+  born: "581.100"
   died: null
   height: 5' 5"
   weight: 122 lbs

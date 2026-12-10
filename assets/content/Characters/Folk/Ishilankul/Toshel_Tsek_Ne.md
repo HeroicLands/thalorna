@@ -16,7 +16,7 @@ data:
   affiliations: {xilanixlan: {rank: 3, office: [Ch'alish Ish'lan, Reckoner of Distances]}}
   gender: male
   species: humanflk
-  born: "658.090"
+  born: "578.090"
   died: null
   height: 5' 7"
   weight: 155 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {shikhalaya: {rank: 4, office: [Samonta, Senapavi]}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "669.228"
+  born: "589.228"
   height: 5' 5"
   weight: 165 lbs
   frame: heavy

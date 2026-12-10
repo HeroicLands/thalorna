@@ -16,7 +16,7 @@ data:
   affiliations: {itsanihierarchy: {rank: 0}}
   gender: female
   species: humanflk
-  born: "684.120"
+  born: "604.120"
   died: null
   height: 5' 1"
   weight: 98 lbs

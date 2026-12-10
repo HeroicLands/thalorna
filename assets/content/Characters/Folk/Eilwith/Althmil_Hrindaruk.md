@@ -17,7 +17,7 @@ data:
   socialTies: {being-ulthorvhrnd: patron, being-gnarthrvdvlg: friend, being-draskmilglrv: rival}
   gender: male
   species: humanflk
-  born: "688.60"
+  born: "608.60"
   died: null
   height: 6' 3"
   weight: 210 lbs

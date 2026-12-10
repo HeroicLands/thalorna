@@ -16,7 +16,7 @@ data:
   affiliations: {tzenultqan: {rank: 4, office: Presiding Ch'alish Tq'an}}
   gender: male
   species: humanflk
-  born: "651.012"
+  born: "571.012"
   died: null
   height: 5' 8"
   weight: 150 lbs

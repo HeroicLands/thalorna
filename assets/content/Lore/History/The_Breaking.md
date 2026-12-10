@@ -9,8 +9,8 @@ data:
   packFolder: settinglore
   events:
     - id: war
-      when: ~619
-      until: ~630
+      when: ~539
+      until: ~550
       kind: war
       depth: region
       sources:

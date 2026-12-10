@@ -16,7 +16,7 @@ data:
   affiliations: {pikultzumaq: {rank: 4, office: [Owl-Spoken, Namer of the Lost]}}
   gender: male
   species: humanflk
-  born: "658.077"
+  born: "578.077"
   died: null
   height: 5' 7"
   weight: 150 lbs

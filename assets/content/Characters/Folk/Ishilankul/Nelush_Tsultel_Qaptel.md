@@ -18,7 +18,7 @@ data:
     itsanihierarchy: {rank: 4, office: First Severer}
   gender: male
   species: humanflk
-  born: "658.222"
+  born: "578.222"
   died: null
   height: 5' 7"
   weight: 140 lbs

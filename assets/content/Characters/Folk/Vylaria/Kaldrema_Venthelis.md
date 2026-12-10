@@ -17,7 +17,7 @@ data:
   socialTies: {being-erythnslnds: friend}
   gender: female
   species: humanflk
-  born: "671.81"
+  born: "591.81"
   died: null
   height: 5' 4"
   weight: 158 lbs

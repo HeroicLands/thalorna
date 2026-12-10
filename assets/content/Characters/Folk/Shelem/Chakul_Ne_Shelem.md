@@ -18,7 +18,7 @@ data:
     xelem: {rank: 6, office: Ts'omeshmah}
   gender: male
   species: humanflk
-  born: "667.019"
+  born: "587.019"
   died: null
   height: 5' 3"
   weight: 135 lbs

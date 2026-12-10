@@ -16,7 +16,7 @@ data:
   affiliations: {kpalulatribe: {rank: 3, office: Kpaso}}
   gender: male
   species: humanflk
-  born: "655.88"
+  born: "575.88"
   died: null
   height: 5' 10"
   weight: 146 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {ataros: {rank: 3, office: Delkoshekh}, tribestrzd: {rank: 1}}
   gender: male
   species: humanflk
-  born: "677.030"
+  born: "597.030"
   died: null
   height: 5' 9"
   weight: 154 lbs

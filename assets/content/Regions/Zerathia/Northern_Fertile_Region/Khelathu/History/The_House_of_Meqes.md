@@ -10,7 +10,7 @@ data:
   culture: khelathiclt
   events:
     - id: garnul
-      when: ~555
+      when: ~475
       kind: charter
       depth: region
       sources: [lore-garauu, affiliation-garnul]
@@ -20,7 +20,7 @@ data:
       where: {locus: [place-aukhelathrgq]}
       who: [{ref: affiliation-zumeku, role: actor}, {ref: affiliation-garnul, role: founder}]
     - id: garmelnu
-      when: ~615
+      when: ~535
       kind: charter
       depth: region
       sources: [lore-garauu, affiliation-garmelnu, lore-bethuasep]
@@ -30,8 +30,8 @@ data:
       where: {locus: [place-aukhelathrgq]}
       who: [{ref: affiliation-zumeku, role: actor}, {ref: affiliation-garmelnu, role: founder}]
     - id: meqesxvi
-      when: 709
-      stated: {calendar: khelathclndr, text: "2819 HM"}
+      when: 629
+      stated: {calendar: khelathclndr, text: "2739 HM"}
       kind: accession
       depth: region
       sources: [lore-garauu, being-garaumeqesxv, affiliation-zumeku]

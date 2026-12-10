@@ -9,8 +9,8 @@ data:
   culture: khelathiclt
   packFolder: regkhhist
   events:
-    - when: 395
-      stated: {calendar: khelathclndr, text: "2505 PT"}
+    - when: 315
+      stated: {calendar: khelathclndr, text: "2425 PT"}
       kind: dissolution
       depth: region
       sources: [affiliation-empireakhlth, affiliation-vylarinmpr, place-khelagaselat, lore-garauu]

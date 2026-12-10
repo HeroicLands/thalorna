@@ -23,7 +23,7 @@ data:
     being-irivaelluakov: friend
   gender: female
   species: humanflk
-  born: "668.200"
+  born: "588.200"
   died: null
   height: 5' 4"
   weight: 125 lbs

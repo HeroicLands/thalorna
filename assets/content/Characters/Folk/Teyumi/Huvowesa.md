@@ -16,7 +16,7 @@ data:
   affiliations: {teyumi: {rank: 2, office: matsauyo}}
   gender: male
   species: humanflk
-  born: "649.330"
+  born: "569.330"
   died: null
   height: 5' 6"
   weight: 151 lbs

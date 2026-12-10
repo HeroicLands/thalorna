@@ -16,7 +16,7 @@ data:
   affiliations: {puqilchaqun: {rank: 3, office: Lightning-Marked}}
   gender: female
   species: humanflk
-  born: "662.008"
+  born: "582.008"
   died: null
   height: 5' 4"
   weight: 151 lbs

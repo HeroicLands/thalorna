@@ -17,7 +17,7 @@ data:
   socialTies: {being-ilseviletirv: dependent, affiliation-groveconcl: friend}
   gender: female
   species: humanflk
-  born: "662.300"
+  born: "582.300"
   died: null
   height: 5' 8"
   weight: 135 lbs

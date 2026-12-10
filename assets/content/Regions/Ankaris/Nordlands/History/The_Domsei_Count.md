@@ -7,7 +7,7 @@ description: "How the Nordlands reckon years: counted from the first sitting of 
 tags: [reference, calendar, nordlands]
 data:
   culture: nordheimnclt
-  epoch: "287.1"
+  epoch: "207.1"
   months:
     - {name: Somarmál, abbreviation: Sum, days: 122}
     - {name: Midsomar, abbreviation: Mid, days: 91}

@@ -17,7 +17,7 @@ data:
   socialTies: {being-unturovokilpnt: friend, being-kelkasivotlknt: acquaintance}
   gender: female
   species: flksenali
-  born: "102.60"
+  born: "22.60"
   died: null
   height: 5' 11"
   weight: 125 lbs

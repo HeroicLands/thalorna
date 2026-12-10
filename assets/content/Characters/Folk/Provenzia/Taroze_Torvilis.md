@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmprvnz: {rank: 2}, sacredforge: {rank: 2}}
   gender: male
   species: humanflk
-  born: "664.30"
+  born: "584.30"
   died: null
   height: 5' 9"
   weight: 176 lbs

@@ -10,7 +10,7 @@ data:
   packFolder: kalihara
   events:
     - id: quickening
-      when: ~645
+      when: ~565
       kind: loss
       depth: region
       sources: [affiliation-tharivaan, lore-sarisul, affiliation-kalihara]
@@ -27,7 +27,7 @@ data:
           withholds: the count itself
       unresolved: [why the Rites quicken in these generations and not before]
     - id: firstwind
-      when: ~658
+      when: ~578
       kind: loss
       depth: region
       sources: [place-windstones, place-klhrring, affiliation-tharivaan]
@@ -40,7 +40,7 @@ data:
       unresolved:
         - whether the stone worked badly before it went white, since no one it answered has spoken of it
     - id: secondwind
-      when: ~677
+      when: ~597
       kind: loss
       depth: region
       sources: [place-windstones, place-klhrring]
@@ -52,7 +52,7 @@ data:
       accounts: []
       unresolved: []
     - id: thirdwind
-      when: ~691
+      when: ~611
       kind: loss
       depth: region
       sources: [place-windstones, being-theimanukuom, place-kuomethei]
@@ -69,7 +69,7 @@ data:
       accounts: []
       unresolved: []
     - id: keeper
-      when: ~694
+      when: ~614
       kind: council
       depth: region
       sources: [affiliation-keepershouse, being-theimanukuom, place-kuomethei]
@@ -85,7 +85,7 @@ data:
           withholds: the count itself
       unresolved: []
     - id: narivothei
-      when: ~700
+      when: ~620
       kind: loss
       depth: region
       sources: [place-narivothei, being-naometheinariv, lore-sarisul]

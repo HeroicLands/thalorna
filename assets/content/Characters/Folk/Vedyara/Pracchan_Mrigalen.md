@@ -16,7 +16,7 @@ data:
   affiliations: {chayavreta: {rank: 2, office: Preparer}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "689.214"
+  born: "609.214"
   height: 5' 5"
   weight: 128 lbs
   frame: medium

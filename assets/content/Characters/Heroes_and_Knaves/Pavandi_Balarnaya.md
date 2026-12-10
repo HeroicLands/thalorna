@@ -16,7 +16,7 @@ data:
   affiliations: {rajeprjnpd: {rank: 3}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: 693.278
+  born: 613.278
   height: 5' 8"
   weight: 152 lbs
   frame: light

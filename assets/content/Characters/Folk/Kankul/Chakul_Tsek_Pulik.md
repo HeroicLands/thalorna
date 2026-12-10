@@ -16,7 +16,7 @@ data:
   affiliations: {pikultzumaq: {rank: 4, office: [Owl-Spoken, Reckoner of Failed Passages]}}
   gender: female
   species: humanflk
-  born: "667.222"
+  born: "587.222"
   died: null
   height: 5' 1"
   weight: 108 lbs

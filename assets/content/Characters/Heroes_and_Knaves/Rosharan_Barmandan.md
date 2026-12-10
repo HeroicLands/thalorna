@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmmrdd: {rank: 3}, zurathra: {rank: 1}}
   gender: female
   species: humanflk
-  born: 685.158
+  born: 605.158
   height: 5' 11"
   weight: 171 lbs
   frame: medium

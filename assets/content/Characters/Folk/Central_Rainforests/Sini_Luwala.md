@@ -16,7 +16,7 @@ data:
   affiliations: {luwalatribe: {rank: 3, office: Kpaso}}
   gender: male
   species: humanflk
-  born: "658.200"
+  born: "578.200"
   died: null
   height: 5' 10"
   weight: 158 lbs

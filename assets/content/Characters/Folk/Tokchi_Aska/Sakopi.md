@@ -16,7 +16,7 @@ data:
   affiliations: {tokchiaska: {rank: 3, office: Sakko Hapilo}}
   gender: male
   species: humanflk
-  born: "669.130"
+  born: "589.130"
   died: null
   height: 5' 7"
   weight: 180 lbs

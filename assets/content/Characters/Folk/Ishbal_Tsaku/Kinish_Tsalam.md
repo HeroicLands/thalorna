@@ -17,7 +17,7 @@ data:
   socialTies: {being-penqalqaptl: patron}
   gender: male
   species: humanflk
-  born: "699.20"
+  born: "619.20"
   died: null
   height: 5' 4"
   weight: 128 lbs

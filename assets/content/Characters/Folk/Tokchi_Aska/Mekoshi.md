@@ -16,7 +16,7 @@ data:
   affiliations: {tokchiaska: {rank: 2}, redstncmpct: {rank: 1, office: Pipe Bearer}}
   gender: male
   species: humanflk
-  born: "683.080"
+  born: "603.080"
   died: null
   height: 5' 6"
   weight: 147 lbs

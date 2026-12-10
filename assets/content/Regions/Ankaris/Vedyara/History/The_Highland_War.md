@@ -9,7 +9,7 @@ data:
   culture: vedyariclt
   packFolder: vedyara
   events:
-    - when: ~415
+    - when: ~335
       kind: battle
       depth: region
       sources:

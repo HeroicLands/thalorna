@@ -17,7 +17,7 @@ data:
   socialTies: {being-nelmaular: patron, being-tharozoulmis: rival}
   gender: female
   species: humanflk
-  born: "673.312"
+  born: "593.312"
   died: null
   height: 5' 6"
   weight: 140 lbs

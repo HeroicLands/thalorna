@@ -16,7 +16,7 @@ data:
   affiliations: {jenchaiempr: {rank: 8}}
   gender: male
   species: humanflk
-  born: "665.090"
+  born: "585.090"
   died: null
   height: 5' 9"
   weight: 150 lbs

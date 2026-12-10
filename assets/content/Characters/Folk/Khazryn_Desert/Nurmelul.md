@@ -17,7 +17,7 @@ data:
   socialTies: {being-qeshumor: nemesis}
   gender: male
   species: humanflk
-  born: "659.011"
+  born: "579.011"
   died: null
   height: 5' 11"
   weight: 134 lbs

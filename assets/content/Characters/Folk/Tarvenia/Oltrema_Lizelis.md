@@ -17,7 +17,7 @@ data:
   socialTies: {being-eldiragarrun: patron}
   gender: female
   species: humanflk
-  born: "661.50"
+  born: "581.50"
   died: null
   height: 5' 8"
   weight: 136 lbs

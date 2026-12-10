@@ -16,7 +16,7 @@ data:
   affiliations: {stormfleet: {rank: 3, office: [Captain of the Canoe, Keeper of the Sea Levy]}}
   gender: female
   species: humanflk
-  born: "673.200"
+  born: "593.200"
   died: null
   height: 5' 3"
   weight: 118 lbs

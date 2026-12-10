@@ -16,7 +16,7 @@ data:
   affiliations: {hvarnguides: {rank: 5, office: Reach-guide}}
   gender: male
   species: humanflk
-  born: "692.41"
+  born: "612.41"
   height: 5' 7"
   weight: 146 lbs
   frame: light

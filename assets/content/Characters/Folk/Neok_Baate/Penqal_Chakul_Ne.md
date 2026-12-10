@@ -16,7 +16,7 @@ data:
   affiliations: {piqalkulqat: {rank: 3, office: Master of the Foundation}}
   gender: male
   species: humanflk
-  born: "665.030"
+  born: "585.030"
   died: null
   height: 5' 10"
   weight: 157 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {jrldmstrmvld: {rank: 3}, asguardian: {rank: 1}}
   gender: female
   species: humanflk
-  born: "689.27"
+  born: "609.27"
   height: 5' 11"
   weight: 176 lbs
   frame: heavy

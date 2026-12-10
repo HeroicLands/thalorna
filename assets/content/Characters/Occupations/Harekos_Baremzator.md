@@ -16,7 +16,7 @@ data:
   affiliations: {vylarinmpr: {rank: 3}, lizelas: {rank: 1}}
   gender: male
   species: humanflk
-  born: "662.32"
+  born: "582.32"
   height: 5' 9"
   weight: 154 lbs
   frame: medium

@@ -25,7 +25,7 @@ data:
     affiliation-sorvan: friend
   gender: male
   species: humanflk
-  born: "667.58"
+  born: "587.58"
   died: null
   height: 6' 1"
   weight: 192 lbs

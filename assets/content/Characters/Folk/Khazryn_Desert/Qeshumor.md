@@ -17,7 +17,7 @@ data:
   socialTies: {being-nurmelul: nemesis}
   gender: male
   species: humanflk
-  born: "676.190"
+  born: "596.190"
   died: null
   height: 6' 2"
   weight: 182 lbs

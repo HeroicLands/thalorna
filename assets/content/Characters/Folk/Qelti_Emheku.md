@@ -16,7 +16,7 @@ data:
   affiliations: {selatgaulegr: {rank: 3, office: Halzi'a}, empireakhlth: {rank: 3}}
   gender: "male"
   species: humanflk
-  born: "676.172"
+  born: "596.172"
   died: null
   height: 6' 6"
   weight: 238 lbs

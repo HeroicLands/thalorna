@@ -17,7 +17,7 @@ data:
   socialTies: {being-penqalneok: patron}
   gender: male
   species: humanflk
-  born: "700.130"
+  born: "620.130"
   died: null
   height: 5' 6"
   weight: 140 lbs

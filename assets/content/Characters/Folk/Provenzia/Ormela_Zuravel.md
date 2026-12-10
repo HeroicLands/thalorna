@@ -20,7 +20,7 @@ data:
   socialTies: {being-selvarezrvl: friend, being-kaldinlnvl: rival, being-avaarlzlvrn: rival}
   gender: female
   species: humanflk
-  born: "675.112"
+  born: "595.112"
   died: null
   height: 5' 9"
   weight: 150 lbs

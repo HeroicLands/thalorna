@@ -16,7 +16,7 @@ data:
   affiliations: {neokbaate: {rank: 5}}
   gender: male
   species: humanflk
-  born: "672.050"
+  born: "592.050"
   died: null
   height: 5' 6"
   weight: 150 lbs

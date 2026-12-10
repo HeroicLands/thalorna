@@ -16,7 +16,7 @@ data:
   affiliations: {gomarga: {rank: 6}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "659.194"
+  born: "579.194"
   height: 5' 10"
   weight: 168 lbs
   frame: medium

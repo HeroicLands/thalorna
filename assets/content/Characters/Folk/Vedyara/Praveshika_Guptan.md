@@ -16,7 +16,7 @@ data:
   affiliations: {twilighths: {rank: 3, office: Handler}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "673.125"
+  born: "593.125"
   height: 5' 6"
   weight: 149 lbs
   frame: heavy

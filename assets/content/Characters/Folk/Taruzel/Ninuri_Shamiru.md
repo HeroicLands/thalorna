@@ -17,7 +17,7 @@ data:
   socialTies: {being-ytlshpshtm: friend, being-tarrukeshkar: rival}
   gender: female
   species: humanflk
-  born: "687.135"
+  born: "607.135"
   died: null
   height: 5' 11"
   weight: 155 lbs

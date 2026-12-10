@@ -16,7 +16,7 @@ data:
   affiliations: {riverhouses: {rank: 2, office: Keeper of the Landing}}
   gender: female
   species: humanflk
-  born: "689.060"
+  born: "609.060"
   died: null
   height: 5' 3"
   weight: 142 lbs

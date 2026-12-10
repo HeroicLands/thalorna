@@ -17,7 +17,7 @@ data:
   socialTies: {being-haldrekvane: patron}
   gender: male
   species: humanflk
-  born: "691.180"
+  born: "611.180"
   died: null
   height: 5' 11"
   weight: 165 lbs

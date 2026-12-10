@@ -20,7 +20,7 @@ data:
     being-hiltheroltr: rival
   gender: female
   species: humanflk
-  born: "672.200"
+  born: "592.200"
   died: null
   height: 5' 6"
   weight: 132 lbs

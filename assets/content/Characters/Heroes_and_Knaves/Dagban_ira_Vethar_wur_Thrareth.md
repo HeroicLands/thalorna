@@ -16,7 +16,7 @@ data:
   affiliations: {blckpnwlvs: {rank: 1, office: Balthár}, vrystwldtrbs: {rank: 0}}
   gender: male
   species: humanflk
-  born: 686.237
+  born: 606.237
   height: 5' 8"
   weight: 153 lbs
   frame: medium

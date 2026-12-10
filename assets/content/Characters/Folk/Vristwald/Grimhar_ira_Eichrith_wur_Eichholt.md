@@ -16,7 +16,7 @@ data:
   affiliations: {vrystwldtrbs: {rank: 4}, vrystwldvlgcncl: {rank: 1, office: Harthúl}}
   gender: male
   species: humanflk
-  born: "684.90"
+  born: "604.90"
   died: null
   height: 6' 0"
   weight: 190 lbs

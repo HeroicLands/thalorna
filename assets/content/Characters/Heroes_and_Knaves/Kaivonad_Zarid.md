@@ -15,7 +15,7 @@ data:
   affiliations: {tribestrzd: {rank: 1}, ataros: {rank: 1}}
   gender: male
   species: humanflk
-  born: 670.147
+  born: 590.147
   height: 5' 4"
   weight: 112 lbs
   frame: medium

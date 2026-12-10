@@ -16,7 +16,7 @@ data:
   affiliations: {adanshreni: {rank: 4, office: Stovira}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "650.265"
+  born: "570.265"
   height: 5' 7"
   weight: 156 lbs
   frame: medium

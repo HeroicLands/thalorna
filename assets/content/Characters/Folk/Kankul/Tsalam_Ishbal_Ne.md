@@ -16,7 +16,7 @@ data:
   affiliations: {pikultzumaq: {rank: 3, office: Warder of the Returned}}
   gender: female
   species: humanflk
-  born: "674.140"
+  born: "594.140"
   died: null
   height: 5' 2"
   weight: 127 lbs

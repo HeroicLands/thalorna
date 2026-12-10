@@ -17,7 +17,7 @@ data:
   socialTies: {being-erythnslnds: friend}
   gender: male
   species: humanflk
-  born: "650.050"
+  born: "570.050"
   died: null
   height: 5' 11"
   weight: 159 lbs

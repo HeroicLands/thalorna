@@ -16,7 +16,7 @@ data:
   affiliations: {shikhalaya: {rank: 5, office: Purohata}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "652.73"
+  born: "572.73"
   height: 5' 6"
   weight: 152 lbs
   frame: medium

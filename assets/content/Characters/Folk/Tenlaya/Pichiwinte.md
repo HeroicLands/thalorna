@@ -16,7 +16,7 @@ data:
   affiliations: {tenlaya: {rank: 3, office: pichishika}}
   gender: male
   species: humanflk
-  born: "650.010"
+  born: "570.010"
   died: null
   height: 5' 5"
   weight: 130 lbs

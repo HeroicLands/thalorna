@@ -9,7 +9,7 @@ data:
   packFolder: provenzia
   events:
     - id: resumption
-      when: 688
+      when: 608
       kind: accession
       depth: region
       sources:
@@ -47,7 +47,7 @@ data:
           agrees: partly
       unresolved: [whether the writ of resumption was put to the Council of Peers]
     - id: succession
-      when: 709
+      when: 629
       kind: accession
       depth: region
       sources: [affiliation-kngdmprvnz, being-kingvelarikiii, being-kralenldrvn, place-jalnazdal]

@@ -16,7 +16,7 @@ data:
   affiliations: {xelem: {rank: 6, office: "Ish'kanmah"}}
   gender: female
   species: humanflk
-  born: "683.300"
+  born: "603.300"
   died: null
   height: 5' 3"
   weight: 130 lbs

@@ -10,8 +10,8 @@ data:
   culture: khelathiclt
   events:
     - id: qeltleru
-      when: 268
-      stated: {calendar: khelathclndr, text: "2378 PT"}
+      when: 188
+      stated: {calendar: khelathclndr, text: "2298 PT"}
       kind: accession
       depth: region
       sources: [lore-garauu, affiliation-uqaa, lore-judgfalseuq]
@@ -21,8 +21,8 @@ data:
       where: {locus: [place-greattempluqaa]}
       who: [{ref: affiliation-uqaa, role: actor}]
     - id: gulzetu
-      when: 291
-      stated: {calendar: khelathclndr, text: "2401 PT"}
+      when: 211
+      stated: {calendar: khelathclndr, text: "2321 PT"}
       kind: accession
       depth: region
       sources: [lore-garauu, affiliation-uqaa]

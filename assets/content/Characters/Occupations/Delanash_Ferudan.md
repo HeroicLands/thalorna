@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmmrdd: {rank: 4}, dunhartrbs: {rank: 3}, mizhara: {rank: 1}}
   gender: female
   species: humanflk
-  born: 679.325
+  born: 599.325
   height: 6' 3"
   weight: 262 lbs
   frame: massive

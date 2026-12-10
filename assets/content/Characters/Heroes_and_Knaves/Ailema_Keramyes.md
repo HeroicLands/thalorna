@@ -16,7 +16,7 @@ data:
   affiliations: {provinclys: {rank: 4}, lizelas: {rank: 1}, imprlscrblgld: {rank: 4}}
   gender: female
   species: humanflk
-  born: 691.102
+  born: 611.102
   height: 5' 11"
   weight: 149 lbs
   frame: light

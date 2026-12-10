@@ -16,7 +16,7 @@ data:
   affiliations: {gbelelatribe: {rank: 3, office: Kpaso}}
   gender: male
   species: humanflk
-  born: "653.77"
+  born: "573.77"
   died: null
   height: 5' 3"
   weight: 130 lbs

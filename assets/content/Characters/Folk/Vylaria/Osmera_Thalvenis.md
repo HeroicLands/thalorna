@@ -20,7 +20,7 @@ data:
     being-ilvnssrkls: acquaintance
   gender: female
   species: humanflk
-  born: "657.120"
+  born: "577.120"
   died: null
   height: 5' 4"
   weight: 140 lbs

@@ -21,7 +21,7 @@ data:
     being-thovuneireilu: acquaintance
   gender: female
   species: humanflk
-  born: "663.150"
+  born: "583.150"
   died: null
   height: 5' 5"
   weight: 136 lbs

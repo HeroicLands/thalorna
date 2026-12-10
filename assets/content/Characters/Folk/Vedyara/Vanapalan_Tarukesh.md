@@ -16,7 +16,7 @@ data:
   affiliations: {bhrvdvbhon: {rank: 4, office: Vanapalda}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "674.284"
+  born: "594.284"
   height: 5' 9"
   weight: 146 lbs
   frame: light

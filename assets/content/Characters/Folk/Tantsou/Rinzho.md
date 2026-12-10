@@ -17,7 +17,7 @@ data:
   socialTies: {being-chengzhodlwn: rival}
   gender: male
   species: humanflk
-  born: "665.302"
+  born: "585.302"
   died: null
   height: 5' 9"
   weight: 192 lbs

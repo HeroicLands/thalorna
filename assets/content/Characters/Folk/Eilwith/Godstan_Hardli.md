@@ -21,7 +21,7 @@ data:
     being-kuthwldashdn: friend
   gender: male
   species: humanflk
-  born: "670.250"
+  born: "590.250"
   died: null
   height: 6' 1"
   weight: 200 lbs

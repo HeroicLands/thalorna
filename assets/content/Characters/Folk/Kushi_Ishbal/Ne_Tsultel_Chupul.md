@@ -16,7 +16,7 @@ data:
   affiliations: {tzuqilixbal: {rank: 3, office: Master of the Platforms}}
   gender: male
   species: humanflk
-  born: "681.120"
+  born: "601.120"
   died: null
   height: 5' 7"
   weight: 155 lbs

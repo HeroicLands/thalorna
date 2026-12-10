@@ -17,7 +17,7 @@ data:
   socialTies: {being-alzemozold: patron, being-zenotholtr: rival}
   gender: male
   species: humanflk
-  born: "651.88"
+  born: "571.88"
   died: null
   height: 5' 8"
   weight: 148 lbs

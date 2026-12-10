@@ -16,7 +16,7 @@ data:
   affiliations: {tenlaya: {rank: 3, office: chekanka}}
   gender: male
   species: humanflk
-  born: "649.200"
+  born: "569.200"
   died: null
   height: 5' 7"
   weight: 153 lbs

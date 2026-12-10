@@ -16,7 +16,7 @@ data:
   affiliations: {jenchaiempr: {rank: 8, office: Emperor}}
   gender: male
   species: humanflk
-  born: "700.180"
+  born: "620.180"
   died: null
   height: 5' 8"
   weight: 132 lbs

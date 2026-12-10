@@ -8,7 +8,7 @@ tags: [history, spine]
 data:
   packFolder: settinglore
   events:
-    - when: ~520
+    - when: ~440
       kind: secession
       depth: world
       sources: [affiliation-vylarinmpr, place-ankrscntnnt]

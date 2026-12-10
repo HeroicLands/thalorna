@@ -17,7 +17,7 @@ data:
   socialTies: {being-reivanokoamn: acquaintance}
   gender: male
   species: humanflk
-  born: "667.88"
+  born: "587.88"
   died: null
   height: 5' 9"
   weight: 168 lbs

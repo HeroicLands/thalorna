@@ -15,7 +15,7 @@ data:
   affiliations: {shoalsbrthd: {rank: 2, office: "Caller"}}
   gender: male
   species: humanflk
-  born: "689.312"
+  born: "609.312"
   died: null
   packFolder: midhaliontaruzel
 ---

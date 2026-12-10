@@ -17,7 +17,7 @@ data:
   affiliations: {hwenhatoucnf: {rank: 3, office: War-Leader}}
   gender: male
   species: humanflk
-  born: "672.287"
+  born: "592.287"
   died: null
   height: 5' 9"
   weight: 186 lbs

@@ -10,7 +10,7 @@ data:
   packFolder: vylaria
   events:
     - id: burning
-      when: ~403
+      when: ~323
       kind: catastrophe
       depth: region
       sources:

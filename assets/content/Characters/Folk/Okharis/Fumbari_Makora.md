@@ -18,7 +18,7 @@ data:
     nkaruthar: {rank: 3, office: Ndumbari Zhabing}
   gender: female
   species: humanflk
-  born: "662.210"
+  born: "582.210"
   died: null
   height: 5' 5"
   weight: 150 lbs

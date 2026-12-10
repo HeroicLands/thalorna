@@ -17,7 +17,7 @@ data:
   socialTies: {affiliation-repblcndrth: nemesis}
   gender: none
   species: grukarfolk
-  born: "706.100"
+  born: "626.100"
   died: null
   height: 6' 5"
   weight: 330 lbs

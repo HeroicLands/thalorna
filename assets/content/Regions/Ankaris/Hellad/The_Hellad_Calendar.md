@@ -39,9 +39,9 @@ data:
       abbreviation: HP
       marker: YHP
       start: 489
-    - {shortcode: peaceage, name: The Imperial Peace, abbreviation: HI, marker: YHI, start: 1009}
-    - {shortcode: driftage, name: The Drift, abbreviation: HR, marker: YHR, start: 1312}
-    - {shortcode: freecitiesage, name: The Free Cities, abbreviation: HC, marker: YHC, start: 1420}
+    - {shortcode: peaceage, name: The Imperial Peace, abbreviation: HI, marker: YHI, start: 929}
+    - {shortcode: driftage, name: The Drift, abbreviation: HR, marker: YHR, start: 1232}
+    - {shortcode: freecitiesage, name: The Free Cities, abbreviation: HC, marker: YHC, start: 1340}
   formats: {std: "D MMMM [yearInEra] GGG"}
   packFolder: hellad
 ---

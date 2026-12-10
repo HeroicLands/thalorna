@@ -16,7 +16,7 @@ data:
   affiliations: {cnfdrtntrzlnstts: {rank: 3}, karnavos: {rank: 1}}
   gender: female
   species: humanflk
-  born: 689.171
+  born: 609.171
   height: 6'
   weight: 170 lbs
   frame: medium

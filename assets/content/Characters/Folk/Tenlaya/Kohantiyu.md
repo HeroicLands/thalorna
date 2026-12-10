@@ -16,7 +16,7 @@ data:
   affiliations: {tenlaya: {rank: 3, office: keshunka}}
   gender: female
   species: humanflk
-  born: "659.033"
+  born: "579.033"
   died: null
   height: 5' 2"
   weight: 125 lbs

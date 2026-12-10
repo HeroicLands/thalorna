@@ -17,7 +17,7 @@ data:
     tsumulob: {rank: 2, office: [Captain of the Southern Garrison, Captain of the Band]}
   gender: male
   species: humanflk
-  born: "672.200"
+  born: "592.200"
   died: null
   height: 5' 10"
   weight: 168 lbs

@@ -17,7 +17,7 @@ data:
   socialTies: {being-oruaneikuath: friend}
   gender: male
   species: humanflk
-  born: "683.30"
+  born: "603.30"
   died: null
   height: 5' 10"
   weight: 160 lbs

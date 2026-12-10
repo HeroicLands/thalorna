@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmldrth: {rank: 2}, morvana: {rank: 1}}
   gender: female
   species: humanflk
-  born: 658.162
+  born: 578.162
   height: 5' 5"
   weight: 115 lbs
   frame: scant

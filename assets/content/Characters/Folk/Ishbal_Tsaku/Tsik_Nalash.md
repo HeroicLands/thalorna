@@ -16,7 +16,7 @@ data:
   affiliations: {steelkin: {rank: 2, office: Bearer of the Coal}}
   gender: female
   species: humanflk
-  born: "695.170"
+  born: "615.170"
   died: null
   height: 5' 1"
   weight: 120 lbs

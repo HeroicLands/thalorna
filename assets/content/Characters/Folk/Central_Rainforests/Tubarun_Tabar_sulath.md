@@ -17,7 +17,7 @@ data:
   socialTies: {being-likimlkmmln: friend, being-valadrmksmd: acquaintance}
   gender: male
   species: flkkhazar
-  born: "440.302"
+  born: "360.302"
   died: null
   height: 5' 0"
   weight: 175 lbs

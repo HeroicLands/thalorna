@@ -17,7 +17,7 @@ data:
   socialTies: {}
   gender: none
   species: grukarfolk
-  born: "715.200"
+  born: "635.200"
   died: null
   height: 5' 2"
   weight: 120 lbs

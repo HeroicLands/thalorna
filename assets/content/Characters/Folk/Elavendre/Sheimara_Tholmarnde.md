@@ -17,7 +17,7 @@ data:
   socialTies: {being-netharahalre: acquaintance}
   gender: female
   species: humanflk
-  born: "675.80"
+  born: "595.80"
   died: null
   height: 5' 4"
   weight: 126 lbs

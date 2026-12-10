@@ -16,7 +16,7 @@ data:
   affiliations: {kayikchalix: {rank: 2, office: Kindler}}
   gender: male
   species: humanflk
-  born: "691.010"
+  born: "611.010"
   died: null
   height: 5' 8"
   weight: 145 lbs

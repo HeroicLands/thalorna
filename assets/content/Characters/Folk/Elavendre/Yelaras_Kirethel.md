@@ -22,7 +22,7 @@ data:
     affiliation-bardicolgs: rival
   gender: male
   species: humanflk
-  born: "697.120"
+  born: "617.120"
   died: null
   height: 5' 11"
   weight: 158 lbs

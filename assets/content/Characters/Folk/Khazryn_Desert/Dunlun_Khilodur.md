@@ -16,7 +16,7 @@ data:
   affiliations: {khldrtrb: {rank: 3, office: Salt-Guide}}
   gender: female
   species: humanflk
-  born: "676.276"
+  born: "596.276"
   died: null
   height: 5' 3"
   weight: 154 lbs

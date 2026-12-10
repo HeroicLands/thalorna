@@ -16,7 +16,7 @@ data:
   affiliations: {dqrkrtrb: {rank: 3, office: Stone-Setter}}
   gender: male
   species: humanflk
-  born: "650.073"
+  born: "570.073"
   died: null
   height: 5' 4"
   weight: 136 lbs

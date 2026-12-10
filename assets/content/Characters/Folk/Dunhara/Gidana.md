@@ -17,7 +17,7 @@ data:
   socialTies: {being-khavarivarak: patron, being-farzahan: rival}
   gender: female
   species: humanflk
-  born: "686.250"
+  born: "606.250"
   died: null
   height: 5' 8"
   weight: 135 lbs

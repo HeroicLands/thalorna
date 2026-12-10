@@ -9,7 +9,7 @@ data:
   culture: vedyariclt
   packFolder: vedyara
   events:
-    - when: ~270
+    - when: ~190
       kind: battle
       depth: region
       sources: [affiliation-gomarga, affiliation-mrchntclctvvdyr, being-vdyrnelphnt]

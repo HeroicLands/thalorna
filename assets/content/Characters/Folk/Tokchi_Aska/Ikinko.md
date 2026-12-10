@@ -16,7 +16,7 @@ data:
   affiliations: {tokchiaska: {rank: 3, office: Poktimala}}
   gender: male
   species: humanflk
-  born: "657.120"
+  born: "577.120"
   died: null
   height: 5' 8"
   weight: 149 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {gomarga: {rank: 4, office: Samonta}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "663.55"
+  born: "583.55"
   height: 5' 2"
   weight: 98 lbs
   frame: light

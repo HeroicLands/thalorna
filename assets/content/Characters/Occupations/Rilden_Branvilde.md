@@ -17,7 +17,7 @@ data:
   socialTies: {being-selvarezrvl: patron, being-fryslvlskyr: rival, being-vlyrbrylnd: rival}
   gender: male
   species: humanflk
-  born: 664.353
+  born: 584.353
   height: 6' 2"
   weight: 190 lbs
   frame: heavy

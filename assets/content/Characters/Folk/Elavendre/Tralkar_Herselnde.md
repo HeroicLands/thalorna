@@ -17,7 +17,7 @@ data:
   socialTies: {being-tarelblthl: nemesis, being-tenralsaltha: rival}
   gender: male
   species: humanflk
-  born: "676.127"
+  born: "596.127"
   died: null
   height: 6' 0"
   weight: 185 lbs

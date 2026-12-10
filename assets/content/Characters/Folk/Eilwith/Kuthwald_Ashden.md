@@ -21,7 +21,7 @@ data:
     being-edstanbrnwk: friend
   gender: male
   species: humanflk
-  born: "672.90"
+  born: "592.90"
   died: null
   height: 6' 0"
   weight: 180 lbs

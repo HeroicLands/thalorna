@@ -16,7 +16,7 @@ data:
   affiliations: {athenikos: {rank: 4}, arldnpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: 692.128
+  born: 612.128
   height: 6' 6"
   weight: 227 lbs
   frame: massive

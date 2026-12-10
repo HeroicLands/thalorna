@@ -20,7 +20,7 @@ data:
     being-vrithorvmrvd: nemesis
   gender: male
   species: humanflk
-  born: "676.300"
+  born: "596.300"
   died: null
   height: 5' 10"
   weight: 170 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {kanixhakan: {rank: 3, office: Reckoner of the Harvest}}
   gender: female
   species: humanflk
-  born: "673.115"
+  born: "593.115"
   died: null
   height: 5' 5"
   weight: 125 lbs

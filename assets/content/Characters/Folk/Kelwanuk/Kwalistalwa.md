@@ -16,7 +16,7 @@ data:
   affiliations: {bearhouse: {rank: 3, office: talwamis}, kelwanuk: {rank: 2}}
   gender: male
   species: humanflk
-  born: "677.112"
+  born: "597.112"
   died: null
   height: 5' 9"
   weight: 190 lbs

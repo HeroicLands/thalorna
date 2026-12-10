@@ -17,7 +17,7 @@ data:
   socialTies: {being-alanoreneavel: acquaintance, being-arancelavren: patron}
   gender: male
   species: humanflk
-  born: "680.180"
+  born: "600.180"
   died: null
   height: 5' 11"
   weight: 160 lbs

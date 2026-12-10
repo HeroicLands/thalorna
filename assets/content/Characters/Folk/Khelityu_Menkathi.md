@@ -16,7 +16,7 @@ data:
   affiliations: {zeghetnelgu: {rank: 4, office: Steersman of the Sacred Waters}}
   gender: "male"
   species: humanflk
-  born: "680.246"
+  born: "600.246"
   died: null
   height: 6' 3"
   weight: 223 lbs

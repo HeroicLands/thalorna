@@ -16,7 +16,7 @@ data:
   affiliations: {bharyastan: {rank: 5, office: Montrin}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "660.198"
+  born: "580.198"
   height: 5' 9"
   weight: 164 lbs
   frame: medium

@@ -20,7 +20,7 @@ data:
     being-bronnakh: acquaintance
   gender: male
   species: humanflk
-  born: "663.140"
+  born: "583.140"
   died: null
   height: 5' 8"
   weight: 155 lbs

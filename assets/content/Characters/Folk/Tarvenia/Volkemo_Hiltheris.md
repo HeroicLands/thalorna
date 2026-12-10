@@ -16,7 +16,7 @@ data:
   affiliations: {sacredforge: {rank: 3, office: Hammer-Priests}, kngdmstrth: {rank: 1}}
   gender: male
   species: humanflk
-  born: "663.77"
+  born: "583.77"
   died: null
   height: 5' 8"
   weight: 176 lbs

@@ -17,7 +17,7 @@ data:
   socialTies: {being-kiramailthor: friend}
   gender: male
   species: humanflk
-  born: "652.210"
+  born: "572.210"
   died: null
   height: 6' 1"
   weight: 165 lbs

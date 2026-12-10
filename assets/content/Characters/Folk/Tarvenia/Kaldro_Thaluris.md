@@ -17,7 +17,7 @@ data:
   socialTies: {being-orthemaiken: rival}
   gender: male
   species: humanflk
-  born: "669.31"
+  born: "589.31"
   died: null
   height: 5' 10"
   weight: 190 lbs

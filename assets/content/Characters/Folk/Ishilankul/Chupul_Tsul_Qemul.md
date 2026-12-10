@@ -16,7 +16,7 @@ data:
   affiliations: {itzanpnthn: {rank: 4, office: Master of the Sacrifice}}
   gender: male
   species: humanflk
-  born: "661.120"
+  born: "581.120"
   died: null
   height: 5' 7"
   weight: 145 lbs

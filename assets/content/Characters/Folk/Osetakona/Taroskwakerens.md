@@ -16,7 +16,7 @@ data:
   affiliations: {osetakona: {rank: 2, office: tsiotsi okwaria}}
   gender: male
   species: humanflk
-  born: "674.80"
+  born: "594.80"
   died: null
   height: 5' 10"
   weight: 151 lbs

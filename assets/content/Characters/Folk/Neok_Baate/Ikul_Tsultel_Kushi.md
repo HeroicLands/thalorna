@@ -16,7 +16,7 @@ data:
   affiliations: {piqalkulqat: {rank: 3, office: Master of Mortar}}
   gender: female
   species: humanflk
-  born: "683.075"
+  born: "603.075"
   died: null
   height: 5' 4"
   weight: 153 lbs

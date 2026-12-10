@@ -48,14 +48,14 @@ data:
       name: The Hundred Crowns
       abbreviation: HC
       marker: MHC
-      start: 630
+      start: 550
     - shortcode: hardgeneration
       name: The Hard Generation
       abbreviation: HG
       marker: MHG
-      start: 793
-    - {shortcode: compactpeace, name: The Compact Peace, abbreviation: CP, marker: MCP, start: 815}
-    - {shortcode: patrons, name: The Age of Patrons, abbreviation: AP, marker: MAP, start: 1005}
+      start: 713
+    - {shortcode: compactpeace, name: The Compact Peace, abbreviation: CP, marker: MCP, start: 735}
+    - {shortcode: patrons, name: The Age of Patrons, abbreviation: AP, marker: MAP, start: 925}
   formats: {std: "D MMMM [yearInEra] GGG"}
   packFolder: vedyara
 

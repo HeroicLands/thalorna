@@ -16,7 +16,7 @@ data:
   affiliations: {thresholdkeepers: {rank: 4, office: Warrant-holder}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "657.153"
+  born: "577.153"
   height: 5' 9"
   weight: 164 lbs
   frame: medium

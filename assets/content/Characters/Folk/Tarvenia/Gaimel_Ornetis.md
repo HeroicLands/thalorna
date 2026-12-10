@@ -17,7 +17,7 @@ data:
   socialTies: {being-nebralozedim: friend}
   gender: male
   species: humanflk
-  born: "678.56"
+  born: "598.56"
   died: null
   height: 5' 8"
   weight: 165 lbs

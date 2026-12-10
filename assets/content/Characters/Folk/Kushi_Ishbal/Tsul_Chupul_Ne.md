@@ -16,7 +16,7 @@ data:
   affiliations: {kuxiixbal: {rank: 2, office: "Nalashmah"}}
   gender: female
   species: humanflk
-  born: "667.330"
+  born: "587.330"
   died: null
   height: 5' 3"
   weight: 125 lbs

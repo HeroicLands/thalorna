@@ -16,7 +16,7 @@ data:
   affiliations: {xelem: {rank: 6, office: Kulmah}}
   gender: male
   species: humanflk
-  born: "667.040"
+  born: "587.040"
   died: null
   height: 5' 6"
   weight: 175 lbs

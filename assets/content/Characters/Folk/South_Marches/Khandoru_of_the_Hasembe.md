@@ -16,7 +16,7 @@ data:
   affiliations: {hasembetribe: {rank: 4, office: Headman}}
   gender: male
   species: humanflk
-  born: "682.220"
+  born: "602.220"
   died: null
   height: 5' 11"
   weight: 178 lbs

@@ -18,7 +18,7 @@ data:
     puqilchaqun: {rank: 3, office: Ch'alish}
   gender: male
   species: humanflk
-  born: "670.058"
+  born: "590.058"
   died: null
   height: 5' 4"
   weight: 153 lbs

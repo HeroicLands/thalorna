@@ -16,7 +16,7 @@ data:
   affiliations: {theradon: {rank: 4}, marendas: {rank: 1}}
   gender: male
   species: humanflk
-  born: 679.81
+  born: 599.81
   height: 5' 7"
   weight: 134 lbs
   frame: medium

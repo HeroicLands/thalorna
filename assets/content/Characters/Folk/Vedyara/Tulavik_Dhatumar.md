@@ -16,7 +16,7 @@ data:
   affiliations: {ganokashalda: {rank: 3, office: Reckoner of the Weighing}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "669.316"
+  born: "589.316"
   height: 5' 7"
   weight: 156 lbs
   frame: medium

@@ -23,7 +23,7 @@ data:
     being-avaelithkueth: friend
   gender: female
   species: humanflk
-  born: "656.140"
+  born: "576.140"
   died: null
   height: 5' 5"
   weight: 128 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {pwrsfgnldrhl: {rank: 1, office: Mistress of the Gilded Cage}}
   gender: female
   species: humanflk
-  born: "681.4"
+  born: "601.4"
   died: null
   packFolder: nordlands
 ---

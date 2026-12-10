@@ -16,7 +16,7 @@ data:
   affiliations: {vylarinmpr: {rank: 3}, lusinia: {rank: 1}}
   gender: male
   species: humanflk
-  born: 685.38
+  born: 605.38
   height: 6' 1"
   weight: 170 lbs
   frame: medium

@@ -17,7 +17,7 @@ data:
   socialTies: {being-farazunfrn: dependent}
   gender: male
   species: humanflk
-  born: "662.280"
+  born: "582.280"
   died: null
   height: 5' 9"
   weight: 133 lbs

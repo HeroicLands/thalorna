@@ -16,7 +16,7 @@ data:
   affiliations: {ganokashalda: {rank: 3, office: Tide-reader}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "674.101"
+  born: "594.101"
   height: 5' 2"
   weight: 98 lbs
   frame: light

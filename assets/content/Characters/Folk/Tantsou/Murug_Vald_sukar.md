@@ -19,7 +19,7 @@ data:
   socialTies: {being-khiridkhrdvrn: friend, being-bimigrbdrnt: friend}
   gender: female
   species: flkkhazar
-  born: "462.020"
+  born: "382.020"
   died: null
   height: 4' 10"
   weight: 155 lbs

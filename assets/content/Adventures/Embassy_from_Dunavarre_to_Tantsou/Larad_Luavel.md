@@ -20,7 +20,7 @@ data:
     being-baridanalendavel: patron
   gender: male
   species: humanflk
-  born: "675.60"
+  born: "595.60"
   died: null
   height: 5' 9"
   weight: 170 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmlvndr: {rank: 5}, hseveldarin: {rank: 2, office: Heir of Véldarin}}
   gender: male
   species: humanflk
-  born: 679.108
+  born: 599.108
   height: 6' 3"
   weight: 194 lbs
   frame: heavy

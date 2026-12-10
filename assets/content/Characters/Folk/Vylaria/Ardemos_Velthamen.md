@@ -21,7 +21,7 @@ data:
     being-sldrsplvrn: acquaintance
   gender: male
   species: humanflk
-  born: "668.45"
+  born: "588.45"
   died: null
   height: 6' 0"
   weight: 205 lbs

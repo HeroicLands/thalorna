@@ -16,7 +16,7 @@ data:
   affiliations: {chendrapur: {rank: 3}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: 692.288
+  born: 612.288
   height: 5' 7"
   weight: 133 lbs
   frame: medium

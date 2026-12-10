@@ -16,7 +16,7 @@ data:
   affiliations: {bearhouse: {rank: 3, office: kalumis}, kelwanuk: {rank: 2}}
   gender: female
   species: humanflk
-  born: "662.301"
+  born: "582.301"
   died: null
   height: 5' 2"
   weight: 125 lbs

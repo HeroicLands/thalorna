@@ -16,7 +16,7 @@ data:
   affiliations: {lwrmhndjnpd: {rank: 5, office: Dutsa}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "675.41"
+  born: "595.41"
   height: 5' 6"
   weight: 169 lbs
   frame: heavy

@@ -16,7 +16,7 @@ data:
   affiliations: {mddlsrvdjnpd: {rank: 5, office: Ganoka}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "667.131"
+  born: "587.131"
   height: 5' 5"
   weight: 128 lbs
   frame: medium

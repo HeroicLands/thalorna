@@ -20,7 +20,7 @@ data:
     affiliation-aelndntrbs: friend
   gender: female
   species: flksenali
-  born: "388.30"
+  born: "308.30"
   died: null
   height: 6' 2"
   weight: 135 lbs

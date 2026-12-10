@@ -17,7 +17,7 @@ data:
   socialTies: {being-numaqlun: patron}
   gender: male
   species: humanflk
-  born: "703.040"
+  born: "623.040"
   died: null
   height: 5' 7"
   weight: 126 lbs

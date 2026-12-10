@@ -17,7 +17,7 @@ data:
   socialTies: {being-alzemozold: patron}
   gender: female
   species: humanflk
-  born: "675.66"
+  born: "595.66"
   died: null
   height: 5' 7"
   weight: 150 lbs

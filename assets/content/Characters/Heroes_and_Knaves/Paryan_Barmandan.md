@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmmrdd: {rank: 3}, aravesta: {rank: 1}}
   gender: female
   species: humanflk
-  born: 691.299
+  born: 611.299
   height: 5' 8"
   weight: 148 lbs
   frame: light

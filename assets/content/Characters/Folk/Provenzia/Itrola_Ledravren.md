@@ -23,7 +23,7 @@ data:
     being-rutalplnvr: acquaintance
   gender: female
   species: humanflk
-  born: "684.130"
+  born: "604.130"
   died: null
   height: 5' 6"
   weight: 128 lbs

@@ -17,7 +17,7 @@ data:
   affiliations: {thetamzir: {rank: 2}, kngdmnrdhm: {rank: 2}}
   gender: female
   species: humanflk
-  born: 694.47
+  born: 614.47
   height: 5' 7"
   weight: 119 lbs
   frame: scant

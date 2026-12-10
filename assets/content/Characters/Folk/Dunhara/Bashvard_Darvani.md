@@ -19,7 +19,7 @@ data:
   socialTies: {being-delnshfrdn: friend, being-razasharperu: dependent}
   gender: male
   species: humanflk
-  born: "658.60"
+  born: "578.60"
   died: null
   height: 6' 2"
   weight: 183 lbs

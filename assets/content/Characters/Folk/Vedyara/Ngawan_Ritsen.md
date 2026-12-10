@@ -16,7 +16,7 @@ data:
   affiliations: {osketguides: {rank: 5, office: Cord-keeper}}
   gender: female
   species: humanflk
-  born: "667.255"
+  born: "587.255"
   height: 5' 6"
   weight: 114 lbs
   frame: light

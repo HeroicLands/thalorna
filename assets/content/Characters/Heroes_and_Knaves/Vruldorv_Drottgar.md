@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 4, office: Merkberi}, frodvin: {rank: 1}}
   gender: male
   species: humanflk
-  born: "686.90"
+  born: "606.90"
   height: 5' 11"
   weight: 180 lbs
   frame: medium

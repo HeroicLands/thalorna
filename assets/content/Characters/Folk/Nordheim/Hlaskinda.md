@@ -16,7 +16,7 @@ data:
   affiliations: {jrldmfhvlgdl: {office: Jarl}}
   gender: female
   species: humanflk
-  born: "664.93"
+  born: "584.93"
   died: null
   height: 5' 9"
   weight: 158 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {gomarga: {rank: 5, office: Purohata}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "666.314"
+  born: "586.314"
   height: 5' 4"
   weight: 161 lbs
   frame: heavy

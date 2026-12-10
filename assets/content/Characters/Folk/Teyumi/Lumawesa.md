@@ -16,7 +16,7 @@ data:
   affiliations: {teyumi: {rank: 2, office: ponuyo}}
   gender: male
   species: humanflk
-  born: "684.70"
+  born: "604.70"
   died: null
   height: 5' 5"
   weight: 140 lbs

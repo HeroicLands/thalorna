@@ -24,7 +24,7 @@ data:
     being-orvandkthvl: rival
   gender: female
   species: humanflk
-  born: "662.40"
+  born: "582.40"
   died: null
   height: 5' 6"
   weight: 125 lbs

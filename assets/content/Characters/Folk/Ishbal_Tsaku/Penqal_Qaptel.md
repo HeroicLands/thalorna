@@ -17,7 +17,7 @@ data:
   socialTies: {being-kinishtsalam: dependent}
   gender: male
   species: humanflk
-  born: "661.260"
+  born: "581.260"
   died: null
   height: 5' 3"
   weight: 137 lbs

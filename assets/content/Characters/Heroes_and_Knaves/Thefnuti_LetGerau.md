@@ -18,7 +18,7 @@ data:
   socialTies: {affiliation-tarmex: patron}
   gender: male
   species: humanflk
-  born: 669.179
+  born: 589.179
   height: 5' 10"
   weight: 153 lbs
   frame: medium

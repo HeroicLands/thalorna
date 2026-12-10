@@ -10,7 +10,7 @@ data:
   packFolder: vylaria
   events:
     - id: olcassa
-      when: ~401
+      when: ~321
       kind: battle
       depth: region
       sources:

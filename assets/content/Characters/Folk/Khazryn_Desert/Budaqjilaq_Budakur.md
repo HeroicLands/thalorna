@@ -16,7 +16,7 @@ data:
   affiliations: {bdkrtrb: {rank: 4, office: Dovaq}}
   gender: male
   species: humanflk
-  born: "659.228"
+  born: "579.228"
   died: null
   height: 5' 7"
   weight: 183 lbs

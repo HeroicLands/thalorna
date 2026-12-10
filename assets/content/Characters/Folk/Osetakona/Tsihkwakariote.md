@@ -16,7 +16,7 @@ data:
   affiliations: {osetakona: {rank: 3}, redstncmpct: {rank: 2, office: Rememberer}}
   gender: female
   species: humanflk
-  born: "649.300"
+  born: "569.300"
   died: null
   height: 5' 3"
   weight: 109 lbs

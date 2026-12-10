@@ -16,7 +16,7 @@ data:
   affiliations: {neokbaate: {rank: 5, office: Kulumbal}}
   gender: female
   species: humanflk
-  born: "672.244"
+  born: "592.244"
   died: null
   height: 5' 6"
   weight: 133 lbs

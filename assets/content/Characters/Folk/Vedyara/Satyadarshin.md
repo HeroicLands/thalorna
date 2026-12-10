@@ -19,7 +19,7 @@ data:
     thresholdkeepers: {rank: 2, office: Witness of Record}
   gender: male
   species: humanflk
-  born: "680.80"
+  born: "600.80"
   height: 5' 11"
   weight: 142 lbs
   frame: light

@@ -16,7 +16,7 @@ data:
   affiliations: {adanshreni: {rank: 4, office: Dutsa}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "675.35"
+  born: "595.35"
   height: 5' 4"
   weight: 126 lbs
   frame: light

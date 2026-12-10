@@ -16,7 +16,7 @@ data:
   affiliations: {itsanihierarchy: {rank: 4, office: Keeper of the Conclave}}
   gender: male
   species: humanflk
-  born: "662.199"
+  born: "582.199"
   died: null
   height: 5' 6"
   weight: 150 lbs

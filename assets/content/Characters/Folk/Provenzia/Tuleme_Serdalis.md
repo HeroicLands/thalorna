@@ -17,7 +17,7 @@ data:
   socialTies: {being-vornantlgn: nemesis, being-lyrnvlskyr: dependent}
   gender: male
   species: humanflk
-  born: "659.118"
+  born: "579.118"
   died: null
   height: 6' 0"
   weight: 166 lbs

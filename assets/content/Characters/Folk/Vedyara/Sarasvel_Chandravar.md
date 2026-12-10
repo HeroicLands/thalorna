@@ -16,7 +16,7 @@ data:
   affiliations: {chendrapur: {rank: 4, office: Yuvarava}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "696.307"
+  born: "616.307"
   height: 5' 8"
   weight: 160 lbs
   frame: medium

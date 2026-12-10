@@ -16,7 +16,7 @@ data:
   affiliations: {shikhalaya: {rank: 5, office: Montrin}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "658.333"
+  born: "578.333"
   height: 5' 10"
   weight: 168 lbs
   frame: medium

@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmnrdhm: {rank: 4, office: Hringvordur}, motefnir: {rank: 1}}
   gender: male
   species: humanflk
-  born: "676.260"
+  born: "596.260"
   height: 5' 10"
   weight: 157 lbs
   frame: heavy

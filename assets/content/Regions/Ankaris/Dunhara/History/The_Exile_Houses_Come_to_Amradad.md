@@ -10,8 +10,8 @@ data:
   packFolder: dunhara
   events:
     - id: succession
-      when: ~618
-      until: ~622
+      when: ~538
+      until: ~542
       kind: accession
       depth: region
       sources: [affiliation-kngdmmrdd, place-shebarakhend]
@@ -28,8 +28,8 @@ data:
       who: [{ref: affiliation-kngdmmrdd, role: ruler}]
       unresolved: ["whether either son was offered Tellumi gold to march, and by which house"]
     - id: arrival
-      when: ~620
-      until: ~629
+      when: ~540
+      until: ~549
       kind: arrival
       depth: region
       sources: [affiliation-kngdmmrdd, affiliation-khzrncnfdrtn, place-shebarakhend]
@@ -67,7 +67,7 @@ data:
       unresolved:
         - how much of the Shirvan archive came out with the house and how much is kept back by the other three
     - id: convenor
-      when: ~660
+      when: ~580
       kind: council
       depth: region
       sources: [affiliation-cnclprinces, affiliation-ahurdaen, affiliation-kngdmmrdd]

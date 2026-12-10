@@ -16,7 +16,7 @@ data:
   affiliations: {cnclnbrls: {rank: 2}, lizelas: {rank: 1}}
   gender: male
   species: humanflk
-  born: 679.228
+  born: 599.228
   height: 6' 2"
   weight: 192 lbs
   frame: heavy

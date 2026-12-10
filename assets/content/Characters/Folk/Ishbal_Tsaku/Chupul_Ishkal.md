@@ -16,7 +16,7 @@ data:
   affiliations: {steelkin: {rank: 3, office: Keeper of the Weight}}
   gender: male
   species: humanflk
-  born: "668.028"
+  born: "588.028"
   died: null
   height: 5' 6"
   weight: 163 lbs

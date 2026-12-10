@@ -16,7 +16,7 @@ data:
   affiliations: {bhumipal: {rank: 5, office: Ganoka}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "659.342"
+  born: "579.342"
   height: 5' 4"
   weight: 106 lbs
   frame: light

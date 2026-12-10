@@ -16,7 +16,7 @@ data:
   affiliations: {rqdrtrb: {rank: 4, office: Shaman}, korsadra: {rank: 1}}
   gender: female
   species: humanflk
-  born: 687.198
+  born: 607.198
   height: 5' 5"
   weight: 130 lbs
   frame: light

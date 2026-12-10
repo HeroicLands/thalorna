@@ -16,7 +16,7 @@ data:
   affiliations: {bharyastan: {rank: 5, office: Rajagorva}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "656.230"
+  born: "576.230"
   height: 5' 4"
   weight: 144 lbs
   frame: medium

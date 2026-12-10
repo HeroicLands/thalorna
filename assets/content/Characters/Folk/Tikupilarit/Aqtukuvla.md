@@ -21,7 +21,7 @@ data:
     being-pinaqkali: dependent
   gender: male
   species: humanflk
-  born: "686.100"
+  born: "606.100"
   died: null
   height: 5' 4"
   weight: 128 lbs

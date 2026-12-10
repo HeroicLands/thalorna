@@ -16,7 +16,7 @@ data:
   affiliations: {hanalxilanmktcncl: {rank: 2, office: Quarter Elder}}
   gender: female
   species: humanflk
-  born: "657.090"
+  born: "577.090"
   died: null
   height: 5' 2"
   weight: 130 lbs

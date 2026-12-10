@@ -16,7 +16,7 @@ data:
   affiliations: {slntlncmpny: {rank: 3}, kingdmtrvn: {rank: 0}}
   gender: male
   species: humanflk
-  born: 686.77
+  born: 606.77
   height: 5' 10"
   weight: 154 lbs
   frame: medium

@@ -20,7 +20,7 @@ data:
   socialTies: {being-elutsaribot: friend, being-tergadanmiri: acquaintance}
   gender: male
   species: humanflk
-  born: "670.48"
+  born: "590.48"
   died: null
   height: 5' 10"
   weight: 165 lbs

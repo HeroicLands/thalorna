@@ -16,7 +16,7 @@ data:
   affiliations: {tsumulob: {rank: 2, office: Dedicator of the Field}}
   gender: male
   species: humanflk
-  born: "680.200"
+  born: "600.200"
   died: null
   height: 5' 9"
   weight: 163 lbs

@@ -21,7 +21,7 @@ data:
     being-kenwaldhghd: acquaintance
   gender: male
   species: humanflk
-  born: "676.214"
+  born: "596.214"
   died: null
   height: 6' 0"
   weight: 190 lbs

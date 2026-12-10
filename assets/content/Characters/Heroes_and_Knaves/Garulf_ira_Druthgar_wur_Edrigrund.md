@@ -17,7 +17,7 @@ data:
   affiliations: {thetamzir: {rank: 2}, vrystwldtrbs: {rank: 3}}
   gender: male
   species: humanflk
-  born: 676.262
+  born: 596.262
   height: 6' 4"
   weight: 209 lbs
   frame: heavy

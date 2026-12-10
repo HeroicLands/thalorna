@@ -17,7 +17,7 @@ data:
   socialTies: {being-kralenldrvn: patron, being-jaltezamlvt: rival}
   gender: male
   species: humanflk
-  born: "670.115"
+  born: "590.115"
   died: null
   height: 5' 6"
   weight: 160 lbs

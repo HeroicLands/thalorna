@@ -17,7 +17,7 @@ data:
   socialTies: {affiliation-irnwlvscmpny: nemesis}
   gender: male
   species: humanflk
-  born: "670.34"
+  born: "590.34"
   height: 6'
   weight: 185 lbs
   frame: heavy

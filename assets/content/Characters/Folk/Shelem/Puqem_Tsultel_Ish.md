@@ -16,7 +16,7 @@ data:
   affiliations: {xelem: {rank: 5, office: Kulumbal}}
   gender: female
   species: humanflk
-  born: "662.230"
+  born: "582.230"
   died: null
   height: 5' 2"
   weight: 125 lbs

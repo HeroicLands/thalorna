@@ -16,7 +16,7 @@ data:
   affiliations: {kingdomlgn: {rank: 4, office: Hersvald}}
   gender: male
   species: humanflk
-  born: "669.186"
+  born: "589.186"
   died: null
   height: 5' 8"
   weight: 155 lbs

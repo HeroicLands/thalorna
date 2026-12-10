@@ -16,7 +16,7 @@ data:
   affiliations: {cnfdrtntrzlnstts: {rank: 3}, lusinia: {rank: 1}}
   gender: male
   species: humanflk
-  born: 677.138
+  born: 597.138
   height: 5' 10"
   weight: 161 lbs
   frame: medium

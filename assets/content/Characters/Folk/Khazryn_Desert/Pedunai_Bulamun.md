@@ -17,7 +17,7 @@ data:
   socialTies: {being-kayvondzrd: rival}
   gender: male
   species: humanflk
-  born: "665.250"
+  born: "585.250"
   died: null
   height: 6' 0"
   weight: 188 lbs

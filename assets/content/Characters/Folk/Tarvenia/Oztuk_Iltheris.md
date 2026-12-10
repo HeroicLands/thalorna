@@ -16,7 +16,7 @@ data:
   affiliations: {ordrsldwrd: {rank: 3, office: First Marendos}, ardavon: {rank: 3, office: Sentan}}
   gender: male
   species: humanflk
-  born: "657.30"
+  born: "577.30"
   died: null
   height: 5' 7"
   weight: 150 lbs

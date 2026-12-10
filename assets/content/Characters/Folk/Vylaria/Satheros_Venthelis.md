@@ -15,7 +15,7 @@ data:
   affiliations: {ordoarcanis: {rank: 5, office: Zetmarendos}}
   gender: male
   species: humanflk
-  born: "651.226"
+  born: "571.226"
   died: null
   packFolder: midhalionvylaria
 ---

@@ -15,7 +15,7 @@ data:
   affiliations: {"seamensgld": {"rank": 1, "office": "Korvelos"}}
   gender: female
   species: humanflk
-  born: "680.273"
+  born: "600.273"
   died: null
   packFolder: midhalionvylaria
 ---

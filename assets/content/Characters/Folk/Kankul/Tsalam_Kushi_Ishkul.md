@@ -16,7 +16,7 @@ data:
   affiliations: {ishilanshulum: {rank: 4, office: [Table-Maker, Master of the Cords]}}
   gender: male
   species: humanflk
-  born: "674.066"
+  born: "594.066"
   died: null
   height: 5' 6"
   weight: 150 lbs

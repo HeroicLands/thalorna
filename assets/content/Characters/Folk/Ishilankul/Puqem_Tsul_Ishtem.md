@@ -18,7 +18,7 @@ data:
     xilanixlan: {rank: 3, office: [Ch'alish, Master of Runners]}
   gender: male
   species: humanflk
-  born: "671.080"
+  born: "591.080"
   died: null
   height: 5' 10"
   weight: 150 lbs

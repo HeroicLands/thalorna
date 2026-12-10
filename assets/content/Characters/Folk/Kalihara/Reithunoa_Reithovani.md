@@ -17,7 +17,7 @@ data:
   socialTies: {being-tavaeliththav: acquaintance, being-kuethanireith: acquaintance}
   gender: female
   species: humanflk
-  born: "659.200"
+  born: "579.200"
   died: null
   height: 5' 1"
   weight: 115 lbs

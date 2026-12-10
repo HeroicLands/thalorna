@@ -16,7 +16,7 @@ data:
   affiliations: {neokbaate: {rank: 6, office: "Ha'nalmah"}}
   gender: female
   species: humanflk
-  born: "679.200"
+  born: "599.200"
   died: null
   height: 5' 4"
   weight: 161 lbs

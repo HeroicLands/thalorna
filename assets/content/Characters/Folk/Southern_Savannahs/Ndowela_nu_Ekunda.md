@@ -16,7 +16,7 @@ data:
   affiliations: {ekunda: {rank: 5, office: Chieftain}, nylbtrblntn: {rank: 5}}
   gender: female
   species: humanflk
-  born: "679.200"
+  born: "599.200"
   died: null
   height: 5' 5"
   weight: 138 lbs

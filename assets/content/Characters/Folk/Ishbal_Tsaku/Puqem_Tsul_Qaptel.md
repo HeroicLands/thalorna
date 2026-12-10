@@ -16,7 +16,7 @@ data:
   affiliations: {ixbaltzaku: {rank: 3, office: "Pel'ushmah"}}
   gender: male
   species: humanflk
-  born: "672.260"
+  born: "592.260"
   died: null
   height: 5' 6"
   weight: 185 lbs

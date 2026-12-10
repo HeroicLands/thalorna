@@ -17,7 +17,7 @@ data:
   socialTies: {being-khorsadvahur: dependent}
   gender: female
   species: humanflk
-  born: "676.250"
+  born: "596.250"
   died: null
   height: 5' 7"
   weight: 176 lbs

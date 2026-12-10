@@ -17,7 +17,7 @@ data:
   socialTies: {being-ugarrektsol: patron, being-tsolagaltsur: friend}
   gender: male
   species: humanflk
-  born: "671.230"
+  born: "591.230"
   died: null
   height: 5' 7"
   weight: 165 lbs

@@ -17,7 +17,7 @@ data:
   socialTies: {being-ishmeltsmchp: patron}
   gender: male
   species: humanflk
-  born: "707.40"
+  born: "627.40"
   died: null
   height: 4' 7"
   weight: 72 lbs

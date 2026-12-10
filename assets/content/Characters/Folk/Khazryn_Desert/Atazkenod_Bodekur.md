@@ -16,7 +16,7 @@ data:
   affiliations: {bodekrtrb: {rank: 3, office: Word-Keeper}}
   gender: male
   species: humanflk
-  born: "648.233"
+  born: "568.233"
   died: null
   height: 5' 4"
   weight: 146 lbs

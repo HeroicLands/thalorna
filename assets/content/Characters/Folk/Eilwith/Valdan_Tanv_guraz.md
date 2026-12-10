@@ -20,7 +20,7 @@ data:
     being-kessatrrk: acquaintance
   gender: male
   species: flkkhazar
-  born: "424.117"
+  born: "344.117"
   died: null
   height: 5' 1"
   weight: 190 lbs

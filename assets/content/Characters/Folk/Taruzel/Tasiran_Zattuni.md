@@ -15,7 +15,7 @@ data:
   affiliations: {cnclhtsl: {rank: 2, office: "First of the Council"}}
   gender: male
   species: humanflk
-  born: "661.207"
+  born: "581.207"
   died: null
   packFolder: midhaliontaruzel
 ---

@@ -23,7 +23,7 @@ data:
     being-veitharikuet: rival
   gender: male
   species: humanflk
-  born: "660.215"
+  born: "580.215"
   died: null
   height: 5' 10"
   weight: 157 lbs

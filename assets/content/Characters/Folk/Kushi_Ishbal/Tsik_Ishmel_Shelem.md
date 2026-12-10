@@ -16,7 +16,7 @@ data:
   affiliations: {tzuqilixbal: {rank: 3, office: [Ch'alish Pik'ob, Keeper of the Sacred Groves]}}
   gender: female
   species: humanflk
-  born: "666.289"
+  born: "586.289"
   died: null
   height: 5' 2"
   weight: 120 lbs

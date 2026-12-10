@@ -15,7 +15,7 @@ data:
   affiliations: {gldbrdshmlr: {rank: 3, office: [Member of the Board, First of the Board]}}
   gender: male
   species: humanflk
-  born: "664.281"
+  born: "584.281"
   died: null
   packFolder: midhaliontaruzel
 ---

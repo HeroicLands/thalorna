@@ -21,7 +21,7 @@ data:
     being-tuizhokwzng: rival
   gender: male
   species: humanflk
-  born: "688.140"
+  born: "608.140"
   died: null
   height: 5' 8"
   weight: 141 lbs

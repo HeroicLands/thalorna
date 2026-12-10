@@ -16,7 +16,7 @@ data:
   affiliations: {ixbaltzaku: {rank: 5, office: Ch'almah}}
   gender: female
   species: humanflk
-  born: "674.090"
+  born: "594.090"
   died: null
   height: 5' 7"
   weight: 165 lbs

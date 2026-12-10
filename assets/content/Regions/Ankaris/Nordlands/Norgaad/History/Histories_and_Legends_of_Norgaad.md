@@ -10,7 +10,7 @@ data:
   packFolder: norgaad
   events:
     - id: ironman
-      when: 660
+      when: 580
       kind: making
       depth: region
       stated: {calendar: domseycount, text: "374 SG"}
@@ -30,7 +30,7 @@ data:
       unresolved:
         - whether the guard was what the tale says it was, which the two lines who inherit the debt answer differently
     - id: saddle
-      when: 688
+      when: 608
       kind: death
       depth: region
       stated: {calendar: domseycount, text: "402 SG"}

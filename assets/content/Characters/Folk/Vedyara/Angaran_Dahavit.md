@@ -16,7 +16,7 @@ data:
   affiliations: {}
   gender: male
   species: humanflk
-  born: "682.280"
+  born: "602.280"
   died: null
   height: 5' 10"
   weight: 160 lbs

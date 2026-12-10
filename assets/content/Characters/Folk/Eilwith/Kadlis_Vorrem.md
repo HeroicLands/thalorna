@@ -17,7 +17,7 @@ data:
   socialTies: {being-breniksldm: friend, being-doskinvrrl: acquaintance}
   gender: female
   species: humanflk
-  born: "681.44"
+  born: "601.44"
   died: null
   height: 5' 6"
   weight: 150 lbs

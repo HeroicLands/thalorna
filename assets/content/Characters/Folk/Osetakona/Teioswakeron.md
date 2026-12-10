@@ -16,7 +16,7 @@ data:
   affiliations: {osetakona: {rank: 2, office: takwarohen}}
   gender: male
   species: humanflk
-  born: "694.150"
+  born: "614.150"
   died: null
   height: 5' 10"
   weight: 160 lbs

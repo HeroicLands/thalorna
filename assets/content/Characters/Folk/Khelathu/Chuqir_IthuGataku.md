@@ -16,7 +16,7 @@ data:
   affiliations: {garmglykhqtm: {rank: 3, office: Overseer of the March}, empireakhlth: {rank: 3}}
   gender: female
   species: humanflk
-  born: "684.200"
+  born: "604.200"
   died: null
   height: 5' 9"
   weight: 150 lbs

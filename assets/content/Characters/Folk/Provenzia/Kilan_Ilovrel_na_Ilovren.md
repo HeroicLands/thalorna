@@ -17,7 +17,7 @@ data:
   socialTies: {being-jarvelplnvr: patron, being-tarlasplnvr: rival, being-nilaratlgn: dependent}
   gender: male
   species: humanflk
-  born: "675.94"
+  born: "595.94"
   died: null
   height: 6' 0"
   weight: 165 lbs

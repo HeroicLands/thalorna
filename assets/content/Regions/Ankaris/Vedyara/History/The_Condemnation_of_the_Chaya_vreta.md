@@ -9,7 +9,7 @@ data:
   culture: vedyariclt
   packFolder: vedyara
   events:
-    - when: ~470
+    - when: ~390
       kind: schism
       depth: region
       sources: [affiliation-chayavreta, affiliation-svapnasarisameja]

@@ -17,7 +17,7 @@ data:
   socialTies: {being-ghotaqtolizghtkr: friend}
   gender: male
   species: humanflk
-  born: "686.212"
+  born: "606.212"
   died: null
   height: 5' 6"
   weight: 162 lbs

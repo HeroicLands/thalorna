@@ -16,7 +16,7 @@ data:
   affiliations: {adanshreni: {rank: 4, office: Mudrakara}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "668.280"
+  born: "588.280"
   height: 5' 8"
   weight: 177 lbs
   frame: heavy

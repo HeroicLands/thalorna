@@ -24,7 +24,7 @@ data:
     being-luarivaomaeth: acquaintance
   gender: male
   species: humanflk
-  born: "648.212"
+  born: "568.212"
   died: null
   height: 5' 7"
   weight: 134 lbs

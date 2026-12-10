@@ -16,7 +16,7 @@ data:
   affiliations: {tenlaya: {rank: 3, office: yewan potun}}
   gender: male
   species: humanflk
-  born: "680.090"
+  born: "600.090"
   died: null
   height: 5' 11"
   weight: 185 lbs

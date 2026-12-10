@@ -16,7 +16,7 @@ data:
   affiliations: {bharyastan: {rank: 5, office: Koshadyoksha}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "664.192"
+  born: "584.192"
   height: 5' 5"
   weight: 165 lbs
   frame: heavy

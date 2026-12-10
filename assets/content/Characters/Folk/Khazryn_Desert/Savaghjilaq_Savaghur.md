@@ -17,7 +17,7 @@ data:
   socialTies: {being-jiboqlunght: nemesis}
   gender: male
   species: humanflk
-  born: "669.080"
+  born: "589.080"
   died: null
   height: 5' 11"
   weight: 205 lbs

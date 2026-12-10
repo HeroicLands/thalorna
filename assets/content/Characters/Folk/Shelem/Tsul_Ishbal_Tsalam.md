@@ -16,7 +16,7 @@ data:
   affiliations: {xelem: {rank: 4, office: "Shok'almah"}}
   gender: male
   species: humanflk
-  born: "685.077"
+  born: "605.077"
   died: null
   height: 5' 9"
   weight: 175 lbs

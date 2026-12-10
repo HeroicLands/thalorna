@@ -16,7 +16,7 @@ data:
   affiliations: {chylrtrb: {rank: 3, office: Elder}}
   gender: male
   species: humanflk
-  born: "656.026"
+  born: "576.026"
   died: null
   height: 5' 5"
   weight: 150 lbs

@@ -17,7 +17,7 @@ data:
   socialTies: {being-ganothervo: patron, being-brazemabetsu: friend}
   gender: male
   species: humanflk
-  born: "665.180"
+  born: "585.180"
   died: null
   height: 5' 8"
   weight: 175 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {tenlaya: {rank: 2}, redstncmpct: {rank: 2, office: Keeper of the Quarry}}
   gender: male
   species: humanflk
-  born: "679.150"
+  born: "599.150"
   died: null
   height: 5' 6"
   weight: 153 lbs

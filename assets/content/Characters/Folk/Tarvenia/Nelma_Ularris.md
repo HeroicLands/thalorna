@@ -16,7 +16,7 @@ data:
   affiliations: {drownedroad: {rank: 2, office: Teller of Ezkoba}, kngdmglvrn: {rank: 2}}
   gender: female
   species: humanflk
-  born: "659.250"
+  born: "579.250"
   died: null
   height: 5' 4"
   weight: 125 lbs

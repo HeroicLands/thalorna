@@ -17,7 +17,7 @@ data:
   socialTies: {being-alyrklmrth: nemesis}
   gender: female
   species: humanflk
-  born: "679.138"
+  born: "599.138"
   died: null
   height: 5' 6"
   weight: 139 lbs

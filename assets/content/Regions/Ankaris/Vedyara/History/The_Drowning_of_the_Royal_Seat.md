@@ -9,7 +9,7 @@ data:
   culture: vedyariclt
   packFolder: vedyara
   events:
-    - when: ~120
+    - when: ~40
       kind: catastrophe
       depth: region
       sources: [place-drownedcptl, place-mahanodi, place-rajavalilib]

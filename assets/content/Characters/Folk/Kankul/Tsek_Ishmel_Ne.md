@@ -16,7 +16,7 @@ data:
   affiliations: {pikob: {rank: 3, office: Ch'alish Pik'ob}}
   gender: female
   species: humanflk
-  born: "655.200"
+  born: "575.200"
   died: null
   height: 5' 0"
   weight: 163 lbs

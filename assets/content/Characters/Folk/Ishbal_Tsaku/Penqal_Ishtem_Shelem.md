@@ -16,7 +16,7 @@ data:
   affiliations: {tzumaqkalanil: {rank: 4, office: Comforter}}
   gender: female
   species: humanflk
-  born: "678.200"
+  born: "598.200"
   died: null
   height: 5' 5"
   weight: 132 lbs

@@ -19,7 +19,7 @@ data:
   socialTies: {being-saltenelarve: acquaintance}
   gender: male
   species: humanflk
-  born: "668.90"
+  born: "588.90"
   died: null
   height: 5' 9"
   weight: 170 lbs

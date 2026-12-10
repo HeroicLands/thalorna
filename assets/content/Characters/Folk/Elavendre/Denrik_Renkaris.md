@@ -20,7 +20,7 @@ data:
     being-alenaalvrn: dependent
   gender: male
   species: humanflk
-  born: "671.180"
+  born: "591.180"
   died: null
   height: 5' 10"
   weight: 130 lbs

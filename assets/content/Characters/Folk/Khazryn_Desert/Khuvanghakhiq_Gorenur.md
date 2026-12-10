@@ -17,7 +17,7 @@ data:
   socialTies: {being-gorenyemok: rival}
   gender: male
   species: humanflk
-  born: "650.118"
+  born: "570.118"
   died: null
   height: null
   weight: null

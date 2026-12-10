@@ -17,7 +17,7 @@ data:
   socialTies: {being-palnsnrcth: rival}
   gender: male
   species: humanflk
-  born: "674.50"
+  born: "594.50"
   died: null
   height: 6' 2"
   weight: 181 lbs

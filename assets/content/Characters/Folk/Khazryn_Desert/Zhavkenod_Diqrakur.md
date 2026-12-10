@@ -16,7 +16,7 @@ data:
   affiliations: {dqrkrtrb: {rank: 3, office: Elder}}
   gender: male
   species: humanflk
-  born: "661.311"
+  born: "581.311"
   died: null
   height: 5' 10"
   weight: 151 lbs

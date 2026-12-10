@@ -15,7 +15,7 @@ data:
   affiliations: {"vylarinmpr": {"rank": 3}}
   gender: male
   species: humanflk
-  born: "673.291"
+  born: "593.291"
   died: null
   packFolder: midhalionvylaria
 ---

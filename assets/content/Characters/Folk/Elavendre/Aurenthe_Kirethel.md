@@ -23,7 +23,7 @@ data:
     affiliation-alndnwrdns: acquaintance
   gender: female
   species: humanflk
-  born: "668.40"
+  born: "588.40"
   died: null
   height: 5' 7"
   weight: 131 lbs

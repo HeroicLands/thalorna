@@ -16,7 +16,7 @@ data:
   affiliations: {rlrsftvrnhlm: {rank: 1, office: Watch-Captain}}
   gender: male
   species: humanflk
-  born: "675.05"
+  born: "595.05"
   died: null
   height: 6' 2"
   weight: 205 lbs

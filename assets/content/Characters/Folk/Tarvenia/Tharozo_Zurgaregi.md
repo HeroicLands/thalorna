@@ -17,7 +17,7 @@ data:
   socialTies: {being-kaldrokanar: rival, being-pramizamozk: acquaintance}
   gender: male
   species: humanflk
-  born: "678.211"
+  born: "598.211"
   died: null
   height: 5' 9"
   weight: 172 lbs

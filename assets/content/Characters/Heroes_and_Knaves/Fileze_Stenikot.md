@@ -16,7 +16,7 @@ data:
   affiliations: {byzarianlg: {rank: 3}, olvenia: {rank: 1}}
   gender: female
   species: humanflk
-  born: 691.65
+  born: 611.65
   height: 5' 10"
   weight: 171 lbs
   frame: medium

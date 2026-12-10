@@ -16,7 +16,7 @@ data:
   affiliations: {piqalkulqat: {rank: 3, office: Keeper of the Craft Rolls}}
   gender: female
   species: humanflk
-  born: "676.266"
+  born: "596.266"
   died: null
   height: 5' 5"
   weight: 110 lbs

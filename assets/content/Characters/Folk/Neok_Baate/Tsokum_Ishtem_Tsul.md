@@ -16,7 +16,7 @@ data:
   affiliations: {tzumaqkalanil: {rank: 4, office: Watcher}}
   gender: male
   species: humanflk
-  born: "681.200"
+  born: "601.200"
   died: null
   height: 5' 8"
   weight: 155 lbs

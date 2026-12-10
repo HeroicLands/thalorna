@@ -15,7 +15,7 @@ data:
   affiliations: {ordoarcanis: {rank: 4}, kingdmdnvr: {rank: 4, office: Ambassador}}
   gender: male
   species: humanflk
-  born: "667.120"
+  born: "587.120"
   died: null
   height: 6' 0"
   weight: 170 lbs

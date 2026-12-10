@@ -40,7 +40,7 @@ data:
           how: enabled
           note: the colony the treaty leaves in Pelagora's hands is the one planted in the sending out
     - id: separation
-      when: ~615
+      when: ~535
       kind: secession
       depth: region
       sources: [lore-bethuasep, affiliation-mtrrchybth, affiliation-empireakhlth, place-bethura]

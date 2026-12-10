@@ -22,7 +22,7 @@ data:
     being-thraskvrsvlt: dependent
   gender: male
   species: humanflk
-  born: "680.150"
+  born: "600.150"
   died: null
   height: 5' 10"
   weight: 165 lbs

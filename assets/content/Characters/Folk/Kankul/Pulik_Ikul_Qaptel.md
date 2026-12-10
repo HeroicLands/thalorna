@@ -16,7 +16,7 @@ data:
   affiliations: {xaqikhanal: {rank: 3, office: [Ch'alishbal Pul'ik, Keeper of the Physic Gardens]}}
   gender: female
   species: humanflk
-  born: "672.205"
+  born: "592.205"
   died: null
   height: 5' 4"
   weight: 135 lbs

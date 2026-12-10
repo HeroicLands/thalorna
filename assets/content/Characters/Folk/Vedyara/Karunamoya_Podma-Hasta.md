@@ -16,7 +16,7 @@ data:
   affiliations: {rajeprjnpd: {rank: 5, office: Sabhapavi}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "660.245"
+  born: "580.245"
   height: 5' 1"
   weight: 129 lbs
   frame: heavy

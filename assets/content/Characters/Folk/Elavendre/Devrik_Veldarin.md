@@ -17,7 +17,7 @@ data:
   socialTies: {being-astherenwrdn: patron, being-ryethsemroth: patron}
   gender: male
   species: humanflk
-  born: "685.300"
+  born: "605.300"
   died: null
   height: 5' 8"
   weight: 140 lbs

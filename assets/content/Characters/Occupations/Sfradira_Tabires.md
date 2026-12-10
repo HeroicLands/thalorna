@@ -16,7 +16,7 @@ data:
   affiliations: {pelagora: {rank: 4}, marendas: {rank: 1}}
   gender: female
   species: humanflk
-  born: 695.102
+  born: 615.102
   height: 5' 11"
   weight: 150 lbs
   frame: medium

@@ -16,7 +16,7 @@ data:
   affiliations: {bhumipal: {rank: 4, office: Samonta}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "662.323"
+  born: "582.323"
   height: 5' 3"
   weight: 102 lbs
   frame: light

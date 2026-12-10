@@ -16,7 +16,7 @@ data:
   affiliations: {talgnugarhld: {rank: 2, office: Hearth-head of the Valley, secret: true}}
   gender: male
   species: humanflk
-  born: "654.68"
+  born: "574.68"
   height: 5' 8"
   weight: 160 lbs
   frame: medium

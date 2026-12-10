@@ -16,7 +16,7 @@ data:
   affiliations: {wallsworn: {rank: 2}}
   gender: male
   species: humanflk
-  born: "677.300"
+  born: "597.300"
   died: null
   height: 5' 5"
   weight: 135 lbs

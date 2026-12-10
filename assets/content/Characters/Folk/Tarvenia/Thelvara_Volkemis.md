@@ -17,7 +17,7 @@ data:
   socialTies: {being-domthgrvth: friend, being-gaimelkorvat: rival}
   gender: female
   species: humanflk
-  born: "662.32"
+  born: "582.32"
   died: null
   height: 5' 8"
   weight: 171 lbs

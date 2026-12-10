@@ -19,7 +19,7 @@ data:
   socialTies: {being-bimigrbdrnt: rival, being-murugvldskr: friend}
   gender: male
   species: flkkhazar
-  born: "348.301"
+  born: "268.301"
   died: null
   height: 5' 0"
   weight: 185 lbs

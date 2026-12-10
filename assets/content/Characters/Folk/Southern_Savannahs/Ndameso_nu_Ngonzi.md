@@ -19,7 +19,7 @@ data:
     greatlubemo: {rank: 3}
   gender: male
   species: humanflk
-  born: "666.90"
+  born: "586.90"
   died: null
   height: 5' 11"
   weight: 168 lbs

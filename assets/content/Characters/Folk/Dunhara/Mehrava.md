@@ -16,7 +16,7 @@ data:
   affiliations: {strmcltsbzhrms: {rank: 4, office: Ruzhogar}}
   gender: female
   species: humanflk
-  born: "664.280"
+  born: "584.280"
   died: null
   height: 5' 8"
   weight: 126 lbs

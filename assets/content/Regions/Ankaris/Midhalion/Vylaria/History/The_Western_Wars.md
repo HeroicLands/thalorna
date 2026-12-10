@@ -10,8 +10,8 @@ data:
   packFolder: vylaria
   events:
     - id: wars
-      when: ~140
-      until: ~418
+      when: ~60
+      until: ~338
       kind: war
       depth: region
       sources:

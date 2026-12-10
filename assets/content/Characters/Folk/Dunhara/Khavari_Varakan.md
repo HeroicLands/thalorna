@@ -17,7 +17,7 @@ data:
   socialTies: {being-shadznkmrz: nemesis}
   gender: female
   species: humanflk
-  born: "670.25"
+  born: "590.25"
   died: null
   height: 5' 9"
   weight: 138 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {adanshreni: {rank: 4, office: Shroshtin}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "656.345"
+  born: "576.345"
   height: 5' 8"
   weight: 177 lbs
   frame: heavy

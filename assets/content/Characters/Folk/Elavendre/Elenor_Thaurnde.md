@@ -19,7 +19,7 @@ data:
   socialTies: {being-belrktrvnl: friend, being-jeldormorlin: rival}
   gender: female
   species: humanflk
-  born: "674.50"
+  born: "594.50"
   died: null
   height: 5' 4"
   weight: 124 lbs

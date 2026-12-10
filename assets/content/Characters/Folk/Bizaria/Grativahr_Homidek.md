@@ -16,7 +16,7 @@ data:
   affiliations: {mgstrcythls: {rank: 1, office: Magistrate}, byzarianlg: {rank: 3}}
   gender: male
   species: humanflk
-  born: "675.301"
+  born: "595.301"
   died: null
   height: 5' 11"
   weight: 165 lbs

@@ -14,7 +14,7 @@ data:
   affiliations: {cmmndnpdfrt: {rank: 3, office: Commander}}
   gender: male
   species: humanflk
-  born: "652.244"
+  born: "572.244"
   packFolder: midhalionvylaria
 ---
 

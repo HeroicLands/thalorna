@@ -10,8 +10,8 @@ data:
   packFolder: velanthia
   events:
     - id: jarls
-      when: ~625
-      until: ~631
+      when: ~545
+      until: ~551
       kind: war
       depth: region
       sources:

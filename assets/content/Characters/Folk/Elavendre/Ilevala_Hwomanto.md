@@ -17,7 +17,7 @@ data:
   socialTies: {being-sirnelekalpi: friend}
   gender: female
   species: flksenali
-  born: "240.190"
+  born: "160.190"
   died: null
   height: 5' 10"
   weight: 130 lbs

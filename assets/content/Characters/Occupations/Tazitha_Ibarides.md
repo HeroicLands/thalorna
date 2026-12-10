@@ -16,7 +16,7 @@ data:
   affiliations: {pelagora: {rank: 4}, karnavos: {rank: 1}}
   gender: female
   species: humanflk
-  born: 691.53
+  born: 611.53
   height: 6' 1"
   weight: 174 lbs
   frame: light

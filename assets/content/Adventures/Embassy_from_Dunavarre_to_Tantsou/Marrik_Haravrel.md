@@ -15,7 +15,7 @@ data:
   affiliations: {kingdmdnvr: {rank: 2}}
   gender: male
   species: humanflk
-  born: "678.090"
+  born: "598.090"
   died: null
   height: 5' 11"
   weight: 185 lbs

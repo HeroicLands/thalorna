@@ -17,7 +17,7 @@ data:
   socialTies: {being-rudavahfrd: acquaintance}
   gender: female
   species: humanflk
-  born: "675.170"
+  born: "595.170"
   died: null
   height: 5' 7"
   weight: 149 lbs

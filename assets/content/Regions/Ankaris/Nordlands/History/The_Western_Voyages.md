@@ -10,7 +10,7 @@ data:
   packFolder: nordlands
   events:
     - id: testing
-      when: 699
+      when: 619
       kind: contact
       depth: region
       stated: {calendar: domseycount, text: "413 SG"}
@@ -28,7 +28,7 @@ data:
       unresolved:
         - whether the jarl sailed west to find the land or to see if the land he had heard of was there
     - id: greatraid
-      when: 707
+      when: 627
       kind: catastrophe
       depth: region
       stated: {calendar: domseycount, text: "421 PR"}
@@ -49,7 +49,7 @@ data:
           agrees: full
       unresolved: [whether the jarl was warned of the weather and sailed anyway]
     - id: modestraid
-      when: 719
+      when: 639
       kind: contact
       depth: region
       stated: {calendar: domseycount, text: "433 PR"}

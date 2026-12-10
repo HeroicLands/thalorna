@@ -16,7 +16,7 @@ data:
   affiliations: {xilanixlan: {rank: 3, office: Master of the Blessing}}
   gender: male
   species: humanflk
-  born: "675.233"
+  born: "595.233"
   died: null
   height: 5' 6"
   weight: 150 lbs

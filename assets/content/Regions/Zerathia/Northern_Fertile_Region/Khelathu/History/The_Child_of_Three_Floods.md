@@ -9,8 +9,8 @@ data:
   culture: khelathiclt
   packFolder: regkhhist
   events:
-    - when: 470
-      stated: {calendar: khelathclndr, text: "2580 HM"}
+    - when: 390
+      stated: {calendar: khelathclndr, text: "2500 HM"}
       kind: founding
       depth: region
       sources: [lore-garauu, place-zugezer, place-galezkara, being-garaumeqesxv]

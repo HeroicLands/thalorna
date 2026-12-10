@@ -16,7 +16,7 @@ data:
   affiliations: {suvrgrjnpd: {rank: 3, office: Sabhasadaka}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: 678.164
+  born: 598.164
   height: 5' 6"
   weight: 135 lbs
   frame: medium

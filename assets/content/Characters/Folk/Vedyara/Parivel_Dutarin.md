@@ -16,7 +16,7 @@ data:
   affiliations: {bhumipal: {rank: 4, office: Dutsa}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "676.132"
+  born: "596.132"
   height: 5' 6"
   weight: 152 lbs
   frame: medium

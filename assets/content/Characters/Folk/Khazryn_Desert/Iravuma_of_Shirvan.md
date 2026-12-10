@@ -18,7 +18,7 @@ data:
     khzrncnfdrtn: {rank: 2, office: Steward of the Exile Court}
   gender: female
   species: humanflk
-  born: "670.025"
+  born: "590.025"
   died: null
   height: 5' 0"
   weight: 114 lbs

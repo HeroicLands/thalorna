@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmlvndr: {rank: 2}, pozeras: {rank: 1}}
   gender: male
   species: humanflk
-  born: "673.18"
+  born: "593.18"
   height: 6'
   weight: 181 lbs
   frame: medium

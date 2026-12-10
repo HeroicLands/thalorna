@@ -16,7 +16,7 @@ data:
   affiliations: {pikultzumaq: {rank: 4, office: Keeper of the Door}}
   gender: male
   species: humanflk
-  born: "663.033"
+  born: "583.033"
   died: null
   height: 5' 6"
   weight: 153 lbs

@@ -17,7 +17,7 @@ data:
   socialTies: {being-orqazjilaq: rival}
   gender: female
   species: humanflk
-  born: "686.150"
+  born: "606.150"
   died: null
   height: 5' 7"
   weight: 132 lbs

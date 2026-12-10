@@ -16,7 +16,7 @@ data:
   affiliations: {kanixhakan: {rank: 3, office: Ts'ultsik}}
   gender: male
   species: humanflk
-  born: "670.040"
+  born: "590.040"
   died: null
   height: 5' 5"
   weight: 175 lbs

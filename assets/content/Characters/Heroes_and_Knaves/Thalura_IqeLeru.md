@@ -20,7 +20,7 @@ data:
     genzetgarau: {rank: 1, office: Judicial and Religious Advisor}
   gender: female
   species: humanflk
-  born: 680.276
+  born: 600.276
   height: 5' 7"
   weight: 140 lbs
   frame: light

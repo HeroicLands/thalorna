@@ -16,7 +16,7 @@ data:
   affiliations: {chendrapur: {rank: 5, office: Koshadyoksha}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "662.148"
+  born: "582.148"
   height: 5' 9"
   weight: 181 lbs
   frame: heavy

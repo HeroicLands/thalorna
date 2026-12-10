@@ -17,7 +17,7 @@ data:
   socialTies: {being-kulaneiavolut: acquaintance}
   gender: male
   species: humanflk
-  born: "666.130"
+  born: "586.130"
   died: null
   height: 5' 7"
   weight: 150 lbs

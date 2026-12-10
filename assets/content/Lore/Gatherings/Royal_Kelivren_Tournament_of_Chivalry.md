@@ -10,7 +10,7 @@ data:
   packFolder: eilwith
   events:
     - id: tournament
-      when: ~420
+      when: ~340
       recurs: {every: 1}
       depth: region
       sources: [place-kelivren, affiliation-justbladeordr, affiliation-kingdmdnvr]

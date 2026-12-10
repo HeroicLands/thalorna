@@ -16,7 +16,7 @@ data:
   affiliations: {tokchiaska: {rank: 4, office: Hayo Hasko}}
   gender: male
   species: humanflk
-  born: "646.140"
+  born: "566.140"
   died: null
   height: 5' 8"
   weight: 160 lbs

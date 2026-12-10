@@ -15,7 +15,7 @@ data:
   affiliations: {sazumun: {rank: 4, office: [Merchant Prince, Speaker of the House of Factors]}}
   gender: male
   species: humanflk
-  born: "656.318"
+  born: "576.318"
   died: null
   packFolder: midhaliontaruzel
 ---

@@ -16,7 +16,7 @@ data:
   affiliations: {deltaselatu: {rank: 3, office: Overseer of the Sea-Gate}, empireakhlth: {rank: 3}}
   gender: male
   species: humanflk
-  born: "669.240"
+  born: "589.240"
   died: null
   height: 5' 8"
   weight: 172 lbs

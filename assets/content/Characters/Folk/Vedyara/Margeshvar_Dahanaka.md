@@ -16,7 +16,7 @@ data:
   affiliations: {gomarga: {rank: 4, office: Margapala}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "668.125"
+  born: "588.125"
   height: 5' 5"
   weight: 148 lbs
   frame: medium

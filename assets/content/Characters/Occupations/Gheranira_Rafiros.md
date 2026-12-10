@@ -16,7 +16,7 @@ data:
   affiliations: {theradon: {rank: 4}, selmoros: {rank: 1}}
   gender: female
   species: humanflk
-  born: 687.339
+  born: 607.339
   height: 5' 11"
   weight: 148 lbs
   frame: light

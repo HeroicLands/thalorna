@@ -16,7 +16,7 @@ data:
   affiliations: {nqkhkrtrb: {rank: 3, office: Grain-Factor}}
   gender: male
   species: humanflk
-  born: "670.308"
+  born: "590.308"
   died: null
   height: 5' 7"
   weight: 147 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {puqilchaqun: {rank: 1}}
   gender: male
   species: humanflk
-  born: "690.301"
+  born: "610.301"
   died: null
   height: 5' 7"
   weight: 158 lbs

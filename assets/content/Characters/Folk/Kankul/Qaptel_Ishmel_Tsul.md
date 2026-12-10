@@ -18,7 +18,7 @@ data:
     ixilanchalix: {rank: 3, office: Master of the Monoliths}
   gender: male
   species: humanflk
-  born: "679.005"
+  born: "599.005"
   died: null
   height: 5' 8"
   weight: 165 lbs

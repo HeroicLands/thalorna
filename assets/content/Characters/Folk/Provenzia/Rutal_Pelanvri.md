@@ -20,7 +20,7 @@ data:
   socialTies: {being-jarvelplnvr: friend, being-velzoreaitv: rival, being-kralenldrvn: rival}
   gender: male
   species: humanflk
-  born: "668.145"
+  born: "588.145"
   died: null
   height: 6' 0"
   weight: 190 lbs

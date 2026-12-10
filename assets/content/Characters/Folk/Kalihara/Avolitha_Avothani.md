@@ -21,7 +21,7 @@ data:
     being-kuaelitheinao: acquaintance
   gender: female
   species: humanflk
-  born: "664.60"
+  born: "584.60"
   died: null
   height: 5' 6"
   weight: 145 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {pelagora: {rank: 4}, lizelas: {rank: 1}}
   gender: male
   species: humanflk
-  born: 670.91
+  born: 590.91
   height: 6'
   weight: 183 lbs
   frame: heavy

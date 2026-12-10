@@ -16,7 +16,7 @@ data:
   affiliations: {ixilanchalix: {rank: 3, office: [Ch'alish, Keeper of the Star-Houses]}}
   gender: female
   species: humanflk
-  born: "662.200"
+  born: "582.200"
   died: null
   height: 5' 5"
   weight: 135 lbs

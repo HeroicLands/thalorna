@@ -16,7 +16,7 @@ data:
   affiliations: {xaqikhanal: {rank: 3, office: [Ch'alishbal Ts'ab, Speaker of the First Water]}}
   gender: female
   species: humanflk
-  born: "678.118"
+  born: "598.118"
   died: null
   height: 5' 1"
   weight: 125 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {tjdrtrb: {rank: 3, office: Mound-Keeper}}
   gender: male
   species: humanflk
-  born: "651.327"
+  born: "571.327"
   died: null
   height: 5' 10"
   weight: 184 lbs

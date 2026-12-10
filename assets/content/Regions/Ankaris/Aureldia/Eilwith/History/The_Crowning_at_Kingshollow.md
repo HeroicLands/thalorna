@@ -9,7 +9,7 @@ data:
   culture: aelwythanclt
   packFolder: eilwith
   events:
-    - when: ~120
+    - when: ~40
       kind: founding
       depth: region
       sources: [place-kingsholow, affiliation-kngdmldrth, place-aldorathrgn]

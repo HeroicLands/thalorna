@@ -16,7 +16,7 @@ data:
   affiliations: {vyalendra2: {rank: 6, office: Loom-Master}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "659.326"
+  born: "579.326"
   height: 5' 5"
   weight: 165 lbs
   frame: heavy

@@ -16,7 +16,7 @@ data:
   affiliations: {bharyastan: {rank: 4, office: Samonta}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "655.250"
+  born: "575.250"
   height: 5' 1"
   weight: 112 lbs
   frame: medium

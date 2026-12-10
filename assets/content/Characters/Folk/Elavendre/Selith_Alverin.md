@@ -17,7 +17,7 @@ data:
   socialTies: {being-alenaalvrn: dependent, being-melvesaelarv: friend}
   gender: female
   species: humanflk
-  born: "677.40"
+  born: "597.40"
   died: null
   height: 5' 6"
   weight: 150 lbs

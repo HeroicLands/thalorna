@@ -16,7 +16,7 @@ data:
   affiliations: {tantsouempr: {rank: 3}}
   gender: male
   species: humanflk
-  born: "690.087"
+  born: "610.087"
   died: null
   height: 5' 7"
   weight: 136 lbs

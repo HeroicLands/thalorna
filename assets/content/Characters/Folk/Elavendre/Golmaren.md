@@ -17,7 +17,7 @@ data:
   socialTies: {being-keldiradhar: patron, being-lumredamoghor: friend}
   gender: male
   species: humanflk
-  born: "676.120"
+  born: "596.120"
   died: null
   height: 6' 0"
   weight: 178 lbs

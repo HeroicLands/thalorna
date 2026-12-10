@@ -16,7 +16,7 @@ data:
   affiliations: {frtrtryskrth: {rank: 4, office: Water-Warden}, eskrthsprts: {rank: 1}}
   gender: female
   species: humanflk
-  born: "656.40"
+  born: "576.40"
   died: null
   height: 5' 4"
   weight: 128 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {naliktzuqal: {rank: 3, office: [Ch'alish, Keeper of the Codex Ts'uqal]}}
   gender: male
   species: humanflk
-  born: "664.060"
+  born: "584.060"
   died: null
   height: 5' 9"
   weight: 155 lbs

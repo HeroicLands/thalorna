@@ -16,7 +16,7 @@ data:
   affiliations: {rajeprjnpd: {rank: 3}, vrnkpnthn: {rank: 1, office: Householder}}
   gender: male
   species: humanflk
-  born: "676.221"
+  born: "596.221"
   height: 5' 10"
   weight: 170 lbs
   frame: heavy

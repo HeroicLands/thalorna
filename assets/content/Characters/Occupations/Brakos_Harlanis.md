@@ -16,7 +16,7 @@ data:
   affiliations: {vylarinmpr: {rank: 4}, vylrnmltry: {rank: 2}, arldnpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: 695.84
+  born: 615.84
   height: 5' 4"
   weight: 115 lbs
   frame: scant

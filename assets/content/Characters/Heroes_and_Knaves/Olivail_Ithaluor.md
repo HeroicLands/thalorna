@@ -16,7 +16,7 @@ data:
   affiliations: {kalihara: {rank: 2}, brazemas: {rank: 1}}
   gender: female
   species: humanflk
-  born: 662.303
+  born: 582.303
   height: 5' 4"
   weight: 127 lbs
   frame: medium

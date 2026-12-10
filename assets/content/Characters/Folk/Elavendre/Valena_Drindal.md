@@ -17,7 +17,7 @@ data:
   socialTies: {being-sirrelurethr: patron}
   gender: female
   species: humanflk
-  born: "699.205"
+  born: "619.205"
   died: null
   height: 5' 4"
   weight: 115 lbs

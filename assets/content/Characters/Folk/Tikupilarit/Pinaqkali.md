@@ -17,7 +17,7 @@ data:
   socialTies: {being-aqtukuvla: patron, being-nalikivi: patron}
   gender: male
   species: humanflk
-  born: "709.60"
+  born: "629.60"
   died: null
   height: 4' 2"
   weight: 58 lbs

@@ -9,7 +9,7 @@ data:
   culture: vedyariclt
   packFolder: vedyara
   events:
-    - when: ~150
+    - when: ~70
       kind: dissolution
       depth: region
       sources:

@@ -17,7 +17,7 @@ data:
   socialTies: {being-telvamdrk: friend, being-valdantnvgrz: patron}
   gender: female
   species: humanflk
-  born: "685.205"
+  born: "605.205"
   died: null
   height: 5' 8"
   weight: 140 lbs

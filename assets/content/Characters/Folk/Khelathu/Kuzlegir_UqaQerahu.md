@@ -16,7 +16,7 @@ data:
   affiliations: {lutgewaatis: {rank: 3}, genzetgewats: {rank: 1, office: Thaz'Lekhau}}
   gender: male
   species: humanflk
-  born: "659.200"
+  born: "579.200"
   died: null
   height: 5' 10"
   weight: 165 lbs

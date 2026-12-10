@@ -17,7 +17,7 @@ data:
   socialTies: {being-dorandarahil: patron}
   gender: male
   species: humanflk
-  born: "676.199"
+  born: "596.199"
   died: null
   height: 6' 0"
   weight: 196 lbs

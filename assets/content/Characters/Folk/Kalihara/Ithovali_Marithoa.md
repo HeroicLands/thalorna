@@ -23,7 +23,7 @@ data:
     being-kuethanireith: acquaintance
   gender: male
   species: humanflk
-  born: "667.22"
+  born: "587.22"
   died: null
   height: 5' 8"
   weight: 158 lbs

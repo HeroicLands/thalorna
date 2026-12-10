@@ -16,7 +16,7 @@ data:
   affiliations: {kanixhakan: {rank: 3, office: Master of the Chuqtik}}
   gender: female
   species: humanflk
-  born: "664.180"
+  born: "584.180"
   died: null
   height: 5' 1"
   weight: 135 lbs

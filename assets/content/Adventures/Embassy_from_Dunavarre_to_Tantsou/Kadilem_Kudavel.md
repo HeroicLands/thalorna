@@ -17,7 +17,7 @@ data:
   socialTies: {being-thaekliamaelvri: acquaintance, being-arancelavren: patron}
   gender: male
   species: humanflk
-  born: "691.310"
+  born: "611.310"
   died: null
   height: 5' 11"
   weight: 165 lbs

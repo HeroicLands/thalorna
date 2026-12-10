@@ -16,7 +16,7 @@ data:
   affiliations: {tzumaqkalanil: {rank: 4, office: [Warder of the Returned, Shepherd of the Damut]}}
   gender: male
   species: humanflk
-  born: "665.200"
+  born: "585.200"
   died: null
   height: 5' 6"
   weight: 152 lbs

@@ -17,7 +17,7 @@ data:
   socialTies: {being-budaqtoliz: dependent}
   gender: female
   species: humanflk
-  born: "681.100"
+  born: "601.100"
   died: null
   height: 5' 6"
   weight: 120 lbs

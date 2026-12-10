@@ -17,7 +17,7 @@ data:
   socialTies: {being-osetarahion: patron, being-ohnakensakwenta: acquaintance}
   gender: female
   species: humanflk
-  born: "706.95"
+  born: "626.95"
   died: null
   height: 4' 11"
   weight: 86 lbs

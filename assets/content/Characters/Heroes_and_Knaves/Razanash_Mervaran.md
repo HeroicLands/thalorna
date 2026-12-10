@@ -16,7 +16,7 @@ data:
   affiliations: {jbzrtrb: {rank: 4, office: Shaman}, zurathra: {rank: 3}}
   gender: female
   species: humanflk
-  born: 686.235
+  born: 606.235
   height: 5' 7"
   weight: 144 lbs
   frame: light

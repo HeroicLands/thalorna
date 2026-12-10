@@ -16,7 +16,7 @@ data:
   affiliations: {kingdmtrvn: {rank: 3, office: Keeper of the Hall}}
   gender: female
   species: humanflk
-  born: "658.12"
+  born: "578.12"
   died: null
   height: 5' 6"
   weight: 138 lbs

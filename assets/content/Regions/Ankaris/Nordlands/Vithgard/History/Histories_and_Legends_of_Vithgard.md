@@ -10,7 +10,7 @@ data:
   packFolder: vithgard
   events:
     - id: isdal
-      when: 630
+      when: 550
       kind: plague
       depth: region
       stated: {calendar: domseycount, text: "344 BG"}
@@ -28,7 +28,7 @@ data:
       unresolved:
         - what the sickness was, which one telling gives the face of a woman with a sieve and a sack
     - id: askholm
-      when: 679
+      when: 599
       kind: law
       depth: region
       stated: {calendar: domseycount, text: "393 SG"}

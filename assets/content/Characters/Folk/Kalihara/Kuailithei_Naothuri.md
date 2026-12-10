@@ -17,7 +17,7 @@ data:
   socialTies: {being-avolithaavoth: acquaintance, being-reithavaokuom: acquaintance}
   gender: female
   species: humanflk
-  born: "686.45"
+  born: "606.45"
   died: null
   height: 5' 3"
   weight: 122 lbs

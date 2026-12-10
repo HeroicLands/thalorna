@@ -21,7 +21,7 @@ data:
     affiliation-auricompct: nemesis
   gender: female
   species: humanflk
-  born: "676.318"
+  born: "596.318"
   died: null
   height: 5' 10"
   weight: 167 lbs

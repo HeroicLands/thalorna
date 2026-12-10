@@ -21,7 +21,7 @@ data:
     being-sldrsplvrn: friend
   gender: male
   species: humanflk
-  born: "661.302"
+  born: "581.302"
   died: null
   height: 5' 10"
   weight: 140 lbs

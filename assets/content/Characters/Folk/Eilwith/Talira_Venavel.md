@@ -17,7 +17,7 @@ data:
   socialTies: {being-alfrithbrnly: dependent, being-torvinasmvrn: acquaintance}
   gender: female
   species: humanflk
-  born: "682.210"
+  born: "602.210"
   died: null
   height: 5' 9"
   weight: 145 lbs

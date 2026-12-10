@@ -16,7 +16,7 @@ data:
   affiliations: {hvarnguides: {rank: 4, office: Storm-Reader}}
   gender: female
   species: humanflk
-  born: "668.142"
+  born: "588.142"
   height: 5' 3"
   weight: 137 lbs
   frame: heavy

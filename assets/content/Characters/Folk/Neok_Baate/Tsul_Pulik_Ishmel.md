@@ -16,7 +16,7 @@ data:
   affiliations: {piqalkulqat: {rank: 3, office: Warden of the Ruins}}
   gender: male
   species: humanflk
-  born: "650.022"
+  born: "570.022"
   died: null
   height: 5' 3"
   weight: 150 lbs

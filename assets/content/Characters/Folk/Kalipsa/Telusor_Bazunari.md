@@ -17,7 +17,7 @@ data:
   socialTies: {being-kubasornrd: acquaintance}
   gender: male
   species: humanflk
-  born: "672.160"
+  born: "592.160"
   died: null
   height: 5' 8"
   weight: 160 lbs

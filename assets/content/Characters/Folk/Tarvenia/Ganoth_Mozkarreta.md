@@ -18,7 +18,7 @@ data:
   socialTies: {being-alzemozold: patron, being-thelvarougar: friend}
   gender: male
   species: humanflk
-  born: "672.17"
+  born: "592.17"
   died: null
   height: 5' 8"
   weight: 168 lbs

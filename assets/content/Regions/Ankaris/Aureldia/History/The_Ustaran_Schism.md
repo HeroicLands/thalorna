@@ -9,7 +9,7 @@ data:
   packFolder: aureldia
   culture: aureldianclt
   events:
-    - when: ~220
+    - when: ~140
       kind: schism
       depth: world
       sources: [affiliation-blackflame]

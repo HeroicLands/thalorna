@@ -17,7 +17,7 @@ data:
   socialTies: {being-godstanhrdl: nemesis, being-alfmundkrtn: rival, being-bronnakh: rival}
   gender: female
   species: humanflk
-  born: "690.75"
+  born: "610.75"
   died: null
   height: 5' 7"
   weight: 130 lbs

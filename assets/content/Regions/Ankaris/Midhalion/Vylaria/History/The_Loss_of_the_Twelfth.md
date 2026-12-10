@@ -9,7 +9,7 @@ data:
   packFolder: vylaria
   events:
     - id: twelfth
-      when: ~680
+      when: ~600
       kind: battle
       depth: region
       sources:

@@ -16,7 +16,7 @@ data:
   affiliations: {shikhalaya: {rank: 6}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: 676.212
+  born: 596.212
   height: 5' 11"
   weight: 176 lbs
   frame: medium

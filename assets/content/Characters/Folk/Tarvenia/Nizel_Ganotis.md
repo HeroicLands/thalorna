@@ -17,7 +17,7 @@ data:
   socialTies: {being-frstrndrvs: nemesis, being-zenothaulmis: friend}
   gender: male
   species: humanflk
-  born: "671.333"
+  born: "591.333"
   died: null
   height: 6' 3"
   weight: 177 lbs

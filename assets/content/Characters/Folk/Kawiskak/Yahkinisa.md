@@ -16,7 +16,7 @@ data:
   affiliations: {apowak: {rank: 2, office: Lodge-shaker}}
   gender: female
   species: humanflk
-  born: "676.190"
+  born: "596.190"
   died: null
   height: 5' 2"
   weight: 111 lbs

@@ -20,7 +20,7 @@ data:
   socialTies: {being-teqemortegh: rival}
   gender: male
   species: humanflk
-  born: "655.300"
+  born: "575.300"
   died: null
   height: 5' 10"
   weight: 150 lbs

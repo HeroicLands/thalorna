@@ -17,7 +17,7 @@ data:
   socialTies: {being-tarlasplnvr: patron, being-sateretrvl: rival}
   gender: female
   species: humanflk
-  born: "684.20"
+  born: "604.20"
   died: null
   height: 5' 5"
   weight: 135 lbs

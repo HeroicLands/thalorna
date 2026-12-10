@@ -19,7 +19,7 @@ data:
   socialTies: {being-rinzhowngsn: acquaintance}
   gender: male
   species: humanflk
-  born: "673.033"
+  born: "593.033"
   died: null
   height: 5' 10"
   weight: 181 lbs

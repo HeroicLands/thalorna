@@ -16,7 +16,7 @@ data:
   affiliations: {neokbaate: {rank: 6, office: Ish'kanmah}}
   gender: female
   species: humanflk
-  born: "664.190"
+  born: "584.190"
   died: null
   height: 5' 0"
   weight: 131 lbs

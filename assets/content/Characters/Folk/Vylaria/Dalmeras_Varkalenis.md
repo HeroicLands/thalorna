@@ -27,7 +27,7 @@ data:
     being-ankhelossath: friend
   gender: male
   species: humanflk
-  born: "678.302"
+  born: "598.302"
   died: null
   height: 5' 8"
   weight: 139 lbs

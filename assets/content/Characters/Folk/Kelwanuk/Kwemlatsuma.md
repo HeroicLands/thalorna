@@ -16,7 +16,7 @@ data:
   affiliations: {kelwanuk: {rank: 1, office: tsumamis}}
   gender: male
   species: humanflk
-  born: "664.52"
+  born: "584.52"
   died: null
   height: 5' 7"
   weight: 163 lbs

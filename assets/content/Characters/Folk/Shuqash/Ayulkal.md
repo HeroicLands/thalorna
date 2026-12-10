@@ -16,7 +16,7 @@ data:
   affiliations: {shuqash: {rank: 1}}
   gender: female
   species: humanflk
-  born: "651.18"
+  born: "571.18"
   died: null
   height: 5' 4"
   weight: 129 lbs

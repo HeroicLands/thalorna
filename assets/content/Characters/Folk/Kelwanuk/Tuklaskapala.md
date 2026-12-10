@@ -16,7 +16,7 @@ data:
   affiliations: {eaglehouse: {rank: 3, office: tukwamis}, kelwanuk: {rank: 2, office: tukwamis}}
   gender: male
   species: humanflk
-  born: "686.203"
+  born: "606.203"
   died: null
   height: 5' 6"
   weight: 130 lbs

@@ -19,7 +19,7 @@ data:
   socialTies: {being-ailemkrmys: friend}
   gender: male
   species: humanflk
-  born: "655.150"
+  born: "575.150"
   died: null
   height: 5' 9"
   weight: 153 lbs

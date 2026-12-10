@@ -15,7 +15,7 @@ data:
   affiliations: {vezakuni: {rank: 4, office: "Dirabum"}}
   gender: male
   species: humanflk
-  born: "655.143"
+  born: "575.143"
   died: null
   packFolder: midhaliontaruzel
 ---

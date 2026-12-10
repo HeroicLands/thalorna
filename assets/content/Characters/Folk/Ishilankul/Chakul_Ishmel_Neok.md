@@ -16,7 +16,7 @@ data:
   affiliations: {kanixhakan: {rank: 3, office: Keeper of the Temple Gardens}}
   gender: male
   species: humanflk
-  born: "656.330"
+  born: "576.330"
   died: null
   height: 5' 3"
   weight: 140 lbs

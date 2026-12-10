@@ -16,7 +16,7 @@ data:
   affiliations: {bharyastan: {rank: 4, office: [Samonta, Senapavi]}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "675.71"
+  born: "595.71"
   height: 5' 7"
   weight: 138 lbs
   frame: light

@@ -16,7 +16,7 @@ data:
   affiliations: {teyumi: {rank: 2, office: pelumota}}
   gender: female
   species: humanflk
-  born: "657.200"
+  born: "577.200"
   died: null
   height: 5' 1"
   weight: 118 lbs

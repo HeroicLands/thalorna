@@ -19,7 +19,7 @@ data:
     greatlubemo: {rank: 3, office: Convener}
   gender: female
   species: humanflk
-  born: "669.90"
+  born: "589.90"
   died: null
   height: 5' 9"
   weight: 148 lbs

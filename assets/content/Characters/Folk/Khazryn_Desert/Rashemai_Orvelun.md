@@ -16,7 +16,7 @@ data:
   affiliations: {cnclprinces: {rank: 1, office: Keeper of the Codes}, khzrncnfdrtn: {rank: 4}}
   gender: male
   species: humanflk
-  born: "661.127"
+  born: "581.127"
   died: null
   height: 5' 10"
   weight: 132 lbs

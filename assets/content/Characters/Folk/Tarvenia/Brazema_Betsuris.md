@@ -17,7 +17,7 @@ data:
   socialTies: {being-domthgrvth: patron}
   gender: female
   species: humanflk
-  born: "662.296"
+  born: "582.296"
   died: null
   height: 5' 7"
   weight: 146 lbs

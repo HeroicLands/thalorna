@@ -16,7 +16,7 @@ data:
   affiliations: {dongarutrb: {rank: 4, office: Chieftain}, okharis: {rank: 3}}
   gender: male
   species: humanflk
-  born: "681.150"
+  born: "601.150"
   died: null
   height: 5' 10"
   weight: 176 lbs

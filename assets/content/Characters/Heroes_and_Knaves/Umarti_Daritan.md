@@ -16,7 +16,7 @@ data:
   affiliations: {bhumipal: {rank: 2}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: 689.301
+  born: 609.301
   height: 5' 5"
   weight: 128 lbs
   frame: light

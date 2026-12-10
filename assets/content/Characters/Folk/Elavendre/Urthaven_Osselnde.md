@@ -17,7 +17,7 @@ data:
   socialTies: {being-nsvrskelvas: patron, being-dorlenkirs: nemesis}
   gender: male
   species: humanflk
-  born: "677.200"
+  born: "597.200"
   died: null
   height: 5' 9"
   weight: 205 lbs

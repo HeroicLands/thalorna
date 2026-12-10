@@ -17,7 +17,7 @@ data:
   socialTies: {being-arznlsbrds: friend}
   gender: male
   species: humanflk
-  born: "672.178"
+  born: "592.178"
   died: null
   height: 5' 7"
   weight: 140 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {bharyastan: {rank: 4, office: Yuvarava}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "691.24"
+  born: "611.24"
   height: 5' 7"
   weight: 156 lbs
   frame: medium

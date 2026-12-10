@@ -24,7 +24,7 @@ data:
     being-velisndorrvl: rival
   gender: male
   species: humanflk
-  born: "660.95"
+  born: "580.95"
   died: null
   height: 6' 1"
   weight: 200 lbs

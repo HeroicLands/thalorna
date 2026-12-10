@@ -16,7 +16,7 @@ data:
   affiliations: {dnrktjnpd: {rank: 4, office: [Sabhasadaka, Danurachorya]}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "662.84"
+  born: "582.84"
   height: 5' 8"
   weight: 160 lbs
   frame: medium

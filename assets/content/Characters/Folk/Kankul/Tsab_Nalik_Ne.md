@@ -16,7 +16,7 @@ data:
   affiliations: {pikultzumaq: {rank: 5, office: Shepherd of the Degrading}}
   gender: male
   species: humanflk
-  born: "652.164"
+  born: "572.164"
   died: null
   height: 5' 3"
   weight: 156 lbs

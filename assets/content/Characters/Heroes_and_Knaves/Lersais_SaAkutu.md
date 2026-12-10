@@ -24,7 +24,7 @@ data:
     genzetzabu: {rank: 1}
   gender: male
   species: humanflk
-  born: 672.111
+  born: 592.111
   height: 6' 2"
   weight: 188 lbs
   frame: heavy

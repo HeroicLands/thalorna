@@ -20,7 +20,7 @@ data:
   affiliations: {byzarianlg: {rank: 2}, blackflame: {rank: 1}}
   gender: male
   species: humanflk
-  born: "677.200"
+  born: "597.200"
   height: 6' 4"
   weight: 235 lbs
   frame: heavy

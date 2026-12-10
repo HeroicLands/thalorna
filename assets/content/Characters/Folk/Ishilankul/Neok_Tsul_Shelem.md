@@ -16,7 +16,7 @@ data:
   affiliations: {kanixhakan: {rank: 3, office: Ul'omal}}
   gender: female
   species: humanflk
-  born: "667.250"
+  born: "587.250"
   died: null
   height: 5' 2"
   weight: 125 lbs

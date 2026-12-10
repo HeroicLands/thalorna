@@ -25,7 +25,7 @@ data:
     being-ilavorireikov: dependent
   gender: female
   species: humanflk
-  born: "659.48"
+  born: "579.48"
   died: null
   height: 5' 6"
   weight: 140 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {bhumipal: {rank: 5, office: Montrin}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "663.32"
+  born: "583.32"
   height: 5' 6"
   weight: 152 lbs
   frame: medium

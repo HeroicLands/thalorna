@@ -9,7 +9,7 @@ data:
   culture: vedyariclt
   packFolder: vedyara
   events:
-    - when: ~590
+    - when: ~510
       kind: accession
       depth: region
       sources: [affiliation-shikhalaya, place-suryagarha]

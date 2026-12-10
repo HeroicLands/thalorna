@@ -17,7 +17,7 @@ data:
   socialTies: {being-tholmaozku: friend, being-thelvartsol: acquaintance}
   gender: female
   species: humanflk
-  born: "659.200"
+  born: "579.200"
   died: null
   height: 5' 2"
   weight: 118 lbs

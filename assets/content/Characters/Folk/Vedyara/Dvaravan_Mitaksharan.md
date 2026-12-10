@@ -16,7 +16,7 @@ data:
   affiliations: {twilighths: {rank: 2, office: Doorkeeper}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "658.50"
+  born: "578.50"
   height: 5' 10"
   weight: 168 lbs
   frame: medium

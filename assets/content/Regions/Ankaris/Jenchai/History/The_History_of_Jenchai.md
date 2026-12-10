@@ -10,8 +10,8 @@ data:
   packFolder: jenchai
   events:
     - id: tengja
-      when: 693
-      until: 709
+      when: 613
+      until: 629
       kind: accession
       depth: region
       sources: [affiliation-jenchaiempr, affiliation-hojujaidmn, place-zojai]
@@ -44,7 +44,7 @@ data:
       unresolved:
         - which of the houses Henwo brought to heel before the Emperor conferred the office on him
     - id: henwodeath
-      when: "709.120"
+      when: "629.120"
       kind: death
       depth: region
       sources: [affiliation-hojujaidmn, place-yanwu]

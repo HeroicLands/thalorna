@@ -17,7 +17,7 @@ data:
   socialTies: {being-draskmilglrv: patron, being-ulthorvhrnd: rival}
   gender: female
   species: humanflk
-  born: "690.220"
+  born: "610.220"
   died: null
   height: 5' 7"
   weight: 135 lbs

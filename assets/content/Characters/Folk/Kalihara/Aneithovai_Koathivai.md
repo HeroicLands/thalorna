@@ -20,7 +20,7 @@ data:
   socialTies: {being-theimanukuom: friend, being-arovaelthein: rival}
   gender: female
   species: humanflk
-  born: "653.90"
+  born: "573.90"
   died: null
   height: 5' 3"
   weight: 118 lbs

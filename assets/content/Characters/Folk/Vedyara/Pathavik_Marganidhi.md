@@ -16,7 +16,7 @@ data:
   affiliations: {assmblycmpct: {rank: 1, office: Roads Committee}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "667.202"
+  born: "587.202"
   height: 5' 7"
   weight: 156 lbs
   frame: medium

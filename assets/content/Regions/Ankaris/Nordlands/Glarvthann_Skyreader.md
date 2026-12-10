@@ -16,7 +16,7 @@ data:
   affiliations: {jrldmfsnrvfj: {office: Jarl}}
   gender: male
   species: humanflk
-  born: "676.40"
+  born: "596.40"
   died: null
   packFolder: nordlands
 ---

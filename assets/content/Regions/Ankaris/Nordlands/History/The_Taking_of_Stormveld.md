@@ -10,7 +10,7 @@ data:
   packFolder: nordlands
   events:
     - id: taking
-      when: 660
+      when: 580
       kind: conquest
       depth: region
       stated: {calendar: domseycount, text: "374 SG"}

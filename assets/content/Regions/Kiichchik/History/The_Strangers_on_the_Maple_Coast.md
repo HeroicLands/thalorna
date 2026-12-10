@@ -10,7 +10,7 @@ data:
   packFolder: kiichchik
   events:
     - id: shipoffshore
-      when: 699
+      when: 619
       kind: contact
       depth: region
       sources: [affiliation-osetakona, place-tsiorhenrgn]
@@ -36,7 +36,7 @@ data:
           agrees: partly
       unresolved: [whether any of the men came ashore]
     - id: burnedvillage
-      when: 719
+      when: 639
       kind: battle
       depth: region
       sources: [affiliation-osetakona, place-tsiorhenten]

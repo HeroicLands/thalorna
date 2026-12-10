@@ -10,7 +10,7 @@ data:
   packFolder: nordlands
   events:
     - id: taking
-      when: 708
+      when: 628
       kind: founding
       depth: region
       stated: {calendar: domseycount, text: "422 PR"}

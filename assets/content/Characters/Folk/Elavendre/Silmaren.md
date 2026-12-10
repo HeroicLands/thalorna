@@ -17,7 +17,7 @@ data:
   socialTies: {being-alenaalvrn: acquaintance, being-denrikrnkrs: nemesis}
   gender: male
   species: humanflk
-  born: "661.250"
+  born: "581.250"
   died: null
   height: 5' 9"
   weight: 150 lbs

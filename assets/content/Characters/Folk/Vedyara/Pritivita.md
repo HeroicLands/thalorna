@@ -16,7 +16,7 @@ data:
   affiliations: {bharyastan: {rank: 6}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "648.74"
+  born: "568.74"
   height: 5' 9"
   weight: 164 lbs
   frame: medium

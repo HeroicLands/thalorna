@@ -16,7 +16,7 @@ data:
   affiliations: {pikob: {rank: 3, office: Master of the Platforms}}
   gender: male
   species: humanflk
-  born: "663.171"
+  born: "583.171"
   died: null
   height: 5' 6"
   weight: 153 lbs

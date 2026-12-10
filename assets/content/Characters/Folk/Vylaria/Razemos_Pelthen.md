@@ -21,7 +21,7 @@ data:
     affiliation-citywatchorz: rival
   gender: male
   species: humanflk
-  born: "677.150"
+  born: "597.150"
   died: null
   height: 6' 0"
   weight: 205 lbs

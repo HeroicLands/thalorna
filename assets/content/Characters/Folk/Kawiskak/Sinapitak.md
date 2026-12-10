@@ -17,7 +17,7 @@ data:
   socialTies: {being-kawiskasin: friend, being-loshiwinte: acquaintance}
   gender: female
   species: humanflk
-  born: "685.130"
+  born: "605.130"
   died: null
   height: 5' 4"
   weight: 128 lbs

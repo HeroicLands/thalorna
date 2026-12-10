@@ -10,7 +10,7 @@ data:
   packFolder: vylaria
   events:
     - id: delta
-      when: 377
+      when: 297
       kind: conquest
       depth: region
       sources:

@@ -18,7 +18,7 @@ data:
     kayikchalix: {rank: 3, office: [Ch'alish, Master of the Living Flame]}
   gender: male
   species: humanflk
-  born: "667.020"
+  born: "587.020"
   died: null
   height: 5' 3"
   weight: 155 lbs

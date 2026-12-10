@@ -17,7 +17,7 @@ data:
   socialTies: {being-solkimervtn: friend, being-nelamzsatr: friend, being-cholsamtlm: friend}
   gender: male
   species: humanflk
-  born: "653.75"
+  born: "573.75"
   died: null
   height: 5' 8"
   weight: 175 lbs

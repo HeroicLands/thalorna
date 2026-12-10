@@ -16,7 +16,7 @@ data:
   affiliations: {olvenia: {rank: 3}}
   gender: male
   species: humanflk
-  born: "668.136"
+  born: "588.136"
   died: null
   height: 6' 0"
   weight: 154 lbs

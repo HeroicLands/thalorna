@@ -14,7 +14,7 @@ data:
   affiliations: {}
   gender: male
   species: humanflk
-  born: 669.302
+  born: 589.302
   packFolder: midhaliontaruzel
 ---
 

@@ -16,7 +16,7 @@ data:
   affiliations: {shikhalaya: {rank: 4, office: Yuvarava}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "699.161"
+  born: "619.161"
   height: 5' 5"
   weight: 148 lbs
   frame: medium

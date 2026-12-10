@@ -16,7 +16,7 @@ data:
   affiliations: {lizelas: {rank: 3, office: Sarnor}}
   gender: male
   species: humanflk
-  born: "680.250"
+  born: "600.250"
   died: null
   height: 5' 6"
   weight: 150 lbs

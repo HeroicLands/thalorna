@@ -17,7 +17,7 @@ data:
   socialTies: {being-ithuneikuetho: friend}
   gender: male
   species: humanflk
-  born: "683.110"
+  born: "603.110"
   died: null
   height: 5' 9"
   weight: 165 lbs

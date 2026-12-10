@@ -21,7 +21,7 @@ data:
   socialTies: {being-mazinanshirz: dependent}
   gender: male
   species: humanflk
-  born: "659.200"
+  born: "579.200"
   died: null
   height: 5' 9"
   weight: 148 lbs

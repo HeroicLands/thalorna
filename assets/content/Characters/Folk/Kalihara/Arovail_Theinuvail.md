@@ -26,7 +26,7 @@ data:
     being-avotharikoalu: dependent
   gender: male
   species: humanflk
-  born: "650.118"
+  born: "570.118"
   died: null
   height: 5' 10"
   weight: 141 lbs

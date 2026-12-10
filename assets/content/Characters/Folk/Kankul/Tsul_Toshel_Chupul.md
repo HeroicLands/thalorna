@@ -16,7 +16,7 @@ data:
   affiliations: {kankul: {rank: 6, office: "Ha'nalmah"}}
   gender: male
   species: humanflk
-  born: "673.055"
+  born: "593.055"
   died: null
   height: 5' 4"
   weight: 130 lbs

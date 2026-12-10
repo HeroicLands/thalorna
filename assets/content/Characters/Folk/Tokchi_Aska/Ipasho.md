@@ -16,7 +16,7 @@ data:
   affiliations: {tokchiaska: {rank: 3, office: Tokchi Hapilo}}
   gender: male
   species: humanflk
-  born: "649.250"
+  born: "569.250"
   died: null
   height: 5' 8"
   weight: 176 lbs

@@ -17,7 +17,7 @@ data:
     courtkeepers: {rank: 2, office: [Caller of the Count, Keeper of the Judgment Stones]}
   gender: male
   species: humanflk
-  born: "677.253"
+  born: "597.253"
   died: null
   height: 5' 6"
   weight: 150 lbs

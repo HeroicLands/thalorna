@@ -16,7 +16,7 @@ data:
   affiliations: {vyalendra2: {rank: 3, office: Dutsa}, vrnkpnthn: {rank: 1}}
   gender: female
   species: humanflk
-  born: "674.340"
+  born: "594.340"
   height: 5' 5"
   weight: 110 lbs
   frame: light

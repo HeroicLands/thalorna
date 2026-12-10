@@ -18,7 +18,7 @@ data:
     ardavon: {rank: 3, office: Sentan}
   gender: male
   species: humanflk
-  born: 684.164
+  born: 604.164
   height: 5' 9"
   weight: 159 lbs
   frame: medium

@@ -17,7 +17,7 @@ data:
   socialTies: {being-tiyupchim: friend}
   gender: female
   species: humanflk
-  born: "707.200"
+  born: "627.200"
   died: null
   height: 4' 9"
   weight: 80 lbs

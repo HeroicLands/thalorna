@@ -17,7 +17,7 @@ data:
   socialTies: {being-bujaltoliz: acquaintance}
   gender: male
   species: humanflk
-  born: "669.073"
+  born: "589.073"
   died: null
   height: 5' 4"
   weight: 135 lbs

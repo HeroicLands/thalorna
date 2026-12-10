@@ -16,7 +16,7 @@ data:
   affiliations: {tokchiaska: {rank: 4, office: Kiyo Imala}}
   gender: male
   species: humanflk
-  born: "675.61"
+  born: "595.61"
   died: null
   height: 5' 8"
   weight: 176 lbs

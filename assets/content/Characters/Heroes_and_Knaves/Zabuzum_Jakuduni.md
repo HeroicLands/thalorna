@@ -17,7 +17,7 @@ data:
   affiliations: {thetamzir: {rank: 4, office: Captain}, cnfdrtntrzlnstts: {rank: 3}}
   gender: male
   species: humanflk
-  born: 685.191
+  born: 605.191
   height: 6' 2"
   weight: 180 lbs
   frame: medium

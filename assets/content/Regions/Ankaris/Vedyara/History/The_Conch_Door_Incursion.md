@@ -9,7 +9,7 @@ data:
   culture: vedyariclt
   packFolder: vedyara
   events:
-    - when: ~320
+    - when: ~240
       kind: conquest
       depth: region
       sources:

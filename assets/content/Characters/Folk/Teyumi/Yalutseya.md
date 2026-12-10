@@ -16,7 +16,7 @@ data:
   affiliations: {teyumi: {rank: 3, office: hosamota}}
   gender: female
   species: humanflk
-  born: "659.80"
+  born: "579.80"
   died: null
   height: 5' 1"
   weight: 110 lbs

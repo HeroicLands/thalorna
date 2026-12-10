@@ -9,7 +9,7 @@ data:
   packFolder: vylaria
   events:
     - id: marsh
-      when: 520
+      when: 440
       kind: battle
       depth: region
       sources:

@@ -23,7 +23,7 @@ data:
     affiliation-brnngbrnd: rival
   gender: male
   species: humanflk
-  born: "678.90"
+  born: "598.90"
   died: null
   height: 5' 10"
   weight: 180 lbs

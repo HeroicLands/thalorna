@@ -16,7 +16,7 @@ data:
   affiliations: {garzekhemulu: {rank: 2}}
   gender: "male"
   species: humanflk
-  born: "671.196"
+  born: "591.196"
   died: null
   height: 6' 1"
   weight: 198 lbs

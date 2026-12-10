@@ -10,7 +10,7 @@ data:
   packFolder: nordlands
   events:
     - id: outbreak
-      when: 420
+      when: 340
       kind: war
       depth: region
       stated: {calendar: domseycount, text: "134 KW"}
@@ -28,7 +28,7 @@ data:
       unresolved:
         - whether the Malagnan claim was ever heard at a sitting, or only pressed by host
     - id: skalfvatan
-      when: 466
+      when: 386
       kind: battle
       depth: region
       stated: {calendar: domseycount, text: "180 KW"}
@@ -60,7 +60,7 @@ data:
         - whether Nordheim's rune-workers had any hand in the ice, which Malagna asserts and no skald outside Malagna sings
         - where Gnirthorv's arm-ring lies, which nobody has brought up
     - id: peace
-      when: 471
+      when: 391
       kind: treaty
       depth: region
       stated: {calendar: domseycount, text: "185 KW"}

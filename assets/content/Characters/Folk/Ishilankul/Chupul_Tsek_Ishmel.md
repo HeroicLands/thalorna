@@ -16,7 +16,7 @@ data:
   affiliations: {shaqalob: {rank: 3, office: Speaker of the Sentence}}
   gender: male
   species: humanflk
-  born: "662.058"
+  born: "582.058"
   died: null
   height: 5' 9"
   weight: 144 lbs

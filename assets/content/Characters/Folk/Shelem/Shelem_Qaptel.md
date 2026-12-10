@@ -16,7 +16,7 @@ data:
   affiliations: {xelem: {rank: 5}}
   gender: female
   species: humanflk
-  born: "665.300"
+  born: "585.300"
   died: null
   height: 5' 0"
   weight: 105 lbs

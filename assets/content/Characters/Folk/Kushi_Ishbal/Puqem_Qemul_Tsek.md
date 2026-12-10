@@ -16,7 +16,7 @@ data:
   affiliations: {tzuqilixbal: {rank: 3, office: [Ch'alish, Warden of the Threshold]}}
   gender: male
   species: humanflk
-  born: "653.201"
+  born: "573.201"
   died: null
   height: 5' 9"
   weight: 150 lbs

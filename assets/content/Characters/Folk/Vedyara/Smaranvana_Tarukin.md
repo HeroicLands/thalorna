@@ -16,7 +16,7 @@ data:
   affiliations: {bhrvdvbhon: {rank: 5, office: Smiritibhara}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "658.127"
+  born: "578.127"
   height: 5' 4"
   weight: 126 lbs
   frame: light

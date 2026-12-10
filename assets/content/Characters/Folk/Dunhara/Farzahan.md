@@ -17,7 +17,7 @@ data:
   socialTies: {being-shadznkmrz: patron, being-gidana: rival}
   gender: male
   species: humanflk
-  born: "689.40"
+  born: "609.40"
   died: null
   height: 5' 11"
   weight: 172 lbs

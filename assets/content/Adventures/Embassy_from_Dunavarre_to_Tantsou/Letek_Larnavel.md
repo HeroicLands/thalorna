@@ -17,7 +17,7 @@ data:
   socialTies: {being-arancelavren: patron, being-toradhtaravren: acquaintance}
   gender: male
   species: humanflk
-  born: "666.20"
+  born: "586.20"
   died: null
   height: 5' 10"
   weight: 190 lbs

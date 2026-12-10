@@ -16,7 +16,7 @@ data:
   affiliations: {cncldrgls: {rank: 2}, frctyvlthr: {rank: 2}, pozeras: {rank: 1}}
   gender: female
   species: humanflk
-  born: 692.161
+  born: 612.161
   height: 5' 9"
   weight: 143 lbs
   frame: light

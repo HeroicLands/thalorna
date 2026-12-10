@@ -10,7 +10,7 @@ data:
   packFolder: vrystwald
   events:
     - id: waking
-      when: ~532
+      when: ~452
       kind: catastrophe
       depth: region
       stated: {calendar: wintertally, text: "193 SR"}
@@ -34,7 +34,7 @@ data:
       unresolved:
         - which of the three villages fell first, and why none of them called the others
     - id: burning
-      when: ~536
+      when: ~456
       kind: battle
       depth: region
       stated: {calendar: wintertally, text: "197 SR"}

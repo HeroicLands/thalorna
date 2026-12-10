@@ -17,7 +17,7 @@ data:
   socialTies: {being-melvrelvns: patron, being-kelnstylgn: friend}
   gender: male
   species: humanflk
-  born: "673.300"
+  born: "593.300"
   died: null
   height: 5' 8"
   weight: 150 lbs

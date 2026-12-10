@@ -42,16 +42,16 @@ data:
       marker: YKR
       start: null
     - {shortcode: firstaugs, name: The First Orzoi, abbreviation: FA, marker: YFA, start: 1}
-    - {shortcode: ageconquest, name: The Age of Conquest, abbreviation: AC, marker: YAC, start: 96}
+    - {shortcode: ageconquest, name: The Age of Conquest, abbreviation: AC, marker: YAC, start: 16}
     - shortcode: threeeagles
       name: The Years of Three Eagles
       abbreviation: TE
       marker: YTE
-      start: 389
-    - {shortcode: restoration, name: The Restoration, abbreviation: RS, marker: YRS, start: 406}
-    - {shortcode: thedrift, name: The Drift, abbreviation: DR, marker: YDR, start: 512}
-    - {shortcode: thecore, name: The Core, abbreviation: CO, marker: YCO, start: 620}
-    - {shortcode: aftershoals, name: After the Shoals, abbreviation: AS, marker: YAS, start: 708}
+      start: 309
+    - {shortcode: restoration, name: The Restoration, abbreviation: RS, marker: YRS, start: 326}
+    - {shortcode: thedrift, name: The Drift, abbreviation: DR, marker: YDR, start: 432}
+    - {shortcode: thecore, name: The Core, abbreviation: CO, marker: YCO, start: 540}
+    - {shortcode: aftershoals, name: After the Shoals, abbreviation: AS, marker: YAS, start: 628}
   formats: {std: "D MMMM Y GGG"}
   packFolder: vylaria
 ---

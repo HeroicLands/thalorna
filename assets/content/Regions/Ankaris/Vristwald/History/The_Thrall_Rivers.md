@@ -10,8 +10,8 @@ data:
   packFolder: vrystwald
   events:
     - id: rivers
-      when: 660
-      until: ~670
+      when: 580
+      until: ~590
       kind: making
       depth: region
       stated: {calendar: wintertally, text: "1 TR"}
@@ -52,7 +52,7 @@ data:
       unresolved:
         - how many of Stormveld's thralls came down the forest's rivers, which nobody on either end has counted
     - id: killing
-      when: ~672
+      when: ~592
       kind: law
       depth: region
       stated: {calendar: wintertally, text: "13 TR"}

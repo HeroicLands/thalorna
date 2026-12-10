@@ -18,7 +18,7 @@ data:
     nkaruthar: {rank: 3, office: Korthari Nkaring}
   gender: male
   species: humanflk
-  born: "672.200"
+  born: "592.200"
   died: null
   height: 6' 0"
   weight: 196 lbs

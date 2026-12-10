@@ -18,7 +18,7 @@ data:
     itsanihierarchy: {rank: 4, office: First of the Blood-Workers}
   gender: male
   species: humanflk
-  born: "669.010"
+  born: "589.010"
   died: null
   height: 5' 9"
   weight: 185 lbs

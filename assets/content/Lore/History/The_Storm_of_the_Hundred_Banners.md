@@ -8,7 +8,7 @@ tags: [history, spine]
 data:
   packFolder: settinglore
   events:
-    - when: ~315
+    - when: ~235
       kind: conquest
       depth: world
       sources:

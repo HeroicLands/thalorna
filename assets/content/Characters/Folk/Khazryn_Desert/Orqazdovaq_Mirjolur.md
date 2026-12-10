@@ -17,7 +17,7 @@ data:
   socialTies: {being-orqazjilaq: patron}
   gender: male
   species: humanflk
-  born: "700.200"
+  born: "620.200"
   died: null
   height: 5' 9"
   weight: 148 lbs

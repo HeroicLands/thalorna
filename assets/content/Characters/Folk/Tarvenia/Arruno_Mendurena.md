@@ -20,7 +20,7 @@ data:
   socialTies: {being-soraineleper: friend}
   gender: male
   species: humanflk
-  born: "664.240"
+  born: "584.240"
   died: null
   height: 6' 0"
   weight: 185 lbs

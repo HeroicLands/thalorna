@@ -16,7 +16,7 @@ data:
   affiliations: {vrkrtrb: {rank: 3, office: Silver-Rider}}
   gender: male
   species: humanflk
-  born: "686.165"
+  born: "606.165"
   died: null
   height: 5' 8"
   weight: 181 lbs

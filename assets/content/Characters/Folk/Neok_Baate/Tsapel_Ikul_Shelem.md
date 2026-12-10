@@ -16,7 +16,7 @@ data:
   affiliations: {piqalkulqat: {rank: 3, office: Master of the Dedication}}
   gender: female
   species: humanflk
-  born: "667.211"
+  born: "587.211"
   died: null
   height: 5' 4"
   weight: 163 lbs

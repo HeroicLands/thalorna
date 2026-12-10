@@ -16,7 +16,7 @@ data:
   affiliations: {vylarinmpr: {rank: 3}, selmoros: {rank: 1}}
   gender: male
   species: humanflk
-  born: 668.331
+  born: 588.331
   height: 6'
   weight: 168 lbs
   frame: medium

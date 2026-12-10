@@ -16,7 +16,7 @@ data:
   affiliations: {kalihara: {rank: 2}, lizelas: {rank: 1}}
   gender: male
   species: humanflk
-  born: 686.76
+  born: 606.76
   height: 6'
   weight: 158 lbs
   frame: medium

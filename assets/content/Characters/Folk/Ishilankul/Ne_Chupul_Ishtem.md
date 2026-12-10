@@ -16,7 +16,7 @@ data:
   affiliations: {ixilankul: {rank: 3, office: "Ts'ulbal"}}
   gender: female
   species: humanflk
-  born: "676.230"
+  born: "596.230"
   died: null
   height: 5' 5"
   weight: 112 lbs

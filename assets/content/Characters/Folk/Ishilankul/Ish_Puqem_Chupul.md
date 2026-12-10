@@ -19,7 +19,7 @@ data:
     itzanpnthn: {rank: 3, office: [Ch'alish, Warden of the Sealed Chambers]}
   gender: male
   species: humanflk
-  born: "664.017"
+  born: "584.017"
   died: null
   height: 5' 5"
   weight: 135 lbs

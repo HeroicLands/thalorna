@@ -16,7 +16,7 @@ data:
   affiliations: {shuqash: {rank: 2, office: altuku}}
   gender: male
   species: humanflk
-  born: "681.050"
+  born: "601.050"
   died: null
   height: 5' 10"
   weight: 147 lbs

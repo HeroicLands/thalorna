@@ -8,7 +8,7 @@ tags: [history, hellad, peaceage]
 data:
   packFolder: byzaria
   events:
-    - when: ~226
+    - when: ~146
       kind: founding
       depth: region
       sources:

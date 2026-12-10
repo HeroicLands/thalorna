@@ -17,7 +17,7 @@ data:
   socialTies: {being-talvenekmrl: patron}
   gender: male
   species: humanflk
-  born: 693.97
+  born: 613.97
   height: 5' 9"
   weight: 176 lbs
   frame: heavy

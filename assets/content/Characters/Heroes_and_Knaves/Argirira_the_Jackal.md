@@ -19,7 +19,7 @@ data:
     jcklsthmrchs: {rank: 5, office: Warlord}
   gender: female
   species: humanflk
-  born: "679.80"
+  born: "599.80"
   height: 5' 8"
   weight: 146 lbs
   frame: medium

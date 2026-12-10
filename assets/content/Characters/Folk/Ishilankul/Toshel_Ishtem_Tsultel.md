@@ -16,7 +16,7 @@ data:
   affiliations: {ixilankul: {rank: 7, office: Ts'enmah}, takingsocs: {rank: 3}}
   gender: male
   species: humanflk
-  born: "675.150"
+  born: "595.150"
   died: null
   height: 5' 4"
   weight: 112 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {puqilchaqun: {rank: 3, office: Keeper of the Binding}}
   gender: female
   species: humanflk
-  born: "671.101"
+  born: "591.101"
   died: null
   height: 5' 5"
   weight: 110 lbs

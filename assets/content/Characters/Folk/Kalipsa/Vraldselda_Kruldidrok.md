@@ -17,7 +17,7 @@ data:
   socialTies: {affiliation-hsenorodari: rival}
   gender: female
   species: humanflk
-  born: "670.020"
+  born: "590.020"
   died: null
   height: 5' 7"
   weight: 145 lbs

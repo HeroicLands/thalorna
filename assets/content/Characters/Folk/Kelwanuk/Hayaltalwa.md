@@ -16,7 +16,7 @@ data:
   affiliations: {eaglehouse: {rank: 3, office: talwamis}, kelwanuk: {rank: 2, office: talwamis}}
   gender: male
   species: humanflk
-  born: "668.040"
+  born: "588.040"
   died: null
   height: 5' 6"
   weight: 150 lbs

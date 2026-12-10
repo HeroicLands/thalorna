@@ -16,7 +16,7 @@ data:
   affiliations: {bodekrtrb: {rank: 3, office: Well-Cutter}}
   gender: female
   species: humanflk
-  born: "692.307"
+  born: "612.307"
   died: null
   height: 5' 2"
   weight: 111 lbs

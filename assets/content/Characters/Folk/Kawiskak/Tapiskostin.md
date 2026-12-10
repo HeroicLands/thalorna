@@ -17,7 +17,7 @@ data:
   socialTies: {being-ospinosi: friend}
   gender: male
   species: humanflk
-  born: "668.220"
+  born: "588.220"
   died: null
   height: 5' 6"
   weight: 150 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {univperavel: {rank: 4, office: Fitter of Expeditions}}
   gender: female
   species: humanflk
-  born: "669.100"
+  born: "589.100"
   died: null
   height: 5' 8"
   weight: 150 lbs

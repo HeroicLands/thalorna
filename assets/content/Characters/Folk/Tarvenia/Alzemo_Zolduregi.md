@@ -17,7 +17,7 @@ data:
   socialTies: {being-ularrekgarr: dependent, being-zenotholtr: rival}
   gender: male
   species: humanflk
-  born: "669.210"
+  born: "589.210"
   died: null
   height: 6' 1"
   weight: 196 lbs

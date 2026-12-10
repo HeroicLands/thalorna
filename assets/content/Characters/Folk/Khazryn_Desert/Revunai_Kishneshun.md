@@ -17,7 +17,7 @@ data:
   socialTies: {being-kharnhkhfr: rival, being-vurinay: acquaintance}
   gender: male
   species: humanflk
-  born: "662.60"
+  born: "582.60"
   died: null
   height: 5' 10"
   weight: 161 lbs

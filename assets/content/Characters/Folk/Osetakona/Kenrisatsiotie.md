@@ -17,7 +17,7 @@ data:
   socialTies: {being-kahsiotatiaro: dependent}
   gender: female
   species: humanflk
-  born: "659.70"
+  born: "579.70"
   died: null
   height: 5' 6"
   weight: 170 lbs

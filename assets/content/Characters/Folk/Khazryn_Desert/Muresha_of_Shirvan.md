@@ -26,7 +26,7 @@ data:
     affiliation-tribestrzd: nemesis
   gender: female
   species: humanflk
-  born: "679.212"
+  born: "599.212"
   died: null
   height: 5' 6"
   weight: 128 lbs

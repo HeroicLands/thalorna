@@ -10,7 +10,7 @@ data:
   packFolder: vrystwald
   events:
     - id: field
-      when: ~692
+      when: ~612
       kind: battle
       depth: region
       stated: {calendar: wintertally, text: "33 TR"}

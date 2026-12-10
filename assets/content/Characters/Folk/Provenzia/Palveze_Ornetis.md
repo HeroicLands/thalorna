@@ -17,7 +17,7 @@ data:
   socialTies: {being-selvarezrvl: patron}
   gender: male
   species: humanflk
-  born: "674.25"
+  born: "594.25"
   died: null
   height: 5' 7"
   weight: 150 lbs

@@ -9,7 +9,7 @@ data:
   culture: vedyariclt
   packFolder: vedyara
   events:
-    - when: ~525
+    - when: ~445
       kind: treaty
       depth: region
       sources: [affiliation-rajeprjnpd, affiliation-chendrapur, place-khandapur]

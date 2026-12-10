@@ -16,7 +16,7 @@ data:
   affiliations: {}
   gender: male
   species: humanflk
-  born: "670.50"
+  born: "590.50"
   height: 5' 10"
   weight: 172 lbs
   frame: medium

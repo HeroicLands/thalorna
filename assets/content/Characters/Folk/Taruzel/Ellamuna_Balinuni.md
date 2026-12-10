@@ -24,7 +24,7 @@ data:
     being-zlmrzzn: acquaintance
   gender: female
   species: humanflk
-  born: "667.288"
+  born: "587.288"
   died: null
   height: 5' 10"
   weight: 162 lbs

@@ -17,7 +17,7 @@ data:
   socialTies: {being-ayulnush: acquaintance}
   gender: male
   species: humanflk
-  born: "653.200"
+  born: "573.200"
   died: null
   height: 5' 5"
   weight: 145 lbs

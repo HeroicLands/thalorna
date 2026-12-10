@@ -17,7 +17,7 @@ data:
   socialTies: {being-idriskrsvr: nemesis, being-gulmandelvan: rival}
   gender: male
   species: humanflk
-  born: "675.50"
+  born: "595.50"
   died: null
   height: 5' 10"
   weight: 148 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {naliktzuqal: {rank: 3, office: Ch'alish Ts'uqal}}
   gender: female
   species: humanflk
-  born: "657.190"
+  born: "577.190"
   died: null
   height: 5' 4"
   weight: 142 lbs

@@ -18,7 +18,7 @@ data:
     nkaruthar: {rank: 3, office: Ambelari Zheking}
   gender: female
   species: humanflk
-  born: "668.150"
+  born: "588.150"
   died: null
   height: 5' 6"
   weight: 124 lbs

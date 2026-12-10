@@ -20,7 +20,7 @@ data:
     jnanasura: {rank: 2}
   gender: female
   species: humanflk
-  born: "658.280"
+  born: "578.280"
   height: 5' 7"
   weight: 144 lbs
   frame: medium

@@ -16,7 +16,7 @@ data:
   affiliations: {kanixhakan: {rank: 3, office: [Ch'alish, Warden of the Common Stores]}}
   gender: male
   species: humanflk
-  born: "668.270"
+  born: "588.270"
   died: null
   height: 5' 9"
   weight: 155 lbs

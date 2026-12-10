@@ -16,7 +16,7 @@ data:
   affiliations: {ksrrtrb: {rank: 3}, tghsvrnksrr: {rank: 3, office: Keeper of the Songs}}
   gender: male
   species: humanflk
-  born: "677.190"
+  born: "597.190"
   died: null
   height: 5' 5"
   weight: 150 lbs

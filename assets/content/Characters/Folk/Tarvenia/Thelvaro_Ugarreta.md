@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmstrth: {rank: 4, office: Warden of the Plateau Gate}}
   gender: male
   species: humanflk
-  born: "650.220"
+  born: "570.220"
   died: null
   height: 5' 11"
   weight: 185 lbs

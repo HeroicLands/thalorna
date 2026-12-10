@@ -16,7 +16,7 @@ data:
   affiliations: {liholatribe: {rank: 2, office: Gbenindo}}
   gender: male
   species: humanflk
-  born: "683.99"
+  born: "603.99"
   died: null
   height: 5' 8"
   weight: 150 lbs

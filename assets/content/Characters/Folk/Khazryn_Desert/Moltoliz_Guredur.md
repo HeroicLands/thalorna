@@ -16,7 +16,7 @@ data:
   affiliations: {grdrtrb: {rank: 3, office: Guide}}
   gender: male
   species: humanflk
-  born: "659.072"
+  born: "579.072"
   died: null
   height: 5' 11"
   weight: 180 lbs

@@ -17,7 +17,7 @@ data:
   socialTies: {being-naksochi: patron}
   gender: male
   species: humanflk
-  born: "695.210"
+  born: "615.210"
   died: null
   height: 5' 7"
   weight: 150 lbs

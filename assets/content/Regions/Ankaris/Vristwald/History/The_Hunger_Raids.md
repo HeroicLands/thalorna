@@ -12,8 +12,8 @@ data:
   packFolder: vrystwald
   events:
     - id: raids
-      when: 515
-      until: 528
+      when: 435
+      until: 448
       kind: war
       depth: region
       stated: {calendar: wintertally, text: "176 SR"}
@@ -53,7 +53,7 @@ data:
       unresolved:
         - how many of the war-bands were Varokh of Moktur raiding the valleys they lived beside
     - id: eagle
-      when: 518
+      when: 438
       kind: battle
       depth: region
       stated: {calendar: wintertally, text: "179 SR"}

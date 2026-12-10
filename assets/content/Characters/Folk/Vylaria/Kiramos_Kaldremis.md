@@ -17,7 +17,7 @@ data:
     ordoarcanis: {rank: 4, office: Holmarendos}
   gender: male
   species: humanflk
-  born: "665.142"
+  born: "585.142"
   died: null
   packFolder: midhalionvylaria
 ---

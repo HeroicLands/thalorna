@@ -17,7 +17,7 @@ data:
   socialTies: {being-kitoskapo: friend, being-tomaskasin: acquaintance}
   gender: female
   species: humanflk
-  born: "651.240"
+  born: "571.240"
   died: null
   height: 5' 1"
   weight: 104 lbs

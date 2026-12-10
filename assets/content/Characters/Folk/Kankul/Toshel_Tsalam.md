@@ -16,7 +16,7 @@ data:
   affiliations: {kankul: {rank: 5}}
   gender: female
   species: humanflk
-  born: "667.240"
+  born: "587.240"
   died: null
   height: 5' 3"
   weight: 110 lbs

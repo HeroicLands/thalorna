@@ -16,7 +16,7 @@ data:
   affiliations: {bhumipal: {rank: 5, office: Purohata}, vrnkpnthn: {rank: 3}}
   gender: male
   species: humanflk
-  born: "668.90"
+  born: "588.90"
   height: 5' 8"
   weight: 135 lbs
   frame: light

@@ -16,7 +16,7 @@ data:
   affiliations: {ixilanchalix: {rank: 3, office: Master of Inks}}
   gender: male
   species: humanflk
-  born: "676.077"
+  born: "596.077"
   died: null
   height: 5' 5"
   weight: 130 lbs

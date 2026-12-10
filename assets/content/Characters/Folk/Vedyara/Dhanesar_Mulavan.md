@@ -16,7 +16,7 @@ data:
   affiliations: {bhumipal: {rank: 5, office: Koshadyoksha}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "665.197"
+  born: "585.197"
   height: 5' 10"
   weight: 185 lbs
   frame: heavy

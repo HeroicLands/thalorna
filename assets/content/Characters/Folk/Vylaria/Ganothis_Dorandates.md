@@ -17,7 +17,7 @@ data:
   socialTies: {being-xenoksbrds: dependent, being-zurmelosorth: rival}
   gender: male
   species: humanflk
-  born: "661.015"
+  born: "581.015"
   died: null
   height: 5' 11"
   weight: 191 lbs

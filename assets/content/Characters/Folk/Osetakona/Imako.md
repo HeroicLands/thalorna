@@ -16,7 +16,7 @@ data:
   affiliations: {hanalxilanmktcncl: {rank: 1, office: Weigher}}
   gender: male
   species: humanflk
-  born: "673.030"
+  born: "593.030"
   died: null
   height: 5' 6"
   weight: 150 lbs

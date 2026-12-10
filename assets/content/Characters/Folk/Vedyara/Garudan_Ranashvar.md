@@ -16,7 +16,7 @@ data:
   affiliations: {bhumipal: {rank: 4, office: [Samonta, Senapavi]}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "671.116"
+  born: "591.116"
   height: 5' 10"
   weight: 168 lbs
   frame: medium

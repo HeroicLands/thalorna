@@ -17,7 +17,7 @@ data:
   socialTies: {being-ansorulamasse: friend}
   gender: female
   species: flksenali
-  born: "301.260"
+  born: "221.260"
   died: null
   height: 5' 11"
   weight: 135 lbs

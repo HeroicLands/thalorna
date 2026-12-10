@@ -16,7 +16,7 @@ data:
   affiliations: {shuqash: {rank: 1, office: alpilik}}
   gender: female
   species: humanflk
-  born: "665.233"
+  born: "585.233"
   died: null
   height: 5' 0"
   weight: 113 lbs

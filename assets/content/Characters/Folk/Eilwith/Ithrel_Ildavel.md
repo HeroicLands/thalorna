@@ -20,7 +20,7 @@ data:
   socialTies: {being-velisndorrvl: friend, being-torvinasmvrn: acquaintance}
   gender: male
   species: humanflk
-  born: "668.88"
+  born: "588.88"
   died: null
   height: 5' 8"
   weight: 170 lbs

@@ -19,7 +19,7 @@ data:
     gldbrdshmlr: {rank: 3, office: Member of the Board}
   gender: female
   species: humanflk
-  born: 694.79
+  born: 614.79
   height: 5' 11"
   weight: 157 lbs
   frame: light

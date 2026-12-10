@@ -16,7 +16,7 @@ data:
   affiliations: {bearhouse: {rank: 3, office: yakwismis}, kelwanuk: {rank: 2, office: yakwismis}}
   gender: male
   species: humanflk
-  born: "688.191"
+  born: "608.191"
   died: null
   height: 5' 7"
   weight: 174 lbs

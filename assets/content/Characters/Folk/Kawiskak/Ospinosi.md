@@ -17,7 +17,7 @@ data:
   socialTies: {being-tapiskostin: friend}
   gender: female
   species: humanflk
-  born: "681.70"
+  born: "601.70"
   died: null
   height: 5' 3"
   weight: 118 lbs

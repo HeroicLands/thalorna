@@ -16,7 +16,7 @@ data:
   affiliations: {kayikchalix: {rank: 3, office: Master of the Woods}}
   gender: male
   species: humanflk
-  born: "672.150"
+  born: "592.150"
   died: null
   height: 5' 9"
   weight: 165 lbs

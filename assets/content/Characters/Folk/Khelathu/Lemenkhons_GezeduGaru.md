@@ -16,7 +16,7 @@ data:
   affiliations: {garzeglar: {rank: 1, office: Zeglar}, empireakhlth: {rank: 3}}
   gender: male
   species: humanflk
-  born: "664.150"
+  born: "584.150"
   died: null
   height: 5' 7"
   weight: 158 lbs

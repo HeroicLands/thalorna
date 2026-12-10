@@ -24,7 +24,7 @@ data:
     being-alfrithbrnly: acquaintance
   gender: female
   species: humanflk
-  born: "674.300"
+  born: "594.300"
   died: null
   height: 5' 7"
   weight: 140 lbs

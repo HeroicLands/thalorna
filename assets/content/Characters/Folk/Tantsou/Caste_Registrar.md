@@ -19,7 +19,7 @@ data:
   socialTies: {being-tengrauemp: patron}
   gender: male
   species: humanflk
-  born: "670.176"
+  born: "590.176"
   died: null
   height: 5' 6"
   weight: 129 lbs

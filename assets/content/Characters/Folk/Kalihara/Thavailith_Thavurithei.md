@@ -21,7 +21,7 @@ data:
     being-thaekuneiluan: acquaintance
   gender: female
   species: humanflk
-  born: "667.88"
+  born: "587.88"
   died: null
   height: 5' 4"
   weight: 128 lbs

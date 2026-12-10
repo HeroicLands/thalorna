@@ -25,7 +25,7 @@ data:
     affiliation-ganothandis: friend
   gender: male
   species: humanflk
-  born: "673.211"
+  born: "593.211"
   died: null
   height: 5' 11"
   weight: 168 lbs

@@ -16,7 +16,7 @@ data:
   affiliations: {dorumbetribe: {rank: 4, office: Headman}}
   gender: male
   species: humanflk
-  born: "673.40"
+  born: "593.40"
   died: null
   height: 5' 8"
   weight: 156 lbs

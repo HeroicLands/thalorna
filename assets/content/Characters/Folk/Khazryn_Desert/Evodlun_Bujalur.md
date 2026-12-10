@@ -17,7 +17,7 @@ data:
   socialTies: {being-bujalyitboq: friend}
   gender: female
   species: humanflk
-  born: "682.071"
+  born: "602.071"
   died: null
   height: null
   weight: null

@@ -19,7 +19,7 @@ data:
     councilhouses: {rank: 1}
   gender: female
   species: humanflk
-  born: "658.100"
+  born: "578.100"
   died: null
   height: 5' 6"
   weight: 142 lbs

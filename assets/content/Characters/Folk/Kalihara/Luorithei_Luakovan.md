@@ -24,7 +24,7 @@ data:
     being-naometheinariv: acquaintance
   gender: female
   species: humanflk
-  born: "645.30"
+  born: "565.30"
   died: null
   height: 5' 3"
   weight: 112 lbs

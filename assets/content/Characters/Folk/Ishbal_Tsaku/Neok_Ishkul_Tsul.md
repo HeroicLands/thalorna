@@ -16,7 +16,7 @@ data:
   affiliations: {stormfleet: {rank: 3, office: [Captain of the Canoe, Binder of the Coast]}}
   gender: male
   species: humanflk
-  born: "658.200"
+  born: "578.200"
   died: null
   height: 5' 6"
   weight: 147 lbs

@@ -17,7 +17,7 @@ data:
   socialTies: {being-chenirahares: acquaintance}
   gender: male
   species: humanflk
-  born: "668.40"
+  born: "588.40"
   died: null
   height: 5' 10"
   weight: 186 lbs

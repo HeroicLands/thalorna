@@ -17,7 +17,7 @@ data:
   socialTies: {being-harwingrymr: patron, being-leofwldchlwl: rival}
   gender: female
   species: humanflk
-  born: "676.33"
+  born: "596.33"
   died: null
   height: 5' 5"
   weight: 130 lbs

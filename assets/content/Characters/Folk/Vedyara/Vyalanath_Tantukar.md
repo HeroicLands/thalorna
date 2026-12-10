@@ -16,7 +16,7 @@ data:
   affiliations: {vyalendra2: {rank: 6, office: Speaker of the Loom-Council}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "663.228"
+  born: "583.228"
   height: 5' 8"
   weight: 160 lbs
   frame: medium

@@ -16,8 +16,8 @@ data:
   affiliations: {bhumipal: {rank: 6}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "656.80"
-  died: "716.140"
+  born: "576.80"
+  died: "636.140"
   height: 5' 10"
   weight: 155 lbs
   frame: medium

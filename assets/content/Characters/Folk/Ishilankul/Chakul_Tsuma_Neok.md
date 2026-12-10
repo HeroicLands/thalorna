@@ -16,7 +16,7 @@ data:
   affiliations: {chumishlan: {rank: 2, office: Master of the Dispatch}, tzenultqan: {rank: 4}}
   gender: male
   species: humanflk
-  born: "660.012"
+  born: "580.012"
   died: null
   height: 5' 6"
   weight: 160 lbs

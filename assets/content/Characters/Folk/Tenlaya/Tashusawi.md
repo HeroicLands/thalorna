@@ -16,7 +16,7 @@ data:
   affiliations: {tenlaya: {rank: 3}}
   gender: male
   species: humanflk
-  born: "647.170"
+  born: "567.170"
   died: null
   height: 5' 9"
   weight: 176 lbs

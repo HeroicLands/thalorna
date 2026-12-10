@@ -17,7 +17,7 @@ data:
   socialTies: {being-ahpikapo: patron, being-osipisa: rival}
   gender: male
   species: humanflk
-  born: "698.210"
+  born: "618.210"
   died: null
   height: 5' 10"
   weight: 148 lbs

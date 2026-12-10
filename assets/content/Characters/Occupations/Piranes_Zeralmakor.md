@@ -16,7 +16,7 @@ data:
   affiliations: {vylarinmpr: {rank: 5}, marendas: {rank: 1}}
   gender: male
   species: humanflk
-  born: 681.88
+  born: 601.88
   height: 5' 9"
   weight: 157 lbs
   frame: medium

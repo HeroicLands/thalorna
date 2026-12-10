@@ -16,7 +16,7 @@ data:
   affiliations: {kngdmmrdd: {rank: 2}, mizhara: {rank: 1}}
   gender: female
   species: humanflk
-  born: 691.186
+  born: 611.186
   height: 5' 10"
   weight: 157 lbs
   frame: light

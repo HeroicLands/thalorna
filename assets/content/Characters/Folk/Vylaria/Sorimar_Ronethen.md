@@ -17,7 +17,7 @@ data:
   socialTies: {being-brnksksrns: dependent, being-volkhemarzur: rival}
   gender: female
   species: humanflk
-  born: "664.120"
+  born: "584.120"
   died: null
   height: 5' 8"
   weight: 183 lbs

@@ -20,7 +20,7 @@ data:
     being-veithanuluani: acquaintance
   gender: female
   species: humanflk
-  born: "665.10"
+  born: "585.10"
   died: null
   height: 5' 5"
   weight: 140 lbs

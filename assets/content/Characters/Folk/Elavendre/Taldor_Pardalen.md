@@ -17,7 +17,7 @@ data:
   socialTies: {being-solmerekalme: friend}
   gender: male
   species: humanflk
-  born: "676.100"
+  born: "596.100"
   died: null
   height: 5' 11"
   weight: 164 lbs

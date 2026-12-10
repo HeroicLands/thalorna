@@ -22,7 +22,7 @@ data:
     affiliation-cleanshlds: rival
   gender: female
   species: humanflk
-  born: "673.104"
+  born: "593.104"
   died: null
   height: 5' 8"
   weight: 176 lbs

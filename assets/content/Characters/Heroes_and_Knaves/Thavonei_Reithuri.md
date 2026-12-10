@@ -16,7 +16,7 @@ data:
   affiliations: {kalihara: {rank: 2}, lusinia: {rank: 1}}
   gender: male
   species: humanflk
-  born: "680.100"
+  born: "600.100"
   height: 6' 2"
   weight: 189 lbs
   frame: heavy

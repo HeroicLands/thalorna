@@ -19,8 +19,8 @@ data:
   socialTies: {being-glyencrdth: dependent, being-heltankardet: friend}
   gender: male
   species: humanflk
-  born: "677.50"
-  died: "717.210"
+  born: "597.50"
+  died: "637.210"
   height: 6' 1"
   weight: 157 lbs
   frame: light

@@ -20,7 +20,7 @@ data:
     being-doskinvrrl: acquaintance
   gender: female
   species: flkkhazar
-  born: "509.233"
+  born: "429.233"
   died: null
   height: 4' 8"
   weight: 150 lbs

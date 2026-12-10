@@ -16,7 +16,7 @@ data:
   affiliations: {nqkhkrtrb: {rank: 3, office: Housemaster}}
   gender: male
   species: humanflk
-  born: "664.120"
+  born: "584.120"
   died: null
   height: 5' 11"
   weight: 182 lbs

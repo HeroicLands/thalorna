@@ -16,7 +16,7 @@ data:
   affiliations: {gomarga: {rank: 4, office: [Samonta, Senapavi]}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "673.154"
+  born: "593.154"
   height: 5' 10"
   weight: 168 lbs
   frame: medium

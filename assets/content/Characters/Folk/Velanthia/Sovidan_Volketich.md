@@ -20,7 +20,7 @@ data:
     being-tvsknsdrgrch: acquaintance
   gender: male
   species: humanflk
-  born: "681.250"
+  born: "601.250"
   died: null
   height: 5' 11"
   weight: 166 lbs

@@ -20,7 +20,7 @@ data:
   socialTies: {being-orvandkthvl: patron, being-arvanir: nemesis, being-edrintalvvl: friend}
   gender: male
   species: humanflk
-  born: "677.130"
+  born: "597.130"
   died: null
   height: 5' 11"
   weight: 180 lbs

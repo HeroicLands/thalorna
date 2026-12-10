@@ -16,7 +16,7 @@ data:
   affiliations: {kingdmlnrk: {rank: 4}, ardavon: {rank: 3}}
   gender: male
   species: humanflk
-  born: "651.50"
+  born: "571.50"
   died: null
   height: 5' 11"
   weight: 165 lbs

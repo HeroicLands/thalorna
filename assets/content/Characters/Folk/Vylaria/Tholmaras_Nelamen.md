@@ -21,7 +21,7 @@ data:
     being-korvathosvol: acquaintance
   gender: male
   species: humanflk
-  born: "662.119"
+  born: "582.119"
   died: null
   height: 5' 11"
   weight: 182 lbs

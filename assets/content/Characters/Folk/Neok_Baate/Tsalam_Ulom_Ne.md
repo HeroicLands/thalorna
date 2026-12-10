@@ -16,7 +16,7 @@ data:
   affiliations: {puqilchaqun: {rank: 3, office: Master of the Water Drums}}
   gender: male
   species: humanflk
-  born: "678.180"
+  born: "598.180"
   died: null
   height: 5' 4"
   weight: 179 lbs

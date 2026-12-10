@@ -16,7 +16,7 @@ data:
   affiliations: {kalihara: {rank: 2}, sacredforge: {rank: 1}}
   gender: male
   species: humanflk
-  born: 683.137
+  born: 603.137
   height: 6' 1"
   weight: 177 lbs
   frame: medium

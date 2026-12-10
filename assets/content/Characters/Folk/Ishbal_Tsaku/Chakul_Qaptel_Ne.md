@@ -16,7 +16,7 @@ data:
   affiliations: {ixbaltzaku: {rank: 2, office: "Ts'opilbal"}}
   gender: male
   species: humanflk
-  born: "670.201"
+  born: "590.201"
   died: null
   height: 5' 4"
   weight: 130 lbs

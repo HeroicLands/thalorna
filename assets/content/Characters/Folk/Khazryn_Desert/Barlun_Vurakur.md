@@ -16,7 +16,7 @@ data:
   affiliations: {vrkrtrb: {rank: 3, office: Bride-Speaker}}
   gender: female
   species: humanflk
-  born: "661.260"
+  born: "581.260"
   died: null
   height: 5' 3"
   weight: 126 lbs

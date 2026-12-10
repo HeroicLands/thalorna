@@ -16,7 +16,7 @@ data:
   affiliations: {chendrapur: {rank: 5, office: Purohata}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
-  born: "654.246"
+  born: "574.246"
   height: 5' 9"
   weight: 181 lbs
   frame: heavy

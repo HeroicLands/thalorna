@@ -16,7 +16,7 @@ data:
   affiliations: {piqalkulqat: {rank: 3, office: Keeper of the Quarries}}
   gender: male
   species: humanflk
-  born: "669.120"
+  born: "589.120"
   died: null
   height: 5' 5"
   weight: 142 lbs

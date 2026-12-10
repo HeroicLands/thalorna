@@ -9,8 +9,8 @@ data:
   culture: khelathiclt
   packFolder: regkhhist
   events:
-    - when: 315
-      stated: {calendar: khelathclndr, text: "2425 PT"}
+    - when: 235
+      stated: {calendar: khelathclndr, text: "2345 PT"}
       kind: catastrophe
       depth: region
       sources:

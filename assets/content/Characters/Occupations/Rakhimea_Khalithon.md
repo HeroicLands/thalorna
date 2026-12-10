@@ -16,7 +16,7 @@ data:
   affiliations: {athenikos: {rank: 4}, brazemas: {rank: 1}}
   gender: female
   species: humanflk
-  born: 695.157
+  born: 615.157
   height: 6' 1"
   weight: 174 lbs
   frame: medium

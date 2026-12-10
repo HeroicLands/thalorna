@@ -17,7 +17,7 @@ data:
   socialTies: {being-tergadanmiri: friend}
   gender: female
   species: humanflk
-  born: "661.300"
+  born: "581.300"
   died: null
   height: 5' 4"
   weight: 118 lbs

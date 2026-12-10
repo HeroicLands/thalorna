@@ -10,7 +10,7 @@ data:
   packFolder: kalihara
   events:
     - id: falter
-      when: ~695
+      when: ~615
       kind: loss
       depth: region
       sources: [place-telvaristone, place-thalari, affiliation-wardensapproaches, place-vaelukoa]
@@ -29,7 +29,7 @@ data:
       accounts: [{by: affiliation-wardensapproaches, says: The approaches hold., agrees: partly}]
       unresolved: [whether the stones run badly or the water itself has changed]
     - id: unpiloted
-      when: ~712
+      when: ~632
       kind: contact
       depth: region
       sources: [affiliation-wardensapproaches, affiliation-housefactors, place-ilovanu]
@@ -47,7 +47,7 @@ data:
         - {by: affiliation-wardensapproaches, says: The approaches hold., agrees: disputes}
       unresolved: [which foreign master was the first to come in without a pilot]
     - id: reithovani
-      when: ~719
+      when: ~639
       kind: loss
       depth: region
       sources: [place-reithovani, being-kuethanireith, lore-sarisul]

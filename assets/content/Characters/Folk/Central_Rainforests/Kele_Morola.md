@@ -16,7 +16,7 @@ data:
   affiliations: {morolatribe: {rank: 3, office: Kpaso}}
   gender: male
   species: humanflk
-  born: "664.300"
+  born: "584.300"
   died: null
   height: 5' 11"
   weight: 186 lbs

@@ -19,7 +19,7 @@ data:
     twilighths: {rank: 3, office: Factor to the Shrena}
   gender: female
   species: humanflk
-  born: "685.18"
+  born: "605.18"
   height: 5' 6"
   weight: 142 lbs
   frame: light

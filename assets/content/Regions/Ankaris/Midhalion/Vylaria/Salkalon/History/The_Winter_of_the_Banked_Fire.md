@@ -10,7 +10,7 @@ data:
   packFolder: vylaria
   events:
     - id: landing
-      when: 523
+      when: 443
       kind: battle
       depth: region
       stated: {calendar: domseycount, text: "237 HF"}
@@ -57,7 +57,7 @@ data:
         - how a northern crew in a southern galley passed the forts of the western strait, which the strait's own records do not say
         - the village's name before the landing, which survives only in the census rolls at Delalara
     - id: terms
-      when: 524
+      when: 444
       kind: treaty
       depth: region
       stated: {calendar: domseycount, text: "238 HF"}

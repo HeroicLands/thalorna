@@ -15,7 +15,7 @@ data:
   affiliations: {zarkedis: {rank: 2, office: Master of the House}}
   gender: male
   species: humanflk
-  born: "655.309"
+  born: "575.309"
   died: null
   packFolder: midhalionvylaria
 ---

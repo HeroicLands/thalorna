@@ -17,7 +17,7 @@ data:
   affiliations: {empireakhlth: {rank: 2}, uznera: {rank: 1}}
   gender: female
   species: humanflk
-  born: "692.32"
+  born: "612.32"
   height: 5' 6"
   weight: 140 lbs
   frame: light

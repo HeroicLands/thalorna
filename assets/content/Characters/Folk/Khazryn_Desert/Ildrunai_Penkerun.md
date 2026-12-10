@@ -18,7 +18,7 @@ data:
     khzrncnfdrtn: {rank: 3, office: Envoy to the Kingdom}
   gender: male
   species: humanflk
-  born: "675.112"
+  born: "595.112"
   died: null
   height: 5' 11"
   weight: 131 lbs

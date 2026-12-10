@@ -16,7 +16,7 @@ data:
   affiliations: {kankul: {rank: 6, office: "Ish'kanmah"}}
   gender: female
   species: humanflk
-  born: "680.205"
+  born: "600.205"
   died: null
   height: 5' 2"
   weight: 100 lbs

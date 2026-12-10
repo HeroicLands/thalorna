@@ -16,7 +16,7 @@ data:
   affiliations: {kelwanuk: {rank: 1}}
   gender: male
   species: humanflk
-  born: "659.150"
+  born: "579.150"
   died: null
   height: 5' 8"
   weight: 169 lbs

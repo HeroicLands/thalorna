@@ -17,7 +17,7 @@ data:
   socialTies: {being-hiluqyush: patron, being-sitiqkal: friend}
   gender: male
   species: humanflk
-  born: "705.110"
+  born: "625.110"
   died: null
   height: 5' 1"
   weight: 96 lbs

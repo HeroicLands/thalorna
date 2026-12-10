@@ -17,7 +17,7 @@ data:
   socialTies: {being-mirjoltoliz: rival, being-orqazdovaq: dependent}
   gender: male
   species: humanflk
-  born: "674.101"
+  born: "594.101"
   died: null
   height: 5' 10"
   weight: 182 lbs
