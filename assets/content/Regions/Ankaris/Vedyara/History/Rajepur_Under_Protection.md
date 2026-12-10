@@ -3,7 +3,7 @@ shortcode: rjprprotct
 name: {full: Rajepur Under Protection}
 type: lore
 subType: history
-description: "About 525 AF a kingdom up the river took Rajepur's head-gate village of Khandapur for a season and was put out by Chendrapur's money and a hired company; the janpoda, which had kept no soldiers since the dissolution, signed a formal protection with the city for grain and copyists."
+description: "About 445 AF a kingdom up the river took Rajepur's head-gate village of Khandapur for a season and was put out by Chendrapur's money and a hired company; the janpoda, which had kept no soldiers since the dissolution, signed a formal protection with the city for grain and copyists."
 tags: [history, vedyara]
 data:
   culture: vedyariclt
@@ -39,7 +39,7 @@ data:
 
 ## The Season
 
-About 525 AF a kingdom up the river came down and took [[place-khandapur|Khandapur]], the janpoda's upstream village at the head of the irrigation works. Whoever holds the head-gate holds the water of every village below it. The kingdom did not want Rajepur's fields. It wanted Rajepur's grain at a price it would name, and it held the gate shut through the planting to make the point.
+About 445 AF a kingdom up the river came down and took [[place-khandapur|Khandapur]], the janpoda's upstream village at the head of the irrigation works. Whoever holds the head-gate holds the water of every village below it. The kingdom did not want Rajepur's fields. It wanted Rajepur's grain at a price it would name, and it held the gate shut through the planting to make the point.
 
 Rajepur could muster perhaps a thousand cultivators and artisans, and they were not going to take a gate from a king's garrison. The sabhra sent to Chendrapur. The city's houses lent the money, the money hired a company, and the company put the garrison out of Khandapur before the season's end.
 

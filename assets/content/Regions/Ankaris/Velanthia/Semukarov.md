@@ -49,7 +49,7 @@ The village lies a long day's ride from the muster town of [[place-krdshv|Krodas
 
 ## History {#history}
 
-The village keeps the river law as it kept it before the tribe held it. The third union of the steppe overran the frontier communities about 548 AF ([[lore-thrdorqwnq|The Third Orghunoq]]), and the village, which sits on the line between the two peoples, has answered to whichever side last had the better year.
+The village keeps the river law as it kept it before the tribe held it. The third union of the steppe overran the frontier communities about 468 AF ([[lore-thrdorqwnq|The Third Orghunoq]]), and the village, which sits on the line between the two peoples, has answered to whichever side last had the better year.
 
 ## Hooks {#hooks}
 

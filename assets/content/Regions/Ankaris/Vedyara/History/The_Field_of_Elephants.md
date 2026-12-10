@@ -3,7 +3,7 @@ shortcode: fieldelephnt
 name: {full: The Field of Elephants}
 type: lore
 subType: history
-description: "About 270 AF a coalition under Gomarga came down off the plateau against the river kingdom of Purnatir; both lines broke among the war-elephants, the dead were left to the rains, and the slope became Gajastal, the second shorukshetra in Vedyara."
+description: "About 190 AF a coalition under Gomarga came down off the plateau against the river kingdom of Purnatir; both lines broke among the war-elephants, the dead were left to the rains, and the slope became Gajastal, the second shorukshetra in Vedyara."
 tags: [history, vedyara]
 data:
   culture: vedyariclt
@@ -44,13 +44,13 @@ Every chronicle of [[lore-hundredcrwn|the Hundred Crowns]] records **the Field o
 
 ## The War
 
-About 265 AF the king of [[affiliation-gomarga|Gomarga]], [Vrishasura]{.name data-type="being/npc"}, wanted a war on the river. The plateau's wealth is herds and watering dues, and neither pays a host, so he took three great lineages' wells into the crown's own hand and spent their earnings ([[lore-wellbrk1|the First Breaking of the Well Bargain]]). His coalition was the plateau kingdom and the smaller crowns that followed it for a share.
+About 185 AF the king of [[affiliation-gomarga|Gomarga]], [Vrishasura]{.name data-type="being/npc"}, wanted a war on the river. The plateau's wealth is herds and watering dues, and neither pays a host, so he took three great lineages' wells into the crown's own hand and spent their earnings ([[lore-wellbrk1|the First Breaking of the Well Bargain]]). His coalition was the plateau kingdom and the smaller crowns that followed it for a share.
 
 Its enemy was [Purnatir]{.name data-type="affiliation/polity"}, a river kingdom of the middle reaches of [[place-mahanodi|the Mahanodi]] with good fields and a stable of [[being-vdyrnelphnt|war-elephants]]. Gomarga had elephants too, bought out of the river valleys for the purpose.
 
 ## The Field
 
-About 270 the two hosts met on the long slope where the plateau comes down to the Mahanodi plain. The chroniclers agree on the elephants. Both lines put them in front, both lines' elephants were driven mad by the noise and the wounds, and both lines broke under their own beasts as much as under the enemy's. The fighting went on into the first storms of the monsoon, and when it ended there were more dead on the slope than the villages below could carry home or burn. The rains came, and the dead stayed where they were.
+About 190 the two hosts met on the long slope where the plateau comes down to the Mahanodi plain. The chroniclers agree on the elephants. Both lines put them in front, both lines' elephants were driven mad by the noise and the wounds, and both lines broke under their own beasts as much as under the enemy's. The fighting went on into the first storms of the monsoon, and when it ended there were more dead on the slope than the villages below could carry home or burn. The rains came, and the dead stayed where they were.
 
 The slope became [[place-gajastal|Gajastal]], the elephant ground, the second _shorukshetra_ (blood-field) in [[place-vedyarargn|Vedyara]]. It is the shallowest of the three.
 
@@ -60,7 +60,7 @@ The slope became [[place-gajastal|Gajastal]], the elephant ground, the second _s
 - **The river.** Purnatir never recovered its strength. Within a generation its villages had passed to janpodas, and those janpodas still share one circuit-speaker at the [Mahva-Melka]{.name data-type="lore/gathering"} by habit, which is all that remains of the kingdom.
 - **The plateau.** The war was lost and Gomarga returned the wells. The accession oath gained its clause about wells, and every Maharava has sworn it since.
 - **[[lore-thirdcmpct|The Compact]].** [[affiliation-mrchntclctvvdyr|The Merchant Collective]] counts its third generation of Shroshtins from the year after the field, and the law they worked toward became the Third Compact.
-- **The ban.** About 280 the kings of the age forbade the [[affiliation-agmipantra|Agmi-pantra]] to burn the field, and the sect went anyway ([[lore-agmipartng|the Three Partings]]).
+- **The ban.** About 200 the kings of the age forbade the [[affiliation-agmipantra|Agmi-pantra]] to burn the field, and the sect went anyway ([[lore-agmipartng|the Three Partings]]).
 
 ## See Also {#see-also}
 

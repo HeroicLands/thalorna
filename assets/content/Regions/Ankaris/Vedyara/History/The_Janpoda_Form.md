@@ -33,7 +33,7 @@ A janpoda gives its age two ways, and its **Dutsa** (envoy) gives both in the sa
 
 **The Janpoda Form** is that claim. A cluster of villages owns its land collectively through a temple. The temple keeps the irrigation works, the boundary stones, the granary, the genealogies and the codes, and the householders of the villages sit as a sabhra in its great hall. The janpodas hold that the form has run unbroken from its beginning to the present, through temples burned and villages emptied by drought and kingdoms that took smaller polities in and let them go again, and that a village-cluster today is governed much as one was when the [[affiliation-vylarinmpr|Vilérian Empire]] was founded.
 
-That is the janpodas speaking of themselves, and it is a claim no record bears out or refutes. The subcontinent's year-count, [[lore-mdstncnt|the Madustan count]], begins in 480 BF; the oldest institutions with an age attached, [[lore-hghlndfndn|the Highland Foundations]], are reckoned fifteen centuries old by their own temples; and nothing written reaches back the further fifteen centuries to the first sabhra. Nobody can say where the first janpoda stood.
+That is the janpodas speaking of themselves, and it is a claim no record bears out or refutes. The subcontinent's year-count, [[lore-mdstncnt|the Madustan count]], begins in 480 BF; the oldest institutions with an age attached, [[lore-hghlndfndn|the Highland Foundations]], are reckoned fourteen centuries old by their own temples; and nothing written reaches back the further fifteen centuries to the first sabhra. Nobody can say where the first janpoda stood.
 
 ## See Also {#see-also}
 

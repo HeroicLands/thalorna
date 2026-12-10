@@ -3,7 +3,7 @@ shortcode: chayacondm
 name: {full: The Condemnation of the Chaya-vreta}
 type: lore
 subType: history
-description: "About 470 AF the Council of the Dream of the Svapnasari-sameja condemned the dream-line that works the dreams of the waking and unwilling, and held the condemnation open; the monasteries closed to it, and the vow went on outside them, one student at a time."
+description: "About 390 AF the Council of the Dream of the Svapnasari-sameja condemned the dream-line that works the dreams of the waking and unwilling, and held the condemnation open; the monasteries closed to it, and the vow went on outside them, one student at a time."
 tags: [history, vedyara]
 data:
   culture: vedyariclt
@@ -33,11 +33,11 @@ The [[affiliation-svapnasarisameja|Svapnasari-sameja]] reads dreams for anyone w
 
 ## The Line
 
-By the fifth century AF a line inside the Sameja had learned to work the waking dream: to reach into the mind of a person who was awake and unwilling and set a dream going there. The Sameja's other lines read the dreams of sleepers who had come to them. This one went to people who had not come.
+By the fourth century AF a line inside the Sameja had learned to work the waking dream: to reach into the mind of a person who was awake and unwilling and set a dream going there. The Sameja's other lines read the dreams of sleepers who had come to them. This one went to people who had not come.
 
 ## The Condemnation
 
-About 470 AF the Council of the Dream, the senior council of oneiromancers that adjudicates disputed readings and keeps the tradition's registers, condemned the line, and it did something the Council had never done before: it held the condemnation open. A condemnation that is closed has been answered and is over. One held open stands until the condemned line ends, and it has not ended.
+About 390 AF the Council of the Dream, the senior council of oneiromancers that adjudicates disputed readings and keeps the tradition's registers, condemned the line, and it did something the Council had never done before: it held the condemnation open. A condemnation that is closed has been answered and is over. One held open stands until the condemned line ends, and it has not ended.
 
 The monasteries closed to the line's students at once. No monastery will seat a [[affiliation-chayavreta|Chaya-vreta]] or name one. Nobody pursues them either. The Council's ruling was that the tradition would not keep the vow, and it left the rest of [[place-vedyarargn|Vedyara]] to decide what to do about the people who kept it anyway.
 

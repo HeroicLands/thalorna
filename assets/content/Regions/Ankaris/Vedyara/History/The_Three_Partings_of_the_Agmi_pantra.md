@@ -3,7 +3,7 @@ shortcode: agmipartng
 name: {full: The Three Partings of the Agmi-pantra}
 type: lore
 subType: history
-description: "The three times the Agmi-pantra broke with the orthodox hierarchy: put out of the city temples about 200 BF over the unburned dead, banned from three capitals about 280 AF for burning Gajastal against the kings' order, and banned from Vyalendra about 560 AF for scouring its first sanctuary, by a council that later put up a statue of the priest it banned."
+description: "The three times the Agmi-pantra broke with the orthodox hierarchy: put out of the city temples about 200 BF over the unburned dead, banned from three capitals about 200 AF for burning Gajastal against the kings' order, and banned from Vyalendra about 480 AF for scouring its first sanctuary, by a council that later put up a statue of the priest it banned."
 tags: [history, vedyara]
 data:
   culture: vedyariclt
@@ -59,13 +59,13 @@ The sect's founder had spent a season burning a field nobody else would burn ([[
 
 About 200 BF the temples of the cities put the sect out over it. The priests took their vessels onto the road, and the sect has been itinerant since. Its chapters sit in the small towns and the frontier, and the great capitals admit its priests and rarely let them keep a chapter-house.
 
-## The Second: Gajastal (about 280 AF)
+## The Second: Gajastal (about 200 AF)
 
 A decade after [[lore-fieldelephnt|the Field of Elephants]], the kings of [[lore-hundredcrwn|the Hundred Crowns]] whose dead lay on [[place-gajastal|Gajastal]] forbade the sect to touch the field. Some held that the dead were their own concern, and some did not want the ground disturbed while the war's quarrels were still open. The sect went anyway. Its priests fasted and burned the slope in lines for a season, and three capitals banned them for it. The field was a recurrence before they came and a recurrence after, which the sect says is because the kings kept the dead's families away.
 
-## The Third: the Scouring at Vyalendra (about 560 AF)
+## The Third: the Scouring at Vyalendra (about 480 AF)
 
-The sect's gravest rite is the [Scouring of the Temple]{.name data-type="lore/custom"}: its priests process to the orthodox temple of a community they have judged corrupt, kindle a fire at the threshold, and stay until the matter they have named is addressed. About 560 AF they scoured the sanctuary of [[affiliation-mahajaya|Mahajaya]] in [[place-vyalendra3|Vyalendra]], first of the city's temples. The [Loom-Council]{.name data-type="affiliation/governmental"} banned the sect from the city.
+The sect's gravest rite is the [Scouring of the Temple]{.name data-type="lore/custom"}: its priests process to the orthodox temple of a community they have judged corrupt, kindle a fire at the threshold, and stay until the matter they have named is addressed. About 480 AF they scoured the sanctuary of [[affiliation-mahajaya|Mahajaya]] in [[place-vyalendra3|Vyalendra]], first of the city's temples. The [Loom-Council]{.name data-type="affiliation/governmental"} banned the sect from the city.
 
 A generation later the same Council put up a statue of the priest it had banned, in stone, in the cloth-court. The Vyalendri account is that the matter was addressed. The Council has never said what the matter was.
 

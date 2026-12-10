@@ -3,7 +3,7 @@ shortcode: hghlndwar
 name: {full: The Highland War}
 type: lore
 subType: history
-description: "About 415 AF the mountain kingdom of Daunapur marched on Suvargeri with Danurkot graduates in its companies; the academies recalled them, and those who came home rode with Bharyastan's horse to stop the host at the gorge-mouth of Sharamukha. It was the last serious threat to either janpoda, and the origin of the Festival of the Returning."
+description: "About 335 AF the mountain kingdom of Daunapur marched on Suvargeri with Danurkot graduates in its companies; the academies recalled them, and those who came home rode with Bharyastan's horse to stop the host at the gorge-mouth of Sharamukha. It was the last serious threat to either janpoda, and the origin of the Festival of the Returning."
 tags: [history, vedyara]
 data:
   culture: vedyariclt
@@ -49,7 +49,7 @@ The [Festival of the Returning]{.name data-type="lore/gathering"} is held in [[a
 
 ## The March
 
-About 415 AF the mountain kingdom of [Daunapur]{.name data-type="affiliation/polity"}, one of the small kingdoms that stood patron to Danurkot and a neighbor of the gold country, marched on [[affiliation-suvrgrjnpd|Suvargeri]]. It had the usual reasons a kingdom with a poor valley has for wanting a gold mountain. It also had something no raider had had before: Danurkot graduates in its missile companies, serving under contract as graduates serve every kingdom that can pay.
+About 335 AF the mountain kingdom of [Daunapur]{.name data-type="affiliation/polity"}, one of the small kingdoms that stood patron to Danurkot and a neighbor of the gold country, marched on [[affiliation-suvrgrjnpd|Suvargeri]]. It had the usual reasons a kingdom with a poor valley has for wanting a gold mountain. It also had something no raider had had before: Danurkot graduates in its missile companies, serving under contract as graduates serve every kingdom that can pay.
 
 ## The Recall
 

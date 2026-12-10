@@ -3,7 +3,7 @@ shortcode: silenthall
 name: {full: The Silenced Hall}
 type: lore
 subType: history
-description: "About 320 AF the conch-door adventurer shut the sabhra of Tirnugram in its temple hall and fired the roof; the janpoda did not survive it, the Melka of 320 mourned it on the roll in the same ten days it swore the Third Compact, and the priests struck the adventurer's name from their speech."
+description: "About 240 AF the conch-door adventurer shut the sabhra of Tirnugram in its temple hall and fired the roof; the janpoda did not survive it, the Melka of 240 mourned it on the roll in the same ten days it swore the Third Compact, and the priests struck the adventurer's name from their speech."
 tags: [history, vedyara]
 data:
   culture: vedyariclt
@@ -38,7 +38,7 @@ The roll at [[place-sangema|Sangema]] carries every janpoda that has collapsed s
 
 ## The Example
 
-About 320 AF an adventurer with Tantsou backing brought a few hundred picked men over the conch-door ([[lore-conchdoor|the Conch-Door Incursion]]) and went through the eastern janpodas one at a time. Most of them submitted. A janpoda fields a few hundred militia at short notice, and none of them could field enough alone.
+About 240 AF an adventurer with Tantsou backing brought a few hundred picked men over the conch-door ([[lore-conchdoor|the Conch-Door Incursion]]) and went through the eastern janpodas one at a time. Most of them submitted. A janpoda fields a few hundred militia at short notice, and none of them could field enough alone.
 
 [Tirnugram]{.name data-type="place/settlement"}, the village of the bell, in the hill country below the conch-door road, would not. Its sabhra met in its temple hall to refuse his terms. He shut the doors on it while it sat and fired the roof.
 
@@ -46,7 +46,7 @@ About 320 AF an adventurer with Tantsou backing brought a few hundred picked men
 
 The hall burned with the sabhra inside it, and the hall was its own pyre. That is the difference between this ground and a _shorukshetra_ (blood-field): the dead of Tirnugram had fire, and they passed. What did not survive was the janpoda. Its record, its survey, its boundary stones' register and its genealogies were kept in the temple, as every janpoda's are, and they burned with the men who kept them. A janpoda with no record and no sabhra has nothing left to govern with.
 
-## The Melka of 320
+## The Melka of 240
 
 The janpodas' third confederation army put the adventurer out through the door he had come in by. That year the [Mahva-Melka]{.name data-type="lore/gathering"} met, and in the same ten days it swore [[lore-thirdcmpct|the Third Compact]], it mourned Tirnugram on the roll. It divided the janpoda's land among its neighbors, ordered the hall's doors bricked up with the bell still hanging in the gate, and the priests agreed among themselves that the adventurer's name would not be spoken. [[lore-conchdoor|The Conch-Door Incursion]] still withholds it.
 

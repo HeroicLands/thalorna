@@ -127,7 +127,7 @@ Vyalendra holds a seat in the [[affiliation-assmblycmpct|Assembly of the Compact
 
 The city's weaving rule is older than any crown: a pattern drawn for a hall is woven in that hall and nowhere else while its master lives. About 125 BF Nilapati, a master of the indigo valleys upstream, took the cloth city and was crowned in it ([[lore-vylndrcrwn|the Raising of the Vyalendri Crown]]). His line laid out the palace quarter, the audience hall with its dais and the street-plan that runs down to the water-gate, and lasted eleven reigns. The eleventh and last laid out the pleasure-house now called [[place-sandyagrha|Sandyagriha]].
 
-By tradition about 150 AF the line ended, and the Loom-Council sat down in the kings' hall ([[lore-vylndrkngs|the End of the Vyalendri Kingship]]). How the line ended is unresolved. The Council has met there since on sixty-one seats round the step where the dais stood. About 560 the Agmi-pantra scoured a first sanctuary in the city and was banned from it, and a generation later the council that banned it put up a statue of the priest ([[lore-agmipartng|the Three Partings of the Agmi-pantra]]).
+By tradition about 70 AF the line ended, and the Loom-Council sat down in the kings' hall ([[lore-vylndrkngs|the End of the Vyalendri Kingship]]). How the line ended is unresolved. The Council has met there since on sixty-one seats round the step where the dais stood. About 480 the Agmi-pantra scoured a first sanctuary in the city and was banned from it, and a generation later the council that banned it put up a statue of the priest ([[lore-agmipartng|the Three Partings of the Agmi-pantra]]).
 
 ## Outside the Ladder
 

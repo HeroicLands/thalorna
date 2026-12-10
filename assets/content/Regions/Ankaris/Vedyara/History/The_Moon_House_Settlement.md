@@ -3,7 +3,7 @@ shortcode: moonsettle
 name: {full: The Moon House Settlement}
 type: lore
 subType: history
-description: "About 312 AF Chendrapur's temples refused to crown the dead king's son, Ratnasura, and the nine great cutting houses brokered a cousin, Elvunata, onto the throne on their terms: nine seats of one height, each House's quarter its own, the crown's revenue the tenth district."
+description: "About 232 AF Chendrapur's temples refused to crown the dead king's son, Ratnasura, and the nine great cutting houses brokered a cousin, Elvunata, onto the throne on their terms: nine seats of one height, each House's quarter its own, the crown's revenue the tenth district."
 tags: [history, vedyara]
 data:
   culture: vedyariclt
@@ -38,7 +38,7 @@ The [Nine Houses]{.name data-type="affiliation"} of [[affiliation-chendrapur|Che
 
 ## The Refusal
 
-About 312 AF a king of Chendrapur died, and his son, [Ratnasura]{.name data-type="being/npc"}, came to the temples to be crowned. The temples of the [[affiliation-vrnkpnthn|Varnuka]] are older than the crown, and the rites their ushtakas perform at an accession are what make a man king. They refused him. Neither the temples nor any later king has said why, and it was the first of the two refusals the city remembers.
+About 232 AF a king of Chendrapur died, and his son, [Ratnasura]{.name data-type="being/npc"}, came to the temples to be crowned. The temples of the [[affiliation-vrnkpnthn|Varnuka]] are older than the crown, and the rites their ushtakas perform at an accession are what make a man king. They refused him. Neither the temples nor any later king has said why, and it was the first of the two refusals the city remembers.
 
 The city had a crown and no king, at the end of a century in which kingdoms all round it were being broken by their neighbors. The nine great cutting houses, which then as now could not clear a cargo without the crown and which the crown could not do without, settled it among themselves.
 

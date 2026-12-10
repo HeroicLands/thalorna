@@ -3,7 +3,7 @@ shortcode: hghlndfndn
 name: {full: The Highland Foundations}
 type: lore
 subType: history
-description: "Fifteen centuries ago the highland janpodas laid down the three institutions they still live by: Suvargeri's gold temples and constitution, Danurkot's four archery academies, and the first forest gift of the Bharava-Devabhona."
+description: "Fourteen centuries ago the highland janpodas laid down the three institutions they still live by: Suvargeri's gold temples and constitution, Danurkot's four archery academies, and the first forest gift of the Bharava-Devabhona."
 tags: [history, vedyara]
 data:
   culture: vedyariclt
@@ -30,7 +30,7 @@ data:
       accounts:
         - by: affiliation-suvrgrjnpd
           says: >-
-            The provisions came in one at a time, each after a near-failure of the one before, and in fifteen centuries the janpoda has neither failed nor become a kingdom.
+            The provisions came in one at a time, each after a near-failure of the one before, and in fourteen centuries the janpoda has neither failed nor become a kingdom.
           agrees: full
       unresolved:
         - which of the three temples was raised first; the janpoda holds them of a size and rotates the convening among them so that the question does not matter
@@ -74,13 +74,13 @@ data:
       unresolved: ["which temple received the first gift, and from whom"]
 ---
 
-A priest of [[place-uppersuvtmpl|the Upper Temple]] at [[place-suvargeri|Suvargeri]], walking a newcomer down the pilgrim road, counts the highlands' age on his fingers: the temples, the bow, the forest. All three are fifteen centuries old, about 780 BF by the western count, which puts them three centuries before [[lore-stndrdmdstn|the standardization at Madustan]] and its count of years. Nobody in the highlands dates them closer than the century, and **the Highland Foundations** are the three institutions the upper country of [[place-vedyarargn|Vedyara]] has lived by ever since.
+A priest of [[place-uppersuvtmpl|the Upper Temple]] at [[place-suvargeri|Suvargeri]], walking a newcomer down the pilgrim road, counts the highlands' age on his fingers: the temples, the bow, the forest. All three are fourteen centuries old, about 780 BF by the western count, which puts them three centuries before [[lore-stndrdmdstn|the standardization at Madustan]] and its count of years. Nobody in the highlands dates them closer than the century, and **the Highland Foundations** are the three institutions the upper country of [[place-vedyarargn|Vedyara]] has lived by ever since.
 
 ## The Gold Temples
 
-The villages of the [[place-bharavarivr|Bharava highlands]] raised three great temples of [[affiliation-mahajaya|Mahajaya]] around [[place-goldmountain|the Gold Mountain]], within a century of one another and of a size, and no one of them controls the gold. Those temples are the beginning of [[affiliation-suvrgrjnpd|Suvargeri Janpoda]]'s constitution. Its provisions came in one at a time across the fifteen centuries since, each written after a near-failure of the arrangement before it, and the janpoda has neither failed nor become a kingdom in all that time.
+The villages of the [[place-bharavarivr|Bharava highlands]] raised three great temples of [[affiliation-mahajaya|Mahajaya]] around [[place-goldmountain|the Gold Mountain]], within a century of one another and of a size, and no one of them controls the gold. Those temples are the beginning of [[affiliation-suvrgrjnpd|Suvargeri Janpoda]]'s constitution. Its provisions came in one at a time across the fourteen centuries since, each written after a near-failure of the arrangement before it, and the janpoda has neither failed nor become a kingdom in all that time.
 
-Half of what the mountain yields belongs to the temples. Out of that half they keep their fabric, their schools and [[place-bhrvdvstna|the Bharava-Devastena Hostels]], the pilgrim hostels of the Bharava road—an arrangement that is fifteen centuries old and has never been put to a vote of the sabhra. The panning families have been refining their technique for fifty generations.
+Half of what the mountain yields belongs to the temples. Out of that half they keep their fabric, their schools and [[place-bhrvdvstna|the Bharava-Devastena Hostels]], the pilgrim hostels of the Bharava road—an arrangement that is fourteen centuries old and has never been put to a vote of the sabhra. The panning families have been refining their technique for fifty generations.
 
 ## The Bow
 

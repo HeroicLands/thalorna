@@ -3,7 +3,7 @@ shortcode: nineice
 name: {full: The Nine Days of Ice}
 type: lore
 subType: history
-description: "In the winter of 718 AF the spring at Chandraprabhava, which had never frozen in the Surta temple's record, iced over for nine days and ran again; the slab of Himashila was unchanged throughout, and the temple has not entered it in the record."
+description: "In the winter of 638 AF the spring at Chandraprabhava, which had never frozen in the Surta temple's record, iced over for nine days and ran again; the slab of Himashila was unchanged throughout, and the temple has not entered it in the record."
 tags: [history, vedyara]
 data:
   culture: vedyariclt
@@ -39,7 +39,7 @@ The spring at [[place-chandrprbh|Chandraprabhava]] does not freeze. That is why 
 
 ## The Nine Days
 
-In the winter of 718 AF the outflow iced over and stayed iced. The caravans in the pass had no water for nine days, as caravans in every other pass have none all winter. On the tenth day it ran again. Through all of it [[place-himashila|Himashila]], the slab at the head of the outflow that the temple holds to be the god's footstool, was exactly as it always is: gray, warm, and giving under a thumb.
+In the winter of 638 AF the outflow iced over and stayed iced. The caravans in the pass had no water for nine days, as caravans in every other pass have none all winter. On the tenth day it ran again. Through all of it [[place-himashila|Himashila]], the slab at the head of the outflow that the temple holds to be the god's footstool, was exactly as it always is: gray, warm, and giving under a thumb.
 
 ## The Record
 

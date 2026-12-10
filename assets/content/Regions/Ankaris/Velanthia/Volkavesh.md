@@ -45,7 +45,7 @@ The caravan inns stand along the main street, built around yards for the animals
 
 ## History {#history}
 
-The Host's first ataman held a ford on the caravan road, and the Host grew around his tolls. The town grew from the camp at the ford. The Host lost its eastern villages to the third union of the steppe about 548 AF ([[lore-thrdorqwnq|The Third Orghunoq]]) and took them back within two generations, and in 697 AF it took the pay of the prince of Brelavesh in place of the prince of Zhitavesh ([[lore-tarvalturn|The Tarvál Host Changes Sides]]).
+The Host's first ataman held a ford on the caravan road, and the Host grew around his tolls. The town grew from the camp at the ford. The Host lost its eastern villages to the third union of the steppe about 468 AF ([[lore-thrdorqwnq|The Third Orghunoq]]) and took them back within two generations, and in 617 AF it took the pay of the prince of Brelavesh in place of the prince of Zhitavesh ([[lore-tarvalturn|The Tarvál Host Changes Sides]]).
 
 ## Hooks {#hooks}
 

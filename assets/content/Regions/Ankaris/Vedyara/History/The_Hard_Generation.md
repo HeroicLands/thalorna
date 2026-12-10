@@ -3,7 +3,7 @@ shortcode: hardgenrtn
 name: {full: The Hard Generation}
 type: lore
 subType: history
-description: "313 to 334 AF, 1 HG to 22 HG in the Madustan count: the Storm of the Hundred Banners, the fall of the march kingdom of Marupal on the thinnest shorukshetra in Vedyara, the conch-door adventurer and the Silenced Hall, the Third Compact, and the raising of Bhumipal."
+description: "233 to 254 AF, 1 HG to 22 HG in the Madustan count: the Storm of the Hundred Banners, the fall of the march kingdom of Marupal on the thinnest shorukshetra in Vedyara, the conch-door adventurer and the Silenced Hall, the Third Compact, and the raising of Bhumipal."
 tags: [history, vedyara]
 data: {packFolder: vedyara, culture: vedyariclt}
 ---
@@ -12,9 +12,9 @@ data: {packFolder: vedyara, culture: vedyariclt}
 
 ## What Happened
 
-In the spring of 315 a steppe orghunoq came down [[place-wstrndscnt|the Western Descent]] ([[lore-hndrdbnnrs|the Storm of the Hundred Banners]]). The march kingdom of [Marupal]{.name data-type="affiliation/polity"} met it where the foothills open onto the road and died there with its last king ([[lore-marupalfl|the Fall of Marupal]]); the field is [[place-lantustal|Lantustal]], the thinnest _shorukshetra_ in Vedyara. The host burned the capital, [[place-ludrapur|Ludrapur]], swept the march, and turned west across [[place-dunharargn|Dunhara]].
+In the spring of 235 a steppe orghunoq came down [[place-wstrndscnt|the Western Descent]] ([[lore-hndrdbnnrs|the Storm of the Hundred Banners]]). The march kingdom of [Marupal]{.name data-type="affiliation/polity"} met it where the foothills open onto the road and died there with its last king ([[lore-marupalfl|the Fall of Marupal]]); the field is [[place-lantustal|Lantustal]], the thinnest _shorukshetra_ in Vedyara. The host burned the capital, [[place-ludrapur|Ludrapur]], swept the march, and turned west across [[place-dunharargn|Dunhara]].
 
-While the kingdoms were looking west, an adventurer brought a few hundred picked men over the conch-door in the east ([[lore-conchdoor|the Conch-Door Incursion]]) and took the eastern janpodas one at a time. The one that would not submit he shut in its temple hall and burned ([[lore-silenthall|the Silenced Hall]]). The janpodas' third confederation army put him out, and at the [Mahva-Melka]{.name data-type="lore/gathering"} of 320 the assembly mourned the dead janpoda on the roll in the same ten days it swore [[lore-thirdcmpct|the Third Compact]].
+While the kingdoms were looking west, an adventurer brought a few hundred picked men over the conch-door in the east ([[lore-conchdoor|the Conch-Door Incursion]]) and took the eastern janpodas one at a time. The one that would not submit he shut in its temple hall and burned ([[lore-silenthall|the Silenced Hall]]). The janpodas' third confederation army put him out, and at the [Mahva-Melka]{.name data-type="lore/gathering"} of 240 the assembly mourned the dead janpoda on the roll in the same ten days it swore [[lore-thirdcmpct|the Third Compact]].
 
 On the empty march a clan of the salt coast, the [[affiliation-bhumipal|Bhumipal]], took the land, seated its court at the far end of the road and began the forts ([[lore-bhmplraise|the Raising of Bhumipal]]).
 
@@ -26,7 +26,7 @@ On the empty march a clan of the salt coast, the [[affiliation-bhumipal|Bhumipal
 
 ## Its End
 
-The age ends in 334 AF, 22 HG, when the Compact's roads and the march forts stand. [[lore-compactpeace|The Compact Peace]] follows.
+The age ends in 254 AF, 22 HG, when the Compact's roads and the march forts stand. [[lore-compactpeace|The Compact Peace]] follows.
 
 ## See Also {#see-also}
 

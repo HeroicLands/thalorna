@@ -220,7 +220,7 @@ ORDER BY name.full COLLATE NOCASE
 : the eras of Vedyari history
 
 [[lore-hstryvedyara|The History of Vedyara]]
-: the eight eras told as one history, from the janpoda form to 720
+: the eight eras told as one history, from the janpoda form to 640
 
 [[lore-bloodfield|Blood-fields]]
 : the _shorukshetras_ of Olurtaran, Gajastal and Lantustal, and what they are

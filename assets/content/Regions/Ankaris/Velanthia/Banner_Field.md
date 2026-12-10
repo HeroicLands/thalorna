@@ -25,7 +25,7 @@ No prince holds the ground. It lies in the country of the [[affiliation-prncdmzh
 
 ## Layers {#history}
 
-The Hosts have gathered on this ground, each with its battle-shrine, since their founding lines, and the stones of the ring mark their camps. After the third union of the steppe ([[lore-thrdorqwnq|The Third Orghunoq]], about 548 AF) the returning Hosts met here to divide the retaken toll roads between them. Each has added to the shrine: oak posts for the clan banners of the dead, and horse-gear and spearheads nailed in iron to the center post.
+The Hosts have gathered on this ground, each with its battle-shrine, since their founding lines, and the stones of the ring mark their camps. After the third union of the steppe ([[lore-thrdorqwnq|The Third Orghunoq]], about 468 AF) the returning Hosts met here to divide the retaken toll roads between them. Each has added to the shrine: oak posts for the clan banners of the dead, and horse-gear and spearheads nailed in iron to the center post.
 
 ## What Is There Now {#present}
 

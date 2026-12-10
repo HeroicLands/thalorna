@@ -45,7 +45,7 @@ The inns by the gate house the drovers who winter at the foot of the range, and 
 
 ## History {#history}
 
-The town grew from the drovers' escorts that guarded the grain road, who became a Host and took their first ataman from among them ([[lore-hostsforpay|The Hosts Take Pay]]). The stables where the escorts changed horses became the pass market at Tveskavesh, and the escorts' muster ground became this town. The Host rode west with the other Hosts against the jarls about 625 AF ([[lore-northernwar|The Border War with the Jarls]]).
+The town grew from the drovers' escorts that guarded the grain road, who became a Host and took their first ataman from among them ([[lore-hostsforpay|The Hosts Take Pay]]). The stables where the escorts changed horses became the pass market at Tveskavesh, and the escorts' muster ground became this town. The Host rode west with the other Hosts against the jarls about 545 AF ([[lore-northernwar|The Border War with the Jarls]]).
 
 ## Hooks {#hooks}
 

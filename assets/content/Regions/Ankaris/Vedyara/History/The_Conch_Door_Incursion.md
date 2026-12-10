@@ -3,7 +3,7 @@ shortcode: conchdoor
 name: {full: The Conch-Door Incursion}
 type: lore
 subType: history
-description: "About 320 AF an adventurer with Tantsou backing brought a few hundred men over the conch-door and took a string of eastern janpodas, and the Mahva-Sangra raised the third and last army of its history to put him out."
+description: "About 240 AF an adventurer with Tantsou backing brought a few hundred men over the conch-door and took a string of eastern janpodas, and the Mahva-Sangra raised the third and last army of its history to put him out."
 tags: [history, vedyara]
 data:
   culture: vedyariclt
@@ -77,7 +77,7 @@ A priest of the Bharava circuit who has served his turn at [[place-sangrafort|th
 
 ## The Door
 
-[[place-shankhadvr|Shankhadvar]], the conch-door, is the last crossing of the wall and the worst: a shelf cut above a gorge under the black face of [[place-kalashkhr|Kalashikhar]], two months from anywhere in [[place-tantsouregin|Tantsou]] worth reaching, and crossed by two or three parties in a good year. About 320 AF, in the generation [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came down the western end of the range, an adventurer brought a force over it from the Tantsou side.
+[[place-shankhadvr|Shankhadvar]], the conch-door, is the last crossing of the wall and the worst: a shelf cut above a gorge under the black face of [[place-kalashkhr|Kalashikhar]], two months from anywhere in [[place-tantsouregin|Tantsou]] worth reaching, and crossed by two or three parties in a good year. About 240 AF, in the generation [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came down the western end of the range, an adventurer brought a force over it from the Tantsou side.
 
 It was not a host. The conch-door carries no army, and **the Conch-Door Incursion** came over it as a few hundred picked men, which was enough. A janpoda fields a few hundred militia on short notice and a few thousand on a long call-up, and it fields them alone. The adventurer went through the eastern janpodas one at a time, subjugated a series of them and threatened more, and no single sabhra could raise enough to stop him. The one that refused him, [Tirnugram]{.name data-type="affiliation/polity"}, he burned in its own temple hall with its sabhra inside ([[lore-silenthall|the Silenced Hall]]), and that is why the priests do not speak his name.
 

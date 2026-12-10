@@ -45,7 +45,7 @@ The Host keeps a hall for guests of the ataman, where a party with a letter from
 
 ## History {#history}
 
-The Host's grass was overrun by the third union of the steppe about 548 AF ([[lore-thrdorqwnq|The Third Orghunoq]]), and the settlers returned to it afterward with their founding line intact ([[lore-hostsforpay|The Hosts Take Pay]]). The muster town stands on the ground the Host retook.
+The Host's grass was overrun by the third union of the steppe about 468 AF ([[lore-thrdorqwnq|The Third Orghunoq]]), and the settlers returned to it afterward with their founding line intact ([[lore-hostsforpay|The Hosts Take Pay]]). The muster town stands on the ground the Host retook.
 
 ## Hooks {#hooks}
 

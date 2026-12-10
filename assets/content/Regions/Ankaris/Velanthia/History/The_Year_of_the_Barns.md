@@ -3,7 +3,7 @@ shortcode: leanyear
 name: {full: The Year of the Barns, en: [The Failed Rains]}
 type: lore
 subType: history
-description: "In 641 AF the rains failed in the grain belt, the granary monasteries fed the villages from their barns, and the abbots refused every prince the count of what they held; the princes have wanted that count since."
+description: "In 561 AF the rains failed in the grain belt, the granary monasteries fed the villages from their barns, and the abbots refused every prince the count of what they held; the princes have wanted that count since."
 tags: [history, velanthia]
 data:
   culture: velanthclt
@@ -39,11 +39,11 @@ data:
       unresolved: [how much grain the barns held on the day the first gate was opened]
 ---
 
-The famine year of the [[place-velanthrgn|Velanthia Region]] is told in barns, not in battles. **The Year of the Barns**, 641 AF, is the year the villages learned how many of them ate from a monastery, and the year the princes learned that they could not count the monastery's grain.
+The famine year of the [[place-velanthrgn|Velanthia Region]] is told in barns, not in battles. **The Year of the Barns**, 561 AF, is the year the villages learned how many of them ate from a monastery, and the year the princes learned that they could not count the monastery's grain.
 
 ## The Rains
 
-The grain belt depends on reliable rain, and in 641 AF it did not come. The spring fell short, the summer burned, and the harvest was a fraction of the measure. The rivers kept running, as they do, with the snowmelt of the northern hills, so the failure was a hardship and not a collapse.
+The grain belt depends on reliable rain, and in 561 AF it did not come. The spring fell short, the summer burned, and the harvest was a fraction of the measure. The rivers kept running, as they do, with the snowmelt of the northern hills, so the failure was a hardship and not a collapse.
 
 The [[affiliation-prncdmzhtvsh|Princedom of Zhitavesh]] holds the lowlands and takes its tithe in kind, and its own barns were thin. The villagers who could not feed themselves walked to the nearest house of the [[affiliation-grnrymnstrs|Granary Monasteries of Lizelas]].
 

@@ -3,7 +3,7 @@ shortcode: thirdcmpct
 name: {full: The Third Compact, en: [The Third Janpoda Compact]}
 type: lore
 subType: history
-description: "The body of standing trade law the Shroshtins of Vedyara put to the polities at the Mahva-Melka of 320 AF, at the end of the crisis generation, which founded the Assembly of the Compact and the Merchant Collective."
+description: "The body of standing trade law the Shroshtins of Vedyara put to the polities at the Mahva-Melka of 240 AF, at the end of the crisis generation, which founded the Assembly of the Compact and the Merchant Collective."
 tags: [history, vedyara]
 data:
   culture: vedyariclt
@@ -70,7 +70,7 @@ data:
         - when the First and Second Compacts were sworn
 ---
 
-A Standards clerk of [[affiliation-mrchntclctvvdyr|the Merchant Collective]] begins a new factor's history lesson with a date, which is rare in [[place-vedyarargn|Vedyara]]: the [Mahva-Melka]{.name data-type="lore/gathering"} of 320 AF. That is where **the Third Compact** was sworn, and every weight, road-tax and letter of credit the factor will handle in his working life runs on it.
+A Standards clerk of [[affiliation-mrchntclctvvdyr|the Merchant Collective]] begins a new factor's history lesson with a date, which is rare in [[place-vedyarargn|Vedyara]]: the [Mahva-Melka]{.name data-type="lore/gathering"} of 240 AF. That is where **the Third Compact** was sworn, and every weight, road-tax and letter of credit the factor will handle in his working life runs on it.
 
 ## The Name
 
@@ -78,9 +78,9 @@ The formal name is the **Third Janpoda Compact**, and it comes from the Melka. T
 
 ## The Generation Before It
 
-The Compact was three generations in the writing. Its authors were Shroshtins working across polities that were then at war with one another, and they could not unify the subcontinent and did not try. The third generation counted its years from [[lore-fieldelephnt|the Field of Elephants]], about 270, a battle no kingdom won. In that generation [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came round the western end of the wall and overran the northwestern march, and in the east an adventurer came through the conch-door ([[lore-conchdoor|the Conch-Door Incursion]]) and took janpodas one by one until the [[affiliation-janpdsvdyr|Mahva-Sangra]] raised an army to put him out.
+The Compact was three generations in the writing. Its authors were Shroshtins working across polities that were then at war with one another, and they could not unify the subcontinent and did not try. The third generation counted its years from [[lore-fieldelephnt|the Field of Elephants]], about 190, a battle no kingdom won. In that generation [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came round the western end of the wall and overran the northwestern march, and in the east an adventurer came through the conch-door ([[lore-conchdoor|the Conch-Door Incursion]]) and took janpodas one by one until the [[affiliation-janpdsvdyr|Mahva-Sangra]] raised an army to put him out.
 
-The Melka that next sat, in 320 AF on the twelve-yearly cycle that put a Melka in 716, heard the merchants' law, and the polities signed it. The Compact holds in common the roads, the caravanserai and the watch posts, along with the arbitration procedure, the weights and measures and the currency standards. The merchants' terms were simple: the rules of trade made the same on both sides of every border, and each polity free to sign or to watch its neighbors grow richer than it. Each signed.
+The Melka that next sat, in 240 AF on the twelve-yearly cycle that put a Melka in 636, heard the merchants' law, and the polities signed it. The Compact holds in common the roads, the caravanserai and the watch posts, along with the arbitration procedure, the weights and measures and the currency standards. The merchants' terms were simple: the rules of trade made the same on both sides of every border, and each polity free to sign or to watch its neighbors grow richer than it. Each signed.
 
 ## What It Made
 

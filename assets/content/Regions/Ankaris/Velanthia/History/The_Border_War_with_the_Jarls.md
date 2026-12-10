@@ -3,7 +3,7 @@ shortcode: northernwar
 name: {full: The Border War with the Jarls, en: [The Stone Forts War]}
 type: lore
 subType: history
-description: "From about 625 to about 631 AF the jarls of Malagna and Norgaad pressed down the northwestern frontier; the Hosts marched west for the first time at the river-princes' pay, the frontier forts were rebuilt in stone, and the borders were renegotiated."
+description: "From about 545 to about 551 AF the jarls of Malagna and Norgaad pressed down the northwestern frontier; the Hosts marched west for the first time at the river-princes' pay, the frontier forts were rebuilt in stone, and the borders were renegotiated."
 tags: [history, velanthia]
 data:
   culture: velanthclt
@@ -52,17 +52,17 @@ data:
         - whether the jarls fought for a king's grant or for plunder
 ---
 
-The border the river-princes keep in the northwest was drawn in a war with the jarls. **The Border War with the Jarls**, about 625 to 631 AF, was the only time the Hosts of the eastern margin marched to the other end of the land, and it left the frontier forts of stone.
+The border the river-princes keep in the northwest was drawn in a war with the jarls. **The Border War with the Jarls**, about 545 to 551 AF, was the only time the Hosts of the eastern margin marched to the other end of the land, and it left the frontier forts of stone.
 
 ## The Jarls
 
-Nordmal incursions into [[place-velanthrgn|Velanthia Region]] are limited frontier wars that resolve into renegotiated borders within a generation. This one was larger than most. About 625 AF jarls of [[place-malagna|Malagna]] and [[place-norgaad|Norgaad]] rode south in the same season, took villages and landings along the northwestern rivers and held them through a winter. The forts of the frontier were timber, and the forts that stood were the ones the jarls did not trouble to burn.
+Nordmal incursions into [[place-velanthrgn|Velanthia Region]] are limited frontier wars that resolve into renegotiated borders within a generation. This one was larger than most. About 545 AF jarls of [[place-malagna|Malagna]] and [[place-norgaad|Norgaad]] rode south in the same season, took villages and landings along the northwestern rivers and held them through a winter. The forts of the frontier were timber, and the forts that stood were the ones the jarls did not trouble to burn.
 
 The river-princes met in one of their occasional councils, which have no executive and no standing, and agreed to pay for a defense together. The [[affiliation-prncdmbrvvsh|Princedom of Brevavesh]] held the frontier and fed its wardens on the lowland princes' grain. The [[affiliation-prncdmbrlvsh|Princedom of Brelavesh]] sent silver from the port.
 
 ## The Hosts March West
 
-The princes had no riders of their own to match the jarls', and they paid the Hosts to come. The [[affiliation-hsttrvl|Tarvál Host]] rode west first, with riders from the other two Hosts, and the campaign was fought as a hired war. The Hosts took their pay in silver at the start and a share of the plunder at the end, and the ataman of each Host stood in the council as an equal of the princes who paid him. The riders drove the jarls back across the border by about 631 AF, and the princes agreed a border that the jarls' kings could accept.
+The princes had no riders of their own to match the jarls', and they paid the Hosts to come. The [[affiliation-hsttrvl|Tarvál Host]] rode west first, with riders from the other two Hosts, and the campaign was fought as a hired war. The Hosts took their pay in silver at the start and a share of the plunder at the end, and the ataman of each Host stood in the council as an equal of the princes who paid him. The riders drove the jarls back across the border by about 551 AF, and the princes agreed a border that the jarls' kings could accept.
 
 ## The Stone Forts {#the-stone-forts}
 

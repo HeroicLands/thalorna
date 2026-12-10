@@ -119,7 +119,7 @@ The Host has told the river communities on the frontier to stop paying the tribe
 
 ## History {#history}
 
-The Host's grass was overrun by the third union of the steppe about 548 AF ([[lore-thrdorqwnq|The Third Orghunoq]]), and its settlers returned to it afterward, with their founding line intact ([[lore-hostsforpay|The Hosts Take Pay]]).
+The Host's grass was overrun by the third union of the steppe about 468 AF ([[lore-thrdorqwnq|The Third Orghunoq]]), and its settlers returned to it afterward, with their founding line intact ([[lore-hostsforpay|The Hosts Take Pay]]).
 
 ## See Also {#see-also}
 
