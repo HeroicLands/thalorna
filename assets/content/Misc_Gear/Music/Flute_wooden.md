@@ -4,10 +4,14 @@ name: {full: "Flute, wooden"}
 type: miscgear
 description: "Turned fruitwood pipe with fipple; warm sweet voice, apt for folk melody."
 tags: [music]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: music}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: music
+  templatePriority: 0
+  packFolder: music
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: music
   system: {weightBase: 0.5, valueBase: 3, qualityBase: 0, durabilityBase: 4}
 ---
 

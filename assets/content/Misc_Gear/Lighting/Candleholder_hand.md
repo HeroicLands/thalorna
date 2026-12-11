@@ -4,10 +4,14 @@ name: {full: "Candleholder, hand"}
 type: miscgear
 description: "Iron or brass cup with handle; holds single candle, drip-tray included."
 tags: [lighting]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: lighting}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: lighting
+  templatePriority: 0
+  packFolder: lighting
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: lighting
   system: {weightBase: 1, valueBase: 4, qualityBase: 0, durabilityBase: 4}
 ---
 

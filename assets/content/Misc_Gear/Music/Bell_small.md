@@ -4,10 +4,14 @@ name: {full: "Bell, small"}
 type: miscgear
 description: "Modest bronze-iron bell with handle; lighter, sharper than hand bell; livestock tracking."
 tags: [music]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: music}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: music
+  templatePriority: 0
+  packFolder: music
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: music
   system: {weightBase: 1, valueBase: 4, qualityBase: 0, durabilityBase: 7}
 ---
 

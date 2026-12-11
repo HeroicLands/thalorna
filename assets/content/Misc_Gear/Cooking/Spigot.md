@@ -4,10 +4,14 @@ name: {full: Spigot}
 type: miscgear
 description: "Wooden or bronze spigot for controlling flow from barrel or large vessel."
 tags: [cooking]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: cooking}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: cooking
+  templatePriority: 0
+  packFolder: cooking
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: cooking
   system: {weightBase: 0, valueBase: 9, qualityBase: 0, durabilityBase: 5}
 ---
 

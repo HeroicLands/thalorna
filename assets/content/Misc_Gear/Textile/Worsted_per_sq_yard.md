@@ -4,10 +4,14 @@ name: {full: "Worsted, per sq yard"}
 type: miscgear
 description: "Fine fulled wool in strong colours; urban guild work only."
 tags: [clothing]
-data: {kind: miscgear, icon: sohl-none-icon-rolledcloth, templatePriority: 0, packFolder: textile}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-rolledcloth
+  category: cloth
+  templatePriority: 0
+  packFolder: textile
 sohl:
   craft: {skill: txtl, secondary: []}
-  kbcat: cloth
   system: {weightBase: 1, valueBase: 24, qualityBase: 0, durabilityBase: 5}
 ---
 

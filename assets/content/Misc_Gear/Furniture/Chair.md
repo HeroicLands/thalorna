@@ -4,10 +4,14 @@ name: {full: "Chair"}
 type: miscgear
 description: "Single wooden seat with a back; a mark of standing in the household."
 tags: [furniture]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: furniture}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: furniture
+  templatePriority: 0
+  packFolder: furniture
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: furniture
   system: {weightBase: 7, valueBase: 12, qualityBase: 0, durabilityBase: 5}
 ---
 

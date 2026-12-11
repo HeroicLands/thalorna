@@ -4,10 +4,14 @@ name: {full: "Pen, quill"}
 type: miscgear
 description: "Goose or swan feather; soft flowing strokes, dulls quickly, needs frequent resharpening."
 tags: [scribe]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: scribe}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: scribe
+  templatePriority: 0
+  packFolder: scribe
 sohl:
   craft: {skill: anmcft, secondary: []}
-  kbcat: scribe
   system: {weightBase: 0.05, valueBase: 1, qualityBase: 0, durabilityBase: 1}
 ---
 

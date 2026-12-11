@@ -4,8 +4,13 @@ name: {full: Khelathi Bond, en: [The Khelathi Bond, War Note]}
 type: miscgear
 description: "Paper from the war debt Taruzel owes Au'Khelathu for the aid that won its independence, a debt the Confederation denies in public and honors in private; nobody on the quays has seen one."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: scribe}
-sohl: {kbcat: scribe, system: {weightBase: 0.02, valueBase: 0, qualityBase: 0, durabilityBase: 3}}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: scribe
+  templatePriority: null
+  packFolder: scribe
+sohl: {system: {weightBase: 0.02, valueBase: 0, qualityBase: 0, durabilityBase: 3}}
 ---
 
 Khelathi gold, weapons and military advisors were instrumental in the war that freed Taruzel, and the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]] denies the debt in public and honors it in private, through preferential trade agreements and quiet diplomatic coordination with the [[affiliation-empireakhlth|Empire of Au'Khelathu]] ([[lore-taruzelwar|The Taruzelian War of Independence]]). A debt that size leaves paper behind it, and the quays call that paper the Khelathi bond. Nobody who talks about it on the quays has seen one.

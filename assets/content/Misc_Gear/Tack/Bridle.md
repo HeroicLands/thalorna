@@ -4,10 +4,14 @@ name: {full: Bridle}
 type: miscgear
 description: "Leather straps and iron rings; fits horse's head, steers via reins."
 tags: [tack]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: tack}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: tack
+  templatePriority: 0
+  packFolder: tack
 sohl:
   craft: {skill: hide, secondary: []}
-  kbcat: tack
   system: {weightBase: 2, valueBase: 12, qualityBase: 0, durabilityBase: 8}
 ---
 

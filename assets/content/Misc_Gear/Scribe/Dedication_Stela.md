@@ -4,10 +4,13 @@ name: {full: Dedication Stela, kiichek: [Shok'al Kulum]}
 type: miscgear
 description: "A carved stone raised at the turn of the count; it records what the Ts'enmah's reign chose to remember."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: scribe}
-sohl:
-  kbcat: scribe
-  system: {weightBase: 2000, valueBase: 300, qualityBase: 0, durabilityBase: 40}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: scribe
+  templatePriority: null
+  packFolder: scribe
+sohl: {system: {weightBase: 2000, valueBase: 300, qualityBase: 0, durabilityBase: 40}}
 ---
 
 The Kulumbal is the keeper of the stones: a P'ilambal of the royal house who chooses what each new stone records of the Ts'enmah's reign and raises one at every turn of the count ([[affiliation-kankul|K'ankul]]). The stone is cut with the day, the ruler, the rite and the glyphs the Kulumbal decided to keep.

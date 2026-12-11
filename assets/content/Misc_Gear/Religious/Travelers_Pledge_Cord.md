@@ -4,9 +4,13 @@ name: {full: Traveler's Pledge-Cord, en: [Pavanajitras Cord]}
 type: miscgear
 description: "A cord knotted at every shrine and threshold on a journey; the Pavanajitras' own devotion, worn by every pilgrim who takes the road."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: religious}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: religious
+  templatePriority: null
+  packFolder: religious
 sohl:
-  kbcat: religious
   craft: {skill: txtl, secondary: []}
   system: {weightBase: 0.05, valueBase: 2, qualityBase: 0, durabilityBase: 5}
 ---

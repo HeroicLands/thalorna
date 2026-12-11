@@ -4,10 +4,14 @@ name: {full: "Tent, Ridged, large"}
 type: miscgear
 description: "Ridge-pole tent for two or three; pitched roof sheds water well."
 tags: [expedition]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  templatePriority: 0
+  packFolder: expedition
 sohl:
   craft: {skill: txtl, secondary: []}
-  kbcat: expedition
   system:
     weightBase: 31
     valueBase: 144

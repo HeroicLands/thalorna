@@ -4,10 +4,14 @@ name: {full: "Book, Travelling"}
 type: miscgear
 description: "Wooden-bound parchment workbook; scribes, sages, herbalists carry afield."
 tags: [scribe]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: scribe}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: scribe
+  templatePriority: 0
+  packFolder: scribe
 sohl:
   craft: {skill: hide, secondary: []}
-  kbcat: scribe
   system: {weightBase: 4, valueBase: 80, qualityBase: 0, durabilityBase: 4}
 ---
 

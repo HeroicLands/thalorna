@@ -4,10 +4,14 @@ name: {full: "Bowl, copper"}
 type: miscgear
 description: "Tinned copper bowl; conducts heat evenly and suits kitchen and table use."
 tags: [cooking]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: cooking}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: cooking
+  templatePriority: 0
+  packFolder: cooking
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: cooking
   system: {weightBase: 1, valueBase: 6, qualityBase: 0, durabilityBase: 4}
 ---
 

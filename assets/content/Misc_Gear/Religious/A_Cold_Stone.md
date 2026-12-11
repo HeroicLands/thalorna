@@ -4,10 +4,13 @@ name: {full: A Cold Stone}
 type: miscgear
 description: "A bone-white, hard piece of ithasul from a dead work, sold as a curiosity in the stalls of Ilovanu."
 tags: [kaan-sul, kalihara]
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: religious}
-sohl:
-  kbcat: religious
-  system: {weightBase: 0.5, valueBase: 30, qualityBase: 0, durabilityBase: 20}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: religious
+  templatePriority: null
+  packFolder: religious
+sohl: {system: {weightBase: 0.5, valueBase: 30, qualityBase: 0, durabilityBase: 20}}
 ---
 
 A Cold Stone is a dead held stone (_kaan-sul_): a piece of [[lore-itharisul|ithasul]] the size of a fist, bone-white and hard, with none of the gray of a living work and none of its give. It stays cold in the hand however long it is held. The stalls of the foreign quarter at [[place-ilovanu|Ilovanu]] sell them as curiosities, a lump of white stone with the story of a work that failed.

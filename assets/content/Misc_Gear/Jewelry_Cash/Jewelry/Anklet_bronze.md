@@ -4,10 +4,14 @@ name: {full: "Anklet, bronze"}
 type: miscgear
 description: "A band worn at the ankle, closed or hinged, and often hung with small charms, in cast bronze."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-gempendant, templatePriority: 0, packFolder: jewelry}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-gempendant
+  category: jewelry
+  templatePriority: 0
+  packFolder: jewelry
 sohl:
   craft: {skill: jewl, secondary: []}
-  kbcat: jewelry
   system: {weightBase: 0.08, valueBase: 15, qualityBase: 0, durabilityBase: 3}
 ---
 

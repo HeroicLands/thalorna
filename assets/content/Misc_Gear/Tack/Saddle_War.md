@@ -4,10 +4,14 @@ name: {full: "Saddle, War"}
 type: miscgear
 description: "Steel-reinforced wood, high pommel, cantle; braces rider in lance-work, combat impacts."
 tags: [tack]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: tack}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: tack
+  templatePriority: 0
+  packFolder: tack
 sohl:
   craft: {skill: hide, secondary: []}
-  kbcat: tack
   system:
     weightBase: 20
     valueBase: 240

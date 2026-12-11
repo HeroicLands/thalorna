@@ -4,10 +4,14 @@ name: {full: Hogshead Good Wine}
 type: miscgear
 description: "Fine oak-aged wine in barrel; noble cellar treasure, aged years before tapping."
 tags: [spirits]
-data: {kind: miscgear, icon: sohl-none-icon-winebottle, templatePriority: 0, packFolder: spirits}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-winebottle
+  category: spirits
+  templatePriority: 0
+  packFolder: spirits
 sohl:
   craft: {skill: brew, secondary: []}
-  kbcat: spirits
   system: {weightBase: 500, valueBase: 2400, qualityBase: 0, durabilityBase: 0}
 ---
 

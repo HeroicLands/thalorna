@@ -4,9 +4,13 @@ name: {full: Threshold Lamp}
 type: miscgear
 description: "A small oil lamp lit and kept burning through the night a family member is dying, signifying the household's readiness to release the soul."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: lighting}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: lighting
+  templatePriority: null
+  packFolder: lighting
 sohl:
-  kbcat: lighting
   craft: {skill: mtlc, secondary: []}
   system: {weightBase: 0.5, valueBase: 6, qualityBase: 0, durabilityBase: 7}
 ---

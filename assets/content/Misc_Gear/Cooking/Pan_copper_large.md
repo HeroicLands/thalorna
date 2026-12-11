@@ -4,10 +4,14 @@ name: {full: "Pan, copper, large"}
 type: miscgear
 description: "Wide tinned copper pan with iron handle; fries and sautés multiple portions."
 tags: [cooking]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: cooking}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: cooking
+  templatePriority: 0
+  packFolder: cooking
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: cooking
   system: {weightBase: 3, valueBase: 12, qualityBase: 0, durabilityBase: 4}
 ---
 

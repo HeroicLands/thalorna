@@ -4,10 +4,9 @@ name: {full: Tantsou Twenty Ta Token}
 type: miscgear
 description: "Holed bronze token coin of 20 ta; the larger Tantsou small change, worthless outside the empire."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: 0, packFolder: cash}
+data: {kind: miscgear, icon: icon-coinsbdg, category: cash, templatePriority: 0, packFolder: cash}
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: cash
   system: {weightBase: 0.036, valueBase: 2.5, qualityBase: 0, durabilityBase: 3}
 ---
 

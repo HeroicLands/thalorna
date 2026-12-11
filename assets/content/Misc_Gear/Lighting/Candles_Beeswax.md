@@ -4,10 +4,14 @@ name: {full: "Candles, Beeswax"}
 type: miscgear
 description: "Pure beeswax candles; bright, sweet-scented; favored by churches and gentry."
 tags: [lighting]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: lighting}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: lighting
+  templatePriority: 0
+  packFolder: lighting
 sohl:
   craft: {skill: anmcft, secondary: []}
-  kbcat: lighting
   system: {weightBase: 1, valueBase: 24, qualityBase: 0, durabilityBase: 7}
 ---
 

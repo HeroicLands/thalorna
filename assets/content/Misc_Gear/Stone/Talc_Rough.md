@@ -4,10 +4,14 @@ name: {full: "Talc, Rough"}
 type: miscgear
 description: "Soft slippery stone chunks; reduces friction, absorbs moisture; fullers, tanners, metalworkers."
 tags: [stone]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: stone}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: stone
+  templatePriority: 0
+  packFolder: stone
 sohl:
   craft: {skill: mnrl, secondary: []}
-  kbcat: stone
   system: {weightBase: 0.06, valueBase: 1, qualityBase: 0, durabilityBase: 1}
 ---
 

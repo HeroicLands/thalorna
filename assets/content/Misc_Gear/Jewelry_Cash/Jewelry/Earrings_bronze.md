@@ -4,10 +4,14 @@ name: {full: "Earrings, bronze"}
 type: miscgear
 description: "Hard cast bronze pair; keeps its shape where softer wire pulls open."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: jewelry}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: jewelry
+  templatePriority: 0
+  packFolder: jewelry
 sohl:
   craft: {skill: jewl, secondary: [mtlc]}
-  kbcat: jewelry
   system: {weightBase: 0.02, valueBase: 8, qualityBase: 0, durabilityBase: 4}
 ---
 

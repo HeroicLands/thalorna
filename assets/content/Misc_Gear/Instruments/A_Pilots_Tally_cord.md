@@ -4,10 +4,13 @@ name: {full: A Pilot's Tally-cord}
 type: miscgear
 description: "A knotted cord recording the currents of the approaches, one knotting for each approach, which only the pilot who cut it can read."
 tags: [kalihara]
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: instruments}
-sohl:
-  kbcat: instruments
-  system: {weightBase: 0.1, valueBase: 0, qualityBase: 0, durabilityBase: 3}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: instruments
+  templatePriority: null
+  packFolder: instruments
+sohl: {system: {weightBase: 0.1, valueBase: 0, qualityBase: 0, durabilityBase: 3}}
 ---
 
 A pilot's tally-cord is a length of knotted fiber that records the currents of the approaches: one knotting for each approach, the spacing and doubling of the knots giving the set of the channel at each state of the tide. The pilots of the [[affiliation-wardensapproaches|Wardens of the Approaches]] carry them, and recut them when the currents set differently.

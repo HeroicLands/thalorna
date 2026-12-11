@@ -4,9 +4,13 @@ name: {full: Coin of Passage}
 type: miscgear
 description: "A small copper disc placed in the hand of the deceased at cremation; not an offering, but a reminder of what a soul carries to the threshold."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: religious}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: religious
+  templatePriority: null
+  packFolder: religious
 sohl:
-  kbcat: religious
   craft: {skill: mtlc, secondary: []}
   system: {weightBase: 0.004, valueBase: 0, qualityBase: 0, durabilityBase: 3}
 ---

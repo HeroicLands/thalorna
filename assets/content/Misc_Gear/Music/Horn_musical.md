@@ -4,10 +4,14 @@ name: {full: "Horn, musical"}
 type: miscgear
 description: "Polished ox or ram horn; mellow voice; blends with strings and woodwinds."
 tags: [music]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: music}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: music
+  templatePriority: 0
+  packFolder: music
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: music
   system: {weightBase: 1, valueBase: 72, qualityBase: 0, durabilityBase: 6}
 ---
 

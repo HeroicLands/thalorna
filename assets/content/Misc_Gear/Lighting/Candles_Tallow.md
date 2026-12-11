@@ -4,10 +4,14 @@ name: {full: "Candles, Tallow"}
 type: miscgear
 description: "Rendered mutton-beef fat candles; smoky, acrid, cheap; light of soldiers and poor."
 tags: [lighting]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: lighting}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: lighting
+  templatePriority: 0
+  packFolder: lighting
 sohl:
   craft: {skill: anmcft, secondary: []}
-  kbcat: lighting
   system: {weightBase: 1, valueBase: 8, qualityBase: 0, durabilityBase: 7}
 ---
 

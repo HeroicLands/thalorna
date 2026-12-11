@@ -4,10 +4,14 @@ name: {full: Wax Tablet}
 type: miscgear
 description: "Beeswax-faced hinged boards; erasable notes for merchants' quick reckoning."
 tags: [scribe]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: scribe}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: scribe
+  templatePriority: 0
+  packFolder: scribe
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: scribe
   system: {weightBase: 1, valueBase: 6, qualityBase: 0, durabilityBase: 5}
 ---
 

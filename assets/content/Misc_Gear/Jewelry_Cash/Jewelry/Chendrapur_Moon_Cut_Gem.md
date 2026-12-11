@@ -4,10 +4,13 @@ name: {full: Chendrapur Moon-Cut Gem}
 type: miscgear
 description: "A stone assayed, sawn, cut, polished and set within Chendrapur's own walls—the finished end of the gem trade the whole region cuts for."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: jewelry}
-sohl:
-  kbcat: jewelry
-  system: {weightBase: 0.02, valueBase: 450, qualityBase: 0, durabilityBase: 10}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: jewelry
+  templatePriority: null
+  packFolder: jewelry
+sohl: {system: {weightBase: 0.02, valueBase: 450, qualityBase: 0, durabilityBase: 10}}
 ---
 
 Rough stone reaches [[place-chendrapur2|Chendrapur]] from every workable ground in [[place-vedyarargn|Vedyara]] and beyond, and a moon-cut gem is what the city's own sequence of trades makes of it: assayed in one street, sawn in another, cut in a third, polished in a fourth and set in a fifth, each stage held by a house that has done nothing else for generations. The temples bless a stone before the cutting begins, and a cutter who skips the blessing does not work in the city again—piety or quality control, the city has never found the question interesting enough to settle.

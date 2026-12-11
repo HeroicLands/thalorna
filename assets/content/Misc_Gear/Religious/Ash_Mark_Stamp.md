@@ -4,9 +4,13 @@ name: {full: Ash-Mark Stamp}
 type: miscgear
 description: "A small stamp for tracing Rasikara's ash-mark on the brow before razing a condemned house, felling a diseased tree, or cutting a blighted harvest."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: religious}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: religious
+  templatePriority: null
+  packFolder: religious
 sohl:
-  kbcat: religious
   craft: {skill: mtlc, secondary: []}
   system: {weightBase: 0.1, valueBase: 4, qualityBase: 0, durabilityBase: 6}
 ---

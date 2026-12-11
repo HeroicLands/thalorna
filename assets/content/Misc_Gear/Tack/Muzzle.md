@@ -4,10 +4,14 @@ name: {full: Muzzle}
 type: miscgear
 description: "Leather or iron cage over snout; prevents biting; kennel and hunt use."
 tags: [tack]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: tack}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: tack
+  templatePriority: 0
+  packFolder: tack
 sohl:
   craft: {skill: hide, secondary: []}
-  kbcat: tack
   system: {weightBase: 1.5, valueBase: 6, qualityBase: 0, durabilityBase: 6}
 ---
 

@@ -4,10 +4,14 @@ name: {full: "Tankard, pewter"}
 type: miscgear
 description: "Straight-sided pewter tankard for taverns and barracks serving ale by pint."
 tags: [cooking]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: cooking}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: cooking
+  templatePriority: 0
+  packFolder: cooking
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: cooking
   system: {weightBase: 1, valueBase: 4, qualityBase: 0, durabilityBase: 4}
 ---
 

@@ -4,10 +4,14 @@ name: {full: "Brandy, Dram"}
 type: miscgear
 description: "Clear fiery distilled spirit; warms chest on winter roads, steadies trembling hands."
 tags: [spirits]
-data: {kind: miscgear, icon: sohl-none-icon-brandybottle, templatePriority: 0, packFolder: spirits}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-brandybottle
+  category: spirits
+  templatePriority: 0
+  packFolder: spirits
 sohl:
   craft: {skill: brew, secondary: []}
-  kbcat: spirits
   system: {weightBase: 0.1, valueBase: 0.5, qualityBase: 0, durabilityBase: 0}
 ---
 

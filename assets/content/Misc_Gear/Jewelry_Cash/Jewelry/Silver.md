@@ -4,10 +4,14 @@ name: {full: Silver}
 type: miscgear
 description: "Precious metal in ingots or coins; does not tarnish; accepts engraving."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: jewelry}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: jewelry
+  templatePriority: 0
+  packFolder: jewelry
 sohl:
   craft: {skill: mnrl, secondary: []}
-  kbcat: jewelry
   system: {weightBase: 1, valueBase: 400, qualityBase: 0, durabilityBase: 3}
 ---
 

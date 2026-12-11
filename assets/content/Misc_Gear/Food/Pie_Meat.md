@@ -4,10 +4,14 @@ name: {full: "Pie, Meat"}
 type: miscgear
 description: "Baked dough with minced spiced meat, feeds one hungry traveler daily."
 tags: [food]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: food}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: food
+  templatePriority: 0
+  packFolder: food
 sohl:
   craft: {skill: cook, secondary: []}
-  kbcat: food
   system: {weightBase: 0.5, valueBase: 1, qualityBase: 0, durabilityBase: 0}
 ---
 

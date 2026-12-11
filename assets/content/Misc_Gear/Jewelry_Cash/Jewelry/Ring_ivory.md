@@ -4,10 +4,14 @@ name: {full: "Ring, ivory"}
 type: miscgear
 description: "A band for the finger, plain or chased, in carved ivory."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-gempendant, templatePriority: 0, packFolder: jewelry}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-gempendant
+  category: jewelry
+  templatePriority: 0
+  packFolder: jewelry
 sohl:
   craft: {skill: jewl, secondary: []}
-  kbcat: jewelry
   system: {weightBase: 0.03, valueBase: 14, qualityBase: 0, durabilityBase: 3}
 ---
 

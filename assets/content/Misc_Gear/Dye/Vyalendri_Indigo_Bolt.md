@@ -4,9 +4,8 @@ name: {full: Vyalendri Indigo Bolt}
 type: miscgear
 description: "A loom-sealed bolt of indigo-dyed cloth out of Vyalendra Land, its color guaranteed by the Loom-Council's own mark."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: dye}
+data: {kind: miscgear, icon: icon-coinsbdg, category: dye, templatePriority: null, packFolder: dye}
 sohl:
-  kbcat: dye
   craft: {skill: txtl, secondary: []}
   system: {weightBase: 6, valueBase: 90, qualityBase: 0, durabilityBase: 6}
 ---

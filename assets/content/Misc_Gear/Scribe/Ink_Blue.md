@@ -4,10 +4,14 @@ name: {full: "Ink, Blue"}
 type: miscgear
 description: "Indigo or woad-derived; marks official margins and decorative chapter headings."
 tags: [scribe]
-data: {kind: miscgear, icon: sohl-none-icon-inkswirl, templatePriority: 0, packFolder: scribe}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-inkswirl
+  category: scribe
+  templatePriority: 0
+  packFolder: scribe
 sohl:
   craft: {skill: herb, secondary: []}
-  kbcat: scribe
   system: {weightBase: 2, valueBase: 10, qualityBase: 0, durabilityBase: 0}
 ---
 

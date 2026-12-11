@@ -4,9 +4,13 @@ name: {full: Snowshoes}
 type: miscgear
 description: "Birch frames laced with rawhide; they spread a walker's weight on soft snow."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: expedition
+  templatePriority: null
+  packFolder: expedition
 sohl:
-  kbcat: expedition
   craft: {skill: txtl, secondary: []}
   system: {weightBase: 1.5, valueBase: 10, qualityBase: 0, durabilityBase: 6}
 ---

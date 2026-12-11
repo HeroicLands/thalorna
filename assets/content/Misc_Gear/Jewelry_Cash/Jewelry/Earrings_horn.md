@@ -4,10 +4,14 @@ name: {full: "Earrings, horn"}
 type: miscgear
 description: "A matched pair, hooked or hung, in carved horn."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-gempendant, templatePriority: 0, packFolder: jewelry}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-gempendant
+  category: jewelry
+  templatePriority: 0
+  packFolder: jewelry
 sohl:
   craft: {skill: jewl, secondary: []}
-  kbcat: jewelry
   system: {weightBase: 0.02, valueBase: 7, qualityBase: 0, durabilityBase: 3}
 ---
 

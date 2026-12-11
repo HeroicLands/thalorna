@@ -4,10 +4,14 @@ name: {full: "Amulet, silver"}
 type: miscgear
 description: "Silver charm-pendant, engraved with a protective sign; the common warding piece."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: jewelry}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: jewelry
+  templatePriority: 0
+  packFolder: jewelry
 sohl:
   craft: {skill: jewl, secondary: [mtlc]}
-  kbcat: jewelry
   system: {weightBase: 0.1, valueBase: 52, qualityBase: 0, durabilityBase: 3}
 ---
 

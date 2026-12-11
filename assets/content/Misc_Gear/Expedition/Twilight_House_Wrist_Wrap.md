@@ -4,9 +4,13 @@ name: {full: Twilight House Wrist-Wrap}
 type: miscgear
 description: "Fine cloth wound over the wrist-line, taught by the Twilight House as a fashion rather than a concealment."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: expedition
+  templatePriority: null
+  packFolder: expedition
 sohl:
-  kbcat: expedition
   craft: {skill: txtl, secondary: []}
   system: {weightBase: 0.05, valueBase: 8, qualityBase: 0, durabilityBase: 4}
 ---

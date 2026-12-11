@@ -7,10 +7,11 @@ tags: [kalihara]
 data:
   kind: miscgear
   icon: icon-coinsbdg
+  category: scribe
   templatePriority: null
   packFolder: scribe
   unique: true
-sohl: {kbcat: scribe, system: {weightBase: 0.4, valueBase: 0, qualityBase: 0, durabilityBase: 3}}
+sohl: {system: {weightBase: 0.4, valueBase: 0, qualityBase: 0, durabilityBase: 3}}
 ---
 
 ## Overview {#overview}

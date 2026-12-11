@@ -4,8 +4,13 @@ name: {full: The Standing Writ, en: [Standing Writ, Sekran Commission]}
 type: miscgear
 description: "The copy of the Sekran's two clauses of commission that every sekeros carries under his head's seal and reads aloud before every hearing, beginning with the first clause: to establish what happened at Alessa, and who did it."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: scribe}
-sohl: {kbcat: scribe, system: {weightBase: 0.05, valueBase: 0, qualityBase: 0, durabilityBase: 3}}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: scribe
+  templatePriority: null
+  packFolder: scribe
+sohl: {system: {weightBase: 0.05, valueBase: 0, qualityBase: 0, durabilityBase: 3}}
 ---
 
 Every sekeros (inquirer) of [[affiliation-sekran|The Arcane Inquisition]], the Sekran, carries the Standing Writ: a parchment copy of the two clauses of commission that [[lore-kandrol|The Kandrol]] gives the Sekran, naming him as the inquirer who holds them, under the seal of the Sekran's head in [[place-orzara|Orzara]]. It is folded in a case of oiled leather and worn under the coat. A sekeros reads its first clause aloud before he asks a single question at any hearing, to a renegade master and to a village wise-woman alike: "By the Kandrol, to establish what happened at Alessa, and who did it." Then he reads the second, to suppress the practice of arcane lore by anyone outside [[affiliation-ordoarcanis|The Order]].

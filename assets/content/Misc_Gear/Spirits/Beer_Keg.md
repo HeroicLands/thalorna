@@ -4,10 +4,14 @@ name: {full: "Beer, Keg"}
 type: miscgear
 description: "Small-beer in bulk; thin, sour, cheap for troops and workforces."
 tags: [spirits]
-data: {kind: miscgear, icon: sohl-none-icon-beerstein, templatePriority: 0, packFolder: spirits}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-beerstein
+  category: spirits
+  templatePriority: 0
+  packFolder: spirits
 sohl:
   craft: {skill: brew, secondary: []}
-  kbcat: spirits
   system: {weightBase: 72, valueBase: 25, qualityBase: 0, durabilityBase: 0}
 ---
 

@@ -4,10 +4,14 @@ name: {full: Fetters}
 type: miscgear
 description: "Iron leg-shackles joined by short chain with locks; restrains prisoners during transport."
 tags: [expedition]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  templatePriority: 0
+  packFolder: expedition
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: expedition
   system: {weightBase: 5, valueBase: 30, qualityBase: 0, durabilityBase: 10}
 ---
 

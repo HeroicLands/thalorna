@@ -4,10 +4,14 @@ name: {full: "Tarpaulin"}
 type: miscgear
 description: "Tarred canvas sheet for covering loads and shedding rain."
 tags: [expedition]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  templatePriority: 0
+  packFolder: expedition
 sohl:
   craft: {skill: txtl, secondary: []}
-  kbcat: expedition
   system:
     weightBase: 12
     valueBase: 504

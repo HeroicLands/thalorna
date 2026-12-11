@@ -4,10 +4,14 @@ name: {full: "Emerald, cut"}
 type: miscgear
 description: "Deep green beryl gem; set into crowns, brooches, and formal rings."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: jewelry}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: jewelry
+  templatePriority: 0
+  packFolder: jewelry
 sohl:
   craft: {skill: jewl, secondary: []}
-  kbcat: jewelry
   system: {weightBase: 0.0004, valueBase: 700, qualityBase: 0, durabilityBase: 2}
 ---
 

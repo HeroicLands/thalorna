@@ -4,8 +4,13 @@ name: {full: Credit-Tally}
 type: miscgear
 description: "The split stick of olive wood a caravan master carries out of Kudumel, notched with the silver the Balinuni advanced him; the house keeps the other half, and the debt is settled when the two halves are laid together at the Caravan Gate."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: scribe}
-sohl: {kbcat: scribe, system: {weightBase: 0.3, valueBase: 0, qualityBase: 0, durabilityBase: 5}}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: scribe
+  templatePriority: null
+  packFolder: scribe
+sohl: {system: {weightBase: 0.3, valueBase: 0, qualityBase: 0, durabilityBase: 5}}
 ---
 
 The caravan peoples who land at [[place-qudumel2|Kudumel]] do not deal with guild paper, and the guilds' enforcers are not welcome in the city. A caravan master who takes the [[affiliation-balinuni|Balinuni]]'s silver for a venture takes it on a credit-tally: a stick of olive wood a forearm long, notched by a Balinuni clerk at the desks of the [[place-caravangate|Caravan Gate]] with one cut for each measure of silver advanced, and split down its length so that each half carries every notch. The clerk keeps one half on the house's racks. The caravan master carries the other on the road, usually tied inside his saddlebag.

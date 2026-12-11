@@ -4,9 +4,13 @@ name: {full: Suryagarha Pass-Token}
 type: miscgear
 description: "A halved copper tally, one struck per caravan at the customs-house; the two halves rejoin only if the count agrees."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: scribe}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: scribe
+  templatePriority: null
+  packFolder: scribe
 sohl:
-  kbcat: scribe
   craft: {skill: mtlc, secondary: []}
   system: {weightBase: 0.02, valueBase: 0, qualityBase: 0, durabilityBase: 4}
 ---

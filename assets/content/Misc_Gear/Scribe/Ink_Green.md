@@ -4,10 +4,14 @@ name: {full: "Ink, Green"}
 type: miscgear
 description: "Verdigris or woad-iron pigment; marks heraldic and legal ornament, light-sensitive."
 tags: [scribe]
-data: {kind: miscgear, icon: sohl-none-icon-inkswirl, templatePriority: 0, packFolder: scribe}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-inkswirl
+  category: scribe
+  templatePriority: 0
+  packFolder: scribe
 sohl:
   craft: {skill: herb, secondary: []}
-  kbcat: scribe
   system: {weightBase: 2, valueBase: 8, qualityBase: 0, durabilityBase: 0}
 ---
 

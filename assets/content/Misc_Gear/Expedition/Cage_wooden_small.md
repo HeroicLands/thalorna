@@ -4,10 +4,14 @@ name: {full: "Cage, wooden, small"}
 type: miscgear
 description: "Small wicker-and-batten cage for birds or small game (about a cubic foot)."
 tags: [expedition]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  templatePriority: 0
+  packFolder: expedition
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: expedition
   system: {weightBase: 4, valueBase: 7, qualityBase: 0, durabilityBase: 4}
 ---
 

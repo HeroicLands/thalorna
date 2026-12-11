@@ -4,10 +4,14 @@ name: {full: Millstone}
 type: miscgear
 description: "Large granite or basalt disc with dressed furrows; grinds grain for decades."
 tags: [stone]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: stone}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: stone
+  templatePriority: 0
+  packFolder: stone
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: stone
   system: {weightBase: 50, valueBase: 250, qualityBase: 0, durabilityBase: 10}
 ---
 

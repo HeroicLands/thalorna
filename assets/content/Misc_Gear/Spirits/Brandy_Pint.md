@@ -4,10 +4,14 @@ name: {full: "Brandy, Pint"}
 type: miscgear
 description: "Clear fiery bottle; noble digestif or soldier's wound-cleaner; costs a laborer's wages."
 tags: [spirits]
-data: {kind: miscgear, icon: sohl-none-icon-brandybottle, templatePriority: 0, packFolder: spirits}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-brandybottle
+  category: spirits
+  templatePriority: 0
+  packFolder: spirits
 sohl:
   craft: {skill: brew, secondary: []}
-  kbcat: spirits
   system: {weightBase: 1, valueBase: 5, qualityBase: 0, durabilityBase: 0}
 ---
 

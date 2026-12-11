@@ -4,8 +4,13 @@ name: {full: Striking-Writ}
 type: miscgear
 description: "The notice a Taruzelian merchant house sends to every counting house, warehouse and ferry it deals with when it strikes a name from the house; whatever the house kept for the one struck is forgotten from that day."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: scribe}
-sohl: {kbcat: scribe, system: {weightBase: 0.02, valueBase: 0, qualityBase: 0, durabilityBase: 2}}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: scribe
+  templatePriority: null
+  packFolder: scribe
+sohl: {system: {weightBase: 0.02, valueBase: 0, qualityBase: 0, durabilityBase: 2}}
 ---
 
 When a merchant house of the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]] strikes a member's name, it does not tell him so to his face. It sends a striking-writ: a short notice under the house's seal naming the one struck and the day, copied by the house's clerks and carried to every counting house, warehouse, quay and ferry the house deals with. The writ is read aloud at the house's own desks and pinned up where its factors trade.

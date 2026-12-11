@@ -4,10 +4,14 @@ name: {full: "Paint, per gallon"}
 type: miscgear
 description: "Pigmented oil or lime-wash for painters and masons; premium colors cost more."
 tags: [expedition]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  templatePriority: 0
+  packFolder: expedition
 sohl:
   craft: {skill: mnrl, secondary: []}
-  kbcat: expedition
   system: {weightBase: 8, valueBase: 20, qualityBase: 0, durabilityBase: 0}
 ---
 

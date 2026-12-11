@@ -4,8 +4,13 @@ name: {full: Pension Token, en: [Dole Token, Token from the Roll]}
 type: miscgear
 description: "The bronze token a Vilérian veteran-citizen shows at his ward's pay-hall on dole-day: the roll's proof that he is owed his pension in coin, at the rate of the rank he left the legion with."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: scribe}
-sohl: {kbcat: scribe, system: {weightBase: 0.02, valueBase: 0, qualityBase: 0, durabilityBase: 10}}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: scribe
+  templatePriority: null
+  packFolder: scribe
+sohl: {system: {weightBase: 0.02, valueBase: 0, qualityBase: 0, durabilityBase: 10}}
 ---
 
 The dole is paid in coin, once a month for life, to every veteran on the roll that the Usos of the Dole keeps in the [[affiliation-imperialoffices|Imperial Offices]]. The pension token is how a veteran shows he is on that roll. It is a bronze disc the size of a thumbnail, struck on one face with the mark of the rank he held when he left the legion, which sets his rate, and on the other with the mark of his ward's pay-hall and his number on the roll. A veteran wears it on a cord at his neck and is buried without it.

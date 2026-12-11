@@ -4,10 +4,14 @@ name: {full: "Wool, Raw"}
 type: miscgear
 description: "Freshly sheared fleece, carded clean, traded by weight for spinning."
 tags: [food]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: food}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: food
+  templatePriority: 0
+  packFolder: food
 sohl:
   craft: {skill: anmcft, secondary: []}
-  kbcat: food
   system: {weightBase: 1, valueBase: 4, qualityBase: 0, durabilityBase: 0}
 ---
 

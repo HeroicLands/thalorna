@@ -4,10 +4,13 @@ name: {full: A Pilot's Lens}
 type: miscgear
 description: "A palm-sized disc of ithasul, a living held stone of a current-stone, through which the broken water of a channel looks still."
 tags: [kaan-sul, kalihara]
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: instruments}
-sohl:
-  kbcat: instruments
-  system: {weightBase: 0.2, valueBase: 0, qualityBase: 0, durabilityBase: 20}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: instruments
+  templatePriority: null
+  packFolder: instruments
+sohl: {system: {weightBase: 0.2, valueBase: 0, qualityBase: 0, durabilityBase: 20}}
 ---
 
 A Pilot's Lens is a disc of [[lore-itharisul|ithasul]] the size of a palm and the thickness of a finger, gray and giving, set in a hardwood rim. It belongs to the current-stone off [[place-vaelukoa|Vailukoa]] as a living held stone (_kaan-sul_), and the [lineage Vailukoa]{.name data-type="affiliation/lineage"} keeps it with the village's boats.

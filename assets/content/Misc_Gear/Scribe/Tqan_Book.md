@@ -4,8 +4,13 @@ name: {full: Tq'an Book, kiichek: [Tq'an P'ilam]}
 type: miscgear
 description: "A temple's folded record of what each sign of the 260-day count brought at its last turn, read aloud at the month's close."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: scribe}
-sohl: {kbcat: scribe, system: {weightBase: 1.2, valueBase: 200, qualityBase: 0, durabilityBase: 4}}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: scribe
+  templatePriority: null
+  packFolder: scribe
+sohl: {system: {weightBase: 1.2, valueBase: 200, qualityBase: 0, durabilityBase: 4}}
 ---
 
 The Itsani faith holds that time moves in cycles and that the gods take part in each one ([[affiliation-itzanpnthn|The Itsani Pantheon]]), and the Ch'alish priesthood keeps the record of it. A Tq'an Book records for each of the twenty day-signs of the 260-day count ([[lore-itsaniclndr|The Itsani Calendar]]) what the last turn of that sign brought: the rains, the deaths, the wars, the harvest. A city's Keeper of the Codices holds one, and its entries are read aloud at the close of the month after the Warden of the Debt gives his figure ([[lore-chumtsena|The Ch'um Ts'ena]]).

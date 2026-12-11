@@ -4,10 +4,14 @@ name: {full: "Ink, Black"}
 type: miscgear
 description: "Oak-gall ink; indelible black for clerks, scribes, chroniclers' work."
 tags: [scribe]
-data: {kind: miscgear, icon: sohl-none-icon-inkswirl, templatePriority: 0, packFolder: scribe}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-inkswirl
+  category: scribe
+  templatePriority: 0
+  packFolder: scribe
 sohl:
   craft: {skill: herb, secondary: []}
-  kbcat: scribe
   system: {weightBase: 2, valueBase: 9, qualityBase: 0, durabilityBase: 0}
 ---
 

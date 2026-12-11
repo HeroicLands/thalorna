@@ -4,10 +4,14 @@ name: {full: "Book, Base"}
 type: miscgear
 description: "Unbound quires with oak boards and bronze clasps; ready for binding."
 tags: [scribe]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: scribe}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: scribe
+  templatePriority: 0
+  packFolder: scribe
 sohl:
   craft: {skill: hide, secondary: []}
-  kbcat: scribe
   system:
     weightBase: 1
     valueBase: 10

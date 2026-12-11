@@ -4,10 +4,14 @@ name: {full: "Vellum, per page"}
 type: miscgear
 description: "Calf skin; finest white durable surface for royal charters, illuminated gospels."
 tags: [scribe]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: scribe}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: scribe
+  templatePriority: 0
+  packFolder: scribe
 sohl:
   craft: {skill: hide, secondary: []}
-  kbcat: scribe
   system: {weightBase: 0.2, valueBase: 1, qualityBase: 0, durabilityBase: 3}
 ---
 
