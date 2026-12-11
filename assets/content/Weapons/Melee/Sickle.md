@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-sickle
-  category: axe
+  category: Axe
   weight: 1
   value: 10
   durability: 9
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Axe
   system:
     heftBase: 9
     strikeModes:

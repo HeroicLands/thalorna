@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-crossbow
-  category: crossbow
+  category: Crossbow
   weight: 9
   value: 205
   durability: 12
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Crossbow
   system:
     heftBase: 0
     strikeModes:

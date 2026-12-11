@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-pocketbow
-  category: bow
+  category: Bow
   weight: 4
   value: 600
   durability: 12
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Bow
   system:
     heftBase: 13
     strikeModes:

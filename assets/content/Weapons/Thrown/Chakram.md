@@ -7,14 +7,13 @@ tags: []
 data:
   kind: weapon
   icon: icon-circle
-  category: knife
+  category: Knife
   weight: 0.5
   value: 3
   durability: 11
   templatePriority: null
   packFolder: weapons
 sohl:
-  weaponType: Knife
   system:
     heftBase: 7
     strikeModes:

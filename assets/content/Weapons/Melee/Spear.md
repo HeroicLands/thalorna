@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-spears
-  category: polearm
+  category: Polearm
   weight: 4
   value: 60
   durability: 11
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Polearm
   system:
     heftBase: 13
     strikeModes:

@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-pitchfork
-  category: polearm
+  category: Polearm
   weight: 4
   value: 9
   durability: 9
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Polearm
   system:
     heftBase: 12
     strikeModes:

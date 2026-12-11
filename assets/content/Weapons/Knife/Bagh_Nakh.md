@@ -7,14 +7,13 @@ tags: []
 data:
   kind: weapon
   icon: icon-broaddagger
-  category: knife
+  category: Knife
   weight: 0.5
   value: 12
   durability: 10
   templatePriority: null
   packFolder: weapons
 sohl:
-  weaponType: Knife
   system:
     heftBase: 4
     strikeModes:

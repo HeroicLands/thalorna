@@ -7,14 +7,13 @@ tags: []
 data:
   kind: weapon
   icon: icon-polearm
-  category: polearm
+  category: Polearm
   weight: 2.5
   value: 25
   durability: 8
   templatePriority: null
   packFolder: weapons
 sohl:
-  weaponType: Polearm
   system:
     heftBase: 9
     strikeModes:

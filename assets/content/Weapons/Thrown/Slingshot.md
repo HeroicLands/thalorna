@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-slingshot
-  category: thrown
+  category: Sling
   weight: 0.7
   value: 12
   durability: 9
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Sling
   system:
     heftBase: 7
     strikeModes:

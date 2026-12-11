@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: broaddagger
-  category: knife
+  category: Knife
   weight: 1
   value: 25
   durability: 11
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Knife
   system:
     heftBase: 7
     strikeModes:

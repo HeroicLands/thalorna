@@ -7,7 +7,7 @@ tags: [artifact, relic, nyaluba]
 data:
   kind: weapon
   icon: icon-polearm
-  category: polearm
+  category: Polearm
   weight: 4
   value: 0
   durability: 14
@@ -15,7 +15,6 @@ data:
   packFolder: southernsavannahs
   unique: true
 sohl:
-  weaponType: Polearm
   system:
     heftBase: 13
     strikeModes:

@@ -7,14 +7,13 @@ tags: []
 data:
   kind: weapon
   icon: icon-bolas
-  category: thrown
+  category: Thrown
   weight: 2
   value: 15
   durability: 10
   templatePriority: null
   packFolder: weapons
 sohl:
-  weaponType: Thrown
   system:
     heftBase: 5
     strikeModes:

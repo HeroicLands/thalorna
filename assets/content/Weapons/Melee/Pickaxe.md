@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-mining
-  category: axe
+  category: Axe
   weight: 7
   value: 18
   durability: 9
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Axe
   system:
     heftBase: 18
     strikeModes:

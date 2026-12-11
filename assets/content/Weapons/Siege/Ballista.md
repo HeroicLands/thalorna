@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-aerodynamicharpoon
-  category: siege
+  category: Siege
   weight: 800
   value: 1400
   durability: 16
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Siege
   system:
     heftBase: 0
     strikeModes:

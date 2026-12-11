@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-flangedmace
-  category: club
+  category: Club
   weight: 5
   value: 50
   durability: 11
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Club
   system:
     heftBase: 15
     strikeModes:

@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-shurikendrkz
-  category: thrown
+  category: Knife
   weight: 0.3
   value: 5
   durability: 11
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Knife
   system:
     heftBase: 6
     strikeModes:

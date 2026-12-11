@@ -7,7 +7,7 @@ tags: [artifact, provenzia]
 data:
   kind: weapon
   icon: sohl-none-icon-spikedmace
-  category: club
+  category: Club
   weight: 4
   value: 0
   durability: 12
@@ -15,7 +15,6 @@ data:
   packFolder: bloodandashesinceravelvale
   unique: true
 sohl:
-  weaponType: Club
   system:
     heftBase: 13
     strikeModes:

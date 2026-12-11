@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-cavalry
-  category: polearm
+  category: Polearm
   weight: 6
   value: 40
   durability: 8
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Polearm
   system:
     heftBase: 16
     strikeModes:

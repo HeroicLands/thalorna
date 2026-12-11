@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-clawhammer
-  category: club
+  category: Club
   weight: 7
   value: 14
   durability: 12
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Club
   system:
     heftBase: 18
     strikeModes:

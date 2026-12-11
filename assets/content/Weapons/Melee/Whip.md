@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-whip
-  category: whip
+  category: Flail
   weight: 2
   value: 12
   durability: 9
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Flail
   system:
     heftBase: 9
     strikeModes:

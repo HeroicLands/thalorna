@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: club
-  category: club
+  category: Club
   weight: 6
   value: 9
   durability: 11
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Club
   system:
     heftBase: 16
     strikeModes:

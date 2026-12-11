@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-shieldbdg
-  category: shield
+  category: Shield
   weight: 7
   value: 75
   durability: 11
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Shield
   system:
     heftBase: 11
     strikeModes:

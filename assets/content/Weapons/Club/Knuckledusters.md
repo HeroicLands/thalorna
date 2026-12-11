@@ -7,14 +7,13 @@ tags: []
 data:
   kind: weapon
   icon: icon-knuckledusters
-  category: club
+  category: Club
   weight: 0.5
   value: 30
   durability: 10
   templatePriority: null
   packFolder: weapons
 sohl:
-  weaponType: Club
   system:
     heftBase: 8
     strikeModes:

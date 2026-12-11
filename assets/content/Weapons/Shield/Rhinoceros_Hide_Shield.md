@@ -7,14 +7,13 @@ tags: []
 data:
   kind: weapon
   icon: icon-roundshield
-  category: shield
+  category: Shield
   weight: 3.5
   value: 210
   durability: 14
   templatePriority: null
   packFolder: weapons
 sohl:
-  weaponType: Shield
   system:
     heftBase: 9
     strikeModes:

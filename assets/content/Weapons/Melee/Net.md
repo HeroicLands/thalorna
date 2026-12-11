@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-fishingnet
-  category: net
+  category: Flail
   weight: 4
   value: 50
   durability: 9
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Flail
   system:
     heftBase: 12
     strikeModes:

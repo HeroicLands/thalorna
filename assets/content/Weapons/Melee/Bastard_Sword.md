@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-broadsword
-  category: sword
+  category: Sword
   weight: 5
   value: 185
   durability: 12
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Sword
   system:
     heftBase: 14
     strikeModes:

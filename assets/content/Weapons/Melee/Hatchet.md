@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-battleaxe
-  category: axe
+  category: Axe
   weight: 2
   value: 6
   durability: 9
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Axe
   system:
     heftBase: 10
     strikeModes:

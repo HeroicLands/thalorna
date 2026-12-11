@@ -16,5 +16,5 @@ SELECT address.slug           AS _ref,
        description            AS "Description"
 FROM notes
 WHERE type = 'weapongear'
-ORDER BY sohl.weaponType COLLATE NOCASE, name.full COLLATE NOCASE
+ORDER BY data.category COLLATE NOCASE, name.full COLLATE NOCASE
 ```

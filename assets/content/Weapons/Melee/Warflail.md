@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: flail
-  category: flail
+  category: Flail
   weight: 5
   value: 60
   durability: 11
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Flail
   system:
     heftBase: 17
     strikeModes:

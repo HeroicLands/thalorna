@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-dart
-  category: thrown
+  category: Special
   weight: 0.25
   value: 3
   durability: 10
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Special
   system:
     heftBase: 3
     strikeModes:

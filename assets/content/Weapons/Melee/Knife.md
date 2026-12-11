@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-plaindagger
-  category: knife
+  category: Knife
   weight: 1
   value: 6
   durability: 10
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Knife
   system:
     heftBase: 6
     strikeModes:

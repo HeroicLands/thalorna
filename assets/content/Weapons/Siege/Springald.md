@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-spearhook
-  category: siege
+  category: Siege
   weight: 300
   value: 600
   durability: 14
@@ -15,7 +15,6 @@ data:
   templatePriority: 0
   packFolder: weapons
 sohl:
-  weaponType: Siege
   system:
     heftBase: 0
     strikeModes:
