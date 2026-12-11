@@ -13,7 +13,6 @@ data:
   templatePriority: 0
   packFolder: armorarmor
 sohl:
-  kbcat: mail
   system:
     weightBase: 14.9
     valueBase: 495

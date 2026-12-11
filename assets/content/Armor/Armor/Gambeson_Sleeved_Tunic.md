@@ -13,7 +13,6 @@ data:
   templatePriority: 0
   packFolder: armorarmor
 sohl:
-  kbcat: gambeson
   system:
     weightBase: 14.6
     valueBase: 420

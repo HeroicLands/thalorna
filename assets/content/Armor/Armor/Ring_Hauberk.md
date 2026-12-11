@@ -13,7 +13,6 @@ data:
   templatePriority: 0
   packFolder: armorarmor
 sohl:
-  kbcat: ring
   system:
     weightBase: 34.6
     valueBase: 865

@@ -13,7 +13,6 @@ data:
   templatePriority: 0
   packFolder: armorarmor
 sohl:
-  kbcat: plate
   system:
     weightBase: 2.7
     valueBase: 140

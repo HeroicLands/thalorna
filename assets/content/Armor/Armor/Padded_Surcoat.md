@@ -13,7 +13,6 @@ data:
   templatePriority: 0
   packFolder: armorarmor
 sohl:
-  kbcat: padded
   system:
     weightBase: 4.3
     valueBase: 110

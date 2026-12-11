@@ -13,7 +13,6 @@ data:
   templatePriority: 0
   packFolder: armorarmor
 sohl:
-  kbcat: cloth
   system:
     weightBase: 0.2
     valueBase: 4

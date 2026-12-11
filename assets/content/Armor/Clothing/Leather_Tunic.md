@@ -13,7 +13,6 @@ data:
   templatePriority: 0
   packFolder: clothing
 sohl:
-  kbcat: leather
   system:
     weightBase: 4.5
     valueBase: 360

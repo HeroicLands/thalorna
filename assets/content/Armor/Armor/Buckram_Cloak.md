@@ -13,7 +13,6 @@ data:
   templatePriority: 0
   packFolder: armorarmor
 sohl:
-  kbcat: cloth
   system:
     craftCost: 53
     craftTime: 13

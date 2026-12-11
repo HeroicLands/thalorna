@@ -13,7 +13,6 @@ data:
   templatePriority: 0
   packFolder: armorarmor
 sohl:
-  kbcat: kurbul
   system:
     weightBase: 1.1
     valueBase: 15

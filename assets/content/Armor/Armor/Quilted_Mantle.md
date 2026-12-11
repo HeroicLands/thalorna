@@ -13,7 +13,6 @@ data:
   templatePriority: 0
   packFolder: armorarmor
 sohl:
-  kbcat: quilted
   system:
     weightBase: 3.8
     valueBase: 85

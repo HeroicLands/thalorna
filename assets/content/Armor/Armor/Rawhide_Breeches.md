@@ -13,7 +13,6 @@ data:
   templatePriority: 0
   packFolder: armorarmor
 sohl:
-  kbcat: leather
   system:
     weightBase: 2.7
     valueBase: 70
