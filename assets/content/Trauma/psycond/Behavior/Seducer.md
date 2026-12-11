@@ -4,8 +4,13 @@ name: {full: Seducer}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A seducer uses charm, flirtation and seduction to manipulate others, control them, or win power over them. They long to be desired and admired and thrive on others' attention and affection. They treat seduction as a game, or a tool to feed their pride and confirm their sense of superiority. They may seem magnetic and alluring, but their interest in others is shallow; what draws them is the power, not any true closeness.

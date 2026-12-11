@@ -8,6 +8,7 @@ tags: [folk, image-needed]
 data:
   packFolder: folk
   icon: icon-person
+  category: folk
   templatePriority: null
   archetypes: []
   occupation: null
@@ -26,7 +27,6 @@ data:
     complexion: []
     extra_features: []
 sohl:
-  kbcat: folk
   attrRollFormula:
     str: 1d4+5
     end: 1d4+6

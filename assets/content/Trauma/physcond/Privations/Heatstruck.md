@@ -5,8 +5,13 @@ type: trauma
 subType: physcond
 description: "Catastrophic heat injury; dry hot skin, confusion, seizure, death."
 tags: []
-data: {kind: privation, icon: sohl-none-icon-stomach, templatePriority: 0, packFolder: privations}
-sohl: {kbcat: physprivations, system: {category: debility, levelBase: 4, healingRateBase: 1}}
+data:
+  kind: privation
+  icon: sohl-none-icon-stomach
+  category: physprivations
+  templatePriority: 0
+  packFolder: privations
+sohl: {system: {category: debility, levelBase: 4, healingRateBase: 1}}
 ---
 
 Heat stroke is the catastrophic failure of the body's heat regulation. Sweating stops, the skin grows hot and dry, the core temperature climbs beyond what tissues can survive, and the brain begins to cook within its skull. It is a true emergency — every minute of delay multiplies the chance of death or permanent damage — and even successful treatment may leave lasting impairment.

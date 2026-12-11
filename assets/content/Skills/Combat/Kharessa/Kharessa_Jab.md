@@ -7,11 +7,11 @@ description: "The fast, precise open-hand strike of the Kharessa, aimed with the
 tags: [bethua, unarmed]
 data:
   icon: sohl-none-icon-fist
+  category: unarmed
   templatePriority: null
   parentSkill: charissa
   packFolder: combatskills
 sohl:
-  kbcat: unarmed
   strikeMode:
     type: melee
     shortcode: chrssjab

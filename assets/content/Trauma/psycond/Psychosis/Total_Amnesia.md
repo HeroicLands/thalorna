@@ -4,8 +4,13 @@ name: {full: Total Amnesia}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psypsychosis, system: {category: disorder}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psypsychosis
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: disorder}}
 ---
 
 Total Amnesia is the loss of every memory of one's own life: who one is, what one has done, everything one knew of oneself. The sufferer is bewildered and lost, trying to build a life with no memory of who they are. They may keep certain skills or talents, but these feel strange to them, cut loose from the life that taught them. Without even the plainest facts of their past, they feel alone, afraid and exposed. They make their way in the world with no sense of self, unable to draw close to anyone, and the strain tells on them. Trust comes hard on both sides: the sufferer cannot trust others, and others, knowing nothing of the sufferer's past, cannot be sure what kind of person they are. The riddle of the skills they kept makes it worse, as they wonder how they can do things their mind cannot remember learning.

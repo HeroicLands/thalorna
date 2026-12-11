@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "A sleek, fish-eating pinniped of northern coasts whose meat, blubber, and hide sustain coastal communities through bitter winters."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-pawprint, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-pawprint, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d4+6
     end: 1d6+8

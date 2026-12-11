@@ -8,6 +8,7 @@ tags: [dreadspawn, image-needed]
 data:
   packFolder: dreadspawn
   icon: icon-person
+  category: dreadspawn
   templatePriority: null
   archetypes: []
   occupation: null
@@ -25,7 +26,6 @@ data:
     complexion: []
     extra_features: []
 sohl:
-  kbcat: dreadspawn
   attrRollFormula:
     str: 1d6+16
     end: 1d6+18

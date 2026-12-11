@@ -4,8 +4,13 @@ name: {full: Independent}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 An independent person thinks, acts and decides for themselves, leaning little on others for guidance or help. They are self-sufficient, sure of their abilities, and would rather manage their own affairs than seek help. Independence is mostly a virtue that breeds self-reliance and growth, but too much of it leads to loneliness, trouble working with others, and a reluctance to ask for help when it is needed.

@@ -4,10 +4,14 @@ name: {full: Wooden Crossbow 160}
 type: weapongear
 description: "Heavy prod spanning by cranequin; castle-wall and convoy suppression weapon."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-crossbow, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-crossbow
+  category: crossbow
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: fltch, secondary: [wood, timb]}
-  kbcat: crossbow
   weaponType: Crossbow
   system:
     weightBase: 5

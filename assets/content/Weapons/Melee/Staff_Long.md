@@ -4,10 +4,14 @@ name: {full: "Staff, Long"}
 type: weapongear
 description: "Nine-foot hardwood pole; sweeping reach for pike-levies holding ground."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-halberd, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-halberd
+  category: polearm
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: polearm
   weaponType: Polearm
   system:
     weightBase: 5

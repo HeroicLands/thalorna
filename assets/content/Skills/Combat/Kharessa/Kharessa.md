@@ -7,11 +7,11 @@ description: "The Bethuan open-hand and kicking art, built on speed, that lets a
 tags: [bethua, unarmed]
 data:
   icon: sohl-none-icon-fist
+  category: combat
   templatePriority: null
   parentSkill: sohl-note-skill-melee
   packFolder: combatskills
 sohl:
-  kbcat: combat
   system:
     skillBaseFormula: "@agl, @dex"
     improveFlag: false

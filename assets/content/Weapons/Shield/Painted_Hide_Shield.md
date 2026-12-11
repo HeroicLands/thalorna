@@ -4,9 +4,13 @@ name: {full: Painted Hide Shield}
 type: weapongear
 description: "Round shield of rawhide stretched on a frame and painted with its owner's emblem; the Plains warrior's cover."
 tags: []
-data: {kind: weapon, icon: icon-roundshield, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-roundshield
+  category: shield
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: shield
   weaponType: Shield
   system:
     weightBase: 3

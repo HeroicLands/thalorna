@@ -4,8 +4,13 @@ name: {full: Agoraphobia}
 type: trauma
 subType: fear
 tags: []
-data: {kind: fear, icon: sohl-none-icon-dread, templatePriority: 0, packFolder: phobias}
-sohl: {kbcat: phobias, system: {category: none, levelBase: 0}}
+data:
+  kind: fear
+  icon: sohl-none-icon-dread
+  category: phobias
+  templatePriority: 0
+  packFolder: phobias
+sohl: {system: {category: none, levelBase: 0}}
 ---
 
 Agoraphobia is an intense, irrational fear of open or crowded spaces where escape might be difficult. People with agoraphobia may experience a range of symptoms when they are in settings such as markets, public transportation, or wide-open areas.

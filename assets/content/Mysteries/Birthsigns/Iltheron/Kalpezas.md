@@ -5,9 +5,8 @@ type: mystery
 subType: birthsign
 description: "The Gate: born to the blade and hard to unnerve, blunt company in hall or market."
 tags: []
-data: {icon: icon-astrology, templatePriority: 0, packFolder: astrokyklos}
+data: {icon: icon-astrology, category: birthsign, templatePriority: 0, packFolder: astrokyklos}
 sohl:
-  kbcat: birthsign
   system:
     levelBase: 0
     skillAptitudes:

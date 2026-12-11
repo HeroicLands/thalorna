@@ -5,9 +5,8 @@ type: mystery
 subType: birthsign
 description: "The Tortoise: methodical at bench and drill-yard, sparing of speech, blind to the numinous."
 tags: []
-data: {icon: icon-astrology, templatePriority: 0, packFolder: astrokyklos}
+data: {icon: icon-astrology, category: birthsign, templatePriority: 0, packFolder: astrokyklos}
 sohl:
-  kbcat: birthsign
   system:
     levelBase: 0
     skillAptitudes:

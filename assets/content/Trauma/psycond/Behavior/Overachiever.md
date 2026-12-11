@@ -4,8 +4,13 @@ name: {full: Overachiever}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 An overachiever always strives to do more and better than is expected or required. They drive themselves to excel in their work, their studies or their own aims, and set themselves high standards of success. This ambition can bring great achievements, but it also brings strain, exhaustion, and a life out of balance between home and work as they struggle to live up to their own demands.

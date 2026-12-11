@@ -8,14 +8,13 @@ tags: []
 data:
   kind: poisontoxin
   icon: sohl-none-icon-poisonbottle
+  category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins
   onsetDurationFormula: 60
   healingCheckDurationFormula: 3600
   resolutionDurationFormula: 1d6*3600
-sohl:
-  kbcat: poisontoxin
-  system: {levelBase: 1, healingRateBase: 3, contagionIndexBase: 3, transmission: vector}
+sohl: {system: {levelBase: 1, healingRateBase: 3, contagionIndexBase: 3, transmission: vector}}
 ---
 
 Cnidarian toxins, found in creatures like jellyfish, are delivered through specialized cells called cnidocytes. These cells contain nematocysts, which release toxins upon contact with the skin, causing immediate, excruciating pain, welts, and sometimes systemic symptoms like nausea, vomiting, difficulty breathing, muscle spasms, and cardiovascular collapse in severe cases. Some varieties are highly potent and can cause death within minutes due to its cardiotoxic properties, leading to cardiac arrest. The toxins act by targeting the nervous system and dermal tissues, often resulting in severe inflammatory responses and potential necrosis at the site of contact.

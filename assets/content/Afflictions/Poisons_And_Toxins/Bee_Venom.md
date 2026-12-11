@@ -8,14 +8,13 @@ tags: []
 data:
   kind: poisontoxin
   icon: sohl-none-icon-poisonbottle
+  category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins
   onsetDurationFormula: 300
   healingCheckDurationFormula: 3600
   resolutionDurationFormula: 2d4*3600
-sohl:
-  kbcat: poisontoxin
-  system: {levelBase: 1, healingRateBase: 3, contagionIndexBase: 3, transmission: vector}
+sohl: {system: {levelBase: 1, healingRateBase: 3, contagionIndexBase: 3, transmission: vector}}
 ---
 
 Melittin is a major component of bee venom, responsible for the pain and inflammation associated with bee stings. It is a powerful anti-inflammatory agent that increases the permeability of cell membranes, leading to the lysis of cells and the release of cellular contents, which causes localized pain, redness, and swelling. In non-allergic individuals, these symptoms are typically mild and resolve within hours. However, in allergic individuals, melittin can trigger systemic reactions, including anaphylaxis, characterized by hives, swelling, difficulty breathing, and potentially, death if untreated.

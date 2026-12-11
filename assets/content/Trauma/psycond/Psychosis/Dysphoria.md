@@ -4,8 +4,13 @@ name: {full: Dysphoria}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psypsychosis, system: {category: impulse}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psypsychosis
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: impulse}}
 ---
 
 Dysphoria is a deep unease or discontent, a restless, anxious discomfort of the spirit. Depression is a lasting sadness; dysphoria is a wider turmoil, in which the person feels unsettled, irritable, or at odds with themselves and the world around them. It often comes with other troubles of the mind, such as anxiety or depression.

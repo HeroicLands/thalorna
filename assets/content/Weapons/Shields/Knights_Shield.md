@@ -4,10 +4,14 @@ name: {full: Knight's Shield}
 type: weapongear
 description: "Heater-shield painted with heraldic coat; nobleman's marked defense."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-shieldbdg, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-shieldbdg
+  category: shield
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: shield
   weaponType: Shield
   system:
     weightBase: 5

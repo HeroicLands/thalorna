@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "A muscular ambush-hunting feline that fells prey far larger than itself through precision and raw power across grasslands and scrublands."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-lion, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-lion, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d6+10
     end: 1d6+9

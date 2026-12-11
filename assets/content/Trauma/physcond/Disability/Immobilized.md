@@ -8,9 +8,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-handcuffed
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: impediment}}
+sohl: {system: {category: impediment}}
 ---
 
 Immobilized is a limb held fast. A wrestler's grip closes on a forearm and does not let go; a net tangles a leg; a rope binds an arm to the body; a spell locks a hand rigid where it stands. Whatever the cause, the result is the same — the limb is still whole, still strong, still gripping whatever it was gripping, but it can no longer be moved.

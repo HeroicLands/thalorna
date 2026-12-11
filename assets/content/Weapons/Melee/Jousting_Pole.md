@@ -4,10 +4,14 @@ name: {full: Jousting Pole}
 type: weapongear
 description: "Blunted tournament pole breaks cleanly; knight's horsemanship-testing reach."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-cavalry, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-cavalry
+  category: polearm
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: polearm
   weaponType: Polearm
   system:
     weightBase: 6

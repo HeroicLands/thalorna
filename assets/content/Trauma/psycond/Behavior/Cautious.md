@@ -4,8 +4,13 @@ name: {full: Cautious}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A cautious person weighs the risks and likely outcomes before they act. They are thoughtful and deliberate, shy of hasty decisions, and put safety and security before speed or impulse. Caution prevents mistakes and keeps things steady, but too much of it means missed chances, slow progress, and even a failure to decide when it matters most.

@@ -8,6 +8,7 @@ tags: [elemental]
 data:
   packFolder: elementals
   icon: icon-person
+  category: elemental
   templatePriority: null
   archetypes: []
   occupation: null
@@ -25,7 +26,6 @@ data:
     complexion: []
     extra_features: []
 sohl:
-  kbcat: elemental
   attrRollFormula:
     str: 1d4+6
     end: 1d4+10

@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "A tall, pale gray wading bird with a rust stripe down the neck that stands motionless in the reed-beds of the Bowl Lake for an hour and strikes with the whole neck."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-pawprint, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-pawprint, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d4+2
     end: 1d4+5

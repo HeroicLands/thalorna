@@ -7,11 +7,11 @@ description: "The Kharessa's kick, trained to reach as high as the head, which t
 tags: [bethua, unarmed]
 data:
   icon: sohl-none-icon-foottrip
+  category: unarmed
   templatePriority: null
   parentSkill: charissa
   packFolder: combatskills
 sohl:
-  kbcat: unarmed
   strikeMode:
     type: melee
     shortcode: chrsskick

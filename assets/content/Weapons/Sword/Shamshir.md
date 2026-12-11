@@ -4,9 +4,13 @@ name: {full: Shamshir}
 type: weapongear
 description: "Deeply curved supple single-edged saber; cavalry officer's refined speed-stroke."
 tags: []
-data: {kind: weapon, icon: icon-sword, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-sword
+  category: sword
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: sword
   weaponType: Sword
   system:
     weightBase: 2.5

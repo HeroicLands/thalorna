@@ -4,8 +4,13 @@ name: {full: Avoidant}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: impulse}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: impulse}}
 ---
 
 Avoidance is a deep-rooted fear of rejection, criticism or disapproval that drives a person away from company and from any place where they might be judged or shamed. The avoidant person often feels they are not good enough and is quick to smart at criticism, which badly limits their friendships and the chances they take.

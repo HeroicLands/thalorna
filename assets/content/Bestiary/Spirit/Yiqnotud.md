@@ -8,6 +8,7 @@ tags: [spirit, image-needed]
 data:
   packFolder: spirit
   icon: icon-person
+  category: spirit
   templatePriority: null
   archetypes: []
   occupation: null
@@ -25,7 +26,6 @@ data:
     complexion: []
     extra_features: []
 sohl:
-  kbcat: spirit
   attrRollFormula:
     str: 1d4+9
     end: 1d6+10

@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physfeature
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physfeature, system: {category: trait}}
+sohl: {system: {category: trait}}
 ---
 
 Vitiligo is a loss of color from the skin in patches, leaving uneven white marks across the body. The skin's own color fades from those places and does not return. The patches may spread over the years, how far and how fast differing from person to person. Vitiligo can touch any part of the body: the skin, the hair, and the lips and other soft linings.

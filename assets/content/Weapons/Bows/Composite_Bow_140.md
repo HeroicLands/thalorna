@@ -4,10 +4,14 @@ name: {full: Composite Bow 140}
 type: weapongear
 description: "One-hundred-forty pound master-archer's bow; punches plate at distance."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-pocketbow, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-pocketbow
+  category: bow
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: fltch, secondary: [wood, hide]}
-  kbcat: bow
   weaponType: Bow
   system:
     weightBase: 4

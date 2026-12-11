@@ -5,9 +5,8 @@ type: mystery
 subType: birthsign
 description: "The Helm: hard-bodied and steady under a blow, lost in wild country and worse in conversation."
 tags: []
-data: {icon: icon-astrology, templatePriority: 0, packFolder: astrokyklos}
+data: {icon: icon-astrology, category: birthsign, templatePriority: 0, packFolder: astrokyklos}
 sohl:
-  kbcat: birthsign
   system:
     levelBase: 0
     skillAptitudes:

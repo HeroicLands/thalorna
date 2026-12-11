@@ -4,10 +4,14 @@ name: {full: Sling}
 type: weapongear
 description: "Leather cradle on cords; low-cost ranged arm for skirmishers."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-sling, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-sling
+  category: sling
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: hide, secondary: []}
-  kbcat: sling
   weaponType: Sling
   system:
     craftCost: 0.5

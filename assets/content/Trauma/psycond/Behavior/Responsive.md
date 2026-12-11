@@ -4,8 +4,13 @@ name: {full: Responsive}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Responsiveness is the habit of reacting swiftly and favorably to the needs of others or changes in circumstance. In the practical world of smithcraft, soldiering, and governance, a responsive person is valued for being quick to sense when aid is needed and quicker still to act. The trait is attentiveness coupled with willingness to bend toward the needs of the moment, not haste.

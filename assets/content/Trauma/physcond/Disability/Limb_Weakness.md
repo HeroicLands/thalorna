@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: impediment}}
+sohl: {system: {category: impediment}}
 ---
 
 Limb Weakness is a partial loss of strength or control in one or more limbs. The weak limb feels heavy and tires easily, and everyday work becomes hard. A person with it manages through rest, patient exercise of the limb, and new ways of doing their work.

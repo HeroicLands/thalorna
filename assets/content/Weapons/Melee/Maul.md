@@ -4,10 +4,14 @@ name: {full: Maul}
 type: weapongear
 description: "Two-handed wooden hammer for siege breach; assault engineer's door-crasher."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-clawhammer, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-clawhammer
+  category: club
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: club
   weaponType: Club
   system:
     weightBase: 7

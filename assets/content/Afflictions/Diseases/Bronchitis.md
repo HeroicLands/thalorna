@@ -8,13 +8,13 @@ tags: []
 data:
   kind: disease
   icon: sohl-none-icon-virus
+  category: diseases
   templatePriority: 0
   packFolder: diseases
   onsetDurationFormula: 172800
   healingCheckDurationFormula: 86400
   resolutionDurationFormula: 3d7*86400
 sohl:
-  kbcat: diseases
   system:
     levelBase: 1
     healingRateBase: 3

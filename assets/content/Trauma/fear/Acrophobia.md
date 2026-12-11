@@ -4,8 +4,13 @@ name: {full: Acrophobia}
 type: trauma
 subType: fear
 tags: []
-data: {kind: fear, icon: sohl-none-icon-dread, templatePriority: 0, packFolder: phobias}
-sohl: {kbcat: phobias, system: {category: none, levelBase: 0}}
+data:
+  kind: fear
+  icon: sohl-none-icon-dread
+  category: phobias
+  templatePriority: 0
+  packFolder: phobias
+sohl: {system: {category: none, levelBase: 0}}
 ---
 
 Acrophobia is an intense, irrational fear of heights. People with acrophobia may experience a range of symptoms when they are at a high elevation or even thinking about being in a high place.

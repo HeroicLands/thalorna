@@ -5,8 +5,13 @@ type: trauma
 subType: fatigue
 description: "Long-term weakness from sustained psychological strain."
 tags: []
-data: {kind: physcond, icon: sohl-none-icon-sleepy, templatePriority: 0, packFolder: fatigue}
-sohl: {kbcat: fatigue, system: {category: weakness, levelBase: 1, healingRateBase: 1}}
+data:
+  kind: physcond
+  icon: sohl-none-icon-sleepy
+  category: fatigue
+  templatePriority: 0
+  packFolder: fatigue
+sohl: {system: {category: weakness, levelBase: 1, healingRateBase: 1}}
 ---
 
 Psychological distress weakness is the bodily cost of sustained psychological strain — grief, terror, prolonged fear, the slow erosion of will under captivity or torture, the cumulative burden of guilt or shame. Where Sleepless captures the cost of forgone rest, Distressed captures the cost of an overburdened spirit. The body bears the strain even when no wound shows. 5 fatigue per point of accumulated psyche stress (PSY).

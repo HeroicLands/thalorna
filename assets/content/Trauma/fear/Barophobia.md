@@ -4,8 +4,13 @@ name: {full: Barophobia}
 type: trauma
 subType: fear
 tags: []
-data: {kind: fear, icon: sohl-none-icon-dread, templatePriority: 0, packFolder: phobias}
-sohl: {kbcat: phobias, system: {category: none, levelBase: 0}}
+data:
+  kind: fear
+  icon: sohl-none-icon-dread
+  category: phobias
+  templatePriority: 0
+  packFolder: phobias
+sohl: {system: {category: none, levelBase: 0}}
 ---
 
 Barophobia is an intense, irrational fear of gravity or the effects of gravity. People with barophobia may experience a range of symptoms when they think about, feel, or are in situations where they believe gravity might affect them negatively.

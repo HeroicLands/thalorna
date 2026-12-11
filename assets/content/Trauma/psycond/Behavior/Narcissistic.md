@@ -4,8 +4,13 @@ name: {full: Narcissistic}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 A narcissistic person has a swollen sense of their own importance, of what they are owed, and a hunger for admiration. They believe they stand above others and seek constant praise to prop up their inflated picture of themselves. They may seem confident and magnetic, but their friendships suffer from their lack of feeling for others and their absorption in their own needs. At its worst this self-centeredness turns manipulative, exploiting and destructive.

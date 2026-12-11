@@ -4,10 +4,14 @@ name: {full: "Whip, Teamster"}
 type: weapongear
 description: "Short cord lash stinging rather than cutting; driver's incidental combat tool."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-whip, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-whip
+  category: whip
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: hide, secondary: []}
-  kbcat: whip
   weaponType: Flail
   system:
     weightBase: 1

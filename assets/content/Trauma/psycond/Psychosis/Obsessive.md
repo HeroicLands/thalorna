@@ -4,8 +4,13 @@ name: {full: Obsessive}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psypsychosis, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psypsychosis
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 An obsessive person fixes hard on particular thoughts, tasks or ideas. They become preoccupied with perfection, control or order, and return again and again to the same thoughts and habits. Obsession can make a person thorough and careful of detail, but it brings distress and disorder when they cannot let go. At its extreme it becomes compulsion: the person feels driven to repeat certain acts over and over, even when it harms their life.

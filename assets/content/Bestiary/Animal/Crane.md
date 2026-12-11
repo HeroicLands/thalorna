@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "A white crane with a crimson crown and a dark mask holds its long bill at a downward angle."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-pawprint, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-pawprint, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d4+2
     end: 1d4+5

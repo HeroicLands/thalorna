@@ -4,8 +4,13 @@ name: {full: Adaptable}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 An adaptable person adjusts easily to new situations, challenges and surroundings. They change their way of going about things, their thinking or their plans quickly when circumstances shift. Most count this a strength, since it lets a person thrive when things are uncertain or hard. At its extreme, though, the adaptable person bends too easily to whatever presses on them and struggles to keep hold of who they are and what they believe.

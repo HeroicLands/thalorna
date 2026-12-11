@@ -4,8 +4,13 @@ name: {full: Innovative}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 An innovative person thinks up new ideas, new ways of working and new answers to problems. They are inventive and resourceful, always looking for a better way to do old work or for something wholly new. Inventiveness is usually valuable, but an excessive appetite for novelty can lead to impractical ideas, constant upheaval of established ways of working, or a failure to follow through on plans.

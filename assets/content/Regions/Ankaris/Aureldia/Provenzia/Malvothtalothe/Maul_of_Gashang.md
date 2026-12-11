@@ -7,11 +7,11 @@ tags: [artifact, provenzia]
 data:
   kind: weapon
   icon: sohl-none-icon-spikedmace
+  category: club
   templatePriority: null
   packFolder: bloodandashesinceravelvale
   unique: true
 sohl:
-  kbcat: club
   weaponType: Club
   system:
     weightBase: 4

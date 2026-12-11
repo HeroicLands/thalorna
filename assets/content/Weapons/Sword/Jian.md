@@ -4,9 +4,13 @@ name: {full: Jian}
 type: weapongear
 description: "Straight double-edged leaf-point blade; duelist's responsive steel."
 tags: []
-data: {kind: weapon, icon: icon-sword, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-sword
+  category: sword
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: sword
   weaponType: Sword
   system:
     weightBase: 2

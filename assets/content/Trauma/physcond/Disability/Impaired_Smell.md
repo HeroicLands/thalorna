@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: impediment}}
+sohl: {system: {category: impediment}}
 ---
 
 Impaired Smell is a diminished ability to detect and perceive odors, often believed to be a sign of imbalance in the body's humors. Those afflicted may find their sense of smell dulled, reducing their ability to fully experience the world around them.

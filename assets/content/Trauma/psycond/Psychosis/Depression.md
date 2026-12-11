@@ -4,8 +4,13 @@ name: {full: Depression}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psypsychosis, system: {category: impulse}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psypsychosis
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: impulse}}
 ---
 
 Depression is a lasting darkness of mood: sadness and hopelessness that do not lift, and a loss of joy in what once gave pleasure. It weighs on mind and body alike and can leave a person barely able to manage their days. It ranges from mild spells of sadness to a deep, lasting gloom that keeps a person from their household, their friends and their work.

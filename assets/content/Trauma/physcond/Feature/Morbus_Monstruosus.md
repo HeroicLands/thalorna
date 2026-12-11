@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physfeature
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physfeature, system: {category: impediment}}
+sohl: {system: {category: impediment}}
 ---
 
 Morbus Monstruosus is a growth of many or large neurofibromas: harmless tumors that grow from the nerves and usually show as soft lumps on or under the skin. They can grow large and multiply until they change how a person looks and leave them disfigured. Besides marring the body, they can ache, hurt, and get in the way of the body's ordinary workings. The sufferer often faces shunning, distress of mind, and limits on what the body can do.

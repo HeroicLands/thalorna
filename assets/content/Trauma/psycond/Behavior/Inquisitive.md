@@ -4,8 +4,13 @@ name: {full: Inquisitive}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 An inquisitive person is curious by nature and eager to seek out knowledge, ask questions, and explore new ideas and experiences. They want to learn, driven by a strong wish to understand the world around them. Curiosity is mostly a virtue that sharpens the mind and solves problems, but too much questioning becomes intrusive or overwhelming, above all when it tramples on others' privacy or keeps the person from practical matters.

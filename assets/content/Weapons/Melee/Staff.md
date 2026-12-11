@@ -4,10 +4,14 @@ name: {full: Staff}
 type: weapongear
 description: "Six-foot ashwood pole; reach and parry for peasant and veteran."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-bo, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-bo
+  category: polearm
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: polearm
   weaponType: Polearm
   system:
     weightBase: 4

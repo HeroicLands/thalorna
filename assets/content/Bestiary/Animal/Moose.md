@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "The largest deer of the northern forests, a long-legged, humped, broad-antlered browser of lakes and muskeg that is dangerous in the rut and with a calf."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-staghead, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-staghead, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d6+19
     end: 1d6+14

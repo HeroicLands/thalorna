@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physfeature
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physfeature, system: {category: trait}}
+sohl: {system: {category: trait}}
 ---
 
 Obesity is a great excess of body fat, heavy enough to endanger health. It usually comes from several things together: a body inclined to stoutness, too much rich food, too little exertion, and the customs of a person's people. It brings a greater risk of many troubles, among them a weak heart, the sugar-sickness, aching joints and short breath. Peoples judge it differently: some see poor health and a want of discipline, others wealth, plenty and high standing.

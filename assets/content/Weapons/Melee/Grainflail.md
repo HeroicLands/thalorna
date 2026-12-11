@@ -4,10 +4,9 @@ name: {full: Grainflail}
 type: weapongear
 description: "Threshing-floor flail for rapid unpredictable arc; militia's accessible reach."
 tags: []
-data: {kind: weapon, icon: flail, templatePriority: 0, packFolder: weapons}
+data: {kind: weapon, icon: flail, category: flail, templatePriority: 0, packFolder: weapons}
 sohl:
   craft: {skill: mtlc, secondary: [wood]}
-  kbcat: flail
   weaponType: Flail
   system:
     weightBase: 3

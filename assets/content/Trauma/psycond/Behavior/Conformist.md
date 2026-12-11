@@ -4,8 +4,13 @@ name: {full: Conformist}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: impulse}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: impulse}}
 ---
 
 The **Conformist** has a strong wish to fit in with the customs of their people, the ways of those around them, and what others expect. They put harmony, acceptance and approval before their own likes and beliefs. Conformity holds a community together, but too much of it costs a person their own character, leaves them unable to decide for themselves, and makes them easy to sway by the pressure of their fellows.

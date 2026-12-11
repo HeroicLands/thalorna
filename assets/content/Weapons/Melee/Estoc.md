@@ -4,10 +4,14 @@ name: {full: Estoc}
 type: weapongear
 description: "Narrow rigid blade for plate seams; knight's piercing thrust."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-broadsword, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-broadsword
+  category: sword
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: sword
   weaponType: Sword
   system:
     weightBase: 3

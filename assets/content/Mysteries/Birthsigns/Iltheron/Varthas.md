@@ -5,9 +5,8 @@ type: mystery
 subType: birthsign
 description: "The Ram: green-fingered and at home in wild country, and never light on their feet."
 tags: []
-data: {icon: icon-astrology, templatePriority: 0, packFolder: astrokyklos}
+data: {icon: icon-astrology, category: birthsign, templatePriority: 0, packFolder: astrokyklos}
 sohl:
-  kbcat: birthsign
   system:
     levelBase: 0
     skillAptitudes:

@@ -7,11 +7,11 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-aerodynamicharpoon
+  category: siege
   templatePriority: 0
   packFolder: weapons
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: siege
   weaponType: Siege
   system:
     weightBase: 800

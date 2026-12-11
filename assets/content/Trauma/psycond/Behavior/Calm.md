@@ -4,8 +4,13 @@ name: {full: Calm}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A calm person stays composed, steady and at peace through strain, conflict and hardship. They meet a hard moment with poise and patience and seldom act on impulse or in a rush of feeling. This lets them think clearly and decide sensibly, even under pressure. Calm taken to the extreme, though, can turn into coldness, or a want of haste when haste is needed.

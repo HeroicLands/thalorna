@@ -4,8 +4,13 @@ name: {full: Thoughtful}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Thoughtfulness is the habit of considering consequences before acting, of holding others' feelings and circumstances in mind before speaking or deciding. A thoughtful person pauses; they reflect on their words, anticipate how others might be affected, and take care in their dealings. In a world where rash action can bring ruin and harsh words can wound for years, thoughtfulness is a virtue—yet when it becomes excessive, it can paralyze.

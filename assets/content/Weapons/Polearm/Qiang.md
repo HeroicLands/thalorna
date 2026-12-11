@@ -4,9 +4,13 @@ name: {full: Qiang}
 type: weapongear
 description: "Leaf-shaped slender thrusting spear with silk tassel; versatile reach."
 tags: []
-data: {kind: weapon, icon: icon-polearm, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-polearm
+  category: polearm
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: polearm
   weaponType: Polearm
   system:
     weightBase: 3.5

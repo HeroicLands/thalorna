@@ -8,14 +8,13 @@ tags: []
 data:
   kind: poisontoxin
   icon: sohl-none-icon-poisonbottle
+  category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins
   onsetDurationFormula: 43200
   healingCheckDurationFormula: 86400
   resolutionDurationFormula: 2d3*86400
-sohl:
-  kbcat: poisontoxin
-  system: {levelBase: 1, healingRateBase: 3, contagionIndexBase: 3, transmission: injested}
+sohl: {system: {levelBase: 1, healingRateBase: 3, contagionIndexBase: 3, transmission: injested}}
 ---
 
 Ricin is a highly potent toxin derived from the castor bean plant. Even a small amount can be lethal, making it a favored tool for assassination.
