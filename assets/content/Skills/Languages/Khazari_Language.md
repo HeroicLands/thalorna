@@ -12001,6 +12001,7 @@ data:
       frame: adjective
   icon: icon-speaking
   templatePriority: null
+  parentSkill: sohl-note-skill-lang
   packFolder: language
   names:
     pattern: "{given} {house}"
@@ -13179,7 +13180,6 @@ sohl:
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: lang
     initSkillMult: 0
   flags: {"thalorna": {lang_family: Elder}}
 ---

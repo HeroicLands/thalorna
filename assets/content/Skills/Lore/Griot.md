@@ -5,14 +5,17 @@ type: skill
 subType: lore
 description: "The keeping of a people's record where there is no writing—genealogies, standing pacts, and the memory-songs that carry them."
 tags: [nyaluba]
-data: {icon: icon-unicorn, templatePriority: null, packFolder: lore}
+data:
+  icon: icon-unicorn
+  templatePriority: null
+  parentSkill: sohl-note-skill-folklr
+  packFolder: lore
 sohl:
   system:
     skillBaseFormula: "@rea, @wil"
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: folklr
     initSkillMult: 0
 ---
 

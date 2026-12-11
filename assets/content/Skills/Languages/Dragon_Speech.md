@@ -10,6 +10,7 @@ data:
   abbreviation: Drag.
   icon: icon-speaking
   templatePriority: null
+  parentSkill: sohl-note-skill-lang
   packFolder: language
   scope: {addresses: [skill-dragonlng]}
   tongues: [{tag: translation, meaning: a name given in the language of these pages}]
@@ -23,7 +24,6 @@ sohl:
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: lang
     initSkillMult: 0
   flags: {"thalorna": {lang_family: Dragon}}
 ---

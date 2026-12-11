@@ -5731,6 +5731,7 @@ data:
       field: "Heaven, law and the order of things"
   icon: icon-speaking
   templatePriority: null
+  parentSkill: sohl-note-skill-lang
   packFolder: language
   names:
     pattern: "{family} {given}"
@@ -7025,7 +7026,6 @@ sohl:
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: lang
     initSkillMult: 0
 
 # terran_analog: Tantsou is Chinese-shaped, on the model of Mandarin: one syllable to a morpheme, an initial, a final and a tone, words of one or two syllables compounded modifier-first. It leaves out Mandarin's -ang, its bare -e, its q, x, c and z, and every medial glide but w before o, i and en, and y before e and au. A root collides only when it is the Mandarin syllable for the same meaning; a written word of two or more syllables collides when it is a common Mandarin word or a well-known name.

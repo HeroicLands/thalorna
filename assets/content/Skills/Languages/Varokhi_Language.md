@@ -11,6 +11,7 @@ data:
   abbreviation: Var.
   icon: icon-speaking
   templatePriority: null
+  parentSkill: sohl-note-skill-lang
   packFolder: language
   names:
     pattern: ["{given}", "{given} ira {clan}", "{given} ira {clan} wur {village}"]
@@ -5392,7 +5393,6 @@ sohl:
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: lang
     initSkillMult: 0
   flags: {"thalorna": {lang_family: Pelwar}}
 ---

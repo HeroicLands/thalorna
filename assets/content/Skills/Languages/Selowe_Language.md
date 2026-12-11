@@ -10,6 +10,7 @@ data:
   abbreviation: Sel.
   icon: icon-speaking
   templatePriority: null
+  parentSkill: sohl-note-skill-lang
   packFolder: language
   fields:
     - name: "Sea and sky"
@@ -237,7 +238,6 @@ sohl:
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: lang
     initSkillMult: 0
   flags: {"thalorna": {lang_family: Selowe (isolate)}}
 

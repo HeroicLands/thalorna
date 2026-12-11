@@ -10,6 +10,7 @@ data:
   abbreviation: Pesh.
   icon: icon-speaking
   templatePriority: null
+  parentSkill: sohl-note-skill-lang
   packFolder: language
   elements:
     - form: -akh
@@ -314,7 +315,6 @@ sohl:
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: lang
     initSkillMult: 0
   flags: {"thalorna": {lang_family: Pelwar}}
 

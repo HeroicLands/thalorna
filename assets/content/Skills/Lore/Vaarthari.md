@@ -5,14 +5,17 @@ type: skill
 subType: lore
 description: "The Kaliharan discipline of deep memorization—a trained, almost trance-like recall of very long oral histories, learned only by being taught."
 tags: [kalihara]
-data: {icon: icon-unicorn, templatePriority: null, packFolder: lore}
+data:
+  icon: icon-unicorn
+  templatePriority: null
+  parentSkill: sohl-note-skill-folklr
+  packFolder: lore
 sohl:
   system:
     skillBaseFormula: "@rea, @wil"
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: folklr
     initSkillMult: 0
 ---
 

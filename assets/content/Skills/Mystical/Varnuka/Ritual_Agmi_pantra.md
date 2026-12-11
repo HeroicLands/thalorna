@@ -14,7 +14,6 @@ sohl:
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: ""
     initSkillMult: 0
 ---
 

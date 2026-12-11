@@ -56,7 +56,6 @@ sohl:
     skillBaseFormula: "@agl, @dex"
     improveFlag: false
     combatCategory: melee
-    parentSkillCode: charissa
     initSkillMult: 0
     impairedByRoles: [locomotor]
 ---

@@ -5757,6 +5757,7 @@ data:
       source: {kind: coined}
   icon: icon-speaking
   templatePriority: null
+  parentSkill: sohl-note-skill-lang
   packFolder: language
   names:
     pattern: ["{given}", "{given} of the {clan}"]
@@ -5979,7 +5980,6 @@ sohl:
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: lang
     initSkillMult: 0
   flags: {"thalorna": {lang_family: Kelwanuk}}
 

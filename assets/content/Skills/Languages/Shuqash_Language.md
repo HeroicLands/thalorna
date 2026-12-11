@@ -5806,6 +5806,7 @@ data:
       source: {kind: coined}
   icon: icon-speaking
   templatePriority: null
+  parentSkill: sohl-note-skill-lang
   packFolder: language
   names:
     pattern: ["{given}", "{given} of {town}"]
@@ -5958,7 +5959,6 @@ sohl:
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: lang
     initSkillMult: 0
   flags: {"thalorna": {lang_family: Shuqash}}
   # terran_analog: "The Chumashan languages, with Barbareño and Ventureño Chumash as the guide: their many closed syllables and consonant endings, their s and sh before another consonant inside a word, their reduplication, their verb-first sentences, their weighting toward words of one, two and three syllables, and their leading sounds k, sh, s, t, l, q, h, m, w, y and p. The glottal stop and the glottalized and aspirated consonants are left out, the velar fricative is softened to h, the high central vowel is left out, and none of their words is taken."

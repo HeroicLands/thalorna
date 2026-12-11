@@ -16,7 +16,6 @@ sohl:
     skillBaseFormula: "@agl, @dex"
     improveFlag: false
     combatCategory: melee
-    parentSkillCode: melee
     initSkillMult: 0
     impairedByRoles: [core, vital, manipulator, locomotor]
 ---

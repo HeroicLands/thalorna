@@ -14,7 +14,6 @@ sohl:
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: ""
     initSkillMult: 0
 
 # terran_analog: the Hindu Trimūrti of Brahmā, Vishnu and Shiva; the name keeps clear of trimūrti and is built from tre, three, and angha, a body
