@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-trousers
   armorType: Trousers
   detailMaterial: Rawhide
+  material: Leather
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-leatherboot
   armorType: Knee Boots
   detailMaterial: Leather
+  material: Leather
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing

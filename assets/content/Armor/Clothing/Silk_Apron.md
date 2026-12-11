@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-cook
   armorType: Apron
   detailMaterial: Silk
+  material: Cloth
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing

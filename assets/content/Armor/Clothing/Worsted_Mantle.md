@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-cape
   armorType: Mantle
   detailMaterial: Worsted
+  material: Cloth
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing

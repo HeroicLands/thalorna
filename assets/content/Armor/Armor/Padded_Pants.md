@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-trousers
   armorType: Pants
   detailMaterial: Padded
+  material: Padded
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

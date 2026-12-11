@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-leathervest
   armorType: Vest
   detailMaterial: Gambeson
+  material: Gambeson
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

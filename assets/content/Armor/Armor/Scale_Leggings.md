@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-trousers
   armorType: Leggings
   detailMaterial: Scale
+  material: Scale
   craft: {skill: wpnc, secondary: [hide, mtlc]}
   templatePriority: 0
   packFolder: armorarmor

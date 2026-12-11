@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-shirt
   armorType: Coat
   detailMaterial: Padded
+  material: Padded
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

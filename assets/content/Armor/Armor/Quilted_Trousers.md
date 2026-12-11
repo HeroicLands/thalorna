@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-trousers
   armorType: Trousers
   detailMaterial: Quilted
+  material: Quilted
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

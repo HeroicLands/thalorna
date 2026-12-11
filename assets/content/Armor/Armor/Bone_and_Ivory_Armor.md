@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-cloak
   armorType: Plate
   detailMaterial: Bone and Ivory
+  material: Bone and Ivory
   craft: {skill: mtlc, secondary: []}
   templatePriority: null
   packFolder: armorarmor

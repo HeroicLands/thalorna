@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-leathervest
   armorType: Vest
   detailMaterial: Rawhide
+  material: Leather
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-cloak
   armorType: Cloak
   detailMaterial: Russet
+  material: Cloth
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing

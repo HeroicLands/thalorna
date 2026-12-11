@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-gloves
   armorType: Gloves
   detailMaterial: Ermine
+  material: Leather
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing

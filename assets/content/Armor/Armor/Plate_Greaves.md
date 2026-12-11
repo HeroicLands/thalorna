@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-greaves
   armorType: Greaves
   detailMaterial: Plate
+  material: Plate
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor

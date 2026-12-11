@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-barbute
   armorType: Halfhelm
   detailMaterial: Plate
+  material: Plate
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor

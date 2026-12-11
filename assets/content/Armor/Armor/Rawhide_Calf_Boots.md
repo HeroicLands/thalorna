@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-leatherboot
   armorType: Calf Boots
   detailMaterial: Rawhide
+  material: Leather
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

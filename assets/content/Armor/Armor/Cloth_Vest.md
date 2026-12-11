@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-leathervest
   armorType: Vest
   detailMaterial: Cloth
+  material: Cloth
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

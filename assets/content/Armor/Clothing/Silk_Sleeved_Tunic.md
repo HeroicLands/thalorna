@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-shirt
   armorType: Sleeved Tunic
   detailMaterial: Silk
+  material: Cloth
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing

@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-robe
   armorType: Robe
   detailMaterial: Ermine
+  material: Leather
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing

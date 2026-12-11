@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-cloak
   armorType: Coat
   detailMaterial: Waxed Monsoon-Cotton
+  material: Waxed Monsoon-Cotton
   craft: {skill: txtl, secondary: []}
   templatePriority: null
   packFolder: armorarmor

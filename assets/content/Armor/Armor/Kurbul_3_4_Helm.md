@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-crestedhelmet
   armorType: 3/4-Helm
   detailMaterial: Kûrbúl
+  material: Kûrbúl
   craft: {skill: wpnc, secondary: [hide]}
   templatePriority: 0
   packFolder: armorarmor

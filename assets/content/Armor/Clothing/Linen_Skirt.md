@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-skirt
   armorType: Skirt
   detailMaterial: Linen
+  material: Cloth
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing

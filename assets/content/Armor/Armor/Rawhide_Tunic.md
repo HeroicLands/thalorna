@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-shirt
   armorType: Tunic
   detailMaterial: Rawhide
+  material: Leather
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

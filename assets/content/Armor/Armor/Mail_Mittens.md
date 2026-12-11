@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-mailedfist
   armorType: Mittens
   detailMaterial: Mail
+  material: Mail
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor

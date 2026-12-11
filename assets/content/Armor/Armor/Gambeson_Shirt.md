@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-shirt
   armorType: Shirt
   detailMaterial: Gambeson
+  material: Gambeson
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

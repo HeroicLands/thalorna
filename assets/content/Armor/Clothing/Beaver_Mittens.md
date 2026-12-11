@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-gloves
   armorType: Mittens
   detailMaterial: Beaver
+  material: Leather
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing

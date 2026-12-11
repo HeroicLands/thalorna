@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-scalemail
   armorType: Hauberk
   detailMaterial: Scale
+  material: Scale
   craft: {skill: wpnc, secondary: [hide, mtlc]}
   templatePriority: 0
   packFolder: armorarmor

@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-chainmail
   armorType: Long Hauberk
   detailMaterial: Mail
+  material: Mail
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor

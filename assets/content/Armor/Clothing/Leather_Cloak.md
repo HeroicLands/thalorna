@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-cloak
   armorType: Cloak
   detailMaterial: Leather
+  material: Leather
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing

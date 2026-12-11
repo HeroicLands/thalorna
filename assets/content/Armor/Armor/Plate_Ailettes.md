@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-dorsalscales
   armorType: Ailettes
   detailMaterial: Plate
+  material: Plate
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor

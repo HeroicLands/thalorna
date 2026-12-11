@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-elbowpad
   armorType: Coudes
   detailMaterial: Plate
+  material: Plate
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor

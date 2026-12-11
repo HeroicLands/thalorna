@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-gauntlet
   armorType: Mittens
   detailMaterial: Padded
+  material: Padded
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

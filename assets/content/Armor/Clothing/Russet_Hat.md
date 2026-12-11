@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-pointyhat
   armorType: Hat
   detailMaterial: Russet
+  material: Cloth
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing

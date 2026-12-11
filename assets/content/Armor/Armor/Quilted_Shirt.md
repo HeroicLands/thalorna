@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-shirt
   armorType: Shirt
   detailMaterial: Quilted
+  material: Quilted
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

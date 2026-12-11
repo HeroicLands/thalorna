@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-dorsalscales
   armorType: Ailettes
   detailMaterial: Kûrbúl
+  material: Kûrbúl
   craft: {skill: wpnc, secondary: [hide]}
   templatePriority: 0
   packFolder: armorarmor

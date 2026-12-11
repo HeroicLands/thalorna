@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-billedcap
   armorType: Cap
   detailMaterial: Rawhide
+  material: Leather
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

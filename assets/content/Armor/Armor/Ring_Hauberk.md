@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-chainmail
   armorType: Hauberk
   detailMaterial: Ring
+  material: Ring
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor

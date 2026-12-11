@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-pointyhat
   armorType: Hat
   detailMaterial: Ermine
+  material: Leather
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing

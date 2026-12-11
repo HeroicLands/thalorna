@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-robe
   armorType: Robe
   detailMaterial: Buckram
+  material: Cloth
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

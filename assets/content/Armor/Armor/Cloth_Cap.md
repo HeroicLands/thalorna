@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-billedcap
   armorType: Cap
   detailMaterial: Cloth
+  material: Cloth
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

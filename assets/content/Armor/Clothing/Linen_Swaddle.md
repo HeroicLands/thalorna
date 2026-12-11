@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-trousers
   armorType: Swaddle
   detailMaterial: Linen
+  material: Cloth
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing

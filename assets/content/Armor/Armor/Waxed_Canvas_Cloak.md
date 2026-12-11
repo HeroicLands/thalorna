@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-cloak
   armorType: Cloak
   detailMaterial: Waxed Canvas
+  material: Cloth
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor

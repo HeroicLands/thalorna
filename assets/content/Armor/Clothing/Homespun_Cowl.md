@@ -9,6 +9,7 @@ data:
   icon: sohl-none-icon-hood
   armorType: Cowl
   detailMaterial: Homespun
+  material: Cloth
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
