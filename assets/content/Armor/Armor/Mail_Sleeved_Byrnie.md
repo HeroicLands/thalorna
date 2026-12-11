@@ -10,14 +10,14 @@ data:
   armorType: Sleeved Byrnie
   detailMaterial: Mail
   material: Mail
+  weight: 18
+  value: 600
+  durability: 13
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 18
-    valueBase: 600
-    durabilityBase: 13
     material: Mail
     locations:
       flexible: []

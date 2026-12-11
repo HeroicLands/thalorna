@@ -10,14 +10,14 @@ data:
   armorType: Knee Boots
   detailMaterial: Rawhide
   material: Leather
+  weight: 3.5
+  value: 90
+  durability: 11
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 3.5
-    valueBase: 90
-    durabilityBase: 11
     material: Leather
     locations: {flexible: [lkneeloc, rkneeloc, lcalfloc, rcalfloc, lfootloc, rfootloc], rigid: []}
     protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}

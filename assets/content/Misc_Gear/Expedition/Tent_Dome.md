@@ -8,17 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: expedition
+  weight: 25
+  value: 216
+  quality: 0
+  durability: 6
+  craft: {skill: txtl, secondary: [], cost: 432, time: 15}
   templatePriority: 0
   packFolder: expedition
-sohl:
-  craft: {skill: txtl, secondary: []}
-  system:
-    weightBase: 25
-    valueBase: 216
-    qualityBase: 0
-    durabilityBase: 6
-    craftCost: 432
-    craftTime: 15
+sohl: {}
 ---
 
 A hemispherical shelter of oiled linen stretched over a light frame of bent wood, its low profile resists wind and its rounded walls shed rain from every angle. The door is a sewn flap that cinches closed. Merchants and mercenary companies favor domes for their stability and ease of setup; three soldiers can raise one in a quarter hour.

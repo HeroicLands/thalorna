@@ -10,14 +10,14 @@ data:
   armorType: Cowl
   detailMaterial: Canvas
   material: Cloth
+  weight: 0.4
+  value: 5
+  durability: 11
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 0.4
-    valueBase: 5
-    durabilityBase: 11
     material: Cloth
     locations: {flexible: [skullloc, neckloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

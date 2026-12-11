@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-jeweledchalice
   category: spirits
+  weight: 0.5
+  value: 1.25
+  quality: 0
+  durability: 0
+  craft: {skill: brew, secondary: []}
   templatePriority: 0
   packFolder: spirits
-sohl:
-  craft: {skill: brew, secondary: []}
-  system: {weightBase: 0.5, valueBase: 1.25, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 A cup of common wine poured and ready. Less refined than aged vintages, it is still preferable to ale for those who can afford it—typically served in taverns of better repute or at the tables of petty merchants and minor gentry.

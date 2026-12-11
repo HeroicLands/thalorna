@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: religious
+  weight: 0.9
+  value: 2
+  quality: 0
+  durability: 4
+  craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: religious
-sohl:
-  craft: {skill: wood, secondary: []}
-  system: {weightBase: 0.9, valueBase: 2, qualityBase: 0, durabilityBase: 4}
+sohl: {}
 ---
 
 A small portable icon painted on wood, sized to fit in a pilgrim's palm or rest on a traveler's shelf. Soldiers, wanderers, and pious folk carry these beneath the cloth at the chest or pack them among their gear for private devotion. The image—a saint, a god, or a spirit—is finished in simple pigment on a hand-sawn plank; with use and prayer, the wood darkens and the face grows sacred to its keeper.

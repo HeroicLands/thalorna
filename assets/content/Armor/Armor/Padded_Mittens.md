@@ -10,14 +10,14 @@ data:
   armorType: Mittens
   detailMaterial: Padded
   material: Padded
+  weight: 0.4
+  value: 10
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 0.4
-    valueBase: 10
-    durabilityBase: 10
     material: Padded
     locations: {flexible: [lhandloc, rhandloc], rigid: []}
     protectionBase: {blunt: 2, edged: 2, piercing: 1, fire: 2}

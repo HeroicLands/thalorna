@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: expedition
+  weight: 2
+  value: 20
+  quality: 0
+  durability: 5
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: expedition
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 2, valueBase: 20, qualityBase: 0, durabilityBase: 5}
+sohl: {}
 ---
 
 A flat iron mirror backed and edged with hammered silver, its surface mirror-bright and harder-wearing than bronze. Noble ladies favor them for their superior reflection; soldiers and scouts value the sturdier construction for field use.

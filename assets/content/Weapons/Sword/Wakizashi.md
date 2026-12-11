@@ -8,14 +8,14 @@ data:
   kind: weapon
   icon: icon-sword
   category: sword
+  weight: 1.5
+  value: 120
+  durability: 13
   templatePriority: null
   packFolder: weapons
 sohl:
   weaponType: Sword
   system:
-    weightBase: 1.5
-    valueBase: 120
-    durabilityBase: 13
     heftBase: 7
     strikeModes:
       cut:

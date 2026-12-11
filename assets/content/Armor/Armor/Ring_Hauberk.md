@@ -10,14 +10,14 @@ data:
   armorType: Hauberk
   detailMaterial: Ring
   material: Ring
+  weight: 34.6
+  value: 865
+  durability: 13
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 34.6
-    valueBase: 865
-    durabilityBase: 13
     material: Ring
     locations:
       flexible: []

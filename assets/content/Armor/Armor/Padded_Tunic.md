@@ -10,14 +10,14 @@ data:
   armorType: Tunic
   detailMaterial: Padded
   material: Padded
+  weight: 3.6
+  value: 90
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 3.6
-    valueBase: 90
-    durabilityBase: 10
     material: Padded
     locations:
       flexible:

@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-stonesphere
   category: siege
+  weight: 12000
+  value: 5000
+  durability: 17
+  craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: wood, secondary: []}
   weaponType: Siege
   system:
-    weightBase: 12000
-    valueBase: 5000
-    durabilityBase: 17
     heftBase: 0
     strikeModes:
       - shortcode: shoot

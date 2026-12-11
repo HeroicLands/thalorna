@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-plaindagger
   category: knife
+  weight: 1
+  value: 6
+  durability: 10
+  craft: {skill: mtlc, secondary: [wood]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: mtlc, secondary: [wood]}
   weaponType: Knife
   system:
-    weightBase: 1
-    valueBase: 6
-    durabilityBase: 10
     heftBase: 6
     strikeModes:
       - shortcode: impale

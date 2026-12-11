@@ -8,10 +8,14 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: religious
+  weight: 0.3
+  value: 0
+  quality: 0
+  durability: 20
   templatePriority: null
   packFolder: religious
   unique: true
-sohl: {system: {weightBase: 0.3, valueBase: 0, qualityBase: 0, durabilityBase: 20}}
+sohl: {}
 ---
 
 ## Overview {#overview}

@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-cavalry
   category: polearm
+  weight: 6
+  value: 40
+  durability: 8
+  craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: wood, secondary: []}
   weaponType: Polearm
   system:
-    weightBase: 6
-    valueBase: 40
-    durabilityBase: 8
     heftBase: 16
     strikeModes:
       - shortcode: crush

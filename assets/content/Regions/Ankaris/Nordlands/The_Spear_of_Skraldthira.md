@@ -4,8 +4,14 @@ name: {full: The Spear of Skraldthira}
 type: miscgear
 description: "One of the three regalia of Tvarninda's quest—hidden in an ancient shrine and held by a spirit guardian."
 tags: [artifact, regalia, nordlands]
-data: {kind: miscgear, templatePriority: null, packFolder: nordlands}
-sohl: {system: {weightBase: 5, valueBase: 0, durabilityBase: 15}}
+data:
+  kind: miscgear
+  weight: 5
+  value: 0
+  durability: 15
+  templatePriority: null
+  packFolder: nordlands
+sohl: {}
 ---
 
 The Spear of Skraldthira is one of the **three regalia** named in connection with sealing away [[being-njorven|Njorven]], with

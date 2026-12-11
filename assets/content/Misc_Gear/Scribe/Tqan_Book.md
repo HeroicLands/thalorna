@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: scribe
+  weight: 1.2
+  value: 200
+  quality: 0
+  durability: 4
   templatePriority: null
   packFolder: scribe
-sohl: {system: {weightBase: 1.2, valueBase: 200, qualityBase: 0, durabilityBase: 4}}
+sohl: {}
 ---
 
 The Itsani faith holds that time moves in cycles and that the gods take part in each one ([[affiliation-itzanpnthn|The Itsani Pantheon]]), and the Ch'alish priesthood keeps the record of it. A Tq'an Book records for each of the twenty day-signs of the 260-day count ([[lore-itsaniclndr|The Itsani Calendar]]) what the last turn of that sign brought: the rains, the deaths, the wars, the harvest. A city's Keeper of the Codices holds one, and its entries are read aloud at the close of the month after the Warden of the Debt gives his figure ([[lore-chumtsena|The Ch'um Ts'ena]]).

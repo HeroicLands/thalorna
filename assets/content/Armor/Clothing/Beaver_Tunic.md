@@ -10,14 +10,14 @@ data:
   armorType: Tunic
   detailMaterial: Beaver
   material: Leather
+  weight: 5.5
+  value: 540
+  durability: 9
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 5.5
-    valueBase: 540
-    durabilityBase: 9
     material: Leather
     locations:
       flexible:

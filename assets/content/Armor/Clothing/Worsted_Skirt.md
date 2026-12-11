@@ -10,14 +10,14 @@ data:
   armorType: Skirt
   detailMaterial: Worsted
   material: Cloth
+  weight: 1.6
+  value: 95
+  durability: 9
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 1.6
-    valueBase: 95
-    durabilityBase: 9
     material: Cloth
     locations:
       flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]

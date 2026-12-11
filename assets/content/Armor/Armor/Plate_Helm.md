@@ -10,14 +10,14 @@ data:
   armorType: Helm
   detailMaterial: Plate
   material: Plate
+  weight: 3
+  value: 80
+  durability: 14
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 3
-    valueBase: 80
-    durabilityBase: 14
     material: Plate
     locations: {flexible: [], rigid: [skullloc]}
     protectionBase: {blunt: 6, edged: 11, piercing: 9, fire: 5}

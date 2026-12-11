@@ -7,10 +7,14 @@ tags: [artifact, elavendre]
 data:
   kind: miscgear
   icon: icon-water
+  weight: 120
+  value: 0
+  quality: 0
+  durability: 20
   templatePriority: null
   packFolder: elavendre
   unique: true
-sohl: {system: {weightBase: 120, valueBase: 0, qualityBase: 0, durabilityBase: 20}}
+sohl: {}
 ---
 
 ## Overview {#overview}

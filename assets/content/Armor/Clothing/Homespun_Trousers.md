@@ -10,14 +10,14 @@ data:
   armorType: Trousers
   detailMaterial: Homespun
   material: Cloth
+  weight: 0.5
+  value: 12
+  durability: 5
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 0.5
-    valueBase: 12
-    durabilityBase: 5
     material: Cloth
     locations:
       flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]

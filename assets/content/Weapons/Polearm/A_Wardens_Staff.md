@@ -8,14 +8,14 @@ data:
   kind: weapon
   icon: icon-polearm
   category: polearm
+  weight: 3
+  value: 25
+  durability: 12
   templatePriority: null
   packFolder: weapons
 sohl:
   weaponType: Polearm
   system:
-    weightBase: 3
-    valueBase: 25
-    durabilityBase: 12
     heftBase: 12
     strikeModes:
       shoe:

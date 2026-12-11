@@ -10,14 +10,14 @@ data:
   armorType: Trousers
   detailMaterial: Leather
   material: Leather
+  weight: 4
+  value: 312
+  durability: 9
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 4
-    valueBase: 312
-    durabilityBase: 9
     material: Leather
     locations:
       flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]

@@ -10,14 +10,14 @@ data:
   armorType: Sleeved Tunic
   detailMaterial: Serge
   material: Cloth
+  weight: 1.3
+  value: 30
+  durability: 7
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 1.3
-    valueBase: 30
-    durabilityBase: 7
     material: Cloth
     locations:
       flexible:

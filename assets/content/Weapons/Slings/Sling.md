@@ -8,17 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-sling
   category: sling
+  weight: 0.1
+  value: 6
+  durability: 9
+  craft: {skill: hide, secondary: [], cost: 0.5, time: 5}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: hide, secondary: []}
   weaponType: Sling
   system:
-    craftCost: 0.5
-    craftTime: 5
-    weightBase: 0.1
-    valueBase: 6
-    durabilityBase: 9
     heftBase: 0
     strikeModes:
       - shortcode: ranged

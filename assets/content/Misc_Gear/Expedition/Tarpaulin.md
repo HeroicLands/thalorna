@@ -8,17 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: expedition
+  weight: 12
+  value: 504
+  quality: 0
+  durability: 4
+  craft: {skill: txtl, secondary: [], cost: 84, time: 6}
   templatePriority: 0
   packFolder: expedition
-sohl:
-  craft: {skill: txtl, secondary: []}
-  system:
-    weightBase: 12
-    valueBase: 504
-    qualityBase: 0
-    durabilityBase: 4
-    craftCost: 84
-    craftTime: 6
+sohl: {}
 ---
 
 A large sheet of heavy canvas soaked in tar or oil until it sheds water, with worked eyelets along the edges for lashing. Tarpaulins cover wagon loads, deck cargo, and haystacks, and serve as a shelter for anyone caught out without a tent. Tarred cloth is stiff, filthy, and reliable; it cracks along its folds if stored creased in the cold.

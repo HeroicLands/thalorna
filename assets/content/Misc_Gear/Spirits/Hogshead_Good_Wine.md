@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-winebottle
   category: spirits
+  weight: 500
+  value: 2400
+  quality: 0
+  durability: 0
+  craft: {skill: brew, secondary: []}
   templatePriority: 0
   packFolder: spirits
-sohl:
-  craft: {skill: brew, secondary: []}
-  system: {weightBase: 500, valueBase: 2400, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 A hogshead of fine wine—aged oak-aged, full-bodied, and sweet. A noble's or merchant-prince's cellar holds one or two; they are racked in cool stone chambers for years before drawing. A single hogshead represents serious wealth and trading networks to distant vineyards.

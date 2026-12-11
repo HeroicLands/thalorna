@@ -10,14 +10,14 @@ data:
   armorType: Shirt
   detailMaterial: Quilted
   material: Quilted
+  weight: 5.9
+  value: 135
+  durability: 11
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 5.9
-    valueBase: 135
-    durabilityBase: 11
     material: Quilted
     locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc], rigid: []}
     protectionBase: {blunt: 4, edged: 3, piercing: 2, fire: 3}

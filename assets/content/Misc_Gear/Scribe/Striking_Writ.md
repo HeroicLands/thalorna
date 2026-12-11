@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: scribe
+  weight: 0.02
+  value: 0
+  quality: 0
+  durability: 2
   templatePriority: null
   packFolder: scribe
-sohl: {system: {weightBase: 0.02, valueBase: 0, qualityBase: 0, durabilityBase: 2}}
+sohl: {}
 ---
 
 When a merchant house of the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]] strikes a member's name, it does not tell him so to his face. It sends a striking-writ: a short notice under the house's seal naming the one struck and the day, copied by the house's clerks and carried to every counting house, warehouse, quay and ferry the house deals with. The writ is read aloud at the house's own desks and pinned up where its factors trade.

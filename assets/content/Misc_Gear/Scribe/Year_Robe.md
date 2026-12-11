@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: scribe
+  weight: 4
+  value: 40
+  quality: 0
+  durability: 8
+  craft: {skill: txtl, secondary: []}
   templatePriority: null
   packFolder: scribe
-sohl:
-  craft: {skill: txtl, secondary: []}
-  system: {weightBase: 4, valueBase: 40, qualityBase: 0, durabilityBase: 8}
+sohl: {}
 ---
 
 A year-robe keeper paints a picture for each winter on the band's robe and recites its history in order ([[affiliation-tenlaya|Tenlaya]]). Nobody among the Grass People keeps records except on the robes: the year-robe keeper keeps the years, the society songs keep the law, and the council remembers what it decided ([[lore-tenlayaclt|the Tenlaya culture note]]).

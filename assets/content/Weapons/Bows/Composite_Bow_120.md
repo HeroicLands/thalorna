@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-pocketbow
   category: bow
+  weight: 4
+  value: 600
+  durability: 12
+  craft: {skill: fltch, secondary: [wood, hide]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: fltch, secondary: [wood, hide]}
   weaponType: Bow
   system:
-    weightBase: 4
-    valueBase: 600
-    durabilityBase: 12
     heftBase: 13
     strikeModes:
       - shortcode: crush

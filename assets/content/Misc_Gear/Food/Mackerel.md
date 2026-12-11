@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: food
+  weight: 0.25
+  value: 1
+  quality: 0
+  durability: 0
+  craft: {skill: fish, secondary: []}
   templatePriority: 0
   packFolder: food
-sohl:
-  craft: {skill: fish, secondary: []}
-  system: {weightBase: 0.25, valueBase: 1, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 Mackerel—oily and meaty—are gutted fresh and smoked dark, or packed in heavy salt for distant markets. A single mackerel is a substantial meal for a laborer; when salted, it keeps indefinitely and needs only rinsing and boiling before eating. Coastal fishermen trade them by the barrel to merchants.

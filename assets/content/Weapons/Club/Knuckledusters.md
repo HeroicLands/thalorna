@@ -8,14 +8,14 @@ data:
   kind: weapon
   icon: icon-knuckledusters
   category: club
+  weight: 0.5
+  value: 30
+  durability: 10
   templatePriority: null
   packFolder: weapons
 sohl:
   weaponType: Club
   system:
-    weightBase: 0.5
-    valueBase: 30
-    durabilityBase: 10
     heftBase: 8
     strikeModes:
       crush:

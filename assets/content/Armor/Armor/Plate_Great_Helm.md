@@ -10,14 +10,14 @@ data:
   armorType: Great Helm
   detailMaterial: Plate
   material: Plate
+  weight: 6.8
+  value: 180
+  durability: 14
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 6.8
-    valueBase: 180
-    durabilityBase: 14
     material: Plate
     locations:
       flexible: []

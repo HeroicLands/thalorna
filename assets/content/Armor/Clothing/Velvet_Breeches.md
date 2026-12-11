@@ -10,14 +10,14 @@ data:
   armorType: Breeches
   detailMaterial: Velvet
   material: Cloth
+  weight: 0.9
+  value: 60
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 0.9
-    valueBase: 60
-    durabilityBase: 10
     material: Cloth
     locations: {flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

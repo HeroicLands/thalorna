@@ -4,10 +4,17 @@ name: {full: "Coffer, wood"}
 type: containergear
 description: "Small lidded wooden coffer with a key lock."
 tags: []
-data: {kind: container, icon: sohl-none-icon-chest, templatePriority: 0, packFolder: containers}
-sohl:
+data:
+  kind: container
+  icon: sohl-none-icon-chest
+  weight: 5
+  value: 72
+  quality: 0
+  durability: 7
   craft: {skill: wood, secondary: []}
-  system: {weightBase: 5, valueBase: 72, qualityBase: 0, durabilityBase: 7, maxCapacityBase: 12}
+  templatePriority: 0
+  packFolder: containers
+sohl: {system: {maxCapacityBase: 12}}
 ---
 
 A small close-jointed wooden box with a simple key lock, built to hold coin and documents rather than goods. The lock will not defeat a determined thief with time, but it defeats a servant with none.

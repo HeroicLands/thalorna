@@ -10,14 +10,14 @@ data:
   armorType: Byrnie
   detailMaterial: Scale
   material: Scale
+  weight: 18.2
+  value: 330
+  durability: 14
   craft: {skill: wpnc, secondary: [hide, mtlc]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 18.2
-    valueBase: 330
-    durabilityBase: 14
     material: Scale
     locations: {flexible: [], rigid: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc]}
     protectionBase: {blunt: 4, edged: 8, piercing: 5, fire: 5}

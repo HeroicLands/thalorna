@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: religious
+  weight: 1
+  value: 180
+  quality: 0
+  durability: 9
+  craft: {skill: mtlc, secondary: []}
   templatePriority: null
   packFolder: religious
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 1, valueBase: 180, qualityBase: 0, durabilityBase: 9}
+sohl: {}
 ---
 
 A disc of polished silver, kept in a monastery's divination chamber and read rather than looked into: a Dorshaka serving the [Mirror Year]{.name data-type="lore/custom"} sits before it for a full year, taking every petitioner who comes and refusing neither a reading nor a fee waived for the poor. The mirror itself is plain, without inlay or inscription—the [[affiliation-svapnasarisameja|Svapnasari-sameja]] holds that a reader's training is the instrument and the silver only the surface it works against.

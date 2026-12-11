@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: expedition
+  weight: 2.5
+  value: 6
+  quality: 0
+  durability: 8
   templatePriority: null
   packFolder: expedition
-sohl: {system: {weightBase: 2.5, valueBase: 6, qualityBase: 0, durabilityBase: 8}}
+sohl: {}
 ---
 
 A terrace mattock is a broad blade lashed to a short haft of hardwood. Every terrace household of the interior owns one, and it is the tool for everything a terrace asks of the people who work it: it digs the drain, resets a fallen wall-stone, breaks the crust before the [[lore-walksreckon|Wet-Turn]] and clears the channel the rain runs down.

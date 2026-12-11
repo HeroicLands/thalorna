@@ -10,14 +10,14 @@ data:
   armorType: Habergeon
   detailMaterial: Mail
   material: Mail
+  weight: 20.3
+  value: 675
+  durability: 13
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 20.3
-    valueBase: 675
-    durabilityBase: 13
     material: Mail
     locations:
       flexible: []

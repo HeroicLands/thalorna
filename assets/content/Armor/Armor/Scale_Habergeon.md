@@ -10,14 +10,14 @@ data:
   armorType: Habergeon
   detailMaterial: Scale
   material: Scale
+  weight: 24.8
+  value: 450
+  durability: 14
   craft: {skill: wpnc, secondary: [hide, mtlc]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 24.8
-    valueBase: 450
-    durabilityBase: 14
     material: Scale
     locations:
       flexible: []

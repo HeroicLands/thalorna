@@ -10,14 +10,14 @@ data:
   armorType: Cloak
   detailMaterial: Waxed Canvas
   material: Cloth
+  weight: 2.6
+  value: 45
+  durability: 12
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 2.6
-    valueBase: 45
-    durabilityBase: 12
     material: Cloth
     locations:
       flexible:

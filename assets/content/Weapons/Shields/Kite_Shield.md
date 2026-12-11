@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-shieldbdg
   category: shield
+  weight: 7
+  value: 75
+  durability: 11
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   weaponType: Shield
   system:
-    weightBase: 7
-    valueBase: 75
-    durabilityBase: 11
     heftBase: 11
     strikeModes:
       - shortcode: bash

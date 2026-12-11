@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-roundpotion
   category: lighting
+  weight: 12
+  value: 12
+  quality: 0
+  durability: 0
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: lighting
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 12, valueBase: 12, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 Rendered animal fat or vegetable oil kept in a clay or bronze reservoir, burned by means of a twisted-flax wick that draws fuel upward by capillary action. Oil lamps are filled at the chandler and burn steadier than candles, unaffected by guttering and sputtering. A lamp's light is warmer and softer than candlelight, favored in studies and merchant countinghouses where the reader will spend hours; the wick must be trimmed occasionally to prevent smoking.

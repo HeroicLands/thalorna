@@ -10,14 +10,14 @@ data:
   armorType: Vest
   detailMaterial: Serge
   material: Cloth
+  weight: 0.6
+  value: 14
+  durability: 7
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 0.6
-    valueBase: 14
-    durabilityBase: 7
     material: Cloth
     locations: {flexible: [thrxloc, abdmnloc], rigid: []}
     protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}

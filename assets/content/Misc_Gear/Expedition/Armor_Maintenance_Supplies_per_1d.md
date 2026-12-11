@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: expedition
+  weight: 0.05
+  value: 1
+  quality: 0
+  durability: 2
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: expedition
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.05, valueBase: 1, qualityBase: 0, durabilityBase: 2}
+sohl: {}
 ---
 
 A standing stock of the small parts that keep a suit of armor fit to wear: loose rings of drawn wire for mail, peening rivets and washers, spare strap stock and buckles, waxed linen thread, cotton wadding and canvas patches for padded garments, oiled felt for lining, and a small jar of tallow-and-abrasive polish for bright steel. Heavier and bulkier than weapon supplies of the same value, since so much of it is iron; sold by the pence at any town where armorers work.

@@ -7,10 +7,14 @@ tags: [artifact, elavendre]
 data:
   kind: miscgear
   icon: icon-polearm
+  weight: 12
+  value: 0
+  quality: 0
+  durability: 6
   templatePriority: null
   packFolder: elavendre
   unique: true
-sohl: {system: {weightBase: 12, valueBase: 0, qualityBase: 0, durabilityBase: 6}}
+sohl: {}
 ---
 
 ## Overview {#overview}

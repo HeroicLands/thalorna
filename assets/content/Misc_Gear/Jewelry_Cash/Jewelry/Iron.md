@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: jewelry
+  weight: 1
+  value: 1.75
+  quality: 0
+  durability: 3
+  craft: {skill: mnrl, secondary: []}
   templatePriority: 0
   packFolder: jewelry
-sohl:
-  craft: {skill: mnrl, secondary: []}
-  system: {weightBase: 1, valueBase: 1.75, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 Iron, smelted from ore in the bloomery and hammered out into bars or billets. It is the commonest working metal of the age — cheap by weight, and nearly all the cost of any iron object lies in the smith's labour rather than the stock. Scrap iron is never discarded; it is reforged.

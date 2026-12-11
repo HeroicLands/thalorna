@@ -4,10 +4,17 @@ name: {full: "Carry frame"}
 type: containergear
 description: "Wooden pack frame for lashing loads to."
 tags: []
-data: {kind: container, icon: sohl-none-icon-knapsack, templatePriority: 0, packFolder: containers}
-sohl:
+data:
+  kind: container
+  icon: sohl-none-icon-knapsack
+  weight: 5
+  value: 1
+  quality: 0
+  durability: 8
   craft: {skill: wood, secondary: []}
-  system: {weightBase: 5, valueBase: 1, qualityBase: 0, durabilityBase: 8, maxCapacityBase: 40}
+  templatePriority: 0
+  packFolder: containers
+sohl: {system: {maxCapacityBase: 40}}
 ---
 
 A light wooden frame with shoulder straps, carried on the back with the load lashed to it rather than enclosed. It carries awkward and rigid burdens no bag would take, and distributes weight far better than any sack over a shoulder.

@@ -10,14 +10,14 @@ data:
   armorType: Trousers
   detailMaterial: Russet
   material: Cloth
+  weight: 1
+  value: 50
+  durability: 7
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 1
-    valueBase: 50
-    durabilityBase: 7
     material: Cloth
     locations:
       flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]

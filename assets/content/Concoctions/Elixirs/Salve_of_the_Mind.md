@@ -5,15 +5,16 @@ type: concoctiongear
 subType: elixir
 description: "Dark syrupy draft; clears judgment-clouds, reshapes imbiber's will."
 tags: [elixir]
-data: {kind: elixir, icon: icon-potion, templatePriority: null, packFolder: elixirs}
-sohl:
-  system:
-    weightBase: 0.25
-    valueBase: 0
-    qualityBase: 0
-    durabilityBase: 5
-    potency: "na"
-    strength: 0
+data:
+  kind: elixir
+  icon: icon-potion
+  weight: 0.25
+  value: 0
+  quality: 0
+  durability: 5
+  templatePriority: null
+  packFolder: elixirs
+sohl: {system: {potency: "na", strength: 0}}
 
 # hmk:
 #   name: Mindsalve

@@ -7,10 +7,14 @@ tags: [artifact, vylaria]
 data:
   kind: miscgear
   icon: icon-firebdg
+  weight: 0.5
+  value: 0
+  quality: 0
+  durability: 1
   templatePriority: null
   packFolder: vylaria
   unique: true
-sohl: {system: {weightBase: 0.5, valueBase: 0, qualityBase: 0, durabilityBase: 1}}
+sohl: {}
 ---
 
 ## Overview {#overview}

@@ -10,14 +10,14 @@ data:
   armorType: Coat
   detailMaterial: Waxed Monsoon-Cotton
   material: Waxed Monsoon-Cotton
+  weight: 7
+  value: 85
+  durability: 9
   craft: {skill: txtl, secondary: []}
   templatePriority: null
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 7
-    valueBase: 85
-    durabilityBase: 9
     material: Waxed Monsoon-Cotton
     locations:
       flexible:

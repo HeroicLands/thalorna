@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: expedition
+  weight: 0.25
+  value: 5
+  quality: 0
+  durability: 4
+  craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: expedition
-sohl:
-  craft: {skill: wood, secondary: []}
-  system: {weightBase: 0.25, valueBase: 5, qualityBase: 0, durabilityBase: 4}
+sohl: {}
 ---
 
 Six bone or wooden dice, each cut with squared faces and inked with numbers one through six. Dice are used in taverns, barracks, and camps for gaming and wagering; soldiers and merchants carry sets to pass time on long journeys or trade roads. A matched set of six is a mark of fairness and quality, more trustworthy than odd lots that invite accusations of cheating.

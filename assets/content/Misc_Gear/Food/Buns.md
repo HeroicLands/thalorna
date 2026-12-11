@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: food
+  weight: 3
+  value: 0.5
+  quality: 0
+  durability: 0
+  craft: {skill: mill, secondary: []}
   templatePriority: 0
   packFolder: food
-sohl:
-  craft: {skill: mill, secondary: []}
-  system: {weightBase: 3, valueBase: 0.5, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 Small, round loaves of sweet or savory dough from the baker's oven, soft-crumbed and often studded with dried fruit or herbs. Buns are market fare and festival food, sold warm by street vendors or kept fresh for a day by a household. Children and laborers eat them as an easy meal, and travelers buy a dozen for the road to soften into porridge with water if hard bread fails.

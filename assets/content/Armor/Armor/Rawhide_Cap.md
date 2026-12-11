@@ -10,14 +10,14 @@ data:
   armorType: Cap
   detailMaterial: Rawhide
   material: Leather
+  weight: 0.6
+  value: 16
+  durability: 11
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 0.6
-    valueBase: 16
-    durabilityBase: 11
     material: Leather
     locations: {flexible: [skullloc], rigid: []}
     protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}

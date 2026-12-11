@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: music
+  weight: 6
+  value: 42
+  quality: 0
+  durability: 4
+  craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: music
-sohl:
-  craft: {skill: wood, secondary: []}
-  system: {weightBase: 6, valueBase: 42, qualityBase: 0, durabilityBase: 4}
+sohl: {}
 ---
 
 A stringed instrument of compact frame with a curved pillar and angled neck, strung with gut or silk strings arranged in a diatonic scale. Aeolian harps are crafted by skilled luthiers for court players and wealthy patrons; the frame is typically maple or walnut, carefully finished to enhance the clear, ringing voice. The player plucks the strings with the fingers or a small plectrum, drawing out bright cascades of melody.

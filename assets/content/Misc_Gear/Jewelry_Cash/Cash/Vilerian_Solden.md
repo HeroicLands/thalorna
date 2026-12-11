@@ -4,10 +4,18 @@ name: {full: Vilérian Solden, vyl: [Solden]}
 type: miscgear
 description: "Imperial gold coin of the Tarmeks Orzan; the largest Vilérian denomination."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: icon-coinsbdg, category: cash, templatePriority: 0, packFolder: cash}
-sohl:
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: cash
+  weight: 0.033
+  value: 160
+  quality: 0
+  durability: 3
   craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.033, valueBase: 160, qualityBase: 0, durabilityBase: 3}
+  templatePriority: 0
+  packFolder: cash
+sohl: {}
 ---
 
 A small, thick milled gold coin of about 15 grams of fine gold, struck only at [[place-orzara|Orzara]]. The obverse carries the profile of the reigning Orzas, renewed at each accession, with older issues remaining legal tender; the reverse carries the imperial orkaima over the inscription _Zel orkaima thalentor uthrime_. The milled edge is there to make clipping visible.

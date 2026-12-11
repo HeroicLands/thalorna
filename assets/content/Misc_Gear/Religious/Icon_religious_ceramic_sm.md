@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: religious
+  weight: 1
+  value: 2
+  quality: 0
+  durability: 2
+  craft: {skill: cmcs, secondary: []}
   templatePriority: 0
   packFolder: religious
-sohl:
-  craft: {skill: cmcs, secondary: []}
-  system: {weightBase: 1, valueBase: 2, qualityBase: 0, durabilityBase: 2}
+sohl: {}
 ---
 
 A devotional figure of fired clay about four inches high, pressed from a mould rather than modelled, so that a village potter can turn out a hundred in a week for a festival. The moulding is soft and the glaze often careless, but that is not what it is bought for. Such icons stand in the niche by a door, ride wrapped in cloth in a traveller's pack, and are buried with their owners.

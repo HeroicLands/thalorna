@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: jewelry
+  weight: 0.02
+  value: 150
+  quality: 0
+  durability: 10
   templatePriority: null
   packFolder: jewelry
-sohl: {system: {weightBase: 0.02, valueBase: 150, qualityBase: 0, durabilityBase: 10}}
+sohl: {}
 ---
 
 A gem of the interior is an uncut stone of a kind the island alone yields, rounded by the river that carried it down from [[place-klhrring|the Ring]]. It is one of the colored stones that command prices abroad, and it leaves the island rough.

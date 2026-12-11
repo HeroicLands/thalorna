@@ -10,14 +10,14 @@ data:
   armorType: Gauntlets
   detailMaterial: Cloth
   material: Cloth
+  weight: 0.3
+  value: 5
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 0.3
-    valueBase: 5
-    durabilityBase: 10
     material: Cloth
     locations: {flexible: [lhandloc, rhandloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

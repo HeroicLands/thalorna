@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-winebottle
   category: spirits
+  weight: 72
+  value: 180
+  quality: 0
+  durability: 0
+  craft: {skill: brew, secondary: []}
   templatePriority: 0
   packFolder: spirits
-sohl:
-  craft: {skill: brew, secondary: []}
-  system: {weightBase: 72, valueBase: 180, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 A keg of common wine kept in a tavern or merchant's store. Less costly than aged varieties, it is still preferred over ale by those with coin; a publican taps one to serve customers of better stations or to mark feast days.

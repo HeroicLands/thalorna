@@ -10,14 +10,14 @@ data:
   armorType: Cuirass
   detailMaterial: Kûrbúl
   material: Kûrbúl
+  weight: 9.1
+  value: 120
+  durability: 13
   craft: {skill: wpnc, secondary: [hide]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 9.1
-    valueBase: 120
-    durabilityBase: 13
     material: Kûrbúl
     locations: {flexible: [], rigid: [thrxloc, abdmnloc]}
     protectionBase: {blunt: 4, edged: 6, piercing: 5, fire: 4}

@@ -10,14 +10,14 @@ data:
   armorType: Loincloth
   detailMaterial: Leather
   material: Leather
+  weight: 1
+  value: 80
+  durability: 9
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 1
-    valueBase: 80
-    durabilityBase: 9
     material: Leather
     locations: {flexible: [plvisloc], rigid: []}
     protectionBase: {blunt: 1, edged: 1, piercing: 1, fire: 1}

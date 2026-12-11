@@ -10,14 +10,14 @@ data:
   armorType: Calf Boots
   detailMaterial: Cloth
   material: Cloth
+  weight: 1
+  value: 19
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 1
-    valueBase: 19
-    durabilityBase: 10
     material: Cloth
     locations: {flexible: [lcalfloc, rcalfloc, lfootloc, rfootloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

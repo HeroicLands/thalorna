@@ -7,10 +7,14 @@ tags: [artifact, regalia, bethua]
 data:
   kind: miscgear
   icon: icon-coinsbdg
+  weight: 3
+  value: 0
+  quality: 0
+  durability: 8
   templatePriority: null
   packFolder: bethua
   unique: true
-sohl: {system: {weightBase: 3, valueBase: 0, qualityBase: 0, durabilityBase: 8}}
+sohl: {}
 ---
 
 ## Overview {#overview}

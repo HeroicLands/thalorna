@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: natural
+  weight: 0.1
+  value: 45
+  quality: 0
+  durability: 3
+  craft: {skill: srvl, secondary: []}
   templatePriority: 0
   packFolder: natural
-sohl:
-  craft: {skill: srvl, secondary: []}
-  system: {weightBase: 0.1, valueBase: 45, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 A tiny pelt of ermine or sable—the snow-white winter coat of the stoat or the dark luxuriant fur of the marten—dried and salted whole. Nobles and wealthy merchants commission cloaks and trim from dozens of these pelts; furriers guard good sources. A single skin fits in a pouch.

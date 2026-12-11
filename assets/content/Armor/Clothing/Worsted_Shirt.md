@@ -10,14 +10,14 @@ data:
   armorType: Shirt
   detailMaterial: Worsted
   material: Cloth
+  weight: 1.4
+  value: 80
+  durability: 9
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 1.4
-    valueBase: 80
-    durabilityBase: 9
     material: Cloth
     locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

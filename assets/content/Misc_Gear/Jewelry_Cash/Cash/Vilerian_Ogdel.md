@@ -4,10 +4,18 @@ name: {full: Vilérian Ogdel, en: [Bit], vyl: [Ogdel]}
 type: miscgear
 description: "Physical eighth of an Ardin; the everyday small-denomination imperial coin."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: icon-coinsbdg, category: cash, templatePriority: 0, packFolder: cash}
-sohl:
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: cash
+  weight: 0.0004
+  value: 0.125
+  quality: 0
+  durability: 3
   craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.0004, valueBase: 0.125, qualityBase: 0, durabilityBase: 3}
+  templatePriority: 0
+  packFolder: cash
+sohl: {}
 ---
 
 An eighth of an Ardin, either cut from the parent coin along the eight-segment pattern struck into its reverse or produced ready-struck at the imperial and provincial mints. A cut Ogdel is a wedge, triangular in outline; a struck one is cleaner and more uniformly weighted.

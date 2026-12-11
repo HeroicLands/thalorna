@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: food
+  weight: 8
+  value: 1
+  quality: 0
+  durability: 0
+  craft: {skill: anmcft, secondary: []}
   templatePriority: 0
   packFolder: food
-sohl:
-  craft: {skill: anmcft, secondary: []}
-  system: {weightBase: 8, valueBase: 1, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 Fresh cow's milk, drawn into a wooden pail at dawn, is sold by the gallon at market or delivered to townhouses daily. Rich and creamy, it curdles into cheese or butter by afternoon; soured or turned, it becomes whey and curds for cooking. Most milk is consumed within a day or soured intentionally for preservation.

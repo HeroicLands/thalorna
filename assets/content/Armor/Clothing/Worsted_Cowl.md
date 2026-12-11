@@ -10,14 +10,14 @@ data:
   armorType: Cowl
   detailMaterial: Worsted
   material: Cloth
+  weight: 0.2
+  value: 14
+  durability: 9
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 0.2
-    valueBase: 14
-    durabilityBase: 9
     material: Cloth
     locations: {flexible: [skullloc, neckloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

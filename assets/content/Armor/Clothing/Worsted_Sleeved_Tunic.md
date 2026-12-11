@@ -10,14 +10,14 @@ data:
   armorType: Sleeved Tunic
   detailMaterial: Worsted
   material: Cloth
+  weight: 2
+  value: 120
+  durability: 9
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 2
-    valueBase: 120
-    durabilityBase: 9
     material: Cloth
     locations:
       flexible:

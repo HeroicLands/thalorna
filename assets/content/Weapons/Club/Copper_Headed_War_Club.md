@@ -4,13 +4,18 @@ name: {full: Copper-Headed War Club}
 type: weapongear
 description: "Hardwood club capped with a hammered copper head; the One Fire's warriors' close weapon."
 tags: []
-data: {kind: weapon, icon: icon-club, category: club, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-club
+  category: club
+  weight: 4
+  value: 30
+  durability: 10
+  templatePriority: null
+  packFolder: weapons
 sohl:
   weaponType: Club
   system:
-    weightBase: 4
-    valueBase: 30
-    durabilityBase: 10
     heftBase: 12
     strikeModes:
       crush:

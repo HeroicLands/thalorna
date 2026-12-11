@@ -10,14 +10,14 @@ data:
   armorType: Longshirt
   detailMaterial: Mail
   material: Mail
+  weight: 19.4
+  value: 645
+  durability: 13
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 19.4
-    valueBase: 645
-    durabilityBase: 13
     material: Mail
     locations:
       flexible: []

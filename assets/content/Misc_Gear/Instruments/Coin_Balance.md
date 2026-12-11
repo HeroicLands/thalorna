@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: instruments
+  weight: 0.5
+  value: 30
+  quality: 0
+  durability: 5
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: instruments
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.5, valueBase: 30, qualityBase: 0, durabilityBase: 5}
+sohl: {}
 ---
 
 A hand-sized bronze beam with a fulcrum and two shallow pans, calibrated to weigh coins against standard weights. Merchants, money-lenders, and tax collectors carry balances to detect shaved or debased coins in trade. A quick way to spot fraud in a cash settlement, though a dishonest trader may own a balance deliberately skewed to their advantage—and the dispute that follows can draw blades.

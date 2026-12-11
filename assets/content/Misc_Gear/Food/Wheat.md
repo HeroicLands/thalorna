@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: food
+  weight: 60
+  value: 8
+  quality: 0
+  durability: 0
+  craft: {skill: agri, secondary: []}
   templatePriority: 0
   packFolder: food
-sohl:
-  craft: {skill: agri, secondary: []}
-  system: {weightBase: 60, valueBase: 8, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 Wheat is the golden grain harvested in summer, ground into fine flour for bread and pastries. A bushel feeds a family for weeks or a garrison for days. The hard grain keeps for years in sealed granaries, making it the foundation of settled civilization. Milled flour is lighter and spoils faster than whole grain, kept in sacks and used first when fresh. Bran and chaff are separated and fed to livestock.

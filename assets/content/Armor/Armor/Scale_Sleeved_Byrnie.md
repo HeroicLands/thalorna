@@ -10,14 +10,14 @@ data:
   armorType: Sleeved Byrnie
   detailMaterial: Scale
   material: Scale
+  weight: 22
+  value: 400
+  durability: 14
   craft: {skill: wpnc, secondary: [hide, mtlc]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 22
-    valueBase: 400
-    durabilityBase: 14
     material: Scale
     locations:
       flexible: []

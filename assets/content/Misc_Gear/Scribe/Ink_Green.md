@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-inkswirl
   category: scribe
+  weight: 2
+  value: 8
+  quality: 0
+  durability: 0
+  craft: {skill: herb, secondary: []}
   templatePriority: 0
   packFolder: scribe
-sohl:
-  craft: {skill: herb, secondary: []}
-  system: {weightBase: 2, valueBase: 8, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 Green pigment made from verdigris—copper oxide—or boiled woad with iron salts, bound for use on parchment. Green ink marks emphasis and ornamental flourishes in heraldic and legal documents. It is rarer and more delicate than black, fading if exposed to strong sunlight.

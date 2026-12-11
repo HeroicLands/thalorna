@@ -10,14 +10,14 @@ data:
   armorType: Mantle
   detailMaterial: Cloth
   material: Cloth
+  weight: 1.1
+  value: 25
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 1.1
-    valueBase: 25
-    durabilityBase: 10
     material: Cloth
     locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

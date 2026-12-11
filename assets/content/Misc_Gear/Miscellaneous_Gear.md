@@ -13,8 +13,8 @@ Everyday equipment and sundry goods.
 ```sql
 SELECT address.slug           AS _ref,
        name.full              AS "Name",
-       sohl.system.valueBase  AS "Value",
-       sohl.system.weightBase AS "Weight",
+       data.value  AS "Value",
+       data.weight AS "Weight",
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'
@@ -27,8 +27,8 @@ ORDER BY name.full COLLATE NOCASE
 ```sql
 SELECT address.slug           AS _ref,
        name.full              AS "Name",
-       sohl.system.valueBase  AS "Value",
-       sohl.system.weightBase AS "Weight",
+       data.value  AS "Value",
+       data.weight AS "Weight",
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'
@@ -41,8 +41,8 @@ ORDER BY name.full COLLATE NOCASE
 ```sql
 SELECT address.slug           AS _ref,
        name.full              AS "Name",
-       sohl.system.valueBase  AS "Value",
-       sohl.system.weightBase AS "Weight",
+       data.value  AS "Value",
+       data.weight AS "Weight",
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'
@@ -55,8 +55,8 @@ ORDER BY name.full COLLATE NOCASE
 ```sql
 SELECT address.slug           AS _ref,
        name.full              AS "Name",
-       sohl.system.valueBase  AS "Value",
-       sohl.system.weightBase AS "Weight",
+       data.value  AS "Value",
+       data.weight AS "Weight",
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'
@@ -69,8 +69,8 @@ ORDER BY name.full COLLATE NOCASE
 ```sql
 SELECT address.slug           AS _ref,
        name.full              AS "Name",
-       sohl.system.valueBase  AS "Value",
-       sohl.system.weightBase AS "Weight",
+       data.value  AS "Value",
+       data.weight AS "Weight",
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'
@@ -83,8 +83,8 @@ ORDER BY name.full COLLATE NOCASE
 ```sql
 SELECT address.slug           AS _ref,
        name.full              AS "Name",
-       sohl.system.valueBase  AS "Value",
-       sohl.system.weightBase AS "Weight",
+       data.value  AS "Value",
+       data.weight AS "Weight",
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'
@@ -97,8 +97,8 @@ ORDER BY name.full COLLATE NOCASE
 ```sql
 SELECT address.slug           AS _ref,
        name.full              AS "Name",
-       sohl.system.valueBase  AS "Value",
-       sohl.system.weightBase AS "Weight",
+       data.value  AS "Value",
+       data.weight AS "Weight",
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'
@@ -111,8 +111,8 @@ ORDER BY name.full COLLATE NOCASE
 ```sql
 SELECT address.slug           AS _ref,
        name.full              AS "Name",
-       sohl.system.valueBase  AS "Value",
-       sohl.system.weightBase AS "Weight",
+       data.value  AS "Value",
+       data.weight AS "Weight",
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'
@@ -125,8 +125,8 @@ ORDER BY name.full COLLATE NOCASE
 ```sql
 SELECT address.slug           AS _ref,
        name.full              AS "Name",
-       sohl.system.valueBase  AS "Value",
-       sohl.system.weightBase AS "Weight",
+       data.value  AS "Value",
+       data.weight AS "Weight",
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'
@@ -139,8 +139,8 @@ ORDER BY name.full COLLATE NOCASE
 ```sql
 SELECT address.slug           AS _ref,
        name.full              AS "Name",
-       sohl.system.valueBase  AS "Value",
-       sohl.system.weightBase AS "Weight",
+       data.value  AS "Value",
+       data.weight AS "Weight",
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'
@@ -153,8 +153,8 @@ ORDER BY name.full COLLATE NOCASE
 ```sql
 SELECT address.slug           AS _ref,
        name.full              AS "Name",
-       sohl.system.valueBase  AS "Value",
-       sohl.system.weightBase AS "Weight",
+       data.value  AS "Value",
+       data.weight AS "Weight",
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'
@@ -167,8 +167,8 @@ ORDER BY name.full COLLATE NOCASE
 ```sql
 SELECT address.slug           AS _ref,
        name.full              AS "Name",
-       sohl.system.valueBase  AS "Value",
-       sohl.system.weightBase AS "Weight",
+       data.value  AS "Value",
+       data.weight AS "Weight",
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'
@@ -181,8 +181,8 @@ ORDER BY name.full COLLATE NOCASE
 ```sql
 SELECT address.slug           AS _ref,
        name.full              AS "Name",
-       sohl.system.valueBase  AS "Value",
-       sohl.system.weightBase AS "Weight",
+       data.value  AS "Value",
+       data.weight AS "Weight",
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'
@@ -195,8 +195,8 @@ ORDER BY name.full COLLATE NOCASE
 ```sql
 SELECT address.slug           AS _ref,
        name.full              AS "Name",
-       sohl.system.valueBase  AS "Value",
-       sohl.system.weightBase AS "Weight",
+       data.value  AS "Value",
+       data.weight AS "Weight",
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'
@@ -209,8 +209,8 @@ ORDER BY name.full COLLATE NOCASE
 ```sql
 SELECT address.slug           AS _ref,
        name.full              AS "Name",
-       sohl.system.valueBase  AS "Value",
-       sohl.system.weightBase AS "Weight",
+       data.value  AS "Value",
+       data.weight AS "Weight",
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'

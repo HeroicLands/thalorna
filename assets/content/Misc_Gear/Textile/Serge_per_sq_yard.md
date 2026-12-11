@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-rolledcloth
   category: cloth
+  weight: 0.75
+  value: 6
+  quality: 0
+  durability: 5
+  craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: textile
-sohl:
-  craft: {skill: txtl, secondary: []}
-  system: {weightBase: 0.75, valueBase: 6, qualityBase: 0, durabilityBase: 5}
+sohl: {}
 ---
 
 A cheap, simple cloth made by marginally skilled and generally rural workers from coarse thread of cheap wool. It is unfulled, and comes only in cheap colours such as brown and grey. It weighs about 12 ounces the square yard. A standard broadcloth is 2 yards by 24, or 48 square yards, so a whole cloth costs 288d.

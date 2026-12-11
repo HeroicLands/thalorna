@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-slingshot
   category: thrown
+  weight: 0.7
+  value: 12
+  durability: 9
+  craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: hide, secondary: []}
   weaponType: Sling
   system:
-    weightBase: 0.7
-    valueBase: 12
-    durabilityBase: 9
     heftBase: 7
     strikeModes:
       - shortcode: crush

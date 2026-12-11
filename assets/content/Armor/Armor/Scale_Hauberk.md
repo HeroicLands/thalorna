@@ -10,14 +10,14 @@ data:
   armorType: Hauberk
   detailMaterial: Scale
   material: Scale
+  weight: 35.2
+  value: 640
+  durability: 14
   craft: {skill: wpnc, secondary: [hide, mtlc]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 35.2
-    valueBase: 640
-    durabilityBase: 14
     material: Scale
     locations:
       flexible: []

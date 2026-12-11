@@ -10,14 +10,14 @@ data:
   armorType: Coat
   detailMaterial: Gambeson
   material: Gambeson
+  weight: 18.5
+  value: 530
+  durability: 11
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 18.5
-    valueBase: 530
-    durabilityBase: 11
     material: Gambeson
     locations:
       flexible:

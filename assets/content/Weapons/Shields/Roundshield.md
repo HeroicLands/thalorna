@@ -4,14 +4,19 @@ name: {full: Roundshield}
 type: weapongear
 description: "Oak circular shield with iron-domed boss; common soldier's line-wall reliable."
 tags: []
-data: {kind: weapon, icon: roundshield, category: shield, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: roundshield
+  category: shield
+  weight: 6
+  value: 50
+  durability: 10
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   weaponType: Shield
   system:
-    weightBase: 6
-    valueBase: 50
-    durabilityBase: 10
     heftBase: 10
     strikeModes:
       - shortcode: bash

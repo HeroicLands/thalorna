@@ -10,14 +10,14 @@ data:
   armorType: Tunic
   detailMaterial: Waxed Canvas
   material: Cloth
+  weight: 3.4
+  value: 59
+  durability: 12
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 3.4
-    valueBase: 59
-    durabilityBase: 12
     material: Cloth
     locations:
       flexible:

@@ -10,14 +10,14 @@ data:
   armorType: Mittens
   detailMaterial: Mail
   material: Mail
+  weight: 2.3
+  value: 75
+  durability: 13
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 2.3
-    valueBase: 75
-    durabilityBase: 13
     material: Mail
     locations: {flexible: [], rigid: [lhandloc, rhandloc]}
     protectionBase: {blunt: 2, edged: 8, piercing: 7, fire: 3}

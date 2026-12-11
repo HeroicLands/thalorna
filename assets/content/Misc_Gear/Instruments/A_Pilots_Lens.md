@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: instruments
+  weight: 0.2
+  value: 0
+  quality: 0
+  durability: 20
   templatePriority: null
   packFolder: instruments
-sohl: {system: {weightBase: 0.2, valueBase: 0, qualityBase: 0, durabilityBase: 20}}
+sohl: {}
 ---
 
 A Pilot's Lens is a disc of [[lore-itharisul|ithasul]] the size of a palm and the thickness of a finger, gray and giving, set in a hardwood rim. It belongs to the current-stone off [[place-vaelukoa|Vailukoa]] as a living held stone (_kaan-sul_), and the [lineage Vailukoa]{.name data-type="affiliation/lineage"} keeps it with the village's boats.

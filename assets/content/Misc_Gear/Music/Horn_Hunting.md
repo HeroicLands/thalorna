@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: music
+  weight: 1
+  value: 20
+  quality: 0
+  durability: 6
+  craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: music
-sohl:
-  craft: {skill: wood, secondary: []}
-  system: {weightBase: 1, valueBase: 20, qualityBase: 0, durabilityBase: 6}
+sohl: {}
 ---
 
 A curved horn of ram or bullock, hollowed smooth and often fitted with a simple mouthpiece of horn or bone. Huntsmen blow sharp, clear signals to coordinate parties afield and call hounds during the chase; the piercing blare carries across forest and moorland far better than the human voice. A skilled horn-blower commands a precise repertoire of calls—each signaling different game, rally, or danger.

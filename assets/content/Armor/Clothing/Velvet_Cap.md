@@ -10,14 +10,14 @@ data:
   armorType: Cap
   detailMaterial: Velvet
   material: Cloth
+  weight: 0.2
+  value: 14
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 0.2
-    valueBase: 14
-    durabilityBase: 10
     material: Cloth
     locations: {flexible: [skullloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

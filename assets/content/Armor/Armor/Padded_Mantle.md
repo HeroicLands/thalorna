@@ -10,14 +10,14 @@ data:
   armorType: Mantle
   detailMaterial: Padded
   material: Padded
+  weight: 1.7
+  value: 45
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 1.7
-    valueBase: 45
-    durabilityBase: 10
     material: Padded
     locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc], rigid: []}
     protectionBase: {blunt: 2, edged: 2, piercing: 1, fire: 2}

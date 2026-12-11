@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: jewelry
+  weight: 0.1
+  value: 60
+  quality: 0
+  durability: 8
+  craft: {skill: mtlc, secondary: []}
   templatePriority: null
   packFolder: jewelry
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.1, valueBase: 60, qualityBase: 0, durabilityBase: 8}
+sohl: {}
 ---
 
 A few copper bells cross the desert each year in the packs of the [[affiliation-tokchiaska|One Fire]]'s southern traders, with a little cacao and a few macaw feathers, and the Suns prize them above anything made at home and resent the price ([[place-hayopokta|Hayo Pokta]]). They are cast, not hammered: nobody in the north smelts ore, and a cast bell is proof of a southern smith.

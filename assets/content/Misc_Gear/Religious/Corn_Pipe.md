@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: religious
+  weight: 1
+  value: 0
+  quality: 0
+  durability: 20
   templatePriority: null
   packFolder: religious
-sohl: {system: {weightBase: 1, valueBase: 0, qualityBase: 0, durabilityBase: 20}}
+sohl: {}
 ---
 
 The Corn Pipe is kept by the bundle keeper of [[place-tansheyawa|Tanshe Yawa]], and the autumn trading opens when it is smoked. A pipe binds a promise and makes kin; this one binds the bands and the villages of the [[affiliation-tenlaya|Grass People]] to the peace of the trading, and disputes between a band and a village are settled under it ([[lore-tenlayaclt|the Tenlaya culture note]]).

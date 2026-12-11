@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: food
+  weight: 0.5
+  value: 1
+  quality: 0
+  durability: 0
+  craft: {skill: cook, secondary: []}
   templatePriority: 0
   packFolder: food
-sohl:
-  craft: {skill: cook, secondary: []}
-  system: {weightBase: 0.5, valueBase: 1, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 A meat pie is baked dough encasing minced or diced meat bound with fat and broth, often spiced with pepper, cloves, or mustard. Baker's wives prepare these as quick meals, selling them at market stalls or inns. A single pie feeds one hungry traveler or serves as a day's ration for a laborer. They keep a few days before the crust softens or the filling spoils.

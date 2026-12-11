@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-pitchfork
   category: polearm
+  weight: 4
+  value: 9
+  durability: 9
+  craft: {skill: mtlc, secondary: [wood]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: mtlc, secondary: [wood]}
   weaponType: Polearm
   system:
-    weightBase: 4
-    valueBase: 9
-    durabilityBase: 9
     heftBase: 12
     strikeModes:
       - shortcode: impale

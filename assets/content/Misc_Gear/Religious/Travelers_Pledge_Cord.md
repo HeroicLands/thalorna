@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: religious
+  weight: 0.05
+  value: 2
+  quality: 0
+  durability: 5
+  craft: {skill: txtl, secondary: []}
   templatePriority: null
   packFolder: religious
-sohl:
-  craft: {skill: txtl, secondary: []}
-  system: {weightBase: 0.05, valueBase: 2, qualityBase: 0, durabilityBase: 5}
+sohl: {}
 ---
 
 A plain cord, unremarkable until it is read: a knot for every shrine passed, every pass crossed and every promise made on the strength of the road holding fair. It is [[affiliation-pavanajitras|Pavanajitras]]'s own observance rather than a temple's manufacture, tied by the traveler and not sold blessed, and a shrine priest of the [[affiliation-passshrineushtakas|Pass-Shrine Ushtakas]] will glance at one before granting the summit blessing without ever touching it.

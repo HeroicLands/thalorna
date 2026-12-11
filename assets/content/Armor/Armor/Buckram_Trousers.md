@@ -10,14 +10,14 @@ data:
   armorType: Trousers
   detailMaterial: Buckram
   material: Cloth
+  weight: 2
+  value: 40
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 2
-    valueBase: 40
-    durabilityBase: 10
     material: Cloth
     locations:
       flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]

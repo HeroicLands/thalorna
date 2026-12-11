@@ -10,14 +10,14 @@ data:
   armorType: Tunic
   detailMaterial: Ermine
   material: Leather
+  weight: 4.3
+  value: 1080
+  durability: 7
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 4.3
-    valueBase: 1080
-    durabilityBase: 7
     material: Leather
     locations:
       flexible:

@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: jewelry
+  weight: 0.0004
+  value: 400
+  quality: 0
+  durability: 2
+  craft: {skill: jewl, secondary: []}
   templatePriority: 0
   packFolder: jewelry
-sohl:
-  craft: {skill: jewl, secondary: []}
-  system: {weightBase: 0.0004, valueBase: 400, qualityBase: 0, durabilityBase: 2}
+sohl: {}
 ---
 
 Garnet, a deep red to purplish gem, faceted and polished by the lapidary into a brilliant stone. The gem's rich color and durability make it favored for signet rings and formal adornment among the merchant class and minor nobility. A well-cut garnet catches the light with an inner glow that deepens with time.

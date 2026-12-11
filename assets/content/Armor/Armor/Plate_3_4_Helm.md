@@ -10,14 +10,14 @@ data:
   armorType: 3/4-Helm
   detailMaterial: Plate
   material: Plate
+  weight: 5.3
+  value: 140
+  durability: 14
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 5.3
-    valueBase: 140
-    durabilityBase: 14
     material: Plate
     locations:
       flexible: []

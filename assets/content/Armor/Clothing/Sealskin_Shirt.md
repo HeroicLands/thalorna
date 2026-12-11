@@ -10,14 +10,14 @@ data:
   armorType: Shirt
   detailMaterial: Sealskin
   material: Leather
+  weight: 5.8
+  value: 400
+  durability: 11
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 5.8
-    valueBase: 400
-    durabilityBase: 11
     material: Leather
     locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc], rigid: []}
     protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}

@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: expedition
+  weight: 1.5
+  value: 10
+  quality: 0
+  durability: 6
+  craft: {skill: txtl, secondary: []}
   templatePriority: null
   packFolder: expedition
-sohl:
-  craft: {skill: txtl, secondary: []}
-  system: {weightBase: 1.5, valueBase: 10, qualityBase: 0, durabilityBase: 6}
+sohl: {}
 ---
 
 In winter the [[lore-kawiskakclt|Spruce People]] walk on snowshoes and pull their goods on toboggans ([[place-kawiskakrgn|Kawiskak Region]]). The person at the front of the line works hardest, because each step sinks into soft snow and the snow has to be stamped down for the rest.

@@ -10,14 +10,14 @@ data:
   armorType: Coudes
   detailMaterial: Plate
   material: Plate
+  weight: 0.8
+  value: 40
+  durability: 14
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 0.8
-    valueBase: 40
-    durabilityBase: 14
     material: Plate
     locations: {flexible: [], rigid: [lelbloc, relbloc]}
     protectionBase: {blunt: 6, edged: 11, piercing: 9, fire: 5}

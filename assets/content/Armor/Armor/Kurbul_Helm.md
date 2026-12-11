@@ -10,14 +10,14 @@ data:
   armorType: Helm
   detailMaterial: Kûrbúl
   material: Kûrbúl
+  weight: 3
+  value: 20
+  durability: 13
   craft: {skill: wpnc, secondary: [hide]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 3
-    valueBase: 20
-    durabilityBase: 13
     material: Kûrbúl
     locations: {flexible: [], rigid: [skullloc]}
     protectionBase: {blunt: 4, edged: 6, piercing: 5, fire: 4}

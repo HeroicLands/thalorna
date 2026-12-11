@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-sling
   category: sling
+  weight: 0.1
+  value: 6
+  durability: 9
+  craft: {skill: hide, secondary: [wood]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: hide, secondary: [wood]}
   weaponType: Sling
   system:
-    weightBase: 0.1
-    valueBase: 6
-    durabilityBase: 9
     heftBase: 11
     strikeModes:
       - shortcode: crush

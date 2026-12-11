@@ -4,10 +4,17 @@ name: {full: "Cabinet"}
 type: containergear
 description: "Standing carved cabinet with doors and shelves; a decorative woodworker's showpiece."
 tags: []
-data: {kind: container, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: containers}
-sohl:
+data:
+  kind: container
+  icon: sohl-none-icon-swapbag
+  weight: 60
+  value: 144
+  quality: 0
+  durability: 5
   craft: {skill: wood, secondary: []}
-  system: {weightBase: 60, valueBase: 144, qualityBase: 0, durabilityBase: 5, maxCapacityBase: 100}
+  templatePriority: 0
+  packFolder: containers
+sohl: {system: {maxCapacityBase: 100}}
 ---
 
 A standing case of joined panels with doors and interior shelving, usually carved on the door fronts — the piece a decorative woodworker makes to be judged on. A cabinet is furniture and strongbox at once, holding plate, documents, or a merchant's samples behind a lock. It is far too heavy to move loaded and awkward enough empty that it tends to stay where it was first set down.

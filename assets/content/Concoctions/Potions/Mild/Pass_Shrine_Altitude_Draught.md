@@ -5,15 +5,16 @@ type: concoctiongear
 subType: exotic
 description: "A bitter herbal draught the Pass-Shrine ushtakas brew for lowlanders their own bodies cannot yet forgive the cols for."
 tags: [mild-elixir]
-data: {kind: potion, icon: icon-potion, templatePriority: null, packFolder: mild}
-sohl:
-  system:
-    weightBase: 0.25
-    valueBase: 20
-    qualityBase: 0
-    durabilityBase: 5
-    potency: "mild"
-    strength: 0
+data:
+  kind: potion
+  icon: icon-potion
+  weight: 0.25
+  value: 20
+  quality: 0
+  durability: 5
+  templatePriority: null
+  packFolder: mild
+sohl: {system: {potency: "mild", strength: 0}}
 
 # hmk:
 #   name: "Draught, Altitude, Mild"

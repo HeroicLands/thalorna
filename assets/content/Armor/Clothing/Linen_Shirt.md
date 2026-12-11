@@ -10,14 +10,14 @@ data:
   armorType: Shirt
   detailMaterial: Linen
   material: Cloth
+  weight: 0.4
+  value: 17
+  durability: 5
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 0.4
-    valueBase: 17
-    durabilityBase: 5
     material: Cloth
     locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc], rigid: []}
     protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}

@@ -8,14 +8,14 @@ data:
   kind: weapon
   icon: icon-broaddagger
   category: knife
+  weight: 1
+  value: 60
+  durability: 12
   templatePriority: null
   packFolder: weapons
 sohl:
   weaponType: Knife
   system:
-    weightBase: 1
-    valueBase: 60
-    durabilityBase: 12
     heftBase: 6
     strikeModes:
       impale:

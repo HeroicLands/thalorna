@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-whip
   category: whip
+  weight: 1
+  value: 6
+  durability: 9
+  craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: hide, secondary: []}
   weaponType: Flail
   system:
-    weightBase: 1
-    valueBase: 6
-    durabilityBase: 9
     heftBase: 9
     strikeModes:
       - shortcode: lash

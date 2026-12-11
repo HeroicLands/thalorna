@@ -4,10 +4,18 @@ name: {full: Vyalendri Indigo Bolt}
 type: miscgear
 description: "A loom-sealed bolt of indigo-dyed cloth out of Vyalendra Land, its color guaranteed by the Loom-Council's own mark."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, category: dye, templatePriority: null, packFolder: dye}
-sohl:
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: dye
+  weight: 6
+  value: 90
+  quality: 0
+  durability: 6
   craft: {skill: txtl, secondary: []}
-  system: {weightBase: 6, valueBase: 90, qualityBase: 0, durabilityBase: 6}
+  templatePriority: null
+  packFolder: dye
+sohl: {}
 ---
 
 Woven in one of the hundred villages of [[place-vyalendraland|Vyalendra Land]] and dyed in the indigo compounds that stain the air of the valleys, the bolt carries the [Loom-Council]{.name data-type="affiliation/governmental"}'s own seal pressed into the selvage at the finishing hall—a guarantee of the mordant recipe and the dye-house that made the color, since a Vyalendri dye-village's reputation is worth more than any single bolt. A sealed bolt is unrolled and checked against the seal before a buyer pays for it as genuine.

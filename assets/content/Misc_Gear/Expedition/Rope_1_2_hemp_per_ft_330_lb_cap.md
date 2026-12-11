@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: expedition
+  weight: 0.08
+  value: 1
+  quality: 0
+  durability: 5
+  craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: expedition
-sohl:
-  craft: {skill: txtl, secondary: []}
-  system: {weightBase: 0.08, valueBase: 1, qualityBase: 0, durabilityBase: 5}
+sohl: {}
 ---
 
 Half-inch rope of twisted hemp fiber, tarred to resist rot and weathering, sold by the foot. Coarse and stiff, it’s standard cordage for shipboard, hoisting, and tethering pack animals; merchants and adventurers carry lengths for binding cargo or raising a fallen companion from a pit.

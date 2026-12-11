@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: music
+  weight: 25
+  value: 300
+  quality: 0
+  durability: 4
+  craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: music
-sohl:
-  craft: {skill: wood, secondary: []}
-  system: {weightBase: 25, valueBase: 300, qualityBase: 0, durabilityBase: 4}
+sohl: {}
 ---
 
 A substantial frame harp crafted by master luthiers, the Jarind is distinguished by its deep resonance and a range spanning three full octaves. The frame is typically carved from oak or ash, the soundbox reinforced with internal bracing, and the strings—often numbering thirty or more—drawn tight across an elegant, asymmetrical plane. Played in royal courts and great halls, the Jarind's voice is rich, sonorous, and capable of both thunderous power and delicate tremolo.

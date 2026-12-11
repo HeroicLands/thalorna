@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-beerstein
   category: spirits
+  weight: 440
+  value: 95
+  quality: 0
+  durability: 0
+  craft: {skill: brew, secondary: []}
   templatePriority: 0
   packFolder: spirits
-sohl:
-  craft: {skill: brew, secondary: []}
-  system: {weightBase: 440, valueBase: 95, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 
 # hmk:
 #   name: Hogshead Ale

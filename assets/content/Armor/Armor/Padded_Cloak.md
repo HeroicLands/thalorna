@@ -10,16 +10,14 @@ data:
   armorType: Cloak
   detailMaterial: Padded
   material: Padded
-  craft: {skill: txtl, secondary: []}
+  weight: 2.8
+  value: 70
+  durability: 10
+  craft: {skill: txtl, secondary: [], cost: 99, time: 20}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    craftCost: 99
-    craftTime: 20
-    weightBase: 2.8
-    valueBase: 70
-    durabilityBase: 10
     material: Padded
     locations:
       flexible:

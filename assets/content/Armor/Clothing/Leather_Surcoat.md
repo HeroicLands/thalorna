@@ -10,14 +10,14 @@ data:
   armorType: Surcoat
   detailMaterial: Leather
   material: Leather
+  weight: 5.4
+  value: 435
+  durability: 9
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 5.4
-    valueBase: 435
-    durabilityBase: 9
     material: Leather
     locations:
       flexible:

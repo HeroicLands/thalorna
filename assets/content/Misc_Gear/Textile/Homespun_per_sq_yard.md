@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-rolledcloth
   category: cloth
+  weight: 0.375
+  value: 2.67
+  quality: 0
+  durability: 5
+  craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: textile
-sohl:
-  craft: {skill: txtl, secondary: []}
-  system: {weightBase: 0.375, valueBase: 2.67, qualityBase: 0, durabilityBase: 5}
+sohl: {}
 ---
 
 A flax cloth much like linen in weight, but woven outside the guilds — at the manor, or by rural households for their own use. It weighs about 6 ounces the square yard. A homespun cloth is not a broadcloth: it runs about 1.5 yards by 12, some 18 square yards, and is had for 48d at the manor.

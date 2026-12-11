@@ -10,16 +10,14 @@ data:
   armorType: Cloak
   detailMaterial: Buckram
   material: Cloth
-  craft: {skill: txtl, secondary: []}
+  weight: 1.7
+  value: 35
+  durability: 10
+  craft: {skill: txtl, secondary: [], cost: 53, time: 13}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    craftCost: 53
-    craftTime: 13
-    weightBase: 1.7
-    valueBase: 35
-    durabilityBase: 10
     material: Cloth
     locations:
       flexible:

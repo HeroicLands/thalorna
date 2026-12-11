@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-beerstein
   category: spirits
+  weight: 72
+  value: 25
+  quality: 0
+  durability: 0
+  craft: {skill: brew, secondary: []}
   templatePriority: 0
   packFolder: spirits
-sohl:
-  craft: {skill: brew, secondary: []}
-  system: {weightBase: 72, valueBase: 25, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 A keg of small-beer, thin and sour. Coopers or quartermasters favor this for bulk provisioning of troops and workforces, where the acidity discourages spoilage and the weak ferment supplies liquid sustenance without excess warmth or cost.

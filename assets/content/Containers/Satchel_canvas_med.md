@@ -4,10 +4,17 @@ name: {full: "Satchel, canvas, med"}
 type: containergear
 description: "Moderate canvas shoulder bag with a folding flap."
 tags: []
-data: {kind: container, icon: sohl-none-icon-knapsack, templatePriority: 0, packFolder: containers}
-sohl:
+data:
+  kind: container
+  icon: sohl-none-icon-knapsack
+  weight: 0.7
+  value: 1.5
+  quality: 0
+  durability: 8
   craft: {skill: txtl, secondary: []}
-  system: {weightBase: 0.7, valueBase: 1.5, qualityBase: 0, durabilityBase: 8, maxCapacityBase: 15}
+  templatePriority: 0
+  packFolder: containers
+sohl: {system: {maxCapacityBase: 15}}
 ---
 
 A hemp-canvas shoulder bag of moderate size, flap-closed and hung on a broad strap. Clerks, pedlars and messengers carry them because they are cheap, hold a surprising amount, and can be scrubbed out when something inside leaks.

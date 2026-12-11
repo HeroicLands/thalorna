@@ -10,14 +10,14 @@ data:
   armorType: Coudes
   detailMaterial: Kûrbúl
   material: Kûrbúl
+  weight: 0.8
+  value: 10
+  durability: 13
   craft: {skill: wpnc, secondary: [hide]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 0.8
-    valueBase: 10
-    durabilityBase: 13
     material: Kûrbúl
     locations: {flexible: [], rigid: [lelbloc, relbloc]}
     protectionBase: {blunt: 4, edged: 6, piercing: 5, fire: 4}

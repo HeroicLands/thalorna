@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: expedition
+  weight: 1
+  value: 4
+  quality: 0
+  durability: 3
+  craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: expedition
-sohl:
-  craft: {skill: hide, secondary: []}
-  system: {weightBase: 1, valueBase: 4, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 A sphere of leather stitched around a core of tightly wound cloth scraps, firm but not hard. Leather balls are used by children in street games, kept by soldiers for camp games, or thrown as toys by nobility. They will not break windows like wooden balls, and they grip the hand well enough for accurate casting even in damp weather.

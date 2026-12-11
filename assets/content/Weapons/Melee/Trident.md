@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-trident
   category: polearm
+  weight: 6
+  value: 75
+  durability: 12
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   weaponType: Polearm
   system:
-    weightBase: 6
-    valueBase: 75
-    durabilityBase: 12
     heftBase: 14
     strikeModes:
       - shortcode: impale

@@ -10,14 +10,14 @@ data:
   armorType: Sleeved Tunic
   detailMaterial: Velvet
   material: Cloth
+  weight: 2.5
+  value: 175
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 2.5
-    valueBase: 175
-    durabilityBase: 10
     material: Cloth
     locations:
       flexible:

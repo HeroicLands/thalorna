@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-beerstein
   category: spirits
+  weight: 1
+  value: 0.25
+  quality: 0
+  durability: 0
+  craft: {skill: brew, secondary: []}
   templatePriority: 0
   packFolder: spirits
-sohl:
-  craft: {skill: brew, secondary: []}
-  system: {weightBase: 1, valueBase: 0.25, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 A pint of fermented apple cider, mellow and lightly sour. Orchardlands and autumn markets offer it at harvest-time; common folk and farmhands prefer it to ale for its sweetness and the nostalgia of apples.

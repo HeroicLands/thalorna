@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: instruments
+  weight: 3.5
+  value: 40
+  quality: 0
+  durability: 7
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: instruments
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 3.5, valueBase: 40, qualityBase: 0, durabilityBase: 7}
+sohl: {}
 ---
 
 A wooden frame holding a spring-driven iron spindle with a detachable bit, operated by a rocking crank on the handle. Carpenters, shipwrights, and armorers use hand drills to bore clean holes for pegs, rivets, and dowels; a good drillsmith's bits are keen and true, and a dull bit fouls the wood or strips the screw-thread. Portable and reliable, such a tool has lasted centuries unchanged.

@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: expedition
+  weight: 2
+  value: 6
+  quality: 0
+  durability: 2
+  craft: {skill: cmcs, secondary: []}
   templatePriority: 0
   packFolder: expedition
-sohl:
-  craft: {skill: cmcs, secondary: []}
-  system: {weightBase: 2, valueBase: 6, qualityBase: 0, durabilityBase: 2}
+sohl: {}
 ---
 
 A dozen beads of fired clay, pierced before firing and glazed in whatever colours the kiln can hold — blues and greens run dearest because the minerals that make them do. Ceramic beads are the ornament of people who cannot afford glass or amber, strung on cord at the throat or wrist, and they travel well as small trade goods among peoples who set no value on coin.

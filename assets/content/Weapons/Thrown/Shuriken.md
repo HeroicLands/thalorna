@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-shurikendrkz
   category: thrown
+  weight: 0.3
+  value: 5
+  durability: 11
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   weaponType: Knife
   system:
-    weightBase: 0.3
-    valueBase: 5
-    durabilityBase: 11
     heftBase: 6
     strikeModes:
       - shortcode: cut

@@ -10,14 +10,14 @@ data:
   armorType: Leggings
   detailMaterial: Canvas
   material: Cloth
+  weight: 2.3
+  value: 32
+  durability: 11
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 2.3
-    valueBase: 32
-    durabilityBase: 11
     material: Cloth
     locations:
       flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc, lfootloc, rfootloc]

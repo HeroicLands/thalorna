@@ -10,14 +10,14 @@ data:
   armorType: Longshirt
   detailMaterial: Quilted
   material: Quilted
+  weight: 7.7
+  value: 175
+  durability: 11
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 7.7
-    valueBase: 175
-    durabilityBase: 11
     material: Quilted
     locations:
       flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc, plvisloc]

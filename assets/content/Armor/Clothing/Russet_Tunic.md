@@ -10,14 +10,14 @@ data:
   armorType: Tunic
   detailMaterial: Russet
   material: Cloth
+  weight: 1.2
+  value: 55
+  durability: 7
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 1.2
-    valueBase: 55
-    durabilityBase: 7
     material: Cloth
     locations:
       flexible:

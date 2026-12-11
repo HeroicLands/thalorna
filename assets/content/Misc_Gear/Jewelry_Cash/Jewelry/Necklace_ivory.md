@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-gempendant
   category: jewelry
+  weight: 0.25
+  value: 88
+  quality: 0
+  durability: 3
+  craft: {skill: jewl, secondary: []}
   templatePriority: 0
   packFolder: jewelry
-sohl:
-  craft: {skill: jewl, secondary: []}
-  system: {weightBase: 0.25, valueBase: 88, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 A chain or strung band worn at the throat. This one is carved ivory — the tooth of beasts from far off, not the horn of any beast bred at home — 4 ounces of it, and reckons 4 days at the bench.

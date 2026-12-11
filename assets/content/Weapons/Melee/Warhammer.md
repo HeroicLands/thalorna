@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-warhammer
   category: axe
+  weight: 4
+  value: 85
+  durability: 11
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   weaponType: Axe
   system:
-    weightBase: 4
-    valueBase: 85
-    durabilityBase: 11
     heftBase: 13
     strikeModes:
       - shortcode: crush

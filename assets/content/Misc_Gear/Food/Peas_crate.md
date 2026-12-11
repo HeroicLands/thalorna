@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: food
+  weight: 41.25
+  value: 6.5
+  quality: 0
+  durability: 0
+  craft: {skill: agri, secondary: []}
   templatePriority: 0
   packFolder: food
-sohl:
-  craft: {skill: agri, secondary: []}
-  system: {weightBase: 41.25, valueBase: 6.5, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 A bushel of dried peas, split or whole, fills a merchant's crate for bulk sale to manors or garrisons. Boiled until soft, they stretch meat or stand alone as a thick, nourishing pottage. A single bushel feeds a garrison or village for weeks; a kitchen keeps jars of them always on hand.

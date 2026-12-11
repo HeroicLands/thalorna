@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: music
+  weight: 1
+  value: 9
+  quality: 0
+  durability: 5
+  craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: music
-sohl:
-  craft: {skill: hide, secondary: []}
-  system: {weightBase: 1, valueBase: 9, qualityBase: 0, durabilityBase: 5}
+sohl: {}
 ---
 
 A simple hunting horn fashioned from a large bone—typically deer antler or boar tusk—carved into a tapered tube and stoppered at the narrow end. Less refined than a horn proper, the bone horn produces a higher, more shrill note. Shepherds and common huntsmen favor them for their low cost and portability; a competent player can shape signals clear enough to direct a hunting pack across broken country.

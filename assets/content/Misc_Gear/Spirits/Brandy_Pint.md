@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-brandybottle
   category: spirits
+  weight: 1
+  value: 5
+  quality: 0
+  durability: 0
+  craft: {skill: brew, secondary: []}
   templatePriority: 0
   packFolder: spirits
-sohl:
-  craft: {skill: brew, secondary: []}
-  system: {weightBase: 1, valueBase: 5, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 A pint of clear, fiery brandy in a sealed bottle. Nobles and wealthy merchants drink it from small cups as a digestif; soldiers and adventurers use it to clean wounds or warm a camp. The cost is steep—a single pint's wages for a laborer.

@@ -10,14 +10,14 @@ data:
   armorType: Vest
   detailMaterial: Sealskin
   material: Leather
+  weight: 4.3
+  value: 290
+  durability: 11
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 4.3
-    valueBase: 290
-    durabilityBase: 11
     material: Leather
     locations: {flexible: [thrxloc, abdmnloc], rigid: []}
     protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}

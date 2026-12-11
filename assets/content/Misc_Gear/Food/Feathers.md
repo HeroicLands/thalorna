@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: food
+  weight: 1
+  value: 6
+  quality: 0
+  durability: 0
+  craft: {skill: anmcft, secondary: []}
   templatePriority: 0
   packFolder: food
-sohl:
-  craft: {skill: anmcft, secondary: []}
-  system: {weightBase: 1, valueBase: 6, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 Down and flight feathers harvested from waterfowl, sorted and bundled for sale to pillow-makers and craftspeople. A merchant trades feathers by weight; they stuff quilts, pillows, and armor padding, or are bound as fletching for arrows. The finest down commands high prices; coarser feathers are used for bedding and insulation in working folk's homes.

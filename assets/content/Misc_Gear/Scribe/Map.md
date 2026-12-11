@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: scribe
+  weight: 0.1
+  value: 12
+  quality: 0
+  durability: 2
+  craft: {skill: draw, secondary: []}
   templatePriority: 0
   packFolder: scribe
-sohl:
-  craft: {skill: draw, secondary: []}
-  system: {weightBase: 0.1, valueBase: 12, qualityBase: 0, durabilityBase: 2}
+sohl: {}
 ---
 
 A sketch or rendered chart of territory—road, river, coastline, and landmark—inked on linen or parchment and rolled for travel. Maps are commissioned by merchants, bailiffs, and military captains; a master cartographer's work commands high price and is guarded closely. Even a journeyman's sketch proves invaluable in strange lands.

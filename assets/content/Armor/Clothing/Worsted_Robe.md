@@ -10,14 +10,14 @@ data:
   armorType: Robe
   detailMaterial: Worsted
   material: Cloth
+  weight: 3.2
+  value: 190
+  durability: 9
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 3.2
-    valueBase: 190
-    durabilityBase: 9
     material: Cloth
     locations:
       flexible:

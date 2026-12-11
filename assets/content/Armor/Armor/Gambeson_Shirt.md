@@ -10,14 +10,14 @@ data:
   armorType: Shirt
   detailMaterial: Gambeson
   material: Gambeson
+  weight: 9.8
+  value: 280
+  durability: 11
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 9.8
-    valueBase: 280
-    durabilityBase: 11
     material: Gambeson
     locations:
       flexible: [neckloc, lshldloc, rshldloc, lupaloc, rupaloc]

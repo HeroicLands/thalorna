@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-spears
   category: polearm
+  weight: 4
+  value: 60
+  durability: 11
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   weaponType: Polearm
   system:
-    weightBase: 4
-    valueBase: 60
-    durabilityBase: 11
     heftBase: 13
     strikeModes:
       - shortcode: impale

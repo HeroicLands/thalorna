@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: scribe
+  weight: 0.02
+  value: 0
+  quality: 0
+  durability: 10
   templatePriority: null
   packFolder: scribe
-sohl: {system: {weightBase: 0.02, valueBase: 0, qualityBase: 0, durabilityBase: 10}}
+sohl: {}
 ---
 
 The dole is paid in coin, once a month for life, to every veteran on the roll that the Usos of the Dole keeps in the [[affiliation-imperialoffices|Imperial Offices]]. The pension token is how a veteran shows he is on that roll. It is a bronze disc the size of a thumbnail, struck on one face with the mark of the rank he held when he left the legion, which sets his rate, and on the other with the mark of his ward's pay-hall and his number on the roll. A veteran wears it on a cord at his neck and is buried without it.

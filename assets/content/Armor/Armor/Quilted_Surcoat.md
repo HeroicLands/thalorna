@@ -10,14 +10,14 @@ data:
   armorType: Surcoat
   detailMaterial: Quilted
   material: Quilted
+  weight: 9.7
+  value: 220
+  durability: 11
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 9.7
-    valueBase: 220
-    durabilityBase: 11
     material: Quilted
     locations:
       flexible:

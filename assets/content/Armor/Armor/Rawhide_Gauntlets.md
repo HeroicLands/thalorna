@@ -10,14 +10,14 @@ data:
   armorType: Gauntlets
   detailMaterial: Rawhide
   material: Leather
+  weight: 0.8
+  value: 20
+  durability: 11
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 0.8
-    valueBase: 20
-    durabilityBase: 11
     material: Leather
     locations: {flexible: [lhandloc, rhandloc], rigid: []}
     protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}

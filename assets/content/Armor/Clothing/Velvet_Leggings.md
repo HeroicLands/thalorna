@@ -10,14 +10,14 @@ data:
   armorType: Leggings
   detailMaterial: Velvet
   material: Cloth
+  weight: 1.8
+  value: 130
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 1.8
-    valueBase: 130
-    durabilityBase: 10
     material: Cloth
     locations:
       flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc, lfootloc, rfootloc]

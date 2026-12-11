@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: cash
+  weight: 0.05
+  value: 2
+  quality: 0
+  durability: 3
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: regkhposs
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.05, valueBase: 2, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 A bronze piece struck to the gezan weight and sealed by the temple. Unlike the gold and silver pieces it is **not** worth the metal in it: the bronze alone comes to little more than a twentieth of the face the seal attests. The face is backed by silver. The [[affiliation-garhalzi|Gar-Hálzi]] issues copper pieces only in exchange for silver, and any of its chapters redeems a copper gezan for a silver qelu on demand.

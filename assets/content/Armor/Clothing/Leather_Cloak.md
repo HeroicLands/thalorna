@@ -10,14 +10,14 @@ data:
   armorType: Cloak
   detailMaterial: Leather
   material: Leather
+  weight: 3.5
+  value: 280
+  durability: 9
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 3.5
-    valueBase: 280
-    durabilityBase: 9
     material: Leather
     locations:
       flexible:

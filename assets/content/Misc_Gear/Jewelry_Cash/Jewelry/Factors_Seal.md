@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: jewelry
+  weight: 0.05
+  value: 0
+  quality: 0
+  durability: 15
   templatePriority: null
   packFolder: jewelry
-sohl: {system: {weightBase: 0.05, valueBase: 0, qualityBase: 0, durabilityBase: 15}}
+sohl: {}
 ---
 
 A factor of one of the five merchant houses of the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]] carries his house's seal wherever he trades for it: a stone cut with the house's mark, set in a ring or hung on a cord at the neck, and pressed into wax or lead on every contract, bale and letter he puts the house's name to. The [[affiliation-hitusuni|Hitusuni]] seal their bonded warehouses with it, the [[affiliation-qizikuni|Qizikuni]] their bonds, the [[affiliation-balinuni|Balinuni]] their partnerships at the [[place-caravangate|Caravan Gate]], the [[affiliation-tanaduni|Tanaduni]] their convoy places and the [[affiliation-rusakuni|Rusakuni]] their contracts with the yards.

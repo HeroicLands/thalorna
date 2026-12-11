@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-spikedmace
   category: club
+  weight: 4
+  value: 0
+  durability: 12
   templatePriority: null
   packFolder: bloodandashesinceravelvale
   unique: true
 sohl:
   weaponType: Club
   system:
-    weightBase: 4
-    valueBase: 0
-    durabilityBase: 12
     heftBase: 13
     strikeModes:
       crush:

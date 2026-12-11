@@ -10,14 +10,14 @@ data:
   armorType: Vest
   detailMaterial: Ring
   material: Ring
+  weight: 13
+  value: 325
+  durability: 13
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 13
-    valueBase: 325
-    durabilityBase: 13
     material: Ring
     locations: {flexible: [], rigid: [thrxloc, abdmnloc]}
     protectionBase: {blunt: 3, edged: 7, piercing: 5, fire: 4}

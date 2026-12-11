@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: jewelry
+  weight: 0.5
+  value: 0
+  quality: 0
+  durability: 15
   templatePriority: null
   packFolder: jewelry
-sohl: {system: {weightBase: 0.5, valueBase: 0, qualityBase: 0, durabilityBase: 15}}
+sohl: {}
 ---
 
 The Orzas of the [[affiliation-vylarinmpr|Vilérian Empire]] wears no crown. He wears the diadem, a band of gold over the brow with the imperial orkaima (eagle) at its front, and each reign has its own. A new Orzas is crowned with a diadem made for him, as his profile replaces his predecessor's on the obverse of every new [[miscgear-solden|Solden]], and no Orzas wears another's.

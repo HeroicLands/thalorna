@@ -10,14 +10,14 @@ data:
   armorType: Tunic
   detailMaterial: Velvet
   material: Cloth
+  weight: 2.3
+  value: 160
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 2.3
-    valueBase: 160
-    durabilityBase: 10
     material: Cloth
     locations:
       flexible:

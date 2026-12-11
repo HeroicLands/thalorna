@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: tack
+  weight: 0.25
+  value: 18
+  quality: 0
+  durability: 8
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: tack
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.25, valueBase: 18, qualityBase: 0, durabilityBase: 8}
+sohl: {}
 ---
 
 Iron or bronze rowels attached to a rider's heels by leather straps, used to urge a horse forward through subtle pressure rather than force. A blunt rowel communicates a gentle request; a sharp rowel draws blood if the rider is rough-handed. Cavalry and mounted nobility wear spurs as a mark of station; the quality and decoration of the rowel signal the bearer's rank and martial experience.

@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: icon-polearm
   category: polearm
+  weight: 4
+  value: 0
+  durability: 14
   templatePriority: null
   packFolder: southernsavannahs
   unique: true
 sohl:
   weaponType: Polearm
   system:
-    weightBase: 4
-    valueBase: 0
-    durabilityBase: 14
     heftBase: 13
     strikeModes:
       - shortcode: impale

@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: music
+  weight: 8
+  value: 120
+  quality: 0
+  durability: 4
+  craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: music
-sohl:
-  craft: {skill: wood, secondary: []}
-  system: {weightBase: 8, valueBase: 120, qualityBase: 0, durabilityBase: 4}
+sohl: {}
 ---
 
 A stout instrument of sheepskin stretched tight over a wooden stock with a blowpipe, tenor and baritone drones, and a chanter fed by the piper's arm pressure. Upland and pastoral folk favor the bagpipes for their penetrating wail, bold enough to call across moor and glen during festival and war-march alike. A skilled piper can coax droning harmonies layered beneath the chanter's keen melody, and shepherds often carry a simple traveling set for passing long days afield.

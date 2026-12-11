@@ -10,14 +10,14 @@ data:
   armorType: Shirt
   detailMaterial: Padded
   material: Padded
+  weight: 2.6
+  value: 70
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 2.6
-    valueBase: 70
-    durabilityBase: 10
     material: Padded
     locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc], rigid: []}
     protectionBase: {blunt: 2, edged: 2, piercing: 1, fire: 2}

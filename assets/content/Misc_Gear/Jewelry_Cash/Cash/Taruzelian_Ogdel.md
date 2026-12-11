@@ -4,10 +4,18 @@ name: {full: Taruzelian Ogdel, en: [Taruzelian Bit]}
 type: miscgear
 description: "Confederation eighth-piece of silver; small change across the Vilérian Sea trade."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: icon-coinsbdg, category: cash, templatePriority: 0, packFolder: cash}
-sohl:
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: cash
+  weight: 0.0004
+  value: 0.125
+  quality: 0
+  durability: 3
   craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.0004, valueBase: 0.125, qualityBase: 0, durabilityBase: 3}
+  templatePriority: 0
+  packFolder: cash
+sohl: {}
 ---
 
 The Confederation's small change, an eighth of a Taruzelian Ardin, cut or struck as the imperial equivalent is and holding the same standard.

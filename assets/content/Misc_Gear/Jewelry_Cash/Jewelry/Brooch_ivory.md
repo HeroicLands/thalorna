@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-gempendant
   category: jewelry
+  weight: 0.05
+  value: 19
+  quality: 0
+  durability: 3
+  craft: {skill: jewl, secondary: []}
   templatePriority: 0
   packFolder: jewelry
-sohl:
-  craft: {skill: jewl, secondary: []}
-  system: {weightBase: 0.05, valueBase: 19, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 A pin and catch worked into a plate, worn to fasten a cloak at the shoulder. This one is carved ivory — the tooth of beasts from far off, not the horn of any beast bred at home — 0.8 ounces of it, and reckons 1 day at the bench.

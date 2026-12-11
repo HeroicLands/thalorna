@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: scribe
+  weight: 0.02
+  value: 0
+  quality: 0
+  durability: 3
   templatePriority: null
   packFolder: scribe
-sohl: {system: {weightBase: 0.02, valueBase: 0, qualityBase: 0, durabilityBase: 3}}
+sohl: {}
 ---
 
 Khelathi gold, weapons and military advisors were instrumental in the war that freed Taruzel, and the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]] denies the debt in public and honors it in private, through preferential trade agreements and quiet diplomatic coordination with the [[affiliation-empireakhlth|Empire of Au'Khelathu]] ([[lore-taruzelwar|The Taruzelian War of Independence]]). A debt that size leaves paper behind it, and the quays call that paper the Khelathi bond. Nobody who talks about it on the quays has seen one.

@@ -10,14 +10,14 @@ data:
   armorType: Cap
   detailMaterial: Cloth
   material: Cloth
+  weight: 0.2
+  value: 4
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 0.2
-    valueBase: 4
-    durabilityBase: 10
     material: Cloth
     locations: {flexible: [skullloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

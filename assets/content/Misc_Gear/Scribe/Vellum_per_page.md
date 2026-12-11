@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: scribe
+  weight: 0.2
+  value: 1
+  quality: 0
+  durability: 3
+  craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: scribe
-sohl:
-  craft: {skill: hide, secondary: []}
-  system: {weightBase: 0.2, valueBase: 1, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 Calf skin, finer and whiter than parchment, scraped to translucent thinness and finished smooth. Vellum is the premium choice for royal charters, illuminated gospels, and treasured heirlooms—it endures centuries without yellowing. Scribes reserve it for pages of highest rank and import.

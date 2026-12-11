@@ -10,14 +10,14 @@ data:
   armorType: Cloak
   detailMaterial: Ermine
   material: Leather
+  weight: 3.3
+  value: 830
+  durability: 7
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 3.3
-    valueBase: 830
-    durabilityBase: 7
     material: Leather
     locations:
       flexible:

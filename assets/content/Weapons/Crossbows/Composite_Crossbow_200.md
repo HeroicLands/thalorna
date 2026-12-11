@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-crossbow
   category: crossbow
+  weight: 7
+  value: 145
+  durability: 11
+  craft: {skill: fltch, secondary: [wood, timb]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: fltch, secondary: [wood, timb]}
   weaponType: Crossbow
   system:
-    weightBase: 7
-    valueBase: 145
-    durabilityBase: 11
     heftBase: 0
     strikeModes:
       - shortcode: ranged

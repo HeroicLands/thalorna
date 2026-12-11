@@ -10,14 +10,14 @@ data:
   armorType: Cloak
   detailMaterial: Linen
   material: Cloth
+  weight: 0.4
+  value: 18
+  durability: 5
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 0.4
-    valueBase: 18
-    durabilityBase: 5
     material: Cloth
     locations:
       flexible:

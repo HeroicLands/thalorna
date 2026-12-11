@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: food
+  weight: 12
+  value: 12
+  quality: 0
+  durability: 0
+  craft: {skill: anmcft, secondary: []}
   templatePriority: 0
   packFolder: food
-sohl:
-  craft: {skill: anmcft, secondary: []}
-  system: {weightBase: 12, valueBase: 12, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 A gallon pot of honey—a winter's supply for a household or a merchant's trade good. The heavy stoneware vessel keeps the honey fresh through the year, and the vessel itself may be reused for butter, grease, or preserved fruit. Beekeepers trade entire pots to lords and monasteries as rent-payment.

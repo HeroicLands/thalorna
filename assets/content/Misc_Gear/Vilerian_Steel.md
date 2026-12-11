@@ -4,8 +4,16 @@ name: {full: Vilérian Steel, en: [Thalbezara Steel]}
 type: miscgear
 description: "The guarded steel of the Steel Guild of Thalbezara in Orzara's Outskirts, sold in bars and finished blades and known by the two marks struck into every piece."
 tags: []
-data: {kind: miscgear, icon: icon-anvilbdg, templatePriority: null, packFolder: miscgear}
-sohl: {system: {weightBase: 2, valueBase: 80, qualityBase: 0, durabilityBase: 10}}
+data:
+  kind: miscgear
+  icon: icon-anvilbdg
+  weight: 2
+  value: 80
+  quality: 0
+  durability: 10
+  templatePriority: null
+  packFolder: miscgear
+sohl: {}
 ---
 
 Vilérian Steel is made in one place: [Thalbezara]{.name data-type="place/site"}, the walled foundry-town of the [Steel Guild]{.name data-type="affiliation/guild"} in the Smoke of Orzara's [[place-outskirtsorz|Outskirts]]. The guild calls it _thalbezon_ and never uses the word of the common iron a village smith beats out. It leaves the Steel Town in two forms. Bars a forearm long go to the capital's armorers, who work them into blades and harness under their own names. Finished blades from the guild's own benches go to whoever can pay. The best go to [[affiliation-sorvan|The Imperial Guard]], to the great houses and abroad, as gifts between crowns.

@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: food
+  weight: 1
+  value: 60
+  quality: 0
+  durability: 0
+  craft: {skill: agri, secondary: []}
   templatePriority: 0
   packFolder: food
-sohl:
-  craft: {skill: agri, secondary: []}
-  system: {weightBase: 1, valueBase: 60, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 Cane sugar is a luxury crystallized from tropical plants, arriving in small quantities by way of merchant fleets. The dry white crystals dissolve in hot liquids and sweeten pastries, medicines, and preserves. In noble households, sugar appears at feasts; in poor villages, a pinch is rationed as medicine. Sugar keeps indefinitely in sealed vessels and travels well, making it a precious trade commodity across continents.

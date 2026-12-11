@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: jewelry
+  weight: 1
+  value: 3.5
+  quality: 0
+  durability: 3
+  craft: {skill: mnrl, secondary: []}
   templatePriority: 0
   packFolder: jewelry
-sohl:
-  craft: {skill: mnrl, secondary: []}
-  system: {weightBase: 1, valueBase: 3.5, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 Tin, won from streamworks and cast into ingots. Too soft to be useful alone, it is valued as the lesser part of bronze and the greater part of pewter, and is traded by weight wherever founders and pewterers work.

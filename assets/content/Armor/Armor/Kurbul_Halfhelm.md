@@ -10,14 +10,14 @@ data:
   armorType: Halfhelm
   detailMaterial: Kûrbúl
   material: Kûrbúl
+  weight: 2.7
+  value: 35
+  durability: 13
   craft: {skill: wpnc, secondary: [hide]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 2.7
-    valueBase: 35
-    durabilityBase: 13
     material: Kûrbúl
     locations:
       flexible: []

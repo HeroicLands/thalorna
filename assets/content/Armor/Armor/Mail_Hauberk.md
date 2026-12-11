@@ -10,14 +10,14 @@ data:
   armorType: Hauberk
   detailMaterial: Mail
   material: Mail
+  weight: 28.8
+  value: 960
+  durability: 13
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 28.8
-    valueBase: 960
-    durabilityBase: 13
     material: Mail
     locations:
       flexible: []

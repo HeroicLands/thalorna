@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: scribe
+  weight: 0.3
+  value: 0
+  quality: 0
+  durability: 15
   templatePriority: null
   packFolder: scribe
-sohl: {system: {weightBase: 0.3, valueBase: 0, qualityBase: 0, durabilityBase: 15}}
+sohl: {}
 ---
 
 A legionary of the [[affiliation-vylrnmltry|Vilérian Military]] who lives through his twenty years leaves the legion a citizen of the [[affiliation-vylarinmpr|Empire]], and he leaves it with a citizenship diptych: two bronze leaves the size of a man's palm, hinged with wire and closed face to face. Inside, an engraver of the legion cuts his name, his legion, the rank he held at discharge and the year of it, and the names of the officers who witnessed it. The same entry goes into the citizen roll of the [[affiliation-imperialoffices|Imperial Offices]].

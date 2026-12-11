@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: jewelry
+  weight: 1
+  value: 90
+  quality: 0
+  durability: 6
+  craft: {skill: mtlc, secondary: []}
   templatePriority: null
   packFolder: jewelry
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 1, valueBase: 90, qualityBase: 0, durabilityBase: 6}
+sohl: {}
 ---
 
 Before a war the Falcon Chief leads the falcon dancers through the plaza in copper-plated headdresses and falcon-feather cloaks, dancing the bird-man ([[affiliation-tokchiaska|The One Fire]]). The headdresses are kept in the falcon house at [[place-hayopokta|Hayo Pokta]], with a copper falcon over its door, and young men of the western towns come to learn the dance there.

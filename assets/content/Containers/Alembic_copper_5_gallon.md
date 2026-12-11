@@ -7,11 +7,14 @@ tags: []
 data:
   kind: container
   icon: sohl-none-icon-cookingpot
+  weight: 10
+  value: 180
+  quality: 0
+  durability: 4
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: containers
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 10, valueBase: 180, qualityBase: 0, durabilityBase: 4, maxCapacityBase: 40}
+sohl: {system: {maxCapacityBase: 40}}
 ---
 
 A large copper alembic, too heavy to lift onto a furnace when charged and normally built into one. A vessel this size yields perhaps a gallon of spirit from a full charge, and rather less of anything requiring care.

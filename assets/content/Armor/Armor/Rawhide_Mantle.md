@@ -10,14 +10,14 @@ data:
   armorType: Mantle
   detailMaterial: Rawhide
   material: Leather
+  weight: 3.3
+  value: 85
+  durability: 11
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 3.3
-    valueBase: 85
-    durabilityBase: 11
     material: Leather
     locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc], rigid: []}
     protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}

@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: cash
+  weight: 0.33
+  value: 100
+  quality: 0
+  durability: 3
   templatePriority: null
   packFolder: cash
-sohl: {system: {weightBase: 0.33, valueBase: 100, qualityBase: 0, durabilityBase: 3}}
+sohl: {}
 ---
 
 Merchants who cross the [[place-kervaron|Kervaron Spine]] pay the [[affiliation-aelndntrbs|Áelendan clans]] at the first camp below each pass, and what they pay is the passage-gift: a leather bag of silver coin, tied at the neck, handed over by a factor's steward to whoever of the clan meets the train. The clan's man checks its weight in his hand and does not count it. A train of twenty mules carries about a hundred Ardin for each pass, in [[miscgear-ard|Vilérian Ardin]] or anything else that is silver.

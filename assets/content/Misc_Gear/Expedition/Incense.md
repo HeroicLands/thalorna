@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: expedition
+  weight: 0.0625
+  value: 12
+  quality: 0
+  durability: 0
+  craft: {skill: pfmy, secondary: []}
   templatePriority: 0
   packFolder: expedition
-sohl:
-  craft: {skill: pfmy, secondary: []}
-  system: {weightBase: 0.0625, valueBase: 12, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 Perfumed resins—frankincense, myrrh, or costly eastern spices—ground fine and blended, then sold by the ounce. Priests burn it in temple braziers and on personal shrines; wealthy households and merchants scent their chambers, and traveling performers use it to mark holy or festive occasions.

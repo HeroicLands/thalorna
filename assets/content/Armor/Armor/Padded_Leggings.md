@@ -10,14 +10,14 @@ data:
   armorType: Leggings
   detailMaterial: Padded
   material: Padded
+  weight: 2.9
+  value: 75
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 2.9
-    valueBase: 75
-    durabilityBase: 10
     material: Padded
     locations:
       flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc, lfootloc, rfootloc]

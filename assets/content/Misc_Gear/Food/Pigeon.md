@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: food
+  weight: 1
+  value: 1.75
+  quality: 0
+  durability: 0
+  craft: {skill: srvl, secondary: []}
   templatePriority: 0
   packFolder: food
-sohl:
-  craft: {skill: srvl, secondary: []}
-  system: {weightBase: 1, valueBase: 1.75, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 Pigeon meat is mild and tender, from birds trapped in cotes or hunted from rooftops and bell-towers. The carcass is small but rich with fat; the meat serves one or two at table. Fresh pigeons are plucked and roasted; older birds are smoked or jerked into strips that harden and last through winter, though the meat becomes stringy and demands much chewing.

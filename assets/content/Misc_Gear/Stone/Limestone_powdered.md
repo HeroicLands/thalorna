@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: stone
+  weight: 1
+  value: 3
+  quality: 0
+  durability: 0
+  craft: {skill: mnrl, secondary: []}
   templatePriority: 0
   packFolder: stone
-sohl:
-  craft: {skill: mnrl, secondary: []}
-  system: {weightBase: 1, valueBase: 3, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 Limestone ground to a fine white powder, made by burning raw stone and then crushing and sifting the result. Masons use it in mortar and whitewash; tanners add it to hides to reduce grain; farmers spread it on fields to reduce soil acidity. The powder is caustic and will burn skin if wet, so it is kept in a sealed pot and handled with caution.

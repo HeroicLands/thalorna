@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-gempendant
   category: jewelry
+  weight: 0.05
+  value: 26
+  quality: 0
+  durability: 3
+  craft: {skill: jewl, secondary: []}
   templatePriority: 0
   packFolder: jewelry
-sohl:
-  craft: {skill: jewl, secondary: []}
-  system: {weightBase: 0.05, valueBase: 26, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 A pin and catch worked into a plate, worn to fasten a cloak at the shoulder. This one is silver, 0.8 ounces of it, and reckons 1 day at the bench.

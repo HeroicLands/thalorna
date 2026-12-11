@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: natural
+  weight: 0.15
+  value: 8
+  quality: 0
+  durability: 2
+  craft: {skill: wood, secondary: [wood]}
   templatePriority: 0
   packFolder: natural
-sohl:
-  craft: {skill: wood, secondary: [wood]}
-  system: {weightBase: 0.15, valueBase: 8, qualityBase: 0, durabilityBase: 2}
+sohl: {}
 ---
 
 A string of turned wooden beads, drilled, polished, and knotted onto a cord. The beads are cheap but the stringing is not quite trivial, and a well-made necklace is graded from small at the nape to large at the throat. Some are strung as ornament and some for counting — prayers, tallies, days of a journey — and the two are told apart by the wear on the beads rather than by the making.

@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: food
+  weight: 0.5
+  value: 0.75
+  quality: 0
+  durability: 0
+  craft: {skill: cook, secondary: []}
   templatePriority: 0
   packFolder: food
-sohl:
-  craft: {skill: cook, secondary: []}
-  system: {weightBase: 0.5, valueBase: 0.75, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 A hand-sized fruit pie, warm from the baker's oven or day-old and still firm, holds sweet apple or berry filling in a buttered crust. A laborer buys one for his midday meal; a child receives it as a rare treat. Bakers sell them cheap by afternoon, before they stale, or keep them wrapped for travelers.

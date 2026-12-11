@@ -10,14 +10,14 @@ data:
   armorType: Cowl
   detailMaterial: Padded
   material: Padded
+  weight: 0.5
+  value: 12
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 0.5
-    valueBase: 12
-    durabilityBase: 10
     material: Padded
     locations: {flexible: [skullloc, neckloc], rigid: []}
     protectionBase: {blunt: 2, edged: 2, piercing: 1, fire: 2}

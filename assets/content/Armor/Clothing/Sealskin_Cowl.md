@@ -10,14 +10,14 @@ data:
   armorType: Cowl
   detailMaterial: Sealskin
   material: Leather
+  weight: 1.1
+  value: 75
+  durability: 11
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 1.1
-    valueBase: 75
-    durabilityBase: 11
     material: Leather
     locations: {flexible: [skullloc, neckloc], rigid: []}
     protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}

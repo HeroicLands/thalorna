@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: tack
+  weight: 7
+  value: 18
+  quality: 0
+  durability: 8
+  craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: tack
-sohl:
-  craft: {skill: hide, secondary: []}
-  system: {weightBase: 7, valueBase: 18, qualityBase: 0, durabilityBase: 8}
+sohl: {}
 ---
 
 A stout arrangement of leather bands, rope, and iron fixtures built to withstand the tremendous force of oxen pulling stone, timber, or fully laden carts. Unlike horse harness, ox harness employs a yoke or breast collar sized for the beast's bulk and strength; the traces are double-thick leather, often tarred for durability. Carters, masons, and quarrymen depend on ox harness to move the dead weight that horses cannot budge.

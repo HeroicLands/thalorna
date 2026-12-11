@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: natural
+  weight: 1.2
+  value: 20
+  quality: 0
+  durability: 5
+  craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: natural
-sohl:
-  craft: {skill: hide, secondary: []}
-  system: {weightBase: 1.2, valueBase: 20, qualityBase: 0, durabilityBase: 5}
+sohl: {}
 ---
 
 Finished leather—vegetable-tanned and dressed, sold by the square yard to tailors and leatherworkers. The tanner's craft yields a range of thicknesses and finishes; cordwainers, saddlers, and armor-liners each select stock suited to their trade. Quality varies with the source hide.

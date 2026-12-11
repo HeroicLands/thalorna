@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: expedition
+  weight: 0.0625
+  value: 10
+  quality: 0
+  durability: 0
+  craft: {skill: mnrl, secondary: []}
   templatePriority: 0
   packFolder: expedition
-sohl:
-  craft: {skill: mnrl, secondary: []}
-  system: {weightBase: 0.0625, valueBase: 10, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 A fine mineral powder, soft and absorbent, ground from talc stone quarried in mountain seams. Travelers and soldiers keep a pouch for drying sweat, preventing chafing, and tending minor skin complaints; physicians use it to dust wounds and reduce weeping.

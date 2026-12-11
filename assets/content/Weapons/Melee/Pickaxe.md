@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-mining
   category: axe
+  weight: 7
+  value: 18
+  durability: 9
+  craft: {skill: mtlc, secondary: [wood]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: mtlc, secondary: [wood]}
   weaponType: Axe
   system:
-    weightBase: 7
-    valueBase: 18
-    durabilityBase: 9
     heftBase: 18
     strikeModes:
       - shortcode: impale

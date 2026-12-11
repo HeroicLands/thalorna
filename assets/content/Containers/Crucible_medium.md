@@ -7,16 +7,14 @@ tags: []
 data:
   kind: container
   icon: sohl-none-icon-cookingpot
+  weight: 0.8
+  value: 18
+  quality: 0
+  durability: 3
+  craft: {skill: cmcs, secondary: []}
   templatePriority: 0
   packFolder: containers
-sohl:
-  craft: {skill: cmcs, secondary: []}
-  system:
-    weightBase: 0.8
-    valueBase: 18
-    qualityBase: 0
-    durabilityBase: 3
-    maxCapacityBase: 0.125
+sohl: {system: {maxCapacityBase: 0.125}}
 ---
 
 A crucible of moderate size, flat-bottomed so it can be set into or lifted out of a furnace with tongs. Bought by the dozen where the work is routine, since a good proportion of them do not survive it.

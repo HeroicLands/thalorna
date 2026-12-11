@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: natural
+  weight: 1.5
+  value: 4
+  quality: 0
+  durability: 3
+  craft: {skill: anmcft, secondary: []}
   templatePriority: 0
   packFolder: natural
-sohl:
-  craft: {skill: anmcft, secondary: []}
-  system: {weightBase: 1.5, valueBase: 4, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 A mature sheep hide—lighter than cattle but sturdier than lamb—salted and dried for the tanner. Leatherworkers process sheepskin into soft suede for jerkins and work gloves, or vegetable-tanned leather for bookbinding. Shepherds and wool merchants trade hides seasonally in large volumes.

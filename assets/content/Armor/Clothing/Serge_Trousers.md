@@ -10,14 +10,14 @@ data:
   armorType: Trousers
   detailMaterial: Serge
   material: Cloth
+  weight: 1
+  value: 25
+  durability: 7
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 1
-    valueBase: 25
-    durabilityBase: 7
     material: Cloth
     locations:
       flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]

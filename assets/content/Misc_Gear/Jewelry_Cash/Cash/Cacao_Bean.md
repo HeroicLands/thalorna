@@ -4,8 +4,17 @@ name: {full: Cacao Bean, kiichek: ["Ch'ishel"]}
 type: miscgear
 description: "A dried cacao bean; the small money of the Kì'ìch'chik markets, counted by the twenty, forty to the Ardin."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: icon-coinsbdg, category: cash, templatePriority: 0, packFolder: cash}
-sohl: {system: {weightBase: 0.002, valueBase: 0.025, qualityBase: 0, durabilityBase: 1}}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: cash
+  weight: 0.002
+  value: 0.025
+  quality: 0
+  durability: 1
+  templatePriority: 0
+  packFolder: cash
+sohl: {}
 ---
 
 A dried bean of the cacao tree, the small money of every heartland market ([[lore-cacaojadecrncy|Cacao and Jade]]). Beans are counted by the twenty: twenty twenties fill a cloth bag, and twenty bags fill a sack of eight thousand. The large beans of [[place-xelemrgn|Shelem]] fetch the most.

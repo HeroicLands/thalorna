@@ -5,15 +5,16 @@ type: concoctiongear
 subType: exotic
 description: "Jewel-toned amber aromatic; enhances social appeal and persuasion."
 tags: [strong-elixir]
-data: {kind: potion, icon: icon-potion, templatePriority: null, packFolder: strong}
-sohl:
-  system:
-    weightBase: 0.25
-    valueBase: 48
-    qualityBase: 0
-    durabilityBase: 5
-    potency: "strong"
-    strength: 0
+data:
+  kind: potion
+  icon: icon-potion
+  weight: 0.25
+  value: 48
+  quality: 0
+  durability: 5
+  templatePriority: null
+  packFolder: strong
+sohl: {system: {potency: "strong", strength: 0}}
 
 # hmk:
 #   name: "Potion, Aromatic, Strong"

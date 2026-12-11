@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: jewelry
+  weight: 1
+  value: 20
+  quality: 0
+  durability: 3
+  craft: {skill: mnrl, secondary: []}
   templatePriority: 0
   packFolder: jewelry
-sohl:
-  craft: {skill: mnrl, secondary: []}
-  system: {weightBase: 1, valueBase: 20, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 Steel of Khazárian make, won by a crucible process the smiths of that people do not share. It is uniform where

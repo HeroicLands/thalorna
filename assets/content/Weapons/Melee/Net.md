@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-fishingnet
   category: net
+  weight: 4
+  value: 50
+  durability: 9
+  craft: {skill: txtl, secondary: [mtlc]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: txtl, secondary: [mtlc]}
   weaponType: Flail
   system:
-    weightBase: 4
-    valueBase: 50
-    durabilityBase: 9
     heftBase: 12
     strikeModes:
       - shortcode: envelop

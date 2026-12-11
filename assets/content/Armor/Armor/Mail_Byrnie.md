@@ -10,14 +10,14 @@ data:
   armorType: Byrnie
   detailMaterial: Mail
   material: Mail
+  weight: 14.9
+  value: 495
+  durability: 13
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 14.9
-    valueBase: 495
-    durabilityBase: 13
     material: Mail
     locations: {flexible: [], rigid: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc]}
     protectionBase: {blunt: 2, edged: 8, piercing: 7, fire: 3}

@@ -7,10 +7,13 @@ tags: []
 data:
   kind: miscgear
   icon: sohl-none-icon-crystalgrowth
+  weight: 1
+  value: 0
+  durability: 10
   templatePriority: null
   unique: true
   packFolder: elavendre
-sohl: {system: {weightBase: 1, valueBase: 0, durabilityBase: 10}}
+sohl: {}
 ---
 
 ## Overview {#overview}

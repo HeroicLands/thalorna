@@ -4,10 +4,17 @@ name: {full: "Satchel, waxed canvas, med"}
 type: containergear
 description: "Moderate waxed canvas shoulder bag; sheds rain."
 tags: []
-data: {kind: container, icon: sohl-none-icon-knapsack, templatePriority: 0, packFolder: containers}
-sohl:
+data:
+  kind: container
+  icon: sohl-none-icon-knapsack
+  weight: 0.85
+  value: 3
+  quality: 0
+  durability: 8
   craft: {skill: txtl, secondary: []}
-  system: {weightBase: 0.85, valueBase: 3, qualityBase: 0, durabilityBase: 8, maxCapacityBase: 15}
+  templatePriority: 0
+  packFolder: containers
+sohl: {system: {maxCapacityBase: 15}}
 ---
 
 A moderate shoulder bag of wax-proofed canvas, favoured by those who travel in foul weather and would rather their bread arrived dry. The wax stiffens the cloth and must be renewed every year or two as it wears out of the weave.

@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-fallingboulder
   category: siege
+  weight: 2000
+  value: 2000
+  durability: 15
+  craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: wood, secondary: []}
   weaponType: Siege
   system:
-    weightBase: 2000
-    valueBase: 2000
-    durabilityBase: 15
     heftBase: 0
     strikeModes:
       - shortcode: shoot

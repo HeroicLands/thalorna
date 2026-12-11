@@ -8,10 +8,14 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: scribe
+  weight: 0.4
+  value: 0
+  quality: 0
+  durability: 3
   templatePriority: null
   packFolder: scribe
   unique: true
-sohl: {system: {weightBase: 0.4, valueBase: 0, qualityBase: 0, durabilityBase: 3}}
+sohl: {}
 ---
 
 ## Overview {#overview}

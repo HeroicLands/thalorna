@@ -8,14 +8,14 @@ data:
   kind: weapon
   icon: sohl-none-icon-longbow
   category: bow
+  weight: 2
+  value: 390
+  durability: 11
   templatePriority: null
   packFolder: weapons
 sohl:
   weaponType: Bow
   system:
-    weightBase: 2
-    valueBase: 390
-    durabilityBase: 11
     heftBase: 10
     strikeModes:
       crush:

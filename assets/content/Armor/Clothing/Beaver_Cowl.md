@@ -10,14 +10,14 @@ data:
   armorType: Cowl
   detailMaterial: Beaver
   material: Leather
+  weight: 0.7
+  value: 75
+  durability: 9
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 0.7
-    valueBase: 75
-    durabilityBase: 9
     material: Leather
     locations: {flexible: [skullloc, neckloc], rigid: []}
     protectionBase: {blunt: 1, edged: 1, piercing: 1, fire: 1}

@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: religious
+  weight: 0.1
+  value: 150
+  quality: 0
+  durability: 3
+  craft: {skill: jewl, secondary: [mtlc]}
   templatePriority: 0
   packFolder: religious
-sohl:
-  craft: {skill: jewl, secondary: [mtlc]}
-  system: {weightBase: 0.1, valueBase: 150, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 The sign of a god worked in silver by a jeweller, an ounce and a half of it, chased and finished to be seen at a distance across a hall. This is not the pilgrim's token but the badge of someone who speaks for the temple: an ordained cleric, a lay officer of standing, or a wealthy patron who has endowed something worth remembering. Silver is kept bright as a matter of observance, and a tarnished symbol on a cleric is read as a statement about the cleric.

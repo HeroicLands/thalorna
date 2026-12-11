@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: expedition
+  weight: 0.0625
+  value: 12
+  quality: 0
+  durability: 0
+  craft: {skill: pfmy, secondary: []}
   templatePriority: 0
   packFolder: expedition
-sohl:
-  craft: {skill: pfmy, secondary: []}
-  system: {weightBase: 0.0625, valueBase: 12, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 A coarse scent of common herbs steeped in weak spirit, sold by the ounce in a plain vial. It smells strongly and briefly, covering rather than complementing, and everyone within arm's reach knows what it cost. Servants going to a fair buy it; so do people who must sit close to others and know it.

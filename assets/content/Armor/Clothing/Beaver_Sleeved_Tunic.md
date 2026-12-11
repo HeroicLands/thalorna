@@ -10,14 +10,14 @@ data:
   armorType: Sleeved Tunic
   detailMaterial: Beaver
   material: Leather
+  weight: 6.1
+  value: 600
+  durability: 9
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 6.1
-    valueBase: 600
-    durabilityBase: 9
     material: Leather
     locations:
       flexible:

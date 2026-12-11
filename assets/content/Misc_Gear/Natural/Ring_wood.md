@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: natural
+  weight: 0.02
+  value: 2
+  quality: 0
+  durability: 2
+  craft: {skill: wood, secondary: [wood]}
   templatePriority: 0
   packFolder: natural
-sohl:
-  craft: {skill: wood, secondary: [wood]}
-  system: {weightBase: 0.02, valueBase: 2, qualityBase: 0, durabilityBase: 2}
+sohl: {}
 ---
 
 A ring turned on a small lathe or whittled and rubbed smooth from a close-grained wood — box, yew, or fruitwood. It costs almost nothing but the labour, which is why it is given as a token rather than sold as a valuable: a pledge between people with no silver between them. Wood swells in wet and splits in a hard knock, and a ring worn for years darkens with the oils of the hand.

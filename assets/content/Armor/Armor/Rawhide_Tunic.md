@@ -10,14 +10,14 @@ data:
   armorType: Tunic
   detailMaterial: Rawhide
   material: Leather
+  weight: 7.1
+  value: 180
+  durability: 11
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 7.1
-    valueBase: 180
-    durabilityBase: 11
     material: Leather
     locations:
       flexible:

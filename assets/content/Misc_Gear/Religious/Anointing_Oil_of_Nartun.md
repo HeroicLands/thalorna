@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-potion
   category: religious
+  weight: 0.2
+  value: 0
+  quality: 0
+  durability: 2
   templatePriority: null
   packFolder: religious
-sohl: {system: {weightBase: 0.2, valueBase: 0, qualityBase: 0, durabilityBase: 2}}
+sohl: {}
 ---
 
 A man of the royal house of the [[affiliation-hlykngdmnrtm|Holy Kingdom of Nartun]] is of the blood by birth, and he is king only once the oil has touched him. The Holy Mother pours it on his forehead in the Mother's Hall of [[place-nartum|Nartun]], before the assembled high priests, and the crown goes on his head after it. The oil leaves a pale, shiny patch on the skin that never quite tans again, and [[being-klvrsdrns|Kelvaras Daronis]], the present king, wears his under the crown.

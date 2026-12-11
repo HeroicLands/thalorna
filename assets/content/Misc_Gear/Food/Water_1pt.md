@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-roundpotion
   category: food
+  weight: 1
+  value: 0
+  quality: 0
+  durability: 0
+  craft: {skill: srvl, secondary: []}
   templatePriority: 0
   packFolder: food
-sohl:
-  craft: {skill: srvl, secondary: []}
-  system: {weightBase: 1, valueBase: 0, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 
 # hmk:
 #   name: "Water, 1pt."

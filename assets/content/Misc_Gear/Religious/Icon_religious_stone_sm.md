@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-prayer
   category: religious
+  weight: 1.5
+  value: 6
+  quality: 0
+  durability: 5
+  craft: {skill: srvl, secondary: []}
   templatePriority: 0
   packFolder: religious
-sohl:
-  craft: {skill: srvl, secondary: []}
-  system: {weightBase: 1.5, valueBase: 6, qualityBase: 0, durabilityBase: 5}
+sohl: {}
 ---
 
 A small devotional figure cut from soapstone, alabaster or a soft limestone, worked with rasp and file rather than thrown and fired. It costs more than the clay sort and weighs half again as much, but it will not shatter when a pack is dropped, and it takes a finer face. Pilgrims returning from a far shrine often carry one.

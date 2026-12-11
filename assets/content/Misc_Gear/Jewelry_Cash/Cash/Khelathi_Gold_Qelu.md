@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: cash
+  weight: 0.005
+  value: 20
+  quality: 0
+  durability: 3
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: regkhposs
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.005, valueBase: 20, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 A gold piece at one qelu—a tenth of a gezan—sealed and marked as the larger pieces are, and worth a silver gezan. The formal registers call the unit a qezelet; ordinary speech calls it a qelu, and the two mean the same mass.

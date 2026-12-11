@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: food
+  weight: 2
+  value: 2
+  quality: 0
+  durability: 0
+  craft: {skill: anmcft, secondary: []}
   templatePriority: 0
   packFolder: food
-sohl:
-  craft: {skill: anmcft, secondary: []}
-  system: {weightBase: 2, valueBase: 2, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 Golden honey sealed in a glazed clay jar, rendered by beekeepers from wild hives or managed apiaries. A pint of honey sweetens porridge, mead, and wounds alike; it keeps for years in a cool place. The jar itself may crack if frozen and must be resealed with wax to prevent spoilage.

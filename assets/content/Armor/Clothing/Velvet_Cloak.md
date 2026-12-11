@@ -10,14 +10,14 @@ data:
   armorType: Cloak
   detailMaterial: Velvet
   material: Cloth
+  weight: 1.7
+  value: 125
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 1.7
-    valueBase: 125
-    durabilityBase: 10
     material: Cloth
     locations:
       flexible:

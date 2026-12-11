@@ -10,14 +10,14 @@ data:
   armorType: Tunic
   detailMaterial: Canvas
   material: Cloth
+  weight: 2.9
+  value: 41
+  durability: 11
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 2.9
-    valueBase: 41
-    durabilityBase: 11
     material: Cloth
     locations:
       flexible:

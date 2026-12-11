@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-halberd
   category: polearm
+  weight: 7
+  value: 45
+  durability: 9
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   weaponType: Polearm
   system:
-    weightBase: 7
-    valueBase: 45
-    durabilityBase: 9
     heftBase: 18
     strikeModes:
       - shortcode: impale

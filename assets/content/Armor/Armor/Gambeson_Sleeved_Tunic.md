@@ -10,14 +10,14 @@ data:
   armorType: Sleeved Tunic
   detailMaterial: Gambeson
   material: Gambeson
+  weight: 14.6
+  value: 420
+  durability: 11
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 14.6
-    valueBase: 420
-    durabilityBase: 11
     material: Gambeson
     locations:
       flexible: [neckloc, lshldloc, rshldloc, lupaloc, rupaloc, lelbloc, relbloc, lfraloc, rfraloc]

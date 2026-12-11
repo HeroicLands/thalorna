@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: religious
+  weight: 0.004
+  value: 0
+  quality: 0
+  durability: 3
+  craft: {skill: mtlc, secondary: []}
   templatePriority: null
   packFolder: religious
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.004, valueBase: 0, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 Struck with no mark of any mint, the coin of passage is placed in the hand of the dead as the pyre is lit, and it is not spent by [[lore-kalavratadty|Kalavrata]] or paid to any toll. Its theology is exact on the point: the coin reminds every mourner present that a soul stands at the threshold with only what it has made of its life, and nothing bought or bribed carries further than that.

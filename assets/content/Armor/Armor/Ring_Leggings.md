@@ -10,14 +10,14 @@ data:
   armorType: Leggings
   detailMaterial: Ring
   material: Ring
+  weight: 19.4
+  value: 490
+  durability: 13
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 19.4
-    valueBase: 490
-    durabilityBase: 13
     material: Ring
     locations:
       flexible: []

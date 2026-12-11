@@ -10,14 +10,14 @@ data:
   armorType: Coat
   detailMaterial: Padded
   material: Padded
+  weight: 5.1
+  value: 130
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 5.1
-    valueBase: 130
-    durabilityBase: 10
     material: Padded
     locations:
       flexible:

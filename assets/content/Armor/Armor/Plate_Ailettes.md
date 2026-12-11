@@ -10,14 +10,14 @@ data:
   armorType: Ailettes
   detailMaterial: Plate
   material: Plate
+  weight: 1.1
+  value: 60
+  durability: 14
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 1.1
-    valueBase: 60
-    durabilityBase: 14
     material: Plate
     locations: {flexible: [], rigid: [lshldloc, rshldloc]}
     protectionBase: {blunt: 6, edged: 11, piercing: 9, fire: 5}

@@ -10,14 +10,14 @@ data:
   armorType: Vest
   detailMaterial: Linen
   material: Cloth
+  weight: 0.3
+  value: 12
+  durability: 5
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 0.3
-    valueBase: 12
-    durabilityBase: 5
     material: Cloth
     locations: {flexible: [thrxloc, abdmnloc], rigid: []}
     protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}

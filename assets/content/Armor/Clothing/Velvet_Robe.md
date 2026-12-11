@@ -10,14 +10,14 @@ data:
   armorType: Robe
   detailMaterial: Velvet
   material: Cloth
+  weight: 4
+  value: 280
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 4
-    valueBase: 280
-    durabilityBase: 10
     material: Cloth
     locations:
       flexible:

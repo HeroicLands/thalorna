@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: scribe
+  weight: 0.3
+  value: 0
+  quality: 0
+  durability: 5
   templatePriority: null
   packFolder: scribe
-sohl: {system: {weightBase: 0.3, valueBase: 0, qualityBase: 0, durabilityBase: 5}}
+sohl: {}
 ---
 
 The caravan peoples who land at [[place-qudumel2|Kudumel]] do not deal with guild paper, and the guilds' enforcers are not welcome in the city. A caravan master who takes the [[affiliation-balinuni|Balinuni]]'s silver for a venture takes it on a credit-tally: a stick of olive wood a forearm long, notched by a Balinuni clerk at the desks of the [[place-caravangate|Caravan Gate]] with one cut for each measure of silver advanced, and split down its length so that each half carries every notch. The clerk keeps one half on the house's racks. The caravan master carries the other on the road, usually tied inside his saddlebag.

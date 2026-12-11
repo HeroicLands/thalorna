@@ -7,10 +7,13 @@ tags: [artifact]
 data:
   kind: miscgear
   icon: sohl-none-icon-soundwaves
+  weight: 2
+  value: 0
+  durability: 20
   templatePriority: null
   packFolder: settinglore
   unique: true
-sohl: {system: {weightBase: 2, valueBase: 0, durabilityBase: 20}}
+sohl: {}
 ---
 
 The Second Voice is the most dangerous object known to have existed on [[place-worldthlrn|Thalorna]]. It has been missing

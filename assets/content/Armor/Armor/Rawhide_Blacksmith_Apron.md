@@ -10,14 +10,14 @@ data:
   armorType: Blacksmith Apron
   detailMaterial: Rawhide
   material: Leather
+  weight: 7.6
+  value: 195
+  durability: 11
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 7.6
-    valueBase: 195
-    durabilityBase: 11
     material: Leather
     locations: {flexible: [thrxloc, abdmnloc, plvisloc, lthghloc, rthghloc], rigid: []}
     protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}

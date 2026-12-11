@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: scribe
+  weight: 0.3
+  value: 1
+  quality: 0
+  durability: 3
   templatePriority: null
   packFolder: scribe
-sohl: {system: {weightBase: 0.3, valueBase: 1, qualityBase: 0, durabilityBase: 3}}
+sohl: {}
 ---
 
 At each of the four [Seasonal Recitations]{.name data-type="lore/custom"} the custodians assigned to a work gather, re-speak its full procedure before witnesses, and set the archive's marks for it down again on fresh sheets of palm-leaf, one mark for each part of the recitation in the order they have just spoken it. These are the procedure sheets. They carry marks and no words: each mark is a sign of meaning that calls up its part of the recitation for a keeper who knows it, as the marks of the archive's slabs do, and to anyone else a sheet is a row of marks and nothing more.

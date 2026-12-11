@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: religious
+  weight: 0.5
+  value: 30
+  quality: 0
+  durability: 20
   templatePriority: null
   packFolder: religious
-sohl: {system: {weightBase: 0.5, valueBase: 30, qualityBase: 0, durabilityBase: 20}}
+sohl: {}
 ---
 
 A Cold Stone is a dead held stone (_kaan-sul_): a piece of [[lore-itharisul|ithasul]] the size of a fist, bone-white and hard, with none of the gray of a living work and none of its give. It stays cold in the hand however long it is held. The stalls of the foreign quarter at [[place-ilovanu|Ilovanu]] sell them as curiosities, a lump of white stone with the story of a work that failed.

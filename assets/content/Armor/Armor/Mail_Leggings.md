@@ -10,14 +10,14 @@ data:
   armorType: Leggings
   detailMaterial: Mail
   material: Mail
+  weight: 16.2
+  value: 540
+  durability: 13
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 16.2
-    valueBase: 540
-    durabilityBase: 13
     material: Mail
     locations:
       flexible: []

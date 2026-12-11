@@ -10,14 +10,14 @@ data:
   armorType: Skirt
   detailMaterial: Rawhide
   material: Leather
+  weight: 6.2
+  value: 160
+  durability: 11
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 6.2
-    valueBase: 160
-    durabilityBase: 11
     material: Leather
     locations:
       flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]

@@ -10,14 +10,14 @@ data:
   armorType: Cap
   detailMaterial: Serge
   material: Cloth
+  weight: 0.1
+  value: 2
+  durability: 7
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 0.1
-    valueBase: 2
-    durabilityBase: 7
     material: Cloth
     locations: {flexible: [skullloc], rigid: []}
     protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}

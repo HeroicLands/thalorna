@@ -10,14 +10,14 @@ data:
   armorType: Greaves
   detailMaterial: Plate
   material: Plate
+  weight: 4.6
+  value: 240
+  durability: 14
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 4.6
-    valueBase: 240
-    durabilityBase: 14
     material: Plate
     locations: {flexible: [], rigid: [lcalfloc, rcalfloc]}
     protectionBase: {blunt: 6, edged: 11, piercing: 9, fire: 5}

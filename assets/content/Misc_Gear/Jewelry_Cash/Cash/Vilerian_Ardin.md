@@ -4,10 +4,18 @@ name: {full: Vilérian Ardin, en: [Ardini]}
 type: miscgear
 description: "Imperial silver coin; the standard unit of account for ordinary commerce."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: icon-coinsbdg, category: cash, templatePriority: 0, packFolder: cash}
-sohl:
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: cash
+  weight: 0.0033
+  value: 1
+  quality: 0
+  durability: 3
   craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.0033, valueBase: 1, qualityBase: 0, durabilityBase: 3}
+  templatePriority: 0
+  packFolder: cash
+sohl: {}
 ---
 
 The workhorse of imperial commerce, struck at [[place-orzara|Orzara]] and at the provincial mints under [[affiliation-tarmex|Tarmeks standards]]. The obverse bears the imperial eagle and cypher, the reverse the value mark and the issuing mint's stamp, and the reverse face carries the eight-segment pattern along which the coin is cut for change.

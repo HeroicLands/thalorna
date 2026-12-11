@@ -10,14 +10,14 @@ data:
   armorType: Byrnie
   detailMaterial: Ring
   material: Ring
+  weight: 17.8
+  value: 450
+  durability: 13
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 17.8
-    valueBase: 450
-    durabilityBase: 13
     material: Ring
     locations: {flexible: [], rigid: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc]}
     protectionBase: {blunt: 3, edged: 7, piercing: 5, fire: 4}

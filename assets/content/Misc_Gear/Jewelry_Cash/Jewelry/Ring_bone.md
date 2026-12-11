@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-gempendant
   category: jewelry
+  weight: 0.03
+  value: 6
+  quality: 0
+  durability: 3
+  craft: {skill: jewl, secondary: []}
   templatePriority: 0
   packFolder: jewelry
-sohl:
-  craft: {skill: jewl, secondary: []}
-  system: {weightBase: 0.03, valueBase: 6, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 A band for the finger, plain or chased. This one is carved bone, 0.48 ounces of it, and reckons 1 day at the bench.

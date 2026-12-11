@@ -10,14 +10,14 @@ data:
   armorType: Leggings
   detailMaterial: Homespun
   material: Cloth
+  weight: 0.5
+  value: 11
+  durability: 5
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 0.5
-    valueBase: 11
-    durabilityBase: 5
     material: Cloth
     locations:
       flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc, lfootloc, rfootloc]

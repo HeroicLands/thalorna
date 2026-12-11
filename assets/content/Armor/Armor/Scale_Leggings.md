@@ -10,14 +10,14 @@ data:
   armorType: Leggings
   detailMaterial: Scale
   material: Scale
+  weight: 19.8
+  value: 360
+  durability: 14
   craft: {skill: wpnc, secondary: [hide, mtlc]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 19.8
-    valueBase: 360
-    durabilityBase: 14
     material: Scale
     locations:
       flexible: []

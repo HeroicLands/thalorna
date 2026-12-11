@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: jewelry
+  weight: 0.03
+  value: 6
+  quality: 0
+  durability: 3
+  craft: {skill: jewl, secondary: [mtlc]}
   templatePriority: 0
   packFolder: jewelry
-sohl:
-  craft: {skill: jewl, secondary: [mtlc]}
-  system: {weightBase: 0.03, valueBase: 6, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 A copper band, the cheapest metal ring a pedlar carries and the one sold by the tray at fairs and festivals. Copper is soft and works easily, so a village smith can turn out a dozen in an afternoon, but it greens with wear and leaves a stain on the finger beneath. Some hold that the stain draws off aches from the joints, and old folk wear one on that account.

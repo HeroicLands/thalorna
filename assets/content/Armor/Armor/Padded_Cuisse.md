@@ -10,14 +10,14 @@ data:
   armorType: Cuisse
   detailMaterial: Padded
   material: Padded
+  weight: 1.4
+  value: 35
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 1.4
-    valueBase: 35
-    durabilityBase: 10
     material: Padded
     locations: {flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc], rigid: []}
     protectionBase: {blunt: 2, edged: 2, piercing: 1, fire: 2}

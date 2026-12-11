@@ -10,14 +10,14 @@ data:
   armorType: Cloak
   detailMaterial: Sealskin
   material: Leather
+  weight: 6.1
+  value: 415
+  durability: 11
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 6.1
-    valueBase: 415
-    durabilityBase: 11
     material: Leather
     locations:
       flexible:

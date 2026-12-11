@@ -10,14 +10,14 @@ data:
   armorType: Loincloth
   detailMaterial: Cloth
   material: Cloth
+  weight: 0.5
+  value: 10
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 0.5
-    valueBase: 10
-    durabilityBase: 10
     material: Cloth
     locations: {flexible: [plvisloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: food
+  weight: 1
+  value: 0.5
+  quality: 0
+  durability: 0
+  craft: {skill: mill, secondary: []}
   templatePriority: 0
   packFolder: food
-sohl:
-  craft: {skill: mill, secondary: []}
-  system: {weightBase: 1, valueBase: 0.5, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 Scones are baked rounds of wheat flour, butter, and cream, lightly sweetened with honey and sometimes studded with dried fruit. A dozen scones fit in a small cloth sack and keep several days before hardening. Wealthy folk eat them warm with jam at breakfast; travelers crumble them into tea for softening. Bakers sell them by the dozen at market, favoring the affluent.

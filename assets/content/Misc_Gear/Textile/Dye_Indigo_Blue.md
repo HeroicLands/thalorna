@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-roundpotion
   category: dye
+  weight: 0.0625
+  value: 54
+  quality: 0
+  durability: 1
+  craft: {skill: herb, secondary: []}
   templatePriority: 0
   packFolder: textile
-sohl:
-  craft: {skill: herb, secondary: []}
-  system: {weightBase: 0.0625, valueBase: 54, qualityBase: 0, durabilityBase: 1}
+sohl: {}
 ---
 
 A precious powder of indigo fermented from West or Far Eastern plants, reduced and mordanted to a rich blue that rivals woad in depth but surpasses it in permanence. Indigo requires careful handling—it is set in a vat of urine and wood ash, then the cloth is oxidized in air to fix the color. A small pot serves many dyeing days and is prized by wealthy merchants and court dyers.

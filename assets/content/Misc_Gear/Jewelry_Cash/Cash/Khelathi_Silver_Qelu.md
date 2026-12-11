@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: cash
+  weight: 0.005
+  value: 2
+  quality: 0
+  durability: 3
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: regkhposs
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.005, valueBase: 2, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 A silver piece at one qelu. This is the denomination wages are reckoned in and the one a working household sees most often in a good week—a day's skilled labor, a day's travel rations, a night at a common inn.

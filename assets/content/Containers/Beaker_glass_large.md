@@ -4,10 +4,17 @@ name: {full: "Beaker, glass, large"}
 type: containergear
 description: "Large open glass beaker."
 tags: []
-data: {kind: container, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: containers}
-sohl:
+data:
+  kind: container
+  icon: sohl-none-icon-swapbag
+  weight: 0.7
+  value: 3
+  quality: 0
+  durability: 2
   craft: {skill: glas, secondary: []}
-  system: {weightBase: 0.7, valueBase: 3, qualityBase: 0, durabilityBase: 2, maxCapacityBase: 2}
+  templatePriority: 0
+  packFolder: containers
+sohl: {system: {maxCapacityBase: 2}}
 ---
 
 A larger open beaker of the same plain make. Glass this size is thick-walled and slightly green, and will crack without warning if taken from a furnace to a cold bench too quickly.

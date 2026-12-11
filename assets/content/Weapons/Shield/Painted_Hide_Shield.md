@@ -8,14 +8,14 @@ data:
   kind: weapon
   icon: icon-roundshield
   category: shield
+  weight: 3
+  value: 20
+  durability: 8
   templatePriority: null
   packFolder: weapons
 sohl:
   weaponType: Shield
   system:
-    weightBase: 3
-    valueBase: 20
-    durabilityBase: 8
     heftBase: 8
     strikeModes:
       bash:

@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-clawhammer
   category: axe
+  weight: 6
+  value: 25
+  durability: 10
+  craft: {skill: mtlc, secondary: [wood]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: mtlc, secondary: [wood]}
   weaponType: Club
   system:
-    weightBase: 6
-    valueBase: 25
-    durabilityBase: 10
     heftBase: 18
     strikeModes:
       - shortcode: crush

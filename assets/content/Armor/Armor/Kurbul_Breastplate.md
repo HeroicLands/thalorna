@@ -10,14 +10,14 @@ data:
   armorType: Breastplate
   detailMaterial: Kûrbúl
   material: Kûrbúl
+  weight: 4.6
+  value: 60
+  durability: 13
   craft: {skill: wpnc, secondary: [hide]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 4.6
-    valueBase: 60
-    durabilityBase: 13
     material: Kûrbúl
     locations:
       flexible: []

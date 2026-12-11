@@ -5,15 +5,16 @@ type: concoctiongear
 subType: exotic
 description: "Blackened tar-like liquid; deadly poison causing swift incapacitation."
 tags: [great-elixir]
-data: {kind: potion, icon: icon-potion, templatePriority: null, packFolder: great}
-sohl:
-  system:
-    weightBase: 0.25
-    valueBase: 480
-    qualityBase: 0
-    durabilityBase: 5
-    potency: "great"
-    strength: 0
+data:
+  kind: potion
+  icon: icon-potion
+  weight: 0.25
+  value: 480
+  quality: 0
+  durability: 5
+  templatePriority: null
+  packFolder: great
+sohl: {system: {potency: "great", strength: 0}}
 
 # hmk:
 #   name: "Potion, Poison, Great"

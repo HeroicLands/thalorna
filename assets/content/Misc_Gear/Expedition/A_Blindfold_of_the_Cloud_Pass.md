@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: expedition
+  weight: 0.1
+  value: 0
+  quality: 0
+  durability: 4
   templatePriority: null
   packFolder: expedition
-sohl: {system: {weightBase: 0.1, valueBase: 0, qualityBase: 0, durabilityBase: 4}}
+sohl: {}
 ---
 
 The blindfold used at [[place-klhrcldpss|the Cloud Pass]] is a band woven in the village of [[place-avoluthei|Avoluthei]], close enough in the weave that no light passes through it. [[affiliation-lineageavoluthei|The lineage Avoluthei]] binds it over an admitted outsider's eyes at the foot of the outer face.

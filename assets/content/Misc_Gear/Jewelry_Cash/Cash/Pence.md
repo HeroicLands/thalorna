@@ -4,10 +4,18 @@ name: {full: Pence}
 type: miscgear
 description: "Alloyed silver coin, everyday currency of trade; worth its face, not its metal."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: coinsbdg, category: cash, templatePriority: 0, packFolder: cash}
-sohl:
+data:
+  kind: miscgear
+  icon: coinsbdg
+  category: cash
+  weight: 0.0033
+  value: 1
+  quality: 0
+  durability: 3
   craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.0033, valueBase: 1, qualityBase: 0, durabilityBase: 3}
+  templatePriority: 0
+  packFolder: cash
+sohl: {}
 ---
 
 A silver coin stamped with the royal mark, the everyday currency of trade in markets and taverns. Smaller than the gold crown but more durable, the pence serves the merchant, farmer, and laborer equally.

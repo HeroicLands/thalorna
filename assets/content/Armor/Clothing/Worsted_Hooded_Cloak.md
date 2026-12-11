@@ -10,14 +10,14 @@ data:
   armorType: Cloak
   detailMaterial: Worsted
   material: Cloth
+  weight: 1.6
+  value: 100
+  durability: 9
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 1.6
-    valueBase: 100
-    durabilityBase: 9
     material: Cloth
     locations:
       flexible:

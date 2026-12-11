@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: religious
+  weight: 0.3
+  value: 400
+  quality: 0
+  durability: 20
   templatePriority: null
   packFolder: religious
-sohl: {system: {weightBase: 0.3, valueBase: 400, qualityBase: 0, durabilityBase: 20}}
+sohl: {}
 ---
 
 The Storm's Eye is a jade disk the size of a palm with the serpent's eye cut through it. The serpent-keepers' branch keeps it in a box with its sealed codices, and at each turning of the moon the sealed codices are inspected before witnesses from two other branches ([[lore-itsaniclndr|The Itsani Calendar]]).

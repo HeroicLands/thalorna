@@ -10,14 +10,14 @@ data:
   armorType: Robe
   detailMaterial: Linen
   material: Cloth
+  weight: 1
+  value: 40
+  durability: 5
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 1
-    valueBase: 40
-    durabilityBase: 5
     material: Cloth
     locations:
       flexible:

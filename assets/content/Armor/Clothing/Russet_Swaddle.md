@@ -10,14 +10,14 @@ data:
   armorType: Swaddle
   detailMaterial: Russet
   material: Cloth
+  weight: 0.5
+  value: 25
+  durability: 7
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 0.5
-    valueBase: 25
-    durabilityBase: 7
     material: Cloth
     locations: {flexible: [lcalfloc, rcalfloc, lfootloc, rfootloc], rigid: []}
     protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}

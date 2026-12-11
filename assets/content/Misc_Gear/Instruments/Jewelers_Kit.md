@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: instruments
+  weight: 4
+  value: 55
+  quality: 0
+  durability: 4
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: instruments
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 4, valueBase: 55, qualityBase: 0, durabilityBase: 4}
+sohl: {}
 ---
 
 A fine leather roll holding a goldsmith's working tools: a graduated set of slender needle files with fine cross-hatched teeth, a small pin hammer for setting bezels and forming sheet, pairs of flat-nose and round-nose pliers for bending wire, a polished lens set in a turned wooden mount for close inspection, fine-tipped tweezers for placing stones and wire cuttings, a steel drawplate pierced with graduated holes for drawing wire true, and a set of agate and steel burnishers for bringing surfaces to a mirror polish. Goldsmiths, lapidaries, and enamelers carry such rolls for their day's work — the tools are small, steel is kept bright, and each piece is fitted to the craftsman's hand over long years.

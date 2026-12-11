@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: food
+  weight: 1
+  value: 3
+  quality: 0
+  durability: 0
+  craft: {skill: srvl, secondary: []}
   templatePriority: 0
   packFolder: food
-sohl:
-  craft: {skill: srvl, secondary: []}
-  system: {weightBase: 1, valueBase: 3, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 Swan is the dark, gamey meat of waterfowl, reserved for noble tables and wealthy feasts. The large bird yields substantial meat; the long neck must be picked carefully. Fresh swan is roasted whole; older birds are preserved by smoking or salting. The feathers are stripped for fine quilts and bedding, and the bones boiled for strong stock. Swan meat is stringy and tough without careful cooking.

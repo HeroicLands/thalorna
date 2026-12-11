@@ -4,10 +4,18 @@ name: {full: Vedyaran Chendra, vedy: [chendra]}
 type: miscgear
 description: "Silver coin struck by the Moon House at Chendrapur; the mid-value coin of Vedyaran trade, reckoned at eight tomra and worth its silver anywhere."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: icon-coinsbdg, category: cash, templatePriority: 0, packFolder: cash}
-sohl:
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: cash
+  weight: 0.02
+  value: 8
+  quality: 0
+  durability: 3
   craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.02, valueBase: 8, qualityBase: 0, durabilityBase: 3}
+  templatePriority: 0
+  packFolder: cash
+sohl: {}
 ---
 
 The **chendra** is silver, struck at [[place-chendrapur2|Chendrapur]] under the [[place-moonhouse|Moon House's seal]], and reckoned at eight [[miscgear-tomra|tomra]]. It is the coin of ordinary formal commerce: a craftsman's contract, a caravan's toll, a season's rent. A purse of copper would be too heavy to carry for any of them, and a suvorna too large to make change for.

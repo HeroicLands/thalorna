@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: cooking
+  weight: 1
+  value: 4
+  quality: 0
+  durability: 4
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: cooking
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 1, valueBase: 4, qualityBase: 0, durabilityBase: 4}
+sohl: {}
 ---
 
 A shallow pewter bowl, cast in a mold and finished by a pewterer's hand, lighter than copper yet durable enough for daily use. Pewter takes a soft gray sheen when polished and does not taint food or drink as some lesser alloys do, making it a favored choice for ale-halls and merchant's tables. The metal softens over time with repeated heating, and dents seldom straighten entirely, but a well-made pewter bowl lasts a generation or more with modest care.

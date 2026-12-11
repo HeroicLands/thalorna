@@ -10,14 +10,14 @@ data:
   armorType: Long Vest
   detailMaterial: Rawhide
   material: Leather
+  weight: 5.9
+  value: 150
+  durability: 11
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 5.9
-    valueBase: 150
-    durabilityBase: 11
     material: Leather
     locations: {flexible: [lshldloc, rshldloc, thrxloc, abdmnloc, plvisloc], rigid: []}
     protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}

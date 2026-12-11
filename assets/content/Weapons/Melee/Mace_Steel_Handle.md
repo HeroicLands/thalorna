@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-flangedmace
   category: club
+  weight: 4
+  value: 110
+  durability: 12
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   weaponType: Club
   system:
-    weightBase: 4
-    valueBase: 110
-    durabilityBase: 12
     heftBase: 13
     strikeModes:
       - shortcode: crush

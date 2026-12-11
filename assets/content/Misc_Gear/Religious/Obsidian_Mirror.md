@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: religious
+  weight: 0.6
+  value: 150
+  quality: 0
+  durability: 6
   templatePriority: null
   packFolder: religious
-sohl: {system: {weightBase: 0.6, valueBase: 150, qualityBase: 0, durabilityBase: 6}}
+sohl: {}
 ---
 
 Master craftspeople at [[place-nekiahkul|Ne' Ki'ahkul]] carve obsidian into "mirrors that show a warrior's true face", and the heartland's temples buy them with the blades. The mirrors that matter most are the ones the Master of the Living Flame works against the rising sun, with polished jade, until the tinder catches at the close of each fifty-two-year round ([[lore-itsaniclndr|The Itsani Calendar]]).

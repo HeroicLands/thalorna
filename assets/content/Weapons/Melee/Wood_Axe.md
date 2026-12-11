@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-battleaxe
   category: axe
+  weight: 5
+  value: 12
+  durability: 9
+  craft: {skill: mtlc, secondary: [wood]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: mtlc, secondary: [wood]}
   weaponType: Axe
   system:
-    weightBase: 5
-    valueBase: 12
-    durabilityBase: 9
     heftBase: 16
     strikeModes:
       - shortcode: cut

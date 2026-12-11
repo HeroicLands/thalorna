@@ -4,10 +4,17 @@ name: {full: "Coffer, leather & wood"}
 type: containergear
 description: "Leather-covered wooden coffer with a key lock."
 tags: []
-data: {kind: container, icon: sohl-none-icon-chest, templatePriority: 0, packFolder: containers}
-sohl:
+data:
+  kind: container
+  icon: sohl-none-icon-chest
+  weight: 5
+  value: 45
+  quality: 0
+  durability: 7
   craft: {skill: wood, secondary: []}
-  system: {weightBase: 5, valueBase: 45, qualityBase: 0, durabilityBase: 7, maxCapacityBase: 12}
+  templatePriority: 0
+  packFolder: containers
+sohl: {system: {maxCapacityBase: 12}}
 ---
 
 A wooden coffer faced in leather, lighter in construction than the all-wood sort and cheaper for it. The covering protects the joints from damp and the corners from knocks, and it takes a stamped decoration well.

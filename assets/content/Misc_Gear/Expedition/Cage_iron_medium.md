@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: expedition
+  weight: 22
+  value: 342
+  quality: 0
+  durability: 10
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: expedition
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 22, valueBase: 342, qualityBase: 0, durabilityBase: 10}
+sohl: {}
 ---
 
 A forged iron cage of moderate size, suitable for holding a child, large dog, or wounded beast. Medium cages are common in town jails, falconry-houses, and merchants' wagons carrying dangerous animals or valuable trade goods that must not be lost. The bars are spaced narrow enough to prevent escape and the joints are riveted against tampering.

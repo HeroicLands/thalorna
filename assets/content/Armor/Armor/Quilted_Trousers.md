@@ -10,14 +10,14 @@ data:
   armorType: Trousers
   detailMaterial: Quilted
   material: Quilted
+  weight: 7
+  value: 156
+  durability: 11
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 7
-    valueBase: 156
-    durabilityBase: 11
     material: Quilted
     locations:
       flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]

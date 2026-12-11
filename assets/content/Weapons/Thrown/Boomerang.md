@@ -8,14 +8,14 @@ data:
   kind: weapon
   icon: icon-boomerang
   category: thrown
+  weight: 1
+  value: 15
+  durability: 11
   templatePriority: null
   packFolder: weapons
 sohl:
   weaponType: Club
   system:
-    weightBase: 1
-    valueBase: 15
-    durabilityBase: 11
     heftBase: 8
     strikeModes:
       crush:

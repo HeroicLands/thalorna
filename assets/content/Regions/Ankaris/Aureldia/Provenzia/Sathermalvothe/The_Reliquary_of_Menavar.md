@@ -4,8 +4,16 @@ name: {full: The Reliquary of Ménavar, en: [The Ménavar Relic]}
 type: miscgear
 description: "A reliquary of beaten silver holding the bones of the hand of Ménavar Abbey's founder, a healer of the Faith of Lizelas, credited with cures and lost in the abbey's ruins since the Nordheim fleets gutted it; four parties want it."
 tags: [artifact, provenzia]
-data: {kind: miscgear, templatePriority: null, packFolder: provenzia, unique: true}
-sohl: {system: {weightBase: 3, valueBase: 0, qualityBase: 0, durabilityBase: 10}}
+data:
+  kind: miscgear
+  weight: 3
+  value: 0
+  quality: 0
+  durability: 10
+  templatePriority: null
+  packFolder: provenzia
+  unique: true
+sohl: {}
 ---
 
 ## Overview {#overview}

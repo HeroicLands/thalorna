@@ -10,14 +10,14 @@ data:
   armorType: Cowl
   detailMaterial: Velvet
   material: Cloth
+  weight: 0.3
+  value: 25
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 0.3
-    valueBase: 25
-    durabilityBase: 10
     material: Cloth
     locations: {flexible: [skullloc, neckloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

@@ -4,8 +4,16 @@ name: {full: Strongroom Key, en: [Vault Key, Tarmeks Key]}
 type: miscgear
 description: "One of the three keys that secure the strongroom of the Tarmeks Orzan at Orzara, each held by a different officer and none of them enough alone; the empire's bullion and the credit of its paper sit behind them."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: miscgear}
-sohl: {system: {weightBase: 0.5, valueBase: 0, qualityBase: 0, durabilityBase: 20}}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  weight: 0.5
+  value: 0
+  quality: 0
+  durability: 20
+  templatePriority: null
+  packFolder: miscgear
+sohl: {}
 ---
 
 The strongroom of [[affiliation-tarmex|The Tarmeks Orzan]] in the compound of the [[affiliation-imperialoffices|Imperial Offices]] holds the largest store of Solden bullion in the empire, and it has never been breached in three centuries. It has three locks and three keys. The Imperial _Tarkelos_ holds one, the _holrozimos_ (chief auditor) of the treasury holds the second, and the captain of the imperial guard detail at the palace holds the third. Each key is a bronze bar the length of a hand, its bit cut for one lock only, and each holder wears his on a chain and gives it up only to his successor.

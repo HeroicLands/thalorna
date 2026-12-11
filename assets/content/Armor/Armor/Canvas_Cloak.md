@@ -10,14 +10,14 @@ data:
   armorType: Cloak
   detailMaterial: Canvas
   material: Cloth
+  weight: 2.1
+  value: 31
+  durability: 11
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 2.1
-    valueBase: 31
-    durabilityBase: 11
     material: Cloth
     locations:
       flexible:

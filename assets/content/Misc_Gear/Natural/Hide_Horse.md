@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: natural
+  weight: 10
+  value: 10
+  quality: 0
+  durability: 3
+  craft: {skill: anmcft, secondary: []}
   templatePriority: 0
   packFolder: natural
-sohl:
-  craft: {skill: anmcft, secondary: []}
-  system: {weightBase: 10, valueBase: 10, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 A horsehide—large, supple, and durable—salted and rolled for the tanner. Saddlers and armor-lining workers prefer it for its strength and finish; cavalry outposts buy hides in bulk. The hide is heavier than cattle but less dense, making it favored for flexible, water-resistant leather.

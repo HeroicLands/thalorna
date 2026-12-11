@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: scribe
+  weight: 2000
+  value: 300
+  quality: 0
+  durability: 40
   templatePriority: null
   packFolder: scribe
-sohl: {system: {weightBase: 2000, valueBase: 300, qualityBase: 0, durabilityBase: 40}}
+sohl: {}
 ---
 
 The Kulumbal is the keeper of the stones: a P'ilambal of the royal house who chooses what each new stone records of the Ts'enmah's reign and raises one at every turn of the count ([[affiliation-kankul|K'ankul]]). The stone is cut with the day, the ruler, the rite and the glyphs the Kulumbal decided to keep.

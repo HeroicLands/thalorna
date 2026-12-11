@@ -8,14 +8,14 @@ data:
   kind: weapon
   icon: icon-flail
   category: flail
+  weight: 1
+  value: 36
+  durability: 11
   templatePriority: null
   packFolder: weapons
 sohl:
   weaponType: Flail
   system:
-    weightBase: 1
-    valueBase: 36
-    durabilityBase: 11
     heftBase: 7
     strikeModes:
       impale:

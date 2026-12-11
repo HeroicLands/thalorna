@@ -8,14 +8,14 @@ data:
   kind: weapon
   icon: icon-bolas
   category: thrown
+  weight: 2
+  value: 15
+  durability: 10
   templatePriority: null
   packFolder: weapons
 sohl:
   weaponType: Thrown
   system:
-    weightBase: 2
-    valueBase: 15
-    durabilityBase: 10
     heftBase: 5
     strikeModes:
       thrown:

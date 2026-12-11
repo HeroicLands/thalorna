@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: expedition
+  weight: 1
+  value: 10
+  quality: 0
+  durability: 2
+  craft: {skill: glas, secondary: []}
   templatePriority: 0
   packFolder: expedition
-sohl:
-  craft: {skill: glas, secondary: []}
-  system: {weightBase: 1, valueBase: 10, qualityBase: 0, durabilityBase: 2}
+sohl: {}
 ---
 
 A dozen glass spheres, blown and polished smooth, packed in cloth. Children play knucklebones with them; they also serve as ballast in cargo, as gaming tokens, and as crude lenses for observation at a distance.

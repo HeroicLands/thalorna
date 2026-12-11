@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: expedition
+  weight: 2
+  value: 12
+  quality: 0
+  durability: 4
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: expedition
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 2, valueBase: 12, qualityBase: 0, durabilityBase: 4}
+sohl: {}
 ---
 
 A hand-sized mirror cast from bronze, its face polished to a soft sheen and backed with tin-plate to hold the reflection. Soldiers and travelers use it to signal across distance, to check for beard and dirt, and to spot pursuers around corners.

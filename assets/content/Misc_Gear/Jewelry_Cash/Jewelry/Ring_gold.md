@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: jewelry
+  weight: 0.03
+  value: 150
+  quality: 0
+  durability: 2
+  craft: {skill: jewl, secondary: [mtlc]}
   templatePriority: 0
   packFolder: jewelry
-sohl:
-  craft: {skill: jewl, secondary: [mtlc]}
-  system: {weightBase: 0.03, valueBase: 150, qualityBase: 0, durabilityBase: 2}
+sohl: {}
 ---
 
 A band of gold about half an ounce in weight, drawn and burnished by a jeweller and sized to the wearer's finger. Gold neither tarnishes nor corrodes, so a ring outlasts the hand it was cut for and passes down a family unchanged. Nobles wear them as signets and seals, merchants as a purse that cannot be cut from the belt; the metal is soft enough that a heavy blow will bend the band out of round.

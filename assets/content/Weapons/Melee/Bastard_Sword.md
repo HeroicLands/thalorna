@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-broadsword
   category: sword
+  weight: 5
+  value: 185
+  durability: 12
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   weaponType: Sword
   system:
-    weightBase: 5
-    valueBase: 185
-    durabilityBase: 12
     heftBase: 14
     strikeModes:
       - shortcode: cut

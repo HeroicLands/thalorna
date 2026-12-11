@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-dart
   category: thrown
+  weight: 0.25
+  value: 3
+  durability: 10
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   weaponType: Special
   system:
-    weightBase: 0.25
-    valueBase: 3
-    durabilityBase: 10
     heftBase: 3
     strikeModes:
       - shortcode: thrown

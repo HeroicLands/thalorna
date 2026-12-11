@@ -7,10 +7,14 @@ tags: [artifact, taruzel]
 data:
   kind: miscgear
   icon: icon-anvilbdg
+  weight: 900
+  value: 0
+  quality: 0
+  durability: 25
   templatePriority: null
   packFolder: taruzel
   unique: true
-sohl: {system: {weightBase: 900, valueBase: 0, qualityBase: 0, durabilityBase: 25}}
+sohl: {}
 ---
 
 ## Overview {#overview}

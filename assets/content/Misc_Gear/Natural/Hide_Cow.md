@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: natural
+  weight: 22
+  value: 24
+  quality: 0
+  durability: 3
+  craft: {skill: anmcft, secondary: []}
   templatePriority: 0
   packFolder: natural
-sohl:
-  craft: {skill: anmcft, secondary: []}
-  system: {weightBase: 22, valueBase: 24, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 A dairy cow's hide—scraped, salted, and heavy—the workhorse of the tannery. Tanners convert it into russet and vegetable-tanned leather for jerkins, breeches, belts, and shoe uppers. The large hide yields plenty of usable stock, though uneven thickness requires skilled splitting.

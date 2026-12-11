@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: instruments
+  weight: 3
+  value: 35
+  quality: 0
+  durability: 5
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: instruments
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 3, valueBase: 35, qualityBase: 0, durabilityBase: 5}
+sohl: {}
 ---
 
 A leather satchel holding a herbalist's working tools: a stone mortar and pestle small enough to carry, a curved pruning knife for cutting cleanly without bruising, a folding drying frame of thin willow, rolls of linen filter cloth, stoppered glass vials for tinctures and distillates, twine for bundling, a small brass mesh sieve, and a wax-tight tin for the finest powders. Village wise-women, monastery infirmarians, and hedge-witches all carry some version of the kit; the contents vary with the season and the country, since a herbalist in the Byzarian hills works with different leaves than one in the northern marches.

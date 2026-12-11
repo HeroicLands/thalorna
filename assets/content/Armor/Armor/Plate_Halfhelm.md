@@ -10,14 +10,14 @@ data:
   armorType: Halfhelm
   detailMaterial: Plate
   material: Plate
+  weight: 2.7
+  value: 140
+  durability: 14
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 2.7
-    valueBase: 140
-    durabilityBase: 14
     material: Plate
     locations:
       flexible: []

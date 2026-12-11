@@ -10,14 +10,14 @@ data:
   armorType: Vest
   detailMaterial: Scale
   material: Scale
+  weight: 13.2
+  value: 240
+  durability: 14
   craft: {skill: wpnc, secondary: [hide, mtlc]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 13.2
-    valueBase: 240
-    durabilityBase: 14
     material: Scale
     locations: {flexible: [], rigid: [thrxloc, abdmnloc]}
     protectionBase: {blunt: 4, edged: 8, piercing: 5, fire: 5}

@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: scribe
+  weight: 0.05
+  value: 0
+  quality: 0
+  durability: 3
   templatePriority: null
   packFolder: scribe
-sohl: {system: {weightBase: 0.05, valueBase: 0, qualityBase: 0, durabilityBase: 3}}
+sohl: {}
 ---
 
 A captain who sails under the [[affiliation-corsairleg|Corsair League]] carries its warrant: a sheet of heavy paper under the League's seal from [[affiliation-yamuzel|Yamuzel]], naming the captain, the hull and the owner, and citing the charter the [[affiliation-grandcouncil|Grand Council]] granted the League to protect Taruzelian commerce. It is kept in the master's cabin in a tin case, and a harbormaster's clerk asks to see it before anything else.

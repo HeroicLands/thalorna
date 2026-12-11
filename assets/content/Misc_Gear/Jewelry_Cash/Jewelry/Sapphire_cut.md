@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: jewelry
+  weight: 0.0004
+  value: 900
+  quality: 0
+  durability: 2
+  craft: {skill: jewl, secondary: []}
   templatePriority: 0
   packFolder: jewelry
-sohl:
-  craft: {skill: jewl, secondary: []}
-  system: {weightBase: 0.0004, valueBase: 900, qualityBase: 0, durabilityBase: 2}
+sohl: {}
 ---
 
 Sapphire, a brilliant corundum of deep blue, cut and faceted by the finest lapidaries into gemstones of extraordinary luminosity. The stone's intense color and hardness make it second only to diamond in prestige, reserved for the rings of nobility and clergy of the highest rank. Each sapphire takes weeks to cut properly.

@@ -10,14 +10,14 @@ data:
   armorType: Vest
   detailMaterial: Gambeson
   material: Gambeson
+  weight: 7.3
+  value: 210
+  durability: 11
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 7.3
-    valueBase: 210
-    durabilityBase: 11
     material: Gambeson
     locations: {flexible: [neckloc], rigid: [thrxloc, abdmnloc]}
     protectionBase: {blunt: 6, edged: 5, piercing: 4, fire: 5}

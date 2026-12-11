@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: scribe
+  weight: 0.2
+  value: 15
+  quality: 0
+  durability: 6
+  craft: {skill: txtl, secondary: []}
   templatePriority: null
   packFolder: scribe
-sohl:
-  craft: {skill: txtl, secondary: []}
-  system: {weightBase: 0.2, valueBase: 15, qualityBase: 0, durabilityBase: 6}
+sohl: {}
 ---
 
 A k'otsel is a knotted cord record. Colored threads and the positions of the knots encode numerical data, tribute tallies and calendar reckonings, legible only to trained readers. The Ch'umbal carry them along the white roads with their spoken messages, and the central dispatch at Kul'taq'an decodes, copies and redistributes them ([[place-kiichchik|Kì'ìch'chik Continent]]). The Reckoners send the day's count the same way, and every road shrine speaks it at dawn ([[lore-chumtsena|The Ch'um Ts'ena]]).

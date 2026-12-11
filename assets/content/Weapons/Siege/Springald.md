@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-spearhook
   category: siege
+  weight: 300
+  value: 600
+  durability: 14
+  craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: wood, secondary: []}
   weaponType: Siege
   system:
-    weightBase: 300
-    valueBase: 600
-    durabilityBase: 14
     heftBase: 0
     strikeModes:
       - shortcode: shoot

@@ -7,10 +7,14 @@ tags: [artifact, khazryn]
 data:
   kind: miscgear
   icon: icon-polearm
+  weight: 40
+  value: 0
+  quality: 0
+  durability: 10
   templatePriority: null
   packFolder: khazryndesert
   unique: true
-sohl: {system: {weightBase: 40, valueBase: 0, qualityBase: 0, durabilityBase: 10}}
+sohl: {}
 ---
 
 ## Overview {#overview}

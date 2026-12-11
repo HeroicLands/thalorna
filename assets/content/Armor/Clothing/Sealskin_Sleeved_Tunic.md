@@ -10,14 +10,14 @@ data:
   armorType: Sleeved Tunic
   detailMaterial: Sealskin
   material: Leather
+  weight: 8.9
+  value: 600
+  durability: 11
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 8.9
-    valueBase: 600
-    durabilityBase: 11
     material: Leather
     locations:
       flexible:

@@ -10,14 +10,14 @@ data:
   armorType: Sleeved Tunic
   detailMaterial: Quilted
   material: Quilted
+  weight: 9
+  value: 200
+  durability: 11
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 9
-    valueBase: 200
-    durabilityBase: 11
     material: Quilted
     locations:
       flexible:

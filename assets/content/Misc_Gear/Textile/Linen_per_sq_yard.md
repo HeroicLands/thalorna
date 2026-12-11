@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-rolledcloth
   category: cloth
+  weight: 0.375
+  value: 4
+  quality: 0
+  durability: 5
+  craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: textile
-sohl:
-  craft: {skill: txtl, secondary: []}
-  system: {weightBase: 0.375, valueBase: 4, qualityBase: 0, durabilityBase: 5}
+sohl: {}
 ---
 
 The standard flax-based cloth, light and somewhat coarse, dyed in cheap colours and made chiefly at rural sites by cheap but marginally skilled labour. Emelrene linen is a finer-woven variant of smoother thread, made by skilled and mainly urban craftsmen and dyed in a wide range of colours. It weighs about 6 ounces the square yard. A standard cloth is 2 yards by 24, or 48 square yards, and costs 192d.

@@ -10,14 +10,14 @@ data:
   armorType: Coat
   detailMaterial: Buckram
   material: Cloth
+  weight: 3.2
+  value: 65
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 3.2
-    valueBase: 65
-    durabilityBase: 10
     material: Cloth
     locations:
       flexible:

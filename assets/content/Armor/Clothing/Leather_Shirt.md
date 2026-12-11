@@ -10,14 +10,14 @@ data:
   armorType: Shirt
   detailMaterial: Leather
   material: Leather
+  weight: 3.3
+  value: 265
+  durability: 9
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 3.3
-    valueBase: 265
-    durabilityBase: 9
     material: Leather
     locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc], rigid: []}
     protectionBase: {blunt: 1, edged: 1, piercing: 1, fire: 1}

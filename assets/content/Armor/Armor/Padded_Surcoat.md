@@ -10,14 +10,14 @@ data:
   armorType: Surcoat
   detailMaterial: Padded
   material: Padded
+  weight: 4.3
+  value: 110
+  durability: 10
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 4.3
-    valueBase: 110
-    durabilityBase: 10
     material: Padded
     locations:
       flexible:

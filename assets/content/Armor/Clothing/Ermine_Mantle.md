@@ -10,14 +10,14 @@ data:
   armorType: Mantle
   detailMaterial: Ermine
   material: Leather
+  weight: 2
+  value: 505
+  durability: 7
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 2
-    valueBase: 505
-    durabilityBase: 7
     material: Leather
     locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-clawhammer
   category: club
+  weight: 7
+  value: 14
+  durability: 12
+  craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: wood, secondary: []}
   weaponType: Club
   system:
-    weightBase: 7
-    valueBase: 14
-    durabilityBase: 12
     heftBase: 18
     strikeModes:
       - shortcode: crush

@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: expedition
+  weight: 1.5
+  value: 6
+  quality: 0
+  durability: 5
   templatePriority: null
   packFolder: expedition
-sohl: {system: {weightBase: 1.5, valueBase: 6, qualityBase: 0, durabilityBase: 5}}
+sohl: {}
 ---
 
 Overlapped palm leaves lashed to a light bamboo frame and bound to a central shaft, the palm umbrella opens wide enough to shade a walking traveler and sheds monsoon rain as readily as it sheds sun. It is the cheapest weather-gear a Vedyari owns, made and mended by hand rather than bought new when a rib splits, and it folds flat enough to lash across a pack without adding meaningful weight to it.

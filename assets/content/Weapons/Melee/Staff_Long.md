@@ -8,15 +8,15 @@ data:
   kind: weapon
   icon: sohl-none-icon-halberd
   category: polearm
+  weight: 5
+  value: 30
+  durability: 11
+  craft: {skill: wood, secondary: []}
   templatePriority: 0
   packFolder: weapons
 sohl:
-  craft: {skill: wood, secondary: []}
   weaponType: Polearm
   system:
-    weightBase: 5
-    valueBase: 30
-    durabilityBase: 11
     heftBase: 14
     strikeModes:
       - shortcode: crush

@@ -10,14 +10,14 @@ data:
   armorType: Gloves
   detailMaterial: Beaver
   material: Leather
+  weight: 0.6
+  value: 60
+  durability: 9
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 0.6
-    valueBase: 60
-    durabilityBase: 9
     material: Leather
     locations: {flexible: [lhandloc, rhandloc], rigid: []}
     protectionBase: {blunt: 1, edged: 1, piercing: 1, fire: 1}

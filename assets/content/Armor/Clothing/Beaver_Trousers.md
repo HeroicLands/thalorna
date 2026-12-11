@@ -10,14 +10,14 @@ data:
   armorType: Trousers
   detailMaterial: Beaver
   material: Leather
+  weight: 4.8
+  value: 468
+  durability: 9
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 4.8
-    valueBase: 468
-    durabilityBase: 9
     material: Leather
     locations:
       flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]

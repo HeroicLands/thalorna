@@ -10,14 +10,14 @@ data:
   armorType: Shoes
   detailMaterial: Rawhide
   material: Leather
+  weight: 1.1
+  value: 30
+  durability: 11
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 1.1
-    valueBase: 30
-    durabilityBase: 11
     material: Leather
     locations: {flexible: [lfootloc, rfootloc], rigid: []}
     protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}

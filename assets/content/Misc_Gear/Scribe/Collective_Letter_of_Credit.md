@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: scribe
+  weight: 0.02
+  value: 0
+  quality: 0
+  durability: 2
   templatePriority: null
   packFolder: scribe
-sohl: {system: {weightBase: 0.02, valueBase: 0, qualityBase: 0, durabilityBase: 2}}
+sohl: {}
 ---
 
 A single folded sheet, sealed with a member house's own mark and countersigned against [[affiliation-mrchntclctvvdyr|the Merchant Collective of Vedyara]]'s own standard form, redeemable in coin at any other member house without a wagon of suvorna ever changing hands on the road between them. It carries no fixed price of its own—what it is worth is the sum written on its face, and that sum is the whole point of carrying paper instead of metal across a caravan route the pass-token already tells everyone is dangerous.

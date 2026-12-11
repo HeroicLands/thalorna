@@ -8,9 +8,13 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: expedition
+  weight: 1.5
+  value: 90
+  quality: 0
+  durability: 4
   templatePriority: null
   packFolder: expedition
-sohl: {system: {weightBase: 1.5, valueBase: 90, qualityBase: 0, durabilityBase: 4}}
+sohl: {}
 ---
 
 Kaliharan cardamom travels in a gourd sealed with resin and stamped with the seal of the factor who shipped it. The sealed gourd keeps the scent in, and a warehouse at [[place-ilovanu|Ilovanu]] stacked with them smells of nothing until one is opened.

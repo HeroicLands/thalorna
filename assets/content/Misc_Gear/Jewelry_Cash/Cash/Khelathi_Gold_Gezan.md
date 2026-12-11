@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: icon-coinsbdg
   category: cash
+  weight: 0.05
+  value: 200
+  quality: 0
+  durability: 3
+  craft: {skill: mtlc, secondary: []}
   templatePriority: 0
   packFolder: regkhposs
-sohl:
-  craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.05, valueBase: 200, qualityBase: 0, durabilityBase: 3}
+sohl: {}
 ---
 
 A wedge-stamped piece of gold at the full gezan weight, bearing the seal of the temple that attested it, the metal and mass, and the regnal cypher of the Gar-Au in whose reign it was struck. It is not a coin and the Khelathi do not call it one: it is attested metal of known weight, five parts in six gold, and its worth is the worth of the gold in it: ten silver gezan.

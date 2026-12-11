@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-inkswirl
   category: scribe
+  weight: 2
+  value: 10
+  quality: 0
+  durability: 0
+  craft: {skill: herb, secondary: []}
   templatePriority: 0
   packFolder: scribe
-sohl:
-  craft: {skill: herb, secondary: []}
-  system: {weightBase: 2, valueBase: 10, qualityBase: 0, durabilityBase: 0}
+sohl: {}
 ---
 
 Indigo or woad-derived ink, ground to pigment and bound with gum. Blue ink marks official margins, chapter headings, and marginal notes in monastic manuscripts. It is more costly than black and prized for decorative work alongside illuminated capitals.

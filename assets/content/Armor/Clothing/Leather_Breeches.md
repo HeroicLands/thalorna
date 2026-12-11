@@ -10,14 +10,14 @@ data:
   armorType: Breeches
   detailMaterial: Leather
   material: Leather
+  weight: 1.7
+  value: 140
+  durability: 9
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 1.7
-    valueBase: 140
-    durabilityBase: 9
     material: Leather
     locations: {flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc], rigid: []}
     protectionBase: {blunt: 1, edged: 1, piercing: 1, fire: 1}

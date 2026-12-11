@@ -10,14 +10,14 @@ data:
   armorType: Cloak
   detailMaterial: Beaver
   material: Leather
+  weight: 4.2
+  value: 415
+  durability: 9
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 4.2
-    valueBase: 415
-    durabilityBase: 9
     material: Leather
     locations:
       flexible:

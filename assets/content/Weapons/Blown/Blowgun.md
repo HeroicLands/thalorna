@@ -8,14 +8,14 @@ data:
   kind: weapon
   icon: icon-blowgun
   category: blown
+  weight: 1
+  value: 30
+  durability: 8
   templatePriority: null
   packFolder: weapons
 sohl:
   weaponType: Blown
   system:
-    weightBase: 1
-    valueBase: 30
-    durabilityBase: 8
     heftBase: 10
     strikeModes:
       ranged:

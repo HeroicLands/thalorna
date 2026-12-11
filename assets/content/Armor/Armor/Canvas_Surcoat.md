@@ -10,14 +10,14 @@ data:
   armorType: Surcoat
   detailMaterial: Canvas
   material: Cloth
+  weight: 3.4
+  value: 49
+  durability: 11
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
   system:
-    weightBase: 3.4
-    valueBase: 49
-    durabilityBase: 11
     material: Cloth
     locations:
       flexible:

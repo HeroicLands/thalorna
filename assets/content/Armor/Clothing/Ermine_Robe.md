@@ -10,14 +10,14 @@ data:
   armorType: Robe
   detailMaterial: Ermine
   material: Leather
+  weight: 7.5
+  value: 1896
+  durability: 7
   craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 7.5
-    valueBase: 1896
-    durabilityBase: 7
     material: Leather
     locations:
       flexible:

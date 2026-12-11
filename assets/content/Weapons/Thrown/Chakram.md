@@ -8,14 +8,14 @@ data:
   kind: weapon
   icon: icon-circle
   category: knife
+  weight: 0.5
+  value: 3
+  durability: 11
   templatePriority: null
   packFolder: weapons
 sohl:
   weaponType: Knife
   system:
-    weightBase: 0.5
-    valueBase: 3
-    durabilityBase: 11
     heftBase: 7
     strikeModes:
       cut:

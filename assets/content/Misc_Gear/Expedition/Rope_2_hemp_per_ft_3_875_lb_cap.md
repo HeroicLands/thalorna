@@ -8,11 +8,14 @@ data:
   kind: miscgear
   icon: sohl-none-icon-swapbag
   category: expedition
+  weight: 1.08
+  value: 4
+  quality: 0
+  durability: 7
+  craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: expedition
-sohl:
-  craft: {skill: txtl, secondary: []}
-  system: {weightBase: 1.08, valueBase: 4, qualityBase: 0, durabilityBase: 7}
+sohl: {}
 ---
 
 This stouter hemp line is twisted from three strands of heavy cordage, each strand itself a cable. A rope of this girth is hauled by teams of oxen to hoist boulders into place, or fastened to the mainmast of a merchant vessel—heavy enough to carry a small horse, common in the rigging of war-galleries and merchant caravans. Tarred against rot, it lasts for years of hard use.

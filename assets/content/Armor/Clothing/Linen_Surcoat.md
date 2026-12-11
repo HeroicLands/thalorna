@@ -10,14 +10,14 @@ data:
   armorType: Surcoat
   detailMaterial: Linen
   material: Cloth
+  weight: 0.7
+  value: 30
+  durability: 5
   craft: {skill: txtl, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
   system:
-    weightBase: 0.7
-    valueBase: 30
-    durabilityBase: 5
     material: Cloth
     locations:
       flexible:
