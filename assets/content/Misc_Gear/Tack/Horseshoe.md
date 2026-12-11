@@ -4,10 +4,14 @@ name: {full: Horseshoe}
 type: miscgear
 description: "Curved iron plate nailed to hoof; distributes wear, grips stone and mud."
 tags: [tack]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: tack}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: tack
+  templatePriority: 0
+  packFolder: tack
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: tack
   system: {weightBase: 1, valueBase: 1, qualityBase: 0, durabilityBase: 8}
 ---
 

@@ -4,10 +4,14 @@ name: {full: Lute}
 type: miscgear
 description: "Pear-shaped body, pegged neck, gut strings; warm voice for intricate music."
 tags: [music]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: music}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: music
+  templatePriority: 0
+  packFolder: music
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: music
   system: {weightBase: 3, valueBase: 200, qualityBase: 0, durabilityBase: 3}
 ---
 

@@ -4,10 +4,14 @@ name: {full: "Holy Symbol, wood"}
 type: miscgear
 description: "Carved wooden sign of a god, worn on a thong or carried in the pack."
 tags: [religious]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: religious}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: religious
+  templatePriority: 0
+  packFolder: religious
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: religious
   system: {weightBase: 0.1, valueBase: 4, qualityBase: 0, durabilityBase: 3}
 ---
 

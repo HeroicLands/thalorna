@@ -4,10 +4,14 @@ name: {full: "Horn, Hunting"}
 type: miscgear
 description: "Curved ram-bullock horn; sharp clear signals coordinate huntsmen and call hounds."
 tags: [music]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: music}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: music
+  templatePriority: 0
+  packFolder: music
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: music
   system: {weightBase: 1, valueBase: 20, qualityBase: 0, durabilityBase: 6}
 ---
 

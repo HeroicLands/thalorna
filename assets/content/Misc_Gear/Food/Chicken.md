@@ -4,10 +4,14 @@ name: {full: Chicken}
 type: miscgear
 description: "Dressed poultry; delicate white meat, spoils quickly unless preserved promptly."
 tags: [food]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: food}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: food
+  templatePriority: 0
+  packFolder: food
 sohl:
   craft: {skill: anmcft, secondary: []}
-  kbcat: food
   system: {weightBase: 1, valueBase: 1.25, qualityBase: 0, durabilityBase: 0}
 ---
 

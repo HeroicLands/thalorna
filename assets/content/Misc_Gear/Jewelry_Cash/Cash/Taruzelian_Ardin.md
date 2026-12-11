@@ -4,10 +4,9 @@ name: {full: Taruzelian Ardin}
 type: miscgear
 description: "Confederation silver coin struck to the full imperial standard; passes at full value abroad."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: 0, packFolder: cash}
+data: {kind: miscgear, icon: icon-coinsbdg, category: cash, templatePriority: 0, packFolder: cash}
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: cash
   system: {weightBase: 0.0033, valueBase: 1, qualityBase: 0, durabilityBase: 3}
 ---
 

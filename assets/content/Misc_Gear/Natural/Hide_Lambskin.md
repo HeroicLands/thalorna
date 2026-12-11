@@ -4,10 +4,14 @@ name: {full: "Hide, Lambskin"}
 type: miscgear
 description: "Young sheep pelt with wool; light, dyes well; pliant warm leather. Price is for one whole skin."
 tags: [natural]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: natural}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: natural
+  templatePriority: 0
+  packFolder: natural
 sohl:
   craft: {skill: anmcft, secondary: []}
-  kbcat: natural
   system: {weightBase: 0.75, valueBase: 2, qualityBase: 0, durabilityBase: 3}
 ---
 

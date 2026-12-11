@@ -4,10 +4,14 @@ name: {full: "Oil, Cooking"}
 type: miscgear
 description: "Golden neutral vegetable oil for frying and lighting, gallons at markets."
 tags: [food]
-data: {kind: miscgear, icon: sohl-none-icon-roundpotion, templatePriority: 0, packFolder: food}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-roundpotion
+  category: food
+  templatePriority: 0
+  packFolder: food
 sohl:
   craft: {skill: cook, secondary: []}
-  kbcat: food
   system: {weightBase: 12, valueBase: 3, qualityBase: 0, durabilityBase: 0}
 ---
 

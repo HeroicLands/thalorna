@@ -4,9 +4,13 @@ name: {full: Birch Toboggan}
 type: miscgear
 description: "A flat sled of split birch, curled at the front, that a hunter or a dog pulls over snow."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: expedition
+  templatePriority: null
+  packFolder: expedition
 sohl:
-  kbcat: expedition
   craft: {skill: txtl, secondary: []}
   system: {weightBase: 4, valueBase: 12, qualityBase: 0, durabilityBase: 6}
 ---

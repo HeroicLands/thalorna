@@ -4,10 +4,14 @@ name: {full: "Blanket, light"}
 type: miscgear
 description: "Thin linen or light wool blanket; pocketable and quick-drying for mild seasons."
 tags: [expedition]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  templatePriority: 0
+  packFolder: expedition
 sohl:
   craft: {skill: txtl, secondary: []}
-  kbcat: expedition
   system:
     weightBase: 3
     valueBase: 10

@@ -4,10 +4,14 @@ name: {full: "Holy Symbol, silver"}
 type: miscgear
 description: "Silver sign of a god, chased by a jeweller; a cleric's badge of office."
 tags: [religious]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: religious}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: religious
+  templatePriority: 0
+  packFolder: religious
 sohl:
   craft: {skill: jewl, secondary: [mtlc]}
-  kbcat: religious
   system: {weightBase: 0.1, valueBase: 150, qualityBase: 0, durabilityBase: 3}
 ---
 

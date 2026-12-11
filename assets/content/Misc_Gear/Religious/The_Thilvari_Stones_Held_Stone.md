@@ -7,12 +7,11 @@ tags: [kaan-sul, kalihara]
 data:
   kind: miscgear
   icon: icon-coinsbdg
+  category: religious
   templatePriority: null
   packFolder: religious
   unique: true
-sohl:
-  kbcat: religious
-  system: {weightBase: 0.3, valueBase: 0, qualityBase: 0, durabilityBase: 20}
+sohl: {system: {weightBase: 0.3, valueBase: 0, qualityBase: 0, durabilityBase: 20}}
 ---
 
 ## Overview {#overview}

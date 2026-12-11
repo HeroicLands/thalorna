@@ -4,10 +4,14 @@ name: {full: "Twine, per 10 yards (5 lb. cap.)"}
 type: miscgear
 description: "Jute or hemp twine for bundling firewood and securing pack animals."
 tags: [expedition]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  templatePriority: 0
+  packFolder: expedition
 sohl:
   craft: {skill: txtl, secondary: []}
-  kbcat: expedition
   system: {weightBase: 0.2, valueBase: 4, qualityBase: 0, durabilityBase: 2}
 ---
 

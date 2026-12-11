@@ -4,10 +4,13 @@ name: {full: Kaliharan Cardamom}
 type: miscgear
 description: "Cardamom pods packed in a sealed gourd, the island's principal export, passing through Ilovanu to Vedyara, Taruzel and the western kingdoms."
 tags: [kalihara]
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: expedition}
-sohl:
-  kbcat: expedition
-  system: {weightBase: 1.5, valueBase: 90, qualityBase: 0, durabilityBase: 4}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: expedition
+  templatePriority: null
+  packFolder: expedition
+sohl: {system: {weightBase: 1.5, valueBase: 90, qualityBase: 0, durabilityBase: 4}}
 ---
 
 Kaliharan cardamom travels in a gourd sealed with resin and stamped with the seal of the factor who shipped it. The sealed gourd keeps the scent in, and a warehouse at [[place-ilovanu|Ilovanu]] stacked with them smells of nothing until one is opened.

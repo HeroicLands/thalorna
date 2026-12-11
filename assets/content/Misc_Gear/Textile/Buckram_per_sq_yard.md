@@ -4,10 +4,14 @@ name: {full: "Buckram, per sq yard"}
 type: miscgear
 description: "Heavy coarse linen, loosely woven; cloth armour, sailcloth and sacking."
 tags: [clothing]
-data: {kind: miscgear, icon: sohl-none-icon-rolledcloth, templatePriority: 0, packFolder: textile}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-rolledcloth
+  category: cloth
+  templatePriority: 0
+  packFolder: textile
 sohl:
   craft: {skill: txtl, secondary: []}
-  kbcat: cloth
   system: {weightBase: 1.5, valueBase: 10, qualityBase: 0, durabilityBase: 5}
 ---
 

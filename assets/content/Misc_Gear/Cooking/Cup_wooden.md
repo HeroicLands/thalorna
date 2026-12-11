@@ -4,10 +4,14 @@ name: {full: "Cup, wooden"}
 type: miscgear
 description: "Turned wooden cup; the everyday drinking vessel."
 tags: [cooking]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: cooking}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: cooking
+  templatePriority: 0
+  packFolder: cooking
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: cooking
   system: {weightBase: 1, valueBase: 3, qualityBase: 0, durabilityBase: 4}
 ---
 

@@ -4,9 +4,13 @@ name: {full: Copper-Plated Headdress}
 type: miscgear
 description: "A feathered headdress faced with copper plates, worn by the One Fire's falcon dancers before a war."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: jewelry}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: jewelry
+  templatePriority: null
+  packFolder: jewelry
 sohl:
-  kbcat: jewelry
   craft: {skill: mtlc, secondary: []}
   system: {weightBase: 1, valueBase: 90, qualityBase: 0, durabilityBase: 6}
 ---

@@ -4,10 +4,14 @@ name: {full: "Ink, Brown"}
 type: miscgear
 description: "Walnut-husk ink; common in ledgers, fades with time, suits working copies."
 tags: [scribe]
-data: {kind: miscgear, icon: sohl-none-icon-inkswirl, templatePriority: 0, packFolder: scribe}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-inkswirl
+  category: scribe
+  templatePriority: 0
+  packFolder: scribe
 sohl:
   craft: {skill: herb, secondary: []}
-  kbcat: scribe
   system: {weightBase: 2, valueBase: 8, qualityBase: 0, durabilityBase: 0}
 ---
 

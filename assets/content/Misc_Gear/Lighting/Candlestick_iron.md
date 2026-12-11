@@ -4,10 +4,14 @@ name: {full: "Candlestick, iron"}
 type: miscgear
 description: "Iron socket with weighted base; holds candle upright for table or shelf."
 tags: [lighting]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: lighting}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: lighting
+  templatePriority: 0
+  packFolder: lighting
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: lighting
   system: {weightBase: 1, valueBase: 7, qualityBase: 0, durabilityBase: 7}
 ---
 

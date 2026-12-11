@@ -4,10 +4,14 @@ name: {full: "Medical Supplies, per IL"}
 type: miscgear
 description: "Bandages, splints, sutures, poultices, salves; one unit treats one injury level."
 tags: [medical]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  templatePriority: 0
+  packFolder: expedition
 sohl:
   craft: {skill: herb, secondary: []}
-  kbcat: expedition
   system: {weightBase: 0.1, valueBase: 3, qualityBase: 0, durabilityBase: 0}
 ---
 

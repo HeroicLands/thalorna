@@ -4,10 +4,14 @@ name: {full: "Oil, cinnamon"}
 type: miscgear
 description: "Distilled cinnamon oil; a costly perfumery base and a medicine."
 tags: [expedition]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  templatePriority: 0
+  packFolder: expedition
 sohl:
   craft: {skill: pfmy, secondary: []}
-  kbcat: expedition
   system: {weightBase: 0.0625, valueBase: 60, qualityBase: 0, durabilityBase: 0}
 ---
 

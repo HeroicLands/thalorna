@@ -4,10 +4,14 @@ name: {full: "Wheel"}
 type: miscgear
 description: "Spoked and iron-tyred cart wheel; a specialist's work."
 tags: [tack]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: tack}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: tack
+  templatePriority: 0
+  packFolder: tack
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: tack
   system: {weightBase: 20, valueBase: 18, qualityBase: 0, durabilityBase: 6}
 ---
 

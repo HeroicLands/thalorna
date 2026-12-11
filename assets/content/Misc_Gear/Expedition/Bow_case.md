@@ -4,10 +4,14 @@ name: {full: Bow case}
 type: miscgear
 description: "Ash-staved leather case on shoulder strap; protects finished bow during travel."
 tags: [expedition]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  templatePriority: 0
+  packFolder: expedition
 sohl:
   craft: {skill: hide, secondary: []}
-  kbcat: expedition
   system:
     weightBase: 4.75
     valueBase: 18

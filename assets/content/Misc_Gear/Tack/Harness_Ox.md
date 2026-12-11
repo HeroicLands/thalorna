@@ -4,10 +4,14 @@ name: {full: "Harness, Ox"}
 type: miscgear
 description: "Stout leather bands, rope, iron; yoke-fitted; moves stone, timber, heavy laden carts."
 tags: [tack]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: tack}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: tack
+  templatePriority: 0
+  packFolder: tack
 sohl:
   craft: {skill: hide, secondary: []}
-  kbcat: tack
   system: {weightBase: 7, valueBase: 18, qualityBase: 0, durabilityBase: 8}
 ---
 

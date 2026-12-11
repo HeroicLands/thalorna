@@ -4,10 +4,9 @@ name: {full: Vilérian Ardin, en: [Ardini]}
 type: miscgear
 description: "Imperial silver coin; the standard unit of account for ordinary commerce."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: 0, packFolder: cash}
+data: {kind: miscgear, icon: icon-coinsbdg, category: cash, templatePriority: 0, packFolder: cash}
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: cash
   system: {weightBase: 0.0033, valueBase: 1, qualityBase: 0, durabilityBase: 3}
 ---
 

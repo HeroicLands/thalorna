@@ -4,10 +4,14 @@ name: {full: Herring}
 type: miscgear
 description: "Small oil-rich fish; smoked or salt-packed, heavily salted lasts indefinitely."
 tags: [food]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: food}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: food
+  templatePriority: 0
+  packFolder: food
 sohl:
   craft: {skill: fish, secondary: []}
-  kbcat: food
   system: {weightBase: 0.5, valueBase: 1, qualityBase: 0, durabilityBase: 0}
 ---
 

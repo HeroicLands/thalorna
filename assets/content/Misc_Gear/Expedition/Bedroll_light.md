@@ -7,11 +7,11 @@ tags: [expedition]
 data:
   kind: miscgear
   icon: sohl-none-icon-sleepingbag
+  category: expedition
   templatePriority: 0
   packFolder: expedition
 sohl:
   craft: {skill: txtl, secondary: []}
-  kbcat: expedition
   system:
     weightBase: 4
     valueBase: 30

@@ -4,10 +4,14 @@ name: {full: Parchment}
 type: miscgear
 description: "Sheepskin stretched, chalked, pumiced; durable centuries, preferred for records."
 tags: [scribe]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: scribe}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: scribe
+  templatePriority: 0
+  packFolder: scribe
 sohl:
   craft: {skill: hide, secondary: []}
-  kbcat: scribe
   system: {weightBase: 0.1, valueBase: 2, qualityBase: 0, durabilityBase: 3}
 ---
 

@@ -4,10 +4,14 @@ name: {full: "Fishing Line, per 10 ft."}
 type: miscgear
 description: "Waxed linen or gut-spun cord; fine enough for wary fish and sturdy."
 tags: [expedition]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  templatePriority: 0
+  packFolder: expedition
 sohl:
   craft: {skill: txtl, secondary: []}
-  kbcat: expedition
   system: {weightBase: 0.1, valueBase: 2, qualityBase: 0, durabilityBase: 2}
 ---
 

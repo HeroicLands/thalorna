@@ -4,10 +4,14 @@ name: {full: "Linen, per sq yard"}
 type: miscgear
 description: "Light flax cloth, somewhat coarse, cheap colours; the common shift and shirt cloth."
 tags: [clothing]
-data: {kind: miscgear, icon: sohl-none-icon-rolledcloth, templatePriority: 0, packFolder: textile}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-rolledcloth
+  category: cloth
+  templatePriority: 0
+  packFolder: textile
 sohl:
   craft: {skill: txtl, secondary: []}
-  kbcat: cloth
   system: {weightBase: 0.375, valueBase: 4, qualityBase: 0, durabilityBase: 5}
 ---
 

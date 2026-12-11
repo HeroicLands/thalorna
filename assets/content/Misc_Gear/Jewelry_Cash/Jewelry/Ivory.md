@@ -4,10 +4,14 @@ name: {full: Ivory}
 type: miscgear
 description: "Polished tooth of great beasts; creamy white, carved into combs, buttons, ornaments."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: jewelry}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: jewelry
+  templatePriority: 0
+  packFolder: jewelry
 sohl:
   craft: {skill: srvl, secondary: []}
-  kbcat: jewelry
   system: {weightBase: 0.0625, valueBase: 16, qualityBase: 0, durabilityBase: 3}
 ---
 

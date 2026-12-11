@@ -4,10 +4,14 @@ name: {full: "Wheelbarrow"}
 type: miscgear
 description: "Single-wheeled barrow for moving earth, stone, or dung by hand."
 tags: [tack]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: tack}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: tack
+  templatePriority: 0
+  packFolder: tack
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: tack
   system: {weightBase: 24, valueBase: 10, qualityBase: 0, durabilityBase: 5}
 ---
 

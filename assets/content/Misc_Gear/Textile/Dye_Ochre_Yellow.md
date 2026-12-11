@@ -4,10 +4,14 @@ name: {full: "Dye, Ochre Yellow"}
 type: miscgear
 description: "Ground ochre with iron mordants; earthy mustard yellow for peasant cloth."
 tags: [clothing]
-data: {kind: miscgear, icon: sohl-none-icon-roundpotion, templatePriority: 0, packFolder: textile}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-roundpotion
+  category: dye
+  templatePriority: 0
+  packFolder: textile
 sohl:
   craft: {skill: herb, secondary: []}
-  kbcat: dye
   system: {weightBase: 0.0625, valueBase: 30, qualityBase: 0, durabilityBase: 1}
 ---
 

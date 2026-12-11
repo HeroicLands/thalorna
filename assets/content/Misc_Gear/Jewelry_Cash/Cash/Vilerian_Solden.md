@@ -4,10 +4,9 @@ name: {full: Vilérian Solden, vyl: [Solden]}
 type: miscgear
 description: "Imperial gold coin of the Tarmeks Orzan; the largest Vilérian denomination."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: 0, packFolder: cash}
+data: {kind: miscgear, icon: icon-coinsbdg, category: cash, templatePriority: 0, packFolder: cash}
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: cash
   system: {weightBase: 0.033, valueBase: 160, qualityBase: 0, durabilityBase: 3}
 ---
 

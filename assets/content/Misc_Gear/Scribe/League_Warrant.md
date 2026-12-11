@@ -4,8 +4,13 @@ name: {full: League Warrant}
 type: miscgear
 description: "The Corsair League's sealed paper naming a captain and her hull as members under the League's charter: berths, customs passed, a sword on any Taruzelian quay, and the difference between a corsair and a pirate."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: scribe}
-sohl: {kbcat: scribe, system: {weightBase: 0.05, valueBase: 0, qualityBase: 0, durabilityBase: 3}}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: scribe
+  templatePriority: null
+  packFolder: scribe
+sohl: {system: {weightBase: 0.05, valueBase: 0, qualityBase: 0, durabilityBase: 3}}
 ---
 
 A captain who sails under the [[affiliation-corsairleg|Corsair League]] carries its warrant: a sheet of heavy paper under the League's seal from [[affiliation-yamuzel|Yamuzel]], naming the captain, the hull and the owner, and citing the charter the [[affiliation-grandcouncil|Grand Council]] granted the League to protect Taruzelian commerce. It is kept in the master's cabin in a tin case, and a harbormaster's clerk asks to see it before anything else.

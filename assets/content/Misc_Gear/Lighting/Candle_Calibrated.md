@@ -4,10 +4,14 @@ name: {full: "Candle, Calibrated"}
 type: miscgear
 description: "Marked candle burned to measure hours; favored by scribes, scholars, astrologers."
 tags: [lighting]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: lighting}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: lighting
+  templatePriority: 0
+  packFolder: lighting
 sohl:
   craft: {skill: anmcft, secondary: []}
-  kbcat: lighting
   system: {weightBase: 0.5, valueBase: 10, qualityBase: 0, durabilityBase: 7}
 ---
 

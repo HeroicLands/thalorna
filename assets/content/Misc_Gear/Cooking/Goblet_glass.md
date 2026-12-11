@@ -4,10 +4,14 @@ name: {full: "Goblet, glass"}
 type: miscgear
 description: "Stemmed glass goblet; rare and costly for formal feasts and display."
 tags: [cooking]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: cooking}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: cooking
+  templatePriority: 0
+  packFolder: cooking
 sohl:
   craft: {skill: glas, secondary: []}
-  kbcat: cooking
   system: {weightBase: 0.5, valueBase: 48, qualityBase: 0, durabilityBase: 2}
 ---
 

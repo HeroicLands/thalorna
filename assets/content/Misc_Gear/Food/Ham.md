@@ -4,10 +4,14 @@ name: {full: Ham}
 type: miscgear
 description: "Salt-cured smoked hog hind leg; sliced thin or diced, keeps months."
 tags: [food]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: food}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: food
+  templatePriority: 0
+  packFolder: food
 sohl:
   craft: {skill: anmcft, secondary: []}
-  kbcat: food
   system: {weightBase: 1, valueBase: 1, qualityBase: 0, durabilityBase: 0}
 ---
 

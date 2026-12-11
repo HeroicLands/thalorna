@@ -4,10 +4,14 @@ name: {full: "Rations, Standard"}
 type: miscgear
 description: "Bread, dried meat, cheese, fruit bundle for traveler's day of moderate labor."
 tags: [food]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: food}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: food
+  templatePriority: 0
+  packFolder: food
 sohl:
   craft: {skill: cook, secondary: []}
-  kbcat: food
   system: {weightBase: 3, valueBase: 2, qualityBase: 0, durabilityBase: 7}
 ---
 

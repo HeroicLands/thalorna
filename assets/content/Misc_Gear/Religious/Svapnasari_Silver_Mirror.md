@@ -4,9 +4,13 @@ name: {full: Svapnasari Silver Mirror}
 type: miscgear
 description: "The polished silver disc a Dorshaka reads for a petitioner during the Mirror Year, without refusing a reading or accepting a fee."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: religious}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: religious
+  templatePriority: null
+  packFolder: religious
 sohl:
-  kbcat: religious
   craft: {skill: mtlc, secondary: []}
   system: {weightBase: 1, valueBase: 180, qualityBase: 0, durabilityBase: 9}
 ---

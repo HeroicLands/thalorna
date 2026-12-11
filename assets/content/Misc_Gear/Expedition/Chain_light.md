@@ -4,10 +4,14 @@ name: {full: "Chain, light"}
 type: miscgear
 description: "Thinner pliable iron link chain; secures smaller items and restrains prisoners' wrists."
 tags: [expedition]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  templatePriority: 0
+  packFolder: expedition
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: expedition
   system: {weightBase: 1, valueBase: 2, qualityBase: 0, durabilityBase: 7}
 ---
 

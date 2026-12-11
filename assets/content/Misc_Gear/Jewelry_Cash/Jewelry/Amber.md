@@ -4,10 +4,14 @@ name: {full: Amber}
 type: miscgear
 description: "Fossilized golden resin; craftspeople carve or polish into beads and ornaments."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: jewelry}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: jewelry
+  templatePriority: 0
+  packFolder: jewelry
 sohl:
   craft: {skill: mnrl, secondary: []}
-  kbcat: jewelry
   system: {weightBase: 0.0625, valueBase: 50, qualityBase: 0, durabilityBase: 1}
 ---
 

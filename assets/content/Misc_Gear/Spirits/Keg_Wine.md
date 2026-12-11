@@ -4,10 +4,14 @@ name: {full: Keg Wine}
 type: miscgear
 description: "Common wine keg; cheaper than aged; served at feasts and better tables."
 tags: [spirits]
-data: {kind: miscgear, icon: sohl-none-icon-winebottle, templatePriority: 0, packFolder: spirits}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-winebottle
+  category: spirits
+  templatePriority: 0
+  packFolder: spirits
 sohl:
   craft: {skill: brew, secondary: []}
-  kbcat: spirits
   system: {weightBase: 72, valueBase: 180, qualityBase: 0, durabilityBase: 0}
 ---
 

@@ -4,10 +4,14 @@ name: {full: Pigeon}
 type: miscgear
 description: "Mild tender meat from trapped cotes, small carcass rich with fat."
 tags: [food]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: food}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: food
+  templatePriority: 0
+  packFolder: food
 sohl:
   craft: {skill: srvl, secondary: []}
-  kbcat: food
   system: {weightBase: 1, valueBase: 1.75, qualityBase: 0, durabilityBase: 0}
 ---
 

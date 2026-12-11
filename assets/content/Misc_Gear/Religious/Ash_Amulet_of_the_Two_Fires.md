@@ -4,10 +4,13 @@ name: {full: Ash-Amulet of the Two Fires, en: [Ash Token, Two-Fires Token]}
 type: miscgear
 description: "A clay disc pressed with ash from the altar of the Temple of Two Fires in Kudumel, stamped with Ústaron's anvil on one face and Ataros's flame on the other, sold in the gate passage to travelers bound for the road or the sea."
 tags: []
-data: {kind: miscgear, icon: icon-firebdg, templatePriority: null, packFolder: religious}
-sohl:
-  kbcat: religious
-  system: {weightBase: 0.02, valueBase: 0.25, qualityBase: 0, durabilityBase: 2}
+data:
+  kind: miscgear
+  icon: icon-firebdg
+  category: religious
+  templatePriority: null
+  packFolder: religious
+sohl: {system: {weightBase: 0.02, valueBase: 0.25, qualityBase: 0, durabilityBase: 2}}
 ---
 
 In the gate passage of the [[place-twofirestemple|Temple of Two Fires]] in [[place-qudumel2|Kudumel]] the fire-keepers sell ash-amulets: small discs of clay, pressed with ash swept from the altar of the eternal flame, the size of a coin and pierced for a cord. One face is stamped with the anvil under its sheltering flame, the sign of [[lore-ustarondty|Ústaron]], whose forge-fire burns in the temple's hall of the Twelve. The other carries the altar-flame in its ring of sparks, the flame of [[lore-atarosdty|Ataros]] that has burned in the fire-house since before the empire came to the islands.

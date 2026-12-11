@@ -4,10 +4,14 @@ name: {full: "Drum, hand"}
 type: miscgear
 description: "Shallow frame drum played with palms; quick bright voice; favored by minstrels."
 tags: [music]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: music}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: music
+  templatePriority: 0
+  packFolder: music
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: music
   system: {weightBase: 4, valueBase: 36, qualityBase: 0, durabilityBase: 5}
 ---
 

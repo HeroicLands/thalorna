@@ -4,10 +4,14 @@ name: {full: "Flute, iron"}
 type: miscgear
 description: "Iron pipe with fipple and finger holes; bright piercing voice; durable, weather-resistant."
 tags: [music]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: music}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: music
+  templatePriority: 0
+  packFolder: music
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: music
   system: {weightBase: 1, valueBase: 18, qualityBase: 0, durabilityBase: 7}
 ---
 

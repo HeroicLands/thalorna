@@ -4,10 +4,9 @@ name: {full: Tantsou Ta Token}
 type: miscgear
 description: "Holed iron token coin of 1 ta; the small change of the Tantsou markets, worthless outside the empire."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: 0, packFolder: cash}
+data: {kind: miscgear, icon: icon-coinsbdg, category: cash, templatePriority: 0, packFolder: cash}
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: cash
   system: {weightBase: 0.012, valueBase: 0.125, qualityBase: 0, durabilityBase: 3}
 ---
 

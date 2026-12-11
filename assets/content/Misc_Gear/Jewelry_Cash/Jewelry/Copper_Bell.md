@@ -4,9 +4,13 @@ name: {full: Copper Bell}
 type: miscgear
 description: "A small cast copper bell of southern make; it reaches the One Fire across the desert at a high price."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: jewelry}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: jewelry
+  templatePriority: null
+  packFolder: jewelry
 sohl:
-  kbcat: jewelry
   craft: {skill: mtlc, secondary: []}
   system: {weightBase: 0.1, valueBase: 60, qualityBase: 0, durabilityBase: 8}
 ---

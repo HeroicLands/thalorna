@@ -4,10 +4,14 @@ name: {full: "Pen, wood"}
 type: miscgear
 description: "Fruitwood or ash charred tip; cheap disposable; suits paper, cloth, tallies."
 tags: [scribe]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: scribe}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: scribe
+  templatePriority: 0
+  packFolder: scribe
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: scribe
   system: {weightBase: 0.1, valueBase: 1, qualityBase: 0, durabilityBase: 3}
 ---
 

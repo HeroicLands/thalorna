@@ -7,11 +7,11 @@ tags: [expedition]
 data:
   kind: miscgear
   icon: sohl-none-icon-herbsbundle
+  category: expedition
   templatePriority: 0
   packFolder: expedition
 sohl:
   craft: {skill: agri, secondary: []}
-  kbcat: expedition
   system: {weightBase: 0.0625, valueBase: 2, qualityBase: 0, durabilityBase: 0}
 ---
 

@@ -4,10 +4,9 @@ name: {full: Gold Crown}
 type: miscgear
 description: "Royal-sealed coin of alloyed gold; the great coin of merchants, nobles and the crown."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: coinsbdg, templatePriority: 0, packFolder: cash}
+data: {kind: miscgear, icon: coinsbdg, category: cash, templatePriority: 0, packFolder: cash}
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: cash
   system: {weightBase: 0.0077, valueBase: 35, qualityBase: 0, durabilityBase: 7}
 ---
 

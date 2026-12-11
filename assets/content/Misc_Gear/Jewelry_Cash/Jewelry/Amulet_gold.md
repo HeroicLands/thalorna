@@ -4,10 +4,14 @@ name: {full: "Amulet, gold"}
 type: miscgear
 description: "Heavy gold pendant worn at the throat; a charm and a fortune together."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: jewelry}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: jewelry
+  templatePriority: 0
+  packFolder: jewelry
 sohl:
   craft: {skill: jewl, secondary: [mtlc]}
-  kbcat: jewelry
   system: {weightBase: 0.1, valueBase: 492, qualityBase: 0, durabilityBase: 2}
 ---
 

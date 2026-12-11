@@ -4,9 +4,13 @@ name: {full: Osket Guide-Cord}
 type: miscgear
 description: "A knotted length of hide recording a route across the wall; unreadable to a lowlander and never sold to one."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: scribe}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: scribe
+  templatePriority: null
+  packFolder: scribe
 sohl:
-  kbcat: scribe
   craft: {skill: txtl, secondary: []}
   system: {weightBase: 0.1, valueBase: 5, qualityBase: 0, durabilityBase: 6}
 ---

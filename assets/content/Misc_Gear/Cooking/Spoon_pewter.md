@@ -4,10 +4,14 @@ name: {full: "Spoon, pewter"}
 type: miscgear
 description: "Cast pewter spoon with deepened bowl for eating and stirring cooking."
 tags: [cooking]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: cooking}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: cooking
+  templatePriority: 0
+  packFolder: cooking
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: cooking
   system: {weightBase: 0, valueBase: 4, qualityBase: 0, durabilityBase: 3}
 ---
 

@@ -7,11 +7,11 @@ tags: [spirits]
 data:
   kind: miscgear
   icon: sohl-none-icon-jeweledchalice
+  category: spirits
   templatePriority: 0
   packFolder: spirits
 sohl:
   craft: {skill: brew, secondary: []}
-  kbcat: spirits
   system: {weightBase: 0.5, valueBase: 2.5, qualityBase: 0, durabilityBase: 0}
 ---
 

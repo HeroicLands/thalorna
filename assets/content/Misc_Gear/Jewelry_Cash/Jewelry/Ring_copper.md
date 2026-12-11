@@ -4,10 +4,14 @@ name: {full: "Ring, copper"}
 type: miscgear
 description: "Cheap copper band; stains the finger green, sold at every fair and festival."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: jewelry}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: jewelry
+  templatePriority: 0
+  packFolder: jewelry
 sohl:
   craft: {skill: jewl, secondary: [mtlc]}
-  kbcat: jewelry
   system: {weightBase: 0.03, valueBase: 6, qualityBase: 0, durabilityBase: 3}
 ---
 

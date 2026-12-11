@@ -4,9 +4,13 @@ name: {full: K'otsel Cord, kiichek: [K'otsel]}
 type: miscgear
 description: "A cord of colored threads knotted in a system only trained readers decode; it carries numbers, tribute tallies and the day's count."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: scribe}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: scribe
+  templatePriority: null
+  packFolder: scribe
 sohl:
-  kbcat: scribe
   craft: {skill: txtl, secondary: []}
   system: {weightBase: 0.2, valueBase: 15, qualityBase: 0, durabilityBase: 6}
 ---

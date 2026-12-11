@@ -4,10 +4,14 @@ name: {full: Torch}
 type: miscgear
 description: "Pitch-wrapped oakwood torch; bright, hot flame; common guard light, expendable."
 tags: [lighting]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: lighting}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: lighting
+  templatePriority: 0
+  packFolder: lighting
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: lighting
   system: {weightBase: 1, valueBase: 1, qualityBase: 0, durabilityBase: 9}
 ---
 

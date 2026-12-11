@@ -4,10 +4,14 @@ name: {full: "Holy Symbol, iron"}
 type: miscgear
 description: "Forged iron token of a god, plain and heavy; a smith's or soldier's symbol."
 tags: [religious]
-data: {kind: miscgear, icon: sohl-none-icon-prayer, templatePriority: 0, packFolder: religious}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-prayer
+  category: religious
+  templatePriority: 0
+  packFolder: religious
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: religious
   system: {weightBase: 0.1, valueBase: 12, qualityBase: 0, durabilityBase: 5}
 ---
 

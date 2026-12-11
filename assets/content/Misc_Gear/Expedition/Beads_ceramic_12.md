@@ -4,10 +4,14 @@ name: {full: "Beads, ceramic, 12"}
 type: miscgear
 description: "Dozen fired clay beads, glazed in colour; cheap ornament and small trade goods."
 tags: [expedition]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  templatePriority: 0
+  packFolder: expedition
 sohl:
   craft: {skill: cmcs, secondary: []}
-  kbcat: expedition
   system: {weightBase: 2, valueBase: 6, qualityBase: 0, durabilityBase: 2}
 ---
 

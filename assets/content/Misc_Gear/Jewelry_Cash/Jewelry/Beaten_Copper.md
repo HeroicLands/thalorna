@@ -4,9 +4,13 @@ name: {full: Beaten Copper}
 type: miscgear
 description: "A shield-shaped sheet of copper with its own name and history; the greatest gift on the Cedar coast."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: jewelry}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: jewelry
+  templatePriority: null
+  packFolder: jewelry
 sohl:
-  kbcat: jewelry
   craft: {skill: mtlc, secondary: []}
   system: {weightBase: 6, valueBase: 600, qualityBase: 0, durabilityBase: 30}
 ---

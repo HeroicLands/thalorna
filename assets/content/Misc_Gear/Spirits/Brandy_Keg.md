@@ -4,10 +4,14 @@ name: {full: "Brandy, Keg"}
 type: miscgear
 description: "Distilled wine spirit in sealed keg; merchant treasure, used sparingly as medicine."
 tags: [spirits]
-data: {kind: miscgear, icon: sohl-none-icon-brandybottle, templatePriority: 0, packFolder: spirits}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-brandybottle
+  category: spirits
+  templatePriority: 0
+  packFolder: spirits
 sohl:
   craft: {skill: brew, secondary: []}
-  kbcat: spirits
   system: {weightBase: 85, valueBase: 360, qualityBase: 0, durabilityBase: 0}
 ---
 

@@ -4,10 +4,14 @@ name: {full: Khelathi Silver Qelu, en: [Silver Qelu, Silver Qezelet]}
 type: miscgear
 description: "Temple-attested silver weight-piece of one qelu; the wage and market denomination."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: 0, packFolder: regkhposs}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: cash
+  templatePriority: 0
+  packFolder: regkhposs
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: cash
   system: {weightBase: 0.005, valueBase: 2, qualityBase: 0, durabilityBase: 3}
 ---
 

@@ -4,10 +4,13 @@ name: {full: A Blindfold of the Cloud Pass}
 type: miscgear
 description: "The woven band that binds the eyes of an outsider admitted inland, worn from the foot of the outer face to the terraces below the inner face."
 tags: [kalihara]
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: expedition}
-sohl:
-  kbcat: expedition
-  system: {weightBase: 0.1, valueBase: 0, qualityBase: 0, durabilityBase: 4}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: expedition
+  templatePriority: null
+  packFolder: expedition
+sohl: {system: {weightBase: 0.1, valueBase: 0, qualityBase: 0, durabilityBase: 4}}
 ---
 
 The blindfold used at [[place-klhrcldpss|the Cloud Pass]] is a band woven in the village of [[place-avoluthei|Avoluthei]], close enough in the weave that no light passes through it. [[affiliation-lineageavoluthei|The lineage Avoluthei]] binds it over an admitted outsider's eyes at the foot of the outer face.

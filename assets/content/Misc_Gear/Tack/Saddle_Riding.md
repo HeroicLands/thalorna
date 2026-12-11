@@ -4,10 +4,14 @@ name: {full: "Saddle, Riding"}
 type: miscgear
 description: "Ash-wood and leather frame, high pommel and cantle; supports rider comfortably."
 tags: [tack]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: tack}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: tack
+  templatePriority: 0
+  packFolder: tack
 sohl:
   craft: {skill: hide, secondary: []}
-  kbcat: tack
   system:
     weightBase: 10
     valueBase: 80

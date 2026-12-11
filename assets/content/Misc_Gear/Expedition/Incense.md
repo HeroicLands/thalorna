@@ -4,10 +4,14 @@ name: {full: Incense}
 type: miscgear
 description: "Frankincense, myrrh, or eastern spices; marks holy occasions and scents chambers."
 tags: [expedition]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  templatePriority: 0
+  packFolder: expedition
 sohl:
   craft: {skill: pfmy, secondary: []}
-  kbcat: expedition
   system: {weightBase: 0.0625, valueBase: 12, qualityBase: 0, durabilityBase: 0}
 ---
 

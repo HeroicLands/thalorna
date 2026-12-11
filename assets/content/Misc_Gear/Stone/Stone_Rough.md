@@ -4,10 +4,14 @@ name: {full: "Stone, Rough"}
 type: miscgear
 description: "Unsquared fieldstone blocks; cheap practical; barn walls, boundary fences."
 tags: [stone]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: stone}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: stone
+  templatePriority: 0
+  packFolder: stone
 sohl:
   craft: {skill: mnrl, secondary: []}
-  kbcat: stone
   system: {weightBase: 400, valueBase: 0.5, qualityBase: 0, durabilityBase: 8}
 ---
 

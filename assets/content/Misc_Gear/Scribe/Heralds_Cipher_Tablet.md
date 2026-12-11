@@ -4,8 +4,13 @@ name: {full: Heralds' Cipher-Tablet, en: [Cipher-Tablet, Herald's Tablet]}
 type: miscgear
 description: "The wax tablet of a herald of the Imperial College of Heralds, written in the College's cipher of arms, in which a herald notes in a few strokes who stood where, wore what and walked beside whom."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: scribe}
-sohl: {kbcat: scribe, system: {weightBase: 0.5, valueBase: 2, qualityBase: 0, durabilityBase: 5}}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: scribe
+  templatePriority: null
+  packFolder: scribe
+sohl: {system: {weightBase: 0.5, valueBase: 2, qualityBase: 0, durabilityBase: 5}}
 ---
 
 A herald of the [[affiliation-imprlhrlds|Imperial College of Heralds]] goes to every ceremony with a cipher-tablet hung at his belt: two leaves of boxwood in a leather case, filled with black wax and written with a bronze stylus. He writes on it in the College's cipher of arms, a shorthand of marks for the four estates, the metals of the liveries and the charges on the shields, so that a herald at a funeral can note in a dozen strokes which houses stood where, who wore whose colors and who walked beside whom. The marks are taught to pursuivants with the roll of arms, and outside the College almost nobody reads them.

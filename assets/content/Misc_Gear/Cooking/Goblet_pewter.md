@@ -4,10 +4,14 @@ name: {full: "Goblet, pewter"}
 type: miscgear
 description: "Stemmed pewter goblet for merchants and minor lords' formal tables."
 tags: [cooking]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: cooking}
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: cooking
+  templatePriority: 0
+  packFolder: cooking
 sohl:
   craft: {skill: mtlc, secondary: []}
-  kbcat: cooking
   system: {weightBase: 1, valueBase: 3, qualityBase: 0, durabilityBase: 3}
 ---
 
