@@ -4,8 +4,13 @@ name: {full: Introverted}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 An introverted person turns inward and finds comfort in solitude or in small, close company. Quiet thought or a few close friends restore them more than any large gathering. Introversion is no fault in itself, and it gives time for thought and rest, but too much of it leads a person to withdraw from company, live alone, and struggle to make friends.

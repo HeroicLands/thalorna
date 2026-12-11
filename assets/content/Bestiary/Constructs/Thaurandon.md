@@ -8,6 +8,7 @@ tags: [construct, image-needed]
 data:
   packFolder: constructs
   icon: icon-person
+  category: construct
   templatePriority: null
   archetypes: []
   occupation: null
@@ -25,7 +26,6 @@ data:
     complexion: []
     extra_features: []
 sohl:
-  kbcat: construct
   attrRollFormula: {str: 1d6+33, agl: 1d4+3, per: 1d6+13}
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 36}}

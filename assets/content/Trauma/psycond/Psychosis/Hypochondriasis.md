@@ -4,8 +4,13 @@ name: {full: Hypochondriasis}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psypsychosis, system: {category: impulse}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psypsychosis
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: impulse}}
 ---
 
 Hypochondriasis, also called health anxiety, is a fixed belief that one is gravely ill when a healer finds little or nothing wrong. A person with it takes the ordinary feelings of the body for signs of a terrible sickness. The constant worry eats into their daily life, their friendships and their peace of mind, until fear of illness consumes them.

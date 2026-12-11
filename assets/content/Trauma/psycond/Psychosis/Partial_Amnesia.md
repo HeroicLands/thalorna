@@ -4,8 +4,13 @@ name: {full: Partial Amnesia}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psypsychosis, system: {category: disorder}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psypsychosis
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: disorder}}
 ---
 
 Partial Amnesia is the loss of the memory of certain events, people or stretches of time, while the rest of a person's memory stays whole. It can come from a buried horror, or the dread of some terrifying event or time. The mind may wall off memories too painful or overwhelming to keep, or the loss may come from an injury to the head. The sufferer is often confused and frustrated, above all when something reminds them of what they have lost, and they struggle to fit the missing pieces of their past back together.

@@ -8,6 +8,7 @@ tags: [folk]
 data:
   packFolder: folk
   icon: icon-person
+  category: grukar
   templatePriority: null
   archetypes: []
   occupation: null
@@ -26,7 +27,6 @@ data:
     complexion: []
     extra_features: []
 sohl:
-  kbcat: grukar
   attrRollFormula:
     str: 1d6+13
     end: 1d6+14

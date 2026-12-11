@@ -4,8 +4,13 @@ name: {full: Practical}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A practical person looks for the realistic, thrifty, workable way to solve a problem or do the day's work. They choose whatever works best in the moment, preferring the simple and the useful to airy notions or the pull of feeling. They are grounded, ready to act, and intent on plain results. Practicality yields answers that work, but it can come across as rigid, or as scornful of invention and of feeling.

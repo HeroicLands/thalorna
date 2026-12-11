@@ -7,11 +7,11 @@ description: "The hard edge-of-hand blow of the Kharessa, struck with the hand h
 tags: [bethua, unarmed]
 data:
   icon: sohl-none-icon-punchblast
+  category: unarmed
   templatePriority: null
   parentSkill: charissa
   packFolder: combatskills
 sohl:
-  kbcat: unarmed
   strikeMode:
     type: melee
     shortcode: chrsschop

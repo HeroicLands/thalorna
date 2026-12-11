@@ -4,8 +4,13 @@ name: {full: Frivolous}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A frivolous person is lighthearted and shallow, and takes little seriously. They put fun, amusement and passing pleasures ahead of their duties. A light heart brings joy, but frivolity taken further turns to irresponsibility, neglected duties, and no thought for what follows.

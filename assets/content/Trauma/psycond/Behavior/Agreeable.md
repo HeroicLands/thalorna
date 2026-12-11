@@ -4,8 +4,13 @@ name: {full: Agreeable}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 An agreeable person works with others, feels for them, and stands by them. They put peace and good will first and will often give ground to avoid a quarrel. They are kind, courteous and mindful of others' feelings, and their neighbors like them well. Taken too far, though, agreeableness leads a person to bury their own needs and opinions to keep the peace.

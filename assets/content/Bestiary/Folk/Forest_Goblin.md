@@ -8,6 +8,7 @@ tags: [folk]
 data:
   packFolder: folk
   icon: icon-person
+  category: goblin
   templatePriority: null
   archetypes: []
   occupation: null
@@ -26,7 +27,6 @@ data:
     complexion: []
     extra_features: []
 sohl:
-  kbcat: goblin
   attrRollFormula:
     str: 1d4+5
     end: 1d4+6

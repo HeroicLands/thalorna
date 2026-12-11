@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "A lean, quick, wary canine of the open plains and brush, a scavenger and small-game hunter that lives alone, in pairs or in loose family packs and is seldom caught."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-wolfhead, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-wolfhead, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d6+5
     end: 1d6+11

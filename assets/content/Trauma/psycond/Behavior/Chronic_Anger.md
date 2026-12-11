@@ -4,8 +4,13 @@ name: {full: Chronic Anger}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: impulse}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: impulse}}
 ---
 
 Chronic Anger is an anger that lasts and never lets go, shaping a person's days and souring their friendships. It may smolder beneath the surface as irritability and frustration, or break out in frequent fits of temper. The sufferer still gets along among people, but they take offense quickly at slights, real or imagined, and their friendships strain and they find themselves more and more alone. In time it may grow into a fierce anger that wrecks their life and their standing.

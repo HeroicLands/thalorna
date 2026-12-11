@@ -4,8 +4,13 @@ name: {full: Schizophrenia}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psypsychosis, system: {category: impulse}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psypsychosis
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: impulse}}
 ---
 
 Schizophrenia is a grave sickness of the mind that changes how a person thinks, feels and acts. The schizophrenic suffers delusions, sees and hears things that are not there, thinks in a jumble, and loses hold of what is real. The symptoms vary in strength, but at its worst schizophrenia wrecks a person's power to live their life, leaving them alone, suspicious and unsteady of mood.

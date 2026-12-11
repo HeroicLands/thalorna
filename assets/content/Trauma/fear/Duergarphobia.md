@@ -4,8 +4,13 @@ name: {full: Duergarphobia}
 type: trauma
 subType: fear
 tags: []
-data: {kind: fear, icon: sohl-none-icon-dread, templatePriority: 0, packFolder: phobias}
-sohl: {kbcat: phobias, system: {category: none, levelBase: 0}}
+data:
+  kind: fear
+  icon: sohl-none-icon-dread
+  category: phobias
+  templatePriority: 0
+  packFolder: phobias
+sohl: {system: {category: none, levelBase: 0}}
 ---
 
 Duergarphobia is a deep, unreasoning fear of dwarves, above all the dwarves of the tales: stout, strong, and skilled at mining, smithing and life beneath the ground. Many peoples think of dwarves as hardworking and honorable; a person with duergarphobia is gripped by dread on meeting one or even thinking of one. The fear usually fixes on their looks, their life underground or the hidden powers credited to them, and the sufferer avoids every story, place or picture that involves dwarves.

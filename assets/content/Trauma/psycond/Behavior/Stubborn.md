@@ -4,8 +4,13 @@ name: {full: Stubborn}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 A stubborn person resists change, clings to their opinions and decisions, and will not give ground, even in the face of reason or evidence. They hold firmly to what they believe and stand their ground whatever happens. The trait can show determination and conviction, but too much of it makes a person unbending, strains their friendships, and costs them chances to grow or to work with others.

@@ -4,8 +4,13 @@ name: {full: Anthophobia}
 type: trauma
 subType: fear
 tags: []
-data: {kind: fear, icon: sohl-none-icon-dread, templatePriority: 0, packFolder: phobias}
-sohl: {kbcat: phobias, system: {category: none, levelBase: 0}}
+data:
+  kind: fear
+  icon: sohl-none-icon-dread
+  category: phobias
+  templatePriority: 0
+  packFolder: phobias
+sohl: {system: {category: none, levelBase: 0}}
 ---
 
 Anthophobia is an intense, irrational fear of flowers. People with anthophobia may experience a range of symptoms when they think about, see, or are near flowers.

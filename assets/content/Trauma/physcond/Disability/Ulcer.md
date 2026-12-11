@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: trait}}
+sohl: {system: {category: trait}}
 ---
 
 An ulcer is an open sore on the skin or inside the body, most often in the stomach or the gut. Sickness, long use of certain remedies, or a sour stomach can cause one. Once it forms it brings discomfort and pain, and worse depending on how deep it runs and where it lies. Left untreated, an ulcer does further harm over time: it bleeds, festers, or eats right through the flesh around it.

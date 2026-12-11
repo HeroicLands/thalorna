@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "A powerfully built wild goat of the desert cliffs, the supreme climbing specialist scaling sheer rock faces and canyon escarpments with ease."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-goat, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-goat, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d6+8
     end: 1d6+9

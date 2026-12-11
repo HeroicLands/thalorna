@@ -4,8 +4,13 @@ name: {full: Absent-Minded}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 An absent-minded person is forgetful, easily distracted, and often lost in thought. They struggle to keep their mind on the task in hand, forget what they promised to be at, and seem far away from what goes on around them, caught up in daydreams or their own concerns. The trait can be harmless or even charming, but too much of it leads to neglected duties, misunderstandings, and friction at home and at work.

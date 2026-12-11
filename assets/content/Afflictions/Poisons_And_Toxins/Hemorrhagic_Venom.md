@@ -8,14 +8,13 @@ tags: []
 data:
   kind: poisontoxin
   icon: sohl-none-icon-poisonbottle
+  category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins
   onsetDurationFormula: 1800
   healingCheckDurationFormula: 3600
   resolutionDurationFormula: 1d3*86400
-sohl:
-  kbcat: poisontoxin
-  system: {levelBase: 1, healingRateBase: 3, contagionIndexBase: 3, transmission: vector}
+sohl: {system: {levelBase: 1, healingRateBase: 3, contagionIndexBase: 3, transmission: vector}}
 ---
 
 Hemorrhagic venom causes widespread bleeding and disrupts the body's ability to clot blood. These toxins lead to extensive internal and external bleeding due to their effect on blood vessel integrity and platelet function. Initial symptoms include severe pain and swelling at the injection site, rapidly followed by bruising and bleeding from gums, nose, and other mucous membranes. Hemorrhagic venom can lead to hemorrhagic shock, organ failure, and death if not treated promptly. The toxins damage capillaries and blood vessels, causing a loss of blood and plasma, and impair clotting mechanisms, leading to disseminated intravascular coagulation.

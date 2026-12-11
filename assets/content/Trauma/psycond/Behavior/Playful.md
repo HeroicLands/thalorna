@@ -4,8 +4,13 @@ name: {full: Playful}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: impulse}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: impulse}}
 ---
 
 A playful person is lighthearted and fun-loving, with a ready wit, a love of the moment, and a wish to bring others joy. They meet life with a sense of fun, take little too seriously, and use humor to ease tension or brighten the mood. Playfulness makes for a lively, cheerful company, but too much of it seems a want of seriousness, above all when a moment calls for attention or discipline.

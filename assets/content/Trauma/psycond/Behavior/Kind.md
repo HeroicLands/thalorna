@@ -4,8 +4,13 @@ name: {full: Kind}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Kind refers to an individual's natural inclination to be compassionate, caring, and considerate towards others. A kind person often goes out of their way to help and comfort others, even when there is nothing in it for themselves. Kindness earns trust and draws a community together. However, excessive kindness can sometimes lead to self-sacrifice, allowing others to take advantage of the individual, or the neglect of personal needs.

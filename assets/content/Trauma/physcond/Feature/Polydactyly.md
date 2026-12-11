@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physfeature
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physfeature, system: {category: trait}}
+sohl: {system: {category: trait}}
 ---
 
 Polydactyly is a condition wherein a person is born with extra digits—additional fingers on a hand or additional toes on a foot. The extra digit may be fully formed and functional, partially developed, or rudimentary. To some, such a person is marked by fortune; to others, they bear a sign of supernatural touch or divine displeasure. In superstitious villages, a polydactyl child's fate often depends entirely on whether the first person to see them interprets the mark as blessing or curse.

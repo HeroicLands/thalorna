@@ -4,8 +4,13 @@ name: {full: Diligent}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A diligent person puts steady, careful effort into their work and their duties. They are devoted, thorough and persistent, and finish what they do with precision and care. Diligent people take pride in doing things properly, so their work is good and they can be relied on. Too much diligence, though, turns into perfectionism, overwork, or a stiffness when things do not go to plan.

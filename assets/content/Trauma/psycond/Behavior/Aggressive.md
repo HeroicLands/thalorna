@@ -4,8 +4,13 @@ name: {full: Aggressive}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 An aggressive person meets challenge, conflict and frustration with hostility, a show of dominance, or threats. They want to hold sway over others and will use fear or force to get it. The trait can carry them through a hard moment, but it drives people off and starts fights. At its worst, aggression ends in real harm and broken ties.

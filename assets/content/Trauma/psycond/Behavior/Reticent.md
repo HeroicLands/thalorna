@@ -4,8 +4,13 @@ name: {full: Reticent}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Reticence is the virtue of restraint in speech—the habit of measuring words before they leave the tongue. A reticent person does not scatter opinions like seed corn or seek the ear of every listener. Instead, they speak thoughtfully, sparingly, and only when they judge their words will serve some purpose. In a world of gossip and court intrigue, such quiet is often mistaken for wisdom.

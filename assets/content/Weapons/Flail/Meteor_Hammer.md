@@ -4,9 +4,13 @@ name: {full: Meteor Hammer}
 type: weapongear
 description: "Rope-weighted iron ball whirled; master's devastating entangling reach."
 tags: []
-data: {kind: weapon, icon: icon-bolas, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-bolas
+  category: thrown
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: thrown
   weaponType: Thrown
   system:
     weightBase: 4

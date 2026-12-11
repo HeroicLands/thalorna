@@ -21,7 +21,7 @@ SELECT address.slug                   AS _ref,
        description                    AS "Description"
 FROM notes
 WHERE type = 'being'
-  AND sohl.kbcat = 'construct'
+  AND data.category = 'construct'
 ```
 
 ## See Also {#see-also}

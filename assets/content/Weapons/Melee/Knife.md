@@ -4,10 +4,14 @@ name: {full: Knife}
 type: weapongear
 description: "Single-edged blade for camp work and brawl alike."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-plaindagger, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-plaindagger
+  category: knife
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: mtlc, secondary: [wood]}
-  kbcat: knife
   weaponType: Knife
   system:
     weightBase: 1

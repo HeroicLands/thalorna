@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: impediment}}
+sohl: {system: {category: impediment}}
 ---
 
 Arthritis is swelling and stiffness of the joints, bringing pain and a loss of easy movement. It may strike one joint or many, makes everyday work hard, and usually worsens with the years. A person with arthritis manages it with rest, herbal remedies and changes to the way they live and work, and so keeps as much of their old life as they can.

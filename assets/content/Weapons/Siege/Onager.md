@@ -4,10 +4,14 @@ name: {full: Onager}
 type: weapongear
 description: "Single-arm torsion stone-thrower; kicks like the wild ass it is named for."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-fallingboulder, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-fallingboulder
+  category: siege
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: siege
   weaponType: Siege
   system:
     weightBase: 2000

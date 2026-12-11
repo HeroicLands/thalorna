@@ -4,10 +4,14 @@ name: {full: Falcastra}
 type: weapongear
 description: "Curved-blade polearm for shield-wall sweeping; foot soldier's reach."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-halberd, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-halberd
+  category: polearm
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: polearm
   weaponType: Polearm
   system:
     weightBase: 7

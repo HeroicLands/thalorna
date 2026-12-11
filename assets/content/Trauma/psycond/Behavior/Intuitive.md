@@ -4,8 +4,13 @@ name: {full: Intuitive}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 An intuitive person understands ideas, situations and people by instinct, without reasoning it out step by step. They have a keen awareness and decide on a "gut feeling" rather than by weighing facts and details. Intuition gives quick, sharp judgments, but leaning on it too heavily makes a person overlook important details or fail to test what they assume.

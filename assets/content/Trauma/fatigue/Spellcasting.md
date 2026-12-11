@@ -5,8 +5,13 @@ type: trauma
 subType: fatigue
 description: "Acute windedness from casting a spell."
 tags: []
-data: {kind: physcond, icon: sohl-none-icon-sleepy, templatePriority: 0, packFolder: fatigue}
-sohl: {kbcat: fatigue, system: {category: windedness, levelBase: 1, healingRateBase: 5}}
+data:
+  kind: physcond
+  icon: sohl-none-icon-sleepy
+  category: fatigue
+  templatePriority: 0
+  packFolder: fatigue
+sohl: {system: {category: windedness, levelBase: 1, healingRateBase: 5}}
 ---
 
 Spellcasting fatigue is the body's cost of performing a worked spell to completion. Where invoking calls on a power external to the caster, casting reaches into the caster themselves — and pays the toll in their own aura, stamina, and concentration. Each spell carries its own cost; consecutive spells from the same caster accrue across a working. 0–10 (or more) fatigue per spell, depending on the spell's demand.

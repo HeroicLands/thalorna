@@ -4,8 +4,13 @@ name: {full: Compassionate}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A compassionate person feels deep sympathy for others and cares about their welfare. They go out of their way to help those in need with comfort, care and kindness. They feel others' suffering keenly and are moved to ease it, even at a cost to themselves. Compassion wins close friends, but too much of it leads a person to neglect themselves or wear themselves out, putting everyone's needs before their own.

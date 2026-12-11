@@ -4,8 +4,13 @@ name: {full: Precise}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A precise person works with great accuracy and care for detail, so that every part of their task is exact and carefully measured. They take pains to avoid mistakes and value thoroughness and correctness in their work. Precision is vital in crafts where exact measure and careful planning decide success. It makes for good work, but too much of it turns into perfectionism and delay.

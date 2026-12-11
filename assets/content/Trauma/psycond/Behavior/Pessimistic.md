@@ -4,8 +4,13 @@ name: {full: Pessimistic}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A pessimist expects things to go badly and dwells on the worst that could happen. They foresee trouble or failure and may count a challenge lost before they even try it. Pessimism can spare a person needless risks by readying them for trouble, but more often it costs them chances, disheartens them, and blinds them to what might go well.

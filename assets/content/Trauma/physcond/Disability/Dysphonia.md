@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: impediment}}
+sohl: {system: {category: impediment}}
 ---
 
 Dysphonia is a failing of the voice: it turns hoarse or weak, or the person struggles to speak at all. Left alone, it slowly worsens until the voice is lost entirely (aphonia). Strain, injury, or a sickness that reaches the throat or the nerves can bring it on.

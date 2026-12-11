@@ -5,8 +5,13 @@ type: trauma
 subType: fatigue
 description: "Acute windedness from sustained physical exertion."
 tags: []
-data: {kind: physcond, icon: sohl-none-icon-sleepy, templatePriority: 0, packFolder: fatigue}
-sohl: {kbcat: fatigue, system: {category: windedness, levelBase: 1, healingRateBase: 5}}
+data:
+  kind: physcond
+  icon: sohl-none-icon-sleepy
+  category: fatigue
+  templatePriority: 0
+  packFolder: fatigue
+sohl: {system: {category: windedness, levelBase: 1, healingRateBase: 5}}
 ---
 
 Physical exertion fatigue accrues from all-out physical exertion sustained over more than a few seconds — the urgent, breathless pace of pursuit; melee combat; sprinting; or climbing.

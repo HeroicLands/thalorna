@@ -5,8 +5,13 @@ type: trauma
 subType: fatigue
 description: "Sustained weariness from carrying a heavy load."
 tags: []
-data: {kind: physcond, icon: sohl-none-icon-sleepy, templatePriority: 0, packFolder: fatigue}
-sohl: {kbcat: fatigue, system: {category: weariness, levelBase: 1, healingRateBase: 3}}
+data:
+  kind: physcond
+  icon: sohl-none-icon-sleepy
+  category: fatigue
+  templatePriority: 0
+  packFolder: fatigue
+sohl: {system: {category: weariness, levelBase: 1, healingRateBase: 3}}
 ---
 
 Burden fatigue is the weariness produced by carrying a load — whether walking under it, standing watch in it, or simply sleeping in armor too heavy to shed. The body pays the weight every hour, scaled by effective Encumbrance after the Strength modifier. A character bearing nothing pays nothing; a character bearing much pays much, even at rest. ENC fatigue per hour.

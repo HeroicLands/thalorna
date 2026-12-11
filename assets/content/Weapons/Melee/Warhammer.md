@@ -4,10 +4,14 @@ name: {full: Warhammer}
 type: weapongear
 description: "Flat-faced hammer with spike; one-handed armor-breaker for knights."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-warhammer, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-warhammer
+  category: axe
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: axe
   weaponType: Axe
   system:
     weightBase: 4

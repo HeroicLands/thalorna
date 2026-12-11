@@ -4,8 +4,13 @@ name: {full: Bibliophobia}
 type: trauma
 subType: fear
 tags: []
-data: {kind: fear, icon: sohl-none-icon-dread, templatePriority: 0, packFolder: phobias}
-sohl: {kbcat: phobias, system: {category: none, levelBase: 0}}
+data:
+  kind: fear
+  icon: sohl-none-icon-dread
+  category: phobias
+  templatePriority: 0
+  packFolder: phobias
+sohl: {system: {category: none, levelBase: 0}}
 ---
 
 Bibliophobia is an intense, irrational fear of books. People with bibliophobia may experience a range of symptoms when they think about, see, or are near books.

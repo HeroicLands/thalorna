@@ -5,9 +5,8 @@ type: mystery
 subType: birthsign
 description: "The Goad: restless of body and drawn to hidden things, with no use for field or forge."
 tags: []
-data: {icon: icon-astrology, templatePriority: 0, packFolder: astrokyklos}
+data: {icon: icon-astrology, category: birthsign, templatePriority: 0, packFolder: astrokyklos}
 sohl:
-  kbcat: birthsign
   system:
     levelBase: 0
     skillAptitudes:

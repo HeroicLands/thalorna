@@ -4,10 +4,9 @@ name: {full: Cudgel}
 type: weapongear
 description: "Short heavy-headed bludgeon for close-quarters; sell-sword's preference."
 tags: []
-data: {kind: weapon, icon: club, templatePriority: 0, packFolder: weapons}
+data: {kind: weapon, icon: club, category: club, templatePriority: 0, packFolder: weapons}
 sohl:
   craft: {skill: wood, secondary: []}
-  kbcat: club
   weaponType: Club
   system:
     weightBase: 3

@@ -4,8 +4,13 @@ name: {full: Stoic}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 A stoic person bears pain, hardship and inner turmoil without showing what they feel or seeming moved by it. They are calm, composed and steady in the face of misfortune. Stoicism can be a strength that builds self-mastery and an even temper, but it turns unhealthy when the person buries their feelings until they grow cold and distant, or neglects their own needs and the people around them.

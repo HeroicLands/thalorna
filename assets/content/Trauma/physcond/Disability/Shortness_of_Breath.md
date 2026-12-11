@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: impediment}}
+sohl: {system: {category: impediment}}
 ---
 
 Shortness of Breath is labored breathing: every breath is work, and none comes easily. A person with it, dyspnea as healers name it, manages through rest, herbal remedies and the help of others.

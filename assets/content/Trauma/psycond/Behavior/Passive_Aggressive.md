@@ -4,8 +4,13 @@ name: {full: Passive-Aggressive}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A passive-aggressive person shows anger, resistance or disagreement only sidelong, hiding what they truly mean behind a show of going along. They agree to a request and then act to spoil or delay it, using quiet resistance to reach hidden ends or to dodge a quarrel. It usually springs from an unwillingness to show anger or disagreement openly, and it frustrates both the passive-aggressive person and everyone around them. In time it damages friendships and breeds distrust, as others come to see the hidden aims behind it.

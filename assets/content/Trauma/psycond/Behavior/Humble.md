@@ -4,8 +4,13 @@ name: {full: Humble}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A humble person is modest, unassuming and respectful of others. They know their own strengths and weaknesses without seeking praise or setting themselves above anyone. They welcome correction and can admit their limits. Humility is valued and does much good, but too much of it turns into self-doubt and passivity, and lets others take advantage.

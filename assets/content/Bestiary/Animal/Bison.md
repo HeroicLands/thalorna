@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "A huge, shaggy grassland bovine of the northern plains, the herd animal that the Grass People hunt on foot and that sets the rhythm of their year."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-bull, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-bull, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d6+20
     end: 1d6+16

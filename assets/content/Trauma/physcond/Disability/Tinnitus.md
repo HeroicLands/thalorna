@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: trait}}
+sohl: {system: {category: trait}}
 ---
 
 Tinnitus is a ringing, buzzing or whistling in the ears that no outside sound makes. It may be mild at first, but it often worsens over the years until it never stops and never lets the sufferer be. Long years among loud noise, an ear infection, old age, or a blow to the ear or head can bring it on. Healers understand it little and have no cure, so most sufferers simply endure it.

@@ -4,10 +4,14 @@ name: {full: Falchion}
 type: weapongear
 description: "Single-edged curved blade favors overhead chop; sailor and soldier's steel."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-broadsword, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-broadsword
+  category: sword
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: sword
   weaponType: Sword
   system:
     weightBase: 3

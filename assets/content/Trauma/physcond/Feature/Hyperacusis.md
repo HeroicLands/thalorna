@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physfeature
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physfeature, system: {category: impediment}}
+sohl: {system: {category: impediment}}
 ---
 
 Hyperacusis is a sharpened hearing that turns everyday sounds unbearably loud or painful. A person with it seeks out quiet places and keeps away from noise to ease their suffering.

@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: impediment}}
+sohl: {system: {category: impediment}}
 ---
 
 Numbness is the dulling or loss of the sense of touch, from a faint deadening to no feeling at all. As it spreads, it gets in the way of daily work, leaves the person open to injuries they do not feel, and wears on body and mind alike.

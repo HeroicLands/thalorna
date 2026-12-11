@@ -4,8 +4,13 @@ name: {full: Imaginative}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 An imaginative person thinks inventively, pictures things vividly in the mind, and explores what lies beyond the ordinary. They dream up new ideas, worlds and answers, drawing on their own inner thoughts and invention. Imagination is usually a gift, the source of new ways and of art, but an overactive imagination pulls a person away from what is real, into daydreams, and away from practical matters.

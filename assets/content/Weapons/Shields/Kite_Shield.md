@@ -4,10 +4,14 @@ name: {full: Kite Shield}
 type: weapongear
 description: "Tall teardrop shield protects mounted leg; cavalry skirmisher's deep coverage."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-shieldbdg, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-shieldbdg
+  category: shield
+  templatePriority: 0
+  packFolder: weapons
 sohl:
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: shield
   weaponType: Shield
   system:
     weightBase: 7

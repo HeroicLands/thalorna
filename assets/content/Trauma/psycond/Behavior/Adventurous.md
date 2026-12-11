@@ -4,8 +4,13 @@ name: {full: Adventurous}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 An adventurous person welcomes risk, seeks out the new, and meets the unknown with eagerness. They are ready to try anything: a hard test of the body, a strange land, a bold idea. Curiosity, courage and a hunger for discovery usually go with it. Taken too far, though, the adventurous person turns reckless, careless of safety and duty, and brings harm or upheaval on themselves and others.

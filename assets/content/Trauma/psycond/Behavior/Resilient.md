@@ -4,8 +4,13 @@ name: {full: Resilient}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Resilience is the power to recover quickly from hardship, setback and trouble. A resilient person is tough in mind and spirit, able to keep going through difficulties and adjust to changing or harsh conditions without giving up. It carries a person through life's obstacles and lets them come back stronger from misfortune. Resilience builds strength and endurance, but at its extreme it leaves a person unable to ask for help or to rest, feeling they must always be strong whatever it costs them.

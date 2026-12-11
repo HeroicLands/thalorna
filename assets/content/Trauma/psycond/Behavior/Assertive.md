@@ -4,8 +4,13 @@ name: {full: Assertive}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 An assertive person says what they think, need and want plainly and with confidence, neither bullying nor yielding. They make clear where their limits lie and what they expect, while respecting the rights and opinions of others. This balance earns them respect and good working relations, at home and in trade. Too much assertiveness, though, comes across as domineering or overbearing unless tact and regard for others temper it.

@@ -4,8 +4,13 @@ name: {full: Impulsive}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 An impulsive person acts on the urge, wish or feeling of the moment without weighing what will come of it later. They decide quickly and react on the spot, which can bring excitement or boldness, but also recklessness, poor judgment and harm no one meant. A little impulsiveness brings spontaneity and invention; too much of it brings trouble at home and with others.

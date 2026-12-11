@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: impediment}}
+sohl: {system: {category: impediment}}
 ---
 
 Chronic Fatigue Syndrome (CFS) is a crushing weariness that rest does not lift. A person with it finds even simple tasks exhausting, and their strength is always spent.

@@ -4,8 +4,13 @@ name: {full: Monstraphobia}
 type: trauma
 subType: fear
 tags: []
-data: {kind: fear, icon: sohl-none-icon-dread, templatePriority: 0, packFolder: phobias}
-sohl: {kbcat: phobias, system: {category: none, levelBase: 0}}
+data:
+  kind: fear
+  icon: sohl-none-icon-dread
+  category: phobias
+  templatePriority: 0
+  packFolder: phobias
+sohl: {system: {category: none, levelBase: 0}}
 ---
 
 Monstraphobia is a deep, unreasoning fear of strange creatures, the beasts that seem monstrous or not of this world. Most people grow wary when they meet an animal they do not know; in monstraphobia that wariness swells into overwhelming dread. The sufferer is seized by it at the thought, sight or mere mention of any creature they count unnatural, whether a real animal from far away or a beast out of legend.

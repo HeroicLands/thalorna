@@ -4,8 +4,13 @@ name: {full: Sociable}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Sociability is the natural draw toward others, the ease of mind that comes in company and conversation. A sociable person finds energy in gatherings, derives pleasure from exchange, and moves comfortably among strangers. They remember names, sense when someone needs a kind word, and can talk at length on a dozen topics. In village and town, where news and trade pass face to face, the sociable person is often the one who carries them.

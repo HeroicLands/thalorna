@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "A dense-furred marine weasel of the cold western kelp coasts, floating on its back to crack shellfish open on a stone, and prized above all other animals for its pelt."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-pawprint, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-pawprint, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d6+3
     end: 1d6+10

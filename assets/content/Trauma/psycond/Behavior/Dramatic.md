@@ -4,8 +4,13 @@ name: {full: Dramatic}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 A dramatic person shows their feelings and meets events in an exaggerated, theatrical way. They heighten every feeling, gesture and response, seeking attention or making matters seem graver or grander than they are. A lively, passionate manner brings energy to company, but too much drama brings quarrels, misunderstandings, and weariness for the dramatic person and everyone around them.

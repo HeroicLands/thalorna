@@ -4,8 +4,13 @@ name: {full: Irresponsible}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 An irresponsible person neglects duties, promises and consequences for the pleasure of the moment, to dodge a chore, or simply from not caring. They fail to keep their word, or decide in ways that harm themselves and others, because they do not think things through. An occasional lapse does little harm, but lasting irresponsibility brings trouble at home, with others and with money.

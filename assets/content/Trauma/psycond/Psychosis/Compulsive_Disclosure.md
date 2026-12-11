@@ -4,8 +4,13 @@ name: {full: Compulsive Disclosure}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psypsychosis, system: {category: impulse}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psypsychosis
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: impulse}}
 ---
 
 Compulsive Disclosure is an urge a person cannot master to tell others personal, private or sensitive things, often at the wrong time or for no reason. A mild sufferer sometimes realizes they have said too much and is embarrassed; a severe one may never notice what their talk costs them. Unaware, they say too much again and again, and their friendships suffer, they find themselves alone, and their pride in themselves wears away.
