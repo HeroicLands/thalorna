@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-shurikendrkz
-  category: Knife
+  category: Thrown
   weight: 0.3
   value: 5
   durability: 11

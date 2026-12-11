@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-fishingnet
-  category: Flail
+  category: Net
   weight: 4
   value: 50
   durability: 9

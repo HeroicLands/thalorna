@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: icon-boomerang
-  category: Club
+  category: Thrown
   weight: 1
   value: 15
   durability: 11

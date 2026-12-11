@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-dart
-  category: Special
+  category: Thrown
   weight: 0.25
   value: 3
   durability: 10

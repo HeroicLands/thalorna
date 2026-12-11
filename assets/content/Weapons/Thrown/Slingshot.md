@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-slingshot
-  category: Sling
+  category: Thrown
   weight: 0.7
   value: 12
   durability: 9

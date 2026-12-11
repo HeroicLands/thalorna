@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-spears
-  category: Polearm
+  category: Thrown
   weight: 3
   value: 40
   durability: 10

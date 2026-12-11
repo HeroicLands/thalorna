@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-broadsword
-  category: Knife
+  category: Sword
   weight: 2
   value: 100
   durability: 13

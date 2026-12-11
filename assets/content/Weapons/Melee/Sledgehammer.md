@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-clawhammer
-  category: Club
+  category: Axe
   weight: 6
   value: 25
   durability: 10

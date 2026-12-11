@@ -7,7 +7,7 @@ tags: []
 data:
   kind: weapon
   icon: sohl-none-icon-whip
-  category: Flail
+  category: Whip
   weight: 3
   value: 25
   durability: 10
