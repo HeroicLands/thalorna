@@ -24,18 +24,15 @@ data:
     eye_color: null
     hair_color: null
     skin_color: null
-    complexion: null
+    complexion: []
     extra_features:
-      - four skavels, one of them old, its fur gone thin and gray along the edges of its sails and its ear rim notched
-      - a cord of undyed flax with two knots round one limb of the old body
-      - a red wool thread round one limb of each body
-      - a frayed end of red thread on a nail of its yard gate, where a fifth body's thread hung
+      - four skavels with one old body whose fur has gone thin and gray along its sail edges and whose ear rim is notched
   packFolder: ankarisvelanthia
 ---
 
 # Appearance {#appearance}
 
-Teshosvel is a person of four skavels, and it keeps them close: on the gate of its yard by the river gate, on the cart-rail at the gate itself, never more than a few strides apart. One body is old, its fur gone thin and gray along the edges of its sails, its ear rim notched and a cord of undyed flax with two knots round one limb; the other three are lean. When a wagon comes through, one ear turns to the driver's breath, one to the groan of the axle, one to the horses' feet, and the fourth to the board of counters nailed to the gatepost, which one of its feet shifts by touch, all without a sound. Then the four ears turn to you together, and a quiet voice comes from the old body and finishes in a young one: "Dobrogesh. Teshosvel, at four."
+Teshosvel is a person of four skavels, and it keeps them close: on the gate of its yard by the river gate, on the cart-rail at the gate itself, never more than a few strides apart. One body is old, its fur gone thin and gray along the edges of its sails, its ear rim notched and a cord of undyed flax with two knots round one limb; the other three are lean, and each of the four wears a red wool thread round one limb. A frayed end of red thread hangs on a nail of the yard gate, where the thread of a fifth body hung. When a wagon comes through, one ear turns to the driver's breath, one to the groan of the axle, one to the horses' feet, and the fourth to the board of counters nailed to the gatepost, which one of its feet shifts by touch, all without a sound. Then the four ears turn to you together, and a quiet voice comes from the old body and finishes in a young one: "Dobrogesh. Teshosvel, at four."
 
 # Dossier {#dossier}
 

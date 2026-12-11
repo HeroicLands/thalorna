@@ -12,7 +12,7 @@ data:
   population: {actual: 70}
   type: hamlet
   market: local
-  government: null
+  government: frmvrbr
   fortification: minimal
   culture: velanthclt
   notes: "A hamlet of runaways below a Grukar nest's ridge; the nest has not raided it in a generation, and nothing was ever said between them."
@@ -80,6 +80,9 @@ A party poling up the river finds a landing of split logs below a meadow, a ditc
 
 [[being-tshrmlvnch|Teshora Milvanich]]
 : the headwoman who speaks first at the hamlet's fire
+
+[[affiliation-frmvrbr|Fire of Mevrobor]]
+: the hamlet's fire, which decides what the hamlet does
 
 [[place-trvgrfrt|Torvogor Fort]]
 : the fort downriver whose warden the hamlet's young people would go to

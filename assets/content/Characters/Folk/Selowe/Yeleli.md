@@ -27,7 +27,7 @@ data:
     skin_color: brown
     complexion: [weathered, leathery]
     extra_features:
-      - "a long white scar across the back of the left hand, from a hull line that parted in a squall"
+      - "a long white scar across the back of the left hand from a hull line that parted in a squall"
   packFolder: ankarisselowe
 ---
 

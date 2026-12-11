@@ -26,11 +26,11 @@ data:
     eye_color: null
     hair_color: null
     skin_color: null
-    complexion: null
+    complexion: []
     extra_features:
       - the left mandible split by a hoof and sealed pale
       - a dark shell patched with the black seals of old cracks
-      - the colony banding worn almost away
+      - the colony banding faded almost away
   packFolder: aureldiaaelwyth
 ---
 

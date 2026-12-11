@@ -93,3 +93,6 @@ The war began with Mórezan's raid about 476 AF ([[lore-malnebris|The First Grea
 
 [[scenario-greenbough|The Green Bough]]{.show}
 : an adventure on the March at the thaw
+
+[[scenario-ssnbytheclse|A Season by the Clause]]{.show}
+: a campaign frame set here

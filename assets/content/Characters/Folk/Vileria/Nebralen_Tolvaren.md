@@ -27,9 +27,7 @@ data:
     hair_color: dark_blonde
     skin_color: fair
     complexion: [sunburnt, freckled]
-    extra_features:
-      - a river-pilot's notched copper ring in the left ear
-      - calloused, tar-blackened palms
+    extra_features: [calloused tar-blackened palms]
   packFolder: midhalionvylaria
 ---
 

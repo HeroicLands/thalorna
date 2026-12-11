@@ -67,3 +67,4 @@ The campaign season is at its height and the town is full. The levy is out along
 - [[place-pirnebris|Pirnebris]] · [[place-tiravellake|Lake Tiravel]] · [[place-tarvenirgn|Tarvénia Region]]
 - [[scenario-hndsrdngssn|Hands for the Raiding Season]]{.show}
 - [[scenario-greenbough|The Green Bough]]{.show}—an adventure: the green bough on trial at the thaw
+- [[scenario-ssnbytheclse|A Season by the Clause]]{.show}—the campaign frame: a crossbow company's contract season on the Western March

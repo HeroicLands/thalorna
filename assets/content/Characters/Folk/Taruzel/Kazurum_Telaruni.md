@@ -28,7 +28,7 @@ data:
     skin_color: tawny
     complexion: [sun_kissed, clear]
     extra_features:
-      - a seaman's tattoo of two stacked lanterns inside the left wrist, newly inked
+      - a seaman's tattoo of two stacked lanterns inside the left wrist and newly inked
       - a gold earring in the shape of a fish-hook
   packFolder: midhaliontaruzel
 ---

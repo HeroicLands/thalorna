@@ -16,6 +16,10 @@ data:
     summary: >-
       No priesthood and no seat. Each hamlet, crew or ghat that keeps the songs has a song-keeper, and the song-keepers of a river reach meet when a question needs settling; nobody stands above them.
     ranks:
+      - level: 0
+        title: Outside the Songs
+        description: >-
+          One who keeps none of the songs, of any station or of none: the movement still sits the lamp for them, and they have no voice at a gathering.
       - level: 1
         title: Listener
         description: >-
@@ -25,7 +29,7 @@ data:
         description: >-
           One who has sat the lamp of a stranger to its end and been corded for it: the movement's only ordination, given across every station and recognized by no temple.
     offices:
-      Song-keeper:
+      Song-Keeper:
         description: >-
           The Lamp-sitter who holds the founder's songs whole in a hamlet, crew or ghat, teaches them, and cords those who have sat their first stranger's lamp.
         heldBy: 2
@@ -101,7 +105,7 @@ The **wood-gift** is the movement's one charity. Every member brings a stick of 
 
 There are two standings. A **Listener** keeps the songs and answers their refrains. A **Lamp-sitter** has sat a stranger's lamp to its end and been corded for it. Anyone may be a Listener, of any station or none, and so may a foreigner; a Ritrija who joins starts as a Listener beside an Outcaste who has been corded for twenty years, and is taught the songs by her.
 
-Two offices are held by Lamp-sitters. A **Song-keeper** holds the songs whole in a hamlet, crew or ghat, teaches them, and cords new Lamp-sitters. A **Wood-keeper** keeps the wood-gift. Song-keepers of one river reach meet when a question needs settling, which is seldom; the movement has no senior keeper and no roll.
+Two offices are held by Lamp-sitters. A **Song-Keeper** holds the songs whole in a hamlet, crew or ghat, teaches them, and cords new Lamp-sitters. A **Wood-keeper** keeps the wood-gift. Song-Keepers of one river reach meet when a question needs settling, which is seldom; the movement has no senior keeper and no roll.
 
 The movement refuses one gift. [[affiliation-agmipantra|The Path of the Flame]], the Agmi-pantra, offers its [Purgation]{.name data-type="lore/custom"} to any Outcaste who asks, and Jvelitas have offered it to song-keepers by name. The song-keepers decline. Their answer is the founder's: the door asks for nothing, and they are not asking to come in.
 

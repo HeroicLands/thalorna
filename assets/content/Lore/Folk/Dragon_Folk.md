@@ -7,7 +7,7 @@ description: "A mortal people of vast souls, near whom magic comes apart, whose 
 tags: [lore, lineage]
 data:
   packFolder: settinglore
-  english: {demonym: "Dragon", reading: "DRAG-un", adjective: "draconic", plural: "Dragons"}
+  english: {demonym: "Dragon", reading: "DRAG-un", adjective: "Draconic", plural: "Dragons"}
 ---
 
 Common Names

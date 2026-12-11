@@ -28,7 +28,7 @@ data:
     skin_color: brown
     complexion: [weathered, wrinkled, leathery]
     extra_features:
-      - a milky film over the left eye
+      - a milky film over the left pupil
       - three fingers of the right hand bent stiff from an old break
   packFolder: midhaliontaruzel
 ---

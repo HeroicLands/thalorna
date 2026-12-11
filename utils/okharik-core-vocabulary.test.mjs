@@ -49,6 +49,7 @@ import {
 } from "@heroiclands/package-build/engine/note-vocabulary";
 import { SOURCES } from "./earth-words.mjs";
 import { notePath } from "./note-index.mjs";
+import { withNoteLinkedNameTables } from "./name-table-query.mjs";
 /** Women's names respelled away from Earth words, each current spelling and the one it replaced. */
 const respelled = [
     ["Sashira", "Sashi"],
@@ -240,7 +241,11 @@ test("Okharik preserves original words, meanings, names, metadata and prose", ()
         hash(
             beforeRespelling(
                 approvedEnglishForms(
-                    swapOnce(splitFrontmatter(note.raw).body, encodingSentence, "").replace(
+                    swapOnce(
+                        withNoteLinkedNameTables(splitFrontmatter(note.raw).body),
+                        encodingSentence,
+                        "",
+                    ).replace(
                         "Sacred liturgical texts were fixed at this time, and oral tradition and written inscription have kept them with little change.",
                         "Sacred liturgical texts were fixed at this time and have been preserved with remarkable fidelity through oral tradition and written inscription.",
                     ),

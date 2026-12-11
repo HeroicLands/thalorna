@@ -24,17 +24,14 @@ data:
     eye_color: null
     hair_color: null
     skin_color: null
-    complexion: null
-    extra_features:
-      - eight skavels, all young, sleek and full-fed, their ears broad and pale
-      - a red wool thread round one limb of each body
-      - a ring of old red threads, one for every body it has had, knotted around the post of its yard
+    complexion: []
+    extra_features: [eight skavels all young and sleek and full-fed with broad pale ears]
   packFolder: ankarisvelanthia
 ---
 
 # Appearance {#appearance}
 
-Sedrozhit is a person of eight skavels, and every one of them is young: sleek, full-fed, broad-eared, with clean red threads round one limb of each. They hang from the fence of its yard and from the post above it, spaced evenly, and all eight ears turn to whoever has come before he has said a word. When Sedrozhit speaks, it speaks in one voice passed from body to body, slow, courteous and in the courtly Velanthian of a prince's hall, and then, for the greeting, in eight voices at once, a chord: "Dobrogesh. Sedrozhit, at eight."
+Sedrozhit is a person of eight skavels, and every one of them is young: sleek, full-fed, broad-eared, with clean red wool threads round one limb of each. They hang from the fence of its yard and from the post above it, spaced evenly, and all eight ears turn to whoever has come before he has said a word. A ring of old red threads, one for every body it has had, is knotted around the post of its yard. When Sedrozhit speaks, it speaks in one voice passed from body to body, slow, courteous and in the courtly Velanthian of a prince's hall, and then, for the greeting, in eight voices at once, a chord: "Dobrogesh. Sedrozhit, at eight."
 
 # Dossier {#dossier}
 

@@ -510,12 +510,6 @@ data:
       gloss: ["spirit, breath", "dew"]
       concept: breath
       source: {kind: inherited}
-    - form: ninwo
-      class: "n"
-      field: "Rites, honor and court"
-      gloss: "sacred sister: a possessed intercessor of a summit shrine, through whom the mountain is held to speak; heard on the coast as sea-sister"
-      source: {kind: coined}
-      built: [nin, wo]
     - form: sei
       class: "n"
       field: "Rites, honor and court"
@@ -7102,6 +7096,12 @@ data:
       built: [mo, gin]
       source: {kind: coined}
       concept: unnatural
+    - form: ninwo
+      class: "n"
+      field: "Rites, honor and court"
+      gloss: "sacred sister: a possessed intercessor of a summit shrine, through whom the mountain is held to speak; heard on the coast as sea-sister"
+      source: {kind: coined}
+      built: [nin, wo]
   icon: icon-speaking
   templatePriority: null
   packFolder: language

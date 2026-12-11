@@ -30,7 +30,7 @@ data:
         - event: lore-dragondead
           how: enabled
           note: nothing can be leased that is not first held, and the jars come out of Theradon first
-        - event: lore-helionscnq
+        - event: lore-helionscnq#conquest
           how: answered
           note: the Republic is answering a war its legions are losing to the city-states' mages
       accounts:

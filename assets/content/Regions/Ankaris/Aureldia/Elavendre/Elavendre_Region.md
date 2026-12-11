@@ -243,15 +243,15 @@ The kingdom's economy runs inward and then out again: raw material from the four
 
 The forests are old—older than any wood left in the cleared, farmed landscapes of the [[place-vylariargn|Viléria Region]] and the Provénzia Region—and the boundary between the mortal world and the fae realm is thin.
 
-## History {#history}
-
-The Áelendan reckon themselves from the band that came over the eastern pass in snow about 1380 BF ([[lore-nelgancross|The Crossing of Nelgan]]) and from the Pact sung at the lowest pool of the Long Stair in the generation after ([[lore-lowestpoolpct|The Pact at the Lowest Pool]]); the birch law of the Silver Forests stands from [[lore-blacksnow|the Black Snow]], and the Wardens' charge over the passes from [[lore-firesnelgan|the Fires on Nelgan]]. The lowland houses acclaimed the first king of Orethan about 560 BF ([[lore-firstcrown|The First Crowning of Élavendre]]), the kingdom bought its law and line from the Empire with a yearly tribute after the legions came into Áuldalon ([[lore-elvtribute|The Tribute of Élavendre]]), and the Wardens closed a king's workings above the tree line about 240 AF ([[lore-sorvandaclose|The Sórvanda Closing]]). The Nordmen fleets burned the north shore from 439 AF ([[lore-northshorefire|The Burning of the North Shore]]), and the tribute lapsed with [[lore-crownssettle|the Settlement of the Crowns]].
-
 ## Current Situation {#present}
 
 The crown's guides do not lead the Order past the line, so at [[place-beravel|Péravel]] and [[place-liranel|Liranel]] its fellows hire mercenaries and guards by the season, and the parties they send past the tree line are met by Wardens who warn once. The crown permits the hiring inside the walls and answers for none of it beyond them.
 
 On the Lísere coast the watch at [[place-fndr|the Fen Door]] is down to a single keeper until the passes open and the relief can come down. Every season the [[affiliation-groveconcl|Grove Council]] petitions the crown against the licenses the Order holds to survey the interior, and it holds that the crown that permits the hiring shares the breach.
+
+## History {#history}
+
+The Áelendan reckon themselves from the band that came over the eastern pass in snow about 1380 BF ([[lore-nelgancross|The Crossing of Nelgan]]) and from the Pact sung at the lowest pool of the Long Stair in the generation after ([[lore-lowestpoolpct|The Pact at the Lowest Pool]]); the birch law of the Silver Forests stands from [[lore-blacksnow|the Black Snow]], and the Wardens' charge over the passes from [[lore-firesnelgan|the Fires on Nelgan]]. The lowland houses acclaimed the first king of Orethan about 560 BF ([[lore-firstcrown|The First Crowning of Élavendre]]), the kingdom bought its law and line from the Empire with a yearly tribute after the legions came into Áuldalon ([[lore-elvtribute|The Tribute of Élavendre]]), and the Wardens closed a king's workings above the tree line about 240 AF ([[lore-sorvandaclose|The Sórvanda Closing]]). The Nordmen fleets burned the north shore from 439 AF ([[lore-northshorefire|The Burning of the North Shore]]), and the tribute lapsed with [[lore-crownssettle|the Settlement of the Crowns]].
 
 ## Hooks {#hooks}
 

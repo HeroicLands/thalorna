@@ -91,3 +91,6 @@ The clan has had one mountain-war in living memory. In the autumn of 614 a baron
 
 [[scenario-greenbough|The Green Bough]]{.show}
 : an adventure on the March and the Mirindi's ground
+
+[[scenario-ssnbytheclse|A Season by the Clause]]{.show}
+: a campaign frame set here

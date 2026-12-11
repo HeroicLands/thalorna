@@ -177,4 +177,4 @@ No band is like another, and no Talimari speaks for its people. Every band has i
 
 ## Glossary {#glossary}
 
-Every term these notes use is in the [[lore-talimariclt#glossary|glossary of the Talimari culture note]]. The river mouth, the brood, a reader and a slate are plain English, and this note explains each where it first appears.
+Every term these notes use is in the [[lore-talimariclt#glossary|glossary of the Talimari culture note]]. The river mouth, the brood, a reader and a slate are plain words in the reader's tongue, and this note explains each where it first appears.

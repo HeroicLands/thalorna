@@ -27,9 +27,7 @@ data:
     hair_color: black
     skin_color: brown
     complexion: [smooth, scarred]
-    extra_features:
-      - a link of broken chain worn on a cord at the throat
-      - a knife scar along the left jaw
+    extra_features: [a knife scar along the left jaw]
   packFolder: midhaliontaruzel
 ---
 

@@ -247,4 +247,4 @@ The Senali keep three conclaves in [[place-kiichchik|Kì'ìch'chik]]: [[place-he
 
 ## Glossary {#glossary}
 
-Every Senali word these notes use is in the [[lore-senaliclt#glossary|glossary of the Senali culture note]]. The grove-body, the pull and a cutting are plain English terms, and this note explains each where it first appears.
+Every Senali word these notes use is in the [[lore-senaliclt#glossary|glossary of the Senali culture note]]. The grove-body, the pull and a cutting are plain terms in the reader's tongue, and this note explains each where it first appears.

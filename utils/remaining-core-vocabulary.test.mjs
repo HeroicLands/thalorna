@@ -17,6 +17,7 @@ import {
 } from "./encoding-preservation.mjs";
 import { withGuidePairSpellings } from "./guide-pair-preservation.mjs";
 import { notePath } from "./note-index.mjs";
+import { withNoteLinkedNameTables } from "./name-table-query.mjs";
 
 const baseline = "4da8f980e";
 const languageFiles = [
@@ -672,7 +673,8 @@ test("original language entries, metadata and prose are retained", () => {
                 .replace(/\s+/gu, " ")
                 .replace(/(?<=\| )-{3,}(?= \|)/gu, "---")
                 .trim();
-        const currentBody = flatten(after.body);
+        // A Names table that links each cited note once reads in its baseline form.
+        const currentBody = flatten(withNoteLinkedNameTables(after.body));
         for (const paragraph of before.body
             .split(/\n\s*\n/u)
             .map(flatten)

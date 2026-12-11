@@ -41,7 +41,7 @@ data:
         - {ref: affiliation-thyrenae, role: victim}
         - {ref: affiliation-pelagora, role: instrument}
       follows:
-        - event: lore-helionscnq
+        - event: lore-helionscnq#conquest
           how: ended
           note: the siege is the last of the war's twenty-three years
         - event: lore-heladpelagtrty

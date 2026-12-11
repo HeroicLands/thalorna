@@ -8,12 +8,12 @@ tags: []
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: [commoner, woodsman]
+  archetypes: [commoner]
   occupation: Beekeeper and Headwoman
   lore: []
   culture: velanthclt
   homes: [mevrobor]
-  affiliations: {}
+  affiliations: {frmvrbr: {rank: 2, office: Headwoman}}
   gender: female
   species: humanflk
   born: "595.140"
@@ -89,6 +89,10 @@ She cannot say why the line holds, only that it has, and the hamlet's young peop
 ### Enemies
 
 - **The hamlet's young people**: They want a pardon and a tenancy downriver more than a ditch.
+
+### Affiliations
+
+- **[[affiliation-frmvrbr|Fire of Mevrobor]]**: its headwoman, who speaks first at the hamlet's fire.
 
 ## Plot Hooks
 

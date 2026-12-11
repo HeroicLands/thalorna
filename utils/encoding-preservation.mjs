@@ -15,6 +15,7 @@ import { REGISTER_KINDS } from "@heroiclands/package-build/engine/language-terms
 import { CONTENT_DIR, addressOf, notePath } from "./note-index.mjs";
 import { respellVileria } from "../contrib/vileria-sweep.mjs";
 import { withGuidePairSpellings, withGuidePairProse } from "./guide-pair-preservation.mjs";
+import { withNoteLinkedNameTables } from "./name-table-query.mjs";
 import { respellVowelYText } from "../contrib/vowel-y-sweep.mjs";
 
 // The utility CI checkout explicitly fetches full history for pinned git-show
@@ -1444,6 +1445,11 @@ const REVISED_PROSE = new Map([
                 "Khelathi is the ancient and sacred tongue of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], the monumental empire spanning the southern reaches of the [[place-xerathia|Zerathia]] continent. For over three millennia, Khelathi has served as the language of state, ritual, and sacred knowledge—deeply intertwined with the religious and magical traditions that form the bedrock of Khelathi civilization. Even as vernacular speech has evolved, the written and ritual languages remain largely frozen in their classical forms, creating a diglossia between the formal religious register and the spoken dialects of common life.",
                 "Khelathi is the ancient and sacred tongue of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], the monumental empire spanning the southern reaches of the [[place-xerathia|Zerathia]] continent. For over three millennia, Khelathi has been the language of state, ritual, and sacred knowledge, bound up with the religious and magical traditions on which Khelathi civilization rests. Even as vernacular speech has evolved, the written and ritual languages remain largely frozen in their classical forms, creating a diglossia between the formal religious register and the spoken dialects of common life.",
             ],
+            // The reigning Gar-Au's note carries her own number in its shortcode.
+            [
+                "been crowned `Meqes`, which is why the reigning Gar-Au is [[being-garaumeqesxv|Meqes XVI]].",
+                "been crowned `Meqes`, which is why the reigning Gar-Au is [[being-garaumeqesxvi|Meqes XVI]].",
+            ],
         ],
     ],
     [
@@ -1606,7 +1612,7 @@ export function assertEncodingMigrationPreserved(
             assert([transfer.ordinaryAfter.gloss].flat().includes(gloss), transfer.form);
     }
     contains(actual, expected, file);
-    let body = splitFrontmatter(current.raw).body;
+    let body = withNoteLinkedNameTables(splitFrontmatter(current.raw).body);
     let originalBody = withGuideProse(baselineProse(before, file), file);
     // The one baseline sentence whose writing direction follows the shared Qalezu script.
     if (isNote(file, "skill-dunharlng"))

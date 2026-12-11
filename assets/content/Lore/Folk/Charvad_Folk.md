@@ -254,4 +254,4 @@ Under the first agreements the farmers plowed the open grass of the lowland and 
 
 ## Glossary {#glossary}
 
-Skavel, the giving-line and the Charvad's other terms are in the [[lore-charvadclt#glossary|glossary of the Charvad culture note]]. A person, a body, the reach, the guards, an assembly and the thread are plain English terms, and this note explains each where it first appears.
+Skavel, the giving-line and the Charvad's other terms are in the [[lore-charvadclt#glossary|glossary of the Charvad culture note]]. A person, a body, the reach, the guards, an assembly and the thread are plain terms in the reader's tongue, and this note explains each where it first appears.

@@ -28,7 +28,7 @@ data:
     skin_color: tanned
     complexion: [weathered]
     extra_features:
-      - an unkempt beard of some months' growth
+      - an unkempt beard grown for some months
       - a healed arrow wound through the right calf
   packFolder: midhalionvylaria
 ---

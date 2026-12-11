@@ -136,4 +136,4 @@ For a player, the one thing to understand first is that every Talimari was born 
 
 ## Glossary {#glossary}
 
-The Talimari speak no words, and the terms of their glossary are plain English compounds the ports use for them. [[skill-talimarilng|Talimari Pattern-Speech]] describes their speech.
+The Talimari speak no words, and the terms of their glossary are plain compounds in the reader's tongue, standing for the words the ports use for them. [[skill-talimarilng|Talimari Pattern-Speech]] describes their speech.

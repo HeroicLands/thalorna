@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-dragonheadft
   templatePriority: null
-  archetypes: []
+  archetypes: [warrior]
   occupation: null
   lore: [flkdragon]
   homes: [skalfindaice]
@@ -27,7 +27,7 @@ data:
     skin_color: null
     complexion: []
     extra_features:
-      - "scales of white, pale blue and gray, translucent at the edges"
+      - "scales of white and pale blue and gray going clear at the edges"
       - "eyes pale and clear as meltwater"
       - "frost smoking from her nostrils"
   packFolder: mythic

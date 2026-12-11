@@ -47,7 +47,7 @@ data:
         - {ref: lore-aelendnppl, role: signatory}
         - {ref: affiliation-bardicolgs, role: witness}
       follows:
-        - event: lore-elvtribute
+        - event: lore-elvtribute#tribute
           how: caused
           note: the silver the treaty asks for each year is what the king goes into the mountains to find
         - event: lore-firstcrown

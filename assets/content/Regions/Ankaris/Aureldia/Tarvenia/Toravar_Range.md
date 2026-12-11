@@ -77,3 +77,6 @@ The clans hold the high reaches, and no Tarvenan crown claims them. The barons b
 
 [[place-mirgonlodge|Mirgon Lodge]]
 : the Mirindi's lodge in the western arm
+
+[[scenario-ssnbytheclse|A Season by the Clause]]{.show}
+: a campaign frame set here

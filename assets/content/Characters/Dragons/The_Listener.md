@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-dragonheadft
   templatePriority: null
-  archetypes: []
+  archetypes: [warrior]
   occupation: null
   lore: [flkdragon]
   homes: [estrnreach]
@@ -27,7 +27,7 @@ data:
     skin_color: null
     complexion: []
     extra_features:
-      - "scales of pale blue, white and gray, thick and translucent at the edges"
+      - "heavy scales of pale blue and white and gray going clear at the edges"
       - "old scars across the shoulders and neck"
       - "the air round him warps and doubles in the cold"
   packFolder: mythic

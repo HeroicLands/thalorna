@@ -34,6 +34,7 @@ data:
           The seated Ninwo of the Emperor's mountain, a woman of the imperial house, who answers the Emperor in the mountain's voice at the Dawn Rite. Held by a Seated.
         heldBy: 2
   seat: null
+  range: [zojai, hojai, zijai, rinjai, rojai, tsuijai, wejai, yujai, zenjai]
   population: {actual: 40}
   economy: []
   lore: [humanflk]

@@ -37,7 +37,7 @@ data:
         - {ref: affiliation-pelagora, role: signatory}
         - {ref: affiliation-vylarinmpr, role: signatory}
       follows:
-        - event: lore-helionscnq
+        - event: lore-helionscnq#conquest
           how: enabled
           note: the war is what makes a city's separate peace worth buying
         - event: lore-heladturnedwrk

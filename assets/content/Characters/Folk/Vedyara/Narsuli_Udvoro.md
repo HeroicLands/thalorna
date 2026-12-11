@@ -9,12 +9,12 @@ data:
   icon: icon-person
   templatePriority: null
   archetypes: [cleric]
-  occupation: Song-keeper
+  occupation: Song-Keeper
   tarona: Outcaste
   lore: []
   culture: vedyariclt
   homes: [rajepur]
-  affiliations: {quietsong: {rank: 2, office: Song-keeper}}
+  affiliations: {quietsong: {rank: 2, office: Song-Keeper}}
   gender: female
   species: humanflk
   born: "578.112"
@@ -27,7 +27,7 @@ data:
     hair_color: grey
     skin_color: dark_brown
     complexion: [weathered]
-    extra_features: [A plain undyed cord wound over a struck-through wrist-line]
+    extra_features: [A struck-through wrist-line]
   packFolder: ankarisvedyara
 ---
 
@@ -89,7 +89,7 @@ The Hall
 ### Affiliations
 
 [[affiliation-quietsong|The Quiet Song]]
-: Song-keeper of the hamlet below Rajepur.
+: Song-Keeper of the hamlet below Rajepur.
 
 ## Plot Hooks
 

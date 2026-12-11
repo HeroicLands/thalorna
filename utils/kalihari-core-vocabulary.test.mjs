@@ -20,6 +20,7 @@ import {
 } from "@heroiclands/package-build/engine/note-vocabulary";
 import { SOURCES } from "./earth-words.mjs";
 import { notePath } from "./note-index.mjs";
+import { withNoteLinkedNameTables } from "./name-table-query.mjs";
 
 const read = (file) => {
     const raw = fs.readFileSync(file, "utf8");
@@ -228,7 +229,7 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
     meta.data.fields = meta.data.fields.slice(0, 3);
     meta.data.register = withoutApprovedKinds(meta.data.register);
     assert.equal(hash(meta), "13226b7d8adecd3827e5b15ef4ef7a3ee32e4d8dd323938ace13646664b56dd2");
-    const body = splitFrontmatter(language.raw).body.replace(
+    const body = withNoteLinkedNameTables(splitFrontmatter(language.raw).body).replace(
         /## Everyday speech\n[\s\S]*?(?=## Script and Literacy\n)/u,
         "",
     );

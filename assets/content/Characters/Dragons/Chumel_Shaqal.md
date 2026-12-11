@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-dragonheadft
   templatePriority: null
-  archetypes: []
+  archetypes: [warrior, courtier]
   occupation: null
   lore: [flkdragon, ridersdisb]
   homes: [deadmountain]
@@ -27,7 +27,7 @@ data:
     skin_color: null
     complexion: []
     extra_features:
-      - "scales of black, deep red and dull gold, many never shed in centuries"
+      - "scales of black and deep red and dull gold with many never shed in centuries"
       - "horns grown together into a crest"
       - "left wing torn long ago and healed stiff"
   packFolder: mythic

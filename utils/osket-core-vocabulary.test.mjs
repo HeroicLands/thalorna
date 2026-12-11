@@ -10,6 +10,7 @@ import { dictionaryAndTermRows } from "@heroiclands/package-build/engine/diction
 import { parseWordClass, WORD_CLASS_BASES } from "@heroiclands/package-build/engine/word-classes";
 import { REGISTER_KINDS } from "@heroiclands/package-build/engine/language-terms";
 import { notePath } from "./note-index.mjs";
+import { withNoteLinkedNameTables } from "./name-table-query.mjs";
 const read = (file) => {
     const raw = fs.readFileSync(file, "utf8");
     return { file, raw, fm: YAML.parse(splitFrontmatter(raw).yaml) };
@@ -81,7 +82,7 @@ test("Osket preserves all original meanings, optional writings and name interpre
     for (const row of fm.data.register) if (REGISTER_KINDS.includes(row.kind)) delete row.kind;
     assert.equal(fm.data.fields.pop().name, "Everyday speech");
     assert.equal(hash(fm), "d38fd6324c8ae2b297638ab7709f5ed3cf48a5da5c7b34e73c5eb0971a1defb1");
-    const body = splitFrontmatter(language.raw).body.replace(
+    const body = withNoteLinkedNameTables(splitFrontmatter(language.raw).body).replace(
         /## Everyday speech\n[\s\S]*?(?=## Script & Literacy\n)/u,
         "",
     );

@@ -70,3 +70,4 @@ Lezkora is older than anything written about it, and its name is a word of the o
 - [[place-thumbalero|Thumbalero]]—the pilgrims' path to the temple's fire
 - [[scenario-trmsnwrtng|The Terms in Writing]]{.show}—a scenario: the terms of the crown copied fair and carried to Lezkora
 - [[scenario-whlhrthbrns|While the Hearth Burns]]{.show}—the campaign frame: the season before the next High King is elected
+- [[scenario-ssnbytheclse|A Season by the Clause]]{.show}—the campaign frame: a crossbow company's contract season on the Western March

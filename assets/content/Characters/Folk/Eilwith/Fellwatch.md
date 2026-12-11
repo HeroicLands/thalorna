@@ -26,7 +26,7 @@ data:
     eye_color: null
     hair_color: null
     skin_color: null
-    complexion: null
+    complexion: []
     extra_features:
       - frost-cracked plates sealed dark on the forelimbs and feelers
       - a thin fore-body held low

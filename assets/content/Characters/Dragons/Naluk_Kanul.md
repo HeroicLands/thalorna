@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-dragonheadft
   templatePriority: null
-  archetypes: []
+  archetypes: [warrior]
   occupation: null
   lore: [flkdragon]
   homes: [blackpyramid]

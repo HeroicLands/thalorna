@@ -28,7 +28,7 @@ data:
             knowledge: unlinked
       who: [{ref: affiliation-vylarinmpr, role: actor}, {ref: affiliation-theradon, role: victim}]
       follows:
-        - event: lore-helionscnq
+        - event: lore-helionscnq#conquest
           how: enabled
           note: the war is what puts a Republican magistrate inside a Helionite workshop
       accounts:

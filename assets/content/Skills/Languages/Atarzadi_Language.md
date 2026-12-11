@@ -4614,7 +4614,7 @@ data:
       tongue: atarzadi
       built: [burqal]
       gloss: "the mountain: Mount Burqal, the mountain of the Promise"
-    - {name: Mount Burqal, tongue: gloss, built: [burqal]}
+    - {name: Mount Burqal, tongue: translation}
     - name: toqelez
       tongue: atarzadi
       built: [toqel, -ez]

@@ -27,7 +27,7 @@ data:
     hair_color: black
     skin_color: brown
     complexion: [clear]
-    extra_features: [A plain undyed cord wound over his left wrist]
+    extra_features: []
   packFolder: ankarisvedyara
 ---
 

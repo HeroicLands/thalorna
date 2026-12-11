@@ -27,7 +27,7 @@ data:
     hair_color: black
     skin_color: dark_brown
     complexion: [weathered]
-    extra_features: [Bark-scarred forearms, A plain undyed cord over her left wrist]
+    extra_features: [Bark-scarred forearms]
   packFolder: ankarisvedyara
 ---
 

@@ -29,7 +29,7 @@ data:
         - {ref: affiliation-vylarinmpr, role: actor}
         - {ref: affiliation-ordoarcanis, role: victim}
       follows:
-        - event: lore-helionscnq
+        - event: lore-helionscnq#conquest
           how: caused
           note: the register that could summon every practitioner in the Republic was made by that conquest
       accounts:

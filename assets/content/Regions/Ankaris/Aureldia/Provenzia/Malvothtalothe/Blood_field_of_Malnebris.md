@@ -53,3 +53,4 @@ The field is loud this season, and the frontier is listening. The levy watches t
 
 - [[lore-bloodfields|The Blood-fields of Provénzia]] · [[place-tarvenirgn|Tarvénia Region]] · [[lore-malnebris|Malnebris]]
 - [[scenario-greenbough|The Green Bough]]{.show}—an adventure: the green bough on trial at the thaw
+- [[scenario-ssnbytheclse|A Season by the Clause]]{.show}—the campaign frame: a crossbow company's contract season on the Western March

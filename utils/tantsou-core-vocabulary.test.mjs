@@ -25,6 +25,7 @@ import { createHash } from "node:crypto";
 import { REGISTER_KINDS } from "@heroiclands/package-build/engine/language-terms";
 import { beforeEncodingMigration } from "./encoding-preservation.mjs";
 import { notePath } from "./note-index.mjs";
+import { withNoteLinkedNameTables } from "./name-table-query.mjs";
 function note(file) {
     const raw = fs.readFileSync(file, "utf8");
     return { raw, file, fm: YAML.parse(splitFrontmatter(raw).yaml) };
@@ -666,12 +667,14 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
         "9a9d26a7a03d70038ea897d1156a9b0350aa8c86dfcf554ee601dd7a2207c4c4",
     );
     // The rest of the frontmatter matches its baseline revision, except for
-    // inserted names. A register entry is accepted in one of two forms: a
+    // inserted names. A register entry is accepted in one of three forms: a
     // Jurthati name whose citation is a coined word of any class that carries
     // its parts (a common noun that lends its name, as _rija_ does the war
     // junk), in `built` or through a writing of its own; or an `exonym:<tag>`
     // name that the language the tag declares registers with the same pieces,
     // which records another tongue's name for a Jurthati thing. A
+    // `translation` entry spells nothing in any tongue and builds from no
+    // piece, so it is accepted as the English rendering of a name. A
     // given name is accepted when it is the citation of a name word, inserted or
     // replacing a given name that cites none. An affix's `native` writing is
     // not vocabulary, and the contract test checks it.
@@ -688,6 +691,11 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
     assert.equal(
         digest(baseline),
         "5e20b9fae923817df1eff974a62c8f734542fd948f2a2b4767bedc1c4a4bcf07",
+    );
+    // The islands' separation is dated by the Tantsou chronology.
+    baseline.description = baseline.description.replace(
+        "hardened by a thousand years of separation",
+        "hardened by nine centuries of separation",
     );
     const current = withoutWords(daughter.fm);
     const nameWord = (name) =>
@@ -723,7 +731,7 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
     keepsBaseline(
         baseline.data.register ?? [],
         current.data.register ?? [],
-        (entry) => registerFinding(entry),
+        (entry) => (entry.tongue === "translation" ? undefined : registerFinding(entry)),
         "register",
     );
     for (const [list, path] of [
@@ -748,8 +756,18 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
     assert.equal(currentNames.pattern, baseNames.pattern);
     assert.equal(
         digest(
-            splitFrontmatter(daughter.raw)
-                .body.replace("level voice: lei, spirit", "level voice: _lei_, spirit")
+            // The Names table reads in its baseline form, and the islands'
+            // separation is dated by the Tantsou chronology.
+            withNoteLinkedNameTables(splitFrontmatter(daughter.raw).body)
+                .replace(
+                    "and nine centuries of separation, mutual non-recognition",
+                    "and a thousand years of separation, mutual non-recognition",
+                )
+                .replace(
+                    "Nine centuries of separation have made Jurthati",
+                    "A thousand years of separation have made Jurthati",
+                )
+                .replace("level voice: lei, spirit", "level voice: _lei_, spirit")
                 .replace(
                     /^\| (Nwitsou|Shwonong|Nouwen|Tanchei|Wohou|Zhazho|Tsaihwo|Wandwo) {2}( *)\|/gmu,
                     "| _$1_$2|",

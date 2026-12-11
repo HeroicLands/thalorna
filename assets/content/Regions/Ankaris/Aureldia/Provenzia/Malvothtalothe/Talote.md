@@ -75,3 +75,4 @@ The raiding season is open and the march is fighting on two fronts. Tarvénian r
 - [[place-provenzrgn|Provénzia Region]] · [[place-tarvenirgn|Tarvénia Region]] · [[place-westernmrch|Western March]]
 - [[scenario-hndsrdngssn|Hands for the Raiding Season]]{.show} · [[scenario-ghststrvln|The Ghosts of Tiravlen]]{.show}
 - [[scenario-greenbough|The Green Bough]]{.show}—an adventure: the green bough on trial at the thaw
+- [[scenario-ssnbytheclse|A Season by the Clause]]{.show}—the campaign frame: a crossbow company's contract season on the Western March

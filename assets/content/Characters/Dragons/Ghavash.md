@@ -8,7 +8,7 @@ tags: []
 data:
   icon: icon-dragonheadft
   templatePriority: null
-  archetypes: []
+  archetypes: [warrior]
   occupation: null
   lore: [flkdragon]
   homes: [burnedcrag]
@@ -22,13 +22,12 @@ data:
   weight: null
   frame: heavy
   appearance:
-    eye_color: null
+    eye_color: amber
     hair_color: null
     skin_color: null
     complexion: []
     extra_features:
-      - "scales of crimson, copper and burnished gold, burned orange along the spine"
-      - "molten amber eyes"
+      - "scales of crimson and copper and burnished gold burned orange along the spine"
       - "never quite still"
   packFolder: mythic
 ---

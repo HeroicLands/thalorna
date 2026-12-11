@@ -109,3 +109,6 @@ The legions took the southern coast about 60 AF and made Valthari an imperial po
 
 [[scenario-whlhrthbrns|While the Hearth Burns]]{.show}
 : the campaign frame: the season before the next High King is elected
+
+[[scenario-ssnbytheclse|A Season by the Clause]]{.show}
+: a campaign frame set here

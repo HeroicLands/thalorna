@@ -29,7 +29,7 @@ data:
     complexion: [weathered, chapped]
     extra_features:
       - three parallel claw scars across the left shoulder and upper arm
-      - a braid of hair at the right temple, the rest cut short
+      - a braid of hair at the right temple with the rest cut short
   packFolder: midhalionvylaria
 ---
 

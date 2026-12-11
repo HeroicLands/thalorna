@@ -93,3 +93,6 @@ Mórezan, the second High King, led the first host down the pass about 476 AF, a
 
 [[scenario-greenbough|The Green Bough]]{.show}
 : an adventure on the March at the thaw
+
+[[scenario-ssnbytheclse|A Season by the Clause]]{.show}
+: a campaign frame set here

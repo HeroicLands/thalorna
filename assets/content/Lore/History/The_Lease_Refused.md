@@ -38,7 +38,9 @@ data:
         - event: lore-kandrol
           how: enabled
           note: only an arcane body with a monopoly could keep what was held, and the holdings moved onto its books
-        - {event: lore-helionscnq, how: ended, note: the corps raised in that war ends here}
+        - event: lore-helionscnq#conquest
+          how: ended
+          note: the corps raised in that war ends here
         - event: lore-thebargain
           how: ended
           note: this is the year the term is not renewed, and it is the agreement it defaults on

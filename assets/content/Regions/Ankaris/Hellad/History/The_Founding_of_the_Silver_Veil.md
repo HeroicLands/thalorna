@@ -25,7 +25,7 @@ data:
             knowledge: named
       who: [{ref: affiliation-kalydria, role: founder}]
       follows:
-        - event: lore-helionscnq
+        - event: lore-helionscnq#conquest
           how: caused
           note: the loss of the war is what the Academy was founded to answer
       accounts:

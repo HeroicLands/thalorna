@@ -41,7 +41,7 @@ data:
         - event: lore-recensio
           how: answered
           note: the terms were drafted by the men who had survived the fire, for a Senate with nobody else to ask
-        - event: lore-helionscnq
+        - event: lore-helionscnq#conquest
           how: ended
           note: the magistracy ends here, and what it held moves onto the new body's books and off the state's
       accounts:

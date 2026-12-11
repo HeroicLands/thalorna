@@ -96,7 +96,7 @@ The Court's valley is a spirit-place, and the Leopard King has made it a court. 
 
 ### The Throne {#throne}
 
-The river answers to the Gar-Au, as the Khelathi say, and the shift in a valley no Khelathi has seen is how it answers. [[being-garaumeqesxv|Meqes XVI]] is buying grain in secret and has tied her confession to this year's proclamation in [[scenario-fldthrn|The Flood and the Throne]].
+The river answers to the Gar-Au, as the Khelathi say, and the shift in a valley no Khelathi has seen is how it answers. [[being-garaumeqesxvi|Meqes XVI]] is buying grain in secret and has tied her confession to this year's proclamation in [[scenario-fldthrn|The Flood and the Throne]].
 
 - **What it makes true.** The flood keys to the throne's legitimacy. A confession, a named heir or a new Gar-Au changes the next crest, and the forest evidence changes with it, though no one in the forest knows why. The floods after the third follow the throne: low while the present quarrel lasts, full again once the quarrel is settled for the Gar-Au's side or for the temple's side, whichever the GM picks.
 - **Where it leads.** The campaign stays in Galezkara. A party sent upriver finds the evidence and nothing to do with it, and brings it home as a weapon for one faction.

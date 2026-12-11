@@ -8,7 +8,7 @@ tags: [gm]
 data:
   icon: icon-person
   templatePriority: null
-  archetypes: []
+  archetypes: [commoner]
   occupation: null
   lore: []
   culture: varokhiclt

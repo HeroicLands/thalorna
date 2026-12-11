@@ -70,7 +70,7 @@ Under [the Laws of the Well]{.name data-type="lore/law"} water is never one peop
 
 ## How It Is Led {#how-it-is-led}
 
-The sheikh is [Azarvan Ashazad]{.name data-type="being/npc"}, a broad, patient man in his forties who speaks for all six clans at the yearly renewal and is bound by none of them past it. He leads by descent and consent, and he leads the renewal because the garrison's scribes will hear only one voice.
+The sheikh is [[being-zrvnshzd|Azarvan Ashazad]], a broad, patient man in his forties who speaks for all six clans at the yearly renewal and is bound by none of them past it. He leads by descent and consent, and he leads the renewal because the garrison's scribes will hear only one voice.
 
 The **Hearer of the Terms**, [Shirnah Ashazad]{.name data-type="being/npc"}, holds the peace as the Dunhari recite it. Each year at Zulet'Qar the Overseer's scribes read their written terms aloud and the Hearer recites hers, and she says before both sides where the two differ. No other Dunhari office listens to a written text; the Ashazad made this one because the scribes' text was changing between renewals and nobody on the Dunhari side could say how. The **Guide-Master** apportions the hire of Ashazad guides among the clans at the caravan stops, so that every clan earns from the road and none earns all of it.
 

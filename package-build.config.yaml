@@ -1014,9 +1014,6 @@ exceptions:
     - rule: coverage.archetype-artisan
       address: place-grkrhlmrgn
       reason: No artisan is cast in a Grukarholm scenario; the Grukar make no goods for exchange, and the smiths and tanners of the forts and villages within the region belong to Velanthia and Vristwald and are counted there.
-    - rule: coverage.archetype-commoner
-      address: place-grkrhlmrgn
-      reason: No commoner is cast in a Grukarholm scenario; the villages inside the region belong to Velanthia and Vristwald and are counted there.
     - rule: coverage.archetype-entertainer
       address: place-grkrhlmrgn
       reason: The frontier has no audience; a singer or storyteller would be a guest in a Velanthian or Skathwald village.

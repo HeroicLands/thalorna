@@ -78,7 +78,7 @@ data:
     - form: "-on"
       gloss: "a place name of the old stock, or a man's given name"
       attaches: "added"
-      examples: ["krithpédh- > Krithpedhon, barley plain"]
+      examples: ["elaíspédh- > Elaispedhon, olive plain"]
     - form: "-ikos"
       gloss: "belonging to it; a man's name on an eastern root in Bizarian"
       attaches: "replaces a closing vowel"

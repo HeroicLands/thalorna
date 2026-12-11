@@ -2,7 +2,7 @@
 shortcode: aureldiawild
 name: {full: Roads and Wild Country of Aureldia, en: [The Wild Country]}
 type: place
-subType: route
+subType: feature
 description: "A traveler's supplement for Aureldia's four wild countries, the deep wood of Élavendre, the Drenavar Spine, the Eilwìth highlands and the Toravar passes: travel times, the season each one closes and a d12 table for each, rolled on the land before the people."
 tags: [road, wilderness, frontier]
 data:
@@ -140,6 +140,12 @@ Roll for the land every day above the valley fields, and for the people on the w
 
 **Men.** Raiders on both sides of the Toravar, hired guards who have taken a contract past the line, and an Order party that means to reach a thin place are all on these roads in season.
 
+## Who Patrols and Taxes It {#present}
+
+No one power keeps the four countries. In the deep wood the crown's writ runs plainly as far as [[place-liranel|Liranel]], where royal foresters check the seals on every licensed cut and a [[affiliation-groveconcl|Grove Council]] observer counts the trunks. Beyond it the [[affiliation-alndnwrdns|Áelendan Wardens]] patrol the wood and the Spine, guide no one for a fee, escort only the guests the Áelendan invite, and warn a trespasser once. Their watch at [[place-fndr|the Fen Door]] on the Lísere coast is down to a single keeper until the passes open and the relief can come down. The Order's fellows hire guards by the season at Liranel and [[place-beravel|Péravel]] to take their parties past the tree line, and the crown permits the hiring inside the walls and answers for none of it beyond them.
+
+No realm holds the Eilwìth highlands. The free steadings keep their own ground, the republic's recruiting officers take upland men at the Stoniford fair, and the Grukar raid the open grazing every summer. In the Toravar the barons of the Western March and the clans above them divide the passes. A herald of [[place-durvalis|Durvalis]] writes down the business of every party at the foot of the war pass, the [[place-mirgonlodge|Mirindi]] hold the high pasture and the grove beyond their cairn, and the guides of [[place-leparrun|Leparrun]] take travelers over a pass of Eskarath at a price. The war pass carries [[lore-summerwar|the Summer War]] in season, and a host caught on the far side by the first snow winters there.
+
 ## Hooks {#hooks}
 
 - **The relief.** The Fen Door's single keeper cannot be relieved until the passes open, and a Warden of the Spine wants a party that is neither the Order's nor the crown's to carry the relief down to the Lísere coast.
@@ -173,7 +179,7 @@ Roll for the land every day above the valley fields, and for the people on the w
 [[lore-aralwen|Araelwen]]
 : the thin places the Wardens keep
 
-# Readings of the Wild Country {#readings .secret}
+# Readings of the Wild Country {#truth .secret}
 
 The setting fixes no answer to why the land answers first, and the evidence is the same under every reading: a path that was plain is gone, a route takes five days one way and three the other, a ridge's saddle stands where it did not, and a guide who lives on the ground says nothing about any of it. These are the readings a GM can choose from, each with its consequence for play.
 

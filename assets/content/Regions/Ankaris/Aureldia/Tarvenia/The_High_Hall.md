@@ -48,3 +48,4 @@ The ledge beside the High King's chair is narrower than it looks from the hall, 
 - [[affiliation-sacredforge|The Sacred Forge]]—the faith whose fire lights the hearth
 - [[scenario-trmsnwrtng|The Terms in Writing]]{.show}—a scenario: the terms of the crown copied fair and carried to Lezkora
 - [[scenario-whlhrthbrns|While the Hearth Burns]]{.show}—the campaign frame: the season before the next High King is elected
+- [[scenario-ssnbytheclse|A Season by the Clause]]{.show}—the campaign frame: a crossbow company's contract season on the Western March

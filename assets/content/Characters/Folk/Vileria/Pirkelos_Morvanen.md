@@ -32,7 +32,7 @@ data:
     complexion: [smooth]
     extra_features:
       - ink-stained first and second fingers on the right hand
-      - a pale burn scar on the left forearm, shaped like a crescent
+      - a pale crescent-shaped burn scar on the left forearm
   packFolder: midhalionvylaria
 ---
 

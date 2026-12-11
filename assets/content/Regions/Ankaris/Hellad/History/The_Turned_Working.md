@@ -38,7 +38,7 @@ data:
         - {ref: affiliation-korinthea, role: victim}
         - {ref: affiliation-vylarinmpr, role: victim}
       follows:
-        - event: lore-helionscnq
+        - event: lore-helionscnq#conquest
           how: caused
           note: the war is what puts a legion and a levy on the same plain
         - event: lore-dragondead

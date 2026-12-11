@@ -31,9 +31,7 @@ data:
     hair_color: greying_black
     skin_color: olive
     complexion: [ruddy, oily]
-    extra_features:
-      - forearms marked with small oven burns
-      - a heavy bronze ring on the left thumb, cast with a legion's eagle
+    extra_features: [forearms marked with small oven burns]
   packFolder: midhalionvylaria
 ---
 

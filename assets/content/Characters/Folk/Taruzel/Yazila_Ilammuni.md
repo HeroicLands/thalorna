@@ -31,9 +31,7 @@ data:
     hair_color: silver
     skin_color: golden
     complexion: [smooth]
-    extra_features:
-      - a thin gold chain at the throat carrying a small brass seal
-      - reading lenses on a cord
+    extra_features: []
   packFolder: midhaliontaruzel
 ---
 

@@ -26,7 +26,7 @@ data:
     hair_color: black
     skin_color: dark_brown
     complexion: [smooth]
-    extra_features: [A struck-through wrist-line, bound over with tar-cord]
+    extra_features: [A struck-through wrist-line]
   packFolder: ankarisvedyara
   items:
     - {key: kni, model: weapongear-kni, kind: weapon}

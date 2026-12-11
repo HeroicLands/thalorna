@@ -26,7 +26,7 @@ data:
     hair_color: black
     skin_color: brown
     complexion: [clear]
-    extra_features: [A bond-token cord cut and knotted at the throat]
+    extra_features: []
   packFolder: ankarisvedyara
   items:
     - {key: dgr, model: weapongear-dgr, kind: weapon, system: {quantity: 2}}

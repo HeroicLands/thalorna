@@ -27,7 +27,7 @@ data:
     hair_color: auburn
     skin_color: fair
     complexion: [freckled, sunburnt]
-    extra_features: ["fingertips of the right hand faintly reddened, as if from a recent burn"]
+    extra_features: ["fingertips of the right hand faintly reddened as if from a recent burn"]
   packFolder: midhaliontaruzel
 ---
 
