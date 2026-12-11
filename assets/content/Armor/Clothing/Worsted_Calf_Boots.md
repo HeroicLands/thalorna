@@ -4,12 +4,16 @@ name: {full: Worsted Calf Boots}
 type: armorgear
 description: "Tightly-spun wool calf boots; warm, practical footwear for cold."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-leatherboot, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-leatherboot
   armorType: Calf Boots
   detailMaterial: Worsted
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.8
     valueBase: 50

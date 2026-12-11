@@ -4,12 +4,16 @@ name: {full: Gambeson Shirt}
 type: armorgear
 description: "Padded shirt for under-armor or standalone combat protection."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: gambeson
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Shirt
   detailMaterial: Gambeson
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: gambeson
   system:
     weightBase: 9.8
     valueBase: 280

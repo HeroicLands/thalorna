@@ -4,12 +4,16 @@ name: {full: Russet Skirt}
 type: armorgear
 description: "Reddish-brown wool skirt; practical leg-wear for colder climes."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-skirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-skirt
   armorType: Skirt
   detailMaterial: Russet
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1
     valueBase: 50

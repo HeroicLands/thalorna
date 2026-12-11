@@ -4,12 +4,16 @@ name: {full: Canvas Cloak}
 type: armorgear
 description: "Heavy hemp-weave cloak shedding wind and wear on the road."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-cloak, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-cloak
   armorType: Cloak
   detailMaterial: Canvas
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 2.1
     valueBase: 31

@@ -4,12 +4,16 @@ name: {full: Padded Cowl}
 type: armorgear
 description: "Cushioned head and shoulder covering providing warmth and helmet compatibility."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-hood, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: padded
+data:
+  kind: armor
+  icon: sohl-none-icon-hood
   armorType: Cowl
   detailMaterial: Padded
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: padded
   system:
     weightBase: 0.5
     valueBase: 12

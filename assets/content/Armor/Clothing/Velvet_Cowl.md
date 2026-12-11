@@ -4,12 +4,16 @@ name: {full: Velvet Cowl}
 type: armorgear
 description: "Soft plush velvet cowl; elegant, luxury garment for formal occasions."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-hood, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-hood
   armorType: Cowl
   detailMaterial: Velvet
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.3
     valueBase: 25

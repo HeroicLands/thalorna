@@ -4,12 +4,16 @@ name: {full: Worsted Mantle}
 type: armorgear
 description: "Tightly-spun wool mantle; durable, practical protective garment."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cape, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-cape
   armorType: Mantle
   detailMaterial: Worsted
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.9
     valueBase: 50

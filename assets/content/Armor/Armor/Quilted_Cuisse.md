@@ -4,12 +4,16 @@ name: {full: Quilted Cuisse}
 type: armorgear
 description: "Stitched thigh-guard; adds padding beneath heavier armor."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: quilted
+data:
+  kind: armor
+  icon: sohl-none-icon-trousers
   armorType: Cuisse
   detailMaterial: Quilted
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: quilted
   system:
     weightBase: 3.1
     valueBase: 70

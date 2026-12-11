@@ -4,12 +4,16 @@ name: {full: Kûrbúl Vambraces}
 type: armorgear
 description: "Leather forearm guards with intricate designs providing function and style."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-bracer, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [hide]}
-  kbcat: kurbul
+data:
+  kind: armor
+  icon: sohl-none-icon-bracer
   armorType: Vambraces
   detailMaterial: Kûrbúl
+  craft: {skill: wpnc, secondary: [hide]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: kurbul
   system:
     weightBase: 1.9
     valueBase: 25

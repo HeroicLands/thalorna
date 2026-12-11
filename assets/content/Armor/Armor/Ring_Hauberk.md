@@ -4,12 +4,16 @@ name: {full: Ring Hauberk}
 type: armorgear
 description: "Long leather coat with metal-ring overlay; full-torso and arm-coverage."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-chainmail, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: ring
+data:
+  kind: armor
+  icon: sohl-none-icon-chainmail
   armorType: Hauberk
   detailMaterial: Ring
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: ring
   system:
     weightBase: 34.6
     valueBase: 865

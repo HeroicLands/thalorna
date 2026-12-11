@@ -4,12 +4,16 @@ name: {full: Kûrbúl Kneecops}
 type: armorgear
 description: "Treated leather knee guards with intricate patterns and decorative appeal."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-kneepad, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [hide]}
-  kbcat: kurbul
+data:
+  kind: armor
+  icon: sohl-none-icon-kneepad
   armorType: Kneecops
   detailMaterial: Kûrbúl
+  craft: {skill: wpnc, secondary: [hide]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: kurbul
   system:
     weightBase: 1.1
     valueBase: 15

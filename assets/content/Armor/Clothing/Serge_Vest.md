@@ -4,12 +4,16 @@ name: {full: Serge Vest}
 type: armorgear
 description: "Twilled serge vest; practical, durable garment for various activities."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-leathervest, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-leathervest
   armorType: Vest
   detailMaterial: Serge
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.6
     valueBase: 14

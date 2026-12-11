@@ -4,12 +4,16 @@ name: {full: Worsted Cap}
 type: armorgear
 description: "Tightly-spun wool cap; durable, versatile head covering."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-billedcap, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-billedcap
   armorType: Cap
   detailMaterial: Worsted
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.2
     valueBase: 10

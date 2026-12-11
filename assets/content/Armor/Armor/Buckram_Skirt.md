@@ -4,12 +4,16 @@ name: {full: Buckram Skirt}
 type: armorgear
 description: "Stiff buckram skirt offering durability and dependable rigid structure."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-skirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-skirt
   armorType: Skirt
   detailMaterial: Buckram
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 2
     valueBase: 40

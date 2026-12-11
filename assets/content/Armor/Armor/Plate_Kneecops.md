@@ -4,12 +4,16 @@ name: {full: Plate Kneecops}
 type: armorgear
 description: "Steel knee-guards; protects joints from heavy blows."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-kneepad, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: plate
+data:
+  kind: armor
+  icon: sohl-none-icon-kneepad
   armorType: Kneecops
   detailMaterial: Plate
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: plate
   system:
     weightBase: 1.1
     valueBase: 60

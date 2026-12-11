@@ -4,12 +4,16 @@ name: {full: Homespun Cloak}
 type: armorgear
 description: "Practical homemade cloak providing basic weather protection."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cloak, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-cloak
   armorType: Cloak
   detailMaterial: Homespun
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.4
     valueBase: 11

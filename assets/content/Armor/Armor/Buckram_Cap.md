@@ -4,12 +4,16 @@ name: {full: Buckram Cap}
 type: armorgear
 description: "Stiff buckram cap holding shape well; durable and reliable headwear."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-billedcap, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-billedcap
   armorType: Cap
   detailMaterial: Buckram
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.2
     valueBase: 4

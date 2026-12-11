@@ -7,13 +7,13 @@ tags: []
 data:
   kind: clothing
   icon: sohl-none-icon-leatherarmor
+  armorType: Long Vest
+  detailMaterial: Leather
+  craft: {skill: hide, secondary: []}
   templatePriority: 0
   packFolder: clothing
 sohl:
-  craft: {skill: hide, secondary: []}
   kbcat: leather
-  armorType: Long Vest
-  detailMaterial: Leather
   system:
     weightBase: 3.7
     valueBase: 300

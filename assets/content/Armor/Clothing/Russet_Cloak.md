@@ -4,12 +4,16 @@ name: {full: Russet Cloak}
 type: armorgear
 description: "Reddish-brown wool cloak; durable cold-weather outer garment."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cloak, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-cloak
   armorType: Cloak
   detailMaterial: Russet
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.9
     valueBase: 45

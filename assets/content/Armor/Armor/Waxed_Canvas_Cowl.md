@@ -4,12 +4,16 @@ name: {full: Waxed Canvas Cowl}
 type: armorgear
 description: "Waxed canvas cowl keeping rain off head and shoulders."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-hood, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-hood
   armorType: Cowl
   detailMaterial: Waxed Canvas
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.5
     valueBase: 8

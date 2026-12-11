@@ -4,12 +4,16 @@ name: {full: Buckram Mantle}
 type: armorgear
 description: "Stiff buckram mantle providing durability and reliable rigid cloaking."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-cape, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-cape
   armorType: Mantle
   detailMaterial: Buckram
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1.1
     valueBase: 25

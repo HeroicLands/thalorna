@@ -4,12 +4,16 @@ name: {full: Buckram Vest}
 type: armorgear
 description: "Stiff buckram vest offering durable and reliable rigid fit."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-leathervest, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-leathervest
   armorType: Vest
   detailMaterial: Buckram
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1.2
     valueBase: 25

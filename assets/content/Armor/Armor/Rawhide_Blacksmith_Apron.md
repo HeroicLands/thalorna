@@ -4,12 +4,16 @@ name: {full: Rawhide Blacksmith Apron}
 type: armorgear
 description: "Thick hide apron; guards against forge-spark and heat."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-cook, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: armor
+  icon: sohl-none-icon-cook
   armorType: Blacksmith Apron
   detailMaterial: Rawhide
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: leather
   system:
     weightBase: 7.6
     valueBase: 195

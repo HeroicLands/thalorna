@@ -4,12 +4,16 @@ name: {full: Worsted Trousers}
 type: armorgear
 description: "Tightly-spun wool trousers; warm, durable leg wear."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
   armorType: Trousers
   detailMaterial: Worsted
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1.6
     valueBase: 95

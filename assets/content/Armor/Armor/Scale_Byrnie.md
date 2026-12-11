@@ -4,12 +4,16 @@ name: {full: Scale Byrnie}
 type: armorgear
 description: "Fabric-backed overlapping metal scales; flexible torso defense."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-scalemail, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [hide, mtlc]}
-  kbcat: scale
+data:
+  kind: armor
+  icon: sohl-none-icon-scalemail
   armorType: Byrnie
   detailMaterial: Scale
+  craft: {skill: wpnc, secondary: [hide, mtlc]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: scale
   system:
     weightBase: 18.2
     valueBase: 330

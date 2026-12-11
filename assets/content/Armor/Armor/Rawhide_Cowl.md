@@ -4,12 +4,16 @@ name: {full: Rawhide Cowl}
 type: armorgear
 description: "Sturdy hide hood; protects head and shoulders."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-hood, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: armor
+  icon: sohl-none-icon-hood
   armorType: Cowl
   detailMaterial: Rawhide
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: leather
   system:
     weightBase: 1
     valueBase: 25

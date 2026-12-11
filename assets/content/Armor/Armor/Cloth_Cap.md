@@ -4,12 +4,16 @@ name: {full: Cloth Cap}
 type: armorgear
 description: "Simple cloth cap offering basic comfort and everyday protection."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-billedcap, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-billedcap
   armorType: Cap
   detailMaterial: Cloth
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.2
     valueBase: 4

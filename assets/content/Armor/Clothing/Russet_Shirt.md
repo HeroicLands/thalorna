@@ -4,12 +4,16 @@ name: {full: Russet Shirt}
 type: armorgear
 description: "Reddish-brown wool shirt; basic cold-weather core."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Shirt
   detailMaterial: Russet
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.9
     valueBase: 40

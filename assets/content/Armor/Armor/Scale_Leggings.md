@@ -4,12 +4,16 @@ name: {full: Scale Leggings}
 type: armorgear
 description: "Leggings with sewn metal scales; leg-and-thigh armor."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [hide, mtlc]}
-  kbcat: scale
+data:
+  kind: armor
+  icon: sohl-none-icon-trousers
   armorType: Leggings
   detailMaterial: Scale
+  craft: {skill: wpnc, secondary: [hide, mtlc]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: scale
   system:
     weightBase: 19.8
     valueBase: 360

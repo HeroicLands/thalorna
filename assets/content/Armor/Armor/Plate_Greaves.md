@@ -4,12 +4,16 @@ name: {full: Plate Greaves}
 type: armorgear
 description: "Steel plates protecting lower legs and shins."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-greaves, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: plate
+data:
+  kind: armor
+  icon: sohl-none-icon-greaves
   armorType: Greaves
   detailMaterial: Plate
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: plate
   system:
     weightBase: 4.6
     valueBase: 240

@@ -4,12 +4,16 @@ name: {full: Rawhide Long Vest}
 type: armorgear
 description: "Extended hide vest; tough torso protection without sleeves."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-leatherarmor, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: armor
+  icon: sohl-none-icon-leatherarmor
   armorType: Long Vest
   detailMaterial: Rawhide
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: leather
   system:
     weightBase: 5.9
     valueBase: 150

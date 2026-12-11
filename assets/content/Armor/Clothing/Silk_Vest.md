@@ -4,12 +4,16 @@ name: {full: Silk Vest}
 type: armorgear
 description: "Elegant silk vest; luxurious, refined garment for formal occasions."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-leathervest, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-leathervest
   armorType: Vest
   detailMaterial: Silk
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.6
     valueBase: 220

@@ -4,12 +4,16 @@ name: {full: Padded Mantle}
 type: armorgear
 description: "Well-insulated outer garment providing warmth and protection in cold climates."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-cape, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: padded
+data:
+  kind: armor
+  icon: sohl-none-icon-cape
   armorType: Mantle
   detailMaterial: Padded
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: padded
   system:
     weightBase: 1.7
     valueBase: 45

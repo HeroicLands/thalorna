@@ -4,12 +4,16 @@ name: {full: Russet Cap}
 type: armorgear
 description: "Reddish-brown wool head-cover; practical and warm."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-billedcap, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-billedcap
   armorType: Cap
   detailMaterial: Russet
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.1
     valueBase: 5

@@ -4,12 +4,16 @@ name: {full: Padded Sleeved Tunic}
 type: armorgear
 description: "Cushioned sleeved garment for cold weather or under-armor protection."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: padded
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Sleeved Tunic
   detailMaterial: Padded
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: padded
   system:
     weightBase: 4
     valueBase: 100

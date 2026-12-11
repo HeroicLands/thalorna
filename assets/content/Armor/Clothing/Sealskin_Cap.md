@@ -4,12 +4,16 @@ name: {full: Sealskin Cap}
 type: armorgear
 description: "Water-resistant seal-fur cap; cold and wet climate protection."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-billedcap, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-billedcap
   armorType: Cap
   detailMaterial: Sealskin
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 0.7
     valueBase: 50

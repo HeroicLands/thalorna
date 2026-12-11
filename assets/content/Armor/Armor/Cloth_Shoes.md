@@ -4,12 +4,16 @@ name: {full: Cloth Shoes}
 type: armorgear
 description: "Breathable cloth footwear for casual, light-duty wear."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-leatherboot, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-leatherboot
   armorType: Shoes
   detailMaterial: Cloth
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.4
     valueBase: 7

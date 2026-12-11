@@ -4,12 +4,16 @@ name: {full: Scale Gauntlets}
 type: armorgear
 description: "Reinforced gloves with sewn metal scales; hand-and-wrist protection."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-gauntlet, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [hide, mtlc]}
-  kbcat: scale
+data:
+  kind: armor
+  icon: sohl-none-icon-gauntlet
   armorType: Gauntlets
   detailMaterial: Scale
+  craft: {skill: wpnc, secondary: [hide, mtlc]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: scale
   system:
     weightBase: 2.8
     valueBase: 50

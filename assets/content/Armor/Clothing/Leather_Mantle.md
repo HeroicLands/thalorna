@@ -4,12 +4,16 @@ name: {full: Leather Mantle}
 type: armorgear
 description: "Rugged leather outer garment protecting against elements for travelers."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cape, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-cape
   armorType: Mantle
   detailMaterial: Leather
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 2.1
     valueBase: 170

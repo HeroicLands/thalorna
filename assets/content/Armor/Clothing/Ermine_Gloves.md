@@ -4,12 +4,16 @@ name: {full: Ermine Gloves}
 type: armorgear
 description: "Soft white ermine gloves; mark of high status and wealth."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-gloves, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-gloves
   armorType: Gloves
   detailMaterial: Ermine
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 0.5
     valueBase: 120

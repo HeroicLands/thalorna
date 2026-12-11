@@ -4,12 +4,16 @@ name: {full: Padded Longshirt}
 type: armorgear
 description: "Cushioned long-sleeved garment for under-armor padding or standalone wear."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: padded
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Longshirt
   detailMaterial: Padded
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: padded
   system:
     weightBase: 3.4
     valueBase: 90

@@ -4,12 +4,16 @@ name: {full: Leather Shirt}
 type: armorgear
 description: "Stylish and practical leather garment offering minimal protection."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Shirt
   detailMaterial: Leather
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 3.3
     valueBase: 265

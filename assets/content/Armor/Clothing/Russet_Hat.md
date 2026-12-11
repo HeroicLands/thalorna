@@ -4,12 +4,16 @@ name: {full: Russet Hat}
 type: armorgear
 description: "Reddish-brown wool hat; hardy and practical."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-pointyhat, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-pointyhat
   armorType: Hat
   detailMaterial: Russet
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.1
     valueBase: 5

@@ -4,12 +4,16 @@ name: {full: Homespun Cowl}
 type: armorgear
 description: "Simple homemade cowl offering warmth and basic protection."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-hood, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-hood
   armorType: Cowl
   detailMaterial: Homespun
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.1
     valueBase: 2

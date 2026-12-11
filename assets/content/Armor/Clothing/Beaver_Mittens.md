@@ -4,12 +4,16 @@ name: {full: Beaver Mittens}
 type: armorgear
 description: "Beaver fur mittens offering comfort and warmth for cold climates."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-gloves, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-gloves
   armorType: Mittens
   detailMaterial: Beaver
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 0.6
     valueBase: 60

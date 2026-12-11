@@ -4,12 +4,16 @@ name: {full: Silk Apron}
 type: armorgear
 description: "Soft silk apron for formal settings; luxurious but delicate."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cook, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-cook
   armorType: Apron
   detailMaterial: Silk
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1.2
     valueBase: 435

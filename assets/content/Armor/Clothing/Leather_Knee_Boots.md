@@ -4,12 +4,16 @@ name: {full: Leather Knee Boots}
 type: armorgear
 description: "Durable leather foot coverings extending above the knee for flexible footwear."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-leatherboot, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-leatherboot
   armorType: Knee Boots
   detailMaterial: Leather
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 2.2
     valueBase: 180

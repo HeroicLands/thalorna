@@ -4,12 +4,16 @@ name: {full: Padded Mittens}
 type: armorgear
 description: "Cushioned hand coverings providing warmth for cold weather conditions."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-gauntlet, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: padded
+data:
+  kind: armor
+  icon: sohl-none-icon-gauntlet
   armorType: Mittens
   detailMaterial: Padded
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: padded
   system:
     weightBase: 0.4
     valueBase: 10

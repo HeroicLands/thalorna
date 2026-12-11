@@ -4,12 +4,16 @@ name: {full: Silk Shirt}
 type: armorgear
 description: "Elegant silk shirt; luxurious, refined garment for formal occasions."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Shirt
   detailMaterial: Silk
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.9
     valueBase: 300

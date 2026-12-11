@@ -4,12 +4,16 @@ name: {full: Buckram Leggings}
 type: armorgear
 description: "Stiff, structured buckram leg-wear offering durability and reliability."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-trousers
   armorType: Leggings
   detailMaterial: Buckram
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1.8
     valueBase: 40

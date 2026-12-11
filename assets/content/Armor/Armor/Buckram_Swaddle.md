@@ -4,12 +4,16 @@ name: {full: Buckram Swaddle}
 type: armorgear
 description: "Stiff buckram swaddle offering sturdy rigid infant wrapping."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-trousers
   armorType: Swaddle
   detailMaterial: Buckram
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1
     valueBase: 19

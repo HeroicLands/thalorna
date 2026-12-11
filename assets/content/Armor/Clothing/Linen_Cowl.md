@@ -4,12 +4,16 @@ name: {full: Linen Cowl}
 type: armorgear
 description: "Breathable head and shoulder covering providing sun protection without overheating."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-hood, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-hood
   armorType: Cowl
   detailMaterial: Linen
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.1
     valueBase: 3

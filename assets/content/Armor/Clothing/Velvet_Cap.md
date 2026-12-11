@@ -4,12 +4,16 @@ name: {full: Velvet Cap}
 type: armorgear
 description: "Soft plush velvet cap; luxury status symbol for formal settings."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-billedcap, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-billedcap
   armorType: Cap
   detailMaterial: Velvet
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.2
     valueBase: 14

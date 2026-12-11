@@ -4,12 +4,16 @@ name: {full: Cloth Loincloth}
 type: armorgear
 description: "Soft cloth loincloth offering basic coverage and casual comfort."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-loincloth, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-loincloth
   armorType: Loincloth
   detailMaterial: Cloth
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.5
     valueBase: 10

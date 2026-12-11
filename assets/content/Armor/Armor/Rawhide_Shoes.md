@@ -4,12 +4,16 @@ name: {full: Rawhide Shoes}
 type: armorgear
 description: "Stout hide footwear; durable and protective."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-leatherboot, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: armor
+  icon: sohl-none-icon-leatherboot
   armorType: Shoes
   detailMaterial: Rawhide
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: leather
   system:
     weightBase: 1.1
     valueBase: 30

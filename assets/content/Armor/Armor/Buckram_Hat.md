@@ -4,12 +4,16 @@ name: {full: Buckram Hat}
 type: armorgear
 description: "Stiff buckram hat providing durability and reliable rigid headwear."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-pointyhat, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-pointyhat
   armorType: Hat
   detailMaterial: Buckram
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.2
     valueBase: 4

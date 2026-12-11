@@ -4,12 +4,16 @@ name: {full: Buckram Knee Boots}
 type: armorgear
 description: "Stiff buckram knee boots offering durability and structured leg protection."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-leatherboot, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-leatherboot
   armorType: Knee Boots
   detailMaterial: Buckram
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1.1
     valueBase: 25

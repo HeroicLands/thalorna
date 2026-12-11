@@ -4,12 +4,16 @@ name: {full: Sealskin Cowl}
 type: armorgear
 description: "Water-resistant seal-fur hood; ideal for coastal regions."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-hood, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-hood
   armorType: Cowl
   detailMaterial: Sealskin
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 1.1
     valueBase: 75

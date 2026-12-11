@@ -4,12 +4,16 @@ name: {full: Quilted Trousers}
 type: armorgear
 description: "Layered quilted leg covering; warmth and light padding."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: quilted
+data:
+  kind: armor
+  icon: sohl-none-icon-trousers
   armorType: Trousers
   detailMaterial: Quilted
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: quilted
   system:
     weightBase: 7
     valueBase: 156

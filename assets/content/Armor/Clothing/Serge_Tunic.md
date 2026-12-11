@@ -4,12 +4,16 @@ name: {full: Serge Tunic}
 type: armorgear
 description: "Twilled serge tunic; practical, versatile garment for everyday wear."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Tunic
   detailMaterial: Serge
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1.2
     valueBase: 30

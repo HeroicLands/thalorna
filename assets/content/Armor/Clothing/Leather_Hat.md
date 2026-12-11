@@ -4,12 +4,16 @@ name: {full: Leather Hat}
 type: armorgear
 description: "Rugged leather head covering providing basic weather protection with adventurer charm."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-pointyhat, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-pointyhat
   armorType: Hat
   detailMaterial: Leather
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 0.4
     valueBase: 35

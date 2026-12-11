@@ -4,12 +4,16 @@ name: {full: Linen Hat}
 type: armorgear
 description: "Light breathable head covering for warm climates with sun protection."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-pointyhat, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-pointyhat
   armorType: Hat
   detailMaterial: Linen
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.1
     valueBase: 2

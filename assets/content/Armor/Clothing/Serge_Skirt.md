@@ -4,12 +4,16 @@ name: {full: Serge Skirt}
 type: armorgear
 description: "Twilled serge skirt; practical, durable garment for various activities."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-skirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-skirt
   armorType: Skirt
   detailMaterial: Serge
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1
     valueBase: 25

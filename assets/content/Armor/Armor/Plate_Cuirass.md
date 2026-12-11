@@ -4,12 +4,16 @@ name: {full: Plate Cuirass}
 type: armorgear
 description: "Shaped steel plates protecting torso and ribs."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-breastplate, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: plate
+data:
+  kind: armor
+  icon: sohl-none-icon-breastplate
   armorType: Cuirass
   detailMaterial: Plate
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: plate
   system:
     weightBase: 9.1
     valueBase: 480

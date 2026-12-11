@@ -4,12 +4,16 @@ name: {full: Leather Surcoat}
 type: armorgear
 description: "Rugged styled leather outer layer offering minimal protection and flexibility."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Surcoat
   detailMaterial: Leather
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 5.4
     valueBase: 435

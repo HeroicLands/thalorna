@@ -4,12 +4,16 @@ name: {full: Beaver Trousers}
 type: armorgear
 description: "Beaver fur leg-wear for hard winters."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
   armorType: Trousers
   detailMaterial: Beaver
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 4.8
     valueBase: 468

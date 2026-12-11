@@ -4,12 +4,16 @@ name: {full: Homespun Breeches}
 type: armorgear
 description: "Simple homemade cloth breeches; practical for laborers and farmers."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
   armorType: Breeches
   detailMaterial: Homespun
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.2
     valueBase: 5

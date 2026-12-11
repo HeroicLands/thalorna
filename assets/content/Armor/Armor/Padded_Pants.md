@@ -4,12 +4,16 @@ name: {full: Padded Pants}
 type: armorgear
 description: "Cushioned leg covering providing warmth under armor or standalone."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: padded
+data:
+  kind: armor
+  icon: sohl-none-icon-trousers
   armorType: Pants
   detailMaterial: Padded
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: padded
   system:
     weightBase: 3.1
     valueBase: 80

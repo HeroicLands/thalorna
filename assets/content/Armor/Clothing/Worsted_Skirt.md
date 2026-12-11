@@ -4,12 +4,16 @@ name: {full: Worsted Skirt}
 type: armorgear
 description: "Tightly-spun wool skirt; durable, practical versatile garment."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-skirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-skirt
   armorType: Skirt
   detailMaterial: Worsted
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1.6
     valueBase: 95

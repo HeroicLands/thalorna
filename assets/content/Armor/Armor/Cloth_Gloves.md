@@ -4,12 +4,16 @@ name: {full: Cloth Gloves}
 type: armorgear
 description: "Simple cloth gloves offering comfort and protection for everyday tasks."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-gloves, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-gloves
   armorType: Gloves
   detailMaterial: Cloth
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.3
     valueBase: 5

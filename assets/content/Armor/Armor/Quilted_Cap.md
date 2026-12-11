@@ -4,12 +4,16 @@ name: {full: Quilted Cap}
 type: armorgear
 description: "Layered-fabric head-cover; light insulation for mild cold."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-billedcap, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: quilted
+data:
+  kind: armor
+  icon: sohl-none-icon-billedcap
   armorType: Cap
   detailMaterial: Quilted
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: quilted
   system:
     weightBase: 0.7
     valueBase: 16

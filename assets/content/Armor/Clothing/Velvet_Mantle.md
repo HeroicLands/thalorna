@@ -4,12 +4,16 @@ name: {full: Velvet Mantle}
 type: armorgear
 description: "Soft plush velvet mantle; opulent garment for nobility and grandeur."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cape, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-cape
   armorType: Mantle
   detailMaterial: Velvet
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1.1
     valueBase: 75

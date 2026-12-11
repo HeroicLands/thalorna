@@ -4,12 +4,16 @@ name: {full: Serge Trousers}
 type: armorgear
 description: "Twilled serge trousers; practical, versatile everyday leg wear."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
   armorType: Trousers
   detailMaterial: Serge
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1
     valueBase: 25

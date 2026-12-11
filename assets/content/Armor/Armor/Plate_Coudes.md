@@ -4,12 +4,16 @@ name: {full: Plate Coudes}
 type: armorgear
 description: "Steel elbow-caps; joint-guard for armed combat or labor."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-elbowpad, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: plate
+data:
+  kind: armor
+  icon: sohl-none-icon-elbowpad
   armorType: Coudes
   detailMaterial: Plate
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: plate
   system:
     weightBase: 0.8
     valueBase: 40

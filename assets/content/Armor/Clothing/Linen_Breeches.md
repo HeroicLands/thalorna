@@ -4,12 +4,16 @@ name: {full: Linen Breeches}
 type: armorgear
 description: "Light breathable leg covering perfect for warm climates or strenuous activity."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
   armorType: Breeches
   detailMaterial: Linen
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.2
     valueBase: 9

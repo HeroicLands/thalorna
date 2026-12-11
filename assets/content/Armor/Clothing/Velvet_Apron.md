@@ -4,12 +4,16 @@ name: {full: Velvet Apron}
 type: armorgear
 description: "Plush velvet apron; opulent status symbol for formal settings."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cook, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-cook
   armorType: Apron
   detailMaterial: Velvet
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 2.4
     valueBase: 170

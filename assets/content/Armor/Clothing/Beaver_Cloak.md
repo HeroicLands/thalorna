@@ -4,12 +4,16 @@ name: {full: Beaver Cloak}
 type: armorgear
 description: "Dense beaver fur cloak providing exceptional warmth and opulent status marking."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cloak, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-cloak
   armorType: Cloak
   detailMaterial: Beaver
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 4.2
     valueBase: 415

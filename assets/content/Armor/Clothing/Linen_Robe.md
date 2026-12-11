@@ -4,12 +4,16 @@ name: {full: Linen Robe}
 type: armorgear
 description: "Light breathable long garment perfect for warm weather wear."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-robe, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-robe
   armorType: Robe
   detailMaterial: Linen
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1
     valueBase: 40

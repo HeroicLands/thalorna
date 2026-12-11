@@ -4,12 +4,16 @@ name: {full: Ring Leggings}
 type: armorgear
 description: "Leather leggings studded with rings; thigh and shin protection."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: ring
+data:
+  kind: armor
+  icon: sohl-none-icon-trousers
   armorType: Leggings
   detailMaterial: Ring
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: ring
   system:
     weightBase: 19.4
     valueBase: 490

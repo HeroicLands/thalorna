@@ -4,12 +4,16 @@ name: {full: Canvas Robe}
 type: armorgear
 description: "Full-length canvas robe favouring durability over comfort."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-robe, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-robe
   armorType: Robe
   detailMaterial: Canvas
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 5
     valueBase: 71

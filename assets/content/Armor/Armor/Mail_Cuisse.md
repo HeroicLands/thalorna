@@ -4,12 +4,16 @@ name: {full: Mail Cuisse}
 type: armorgear
 description: "Metal ring thigh protection offering flexibility and defense for soldiers."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-chainmail, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: mail
+data:
+  kind: armor
+  icon: sohl-none-icon-chainmail
   armorType: Cuisse
   detailMaterial: Mail
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: mail
   system:
     weightBase: 7.7
     valueBase: 255

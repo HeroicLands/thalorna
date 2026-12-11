@@ -4,12 +4,16 @@ name: {full: Mail Habergeon}
 type: armorgear
 description: "Mid-length metal ring shirt offering substantial protection against bladed attacks."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-chainmail, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: mail
+data:
+  kind: armor
+  icon: sohl-none-icon-chainmail
   armorType: Habergeon
   detailMaterial: Mail
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: mail
   system:
     weightBase: 20.3
     valueBase: 675

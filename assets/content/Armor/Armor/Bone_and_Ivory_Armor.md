@@ -4,12 +4,16 @@ name: {full: Bone-and-Ivory Armor}
 type: armorgear
 description: "Overlapping plates of bone and ivory laced on a hide backing; the Ice-Edge People's armor, kept in use only on the Trading Shore."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-cloak, templatePriority: null, packFolder: armorarmor}
-sohl:
-  kbcat: plate
+data:
+  kind: armor
+  icon: sohl-none-icon-cloak
   armorType: Plate
   detailMaterial: Bone and Ivory
   craft: {skill: mtlc, secondary: []}
+  templatePriority: null
+  packFolder: armorarmor
+sohl:
+  kbcat: plate
   system:
     weightBase: 9
     valueBase: 110

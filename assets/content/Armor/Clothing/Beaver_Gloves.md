@@ -4,12 +4,16 @@ name: {full: Beaver Gloves}
 type: armorgear
 description: "Beaver fur gloves delivering warmth and luxury for the cold-season wearer."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-gloves, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-gloves
   armorType: Gloves
   detailMaterial: Beaver
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 0.6
     valueBase: 60

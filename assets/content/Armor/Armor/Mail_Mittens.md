@@ -4,12 +4,16 @@ name: {full: Mail Mittens}
 type: armorgear
 description: "Metal ring hand protection offering excellent defense in combat."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-mailedfist, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: mail
+data:
+  kind: armor
+  icon: sohl-none-icon-mailedfist
   armorType: Mittens
   detailMaterial: Mail
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: mail
   system:
     weightBase: 2.3
     valueBase: 75

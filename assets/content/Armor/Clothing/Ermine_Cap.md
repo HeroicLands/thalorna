@@ -4,12 +4,16 @@ name: {full: Ermine Cap}
 type: armorgear
 description: "Soft white ermine fur cap signifying nobility and great wealth."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-billedcap, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-billedcap
   armorType: Cap
   detailMaterial: Ermine
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 0.4
     valueBase: 100

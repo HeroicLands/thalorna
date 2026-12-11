@@ -4,12 +4,16 @@ name: {full: Kûrbúl Coudes}
 type: armorgear
 description: "Treated leather elbow protection with intricate patterns for function and flair."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-elbowpad, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [hide]}
-  kbcat: kurbul
+data:
+  kind: armor
+  icon: sohl-none-icon-elbowpad
   armorType: Coudes
   detailMaterial: Kûrbúl
+  craft: {skill: wpnc, secondary: [hide]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: kurbul
   system:
     weightBase: 0.8
     valueBase: 10

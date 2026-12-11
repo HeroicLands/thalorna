@@ -4,12 +4,16 @@ name: {full: Kûrbúl Rerebraces}
 type: armorgear
 description: "Leather upper arm guards offering protection and flexibility with ornamental designs."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-dorsalscales, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [hide]}
-  kbcat: kurbul
+data:
+  kind: armor
+  icon: sohl-none-icon-dorsalscales
   armorType: Rerebraces
   detailMaterial: Kûrbúl
+  craft: {skill: wpnc, secondary: [hide]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: kurbul
   system:
     weightBase: 3
     valueBase: 40

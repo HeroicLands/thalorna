@@ -4,12 +4,16 @@ name: {full: Mail Byrnie}
 type: armorgear
 description: "Metal ring shirt providing significant protection against slashes and thrusts."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-chainmail, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: mail
+data:
+  kind: armor
+  icon: sohl-none-icon-chainmail
   armorType: Byrnie
   detailMaterial: Mail
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: mail
   system:
     weightBase: 14.9
     valueBase: 495

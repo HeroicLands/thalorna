@@ -4,12 +4,16 @@ name: {full: Buckram Surcoat}
 type: armorgear
 description: "Stiff buckram surcoat providing durability and reliable structured fit."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Surcoat
   detailMaterial: Buckram
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 2.7
     valueBase: 55

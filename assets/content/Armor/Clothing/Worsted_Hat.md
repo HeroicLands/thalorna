@@ -4,12 +4,16 @@ name: {full: Worsted Hat}
 type: armorgear
 description: "Tightly-spun wool hat; durable, stylish head covering."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-pointyhat, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-pointyhat
   armorType: Hat
   detailMaterial: Worsted
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.2
     valueBase: 10

@@ -4,12 +4,16 @@ name: {full: Cloth Vest}
 type: armorgear
 description: "Simple cloth vest offering comfort and warmth for casual wear."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-leathervest, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-leathervest
   armorType: Vest
   detailMaterial: Cloth
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1.2
     valueBase: 25

@@ -4,12 +4,16 @@ name: {full: Velvet Sleeved Tunic}
 type: armorgear
 description: "Soft plush velvet sleeved tunic; luxurious garment for formal occasions."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Sleeved Tunic
   detailMaterial: Velvet
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 2.5
     valueBase: 175

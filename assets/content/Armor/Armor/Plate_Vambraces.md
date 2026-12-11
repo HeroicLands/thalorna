@@ -4,12 +4,16 @@ name: {full: Plate Vambraces}
 type: armorgear
 description: "Steel forearm-guards; protects wrists and inner arms."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-bracer, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: plate
+data:
+  kind: armor
+  icon: sohl-none-icon-bracer
   armorType: Vambraces
   detailMaterial: Plate
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: plate
   system:
     weightBase: 1.9
     valueBase: 100

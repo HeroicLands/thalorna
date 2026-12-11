@@ -4,12 +4,16 @@ name: {full: Waxed Canvas Leggings}
 type: armorgear
 description: "Waxed canvas leg-wear shedding wet on foul-weather journeys."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-trousers
   armorType: Leggings
   detailMaterial: Waxed Canvas
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 2.7
     valueBase: 47

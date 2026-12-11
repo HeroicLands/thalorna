@@ -4,12 +4,16 @@ name: {full: Scale Sleeved Byrnie}
 type: armorgear
 description: "Scale-armored torso and arms; sleeves add shoulder and arm coverage."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-scalemail, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [hide, mtlc]}
-  kbcat: scale
+data:
+  kind: armor
+  icon: sohl-none-icon-scalemail
   armorType: Sleeved Byrnie
   detailMaterial: Scale
+  craft: {skill: wpnc, secondary: [hide, mtlc]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: scale
   system:
     weightBase: 22
     valueBase: 400

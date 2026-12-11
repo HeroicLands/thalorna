@@ -4,12 +4,16 @@ name: {full: Homespun Surcoat}
 type: armorgear
 description: "Simple homemade surcoat providing coverage and practical wear."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Surcoat
   detailMaterial: Homespun
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.7
     valueBase: 16

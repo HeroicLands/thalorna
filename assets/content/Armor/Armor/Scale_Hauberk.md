@@ -4,12 +4,16 @@ name: {full: Scale Hauberk}
 type: armorgear
 description: "Full-sleeved scale coat; comprehensive scale-armor coverage."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-scalemail, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [hide, mtlc]}
-  kbcat: scale
+data:
+  kind: armor
+  icon: sohl-none-icon-scalemail
   armorType: Hauberk
   detailMaterial: Scale
+  craft: {skill: wpnc, secondary: [hide, mtlc]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: scale
   system:
     weightBase: 35.2
     valueBase: 640

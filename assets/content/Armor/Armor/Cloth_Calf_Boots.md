@@ -4,12 +4,16 @@ name: {full: Cloth Calf Boots}
 type: armorgear
 description: "Light, breathable cloth boots for casual wear and comfort."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-leatherboot, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-leatherboot
   armorType: Calf Boots
   detailMaterial: Cloth
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 1
     valueBase: 19

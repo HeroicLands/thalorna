@@ -4,12 +4,16 @@ name: {full: Canvas Cowl}
 type: armorgear
 description: "Coarse canvas cowl giving hard-wearing head and shoulder cover."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-hood, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-hood
   armorType: Cowl
   detailMaterial: Canvas
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.4
     valueBase: 5

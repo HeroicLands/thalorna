@@ -4,12 +4,16 @@ name: {full: Quilted Shirt}
 type: armorgear
 description: "Stitched-layer shirt; winter-weight padding for torso."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: quilted
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Shirt
   detailMaterial: Quilted
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: quilted
   system:
     weightBase: 5.9
     valueBase: 135

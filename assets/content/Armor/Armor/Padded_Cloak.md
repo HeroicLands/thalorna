@@ -4,12 +4,16 @@ name: {full: Padded Cloak}
 type: armorgear
 description: "Quilted and padded cloak; cheap protection that doubles as a warm travelling garment."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-cloak, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: padded
+data:
+  kind: armor
+  icon: sohl-none-icon-cloak
   armorType: Cloak
   detailMaterial: Padded
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: padded
   system:
     craftCost: 99
     craftTime: 20

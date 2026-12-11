@@ -7,13 +7,13 @@ tags: []
 data:
   kind: armor
   icon: sohl-none-icon-crestedhelmet
+  armorType: Helm
+  detailMaterial: Kûrbúl
+  craft: {skill: wpnc, secondary: [hide]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
-  craft: {skill: wpnc, secondary: [hide]}
   kbcat: kurbul
-  armorType: Helm
-  detailMaterial: Kûrbúl
   system:
     weightBase: 3
     valueBase: 20

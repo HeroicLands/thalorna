@@ -4,12 +4,16 @@ name: {full: Silk Dress}
 type: armorgear
 description: "Elegant flowing silk dress; perfect for formal events and occasions."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-dress, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-dress
   armorType: Dress
   detailMaterial: Silk
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 2.1
     valueBase: 715

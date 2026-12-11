@@ -4,12 +4,16 @@ name: {full: Padded Coat}
 type: armorgear
 description: "Cushioned outer layer providing warmth for cold weather conditions."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: padded
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Coat
   detailMaterial: Padded
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: padded
   system:
     weightBase: 5.1
     valueBase: 130

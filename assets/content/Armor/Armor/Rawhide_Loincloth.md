@@ -4,12 +4,16 @@ name: {full: Rawhide Loincloth}
 type: armorgear
 description: "Stiff hide garment; minimal coverage for rough environments."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-loincloth, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: armor
+  icon: sohl-none-icon-loincloth
   armorType: Loincloth
   detailMaterial: Rawhide
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: leather
   system:
     weightBase: 1.6
     valueBase: 40

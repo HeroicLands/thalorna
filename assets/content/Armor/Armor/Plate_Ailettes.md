@@ -4,12 +4,16 @@ name: {full: Plate Ailettes}
 type: armorgear
 description: "Broad steel shoulder-guards; display heraldic pride and shield upper arms."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-dorsalscales, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: plate
+data:
+  kind: armor
+  icon: sohl-none-icon-dorsalscales
   armorType: Ailettes
   detailMaterial: Plate
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: plate
   system:
     weightBase: 1.1
     valueBase: 60

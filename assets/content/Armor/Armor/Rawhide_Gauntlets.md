@@ -4,12 +4,16 @@ name: {full: Rawhide Gauntlets}
 type: armorgear
 description: "Thick hide hand-guards; resists abrasion and impact."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-gauntlet, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: armor
+  icon: sohl-none-icon-gauntlet
   armorType: Gauntlets
   detailMaterial: Rawhide
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: leather
   system:
     weightBase: 0.8
     valueBase: 20

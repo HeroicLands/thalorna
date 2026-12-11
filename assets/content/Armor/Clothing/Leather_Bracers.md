@@ -4,12 +4,16 @@ name: {full: Leather Bracers}
 type: armorgear
 description: "Lightweight leather arm guards allowing full flexibility and movement."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-bracer, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-bracer
   armorType: Bracers
   detailMaterial: Leather
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 0.5
     valueBase: 40

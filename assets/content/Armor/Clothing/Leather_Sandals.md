@@ -4,12 +4,16 @@ name: {full: Leather Sandals}
 type: armorgear
 description: "Lightweight leather foot covering combining comfort with rugged charm."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-flipflops, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-flipflops
   armorType: Sandals
   detailMaterial: Leather
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 0.7
     valueBase: 60

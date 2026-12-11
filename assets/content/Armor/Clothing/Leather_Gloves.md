@@ -4,12 +4,16 @@ name: {full: Leather Gloves}
 type: armorgear
 description: "Lightweight leather hand covering offering style and minor protection."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-gloves, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-gloves
   armorType: Gloves
   detailMaterial: Leather
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: leather
   system:
     weightBase: 0.5
     valueBase: 40

@@ -4,12 +4,16 @@ name: {full: Padded Shirt}
 type: armorgear
 description: "Cushioned torso covering for warmth and cold weather protection."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: padded
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Shirt
   detailMaterial: Padded
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: padded
   system:
     weightBase: 2.6
     valueBase: 70

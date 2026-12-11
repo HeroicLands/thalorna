@@ -4,12 +4,16 @@ name: {full: Padded Cuisse}
 type: armorgear
 description: "Cushioned thigh protection ideal for wear under heavier armor."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: padded
+data:
+  kind: armor
+  icon: sohl-none-icon-trousers
   armorType: Cuisse
   detailMaterial: Padded
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: padded
   system:
     weightBase: 1.4
     valueBase: 35

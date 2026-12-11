@@ -4,12 +4,16 @@ name: {full: Russet Gloves}
 type: armorgear
 description: "Reddish-brown wool hand-covers; cold-weather protection."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-gloves, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-gloves
   armorType: Gloves
   detailMaterial: Russet
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.1
     valueBase: 6

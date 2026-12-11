@@ -4,12 +4,16 @@ name: {full: Kûrbúl Breastplate}
 type: armorgear
 description: "Treated leather chest armor offering agility without sacrificing defense."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-breastplate, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [hide]}
-  kbcat: kurbul
+data:
+  kind: armor
+  icon: sohl-none-icon-breastplate
   armorType: Breastplate
   detailMaterial: Kûrbúl
+  craft: {skill: wpnc, secondary: [hide]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: kurbul
   system:
     weightBase: 4.6
     valueBase: 60

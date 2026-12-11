@@ -4,12 +4,16 @@ name: {full: Straw Sandals}
 type: armorgear
 description: "Light breathable straw sandals; minimal protection, maximum airflow."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-flipflops, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-flipflops
   armorType: Sandals
   detailMaterial: Straw
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 0.1
     valueBase: 2

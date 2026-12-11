@@ -4,12 +4,16 @@ name: {full: Worsted Dress}
 type: armorgear
 description: "Tightly-spun wool dress; durable, versatile garment for activities."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-dress, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-dress
   armorType: Dress
   detailMaterial: Worsted
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
+  kbcat: cloth
   system:
     weightBase: 3.2
     valueBase: 190

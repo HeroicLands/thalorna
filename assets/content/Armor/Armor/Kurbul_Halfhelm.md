@@ -4,12 +4,16 @@ name: {full: Kûrbúl Halfhelm}
 type: armorgear
 description: "Leather helm covering head and jawline with styled design and reduced weight."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-barbute, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [hide]}
-  kbcat: kurbul
+data:
+  kind: armor
+  icon: sohl-none-icon-barbute
   armorType: Halfhelm
   detailMaterial: Kûrbúl
+  craft: {skill: wpnc, secondary: [hide]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
+  kbcat: kurbul
   system:
     weightBase: 2.7
     valueBase: 35
