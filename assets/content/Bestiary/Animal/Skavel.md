@@ -258,7 +258,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Something drops from the high branches of the oak above you and does not fall. It spreads as it comes, six thin limbs flung out evenly around a round, furred body, and the gray-brown skin between them pulls taut into a sail with six corners. It slides across the clearing without a sound and lands on a fallen trunk on all six feet at once. It has no face. Where a head should be, a short neck rises from the top of the body and carries a great pale ear like the bell of a horn, and the ear swings round to you, all the way round, as you shift your weight. Three more of them are already on the trunk, each ear turned on you, and somewhere behind you, in the grass, a fifth is waiting. Then one of them speaks, in a slow, level voice: "Stand still, stranger. You are on our game-path, and the deer are coming."
+Something drops from the high branches of the oak above you and does not fall. It spreads as it comes, six thin limbs flung out evenly around a round, furred body, and the gray-brown skin between them pulls taut into a sail with six corners. It slides across the clearing without a sound and lands on a fallen trunk on all six feet at once. It has no face. Where a head should be, a short neck rises from the top of the body and carries a great pale ear like the bell of a horn, and the ear swings half round toward you as you shift your weight. Three more of them are already on the trunk, each ear turned on you, and somewhere behind you, in the grass, a fifth is waiting. Then one of them speaks, in a slow, level voice: "Stand still, stranger. You are on our game-path, and the deer are coming."
 
 # Dossier {#dossier}
 
@@ -266,7 +266,7 @@ The Skavel is the night hunter of [[place-velanthrgn|Velanthia]]'s forest-steppe
 
 ## Presentation
 
-A skavel at rest looks like a fur bag the size of a cat, clinging to a trunk or a rock with six feet, with a pale funnel standing up out of it. It has no front and no back: it walks, climbs or turns any way without turning its body, and each of its six feet grips bark, stone or rope. The ear turns to every sound, and turns all the way round to follow one behind it.
+A skavel at rest looks like a fur bag the size of a cat, clinging to a trunk or a rock with six feet, with a pale funnel standing up out of it. It has no front and no back: it walks, climbs or turns any way without turning its body, and each of its six feet grips bark, stone or rope. The ear turns to every sound, and turns half round to follow one behind it.
 
 Spread, it is a six-cornered sail. A skavel climbs a tall tree or a rock face, launches, and glides down and across, steering by flexing its limbs, to land on all six feet at once on a trunk a hundred yards off. A fringe of longer fur along the edges of the sail makes the glide silent. It cannot fly upward; every glide is paid for by a climb, which is why it keeps to country with tall trees and high rock, and crosses open ground low and on foot.
 
