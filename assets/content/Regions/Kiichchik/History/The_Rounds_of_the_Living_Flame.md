@@ -83,7 +83,7 @@ The flame at the close of the fifty-ninth round, in 451 BF, is the one the citie
 
 ## The Flame of 590 {#flame-590}
 
-The most recent flame was drawn at the winter solstice of 590 AF, at the close of the seventy-ninth round. The cities relit their hearths from the temple fire, and the Presiding Ch'alish Tq'an came to [[place-kultaqan|Kul'taq'an]] and chose the Q'emul Tq'an for the fifty-two years that followed. The next flame is due at the winter solstice of 642 AF and closes the eightieth round.
+The most recent flame was drawn at the winter solstice of 590 AF, at the close of the seventy-ninth round. The cities relit their hearths from the temple fire, and the Presiding Ch'alish Tq'an came to [[place-kultaqan|Kul'taq'an]] and chose the Q'emul Tq'an for the fifty-two years that followed. The next flame is due at the winter solstice and closes the eightieth round.
 
 ## See Also {#see-also}
 

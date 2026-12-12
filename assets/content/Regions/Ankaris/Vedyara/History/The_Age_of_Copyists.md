@@ -3,12 +3,12 @@ shortcode: agecopyists
 name: {full: The Age of Copyists}
 type: lore
 subType: history
-description: "From the dissolution of Mahanodi in 241 BF to the end of the Vyalendri kingship about 150 AF: a quiet, recorded age of libraries and endowments, the last gold raid on Suvargeri, the Vyalendri crown, the charter of the pass-road, and a royal seat the river drowned."
+description: "From the dissolution of Mahanodi in 241 BF to the end of the Vyalendri kingship about 70 AF: a quiet, recorded age of libraries and endowments, the last gold raid on Suvargeri, the Vyalendri crown, the charter of the pass-road, and a royal seat the river drowned."
 tags: [history, vedyara]
 data: {packFolder: vedyara, culture: vedyariclt}
 ---
 
-If **the Age of Copyists** has a sound, it is a stylus on a palm leaf. For four centuries after [[lore-fortydays|the Forty Days]], [[place-vedyarargn|Vedyara]] wrote things down: [[place-rajavalilib|the Rajavali Library]] kept the dissolved kingdom's record whole, the copying country of [[place-sarvedarivr|the Sarveda]] began, endowments were written and land-tenure was recorded, and the jurists began to write their commentaries. [[place-madustan|Madustan]] emptied in the same centuries without any event to explain it, and the scholars who name the age do not try.
+If **the Age of Copyists** has a sound, it is a stylus on a palm leaf. For three centuries after [[lore-fortydays|the Forty Days]], [[place-vedyarargn|Vedyara]] wrote things down: [[place-rajavalilib|the Rajavali Library]] kept the dissolved kingdom's record whole, the copying country of [[place-sarvedarivr|the Sarveda]] began, endowments were written and land-tenure was recorded, and the jurists began to write their commentaries. [[place-madustan|Madustan]] emptied in the same centuries without any event to explain it, and the scholars who name the age do not try.
 
 ## What Happened
 
@@ -29,7 +29,7 @@ Bharyastan
 
 ## Its End
 
-About 150 AF the eleventh Vyalendri king's line ended, and the [Loom-Council]{.name data-type="affiliation/governmental"} sat down in his audience hall ([[lore-vylndrkngs|the End of the Vyalendri Kingship]]). [[lore-hundredcrwn|The Hundred Crowns]] follow.
+About 70 AF the eleventh Vyalendri king's line ended, and the [Loom-Council]{.name data-type="affiliation/governmental"} sat down in his audience hall ([[lore-vylndrkngs|the End of the Vyalendri Kingship]]). [[lore-hundredcrwn|The Hundred Crowns]] follow.
 
 ## See Also {#see-also}
 

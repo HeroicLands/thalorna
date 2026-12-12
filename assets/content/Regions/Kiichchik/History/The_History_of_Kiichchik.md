@@ -30,7 +30,7 @@ The age is divided into rounds of fifty-two years. A round closes when the Tq'an
 
 **The flame of 590 AF.** At the close of the seventy-ninth round the cities relit their hearths from the temple fire, and the Presiding Ch'alish Tq'an of every city came to [[place-kultaqan|Kul'taq'an]] with a coal of its new fire and chose the Q'emul Tq'an, the head of [[affiliation-itsanihierarchy|the Itsani Hierarchy]], for the fifty-two years that followed. The high priests of [[affiliation-ixilankul|Ish'ilankul]]'s cities have been chosen at every conclave, and the south's high priest goes north to every one of them to press for a Q'emul Tq'an from the south.
 
-**What it left.** A count that dates every Itsani act, and a round that closes at the winter solstice of 642 AF. The four realms of the center are spending what they hold to change the next choice or to keep it, [[affiliation-kankul|K'ankul]] with the day-tables every city works by, [[affiliation-neokbaate|Ne'ok Ba'ate]] with the one road south and [[affiliation-xelem|Shelem]] with the feathers every Sun Lord needs, and the south asks again for a Q'emul Tq'an of its own ([[place-centralkiichchik#present|Central Kì'ìch'chik]], [[place-southkiichchik#present|Southern Kì'ìch'chik]]).
+**What it left.** A count that dates every Itsani act, and a round that closes at the winter solstice. The four realms of the center are spending what they hold to change the next choice or to keep it, [[affiliation-kankul|K'ankul]] with the day-tables every city works by, [[affiliation-neokbaate|Ne'ok Ba'ate]] with the one road south and [[affiliation-xelem|Shelem]] with the feathers every Sun Lord needs, and the south asks again for a Q'emul Tq'an of its own ([[place-centralkiichchik#present|Central Kì'ìch'chik]], [[place-southkiichchik#present|Southern Kì'ìch'chik]]).
 
 ## Northern Kì'ìch'chik: the Unwritten North
 
@@ -45,7 +45,7 @@ The north dates nothing in writing, and the desert of [[place-chakultzklrgn|Ch'a
 ## What It Left {#what-it-left}
 
 - **The count.** Every Itsani date is a year of the Fifth Age, and every round ends in a Living Flame.
-- **The turning round.** The flame of 642 AF closes the eightieth round and opens the conclave that chooses the next Q'emul Tq'an.
+- **The turning round.** The next flame closes the eightieth round and opens the conclave that chooses the next Q'emul Tq'an.
 - **The disputed fire.** The late fire of 451 BF, cut on a temple stair and told otherwise in the river quarter below it.
 - **The unwritten north.** Nations that keep their past in memory, a compact that has never settled what binds it, and a coast that strangers have found twice.
 - **The Forks.** A burned wall and a refusal, in the winter before the summer the compact next meets.

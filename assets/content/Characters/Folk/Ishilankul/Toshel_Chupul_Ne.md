@@ -3,7 +3,7 @@ shortcode: tshlchpulne
 name: {full: "Toshel Ch'upul Ne'"}
 type: being
 subType: npc
-description: "The Keeper of the Conclave at Kul'taq'an, who is summoning the Presiding Ch'alish Tq'an of every city for the Living Flame of 642 and fixing the order in which they speak."
+description: "The Keeper of the Conclave at Kul'taq'an, who is summoning the Presiding Ch'alish Tq'an of every city for the next Living Flame and fixing the order in which they speak."
 tags: []
 data:
   icon: icon-person
@@ -43,9 +43,9 @@ Toshel Ch'upul Ne' is a 57-year-old man who stands 5'6" tall with a medium build
 
 # Dossier {#dossier}
 
-**Age 57. Keeper of the Conclave. Wants the conclave of 642 held without a quarrel over its order.**
+**Age 57. Keeper of the Conclave. Wants the next conclave held without a quarrel over its order.**
 
-Toshel Ch'upul Ne' is the Keeper of the Conclave of [[affiliation-itsanihierarchy|the Itsani Hierarchy]]. After each Living Flame he summons the Presiding Ch'alish Tq'an of every city to [[place-kultaqan|Kul'taq'an]], and he keeps the order in which they speak and choose. The next fire falls at the winter solstice of 642, and he is already sending cords to every city the roads reach, to learn whose hierarch will come and in what order.
+Toshel Ch'upul Ne' is the Keeper of the Conclave of [[affiliation-itsanihierarchy|the Itsani Hierarchy]]. After each Living Flame he summons the Presiding Ch'alish Tq'an of every city to [[place-kultaqan|Kul'taq'an]], and he keeps the order in which they speak and choose. The next fire falls at the winter solstice, and he is already sending cords to every city the roads reach, to learn whose hierarch will come and in what order.
 
 ## Background
 

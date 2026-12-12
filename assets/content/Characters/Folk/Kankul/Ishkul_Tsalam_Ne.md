@@ -52,7 +52,7 @@ Ishkul Ts'alam Ne' is the Keeper of the Great Tables of [[affiliation-ishilanshu
 
 ## Background
 
-He came to the house as a Child of the Steps from a potter's household of K'ankul and has kept the masters for twenty years. The house keeps one error in one place so that it can be found, and the place is his table room. The Living Flame of 642 begins a new round, and every master table has to be carried forward into it, a task the house performs once in a lifetime.
+He came to the house as a Child of the Steps from a potter's household of K'ankul and has kept the masters for twenty years. The house keeps one error in one place so that it can be found, and the place is his table room. The next Living Flame begins a new round, and every master table has to be carried forward into it, a task the house performs once in a lifetime.
 
 ## Psyche
 
