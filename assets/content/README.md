@@ -125,7 +125,7 @@ notes. `CONTRIBUTING.md` gives the full rule.
 
 ## Varokh names and totems
 
-A Varokh's `name.full` is the name in full that `Skills/Languages/Varokhi_Language.md` sets out: the given name, `yra` and the clan, `wur` and the village, as in `Athalwa yra Vithrúnd wur Eichengrund`. A `character` also states the two pieces in `name.given` and `name.clan` (an `npc` takes neither key), the clan is a kindred and never a village, and the village is the settlement `data.homes` names where it names one. A bare given name and clan is never written, in frontmatter or in prose. An earned Varokhi byname may stand after the given name in place of the clan and village, as `Thornak Blodtusc Bar` does. A village's shared _wesk_ goes in its `data.lore`; personal totems may reflect individual personalities and are not mandatory.
+A Varokh's `name.full` is the name in full that `Skills/Languages/Varokhi_Language.md` sets out: the given name, `ira` and the clan, `wur` and the village, as in `Athalwa ira Vithrúnd wur Eichengrund`. A `character` also states the two pieces in `name.given` and `name.clan` (an `npc` takes neither key), the clan is a kindred and never a village, and the village is the settlement `data.homes` names where it names one. A bare given name and clan is never written, in frontmatter or in prose. An earned Varokhi byname may stand after the given name in place of the clan and village, as `Thornak Bludtusk Barsk` does. A village's shared _wesk_ goes in its `data.lore`; personal totems may reflect individual personalities and are not mandatory.
 
 ## Deriving a shortcode from a name
 
@@ -154,6 +154,9 @@ working name—from that narrower identity instead). The steps:
    exactly the same ones, and that is expected rather than a mistake to
    correct. `Vrildmýl Hrafansvald` compresses to `vrldmylhrfnsvld`; `Fýléze
 Steníkot` compresses to `fylzstnkt`.
+   For a new Varokh note, include the particles and village when deriving its
+   shortcode: `Athalwa ira Vithrúnd wur Eichengrund` compresses to
+   `athlwirvthrndwrechngrnd`. Keep an existing shortcode unchanged.
 6. **A note whose shortcode names what general kind of thing it is**—a
    deity's own lore article, a totem, a rank or office, a people's culture
    note, an administrative tier of a place—closes with a short tag for that

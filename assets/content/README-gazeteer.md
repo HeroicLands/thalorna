@@ -894,50 +894,81 @@ data:
 
 #### `data.appearance.eye_color`
 
-| Value        | Gloss      | What it means                                                                                  |
-| ------------ | ---------- | ---------------------------------------------------------------------------------------------- |
-| `amber`      | Amber      | Golden or coppery, with no gray or green in it; the honey-toned eye.                           |
-| `blue`       | Blue       | Unmixed blue, from pale ice to deep sea.                                                       |
-| `brown`      | Brown      | Mid-brown, the iris pattern still legible in ordinary light.                                   |
-| `dark_brown` | Dark Brown | Brown so deep the iris barely separates from the pupil. Ordinary description calls this black. |
-| `grey`       | Grey       | Grey or grey-blue, cool and without green.                                                     |
-| `green`      | Green      | Green dominant, with no brown ring worth naming.                                               |
-| `hazel`      | Hazel      | Brown and green together, often shifting with the light; the commonest mixed eye.              |
-| `violet`     | Violet     | The pink-violet of an iris carrying no pigment.                                                |
+| Value        | Gloss      | What it means                                                                      |
+| ------------ | ---------- | ---------------------------------------------------------------------------------- |
+| `amber`      | Amber      | Golden or coppery, with no gray or green in it; the honey-toned eye.               |
+| `black`      | Black      | An iris that cannot be told from the pupil in any light, darker than `dark_brown`. |
+| `blue`       | Blue       | Unmixed blue, from pale ice to deep sea.                                           |
+| `brown`      | Brown      | Mid-brown, the iris pattern still legible in ordinary light.                       |
+| `dark_brown` | Dark Brown | Brown so deep the iris barely separates from the pupil.                            |
+| `gold`       | Gold       | A bright metallic yellow iris, brighter and colder than `amber`.                   |
+| `gray`       | Gray       | Gray or gray-blue, cool and without green.                                         |
+| `green`      | Green      | Green dominant, with no brown ring worth naming.                                   |
+| `grey`       | Gray       | Gray or gray-blue, cool and without green.                                         |
+| `hazel`      | Hazel      | Brown and green together, often shifting with the light; the commonest mixed eye.  |
+| `pink`       | Pink       | A pale pink or rose iris, as in albinism.                                          |
+| `red`        | Red        | An iris that is red, as in some undead and elder folk.                             |
+| `silver`     | Silver     | A gray iris with a bright metallic sheen rather than a dull cast.                  |
+| `violet`     | Violet     | The pink-violet of an iris carrying no pigment.                                    |
+| `white`      | White      | An iris white or near-white, so that the eye reads pale throughout.                |
+| `yellow`     | Yellow     | A pale, flat yellow iris without the warmth of `amber`.                            |
 
 #### `data.appearance.hair_color`
 
-| Value           | Gloss         | What it means                                                           |
-| --------------- | ------------- | ----------------------------------------------------------------------- |
-| `auburn`        | Auburn        | Red-brown with the red dominant.                                        |
-| `black`         | Black         | True black, with no brown cast in sunlight.                             |
-| `blonde`        | Blonde        | Light yellow, from near-white to wheat.                                 |
-| `brown`         | Brown         | Mid-brown, neither dark nor reddish.                                    |
-| `chestnut`      | Chestnut      | Mid-brown with a red cast, the brown dominant—between brown and auburn. |
-| `dark_blonde`   | Dark Blonde   | Blonde darkened toward light brown.                                     |
-| `dark_brown`    | Dark Brown    | Brown approaching black, still brown in sunlight.                       |
-| `grey`          | Grey          | Grey throughout, with nothing of the original colour left to read.      |
-| `greying_black` | Greying Black | Black still dominant, grey coming in.                                   |
-| `greying_brown` | Greying Brown | Brown still dominant, grey coming in.                                   |
-| `red`           | Red           | Ginger or copper, the red unmixed with brown.                           |
-| `silver`        | Silver        | Gray with a bright metallic sheen rather than a dull cast.              |
-| `white`         | White         | Wholly white, whether from age or from carrying no pigment.             |
+| Value                      | Gloss                    | What it means                                                                                                                |
+| -------------------------- | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| `auburn`                   | Auburn                   | Red-brown with the red dominant.                                                                                             |
+| `black`                    | Black                    | True black, with no brown cast in sunlight.                                                                                  |
+| `blonde`                   | Blonde                   | Light yellow, from near-white to wheat.                                                                                      |
+| `brown`                    | Brown                    | Mid-brown, neither dark nor reddish.                                                                                         |
+| `chestnut`                 | Chestnut                 | Mid-brown with a red cast, the brown dominant — between brown and auburn.                                                    |
+| `dark_blonde`              | Dark Blonde              | Blonde darkened toward light brown.                                                                                          |
+| `dark_brown`               | Dark Brown               | Brown approaching black, still brown in sunlight.                                                                            |
+| `gray`                     | Gray                     | Gray throughout, with nothing of the original color left to read.                                                            |
+| `graying_auburn`           | Graying Auburn           | Auburn still dominant, gray coming in.                                                                                       |
+| `graying_black`            | Graying Black            | Black still dominant, gray coming in.                                                                                        |
+| `graying_blonde`           | Graying Blonde           | Blonde still dominant, gray coming in.                                                                                       |
+| `graying_brown`            | Graying Brown            | Brown still dominant, gray coming in.                                                                                        |
+| `graying_chestnut`         | Graying Chestnut         | Chestnut still dominant, gray coming in.                                                                                     |
+| `graying_dark_blonde`      | Graying Dark Blonde      | Dark Blonde still dominant, gray coming in.                                                                                  |
+| `graying_dark_brown`       | Graying Dark Brown       | Dark Brown still dominant, gray coming in.                                                                                   |
+| `graying_light_brown`      | Graying Light Brown      | Light Brown still dominant, gray coming in.                                                                                  |
+| `graying_red`              | Graying Red              | Red still dominant, gray coming in.                                                                                          |
+| `graying_strawberry_blond` | Graying Strawberry Blond | Strawberry Blond still dominant, gray coming in.                                                                             |
+| `grey`                     | Gray                     | Gray throughout, with nothing of the original color left to read.                                                            |
+| `greying_auburn`           | Graying Auburn           | Auburn still dominant, gray coming in.                                                                                       |
+| `greying_black`            | Graying Black            | Black still dominant, gray coming in.                                                                                        |
+| `greying_blonde`           | Graying Blonde           | Blonde still dominant, gray coming in.                                                                                       |
+| `greying_brown`            | Graying Brown            | Brown still dominant, gray coming in.                                                                                        |
+| `greying_chestnut`         | Graying Chestnut         | Chestnut still dominant, gray coming in.                                                                                     |
+| `greying_dark_blonde`      | Graying Dark Blonde      | Dark Blonde still dominant, gray coming in.                                                                                  |
+| `greying_dark_brown`       | Graying Dark Brown       | Dark Brown still dominant, gray coming in.                                                                                   |
+| `greying_light_brown`      | Graying Light Brown      | Light Brown still dominant, gray coming in.                                                                                  |
+| `greying_red`              | Graying Red              | Red still dominant, gray coming in.                                                                                          |
+| `greying_strawberry_blond` | Graying Strawberry Blond | Strawberry Blond still dominant, gray coming in.                                                                             |
+| `light_brown`              | Light Brown              | Brown lightened toward dark blonde: paler than `brown`, darker than `dark_blonde`.                                           |
+| `red`                      | Red                      | Ginger or copper, the red unmixed with brown.                                                                                |
+| `silver`                   | Silver                   | A bright metallic pale between white and gray: the silver of great age, or the natural silver some elder folk are born with. |
+| `strawberry_blond`         | Strawberry Blond         | Pale red-gold: blonde with a red cast, lighter than red.                                                                     |
+| `white`                    | White                    | Wholly white, whether from age or from carrying no pigment.                                                                  |
 
 #### `data.appearance.skin_color`
 
-| Value        | Gloss      | What it means                                                                     |
-| ------------ | ---------- | --------------------------------------------------------------------------------- |
-| `pale`       | Pale       | The lightest skin, which burns rather than browns; also skin carrying no pigment. |
-| `fair`       | Fair       | Light with a pink cast, burning before it browns.                                 |
-| `light`      | Light      | Light and neutral, browning without burning readily.                              |
-| `medium`     | Medium     | Neither light nor dark, with no strong cast either way.                           |
-| `olive`      | Olive      | Medium with a green-gray cast.                                                    |
-| `tawny`      | Tawny      | Light brown, warm rather than olive.                                              |
-| `golden`     | Golden     | Light to medium with a yellow cast.                                               |
-| `tanned`     | Tanned     | Medium, darkened by sun rather than by birth.                                     |
-| `brown`      | Brown      | Mid-brown.                                                                        |
-| `dark_brown` | Dark Brown | Deep brown.                                                                       |
-| `ebony`      | Ebony      | The darkest skin, near-black.                                                     |
+| Value        | Gloss      | What it means                                                                               |
+| ------------ | ---------- | ------------------------------------------------------------------------------------------- |
+| `pale`       | Pale       | The lightest skin, which burns rather than browns; also skin carrying no pigment.           |
+| `fair`       | Fair       | Light with a pink cast, burning before it browns.                                           |
+| `light`      | Light      | Light and neutral, browning without burning readily.                                        |
+| `medium`     | Medium     | Neither light nor dark, with no strong cast either way.                                     |
+| `olive`      | Olive      | Medium with a green-gray cast.                                                              |
+| `tawny`      | Tawny      | Light brown, warm rather than olive.                                                        |
+| `golden`     | Golden     | Light to medium with a yellow cast.                                                         |
+| `tanned`     | Tanned     | Medium, darkened by sun rather than by birth.                                               |
+| `swarthy`    | Swarthy    | Dark with an olive or sallow cast, between olive and brown.                                 |
+| `brown`      | Brown      | Mid-brown.                                                                                  |
+| `dark`       | Dark       | Darker than brown with no particular cast; the general word where no finer shade is stated. |
+| `dark_brown` | Dark Brown | Deep brown.                                                                                 |
+| `ebony`      | Ebony      | The darkest skin, near-black.                                                               |
 
 #### `data.appearance.complexion`
 
