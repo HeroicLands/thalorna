@@ -5,14 +5,17 @@ type: skill
 subType: script
 description: "The old Áelendan runes—the softened western branch of the graven work, used for carving: monuments, old magic and poetry."
 tags: []
-data: {icon: icon-speaking, templatePriority: null, packFolder: script}
+data:
+  icon: icon-speaking
+  templatePriority: null
+  parent: sohl-note-skill-script
+  packFolder: script
 sohl:
   system:
     skillBaseFormula: "@rea, @per"
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: script
     initSkillMult: 0
   flags: {"thalorna": {script_family: Runic}}
 ---

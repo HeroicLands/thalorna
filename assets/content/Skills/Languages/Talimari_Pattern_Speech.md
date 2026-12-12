@@ -10,7 +10,7 @@ data:
   abbreviation: Tali.
   icon: icon-speaking
   templatePriority: null
-  parentSkill: sohl-note-skill-lang
+  parent: sohl-note-skill-lang
   packFolder: language
   scope: {addresses: [skill-talimarilng, lore-flktalimari, lore-talimariclt, doc-talimariadvguide]}
   tongues:

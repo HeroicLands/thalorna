@@ -10,7 +10,7 @@ data:
   abbreviation: Drag.
   icon: icon-speaking
   templatePriority: null
-  parentSkill: sohl-note-skill-lang
+  parent: sohl-note-skill-lang
   packFolder: language
   scope: {addresses: [skill-dragonlng]}
   tongues: [{tag: translation, meaning: a name given in the language of these pages}]

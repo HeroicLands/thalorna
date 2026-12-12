@@ -5,14 +5,17 @@ type: skill
 subType: mystical
 description: "Standing with Urnel, the Bear of the High Corries—how this Kindred is warded against in winter and venerated in summer."
 tags: [first-gods, spirit-power]
-data: {icon: icon-psychicwaves, templatePriority: null, packFolder: spiritskillsaelendan}
+data:
+  icon: icon-psychicwaves
+  templatePriority: null
+  parent: sohl-note-skill-spirit
+  packFolder: spiritskillsaelendan
 sohl:
   system:
     skillBaseFormula: "@aur, @wil"
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: spirit
     initSkillMult: 0
 ---
 

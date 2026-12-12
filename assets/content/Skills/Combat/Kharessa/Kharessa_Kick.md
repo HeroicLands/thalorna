@@ -8,7 +8,7 @@ tags: [bethua, unarmed]
 data:
   icon: sohl-none-icon-foottrip
   templatePriority: null
-  parentSkill: charissa
+  parent: charissa
   packFolder: combatskills
 sohl:
   kbcat: unarmed

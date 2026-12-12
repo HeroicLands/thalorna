@@ -7318,7 +7318,7 @@ data:
       gloss: "the thin smoke"
   icon: icon-speaking
   templatePriority: null
-  parentSkill: sohl-note-skill-lang
+  parent: sohl-note-skill-lang
   packFolder: language
   names:
     pattern: "{given} {lineage}"

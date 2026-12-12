@@ -8,7 +8,7 @@ tags: [vylaria, sword]
 data:
   icon: sohl-none-icon-crossedswords
   templatePriority: null
-  parentSkill: sohl-note-skill-melee
+  parent: sohl-note-skill-melee
   packFolder: combatskills
 sohl:
   kbcat: combat

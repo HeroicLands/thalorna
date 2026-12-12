@@ -8,7 +8,7 @@ tags: [kalihara]
 data:
   icon: icon-unicorn
   templatePriority: null
-  parentSkill: sohl-note-skill-folklr
+  parent: sohl-note-skill-folklr
   packFolder: lore
 sohl:
   system:

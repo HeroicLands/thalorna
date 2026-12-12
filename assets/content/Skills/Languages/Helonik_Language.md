@@ -5288,7 +5288,7 @@ data:
       gloss: "a turn; the stanza a chorus sings, and the stanza that answers it"
   icon: icon-speaking
   templatePriority: null
-  parentSkill: sohl-note-skill-lang
+  parent: sohl-note-skill-lang
   packFolder: language
   names:
     pattern: "{given} {clan}"

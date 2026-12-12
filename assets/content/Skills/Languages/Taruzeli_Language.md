@@ -6842,7 +6842,7 @@ data:
       "note": "Separately spoken ordinary words, using the constructions and conventional meanings explained in Everyday speech."
   icon: icon-speaking
   templatePriority: null
-  parentSkill: sohl-note-skill-lang
+  parent: sohl-note-skill-lang
   packFolder: language
   names:
     pattern: "{given} {family}"

@@ -5,14 +5,17 @@ type: skill
 subType: mystical
 description: "Standing with Gildand, the West Wind—how this Kindred is addressed in the moment, with no pact to keep and no bargain to make."
 tags: [first-gods, spirit-power]
-data: {icon: icon-psychicwaves, templatePriority: null, packFolder: spiritskillsaelendan}
+data:
+  icon: icon-psychicwaves
+  templatePriority: null
+  parent: sohl-note-skill-spirit
+  packFolder: spiritskillsaelendan
 sohl:
   system:
     skillBaseFormula: "@aur, @wil"
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: spirit
     initSkillMult: 0
 ---
 

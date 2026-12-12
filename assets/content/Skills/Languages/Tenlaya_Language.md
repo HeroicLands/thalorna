@@ -5879,7 +5879,7 @@ data:
       source: {kind: coined}
   icon: icon-speaking
   templatePriority: null
-  parentSkill: sohl-note-skill-lang
+  parent: sohl-note-skill-lang
   packFolder: language
   names:
     pattern: ["{given}", "{given} of the {band}"]

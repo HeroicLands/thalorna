@@ -8,7 +8,7 @@ tags: [bethua, unarmed]
 data:
   icon: sohl-none-icon-fist
   templatePriority: null
-  parentSkill: sohl-note-skill-melee
+  parent: sohl-note-skill-melee
   packFolder: combatskills
 sohl:
   kbcat: combat

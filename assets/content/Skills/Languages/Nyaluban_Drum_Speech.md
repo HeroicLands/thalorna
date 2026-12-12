@@ -9,7 +9,7 @@ data:
   roman: ""
   icon: icon-speaking
   templatePriority: null
-  parentSkill: thalorna-note-skill-nyalbnlng
+  parent: thalorna-note-skill-nyalbnlng
   packFolder: language
 sohl:
   system:

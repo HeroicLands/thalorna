@@ -5,14 +5,17 @@ type: skill
 subType: script
 description: "The twenty-three sacred characters of Okharis, and the voweled hybrid the merchants made of them."
 tags: []
-data: {icon: icon-speaking, templatePriority: null, packFolder: regkhskl}
+data:
+  icon: icon-speaking
+  templatePriority: null
+  parent: sohl-note-skill-script
+  packFolder: regkhskl
 sohl:
   system:
     skillBaseFormula: "@rea, @per"
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: script
     initSkillMult: 0
   flags: {"thalorna": {script_family: Abjad}}
 ---

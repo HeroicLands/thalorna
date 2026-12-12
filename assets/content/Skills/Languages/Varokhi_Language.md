@@ -11,7 +11,7 @@ data:
   abbreviation: Var.
   icon: icon-speaking
   templatePriority: null
-  parentSkill: sohl-note-skill-lang
+  parent: sohl-note-skill-lang
   packFolder: language
   names:
     pattern: ["{given}", "{given} ira {clan}", "{given} ira {clan} wur {village}"]

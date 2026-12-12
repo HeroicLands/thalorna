@@ -12,7 +12,7 @@ data:
   banner: khelathubnr
   icon: icon-speaking
   templatePriority: null
-  parentSkill: sohl-note-skill-lang
+  parent: sohl-note-skill-lang
   packFolder: regkhskl
   names:
     pattern: ["{given} {house}", "{given} ez {place}", "{given}"]

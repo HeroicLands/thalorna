@@ -4509,7 +4509,7 @@ data:
       gloss: oil; a fat that runs, pressed or rendered for lamps, food and anointing
   icon: icon-speaking
   templatePriority: null
-  parentSkill: sohl-note-skill-lang
+  parent: sohl-note-skill-lang
   packFolder: language
   names:
     pattern: "{given} {tribe}"

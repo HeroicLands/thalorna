@@ -5731,7 +5731,7 @@ data:
       field: "Heaven, law and the order of things"
   icon: icon-speaking
   templatePriority: null
-  parentSkill: sohl-note-skill-lang
+  parent: sohl-note-skill-lang
   packFolder: language
   names:
     pattern: "{family} {given}"

@@ -7099,7 +7099,7 @@ data:
       built: [anseve]
   icon: icon-speaking
   templatePriority: null
-  parentSkill: sohl-note-skill-lang
+  parent: sohl-note-skill-lang
   packFolder: language
   names:
     pattern: "{given} {clan}"

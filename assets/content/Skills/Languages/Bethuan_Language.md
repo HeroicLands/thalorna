@@ -730,7 +730,7 @@ data:
       gloss: A nail; a metal pin driven into wood to hang or fix things.
   icon: icon-speaking
   templatePriority: null
-  parentSkill: sohl-note-skill-lang
+  parent: sohl-note-skill-lang
   packFolder: language
   names:
     pattern: "{given} {clan}"

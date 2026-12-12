@@ -5,14 +5,17 @@ type: skill
 subType: mystical
 description: "Standing with Pemburari Khutheling, zohira of fertility—what this emissary of the Flame is petitioned and interceded with."
 tags: [nkaruthar, spirit-power, draft]
-data: {icon: icon-psychicwaves, templatePriority: null, packFolder: spiritskillsokharic}
+data:
+  icon: icon-psychicwaves
+  templatePriority: null
+  parent: sohl-note-skill-spirit
+  packFolder: spiritskillsokharic
 sohl:
   system:
     skillBaseFormula: "@aur, @wil"
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: spirit
     initSkillMult: 0
 ---
 

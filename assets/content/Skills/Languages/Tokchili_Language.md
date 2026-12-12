@@ -11,7 +11,7 @@ data:
   abbreviation: Tok.
   icon: icon-speaking
   templatePriority: null
-  parentSkill: sohl-note-skill-lang
+  parent: sohl-note-skill-lang
   packFolder: language
   fields:
     - name: "Fire, maize and mound"
