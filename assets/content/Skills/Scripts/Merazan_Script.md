@@ -5,14 +5,17 @@ type: skill
 subType: script
 description: "The merchants' abjad of Taruzel—twenty-four consonants, vowels pointed only when money depends on it."
 tags: []
-data: {icon: icon-speaking, templatePriority: null, packFolder: script}
+data:
+  icon: icon-speaking
+  templatePriority: null
+  parent: sohl-note-skill-script
+  packFolder: script
 sohl:
   system:
     skillBaseFormula: "@rea, @per"
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: script
     initSkillMult: 0
   flags: {"thalorna": {script_family: Abjad}}
 ---

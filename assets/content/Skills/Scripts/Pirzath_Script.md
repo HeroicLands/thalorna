@@ -8,6 +8,7 @@ tags: []
 data:
   icon: icon-speaking
   templatePriority: null
+  parent: sohl-note-skill-script
   packFolder: script
   script: {fonts: [pirzath-carved, pirzath-hand], emphasis: rubric}
 sohl:
@@ -16,7 +17,6 @@ sohl:
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: script
     initSkillMult: 0
   flags: {"thalorna": {script_family: Angular}}
 ---

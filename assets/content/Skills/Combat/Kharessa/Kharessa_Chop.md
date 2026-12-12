@@ -9,7 +9,7 @@ data:
   icon: sohl-none-icon-punchblast
   category: unarmed
   templatePriority: null
-  parentSkill: charissa
+  parent: charissa
   packFolder: combatskills
 sohl:
   strikeMode:
@@ -56,7 +56,6 @@ sohl:
     skillBaseFormula: "@agl, @dex"
     improveFlag: false
     combatCategory: melee
-    parentSkillCode: charissa
     initSkillMult: 0
     impairedByRoles: [manipulator]
 ---

@@ -9,14 +9,13 @@ data:
   icon: sohl-none-icon-fist
   category: combat
   templatePriority: null
-  parentSkill: sohl-note-skill-melee
+  parent: sohl-note-skill-melee
   packFolder: combatskills
 sohl:
   system:
     skillBaseFormula: "@agl, @dex"
     improveFlag: false
     combatCategory: melee
-    parentSkillCode: melee
     initSkillMult: 0
     impairedByRoles: [core, vital, manipulator, locomotor]
 ---

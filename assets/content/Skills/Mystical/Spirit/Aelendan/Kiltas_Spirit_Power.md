@@ -5,14 +5,17 @@ type: skill
 subType: mystical
 description: "Standing with Kiltas, the Red Fox of the Lower Wood—how this Kindred is appeased, and how his levy is argued down."
 tags: [first-gods, spirit-power]
-data: {icon: icon-psychicwaves, templatePriority: null, packFolder: spiritskillsaelendan}
+data:
+  icon: icon-psychicwaves
+  templatePriority: null
+  parent: sohl-note-skill-spirit
+  packFolder: spiritskillsaelendan
 sohl:
   system:
     skillBaseFormula: "@aur, @wil"
     masteryLevelBase: 0
     improveFlag: false
     combatCategory: none
-    parentSkillCode: spirit
     initSkillMult: 0
 ---
 
