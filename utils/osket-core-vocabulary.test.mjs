@@ -81,7 +81,7 @@ test("Osket preserves all original meanings, optional writings and name interpre
     delete fm.data.roman;
     for (const row of fm.data.register) if (REGISTER_KINDS.includes(row.kind)) delete row.kind;
     assert.equal(fm.data.fields.pop().name, "Everyday speech");
-    assert.equal(hash(fm), "d38fd6324c8ae2b297638ab7709f5ed3cf48a5da5c7b34e73c5eb0971a1defb1");
+    assert.equal(hash(fm), "68e88157a728537666e732bbf9b24f4e5921bf076d1496ed63e4948318a9f196");
     const body = withNoteLinkedNameTables(splitFrontmatter(language.raw).body).replace(
         /## Everyday speech\n[\s\S]*?(?=## Script & Literacy\n)/u,
         "",

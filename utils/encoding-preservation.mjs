@@ -26,6 +26,19 @@ export const contentHash = (value) =>
     createHash("sha256")
         .update(typeof value === "string" ? value : JSON.stringify(value))
         .digest("hex");
+
+/** Map a baseline skill parent to its address. */
+export function withSkillParent(fm) {
+    const result = structuredClone(fm);
+    const system = result.sohl?.system;
+    if (!system || !Object.hasOwn(system, "parentSkillCode")) return result;
+    const parents = { lang: "sohl-note-skill-lang", nyalbnlng: "thalorna-note-skill-nyalbnlng" };
+    const code = system.parentSkillCode;
+    assert(Object.hasOwn(parents, code), `unknown skill parent: ${code}`);
+    result.data.parent = parents[code];
+    delete system.parentSkillCode;
+    return result;
+}
 /**
  * Shortcodes a note carried at the pinned baselines where they differ from its
  * current shortcode, by current shortcode.
@@ -1611,7 +1624,7 @@ export function assertEncodingMigrationPreserved(
         for (const gloss of [transfer.ordinaryBefore.gloss].flat())
             assert([transfer.ordinaryAfter.gloss].flat().includes(gloss), transfer.form);
     }
-    contains(actual, expected, file);
+    contains(actual, withSkillParent(expected), file);
     let body = withNoteLinkedNameTables(splitFrontmatter(current.raw).body);
     let originalBody = withGuideProse(baselineProse(before, file), file);
     // The one baseline sentence whose writing direction follows the shared Qalezu script.

@@ -228,7 +228,7 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
     delete meta.data.roman;
     meta.data.fields = meta.data.fields.slice(0, 3);
     meta.data.register = withoutApprovedKinds(meta.data.register);
-    assert.equal(hash(meta), "13226b7d8adecd3827e5b15ef4ef7a3ee32e4d8dd323938ace13646664b56dd2");
+    assert.equal(hash(meta), "981c88da5dd11d7ef158fe0592a8f0bf6b7eaa6335c65f7f8ea4f43c38210d98");
     const body = withNoteLinkedNameTables(splitFrontmatter(language.raw).body).replace(
         /## Everyday speech\n[\s\S]*?(?=## Script and Literacy\n)/u,
         "",

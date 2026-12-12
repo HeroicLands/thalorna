@@ -23,7 +23,7 @@ import {
 } from "@heroiclands/package-build/engine/note-vocabulary";
 import { createHash } from "node:crypto";
 import { REGISTER_KINDS } from "@heroiclands/package-build/engine/language-terms";
-import { beforeEncodingMigration } from "./encoding-preservation.mjs";
+import { beforeEncodingMigration, withSkillParent } from "./encoding-preservation.mjs";
 import { notePath } from "./note-index.mjs";
 import { withNoteLinkedNameTables } from "./name-table-query.mjs";
 function note(file) {
@@ -750,7 +750,10 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
     }
     const { register: _register, names: currentNames, ...currentRest } = current.data;
     const { register: _baseRegister, names: baseNames, ...baseRest } = baseline.data;
-    assert.deepEqual({ ...current, data: currentRest }, { ...baseline, data: baseRest });
+    assert.deepEqual(
+        { ...current, data: currentRest },
+        withSkillParent({ ...baseline, data: baseRest }),
+    );
     assert.deepEqual(Object.keys(currentNames), Object.keys(baseNames));
     assert.deepEqual(Object.keys(currentNames.given), Object.keys(baseNames.given));
     assert.equal(currentNames.pattern, baseNames.pattern);

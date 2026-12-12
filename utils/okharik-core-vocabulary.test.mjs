@@ -418,7 +418,7 @@ test("configured Okharik stays Roman and enforces its real wordbook and language
     assert(roman.markdown.includes("mbokhazu"));
 });
 
-const ORIGINAL_DIGEST = "d9bbf080cf5fb499b61223e4857099f256f5adf463883a6e1fcb9cb7f2ecd6d4";
+const ORIGINAL_DIGEST = "05a5af8048cbaa80a64d2484014abce77c5cdc52152d3c7461806fca7e8550fc";
 /** Register rows the language note accepts beyond its original register, each exactly once. */
 const approvedRegisterRows = () => [
     { name: "Dorumbe", tongue: "okharik", kind: "body" },

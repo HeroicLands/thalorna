@@ -13,6 +13,7 @@ import {
     baselinePath,
     withoutRetiredSounds,
     withNameForms,
+    withSkillParent,
     withStressProse,
 } from "./encoding-preservation.mjs";
 import { withGuidePairSpellings } from "./guide-pair-preservation.mjs";
@@ -650,7 +651,7 @@ test("original language entries, metadata and prose are retained", () => {
             );
         }
 
-        const oldMetadata = structuredClone(
+        const oldMetadata = withSkillParent(
             withoutKeptTag(
                 withoutReplacedOlderNames(
                     withoutRetiredSounds(withNameForms(before.fm, after.fm)),
