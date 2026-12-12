@@ -134,7 +134,7 @@ The [[affiliation-repblcndrth|Republic of Ondareth]] in the west is the exceptio
 
 ## Magic
 
-Eilwìth is one of the most magically active regions in the known world. The great central lake, [[place-eilissa|Lake Eilìssa]], is believed to be a nexus of mystical energy, and the veil between the mortal world and other realms is thinner here than anywhere outside of [[place-elavendre|Élavendre]].
+Eilwìth is one of the most magically active regions in the known world. The island believes its great central lake, [[place-eilissa|Lake Eilìssa]], to be a nexus of mystical energy, and the veil between the mortal world and other realms to be thinner here than anywhere outside of [[place-elavendre|Élavendre]].
 
 The Epistémion maintains five chapterhouses on Eilwìth, at [[place-dunmere|Dùnmir]], [[place-ravenmoor|Reivònmuur]], [[place-thornbury|Thornburi]], [[place-stormveil|Stormveil]] and [[place-veldareth|Veldareth]], functioning as they do everywhere—as houses of knowledge and learning, teaching all subjects and hosting sages of every philosophical discipline. As on the mainland, the [[affiliation-ordoarcanis|Thordimalon]] operates through these chapterhouses, using them to extend its influence over arcane practice. In [[affiliation-kingdmdnvr|Dúnavarre]], this influence has reached its logical extreme: the Arcane Order governs the kingdom outright through a [[affiliation-dunavarsynod|Synod]] of mages, the only polity anywhere on Ankaris where the Arcane Order holds direct political power.
 
