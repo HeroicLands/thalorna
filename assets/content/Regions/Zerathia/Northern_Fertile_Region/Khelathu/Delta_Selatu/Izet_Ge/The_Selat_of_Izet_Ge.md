@@ -104,7 +104,7 @@ sohl: {system: {commonSkills: [khelathlng]}}
 
 ## Overview {#overview}
 
-Izet-Ge is the delta selat of date palms and sweet wines, and one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. A hereditary [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] (governor) holds it, commanding its levies, collecting its taxes and dispensing its justice, and answers to the [[lore-garauu|Gar-Au]] at a distance that varies with the strength of the throne. The patron is [[lore-thubaidty|Thuba'i]], and the selat's religious life runs through his temples and their estates. The land it holds is [[place-izetgenome|Izet-Ge]].
+Izet-Ge is the delta selat of date palms and sweet wines, and one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. [[being-imsithemeluk|Imsithe Melu'Khelariu]] holds it as hereditary [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] (governor), commanding its levies, collecting its taxes and dispensing its justice, and answers to the [[lore-garauu|Gar-Au]] at a distance that varies with the strength of the throne. The patron is [[lore-thubaidty|Thuba'i]], and the selat's religious life runs through his temples and their estates. The land it holds is [[place-izetgenome|Izet-Ge]].
 
 "Our god has no quarrel with a full cup," a Lem'Nelgir (priest) of [[affiliation-thubai|Thuba'i]] tells a pilgrim in the forecourt of the chief temple, "and neither has our Halzi'a. The vaults hold the wine, the granaries hold the grain, and the grain feeds the people who would otherwise grumble about the wine. Take a cup, then come and be shown the vaults."
 
@@ -116,8 +116,10 @@ The seat is [[place-izet|Izet]], where the Halzi'a keeps court and the selat's c
 
 Izet-Ge has dates and wine, and a hungry year is a good one for dates: the palms root deep and bear well, and a sack of dried dates feeds a village when a sack of wheat cannot be bought. The Halzi'a's strength is the vaults of Thuba'i, whose temples hold wine and granaries together. He fills the temple granaries with the dates and the grain he receives for the wine, and the temple's vaults are full. The render he sends the throne is paid in sweet wine, which the court accepts at a price the delta's merchants find generous.
 
-:::secret {title="The vault accounts"}
+:::secret
 The stores that appear in the Halzi'a's own accounts are smaller than the stores in the temple's. He sends the throne nothing it cannot drink, and keeps what it would have to eat.
+
+**The two accounts.** Compare [[being-imsithemeluk|Imsithe Melu'Khelariu]]'s store accounts with the temple's to establish the difference in their entries.
 :::
 
 ## Commerce and Currency {#commerce}
@@ -127,6 +129,10 @@ Izet-Ge uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The local chapter o
 ## History {#history}
 
 The standard of Izet-Ge is counted on the victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] among the fourteen taken up from the field below [[place-lenennezut|Lenen-Nezut]] ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]), and [[place-izet#history|Izet's history]] records it from the seat.
+
+## Hooks {#hooks}
+
+- **The price of wine.** Compare the price the court accepts for [[being-imsithemeluk|Imsithe Melu'Khelariu]]'s sweet wine with prices in the delta markets.
 
 ## See Also {#see-also}
 

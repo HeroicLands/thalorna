@@ -103,7 +103,7 @@ sohl: {system: {commonSkills: [khelathlng]}}
 
 ## Overview {#overview}
 
-[[place-chathu|Chathu]] is the delta's sea-margin, and the salt in it is the reason every embalmer in the empire knows the name. The selat is one of the delta selatu of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], a country of salt-pans, natron flats and the curing of the lesser villages' catch. A hereditary [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] (governor) holds it, commanding its levies, collecting its taxes and dispensing its justice, and answers to the [[lore-garauu|Gar-Au]] at a distance that varies with the strength of the throne. The patron is [[lore-wethurdty|Weth'ur]], and the selat's religious life runs through his temples and their estates. The land it holds is [[place-chathuselat|Chathu Selat]].
+[[place-chathu|Chathu]] is the delta's sea-margin, and the salt in it is the reason every embalmer in the empire knows the name. The selat is one of the delta selatu of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], a country of salt-pans, natron flats and the curing of the lesser villages' catch. [[being-thafushathue|Thafu Shathu'Egu]] holds it as hereditary [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] (governor), commanding its levies, collecting its taxes and dispensing its justice, and answers to the [[lore-garauu|Gar-Au]] at a distance that varies with the strength of the throne. The patron is [[lore-wethurdty|Weth'ur]], and the selat's religious life runs through his temples and their estates. The land it holds is [[place-chathuselat|Chathu Selat]].
 
 "Salt is the easiest thing in the empire to weigh and the hardest to weigh honestly," says the Halzi'a's steward of revenue, tapping a ledger. "Every pan swears its heap is lighter than my scales say, and every pan is wrong in the same direction."
 
@@ -117,8 +117,10 @@ The selat's coast is where the sea-raiders landed in 1960 ST (151 BF) and burned
 
 The salt-pans and natron flats of Chathu profit from a low river, since less fresh water runs into the margin and the brine concentrates. The Halzi'a sells salt and natron upriver at a better price than he has had, and sells them for grain, which he stores in the temple vaults of Weth'ur. The embalmers of the upper river need the natron more as the dead multiply, and the lesser villages' catch is cured in the extra salt and carried up the delta channels. The selat's tribute is in salt, and the accounts enter part of the pans' yield as damp spoilage. The Halzi'a is one of the few delta Halzi'a with grain in his own vaults.
 
-:::secret {title="The salt-pan ledgers"}
+:::secret
 The spoilage is invented. The Halzi'a sends less salt than the pans yield and enters the difference as damp spoilage, because nobody in the capital can prove a salt-pan's yield from the capital.
+
+**The pan ledgers.** Compare the yield at the pans with [[being-thafushathue|Thafu Shathu'Egu]]'s tribute accounts to establish how much salt is entered as spoilage.
 :::
 
 ## Commerce and Currency {#commerce}
@@ -128,6 +130,10 @@ Chathu uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The local chapter of
 ## History {#history}
 
 The sea-raiders' landing is told in [[place-chathu#history|Chathu's history]] ([[lore-searaiders|The Sea-Raiders' Throne]]).
+
+## Hooks {#hooks}
+
+- **Salt for grain.** Find an upriver route for [[being-thafushathue|Thafu Shathu'Egu]]'s salt and natron, and negotiate an exchange for grain.
 
 ## See Also {#see-also}
 
