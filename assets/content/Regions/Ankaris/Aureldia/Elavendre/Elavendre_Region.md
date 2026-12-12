@@ -241,7 +241,7 @@ The kingdom's economy runs inward and then out again: raw material from the four
 
 ## Character
 
-The forests are old—older than any wood left in the cleared, farmed landscapes of the [[place-vylariargn|Viléria Region]] and the Provénzia Region—and the boundary between the mortal world and the fae realm is thin.
+The forests are old—older than any wood left in the cleared, farmed landscapes of the [[place-vylariargn|Viléria Region]] and the Provénzia Region—and the Élavendren believe the boundary between the mortal world and the fae realm is thin.
 
 ## Current Situation {#present}
 

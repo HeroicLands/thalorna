@@ -35,7 +35,7 @@ About 6,500 people live in the forests and at their margin: Áelendan households
 
 ## Fae Presence
 
-The Silver Forests are one of the thinnest places between the mortal world and the fae realm anywhere on the [[place-ankrscntnnt|Ankaris Continent]]. Beings that in other lands are glimpsed once in a lifetime and then doubted by the witness forever afterward are, in the Silver Forests, simply present. The Áelendan who enter the forests on sanctioned business know the protocols: what to speak, what to leave as offering, what paths to walk and which to avoid, what moonlight conditions indicate that it is time to turn back. These protocols are not improvisations; they are the codified result of many generations of experience, and they are not shared with outsiders.
+The Élavendren believe the Silver Forests are one of the thinnest places between the mortal world and the fae realm anywhere on the [[place-ankrscntnnt|Ankaris Continent]]. Beings that in other lands are glimpsed once in a lifetime and then doubted by the witness forever afterward are, in the Silver Forests, simply present. The Áelendan who enter the forests on sanctioned business know the protocols: what to speak, what to leave as offering, what paths to walk and which to avoid, what moonlight conditions indicate that it is time to turn back. These protocols are not improvisations; they are the codified result of many generations of experience, and they are not shared with outsiders.
 
 ## The Araelwen of the Forests {#present}
 
