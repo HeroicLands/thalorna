@@ -12,7 +12,7 @@ data:
   occupation: Warden of the Ruins
   lore: []
   culture: kiichchikclt
-  homes: [qokulqat]
+  homes: [netsumul]
   affiliations: {piqalkulqat: {rank: 3, office: Warden of the Ruins}}
   gender: male
   species: humanflk
