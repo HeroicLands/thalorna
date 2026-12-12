@@ -762,6 +762,9 @@ data:
     - {name: Sedravesh, tongue: velanthian, kind: place}
     - {name: Ovravesh, tongue: velanthian}
     - {name: Kodavesh, tongue: velanthian, gloss: "the horse seat"}
+    - {name: Mevravesh, tongue: velanthian, kind: place}
+    - {name: Slevavesh, tongue: velanthian, kind: place}
+    - {name: Kelodavesh, tongue: velanthian, kind: place}
     - {name: Volkarov, tongue: velanthian, kind: byname}
     - {name: Duvekov, tongue: velanthian, kind: byname}
     - {name: Zhitekov, tongue: velanthian}
