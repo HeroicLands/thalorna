@@ -95,8 +95,8 @@ The fae influence that makes Élavendre so magically rich is real and tangible: 
 The Order question is a standoff between three parties, none of whom can
 simply have their way.
 
-**The Order wants a great deal from Élavendre**, and makes no secret of it. There is nowhere else in the
-known world where the veil is this thin over this much ground: Araelwen by the score, seated spirits,
+**The Order wants a great deal from Élavendre**, and makes no secret of it. The Order holds that nowhere else in the
+known world is the veil this thin over this much ground. Here are Araelwen by the score, seated spirits,
 living fae sites, a documented relationship with the [[lore-flksenali|Senali]], and arcane materials—the gemstone of [[place-sorvanda|Sórvanda]] above all—in quantities that exist nowhere the Order can
 reach. Everything the Order most wishes to study is here, and most of it is behind a line it is not
 allowed to cross.

@@ -87,7 +87,7 @@ That authority is recognized by tribal custom and by the crown of [[affiliation-
 
 ## The Order's Study
 
-The Thordimalon regards the Araelwen as the most interesting arcane phenomena in the west, and nowhere else in the known world is the veil this thin over this much ground. It wants to map them, measure them, sort them into a system, and above all understand what they do: why time slows in one and stops in another, what comes through a door and from where, and how the art behaves where the world is thin. Its theorists hold that a phenomenon is a thing to be studied like any other. Its [[affiliation-sekran|Arcane Inquisition]] (the Sekran) takes a closer and less academic interest.
+The Thordimalon regards the Araelwen as the most interesting arcane phenomena in the west, and holds that nowhere else in the known world is the veil this thin over this much ground. It wants to map them, measure them, sort them into a system, and above all understand what they do: why time slows in one and stops in another, what comes through a door and from where, and how the art behaves where the world is thin. Its theorists hold that a phenomenon is a thing to be studied like any other. Its [[affiliation-sekran|Arcane Inquisition]] (the Sekran) takes a closer and less academic interest.
 
 It goes about it by every road the kingdom leaves open and several it does not:
 

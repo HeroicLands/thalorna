@@ -137,7 +137,7 @@ The coast has trades that grow from the hunt. [[place-marvstead|Marvstead]]'s ca
 
 ## Seers and the Long Dark
 
-Vithgard's shamanic traditions are the strongest of any [[lore-nordheimnclt|Nordmen]] realm. The long dark winters are sacred time, when the veil between worlds thins and the velvur commune most clearly with the spirits, and Vithgard's seers are sought out by all five kingdoms for their prophetic gifts. The kingdom tells a story of a seer, Velva [Aldurhildur]{.name data-type="being/npc"}, who as a child vanished into the fell above Hnarvdal and returned seven winters later with older words. The tale explains why Vithgard seeks her sight; it does not open a public path into the fell.
+Vithgard's shamanic traditions are the strongest of any [[lore-nordheimnclt|Nordmen]] realm. The long dark winters are sacred time, when Vithgard holds that the veil between worlds thins and the velvur commune most clearly with the spirits, and Vithgard's seers are sought out by all five kingdoms for their prophetic gifts. The kingdom tells a story of a seer, Velva [Aldurhildur]{.name data-type="being/npc"}, who as a child vanished into the fell above Hnarvdal and returned seven winters later with older words. The tale explains why Vithgard seeks her sight; it does not open a public path into the fell.
 
 The kingdom has also burned people accused of working the winds. [[place-askholm|Askholm]], the bare skerry off Dvarnvík, is where eleven were burned after a winter of failed whaling. Aldurhildur was accused with them and never tried, and the Sworn Hand's ruling that followed binds every ting in the kingdom. The deaths remain a grievance, and some plateau clans still avoid Dvarnvík.
 
