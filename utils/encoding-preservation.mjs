@@ -1719,14 +1719,6 @@ const ruledPieceGlosses = new Map([
     ],
 ]);
 
-/**
- * Probed pieces the ruling does not gloss that reach a ruled piece's gloss
- * only because the engine falls back to a match with other joining hyphens,
- * by file: each piece and the ruled piece whose gloss it takes. Varokhi
- * records no `-a`, the closing of a woman's name, so `-a` falls back to `-a-`.
- */
-const hyphenFallbackPieces = new Map([[notePath("skill-varokhlng"), new Map([["-a", "-a-"]])]]);
-
 /** The historical public-API input, with only the approved representation moves. */
 function projectionData(before, prefix, moveRoles = true) {
     const data = canonical(withWordRenames(before.fm, before.file), before.file).data;
@@ -1826,21 +1818,15 @@ export function assertPublicLanguageProjections(current, baseline, prefix) {
         (wordRenames.get(current.file) ?? []).flatMap(({ to }) => [to.form, ...(to.built ?? [])]),
     );
     const ruled = ruledPieceGlosses.get(current.file);
-    const fallbacks = hyphenFallbackPieces.get(current.file);
+    if (isNote(current.file, "skill-varokhlng")) {
+        assert.equal(currentMeaning("-a"), null, "-a: closing ending has no authored gloss");
+        assert.equal(currentMeaning("-a-"), ruled.get("-a-"), "-a-: linking piece meaning");
+    }
     for (const form of [...forms].flatMap(variants)) {
         if (introduced.has(form) && oldMeaning(form) === null) continue;
         const ruledGloss = ruled?.get(form);
         if (ruledGloss !== undefined && oldMeaning(form) === null) {
             assert.equal(currentMeaning(form), ruledGloss, `${form}: the ruled piece meaning`);
-            continue;
-        }
-        const fallback = fallbacks?.get(form);
-        if (fallback !== undefined && oldMeaning(form) === null) {
-            assert.equal(
-                currentMeaning(form),
-                ruled.get(fallback),
-                `${form}: the hyphen fallback to ${fallback}`,
-            );
             continue;
         }
         if (isNote(current.file, "skill-nyalbnlng") && form === "zherami le zhone") {
