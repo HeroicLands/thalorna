@@ -27,6 +27,18 @@ WHERE type = 'being'
 
 See [[lore-golemcrtr|Constructs]].
 
+```sql
+SELECT address.slug                   AS _ref,
+       name.full                      AS "Name",
+       shortcode                      AS "Shortcode",
+       sohl.system.body.weight.base   AS "Weight",
+       sohl.system.body.bodyScaleBase AS "BodyScale",
+       description                    AS "Description"
+FROM notes
+WHERE type = 'being'
+  AND data.category = 'construct'
+```
+
 ## Khezmelu
 
 See [[lore-dreadspawncrtr|Khezmelu]].
@@ -62,6 +74,18 @@ WHERE type = 'being'
 ## Undead
 
 See [[lore-undead|Undead]].
+
+```sql
+SELECT address.slug                   AS _ref,
+       name.full                      AS "Name",
+       shortcode                      AS "Shortcode",
+       sohl.system.body.weight.base   AS "Weight",
+       sohl.system.body.bodyScaleBase AS "BodyScale",
+       description                    AS "Description"
+FROM notes
+WHERE type = 'being'
+  AND data.category = 'helspawn'
+```
 
 ## Mythic Creatures {#mythic}
 
