@@ -36,7 +36,7 @@ The soul-spectrum permits, in principle, movement up and down it, though such mo
 
 ## The Spirit Realm
 
-The **spirit realm** (or simply _the Spirit world_) is the non-corporeal layer of reality. It is where souls go when bodies die, where elementals reside between manifestations, where the gods' agents move when not on errands, where ancestor spirits gather, where the fae come and go.
+The **spirit realm** (or simply _the Spirit world_) is the non-corporeal layer of reality. It is where souls go when bodies die, where elementals reside between manifestations, where the gods' agents move when not on errands, and where ancestor spirits gather.
 
 The spirit realm is **the connective tissue of all reality**: the layer through which all planes of existence are joined. Other planes exist—parallel material universes, the gods' own planes, perhaps stranger places besides—and the spirit realm is the only thing that connects them. Travel between planes, where it occurs, occurs through the spirit realm. There is no plane "beyond" the spirit realm except the planes of existence of the gods, which are accessed _through_ the spirit realm rather than apart from it.
 
@@ -104,15 +104,15 @@ The mechanisms vary:
 
 Mortals can also cross planes, though the mechanisms are different. A mortal whose plane has a thin place leading to another plane can, in principle, walk through. The destination is whatever lies on the other side. Such crossings are dangerous and unpredictable; few are voluntary. The mortal arrives in a foreign plane, often with no understanding of where they are, and must adapt or perish.
 
-### Cross-Planar Visitors to Thalorna
+### Accounts of Arrivals in Thalorna
 
-Several categories of being native to other planes are nevertheless present on Thalorna, having come through thin places either deliberately or accidentally.
+Accounts describe beings arriving in Thalorna through thin places, either deliberately or accidentally. One such account concerns the fae.
 
-**The fae** are the most prominent example. They are not native to Thalorna's material plane; they come from another plane (or possibly several other planes, depending on the tradition asked) via thin places that connect to their home. They may stay in Thalorna briefly—a season, a year—or for long periods that mortals find difficult to track. Their nature is foreign. Their concerns, their values, their forms of intelligence are not Thalornan. They observe Thalorna from a distance even when physically present. Engagements with the fae are engagements with outsiders whose home is elsewhere and whose presence here is partial.
+In the reading of [[affiliation-sekran|The Arcane Inquisition]]{.name} (the Sekran), **the fae** are visitors from another plane or several planes, crossing through thin places that connect to their home. In this telling they may stay in Thalorna briefly—a season, a year—or for long periods that mortals find difficult to track. Their concerns, values, and forms of intelligence differ from those of the people they meet.
 
-The fae are a varied category. Some are small and trickster-like; some are great and dangerous; some are curious and benign; some are predatory in ways that target mortals specifically. What unites them is their non-native origin. They are visitors. Their long presence in Thalorna does not naturalize them.
+The fae are a varied category. Some are small and trickster-like; some are great and dangerous; some are curious and benign; some are predatory in ways that target mortals specifically. Other accounts hold that a Court is the land answering, or that each fae is its own power with its own rules and there is no Court at all. The GM can choose among [[lore-faecourts#three-readings|the three readings of the Fae Courts]].
 
-**The Senali and the [[lore-flkkhazar|Khazar peoples]]** are another instance of cross-planar arrival, though far older. Both peoples came originally from another plane—different planes, possibly, or perhaps the same one—through thin places, in ages so distant that for the Senali the journey is reverently remembered tradition rather than lived history, and for the Khazar it is mostly forgotten or mythologized.
+**The Senali and the [[lore-flkkhazar|Khazar peoples]]** are described as arriving across planes in a far older account. Both peoples came originally from another plane—different planes, possibly, or perhaps the same one—through thin places, in ages so distant that for the Senali the journey is reverently remembered tradition rather than lived history, and for the Khazar it is mostly forgotten or mythologized.
 
 This origin explains a great deal about both peoples. The Senali's longevity is not a strange variant on the human pattern; it is the natural lifespan of their species, brought from elsewhere. Their philosophical sophistication comes from _cross-planar perspective_ as much as from long life. They came from somewhere else. They know that Thalorna's particular configuration of reality is one configuration among others. This is part of why their cosmological humility runs so deep: they have lived through making sense of a foreign reality, and they know that any framework—including the ones they themselves use—is always one possible framing among many.
 
@@ -214,7 +214,7 @@ The realm's predator population is not static. Predators eat each other, are kil
 
 **Spirits of Place.** Beings associated with specific places, but unlike anchored ghosts, these are not necessarily ex-mortal souls. As described below in the discussion of place-spirits, the category is heterogeneous: some are localized elementals, some are anchored ancestor spirits, some are cross-planar visitors. What unites them is their association with a particular location.
 
-**The Fae and Other Cross-Planar Visitors.** Beings native to other planes who have come to Thalorna's material plane via thin places. They occupy regions of the spirit realm corresponding to their cross-planar connections—sometimes establishing waypoints there, sometimes simply transiting through.
+**Cross-Planar Visitors.** Beings native to other planes who have come to Thalorna's material plane via thin places. They occupy regions of the spirit realm corresponding to their cross-planar connections—sometimes establishing waypoints there, sometimes simply transiting through. In the Sekran's reading, the fae are among them.
 
 **Spirit-Agents and Demi-Divine Entities.** Agents of the gods, as developed in [[doc-divineactn#agents-of-the-gods|Divine Action]]. They are spirit-realm natives (or partially so) who serve their patron deities. Their cosmological treatment is given in that document; here it is enough to note that they are part of the realm's population and routinely move through it.
 
@@ -228,9 +228,9 @@ The category of place-spirits—beings associated with specific locations on the
 
 2. **Manifested Spirits.** Some place-spirits are former mortals—ancestor spirits who chose to anchor themselves to a place, ghosts that have settled into longer-term residence at meaningful sites. The grandmother spirit who watches over her former home; the old warrior whose presence is felt at the battlefield; the child whose laughter is heard near a long-vanished village. These are spirits with origins traceable to mortal lives.
 
-3. **Cross-Planar Visitors.** Some place-spirits are beings from other planes who have come through thin places and remained, or who maintain ongoing presence in Thalorna by passing back and forth. The fae are the most prominent example. A fae court that has anchored itself to a particular forest is a cross-planar visitor of this kind—the court is not native, but it has made the forest its home (often without much regard for whatever was there before).
+3. **Cross-Planar Visitors.** Some place-spirits are beings from other planes who have come through thin places and remained, or who maintain ongoing presence in Thalorna by passing back and forth. In the Sekran's reading, the fae are among them, and a fae court anchored to a forest is a visitor that has made the forest its home. In the land-answering reading, a Court belongs among the other kinds of place-spirit instead.
 
-These three categories shade into one another at the edges. A long-resident fae may, over centuries, become indistinguishable in behavior from a localized native elemental of the same place. A particularly powerful ghost may take on elemental characteristics. The categories are useful for the GM to track but not always cleanly separable in practice.
+These three categories shade into one another at the edges. In the visitor account, a long-resident fae may, over centuries, become indistinguishable in behavior from a localized native elemental of the same place. A particularly powerful ghost may take on elemental characteristics. The categories are useful for the GM to track but not always cleanly separable in practice.
 
 ## Elementals
 
@@ -436,7 +436,7 @@ The damaged soul's fate is therefore proportionally worse, on average, than the 
 
 **Shamanism is sacred.** When players encounter shamanic traditions or undertake shamanic practices, the GM should distinguish them sharply from necromancy. The shaman's spirit-travel to the ancestor pool is not in the same category as a necromancer's pulling-back of a recalcitrant soul. The shaman's tradition—and the cosmology—treats these as morally and metaphysically different. The GM should respect that.
 
-**Cross-planar elements add depth without requiring detail.** The fact that Thalorna's cosmology includes other planes, the fae, the Senali's non-native origin, and other cross-planar features adds richness without requiring the GM to develop those other planes in detail. A campaign can mention, hint at, gesture toward these things without having to flesh them out. The fae who appear briefly are foreigners whose home is elsewhere; that is enough. The Senali's origin is tradition that informs how the Senali are; the original plane never needs to be visited.
+**Cross-planar elements add depth without requiring detail.** Thalorna's cosmology includes other planes and traditions of arrivals from elsewhere, without requiring the GM to develop those other planes in detail. A campaign can mention, hint at, gesture toward these things without having to flesh them out. A fae encounter can follow the account of visitors from elsewhere, or another reading of the Fae Courts. The Senali's origin is tradition that informs how the Senali are; the original plane never needs to be visited.
 
 **Dragons are special story material.** The Vilérian betrayal and its potential aftermath are a substantial cosmological hook for major campaigns. The GM should consider whether a particular campaign engages with this hook (in which case it deserves significant development) or merely acknowledges it (in which case dragons are background ancient history). Both modes work; mixed treatment in a single campaign is risky because the betrayal is either central to a story arc or it isn't.
 
