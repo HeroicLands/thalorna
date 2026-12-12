@@ -74,7 +74,7 @@ Not every House of Bethura holds great estates. The city's lettered Houses suppl
 
 Lámbira works out of Bethura, hiring her tracking, her blade and her Kharessa to the Houses, the Trade-Houses, the cantonal governesses and the agents of the capital itself. In the circles that know of such work she is called the **Hound of Bethura**.
 
-:::secret {title="What the roll shows"}
+:::secret
 The Court of the Veil has set Lámbira after Rashira. The roll Rashira carries shows that most of the Purple Warrant's privateers are common criminals, that the Great Houses and the Metrissa profit from the plunder, and that Bethua has been fencing grave-goods robbed from the Khelathi dead. Rashira is making for Au'Khelathu through the [[place-sthmrchsrgn|South Marches]]; Lámbira has been ordered never to read the roll or let Rashira speak.
 :::
 
@@ -86,9 +86,19 @@ The quarrel is held in two halls on the one slope. The [[affiliation-councilhous
 
 From the Hégissa of the southern cantons come reports that the tribute stock of the Marches is late, and the Court of the Veil is not eager to discuss it.
 
+:::secret
+The channel-heads have sent more grain north than Bethura's bonded warehouses have received. [House Bera-Sehel]{.name data-type="affiliation/lineage"} unloads grain at its horse-yards behind the quay and ships it east as fodder outside the Fleet's convoys. The Gar-Au buys the lots privately, without telling her bureaus. Aselia has seen the House's account at [[place-garanlaghet|Gar-Anlaghet]] swell and guesses why; she wants the Council of Matriarchs to settle the matter privately, protecting the Houses' credit from a public charge.
+
+**Aselia's table.** [[being-aseliakhlthmr|Aselia of House Khalath-Mara]] offers to bring the matter to the Council of Matriarchs if the party gives the Metrissa the true count without its cause. The party can accept or tell the Metrissa what it found.
+:::
+
 ## History {#history}
 
 Bethura rebuilt its treasury and water corps on Khelathi models after the separation of 535 AF, and its offices bear Khelathi titles ([[lore-bethuahist|the History of Bethua]], [[lore-bethuasep|the Separation of Bethua]]).
+
+## Hooks {#hooks}
+
+- **The count from the quays.** [[being-amithenakrvn|Amithena of House Kervanion]] seeks strangers outside the Houses and temples to count grain at the bonded warehouses and the interior granaries, so both pillars can accept the figure before she chooses whether to sell.
 
 ## See Also {#see-also}
 

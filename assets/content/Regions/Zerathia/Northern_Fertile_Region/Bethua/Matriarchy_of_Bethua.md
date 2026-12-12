@@ -179,7 +179,7 @@ sohl: {system: {commonSkills: [bethunlng]}}
 
 ## Overview
 
-The Matriarchy of Bethua is a society in which women hold political, religious, and military authority. Located in the [[place-nrthrnfrtlrgn|Northern Fertile Region]] of [[place-xerathia|Zerathia]], west of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], Bethua is a prosperous agricultural state organized around a strict gender hierarchy that inverts the patriarchal norms common to most of [[place-ankrscntnnt|Ankaris Continent]]. The realm is governed by the **Two Pillars**—a sacred pillar of priestesses and a secular pillar of clan-matriarchs—joined at the summit by the Metrissa, who is at once Queen and High Priestess. The throne passes not by inheritance but by election within the female royal line. See Bethuan Matriarchy for the full structure, titles, and succession.
+The Matriarchy of Bethua is a society in which women hold political, religious, and military authority. Located in the [[place-nrthrnfrtlrgn|Northern Fertile Region]] of [[place-xerathia|Zerathia]], west of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], Bethua is a prosperous agricultural state organized around a strict gender hierarchy that inverts the patriarchal norms common to most of [[place-ankrscntnnt|Ankaris Continent]]. The realm is governed by the **Two Pillars**—a sacred pillar of priestesses and a secular pillar of clan-matriarchs—joined at the summit by the Metrissa, who is at once Queen and High Priestess. The throne passes not by inheritance but by election within the female royal line.
 
 ## Geography
 
@@ -191,11 +191,11 @@ Southern Bethua shades into drier borderlands where the matriarchal writ grows t
 
 ## Character
 
-Bethuan society is structured around clans led by matriarchs. Property, titles, and political authority pass from mother to daughter. Men hold no standing—not merely barred from governance, religion, and the command of armies, but unable in law to own property, inherit, or contract in their own name. A Bethuan man is the dependent and charge of a woman, a kind of property: valued, often cherished, and prized above all for his strength, skill, and beauty, but property nonetheless (a small population of outright male slaves marks the lowest rung). Men do the labor of the workshops, orchards, fleets, and fishing-boats, but as agents and dependents of the women who own them, never as owners themselves. The regard is matched by a permanent fear of revolt by the physically stronger sex: no man may bear weapon or armor on pain of death unless specifically authorized, martial training for men is forbidden and watched-for, and custom keeps men watched at all times. See [[affiliation-mtrrchybth#the-place-of-men|the status of men]] for detail.
+Bethuan society is structured around clans led by matriarchs. Property, titles, and political authority pass from mother to daughter. Men hold no standing—not merely barred from governance, religion, and the command of armies, but unable in law to own property, inherit, or contract in their own name. A Bethuan man is the dependent and charge of a woman, a kind of property: valued, often cherished, and prized above all for his strength, skill, and beauty, but property nonetheless (a small population of outright male slaves marks the lowest rung). Men do the labor of the workshops, orchards, fleets, and fishing-boats, but as agents and dependents of the women who own them, never as owners themselves. The regard is matched by a permanent fear of revolt by the physically stronger sex: no man may bear weapon or armor on pain of death unless specifically authorized, martial training for men is forbidden and watched-for, and custom keeps men watched at all times.
 
 The [[skill-bethunlng|Bethuan language]] is related to [[skill-helonclng|Helonik]] through ancient migration, and Bethuan scholars maintain ties with [[place-helionis|Helionite intellectuals]]. The culture venerates the [[affiliation-arldnpnthn|Aureldian Pantheon]], worshipped across much of the world, and Bethuans venerate gods of both sexes as freely as anyone—a warrior prays to [[lore-ardavondty|Árdavon]], a smith to the [[affiliation-sacredforge|Sacred Forge]], a sailor to [[lore-brazemasdty|Brazemas]]. What is distinctively Bethuan is the state cult: the sacred authority of the matriarchy is held to descend through goddesses—[[lore-lusiniadty|Lusinia]] (creation and beauty, the sovereign's own patron), [[lore-zunelasdty|Zunelas]] (dreams and the unseen), and [[lore-olveniadty|Ólvenia]] (prosperity and pleasure)—and it is these three goddess-orders that anchor the realm's sacred pillar of government. The Metrissa rules as high priestess of a goddess; the gods men favor simply have no place on that bench.
 
-Bethua keeps a large and highly regarded military. Its army is a professional warrior class, overwhelmingly female—the [[affiliation-spearsisterhood|Spear-Sisterhood]] (the Lorkhai)—trained from youth in arms, tactics, and a unique lethal unarmed art, the [[skill-charissa|Kharessa]] ("the Grace"), an open-hand and kicking style that turns the women's prized agility into a weapon and lets a trained woman best a larger, stronger man. Fighting beside them is the realm's one cadre of armed men: the [[affiliation-spadai|Spadai]], sworn eunuch-warriors trusted with steel precisely because, gelded and without House or heirs, they stand outside the male threat the matriarchy fears—the most honored men in Bethua and the sole exception to the prohibition on armed men. Above all, Bethua is a naval power: its fleet is renowned the length of Midhalión, guarding the coast, escorting the trade convoys, and waging a deniable privateer war on Vilérian shipping as the maritime proxy of its Khelathi patron (see [[affiliation-bethuanflt|the Bethuan Fleet]]). Together—army, cavalry, and fleet—they defend the kingdom's borders against the nomadic peoples to the south and maintain Bethua's independence among its more powerful neighbors. See [[affiliation-mtrrchybth#the-martial-bridge-the-spear-sisterhood-and-the-fleet|the martial sphere]] for detail.
+Bethua keeps a large and highly regarded military. Its army is a professional warrior class, overwhelmingly female—the [[affiliation-spearsisterhood|Spear-Sisterhood]] (the Lorkhai)—trained from youth in arms, tactics, and a unique lethal unarmed art, the [[skill-charissa|Kharessa]] ("the Grace"), an open-hand and kicking style that turns the women's prized agility into a weapon and lets a trained woman best a larger, stronger man. Fighting beside them is the realm's one cadre of armed men: the [[affiliation-spadai|Spadai]], sworn eunuch-warriors trusted with steel precisely because, gelded and without House or heirs, they stand outside the male threat the matriarchy fears—the most honored men in Bethua and the sole exception to the prohibition on armed men. Above all, Bethua is a naval power: its fleet is renowned the length of Midhalión, guarding the coast, escorting the trade convoys, and waging a deniable privateer war on Vilérian shipping as the maritime proxy of its Khelathi patron (see [[affiliation-bethuanflt|the Bethuan Fleet]]). Together—army, cavalry, and fleet—they defend the kingdom's borders against the nomadic peoples to the south and maintain Bethua's independence among its more powerful neighbors.
 
 ## Current Situation {#present}
 
@@ -205,13 +205,19 @@ The [[affiliation-councilhouses|Council of Houses]] presses the Metrissa to sell
 
 Beyond the canals the tribute of the [[place-sthmrchsrgn|South Marches]] is late. The Hégissa of the southern cantons holds the frontier posts and waits for the stock, and the [[affiliation-spearsisterhood|Spear-Sisterhood]] watches those posts instead of the wells. Bethua cannot press the clans while the grain question is open, and cannot leave the rest of the road to the Jackals while it waits.
 
+:::secret
+[House Bera-Sehel]{.name data-type="affiliation/lineage"} diverts grain through its horse-yards at [[place-bethura|Bethura]], carrying it east as fodder outside the Fleet's convoys. The Gar-Au buys the lots privately through mediators, without telling her bureaus. [[being-aseliakhlthmr|Aselia of House Khalath-Mara]] has seen the House's account at [[place-garanlaghet|Gar-Anlaghet]] swell and guesses why; she wants the [[affiliation-councilmatriarchs|Council of Matriarchs]] to settle the matter privately rather than risk the Houses' credit with a public charge.
+
+**A private settlement.** [[being-aseliakhlthmr|Aselia of House Khalath-Mara]] offers to bring the matter before the Council of Matriarchs if the party gives the Metrissa the true count without explaining the missing grain. The party must decide whether to accept her offer or tell the Metrissa what it found.
+:::
+
 ## History {#history}
 
-Bethua began as a Helonik colonial foundation—a daughter-settlement of the seafaring Helonik peoples, planted from [[affiliation-pelagora|Pelagora]] on the southern Vilérian coast about 650 BF and governed by a council in Pelagora across the sea for twelve centuries ([[lore-daughtercts|the Daughter-Cities]]). Its matriarchal traditions, its Aureldian faiths, and its Helonik-descended tongue all date to this deep colonial past. Independence came only comparatively recently, in a war of separation from its metropole, Pelagora, fought about 535 AF ([[lore-bethuasep|the Separation of Bethua]]), that Bethua won with the decisive backing of the Empire of Au'Khelathu—whose court saw in a free Bethua a useful check on Helonik and Vilérian reach along the southern sea, much as it would later midwife the secession of [[affiliation-cnfdrtntrzlnstts|Taruzel]]. That alliance left a permanent mark: Bethua kept its Aureldian faiths and the Helonik core of its sacred and clan institutions, but its newer machinery—treasury, water-engineering corps, court accounts, currency—was rebuilt on Khelathi models and bears Khelathi names to this day. See [[affiliation-mtrrchybth|Bethuan Matriarchy]] for how this history shaped the modern state. The whole account is [[lore-bethuahist|the History of Bethua]].
+Bethua began as a Helonik colonial foundation—a daughter-settlement of the seafaring Helonik peoples, planted from [[affiliation-pelagora|Pelagora]] on the southern Vilérian coast about 650 BF and governed by a council in Pelagora across the sea for twelve centuries ([[lore-daughtercts|the Daughter-Cities]]). Its matriarchal traditions, its Aureldian faiths, and its Helonik-descended tongue all date to this deep colonial past. Independence came only comparatively recently, in a war of separation from its metropole, Pelagora, fought about 535 AF ([[lore-bethuasep|the Separation of Bethua]]), that Bethua won with the decisive backing of the Empire of Au'Khelathu—whose court saw in a free Bethua a useful check on Helonik and Vilérian reach along the southern sea, much as it would later midwife the secession of [[affiliation-cnfdrtntrzlnstts|Taruzel]]. That alliance left a permanent mark: Bethua kept its Aureldian faiths and the Helonik core of its sacred and clan institutions, but its newer machinery—treasury, water-engineering corps, court accounts, currency—was rebuilt on Khelathi models and bears Khelathi names to this day. The whole account is [[lore-bethuahist|the History of Bethua]].
 
 ## Commerce and Currency
 
-Matriarchy of Bethua uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]—temple-attested weight-pieces of copper, silver, and gold in gezan and qelu units. Bethua has no native coinage; the Khelathi pieces serve as the standard medium of exchange throughout the kingdom. Credit and large-value commerce flow through [[affiliation-bthntrdhss|the matriarchal trade-houses]], whose Great Houses maintain correspondent accounts with specific [[affiliation-garhalzi|Gar-Hálzi]] chapters and issue their own letters of credit redeemable through those accounts. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full monetary system and The Bethuan Trade-Houses for the Bethuan institutional arrangements.
+Matriarchy of Bethua uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]—temple-attested weight-pieces of copper, silver, and gold in gezan and qelu units. Bethua has no native coinage; the Khelathi pieces serve as the standard medium of exchange throughout the kingdom. Credit and large-value commerce flow through [[affiliation-bthntrdhss|the matriarchal trade-houses]], whose Great Houses maintain correspondent accounts with specific [[affiliation-garhalzi|Gar-Hálzi]] chapters and issue their own letters of credit redeemable through those accounts.
 
 ## Relations {#relations}
 
@@ -349,28 +355,17 @@ The genius and the fragility of the Bethuan constitution is that neither pillar 
 | **The Eunuch-Warriors**     | Spadai       | Sworn gelded men under the Stratégissa            | Elite corps; the only armed men in Bethua                                                    |
 | **The Fleet**               | —            | War-galleys under the Naukrátissa                 | The realm's renowned navy; contests Viléria on the Vilérian Sea                              |
 
-## See Also
+## Hooks {#hooks}
 
-[[affiliation-mtrrchybth|Bethuan Matriarchy]]
-: The Two Pillars: full government structure, titles, and succession
+- **A count both pillars can accept.** [[being-amithenakrvn|Amithena of House Kervanion]] seeks strangers outside the Houses and temples to count the realm's grain and establish what can be sold without leaving the interior short in a dry year.
+
+## See Also
 
 [[affiliation-bethuanflt|The Bethuan Fleet]]
 : The navy and the privateer war on Vilérian shipping
 
-[[affiliation-empireakhlth|Empire of Au'Khelathu]]
-: Eastern neighbor and patron
-
 [[place-helionis|Helionis]]
 : Distant cultural cousin (shared Helonik linguistic roots)
-
-[[affiliation-arldnpnthn|Aureldian Pantheon]]
-: Pantheon (matriarchal emphasis)
-
-[[affiliation-mtrrchybth|Matriarchy of Bethua]]
-: the realm
-
-[[affiliation-bethuanflt|The Bethuan Fleet]]
-: the navy, the Naukrátissa's command, and the privateer war
 
 [[affiliation-bthntrdhss|The Bethuan Trade-Houses]]
 : the commercial federation and the third power
