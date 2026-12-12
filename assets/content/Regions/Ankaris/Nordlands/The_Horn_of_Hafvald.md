@@ -21,6 +21,10 @@ The Horn of Hafvald is one of the **three regalia** named in connection with sea
 All three are needed for [[lore-njordurritlbinding|the Ritual of Binding]].
 :::
 
+:::secret
+[[being-hvilgthanngl|Hvilgthann Glarvidrok]] keeps the Horn in the dry store of his hall at [[place-glarvey|Glarvei]], an island holding of Malagna. Custody gives him no certain knowledge of Hafvald's identity. [[scenario-horncustody|The Horn and the Winter Roofs]] gives the island's need for shelter and stores, the cult's offer and terms for a loan to the binding.
+:::
+
 ## Hafvald {#hafvald}
 
 The name is a difficulty, and the sagas do not resolve it.

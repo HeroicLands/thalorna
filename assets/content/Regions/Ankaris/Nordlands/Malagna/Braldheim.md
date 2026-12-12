@@ -35,6 +35,14 @@ Braldheim works charcoal through the autumn cutting. Households cut, bank and bu
 
 No hersvald or landvordur keeps a seat here, and the district's officers stop on their circuit from Gnarthborg. The boundary dispute over cutting rights in the forest is what the ting hears most from the settlement. The [[affiliation-grimvar|Grimvar]] keep [[miscgear-crwnwyrm|the Crown of the Wyrm]] in the howe, their jarl [[being-mrvthnglrvndk|Marvthann Glurvendik]] lives at Braldheim and speaks for the clan at the ting, and [[lore-mlgnahstry|Histories and Legends of Malagna]] tells the story of the howe and the wergild.
 
+## Hooks {#hooks}
+
+:::secret
+
+- [[scenario-speartrial|The Shrine Beyond the Charcoal Camps]] places the Spear's shrine in the woods behind Braldheim. A missing seeker and frightened cutters need help before the roof is broken open.
+- [[scenario-crownhowe|Leave to Carry the Crown]] begins with Marvthann's permission to visit the howe. Removing the Crown needs a separate bargain that neither settles the wergild nor chooses the next king.
+  :::
+
 ## See Also {#see-also}
 
 [[affiliation-kingdomlgn|Kingdom of Malagna]]

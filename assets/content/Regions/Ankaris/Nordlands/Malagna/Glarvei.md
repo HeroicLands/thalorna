@@ -36,6 +36,10 @@ Glarvei is held by its hersvald for the king, and its men muster under him. [[be
 - **A seat in the thatcher's boat.** Hrandrinna Drekanótt crosses from Hvalgvík each season to thatch the roofs. A party that wants to reach the island passes with her, and the hersvald asks what it brings.
 - **The muster.** The hersvald leads the island's men to the muster. A party that arrives at the call finds the holdings short of hands and the roofs to keep.
 
+:::secret
+[[being-hvilgthanngl|Hvilgthann Glarvidrok]] keeps [[miscgear-hornnjordur|the Horn of Hafvald]] in his hall's dry store. [[scenario-horncustody|The Horn and the Winter Roofs]] brings a cult offer to exchange food for the Horn into the island's need for roof work, stores and a safe crossing.
+:::
+
 ## See Also {#see-also}
 
 [[place-malagna|Malagna]]

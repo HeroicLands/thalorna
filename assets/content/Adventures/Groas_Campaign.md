@@ -2,89 +2,133 @@
 shortcode: groascmpgn
 name: {full: Tvarninda's Campaign}
 type: scenario
-subType: adventure
+subType: campaign
+description: "A Malagnan campaign of disputed regalia, coastal refuge and a binding that buys the north a reprieve."
 tags: [draft, gm]
 data:
   parents: []
-  locations: []
-  cast: [grosdrnrgd, hlrthsldhrngsdtr, njorven, knghlrthni]
-  factions: []
+  locations: [malagna, braldheim, glarvey, hvalgvik, gnarthborg, malstead]
+  cast:
+    - grosdrnrgd
+    - hlrthsldhrngsdtr
+    - njorven
+    - knghlrthni
+    - mrvthnglrvndk
+    - hvilgthanngl
+    - coastraider
+    - cultshore
+    - frstwng
+  factions: [kingdomlgn, grimvar, hrafanvar, njorvencult, frodvin, thrunvald]
   follows: []
-  party: {size: standard, archetypes: []}
+  party: {size: standard, archetypes: [commoner, courtier, mariner, woodsman]}
   packFolder: adventures
 ---
 
-## Tvarninda, the Seid of Norgaad
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-### Campaign Overview:
+## The Situation and the Stakes {#the-situation}
 
-[[being-grosdrnrgd|Tvarninda the Seid of Norgaad]]’s vision of the future is one of three interconnected threats: **internal strife** within the [[affiliation-kingdomlgn|Kingdom of Malagna]], **foreign invasions**, and, most urgently, the rise of [[being-njorven|Njorven]], the Sea Wraith. As the kingdom spirals into chaos, with rival factions vying for power and external enemies closing in, Njorven’s influence seeps back into the land, stirring violent storms and awakening ancient curses. Tvarninda and her companions—though initially minor figures—will rise as protectors of the common folk, navigating a path through these tensions and facing the Sea Wraith’s growing power.
+> A fishing boat comes into Hvalgvík with its sail hanging slack and ice along one gunwale. The crew asks for a hearth. The household at the landing asks whose grain is supposed to feed another crew.
 
-This is a campaign where wisdom, diplomacy, and strength of character are valued over brute magical force. While Tvarninda’s Seid powers and her companions' skills will play important roles, the solutions to problems will often involve non-magical strategies. The internal political instability, foreign threats, and the plight of the people will shape much of the campaign.
+[[place-malagna|Malagna]] faces the northern ocean with ships its yards cannot replace as quickly as the sea takes them. The [[affiliation-grimvar|Grimvar]] and [[affiliation-hrafanvar|Hrafanvar]] argue over the next crown and the unsettled Málstead wergild; [[being-knghlrthni|King Hlurthann III]] cannot make that quarrel feed a stranded household. [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]] reads the storms as the stirring of [[being-njorven|Njorven]], the Sea Wraith. Her visions name three regalia and [[lore-njordurritlbinding|the Ritual of Binding]] as a remedy.
 
-### The Three Great Challenges
+This frame uses **The Wraith Stirring**, one worked reading in [[doc-seawronggm|The Sea Going Wrong (GM)]]. Within this campaign the rite can quiet the Wraith; its success establishes neither the gods' existence nor which account of the Wraith's defeat is right. The rival accounts of [Hafvald]{.name data-type="lore"} remain unresolved.
 
-Internal Strife
-: Malagna is teetering on the edge of civil war. [[being-knghlrthni|King Hlurthann III]] is aging and ineffective, and various factions within the kingdom, including powerful clans like the [[affiliation-hrafanvar|Hrafanvar]] and [[affiliation-grimvar|Grimvar]], vie for dominance. Tvarninda and her companions face two dangers at once: the ancient sea spirit, and a homeland coming apart as its clans turn on one another.
+The party decides which households to protect, which promises to make and whether to pursue the binding. Tvarninda supplies testimony, healing and ritual knowledge. Her vision gives the problem, not the answer to a negotiation or the party's next move. No named companion has a required victory, and no character must become Tvarninda's follower.
 
-Foreign Invasions
-: In addition to internal turmoil, foreign threats loom on Malagna’s borders. [[affiliation-kngdmnrdhm|Kingdom of Nordheim]] and the [[affiliation-kingdmtrgd|Kingdom of Targud]], emboldened by Malagna’s political weakness, launch raids along the coast. Villages are left defenseless, and the kingdom’s military is too fractured to protect the people. Tvarninda and her companions will need to confront these invaders, rally the common folk, and defend their homeland against these external dangers.
+> [!IMPORTANT]
+> All three regalia, the hidden coastal temple, spiritual and material preparation, an invoker's uninterrupted working and allies to hold the approaches are necessary. Njorven has no body the party can defeat in combat. Binding buys a reprieve; it does not destroy the Wraith.
 
-Njorven’s Rise
-: The ancient Sea Wraith, Njorven, is beginning to stir from his watery prison. His wrath is manifesting in destructive storms, and his influence grows as the seas become more perilous. Njorven’s awakening is also a political threat: some coastal clans begin questioning their allegiance to [[lore-thrunvalddty|Thrunvald]], the god whom those clans hold to have once vanquished Njorven. Tvarninda’s mission to retrieve the three relics and stop Njorven’s rise is the overarching quest, but much of the campaign will be about dealing with the tangible effects of his influence.
+## Who Moves It {#who-moves-it}
 
-## Campaign Structure:
+Tvarninda
+: A wandering healer from [[place-norgaad|Norgaad]], she wants the coast spared and fears mistaking a vision for knowledge. She offers to invoke the rite, shares its requirements before anyone promises to help and accepts another prepared invoker. Play her as attentive to injured people and uncertain about symbols. She cannot obtain a relic for the party, solve its trial or cancel a promise made to its keeper.
 
-### Act I: The Gathering Storm
+[[being-hlrthsldhrngsdtr|Hlirthselda Hringsdottir]]
+: Tvarninda's ally offers practical help with a village defense. She can drill willing defenders or accompany an evacuation, according to the party's plan. Her presence earns no automatic allegiance: ships and supplies follow aid the party actually gives and agreements it keeps.
 
-This section focuses on establishing the political and social instability within Malagna and setting up Tvarninda and her companions as protectors of the people.
+[[being-mrvthnglrvndk|Marvthann Glurvendik]]
+: The Grimvar jarl grants a visit to the Crown at [[place-braldheim|Braldheim]], with a guide. Removing it needs a separate bargain. He wants the clan's custody acknowledged and its candidate's standing protected; he can accept safeguards without settling the wergild or abandoning his candidate.
 
-Internal Tensions
-: Early on, Tvarninda and her companions will find themselves caught in the crossfire of Malagna’s political factions. The royal clan, once dominant, is fractured by infighting, with several powerful heirs vying for the throne. Tvarninda must move carefully among them, as different factions try to pull her into their schemes. She and her companions are primarily concerned with the well-being of the common folk, often finding themselves opposing local lords who are too focused on power struggles to defend their people.
+[[being-hvilgthanngl|Hvilgthann Glarvidrok]]
+: The hersvald of [[place-glarvey|Glarvei]] keeps the Horn and answers for the island's winter stores. He wants a seaworthy return route, help for the roofs and a credible promise that the Horn comes home. His careful spending makes a concrete offer of labor more useful than praise of the kingdom.
 
-Foreign Raids
-: Villages along the coast are regularly attacked by invaders from Nordheim and Targud. In one pivotal moment, [[being-hlrthsldhrngsdtr|Hlirthselda Hringsdottir]] will lead the defense of a small village, rallying the villagers to fight back against overwhelming odds. The defense will earn her and Tvarninda allies, and it will show the common folk that these two fight for them when their own lords do not. This victory will lead to unforeseen assistance from one of the coastal clans later in the campaign.
+The rival clans
+: Both want their candidate chosen, and neither welcomes the other clan carrying a crown through Malagna. Their quarrel is older than the campaign. A limited truce over roads, boats and the rite is enough; peace between the clans is not a prerequisite to saving the coast.
 
-### Act II: The Quest for the Relics
+[[affiliation-njorvencult|Njorven's Cult]]
+: Its adherents want the binding stopped. They offer wind-bound crews food and a promise that the sea rewards obedience, then use the resulting access to follow the relics and learn the temple's approach. Distinguish hungry households accepting a meal from people organizing sabotage. Evidence of an act identifies a culprit; a neglected blet does not.
 
-Tvarninda’s visions tell her of the three ancient relics—[[miscgear-sprsigrid|The Spear of Skraldthira]], [[miscgear-crwnwyrm|the Crown of the Wyrm]], and [[miscgear-hornnjordur|the Horn of Hafvald]]—needed to seal away Njorven. Magic alone wins none of them; each demands diplomacy, strategy, and careful decision-making.
+Foreign crews
+: Raiders exploit Malagna's divided defense. A raiding boat can be driven away, bought off or persuaded that looting a refuge leaves nobody to trade with. Foreign marks alone prove neither royal orders nor membership in the cult. The party can oppose a raid without beginning a war with [[affiliation-kngdmnrdhm|Kingdom of Nordheim]] or [[affiliation-kingdmtrgd|Kingdom of Targud]].
 
-The Spear of Skraldthira
-: This relic is hidden within an ancient shrine, guarded by a powerful **spirit guardian**. To gain the Spear, Tvarninda must confront this guardian not through battle but by journeying into the spirit world. There, she will face trials that test her wisdom, wit, and resolve. The spirit world mirrors the physical realm, and it gives shape to the deepest fears and desires of Tvarninda and her companions. Solving these trials will unlock the Spear, but brute strength will lead to failure.
+## Arcs {#arcs}
 
-Hlirthselda’s Role in the Defense of the Realm
-: After defending the village, Hlirthselda’s influence among the coastal clans grows. When Tvarninda and her companions need support on their quest, Hlirthselda’s new allies from the village defense will come to their aid, offering ships, supplies, or warriors to help the group continue their journey. Those ships and warriors carry the group past the foreign raiders and through the storm-wracked seas as they pursue the other relics.
+The relic adventures run in any order and also work as separate commissions. Each supplies its own opening, trouble and consequences; none assumes that the party has met Tvarninda. Start with the Spear when the table wants to meet the guardian's prohibition on force early. Start on the coast when the table wants to earn a boat and a household's trust first.
 
-### Act III: The Rising Threat of Njorven
+- [[scenario-speartrial|The Shrine Beyond the Charcoal Camps]]: reach the Spear's shrine in Braldheim's woods, protect the seekers' return and answer trials of wisdom, wit and resolve.
+- [[scenario-crownhowe|Leave to Carry the Crown]]: visit Grimvar's howe, separate testimony from the clan's claims and negotiate temporary removal without crowning a claimant.
+- [[scenario-horncustody|The Horn and the Winter Roofs]]: settle the Horn's custody on Glarvei while storm-bound crews press the island's stores and a promise of help conceals a demand for surrender.
 
-As Tvarninda and her companions acquire more relics, Njorven’s influence grows stronger, and Malagna’s internal divisions deepen. The kingdom’s fractured clans are slow to react, more concerned with their political rivalries than with the looming supernatural threat.
+Keep a visible record of each bargain: who holds the relic, who escorts it, what assistance is pledged and what its return requires. A borrowed relic stays borrowed. Recovering one gives no authority over its keeper's people.
 
-Negotiating with Factions
-: Tvarninda will have to interact with the major factions in Malagna—perhaps brokering a fragile alliance between rival clans in order to muster a defense against Njorven’s influence. Some factions will oppose her outright, while others may try to manipulate the situation to their own advantage. Tvarninda and her companions must tread carefully, knowing that any misstep could result in disaster.
+### The Binding at Hvalgvík {#binding}
 
-The Growing Influence of Njorven’s Cult
-: As Njorven’s power grows, some coastal clans begin to abandon their faith in Thrunvald, turning instead to the ancient sea spirit. [[affiliation-njorvencult|These cultists]] actively work to undermine Tvarninda’s efforts, spreading chaos along the coast. Tvarninda’s group will need to expose and dismantle this cult while convincing the people to resist Njorven’s allure.
+The temple lies in a cleft on the **seaward side of [[place-hvalgvik|Hvalgvík]]'s headland**, outside the sheltered bay. Its entrance is concealed from boats approaching the village. A dry ledge above the surge leads to a stone doorway; steps inside climb to a chamber above the ordinary tide. Nothing in the stone identifies its builders or settles which power the rite invokes.
 
-### Act IV: The Final Showdown
+**Finding it.** Give the party three independent leads. Tvarninda's account places a doorway beyond the headland where sheltered water ends; the Horn's keeper knows a landing on that outer face; scouts who follow the cult's shore-watch find its path toward the cleft. Any lead reaches the site with a deliberate search. A failed navigation attempt costs a tide and exposes the boat to watchers; it does not erase the entrance. The cult knows the site, so finding it is not the same as securing it.
 
-The final act sees the kingdom on the brink of collapse. Civil war looms, foreign invaders press in from the borders, and Njorven’s full power is about to be unleashed.
+**Reconnaissance.** Describe the ground before asking for a defense: the outer landing below, a narrow climb from it to the doorway, the landward path descending from the headland and the inner chamber. The party can inspect every approach before choosing to begin. The chamber has room for the invoker and the regalia; the doorway admits only a few defenders abreast. The landing needs a crew to hold a boat ready, and the headland path needs people who can watch beyond the doorway. No new map is necessary.
 
-The Ritual of Binding
-: With the three relics in hand, Tvarninda must perform [[lore-njordurritlbinding|the ancient Ritual of Binding]] to seal Njorven away. The ritual must be performed at a specific location—perhaps a hidden coastal temple—but it will require both spiritual and material preparation. While she performs it, her companions must guard her, and at the same time hold off rival factions, invaders, and Njorven’s minions.
+**Preparation.** The invoker studies the rite with Tvarninda, names their intention and spends a quiet night in personal preparation. Another person's fasting or instruction cannot substitute for that work. The party provides dry light, fuel, food, fresh water, dressings, ropes on the exposed steps and a boat for evacuation. Allies must cover both approaches and keep an evacuation route; the party alone cannot hold every post. Agree who holds each relic and who retrieves it if the chamber is abandoned.
 
-A Non-Magical Solution
-: Though magic will play a role in the final battle, the ultimate solution to sealing Njorven away will rely on Tvarninda’s knowledge, strategy, and diplomacy. Perhaps convincing a key faction to support her, or finding an ancient piece of lore hidden in the archives of the [[lore-flkkhazar|Khazari]], will turn the tide of the battle.
+**Winning help.** Bring the Crown's witnesses and the Horn's keeper into the same discussion. Each can provide people or passage on the terms already negotiated. Hvalgvík's households can supply shelter if their stores are replenished or the stranded crews agree to work. Hlirthselda can organize volunteers, but she cannot create them. If the party has alienated one keeper, it can repair that bargain or seek another coastal household's help through actual service. Do not start the rite with allies missing and conceal the shortage until the climax.
 
-## Key Themes and Non-Magical Elements
+**Beginning.** The party chooses the night, assigns the approaches and names the invoker. Tvarninda is available, not compulsory. A player character who accepts the preparation can invoke; that player still chooses whether to continue when the defense becomes costly. An invoker occupied with the rite cannot defend themselves. Warn the table that leaving the working interrupts it.
 
-The People Over Politics
-: Tvarninda and her companions care more about the people than about which noble ultimately sits on the throne. Because they stand apart from the scheming, the common folk trust them, and they can rally the people as protectors of the realm’s future while the nobles fight over the throne.
+Run the long working in three watches of pressure, each long enough for an approach to develop, a decision and its consequences. These are encounter stages, not a new rule for every performance of the rite.
 
-Diplomacy and Strategy Over Brute Force
-: While the relics are important, the campaign will emphasize that brute force or excessive reliance on magic is often the wrong approach. Negotiating alliances, outsmarting political rivals, and using wits to overcome supernatural and human threats will be central to success.
+1. **The landing.** A boat of [[being-coastraider|Coastal Raiders]] approaches behind a storm squall and demands the boats and stores below the temple. Warn the party through its lookout before the landing is lost. The crew can be diverted with supplies, challenged from prepared ground or offered safe passage away from the cult. Allies who know the water can escort the raiders out. Losing the landing removes the easy evacuation and costs the supply boat unless somebody retrieves it.
+2. **The path.** A [[being-cultshore|Cult Shore Watcher]] tells the clan escorts that the other clan intends to keep the Crown. The messenger asks one escort to withdraw while cult adherents cut the path's safety ropes. Show the cut fibers and let the party question the messenger before the escorts divide. Publicly repeating the custody bargain, producing witnesses or exposing the sabotage can keep them together. If the path falls, the party must retake it or bring its defenders inside and accept a crowded doorway.
+3. **The doorway.** The cold reaches the chamber and [[being-frstwng|Frostwings]] sweep down toward its light. In this worked reading the Wraith's cold draws them to the temple; it establishes no origin or maker for the creatures. Their freezing breath threatens the exposed landing and draws defenders from their posts. The party can hold the doorway, block the climb, lure the creatures toward the landing or entrust a post to allies while recovering an endangered relic. Keep the invoker's decision to continue explicit.
 
-Hlirthselda’s Rising Leadership
-: Hlirthselda’s early defense of a village makes her a leader among the coastal people, and the allies she gains there help the group later in its quest.
+> [!TIP]
+> Let earlier work remove a threat. A crew whose return the party secured has reason to heed a warning; witnesses to the Crown's loan can answer the messenger. Do not replace a solved pressure with a stronger surprise merely to fill a watch.
 
-Consequences of Internal Strife
-: Civil strife runs under the whole campaign. Tvarninda’s quest for the relics must proceed in a kingdom at war with itself, and her success will depend on how well she and her companions manage the various tensions that arise from this political instability.
+If a pressure reaches the invoker, give the party a chance to interpose, evacuate or interrupt the rite deliberately. An interrupted rite leaves the regalia usable, but the invoker needs rest and personal preparation before another working. Lost allies and surrendered approaches still matter. Withdrawal saves whoever the party can bring out and leaves the binding unfinished; it is a playable result.
+
+On completion, the unnatural cold withdraws from the steps and the sea beyond the headland settles. The invoker can rest, the keepers can count their people and the party must return borrowed regalia under its agreements. Ordinary weather, hunger and the succession quarrel remain. No voice announces a permanent victory, an origin for Njorven or the true identity of Hafvald.
+
+## Ways In {#ways-in}
+
+**The commoner: the shelter.** Open with the boat at Hvalgvík. The party can provision the household, negotiate work for the crew or escort it to another hearth. Tvarninda asks what the survivors saw after their immediate needs are met. Aid here establishes people who can later lend a boat or guard a path.
+
+**The courtier: the witness.** Marvthann hires independent witnesses to visit the howe and repeat exactly what they see. The commission begins the Crown adventure without requiring belief in a vision. A witness who reports honestly earns a hearing about the rite.
+
+**The mariner: the crossing.** Hvilgthann needs supplies and roof work brought to Glarvei while boats wait for weather at Hvalgvík. A party taking the crossing arrives in the Horn's dispute with useful work to offer.
+
+**The woodsman: the shrine.** A charcoal household near Braldheim asks the party to find a missing seeker beyond its cutting ground. That rescue introduces the Spear's trial without requiring the party to collect the other relics.
+
+## If the Party Does Nothing {#if-the-party-does-nothing}
+
+The cult's front is **a coast that gives up the binding for a promise of food and safe water**. Show each portent through an encounter or a report whose source is named. Advance one after an abandoned undertaking gives the cult room to act or after a full week passes without opposition. Travel and necessary preparation alone do not count as abandonment. Tell the party when a new portent becomes visible.
+
+1. **The offered meal.** Cult adherents feed wind-bound crews and ask which halls still pour Thrunvald's blet. Hungry guests begin carrying their messages. The party can offer other work and provisions, or hear the promise before deciding whom to accuse.
+2. **The watched crossings.** Messengers record the party's boats and question charcoal carriers about the shrine and howe. A boatman reports the questions. Removing watchers or changing the escort arrangements protects the next journey.
+3. **The closed stores.** A household refuses supplies for the rite after a threat against its boat. The cult offers to reopen the stores if a relic is surrendered. Protection for that household and evidence of the threat can undo the refusal.
+4. **The occupied approach.** Cult adherents take the outer landing below the temple and prepare to interrupt any working. Scouts can discover and dislodge them before the rite begins; secrecy alone cannot bypass an occupied landing.
+
+At the front's end, another storm drives more boats into refuge while rival escorts refuse to share a road. The cult offers the coast relief in exchange for abandoning the rite. The party can still act, but must recover the approach, feed its allies and rebuild the broken escort agreement. This is a worsening situation, not an automatic end to play or a dated account of Malagna's future.
+
+## The Secret {#the-secret}
+
+The keepers' separate problems are the binding's practical obstacle. A vision cannot carry a crown past rival clans, repair a roof or feed a stranded crew. The relic adventures give the party chances to earn that cooperation; neither Tvarninda nor Hlirthselda can promise it on the coast's behalf.
+
+Tvarninda believes that her vision names relics made for the sealing. The shrine does not identify its maker, the Crown's warmth proves no claim to rule, and the Horn's name proves no kinship between powers. Keep those distinctions when presenting evidence. This campaign chooses a remedy for the sea's crisis and leaves the larger accounts open.
+
+## The Hooks It Gathers {#hooks}
+
+- [[scenario-speartrial|The Shrine Beyond the Charcoal Camps]]—the trial and the duty owed to those waiting outside it.
+- [[scenario-crownhowe|Leave to Carry the Crown]]—the loan that must survive Malagna's quarrel.
+- [[scenario-horncustody|The Horn and the Winter Roofs]]—the custody dispute that supplies a boat or denies one.
+- [[doc-seawronggm|The Sea Going Wrong (GM)]]—the evidence shared with campaigns that choose another reading.

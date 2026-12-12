@@ -2,12 +2,10 @@
 shortcode: grosdrnrgd
 name:
   full: Tvarninda the Seid of Norgaad
-  given: Tvarninda
-  clan: Nalthendik
-  en: [the Seid of Norgaad]
+  en: [Tvarninda, the Seid of Norgaad]
   nord: [tvarninda]
 type: being
-subType: character
+subType: npc
 description: "A seid raised near Gnaldurfjord in Norgaad, a wandering healer and seer who gathers companions to find relics she believes can bind Njorven, the Sea Wraith."
 tags: [heroes-and-knaves, hero, clergy]
 data:
@@ -578,6 +576,14 @@ Psychic Powers
 
 Shamanic Healing
 : Tvarninda uses rituals, herbs, and chants to heal wounds and cure sickness.
+
+## In the Campaign
+
+:::secret
+[[scenario-groascmpgn|Tvarninda's Campaign]] uses Tvarninda as a supporting non-player character. She offers healing, testimony and ritual instruction while the party chooses its journeys and bargains. She can invoke the binding if asked, or prepare another willing invoker; her visions do not decide the relic trials or promise the clans' support.
+
+The [[affiliation-grimvar|Grimvar]] permit a visit to [[miscgear-crwnwyrm|the Crown of the Wyrm]] at [[place-braldheim|Braldheim]], but removing it needs a separate bargain. A witnessed loan can reserve the Crown for the binding without endorsing a candidate or settling the wergild; both clans want safeguards against its use as a royal claim. [[scenario-crownhowe|Leave to Carry the Crown]] gives the negotiation.
+:::
 
 ## Plot Hooks
 

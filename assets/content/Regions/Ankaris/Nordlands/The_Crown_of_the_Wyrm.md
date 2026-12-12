@@ -38,6 +38,14 @@ That assumption is the Crown's real difficulty. A spear is a weapon and a horn i
 crown is a claim, and carrying one across a kingdom whose succession is contested is a political act
 whatever the carrier intends by it.
 
+## Custody
+
+The [[affiliation-grimvar|Grimvar]] keep the Crown in their howe at [[place-braldheim|Braldheim]]. [[being-mrvthnglrvndk|Marvthann Glurvendik]], their jarl, grants visitors leave and a guide and asks for their account afterward.
+
+:::secret
+Permission to visit does not include removal. [[scenario-crownhowe|Leave to Carry the Crown]] gives a temporary loan, the safeguards the jarls can accept and the consequences of taking it without consent. The chamber's warmth and scraping do not settle the tellers' account of the guardian or confer a right to rule.
+:::
+
 ## See Also
 
 - [[scenario-groascmpgn|Tvarninda's Campaign]]{.show} · [[lore-njordurritlbinding|the Ritual of Binding]]

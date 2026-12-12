@@ -35,6 +35,12 @@ This makes the Spear the natural first regalia in play, because it establishes t
 before the party has invested in the wrong approach: Njorven is not a problem that can be hit.
 :::
 
+## The Shrine
+
+:::secret
+The shrine stands in the woods behind [[place-braldheim|Braldheim]], beyond the charcoal camps and separate from Grimvar's howe. [[being-spearguard|The Spear Shrine Guardian]] conducts its trials. [[scenario-speartrial|The Shrine Beyond the Charcoal Camps]] gives the approach, the people waiting outside and a worked trial sequence. Nothing at the shrine identifies its builders or makes it Skraldthira's own shrine.
+:::
+
 ## Skraldthira
 
 An ancestral figure of the [[place-nrdlndsrgn|Nordlands]] whose name survives on the spear and very little else. The

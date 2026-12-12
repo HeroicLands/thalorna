@@ -49,3 +49,7 @@ Hvilgthann answers for Glarvei as Hersvald of the [[affiliation-kingdomlgn|Kingd
 For the past decade he has engaged [[being-hrndrndrknt|Hrandrinna Drekanótt]], a master thatcher of [[place-hvalgvik|Hvalgvík]], for all the thatching on his holdings. He values the quality of her work and her willingness to work within what he can pay, and he counts her among his most reliable people. She crosses to the island each season.
 
 Nothing on Glarvei comes from the mainland quickly, so a roof that holds through a Malagna winter is worth more here than ashore. A hersvald who spends his silver on roofs spends it where the winter would otherwise take it back. His men muster under him for the king, and the hall that houses them stands under thatch he has paid for.
+
+:::secret
+Hvilgthann keeps [[miscgear-hornnjordur|the Horn of Hafvald]] in his hall's dry store. He claims custody, not certain knowledge of the sea-power in its name. [[scenario-horncustody|The Horn and the Winter Roofs]] gives his terms for a loan: shelter and provisions for the island, a named purpose and a witnessed return. His knowledge of the outer coast supplies a lead to the temple beyond Hvalgvík's headland.
+:::

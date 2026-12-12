@@ -22,6 +22,12 @@ The velva counts what it needs on her fingers, and the sagas agree with her.
 - _Protection._ The invoker cannot defend themselves while working it. Their companions must hold the ground for the duration, against Njorven's minions and equally against rival factions and foreign invaders who have their own reasons to want the rite to fail.
   :::
 
+## The Temple
+
+:::secret
+The hidden temple stands in a cleft on the seaward side of [[place-hvalgvik|Hvalgvík]]'s headland, outside the bay's shelter. A ledge leads from an exposed landing to its doorway, with an inner chamber above the ordinary tide. The stone identifies neither its builders nor the power the rite invokes. [[scenario-groascmpgn|Tvarninda's Campaign]] gives independent leads to the entrance, the invoker's preparation and the party's defense of the approaches.
+:::
+
 ## The Shape of It
 
 :::secret {title="The shape of the rite"}

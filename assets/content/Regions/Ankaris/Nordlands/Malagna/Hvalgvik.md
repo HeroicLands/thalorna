@@ -44,6 +44,10 @@ What the coast is seeing, and the readings a campaign may choose among for it, a
 - **The hearth-days.** A wind-bound Vithgard crew has outstayed the custom at the hearth of [[being-gnldrthnslvrgr|Gnaldurthann Solvargur]] and will not put out into the weather, and his household wants someone to argue its case to the hersvald's steward before the crew is put out or the household's stores are gone.
 - **The thatcher's crossing.** [[being-hrndrndrknt|Hrandrinna Drekanótt]] will not make the crossing to Glarvei in this season's calms, which she says are worse than its storms, and the hersvald on the island is waiting for his roofs.
 
+:::secret
+The hidden coastal temple required by [[lore-njordurritlbinding|the Ritual of Binding]] lies in a cleft on the seaward side of Hvalgvík's headland, beyond the sheltered water. [[scenario-groascmpgn|Tvarninda's Campaign]] gives the search and the defense; the bay's shelter does not protect the exposed landing outside it.
+:::
+
 ## See Also {#see-also}
 
 [[affiliation-kingdomlgn|Kingdom of Malagna]]
