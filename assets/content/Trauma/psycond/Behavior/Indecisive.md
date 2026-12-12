@@ -4,8 +4,13 @@ name: {full: Indecisive}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 An indecisive person struggles to make decisions or choose between options. They waver, second-guess themselves, or avoid choosing at all, out of worry, fear of choosing wrongly, or being overwhelmed by the choices. A little indecision is common and harmless, but too much of it costs chances, breeds frustration and strains friendships.

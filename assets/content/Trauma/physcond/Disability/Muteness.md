@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: debility}}
+sohl: {system: {category: debility}}
 ---
 
 Muteness is the complete inability to speak, either due to physical, neurological, or psychological factors. Individuals with muteness are unable to produce verbal speech and must rely entirely on alternative methods of communication, such as gestures, written language, or sign language. The loss of speech can cut a person off from others and leave them frustrated and distressed.

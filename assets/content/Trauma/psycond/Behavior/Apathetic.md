@@ -4,8 +4,13 @@ name: {full: Apathetic}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: impulse}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: impulse}}
 ---
 
 Apathy is a deep, spreading want of interest, eagerness or care for the things others find absorbing or important. The apathetic person seems distant, indifferent to company, and without the will to take part in anything. Apathy drives a person far from company, spoils their work at home and at their trade, and strains every tie they have.

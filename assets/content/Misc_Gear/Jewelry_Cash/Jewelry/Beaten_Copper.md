@@ -4,11 +4,18 @@ name: {full: Beaten Copper}
 type: miscgear
 description: "A shield-shaped sheet of copper with its own name and history; the greatest gift on the Cedar coast."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: jewelry}
-sohl:
-  kbcat: jewelry
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: jewelry
+  weight: 6
+  value: 600
+  quality: 0
+  durability: 30
   craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 6, valueBase: 600, qualityBase: 0, durabilityBase: 30}
+  templatePriority: null
+  packFolder: jewelry
+sohl: {}
 ---
 
 The greatest gift a Cedar chief gives is a copper (_lukwa_), a beaten sheet shaped like a shield with its own name and history ([[affiliation-kelwanuk|Kelwanuk]]). A copper's worth rises every time it changes hands. It is not carried to a fight and not worn.

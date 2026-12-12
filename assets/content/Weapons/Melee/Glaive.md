@@ -4,15 +4,18 @@ name: {full: Glaive}
 type: weapongear
 description: "Single-edged polearm cleaver; line infantry cavalry-breaker."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-halberd, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-halberd
+  category: Polearm
+  weight: 7
+  value: 60
+  durability: 11
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: polearm
-  weaponType: Polearm
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 7
-    valueBase: 60
-    durabilityBase: 11
     heftBase: 18
     strikeModes:
       - shortcode: cut

@@ -4,8 +4,13 @@ name: {full: Decisive}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A decisive person makes clear, quick, confident decisions without hesitating. They trust their judgment and act swiftly, and often lead others with certainty when things are uncertain or the pressure is on. Decisiveness solves problems quickly and makes for strong leadership, but it turns into a fault if the person grows rigid or stops heeding what others say.

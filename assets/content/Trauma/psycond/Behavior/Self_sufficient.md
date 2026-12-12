@@ -4,8 +4,13 @@ name: {full: Self-sufficient}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Self-sufficiency is the capacity and inclination to provide for oneself without constant reliance upon others. A self-sufficient person masters the practical skills necessary to survive—growing food, mending tools, raising livestock, fashioning shelter. They trust their own judgment, act independently, and take responsibility for their circumstances without casting blame elsewhere. In a world where neighbors depend on one another, the self-sufficient person stands apart, valued for their reliability but sometimes regarded with suspicion for their isolation.

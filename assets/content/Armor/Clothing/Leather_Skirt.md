@@ -4,16 +4,20 @@ name: {full: Leather Skirt}
 type: armorgear
 description: "Lightweight styled leather leg garment adding edge with minimal protection."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-skirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-skirt
   armorType: Skirt
   detailMaterial: Leather
+  material: Leather
+  weight: 3.9
+  value: 315
+  durability: 9
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 3.9
-    valueBase: 315
-    durabilityBase: 9
     material: Leather
     locations:
       flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]

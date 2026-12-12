@@ -4,14 +4,17 @@ name: {full: Bagh Nakh}
 type: weapongear
 description: "Curved iron claws for raking close brawl; street fighter's mercy-less tool."
 tags: []
-data: {kind: weapon, icon: icon-broaddagger, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-broaddagger
+  category: Knife
+  weight: 0.5
+  value: 12
+  durability: 10
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: knife
-  weaponType: Knife
   system:
-    weightBase: 0.5
-    valueBase: 12
-    durabilityBase: 10
     heftBase: 4
     strikeModes:
       cut:

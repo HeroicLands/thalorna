@@ -4,11 +4,18 @@ name: {full: "Milk, goat"}
 type: miscgear
 description: "Tangy dairy curdles quickly into sharp cheese, richer than sheep's."
 tags: [food]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: food}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: food
+  weight: 8
+  value: 1
+  quality: 0
+  durability: 0
   craft: {skill: anmcft, secondary: []}
-  kbcat: food
-  system: {weightBase: 8, valueBase: 1, qualityBase: 0, durabilityBase: 0}
+  templatePriority: 0
+  packFolder: food
+sohl: {}
 ---
 
 Goat's milk, tangy and thinner than cow's milk, curdles quickly into sharp cheese prized in rural markets. A goatherd sells it fresh or soured; it is richer in fat than sheep's milk and spoils faster. Poor villages rely on goat herds for both milk and cheese, stretching a single animal's yield far.

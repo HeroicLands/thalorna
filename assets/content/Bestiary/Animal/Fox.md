@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "A small, cunning solitary carnivore of forests and settlement margins, notorious for raiding coops and outwitting traps and hounds."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-fox, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-fox, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d4+1
     end: 1d6+7

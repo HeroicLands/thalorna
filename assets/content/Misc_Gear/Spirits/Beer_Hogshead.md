@@ -4,11 +4,18 @@ name: {full: "Beer, Hogshead"}
 type: miscgear
 description: "Weak sour small-beer; cheap garrison drink, prevents tainted water sickness."
 tags: [spirits]
-data: {kind: miscgear, icon: sohl-none-icon-beerstein, templatePriority: 0, packFolder: spirits}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-beerstein
+  category: spirits
+  weight: 440
+  value: 125
+  quality: 0
+  durability: 0
   craft: {skill: brew, secondary: []}
-  kbcat: spirits
-  system: {weightBase: 440, valueBase: 125, qualityBase: 0, durabilityBase: 0}
+  templatePriority: 0
+  packFolder: spirits
+sohl: {}
 ---
 
 A hogshead of small-beer—sour, weak, and cheap. This is the drink of garrisons and laboring crews where strong ale is too costly; kept in a covered barrel in the barracks storeroom or tavern cellar, it serves as both staple and source of relief from tainted water. Taste improves little with age.

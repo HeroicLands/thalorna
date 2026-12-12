@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "An ancient flying reptile with a wingspan reaching thirty feet, haunting untamed coastlines and deep valleys to snatch fish and unwary travelers."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-pawprint, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-pawprint, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d6+15
     end: 1d6+13

@@ -4,14 +4,17 @@ name: {full: A Warden's Staff}
 type: weapongear
 description: "An iron-shod staff of dark hardwood, the mark of office of the Wardens of the Approaches and the only iron most islanders handle."
 tags: [kalihara]
-data: {kind: weapon, icon: icon-polearm, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-polearm
+  category: Polearm
+  weight: 3
+  value: 25
+  durability: 12
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: polearm
-  weaponType: Polearm
   system:
-    weightBase: 3
-    valueBase: 25
-    durabilityBase: 12
     heftBase: 12
     strikeModes:
       shoe:

@@ -4,16 +4,20 @@ name: {full: Quilted Coat}
 type: armorgear
 description: "Stitched-layer coat; warms without heavy weight or bulk."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: quilted
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Coat
   detailMaterial: Quilted
+  material: Quilted
+  weight: 11.5
+  value: 260
+  durability: 11
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 11.5
-    valueBase: 260
-    durabilityBase: 11
     material: Quilted
     locations:
       flexible:

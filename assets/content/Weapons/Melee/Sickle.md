@@ -4,15 +4,18 @@ name: {full: Sickle}
 type: weapongear
 description: "Curved harvest-tool-blade for slash and entangle; peasant levy's accessible reach."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-sickle, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-sickle
+  category: Axe
+  weight: 1
+  value: 10
+  durability: 9
   craft: {skill: mtlc, secondary: [wood]}
-  kbcat: axe
-  weaponType: Axe
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 1
-    valueBase: 10
-    durabilityBase: 9
     heftBase: 9
     strikeModes:
       - shortcode: cut

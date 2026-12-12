@@ -4,16 +4,20 @@ name: {full: Kûrbúl Ailettes}
 type: armorgear
 description: "Lightweight decorated leather shoulder guards, ideal for agile combatants."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-dorsalscales, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [hide]}
-  kbcat: kurbul
+data:
+  kind: armor
+  icon: sohl-none-icon-dorsalscales
   armorType: Ailettes
   detailMaterial: Kûrbúl
+  material: Kûrbúl
+  weight: 1.1
+  value: 15
+  durability: 13
+  craft: {skill: wpnc, secondary: [hide]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 1.1
-    valueBase: 15
-    durabilityBase: 13
     material: Kûrbúl
     locations: {flexible: [], rigid: [lshldloc, rshldloc]}
     protectionBase: {blunt: 4, edged: 6, piercing: 5, fire: 4}

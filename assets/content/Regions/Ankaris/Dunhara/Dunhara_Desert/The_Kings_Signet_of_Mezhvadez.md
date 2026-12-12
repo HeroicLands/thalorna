@@ -7,10 +7,14 @@ tags: [artifact, regalia, dunhara, tomb]
 data:
   kind: miscgear
   icon: icon-coinsbdg
+  weight: 1
+  value: 0
+  quality: 0
+  durability: 20
   templatePriority: null
   packFolder: dunharadesert
   unique: true
-sohl: {system: {weightBase: 1, valueBase: 0, qualityBase: 0, durabilityBase: 20}}
+sohl: {}
 ---
 
 ## Overview {#overview}

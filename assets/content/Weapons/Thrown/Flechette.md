@@ -4,15 +4,18 @@ name: {full: Fléchette}
 type: weapongear
 description: "Small aerodynamic dart thrown in volleys; skirmisher's ranged harassment."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-dart, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-dart
+  category: Thrown
+  weight: 0.25
+  value: 3
+  durability: 10
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: thrown
-  weaponType: Special
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 0.25
-    valueBase: 3
-    durabilityBase: 10
     heftBase: 3
     strikeModes:
       - shortcode: thrown

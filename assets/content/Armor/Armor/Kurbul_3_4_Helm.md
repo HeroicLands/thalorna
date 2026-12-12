@@ -7,17 +7,17 @@ tags: []
 data:
   kind: armor
   icon: sohl-none-icon-crestedhelmet
+  armorType: 3/4-Helm
+  detailMaterial: Kûrbúl
+  material: Kûrbúl
+  weight: 5.3
+  value: 35
+  durability: 13
+  craft: {skill: wpnc, secondary: [hide]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
-  craft: {skill: wpnc, secondary: [hide]}
-  kbcat: kurbul
-  armorType: 3/4-Helm
-  detailMaterial: Kûrbúl
   system:
-    weightBase: 5.3
-    valueBase: 35
-    durabilityBase: 13
     material: Kûrbúl
     locations:
       flexible: []

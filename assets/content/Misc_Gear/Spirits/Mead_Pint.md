@@ -4,11 +4,18 @@ name: {full: "Mead, Pint"}
 type: miscgear
 description: "Sweet warming honey mead; festival drink at harvest feasts, noble celebrations."
 tags: [spirits]
-data: {kind: miscgear, icon: sohl-none-icon-beerstein, templatePriority: 0, packFolder: spirits}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-beerstein
+  category: spirits
+  weight: 1
+  value: 0.5
+  quality: 0
+  durability: 0
   craft: {skill: brew, secondary: []}
-  kbcat: spirits
-  system: {weightBase: 1, valueBase: 0.5, qualityBase: 0, durabilityBase: 0}
+  templatePriority: 0
+  packFolder: spirits
+sohl: {}
 ---
 
 A pint of honey mead in a wooden cup or clay vessel. Sweeter and warming, it is a festival drink—poured at harvest feasts and noble celebrations rather than daily tavern fare. Expensive enough to mark occasion.

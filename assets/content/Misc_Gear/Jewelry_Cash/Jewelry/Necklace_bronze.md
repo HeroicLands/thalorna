@@ -4,11 +4,18 @@ name: {full: "Necklace, bronze"}
 type: miscgear
 description: "Heavy bronze torc or chain; hard-wearing, and old among the tribal peoples."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: jewelry}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: jewelry
+  weight: 0.25
+  value: 31
+  quality: 0
+  durability: 4
   craft: {skill: jewl, secondary: [mtlc]}
-  kbcat: jewelry
-  system: {weightBase: 0.25, valueBase: 31, qualityBase: 0, durabilityBase: 4}
+  templatePriority: 0
+  packFolder: jewelry
+sohl: {}
 ---
 
 A heavy bronze torc or chain, four ounces at the neck and hard enough to take years of it. Among the tribal peoples a bronze neck-ring is a mark of standing rather than a trinket, worn open at the front and bent to fit; in the towns it turns up as cheap chain sold by weight. Old bronze goes a deep green and is often left that way deliberately.

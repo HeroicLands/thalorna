@@ -4,10 +4,17 @@ name: {full: "Inkwell, glass"}
 type: containergear
 description: "Fine blown glass inkwell for wealthy scholar or scribe."
 tags: []
-data: {kind: container, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: containers}
-sohl:
+data:
+  kind: container
+  icon: sohl-none-icon-swapbag
+  weight: 1
+  value: 24
+  quality: 0
+  durability: 2
   craft: {skill: glas, secondary: []}
-  system: {weightBase: 1, valueBase: 24, qualityBase: 0, durabilityBase: 2, maxCapacityBase: 0.25}
+  templatePriority: 0
+  packFolder: containers
+sohl: {system: {maxCapacityBase: 0.25}}
 ---
 
 A small inkwell of fine blown glass, pale and nearly transparent, fitted with a ground-glass stopper to seal the ink from air and prevent evaporation. An expensive luxury for the wealthy scribe or scholar working at a desk, it is impractical for travel due to breakage risk. The glass allows the ink level to be seen at a glance and preserves the ink's color and quality better than ceramic or metal vessels.

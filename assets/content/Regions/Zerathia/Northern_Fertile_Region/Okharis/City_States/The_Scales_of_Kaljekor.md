@@ -7,10 +7,14 @@ tags: [artifact, relic, okharis, market]
 data:
   kind: miscgear
   icon: icon-coinsbdg
+  weight: 40
+  value: 0
+  quality: 0
+  durability: 25
   templatePriority: null
   packFolder: citystates
   unique: true
-sohl: {system: {weightBase: 40, valueBase: 0, qualityBase: 0, durabilityBase: 25}}
+sohl: {}
 ---
 
 ## Overview {#overview}

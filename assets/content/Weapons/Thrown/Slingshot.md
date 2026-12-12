@@ -4,15 +4,18 @@ name: {full: Slingshot}
 type: weapongear
 description: "Y-framed pouch-cord; concealed, silent, favored by hunters and footpads."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-slingshot, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-slingshot
+  category: Thrown
+  weight: 0.7
+  value: 12
+  durability: 9
   craft: {skill: hide, secondary: []}
-  kbcat: thrown
-  weaponType: Sling
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 0.7
-    valueBase: 12
-    durabilityBase: 9
     heftBase: 7
     strikeModes:
       - shortcode: crush

@@ -4,8 +4,14 @@ name: {full: The Horn of Hafvald}
 type: miscgear
 description: "One of the three regalia of Tvarninda's quest—the horn of an older sea-power, whose name unsettlingly resembles that of the Sea Wraith."
 tags: [artifact, regalia, nordlands]
-data: {kind: miscgear, templatePriority: null, packFolder: nordlands}
-sohl: {system: {weightBase: 2, valueBase: 0, durabilityBase: 12}}
+data:
+  kind: miscgear
+  weight: 2
+  value: 0
+  durability: 12
+  templatePriority: null
+  packFolder: nordlands
+sohl: {}
 ---
 
 The Horn of Hafvald is one of the **three regalia** named in connection with sealing away [[being-njorven|Njorven]], with

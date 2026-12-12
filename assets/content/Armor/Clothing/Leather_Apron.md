@@ -4,16 +4,20 @@ name: {full: Leather Apron}
 type: armorgear
 description: "Leather apron for craftsmen and artisans, more style than protection."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cook, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-cook
   armorType: Apron
   detailMaterial: Leather
+  material: Leather
+  weight: 4.8
+  value: 385
+  durability: 9
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 4.8
-    valueBase: 385
-    durabilityBase: 9
     material: Leather
     locations: {flexible: [thrxloc, abdmnloc, plvisloc, lthghloc, rthghloc], rigid: []}
     protectionBase: {blunt: 1, edged: 1, piercing: 1, fire: 1}

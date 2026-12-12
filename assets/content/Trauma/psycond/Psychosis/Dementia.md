@@ -4,8 +4,13 @@ name: {full: Dementia}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psypsychosis, system: {category: impulse}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psypsychosis
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: impulse}}
 ---
 
 Dementia is the failing of the mind: memory, thought and behavior all slip away. A person with dementia struggles with everyday tasks, cannot recall what happened lately, and may not know familiar people or places. It slowly takes away their power to live on their own and brings great distress. It most often comes with old age, sometimes as a slow forgetting and sometimes after a stroke of the blood.

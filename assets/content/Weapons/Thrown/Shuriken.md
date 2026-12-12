@@ -4,15 +4,18 @@ name: {full: Shuriken}
 type: weapongear
 description: "Iron star-spikes thrown for distraction and wound; assassin's surprise reach."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-shurikendrkz, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-shurikendrkz
+  category: Thrown
+  weight: 0.3
+  value: 5
+  durability: 11
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: thrown
-  weaponType: Knife
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 0.3
-    valueBase: 5
-    durabilityBase: 11
     heftBase: 6
     strikeModes:
       - shortcode: cut

@@ -4,8 +4,13 @@ name: {full: Enigmatic}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 An enigmatic person has an air of mystery that makes others curious about them. They reveal little of what they truly think or intend and keep people guessing. A little mystery makes a person interesting; taken too far, it breeds frustration and distrust and leaves the person cut off from others.

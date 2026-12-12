@@ -4,16 +4,20 @@ name: {full: Worsted Leggings}
 type: armorgear
 description: "Tightly-spun wool leggings; warm, durable leg coverage."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
   armorType: Leggings
   detailMaterial: Worsted
+  material: Cloth
+  weight: 1.4
+  value: 90
+  durability: 9
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 1.4
-    valueBase: 90
-    durabilityBase: 9
     material: Cloth
     locations:
       flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc, lfootloc, rfootloc]

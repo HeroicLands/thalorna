@@ -4,8 +4,13 @@ name: {full: Overconfident}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 Overconfidence is a settled habit of mind in which a person always overrates their abilities, knowledge or judgment, whatever advice or evidence says to the contrary. The overconfident person holds a swollen belief in their own skill in every sort of situation. It leads them to take needless risks, brush off advice, and take failure badly, since they cannot judge their own limits truly. As it deepens, overconfidence brings mistake after mistake, strained friendships, and an endless round of bad decisions.

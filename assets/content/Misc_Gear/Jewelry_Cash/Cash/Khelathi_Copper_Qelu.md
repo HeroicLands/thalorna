@@ -4,11 +4,18 @@ name: {full: Khelathi Copper Qelu, en: [Copper Qelu, Copper Qezelet]}
 type: miscgear
 description: "Sealed bronze piece at qelu weight; the smallest Khelathi denomination and everyday small change."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: 0, packFolder: regkhposs}
-sohl:
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: cash
+  weight: 0.005
+  value: 0.2
+  quality: 0
+  durability: 3
   craft: {skill: mtlc, secondary: []}
-  kbcat: cash
-  system: {weightBase: 0.005, valueBase: 0.2, qualityBase: 0, durabilityBase: 3}
+  templatePriority: 0
+  packFolder: regkhposs
+sohl: {}
 ---
 
 The smallest sealed piece the temples issue, bronze at one qelu. Like the copper gezan it passes at its attested face rather than its metal, and the metal is worth little more than a twentieth of it. Ten of them make a silver qelu, and any [[affiliation-garhalzi|Gar-Hálzi]] chapter exchanges them for silver at that rate.

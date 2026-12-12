@@ -4,16 +4,20 @@ name: {full: Rawhide Bracers}
 type: armorgear
 description: "Stiff hide forearm-guards; durable wrist and arm defense."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-bracer, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: armor
+  icon: sohl-none-icon-bracer
   armorType: Bracers
   detailMaterial: Rawhide
+  material: Leather
+  weight: 0.8
+  value: 20
+  durability: 11
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 0.8
-    valueBase: 20
-    durabilityBase: 11
     material: Leather
     locations: {flexible: [lfraloc, rfraloc], rigid: []}
     protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}

@@ -7,10 +7,14 @@ tags: [artifact, relic, okharis, flame]
 data:
   kind: miscgear
   icon: icon-firebdg
+  weight: 0
+  value: 0
+  quality: 0
+  durability: 25
   templatePriority: null
   packFolder: citystates
   unique: true
-sohl: {system: {weightBase: 0, valueBase: 0, qualityBase: 0, durabilityBase: 25}}
+sohl: {}
 ---
 
 ## Overview {#overview}

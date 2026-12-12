@@ -4,15 +4,18 @@ name: {full: Sling Staff}
 type: weapongear
 description: "Pole-mounted sling multiplying range and power for peasant levy."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-sling, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-sling
+  category: Sling
+  weight: 0.1
+  value: 6
+  durability: 9
   craft: {skill: hide, secondary: [wood]}
-  kbcat: sling
-  weaponType: Sling
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 0.1
-    valueBase: 6
-    durabilityBase: 9
     heftBase: 11
     strikeModes:
       - shortcode: crush

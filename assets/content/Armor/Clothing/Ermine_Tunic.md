@@ -4,16 +4,20 @@ name: {full: Ermine Tunic}
 type: armorgear
 description: "Ermine-furred tunic; conspicuous wealth worn close."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Tunic
   detailMaterial: Ermine
+  material: Leather
+  weight: 4.3
+  value: 1080
+  durability: 7
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 4.3
-    valueBase: 1080
-    durabilityBase: 7
     material: Leather
     locations:
       flexible:

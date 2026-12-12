@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "A sandy-colored wild ass stands beside a pale, shaggy foal."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-donkey, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-donkey, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d6+8
     end: 1d6+11

@@ -5,8 +5,13 @@ type: trauma
 subType: fatigue
 description: "Extended wakefulness; weariness, slow reflexes, hallucinations, collapse."
 tags: []
-data: {kind: physcond, icon: sohl-none-icon-sleepy, templatePriority: 0, packFolder: fatigue}
-sohl: {kbcat: fatigue, system: {category: weariness, levelBase: 2, healingRateBase: 5}}
+data:
+  kind: physcond
+  icon: sohl-none-icon-sleepy
+  category: fatigue
+  templatePriority: 0
+  packFolder: fatigue
+sohl: {system: {category: weariness, levelBase: 2, healingRateBase: 5}}
 ---
 
 Sleep deprivation is the weariness that accumulates when a character goes too long without rest, degrading thought, judgment, and physical coordination as surely as wounds or hunger. Travelers pushing through the night, sentries on extended watch, and prisoners denied a place to lie down all suffer from it, and unlike windedness it cannot be shaken off with a few minutes of recovery — only actual sleep clears the debt.

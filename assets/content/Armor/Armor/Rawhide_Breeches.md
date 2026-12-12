@@ -4,16 +4,20 @@ name: {full: Rawhide Breeches}
 type: armorgear
 description: "Tough hide leg-wear; harsh-climate work or rough labor."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: armor
+  icon: sohl-none-icon-trousers
   armorType: Breeches
   detailMaterial: Rawhide
+  material: Leather
+  weight: 2.7
+  value: 70
+  durability: 11
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 2.7
-    valueBase: 70
-    durabilityBase: 11
     material: Leather
     locations: {flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc], rigid: []}
     protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}

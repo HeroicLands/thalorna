@@ -4,8 +4,13 @@ name: {full: Passive}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 A passive person avoids pressing their own way, avoids conflict, and avoids taking charge. They would rather let others decide for them, putting peace and an easy life first. This keeps the peace in some situations, but it also costs them their own say, lost chances and frustration. At its extreme, passivity leads a person to bury their feelings, to wish to be rid of every responsibility, and to lose all sense of their own direction.

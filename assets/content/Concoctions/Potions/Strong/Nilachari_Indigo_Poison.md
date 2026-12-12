@@ -5,15 +5,16 @@ type: concoctiongear
 subType: exotic
 description: "A deep-blue poison distilled from spent indigo vats, which apothecaries of the Nilachari valleys know how to work."
 tags: [strong-elixir]
-data: {kind: potion, icon: icon-potion, templatePriority: null, packFolder: strong}
-sohl:
-  system:
-    weightBase: 0.25
-    valueBase: 90
-    qualityBase: 0
-    durabilityBase: 5
-    potency: "strong"
-    strength: 0
+data:
+  kind: potion
+  icon: icon-potion
+  weight: 0.25
+  value: 90
+  quality: 0
+  durability: 5
+  templatePriority: null
+  packFolder: strong
+sohl: {system: {potency: "strong", strength: 0}}
 
 # hmk:
 #   name: "Poison, Indigo, Strong"

@@ -4,15 +4,18 @@ name: {full: Wooden Crossbow 120}
 type: weapongear
 description: "Town-watch crossbow; balanced draw for long patrols and garrison duty."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-crossbow, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-crossbow
+  category: Crossbow
+  weight: 4
+  value: 85
+  durability: 10
   craft: {skill: fltch, secondary: [wood, timb]}
-  kbcat: crossbow
-  weaponType: Crossbow
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 4
-    valueBase: 85
-    durabilityBase: 10
     heftBase: 0
     strikeModes:
       - shortcode: ranged

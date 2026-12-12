@@ -4,16 +4,20 @@ name: {full: Worsted Swaddle}
 type: armorgear
 description: "Tightly-spun wool swaddle; warm, durable infant wrapping."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
   armorType: Swaddle
   detailMaterial: Worsted
+  material: Cloth
+  weight: 0.8
+  value: 50
+  durability: 9
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 0.8
-    valueBase: 50
-    durabilityBase: 9
     material: Cloth
     locations: {flexible: [lcalfloc, rcalfloc, lfootloc, rfootloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

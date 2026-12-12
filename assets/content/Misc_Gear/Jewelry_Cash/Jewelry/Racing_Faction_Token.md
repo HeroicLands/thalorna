@@ -4,10 +4,17 @@ name: {full: Racing-Faction Token, en: [Faction Ring, Gray Ring, Gilded Ring]}
 type: miscgear
 description: "The ring an Orzaran wears on race day to show his racing faction, gray iron for the Irons and gilt for the Golds; in the right stand it is a welcome, and in the wrong street it is a challenge."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: jewelry}
-sohl:
-  kbcat: jewelry
-  system: {weightBase: 0.02, valueBase: 0.125, qualityBase: 0, durabilityBase: 8}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: jewelry
+  weight: 0.02
+  value: 0.125
+  quality: 0
+  durability: 8
+  templatePriority: null
+  packFolder: jewelry
+sohl: {}
 ---
 
 [[place-orzara|Orzara City]] races two factions at [[place-rathaunamelvar|The Racecourse]], and a man shows which he shouts for with a ring. The [[affiliation-zargoi|Zargoi]], the Irons, wear a plain ring of gray iron; the [[affiliation-ethloi|Ethloi]], the Golds, wear a gilded one. Anyone who wears the ring on a race day is a Wearer of his faction, and most of [[place-warrensorz|the Warrens]] wear the gray for nothing. A Brother of the Stand, sworn to one of the stand-clubs, wears the same ring with his club's mark filed into it.

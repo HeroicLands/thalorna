@@ -4,11 +4,18 @@ name: {full: Triyacharya's Three-Cord Stole}
 type: miscgear
 description: "Temple regalia worn by a Triyacharya, its three cords standing for the three forms he alone is ordained to serve at once."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: religious}
-sohl:
-  kbcat: religious
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: religious
+  weight: 0.5
+  value: 65
+  quality: 0
+  durability: 7
   craft: {skill: txtl, secondary: []}
-  system: {weightBase: 0.5, valueBase: 65, qualityBase: 0, durabilityBase: 7}
+  templatePriority: null
+  packFolder: religious
+sohl: {}
 ---
 
 Three cords, woven in the colors of [[lore-vyalendradty|Vyalendra]], [[lore-mahajayadty|Mahajaya]] and [[lore-rasikaradty|Rasikara]], plaited together at the shoulders and worn only by a Triyacharya—"Master of the Three," the [[affiliation-triyangasampradeya|Triyanga-sampradeya]]'s rank difficult enough to attain that most priests specialize in a single form and serve under one instead. An ordinary priest's regalia carries a single cord.

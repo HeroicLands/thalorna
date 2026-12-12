@@ -4,14 +4,17 @@ name: {full: Green Dragon Crescent Blade}
 type: weapongear
 description: "Curved polearm blade for slashing across multiple foes."
 tags: []
-data: {kind: weapon, icon: icon-polearm, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-polearm
+  category: Polearm
+  weight: 10
+  value: 300
+  durability: 12
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: polearm
-  weaponType: Polearm
   system:
-    weightBase: 10
-    valueBase: 300
-    durabilityBase: 12
     heftBase: 22
     strikeModes:
       cut:

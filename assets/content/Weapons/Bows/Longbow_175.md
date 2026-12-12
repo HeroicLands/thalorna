@@ -4,15 +4,18 @@ name: {full: Longbow 175}
 type: weapongear
 description: "Hundred-seventy-five pound champion's warbow; childhood-trained terror of cavalry."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-pocketbow, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-pocketbow
+  category: Bow
+  weight: 4
+  value: 85
+  durability: 11
   craft: {skill: fltch, secondary: [wood, timb]}
-  kbcat: bow
-  weaponType: Bow
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 4
-    valueBase: 85
-    durabilityBase: 11
     heftBase: 14
     strikeModes:
       - shortcode: crush

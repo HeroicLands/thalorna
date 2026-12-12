@@ -4,14 +4,17 @@ name: {full: Meteor Dart}
 type: weapongear
 description: "Rope-spiked dart for ranged pierce and entangle; cavalry raider's disruptor."
 tags: []
-data: {kind: weapon, icon: icon-flail, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-flail
+  category: Flail
+  weight: 1
+  value: 36
+  durability: 11
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: flail
-  weaponType: Flail
   system:
-    weightBase: 1
-    valueBase: 36
-    durabilityBase: 11
     heftBase: 7
     strikeModes:
       impale:

@@ -4,16 +4,20 @@ name: {full: Cloth Sleeved Tunic}
 type: armorgear
 description: "Simple cloth tunic offering comfort and everyday coverage."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Sleeved Tunic
   detailMaterial: Cloth
+  material: Cloth
+  weight: 2.5
+  value: 50
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 2.5
-    valueBase: 50
-    durabilityBase: 10
     material: Cloth
     locations:
       flexible:

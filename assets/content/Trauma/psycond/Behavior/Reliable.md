@@ -4,8 +4,13 @@ name: {full: Reliable}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A reliable person does their duty, keeps their promises and meets what is expected of them, every time. They can be trusted with tasks and duties without being watched over or reminded. Others can count on them to do what is required, and they often do more than was asked to keep their word. Reliability earns trust, but a person who is too reliable takes on too much and wears themselves out trying to be dependable.

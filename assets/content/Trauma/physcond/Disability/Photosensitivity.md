@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: trait}}
+sohl: {system: {category: trait}}
 ---
 
 Photosensitivity is an unnatural sensitivity to light, usually sunlight, which brings discomfort or pain wherever it falls. It ranges from mild unease to rashes, burning skin and aching eyes. Healers have no cure for it and seldom know its cause, so the sufferer can do little more than keep out of the sun.

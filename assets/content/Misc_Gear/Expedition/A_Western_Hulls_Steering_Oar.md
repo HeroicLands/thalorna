@@ -4,10 +4,17 @@ name: {full: A Western Hull's Steering Oar}
 type: miscgear
 description: "The broad-bladed steering oar of a Kaliharan hull, cut by the shipwrights of Nalurithan with their mark in the loom, by which a hull from the island is known abroad."
 tags: [kalihara]
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: expedition}
-sohl:
-  kbcat: expedition
-  system: {weightBase: 6, valueBase: 40, qualityBase: 0, durabilityBase: 10}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: expedition
+  weight: 6
+  value: 40
+  quality: 0
+  durability: 10
+  templatePriority: null
+  packFolder: expedition
+sohl: {}
 ---
 
 On the mainland coast a hull out of [[place-klhrcntnnt|Kalihara]] is called a western hull, and she is known by her steering oar: a broad blade of pale hardwood on a long loom, cut by the shipwrights of [[place-nalurithan|Nalurithan]] with their mark let into the loom above the grip. The mark is a shipwright's, and the hull's flag is not needed to know her.

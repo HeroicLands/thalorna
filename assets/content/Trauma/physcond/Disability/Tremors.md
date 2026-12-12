@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: impediment}}
+sohl: {system: {category: impediment}}
 ---
 
 Tremors are a rhythmic shaking of the hands, arms or legs that the person cannot stop. They make any task that needs a steady hand or a precise movement hard. A person with tremors finds other ways to do their work and leans on others for help.

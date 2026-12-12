@@ -4,15 +4,18 @@ name: {full: Tabûri}
 type: weapongear
 description: "Short tapered blade; southern thrusting dagger worn at belt."
 tags: []
-data: {kind: weapon, icon: broaddagger, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: broaddagger
+  category: Knife
+  weight: 1
+  value: 20
+  durability: 10
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: knife
-  weaponType: Knife
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 1
-    valueBase: 20
-    durabilityBase: 10
     heftBase: 7
     strikeModes:
       - shortcode: impale

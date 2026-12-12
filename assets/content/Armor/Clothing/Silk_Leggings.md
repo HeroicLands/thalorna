@@ -4,16 +4,20 @@ name: {full: Silk Leggings}
 type: armorgear
 description: "Luxurious silk leggings; soft, elegant for formal occasions."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
   armorType: Leggings
   detailMaterial: Silk
+  material: Cloth
+  weight: 0.9
+  value: 325
+  durability: 7
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 0.9
-    valueBase: 325
-    durabilityBase: 7
     material: Cloth
     locations:
       flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc, lfootloc, rfootloc]

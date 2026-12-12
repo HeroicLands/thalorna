@@ -4,15 +4,18 @@ name: {full: Morningstar}
 type: weapongear
 description: "Spiked iron sphere on short haft; mounted man-at-arms' shock-versatility."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-flangedmace, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-flangedmace
+  category: Club
+  weight: 5
+  value: 50
+  durability: 11
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: club
-  weaponType: Club
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 5
-    valueBase: 50
-    durabilityBase: 11
     heftBase: 15
     strikeModes:
       - shortcode: crush

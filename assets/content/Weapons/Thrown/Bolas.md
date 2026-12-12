@@ -4,14 +4,17 @@ name: {full: Bolas}
 type: weapongear
 description: "Weighted cord-balls entangle and trip; herder's disabled-cavalry tool."
 tags: []
-data: {kind: weapon, icon: icon-bolas, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-bolas
+  category: Thrown
+  weight: 2
+  value: 15
+  durability: 10
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: thrown
-  weaponType: Thrown
   system:
-    weightBase: 2
-    valueBase: 15
-    durabilityBase: 10
     heftBase: 5
     strikeModes:
       thrown:

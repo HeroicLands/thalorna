@@ -4,8 +4,13 @@ name: {full: Arrogant}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: impulse}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: impulse}}
 ---
 
 Arrogance is a swollen sense of one's own importance, a belief that one stands above others, and a want of humility. The arrogant person brushes aside what others think or contribute, counting themselves more able or more deserving. Their manner drives people away, and strained friendships, loneliness and quarrels follow.

@@ -5,8 +5,13 @@ type: trauma
 subType: fatigue
 description: "Long-term weakness from spiritual aura damage."
 tags: []
-data: {kind: physcond, icon: sohl-none-icon-sleepy, templatePriority: 0, packFolder: fatigue}
-sohl: {kbcat: fatigue, system: {category: weakness, levelBase: 1, healingRateBase: 1}}
+data:
+  kind: physcond
+  icon: sohl-none-icon-sleepy
+  category: fatigue
+  templatePriority: 0
+  packFolder: fatigue
+sohl: {system: {category: weakness, levelBase: 1, healingRateBase: 1}}
 ---
 
 Aural shock weakness is the lingering damage to a character's spiritual aura after a severe mystical wounding — direct contact with an undead presence, exposure to a corrupting shadow, a failed summoning, a spirit-conflict lost. Where physical wounds heal in flesh, aural wounds heal in the aura itself, and the body carries the deficit until the aura mends. 5 fatigue per level of aural shock.

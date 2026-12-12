@@ -4,8 +4,13 @@ name: {full: Antisocial}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 An antisocial person avoids others or draws away from them, and would rather be alone than in company. In its mild form this is harmless, a liking for independence and quiet. It can grow into a restless shunning of all company, and at its worst into contempt for the customs of one's people and the welfare of others. At the disorder level it shows as a lack of feeling for others and a readiness to harm or deceive them.

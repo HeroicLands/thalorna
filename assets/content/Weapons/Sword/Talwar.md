@@ -4,14 +4,17 @@ name: {full: Talwar}
 type: weapongear
 description: "Curved single-edged saber with disk pommel; eastern cavalry preference."
 tags: []
-data: {kind: weapon, icon: icon-sword, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-sword
+  category: Sword
+  weight: 2.5
+  value: 144
+  durability: 12
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: sword
-  weaponType: Sword
   system:
-    weightBase: 2.5
-    valueBase: 144
-    durabilityBase: 12
     heftBase: 9
     strikeModes:
       cut:

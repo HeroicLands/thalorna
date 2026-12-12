@@ -5,9 +5,8 @@ type: mystery
 subType: birthsign
 description: "The Lamp: a seer's mind and a scholar's patience, hopeless with tools and edged steel."
 tags: []
-data: {icon: icon-astrology, templatePriority: 0, packFolder: astrokyklos}
+data: {icon: icon-astrology, category: birthsign, templatePriority: 0, packFolder: astrokyklos}
 sohl:
-  kbcat: birthsign
   system:
     levelBase: 0
     skillAptitudes:

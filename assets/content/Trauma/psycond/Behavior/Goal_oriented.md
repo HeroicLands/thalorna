@@ -4,8 +4,13 @@ name: {full: Goal-oriented}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A goal-oriented person fixes on reaching particular aims and ends. They are driven, orderly and persistent, and shape their time and effort around their ambitions. Being goal-oriented usually helps a person get things done, but too strong a fixation on goals leads them to neglect their own welfare or their friendships as the chase for achievement consumes them.

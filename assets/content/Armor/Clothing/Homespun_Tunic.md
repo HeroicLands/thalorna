@@ -4,16 +4,20 @@ name: {full: Homespun Tunic}
 type: armorgear
 description: "Simple homemade tunic offering warmth and practical comfort."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Tunic
   detailMaterial: Homespun
+  material: Cloth
+  weight: 0.6
+  value: 14
+  durability: 5
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 0.6
-    valueBase: 14
-    durabilityBase: 5
     material: Cloth
     locations:
       flexible:

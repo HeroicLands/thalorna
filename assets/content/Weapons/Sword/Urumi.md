@@ -4,14 +4,17 @@ name: {full: Urumi}
 type: weapongear
 description: "Flexible-bladed whip spiraling from grip; specialist's weapon demanding conditioning."
 tags: []
-data: {kind: weapon, icon: icon-sword, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-sword
+  category: Sword
+  weight: 2
+  value: 96
+  durability: 10
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: sword
-  weaponType: Sword
   system:
-    weightBase: 2
-    valueBase: 96
-    durabilityBase: 10
     heftBase: 9
     strikeModes:
       lash:

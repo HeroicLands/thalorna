@@ -5,8 +5,13 @@ type: trauma
 subType: fatigue
 description: "Sustained weariness from astral travel, paid on reembodiment."
 tags: []
-data: {kind: physcond, icon: sohl-none-icon-sleepy, templatePriority: 0, packFolder: fatigue}
-sohl: {kbcat: fatigue, system: {category: weariness, levelBase: 1, healingRateBase: 3}}
+data:
+  kind: physcond
+  icon: sohl-none-icon-sleepy
+  category: fatigue
+  templatePriority: 0
+  packFolder: fatigue
+sohl: {system: {category: weariness, levelBase: 1, healingRateBase: 3}}
 ---
 
 Astral Journeying fatigue is the weariness of travel in the spirit or astral realm — the deep drain produced by carrying consciousness through the spirit-realm and returning to flesh. The cost is paid at reembodiment, when the spirit reassembles itself in physical form; the longer or more arduous the journey, the heavier the toll. 0–20 fatigue per journey, depending on duration and intensity.

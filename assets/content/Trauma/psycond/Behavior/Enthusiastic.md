@@ -4,8 +4,13 @@ name: {full: Enthusiastic}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Enthusiasm is a lively, eager, energetic spirit toward tasks, ideas and new experiences. The enthusiastic person meets life with excitement and passion and often stirs and inspires those around them. Their energy carries a task forward and lifts the spirits of those working beside them, though unchecked enthusiasm can lead to rash decisions or a careless eye for important details.

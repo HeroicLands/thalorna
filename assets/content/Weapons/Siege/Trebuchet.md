@@ -4,15 +4,18 @@ name: {full: Trebuchet}
 type: weapongear
 description: "Counterweight stone-thrower; the heaviest engine there is, and the only one that breaks a curtain wall."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-stonesphere, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-stonesphere
+  category: Siege
+  weight: 12000
+  value: 5000
+  durability: 17
   craft: {skill: wood, secondary: []}
-  kbcat: siege
-  weaponType: Siege
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 12000
-    valueBase: 5000
-    durabilityBase: 17
     heftBase: 0
     strikeModes:
       - shortcode: shoot

@@ -4,16 +4,20 @@ name: {full: Velvet Tunic}
 type: armorgear
 description: "Soft plush velvet tunic; symbol of opulence for formal occasions."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Tunic
   detailMaterial: Velvet
+  material: Cloth
+  weight: 2.3
+  value: 160
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 2.3
-    valueBase: 160
-    durabilityBase: 10
     material: Cloth
     locations:
       flexible:

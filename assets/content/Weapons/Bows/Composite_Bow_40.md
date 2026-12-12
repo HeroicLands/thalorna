@@ -4,15 +4,18 @@ name: {full: Composite Bow 40}
 type: weapongear
 description: "Light forty-pound scout's composite; training bow or child's reach."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-pocketbow, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-pocketbow
+  category: Bow
+  weight: 2
+  value: 360
+  durability: 11
   craft: {skill: fltch, secondary: [wood, hide]}
-  kbcat: bow
-  weaponType: Bow
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 2
-    valueBase: 360
-    durabilityBase: 11
     heftBase: 11
     strikeModes:
       - shortcode: crush

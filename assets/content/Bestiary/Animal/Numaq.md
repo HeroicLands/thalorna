@@ -8,6 +8,7 @@ tags: [animal, image-needed]
 data:
   packFolder: animals
   icon: icon-person
+  category: animal
   templatePriority: null
   archetypes: []
   occupation: null
@@ -26,7 +27,6 @@ data:
     complexion: []
     extra_features: []
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d6+6
     end: 1d4+9

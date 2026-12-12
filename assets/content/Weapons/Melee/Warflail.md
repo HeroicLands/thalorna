@@ -4,15 +4,18 @@ name: {full: Warflail}
 type: weapongear
 description: "Spiked chain-joined heads bypassing guard; armor-defeating reach for professionals."
 tags: []
-data: {kind: weapon, icon: flail, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: flail
+  category: Flail
+  weight: 5
+  value: 60
+  durability: 11
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: flail
-  weaponType: Flail
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 5
-    valueBase: 60
-    durabilityBase: 11
     heftBase: 17
     strikeModes:
       - shortcode: crush

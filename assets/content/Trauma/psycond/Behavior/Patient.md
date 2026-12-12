@@ -4,8 +4,13 @@ name: {full: Patient}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A patient person stays calm and composed through delays, challenges and difficulties. They do not rush or grow easily frustrated, but let things unfold in their own time. They are willing to wait for the right moment and know that some tasks and aims take time. Patience makes for endurance and careful planning, though too much of it does harm when a person waits for perfect conditions even at a cost to their own interests or welfare.

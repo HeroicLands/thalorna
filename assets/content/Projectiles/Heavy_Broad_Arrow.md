@@ -8,17 +8,16 @@ tags: []
 data:
   kind: projectile
   icon: sohl-none-icon-broadheadarrow
+  weight: 0.125
+  value: 1.5
+  quality: 0
+  durability: 10
+  craft: {skill: fltch, secondary: [wood, mtlc]}
   templatePriority: 0
   packFolder: projectiles
 sohl:
-  craft: {skill: fltch, secondary: [wood, mtlc]}
   traits: {ARvalue: 4, bleed: true}
-  system:
-    weightBase: 0.125
-    valueBase: 1.5
-    qualityBase: 0
-    durabilityBase: 10
-    impactBase: {die: 12, modifier: -1, aspect: piercing}
+  system: {impactBase: {die: 12, modifier: -1, aspect: piercing}}
 ---
 
 A heavy-shafted war-arrow with a wide, barbed iron head forged with two or three sharpened flanges, the socket reinforced for the shock of a full draw. The broad head cuts a mortal wound in unarmoured flesh and hooks in bone, fouling a horse's gallop or dragging a footman down. Captains of line-archers keep sheaves for open-field engagements where armor is light and cavalry rides close.

@@ -8,14 +8,13 @@ tags: []
 data:
   kind: poisontoxin
   icon: sohl-none-icon-poisonbottle
+  category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins
   onsetDurationFormula: 300
   healingCheckDurationFormula: 3600
   resolutionDurationFormula: 4d6*3600
-sohl:
-  kbcat: poisontoxin
-  system: {levelBase: 1, healingRateBase: 3, contagionIndexBase: 3, transmission: vector}
+sohl: {system: {levelBase: 1, healingRateBase: 3, contagionIndexBase: 3, transmission: vector}}
 ---
 
 Toxins from marine animals contain potent protein toxins that cause severe pain, swelling, and tissue necrosis. Contact with venomous spines results in the injection of these proteins, leading to immediate and intense pain that can radiate and intensify, potentially lasting for hours to days. The toxins disrupt cell membranes and interfere with cellular metabolism, causing localized tissue damage and systemic symptoms like fever, muscle weakness, and cardiovascular distress. Severe cases may involve shock and death if the venom spreads rapidly through the bloodstream. The excruciating pain and possible tissue necrosis necessitate prompt and effective first aid measures, such as hot water immersion, to denature the toxins.

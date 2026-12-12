@@ -4,15 +4,18 @@ name: {full: Longbow 125}
 type: weapongear
 description: "Hundred-twenty-five pound warbow; recognized veteran archer's plate-piercer."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-pocketbow, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-pocketbow
+  category: Bow
+  weight: 3
+  value: 65
+  durability: 11
   craft: {skill: fltch, secondary: [wood, timb]}
-  kbcat: bow
-  weaponType: Bow
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 3
-    valueBase: 65
-    durabilityBase: 11
     heftBase: 13
     strikeModes:
       - shortcode: crush

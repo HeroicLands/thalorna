@@ -4,14 +4,17 @@ name: {full: Katar}
 type: weapongear
 description: "H-gripped forearm-blade for knuckle-punch; tavern brawler's forcing steel."
 tags: []
-data: {kind: weapon, icon: icon-broaddagger, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-broaddagger
+  category: Knife
+  weight: 1
+  value: 60
+  durability: 12
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: knife
-  weaponType: Knife
   system:
-    weightBase: 1
-    valueBase: 60
-    durabilityBase: 12
     heftBase: 6
     strikeModes:
       impale:

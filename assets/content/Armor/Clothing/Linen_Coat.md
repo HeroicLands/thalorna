@@ -4,16 +4,20 @@ name: {full: Linen Coat}
 type: armorgear
 description: "Light breathable torso covering for warmer weather comfort."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Coat
   detailMaterial: Linen
+  material: Cloth
+  weight: 0.8
+  value: 35
+  durability: 5
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 0.8
-    valueBase: 35
-    durabilityBase: 5
     material: Cloth
     locations:
       flexible:

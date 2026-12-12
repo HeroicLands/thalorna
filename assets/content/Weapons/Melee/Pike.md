@@ -4,15 +4,18 @@ name: {full: Pike}
 type: weapongear
 description: "Nine-foot slender thrusting spear; pike-rank cavalry-breaking wall."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-spears, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-spears
+  category: Polearm
+  weight: 10
+  value: 100
+  durability: 12
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: polearm
-  weaponType: Polearm
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 10
-    valueBase: 100
-    durabilityBase: 12
     heftBase: 19
     strikeModes:
       - shortcode: impale

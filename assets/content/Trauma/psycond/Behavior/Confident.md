@@ -4,8 +4,13 @@ name: {full: Confident}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Confidence is a person's belief in their own abilities, decisions and judgment. The confident person trusts themselves and what they can do, and takes on challenges with assurance and composure. Confidence carries them well through hard moments and keeps their sense of their own worth strong. Overconfidence, though, leads to rash decisions or an inflated idea of what one can do, and so to mistakes and strained friendships.

@@ -5,8 +5,13 @@ type: trauma
 subType: fatigue
 description: "Acute windedness from heavy physical labor — digging, lifting, hauling loads."
 tags: []
-data: {kind: physcond, icon: sohl-none-icon-sleepy, templatePriority: 0, packFolder: fatigue}
-sohl: {kbcat: fatigue, system: {category: windedness, levelBase: 1, healingRateBase: 5}}
+data:
+  kind: physcond
+  icon: sohl-none-icon-sleepy
+  category: fatigue
+  templatePriority: 0
+  packFolder: fatigue
+sohl: {system: {category: windedness, levelBase: 1, healingRateBase: 5}}
 ---
 
 Hauling fatigue accrues from sustained heavy physical labor — digging trenches, hoisting stones, mucking out stables, breaking ground for a road, lifting and stacking heavy goods. Where climbing taxes the chest and arms, hauling taxes the back, legs, and core. Both deplete the same windedness pool, but the muscle groups involved recover at different rates. PF accrues per five minutes of active labor.

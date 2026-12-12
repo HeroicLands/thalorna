@@ -4,15 +4,18 @@ name: {full: Spear}
 type: weapongear
 description: "Sharpened point on wood; universal polearm for thrust and formation."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-spears, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-spears
+  category: Polearm
+  weight: 4
+  value: 60
+  durability: 11
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: polearm
-  weaponType: Polearm
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 4
-    valueBase: 60
-    durabilityBase: 11
     heftBase: 13
     strikeModes:
       - shortcode: impale

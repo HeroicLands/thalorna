@@ -8,14 +8,13 @@ tags: []
 data:
   kind: poisontoxin
   icon: sohl-none-icon-poisonbottle
+  category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins
   onsetDurationFormula: 900
   healingCheckDurationFormula: 3600
   resolutionDurationFormula: 1d6*3600
-sohl:
-  kbcat: poisontoxin
-  system: {levelBase: 1, healingRateBase: 3, contagionIndexBase: 3, transmission: vector}
+sohl: {system: {levelBase: 1, healingRateBase: 3, contagionIndexBase: 3, transmission: vector}}
 ---
 
 Aconite contains highly potent alkaloids such as aconitine, which are used both for poisoning and applied to arrow tips as a weapon. Aconite can cause severe cardiac and neurological disturbances.

@@ -4,16 +4,20 @@ name: {full: Canvas Surcoat}
 type: armorgear
 description: "Hard-wearing canvas surcoat worn over gear on the march."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Surcoat
   detailMaterial: Canvas
+  material: Cloth
+  weight: 3.4
+  value: 49
+  durability: 11
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 3.4
-    valueBase: 49
-    durabilityBase: 11
     material: Cloth
     locations:
       flexible:

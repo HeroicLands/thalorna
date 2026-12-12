@@ -20,7 +20,7 @@ SELECT address.slug                   AS _ref,
        description                    AS "Description"
 FROM notes
 WHERE type = 'being'
-  AND sohl.kbcat = 'animal'
+  AND data.category = 'animal'
 ```
 
 ## Constructs
@@ -56,7 +56,7 @@ SELECT address.slug                   AS _ref,
        description                    AS "Description"
 FROM notes
 WHERE type = 'being'
-  AND sohl.kbcat = 'folk'
+  AND data.category = 'folk'
 ```
 
 ## Undead
@@ -76,7 +76,7 @@ SELECT address.slug                   AS _ref,
        description                    AS "Description"
 FROM notes
 WHERE type = 'being'
-  AND sohl.kbcat = 'mythic'
+  AND data.category = 'mythic'
 ```
 
 ## Spirit Creatures {#spirit}
@@ -92,5 +92,5 @@ SELECT address.slug                   AS _ref,
        description                    AS "Description"
 FROM notes
 WHERE type = 'being'
-  AND sohl.kbcat = 'spirit'
+  AND data.category = 'spirit'
 ```

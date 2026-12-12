@@ -4,11 +4,18 @@ name: {full: "Beer, Pint"}
 type: miscgear
 description: "Weak cheap small-beer; laborer's drink; safe, ever-present in garrisons."
 tags: [spirits]
-data: {kind: miscgear, icon: sohl-none-icon-beerstein, templatePriority: 0, packFolder: spirits}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-beerstein
+  category: spirits
+  weight: 1
+  value: 0.5
+  quality: 0
+  durability: 0
   craft: {skill: brew, secondary: []}
-  kbcat: spirits
-  system: {weightBase: 1, valueBase: 0.5, qualityBase: 0, durabilityBase: 0}
+  templatePriority: 0
+  packFolder: spirits
+sohl: {}
 ---
 
 A pint of small-beer in a wooden cup or earthenware bowl. Thin and tangy, it is the laborer's drink—cheap, safe, and ever-present in garrison kitchens and public wells. Served warm or cold, it carries no prestige but much practicality.

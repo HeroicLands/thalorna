@@ -4,11 +4,18 @@ name: {full: Traveler's Pledge-Cord, en: [Pavanajitras Cord]}
 type: miscgear
 description: "A cord knotted at every shrine and threshold on a journey; the Pavanajitras' own devotion, worn by every pilgrim who takes the road."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: religious}
-sohl:
-  kbcat: religious
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: religious
+  weight: 0.05
+  value: 2
+  quality: 0
+  durability: 5
   craft: {skill: txtl, secondary: []}
-  system: {weightBase: 0.05, valueBase: 2, qualityBase: 0, durabilityBase: 5}
+  templatePriority: null
+  packFolder: religious
+sohl: {}
 ---
 
 A plain cord, unremarkable until it is read: a knot for every shrine passed, every pass crossed and every promise made on the strength of the road holding fair. It is [[affiliation-pavanajitras|Pavanajitras]]'s own observance rather than a temple's manufacture, tied by the traveler and not sold blessed, and a shrine priest of the [[affiliation-passshrineushtakas|Pass-Shrine Ushtakas]] will glance at one before granting the summit blessing without ever touching it.

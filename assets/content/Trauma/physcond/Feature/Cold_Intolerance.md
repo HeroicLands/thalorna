@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physfeature
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physfeature, system: {category: trait}}
+sohl: {system: {category: trait}}
 ---
 
 Cold intolerance is an unusual sensitivity to cold. Everyone feels the chill of a winter day; a person with cold intolerance suffers far more from it and may be unable to bear even a mild cold. It shapes their daily life, and they take extra care to keep out of the cold and away from gatherings held in it. It does not kill, but as it worsens it wears hard on body and spirit.

@@ -4,15 +4,18 @@ name: {full: Composite Crossbow 200}
 type: weapongear
 description: "Two-hundred pound horn-and-sinew crossbow; siege crew wall-assault weapon."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-crossbow, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-crossbow
+  category: Crossbow
+  weight: 7
+  value: 145
+  durability: 11
   craft: {skill: fltch, secondary: [wood, timb]}
-  kbcat: crossbow
-  weaponType: Crossbow
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 7
-    valueBase: 145
-    durabilityBase: 11
     heftBase: 0
     strikeModes:
       - shortcode: ranged

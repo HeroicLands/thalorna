@@ -4,17 +4,18 @@ name: {full: Whip}
 type: weapongear
 description: "Leather lash reaching beyond guard; reaches, entangles, intimidates and wounds."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-whip, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-whip
+  category: Whip
+  weight: 2
+  value: 12
+  durability: 9
+  craft: {skill: hide, secondary: [], cost: 4, time: 25}
+  templatePriority: 0
+  packFolder: weapons
 sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: whip
-  weaponType: Flail
   system:
-    craftCost: 4
-    craftTime: 25
-    weightBase: 2
-    valueBase: 12
-    durabilityBase: 9
     heftBase: 9
     strikeModes:
       - shortcode: lash

@@ -4,11 +4,18 @@ name: {full: Fine Talc}
 type: miscgear
 description: "Fine mineral powder; dries sweat, prevents chafing, dusts wounds, and gives grip to the climber's or wrestler's hands."
 tags: [expedition]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  weight: 0.0625
+  value: 10
+  quality: 0
+  durability: 0
   craft: {skill: mnrl, secondary: []}
-  kbcat: expedition
-  system: {weightBase: 0.0625, valueBase: 10, qualityBase: 0, durabilityBase: 0}
+  templatePriority: 0
+  packFolder: expedition
+sohl: {}
 ---
 
 A fine mineral powder, soft and absorbent, ground from talc stone quarried in mountain seams. Travelers and soldiers keep a pouch for drying sweat, preventing chafing, and tending minor skin complaints; physicians use it to dust wounds and reduce weeping.

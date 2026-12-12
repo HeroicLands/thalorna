@@ -4,8 +4,13 @@ name: {full: Energetic}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 An energetic person has a great natural store of vigor of body and mind. They are active, eager and driven, and bring that drive to their work and their dealings with others. Their energy lets them keep many things going at once without tiring easily. Too much energy, though, leads to rashness, a wandering mind, or taking on more than they can manage, until they are overwhelmed or burned out.

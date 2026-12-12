@@ -4,14 +4,17 @@ name: {full: Rhinoceros-Hide Shield}
 type: weapongear
 description: "Warrior-caste heraldic shield of cured rhinoceros hide; lighter than metal and nearly proof against sword cuts."
 tags: []
-data: {kind: weapon, icon: icon-roundshield, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-roundshield
+  category: Shield
+  weight: 3.5
+  value: 210
+  durability: 14
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: shield
-  weaponType: Shield
   system:
-    weightBase: 3.5
-    valueBase: 210
-    durabilityBase: 14
     heftBase: 9
     strikeModes:
       bash:

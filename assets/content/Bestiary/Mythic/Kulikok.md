@@ -8,6 +8,7 @@ tags: [mythic, image-needed]
 data:
   packFolder: mythic
   icon: sohl-none-icon-scorpiontail
+  category: mythic
   templatePriority: null
   archetypes: []
   occupation: null
@@ -26,7 +27,6 @@ data:
     complexion: []
     extra_features: []
 sohl:
-  kbcat: mythic
   attrRollFormula:
     str: 1d6+14
     end: 1d6+14

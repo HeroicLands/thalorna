@@ -4,15 +4,18 @@ name: {full: Composite Bow 100}
 type: weapongear
 description: "Horn-and-sinew composite at one-hundred pound draw; cavalry archer standard."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-pocketbow, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-pocketbow
+  category: Bow
+  weight: 3
+  value: 540
+  durability: 12
   craft: {skill: fltch, secondary: [wood, hide]}
-  kbcat: bow
-  weaponType: Bow
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 3
-    valueBase: 540
-    durabilityBase: 12
     heftBase: 12
     strikeModes:
       - shortcode: crush

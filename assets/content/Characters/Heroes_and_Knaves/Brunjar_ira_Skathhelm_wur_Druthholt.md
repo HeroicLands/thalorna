@@ -7,6 +7,7 @@ description: "The youngest of the Blackpine Wolves, a freckle-faced Varokh looko
 tags: [blackpine-wolves, brigand, vrystwald, underworld]
 data:
   icon: icon-person
+  category: npc
   templatePriority: null
   archetypes: [skirmisher]
   occupation: Brigand
@@ -38,7 +39,6 @@ data:
     - {key: sston, model: projectilegear-sston, kind: projectile, system: {quantity: 2}}
     - {key: ard, model: miscgear-ard, kind: miscgear, system: {quantity: 2}}
 sohl:
-  kbcat: npc
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}
     - {model: sohl-sohl-attribute-end, system: {scoreBase: 10}}

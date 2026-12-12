@@ -4,15 +4,18 @@ name: {full: Throwing Axe}
 type: weapongear
 description: "Balanced head tumbling end-over-end to break skirmish formation."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-battleaxe, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-battleaxe
+  category: Axe
+  weight: 2
+  value: 50
+  durability: 10
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: axe
-  weaponType: Axe
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 2
-    valueBase: 50
-    durabilityBase: 10
     heftBase: 10
     strikeModes:
       - shortcode: cut

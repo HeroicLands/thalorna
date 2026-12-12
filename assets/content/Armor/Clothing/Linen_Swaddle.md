@@ -4,16 +4,20 @@ name: {full: Linen Swaddle}
 type: armorgear
 description: "Light breathable infant wrapping perfect for warm climates."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
   armorType: Swaddle
   detailMaterial: Linen
+  material: Cloth
+  weight: 0.3
+  value: 10
+  durability: 5
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 0.3
-    valueBase: 10
-    durabilityBase: 5
     material: Cloth
     locations: {flexible: [lcalfloc, rcalfloc, lfootloc, rfootloc], rigid: []}
     protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}

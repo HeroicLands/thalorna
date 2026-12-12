@@ -4,10 +4,17 @@ name: {full: "Sack, waxed canvas, sm"}
 type: containergear
 description: "Small waxed canvas sack; keeps the wet out."
 tags: []
-data: {kind: container, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: containers}
-sohl:
+data:
+  kind: container
+  icon: sohl-none-icon-swapbag
+  weight: 0.4
+  value: 1
+  quality: 0
+  durability: 3
   craft: {skill: txtl, secondary: []}
-  system: {weightBase: 0.4, valueBase: 1, qualityBase: 0, durabilityBase: 3, maxCapacityBase: 10}
+  templatePriority: 0
+  packFolder: containers
+sohl: {system: {maxCapacityBase: 10}}
 ---
 
 A small drawstring sack of wax-proofed canvas. It keeps rain off flour or salt on a day's journey, which plain canvas will not, and costs about twice as much for the privilege.

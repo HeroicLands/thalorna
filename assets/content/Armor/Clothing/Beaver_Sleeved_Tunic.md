@@ -4,16 +4,20 @@ name: {full: Beaver Sleeved Tunic}
 type: armorgear
 description: "Beaver fur tunic providing warmth and elegance for northern climates."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Sleeved Tunic
   detailMaterial: Beaver
+  material: Leather
+  weight: 6.1
+  value: 600
+  durability: 9
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 6.1
-    valueBase: 600
-    durabilityBase: 9
     material: Leather
     locations:
       flexible:

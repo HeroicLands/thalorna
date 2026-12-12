@@ -25,5 +25,5 @@ SELECT address.slug                   AS _ref,
        description                    AS "Description"
 FROM notes
 WHERE type = 'being'
-  AND sohl.kbcat = 'elemental'
+  AND data.category = 'elemental'
 ```

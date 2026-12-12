@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "A stocky, powerful equine ancestor of domestic breeds, roaming the open steppe in bands with heavy bone and tireless endurance."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-horsehead, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-horsehead, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d6+23
     end: 1d6+7

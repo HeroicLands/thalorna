@@ -4,16 +4,20 @@ name: {full: Quilted Longshirt}
 type: armorgear
 description: "Long stitched tunic; warmth and light padding for cold seasons."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: quilted
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Longshirt
   detailMaterial: Quilted
+  material: Quilted
+  weight: 7.7
+  value: 175
+  durability: 11
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 7.7
-    valueBase: 175
-    durabilityBase: 11
     material: Quilted
     locations:
       flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc, plvisloc]

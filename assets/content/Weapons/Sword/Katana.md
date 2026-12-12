@@ -4,14 +4,17 @@ name: {full: Katana}
 type: weapongear
 description: "Folded-layer curved single-edged blade; officer's status and discipline."
 tags: []
-data: {kind: weapon, icon: icon-sword, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-sword
+  category: Sword
+  weight: 3
+  value: 240
+  durability: 13
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: sword
-  weaponType: Sword
   system:
-    weightBase: 3
-    valueBase: 240
-    durabilityBase: 13
     heftBase: 12
     strikeModes:
       cut:

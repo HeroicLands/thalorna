@@ -4,16 +4,20 @@ name: {full: Beaver Vest}
 type: armorgear
 description: "Beaver fur vest combining comfort and status for the elite wearer."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-leathervest, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-leathervest
   armorType: Vest
   detailMaterial: Beaver
+  material: Leather
+  weight: 2.9
+  value: 290
+  durability: 9
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 2.9
-    valueBase: 290
-    durabilityBase: 9
     material: Leather
     locations: {flexible: [thrxloc, abdmnloc], rigid: []}
     protectionBase: {blunt: 1, edged: 1, piercing: 1, fire: 1}

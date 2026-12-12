@@ -4,15 +4,18 @@ name: {full: Ball & Chain Flail}
 type: weapongear
 description: "Chain-slung metal sphere slides past shields; heavy cavalry's armor-breaker."
 tags: []
-data: {kind: weapon, icon: flail, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: flail
+  category: Flail
+  weight: 4
+  value: 75
+  durability: 12
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: flail
-  weaponType: Flail
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 4
-    valueBase: 75
-    durabilityBase: 12
     heftBase: 14
     strikeModes:
       - shortcode: crush

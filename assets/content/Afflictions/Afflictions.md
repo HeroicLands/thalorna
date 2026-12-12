@@ -47,7 +47,7 @@ SELECT address.slug AS _ref,
        description  AS "Description"
 FROM notes
 WHERE type = 'trauma'
-  AND sohl.kbcat = 'physprivations'
+  AND data.category = 'physprivations'
 ORDER BY name.full COLLATE NOCASE
 ```
 

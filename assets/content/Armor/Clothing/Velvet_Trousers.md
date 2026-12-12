@@ -4,16 +4,20 @@ name: {full: Velvet Trousers}
 type: armorgear
 description: "Soft plush velvet trousers; luxurious garment for high-status formal events."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
   armorType: Trousers
   detailMaterial: Velvet
+  material: Cloth
+  weight: 2
+  value: 140
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 2
-    valueBase: 140
-    durabilityBase: 10
     material: Cloth
     locations:
       flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]

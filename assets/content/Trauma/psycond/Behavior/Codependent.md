@@ -4,8 +4,13 @@ name: {full: Codependent}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: impulse}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: impulse}}
 ---
 
 Codependency is leaning too heavily, in heart and spirit, on another person, usually one who needs care because of sickness, a craving such as drink, or infirmity. The codependent person puts the other's needs and welfare before their own, and the bond between them turns unhealthy and one-sided. Caring for others is natural and good, but codependency grows into neglect of oneself and into shielding the other person from the results of what they do.

@@ -4,14 +4,17 @@ name: {full: Wakizashi}
 type: weapongear
 description: "Short curved single-edged blade; secondary steel marking standing and privilege."
 tags: []
-data: {kind: weapon, icon: icon-sword, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-sword
+  category: Sword
+  weight: 1.5
+  value: 120
+  durability: 13
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: sword
-  weaponType: Sword
   system:
-    weightBase: 1.5
-    valueBase: 120
-    durabilityBase: 13
     heftBase: 7
     strikeModes:
       cut:

@@ -4,8 +4,13 @@ name: {full: Alfarphobia}
 type: trauma
 subType: fear
 tags: []
-data: {kind: fear, icon: sohl-none-icon-dread, templatePriority: 0, packFolder: phobias}
-sohl: {kbcat: phobias, system: {category: none, levelBase: 0}}
+data:
+  kind: fear
+  icon: sohl-none-icon-dread
+  category: phobias
+  templatePriority: 0
+  packFolder: phobias
+sohl: {system: {category: none, levelBase: 0}}
 ---
 
 Alfarphobia is a deep, unreasoning fear of elves, above all the elves of tale and legend. Many people are awed by the elves' beauty, long lives and magic; a person with alfarphobia is gripped by dread at the thought of them, let alone their presence. Whether or not elves truly walk nearby, the fear rises whenever they are named in a story, shown in a carving or painting, or imagined in the deep woods and old places that folk tales give them.

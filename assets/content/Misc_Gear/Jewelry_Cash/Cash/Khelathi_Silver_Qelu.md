@@ -4,11 +4,18 @@ name: {full: Khelathi Silver Qelu, en: [Silver Qelu, Silver Qezelet]}
 type: miscgear
 description: "Temple-attested silver weight-piece of one qelu; the wage and market denomination."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: 0, packFolder: regkhposs}
-sohl:
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: cash
+  weight: 0.005
+  value: 2
+  quality: 0
+  durability: 3
   craft: {skill: mtlc, secondary: []}
-  kbcat: cash
-  system: {weightBase: 0.005, valueBase: 2, qualityBase: 0, durabilityBase: 3}
+  templatePriority: 0
+  packFolder: regkhposs
+sohl: {}
 ---
 
 A silver piece at one qelu. This is the denomination wages are reckoned in and the one a working household sees most often in a good week—a day's skilled labor, a day's travel rations, a night at a common inn.

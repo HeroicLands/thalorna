@@ -4,16 +4,20 @@ name: {full: Russet Leggings}
 type: armorgear
 description: "Reddish-brown wool leg-covers; warmth for the lower body."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
   armorType: Leggings
   detailMaterial: Russet
+  material: Cloth
+  weight: 0.9
+  value: 45
+  durability: 7
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 0.9
-    valueBase: 45
-    durabilityBase: 7
     material: Cloth
     locations:
       flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc, lfootloc, rfootloc]

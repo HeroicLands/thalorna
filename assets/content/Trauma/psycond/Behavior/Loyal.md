@@ -4,8 +4,13 @@ name: {full: Loyal}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Loyal refers to an individual's steadfast commitment and dedication to a person, cause, or group. A loyal person is reliable, supportive, and often willing to make sacrifices to uphold their bonds and obligations. They stand by those they care about through both good and difficult times. Loyalty is highly valued and earns trust, but excessive loyalty can sometimes lead to self-sacrifice, the enabling of harmful behavior, or an unwillingness to recognize when loyalty is no longer deserved.

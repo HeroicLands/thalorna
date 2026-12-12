@@ -4,11 +4,18 @@ name: {full: "Wheel"}
 type: miscgear
 description: "Spoked and iron-tyred cart wheel; a specialist's work."
 tags: [tack]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: tack}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: tack
+  weight: 20
+  value: 18
+  quality: 0
+  durability: 6
   craft: {skill: wood, secondary: []}
-  kbcat: tack
-  system: {weightBase: 20, valueBase: 18, qualityBase: 0, durabilityBase: 6}
+  templatePriority: 0
+  packFolder: tack
+sohl: {}
 ---
 
 A spoked wheel of three woods — elm for the hub that will not split, oak for the spokes, ash for the felloes of the rim — bound with an iron tyre shrunk on hot so that it grips as it cools. Wheelwrighting is its own trade for good reason: a wheel is dished slightly so that it braces against the load's sway, and getting that dish right is the difference between a wheel that lasts years and one that collapses on the first rutted mile.

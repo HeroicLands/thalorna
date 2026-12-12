@@ -4,14 +4,17 @@ name: {full: Knuckledusters}
 type: weapongear
 description: "Iron rings weighted-knuckle; tavern brawl and street ambush stealth."
 tags: []
-data: {kind: weapon, icon: icon-knuckledusters, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-knuckledusters
+  category: Club
+  weight: 0.5
+  value: 30
+  durability: 10
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: club
-  weaponType: Club
   system:
-    weightBase: 0.5
-    valueBase: 30
-    durabilityBase: 10
     heftBase: 8
     strikeModes:
       crush:

@@ -4,14 +4,17 @@ name: {full: Boomerang}
 type: weapongear
 description: "Curved throwing-stick breaks fleeing game; war-variant non-returning."
 tags: []
-data: {kind: weapon, icon: icon-boomerang, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-boomerang
+  category: Thrown
+  weight: 1
+  value: 15
+  durability: 11
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: thrown
-  weaponType: Club
   system:
-    weightBase: 1
-    valueBase: 15
-    durabilityBase: 11
     heftBase: 8
     strikeModes:
       crush:

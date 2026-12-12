@@ -4,8 +4,13 @@ name: {full: Anxiety}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psypsychosis, system: {category: impulse}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psypsychosis
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: impulse}}
 ---
 
 Anxiety is worry, fear or nervousness out of all measure, enough to shape a person's days. The anxious person is always on edge, braced for a threat or a strain even when there is little or no real danger. Anxiety shows in mind and body alike, from a mild unease to overwhelming panic.

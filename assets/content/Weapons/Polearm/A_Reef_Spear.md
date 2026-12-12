@@ -4,14 +4,17 @@ name: {full: A Reef Spear}
 type: weapongear
 description: "A barbed hardwood spear tipped with worked shell, the common weapon of the island's reef villages and a fishing tool first."
 tags: [kalihara]
-data: {kind: weapon, icon: icon-polearm, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-polearm
+  category: Polearm
+  weight: 2
+  value: 4
+  durability: 8
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: polearm
-  weaponType: Polearm
   system:
-    weightBase: 2
-    valueBase: 4
-    durabilityBase: 8
     heftBase: 10
     strikeModes:
       impale:

@@ -4,11 +4,18 @@ name: {full: "Brooch, ivory"}
 type: miscgear
 description: "A pin and catch worked into a plate, worn to fasten a cloak at the shoulder, in carved ivory."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-gempendant, templatePriority: 0, packFolder: jewelry}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-gempendant
+  category: jewelry
+  weight: 0.05
+  value: 19
+  quality: 0
+  durability: 3
   craft: {skill: jewl, secondary: []}
-  kbcat: jewelry
-  system: {weightBase: 0.05, valueBase: 19, qualityBase: 0, durabilityBase: 3}
+  templatePriority: 0
+  packFolder: jewelry
+sohl: {}
 ---
 
 A pin and catch worked into a plate, worn to fasten a cloak at the shoulder. This one is carved ivory — the tooth of beasts from far off, not the horn of any beast bred at home — 0.8 ounces of it, and reckons 1 day at the bench.

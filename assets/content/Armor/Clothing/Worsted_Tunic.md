@@ -4,16 +4,20 @@ name: {full: Worsted Tunic}
 type: armorgear
 description: "Tightly-spun wool tunic; durable, practical garment for activities."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Tunic
   detailMaterial: Worsted
+  material: Cloth
+  weight: 1.8
+  value: 110
+  durability: 9
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 1.8
-    valueBase: 110
-    durabilityBase: 9
     material: Cloth
     locations:
       flexible:

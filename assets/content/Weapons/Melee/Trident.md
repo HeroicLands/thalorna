@@ -4,15 +4,18 @@ name: {full: Trident}
 type: weapongear
 description: "Three-pronged fork binding and piercing; favored by pit-fighters."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-trident, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-trident
+  category: Polearm
+  weight: 6
+  value: 75
+  durability: 12
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: polearm
-  weaponType: Polearm
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 6
-    valueBase: 75
-    durabilityBase: 12
     heftBase: 14
     strikeModes:
       - shortcode: impale

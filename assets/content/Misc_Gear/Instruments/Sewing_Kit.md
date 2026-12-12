@@ -4,11 +4,18 @@ name: {full: Sewing Kit}
 type: miscgear
 description: "Small cloth roll with bone and iron needles, linen and silk thread, thimble, shears, awl, beeswax; seamstresses mend and sew."
 tags: [instruments]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: instruments}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: instruments
+  weight: 0.5
+  value: 22
+  quality: 0
+  durability: 2
   craft: {skill: mtlc, secondary: []}
-  kbcat: instruments
-  system: {weightBase: 0.5, valueBase: 22, qualityBase: 0, durabilityBase: 2}
+  templatePriority: 0
+  packFolder: instruments
+sohl: {}
 ---
 
 A small cloth roll or wooden box holding a seamstress's working tools: a packet of bone and iron needles of varying sizes, from fine enough to pierce linen to robust enough for leather and sail-cloth, spools of linen thread in plain and dyed colors, a twist of silk for fine work, a brass thimble, a pair of small scissors or bronze shears, a stitching awl for leather and canvas, a cake of beeswax for dressing thread, and a pincushion stuffed with wool to keep needles close to hand. Seamstresses, tailors, sail-menders, armorers, and campaign followers keep such kits at hand for mending clothing, stitching wounds in canvas and leather, and repairing torn gear on the march.

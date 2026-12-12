@@ -4,16 +4,20 @@ name: {full: Linen Sleeved Tunic}
 type: armorgear
 description: "Light breathable sleeved garment perfect for warm weather activities."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Sleeved Tunic
   detailMaterial: Linen
+  material: Cloth
+  weight: 0.6
+  value: 25
+  durability: 5
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 0.6
-    valueBase: 25
-    durabilityBase: 5
     material: Cloth
     locations:
       flexible:

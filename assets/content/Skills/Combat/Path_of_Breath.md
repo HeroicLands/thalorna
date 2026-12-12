@@ -7,11 +7,11 @@ description: "The Vilérian sword discipline that unites physical technique with
 tags: [vylaria, sword]
 data:
   icon: sohl-none-icon-crossedswords
+  category: combat
   templatePriority: null
   parentSkill: sohl-note-skill-melee
   packFolder: combatskills
 sohl:
-  kbcat: combat
   system:
     skillBaseFormula: "@dex, @wil"
     improveFlag: false

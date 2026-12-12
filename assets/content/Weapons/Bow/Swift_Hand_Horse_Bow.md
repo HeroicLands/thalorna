@@ -4,14 +4,17 @@ name: {full: Swift Hand Horse-Bow}
 type: weapongear
 description: "Short recurved composite bow of the Swift Hand academy, drawn and loosed from horseback."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-longbow, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-longbow
+  category: Bow
+  weight: 2
+  value: 390
+  durability: 11
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: bow
-  weaponType: Bow
   system:
-    weightBase: 2
-    valueBase: 390
-    durabilityBase: 11
     heftBase: 10
     strikeModes:
       crush:

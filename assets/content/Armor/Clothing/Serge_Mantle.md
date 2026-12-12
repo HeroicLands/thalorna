@@ -4,16 +4,20 @@ name: {full: Serge Mantle}
 type: armorgear
 description: "Durable twilled serge mantle; versatile protective outer garment."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cape, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-cape
   armorType: Mantle
   detailMaterial: Serge
+  material: Cloth
+  weight: 0.6
+  value: 13
+  durability: 7
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 0.6
-    valueBase: 13
-    durabilityBase: 7
     material: Cloth
     locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc], rigid: []}
     protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}

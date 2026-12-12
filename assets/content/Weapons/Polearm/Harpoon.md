@@ -4,14 +4,17 @@ name: {full: Harpoon}
 type: weapongear
 description: "Toggling-headed hunting spear on a line; the sea hunter's tool and, in the far north, a weapon of war."
 tags: []
-data: {kind: weapon, icon: icon-polearm, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-polearm
+  category: Polearm
+  weight: 2.5
+  value: 25
+  durability: 8
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: polearm
-  weaponType: Polearm
   system:
-    weightBase: 2.5
-    valueBase: 25
-    durabilityBase: 8
     heftBase: 9
     strikeModes:
       impale:

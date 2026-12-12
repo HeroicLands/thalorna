@@ -4,11 +4,18 @@ name: {full: "Book, Travelling"}
 type: miscgear
 description: "Wooden-bound parchment workbook; scribes, sages, herbalists carry afield."
 tags: [scribe]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: scribe}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: scribe
+  weight: 4
+  value: 80
+  quality: 0
+  durability: 4
   craft: {skill: hide, secondary: []}
-  kbcat: scribe
-  system: {weightBase: 4, valueBase: 80, qualityBase: 0, durabilityBase: 4}
+  templatePriority: 0
+  packFolder: scribe
+sohl: {}
 ---
 
 A medium-sized workbook, roughly eight inches by ten, bound between thin oak boards faced in tanned leather and closed with a single bronze clasp. Some thirty sheets of parchment are sewn into signatures within, enough for months of field notes, rough sketches, specimen pressings, ledger entries, or draft correspondence. Scribes, sages, herbalists, physicians, and merchants all carry its like—a workaday book meant for the road, the hedge, and the counting-stall rather than the library shelf.

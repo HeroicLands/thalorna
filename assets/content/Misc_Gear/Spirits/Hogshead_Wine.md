@@ -4,11 +4,18 @@ name: {full: Hogshead Wine}
 type: miscgear
 description: "Common wine in large cask; merchant households, feeds season of feasts."
 tags: [spirits]
-data: {kind: miscgear, icon: sohl-none-icon-winebottle, templatePriority: 0, packFolder: spirits}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-winebottle
+  category: spirits
+  weight: 500
+  value: 1200
+  quality: 0
+  durability: 0
   craft: {skill: brew, secondary: []}
-  kbcat: spirits
-  system: {weightBase: 500, valueBase: 1200, qualityBase: 0, durabilityBase: 0}
+  templatePriority: 0
+  packFolder: spirits
+sohl: {}
 ---
 
 A hogshead of common wine in a large cooperage. Affordable to prosperous merchants and minor lords who maintain a cellar, it is racked for months or a year, drawing slow with long suppers and feasts. A hogshead feeds a household or tavern through a season.

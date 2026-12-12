@@ -4,14 +4,17 @@ name: {full: Trishula}
 type: weapongear
 description: "Sacred three-pronged polearm symbolizing cosmic order and battlefield virtue."
 tags: []
-data: {kind: weapon, icon: icon-polearm, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-polearm
+  category: Polearm
+  weight: 5
+  value: 108
+  durability: 12
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: polearm
-  weaponType: Polearm
   system:
-    weightBase: 5
-    valueBase: 108
-    durabilityBase: 12
     heftBase: 14
     strikeModes:
       impale:

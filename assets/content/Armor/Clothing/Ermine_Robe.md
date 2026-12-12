@@ -4,16 +4,20 @@ name: {full: Ermine Robe}
 type: armorgear
 description: "Full-length ermine robe; ceremonial dress of the highest rank."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-robe, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-robe
   armorType: Robe
   detailMaterial: Ermine
+  material: Leather
+  weight: 7.5
+  value: 1896
+  durability: 7
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 7.5
-    valueBase: 1896
-    durabilityBase: 7
     material: Leather
     locations:
       flexible:

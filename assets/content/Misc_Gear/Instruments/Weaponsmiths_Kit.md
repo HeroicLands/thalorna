@@ -4,11 +4,18 @@ name: {full: Weaponsmith's Kit}
 type: miscgear
 description: "Oiled leather roll with files, polishing stones, peening hammer, hilt drifts, grip wrap; weapon finishing and maintenance."
 tags: [instruments]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: instruments}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: instruments
+  weight: 12
+  value: 120
+  quality: 0
+  durability: 8
   craft: {skill: mtlc, secondary: []}
-  kbcat: instruments
-  system: {weightBase: 12, valueBase: 120, qualityBase: 0, durabilityBase: 8}
+  templatePriority: 0
+  packFolder: instruments
+sohl: {}
 ---
 
 An oiled leather roll holding a weaponsmith's finishing tools: needle and bastard files in graded cuts, polishing stones from coarse sandstone to fine slate, a peening hammer and rivet set for refitting pommels and tang pins, hilt drifts, a small draw-knife for dressing grips, lengths of cord and tanned leather for wrapping, tempering gauges, and stoppered flasks of linseed oil and beeswax. Unlike the blacksmith's kit, the weaponsmith's trade begins where the forge leaves off — the stock is already sword, spearhead, or axehead when it reaches these tools, and the work is in edge, balance, fit, and finish. A master's roll is quiet proof of decades at the bench; a journeyman's is half-built and growing with each commission.

@@ -4,15 +4,18 @@ name: {full: Tower Shield}
 type: weapongear
 description: "Man-tall standing shield providing total cover against arrow storms."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-shieldbdg, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-shieldbdg
+  category: Shield
+  weight: 8
+  value: 100
+  durability: 11
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: shield
-  weaponType: Shield
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 8
-    valueBase: 100
-    durabilityBase: 11
     heftBase: 12
     strikeModes:
       - shortcode: bash

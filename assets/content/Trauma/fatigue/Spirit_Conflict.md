@@ -5,8 +5,13 @@ type: trauma
 subType: fatigue
 description: "Acute windedness from spiritual struggle against a contesting entity."
 tags: []
-data: {kind: physcond, icon: sohl-none-icon-sleepy, templatePriority: 0, packFolder: fatigue}
-sohl: {kbcat: fatigue, system: {category: windedness, levelBase: 1, healingRateBase: 5}}
+data:
+  kind: physcond
+  icon: sohl-none-icon-sleepy
+  category: fatigue
+  templatePriority: 0
+  packFolder: fatigue
+sohl: {system: {category: windedness, levelBase: 1, healingRateBase: 5}}
 ---
 
 Spirit conflict fatigue is the windedness produced by spiritual struggle — a character contesting a spirit, demon, ghost, or possessor for control of body, soul, or sacred ground. The cost is paid in five-second bursts, each one as draining as a violent moment of physical exertion, and the wrestler cannot retreat between rounds the way a fighter can. 5 fatigue per five-second contest round.

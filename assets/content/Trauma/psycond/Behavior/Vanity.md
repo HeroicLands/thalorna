@@ -4,8 +4,13 @@ name: {full: Vanity}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Vanity is too great a pride in one's looks, achievements or qualities, usually with a preoccupation with how others see one. The vain person dwells on surface things and seeks constant approval or praise. Self-confidence and care for oneself are healthy, but vanity leads to shallowness, a want of feeling for others, and strained friendships, from setting too much store by looks and approval.

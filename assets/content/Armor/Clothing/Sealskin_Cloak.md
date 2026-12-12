@@ -4,16 +4,20 @@ name: {full: Sealskin Cloak}
 type: armorgear
 description: "Waterproof seal-fur cloak; harsh-weather outer garment for seafarers."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cloak, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-cloak
   armorType: Cloak
   detailMaterial: Sealskin
+  material: Leather
+  weight: 6.1
+  value: 415
+  durability: 11
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 6.1
-    valueBase: 415
-    durabilityBase: 11
     material: Leather
     locations:
       flexible:

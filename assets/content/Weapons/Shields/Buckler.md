@@ -4,15 +4,18 @@ name: {full: Buckler}
 type: weapongear
 description: "Small light shield for rapid parries; duelist's off-hand ward."
 tags: []
-data: {kind: weapon, icon: roundshield, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: roundshield
+  category: Shield
+  weight: 3
+  value: 30
+  durability: 9
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: shield
-  weaponType: Shield
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 3
-    valueBase: 30
-    durabilityBase: 9
     heftBase: 8
     strikeModes:
       - shortcode: bash

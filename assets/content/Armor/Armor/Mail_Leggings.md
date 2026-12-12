@@ -4,16 +4,20 @@ name: {full: Mail Leggings}
 type: armorgear
 description: "Metal ring leg coverings providing substantial protection against slashes."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: mail
+data:
+  kind: armor
+  icon: sohl-none-icon-trousers
   armorType: Leggings
   detailMaterial: Mail
+  material: Mail
+  weight: 16.2
+  value: 540
+  durability: 13
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 16.2
-    valueBase: 540
-    durabilityBase: 13
     material: Mail
     locations:
       flexible: []

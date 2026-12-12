@@ -7,10 +7,14 @@ tags: [artifact, khazryn]
 data:
   kind: miscgear
   icon: icon-coinsbdg
+  weight: 1
+  value: 0
+  quality: 0
+  durability: 1
   templatePriority: null
   packFolder: khazryndesert
   unique: true
-sohl: {system: {weightBase: 1, valueBase: 0, qualityBase: 0, durabilityBase: 1}}
+sohl: {}
 ---
 
 ## Overview {#overview}

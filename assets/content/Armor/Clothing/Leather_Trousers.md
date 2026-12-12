@@ -4,16 +4,20 @@ name: {full: Leather Trousers}
 type: armorgear
 description: "Full-length supple leather leg covering for travel and hard wear."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
   armorType: Trousers
   detailMaterial: Leather
+  material: Leather
+  weight: 4
+  value: 312
+  durability: 9
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 4
-    valueBase: 312
-    durabilityBase: 9
     material: Leather
     locations:
       flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]

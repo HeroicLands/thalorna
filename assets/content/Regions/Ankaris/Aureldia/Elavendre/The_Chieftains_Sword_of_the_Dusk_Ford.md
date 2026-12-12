@@ -7,10 +7,14 @@ tags: [artifact, elavendre]
 data:
   kind: miscgear
   icon: icon-sword
+  weight: 4
+  value: 0
+  quality: 0
+  durability: 14
   templatePriority: null
   packFolder: elavendre
   unique: true
-sohl: {system: {weightBase: 4, valueBase: 0, qualityBase: 0, durabilityBase: 14}}
+sohl: {}
 ---
 
 ## Overview {#overview}

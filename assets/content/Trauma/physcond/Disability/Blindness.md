@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: debility}}
+sohl: {system: {category: debility}}
 ---
 
 Total Blindness is the complete loss of sight: the blind person cannot see light, shapes or anything else. They depend wholly on their other senses, and on the help of others, to find their way and do their daily work.

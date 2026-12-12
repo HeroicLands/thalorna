@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "An efficient ambush predator armed with a specialized venom delivery system, striking swiftly from forests, badlands, and diverse patient-hunting niches."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-snake, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-snake, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d4+2
     end: 1d6+7

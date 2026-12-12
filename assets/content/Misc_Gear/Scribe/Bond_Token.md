@@ -4,11 +4,18 @@ name: {full: Bond-Token}
 type: miscgear
 description: "A household's stamped tally, worn by a bonded servant as proof of whose debt he works and how much of it stands."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: scribe}
-sohl:
-  kbcat: scribe
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: scribe
+  weight: 0.05
+  value: 0
+  quality: 0
+  durability: 5
   craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.05, valueBase: 0, qualityBase: 0, durabilityBase: 5}
+  templatePriority: null
+  packFolder: scribe
+sohl: {}
 ---
 
 Stamped with a household's mark and a running tally of the debt still owed, the bond-token is what a bonded servant working the mines and estates of [[affiliation-mrchntclctvvdyr|the Merchant Collective's mines and estates]] carries in place of a wrist a temple gate will not read past. The mark identifies the holder; the tally, notched or re-stamped at each settling, is the whole record of what remains between him and his own name again.

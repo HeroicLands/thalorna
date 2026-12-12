@@ -7,16 +7,15 @@ tags: [artifact, relic, nyaluba]
 data:
   kind: weapon
   icon: icon-polearm
+  category: Polearm
+  weight: 4
+  value: 0
+  durability: 14
   templatePriority: null
   packFolder: southernsavannahs
   unique: true
 sohl:
-  kbcat: polearm
-  weaponType: Polearm
   system:
-    weightBase: 4
-    valueBase: 0
-    durabilityBase: 14
     heftBase: 13
     strikeModes:
       - shortcode: impale

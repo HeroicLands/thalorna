@@ -4,14 +4,17 @@ name: {full: Sinew-Backed Bow}
 type: weapongear
 description: "Short horn-and-wood bow lined along the back with sinew; the arctic hunter's and warrior's ranged weapon."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-longbow, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-longbow
+  category: Bow
+  weight: 1.5
+  value: 45
+  durability: 8
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: bow
-  weaponType: Bow
   system:
-    weightBase: 1.5
-    valueBase: 45
-    durabilityBase: 8
     heftBase: 10
     strikeModes:
       crush:

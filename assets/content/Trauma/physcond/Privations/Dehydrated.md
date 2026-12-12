@@ -5,8 +5,13 @@ type: trauma
 subType: physcond
 description: "Insufficient water; thirst, dry mouth, dark urine, dizziness, collapse."
 tags: []
-data: {kind: privation, icon: sohl-none-icon-stomach, templatePriority: 0, packFolder: privations}
-sohl: {kbcat: physprivations, system: {category: impediment, levelBase: 2, healingRateBase: 5}}
+data:
+  kind: privation
+  icon: sohl-none-icon-stomach
+  category: physprivations
+  templatePriority: 0
+  packFolder: privations
+sohl: {system: {category: impediment, levelBase: 2, healingRateBase: 5}}
 ---
 
 Dehydration arises when the body loses more water than it takes in, depleting blood volume and impairing every system that depends on circulating fluid. It can develop in hours under hot, dry, or exertion-heavy conditions, or over days of restricted access to drinkable water, and it almost always precedes and worsens other privations such as heat stroke or starvation.

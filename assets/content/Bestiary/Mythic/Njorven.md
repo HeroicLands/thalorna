@@ -7,6 +7,7 @@ description: "The Sea Wraith of the Nordlands—long ago overthrown by Thrunvald
 tags: [mythic]
 data:
   packFolder: mythic
+  category: mythic
   templatePriority: null
   archetypes: []
   occupation: null
@@ -25,7 +26,6 @@ data:
     complexion: []
     extra_features: []
 sohl:
-  kbcat: mythic
   # No strike modes. Njorven is bound and does not come ashore to be fought;
   # what reaches the party is weather, minions and the cult. The attributes
   # carry what it is—will, reason and aura at a scale nothing mortal matches,

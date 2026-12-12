@@ -4,16 +4,20 @@ name: {full: Silk Cloak}
 type: armorgear
 description: "Luxurious silk cloak for high-status occasions and formal events."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cloak, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-cloak
   armorType: Cloak
   detailMaterial: Silk
+  material: Cloth
+  weight: 0.9
+  value: 315
+  durability: 7
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 0.9
-    valueBase: 315
-    durabilityBase: 7
     material: Cloth
     locations:
       flexible:

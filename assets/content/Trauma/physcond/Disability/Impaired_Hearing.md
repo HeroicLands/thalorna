@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: impediment}}
+sohl: {system: {category: impediment}}
 ---
 
 Impaired Hearing is a dulling of the ears that makes talk and the sounds of the world hard to follow. No healer can restore it, so the hard of hearing get by with other ways of talking and with a sharpened watchfulness.

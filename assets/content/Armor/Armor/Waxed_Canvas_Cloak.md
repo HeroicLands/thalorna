@@ -4,16 +4,20 @@ name: {full: Waxed Canvas Cloak}
 type: armorgear
 description: "Wax-impregnated canvas cloak turning rain and spray."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-cloak, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-cloak
   armorType: Cloak
   detailMaterial: Waxed Canvas
+  material: Cloth
+  weight: 2.6
+  value: 45
+  durability: 12
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 2.6
-    valueBase: 45
-    durabilityBase: 12
     material: Cloth
     locations:
       flexible:

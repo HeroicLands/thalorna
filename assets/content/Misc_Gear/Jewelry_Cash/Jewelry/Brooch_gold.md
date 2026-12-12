@@ -4,11 +4,18 @@ name: {full: "Brooch, gold"}
 type: miscgear
 description: "A pin and catch worked into a plate, worn to fasten a cloak at the shoulder, in gold."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-gempendant, templatePriority: 0, packFolder: jewelry}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-gempendant
+  category: jewelry
+  weight: 0.05
+  value: 246
+  quality: 0
+  durability: 3
   craft: {skill: jewl, secondary: []}
-  kbcat: jewelry
-  system: {weightBase: 0.05, valueBase: 246, qualityBase: 0, durabilityBase: 3}
+  templatePriority: 0
+  packFolder: jewelry
+sohl: {}
 ---
 
 A pin and catch worked into a plate, worn to fasten a cloak at the shoulder. This one is gold, 0.8 ounces of it, and reckons 1 day at the bench.

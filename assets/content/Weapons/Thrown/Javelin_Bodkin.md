@@ -4,15 +4,18 @@ name: {full: "Javelin, Bodkin"}
 type: weapongear
 description: "Bodkin-pointed throw-spear penetrates mail; cavalry-disruptor."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-spears, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-spears
+  category: Thrown
+  weight: 3
+  value: 40
+  durability: 10
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: thrown
-  weaponType: Polearm
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 3
-    valueBase: 40
-    durabilityBase: 10
     heftBase: 11
     strikeModes:
       - shortcode: impale

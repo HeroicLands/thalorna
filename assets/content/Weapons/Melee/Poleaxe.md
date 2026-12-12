@@ -4,15 +4,18 @@ name: {full: Poleaxe}
 type: weapongear
 description: "Axe-head, hammer, and spike combination; armored melee knight's versatile reach."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-halberd, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-halberd
+  category: Polearm
+  weight: 7
+  value: 100
+  durability: 11
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: polearm
-  weaponType: Polearm
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 7
-    valueBase: 100
-    durabilityBase: 11
     heftBase: 18
     strikeModes:
       - shortcode: cut

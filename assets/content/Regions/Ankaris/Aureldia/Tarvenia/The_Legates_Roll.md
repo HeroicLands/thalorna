@@ -7,10 +7,14 @@ tags: [artifact, tarvenia]
 data:
   kind: miscgear
   icon: icon-coinsbdg
+  weight: 4
+  value: 0
+  quality: 0
+  durability: 2
   templatePriority: null
   packFolder: tarvenia
   unique: true
-sohl: {system: {weightBase: 4, valueBase: 0, qualityBase: 0, durabilityBase: 2}}
+sohl: {}
 ---
 
 ## Overview {#overview}

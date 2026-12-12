@@ -4,16 +4,20 @@ name: {full: Beaver Mantle}
 type: armorgear
 description: "Beaver fur mantle blending function and status; warm and luxurious."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cape, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-cape
   armorType: Mantle
   detailMaterial: Beaver
+  material: Leather
+  weight: 2.6
+  value: 255
+  durability: 9
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 2.6
-    valueBase: 255
-    durabilityBase: 9
     material: Leather
     locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc], rigid: []}
     protectionBase: {blunt: 1, edged: 1, piercing: 1, fire: 1}

@@ -4,8 +4,13 @@ name: {full: Ambitious}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Ambition is a strong desire for success, power or renown. The ambitious person is driven by their aims, sets themselves high standards, and works hard to meet them. Ambition can be a force for good, spurring a person past their limits to grow in skill and standing. Unchecked, though, **blind ambition** leads to overreaching, to bending one's principles, and to strained friendships, above all when the hunger for success outweighs everything else.

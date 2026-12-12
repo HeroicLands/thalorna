@@ -4,8 +4,13 @@ name: {full: Focused}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A focused person can bend their whole mind on a task, a thought or an aim. They are determined and persistent and shut out distractions to reach their ends. Focus makes a person productive and purposeful, but as it sharpens it narrows into tunnel vision or obsession, and the person neglects the rest of their life and the people in it.

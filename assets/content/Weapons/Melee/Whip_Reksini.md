@@ -4,15 +4,18 @@ name: {full: "Whip, Reksini"}
 type: weapongear
 description: "Sinew-and-leather tribal lash; barbed, heavy, breaking mounted formations."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-whip, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-whip
+  category: Whip
+  weight: 3
+  value: 25
+  durability: 10
   craft: {skill: hide, secondary: []}
-  kbcat: whip
-  weaponType: Flail
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 3
-    valueBase: 25
-    durabilityBase: 10
     heftBase: 10
     strikeModes:
       - shortcode: lash

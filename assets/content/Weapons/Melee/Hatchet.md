@@ -4,15 +4,18 @@ name: {full: Hatchet}
 type: weapongear
 description: "Light tool-blade for kindling and ambush; road's most common sidearm."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-battleaxe, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-battleaxe
+  category: Axe
+  weight: 2
+  value: 6
+  durability: 9
   craft: {skill: mtlc, secondary: [wood]}
-  kbcat: axe
-  weaponType: Axe
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 2
-    valueBase: 6
-    durabilityBase: 9
     heftBase: 10
     strikeModes:
       - shortcode: cut

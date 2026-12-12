@@ -4,15 +4,18 @@ name: {full: Pitchfork}
 type: weapongear
 description: "Farm prong-fork for thrusting and binding; levy's accessible polearm."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-pitchfork, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-pitchfork
+  category: Polearm
+  weight: 4
+  value: 9
+  durability: 9
   craft: {skill: mtlc, secondary: [wood]}
-  kbcat: polearm
-  weaponType: Polearm
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 4
-    valueBase: 9
-    durabilityBase: 9
     heftBase: 12
     strikeModes:
       - shortcode: impale

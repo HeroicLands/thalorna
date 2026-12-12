@@ -4,16 +4,20 @@ name: {full: Canvas Tunic}
 type: armorgear
 description: "Stout canvas tunic cut for work and hard travel."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Tunic
   detailMaterial: Canvas
+  material: Cloth
+  weight: 2.9
+  value: 41
+  durability: 11
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 2.9
-    valueBase: 41
-    durabilityBase: 11
     material: Cloth
     locations:
       flexible:

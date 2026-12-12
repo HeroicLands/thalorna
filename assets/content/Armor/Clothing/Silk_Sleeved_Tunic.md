@@ -4,16 +4,20 @@ name: {full: Silk Sleeved Tunic}
 type: armorgear
 description: "Elegant flowing silk sleeved tunic; perfect for formal occasions."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Sleeved Tunic
   detailMaterial: Silk
+  material: Cloth
+  weight: 1.3
+  value: 450
+  durability: 7
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 1.3
-    valueBase: 450
-    durabilityBase: 7
     material: Cloth
     locations:
       flexible:

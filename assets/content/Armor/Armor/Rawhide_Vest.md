@@ -4,16 +4,20 @@ name: {full: Rawhide Vest}
 type: armorgear
 description: "Thick hide sleeveless vest; torso-only durability."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-leathervest, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: armor
+  icon: sohl-none-icon-leathervest
   armorType: Vest
   detailMaterial: Rawhide
+  material: Leather
+  weight: 3.6
+  value: 100
+  durability: 11
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 3.6
-    valueBase: 100
-    durabilityBase: 11
     material: Leather
     locations: {flexible: [thrxloc, abdmnloc], rigid: []}
     protectionBase: {blunt: 1, edged: 2, piercing: 1, fire: 3}

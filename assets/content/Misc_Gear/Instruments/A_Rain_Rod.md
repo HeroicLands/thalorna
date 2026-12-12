@@ -4,10 +4,17 @@ name: {full: A Rain-Rod}
 type: miscgear
 description: "A living held stone of one wind-stone, shaped as a rod; held up on the crest, it warms for a storm its wind-stone breaks and stays cold for a storm that comes over whole."
 tags: [kaan-sul, kalihara]
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: instruments}
-sohl:
-  kbcat: instruments
-  system: {weightBase: 0.4, valueBase: 0, qualityBase: 0, durabilityBase: 20}
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: instruments
+  weight: 0.4
+  value: 0
+  quality: 0
+  durability: 20
+  templatePriority: null
+  packFolder: instruments
+sohl: {}
 ---
 
 Each Rain-Rod belongs to one of [[place-windstones|the Wind-Stones]] as a living held stone (_kaan-sul_): a rod of [[lore-itharisul|ithasul]] a forearm long, gray and giving, shaped for that stone and handed down in the lineage that walks it with the custodians out of [[place-mirthaan|Mirthaan]].

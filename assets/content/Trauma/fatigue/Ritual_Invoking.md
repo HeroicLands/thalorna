@@ -5,8 +5,13 @@ type: trauma
 subType: fatigue
 description: "Acute windedness from channeling power through ritual invocation."
 tags: []
-data: {kind: physcond, icon: sohl-none-icon-sleepy, templatePriority: 0, packFolder: fatigue}
-sohl: {kbcat: fatigue, system: {category: windedness, levelBase: 1, healingRateBase: 5}}
+data:
+  kind: physcond
+  icon: sohl-none-icon-sleepy
+  category: fatigue
+  templatePriority: 0
+  packFolder: fatigue
+sohl: {system: {category: windedness, levelBase: 1, healingRateBase: 5}}
 ---
 
 Ritual invoking fatigue is the cost of channeling divine or mystical power through ritual prayer, mantra, or formal invocation. Each invocation draws on the channeler's body as a conduit — the body warms, breath quickens, awareness sharpens then dulls — and the cost compounds across consecutive invocations within the same ritual. 0–10 fatigue per invocation, depending on the rite's demand.

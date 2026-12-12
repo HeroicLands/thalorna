@@ -4,11 +4,18 @@ name: {full: "Water, 1pt."}
 type: miscgear
 description: "Fresh-drawn well water, sustains traveler for light day, precious rationed."
 tags: [food]
-data: {kind: miscgear, icon: sohl-none-icon-roundpotion, templatePriority: 0, packFolder: food}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-roundpotion
+  category: food
+  weight: 1
+  value: 0
+  quality: 0
+  durability: 0
   craft: {skill: srvl, secondary: []}
-  kbcat: food
-  system: {weightBase: 1, valueBase: 0, qualityBase: 0, durabilityBase: 0}
+  templatePriority: 0
+  packFolder: food
+sohl: {}
 
 # hmk:
 #   name: "Water, 1pt."

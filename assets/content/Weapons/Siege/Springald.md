@@ -4,15 +4,18 @@ name: {full: Springald}
 type: weapongear
 description: "Light torsion bolt-thrower; two-crew wall-top engine for picking men off a rampart."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-spearhook, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-spearhook
+  category: Siege
+  weight: 300
+  value: 600
+  durability: 14
   craft: {skill: wood, secondary: []}
-  kbcat: siege
-  weaponType: Siege
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 300
-    valueBase: 600
-    durabilityBase: 14
     heftBase: 0
     strikeModes:
       - shortcode: shoot

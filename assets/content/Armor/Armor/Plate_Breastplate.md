@@ -4,16 +4,20 @@ name: {full: Plate Breastplate}
 type: armorgear
 description: "Steel plate protecting torso; cornerstone of knightly armor."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-breastplate, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: plate
+data:
+  kind: armor
+  icon: sohl-none-icon-breastplate
   armorType: Breastplate
   detailMaterial: Plate
+  material: Plate
+  weight: 4.6
+  value: 240
+  durability: 14
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 4.6
-    valueBase: 240
-    durabilityBase: 14
     material: Plate
     locations:
       flexible: []

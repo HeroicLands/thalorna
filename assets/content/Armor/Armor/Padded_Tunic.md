@@ -4,16 +4,20 @@ name: {full: Padded Tunic}
 type: armorgear
 description: "Cushioned garment providing warmth and protection for various activities."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: padded
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Tunic
   detailMaterial: Padded
+  material: Padded
+  weight: 3.6
+  value: 90
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 3.6
-    valueBase: 90
-    durabilityBase: 10
     material: Padded
     locations:
       flexible:

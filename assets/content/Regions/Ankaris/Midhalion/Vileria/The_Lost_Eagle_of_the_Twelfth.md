@@ -9,10 +9,14 @@ tags: [artifact, vylaria]
 data:
   kind: miscgear
   icon: icon-coinsbdg
+  weight: 10
+  value: 0
+  quality: 0
+  durability: 20
   templatePriority: null
   packFolder: vylaria
   unique: true
-sohl: {system: {weightBase: 10, valueBase: 0, qualityBase: 0, durabilityBase: 20}}
+sohl: {}
 ---
 
 ## Overview {#overview}

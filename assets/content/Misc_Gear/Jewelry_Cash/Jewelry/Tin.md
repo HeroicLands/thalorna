@@ -4,11 +4,18 @@ name: {full: Tin}
 type: miscgear
 description: "Soft white metal; alloyed with copper for bronze and with lead for pewter."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: jewelry}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: jewelry
+  weight: 1
+  value: 3.5
+  quality: 0
+  durability: 3
   craft: {skill: mnrl, secondary: []}
-  kbcat: jewelry
-  system: {weightBase: 1, valueBase: 3.5, qualityBase: 0, durabilityBase: 3}
+  templatePriority: 0
+  packFolder: jewelry
+sohl: {}
 ---
 
 Tin, won from streamworks and cast into ingots. Too soft to be useful alone, it is valued as the lesser part of bronze and the greater part of pewter, and is traded by weight wherever founders and pewterers work.

@@ -4,16 +4,20 @@ name: {full: Beaver Robe}
 type: armorgear
 description: "Full-length beaver fur robe; heavy warmth and quiet status."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-robe, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-robe
   armorType: Robe
   detailMaterial: Beaver
+  material: Leather
+  weight: 9.6
+  value: 948
+  durability: 9
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 9.6
-    valueBase: 948
-    durabilityBase: 9
     material: Leather
     locations:
       flexible:

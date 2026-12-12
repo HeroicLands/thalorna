@@ -4,16 +4,20 @@ name: {full: Velvet Dress}
 type: armorgear
 description: "Soft plush velvet dress; symbol of luxury and high status."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-dress, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-dress
   armorType: Dress
   detailMaterial: Velvet
+  material: Cloth
+  weight: 4
+  value: 280
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 4
-    valueBase: 280
-    durabilityBase: 10
     material: Cloth
     locations:
       flexible:

@@ -4,11 +4,18 @@ name: {full: Hogshead Ale}
 type: miscgear
 description: "Fifty gallons pale ale; garrison staple; drains in weeks of daily supply."
 tags: [spirits]
-data: {kind: miscgear, icon: sohl-none-icon-beerstein, templatePriority: 0, packFolder: spirits}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-beerstein
+  category: spirits
+  weight: 440
+  value: 95
+  quality: 0
+  durability: 0
   craft: {skill: brew, secondary: []}
-  kbcat: spirits
-  system: {weightBase: 440, valueBase: 95, qualityBase: 0, durabilityBase: 0}
+  templatePriority: 0
+  packFolder: spirits
+sohl: {}
 
 # hmk:
 #   name: Hogshead Ale

@@ -4,15 +4,18 @@ name: {full: Scimitar}
 type: weapongear
 description: "Curved single-edged blade favors mounted slash; southern cavalry's efficiency."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-broadsword, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-broadsword
+  category: Sword
+  weight: 3
+  value: 185
+  durability: 12
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: sword
-  weaponType: Sword
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 3
-    valueBase: 185
-    durabilityBase: 12
     heftBase: 10
     strikeModes:
       - shortcode: cut

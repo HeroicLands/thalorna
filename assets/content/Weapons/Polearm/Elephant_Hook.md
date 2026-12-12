@@ -4,14 +4,17 @@ name: {full: Elephant-Hook}
 type: weapongear
 description: "Short iron goad and hook carried by a mahout; a footman's makeshift weapon in the same hand."
 tags: []
-data: {kind: weapon, icon: icon-polearm, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-polearm
+  category: Polearm
+  weight: 2
+  value: 15
+  durability: 8
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: polearm
-  weaponType: Polearm
   system:
-    weightBase: 2
-    valueBase: 15
-    durabilityBase: 8
     heftBase: 9
     strikeModes:
       hook:

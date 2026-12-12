@@ -4,15 +4,18 @@ name: {full: Lance}
 type: weapongear
 description: "Long thrusting pole for couched cavalry charge; shield-breaker."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-cavalry, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-cavalry
+  category: Polearm
+  weight: 7
+  value: 120
+  durability: 11
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: polearm
-  weaponType: Polearm
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 7
-    valueBase: 120
-    durabilityBase: 11
     heftBase: 17
     strikeModes:
       - shortcode: impale

@@ -4,16 +4,20 @@ name: {full: Quilted Mantle}
 type: armorgear
 description: "Layered shoulder-wrap; insulates without restriction."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-cape, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: quilted
+data:
+  kind: armor
+  icon: sohl-none-icon-cape
   armorType: Mantle
   detailMaterial: Quilted
+  material: Quilted
+  weight: 3.8
+  value: 85
+  durability: 11
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 3.8
-    valueBase: 85
-    durabilityBase: 11
     material: Quilted
     locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc], rigid: []}
     protectionBase: {blunt: 4, edged: 3, piercing: 2, fire: 3}

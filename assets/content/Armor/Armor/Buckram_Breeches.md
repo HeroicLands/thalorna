@@ -4,16 +4,20 @@ name: {full: Buckram Breeches}
 type: armorgear
 description: "Stiff, glue-stiffened cloth breeches offering structured fit and durability."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-trousers
   armorType: Breeches
   detailMaterial: Buckram
+  material: Cloth
+  weight: 0.9
+  value: 17
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 0.9
-    valueBase: 17
-    durabilityBase: 10
     material: Cloth
     locations: {flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

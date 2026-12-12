@@ -4,11 +4,18 @@ name: {full: "Rations, Standard"}
 type: miscgear
 description: "Bread, dried meat, cheese, fruit bundle for traveler's day of moderate labor."
 tags: [food]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: food}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: food
+  weight: 3
+  value: 2
+  quality: 0
+  durability: 7
   craft: {skill: cook, secondary: []}
-  kbcat: food
-  system: {weightBase: 3, valueBase: 2, qualityBase: 0, durabilityBase: 7}
+  templatePriority: 0
+  packFolder: food
+sohl: {}
 ---
 
 Standard rations combine bread, dried meat, cheese, and dried fruit into a day's allotment for a traveler or laborer. The components are less uniform than iron rations and include some softer items that cook faster. A ration feeds one person for a day of moderate activity; eaten over a few meals with water and fire, they provide adequate sustenance without requiring much skill to prepare. Common among merchants, guards, and refugees on the move.

@@ -4,16 +4,20 @@ name: {full: Silk Surcoat}
 type: armorgear
 description: "Luxurious silk surcoat; elegant garment for formal high-status events."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Surcoat
   detailMaterial: Silk
+  material: Cloth
+  weight: 1.4
+  value: 490
+  durability: 7
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 1.4
-    valueBase: 490
-    durabilityBase: 7
     material: Cloth
     locations:
       flexible:

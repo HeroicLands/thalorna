@@ -4,11 +4,18 @@ name: {full: Wrist-Line Marking Needle}
 type: miscgear
 description: "The temple's own naming instrument; cuts the two signs of tarona and kulpa into an eight-day-old child's left wrist."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: religious}
-sohl:
-  kbcat: religious
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: religious
+  weight: 0.1
+  value: 12
+  quality: 0
+  durability: 6
   craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.1, valueBase: 12, qualityBase: 0, durabilityBase: 6}
+  templatePriority: null
+  packFolder: religious
+sohl: {}
 ---
 
 A fine, hollow-ground needle kept by every temple that performs the naming, used to cut the wrist-line into an eight-day-old child inside the left wrist: the first sign for tarona, the second for kulpa, a single stroke through an Outcaste's mark. The needle itself is unremarkable metalwork; what a temple guards is the trained hand and the ink, not the tool, and a needle lost or stolen is replaced without ceremony.

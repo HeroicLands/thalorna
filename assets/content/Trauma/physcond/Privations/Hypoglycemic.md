@@ -5,8 +5,13 @@ type: trauma
 subType: physcond
 description: "Blood sugar crashes; tremor, sweating, confusion, collapse."
 tags: []
-data: {kind: privation, icon: sohl-none-icon-stomach, templatePriority: 0, packFolder: privations}
-sohl: {kbcat: physprivations, system: {category: impediment, levelBase: 2, healingRateBase: 5}}
+data:
+  kind: privation
+  icon: sohl-none-icon-stomach
+  category: physprivations
+  templatePriority: 0
+  packFolder: privations
+sohl: {system: {category: impediment, levelBase: 2, healingRateBase: 5}}
 ---
 
 Hypoglycemia is the acute crash that follows hard exertion on too little food, particularly in the cold. The body's reserves of quickly available fuel are exhausted faster than fat can be mobilized to replace them, and the brain — which runs almost exclusively on sugar — fails before any other organ. It is the form of starvation that strikes in minutes rather than weeks.

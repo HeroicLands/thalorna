@@ -4,14 +4,17 @@ name: {full: Bodkin}
 type: weapongear
 description: "Needle-pointed dart punches mail and plate; duelist's finishing steel."
 tags: []
-data: {kind: weapon, icon: icon-broaddagger, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-broaddagger
+  category: Knife
+  weight: 2
+  value: 36
+  durability: 12
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: knife
-  weaponType: Knife
   system:
-    weightBase: 2
-    valueBase: 36
-    durabilityBase: 12
     heftBase: 7
     strikeModes:
       impale:

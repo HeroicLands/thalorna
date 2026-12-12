@@ -4,18 +4,20 @@ name: {full: Buckram Cloak}
 type: armorgear
 description: "Stiff, glue-stiffened cloth cloak providing structure and reliable durability."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-cloak, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-cloak
   armorType: Cloak
   detailMaterial: Buckram
+  material: Cloth
+  weight: 1.7
+  value: 35
+  durability: 10
+  craft: {skill: txtl, secondary: [], cost: 53, time: 13}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    craftCost: 53
-    craftTime: 13
-    weightBase: 1.7
-    valueBase: 35
-    durabilityBase: 10
     material: Cloth
     locations:
       flexible:

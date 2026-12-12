@@ -4,11 +4,18 @@ name: {full: Oatcakes}
 type: miscgear
 description: "Thin griddle rounds, traveler's bread keeping months bundled and dry."
 tags: [food]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: food}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: food
+  weight: 4
+  value: 0.25
+  quality: 0
+  durability: 0
   craft: {skill: mill, secondary: []}
-  kbcat: food
-  system: {weightBase: 4, valueBase: 0.25, qualityBase: 0, durabilityBase: 0}
+  templatePriority: 0
+  packFolder: food
+sohl: {}
 ---
 
 Oatcakes—thin, crisp rounds baked on a griddle—are the traveler's bread, keeping dry for months in a bundled cloth. A dozen cakes weigh little and swell in the belly when soaked in broth or water. Every northern household bakes them in winter; merchants sell them cheap by the bag.

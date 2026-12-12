@@ -4,16 +4,20 @@ name: {full: Ermine Cowl}
 type: armorgear
 description: "Soft white ermine cowl signifying nobility and wealth."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-hood, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-hood
   armorType: Cowl
   detailMaterial: Ermine
+  material: Leather
+  weight: 0.6
+  value: 145
+  durability: 7
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 0.6
-    valueBase: 145
-    durabilityBase: 7
     material: Leather
     locations: {flexible: [skullloc, neckloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

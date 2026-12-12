@@ -4,11 +4,18 @@ name: {full: Scribe's Kit}
 type: miscgear
 description: "Hinged wooden case with quills, penknife, inkhorns, sand caster, wax, seals, vellum; scribes and draughtsmen."
 tags: [instruments]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: instruments}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: instruments
+  weight: 1.5
+  value: 45
+  quality: 0
+  durability: 4
   craft: {skill: mtlc, secondary: []}
-  kbcat: instruments
-  system: {weightBase: 1.5, valueBase: 45, qualityBase: 0, durabilityBase: 4}
+  templatePriority: 0
+  packFolder: instruments
+sohl: {}
 ---
 
 A slim wooden case, hinged and clasped, holding the tools of the working scribe: a dozen quills cut from goose and swan pinions, a sharp penknife for cutting and re-trimming them, reed pens for heavier strokes, stoppered horn inkwells of black oak-gall and red vermilion, a brass sand caster for blotting, sticks of sealing wax and a small signet, a folded sheaf of vellum scraps, sticks of chalk and charcoal for rough sketching, and a thin writing board for laps and tables alike. Clerks, notaries, heralds, itinerant artists, and lettered travellers all carry some version of the kit; a letter written in the field is delivered faster than one waited on from a city.

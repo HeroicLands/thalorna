@@ -4,15 +4,18 @@ name: {full: "Mace, Steel Handle"}
 type: weapongear
 description: "Flanged iron head on steel haft; armored knight's shock-weapon."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-flangedmace, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-flangedmace
+  category: Club
+  weight: 4
+  value: 110
+  durability: 12
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: club
-  weaponType: Club
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 4
-    valueBase: 110
-    durabilityBase: 12
     heftBase: 13
     strikeModes:
       - shortcode: crush

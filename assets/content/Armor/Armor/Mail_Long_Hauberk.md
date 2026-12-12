@@ -4,16 +4,20 @@ name: {full: Mail Long Hauberk}
 type: armorgear
 description: "Lengthy metal ring torso armor for extended leg protection."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-chainmail, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: mail
+data:
+  kind: armor
+  icon: sohl-none-icon-chainmail
   armorType: Long Hauberk
   detailMaterial: Mail
+  material: Mail
+  weight: 28.8
+  value: 960
+  durability: 13
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 28.8
-    valueBase: 960
-    durabilityBase: 13
     material: Mail
     locations:
       flexible: []

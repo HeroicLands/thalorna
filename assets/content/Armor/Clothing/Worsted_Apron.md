@@ -4,16 +4,20 @@ name: {full: Worsted Apron}
 type: armorgear
 description: "Tightly-spun wool apron; durable for tasks requiring resilience."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cook, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-cook
   armorType: Apron
   detailMaterial: Worsted
+  material: Cloth
+  weight: 2
+  value: 120
+  durability: 9
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 2
-    valueBase: 120
-    durabilityBase: 9
     material: Cloth
     locations: {flexible: [thrxloc, abdmnloc, plvisloc, lthghloc, rthghloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

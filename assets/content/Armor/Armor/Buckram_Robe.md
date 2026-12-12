@@ -4,16 +4,20 @@ name: {full: Buckram Robe}
 type: armorgear
 description: "Stiff buckram robe offering durability and reliable rigid coverage."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-robe, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-robe
   armorType: Robe
   detailMaterial: Buckram
+  material: Cloth
+  weight: 4
+  value: 80
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 4
-    valueBase: 80
-    durabilityBase: 10
     material: Cloth
     locations:
       flexible:

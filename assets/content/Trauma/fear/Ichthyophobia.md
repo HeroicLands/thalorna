@@ -4,8 +4,13 @@ name: {full: Ichthyophobia}
 type: trauma
 subType: fear
 tags: []
-data: {kind: fear, icon: sohl-none-icon-dread, templatePriority: 0, packFolder: phobias}
-sohl: {kbcat: phobias, system: {category: none, levelBase: 0}}
+data:
+  kind: fear
+  icon: sohl-none-icon-dread
+  category: phobias
+  templatePriority: 0
+  packFolder: phobias
+sohl: {system: {category: none, levelBase: 0}}
 ---
 
 Ichthyophobia is an intense, irrational fear of fish. People with ichthyophobia may experience a range of symptoms when they think about, see, or are near fish.

@@ -4,16 +4,20 @@ name: {full: Russet Robe}
 type: armorgear
 description: "Reddish-brown wool robe; everyday garment for cooler weather."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-robe, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-robe
   armorType: Robe
   detailMaterial: Russet
+  material: Cloth
+  weight: 2
+  value: 95
+  durability: 7
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 2
-    valueBase: 95
-    durabilityBase: 7
     material: Cloth
     locations:
       flexible:

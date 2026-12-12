@@ -4,15 +4,18 @@ name: {full: "Club, Large"}
 type: weapongear
 description: "Two-handed wooden bludgeon for shattering shields; giant's breach weapon."
 tags: []
-data: {kind: weapon, icon: club, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: club
+  category: Club
+  weight: 5
+  value: 18
+  durability: 9
   craft: {skill: wood, secondary: []}
-  kbcat: club
-  weaponType: Club
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 5
-    valueBase: 18
-    durabilityBase: 9
     heftBase: 14
     strikeModes:
       - shortcode: crush

@@ -5,8 +5,13 @@ type: trauma
 subType: physcond
 description: "Insufficient oxygen reaching tissues; breathlessness, blue lips, confusion."
 tags: []
-data: {kind: privation, icon: sohl-none-icon-stomach, templatePriority: 0, packFolder: privations}
-sohl: {kbcat: physprivations, system: {category: debility, levelBase: 3, healingRateBase: 3}}
+data:
+  kind: privation
+  icon: sohl-none-icon-stomach
+  category: physprivations
+  templatePriority: 0
+  packFolder: privations
+sohl: {system: {category: debility, levelBase: 3, healingRateBase: 3}}
 ---
 
 Hypoxia is the state of insufficient oxygen delivery to the body's tissues, whether from thin mountain air, smoke, foul cave gases, or diseases like emphysema or asthma. Because the brain is the most oxygen-hungry organ, hypoxia announces itself through impaired judgment long before more dramatic physical signs appear — which is what makes it dangerous.

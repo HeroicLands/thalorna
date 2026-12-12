@@ -4,16 +4,20 @@ name: {full: Ermine Cloak}
 type: armorgear
 description: "White ermine cloak; status symbol of nobility and high prestige."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cloak, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-cloak
   armorType: Cloak
   detailMaterial: Ermine
+  material: Leather
+  weight: 3.3
+  value: 830
+  durability: 7
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 3.3
-    valueBase: 830
-    durabilityBase: 7
     material: Leather
     locations:
       flexible:

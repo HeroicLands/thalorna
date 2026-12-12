@@ -4,14 +4,17 @@ name: {full: Danurkot Longbow}
 type: weapongear
 description: "Heavy self-bow of the High Draw academy; a warbow drawn to full war weight for infantry-support archery."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-longbow, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-longbow
+  category: Bow
+  weight: 3.5
+  value: 70
+  durability: 12
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: bow
-  weaponType: Bow
   system:
-    weightBase: 3.5
-    valueBase: 70
-    durabilityBase: 12
     heftBase: 13
     strikeModes:
       crush:

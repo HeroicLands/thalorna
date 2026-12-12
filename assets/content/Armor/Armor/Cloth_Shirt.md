@@ -4,16 +4,20 @@ name: {full: Cloth Shirt}
 type: armorgear
 description: "Simple cloth shirt offering basic comfort and everyday coverage."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Shirt
   detailMaterial: Cloth
+  material: Cloth
+  weight: 1.7
+  value: 35
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 1.7
-    valueBase: 35
-    durabilityBase: 10
     material: Cloth
     locations: {flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

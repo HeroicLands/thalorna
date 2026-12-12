@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physdisability
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physdisability, system: {category: debility}}
+sohl: {system: {category: debility}}
 ---
 
 Deafness is the complete loss of hearing: the deaf person hears no sound at all. They deal with the world through what they see, through gestures, and through writing.

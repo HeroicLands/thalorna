@@ -4,11 +4,18 @@ name: {full: "Wax, sealing"}
 type: miscgear
 description: "Beeswax or tallow stick; melted, impressed with seal ring to authenticate letters."
 tags: [scribe]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: scribe}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: scribe
+  weight: 1
+  value: 4
+  quality: 0
+  durability: 0
   craft: {skill: anmcft, secondary: []}
-  kbcat: scribe
-  system: {weightBase: 1, valueBase: 4, qualityBase: 0, durabilityBase: 0}
+  templatePriority: 0
+  packFolder: scribe
+sohl: {}
 ---
 
 Beeswax or tallow rendered, often tinted red or black with vermilion or soot, formed into sticks. Melted in a seal-holder, it drips onto a scroll's binding cord or document fold, then impressed with a seal ring or stamp to set. A sealed letter carries proof of integrity and sender identity.

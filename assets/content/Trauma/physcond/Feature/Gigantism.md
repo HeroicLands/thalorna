@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physfeature
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physfeature, system: {category: impediment}}
+sohl: {system: {category: impediment}}
 ---
 
 Gigantism is abnormal, excessive growth caused by too much growth hormone, so that a person reaches extraordinary height and size. Those with gigantism are very strong and hard to overlook, and they are often revered in work that demands strength, such as combat or manual labor. Their size also costs them: it brings chronic joint pain, a strained heart and difficulty moving, and it makes daily life hard.

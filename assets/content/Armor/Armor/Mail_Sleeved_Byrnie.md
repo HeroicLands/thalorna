@@ -4,16 +4,20 @@ name: {full: Mail Sleeved Byrnie}
 type: armorgear
 description: "Long sleeved metal ring shirt providing substantial torso and arm protection."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-chainmail, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: mail
+data:
+  kind: armor
+  icon: sohl-none-icon-chainmail
   armorType: Sleeved Byrnie
   detailMaterial: Mail
+  material: Mail
+  weight: 18
+  value: 600
+  durability: 13
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 18
-    valueBase: 600
-    durabilityBase: 13
     material: Mail
     locations:
       flexible: []

@@ -4,16 +4,20 @@ name: {full: Leather Cloak}
 type: armorgear
 description: "Rugged leather outer garment protecting against wind and light rain."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cloak, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-cloak
   armorType: Cloak
   detailMaterial: Leather
+  material: Leather
+  weight: 3.5
+  value: 280
+  durability: 9
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 3.5
-    valueBase: 280
-    durabilityBase: 9
     material: Leather
     locations:
       flexible:

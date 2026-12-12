@@ -4,16 +4,20 @@ name: {full: Gambeson Sleeved Tunic}
 type: armorgear
 description: "Padded tunic worn under armor or as standalone defense."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: gambeson
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Sleeved Tunic
   detailMaterial: Gambeson
+  material: Gambeson
+  weight: 14.6
+  value: 420
+  durability: 11
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 14.6
-    valueBase: 420
-    durabilityBase: 11
     material: Gambeson
     locations:
       flexible: [neckloc, lshldloc, rshldloc, lupaloc, rupaloc, lelbloc, relbloc, lfraloc, rfraloc]

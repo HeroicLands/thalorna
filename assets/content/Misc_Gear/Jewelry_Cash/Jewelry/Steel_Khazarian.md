@@ -4,11 +4,18 @@ name: {full: "Steel, Khazárian"}
 type: miscgear
 description: "Crucible steel of Khazárian make; far dearer than common steel, and far better."
 tags: [jewelry_cash]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: jewelry}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: jewelry
+  weight: 1
+  value: 20
+  quality: 0
+  durability: 3
   craft: {skill: mnrl, secondary: []}
-  kbcat: jewelry
-  system: {weightBase: 1, valueBase: 20, qualityBase: 0, durabilityBase: 3}
+  templatePriority: 0
+  packFolder: jewelry
+sohl: {}
 ---
 
 Steel of Khazárian make, won by a crucible process the smiths of that people do not share. It is uniform where

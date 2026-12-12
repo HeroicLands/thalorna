@@ -4,8 +4,13 @@ name: {full: Machiavellian}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: impulse}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: impulse}}
 ---
 
 A Machiavellian person manipulates, deceives and uses others for their own gain, with little regard for right and wrong. They are calculating and cunning, and treat others as tools for reaching their ends. The deeper the trait runs, the more harm it does, and broken friendships, distrust and loneliness follow.

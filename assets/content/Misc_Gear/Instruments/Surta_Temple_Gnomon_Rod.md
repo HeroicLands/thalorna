@@ -4,11 +4,18 @@ name: {full: Surta Temple Gnomon-Rod}
 type: miscgear
 description: "The year-sighting instrument of the Surta temple's forecourt, read against the parapet marks to declare the orthodox civil year."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: instruments}
-sohl:
-  kbcat: instruments
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: instruments
+  weight: 3
+  value: 0
+  quality: 0
+  durability: 10
   craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 3, valueBase: 0, qualityBase: 0, durabilityBase: 10}
+  templatePriority: null
+  packFolder: instruments
+sohl: {}
 ---
 
 A graduated bronze rod, set upright on the forecourt of the [[place-surtatempl|Surta temple]] so that its shadow at dawn falls against the parapet's cut marks. Twelve priests of the [[affiliation-triyangasampradeya|Triyanga-sampradeya]] tend it through the year, and the sighting it gives is what the temple announces to every court and temple that keeps [[lore-mdstncnt|the Madustan count]]—one day different from the [[affiliation-ganokashalda|Ganoka-shalda]]'s own computed figure, every year, for as long as anyone has checked.

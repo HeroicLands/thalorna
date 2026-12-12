@@ -4,8 +4,13 @@ name: {full: Photophobia}
 type: trauma
 subType: physcond
 tags: []
-data: {kind: physcond, icon: sohl-none-icon-dread, templatePriority: 0, packFolder: traumaphysical}
-sohl: {kbcat: physfeature, system: {category: trait, levelBase: 0}}
+data:
+  kind: physcond
+  icon: sohl-none-icon-dread
+  category: physfeature
+  templatePriority: 0
+  packFolder: traumaphysical
+sohl: {system: {category: trait, levelBase: 0}}
 ---
 
 Photophobia is a condition characterized by an intense sensitivity and light. People with photophobia may experience a range of symptoms when they are exposed to bright light.

@@ -4,11 +4,18 @@ name: {full: Suryagarha Pass-Token}
 type: miscgear
 description: "A halved copper tally, one struck per caravan at the customs-house; the two halves rejoin only if the count agrees."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: scribe}
-sohl:
-  kbcat: scribe
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: scribe
+  weight: 0.02
+  value: 0
+  quality: 0
+  durability: 4
   craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.02, valueBase: 0, qualityBase: 0, durabilityBase: 4}
+  templatePriority: null
+  packFolder: scribe
+sohl: {}
 ---
 
 Struck at [[place-suryagarha|Suryagarha]]'s customs-house and split down a chiseled seam, the pass-token's two halves are stamped with the same running number and go two different ways: one to the caravan master, one into the house's own strongbox. The count of beasts and bales is cut into the copper on both halves before the split, so a returning half that will not fit its twin, or a number that does not match the manifest, is the discrepancy a Shikhalayan career has ended on more than once.

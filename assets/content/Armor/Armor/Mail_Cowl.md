@@ -4,16 +4,20 @@ name: {full: Mail Cowl}
 type: armorgear
 description: "Metal ring head and neck armor providing substantial combat protection."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-hood, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: mail
+data:
+  kind: armor
+  icon: sohl-none-icon-hood
   armorType: Cowl
   detailMaterial: Mail
+  material: Mail
+  weight: 2.7
+  value: 90
+  durability: 13
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 2.7
-    valueBase: 90
-    durabilityBase: 13
     material: Mail
     locations: {flexible: [], rigid: [skullloc, neckloc]}
     protectionBase: {blunt: 2, edged: 8, piercing: 7, fire: 3}

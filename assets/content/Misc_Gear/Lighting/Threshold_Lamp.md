@@ -4,11 +4,18 @@ name: {full: Threshold Lamp}
 type: miscgear
 description: "A small oil lamp lit and kept burning through the night a family member is dying, signifying the household's readiness to release the soul."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: lighting}
-sohl:
-  kbcat: lighting
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: lighting
+  weight: 0.5
+  value: 6
+  quality: 0
+  durability: 7
   craft: {skill: mtlc, secondary: []}
-  system: {weightBase: 0.5, valueBase: 6, qualityBase: 0, durabilityBase: 7}
+  templatePriority: null
+  packFolder: lighting
+sohl: {}
 ---
 
 A shallow clay or brass bowl-lamp, kept filled and burning through every night a household sits with someone dying, and put out only at the sounding of the black conch. Lighting it is the household's own act rather than a priest's—[[affiliation-kalavrata|Kalavrata]] keeps no priesthood to perform it for them—and letting it gutter before the death is taken as a bad omen the family will hear about for years.

@@ -4,16 +4,20 @@ name: {full: Velvet Vest}
 type: armorgear
 description: "Soft plush velvet vest; symbol of opulence for formal occasions."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-leathervest, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-leathervest
   armorType: Vest
   detailMaterial: Velvet
+  material: Cloth
+  weight: 1.2
+  value: 85
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 1.2
-    valueBase: 85
-    durabilityBase: 10
     material: Cloth
     locations: {flexible: [thrxloc, abdmnloc], rigid: []}
     protectionBase: {blunt: 0, edged: 1, piercing: 0, fire: 1}

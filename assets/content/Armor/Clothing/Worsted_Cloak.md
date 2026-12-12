@@ -4,16 +4,20 @@ name: {full: Worsted Cloak}
 type: armorgear
 description: "Tightly-spun wool cloak; durable, practical garment for weather."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-cloak, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-cloak
   armorType: Cloak
   detailMaterial: Worsted
+  material: Cloth
+  weight: 1.4
+  value: 85
+  durability: 9
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 1.4
-    valueBase: 85
-    durabilityBase: 9
     material: Cloth
     locations:
       flexible:

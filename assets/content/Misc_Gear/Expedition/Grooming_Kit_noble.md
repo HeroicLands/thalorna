@@ -4,11 +4,18 @@ name: {full: "Grooming Kit, noble"}
 type: miscgear
 description: "Fitted case with an ivory comb, silver hand-mirror, fine perfume and silver implements; a great house's upkeep."
 tags: [instruments]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: instruments}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: instruments
+  weight: 2
+  value: 240
+  quality: 0
+  durability: 5
   craft: {skill: mtlc, secondary: []}
-  kbcat: instruments
-  system: {weightBase: 2, valueBase: 240, qualityBase: 0, durabilityBase: 5}
+  templatePriority: 0
+  packFolder: instruments
+sohl: {}
 ---
 
 A fitted case of tooled leather over a wooden frame, lined with velvet and closing on a silver hasp. Within: a double-sided comb of carved ivory, a hand-mirror backed in silver, a folding razor with a silver-mounted haft and its own strop, silver tweezers and ear-scoop, a horn tongue-scraper, a phial of fine perfume, a pot of rose-and-beeswax pomade, and a square of fine linen.

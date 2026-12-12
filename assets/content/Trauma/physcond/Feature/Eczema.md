@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physfeature
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physfeature, system: {category: trait}}
+sohl: {system: {category: trait}}
 ---
 
 Eczema (also known as **atopic dermatitis**) is a lasting sickness of the skin, which turns inflamed, itchy, dry and red. It flares from time to time, often set off by dust and pollen, by worry, or by something that chafes the skin. Mild eczema is easily managed; severe eczema brings fierce discomfort, festering sores, and a heavy toll on daily life and peace of mind.

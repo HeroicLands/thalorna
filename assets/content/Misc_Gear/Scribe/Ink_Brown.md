@@ -4,11 +4,18 @@ name: {full: "Ink, Brown"}
 type: miscgear
 description: "Walnut-husk ink; common in ledgers, fades with time, suits working copies."
 tags: [scribe]
-data: {kind: miscgear, icon: sohl-none-icon-inkswirl, templatePriority: 0, packFolder: scribe}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-inkswirl
+  category: scribe
+  weight: 2
+  value: 8
+  quality: 0
+  durability: 0
   craft: {skill: herb, secondary: []}
-  kbcat: scribe
-  system: {weightBase: 2, valueBase: 8, qualityBase: 0, durabilityBase: 0}
+  templatePriority: 0
+  packFolder: scribe
+sohl: {}
 ---
 
 A tawny ink distilled from walnut husks or iron-tannate, softer than black and warmer in tone. Brown ink is common in ledgers and correspondence, lending an aged, earthy finish. It fades more readily over decades but suits drafts and working copies.

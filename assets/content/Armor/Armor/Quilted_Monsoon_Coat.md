@@ -4,16 +4,20 @@ name: {full: Quilted Monsoon Coat}
 type: armorgear
 description: "Waxed quilted cotton coat worn on coastal patrol duty; light protection that turns rain as well as a blade."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-cloak, templatePriority: null, packFolder: armorarmor}
-sohl:
-  kbcat: quilted
+data:
+  kind: armor
+  icon: sohl-none-icon-cloak
   armorType: Coat
   detailMaterial: Waxed Monsoon-Cotton
+  material: Waxed Monsoon-Cotton
+  weight: 7
+  value: 85
+  durability: 9
   craft: {skill: txtl, secondary: []}
+  templatePriority: null
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 7
-    valueBase: 85
-    durabilityBase: 9
     material: Waxed Monsoon-Cotton
     locations:
       flexible:

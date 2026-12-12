@@ -4,8 +4,13 @@ name: {full: Gamophobia}
 type: trauma
 subType: fear
 tags: []
-data: {kind: fear, icon: sohl-none-icon-dread, templatePriority: 0, packFolder: phobias}
-sohl: {kbcat: phobias, system: {category: none, levelBase: 0}}
+data:
+  kind: fear
+  icon: sohl-none-icon-dread
+  category: phobias
+  templatePriority: 0
+  packFolder: phobias
+sohl: {system: {category: none, levelBase: 0}}
 ---
 
 Gamophobia is an intense, irrational fear of marriage or commitment. People with gamophobia may experience a range of symptoms when they think about, see, or are in situations where commitment or marriage is a topic.

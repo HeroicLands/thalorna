@@ -4,16 +4,20 @@ name: {full: Beaver Hat}
 type: armorgear
 description: "Beaver fur hat combining warmth and opulent comfort for winter months."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-pointyhat, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-pointyhat
   armorType: Hat
   detailMaterial: Beaver
+  material: Leather
+  weight: 0.5
+  value: 50
+  durability: 9
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 0.5
-    valueBase: 50
-    durabilityBase: 9
     material: Leather
     locations: {flexible: [skullloc], rigid: []}
     protectionBase: {blunt: 1, edged: 1, piercing: 1, fire: 1}

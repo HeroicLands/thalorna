@@ -4,16 +4,20 @@ name: {full: Ring Byrnie}
 type: armorgear
 description: "Leather tunic reinforced with overlapping metal rings; upper-body defense."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-chainmail, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: ring
+data:
+  kind: armor
+  icon: sohl-none-icon-chainmail
   armorType: Byrnie
   detailMaterial: Ring
+  material: Ring
+  weight: 17.8
+  value: 450
+  durability: 13
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 17.8
-    valueBase: 450
-    durabilityBase: 13
     material: Ring
     locations: {flexible: [], rigid: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc]}
     protectionBase: {blunt: 3, edged: 7, piercing: 5, fire: 4}

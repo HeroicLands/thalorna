@@ -4,15 +4,18 @@ name: {full: Club}
 type: weapongear
 description: "Iron-bound wooden bludgeon; garrison guard and desperate levy weapon."
 tags: []
-data: {kind: weapon, icon: club, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: club
+  category: Club
+  weight: 3
+  value: 12
+  durability: 9
   craft: {skill: wood, secondary: []}
-  kbcat: club
-  weaponType: Club
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 3
-    valueBase: 12
-    durabilityBase: 9
     heftBase: 11
     strikeModes:
       - shortcode: crush

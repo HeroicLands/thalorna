@@ -4,16 +4,20 @@ name: {full: Ring Gauntlets}
 type: armorgear
 description: "Leather gloves with ring-reinforced back and fingers."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-mailedfist, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: ring
+data:
+  kind: armor
+  icon: sohl-none-icon-mailedfist
   armorType: Gauntlets
   detailMaterial: Ring
+  material: Ring
+  weight: 2.7
+  value: 70
+  durability: 13
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 2.7
-    valueBase: 70
-    durabilityBase: 13
     material: Ring
     locations: {flexible: [], rigid: [lhandloc, rhandloc]}
     protectionBase: {blunt: 3, edged: 7, piercing: 5, fire: 4}

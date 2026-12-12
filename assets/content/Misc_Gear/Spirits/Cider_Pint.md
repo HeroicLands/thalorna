@@ -4,11 +4,18 @@ name: {full: "Cider, Pint"}
 type: miscgear
 description: "Fermented apple cider; mellow lightly sour; autumn harvest-market drink."
 tags: [spirits]
-data: {kind: miscgear, icon: sohl-none-icon-beerstein, templatePriority: 0, packFolder: spirits}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-beerstein
+  category: spirits
+  weight: 1
+  value: 0.25
+  quality: 0
+  durability: 0
   craft: {skill: brew, secondary: []}
-  kbcat: spirits
-  system: {weightBase: 1, valueBase: 0.25, qualityBase: 0, durabilityBase: 0}
+  templatePriority: 0
+  packFolder: spirits
+sohl: {}
 ---
 
 A pint of fermented apple cider, mellow and lightly sour. Orchardlands and autumn markets offer it at harvest-time; common folk and farmhands prefer it to ale for its sweetness and the nostalgia of apples.

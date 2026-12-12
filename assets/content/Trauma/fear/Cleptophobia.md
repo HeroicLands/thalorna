@@ -4,8 +4,13 @@ name: {full: Cleptophobia}
 type: trauma
 subType: fear
 tags: []
-data: {kind: fear, icon: sohl-none-icon-dread, templatePriority: 0, packFolder: phobias}
-sohl: {kbcat: phobias, system: {category: none, levelBase: 0}}
+data:
+  kind: fear
+  icon: sohl-none-icon-dread
+  category: phobias
+  templatePriority: 0
+  packFolder: phobias
+sohl: {system: {category: none, levelBase: 0}}
 ---
 
 Cleptophobia is an intense, irrational fear of theft or being stolen from. People with cleptophobia may experience a range of symptoms when they think about, see, or are in situations where theft might occur.

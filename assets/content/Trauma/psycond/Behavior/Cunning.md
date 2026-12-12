@@ -4,8 +4,13 @@ name: {full: Cunning}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A cunning person gets what they want through cleverness, scheming and quiet manipulation. They are skilled at outmaneuvering others, using wit, charm or deceit to their advantage. Cunning serves well in bargaining, statecraft or simply staying alive, but used too freely or without scruple it marks a person as deceitful and not to be trusted.

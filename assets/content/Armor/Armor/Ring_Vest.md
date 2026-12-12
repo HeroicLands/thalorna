@@ -4,16 +4,20 @@ name: {full: Ring Vest}
 type: armorgear
 description: "Sleeveless ring-reinforced leather vest; light-duty torso armor."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-leathervest, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: ring
+data:
+  kind: armor
+  icon: sohl-none-icon-leathervest
   armorType: Vest
   detailMaterial: Ring
+  material: Ring
+  weight: 13
+  value: 325
+  durability: 13
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 13
-    valueBase: 325
-    durabilityBase: 13
     material: Ring
     locations: {flexible: [], rigid: [thrxloc, abdmnloc]}
     protectionBase: {blunt: 3, edged: 7, piercing: 5, fire: 4}

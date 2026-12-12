@@ -4,16 +4,20 @@ name: {full: Sealskin Tunic}
 type: armorgear
 description: "Waterproof seal-fur tunic; sleeved torso garment for wet climates."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Tunic
   detailMaterial: Sealskin
+  material: Leather
+  weight: 8
+  value: 540
+  durability: 11
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 8
-    valueBase: 540
-    durabilityBase: 11
     material: Leather
     locations:
       flexible:

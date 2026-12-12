@@ -4,14 +4,17 @@ name: {full: Pata}
 type: weapongear
 description: "Blade-fixed gauntlet for armored straight-arm thrust; duelist's sword-shield."
 tags: []
-data: {kind: weapon, icon: icon-sword, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-sword
+  category: Sword
+  weight: 3
+  value: 180
+  durability: 12
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: sword
-  weaponType: Sword
   system:
-    weightBase: 3
-    valueBase: 180
-    durabilityBase: 12
     heftBase: 10
     strikeModes:
       impale:

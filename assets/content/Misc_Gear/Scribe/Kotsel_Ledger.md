@@ -4,11 +4,18 @@ name: {full: K'otsel Ledger, kiichek: [K'otsel]}
 type: miscgear
 description: "A valley's households, harvests, herds and stores knotted into cord; the inspector's check on its lords."
 tags: []
-data: {kind: miscgear, icon: icon-coinsbdg, templatePriority: null, packFolder: scribe}
-sohl:
-  kbcat: scribe
+data:
+  kind: miscgear
+  icon: icon-coinsbdg
+  category: scribe
+  weight: 3
+  value: 60
+  quality: 0
+  durability: 6
   craft: {skill: txtl, secondary: []}
-  system: {weightBase: 3, valueBase: 60, qualityBase: 0, durabilityBase: 6}
+  templatePriority: null
+  packFolder: scribe
+sohl: {}
 ---
 
 The cord-keeper (K'otselbal) knots a valley's households, harvests, herds and stores into the k'otsel and reads them aloud to the inspector ([[affiliation-ixbaltzaku|Ish'bal Tsa'ku]]; [[affiliation-qapteltzakl|Q'aptel Tsa'kul]]). The Pel'ushmah answers to the Sun Lord for his valley's count and its labor, and the inspector walks a province without warning and counts its storehouses against the cords.

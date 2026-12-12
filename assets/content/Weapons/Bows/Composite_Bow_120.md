@@ -4,15 +4,18 @@ name: {full: Composite Bow 120}
 type: weapongear
 description: "One-hundred-twenty pound horse-bow; only veteran cavalry can draw."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-pocketbow, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-pocketbow
+  category: Bow
+  weight: 4
+  value: 600
+  durability: 12
   craft: {skill: fltch, secondary: [wood, hide]}
-  kbcat: bow
-  weaponType: Bow
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 4
-    valueBase: 600
-    durabilityBase: 12
     heftBase: 13
     strikeModes:
       - shortcode: crush

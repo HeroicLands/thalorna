@@ -4,15 +4,18 @@ name: {full: Shortsword}
 type: weapongear
 description: "Short double-edged blade for stabbing thrust; footman's close-quarters steel."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-broadsword, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-broadsword
+  category: Sword
+  weight: 2
+  value: 100
+  durability: 12
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: sword
-  weaponType: Sword
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 2
-    valueBase: 100
-    durabilityBase: 12
     heftBase: 8
     strikeModes:
       - shortcode: cut

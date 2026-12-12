@@ -4,8 +4,13 @@ name: {full: Perfectionist}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 A perfectionist strives to be flawless and sets very high standards for themselves or their work. They are exacting, careful of detail, and hard on their own efforts, trying to avoid every mistake or blemish. Reaching for excellence can bring fine achievements, but perfectionism turns unhealthy when it brings strain, anxiety and delay, or leaves a person unable to accept anything less than perfect, and trouble of heart and of daily life follows.

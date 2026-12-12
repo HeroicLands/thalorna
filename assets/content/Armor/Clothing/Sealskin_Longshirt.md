@@ -4,16 +4,20 @@ name: {full: Sealskin Longshirt}
 type: armorgear
 description: "Waterproof seal-fur shirt; extended coverage for wet climates."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-shirt
   armorType: Longshirt
   detailMaterial: Sealskin
+  material: Leather
+  weight: 7.6
+  value: 520
+  durability: 11
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 7.6
-    valueBase: 520
-    durabilityBase: 11
     material: Leather
     locations:
       flexible: [lshldloc, rshldloc, lupaloc, rupaloc, thrxloc, abdmnloc, plvisloc]

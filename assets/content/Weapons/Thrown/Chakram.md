@@ -4,14 +4,17 @@ name: {full: Chakram}
 type: weapongear
 description: "Sharpened steel disc thrown or hand-held; cavalry skirmisher's precise reach."
 tags: []
-data: {kind: weapon, icon: icon-circle, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-circle
+  category: Knife
+  weight: 0.5
+  value: 3
+  durability: 11
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: knife
-  weaponType: Knife
   system:
-    weightBase: 0.5
-    valueBase: 3
-    durabilityBase: 11
     heftBase: 7
     strikeModes:
       cut:

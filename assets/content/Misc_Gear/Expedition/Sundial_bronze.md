@@ -4,11 +4,18 @@ name: {full: "Sundial, bronze"}
 type: miscgear
 description: "Brass-mounted bronze dial; marks hours on clear days when set true."
 tags: [expedition]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: expedition}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: expedition
+  weight: 50
+  value: 225
+  quality: 0
+  durability: 6
   craft: {skill: mtlc, secondary: []}
-  kbcat: expedition
-  system: {weightBase: 50, valueBase: 225, qualityBase: 0, durabilityBase: 6}
+  templatePriority: 0
+  packFolder: expedition
+sohl: {}
 ---
 
 A brass-mounted bronze plate incised with hour markings, fitted with a gnomon to cast shadow on the dial. Cast by a metalworker and fitted by a scholar, it marks the hours on clear days when set true to latitude. Military commanders and astronomers prize them; a merchant's caravan uses one to synchronize the march, though clouds render it useless and transport weighs heavy.

@@ -4,15 +4,18 @@ name: {full: Longbow 150}
 type: weapongear
 description: "Hundred-fifty pound border-garrison warbow; armor-penetrating distance-carrier."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-pocketbow, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-pocketbow
+  category: Bow
+  weight: 4
+  value: 75
+  durability: 11
   craft: {skill: fltch, secondary: [wood, timb]}
-  kbcat: bow
-  weaponType: Bow
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 4
-    valueBase: 75
-    durabilityBase: 11
     heftBase: 14
     strikeModes:
       - shortcode: crush

@@ -4,16 +4,20 @@ name: {full: Rawhide Sleeved Tunic}
 type: armorgear
 description: "Sturdy hide tunic; arms and torso protection."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Sleeved Tunic
   detailMaterial: Rawhide
+  material: Leather
+  weight: 7.9
+  value: 200
+  durability: 11
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 7.9
-    valueBase: 200
-    durabilityBase: 11
     material: Leather
     locations:
       flexible:

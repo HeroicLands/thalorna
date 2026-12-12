@@ -4,17 +4,18 @@ name: {full: Broadsword}
 type: weapongear
 description: "Wide flat double-edged blade excels at choppy cuts; footman's reliable steel."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-broadsword, templatePriority: 0, packFolder: weapons}
+data:
+  kind: weapon
+  icon: sohl-none-icon-broadsword
+  category: Sword
+  weight: 3
+  value: 160
+  durability: 12
+  craft: {skill: wpnc, secondary: [mtlc, mnrl], cost: 12, time: 240}
+  templatePriority: 0
+  packFolder: weapons
 sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: sword
-  weaponType: Sword
   system:
-    craftCost: 12
-    craftTime: 240
-    weightBase: 3
-    valueBase: 160
-    durabilityBase: 12
     heftBase: 10
     strikeModes:
       - shortcode: cut

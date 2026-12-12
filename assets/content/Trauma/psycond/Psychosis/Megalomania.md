@@ -4,8 +4,13 @@ name: {full: Megalomania}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psypsychosis, system: {category: impulse}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psypsychosis
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: impulse}}
 ---
 
 Megalomania is an obsession with power, wealth or superiority. The megalomaniac believes they have extraordinary gifts, great sway over others, or a destiny all their own, and so acts rashly and decides unwisely. Their swollen sense of themselves does real harm, above all when their grandeur drowns out reason. Megalomania often comes with other disorders of the mind, such as narcissism or a fixed delusion.

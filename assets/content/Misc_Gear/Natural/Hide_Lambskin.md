@@ -4,11 +4,18 @@ name: {full: "Hide, Lambskin"}
 type: miscgear
 description: "Young sheep pelt with wool; light, dyes well; pliant warm leather. Price is for one whole skin."
 tags: [natural]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: natural}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: natural
+  weight: 0.75
+  value: 2
+  quality: 0
+  durability: 3
   craft: {skill: anmcft, secondary: []}
-  kbcat: natural
-  system: {weightBase: 0.75, valueBase: 2, qualityBase: 0, durabilityBase: 3}
+  templatePriority: 0
+  packFolder: natural
+sohl: {}
 ---
 
 A young sheep's pelt—soft, light, and still bearing its wool—salted whole for the tanners and clothiers. Shepherds trade lambskins seasonally after spring shearing and autumn culling. The fine hair takes dye well, and when tanned, the leather is pliant and warm.

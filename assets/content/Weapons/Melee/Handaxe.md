@@ -4,15 +4,18 @@ name: {full: Handaxe}
 type: weapongear
 description: "Light ash-haft axe; foot-soldier's main arm or cavalry sidearm."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-battleaxe, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-battleaxe
+  category: Axe
+  weight: 4
+  value: 85
+  durability: 11
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: axe
-  weaponType: Axe
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 4
-    valueBase: 85
-    durabilityBase: 11
     heftBase: 13
     strikeModes:
       - shortcode: cut

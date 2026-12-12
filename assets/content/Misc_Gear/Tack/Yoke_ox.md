@@ -4,11 +4,18 @@ name: {full: "Yoke, ox"}
 type: miscgear
 description: "Shaped wooden beam coupling a pair of oxen to a plough or cart."
 tags: [tack]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: tack}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: tack
+  weight: 2
+  value: 3
+  quality: 0
+  durability: 5
   craft: {skill: wood, secondary: []}
-  kbcat: tack
-  system: {weightBase: 2, valueBase: 3, qualityBase: 0, durabilityBase: 5}
+  templatePriority: 0
+  packFolder: tack
+sohl: {}
 ---
 
 A shaped beam laid across the necks of a pair of oxen and held by bows beneath, coupling them so they pull as one. A yoke must be cut to its particular pair — the wrong curve galls a shoulder raw within a day and lames a beast worth more than the cart it draws. Ploughmen keep their own and will not lend them.

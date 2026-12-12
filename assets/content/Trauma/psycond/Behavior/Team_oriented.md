@@ -4,8 +4,13 @@ name: {full: Team-oriented}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Team-orientation is the natural bent toward cooperation and collective endeavor. A team-oriented person does not hoard glory or compete for status at the expense of the group. They see the strength in combined effort and take pleasure in the success of those around them. In a world where a village brings in its harvest only through shared labor, such people hold the community together.

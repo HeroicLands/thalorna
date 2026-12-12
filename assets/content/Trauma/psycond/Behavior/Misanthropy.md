@@ -4,8 +4,13 @@ name: {full: Misanthropy}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 Misanthropy is a deep-rooted distrust or dislike of people in general. The misanthrope looks on human conduct with cynicism and contempt and often keeps apart or acts out of scorn for the world around them. Misanthropy can grow into destructive acts, but in its mild form it is no more than doubt of others or a distance kept from them, without harm to anyone.

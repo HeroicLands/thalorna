@@ -4,16 +4,20 @@ name: {full: Quilted Cowl}
 type: armorgear
 description: "Padded head-and-shoulder cover; light-duty warmth."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-hood, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: quilted
+data:
+  kind: armor
+  icon: sohl-none-icon-hood
   armorType: Cowl
   detailMaterial: Quilted
+  material: Quilted
+  weight: 1.1
+  value: 25
+  durability: 11
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 1.1
-    valueBase: 25
-    durabilityBase: 11
     material: Quilted
     locations: {flexible: [skullloc, neckloc], rigid: []}
     protectionBase: {blunt: 4, edged: 3, piercing: 2, fire: 3}

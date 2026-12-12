@@ -4,15 +4,18 @@ name: {full: "Club, Improvised"}
 type: weapongear
 description: "Branch or timber wrenched to hand; widow-maker of necessity."
 tags: []
-data: {kind: weapon, icon: club, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: club
+  category: Club
+  weight: 3
+  value: 0
+  durability: 8
   craft: {skill: wood, secondary: []}
-  kbcat: club
-  weaponType: Club
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 3
-    valueBase: 0
-    durabilityBase: 8
     heftBase: 12
     strikeModes:
       - shortcode: crush

@@ -4,15 +4,18 @@ name: {full: Longknife}
 type: weapongear
 description: "Extended single-edged blade for close-quarters reach; soldier's secondary weapon."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-broadsword, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-broadsword
+  category: Sword
+  weight: 2
+  value: 100
+  durability: 13
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: sword
-  weaponType: Knife
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 2
-    valueBase: 100
-    durabilityBase: 13
     heftBase: 7
     strikeModes:
       - shortcode: impale

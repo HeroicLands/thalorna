@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "A massive soaring desert scavenger with a nine-foot wingspan, riding thermals for hours to feast wherever death visits the steppe."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-vulture, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-vulture, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d4+3
     end: 1d4+6

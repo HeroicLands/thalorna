@@ -8,6 +8,7 @@ tags: [undead]
 data:
   packFolder: helspawn
   icon: icon-person
+  category: helspawn
   templatePriority: null
   archetypes: []
   occupation: null
@@ -25,7 +26,6 @@ data:
     complexion: []
     extra_features: []
 sohl:
-  kbcat: helspawn
   attrRollFormula:
     str: 1d4+13
     end: 1d4+13

@@ -4,8 +4,13 @@ name: {full: Watchful}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Watchfulness is the habit of attending closely to one's surroundings, noticing particulars that slip past the drowsy or inattentive. A watchful person takes in sights, sounds, and small movements; they register a loose board, a tell-tale scuff in dust, the tilt of a head that betrays deception. In a world where threats come from forest and sea, from brigand and wild beast, this attentiveness can mean the difference between a full belly and starvation, between safe passage and ambush.

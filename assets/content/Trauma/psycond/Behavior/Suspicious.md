@@ -4,8 +4,13 @@ name: {full: Suspicious}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Suspicion is a wariness toward others' intentions and a tendency to doubt their sincerity or honesty. A suspicious person questions motives, watches for deception, and approaches new relationships and situations with caution. In a world where betrayal can cost one's livelihood or life, some measure of wariness is wisdom; yet when suspicion becomes entrenched, it poisons all connection and peace.

@@ -4,16 +4,20 @@ name: {full: Leather Calf Boots}
 type: armorgear
 description: "Lightweight leather leg coverings extending below the knee for active pursuers."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-leatherboot, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-leatherboot
   armorType: Calf Boots
   detailMaterial: Leather
+  material: Leather
+  weight: 1.9
+  value: 155
+  durability: 9
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 1.9
-    valueBase: 155
-    durabilityBase: 9
     material: Leather
     locations: {flexible: [lcalfloc, rcalfloc, lfootloc, rfootloc], rigid: []}
     protectionBase: {blunt: 1, edged: 1, piercing: 1, fire: 1}

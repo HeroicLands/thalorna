@@ -4,11 +4,18 @@ name: {full: Crab}
 type: miscgear
 description: "Sweet firm crustacean meat; fresh at harbor, salted for inland trade."
 tags: [food]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: food}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: food
+  weight: 1
+  value: 1
+  quality: 0
+  durability: 0
   craft: {skill: fish, secondary: []}
-  kbcat: food
-  system: {weightBase: 1, valueBase: 1, qualityBase: 0, durabilityBase: 0}
+  templatePriority: 0
+  packFolder: food
+sohl: {}
 ---
 
 Crustacean meat, sweet and firm, pried from the shell and sold fresh by harbor fishmongers or preserved in salt. A seaside feast includes crab boiled and cracked at table; inland, salted crab is rarer and more prized. The meat dries slowly and spoils swiftly unless salted hard or smoked, making fresh crab a luxury of coastal towns.

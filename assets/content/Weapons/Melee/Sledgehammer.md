@@ -4,15 +4,18 @@ name: {full: Sledgehammer}
 type: weapongear
 description: "Massive twin-faced forge-hammer for breaching timber, stone, and mail."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-clawhammer, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-clawhammer
+  category: Axe
+  weight: 6
+  value: 25
+  durability: 10
   craft: {skill: mtlc, secondary: [wood]}
-  kbcat: axe
-  weaponType: Club
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 6
-    valueBase: 25
-    durabilityBase: 10
     heftBase: 18
     strikeModes:
       - shortcode: crush

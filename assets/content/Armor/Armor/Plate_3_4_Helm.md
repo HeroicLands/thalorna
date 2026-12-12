@@ -7,17 +7,17 @@ tags: []
 data:
   kind: armor
   icon: sohl-none-icon-crestedhelmet
+  armorType: 3/4-Helm
+  detailMaterial: Plate
+  material: Plate
+  weight: 5.3
+  value: 140
+  durability: 14
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
   templatePriority: 0
   packFolder: armorarmor
 sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: plate
-  armorType: 3/4-Helm
-  detailMaterial: Plate
   system:
-    weightBase: 5.3
-    valueBase: 140
-    durabilityBase: 14
     material: Plate
     locations:
       flexible: []

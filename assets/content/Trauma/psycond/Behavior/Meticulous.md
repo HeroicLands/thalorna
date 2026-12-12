@@ -4,8 +4,13 @@ name: {full: Meticulous}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 Meticulous refers to an individual's attention to detail, precision, and thoroughness in their work or tasks. A meticulous person is highly organized, careful, and sees that everything is done correctly, often double-checking their work to avoid mistakes. The trait is generally admired for the quality of the work it produces, but excessive meticulousness can lead to perfectionism, procrastination, or difficulty completing tasks due to an overemphasis on details.

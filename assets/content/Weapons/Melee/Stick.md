@@ -4,15 +4,18 @@ name: {full: Stick}
 type: weapongear
 description: "Plain ashwood walking-staff pressed into service by travelers in scuffle."
 tags: []
-data: {kind: weapon, icon: club, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: club
+  category: Club
+  weight: 1
+  value: 6
+  durability: 8
   craft: {skill: wood, secondary: []}
-  kbcat: club
-  weaponType: Club
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 1
-    valueBase: 6
-    durabilityBase: 8
     heftBase: 9
     strikeModes:
       - shortcode: crush

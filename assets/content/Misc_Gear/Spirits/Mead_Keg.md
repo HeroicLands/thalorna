@@ -4,11 +4,18 @@ name: {full: "Mead, Keg"}
 type: miscgear
 description: "Honey-fermented mead; poor lord's luxury; warmed in winter, poured at feasts."
 tags: [spirits]
-data: {kind: miscgear, icon: sohl-none-icon-beerstein, templatePriority: 0, packFolder: spirits}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-beerstein
+  category: spirits
+  weight: 88
+  value: 55
+  quality: 0
+  durability: 0
   craft: {skill: brew, secondary: []}
-  kbcat: spirits
-  system: {weightBase: 88, valueBase: 55, qualityBase: 0, durabilityBase: 0}
+  templatePriority: 0
+  packFolder: spirits
+sohl: {}
 ---
 
 A keg of honey-fermented mead. Bees produce honey; mead is the poor lord's luxury—warmed in winter, poured at feasts to mark abundance. A single keg may age for a year or more in a cellar, growing finer with time.

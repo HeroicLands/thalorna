@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "A small but ferocious mustelid whose rubbery, twisting hide lets it bite attackers even when pinned, fighting far above its thirty-five pounds."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-badger, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-badger, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d6+11
     end: 1d6+13

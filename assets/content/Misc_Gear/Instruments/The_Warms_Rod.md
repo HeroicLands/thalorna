@@ -7,12 +7,15 @@ tags: [kaan-sul, kalihara]
 data:
   kind: miscgear
   icon: icon-coinsbdg
+  category: instruments
+  weight: 0.4
+  value: 0
+  quality: 0
+  durability: 20
   templatePriority: null
   packFolder: instruments
   unique: true
-sohl:
-  kbcat: instruments
-  system: {weightBase: 0.4, valueBase: 0, qualityBase: 0, durabilityBase: 20}
+sohl: {}
 ---
 
 ## Overview {#overview}

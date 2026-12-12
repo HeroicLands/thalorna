@@ -4,15 +4,18 @@ name: {full: Crowbar}
 type: weapongear
 description: "Carpenter's iron tool; claw hooks and shaft bludgeons alike."
 tags: []
-data: {kind: weapon, icon: club, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: club
+  category: Club
+  weight: 6
+  value: 9
+  durability: 11
   craft: {skill: mtlc, secondary: [wood]}
-  kbcat: club
-  weaponType: Club
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 6
-    valueBase: 9
-    durabilityBase: 11
     heftBase: 16
     strikeModes:
       - shortcode: crush

@@ -8,6 +8,7 @@ tags: [mythic, image-needed]
 data:
   packFolder: mythic
   icon: sohl-none-icon-mountains
+  category: mythic
   templatePriority: null
   archetypes: []
   occupation: null
@@ -26,7 +27,6 @@ data:
     complexion: []
     extra_features: []
 sohl:
-  kbcat: mythic
   # Nobody fights a mountain-shaker. The one strike mode is what happens to a
   # party standing where it rolls over, and the attributes carry its scale.
   attrRollFormula:

@@ -4,16 +4,20 @@ name: {full: Plate Halfhelm}
 type: armorgear
 description: "Steel helm covering crown and sides; exposes face for visibility."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-barbute, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: plate
+data:
+  kind: armor
+  icon: sohl-none-icon-barbute
   armorType: Halfhelm
   detailMaterial: Plate
+  material: Plate
+  weight: 2.7
+  value: 140
+  durability: 14
+  craft: {skill: wpnc, secondary: [mtlc, mnrl]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 2.7
-    valueBase: 140
-    durabilityBase: 14
     material: Plate
     locations:
       flexible: []

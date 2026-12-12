@@ -4,15 +4,18 @@ name: {full: Battlesword}
 type: weapongear
 description: "Broad heavy blade for mounted sweeping cuts; pitched-field workhorse."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-broadsword, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-broadsword
+  category: Sword
+  weight: 7
+  value: 240
+  durability: 13
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: sword
-  weaponType: Sword
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 7
-    valueBase: 240
-    durabilityBase: 13
     heftBase: 18
     strikeModes:
       - shortcode: cut

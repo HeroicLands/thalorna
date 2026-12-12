@@ -4,16 +4,20 @@ name: {full: Silk Robe}
 type: armorgear
 description: "Elegant silk robe; luxurious garment for formal occasions and refinement."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-robe, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-robe
   armorType: Robe
   detailMaterial: Silk
+  material: Cloth
+  weight: 2
+  value: 715
+  durability: 7
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 2
-    valueBase: 715
-    durabilityBase: 7
     material: Cloth
     locations:
       flexible:

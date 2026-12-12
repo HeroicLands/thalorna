@@ -5,9 +5,8 @@ type: mystery
 subType: birthsign
 description: "The Ox: patient hands for field and workbench, slow of body, deaf to mysteries."
 tags: []
-data: {icon: icon-astrology, templatePriority: 0, packFolder: astrokyklos}
+data: {icon: icon-astrology, category: birthsign, templatePriority: 0, packFolder: astrokyklos}
 sohl:
-  kbcat: birthsign
   system:
     levelBase: 0
     skillAptitudes:

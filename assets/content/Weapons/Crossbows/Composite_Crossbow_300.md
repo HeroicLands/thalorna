@@ -4,15 +4,18 @@ name: {full: Composite Crossbow 300}
 type: weapongear
 description: "Three-hundred pound windlass-spanned arbalest; wall-breach devastating volley."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-crossbow, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-crossbow
+  category: Crossbow
+  weight: 9
+  value: 205
+  durability: 12
   craft: {skill: fltch, secondary: [wood, timb]}
-  kbcat: crossbow
-  weaponType: Crossbow
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 9
-    valueBase: 205
-    durabilityBase: 12
     heftBase: 0
     strikeModes:
       - shortcode: ranged

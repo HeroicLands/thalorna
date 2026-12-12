@@ -4,16 +4,20 @@ name: {full: Linen Leggings}
 type: armorgear
 description: "Light breathable leg coverings for warm climates and outdoor activities."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
   armorType: Leggings
   detailMaterial: Linen
+  material: Cloth
+  weight: 0.5
+  value: 18
+  durability: 5
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 0.5
-    valueBase: 18
-    durabilityBase: 5
     material: Cloth
     locations:
       flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc, lfootloc, rfootloc]

@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "A dark brown eagle holds its wings partly open, its white head turned to one side."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-eaglehead, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-eaglehead, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d4+2
     end: 1d6+7

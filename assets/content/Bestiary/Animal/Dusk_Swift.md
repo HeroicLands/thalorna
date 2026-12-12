@@ -5,9 +5,8 @@ type: being
 subType: creature
 description: "A sparrow-sized, slate-backed bird that feeds in the forest by day and flies home to the village gardens in a single streaming flock as the light fails."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-crowdive, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-crowdive, category: animal, templatePriority: 0}
 sohl:
-  kbcat: animal
   attrRollFormula:
     str: 1d4
     end: 1d4+2

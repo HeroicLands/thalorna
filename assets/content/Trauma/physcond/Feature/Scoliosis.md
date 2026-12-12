@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physfeature
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physfeature, system: {category: debility}}
+sohl: {system: {category: debility}}
 ---
 
 Scoliosis is a sideways bend of the spine, often into an "S" or "C" shape. The bent spine brings discomfort and a visible crookedness, and in severe cases it hampers movement, posture and even breathing. A person with scoliosis manages by changing how they move and work, and with the help of others.

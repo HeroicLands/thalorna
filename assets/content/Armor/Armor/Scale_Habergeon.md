@@ -4,16 +4,20 @@ name: {full: Scale Habergeon}
 type: armorgear
 description: "Scaled sleeveless jerkin; overlapping metal scales without sleeves."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-scalemail, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [hide, mtlc]}
-  kbcat: scale
+data:
+  kind: armor
+  icon: sohl-none-icon-scalemail
   armorType: Habergeon
   detailMaterial: Scale
+  material: Scale
+  weight: 24.8
+  value: 450
+  durability: 14
+  craft: {skill: wpnc, secondary: [hide, mtlc]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 24.8
-    valueBase: 450
-    durabilityBase: 14
     material: Scale
     locations:
       flexible: []

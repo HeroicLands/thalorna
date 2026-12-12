@@ -4,15 +4,18 @@ name: {full: Longbow 75}
 type: weapongear
 description: "Seventy-five pound village hunter's reliable bow; skirmish-worthy."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-pocketbow, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-pocketbow
+  category: Bow
+  weight: 2
+  value: 45
+  durability: 10
   craft: {skill: fltch, secondary: [wood, timb]}
-  kbcat: bow
-  weaponType: Bow
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 2
-    valueBase: 45
-    durabilityBase: 10
     heftBase: 12
     strikeModes:
       - shortcode: crush

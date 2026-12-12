@@ -4,8 +4,13 @@ name: {full: Optimism}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: disorder, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: disorders}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: disorder
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: disorders
+sohl: {system: {category: quirk}}
 ---
 
 Optimism is a hopeful view of life: the optimist expects good things to happen and trusts that hardships can be overcome. It is usually a healthy, helpful trait, but it varies in strength, and at its extreme it breeds false hopes and bad decisions.

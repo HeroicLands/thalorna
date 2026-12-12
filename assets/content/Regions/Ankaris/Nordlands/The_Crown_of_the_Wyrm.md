@@ -4,8 +4,14 @@ name: {full: The Crown of the Wyrm}
 type: miscgear
 description: "One of the three regalia of Tvarninda's quest—a crown of the wyrm, named with the Horn and the Spear in Tvarninda's visions of Njorven."
 tags: [artifact, regalia, nordlands]
-data: {kind: miscgear, templatePriority: null, packFolder: nordlands}
-sohl: {system: {weightBase: 3, valueBase: 0, durabilityBase: 15}}
+data:
+  kind: miscgear
+  weight: 3
+  value: 0
+  durability: 15
+  templatePriority: null
+  packFolder: nordlands
+sohl: {}
 ---
 
 The Crown of the Wyrm is one of the **three regalia** that [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]]'s visions name in connection with sealing away

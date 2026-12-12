@@ -4,16 +4,20 @@ name: {full: Russet Breeches}
 type: armorgear
 description: "Reddish-brown wool breeches; warm and hardy leg-wear."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-trousers, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-trousers
   armorType: Breeches
   detailMaterial: Russet
+  material: Cloth
+  weight: 0.5
+  value: 20
+  durability: 7
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 0.5
-    valueBase: 20
-    durabilityBase: 7
     material: Cloth
     locations: {flexible: [lthghloc, rthghloc, lkneeloc, rkneeloc], rigid: []}
     protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}

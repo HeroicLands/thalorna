@@ -4,16 +4,20 @@ name: {full: Sealskin Robe}
 type: armorgear
 description: "Water-resistant seal-fur robe; comfort for seafaring folk."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-robe, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: clothing
+  icon: sohl-none-icon-robe
   armorType: Robe
   detailMaterial: Sealskin
+  material: Leather
+  weight: 14
+  value: 950
+  durability: 11
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 14
-    valueBase: 950
-    durabilityBase: 11
     material: Leather
     locations:
       flexible:

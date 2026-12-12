@@ -4,15 +4,18 @@ name: {full: Battleaxe}
 type: weapongear
 description: "Massive double-bladed ash-haft for two-handed cleaves; line-breaker."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-battleaxe, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-battleaxe
+  category: Axe
+  weight: 6
+  value: 110
+  durability: 12
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: axe
-  weaponType: Axe
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 6
-    valueBase: 110
-    durabilityBase: 12
     heftBase: 17
     strikeModes:
       - shortcode: cut

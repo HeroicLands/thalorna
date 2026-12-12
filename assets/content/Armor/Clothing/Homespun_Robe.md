@@ -4,16 +4,20 @@ name: {full: Homespun Robe}
 type: armorgear
 description: "Simple homemade robe providing comfort and warmth for everyday."
 tags: []
-data: {kind: clothing, icon: sohl-none-icon-robe, templatePriority: 0, packFolder: clothing}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: cloth
+data:
+  kind: clothing
+  icon: sohl-none-icon-robe
   armorType: Robe
   detailMaterial: Homespun
+  material: Cloth
+  weight: 1
+  value: 25
+  durability: 5
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: clothing
+sohl:
   system:
-    weightBase: 1
-    valueBase: 25
-    durabilityBase: 5
     material: Cloth
     locations:
       flexible:

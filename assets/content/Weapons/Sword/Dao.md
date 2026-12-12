@@ -4,14 +4,17 @@ name: {full: Dao}
 type: weapongear
 description: "Curved single-edged blade gathering momentum through geometry."
 tags: []
-data: {kind: weapon, icon: icon-sword, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-sword
+  category: Sword
+  weight: 3
+  value: 156
+  durability: 12
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: sword
-  weaponType: Sword
   system:
-    weightBase: 3
-    valueBase: 156
-    durabilityBase: 12
     heftBase: 10
     strikeModes:
       cut:

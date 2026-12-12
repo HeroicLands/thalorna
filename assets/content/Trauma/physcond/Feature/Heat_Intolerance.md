@@ -7,9 +7,10 @@ tags: []
 data:
   kind: physcond
   icon: sohl-none-icon-battlegear
+  category: physfeature
   templatePriority: 0
   packFolder: traumaphysical
-sohl: {kbcat: physfeature, system: {category: trait}}
+sohl: {system: {category: trait}}
 ---
 
 Heat intolerance is an unusual sensitivity to heat: a person with it suffers in warm places where others are merely warm. It can grow into **heat illness** and, at its worst, **heat stroke**, which can kill if nothing is done. The sensitivity ranges from mild discomfort to being unable to manage in any warmth at all, and the stronger it grows, the greater the danger from the heat.

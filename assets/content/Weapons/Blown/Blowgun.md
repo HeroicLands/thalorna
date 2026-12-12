@@ -4,14 +4,17 @@ name: {full: Blowgun}
 type: weapongear
 description: "Silent hollow tube for poison darts; hunter's covert strike."
 tags: []
-data: {kind: weapon, icon: icon-blowgun, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-blowgun
+  category: Blown
+  weight: 1
+  value: 30
+  durability: 8
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: blown
-  weaponType: Blown
   system:
-    weightBase: 1
-    valueBase: 30
-    durabilityBase: 8
     heftBase: 10
     strikeModes:
       ranged:

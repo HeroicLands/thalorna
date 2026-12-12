@@ -4,16 +4,20 @@ name: {full: Rawhide Skirt}
 type: armorgear
 description: "Tough hide garment; leg coverage for hard labor."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-skirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: hide, secondary: []}
-  kbcat: leather
+data:
+  kind: armor
+  icon: sohl-none-icon-skirt
   armorType: Skirt
   detailMaterial: Rawhide
+  material: Leather
+  weight: 6.2
+  value: 160
+  durability: 11
+  craft: {skill: hide, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 6.2
-    valueBase: 160
-    durabilityBase: 11
     material: Leather
     locations:
       flexible: [plvisloc, lthghloc, rthghloc, lkneeloc, rkneeloc, lcalfloc, rcalfloc]

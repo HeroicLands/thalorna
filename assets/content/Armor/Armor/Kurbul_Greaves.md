@@ -4,16 +4,20 @@ name: {full: Kûrbúl Greaves}
 type: armorgear
 description: "Treated leather leg armor combining protection and flexibility with decorative patterns."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-greaves, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [hide]}
-  kbcat: kurbul
+data:
+  kind: armor
+  icon: sohl-none-icon-greaves
   armorType: Greaves
   detailMaterial: Kûrbúl
+  material: Kûrbúl
+  weight: 4.6
+  value: 60
+  durability: 13
+  craft: {skill: wpnc, secondary: [hide]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 4.6
-    valueBase: 60
-    durabilityBase: 13
     material: Kûrbúl
     locations: {flexible: [], rigid: [lcalfloc, rcalfloc]}
     protectionBase: {blunt: 4, edged: 6, piercing: 5, fire: 4}

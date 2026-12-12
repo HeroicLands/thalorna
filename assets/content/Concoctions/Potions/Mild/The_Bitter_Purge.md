@@ -5,15 +5,16 @@ type: concoctiongear
 subType: exotic
 description: "Clear greenish tinted draft; causes violent purging of body."
 tags: [mild-elixir]
-data: {kind: potion, icon: icon-potion, templatePriority: null, packFolder: mild}
-sohl:
-  system:
-    weightBase: 0.25
-    valueBase: 16
-    qualityBase: 0
-    durabilityBase: 5
-    potency: "mild"
-    strength: 0
+data:
+  kind: potion
+  icon: icon-potion
+  weight: 0.25
+  value: 16
+  quality: 0
+  durability: 5
+  templatePriority: null
+  packFolder: mild
+sohl: {system: {potency: "mild", strength: 0}}
 
 # hmk:
 #   name: "Potion, Emetic, Mild"

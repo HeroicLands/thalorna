@@ -4,15 +4,18 @@ name: {full: Bastard Sword}
 type: weapongear
 description: "Versatile straight blade for one or two hands; knight's choice."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-broadsword, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-broadsword
+  category: Sword
+  weight: 5
+  value: 185
+  durability: 12
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: sword
-  weaponType: Sword
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 5
-    valueBase: 185
-    durabilityBase: 12
     heftBase: 14
     strikeModes:
       - shortcode: cut

@@ -4,15 +4,18 @@ name: {full: Net}
 type: weapongear
 description: "Weighted mesh entangles limbs; gladiatorial disarm-and-strike with spear."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-fishingnet, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-fishingnet
+  category: Net
+  weight: 4
+  value: 50
+  durability: 9
   craft: {skill: txtl, secondary: [mtlc]}
-  kbcat: net
-  weaponType: Flail
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 4
-    valueBase: 50
-    durabilityBase: 9
     heftBase: 12
     strikeModes:
       - shortcode: envelop

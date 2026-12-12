@@ -4,15 +4,18 @@ name: {full: Wood Axe}
 type: weapongear
 description: "Heavy felling tool; slow-swinging militia arm pressed into service."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-battleaxe, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-battleaxe
+  category: Axe
+  weight: 5
+  value: 12
+  durability: 9
   craft: {skill: mtlc, secondary: [wood]}
-  kbcat: axe
-  weaponType: Axe
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 5
-    valueBase: 12
-    durabilityBase: 9
     heftBase: 16
     strikeModes:
       - shortcode: cut

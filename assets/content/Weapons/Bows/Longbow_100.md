@@ -4,15 +4,18 @@ name: {full: Longbow 100}
 type: weapongear
 description: "Hundred-pound yew warbow; footman archer's competent field standard."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-pocketbow, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-pocketbow
+  category: Bow
+  weight: 3
+  value: 55
+  durability: 10
   craft: {skill: fltch, secondary: [wood, timb]}
-  kbcat: bow
-  weaponType: Bow
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 3
-    valueBase: 55
-    durabilityBase: 10
     heftBase: 13
     strikeModes:
       - shortcode: crush

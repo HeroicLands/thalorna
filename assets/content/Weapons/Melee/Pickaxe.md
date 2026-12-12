@@ -4,15 +4,18 @@ name: {full: Pickaxe}
 type: weapongear
 description: "Mining tool with point and adze; siege and armor-cracking weapon."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-mining, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-mining
+  category: Axe
+  weight: 7
+  value: 18
+  durability: 9
   craft: {skill: mtlc, secondary: [wood]}
-  kbcat: axe
-  weaponType: Axe
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 7
-    valueBase: 18
-    durabilityBase: 9
     heftBase: 18
     strikeModes:
       - shortcode: impale

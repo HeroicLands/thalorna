@@ -4,16 +4,20 @@ name: {full: Quilted Sleeved Tunic}
 type: armorgear
 description: "Padded sleeved tunic; cold-weather garment with full-arm coverage."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: quilted
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Sleeved Tunic
   detailMaterial: Quilted
+  material: Quilted
+  weight: 9
+  value: 200
+  durability: 11
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 9
-    valueBase: 200
-    durabilityBase: 11
     material: Quilted
     locations:
       flexible:

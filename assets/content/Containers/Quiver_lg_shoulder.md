@@ -4,17 +4,17 @@ name: {full: "Quiver, lg (shoulder)"}
 type: containergear
 description: "Leather-wrapped wooden tube worn across back; keeps arrows accessible for archery."
 tags: []
-data: {kind: container, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: containers}
-sohl:
-  craft: {skill: hide, secondary: []}
-  system:
-    weightBase: 4
-    valueBase: 12
-    qualityBase: 0
-    durabilityBase: 8
-    maxCapacityBase: 2.5
-    craftCost: 7
-    craftTime: 15
+data:
+  kind: container
+  icon: sohl-none-icon-swapbag
+  weight: 4
+  value: 12
+  quality: 0
+  durability: 8
+  craft: {skill: hide, secondary: [], cost: 7, time: 15}
+  templatePriority: 0
+  packFolder: containers
+sohl: {system: {maxCapacityBase: 2.5}}
 ---
 
 A leather-wrapped wooden tube fitted with a leather strap for wearing across the back or shoulder, designed to keep arrows upright and accessible during a hunt or battle. The rigid frame prevents the arrows from breaking or tangling, and the open top allows quick draw without fumbling for individual shafts. A soldier or serious hunter carries one for sustained archery.

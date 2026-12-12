@@ -4,16 +4,20 @@ name: {full: Quilted Surcoat}
 type: armorgear
 description: "Stitched outer garment; layered insulation over other dress."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-shirt, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: quilted
+data:
+  kind: armor
+  icon: sohl-none-icon-shirt
   armorType: Surcoat
   detailMaterial: Quilted
+  material: Quilted
+  weight: 9.7
+  value: 220
+  durability: 11
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 9.7
-    valueBase: 220
-    durabilityBase: 11
     material: Quilted
     locations:
       flexible:

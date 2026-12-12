@@ -4,11 +4,18 @@ name: {full: Torch}
 type: miscgear
 description: "Pitch-wrapped oakwood torch; bright, hot flame; common guard light, expendable."
 tags: [lighting]
-data: {kind: miscgear, icon: sohl-none-icon-swapbag, templatePriority: 0, packFolder: lighting}
-sohl:
+data:
+  kind: miscgear
+  icon: sohl-none-icon-swapbag
+  category: lighting
+  weight: 1
+  value: 1
+  quality: 0
+  durability: 9
   craft: {skill: wood, secondary: []}
-  kbcat: lighting
-  system: {weightBase: 1, valueBase: 1, qualityBase: 0, durabilityBase: 9}
+  templatePriority: 0
+  packFolder: lighting
+sohl: {}
 ---
 
 A split length of oak or ash, thickly wrapped with pitch-soaked rags and bound with twine, carried alight to illuminate passages and courtyards. Torches burn bright and hot, casting sharp shadows; a guard holding a torch can see far but is himself seen clearly. They are cheap, expendable, and commonly carried by watch-wardens, miners, and anyone entering a lightless space for a short time.

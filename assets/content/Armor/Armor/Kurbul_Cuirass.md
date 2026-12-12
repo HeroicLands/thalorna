@@ -4,16 +4,20 @@ name: {full: Kûrbúl Cuirass}
 type: armorgear
 description: "Specially treated leather torso armor for those prioritizing agility."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-breastplate, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: wpnc, secondary: [hide]}
-  kbcat: kurbul
+data:
+  kind: armor
+  icon: sohl-none-icon-breastplate
   armorType: Cuirass
   detailMaterial: Kûrbúl
+  material: Kûrbúl
+  weight: 9.1
+  value: 120
+  durability: 13
+  craft: {skill: wpnc, secondary: [hide]}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 9.1
-    valueBase: 120
-    durabilityBase: 13
     material: Kûrbúl
     locations: {flexible: [], rigid: [thrxloc, abdmnloc]}
     protectionBase: {blunt: 4, edged: 6, piercing: 5, fire: 4}

@@ -4,14 +4,17 @@ name: {full: Dhal}
 type: weapongear
 description: "Brass-bossed circular shield; prestige and practical deflection."
 tags: []
-data: {kind: weapon, icon: icon-roundshield, templatePriority: null, packFolder: weapons}
+data:
+  kind: weapon
+  icon: icon-roundshield
+  category: Shield
+  weight: 5
+  value: 72
+  durability: 11
+  templatePriority: null
+  packFolder: weapons
 sohl:
-  kbcat: shield
-  weaponType: Shield
   system:
-    weightBase: 5
-    valueBase: 72
-    durabilityBase: 11
     heftBase: 10
     strikeModes:
       bash:

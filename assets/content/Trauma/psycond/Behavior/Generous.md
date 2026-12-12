@@ -4,8 +4,13 @@ name: {full: Generous}
 type: trauma
 subType: psycond
 tags: []
-data: {kind: quirk, icon: sohl-none-icon-battlegear, templatePriority: 0, packFolder: quirks}
-sohl: {kbcat: psybehavior, system: {category: quirk}}
+data:
+  kind: quirk
+  icon: sohl-none-icon-battlegear
+  category: psybehavior
+  templatePriority: 0
+  packFolder: quirks
+sohl: {system: {category: quirk}}
 ---
 
 A generous person gives or shares their goods, time and care with others and expects nothing back. They act with kindness and often put others' needs ahead of their own. Generosity is admired and does much good, but too much of it leads a person to neglect themselves or to be used by others.

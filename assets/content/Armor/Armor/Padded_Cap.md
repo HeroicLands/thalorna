@@ -4,16 +4,20 @@ name: {full: Padded Cap}
 type: armorgear
 description: "Cushioned head covering providing warmth for wear under helmets."
 tags: []
-data: {kind: armor, icon: sohl-none-icon-billedcap, templatePriority: 0, packFolder: armorarmor}
-sohl:
-  craft: {skill: txtl, secondary: []}
-  kbcat: padded
+data:
+  kind: armor
+  icon: sohl-none-icon-billedcap
   armorType: Cap
   detailMaterial: Padded
+  material: Padded
+  weight: 0.3
+  value: 8
+  durability: 10
+  craft: {skill: txtl, secondary: []}
+  templatePriority: 0
+  packFolder: armorarmor
+sohl:
   system:
-    weightBase: 0.3
-    valueBase: 8
-    durabilityBase: 10
     material: Padded
     locations: {flexible: [skullloc], rigid: []}
     protectionBase: {blunt: 2, edged: 2, piercing: 1, fire: 2}

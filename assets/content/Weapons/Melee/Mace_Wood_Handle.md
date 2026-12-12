@@ -4,15 +4,18 @@ name: {full: "Mace, Wood Handle"}
 type: weapongear
 description: "Flanged iron head on wooden shaft; footman and guard's bone-cracker."
 tags: []
-data: {kind: weapon, icon: sohl-none-icon-flangedmace, templatePriority: 0, packFolder: weapons}
-sohl:
+data:
+  kind: weapon
+  icon: sohl-none-icon-flangedmace
+  category: Club
+  weight: 3
+  value: 85
+  durability: 11
   craft: {skill: wpnc, secondary: [mtlc, mnrl]}
-  kbcat: club
-  weaponType: Club
+  templatePriority: 0
+  packFolder: weapons
+sohl:
   system:
-    weightBase: 3
-    valueBase: 85
-    durabilityBase: 11
     heftBase: 11
     strikeModes:
       - shortcode: crush
