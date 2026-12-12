@@ -28,7 +28,8 @@ data:
             how: the forts of the tribute road stand across the Marches
             knowledge: named
       who: [{ref: affiliation-empireakhlth, role: actor}, {ref: affiliation-okharis, role: victim}]
-      unresolved: ["how much the temple-cities paid, since the Khelathi record keeps no sum"]
+      unresolved:
+        - "what was given, and whether as tribute or guest-price; the Khelathi record keeps no sum"
 ---
 
 Okharis keeps no founding date, and its account of itself begins with a flame. A kingdom of herds and rain became one realm under three temple-cities, and its history touches the empire and Bethua at the frontier.

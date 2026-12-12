@@ -45,9 +45,9 @@ data:
         - by: affiliation-okharis
           says: >-
             The envoys were received with gifts and sent home with gifts, and what the Khelathi book as tribute the temple-cities remember as the guest-price of a long road.
-          agrees: disputes
+          agrees: full
       unresolved:
-        - how much the temple-cities paid, since the Khelathi record keeps no sum
+        - what was given, and whether as tribute or guest-price; the Khelathi record keeps no sum
         - whether any fort held a garrison after the sun-house closed
 ---
 
@@ -65,7 +65,7 @@ The South Marches have no river, and a column cannot cross them on what it bring
 
 ## Why It Failed
 
-The venture was the sun-house's and it ended with the sun-house. When the house closed in 1822 ST (289 BF) and the court went back to [[place-galezkara|Galezkara]], the new house had no use for a distant claim that cost a garrison a year in wells and grain. The carriers stopped coming east, the garrisons were called in, and the forts were left standing across a country nobody in the valley wanted to hold. The generation the venture lasted is the longest the Khelathi record admits.
+The venture was the sun-house's and it ended with the sun-house. When the house closed in 1822 ST (289 BF) and the court went back to [[place-galezkara|Galezkara]], the new house had no use for a distant claim that cost a garrison a year in wells and grain. The garrisons were called in, and the forts were left standing across a country nobody in the valley wanted to hold. The generation the venture lasted is the longest the Khelathi record admits.
 
 ## What It Left {#what-it-left}
 
