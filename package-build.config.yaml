@@ -1275,6 +1275,9 @@ exceptions:
     - rule: content.metre-beats
       address: lore-twodispersals
       reason: The song's three-beat line is received verse, which is kept as received and not rewritten to fill the metre.
+    - rule: affiliation.rank-excluded-missing
+      address: affiliation-leiwo
+      reason: Leiwo has only the Member standing and the owner permits no level-zero excluded standing.
 
 sql:
     memoryLimit: 6 GB
