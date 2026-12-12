@@ -62,7 +62,7 @@ The anniversary of [[place-bldfldtiravlen|Tiravlen]] is kept indoors by the vill
 
 ## The March
 
-The legions came ashore below [[place-aureliane|Aurelane]] about 72 AF. The colony on the great road had been a town of Vilérian settlers for two centuries, and it gave them a landing, a road and a gate. They marched north-east up the river roads toward the uplands, where the Tanevar kings held the richest basin they had, the shore of [[place-tiravellake|Lake Tiravel]]. It was the one place worth the cost of fighting for, and the kings gathered their hosts there rather than let it be taken.
+The legions came ashore below [[place-aureliane|Aurelane]] about 72 AF. The colony on the great road had been a town of Vilérian settlers for nearly two centuries, and it gave them a landing, a road and a gate. They marched north-east up the river roads toward the uplands, where the Tanevar kings held the richest basin they had, the shore of [[place-tiravellake|Lake Tiravel]]. It was the one place worth the cost of fighting for, and the kings gathered their hosts there rather than let it be taken.
 
 ## The Shore
 

@@ -44,7 +44,7 @@ has acquired a throne. Jalnasdal regards Aurelane as a very expensive library.
 ## The Stones
 
 The city is built of and on the empire. Its aqueduct still runs; its grid still governs streets laid
-out for a garrison that left eight hundred years ago; its forum is a market and its basilica is a
+out for a garrison that left about seven hundred and twenty years ago; its forum is a market and its basilica is a
 court, both still doing approximately what they were built for.
 
 This continuity is Provénzia's strongest claim to being the true heir of Vilérian civilization in the
