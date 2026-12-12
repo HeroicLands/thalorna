@@ -764,6 +764,9 @@ packageBuild:
               url: modules/thalorna/assets/images/media/thalornabanner.webp
         socket: true
 guards:
+    culture-profile:
+        - code: culture-profile.missing
+          description: A culture has an appearance profile or inherits one.
     earth-names:
         - code: earth-names.proper-name
           description: A note names no Earth proper name.
@@ -789,6 +792,12 @@ guards:
         - code: governance.no-throne
           description: The Empire's first office is its throne.
 exceptions:
+    - rule: culture-profile.missing
+      address: lore-charvadclt
+      reason: A Charvad person is four to eight gliders, with no human frame, hair or height.
+    - rule: culture-profile.missing
+      address: lore-grukarclt
+      reason: A Grukar is a six-limbed insect in a jointed shell, with no human frame, skin, hair or face.
     - rule: settlement.urban-share
       address: affiliation-besikar
       reason: The territorial total is the polity's stated population and the listed settlements are a small part of its people; the villages are unlisted. Besikar is a capital with the Grand Harbor and an international port, so its urban share exceeds the ceiling.

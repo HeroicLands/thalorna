@@ -301,12 +301,16 @@ or whose address matches no note, fails `lint:coverage`; when a new being covers
 an archetype that an entry waives, delete the entry. A `lint:earth-names`
 finding in a note and a finding of the governance guard over Hellád and
 Zerathia are waived the same way; the `guards` section of the same file
-declares the `earth-names.*` and `governance.*` rules those entries name. An
+declares the `earth-names.*`, `governance.*` and `culture-profile.*` rules
+those entries name. An
 `earth-names.*` entry that waives no finding, or whose address matches no note,
 fails `lint:earth-names`. The governance guard has no command of its own: it
 runs in `node --test utils/xerathia-governance.test.mjs`, which also audits
 every `governance.*` entry, the Hellád ones included, and fails on an unused or
 unmatched entry.
+`node --test utils/culture-profiles.test.mjs` waives a
+`culture-profile.missing` finding for a culture whose people have no human
+body, and fails on an unused or unmatched entry.
 
 `lint:earth-names` reads note content. A README beside the notes that does not
 open on frontmatter is a guide, not a note, so no entry addresses it; where a

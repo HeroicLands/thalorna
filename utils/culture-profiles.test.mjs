@@ -6,6 +6,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import test from "node:test";
+import { createExceptionGuard } from "@heroiclands/package-build/engine/exception-run";
 import YAML from "yaml";
 
 const ROOT = "assets/content";
@@ -76,18 +77,20 @@ test("every culture resolves the language its people speak", () => {
     assert.deepEqual(missing, []);
 });
 
-/** Cultures whose people have no human body to profile, keyed by shortcode, with the reason. */
-const noHumanBody = {
-    charvadclt: "A Charvad person is four to eight gliders, with no human frame, hair or height.",
-    grukarclt:
-        "A Grukar is a six-limbed insect in a jointed shell, with no human frame, skin, hair or face.",
-};
-
-test("every culture states an appearance profile", () => {
+test("every culture states an appearance profile", async () => {
+    const guard = createExceptionGuard({ name: "culture-profile" });
+    const address = (culture) => `${config.contentPackage}-note-lore-${culture.front.shortcode}`;
+    guard.registerNotes(cultures.map(address));
     const missing = cultures
-        .filter((culture) => !noHumanBody[culture.front.shortcode] && !cultureProfile(culture))
+        .filter((culture) => !cultureProfile(culture))
+        .filter(
+            (culture) =>
+                !guard.suppress({ rule: "culture-profile.missing", address: address(culture) }),
+        )
         .map(({ file }) => `${file}: no data.appearanceProfile`);
+    const audit = await guard.finish();
     assert.deepEqual(missing, []);
+    assert.deepEqual(audit.findings, []);
 });
 
 /** The cultures of Zerathia's peoples, by shortcode. */
