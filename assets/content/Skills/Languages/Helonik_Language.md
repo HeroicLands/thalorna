@@ -85,7 +85,7 @@ data:
       replaces: vowel
       examples: ["Mérith- > Mérithikos"]
     - form: "-os"
-      gloss: "a man's name of the old stock"
+      gloss: "a man's name or a place name of the old stock"
       attaches: "replaces a closing vowel"
       replaces: vowel
       examples: ["Lothan- > Lothanos"]
@@ -110,7 +110,7 @@ data:
       replaces: vowel
       examples: ["Timari- > Timaritha"]
     - form: "-ia"
-      gloss: "a woman's name of the old stock"
+      gloss: "a woman's name or place name of the old stock"
       attaches: "replaces a closing vowel"
       replaces: vowel
       examples: ["Sfrad- > Sfradia"]
@@ -7247,7 +7247,7 @@ The article is the family's badge: the schools say _as_, _as_ and _ath_ for the 
 
 **A Bethuan** is named in the register she lives in. The feminine register gives a woman's name in _-a_, _-ia_ or _-e_ and keeps every _th_; a priestess's name takes _-issa_, the office-ending that also makes the titles of the realm, and a high priestess alone takes _-e_. A man's name in the practical register is the Helonik one with the island's sounds, _-os_ with the _o_ held long; in a formal document the same man is entered under his mother's house. [[being-juthrjmthn|Júthara Jamithon]] is Júthara of the house Jamithon. The short name a Bethuan answers to is the given name's first two syllables with the first vowel held long: _Júthara_ is _Jutha_ to her sisters.
 
-**A place** of the old stock is a root with _-on_, _-ea_, _-ia_ or _-os_: _Elaispedhon_, _Poltharea_, _Kalidria_. A Bizarian town takes the schools' spelling and is most often a compound whose first word describes the second, or a root with _-ion_, the place of it: _Krusteikhos_ is the gold wall, _Argirteikhos_ the silver one, _Karvashion_ the caravan-place. A Bethuan town is named in the feminine register, in _-a_: _Bethura_, _Oshira_, _Sehela_.
+**A place** of the old stock is a root with _-on_, _-ea_, _-ia_ or _-os_: _Elaispedhon_, _Poltharea_, _Nevaria_, _Ghenthos_. A Bizarian town takes the schools' spelling and is most often a compound whose first word describes the second, or a root with _-ion_, the place of it: _Krusteikhos_ is the gold wall, _Argirteikhos_ the silver one, _Karvashion_ the caravan-place. A Bethuan town is named in the feminine register, in _-a_: _Bethura_, _Oshira_, _Sehela_.
 
 **An office** is the stem of what the officer does with _-ir_ or _-or_: arsir, the one who presides; strátimor, the one who commands; agóranir, the one who wardens the market. Bethua makes the same offices with _-issa_: a woman who commands is a Stratégissa, a woman who keeps the writ a Grammatissa.
 
