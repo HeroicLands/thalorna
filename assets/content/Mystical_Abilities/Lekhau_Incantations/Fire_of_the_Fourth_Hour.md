@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Calls down the sun's heat on a place, with the force it carries at the height of the day."
 tags: [gethunu-lekhau, incantation]
-data: {kind: incantation, icon: garathenuqa, templatePriority: null, packFolder: regkhmys}
+data:
+  kind: incantation
+  icon: garathenuqa
+  assocAffiliation: thalorna-note-affiliation-garathenuqa
+  templatePriority: null
+  packFolder: regkhmys
 sohl:
   system:
     assocSkillCode: lekhauathenq

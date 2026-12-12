@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Crystalline arcane bubble encloses target; blocks magic and prevents escape."
 tags: []
-data: {kind: spell, icon: icon-circle, templatePriority: null, packFolder: spells}
+data:
+  kind: spell
+  icon: icon-circle
+  assocAffiliation: thalorna-note-affiliation-kentra
+  templatePriority: null
+  packFolder: spells
 sohl:
   system:
     assocSkillCode: kentra

@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Pillars of concentrated light descending; scorches and ignites targets."
 tags: []
-data: {kind: spell, icon: icon-wind, templatePriority: null, packFolder: spells}
+data:
+  kind: spell
+  icon: icon-wind
+  assocAffiliation: thalorna-note-affiliation-zefaris
+  templatePriority: null
+  packFolder: spells
 sohl:
   system:
     assocSkillCode: zefaris

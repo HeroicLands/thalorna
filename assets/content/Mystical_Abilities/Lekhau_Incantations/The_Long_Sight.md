@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Grants sight of a distant place, provided the sun is standing on it."
 tags: [gethunu-lekhau, incantation]
-data: {kind: incantation, icon: garathenuqa, templatePriority: null, packFolder: regkhmys}
+data:
+  kind: incantation
+  icon: garathenuqa
+  assocAffiliation: thalorna-note-affiliation-garathenuqa
+  templatePriority: null
+  packFolder: regkhmys
 sohl:
   system:
     assocSkillCode: lekhauathenq

@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Brings a work of craft to exactness, so that it carries a working reliably."
 tags: [gethunu-lekhau, incantation]
-data: {kind: incantation, icon: garqeltnu, templatePriority: null, packFolder: regkhmys}
+data:
+  kind: incantation
+  icon: garqeltnu
+  assocAffiliation: thalorna-note-affiliation-garqeltnu
+  templatePriority: null
+  packFolder: regkhmys
 sohl:
   system:
     assocSkillCode: lekhauqeltnu

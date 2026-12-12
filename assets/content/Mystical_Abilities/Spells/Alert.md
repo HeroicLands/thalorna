@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Traces invisible boundary; warns caster of crossers with sensation."
 tags: []
-data: {kind: spell, icon: icon-circle, templatePriority: null, packFolder: spells}
+data:
+  kind: spell
+  icon: icon-circle
+  assocAffiliation: thalorna-note-affiliation-kentra
+  templatePriority: null
+  packFolder: spells
 sohl:
   system:
     assocSkillCode: kentra

@@ -30,7 +30,7 @@ data:
   population: {actual: null}
   economy: []
   lore: []
-  parents: []
+  parents: [thalorna-note-affiliation-zemorhodhis]
   relations: {}
   packFolder: affiliationszemorhodhis
 sohl: {system: {commonSkills: []}}

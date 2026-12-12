@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Joins worked stone so that the join is as sound as the stone."
 tags: [gethunu-lekhau, incantation]
-data: {kind: incantation, icon: garqeltnu, templatePriority: null, packFolder: regkhmys}
+data:
+  kind: incantation
+  icon: garqeltnu
+  assocAffiliation: thalorna-note-affiliation-garqeltnu
+  templatePriority: null
+  packFolder: regkhmys
 sohl:
   system:
     assocSkillCode: lekhauqeltnu

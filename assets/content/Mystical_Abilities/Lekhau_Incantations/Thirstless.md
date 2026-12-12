@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Sustains a person without water for as long as the working holds."
 tags: [gethunu-lekhau, incantation]
-data: {kind: incantation, icon: gargezrulutu, templatePriority: null, packFolder: regkhmys}
+data:
+  kind: incantation
+  icon: gargezrulutu
+  assocAffiliation: thalorna-note-affiliation-gargezrulutu
+  templatePriority: null
+  packFolder: regkhmys
 sohl:
   system:
     assocSkillCode: lekhaugezrlt

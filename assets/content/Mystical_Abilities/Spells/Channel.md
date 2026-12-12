@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Caster becomes conduit; channels another's magic through own body."
 tags: []
-data: {kind: spell, icon: icon-water, templatePriority: null, packFolder: spells}
+data:
+  kind: spell
+  icon: icon-water
+  assocAffiliation: thalorna-note-affiliation-hidalis
+  templatePriority: null
+  packFolder: spells
 sohl:
   system:
     assocSkillCode: hidalis

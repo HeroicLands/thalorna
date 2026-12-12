@@ -58,7 +58,7 @@ data:
   population: {actual: null}
   economy: []
   lore: []
-  parents: [vrnkpnthn]
+  parents: [thalorna-note-affiliation-varnuka, thalorna-note-affiliation-vrnkpnthn]
   relations:
     vrnkpnthn: aligned
     triyangasampradeya: rival

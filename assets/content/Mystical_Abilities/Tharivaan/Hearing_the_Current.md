@@ -5,7 +5,12 @@ type: mysticalability
 subType: divination
 description: "A person one of Kalihara’s current-stones answers knows, hour by hour, whether that stone is running, which is why the island’s pilots are chosen from those it answers."
 tags: [tharivaan]
-data: {kind: divination, icon: icon-divination, templatePriority: null, packFolder: tharivaan}
+data:
+  kind: divination
+  icon: icon-divination
+  assocAffiliation: thalorna-note-affiliation-tharivaan
+  templatePriority: null
+  packFolder: tharivaan
 sohl:
   system:
     assocSkillCode: ""

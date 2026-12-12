@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Prismatic light fracturing; causes deep disorientation and vertigo."
 tags: []
-data: {kind: spell, icon: icon-wind, templatePriority: null, packFolder: spells}
+data:
+  kind: spell
+  icon: icon-wind
+  assocAffiliation: thalorna-note-affiliation-zefaris
+  templatePriority: null
+  packFolder: spells
 sohl:
   system:
     assocSkillCode: zefaris

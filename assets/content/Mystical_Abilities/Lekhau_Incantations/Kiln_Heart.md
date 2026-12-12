@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Permits a person or a working to endure extremes of heat unharmed."
 tags: [gethunu-lekhau, incantation]
-data: {kind: incantation, icon: gargezrulutu, templatePriority: null, packFolder: regkhmys}
+data:
+  kind: incantation
+  icon: gargezrulutu
+  assocAffiliation: thalorna-note-affiliation-gargezrulutu
+  templatePriority: null
+  packFolder: regkhmys
 sohl:
   system:
     assocSkillCode: lekhaugezrlt

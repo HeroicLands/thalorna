@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Creates shadow veil; conceals appearance within darkness."
 tags: []
-data: {kind: spell, icon: icon-wind, templatePriority: null, packFolder: spells}
+data:
+  kind: spell
+  icon: icon-wind
+  assocAffiliation: thalorna-note-affiliation-zefaris
+  templatePriority: null
+  packFolder: spells
 sohl:
   system:
     assocSkillCode: zefaris

@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Reads the true state of a body of water—its depth, its course, and what it will do next."
 tags: [gethunu-lekhau, incantation]
-data: {kind: incantation, icon: garnlghkhlth, templatePriority: null, packFolder: regkhmys}
+data:
+  kind: incantation
+  icon: garnlghkhlth
+  assocAffiliation: thalorna-note-affiliation-garnlghkhlth
+  templatePriority: null
+  packFolder: regkhmys
 sohl:
   system:
     assocSkillCode: lekhnlghkhlt

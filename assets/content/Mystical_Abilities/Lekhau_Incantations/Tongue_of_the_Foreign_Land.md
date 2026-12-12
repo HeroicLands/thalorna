@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Permits speech and understanding of a language the practitioner does not know."
 tags: [gethunu-lekhau, incantation]
-data: {kind: incantation, icon: garrethzethu, templatePriority: null, packFolder: regkhmys}
+data:
+  kind: incantation
+  icon: garrethzethu
+  assocAffiliation: thalorna-note-affiliation-garrethzethu
+  templatePriority: null
+  packFolder: regkhmys
 sohl:
   system:
     assocSkillCode: lekhaurthzth

@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Force blast knocks enemies away; may stun or disorient."
 tags: []
-data: {kind: spell, icon: icon-anvilbdg, templatePriority: null, packFolder: spells}
+data:
+  kind: spell
+  icon: icon-anvilbdg
+  assocAffiliation: thalorna-note-affiliation-sideris
+  templatePriority: null
+  packFolder: spells
 sohl:
   system:
     assocSkillCode: sideris

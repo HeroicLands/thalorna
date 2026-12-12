@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Desiccates target, causing severe thirst and weakening."
 tags: []
-data: {kind: spell, icon: icon-firebdg, templatePriority: null, packFolder: spells}
+data:
+  kind: spell
+  icon: icon-firebdg
+  assocAffiliation: thalorna-note-affiliation-pirethos
+  templatePriority: null
+  packFolder: spells
 sohl:
   system:
     assocSkillCode: pirethos

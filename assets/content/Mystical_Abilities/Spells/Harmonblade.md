@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Blade sings with resonant force; strikes echo with doubled damage."
 tags: []
-data: {kind: spell, icon: icon-anvilbdg, templatePriority: null, packFolder: spells}
+data:
+  kind: spell
+  icon: icon-anvilbdg
+  assocAffiliation: thalorna-note-affiliation-sideris
+  templatePriority: null
+  packFolder: spells
 sohl:
   system:
     assocSkillCode: sideris

@@ -5,7 +5,12 @@ type: mysticalability
 subType: divination
 description: "A person one of Kalihara’s works answers feels the moment that work dies, wherever that person is, and is answered by it no longer."
 tags: [tharivaan]
-data: {kind: divination, icon: icon-divination, templatePriority: null, packFolder: tharivaan}
+data:
+  kind: divination
+  icon: icon-divination
+  assocAffiliation: thalorna-note-affiliation-tharivaan
+  templatePriority: null
+  packFolder: tharivaan
 sohl:
   system:
     assocSkillCode: ""

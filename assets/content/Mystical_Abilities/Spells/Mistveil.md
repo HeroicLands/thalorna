@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Fog obscuring large area; hides enemies and muffles sound."
 tags: []
-data: {kind: spell, icon: icon-wind, templatePriority: null, packFolder: spells}
+data:
+  kind: spell
+  icon: icon-wind
+  assocAffiliation: thalorna-note-affiliation-zefaris
+  templatePriority: null
+  packFolder: spells
 sohl:
   system:
     assocSkillCode: zefaris

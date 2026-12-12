@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Reshapes a living body within its own nature, painfully and permanently."
 tags: [gethunu-lekhau, incantation]
-data: {kind: incantation, icon: garqeltnu, templatePriority: null, packFolder: regkhmys}
+data:
+  kind: incantation
+  icon: garqeltnu
+  assocAffiliation: thalorna-note-affiliation-garqeltnu
+  templatePriority: null
+  packFolder: regkhmys
 sohl:
   system:
     assocSkillCode: lekhauqeltnu

@@ -5,7 +5,12 @@ type: mysticalability
 subType: divination
 description: "A work of Kalihara that is working badly begins to answer someone new, who from that day knows that work and its state, even a work never seen."
 tags: [tharivaan]
-data: {kind: divination, icon: icon-divination, templatePriority: null, packFolder: tharivaan}
+data:
+  kind: divination
+  icon: icon-divination
+  assocAffiliation: thalorna-note-affiliation-tharivaan
+  templatePriority: null
+  packFolder: tharivaan
 sohl:
   system:
     assocSkillCode: ""

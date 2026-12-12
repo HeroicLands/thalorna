@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Closes and mends serious injury, in proportion to the practitioner's own strength."
 tags: [gethunu-lekhau, incantation]
-data: {kind: incantation, icon: garnlghkhlth, templatePriority: null, packFolder: regkhmys}
+data:
+  kind: incantation
+  icon: garnlghkhlth
+  assocAffiliation: thalorna-note-affiliation-garnlghkhlth
+  templatePriority: null
+  packFolder: regkhmys
 sohl:
   system:
     assocSkillCode: lekhnlghkhlt

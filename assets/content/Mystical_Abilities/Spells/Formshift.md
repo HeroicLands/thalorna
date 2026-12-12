@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Target's shape shifts; body transforms into beast or humanoid form."
 tags: []
-data: {kind: spell, icon: icon-anvilbdg, templatePriority: null, packFolder: spells}
+data:
+  kind: spell
+  icon: icon-anvilbdg
+  assocAffiliation: thalorna-note-affiliation-sideris
+  templatePriority: null
+  packFolder: spells
 sohl:
   system:
     assocSkillCode: sideris

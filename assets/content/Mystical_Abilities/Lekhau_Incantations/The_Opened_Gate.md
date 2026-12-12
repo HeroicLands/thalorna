@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Opens a way through a sealed boundary between the living world and the Zulaten, for a stated interval."
 tags: [gethunu-lekhau, incantation]
-data: {kind: incantation, icon: garithnetau, templatePriority: null, packFolder: regkhmys}
+data:
+  kind: incantation
+  icon: garithnetau
+  assocAffiliation: thalorna-note-affiliation-garithnetau
+  templatePriority: null
+  packFolder: regkhmys
 sohl:
   system:
     assocSkillCode: lekhauithnet

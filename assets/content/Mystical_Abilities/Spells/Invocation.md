@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Summoned wind-spirit scouting terrain and engaging in aerial combat."
 tags: []
-data: {kind: spell, icon: icon-wind, templatePriority: null, packFolder: spells}
+data:
+  kind: spell
+  icon: icon-wind
+  assocAffiliation: thalorna-note-affiliation-zefaris
+  templatePriority: null
+  packFolder: spells
 sohl:
   system:
     assocSkillCode: zefaris

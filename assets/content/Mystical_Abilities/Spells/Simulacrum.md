@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Creates temporary duplicate; copy mimics appearance and mannerism."
 tags: []
-data: {kind: spell, icon: icon-circle, templatePriority: null, packFolder: spells}
+data:
+  kind: spell
+  icon: icon-circle
+  assocAffiliation: thalorna-note-affiliation-kentra
+  templatePriority: null
+  packFolder: spells
 sohl:
   system:
     assocSkillCode: kentra

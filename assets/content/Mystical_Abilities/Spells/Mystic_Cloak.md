@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Shimmering aura rendering caster invisible to magical perception."
 tags: []
-data: {kind: spell, icon: icon-divination, templatePriority: null, packFolder: spells}
+data:
+  kind: spell
+  icon: icon-divination
+  assocAffiliation: thalorna-note-affiliation-neumenos
+  templatePriority: null
+  packFolder: spells
 sohl:
   system:
     assocSkillCode: neumenos

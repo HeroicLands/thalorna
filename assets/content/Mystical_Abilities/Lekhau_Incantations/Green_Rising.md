@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Accelerates the growth of living plants to a stated stage."
 tags: [gethunu-lekhau, incantation]
-data: {kind: incantation, icon: garnlghkhlth, templatePriority: null, packFolder: regkhmys}
+data:
+  kind: incantation
+  icon: garnlghkhlth
+  assocAffiliation: thalorna-note-affiliation-garnlghkhlth
+  templatePriority: null
+  packFolder: regkhmys
 sohl:
   system:
     assocSkillCode: lekhnlghkhlt

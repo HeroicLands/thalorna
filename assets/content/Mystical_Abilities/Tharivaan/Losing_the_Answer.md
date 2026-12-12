@@ -5,7 +5,12 @@ type: mysticalability
 subType: divination
 description: "A work of Kalihara that is working badly stops answering someone it has answered, who knows the answering has left and that the work is not dead."
 tags: [tharivaan]
-data: {kind: divination, icon: icon-divination, templatePriority: null, packFolder: tharivaan}
+data:
+  kind: divination
+  icon: icon-divination
+  assocAffiliation: thalorna-note-affiliation-tharivaan
+  templatePriority: null
+  packFolder: tharivaan
 sohl:
   system:
     assocSkillCode: ""

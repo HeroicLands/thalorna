@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Caster merges with nearby liquid; moves through as substance."
 tags: []
-data: {kind: spell, icon: icon-tree, templatePriority: null, packFolder: spells}
+data:
+  kind: spell
+  icon: icon-tree
+  assocAffiliation: thalorna-note-affiliation-fisera
+  templatePriority: null
+  packFolder: spells
 sohl:
   system:
     assocSkillCode: fisera

@@ -5,7 +5,12 @@ type: mysticalability
 subType: arcaneincantation
 description: "Permits passage by night unremarked by anything that walks it."
 tags: [gethunu-lekhau, incantation]
-data: {kind: incantation, icon: garithnetau, templatePriority: null, packFolder: regkhmys}
+data:
+  kind: incantation
+  icon: garithnetau
+  assocAffiliation: thalorna-note-affiliation-garithnetau
+  templatePriority: null
+  packFolder: regkhmys
 sohl:
   system:
     assocSkillCode: lekhauithnet

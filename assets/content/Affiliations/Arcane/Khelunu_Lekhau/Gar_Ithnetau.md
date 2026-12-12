@@ -53,7 +53,7 @@ data:
   population: {actual: null}
   economy: []
   lore: [khelunulekha]
-  parents: []
+  parents: [thalorna-note-affiliation-khelunulekha]
   relations: {khelathpnthn: aligned, wethur: aligned, hezmuiri: aligned, garathenuqa: aligned}
   packFolder: regkhaff
 sohl: {system: {commonSkills: []}}
