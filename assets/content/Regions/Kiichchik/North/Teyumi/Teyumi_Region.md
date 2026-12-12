@@ -6,6 +6,7 @@ subType: region
 description: "Mesas, canyons and canal lowlands on the northern rim of the desert—the land of the Turquoise People, in Northern Kì'ìch'chik."
 tags: [region]
 data:
+  borders: [{to: chakultzklrgn, bearing: S}]
   culture: teyumiclt
   demonym: Teyumi
   lore: [teyumiclt]
