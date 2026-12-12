@@ -175,7 +175,7 @@ War gear and court gear. The Khelathi keep the two apart and take both seriously
 
 ## Culture and Society
 
-The culture note follows the Khelathi through the doctrine that shapes a life: the two ledgers, the closing of a person's obligations, and what the household owes its widows and its dead. What follows here is the society as a state sees it.
+[[lore-khelathiclt|Khelathi]] doctrine shapes a life through the two ledgers, the closing of a person's obligations, and what the household owes its widows and its dead.
 
 ### Social Structure
 
@@ -303,7 +303,7 @@ The empire has thirty-nine selatu, each under a hereditary Halzi'a. They differ 
 
 Galezkara is laid out along a single ceremonial axis aligned to the solstices, [[place-waluqaa|Wal-Uqa'a]] (the Sun's Road): the living city on the east bank, the sacred island of [[place-yathtelgu|Yath-Telgu]] midstream, and the royal necropolis of Zu-Gezer on the western desert shore, in the order of the sun's daily journey. Yath-Telgu is the primeval mound and carries the [[place-greattempluqaa|Great Temple of Uqa'a]], the palace, and the flood-gauge called [[place-themeasure|The Measure]]{.name}. The city's two greatest civic rites, the midsummer [Festival of the Coming-Forth]{.name data-type="lore/custom"} and the midwinter [Festival of the Going-Down]{.name data-type="lore/custom"}, fall when the sun rises and sets exactly down that road.
 
-Together the four classes hold the empire's nineteen million people. Each class note treats its most important selatu at length and rosters the rest.
+Together the four classes hold the empire's nineteen million people.
 
 ## Current Situation {#present}
 
@@ -339,7 +339,7 @@ The temple teachers divide [[lore-qettelgu|the Qet Telgu]] into ages, each opene
 - [[lore-akhpriestthr|The Priests' Thrones]] (2298 to 2500 ST): [[lore-eastroad|the Storm on the Eastern Road]], [[lore-vylconquest|the Vilérian Conquest]] and [[lore-foreignhs|the Closing of the Foreign House]].
 - [[lore-akhhsmeqes|The House of Meqes]] (2500 ST to the present): [[lore-childfloods|the Child of Three Floods]], [[lore-greatremovl|the Great Removal]] and [[lore-bethuasep|the Separation of Bethua]].
 
-Three of these wars left blood-fields, the ground the Khelathi call _zelqezat_ (the place of a battle left unread): Zel-Halzi, [[place-eleventhgran|the Eleventh Granary]] and [[place-chariotfld|the Chariot Field]] at [[place-khelaga|Khelaga]]. The note [[lore-bloodfield|Blood-fields]] gives the Khelathi account of them.
+Three of these wars left [[lore-bloodfield|blood-fields]], the ground the Khelathi call _zelqezat_ (the place of a battle left unread): Zel-Halzi, [[place-eleventhgran|the Eleventh Granary]] and [[place-chariotfld|the Chariot Field]] at [[place-khelaga|Khelaga]].
 
 ## Notable Features
 
@@ -363,9 +363,12 @@ The festival calendar
 
 ## Commerce and Currency
 
-The empire strikes no round coin. Its temples attest weight-pieces of copper, silver and gold in gezan and qelu units, and the Gar-Hálzi temple-treasuries do the banking. A familiar sealed piece passes at face value; unfamiliar metal is weighed and assayed. [[lore-aukhlthcrncy|The Au'Khelathu currency note]] gives the weights and exchange rates.
+The empire strikes no round coin. Its temples attest weight-pieces of copper, silver and gold in gezan and qelu units, and the Gar-Hálzi temple-treasuries do the banking. A familiar sealed piece passes at face value; unfamiliar metal is weighed and assayed.
 
 ## See Also
+
+[[lore-aukhlthcrncy|Au'Khelathu Currency]]
+: weights and exchange rates of the empire's currency
 
 [[lore-khelathiclt|Khelathi]]
 : the culture, its two ledgers and its dead

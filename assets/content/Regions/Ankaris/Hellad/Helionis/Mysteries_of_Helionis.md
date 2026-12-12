@@ -44,7 +44,7 @@ sohl: {system: {commonSkills: []}}
 
 Helionis keeps the faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] in the open, as civic business, and it keeps two things beside them that are its own: devotion to [[lore-zunelasdty|Zunelas]], the Veiled Dreamer, whom artists and mystics revere and who is the patron of [[place-kalydria2|Kalidria]], and the mystery cults, secret societies that promise their initiates deeper spiritual knowledge through revelation in stages. The cults are a distinctly Helionite supplement to the worship of the city-states. Some are purely spiritual. Several have real political influence.
 
-The [[affiliation-zunelas|Faith of Zunelas]] holds the goddess's worship wherever it is kept. This note is how the city-states of [[place-helionis|Helionis]] keep it, and what the cults add.
+The [[affiliation-zunelas|Faith of Zunelas]] holds the goddess's worship wherever it is kept. The city-states of [[place-helionis|Helionis]] keep that worship in their own way, and the mystery cults stand beside it.
 
 ## Belief {#belief}
 
