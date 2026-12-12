@@ -27,7 +27,7 @@ data:
     - peshtarclans
     - khazariclt
   parents: [aureldirgn]
-  routes: [{to: elavendre, bearing: SE, mode: ship, days: 5, terrain: [open-sea, coast]}]
+  routes: [{to: elavendre, bearing: SE, mode: ship, days: 3, terrain: [open-sea, coast]}]
   population: {actual: 670000}
   packFolder: eilwith
   culture: aelwythanclt
