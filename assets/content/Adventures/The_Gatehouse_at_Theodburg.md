@@ -177,3 +177,6 @@ The heir rides to Thornhaven alone and strikes his bargain with the War Chief in
 
 [[scenario-hrvstpy|The Harvest Pay]]
 : the campaign frame this scenario belongs to
+
+[[scenario-threewatchthd|The Three Watches at Theodburg]]{.show}
+: a siege at the shared fort after a witnessed bargain

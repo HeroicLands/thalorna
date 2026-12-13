@@ -91,3 +91,6 @@ The fort is a square of gray stone with a tower at the river corner and a barrac
 
 [[scenario-hrvstpy|The Harvest Pay]]{.show}
 : a campaign frame: the season from the late rain to the snow on the passes, when the Hosts' pay is in doubt
+
+[[scenario-threewatchthd|The Three Watches at Theodburg]]{.show}
+: a siege at the shared fort after a witnessed bargain

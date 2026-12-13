@@ -48,3 +48,6 @@ Traders and families cross the frontier at the landings and villages, and a Varo
 
 [[scenario-gthsthdbrg|The Gatehouse at Theodburg]]{.show}
 : a scenario: the heir of Brevavesh's bid to hold the shared fort at Theodburg again with a forest war-band
+
+[[scenario-threewatchthd|The Three Watches at Theodburg]]{.show}
+: a siege at the shared fort after a witnessed bargain
