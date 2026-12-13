@@ -10,7 +10,7 @@ data: {culture: khelathiclt, packFolder: regkhlore}
 
 A schoolmaster of [[affiliation-rethsaar|Reth'Sa'ar]] ends the first lesson the same way every year: "Write down only what is so. The Library has it already, and he is reading over your shoulder."
 
-**The Eternal Library** is the celestial archive of [[lore-rethsaardty|Reth'Sa'ar]], the Scribe of the Eternal Library. The [[lore-khelathiclt|Khelathi]] hold that it exists both within the world and beyond it. In its vaults the god inscribes every moment of creation with his ibis quill, so that nothing of importance is ever lost. No door in the world opens on it, and no temple claims to hold it: the library-temples of the empire, with their walls of scrolls and tablets, are the world's archives, and the Eternal Library is the one they stand beside.
+[The Eternal Library]{.name ref=lore-eternallibrary lang=en} is the celestial archive of [[lore-rethsaardty|Reth'Sa'ar]], the Scribe of the Eternal Library. The [[lore-khelathiclt|Khelathi]] hold that it exists both within the world and beyond it. In its vaults, the Khelathi say, the god inscribes every moment of creation with his ibis quill, so that nothing of importance is ever lost. No door in the world opens on it, and no temple claims to hold it: the library-temples of the empire, with their walls of scrolls and tablets, are the world's archives, and the Eternal Library is the one they stand beside.
 
 ## What It Holds
 

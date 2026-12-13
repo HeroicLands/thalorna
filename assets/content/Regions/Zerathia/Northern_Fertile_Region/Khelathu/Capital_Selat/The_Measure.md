@@ -18,7 +18,7 @@ data:
 
 A new apprentice at the Measure is made to read the cut cubits aloud from the bottom of the stair before he is given any other task. The keeper's rule for him is short: the number is read as the water stands, and it is not bent for the god-king or for anyone.
 
-**The Measure** is the igelu-gauge of [[place-galezkara|Galezkara]]: a graduated stone stair and shaft descending to the river at the upstream point of [[place-yathtelgu|Yath-Telgu]], where the river first strikes the sacred ground. Its walls are cut with the mark of every cubit of the flood. The priests of [[affiliation-uqaa|Uqa'a]] keep it, and the [[lore-khelathiclt|Khelathi]] treat it as the one instrument in the empire that cannot be commanded.
+[The Measure]{.name ref=place-themeasure lang=en} is the [igelu]{lang="khel"}-gauge of [[place-galezkara|Galezkara]]: a graduated stone stair and shaft descending to the river at the upstream point of [[place-yathtelgu|Yath-Telgu]], where the river first strikes the sacred ground. Its walls are cut with the mark of every cubit of the flood. The priests of [[affiliation-uqaa|Uqa'a]] keep it, and the [[lore-khelathiclt|Khelathi]] treat it as the one instrument in the empire that cannot be commanded.
 
 ## Inside {#inside}
 

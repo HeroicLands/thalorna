@@ -10,7 +10,7 @@ data: {culture: khelathiclt, packFolder: regkhlaw}
 
 "Walk your dead to the grave by daylight and be back on the ferry before dusk," a guard of the necropolis tells a family crossing for a burial. "After that the western fields belong to us."
 
-**The Western Estates** is the name for the funerary estates that the great houses of [[affiliation-empireakhlth|Au'Khelathu]] endow on the western bank. Death is the organizing preoccupation of Khelathi civilization, and a house that can afford it does not leave its dead to the common necropolis: it endows a house of its own, in the desert margin where the black land stops, so that its dead are prepared, laid in their own ground and fed for as long as the endowment lasts. The west is the direction of the dead, and the estates take their name from it.
+[The Western Estates]{.name ref=lore-westernestates lang=en} is the name for the funerary estates that the great houses of [[affiliation-empireakhlth|Au'Khelathu]] endow on the western bank. Death is the organizing preoccupation of Khelathi civilization, and a house that can afford it does not leave its dead to the common necropolis: it endows a house of its own, in the desert margin where the black land stops, so that its dead are prepared, laid in their own ground and fed for as long as the endowment lasts. The west is the direction of the dead, and the estates take their name from it.
 
 ## What an Estate Is
 

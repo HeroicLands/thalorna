@@ -60,7 +60,7 @@ data:
           agrees: full
 ---
 
-The [[affiliation-wrrscrcldnhrtrbs|Warrior's Circle]] exists to keep one oath, the [Old Promise]{.name data-type="lore/custom"}: no Dunhari blade is raised against another Dunhari while any outside enemy walks Dunhari land. **The Two Refusals of the Circle** are the two times it was asked to set the oath aside, and the price it paid for keeping it.
+The [[affiliation-wrrscrcldnhrtrbs|Warrior's Circle]] exists to keep one oath, the [Old Promise]{.name data-type="lore/custom" lang=en}: no Dunhari blade is raised against another Dunhari while any outside enemy walks Dunhari land. [The Two Refusals of the Circle]{.name ref=lore-circlrefusl lang=en} are the two times it was asked to set the oath aside, and the price it paid for keeping it.
 
 ## The Guest-Killer
 

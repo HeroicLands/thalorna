@@ -16,7 +16,7 @@ data:
 
 ## Overview {#overview}
 
-Caravan guides name the ring of dry stone north of the road and say that it holds no water. They go round it and tell a new driver to do the same. **The Burned Wells** lie beside the first of the forts on the eastern road, in [[place-khuqetmiglet|Khuqet-Miglet]]. They are a ring of wells filled with carcasses in the wake of a steppe host and never cleared.
+Caravan guides name the ring of dry stone north of the road and say that it holds no water. They go round it and tell a new driver to do the same. [The Burned Wells]{.name ref=place-burnedwells lang=en} lie beside the first of the forts on the eastern road, in [[place-khuqetmiglet|Khuqet-Miglet]]. They are a ring of wells filled with carcasses in the wake of a steppe host and never cleared.
 
 ## Who Holds It {#who-holds-it}
 
