@@ -18,7 +18,7 @@ data:
 
 ## Overview {#overview}
 
-**The Coast Road** is the one road of [[place-lisere|Lísere]]. It enters from [[place-lirve|Lirve]] at the southwest, where the cliffs give way to shingle, and runs northeast a short way behind the beach through [[place-harnasel|Harnasel]], [[place-hendrel|Hendrel]] and [[place-sarmelis|Sarmelis]], and on along the shore of [[place-liserebay|Lísere Bay]] to [[place-durmelen|Durmelen]] at the head of the bay. From the Lirve border to the fort the road follows roughly two hundred and fifty to three hundred miles of shore, about twenty days on foot in fair weather.
+[The Coast Road]{.name ref=place-coastroad lang=en} is the one road of [[place-lisere|Lísere]]. It enters from [[place-lirve|Lirve]] at the southwest, where the cliffs give way to shingle, and runs northeast a short way behind the beach through [[place-harnasel|Harnasel]], [[place-hendrel|Hendrel]] and [[place-sarmelis|Sarmelis]], and on along the shore of [[place-liserebay|Lísere Bay]] to [[place-durmelen|Durmelen]] at the head of the bay. From the Lirve border to the fort the road follows roughly two hundred and fifty to three hundred miles of shore, about twenty days on foot in fair weather.
 
 It keeps a short way behind the water on purpose. It is close enough to the shore to be reached in a hurry, and far enough back that a boat's crew coming over the shingle is seen from the nearest beacon before it reaches the road. The road is built for warning and for the levy's marching, and trade has made use of it.
 

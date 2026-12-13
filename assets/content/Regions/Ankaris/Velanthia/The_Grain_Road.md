@@ -18,7 +18,7 @@ data:
 
 ## Overview {#overview}
 
-**The Grain Road** is the wagon road of the [[place-velanthrgn|Velanthia Region]]'s lowland grain belt. It leaves the river gate of [[place-zhtvsh|Zhitavesh]], where the harvest of the lowland villages is counted into the princely granary and the great granary monastery, and runs south across the black-earth fields to [[place-tvskvsh|Tveskavesh]], the walled market town at the foot of [[place-krvgr|Karvogora]]. A day's ride short of the range it crosses a river at the [[place-frrygrnry|Ferry Granary]], the granary monastery that every wagon passes. From gate to gate is about five days with a loaded wagon.
+[The Grain Road]{.name ref=place-velgrainroad lang=en} is the wagon road of the [[place-velanthrgn|Velanthia Region]]'s lowland grain belt. It leaves the river gate of [[place-zhtvsh|Zhitavesh]], where the harvest of the lowland villages is counted into the princely granary and the great granary monastery, and runs south across the black-earth fields to [[place-tvskvsh|Tveskavesh]], the walled market town at the foot of [[place-krvgr|Karvogora]]. A day's ride short of the range it crosses a river at the [[place-frrygrnry|Ferry Granary]], the granary monastery that every wagon passes. From gate to gate is about five days with a loaded wagon.
 
 The road ends at Tveskavesh. There the wagons unload or change their teams for the pass road, which climbs the range at its lowest pass and comes down into the [[place-northrnmrch|Northern March]] toward [[place-khryshteikhos2|Krusteikhos]]. Grain goes south on the Grain Road, and ore and bar iron come back north on it from the mining towns of [[place-khaddaria|Khaddaria]].
 

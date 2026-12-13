@@ -18,7 +18,7 @@ data:
 
 ## Overview {#overview}
 
-**The River Road** runs up the river from the landward gate of [[place-brlvsh|Brelavesh]], the port and the one city of the [[place-velanthrgn|Velanthia Region]], to the river gate of [[place-brvvsh|Brevavesh]], the fortress town on the forest edge where the Grukar country begins. It follows the bank through the forest-steppe of the north-west, past the mills the port prince has bought upriver and the bluff of the [[place-hrsoks|Horse Oaks]], and in its last stretch it runs between the river and the trees. From gate to gate is about ten days on foot.
+[The River Road]{.name ref=place-velriverroad lang=en} runs up the river from the landward gate of [[place-brlvsh|Brelavesh]], the port and the one city of the [[place-velanthrgn|Velanthia Region]], to the river gate of [[place-brvvsh|Brevavesh]], the fortress town on the forest edge where the Grukar country begins. It follows the bank through the forest-steppe of the north-west, past the mills the port prince has bought upriver and the bluff of the [[place-hrsoks|Horse Oaks]], and in its last stretch it runs between the river and the trees. From gate to gate is about ten days on foot.
 
 It is the road by which the port pays the frontier. The silver that pays the wardens of the [[affiliation-prncdmbrvvsh|Princedom of Brevavesh]] is struck at the mint of Brelavesh each quarter and goes up this road under escort, and it reaches the forts late. The furs of the forest edge and the ransoms of the frontier come down it.
 

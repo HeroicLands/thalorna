@@ -18,7 +18,7 @@ data:
 
 ## Overview {#overview}
 
-**The Barge Run** is what the bargemen of the [[place-velanthrgn|Velanthia Region]] call the river passage from the landing of [[place-zhtvsh|Zhitavesh]], the seat of the grain princedom, down to the quays of [[place-brlvsh|Brelavesh]], the port. The surplus of the lowland granaries goes to market by it, sack by sack, in flat-bottomed barges that are poled and steered down the current and hauled back up it. Going down takes about five days in a good season. Coming back loaded with salt and iron takes twice that.
+[The Barge Run]{.name ref=place-velbargerun lang=en} is what the bargemen of the [[place-velanthrgn|Velanthia Region]] call the river passage from the landing of [[place-zhtvsh|Zhitavesh]], the seat of the grain princedom, down to the quays of [[place-brlvsh|Brelavesh]], the port. The surplus of the lowland granaries goes to market by it, sack by sack, in flat-bottomed barges that are poled and steered down the current and hauled back up it. Going down takes about five days in a good season. Coming back loaded with salt and iron takes twice that.
 
 It is the passage that binds the two princes who need each other most and trust each other least. The lowland prince's grain reaches the port's buyers by it, and the port's tolls and the port's silver come back up it. Each prince counts the barges at his own end, and the merchant houses count them at both.
 

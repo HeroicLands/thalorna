@@ -14,7 +14,7 @@ data:
   packFolder: hellad
 ---
 
-Every spring a rider leaves the fort for the coast with a sealed report addressed to the chancery in [[place-orzara|Orzara]], and every autumn the same rider comes back empty-handed, save the one autumn that brought a sealed reply the commander has not opened. **The Unpaid Fort** is a fortress of the Vilérian age in the interior mountains between [[place-helionis|Helionis]] and [[place-byzariargn|Bizaria]], and its commander has been writing to the [[affiliation-vylarinmpr|Empire]] since the Empire stopped paying him.
+Every spring a rider leaves the fort for the coast with a sealed report addressed to the chancery in [[place-orzara|Orzara]], and every autumn the same rider comes back empty-handed, save the one autumn that brought a sealed reply the commander has not opened. [The Unpaid Fort]{.name ref=place-unpaidfort lang=en} is a fortress of the Vilérian age in the interior mountains between [[place-helionis|Helionis]] and [[place-byzariargn|Bizaria]], and its commander has been writing to the [[affiliation-vylarinmpr|Empire]] since the Empire stopped paying him.
 
 ## The Commission {#history}
 
