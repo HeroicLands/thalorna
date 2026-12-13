@@ -72,11 +72,11 @@ He cannot compromise on the ground, and a lord who will not wait can make him lo
 
 ### Companions
 
-- [[being-tkltslishkl|Tik'il Ts'ul Ishkul]]: the Ch'alish Pu'itz, who backs his refusals.
+- [[being-tkltslishkl|Tik'il Ts'ul Ishkul]]: the Ch'alish Pu'its, who backs his refusals.
 
 ### Patrons
 
-The Ch'alish Pu'itz of the branch.
+The Ch'alish Pu'its of the branch.
 
 ### Enemies
 

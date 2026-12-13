@@ -75,7 +75,7 @@ She holds grudges against those she has struck, and some of them have nowhere to
 
 ### Patrons
 
-The Ch'alish Pu'itz, [[being-tkltslishkl|Tik'il Ts'ul Ishkul]].
+The Ch'alish Pu'its, [[being-tkltslishkl|Tik'il Ts'ul Ishkul]].
 
 ### Enemies
 

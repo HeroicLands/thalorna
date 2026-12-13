@@ -77,7 +77,7 @@ He accepts gifts that he calls courtesies and has favored the lords who send the
 
 ### Patrons
 
-The Ch'alish Pu'itz.
+The Ch'alish Pu'its.
 
 ### Enemies
 

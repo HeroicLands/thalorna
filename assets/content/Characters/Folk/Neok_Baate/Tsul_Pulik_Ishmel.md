@@ -77,7 +77,7 @@ He cannot let a fall be recorded as unexplained and chases causes past all profi
 
 ### Patrons
 
-The Ch'alish Pu'itz.
+The Ch'alish Pu'its.
 
 ### Enemies
 

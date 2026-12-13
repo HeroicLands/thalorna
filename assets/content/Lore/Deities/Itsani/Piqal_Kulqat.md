@@ -22,7 +22,7 @@ On [[place-kiichchik|Kì'ìch'chik Continent]] the [[lore-dreadspawncrtr|khezmel
 
 [Kul'qat Tik'il]{.name data-type="lore/custom"} (foundation-laying) and [Kul'qat Ts'apel]{.name data-type="lore/custom"} (dedication) mark the beginning and completion of sacred building. At the foundation the ground is opened, the lines are set from the astronomers' alignments, and jade and blood go into the first course. Artisans of every kind begin their work with small offerings, a potter pressing the goddess's glyph into a vessel's base, a weaver tying a knot in invocation, a mason placing jade into mortar. Blood is given at foundations and dedications and rarely otherwise, since she is held to prefer work to blood.
 
-Her priesthood is organized by craft specialization rather than theological rank, and the Ch'alish Pu'itz (Master of Sacred Work) is almost always a master mason.
+Her priesthood is organized by craft specialization rather than theological rank, and the Ch'alish Pu'its (Master of Sacred Work) is almost always a master mason.
 
 ## Relations
 

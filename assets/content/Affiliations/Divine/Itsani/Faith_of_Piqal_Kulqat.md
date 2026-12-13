@@ -39,7 +39,7 @@ data:
         description: >-
           "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
     offices:
-      Ch'alish Pu'itz:
+      Ch'alish Pu'its:
         description: >-
           Master of Sacred Work—head of the branch, and almost always a master mason of long experience rather than a theologian. Held by a Ch'alishbal.
         heldBy: 3
@@ -107,7 +107,7 @@ Blood is given at foundations and at dedications and rarely otherwise; the godde
 
 Her theology is hopeful. Where the solar god demands fidelity because failure ends the world, P'iqal Kul'qat teaches that failure is part of learning to build better. The ruins dotting the continent are understood not as signs of displeasure but as traces of her experiments. The **Warden of the Ruins** keeps that record deliberately—what fell, in what season, under what load—and the registers are consulted before any large work is attempted. It is the nearest thing to an engineering archive on the continent, and it exists because the branch's doctrine forbids treating a collapse as a disgrace.
 
-Her priesthood is organized by craft specialization rather than theological rank—the Ch'alish Pu'itz (Master of Sacred Work) is almost always a master mason of considerable experience, and initiates come from families of artisans as much as from nobility. A Ch'alishbal of this branch is expected to be able to do the work he supervises, and the branch's examinations are practical: a candidate is given a course to lay, a line to set, a vault to close.
+Her priesthood is organized by craft specialization rather than theological rank—the Ch'alish Pu'its (Master of Sacred Work) is almost always a master mason of considerable experience, and initiates come from families of artisans as much as from nobility. A Ch'alishbal of this branch is expected to be able to do the work he supervises, and the branch's examinations are practical: a candidate is given a course to lay, a line to set, a vault to close.
 
 The **Keeper of the Craft Rolls** holds the register of those admitted to sacred work. Admission is the branch's chief instrument of power in a city, since no temple, palace, causeway or reservoir may be raised by unlisted hands, and striking a master from the roll ends his livelihood. The office is therefore fought over, and the branch's internal politics are the politics of guilds rather than of doctrine.
 

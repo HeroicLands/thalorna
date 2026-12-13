@@ -3,17 +3,17 @@ shortcode: tkltslishkl
 name: {full: "Tik'il Ts'ul Ishkul"}
 type: being
 subType: npc
-description: "The Ch'alish Pu'itz of the builders' branch at Q'o Kul'qat, a master mason who heads the priests that set the lines, quarry the stone and raise the temples."
+description: "The Ch'alish Pu'its of the builders' branch at Q'o Kul'qat, a master mason who heads the priests that set the lines, quarry the stone and raise the temples."
 tags: []
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [cleric, artisan]
-  occupation: "Ch'alish Pu'itz"
+  occupation: "Ch'alish Pu'its"
   lore: []
   culture: kiichchikclt
   homes: [qokulqat]
-  affiliations: {piqalkulqat: {rank: 3, office: Ch'alish Pu'itz}}
+  affiliations: {piqalkulqat: {rank: 3, office: Ch'alish Pu'its}}
   gender: male
   species: humanflk
   born: "578.090"
@@ -45,11 +45,11 @@ Tik'il Ts'ul Ishkul is a 61-year-old man who stands 5' 5" tall with a light buil
 
 **Age 61. Master of Sacred Work. Wants a building to stand until the age ends.**
 
-Tik'il is the Ch'alish Pu'itz, the Master of Sacred Work of the builders' branch of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] at [[place-qokulqat|Q'o Kul'qat]]. He is a master mason before he is a priest, and his word on a vault, a causeway or a reservoir is taken as final by the other branches that hire his priests. He holds that a collapse is the goddess's note on a lesson and not her anger, and he has the registers to show it.
+Tik'il is the Ch'alish Pu'its, the Master of Sacred Work of the builders' branch of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] at [[place-qokulqat|Q'o Kul'qat]]. He is a master mason before he is a priest, and his word on a vault, a causeway or a reservoir is taken as final by the other branches that hire his priests. He holds that a collapse is the goddess's note on a lesson and not her anger, and he has the registers to show it.
 
 ## Background
 
-He set his first course at fourteen under a Master of the Cord and has laid or closed every kind of work the branch undertakes. He rose through the craft rolls and was chosen Ch'alish Pu'itz by the branch's masters after a vault he closed stood through a flood.
+He set his first course at fourteen under a Master of the Cord and has laid or closed every kind of work the branch undertakes. He rose through the craft rolls and was chosen Ch'alish Pu'its by the branch's masters after a vault he closed stood through a flood.
 
 ## Psyche
 

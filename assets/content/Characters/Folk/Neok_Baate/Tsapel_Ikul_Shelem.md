@@ -71,12 +71,12 @@ She uses the power of her rite as a lever, and the lords whom she has delayed ho
 
 ### Companions
 
-- [[being-tkltslishkl|Tik'il Ts'ul Ishkul]]: the Ch'alish Pu'itz.
+- [[being-tkltslishkl|Tik'il Ts'ul Ishkul]]: the Ch'alish Pu'its.
 - [[being-kntsknk|Kan Ts'ek Neok]]: the Master of the Cord, whose lines she inspects.
 
 ### Patrons
 
-The Ch'alish Pu'itz of the branch.
+The Ch'alish Pu'its of the branch.
 
 ### Enemies
 

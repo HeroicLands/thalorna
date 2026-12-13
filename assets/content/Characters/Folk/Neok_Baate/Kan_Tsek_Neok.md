@@ -77,7 +77,7 @@ He cannot delegate a measurement, and his crews wait on him.
 
 ### Patrons
 
-The Ch'alish Pu'itz of the branch.
+The Ch'alish Pu'its of the branch.
 
 ### Enemies
 

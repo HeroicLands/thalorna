@@ -76,7 +76,7 @@ She finds the priests of other branches slow and lets them see it.
 
 ### Patrons
 
-The Ch'alish Pu'itz, [[being-tkltslishkl|Tik'il Ts'ul Ishkul]].
+The Ch'alish Pu'its, [[being-tkltslishkl|Tik'il Ts'ul Ishkul]].
 
 ### Enemies
 
