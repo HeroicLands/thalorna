@@ -78,3 +78,6 @@ The plateau quarrels over what a war is for. Its cities fight the captive-hunt, 
 
 [[place-tsultelchalish|Ts'ultel Ch'alish]]
 : The Sacred Mountain above the vent
+
+[[scenario-thecornerstones|The Corner Stones]]{.show}
+: a treaty-hunt adventure near the plateau boundary

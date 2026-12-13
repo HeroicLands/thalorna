@@ -60,3 +60,6 @@ The first pyramid on the platform was raised by the royal house, and the second 
 
 [[place-neokbaatergn|Ne'ok Ba'ate Region]]
 : the isthmus and its highland valleys
+
+[[scenario-thecornerstones|The Corner Stones]]{.show}
+: a treaty-hunt adventure near the plateau boundary

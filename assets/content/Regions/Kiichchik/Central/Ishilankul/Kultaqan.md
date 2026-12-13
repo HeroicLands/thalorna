@@ -80,3 +80,6 @@ The city grew around the vent at the [[place-tzomalchalix|Sacred Foundation]], w
 
 [[scenario-runnerbetween|Between the Two Shrines]]{.show}
 : a search for a missing Trial Runner whose message is addressed to the Master of Runners
+
+[[scenario-thecornerstones|The Corner Stones]]{.show}
+: a treaty-hunt adventure near the plateau boundary
