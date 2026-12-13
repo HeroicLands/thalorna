@@ -57,7 +57,7 @@ At the next new moon Suvargeri's sabhra and the king swore the treaty both sides
 
 ## What It Left {#what-it-left}
 
-- **The treaty.** Eight hundred years old, invoked perhaps a dozen times, renewed without argument at every succession on either side.
+- **The treaty.** About seven hundred and twenty years old, invoked perhaps a dozen times, renewed without argument at every succession on either side.
 - **The guard.** The janpoda raised its guard to three hundred and set observation posts on the mountain's high slopes, and fortified the three temples well enough to hold until the horse arrives.
 - **The rule.** The [Weighing]{.name data-type="lore/custom"} is public, every grain is entered at the rail, and the gold never lies overnight in one place.
 - **The cairn.** [[place-raiderscairn|The Raiders' Cairn]] stands in the gorge where the raiders fell, and every tribute party adds a stone on the way up.

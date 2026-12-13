@@ -107,7 +107,7 @@ It is one of the hundred small kingdoms of [[place-vedyarargn|Vedyara]] in the e
 
 ## The Gold Treaty
 
-Bharyastan is bound by standing treaty to send military assistance to Suvargeri in exchange for an annual gold tribute. The treaty is eight hundred years old, it has been invoked perhaps a dozen times, and it is renewed without argument at every succession on either side. Its first king, [Dursabira]{.name data-type="being/npc"}, swore it after riding down the raiders of [[lore-lastgldrd|the last gold raid]].
+Bharyastan is bound by standing treaty to send military assistance to Suvargeri in exchange for an annual gold tribute. The treaty is about seven hundred and twenty years old, it has been invoked perhaps a dozen times, and it is renewed without argument at every succession on either side. Its first king, [Dursabira]{.name data-type="being/npc"}, swore it after riding down the raiders of [[lore-lastgldrd|the last gold raid]].
 
 The arrangement suits both. Suvargeri keeps three hundred guards of its own and would rather not keep three thousand. Bharyastan keeps four hundred horse it could not otherwise afford, in a district that grows barley and walnuts and exports neither in quantity. The tribute is weighed at the janpoda's own station and carried up in one party each spring, under an escort both parties provide and neither commands.
 
