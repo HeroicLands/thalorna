@@ -24,15 +24,15 @@ The Hùshwùd is a field of the silent kind. The birds that fill every other woo
 
 At the edge of hearing, in the stillest hours, there are voices. Those who have listened describe a speech of a kind none of them knew, spoken at a distance and in numbers, never close enough to answer. It is the Seilvri tongue, which the people in Teilvari still speak.
 
-:::secret {title="The unreceived dead"}
-Beyond the voices, the predators of the spirit realm gather where souls are unreceived, and the Hùshwùd has not stopped drawing them since the killing.
+:::secret
+Beyond the voices, dangerous presences gather where the unreceived dead lie, and the Hùshwùd has not stopped drawing them since the killing.
 :::
 
 ## Whose Dead
 
 The dead of the Hùshwùd are the Seilvri, killed several thousand together with their children in the wood they had kept. They went to their deaths without the rite their own people keep, and the people who keep it are alive in Teilvari and cannot come to them.
 
-:::secret {title="The rite that closes the field"}
+:::secret
 The clergy of [[affiliation-selmoros|Faith of Sélmoros]] settle a field through a rite understood as placing in the god's keeping the dead who were his, and the Seilvri were not. Only a Seilvri rite can close this field, and the Synod's posts stand between the people and their dead.
 :::
 

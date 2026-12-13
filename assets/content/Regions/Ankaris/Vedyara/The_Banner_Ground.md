@@ -20,7 +20,7 @@ The overrun host's panic is still on the field. It comes on anyone who lingers, 
 
 ## The Curse
 
-Lantustal is thin enough that things come through it. On any night of the year, and worst in the dry season when the wind comes off the Descent, the hunters that gather where the dead were never received cross onto the field in a form half made of the place: shapes that are seen close to, that take hold of a man, and that leave him dead at the edge of the stones in the morning. The companies have lost riders to it in living memory. The [[affiliation-svapnasarisameja|Svapnasari]] dream-readers at Ashvapada log the dreams of everyone who slept within sight of it, and some of those dreams are not Vedyari.
+Lantustal is thin, and presences on it harm the living. On any night of the year, and worst in the dry season when the wind comes off the Descent, shapes in a form half made of the place appear on the field, which the companies call the hunters of the dead who were never received: they are seen close to, they take hold of a man, and they leave him dead at the edge of the stones in the morning. The companies have lost riders to it in living memory. The [[affiliation-svapnasarisameja|Svapnasari]] dream-readers at Ashvapada log the dreams of everyone who slept within sight of it, and some of those dreams are not Vedyari.
 
 The march lives by three rules for it:
 

@@ -3,31 +3,22 @@ shortcode: bloodfield
 name: {full: Blood-fields}
 type: lore
 subType: cosmology
-description: "Ground where a great many died at once, unreceived by their own rites, and the boundary with the spirit realm tore and did not close: what makes one, the five kinds, how thin a field runs and what crosses it, who keeps one, what ends one, and the register of the fields every people names."
+description: "Ground where many died at once without their funeral rites, and strange effects persist: the five kinds, their dangers, the rites kept for the dead, and the named fields."
 tags: [spirits]
 data: {packFolder: settinglore}
 ---
 
-Every people that has fought a great war knows the ground the war left behind, and every one of them tells a traveler the same thing first: do not cross it after dark. **Blood-fields** are places where so many died at one place and one time, unreceived by the rites their own people keep for the dead, that the boundary between the material world and the spirit realm tore, and the tear never closed. The battle ended. The field is still there, and it still has to be walked past.
+Every people that has fought a great war knows the ground the war left behind, and every one of them tells a traveler the same thing first: do not cross it after dark. **Blood-fields** are places where many died at one place and one time without the rites their people keep for the dead. Their strange effects persist long after the deaths, and the ground still has to be walked past.
 
-This note sets out what the peoples of [[place-worldthlrn|Thalorna]] agree a blood-field is, how they reckon its danger, and what each of them does about it. The facts are common to all of them; the explanations belong to each people's funeral rite, and each section below gives one people's account in its own terms.
+This note sets out what the peoples of [[place-worldthlrn|Thalorna]] agree a blood-field is, how they reckon its danger, and what each of them does about it. Their explanations belong to their funeral traditions, and each section below gives an account in its own terms.
 
 ## What a Blood-field Is
 
-An [[lore-aralwen|Araelwen]] is a natural thinness, old beyond reckoning, where the two worlds lie close enough to cross. A blood-field is an injury. It is made at a moment that can be dated, it takes its character from the battle that made it, and nobody keeps it the way the [[affiliation-alndnwrdns|Áelendan Wardens]] keep the Araelwen.
-
-|              | Araelwen                                 | Blood-field                                                                  |
-| ------------ | ---------------------------------------- | ---------------------------------------------------------------------------- |
-| Origin       | Natural, and older than any record       | Made by slaughter, at a moment that can be dated                             |
-| Character    | Takes its nature from the land—a passage | Takes its nature from the battle                                             |
-| What crosses | Things pass both ways                    | The dead and the hunters of the dead come out; nothing living goes in bodily |
-| Who keeps it | The Áelendan Wardens and long custom     | Nobody by office                                                             |
+An [[lore-aralwen|Araelwen]] is a sacred place kept by the [[affiliation-alndnwrdns|Áelendan Wardens]] and long custom. A blood-field bears the character of the deaths associated with it, and its sights and dangers persist on the ground. [[lore-provenzianclt|Provénzians]] hold that a blood-field is a wound where many deaths tore the boundary with the spirit world and it did not close.
 
 ## What Makes One
 
-A blood-field needs many hundreds or thousands of dead in a few hours or days, and it needs most of them to go unreceived. The spirit realm is most dangerous to a soul in the moment after death, when the predators that hunt the unprotected are closest; a great many souls loosed in one place give that place a character of its own in the realm; and a soul that no god, ancestor pool or totem receives is hunted until it is consumed. A battlefield the dead were taken from in order leaves a battlefield. A battlefield the dead were left on, unburned, unburied, unnamed or unjudged, leaves a wound.
-
-Each people explains the wound by the rite its dead went without:
+Blood-fields are associated with many hundreds or thousands of deaths in a few hours or days, where most of the dead did not receive their people's rites. Each tradition explains the field through the rite its dead went without:
 
 [[affiliation-empireakhlth|Empire of Au'Khelathu]]
 : the dead had no tomb, no name read aloud and no rites, so they had no continuation.
@@ -46,7 +37,7 @@ Each people explains the wound by the rite its dead went without:
 
 ## What Does Not
 
-Single deaths do not make a blood-field, and neither do small wars or burnings. A janpoda's militia war, a Varokh feud between villages or a raid on a farmstead kills by the dozen, and the dead are carried home to their rites. A sickness that empties a village leaves a sad place and an unlucky one. A hall burned with its people inside it was its own pyre, and its dead passed. A cursed road and a sorcery laid on an enclave leave haunted or sealed ground of their own kind. None of these is ever called a blood-field, and a people that names one carefully knows the difference.
+Single deaths do not make a blood-field, and neither do small wars or burnings. A janpoda's militia war, a Varokh feud between villages or a raid on a farmstead kills by the dozen, and the dead are carried home to their rites. A sickness that empties a village leaves a sad place and an unlucky one. The Vedyari hold that a hall burned with its people inside it was its own pyre, and its dead passed. A cursed road and a sorcery laid on an enclave leave haunted or sealed ground of their own kind. None of these is ever called a blood-field, and a people that names one carefully knows the difference.
 
 ## The Five Kinds
 
@@ -64,7 +55,7 @@ A field's kind says what it does. How thin it runs says how dangerous it is, and
 
 - **Slight.** By day the field is strange and no worse: a sound at the anniversary, a sight in the field's season. After dark it is frightening, and a traveler who crosses at night meets noises with no source, figures that are gone when looked at, and the dread of the place settling on the heart.
 - **Moderate.** The kind comes on anyone who lingers, by day as well as by night, and sleepers within sight of the field dream the battle. After dark the visions are terrible: screams and moans out of the empty ground, the dead at their last work, sights that fill the mind with horror and do not leave it at dawn.
-- **Thin.** Presences walk any night of the year, the field's season and standing water make them worse, and things come through that can harm the living. A field that has been worked on is always thin.
+- **Thin.** Presences walk any night of the year, the field's season and standing water make them worse, and presences appear that can harm the living. A field that has been worked on is always thin.
 
 **The lesser fields break minds.** A slight or moderate field kills nobody by its own hand. It does not need to. One night on one is enough to frighten the stoutest traveler, and a person who stays too long, or comes back night after night, can come away with lasting harm: sleep that will not come, a mind that hears the field in every quiet, and in the worst cases madness and a breakdown nobody can mend. Every people that lives beside one keeps the same habits: nobody travels it at night, the road bends round it, and a traveler who must cross is told to go by day, go quickly and not look back.
 
@@ -72,13 +63,13 @@ A field's kind says what it does. How thin it runs says how dangerous it is, and
 
 ## What Crosses
 
-From the field's side, two kinds of thing come through.
+Two kinds of presence are reported on fields.
 
-**The field's own dead**, worn down to their last fixation: men looking for their names, a column looking for a road home, a hunger for grain. On a slight or moderate field they are sight and sound and the dread they carry, and that is enough to do the harm the section above describes.
+**Figures of the field's dead** appear in their last fixations: men looking for their names, a column looking for a road home, a hunger for grain. On a slight or moderate field they are sight and sound and the dread they carry, and that is enough to do the harm the section above describes.
 
-**The hunters.** The predator spirits gather where unreceived souls are, and a blood-field is a place where they never stop being. On a thin field some of them cross into this world in a semi-material form, and in that form they can act on it: they are seen close to, they take hold, they attack, and they kill. This is the reason a thin field is called cursed. A body found at the edge of one in the morning is a thing every such district has seen.
+**The hunters.** On a thin field dangerous presences appear close to, take hold, attack and kill. The steppe tribes tell of hunters from the spirit realm who seek the unreceived dead and cross onto such fields. Traditions differ in their accounts of these presences and the dead. A body found at the edge of one in the morning is a thing every such district has seen.
 
-**Nothing living crosses bodily the other way.** A traveler on a blood-field never walks into the spirit realm, however thin the field. That is the plainest difference between a blood-field and an Araelwen, which is a passage and goes somewhere: a boat that follows a second bank seen on a blood-field comes back to the same reach at dawn.
+**A road back.** No living traveler who follows what a field shows reaches anywhere else; attempts return to the same ground. A boat that follows a second bank seen on a blood-field comes back to the same reach at dawn. Provénzians distinguish such fields from the Araelwen, whose doors are said to lead elsewhere.
 
 ## Who Keeps One
 
@@ -116,9 +107,9 @@ A settlement rite performed over the field, in the rite of the people whose dead
 
 ## Vedyara: the Shorukshetra
 
-In Vedyara a soul goes on through a gap. When a man dies, the black conch of [[affiliation-kalavrata|the Gatekeeper of Death]] is sounded, the threshold lamp his household lit when the illness turned is still burning, and until the pyre is kindled the way the soul has just gone stays open behind it. The pyre unmakes the body, the conch calls the soul on, and the gap closes. [[affiliation-thresholdkeepers|The Threshold-keepers]] put their one question inside that gap, and every Vedyari knows the gap is meant to close.
+Vedyari funeral teaching holds that a soul goes on through a gap. When a man dies, the black conch of [[affiliation-kalavrata|the Gatekeeper of Death]] is sounded, the threshold lamp his household lit when the illness turned is still burning, and until the pyre is kindled the way the soul has just gone stays open behind it. The pyre unmakes the body, the conch calls the soul on, and the gap closes. [[affiliation-thresholdkeepers|The Threshold-keepers]] put their one question inside that gap, and every Vedyari knows the gap is meant to close.
 
-A _shorukshetra_ (blood-field) is ground where thousands died with no conch, no lamp and no pyre, so the gap behind them never closed. The Vedyari say the dead there are still in the doorway.
+A _shorukshetra_ (blood-field) is ground where thousands died with no conch, no lamp and no pyre. The Vedyari say the gap behind them never closed and the dead are still in the doorway.
 
 **The burning.** The Agmi-pantra claims the work, because its own fire was first kindled on a _shorukshetra_, and its rite is a burning of the ground: a fast, a confession of the district's sins before the ember, and grass-fires walked across the field in lines. It settles part of a field at best. The orthodox temples hold the unburned dead to be Kalavrata's affair and the burning presumptuous, and the quarrel is as old as the sect.
 
@@ -130,9 +121,9 @@ Vedyara has three _shorukshetras_ in twenty-eight centuries, one to each age of 
 
 ## Au'Khelathu: the Zelqezat
 
-In Au'Khelathu a soul goes on because it is kept. The body is embalmed so the part of the soul that stays with it has a house, the name is cut in stone and read aloud so the part that is inscribed is never lost, and the rites see the rest across to the [Weighing]{.name data-type="lore/custom"}, where both of its accounts are opened before the gods, and [Algit]{.name data-type="being/creature"}, the Devourer of the Dead, takes a soul that is short on either. One that closes passes to [[place-zulaten|Zulaten]]. A Khelathi who has no tomb, no name read aloud and no rites has no continuation at all. The whole civilization is built to keep that from happening to anyone.
+Khelathi funeral teaching holds that a soul goes on because it is kept. The body is embalmed so the part of the soul that stays with it has a house, the name is cut in stone and read aloud so the part that is inscribed is never lost, and the rites see the rest across to the [Weighing]{.name data-type="lore/custom"}, where both of its accounts are opened before the gods, and [Algit]{.name data-type="being/creature"}, the Devourer of the Dead, takes a soul that is short on either. One that closes passes to [[place-zulaten|Zulaten]]. A Khelathi who has no tomb, no name read aloud and no rites has no continuation at all. The whole civilization is built to keep that from happening to anyone.
 
-A _zelqezat_ (blood-field) is ground where thousands died and none of it was done for them. The word means only "the place of a battle", because a battle whose dead were carried off, wrapped and read leaves no place behind: the Khelathi say that every field in the valley has seen fighting and only these few remember it. The dead on a _zelqezat_ were never entered, so they are not lost souls in the ordinary sense. They are souls with nothing to be found by, and the predators of the spirit realm find them.
+A _zelqezat_ (blood-field) is ground where thousands died and none of it was done for them. The word means only "the place of a battle", because a battle whose dead were carried off, wrapped and read leaves no place behind: the Khelathi say that every field in the valley has seen fighting and only these few remember it. Khelathi teaching holds that the dead on a _zelqezat_ were never entered, so they are not lost souls in the ordinary sense. They are souls with nothing to be found by, and the predators of the spirit realm find them.
 
 **The Reading for the unnamed.** The temples' answer is a Reading held at the field's edge by a priest of the [[affiliation-hezmuiri|Faith of Hezmu'iri]], who reads aloud for the dead whose names were never written. It quiets a field for the night it is held. It cannot end one, because a Reading closes on a name and these have none; a family that can prove an ancestor lay on the field and bring his name to the edge is the one thing that settles any part of it, and in twelve centuries that has happened a handful of times.
 
@@ -142,7 +133,7 @@ Au'Khelathu has three _zelqezat_ in twenty-eight centuries, all made by war and 
 
 ## The Khazrin: Kedok and Henhutpedin
 
-The [[lore-sowidesclt|Sovidur]] of the steppe lay their dead out. A body is carried to the laying-out ground (_yeloz_), left with its face to the sky-father, and its name is spoken to the four winds, and the name is what the sky takes up. A soul no one named is not found by the sky, and the hunters find it first. A kedok (blood-ground) is a place where many died and none were laid out or named, and the steppe holds that the dead there are still waiting to be called. A thin one is a vesuk (cursed ground), and the riders who guide a caravan past one do not say the word after sunset.
+The [[lore-sowidesclt|Sovidur]] of the steppe lay their dead out. A body is carried to the laying-out ground (_yeloz_), left with its face to the sky-father, and its name is spoken to the four winds. The Sovidur hold that the name is what the sky takes up, that a soul no one named is not found by the sky, and that the hunters find it first. A kedok (blood-ground) is a place where many died and none were laid out or named, and the steppe holds that the dead there are still waiting to be called. A thin one is a vesuk (cursed ground), and the riders who guide a caravan past one do not say the word after sunset.
 
 The [[lore-khazrynclt|Tellumi]] hold the same from the other side. A Tellumi dead is received by a Delkoshekh, who reads the name from the house's tablet while the household lights its lamps, and until the name is read the dead are not counted among the received. A _henhutpedin_ (blood-field) is ground where the names were never read, and a thin one is a _sirveshpedin_ (cursed field). [[place-henhulpedin|Henhutpedin]], outside [[place-zargandur|Zargandur]], where the war-house fell in [Turem]{.name data-type="lore/history"}, the Breaking, is the field that carries the word as its name.
 
@@ -154,7 +145,7 @@ The [[lore-khazrynclt|Tellumi]] hold the same from the other side. A Tellumi dea
 
 ## The Nordlands: the Vrellvoll
 
-In the Nordlands a death is not finished until the grave-ale is drunk. The pyre, the ship or the howe takes the body, and the ale, drunk by the kin with the reckoning spoken over it, says who the dead man was, what he was owed and what he owed, and sends him on received. The dead who never got their grave-ale ride with the Jel-Ride, abroad on the worst nights of midwinter, and never leave. A _vrellvoll_ (blood-field) is ground where hundreds were denied it at once, and the halls hold that the ride never leaves such ground at all. The word is heard as a small last battle: _vrell-_, blood, and _-voll_, the field a battle is fought on, the word [[place-vigvoll|Vigvoll]] closes on.
+The northern halls hold that a death is not finished until the grave-ale is drunk. The pyre, the ship or the howe takes the body, and the ale, drunk by the kin with the reckoning spoken over it, says who the dead man was, what he was owed and what he owed, and sends him on received. The dead who never got their grave-ale ride with the Jel-Ride, abroad on the worst nights of midwinter, and never leave. A _vrellvoll_ (blood-field) is ground where hundreds were denied it at once, and the halls hold that the ride never leaves such ground at all. The word is heard as a small last battle: _vrell-_, blood, and _-voll_, the field a battle is fought on, the word [[place-vigvoll|Vigvoll]] closes on.
 
 **What ends one.** The remedy is the one the north uses for every claim. The grave-ale owed is drunk at last, with the reckoning spoken, and where the dead cannot be reckoned a door-court hears witness and rules them laid, as [[affiliation-eidhond|the Order of the Sworn Hand]] did for the nine at [[place-flarnbrekka|Flarnbrekka]]. Both cost something, because the reckoning names who owes, and the north keeps a debt for generations. [[place-domsey|Domsei]] has never been settled for exactly that reason: the ale would say which crown's hirv struck first in 207, and no king will be the one who says it. **A hallowing quiets a field for a set time.** The Landsgudi's walking of the stones closes Domsei for the days of a sitting and lifting the peace opens it, and the island is the north's proof that a rite can hold a field shut without ending it.
 
@@ -164,7 +155,7 @@ Three fields in the north, one to each great war, and a fourth that northern han
 
 ## The Varokh: the Vristgrund
 
-Among the Varokh the dead go to their village's wesk (totem), and it is the Shaman who sends them. At a burial or a pyre the Shaman calls the dead person by name into the _weskgrund_, the totem's land, where the ancestors are, and the kin keep the body warm until the call is answered. A soul nobody calls wanders outside the totem's land, where the _hrag_ (hungry spirits) hunt the weak, and the Varokh do not need to be told what becomes of it.
+The Varokh hold that the dead go to their village's wesk (totem), and that the Shaman sends them. At a burial or a pyre the Shaman calls the dead person by name into the _weskgrund_, the totem's land, where the ancestors are, and the kin keep the body warm until the call is answered. A soul nobody calls wanders outside the totem's land, where the _hrag_ (hungry spirits) hunt the weak, and the Varokh do not need to be told what becomes of it.
 
 A _vristgrund_ (blood-field) is ground where many died at once and no Shaman called them home: ground held by nobody, the opposite of the totem's land. The Varokh have two in their own forest, and neither holds Varokh dead. [[place-skathhreth|Skathhreth]], the harm ford on the Moldún, holds a Vilérian legion destroyed there in 211 AF, men who had no totem to be called to; it is a recurrence and the thinnest field in the forest, where the column is seen on the water at dusk and the _hrag_ gather in the thaw. [[place-grimak|Grimak]], the burned thicket in Skathwald, holds the Varokh the Grukar took before the nest was burned in 456, of whom nothing was left to call; it is a silence, moderate across the ring and thin in the hollow, and something in it calls Varokh names. A third field holds Varokh dead and lies outside the forest: [[place-blackmarshfld|the Black Marsh]] in Moktur, where a host of the hunger raids died in 440 with no Shaman among them, which Moktur keeps.
 
@@ -174,11 +165,11 @@ A _vristgrund_ (blood-field) is ground where many died at once and no Shaman cal
 
 ## Aureldia: the Blood-field
 
-In Aureldia the dead are judged. The Threshold Keepers of Sélmoros perform the funeral rites and enter the dead in the temple records, and the Silent Judge receives each soul and weighs it without speaking. The judged go on to the [Field of the Blessed]{.name data-type="place/region"}, a region of the spirit realm that Aureldian death-traditions have shaped over millennia. A blood-field is ground where thousands died and were not judged in order, and the clergy of Sélmoros end one by settlement: a formal placing of the dead in the god's keeping, which works perhaps half the time and is paid for by the district that asks.
+Aureldian funeral teaching holds that the dead are judged. The Threshold Keepers of Sélmoros perform the funeral rites and enter the dead in the temple records, and the teaching holds that the Silent Judge receives each soul and weighs it without speaking. The judged go on, it holds, to the [Field of the Blessed]{.name data-type="place/region"}, a region of the spirit realm that Aureldian death-traditions have shaped over millennia. A blood-field is ground where thousands died and were not judged in order, and the clergy of Sélmoros end one by settlement: a formal placing of the dead in the god's keeping, which works perhaps half the time and is paid for by the district that asks.
 
 **The ground, not the battle.** [[place-provenzrgn|Provénzia]] has more fields than anywhere else, and its custom is to name the ground and let the battle go ([[lore-bloodfields|The Blood-fields of Provénzia]]). The battle at [[place-bldfldtiravlen|Tiravlen]] is known only from the Vilérian account, and no record says what war made [[place-bldfldkyvarel|Blood-field of Kivarel]] or [[place-bldfldcalvenza|Blood-field of Kalvenza]].
 
-**[[place-elavendre|Élavendre]] has none.** Its thin places are [[lore-aralwen|Araelwen]], natural and kept by the Wardens. Its wars were fought by not being where the army was, and [[lore-elvtribute|the war of the tribute]] and [[lore-sorvandaclose|the Sórvanda Closing]] cost lives without a slaughter. The [[lore-aelendnppl|Áelendan dead]] are commended onward by their shamans, and the Death-Speakers go to [[lore-ossendaspr|Óssenda]] to ask whether they have gone.
+**[[place-elavendre|Élavendre]] has none.** Its thin places are [[lore-aralwen|Araelwen]], kept by the Wardens. Its wars were fought by not being where the army was, and [[lore-elvtribute|the war of the tribute]] and [[lore-sorvandaclose|the Sórvanda Closing]] cost lives without a slaughter. The [[lore-aelendnppl|Áelendan dead]] are commended onward by their shamans, and the Death-Speakers go to [[lore-ossendaspr|Óssenda]] to ask whether they have gone.
 
 **A rite must be the dead's own.** Sélmoros places in his keeping the dead who were his. The legion that died in [[place-horngorge|the Horn Gorge]] kept the Twelve, so a settlement could reach it, though no one has paid for one. The [[affiliation-saelvri|Seilvri]] do not keep the Twelve, and the rite they keep for their dead is theirs alone, so only a Seilvri rite can settle [[place-hushwood|the Hùshwùd]], and the Synod's posts keep the Seilvri out of it. It is the newest field in Aureldia and the only one in living memory.
 
@@ -236,7 +227,7 @@ In order of their making. A dash marks a field whose battle no record dates.
 ## See Also {#see-also}
 
 [[lore-aralwen|Araelwen]]
-: the natural thin places, which a blood-field is not
+: the sacred thin places the Áelendan Wardens keep
 
 [[lore-bloodfields|The Blood-fields of Provénzia]]
 : the kingdom with more fields than anywhere else

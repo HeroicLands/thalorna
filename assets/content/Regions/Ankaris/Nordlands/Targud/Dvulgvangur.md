@@ -24,7 +24,7 @@ In 533 the [[lore-grukarfolk|Grukar horde]] that had burned the east for nine su
 
 Dvulgvangur is a _vrellvoll_, a blood-field, of the kind the north calls the dread, and it is thin and dangerous. What the field returns is what its defenders felt in their last hours, and it returns it two ways. A Nordman who stands on the ford at dusk finds himself unable to leave his post until dawn, a steadiness he did not choose, standing in the shallows with his spear grounded and his eyes on the far bank while the cold comes up through his boots. Grukar who cross it break and run, and the watch has seen a raiding party of forty turn in the water and go back the way it came with nothing behind it. Men who have spent a night there say the post beside them was manned, and that the man in it did not answer and did not need to.
 
-On any night of the year presences walk the gravel, and in the thaw, when the river runs high and brown over the ford, things come through it that can harm the living. Two bundi of the rotation have been found at the water's edge in the morning in the present king's reign, standing.
+On any night of the year presences walk the gravel, and in the thaw, when the river runs high and brown over the ford, presences appear on it that can harm the living. Two bundi of the rotation have been found at the water's edge in the morning in the present king's reign, standing.
 
 Nobody keeps the field. The Lawspeaker's circuit never sits within sight of it, the fort-captains do not take a muster across it after noon, and a bundi who must cross goes by day, goes quickly and does not look at the far bank until he is on it.
 
