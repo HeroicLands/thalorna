@@ -9,7 +9,7 @@ tags: [reference, vylaria, imperial, law, society]
 
 A centurion puts the bargain to each year's recruits on the morning they swear the oath, in words something like these: "Look at the old soldiers by the gate, lads. Every one of them stood where you stand, fifteen years old in a borrowed tunic, and every one is a citizen of the [[affiliation-vylarinmpr|Empire]] today because he lived through twenty years of this. His father was not a citizen. His sons will not be, unless they walk the same road. The army holds the door open, and [[affiliation-seldan|Seldan]], the Senate, holds the only other."
 
-The speech holds the whole system: the age, the term, the prize and the fact that it cannot be handed down. The rest of this note fills it in.
+The speech holds the whole system: the age, the term, the prize and the fact that it cannot be handed down.
 
 ## Citizen and Resident
 
@@ -30,7 +30,7 @@ The Senate may grant the status to anyone, for some signal service to the Empire
 A citizen holds a bundle of privileges that no resident enjoys:
 
 - **The dole.** The dole is the veterans' pension: a sum in coin paid every month for life, graded by the rank a man held in the legion when he left it. A citizen by station or by Senate grant draws none unless he served. Living in [[place-orzara|Orzara]] costs so much that virtually every veteran-citizen depends on it (see below).
-- **The right of residence in Orzara.** Only citizens may dwell within the capital's thrima by right. A resident needs a registered waiver, tied to an employer, from [[affiliation-verdanorzara|the courts]]; the Orzara note describes how the waivers work.
+- **The right of residence in Orzara.** Only citizens may dwell within the capital's thrima by right. A resident needs a registered waiver, tied to an employer, from [[affiliation-verdanorzara|the courts]].
 - **Legal standing.** A citizen stands before the courts as a person of standing, with a **right of appeal** that rises to the imperial tribunals. He is spared the summary and degrading punishments dealt to residents: a condemned citizen is owed a trial and, at worst, a clean execution, never the lash or the arena without sentence.
 - **Eligibility.** Citizens may vote and hold civic office, and they have first claim on the salaried imperial posts the Empire reserves for the men who served it, the [City Watch]{.name data-type="affiliation/governmental"} above all.
 
