@@ -7,7 +7,6 @@ description: "Selat capital of Izet-Ge."
 tags: [city]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [izetgenome]
   population: {actual: 45000}

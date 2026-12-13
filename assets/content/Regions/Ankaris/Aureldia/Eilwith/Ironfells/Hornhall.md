@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "An abandoned Khazari hunting hall cut into a crag in the Aiòrnfells heights north of the Vardain basin, which Vorgald has cleared of Grukar and the Grukar have taken back, and whose band reached the hold's outer workings in the autumn."
 tags: [lair, ruin, mountain]
-data:
-  demonym: null
-  lore: [grukarfolk]
-  parents: [ironfells]
-  population: {actual: 0}
-  packFolder: eilwith
+data: {lore: [grukarfolk], parents: [ironfells], population: {actual: 0}, packFolder: eilwith}
 ---
 
 ## Overview {#overview}

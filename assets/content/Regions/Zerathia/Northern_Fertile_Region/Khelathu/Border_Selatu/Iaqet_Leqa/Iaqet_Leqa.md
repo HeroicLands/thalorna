@@ -7,7 +7,6 @@ description: "Selat capital of Iaqet-Leqa."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [iaqetleqaslt]
   population: {actual: 4600}

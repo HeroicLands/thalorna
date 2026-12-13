@@ -6,7 +6,6 @@ subType: site
 description: "The marsh thicket in Skathwald where the Varokh burned a Grukar nest in 456 AF; a blood-field of the silence, where something calls Varokh names in a grandmother's voice."
 tags: [site, marsh, blood-field]
 data:
-  demonym: null
   lore: [varokhiclt, bloodfield]
   parents: [skathwald, grkrhlmrgn]
   population: {actual: 0}

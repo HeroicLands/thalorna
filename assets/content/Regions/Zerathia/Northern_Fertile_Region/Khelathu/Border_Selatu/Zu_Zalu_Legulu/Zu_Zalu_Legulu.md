@@ -7,7 +7,7 @@ description: "The southern march of Au'Khelathu—the cataract country where the
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: Khelathi
+  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 320000}

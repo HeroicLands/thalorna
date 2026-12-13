@@ -6,7 +6,6 @@ subType: settlement
 description: "A Nordlands port city of influential money and organized crime, home to the Gilded Cage salon and its enemies on the Morality Council."
 tags: []
 data:
-  demonym: null
   lore: []
   parents: [nrdlndsrgn]
   population: {actual: 1800}

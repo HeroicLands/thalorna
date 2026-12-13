@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Sacred Flame
   symbol: A flame rising from a jade altar
   governance:

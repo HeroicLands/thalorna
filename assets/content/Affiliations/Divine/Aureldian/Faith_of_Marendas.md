@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: marendas
   templatePriority: null
-  demonym: null
   epithet: Keeper of Sacred Wisdom
   symbol: An open book with glowing stars
   governance:

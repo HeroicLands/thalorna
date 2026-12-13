@@ -6,7 +6,6 @@ subType: settlement
 description: "The oasis seat of the Dunhara Tribes—a hollow of palms and black tents round a single great well, where the common council meets and caravans hire their guides."
 tags: [oasis, settlement, town]
 data:
-  demonym: null
   lore: []
   parents: [dunhardsrtrgn]
   population: {actual: 1200}

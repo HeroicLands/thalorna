@@ -6,7 +6,6 @@ subType: region
 description: "The grass-and-scrub margin of the Khazrin below Bizaria's Eastern March—the first five hundred miles of the Celestial Road, held by the most practiced traders and raiders on the road."
 tags: [region]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [khzryndsrtrgn]
   borders:

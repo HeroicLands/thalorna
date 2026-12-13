@@ -7,7 +7,6 @@ description: "The Senali of Ethalosse, the threshold enclave at the eastern edge
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

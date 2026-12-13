@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: null
   templatePriority: null
-  demonym: null
   epithet: Builder of the Sacred Peak
   symbol: A stepped pyramid beneath a crescent moon
   governance:

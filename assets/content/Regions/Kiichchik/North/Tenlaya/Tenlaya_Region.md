@@ -7,7 +7,7 @@ description: "The great grassland and its migrating herds, the river villages an
 tags: [region]
 data:
   culture: tenlayaclt
-  demonym: Tenlaya
+  english: {demonym: "Grass People", reading: "GRASS PEE-pul", plural: "Grass People"}
   lore: [tenlayaclt]
   parents: [northkiichchik]
   population: {actual: 300000}

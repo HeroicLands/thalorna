@@ -6,7 +6,6 @@ subType: settlement
 description: "The priestly seat of the Atarzád at the foot of Mount Burqal, a settlement of 3,000 that holds the Council of the Twelve and receives fifty thousand pilgrims at midsummer."
 tags: [settlement, temple]
 data:
-  demonym: null
   lore: []
   parents: [swoasisbelt]
   population: {actual: 3000}

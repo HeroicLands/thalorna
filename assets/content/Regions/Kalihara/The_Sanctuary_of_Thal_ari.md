@@ -6,7 +6,6 @@ subType: settlement
 description: "The sanctuary on the western slopes of Kalihara's Ring, facing the sea, where the custodians who tend the works of the coast and the approaches are trained."
 tags: [sanctuary, sacred, mountain]
 data:
-  demonym: null
   lore: []
   routes: [{to: klhrwstsddl, bearing: E, mode: land, days: 1, terrain: [mountains]}]
   parents: [klhrring]

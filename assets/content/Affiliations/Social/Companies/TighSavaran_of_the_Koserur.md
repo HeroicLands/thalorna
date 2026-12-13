@@ -10,7 +10,6 @@ tags: [company, warriors, khazryn]
 data:
   banner: companybnr
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

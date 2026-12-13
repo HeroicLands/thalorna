@@ -7,7 +7,6 @@ description: "Trading Shore: the southernmost village of the Ice Coast, where th
 tags: [village]
 data:
   culture: tikupilaritclt
-  demonym: null
   lore: [tikupilaritclt]
   parents: [tikumanikrgn]
   population: {actual: 250}

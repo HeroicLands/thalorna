@@ -6,7 +6,6 @@ subType: settlement
 description: "A lineage village in a spring valley on the northern inner slope of Kalihara's Ring, whose spring-stone has gone bone-white and whose spring runs muddy."
 tags: [village, mountain, inland]
 data:
-  demonym: null
   lore: []
   parents: [klhrdpfrst]
   population: {actual: 500}

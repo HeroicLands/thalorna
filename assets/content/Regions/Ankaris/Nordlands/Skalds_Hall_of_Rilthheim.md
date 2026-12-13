@@ -7,7 +7,6 @@ description: "A prestigious gathering of northern skalds and loremasters at Rilt
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

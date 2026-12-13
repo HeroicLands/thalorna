@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: rethsaar
   templatePriority: null
-  demonym: null
   epithet: Scribe of the Eternal Library
   symbol: Ibis quill writing on a golden scroll
   governance:

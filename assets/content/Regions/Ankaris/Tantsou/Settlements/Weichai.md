@@ -6,7 +6,6 @@ subType: settlement
 description: "Weichai, a market town of the Mwonou Uplands at the foot of its terraced hill, whose Leigen teach the hearth account every terrace heir learns from and whose clans have given the realm a famous scholar and a frontier registrar; about 4,800 people."
 tags: [town, terraces]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [mwonouplnd]
   population: {actual: 4800}

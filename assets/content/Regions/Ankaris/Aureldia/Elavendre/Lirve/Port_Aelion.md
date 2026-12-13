@@ -6,7 +6,6 @@ subType: settlement
 description: "The kingdom's chief harbor, where the Lirve cliffs yield to sheltered water, the Admiral keeps his flag, the Envoys' College sends out its bards, and the tides keep their own hours."
 tags: [town, coastal]
 data:
-  demonym: null
   lore: []
   parents: [lirve]
   routes: [{to: batarencity, bearing: S, mode: ship, days: 2, terrain: [coast]}]

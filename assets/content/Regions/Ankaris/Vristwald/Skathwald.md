@@ -5,7 +5,6 @@ type: place
 subType: region
 description: The eastern Vristwald forest where Grukar nests grow more numerous and village life stays on a war footing.
 data:
-  demonym: null
   lore: [varokhiclt, grukarfolk]
   parents: [vrystwald]
   population: {actual: null}

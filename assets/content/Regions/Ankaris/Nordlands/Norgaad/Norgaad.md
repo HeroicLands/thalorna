@@ -6,7 +6,7 @@ subType: region
 description: "The land of the Kingdom of Norgaad—the central Nordmen kingdom of great fjords, mountain passes and the richest iron and silver mines in the north."
 tags: [region]
 data:
-  demonym: Norgaadian
+  english: {demonym: "Norgaadian", reading: ""}
   lore: [nordheimnclt]
   parents: [nrdlndsrgn]
   borders: [{to: velanthrgn, bearing: SE}, {to: grkrhlmrgn, bearing: S}]

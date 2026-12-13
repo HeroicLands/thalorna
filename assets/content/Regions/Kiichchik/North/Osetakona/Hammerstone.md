@@ -7,7 +7,6 @@ description: "Hammerstone, the Copper People's chief village on the Copper Lake,
 tags: [city]
 data:
   culture: osetakonaclt
-  demonym: null
   lore: [osetakonaclt]
   parents: [kahnionrgn]
   population: {actual: 1500}

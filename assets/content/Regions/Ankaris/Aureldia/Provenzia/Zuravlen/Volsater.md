@@ -6,7 +6,6 @@ subType: settlement
 description: "Zuravlen's harbor at the foot of the cliff—fish, salt pans and the fast boats now carrying fresh peaches to markets no rider could reach, at the quiet expense of the baron's drying yards."
 tags: [village, port, coastal]
 data:
-  demonym: null
   lore: []
   parents: [zuravlenrgn]
   population: {actual: 900}

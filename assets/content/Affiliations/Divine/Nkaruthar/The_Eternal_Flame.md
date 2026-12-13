@@ -9,7 +9,6 @@ data:
   culture: okharinclt
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Eternal Flame
   symbol: Three interlocking flames (one white, one gold, one red)
   governance:

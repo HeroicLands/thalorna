@@ -7,7 +7,6 @@ description: "The shrine on the shelf beside the Chandramahi's outflow—where t
 tags: [temple, sacred, pilgrimage, mountain]
 data:
   culture: osketclt
-  demonym: null
   lore: []
   parents: [chandrprbh]
   population: {actual: null}

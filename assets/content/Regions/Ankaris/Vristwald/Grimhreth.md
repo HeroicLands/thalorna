@@ -6,7 +6,6 @@ subType: feature
 description: "A cause-walk of sunken logs that one nest keeps from the forest edge of Skathwald into the Drowned Country, walked by its raiding parties and by fur hunters who find it."
 tags: [feature, marsh, ford]
 data:
-  demonym: null
   lore: [grukarfolk]
   parents: [skathwald, grkrhlmrgn]
   population: {actual: 0}

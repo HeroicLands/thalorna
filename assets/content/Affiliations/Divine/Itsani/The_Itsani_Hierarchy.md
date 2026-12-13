@@ -9,7 +9,6 @@ data:
   culture: kiichchikclt
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The One Priesthood
   symbol: Ten cords knotted into one, hanging from a pyramid's summit
   governance:

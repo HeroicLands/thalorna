@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "A ridge of bare rock in the deep forest of Ghotaqor, its faces cut into walls and doorways and its passages running back into the stone, which the forest bands avoid and the scholars of Velanthia pay to have mapped."
 tags: [ruin, hill, inland]
-data:
-  demonym: null
-  lore: []
-  parents: [gwtkrrgn]
-  population: {actual: 0}
-  packFolder: khazryndesert
+data: {lore: [], parents: [gwtkrrgn], population: {actual: 0}, packFolder: khazryndesert}
 ---
 
 ## Overview {#overview}

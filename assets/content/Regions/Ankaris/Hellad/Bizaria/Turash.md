@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "An old passage that a new drive in one of Zalvarion's great adits has broken into, smooth-walled and winding, which ends at a slab of stone fitted across it like a door, and which the miners refuse to work."
 tags: [ruin, mining, mountain]
-data:
-  demonym: null
-  lore: [humanflk]
-  parents: [byzariargn]
-  population: {actual: 0}
-  packFolder: byzaria
+data: {lore: [humanflk], parents: [byzariargn], population: {actual: 0}, packFolder: byzaria}
 ---
 
 ## Overview {#overview}

@@ -6,7 +6,6 @@ subType: feature
 description: "The great north-eastern range of Eilwìth—running east from Stormveld to the sea along Aldorath's northern side, claimed by no realm, and holding the island's Khazari."
 tags: [mountain, inland, coastal]
 data:
-  demonym: null
   lore: []
   parents: [eilwith]
   borders:

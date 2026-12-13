@@ -7,7 +7,6 @@ description: "Fishing & Victualing City"
 tags: [city, fishing]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [garanlghtslt]
   population: {actual: 14000}

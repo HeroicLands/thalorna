@@ -8,7 +8,6 @@ tags: [religion, zarvanya, dreams]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Weaver of Visions
   symbol: A silver crescent moon with trailing threads
   governance:

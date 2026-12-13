@@ -6,7 +6,7 @@ subType: region
 description: "The land of the kingdom of Shikhalaya—the northern highlands of Vedyara, pine-clad ridges, snow-fed rivers and the pass-roads that carry the caravan trade over the wall to the steppe beyond."
 tags: [region, held]
 data:
-  demonym: Shikhalayan
+  english: {demonym: "Shikhalayan", reading: ""}
   lore: [vedyariclt]
   parents: [vedyarargn]
   population: {actual: 8000000}

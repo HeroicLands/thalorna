@@ -11,7 +11,6 @@ tags: [pantheon]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Keeper of the Celestial Archive
   symbol: null
   governance:

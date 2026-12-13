@@ -5,12 +5,7 @@ type: place
 subType: feature
 description: "Highlands of Au'Khelathu whose mountain shrine keeps the oldest records of the empire's astrologers."
 tags: []
-data:
-  demonym: null
-  lore: []
-  parents: [aukhelathrgq]
-  population: {actual: 0}
-  packFolder: regkhregn
+data: {lore: [], parents: [aukhelathrgq], population: {actual: 0}, packFolder: regkhregn}
 ---
 
 ## Overview {#overview}

@@ -7,7 +7,6 @@ description: "The Senali of Hersellonku, the northern conclave of Kì'ìch'chik,
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

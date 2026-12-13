@@ -7,7 +7,6 @@ description: "A shrine-and-estate town in Khelaga Selat, upstream of Khelaga on 
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [khelagaselat]
   population: {actual: 5200}

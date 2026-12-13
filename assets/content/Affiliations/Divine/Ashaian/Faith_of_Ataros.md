@@ -8,7 +8,6 @@ tags: [religion, fire-deity]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Sacred Flame
   symbol: A flame atop an altar, encircled by sparks
   governance:

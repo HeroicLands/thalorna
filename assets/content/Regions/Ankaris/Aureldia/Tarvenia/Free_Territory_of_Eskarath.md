@@ -6,7 +6,7 @@ subType: polity
 description: "Highland territory on the border with Élavendre, home to an ancient pre-Tarveni people—fiercely independent even by Tarvenan standards, speaking their own language and following their own law."
 data:
   templatePriority: null
-  demonym: Eskárathi
+  english: {demonym: "Eskarathi", reading: ""}
   epithet: null
   symbol: null
   governance:

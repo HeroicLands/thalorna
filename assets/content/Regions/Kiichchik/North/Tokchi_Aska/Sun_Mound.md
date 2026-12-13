@@ -6,7 +6,6 @@ subType: settlement
 description: "The Sun Mound, chief town of the One Fire and seat of the Great Sun, on the floodplain of the great river."
 tags: [city]
 data:
-  demonym: null
   lore: []
   parents: [hokpargn]
   population: {actual: 15000}

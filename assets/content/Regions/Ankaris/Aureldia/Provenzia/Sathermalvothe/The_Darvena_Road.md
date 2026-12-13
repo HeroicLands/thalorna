@@ -6,7 +6,6 @@ subType: route
 description: "The road from Bataren north through the deep wood of Darvena to Liranel in Élavendre, five days on foot, the chief trade road between Provénzia and Élavendre and the one land way between them that stays open through the winter."
 tags: [road, border, woodland]
 data:
-  demonym: null
   lore: []
   parents: [sathvothe]
   routes:

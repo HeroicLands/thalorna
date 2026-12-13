@@ -6,7 +6,6 @@ subType: settlement
 description: "An aqueduct-head town on the hill-edge of Bethua Region, where cisterns store the spring melt for the summer."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 6000}

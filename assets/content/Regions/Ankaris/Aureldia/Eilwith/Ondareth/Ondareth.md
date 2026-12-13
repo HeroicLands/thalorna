@@ -6,7 +6,7 @@ subType: region
 description: "The land of the Republic of Ondareth—the west and south-west of Eilwìth, from its fog-bound western coast to the upland edge of the Central Highlands, living by fishing, middling farms, horses and the carrying trade, with the legion's frontier at its northern end."
 tags: [region, coastal]
 data:
-  demonym: Ondarethan
+  english: {demonym: "Ondarethan", reading: ""}
   lore: [humanflk]
   parents: [eilwith]
   borders:

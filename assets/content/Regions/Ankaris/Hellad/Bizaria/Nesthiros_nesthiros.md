@@ -6,7 +6,7 @@ subType: polity
 description: "Island city-state of the Bizarian League, situated on a fortress isle in the Bizarian straits—maritime hub and key to the League's naval defense."
 data:
   templatePriority: null
-  demonym: Nesthirian
+  english: {demonym: "Nesthirian", reading: ""}
   epithet: null
   symbol: null
   governance:

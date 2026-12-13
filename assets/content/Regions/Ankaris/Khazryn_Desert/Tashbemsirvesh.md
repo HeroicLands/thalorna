@@ -6,7 +6,6 @@ subType: site
 description: "A Tower of Silence on a bench of black stone north of Ashkarad that no priest of Azravan will approach, where the vultures sit in rows and do not feed and the dead on the platform lie as they were laid nearly a hundred years ago."
 tags: [haunted, tower]
 data:
-  demonym: null
   lore: []
   parents: [ashkarad]
   population: {actual: null}

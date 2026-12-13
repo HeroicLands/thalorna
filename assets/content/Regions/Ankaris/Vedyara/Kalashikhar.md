@@ -7,7 +7,6 @@ description: "The black peak above the conch-door at the end of the Eastern Reac
 tags: [mountain, sacred, inland]
 data:
   culture: hvarnclt
-  demonym: null
   lore: []
   parents: [graznmntns, estrnreach]
   population: {actual: null}

@@ -8,7 +8,6 @@ tags: [tribe, marcher, south-marches]
 data:
   culture: okharinclt
   templatePriority: null
-  demonym: Dorumbe
   epithet: null
   symbol: null
   governance:

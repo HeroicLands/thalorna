@@ -6,7 +6,6 @@ subType: feature
 description: "The wind peak, sixth of the seven peaks of the Tellumi roll, at the western end of the north face where the wall comes apart into the hills of the Western Descent; the House of Mernagord roots its genealogy in it, and the Tenhurmi winter in the valleys under it."
 tags: [mountain]
 data:
-  demonym: null
   lore: []
   parents: [graznmntns]
   population: {actual: null}

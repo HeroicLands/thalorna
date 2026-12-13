@@ -7,7 +7,6 @@ description: "The Falcon Mound, the double-walled town on the western bank where
 tags: [town]
 data:
   culture: tokchiliclt
-  demonym: null
   lore: [tokchiliclt]
   parents: [hokpargn]
   population: {actual: 5000}

@@ -7,7 +7,6 @@ description: "Selat capital of Gar-Qeztu."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [garqeztuselt]
   population: {actual: 4900}

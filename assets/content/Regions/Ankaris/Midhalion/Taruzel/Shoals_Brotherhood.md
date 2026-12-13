@@ -8,7 +8,6 @@ tags: [taruzel]
 data:
   culture: taruzelianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: >-
     A boat's oar standing upright in sand, the mark scratched on the Brotherhood's tally-sticks and painted inside the bows of its boats.

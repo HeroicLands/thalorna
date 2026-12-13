@@ -7,7 +7,6 @@ description: "Selat capital of Zu-Ger."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [zugernome]
   population: {actual: 7600}

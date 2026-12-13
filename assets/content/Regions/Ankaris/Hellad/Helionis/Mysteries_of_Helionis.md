@@ -8,7 +8,6 @@ tags: [religion, helionis]
 data:
   culture: helioniteclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

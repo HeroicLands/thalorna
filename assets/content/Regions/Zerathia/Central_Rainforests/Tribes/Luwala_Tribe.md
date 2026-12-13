@@ -8,7 +8,6 @@ tags: [tribe, luwando, river-keepers]
 data:
   templatePriority: null
   culture: luwandoclt
-  demonym: null
   epithet: null
   symbol: null
   governance:

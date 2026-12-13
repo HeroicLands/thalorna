@@ -6,7 +6,7 @@ subType: polity
 description: "Independent theocratic kingdom in the forested north-east of Viléria, whose king takes his crown from the Holy Mother's hand and can be unmade by the high priesthood, and whose knights are the Order of the Sacred Flame."
 data:
   templatePriority: null
-  demonym: Nartuni
+  english: {demonym: "Nartuni", reading: ""}
   epithet: null
   symbol: null
   governance:

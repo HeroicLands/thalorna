@@ -7,7 +7,7 @@ description: "The River People's valleys, running south from the lakes into Ha'n
 tags: [region]
 data:
   culture: osetakonaclt
-  demonym: Osetakona
+  english: {demonym: "Maple People", reading: "MAY-pul PEE-pul", plural: "Maple People"}
   lore: [osetakonaclt]
   parents: [osetakonargn]
   population: {actual: 140000}

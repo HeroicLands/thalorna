@@ -4,12 +4,7 @@ name: {full: Vethwald, en: [Deepwood]}
 type: place
 subType: feature
 description: "The ancient, densely canopied Deepwood in Vristwald's interior, where Dunkelwald keeps its old rites, the forest goblins keep their deepest ground, and the oldest of the Varokh sacred groves stands at the heart."
-data:
-  demonym: null
-  lore: [varokhiclt]
-  parents: [vrystwald]
-  population: {actual: null}
-  packFolder: vrystwald
+data: {lore: [varokhiclt], parents: [vrystwald], population: {actual: null}, packFolder: vrystwald}
 ---
 
 ## Overview {#overview}

@@ -6,7 +6,6 @@ subType: settlement
 description: "A harvest-market town of the southern Hilen estates, shuttered for most of the year, where the factors of the great houses settle the season's accounts with their tenants at the stone tables of the square and keep their counting-rooms and storehouses."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [hylen]
   population: {actual: 4000}

@@ -10,7 +10,6 @@ data:
   packFolder: regkhaff
   banner: khelathubnr
   templatePriority: null
-  demonym: null
   epithet: The Servants in the Place of Truth
   symbol: null
   governance:

@@ -7,7 +7,7 @@ description: The march kingdom of Vedyara's northwest—the road round the wall'
 tags: []
 data:
   templatePriority: null
-  demonym: Bhumipali
+  english: {demonym: "Bhumipali", reading: ""}
   epithet: null
   symbol: null
   governance:

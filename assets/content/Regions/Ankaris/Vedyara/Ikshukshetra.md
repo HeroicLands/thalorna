@@ -6,7 +6,6 @@ subType: settlement
 description: "Sugarcane village on the wet ground inside the river bend."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 870}

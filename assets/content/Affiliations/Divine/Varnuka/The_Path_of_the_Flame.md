@@ -8,7 +8,6 @@ tags: [varnuka, faith, sect, ascetic, reformist]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Path of the Flame
   symbol: An ascetic's pilgrim staff bound with a single flame
   governance:

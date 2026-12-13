@@ -6,7 +6,6 @@ subType: settlement
 description: "Arvon, the Eagle City—the walled citadel atop Arvel at the heart of Orzara, the sacred and administrative core of the Vilérian Empire, holding the Temple District, the Palace District, the Senate, the imperial guard, the Imperial Offices, the inner Epistémion, and the Grand Palace."
 tags: [settlement, city, vylaria, imperial, orzara, citadel]
 data:
-  demonym: null
   lore: []
   parents: [orzara]
   population: {actual: 12000}

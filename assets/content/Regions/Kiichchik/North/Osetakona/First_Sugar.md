@@ -7,7 +7,6 @@ description: "First Sugar, the Rapids People's chief village on the Great River,
 tags: [city]
 data:
   culture: osetakonaclt
-  demonym: null
   lore: [osetakonaclt]
   parents: [kahsiotargn]
   population: {actual: 1800}

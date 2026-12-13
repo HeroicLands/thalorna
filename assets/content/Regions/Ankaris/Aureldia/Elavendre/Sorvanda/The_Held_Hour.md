@@ -6,7 +6,6 @@ subType: site
 description: "A bowl of pale stone high on the Drenavar Spine where the light stands still at one hour of the afternoon whatever the sky is doing: an Araelwen that disturbs time, kept from its lip by a Warden watch."
 tags: [sacred, mountain, fae]
 data:
-  demonym: null
   lore: []
   parents: [drenavrspn]
   population: {actual: 0}

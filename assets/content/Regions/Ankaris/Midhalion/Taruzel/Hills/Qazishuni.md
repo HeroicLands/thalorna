@@ -8,7 +8,6 @@ tags: []
 data:
   culture: taruzelianclt
   templatePriority: null
-  demonym: null
   epithet: The Company of Remembering
   symbol: "A horse's head cut in white stone"
   governance:

@@ -7,7 +7,6 @@ description: "The three powers that hold Gnaldurholm: the Gilded Cage, the Under
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

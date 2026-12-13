@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "A field of ancient standing stones where Frodvin is said to have blessed the earth, kept by its own keepers and sought in famine."
 tags: []
-data:
-  demonym: null
-  lore: []
-  parents: [nrdlndsrgn]
-  population: {actual: 0}
-  packFolder: nordlands
+data: {lore: [], parents: [nrdlndsrgn], population: {actual: 0}, packFolder: nordlands}
 ---
 
 ## Overview {#overview}

@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled coastal town of about 4,000 in Tarvénia that breeds sellswords, builds ships and blows plain glass for the wine trade, and whose shipyards, furnace-houses and temple are all quarreling over whether the old standard should give way to the new."
 tags: [town, fortified]
 data:
-  demonym: null
   lore: []
   parents: [tarvenirgn]
   population: {actual: 4000}

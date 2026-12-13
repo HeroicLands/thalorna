@@ -6,7 +6,6 @@ subType: settlement
 description: "Tanning village of the Yéshiro tribe at the edge of the Okharis forest."
 tags: [village, forest, inland]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 180}

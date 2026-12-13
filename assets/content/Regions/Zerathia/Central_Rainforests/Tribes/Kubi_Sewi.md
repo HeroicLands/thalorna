@@ -6,7 +6,6 @@ subType: settlement
 description: "The court of the serpent, a black pool in a fold of the forest where the Sewila gather at every new moon and lay the sick for a night."
 tags: [camp, rainforest]
 data:
-  demonym: null
   lore: []
   parents: [cntrlrnfrsts]
   population: {actual: 80}

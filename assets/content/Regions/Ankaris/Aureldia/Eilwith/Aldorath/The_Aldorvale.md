@@ -6,7 +6,6 @@ subType: region
 description: "The fertile heart of Aldorath and the breadbasket of Eilwìth—the grain country that feeds the island and makes the kingdom the largest power on it."
 tags: [region, valley, inland]
 data:
-  demonym: null
   lore: []
   parents: [aldorathrgn]
   borders:

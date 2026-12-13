@@ -7,7 +7,6 @@ description: "A gold-mining town in the hills of Wagaru Selat, on the road south
 tags: [town, mining]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [wagaruselat]
   population: {actual: 4300}

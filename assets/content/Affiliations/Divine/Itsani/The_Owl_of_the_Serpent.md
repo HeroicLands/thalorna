@@ -12,7 +12,6 @@ data:
   culture: kiichchikclt
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Owl of the Serpent
   symbol: An owl standing in an open doorway, its wings spread across the threshold
   governance:

@@ -6,7 +6,6 @@ subType: region
 description: A landlocked concentration of Grukar nests amid dense mixed forest, vast marshlands and slow rivers, overlying the eastern edge of Vristwald and the northwestern reaches of Velanthia.
 tags: [region]
 data:
-  demonym: null
   lore: [grukarfolk, grukarclt, hstrygrkrhlm, grimakburning]
   borders:
     - {to: vrystwald, bearing: W}

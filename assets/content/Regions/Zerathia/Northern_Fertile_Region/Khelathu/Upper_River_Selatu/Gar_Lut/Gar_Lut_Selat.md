@@ -7,7 +7,6 @@ description: "A small, devout selat of healing-shrines and herb-gardens—the la
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 240000}

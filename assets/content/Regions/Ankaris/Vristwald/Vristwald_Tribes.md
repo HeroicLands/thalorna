@@ -7,7 +7,7 @@ description: "Varokh villages of the Vristwald, each governed by its own three e
 data:
   culture: varokhiclt
   templatePriority: null
-  demonym: Varokh
+  english: {demonym: "Varokh", reading: "vuh-ROKE", adjective: "Varokhi", plural: "Varokh"}
   epithet: null
   symbol: null
   governance:

@@ -7,7 +7,6 @@ description: "The withdrawn Senali enclave of Lirve's sea-facing forest, governe
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

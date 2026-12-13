@@ -6,7 +6,6 @@ subType: settlement
 description: "Trading Post"
 tags: [post, trading]
 data:
-  demonym: null
   lore: []
   parents: [nordheim]
   population: {actual: 150}

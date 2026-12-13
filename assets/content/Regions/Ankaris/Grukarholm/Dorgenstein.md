@@ -6,7 +6,6 @@ subType: site
 description: "A split tor of gray granite in the spruce of northern Grukarholm, its cleft cut into steps and walled across the top, where a Grukar nest keeps its fires and the Varokh say giants once worked the stone."
 tags: [ruin, lair, forest, hill]
 data:
-  demonym: null
   lore: [grukarfolk]
   parents: [vrystwald, grkrhlmrgn]
   population: {actual: 300}

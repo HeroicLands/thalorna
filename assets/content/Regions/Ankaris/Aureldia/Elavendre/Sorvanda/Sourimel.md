@@ -6,7 +6,6 @@ subType: settlement
 description: "A woodland settlement within the Silver Forests—one of the few permanent Élavendri holdings inside Áelendan country, existing on sufferance and on an agreement nobody will produce in writing."
 tags: [village, woodland, sacred]
 data:
-  demonym: null
   lore: []
   parents: [silvrfrsts]
   population: {actual: 600}

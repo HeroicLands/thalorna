@@ -6,7 +6,6 @@ subType: feature
 description: "The Fish Lake, the great lake at the southern edge of the Spruce People's forest, where the rivers of the northern grass gather, the sturgeon run in spring and the Grass People's northern bands come each summer to trade."
 tags: [lake, inland]
 data:
-  demonym: null
   lore: [kawiskakclt]
   parents: [kawiskakrgn]
   population: {actual: null}

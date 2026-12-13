@@ -7,7 +7,6 @@ description: "Zel-Zileti is the horse-fair town of Zu-Qeztu Selat, a half-day we
 tags: [town, market]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [zuqeztunome]
   population: {actual: 3500}

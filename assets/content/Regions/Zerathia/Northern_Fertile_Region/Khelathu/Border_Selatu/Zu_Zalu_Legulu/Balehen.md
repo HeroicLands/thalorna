@@ -7,7 +7,6 @@ description: "Fortress Town"
 tags: [fortress, town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [zuzalulegulunome]
   population: {actual: 5700}

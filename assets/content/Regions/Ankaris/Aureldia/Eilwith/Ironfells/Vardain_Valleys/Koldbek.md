@@ -6,7 +6,6 @@ subType: settlement
 description: "The mill village on the fast water, grinding the valleys' grain and fulling their cloth."
 tags: [village, mountain, river]
 data:
-  demonym: null
   lore: [vardain]
   parents: [vardainvalleys]
   population: {actual: 980}

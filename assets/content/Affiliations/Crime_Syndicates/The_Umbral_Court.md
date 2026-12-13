@@ -8,7 +8,6 @@ tags: [organization, crime, underworld, dunavarre, eilwith]
 data:
   culture: aelwythanclt
   templatePriority: null
-  demonym: null
   epithet: The Second Face
   symbol: An empty chair of estate with a dual-faced mask laid on the seat.
   governance:

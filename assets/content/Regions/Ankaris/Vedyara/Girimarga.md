@@ -6,7 +6,6 @@ subType: settlement
 description: "Village astride the mountain road, which keeps the road and is paid out of the common share for it."
 tags: [village, mountain, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 760}

@@ -6,7 +6,6 @@ subType: region
 description: "Aldorath's northern march below the Aiòrnfells and the Sùndòrfells—the foothill country that watches the two passes, holds the royal forest, and shades into wilderness nobody governs."
 tags: [region, frontier, hill]
 data:
-  demonym: null
   government: kngdmldrth
   lore: []
   parents: [aldorathrgn]

@@ -8,7 +8,6 @@ tags: [nyaluba, religion, totemic]
 data:
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A crocodile's jaw closed upon a reed
   governance:

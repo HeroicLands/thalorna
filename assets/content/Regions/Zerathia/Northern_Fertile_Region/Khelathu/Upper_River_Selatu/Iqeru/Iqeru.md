@@ -7,7 +7,6 @@ description: "Selat capital of Iqeru, seat of the chief temple of Uqa'a, the sol
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [iqeruselat]
   population: {actual: 6900}

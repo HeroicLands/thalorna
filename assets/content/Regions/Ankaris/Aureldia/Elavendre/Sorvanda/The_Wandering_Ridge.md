@@ -6,7 +6,6 @@ subType: site
 description: "A long ridge of the Drenavar Spine whose saddles, springs and gullies are never where they were the season before, and which closes over what is left on it: an Araelwen whose door lets in the fae as living ground."
 tags: [sacred, mountain, fae]
 data:
-  demonym: null
   lore: []
   parents: [drenavrspn]
   population: {actual: 0}

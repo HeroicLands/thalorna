@@ -6,7 +6,6 @@ subType: settlement
 description: "One of the orchard villages of the Gau-Legiru garden strip, living by its groves and its press"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [gaulegirunome]
   population: {actual: 270}

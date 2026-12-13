@@ -6,7 +6,6 @@ subType: settlement
 description: "A mixed manor of the Zuravlen valley floor—grain, fold and a little fruit—and the ordinary model that most of the barony actually resembles."
 tags: [village, river]
 data:
-  demonym: null
   lore: []
   parents: [zuravlenrgn]
   population: {actual: 240}

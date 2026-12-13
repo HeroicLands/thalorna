@@ -6,7 +6,6 @@ subType: settlement
 description: "The trading city on Qalirel's strait shore where the caravan ferries land: caravanserais and warehouses round the one good harbor of the eastern coast, factors who lend to men they may never see again, and a Warden whose roll the caravan trade reads before it trusts a name."
 tags: [city, trading]
 data:
-  demonym: null
   lore: []
   parents: [qalirel]
   population: {actual: 12000}

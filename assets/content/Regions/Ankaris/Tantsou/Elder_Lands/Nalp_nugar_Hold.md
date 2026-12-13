@@ -7,7 +7,6 @@ description: "The Khazari of Nalp-nugár, the northernmost hold of Tantsou, behi
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

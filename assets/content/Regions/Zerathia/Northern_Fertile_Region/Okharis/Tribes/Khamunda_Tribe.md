@@ -7,7 +7,6 @@ description: A tribe of the Okharis that digs clay and fires the storage jars of
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

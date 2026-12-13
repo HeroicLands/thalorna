@@ -6,7 +6,6 @@ subType: feature
 description: "The forested mountain belt that closes Tarvénia's north against Élavendre and Vristwald and runs down its west against Élavendre to Provénzia's corner, densely Áelendan in its high reaches, with the Western March's war passes in its western arm."
 tags: [mountain, frontier]
 data:
-  demonym: null
   lore: []
   parents: [tarvenirgn]
   population: {actual: 0}

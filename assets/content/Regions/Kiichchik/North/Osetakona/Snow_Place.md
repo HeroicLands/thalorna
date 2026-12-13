@@ -7,7 +7,6 @@ description: "Snow Place, the largest village of the Pine People, on a river bel
 tags: [village]
 data:
   culture: osetakonaclt
-  demonym: null
   lore: [osetakonaclt]
   parents: [tsitarargn]
   population: {actual: 900}

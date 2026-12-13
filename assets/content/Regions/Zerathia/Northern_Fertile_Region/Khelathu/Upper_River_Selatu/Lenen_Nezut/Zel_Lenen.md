@@ -7,7 +7,6 @@ description: "A horse-pasture town in Lenen-Nezut Selat, on the dry plain behind
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [lenenneztslt]
   population: {actual: 6100}

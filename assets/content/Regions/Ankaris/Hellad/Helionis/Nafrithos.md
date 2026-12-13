@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled lead-and-silver mining town of about 3,200 in the Helionite mountains, held by Theradon, whose galleries run under the town itself and whose silver goes down to the city-state's mint."
 tags: [town, mining]
 data:
-  demonym: null
   lore: []
   parents: [khaddaria]
   population: {actual: 3200}

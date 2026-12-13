@@ -8,7 +8,6 @@ tags: [zemor-hodhis]
 data:
   icon: sideris
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

@@ -6,7 +6,6 @@ subType: polity
 description: "The magistrate of the harbor town of Thálassos, who keeps minimal customs authority and leaves the harbor dues to a handful of bonded merchants."
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

@@ -7,7 +7,6 @@ description: "Selat capital of Gekhenu, where library-temples and astronomers ke
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [gekhenuselat]
   population: {actual: 6500}

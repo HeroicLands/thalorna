@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Shadow-Vow
   symbol: A closed eye with no crescent above it
   governance:

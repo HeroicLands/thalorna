@@ -6,7 +6,6 @@ subType: settlement
 description: "A small oasis whose spring has never failed, the summer seat of the chieftain Torvash Shiradar's tribe."
 tags: [oasis]
 data:
-  demonym: null
   lore: []
   parents: [dunhardsrtrgn]
   population: {actual: 600}

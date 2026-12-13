@@ -6,7 +6,6 @@ subType: settlement
 description: "A fishing village on the eastern coast of Kalihara, a half-day south of Ilovanu, whose fishing-stone has gone white and whose kaan-vaar has done something to the village that nobody names."
 tags: [village, coastal, fishing]
 data:
-  demonym: null
   lore: []
   routes: [{to: ilovanu, bearing: N, mode: land, days: 1, terrain: [coast]}]
   parents: [kaliharargn]

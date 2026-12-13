@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: chelsur
   templatePriority: null
-  demonym: null
   epithet: The Crocodile-God
   symbol: null
   governance:

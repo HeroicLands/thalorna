@@ -7,7 +7,7 @@ description: "One of the two great clans of Malagna, under the crown at Gnarthbo
 tags: []
 data:
   templatePriority: null
-  demonym: Grimvar
+  english: {demonym: "Grimvar", reading: ""}
   epithet: null
   symbol: null
   governance:

@@ -6,7 +6,6 @@ subType: settlement
 description: "A Deepwood village whose elders walked out rather than accept a chief, and to which the custom of splitting a village at five hundred is credited."
 tags: [village, forest]
 data:
-  demonym: null
   lore: []
   parents: [vethwald]
   population: {actual: 260}

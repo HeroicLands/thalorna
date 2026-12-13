@@ -5,12 +5,7 @@ type: place
 subType: feature
 description: "A cold, dead cone among the burning mountains of the Ash Country, with a cavern at its foot where the old fire dragon Ch'umel Sh'aqal lives, and goods laid in rows at its mouth."
 tags: [feature, waste, mountain, lair]
-data:
-  demonym: null
-  lore: []
-  parents: [ashcountry]
-  population: {actual: 0}
-  packFolder: xelemixbal
+data: {lore: [], parents: [ashcountry], population: {actual: 0}, packFolder: xelemixbal}
 ---
 
 ## Overview {#overview}

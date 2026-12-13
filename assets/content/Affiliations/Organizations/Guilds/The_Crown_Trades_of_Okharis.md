@@ -10,7 +10,6 @@ tags: []
 data:
   culture: okharinclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

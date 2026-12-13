@@ -8,7 +8,6 @@ tags: [organization, vylaria, orzara, racing]
 data:
   culture: vylarianclt
   templatePriority: null
-  demonym: null
   epithet: The Irons
   symbol: A gray iron ring on a black field
   governance:

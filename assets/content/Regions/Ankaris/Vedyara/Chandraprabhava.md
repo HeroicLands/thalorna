@@ -7,7 +7,6 @@ description: "The glacier-spring under Suryashikhar where the Chandramahi begins
 tags: [sacred, pilgrimage, inland]
 data:
   culture: osketclt
-  demonym: null
   lore: []
   parents: [graznmntns, sthrnwall]
   population: {actual: null}

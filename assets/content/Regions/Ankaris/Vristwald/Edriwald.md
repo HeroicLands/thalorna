@@ -5,7 +5,6 @@ type: place
 subType: region
 description: The bay-facing Vristwald forest, across the water from Élavendre.
 data:
-  demonym: null
   lore: [varokhiclt]
   parents: [vrystwald]
   population: {actual: null}

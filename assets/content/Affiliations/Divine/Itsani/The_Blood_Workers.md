@@ -9,7 +9,6 @@ data:
   culture: kiichchikclt
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Blood-Workers
   symbol: An obsidian blade laid across a knotted cord, the cord stained red to its last knot
   governance:

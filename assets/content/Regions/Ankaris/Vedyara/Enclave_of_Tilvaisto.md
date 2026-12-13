@@ -7,7 +7,6 @@ description: "The Senali enclave on the ridge the gatherers of the upper Bharava
 tags: [gm]
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

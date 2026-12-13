@@ -6,7 +6,6 @@ subType: site
 description: "A wooded ravine above Lake Eilìssa's northern reed-bays, between Koldmir and Brinwold, whose Grukar nest raids the reed-beds both shores quarrel over."
 tags: [lair, lake, inland]
 data:
-  demonym: null
   lore: [grukarfolk]
   parents: [cntrlhghlnds]
   population: {actual: null}

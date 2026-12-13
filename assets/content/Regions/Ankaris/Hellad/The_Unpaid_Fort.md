@@ -6,7 +6,6 @@ subType: site
 description: "A Vilérian-era fortress in the interior mountains of Hellád, held by a hereditary commander whose imperial commission stopped being paid in 539 AF, who files his report with the chancery every year and waits for the answer."
 tags: [hellad, frontier, fortress]
 data:
-  demonym: null
   lore: [crownssettle]
   parents: [heladrgn]
   population: {actual: 400}

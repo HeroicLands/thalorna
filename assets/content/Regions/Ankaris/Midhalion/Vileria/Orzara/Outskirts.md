@@ -6,7 +6,6 @@ subType: site
 description: "The unplanned, half-legal ring of Orzara beyond the Clearance, where most of the city's working people live and nearly all of its goods are made: the gate-yards at every gate, the foundries and foul trades of the Smoke, the walled foundry-town of the Steel Guild, and the garden-villas of the rich on the pleasanter ground."
 tags: [district, orzara, vylaria]
 data:
-  demonym: null
   lore: []
   parents: [orzara]
   population: {actual: 480000}

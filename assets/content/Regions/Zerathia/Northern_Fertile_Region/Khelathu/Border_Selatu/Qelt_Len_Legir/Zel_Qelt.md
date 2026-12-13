@@ -7,7 +7,6 @@ description: "Zel-Qelt is the supply town below the forward forts of Qelt-Len-Le
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [qeltlenlegirnome]
   population: {actual: 4800}

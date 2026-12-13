@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: zunelas
   templatePriority: null
-  demonym: null
   epithet: The Veiled Dreamer
   symbol: Freestanding stone arch with a radiant star beyond
   governance:

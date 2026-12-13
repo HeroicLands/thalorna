@@ -6,7 +6,6 @@ subType: site
 description: "The twin patrician hills of Orzara, Torvel and Selvin: walled villas, terraced gardens and the city-houses of the senators and great families who do not lodge in the Inner City, prized for their air and views, reached only on foot, and climbed every dawn by their clients."
 tags: [district, orzara, vylaria]
 data:
-  demonym: null
   lore: []
   parents: [orzara]
   population: {actual: 25000}

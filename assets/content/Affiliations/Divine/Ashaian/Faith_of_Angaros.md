@@ -8,7 +8,6 @@ tags: [religion, angaros, chaos]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Shadowed Serpent
   symbol: A serpent coiled around a broken blade
   governance:

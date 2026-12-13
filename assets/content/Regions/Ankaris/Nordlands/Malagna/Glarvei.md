@@ -6,7 +6,6 @@ subType: settlement
 description: "An island holding of Malagna, seat of the Hersvald of Glarvei, whose halls are thatched by a Hvalgvík thatcher."
 tags: []
 data:
-  demonym: null
   lore: []
   parents: [malagna]
   population: {actual: 300}

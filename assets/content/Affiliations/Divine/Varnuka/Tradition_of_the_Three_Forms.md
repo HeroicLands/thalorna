@@ -8,7 +8,6 @@ tags: [varnuka, faith, sect, orthodox]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Tradition of the Three Forms
   symbol: Three intertwined lotus blossoms encircling a central flame
   governance:

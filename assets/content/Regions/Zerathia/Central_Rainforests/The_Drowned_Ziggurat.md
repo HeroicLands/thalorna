@@ -6,7 +6,6 @@ subType: site
 description: "A stepped temple swallowed by river and roots in the deep forest, the seat of a dead serpent-cult whose priests' mummified hands still turn its prayer-wheels."
 tags: [ruin, temple, haunted, river]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [cntrlrnfrsts]
   population: {actual: null}

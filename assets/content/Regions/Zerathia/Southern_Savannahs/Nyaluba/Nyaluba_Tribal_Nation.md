@@ -9,7 +9,6 @@ data:
   lang: nyal
   culture: nyalubaclt
   templatePriority: null
-  demonym: Nyáluban
   epithet: null
   symbol: null
   governance:

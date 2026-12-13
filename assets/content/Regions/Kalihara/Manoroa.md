@@ -6,7 +6,6 @@ subType: settlement
 description: "Half a day up the valley behind Ilovanu at the foot of the Cloud Pass road, the island's largest market of its own goods, where the eastern shore's spice, cloth and fish are traded before they go down to the ports."
 tags: [city, market]
 data:
-  demonym: null
   lore: []
   parents: [kaliharargn]
   population: {actual: 22000}

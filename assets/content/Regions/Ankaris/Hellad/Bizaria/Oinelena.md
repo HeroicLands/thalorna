@@ -6,7 +6,6 @@ subType: settlement
 description: "A lowland market town of about 4,500 on the terraced hills behind the coast, held by Krusteikhos, that presses the wine and oil of the coastal belt and ships both from the quays of the seaport."
 tags: [town, market]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 4500}

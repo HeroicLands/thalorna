@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "The Oracular Sanctuary of Zunelas in Provénzia, whose dream-omens draw pilgrims from across the continent."
 tags: [sacred]
-data:
-  demonym: null
-  lore: []
-  parents: [provenzrgn]
-  population: {actual: 0}
-  packFolder: provenzia
+data: {lore: [], parents: [provenzrgn], population: {actual: 0}, packFolder: provenzia}
 ---
 
 ## Overview {#overview}

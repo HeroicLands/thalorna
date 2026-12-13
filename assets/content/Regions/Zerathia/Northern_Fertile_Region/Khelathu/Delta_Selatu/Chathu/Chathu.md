@@ -7,7 +7,6 @@ description: "Selat capital of Chathu."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [chathuselat]
   population: {actual: 7900}

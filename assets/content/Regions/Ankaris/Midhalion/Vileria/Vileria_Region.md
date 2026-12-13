@@ -6,7 +6,6 @@ subType: region
 description: "The heartland of the Vilérian Empire on the northern shore of the Vilérian Sea—four imperial provinces and the independent Holy Kingdom of Nartun, with the Áelendan-held Kervaron Spine on its western frontier."
 tags: []
 data:
-  demonym: null
   lore:
     - commissioncmp
     - deltaexped

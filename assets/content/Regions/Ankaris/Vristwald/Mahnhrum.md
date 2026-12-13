@@ -5,12 +5,7 @@ type: place
 subType: structure
 description: "The kinsmen's mound beside Mahnreth, raised with grave goods and no dead for the Varokh the Grukar took."
 tags: [tomb, sacred]
-data:
-  demonym: null
-  lore: []
-  parents: [mahnryth]
-  population: {actual: 0}
-  packFolder: vrystwald
+data: {lore: [], parents: [mahnryth], population: {actual: 0}, packFolder: vrystwald}
 ---
 
 ## Overview {#overview}

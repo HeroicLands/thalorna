@@ -7,7 +7,6 @@ description: "Necropolis City"
 tags: [necropolis, city]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [galezkaraslt]
   population: {actual: 40000}

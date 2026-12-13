@@ -7,7 +7,6 @@ description: "Wolf Beach: the Wolf House's village at the head of the longest in
 tags: [town]
 data:
   culture: kelwanukclt
-  demonym: null
   lore: [kelwanukclt]
   parents: [hapasrgn]
   population: {actual: 1200}

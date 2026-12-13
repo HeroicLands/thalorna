@@ -6,7 +6,6 @@ subType: feature
 description: "The waters of the Taruzelian archipelago: the forty-mile strait to the Amradi shore, the narrows under Yamuzel, and the channels between the islands, with their shoals, hard currents, hidden coves and pilots."
 tags: [strait, sea]
 data:
-  demonym: null
   lore: []
   parents: [taruzelrgn]
   population: {actual: 0}

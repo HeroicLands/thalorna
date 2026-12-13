@@ -7,7 +7,6 @@ description: "A planned temple-city of one zealous dynasty, half-abandoned, stil
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 300000}

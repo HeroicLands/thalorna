@@ -6,7 +6,6 @@ subType: region
 description: "Rojai, the volcanic mountain on the west coast of the great island, facing the strait—salt pans on its shore, terraces on its shoulders and the shipyards of House Shuiwojai."
 tags: [mountain, coastal, volcanic]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [jenchairgn]
   borders: [{to: easternstrt, bearing: W}]

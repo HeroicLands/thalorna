@@ -8,7 +8,6 @@ tags: [taruzel]
 data:
   culture: taruzelianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: >-
     A broken chain link, chalked on a door or scratched on a strongroom lock, from the broadsheets of the war.

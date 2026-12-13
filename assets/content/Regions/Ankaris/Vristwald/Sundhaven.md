@@ -6,7 +6,6 @@ subType: settlement
 description: "A Varokh village on Falkhaven's western shore that a stranded whale fed through the worst of the Three Winters."
 tags: [village, forest]
 data:
-  demonym: null
   lore: [whalettm]
   parents: [falkhaven]
   population: {actual: 370}

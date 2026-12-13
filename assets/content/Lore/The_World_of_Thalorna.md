@@ -4,7 +4,6 @@ name: {full: The World of Thalorna, en: [Thalorna], nord: [mannguard]}
 type: place
 subType: world
 data:
-  demonym: null
   lore: []
   parents: []
   population: {actual: 360000000}

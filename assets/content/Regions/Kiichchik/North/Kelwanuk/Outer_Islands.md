@@ -7,7 +7,7 @@ description: "The great islands off the middle of the Cedar People's coast, acro
 tags: [region]
 data:
   culture: kelwanukclt
-  demonym: Kelwanuk
+  english: {demonym: "Cedar People", reading: "SEE-der PEE-pul", plural: "Cedar People"}
   lore: [kelwanukclt]
   parents: [kelwanukrgn]
   population: {actual: 30000}

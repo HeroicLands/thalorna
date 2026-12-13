@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: olvenia
   templatePriority: null
-  demonym: null
   epithet: The Bountiful One
   symbol: A tree with golden fruits encircled by a wreath
   governance:

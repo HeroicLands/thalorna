@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "A stand of old oaks on a hill brow of the Northern March whose trunks are grown full of hollows from root to crown, where wild bees hive in hundreds and a honey-hunter of the village below has fallen."
 tags: [ruin, hill, forest]
-data:
-  demonym: null
-  lore: [humanflk]
-  parents: [northrnmrch]
-  population: {actual: 0}
-  packFolder: byzaria
+data: {lore: [humanflk], parents: [northrnmrch], population: {actual: 0}, packFolder: byzaria}
 ---
 
 ## Overview {#overview}

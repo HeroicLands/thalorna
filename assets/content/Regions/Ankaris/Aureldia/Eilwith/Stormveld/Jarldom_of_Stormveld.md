@@ -6,7 +6,7 @@ subType: polity
 description: "Loose confederation of Nordmen jarldoms on Eilwìth's fjord-like northern coast—Asguardian-worshipping settlements with strong ties to the Kingdom of Nordheim."
 data:
   templatePriority: null
-  demonym: Stormvelder
+  english: {demonym: "Stormvelder", reading: ""}
   epithet: null
   symbol: null
   governance:

@@ -6,7 +6,6 @@ subType: settlement
 description: "The fortress town of Talote, Provénzia's eastern march—the muster point below the Tarvénian passes, whose walls are new, whose garrison is permanent, and whose year begins when the snow clears."
 tags: [town, fortified, frontier, mountain]
 data:
-  demonym: null
   lore: []
   parents: [talothe]
   population: {actual: 4500}

@@ -6,7 +6,7 @@ subType: region
 description: Ungoverned highland forests of the Peshtar tribes—animist, shamanic, and fiercely independent within the Misty Isle of Eilwìth.
 tags: [region]
 data:
-  demonym: Peshtar
+  english: {demonym: "Peshtar", reading: "PESH-tar", plural: "Peshtar"}
   lore: [humanflk]
   parents: [eilwith]
   borders:

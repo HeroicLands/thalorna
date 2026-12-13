@@ -6,7 +6,7 @@ subType: settlement
 description: "The harbor capital of Galvaren, a fog-bound fishing port of about 20,000 on a deep south-western bay, where the shipmasters sit at the king's Long Table and the harbor teller keeps the roll of the drowned."
 tags: [port, town]
 data:
-  demonym: Durvolkan
+  english: {demonym: "Durvolkan", reading: ""}
   lore: []
   parents: [galvaren]
   population: {actual: 20000}

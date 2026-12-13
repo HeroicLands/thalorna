@@ -6,7 +6,6 @@ subType: settlement
 description: "The caravan city of Tellumel, fourth of the seven Tellumi cities, where the southern spur from the interior comes down to the belt, held by the scholar-tribe Tozhirod."
 tags: [city, caravan]
 data:
-  demonym: null
   lore: []
   parents: [swoasisbelt]
   routes: [{to: qisomrktcmp, bearing: N, mode: land, days: 20}]

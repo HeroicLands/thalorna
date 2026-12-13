@@ -5,7 +5,7 @@ type: place
 subType: structure
 description: "The temple of Árdavon in Marthelea that keeps the law of Marthelea, where the High Judge and the priest-judges sit as its court and try the honor-trials that can end in a duel."
 tags: [temple]
-data: {demonym: null, lore: [], parents: [korinthea2], packFolder: helionis}
+data: {lore: [], parents: [korinthea2], packFolder: helionis}
 ---
 
 ## Overview {#overview}

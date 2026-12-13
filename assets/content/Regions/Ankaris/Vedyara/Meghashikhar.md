@@ -7,7 +7,6 @@ description: "The storm-peak above Meghadvar, where the monsoon cloud piles agai
 tags: [mountain, sacred, inland]
 data:
   culture: osketclt
-  demonym: null
   lore: []
   parents: [graznmntns, sthrnwall]
   population: {actual: null}

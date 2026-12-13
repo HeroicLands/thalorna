@@ -6,7 +6,6 @@ subType: settlement
 description: "The copying village of Rajepur, whose four scriptoria work on an endowment six hundred years old."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 720}

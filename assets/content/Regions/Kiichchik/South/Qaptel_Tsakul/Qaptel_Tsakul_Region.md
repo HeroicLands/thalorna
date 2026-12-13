@@ -7,7 +7,6 @@ description: "Toxic mineral flats, geothermal vents and storm-wracked scrublandâ
 tags: [region]
 data:
   culture: southkiichchikclt
-  demonym: null
   lore: [southkiichchikclt]
   parents: [southkiichchik]
   population: {actual: null}

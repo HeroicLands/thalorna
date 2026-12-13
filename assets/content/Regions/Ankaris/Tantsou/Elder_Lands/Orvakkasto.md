@@ -6,7 +6,6 @@ subType: site
 description: "A Senali enclave of Tantsou on the edge of the country the Earthshatter broke, below the northern end of the north-western mountain line, its old forest half torn up by the roots and the Chaizho hunting in the torn half."
 tags: [woodland, frontier]
 data:
-  demonym: null
   lore: [flksenali]
   parents: [tantsouregin]
   population: {actual: 100}

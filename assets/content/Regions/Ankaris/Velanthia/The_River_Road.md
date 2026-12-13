@@ -6,7 +6,6 @@ subType: route
 description: "The road up the river from the port of Brelavesh to the fortress town of Brevavesh on the edge of the Grukar country, which carries the quarter's silver for the wardens, the ransom brokers' purses and the fur hunters, past the ford town of Yaravesh and the posts of paid wardens."
 tags: [road, frontier, velanthia]
 data:
-  demonym: null
   lore: []
   parents: [velanthrgn]
   routes:

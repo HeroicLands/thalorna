@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: thubai
   templatePriority: null
-  demonym: null
   epithet: The Golden Reveler
   symbol: Golden amphora overflowing with wheat and coins
   governance:

@@ -5,7 +5,6 @@ type: place
 subType: region
 description: "The rich southwest of Aureldia, where the ground keeps its battles as blood-fields and the frontier war with Tarvénia adds to one every season: a kingdom of chartered cities between a warm sea and a cold ocean, where crown, peers and cities share power under the Charter of Rights."
 data:
-  demonym: null
   lore:
     - bloodhillsbtl
     - bloodfields

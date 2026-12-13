@@ -9,7 +9,6 @@ data:
   culture: teyumiclt
   icon: null
   templatePriority: null
-  demonym: Teyumi
   epithet: null
   symbol: a turquoise bead
   governance:

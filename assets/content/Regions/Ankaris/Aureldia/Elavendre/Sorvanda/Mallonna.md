@@ -6,7 +6,6 @@ subType: feature
 description: "The deep pool in the Silver Forests that the Senali Lauva keeps, a thin place in water where the fae come up from below and where the first Áelendan to reach the wood knelt and left bread."
 tags: [sacred, woodland, lake, fae]
 data:
-  demonym: null
   lore: [flksenali]
   parents: [silvrfrsts]
   population: {actual: 0}

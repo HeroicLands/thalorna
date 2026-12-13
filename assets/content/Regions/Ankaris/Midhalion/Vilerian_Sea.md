@@ -6,7 +6,6 @@ subType: region
 description: The great inland sea at the heart of Midhalión—highway of empire, maritime artery of the Aureldian and Ashaian faiths.
 tags: [region]
 data:
-  demonym: null
   lore: []
   parents: [ankrscntnnt, xerathia]
   borders:

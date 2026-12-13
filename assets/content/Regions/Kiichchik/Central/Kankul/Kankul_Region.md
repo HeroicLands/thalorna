@@ -7,7 +7,6 @@ description: "The limestone lowlands of sacred pools, jungle and coral coast tha
 tags: [region]
 data:
   culture: kiichchikclt
-  demonym: null
   lore: [kiichchikclt]
   parents: [centralkiichchik]
   population: {actual: null}

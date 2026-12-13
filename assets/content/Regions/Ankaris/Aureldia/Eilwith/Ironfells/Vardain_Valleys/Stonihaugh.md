@@ -6,7 +6,6 @@ subType: settlement
 description: "The quarry village, whose masons cut the terrace walls that make the high valleys farmable and whose work is mistaken for Khazari by every visitor."
 tags: [village, mountain]
 data:
-  demonym: null
   lore: [vardain]
   parents: [vardainvalleys]
   population: {actual: 990}

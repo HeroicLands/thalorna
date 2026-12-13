@@ -7,7 +7,7 @@ description: "The heart of the Grove around the Great Falls and down the Great R
 tags: [region]
 data:
   culture: osetakonaclt
-  demonym: Osetakona
+  english: {demonym: "Maple People", reading: "MAY-pul PEE-pul", plural: "Maple People"}
   lore: [osetakonaclt]
   parents: [osetakonargn]
   population: {actual: 280000}

@@ -7,7 +7,6 @@ description: "Smith-towns and craft-temples; bronze, gold, and the ceremonial ar
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 480000}

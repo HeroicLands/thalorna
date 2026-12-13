@@ -15,7 +15,6 @@ tags: []
 data:
   culture: dunhariclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

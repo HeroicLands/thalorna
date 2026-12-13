@@ -7,7 +7,6 @@ description: "The strongroom of the Dawn Court in the cedar-and-lacquer village 
 tags: [treasury, court]
 data:
   culture: jenchaiclt
-  demonym: null
   lore: [humanflk]
   parents: [zijai]
   population: {actual: 0}

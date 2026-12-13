@@ -7,7 +7,6 @@ description: "The Hvarn winter house under the Eastern Reach—one long settleme
 tags: [village, inland]
 data:
   culture: hvarnclt
-  demonym: null
   lore: []
   parents: [graznmntns, estrnreach]
   population: {actual: 290}

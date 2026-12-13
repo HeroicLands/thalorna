@@ -9,7 +9,6 @@ data:
   banner: faithbnr
   icon: svartbrandur
   templatePriority: null
-  demonym: null
   epithet: The Destroyer
   symbol: Ember and volcanic rock
   governance:

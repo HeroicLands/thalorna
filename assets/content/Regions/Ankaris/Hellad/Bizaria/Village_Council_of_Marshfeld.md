@@ -7,7 +7,6 @@ description: "The governing council of the farming village of Marshfeld in Bizar
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

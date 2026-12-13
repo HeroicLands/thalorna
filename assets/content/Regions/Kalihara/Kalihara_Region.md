@@ -6,7 +6,7 @@ subType: region
 description: The inhabited country of the island of Kalihara—jungle lowlands, terraced river valleys, a ring of tall mountains and a great central bowl with a lake, held by a single civilization that counts nearly a hundred centuries of facing inward.
 tags: [region]
 data:
-  demonym: Kaliharan
+  english: {demonym: "Kaliharan", reading: "kal-ih-HAR-un"}
   lore:
     - humanflk
     - hstrykalihara

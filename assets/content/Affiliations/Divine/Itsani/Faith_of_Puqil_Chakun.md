@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Feathered Storm-Serpent
   symbol: A feathered serpent coiled within a thundercloud, jade-tipped lightning in its jaws
   governance:

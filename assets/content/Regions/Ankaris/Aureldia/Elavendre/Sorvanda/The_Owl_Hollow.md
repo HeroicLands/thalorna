@@ -6,7 +6,6 @@ subType: feature
 description: "A steep wooded fold in the lower Drenavar country, seat of the owl-spirit Óssenda—where the Áelendan are careful speakers after dark, and where Death-Speakers come to ask whether the recently dead have gone."
 tags: [sacred, woodland]
 data:
-  demonym: null
   lore: [ossendaspr]
   parents: [alndntrblnds]
   population: {actual: null}

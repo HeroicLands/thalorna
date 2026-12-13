@@ -7,7 +7,6 @@ description: "Bison Ford: the largest earth-lodge village of the Grass People, w
 tags: [city]
 data:
   culture: tenlayaclt
-  demonym: null
   lore: [tenlayaclt]
   parents: [hesunshewanrgn]
   population: {actual: 1500}

@@ -6,7 +6,6 @@ subType: feature
 description: "A village of the Khelzuret pilgrim-road, farming the river-margin and lodging those who come to bury or to visit their buried"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [khelzuretslt]
   population: {actual: null}

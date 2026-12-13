@@ -8,7 +8,7 @@ tags: [princedom, velanthia]
 data:
   culture: velanthclt
   templatePriority: null
-  demonym: Zhitaveshi
+  english: {demonym: "Zhitaveshi", reading: ""}
   epithet: null
   symbol: null
   governance:

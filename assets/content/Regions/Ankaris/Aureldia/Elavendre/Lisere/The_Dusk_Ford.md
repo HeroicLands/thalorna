@@ -6,7 +6,6 @@ subType: site
 description: "A ford over a bog river behind the Lísere shore that stands only in the long dusk and asks a toll of whoever crosses, kept by a thing of the reeds that the coast says a beacon-keeper once asked to stand between the raiders and the land."
 tags: [river, haunted, coastal]
 data:
-  demonym: null
   lore: []
   parents: [lisere]
   population: {actual: null}

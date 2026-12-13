@@ -6,7 +6,6 @@ subType: settlement
 description: "A Nordlands city of strict laws and rigid order, which Skulfmil Fire-Tongue brings to riot in the songs and whose ruling council still reads the largest bounty in northern history on his head into its rolls."
 tags: []
 data:
-  demonym: null
   lore: []
   parents: [nrdlndsrgn]
   population: {actual: 1200}

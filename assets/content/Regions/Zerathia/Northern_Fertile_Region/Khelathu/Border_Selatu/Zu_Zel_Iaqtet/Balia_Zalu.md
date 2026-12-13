@@ -6,7 +6,6 @@ subType: site
 description: "The copper diggings of Zu-Zel-Iaqtet, a camp of miners and smelters clustered around its workings and its guard-fort, supplied by water-caravan from the river"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [zuzeliaqtetnome]
   population: {actual: null}

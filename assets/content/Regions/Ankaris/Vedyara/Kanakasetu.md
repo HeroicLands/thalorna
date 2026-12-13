@@ -6,7 +6,6 @@ subType: settlement
 description: "The bridge village on the pilgrim road below the gold mountain, and one of the twenty-three houses of the Bharava-Devastena."
 tags: [village, river, pilgrimage]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 720}

@@ -11,7 +11,6 @@ tags: [pantheon]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Minister of Material Fortune
   symbol: null
   governance:

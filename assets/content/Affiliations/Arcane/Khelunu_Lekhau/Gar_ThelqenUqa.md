@@ -10,7 +10,6 @@ data:
   banner: khelathubnr
   icon: garathenuqa
   templatePriority: null
-  demonym: null
   epithet: House of the Disk
   symbol: null
   governance:

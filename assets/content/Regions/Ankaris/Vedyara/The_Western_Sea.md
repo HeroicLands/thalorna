@@ -6,7 +6,6 @@ subType: region
 description: "The western ocean off Vedyara—the sea of evening, an arid shore with no natural harbor on it, and the water Vedyari sailors know least."
 tags: [region, coastal]
 data:
-  demonym: null
   lore: []
   parents: [ankrscntnnt]
   borders:

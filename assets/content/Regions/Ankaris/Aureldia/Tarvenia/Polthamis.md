@@ -6,7 +6,6 @@ subType: settlement
 description: "A Tarvenan city whose Great Temple of Árdavon trains the faith's priests in theology, law and the sword, and whose prelate seals the arbitrations and commissions of its traveling priests."
 tags: []
 data:
-  demonym: null
   lore: []
   parents: [tarvenirgn]
   population: {actual: 8000}

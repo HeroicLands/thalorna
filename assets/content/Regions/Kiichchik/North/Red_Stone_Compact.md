@@ -8,7 +8,6 @@ tags: []
 data:
   culture: osetakonaclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: a pipe bowl of red stone
   governance:

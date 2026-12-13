@@ -6,7 +6,6 @@ subType: settlement
 description: "A citrus-and-fig town on the coastal strip of Bethua Region, where cisterns hold the winter rain for the summer groves."
 tags: [town, port]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 4000}

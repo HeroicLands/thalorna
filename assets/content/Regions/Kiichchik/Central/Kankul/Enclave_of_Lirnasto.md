@@ -7,7 +7,6 @@ description: "The Senali of Lirnasto, the central conclave of Kì'ìch'chik, in 
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

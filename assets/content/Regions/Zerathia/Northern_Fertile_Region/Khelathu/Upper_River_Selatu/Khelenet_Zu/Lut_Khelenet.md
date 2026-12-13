@@ -7,7 +7,6 @@ description: "A land-survey town in Khelenet-Zu Selat, where the scribes who rem
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [khelenetzslt]
   population: {actual: 7900}

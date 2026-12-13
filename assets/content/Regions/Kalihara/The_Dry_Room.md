@@ -6,7 +6,6 @@ subType: structure
 description: "A small inherited work at the back of Ilovanu's foreign quarter, the one place in the port where a cargo stays dry through Deepwater, let by the day to the merchant it opens for; its oval opens for some factors and stays shut for others."
 tags: [ithari-work, port]
 data:
-  demonym: null
   lore: []
   parents: [ilovanu]
   population: {actual: null}

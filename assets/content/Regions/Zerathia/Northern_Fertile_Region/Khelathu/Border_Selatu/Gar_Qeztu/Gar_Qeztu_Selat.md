@@ -7,7 +7,6 @@ description: "A garrison heartland; the chariot-corps drill-grounds and officer 
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 240000}

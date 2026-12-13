@@ -7,7 +7,6 @@ description: "Temple City (Necropolis)"
 tags: [city, necropolis, temple]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [khelzuretslt]
   population: {actual: 90000}

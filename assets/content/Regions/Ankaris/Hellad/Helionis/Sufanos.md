@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled alum-and-sulfur mining town of about 3,400 on a bleached, steaming mountainside of the Helionite mountains, held by Marthelea, whose yellow smoke carries for miles."
 tags: [town, mining]
 data:
-  demonym: null
   lore: []
   parents: [khaddaria]
   population: {actual: 3400}

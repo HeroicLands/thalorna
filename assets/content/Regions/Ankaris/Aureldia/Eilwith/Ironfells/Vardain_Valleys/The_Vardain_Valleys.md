@@ -6,7 +6,6 @@ subType: region
 description: "The high valleys beneath Vorgald—a town, eight villages and some nine thousand people, held by the Khazari and belonging to no Eilwìthan realm."
 tags: [region, mountain, valley]
 data:
-  demonym: null
   lore: [vardain]
   parents: [ironfells]
   population: {actual: 9000}

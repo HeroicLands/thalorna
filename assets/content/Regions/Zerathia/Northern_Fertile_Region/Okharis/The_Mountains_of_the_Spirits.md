@@ -5,12 +5,7 @@ type: place
 subType: region
 description: "A mountain range on the Okharik frontier, held to be the dwelling of the gods and the seat of the Oracle of Bones."
 tags: []
-data:
-  demonym: null
-  lore: [orclbonesspr]
-  parents: [okharisrgn]
-  population: {actual: 0}
-  packFolder: okharis
+data: {lore: [orclbonesspr], parents: [okharisrgn], population: {actual: 0}, packFolder: okharis}
 ---
 
 Yanda Zohiring is the high range beyond the settled Okharik country, said by the tribes to be where the gods dwell.

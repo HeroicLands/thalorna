@@ -5,7 +5,7 @@ type: place
 subType: structure
 description: "The temple of Árdavon at Polthamis that trains the faith's priests for Tarvénia in theology, law and combat together, and whose prelate seals the arbitrations and commissions of its traveling priests."
 tags: [temple]
-data: {demonym: null, lore: [], parents: [polthamis], packFolder: tarvenia}
+data: {lore: [], parents: [polthamis], packFolder: tarvenia}
 ---
 
 ## Overview {#overview}

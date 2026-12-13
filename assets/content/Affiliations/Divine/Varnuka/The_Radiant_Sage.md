@@ -8,7 +8,6 @@ tags: [varnuka, deity, knowledge]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Radiant Sage
   symbol: A radiant sun with an open book
   governance:

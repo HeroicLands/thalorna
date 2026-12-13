@@ -6,7 +6,6 @@ subType: settlement
 description: "A burned Varokh village on a lake behind Falkhaven's shore, the first the Sons of Eldheim destroyed."
 tags: [village, forest]
 data:
-  demonym: null
   lore: [eaglettm]
   parents: [falkhaven]
   population: {actual: 0}

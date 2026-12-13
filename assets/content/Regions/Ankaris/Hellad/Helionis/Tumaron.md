@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled tin-washing town of about 2,700 at the mouth of a gorge in the Helionite mountains, held by Theradon, whose tin is rare enough that every marauder in the hills knows its road."
 tags: [town, mining]
 data:
-  demonym: null
   lore: []
   parents: [khaddaria]
   population: {actual: 2700}

@@ -7,7 +7,6 @@ description: "The temple city of Polthamis, ruled under a royal charter by the Ã
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

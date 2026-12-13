@@ -7,7 +7,6 @@ description: "The cremation stair on the Sarveda above Naughat, where the pyres 
 tags: [river, sacred, haunted]
 data:
   culture: vedyariclt
-  demonym: null
   lore: []
   parents: [vedyarargn, sarvedarivr]
   government: srvdmthjnpd

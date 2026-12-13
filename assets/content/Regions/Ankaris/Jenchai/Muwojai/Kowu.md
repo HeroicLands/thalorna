@@ -6,7 +6,6 @@ subType: settlement
 description: "The castle town of House Muwojai on the slope of Zijai—a granary, a hall and the garrison of the roads to the Emperor, seat of the loyalist lord Muwojai Chaiwo."
 tags: [town, castle, garrison]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [zijai]
   population: {actual: 3200}

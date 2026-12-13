@@ -8,7 +8,6 @@ data:
   banner: faithbnr
   icon: bjartur
   templatePriority: null
-  demonym: null
   epithet: The Radiant One
   symbol: null
   governance:

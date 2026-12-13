@@ -6,7 +6,6 @@ subType: settlement
 description: "A spring-fed caravan town of about 3,300 on the Dunhara road, held by Karvashion, that waters the caravans, sells the Southern March's wool and buys its grain from the river valley."
 tags: [town, caravan]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 3300}

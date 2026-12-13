@@ -6,7 +6,6 @@ subType: settlement
 description: "Town"
 tags: [village]
 data:
-  demonym: null
   lore: []
   parents: [targud]
   population: {actual: 900}

@@ -8,7 +8,6 @@ tags: [varnuka, deity, decay, transition]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Keeper of Decay
   symbol: A wilting flower encased in dew
   governance:

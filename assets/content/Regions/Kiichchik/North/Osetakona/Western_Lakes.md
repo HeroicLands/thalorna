@@ -7,7 +7,7 @@ description: "The inland seas of the west, where the Copper People dig pure copp
 tags: [region]
 data:
   culture: osetakonaclt
-  demonym: Osetakona
+  english: {demonym: "Maple People", reading: "MAY-pul PEE-pul", plural: "Maple People"}
   lore: [osetakonaclt]
   parents: [osetakonargn]
   population: {actual: 160000}

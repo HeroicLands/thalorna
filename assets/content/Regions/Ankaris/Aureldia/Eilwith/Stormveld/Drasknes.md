@@ -6,7 +6,6 @@ subType: settlement
 description: "The one harbor of the Nordfells, a jarl's hall on a beacon headland on Stormveld's northern coast, living on the coasters who put in there rather than at Stormveil."
 tags: [town, port, coastal, mountain]
 data:
-  demonym: null
   lore: []
   parents: [nordfells]
   routes: [{to: stormveil, bearing: S, mode: land, days: 3, terrain: [hills, track]}]

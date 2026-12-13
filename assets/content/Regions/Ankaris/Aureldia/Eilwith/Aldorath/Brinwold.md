@@ -6,7 +6,6 @@ subType: region
 description: "The wool uplands of Aldorath—poorer, older and freer than the vale below, running the flocks whose clip is known across Thalorna."
 tags: [region, hill, inland]
 data:
-  demonym: null
   lore: []
   parents: [aldorathrgn]
   borders: [{to: aldorvale, bearing: SE}]

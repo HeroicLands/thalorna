@@ -6,7 +6,6 @@ subType: route
 description: "The mule road over the Kervaron from the Step, where the imperial paving ends, to the gate of Kávrenath: four and a half days of beech, fir, snow and clan pasture, a passage-gift at the first camp, a legion's boundary-stone on the saddle and the walker of the range somewhere along it."
 tags: [road, mountain, frontier]
 data:
-  demonym: null
   lore: [twelfthloss]
   parents: [kervaron]
   routes:

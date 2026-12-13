@@ -7,7 +7,6 @@ description: "Selat capital of Selat-Pelgun."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [selatpelgunnome]
   population: {actual: 7000}

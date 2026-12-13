@@ -8,7 +8,6 @@ tags: [varnuka, deity, dreams, spirits]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

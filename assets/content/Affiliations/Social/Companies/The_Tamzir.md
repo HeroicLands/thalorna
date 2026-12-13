@@ -9,7 +9,6 @@ data:
   culture: taruzelianclt
   banner: tamzirbnr
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

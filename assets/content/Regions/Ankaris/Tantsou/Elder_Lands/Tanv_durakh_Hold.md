@@ -7,7 +7,6 @@ description: "The Khazari of Tanv-durákh, the stronghold at the western end of 
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

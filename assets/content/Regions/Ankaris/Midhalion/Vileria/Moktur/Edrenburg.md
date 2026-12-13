@@ -6,7 +6,6 @@ subType: settlement
 description: "A Mokturan border town at the edge of Vristwald that keeps a Varokh name, where Varokh and Vilérian trade meet under a garrison's eye."
 tags: [town, frontier]
 data:
-  demonym: null
   lore: [varokhiclt]
   parents: [moktur]
   population: {actual: 1200}

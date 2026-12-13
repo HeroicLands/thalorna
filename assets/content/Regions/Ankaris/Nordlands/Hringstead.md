@@ -6,7 +6,6 @@ subType: settlement
 description: "The neutral ground on the Nordheim–Vithgard border, guaranteed by all five kingdoms, where the mercenary Compact keeps its Hall and the Skalds' Circle was sworn."
 tags: []
 data:
-  demonym: null
   lore: []
   parents: [nrdlndsrgn]
   population: {actual: 900}

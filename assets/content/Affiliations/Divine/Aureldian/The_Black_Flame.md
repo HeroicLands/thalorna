@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: blackflame
   templatePriority: null
-  demonym: null
   epithet: The Forge-Lord
   symbol: A mailed fist enclosed in black flames
   governance:

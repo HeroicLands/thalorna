@@ -7,7 +7,6 @@ description: A forest tribe of the Okharis that tans hides with acacia bark.
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

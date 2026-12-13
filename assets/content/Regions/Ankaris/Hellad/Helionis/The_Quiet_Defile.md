@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "The defile where the coast road climbs to Kalidria, in which a Kalidrian mage-warlord brought the cliffs down on a legion column in 319 BF: a silence blood-field, moderate, on a road the town uses every day, where no bird sings and no flame stays lit."
 tags: [blood-field, battlefield, hellad]
-data:
-  demonym: null
-  lore: []
-  parents: [helionis]
-  population: {actual: null}
-  packFolder: helionis
+data: {lore: [], parents: [helionis], population: {actual: null}, packFolder: helionis}
 ---
 
 At the foot of the climb to [[place-kalydria2|Kalidria]] the carters stop, knock out their pipes and put out their lamps, because nothing will burn in the defile ahead and a lamp that goes out there is said to bring bad luck to the cart that carried it. The **Quiet Defile** is a blood-field of the silence, moderate, and the only field of the war with the [Vilérian Republic]{.name data-type="affiliation/polity"} that a town in [[place-helionis|Helionis]] must cross every day. A legion column lies under the fallen cliffs on one side of the road, and has since 319 BF.

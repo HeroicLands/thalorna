@@ -6,7 +6,6 @@ subType: site
 description: "The Drowned Way: a silted, long-dead channel of the river that the noble houses have made into a chain of pleasure gardens and lotus pools through the High City of Galezkara"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [galezkara]
   population: {actual: null}

@@ -8,7 +8,6 @@ tags: [organization, arcane, helionis, hellad]
 data:
   culture: helioniteclt
   templatePriority: null
-  demonym: null
   epithet: The Kept
   symbol: null
   governance:

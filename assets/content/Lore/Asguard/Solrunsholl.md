@@ -6,7 +6,6 @@ subType: structure
 description: "Solrún's hall at the head of Solvangur, where the dead she gathers are seated at her own tables."
 tags: [asguardian]
 data:
-  demonym: null
   lore: []
   parents: [solvangur]
   population: {actual: null}

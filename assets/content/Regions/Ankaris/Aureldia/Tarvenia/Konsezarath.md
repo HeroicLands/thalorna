@@ -7,7 +7,6 @@ description: "The council of the great merchant houses that governs the Free Cit
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

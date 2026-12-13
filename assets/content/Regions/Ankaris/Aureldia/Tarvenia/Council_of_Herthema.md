@@ -7,7 +7,6 @@ description: "The council of merchants and master craftsmen that governs the wal
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

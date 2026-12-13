@@ -7,7 +7,6 @@ description: "The high pass at the eastern edge of the Áelendan Tribal Lands, w
 tags: [pass, mountain, sacred]
 data:
   culture: elavendriclt
-  demonym: null
   lore: []
   parents: [alndntrblnds]
   population: {actual: null}

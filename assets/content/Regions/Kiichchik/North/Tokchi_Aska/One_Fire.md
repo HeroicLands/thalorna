@@ -8,7 +8,7 @@ tags: [polity]
 data:
   icon: null
   templatePriority: null
-  demonym: Tokchili
+  english: {demonym: "Fire People", reading: "FIRE PEE-pul", plural: "Fire People"}
   epithet: null
   symbol: a falcon dancer with spread wings, embossed in copper
   culture: tokchiliclt

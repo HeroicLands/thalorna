@@ -6,7 +6,6 @@ subType: site
 description: "A deep valley of the eastern forest under fog that never burns off, beside the path the forest bands walk to the shore for salt, from which a lost girl came back last dry season singing a song nobody taught her."
 tags: [rainforest, strange]
 data:
-  demonym: null
   lore: []
   government: nclvtalvst
   parents: [cntrlrnfrsts]

@@ -5,12 +5,7 @@ type: place
 subType: structure
 description: "The oldest kindred mound in the Deepwood, which both of the forest's peoples claim."
 tags: [tomb, sacred]
-data:
-  demonym: null
-  lore: []
-  parents: [vethwald]
-  population: {actual: 0}
-  packFolder: vrystwald
+data: {lore: [], parents: [vethwald], population: {actual: 0}, packFolder: vrystwald}
 ---
 
 ## Overview {#overview}

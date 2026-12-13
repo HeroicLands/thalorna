@@ -5,7 +5,7 @@ type: place
 subType: structure
 description: "The hall at the heart of Vrathavan, where the town's most distinguished shield-maiden holds court and the honor-bonds between crews are sealed."
 tags: [hall]
-data: {demonym: null, lore: [], parents: [vrathavan], population: {actual: 0}, packFolder: norgaad}
+data: {lore: [], parents: [vrathavan], population: {actual: 0}, packFolder: norgaad}
 ---
 
 ## Overview {#overview}

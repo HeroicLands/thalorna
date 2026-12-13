@@ -6,7 +6,6 @@ subType: settlement
 description: "Forest village of the Dóngaru tribe, ringed by charcoal pits."
 tags: [village, forest, inland]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 220}

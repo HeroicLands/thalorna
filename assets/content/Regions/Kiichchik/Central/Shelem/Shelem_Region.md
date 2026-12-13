@@ -7,7 +7,6 @@ description: "The river-bound jungle, table mountains and cloud forest that are 
 tags: [region]
 data:
   culture: kiichchikclt
-  demonym: null
   lore: [kiichchikclt]
   parents: [centralkiichchik]
   population: {actual: null}

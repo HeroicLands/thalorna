@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "One of the Garskald's three seasonal camps, on the Moldún where the river crossings make good ambush points for migrating herds."
 tags: [camp]
-data:
-  demonym: null
-  lore: []
-  parents: [moldunriver]
-  population: {actual: 0}
-  packFolder: vrystwald
+data: {lore: [], parents: [moldunriver], population: {actual: 0}, packFolder: vrystwald}
 ---
 
 ## Overview {#overview}

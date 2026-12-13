@@ -9,7 +9,6 @@ data:
   culture: vylarianclt
   icon: kentra
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

@@ -7,7 +7,6 @@ description: "The Forks: the fortified downstream village of the Village River, 
 tags: [village]
 data:
   culture: tenlayaclt
-  demonym: null
   lore: [tenlayaclt]
   parents: [hesunshewanrgn]
   population: {actual: 1100}

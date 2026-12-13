@@ -6,7 +6,6 @@ subType: feature
 description: "The southern of Amradad's three inland seas, on the edge of the Dunhara Desert: salt and shallow, ringed with salt flats that throw back the sky, with the fort town of Gharzadez where the March Road enters the Kingdom and the spring oasis of Delmavad on its western shore."
 tags: [feature, lake]
 data:
-  demonym: null
   lore: []
   parents: [threeseas, dunhardsrtrgn]
   culture: dunhariclt

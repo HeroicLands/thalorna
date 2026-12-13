@@ -6,7 +6,6 @@ subType: settlement
 description: "The Island of Swallows: Ne'ok Ba'ate's island port off the eastern coast, ruled in her own right by a royal lady whose war canoes answer to her alone, which holds an archipelago, carries much of K'ankul's sea trade, and keeps a spring where women come to ask for children."
 tags: []
 data:
-  demonym: null
   lore: []
   parents: [neokbaatergn]
   population: {actual: 2300}

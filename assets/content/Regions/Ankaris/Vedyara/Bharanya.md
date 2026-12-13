@@ -6,7 +6,6 @@ subType: settlement
 description: "The pilgrim town of the lower Mahanodi, built on mounds around one of the three great Mahajaya temples of inland Vedyara."
 tags: [town, river, sacred, pilgrimage, market]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [mahanodi, vedyarargn]
   population: {actual: 5400}

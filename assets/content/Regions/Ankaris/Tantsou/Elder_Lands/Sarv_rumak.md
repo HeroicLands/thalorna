@@ -6,7 +6,6 @@ subType: site
 description: "A Khazari hold in the cliffs of Tantsou's north-western mountain line that the Earthshatter brought down, inside the Palewall, where the Chaizho now range through the fallen halls."
 tags: [ruin, mountain, frontier]
 data:
-  demonym: null
   lore: [flkkhazar]
   parents: [tantsouregin]
   population: {actual: 0}

@@ -6,7 +6,6 @@ subType: polity
 description: "The merchant consortia whose warehouses line the harbor of Krisamar and who operate independently of the strict governance of the League's city-states."
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

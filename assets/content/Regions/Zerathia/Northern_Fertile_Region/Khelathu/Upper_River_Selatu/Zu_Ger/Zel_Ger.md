@@ -7,7 +7,6 @@ description: "A mortuary-service town in Zu-Ger Selat, close to the old royal bu
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [zugernome]
   population: {actual: 7400}

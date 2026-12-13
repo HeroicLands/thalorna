@@ -6,7 +6,6 @@ subType: region
 description: "The far east of Amradad, more than about 400 miles from the sea: dry steppe round three salt inland seas, held by the Kingdom through six walled caravan and oasis towns at the shores of the seas and a seventh on the plain between them, grazed by herders, and raided by Khazrin steppe bands, the kinless of the desert and Black Flame warbands from across the northern border."
 tags: [region]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [amradadrgn]
   population: {actual: 250000}

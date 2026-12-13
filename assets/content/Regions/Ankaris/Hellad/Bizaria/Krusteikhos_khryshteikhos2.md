@@ -6,7 +6,6 @@ subType: settlement
 description: "The Golden Fortress, wealthiest city of the Bizarian League, where eastern goods are banked and the League council meets in the Merchant Hall."
 tags: [fortress, city]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 15000}

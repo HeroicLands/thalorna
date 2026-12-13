@@ -6,7 +6,7 @@ subType: region
 description: "The eastern forest of the Peshtar Wilderness, between the Stormplein's western edge and the Nordfells, and the country of the Kelgar's cattle clans."
 tags: [region, forest, frontier]
 data:
-  demonym: Kelgar
+  english: {demonym: "Kelgar", reading: "KEL-gar", plural: "Kelgar"}
   lore: [humanflk]
   parents: [pshtrwldrns]
   borders:

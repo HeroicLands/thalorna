@@ -6,7 +6,6 @@ subType: site
 description: "A rise in the deep forest of Grukarholm's Velanthian side, where a dozen hollow oaks stand among dead gray pines and the fallen longhouses of a nest that has gone silent, and wolves den in the trunks."
 tags: [ruin, forest, inland]
 data:
-  demonym: null
   lore: [grukarfolk]
   parents: [velanthrgn, grkrhlmrgn]
   population: {actual: 0}

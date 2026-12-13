@@ -9,7 +9,6 @@ data:
   culture: kelwanukclt
   icon: null
   templatePriority: null
-  demonym: Kelwanuk
   epithet: null
   symbol: a copper
   governance:

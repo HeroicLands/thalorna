@@ -6,7 +6,6 @@ subType: site
 description: "Three great cedars above the Grease Trail whose limbs are grown across from trunk to trunk into floors high over the forest floor, where two runaway slaves of Wolf Beach are hiding."
 tags: [ruin, forest, mountain]
 data:
-  demonym: null
   lore: []
   parents: [hapasrgn]
   population: {actual: 0}

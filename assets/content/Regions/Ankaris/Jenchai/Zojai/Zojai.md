@@ -6,7 +6,6 @@ subType: region
 description: "Zojai, the Emperor's own mountain in the interior of the great island beside Zijai—the seat of the Dawn Rite, and the limit of the imperial person's world."
 tags: [mountain, volcanic, interior, sacred, imperial]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [jenchairgn]
   # computed from the people of the imperial district the mountain carries

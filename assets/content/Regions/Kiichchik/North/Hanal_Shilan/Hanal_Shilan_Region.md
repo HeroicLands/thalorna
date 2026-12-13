@@ -6,7 +6,6 @@ subType: region
 description: "Fertile river valleys, bottomlands and hardwood forest—the frontier the Maple People and the One Fire both claim, in Northern Kì'ìch'chik."
 tags: [region]
 data:
-  demonym: null
   lore: [osetakonaclt, tokchiliclt]
   parents: [northkiichchik]
   population: {actual: null}

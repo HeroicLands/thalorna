@@ -6,7 +6,7 @@ subType: settlement
 description: "The coastal Helionite city of about 30,000 people that governs the Kostaros District and its city of Mirtelos."
 tags: [city-state, city]
 data:
-  demonym: Kostaran
+  english: {demonym: "Kostaran", reading: ""}
   lore: []
   parents: [helionis]
   market: regional

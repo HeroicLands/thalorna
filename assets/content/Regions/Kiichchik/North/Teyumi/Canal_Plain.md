@@ -7,7 +7,7 @@ description: "Hot river lowlands at the desert's edge, watered by miles of hand-
 tags: [region]
 data:
   culture: teyumiclt
-  demonym: Teyumi
+  english: {demonym: "Turquoise People", reading: "TUR-kwoyz PEE-pul", plural: "Turquoise People"}
   lore: [teyumiclt]
   parents: [teyumirgn]
   population: {actual: 50000}

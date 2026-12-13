@@ -5,12 +5,7 @@ type: place
 subType: feature
 description: "The vast marsh at the heart of Grukarholm, passable only on the winter ice or in a few dry weeks, where the nests keep to cause-walks and canoe-ways and no neighbor sends an army."
 tags: [feature, marsh, inland]
-data:
-  demonym: null
-  lore: [grukarfolk]
-  parents: [grkrhlmrgn]
-  population: {actual: 0}
-  packFolder: grukarholm
+data: {lore: [grukarfolk], parents: [grkrhlmrgn], population: {actual: 0}, packFolder: grukarholm}
 ---
 
 ## Overview {#overview}

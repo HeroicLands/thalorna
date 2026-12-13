@@ -7,7 +7,6 @@ description: "Ancient protective order guarding sacred sites and fae-touched lan
 data:
   culture: aelendanclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

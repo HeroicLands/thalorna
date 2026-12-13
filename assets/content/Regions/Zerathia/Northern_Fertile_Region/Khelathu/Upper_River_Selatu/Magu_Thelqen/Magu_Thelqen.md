@@ -7,7 +7,6 @@ description: "Selat capital of Magu-Thelqen."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [maguathenslt]
   population: {actual: 5500}

@@ -7,7 +7,7 @@ description: The temple-republic of Danurkot—the villages of the upper Sarveda
 tags: []
 data:
   templatePriority: null
-  demonym: Danurkot
+  english: {demonym: "Danurkot", reading: ""}
   epithet: null
   symbol: null
   governance:

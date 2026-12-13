@@ -6,7 +6,6 @@ subType: settlement
 description: "The upstream village of Rajepur, at the head-gate of the irrigation works and the Mahajaya shrine where the year's water is divided."
 tags: [village, river, sacred]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 940}

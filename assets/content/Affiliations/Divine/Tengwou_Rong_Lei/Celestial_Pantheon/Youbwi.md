@@ -8,7 +8,6 @@ tags: [celestial-official, celestial-order, bureau-of-order, keeper-of-seals]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Keeper of the Jade Seal
   symbol: A vermilion seal-impression framing a single gold character
   governance:

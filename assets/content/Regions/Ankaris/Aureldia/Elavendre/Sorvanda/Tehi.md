@@ -6,7 +6,6 @@ subType: site
 description: "The round clearing in the Silver Forests, near the Senali enclave of Aelirosse, where a single great tree answers one question truly and where a night can run to a month: the ground the Uron Tekhi holds."
 tags: [sacred, woodland, fae]
 data:
-  demonym: null
   lore: [uronspr]
   parents: [silvrfrsts]
   population: {actual: 0}

@@ -7,7 +7,6 @@ description: "A charcoal-and-ore depot of Lut-Getha-Zalu Selat, on the mound whe
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [lutgethazalunome]
   population: {actual: 4500}

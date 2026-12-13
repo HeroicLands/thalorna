@@ -6,7 +6,6 @@ subType: settlement
 description: "A qanat town in the dry southern interior of Bethua Region, built above the mother-well of a tunnel-channel that runs for leagues underground."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 6800}

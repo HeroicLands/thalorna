@@ -7,7 +7,6 @@ description: "Temple-Estate City"
 tags: [city, temple]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [galezkaraslt]
   population: {actual: 30000}

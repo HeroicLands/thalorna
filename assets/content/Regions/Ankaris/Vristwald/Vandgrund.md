@@ -6,7 +6,6 @@ subType: settlement
 description: "A Varokh village in Vandstein."
 tags: [village, forest]
 data:
-  demonym: null
   lore: [goatttm]
   parents: [vandstein]
   population: {actual: 370}

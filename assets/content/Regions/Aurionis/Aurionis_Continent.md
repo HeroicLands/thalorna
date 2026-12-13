@@ -6,7 +6,7 @@ subType: region
 description: A distant southern continent, little known and rarely reached.
 tags: [continent, aurionis]
 data:
-  demonym: Aurionite
+  english: {demonym: "Aurionite", reading: ""}
   lore: [humanflk]
   parents: [worldthlrn]
   population: {actual: null}

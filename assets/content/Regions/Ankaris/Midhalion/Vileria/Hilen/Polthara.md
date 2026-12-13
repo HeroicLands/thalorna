@@ -6,7 +6,6 @@ subType: settlement
 description: "A plain market town of the Hilen estate country where the stewards of the great houses sell their estates' produce, and whose market register gives every buyer a clean title to what he takes home."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [hylen]
   population: {actual: 5000}

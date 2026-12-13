@@ -6,7 +6,6 @@ subType: settlement
 description: "The market town of Ondareth's upland edge, by the Central Highlands, where the road from Thornburi crosses a highland river on a stretch of the old Crown Road, and where the island buys its horses."
 tags: [town, market, inland, hill]
 data:
-  demonym: null
   lore: []
   parents: [ondareth]
   routes: [{to: thornbury, bearing: W, mode: land, days: 3, terrain: [plain, hills]}]

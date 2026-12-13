@@ -7,7 +7,6 @@ description: "The ward magistrates of Orzara—the court most citizens ever meet
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: Magistrates of the Wards
   symbol: null
   governance:

@@ -6,7 +6,6 @@ subType: settlement
 description: "A villa-town in the hills near the capital, shuttered through the winter and crowded every summer when the court and the senatorial families come up from Orzara to their country houses; this year the therkos of Alessa has not gone home."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [alyssa]
   population: {actual: 6000}

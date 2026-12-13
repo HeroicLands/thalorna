@@ -7,7 +7,6 @@ description: "The governing council of Tvurnholm, which keeps the city's strict 
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

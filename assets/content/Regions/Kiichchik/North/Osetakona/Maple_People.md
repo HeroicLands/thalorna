@@ -9,7 +9,6 @@ data:
   culture: osetakonaclt
   icon: null
   templatePriority: null
-  demonym: Osetakona
   epithet: null
   symbol: a maple of white beads on a purple belt
   governance:

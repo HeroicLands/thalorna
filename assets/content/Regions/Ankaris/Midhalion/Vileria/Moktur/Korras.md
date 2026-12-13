@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled toll-town of about five thousand built across the throat of a mountain pass, where the fur and iron trade between the province and the Vandstein villages pays at one gate, and the command of that gate changes hands from season to season among the border lords."
 tags: [town, toll, frontier]
 data:
-  demonym: null
   lore: []
   parents: [moktur]
   population: {actual: 5000}

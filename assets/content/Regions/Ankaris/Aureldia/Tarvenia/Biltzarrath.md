@@ -7,7 +7,6 @@ description: "The common council of the Free Territory of Eskarath: elders of th
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

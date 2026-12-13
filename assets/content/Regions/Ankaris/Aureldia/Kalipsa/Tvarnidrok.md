@@ -8,7 +8,6 @@ tags: []
 data:
   culture: kalipsanclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

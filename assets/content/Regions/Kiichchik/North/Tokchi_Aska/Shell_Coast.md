@@ -7,7 +7,7 @@ description: "Salt marsh, mangrove and barrier islands on a warm, shallow gulf, 
 tags: [region]
 data:
   culture: tokchiliclt
-  demonym: Koyoli
+  english: {demonym: "Koyoli", reading: ""}
   lore: [tokchiliclt]
   parents: [tokchiaskargn]
   population: {actual: 220000}

@@ -6,7 +6,6 @@ subType: polity
 description: "The river-mouth city-state of Taruzel whose merchant guilds, meeting in the House of Factors, govern the flow of goods between the Dunhari desert and the sea."
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

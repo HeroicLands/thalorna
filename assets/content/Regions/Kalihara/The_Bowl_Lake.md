@@ -6,7 +6,6 @@ subType: feature
 description: "The lake in the center of the Great Bowl of Kalihara, deep in the middle, reeded at its margins, with the Massif standing in it as a mount."
 tags: [lake, inland]
 data:
-  demonym: null
   lore: []
   borders: [{to: klhrestrrc, bearing: E}, {to: klhrdpfrst, bearing: NW}]
   routes: [{to: klhrwstsddl, bearing: W, mode: land, days: 3, terrain: [forest]}]

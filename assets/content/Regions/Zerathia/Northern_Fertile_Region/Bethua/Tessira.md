@@ -6,7 +6,6 @@ subType: settlement
 description: "A cistern town on the dry southwestern plain of Bethua Region, at the end of a long branch channel."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 4600}

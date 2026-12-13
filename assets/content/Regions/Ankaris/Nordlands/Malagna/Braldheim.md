@@ -6,7 +6,6 @@ subType: settlement
 description: "Settlement"
 tags: [settlement]
 data:
-  demonym: null
   lore: []
   parents: [malagna]
   population: {actual: 350}

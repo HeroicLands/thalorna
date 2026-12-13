@@ -9,7 +9,6 @@ data:
   banner: faithbnr
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Keepers of the Threshold
   symbol: A dark conch laid across an unlit lamp
   governance:

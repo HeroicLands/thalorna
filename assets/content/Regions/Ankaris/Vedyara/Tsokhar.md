@@ -7,7 +7,6 @@ description: "The western Osket village between the storm-door and the sixth roa
 tags: [village, caravan, inland]
 data:
   culture: osketclt
-  demonym: null
   lore: []
   parents: [graznmntns, sthrnwall]
   population: {actual: 380}

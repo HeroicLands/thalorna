@@ -6,7 +6,7 @@ subType: region
 description: "The land of the Holy Kingdom of Nartun—forested uplands in the north-east of the Viléria Region, between Hilen's estates and the forest-steppe of Velanthia, held in great part by its temples and worked by woodsmen, charcoalers and carvers."
 tags: [region]
 data:
-  demonym: Nartuni
+  english: {demonym: "Nartuni", reading: ""}
   lore: [humanflk]
   parents: [vylariargn]
   population: {actual: 2500000}

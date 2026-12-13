@@ -7,7 +7,6 @@ description: "The reefs on the typhoon coast of Wejai below the cape shrine of t
 tags: [reef, coast, shrine, wreck]
 data:
   culture: jenchaiclt
-  demonym: null
   lore: [humanflk]
   parents: [wejai]
   population: {actual: 0}

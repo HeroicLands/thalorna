@@ -8,7 +8,6 @@ tags: []
 data:
   culture: taruzelianclt
   templatePriority: null
-  demonym: null
   epithet: The Company of the Water
   symbol: "A skin of water hung from a camel's saddle"
   governance:

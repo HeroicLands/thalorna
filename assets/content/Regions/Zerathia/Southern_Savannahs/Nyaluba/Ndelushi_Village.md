@@ -7,7 +7,6 @@ description: "The Ngonzi paramount's great cattle-fold on the highland terraces,
 tags: [village, seat]
 data:
   culture: nyalubaclt
-  demonym: null
   lore: []
   parents: [sthrnsvnhs]
   population: {actual: 500}

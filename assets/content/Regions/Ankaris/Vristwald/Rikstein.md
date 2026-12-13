@@ -6,7 +6,6 @@ subType: settlement
 description: "A Varokh village in Vandstein whose ruined tower tempts outsiders to claim the ground around it."
 tags: [village, forest]
 data:
-  demonym: null
   lore: [hawkttm]
   parents: [vandstein]
   population: {actual: 450}

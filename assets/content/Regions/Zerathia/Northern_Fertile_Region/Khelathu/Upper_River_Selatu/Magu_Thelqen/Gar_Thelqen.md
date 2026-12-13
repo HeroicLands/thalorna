@@ -7,7 +7,6 @@ description: "A half-empty temple town in Magu-Thelqen Selat, a short ride from 
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [maguathenslt]
   population: {actual: 5200}

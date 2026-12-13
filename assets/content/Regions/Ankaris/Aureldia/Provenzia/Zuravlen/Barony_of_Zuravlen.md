@@ -6,7 +6,7 @@ subType: polity
 description: "The barony of the Zuravlen valley, held for the Crown of Provénzia through the Earl of Hárivren by Baron Selvare Zuravel from his seat at Eltrembis."
 data:
   templatePriority: null
-  demonym: Zuravlen
+  english: {demonym: "Zuravlen", reading: ""}
   epithet: null
   symbol: null
   governance:

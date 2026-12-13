@@ -6,7 +6,6 @@ subType: settlement
 description: "The capital of Provénzia on the warm southern shore—the Crown's seat, the home of the Kotiere speech, and the city where the long argument between the crown and the Council of Peers is conducted."
 tags: [city, port, coastal]
 data:
-  demonym: null
   lore: []
   parents: [korvathis]
   routes:

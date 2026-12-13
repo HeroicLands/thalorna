@@ -6,7 +6,6 @@ subType: settlement
 description: "A Varokh village in Vandstein whose sacred shelter bent the line of the Legions' Road."
 tags: [village, forest]
 data:
-  demonym: null
   lore: [owlttm]
   parents: [vandstein]
   population: {actual: 280}

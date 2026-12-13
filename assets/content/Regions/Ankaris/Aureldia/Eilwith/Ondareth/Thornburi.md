@@ -6,7 +6,6 @@ subType: settlement
 description: "The seat of the Republic of Ondareth—where the Senate sits beneath its portico and the republic's offices are bought."
 tags: [city, port, coastal]
 data:
-  demonym: null
   lore: []
   parents: [ondareth]
   routes: [{to: stonyford, bearing: E, mode: land, days: 3, terrain: [hills, plain]}]

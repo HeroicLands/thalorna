@@ -5,7 +5,6 @@ type: place
 subType: feature
 description: The slow river network that links Vristwald's clearings, landings and frontier markets.
 data:
-  demonym: null
   lore: [varokhiclt]
   parents: [vrystwald]
   population: {actual: null}

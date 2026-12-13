@@ -8,7 +8,6 @@ tags: [halzia, hill]
 data:
   culture: khelathiclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

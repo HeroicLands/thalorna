@@ -6,7 +6,6 @@ subType: site
 description: "A roofless chapel and ring of kilns at the Peshtar border, surrounded by dead pines and the smell of hot iron."
 tags: [ruin, haunted, black-flame]
 data:
-  demonym: null
   lore: []
   parents: [pshtrwldrns]
   population: {actual: null}

@@ -8,7 +8,6 @@ tags: [celestial-official, celestial-order, bureau-of-order]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Jade Sovereign
   symbol: A gold-tipped brush poised above an open ivory ledger
   governance:

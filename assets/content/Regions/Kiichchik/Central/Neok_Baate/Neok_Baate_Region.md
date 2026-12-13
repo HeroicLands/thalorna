@@ -7,7 +7,6 @@ description: "The volcanic isthmus and its two coasts—the land of Ne'ok Ba'ate
 tags: [region]
 data:
   culture: kiichchikclt
-  demonym: null
   lore: [kiichchikclt]
   parents: [centralkiichchik]
   population: {actual: null}

@@ -9,7 +9,6 @@ data:
   culture: tantsouclt
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

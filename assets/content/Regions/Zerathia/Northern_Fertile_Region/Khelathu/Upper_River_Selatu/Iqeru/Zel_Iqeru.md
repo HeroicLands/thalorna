@@ -7,7 +7,6 @@ description: "A grain-market town in the wheatlands of Iqeru Selat, a day from I
 tags: [town, market]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [iqeruselat]
   population: {actual: 8300}

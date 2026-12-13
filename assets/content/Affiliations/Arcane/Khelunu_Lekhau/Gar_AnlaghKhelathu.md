@@ -10,7 +10,6 @@ data:
   banner: khelathubnr
   icon: garnlghkhlth
   templatePriority: null
-  demonym: null
   epithet: House of the Black Land
   symbol: null
   governance:

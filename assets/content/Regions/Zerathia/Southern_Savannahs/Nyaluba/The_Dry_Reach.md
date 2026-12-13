@@ -7,7 +7,6 @@ description: "A reach of channel in Kolembozi country whose landing has no water
 tags: [water, river, wetlands]
 data:
   culture: nyalubaclt
-  demonym: null
   lore: []
   parents: [sthrnsvnhs]
   population: {actual: null}

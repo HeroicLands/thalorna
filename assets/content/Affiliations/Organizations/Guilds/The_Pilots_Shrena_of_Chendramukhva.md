@@ -11,7 +11,6 @@ tags: []
 data:
   culture: vedyariclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

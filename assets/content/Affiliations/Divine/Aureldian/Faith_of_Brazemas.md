@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: brazemas
   templatePriority: null
-  demonym: null
   epithet: The Thunderer
   symbol: A thunderbolt striking down from a spiral cloud
   governance:

@@ -6,7 +6,6 @@ subType: site
 description: "A slow Araelwen in the high forest of Satvote, across the frontier between Élavendre and Provénzia, where a day can run to a month, ancient trees and dryads keep a Maze that answers to sound, and the Heart of Dirikri lies at the center."
 tags: [sacred, woodland, mountain, fae]
 data:
-  demonym: null
   lore: []
   parents: [sathvothe]
   population: {actual: 0}

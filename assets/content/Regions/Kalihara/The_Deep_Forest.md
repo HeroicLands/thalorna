@@ -6,7 +6,6 @@ subType: feature
 description: "The unbroken forest that covers the western and northern Bowl of Kalihara from the lakeshore to the inner face of the Ring, held by the forest lineages, who hunt it."
 tags: [forest, inland]
 data:
-  demonym: null
   lore: []
   borders: [{to: klhrestrrc, bearing: SE}, {to: klhrlake, bearing: SE}]
   parents: [klhrbowl]

@@ -7,7 +7,6 @@ description: "A walled garrison town in Qelt-Len-Legir Selat, a day's march sout
 tags: [town, fortified]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [qeltlenlegirnome]
   population: {actual: 3900}

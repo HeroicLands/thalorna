@@ -6,7 +6,6 @@ subType: settlement
 description: "The provincial capital of Salkalon and the busiest harbor left to the empire: a city of quays, warehouses and shipping houses whose eastern trade pays Taruzelian dues, whose Taruzelian and Helionite factors live by yearly waiver, and whose merchants share the province with an appointed therkos."
 tags: [city, capital, provincial]
 data:
-  demonym: null
   lore: []
   parents: [salkhalon]
   population: {actual: 50000}

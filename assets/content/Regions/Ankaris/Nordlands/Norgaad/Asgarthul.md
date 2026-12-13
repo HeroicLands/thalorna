@@ -6,7 +6,6 @@ subType: settlement
 description: "Market Town / Seat of Local Nobility"
 tags: [village, market]
 data:
-  demonym: null
   lore: []
   parents: [norgaad]
   population: {actual: 400}

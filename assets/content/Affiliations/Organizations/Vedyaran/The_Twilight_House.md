@@ -8,7 +8,6 @@ tags: [organization, vedyara, intelligence, courtesan, underworld]
 data:
   culture: vedyariclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

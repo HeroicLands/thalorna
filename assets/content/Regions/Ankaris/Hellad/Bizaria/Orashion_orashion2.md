@@ -6,7 +6,6 @@ subType: settlement
 description: "Blackstone, the League's forge town of basalt walls, mines and guild masters, where the forges burn day and night."
 tags: [town, mining]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 6500}

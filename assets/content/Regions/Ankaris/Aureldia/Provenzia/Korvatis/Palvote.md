@@ -6,7 +6,6 @@ subType: settlement
 description: "The green hill town on the southern edge of the Túravel Hills—the southern gentry's summer refuge from the coastal heat, and the last comfortable place before the old country begins."
 tags: [town, hill, inland]
 data:
-  demonym: null
   lore: []
   parents: [korvathis]
   population: {actual: 2200}

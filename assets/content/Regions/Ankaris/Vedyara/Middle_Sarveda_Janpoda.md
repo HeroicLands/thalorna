@@ -7,7 +7,6 @@ description: "The janpoda of the Sarveda circuit, to which the copying town of D
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

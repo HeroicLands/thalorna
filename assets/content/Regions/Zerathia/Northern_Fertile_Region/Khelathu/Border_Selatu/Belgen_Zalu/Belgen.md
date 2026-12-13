@@ -7,7 +7,6 @@ description: "Selat capital of Belgen-Zalu."
 tags: [city]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [belgenzalunome]
   population: {actual: 11000}

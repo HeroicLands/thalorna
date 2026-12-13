@@ -6,7 +6,6 @@ subType: site
 description: "A Khazari quarry of the Joint Crown on the north face of the northernmost of the Three Sisters, whose cut galleries hold the strongest Grukar nest of the Central Highlands."
 tags: [lair, ruin, mountain, inland]
 data:
-  demonym: null
   lore: [grukarfolk]
   parents: [cntrlhghlnds]
   population: {actual: null}

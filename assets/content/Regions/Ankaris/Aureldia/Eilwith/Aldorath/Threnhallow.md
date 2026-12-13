@@ -6,7 +6,6 @@ subType: site
 description: "A house of the Silent Judge on a mound at the seaward edge of the Greilevels, built to give the drowned of the Levels their rites, whose bell rings beneath the tide."
 tags: [ruin, haunted, coastal, river]
 data:
-  demonym: null
   lore: []
   parents: [greylevels]
   population: {actual: null}

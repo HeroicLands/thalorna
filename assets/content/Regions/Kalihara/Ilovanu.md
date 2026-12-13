@@ -6,7 +6,6 @@ subType: settlement
 description: "The principal port of Kalihara on the island's eastern coast—spice and gem entrepôt, seat of the island's Council, and the one place on the island most foreigners ever see."
 tags: [port, settlement]
 data:
-  demonym: null
   lore: []
   routes:
     - {to: reithovani, bearing: S, mode: land, days: 1, terrain: [coast]}

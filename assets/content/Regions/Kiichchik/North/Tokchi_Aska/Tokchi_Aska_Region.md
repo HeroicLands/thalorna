@@ -6,7 +6,7 @@ subType: region
 description: "The great river valley, the old eastern ranges, and the swamps and shell coasts of the south—the land of the One Fire, in Northern Kì'ìch'chik."
 tags: [region]
 data:
-  demonym: Tokchili
+  english: {demonym: "Fire People", reading: "FIRE PEE-pul", plural: "Fire People"}
   lore: [tokchiliclt]
   parents: [northkiichchik]
   population: {actual: 1500000}

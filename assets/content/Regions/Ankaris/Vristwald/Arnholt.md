@@ -6,7 +6,6 @@ subType: settlement
 description: "A Varokh village on Falkhaven's western shore whose cliff watch warns of unfamiliar sails."
 tags: [village, forest]
 data:
-  demonym: null
   lore: [eaglettm]
   parents: [falkhaven]
   population: {actual: 240}

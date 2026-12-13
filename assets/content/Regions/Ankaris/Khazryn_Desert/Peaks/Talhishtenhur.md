@@ -6,7 +6,6 @@ subType: feature
 description: "The sun peak, fourth of the seven peaks of the Tellumi roll, above Kethramír, which catches the first light of the morning; the House of Kethramír roots its genealogy in it and its priests count the days from it."
 tags: [mountain]
 data:
-  demonym: null
   lore: []
   parents: [graznmntns]
   population: {actual: null}

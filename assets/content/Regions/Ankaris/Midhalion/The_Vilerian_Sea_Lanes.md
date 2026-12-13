@@ -6,7 +6,6 @@ subType: route
 description: "The lanes a master sails across the Vilérian Sea, from the grain lane between the Khelathi delta and Elissara to the narrows of Taruzel and the fortified strait: what the wind does in each season, who takes ships on each lane, what lives in the water and where the wrecks lie."
 tags: [coastal]
 data:
-  demonym: null
   lore: []
   parents: [vylarianse]
   routes:

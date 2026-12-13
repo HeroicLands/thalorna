@@ -6,7 +6,6 @@ subType: settlement
 description: "The temple-seat of the Suvargeri Janpoda, in three parts on the streams of the gold mountain, holding the weighing-station and the jewelers' quarter."
 tags: [town, mountain, sacred, market]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 2400}

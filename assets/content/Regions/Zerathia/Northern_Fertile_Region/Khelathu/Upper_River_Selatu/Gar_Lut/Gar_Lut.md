@@ -7,7 +7,6 @@ description: "Selat capital of Gar-Lut, seat of the chief temple of Uzn'era, the
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [garlutselat]
   population: {actual: 4900}

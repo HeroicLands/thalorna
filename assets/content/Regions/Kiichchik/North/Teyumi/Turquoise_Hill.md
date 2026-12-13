@@ -7,7 +7,6 @@ description: "Turquoise Hill: the digging camp in the bare hills north of the Ca
 tags: [village]
 data:
   culture: teyumiclt
-  demonym: null
   lore: [teyumiclt]
   parents: [hosaoyalargn]
   population: {actual: 400}

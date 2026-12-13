@@ -8,7 +8,6 @@ tags: [military, captive-hunt]
 data:
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A red cord knotted once for each captive, tied around the wrist
   governance:

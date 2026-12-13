@@ -8,7 +8,6 @@ tags: [zemor-hodhis]
 data:
   icon: neumenos
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

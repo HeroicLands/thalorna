@@ -7,7 +7,6 @@ description: "The Other Fire, chief of the hill towns of the Old Ranges, which k
 tags: [town]
 data:
   culture: tokchiliclt
-  demonym: null
   lore: [tokchiliclt]
   parents: [poktaskorgn]
   population: {actual: 7000}

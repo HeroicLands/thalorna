@@ -12,7 +12,6 @@ data:
   banner: khelathubnr
   icon: garithnetau
   templatePriority: null
-  demonym: null
   epithet: House of the Westward Road
   symbol: null
   governance:

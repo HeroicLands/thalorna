@@ -6,7 +6,6 @@ subType: region
 description: "The warm Vilérian shore and its hinterland—half of Provénzia's people and most of its money, holding the capital, the great ports, the old imperial city and the law."
 tags: [region, coastal]
 data:
-  demonym: null
   lore: []
   parents: [provenzrgn]
   population: {actual: 2500000}

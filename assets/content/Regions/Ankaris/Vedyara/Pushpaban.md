@@ -6,7 +6,6 @@ subType: settlement
 description: "Flower gardens for the temple, whose garland-makers supply the spring festival."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 270}

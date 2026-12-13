@@ -7,7 +7,6 @@ description: "The council of aldermen that governs the port town of Nebralis, it
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

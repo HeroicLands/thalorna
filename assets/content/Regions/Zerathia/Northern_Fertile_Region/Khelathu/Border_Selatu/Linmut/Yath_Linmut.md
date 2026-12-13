@@ -7,7 +7,6 @@ description: "Yath-Linmut is the mainland landing town opposite the river-island
 tags: [town, port, river]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [linmutselat]
   population: {actual: 5500}

@@ -7,7 +7,7 @@ description: "A shallow canyon of great houses in a dry basin at the heart of th
 tags: [region]
 data:
   culture: teyumiclt
-  demonym: Teyumi
+  english: {demonym: "Turquoise People", reading: "TUR-kwoyz PEE-pul", plural: "Turquoise People"}
   lore: [teyumiclt]
   parents: [teyumirgn]
   population: {actual: 25000}

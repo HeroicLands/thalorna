@@ -6,7 +6,7 @@ subType: region
 description: "The land of the Jarldom of Stormveld—the fjord-cut, mountainous north of Eilwìth, an eighth of the island, held by the Vardain as Vardanriich before the Nordmen took it."
 tags: [region]
 data:
-  demonym: Stormvelder
+  english: {demonym: "Stormvelder", reading: ""}
   lore: [humanflk]
   parents: [eilwith]
   borders:

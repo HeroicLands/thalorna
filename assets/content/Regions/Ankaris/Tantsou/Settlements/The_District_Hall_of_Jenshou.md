@@ -7,7 +7,6 @@ description: "The registrar's hall of the Jenshou district, on the mound of the 
 tags: [hall, archive, registry]
 data:
   culture: tantsouclt
-  demonym: null
   lore: [humanflk]
   parents: [jenshou]
   population: {actual: 0}

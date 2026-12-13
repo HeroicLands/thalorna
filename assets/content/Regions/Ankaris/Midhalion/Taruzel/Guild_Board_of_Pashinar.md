@@ -6,7 +6,6 @@ subType: polity
 description: "The guild officials who govern the trading town of Pashinar from the toll-house above its ferry quay, take the landing dues of the caravan ferries, and keep the Forgetting, the roll of names the caravan trade will not deal with."
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

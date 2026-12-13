@@ -11,7 +11,6 @@ tags: [pantheon]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Chief Auditor of Souls
   symbol: null
   governance:

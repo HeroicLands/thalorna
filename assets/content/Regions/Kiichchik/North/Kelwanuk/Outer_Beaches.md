@@ -7,7 +7,7 @@ description: "The southern coast of the Cedar People: surf beaches, whaling vill
 tags: [region]
 data:
   culture: kelwanukclt
-  demonym: Kelwanuk
+  english: {demonym: "Cedar People", reading: "SEE-der PEE-pul", plural: "Cedar People"}
   lore: [kelwanukclt]
   parents: [kelwanukrgn]
   population: {actual: 80000}

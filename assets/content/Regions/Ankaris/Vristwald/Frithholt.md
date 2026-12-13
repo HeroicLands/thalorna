@@ -6,7 +6,6 @@ subType: settlement
 description: "A Varokh village in Skathwald, nearest the old lost ground, that shelters displaced kin without claiming them."
 tags: [village, forest]
 data:
-  demonym: null
   lore: [dovettm]
   parents: [skathwald]
   population: {actual: 290}

@@ -6,7 +6,6 @@ subType: settlement
 description: "The market town and baronial seat of Zuravlen, where every peach in the barony is graded, packed and sold, and where the autumn fair settles the year's accounts."
 tags: [town, market, trading]
 data:
-  demonym: null
   lore: []
   parents: [zuravlenrgn]
   population: {actual: 1400}

@@ -7,7 +7,7 @@ description: "The cypress swamps and black-water rivers below the Old Ranges, wh
 tags: [region]
 data:
   culture: tokchiliclt
-  demonym: Tokchili
+  english: {demonym: "Fire People", reading: "FIRE PEE-pul", plural: "Fire People"}
   lore: [tokchiliclt]
   parents: [tokchiaskargn]
   population: {actual: 50000}

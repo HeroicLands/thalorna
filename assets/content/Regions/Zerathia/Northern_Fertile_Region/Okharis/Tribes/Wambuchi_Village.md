@@ -6,7 +6,6 @@ subType: settlement
 description: "Grain village of the Wámbuchi tribe amid the fields of the Okharis plains."
 tags: [village, plains, inland]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 310}

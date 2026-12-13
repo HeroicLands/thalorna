@@ -7,7 +7,7 @@ description: "The eastern hills of Au'Khelathu—a rugged hill-and-desert march 
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: Khelathi
+  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 350000}

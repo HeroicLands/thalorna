@@ -7,7 +7,6 @@ description: "A ram-shrine town in Lenen-Nezut Selat, upstream of Lenen-Nezut."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [lenenneztslt]
   population: {actual: 5000}

@@ -6,7 +6,6 @@ subType: site
 description: "The open ground on the steppe margin where the three Velanthian Hosts gather before harvest to swear oaths under the sky, hear their price and settle what they will do together, around a standing battle-shrine."
 tags: [sacred, military, velanthia]
 data:
-  demonym: null
   lore: [humanflk, thrdorqwnq]
   parents: [velanthrgn]
   population: {actual: null}

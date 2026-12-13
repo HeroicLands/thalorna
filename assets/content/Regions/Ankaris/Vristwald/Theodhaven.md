@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "The stone landing and rock-cut shrines on the Edriwald bay where the Pelwar who would neither fight nor marry crossed the water."
 tags: [sacred]
-data:
-  demonym: null
-  lore: []
-  parents: [edriwald]
-  population: {actual: 0}
-  packFolder: vrystwald
+data: {lore: [], parents: [edriwald], population: {actual: 0}, packFolder: vrystwald}
 ---
 
 ## Overview {#overview}

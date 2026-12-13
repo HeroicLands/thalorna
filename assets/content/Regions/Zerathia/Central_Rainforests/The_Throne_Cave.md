@@ -7,7 +7,6 @@ description: "The cave at the head of the Leopard King's valley where the King s
 tags: [hidden, cave]
 data:
   culture: bikoclt
-  demonym: null
   lore: []
   parents: [lpdkngcrt]
   population: {actual: 0}

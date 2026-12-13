@@ -7,7 +7,6 @@ description: "The Senali enclave at the head of the hollow the hostel-keepers of
 tags: [gm]
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

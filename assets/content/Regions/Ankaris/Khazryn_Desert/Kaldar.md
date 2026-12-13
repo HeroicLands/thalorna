@@ -6,7 +6,6 @@ subType: settlement
 description: "A university city of Tellumel, founded after the seven Tellumi cities and not counted among them, held by the Atarzád and known for the alchemical faculty of the University of Kaldar."
 tags: [city, university]
 data:
-  demonym: null
   lore: []
   parents: [swoasisbelt]
   population: {actual: 12000}

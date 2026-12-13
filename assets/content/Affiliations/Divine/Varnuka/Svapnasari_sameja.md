@@ -8,7 +8,6 @@ tags: [varnuka, faith, sect, mystical, oneiromancy]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Assembly of the Dream-Followers
   symbol: A crescent moon cradling a closed eye
   governance:

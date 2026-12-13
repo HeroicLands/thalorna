@@ -7,7 +7,7 @@ description: "A flat, wet delta of countless lakes and river channels behind the
 tags: [region]
 data:
   culture: tikupilaritclt
-  demonym: Tikupilarit
+  english: {demonym: "Ice-Edge People", reading: "ISE-ej PEE-pul", plural: "Ice-Edge People"}
   lore: [tikupilaritclt]
   parents: [northkiichchik]
   population: {actual: 18000}

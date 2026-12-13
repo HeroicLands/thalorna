@@ -8,7 +8,6 @@ tags: [varnuka, deity, travel, spirits]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Wandering Wind
   symbol: A wind-filled sail
   governance:

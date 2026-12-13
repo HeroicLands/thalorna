@@ -6,7 +6,6 @@ subType: settlement
 description: "The largest of the copying towns of the middle Sarveda, whose Scribes' Shrena sets the rate for a finished page across the subcontinent."
 tags: [town, river, market]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [vedyarargn]
   population: {actual: 4200}

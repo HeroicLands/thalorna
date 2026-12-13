@@ -8,7 +8,6 @@ tags: [religion, prosperity]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Golden Giver
   symbol: A golden chalice overflowing with wine and fruit, encircled by ivy vines
   governance:

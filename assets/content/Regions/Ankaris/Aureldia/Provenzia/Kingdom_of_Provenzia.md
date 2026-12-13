@@ -6,7 +6,7 @@ subType: polity
 description: "The chartered kingdom of Aureldia's southwest, whose king reigns under the Charter of Rights with a Council of Peers and chartered cities, and whose magnates leave the Council without a majority."
 data:
   templatePriority: null
-  demonym: Provénzian
+  english: {demonym: Provenzian, reading: proh-VEN-zee-un}
   epithet: null
   symbol: null
   governance:

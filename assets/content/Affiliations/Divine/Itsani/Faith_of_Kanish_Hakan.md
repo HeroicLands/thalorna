@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Golden Giver
   symbol: A maize stalk bearing golden flowers
   governance:

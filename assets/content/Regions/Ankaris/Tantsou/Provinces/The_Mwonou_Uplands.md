@@ -6,7 +6,6 @@ subType: region
 description: "The terraced uplands of southwestern Tantsou below the Grazian Mountains, where the long passes come down from Vedyara—a country the rain has failed, starving and restless; the land of Mwonou Province."
 tags: [region, uplands, terraces]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [tantsouregin]
   population: {actual: 26000000} # computed from the people of the province the region carries

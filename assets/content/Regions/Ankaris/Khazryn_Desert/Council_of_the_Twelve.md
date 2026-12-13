@@ -7,7 +7,6 @@ description: "The common council of the twelve Atarzád tribes, which sits for s
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

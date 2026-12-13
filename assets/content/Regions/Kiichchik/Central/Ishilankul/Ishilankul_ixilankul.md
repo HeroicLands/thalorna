@@ -9,7 +9,6 @@ data:
   culture: kiichchikclt
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

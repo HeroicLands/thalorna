@@ -8,7 +8,6 @@ tags: [celestial-order, youweng]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

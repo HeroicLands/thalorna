@@ -7,7 +7,6 @@ description: "A mason's estate-town in Legirusi Selat, with its own grain-lands 
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [legirusiselt]
   population: {actual: 4800}

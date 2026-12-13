@@ -6,7 +6,6 @@ subType: feature
 description: "The Copper Lake, a summer lake in the north-west of the Spruce People's forest, from which the Copper band goes up to the treeline each late summer to meet the Barren-Ground bands and trade for their copper."
 tags: [lake, inland]
 data:
-  demonym: null
   lore: [kawiskakclt]
   parents: [kawiskakrgn]
   population: {actual: null}

@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "An abandoned Khazari hunting hall cut into a crag on a wooded ridge above the valley heads of Teilvari, on the edge of Seirasto, whose Grukar nest preys on the Order's road camps and the Seilvri clearings alike."
 tags: [lair, ruin, hill, forest]
-data:
-  demonym: null
-  lore: [grukarfolk]
-  parents: [teilvari]
-  population: {actual: 0}
-  packFolder: eilwith
+data: {lore: [grukarfolk], parents: [teilvari], population: {actual: 0}, packFolder: eilwith}
 ---
 
 ## Overview {#overview}

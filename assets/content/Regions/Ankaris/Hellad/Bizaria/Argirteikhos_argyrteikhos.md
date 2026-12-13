@@ -6,7 +6,7 @@ subType: polity
 description: "Mountain fortress city-state of the Bizarian League guarding the eastern passes—silver-mining garrison whose disciplined troops keep the trade routes open and whose ascetic monastic chronicler-tradition is the most serious in the region."
 data:
   templatePriority: null
-  demonym: Argirtéikhian
+  english: {demonym: "Argirteikhian", reading: ""}
   epithet: null
   symbol: null
   governance:

@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "A ruined frontier fort below the Kervaron passes where the last cohorts of the Doran Hilvan wintered about 600 AF, recently cleared of the undead by a border patrol; the legion's lost eagle may lie in it."
 tags: [vylaria, frontier, ruin, fortress]
-data:
-  demonym: null
-  lore: [twelfthloss]
-  parents: [vylariargn]
-  population: {actual: 0}
-  packFolder: vylaria
+data: {lore: [twelfthloss], parents: [vylariargn], population: {actual: 0}, packFolder: vylaria}
 ---
 
 ## Overview {#overview}

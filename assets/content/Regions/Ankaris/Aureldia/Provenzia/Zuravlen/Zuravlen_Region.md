@@ -6,7 +6,7 @@ subType: region
 description: "Provénzia's western seaboard on the cold ocean—a long cliff coast, poorer and harder than the sunlit south, named for the barony at its heart whose sheltered valley grows the finest peaches and some of the best wine in Ankaris."
 tags: [region, valley, coastal]
 data:
-  demonym: Zuravlen
+  english: {demonym: "Zuravlen", reading: ""}
   lore: []
   parents: [provenzrgn]
   population: {actual: 750000}

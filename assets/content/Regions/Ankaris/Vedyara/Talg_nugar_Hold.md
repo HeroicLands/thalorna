@@ -7,7 +7,6 @@ description: "A hold of the Khazár Folk above the tree line, governed by the co
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

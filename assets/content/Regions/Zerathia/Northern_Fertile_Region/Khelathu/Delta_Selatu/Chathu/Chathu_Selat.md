@@ -7,7 +7,6 @@ description: "The sea-margin; salt-pans, natron flats, and the curing of the les
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 550000}

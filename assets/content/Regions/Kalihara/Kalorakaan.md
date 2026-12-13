@@ -6,7 +6,6 @@ subType: settlement
 description: "On the west coast where the Western Saddle road comes down to the sea."
 tags: [city, market]
 data:
-  demonym: null
   lore: []
   parents: [kaliharargn]
   population: {actual: 12000}

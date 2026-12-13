@@ -6,7 +6,6 @@ subType: site
 description: "A brown cliff in the foothills at the western end of the Grazian wall, above the March Road, where slabs of rock slide across openings in the face and a band of Kinless has learned to shut them."
 tags: [ruin, mountain, frontier, caravan]
 data:
-  demonym: null
   lore: []
   parents: [dunhardsrtrgn]
   population: {actual: 0}

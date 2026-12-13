@@ -6,7 +6,7 @@ subType: polity
 description: "Chivalric kingdom east of Eilwìth's great central lake—feudal, mystical, and deeply intertwined with prophecy and the legends of the lake's ancient power."
 data:
   templatePriority: null
-  demonym: Aldorathi
+  english: {demonym: "Aldorathi", reading: ""}
   epithet: null
   symbol: null
   governance:

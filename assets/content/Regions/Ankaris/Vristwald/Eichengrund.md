@@ -6,7 +6,6 @@ subType: settlement
 description: "Woodland Village"
 tags: [village, woodland]
 data:
-  demonym: null
   lore: [boarttm]
   parents: [vethwald]
   population: {actual: 250}

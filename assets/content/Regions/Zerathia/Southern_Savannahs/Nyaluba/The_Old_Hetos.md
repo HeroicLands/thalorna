@@ -7,7 +7,6 @@ description: "The dry-stone enclosures, platforms and walls of the southeastern 
 tags: [ruin, sacred]
 data:
   culture: nyalubaclt
-  demonym: null
   lore: []
   parents: [sthrnsvnhs]
   population: {actual: 0}

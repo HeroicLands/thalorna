@@ -7,7 +7,6 @@ description: "The oldest seat of law in the northern territories, which takes th
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

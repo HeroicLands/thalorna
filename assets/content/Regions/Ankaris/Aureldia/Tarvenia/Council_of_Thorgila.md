@@ -7,7 +7,6 @@ description: "The council of the free men of Thórgila, a hill town in Tarvénia
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

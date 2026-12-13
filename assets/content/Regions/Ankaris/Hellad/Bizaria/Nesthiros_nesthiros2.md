@@ -6,7 +6,6 @@ subType: settlement
 description: "The League's great seaport on a fortress isle in the straits, where a dozen languages are spoken on the docks and the admiralty keeps the fleet."
 tags: [port, city]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 30000}

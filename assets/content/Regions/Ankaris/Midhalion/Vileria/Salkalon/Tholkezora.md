@@ -6,7 +6,6 @@ subType: settlement
 description: "A fishing town on a rocky headland over deep water, the last of Salkalon's four great fishing towns, whose crews fish the far grounds, hunt the great sea-beasts for their oil, and run cargoes past the imperial customs when the customs press too hard."
 tags: [town, fishing]
 data:
-  demonym: null
   lore: []
   parents: [salkhalon]
   population: {actual: 7000}

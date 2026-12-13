@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "A hollow in the deep forest of Ghotaqor where a warm spring keeps the ground bare all winter and a single roof of living larch boughs closes over a steaming pool, which the forest bands avoid and one band short of meat is wintering in."
 tags: [ruin, inland]
-data:
-  demonym: null
-  lore: []
-  parents: [gwtkrrgn]
-  population: {actual: 0}
-  packFolder: khazryndesert
+data: {lore: [], parents: [gwtkrrgn], population: {actual: 0}, packFolder: khazryndesert}
 ---
 
 ## Overview {#overview}

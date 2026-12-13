@@ -6,7 +6,6 @@ subType: feature
 description: "Eilwìth's great central lake, a long highland water at the eastern edge of the Central Highlands, whose northern end lies under Stormveld's mountains, whose eastern shore is Aldorath's farmland, whose western shore is unclaimed upland, and whose mists the island holds to be the thinnest veil it has."
 tags: [lake, sacred, hill, inland]
 data:
-  demonym: null
   lore: []
   parents: [cntrlhghlnds]
   borders:

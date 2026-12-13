@@ -6,7 +6,6 @@ subType: feature
 description: "The green peak, seventh of the seven peaks of the Tellumi roll, at the eastern end of the belt under the Eastern Reach, with a glacier lying in a green valley below it; the House of Ushtra-ber roots its genealogy in it."
 tags: [mountain]
 data:
-  demonym: null
   lore: []
   parents: [graznmntns]
   population: {actual: null}

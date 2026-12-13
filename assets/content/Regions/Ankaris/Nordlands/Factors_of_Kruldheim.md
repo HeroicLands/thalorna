@@ -7,7 +7,6 @@ description: "The factors who sell thralls at Kruldheim and put the terms of eac
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

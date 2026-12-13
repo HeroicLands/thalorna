@@ -6,7 +6,6 @@ subType: settlement
 description: "A farming dale of the Nordlands under Jarl Hlaskinda, whose harvests her steward Flirnorv Seedkeeper manages on her authority."
 tags: []
 data:
-  demonym: null
   lore: []
   parents: [nrdlndsrgn]
   population: {actual: 400}

@@ -6,7 +6,6 @@ subType: site
 description: "The gray post at the south gate of Shelem Ch'alish that every departing traveler touches: seamless, unmarked, warm in the mountain cold, and giving a little under the palm."
 tags: [site, strange, sacred]
 data:
-  demonym: null
   lore: []
   parents: [xelemchalix]
   population: {actual: 0}

@@ -8,7 +8,6 @@ tags: [nyaluba, religion, totemic]
 data:
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: An eagle above a dry-stone wall
   governance:

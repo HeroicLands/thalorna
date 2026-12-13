@@ -6,7 +6,7 @@ subType: polity
 description: "The free city-state of Tarvénia's sandy southern coast, governed by the merchant houses of the Konsezarath under a charter bought from the High King, the richest polity in Tarvénia and its window onto the Vilérian Sea trade."
 data:
   templatePriority: null
-  demonym: Valtharin
+  english: {demonym: "Valtharin", reading: ""}
   epithet: null
   symbol: null
   governance:

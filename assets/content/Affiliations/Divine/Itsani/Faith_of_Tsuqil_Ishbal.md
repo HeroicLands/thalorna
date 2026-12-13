@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Death Jaguar
   symbol: A jaguar skull crowned with obsidian blades, an owl perched on the brow
   governance:

@@ -7,7 +7,6 @@ description: "The Grandmother House: the first and largest great house of the Ca
 tags: [town]
 data:
   culture: teyumiclt
-  demonym: null
   lore: [teyumiclt]
   parents: [hosaoyalargn]
   population: {actual: 1200}

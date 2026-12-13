@@ -6,7 +6,6 @@ subType: feature
 description: "Seven falls in a stepped gorge of the Drenavar Spine, seat of the river-mother Sálenda—where the offering is made at first light in silence, and where nobody climbs by daylight."
 tags: [sacred, mountain, river]
 data:
-  demonym: null
   lore: [salendaspr]
   parents: [drenavrspn]
   population: {actual: null}

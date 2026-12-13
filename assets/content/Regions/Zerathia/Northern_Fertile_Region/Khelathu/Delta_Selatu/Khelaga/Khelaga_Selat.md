@@ -7,7 +7,6 @@ description: "The delta apex, where the river first divides; old shrines and cus
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 350000}

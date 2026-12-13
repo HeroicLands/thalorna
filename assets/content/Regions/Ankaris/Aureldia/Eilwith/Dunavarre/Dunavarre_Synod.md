@@ -7,7 +7,6 @@ description: "The closed session of Thordimalon mages at Reivònmuur that govern
 data:
   culture: aelwythanclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A closed door under a seal
   governance:

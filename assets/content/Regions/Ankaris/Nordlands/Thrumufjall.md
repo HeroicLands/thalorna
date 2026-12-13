@@ -6,7 +6,6 @@ subType: feature
 description: "Thrunvald’s sacred seamount on the Nordheim coast, shared by his hov and the Storm-Speakers’ mother-hall."
 tags: [asguardian]
 data:
-  demonym: null
   lore: []
   parents: []
   population: {actual: null}

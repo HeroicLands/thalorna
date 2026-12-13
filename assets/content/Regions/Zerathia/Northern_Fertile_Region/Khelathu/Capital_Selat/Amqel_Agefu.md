@@ -6,7 +6,6 @@ subType: settlement
 description: "A farm-and-market village of the Capital Selat, within a morning's water of Galezkara and bound to its granaries"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [galezkaraslt]
   population: {actual: 820}

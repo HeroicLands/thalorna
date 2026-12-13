@@ -6,7 +6,6 @@ subType: site
 description: "The cleft well on the edge of the stone desert where the riders of the Central Sands hand a caravan to the riders of Idvaqor, and where the cold begins."
 tags: [site]
 data:
-  demonym: null
   lore: []
   parents: [idwkrrgn]
   routes:

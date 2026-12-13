@@ -7,7 +7,7 @@ description: "The valley of the Targa River in Au'Khelathu, where an ancient mon
 tags: [valley, sacred]
 data:
   culture: khelathiclt
-  demonym: Khelathi
+  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: null}

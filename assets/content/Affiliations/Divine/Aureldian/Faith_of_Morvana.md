@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: morvana
   templatePriority: null
-  demonym: null
   epithet: Mistress of the Waning Moon
   symbol: A wilting flower surrounded by mist
   governance:

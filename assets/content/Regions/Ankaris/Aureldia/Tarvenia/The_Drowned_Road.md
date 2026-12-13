@@ -8,7 +8,6 @@ tags: []
 data:
   culture: tarvenanclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: a lamp in a seaward window
   governance:

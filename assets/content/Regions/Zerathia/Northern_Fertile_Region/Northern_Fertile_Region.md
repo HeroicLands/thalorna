@@ -6,7 +6,6 @@ subType: region
 description: The productive belt along Zerathia's northern shore—three distinct civilizations (Bethua, Au'Khelathu, Okharis) layered across a climate gradient from wet-coastal Vilérian-Sea littoral through aqueduct-irrigated interior to semi-arid southern savanna.
 tags: [region]
 data:
-  demonym: null
   lore:
     - humanflk
     - childfloods

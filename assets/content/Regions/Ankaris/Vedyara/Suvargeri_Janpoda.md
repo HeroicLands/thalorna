@@ -6,7 +6,7 @@ subType: region
 description: "The land of the Suvargeri Janpoda—villages in a wedge of upland at the Bharava headwaters, ringing the gold-bearing mountain whose streams are panned for alluvial gold."
 tags: [region, endowed]
 data:
-  demonym: Suvargeri
+  english: {demonym: "Suvargeri", reading: ""}
   lore: [vedyariclt]
   parents: [vedyarargn]
   population: {actual: 35000}

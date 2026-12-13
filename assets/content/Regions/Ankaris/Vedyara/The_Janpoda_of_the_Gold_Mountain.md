@@ -7,7 +7,7 @@ description: The temple-republic of Suvargeri—the villages of the Bharava high
 tags: []
 data:
   templatePriority: null
-  demonym: Suvargeri
+  english: {demonym: "Suvargeri", reading: ""}
   epithet: null
   symbol: null
   governance:

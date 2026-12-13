@@ -7,7 +7,6 @@ description: "A market town on the marsh-edge of Gar-Shebazet Selat, where the m
 tags: [town, market]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [garshebztslt]
   population: {actual: 6400}

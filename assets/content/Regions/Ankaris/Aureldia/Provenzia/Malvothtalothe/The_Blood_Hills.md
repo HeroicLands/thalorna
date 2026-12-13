@@ -6,7 +6,6 @@ subType: site
 description: "The blood-field east of Keravel where the Black Flame and the Knights of the Sacred Forge fought about 168 AF, a dread that returns the unease of a line that knew it was losing."
 tags: [hill, haunted]
 data:
-  demonym: null
   lore: [bloodfield]
   parents: [ceravelvale]
   routes: [{to: belsaren, bearing: W, mode: land, days: 1, terrain: [hills, road]}]

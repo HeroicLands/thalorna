@@ -10,7 +10,6 @@ tags: [organization, vylaria, military, imperial, overview]
 data:
   culture: vylarianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

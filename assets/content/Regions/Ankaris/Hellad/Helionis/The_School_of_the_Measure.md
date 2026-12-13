@@ -8,7 +8,6 @@ tags: [organization, scholarly, philosophy, helionis, hellad]
 data:
   culture: helioniteclt
   templatePriority: null
-  demonym: null
   epithet: The Measure
   symbol: A plumb line hung beside a cracked tower
   governance:

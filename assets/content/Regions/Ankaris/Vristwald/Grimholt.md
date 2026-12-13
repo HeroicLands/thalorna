@@ -6,7 +6,6 @@ subType: settlement
 description: "Fortified Village"
 tags: [village, fortified]
 data:
-  demonym: null
   lore: [sturgeonttm]
   parents: [vrystwldrvrs]
   population: {actual: 450}

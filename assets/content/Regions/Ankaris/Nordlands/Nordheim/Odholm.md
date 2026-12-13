@@ -6,7 +6,6 @@ subType: settlement
 description: "Religious/Strategic Settlement"
 tags: [settlement]
 data:
-  demonym: null
   lore: []
   parents: [nordheim]
   population: {actual: 500}

@@ -5,12 +5,7 @@ type: place
 subType: feature
 description: "A volcanic plug of black rock among the mesas of the open Dunhara, with caves in its flanks, where the young fire dragon Ghavash has made his lair."
 tags: [feature, desert, lair]
-data:
-  demonym: null
-  lore: []
-  parents: [dunhardsrtrgn]
-  population: {actual: 0}
-  packFolder: dunharadesert
+data: {lore: [], parents: [dunhardsrtrgn], population: {actual: 0}, packFolder: dunharadesert}
 ---
 
 ## Overview {#overview}

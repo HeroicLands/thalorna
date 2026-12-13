@@ -5,12 +5,7 @@ type: place
 subType: feature
 description: "A traveler's supplement for Aureldia's four wild countries, the deep wood of Élavendre, the Drenavar Spine, the Eilwìth highlands and the Toravar passes: travel times, the season each one closes and a d12 table for each, rolled on the land before the people."
 tags: [road, wilderness, frontier]
-data:
-  demonym: null
-  lore: []
-  parents: [aureldirgn]
-  population: {actual: null}
-  packFolder: aureldia
+data: {lore: [], parents: [aureldirgn], population: {actual: null}, packFolder: aureldia}
 
 # terran_analog: "The Alpine and Pyrenean passes, the Black Forest and the Scottish uplands as a guidebook treats them: stage by stage, with a closing season, a local guide and a law of the ground. Departs: past the tree line the land answers the traveler before any man does."
 ---

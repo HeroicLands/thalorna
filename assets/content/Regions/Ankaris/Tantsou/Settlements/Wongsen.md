@@ -6,7 +6,6 @@ subType: settlement
 description: "Wongsen, the port city and seat of Wongsen Province on the southeastern coast of Tantsou, with a walled foreign quarter and the granaries of the delta's rice; about 80,000 people."
 tags: [city, port, seat]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [wongsendlta]
   population: {actual: 80000}

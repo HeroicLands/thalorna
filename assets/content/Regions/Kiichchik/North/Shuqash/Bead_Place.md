@@ -7,7 +7,6 @@ description: "Bead Place: the drilling town of Bead Island, where nearly every h
 tags: [town]
 data:
   culture: shuqashclt
-  demonym: null
   lore: [shuqashclt]
   parents: [shuqhalaqrgn]
   population: {actual: 2000}

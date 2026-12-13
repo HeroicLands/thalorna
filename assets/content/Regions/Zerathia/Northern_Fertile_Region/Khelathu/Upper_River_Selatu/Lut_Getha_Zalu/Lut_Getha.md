@@ -7,7 +7,6 @@ description: "Selat capital of Lut-Getha-Zalu."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [lutgethazalunome]
   population: {actual: 7200}

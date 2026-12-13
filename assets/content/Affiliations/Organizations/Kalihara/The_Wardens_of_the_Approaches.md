@@ -8,7 +8,6 @@ tags: [organization]
 data:
   culture: kaliharanclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

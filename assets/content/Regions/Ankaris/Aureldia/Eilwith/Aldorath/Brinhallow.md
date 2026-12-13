@@ -6,7 +6,6 @@ subType: settlement
 description: "A hill town of Aldorath's uplands—a wool and stone town, poorer and older than the lowland manors, keeping observances the cathedral at Dùnmir would rather not examine."
 tags: [town, hill, inland]
 data:
-  demonym: null
   lore: []
   parents: [brynwold]
   population: {actual: 1200}

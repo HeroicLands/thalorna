@@ -6,7 +6,6 @@ subType: region
 description: "The heartland of Élavendre—the basin of the Berav, holding Péravel, the University and the workshops where everything the kingdom is famous for is actually made."
 tags: [region, river, inland]
 data:
-  demonym: null
   lore: []
   parents: [elavendre]
   population: {actual: 900000}

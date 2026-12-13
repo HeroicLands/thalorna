@@ -7,7 +7,7 @@ description: "The first country of the delta—the great harbor at the river's w
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: Khelathi
+  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 1100000}

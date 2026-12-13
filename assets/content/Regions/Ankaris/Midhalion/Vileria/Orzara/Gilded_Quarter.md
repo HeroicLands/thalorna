@@ -6,7 +6,6 @@ subType: site
 description: "The quarter of the clean, costly trades on the lower slopes of Selvin, around the Circle of Waters: goldsmiths, jewelers, perfumers, fine tailors, apothecaries, instrument-makers, mask-makers and seal-cutters who make and sell for the Heights above them, with the physicians, scriveners and the city's better inns beside them."
 tags: [district, orzara, vylaria]
 data:
-  demonym: null
   lore: []
   parents: [orzara]
   population: {actual: 35000}

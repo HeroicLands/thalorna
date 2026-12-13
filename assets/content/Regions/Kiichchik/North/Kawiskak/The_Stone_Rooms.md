@@ -6,7 +6,6 @@ subType: site
 description: "Square rooms cut into a cliff in the hills above the Copper River, beyond the treeline, where the Barren-Ground People keep their winter meat and the caribou cross below."
 tags: [ruin, inland]
 data:
-  demonym: null
   lore: []
   parents: [kawiskakrgn]
   population: {actual: 0}

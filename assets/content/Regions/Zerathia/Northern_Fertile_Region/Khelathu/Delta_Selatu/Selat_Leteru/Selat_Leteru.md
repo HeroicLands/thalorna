@@ -7,7 +7,6 @@ description: "The shrine-islands; a quiet pilgrimage selat of marsh-temples and 
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 150000}

@@ -7,7 +7,6 @@ description: "The Door House: the great house of the Canyon of Houses with a doo
 tags: [village]
 data:
   culture: teyumiclt
-  demonym: null
   lore: [teyumiclt]
   parents: [hosaoyalargn]
   population: {actual: 700}

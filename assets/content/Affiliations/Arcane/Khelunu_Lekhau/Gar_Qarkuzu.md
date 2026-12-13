@@ -10,7 +10,6 @@ data:
   banner: khelathubnr
   icon: garqarquzu
   templatePriority: null
-  demonym: null
   epithet: House of the Balance
   symbol: null
   governance:

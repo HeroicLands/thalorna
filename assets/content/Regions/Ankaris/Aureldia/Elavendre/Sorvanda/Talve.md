@@ -6,7 +6,6 @@ subType: site
 description: "The fog-hollow at the edge of the Silver Forests, a door to fell things and the oldest watch in the Áelendan keeping, thin when the cold goes out of the ground."
 tags: [sacred, woodland, haunted, fae]
 data:
-  demonym: null
   lore: []
   parents: [silvrfrsts]
   population: {actual: 0}

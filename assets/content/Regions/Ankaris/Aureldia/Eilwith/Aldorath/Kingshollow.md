@@ -6,7 +6,6 @@ subType: settlement
 description: "The old royal manor of Aldorath—a small town around a hunting seat the kings still use, where they are still crowned and still buried."
 tags: [town, inland]
 data:
-  demonym: null
   lore: []
   parents: [wyndmarch]
   population: {actual: 1000}

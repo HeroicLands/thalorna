@@ -7,7 +7,6 @@ description: "The farming dale of Hvulgdal under Jarl Hlaskinda, whose harvests 
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

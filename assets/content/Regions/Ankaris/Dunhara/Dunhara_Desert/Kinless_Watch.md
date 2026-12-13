@@ -7,7 +7,6 @@ description: "A fort on a rock at the western edge of the Pale Floor, paid and s
 tags: [fortress, garrison]
 data:
   culture: dunhariclt
-  demonym: null
   lore: []
   parents: [dunhardsrtrgn]
   population: {actual: 40}

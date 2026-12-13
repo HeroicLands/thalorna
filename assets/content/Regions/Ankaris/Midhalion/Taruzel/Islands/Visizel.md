@@ -6,7 +6,6 @@ subType: region
 description: "The westernmost and greenest of the Taruzelian islands: the Alz River and its timber woods, Sazumun on the tidal harbor at the river's mouth, the tanning pits of Hitusel up the coast, and hill country in the interior."
 tags: [region, island]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [taruzelrgn]
   population: {actual: 2500000}

@@ -7,7 +7,6 @@ description: "Selat capital of Yath-Lemet."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [yathlemetslt]
   population: {actual: 6000}

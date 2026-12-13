@@ -9,7 +9,6 @@ data:
   culture: kelwanukclt
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: a bear holding a copper on a crest pole
   governance:

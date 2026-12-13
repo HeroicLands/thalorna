@@ -7,7 +7,6 @@ description: "A canal-head town in Iqeru Selat where the main irrigation canal l
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [iqeruselat]
   population: {actual: 6800}

@@ -8,7 +8,6 @@ tags: [council, nyaluba]
 data:
   culture: nyalubaclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

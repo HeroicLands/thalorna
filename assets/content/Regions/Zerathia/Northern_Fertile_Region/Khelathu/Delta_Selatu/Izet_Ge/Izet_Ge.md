@@ -7,7 +7,6 @@ description: "Date-palm plantations and the sweet delta wines—the land of the 
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 600000}

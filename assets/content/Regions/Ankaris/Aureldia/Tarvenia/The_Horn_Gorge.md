@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "The blood-field below the plateau of Lezkora where a Vilérian legion died about 63 AF, a moderate recurrence in which the legion's horns sound the recall on autumn nights."
 tags: [gorge, haunted]
-data:
-  demonym: null
-  lore: [bloodfield]
-  parents: [asturath]
-  population: {actual: null}
-  packFolder: tarvenia
+data: {lore: [bloodfield], parents: [asturath], population: {actual: null}, packFolder: tarvenia}
 ---
 
 The Horn Gorge is a long cleft in the rock below [[place-lezkora|Lezkora]], too narrow for a road and too steep for a flock. It is not used as a way through, and the mountain people say so as a matter of course.

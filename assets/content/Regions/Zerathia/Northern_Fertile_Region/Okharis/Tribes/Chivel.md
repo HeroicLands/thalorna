@@ -6,7 +6,6 @@ subType: settlement
 description: "A linen-weaving town on the river of Okharis, near Zhíkande Village."
 tags: [town, market]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 3500}

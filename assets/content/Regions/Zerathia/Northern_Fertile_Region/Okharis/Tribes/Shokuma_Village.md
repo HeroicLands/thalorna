@@ -6,7 +6,6 @@ subType: settlement
 description: "Forest and river village of the Shókuma tribe, the smallest of the Okharis village seats."
 tags: [village, forest, river, inland]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 120}

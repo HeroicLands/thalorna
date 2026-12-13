@@ -6,7 +6,6 @@ subType: region
 description: "A county in the western basins of the Talote, held by Velzore Aitevis, Count of Atavel and Chancellor, who is divided from his brother over the inheritance and locked in rivalry with the Earl of Degavel."
 tags: [region, valley]
 data:
-  demonym: null
   lore: []
   parents: [talothe]
   population: {actual: 200000}

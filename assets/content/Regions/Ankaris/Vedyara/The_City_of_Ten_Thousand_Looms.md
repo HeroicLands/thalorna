@@ -6,7 +6,6 @@ subType: settlement
 description: "The City of Ten Thousand Looms and the capital of the Vyalendra city-state—a shrena republic in the street-plan of a kingdom, where the Loom-Council sits in the last Maharava's audience hall."
 tags: [city, capital, river, market]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [vyalendraland]
   population: {actual: 80000}

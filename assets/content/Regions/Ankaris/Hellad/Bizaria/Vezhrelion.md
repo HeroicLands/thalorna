@@ -6,7 +6,6 @@ subType: settlement
 description: "A pass town of about 3,000 on the road between Órashion and the eastern passes, held by Órashion, where the clans of the high holds trade, in country where the Black Flame has a strong presence."
 tags: [town, pass]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 3000}

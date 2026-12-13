@@ -6,7 +6,6 @@ subType: site
 description: "A ring of silver-birch stumps at the margin of the Silver Forests nearest Ésalosa Lodge that have never sprouted again, kept clear by the Wardens as the mark of the Black Snow and as the measure of the fog-hollow beyond it."
 tags: [sacred, woodland]
 data:
-  demonym: null
   lore: []
   parents: [silvrfrsts]
   population: {actual: 0}

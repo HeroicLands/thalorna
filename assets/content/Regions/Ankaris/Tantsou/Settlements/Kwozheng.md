@@ -6,7 +6,6 @@ subType: settlement
 description: "Kwozheng, the seat of Kwozheng Province in the north of Tantsou, behind the fortified marches; about 110,000 people, fed by the tribute grain sent north to the garrisons."
 tags: [city, seat]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [kwozhngmrch]
   population: {actual: 110000}

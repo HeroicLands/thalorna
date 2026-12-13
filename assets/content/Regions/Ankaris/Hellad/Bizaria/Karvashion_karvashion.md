@@ -6,7 +6,7 @@ subType: polity
 description: "Green-land city-state of the Bizarian League at the junction of the eastern and southern caravan roads—an inland caravanserai town with a reputation for gardeners, merchants, and peaceful culture."
 data:
   templatePriority: null
-  demonym: Karvashian
+  english: {demonym: "Karvashian", reading: ""}
   epithet: null
   symbol: null
   governance:

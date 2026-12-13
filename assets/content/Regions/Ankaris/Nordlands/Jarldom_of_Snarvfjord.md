@@ -7,7 +7,6 @@ description: "The court at the head of the Snarvfjord fjord, where the jarl deci
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

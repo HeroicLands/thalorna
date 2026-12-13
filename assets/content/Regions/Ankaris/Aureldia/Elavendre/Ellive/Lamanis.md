@@ -6,7 +6,6 @@ subType: settlement
 description: "The orchard town of the middle basin, a day above Péravel by barge, whose cider presses supply the capital and whose oldest orchard keeps a holy well that has gone dry."
 tags: [town, orchard, river]
 data:
-  demonym: null
   lore: []
   parents: [ellive]
   population: {actual: 3200}

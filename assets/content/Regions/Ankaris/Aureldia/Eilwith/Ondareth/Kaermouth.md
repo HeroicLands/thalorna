@@ -6,7 +6,6 @@ subType: settlement
 description: "The Republic of Ondareth's frontier town at the northern end of its coast, where the legion keeps its camp at a river mouth facing the Peshtar forest."
 tags: [town, port, coastal, frontier, military]
 data:
-  demonym: null
   lore: []
   parents: [ondareth]
   population: {actual: 2400}

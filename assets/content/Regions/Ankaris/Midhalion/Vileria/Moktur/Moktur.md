@@ -6,7 +6,7 @@ subType: region
 description: "The mountainous northern shield of the Vilérian Empire—the land of the Province of Moktur, a hard frontier of mines, timber and fortified valleys on the Vristwald march."
 tags: [region]
 data:
-  demonym: Vilérian
+  english: {demonym: Vylarian, reading: vy-LAIR-ee-un}
   lore: [humanflk]
   parents: [vylariargn]
   population: {actual: 2000000}

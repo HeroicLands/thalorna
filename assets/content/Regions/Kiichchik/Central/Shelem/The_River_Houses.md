@@ -8,7 +8,6 @@ tags: [merchant, river]
 data:
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A dugout's paddle laid across a cacao pod
   governance:

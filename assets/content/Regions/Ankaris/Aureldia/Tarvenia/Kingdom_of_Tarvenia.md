@@ -6,7 +6,7 @@ subType: polity
 description: "Loose confederation of fiercely independent petty kingdoms, city-states, and frontier territories held together by shared language and warrior culture—a political idea more than a unified state."
 data:
   templatePriority: null
-  demonym: Tarvenan
+  english: {demonym: "Tarvenian", reading: "tar-VEE-nee-un"}
   epithet: null
   symbol: null
   governance:

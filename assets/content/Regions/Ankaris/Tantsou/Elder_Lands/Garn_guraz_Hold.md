@@ -7,7 +7,6 @@ description: "The Khazari of Garn-guráz, the largest stronghold of Tantsou's no
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

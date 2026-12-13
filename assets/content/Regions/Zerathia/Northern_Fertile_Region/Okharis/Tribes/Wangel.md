@@ -6,7 +6,6 @@ subType: settlement
 description: "A fish-market town on a river of Okharis, below Ngorasha Village."
 tags: [town, market]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 3200}

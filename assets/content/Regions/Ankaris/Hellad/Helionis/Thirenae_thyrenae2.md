@@ -6,7 +6,6 @@ subType: settlement
 description: "The oldest and most prestigious Helionite town, seat of the great academies, the Library of Thirenae and the first home of the Epistémion."
 tags: [city-state, town]
 data:
-  demonym: null
   lore: []
   parents: [helionis]
   population: {actual: 7500}

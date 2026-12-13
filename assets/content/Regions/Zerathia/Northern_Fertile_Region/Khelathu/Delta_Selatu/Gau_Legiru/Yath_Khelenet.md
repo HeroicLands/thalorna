@@ -6,7 +6,6 @@ subType: settlement
 description: "A farm-and-press village of Gau-Legiru, tending vines and olives and sending the year's oil and wine to the harbor"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [gaulegirunome]
   population: {actual: 330}

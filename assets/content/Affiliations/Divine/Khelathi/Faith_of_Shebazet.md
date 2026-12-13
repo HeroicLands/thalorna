@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: shebazet
   templatePriority: null
-  demonym: null
   epithet: The Cobra-Goddess
   symbol: null
   governance:

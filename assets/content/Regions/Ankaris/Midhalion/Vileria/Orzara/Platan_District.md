@@ -6,7 +6,6 @@ subType: site
 description: "The civic heart of Orzara, in the central saddle below Arvel around the Circle of Árdavon: the basilicas of the civic courts, the hall of the Verdan Orzara, the Scribal Guild's central hall, the great baths and the platforms from which the city is addressed."
 tags: [district, orzara, vylaria]
 data:
-  demonym: null
   lore: []
   parents: [orzara]
   population: {actual: 15000}

@@ -6,7 +6,6 @@ subType: region
 description: "Five rival nations bound by the Red Stone Compact, two peoples outside it, and the desert that lets only a trickle of the south through."
 tags: [region]
 data:
-  demonym: null
   lore:
     - kelwanukclt
     - osetakonaclt

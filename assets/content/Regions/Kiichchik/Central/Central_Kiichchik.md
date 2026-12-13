@@ -7,7 +7,6 @@ description: "The heartland of Kì'ìch'chik, four realms of pyramid-cities, obs
 tags: [region]
 data:
   culture: kiichchikclt
-  demonym: null
   lore: [kiichchikclt, housename, latefire, lvngflmrnds, itsaniclndr]
   parents: [kiichchik]
   population: {actual: 28000000}

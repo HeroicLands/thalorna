@@ -6,7 +6,6 @@ subType: settlement
 description: "Inland Trade Town"
 tags: [village, inland, trading]
 data:
-  demonym: null
   lore: []
   parents: [norgaad]
   population: {actual: 600}

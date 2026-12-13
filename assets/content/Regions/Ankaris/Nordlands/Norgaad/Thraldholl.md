@@ -7,7 +7,6 @@ description: "A sea-cave under a headland of memorial stones on Norgaad's northe
 tags: [cave, haunted, sea]
 data:
   culture: nordheimnclt
-  demonym: null
   lore: []
   parents: [norgaad]
   population: {actual: null}

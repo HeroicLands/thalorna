@@ -7,7 +7,6 @@ description: "Imperial City (Capital)"
 tags: [city, capital, imperial]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [galezkaraslt]
   population: {actual: 450000}

@@ -7,7 +7,6 @@ description: "Western delta port; salt-fish, curing-houses, and the trade road t
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 750000}

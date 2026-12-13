@@ -6,7 +6,7 @@ subType: region
 description: "The land of the Helionite city-state of Kostaros—the coastal district it governs, including the city of Mirtelos."
 tags: [region]
 data:
-  demonym: Kostaran
+  english: {demonym: "Kostaran", reading: ""}
   lore: [humanflk]
   parents: [helionis]
   population: {actual: 70000}

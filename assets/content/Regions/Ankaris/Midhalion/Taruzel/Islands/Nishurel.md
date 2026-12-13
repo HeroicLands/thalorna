@@ -6,7 +6,6 @@ subType: region
 description: "The Taruzelian island nearest the mainland, dry, pale and sun-struck: Kudumel and its Caravan Gate on the eastern shore, forty miles of strait to the Amradi coast, and hill roads the tribes keep."
 tags: [region, island]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [taruzelrgn]
   population: {actual: 2300000}

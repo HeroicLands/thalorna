@@ -7,7 +7,6 @@ description: >-
   The lands the Kingdom of Aldorath holds—the fertile lowlands and gentle hills east of Eilwìth's great central lake, from its eastern shore to the Aiòrnfells in the north and the sea in the east, with Dúnavarre to the south.
 tags: []
 data:
-  demonym: null
   lore: []
   parents: [eilwith]
   borders:

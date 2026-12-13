@@ -7,7 +7,6 @@ description: "Lies."
 tags: [youweng, celestial-order, lesser-demon]
 data:
   templatePriority: null
-  demonym: null
   epithet: The Custodian of Lost Seals
   symbol: A broken vermillion seal-impression beneath an inverted gold brush
   governance:

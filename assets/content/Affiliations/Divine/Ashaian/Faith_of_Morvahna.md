@@ -8,7 +8,6 @@ tags: [religion, morvana, decay]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Silent Keeper
   symbol: A crescent moon cradling a wilting flower
   governance:

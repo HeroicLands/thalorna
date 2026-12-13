@@ -9,7 +9,6 @@ data:
   culture: aureldianclt
   banner: pantheonbnr
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

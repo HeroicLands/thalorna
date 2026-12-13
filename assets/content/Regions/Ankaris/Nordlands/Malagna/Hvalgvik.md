@@ -6,7 +6,6 @@ subType: settlement
 description: "Coastal Village"
 tags: [village, coastal]
 data:
-  demonym: null
   lore: []
   parents: [malagna]
   population: {actual: 200}

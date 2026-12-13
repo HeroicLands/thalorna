@@ -6,7 +6,6 @@ subType: settlement
 description: "The village at the head of the Kuithori Gap, home of the lineage that holds the gorge and the work across the river, and the household most exposed to the failing of the island's works."
 tags: [village, river, mountain, inland]
 data:
-  demonym: null
   lore: []
   routes:
     - {to: klhrestrrc, bearing: NE, mode: land, days: 1, terrain: [track]}

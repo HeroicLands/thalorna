@@ -7,7 +7,6 @@ description: "The chartered free city of Veldareth on Eilwìth's southern coast,
 data:
   culture: aelwythanclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A table with two doors
   governance:

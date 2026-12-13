@@ -6,7 +6,6 @@ subType: region
 description: "The largest of the Taruzelian islands, sixty miles of harbor coast and hill country: Besikar and its Grand Harbor on the north-western shore, Pashinar facing the strait, Sharimun's beacon over the narrows, and the old imperial road over the pass between them."
 tags: [region, island]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [taruzelrgn]
   population: {actual: 3000000}

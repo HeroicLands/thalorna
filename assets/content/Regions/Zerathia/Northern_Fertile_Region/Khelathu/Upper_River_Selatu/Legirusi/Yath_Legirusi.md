@@ -7,7 +7,6 @@ description: "A stone-carving town of Legirusi Selat on the river bank, where th
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [legirusiselt]
   population: {actual: 5800}

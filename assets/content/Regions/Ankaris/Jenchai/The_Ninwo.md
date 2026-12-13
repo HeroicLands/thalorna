@@ -8,7 +8,6 @@ tags: [jenchai, shrine, faith]
 data:
   culture: jenchaiclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

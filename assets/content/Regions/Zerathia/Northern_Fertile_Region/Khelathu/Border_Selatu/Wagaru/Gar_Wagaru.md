@@ -7,7 +7,6 @@ description: "A caravan station in Wagaru Selat where the gold road meets the tr
 tags: [town, market]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [wagaruselat]
   population: {actual: 3600}

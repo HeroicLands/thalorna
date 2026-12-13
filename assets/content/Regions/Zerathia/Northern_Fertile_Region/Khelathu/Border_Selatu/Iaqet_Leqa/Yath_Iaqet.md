@@ -7,7 +7,6 @@ description: "A quarry-and-turquoise town in the hills of Iaqet-Leqa Selat, nort
 tags: [town, mining]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [iaqetleqaslt]
   population: {actual: 2700}

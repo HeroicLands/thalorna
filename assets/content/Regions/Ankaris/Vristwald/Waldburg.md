@@ -6,7 +6,6 @@ subType: settlement
 description: "Forest Stronghold"
 tags: [stronghold, forest]
 data:
-  demonym: null
   lore: [dovettm]
   parents: [vrystwldrvrs]
   population: {actual: 800}

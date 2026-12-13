@@ -6,7 +6,6 @@ subType: settlement
 description: "The lake town at the foot of the Sórvanda mountains—the market where the high country comes down to trade, and the last comfortable place before the passes."
 tags: [town, lakeside, mountain]
 data:
-  demonym: null
   lore: []
   parents: [sorvanda]
   population: {actual: 2100}

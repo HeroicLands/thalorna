@@ -6,7 +6,6 @@ subType: settlement
 description: "Quarry village at the rock face above Upper Suvargeri, which cut the stone of all three great temples."
 tags: [village, mountain, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 480}

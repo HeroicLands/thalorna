@@ -11,7 +11,6 @@ tags: [organization, crime, underworld, vedyara]
 data:
   culture: vedyariclt
   templatePriority: null
-  demonym: null
   epithet: The Shrena of Taking
   symbol: An open palm, upturned, with a knotted cord laid across it.
   governance:

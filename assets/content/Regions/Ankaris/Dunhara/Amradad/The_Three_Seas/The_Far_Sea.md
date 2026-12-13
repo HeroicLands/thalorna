@@ -6,7 +6,6 @@ subType: feature
 description: "The eastern of the two inland seas on Amradad's northern border, at the corner where Amradad, Bizaria and the Khazrin meet: salt, shallow and about eighty miles across, with the fort town of Morvadez where the Khazrin road leaves the Kingdom, the reed town of Lemazakhend and the salt town of Rezhakhend on its shores."
 tags: [feature, lake]
 data:
-  demonym: null
   lore: []
   parents: [threeseas, byzariargn]
   culture: dunhariclt

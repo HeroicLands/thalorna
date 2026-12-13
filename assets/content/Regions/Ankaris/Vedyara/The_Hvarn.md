@@ -8,7 +8,6 @@ tags: []
 data:
   culture: hvarnclt
   templatePriority: null
-  demonym: Hvarn
   epithet: null
   symbol: null
   governance:

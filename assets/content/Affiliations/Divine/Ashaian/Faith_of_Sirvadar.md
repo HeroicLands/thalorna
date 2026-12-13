@@ -8,7 +8,6 @@ tags: [religion, travel, commerce]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Wandering Guide
   symbol: A star chart etched on a golden disc, surrounded by a caravan route
   governance:

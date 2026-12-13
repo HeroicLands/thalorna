@@ -6,7 +6,6 @@ subType: site
 description: "A clearing in the old forest beyond Blackthorn Ridge, closed in by oaks grown trunk to trunk into a living wall, which the Garskald tellings set apart and the clan's hunting company is about to cross toward."
 tags: [ruin, inland]
 data:
-  demonym: null
   lore: [varokhiclt]
   parents: [vrystwald]
   population: {actual: 0}

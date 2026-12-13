@@ -6,7 +6,6 @@ subType: feature
 description: "The terraced climb up the southern Ring of Kalihara, a road of cut steps from the valley behind the port of Vasuran to the crest above the Bowl, held by the lineage Avothani."
 tags: [pass, mountain, inland]
 data:
-  demonym: null
   lore: []
   routes:
     - {to: vashuran, bearing: E, mode: land, days: 3, terrain: [mountains]}

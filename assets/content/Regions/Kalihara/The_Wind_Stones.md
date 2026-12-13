@@ -6,7 +6,6 @@ subType: structure
 description: "The twelve inherited works along the crest of Kalihara's Ring, on which the storms from the sea break and come down on the Bowl as rain; three have gone white and the custodians say two work badly."
 tags: [ithari-work, mountain, inland]
 data:
-  demonym: null
   lore: []
   parents: [klhrring]
   population: {actual: null}

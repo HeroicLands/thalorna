@@ -7,7 +7,6 @@ description: "The South House: the great house at the mouth of a desert wash whe
 tags: [town]
 data:
   culture: teyumiclt
-  demonym: null
   lore: [teyumiclt]
   parents: [teyumirgn]
   population: {actual: 1000}

@@ -7,7 +7,6 @@ description: "The copper-door—the road up the Silver Gorges to the Khazrin's e
 tags: [pass, caravan, inland]
 data:
   culture: hvarnclt
-  demonym: null
   lore: []
   parents: [graznmntns, estrnreach]
   population: {actual: null}

@@ -8,7 +8,6 @@ tags: [varnuka, deity, storms]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: Lord of Thunder
   symbol: A drum encircled by lightning bolts
   governance:

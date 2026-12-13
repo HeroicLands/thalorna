@@ -6,7 +6,7 @@ subType: polity
 description: "Naval stronghold of the Confederation of Taruzelian States on the narrows between the Taruzelian islands—fortress-city whose admirals command the confederation's most powerful warships."
 data:
   templatePriority: null
-  demonym: Taruzelian
+  english: {demonym: "Taruzelian", reading: "tar-oo-ZEL-ee-un"}
   epithet: null
   symbol: null
   governance:

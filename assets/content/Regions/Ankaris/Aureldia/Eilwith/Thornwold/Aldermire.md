@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "The bog and alder woods of the northern Thornwold above Lake Eilìssa's south-western shore, near its south-eastern tip, whose Grukar nest on the bog islands raids Aldorath's shore manors and the Highlands' horse-grazing alike."
 tags: [lair, forest, lake, frontier]
-data:
-  demonym: null
-  lore: [grukarfolk]
-  parents: [thornwold]
-  population: {actual: null}
-  packFolder: eilwith
+data: {lore: [grukarfolk], parents: [thornwold], population: {actual: null}, packFolder: eilwith}
 ---
 
 ## Overview {#overview}

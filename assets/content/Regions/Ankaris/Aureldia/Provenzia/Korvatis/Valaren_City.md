@@ -7,7 +7,6 @@ subType: settlement
 description: "The great southern port of Provénzia on the warm Vilérian shore—the kingdom as foreigners picture it, rich and polished and wholly dependent on the sea, which is why a blockade is the only weapon that has ever frightened it."
 tags: [city, port, coastal]
 data:
-  demonym: null
   lore: []
   parents: [korvathis]
   routes:

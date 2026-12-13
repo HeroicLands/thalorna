@@ -9,7 +9,6 @@ data:
   banner: faithbnr
   icon: hrimthur
   templatePriority: null
-  demonym: null
   epithet: The Rime-Giant
   symbol: Rime-scored bone and a chip of gray stone
   governance:

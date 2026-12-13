@@ -7,7 +7,6 @@ description: "The Sengala paramount's great cattle-fold at the forest margin, a 
 tags: [village, seat]
 data:
   culture: nyalubaclt
-  demonym: null
   lore: []
   parents: [sthrnsvnhs]
   population: {actual: 800}

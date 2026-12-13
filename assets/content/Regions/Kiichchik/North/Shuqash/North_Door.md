@@ -7,7 +7,6 @@ description: "The North Door: the northernmost town of the Bead Coast, behind th
 tags: [town]
 data:
   culture: shuqashclt
-  demonym: null
   lore: [shuqashclt]
   parents: [shuqhalaqrgn]
   population: {actual: 1200}

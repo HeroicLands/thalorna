@@ -6,7 +6,6 @@ subType: settlement
 description: "The garrison town on the southern frontier of Okharis, where the temple of war keeps the Warden of the Flame, the Ashborn and the Warden's Brand."
 tags: [garrison, town, fortified]
 data:
-  demonym: null
   lore: []
   culture: okharinclt
   parents: [okharisrgn]

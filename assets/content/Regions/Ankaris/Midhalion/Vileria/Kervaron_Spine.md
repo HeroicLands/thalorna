@@ -6,7 +6,6 @@ subType: feature
 description: "The arc of high mountains on the Vilérian Empire's western frontier, listed by the Senate as imperial territory and held by the Áelendan clans as the sacred country of the First Gods; its dozen passes are crossed by paying the clans a passage-gift."
 tags: [mountain, frontier]
 data:
-  demonym: null
   lore: [twelfthloss]
   parents: [vylariargn]
   population: {actual: null}

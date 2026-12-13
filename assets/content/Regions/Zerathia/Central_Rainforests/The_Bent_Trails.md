@@ -6,7 +6,6 @@ subType: site
 description: "A tract of the deep forest between the great rivers that every Canopy Forager trail bends around, where the wind smells of rain in the dry season, and where a hungry band means to go in."
 tags: [rainforest, strange]
 data:
-  demonym: null
   lore: []
   government: nclvslmrst
   parents: [cntrlrnfrsts]

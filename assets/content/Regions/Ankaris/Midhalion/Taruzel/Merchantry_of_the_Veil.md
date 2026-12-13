@@ -7,7 +7,6 @@ description: "Enigmatic luxury trade guild dealing in secrets and restricted goo
 data:
   culture: taruzelianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

@@ -6,7 +6,6 @@ subType: settlement
 description: "The castle town of House Zenjai on the lower slope of Zenjai—a granary, a hall and a stable-yard, seat of the northern lord Zenjai Tsuiwo."
 tags: [town, castle, highland]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [zenjai]
   population: {actual: 2800}

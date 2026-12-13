@@ -6,7 +6,6 @@ subType: site
 description: "The northernmost Khazari hold of Tantsou, in the cliffs behind the ancient sigil-carved stretch of the Palewall, where the north-western mountain line meets the wall above the Black Wilds."
 tags: [mountain, frontier]
 data:
-  demonym: null
   lore: [flkkhazar]
   parents: [tantsouregin]
   population: {actual: 1200}

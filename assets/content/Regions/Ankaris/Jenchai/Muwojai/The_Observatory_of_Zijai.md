@@ -7,7 +7,6 @@ description: "The omen-readers' instruments on the open rock of Zijai's summit, 
 tags: [observatory, summit, omens, court]
 data:
   culture: jenchaiclt
-  demonym: null
   lore: [humanflk]
   parents: [zijai]
   population: {actual: 0}

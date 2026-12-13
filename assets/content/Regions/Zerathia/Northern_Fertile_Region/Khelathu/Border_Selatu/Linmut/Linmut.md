@@ -7,7 +7,6 @@ description: "Selat capital of Linmut."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [linmutselat]
   population: {actual: 4500}

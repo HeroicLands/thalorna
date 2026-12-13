@@ -8,7 +8,6 @@ tags: [organization, scholarly, guild, arcane, elavendre]
 data:
   culture: elavendriclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

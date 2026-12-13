@@ -6,7 +6,6 @@ subType: settlement
 description: "Cattle village on the upper Bharava, which keeps the draft oxen the terraces and the smelters both depend on."
 tags: [village, mountain, river]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 390}

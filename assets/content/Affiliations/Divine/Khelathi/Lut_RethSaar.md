@@ -9,7 +9,6 @@ data:
   culture: khelathiclt
   icon: rethsaar
   templatePriority: null
-  demonym: ""
   epithet: null
   symbol: null
   governance:

@@ -9,7 +9,6 @@ data:
   culture: kiichchikclt
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Severers
   symbol: A cord cut cleanly through, its two ends held apart by two hands
   governance:

@@ -6,7 +6,6 @@ subType: site
 description: "The oldest and highest tell of Galezkara, crowned by the Temple of Saq'aru, craft-god and patron of the capital, and by the walled mansions of the priestly-noble houses"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [galezkara]
   population: {actual: null}

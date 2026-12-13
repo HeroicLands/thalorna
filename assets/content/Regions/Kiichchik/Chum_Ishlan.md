@@ -8,7 +8,6 @@ tags: [itzani, religion]
 data:
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Speaking Road
   symbol: A knotted cord tied across a white road-stone
   governance:

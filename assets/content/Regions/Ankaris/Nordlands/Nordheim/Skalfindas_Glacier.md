@@ -5,7 +5,7 @@ type: place
 subType: feature
 description: "A glacier at the head of a high valley in the country behind Nordheim's fjord coast, where the young ice dragon Skalfinda keeps her lair in the ice caves."
 tags: [feature, glacier, lair]
-data: {demonym: null, lore: [], parents: [nordheim], population: {actual: 0}, packFolder: nordheim}
+data: {lore: [], parents: [nordheim], population: {actual: 0}, packFolder: nordheim}
 ---
 
 ## Overview {#overview}

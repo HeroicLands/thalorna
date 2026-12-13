@@ -7,7 +7,7 @@ description: "An independent hereditary kingdom of three temple-cities and the v
 tags: []
 data:
   templatePriority: null
-  demonym: Okharik
+  english: {demonym: "Okharyn", reading: "oh-KAR-in", plural: "Okharyn"}
   epithet: null
   symbol: null
   governance:

@@ -6,7 +6,6 @@ subType: settlement
 description: "Village of the Khamunda tribe, one of the settled communities of Okharis."
 tags: [village]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 400}

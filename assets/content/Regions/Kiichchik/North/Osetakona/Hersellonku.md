@@ -6,7 +6,6 @@ subType: settlement
 description: "The northern conclave of the Senali in Kì'ìch'chik, in a deep wood of old pine beyond the Pine People's last village, where the Grove's canoe makers do not cut."
 tags: [hamlet, woodland]
 data:
-  demonym: null
   lore: [flksenali]
   parents: [tsitarargn]
   population: {actual: 90, apparent: null}

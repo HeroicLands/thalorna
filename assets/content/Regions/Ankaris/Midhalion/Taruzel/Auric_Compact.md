@@ -7,7 +7,6 @@ description: "Taruzelian banking cartel wielding financial leverage to dominate 
 data:
   culture: taruzelianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

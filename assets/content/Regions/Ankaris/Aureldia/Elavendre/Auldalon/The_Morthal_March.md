@@ -6,7 +6,6 @@ subType: region
 description: "The strip of shore and wooded hill east of Durmelen where Lísere gives way to the hills of Áuldalon, and the one land road round the head of Lísere Bay into Vristwald, held for the crown by the Morthal Watch."
 tags: [region, frontier, march]
 data:
-  demonym: null
   lore: []
   parents: [auldalon]
   population: {actual: 6000}

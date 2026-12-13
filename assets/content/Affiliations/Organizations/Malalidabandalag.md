@@ -14,7 +14,6 @@ tags: []
 data:
   culture: nordheimnclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

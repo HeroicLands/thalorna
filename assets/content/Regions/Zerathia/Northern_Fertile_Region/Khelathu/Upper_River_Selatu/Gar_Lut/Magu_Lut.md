@@ -7,7 +7,6 @@ description: "A herb-garden town in Gar-Lut Selat, a short walk from the healing
 tags: [town, market]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [garlutselat]
   population: {actual: 3900}

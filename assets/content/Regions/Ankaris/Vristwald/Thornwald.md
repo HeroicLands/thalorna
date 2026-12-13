@@ -5,7 +5,6 @@ type: place
 subType: region
 description: The eastern Vristwald forest that meets Velanthia.
 data:
-  demonym: null
   lore: [varokhiclt]
   parents: [vrystwald]
   population: {actual: null}

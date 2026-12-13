@@ -7,7 +7,6 @@ description: "The reed-flat below Khelaga where the chariot corps broke against 
 tags: [battlefield, haunted, river]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [khelaga]
   population: {actual: null}

@@ -6,7 +6,6 @@ subType: region
 description: "Provénzia's northern quarter—the Élavendren borderland, the Áelendan mountains that no crown truly holds, and the sea-frontier through which the Nordheim raids came."
 tags: [region, border, mountain]
 data:
-  demonym: null
   lore: []
   parents: [provenzrgn]
   population: {actual: 750000}

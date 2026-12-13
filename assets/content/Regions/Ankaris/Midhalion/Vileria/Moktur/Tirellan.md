@@ -6,7 +6,6 @@ subType: settlement
 description: "The provincial capital of Moktur: a walled gray city at the head of a farming valley below the mountains, where the military therkos holds court in the keep the city grew around, pays his own auxiliaries, and keeps the posting-road that every letter to the capital travels."
 tags: [city, provincial, capital]
 data:
-  demonym: null
   lore: []
   parents: [moktur]
   population: {actual: 15000}

@@ -7,7 +7,6 @@ description: "The council of Provénzia's greater nobility at Jalnasdal, whose c
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

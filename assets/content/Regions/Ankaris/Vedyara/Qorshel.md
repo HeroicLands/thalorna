@@ -6,7 +6,6 @@ subType: site
 description: "A hanging valley above the tree line on the Vedyari face of the Grazian range, greener than its height allows, where an Osket lineage summers its yaks around a ring of junipers that charcoal-burners from the Silver Gorges have begun to cut."
 tags: [ruin, mountain, inland]
 data:
-  demonym: null
   lore: []
   parents: [graznmntns]
   population: {actual: 0}

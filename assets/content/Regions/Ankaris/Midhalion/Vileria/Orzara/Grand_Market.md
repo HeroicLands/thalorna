@@ -6,7 +6,6 @@ subType: site
 description: "The commercial heart of Orzara, on the central flats around the Grand Market Circle: the largest licensed market in the Empire, the chandlers who retail what the city does not make, the counting-houses of the Danvar and the Council Hall of the Tevran Maldor."
 tags: [district, orzara, vylaria]
 data:
-  demonym: null
   lore: []
   parents: [orzara]
   population: {actual: 45000}

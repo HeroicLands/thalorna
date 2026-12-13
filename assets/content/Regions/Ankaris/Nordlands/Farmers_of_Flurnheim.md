@@ -7,7 +7,6 @@ description: "The farmers of Flurnheim, whose harvest feasts keep the verses of 
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

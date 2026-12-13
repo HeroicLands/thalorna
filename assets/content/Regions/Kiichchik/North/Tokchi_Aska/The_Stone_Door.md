@@ -6,7 +6,6 @@ subType: site
 description: "A cave in a limestone outcrop of the Old Ranges, shut by a door of fitted stone that still swings, above a salt lick where a hill town's hunters take their deer."
 tags: [ruin, forest, hill]
 data:
-  demonym: null
   lore: []
   parents: [poktaskorgn]
   population: {actual: 0}

@@ -6,7 +6,6 @@ subType: site
 description: "The artisan quarter of Galezkara: coppersmiths, potters, faience-makers, weavers and woodworkers, loud and smoky and kept downstream and downwind of the rest"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [galezkara]
   population: {actual: null}

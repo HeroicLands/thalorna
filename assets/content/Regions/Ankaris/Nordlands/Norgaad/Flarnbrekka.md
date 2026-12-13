@@ -6,7 +6,6 @@ subType: settlement
 description: "Mountain Settlement"
 tags: [settlement, mountain]
 data:
-  demonym: null
   lore: []
   parents: [norgaad]
   population: {actual: 250}

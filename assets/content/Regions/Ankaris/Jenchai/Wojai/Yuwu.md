@@ -6,7 +6,6 @@ subType: settlement
 description: "The trading castle town of House Wojai on the bay of Yujai—quays, a customs hall and the counting-houses of the merchant lineages, seat of the independent lord Wojai Doja."
 tags: [town, port, castle, trading]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [yujai]
   population: {actual: 9000}

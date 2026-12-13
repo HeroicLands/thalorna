@@ -7,7 +7,6 @@ description: "The Khazari hold in the eastern heights of the Aiòrnfells and the
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

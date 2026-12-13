@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: lusinia
   templatePriority: null
-  demonym: null
   epithet: The World-Weaver
   symbol: A spinning wheel encircled by vines
   governance:

@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "A stair cut up a white cliff in the highland spurs above the northern edge of the rainforest, its lower flights fallen, climbing to a square door that a Khelathi factor takes for the mouth of a mine."
 tags: [ruin, mountain]
-data:
-  demonym: null
-  lore: []
-  parents: [cntrlrnfrsts]
-  population: {actual: 0}
-  packFolder: centralrainforests
+data: {lore: [], parents: [cntrlrnfrsts], population: {actual: 0}, packFolder: centralrainforests}
 ---
 
 ## Overview {#overview}

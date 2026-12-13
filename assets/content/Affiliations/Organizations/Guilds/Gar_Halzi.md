@@ -9,7 +9,6 @@ data:
   culture: khelathiclt
   packFolder: regkhaff
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

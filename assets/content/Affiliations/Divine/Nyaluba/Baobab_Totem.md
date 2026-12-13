@@ -8,7 +8,6 @@ tags: [nyaluba, religion, totemic]
 data:
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A baobab in full leaf above a seated circle
   governance:

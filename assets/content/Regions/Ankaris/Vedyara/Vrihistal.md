@@ -6,7 +6,6 @@ subType: settlement
 description: "The largest of the rice villages, set back a mile from the water as the farming villages of the Mahanodi are."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 830}

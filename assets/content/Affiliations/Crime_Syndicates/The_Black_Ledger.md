@@ -8,7 +8,6 @@ tags: [organization, underworld, byzaria, cartography, rumor]
 data:
   culture: byzarianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

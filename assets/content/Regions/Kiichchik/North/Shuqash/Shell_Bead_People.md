@@ -9,7 +9,6 @@ data:
   culture: shuqashclt
   icon: null
   templatePriority: null
-  demonym: Shuqash
   epithet: null
   symbol: a strand of white shell beads
   governance:

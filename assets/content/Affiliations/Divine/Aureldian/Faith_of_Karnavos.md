@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: karnavos
   templatePriority: null
-  demonym: null
   epithet: The Wild Beast
   symbol: Antlers framing a swirling spiral
   governance:

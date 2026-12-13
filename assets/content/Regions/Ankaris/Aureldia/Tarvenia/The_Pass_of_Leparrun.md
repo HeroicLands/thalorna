@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "The saddle over the Toravar's northern arm above the Eskárathi village of Leparrun, where a guide calls each traveler's name at the stone before the crossing, the rock walls give the names back, and nobody whose name does not come back is taken over."
 tags: [mountain, pass, sacred]
-data:
-  demonym: null
-  lore: []
-  parents: [eskarath]
-  population: {actual: null}
-  packFolder: tarvenia
+data: {lore: [], parents: [eskarath], population: {actual: null}, packFolder: tarvenia}
 ---
 
 ## Overview {#overview}

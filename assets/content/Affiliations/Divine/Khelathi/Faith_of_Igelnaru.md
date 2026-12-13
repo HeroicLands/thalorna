@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: igelnaru
   templatePriority: null
-  demonym: null
   epithet: The River-God
   symbol: null
   governance:

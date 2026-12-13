@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: uznera
   templatePriority: null
-  demonym: null
   epithet: Mother of New Beginnings
   symbol: Blooming lotus intertwined with a serpent
   governance:

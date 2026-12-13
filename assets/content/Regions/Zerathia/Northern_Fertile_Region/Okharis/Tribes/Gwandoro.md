@@ -6,7 +6,6 @@ subType: settlement
 description: "Gwandoro is the cattle-market town of Okharis, on the open plain near Tálumeng Village, and the largest of the market towns."
 tags: [town, market]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 6000}

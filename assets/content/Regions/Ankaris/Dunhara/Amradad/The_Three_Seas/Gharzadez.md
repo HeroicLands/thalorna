@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled fort town of about 4,000 on the eastern shore of the Mirror Sea, where the March Road comes out of the Dunhara Desert into the Kingdom, living on the road's tolls and fed by Vedyaran grain and the dates of Delmavad."
 tags: [town, caravan]
 data:
-  demonym: null
   lore: []
   parents: [threeseas]
   population: {actual: 4000}

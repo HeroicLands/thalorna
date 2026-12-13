@@ -6,7 +6,6 @@ subType: polity
 description: "The council of the trade guilds of Elissara, which governs the city under the Orzas's charter as a free city outside the provinces, with no governor, legion or tax-farmer inside its walls."
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

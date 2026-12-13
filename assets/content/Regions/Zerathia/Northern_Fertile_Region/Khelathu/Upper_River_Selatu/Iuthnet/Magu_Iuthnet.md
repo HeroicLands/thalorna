@@ -7,7 +7,6 @@ description: "A birth-shrine town in Iuthnet Selat, in a garden ring around a sh
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [iuthnetselat]
   population: {actual: 8000}

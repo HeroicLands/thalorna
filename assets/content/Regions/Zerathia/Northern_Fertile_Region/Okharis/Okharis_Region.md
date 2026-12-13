@@ -6,7 +6,7 @@ subType: region
 description: The western end of Zerathia's northern shore—a long north coast on the Vilérian Sea, hot rain-fed forest, river valleys and grassland, drying eastward to semi-arid savanna at the Bethua border, held by the three temple-cities of Okharis and the village tribes that owe them fealty.
 tags: [region]
 data:
-  demonym: Okharik
+  english: {demonym: "Okharyn", reading: "oh-KAR-in", plural: "Okharyn"}
   lore: [humanflk]
   parents: [nrthrnfrtlrgn, xerathia]
   borders:

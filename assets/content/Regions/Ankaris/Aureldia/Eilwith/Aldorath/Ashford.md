@@ -6,7 +6,6 @@ subType: settlement
 description: "Aldorath's chief river crossing and drove-market—where the kingdom's wool and cattle are gathered before going down to the coast."
 tags: [town, river, inland]
 data:
-  demonym: null
   lore: []
   parents: [aldorvale]
   population: {actual: 2200}

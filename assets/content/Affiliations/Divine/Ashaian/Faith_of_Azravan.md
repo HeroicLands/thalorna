@@ -10,7 +10,6 @@ tags: [religion, azravan, death]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: Lord of the Final Horizon
   symbol: A black sun with a golden edge
   governance:

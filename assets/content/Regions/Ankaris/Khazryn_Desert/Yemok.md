@@ -6,7 +6,6 @@ subType: site
 description: "The deep well at the western edge of the Central Sands where the riders of the Western Margin hand a caravan to the riders of the sands, and the last good water before the Long Dry."
 tags: [site]
 data:
-  demonym: null
   lore: []
   parents: [wlqtrrgn]
   routes:

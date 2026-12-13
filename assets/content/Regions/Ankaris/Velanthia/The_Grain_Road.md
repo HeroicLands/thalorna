@@ -6,7 +6,6 @@ subType: route
 description: "The wagon road of the Velanthian lowlands, from the granaries of Zhitavesh south across the black-earth fields and over the river at the Ferry Granary to Tveskavesh at the foot of the southern range, where the wagons change teams for the passes."
 tags: [road, velanthia]
 data:
-  demonym: null
   lore: []
   parents: [velanthrgn]
   routes:

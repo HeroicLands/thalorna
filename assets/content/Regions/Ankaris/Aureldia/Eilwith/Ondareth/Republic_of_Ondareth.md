@@ -6,7 +6,7 @@ subType: polity
 description: "Senatorial republic of Eilwìth's west and south-west, from the fog coast to the edge of the Central Highlands—pragmatic and martial polity that fields the island's most disciplined military force under civic governance."
 data:
   templatePriority: null
-  demonym: Ondarethan
+  english: {demonym: "Ondarethan", reading: ""}
   epithet: null
   symbol: null
   governance:

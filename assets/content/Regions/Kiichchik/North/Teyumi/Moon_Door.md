@@ -7,7 +7,6 @@ description: "The Moon Door: a small great house on a high ridge of the Cave Mes
 tags: [village]
 data:
   culture: teyumiclt
-  demonym: null
   lore: [teyumiclt]
   parents: [wahaulahuvorgn]
   population: {actual: 300}

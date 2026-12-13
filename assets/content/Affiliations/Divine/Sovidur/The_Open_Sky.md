@@ -10,7 +10,6 @@ tags: [religion, khazryn, shamanic]
 data:
   culture: sowidesclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

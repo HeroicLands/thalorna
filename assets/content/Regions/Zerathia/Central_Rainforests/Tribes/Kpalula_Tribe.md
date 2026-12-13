@@ -8,7 +8,6 @@ tags: [tribe, court, leopard-court]
 data:
   templatePriority: null
   culture: bikoclt
-  demonym: null
   epithet: null
   symbol: null
   governance:

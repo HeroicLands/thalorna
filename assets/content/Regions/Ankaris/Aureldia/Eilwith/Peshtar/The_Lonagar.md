@@ -8,7 +8,6 @@ tags: [tribe]
 data:
   culture: lonagarclt
   templatePriority: null
-  demonym: Lonagar
   epithet: null
   symbol: null
   governance:

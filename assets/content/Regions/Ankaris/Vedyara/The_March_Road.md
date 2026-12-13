@@ -6,7 +6,6 @@ subType: feature
 description: "The road round the western end of the Grazian wall—the one way into Vedyara that crosses no pass, and the one a steppe host came down."
 tags: [frontier, caravan, inland]
 data:
-  demonym: null
   lore: []
   parents: [bhumipalland]
   routes: [{to: dunhardsrtrgn, bearing: NW, mode: land, days: 30, terrain: [road, desert]}]

@@ -7,7 +7,6 @@ description: "The irrigated wheat outside Iqeru where the war between Lenen-Nezu
 tags: [battlefield, wheat]
 data:
   culture: khelathiclt
-  demonym: null
   lore: []
   parents: [iqeru]
   population: {actual: 0}

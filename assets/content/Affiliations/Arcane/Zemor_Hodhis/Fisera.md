@@ -7,7 +7,6 @@ tags: [zemor-hodhis]
 data:
   icon: fisera
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

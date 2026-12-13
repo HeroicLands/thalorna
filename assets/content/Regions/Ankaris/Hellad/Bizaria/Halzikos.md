@@ -6,7 +6,6 @@ subType: settlement
 description: "A caravan stop of about 3,000 on the northern shore of the Bitter Sea in the arid hinterland, held by Karvashion, that works salt and fish and waters the caravans bound for Amradad."
 tags: [town, caravan]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 3000}

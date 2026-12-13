@@ -9,7 +9,6 @@ data:
   culture: vylarianclt
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

@@ -6,7 +6,6 @@ subType: settlement
 description: "The garrison town of Alessa, grown against the walls of a legion's camp built for more soldiers than it holds; it keeps the camp's hours, takes the province's recruits at fifteen and settles its veterans at thirty-five."
 tags: [garrison, town]
 data:
-  demonym: null
   lore: []
   parents: [alyssa]
   population: {actual: 9000}

@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled gold-mining town of about 2,400 on a high shelf of the Helionite mountains, held by Ghenthos, small in output and heavy with guards, living on grain carried up from the southern lowlands."
 tags: [town, mining]
 data:
-  demonym: null
   lore: []
   parents: [khaddaria]
   population: {actual: 2400}

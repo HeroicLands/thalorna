@@ -8,7 +8,6 @@ tags: []
 data:
   culture: tarvenanclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: an oath stone
   governance:

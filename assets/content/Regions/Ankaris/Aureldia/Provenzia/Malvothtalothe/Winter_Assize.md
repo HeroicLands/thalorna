@@ -7,7 +7,6 @@ description: "The court of Provénzia's eastern march, which sits at Durvalis fr
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

@@ -7,7 +7,6 @@ description: "The highland plateau of volcanic peaks, terraced valleys and pyram
 tags: [region]
 data:
   culture: kiichchikclt
-  demonym: null
   lore: [kiichchikclt]
   parents: [centralkiichchik]
   population: {actual: null}

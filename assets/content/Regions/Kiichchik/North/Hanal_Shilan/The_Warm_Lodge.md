@@ -6,7 +6,6 @@ subType: site
 description: "A low gray dome on the riverbank below Ha'nal Shi'lan, open on its south side in a smooth oval, warm and faintly lit within through the winter, where the Market Council holds its winter sittings."
 tags: [site, strange, council]
 data:
-  demonym: null
   lore: []
   parents: [hanalxilan2]
   population: {actual: 0}

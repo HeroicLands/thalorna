@@ -6,7 +6,6 @@ subType: settlement
 description: "A grain-village of the Anlagh-Zetun basin, rendering its measure to the granaries and living by what the flood leaves behind"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [anlaghztnslt]
   population: {actual: 810}

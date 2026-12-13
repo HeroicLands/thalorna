@@ -9,7 +9,6 @@ data:
   culture: khelathiclt
   icon: qearet
   templatePriority: null
-  demonym: ""
   epithet: null
   symbol: null
   governance:

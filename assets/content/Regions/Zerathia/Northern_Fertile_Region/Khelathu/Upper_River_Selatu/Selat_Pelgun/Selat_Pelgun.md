@@ -7,7 +7,6 @@ description: "Caravan-head for the eastern desert roads; harvest-festivals and v
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 460000}

@@ -6,7 +6,6 @@ subType: settlement
 description: "Fishing Village"
 tags: [village, fishing]
 data:
-  demonym: null
   lore: []
   parents: [nordheim]
   population: {actual: 200}

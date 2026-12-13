@@ -6,7 +6,6 @@ subType: settlement
 description: "A timber-and-charcoal market town on the forest edge of Okharis, a day from Dóngaru Village."
 tags: [town, market]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 2800}

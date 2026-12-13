@@ -8,7 +8,6 @@ tags: []
 data:
   culture: osketclt
   templatePriority: null
-  demonym: Osket
   epithet: null
   symbol: null
   governance:

@@ -6,7 +6,6 @@ subType: settlement
 description: "Town"
 tags: [village]
 data:
-  demonym: null
   lore: []
   parents: [malagna]
   population: {actual: 600}

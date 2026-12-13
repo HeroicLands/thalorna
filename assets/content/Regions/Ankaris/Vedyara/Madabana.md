@@ -6,7 +6,6 @@ subType: settlement
 description: "Orchard village on the sheltered southern slope, which grows the temperate fruit the lowland plain will not take."
 tags: [village, mountain, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 560}

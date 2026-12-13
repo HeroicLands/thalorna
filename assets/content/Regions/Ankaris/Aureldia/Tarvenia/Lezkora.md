@@ -6,7 +6,6 @@ subType: settlement
 description: "The fortress-city on a cliff-walled plateau in Asturath's central mountains, seat of the kings of Asturath and of Tarvénia's elected High King, reached by one road and one gate."
 tags: [city, mountain]
 data:
-  demonym: null
   lore: []
   parents: [asturath]
   population: {actual: 8000}

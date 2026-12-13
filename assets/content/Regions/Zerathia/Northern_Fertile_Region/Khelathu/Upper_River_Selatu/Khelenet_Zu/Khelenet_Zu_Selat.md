@@ -7,7 +7,6 @@ description: "Old assize-courts; a selat famous for its lawyer-priests and land-
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 420000}

@@ -6,7 +6,6 @@ subType: feature
 description: "The black peak, third of the seven peaks of the Tellumi roll, a dark horn standing apart above Zargandur with cloud on its summit; the House of Zargandur roots its genealogy in it."
 tags: [mountain]
 data:
-  demonym: null
   lore: []
   parents: [graznmntns]
   population: {actual: null}

@@ -7,7 +7,6 @@ description: "A flax-and-waterfowl town in the floodbasin of Gadju-Mulu Selat, a
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [gadjumuluslt]
   population: {actual: 6500}

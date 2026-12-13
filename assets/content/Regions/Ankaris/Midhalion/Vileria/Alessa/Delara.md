@@ -6,7 +6,6 @@ subType: settlement
 description: "A market city of inns, drovers' yards and warehouses on one of the great roads into the capital, whose weekly market gathers the produce of the heartland's estates and weighs it on the city's own bronze measures before it goes on to Orzara."
 tags: [city, market]
 data:
-  demonym: null
   lore: []
   parents: [alyssa]
   population: {actual: 12000}

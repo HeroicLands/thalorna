@@ -7,7 +7,6 @@ description: "The vast general necropolis of Galezkara—the graded burial-field
 tags: [necropolis]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [galezkaraslt]
   population: {actual: 800}

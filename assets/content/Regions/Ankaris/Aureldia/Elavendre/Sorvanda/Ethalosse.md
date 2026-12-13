@@ -6,7 +6,6 @@ subType: settlement
 description: "The threshold enclave on the edge of the Áelendan tribal lands—small, deliberately placed, and the point through which the Senali deal with the rest of humanity by way of Áelendan intermediaries."
 tags: [hamlet, woodland, sacred]
 data:
-  demonym: null
   lore: [flksenali]
   parents: [alndntrblnds]
   population: {actual: 70}

@@ -7,7 +7,6 @@ description: "Stone-quarries and master masons; the temple-workshops that carve 
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 500000}

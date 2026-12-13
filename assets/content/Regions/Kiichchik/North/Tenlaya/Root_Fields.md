@@ -7,7 +7,7 @@ description: "The dry plateaus and basins beyond the western mountains, cut by d
 tags: [region]
 data:
   culture: tenlayaclt
-  demonym: Tenlaya
+  english: {demonym: "Grass People", reading: "GRASS PEE-pul", plural: "Grass People"}
   lore: [tenlayaclt]
   parents: [tenlayargn]
   population: {actual: 60000}

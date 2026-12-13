@@ -6,7 +6,6 @@ subType: site
 description: "The marsh at the foot of a Moktur valley where a Varokh host died to the last man in 440 AF with no Shaman to call them home: a thin dread that puts the terror of men with nowhere to go into anyone who lingers past dusk."
 tags: [vylaria, moktur, marsh, battlefield]
 data:
-  demonym: null
   lore: [bloodfield, blackmarshbtl]
   parents: [moktur]
   population: {actual: 0}

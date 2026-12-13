@@ -7,7 +7,6 @@ description: "A ring of dry stone beside the first fort of Khuqet-Miglet, wells 
 tags: [well, ruin, desert]
 data:
   culture: khelathiclt
-  demonym: null
   lore: []
   parents: [khuqetmiglet]
   population: {actual: 0}

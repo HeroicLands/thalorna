@@ -10,7 +10,6 @@ tags: [religion, storm-deity, warrior-deity]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Thunder Rider
   symbol: A spear wrapped in a spiral of clouds
   governance:

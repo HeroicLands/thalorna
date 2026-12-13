@@ -6,7 +6,6 @@ subType: settlement
 description: "The castle town of the county of Ravenshold in the Korvatis, seat of Melvare Elvanis, Count of Ravenshold, a rich town kept by the count's steward while the count lives at court."
 tags: [town, fortified, inland]
 data:
-  demonym: null
   lore: []
   parents: [ravenshold]
   population: {actual: 1600}

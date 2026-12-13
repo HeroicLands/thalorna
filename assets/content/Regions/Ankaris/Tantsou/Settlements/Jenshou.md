@@ -6,7 +6,6 @@ subType: settlement
 description: "Jenshou, a river town of the Mwonou Uplands where a great river breaks into nine channels across its own silt, with its lower town and district hall on a mound and its upper town and terraces behind the Tablet Bank; about 7,000 people."
 tags: [town, river]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [mwonouplnd]
   population: {actual: 7000}

@@ -6,7 +6,7 @@ subType: polity
 description: "Vast Nordmen kingdom of the far north, dominated by Asguardian worship and seafaring tradition—realm of harsh winters, fearless raiders, and deep-rooted clan honor."
 data:
   templatePriority: null
-  demonym: Nordheimn
+  english: {demonym: Nordman, reading: NORD-mun, plural: Nordmen}
   epithet: null
   symbol: null
   governance:

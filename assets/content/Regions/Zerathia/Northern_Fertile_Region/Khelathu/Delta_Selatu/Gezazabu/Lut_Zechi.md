@@ -7,7 +7,6 @@ description: "An estate-town of the salt-fish merchants in Gezazabu Selat, inlan
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [gezazabuselt]
   population: {actual: 8600}

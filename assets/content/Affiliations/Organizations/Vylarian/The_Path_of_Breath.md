@@ -8,7 +8,6 @@ tags: [organization, vylaria, fighting-order]
 data:
   culture: vylarianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

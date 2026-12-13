@@ -7,7 +7,7 @@ description: "The great granary of Au'Khelathu—the broad flood-silt wheatlands
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: Khelathi
+  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 800000}

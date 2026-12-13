@@ -6,7 +6,6 @@ subType: site
 description: "A relay house on the old road between Dùnmir and Seirasto, with pale lamps burning at dusk and a courteous host at its gate."
 tags: [haunted, ruin, road]
 data:
-  demonym: null
   lore: []
   parents: [thornwold]
   routes:

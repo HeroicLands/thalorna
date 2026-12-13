@@ -7,7 +7,6 @@ description: "A ferry-and-curing town in Gezazabu Selat, on the westernmost chan
 tags: [town, port]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [gezazabuselt]
   population: {actual: 9900}

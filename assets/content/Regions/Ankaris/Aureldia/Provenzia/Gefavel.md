@@ -6,7 +6,6 @@ subType: region
 description: "The lands of the Princess of Gefavel in the valleys of the Satvote, held by a cadet branch of House Lédravren that lost its grants and the great seal under Vélarik III and means to win both back."
 tags: [region, valley]
 data:
-  demonym: null
   lore: []
   parents: [sathvothe]
   population: {actual: 120000}

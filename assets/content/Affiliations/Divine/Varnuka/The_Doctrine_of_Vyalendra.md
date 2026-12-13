@@ -8,7 +8,6 @@ tags: [varnuka, faith, sect, monistic]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Doctrine of Vyalendra
   symbol: A single golden lotus inscribed within a ring of script
   governance:

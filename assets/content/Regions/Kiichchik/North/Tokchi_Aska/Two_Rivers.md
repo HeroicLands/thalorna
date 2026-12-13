@@ -7,7 +7,6 @@ description: "Two Rivers, the One Fire's northern gate, where the river from Ha'
 tags: [town]
 data:
   culture: tokchiliclt
-  demonym: null
   lore: [tokchiliclt]
   parents: [hokpargn]
   population: {actual: 6000}

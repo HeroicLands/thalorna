@@ -6,7 +6,6 @@ subType: settlement
 description: "A waystation town on the Marches road, a day south of Kolenara."
 tags: [town, market]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 3200}

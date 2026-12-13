@@ -6,7 +6,6 @@ subType: settlement
 description: "The Green Caravanserai, a river-valley town at the junction of the eastern and southern caravan roads, run by its caravansary masters."
 tags: [town, caravan]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 6000}

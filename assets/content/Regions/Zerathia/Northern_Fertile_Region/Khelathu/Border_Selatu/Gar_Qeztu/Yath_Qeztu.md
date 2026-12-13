@@ -7,7 +7,6 @@ description: "A canal-mound town in Gar-Qeztu Selat, a day downstream of Gar-Qez
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [garqeztuselt]
   population: {actual: 3200}

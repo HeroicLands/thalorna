@@ -6,7 +6,6 @@ subType: site
 description: "A cold cleft between two black alders deep in Olvalonke, the bog forest behind the Lísere shore, through which fell things come on the dark nights: an Araelwen whose door lets in demons, kept by a Warden watch far from the mountains."
 tags: [sacred, woodland, coastal, haunted]
 data:
-  demonym: null
   lore: []
   parents: [lisere]
   population: {actual: 0}

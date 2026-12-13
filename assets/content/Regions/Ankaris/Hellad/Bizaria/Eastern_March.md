@@ -6,7 +6,6 @@ subType: region
 description: The Bizarian League's eastern frontier district—the mountain passes beyond Argirteikhos and the steppe margin below them, held by the Lord Commander and the League's joint army against the tribes of the Khazrin steppe.
 tags: [region]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [byzariargn]
   routes:

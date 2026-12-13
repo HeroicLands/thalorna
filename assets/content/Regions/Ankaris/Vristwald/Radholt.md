@@ -6,7 +6,6 @@ subType: settlement
 description: "A Varokh village in Skathwald whose grove council sounds the alarm when anyone goes missing near the Grimak thicket."
 tags: [village, forest]
 data:
-  demonym: null
   lore: [crowttm]
   parents: [skathwald]
   population: {actual: 320}

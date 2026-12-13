@@ -7,7 +7,6 @@ description: "The western grazing margin; horse-pasture and the watch against ra
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 220000}

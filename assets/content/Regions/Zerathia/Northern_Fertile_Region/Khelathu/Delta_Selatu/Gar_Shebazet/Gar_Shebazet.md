@@ -7,7 +7,6 @@ description: "Selat capital of Gar-Shebazet."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [garshebztslt]
   population: {actual: 8900}

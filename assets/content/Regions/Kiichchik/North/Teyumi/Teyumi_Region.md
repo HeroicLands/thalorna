@@ -8,7 +8,7 @@ tags: [region]
 data:
   borders: [{to: chakultzklrgn, bearing: S}]
   culture: teyumiclt
-  demonym: Teyumi
+  english: {demonym: "Turquoise People", reading: "TUR-kwoyz PEE-pul", plural: "Turquoise People"}
   lore: [teyumiclt]
   parents: [northkiichchik]
   population: {actual: 150000}

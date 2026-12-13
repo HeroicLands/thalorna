@@ -6,7 +6,6 @@ subType: site
 description: "A city of the far north, named Nuuvakoldi in every tongue and held by the walking dead that soldiers on the Wall speak of."
 tags: [draft, site, undead]
 data:
-  demonym: null
   lore: [flksenali, flkkhazar]
   parents: [ankrscntnnt]
   population: {actual: null}

@@ -8,7 +8,6 @@ tags: [polity, Jenchai, domain, trading]
 data:
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

@@ -9,7 +9,6 @@ data:
   culture: shuqashclt
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: a paddle hung above a hearth
   governance:

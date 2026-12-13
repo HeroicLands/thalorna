@@ -6,7 +6,6 @@ subType: region
 description: "The western basins of Tantsou below the mountains and the passes toward the Khazrin, where the Celestial Road comes down into the empire and every caravan is documented, classified and taxed; the land of Doulwen Province."
 tags: [region, mountain, caravan]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [tantsouregin]
   population: {actual: 22000000} # computed from the people of the province the region carries

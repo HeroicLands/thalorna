@@ -9,7 +9,6 @@ data:
   banner: faithbnr
   icon: nahild
   templatePriority: null
-  demonym: null
   epithet: The Despiser of Life
   symbol: Obsidian shard and the Eye of the Void
   governance:

@@ -7,7 +7,7 @@ description: "The high, dry short-grass plain under the western mountains, cross
 tags: [region]
 data:
   culture: tenlayaclt
-  demonym: Tenlaya
+  english: {demonym: "Grass People", reading: "GRASS PEE-pul", plural: "Grass People"}
   lore: [tenlayaclt]
   parents: [tenlayargn]
   population: {actual: 90000}

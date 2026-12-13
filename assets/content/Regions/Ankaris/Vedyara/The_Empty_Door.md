@@ -7,7 +7,6 @@ description: "The standing wall on the col of the unblessed road, pierced by one
 tags: [strange, inland]
 data:
   culture: osketclt
-  demonym: null
   lore: []
   parents: [graznmntns, sthrnwall]
   population: {actual: null}

@@ -6,7 +6,6 @@ subType: settlement
 description: "The lake-shore town of Kalihara's Bowl, where the Elders of the lineages keep their inland houses and the island's record of Council decisions is kept."
 tags: [town, lakeside, inland]
 data:
-  demonym: null
   lore: []
   parents: [klhrestrrc]
   population: {actual: 18000}

@@ -7,7 +7,6 @@ description: "The Senali of Eilwìth, about four thousand in the hearths of Seir
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

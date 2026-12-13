@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: selmoros
   templatePriority: null
-  demonym: null
   epithet: The Silent Judge
   symbol: A black gate adorned with skeletal vines
   governance:

@@ -7,7 +7,6 @@ description: "The nine-seat council at the Compact-Hall of Hringstead, before wh
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

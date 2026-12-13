@@ -8,7 +8,6 @@ tags: [varnuka, deity, creation]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Shaper of Worlds
   symbol: A lotus with golden petals
   governance:

@@ -7,7 +7,6 @@ description: "The sea road between the outer quay of Sarmelis and the harbor of 
 tags: [coastal]
 data:
   culture: kalipsanclt
-  demonym: null
   lore: []
   parents: [calypsaisle, liserebay]
   routes:

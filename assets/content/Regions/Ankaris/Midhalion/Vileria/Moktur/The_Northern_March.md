@@ -6,7 +6,7 @@ subType: region
 description: "The debatable land between Moktur's tower line and the Vandstein passes: emptied valleys, cutting camps, half-Varokh steads, the burned camp where an eagle was taken and the Black Marsh, where the watch counts the forest's smoke at dusk and the forest counts the towers."
 tags: [vylaria, moktur, frontier]
 data:
-  demonym: Vilérian
+  english: {demonym: "Vylarian", reading: "vy-LAIR-ee-un"}
   lore: [humanflk]
   parents: [moktur]
   population: {actual: 30000}

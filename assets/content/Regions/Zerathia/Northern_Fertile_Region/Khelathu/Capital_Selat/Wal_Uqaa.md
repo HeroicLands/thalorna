@@ -6,7 +6,6 @@ subType: feature
 description: "The Sun's Road: the straight, solstice-aligned processional way that runs from the eastern edge of Galezkara across the sacred island to the necropolis, with the quarters of the city strung along it"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [galezkara]
   population: {actual: null}

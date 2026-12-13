@@ -6,7 +6,6 @@ subType: polity
 description: "The three-seat council that governs each Varokh village of the Vristwald: Shaman, War Chief and Other Chief, each seat with its own authority."
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

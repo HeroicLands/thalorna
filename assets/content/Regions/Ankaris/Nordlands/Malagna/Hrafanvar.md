@@ -7,7 +7,7 @@ description: "One of the two great clans of Malagna, under the crown at Gnarthbo
 tags: []
 data:
   templatePriority: null
-  demonym: Hrafanvar
+  english: {demonym: "Hrafanvar", reading: ""}
   epithet: null
   symbol: null
   governance:

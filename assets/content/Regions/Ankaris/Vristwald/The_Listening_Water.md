@@ -6,7 +6,6 @@ subType: site
 description: "A still pool behind the shore near Edrihaven that the Áelendan Wardens keep as a thin place and the village's Shaman keeps as the otter's water, and the shore path strangers now take runs past it."
 tags: [sacred]
 data:
-  demonym: null
   lore: [varokhiclt, aelendnppl]
   parents: [edriwald]
   population: {actual: 0}

@@ -6,7 +6,6 @@ subType: settlement
 description: "The one town of the mountain kingdom of Bharyastan—a palace, a horse-ground and a market week, on the shelf where the eight valleys meet."
 tags: [town, capital, mountain, market]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [vedyarargn]
   population: {actual: 3000}

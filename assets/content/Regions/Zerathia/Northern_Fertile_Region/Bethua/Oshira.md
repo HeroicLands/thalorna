@@ -6,7 +6,6 @@ subType: settlement
 description: "Oshira is a coastal town on Bethua's western shore and the ancestral seat of House Khalath-Mara, whose wine and olive oil sail north under the Fleet's convoys."
 tags: [town, port, market]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 7000}

@@ -6,7 +6,6 @@ subType: settlement
 description: "Weaving village of the Zhíkande tribe among the flax fields of a river of Okharis."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 450}

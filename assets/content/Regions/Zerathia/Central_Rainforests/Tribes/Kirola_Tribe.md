@@ -8,7 +8,6 @@ tags: [tribe, pewaye, edge-people]
 data:
   templatePriority: null
   culture: pewayeclt
-  demonym: null
   epithet: null
   symbol: null
   governance:

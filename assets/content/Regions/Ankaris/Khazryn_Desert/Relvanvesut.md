@@ -6,7 +6,6 @@ subType: site
 description: "The second trench of Zargandur's fall, a long grave in a dry wash east of the walls that holds the war-house's palace household and the sacked temple gold, unconsecrated since the Breaking and dug into now by raiders who have not found out what answers."
 tags: [haunted, grave]
 data:
-  demonym: null
   lore: []
   parents: [zargandur]
   population: {actual: 0}

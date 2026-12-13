@@ -7,7 +7,6 @@ description: "Eastern marsh; the great crocodile cult and the river-beast hunter
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 500000}

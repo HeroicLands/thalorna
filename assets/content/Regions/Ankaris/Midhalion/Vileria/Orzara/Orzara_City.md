@@ -6,7 +6,6 @@ subType: settlement
 description: "Capital City of Viléria"
 tags: [capital, city]
 data:
-  demonym: null
   lore: []
   parents: [vylariargn]
   population: {actual: 900000}

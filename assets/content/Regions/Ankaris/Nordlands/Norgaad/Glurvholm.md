@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "A tide-islet off Hvarnvík with a ring of sea-worn stones awash at high water, an old hov of Hafvald where the fishers leave the year's first catch, and the place Njorven's cult is sure the Ritual of Binding is to be worked."
 tags: [site, hov, coast]
-data:
-  demonym: null
-  lore: [nordheimnclt]
-  parents: [norgaad]
-  population: {actual: 0}
-  packFolder: norgaad
+data: {lore: [nordheimnclt], parents: [norgaad], population: {actual: 0}, packFolder: norgaad}
 ---
 
 ## Overview {#overview}

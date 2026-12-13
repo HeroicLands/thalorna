@@ -7,7 +7,6 @@ description: "A bare fell above a high pass in the Nordheim interior, with the s
 tags: [howe, haunted]
 data:
   culture: nordheimnclt
-  demonym: null
   lore: []
   parents: [nordheim]
   population: {actual: null}

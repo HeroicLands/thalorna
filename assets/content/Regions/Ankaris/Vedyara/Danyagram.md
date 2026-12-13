@@ -6,7 +6,6 @@ subType: settlement
 description: "Millet village on the dry western terraces, and the largest single contributor to the janpoda's famine store."
 tags: [village, mountain, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 930}

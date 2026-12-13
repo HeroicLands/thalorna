@@ -7,7 +7,6 @@ description: "A river-landing town of Zu-Ger Selat where the barges of the buria
 tags: [town, port]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [zugernome]
   population: {actual: 5000}

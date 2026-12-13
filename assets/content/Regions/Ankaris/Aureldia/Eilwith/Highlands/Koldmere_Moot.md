@@ -7,7 +7,6 @@ description: "The village moot of Koldmir, which governs the free reed-cutting v
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

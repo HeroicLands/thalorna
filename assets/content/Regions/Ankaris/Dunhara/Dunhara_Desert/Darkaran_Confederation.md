@@ -8,7 +8,6 @@ tags: [tribe]
 data:
   culture: dunhariclt
   templatePriority: null
-  demonym: Darkaran
   epithet: null
   symbol: null
   governance:

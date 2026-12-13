@@ -7,7 +7,6 @@ description: "A Samonta's hill-fort in the foothills of the march, built over th
 tags: [fortress, hill, held]
 data:
   culture: vedyariclt
-  demonym: null
   lore: []
   parents: [bhumipalland]
   population: {actual: null}

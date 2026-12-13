@@ -6,7 +6,6 @@ subType: settlement
 description: "A southern coastal town living on shipping and the great salt flats to its east—modest, wealthy for its size, and home to minor houses whose fortunes rest on salt rather than on land."
 tags: [town, coastal]
 data:
-  demonym: null
   lore: []
   parents: [korvathis]
   routes:

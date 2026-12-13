@@ -7,7 +7,6 @@ description: "Oak Place: the largest town of the Oak Valleys, where the coast co
 tags: [town]
 data:
   culture: shuqashclt
-  demonym: null
   lore: [shuqashclt]
   parents: [tulishlumuqrgn]
   population: {actual: 1500}

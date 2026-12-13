@@ -7,7 +7,7 @@ description: "The mortuary country of the upper river—the temple-city of Khelz
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: Khelathi
+  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 700000}

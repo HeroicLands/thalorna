@@ -6,7 +6,6 @@ subType: feature
 description: "The low saddle in the western Ring of Kalihara, where the road from the island's western coast crosses into the Bowl past the sanctuary of Thal-ari, held by the lineage Theinuvail and filled with sea mist most mornings."
 tags: [pass, mountain, inland]
 data:
-  demonym: null
   lore: []
   routes:
     - {to: thalari, bearing: W, mode: land, days: 1, terrain: [mountains]}

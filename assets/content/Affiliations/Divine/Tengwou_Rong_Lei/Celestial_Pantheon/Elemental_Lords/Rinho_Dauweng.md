@@ -8,7 +8,6 @@ tags: [celestial-order, elemental-lord, wood]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Lord of Wood
   symbol: A white sprig branching from a carved brown wooden stamp
   governance:

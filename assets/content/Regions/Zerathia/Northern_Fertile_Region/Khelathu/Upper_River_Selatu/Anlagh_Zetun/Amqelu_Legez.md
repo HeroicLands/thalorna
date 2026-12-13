@@ -7,7 +7,6 @@ description: "River City (Grain Port)"
 tags: [city, port, river]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [anlaghztnslt]
   population: {actual: 25000}

@@ -6,7 +6,6 @@ subType: site
 description: "The seasonal market-camp at the heart of the Khazrin, where the Celestial Road meets its southern spur and most of the road's goods change hands."
 tags: [site]
 data:
-  demonym: null
   lore: []
   parents: [hskrrgn]
   routes:

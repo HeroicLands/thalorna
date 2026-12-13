@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "The Cartographers' Guild's repository in Bizaria of every map a guild master has sealed since the charter was granted, the guild's treasure and its weak point, where maps have gone missing while the League's guard investigates one of the guild's masters."
 tags: [archive, guild, byzaria, hellad]
-data:
-  demonym: null
-  lore: []
-  parents: [byzariargn]
-  population: {actual: null}
-  packFolder: byzaria
+data: {lore: [], parents: [byzariargn], population: {actual: null}, packFolder: byzaria}
 ---
 
 ## Overview {#overview}

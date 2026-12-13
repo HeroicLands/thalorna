@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: pozeras
   templatePriority: null
-  demonym: null
   epithet: The Wayfarer
   symbol: A staff entwined with serpents, crowned by a compass
   governance:

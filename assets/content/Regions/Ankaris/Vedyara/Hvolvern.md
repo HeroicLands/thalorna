@@ -6,7 +6,6 @@ subType: settlement
 description: "A cliff above the tree line on the Tantsou side of the Eastern Reach, over a high valley farmed by a Hvarn-speaking people who keep apart from the long house and turn every stranger back below the cliff."
 tags: [mountain, frontier]
 data:
-  demonym: null
   lore: []
   parents: [graznmntns, estrnreach]
   population: {actual: 600, apparent: null}

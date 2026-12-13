@@ -6,7 +6,6 @@ subType: settlement
 description: "An olive-hill town on the western upland of Bethua Region, not far from Oshira."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 3700}

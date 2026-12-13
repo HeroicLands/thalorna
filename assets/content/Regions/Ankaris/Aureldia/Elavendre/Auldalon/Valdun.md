@@ -6,7 +6,6 @@ subType: settlement
 description: "The walled town that anchors Élavendre's eastern march—muster point of the hill levy, market of the drove roads, and the place the raiding has to get past."
 tags: [town, fortified, hill, frontier]
 data:
-  demonym: null
   lore: []
   parents: [auldalon]
   routes:

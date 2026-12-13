@@ -6,7 +6,6 @@ subType: settlement
 description: "Cattle village on the upland grazing north of the valley."
 tags: [village, hill, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 470}

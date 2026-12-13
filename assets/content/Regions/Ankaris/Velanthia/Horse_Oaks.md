@@ -6,7 +6,6 @@ subType: site
 description: "A grove of old oaks on a river bluff above the port, carved with sun-wheels and river-horses older than any shrine of the Aureldian Pantheon, where the villages cut the first sheaf and where the port's mill-wrights want timber."
 tags: [sacred, woodland, velanthia]
 data:
-  demonym: null
   lore: [humanflk, lizelasdty]
   parents: [velanthrgn]
   population: {actual: null}

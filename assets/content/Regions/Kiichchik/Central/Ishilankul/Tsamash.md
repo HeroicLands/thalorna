@@ -6,7 +6,6 @@ subType: settlement
 description: "The Stone Heart: the merchant city of Ish'ilankul, built around a great rock in its market plaza, whose trading houses own the cacao groves of the southern highlands and choose its Sun Lord."
 tags: [city]
 data:
-  demonym: null
   lore: [kiichchikclt]
   parents: [ixilankulrgn]
   population: {actual: 5300}

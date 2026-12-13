@@ -6,7 +6,7 @@ subType: region
 description: "The settled north-western country of the Dunhara, from the eastern shore of the Vilérian Sea about 750 miles inland to three inland seas: two walled cities and their towns, the oases and wadi villages that feed them, the caravan roads that link them and the herders' steppe of the far east, held by the Kingdom of Amradad."
 tags: [region]
 data:
-  demonym: Amradi
+  english: {demonym: "Amradi", reading: ""}
   lore: [humanflk]
   parents: [dunharargn]
   borders:

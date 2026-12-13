@@ -7,7 +7,6 @@ description: "A well-and-pasture town of Selat-Pelgun on the edge of the desert,
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [selatpelgunnome]
   population: {actual: 4300}

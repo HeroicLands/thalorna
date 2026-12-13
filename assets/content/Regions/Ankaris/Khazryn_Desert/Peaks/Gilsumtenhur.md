@@ -6,7 +6,6 @@ subType: feature
 description: "The snow peak, first and highest of the seven peaks of the Tellumi roll, on the Grazian north face above Shirvan, where the snow never goes and the House of Shirvan roots its genealogy."
 tags: [mountain]
 data:
-  demonym: null
   lore: []
   parents: [graznmntns]
   population: {actual: null}

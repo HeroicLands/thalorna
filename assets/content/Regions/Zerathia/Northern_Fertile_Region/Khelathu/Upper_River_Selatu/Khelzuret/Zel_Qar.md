@@ -7,7 +7,6 @@ description: "Tomb-Workers' Village (walled)"
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [khelzuretslt]
   population: {actual: 6000}

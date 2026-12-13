@@ -7,7 +7,6 @@ description: "A natron-works town on the white flats of Chathu Selat."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [chathuselat]
   population: {actual: 6500}

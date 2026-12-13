@@ -6,7 +6,6 @@ subType: site
 description: "A quarter of Galezkara built among and atop the tombs of fallen dynasties—half-robbed, squatted, a maze of the past standing inside the living city"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [galezkara]
   population: {actual: null}

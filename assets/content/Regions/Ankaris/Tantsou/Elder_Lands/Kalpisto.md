@@ -6,7 +6,6 @@ subType: site
 description: "A Senali wood of Tantsou's north-western mountain line that the Earthshatter tore up by the roots, inside the Palewall, now a waste of fallen pale trunks where the Chaizho hunt."
 tags: [ruin, woodland, frontier]
 data:
-  demonym: null
   lore: [flksenali]
   parents: [tantsouregin]
   population: {actual: 0}

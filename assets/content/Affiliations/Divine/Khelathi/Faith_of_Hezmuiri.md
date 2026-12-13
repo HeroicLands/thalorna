@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: hezmuiri
   templatePriority: null
-  demonym: null
   epithet: The Keeper of Transitions
   symbol: A jackal's head cradling a crescent moon
   governance:

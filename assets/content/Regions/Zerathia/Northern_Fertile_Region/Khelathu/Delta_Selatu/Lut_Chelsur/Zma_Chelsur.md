@@ -7,7 +7,6 @@ description: "A hunters' landing in the eastern marsh of Lut-Chelsur Selat, reac
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [lutchelsrslt]
   population: {actual: 9700}

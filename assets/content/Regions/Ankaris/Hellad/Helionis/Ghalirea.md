@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled copper-mining town of about 2,600 on a green-stained hillside of the Helionite mountains, held by Thirenae and fed by grain that climbs the passes from the coast."
 tags: [town, mining]
 data:
-  demonym: null
   lore: []
   parents: [khaddaria]
   population: {actual: 2600}

@@ -6,7 +6,7 @@ subType: region
 description: "The arid central plateau of Vedyara—high dry grazing between the river valleys, where the wells are property and the ground is not, and the ruined capital the civilization dates its years from stands on open pasture."
 tags: [region, held]
 data:
-  demonym: Vandhyan
+  english: {demonym: "Vandhyan", reading: ""}
   lore: [vedyariclt]
   parents: [vedyarargn]
   population: {actual: 1200000}

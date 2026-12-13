@@ -6,7 +6,6 @@ subType: region
 description: "The tidal lowlands of eastern Aldorath—wet, flat, fertile and treacherous, carrying the kingdom's whole trade out through Greiwater."
 tags: [region, river, coastal]
 data:
-  demonym: null
   lore: []
   parents: [aldorathrgn]
   borders: [{to: aldorvale, bearing: W}]

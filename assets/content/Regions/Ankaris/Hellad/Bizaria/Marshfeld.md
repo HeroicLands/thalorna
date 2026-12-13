@@ -6,7 +6,6 @@ subType: settlement
 description: "An agrarian Bizarian village governed by its Village Council, which hires the mercenary Fileze Stenikot every year against bandits and raiders."
 tags: [village]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 300}

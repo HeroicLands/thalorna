@@ -6,7 +6,6 @@ subType: settlement
 description: "A palisaded river landing where the fur boats of the northern forest unload."
 tags: [town, port, river, velanthia]
 data:
-  demonym: null
   lore: []
   parents: [velanthrgn]
   population: {actual: 4000}

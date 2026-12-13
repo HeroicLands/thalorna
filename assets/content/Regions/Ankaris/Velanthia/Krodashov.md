@@ -6,7 +6,6 @@ subType: settlement
 description: "The muster town of the Khorad Host on the steppe margin, where the Host holds its gatherings."
 tags: [town, velanthia]
 data:
-  demonym: null
   lore: []
   parents: [velanthrgn]
   population: {actual: 2500}

@@ -6,7 +6,6 @@ subType: region
 description: "The fortress island at the heart of the Taruzelian archipelago, high and cliff-bound over the narrows: Yamuzel, its Strait Fortress and its yards, signal towers on every height, and veterans' plots on the southern slopes."
 tags: [region, island]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [taruzelrgn]
   population: {actual: 2000000}

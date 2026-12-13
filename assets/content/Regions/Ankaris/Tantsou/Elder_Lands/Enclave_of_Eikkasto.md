@@ -7,7 +7,6 @@ description: "The Senali of Eikkasto, an enclave of Tantsou in an old yew forest
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

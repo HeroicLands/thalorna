@@ -6,7 +6,6 @@ subType: settlement
 description: "A crossroads market town of Okharis, a short ride from Khamunda Village, where the Khamunda meet the herders of the open plain."
 tags: [town, market]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 2600}

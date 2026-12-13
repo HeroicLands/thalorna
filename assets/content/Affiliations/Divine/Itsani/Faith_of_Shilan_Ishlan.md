@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Walker of Paths
   symbol: A footprint marked with a compass of cardinal stars
   governance:

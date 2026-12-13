@@ -6,7 +6,6 @@ subType: settlement
 description: "Seat of the warlike Magara tribe and its horse herds, on the open plains of Okharis."
 tags: [village, plains, inland]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 260}

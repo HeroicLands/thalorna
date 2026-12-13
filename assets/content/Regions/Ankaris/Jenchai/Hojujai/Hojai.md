@@ -6,7 +6,6 @@ subType: region
 description: "Hojai, the most active volcano of the south of the great island—hot springs on its southern slope, ash-soil terraces at its foot and the shrine whose record decides the standing of House Hojujai."
 tags: [mountain, volcanic, hot-springs]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [jenchairgn]
   population: {actual: 92000} # computed from the people of the domain the mountain carries

@@ -7,7 +7,6 @@ description: "A mound-town of the crocodile-keepers in Lut-Chelsur Selat, a half
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [lutchelsrslt]
   population: {actual: 7900}

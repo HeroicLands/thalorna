@@ -6,7 +6,6 @@ subType: polity
 description: "The heads of the guild families who govern the merchant town of Shamular on Milazun from the guild hall on its market square, and keep the seals of the island's still-houses through their Warden of the Seals."
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

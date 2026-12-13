@@ -9,7 +9,6 @@ data:
   culture: tantsouclt
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Way of Lei
   symbol: null
   governance:

@@ -6,7 +6,6 @@ subType: settlement
 description: "The river-port seat of the port princedom and Velanthia's one city, where the merchant houses' warehouses line the quays."
 tags: [city, port, river, velanthia]
 data:
-  demonym: null
   lore: []
   parents: [velanthrgn]
   routes:

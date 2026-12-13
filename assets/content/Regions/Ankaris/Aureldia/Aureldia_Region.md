@@ -7,7 +7,7 @@ description: The western heartland of the Aureldian faiths—a mosaic of kingdom
 tags: [region, aureldia]
 data:
   culture: aureldianclt
-  demonym: Aureldian
+  english: {demonym: "Aureldian", reading: "aw-REL-dee-un"}
   lore:
     - humanflk
     - grukarfolk

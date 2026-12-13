@@ -6,7 +6,6 @@ subType: settlement
 description: "Zenira is the school-town of the engineering corps in Bethua Region, where young women learn to survey a channel and sink a well."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 3500}

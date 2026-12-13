@@ -7,7 +7,6 @@ description: "Selat capital of Qelt-Len-Legir."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [qeltlenlegirnome]
   population: {actual: 5300}

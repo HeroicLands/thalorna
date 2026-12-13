@@ -6,7 +6,6 @@ subType: settlement
 description: "The sanctuary in an eastern river valley of Kalihara's Bowl, among the terraces, where the custodians who tend the works of the terraces, the rain and the lake are trained."
 tags: [sanctuary, sacred, inland]
 data:
-  demonym: null
   lore: []
   routes: [{to: avoluthei, bearing: E, mode: land, days: 1, terrain: [mountains]}]
   parents: [klhrbowl]

@@ -6,7 +6,6 @@ subType: settlement
 description: "A reed-cutters' village in the tidal marsh between Péravel and the sea, where the Berav braids through its beds, and where a drowned guard has just been found with a Warden's arrow in him."
 tags: [village, marsh, river]
 data:
-  demonym: null
   lore: []
   parents: [ellive]
   population: {actual: 650}

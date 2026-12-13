@@ -7,7 +7,6 @@ description: "Library-temples and astronomers; the calendar-keepers of the middl
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 400000}

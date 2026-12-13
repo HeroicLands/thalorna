@@ -7,7 +7,6 @@ description: "The tribe that holds the Oasis of Tevrazavad by right of usage and
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

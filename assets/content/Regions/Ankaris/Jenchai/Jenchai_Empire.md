@@ -8,7 +8,7 @@ tags: [region, Ankaris, East, Island-Kingdom, Warrior-Culture]
 data:
   icon: null
   templatePriority: null
-  demonym: Jenchai
+  english: {demonym: "Jenchai", reading: "JEN-chy", plural: "Jenchai"}
   epithet: null
   symbol: null
   governance:

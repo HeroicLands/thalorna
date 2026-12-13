@@ -7,7 +7,6 @@ description: "Selat capital of Selat-Leteru."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [selatleterunome]
   population: {actual: 4000}

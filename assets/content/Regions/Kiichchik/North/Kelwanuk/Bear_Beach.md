@@ -7,7 +7,6 @@ description: "Bear Beach: the Bear House's village at the mouth of the South Riv
 tags: [city]
 data:
   culture: kelwanukclt
-  demonym: null
   lore: [kelwanukclt]
   parents: [yumisrgn]
   population: {actual: 1500}

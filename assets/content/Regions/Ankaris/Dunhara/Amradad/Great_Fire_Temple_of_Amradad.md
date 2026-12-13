@@ -7,7 +7,6 @@ description: "The fire-temple of Ahurdaen in the precinct below the palace of Sh
 tags: [temple, religion, observatory]
 data:
   culture: dunhariclt
-  demonym: null
   lore: []
   parents: [shebarakhend]
   population: {actual: 0}

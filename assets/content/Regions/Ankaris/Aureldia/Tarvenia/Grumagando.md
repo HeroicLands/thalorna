@@ -6,7 +6,6 @@ subType: route
 description: "The war pass of Tarvénia's Western March, over the Toravar's western arm from the fort at Kemthoza down past the blood-field of Malnebris to the walls of Durvalis, open from the thaw to the first snow and used each season by the hosts of both sides."
 tags: [road, mountain, frontier]
 data:
-  demonym: null
   lore: []
   parents: [westernmrch]
   routes:

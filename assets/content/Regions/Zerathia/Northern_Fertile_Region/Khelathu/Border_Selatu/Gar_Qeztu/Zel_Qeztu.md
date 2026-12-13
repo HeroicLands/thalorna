@@ -7,7 +7,6 @@ description: "A remount-and-fodder market town in Gar-Qeztu Selat, a short ride 
 tags: [town, market]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [garqeztuselt]
   population: {actual: 3900}

@@ -7,7 +7,6 @@ description: "City (Granary Capital)"
 tags: [city, capital]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [anlaghztnslt]
   population: {actual: 80000}

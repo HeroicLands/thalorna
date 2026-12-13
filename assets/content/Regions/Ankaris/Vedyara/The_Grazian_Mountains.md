@@ -5,7 +5,6 @@ type: place
 subType: region
 description: "The unaligned wall of snow and glacier north of the Vedyari subcontinent, crossed by six guided roads that open briefly in late summer."
 data:
-  demonym: null
   lore: []
   parents: [ankrscntnnt]
   borders:

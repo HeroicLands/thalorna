@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled iron-mining town of about 3,500 in the Helionite mountains, held by Thirenae, whose furnaces burn day and night on grain bought from the foothill lowlands."
 tags: [town, mining]
 data:
-  demonym: null
   lore: []
   parents: [khaddaria]
   population: {actual: 3500}

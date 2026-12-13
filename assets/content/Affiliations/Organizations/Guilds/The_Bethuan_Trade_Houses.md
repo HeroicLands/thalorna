@@ -10,7 +10,6 @@ tags: []
 data:
   culture: bethuanclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

@@ -7,7 +7,6 @@ description: "A farm-and-market town of Iuthnet Selat, on the river road, that s
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [iuthnetselat]
   population: {actual: 5400}

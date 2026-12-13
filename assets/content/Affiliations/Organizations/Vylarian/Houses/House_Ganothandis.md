@@ -8,7 +8,6 @@ tags: []
 data:
   culture: vylarianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: Two eagles back to back over a sheaf, in silver
   governance:

@@ -6,7 +6,6 @@ subType: settlement
 description: "A tanning-and-leather town on the forest margin of Okharis, a short walk from Yéshiro Village."
 tags: [town, market]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 2300}

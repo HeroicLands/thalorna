@@ -7,7 +7,6 @@ description: "The sacred midstream island at the heart of Galezkara—held to be
 tags: [precinct, town, sacred]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [galezkaraslt]
   population: {actual: 4000}

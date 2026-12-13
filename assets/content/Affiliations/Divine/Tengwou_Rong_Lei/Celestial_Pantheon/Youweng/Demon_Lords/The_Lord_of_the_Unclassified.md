@@ -7,7 +7,6 @@ description: "Chaos."
 tags: [demon-lord, youweng, celestial-order]
 data:
   templatePriority: null
-  demonym: null
   epithet: The Lord of the Unclassified
   symbol: A black seal-smear across a torn ivory registry page
   governance:

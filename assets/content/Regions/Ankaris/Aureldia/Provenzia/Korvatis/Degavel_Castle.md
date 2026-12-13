@@ -6,7 +6,6 @@ subType: settlement
 description: "The castle town of the earldom of Degavel in the Korvatis, seat of Rutal Pélanvri, Earl of Degavel, where the southern levy musters and the Pélanvri keep their house."
 tags: [town, fortified, inland]
 data:
-  demonym: null
   lore: []
   parents: [degavel]
   population: {actual: 2500}

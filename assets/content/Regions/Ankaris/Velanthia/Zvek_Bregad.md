@@ -6,7 +6,6 @@ subType: feature
 description: "A landing on a slow brown river where the Grukar country opens toward the Velanthian grain land, where raiding canoes come ashore in summer and no exchange is ever made."
 tags: [feature, river, landing, frontier]
 data:
-  demonym: null
   lore: [grukarfolk]
   parents: [velanthrgn, grkrhlmrgn]
   population: {actual: 0}

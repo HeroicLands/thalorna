@@ -8,7 +8,6 @@ tags: [organization, aureldia, fighting-order, black-flame, heresy, clandestine]
 data:
   culture: aureldianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

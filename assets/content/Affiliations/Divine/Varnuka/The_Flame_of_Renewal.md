@@ -8,7 +8,6 @@ tags: [varnuka, deity, fire, transformation]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Flame of Renewal
   symbol: A flame rising from a broken circle
   governance:

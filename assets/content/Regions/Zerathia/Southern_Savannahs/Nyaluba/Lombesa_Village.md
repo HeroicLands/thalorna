@@ -7,7 +7,6 @@ description: "The Lobwezi paramount's seat round its ancient baobab, a village o
 tags: [village, seat]
 data:
   culture: nyalubaclt
-  demonym: null
   lore: []
   parents: [sthrnsvnhs]
   population: {actual: 900}

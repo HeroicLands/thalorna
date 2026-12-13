@@ -6,7 +6,6 @@ subType: site
 description: "A river meadow in a pine wood of northern Velanthia, where old willows along the bank stand grown together into arches that the village below leaves alone and a family of newcomers has started to cut."
 tags: [ruin, river, inland]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [velanthrgn]
   population: {actual: 0}

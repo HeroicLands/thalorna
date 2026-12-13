@@ -7,7 +7,6 @@ description: "Falling Water: the salmon falls of the Root Fields and their summe
 tags: [town]
 data:
   culture: tenlayaclt
-  demonym: null
   lore: [tenlayaclt]
   parents: [potontayuntorgn]
   population: {actual: 3000}

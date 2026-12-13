@@ -8,7 +8,6 @@ tags: [tribe]
 data:
   culture: bradharclt
   templatePriority: null
-  demonym: Bradhar
   epithet: null
   symbol: null
   governance:

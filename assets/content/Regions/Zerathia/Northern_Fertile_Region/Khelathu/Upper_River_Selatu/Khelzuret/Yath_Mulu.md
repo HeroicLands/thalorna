@@ -6,7 +6,6 @@ subType: settlement
 description: "A small community of the Khelzuret east bank, serving the pilgrim traffic and working the strip of land the river leaves it"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [khelzuretslt]
   population: {actual: 430}

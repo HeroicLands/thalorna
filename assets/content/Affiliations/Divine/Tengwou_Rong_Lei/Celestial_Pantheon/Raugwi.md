@@ -8,7 +8,6 @@ tags: [celestial-official, celestial-order, bureau-of-storms, minister-of-weathe
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Minister of Storms
   symbol: An ivory scroll bound by a forked vermilion thunderbolt
   governance:

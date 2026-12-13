@@ -6,7 +6,6 @@ subType: feature
 description: "The one break in Kalihara's Ring, a gorge on its south-eastern side through which the water of the Bowl Lake runs out to the sea, held by the lineage Kuithori."
 tags: [river, gorge, mountain, inland]
 data:
-  demonym: null
   lore: []
   parents: [klhrring]
   population: {actual: null}

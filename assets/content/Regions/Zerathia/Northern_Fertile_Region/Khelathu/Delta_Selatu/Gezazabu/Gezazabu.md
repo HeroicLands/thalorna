@@ -7,7 +7,6 @@ description: "Selat capital of Gezazabu."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [gezazabuselt]
   routes: [{to: bethura, bearing: W, mode: land, days: 20, terrain: [road]}]

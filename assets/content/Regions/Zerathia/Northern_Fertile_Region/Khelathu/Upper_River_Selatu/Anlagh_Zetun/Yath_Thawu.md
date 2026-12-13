@@ -6,7 +6,6 @@ subType: settlement
 description: "A basin village of Anlagh-Zetun, of the dense farm-country that makes the selat one of the empire's granaries"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [anlaghztnslt]
   population: {actual: 690}

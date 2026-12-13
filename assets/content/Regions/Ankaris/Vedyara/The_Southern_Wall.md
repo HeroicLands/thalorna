@@ -6,7 +6,6 @@ subType: feature
 description: "The unbroken escarpment along Vedyara's whole northern margin—the highest ground on Thalorna, the source of the four great rivers, and the wall the subcontinent cannot go over."
 tags: [mountain, frontier, inland]
 data:
-  demonym: null
   lore: []
   parents: [graznmntns]
   population: {actual: null}

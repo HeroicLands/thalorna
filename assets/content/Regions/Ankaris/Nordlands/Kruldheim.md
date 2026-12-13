@@ -6,7 +6,6 @@ subType: settlement
 description: "The Nordlands settlement where the Nordmen buy thralls."
 tags: []
 data:
-  demonym: null
   lore: []
   parents: [nrdlndsrgn]
   population: {actual: 600}

@@ -6,7 +6,6 @@ subType: settlement
 description: "Sesame village of the dry terrace above the flood-line, which presses the janpoda's lamp-oil."
 tags: [village, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 540}

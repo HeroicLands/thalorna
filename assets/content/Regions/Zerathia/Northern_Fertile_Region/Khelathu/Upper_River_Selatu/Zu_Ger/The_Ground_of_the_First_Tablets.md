@@ -6,7 +6,6 @@ subType: site
 description: "The desert-edge burial-ground above Zu-Ger where the eleven Gar-Auu of the First House and Azlet'Kutu lie among marker stones that the farmers below still plow round: low weathered tombs, guarded by the temple of Hezmu'iri at Chegu and by their own age."
 tags: [necropolis, inland, sacred]
 data:
-  demonym: null
   lore: []
   parents: [zugernome]
   population: {actual: null}

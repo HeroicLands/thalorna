@@ -6,7 +6,6 @@ subType: settlement
 description: "A Varokh village in Thornwald."
 tags: [village, forest]
 data:
-  demonym: null
   lore: [foxttm]
   parents: [thornwald]
   population: {actual: 360}

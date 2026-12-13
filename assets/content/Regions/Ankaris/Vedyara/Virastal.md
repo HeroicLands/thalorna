@@ -6,7 +6,6 @@ subType: settlement
 description: "Sentija lineage village on the hill above the ford, which sends more men to the muster than any other."
 tags: [village, hill, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 680}

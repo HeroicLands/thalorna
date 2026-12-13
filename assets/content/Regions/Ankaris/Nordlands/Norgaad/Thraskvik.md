@@ -6,7 +6,6 @@ subType: settlement
 description: "A port town of Norgaad and one of its most vital coastal towns, home to shipwright families who build the kingdom's longships."
 tags: []
 data:
-  demonym: null
   lore: []
   parents: [norgaad]
   population: {actual: 900}

@@ -6,7 +6,6 @@ subType: feature
 description: "The Loon Lake, the northernmost summer lake of the Spruce People, a few days below the treeline, where eight bands meet at the weirs and a starving family of strangers has stayed since last winter."
 tags: [lake, inland]
 data:
-  demonym: null
   lore: [kawiskakclt]
   parents: [kawiskakrgn]
   population: {actual: null}

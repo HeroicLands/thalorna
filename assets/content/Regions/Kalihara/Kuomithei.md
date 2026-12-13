@@ -6,7 +6,6 @@ subType: settlement
 description: "A village high on the southern crest of Kalihara's Ring, where the custodians of the wind-stones winter and the custodians of dark works are kept, above a grove-stone that holds its hillside."
 tags: [village, mountain, inland]
 data:
-  demonym: null
   lore: []
   routes: [{to: klhrsthstr, bearing: W, mode: land, days: 1, terrain: [mountains]}]
   parents: [klhrring]

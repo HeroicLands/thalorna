@@ -6,7 +6,7 @@ subType: polity
 description: "Sparsely-peopled northern Nordmen kingdom of deep forests and tundra borderlands—hunters, trappers, and fur-traders whose loyalty to the Asguardian gods is as cold and unbending as the country itself."
 data:
   templatePriority: null
-  demonym: Targudian
+  english: {demonym: "Targudian", reading: ""}
   epithet: null
   symbol: null
   governance:

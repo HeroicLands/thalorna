@@ -7,7 +7,6 @@ description: "The governing board of the harbor of Thessalon in Bizaria, whose h
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

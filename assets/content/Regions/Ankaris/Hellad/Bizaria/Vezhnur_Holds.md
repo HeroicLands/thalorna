@@ -5,12 +5,7 @@ type: place
 subType: region
 description: "The clan-country of the high passes above Órashion, descended from a Black Flame cohort settled there and outside any city-state's charter, whose warrior clans the League tolerates as its eastern shield."
 tags: [region, highlands, byzaria, hellad]
-data:
-  demonym: null
-  lore: []
-  parents: [byzariargn]
-  population: {actual: null}
-  packFolder: byzaria
+data: {lore: [], parents: [byzariargn], population: {actual: null}, packFolder: byzaria}
 ---
 
 ## Overview {#overview}

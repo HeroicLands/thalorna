@@ -6,7 +6,6 @@ subType: settlement
 description: "A woodcutting village of the licensed forest behind Liranel, where strangers have been seen watching the road the alchemist Sevren Mírkelis travels, and the hauling season is about to begin."
 tags: [village, woodland]
 data:
-  demonym: null
   lore: []
   parents: [lirve]
   population: {actual: 300}

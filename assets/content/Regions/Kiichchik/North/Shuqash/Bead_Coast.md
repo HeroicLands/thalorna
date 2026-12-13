@@ -7,7 +7,10 @@ description: "Gold summer hills, kelp-filled waters and a channel of islands on 
 tags: [region]
 data:
   culture: shuqashclt
-  demonym: Shuqash
+  english:
+    demonym: "Shell-Bead People"
+    reading: "SHEL-beed PEE-pul"
+    plural: "Shell-Bead People"
   lore: [shuqashclt]
   parents: [northkiichchik]
   population: {actual: 230000}

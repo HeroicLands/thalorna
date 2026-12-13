@@ -7,7 +7,6 @@ description: "Eagle Beach: a row of carved cedar plank houses facing a salmon ri
 tags: [town]
 data:
   culture: kelwanukclt
-  demonym: null
   lore: [kelwanukclt]
   parents: [hapasrgn]
   population: {actual: 3000}

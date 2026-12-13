@@ -6,7 +6,6 @@ subType: site
 description: "A stand of vast silver-barked trees deep in the Silver Forests that are not birch and are not still, which wake, move and close round whoever camps among them: an Araelwen whose door lets in the fae as sentient trees."
 tags: [sacred, woodland, fae]
 data:
-  demonym: null
   lore: []
   parents: [silvrfrsts]
   population: {actual: 0}

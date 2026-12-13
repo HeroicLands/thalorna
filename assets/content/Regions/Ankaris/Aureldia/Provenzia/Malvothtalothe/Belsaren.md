@@ -6,7 +6,6 @@ subType: settlement
 description: "A lordship of Keravel Vale rich in timber and minerals, bearing the brunt of the vale's bandit raids under a harsh new lord the Tanevar peasantry resent."
 tags: [village, frontier]
 data:
-  demonym: null
   lore: []
   parents: [ceravelvale]
   routes:

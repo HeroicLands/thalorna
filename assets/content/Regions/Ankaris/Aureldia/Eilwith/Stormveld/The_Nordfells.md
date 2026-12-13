@@ -6,7 +6,6 @@ subType: region
 description: "The northern mountains of Stormveld—half the Jarldom's ground and almost none of its people, facing the northern sea the Nordmen came over."
 tags: [region, mountain, coastal]
 data:
-  demonym: null
   lore: []
   parents: [stormveld]
   borders: [{to: stormplain, bearing: S}, {to: nordmoor, bearing: W}, {to: stormwood, bearing: S}]

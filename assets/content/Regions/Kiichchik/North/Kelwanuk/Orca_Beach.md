@@ -7,7 +7,6 @@ description: "Orca Beach: the whaling village of the Orca House on the outer coa
 tags: [city]
 data:
   culture: kelwanukclt
-  demonym: null
   lore: [kelwanukclt]
   parents: [yumisrgn]
   population: {actual: 2400}

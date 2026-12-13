@@ -7,7 +7,6 @@ description: "The sealed granary of Anlagh-Zetun where the dead of the granary r
 tags: [granary, haunted, sacred]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [anlaghzetun]
   population: {actual: null}

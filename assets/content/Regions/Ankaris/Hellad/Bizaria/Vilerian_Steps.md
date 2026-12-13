@@ -5,12 +5,7 @@ type: place
 subType: feature
 description: "The siege ramp and two level camps the legions built on the mountainside below Argirteikhos in the Two Winters, where the city's own garrison drills, its children play, and its monks say their gate-stander went down to read the terms."
 tags: [siege, byzaria, hellad]
-data:
-  demonym: null
-  lore: []
-  parents: [argyrteikhos2]
-  population: {actual: 0}
-  packFolder: byzaria
+data: {lore: [], parents: [argyrteikhos2], population: {actual: 0}, packFolder: byzaria}
 ---
 
 ## Overview {#overview}

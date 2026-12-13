@@ -8,7 +8,6 @@ tags: [organization, tantsou, subversive, cult]
 data:
   culture: tantsouclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

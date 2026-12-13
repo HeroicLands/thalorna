@@ -9,7 +9,6 @@ data:
   culture: kaliharanclt
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Living Whole
   symbol: An unbroken ring woven of green vine and coral branch
   governance:

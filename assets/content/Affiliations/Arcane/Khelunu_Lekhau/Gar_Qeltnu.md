@@ -10,7 +10,6 @@ data:
   banner: khelathubnr
   icon: garqeltnu
   templatePriority: null
-  demonym: null
   epithet: House of the Body
   symbol: null
   governance:

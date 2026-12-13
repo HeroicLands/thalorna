@@ -7,7 +7,7 @@ description: "The great southern march of Au'Khelathu—the cataract frontier wh
 data:
   banner: khelathubnr
   templatePriority: null
-  demonym: Khelathi
+  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   epithet: null
   symbol: null
   governance:

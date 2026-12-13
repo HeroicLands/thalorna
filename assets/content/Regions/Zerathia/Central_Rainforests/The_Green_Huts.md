@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "A ring of living domes grown out of bent trees in the forest west of the Dark River, which the Canopy Foragers keep away from as a camp left to the dead, and where a salvage crew is now digging for green stone."
 tags: [ruin, rainforest]
-data:
-  demonym: null
-  lore: []
-  parents: [cntrlrnfrsts]
-  population: {actual: 0}
-  packFolder: centralrainforests
+data: {lore: [], parents: [cntrlrnfrsts], population: {actual: 0}, packFolder: centralrainforests}
 ---
 
 ## Overview {#overview}

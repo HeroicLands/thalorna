@@ -6,7 +6,6 @@ subType: route
 description: "The road a Vilérian legion marched into the hills of Áuldalon and the silver of the tribute went east along, marked with imperial milestones that run from the east and stop at the gate of Valdun."
 tags: [road, hill, frontier]
 data:
-  demonym: null
   lore: []
   parents: [auldalon]
   routes:

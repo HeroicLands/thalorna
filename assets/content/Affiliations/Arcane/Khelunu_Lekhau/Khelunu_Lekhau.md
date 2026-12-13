@@ -10,7 +10,6 @@ data:
   banner: khelathubnr
   icon: khelunulekha
   templatePriority: null
-  demonym: null
   epithet: The Eight Powers
   symbol: null
   governance:

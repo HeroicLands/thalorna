@@ -7,7 +7,6 @@ description: "The westernmost of the Western Lakes, cold, deep and dangerous, wh
 tags: [lake, inland]
 data:
   culture: osetakonaclt
-  demonym: null
   lore: [osetakonaclt]
   parents: [kahnionrgn]
   population: {actual: 0}

@@ -7,7 +7,6 @@ description: "Walrus Place: the largest village of the Ice Coast, on a cape abov
 tags: [village]
 data:
   culture: tikupilaritclt
-  demonym: null
   lore: [tikupilaritclt]
   parents: [tikumanikrgn]
   population: {actual: 600}

@@ -6,7 +6,6 @@ subType: site
 description: "The sealed silver workings above the tree line in the Drenavar Spine that a king opened to pay the Empire's tribute and the Wardens closed in a season, with the spoil heaps under the birch and the broken ore-road down to Elanmere."
 tags: [mountain, ruin, haunted]
 data:
-  demonym: null
   lore: []
   parents: [sorvanda]
   population: {actual: 0}

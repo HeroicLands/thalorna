@@ -6,7 +6,6 @@ subType: structure
 description: "The greatest of the current-stones on the reefs and islets around Kalihara, standing on the far side of the pilots' islet of Thilvari from its town; near it the sea runs wrong for anyone who does not know it."
 tags: [ithari-work, island, coastal]
 data:
-  demonym: null
   lore: []
   parents: [telvari]
   population: {actual: null}

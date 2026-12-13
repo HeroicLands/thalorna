@@ -7,7 +7,6 @@ description: "A tomb-vault of a people older than the tribes, buried under a dun
 tags: [tomb, ruin, haunted, buried]
 data:
   culture: dunhariclt
-  demonym: null
   lore: []
   parents: [dunhardsrtrgn]
   population: {actual: 0}

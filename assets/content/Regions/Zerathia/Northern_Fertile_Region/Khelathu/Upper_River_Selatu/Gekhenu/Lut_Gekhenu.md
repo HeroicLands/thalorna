@@ -7,7 +7,6 @@ description: "An estate-town of the library-temples in Gekhenu Selat, two days f
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [gekhenuselat]
   population: {actual: 6100}

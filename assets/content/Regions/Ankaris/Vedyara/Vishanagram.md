@@ -6,7 +6,6 @@ subType: settlement
 description: "Horn and sinew village below the fort, which supplies the bowyers their facings and backings."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 720}

@@ -5,12 +5,7 @@ type: place
 subType: region
 description: "The waste at the bottom of Kì'ìch'chik: ash, desert, sick forest, dead water and ice, under a sky of the wrong colors, where distances lie and most who go in feed the ground."
 tags: [region, waste]
-data:
-  demonym: null
-  lore: []
-  parents: [southkiichchik]
-  population: {actual: null}
-  packFolder: xelemixbal
+data: {lore: [], parents: [southkiichchik], population: {actual: null}, packFolder: xelemixbal}
 
 # terran_analog: Southern wastelands begin south of the Amazon analog, roughly at Lima's latitude; broad comparison only, not a precise map.
 # terran_analog: the zones follow the land of the southern cone: the volcanic arc of the southern Andes (the Ash Country), the Atacama and the Monte (the Thirst), the Chaco and the Atlantic forest (the Sick Forest), the Iberá and Paraná wetlands (the Dead Water), and Patagonia with Tierra del Fuego (the Long Winter).

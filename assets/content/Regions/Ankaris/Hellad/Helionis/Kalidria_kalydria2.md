@@ -6,7 +6,6 @@ subType: settlement
 description: "The artists' town of Helionis, where patron families compete to fund the finest theater and the Academy of the Silver Veil trains the hetairin."
 tags: [city-state, town]
 data:
-  demonym: null
   lore: []
   parents: [helionis]
   population: {actual: 5000}

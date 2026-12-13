@@ -7,7 +7,6 @@ description: ""
 data:
   culture: aelendanclt
   templatePriority: null
-  demonym: Áelendan
   epithet: null
   symbol: null
   governance:

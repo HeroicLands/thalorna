@@ -6,7 +6,6 @@ subType: region
 description: "The delta of Tantsou's great rivers and the eastern and southern coasts—rice country under rain the other provinces lack, tributary kingdoms on the southern shore, and a coast the Jenchai raiders plunder; the land of Wongsen Province."
 tags: [region, delta, coast]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [tantsouregin]
   population: {actual: 34000000} # computed from the people of the province the region carries

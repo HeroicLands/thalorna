@@ -6,7 +6,6 @@ subType: site
 description: "The stretch of west-bank floodplain below Lenen-Nezut where the Tha'Ulgau destroyed the last Galezkara army in 1612 ST: a moderate zelqezat of recurrence, worst in the weeks after the flood goes down, entered in no survey roll."
 tags: [river, inland]
 data:
-  demonym: null
   lore: []
   parents: [lenenneztslt]
   population: {actual: null}

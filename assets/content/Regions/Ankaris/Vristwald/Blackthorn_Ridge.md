@@ -5,12 +5,7 @@ type: place
 subType: feature
 description: "The ridge that bounds the Garskald's hunting grounds to the north, beyond which lies old, unclaimed forest no Varokh clan holds."
 tags: [forest]
-data:
-  demonym: null
-  lore: [varokhiclt]
-  parents: [vrystwald]
-  population: {actual: 0}
-  packFolder: vrystwald
+data: {lore: [varokhiclt], parents: [vrystwald], population: {actual: 0}, packFolder: vrystwald}
 ---
 
 ## Overview {#overview}

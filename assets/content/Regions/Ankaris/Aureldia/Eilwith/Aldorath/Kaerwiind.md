@@ -6,7 +6,6 @@ subType: settlement
 description: "Aldorath's northern fortress, watching the interior and the forest margin—a garrison town whose whole reason is the country beyond it."
 tags: [town, fortified, frontier, inland]
 data:
-  demonym: null
   lore: []
   parents: [wyndmarch]
   population: {actual: 1600}

@@ -6,7 +6,6 @@ subType: settlement
 description: "Hilen's march-town on the north-eastern edge of the province, where the last estates give way to the forested uplands of the Holy Kingdom of Nartun: a customs-post, a horse market and a forge-shrine of the Sacred Forge facing a chapel of the kingdom's knights across the border stream."
 tags: [town, border]
 data:
-  demonym: null
   lore: []
   parents: [hylen]
   population: {actual: 4000}

@@ -7,7 +7,6 @@ description: "The dike above Jenshou that carries the sealed boundary-stones of 
 tags: [dike, river, boundary]
 data:
   culture: tantsouclt
-  demonym: null
   lore: [humanflk]
   parents: [jenshou]
   population: {actual: 0}

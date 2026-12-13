@@ -8,7 +8,6 @@ tags: [polity, Tantsou, province]
 data:
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

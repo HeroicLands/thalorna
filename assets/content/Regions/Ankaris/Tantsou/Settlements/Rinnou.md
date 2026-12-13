@@ -6,7 +6,6 @@ subType: settlement
 description: "Rinnou, a terrace village of the Jenshou district in the Mwonou Uplands whose people are entered whole as Nwitsou, the property of the Prince's house, and whose dead are fed at the district hall in Jenshou; about 290 people."
 tags: [village, terraces]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [mwonouplnd]
   population: {actual: 290}

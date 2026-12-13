@@ -7,7 +7,6 @@ description: "Selat capital of Khelaga."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [khelagaselat]
   population: {actual: 6000}

@@ -7,7 +7,6 @@ description: "A harbor town of Gezazabu Selat, south of the capital on a mud-bar
 tags: [town, port]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [gezazabuselt]
   population: {actual: 9100}

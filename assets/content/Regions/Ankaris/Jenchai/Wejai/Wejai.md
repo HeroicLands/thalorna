@@ -6,7 +6,6 @@ subType: region
 description: "Wejai, the volcanic mountain of the open-ocean east of the great island—dunes, reefs and a cape shrine on the coast that the summer typhoons strike first."
 tags: [mountain, coastal, volcanic, typhoon]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [jenchairgn]
   population: {actual: 38000} # computed from the people of the domain the mountain carries

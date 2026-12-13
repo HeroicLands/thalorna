@@ -7,7 +7,6 @@ description: "An estate-town of Magu-Thelqen Selat, at the edge of the old plann
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [maguathenslt]
   population: {actual: 4300}

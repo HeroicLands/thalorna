@@ -6,7 +6,6 @@ subType: settlement
 description: "The terraces' gathering town of Thari-vaan, where the lineages of the southern shore recite the year aloud together at Dry-Turn and Wet-Turn."
 tags: [city, market]
 data:
-  demonym: null
   lore: []
   parents: [klhrestrrc]
   population: {actual: 13000}

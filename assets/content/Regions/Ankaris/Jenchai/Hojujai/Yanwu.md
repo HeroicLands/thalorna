@@ -6,7 +6,6 @@ subType: settlement
 description: "The castle town of House Hojujai on the slope of Hojai—a granary, a hall and a bathing town, held for a fourteen-year-old lord by his mother."
 tags: [town, castle, hot-springs]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [hojai]
   population: {actual: 6000}

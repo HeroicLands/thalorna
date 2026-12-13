@@ -8,7 +8,6 @@ tags: [varnuka, deity, fertility, love]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Celestial Lover
   symbol: A blooming lotus entwined with flowering vines
   governance:

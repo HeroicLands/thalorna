@@ -7,7 +7,7 @@ description: "The northern fjords of the Cedar People: arms of the sea running a
 tags: [region]
 data:
   culture: kelwanukclt
-  demonym: Kelwanuk
+  english: {demonym: "Cedar People", reading: "SEE-der PEE-pul", plural: "Cedar People"}
   lore: [kelwanukclt]
   parents: [kelwanukrgn]
   population: {actual: 90000}

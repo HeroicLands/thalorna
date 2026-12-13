@@ -6,7 +6,6 @@ subType: settlement
 description: "A hill village of the Áuldalon interior, tucked into a fold of ground that has kept it off three centuries of raiders' roads—and keeps observances the kingdom's priests would rather not examine."
 tags: [village, hill, inland]
 data:
-  demonym: null
   lore: []
   parents: [auldalon]
   population: {actual: 280}

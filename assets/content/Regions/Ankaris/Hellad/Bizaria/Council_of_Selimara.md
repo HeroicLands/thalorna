@@ -7,7 +7,6 @@ description: "The governing council of the market town of Selímara on the inlan
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

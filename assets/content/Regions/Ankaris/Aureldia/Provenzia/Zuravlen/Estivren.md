@@ -6,7 +6,6 @@ subType: settlement
 description: "The upland sheep manor of Zuravlen—oldest of the three, poorest in coin, holding the summer pastures and the folding rights the orchards below cannot do without."
 tags: [village, hill]
 data:
-  demonym: null
   lore: []
   parents: [zuravlenrgn]
   population: {actual: 190}

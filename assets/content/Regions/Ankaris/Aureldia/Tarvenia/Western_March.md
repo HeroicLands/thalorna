@@ -6,7 +6,6 @@ subType: region
 description: "Tarvénia's side of the Provénzian frontier: high valleys under the Toravar's western arm, held by barons who go down the passes into the Talote every summer in a war neither crown declares."
 tags: [region, frontier, mountain]
 data:
-  demonym: null
   lore: []
   parents: [tarvenirgn]
   population: {actual: 11000}

@@ -6,7 +6,6 @@ subType: settlement
 description: "Trading Town"
 tags: [town, trading]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 5000}

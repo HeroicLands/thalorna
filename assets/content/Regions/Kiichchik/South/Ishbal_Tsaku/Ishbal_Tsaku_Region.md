@@ -7,7 +7,6 @@ description: "Snow-crowned mountains, terraced highlands and jungle river valley
 tags: [region]
 data:
   culture: southkiichchikclt
-  demonym: null
   lore: [southkiichchikclt]
   parents: [southkiichchik]
   population: {actual: null}

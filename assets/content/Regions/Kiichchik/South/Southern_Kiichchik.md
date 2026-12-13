@@ -7,7 +7,6 @@ description: "The southern reaches of Kì'ìch'chik, where mountains give way to
 tags: [region]
 data:
   culture: southkiichchikclt
-  demonym: null
   lore: [southkiichchikclt]
   parents: [kiichchik]
   population: {actual: 3500000}

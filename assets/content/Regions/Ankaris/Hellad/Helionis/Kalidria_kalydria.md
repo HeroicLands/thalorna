@@ -6,7 +6,7 @@ subType: polity
 description: "Cultural jewel of the Helionite city-states—oligarchy of patron-families whose theaters, sculptors, and the Academy of the Silver Veil set artistic fashion across western Ankaris, and whose hetairin graduates carry an unofficial intelligence web through every salon worth knowing."
 data:
   templatePriority: null
-  demonym: Kalidrian
+  english: {demonym: "Kalidrian", reading: ""}
   epithet: null
   symbol: null
   governance:

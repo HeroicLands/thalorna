@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "A stepped pyramid of black stone at the head of the deepest box canyon in the badlands of Ch'akul Tsa'kul, its upper faces fused and run like wax, where the fire dragon Nal'uk K'anul keeps his hoard."
 tags: [site, desert, ruin, temple, dragon]
-data:
-  demonym: null
-  lore: []
-  parents: [chakultzklrgn]
-  population: {actual: 0}
-  packFolder: chakultzakul
+data: {lore: [], parents: [chakultzklrgn], population: {actual: 0}, packFolder: chakultzakul}
 ---
 
 ## Overview {#overview}

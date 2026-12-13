@@ -6,7 +6,6 @@ subType: settlement
 description: "The fortress-capital of Shikhalaya, built across the throat of Suryadvar—citadel, customs-house and caravanserai, full for two months of the year and garrisoned for twelve."
 tags: [city, fortress, caravan, market, mountain]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [shikhalayaland]
   population: {actual: 40000}

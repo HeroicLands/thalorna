@@ -7,7 +7,6 @@ description: "The walled quarter of the port of Wongsen where the foreign mercha
 tags: [port, foreign]
 data:
   culture: tantsouclt
-  demonym: null
   lore: [humanflk]
   parents: [wongsen]
   population: {actual: null}

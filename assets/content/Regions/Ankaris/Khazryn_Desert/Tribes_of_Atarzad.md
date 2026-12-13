@@ -10,7 +10,6 @@ description: A confederation of twelve tribes who came to Tellumel as wanderers,
 tags: []
 data:
   templatePriority: null
-  demonym: Atarzád
   epithet: null
   symbol: null
   governance:

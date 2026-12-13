@@ -8,7 +8,6 @@ tags: [youweng, celestial-order, demon]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

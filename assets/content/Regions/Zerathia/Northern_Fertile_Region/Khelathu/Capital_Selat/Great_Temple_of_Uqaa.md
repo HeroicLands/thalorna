@@ -7,7 +7,6 @@ description: "The oldest and grandest sanctuary in the empire, a city of courts 
 tags: [temple, sacred, imperial]
 data:
   culture: khelathiclt
-  demonym: null
   lore: []
   parents: [yathtelgu]
   population: {actual: 0}

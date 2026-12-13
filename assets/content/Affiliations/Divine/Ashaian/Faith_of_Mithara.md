@@ -8,7 +8,6 @@ tags: [religion, creation]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The World's First Light
   symbol: A tree with roots entwined in a circle, eternally renewing itself
   governance:

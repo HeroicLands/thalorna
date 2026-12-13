@@ -6,7 +6,6 @@ subType: settlement
 description: "The High Jarl's seat in Nordmen-held Stormveld—a hall on the height, a harbor facing north, and the thrall quarters below."
 tags: [town, port, coastal]
 data:
-  demonym: null
   lore: []
   parents: [stormplain]
   routes:

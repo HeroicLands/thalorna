@@ -8,7 +8,6 @@ tags: [itzani, religion, law]
 data:
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A ball of black tree-gum resting on a cut sun-glyph
   governance:

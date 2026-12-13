@@ -6,7 +6,6 @@ subType: site
 description: "The gray swelling at the foot of Ne' Ch'akalkul's westernmost pyramid, where the court reckoners stand to watch the bright star rise: the one step in the city that no mason laid."
 tags: [site, strange, observatory]
 data:
-  demonym: null
   lore: []
   parents: [nechakalkul]
   population: {actual: 0}

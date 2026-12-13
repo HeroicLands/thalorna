@@ -7,7 +7,6 @@ description: "Sand seas, mesas and salt flats—the land of Ch'akul Tsa'kul, the
 tags: [region]
 data:
   borders: [{to: teyumirgn, bearing: N}]
-  demonym: null
   lore: []
   parents: [northkiichchik]
   population: {actual: 0}

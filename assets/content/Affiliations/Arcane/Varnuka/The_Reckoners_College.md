@@ -9,7 +9,6 @@ data:
   banner: faithbnr
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Reckoners' College
   symbol: A gnomon and the shadow it throws across a graduated arc
   governance:

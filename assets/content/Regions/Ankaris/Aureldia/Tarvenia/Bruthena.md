@@ -6,7 +6,6 @@ subType: settlement
 description: "The castle town at the last bridge over the Thalsira, where the river barges unload for the road to Valthari and the southern tower of Lyenrik's watch-chain looks over the salt marsh to the sea."
 tags: [town, castle, river, bridge]
 data:
-  demonym: null
   lore: []
   parents: [leonrik]
   population: {actual: 2500}

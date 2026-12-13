@@ -6,7 +6,6 @@ subType: settlement
 description: "A pottery-and-olive harbor on the coast of Bethua Region, east of Bethura."
 tags: [town, port]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 4100}

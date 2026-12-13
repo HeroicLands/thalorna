@@ -6,7 +6,6 @@ subType: region
 description: "A rich county of the Korvatis whose count, Melvare Elvanis, is a patron of the theater, careful of his private affairs, and courted by both parties of the Council for holding aloof from them."
 tags: [region]
 data:
-  demonym: null
   lore: []
   parents: [korvathis]
   population: {actual: 150000}

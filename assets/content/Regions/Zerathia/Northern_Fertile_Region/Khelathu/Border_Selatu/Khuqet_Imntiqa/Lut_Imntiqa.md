@@ -7,7 +7,6 @@ description: "An estate-town of date and barley land in Khuqet-Imntiqa Selat, tw
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [khuqetimntiqnome]
   population: {actual: 2800}

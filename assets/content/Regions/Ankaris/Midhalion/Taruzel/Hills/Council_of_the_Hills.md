@@ -8,7 +8,6 @@ tags: []
 data:
   culture: taruzelianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: "A ring of stones round a fire"
   governance:

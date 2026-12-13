@@ -6,7 +6,6 @@ subType: structure
 description: "An inherited work on the western shoulder of Kalihara's Massif, a floor of gray substance the size of a hall that does nothing anyone has seen, is tended harder than any other work on the island, and closes every Tenth-Year Walk."
 tags: [ithari-work, sacred, inland]
 data:
-  demonym: null
   lore: []
   parents: [klhrmassif]
   population: {actual: null}

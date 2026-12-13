@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: gewaatis
   templatePriority: null
-  demonym: null
   epithet: The Guiding Falcon
   symbol: Falcon in flight with a compass rose
   governance:

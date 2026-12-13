@@ -8,7 +8,6 @@ tags: [tribe, kubindo, court-keepers]
 data:
   templatePriority: null
   culture: kubindoclt
-  demonym: null
   epithet: null
   symbol: null
   governance:

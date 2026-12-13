@@ -6,7 +6,6 @@ subType: settlement
 description: "The Silver Citadel, a garrison town astride the League's principal eastern pass, whose mines pay for the League's defense."
 tags: [fortress, town]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 5500}

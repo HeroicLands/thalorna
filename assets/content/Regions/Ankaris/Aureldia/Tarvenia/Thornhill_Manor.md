@@ -6,7 +6,6 @@ subType: settlement
 description: "Lord Zurgade's manor on the Lyenrik plain a short ride north of Valthari, a fortified house, a village and a thorn-grown hill of hunting covert, whose hunts are kept by the huntswoman Zórila Dómivar and whose fortunes rise and fall with Tarvénian politics."
 tags: [manor]
 data:
-  demonym: null
   lore: []
   parents: [leonrik]
   population: {actual: 300}

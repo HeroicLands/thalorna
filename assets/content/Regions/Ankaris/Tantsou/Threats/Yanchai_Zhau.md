@@ -7,7 +7,6 @@ description: "A noble house of Tantsou of old standing, brought low in the Jade 
 data:
   culture: tantsouclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

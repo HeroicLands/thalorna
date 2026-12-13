@@ -7,7 +7,6 @@ description: "A quarry town in Legirusi Selat, below the white cliffs."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [legirusiselt]
   population: {actual: 7000}

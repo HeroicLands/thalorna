@@ -6,7 +6,6 @@ subType: site
 description: "A small village of no particular consequence, remembered chiefly because a celebrated performer once played there on a night he would rather forget"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [aukhelathrgq]
   population: {actual: null}

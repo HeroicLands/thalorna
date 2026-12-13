@@ -6,7 +6,6 @@ subType: settlement
 description: "Village a mile below the town, built of brick robbed from the ruins of the old kingdom."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 410}

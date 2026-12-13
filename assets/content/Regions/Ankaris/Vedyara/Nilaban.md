@@ -6,7 +6,6 @@ subType: settlement
 description: "Indigo village of the lower valley, which dyes for the weavers of Karpasagram."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 510}

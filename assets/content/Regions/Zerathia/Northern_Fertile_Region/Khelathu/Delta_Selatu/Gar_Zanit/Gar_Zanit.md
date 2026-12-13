@@ -7,7 +7,6 @@ description: "Selat capital of Gar-Zanit."
 tags: [city]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [garzanitselt]
   population: {actual: 34000}

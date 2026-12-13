@@ -7,7 +7,6 @@ description: "The Senali of Nelpesto, the largest enclave of Tantsou, whose Nelp
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

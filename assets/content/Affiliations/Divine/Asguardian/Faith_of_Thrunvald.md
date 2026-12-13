@@ -9,7 +9,6 @@ data:
   banner: faithbnr
   icon: thrunvald
   templatePriority: null
-  demonym: null
   epithet: The Thunderer
   symbol: Hammer stone (Thrúnhamarr) and sea shell
   governance:

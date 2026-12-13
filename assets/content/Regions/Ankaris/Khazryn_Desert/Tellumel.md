@@ -6,7 +6,6 @@ subType: region
 description: "The irrigated strip along the north foot of the Grazian Mountains—the well-watered oasis cities and gardens of the Tellumi and the Atarzád, claimed by both."
 tags: [region]
 data:
-  demonym: null
   lore: [humanflk, khzrnclndr]
   parents: [khzryndsrtrgn]
   borders: [{to: dkrqrrgn, bearing: N}, {to: graznmntns, bearing: S}]

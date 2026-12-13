@@ -7,7 +7,6 @@ description: "A well-station town in Iaqet-Leqa Selat, on the caravan track that
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [iaqetleqaslt]
   population: {actual: 3200}

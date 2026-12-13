@@ -6,7 +6,6 @@ subType: route
 description: "The river passage of the grain barges, from the landing of Zhitavesh down to the quays of Brelavesh, about five days downstream and twice that back, past the toll-houses of the river and the mills the two princes quarrel over."
 tags: [river, velanthia]
 data:
-  demonym: null
   lore: []
   parents: [velanthrgn]
   routes:

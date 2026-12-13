@@ -9,7 +9,6 @@ data:
   banner: faithbnr
   icon: motefnir
   templatePriority: null
-  demonym: null
   epithet: The Maker
   symbol: A clay mold and an unfinished casting
   governance:

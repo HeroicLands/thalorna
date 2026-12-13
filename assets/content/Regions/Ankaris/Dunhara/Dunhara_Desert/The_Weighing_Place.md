@@ -7,7 +7,6 @@ description: "The palm oasis of the tribes' judging poets, held by a poet-sorcer
 tags: [oasis, sorcery, raiders]
 data:
   culture: dunhariclt
-  demonym: null
   lore: []
   parents: [dunhardsrtrgn]
   population: {actual: 300}

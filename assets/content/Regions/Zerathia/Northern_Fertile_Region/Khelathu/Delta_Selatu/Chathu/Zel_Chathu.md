@@ -7,7 +7,6 @@ description: "A salt-town on the pans of Chathu Selat, a short march inland from
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [chathuselat]
   population: {actual: 7100}

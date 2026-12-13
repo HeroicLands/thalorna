@@ -6,7 +6,6 @@ subType: settlement
 description: "Village at the causeway that carries the Rajepur road over the flood channel."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 610}

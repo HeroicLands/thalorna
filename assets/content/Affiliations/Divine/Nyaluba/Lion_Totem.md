@@ -9,7 +9,6 @@ data:
   lang: nyal
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A lion's tooth on a plaited cord
   governance:

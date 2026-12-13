@@ -6,7 +6,6 @@ subType: settlement
 description: "The capital of Bhumipal and the only town on Vedyara's western shore—a court, a roadstead behind a sand spit, the salt pans, and the southern end of the march road."
 tags: [town, capital, coastal, port, market]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [bhumipalland, sandvsmdr]
   population: {actual: 12000}

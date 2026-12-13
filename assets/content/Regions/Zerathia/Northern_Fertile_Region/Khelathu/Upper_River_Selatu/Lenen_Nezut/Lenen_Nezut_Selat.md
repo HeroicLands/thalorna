@@ -7,7 +7,6 @@ description: "An old capital of a former dynasty, proud and faded; ram-cult and 
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 340000}

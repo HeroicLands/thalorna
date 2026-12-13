@@ -7,7 +7,6 @@ description: "Taruzelian maritime guild—war-veteran captains blurring legitima
 data:
   culture: taruzelianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

@@ -7,7 +7,6 @@ description: "The glacier-spring of the Sarveda, high on the Southern Wall above
 tags: [sacred, pilgrimage, inland]
 data:
   culture: osketclt
-  demonym: null
   lore: []
   parents: [graznmntns, sthrnwall]
   population: {actual: null}

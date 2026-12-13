@@ -6,7 +6,6 @@ subType: settlement
 description: "Seat of a mountain-and-river realm of fortress-cities, gold-working and absolute priestly control of trade."
 tags: [city]
 data:
-  demonym: null
   lore: []
   parents: [ixbaltzakurgn]
   population: {actual: 4500}

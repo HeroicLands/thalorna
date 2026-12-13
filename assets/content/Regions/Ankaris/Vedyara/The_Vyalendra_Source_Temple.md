@@ -7,7 +7,6 @@ description: "The Shaper's temple at the head of the Sarveda—rebuilt on the sa
 tags: [sacred, pilgrimage, mountain]
 data:
   culture: osketclt
-  demonym: null
   lore: []
   parents: [sarvaprbhv]
   population: {actual: null}

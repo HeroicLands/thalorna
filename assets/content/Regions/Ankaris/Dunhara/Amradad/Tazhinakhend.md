@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled market town of about 6,000 on an Amradi caravan road, where the grain of the longest wadi is threshed, stored and sent to the court's granaries."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [amradadrgn]
   population: {actual: 6000}

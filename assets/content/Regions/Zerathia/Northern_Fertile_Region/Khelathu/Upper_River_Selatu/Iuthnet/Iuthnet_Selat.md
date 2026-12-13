@@ -7,7 +7,6 @@ description: "Healing-temples and birth-shrines; the great cult of the mother-go
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 560000}

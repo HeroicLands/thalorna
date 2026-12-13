@@ -6,7 +6,6 @@ subType: site
 description: "The chartered campus of the Epistémion on Mernel, around the Circle of Marendas: the colleges, lecture halls, great reading-library and walled residence halls of the Empire's greatest university, with the domed chapter house of the Thordimalon among them, and no trade or workshop anywhere in it."
 tags: [district, university, orzara, vylaria]
 data:
-  demonym: null
   lore: []
   parents: [orzara]
   population: {actual: 12000}

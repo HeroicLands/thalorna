@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled marble-quarrying town of about 2,900 on a white cliff of the Helionite mountains, held by Marthelea, whose blocks go down a single paved road to the builders of Marthelea."
 tags: [town, mining]
 data:
-  demonym: null
   lore: []
   parents: [khaddaria]
   population: {actual: 2900}

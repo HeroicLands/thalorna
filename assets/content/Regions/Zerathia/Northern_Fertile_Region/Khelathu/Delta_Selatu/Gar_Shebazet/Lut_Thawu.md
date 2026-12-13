@@ -7,7 +7,6 @@ description: "A papyrus-cutting town in Gar-Shebazet Selat, a day downstream of 
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [garshebztslt]
   population: {actual: 7800}

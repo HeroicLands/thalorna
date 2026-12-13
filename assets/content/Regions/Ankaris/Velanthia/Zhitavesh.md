@@ -6,7 +6,6 @@ subType: settlement
 description: "The walled seat of the grain princedom, a town of the lowland belt with the prince's granary and the great granary monastery at its market square."
 tags: [town, velanthia]
 data:
-  demonym: null
   lore: []
   parents: [velanthrgn]
   routes:

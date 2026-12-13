@@ -6,7 +6,6 @@ subType: settlement
 description: "Rice terraces on the eastern shoulder of the gold mountain, the largest block of watered ground in the janpoda."
 tags: [village, mountain, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 870}

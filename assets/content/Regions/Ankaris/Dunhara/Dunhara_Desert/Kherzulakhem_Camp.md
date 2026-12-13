@@ -7,7 +7,6 @@ description: "The hunters' camp at the oasis of Kherzulakhem, where the Laws of 
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

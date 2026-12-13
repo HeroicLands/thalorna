@@ -6,7 +6,6 @@ subType: feature
 description: "The circle of tall mountains that closes the island of Kalihara on every side, its peaks wrapped in cloud for most of the year and visible from far out at sea."
 tags: [mountain, inland, coastal]
 data:
-  demonym: null
   lore: []
   parents: [kaliharargn]
   population: {actual: null}

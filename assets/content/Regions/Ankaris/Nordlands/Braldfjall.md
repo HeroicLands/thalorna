@@ -5,12 +5,7 @@ type: place
 subType: feature
 description: "The mountain of Svartbrandur's most sacred temple, the Flame Temple, whose high priests arm and guide the god's chosen."
 tags: []
-data:
-  demonym: null
-  lore: []
-  parents: [nrdlndsrgn]
-  population: {actual: 0}
-  packFolder: nordlands
+data: {lore: [], parents: [nrdlndsrgn], population: {actual: 0}, packFolder: nordlands}
 ---
 
 ## Overview {#overview}

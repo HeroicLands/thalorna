@@ -6,7 +6,6 @@ subType: settlement
 description: "Provénzia's ocean port on the northwestern gulf—an Élavendren city under Provénzian rule, trading north rather than south, and the site of a slow and unresolved quarrel over land, rights and tradition."
 tags: [city, port, coastal]
 data:
-  demonym: null
   lore: []
   parents: [sathvothe]
   routes:

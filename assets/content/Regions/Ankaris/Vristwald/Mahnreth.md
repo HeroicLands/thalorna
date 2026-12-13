@@ -6,7 +6,6 @@ subType: settlement
 description: "A refugee clearing in Skathwald that became a lasting Varokh village, which keeps an empty mound for the people the Grukar took."
 tags: [village, forest]
 data:
-  demonym: null
   lore: [rabbitttm]
   parents: [skathwald]
   population: {actual: 240}

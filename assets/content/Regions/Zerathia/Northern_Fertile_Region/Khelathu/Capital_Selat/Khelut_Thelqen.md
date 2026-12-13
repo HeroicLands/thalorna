@@ -6,7 +6,6 @@ subType: settlement
 description: "A hinterland village of the Capital Selat, rendering grain and beer to Galezkara and its temples"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [galezkaraslt]
   population: {actual: 480}

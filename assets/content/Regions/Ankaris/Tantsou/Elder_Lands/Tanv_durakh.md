@@ -6,7 +6,6 @@ subType: site
 description: "The Khazari stronghold at the western end of Tantsou's north-western mountain line, above the passes toward the Khazrin and the gate where the Celestial Road comes through the Palewall."
 tags: [mountain, frontier]
 data:
-  demonym: null
   lore: [flkkhazar]
   parents: [tantsouregin]
   population: {actual: 900}

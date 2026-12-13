@@ -6,7 +6,6 @@ subType: feature
 description: "The white peak, second of the seven peaks of the Tellumi roll, east of the snow peak above Ashkarad, with a band of pale rock across its face; the House of Ashkarad roots its genealogy in it."
 tags: [mountain]
 data:
-  demonym: null
   lore: []
   parents: [graznmntns]
   population: {actual: null}

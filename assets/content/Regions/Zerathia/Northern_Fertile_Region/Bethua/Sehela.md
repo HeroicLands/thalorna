@@ -6,7 +6,6 @@ subType: settlement
 description: "A small grain-village of Bethua's dry southern interior, kept alive by one of the longest lines of the engineer-priestesses' tunnel-wells and held by House Khalithon."
 tags: [village]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 650}

@@ -6,7 +6,6 @@ subType: feature
 description: "The red peak, fifth of the seven peaks of the Tellumi roll, whose western face turns red at sunset and whose melt is the last to reach the dry rim of the belt at Vahurdash; the House of Vahurdash roots its genealogy in it."
 tags: [mountain]
 data:
-  demonym: null
   lore: []
   parents: [graznmntns]
   population: {actual: null}

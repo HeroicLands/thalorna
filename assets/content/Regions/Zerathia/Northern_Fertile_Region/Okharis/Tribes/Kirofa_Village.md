@@ -6,7 +6,6 @@ subType: settlement
 description: "Orchard village of the Kirofa tribe among date palms on a river of Okharis."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 290}

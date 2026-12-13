@@ -7,7 +7,6 @@ description: "The council of the Republic of Ondareth at Thornburi, where some t
 data:
   culture: aelwythanclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A portico of four columns
   governance:

@@ -6,7 +6,6 @@ subType: feature
 description: "The strait between the Tantsou mainland and the Jenchai archipelago—storm-ridden water that has wrecked the empire's invasion fleets, and the busy, watched crossing on which the raids, the salt and the silver of both coasts move."
 tags: [strait, sea]
 data:
-  demonym: null
   lore: []
   parents: [ankrscntnnt]
   borders:

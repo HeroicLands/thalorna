@@ -6,7 +6,6 @@ subType: settlement
 description: "The castle town of House Tsuijai on the slope of Tsuijai—a granary, a hall and an armory below the mines, seat of the independent lord Tsuijai Rezo."
 tags: [town, castle, mining]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [tsuijai]
   population: {actual: 2600}

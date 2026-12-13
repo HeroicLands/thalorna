@@ -8,7 +8,6 @@ tags: [pantheon]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Minister of Dreams
   symbol: null
   governance:

@@ -6,7 +6,7 @@ subType: settlement
 description: "A free port on the east coast of a steep island off Élavendre, governed by a council of shipping houses, kept free by a navy far larger than the city, and in the last year of its Harbormaster's term."
 tags: [port, city]
 data:
-  demonym: Kalipsi
+  english: {demonym: Calypsan, reading: kuh-LIP-sun}
   lore: []
   parents: [calypsaisle]
   routes:

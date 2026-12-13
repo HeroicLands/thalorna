@@ -6,7 +6,7 @@ subType: settlement
 description: "The cultural heart of Taruzel on Tashilar's southern shore: a harbor of painted houses and open-air theaters, the Design Yards on its western arm, astronomers on its roofs, and a council that will not hand a fugitive back to the guilds he fled."
 tags: [city-state]
 data:
-  demonym: Bazunelian
+  english: {demonym: "Bazunelian", reading: ""}
   lore: [humanflk]
   parents: [tashilar]
   population: {actual: 150000}

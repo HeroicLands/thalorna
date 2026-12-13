@@ -6,7 +6,6 @@ subType: settlement
 description: "The craft city of Tellumel, second of the seven Tellumi cities, where master-craftsmen's councils rule the workshops and the Teghumod tribe holds the walls and the roads south."
 tags: [city, craft]
 data:
-  demonym: null
   lore: []
   parents: [swoasisbelt]
   population: {actual: 38000}

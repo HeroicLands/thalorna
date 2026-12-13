@@ -6,7 +6,6 @@ subType: settlement
 description: "A market town of Salkalon's inland estate country, where the grain, wool and leather that feed the ports are sold, and whose estate-lords look inland toward Hilen and speak for the war with Taruzel that the coast's merchants fear."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [salkhalon]
   population: {actual: 4000}

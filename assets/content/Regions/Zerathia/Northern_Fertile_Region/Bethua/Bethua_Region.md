@@ -6,7 +6,7 @@ subType: region
 description: The central coast of Zerathia's northern shore, between Okharis and Au'Khelathu, and the engineered interior behind it—the widest and most reliable of the fertile littoral, held by the Matriarchy of Bethua.
 tags: [region]
 data:
-  demonym: Bethuan
+  english: {demonym: "Bethuan", reading: "BETH-oo-un"}
   lore: [humanflk]
   parents: [nrthrnfrtlrgn, xerathia]
   borders:

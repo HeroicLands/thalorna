@@ -8,7 +8,6 @@ tags: [celestial-official, celestial-order, first-classifier, apex-of-hierarchy]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The First Classifier
   symbol: A coiled gold dragon enclosing an empty ivory tablet
   governance:

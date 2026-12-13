@@ -6,7 +6,6 @@ subType: settlement
 description: "A town of presses and oil-merchants in Hilen's olive country, among groves of very old trees, whose press-owning families guard their groves and pressing-rights jealously and whose sealed amphorae of oil travel across the Vilérian Sea."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [hylen]
   population: {actual: 5000}

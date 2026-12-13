@@ -6,7 +6,6 @@ subType: polity
 description: "The seven guild masters who govern the port town of Sharimun from the guild hall on its harbor square, keep its beacon and its magistrates' bench, and leave the Confederation's court across the square to the Arbitrators."
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

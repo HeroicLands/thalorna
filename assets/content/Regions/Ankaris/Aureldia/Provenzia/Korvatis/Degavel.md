@@ -6,7 +6,6 @@ subType: region
 description: "An earldom of the Korvatis held by Rutal Pélanvri, Earl of Degavel and First Peer, the leading lord of the south and the Count of Atavel's rival, whose family carries the Tarvénian frontier."
 tags: [region]
 data:
-  demonym: null
   lore: []
   parents: [korvathis]
   population: {actual: 300000}

@@ -5,7 +5,6 @@ type: place
 subType: region
 description: The ocean-facing western reach of Vristwald, where forest landings carry Varokh goods into Nordmal trade.
 data:
-  demonym: null
   lore: [varokhiclt]
   parents: [vrystwald]
   population: {actual: null}

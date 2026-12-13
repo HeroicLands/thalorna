@@ -10,7 +10,6 @@ data:
   banner: khelathubnr
   icon: gargezrulutu
   templatePriority: null
-  demonym: null
   epithet: House of the Red Land
   symbol: null
   governance:

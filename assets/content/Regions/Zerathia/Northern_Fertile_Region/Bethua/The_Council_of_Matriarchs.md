@@ -8,7 +8,6 @@ tags: [trade, bethuan]
 data:
   culture: bethuanclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

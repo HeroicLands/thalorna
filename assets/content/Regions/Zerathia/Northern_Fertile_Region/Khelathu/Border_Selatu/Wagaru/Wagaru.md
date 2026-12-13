@@ -7,7 +7,6 @@ description: "Selat capital of Wagaru."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [wagaruselat]
   population: {actual: 5100}

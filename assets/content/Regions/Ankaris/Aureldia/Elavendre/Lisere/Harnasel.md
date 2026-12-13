@@ -6,7 +6,6 @@ subType: settlement
 description: "The beacon village nearest Olvalonke on the Lísere coast, which bakes the bread the Wardens' night watch at the Fen Door lives on and keeps its lamps lit every night of the winter."
 tags: [village, coastal]
 data:
-  demonym: null
   lore: []
   parents: [lisere]
   routes:

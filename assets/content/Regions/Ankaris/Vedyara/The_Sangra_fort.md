@@ -7,7 +7,6 @@ description: "The Mahva-Sangra's one standing garrison—a stone work on the col
 tags: [fortress, military, inland]
 data:
   culture: hvarnclt
-  demonym: null
   lore: []
   parents: [graznmntns, estrnreach]
   population: {actual: null}

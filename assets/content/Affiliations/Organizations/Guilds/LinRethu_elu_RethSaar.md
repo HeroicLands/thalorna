@@ -8,7 +8,6 @@ tags: [generated]
 data:
   culture: khelathiclt
   templatePriority: null
-  demonym: ""
   epithet: null
   symbol: null
   governance:

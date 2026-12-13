@@ -6,7 +6,6 @@ subType: settlement
 description: "Fishing village on the bank itself, the one Rajapuri settlement the river has moved twice."
 tags: [village, river, fishing]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 350}

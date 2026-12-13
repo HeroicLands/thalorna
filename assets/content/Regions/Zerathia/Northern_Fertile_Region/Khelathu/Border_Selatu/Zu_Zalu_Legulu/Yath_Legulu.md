@@ -7,7 +7,6 @@ description: "Yath-Legulu is the portage town at the foot of the cataract in Zu-
 tags: [town, port]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [zuzalulegulunome]
   population: {actual: 4600}

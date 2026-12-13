@@ -6,7 +6,6 @@ subType: site
 description: "The river port of Orzara beneath Nerval, on the River Circle by the river gate: the quays where the grain barges land by night, the state granaries under seal, the warehouses and fish-market, the watermen and porters, and the walled Strangers' Row of registered foreign traders."
 tags: [district, port, orzara, vylaria]
 data:
-  demonym: null
   lore: []
   parents: [orzara]
   population: {actual: 40000}

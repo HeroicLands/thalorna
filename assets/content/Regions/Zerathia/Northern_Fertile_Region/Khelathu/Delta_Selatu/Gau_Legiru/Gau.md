@@ -7,7 +7,6 @@ description: "Market & Temple City"
 tags: [city, market, temple]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [gaulegirunome]
   population: {actual: 45000}

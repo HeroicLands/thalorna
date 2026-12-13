@@ -7,7 +7,6 @@ description: "Lies."
 tags: [demon-lord, youweng, celestial-order]
 data:
   templatePriority: null
-  demonym: null
   epithet: The Forger of False Records
   symbol: A vermillion seal pressed reversed in black ink
   governance:

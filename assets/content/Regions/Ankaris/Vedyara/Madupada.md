@@ -6,7 +6,6 @@ subType: settlement
 description: "Orchard and bee-keeping village of the northern hills, whose wax goes to the fletchers for their bindings."
 tags: [village, hill, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 380}

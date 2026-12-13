@@ -6,7 +6,6 @@ subType: settlement
 description: "A hinterland village of the Capital Selat, one of the ring that feeds Galezkara"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [galezkaraslt]
   population: {actual: 640}

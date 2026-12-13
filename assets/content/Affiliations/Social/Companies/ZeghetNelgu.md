@@ -9,7 +9,6 @@ data:
   culture: khelathiclt
   banner: khelathubnr
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

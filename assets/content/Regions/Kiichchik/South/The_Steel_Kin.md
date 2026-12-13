@@ -8,7 +8,6 @@ tags: [guild, smith]
 data:
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: Six coals in a covered jar
   governance:

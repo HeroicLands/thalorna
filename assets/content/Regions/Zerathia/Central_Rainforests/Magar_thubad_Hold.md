@@ -7,7 +7,6 @@ description: "The Khazari hold of Magar-thubád, governed by the council of its 
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

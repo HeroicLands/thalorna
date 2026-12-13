@@ -6,7 +6,6 @@ subType: settlement
 description: "A vine-and-barley town of the coastal hills of Bethua Region."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 3900}

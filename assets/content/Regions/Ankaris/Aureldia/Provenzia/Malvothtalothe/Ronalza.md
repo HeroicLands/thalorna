@@ -6,7 +6,6 @@ subType: route
 description: "The eastern of Provénzia's two northern passes, a miners' and shepherds' trail from the head of Leravren's mountain road through the high mining valleys and over a snowbound saddle into the Áelendan Tribal Lands of Élavendre, open only in high summer."
 tags: [road, mountain, border]
 data:
-  demonym: null
   lore: []
   parents: [leravren]
   routes:

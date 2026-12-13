@@ -7,7 +7,6 @@ description: "A spring-side town in Gar-Lut Selat, built on a mound above a mine
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [garlutselat]
   population: {actual: 3200}

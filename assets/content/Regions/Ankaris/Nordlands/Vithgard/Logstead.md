@@ -6,7 +6,6 @@ subType: settlement
 description: "The law-stead of Vithgard, where the kingdom's ting sits, Eidgar's hov keeps its oaths, and the Order of the Sworn Hand keeps its mother-hall."
 tags: []
 data:
-  demonym: null
   lore: []
   parents: [vithgard]
   population: {actual: 700}

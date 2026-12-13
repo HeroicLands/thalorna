@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: wethur
   templatePriority: null
-  demonym: null
   epithet: Lord of Silent Passage
   symbol: Black hawk with gold-tipped wings
   governance:

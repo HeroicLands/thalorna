@@ -6,7 +6,6 @@ subType: structure
 description: "The crown's market ground at Chendrapur—where the rough stone is assayed and sold, where every foreign trade in the city is done in the open, and where nobody's charter reaches."
 tags: [market, trading, craft]
 data:
-  demonym: null
   lore: []
   parents: [chendrapur2]
   population: {actual: null}

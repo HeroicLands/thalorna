@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: pelgun
   templatePriority: null
-  demonym: null
   epithet: The Fertility-God
   symbol: null
   governance:

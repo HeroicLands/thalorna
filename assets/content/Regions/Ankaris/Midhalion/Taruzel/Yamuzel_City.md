@@ -6,7 +6,6 @@ subType: settlement
 description: "The Confederation's naval stronghold on the narrows between the islands of Taruzel: a fortress over the strait, the yards that build the fleet, admirals' houses on the height, and a Veterans' Quarter where the war's children have come of age."
 tags: [town, naval]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [khamisar]
   population: {actual: 9900}

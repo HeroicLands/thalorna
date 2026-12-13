@@ -7,7 +7,6 @@ description: "The Dawn Place: the Dawn People's village that the men from the wa
 tags: [village]
 data:
   culture: osetakonaclt
-  demonym: null
   lore: [osetakonaclt]
   parents: [tsiorhenrgn]
   population: {actual: 900}

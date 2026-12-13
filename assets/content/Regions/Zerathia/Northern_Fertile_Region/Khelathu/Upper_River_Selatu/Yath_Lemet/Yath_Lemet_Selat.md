@@ -7,7 +7,6 @@ description: "The smallest upper selat; a narrow gorge-stretch where the valley 
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 80000}

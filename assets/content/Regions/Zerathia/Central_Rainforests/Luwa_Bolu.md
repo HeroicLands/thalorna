@@ -6,7 +6,6 @@ subType: feature
 description: "The great river of the northern forest, which rises beside the Leopard King's valley, runs through the river-keepers' reach and the gorge-folk's landings, and leaves the forest at its northern edge to become the Zumelesh."
 tags: [river, rainforest]
 data:
-  demonym: null
   lore: []
   parents: [cntrlrnfrsts]
   population: {actual: null}

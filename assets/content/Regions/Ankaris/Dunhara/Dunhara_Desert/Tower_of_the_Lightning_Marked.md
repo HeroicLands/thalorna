@@ -7,7 +7,6 @@ description: "A storm-blasted spire on the Pale Floor where the Storm Cults of B
 tags: [tower, storm, salt-flat, haunted]
 data:
   culture: dunhariclt
-  demonym: null
   lore: []
   parents: [dunhardsrtrgn]
   population: {actual: 0}

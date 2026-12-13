@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: qearet
   templatePriority: null
-  demonym: null
   epithet: Keeper of Truth and Harmony
   symbol: Two account tablets level on a beam over a post, one ruled and one blank
   governance:

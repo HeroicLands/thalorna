@@ -6,7 +6,7 @@ subType: region
 description: "The western continent: five northern nations bound by a compact, a desert that filters the trade between north and south, the Itsani city-states and the southern wastelands."
 tags: [continent, kiichchik]
 data:
-  demonym: Kì'ìch'chik
+  english: {demonym: "Kiichchik", reading: "ki-ICH-chik", plural: "Kiichchik"}
   lore: [humanflk, kiichchikclt]
   parents: [worldthlrn]
   population: {actual: 35500000}

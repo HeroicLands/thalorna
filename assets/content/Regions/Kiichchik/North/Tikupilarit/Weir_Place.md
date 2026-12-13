@@ -7,7 +7,6 @@ description: "Weir Place: a river village of the Lake Tundra, behind its salmon 
 tags: [village]
 data:
   culture: tikupilaritclt
-  demonym: null
   lore: [tikupilaritclt]
   parents: [taluqnapiqrgn]
   population: {actual: 300}

@@ -6,7 +6,6 @@ subType: settlement
 description: "Charcoal village at the forest edge, and the jewelers' supplier in the long quarrel over the cutting-rotation."
 tags: [village, mountain, woodland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 440}

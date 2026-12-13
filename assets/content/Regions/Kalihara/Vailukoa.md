@@ -6,7 +6,6 @@ subType: settlement
 description: "A reef village on Kalihara's eastern coast, between Nalurithan and the approaches off Thilvari, beside a current-stone that has run intermittently for a generation, where the island's pilots are raised."
 tags: [village, coastal, reef, fishing]
 data:
-  demonym: null
   lore: []
   routes: [{to: nalurithan, bearing: S, mode: land, days: 1, terrain: [coast]}]
   parents: [kaliharargn]

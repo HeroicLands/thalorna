@@ -6,7 +6,6 @@ subType: settlement
 description: "The temple-seat of the Rajepur Janpoda, standing in the street-plan of the royal capital the sabhra dissolved."
 tags: [town, river, sacred, market]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 1800}

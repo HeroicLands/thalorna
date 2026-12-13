@@ -6,7 +6,6 @@ subType: settlement
 description: "The first and holiest of the seven Tellumi cities, a spring city under the Vurinkarvem cliff, held by the Atarzád since the Breaking and the seat of the Tellumi Confederation in everything but fact."
 tags: [oasis, settlement]
 data:
-  demonym: null
   lore: []
   parents: [swoasisbelt]
   population: {actual: 60000}

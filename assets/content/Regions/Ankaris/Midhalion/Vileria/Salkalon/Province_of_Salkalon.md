@@ -6,7 +6,7 @@ subType: polity
 description: "The maritime province of the Vilérian Empire—its coast lined with shipyards, naval bases, fishing towns, and cosmopolitan trade harbors, its interior given to agrarian estates; Viléria's face to the sea and its most commercially minded region."
 data:
   templatePriority: null
-  demonym: Vilérian
+  english: {demonym: Vylarian, reading: vy-LAIR-ee-un}
   epithet: null
   symbol: null
   governance:

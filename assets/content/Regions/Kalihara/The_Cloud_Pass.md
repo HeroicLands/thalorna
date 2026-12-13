@@ -6,7 +6,6 @@ subType: feature
 description: "The eastern pass over Kalihara's Ring, from the ridges behind Ilovanu to the terraces of the Bowl, held by the lineage Avoluthei and wrapped in cloud for most of the year."
 tags: [pass, mountain, inland]
 data:
-  demonym: null
   lore: []
   parents: [klhrring]
   population: {actual: null}

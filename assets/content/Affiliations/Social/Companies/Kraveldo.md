@@ -8,7 +8,6 @@ tags: [company, mercenary, tarvenia]
 data:
   culture: tarvenanclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

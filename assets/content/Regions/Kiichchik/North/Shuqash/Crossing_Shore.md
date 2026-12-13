@@ -7,7 +7,6 @@ description: "The Crossing Shore: a small town on the westernmost headland of th
 tags: [village]
 data:
   culture: shuqashclt
-  demonym: null
   lore: [shuqashclt]
   parents: [shuqhalaqrgn]
   population: {actual: 600}

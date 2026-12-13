@@ -7,7 +7,6 @@ description: "Destruction."
 tags: [demon-lord, youweng, celestial-order]
 data:
   templatePriority: null
-  demonym: null
   epithet: The Burning Dissolution
   symbol: A black flame consuming a folded ivory petition
   governance:

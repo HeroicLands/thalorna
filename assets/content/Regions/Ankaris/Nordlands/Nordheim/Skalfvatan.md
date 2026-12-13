@@ -6,7 +6,6 @@ subType: feature
 description: "The frozen border lake between Nordheim and Malagna where King Gnirthorv of Malagna and eleven hundred men went through the ice in 386 AF: a blood-field of the recurrence, with a ring of headland stones on the Malagnan shore, eleven hundred names and one blank."
 tags: [feature, lake, blood-field]
 data:
-  demonym: null
   lore: [nordheimnclt, bloodfield]
   parents: [nordheim]
   population: {actual: 0}

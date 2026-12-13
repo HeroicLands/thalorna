@@ -6,7 +6,6 @@ subType: settlement
 description: "Perisa is the greatest of the aqueduct-head towns, where the main northern channel leaves the hills for the plain, a long day inland from Bethura."
 tags: [town, market]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 8500}

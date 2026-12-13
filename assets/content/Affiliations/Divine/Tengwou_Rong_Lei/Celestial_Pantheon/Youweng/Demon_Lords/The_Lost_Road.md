@@ -7,7 +7,6 @@ description: "Misdirection."
 tags: [demon-lord, youweng, celestial-order]
 data:
   templatePriority: null
-  demonym: null
   epithet: The Lost Road
   symbol: A black signpost pointing in three directions at once, none inscribed
   governance:

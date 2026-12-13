@@ -8,7 +8,6 @@ tags: [tribe]
 data:
   culture: dunhariclt
   templatePriority: null
-  demonym: Shavend
   epithet: null
   symbol: null
   governance:

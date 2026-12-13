@@ -6,7 +6,6 @@ subType: settlement
 description: "Doulwen, the seat of Doulwen Province in the west of Tantsou, where the caravans of the Celestial Road unload below the passes; about 150,000 people."
 tags: [city, seat, caravan]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [doulwenbsns]
   population: {actual: 150000}

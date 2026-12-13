@@ -7,7 +7,7 @@ description: "A steep, thin-soiled island seventy-five miles off Élavendre's no
 tags: [region, island, coastal]
 data:
   culture: kalipsanclt
-  demonym: Kalipsi
+  english: {demonym: "Calypsan", reading: "kuh-LIP-sun"}
   lore: [humanflk, calypsacivilwar]
   parents: [aureldirgn]
   routes: [{to: elavendre, bearing: S, mode: ship, days: 2, terrain: [open-sea, coast]}]

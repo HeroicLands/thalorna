@@ -7,7 +7,6 @@ description: "A temple-city deep in the Bharavaban, swallowed by the forest, whe
 tags: [ruin, forest, haunted, sacred]
 data:
   culture: vedyariclt
-  demonym: null
   lore: []
   parents: [bharavaban]
   population: {actual: null}

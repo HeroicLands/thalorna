@@ -6,7 +6,6 @@ subType: site
 description: "The white-stone quarry of Zu-Zel-Iaqtet, cutting the block that faces the empire's great works"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [zuzeliaqtetnome]
   population: {actual: null}

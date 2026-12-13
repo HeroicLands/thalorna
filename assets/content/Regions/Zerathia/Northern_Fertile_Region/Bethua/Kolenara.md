@@ -6,7 +6,6 @@ subType: settlement
 description: "Kolenara is the market town on the Marches road, on the eastern edge of the cultivated strips of Bethua Region, where herders from the dry south bring wool, hides and cattle."
 tags: [town, market]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 6700}

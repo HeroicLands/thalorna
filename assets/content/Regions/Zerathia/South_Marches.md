@@ -6,7 +6,7 @@ subType: region
 description: The dry borderlands south of Bethua—hot chaparral and scrub between the matriarchy's settled frontier and the rainforest margin, ranged by pastoral nomad clans who pay Bethua tribute and keep their own ways.
 tags: [region]
 data:
-  demonym: Marcher
+  english: {demonym: "Marcher", reading: ""}
   lore: [humanflk]
   parents: [xerathia]
   borders:

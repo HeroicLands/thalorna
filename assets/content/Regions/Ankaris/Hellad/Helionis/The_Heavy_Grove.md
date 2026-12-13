@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "Olive terraces on the valley side of Ghenthos where a Ghenthan mage-warlord's working drew the roots of the trees through a sleeping legion and the city's own militia in 322 BF: a quickening blood-field, slight, whose trees bear double and grow through the bones of the dead."
 tags: [blood-field, battlefield, hellad]
-data:
-  demonym: null
-  lore: []
-  parents: [helionis]
-  population: {actual: null}
-  packFolder: helionis
+data: {lore: [], parents: [helionis], population: {actual: null}, packFolder: helionis}
 ---
 
 The pickers of [[place-athenikos2|Ghenthos]] go up into the Heavy Grove at first light in the harvest month and come down before the sun is off the terraces, carrying more fruit than any other grove in the valley gives. The **Heavy Grove** is a blood-field of the quickening, slight, and the gentlest of the three fields the war with the [Vilérian Republic]{.name data-type="affiliation/polity"} left in [[place-helionis|Helionis]]. A legion and the citizen militia of [[affiliation-athenikos|Ghenthos]] died in it in one night in 322 BF, and the trees grew through them.

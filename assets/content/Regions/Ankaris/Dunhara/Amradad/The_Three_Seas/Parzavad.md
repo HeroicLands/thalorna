@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled oasis town of about 3,500 on the open plain between the Bitter Sea and the Mirror Sea, where the herding clans sell their flocks at the autumn fair and pay the herd tax, and which lives on the herders' trade."
 tags: [town, oasis]
 data:
-  demonym: null
   lore: []
   parents: [threeseas]
   population: {actual: 3500}

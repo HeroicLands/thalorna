@@ -6,7 +6,6 @@ subType: settlement
 description: "Fortified Town / Capital"
 tags: [village, capital, fortified]
 data:
-  demonym: null
   lore: []
   parents: [vithgard]
   population: {actual: 700}

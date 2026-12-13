@@ -6,7 +6,7 @@ subType: region
 description: Crossroads region of southern Ankaris—a transitional zone of city-states, trade routes, and mixed faiths between Aureldia and the eastern realms.
 tags: [region]
 data:
-  demonym: Helládian
+  english: {demonym: "Helladian", reading: ""}
   lore:
     - humanflk
     - heladwells

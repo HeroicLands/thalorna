@@ -5,12 +5,7 @@ type: place
 subType: feature
 description: "The river that bounds the Garskald's hunting grounds to the south, where elk cross and a Vilérian logging camp has begun felling sacred trees."
 tags: [river]
-data:
-  demonym: null
-  lore: [varokhiclt]
-  parents: [vrystwald]
-  population: {actual: 0}
-  packFolder: vrystwald
+data: {lore: [varokhiclt], parents: [vrystwald], population: {actual: 0}, packFolder: vrystwald}
 ---
 
 ## Overview {#overview}

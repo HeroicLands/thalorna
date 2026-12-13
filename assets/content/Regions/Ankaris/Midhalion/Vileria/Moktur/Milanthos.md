@@ -6,7 +6,6 @@ subType: settlement
 description: "A farming village on the Tirellan circuit whose elder, a retired militia commander, shelters the healer-priest Azendas Damator."
 tags: [village, farming]
 data:
-  demonym: null
   lore: []
   parents: [moktur]
   population: {actual: 400}

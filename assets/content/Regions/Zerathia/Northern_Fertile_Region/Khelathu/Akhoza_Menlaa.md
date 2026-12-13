@@ -6,7 +6,6 @@ subType: site
 description: "A site the Khelathi keep out of every record, of which the embalmers say a circle works there against the balance between the living and the dead"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [aukhelathrgq]
   population: {actual: null}

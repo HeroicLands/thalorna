@@ -7,7 +7,6 @@ description: "An estate-town of Zu-Ger Selat with a granary that the royal funer
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [zugernome]
   population: {actual: 6100}

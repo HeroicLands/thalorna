@@ -7,7 +7,6 @@ description: "The Ruwozi paramount's great cattle-fold in the central grasslands
 tags: [village, seat]
 data:
   culture: nyalubaclt
-  demonym: null
   lore: []
   parents: [sthrnsvnhs]
   population: {actual: 700}

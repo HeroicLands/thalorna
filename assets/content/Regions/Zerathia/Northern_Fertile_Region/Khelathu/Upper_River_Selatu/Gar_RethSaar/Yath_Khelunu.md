@@ -6,7 +6,6 @@ subType: settlement
 description: "A farm village of Gar-Reth'Sa'ar within reach of Khelunu, lodging pupils' families and drawing its trade from the schools"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [garrethsaarnome]
   population: {actual: 450}

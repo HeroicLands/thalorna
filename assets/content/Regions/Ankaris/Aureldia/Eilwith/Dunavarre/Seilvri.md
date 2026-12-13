@@ -8,7 +8,6 @@ tags: [tribe]
 data:
   culture: seilvriclt
   templatePriority: null
-  demonym: Seilvri
   epithet: null
   symbol: null
   governance:

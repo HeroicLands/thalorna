@@ -6,7 +6,6 @@ subType: region
 description: "The hill country of Taruzel's three larger islands above the last terraces: limestone ridges, oak and thyme, wells sold by the skin, the ruined forts of the Eastern Line, and the camps of the Qazishuni, the Saliruni and the Haduruni, who keep their own council."
 tags: [region, hill, inland]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [taruzelrgn]
   population: {actual: 240000}

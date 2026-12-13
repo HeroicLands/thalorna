@@ -6,7 +6,6 @@ subType: settlement
 description: "A lumber settlement at the forest's edge in the Nartun Kingdom, all sawpits, timber yards and smoking charcoal clamps, whose fellers, sawyers and charcoal-burners work stands the prior marks and answer to a knight of the Flame."
 tags: [village, lumber, forest]
 data:
-  demonym: null
   lore: []
   parents: [nartumkngdm]
   population: {actual: 300}

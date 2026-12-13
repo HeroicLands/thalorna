@@ -6,7 +6,6 @@ subType: site
 description: "A hall under a hill in the southern Áuldalon forest margin, reached by a swept Vilérian path, where the drovers say old soldiers keep the door and offer bread that no one should accept."
 tags: [hill, haunted, ruin]
 data:
-  demonym: null
   lore: []
   parents: [auldalon]
   population: {actual: null}

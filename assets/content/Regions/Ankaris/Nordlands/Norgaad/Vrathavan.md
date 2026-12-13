@@ -6,7 +6,6 @@ subType: settlement
 description: "Fortified Harbor Town"
 tags: [port, village, fortified]
 data:
-  demonym: null
   lore: []
   parents: [norgaad]
   population: {actual: 800}

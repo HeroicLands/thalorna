@@ -6,7 +6,6 @@ subType: settlement
 description: "The Walled City: K'ankul's harbor town on the sea-cliffs, walled on three sides and open to the sea on the fourth, whose lamp temple guides canoes through the one gap in the reef."
 tags: []
 data:
-  demonym: null
   lore: []
   parents: [kankulrgn]
   population: {actual: 1500}

@@ -8,7 +8,6 @@ tags: [organization, arcane, guild, vylaria, midhalion]
 data:
   culture: vylarianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

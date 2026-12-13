@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "A round of dark water off the western cliffs of the Isle of Kalipsa where the lead finds no bottom, nothing it takes washes ashore, and a galley of the city's navy came home this autumn with its oars sheared and three men gone from the benches."
 tags: [coastal]
-data:
-  demonym: null
-  lore: []
-  parents: [calypsaisle]
-  population: {actual: null}
-  packFolder: calypsa
+data: {lore: [], parents: [calypsaisle], population: {actual: null}, packFolder: calypsa}
 ---
 
 ## Overview {#overview}

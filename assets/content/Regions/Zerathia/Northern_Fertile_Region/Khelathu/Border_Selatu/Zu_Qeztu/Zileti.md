@@ -7,7 +7,6 @@ description: "Selat capital of Zu-Qeztu."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [zuqeztunome]
   population: {actual: 4700}

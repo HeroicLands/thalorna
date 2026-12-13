@@ -14,7 +14,6 @@ tags: []
 data:
   culture: byzarianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

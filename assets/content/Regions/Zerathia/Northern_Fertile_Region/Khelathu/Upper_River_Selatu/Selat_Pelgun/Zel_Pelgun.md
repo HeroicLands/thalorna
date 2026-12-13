@@ -7,7 +7,6 @@ description: "A caravan-yard town in Selat-Pelgun, at the end of the eastern des
 tags: [town, market]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [selatpelgunnome]
   population: {actual: 6400}

@@ -6,7 +6,6 @@ subType: settlement
 description: "The cherry town of the eastern uplands above Lake Tiravel—the last market before the Tarvénian passes, whose year is set by the blossom and the campaign season together."
 tags: [town, hill, frontier]
 data:
-  demonym: null
   lore: []
   parents: [talothe]
   routes: [{to: durvalis, bearing: E, mode: land, days: 2, terrain: [hills, road]}]

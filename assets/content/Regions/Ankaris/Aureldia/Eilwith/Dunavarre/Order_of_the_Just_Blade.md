@@ -8,7 +8,6 @@ tags: [military, religion]
 data:
   culture: aelwythanclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A sword upright between the two faces of Árdavon's mask, one serene and one stern
   governance:

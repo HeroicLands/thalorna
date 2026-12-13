@@ -7,7 +7,6 @@ description: "The Senali of Orvakkasto, the smallest enclave of Tantsou and the 
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

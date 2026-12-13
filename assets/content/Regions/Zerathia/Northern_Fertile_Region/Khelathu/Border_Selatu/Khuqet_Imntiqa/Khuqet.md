@@ -7,7 +7,6 @@ description: "Selat capital of Khuqet-Imntiqa."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [khuqetimntiqnome]
   population: {actual: 4700}

@@ -8,7 +8,6 @@ tags: [celestial-order, elemental-lord, water]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Lord of Water
   symbol: A silver droplet falling onto an unrolled ivory scroll
   governance:

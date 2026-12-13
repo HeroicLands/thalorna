@@ -7,7 +7,6 @@ description: "The slab at the head of the Chandramahi's source—gray, warm, giv
 tags: [sacred, strange, inland]
 data:
   culture: osketclt
-  demonym: null
   lore: []
   parents: [graznmntns, sthrnwall]
   population: {actual: null}

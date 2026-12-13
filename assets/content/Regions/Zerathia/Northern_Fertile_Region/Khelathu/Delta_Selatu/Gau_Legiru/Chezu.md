@@ -7,7 +7,6 @@ description: "Wine Town"
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [gaulegirunome]
   population: {actual: 9900}

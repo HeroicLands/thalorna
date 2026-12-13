@@ -6,7 +6,6 @@ subType: region
 description: The Bizarian League's southern frontier district—dry pastoral upland and hunting country on the caravan road from Karvashion toward Dunhara, held in common by its village councils.
 tags: [region]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [byzariargn]
   borders: [{to: amradadrgn, bearing: S}]

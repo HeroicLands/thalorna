@@ -6,7 +6,6 @@ subType: settlement
 description: "The bamboo village of the upper Sarveda, whose groves supply the staves every Danurkot bow is made from."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 890}

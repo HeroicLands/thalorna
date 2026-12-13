@@ -6,7 +6,6 @@ subType: settlement
 description: "The principal Osket village, above the throat of Suryadvar—stacked stone on a south-facing slope, full for two months of the year and shut for ten."
 tags: [village, caravan, inland]
 data:
-  demonym: null
   lore: []
   parents: [graznmntns, sthrnwall]
   population: {actual: 640}

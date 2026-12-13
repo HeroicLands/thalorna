@@ -6,7 +6,6 @@ subType: site
 description: "A ring of carved boundary stones on the outer margin of the Silver Forests, with an empty keepers' lodge at its edge, that holds the ground of a fae hunter which takes whoever walks alone inside it."
 tags: [woodland, sacred, haunted]
 data:
-  demonym: null
   lore: []
   parents: [silvrfrsts]
   population: {actual: null}

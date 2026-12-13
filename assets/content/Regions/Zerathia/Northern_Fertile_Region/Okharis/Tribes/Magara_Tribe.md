@@ -7,7 +7,6 @@ description: A warlike horse-breeding tribe of the Okharis plains, keepers of th
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

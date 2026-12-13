@@ -8,7 +8,6 @@ tags: [company, mercenary, vylaria, orzara]
 data:
   culture: vylarianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

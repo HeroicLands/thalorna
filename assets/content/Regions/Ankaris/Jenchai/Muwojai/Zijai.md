@@ -6,7 +6,6 @@ subType: region
 description: "Zijai, the cedar mountain of the interior of the great island beside the Emperor's own Zojai, with the omen-readers' observatory on its summit."
 tags: [mountain, volcanic, interior, observatory]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [jenchairgn]
   population: {actual: 42000} # computed from the people of the domain the mountain carries

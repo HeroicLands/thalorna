@@ -9,7 +9,6 @@ data:
   banner: faithbnr
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Altitude Ushtakas
   symbol: A fire kept under a stone lid, with the smoke drawn sideways by wind
   governance:

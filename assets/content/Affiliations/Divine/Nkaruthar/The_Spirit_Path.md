@@ -11,7 +11,6 @@ tags: [nkaruthar, religion]
 data:
   culture: okharinclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A stone cairn with a single flame-mark cut into its capstone
   governance:

@@ -4,7 +4,6 @@ name: {full: The Silver Forests}
 type: place
 subType: region
 data:
-  demonym: null
   lore: []
   parents: [alndntrblnds]
   population: {actual: 6500}

@@ -6,7 +6,6 @@ subType: settlement
 description: "Sembari is the grain-market town of Okharis, among the barley and sorghum fields near Wámbuchi Village."
 tags: [town, market]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 5000}

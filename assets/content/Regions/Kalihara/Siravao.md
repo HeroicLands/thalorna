@@ -6,7 +6,6 @@ subType: settlement
 description: "In the valley behind Vasuran at the foot of the Southern Stair."
 tags: [city, market]
 data:
-  demonym: null
   lore: []
   parents: [klhrsthstr]
   population: {actual: 16000}

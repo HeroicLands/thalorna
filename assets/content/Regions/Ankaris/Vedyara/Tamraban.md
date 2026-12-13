@@ -6,7 +6,6 @@ subType: settlement
 description: "The smelting village below the panning ground, whose furnaces make the best iron in inland Vedyara."
 tags: [village, mountain, mining]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 910}

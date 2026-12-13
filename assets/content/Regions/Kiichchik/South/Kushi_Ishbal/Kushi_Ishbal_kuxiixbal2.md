@@ -6,7 +6,6 @@ subType: settlement
 description: "Seat of the plateau realm, a thin-aired garrison city that outfits expeditions into the southern wastes."
 tags: [city]
 data:
-  demonym: null
   lore: []
   parents: [kuxiixbalrgn]
   population: {actual: 2300}

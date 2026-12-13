@@ -7,7 +7,7 @@ description: "The Last Shore, the southernmost shell town of the One Fire, among
 tags: [town]
 data:
   culture: tokchiliclt
-  demonym: Koyoli
+  english: {demonym: "Koyoli", reading: ""}
   lore: [tokchiliclt]
   parents: [koyalorgn]
   population: {actual: 2000}

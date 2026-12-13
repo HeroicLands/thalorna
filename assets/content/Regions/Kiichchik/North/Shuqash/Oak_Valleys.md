@@ -7,7 +7,7 @@ description: "Oak-studded foothills, a great reed-marsh valley and the snow moun
 tags: [region]
 data:
   culture: shuqashclt
-  demonym: Tulishash
+  english: {demonym: "Tulishash", reading: ""}
   lore: [shuqashclt]
   parents: [northkiichchik]
   population: {actual: 120000}

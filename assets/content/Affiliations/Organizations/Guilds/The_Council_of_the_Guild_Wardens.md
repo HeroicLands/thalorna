@@ -8,7 +8,6 @@ tags: [organization, taruzel, midhalion, guild, confederation, post-imperial]
 data:
   culture: taruzelianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

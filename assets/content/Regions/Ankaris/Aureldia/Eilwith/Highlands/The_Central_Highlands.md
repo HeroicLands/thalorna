@@ -6,7 +6,6 @@ subType: region
 description: "The warm open uplands at the middle of Eilwìth, between Ondareth and the western shore of Lake Eilìssa—rising above the coastal fog into the clearest and kindest weather on the island, and held by no realm."
 tags: [region, hill, inland]
 data:
-  demonym: null
   lore: []
   parents: [eilwith]
   borders:

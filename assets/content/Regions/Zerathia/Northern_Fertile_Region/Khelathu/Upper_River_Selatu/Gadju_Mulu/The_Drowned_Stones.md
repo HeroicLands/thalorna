@@ -6,7 +6,6 @@ subType: site
 description: "Stone walls carved with symbols that are not Khelathi, standing beneath the waterline in the southern marsh inside the Zeghet'Nelgu's charter, with lights that move under the water at night; the temples will not date them."
 tags: [ruin, river, inland]
 data:
-  demonym: null
   lore: []
   parents: [gadjumuluslt]
   population: {actual: null}

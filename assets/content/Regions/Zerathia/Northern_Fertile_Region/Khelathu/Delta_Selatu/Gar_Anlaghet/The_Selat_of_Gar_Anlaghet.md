@@ -7,7 +7,7 @@ description: "The chief delta selat of Au'Khelathu—richest and most cosmopolit
 data:
   banner: khelathubnr
   templatePriority: null
-  demonym: Khelathi
+  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   epithet: null
   symbol: null
   governance:

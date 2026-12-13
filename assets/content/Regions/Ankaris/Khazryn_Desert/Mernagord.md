@@ -6,7 +6,6 @@ subType: settlement
 description: "The largest oasis still ruled by a Tellumi prince, at the western end of Tellumel by the salt pans and the Western Descent, and the first city a caravan meets coming over the range."
 tags: [oasis, settlement]
 data:
-  demonym: null
   lore: []
   parents: [swoasisbelt]
   population: {actual: 30000}

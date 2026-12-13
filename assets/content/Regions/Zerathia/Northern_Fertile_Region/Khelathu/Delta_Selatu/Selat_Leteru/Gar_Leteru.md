@@ -7,7 +7,6 @@ description: "A pilgrims' lodging town on the mainland shore in Selat-Leteru, op
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [selatleterunome]
   population: {actual: 3500}

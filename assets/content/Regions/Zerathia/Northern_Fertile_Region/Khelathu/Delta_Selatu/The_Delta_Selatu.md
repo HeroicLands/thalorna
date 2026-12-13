@@ -7,7 +7,7 @@ description: "The wealthiest and most cosmopolitan class of Khelathi selatu—th
 data:
   banner: khelathubnr
   templatePriority: null
-  demonym: Khelathi
+  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   epithet: null
   symbol: null
   governance:

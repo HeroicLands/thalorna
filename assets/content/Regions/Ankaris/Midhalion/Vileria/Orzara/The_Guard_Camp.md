@@ -6,7 +6,6 @@ subType: settlement
 description: "The Thaurzurgalis, fortified barracks of the Sorvan—the imperial guard—set on the palace hill within Arvon; the armed heart from which the throne enforces its grip on its own capital, and the one fortress inside the Inner Wall."
 tags: [settlement, town, vylaria, imperial, orzara, military, fortress]
 data:
-  demonym: null
   lore: []
   parents: [orzara]
   population: {actual: 5000}

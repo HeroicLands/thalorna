@@ -7,7 +7,6 @@ description: "“The Great Land”—an ancient royal selat and old burial-groun
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 520000}

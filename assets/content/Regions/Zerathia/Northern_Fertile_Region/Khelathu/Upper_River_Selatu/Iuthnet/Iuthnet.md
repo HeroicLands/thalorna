@@ -7,7 +7,6 @@ description: "Selat capital of Iuthnet, seat of the chief temple of Uzn'era, the
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [iuthnetselat]
   population: {actual: 8000}

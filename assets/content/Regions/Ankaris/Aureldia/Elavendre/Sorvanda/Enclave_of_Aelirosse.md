@@ -7,7 +7,6 @@ description: "The Senali of Aelirosse in the Silver Forests, governed by their o
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

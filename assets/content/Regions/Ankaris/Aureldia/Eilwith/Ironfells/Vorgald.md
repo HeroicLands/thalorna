@@ -6,7 +6,6 @@ subType: settlement
 description: "A Khazari hold in the eastern heights of the Aiòrnfells—known to exist, effectively impossible to reach, and holding no relationship with any realm on Eilwìth."
 tags: [sacred, mountain]
 data:
-  demonym: null
   lore: []
   parents: [ironfells]
   population: {actual: 2000}

@@ -7,7 +7,6 @@ description: "Thunderbird Beach: the island village of the Thunderbird House, wh
 tags: [town]
 data:
   culture: kelwanukclt
-  demonym: null
   lore: [kelwanukclt]
   parents: [yatsalargn]
   population: {actual: 1800}

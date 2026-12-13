@@ -6,7 +6,6 @@ subType: polity
 description: "The western march of Provénzia, held for the Crown by Avaarl Zilavren, Earl of Hárivren, from the city of Hárivren, with the Barony of Zuravlen held of the Earl."
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

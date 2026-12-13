@@ -6,7 +6,6 @@ subType: settlement
 description: "A city of merchant houses above the grain valleys of Alessa, where the great families live over their counting rooms, buy art to be seen buying it and quietly move their money out of an empire they no longer trust to last."
 tags: [city, merchant]
 data:
-  demonym: null
   lore: []
   parents: [alyssa]
   population: {actual: 25000}

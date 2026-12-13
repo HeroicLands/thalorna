@@ -6,7 +6,6 @@ subType: settlement
 description: "The capital of Élavendre—a river metropolis fifteen miles up the Berav from the sea, seat of the crown, and home of the largest Epistémion campus outside the Vilérian Empire."
 tags: [city, port, river]
 data:
-  demonym: null
   lore: []
   parents: [ellive]
   population: {actual: 55000}

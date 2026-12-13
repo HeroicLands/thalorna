@@ -6,7 +6,6 @@ subType: polity
 description: "A district of Kalihara, an assembly of delegates from its lineage villages and market towns, seated at Koathivai."
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

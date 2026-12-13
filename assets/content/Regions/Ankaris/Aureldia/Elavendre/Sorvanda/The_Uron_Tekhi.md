@@ -5,12 +5,7 @@ type: place
 subType: feature
 description: "An ancient tree in the Silver Forests, older than the tribes, in which a spirit of the same name is seated."
 tags: []
-data:
-  demonym: null
-  lore: [uronspr]
-  parents: [silvrfrsts]
-  population: {actual: null}
-  packFolder: elavendre
+data: {lore: [uronspr], parents: [silvrfrsts], population: {actual: null}, packFolder: elavendre}
 ---
 
 The Uron Tekhi is a single vast tree standing alone in a clearing of [[place-silvrfrsts|the Silver Forests]] that nothing else grows in.

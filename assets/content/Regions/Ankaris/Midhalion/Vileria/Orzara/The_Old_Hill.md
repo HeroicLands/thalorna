@@ -5,12 +5,7 @@ type: place
 subType: feature
 description: "The Old Hill of Orzara, where the Republic's city stood before the Founder walled Arvel; its early monuments weather unrepaired, its Circle has gone shabby, and its old Senate hall stands empty above its cellars."
 tags: [hill, vylaria, orzara]
-data:
-  demonym: null
-  lore: [eaglecityrse]
-  parents: [sixhillsvyl]
-  population: {actual: 0}
-  packFolder: vylaria
+data: {lore: [eaglecityrse], parents: [sixhillsvyl], population: {actual: 0}, packFolder: vylaria}
 ---
 
 ## Overview {#overview}

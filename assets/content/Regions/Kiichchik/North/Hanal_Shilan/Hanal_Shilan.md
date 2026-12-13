@@ -6,7 +6,6 @@ subType: settlement
 description: "The trading settlement of the contested river frontier, where the goods of the Maple People, the One Fire and the plains change hands."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [hanalxilanrgn]
   population: {actual: 1200}

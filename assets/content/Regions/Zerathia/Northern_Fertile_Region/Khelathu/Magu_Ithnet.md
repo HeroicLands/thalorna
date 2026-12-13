@@ -6,7 +6,6 @@ subType: feature
 description: "A fresh lake of about 4,100 square miles in the western desert of Au'Khelathu, filled by a canal from the Zumelesh, with the reclaimed estates that feed the capital on its eastern shore."
 tags: [feature, lake]
 data:
-  demonym: null
   lore: [khelathiclt]
   parents: [aukhelathrgq]
   population: {actual: null}

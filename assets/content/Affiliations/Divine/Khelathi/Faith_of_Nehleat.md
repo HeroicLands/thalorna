@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: nehleat
   templatePriority: null
-  demonym: null
   epithet: Guardian of Night Visions
   symbol: Sleeper's headrest cradled in a crescent, with a small four-pointed vigil-star above
   governance:

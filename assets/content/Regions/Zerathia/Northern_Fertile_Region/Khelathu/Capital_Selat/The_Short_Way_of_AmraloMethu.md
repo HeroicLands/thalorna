@@ -7,7 +7,6 @@ description: "The stub of a Way off the death-road at Zu-Gezer where the Viléri
 tags: [necropolis, tomb]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [zugezer]
   population: {actual: null}

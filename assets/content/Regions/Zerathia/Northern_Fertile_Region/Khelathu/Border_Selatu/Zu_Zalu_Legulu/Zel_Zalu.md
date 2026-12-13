@@ -7,7 +7,6 @@ description: "A river-terrace town in Zu-Zalu-Legulu Selat, where the valley nar
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [zuzalulegulunome]
   population: {actual: 5700}

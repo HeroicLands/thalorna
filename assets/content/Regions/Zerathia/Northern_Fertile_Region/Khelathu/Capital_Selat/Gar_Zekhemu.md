@@ -6,7 +6,6 @@ subType: settlement
 description: "A grain-village of 180 people in the farm-and-market country around Galezkara"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [galezkaraslt]
   population: {actual: 180}

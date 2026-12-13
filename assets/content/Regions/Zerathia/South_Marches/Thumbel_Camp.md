@@ -6,7 +6,6 @@ subType: settlement
 description: "A Dorumbe clan's tents around a rock-cistern in the western belt of the South Marches, where the clan's pens stand beside the water."
 tags: [camp, well, south-marches]
 data:
-  demonym: null
   lore: []
   parents: [sthmrchsrgn]
   population: {actual: 900}

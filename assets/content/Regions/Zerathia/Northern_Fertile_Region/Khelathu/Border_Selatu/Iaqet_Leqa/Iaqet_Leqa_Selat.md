@@ -7,7 +7,6 @@ description: "Eastern desert wells and quarry-roads; a dry, sun-burned garrison 
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 210000}

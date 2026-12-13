@@ -6,7 +6,6 @@ subType: settlement
 description: "On the northern lake shore beside the Kuathivil's oldest stand."
 tags: [city, market]
 data:
-  demonym: null
   lore: []
   parents: [klhrlake]
   population: {actual: 14000}

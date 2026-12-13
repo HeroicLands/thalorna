@@ -6,7 +6,7 @@ subType: settlement
 description: "Tarvénia's richest port, a free city of 45,000 on the sandy southern coast, governed by the merchant houses of the Konsezarath under a royal charter and distrusted by the mountain lords."
 tags: [city, free, port]
 data:
-  demonym: Valtharin
+  english: {demonym: "Valtharin", reading: ""}
   lore: []
   parents: [tarvenirgn]
   population: {actual: 45000}

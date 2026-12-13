@@ -8,7 +8,6 @@ tags: []
 data:
   culture: vylarianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A blue anchor inside a ring of rope
   governance:

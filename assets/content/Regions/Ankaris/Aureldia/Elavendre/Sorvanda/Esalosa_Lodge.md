@@ -6,7 +6,6 @@ subType: settlement
 description: "Áelendan settlement and ceremonial center"
 tags: [settlement]
 data:
-  demonym: null
   lore: []
   parents: [alndntrblnds]
   population: {actual: 1500}

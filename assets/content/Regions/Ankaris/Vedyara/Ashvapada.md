@@ -6,7 +6,6 @@ subType: settlement
 description: "The horse fair of the march, where the road turns west under the foothills—the crown's second escort-stage, and the largest gathering of animals anywhere in Vedyara."
 tags: [town, market, caravan, frontier]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [bhumipalland]
   population: {actual: 3200}

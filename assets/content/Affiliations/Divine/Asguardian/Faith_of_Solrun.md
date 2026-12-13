@@ -9,7 +9,6 @@ data:
   banner: faithbnr
   icon: solrun
   templatePriority: null
-  demonym: null
   epithet: The Golden One
   symbol: Rose petal and silver coin
   governance:

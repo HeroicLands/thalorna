@@ -8,7 +8,7 @@ tags: [host, velanthia]
 data:
   culture: velanthclt
   templatePriority: null
-  demonym: Sevretian
+  english: {demonym: "Sevretian", reading: ""}
   epithet: null
   symbol: null
   governance:

@@ -6,7 +6,6 @@ subType: settlement
 description: "A small village of the Bizarian hinterland that lives off the fortified compound of the Iron Wolves Company just outside it."
 tags: [village]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 600}

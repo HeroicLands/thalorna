@@ -6,7 +6,6 @@ subType: region
 description: "The cold forest that fills the northern third of the Khazrin—taiga, bog and frozen coast, held by small bands of sealers, fishers and deer hunters who answer to no one."
 tags: [region]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [khzryndsrtrgn]
   borders: [{to: hskrrgn, bearing: S}, {to: velanthrgn, bearing: W}]

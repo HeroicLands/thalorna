@@ -8,7 +8,6 @@ tags: [varnuka, deity, order, prosperity]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Eternal Preserver
   symbol: A balanced scale encircled by wheat
   governance:

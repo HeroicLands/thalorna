@@ -6,7 +6,6 @@ subType: region
 description: "Yujai, the volcanic mountain of the south coast of the great island, above the best harbor in the realm and the terraces of House Wojai."
 tags: [mountain, coastal, volcanic, port]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [jenchairgn]
   population: {actual: 70000} # computed from the people of the domain the mountain carries

@@ -6,7 +6,6 @@ subType: polity
 description: "The council of the heads of the twelve greatest guilds, which governs the League town of Bizaris through its guilds."
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

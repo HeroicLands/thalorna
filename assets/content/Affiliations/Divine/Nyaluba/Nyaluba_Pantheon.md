@@ -8,7 +8,6 @@ tags: [nyaluba, religion, totemic]
 data:
   culture: nyalubaclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

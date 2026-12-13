@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: azuathis
   templatePriority: null
-  demonym: null
   epithet: The Devouring Shadow
   symbol: Coiled serpent encircling a shattered star
   governance:

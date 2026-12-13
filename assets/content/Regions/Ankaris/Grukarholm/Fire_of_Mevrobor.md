@@ -8,7 +8,6 @@ tags: []
 data:
   culture: velanthclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

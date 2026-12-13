@@ -6,7 +6,6 @@ subType: settlement
 description: "Pulse village of the higher ground, which carries the janpoda through a failed rice year."
 tags: [village, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 490}

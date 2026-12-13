@@ -6,7 +6,6 @@ subType: settlement
 description: "The harbor town of Lísere Bay, where the north's salt-fish and ship timber go out, the Kalipsan trade comes in under no flag, and a guarded boom shuts the harbor on the first fire of a raid."
 tags: [town, coastal]
 data:
-  demonym: null
   lore: []
   parents: [lisere]
   routes:

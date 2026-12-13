@@ -6,7 +6,6 @@ subType: settlement
 description: "A grain-and-flour town at the head of a canal on the plain of Bethua Region."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 5500}

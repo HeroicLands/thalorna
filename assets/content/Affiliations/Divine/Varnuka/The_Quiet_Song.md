@@ -8,7 +8,6 @@ tags: [varnuka, faith, movement, devotional]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Lamp-sitters
   symbol: A plain undyed cord wound over the wrist
   governance:

@@ -6,7 +6,6 @@ subType: settlement
 description: "A highland village of Eskarath built round a spring with a shrine to its spirit, whose water and pasture the neighboring clans share by an order the Water-Warden keeps."
 tags: [village, mountain]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [eskarath]
   population: {actual: 600}

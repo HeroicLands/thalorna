@@ -5,7 +5,7 @@ type: place
 subType: structure
 description: "The monastery of the Eastern Rite at Argirteikhos that keeps the gate-book of everything that crosses the pass, the Life of its gate-stander Kitvarion, and a sealed book of the second winter's dead that it will not open."
 tags: [temple, monastery, byzaria, hellad]
-data: {demonym: null, lore: [], parents: [argyrteikhos2], packFolder: byzaria}
+data: {lore: [], parents: [argyrteikhos2], packFolder: byzaria}
 ---
 
 ## Overview {#overview}

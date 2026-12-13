@@ -8,7 +8,6 @@ tags: [clan, nyaluba]
 data:
   culture: nyalubaclt
   templatePriority: null
-  demonym: null
   epithet: The Crocodile-Clan
   symbol: null
   governance:

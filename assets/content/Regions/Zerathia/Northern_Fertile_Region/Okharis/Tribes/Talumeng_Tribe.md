@@ -7,7 +7,6 @@ description: A cattle-herding tribe of the open Okharis plains, the largest of t
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

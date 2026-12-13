@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled fort town of about 4,500 on a spit of the Far Sea, where the Khazrin road leaves the Kingdom, living on the tolls and trade of the camel trains and fed by grain carried east from Dorvakhend."
 tags: [town, caravan]
 data:
-  demonym: null
   lore: []
   parents: [threeseas]
   population: {actual: 4500}

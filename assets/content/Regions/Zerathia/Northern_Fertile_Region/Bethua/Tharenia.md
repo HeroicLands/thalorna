@@ -6,7 +6,6 @@ subType: settlement
 description: "Tharenia is the second port of the Matriarchy, on a sheltered bay a day's sail east of Bethura."
 tags: [town, port]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 9900}

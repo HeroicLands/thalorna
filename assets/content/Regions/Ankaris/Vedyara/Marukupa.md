@@ -6,7 +6,6 @@ subType: settlement
 description: "The last Vedyari wells on the march road, where the foothills give out and the sand begins—a well-village, a company post, and the Sameja's tower above it."
 tags: [village, oasis, caravan, frontier]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [bhumipalland]
   population: {actual: 900}

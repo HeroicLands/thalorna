@@ -7,7 +7,6 @@ description: "Birches, a Birch People village on the last edge of the forest, wh
 tags: [town]
 data:
   culture: osetakonaclt
-  demonym: null
   lore: [osetakonaclt]
   parents: [kahnionrgn]
   population: {actual: 1000}

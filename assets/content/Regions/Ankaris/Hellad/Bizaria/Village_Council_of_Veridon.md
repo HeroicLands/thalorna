@@ -7,7 +7,6 @@ description: "The governing council of the company village of Veridon in the Biz
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

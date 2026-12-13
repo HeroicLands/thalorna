@@ -5,12 +5,7 @@ type: place
 subType: feature
 description: "The fan of channels, reed-marsh and mudflat where the River Vilaris meets the Vilérian Sea below Elissara—eel-fishers' and smugglers' country, and one of the great Talimari nurseries of the sea."
 tags: []
-data:
-  demonym: null
-  lore: []
-  parents: [vylarisrvr, salkhalon]
-  population: {actual: null}
-  packFolder: vylaria
+data: {lore: [], parents: [vylarisrvr, salkhalon], population: {actual: null}, packFolder: vylaria}
 ---
 
 ## Overview {#overview}

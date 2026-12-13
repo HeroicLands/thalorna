@@ -6,7 +6,6 @@ subType: route
 description: "The shore road of Lísere, running behind the shingle from the Lirve border through the beacon villages and the harbor town of Sarmelis to the border fort at the head of the bay, and watched along its length by the beacon chain."
 tags: [road, coastal]
 data:
-  demonym: null
   lore: []
   parents: [lisere]
   routes:

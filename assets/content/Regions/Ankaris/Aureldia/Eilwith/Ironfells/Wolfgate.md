@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "Crag caves in the eastern Sùndòrfells above the path from Sùndòrgeit to the Vardain valleys, whose Grukar nest preys on smugglers and on the thralls who run from Stormveld."
 tags: [lair, mountain, pass, frontier]
-data:
-  demonym: null
-  lore: [grukarfolk]
-  parents: [sunderfells]
-  population: {actual: null}
-  packFolder: eilwith
+data: {lore: [grukarfolk], parents: [sunderfells], population: {actual: null}, packFolder: eilwith}
 ---
 
 ## Overview {#overview}

@@ -8,7 +8,6 @@ tags: [tribe]
 data:
   culture: kelgarclt
   templatePriority: null
-  demonym: Kelgar
   epithet: null
   symbol: null
   governance:

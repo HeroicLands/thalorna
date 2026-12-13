@@ -6,7 +6,6 @@ subType: settlement
 description: "A salt-and-fishing port on the western coast of Bethua Region, a day's ride from Oshira."
 tags: [town, port]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 5200}

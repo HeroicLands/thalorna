@@ -7,7 +7,6 @@ description: "An oasis market town in Khuqet-Imntiqa Selat, a week of dry track 
 tags: [town, market]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [khuqetimntiqnome]
   population: {actual: 3500}

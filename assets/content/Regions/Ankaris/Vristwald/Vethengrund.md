@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "A hidden bottom land of ancient springs, the Sacred Pools, held to be the dwelling of water spirits who guard knowledge of the natural world."
 tags: [sacred, forest]
-data:
-  demonym: null
-  lore: [varokhiclt]
-  parents: [vrystwald]
-  population: {actual: 0}
-  packFolder: vrystwald
+data: {lore: [varokhiclt], parents: [vrystwald], population: {actual: 0}, packFolder: vrystwald}
 ---
 
 ## Overview {#overview}

@@ -9,7 +9,6 @@ data:
   banner: faithbnr
   icon: eidgar
   templatePriority: null
-  demonym: null
   epithet: The Just
   symbol: Iron scale and oath ring
   governance:

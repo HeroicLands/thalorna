@@ -8,7 +8,6 @@ tags: []
 data:
   culture: vylarianclt
   templatePriority: null
-  demonym: null
   epithet: The Knights of the Flame
   symbol: A lamp burning on a white field
   governance:

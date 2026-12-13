@@ -8,7 +8,7 @@ tags: [region, Ankaris, East, Empire, Caste-System, Celestial-Religion]
 data:
   icon: null
   templatePriority: null
-  demonym: Tantsou
+  english: {demonym: Tantsou, reading: TANT-soo, plural: Tantsou}
   epithet: null
   symbol: null
   governance:

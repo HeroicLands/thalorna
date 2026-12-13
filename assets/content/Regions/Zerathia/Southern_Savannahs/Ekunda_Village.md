@@ -6,7 +6,6 @@ subType: settlement
 description: "Village of the Ékunda tribe, one of the settled communities of the Southern Savannahs and the tribe's seat."
 tags: [village]
 data:
-  demonym: null
   lore: []
   parents: [sthrnsvnhs]
   population: {actual: 400}

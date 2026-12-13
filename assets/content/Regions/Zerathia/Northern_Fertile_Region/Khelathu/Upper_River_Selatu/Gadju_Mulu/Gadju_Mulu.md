@@ -7,7 +7,6 @@ description: "Selat capital of Gadju-Mulu, seat of the chief temple of Thuba'i, 
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [gadjumuluslt]
   population: {actual: 6100}

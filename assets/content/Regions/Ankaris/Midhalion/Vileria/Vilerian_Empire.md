@@ -6,7 +6,7 @@ subType: polity
 description: "The declining empire of the Vilérian peninsula—four provinces under an Orzas, a Senate and the Thordimalon, still spanning half of Ankaris on its own maps and the eternal pretender to universal rule."
 data:
   templatePriority: null
-  demonym: Vilérian
+  english: {demonym: Vylarian, reading: vy-LAIR-ee-un}
   epithet: null
   symbol: null
   governance:

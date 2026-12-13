@@ -6,7 +6,6 @@ subType: settlement
 description: "The downstream village of Rajepur, whose Rasikara cremation-ground receives the dead of every constituent village."
 tags: [village, river, sacred]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 780}

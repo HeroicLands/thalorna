@@ -6,7 +6,6 @@ subType: settlement
 description: "Ritual Site / Ancient Settlement"
 tags: [settlement]
 data:
-  demonym: null
   lore: []
   parents: [nordheim]
   population: {actual: 300}

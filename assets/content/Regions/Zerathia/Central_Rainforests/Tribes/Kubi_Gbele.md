@@ -6,7 +6,6 @@ subType: settlement
 description: "The court of the great tree, a giant hardwood whose lowest boughs hang with the Gbelela's offerings and whose stand is the tribe's boundary."
 tags: [camp, rainforest]
 data:
-  demonym: null
   lore: []
   parents: [cntrlrnfrsts]
   population: {actual: 90}

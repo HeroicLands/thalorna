@@ -6,7 +6,6 @@ subType: region
 description: "Zenjai, the volcanic mountain of the cold north of the great island—one harvest a year on its terraces, timber and horse pastures above them."
 tags: [mountain, volcanic, highland]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [jenchairgn]
   population: {actual: 52000} # computed from the people of the domain the mountain carries

@@ -8,7 +8,6 @@ tags: [military, religion]
 data:
   culture: provenzianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A brand held upright in a mailed fist, its fire burning straight
   governance:

@@ -7,7 +7,6 @@ description: "Confusion."
 tags: [demon-lord, youweng, celestial-order]
 data:
   templatePriority: null
-  demonym: null
   epithet: The Unsorted
   symbol: Scattered ivory tiles falling from a broken black brush
   governance:

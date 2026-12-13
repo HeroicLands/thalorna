@@ -6,7 +6,7 @@ subType: region
 description: "The land of the Kingdom of Dúnavarre, Eilwìth's south-eastern coast: sheltered harbors and fertile coastal plains facing Élavendre across the water, manorial estates in the river valleys, and in the west the forest of Teilvari, where the Order of the Just Blade makes war on the Seilvri."
 tags: [region, coastal]
 data:
-  demonym: Dúnavarran
+  english: {demonym: "Dunavarran", reading: ""}
   lore: [humanflk]
   parents: [eilwith]
   borders:

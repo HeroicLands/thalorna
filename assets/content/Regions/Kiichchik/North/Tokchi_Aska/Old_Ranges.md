@@ -7,7 +7,7 @@ description: "Long worn ridges of oak, hickory and chestnut east of the great ri
 tags: [region]
 data:
   culture: tokchiliclt
-  demonym: Tokchili
+  english: {demonym: "Fire People", reading: "FIRE PEE-pul", plural: "Fire People"}
   lore: [tokchiliclt]
   parents: [tokchiaskargn]
   population: {actual: 330000}

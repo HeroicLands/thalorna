@@ -6,7 +6,6 @@ subType: settlement
 description: "A Varokh village in Falkhaven."
 tags: [village, forest]
 data:
-  demonym: null
   lore: [eaglettm]
   parents: [falkhaven]
   population: {actual: 340}

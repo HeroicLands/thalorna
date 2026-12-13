@@ -6,7 +6,6 @@ subType: settlement
 description: "The iron town of Asturath, a day's climb below Lezkora on the plateau road, whose forges make the crossbows and blades the mountain companies carry abroad."
 tags: [town, mountain]
 data:
-  demonym: null
   lore: []
   parents: [asturath]
   population: {actual: 5000}

@@ -6,7 +6,6 @@ subType: site
 description: "The hidden seat of a forest tribe whose sorcerer-leader is said to take the leopard's shape, and to whom its neighbors bring gifts out of fear."
 tags: [hidden]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [cntrlrnfrsts]
   population: {actual: 400}

@@ -7,7 +7,6 @@ description: "The largest Senali enclave of Zerathia, deep in the rainforest bet
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

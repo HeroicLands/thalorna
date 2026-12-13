@@ -7,7 +7,6 @@ description: "A dry lake of white salt wider than a day's ride in the far south 
 tags: [salt-flat, storm]
 data:
   culture: dunhariclt
-  demonym: null
   lore: []
   parents: [dunhardsrtrgn]
   population: {actual: 0}

@@ -6,7 +6,6 @@ subType: settlement
 description: "The great city of Provénzia's western march and seat of its Earl—an old inland stronghold turned administrative capital, host of the Lordeme every fifth year, and the one place in Ankaris where the Black Flame is held openly by a man nobody can touch."
 tags: [city, inland, river]
 data:
-  demonym: null
   lore: []
   parents: [zuravlenrgn]
   routes:

@@ -6,7 +6,6 @@ subType: settlement
 description: "The southern conclave of the Senali in Kì'ìch'chik, in the great swamp of the lowland below K'ushi Ish'bal's plateau, the last green country north of the wastes."
 tags: [village, swamp]
 data:
-  demonym: null
   lore: [flksenali]
   parents: [kuxiixbalrgn]
   population: {actual: 110, apparent: null}

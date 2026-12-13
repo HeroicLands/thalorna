@@ -6,7 +6,6 @@ subType: structure
 description: "Odvar's hall at the center of Valsal, where the Valdrengir are seated by worth and feasted every night."
 tags: [asguardian]
 data:
-  demonym: null
   lore: []
   parents: [valsal]
   population: {actual: null}

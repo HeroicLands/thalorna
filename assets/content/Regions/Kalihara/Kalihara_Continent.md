@@ -6,7 +6,7 @@ subType: region
 description: A large tropical island in the western ocean, four hundred and fifty to seven hundred miles west of Okharis and Provénzia and about a week's sail in fair weather—one ancient civilization that counts itself older than the Elder Races' arrival, closed to outsiders except through a few controlled ports on its eastern coast.
 tags: [continent, kalihara]
 data:
-  demonym: Kaliharan
+  english: {demonym: "Kaliharan", reading: "kal-ih-HAR-un"}
   lore: [humanflk]
   parents: [worldthlrn]
   population: {actual: 3000000}

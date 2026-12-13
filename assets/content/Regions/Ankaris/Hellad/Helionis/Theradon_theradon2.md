@@ -6,7 +6,6 @@ subType: settlement
 description: "An inland Helionite town of terraced marble, old libraries and a Epistémion chapterhouse, whose citizens consider themselves qualified to instruct everyone else."
 tags: [city-state, town]
 data:
-  demonym: null
   lore: []
   parents: [helionis]
   population: {actual: 6000}

@@ -6,7 +6,6 @@ subType: settlement
 description: "Salkalon's largest fishing town, famous for its smoke-fish, and the one place on the Vilérian coast with a Nordmal name, given by a raiding crew stranded there in 443 AF."
 tags: [town, fishing]
 data:
-  demonym: null
   lore: []
   parents: [salkhalon]
   population: {actual: 9000}

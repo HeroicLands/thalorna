@@ -7,7 +7,6 @@ description: "The fishing households of Ralthvík, which furnish the widow's kee
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

@@ -7,7 +7,6 @@ description: "The forge-yard of the Jaju swordsmiths above Tsuiwu, guarded by a 
 tags: [forge, smiths, blades, armory]
 data:
   culture: jenchaiclt
-  demonym: null
   lore: [humanflk]
   parents: [tsuijai]
   population: {actual: 0}

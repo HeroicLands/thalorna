@@ -6,7 +6,6 @@ subType: site
 description: "The largest Senali enclave of Tantsou, an old forest below the middle of the north-western mountain line, inside the Palewall, which sends the empire its rare herbs and medicinal plants."
 tags: [woodland, frontier]
 data:
-  demonym: null
   lore: [flksenali]
   parents: [tantsouregin]
   population: {actual: 250}

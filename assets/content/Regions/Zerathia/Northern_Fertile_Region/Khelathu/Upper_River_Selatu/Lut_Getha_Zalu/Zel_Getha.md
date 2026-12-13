@@ -7,7 +7,6 @@ description: "A gold-and-bronze craft town of Lut-Getha-Zalu Selat, on the river
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [lutgethazalunome]
   population: {actual: 5500}

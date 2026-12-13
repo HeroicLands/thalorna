@@ -7,7 +7,6 @@ description: "The shrine on the bare summit of the Emperor's mountain, where he 
 tags: [shrine, summit, imperial, rite]
 data:
   culture: jenchaiclt
-  demonym: null
   lore: [humanflk]
   parents: [zojai]
   population: {actual: 0}

@@ -7,7 +7,6 @@ description: "A small tribe of the Nyáluba Tribal Nation, keepers of the spring
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

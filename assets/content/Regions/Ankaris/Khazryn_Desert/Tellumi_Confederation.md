@@ -7,7 +7,7 @@ description: The oasis civilization of Tellumel, the seven-city belt at the foot
 tags: []
 data:
   templatePriority: null
-  demonym: Tellumi
+  english: {demonym: "Tellumi", reading: "teh-LOO-mee", plural: "Tellumi"}
   epithet: null
   symbol: null
   governance:

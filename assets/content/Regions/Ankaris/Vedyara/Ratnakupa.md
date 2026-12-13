@@ -6,7 +6,6 @@ subType: settlement
 description: "Lapidary village below Lower Suvargeri, whose cutters rough out the stones the jewelers' quarter sets."
 tags: [village, mountain, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 520}

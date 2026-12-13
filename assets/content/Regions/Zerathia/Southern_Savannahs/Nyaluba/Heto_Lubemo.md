@@ -7,7 +7,6 @@ description: "The one Old Heto the Ngonzi open, a dry-stone enclosure on the edg
 tags: [ruin, sacred, council]
 data:
   culture: nyalubaclt
-  demonym: null
   lore: []
   parents: [sthrnsvnhs]
   population: {actual: 0}

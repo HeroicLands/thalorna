@@ -6,7 +6,6 @@ subType: settlement
 description: "The lowland's second grain market, a walled town where a monastic barn and the prince's granary stand side by side."
 tags: [town, velanthia]
 data:
-  demonym: null
   lore: []
   parents: [velanthrgn]
   population: {actual: 5000}

@@ -9,7 +9,6 @@ data:
   culture: kiichchikclt
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Star House
   symbol: A knotted cord falling from a star, its knots in groups of twenty
   governance:

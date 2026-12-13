@@ -6,7 +6,6 @@ subType: site
 description: "A hollow in Siralonke, the deep forest of Lirve, out of which things made rather than born walk at night and into which they go back: an Araelwen whose door lets in the fae as constructs."
 tags: [sacred, woodland, fae]
 data:
-  demonym: null
   lore: []
   parents: [lirve]
   population: {actual: 0}

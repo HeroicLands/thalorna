@@ -6,7 +6,6 @@ subType: settlement
 description: "The second port of Kalihara, a day's sail along the eastern coast from Ilovanu—the harbor of the island's own coasting trade, and the rival of Ilovanu's merchant houses."
 tags: [port, trading]
 data:
-  demonym: null
   lore: []
   routes:
     - {to: ilovanu, bearing: S, mode: ship, days: 1, terrain: [coast]}

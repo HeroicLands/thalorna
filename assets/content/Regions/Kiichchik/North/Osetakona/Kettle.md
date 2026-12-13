@@ -7,7 +7,6 @@ description: "The Kettle: the palisaded longhouse village by the Great Falls whe
 tags: [town]
 data:
   culture: osetakonaclt
-  demonym: null
   lore: [osetakonaclt]
   parents: [kahsiotargn]
   population: {actual: 2000}

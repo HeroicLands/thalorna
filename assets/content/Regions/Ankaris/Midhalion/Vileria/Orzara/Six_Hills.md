@@ -5,12 +5,7 @@ type: place
 subType: feature
 description: "The six hills on the eastern bank of the River Vilaris on which Orzara stands, from the walled crown of Arvel to the packed tenements of Nerval; the high ground is the good ground, and the city's water, fire and rank all run downhill."
 tags: [vylaria, orzara]
-data:
-  demonym: null
-  lore: [eaglecityrse]
-  parents: [orzara]
-  population: {actual: null}
-  packFolder: vylaria
+data: {lore: [eaglecityrse], parents: [orzara], population: {actual: null}, packFolder: vylaria}
 ---
 
 ## Overview {#overview}

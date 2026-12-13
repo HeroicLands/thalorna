@@ -7,7 +7,6 @@ description: "The easternmost cosmic source, under the shoulder of the Eastern R
 tags: [sacred, pilgrimage, inland]
 data:
   culture: hvarnclt
-  demonym: null
   lore: []
   parents: [graznmntns, estrnreach]
   population: {actual: null}

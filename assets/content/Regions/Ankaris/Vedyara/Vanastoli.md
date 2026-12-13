@@ -6,7 +6,6 @@ subType: settlement
 description: "Small woodland village at the head of the valley, which cuts the timber of the academy halls and the fort."
 tags: [village, woodland, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 330}

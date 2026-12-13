@@ -6,7 +6,6 @@ subType: feature
 description: "The massif that stands as a mount in the lake at the center of Kalihara's Great Bowl."
 tags: [mountain, inland]
 data:
-  demonym: null
   lore: []
   parents: [klhrbowl]
   population: {actual: null}

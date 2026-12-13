@@ -6,7 +6,7 @@ subType: polity
 description: "Largest and wealthiest city-state of the Confederation of Taruzelian States—de facto capital where the Grand Council meets and the most powerful merchant guilds command the harbor."
 data:
   templatePriority: null
-  demonym: Besikarian
+  english: {demonym: "Besikarian", reading: ""}
   epithet: null
   symbol: null
   governance:

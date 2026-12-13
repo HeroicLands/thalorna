@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: sacredforge
   templatePriority: null
-  demonym: null
   epithet: The Forge-Lord
   symbol: A radiant anvil beneath a sheltering flame
   governance:

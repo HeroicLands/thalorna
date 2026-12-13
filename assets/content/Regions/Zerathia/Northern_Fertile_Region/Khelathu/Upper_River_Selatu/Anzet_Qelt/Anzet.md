@@ -7,7 +7,6 @@ description: "Selat capital of Anzet-Qelt, seat of the chief temple of Hezmu'iri
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [anzetqeltnome]
   population: {actual: 5700}

@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: psaqaru
   templatePriority: null
-  demonym: null
   epithet: Shaper of the Eternal World
   symbol: Chisel carving a star
   governance:

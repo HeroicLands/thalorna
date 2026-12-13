@@ -7,7 +7,7 @@ description: "The great mortuary selat of the Au'Khelathu upper river—built ar
 data:
   banner: khelathubnr
   templatePriority: null
-  demonym: Khelathi
+  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   epithet: null
   symbol: null
   governance:

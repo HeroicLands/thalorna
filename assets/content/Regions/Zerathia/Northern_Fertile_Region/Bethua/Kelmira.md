@@ -6,7 +6,6 @@ subType: settlement
 description: "A qanat town on the eastern plain of Bethua Region, close to the border with Au'Khelathu."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 5000}

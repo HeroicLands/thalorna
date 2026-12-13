@@ -6,7 +6,6 @@ subType: site
 description: "A Senali enclave of Tantsou in an old yew forest toward the western end of the north-western mountain line, inside the Palewall, whose sages advise the court."
 tags: [woodland, frontier]
 data:
-  demonym: null
   lore: [flksenali]
   parents: [tantsouregin]
   population: {actual: 150}

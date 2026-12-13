@@ -6,7 +6,6 @@ subType: settlement
 description: "Deep Forest Settlement"
 tags: [settlement, forest]
 data:
-  demonym: null
   lore: [bearttm]
   parents: [vethwald]
   population: {actual: 400}

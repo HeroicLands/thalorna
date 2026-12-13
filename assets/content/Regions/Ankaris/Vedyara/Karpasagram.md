@@ -6,7 +6,6 @@ subType: settlement
 description: "Cotton village of the lower curve, whose Karmija weaver workshops clothe most of the janpoda."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 930}

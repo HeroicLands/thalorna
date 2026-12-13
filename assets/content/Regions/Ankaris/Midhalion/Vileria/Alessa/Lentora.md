@@ -6,7 +6,6 @@ subType: settlement
 description: "The second city of Alessa, an old inland city of baths, guildhalls and magistrates' benches where the lesser senatorial houses and the propertied families do the province's ordinary business, and where a seat on the council can ruin the man who holds it."
 tags: [city]
 data:
-  demonym: null
   lore: []
   parents: [alyssa]
   population: {actual: 32000}

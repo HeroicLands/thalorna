@@ -10,7 +10,6 @@ data:
   banner: khelathubnr
   icon: garrethzethu
   templatePriority: null
-  demonym: null
   epithet: House of the Name
   symbol: null
   governance:

@@ -6,7 +6,6 @@ subType: settlement
 description: "The port city on the south-western cape of Qalirel, under the beacon that marks the narrows: pale quarries on the hill, an arena cut into an old quarry pit, a street of furnace-houses, and the court where the Confederation's Arbitrators hear disputes between its cities."
 tags: [port, city]
 data:
-  demonym: null
   lore: []
   parents: [qalirel]
   population: {actual: 30000}

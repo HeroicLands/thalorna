@@ -6,7 +6,6 @@ subType: settlement
 description: "A small river-port town on the River Vilaris where the road meets the barges, whose boatmen, warehousemen and toll-clerks pass a great part of the capital's grain downstream and decide between them which barge goes and which one waits."
 tags: [port, town, river]
 data:
-  demonym: null
   lore: []
   parents: [alyssa]
   population: {actual: 7000}

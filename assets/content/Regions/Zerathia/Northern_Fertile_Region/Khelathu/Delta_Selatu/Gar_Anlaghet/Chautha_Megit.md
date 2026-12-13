@@ -6,7 +6,6 @@ subType: settlement
 description: "A fishing-and-ferry community of the marsh-channels around Gar-Anlaghet, living by its boats, its nets, and the custom of the great port"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [garanlghtslt]
   population: {actual: 410}

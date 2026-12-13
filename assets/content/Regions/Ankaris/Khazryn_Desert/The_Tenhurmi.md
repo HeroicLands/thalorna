@@ -8,7 +8,7 @@ tags: []
 data:
   culture: khazrynclt
   templatePriority: null
-  demonym: Tenhurmi
+  english: {demonym: "Tenhurmi", reading: ""}
   epithet: null
   symbol: null
   governance:

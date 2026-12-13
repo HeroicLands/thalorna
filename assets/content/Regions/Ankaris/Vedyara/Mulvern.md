@@ -6,7 +6,6 @@ subType: site
 description: "A cliff above grassed-over terraces and a field of cairns in the high northern country of the Grazian range, with a cleft the Hvarn herders call a gate and a spring led out of the rock that one hearth has turned onto its grazing."
 tags: [ruin, mountain]
 data:
-  demonym: null
   lore: []
   parents: [graznmntns]
   population: {actual: 0}

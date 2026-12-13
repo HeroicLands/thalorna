@@ -6,7 +6,6 @@ subType: route
 description: "The shepherds' and pilgrims' pass over the northern mountains from the valleys of Gefavel past the shoulder of Mount Hidraven into the Áelendan country of Sórvanda, open from the thaw to the first snow and kept by the tribes, who let shepherds and pilgrims by and no one who comes with instruments."
 tags: [road, mountain, border]
 data:
-  demonym: null
   lore: []
   parents: [sathvothe]
   routes:

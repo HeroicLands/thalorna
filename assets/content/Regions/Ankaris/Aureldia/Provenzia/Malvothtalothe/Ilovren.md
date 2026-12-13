@@ -6,7 +6,6 @@ subType: settlement
 description: "A lordship of Keravel Vale and the fortified seat of Kilan Ilovrel, a calculating lord who offers the Marshal his help against the vale's bandits and has an eye on his neighbors' land."
 tags: [village, fortified, frontier]
 data:
-  demonym: null
   lore: []
   parents: [ceravelvale]
   population: {actual: 300}

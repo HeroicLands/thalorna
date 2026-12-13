@@ -8,7 +8,6 @@ tags: []
 data:
   culture: vylarianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A gilded eagle's wing on a black seal
   governance:

@@ -7,7 +7,6 @@ description: "The stone causeway that carries the Sun's Road from the western fa
 tags: [bridge, sacred, imperial]
 data:
   culture: khelathiclt
-  demonym: null
   lore: []
   parents: [galezkara]
   population: {actual: 0}

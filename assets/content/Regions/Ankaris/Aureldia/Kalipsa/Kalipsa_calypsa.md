@@ -8,7 +8,7 @@ tags: []
 data:
   culture: kalipsanclt
   templatePriority: null
-  demonym: Kalipsi
+  english: {demonym: "Calypsan", reading: "kuh-LIP-sun"}
   epithet: null
   symbol: null
   governance:

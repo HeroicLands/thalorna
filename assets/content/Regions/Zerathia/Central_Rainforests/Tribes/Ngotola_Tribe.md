@@ -8,7 +8,6 @@ tags: [tribe, yesoma, canopy-foragers]
 data:
   templatePriority: null
   culture: yesomaclt
-  demonym: null
   epithet: null
   symbol: null
   governance:

@@ -6,7 +6,6 @@ subType: settlement
 description: "A beacon village set back from the Lísere shingle beside the gap in the reeds where the Dusk Ford track leaves the Coast Road, whose headland beacon is the best-kept on the shore."
 tags: [village, coastal]
 data:
-  demonym: null
   lore: []
   parents: [lisere]
   routes:

@@ -7,7 +7,6 @@ description: "A stud-estate town in Zu-Qeztu Selat, a short ride from Zileti on 
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [zuqeztunome]
   population: {actual: 2800}

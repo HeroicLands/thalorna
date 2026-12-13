@@ -8,7 +8,6 @@ tags: [organization, scholarly, college, philosophy, helionis, hellad]
 data:
   culture: helioniteclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

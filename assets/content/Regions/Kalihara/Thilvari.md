@@ -6,7 +6,6 @@ subType: settlement
 description: "A town of twelve hundred on an islet off Kalihara's eastern approaches—the pilots' island, where a foreign ship waits for the Kaliharan who will take her in."
 tags: [town, island]
 data:
-  demonym: null
   lore: []
   routes: [{to: ilovanu, bearing: W, mode: ship, days: 1, terrain: [coast]}]
   parents: [kaliharargn]

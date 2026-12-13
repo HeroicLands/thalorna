@@ -6,7 +6,6 @@ subType: settlement
 description: "Small terrace village on the northern slope, with two panning families and no other trade."
 tags: [village, mountain, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 350}

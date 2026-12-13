@@ -7,7 +7,7 @@ description: "The Grove's cold northern edge, where the Pine People farm short s
 tags: [region]
 data:
   culture: osetakonaclt
-  demonym: Osetakona
+  english: {demonym: "Maple People", reading: "MAY-pul PEE-pul", plural: "Maple People"}
   lore: [osetakonaclt]
   parents: [osetakonargn]
   population: {actual: 70000}

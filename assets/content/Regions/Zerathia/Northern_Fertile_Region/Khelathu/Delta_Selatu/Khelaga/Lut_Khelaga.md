@@ -7,7 +7,6 @@ description: "A customs town at the delta apex in Khelaga Selat, a short sail fr
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [khelagaselat]
   population: {actual: 6300}

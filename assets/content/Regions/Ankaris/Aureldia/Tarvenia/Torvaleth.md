@@ -6,7 +6,6 @@ subType: settlement
 description: "The red-brick capital of the Kingdom of Lyenrik, a market town at the ford of the Thalsira that holds the king's hall, the Court of Pleas, the cattle market of the lowlands and the greatest harvest fair in Tarvénia."
 tags: [city, capital, market, river]
 data:
-  demonym: null
   lore: []
   parents: [leonrik]
   population: {actual: 36000}

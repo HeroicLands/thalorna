@@ -7,7 +7,6 @@ description: "The town council of Port Aelion, Élavendre's chief harbor, where 
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

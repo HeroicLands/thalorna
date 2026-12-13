@@ -6,7 +6,6 @@ subType: settlement
 description: "A castle town of about 3,000 in Tarvénia's hill country, whose castle stands over a square with a well and an oath stone, and whose valley assembly governs the barley farms below it and buys no contract against the hail."
 tags: [castle, town]
 data:
-  demonym: null
   lore: []
   parents: [tarvenirgn]
   population: {actual: 3000}

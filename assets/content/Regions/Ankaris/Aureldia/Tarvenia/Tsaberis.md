@@ -6,7 +6,6 @@ subType: settlement
 description: "The drove town of Asturath's high valleys north of Lezkora, where in one spring week the flocks go up to the summer meadows and the young men go down to the coast under contract."
 tags: [town, mountain]
 data:
-  demonym: null
   lore: []
   parents: [asturath]
   population: {actual: 3500}

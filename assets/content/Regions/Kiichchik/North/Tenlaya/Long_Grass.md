@@ -7,7 +7,7 @@ description: "The wet eastern prairie of grass taller than a man, burned every s
 tags: [region]
 data:
   culture: tenlayaclt
-  demonym: Tenlaya
+  english: {demonym: "Grass People", reading: "GRASS PEE-pul", plural: "Grass People"}
   lore: [tenlayaclt]
   parents: [tenlayargn]
   population: {actual: 80000}

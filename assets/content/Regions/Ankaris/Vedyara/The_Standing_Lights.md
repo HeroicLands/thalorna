@@ -6,7 +6,6 @@ subType: site
 description: "A ridge deep in the Forest of No Road where pale lights stand along the crest at night, and where a band of gatherers licensed past the old estate line has not come back."
 tags: [woodland, strange]
 data:
-  demonym: null
   lore: []
   parents: [forestnoroad]
   population: {actual: 150, apparent: null}

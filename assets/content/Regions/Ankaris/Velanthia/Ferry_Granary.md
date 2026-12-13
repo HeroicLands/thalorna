@@ -6,7 +6,6 @@ subType: site
 description: "A granary monastery of Lizelas on the river crossing of the grain road, a day's ride below the pass market, where wagon trains shelter, borrow and wait for the harvest pay."
 tags: [temple, ford, velanthia]
 data:
-  demonym: null
   lore: [lizelasdty]
   parents: [velanthrgn]
   population: {actual: null}

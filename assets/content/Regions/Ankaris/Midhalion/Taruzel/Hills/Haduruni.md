@@ -8,7 +8,6 @@ tags: []
 data:
   culture: taruzelianclt
   templatePriority: null
-  demonym: null
   epithet: The Company of the Closed Way
   symbol: "A heap of stones with a staff standing in it"
   governance:

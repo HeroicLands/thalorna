@@ -6,7 +6,6 @@ subType: structure
 description: "The inherited work lying across the riverbed at the head of Kalihara's Kuithori Gap, which the Kuithori hold keeps the Bowl Lake to its level; the lake now stands three hands above the Kuithori's marks."
 tags: [ithari-work, river, inland]
 data:
-  demonym: null
   lore: []
   parents: [klhrkthrgap]
   population: {actual: null}

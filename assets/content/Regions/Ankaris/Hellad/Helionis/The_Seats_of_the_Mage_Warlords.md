@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "The ruined towers and walled workshops in the hills of five Helionite city-states where the mage-warlords of the war of 335 to 312 BF worked: shells that treasure-seekers dig at, around each of which a small working goes wrong in a way of its own, and which scholars, the School of the Measure and the Arcane Order visit."
 tags: [ruin, battlefield, hellad]
-data:
-  demonym: null
-  lore: []
-  parents: [helionis]
-  population: {actual: null}
-  packFolder: helionis
+data: {lore: [], parents: [helionis], population: {actual: null}, packFolder: helionis}
 ---
 
 A shepherd above any of the older Helionite city-states can point to a tower on the next ridge that no one repairs and no one demolishes. The **Seats of the Mage-Warlords** are those towers and the workshops walled into the hillsides beneath them, the places where the mage-warlords of the war with the [Vilérian Republic]{.name data-type="affiliation/polity"} did the work their cities could not control. Five stand, in the hills of five city-states, and each is a ruin that the city-state that owns it has agreed to leave alone. The shepherd points at it from the next ridge for a second reason: a working made near a seat goes wrong, and each seat has its own way of making it go wrong.

@@ -9,7 +9,6 @@ data:
   banner: faithbnr
   icon: frodvin
   templatePriority: null
-  demonym: null
   epithet: The Healer
   symbol: Sheaf of wheat and healing herb bundle
   governance:

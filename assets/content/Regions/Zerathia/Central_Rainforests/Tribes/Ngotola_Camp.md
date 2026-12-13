@@ -6,7 +6,6 @@ subType: settlement
 description: "The clearing by the honey trees where the bands of the Ngotola gather each flowering and camp beside the leader's fire."
 tags: [camp, rainforest]
 data:
-  demonym: null
   lore: []
   parents: [cntrlrnfrsts]
   population: {actual: 120}

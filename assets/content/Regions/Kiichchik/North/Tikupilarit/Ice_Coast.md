@@ -7,7 +7,7 @@ description: "Low capes, cliff islands and a shallow sea that freezes every wint
 tags: [region]
 data:
   culture: tikupilaritclt
-  demonym: Tikupilarit
+  english: {demonym: "Ice-Edge People", reading: "ISE-ej PEE-pul", plural: "Ice-Edge People"}
   lore: [tikupilaritclt]
   parents: [northkiichchik]
   population: {actual: 32000}

@@ -6,7 +6,6 @@ subType: route
 description: "The old fitted-stone road of the Joint Crown that runs south from Dùnmir through the Thornwold's oak woods to the edge of Seirasto, past the lit house of Wenlorne Stage."
 tags: [road, forest, frontier]
 data:
-  demonym: null
   lore: []
   parents: [thornwold]
   routes:

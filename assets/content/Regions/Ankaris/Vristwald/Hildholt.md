@@ -6,7 +6,6 @@ subType: settlement
 description: "A Varokh village in Skathwald."
 tags: [village, forest]
 data:
-  demonym: null
   lore: [crowttm]
   parents: [skathwald]
   population: {actual: 250}

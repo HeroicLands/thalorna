@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "A plain on the western road into Helionis where a legion and a Marthelean levy died in one afternoon in 327 BF: a withering blood-field, thin, whose dead ground spreads a few yards in a bad decade and whose boundary stones have been reset outward three times."
 tags: [blood-field, battlefield, hellad]
-data:
-  demonym: null
-  lore: []
-  parents: [helionis]
-  population: {actual: null}
-  packFolder: helionis
+data: {lore: [], parents: [helionis], population: {actual: null}, packFolder: helionis}
 ---
 
 The road carters take into [[place-helionis|Helionis]] from the west bends a day's walk out of its way for a plain it passes at a distance. The **Sour Plain** is a blood-field of the withering kind, the rarest of the five, and the worst of the three fields the war with the [Vilérian Republic]{.name data-type="affiliation/polity"} left in Helionis. A legion and the citizen levy of [[affiliation-korinthea|Marthelea]] died on it in one afternoon in 327 BF ([[lore-heladturnedwrk|the Turned Working]]), and no herald could cross the ground to take them home.

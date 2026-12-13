@@ -7,7 +7,7 @@ description: "Western fjords, cedar rainforest and salmon rivers between the sea
 tags: [region]
 data:
   culture: kelwanukclt
-  demonym: Kelwanuk
+  english: {demonym: "Cedar People", reading: "SEE-der PEE-pul", plural: "Cedar People"}
   lore: [kelwanukclt]
   parents: [northkiichchik]
   population: {actual: 200000}

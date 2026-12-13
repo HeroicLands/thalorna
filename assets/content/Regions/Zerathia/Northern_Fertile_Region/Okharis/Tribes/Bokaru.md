@@ -6,7 +6,6 @@ subType: settlement
 description: "A honey-and-wax market town in the forest country of Okharis, upriver from Shókuma Village."
 tags: [town, market]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 2100}

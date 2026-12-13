@@ -7,7 +7,6 @@ description: "The governing council of the daughter-port of Kostaros on the coas
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

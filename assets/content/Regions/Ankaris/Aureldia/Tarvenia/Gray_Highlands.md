@@ -6,7 +6,6 @@ subType: region
 description: "The high country of Asturath above its valley floors—gray limestone ridges, summer meadows and the passes the crossbow companies take abroad—whose old lord of the high valleys sits as Tarvénia's High King."
 tags: [region, mountain]
 data:
-  demonym: null
   lore: []
   parents: [asturath]
   population: {actual: 150000}

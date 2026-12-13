@@ -8,7 +8,6 @@ tags: [tribe]
 data:
   culture: durraskclt
   templatePriority: null
-  demonym: Durrask
   epithet: null
   symbol: null
   governance:

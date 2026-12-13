@@ -6,7 +6,6 @@ subType: settlement
 description: "The Thrice-Built: the K'ankul city whose temple groups stand on an artificial platform raised three times, each over the last, to give its reckoners a clean horizon on every side."
 tags: [city]
 data:
-  demonym: null
   lore: [kiichchikclt]
   parents: [kankulrgn]
   population: {actual: 3000}

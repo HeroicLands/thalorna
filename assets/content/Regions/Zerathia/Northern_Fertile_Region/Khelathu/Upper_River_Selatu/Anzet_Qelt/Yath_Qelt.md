@@ -7,7 +7,6 @@ description: "A tomb-guards' town at the edge of the necropolis in Anzet-Qelt Se
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [anzetqeltnome]
   population: {actual: 4600}

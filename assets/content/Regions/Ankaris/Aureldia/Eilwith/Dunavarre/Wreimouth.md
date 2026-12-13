@@ -6,7 +6,6 @@ subType: settlement
 description: "Dúnavarre's chief harbor and second city—the working port on the south-eastern coast through which the kingdom's trade with Élavendre and the mainland passes."
 tags: [town, port, coastal]
 data:
-  demonym: null
   lore: []
   parents: [dunavarre]
   population: {actual: 2500}

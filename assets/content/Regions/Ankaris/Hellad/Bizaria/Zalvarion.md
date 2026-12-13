@@ -6,7 +6,6 @@ subType: settlement
 description: "A copper and lead mining town of about 3,600 in the northern mountains, held by Órashion, that buys its grain from the high valleys and sends ore down to the forge town's smelters."
 tags: [town, mining]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 3600}

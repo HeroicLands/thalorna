@@ -9,7 +9,6 @@ data:
   culture: kiichchikclt
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Owl Keepers
   symbol: An owl at rest on a fallen lintel, wreathed in vine
   governance:

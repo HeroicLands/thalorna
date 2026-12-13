@@ -6,7 +6,6 @@ subType: site
 description: "A tarn in a high meadow of the Drenavar Spine, with a stone islet at its center, whose water sings at dusk and draws whoever answers into it: an Araelwen whose door lets in the sirens of the pool."
 tags: [sacred, mountain, lake, fae]
 data:
-  demonym: null
   lore: []
   parents: [drenavrspn]
   population: {actual: 0}

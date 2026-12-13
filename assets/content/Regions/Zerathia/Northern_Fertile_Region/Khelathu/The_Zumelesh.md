@@ -6,7 +6,6 @@ subType: feature
 description: "The river the empire is built on—its flood sets the year, its silt makes the fields, and its southern reach belongs to a god."
 tags: []
 data:
-  demonym: null
   lore: []
   parents: [aukhelathrgq]
   routes: [{to: maguithnet, bearing: W, mode: boat, days: 2, terrain: [river, lake]}]

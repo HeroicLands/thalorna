@@ -7,7 +7,6 @@ description: "The mountain line that closes Velanthia's southern rim and divides
 tags: [mountain, border]
 data:
   culture: velanthclt
-  demonym: null
   lore: [humanflk]
   parents: [velanthrgn, helionis, northrnmrch]
   population: {actual: 0}

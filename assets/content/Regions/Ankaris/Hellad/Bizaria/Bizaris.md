@@ -6,7 +6,6 @@ subType: settlement
 description: "Craft Town"
 tags: [town, craft]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 5000}

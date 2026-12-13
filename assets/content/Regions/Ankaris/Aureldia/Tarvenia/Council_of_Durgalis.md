@@ -7,7 +7,6 @@ description: "The assembly of the free men of Dúrgalis and the hill farms under
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

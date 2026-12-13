@@ -7,7 +7,6 @@ description: "A fish-curing town on the sea-margin of Chathu Selat, where the ca
 tags: [town, port]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [chathuselat]
   population: {actual: 6100}

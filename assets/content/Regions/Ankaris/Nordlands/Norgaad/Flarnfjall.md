@@ -5,7 +5,7 @@ type: place
 subType: feature
 description: "The mountains of central Norgaad, rising above Tvarnmark and holding the Shattered Peaks."
 tags: []
-data: {demonym: null, lore: [], parents: [norgaad], population: {actual: 0}, packFolder: norgaad}
+data: {lore: [], parents: [norgaad], population: {actual: 0}, packFolder: norgaad}
 ---
 
 ## Overview {#overview}

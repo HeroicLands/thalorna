@@ -6,7 +6,6 @@ subType: settlement
 description: "The summer pasture village above the tree line, and the source of the cheese that goes up to the Gate."
 tags: [village, mountain]
 data:
-  demonym: null
   lore: [vardain]
   parents: [vardainvalleys]
   population: {actual: 810}

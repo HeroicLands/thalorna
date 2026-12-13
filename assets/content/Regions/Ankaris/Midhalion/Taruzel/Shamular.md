@@ -6,7 +6,6 @@ subType: settlement
 description: "The merchant city of Milazun, on the island's one good harbor: a market square that smells of attar of rose and resin, perfumers who make a scent for one wearer, and a Warden of the Seals who keeps the mark of every still-house on the island."
 tags: [city, merchant]
 data:
-  demonym: null
   lore: []
   parents: [milazun]
   population: {actual: 12000}

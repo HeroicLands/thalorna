@@ -6,7 +6,6 @@ subType: settlement
 description: "The largest of the rice villages, on the flood-plain the Sarveda silts and does not cut."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 910}

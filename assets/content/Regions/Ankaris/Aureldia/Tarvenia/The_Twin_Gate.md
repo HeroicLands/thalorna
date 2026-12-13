@@ -5,7 +5,7 @@ type: place
 subType: structure
 description: "The gate of Ólvestra and the mother-house of the Twinblade Order, one of the most consequential thresholds in Aureldia, where the order's senior elevations are held in temple rite and its ceremonial cadre is kept."
 tags: [gate]
-data: {demonym: null, lore: [], parents: [olvestria], packFolder: tarvenia}
+data: {lore: [], parents: [olvestria], packFolder: tarvenia}
 ---
 
 ## Overview {#overview}

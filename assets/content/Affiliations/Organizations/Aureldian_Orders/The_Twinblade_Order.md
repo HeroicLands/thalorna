@@ -11,7 +11,6 @@ tags: [organization, aureldia, fighting-order, ardavon, thresholds]
 data:
   culture: aureldianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

@@ -10,7 +10,7 @@ tags: []
 data:
   culture: vedyariclt
   templatePriority: null
-  demonym: Vedyari
+  english: {demonym: "Vedyari", reading: "ved-YAR-ee", plural: "Vedyari"}
   epithet: null
   symbol: null
   governance:

@@ -7,7 +7,6 @@ description: "The great wall that defines the boundary of the Empire of Tantsou,
 tags: [tantsou-wall, frontier]
 data:
   culture: tantsouclt
-  demonym: null
   lore: [humanflk, flkkhazar]
   parents: [tantsouregin]
   population: {actual: null}

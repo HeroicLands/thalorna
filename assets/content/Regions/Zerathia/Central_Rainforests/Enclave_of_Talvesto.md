@@ -7,7 +7,6 @@ description: "The more withdrawn of the two Senali enclaves of Zerathia, in a fo
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

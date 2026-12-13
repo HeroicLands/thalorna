@@ -7,7 +7,6 @@ description: "The deepest southern fort; the empire's last writ before the triba
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 200000}

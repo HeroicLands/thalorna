@@ -6,7 +6,6 @@ subType: settlement
 description: "A village of the country around Galezkara, rendering grain and labor to the capital and taking the city's custom in return"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [galezkaraslt]
   population: {actual: 520}

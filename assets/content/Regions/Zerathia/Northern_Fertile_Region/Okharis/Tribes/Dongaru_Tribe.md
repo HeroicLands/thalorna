@@ -7,7 +7,6 @@ description: A forest tribe of the Okharis that fells timber and burns charcoal.
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

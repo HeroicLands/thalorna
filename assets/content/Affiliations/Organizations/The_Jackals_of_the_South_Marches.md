@@ -8,7 +8,6 @@ tags: [organization, mercenary, raiders, bethua, south-marches, exiles]
 data:
   culture: bethuanclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

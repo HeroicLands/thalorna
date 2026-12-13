@@ -6,7 +6,6 @@ subType: settlement
 description: "The fortress-town seat of the frontier princedom, which lives on its garrison's wages and eats the grain the lowlands send."
 tags: [town, fortified, frontier, velanthia]
 data:
-  demonym: null
   lore: []
   parents: [velanthrgn]
   routes: [{to: velriverroad, bearing: SE, mode: land, days: 5, terrain: [forest, road]}]

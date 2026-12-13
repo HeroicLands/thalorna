@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: linkur
   templatePriority: null
-  demonym: null
   epithet: Patron of the Hunt
   symbol: null
   governance:

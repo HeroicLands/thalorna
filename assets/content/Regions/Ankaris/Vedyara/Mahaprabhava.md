@@ -7,7 +7,6 @@ description: "The source of the Mahanodi—the widest of the four glacier-mouths
 tags: [sacred, pilgrimage, inland]
 data:
   culture: osketclt
-  demonym: null
   lore: []
   parents: [graznmntns, sthrnwall]
   population: {actual: null}

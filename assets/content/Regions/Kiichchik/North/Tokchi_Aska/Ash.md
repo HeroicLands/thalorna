@@ -7,7 +7,6 @@ description: "Ash, the largest swamp-edge town of the Dark Water, which takes in
 tags: [town]
 data:
   culture: tokchiliclt
-  demonym: null
   lore: [tokchiliclt]
   parents: [wikopihirgn]
   population: {actual: 1500}

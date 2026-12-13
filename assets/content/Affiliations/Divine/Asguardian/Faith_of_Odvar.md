@@ -9,7 +9,6 @@ data:
   banner: faithbnr
   icon: odvar
   templatePriority: null
-  demonym: null
   epithet: The All-Father
   symbol: Raven feather and runestone
   governance:

@@ -7,7 +7,6 @@ description: "Fortified Mining City"
 tags: [city, fortified, mining]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [zuzeliaqtetnome]
   population: {actual: 22000}

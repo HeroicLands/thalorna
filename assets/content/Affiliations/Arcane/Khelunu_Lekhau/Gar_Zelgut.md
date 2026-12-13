@@ -10,7 +10,6 @@ data:
   banner: khelathubnr
   icon: garzelgut
   templatePriority: null
-  demonym: null
   epithet: House of the Unmaking
   symbol: null
   governance:

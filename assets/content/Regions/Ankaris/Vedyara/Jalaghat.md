@@ -6,7 +6,6 @@ subType: settlement
 description: "Landing on the Bharava where the upland tracks meet the river road, and where the janpoda's imports come ashore."
 tags: [village, river, market]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 610}

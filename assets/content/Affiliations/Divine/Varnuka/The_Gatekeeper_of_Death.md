@@ -8,7 +8,6 @@ tags: [varnuka, deity, death]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Gatekeeper of Death
   symbol: A black conch shell
   governance:

@@ -6,7 +6,6 @@ subType: settlement
 description: "The reed village in the marsh of the dead channel, which shafts and fletches the janpoda's arrows."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 760}

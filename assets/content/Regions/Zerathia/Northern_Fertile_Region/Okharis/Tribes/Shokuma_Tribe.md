@@ -7,7 +7,6 @@ description: A forest and river tribe of the Okharis that gathers wild honey and
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

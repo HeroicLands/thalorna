@@ -6,7 +6,6 @@ subType: region
 description: "A lordship of the Talote northeast of Keravel Vale and the gateway to the mountains and forests, held by Kaldin al Lénavel, whose branch of the Zuravel clan keeps the Black Flame."
 tags: [region, frontier, mountain]
 data:
-  demonym: null
   lore: []
   parents: [talothe]
   population: {actual: 6000}

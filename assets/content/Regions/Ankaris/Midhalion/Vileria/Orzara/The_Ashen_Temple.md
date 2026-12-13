@@ -6,7 +6,6 @@ subType: structure
 description: "Sarkena Elzen, the Ashen Temple: the great temple of the Black Flame in the Vanor of Orzara, seat of the High Flame-Warden of Viléria, kept apart from the Temple of the Twelve that refuses its god's niche."
 tags: [temple, black-flame, orzara, vylaria]
 data:
-  demonym: null
   lore: []
   parents: [arvon]
   population: {actual: 200}

@@ -10,7 +10,6 @@ tags: [religion, knowledge-deity, light-deity]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: Bearer of Eternal Light
   symbol: A golden sunburst with radiant beams
   governance:

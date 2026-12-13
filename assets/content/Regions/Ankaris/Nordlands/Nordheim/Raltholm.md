@@ -6,7 +6,6 @@ subType: settlement
 description: "Town"
 tags: [village]
 data:
-  demonym: null
   lore: []
   parents: [nordheim]
   population: {actual: 700}

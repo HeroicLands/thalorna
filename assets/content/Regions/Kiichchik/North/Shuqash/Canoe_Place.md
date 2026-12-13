@@ -7,7 +7,6 @@ description: "Canoe Place: the greatest harbor of the Bead Coast, where the Cano
 tags: [town]
 data:
   culture: shuqashclt
-  demonym: null
   lore: [shuqashclt]
   parents: [shuqhalaqrgn]
   population: {actual: 4000}

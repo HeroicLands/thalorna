@@ -5,7 +5,7 @@ type: place
 subType: structure
 description: "The vast, ornate hall at Krusteikhos, built where the five cities swore the Compact, that is the League's parliament and exchange under one roof, where the League council sits, the city keeps its standard and the bankers write the loans the council votes on."
 tags: [hall, exchange, byzaria, hellad]
-data: {demonym: null, lore: [], parents: [khryshteikhos2], packFolder: byzaria}
+data: {lore: [], parents: [khryshteikhos2], packFolder: byzaria}
 ---
 
 ## Overview {#overview}

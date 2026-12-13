@@ -9,7 +9,6 @@ data:
   culture: tenlayaclt
   icon: null
   templatePriority: null
-  demonym: Tenlaya
   epithet: null
   symbol: a bison skull painted with red stripes
   governance:

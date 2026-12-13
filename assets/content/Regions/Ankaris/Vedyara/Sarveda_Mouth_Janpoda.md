@@ -7,7 +7,6 @@ description: "The janpoda at the mouth of the Sarveda, whose sabhra shares the a
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

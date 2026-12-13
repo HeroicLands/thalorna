@@ -6,7 +6,6 @@ subType: settlement
 description: "Aldorath's river port on the tidal reach—the kingdom's outlet to the sea, and the place its trade meets the Synod's requirement."
 tags: [town, port, river]
 data:
-  demonym: null
   lore: []
   parents: [greylevels]
   population: {actual: 2000}

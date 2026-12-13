@@ -8,7 +8,6 @@ tags: [celestial-order, elemental-lord, fire]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Lord of Fire
   symbol: A vermilion flame rising from a gold ember-disc
   governance:

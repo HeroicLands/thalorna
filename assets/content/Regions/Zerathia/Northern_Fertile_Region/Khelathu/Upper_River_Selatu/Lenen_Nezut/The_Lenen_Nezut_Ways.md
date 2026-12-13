@@ -6,7 +6,6 @@ subType: site
 description: "The three royal tombs of the house of Geze'el'Anlaghu and their short crossing-road on the desert edge above Lenen-Nezut, laid out in imitation of Zu-Gezer and kept, badly, by the Halzi'a's house and not by the crown."
 tags: [ruin, necropolis]
 data:
-  demonym: null
   lore: []
   parents: [lenennezut]
   population: {actual: null}

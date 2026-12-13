@@ -6,7 +6,6 @@ subType: settlement
 description: "The smallest caravan town of the Helionite hinterland, about 2,000 people at the foot of the last ridge on the western edge of a salt pan, held by Kalidria, a hard stop for trains on the road to the inland seas and the place where hired swords look for work."
 tags: [town, caravan]
 data:
-  demonym: null
   lore: []
   parents: [khaddaria]
   population: {actual: 2000}

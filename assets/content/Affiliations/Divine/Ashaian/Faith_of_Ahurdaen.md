@@ -8,7 +8,6 @@ tags: [religion, order-deity]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Keeper of Harmony
   symbol: A golden flame encircled by stars
   governance:

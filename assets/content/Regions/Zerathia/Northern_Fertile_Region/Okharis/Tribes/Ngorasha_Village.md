@@ -6,7 +6,6 @@ subType: settlement
 description: "Fishing village of the Ngorasha tribe on a river of Okharis."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 340}

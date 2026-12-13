@@ -6,7 +6,6 @@ subType: settlement
 description: "The burial valley of the Vardain, where the dead of the whole district are brought—and where the graves of the last free generation of Vardanriich are still being added to."
 tags: [village, mountain, sacred]
 data:
-  demonym: null
   lore: [vardain]
   parents: [vardainvalleys]
   population: {actual: 960}

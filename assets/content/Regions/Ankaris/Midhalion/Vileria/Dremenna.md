@@ -6,7 +6,6 @@ subType: settlement
 description: "A woodcrafters' village in a valley of the Nartun Kingdom, a street of open workshops where carvers, turners, coopers and joiners work the timber that comes down from the forest, and whose village elder keeps the peace."
 tags: [village, craft, woodworking]
 data:
-  demonym: null
   lore: []
   parents: [nartumkngdm]
   population: {actual: 300}

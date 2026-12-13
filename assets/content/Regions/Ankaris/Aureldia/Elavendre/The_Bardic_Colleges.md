@@ -7,7 +7,6 @@ description: "Institutions of music, memory, and fae magic preserving Pelwar tra
 data:
   culture: elavendriclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

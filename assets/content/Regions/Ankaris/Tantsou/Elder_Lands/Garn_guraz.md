@@ -6,7 +6,6 @@ subType: site
 description: "The largest Khazari stronghold of Tantsou, in the cliffs toward the northern end of the north-western mountain line, inside the Palewall and at the edge of the country the Earthshatter broke."
 tags: [mountain, frontier]
 data:
-  demonym: null
   lore: [flkkhazar]
   parents: [tantsouregin]
   population: {actual: 1500}

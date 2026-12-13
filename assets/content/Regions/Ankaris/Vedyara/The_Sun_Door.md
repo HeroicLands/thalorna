@@ -7,7 +7,6 @@ description: "The greatest of the northern passes—the road under Suryagarha th
 tags: [pass, caravan, inland]
 data:
   culture: osketclt
-  demonym: null
   lore: []
   parents: [graznmntns, sthrnwall]
   population: {actual: null}

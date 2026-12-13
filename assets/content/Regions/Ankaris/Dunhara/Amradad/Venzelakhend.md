@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled market town of about 5,000 on an Amradi caravan road, among olive terraces, whose presses send lamp oil to the fire-temples and table oil across the strait."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [amradadrgn]
   population: {actual: 5000}

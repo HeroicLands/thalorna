@@ -7,7 +7,6 @@ description: "The Canal House: the largest town of the Turquoise People, at the 
 tags: [town]
 data:
   culture: teyumiclt
-  demonym: null
   lore: [teyumiclt]
   parents: [kenuvasokorgn]
   population: {actual: 3000}

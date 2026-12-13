@@ -8,7 +8,6 @@ tags: [celestial-order, elemental-lord, metal]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Lord of Metal
   symbol: A silver ingot incised with a single gold character
   governance:

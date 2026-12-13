@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "A stone shell of a Vilérian post among black pines on the Legions' Road in Vandstein, roofed again as a guesthouse a day short of anywhere else."
 tags: [ruin, haunted, forest]
-data:
-  demonym: null
-  lore: [varokhiclt]
-  parents: [vandstein]
-  population: {actual: null}
-  packFolder: vrystwald
+data: {lore: [varokhiclt], parents: [vandstein], population: {actual: null}, packFolder: vrystwald}
 ---
 
 ## Overview {#overview}

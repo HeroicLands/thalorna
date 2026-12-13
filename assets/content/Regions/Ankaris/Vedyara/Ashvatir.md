@@ -6,7 +6,6 @@ subType: settlement
 description: "The horse village above the bow-fort, where the Academy of the Swift Hand keeps its mounts."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [danurkotjnpd]
   population: {actual: 600}

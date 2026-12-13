@@ -6,7 +6,6 @@ subType: settlement
 description: "Sarkena Dorekis, the Temple of the Twelve: the colossal domed sanctuary at the heart of the Vanor of Orzara that honors the whole Aureldian Pantheon at once—the supreme house of the state religion, kept by the priests of Árdavon, its impossible dome raised with the quiet help of the Thordimalon."
 tags: [temple, village, aureldian, vylaria, imperial, orzara, precinct]
 data:
-  demonym: null
   lore: []
   parents: [orzara]
   population: {actual: 400}

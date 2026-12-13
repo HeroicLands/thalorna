@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Serpent Awakeners
   symbol: A serpent's eye opening at the center of a broken cycle-glyph
   governance:

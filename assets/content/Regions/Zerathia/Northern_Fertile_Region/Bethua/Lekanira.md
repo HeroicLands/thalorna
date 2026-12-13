@@ -6,7 +6,6 @@ subType: settlement
 description: "A legume-and-millet town in the dry interior of Bethua Region, at the foot of a qanat line."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 4300}

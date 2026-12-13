@@ -6,7 +6,6 @@ subType: structure
 description: "The reckoners' college at Chendrapur—an open hall, a courtyard of instruments and a roof of sightlines, where the tides, the eclipses and the civil year are computed."
 tags: [craft]
 data:
-  demonym: null
   lore: []
   parents: [chendrapur2]
   population: {actual: null}

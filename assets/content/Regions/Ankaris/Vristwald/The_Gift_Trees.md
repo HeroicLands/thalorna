@@ -6,7 +6,6 @@ subType: site
 description: "The marked trees along the Deepwood paths where Varokh hunters leave gifts for the forest goblins and are let through, and where the bargain broke this spring."
 tags: [forest, sacred]
 data:
-  demonym: null
   lore: [varokhiclt, goblinfolk]
   parents: [vethwald]
   population: {actual: 0}

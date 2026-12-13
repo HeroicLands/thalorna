@@ -6,7 +6,6 @@ subType: settlement
 description: "An iron mining town of about 3,200 on the northern slopes above the plateau, held by Krusteikhos, that sends bar iron down the grain road and buys its bread from the plateau villages."
 tags: [town, mining]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 3200}

@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled reed and fishing town of about 2,000 on the southern shore of the Far Sea, across the bay from Morvadez, that dries fish and cuts reed for the towns of the seas and buys its grain from the passing trains."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [threeseas]
   population: {actual: 2000}

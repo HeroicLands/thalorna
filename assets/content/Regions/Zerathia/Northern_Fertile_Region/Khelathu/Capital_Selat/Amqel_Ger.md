@@ -6,7 +6,6 @@ subType: site
 description: "The working riverfront of Galezkara downstream of Qelt-Ge—docks, warehouses, the Gar-Hálzi banking-houses, the Zebeku'Zut merchant halls"
 tags: [generated]
 data:
-  demonym: null
   lore: []
   parents: [galezkara]
   population: {actual: null}

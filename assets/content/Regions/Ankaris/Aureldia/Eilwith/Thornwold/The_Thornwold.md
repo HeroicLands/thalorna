@@ -6,7 +6,7 @@ subType: region
 description: "The rough upland of thorn, gorse and oak copse between Lake Eilìssa's south-western shore and Seirasto, which no realm holds and from which the Durrask raid Aldorath, Dúnavarre and Ondareth."
 tags: [region, hill, forest, frontier, inland]
 data:
-  demonym: Durrask
+  english: {demonym: "Durrask", reading: "DUR-ask", plural: "Durrask"}
   lore: [humanflk]
   parents: [eilwith]
   borders:

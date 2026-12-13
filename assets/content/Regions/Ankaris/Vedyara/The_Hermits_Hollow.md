@@ -6,7 +6,6 @@ subType: site
 description: "A wooded hollow in the Forest of No Road where renunciants go to sit for years, and from which one has come back this spring to find forty pilgrims waiting to follow him in."
 tags: [woodland, strange]
 data:
-  demonym: null
   lore: []
   parents: [forestnoroad]
   population: {actual: 90, apparent: null}

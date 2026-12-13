@@ -7,7 +7,6 @@ description: "Thunder Cliff: the greatest drive on the Cairn Plain, where four l
 tags: [town]
 data:
   culture: tenlayaclt
-  demonym: null
   lore: [tenlayaclt]
   parents: [wehioshtergn]
   population: {actual: 2500}

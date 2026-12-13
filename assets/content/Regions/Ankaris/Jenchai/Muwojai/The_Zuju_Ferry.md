@@ -7,7 +7,6 @@ description: "The ferry and toll on the river below Zijai that every traveler to
 tags: [ferry, toll, road, crossing]
 data:
   culture: jenchaiclt
-  demonym: null
   lore: [humanflk]
   parents: [zijai]
   population: {actual: 0}

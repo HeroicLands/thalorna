@@ -8,7 +8,6 @@ tags: []
 data:
   culture: vylarianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A seal-ring on an open hand, the cypher granted on elevation
   governance:

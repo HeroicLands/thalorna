@@ -7,7 +7,6 @@ description: "A market town on the dry rim of Gadju-Mulu Selat."
 tags: [town, market]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [gadjumuluslt]
   population: {actual: 5400}

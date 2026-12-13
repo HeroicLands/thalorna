@@ -6,7 +6,6 @@ subType: region
 description: "The southern ocean off Vedyara—the sea the monsoon comes from, the road to the Khelathi delta, and the wettest coast in Thalorna."
 tags: [region, coastal]
 data:
-  demonym: null
   lore: []
   parents: [ankrscntnnt]
   borders:

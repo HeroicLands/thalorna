@@ -6,7 +6,7 @@ subType: polity
 description: "City-state of Helionis on the coast, governing the surrounding district including the city of Mirtelos."
 data:
   templatePriority: null
-  demonym: Kostaran
+  english: {demonym: "Kostaran", reading: ""}
   epithet: null
   symbol: null
   governance:

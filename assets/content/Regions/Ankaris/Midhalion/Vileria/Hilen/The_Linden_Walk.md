@@ -6,7 +6,6 @@ subType: site
 description: "A roofed walk of living lindens deep in the imperial game-forest of Hilen, winding up a hillside to a glade ringed by ancient coppice stools, which a scholar of the Thordimalon wants to enter and the wardens will not let him."
 tags: [ruin, forest, woodland]
 data:
-  demonym: null
   lore: []
   parents: [hylen]
   population: {actual: 0}

@@ -7,7 +7,6 @@ description: "A jarl's mountain fortress in Norgaad's interior, above iron and s
 tags: [ruin, haunted, mountain]
 data:
   culture: nordheimnclt
-  demonym: null
   lore: []
   parents: [norgaad]
   population: {actual: null}

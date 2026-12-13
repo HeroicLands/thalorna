@@ -7,7 +7,6 @@ description: "Selat capital of Lut-Chelsur."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [lutchelsrslt]
   population: {actual: 7400}

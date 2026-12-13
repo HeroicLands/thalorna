@@ -6,7 +6,6 @@ subType: site
 description: "The ford below the burned hall of Nulthgard where Targud's hirv and the eastern bundi held the Grukar horde for three days in 533 AF and were carried off: a blood-field of the dread, thin and dangerous, that keeps a Nordman standing at his post until dawn and sends a Grukar running."
 tags: [site, ford, blood-field]
 data:
-  demonym: null
   lore: [nordheimnclt, bloodfield]
   parents: [targud]
   population: {actual: 0}

@@ -6,7 +6,6 @@ subType: site
 description: "An oak-ringed dell in Eilwìth’s interior, with a witch’s cottage below the old moot and faces visible in the bark."
 tags: [forest, witch, haunted]
 data:
-  demonym: null
   lore: []
   parents: [nordmoor]
   population: {actual: null}

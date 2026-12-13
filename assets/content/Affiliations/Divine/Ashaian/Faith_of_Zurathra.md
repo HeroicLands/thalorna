@@ -8,7 +8,6 @@ tags: [religion, fertility]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: Mother of the Oasis
   symbol: A flowing spring encircled by palm fronds
   governance:

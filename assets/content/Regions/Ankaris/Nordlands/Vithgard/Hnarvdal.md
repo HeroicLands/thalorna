@@ -6,7 +6,6 @@ subType: settlement
 description: "Valley Settlement"
 tags: [settlement, valley]
 data:
-  demonym: null
   lore: []
   parents: [vithgard]
   population: {actual: 250}

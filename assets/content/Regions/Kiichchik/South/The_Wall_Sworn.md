@@ -8,7 +8,6 @@ tags: [military, garrison]
 data:
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A single stone set in a wall, with a cord tied around it
   governance:

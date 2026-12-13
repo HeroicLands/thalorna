@@ -13,7 +13,6 @@ data:
   banner: faithbnr
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Blossom of Living Waters
   symbol: A water lily blooming from a jade spring
   governance:

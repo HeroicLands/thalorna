@@ -7,7 +7,6 @@ description: "Cavern-tombs and natron; a workmanlike mortuary selat—the land o
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 380000}

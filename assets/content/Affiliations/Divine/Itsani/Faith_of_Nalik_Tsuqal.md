@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Dreamer in Moonlight
   symbol: A crescent moon trailing threads of silver mist
   governance:

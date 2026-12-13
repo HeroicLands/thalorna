@@ -7,7 +7,6 @@ description: "Cliff Place: a village of houses on stilts up the face of a rock i
 tags: [village]
 data:
   culture: tikupilaritclt
-  demonym: null
   lore: [tikupilaritclt]
   parents: [tikumanikrgn]
   population: {actual: 200}

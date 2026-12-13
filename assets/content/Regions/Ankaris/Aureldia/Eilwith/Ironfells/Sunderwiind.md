@@ -6,7 +6,6 @@ subType: site
 description: "An Aldorathi watch-post on a crag above a gorge on the southern approach to one of the Aiòrnfells passes, silent above the trail, with figures hanging in a dead pine below its walls."
 tags: [mountain, frontier, ruin, haunted]
 data:
-  demonym: null
   lore: []
   parents: [ironfells]
   population: {actual: null}

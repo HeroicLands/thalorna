@@ -7,7 +7,6 @@ description: "The Kolembozi paramount's great cattle-fold at the edge of the eas
 tags: [village, seat]
 data:
   culture: nyalubaclt
-  demonym: null
   lore: []
   parents: [sthrnsvnhs]
   population: {actual: 600}

@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "Caves in a fern-grown bank beside the old Crown Road in the Thornwold's oak woods south of Dùnmir, whose Grukar nest holds the woods on both sides of the road and is held off Seirasto by the Senali."
 tags: [lair, forest, road, frontier]
-data:
-  demonym: null
-  lore: [grukarfolk]
-  parents: [thornwold]
-  population: {actual: null}
-  packFolder: eilwith
+data: {lore: [grukarfolk], parents: [thornwold], population: {actual: null}, packFolder: eilwith}
 ---
 
 ## Overview {#overview}

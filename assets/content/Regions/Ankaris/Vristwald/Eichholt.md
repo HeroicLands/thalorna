@@ -6,7 +6,6 @@ subType: settlement
 description: "A Varokh village in Edriwald."
 tags: [village, forest]
 data:
-  demonym: null
   lore: [deerttm]
   parents: [edriwald]
   population: {actual: 390}

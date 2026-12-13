@@ -6,7 +6,7 @@ subType: polity
 description: "The mountainous northern shield of the Vilérian Empire—a hard frontier province of mines, timber, and fortified garrisons guarding the Vristwald march, governed by semi-autonomous military lords and home to a hybrid Vilérian–Varokh border culture."
 data:
   templatePriority: null
-  demonym: Vilérian
+  english: {demonym: "Vylarian", reading: "vy-LAIR-ee-un"}
   epithet: null
   symbol: null
   governance:

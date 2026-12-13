@@ -7,7 +7,6 @@ description: "The janpoda of the lower Mahanodi circuit, to which the pilgrim to
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

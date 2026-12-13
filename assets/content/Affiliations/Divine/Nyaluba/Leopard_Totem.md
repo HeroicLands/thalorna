@@ -8,7 +8,6 @@ tags: [nyaluba, religion, totemic]
 data:
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A leopard's rosette within a trader's ring
   governance:

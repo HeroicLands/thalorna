@@ -6,7 +6,6 @@ subType: region
 description: The vast subtropical grasslands of southern Zerathia—open herd-country, scattered hunter-pastoralist peoples, and ruined stonework whose builders no one remembers. Known to the north only through the rainforest peoples who trade with its inhabitants.
 tags: [region]
 data:
-  demonym: null
   lore: [humanflk, twodispersals, nyalubahist, stonetongue, swearbaobab]
   parents: [xerathia]
   borders: [{to: cntrlrnfrsts, bearing: N}]

@@ -6,7 +6,6 @@ subType: settlement
 description: "The panning village on the richest of the gold mountain's streams, where nine of the twenty-eight hereditary families work."
 tags: [village, mountain, mining]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [suvargerijnpd]
   population: {actual: 980}

@@ -6,7 +6,6 @@ subType: settlement
 description: "A garrison town of about 4,200 below the pass road, held by Argirteikhos, where the Eastern March's soldiers, remounts and supply wagons are kept."
 tags: [town, garrison]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 4200}

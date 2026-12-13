@@ -6,7 +6,7 @@ subType: polity
 description: "A settled kingdom on the eastern shore of the Vilérian Sea, in the north-western Dunhara—a realm of oases, walled towns and two cities, and an Ashaian court culture distinct from the nomadic tribes."
 data:
   templatePriority: null
-  demonym: Amradi
+  english: {demonym: "Amradi", reading: ""}
   epithet: null
   symbol: null
   governance:

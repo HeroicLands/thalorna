@@ -5,12 +5,7 @@ type: place
 subType: region
 description: "The scattered island chain southeast of Vedyara—coastal kingdoms of their own, and the Vedyari merchant colonies whose speech has gone its own way."
 tags: [region, coastal]
-data:
-  demonym: null
-  lore: [humanflk]
-  parents: [surtasamdra]
-  population: {actual: 240000}
-  packFolder: vedyara
+data: {lore: [humanflk], parents: [surtasamdra], population: {actual: 240000}, packFolder: vedyara}
 ---
 
 ## Overview {#overview}

@@ -6,7 +6,6 @@ subType: settlement
 description: "A port town at the foot of the Kuithori Gap on Kalihara's south-eastern coast where the Taruzelian captains trade—five thousand people, a quay that speaks the fastest Valtari on the island, and a warden's hall that misses nothing."
 tags: [port, town]
 data:
-  demonym: null
   lore: []
   routes:
     - {to: ilovanu, bearing: N, mode: ship, days: 2, terrain: [coast]}

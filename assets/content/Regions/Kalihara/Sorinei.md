@@ -6,7 +6,6 @@ subType: settlement
 description: "The gem-gravel and spice market of the river valleys behind Nalurithan, where the lineages trade among themselves and keep Nalurithan's merchant houses from reaching inland."
 tags: [city, market]
 data:
-  demonym: null
   lore: []
   parents: [kaliharargn]
   population: {actual: 14000}

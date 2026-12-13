@@ -8,7 +8,6 @@ tags: [itzani, religion, naval]
 data:
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: A feathered serpent painted along a canoe's prow, its tail coiled at the stern
   governance:

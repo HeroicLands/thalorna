@@ -7,7 +7,6 @@ description: "An assize-market town of Khelenet-Zu Selat on the road to the capi
 tags: [town, market]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [khelenetzslt]
   population: {actual: 6400}

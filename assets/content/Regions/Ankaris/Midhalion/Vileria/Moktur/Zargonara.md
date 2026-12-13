@@ -6,7 +6,6 @@ subType: settlement
 description: "The chief mining town of Moktur: about seven thousand people in smoke-stained terraces under the iron, copper and silver lodes, whose ore goes down by mule to the furnaces of Stennvold and whose silver every power in the province wants a share of."
 tags: [town, mining]
 data:
-  demonym: null
   lore: []
   parents: [moktur]
   population: {actual: 7000}

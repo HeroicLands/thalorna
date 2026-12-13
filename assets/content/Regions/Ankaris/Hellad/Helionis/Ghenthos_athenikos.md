@@ -6,7 +6,7 @@ subType: polity
 description: "City-state of Helionis governed by an oligarchy of wealthy patron families."
 data:
   templatePriority: null
-  demonym: Ghenthan
+  english: {demonym: "Ghenthan", reading: ""}
   epithet: null
   symbol: null
   governance:

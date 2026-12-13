@@ -7,7 +7,6 @@ description: "A paper-and-ink town in Gekhenu Selat, downstream of Gekhenu."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [gekhenuselat]
   population: {actual: 7400}

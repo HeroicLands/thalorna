@@ -9,7 +9,6 @@ data:
   culture: khelathiclt
   icon: gewaatis
   templatePriority: null
-  demonym: ""
   epithet: null
   symbol: null
   governance:

@@ -6,7 +6,6 @@ subType: region
 description: "The northern coast of Élavendre, wrapped around Lísere Bay—cold but temperate, rich in fish, facing Vristwald across the water, and the kingdom's most raided shore."
 tags: [region, coastal, border]
 data:
-  demonym: null
   lore: []
   parents: [elavendre]
   population: {actual: 260000}

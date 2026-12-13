@@ -7,7 +7,6 @@ description: "City (Port)"
 tags: [city, port]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [garanlghtslt]
   routes:

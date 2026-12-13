@@ -7,7 +7,7 @@ description: "Confederation of independent city-states bound by shared culture, 
 data:
   culture: helioniteclt
   templatePriority: null
-  demonym: Helionite
+  english: {demonym: "Helionite", reading: "HEE-lee-uh-nite"}
   epithet: null
   symbol: null
   governance:

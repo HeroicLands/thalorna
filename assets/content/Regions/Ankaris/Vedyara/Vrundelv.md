@@ -6,7 +6,6 @@ subType: site
 description: "A bridge of one stone span over a gorge in the high northern country of the Grazian range, leading from a blank cliff to a hanging meadow the Hvarn graze in summer."
 tags: [mountain, frontier]
 data:
-  demonym: null
   lore: []
   parents: [graznmntns]
   population: {actual: 0}

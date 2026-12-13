@@ -7,7 +7,6 @@ description: "A reed-and-fowling town in the papyrus marshes of Gar-Shebazet Sel
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [garshebztslt]
   population: {actual: 9400}

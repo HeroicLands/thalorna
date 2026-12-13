@@ -6,7 +6,6 @@ subType: settlement
 description: "A Varokh village in Falkhaven whose old pines are where the western musters gather each thaw."
 tags: [village, forest]
 data:
-  demonym: null
   lore: [wolfttm]
   parents: [falkhaven]
   population: {actual: 350}

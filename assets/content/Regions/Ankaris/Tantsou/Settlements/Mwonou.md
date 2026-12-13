@@ -6,7 +6,6 @@ subType: settlement
 description: "Mwonou, the seat of Mwonou Province in the southwest of Tantsou, in an upland basin below the Grazian Mountains; about 160,000 people, fed by the basin's terraces and paddies and, in a bad year, by rice bought from the delta."
 tags: [city, seat, terraces]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [mwonouplnd]
   population: {actual: 160000}

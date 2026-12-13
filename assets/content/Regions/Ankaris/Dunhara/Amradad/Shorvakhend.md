@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled market town of about 4,000 on Amradad's northern border, where the drove and caravan road from the Southern March comes down, living on the sheep trade, its wool and the barley of its dry fields."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [amradadrgn]
   population: {actual: 4000}

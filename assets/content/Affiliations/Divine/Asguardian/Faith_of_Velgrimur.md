@@ -9,7 +9,6 @@ data:
   banner: faithbnr
   icon: velgrimur
   templatePriority: null
-  demonym: null
   epithet: The Trickster
   symbol: Serpent skin and shadowed glass
   governance:

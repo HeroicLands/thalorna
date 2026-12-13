@@ -6,7 +6,6 @@ subType: settlement
 description: "A date-and-fig market town on the river banks of Okharis, two days from Kirofa Village."
 tags: [town, market]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 4000}

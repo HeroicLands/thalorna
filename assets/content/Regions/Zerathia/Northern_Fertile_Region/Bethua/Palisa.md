@@ -6,7 +6,6 @@ subType: settlement
 description: "A wool-and-cheese town on the grassland margin of Bethua Region."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 4800}

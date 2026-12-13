@@ -7,7 +7,6 @@ description: A river tribe of the Okharis that tends date palms and fig orchards
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "The Kelgar glen nearest the Stormplein, emptied by the jarls' raid of 638, where a young Grukar nest has taken the deserted byres and raids Vuldstead's forest edge."
 tags: [lair, forest, frontier]
-data:
-  demonym: null
-  lore: [grukarfolk]
-  parents: [stormwood]
-  population: {actual: null}
-  packFolder: eilwith
+data: {lore: [grukarfolk], parents: [stormwood], population: {actual: null}, packFolder: eilwith}
 ---
 
 ## Overview {#overview}

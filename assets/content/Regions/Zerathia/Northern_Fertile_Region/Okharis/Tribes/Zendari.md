@@ -6,7 +6,6 @@ subType: settlement
 description: "A horse-fair town on the grassland of Okharis, half a day from Magara Village."
 tags: [town, market]
 data:
-  demonym: null
   lore: []
   parents: [okharisrgn]
   population: {actual: 3000}

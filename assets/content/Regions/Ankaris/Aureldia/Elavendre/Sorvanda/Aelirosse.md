@@ -6,7 +6,6 @@ subType: settlement
 description: "The Senali enclave of the Silver Forests—one of the three, seated near the Uron Tekhi and closer to the Áelendan than any Senalian community elsewhere in the world."
 tags: [village, woodland, sacred]
 data:
-  demonym: null
   lore: [flksenali]
   parents: [silvrfrsts]
   population: {actual: 120}

@@ -6,7 +6,6 @@ subType: settlement
 description: "An olive-and-barley town on the foothills of Bethua Region, where the first channels leave the hills."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 5800}

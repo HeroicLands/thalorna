@@ -8,7 +8,6 @@ tags: [celestial-order, elemental-lord, earth]
 data:
   banner: faithbnr
   templatePriority: null
-  demonym: null
   epithet: The Lord of Earth
   symbol: A bronze disc bearing the gold glyph for "mountain"
   governance:

@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: ardavon
   templatePriority: null
-  demonym: null
   epithet: The Keeper of the Gates
   symbol: A dual-faced mask, one side serene and the other stern
   governance:

@@ -6,7 +6,6 @@ subType: settlement
 description: "The highest village, watching the eastern approaches and the sea cliffs—the Vardain's eyes, and the first to know when anything comes."
 tags: [village, mountain, frontier]
 data:
-  demonym: null
   lore: [vardain]
   parents: [vardainvalleys]
   population: {actual: 800}

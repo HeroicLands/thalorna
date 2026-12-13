@@ -6,7 +6,6 @@ subType: settlement
 description: "The pass village at the crest of the Cloud Pass, home of the lineage that keeps the road over Kalihara's Ring and the only village outsiders are ever walked through."
 tags: [village, pass, mountain, inland]
 data:
-  demonym: null
   lore: []
   routes:
     - {to: klhrestrrc, bearing: W, mode: land, days: 1, terrain: [mountains]}

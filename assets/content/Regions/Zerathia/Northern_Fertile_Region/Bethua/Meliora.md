@@ -6,7 +6,6 @@ subType: settlement
 description: "A wheat-market town on the central plain of Bethua Region, between Perisa and the coast road."
 tags: [town, market]
 data:
-  demonym: null
   lore: []
   parents: [bethuargn]
   population: {actual: 6400}

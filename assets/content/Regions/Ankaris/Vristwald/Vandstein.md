@@ -5,7 +5,6 @@ type: place
 subType: region
 description: Vristwald's southern highland edge facing Viléria.
 data:
-  demonym: null
   lore: [varokhiclt]
   parents: [vrystwald]
   population: {actual: null}

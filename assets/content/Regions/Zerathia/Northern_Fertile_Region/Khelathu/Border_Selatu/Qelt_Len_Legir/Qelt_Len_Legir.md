@@ -7,7 +7,6 @@ description: "Forward southern forts beyond the first cataract; the empire's har
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 280000}

@@ -6,7 +6,6 @@ subType: settlement
 description: "The oldest and largest sanctuary of Kalihara's custodians, on a shoulder of the Massif in the middle of the Bowl Lake, where the deepest archives of inherited procedure are kept."
 tags: [sanctuary, sacred, inland]
 data:
-  demonym: null
   lore: []
   parents: [klhrmassif]
   population: {actual: 900}

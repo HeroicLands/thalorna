@@ -7,7 +7,6 @@ description: "“Green Waters”—marshy floodbasin, flax and waterfowl, the we
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 360000}

@@ -6,7 +6,6 @@ subType: settlement
 description: "The frontier town at Asturath's eastern edge, where the road climbs toward the Kervaron Spine and the imperial frontier, home of the Warden of the March and of the crossbow companies of the valleys above it."
 tags: [town, frontier]
 data:
-  demonym: null
   lore: []
   parents: [asturath]
   population: {actual: 10000}

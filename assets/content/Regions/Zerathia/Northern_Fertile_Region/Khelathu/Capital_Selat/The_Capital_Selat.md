@@ -7,7 +7,7 @@ description: "The vast central selat surrounding the imperial city of Galezkaraâ
 data:
   banner: khelathubnr
   templatePriority: null
-  demonym: Khelathi
+  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   epithet: null
   symbol: null
   governance:

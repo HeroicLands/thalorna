@@ -6,7 +6,7 @@ subType: region
 description: The frozen fjord-lands of northern Ankaris—homeland of the Nordmen, seafarers and raiders of the Asguardian faith.
 tags: [region]
 data:
-  demonym: Nordmen
+  english: {demonym: Nordman, reading: NORD-mun, plural: Nordmen}
   lore:
     - nordheimnclt
     - aldarhringur

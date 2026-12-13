@@ -6,7 +6,6 @@ subType: settlement
 description: "Coastal Village"
 tags: [village, coastal]
 data:
-  demonym: null
   lore: []
   parents: [norgaad]
   population: {actual: 200}

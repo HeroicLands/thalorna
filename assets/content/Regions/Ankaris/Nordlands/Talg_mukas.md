@@ -6,7 +6,6 @@ subType: site
 description: "A Khazari hold asleep in the cliffs of the Shattered Peaks, whose stores are laid by in the ice and carried up by the Intharuk, the plateau clan that guides the saddle and tells the coast that nobody lives in the Peaks."
 tags: [mountain]
 data:
-  demonym: null
   lore: [flkkhazar]
   parents: [shtrdpks]
   population: {actual: null}

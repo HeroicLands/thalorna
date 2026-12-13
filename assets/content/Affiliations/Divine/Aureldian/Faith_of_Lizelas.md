@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: lizelas
   templatePriority: null
-  demonym: null
   epithet: The Nurturer
   symbol: A blooming flower encircled by a crescent
   governance:

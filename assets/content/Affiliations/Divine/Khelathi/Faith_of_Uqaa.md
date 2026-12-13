@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: uqaa
   templatePriority: null
-  demonym: null
   epithet: The Solar Flame
   symbol: Blazing sun disk with rays of fire
   governance:

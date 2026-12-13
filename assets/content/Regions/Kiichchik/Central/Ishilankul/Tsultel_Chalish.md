@@ -6,7 +6,6 @@ subType: structure
 description: "The Sacred Mountain: the nine-tiered pyramid at the heart of Kul'taq'an, raised over a volcanic vent whose warm breath comes out of its summit, and climbed only by the highest priests."
 tags: [temple, pyramid]
 data:
-  demonym: null
   lore: [kiichchikclt]
   parents: [tzomalchalix]
   population: {actual: 0}

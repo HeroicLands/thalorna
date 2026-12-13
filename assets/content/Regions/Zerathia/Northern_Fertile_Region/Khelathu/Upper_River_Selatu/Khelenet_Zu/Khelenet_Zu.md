@@ -7,7 +7,6 @@ description: "Selat capital of Khelenet-Zu."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [khelenetzslt]
   population: {actual: 6700}

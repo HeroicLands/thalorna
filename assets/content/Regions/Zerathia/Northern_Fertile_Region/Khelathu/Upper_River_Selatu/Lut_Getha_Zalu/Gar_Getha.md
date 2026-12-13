@@ -7,7 +7,6 @@ description: "A smithing town in Lut-Getha-Zalu Selat, close to Lut-Getha."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [lutgethazalunome]
   population: {actual: 6700}

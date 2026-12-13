@@ -6,7 +6,6 @@ subType: settlement
 description: "The harbor city of Okharis: a pyramid temple that is also a market, the Scales on which trade oaths are sworn, and the quays where the Khelathi houses buy."
 tags: [city, port, trading]
 data:
-  demonym: null
   lore: []
   culture: okharinclt
   parents: [okharisrgn]

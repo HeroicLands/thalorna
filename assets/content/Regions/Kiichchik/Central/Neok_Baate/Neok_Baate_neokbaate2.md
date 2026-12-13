@@ -6,7 +6,6 @@ subType: settlement
 description: "The seat of the isthmus realm: a trading city built across the one road over the volcanic spine, where the goods of the north and the south change hands and an independent-minded Sun Lord bargains with the north."
 tags: [city]
 data:
-  demonym: null
   lore: []
   parents: [neokbaatergn]
   population: {actual: 5400}

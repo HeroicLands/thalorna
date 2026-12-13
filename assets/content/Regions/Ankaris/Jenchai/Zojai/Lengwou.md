@@ -6,7 +6,6 @@ subType: settlement
 description: "Lengwou, the Emperor's capital on the lowest slope of Zojai—a town of 9,000 below the palace of a nineteen-year-old Emperor, with a Retired Emperor and a treasury that is owed 6,880 bales and received 4,100."
 tags: [town, capital, court]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [zojai]
   population: {actual: 9000}

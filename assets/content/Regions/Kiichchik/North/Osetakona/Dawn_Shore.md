@@ -7,7 +7,7 @@ description: "The Grove's eastern edge, where the Great River widens into the se
 tags: [region]
 data:
   culture: osetakonaclt
-  demonym: Osetakona
+  english: {demonym: "Maple People", reading: "MAY-pul PEE-pul", plural: "Maple People"}
   lore: [osetakonaclt]
   parents: [osetakonargn]
   population: {actual: 100000}

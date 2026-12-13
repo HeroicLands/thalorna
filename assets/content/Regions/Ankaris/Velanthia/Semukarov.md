@@ -6,7 +6,6 @@ subType: settlement
 description: "The village of fishers and barley farmers at a bend of the river on the Khazrin frontier, which the Soqritur hold under a second law."
 tags: [village, velanthia]
 data:
-  demonym: null
   lore: []
   parents: [velanthrgn]
   population: {actual: 400}

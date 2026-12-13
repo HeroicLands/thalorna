@@ -6,7 +6,6 @@ subType: site
 description: "The ford on the Moldún where a Vilérian legion was destroyed in 211 AF; the thinnest blood-field in the Vristwald, where the column is seen on the water at dusk and the hungry spirits gather in the thaw."
 tags: [site, ford, blood-field]
 data:
-  demonym: null
   lore: [varokhiclt, bloodfield]
   parents: [moldunriver]
   population: {actual: 0}

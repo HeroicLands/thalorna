@@ -7,7 +7,6 @@ description: A small deep-bush tribe of the Nyáluba, leopard-totem and reckoned
 tags: []
 data:
   templatePriority: null
-  demonym: Fénjaran
   epithet: null
   symbol: null
   governance:
@@ -72,7 +71,7 @@ data:
   parents: [nylbtrblntn]
   relations: {nylbtrblntn: aligned, nyalbleop: aligned}
   packFolder: politiesnyaluba
-  english: {demonym: "Fenjara", reading: "FEN-jah-ruh", plural: "Fenjara"}
+  english: {demonym: "Fenjara", reading: "FEN-jah-ruh", adjective: "Fenjaran", plural: "Fenjara"}
 sohl: {system: {commonSkills: [nyalbnlng, sohl-sohl-skill-trak]}}
 ---
 

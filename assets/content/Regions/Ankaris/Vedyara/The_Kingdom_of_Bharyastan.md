@@ -7,7 +7,7 @@ description: The small mountain kingdom of the Bharava highlands—eight valleys
 tags: []
 data:
   templatePriority: null
-  demonym: Bharyastani
+  english: {demonym: "Bharyastani", reading: ""}
   epithet: null
   symbol: null
   governance:

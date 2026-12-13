@@ -6,7 +6,6 @@ subType: settlement
 description: "The inland fortress city of the Amradi caravan road, largest in the Kingdom, where every caravan from the interior pays its toll on the way down to the port."
 tags: [fortress, city]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [amradadrgn]
   population: {actual: 20000}

@@ -6,7 +6,6 @@ subType: structure
 description: "The fort at the head of Grumagando, the war pass of Tarvénia's Western March, where a baron's men watch the saddle through the winter and the March's hosts gather before they go down into Provénzia."
 tags: [frontier, mountain]
 data:
-  demonym: null
   lore: []
   parents: [westernmrch]
   routes:

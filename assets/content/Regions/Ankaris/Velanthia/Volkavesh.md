@@ -6,7 +6,6 @@ subType: settlement
 description: "The palisaded muster town of the Tarvál Host, where its ataman sits and the caravans pay the toll."
 tags: [town, velanthia]
 data:
-  demonym: null
   lore: []
   parents: [velanthrgn]
   population: {actual: 3500}

@@ -15,7 +15,7 @@ subType: polity
 description: "Matriarchal realm of Zerathia where women hold all positions of power and authority—a society shaped by female leadership and the traditions of the elder races."
 data:
   templatePriority: null
-  demonym: Bethuan
+  english: {demonym: "Bethuan", reading: "BETH-oo-un"}
   epithet: null
   symbol: null
   governance:

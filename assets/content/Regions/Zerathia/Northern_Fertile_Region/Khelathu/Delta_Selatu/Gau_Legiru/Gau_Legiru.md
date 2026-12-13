@@ -7,7 +7,7 @@ description: "The garden coast of the delta—a wet, mild strip of citrus, olive
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: Khelathi
+  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 900000}

@@ -6,7 +6,6 @@ subType: settlement
 description: "The well-camp at the foot of the western spurs where the elders of the Dorumbe sit and the tribute stock is gathered."
 tags: [camp, well, south-marches]
 data:
-  demonym: null
   lore: []
   parents: [sthmrchsrgn]
   population: {actual: 1500}

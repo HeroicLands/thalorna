@@ -6,7 +6,6 @@ subType: settlement
 description: "The deep-water port at the Chandramahi's mouth—the bar, the roadstead, the yards that build Chendrapur's galleys, and the one place in Vedyara the Thordimalon is licensed to stand."
 tags: [town, port, coastal, naval, trading]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [chendrapurland, chandrmahi]
   population: {actual: 16000}

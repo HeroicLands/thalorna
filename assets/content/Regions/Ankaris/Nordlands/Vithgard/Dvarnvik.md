@@ -6,7 +6,6 @@ subType: settlement
 description: "Port Town"
 tags: [port, village]
 data:
-  demonym: null
   lore: []
   parents: [vithgard]
   population: {actual: 450}

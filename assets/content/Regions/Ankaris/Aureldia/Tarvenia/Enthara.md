@@ -6,7 +6,6 @@ subType: settlement
 description: "Lyenrik's wine town, terraced into the south face of the eastern hills above the Thalsira, whose vintage is bought on the vine by Valthari's merchant houses."
 tags: [town, market, wine]
 data:
-  demonym: null
   lore: []
   parents: [leonrik]
   population: {actual: 4000}

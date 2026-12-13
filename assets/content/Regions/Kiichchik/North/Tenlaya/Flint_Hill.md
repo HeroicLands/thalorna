@@ -7,7 +7,6 @@ description: "Flint Hill: the upstream village of the Village River, whose lodge
 tags: [village]
 data:
   culture: tenlayaclt
-  demonym: null
   lore: [tenlayaclt]
   parents: [hesunshewanrgn]
   population: {actual: 900}

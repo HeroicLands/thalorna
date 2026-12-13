@@ -9,7 +9,6 @@ data:
   culture: tikupilaritclt
   icon: null
   templatePriority: null
-  demonym: Tikupilarit
   epithet: null
   symbol: a toggling harpoon head of ivory
   governance:

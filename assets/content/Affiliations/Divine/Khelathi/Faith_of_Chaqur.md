@@ -9,7 +9,6 @@ data:
   banner: khelathubnr
   icon: chaqur
   templatePriority: null
-  demonym: null
   epithet: Bringer of Tempests
   symbol: Serpent coiled around a lightning bolt
   governance:

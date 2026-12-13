@@ -8,7 +8,6 @@ tags: [organization, aureldia, black-flame]
 data:
   culture: aureldianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

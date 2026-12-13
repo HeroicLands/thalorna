@@ -7,7 +7,6 @@ description: "An embalmers' town at the desert edge in Anzet-Qelt Selat, close t
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [anzetqeltnome]
   population: {actual: 5700}

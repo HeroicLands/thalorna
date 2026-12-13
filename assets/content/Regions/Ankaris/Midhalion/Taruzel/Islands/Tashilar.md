@@ -6,7 +6,6 @@ subType: region
 description: "The southernmost Taruzelian island, low and fair-skied in the lee of the larger islands: Bazunel and its Painted Harbor on the southern shore, terraced farms to the hilltops, and the clearest night skies in the archipelago."
 tags: [region, island]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [taruzelrgn]
   population: {actual: 2000000}

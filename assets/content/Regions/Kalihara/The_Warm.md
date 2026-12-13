@@ -6,7 +6,6 @@ subType: structure
 description: "The great inherited work on the summit of Kalihara's Massif, warm to the hand in every season and faintly lit after dark, which the custodians hold keeps the mountains of the Ring asleep."
 tags: [ithari-work, sacred, mountain, inland]
 data:
-  demonym: null
   lore: []
   parents: [klhrmassif]
   population: {actual: null}

@@ -6,7 +6,6 @@ subType: settlement
 description: "A fjord seat of the Nordlands under Jarl Glarvthann Skyreader, who decides nothing of weight without his counselor Nalthorv Firstword, as Jarl Hvurnvir of the songs decided nothing without Hnirmil the Wise."
 tags: []
 data:
-  demonym: null
   lore: []
   parents: [nrdlndsrgn]
   population: {actual: 250}

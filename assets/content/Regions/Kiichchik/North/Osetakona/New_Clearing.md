@@ -7,7 +7,6 @@ description: "New Clearing, the River People's southernmost village, built down 
 tags: [village]
 data:
   culture: osetakonaclt
-  demonym: null
   lore: [osetakonaclt]
   parents: [tionhsekargn]
   population: {actual: 600}

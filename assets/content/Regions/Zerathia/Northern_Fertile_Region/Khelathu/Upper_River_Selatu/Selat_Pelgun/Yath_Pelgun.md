@@ -7,7 +7,6 @@ description: "A harvest-festival town in Selat-Pelgun, on the river a day's ride
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [selatpelgunnome]
   population: {actual: 5300}

@@ -6,7 +6,6 @@ subType: settlement
 description: "The sugar village of the Mahanodi floodplain, where the cane is cut and the pale grade is boiled."
 tags: [village, river, inland]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [rajepurjnpd]
   population: {actual: 890}

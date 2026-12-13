@@ -7,7 +7,6 @@ description: "The conch-door—the easternmost and worst of the crossings, under
 tags: [pass, military, inland]
 data:
   culture: hvarnclt
-  demonym: null
   lore: []
   parents: [graznmntns, estrnreach]
   population: {actual: null}

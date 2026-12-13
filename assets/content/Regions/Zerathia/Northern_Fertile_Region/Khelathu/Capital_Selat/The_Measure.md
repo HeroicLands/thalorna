@@ -7,7 +7,6 @@ description: "The flood-gauge of the capital, a graduated stone stair and shaft 
 tags: [sacred, imperial]
 data:
   culture: khelathiclt
-  demonym: null
   lore: []
   parents: [yathtelgu]
   population: {actual: 0}

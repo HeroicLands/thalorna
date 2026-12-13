@@ -6,7 +6,7 @@ subType: polity
 description: "Confederation of five city-states at the crossroads of east and west—neither kingdom nor loose alliance, but a commercial pact binding merchant-princes under common tolls and collective naval defense."
 data:
   templatePriority: null
-  demonym: Bizarian
+  english: {demonym: "Byzarian", reading: "bih-ZAIR-ee-un"}
   epithet: null
   symbol: null
   governance:

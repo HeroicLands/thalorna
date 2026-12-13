@@ -7,7 +7,7 @@ description: "High, green-topped mesas cut by deep canyons on the northern edge 
 tags: [region]
 data:
   culture: teyumiclt
-  demonym: Teyumi
+  english: {demonym: "Turquoise People", reading: "TUR-kwoyz PEE-pul", plural: "Turquoise People"}
   lore: [teyumiclt]
   parents: [teyumirgn]
   population: {actual: 45000}

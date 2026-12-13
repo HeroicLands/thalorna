@@ -8,7 +8,6 @@ tags: [tribe, gorge-folk, portage]
 data:
   templatePriority: null
   culture: gorgfolkclt
-  demonym: null
   epithet: null
   symbol: null
   governance:

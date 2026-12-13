@@ -8,7 +8,6 @@ tags: [vylaria, religion]
 data:
   culture: vylarianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: The Orzas's diadem above a coal of incense
   governance:

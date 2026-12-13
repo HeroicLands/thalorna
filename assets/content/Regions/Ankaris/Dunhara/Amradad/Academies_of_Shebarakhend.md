@@ -7,7 +7,6 @@ description: "The endowed schools and libraries at the edges of Shebarakhend's t
 tags: [library, school]
 data:
   culture: dunhariclt
-  demonym: null
   lore: []
   parents: [shebarakhend]
   population: {actual: 0}

@@ -6,7 +6,6 @@ subType: site
 description: "A rock-cut common tomb in the dry margin west of the river, where a quarrymen's burial club sealed its dead without a word of the rite, and where the dead now haul stone at night."
 tags: [vault, undead, necropolis]
 data:
-  demonym: null
   lore: []
   parents: [aukhelathrgq]
   population: {actual: null}

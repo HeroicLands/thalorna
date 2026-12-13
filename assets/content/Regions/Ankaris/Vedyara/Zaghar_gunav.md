@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "The first Khazari hold cut outside Khazartúrn, sealed and in good order."
 tags: [mountain]
-data:
-  demonym: null
-  lore: [flkkhazar]
-  parents: [ankrscntnnt]
-  population: {actual: 0}
-  packFolder: vedyara
+data: {lore: [flkkhazar], parents: [ankrscntnnt], population: {actual: 0}, packFolder: vedyara}
 ---
 
 ## Overview {#overview}

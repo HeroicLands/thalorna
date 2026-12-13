@@ -6,7 +6,6 @@ subType: region
 description: "A small barony of Zuravlen's western valleys, held with Zuravlen by Selvare Zuravel from Eltrembis, whose best land is a quickened blood-field nobody discusses."
 tags: [region, valley]
 data:
-  demonym: null
   lore: []
   parents: [zuravlenrgn]
   population: {actual: 7000}

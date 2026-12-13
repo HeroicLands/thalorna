@@ -6,7 +6,6 @@ subType: settlement
 description: "The great port of Ish'bal Tsa'ku on the western ocean, ruled by a lord of the sea who keeps his own fleet, whose ships sail from shrine to shrine and never out of sight of one."
 tags: [port, city]
 data:
-  demonym: null
   lore: []
   parents: [ixbaltzakurgn]
   population: {actual: 3400}

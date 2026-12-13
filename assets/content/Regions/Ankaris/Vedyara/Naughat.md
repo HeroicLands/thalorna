@@ -6,7 +6,6 @@ subType: settlement
 description: "The seasonal port at the mouth of the Sarveda—a beach, a bar and a warehouse street that is a town for eight months and a fishing village for four."
 tags: [town, coastal, port, market]
 data:
-  demonym: null
   lore: [vedyariclt]
   parents: [vedyarargn, sarvedarivr]
   population: {actual: 1600}

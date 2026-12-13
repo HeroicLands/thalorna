@@ -7,7 +7,6 @@ description: "Selat capital of Lenen-Nezut."
 tags: [town]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [lenenneztslt]
   population: {actual: 5900}

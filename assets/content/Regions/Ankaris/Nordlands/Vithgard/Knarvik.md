@@ -6,7 +6,6 @@ subType: settlement
 description: "Harbor Town"
 tags: [port, village]
 data:
-  demonym: null
   lore: []
   parents: [vithgard]
   population: {actual: 400}

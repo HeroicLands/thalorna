@@ -6,7 +6,7 @@ subType: region
 description: The southern continent—fertile crescent along the Vilérian Sea, trackless equatorial rainforests in the interior, and endless savannahs in the deep south.
 tags: [continent]
 data:
-  demonym: Zerathian
+  english: {demonym: "Zerathian", reading: ""}
   lore: [humanflk, flksenali, flkkhazar]
   parents: [worldthlrn]
   borders: [{to: sandvsmdr, bearing: E}]

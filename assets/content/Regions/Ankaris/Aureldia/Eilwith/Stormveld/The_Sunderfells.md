@@ -6,7 +6,6 @@ subType: region
 description: "Stormveld's southern mountain march—the northern arm of the Aiòrnfells, holding the two passes that are the only ways between the Jarldom and Aldorath."
 tags: [region, mountain, frontier]
 data:
-  demonym: null
   lore: []
   parents: [stormveld]
   borders: [{to: stormplain, bearing: N}, {to: eilissa, bearing: S}]

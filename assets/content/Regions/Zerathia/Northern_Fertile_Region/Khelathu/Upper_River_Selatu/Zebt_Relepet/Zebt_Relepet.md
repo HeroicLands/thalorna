@@ -7,7 +7,6 @@ description: "Selat capital of Zebt-Relepet."
 tags: [city]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [zebtrelptslt]
   population: {actual: 28000}

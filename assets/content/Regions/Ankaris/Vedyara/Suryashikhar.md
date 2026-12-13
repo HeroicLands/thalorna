@@ -7,7 +7,6 @@ description: "The highest peak of the Southern Wall and the one the dawn strikes
 tags: [mountain, sacred, inland]
 data:
   culture: osketclt
-  demonym: null
   lore: []
   parents: [graznmntns, sthrnwall]
   population: {actual: null}

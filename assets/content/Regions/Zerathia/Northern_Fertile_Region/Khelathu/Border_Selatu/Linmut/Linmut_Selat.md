@@ -7,7 +7,6 @@ description: "A river-island fortress-selat at the second cataract; gateway and 
 tags: [region]
 data:
   banner: khelathubnr
-  demonym: null
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 200000}

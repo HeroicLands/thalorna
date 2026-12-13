@@ -7,7 +7,6 @@ description: "A lake of black ice on the burned ground north of Draskborg, where
 tags: [lake, haunted, shrine]
 data:
   culture: nordheimnclt
-  demonym: null
   lore: []
   parents: [targud]
   population: {actual: null}

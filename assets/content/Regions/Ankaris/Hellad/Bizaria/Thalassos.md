@@ -6,7 +6,6 @@ subType: settlement
 description: "Harbor Town"
 tags: [port, town]
 data:
-  demonym: null
   lore: []
   parents: [byzariargn]
   population: {actual: 4000}

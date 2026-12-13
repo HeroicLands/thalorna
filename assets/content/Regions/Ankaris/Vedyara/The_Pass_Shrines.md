@@ -7,7 +7,6 @@ description: "The chain of Varnuka temples at the summits of the crossing roads,
 tags: [temple, sacred, inland]
 data:
   culture: osketclt
-  demonym: null
   lore: []
   parents: [graznmntns, sthrnwall]
   population: {actual: null}

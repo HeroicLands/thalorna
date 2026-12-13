@@ -6,7 +6,6 @@ subType: region
 description: "Rinjai, the volcanic mountain of the lesser island at the strait's mouth—steep, cut with coves, and the base of the realm's raiders."
 tags: [mountain, island, coastal, volcanic]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [jenchairgn]
   population: {actual: 41000} # computed from the people of the domain the mountain carries

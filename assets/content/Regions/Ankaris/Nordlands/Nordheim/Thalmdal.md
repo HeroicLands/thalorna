@@ -5,7 +5,7 @@ type: place
 subType: site
 description: "A destroyed Senali enclave in the forested mountains of Nordheim's interior, which the Nightwight necromancer Hlusmil Svartrunar broke in the Age of Halls and holds as his stronghold, and whose blight the highland clans meet in failing hunts and poisoned streams."
 tags: [ruin, necropolis, haunted, forest]
-data: {demonym: null, lore: [], parents: [nordheim], population: {actual: 0}, packFolder: nordheim}
+data: {lore: [], parents: [nordheim], population: {actual: 0}, packFolder: nordheim}
 ---
 
 Near the edge of Thalmdal the one rule is that when the birdsong stops and the air turns cold and stale in the middle of summer, a hunter turns back and does not argue with his feet. The valley the old songs say no hunter could find twice is now the one nobody can avoid, because its blight creeps a little further in every bad year.

@@ -5,12 +5,7 @@ type: place
 subType: feature
 description: "A sacred mountain of Frodvin whose summit waters are said to be the waters of life, guarded by a spirit and served by a temple of healers."
 tags: []
-data:
-  demonym: null
-  lore: []
-  parents: [nrdlndsrgn]
-  population: {actual: 0}
-  packFolder: nordlands
+data: {lore: [], parents: [nrdlndsrgn], population: {actual: 0}, packFolder: nordlands}
 ---
 
 ## Overview {#overview}

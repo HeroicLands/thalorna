@@ -7,7 +7,7 @@ description: "Spruce, rock, muskeg and ten thousand lakes between the northern g
 tags: [region]
 data:
   culture: kawiskakclt
-  demonym: Kawiskak
+  english: {demonym: "Spruce People", reading: "SPROOSS PEE-pul", plural: "Spruce People"}
   lore: [kawiskakclt]
   parents: [northkiichchik]
   government: null

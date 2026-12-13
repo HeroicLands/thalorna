@@ -7,7 +7,6 @@ description: "Temple City (Scribal)"
 tags: [city, temple]
 data:
   banner: khelathubnr
-  demonym: null
   lore: []
   parents: [garrethsaarnome]
   population: {actual: 85000}

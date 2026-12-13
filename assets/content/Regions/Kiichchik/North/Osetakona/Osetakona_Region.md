@@ -7,7 +7,7 @@ description: "Lakes, rivers, portage routes and maple forest running to the east
 tags: [region]
 data:
   culture: osetakonaclt
-  demonym: Osetakona
+  english: {demonym: "Maple People", reading: "MAY-pul PEE-pul", plural: "Maple People"}
   lore: [osetakonaclt]
   parents: [northkiichchik]
   population: {actual: 750000}

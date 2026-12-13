@@ -6,7 +6,6 @@ subType: settlement
 description: "The grain village of the lower valleys—the flattest, warmest ground the Vardain have, and the one that swelled most when the refugees came up."
 tags: [village, mountain, valley]
 data:
-  demonym: null
   lore: [vardain]
   parents: [vardainvalleys]
   population: {actual: 990}

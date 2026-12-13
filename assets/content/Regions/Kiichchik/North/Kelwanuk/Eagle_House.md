@@ -9,7 +9,6 @@ data:
   culture: kelwanukclt
   icon: null
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: an eagle with spread wings on a crest pole
   governance:

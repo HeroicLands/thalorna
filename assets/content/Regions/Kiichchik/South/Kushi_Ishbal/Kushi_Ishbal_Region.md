@@ -7,7 +7,6 @@ description: "The high altiplano of grassland, sacred lake and mountain passes t
 tags: [region]
 data:
   culture: southkiichchikclt
-  demonym: null
   lore: [southkiichchikclt]
   parents: [southkiichchik]
   population: {actual: null}

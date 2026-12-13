@@ -6,7 +6,6 @@ subType: feature
 description: "The western of the two inland seas on the border of Amradad and Bizaria: salt, shallow and about eighty miles across, with the Bizarian caravan stop of Halzikos on its northern shore and the Amradi town of Dorvakhend on its southern shore."
 tags: [feature, lake]
 data:
-  demonym: null
   lore: []
   parents: [threeseas, byzariargn]
   culture: dunhariclt

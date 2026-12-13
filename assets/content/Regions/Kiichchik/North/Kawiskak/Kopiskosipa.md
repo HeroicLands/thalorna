@@ -6,7 +6,6 @@ subType: feature
 description: "The Beaver Lake, a summer lake of the northern forest where the Beaver band and its neighbors meet, and where the bands on either side of the Beaver band mean to ask why their beaver streams are empty."
 tags: [lake, inland]
 data:
-  demonym: null
   lore: [kawiskakclt]
   parents: [kawiskakrgn]
   population: {actual: null}

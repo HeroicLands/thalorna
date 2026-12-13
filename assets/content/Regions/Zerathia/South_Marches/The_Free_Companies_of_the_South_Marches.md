@@ -10,7 +10,6 @@ tags: [organization, mercenary, raiders, south-marches]
 data:
   culture: okharinclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

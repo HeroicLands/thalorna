@@ -5,12 +5,7 @@ type: place
 subType: site
 description: "A village of the Bizarian hinterland whose name the League avoids, said to have been emptied twenty-six years ago by the Iron Wolves Company on a lord's contract."
 tags: []
-data:
-  demonym: null
-  lore: []
-  parents: [byzariargn]
-  population: {actual: 0}
-  packFolder: byzaria
+data: {lore: [], parents: [byzariargn], population: {actual: 0}, packFolder: byzaria}
 ---
 
 ## Overview {#overview}

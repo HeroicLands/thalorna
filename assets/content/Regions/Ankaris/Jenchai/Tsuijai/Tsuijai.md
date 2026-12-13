@@ -6,7 +6,6 @@ subType: region
 description: "Tsuijai, the volcanic mountain of the north-west uplands of the great island—iron sand, mines, charcoal slopes and the forge-village of the swordsmiths."
 tags: [mountain, uplands, volcanic, mining]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [jenchairgn]
   population: {actual: 40000} # computed from the people of the domain the mountain carries

@@ -8,7 +8,6 @@ tags: [royal, sun]
 data:
   culture: khelathiclt
   templatePriority: null
-  demonym: null
   epithet: The House of the Sun
   symbol: null
   governance:

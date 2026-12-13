@@ -10,7 +10,6 @@ data:
   banner: faithbnr
   icon: null
   templatePriority: null
-  demonym: null
   epithet: The Sun at the World's Edge
   symbol: A radiant sun disk bisected by a horizon line
   governance:

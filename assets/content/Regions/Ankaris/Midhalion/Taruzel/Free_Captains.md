@@ -8,7 +8,6 @@ tags: [taruzel]
 data:
   culture: taruzelianclt
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: >-
     Two lanterns hung one above the other at the masthead, the flotilla's night signal for a friend in the channel.

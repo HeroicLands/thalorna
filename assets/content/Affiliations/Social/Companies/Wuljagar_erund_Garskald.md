@@ -11,7 +11,6 @@ data:
   culture: varokhiclt
   banner: companybnr
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

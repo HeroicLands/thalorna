@@ -6,7 +6,6 @@ subType: structure
 description: "The palace above the river stair at Chendrapur—the seat of the Maharava, the one building in the city nobody may rebuild, and the hall the Nine Houses sit in."
 tags: [imperial, river]
 data:
-  demonym: null
   lore: []
   parents: [chendrapur2]
   population: {actual: null}

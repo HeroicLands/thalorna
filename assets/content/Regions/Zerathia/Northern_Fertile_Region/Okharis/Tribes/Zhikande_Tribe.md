@@ -7,7 +7,6 @@ description: A river tribe of the Okharis that grows flax and weaves linen.
 tags: []
 data:
   templatePriority: null
-  demonym: null
   epithet: null
   symbol: null
   governance:

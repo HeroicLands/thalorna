@@ -6,7 +6,6 @@ subType: site
 description: "A spring at the foot of a gorge wall in the foothills of the desert's mountain margin, where the roots of wild figs run down the cliff as a ladder to a shaded ledge, and two tribes dispute the order of watering."
 tags: [ruin, mountain, sacred]
 data:
-  demonym: null
   lore: []
   parents: [dunhardsrtrgn]
   population: {actual: 0}

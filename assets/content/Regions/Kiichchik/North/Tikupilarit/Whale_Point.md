@@ -7,7 +7,6 @@ description: "Whale Point: the whaling village at the northern tip of the Ice Co
 tags: [village]
 data:
   culture: tikupilaritclt
-  demonym: null
   lore: [tikupilaritclt]
   parents: [tikumanikrgn]
   population: {actual: 450}

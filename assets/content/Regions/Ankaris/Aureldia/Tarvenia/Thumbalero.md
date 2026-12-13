@@ -6,7 +6,6 @@ subType: route
 description: "The pilgrims' path of the Sacred Forge from Tsaberis round the west of Lezkora's plateau and above the Horn Gorge to the foot of the cliff, two days on foot, with a house of the faith at each end of its high traverse."
 tags: [road, mountain, pilgrimage]
 data:
-  demonym: null
   lore: []
   parents: [asturath]
   routes:

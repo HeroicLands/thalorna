@@ -8,7 +8,6 @@ tags: [organization, vylaria, orzara, racing]
 data:
   culture: vylarianclt
   templatePriority: null
-  demonym: null
   epithet: The Golds
   symbol: A gilded ring on a white field
   governance:

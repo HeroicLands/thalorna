@@ -6,7 +6,6 @@ subType: settlement
 description: "The castle town of House Rinjai above the main harbor of the lesser island—a granary, a hall and the berths of twenty-five raiding ships, seat of the lord sworn to Shuiwojai."
 tags: [town, port, castle]
 data:
-  demonym: null
   lore: [humanflk]
   parents: [rinjai]
   population: {actual: 3000}

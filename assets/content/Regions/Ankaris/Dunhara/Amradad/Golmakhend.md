@@ -6,7 +6,6 @@ subType: settlement
 description: "A walled market town of about 5,000 in the wadi country between Tahrodan and the coast, where a long wadi spreads into date groves, living on the dates its villages grow and the market it holds for them."
 tags: [town]
 data:
-  demonym: null
   lore: []
   parents: [amradadrgn]
   population: {actual: 5000}

@@ -6,7 +6,6 @@ subType: settlement
 description: "Hill Fort"
 tags: [fortress, hill]
 data:
-  demonym: null
   lore: [falconttm]
   parents: [falkhaven]
   population: {actual: 300}
