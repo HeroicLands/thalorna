@@ -7,6 +7,8 @@ tags: [arcane, metaphysics, gm]
 data: {packFolder: settinglore}
 ---
 
+For evidence and optional campaign readings, see [[doc-mysteriesgm|Running Thalorna's Mysteries (GM)]].
+
 The Truth of Magic is that magic, in its actual nature, is undifferentiated potential. It has no form, no structure, no inherent qualities, no categories. It is not "fire" or "water" or "spirit" or "metal"; it is the formless capacity from which any of these—and any number of others—can be produced.
 
 The closest physical analogy is potential energy in the most general sense. A boulder at the top of a hill possesses energy that has not yet become motion; it can become motion (kinetic energy), or heat (if the boulder falls and the friction is great), or sound, or any number of other actualizations, depending on what acts upon it and how. The boulder's potential energy is real, but it is not yet _anything_—it is the capacity to become things.

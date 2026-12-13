@@ -7,6 +7,8 @@ tags: [religion, theology, metaphysics, gm]
 data: {packFolder: settinglore}
 ---
 
+For evidence and optional campaign readings, see [[doc-mysteriesgm|Running Thalorna's Mysteries (GM)]].
+
 ## Religion and Gods Are Not the Same Thing
 
 The most important conceptual distinction in this document is the one between **religion** and **gods**.

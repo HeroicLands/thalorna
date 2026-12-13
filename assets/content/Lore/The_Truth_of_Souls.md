@@ -7,6 +7,8 @@ tags: [souls, spirits, metaphysics, gm]
 data: {packFolder: settinglore}
 ---
 
+For evidence and optional campaign readings, see [[doc-mysteriesgm|Running Thalorna's Mysteries (GM)]].
+
 The cosmology of [[place-worldthlrn|the World of Thalorna]] holds that the **soul** is the locus of identity and the connection between a being and the non-physical layer of reality. **Aura**, in game terms, is the measure of the soul's strength—its depth, coherence, and capacity to engage with the formless arcane potential.
 
 Every living being has Aura. To have zero Aura would be to have no soul, and to have no soul would be not to live. The soul is what _makes_ the being living, in the metaphysical sense that matters. A body without a soul is meat. A soul without a body is a spirit. The two together are a mortal life.
