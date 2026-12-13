@@ -301,6 +301,9 @@ The lines a Vilérian quotes at the patron's door, in court and on the march com
 - [[lore-eveningsongs|The Evening Songs]] are five elegies a watch officer on the Moktur frontier wrote on the backs of his smoke tallies to a veteran's daughter her father would not give to a resident, and soldiers' wives sing them in the Warrens to a tune of the street, though the schools do not teach them.
 - [[lore-maskspraise|The Praise of the Masks]] is the funeral oration an adopted heir gave over the last master of a Hilen house, which the rhetoric masters of Hilen copy as the model of the provincial laudation for its catalog of the masks and for the place in the cupboard that has no mask.
 - [[lore-secondread|The Second Reading]] is the tale the legions' chaplains tell a new _ozethos_ on the night of his licensing, of the reading given before the Twelfth went up into the Kervaron with one small word in it, _zikai_, "perhaps".
+- [[lore-lastgateword|The Last Testimony at the Gate]] is the household tale of a dying woman's last testimony and the name her children keep, which families tell at the table on the Silent Passage before they speak their dead, a child of the year's newest dead beginning it.
+- [[lore-lastridersflight|The Last Flight of the Riders]] is the story retired riders tell young listeners of the corps' last departure and the empty place left in the company, and a second telling disputes what any rider could have seen of it.
+- [[lore-bookatalessa|The Book Taken to Alessa]] is the tale teachers tell apprentices of a junior practitioner who copied a rival's page at [[lore-recensio|the Therona of Alessa]] before the books burned, and they end it by asking which page the apprentices would have copied.
 
 ## The Kept Fire and the Twelve
 

@@ -31,6 +31,7 @@ Many lands keep a work for the Silent Passage, read in the house rather than the
 - The houses of the Taruzelian coast read [[lore-askedforayear|Of the One Who Asked for a Year]] at the table, one part each night, with the household's ledger open beside the roll.
 - The [[affiliation-cllgofethcs|College of Ethics]] of [[affiliation-thyrenae|Thirenae]] in [[place-helionis|Helionis]] reads [[lore-silentdinner|The Dinner of the Silent Passage]] on the first night.
 - A widow of [[place-wyndmarch|the Wiindmarch]] says [[lore-windownaming|The Naming at the Window]] over her candle on the first night, for dead the wood took without graves.
+- Vilérian households tell [[lore-lastgateword|The Last Testimony at the Gate]] at the table before they speak the names of their dead, and a child of the year's newest dead usually begins.
 
 ## On the Taruzelian Coast
 
