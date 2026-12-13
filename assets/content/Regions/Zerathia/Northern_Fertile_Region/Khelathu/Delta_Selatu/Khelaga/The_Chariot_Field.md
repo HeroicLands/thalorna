@@ -25,7 +25,7 @@ In 2407 ST (297 AF) the chariot corps met a Vilérian army on the flat ground be
 
 The field is a **recurrence**, and its kind is on the water. The ground where the corps stood is reed and mud-bank now, and nobody farms it. At dusk on the anniversary the western channel below the field runs, for an hour, a little apart from itself. Boatmen see a second bank, lit as if by lamps, and a line of shapes standing on it. A boat that follows it comes out of the reeds at dawn in the same reach it left, and never in any other.
 
-The field is **thin**. On the anniversary and on any night when the water stands, hunters cross into the world in a semi-material form, and they act on it. They are seen close to, they take hold, and they kill; a body found at the edge in the morning is something the town has seen. Nothing living crosses into the field bodily, however it is led.
+The field is **thin**. On the anniversary and on any night when the water stands, half-material presences appear on the field, which the boatmen call hunters crossing into the world. They are seen close to, they take hold, and they kill; a body found at the edge in the morning is something the town has seen. Nothing living that follows what the field shows reaches anywhere else, however it is led.
 
 The chariot families keep a vigil of lamps on the water each year, set afloat at dusk along the western channel for their dead. The Vilérian pit lies on the same bank, under a mound the reeds have taken. Veterans of the corps take the purification of the [[affiliation-uqaa|Faith of Uqa'a]] for the battle's stain before they marry.
 
@@ -44,7 +44,7 @@ The chariot corps broke here against a Vilérian army in 2407 ST (297 AF), and t
 
 ## What Is There Now {#present}
 
-Boatmen do not moor on the western shore of the western channel. On the anniversary and on any night when the water stands, the hunters cross into the world and kill, and a body found at the edge in the morning is something the town has seen. Each year the chariot families set lamps afloat at dusk along the channel for their dead, and the Vilérian pit lies on the same bank under the mound the reeds have taken. Vilérian envoys ask leave to visit their own dead, and the court treats the request as a lever. A Reading held at the edge quiets the field for the night it is held and no longer.
+Boatmen do not moor on the western shore of the western channel. On the anniversary and on any night when the water stands, the presences the boatmen call hunters appear and kill, and a body found at the edge in the morning is something the town has seen. Each year the chariot families set lamps afloat at dusk along the channel for their dead, and the Vilérian pit lies on the same bank under the mound the reeds have taken. Vilérian envoys ask leave to visit their own dead, and the court treats the request as a lever. A Reading held at the edge quiets the field for the night it is held and no longer.
 
 ## Hooks {#hooks}
 

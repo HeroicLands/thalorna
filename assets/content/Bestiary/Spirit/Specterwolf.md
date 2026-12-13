@@ -3,7 +3,7 @@ shortcode: spctrwlf
 name: {full: Specterwolf}
 type: being
 subType: creature
-description: "The spectral remnant of ancient beasts, hunting on both sides of the veil in relentless, coordinated packs that terrorize isolated travelers."
+description: "A spirit in the shape of a big wolf, seen in packs on blood-fields and in old ruins and barrows, that follows isolated travelers for days and kills by draining."
 tags: [spirit]
 data:
   packFolder: spirit
@@ -235,9 +235,9 @@ The ring wall stands black against the stars, and between you and it the ground 
 
 # Dossier {#dossier}
 
-The Specterwolf is a spirit in the shape of a big wolf, one of the predator spirits that gather where the dead have gone unreceived and hunt on both sides of the boundary between the worlds. It is seen most where that boundary is thinnest: on the thin [[lore-bloodfield|blood-fields]] such as [[place-jilaq|Jilaq]], where hunters cross into the world in a half-material form any night of the year, and in old ruins and barrow-ground where many died badly and nobody received them. It runs in packs of four to eight, follows its prey for days, and kills by draining as much as by biting. It does not eat. It hunts because hunting is what it is.
+The Specterwolf is a spirit in the shape of a big wolf, seen on [[lore-bloodfield|blood-fields]] such as [[place-jilaq|Jilaq]], and in old ruins and barrow-ground where many died badly and nobody received them. On some fields the wolves appear half-material on any night of the year. It runs in packs of four to eight, follows its prey for days, and kills by draining as much as by biting. It does not eat. It hunts because hunting is what it is.
 
-The steppe tribes count it among the [[being-yiqnotud|Yiqnotud]], their word for the hunters of the blood-fields, which names a kind of creature and not any one of them. Elsewhere it has other names. Some packs are bound by necromancers or by shamans who have gone wrong as guards or hounds of their own, and a bound pack does not leave the ground its master set it to keep.
+The steppe tribes count it among the [[being-yiqnotud|Yiqnotud]], their word for the hunters of the blood-fields, which names a kind of creature and not any one of them. They tell of hunters crossing from the spirit realm to seek the unreceived dead on thin fields. Elsewhere it has other names. Some packs are bound by necromancers or by shamans who have gone wrong as guards or hounds of their own, and a bound pack does not leave the ground its master set it to keep.
 
 ## Presentation
 
@@ -245,7 +245,7 @@ A large wolf, long-legged and lean, built to run all night, made of mist and sha
 
 ## In the Land
 
-Specterwolves are found where unreceived dead are: the thin blood-fields of the [[place-khzryndsrtrgn|Khazrin]], the barrows and battlefields of the north, and ruins where a whole people died and nobody spoke their rites. A pack holds that ground and ranges out from it at night, and a pack that has killed in a place returns to it. On a moderate field they are a sight at the edge of vision and a howl in the dark; on a thin field they cross into the world, take hold and kill. They avoid daylight and are seldom seen far from the field or ruin they belong to, except when they are following something.
+Specterwolves are found where unreceived dead are: the thin blood-fields of the [[place-khzryndsrtrgn|Khazrin]], the barrows and battlefields of the north, and ruins where a whole people died and nobody spoke their rites. A pack holds that ground and ranges out from it at night, and a pack that has killed in a place returns to it. On a moderate field they are a sight at the edge of vision and a howl in the dark; on a thin field they take hold and kill. They avoid daylight and are seldom seen far from the field or ruin they belong to, except when they are following something.
 
 ## Key Behaviors
 

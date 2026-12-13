@@ -27,7 +27,7 @@ data:
 
 The field is a recurrence. In the week of the battle, at dusk, the column is seen on the water: a long file of men wading north in the rain whether or not it is raining, their shields held high, never reaching the far bank. The Varokh say it is the legion still looking for a road home, and the Vilérian loggers upstream, who have heard nothing of the battle, call it fog.
 
-In the thaw the river runs high again, as it did on the day, and the _hrag_ (hungry spirits) gather at the ford. On a thin field they cross into the world in a half-made shape, and they take what they find. Every village near the Moldún can name somebody who went down to the ford in the thaw-week and was found on the gravel in the morning.
+In the thaw the river runs high again, as it did on the day, and the Varokh hold that the _hrag_ (hungry spirits) gather at the ford, and that on a thin field they cross into the world in a half-made shape and take what they find. Every village near the Moldún can name somebody who went down to the ford in the thaw-week and was found on the gravel in the morning.
 
 ## How the Varokh Keep Their Distance
 

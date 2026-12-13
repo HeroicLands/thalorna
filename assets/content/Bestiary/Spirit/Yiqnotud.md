@@ -3,7 +3,7 @@ shortcode: yiqnotud
 name: {full: Yiqnotud, en: [The Steppe Hunter]}
 type: being
 subType: creature
-description: "The steppe's name for the semi-material predator spirits that cross on thin blood-fields at night and kill the living they find there."
+description: "The steppe's name for the half-material hunters that appear on thin blood-fields at night and kill the living they find there, which the tribes hold cross from the spirit realm."
 tags: [spirit, image-needed]
 data:
   packFolder: spirit
@@ -254,9 +254,9 @@ The camp lies a long day's ride from the broken towers, farther than anyone need
 
 # Dossier {#dossier}
 
-The Yiqnotud is what the tribes of the steppe call the hunters of the thin [[lore-bloodfield|blood-fields]]: the predator spirits that cross into this world in a semi-material form on the worst of the ground, take hold of the living and kill them. The word means "the hunter". The tribes use it as the name of a kind and not of a creature, and they do not say it after dark.
+The Yiqnotud is what the tribes of the steppe call the hunters of the thin [[lore-bloodfield|blood-fields]]: shapes that appear half-material on the worst of the ground, take hold of the living and kill them, and that the tribes hold are predator spirits crossing into this world. The word means "the hunter". The tribes use it as the name of a kind and not of a creature, and they do not say it after dark.
 
-Its place in the doctrine is plain. A blood-field is ground where so many died together, unreceived by their own rites, that the boundary between the worlds tore, and the predators of the spirit realm gather where unreceived souls are. On a thin field the hunters come through in a form that can act on the world. Nothing living crosses the other way. The Yiqnotud is the reason a thin field is called cursed rather than haunted: a body found at its edge in the morning is a thing every district with a thin field has seen. It belongs with the [[being-spctrwlf|Specterwolf]] and the [[being-glmhnd|Gloomhound]] among the semi-material hunters of the spirit realm, and the steppe tells of it in its own terms.
+Its place in the doctrine is plain. The tribes hold that a blood-field is ground where so many died together, unreceived by their own rites, that the boundary between the worlds tore, and that the predators of the spirit realm gather where unreceived souls are. On a thin field, they hold, the hunters come through in a form that can act on the world, and nothing living crosses the other way. The Yiqnotud is the reason a thin field is called cursed rather than haunted: a body found at its edge in the morning is a thing every district with a thin field has seen. It is told of alongside the [[being-spctrwlf|Specterwolf]] and the [[being-glmhnd|Gloomhound]], the other half-material hunters of the fields, and the steppe tells of it in its own terms.
 
 ## Presentation
 

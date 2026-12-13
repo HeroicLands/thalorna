@@ -9,7 +9,7 @@ data:
   lang: prov
   glossary:
     - name: "blood-field"
-      definition: "Ground where a battle tore the boundary with the spirit world, and it did not close"
+      definition: "Ground where, Provénzians hold, many deaths tore the boundary with the spirit world and it did not close"
       common: true
     - name: "sílador"
       definition: "A poet-singer of the courtly tradition, and the high poetic register itself"
