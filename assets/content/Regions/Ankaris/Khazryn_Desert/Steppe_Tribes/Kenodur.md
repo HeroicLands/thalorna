@@ -111,7 +111,7 @@ The quarrel with the [[affiliation-ksrrtrb|Koserur]] took its present shape afte
 
 ## The People of the Tribe
 
-The office-holders of the Kenodur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Kenodur and the others a party meets first, with what each wants now.
 
 | Person                                       | Office                    | Wants                                                                                    |
 | -------------------------------------------- | ------------------------- | ---------------------------------------------------------------------------------------- |

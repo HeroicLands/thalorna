@@ -84,7 +84,7 @@ The Savaghur have held the northern grass at the forest's edge as long as their 
 
 ## The People of the Tribe
 
-The office-holders of the Savaghur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Savaghur and the others a party meets first, with what each wants now.
 
 | Person                                             | Office      | Wants                                                                 |
 | -------------------------------------------------- | ----------- | --------------------------------------------------------------------- |

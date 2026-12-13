@@ -88,7 +88,7 @@ The Ghotakur hold that their fathers kept the wall before the first banner, and 
 
 ## The People of the Tribe
 
-The office-holders of the Ghotakur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Ghotakur and the others a party meets first, with what each wants now.
 
 | Person                                           | Office        | Wants                                                                  |
 | ------------------------------------------------ | ------------- | ---------------------------------------------------------------------- |

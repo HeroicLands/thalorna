@@ -90,7 +90,7 @@ The Soqritur hold that they have grazed the river grass since before the first b
 
 ## The People of the Tribe
 
-The office-holders of the Soqritur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Soqritur and the others a party meets first, with what each wants now.
 
 | Person                                     | Office       | Wants                                                                                  |
 | ------------------------------------------ | ------------ | -------------------------------------------------------------------------------------- |

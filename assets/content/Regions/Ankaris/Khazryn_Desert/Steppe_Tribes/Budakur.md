@@ -83,7 +83,7 @@ Tantsou has treated the tribes of its western frontier as a standing problem for
 
 ## The People of the Tribe
 
-The office-holders of the Budakur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Budakur and the others a party meets first, with what each wants now.
 
 | Person                                       | Office      | Wants                                                                                            |
 | -------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------------ |

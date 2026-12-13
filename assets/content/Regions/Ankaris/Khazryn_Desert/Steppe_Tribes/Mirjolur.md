@@ -82,7 +82,7 @@ The Mirjolur count themselves from three brothers who divided their father's her
 
 ## The People of the Tribe
 
-The office-holders of the Mirjolur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Mirjolur and the others a party meets first, with what each wants now.
 
 | Person                                       | Office      | Wants                                                                             |
 | -------------------------------------------- | ----------- | --------------------------------------------------------------------------------- |

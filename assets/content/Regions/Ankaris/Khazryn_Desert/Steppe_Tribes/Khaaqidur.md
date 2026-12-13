@@ -90,7 +90,7 @@ The Khaaqidur count their dovaqs back to the one into whose camp the sky-gold fe
 
 ## The People of the Tribe
 
-The office-holders of the Khaaqidur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Khaaqidur and the others a party meets first, with what each wants now.
 
 | Person                                          | Office     | Wants                                                                    |
 | ----------------------------------------------- | ---------- | ------------------------------------------------------------------------ |

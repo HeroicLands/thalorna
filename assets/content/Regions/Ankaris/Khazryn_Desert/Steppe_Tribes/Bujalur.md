@@ -81,7 +81,7 @@ The Bujalur hold that they have wintered in the foothills under one truce or ano
 
 ## The People of the Tribe
 
-The office-holders of the Bujalur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Bujalur and the others a party meets first, with what each wants now.
 
 | Person                                       | Office       | Wants                                                                                |
 | -------------------------------------------- | ------------ | ------------------------------------------------------------------------------------ |

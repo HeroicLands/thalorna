@@ -84,7 +84,7 @@ The oldest rows at Khamaq are worn round and lean, and the stone-setter names th
 
 ## The People of the Tribe
 
-The office-holders of the Diqrakur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Diqrakur and the others a party meets first, with what each wants now.
 
 | Person                                         | Office       | Wants                                                                              |
 | ---------------------------------------------- | ------------ | ---------------------------------------------------------------------------------- |

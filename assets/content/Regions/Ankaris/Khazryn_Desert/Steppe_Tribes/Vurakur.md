@@ -86,7 +86,7 @@ The Vurakur hold that they have grazed the northern margin since before the firs
 
 ## The People of the Tribe
 
-The office-holders of the Vurakur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Vurakur and the others a party meets first, with what each wants now.
 
 | Person                                     | Office        | Wants                                                                       |
 | ------------------------------------------ | ------------- | --------------------------------------------------------------------------- |

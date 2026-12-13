@@ -117,7 +117,7 @@ The Oroqidur raid nobody, and nobody raids a tribe that nobody can find. What th
 
 ## The People of the Tribe
 
-The office-holders of the Oroqidur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Oroqidur and the others a party meets first, with what each wants now.
 
 | Person                                    | Office              | Wants                                                                        |
 | ----------------------------------------- | ------------------- | ---------------------------------------------------------------------------- |

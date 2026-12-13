@@ -83,7 +83,7 @@ The Guredur count their camps back to Uruchaq and to no other water, and they ho
 
 ## The People of the Tribe
 
-The office-holders of the Guredur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Guredur and the others a party meets first, with what each wants now.
 
 | Person                                       | Office      | Wants                                                                                       |
 | -------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------- |

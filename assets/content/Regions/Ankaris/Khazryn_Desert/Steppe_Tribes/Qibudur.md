@@ -109,7 +109,7 @@ Bulach held through the drought that dried the [[affiliation-ksrrtrb|Koserur]] s
 
 ## The People of the Tribe
 
-The office-holders of the Qibudur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Qibudur and the others a party meets first, with what each wants now.
 
 | Person                                       | Office              | Wants                                                                         |
 | -------------------------------------------- | ------------------- | ----------------------------------------------------------------------------- |

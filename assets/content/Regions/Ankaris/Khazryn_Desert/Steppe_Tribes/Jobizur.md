@@ -111,7 +111,7 @@ The Jobizur have held the northern grass and the wells round Ekon as long as the
 
 ## The People of the Tribe
 
-The office-holders of the Jobizur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Jobizur and the others a party meets first, with what each wants now.
 
 | Person                                       | Office                    | Wants                                                                                         |
 | -------------------------------------------- | ------------------------- | --------------------------------------------------------------------------------------------- |

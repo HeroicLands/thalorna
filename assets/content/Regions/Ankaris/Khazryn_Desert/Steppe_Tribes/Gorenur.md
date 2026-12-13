@@ -87,7 +87,7 @@ The Gorenur count themselves from one father, whose five sons founded the five l
 
 ## The People of the Tribe
 
-The office-holders of the Gorenur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Gorenur and the others a party meets first, with what each wants now.
 
 | Person                                        | Office      | Wants                                                                                       |
 | --------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------- |

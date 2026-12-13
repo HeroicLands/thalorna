@@ -79,7 +79,7 @@ The Chuyelur's own account is the singer's, and it is a run of raids, each with 
 
 ## The People of the Tribe
 
-The office-holders of the Chuyelur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Chuyelur and the others a party meets first, with what each wants now.
 
 | Person                                       | Office      | Wants                                                                                   |
 | -------------------------------------------- | ----------- | --------------------------------------------------------------------------------------- |

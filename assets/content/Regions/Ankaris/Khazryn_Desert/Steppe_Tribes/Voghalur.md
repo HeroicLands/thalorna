@@ -84,7 +84,7 @@ The Voghalur hold that their dovaq swore under every one of the three banners an
 
 ## The People of the Tribe
 
-The office-holders of the Voghalur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Voghalur and the others a party meets first, with what each wants now.
 
 | Person                                               | Office       | Wants                                                                            |
 | ---------------------------------------------------- | ------------ | -------------------------------------------------------------------------------- |

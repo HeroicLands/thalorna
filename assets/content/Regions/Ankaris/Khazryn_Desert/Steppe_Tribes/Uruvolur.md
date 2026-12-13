@@ -115,7 +115,7 @@ The bands raid nobody, and a band is too small to fight a grass tribe. What they
 
 ## The People of the Tribe
 
-The office-holders of the Uruvolur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Uruvolur and the others a party meets first, with what each wants now.
 
 | Person                                        | Office                    | Wants                                                                         |
 | --------------------------------------------- | ------------------------- | ----------------------------------------------------------------------------- |

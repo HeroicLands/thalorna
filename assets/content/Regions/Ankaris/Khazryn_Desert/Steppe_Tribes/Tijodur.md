@@ -86,7 +86,7 @@ The Tijodur hold that they have buried their unavenged at Kuyad since before the
 
 ## The People of the Tribe
 
-The office-holders of the Tijodur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Tijodur and the others a party meets first, with what each wants now.
 
 | Person                                       | Office       | Wants                                                           |
 | -------------------------------------------- | ------------ | --------------------------------------------------------------- |

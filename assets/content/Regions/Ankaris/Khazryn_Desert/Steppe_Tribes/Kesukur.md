@@ -82,7 +82,7 @@ About 232 AF the survivors of Vomek came over the dunes to the Kesukur, and the 
 
 ## The People of the Tribe
 
-The office-holders of the Kesukur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Kesukur and the others a party meets first, with what each wants now.
 
 | Person                                         | Office        | Wants                                                                           |
 | ---------------------------------------------- | ------------- | ------------------------------------------------------------------------------- |

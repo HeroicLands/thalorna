@@ -111,7 +111,7 @@ The Koserur raid nobody this year, because they have no riders to spare from the
 
 ## The People of the Tribe
 
-The office-holders of the Koserur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Koserur and the others a party meets first, with what each wants now.
 
 | Person                                       | Office                                  | Wants                                                                             |
 | -------------------------------------------- | --------------------------------------- | --------------------------------------------------------------------------------- |

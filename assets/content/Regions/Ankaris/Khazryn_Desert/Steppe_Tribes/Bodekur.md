@@ -84,7 +84,7 @@ The Bodekur hold that Akhaq was theirs before the first banner. When the last un
 
 ## The People of the Tribe
 
-The office-holders of the Bodekur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Bodekur and the others a party meets first, with what each wants now.
 
 | Person                                       | Office      | Wants                                                                                             |
 | -------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------------- |

@@ -80,7 +80,7 @@ The Naqkhakur tell no tale of the year they first sowed. The hard tribes say the
 
 ## The People of the Tribe
 
-The office-holders of the Naqkhakur and the others a party meets first, with what each wants now. Each has a note of their own.
+The office-holders of the Naqkhakur and the others a party meets first, with what each wants now.
 
 | Person                                         | Office       | Wants                                                                         |
 | ---------------------------------------------- | ------------ | ----------------------------------------------------------------------------- |
