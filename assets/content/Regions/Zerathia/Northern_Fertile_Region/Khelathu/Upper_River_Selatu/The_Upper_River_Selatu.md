@@ -126,12 +126,16 @@ Upper-river total: about 8,000,000.
 
 ## Current Situation {#present}
 
-The eighteen river selatu grow the empire's grain, and two low floods have made the harvest the empire's anxiety. The Overseer of the Granaries, who keeps office at [[place-anlaghzetun|Anlagh-Zetun]], reckons the grain-render of every selat after each harvest and reports to the throne what each owes. The figures he reports are lower than the court expected and cannot easily be disputed: the Measure explains most of the shortfall. The Granary-Keepers answer for every sack received and every sack sent downriver, and each of them knows what the sacks sent downriver are being asked to do.
+The eighteen river selatu grow the empire's grain, and two low floods have made the harvest the empire's anxiety. The Overseer of the Granaries, [[being-zinurilsltr|Zinuri Les'Leretu]], keeps office at [[place-anlaghzetun|Anlagh-Zetun]], where he reckons the grain-render of every selat after each harvest and reports to the throne what each owes. Before signing the year's reckoning, he seeks independent help to account for a figure in the capital's receipts. The figures he reports are lower than the court expected and cannot easily be disputed: the Measure explains most of the shortfall. The Granary-Keepers answer for every sack received and every sack sent downriver, and each of them knows what the sacks sent downriver are being asked to do.
 
 The Halzi'a of the river are conservative landowners who measure time in floods, and the capital suspects them of holding back more than the flood obliges them to lose. Their scribes enter each shortfall as the river's. Nobody has defied the throne. The feud between the river traditionalists and the Gar-Au's reformers is older than this reign, and the failing flood gives the traditionalists their best argument: that a throne which cannot keep the river should not tell the river's lords how to keep their grain.
 
-:::secret {title="The river lords' granary books"}
+:::secret
 A Halzi'a keeps part of the render in his own sacks against a third bad year, and his scribes enter the sacks as the river's shortfall. The suspicion in the capital is correct.
+
+The capital's receipts credit [[affiliation-selatyathlmt|The Selat of Yath-Lemet]] with several barge-loads of grain it did not send. Zinuri has sent a full copy of his reckoning, showing which Halzi'a held back how much, to the household of [[being-anlaghur|Anlaghur]], the Gar-Au's nephew. He hopes for the nephew's favor if the succession is decided.
+
+**Hook: seats beside the nephew.** [[being-anlaghur|Anlaghur]] seats the Halzi'a named in the roll nearest him and speaks to them as a creditor to debtors. The party can observe the dinner and learn whom he draws close.
 :::
 
 [[being-anlaghur|Anlaghur]], the Gar-Au's nephew, is at home in Anlagh-Zetun, the group's seat. The question of the succession has a landlord's address, and the Halzi'a of the upper river, who hold the grain that decides the capital's winter, are courted by every faction that would have it answered differently. The upper river has shut its granaries against a throne before, and [[place-eleventhgran|the Eleventh Granary]] is still sealed.
@@ -149,6 +153,10 @@ The Upper River Selatu use the [[lore-aukhlthcrncy|Au'Khelathu currency]], but m
 ## History {#history}
 
 The histories of [[place-lenennezut|Lenen-Nezut]] ([[affiliation-selatlennnzt#history|its selat]]) and [[place-iqeru|Iqeru]] ([[affiliation-selatiqeru#history|its selat]]) hold the upriver throne and its war with Galezkara. [[affiliation-selatnlghztn#history|Anlagh-Zetun]] tells the rising against the god-king's guard, [[affiliation-selatmaguthn#history|Magu-Thelqen]] the city of the house of the sun, [[affiliation-selatzuger#history|Zu-Ger]] the Great Land of the first two houses, and [[affiliation-selatgrrthsr#history|Gar-Reth'Sa'ar]] the king-lists. [[affiliation-selatkhelzrt#history|Khelzuret]] is one of the fourteen selatu whose standards the victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]).
+
+## Hooks {#hooks}
+
+- **The unsigned upper-river reckoning.** [[being-zinurilsltr|Zinuri Les'Leretu]] seeks people independent of the Halzi'a to account for a figure before he signs the year's reckoning.
 
 ## See Also {#see-also}
 
