@@ -7,7 +7,7 @@ name:
 type: affiliation
 subType: spirittradition
 description: "The fallen celestial owl that once guarded Ch'al Ts'umaq's threshold, concluded the underworld was a trap rather than a passage, and now opens the boundary it was set to keep shut."
-tags: [itzani, religion]
+tags: [itsani, religion]
 data:
   culture: kiichchikclt
   icon: null
@@ -90,7 +90,7 @@ data:
   lore: [pikultzumaqdty]
   parents: []
   relations:
-    itzanpnthn: nemesis
+    itsanpnthn: nemesis
     tzuqilixbal: nemesis
     tzumaqkalanil: aligned
     pikob: rival
@@ -98,7 +98,7 @@ data:
     ishilanshulum: unaligned
     tsumulob: nemesis
     shaqalob: nemesis
-  packFolder: pantheonitzani
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: []}}
 ---
 
@@ -138,7 +138,7 @@ What the adherents do is place themselves where the owl can act. The **Guide of 
 
 ## Relations
 
-In the traditional account, Ts'uqil Ish'bal cast it out and has never moved from that judgment; the death-walkers created the office of **Warden of the Threshold** specifically to watch for souls that have come back out, and it is the office they least like to discuss. The orthodox priesthood of the [[affiliation-itzanpnthn|Itsani Pantheon]] as a whole treats the owl as the tradition's gravest heresy, and treats the fact that it emerged from within the tradition's own household as a matter better handled by suppression than by argument.
+In the traditional account, Ts'uqil Ish'bal cast it out and has never moved from that judgment; the death-walkers created the office of **Warden of the Threshold** specifically to watch for souls that have come back out, and it is the office they least like to discuss. The orthodox priesthood of the [[affiliation-itsanpnthn|Itsani Pantheon]] as a whole treats the owl as the tradition's gravest heresy, and treats the fact that it emerged from within the tradition's own household as a matter better handled by suppression than by argument.
 
 Its alliance with the Ts'umaq K'alanil is real and mutually useful rather than affectionate. They supply it with reach, with grieving households, and with a doctrine that makes its work look like mercy; it supplies them with the one thing their apocalyptic theology had always lacked—an explanation of _why_ the cosmic cycle is failing, and a demonstration that can be performed in a village in a single night.
 

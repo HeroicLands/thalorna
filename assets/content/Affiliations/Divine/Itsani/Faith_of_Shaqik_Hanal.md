@@ -7,7 +7,7 @@ name:
 type: affiliation
 subType: faithtradition
 description: "Fertility, water and healing—the newest of the Ten, guardian of the sacred pools, whose almost entirely female priesthood are the finest physicians in Kì'ì'chek civilization."
-tags: [itzani, religion]
+tags: [itsani, religion]
 data:
   culture: kiichchikclt
   banner: faithbnr
@@ -86,9 +86,9 @@ data:
   population: {actual: null}
   economy: []
   lore: [xaqikhanaldty]
-  parents: [itzanpnthn]
-  relations: {itzanpnthn: aligned}
-  packFolder: pantheonitzani
+  parents: [itsanpnthn]
+  relations: {itsanpnthn: aligned}
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: [xaqikhanal]}}
 
 # terran_analog: the sacred pools (ch'uqil) are cenotes, the limestone sinkholes of the Yucatán

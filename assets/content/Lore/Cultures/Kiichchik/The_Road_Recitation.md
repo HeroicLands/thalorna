@@ -14,7 +14,7 @@ data:
     - affiliation-tzuqilixbal
     - lore-tzuqilixbaldty
     - lore-pikultzumaqdty
-    - affiliation-itzanpnthn
+    - affiliation-itsanpnthn
   lang: kiichek
 
 # terran_analog: "The Maya underworld of houses and trials through which the dead and the night sun pass, and the Book of the Dead's spells that name each gate and what waits in it; the Inca relay runner, who hands on his message at the post and is replaced. Departs: the guide is a road priest with a short form and no fee, the family's silent part is taken by whoever stops at the shrine, and the last trial is an offer to go back."

@@ -15,7 +15,7 @@ data:
   homes: [kultaqan]
   affiliations:
     itsanihierarchy: {rank: 3, office: [Ch'alish, Steward of the Sacred Foundation]}
-    itzanpnthn: {rank: 3, office: [Ch'alish, Steward of the Temple Estates]}
+    itsanpnthn: {rank: 3, office: [Ch'alish, Steward of the Temple Estates]}
   gender: female
   species: humanflk
   born: "579.088"
@@ -86,7 +86,7 @@ She treats the wards of the city as labor and is surprised when they resent it.
 ### Affiliations
 
 - **[[affiliation-itsanihierarchy|The Itsani Hierarchy]]**: Steward of the Sacred Foundation.
-- **[[affiliation-itzanpnthn|Itsani Pantheon]]**: Steward of the Temple Estates, who administers the lands, granaries, workshops, tribute and fees on which the priestly caste subsists.
+- **[[affiliation-itsanpnthn|Itsani Pantheon]]**: Steward of the Temple Estates, who administers the lands, granaries, workshops, tribute and fees on which the priestly caste subsists.
 
 ## Plot Hooks
 

@@ -18,7 +18,7 @@ data:
 
 ## Overview
 
-The priests of Kì'ìch'chik reckon the days on which workings of the Ten may be spoken: they read each day in their tables as opened to one god, to several or to none. Their law holds a foreigner's magic to be speech without a day, and the priesthood tries any foreigner who works where its count is kept. The [[affiliation-itzanpnthn|Itsani faith]] binds the pyramid-building city-states through its sacred calendar and shared priesthood, which controls the fast messenger relay on the white roads and levies tribute on the trade carried along them. The Kì'ìch'chik peoples are builders, astronomers, and warriors whose culture revolves around the cosmic cycle of creation and destruction known as the [Celestial Recurrence]{.name data-type="lore/theology"}. Across the vast continent, from northern forests to far-southern wastelands, Kì'ìch'chik civilization occupies the fertile lands south of the desert barrier and extends through the southern forests and river basin. Its great cities and pyramid-temples rise from tropical jungles and highland plateaus, connected by _[ish'lan ch'upul]{lang="kiichek"}_ (white roads) and bound together by a common tongue and the rhythms of the sacred calendar.
+The priests of Kì'ìch'chik reckon the days on which workings of the Ten may be spoken: they read each day in their tables as opened to one god, to several or to none. Their law holds a foreigner's magic to be speech without a day, and the priesthood tries any foreigner who works where its count is kept. The [[affiliation-itsanpnthn|Itsani faith]] binds the pyramid-building city-states through its sacred calendar and shared priesthood, which controls the fast messenger relay on the white roads and levies tribute on the trade carried along them. The Kì'ìch'chik peoples are builders, astronomers, and warriors whose culture revolves around the cosmic cycle of creation and destruction known as the [Celestial Recurrence]{.name data-type="lore/theology"}. Across the vast continent, from northern forests to far-southern wastelands, Kì'ìch'chik civilization occupies the fertile lands south of the desert barrier and extends through the southern forests and river basin. Its great cities and pyramid-temples rise from tropical jungles and highland plateaus, connected by _[ish'lan ch'upul]{lang="kiichek"}_ (white roads) and bound together by a common tongue and the rhythms of the sacred calendar.
 
 Despite the cultural unity of Kì'ìch'chik civilization, the continent is far from monolithic. North of the desert barrier, five nations live outside Kì'ìch'chik culture, rivals bound by a compact to stand together against outsiders, and two smaller peoples on the western coast and in the far northwest stay outside the compact. The southern reaches of Kì'ìch'chik civilization include fertile forests and river basins, beyond which the land gives way to the southern wastelands. Between these extremes, the city-states compete for prestige through monumental architecture, astronomical achievement, and ritual observance.
 
@@ -141,7 +141,7 @@ The [[lore-flktalimari|Talimari]] keep the waters of Kì'ìch'chik as they keep 
 [[lore-hstrykiich|The History of Kì'ìch'chik]]
 : the continent's history, region by region, from the first sun of the Fifth Age to the winter of 640
 
-[[affiliation-itzanpnthn|Itsani Pantheon]]
+[[affiliation-itsanpnthn|Itsani Pantheon]]
 : The unified faith of Kì'ìch'chik
 
 [[affiliation-itsanihierarchy|The Itsani Hierarchy]]

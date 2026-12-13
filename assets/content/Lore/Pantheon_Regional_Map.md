@@ -107,9 +107,9 @@ The [[affiliation-khelathpnthn|Khelathi Pantheon]] is the ancient faith of the g
 [[place-jenchairgn|Jenchai]]
 : regional variants of the Celestial Order, divergently interpreted after nine centuries of separation from Tantsou
 
-## [[affiliation-itzanpnthn|Itsani]]
+## [[affiliation-itsanpnthn|Itsani]]
 
-The [[affiliation-itzanpnthn|Itsani Pantheon]] is the one faith of the Kì'ìch'chik city-states of [[place-centralkiichchik|Central Kì'ìch'chik]] and [[place-southkiichchik|Southern Kì'ìch'chik]]; the northern nations of the [[place-kiichchik|Kì'ìch'chik Continent]] keep their own faiths. It is a single priesthood serving ten gods, centered on celestial cycles, blood sacrifice, and priestly kings.
+The [[affiliation-itsanpnthn|Itsani Pantheon]] is the one faith of the Kì'ìch'chik city-states of [[place-centralkiichchik|Central Kì'ìch'chik]] and [[place-southkiichchik|Southern Kì'ìch'chik]]; the northern nations of the [[place-kiichchik|Kì'ìch'chik Continent]] keep their own faiths. It is a single priesthood serving ten gods, centered on celestial cycles, blood sacrifice, and priestly kings.
 
 **Primary regions:**
 

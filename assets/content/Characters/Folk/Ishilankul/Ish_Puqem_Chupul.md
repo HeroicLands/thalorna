@@ -16,7 +16,7 @@ data:
   affiliations:
     itsanihierarchy: {rank: 3, office: [Ch'alish, Warden of the Sealed Chambers]}
     puqilchaqun: {rank: 3, office: Ch'alish}
-    itzanpnthn: {rank: 3, office: [Ch'alish, Warden of the Sealed Chambers]}
+    itsanpnthn: {rank: 3, office: [Ch'alish, Warden of the Sealed Chambers]}
   gender: male
   species: humanflk
   born: "584.017"
@@ -89,7 +89,7 @@ He has begun to check the calculation against the Star House's tables, which the
 
 - **[[affiliation-itsanihierarchy|The Itsani Hierarchy]]**: Warden of the Sealed Chambers.
 - **[[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]]**: a priest of its binding temples.
-- **[[affiliation-itzanpnthn|Itsani Pantheon]]**: Warden of the Sealed Chambers of the priesthood.
+- **[[affiliation-itsanpnthn|Itsani Pantheon]]**: Warden of the Sealed Chambers of the priesthood.
 
 ## Plot Hooks
 

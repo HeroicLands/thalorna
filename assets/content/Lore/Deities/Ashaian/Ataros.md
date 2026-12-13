@@ -8,7 +8,7 @@ tags: []
 data: {packFolder: deitiesashalan, culture: dunhariclt}
 ---
 
-_Not to be confused with [[affiliation-kayikchalix|K'ayik Ch'alish]], the Sacred Flame of the [[affiliation-itzanpnthn|Itsani Pantheon]]._
+_Not to be confused with [[affiliation-kayikchalix|K'ayik Ch'alish]], the Sacred Flame of the [[affiliation-itsanpnthn|Itsani Pantheon]]._
 
 Ataros, the Sacred Flame, is the god of fire in the [[affiliation-ashanpnthn|Ashaian pantheon]] and the one through whom the other gods make themselves known. His symbol is a flame atop an altar, encircled by sparks. The faithful hold that every sacred fire is Ataros present: its smoke carries prayers upward, its flames answer the fervor of the worshippers, and its ashes are his blessing. Every Ashaian prayer begins by kindling a fire and calling on him.
 

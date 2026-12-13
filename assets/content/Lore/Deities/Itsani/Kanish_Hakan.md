@@ -5,10 +5,10 @@ type: lore
 subType: deity
 description: "The Golden Giver of the Itsani pantheon—the maize god from whose sacred dough humankind was made, beloved rather than feared."
 tags: []
-data: {packFolder: deitiesitzani}
+data: {packFolder: deitiesitsani}
 ---
 
-K'anish Ha'kan is the Golden Giver of the [[affiliation-itzanpnthn|Itsani Pantheon]], the god of prosperity, agriculture, abundance and sustenance. His symbol is a maize stalk bearing golden flowers. The [[affiliation-kanixhakan|Faith of K'anish Ha'kan]] serves him, and his ritual is [[skill-kanixhakan|Ritual: K'anish Ha'kan]].
+K'anish Ha'kan is the Golden Giver of the [[affiliation-itsanpnthn|Itsani Pantheon]], the god of prosperity, agriculture, abundance and sustenance. His symbol is a maize stalk bearing golden flowers. The [[affiliation-kanixhakan|Faith of K'anish Ha'kan]] serves him, and his ritual is [[skill-kanixhakan|Ritual: K'anish Ha'kan]].
 
 ## The Maize God
 

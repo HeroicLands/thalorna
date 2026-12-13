@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-Central Kì'ìch'chik is the heartland of Kì'ìch'chik civilization, home to some 28,000,000 people, and the place where the [[affiliation-itzanpnthn|Itsani priesthood]] holds its greatest influence. The fertile civilization extends southward through forests and river basins. Four realms divide the center, and each is known for one thing an outsider remembers: [[affiliation-ixilankul|Ish'ilankul]] for its plateau of temples and its high priest, [[affiliation-kankul|K'ankul]] for its astronomers and scribes, [[affiliation-neokbaate|Ne'ok Ba'ate]] for the isthmus that is the bridge to the south, and [[affiliation-xelem|Shelem]] for the feathers and furs of its rainforests.
+Central Kì'ìch'chik is the heartland of Kì'ìch'chik civilization, home to some 28,000,000 people, and the place where the [[affiliation-itsanpnthn|Itsani priesthood]] holds its greatest influence. The fertile civilization extends southward through forests and river basins. Four realms divide the center, and each is known for one thing an outsider remembers: [[affiliation-ixilankul|Ish'ilankul]] for its plateau of temples and its high priest, [[affiliation-kankul|K'ankul]] for its astronomers and scribes, [[affiliation-neokbaate|Ne'ok Ba'ate]] for the isthmus that is the bridge to the south, and [[affiliation-xelem|Shelem]] for the feathers and furs of its rainforests.
 
 ## Character
 
@@ -47,7 +47,7 @@ The four realms quarrel over who stands first among them, and the quarrel comes 
 
 ## Faiths {#faiths}
 
-The heartland has one religion and one priesthood. The [[affiliation-itzanpnthn|Itsani Pantheon]] is the worship of the Ten, and [[affiliation-itsanihierarchy|The Itsani Hierarchy]] is the single priestly caste that serves all of them, ranked by initiation and by blood-debt rather than by which god a priest serves. Every city keeps the same calendar, and every city puts out its fires together when the round of fifty-two years turns. The Hierarchy's head, the Q'emul Tq'an, sits at [[place-tzomalchalix|the Sacred Foundation]] in Kul'taq'an, where the faith teaches that the creator first breathed the world into being. The river peoples of Shelem honor the spirits of the water beside the priests' count, and the priests of Shelem read those spirits' signs.
+The heartland has one religion and one priesthood. The [[affiliation-itsanpnthn|Itsani Pantheon]] is the worship of the Ten, and [[affiliation-itsanihierarchy|The Itsani Hierarchy]] is the single priestly caste that serves all of them, ranked by initiation and by blood-debt rather than by which god a priest serves. Every city keeps the same calendar, and every city puts out its fires together when the round of fifty-two years turns. The Hierarchy's head, the Q'emul Tq'an, sits at [[place-tzomalchalix|the Sacred Foundation]] in Kul'taq'an, where the faith teaches that the creator first breathed the world into being. The river peoples of Shelem honor the spirits of the water beside the priests' count, and the priests of Shelem read those spirits' signs.
 
 ## Hooks {#hooks}
 

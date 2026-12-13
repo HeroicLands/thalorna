@@ -1,10 +1,10 @@
 ---
-shortcode: itzanpnthn
+shortcode: itsanpnthn
 name: {full: Itsani Pantheon, en: [The Ten of the Celestial Round]}
 type: affiliation
 subType: faithtradition
 description: "The one Kì'ì'chek faith: ten gods served by a single priesthood, blood given as reciprocity, and a Fifth Age kept always on the brink of dissolution."
-tags: [pantheon, itzani, religion]
+tags: [pantheon, itsani, religion]
 data:
   culture: kiichchikclt
   banner: pantheonbnr
@@ -105,7 +105,7 @@ data:
     pikob: aligned
     pikultzumaq: nemesis
     tzumaqkalanil: nemesis
-  packFolder: pantheonitzani
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: []}}
 
 # terran_analog: the K'ayik Kul'al is the Mesoamerican New Fire ceremony at the close of the fifty-two-year calendar round; the sacred pools are cenotes

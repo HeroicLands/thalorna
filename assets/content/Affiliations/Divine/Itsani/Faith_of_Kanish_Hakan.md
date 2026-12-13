@@ -4,7 +4,7 @@ name: {full: Faith of K'anish Ha'kan, en: [The Golden Giver], kiichek: [K'anish 
 type: affiliation
 subType: faithtradition
 description: "Prosperity and the harvest—the maize god from whose sacred dough humankind was made, beloved rather than feared, whose festivals feed even the slaves."
-tags: [itzani, religion]
+tags: [itsani, religion]
 data:
   culture: kiichchikclt
   banner: faithbnr
@@ -83,9 +83,9 @@ data:
   population: {actual: null}
   economy: []
   lore: [kanixhakandty]
-  parents: [itzanpnthn]
-  relations: {itzanpnthn: aligned}
-  packFolder: pantheonitzani
+  parents: [itsanpnthn]
+  relations: {itsanpnthn: aligned}
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: [kanixhakan]}}
 ---
 

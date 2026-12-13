@@ -45,7 +45,7 @@ data:
       kind: council
       depth: region
       stated: {calendar: itsaniclndr, text: "4109 FA"}
-      sources: [affiliation-kayikchalix, affiliation-itzanpnthn]
+      sources: [affiliation-kayikchalix, affiliation-itsanpnthn]
       summary: >-
         The Living Flame at the winter solstice closes the seventy-ninth round of the Fifth Age. Every temple fire of every city goes out and is drawn again from the sun, and the Presiding Ch'alish Tq'an of the cities come to Kul'taq'an and choose the Q'emul Tq'an who holds the hierarchy until the next flame.
       standing: attested
@@ -68,7 +68,7 @@ data:
         - {ref: affiliation-kayikchalix, role: actor}
         - {ref: affiliation-itsanihierarchy, role: actor}
       accounts:
-        - by: affiliation-itzanpnthn
+        - by: affiliation-itsanpnthn
           says: >-
             The fire was drawn and the sun's sanction stands for another round.
           agrees: full

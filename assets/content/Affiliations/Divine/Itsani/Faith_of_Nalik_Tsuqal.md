@@ -4,7 +4,7 @@ name: {full: Faith of Nal'ik Ts'uqal, en: [The Dreamer in Moonlight], kiichek: [
 type: affiliation
 subType: faithtradition
 description: "Dreams, visions and the moon—the one Itsani deity who asks no blood, accepting cacao, flowers and the spoken word, and whose dream-temples archive centuries of visions."
-tags: [itzani, religion]
+tags: [itsani, religion]
 data:
   culture: kiichchikclt
   banner: faithbnr
@@ -83,9 +83,9 @@ data:
   population: {actual: null}
   economy: []
   lore: [naliktzuqaldty]
-  parents: [itzanpnthn]
-  relations: {itzanpnthn: aligned}
-  packFolder: pantheonitzani
+  parents: [itsanpnthn]
+  relations: {itsanpnthn: aligned}
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: [naliktzuqal]}}
 ---
 

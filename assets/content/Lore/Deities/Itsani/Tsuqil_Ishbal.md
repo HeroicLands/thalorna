@@ -5,10 +5,10 @@ type: lore
 subType: deity
 description: "The Death Jaguar of the Itsani pantheon—the jaguar that kills swiftly and the owl that watches the slow return to earth."
 tags: []
-data: {packFolder: deitiesitzani}
+data: {packFolder: deitiesitsani}
 ---
 
-Ts'uqil Ish'bal is the Death Jaguar of the [[affiliation-itzanpnthn|Itsani Pantheon]], the master of death, decay and the underworld. His symbol is a jaguar skull crowned with obsidian blades, an owl perched on the brow. The [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]] serves him, and his ritual is [[skill-tzuqilixbal|Ritual: Ts'uqil Ish'bal]].
+Ts'uqil Ish'bal is the Death Jaguar of the [[affiliation-itsanpnthn|Itsani Pantheon]], the master of death, decay and the underworld. His symbol is a jaguar skull crowned with obsidian blades, an owl perched on the brow. The [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]] serves him, and his ritual is [[skill-tzuqilixbal|Ritual: Ts'uqil Ish'bal]].
 
 ## The Jaguar and the Owl
 

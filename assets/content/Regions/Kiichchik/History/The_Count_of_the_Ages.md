@@ -14,7 +14,7 @@ data:
       kind: founding
       depth: region
       stated: {calendar: itsaniclndr, text: "1 FA"}
-      sources: [affiliation-itzanpnthn, lore-itsaniclndr]
+      sources: [affiliation-itsanpnthn, lore-itsaniclndr]
       summary: >-
         The Itsani priesthood counts the first year of the Fifth Age from the winter solstice on which its sun first rose. Every year it keeps since, in the temples of every city the white roads reach, is a year of that age, and the four ages before it are counted backward from it and never dated.
       standing: single-source
@@ -33,9 +33,9 @@ data:
             how: >-
               the Star House computes the day-tables that carry the Fifth Age's count forward for every city the cords reach
             knowledge: named
-      who: [{ref: affiliation-itzanpnthn, role: witness}]
+      who: [{ref: affiliation-itsanpnthn, role: witness}]
       accounts:
-        - by: affiliation-itzanpnthn
+        - by: affiliation-itsanpnthn
           says: >-
             The creator has raised the world five times, and each earlier age ended when its structures crumbled back into chaos: drowned, burned, shaken and scattered. Nothing of those four survived to be dated, and the goddess of knowledge alone is held to know where in the count the Fifth Age will end.
           agrees: partly
@@ -61,5 +61,5 @@ The faith dates the beginning of its own age and nothing before it. What the fir
 
 - [[lore-itsaniclndr|The Itsani Calendar]]—the four counts and the round of fifty-two years
 - [[lore-lvngflmrnds|The Rounds of the Living Flame]]—the fire that closes each round of the age
-- [[affiliation-itzanpnthn|Itsani Pantheon]]—the faith that keeps the count
+- [[affiliation-itsanpnthn|Itsani Pantheon]]—the faith that keeps the count
 - [[place-kiichchik|Kì'ìch'chik Continent]]—the land where the count is kept

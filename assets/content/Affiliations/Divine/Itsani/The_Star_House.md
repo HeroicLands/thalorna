@@ -4,7 +4,7 @@ name: {full: The Star House, kiichek: [Ish'ilan Sh'ulum]}
 type: affiliation
 subType: order
 description: "The college of reckoners at K'ankul that computes the day-tables for every city the cords reach: the body that opens the days in which the Itsani priesthood can work at all."
-tags: [itzani, religion, arcane]
+tags: [itsani, religion, arcane]
 data:
   culture: kiichchikclt
   icon: null
@@ -82,7 +82,7 @@ data:
     tzumaqkalanil: nemesis
     pikob: unaligned
     pikultzumaq: unaligned
-  packFolder: pantheonitzani
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: [ixilanchalix]}}
 ---
 

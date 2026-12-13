@@ -3,8 +3,8 @@ shortcode: kanixhakan
 name: {full: "Ritual: K'anish Ha'kan", en: [The Golden Giver], kiichek: [K'anish Ha'kan]}
 type: skill
 subType: mystical
-tags: [itzani, faith-skill]
-data: {icon: null, templatePriority: null, packFolder: itzani}
+tags: [itsani, faith-skill]
+data: {icon: null, templatePriority: null, packFolder: itsani}
 sohl:
   system:
     skillBaseFormula: "@wil, @rea"

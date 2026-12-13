@@ -4,7 +4,7 @@ name: {full: The Serpent Awakeners, kiichek: [Ts'umaq K'alanil]}
 type: affiliation
 subType: faithtradition
 description: "Hunted jungle sects who teach that the Fifth Age is beyond saving and that waking the storm-serpent would be a mercy—and who can, demonstrably, pull the dead back out of Ch'al Ts'umaq."
-tags: [itzani, religion]
+tags: [itsani, religion]
 data:
   culture: kiichchikclt
   banner: faithbnr
@@ -88,7 +88,7 @@ data:
   lore: []
   parents: []
   relations:
-    itzanpnthn: nemesis
+    itsanpnthn: nemesis
     puqilchaqun: nemesis
     tzuqilixbal: nemesis
     pikultzumaq: aligned
@@ -97,7 +97,7 @@ data:
     ishilanshulum: rival
     tsumulob: nemesis
     shaqalob: nemesis
-  packFolder: pantheonitzani
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: []}}
 ---
 

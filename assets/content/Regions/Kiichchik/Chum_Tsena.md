@@ -12,7 +12,7 @@ data: {packFolder: kiichchik}
 
 "Nothing is worked on a day nobody has opened," the Master of Initiates tells each year's Tq'an'ik on the morning they are admitted. "You will learn the words for ten years. The words are the easy part." The rest of the training is the consequence of that warning.
 
-**Ch'um Ts'ena**, the Speaking of the Day, is the [[affiliation-itzanpnthn|Itsani Pantheon]] priesthood's account of how a working is made. Its name joins _ch'um-_, to speak, with _ts'ena_, the day. It is not a school beside the temple, and it has no mages of its own: it is what the one priesthood of [[place-kiichchik|Kì'ìch'chik Continent]] knows about the power its rites carry, taught to every Ch'alishbal as part of the calendar. Its grammar is the calendar, its scale is the blood-ledger, and its proof is the arithmetic of the observatories.
+**Ch'um Ts'ena**, the Speaking of the Day, is the [[affiliation-itsanpnthn|Itsani Pantheon]] priesthood's account of how a working is made. Its name joins _ch'um-_, to speak, with _ts'ena_, the day. It is not a school beside the temple, and it has no mages of its own: it is what the one priesthood of [[place-kiichchik|Kì'ìch'chik Continent]] knows about the power its rites carry, taught to every Ch'alishbal as part of the calendar. Its grammar is the calendar, its scale is the blood-ledger, and its proof is the arithmetic of the observatories.
 
 ### The Same Potential, Cut by Time
 
@@ -97,7 +97,7 @@ The priesthood teaches that no working can be spoken into that day, because no g
 ### See Also
 
 - [[lore-itsaniclndr|The Itsani Calendar]]—the four counts and the fifty-two-year round
-- [[affiliation-itzanpnthn|Itsani Pantheon]]—the Ten and the one priesthood that serves them
+- [[affiliation-itsanpnthn|Itsani Pantheon]]—the Ten and the one priesthood that serves them
 - [[affiliation-ixilanchalix|Faith of Ish'ilan Ch'alish]]—the observatories and the Reckoner of Conjunctions
 - [[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]]—the solstices and the Warden of the Debt
 - [[affiliation-tzumaqkalanil|Ts'umaq K'alanil]]—the heresy that works without a day

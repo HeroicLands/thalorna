@@ -4,7 +4,7 @@ name: {full: Faith of P'uqil Ch'akun, en: [The Feathered Storm-Serpent], kiichek
 type: affiliation
 subType: faithtradition
 description: "Storms, chaos and cosmic dissolution—the feathered serpent whose rain feeds the maize and whose waking will end the Fifth Age."
-tags: [itzani, religion]
+tags: [itsani, religion]
 data:
   culture: kiichchikclt
   banner: faithbnr
@@ -84,15 +84,15 @@ data:
   population: {actual: null}
   economy: []
   lore: [puqilchaqundty]
-  parents: [itzanpnthn]
-  relations: {itzanpnthn: aligned, tzumaqkalanil: nemesis}
-  packFolder: pantheonitzani
+  parents: [itsanpnthn]
+  relations: {itsanpnthn: aligned, tzumaqkalanil: nemesis}
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: [puqilchaqun]}}
 ---
 
 **Domain:** Storms, Chaos, Rain, Destruction, and Cosmic Dissolution
 
-The Faith of P'uqil Ch'akun venerates [[lore-puqilchaqundty|P'uqil Ch'akun]] as the most terrifying and most desperately worshipped deity in the [[affiliation-itzanpnthn|Itsani pantheon]]—the feathered storm-serpent who brings both the rain that sustains life and the catastrophe that ends it. He is depicted as a vast serpent of jade and obsidian scales, plumed in iridescent feathers the colors of storm-cloud and lightning, coiled within a thunderhead so massive it blots out the sun. His open jaws crackle with lightning. His wings are hurricane winds. His coils are earthquake tremors. In this theology, he is not two gods but one—the same divine power that sends gentle rain to nourish the maize also sends the hurricane that flattens cities. This dual nature is the central theological problem of his worship: how do you venerate a god who feeds you with one hand and destroys you with the other? The answer is that creation and destruction are not opposites but aspects of the same cosmic force. Rain and hurricane are born from the same sky.
+The Faith of P'uqil Ch'akun venerates [[lore-puqilchaqundty|P'uqil Ch'akun]] as the most terrifying and most desperately worshipped deity in the [[affiliation-itsanpnthn|Itsani pantheon]]—the feathered storm-serpent who brings both the rain that sustains life and the catastrophe that ends it. He is depicted as a vast serpent of jade and obsidian scales, plumed in iridescent feathers the colors of storm-cloud and lightning, coiled within a thunderhead so massive it blots out the sun. His open jaws crackle with lightning. His wings are hurricane winds. His coils are earthquake tremors. In this theology, he is not two gods but one—the same divine power that sends gentle rain to nourish the maize also sends the hurricane that flattens cities. This dual nature is the central theological problem of his worship: how do you venerate a god who feeds you with one hand and destroys you with the other? The answer is that creation and destruction are not opposites but aspects of the same cosmic force. Rain and hurricane are born from the same sky.
 
 ## Worship
 

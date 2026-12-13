@@ -14,7 +14,7 @@ data:
   culture: kiichchikclt
   homes: [kultaqan]
   affiliations:
-    itzanpnthn: {rank: 3, office: [Ch'alish, Master of the Living Flame]}
+    itsanpnthn: {rank: 3, office: [Ch'alish, Master of the Living Flame]}
     kayikchalix: {rank: 3, office: [Ch'alish, Master of the Living Flame]}
   gender: male
   species: humanflk
@@ -47,7 +47,7 @@ Q'emul Ish'bal Ch'akul is a 52-year-old man who stands 5'3" tall with a medium b
 
 **Age 52. Master of the Living Flame at Kul'taq'an. Wants a cloudless dawn on the day of the fire.**
 
-Q'emul Ish'bal Ch'akul is the Master of the Living Flame, of both [[affiliation-itzanpnthn|the Itsani Pantheon]] and [[affiliation-kayikchalix|the Faith of K'ayik Ch'alish]]. He holds the obsidian mirrors and jade lenses with which the new fire is drawn from the rising sun at [[place-kultaqan|Kul'taq'an]], and he keeps the roster of the runners who carry it. The fire next falls at the winter solstice.
+Q'emul Ish'bal Ch'akul is the Master of the Living Flame, of both [[affiliation-itsanpnthn|the Itsani Pantheon]] and [[affiliation-kayikchalix|the Faith of K'ayik Ch'alish]]. He holds the obsidian mirrors and jade lenses with which the new fire is drawn from the rising sun at [[place-kultaqan|Kul'taq'an]], and he keeps the roster of the runners who carry it. The fire next falls at the winter solstice.
 
 ## Background
 
@@ -87,7 +87,7 @@ Priests of other cities who would rather their own mirrors kindled the fire.
 
 ### Affiliations
 
-- **[[affiliation-itzanpnthn|Itsani Pantheon]]**: He is its Master of the Living Flame.
+- **[[affiliation-itsanpnthn|Itsani Pantheon]]**: He is its Master of the Living Flame.
 - **[[affiliation-kayikchalix|Faith of K'ayik Ch'alish]]**: He is its Master of the Living Flame.
 
 ## Plot Hooks

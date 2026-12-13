@@ -5,10 +5,10 @@ type: lore
 subType: deity
 description: "The Owl of the Serpent—the fallen Itsani celestial who guarded the threshold of Ch'al Ts'umaq and now opens the boundary it was set to keep shut."
 tags: []
-data: {packFolder: deitiesitzani}
+data: {packFolder: deitiesitsani}
 ---
 
-Pik'ul Ts'umaq is the Owl of the Serpent, a fallen celestial agent of [[lore-tzuqilixbaldty|Ts'uqil Ish'bal]]. It stands outside the [[affiliation-itzanpnthn|Itsani Pantheon]], which treats it as the tradition's gravest heresy, and it is the focus of the veneration known as [[affiliation-pikultzumaq|the Owl of the Serpent]] (Pik'ul Ts'umaq).
+Pik'ul Ts'umaq is the Owl of the Serpent, a fallen celestial agent of [[lore-tzuqilixbaldty|Ts'uqil Ish'bal]]. It stands outside the [[affiliation-itsanpnthn|Itsani Pantheon]], which treats it as the tradition's gravest heresy, and it is the focus of the veneration known as [[affiliation-pikultzumaq|the Owl of the Serpent]] (Pik'ul Ts'umaq).
 
 ## The Fall
 

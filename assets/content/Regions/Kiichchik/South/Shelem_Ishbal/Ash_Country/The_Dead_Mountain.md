@@ -20,7 +20,7 @@ At the mouth of the cavern lie goods laid there across centuries, in rows, and b
 
 ## Who Comes Here
 
-Warriors come to the Dead Mountain to test themselves against the dragon, and almost none come back. A few priests of the [[affiliation-itzanpnthn|Itsani Pantheon]] hold that the dragon is a power of the waste to be approached with offerings, and they come with jade, copper and blood to lay at the cavern mouth. Some of them come back. A few of those carry a message from the dragon for someone, and will not repeat it to anyone else.
+Warriors come to the Dead Mountain to test themselves against the dragon, and almost none come back. A few priests of the [[affiliation-itsanpnthn|Itsani Pantheon]] hold that the dragon is a power of the waste to be approached with offerings, and they come with jade, copper and blood to lay at the cavern mouth. Some of them come back. A few of those carry a message from the dragon for someone, and will not repeat it to anyone else.
 
 ## Converging Interests {#present}
 

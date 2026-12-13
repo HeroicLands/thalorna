@@ -61,5 +61,5 @@ The great pyramid was set on the shore to catch the first light of the sun as it
 [[being-lmnshd|Luminshade]]
 : the spirit of light and shadow seen on the lake
 
-[[affiliation-itzanpnthn|Itsani Pantheon]]
+[[affiliation-itsanpnthn|Itsani Pantheon]]
 : the faith whose priesthood owns the lake

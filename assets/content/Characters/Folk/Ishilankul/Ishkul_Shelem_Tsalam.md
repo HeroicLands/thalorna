@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {itzanpnthn: {rank: 3, office: [Ch'alish, Master of Initiates]}}
+  affiliations: {itsanpnthn: {rank: 3, office: [Ch'alish, Master of Initiates]}}
   gender: male
   species: humanflk
   born: "583.240"
@@ -45,7 +45,7 @@ Ishkul Shelem Ts'alam is a 56-year-old man who stands 5'4" tall with a light bui
 
 **Age 56. Master of Initiates of the Itsani priesthood at Kul'taq'an. Wants each initiate placed where the branch needs them.**
 
-Ishkul Shelem Ts'alam is the Master of Initiates of [[affiliation-itzanpnthn|the Itsani Pantheon]]. Every young person who enters the temples of [[place-kultaqan|Kul'taq'an]] as a Tq'an'ik passes through him: he admits them, assigns each to a branch, and sets the discipline of blood and fasting that trains them. The branches court him, because the initiates he places are their next generation.
+Ishkul Shelem Ts'alam is the Master of Initiates of [[affiliation-itsanpnthn|the Itsani Pantheon]]. Every young person who enters the temples of [[place-kultaqan|Kul'taq'an]] as a Tq'an'ik passes through him: he admits them, assigns each to a branch, and sets the discipline of blood and fasting that trains them. The branches court him, because the initiates he places are their next generation.
 
 ## Background
 
@@ -85,7 +85,7 @@ Branch heads who think he places the best initiates elsewhere.
 
 ### Affiliations
 
-- **[[affiliation-itzanpnthn|Itsani Pantheon]]**: He is its Master of Initiates.
+- **[[affiliation-itsanpnthn|Itsani Pantheon]]**: He is its Master of Initiates.
 
 ## Plot Hooks
 

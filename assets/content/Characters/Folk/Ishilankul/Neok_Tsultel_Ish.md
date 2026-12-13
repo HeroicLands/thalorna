@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {itzanpnthn: {rank: 3, office: [Ch'alish, Warden of the Debt]}}
+  affiliations: {itsanpnthn: {rank: 3, office: [Ch'alish, Warden of the Debt]}}
   gender: female
   species: humanflk
   born: "584.210"
@@ -45,7 +45,7 @@ Ne'ok Ts'ultel Ish is a 55-year-old woman who stands 5'1" tall with a light buil
 
 **Age 55. Warden of the Debt of the Itsani priesthood at Kul'taq'an. Wants the ledger to close even once.**
 
-Ne'ok Ts'ultel Ish is the Warden of the Debt of [[affiliation-itzanpnthn|the Itsani Pantheon]]. She keeps one ledger for the whole of [[place-kultaqan|Kul'taq'an]]: every drop of blood the faithful owe the gods against every drop they have given. At the close of each twenty-day month she reads the surplus or the shortfall aloud from the steps of the temple, and the household whose name falls on the wrong side of the line is known to the street by evening.
+Ne'ok Ts'ultel Ish is the Warden of the Debt of [[affiliation-itsanpnthn|the Itsani Pantheon]]. She keeps one ledger for the whole of [[place-kultaqan|Kul'taq'an]]: every drop of blood the faithful owe the gods against every drop they have given. At the close of each twenty-day month she reads the surplus or the shortfall aloud from the steps of the temple, and the household whose name falls on the wrong side of the line is known to the street by evening.
 
 ## Background
 
@@ -85,7 +85,7 @@ Households that borrow against a future harvest and resent the interest she reco
 
 ### Affiliations
 
-- **[[affiliation-itzanpnthn|Itsani Pantheon]]**: She is its Warden of the Debt.
+- **[[affiliation-itsanpnthn|Itsani Pantheon]]**: She is its Warden of the Debt.
 
 ## Plot Hooks
 

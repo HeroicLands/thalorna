@@ -3427,7 +3427,7 @@ data:
       - {edge: closeConsonant, sounds: ["'", k, k', q, l, m, n, t, ch, sh, ts, b, h, y]}
     clusters: {max: 3}
   scope:
-    folders: [tenlaya, teyumi, deitiesitzani, itzani, chakultzakul, hanalxilan]
+    folders: [tenlaya, teyumi, deitiesitsani, itsani, chakultzakul, hanalxilan]
     cultures: [kiichchikclt]
     lore:
       - kiichchikclt

@@ -4,7 +4,7 @@ name: {full: "Ch'um Ish'lan", en: [The Speaking Road]}
 type: affiliation
 subType: order
 description: "The Speaking Road: the priesthood's relay on the white roads, a fast closed net of the sun's ordained runners and a slow open post that the road priests carry from shrine to shrine for anyone who pays."
-tags: [itzani, religion]
+tags: [itsani, religion]
 data:
   icon: null
   templatePriority: null
@@ -58,7 +58,7 @@ data:
     ishilanshulum: aligned
     riverhouses: rival
     neokbaate: rival
-  packFolder: pantheonitzani
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: []}}
 
 # terran_analog: the chasqui runners of the Inka roads, with the shrine-to-shrine carrying of a pilgrim road; the name joins ch'um- (to speak) to ish'lan (a road) and copies no Maya or Quechua word

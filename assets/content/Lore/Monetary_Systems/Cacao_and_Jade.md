@@ -43,7 +43,7 @@ Gold and silver pass by weight as jade does. The smiths of [[place-nekiahkul|Ne'
 
 The great market plazas of [[place-kultaqan|Kul'taq'an]] and Tsa'mash meet on a rotating twenty-day cycle kept in step with the calendar, so that each market day falls on the same day-sign as the last. The lesser towns hold their markets on the days the great plazas do not.
 
-The [[affiliation-itzanpnthn|Itsani priesthood]] levies a religious tribute on all trade, one part in twenty, and its assessors count it at the edge of the plaza before anything is carried home. In the south no great bargain is struck without a priest watching it. At Ne' P'ashel the priestly assessors stand over the canoes of cacao, feathers and medicines as they are unloaded, and the temples take their share before the merchants take theirs.
+The [[affiliation-itsanpnthn|Itsani priesthood]] levies a religious tribute on all trade, one part in twenty, and its assessors count it at the edge of the plaza before anything is carried home. In the south no great bargain is struck without a priest watching it. At Ne' P'ashel the priestly assessors stand over the canoes of cacao, feathers and medicines as they are unloaded, and the temples take their share before the merchants take theirs.
 
 The merchants answer to their own lords. In Ish'ilankul the Lord of traders (_Ch'eshmah_) sends the guild's caravans south, judges its members in the guild's own court and brings the Ts'enmah word of what his traders saw abroad. Tribute and its tallies travel by the [[miscgear-kotselcord|k'otsel cords]], and a valley's whole count by a [[miscgear-kotselledger|K'otsel Ledger]].
 

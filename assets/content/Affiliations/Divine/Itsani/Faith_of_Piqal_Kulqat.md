@@ -4,7 +4,7 @@ name: {full: Faith of P'iqal Kul'qat, en: [Builder of the Sacred Peak], kiichek:
 type: affiliation
 subType: faithtradition
 description: "Creation, building and renewal—the goddess who has raised the world five times, teaches that failure is how one learns to build better, and ranks her priests by craft rather than birth."
-tags: [itzani, religion]
+tags: [itsani, religion]
 data:
   culture: kiichchikclt
   banner: faithbnr
@@ -83,9 +83,9 @@ data:
   population: {actual: null}
   economy: []
   lore: [piqalkulqatdty]
-  parents: [itzanpnthn]
-  relations: {itzanpnthn: aligned, pikob: rival}
-  packFolder: pantheonitzani
+  parents: [itsanpnthn]
+  relations: {itsanpnthn: aligned, pikob: rival}
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: [piqalkulqat]}}
 ---
 

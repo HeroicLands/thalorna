@@ -16,7 +16,7 @@ data:
     - lore-kayikchalixdty
     - lore-tzenultqandty
     - lore-itsaniclndr
-    - affiliation-itzanpnthn
+    - affiliation-itsanpnthn
     - place-kankul2
   lang: kiichek
 
@@ -547,5 +547,5 @@ ch'al p'uqil ishan‼ ni kesh ts'oban.
 [[lore-itsaniclndr#ishilan|The Itsani Calendar]]
 : the count of the years of the Fifth Age, and the Living Flame
 
-[[affiliation-itzanpnthn|Itsani Pantheon]]
+[[affiliation-itsanpnthn|Itsani Pantheon]]
 : the Celestial Recurrence and the Ten

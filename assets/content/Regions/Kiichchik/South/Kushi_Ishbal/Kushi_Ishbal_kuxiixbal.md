@@ -119,7 +119,7 @@ data:
   economy: []
   lore: [southkiichchikclt]
   parents: []
-  relations: {itzanpnthn: aligned, nclvlkvst: unaligned}
+  relations: {itsanpnthn: aligned, nclvlkvst: unaligned}
   packFolder: kuxiixbal
 sohl: {system: {commonSkills: []}}
 
@@ -173,7 +173,7 @@ The garrison towns of the plateau were settled by whole kin groups sent up from 
 [[affiliation-qapteltzakl|Q'aptel Tsa'kul]]
 : the threshold realm to the south
 
-[[affiliation-itzanpnthn|Itsani Pantheon]]
+[[affiliation-itsanpnthn|Itsani Pantheon]]
 : the faith whose priesthood rules the plateau
 
 [[affiliation-wallsworn|The Wall-Sworn]]

@@ -53,7 +53,7 @@ data:
   economy: []
   lore: [southkiichchikclt]
   parents: []
-  relations: {itzanpnthn: aligned}
+  relations: {itsanpnthn: aligned}
   packFolder: qapteltzakul
 sohl: {system: {commonSkills: []}}
 
@@ -110,5 +110,5 @@ The two fortress-temples were built to endure at the last edge of the continent,
 [[place-xelemixbalrgn|Shelem Ish'bal Region]]
 : the wastes beyond the gate
 
-[[affiliation-itzanpnthn|Itsani Pantheon]]
+[[affiliation-itsanpnthn|Itsani Pantheon]]
 : the faith whose priests rule the threshold

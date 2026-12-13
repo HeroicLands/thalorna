@@ -119,7 +119,7 @@ data:
   economy: []
   lore: [kiichchikclt]
   parents: []
-  relations: {itzanpnthn: aligned, nclvlrnst: unaligned}
+  relations: {itsanpnthn: aligned, nclvlrnst: unaligned}
   packFolder: kankul
 sohl: {system: {commonSkills: []}}
 
@@ -131,7 +131,7 @@ sohl: {system: {commonSkills: []}}
 
 K'ankul holds the land of the [[place-kankulrgn|K'ankul Region]]. Where [[affiliation-ixilankul|Ish'ilankul]] is the militant heart and the seat of spiritual authority, K'ankul is the realm of knowledge and precision. Here, the Tq'an'ik (priestly initiates) labor for decades to perfect the astronomical tables carved into stone, calculating with near-perfect accuracy the cycles of [K'inish'ilan]{.name data-type="place/celestial"}, the star of dawn and dusk, the precession of the equinoxes, and the great wheel of days that turns once through the ages of the world.
 
-K'ankul's political independence from Ish'ilankul is carefully balanced. While the Ch'alish Tq'an and the [[affiliation-itzanpnthn|Itsani priesthood]] maintain ultimate religious authority, K'ankul's greatest city-states have cultivated sufficient wealth and cultural prestige that they are treated as partners in the management of the faith rather than as mere tributaries. K'ankul's merchants control crucial sea routes along both coasts, and their mathematical and astronomical expertise is essential to the priestly calendar-keepers.
+K'ankul's political independence from Ish'ilankul is carefully balanced. While the Ch'alish Tq'an and the [[affiliation-itsanpnthn|Itsani priesthood]] maintain ultimate religious authority, K'ankul's greatest city-states have cultivated sufficient wealth and cultural prestige that they are treated as partners in the management of the faith rather than as mere tributaries. K'ankul's merchants control crucial sea routes along both coasts, and their mathematical and astronomical expertise is essential to the priestly calendar-keepers.
 
 The [[affiliation-chumishlan|Ch'um Ish'lan]] relay network connects K'ankul's major city-states to Ish'ilankul within two days, and the priesthood-controlled coastal white road allows messages to circulate between K'ankul's own cities in a day or two. The Ch'umbal way-stations here are well-maintained and generously staffed—K'ankul's scribal tradition means that the priestly decoding of k'otsel is exceptionally swift, and K'ankul's astronomers frequently use the Speaking Road to transmit time-sensitive observational data to the central dispatch at [[place-kultaqan|Kul'taq'an]].
 
@@ -169,7 +169,7 @@ The understanding with the Senali Folk of Lirnasto is the one act of that people
 [[affiliation-xelem|Shelem]]
 : the eastern frontier accessible via K'ankul's coastal trading networks
 
-[[affiliation-itzanpnthn|Itsani Pantheon]]
+[[affiliation-itsanpnthn|Itsani Pantheon]]
 : the sacred framework that K'ankul scholars continue to refine and systematize
 
 [[place-kankulrgn|K'ankul Region]]

@@ -4,7 +4,7 @@ name: {full: Faith of Ish'ilan Ch'alish, en: [The Sacred Star], kiichek: [Ish'il
 type: affiliation
 subType: faithtradition
 description: "Knowledge, writing and the calendar—the goddess who composed the first codex in the language of the stars, and whose priesthood alone advances on merit."
-tags: [itzani, religion]
+tags: [itsani, religion]
 data:
   culture: kiichchikclt
   banner: faithbnr
@@ -84,9 +84,9 @@ data:
   population: {actual: null}
   economy: []
   lore: [ixilanchalixdty, itsaniclndr]
-  parents: [itzanpnthn]
-  relations: {itzanpnthn: aligned}
-  packFolder: pantheonitzani
+  parents: [itsanpnthn]
+  relations: {itsanpnthn: aligned}
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: [ixilanchalix]}}
 ---
 

@@ -4,7 +4,7 @@ name: {full: Faith of Ts'en'ul Tq'an, en: [The Sun at the World's Edge], kiichek
 type: affiliation
 subType: faithtradition
 description: "Order, cosmic law and the solar cycle—the sovereign of the Fifth Age, whose sunrise is bought with blood and never given freely."
-tags: [itzani, religion]
+tags: [itsani, religion]
 data:
   culture: kiichchikclt
   banner: faithbnr
@@ -79,9 +79,9 @@ data:
   population: {actual: null}
   economy: []
   lore: [tzenultqandty]
-  parents: [itzanpnthn]
-  relations: {itzanpnthn: aligned, tsumulob: aligned, courtkeepers: aligned}
-  packFolder: pantheonitzani
+  parents: [itsanpnthn]
+  relations: {itsanpnthn: aligned, tsumulob: aligned, courtkeepers: aligned}
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: [tzenultqan]}}
 
 # terran_analog: the Ts'enbal is the Maya ah k'in, the sun-priest and day-keeper; the K'ayik Kul'al is the New Fire ceremony

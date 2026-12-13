@@ -5,10 +5,10 @@ type: lore
 subType: deity
 description: "The Sun at the World's Edge, sovereign of the Itsani Fifth Age, whose sunrise is bought with blood and never given freely."
 tags: []
-data: {packFolder: deitiesitzani}
+data: {packFolder: deitiesitsani}
 ---
 
-Ts'en'ul Tq'an is the Sun at the World's Edge, the god of order, cosmic law and the solar cycle in the [[affiliation-itzanpnthn|Itsani Pantheon]]. His symbol is a radiant sun disk bisected by a horizon line. The [[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]] serves him, and his ritual is [[skill-tzenultqan|Ritual: Ts'en'ul Tq'an]].
+Ts'en'ul Tq'an is the Sun at the World's Edge, the god of order, cosmic law and the solar cycle in the [[affiliation-itsanpnthn|Itsani Pantheon]]. His symbol is a radiant sun disk bisected by a horizon line. The [[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]] serves him, and his ritual is [[skill-tzenultqan|Ritual: Ts'en'ul Tq'an]].
 
 ## Sovereign of the Fifth Age
 

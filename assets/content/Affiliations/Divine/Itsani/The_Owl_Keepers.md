@@ -4,7 +4,7 @@ name: {full: The Owl Keepers, kiichek: [Pik'ob]}
 type: affiliation
 subType: order
 description: "The owl keepers—the contemplative order within Ts'uqil Ish'bal's service, who tend groves where decay is left undisturbed, practice sky burial, and teach that impermanence is freedom rather than tragedy."
-tags: [itzani, religion]
+tags: [itsani, religion]
 data:
   culture: kiichchikclt
   icon: null
@@ -71,7 +71,7 @@ data:
   lore: []
   parents: [tzuqilixbal]
   relations:
-    itzanpnthn: aligned
+    itsanpnthn: aligned
     tzuqilixbal: aligned
     tzumaqkalanil: nemesis
     pikultzumaq: nemesis
@@ -80,7 +80,7 @@ data:
     ishilanshulum: unaligned
     tsumulob: unaligned
     shaqalob: rival
-  packFolder: pantheonitzani
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: [tzuqilixbal]}}
 ---
 

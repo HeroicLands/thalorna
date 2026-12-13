@@ -119,7 +119,7 @@ data:
   economy: []
   lore: [southkiichchikclt]
   parents: []
-  relations: {itzanpnthn: aligned, stormfleet: rival}
+  relations: {itsanpnthn: aligned, stormfleet: rival}
   packFolder: ixbaltzaku
 sohl: {system: {commonSkills: []}}
 
@@ -131,7 +131,7 @@ sohl: {system: {commonSkills: []}}
 
 Ish'bal Tsa'ku holds the land of the [[place-ixbaltzakurgn|Ish'bal Tsa'ku Region]], the mountains, terraced valleys, jungle rivers and western coast that are the richest country of the south. Its cities rival the great ones of [[affiliation-ixilankul|Ish'ilankul]] in grandeur, and its forges make much of the steel the warriors of [[place-kiichchik|Kì'ìch'chik Continent]] carry. The jaguar is its emblem, revered as the spotted image of divine power.
 
-The realm is fully part of the unified priesthood of the [[affiliation-itzanpnthn|Itsani Pantheon]] and bound to the heartland by the _ish'lan ch'upul_, the white roads. The [[affiliation-chumishlan|Ch'um Ish'lan]] reaches it in three to four days from Ish'ilankul, routed through [[affiliation-neokbaate|Ne'ok Ba'ate]] along the great southern white road, and the way-stations on the highland road are well kept. The celestial calendar governs planting and harvest, pilgrimage and sacrifice, and the great pyramids cast their shadows across the terraces.
+The realm is fully part of the unified priesthood of the [[affiliation-itsanpnthn|Itsani Pantheon]] and bound to the heartland by the _ish'lan ch'upul_, the white roads. The [[affiliation-chumishlan|Ch'um Ish'lan]] reaches it in three to four days from Ish'ilankul, routed through [[affiliation-neokbaate|Ne'ok Ba'ate]] along the great southern white road, and the way-stations on the highland road are well kept. The celestial calendar governs planting and harvest, pilgrimage and sacrifice, and the great pyramids cast their shadows across the terraces.
 
 ## Cities and Towns
 
@@ -180,7 +180,7 @@ Ish'bal Tsa'ku is bound to the heartland by the great southern white road throug
 [[affiliation-kuxiixbal|K'ushi Ish'bal]]
 : the plateau realm to the south
 
-[[affiliation-itzanpnthn|Itsani Pantheon]]
+[[affiliation-itsanpnthn|Itsani Pantheon]]
 : the faith whose priesthood binds the realm
 
 [[affiliation-steelkin|The Steel Kin]]

@@ -4,7 +4,7 @@ name: {full: Faith of Shilan Ish'lan, en: [The Walker of Paths], kiichek: [Shila
 type: affiliation
 subType: faithtradition
 description: "Travel, trade and communication—the god of the white roads, whose road shrines are the nerves of the continent and whose priesthood is mobile by design."
-tags: [itzani, religion]
+tags: [itsani, religion]
 data:
   culture: kiichchikclt
   banner: faithbnr
@@ -84,9 +84,9 @@ data:
   population: {actual: null}
   economy: []
   lore: [xilanixlandty]
-  parents: [itzanpnthn]
-  relations: {itzanpnthn: aligned}
-  packFolder: pantheonitzani
+  parents: [itsanpnthn]
+  relations: {itsanpnthn: aligned}
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: [xilanixlan]}}
 ---
 

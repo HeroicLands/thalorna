@@ -4,7 +4,7 @@ name: {full: The Keepers of the Court, kiichek: ["Ts'ulamalbal"]}
 type: affiliation
 subType: order
 description: "The priests who keep the ball-courts of the Itsani cities, where the game is a rite, a lawsuit and a sacrifice at once: a dispute between houses or cities is played there, and the losing side pays."
-tags: [itzani, religion, law]
+tags: [itsani, religion, law]
 data:
   icon: null
   templatePriority: null
@@ -61,7 +61,7 @@ data:
     chumishlan: aligned
     xilanixlan: rival
     takingsocs: aligned
-  packFolder: pantheonitzani
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: [tzenultqan]}}
 
 # terran_analog: the Mesoamerican ball game as rite and as the settling of disputes; the order, its offices and the rules of a suit are invented, and the name joins ts'ulam (to play) to -al and -bal

@@ -115,7 +115,7 @@ data:
   economy: []
   lore: [kiichchikclt]
   parents: []
-  relations: {itzanpnthn: aligned}
+  relations: {itsanpnthn: aligned}
   packFolder: neokbaate
 sohl: {system: {commonSkills: []}}
 
@@ -127,7 +127,7 @@ sohl: {system: {commonSkills: []}}
 
 Ne'ok Ba'ate holds the land of the [[place-neokbaatergn|Ne'ok Ba'ate Region]]. Ne'ok Ba'ate is neither fully of the north nor of the south; it exists in the liminal space between the tightly organized hierarchies of [[affiliation-ixilankul|Ish'ilankul]] and [[affiliation-kankul|K'ankul]] and the more fragmented, diverse cultures that flourish beyond the reach of the Ch'alish Tq'an's authority.
 
-Culturally and politically, Ne'ok Ba'ate is a realm of synthesis and contestation. Highland Kì'ìch'chik traditions blend here with coastal practices and with the distinct cultures of tropical forest peoples who have only partially adopted the [[affiliation-itzanpnthn|Itsani faith]]. The greatest city-states of Ne'ok Ba'ate maintain the forms of Itsani orthodoxy—pyramids, vigesimal mathematics, the 260-day ritual calendar, ritual warfare—but with a distinctly local flavor. The Ts'enmah of Ne'ok Ba'ate are often characteristically independent-minded, chafing at the demands of tributary status while remaining too wealthy and too strategically important to be conquered outright by northern powers.
+Culturally and politically, Ne'ok Ba'ate is a realm of synthesis and contestation. Highland Kì'ìch'chik traditions blend here with coastal practices and with the distinct cultures of tropical forest peoples who have only partially adopted the [[affiliation-itsanpnthn|Itsani faith]]. The greatest city-states of Ne'ok Ba'ate maintain the forms of Itsani orthodoxy—pyramids, vigesimal mathematics, the 260-day ritual calendar, ritual warfare—but with a distinctly local flavor. The Ts'enmah of Ne'ok Ba'ate are often characteristically independent-minded, chafing at the demands of tributary status while remaining too wealthy and too strategically important to be conquered outright by northern powers.
 
 ## City-States and Realms
 
@@ -160,7 +160,7 @@ The isthmus has never been one realm, and the northern scholars who call it the 
 [[affiliation-xelem|Shelem]]
 : the eastern frontier accessed through Ne'ok Ba'ate's southern routes
 
-[[affiliation-itzanpnthn|Itsani Pantheon]]
+[[affiliation-itsanpnthn|Itsani Pantheon]]
 : the religious framework that shapes Ne'ok Ba'ate's identity while remaining a point of local variation
 
 [[place-neokbaatergn|Ne'ok Ba'ate Region]]

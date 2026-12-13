@@ -4,7 +4,7 @@ name: {full: The Itsani Hierarchy, en: [The One Priesthood]}
 type: affiliation
 subType: order
 description: "The single priesthood of Kì'ìch'chik as an institution: one ladder from the Blood-Denied to the Q'emul Tq'an at Kul'taq'an, the branches that serve the Ten, and the three bodies that open, carry and forbid its workings."
-tags: [itzani, religion, arcane]
+tags: [itsani, religion, arcane]
 data:
   culture: kiichchikclt
   icon: null
@@ -78,16 +78,16 @@ data:
   population: {actual: null}
   economy: []
   lore: [chumtsena, itsaniclndr]
-  parents: [itzanpnthn]
+  parents: [itsanpnthn]
   relations:
-    itzanpnthn: aligned
+    itsanpnthn: aligned
     ishilanshulum: aligned
     tsumulob: aligned
     shaqalob: aligned
     tzumaqkalanil: nemesis
     pikultzumaq: nemesis
     pikob: aligned
-  packFolder: pantheonitzani
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: []}}
 ---
 
@@ -95,7 +95,7 @@ sohl: {system: {commonSkills: []}}
 
 "Every Tq'an'ik in the most remote shrine on the continent is a step on the same stair," the Master of Initiates says at each admission. "The top of it is in Kul'taq'an. None of you will see it, and all of you stand on it."
 
-The [[affiliation-itzanpnthn|Itsani Pantheon]] has one priesthood, and the **Itsani hierarchy** is that priesthood seen as an institution: who stands above whom, who chooses whom, and which bodies cut across the branches that serve the Ten. It reaches every city of [[place-kiichchik|Kì'ìch'chik Continent]] and recognizes no border between them. Its arcane practice, the Speaking of the Day, is described under [[lore-chumtsena|Ch'um Ts'ena]].
+The [[affiliation-itsanpnthn|Itsani Pantheon]] has one priesthood, and the **Itsani hierarchy** is that priesthood seen as an institution: who stands above whom, who chooses whom, and which bodies cut across the branches that serve the Ten. It reaches every city of [[place-kiichchik|Kì'ìch'chik Continent]] and recognizes no border between them. Its arcane practice, the Speaking of the Day, is described under [[lore-chumtsena|Ch'um Ts'ena]].
 
 ## The One Ladder
 
@@ -136,7 +136,7 @@ The hierarchy keeps both. The first is the one the cities are taught. The second
 
 ## Relations
 
-The hierarchy is the [[affiliation-itzanpnthn|Itsani Pantheon]]'s priesthood, and every branch of the faith stands on its ladder. Its three bodies are its own, and each quarrels with the other two in the ordinary course of its work: the Star House with the Blood-Workers over how far ahead and how far away a day can be found, the Severers with the Blood-Workers over every working a band spends beyond the cords, and the Severers with the Star House over the arithmetic the house will show only in K'ankul.
+The hierarchy is the [[affiliation-itsanpnthn|Itsani Pantheon]]'s priesthood, and every branch of the faith stands on its ladder. Its three bodies are its own, and each quarrels with the other two in the ordinary course of its work: the Star House with the Blood-Workers over how far ahead and how far away a day can be found, the Severers with the Blood-Workers over every working a band spends beyond the cords, and the Severers with the Star House over the arithmetic the house will show only in K'ankul.
 
 Its nemesis is the movement that broke from it. The Ts'umaq K'alanil and the fallen owl whom they serve, [[affiliation-pikultzumaq|the Owl of the Serpent]] (Pik'ul Ts'umaq), deny the ladder, the ledger and the tables together, and the hierarchy answers them with the serpent-keepers who hunt them and the Severers who sentence them.
 

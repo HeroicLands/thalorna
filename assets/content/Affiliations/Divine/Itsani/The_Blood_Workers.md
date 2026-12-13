@@ -4,7 +4,7 @@ name: {full: The Blood-Workers, kiichek: [Ts'umul'ob]}
 type: affiliation
 subType: order
 description: "The warrior-priests who carry the Itsani workings into the field: they march with copied day-tables and a ledger of their own, and dedicate captives where they are taken."
-tags: [itzani, religion, arcane, military]
+tags: [itsani, religion, arcane, military]
 data:
   culture: kiichchikclt
   icon: null
@@ -74,7 +74,7 @@ data:
     tzumaqkalanil: nemesis
     pikultzumaq: nemesis
     pikob: unaligned
-  packFolder: pantheonitzani
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: [tzenultqan]}}
 ---
 

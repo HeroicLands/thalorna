@@ -150,7 +150,7 @@ data:
 # terran_analog: "Mesoamerica: the Classic Maya and the Mexica above all, with the Zapotec and the highland Andes for the south. Carries over: the 365-day and 260-day counts and the fifty-two-year round, the New Fire, the five unlucky days at the year's end, maize-dough humankind, bloodletting and captive sacrifice, the flower-war captive-hunt, the calpolli ward with its house of youths, cacao and jade as money, the paid death rites of the underworld journey, and the Andean counted households, labor turn and knotted cords in the south. Departs: one priesthood serves all ten gods and holds the calendar, the roads and the relay, warriors fight in steel, and the house name rule decides who may shorten whose name."
 ---
 
-The Kì'ìch'chik live in the pyramid cities of the heartland and the south, from the plateau of [[affiliation-ixilankul|Ish'ilankul]] and the limestone lowlands of [[affiliation-kankul|K'ankul]] to the terraced valleys of [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]] and the last fortress-temples above the waste. They are many cities and one people: nearly every city keeps its own Sun Lord and every one its own quarrels, and every one of them keeps the same count of days, serves the same ten gods through one [[affiliation-itzanpnthn|Itsani priesthood]], speaks [[skill-kiichek|Kì'ì'chek]], and believes the same thing about the world. The world is in debt. The sun rises because people pay for it, a household stands because its neighbors lent it fire, and a soul reaches the far side of death because its family paid for the words. A Kì'ìch'chik life is the work of paying what it owes on time, and of knowing exactly what that is.
+The Kì'ìch'chik live in the pyramid cities of the heartland and the south, from the plateau of [[affiliation-ixilankul|Ish'ilankul]] and the limestone lowlands of [[affiliation-kankul|K'ankul]] to the terraced valleys of [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]] and the last fortress-temples above the waste. They are many cities and one people: nearly every city keeps its own Sun Lord and every one its own quarrels, and every one of them keeps the same count of days, serves the same ten gods through one [[affiliation-itsanpnthn|Itsani priesthood]], speaks [[skill-kiichek|Kì'ì'chek]], and believes the same thing about the world. The world is in debt. The sun rises because people pay for it, a household stands because its neighbors lent it fire, and a soul reaches the far side of death because its family paid for the words. A Kì'ìch'chik life is the work of paying what it owes on time, and of knowing exactly what that is.
 
 ## Where They Came From
 
@@ -282,7 +282,7 @@ The blind spot is the one the ledger cannot see. The Warden of the Debt announce
 [[place-kiichchik|Kì'ìch'chik Continent]]
 : the continent, its peoples, and the Speaking Road that binds the cities
 
-[[affiliation-itzanpnthn|Itsani Pantheon]]
+[[affiliation-itsanpnthn|Itsani Pantheon]]
 : the one priesthood, the ten gods and the theology of the debt
 
 [[lore-itsaniclndr|The Itsani Calendar]]

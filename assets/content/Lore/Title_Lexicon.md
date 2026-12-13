@@ -155,7 +155,7 @@ traditions AS (
         THEN 'Aureldian'
       WHEN n.home = 'thalorna-none-folder-pantheonsfirstgods'
         THEN 'First Gods'
-      WHEN n.home = 'thalorna-none-folder-pantheonitzani'
+      WHEN n.home = 'thalorna-none-folder-pantheonitsani'
         THEN 'Itsani'
       WHEN n.home = 'thalorna-none-folder-regkhaff' AND n.subType IN ('faithtradition', 'order')
         THEN 'Khelathi'

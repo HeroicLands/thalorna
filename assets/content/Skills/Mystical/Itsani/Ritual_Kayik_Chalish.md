@@ -3,8 +3,8 @@ shortcode: kayikchalix
 name: {full: "Ritual: K'ayik Ch'alish", en: [The Sacred Flame], kiichek: [K'ayik Ch'alish]}
 type: skill
 subType: mystical
-tags: [itzani, faith-skill]
-data: {icon: null, templatePriority: null, packFolder: itzani}
+tags: [itsani, faith-skill]
+data: {icon: null, templatePriority: null, packFolder: itsani}
 sohl:
   system:
     skillBaseFormula: "@wil, @rea"

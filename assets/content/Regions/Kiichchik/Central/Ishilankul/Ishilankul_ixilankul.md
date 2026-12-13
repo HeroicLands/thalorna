@@ -123,7 +123,7 @@ data:
   economy: []
   lore: [kiichchikclt]
   parents: []
-  relations: {itzanpnthn: aligned, riverhouses: rival}
+  relations: {itsanpnthn: aligned, riverhouses: rival}
   packFolder: ixilankul
 sohl: {system: {commonSkills: []}}
 
@@ -145,7 +145,7 @@ Ish'ilankul is divided among competing Ts'enmah (Sun Lords), each ruling a netwo
 
 Every major city-state maintains a rival relationship with its neighbors, competing in displays of architecture, astronomical achievement, and the scale of their sacrificial ceremonies. The Ts'enmah are bound by a code of honor that channels their ambitions into ritual warfare (the sacred captive-hunts known as ch'utik'at) rather than total warfare. A captured enemy noble is a prize of tremendous value—their blood, offered to the gods at the temple summit at the moment of the sun's zenith, is believed to carry far greater power than the blood of common prisoners. The greatest warriors of Ish'ilankul are athletes and priests at once, trained from childhood in the rituals of combat and the theology of sacrifice. They take steel to the hunt, and they climb the temple stair afterward in the armor of feathers and leather that records their captives.
 
-The [[affiliation-itzanpnthn|Itsani priesthood]] maintains strict hierarchical control within Ish'ilankul's cities, with the Ch'alish Tq'an wielding authority over spiritual matters and the Ts'enmah responsible for tribute, tribute-armies, and secular governance. In practice, the line between these powers is fluid and often contested. A particularly ambitious Ch'alish Tq'an may orchestrate the downfall of a Ts'enmah who fails to collect sufficient tribute or loses a key battle; conversely, a powerful Ts'enmah may attempt to install a more compliant high priest. These struggles are conducted with ritual formality and do not usually descend into open conflict, for to undermine the priesthood is to risk the anger of the gods themselves.
+The [[affiliation-itsanpnthn|Itsani priesthood]] maintains strict hierarchical control within Ish'ilankul's cities, with the Ch'alish Tq'an wielding authority over spiritual matters and the Ts'enmah responsible for tribute, tribute-armies, and secular governance. In practice, the line between these powers is fluid and often contested. A particularly ambitious Ch'alish Tq'an may orchestrate the downfall of a Ts'enmah who fails to collect sufficient tribute or loses a key battle; conversely, a powerful Ts'enmah may attempt to install a more compliant high priest. These struggles are conducted with ritual formality and do not usually descend into open conflict, for to undermine the priesthood is to risk the anger of the gods themselves.
 
 Ish'ilankul is also the hub of the [[affiliation-chumishlan|Ch'um Ish'lan]], the great relay network of Ch'umbal runners that binds Kì'ìch'chik civilization together. The Ch'um Ish'lan is administered entirely by the Itsani priesthood—not by any Ts'enmah or temporal authority. The Ch'umbal are ordained as minor religious functionaries, sworn to the service of [[lore-tzenultqandty|Ts'en'ul Tq'an]], god of order, and no secular lord may command, delay, or interfere with a runner on the Speaking Road. [[place-kultaqan|Kul'taq'an]] houses the central dispatch, where k'otsel (knotted cord records) are decoded, copied, and redistributed by priestly scribes, and where the most sensitive intelligence from distant provinces is received and interpreted by the Ch'alish Tq'an's inner circle. No Ts'enmah—not even the most powerful Sun Lord in Ish'ilankul—receives intelligence from the Speaking Road except through the priesthood's hands. Ch'um Ish'lan way-stations stand closer together within Ish'ilankul than anywhere else in the realm: a message can cross the entire plateau region in a single day, giving the Ch'alish Tq'an awareness of events almost as they unfold. This monopoly on long-distance communication is perhaps the priesthood's most potent instrument of power, for no rebellion can be coordinated and no alliance formed without the knowledge of the priests who read the knotted cords.
 
@@ -168,7 +168,7 @@ The hierarchy that gives Ish'ilankul its standing sits at the Sacred Foundation,
 [[affiliation-xelem|Shelem]]
 : the eastern frontier, source of exotic goods and sacred materials
 
-[[affiliation-itzanpnthn|Itsani Pantheon]]
+[[affiliation-itsanpnthn|Itsani Pantheon]]
 : the divine framework that grants Ish'ilankul its religious authority
 
 [[place-tzomalchalix|Ts'omal Ch'alish]]

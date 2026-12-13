@@ -5,10 +5,10 @@ type: lore
 subType: deity
 description: "The Sacred Flame of the Itsani pantheon, who alone turns the blood-offering into divine substance, and whose fires are never allowed to die."
 tags: []
-data: {packFolder: deitiesitzani}
+data: {packFolder: deitiesitsani}
 ---
 
-K'ayik Ch'alish is the Sacred Flame of the [[affiliation-itzanpnthn|Itsani Pantheon]], the god of fire, transformation, purification and sacrifice. His symbol is a flame rising from a jade altar. The [[affiliation-kayikchalix|Faith of K'ayik Ch'alish]] serves him, and his ritual is [[skill-kayikchalix|Ritual: K'ayik Ch'alish]].
+K'ayik Ch'alish is the Sacred Flame of the [[affiliation-itsanpnthn|Itsani Pantheon]], the god of fire, transformation, purification and sacrifice. His symbol is a flame rising from a jade altar. The [[affiliation-kayikchalix|Faith of K'ayik Ch'alish]] serves him, and his ritual is [[skill-kayikchalix|Ritual: K'ayik Ch'alish]].
 
 ## The Transformer
 

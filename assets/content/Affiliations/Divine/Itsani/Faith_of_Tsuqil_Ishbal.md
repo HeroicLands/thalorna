@@ -4,7 +4,7 @@ name: {full: Faith of Ts'uqil Ish'bal, en: [The Death Jaguar], kiichek: [Ts'uqil
 type: affiliation
 subType: faithtradition
 description: "Death, decay and the underworld—the jaguar who kills swiftly and the owl who watches the slow return to earth, and the codices that guide a soul through Ch'al Ts'umaq."
-tags: [itzani, religion]
+tags: [itsani, religion]
 data:
   culture: kiichchikclt
   banner: faithbnr
@@ -83,9 +83,9 @@ data:
   population: {actual: null}
   economy: []
   lore: [tzuqilixbaldty]
-  parents: [itzanpnthn]
-  relations: {itzanpnthn: aligned, pikob: aligned, pikultzumaq: nemesis, tzumaqkalanil: nemesis}
-  packFolder: pantheonitzani
+  parents: [itsanpnthn]
+  relations: {itsanpnthn: aligned, pikob: aligned, pikultzumaq: nemesis, tzumaqkalanil: nemesis}
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: [tzuqilixbal]}}
 
 # terran_analog: Ch'al Ts'umaq is Xibalba, the Maya underworld

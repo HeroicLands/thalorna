@@ -61,7 +61,7 @@ data:
   packFolder: kiichchik
 ---
 
-A Kì'ìch'chik day is a meeting of counts. The [[affiliation-itzanpnthn|Itsani]] priesthood keeps four of them at once: the sun's year, the 260 days, the moon and the stars. A day takes its character from where they stand together. A farmer needs the first two, and from the temple he needs one answer: whether the day he means to sow on is open. The priests need all four. The astronomers of [[affiliation-ixilanchalix|Ish'ilan Ch'alish]] keep every one of them, because in their teaching the calendar is the goddess's own language, and every count kept on earth is an imperfect copy of the one she wrote at the creation.
+A Kì'ìch'chik day is a meeting of counts. The [[affiliation-itsanpnthn|Itsani]] priesthood keeps four of them at once: the sun's year, the 260 days, the moon and the stars. A day takes its character from where they stand together. A farmer needs the first two, and from the temple he needs one answer: whether the day he means to sow on is open. The priests need all four. The astronomers of [[affiliation-ixilanchalix|Ish'ilan Ch'alish]] keep every one of them, because in their teaching the calendar is the goddess's own language, and every count kept on earth is an imperfect copy of the one she wrote at the creation.
 
 The Presiding Ch'alish Tq'an of each city fixes its calendar. The solar priests of [[affiliation-tzenultqan|Ts'en'ul Tq'an]] keep the count of days and sell the auspicious ones. The observatories supply the reckoning that both depend on.
 
@@ -149,7 +149,7 @@ A full date gives the Tq'an day, then the day and month of the Ts'en year, then 
 
 ## See Also {#see-also}
 
-[[affiliation-itzanpnthn|Itsani Pantheon]]
+[[affiliation-itsanpnthn|Itsani Pantheon]]
 : the faith whose priesthood keeps the counts
 
 [[affiliation-ixilanchalix|Faith of Ish'ilan Ch'alish]]

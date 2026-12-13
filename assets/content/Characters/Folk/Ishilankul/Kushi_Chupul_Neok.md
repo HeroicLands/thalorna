@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {itzanpnthn: {rank: 3, office: [Ch'alish, Keeper of the Codices]}}
+  affiliations: {itsanpnthn: {rank: 3, office: [Ch'alish, Keeper of the Codices]}}
   gender: male
   species: humanflk
   born: "586.300"
@@ -45,7 +45,7 @@ K'ushi Ch'upul Ne'ok is a 53-year-old man who stands 5'5" tall with a medium bui
 
 **Age 53. Keeper of the Codices of the Itsani priesthood at Kul'taq'an. Wants the archive read in order.**
 
-K'ushi Ch'upul Ne'ok is the Keeper of the Codices of [[affiliation-itzanpnthn|the Itsani Pantheon]]. The archive at [[place-kultaqan|Kul'taq'an]] holds the funerary texts, astronomical records, dream registers and ruin registers of the whole priesthood, and he decides who is admitted to its rooms and in what order. The hour of a petitioner's admission is worth more to a lord than the reading it buys.
+K'ushi Ch'upul Ne'ok is the Keeper of the Codices of [[affiliation-itsanpnthn|the Itsani Pantheon]]. The archive at [[place-kultaqan|Kul'taq'an]] holds the funerary texts, astronomical records, dream registers and ruin registers of the whole priesthood, and he decides who is admitted to its rooms and in what order. The hour of a petitioner's admission is worth more to a lord than the reading it buys.
 
 ## Background
 
@@ -85,7 +85,7 @@ Petitioners who are turned away.
 
 ### Affiliations
 
-- **[[affiliation-itzanpnthn|Itsani Pantheon]]**: He is its Keeper of the Codices.
+- **[[affiliation-itsanpnthn|Itsani Pantheon]]**: He is its Keeper of the Codices.
 
 ## Plot Hooks
 

@@ -13,7 +13,7 @@ data: {lore: [], parents: [southkiichchik], population: {actual: null}, packFold
 
 ## Overview {#overview}
 
-Every party that goes south through the gate of [[place-xelemchalix|Shelem Ch'alish]] is going to Shelem Ish'bal, the Land of the Dead Jaguar, and most of them do not come back. It is the waste that fills the southern end of the [[place-kiichchik|Kì'ìch'chik Continent]], from the threshold of [[place-qapteltzaklrgn|Q'aptel Tsa'kul Region]] to the frozen sea at the bottom of the world. No one rules it, no one counts its people, and no road crosses it. The [[affiliation-itzanpnthn|Itsani Pantheon]] keeps its gate and keeps a cord of everyone who passes, and that is the whole of the civilized world's hold on it.
+Every party that goes south through the gate of [[place-xelemchalix|Shelem Ch'alish]] is going to Shelem Ish'bal, the Land of the Dead Jaguar, and most of them do not come back. It is the waste that fills the southern end of the [[place-kiichchik|Kì'ìch'chik Continent]], from the threshold of [[place-qapteltzaklrgn|Q'aptel Tsa'kul Region]] to the frozen sea at the bottom of the world. No one rules it, no one counts its people, and no road crosses it. The [[affiliation-itsanpnthn|Itsani Pantheon]] keeps its gate and keeps a cord of everyone who passes, and that is the whole of the civilized world's hold on it.
 
 The waste is a proving ground. Warriors and priests go into it to show their worth before the gods, treasure-seekers go for the ruins and the strange materials that come out of it, and the desperate go because the north holds nothing for them. Those who come back are changed, and the pyramid-cities raise them high or keep them at the edges, and seldom anywhere between.
 

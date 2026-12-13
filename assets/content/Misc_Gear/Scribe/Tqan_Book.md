@@ -17,7 +17,7 @@ data:
 sohl: {}
 ---
 
-The Itsani faith holds that time moves in cycles and that the gods take part in each one ([[affiliation-itzanpnthn|The Itsani Pantheon]]), and the Ch'alish priesthood keeps the record of it. A Tq'an Book records for each of the twenty day-signs of the 260-day count ([[lore-itsaniclndr|The Itsani Calendar]]) what the last turn of that sign brought: the rains, the deaths, the wars, the harvest. A city's Keeper of the Codices holds one, and its entries are read aloud at the close of the month after the Warden of the Debt gives his figure ([[lore-chumtsena|The Ch'um Ts'ena]]).
+The Itsani faith holds that time moves in cycles and that the gods take part in each one ([[affiliation-itsanpnthn|The Itsani Pantheon]]), and the Ch'alish priesthood keeps the record of it. A Tq'an Book records for each of the twenty day-signs of the 260-day count ([[lore-itsaniclndr|The Itsani Calendar]]) what the last turn of that sign brought: the rains, the deaths, the wars, the harvest. A city's Keeper of the Codices holds one, and its entries are read aloud at the close of the month after the Warden of the Debt gives his figure ([[lore-chumtsena|The Ch'um Ts'ena]]).
 
 **Read it.** A reader who knows the count finds, for any day, what the last such day brought. The book is a forecast only for those who believe in recurrence, and the priests who read it aloud do.
 

@@ -10,7 +10,7 @@ data: {lore: [], parents: [], population: {actual: 0}, packFolder: settinglore}
 
 ## Overview {#overview}
 
-Ch'al Ts'umaq ("beneath the night sky") is the underworld of the [[affiliation-itzanpnthn|Itsani Pantheon]], the subterranean realm beneath every sinkhole, cave and sacred spring. It is the domain of [[lore-tzuqilixbaldty|Ts'uqil Ish'bal]], the death god. It is a place of passage, and no soul is sent there to be punished.
+Ch'al Ts'umaq ("beneath the night sky") is the underworld of the [[affiliation-itsanpnthn|Itsani Pantheon]], the subterranean realm beneath every sinkhole, cave and sacred spring. It is the domain of [[lore-tzuqilixbaldty|Ts'uqil Ish'bal]], the death god. It is a place of passage, and no soul is sent there to be punished.
 
 ## The Passage
 

@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {itzanpnthn: {rank: 3, office: [Ch'alish, Master of the Liminal Days]}}
+  affiliations: {itsanpnthn: {rank: 3, office: [Ch'alish, Master of the Liminal Days]}}
   gender: female
   species: humanflk
   born: "588.100"
@@ -45,7 +45,7 @@ Tsul Ts'uma Q'aptel is a 51-year-old woman who stands 5'4" tall with a light bui
 
 **Age 51. Master of the Liminal Days of the Itsani priesthood at Kul'taq'an. Wants the five days to pass without a door left open.**
 
-Tsul Ts'uma Q'aptel is the Master of the Liminal Days of [[affiliation-itzanpnthn|the Itsani Pantheon]]. For the five days at the year's end she runs [[place-kultaqan|Kul'taq'an]]: the fires are not allowed to go out, work stops, and every household keeps indoors while her wardens walk the streets. In the rest of the year she is a recluse who studies the calendar's record of what happened in earlier liminal days.
+Tsul Ts'uma Q'aptel is the Master of the Liminal Days of [[affiliation-itsanpnthn|the Itsani Pantheon]]. For the five days at the year's end she runs [[place-kultaqan|Kul'taq'an]]: the fires are not allowed to go out, work stops, and every household keeps indoors while her wardens walk the streets. In the rest of the year she is a recluse who studies the calendar's record of what happened in earlier liminal days.
 
 ## Background
 
@@ -85,7 +85,7 @@ Merchants who want the five days shortened for trade.
 
 ### Affiliations
 
-- **[[affiliation-itzanpnthn|Itsani Pantheon]]**: She is its Master of the Liminal Days.
+- **[[affiliation-itsanpnthn|Itsani Pantheon]]**: She is its Master of the Liminal Days.
 
 ## Plot Hooks
 

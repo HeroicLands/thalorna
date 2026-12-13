@@ -5,10 +5,10 @@ type: lore
 subType: deity
 description: "The Blossom of Living Waters, newest of the Itsani Ten—fertility, healing, and guardianship of the sacred pools."
 tags: []
-data: {packFolder: deitiesitzani}
+data: {packFolder: deitiesitsani}
 ---
 
-Shaq'ik Ha'nal is the Blossom of Living Waters, the goddess of fertility, water, healing, renewal, birth and life in the [[affiliation-itzanpnthn|Itsani Pantheon]]. Her symbol is a water lily blooming from a jade spring. The [[affiliation-xaqikhanal|Faith of Shaq'ik Ha'nal]] serves her, and her ritual is [[skill-xaqikhanal|Ritual: Shaq'ik Ha'nal]].
+Shaq'ik Ha'nal is the Blossom of Living Waters, the goddess of fertility, water, healing, renewal, birth and life in the [[affiliation-itsanpnthn|Itsani Pantheon]]. Her symbol is a water lily blooming from a jade spring. The [[affiliation-xaqikhanal|Faith of Shaq'ik Ha'nal]] serves her, and her ritual is [[skill-xaqikhanal|Ritual: Shaq'ik Ha'nal]].
 
 ## Goddess of the Pools
 

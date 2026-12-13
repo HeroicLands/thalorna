@@ -4,7 +4,7 @@ name: {full: Faith of K'ayik Ch'alish, en: [The Sacred Flame], kiichek: [K'ayik 
 type: affiliation
 subType: faithtradition
 description: "Fire, transformation and sacrifice—the god who alone converts the blood-offering into divine substance, and whose eternal flames must never be allowed to die."
-tags: [itzani, religion]
+tags: [itsani, religion]
 data:
   culture: kiichchikclt
   banner: faithbnr
@@ -83,9 +83,9 @@ data:
   population: {actual: null}
   economy: []
   lore: [kayikchalixdty]
-  parents: [itzanpnthn]
-  relations: {itzanpnthn: aligned}
-  packFolder: pantheonitzani
+  parents: [itsanpnthn]
+  relations: {itsanpnthn: aligned}
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: [kayikchalix]}}
 
 # terran_analog: the K'ayik Kul'al is the Mesoamerican New Fire ceremony, and the Master of the Living Flame its fire-maker

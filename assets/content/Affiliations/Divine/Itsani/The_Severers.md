@@ -4,7 +4,7 @@ name: {full: The Severers, kiichek: [Shaq'al'ob]}
 type: affiliation
 subType: order
 description: "The body of the Itsani priesthood that forbids: it pronounces the Blood-Denied sentence, witnesses the Sealed Chambers, and tries every working spoken on a day the tables closed."
-tags: [itzani, religion, arcane, law]
+tags: [itsani, religion, arcane, law]
 data:
   culture: kiichchikclt
   icon: null
@@ -83,7 +83,7 @@ data:
     pikob: unaligned
     tzumaqkalanil: nemesis
     pikultzumaq: nemesis
-  packFolder: pantheonitzani
+  packFolder: pantheonitsani
 sohl: {system: {commonSkills: []}}
 ---
 

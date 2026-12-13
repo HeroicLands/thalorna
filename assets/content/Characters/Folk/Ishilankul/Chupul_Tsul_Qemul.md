@@ -13,7 +13,7 @@ data:
   lore: []
   culture: kiichchikclt
   homes: [kultaqan]
-  affiliations: {itzanpnthn: {rank: 4, office: Master of the Sacrifice}}
+  affiliations: {itsanpnthn: {rank: 4, office: Master of the Sacrifice}}
   gender: male
   species: humanflk
   born: "581.120"
@@ -45,7 +45,7 @@ Ch'upul Tsul Q'emul is a 58-year-old man who stands 5'7" tall with a medium buil
 
 **Age 58. Master of the Sacrifice of the Itsani priesthood at Kul'taq'an. Wants no branch to be slighted at the next turning.**
 
-Ch'upul Tsul Q'emul is the Master of the Sacrifice of [[affiliation-itzanpnthn|the Itsani Pantheon]]. He plans the great rites at the turning of the cosmic cycles at [[place-kultaqan|Kul'taq'an]], and he decides the order in which each branch of the priesthood takes its place on the pyramid. The order is the nearest thing the priests have to a public ranking, so every branch lobbies him for it months ahead.
+Ch'upul Tsul Q'emul is the Master of the Sacrifice of [[affiliation-itsanpnthn|the Itsani Pantheon]]. He plans the great rites at the turning of the cosmic cycles at [[place-kultaqan|Kul'taq'an]], and he decides the order in which each branch of the priesthood takes its place on the pyramid. The order is the nearest thing the priests have to a public ranking, so every branch lobbies him for it months ahead.
 
 ## Background
 
@@ -89,7 +89,7 @@ The Ts'umul'ob, who think the rite belongs to them alone.
 
 ### Affiliations
 
-- **[[affiliation-itzanpnthn|Itsani Pantheon]]**: He is its Master of the Sacrifice.
+- **[[affiliation-itsanpnthn|Itsani Pantheon]]**: He is its Master of the Sacrifice.
 
 ## Plot Hooks
 

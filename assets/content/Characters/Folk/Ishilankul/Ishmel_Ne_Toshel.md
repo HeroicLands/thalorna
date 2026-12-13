@@ -14,7 +14,7 @@ data:
   culture: kiichchikclt
   homes: [kultaqan]
   affiliations:
-    itzanpnthn: {rank: 4, office: Voice of Succession}
+    itsanpnthn: {rank: 4, office: Voice of Succession}
     tzenultqan: {rank: 4, office: Voice of Succession}
   gender: female
   species: humanflk
@@ -46,7 +46,7 @@ Ish'mel Ne' Toshel is a 62-year-old woman who stands 5'3" tall with a light buil
 
 **Age 62. Voice of Succession of the Itsani priesthood at Kul'taq'an. Wants no heir named before the signs are read.**
 
-Ish'mel Ne' Toshel is the Voice of Succession of [[affiliation-itzanpnthn|the Itsani Pantheon]]. When a Ts'enmah dies she carries the question of the heir to the gods in a night's rite at [[place-kultaqan|Kul'taq'an]], and her declaration at dawn is what the Presiding Ch'alish Tq'an confirms. The rite takes the whole night, and the household that has no word by sunrise knows the answer is not what it hoped.
+Ish'mel Ne' Toshel is the Voice of Succession of [[affiliation-itsanpnthn|the Itsani Pantheon]]. When a Ts'enmah dies she carries the question of the heir to the gods in a night's rite at [[place-kultaqan|Kul'taq'an]], and her declaration at dawn is what the Presiding Ch'alish Tq'an confirms. The rite takes the whole night, and the household that has no word by sunrise knows the answer is not what it hoped.
 
 ## Background
 
@@ -90,7 +90,7 @@ Lords whose heirs she has refused.
 
 ### Affiliations
 
-- **[[affiliation-itzanpnthn|Itsani Pantheon]]**: She is its Voice of Succession.
+- **[[affiliation-itsanpnthn|Itsani Pantheon]]**: She is its Voice of Succession.
 - **[[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]]**: She is its Voice of Succession.
 
 ## Plot Hooks

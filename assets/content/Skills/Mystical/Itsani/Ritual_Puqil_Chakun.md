@@ -6,8 +6,8 @@ name:
   kiichek: [P'uqil Ch'akun]
 type: skill
 subType: mystical
-tags: [itzani, faith-skill]
-data: {icon: null, templatePriority: null, packFolder: itzani}
+tags: [itsani, faith-skill]
+data: {icon: null, templatePriority: null, packFolder: itsani}
 sohl:
   system:
     skillBaseFormula: "@wil, @rea"
