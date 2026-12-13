@@ -126,11 +126,19 @@ Border total: about 2,500,000.
 
 ## Current Situation {#present}
 
-The ten marches eat what the valley sends, so a low flood reaches the frontier as short rations before it reaches it as drought. Every fort's stores are drawn down, and each Halzi'a counts how many seasons his garrison can hold. The Commander of the Marches, who keeps court at [[place-balqu|Balku]] and answers to the throne for the frontier, is asked by the capital for levies and tribute in the same letter; the marches answer that the levies are needed where they stand. A military governor who keeps the crown's share of the mine-metal and the render at home is not in revolt, and he is also not paying: he is a soldier with a short granary.
+The ten marches eat what the valley sends, so a low flood reaches the frontier as short rations before it reaches it as drought. Every fort's stores are drawn down, and each Halzi'a counts how many seasons his garrison can hold. The Commander of the Marches, [[being-anlaghergrq|Anlagher Gar'Raku]], Halzi'a of [[affiliation-selatiaqetlq|The Selat of Iaqet-Leqa]], keeps court at [[place-balqu|Balku]] and answers to the throne for the frontier. He is asked by the capital for levies and tribute in the same letter; the marches answer that the levies are needed where they stand. A military governor who keeps the render and the levies at home is not in revolt, and he is also not paying: he is a soldier with a short granary.
 
 The marches hold the armies, and that is why they matter in the succession quarrel. Each Halzi'a is sounded by the court's factions, in more or less delicate terms, about whom he would march for if the throne were disputed, and none answers. The western marches face the tracks along which Okharik riders and envoys come. The officers trained at Gar-Qeztu see those riders as the force the chariot corps cannot raise from its own pastures, and they say so to whichever faction pays for their promotion.
 
+A garrison commander reports that his men have gone unpaid for two months. Anlagher says the pay left Balku on time; where it went remains unknown.
+
 The Fort-Commanders keep the wells, the Caravan-Wardens the tolls, and the Overseers of the Mines the weighing of gold, copper and turquoise. A fort's tolls and a mine's crown share are the two sums the capital counts on and cannot check from the capital.
+
+:::secret
+For two years Anlagher has paid the garrisons from the crown's share of the Balku mines. The fuel, road and ration reasons sent to the capital with each short share cover what he took. The Overseer of the Mines keeps a roll showing the gap; Anlagher intends to repay the share when the flood returns and has told no one.
+
+**The Overseer's clerk.** A clerk of the Overseer of the Mines brings a party a roll that does not match the gold sent to the capital and asks who should read it.
+:::
 
 ## For the Worldbuilder
 
@@ -145,6 +153,10 @@ The Border Selatu use the [[lore-aukhlthcrncy|Au'Khelathu currency]], and the fr
 ## History {#history}
 
 The Tha'Ulgau house of the border selatu is told in [[affiliation-selatzuqeztu#history|Zu-Qeztu's history]]. The victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts the standards of the border selatu [[affiliation-selatgarqezt#history|Gar-Qeztu]], [[affiliation-selatlinmut#history|Linmut]] and [[affiliation-selatwagaru#history|Wagaru]] among the fourteen taken up from the field below [[place-lenennezut|Lenen-Nezut]] ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]).
+
+## Hooks {#hooks}
+
+- **The garrison's two months.** [[being-anlaghergrq|Anlagher Gar'Raku]] asks a party to find where the garrison's missing pay went.
 
 ## See Also {#see-also}
 

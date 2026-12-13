@@ -100,8 +100,8 @@ He mistakes what the garrisons need for what the throne is owed, and he does not
 2. **The horsemen's offer.** An embassy from the Okharik King offers riders to any general who asks, and he wants a party to travel with the embassy as his eyes.
 3. **The late pay.** A garrison commander writes that his men have gone unpaid for two months. Anlagher says the pay left Balku on time and asks a party to find where it went.
 
-:::secret {title="The crown's share"}
-For two years Anlagher has paid the garrisons out of the crown's share of the Balku mines, which the Overseer of the Mines weighs, and reported the full share to the treasury. The Overseer's roll shows the gap. He means to repay it when the flood returns, and he has told no one.
+:::secret
+For two years Anlagher has paid the garrisons out of the crown's share of the Balku mines, which the Overseer of the Mines weighs. The fuel, road and ration reasons sent to the capital with each short share cover what he took. The Overseer's roll shows the gap. He means to repay it when the flood returns, and he has told no one.
 
 **Hook: the mine roll.** A clerk of the Overseer of the Mines brings a party a roll that does not match the gold sent to the capital and asks who should read it.
 :::
