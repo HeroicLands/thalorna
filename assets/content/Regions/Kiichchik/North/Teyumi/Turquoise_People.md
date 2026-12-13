@@ -96,7 +96,7 @@ data:
 sohl: {system: {commonSkills: [teyumilng]}}
 
 # terran_analog: the Colorado Plateau and the Four Corners (Arizona, New Mexico, southern Utah and Colorado), south to the Sonoran lowlands
-# terran_analog: the Ancestral Puebloans, above all Chaco Canyon about 1050 to 1130 and Mesa Verde, with the Hohokam canal builders of the Sonoran lowlands; the chambers are kivas, the Canyon of Houses is Chaco Canyon, and the trade in macaws, cacao and copper bells is the one that reached Chaco from Mesoamerica
+# terran_analog: the Ancestral Puebloans, above all Chaco Canyon about 1050 to 1130 and Mesa Verde, with the Hohokam canal builders of the Sonoran lowlands; the Canyon of Houses is Chaco Canyon, and the trade in macaws, cacao and copper bells is the one that reached Chaco from Mesoamerica
 ---
 
 ## Overview {#overview}

@@ -7,7 +7,7 @@ description: "The faith of the Turquoise People: the Sun and the Grandmother Bel
 tags: [religion]
 data: {culture: teyumiclt, packFolder: teyumi}
 
-# terran_analog: Ancestral Puebloan and later Pueblo religion: the kiva societies, the sipapu, the sun priest's horizon calendar, the katsinam as rain-bringing dead, the bear-linked medicine societies with their quartz crystals and sucking cures, the horned water serpent of the Pueblos and the Hohokam, and the witch accusations of dry years; none of their names or rites is taken
+# terran_analog: Ancestral Puebloan and later Pueblo religion: the sun priest's horizon calendar, the katsinam as rain-bringing dead, the bear-linked medicine societies with their quartz crystals and sucking cures, the horned water serpent of the Pueblos and the Hohokam, and the witch accusations of dry years
 ---
 
 ## Overview
@@ -24,7 +24,7 @@ The Sun (_waima_)
 : comes up over the eastern rim each morning and walks the sky to the western rim. Over the year his rising walks north along the rim to his summer house and back south to his winter house. At midwinter he must be turned back toward summer, and the sun-turning is held to help him. Every morning a woman throws a pinch of cornmeal toward him from her door.
 
 The Grandmother Below
-: keeps the world under this one, from which the people came up through the navel in the oldest songs and to which the dead go down. She takes in everyone who dies and sends them back up as clouds. She sends nothing up for the dry-hearted dead except dust. The Turquoise People do not dance for her and do not ask her for anything. They bury their dead well.
+: keeps the world under this one, to which the dead go down. She takes in everyone who dies and sends them back up as clouds. She sends nothing up for the dry-hearted dead except dust. The Turquoise People do not dance for her and do not ask her for anything. They bury their dead well.
 
 The cloud grandparents (_omalo_)
 : are the dead come back, the rain clouds over the fields of their kin. Every field gets cornmeal for them at its edge, every child is told that the cloud dancers are its grandparents, and every summer rite is danced to bring them home.
@@ -39,9 +39,9 @@ The people also honor their first ancestors by name. [Teyuwesa]{.name data-type=
 
 ## The Chambers
 
-A chamber is a round room sunk into the plaza and roofed with timber and earth, entered by a ladder through a hole in its roof. Its floor has a fire pit, a stone that turns the draft from the vent, a bench around the wall, and the navel: a small hole in the floor, plugged with a stone, through which the people came up and the dead go down. A rite opens when an elder lifts the stone.
+A chamber is a round room sunk into the plaza and roofed with timber and earth, entered by a ladder through a hole in its roof. Its floor has a fire pit, a stone that turns the draft from the vent, and a bench around the wall.
 
-Every adult is an initiate (_peluyo_) of at least one chamber. A child is taken into one at nine or ten, in the winter, and is shown the cloud dancers unmasked. Each chamber keeps its own songs, its own rites and its own share of the year, and an initiate owes it work, food and a turn in its dances. The men's chambers keep the dances and the masks. The women's chambers keep the rites of the corn, the grinding and childbirth, and a man does not go down their ladders.
+Every adult is an initiate (_peluyo_) of at least one chamber. A child is taken into one at nine or ten, in the winter. Each chamber keeps its own songs, its own rites and its own share of the year, and an initiate owes it work, food and a turn in its dances. The men's chambers keep the dances and the masks. The women's chambers keep the rites of the corn, the grinding and childbirth, and a man does not go down their ladders.
 
 The ordinary tools of the faith are small. A prayer feather is a turkey or macaw feather tied to a stick with cotton string and planted where the prayer is meant to go: in a field, at a spring, on a grave or at the edge of a road. A road of cornmeal is a line of meal sprinkled on the ground to show a power where to walk, and one is laid before the cloud dancers when they come up the ladder and before the dead when they are carried to the back rooms. Turquoise is given to the dead and to the springs, because it is rain made stone and carries the seed of rain wherever it goes.
 
@@ -91,7 +91,7 @@ The bear doctors are on both sides. [[being-huvowesa|Huvowesa]] of the Bear clan
 : the Turquoise People and their offices
 
 [[place-hosaoyalargn|Canyon of Houses]]
-: the first navel, and the canyon feast
+: the canyon feast
 
 [[place-yaluhepu|Yaluhepu]]
 : the Moon Door, where the Far Rising is watched
@@ -101,7 +101,7 @@ The bear doctors are on both sides. [[being-huvowesa|Huvowesa]] of the Bear clan
 
 # The Roads {#truth .secret}
 
-The chamber elders teach their initiates what the straight roads are for, and no initiate tells an outsider. The roads are for the dead. A cloud that comes back to its kin needs a way home from wherever the wind has taken it, and the roads run straight because the dead walk straight, as a runner (_ponuyo_) does when he carries a message without adding to it. Every road leads back to the Canyon of Houses, the first navel and the first rain.
+The chamber elders teach their initiates what the straight roads are for, and no initiate tells an outsider. The roads are for the dead. A cloud that comes back to its kin needs a way home from wherever the wind has taken it, and the roads run straight because the dead walk straight, as a runner (_ponuyo_) does when he carries a message without adding to it. Every road leads back to the Canyon of Houses.
 
 The oldest road in the north leaves the canyon going south, toward [[place-kwatuhosa|Kwatuhosa]] and the desert. The elders of the Grandmother House teach that it runs on under the sand all the way to the Old Houses, and that it is the road the people walked north on. They also teach that the dead of the Old Houses still walk north along it, as dust storms, because they died when the rain left their country and their hearts were dry. A rain chief who wants to know whether the south is coming watches the desert for dust as closely as the Keeper of the South Road watches for traders.
 

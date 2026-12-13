@@ -16,7 +16,7 @@ data:
   packFolder: teyumi
   notes: "The Grandmother House: the first and largest great house of the Canyon of Houses, where the canyon feast is held, the sun watcher names the days for every town, and the rain chief has called for a Dry Search."
 
-# terran_analog: Pueblo Bonito in Chaco Canyon, the D-shaped great house of about 650 rooms with its great kiva, its walled plaza and the trash mound where pots were broken
+# terran_analog: Pueblo Bonito in Chaco Canyon, the D-shaped great house of about 650 rooms with its walled plaza and the trash mound where pots were broken
 ---
 
 ## Overview {#overview}
@@ -27,7 +27,7 @@ Every town of the Turquoise People counts itself a daughter of this house, and t
 
 ## The House
 
-The rooms at the back are the oldest, dark and low, and the dead of the house lie in them wrapped in cotton. The newer rooms in front hold the storerooms (_mehu_), more of them than in any other great house, because the pilgrims of every town bring corn to the feast and the house feeds the feast from it. The plaza holds a dozen chambers (_pelu_) and one great chamber, three times the width of the others, whose roof stands on four pillars of stacked stone. The chamber elders teach that the navel in its floor is the first one, through which the people came up into this world, and that every other chamber's navel leads down to the same place.
+The rooms at the back are the oldest, dark and low, and the dead of the house lie in them wrapped in cotton. The newer rooms in front hold the storerooms (_mehu_), more of them than in any other great house, because the pilgrims of every town bring corn to the feast and the house feeds the feast from it. The plaza holds a dozen chambers (_pelu_) and one great chamber, three times the width of the others, whose roof stands on four pillars of stacked stone.
 
 Outside the south wall lies the great mound, a long heap of earth and broken pottery higher than a man. At the end of every canyon feast the pilgrims climb it and break the pots they carried, and the mound has grown with every feast the house has held.
 
