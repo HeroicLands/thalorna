@@ -19,6 +19,9 @@ The dunes of the [[place-hskrrgn|Ghoshiqor]] have scoured open again the street 
 
 ## Overview {#overview}
 
+> [!NOTE]
+> This adventure and [[scenario-weightwell|The Weight upon the Well]] both turn an apparent hunt into the discovery of a rule. Choose one for a campaign in the [[place-hskrrgn|Ghoshiqor]] to keep the reversal fresh.
+
 The adventure runs over one storm, from noon to the next dawn. Its clock is the sand: from the moment the storm breaks, sand pours through the doorways and windows of the ground floor, the shaded entrance fills by nightfall, and the lower passages fill after it, until the only ways out are the service door, which the watchman is blocking, and the roof, which is in the storm.
 
 Vulud was abandoned, not massacred, and nothing in [[place-bolidqiso|Bolidqiiso]] is a ghost. The danger is the **watchman**, one of the [[lore-golemcrtr|Constructs]] of the league that still keeps the house by orders nobody can read. It cannot be frightened or bargained with. Use [[being-thresholdstatue|Thaurandon]] for it: its moving only while unwatched, its following the house's goods and its weighing of thieves in the great balance are this watchman's own rule. It can be understood, and every scene below hands the party a piece of how it works. Every scene gives several ways through and says how play carries on if the party skips, fails or cuts short what the scene offers.
