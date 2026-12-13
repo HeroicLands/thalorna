@@ -33,7 +33,7 @@ The height is for the reckoners. From the platform's edge they sight the rising 
 
 Most of the city lives below the platform, in house compounds of pole and thatch on low stone footings, spread through the maize plots and the scrub for a morning's walk in every direction. There is no river. Every compound has a cistern cut into the rock, bottle-shaped and plastered inside, which fills in the rains and has to last through the dry months, and the platform's own drains feed a row of great cisterns at its foot that belong to the Ts'enmah. In a bad dry season the Ts'enmah's cisterns are the city's water, and he gives it out by the jar.
 
-:::secret {title="The sweating wall"}
+:::secret
 When the builders raised the platform the third time, they buried the drains of the second. The rain that falls on the eastern half of the platform no longer runs out through the cisterns but soaks down into the old fill, and every rainy season the eastern facing sweats water from between its stones for days after a storm. The builder-priests have found a long crack in the facing below the eastern temple group, and it is wider every year. They have told the Ts'enmah that the eastern group is sliding and that it could come down in a hard rainy season. He has told them to say nothing and to find a way to stop it.
 :::
 
@@ -52,3 +52,8 @@ The platform has been raised three times. Each time the builders filled the cour
 
 [[place-kankulrgn|K'ankul Region]]
 : the limestone lowlands
+
+:::secret
+[[scenario-waterunderthethrice|Water Under the Thrice-Built]]
+: a storm incident opens a flooded section of the buried drain; rescue, controlled drainage and evacuation offer different ways to meet the failing eastern facing
+:::
