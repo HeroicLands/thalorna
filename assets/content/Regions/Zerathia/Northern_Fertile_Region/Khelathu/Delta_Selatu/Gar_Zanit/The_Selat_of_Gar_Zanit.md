@@ -109,7 +109,7 @@ Look at the hem of your own tunic: if it is linen and it came from the delta, it
 
 ## Character
 
-The seat is Gar-Zanit, where the Halzi'a keeps court and the selat's chief temple of [[affiliation-psaqaru|Saq'aru]] stands. Saq'aru is the god of creation and craftsmanship, and a selat of weavers keeps his name for the work of the hands.
+The seat is Gar-Zanit, where the Halzi'a [[being-zarapisletre|Zarapis Let'Rethetu]] keeps court and the selat's chief temple of [[affiliation-psaqaru|Saq'aru]] stands. Saq'aru is the god of creation and craftsmanship, and a selat of weavers keeps his name for the work of the hands.
 
 ## Current Situation {#present}
 
@@ -122,6 +122,10 @@ Gar-Zanit uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The local chapter
 ## History {#history}
 
 **The Selat of Gar-Zanit** is one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Its seat, [[place-garzanit|Gar-Zanit]], records the same membership ([[place-garzanit#history|Gar-Zanit's history]]). The delta's recorded events are told in the histories of [[affiliation-selatchathu#history|Chathu]] and [[affiliation-selatkhelaga#history|Khelaga]].
+
+## Hooks {#hooks}
+
+- **Water for flax.** [[being-zarapisletre|Zarapis Let'Rethetu]] wants the retting pits wet and the looms working; a party can help the linen towns find water for the pits.
 
 ## See Also {#see-also}
 

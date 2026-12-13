@@ -130,6 +130,10 @@ Gau-Legiru uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. Its high-value e
 
 The victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts Gau-Legiru's standard among the fourteen taken up from the field below [[place-lenennezut|Lenen-Nezut]] ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]). [[place-gau#history|Gau's history]] records a family's name cut on it.
 
+## Hooks {#hooks}
+
+- **Bread for the garden coast.** [[being-qeltiemhequ2|Qelti Emheku]] trades wine and oil for grain; a party can carry the goods to market and seek bread-grain for the selat.
+
 ## See Also {#see-also}
 
 [[affiliation-deltaselatu|The Delta Selatu]]
