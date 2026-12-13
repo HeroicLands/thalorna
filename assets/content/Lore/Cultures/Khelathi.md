@@ -315,6 +315,18 @@ zerath telu zeqat. rethur nazun rethan elu telu./
 ..galut lu galet, qel razel telu.
 :::
 
+:::secret
+**Running encounters with the open dead.** An open entry is an obligation left unsettled. Some Khelathi dead who die open are seen to rise near places and people tied to an undertaking: they repeat a task, seek a creditor or come to a household's door. At the Reading, a priest may ask the creditor for release; witnesses have seen a walking body lie still after the release is spoken or the Westward words are said. Others continue until a particular act is completed. These signs give a party people to question and choices to make.
+
+Priests may read the rising through the Weighing and urge a household to call a Reading. A Lekhau may look for a working and seek the person or object holding it. A family may believe a debt draws its dead home and try to pay or obtain release. Choose a reading for the encounter and decide what the party can see, what interrupts the dead, and what follows each action. The truth of the passage remains open to the Game Master.
+
+The following two cases show dead bound by workings whose unfinished business resembles an open account:
+
+- **The quarrymen.** In [[scenario-clublstvltadv|The Unwritten Vault]], the [Unwrapped]{.name data-type="being/creature"} haul stone at dusk, strike those who break their line and ignore those who join it. [Qeltzin]{.name data-type="being/npc"} holds them by speech and a knotted cord, with the instruction to work until the entry is closed. The roll shows that the club paid his schooling in full and that his promise to come home remains open. Reading it aloud and declaring him home closes that entry: the Unwrapped lie down. Silencing him leaves them standing idle, and striking him down leaves his last instruction to be completed, with dangerous consequences. A priest of the [[affiliation-wethur|Faith of Weth'ur]] or a Lekhau of [[affiliation-garithnetau|Gar-Ithnetáu]] can read the Names and say the Westward words to put the dead to rest; without the rite the vault remains unspoken and a thin field forms.
+- **The sewn household.** In [[scenario-sldmouthsadv|The House of Sealed Mouths]], the attendants obey the steward and follow movement with their eyes; their sewn mouths and the working on the hall's table point to the condition that the servant answers the master while the mouth is closed. Cutting a dead household member's stitches lets that person refuse and lie down. In the hall, witnesses can disown the forged releases aloud before the dead, and creditors whose stitches are cut can refuse when asked; each refusal weakens the steward. Ending him in the hall makes the risen dead fall, while destruction elsewhere leaves him able to gather again at his niche. The dead left sewn remain unread, and a priest can say the words for those released.
+
+:::
+
 ## When a Person Cannot Close
 
 A man struck down but living—paralyzed, senseless, or gone in his wits—can neither attest nor be released, and he may last ten years that way. The valley has a procedure, and it treats him the way it treats a child.
