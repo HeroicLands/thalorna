@@ -417,4 +417,4 @@ The manners are formal, precise, and conscious of rank at every moment. A Vilér
 
 ## Glossary {#glossary}
 
-The full dictionary is in the [[skill-vylarilng#lexicon|Vilari Language note]].
+The full dictionary is the [[skill-vylarilng#lexicon|Vilari lexicon]].

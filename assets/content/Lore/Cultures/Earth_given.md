@@ -39,7 +39,7 @@ data:
 
 The Earth-given bury their dead. In a land where the one sin every station agrees on is a corpse left unburned, the gathering peoples of [[place-bharavaban|the Bharava Forest]] carry each of theirs, however far it died, out to the forest's rim and lay it in the ground there, facing the plain. No pyre is lit and no lamp is set. The rim is a line of low graves under resin trees the length of the forest, and no [[lore-bloodfield|blood-field]] has ever opened on it.
 
-They work the forest the temples hold. They take the estates' licenses, gather resin, lac, honey, wax, pepper and bark along paths their grandmothers walked, and turn the season in at the margin for salt, iron and cloth. Nobody has counted them, and they do not count themselves. A gatherer at the margin is received, paid and not asked to show a wrist; a gatherer in a plains town is an **Outcaste** the moment somebody there asks. This note is about how the Earth-given live and what they owe one another. [[affiliation-bhrvdvbhon|The Forest Estates]] gives the estates and their licenses, and [[lore-vedyariclt|Vedyari]] gives the order the plains keep.
+They work the forest the temples hold. They take the estates' licenses, gather resin, lac, honey, wax, pepper and bark along paths their grandmothers walked, and turn the season in at the margin for salt, iron and cloth. Nobody has counted them, and they do not count themselves. A gatherer at the margin is received, paid and not asked to show a wrist; a gatherer in a plains town is an **Outcaste** the moment somebody there asks. [[affiliation-bhrvdvbhon|The Forest Estates]] grant the licenses, while the [[lore-vedyariclt|Vedyari]] keep the order of the plains.
 
 ## Names {#names}
 
@@ -165,4 +165,4 @@ The bands' thoughtful members argue about one blind spot more than any other. A 
 
 ## Glossary {#glossary}
 
-The Earth-given tongue is unwritten, and the terms of this glossary are the renderings the margin uses for them. Every other Vedyari word these notes use is in the [[lore-vedyariclt#glossary|Vedyari glossary]].
+The Earth-given tongue is unwritten, and the terms of this glossary are the renderings the margin uses for them. Every other Vedyari word is in the [[lore-vedyariclt#glossary|Vedyari glossary]].

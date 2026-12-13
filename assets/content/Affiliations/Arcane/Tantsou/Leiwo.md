@@ -32,7 +32,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-**Leiwo**, "spirit-sacred" and usually rendered **the Way of Lei**, is the body of thought and practice through which the [[affiliation-tantsouempr|Empire of Tantsou]] explains how the cosmos holds together, and the tradition of those who work with it. [[lore-phlsphyleiwo|The Philosophy of Leiwo]] sets out the theory. This note is the tradition as practiced: what its members do with the two flows and the seven domains, and where in the empire they are found.
+**Leiwo**, "spirit-sacred" and usually rendered **the Way of Lei**, is the body of thought and practice through which the [[affiliation-tantsouempr|Empire of Tantsou]] explains how the cosmos holds together, and the tradition of those who work with it. Its theory is the [[lore-phlsphyleiwo|philosophy of Leiwo]]; its practitioners work the two flows and the seven domains throughout the empire.
 
 Leiwo is wider than arcane magic. Magic is its most visible practice, and the same understanding of Lei governs how a body is healed or broken, how a substance is changed, how a household is arranged and how a circumstance is judged.
 

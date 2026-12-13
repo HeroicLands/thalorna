@@ -92,7 +92,7 @@ data:
   english: {demonym: "Aureldian", reading: "aw-REL-dee-un", land: "Aureldia"}
 ---
 
-The Aureldian culture is a civilization several peoples hold in common, not a people of its own. The [[lore-vylarianclt|Vilérians]], [[lore-elavendriclt|Élavendri]], [[lore-kalipsanclt|Kalipsan]], [[lore-aelwythanclt|Eilwìthan]], [[lore-tarvenanclt|Tarvenan]] and [[lore-provenzianclt|Provénzian]] peoples each keep their own culture, language, practices and books; what they share is a pantheon of twelve gods, the faiths that serve those gods, and the sworn orders that grew out of two of them. This note is about that common ground. Everything particular to one people belongs to that people's own culture.
+The Aureldian culture is a civilization several peoples hold in common, not a people of its own. The [[lore-vylarianclt|Vilérians]], [[lore-elavendriclt|Élavendri]], [[lore-kalipsanclt|Kalipsan]], [[lore-aelwythanclt|Eilwìthan]], [[lore-tarvenanclt|Tarvenan]] and [[lore-provenzianclt|Provénzian]] peoples each keep their own culture, language, practices and books; what they share is a pantheon of twelve gods, the faiths that serve those gods, and the sworn orders that grew out of two of them. Everything particular to one people belongs to that people's own culture.
 
 ## The Twelve
 
@@ -113,7 +113,7 @@ The [[affiliation-arldnpnthn|Aureldian Pantheon]] is the dominant religious trad
 | Decay      | **Morvana**  | Mistress of the Waning Moon |
 | Fertility  | **Lizelas**  | The Nurturer                |
 
-Each god has a lore note of its own: [[lore-zunelasdty|Zunelas]], [[lore-selmorosdty|Sélmoros]], [[lore-brazemasdty|Brazemas]], [[lore-ardavondty|Árdavon]], [[lore-marendasdty|Marendas]], [[lore-olveniadty|Ólvenia]], [[lore-ustarondty|Ústaron]], [[lore-lusiniadty|Lusinia]], [[lore-karnavosdty|Karnavos]], [[lore-pozerasdty|Pozeras]], [[lore-morvanadty|Morvana]] and [[lore-lizelasdty|Lizelas]].
+The twelve are [[lore-zunelasdty|Zunelas]], [[lore-selmorosdty|Sélmoros]], [[lore-brazemasdty|Brazemas]], [[lore-ardavondty|Árdavon]], [[lore-marendasdty|Marendas]], [[lore-olveniadty|Ólvenia]], [[lore-ustarondty|Ústaron]], [[lore-lusiniadty|Lusinia]], [[lore-karnavosdty|Karnavos]], [[lore-pozerasdty|Pozeras]], [[lore-morvanadty|Morvana]] and [[lore-lizelasdty|Lizelas]].
 
 ## One Priesthood per God
 
@@ -182,4 +182,4 @@ Six peoples share the Aureldian culture. Each is a culture of its own, and what 
 
 ## Glossary {#glossary}
 
-The full dictionary is in the [[skill-vylarilng#lexicon|Vilari Language note]].
+The full dictionary is the [[skill-vylarilng#lexicon|Vilari lexicon]].
