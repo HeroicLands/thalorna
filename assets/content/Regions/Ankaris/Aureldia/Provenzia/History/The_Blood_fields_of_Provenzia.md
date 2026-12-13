@@ -3,7 +3,7 @@ shortcode: bloodfields
 name: {full: The Blood-fields of Provénzia}
 type: lore
 subType: history
-description: "Provénzia's blood-fields—ground where so many died at once that the boundary with the spirit world was torn rather than worn thin, leaving a resonance of the battle that does not fade; and the war-torn history that gave the kingdom more of them than anywhere else."
+description: "Provénzia's blood-fields—ground where, Provénzians hold, many deaths tore the boundary with the spirit world and left a lasting resonance; and the war-torn history that gave the kingdom more of them than anywhere else."
 tags: []
 data: {packFolder: provenzia, culture: provenzianclt}
 ---
@@ -27,26 +27,24 @@ The battle is over. The field is still there, and still has to be walked past.
 
 ## What a Blood-field Is
 
-An [[lore-aralwen|Araelwen]] is a place where the material world and the spirit world lie naturally
-thin against one another. A blood-field is not that. A blood-field is a place where the boundary was
-**torn**—by a great many deaths in one place at one time—and did not close afterward.
+An [[lore-aralwen|Araelwen]] is a sacred place kept by the Áelendan. Provénzians, following the teaching of the [[affiliation-selmoros|Faith of Sélmoros]], hold that a blood-field is ground
+where many deaths tore the boundary with the spirit world and it did not close.
 
 The distinction matters in every practical respect:
 
-|              | **Araelwen**                           | **Blood-field**                         |
-| ------------ | -------------------------------------- | --------------------------------------- |
-| Origin       | Natural; old beyond reckoning          | Made, at a datable moment, by slaughter |
-| Character    | Takes its nature from the land—a _way_ | Takes its nature from the battle        |
-| Stability    | Stable, and in its own manner orderly  | Unstable, and answerable to nothing     |
-| Who keeps it | The Áelendan Wardens and long custom   | Nobody. That is much of the problem     |
+|              | **Araelwen**                                             | **Blood-field**                                         |
+| ------------ | -------------------------------------------------------- | ------------------------------------------------------- |
+| Origin       | Held by the Áelendan to be natural; old beyond reckoning | Held by Provénzians to be made by slaughter in a battle |
+| Character    | Takes its nature from the land—a _way_                   | Takes its nature from the battle                        |
+| Stability    | Stable, and in its own manner orderly                    | Unstable, and answerable to nothing                     |
+| Who keeps it | The Áelendan Wardens and long custom                     | Nobody. That is much of the problem                     |
 
 Blood-fields have no equivalent of the [[affiliation-alndnwrdns|Áelendan Wardens]], who keep the
-Araelwen of [[place-elavendre|Élavendre]]; nobody has ever been made responsible for a blood-field. What every people
-agrees a blood-field is, how thin one runs and what crosses it, are set out in
+Araelwen of [[place-elavendre|Élavendre]]; nobody has ever been made responsible for a blood-field.
+Further accounts of blood-fields are set out in
 [[lore-bloodfield|Blood-fields]].
 
-An Araelwen is a feature of the world. A blood-field is an injury to it, and injuries do not
-necessarily heal.
+The Áelendan hold an [Araelwen]{lang="elav"} to be a thin place, where the boundary with the spirit world lies close; Provénzians hold a blood-field to be a wound in it left by many deaths.
 
 ## The Resonances
 

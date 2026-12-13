@@ -32,7 +32,7 @@ The east is the [[place-talothe|Talote]], the mountain march against [[affiliati
 
 ## The Blood-fields
 
-Provénzia names the ground rather than the battle. Scattered across the kingdom are the [[lore-bloodfields|blood-fields]], where so many died at once that the boundary with the spirit world tore and never closed. The commonest kind, a recurrence, only repeats the battle on its night. A quickening makes the land grow too well, and the farmers there do not talk about it. A silence keeps every bird away, and a dread returns the panic or rage once felt on it. The worst is a withering, and the one at [[place-bldfldyharvalen|Yarvalen]] is killing the country around it. [[affiliation-sacredforge|The Sacred Forge]] says [[affiliation-blackflame|the Black Flame]] is rousing it on purpose, and nobody at court believes the Forge.
+Provénzia names the ground rather than the battle. Scattered across the kingdom are the [[lore-bloodfields|blood-fields]], where so many died at once that, Provénzians hold, the boundary with the spirit world tore and never closed. The commonest kind, a recurrence, only repeats the battle on its night. A quickening makes the land grow too well, and the farmers there do not talk about it. A silence keeps every bird away, and a dread returns the panic or rage once felt on it. The worst is a withering, and the one at [[place-bldfldyharvalen|Yarvalen]] is killing the country around it. [[affiliation-sacredforge|The Sacred Forge]] says [[affiliation-blackflame|the Black Flame]] is rousing it on purpose, and nobody at court believes the Forge.
 
 ## People to Meet
 

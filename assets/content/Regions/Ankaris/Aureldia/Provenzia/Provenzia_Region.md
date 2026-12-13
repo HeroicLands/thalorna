@@ -37,7 +37,7 @@ data:
 
 ## Overview {#overview}
 
-Provénzia is the land where the ground keeps its battles. Across the kingdom lie the [[lore-bloodfields|blood-fields]], places where so many died at once that the boundary with the spirit world tore and did not close. Most of them replay their battle after dark, some grow crops too well, and one, [[place-bldfldyharvalen|Yarvalen]], is killing the country around it. Provénzians name the ground and not the battle, and they have more such ground than anywhere else in the west. They are still making it: every summer, when the north-eastern passes open, the barons of Tarvénia's Western March come down into [[place-talothe|the Talote]] past the field of [[place-bldfldmalnebris|Malnebris]], the one blood-field in the kingdom that is still being added to.
+Provénzia is the land where the ground keeps its battles. Across the kingdom lie the [[lore-bloodfields|blood-fields]], places where so many died at once that, as Provénzians hold, the boundary with the spirit world tore and did not close. Most of them replay their battle after dark, some grow crops too well, and one, [[place-bldfldyharvalen|Yarvalen]], is killing the country around it. Provénzians name the ground and not the battle, and they have more such ground than anywhere else in the west. They are still making it: every summer, when the north-eastern passes open, the barons of Tarvénia's Western March come down into [[place-talothe|the Talote]] past the field of [[place-bldfldmalnebris|Malnebris]], the one blood-field in the kingdom that is still being added to.
 
 Above that ground Provénzia is the land of the chartered city: a kingdom whose king rules under a Charter of Rights, whose great cities govern themselves by charter, and whose wealth comes off the warm [[place-vylarianse|Vilérian Sea]]. It lies in the southwestern part of the [[place-ankrscntnnt|Ankaris Continent]] and is one of its richest and most learned countries, from the vineyards and ports of the southern shore to the forests and mountains of the north.
 
@@ -64,10 +64,9 @@ The two coasts give the kingdom two quite different peoples. The south is where 
 ### The Blood-fields
 
 Provénzia has been fought over for as long as anyone can remember, and it carries the record in its
-ground. Scattered across the kingdom are the [[lore-bloodfields|blood-fields]]—places where so
-many died at once that the boundary with the spirit world was torn rather than worn thin, and did not
-close afterward. Most replay the battle harmlessly; some grow too well; one is killing the country
-around it.
+ground. Scattered across the kingdom are the [[lore-bloodfields|blood-fields]]—places where so many died at once that, as Provénzians hold, the boundary with the spirit world
+tore and did not close. Most replay the battle harmlessly; some grow too
+well; one is killing the country around it.
 
 Characteristically, Provénzia names the ground rather than the battle. Provénzians call a field a
 blood-field long before they can say which war made it, and for many of them nobody

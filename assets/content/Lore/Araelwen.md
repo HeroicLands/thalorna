@@ -8,7 +8,7 @@ tags: [aelendan, fae, sacred]
 data: {packFolder: settinglore}
 ---
 
-An **Araelwen** is a thin place that the [[lore-aelendnppl|Áelendan]] hold sacred: a site where the material world and the spirit world lie close enough that things pass between them, tied to the fae, and utterly forbidden to outsiders. The Araelwen are the reason [[place-elavendre|Élavendre]] has the reputation it does, and they are the land's deepest mystery. Almost all the known ones lie in its mountains and deep forests, the Áelendan have lived beside them since before the tribes had a name, and the [[affiliation-ordoarcanis|Thordimalon]] wants nothing in the west so much as to study them.
+An **Araelwen** is a thin place that the [[lore-aelendnppl|Áelendan]] hold sacred: a site tied to the fae, where doors are said to open and time behaves strangely. It is utterly forbidden to outsiders. The Araelwen are the reason [[place-elavendre|Élavendre]] has the reputation it does, and they are the land's deepest mystery. Almost all the known ones lie in its mountains and deep forests, the Áelendan have lived beside them since before the tribes had a name, and the [[affiliation-ordoarcanis|Thordimalon]] wants nothing in the west so much as to study them.
 
 Every Araelwen is dangerous. Inside one the ordinary rules of the world are negotiable. The fae are met there rather than elsewhere, [[lore-thekindred|the Kindred]] are close and attentive, and arcane power runs strongest. What people who come back describe is as often about time, distance and memory as about anything a sword would help with.
 
@@ -87,7 +87,7 @@ That authority is recognized by tribal custom and by the crown of [[affiliation-
 
 ## The Order's Study
 
-The Thordimalon regards the Araelwen as the most interesting arcane phenomena in the west, and holds that nowhere else in the known world is the veil this thin over this much ground. It wants to map them, measure them, sort them into a system, and above all understand what they do: why time slows in one and stops in another, what comes through a door and from where, and how the art behaves where the world is thin. Its theorists hold that a phenomenon is a thing to be studied like any other. Its [[affiliation-sekran|Arcane Inquisition]] (the Sekran) takes a closer and less academic interest.
+The Thordimalon regards the Araelwen as the most interesting arcane phenomena in the west, and holds that nowhere else in the known world is the veil this thin over this much ground. It wants to map them, measure them, sort them into a system, and above all understand what they do: why time slows in one and stops in another, what comes through a door and from where, and how the art behaves at these places. Its theorists hold that a phenomenon is a thing to be studied like any other. Its [[affiliation-sekran|Arcane Inquisition]] (the Sekran) takes a closer and less academic interest.
 
 It goes about it by every road the kingdom leaves open and several it does not:
 

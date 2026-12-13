@@ -3,7 +3,7 @@ shortcode: tsltsmqptl
 name: {full: "Tsul Ts'uma Q'aptel"}
 type: being
 subType: npc
-description: "The Master of the Liminal Days of the Itsani priesthood at Kul'taq'an, who governs the five days at the year's end when the boundary between worlds is thin and ordinary observance is suspended."
+description: "The Master of the Liminal Days of the Itsani priesthood at Kul'taq'an, who governs the five days at the year's end when, according to the Itsani faith, the boundary between worlds is thin and ordinary observance is suspended."
 tags: []
 data:
   icon: icon-person
