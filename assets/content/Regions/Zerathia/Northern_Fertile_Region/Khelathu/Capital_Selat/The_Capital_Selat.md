@@ -136,7 +136,15 @@ It is the most cosmopolitan place in the interior, because every selat sends its
 
 The Capital Selat is the one province the throne cannot let go hungry, and two low floods have made that a daily cost. The Halzi'a's Steward keeps the granaries that feed the capital between floods, and he reckons the stores in sacks per day instead of seasons; the barges from the upper river arrive on schedule and carry less. The Captain of the Meglai keeps the grain quays and the dole lines in order, and the city guard is stretched across both. The Canal-Warden watches the channels round the sacred island, where the river's height is a ceremonial fact before it is an irrigation one.
 
-The Halzi'a serves at the Gar-Au's direct pleasure, so what he reports is read as the throne's own account, and what he reports about the other selatu is the throne's first warning. The Overseers of Scribes under him reckon the empire's tribute as it arrives, and they see the shortfalls before anyone else: the late barges, the coin that was due as grain, the figures that do not match the Measure. Nothing in the selat's own treasury is withheld. The selat's difficulty is that it is the place all the withholding is visible from, and it has no one to blame but the Halzi'a whose figures it reckons.
+The Halzi'a, [[being-khelansisgth|Khelansi Sa'Gathau]], serves at the Gar-Au's direct pleasure, so what he reports is read as the throne's own account, and what he reports about the other selatu is the throne's first warning. The Overseers of Scribes under him reckon the empire's tribute as it arrives, and they see the shortfalls before anyone else: the late barges, the coin that was due as grain, the figures that do not match the Measure. Nothing in the selat's own treasury is withheld. The selat's difficulty is that it is the place all the withholding is visible from, and it has no one to blame but the Halzi'a whose figures it reckons.
+
+One granary has given two different tallies in a month.
+
+:::secret
+At the Gar-Au's private instruction, Khelansi enters small lots of Bethuan grain bought through the Genzet'Palu as the render of [[affiliation-selatyathlmt|The Selat of Yath-Lemet]], which never sent them. The capital's entries balance, but [[being-zinurilsltr|Zinuri Les'Leretu]], the Overseer of the Granaries, cannot account for the credit in his reckoning.
+
+**Hook: the gorge's credit.** [[being-zinurilsltr|Zinuri Les'Leretu]] hires strangers whom no Halzi'a owns to find where the grain credited to Yath-Lemet came from before he signs.
+:::
 
 The court sits in the middle of it. The priests of Uqa'a read the Measure on the sacred island, the [[affiliation-genzetpalu|Genzet'Palu]] meets under full ceremony, and the succession question, with [[being-anlaghur|Anlaghur]] as its subject, is argued in the palace corridors more openly than in any council. The Captain of the Necropolis Guard keeps the royal dead across the river; the tombs are quiet, and they are the one institution of the throne nobody blames for the flood.
 
@@ -153,6 +161,10 @@ The Capital Selat uses the [[lore-aukhlthcrncy|Au'Khelathu currency]], and it is
 ## History {#history}
 
 The court crossed to the mound in 1006 ST (1105 BF) and every house since has ruled from the selat except the throne at [[place-lenennezut|Lenen-Nezut]] from 1462 to 1531 ST and the court at [[place-maguathen|Magu-Thelqen]] from 1790 to 1822 ST ([[lore-crossmound|the Crossing to the Mound]]). The empire's whole history is told in [[lore-khelathhist|the History of Au'Khelathu]].
+
+## Hooks {#hooks}
+
+- **The two tallies.** [[being-khelansisgth|Khelansi Sa'Gathau]] asks a party outside the bureaus to count the granary by hand.
 
 ## See Also {#see-also}
 
