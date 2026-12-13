@@ -12,7 +12,7 @@ data:
     - id: taking
       when: 580
       kind: conquest
-      depth: region
+      depth: world
       stated: {calendar: domseycount, text: "374 SG"}
       sources:
         - affiliation-jrldmstrmvld
