@@ -34,13 +34,13 @@ data:
     brow: heavy
     mouth: full
     extra_features:
-      - a red cord with four knots at his wrist and a taker's scar across the back of his left hand
+      - a red cord with three knots at his wrist and a taker's scar across the back of his left hand
   packFolder: kiichchikixilankul
 ---
 
 # Appearance {#appearance}
 
-Toshel Ts'alam Q'aptel is a 44-year-old man who stands 5' 9" tall with a heavy build. He has brown, scarred skin, knotted black hair, and dark brown eyes under heavy brows in a square face. He has a red cord with four knots at his wrist, and a taker's scar across the back of his left hand.
+Toshel Ts'alam Q'aptel is a 44-year-old man who stands 5' 9" tall with a heavy build. He has brown, scarred skin, knotted black hair, and dark brown eyes under heavy brows in a square face. He has a red cord with three knots at his wrist, and a taker's scar across the back of his left hand.
 
 # Dossier {#dossier}
 
