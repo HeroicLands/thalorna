@@ -7,7 +7,6 @@ description: "The harbors of the northern selats, where the river's mouths meet 
 tags: [harbor, customs]
 data:
   culture: khelathiclt
-  demonym: Khelathi
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 0}
