@@ -96,7 +96,7 @@ He has no soldiers and no house behind him. Every Halzi'a he names can hurt him 
 2. **The clerk who was dismissed.** A clerk of his was turned out by a Halzi'a's steward for reading a roll aloud. He asks a party to find the man before the steward does.
 3. **The offered post.** A Halzi'a offers him a house and a Zabu's household in exchange for a smaller figure. He asks a party to carry his refusal in person.
 
-:::secret {title="The copy for Anlaghur"}
+:::secret
 Zinuri has sent a full copy of his reckoning to the household of [[being-anlaghur|Anlaghur]], showing which Halzi'a held back how much. He tells himself it is a duty to the throne's heir. He also hopes for the nephew's favor if the succession is decided.
 
 **Hook: the courier.** A party stops a clerk carrying a sealed roll across Anlagh-Zetun toward the nephew's household and finds it in the Overseer's own hand.
