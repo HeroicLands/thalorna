@@ -78,3 +78,6 @@ The city grew around the vent at the [[place-tzomalchalix|Sacred Foundation]], w
 
 [[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here
+
+[[scenario-runnerbetween|Between the Two Shrines]]{.show}
+: a search for a missing Trial Runner whose message is addressed to the Master of Runners

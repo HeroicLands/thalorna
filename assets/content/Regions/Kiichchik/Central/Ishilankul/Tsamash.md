@@ -60,3 +60,6 @@ The city takes its name from the rock in the middle of its market plaza, and the
 
 [[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here
+
+[[scenario-runnerbetween|Between the Two Shrines]]{.show}
+: a missing-runner search on the white road outside the city
