@@ -1060,6 +1060,15 @@ spell every word.
 
 ## 9. Marking text
 
+Mark each word or name from a setting language with its language code, even
+when it occurs alone in English prose: `[word]{lang="khel"}`. Add the code to
+a name span, for example `[Azlet'Kutu]{.name ref=affiliation-azletkutu lang="khel"}`.
+The `ref` identifies its note without making a link; an unwritten name uses
+`data-type` instead. A name span supplies first-use bold styling, so do not
+wrap the name alone in bold markers. An English name uses no setting-language
+code. Authors mark the words they use; the build does not search prose for
+missing language marks.
+
 `lang=` identifies the language and retains roman spelling in the surrounding
 font. Add `.nativefont` with an explicit `lang=` on the same construct to
 request native script. `font=` and `map=` independently override its defaults.

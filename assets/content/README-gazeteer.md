@@ -1575,14 +1575,23 @@ fraud.
    `[Full Name]{.name data-type="type/subType"}`. Use the declared type and
    subtype, or a bare type where appropriate; do not invent an unknown full
    name or classification.
-4. **The note's own proper-name subject first appears in full as plain text,**
-   without a self-link or name span. Common-noun subjects stay ordinary nouns.
-5. **Later name mentions are plain text, with natural aliases allowed.** Remove
-   repeated semantic name marks or links, while judging useful structural,
-   topic and navigation links by their role.
+4. **The note's own proper-name subject first appears in full as a name span,**
+   without a self-link. Use `ref=` with the note's address, for example
+   `[Azlet'Kutu]{.name ref=affiliation-azletkutu lang="khel"}`. Add the language
+   when it is not English. Common-noun subjects stay ordinary nouns.
+5. **Later name mentions use plain text or language marks, with natural aliases allowed.**
+   Remove repeated semantic name marks or links, while judging useful structural,
+   topic and navigation links by their role. Keep the language mark on every
+   later mention of a name from a setting language.
 6. **Preserve genuine emphasis.** A name inside longer bold or italic emphasis
    receives its own link or name span within that emphasis. Generic attribute
    labels such as **Strength** may remain bold for emphasis.
+
+Mark each word or name from a setting language with its language code, including
+later mentions: `[word]{lang="khel"}`. Add `lang` to an existing name span
+rather than nesting spans. A name span supplies its first-use bold styling;
+remove bold markers that only emphasize the name. Keep genuine emphasis on a
+larger phrase.
 
 After the first use, a short name may stand in for the full one: the calling
 name, nickname or other short form the person's culture uses, wherever it reads

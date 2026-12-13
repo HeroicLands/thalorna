@@ -49,7 +49,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-The **Khelunu Lekhau**, the **Eight Powers**, is the arcane tradition of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. It divides the arcane into eight domains, each in its teaching a region of the cosmic order over which a correctly known name has authority, and its practitioners are the **lekhau**, those who hold sacred power. The title of every high priest in the empire, Thaz'Lekhau, "Great of Sacred Power", names the greatest of them. The tradition is taught at [[place-khelunu|Khelunu]], the temple-city of Reth'Sa'ar in the scribal selat, where the deepest archive in the empire is kept.
+The [Khelunu Lekhau]{.name ref=affiliation-khelunulekha lang="khel"}, the **Eight Powers**, is the arcane tradition of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. It divides the arcane into eight domains, each in its teaching a region of the cosmic order over which a correctly known name has authority, and its practitioners are the **[lekhau]{lang="khel"}**, those who hold sacred power. The title of every high priest in the empire, [Thaz'Lekhau]{lang="khel"}, "Great of Sacred Power", names the greatest of them. The tradition is taught at [[place-khelunu|Khelunu]], the temple-city of [Reth'Sa'ar]{lang="khel"} in the scribal [selat]{lang="khel"}, where the deepest archive in the empire is kept.
 
 ## The Eight Houses
 
@@ -66,23 +66,23 @@ Each domain is held by a House, named for it with the prefix Gar-, "House of". S
 | [[affiliation-garrethzethu\|Gar-Reth'zethu]]      | [[lore-rethzethu\|Reth'zethu]]        | Speech, writing, true names, knowledge, memory, mind            |
 | [[affiliation-garqeltnu\|Gar-Qelt'nu]]            | [[lore-qeltnu\|Qelt'nu]]              | Craft, stone, flesh, shaping, animation, transformation         |
 
-Qar'kuzu and Zelgút are the frame. Khelunu Lekhau teaches that Qar'kuzu is the order that [[lore-qearetdty|Qe'aret]] imposed on the primordial darkness, and that Zelgút is what [[lore-azuathisdty|Azu'athis]] is and never stops trying to restore. The other six work inside that frame and fall into three pairs, each needing both halves: Thelqen'Uqa with Ithnetáu, the day and the night road of one circuit; Anlagh'Khelathu with Gezru'lutu, the Black Land and the Red; Reth'zethu with Qelt'nu, the name and the body, which Khelathi funerary rites already preserve separately.
+Qar'kuzu and Zelgút are the frame. [Khelunu Lekhau]{lang="khel"} teaches that Qar'kuzu is the order that [[lore-qearetdty|Qe'aret]] imposed on the primordial darkness, and that Zelgút is what [[lore-azuathisdty|Azu'athis]] is and never stops trying to restore. The other six work inside that frame and fall into three pairs, each needing both halves: Thelqen'Uqa with Ithnetáu, the day and the night road of one circuit; Anlagh'Khelathu with Gezru'lutu, the Black Land and the Red; Reth'zethu with Qelt'nu, the name and the body, which Khelathi funerary rites already preserve separately.
 
 ## How the Tradition Is Organized
 
-The Houses share one ladder: Wazu of the House, Lekhau, Khel-Gebu and Wer Khel-Gebu, with Name Struck below them all. Beneath every House lies the temple education, which is long, general and finished before ordination. A Wazu spends years on sacred texts, ritual, history, mathematics, medicine and the reading of omens, and the arcane philosophy arrives inside that schooling. A lekhau who holds one domain of a pair without the other is understood as incomplete, not specialized.
+The Houses share one ladder: [Wazu]{lang="khel"} of the House, [Lekhau]{lang="khel"}, Khel-Gebu and Wer Khel-Gebu, with Name Struck below them all. Beneath every House lies the temple education, which is long, general and finished before ordination. A [Wazu]{lang="khel"} spends years on sacred texts, ritual, history, mathematics, medicine and the reading of omens, and the arcane philosophy arrives inside that schooling. A [lekhau]{lang="khel"} who holds one domain of a pair without the other is understood as incomplete, not specialized.
 
 [[affiliation-garzelgut|Gar-Zelgút]] is a warded college of treatises on the chaos god whose members are seconded from the other Houses. Its domain is taught in full, because a ward cannot be built against what cannot be described, and to practice it is a capital matter. The temple-inquisitors and the [[affiliation-meglai|Meglai]] police the line.
 
 ## What It Teaches
 
-Khelunu Lekhau teaches that power derives from sacred words, divine names and ritual formulae, which are kept in temple libraries open only to the initiated. In its teaching the act of magic is correct address: the true name, in the exact form, spoken or set down. Three consequences mark a Khelathi working.
+[Khelunu Lekhau]{lang="khel"} teaches that power derives from sacred words, divine names and ritual formulae, which are kept in temple libraries open only to the initiated. In its teaching the act of magic is correct address: the true name, in the exact form, spoken or set down. Three consequences mark a Khelathi working.
 
 - It is installed rather than cast. The characteristic working is inscribed and stands: seals, curses, wards, and the bound dead set to wake when a chamber is broken.
 - It is transferable through labor. A correct inscription works for whoever set it correctly.
 - Error does not fail but executes. A working wrong in its form does what was actually written.
 
-Because correctness is doctrine, innovation in form is dangerous and perfecting the established form is the whole of the discipline. The tradition's mystical abilities are the Lekhau skills, one for each House.
+Because correctness is doctrine, innovation in form is dangerous and perfecting the established form is the whole of the discipline. The tradition's mystical abilities are the [Lekhau]{lang="khel"} skills, one for each House.
 
 ## The Present {#present}
 

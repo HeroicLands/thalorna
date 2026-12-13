@@ -82,9 +82,12 @@ guards to run.
 Follow [Mark every name](assets/content/README-gazeteer.md#mark-every-name):
 introduce a proper name in full with a wikilink to its surviving indexed note,
 or `[Full Name]{.name data-type="type/subType"}` where no note exists. Use a
-typed name instead of creating an empty placeholder note. The note's own
-subject is plain text; later mentions may use plain natural short forms. Bold is
-emphasis and never identifies a name for tooling.
+typed name instead of creating an empty placeholder note. Mark the note's own
+proper name with a `.name` span instead of a self-link, and use `ref=` to tie
+the span to its note; later mentions may use plain natural short forms. Give a
+name or word in a setting language its language code, for example
+`[word]{lang="khel"}` or `[Azlet'Kutu]{.name ref=affiliation-azletkutu lang="khel"}`.
+Bold is emphasis and never identifies a name for tooling.
 
 A named person defaults to `being/npc` unless the owner explicitly designates
 them as playable; `being/character` requires that designation. Prominence,
