@@ -107,14 +107,16 @@ sohl: {system: {commonSkills: [khelathlng]}}
 
 ## Character
 
-The seat is Gezazabu, where the Halzi'a keeps court and the selat's chief temple of [[affiliation-thubai|Thuba'i]] stands. Thuba'i is the god of abundance and plenty, and a port that lives by the catch and the carrying trade keeps his festivals with a will.
+The seat is Gezazabu, where the Halzi'a [[being-gezedafubale|Gezedafu Balene'Reku]] keeps court and the selat's chief temple of [[affiliation-thubai|Thuba'i]] stands. Thuba'i is the god of abundance and plenty, and a port that lives by the catch and the carrying trade keeps his festivals with a will.
 
 ## Current Situation {#present}
 
 Gezazabu is the western delta port and the start of the trade road to Bethua, and the low flood has made that road the selat's business. The Bethuan aqueduct grain is the shore's one reliable surplus, and a trickle of it already comes east in the ordinary way of trade, paying the Halzi'a's toll before it reaches the delta's markets. The large sale waits on the Metrissa's choice, and if she sells, the toll at Gezazabu is the price of the road. He sets the toll himself and has not raised it, which makes him a friend of the Trade-Houses and of the delta's merchants alike. The salt-fish of his own coast keeps his people fed, and his curing-houses sell to the capital at the price the capital offers. The envoys who come from Okharis along the same road lodge at the temple of Thuba'i.
 
-:::secret {title="The steward's reports"}
+:::secret
 The Halzi'a's steward reports each envoy to him and to no one else.
+
+**The Okharis lodgers.** The party can seek the steward's reports to [[being-gezedafubale|Gezedafu Balene'Reku]] about the envoys from Okharis.
 :::
 
 ## Commerce and Currency {#commerce}
@@ -124,6 +126,10 @@ Gezazabu uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The local chapter 
 ## History {#history}
 
 Gezazabu is one of the fourteen selatu the victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts among the standards taken up after the Tha'Ulgau destroyed the last army of Galezkara ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]). The seat's history is [[place-gezazabu#history|Gezazabu's]].
+
+## Hooks {#hooks}
+
+- **The road toll.** The party can escort Bethuan grain along the road to Gezazabu and deal with the toll set by [[being-gezedafubale|Gezedafu Balene'Reku]].
 
 ## See Also {#see-also}
 
