@@ -10,7 +10,7 @@ data: {lore: [], parents: [byzariargn], population: {actual: null}, packFolder: 
 
 ## Overview {#overview}
 
-The **Cartographic Archive** holds every map a master of [[affiliation-crtgrphrsgldbyzrnlg|the Cartographers' Guild of the Bizarian League]] has sealed since the guild's charter was granted. It is the guild's true treasure and its greatest weakness, because whoever can copy from it holds the geographic intelligence of the [[affiliation-byzarianlg|Bizarian League]]: the city plans, the sea charts, the trade-route surveys, the fortification plans and the frontier reconnaissance that no general in the League marches without.
+The [Cartographic Archive]{.name ref=place-crtgrphcarch lang=en} holds every map a master of [[affiliation-crtgrphrsgldbyzrnlg|the Cartographers' Guild of the Bizarian League]] has sealed since the guild's charter was granted. It is the guild's true treasure and its greatest weakness, because whoever can copy from it holds the geographic intelligence of the [[affiliation-byzarianlg|Bizarian League]]: the city plans, the sea charts, the trade-route surveys, the fortification plans and the frontier reconnaissance that no general in the League marches without.
 
 ## Who Holds It {#who-holds-it}
 

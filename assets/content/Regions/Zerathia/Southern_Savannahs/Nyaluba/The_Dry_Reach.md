@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-**The Dry Reach** is a reach of channel in the country of the [[affiliation-kolembozi|Kolembozi]], some days from [[place-hetolubemo|Heto Lubemo]]. The channel bed is cracked to the papyrus, a dry landing stands below it, and a dry pool lies at the foot of the landing. Above them a reach holds water in a new backwater.
+[The Dry Reach]{.name ref=place-dryreach lang=en} is a reach of channel in the country of the [[affiliation-kolembozi|Kolembozi]], some days from [[place-hetolubemo|Heto Lubemo]]. The channel bed is cracked to the papyrus, a dry landing stands below it, and a dry pool lies at the foot of the landing. Above them a reach holds water in a new backwater.
 
 The households of the dry landing fish, ferry and water their stock from the channel. The [[being-dryreachelder|Reach-Elder of the Dry Landing]] says the channel was diverted by hand.
 
