@@ -28,6 +28,14 @@ The selat is islands and channels, and the temples own much of the dry ground. T
 
 The few people of Selat-Leteru live on the shrine-islands and by the pilgrims who visit them. The villages hire out boats and rooms, sell offerings, and work the temple estates that feed the pilgrims. A failing flood sends more pilgrims, since the marsh-temples of Uzn'era promise renewal. The estate-towns of the selat store the offerings of grain in the temple granaries, and the pilgrims are fed from them, so the villagers eat more than they usually do. The islands are crowded, and the villagers count it a poor trade for their quiet.
 
+[[being-igurethelqet|Igu Reth'El'Qetu]], the Halzi'a, wants the pilgrims to keep coming to the marsh-temples, since their boat-fares and offerings are the selat's living.
+
+:::secret
+Igu keeps the offered grain: the pilgrims eat less than the temple granaries receive. He has no army and no ambition, and hopes the throne does not notice the surplus.
+
+A party tracing the offerings can compare what the granaries receive with what the pilgrims eat, then decide whether to bring the surplus to the throne's attention or protect [[being-igurethelqet|Igu Reth'El'Qetu]]'s secret.
+:::
+
 ## Settlements {#settlements}
 
 [[place-yathleteru|Yath-Leteru]] (~4,000)
@@ -38,6 +46,10 @@ The few people of Selat-Leteru live on the shrine-islands and by the pilgrims wh
 
 The villages and estate-towns
 : the villages that hire out boats and rooms to the pilgrims and the estate-towns whose granaries feed them, from a few hundred to a few thousand people each.
+
+## Hooks {#hooks}
+
+- **The crowded crossing.** [[being-igurethelqet|Igu Reth'El'Qetu]] wants pilgrims to keep coming; a party can help them travel through the crowded channels to the marsh-temples.
 
 ## See Also {#see-also}
 

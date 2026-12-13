@@ -31,6 +31,14 @@ Outward from the port go grain, papyrus, linen, gold and the empire's artisan wo
 
 The channel villages round the great port of Gar-Anlaghet live on fishing and ferrying, and a low river shifts the fish. The catch comes in later and from farther out, and the grain barges that normally come downriver are fewer, so the foreign ships that bring bread-grain to the quays set the price. Megit-Gar supplies the port with fish and crews and handles the coasting trade the great harbor does not, and it is busy in a year when everyone wants a cheaper way to move cargo. The port itself is crowded with factors who are there to sell wheat.
 
+[[being-zabegezu2|Zabegezu]] is the Halzi'a of Gar-Anlaghet. His seal-ring is missing, and his head housekeeper, [[being-mertlnlghkhl|Mertelu Anlagh'Khelesu]], is looking for it before he learns it is gone.
+
+:::secret
+A lamp-boy in Zabegezu's household works for a Taruzelian factor. He took the ring to an engraver in the foreign quarter to copy its seal; the engraver has not finished, and the ring remains outside the house. The factor intends to use the copy to seal a letter of credit in the Halzi'a's name before the Bethuan grain is sold.
+
+A party looking for the ring for [[being-mertlnlghkhl|Mertelu Anlagh'Khelesu]] can follow it to the engraver and decide what to do about the copy and the factor's intended letter.
+:::
+
 ## Settlements {#settlements}
 
 Gar-Anlaghet (~120,000)
@@ -41,6 +49,10 @@ Gar-Anlaghet (~120,000)
 
 The channel villages
 : a scatter of small fishing and ferry communities of a few hundred people each thread the marsh-channels around the port, among them [[place-chauthamegit|Chautha-Megit]], [[place-garirezu|Gar-Irezu]], [Zma-Belgen]{.name ref="#zma-belgen"} and [[place-gadjuzechi|Gadju-Zechi]], living by their boats, their nets and the custom of the great city.
+
+## Hooks {#hooks}
+
+- **The Halzi'a's missing signet.** [[being-mertlnlghkhl|Mertelu Anlagh'Khelesu]] asks a party to recover the Halzi'a's seal-ring and name whoever took it.
 
 ## See Also {#see-also}
 
