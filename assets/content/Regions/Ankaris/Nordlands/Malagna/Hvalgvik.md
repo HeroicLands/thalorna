@@ -50,6 +50,12 @@ The hidden coastal temple required by [[lore-njordurritlbinding|the Ritual of Bi
 
 ## See Also {#see-also}
 
+[[scenario-groascmpgn|Tvarninda's Campaign]]
+: a scenario set in this location
+
+[[scenario-horncustody|The Horn and the Winter Roofs]]
+: a scenario set in this location
+
 [[affiliation-kingdomlgn|Kingdom of Malagna]]
 : the kingdom this coast serves
 

@@ -35,6 +35,12 @@ Málstead is a town of suitors. Farmers from the western farms wait in the marke
 
 ## See Also {#see-also}
 
+[[scenario-groascmpgn|Tvarninda's Campaign]]
+: a scenario set in this location
+
+[[scenario-crownhowe|Leave to Carry the Crown]]
+: a scenario set in this location
+
 [[affiliation-kingdomlgn|Kingdom of Malagna]]
 : the kingdom this market serves
 

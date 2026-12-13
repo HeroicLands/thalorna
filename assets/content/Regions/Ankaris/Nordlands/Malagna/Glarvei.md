@@ -42,6 +42,12 @@ Glarvei is held by its hersvald for the king, and its men muster under him. [[be
 
 ## See Also {#see-also}
 
+[[scenario-groascmpgn|Tvarninda's Campaign]]
+: a scenario set in this location
+
+[[scenario-horncustody|The Horn and the Winter Roofs]]
+: a scenario set in this location
+
 [[place-malagna|Malagna]]
 : the land the holding belongs to
 

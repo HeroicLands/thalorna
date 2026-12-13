@@ -39,6 +39,9 @@ Gnarthborg's wharves are busy with western trade. Élavendrian and Eilwìthan tr
 
 ## See Also {#see-also}
 
+[[scenario-groascmpgn|Tvarninda's Campaign]]
+: a scenario set in this location
+
 [[affiliation-kingdomlgn|Kingdom of Malagna]]
 : its seat and the king's hall
 
