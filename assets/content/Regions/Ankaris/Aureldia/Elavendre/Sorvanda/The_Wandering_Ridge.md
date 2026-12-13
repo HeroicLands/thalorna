@@ -16,7 +16,7 @@ data:
 
 ## Overview {#overview}
 
-**The Wandering Ridge** is a long, high ridge of [[place-drenavrspn|the Drenavar Spine]], grassed on its flanks and bare rock along its crest, that divides two of the range's high valleys. It is alive. Its saddle is not where it was the season before; its springs run and stop; its gullies open and close; scree moves uphill on it in the night. When it lies right, a crossing of its saddle is the shortest way between the two valleys by two days, and when it does not, the crossing ends at a drop that was not there. It is an [[lore-aralwen|Araelwen]] whose door lets in the fae as living ground, and it is sacred ground of the [[lore-aelendnppl|Áelendan]].
+[The Wandering Ridge]{.name ref=place-wndrngrdg lang=en} is a long, high ridge of [[place-drenavrspn|the Drenavar Spine]], grassed on its flanks and bare rock along its crest, that divides two of the range's high valleys. It is alive. Its saddle is not where it was the season before; its springs run and stop; its gullies open and close; scree moves uphill on it in the night. When it lies right, a crossing of its saddle is the shortest way between the two valleys by two days, and when it does not, the crossing ends at a drop that was not there. It is an [[lore-aralwen|Araelwen]] whose door lets in the fae as living ground, and it is sacred ground of the [[lore-aelendnppl|Áelendan]].
 
 It is the plainest case on the Spine of what travelers say of the whole range: that paths which were obvious one day have shifted or vanished by the next. People go to it to cross it, and the [[affiliation-ordoarcanis|Thordimalon]] goes to it to measure it twice and compare.
 
@@ -55,7 +55,7 @@ An Order survey under hired guards has set a line of marker cairns along the cre
 
 **The gully.** A raw, new cleft below the end of the cairn line, its sides fresh earth and torn roots, with the last cairn lying at its foot.
 
-:::secret {title="The truth of the Wandering Ridge"}
+:::secret
 The ridge does not move under a song. While a crossing party sings the ridge's song without a break, the ground under them keeps still, and it moves again when the song stops. The Áelendan who cross it know only that the song brings them over safely.
 
 It closes over what is left on it. A thing set down and walked away from, a cairn, a tent, a sleeping man, is under the turf by the next season. The missing guard lay down to sleep on the saddle two nights after the cairns were set, and the ground closed on him in the night. He is alive, held in a hollow under the saddle that is still open, and a party on the saddle at night hears him. He has a day or two of air.

@@ -16,7 +16,7 @@ data:
 
 ## Overview {#overview}
 
-**The Felled Stand** is a ring of birch stumps at the margin of [[place-silvrfrsts|the Silver Forests]] nearest [[place-eshalshldg|Ésalosa Lodge]]. The stumps are broad, cut flat and gray, with no shoot on any of them in all the years since the axes. The ring is kept clear: nothing is allowed to grow among them, and nobody sits on them. It is what is left of the stand cut in the winter of [[lore-blacksnow|the Black Snow]], and it is the reason no standing silver birch is felled in Áelendan country by anyone, for any reason.
+[The Felled Stand]{.name ref=place-fldstnd lang=en} is a ring of birch stumps at the margin of [[place-silvrfrsts|the Silver Forests]] nearest [[place-eshalshldg|Ésalosa Lodge]]. The stumps are broad, cut flat and gray, with no shoot on any of them in all the years since the axes. The ring is kept clear: nothing is allowed to grow among them, and nobody sits on them. It is what is left of the stand cut in the winter of [[lore-blacksnow|the Black Snow]], and it is the reason no standing silver birch is felled in Áelendan country by anyone, for any reason.
 
 It is sacred ground of the [[lore-aelendnppl|Áelendan]], and a place they bring their own to see and nobody else.
 
@@ -58,7 +58,7 @@ The Order is interested in the stumps. A fellow of the University has written to
 
 **The margin trees.** Living birch stand close round the ring on three sides, their bark silver. The fourth side opens toward Talve, and the trees there stop.
 
-:::secret {title="What the Wardens read at the Stand"}
+:::secret
 The fog at Talve lies on the stumps in proportion to how thin the hollow is: the thicker it lies on the stumps, the nearer the door is to opening. The Wardens of the watch read the Stand each dawn for this and keep the rest of the world from it, because a stranger who sees fog on stumps sees only fog.
 
 The cut birch is a test. Someone wants to learn what the Wardens do when the law is broken, and how far from the hollow their watch goes to do it. The cutter is not in the lowlands. He is an Áelendan, and he is looking for a gap in the watch.

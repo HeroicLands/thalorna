@@ -16,7 +16,7 @@ data:
 
 ## Overview {#overview}
 
-**The Singing Tarn** is a small, deep lake held in a corrie at the head of a high meadow on [[place-drenavrspn|the Drenavar Spine]], a _dulna_ in the Áelendan word, with a bare islet of gray stone at its center. The water is black and very clear. On still evenings, between the last sun on the peaks and full dark, voices sing from it. They sing in no tongue anyone knows, they are beautiful, and a listener who answers them, by singing back or by calling across the water, walks into the tarn and does not come out. It is an [[lore-aralwen|Araelwen]] whose door lets in the sylphs and sirens of the pool, and it is sacred ground of the [[lore-aelendnppl|Áelendan]].
+[The Singing Tarn]{.name ref=place-sngngtrn lang=en} is a small, deep lake held in a corrie at the head of a high meadow on [[place-drenavrspn|the Drenavar Spine]], a [dulna]{lang="aele"} in the Áelendan word, with a bare islet of gray stone at its center. The water is black and very clear. On still evenings, between the last sun on the peaks and full dark, voices sing from it. They sing in no tongue anyone knows, they are beautiful, and a listener who answers them, by singing back or by calling across the water, walks into the tarn and does not come out. It is an [[lore-aralwen|Araelwen]] whose door lets in the sylphs and sirens of the pool, and it is sacred ground of the [[lore-aelendnppl|Áelendan]].
 
 People go to it for the song. The meadow below is the best summer grazing in that part of the range, and the herders who use it have lost children, dogs and men to the water. The [[affiliation-ordoarcanis|Thordimalon]] wants the song written down.
 
@@ -56,7 +56,7 @@ This summer the tarn took a herd boy from the meadow, who went up after a stray 
 
 **The water.** Clear for a man's height and black below. Nothing lives in it that a herder has ever caught.
 
-:::secret {title="The truth of the Singing Tarn"}
+:::secret
 The singers take only one who answers. A listener who stays silent, however long and however near, is never taken, and the wax in a guard's ears is enough to keep a man from answering. The danger is that the song is answered without meaning to: a hum, a name called to a companion, a child's voice joining in.
 
 Those who walk in are not drowned. They come up on the islet at the dark of the moon, standing in a ring, singing with the others in their own voices, and they go down again before first light. The herd boy is among them. The pale thing seen on the islet is the ring.

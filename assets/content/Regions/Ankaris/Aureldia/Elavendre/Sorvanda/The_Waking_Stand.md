@@ -16,7 +16,7 @@ data:
 
 ## Overview {#overview}
 
-**The Waking Stand** is a stand of very large trees in the deep of [[place-silvrfrsts|the Silver Forests]], beyond [[place-sourimael|Sóurimel]] and well inside the sacred country. Their bark has the forests' sheen of metal in moonlight, but they are not birch, and no woodsman has put a name to their kind. Their branches move when there is no wind. The stand is not in the same shape from one visit to the next: a gap between two trunks is closed a season later, and a tree that stood at the edge stands in the middle. It is an [[lore-aralwen|Araelwen]] whose door lets in the fae as sentient trees, and it is sacred ground of the [[lore-aelendnppl|Áelendan]].
+[The Waking Stand]{.name ref=place-wkngstnd lang=en} is a stand of very large trees in the deep of [[place-silvrfrsts|the Silver Forests]], beyond [[place-sourimael|Sóurimel]] and well inside the sacred country. Their bark has the forests' sheen of metal in moonlight, but they are not birch, and no woodsman has put a name to their kind. Their branches move when there is no wind. The stand is not in the same shape from one visit to the next: a gap between two trunks is closed a season later, and a tree that stood at the edge stands in the middle. It is an [[lore-aralwen|Araelwen]] whose door lets in the fae as sentient trees, and it is sacred ground of the [[lore-aelendnppl|Áelendan]].
 
 People go to it to see trees that wake. The [[affiliation-ordoarcanis|Thordimalon]] wants a cutting of one, and it is the one thing in the Silver Forests the Áelendan least want cut.
 
@@ -57,7 +57,7 @@ How old the stand is, and whether it grew where it stands or came there, is not 
 
 **The scar.** On the trunk nearest the clearing, a long strip of bark is gone, at the height of a man's chest, and the wood beneath has not darkened.
 
-:::secret {title="The truth of the Waking Stand"}
+:::secret
 The trees move when nobody is watching them. A tree under the eye of anyone awake does not move; a tree in the dark, or behind a sleeping camp, moves at the pace of a walking man, and its roots draw it through the ground. They do not move far, and they do not leave the stand.
 
 They remember every cut. Whoever carries wood, bark or leaf taken from the stand is followed, and the trees close round him wherever he sleeps within the Silver Forests, first in a ring, and on the second night tighter. The poacher who cut the strip of bark sold it in Lísere because he slept one night under the stand and woke inside a ring of trunks with a hand's breadth between them, and he walked out of the forest without stopping.

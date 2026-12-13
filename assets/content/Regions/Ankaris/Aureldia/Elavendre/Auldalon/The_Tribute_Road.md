@@ -18,7 +18,7 @@ data:
 
 ## Overview {#overview}
 
-**The Tribute Road** is the road the legion marched into the eastern hills of [[place-auldalon|Áuldalon]] and the road the yearly silver of [[lore-elvtribute|the Tribute of Élavendre]] went east along. It comes up out of the lowlands of [[place-leonrik|Lyenrik]], which the Empire held as an occupied march, crosses the hills on the ridges, and ends at the gate of [[place-valdun|Valdun]], where the treaty was made. A pack-train takes about ten days from the first towers of Lyenrik to the gate. Imperial milestones mark it from the east, one to each mile, and they stop at the gate. West of Valdun the Empire laid no road at all.
+[The Tribute Road]{.name ref=place-trbtrd lang=en} is the road the legion marched into the eastern hills of [[place-auldalon|Áuldalon]] and the road the yearly silver of [[lore-elvtribute|the Tribute of Élavendre]] went east along. It comes up out of the lowlands of [[place-leonrik|Lyenrik]], which the Empire held as an occupied march, crosses the hills on the ridges, and ends at the gate of [[place-valdun|Valdun]], where the treaty was made. A pack-train takes about ten days from the first towers of Lyenrik to the gate. Imperial milestones mark it from the east, one to each mile, and they stop at the gate. West of Valdun the Empire laid no road at all.
 
 People call it the Tribute Road because of what it carried, and the name has outlasted the tribute. A drover, a pack-train master and a hill levyman all say it without thinking of silver.
 

@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-**The Old Mole** is the stone breakwater that closes the south side of the harbor of [[place-calypsacity|Kalipsa]], running out from the foot of the old city into the deep water and curving north to leave the harbor mouth between its head and the northern headland. It is about four hundred paces long and wide enough on its back for two carts to pass. Its outer face takes the whole weight of the eastern sea in an autumn gale, and the harbor behind it lies still.
+[The Old Mole]{.name ref=place-oldmole lang=en} is the stone breakwater that closes the south side of the harbor of [[place-calypsacity|Kalipsa]], running out from the foot of the old city into the deep water and curving north to leave the harbor mouth between its head and the northern headland. It is about four hundred paces long and wide enough on its back for two carts to pass. Its outer face takes the whole weight of the eastern sea in an autumn gale, and the harbor behind it lies still.
 
 The stones are the thing people come to see. The lower courses are great squared blocks, each larger than a cart, laid without mortar and fitted so close that a knife blade does not go between them. Several of them are carved on their faces with lines of characters that no living scholar can read.
 

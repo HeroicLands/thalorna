@@ -18,7 +18,7 @@ data:
 
 ## Overview {#overview}
 
-**The Crown Road** runs from [[place-dunmere|Dùnmir]], at the south-eastern tip of [[place-eilissa|Lake Eilìssa]], south through the eastern oak woods of [[place-thornwold|the Thornwold]] to the north-eastern edge of [[place-hallowwood|Seirasto]]. It starts at a ford below the last foresters' lodge and passes the Grukar nest at [[place-fernbank|Fernbank]] and the relay house of [[place-wenlornestage|Wenlorne Stage]] on the way.
+[The Crown Road]{.name ref=place-crownroad lang=en} runs from [[place-dunmere|Dùnmir]], at the south-eastern tip of [[place-eilissa|Lake Eilìssa]], south through the eastern oak woods of [[place-thornwold|the Thornwold]] to the north-eastern edge of [[place-hallowwood|Seirasto]]. It starts at a ford below the last foresters' lodge and passes the Grukar nest at [[place-fernbank|Fernbank]] and the relay house of [[place-wenlornestage|Wenlorne Stage]] on the way.
 
 It is one of the Crown Roads of [[lore-jointcrown|the Joint Crown]], laid by [[lore-flkkhazar|Khazari]] masons in fitted blocks no later mason on the island can match ([[place-eilwith#the-crown-roads|the Crown Roads]]). The road is whole for most of a day's walk beyond the last Aldorathi steading, its blocks as true as when they were cut, and the oaks and beeches the [[lore-flksenali|Senali]] planted along it have grown into a roofed lane.
 
