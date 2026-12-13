@@ -132,9 +132,17 @@ Delta total: about 6,000,000.
 
 The delta is where a short flood is felt in the markets before it is felt in the fields. The marshes draw less water from the river's tail, the flax and papyrus beds come in thin, and the ports see grain from abroad priced above anything the valley has charged in living memory. The ten Halzi'a are merchants and diplomats as much as governors, and they hold the ready silver that the throne needs to buy grain from over the sea. That gives them a bargaining position, and every one of them uses it a little: the render comes late, and the Gar-Au's customs duty arrives with a clerk's note about the season.
 
-The Overseer of the Sea-Gate at Gar-Anlaghet answers to the throne for the customs at all ten selatu. He licenses the foreign factors and their warehouses, and in a year when every cargo of grain is political he decides which factors get a berth first. Taruzelian and Vilérian factors watch the ports for signs of a weak court; Bethuan Trade-Houses, with the surplus their aqueducts give them, are asked to sell, and the price is argued in the counting-houses of Gar-Anlaghet.
+[[being-gakhotigzt|Gakhoti Gul'Zetu]], the Overseer of the Sea-Gate, keeps office at [[place-garanlaghet|Gar-Anlaghet]] and answers to the throne for the customs at all ten selatu. He licenses the foreign factors and their warehouses, and in a year when every cargo of grain is political he decides which factors get a berth first. Taruzelian and Vilérian factors watch the ports for signs of a weak court; Bethuan Trade-Houses, with the surplus their aqueducts give them, are asked to sell, and the price is argued in the counting-houses of Gar-Anlaghet.
 
 The Dike-Wardens keep the channels and marsh-cuts open against a lowered river, and the Harbor-Masters keep the quays, where grain is now the cargo every ship is asked about. The merchant families have long held the selatu's weight at court. The failing flood makes them the Halzi'a who could pay the throne's bills or refuse to, and the throne learns which only when the grain ships fall due.
+
+A harbor-master reports that the weights at one quay run light against Gakhoti's standard. Gakhoti wants the stones re-weighed before the harbor-master does it.
+
+:::secret
+Gakhoti lands small lots of Bethuan grain duty-free at night, and the customs rolls enter the ships as ballast. The grain is the Gar-Au's private purchase; [[being-khelansisgth|Khelansi Sa'Gathau]] books it as the render of [[affiliation-selatyathlmt|The Selat of Yath-Lemet]]. Gakhoti asks no questions because the throne owes him a favor of this size.
+
+**Ships that rode low.** A harbor-master brings a party a customs roll in which three ships of ballast have each ridden low enough to carry grain. The roll leads toward [[being-gakhotigzt|Gakhoti Gul'Zetu]] and the Gar-Au's purchase.
+:::
 
 ## For the Worldbuilder
 
@@ -149,6 +157,10 @@ The Delta Selatu use the [[lore-aukhlthcrncy|Au'Khelathu currency]] of temple-at
 ## History {#history}
 
 The delta's recorded events are told in the histories of [[affiliation-selatchathu#history|Chathu]] and [[affiliation-selatkhelaga#history|Khelaga]]. Khelaga, [[affiliation-selatgaulegr#history|Gau-Legiru]], [[affiliation-selatgezazab#history|Gezazabu]] and [[affiliation-selatizetge#history|Izet-Ge]] are four of the fourteen selatu whose standards the victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]).
+
+## Hooks {#hooks}
+
+- **The short weight at the quay.** [[being-gakhotigzt|Gakhoti Gul'Zetu]] asks a party to re-weigh the quay's stones before the harbor-master does.
 
 ## See Also {#see-also}
 
