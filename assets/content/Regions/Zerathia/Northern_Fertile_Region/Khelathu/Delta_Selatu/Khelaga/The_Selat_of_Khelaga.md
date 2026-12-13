@@ -109,7 +109,7 @@ sohl: {system: {commonSkills: [khelathlng]}}
 
 ## Character
 
-The seat is Khelaga, where the Halzi'a keeps court and the selat's chief temple of [[affiliation-uqaa|Uqa'a]] stands. Uqa'a, the sun, is the patron here, and the selat's old shrines and customs-stations stand at the point where the river first divides. The apex forts and customs-stations date from the sea-raiders' going ([[lore-seahouse|the Closing of the Sea House]]), and the selat's western bank holds [[place-chariotfld|the Chariot Field]], where the chariot corps broke in 297 AF ([[lore-vylconquest|the Vilérian Conquest]]).
+The seat is Khelaga, where the Halzi'a [[being-akhreluzekum|Akhrelu Zeku'Maku]] keeps court and the selat's chief temple of [[affiliation-uqaa|Uqa'a]] stands. Uqa'a, the sun, is the patron here, and the selat's old shrines and customs-stations stand at the point where the river first divides. The apex forts and customs-stations date from the sea-raiders' going ([[lore-seahouse|the Closing of the Sea House]]), and the selat's western bank holds [[place-chariotfld|the Chariot Field]], where the chariot corps broke in 297 AF ([[lore-vylconquest|the Vilérian Conquest]]).
 
 ## Current Situation {#present}
 
@@ -122,6 +122,10 @@ Khelaga uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The local chapter o
 ## History {#history}
 
 The delta apex forts are the subject of [[place-khelaga#history|Khelaga's history]]. The victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] also counts the selat's standard among the fourteen taken up in 1612 ST ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]).
+
+## Hooks {#hooks}
+
+- **The low fork.** [[being-akhreluzekum|Akhrelu Zeku'Maku]] wants barges kept moving at the apex; a party can help crews lighten delayed cargoes for the low channels.
 
 ## See Also {#see-also}
 

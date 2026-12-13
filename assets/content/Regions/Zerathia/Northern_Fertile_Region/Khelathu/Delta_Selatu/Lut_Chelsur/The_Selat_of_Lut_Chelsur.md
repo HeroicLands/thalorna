@@ -109,7 +109,7 @@ Lut-Chelsur is the selat of the crocodile-god, and it lives with the difficulty 
 
 ## Character
 
-The seat is [[place-lutchelsur|Lut-Chelsur]], where the Halzi'a keeps court and the selat's chief temple of [[affiliation-chelsur|Chelsur]] stands. The cult's central difficulty is that the animal sacred to the god is also the animal that takes farmers and children along the river, and must sometimes be killed.
+The seat is [[place-lutchelsur|Lut-Chelsur]], where the Halzi'a [[being-zobagulumeku|Zobagulu Meku'Girahu]] keeps court and the selat's chief temple of [[affiliation-chelsur|Chelsur]] stands. The cult's central difficulty is that the animal sacred to the god is also the animal that takes farmers and children along the river, and must sometimes be killed.
 
 ## Current Situation {#present}
 
@@ -122,6 +122,10 @@ Lut-Chelsur uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The local chapt
 ## History {#history}
 
 **The Selat of Lut-Chelsur** is one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. The delta's recorded events are told in the histories of [[affiliation-selatchathu#history|Chathu]] and [[affiliation-selatkhelaga#history|Khelaga]].
+
+## Hooks {#hooks}
+
+- **The shrinking pools.** [[being-zobagulumeku|Zobagulu Meku'Girahu]] wants the marsh villages protected without a quarrel between temple and hunters; a party can help villagers reach the water safely.
 
 ## See Also {#see-also}
 
