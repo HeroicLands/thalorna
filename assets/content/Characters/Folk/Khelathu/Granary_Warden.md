@@ -386,13 +386,13 @@ A Halzi'a's wardens walk the wall of his granaries and keep the door bricked. In
 
 ## Background
 
-The wardens keep the domes shut when the Halzi'a wants his selat shown full in the Overseer's reckoning.
+The wardens keep the domes shut when the Halzi'a wants his [selat]{lang="khel"} shown full in the Overseer's reckoning.
 
 ## Psyche
 
 ### Personality
 
-Watchful and loyal to the selat that feeds them.
+Watchful and loyal to the [selat]{lang="khel"} that feeds them.
 
 ### Motivation
 
@@ -410,7 +410,7 @@ He opens nothing without his Halzi'a's word.
 
 ### Affiliations and Companions
 
-A warden answers to the Halzi'a of his selat.
+A warden answers to the Halzi'a of his [selat]{lang="khel"}.
 
 ## Plot Hooks
 
