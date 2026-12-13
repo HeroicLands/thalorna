@@ -3,7 +3,7 @@ shortcode: chaircand
 name: {full: "The Third Chair Candidate"}
 type: being
 subType: npc
-description: "A master arbitrator proposed for the third chair at the hearing on the lost [[affiliation-hsenorodari|Norodari]] hulls."
+description: "A master arbitrator proposed for the third chair at the hearing on the lost Norodari hulls."
 tags: []
 data:
   icon: icon-person
