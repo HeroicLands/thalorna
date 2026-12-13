@@ -111,7 +111,7 @@ Trade and garden farming drive the Delta. Its ports handle the whole of the empi
 
 ## The Selatu
 
-Ten selatu make up the delta class, each under its hereditary [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] (governor). Their ports answer for the Gar-Au's customs duty and their foreign factors to the Overseer of the Sea-Gate, whom the Gar-Au names and who keeps office at Gar-Anlaghet. Each selat has its own note; the table is the roster.
+Ten selatu make up the delta class, each under its hereditary [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] (governor). Their ports answer for the Gar-Au's customs duty and their foreign factors to the Overseer of the Sea-Gate, whom the Gar-Au names and who keeps office at Gar-Anlaghet. The table lists these selatu.
 
 | Selat                                                   | Seat                                | Patron                                                      | Population | Character                                                                                                                        |
 | ------------------------------------------------------- | ----------------------------------- | ----------------------------------------------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------- |

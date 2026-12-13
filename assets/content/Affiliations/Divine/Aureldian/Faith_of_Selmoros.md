@@ -61,7 +61,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-The Faith of Sélmoros serves [[lore-selmorosdty|Sélmoros]], whose domain, symbol and place in the pantheon are set out in his own note. In its teaching he is implacable and terrible.
+The Faith of Sélmoros serves [[lore-selmorosdty|Sélmoros]]. In its teaching he is implacable and terrible.
 
 ## Worship
 

@@ -7672,7 +7672,7 @@ FROM clusters WHERE language = 'thalorna-note-skill-nyalbnlng'
 
 ## Building words {#building-words}
 
-Nouns fall into classes marked by prefixes, and a nasal prefix before a stop is how many words come to open on _mb_, _nd_ or _nk_; this note sets the classes out. Two moves make every built word on this page. **An ending on a stem:** each ending says what the stem has become. **A head and what it stands for:** a name of rank or of a place sets the head word first and the word it stands for after it, with no ending between them, and _nu_ joins a person to a clan.
+Nouns fall into classes marked by prefixes, and a nasal prefix before a stop is how many words come to open on _mb_, _nd_ or _nk_. Two moves make every built word on this page. **An ending on a stem:** each ending says what the stem has become. **A head and what it stands for:** a name of rank or of a place sets the head word first and the word it stands for after it, with no ending between them, and _nu_ joins a person to a clan.
 
 ### Suffixes
 

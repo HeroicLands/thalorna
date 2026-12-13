@@ -53,7 +53,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-The Faith of Árdavon serves [[lore-ardavondty|Árdavon]], whose domain, symbol and place in the pantheon are set out in his own note. His is the faith of chivalry, of duty before desire, and of the strong bound by right to defend the weak; where other gods are served from love or fear, Árdavon is served from principle.
+The Faith of Árdavon serves [[lore-ardavondty|Árdavon]]. His is the faith of chivalry, of duty before desire, and of the strong bound by right to defend the weak; where other gods are served from love or fear, Árdavon is served from principle.
 
 ## Worship
 

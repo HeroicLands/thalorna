@@ -130,7 +130,7 @@ The [[affiliation-ordoarcanis|Thordimalon]] maintains chapters across most Aurel
 
 ## Current Situation {#present}
 
-Each land has quarrels of its own that shape its season, and a danger that is not a quarrel between crowns and that no election settles. Three more quarrels cross the lands. Each land's own note tells its troubles in full.
+Each land has quarrels of its own that shape its season, and a danger that is not a quarrel between crowns and that no election settles. Three more quarrels cross the lands.
 
 - **[[place-tarvenirgn#present|Tarvénia]].** The High King, [[being-ularrekgarr|Ularrek Garrundeta]], is old and holds his court at [[place-lezkora|Lezkora]] as the guest of [[being-alzemozold|Alzemo Zolduregi]] of Asturath, while [[being-zenotholtr|Zenoth Oltris]] of Lyenrik means to stand at the next election. On the Galvaren coast a herring boat whose crew was called in as drowned has come home to [[place-durvolka|Durvolka]] through the fog with four of its six aboard, and three drowned men wait in the teller's cellar because the passage grave at the top of the Lantern Stair has lost its spider and its door is not kept ([[affiliation-drownedroad|The Drowned Road]]).
 - **[[place-provenzrgn#present|Provénzia]].** [[being-kralenldrvn|Kralen Lédravren]] reigns over a Council of Peers that cannot find a majority, and a Princess of [[place-gwefavel|Gefavel]] means to win back the standing her line lost. In the north the [[place-bldfldyharvalen|Blood-field of Yarvalen]] is withering the country around it faster every year, and the families of the farms nearest it are walking to [[place-batarencity|Bataren]] with nothing to sell.

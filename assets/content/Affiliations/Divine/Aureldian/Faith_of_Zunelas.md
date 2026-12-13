@@ -63,7 +63,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-The Faith of Zunelas serves [[lore-zunelasdty|Zunelas]], whose name, domain, symbol, ancestry as the God of Dreams and place in the pantheon are set out in her own note. Its teaching holds that she brings divine inspiration and omens to mortals through their dreams and is patron to seers, oracles, healers of the mind, and all who seek truth in the world beyond waking.
+The Faith of Zunelas serves [[lore-zunelasdty|Zunelas]] and identifies her with [[lore-goddreams|the God of Dreams]]. Its teaching holds that she brings divine inspiration and omens to mortals through their dreams and is patron to seers, oracles, healers of the mind, and all who seek truth in the world beyond waking.
 
 ## Worship
 

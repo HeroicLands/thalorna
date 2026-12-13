@@ -6156,7 +6156,7 @@ The question words share the opening _se-_ of _mavu_, what: _mavitu_ is where, t
 
 ## Making names {#making-names}
 
-**A trade name** is not a birth name. A trader carries the name of his own people at home and a Valtari name on the docks, and this note describes how the two are kept apart. The trade name is a word of the quay with a name ending: _Ushador_ is coin with the man's ending, _Ushadela_ the same word with the woman's, and _Bazunan_, sail with the ending for anyone, is carried by men and women alike. The word is chosen for the trade or for the luck it promises, so a sailmaker is often a _Bazunor_ and a moneychanger an _Ushador_. A word that closes on a consonant takes the ending after it: _pashin_, price, gives _Pashinela_.
+**A trade name** is not a birth name. A trader carries the name of his own people at home and a Valtari name on the docks. The trade name is a word of the quay with a name ending: _Ushador_ is coin with the man's ending, _Ushadela_ the same word with the woman's, and _Bazunan_, sail with the ending for anyone, is carried by men and women alike. The word is chosen for the trade or for the luck it promises, so a sailmaker is often a _Bazunor_ and a moneychanger an _Ushador_. A word that closes on a consonant takes the ending after it: _pashin_, price, gives _Pashinela_.
 
 **An epithet** sets a second pair of words after the trade name, naming the work: _Ushador bazunu-kerisu_ is Ushador the sail-hand, and _Kusadela ula-dorasu_ is Kusadela the fish-dealer.
 

@@ -183,7 +183,7 @@ Each of the Ten has its own specialist branch within the single Itsani priesthoo
 ### Heterodoxy
 
 The tradition's gravest heresy came out of its own household, and its orthodox contemplative
-wing sits uncomfortably close to the same argument. Each is documented in its own note.
+wing sits uncomfortably close to the same argument.
 
 [[affiliation-pikultzumaq|Pik'ul Ts'umaq]], the Owl of the Serpent
 : a fallen celestial agent of [[affiliation-tzuqilixbal|Ts'uqil Ish'bal]], once the guardian of Ch'al Ts'umaq's threshold, who concluded that the underworld is a trap rather than a passage and began opening the boundary it was set to keep shut.

@@ -99,7 +99,7 @@ Grain is the foundation: wheat, barley and millet, grown on flood-silt and on la
 
 ## The Selatu
 
-Eighteen selatu make up the upper-river class, each under its hereditary [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] (governor). After each harvest their grain-render is reckoned by the Overseer of the Granaries, whom the Gar-Au names and who keeps office at Anlagh-Zetun, so that the throne knows what each selat owes. Each selat has its own note; the table is the roster.
+Eighteen selatu make up the upper-river class, each under its hereditary [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] (governor). After each harvest their grain-render is reckoned by the Overseer of the Granaries, whom the Gar-Au names and who keeps office at Anlagh-Zetun, so that the throne knows what each selat owes. The table lists these selatu.
 
 | Selat                                                     | Seat                                | Patron                                                        | Population | Character                                                                                                                                   |
 | --------------------------------------------------------- | ----------------------------------- | ------------------------------------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------- |

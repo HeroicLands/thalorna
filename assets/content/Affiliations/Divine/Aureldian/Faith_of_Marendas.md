@@ -57,7 +57,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-The Faith of Marendas serves [[lore-marendasdty|Marendas]], whose domain, symbol and place in the pantheon are set out in her own note.
+The Faith of Marendas serves [[lore-marendasdty|Marendas]].
 
 ## Worship
 

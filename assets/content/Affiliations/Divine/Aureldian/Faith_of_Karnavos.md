@@ -55,7 +55,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-The Faith of Karnavos serves [[lore-karnavosdty|Karnavos]], whose domain, symbol and place in the pantheon are set out in his own note.
+The Faith of Karnavos serves [[lore-karnavosdty|Karnavos]].
 
 ## Worship
 

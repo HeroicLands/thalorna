@@ -63,7 +63,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-The Faith of Ólvenia serves [[lore-olveniadty|Ólvenia]], whose domain, symbol and place in the pantheon are set out in her own note.
+The Faith of Ólvenia serves [[lore-olveniadty|Ólvenia]].
 
 ## Worship
 

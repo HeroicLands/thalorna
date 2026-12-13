@@ -10,7 +10,7 @@ data: {culture: dunhariclt, packFolder: dunhara}
 
 The [[place-dunharargn|Dunhara]] remembers in verse. The tribal poets keep genealogy, legal precedent and the terms of every treaty in recitation, and the court poets of [[place-shebarakhend|Shebarakhend]] keep the Kingdom's own account in the courtly tongue, and the two often tell the same event two ways. **The History of Dunhara** follows the dated events of both halves of the land, the settled [[affiliation-kngdmmrdd|Kingdom of Amradad]] and the [[affiliation-dunhartrbs|Dunhara Tribes]] of the open desert, from the founding of the Kingdom to 640 AF, and closes each part on what it left for a party to meet.
 
-Every year below is a year of [[lore-commoncal|the Vilérian Calendar]]. Where an event belongs to a neighbor or to the world, it is named and linked, and its own note tells it.
+Every year below is a year of [[lore-commoncal|the Vilérian Calendar]]. Events shared with neighboring lands or the wider world also shape this history.
 
 ## The Circuits
 

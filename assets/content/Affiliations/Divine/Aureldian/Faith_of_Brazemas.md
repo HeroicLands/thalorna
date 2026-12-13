@@ -67,7 +67,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-The Faith of Brazemas serves [[lore-brazemasdty|Brazemas]], whose domain, symbol and place in the pantheon are set out in his own note. Its followers believe he commands the skies, both nurturing the land with rain and unleashing destructive tempests.
+The Faith of Brazemas serves [[lore-brazemasdty|Brazemas]]. Its followers believe he commands the skies, both nurturing the land with rain and unleashing destructive tempests.
 
 ## Worship
 

@@ -16,7 +16,7 @@ data:
       holds: "The lineages, ranks and followers of the storm cults of the tribes."
     - name: "Ground, water and settlement"
       holds: "The acts a settled place is named for: walling, threshing, pressing, sowing, drawing."
-    - {name: Sayings, holds: "Words met in the proverbs and blessings the language note gives."}
+    - {name: Sayings, holds: "Words met in the language's proverbs and blessings."}
     - name: "The poets"
       holds: "The forms the poets, the women and the readers give their words in."
     - name: "The Warrior's Circle"
@@ -7364,7 +7364,7 @@ FROM clusters WHERE language = 'thalorna-note-skill-dunharlng'
 
 ## Building words {#building-words}
 
-One move makes every built word on this page: **an ending on a stem.** The stem is bound, and each ending says what part the stem's act or thing plays. The clan endings _-an_, _-i_ and _-id_ are the ones the language note gives for tribal names; the others make offices, callings and places.
+One move makes every built word on this page: **an ending on a stem.** The stem is bound, and each ending says what part the stem's act or thing plays. The clan endings _-an_, _-i_ and _-id_ form tribal names; the others make offices, callings and places.
 
 ### Suffixes
 
@@ -7423,7 +7423,7 @@ ORDER BY position
 
 ## Making names {#making-names}
 
-**A Dunhari person** carries a given name and a clan name, the given name first: [[being-trvshshrdr|Torvash Shiradar]] is Torvash of the [Shiradar]{.name data-type="affiliation/lineage"}. The clan name carries the endings the language note gives, _-an_ for primary descent, _-i_ for a sub-clan and _-id_ for the descendants of a founder. Most given and clan names are older than the stems on this page, and the register shows `—` for them.
+**A Dunhari person** carries a given name and a clan name, the given name first: [[being-trvshshrdr|Torvash Shiradar]] is Torvash of the [Shiradar]{.name data-type="affiliation/lineage"}. The clan name carries _-an_ for primary descent, _-i_ for a sub-clan and _-id_ for the descendants of a founder. Most given and clan names are older than the stems on this page, and the register shows `—` for them.
 
 **A place** is a stem with an ending that marks its kind of ground, named for the work its first settlers did there: [[place-ghavulavad|Ghavulavad]], the oasis where the tribes draw water at the great well, [[place-qarvelakhend|Qarvelakhend]], the walled city, [[place-kherzulakhem|Kherzulakhem]], the hunters' camp, and [[place-twrlghtnmrkd|Tower of the Lightning-Marked]] (Qeshvadez), the lightning tower.
 

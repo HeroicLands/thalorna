@@ -107,7 +107,7 @@ The largest economic fact across all of them is the garrison. Feeding, arming an
 
 ## The Selatu
 
-Ten selatu make up the border class, each under its hereditary [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] in the capacity of military governor. When a raid or a war runs past one march, the Commander of the Marches, a Halzi'a the Gar-Au names from among the ten and who keeps his court at [[place-balqu|Balku]], calls their garrisons together. Each selat has its own note; the table is the roster.
+Ten selatu make up the border class, each under its hereditary [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] in the capacity of military governor. When a raid or a war runs past one march, the Commander of the Marches, a Halzi'a the Gar-Au names from among the ten and who keeps his court at [[place-balqu|Balku]], calls their garrisons together. The table lists these selatu.
 
 | Selat                                                     | Seat                            | Patron                                                    | Population | Character                                                                                       |
 | --------------------------------------------------------- | ------------------------------- | --------------------------------------------------------- | ---------- | ----------------------------------------------------------------------------------------------- |

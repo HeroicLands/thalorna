@@ -142,7 +142,7 @@ The houses' villages stand in three countries, which the [[place-kelwanukrgn|Kel
 - **The [[place-yumisrgn|Outer Beaches]]**, the southern coast, hold [[place-malkisis|Malkisis]], the Orca House's whaling village, and [[place-lamekis|Lamekis]], the Bear House's, at the mouth of the South River.
 - **The [[place-yatsalargn|Outer Islands]]** hold [[place-gwemlasis|Gwemlasis]], the Thunderbird House's village, where the war canoes are built.
 
-The faith of the houses, the [[lore-nakpulalas|Meeting]], has its own page.
+The faith of the houses is the [[lore-nakpulalas|Meeting]].
 
 ## Trade
 

@@ -10,7 +10,7 @@ data: {culture: vedyariclt, packFolder: vedyara}
 
 [[place-vedyarargn|Vedyara]] has never had one ruler, and its history is the history of how it managed without one. Temple-republics that claim to be older than any count of years, kingdoms that rose along the rivers and were dissolved or absorbed, a law of trade sworn in the worst years it ever had: each age left a form of government that is still running somewhere on the subcontinent. [The History of Vedyara]{.name ref=lore-hstryvedyara lang=en} follows the eight eras the Vedyari themselves name, from the age before anyone counted to 640 AF, and closes each era on what it left for a party to meet.
 
-Every year below is given in [[lore-commoncal|the Vilérian Calendar]], with the year of [[lore-mdstncnt|the Madustan Count]] beside it where an era of the count begins or ends. The count starts in 480 BF, and every Vedyari court numbers its years from that reign ([[lore-stndrdmdstn|The Standardization at Madustan]]). Each era has its own note, and the events in it have theirs.
+Every year below is given in [[lore-commoncal|the Vilérian Calendar]], with the year of [[lore-mdstncnt|the Madustan Count]] beside it where an era of the count begins or ends. The count starts in 480 BF, and every Vedyari court numbers its years from that reign ([[lore-stndrdmdstn|The Standardization at Madustan]]).
 
 ## The Unnumbered Age, before about 780 BF
 

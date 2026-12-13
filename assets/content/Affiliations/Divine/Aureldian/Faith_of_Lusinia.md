@@ -63,7 +63,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-The Faith of Lusinia serves [[lore-lusiniadty|Lusinia]], whose domain, symbol and place in the pantheon are set out in her own note.
+The Faith of Lusinia serves [[lore-lusiniadty|Lusinia]].
 
 ## Worship
 

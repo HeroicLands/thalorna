@@ -31,7 +31,7 @@ Midstream in the great river, between the living city on the east bank and the n
 
 ## The Great Temple of Uqa'a
 
-The [[place-greattempluqaa|Great Temple of Uqa'a]] is the oldest and grandest sanctuary in the empire and the seat of its official doctrine. Its Thaz'Lekhau is, after the Gar-Au, the most powerful figure in the realm, and the symbiosis of temple and throne is also their rivalry: the priests validate the Gar-Au's divinity, and the Gar-Au endows the temple's wealth, but each knows the other can be its undoing. The long quiet duel between them is the deepest current of Khelathi politics. The temple note describes the courts, the sanctuary, the estates and the Sun's Road through the forecourts.
+The [[place-greattempluqaa|Great Temple of Uqa'a]] is the oldest and grandest sanctuary in the empire and the seat of its official doctrine. Its Thaz'Lekhau is, after the Gar-Au, the most powerful figure in the realm, and the symbiosis of temple and throne is also their rivalry: the priests validate the Gar-Au's divinity, and the Gar-Au endows the temple's wealth, but each knows the other can be its undoing. The long quiet duel between them is the deepest current of Khelathi politics. The temple has courts, a sanctuary and estates, and the Sun's Road passes through its forecourts.
 
 ## The Palace of the Gar-Au
 
@@ -39,7 +39,7 @@ Across the island from the temple stands the palace—not one building but a wal
 
 ## The Measure
 
-At the island's upstream point, where the river first strikes the sacred ground, stands [[place-themeasure|The Measure]], the great igelu-gauge of the capital. The priests of [[affiliation-uqaa|Uqa'a]] read it daily through the inundation and proclaim the crest to the city and the empire as the most important number of the year. The Measure's own note describes the stair, the reading and the Failing Floods.
+At the island's upstream point, where the river first strikes the sacred ground, stands [[place-themeasure|The Measure]], the great igelu-gauge of the capital. The priests of [[affiliation-uqaa|Uqa'a]] read it daily through the inundation and proclaim the crest to the city and the empire as the most important number of the year. A stone stair descends through the gauge to the river; a Gar-Au once falsified its reading during [[lore-failfloods|the Failing Floods]].
 
 ## Walls, Gates, and Causeways
 

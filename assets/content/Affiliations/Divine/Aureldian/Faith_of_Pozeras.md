@@ -63,7 +63,7 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-The Faith of Pozeras serves [[lore-pozerasdty|Pozeras]], whose name, domain, symbol and place in the pantheon are set out in his own note.
+The Faith of Pozeras serves [[lore-pozerasdty|Pozeras]].
 
 ## Worship
 

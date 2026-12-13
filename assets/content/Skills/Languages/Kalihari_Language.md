@@ -7040,7 +7040,7 @@ ORDER BY position
 
 ### Water, stone and growing things
 
-Lineage names are compounds of these stems, and so are the ports of Ilovanu and [[place-nalurithan|Nalurithan]]. Most lineage names in the language note are older than this page and are not taken apart here; the compounds below are the ones whose parts the setting states.
+Lineage names are compounds of these stems, and so are the ports of Ilovanu and [[place-nalurithan|Nalurithan]]. The compounds below have attested parts.
 
 ```sql
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss", built_text AS "Built from", coalesce(array_to_string(list_transform(attested, a -> '[[' || a || '|]]'), ', '), '—') AS "Attested"
@@ -7060,11 +7060,11 @@ ORDER BY position
 
 ## Making names {#making-names}
 
-**A Kaliharan person** carries a given name and a lineage name, the given name first. A given name is often a stem with _-nei_, the one who does a thing: [[being-tvnrthr|Thavonei Reithuri]] is _thavo-_ with _-nei_, one who walks beside, a fitting name for a caravan guard. A lineage name is a compound of two stems of the island's ground and weather: _Reithuri_ is _rei-_ old and _thuri-_ wind. A given name of four syllables or more also has the short household name the language note describes, which is said and never written.
+**A Kaliharan person** carries a given name and a lineage name, the given name first. A given name is often a stem with _-nei_, the one who does a thing: [[being-tvnrthr|Thavonei Reithuri]] is _thavo-_ with _-nei_, one who walks beside, a fitting name for a caravan guard. A lineage name is a compound of two stems of the island's ground and weather: _Reithuri_ is _rei-_ old and _thuri-_ wind. A given name of four syllables or more also has a short household name, which is said and never written.
 
 **A port** is a compound naming what the place is to the island: [[place-ilovanu|Ilovanu]] is _ilo-_ door and _vanu-_ water, the water-door through which the world is admitted, and [[place-nalurithan|Nalurithan]] is _nalu-_ a river mouth with _rithan_ to flow, the running mouth on which the town stands.
 
-**A byname** is a word of this page given to a stranger the port has no other name for. The old scholar of the pilots' observatory on [[place-telvari|Thilvari]] is _[Olithinei]{.name data-type="being/npc"}_, the star-reckoner.
+**A byname** is a word of the language given to a stranger the port has no other name for. The old scholar of the pilots' observatory on [[place-telvari|Thilvari]] is _[Olithinei]{.name data-type="being/npc"}_, the star-reckoner.
 
 ## Scope {#scope}
 
