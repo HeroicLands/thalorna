@@ -253,7 +253,7 @@ A pack hunts at night and in shadow. It picks its prey, follows it at a distance
 
 ## What People Do
 
-Every people that lives beside a blood-field keeps the same habit—nobody crosses after dark, and the road bends round it—and that habit is most of the defense against specterwolves. A party that must camp near one keeps a large fire and keeps it fed until dawn, and camps against a natural rock face, not a wall. Weapons blessed by a priest and blessed light hurt them, and a holy symbol held high makes a pack hang back. Killing a pack on its own ground does not end it: the wolves gather again within days. What ends them is ending the field, by the settlement rite of the people whose dead lie there, or destroying whatever object binds a bound pack to its master.
+Every people that lives beside a blood-field keeps the same habit—nobody crosses after dark, and the road bends round it—and that habit is most of the defense against specterwolves. A party that must camp near one keeps a large fire and keeps it fed until dawn, and camps against a natural rock face, not a wall. Weapons blessed by a priest and blessed light hurt them, and a holy symbol held high makes a pack hang back. Killing a pack on its own ground does not end it: the wolves gather again within days. What ends them is ending the field, by the settlement rite of the people whose dead lie there, which does not always succeed; a rite that only quiets a field does not end it. Destroying the object that binds a bound pack to its master ends that pack.
 
 ## Signs
 
