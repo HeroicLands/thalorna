@@ -6,7 +6,7 @@ subType: language
 description: "The glottal, glyph-written tongue of the Kì'ìch'chik city-states, with short everyday words and richly compounded titles."
 tags: []
 data:
-  roman: "abcehiklmnopqstuyzáéíóúë0123456789()–-'"
+  roman: "abcehiklmnopqstuyáéíóúë0123456789()–-'"
   core: true
   abbreviation: Kiichk.
   icon: icon-speaking
@@ -3424,7 +3424,7 @@ data:
   sounds:
     edges:
       - {edge: openCluster, sounds: [tq', sh', h']}
-      - {edge: closeConsonant, sounds: ["'", k, k', q, l, m, n, t, ch, sh, ts, b, h, y]}
+      - {edge: closeConsonant, sounds: ["'", k, k', q, l, m, n, t, ch, sh, s, ts, b, h, y]}
     clusters: {max: 3}
   scope:
     folders: [tenlaya, teyumi, deitiesitsani, itsani, chakultzakul, hanalxilan]
@@ -4093,7 +4093,7 @@ Kì'ì'chek is clipped and glottal, built of short syllables with separately sou
 
 **The vowels.** _a_, _i_, _u_ and _e_, with _o_ rarer.
 
-**The consonants.** _k_, _ts_, _ch_, _p_ and _q_ are ordinary consonants; an apostrophe following one adds a separate catch. _Sh_ is as in ship, _ch_ as in church and _l_ as in let. A plain _k_ is fine for _q_.
+**The consonants.** _k_, _ts_, _ch_, _p_ and _q_ are ordinary consonants; an apostrophe following one adds a separate catch. _S_ is as in sun, _sh_ as in ship, _ch_ as in church and _l_ as in let. A plain _k_ is fine for _q_.
 
 **Clusters.** Few. Syllables are a consonant and a vowel, closing on _-l_, _-k_, _-n_ or _-m_.
 
@@ -4116,7 +4116,7 @@ Hard consonants
 : K, T, P, Q, with their ordinary readings in the shared guide; a plain K is fine for Q
 
 Sibilants
-: SH as in ship, TS as at the end of cats, CH as in church; older descriptions using X or TZ do not supply alternative everyday spellings
+: SH as in ship, TS as at the end of cats, CH as in church, and S as in sun
 
 Liquids
 : L as in let, allowing for some softness amid the hardness
@@ -4141,7 +4141,7 @@ Stress typically falls on the second-to-last syllable unless marked otherwise. C
 
 Analyzing the name corpus reveals consistent patterns:
 
-- Names frequently begin with hard consonants (K', B, T, H, N, Z)
+- Names frequently begin with consonants such as K', B, T, H and N
 - Glottal stops often mark syllable boundaries, preventing consonant clusters
 - Vowel-final words are common, facilitating fluid speech
 - Three-syllable names are the norm; longer names denote importance
@@ -4403,7 +4403,7 @@ Consonants
     : `k`, `t`, `p`, `q`
 
     Soft sounds
-    : `x`, `ch`, `tz`, `l`
+    : `s`, `ts`, `sh`, `ch`, `l`
 
 Vowels
 : The five vowels (a, e, i, o, u) are pronounced clearly.
