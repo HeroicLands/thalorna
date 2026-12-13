@@ -8,7 +8,7 @@ tags: [mountain, frontier, inland]
 data: {lore: [], parents: [graznmntns], population: {actual: null}, packFolder: vedyara}
 ---
 
-**The Western Descent** is where [[place-graznmntns|the Grazian Mountains]] stop being a wall. The ridges drop, the glaciers give out, and the range breaks into a belt of brown foothills between the oasis-belt to the north and the north-western marches of the [[place-vedyarargn|Vedyara Region]] to the south before running out altogether in the desert-margin of [[place-dunharargn|Dunhara]].
+[The Western Descent]{.name ref=place-wstrndscnt lang=en} is where [[place-graznmntns|the Grazian Mountains]] stop being a wall. The ridges drop, the glaciers give out, and the range breaks into a belt of brown foothills between the oasis-belt to the north and the north-western marches of the [[place-vedyarargn|Vedyara Region]] to the south before running out altogether in the desert-margin of [[place-dunharargn|Dunhara]].
 
 There is no pass here, because none is needed. [[place-marchroad|The march road]] goes round the range's end through broken hill country. A caravan crosses it with a drover who has been that way before and needs no guide. It is the one way into Vedyara that crosses no pass, and it is the way a steppe host came down.
 

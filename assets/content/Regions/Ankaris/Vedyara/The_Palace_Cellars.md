@@ -8,7 +8,7 @@ tags: [ruin, river, inland]
 data: {lore: [], parents: [rajepurjnpd], population: {actual: null}, packFolder: vedyara}
 ---
 
-**The Palace Cellars** are what is left of the royal palace of [[lore-mhndkngdm|the Kingdom of Mahanodi]], at the north end of [[place-rajepur|Rajepur]]. The sabhra that dissolved the kingdom demolished the building and gave its stones to the enlargement of the great [[affiliation-vyalendra|Vyalendra]] temple. Nothing was left standing above the foundation courses.
+[The Palace Cellars]{.name ref=place-palacecellar lang=en} are what is left of the royal palace of [[lore-mhndkngdm|the Kingdom of Mahanodi]], at the north end of [[place-rajepur|Rajepur]]. The sabhra that dissolved the kingdom demolished the building and gave its stones to the enlargement of the great [[affiliation-vyalendra|Vyalendra]] temple. Nothing was left standing above the foundation courses.
 
 The cellars stand open to the sky. Children play in them, and nobody builds on the ground, which in a town living inside a street-plan laid out for several times its number is not a scarcity anybody feels.
 

@@ -12,7 +12,7 @@ data:
   packFolder: centralrainforests
 ---
 
-In the heart of the [[place-cntrlrnfrsts|Central Rainforests]], far from any river, the forest ends in a perfect circle. **The Silent Clearing** is some three hundred paces across, and the line of the trees around it is as sharp as a drawn edge. Inside, the soil is gray and bare. Nothing grows in it. No bird calls over it, and no insect crosses it. The air is still, and sound goes dead a few paces in.
+In the heart of the [[place-cntrlrnfrsts|Central Rainforests]], far from any river, the forest ends in a perfect circle. [The Silent Clearing]{.name ref=place-slntclrng lang=en} is some three hundred paces across, and the line of the trees around it is as sharp as a drawn edge. Inside, the soil is gray and bare. Nothing grows in it. No bird calls over it, and no insect crosses it. The air is still, and sound goes dead a few paces in.
 
 ## What It Is
 

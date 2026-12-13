@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-"Gifts to the Lower Terrace, the pelts to the Hall, and nothing past the stream," a gift-bearer says. "Nobody has been to the Cave who came back to say what the King's sleep looks like." **The Throne Cave** lies at the head of the valley of [[place-lpdkngcrt|the Leopard King's Court]] in the [[place-cntrlrnfrsts|Central Rainforests]], at the top of the three terraces the seat is built on. It is where the King sleeps by day, and no guest has been admitted.
+"Gifts to the Lower Terrace, the pelts to the Hall, and nothing past the stream," a gift-bearer says. "Nobody has been to the Cave who came back to say what the King's sleep looks like." [The Throne Cave]{.name ref=place-thronecave lang=en} lies at the head of the valley of [[place-lpdkngcrt|the Leopard King's Court]] in the [[place-cntrlrnfrsts|Central Rainforests]], at the top of the three terraces the seat is built on. It is where the King sleeps by day, and no guest has been admitted.
 
 ## Who Holds It {#who-holds-it}
 
