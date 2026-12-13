@@ -8,7 +8,7 @@ tags: [sacred, river, pilgrimage, inland]
 data: {lore: [], parents: [mahanodi, vedyarargn], population: {actual: null}, packFolder: vedyara}
 ---
 
-**The Melka Ground** is the plain where [[place-mahanodi|the Mahanodi]] takes its greatest tributary, and it is where the [[affiliation-janpdsvdyr|janpodas of Vedyara]] hold their twelve-yearly assembly. The ground is flat, broad and dry for eleven months of the year. Nobody lives on it. Between assemblies it carries one temple, [[place-sangema|Sangema]], a landing, and a great deal of grass.
+[The Melka Ground]{.name ref=place-melkaground lang=en} is the plain where [[place-mahanodi|the Mahanodi]] takes its greatest tributary, and it is where the [[affiliation-janpdsvdyr|janpodas of Vedyara]] hold their twelve-yearly assembly. The ground is flat, broad and dry for eleven months of the year. Nobody lives on it. Between assemblies it carries one temple, [[place-sangema|Sangema]], a landing, and a great deal of grass.
 
 ## The Assembly
 

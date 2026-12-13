@@ -17,7 +17,7 @@ data:
 
 ## Overview {#overview}
 
-**The Marches Road** is a track and not a built road. It leaves the Bethuan frontier at the last frontier posts, bends along the forage belts under the highland spurs, and runs east from well to well across the drylands toward the grazing selatu of [[place-aukhelathrgq|Au'Khelathu Region]]. It is the way a caravan takes when the coast is closed to it and the way a fugitive takes who cannot use the northern ports. A caravan with a good guide takes about twenty days to cross.
+[The Marches Road]{.name ref=place-marchesroad lang=en} is a track and not a built road. It leaves the Bethuan frontier at the last frontier posts, bends along the forage belts under the highland spurs, and runs east from well to well across the drylands toward the grazing selatu of [[place-aukhelathrgq|Au'Khelathu Region]]. It is the way a caravan takes when the coast is closed to it and the way a fugitive takes who cannot use the northern ports. A caravan with a good guide takes about twenty days to cross.
 
 There is no milestone on it, no paving and no ditch. What marks it is the line of wells, each a day from the next, and the hoof-bare ground between them.
 

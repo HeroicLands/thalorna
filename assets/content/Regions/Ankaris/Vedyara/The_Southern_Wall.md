@@ -13,7 +13,7 @@ data:
   culture: osketclt
 ---
 
-**The Southern Wall** is the long face of [[place-graznmntns|the Grazian Mountains]] that stands over [[place-vedyarargn|Vedyara]]. It is why the one road into the subcontinent that crosses no pass runs round the western end of the range, through [[place-wstrndscnt|the Western Descent]], and why every other way in is a climb.
+[The Southern Wall]{.name ref=place-sthrnwall lang=en} is the long face of [[place-graznmntns|the Grazian Mountains]] that stands over [[place-vedyarargn|Vedyara]]. It is why the one road into the subcontinent that crosses no pass runs round the western end of the range, through [[place-wstrndscnt|the Western Descent]], and why every other way in is a climb.
 
 For some fifteen hundred miles the escarpment runs without a gap a traveler could use. The peaks along it are the highest in [[place-worldthlrn|the World of Thalorna]]—[[place-suryashkhr|Suryashikhar]] first among them—and behind the summit line the ice lies in fields that have never gone off in any season anyone has recorded. Four crossings pierce it: [[place-meghadvar|Meghadvar]] in the west, [[place-gudesroad|the Guides' Road]] between the two western doors, [[place-suryadvar|Suryadvar]] under the fortress, and [[place-tamradvar|Tamradvar]] up [[place-slvrgorges|the Silver Gorges]] in the east. Everything else is wall.
 

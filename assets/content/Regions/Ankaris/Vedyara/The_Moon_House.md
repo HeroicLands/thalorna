@@ -13,7 +13,7 @@ data:
   government: chendrapur
 ---
 
-**The Moon House** stands at the head of the river stair in [[place-chendrapur2|Chendrapur]], and it is both the dynasty and the building. A Chandrapuri who says the Moon House has decided means the Maharava; one who says he is going up to the Moon House means the four courts, the nine seats and the long white hall above the water.
+[The Moon House]{.name ref=place-moonhouse lang=en} stands at the head of the river stair in [[place-chendrapur2|Chendrapur]], and it is both the dynasty and the building. A Chandrapuri who says the Moon House has decided means the Maharava; one who says he is going up to the Moon House means the four courts, the nine seats and the long white hall above the water.
 
 It is low, wide and old. The oldest court is a plain square of unornamented stone that the rest of the palace has grown around without touching, and a rule older than any charter in the city forbids its rebuilding. Everything else has been rebuilt repeatedly and in whatever the taste of the century was, so the palace reads as five palaces sharing walls. It stands on [[place-lowercourses|the Lower Courses of Chendrapur]], the lower courses of the city under the city.
 

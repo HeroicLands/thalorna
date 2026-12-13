@@ -10,7 +10,7 @@ data: {lore: [], parents: [sthmrchsrgn], population: {actual: null}, packFolder:
 
 ## Overview {#overview}
 
-**The Long Wells** is the drovers' name for the wells of the [[place-sthmrchsrgn|South Marches]] taken together: the deepened wells and rock-cisterns along the road, and the springs at the foot of the highland spurs. The Marches have no river. A seasonal streambed comes off the spurs and runs north, full for a season and dry the rest, and between the streambeds the whole country is held together by these wells.
+[The Long Wells]{.name ref=place-longwells lang=en} is the drovers' name for the wells of the [[place-sthmrchsrgn|South Marches]] taken together: the deepened wells and rock-cisterns along the road, and the springs at the foot of the highland spurs. The Marches have no river. A seasonal streambed comes off the spurs and runs north, full for a season and dry the rest, and between the streambeds the whole country is held together by these wells.
 
 Every one is known, named and claimed. A herdsman gives the name of the well his clan waters at before he gives his own.
 
