@@ -17,7 +17,7 @@ The **Bharava** rises at [[place-bhrvprbhav|Bharavaprabhava]] under [[place-estr
 
 ## The Highlands
 
-The upper Bharava is the alluvial gold country. The wash out of the mountain has funded the temples of the highland janpodas for fifteen centuries. The janpoda that sits on the richest of it is wealthy by any standard and philosophically embarrassed about it. Buyers who come up for the gold find that embarrassment admirable or exasperating, according to how much they came to buy.
+The upper Bharava is the alluvial gold country. The wash out of the mountain has funded the temples of the highland janpodas for fourteen centuries. The janpoda that sits on the richest of it is wealthy by any standard and philosophically embarrassed about it. Buyers who come up for the gold find that embarrassment admirable or exasperating, according to how much they came to buy.
 
 ## The Forest
 

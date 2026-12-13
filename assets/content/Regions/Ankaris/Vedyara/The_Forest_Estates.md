@@ -87,7 +87,7 @@ sohl: {system: {commonSkills: [vedyarlng]}}
 # terran_analog: "Temple-estate tenure of the medieval Indian forest belt—devadana holdings under ordained managers, worked by forest-dwelling communities under license and yielding resin, lac, hardwood and spice instead of land revenue"
 ---
 
-The **Bharava-Devabhona** is the government of [[place-bharavaban|Bharavaban]], the forest country of the lower reaches of [[place-bharavarivr|the Bharava]]. _Devabhona_ is the god's portion: land given to a temple in perpetuity, out of which the temple is fed. Here the land given was forest, the gift was made many times over across fifteen centuries, and what accumulated is the only country in [[place-vedyarargn|Vedyara]] where no assembly sits and no sabhra meets.
+The **Bharava-Devabhona** is the government of [[place-bharavaban|Bharavaban]], the forest country of the lower reaches of [[place-bharavarivr|the Bharava]]. _Devabhona_ is the god's portion: land given to a temple in perpetuity, out of which the temple is fed. Here the land given was forest, the gift was made many times over across fourteen centuries, and what accumulated is the only country in [[place-vedyarargn|Vedyara]] where no assembly sits and no sabhra meets.
 
 It is counted among the polities of Vedyara because it governs. It fits none of the three forms, and every Vedyari treatise that reaches it says so and moves on.
 
@@ -133,7 +133,7 @@ The Bharava-Devabhona uses [[lore-vdyrnbnkng|the Vedyaran banking system]], admi
 
 ## History {#history}
 
-The forest was given to a temple in perpetuity as devabhona, the god's portion, about fifteen centuries ago, in the same age as the highland temples ([[lore-hghlndfndn|the Highland Foundations]]). The gift was made again and again across fifteen centuries, and what accumulated is a country with no assembly, no sabhra and no roll. The estates are older than the Mahva-Sangra's roll, and the Devabhona holds that an endowment cannot be revoked by a body it predates.
+The forest was given to a temple in perpetuity as devabhona, the god's portion, about fourteen centuries ago, in the same age as the highland temples ([[lore-hghlndfndn|the Highland Foundations]]). The gift was made again and again across fourteen centuries, and what accumulated is a country with no assembly, no sabhra and no roll. The estates are older than the Mahva-Sangra's roll, and the Devabhona holds that an endowment cannot be revoked by a body it predates.
 
 The estates and the hostels they pay for date to the same foundation as the gold temples of Suvargeri. The Merchant Collective, which dates from the Third Compact of 240 ([[lore-thirdcmpct|the Third Compact]]), has been refused a weighing-house on the lower river by every mother-temple it has asked.
 

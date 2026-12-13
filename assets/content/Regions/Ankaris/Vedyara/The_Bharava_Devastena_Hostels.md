@@ -33,7 +33,7 @@ Many who walk it could never have paid for the journey out of their own devotion
 
 ## The Endowment
 
-The upkeep comes out of the temple share of the gold, one-half of everything the mountain yields, divided in thirds among the three great temples and spent on their fabric, their staff, their schools and the hostels. The arrangement is fifteen centuries old and has never been put to a vote of the sabhra.
+The upkeep comes out of the temple share of the gold, one-half of everything the mountain yields, divided in thirds among the three great temples and spent on their fabric, their staff, their schools and the hostels. The arrangement is fourteen centuries old and has never been put to a vote of the sabhra.
 
 What it buys Suvargeri is reputation, which the janpoda is careful never to say out loud. Twenty-three houses on the great roads keep a small, rich, awkwardly placed temple-republic in good standing with every priesthood in Vedyara.
 

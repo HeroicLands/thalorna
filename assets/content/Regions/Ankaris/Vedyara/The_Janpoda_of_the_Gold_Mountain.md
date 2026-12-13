@@ -3,7 +3,7 @@ shortcode: suvrgrjnpd
 name: {full: The Janpoda of the Gold Mountain, vedy: [suvargeri janpoda]}
 type: affiliation
 subType: polity
-description: The temple-republic of Suvargeri—the villages of the Bharava highlands federated around the gold-bearing mountain whose alluvial wash has funded their three great Mahajaya temples for fifteen centuries. Wealthy by janpoda standards, philosophically restrained about its wealth, and the seat of the most respected metallurgical-and-jewelers' tradition outside Chendrapur.
+description: The temple-republic of Suvargeri—the villages of the Bharava highlands federated around the gold-bearing mountain whose alluvial wash has funded their three great Mahajaya temples for fourteen centuries. Wealthy by janpoda standards, philosophically restrained about its wealth, and the seat of the most respected metallurgical-and-jewelers' tradition outside Chendrapur.
 tags: []
 data:
   templatePriority: null
@@ -85,7 +85,7 @@ sohl: {system: {commonSkills: [vedyarlng]}}
 # terran_analog: "Medieval South Indian temple-republic with mineral-resource wealth—Chola-era brahmadeya village federation centered on a gold-bearing mountain, governed by an unusually elaborate constitutional structure designed to prevent the concentration of mineral wealth in any one lineage or temple"
 ---
 
-The **Suvargeri Janpoda** sits on a mountain of gold and has made nobody rich from it in fifteen centuries. It is the federation of the villages of the [[place-bharavarivr|Bharava highlands]], thirty-five thousand people governed jointly through three great temples of [[affiliation-mahajaya|Mahajaya]] that ring the slopes of the gold-bearing mountain the janpoda is named for: _suvorna_ (gold), _girka_ (mountain). It is one of the wealthier and more elaborately governed janpodas of the [[affiliation-janpdsvdyr|Mahva-Sangra]], and every Vedyari treatise on political economy takes it as the case-study in how a temple-republic holds mineral wealth without failing and without turning itself into a kingdom. The janpoda holds the land of [[place-suvargerijnpd|Suvargeri Janpoda]], and it is known beyond its borders for its gold, its jewelers and its constitution, in that order.
+The **Suvargeri Janpoda** sits on a mountain of gold and has made nobody rich from it in fourteen centuries. It is the federation of the villages of the [[place-bharavarivr|Bharava highlands]], thirty-five thousand people governed jointly through three great temples of [[affiliation-mahajaya|Mahajaya]] that ring the slopes of the gold-bearing mountain the janpoda is named for: _suvorna_ (gold), _girka_ (mountain). It is one of the wealthier and more elaborately governed janpodas of the [[affiliation-janpdsvdyr|Mahva-Sangra]], and every Vedyari treatise on political economy takes it as the case-study in how a temple-republic holds mineral wealth without failing and without turning itself into a kingdom. The janpoda holds the land of [[place-suvargerijnpd|Suvargeri Janpoda]], and it is known beyond its borders for its gold, its jewelers and its constitution, in that order.
 
 The place to understand it is the rail of [[place-weighingstn|the weighing-station]] at [Middle Suvargeri]{.name data-type="place/site"} on the night of a new moon, when the clerk reads the month's gold aloud. A clerk who has done it for twenty years will tell a stranger at the rail what the ceremony is for. "Everything that came out of the mountain this month is on that table. You will hear the weight, and so will every household in the valleys by tomorrow. That is the whole of our law: nobody gets rich here in the dark."
 
@@ -125,7 +125,7 @@ Suvargeri keeps the ordinary Vedyari order of stations with one Suvargeri specia
 - **The distribution share** is the last quarter, paid out yearly to every Suvargeri household. The payment is by household and not by head, so a household of two takes what a household of ten takes, and the gold does not gather again in the larger families.
 - **Personal accumulation** is capped. No household may hold more than a set weight of gold in any form, at present about twelve ounces. A household's excess is deposited in the common treasury, where it earns a small yearly return and remains the household's to draw on request.
 
-The provisions came in one at a time across fifteen centuries, each sabhra amendment following some near-failure of the arrangement before it. The cap on personal holdings is six centuries old (see _History_ below).
+The provisions came in one at a time across fourteen centuries, each sabhra amendment following some near-failure of the arrangement before it. The cap on personal holdings is six centuries old (see _History_ below).
 
 A foreign buyer should understand what the cap means for him. No household holds more than twelve ounces, so there is no private hoard inside the territory to buy, and a man who goes looking for one is looking for a household that is breaking the law.
 
@@ -175,7 +175,7 @@ Suvargeri's gold leaves the territory as the tribute weighed out to Bharyastan a
 
 ## History {#history}
 
-The three Mahajaya temples were raised about fifteen centuries ago, within a century of one another and of a size, around the Gold Mountain ([[lore-hghlndfndn|the Highland Foundations]]). The Gold Constitution came in one provision at a time across those centuries, each following a near-failure of the arrangement before it. The cap on personal holdings is six centuries old: a wealthy family tried to buy an amendment to the panning rolls in its own favor, the attempt was found out, the family was stripped of all its gold and exiled, and the cap was written into law.
+The three Mahajaya temples were raised about fourteen centuries ago, within a century of one another and of a size, around the Gold Mountain ([[lore-hghlndfndn|the Highland Foundations]]). The Gold Constitution came in one provision at a time across those centuries, each following a near-failure of the arrangement before it. The cap on personal holdings is six centuries old: a wealthy family tried to buy an amendment to the panning rolls in its own favor, the attempt was found out, the family was stripped of all its gold and exiled, and the cap was written into law.
 
 About 80 BF raiders from a neighboring hill kingdom took a month's gold from the weighing-station. Bharyastan's king Dursabira rode them down in the gorges and returned the gold by weight, and at the next weighing the janpoda and the king swore the treaty of horse for gold ([[lore-lastgldrd|the Last Gold Raid]]). The guard was raised to three hundred, observation posts were set on the high slopes and the Raiders' Cairn stands where the raiders fell.
 

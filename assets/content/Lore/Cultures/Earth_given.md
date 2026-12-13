@@ -131,11 +131,11 @@ The bands answer their world differently. The keeper's license past the old line
 
 ## History {#history}
 
-The forest was given to the temples in pieces, gift after gift over fifteen centuries, and the bands were in it before the first gift. The tellings at the graves keep no dates and do not say when the first license was taken; they say that it was taken because the keepers' fellers came with axes, and a license kept the axes off a path.
+The forest was given to the temples in pieces, gift after gift over fourteen centuries, and the bands were in it before the first gift. The tellings at the graves keep no dates and do not say when the first license was taken; they say that it was taken because the keepers' fellers came with axes, and a license kept the axes off a path.
 
 The bands tell one sin of their own at every Telling. When the keepers' first felling crews came for the great hardwoods, a band whose last hearth had died left a path and a grave-line with nobody to walk it. The neighboring bands led the fellers to that dead band's stands, grave-trees among them, in return for licenses on their own paths. A people for whom a grave-tree is the deed sold a dead band's deed for paper. The rim beside those stands is bare, and the bands say the dead who lay there face the plain with nothing behind them.
 
-The bands' thoughtful members argue about one blind spot more than any other. A people that refuses to count itself cannot say what it is owed, and the estates have used that silence for fifteen centuries. Some of the young want the bands counted and the count given to the keepers. The path-mothers answer that the living are counted at the graves and nowhere else.
+The bands' thoughtful members argue about one blind spot more than any other. A people that refuses to count itself cannot say what it is owed, and the estates have used that silence for fourteen centuries. Some of the young want the bands counted and the count given to the keepers. The path-mothers answer that the living are counted at the graves and nowhere else.
 
 ## See Also {#see-also}
 
