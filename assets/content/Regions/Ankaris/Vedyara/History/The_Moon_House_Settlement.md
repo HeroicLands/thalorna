@@ -34,7 +34,7 @@ data:
         - why the temples refused the dead king's son; neither the temples nor the crown has said
 ---
 
-The [Nine Houses]{.name data-type="affiliation"} of [[affiliation-chendrapur|Chendrapur]] sit in [[place-moonhouse|the Moon House]] on nine seats of one height, and the point is made by the furniture and never in words. **The Moon House Settlement** is when the furniture was arranged.
+The [Nine Houses]{.name data-type="affiliation" lang=en} of [[affiliation-chendrapur|Chendrapur]] sit in [[place-moonhouse|the Moon House]] on nine seats of one height, and the point is made by the furniture and never in words. [The Moon House Settlement]{.name ref=lore-moonsettle lang=en} is when the furniture was arranged.
 
 ## The Refusal
 

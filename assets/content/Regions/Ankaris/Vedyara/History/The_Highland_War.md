@@ -45,7 +45,7 @@ data:
       unresolved: [how many graduates stayed with Daunapur's companies]
 ---
 
-The [Festival of the Returning]{.name data-type="lore/gathering"} is held in [[affiliation-dnrktjnpd|Danurkot]] every autumn, and an academy master explains it to a new student in one sentence: the janpoda welcomes home the graduates who come home, because once some did not. **The Highland War** is the once.
+The [Festival of the Returning]{.name data-type="lore/gathering" lang=en} is held in [[affiliation-dnrktjnpd|Danurkot]] every autumn, and an academy master explains it to a new student in one sentence: the janpoda welcomes home the graduates who come home, because once some did not. [The Highland War]{.name ref=lore-hghlndwar lang=en} is the once.
 
 ## The March
 

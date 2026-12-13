@@ -27,7 +27,7 @@ data:
         - which three lineages lost their wells; the standing camp's record names them, and the lineages ask that the names not be read
 ---
 
-A [[affiliation-gomarga|Gomargi]] well-keeper tells a lowland drover that the wells are not the crown's, and that the crown knows it better than anyone because it once forgot. **The First Breaking of the Well Bargain** is the forgetting.
+A [[affiliation-gomarga|Gomargi]] well-keeper tells a lowland drover that the wells are not the crown's, and that the crown knows it better than anyone because it once forgot. [The First Breaking of the Well Bargain]{.name ref=lore-wellbrk1 lang=en} is the forgetting.
 
 ## The Bargain
 

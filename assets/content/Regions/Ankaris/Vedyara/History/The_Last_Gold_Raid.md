@@ -43,7 +43,7 @@ data:
         - which hill kingdom the raiders came from; the sabhra record names it and the kingdom it names has changed its dynasty, and its name, since
 ---
 
-A clerk at the rail of [[place-weighingstn|the weighing-station]] reads the month's gold aloud at every new moon, and a stranger who listens long enough hears him read one line that is not a weight: "[[affiliation-suvrgrjnpd|Suvargeri]] has not lost gold to a raid since the year of the return." **The Last Gold Raid** is the year he means, about 80 BF, and the treaty that came out of it is the reason he can say so.
+A clerk at the rail of [[place-weighingstn|the weighing-station]] reads the month's gold aloud at every new moon, and a stranger who listens long enough hears him read one line that is not a weight: "[[affiliation-suvrgrjnpd|Suvargeri]] has not lost gold to a raid since the year of the return." [The Last Gold Raid]{.name ref=lore-lastgldrd lang=en} is the year he means, about 80 BF, and the treaty that came out of it is the reason he can say so.
 
 ## The Raid
 

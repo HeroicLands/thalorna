@@ -8,7 +8,7 @@ tags: [history, vedyara]
 data: {packFolder: vedyara, culture: vedyariclt}
 ---
 
-**The Unnumbered Age** is everything [[place-vedyarargn|Vedyara]] remembers from before it counted. A Vedyari scholar calls it the age of residue: stones nobody laid within memory, customs nobody can source, and names on the foothills older than the language the scholars write. None of it carries a year, and the [[affiliation-ganokashalda|Ganoka-shalda]]'s reckoners will not give it one.
+[The Unnumbered Age]{.name ref=lore-unnumbrdage lang=en} is everything [[place-vedyarargn|Vedyara]] remembers from before it counted. A Vedyari scholar calls it the age of residue: stones nobody laid within memory, customs nobody can source, and names on the foothills older than the language the scholars write. None of it carries a year, and the [[affiliation-ganokashalda|Ganoka-shalda]]'s reckoners will not give it one.
 
 ## What It Left {#what-it-left}
 

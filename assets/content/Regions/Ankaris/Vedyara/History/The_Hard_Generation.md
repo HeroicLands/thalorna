@@ -8,7 +8,7 @@ tags: [history, vedyara]
 data: {packFolder: vedyara, culture: vedyariclt}
 ---
 
-**The Hard Generation** is the crisis of Vedyari history, and the shape of the present was set in it. In about twenty years [[place-vedyarargn|Vedyara]] was invaded from both ends at once, lost a kingdom and a janpoda, raised an army it had no mechanism for raising, and signed the law it has lived under since.
+[The Hard Generation]{.name ref=lore-hardgenrtn lang=en} is the crisis of Vedyari history, and the shape of the present was set in it. In about twenty years [[place-vedyarargn|Vedyara]] was invaded from both ends at once, lost a kingdom and a janpoda, raised an army it had no mechanism for raising, and signed the law it has lived under since.
 
 ## What Happened
 

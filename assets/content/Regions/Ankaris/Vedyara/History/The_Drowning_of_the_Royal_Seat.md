@@ -46,7 +46,7 @@ data:
 
 The fishermen of the reach below [[place-rajepur|Rajepur]] give a newcomer one rule before anything else: never set a net twice in the same place. Under [[place-mahanodi|the Mahanodi]] there is a town, and its masonry has been tearing nets for six hundred years.
 
-**The Drowning of the Royal Seat** is the one of the river's moves everybody names. The Mahanodi has changed its course four times within written record, each time by miles, leaving towns high and dry and drowning others that were nowhere near it the year before. About six hundred years ago, around 40 AF, it moved through the reach below Rajepur and took a town that had been a royal seat of [[lore-mhndkngdm|the Kingdom of Mahanodi]].
+[The Drowning of the Royal Seat]{.name ref=lore-drwnngseat lang=en} is the one of the river's moves everybody names. The Mahanodi has changed its course four times within written record, each time by miles, leaving towns high and dry and drowning others that were nowhere near it the year before. About six hundred years ago, around 40 AF, it moved through the reach below Rajepur and took a town that had been a royal seat of [[lore-mhndkngdm|the Kingdom of Mahanodi]].
 
 By then the kingdom had been gone for some two hundred and eighty years, and the town the river drowned was governed by a sabhra like every other place in the [[affiliation-rajeprjnpd|Rajepur Janpoda]]. The kingly name stuck anyway. The buildings that make the hazard are the royal ones, and a drowned palace is a better story than a drowned market, so the place is [[place-drownedcptl|the Drowned Capital]] to everyone on the river.
 
