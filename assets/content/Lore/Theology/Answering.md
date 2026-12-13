@@ -3,11 +3,11 @@ shortcode: tiatorenhsa
 name: {full: Answering, oset: [tiatorenhsa]}
 type: lore
 subType: theology
-description: "The faith of the Maple People: every power wants something and can be answered—the Grandmother, the Warm Brother and the Cold Brother, the Great Sturgeon under the lakes, the Faces of the forest and the healers who wear them."
+description: "The faith of the Maple People: every power wants something and can be answered—the Grandmother, the Warm Brother and the Cold Brother, the Great Sturgeon under the lakes and the healers who serve the households."
 tags: [religion]
 data: {culture: osetakonaclt, packFolder: osetakona}
 
-# terran_analog: Haudenosaunee and Huron-Wendat religion: the Sky Woman and the twins of the creation story, the Thanksgiving Address, the tobacco offerings, the dream-guessing of the Midwinter Ceremony and the Huron ononharoia, and the False Face and Husk Face medicine societies; the Great Sturgeon owning the copper draws on the Ojibwe Mishipeshu of Lake Superior; the bands' closed lodge is the Algonquian shaking tent
+# terran_analog: seasonal cycles, reciprocal obligations, household remembrance and healing
 ---
 
 ## Overview
@@ -28,15 +28,9 @@ The Maple People do not call either brother good. Their proof is the maple. Sap 
 
 The Great Sturgeon (_otsitsen kahten_) still carries the earth, and when it rolls in its sleep the ground shakes. It lives in the deepest of the great lakes and owns everything under the water: the fish, the drowned, and the copper. The Copper People of [[place-kahnekwaroten|Hammerstone]] hold that the pure copper of the [[place-tsknhkhnion|Copper Lake]] is the Sturgeon's shed scales, which is why it shines, and why a digger leaves tobacco at the pit before he takes any. A canoe that crosses the Copper Lake without tobacco on the water is a canoe the Sturgeon may tip over. The Sturgeon clan claims the Great Sturgeon as its own, and its clan mothers say so at every Feast of Bones.
 
-## The Faces
+## The Healers
 
-The forest is full of powers with no shape, and the commonest are the Faces (_tsiakwen_): powers of the deep woods who wander through the villages unseen and bring sickness, bad luck and quarrels, and who can take away what they bring. A Face has a twisted mouth, a crooked nose and copper eyes, and it can be seen only in a dream.
-
-The healers (_ehniatehen_) answer them. A healer is one who was sick and was cured by the healers, and who joins their society at the cure: the price of being healed is to heal. Each healer carves a Face from the burl of a living maple, after burning tobacco at its foot to ask the tree's leave, and cuts it free only when it is finished, so that the Face is still alive. Wearing the Face, the healer can speak to the powers it belongs to.
-
-The healers go through every village twice a year, at the thaw and in the Long Night, wearing their Faces and shaking rattles of dried corn husk. They go into every longhouse, sprinkle the sick with sap and warm water, and drive the Faces' mischief out through the smoke hole. A household that has a sickness between those visits sends for a healer, who comes with a Face in a bag and asks the sick person what they have dreamed.
-
-The eldest healer at [[place-ostakaten|Ostakaten]] is [[being-kwentsatiatoren|Kwentsatiatoren]], Moon Answers, a woman of the Porcupine clan who was healed of a fever at six and has worn a Face for fifty years. She is said to read a dream from its first three words.
+The healers (_ehniatehen_) serve the households of the Grove. A healer is one who was sick and was cured, and who joined the healers at the cure: the price of being healed is to heal. A person who is sick may send for one, and the healer asks what the person has dreamed. The eldest healer at [[place-ostakaten|Ostakaten]] is [[being-kwentsatiatoren|Kwentsatiatoren]], Moon Answers, a woman of the Porcupine clan who was healed of a fever at six. She is said to read a dream from its first three words.
 
 ## The Dreams
 
@@ -60,7 +54,7 @@ The charm is the one power the Grove keeps out of sight, and its feast is the re
 
 **Tobacco** is the speech of the living to the powers, because tobacco is the one gift the powers cannot grow for themselves. It is burned before a council, dropped in water before a crossing, laid at a tree before cutting and at a pit before digging.
 
-**The healers' rounds** at the thaw and in the Long Night drive out the Faces' sickness.
+**The healers** answer households that send for them when someone is sick.
 
 **The Long Night** answers the dreams.
 

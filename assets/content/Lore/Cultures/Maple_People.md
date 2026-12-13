@@ -68,8 +68,6 @@ data:
       definition: "The Cold Pot: the great council's sentence on a nation that will neither keep an agreement nor sweeten its breach. Until the nation sweetens, the council sends it no sugar at the Sap Feast, receives none of its runners and feeds none of its speakers at the Kettle."
     - name: "tiatorenhsa"
       definition: "An answering: the giving of what a dream, a power or the dead ask for, and the faith of the Grove named for it; built from tiatoren (to answer) and -hsa (the act of it)."
-    - name: "tsiakwen"
-      definition: "A Face: one of the shapeless powers of the deep woods that wander through the villages unseen, bringing sickness, bad luck and quarrels and able to take them away; also the mask a healer carves from a living maple to speak to them."
     - name: "osetakona"
       definition: "The people of the maple: the Maple People's name for themselves and their league of eight nations, the Grove; built from oseta (the sugar maple) and -kona (the people of it)."
     - name: "kahsiotakona"
@@ -270,7 +268,7 @@ The Dawn People have asked the Grove for help, and the great council is still bo
 : the Kettle, the village where the Grove's great council sits
 
 [[lore-tiatorenhsa|Answering]]
-: the faith of the Grove: the powers, the Faces and the healers
+: the faith of the Grove, its powers and its healers
 
 [[place-tsiorhenten|Tsiorhenten]]
 : the Dawn Place, the village the men from the water burned
