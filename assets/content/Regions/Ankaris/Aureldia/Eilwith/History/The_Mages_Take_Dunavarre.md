@@ -9,9 +9,11 @@ data:
   culture: aelwythanclt
   packFolder: eilwith
   events:
-    - when: ~370
+    - id: dissolution
+      when: ~370
       until: ~410
       kind: dissolution
+      stated: {calendar: commoncal, text: "about 370 to about 410 AF"}
       depth: region
       sources:
         - affiliation-kingdmdnvr
@@ -38,7 +40,7 @@ data:
       accounts:
         - by: affiliation-kingdmdnvr
           says: >-
-            Generations of mage-advisors took on the duties that incompetent kings could not carry, until the crown was ceremonial and was set aside.
+            Over three reigns, mage-advisors took on the duties that incompetent kings could not carry, until the crown was ceremonial and was set aside.
           agrees: partly
           withholds: what the advisors did to make the kings incompetent
         - by: place-aldorathrgn
@@ -49,6 +51,23 @@ data:
       unresolved:
         - whether the kings failed by themselves or were helped
         - why the Arcane Order wanted a kingdom here when it already advised every court on the island
+    - id: yenral
+      when: ~410
+      kind: fall
+      stated: {calendar: commoncal, text: "about 410 AF"}
+      depth: region
+      sources: [affiliation-kingdmdnvr, affiliation-dunavarsynod, place-ravenmoor]
+      summary: >-
+        Yenral, the last king of Dúnavarre, is set aside without a blow, and the crown of Dúnavarre ends. He lives out his life in comfort at Reivònmuur, and his chair in the hall is kept and never filled.
+      standing: attested
+      where: {locus: [place-ravenmoor]}
+      who:
+        - {ref: affiliation-dunavarsynod, role: actor}
+        - {ref: affiliation-kingdmdnvr, role: victim}
+      follows:
+        - event: lore-dunavarresynod#dissolution
+          how: caused
+          note: the advisors hold every office, so the king who is set aside holds nothing that has to be done
 ---
 
 The last king of the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] is remembered, in so far as he is remembered, for his chair. [Yenral]{.name data-type="being/npc"} was set aside about 410 AF without a blow and lived out his life in comfort at [[place-ravenmoor|Reivònmuur]]. The chair he sat in at the head of the hall is still there, kept and dusted, and no one has sat in it since.

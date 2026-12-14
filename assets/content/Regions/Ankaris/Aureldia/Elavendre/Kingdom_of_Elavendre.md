@@ -449,6 +449,23 @@ The lowland houses of the Berav basin acclaimed Táldoren of the house of Oretha
 
 In the century since, the monarchs of Kírethel kept the balance their house had set: the Order's scholars were taken into the University, the chancery and the courts, and the crown kept the tree line. The Order went on asking for the interior and was given guides who showed it nothing, and it began sending its scholars past them with hired guards, and the crown neither forbade the hiring nor asked where the guards went. [[being-aurenthekir|Áurenthe Kírethel]] was crowned in the hall at Péravel about 618 AF, at thirty, on her father's death, and stood bareheaded through the Lay of the Tree Line as every monarch before her. Her son [[being-ielaraskir|Yélaras]] was born the year before her crowning. He was sent to the University at twelve and came back to court at twenty with friends among its fellows, and the House of Kírethel holds the crown under a queen who keeps the balance and an heir who doubts it.
 
+### Reigns {#reigns}
+
+The monarchs of Élavendre as the histories name them. Where a monarch, a house or a year is not recorded, the row says so.
+
+| Monarch                                  | Reign                                                                                                             | Source                                                  | Standing      |
+| ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- | ------------- |
+| Táldoren of Orethan                      | acclaimed the first king about 560 BF; end not recorded                                                           | [[lore-firstcrown\|The First Crowning of Élavendre]]    | attested      |
+| not recorded                             | the kings of Orethan after Táldoren                                                                               | [[affiliation-hsekirethel\|House of Kírethel]]          | not recorded  |
+| Réidane of Orethan                       | queen during the legion's war of about 86 to 91 AF; accession and end not recorded                                | [[lore-elvtribute\|The Tribute of Élavendre]]           | attested      |
+| not recorded                             | the monarchs of Orethan after Réidane, until the line ended without an heir; the year it ended is not recorded    | [[lore-sorvandaclose\|The Sórvanda Closing]]            | not recorded  |
+| Hóuradel of Kírethel                     | chosen by the Bardic Circle when the line of Orethan ended; reigning about 240 AF; accession and end not recorded | [[lore-sorvandaclose\|The Sórvanda Closing]]            | reconstructed |
+| not recorded                             | the monarchs after Hóuradel                                                                                       | —                                                       | not recorded  |
+| Thélmoren                                | king during the burning of the north shore, 439 to 450 AF; house, accession and end not recorded                  | [[lore-northshorefire\|The Burning of the North Shore]] | attested      |
+| not recorded                             | the monarchs after Thélmoren                                                                                      | —                                                       | not recorded  |
+| name not recorded, Áurenthe's father     | to his death about 618 AF; accession not recorded                                                                 | [[affiliation-hsekirethel\|House of Kírethel]]          | attested      |
+| [[being-aurenthekir\|Áurenthe Kírethel]] | crowned about 618 AF, at thirty, on her father's death                                                            | [[affiliation-hsekirethel\|House of Kírethel]]          | attested      |
+
 ## Hooks {#hooks}
 
 - **The guides and the guarded.** The queen grants an Order expedition guides out of [[place-liranel|Liranel]] at once, and the expedition has quietly hired guards to go where the guides do not. She wants to know where it means to go.

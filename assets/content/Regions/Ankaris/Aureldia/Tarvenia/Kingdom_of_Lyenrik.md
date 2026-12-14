@@ -250,6 +250,15 @@ From about 458 AF, with the legions drawn north, the lowlands stopped paying the
 
 [Estaril]{.name data-type="being/npc"} of Lyenrik held the High Kingship from about 525 AF, the first of several Liénriki High Kings, and the lords of Lyenrik have contested the crown at every election since. The High King has still most often been an Astúrathi lord, and the present one is.
 
+### Reigns {#reigns}
+
+The kings of Lyenrik as the histories name them. Where a king or a year is not recorded, the row says so.
+
+| King                                | Reign                                                                                            | Source                              | Standing     |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------ | ----------------------------------- | ------------ |
+| not recorded                        | the kings of the house of Oltris from the kingdom's founding, about 458 to 465 AF, before Zenoth | —                                   | not recorded |
+| [[being-zenotholtr\|Zenoth Oltris]] | accession not recorded; reigns now                                                               | [[being-zenotholtr\|Zenoth Oltris]] | attested     |
+
 ## See Also {#see-also}
 
 [[affiliation-kingdmtrvn|Kingdom of Tarvénia]]

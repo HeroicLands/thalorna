@@ -11,6 +11,7 @@ data:
   events:
     - when: ~-560
       kind: founding
+      stated: {calendar: commoncal, text: "about 560 BF"}
       depth: region
       sources:
         - affiliation-kngdmlvndr

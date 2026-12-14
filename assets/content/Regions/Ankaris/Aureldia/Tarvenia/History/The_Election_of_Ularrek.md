@@ -10,6 +10,7 @@ data:
   events:
     - when: ~629
       kind: accession
+      stated: {calendar: commoncal, text: "about 629 AF"}
       depth: region
       sources:
         - affiliation-kingdmtrvn
