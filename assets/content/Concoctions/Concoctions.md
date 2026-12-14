@@ -18,7 +18,7 @@ SELECT address.slug           AS _ref,
        description            AS "Description"
 FROM notes
 WHERE type = 'concoctiongear'
-  AND subType = 'mundane'
+  AND data.kind = 'simples'
 ORDER BY name.full COLLATE NOCASE
 ```
 
