@@ -134,6 +134,9 @@ Marriage, ritual and daily custom are all arranged to keep Lei flowing properly 
 [[skill-petition|Petition]]
 : the skill of filing the standard petitions, the few workings that are quick to begin
 
+[[mysticalability-bespokepetition|Bespoke Petition]]
+: how a petition is drafted and filed for one particular request
+
 [[lore-castelaws|Caste Laws]]
 : the castes and the Lei each carries
 
