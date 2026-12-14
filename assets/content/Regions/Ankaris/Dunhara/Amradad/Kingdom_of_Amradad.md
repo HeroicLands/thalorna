@@ -158,6 +158,20 @@ The Kingdom is about five centuries old. A confederation of the northern circuit
 
 About 538 a disputed succession held the throne in contest for four years, while the [[affiliation-tribestrzd|Tribes of Atarzád]] began taking the Tellumi cities. The Kingdom sent them no host. The new Shebarader received the four princely houses of the lost cities as guests of the throne instead, and their exile courts have stood in Shebarakhend since about 549 ([[lore-exilecoming|The Exile Houses Come to Amradad]]). In 627 and 628 the Kingdom helped [[affiliation-cnfdrtntrzlnstts|Taruzel]] across the strait in its rising against the Vilérian Empire ([[lore-taruzelwar|the Taruzelian War of Independence]]), and the islands have been its warm neighbors since.
 
+### The Shebaraders {#reigns}
+
+The throne is hereditary, and the notes name one Shebarader. Years are of the Vilérian Calendar, and a gap is written as the notes leave it.
+
+| Shebarader                                            | Reign                                                                                                              | Source                           | Standing      |
+| ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | -------------------------------- | ------------- |
+| The first, war-leader of the confederation, unnamed   | From about 140; end not recorded                                                                                   | The Founding of Amradad          | Attested      |
+| The Shebarader of 235, unnamed                        | On the throne in 235, when the Storm of the Hundred Banners reached the walls; start and end not recorded          | This note                        | Attested      |
+| The Shebarader who died without naming a son, unnamed | Died about 538; start not recorded                                                                                 | The Exile Houses Come to Amradad | Attested      |
+| The contest between his sons                          | The throne held in contest from about 538 to about 542                                                             | The Exile Houses Come to Amradad | Attested      |
+| The new Shebarader, unnamed                           | From about 542; end not recorded                                                                                   | The Exile Houses Come to Amradad | Attested      |
+| Later Shebaraders                                     | Not recorded                                                                                                       | none                             | none          |
+| [[being-smrdnsvdr\|Samardan Sivadar]]                 | Present; start not recorded. His father, the Shebarader before him and unnamed, named him heir in his last illness | His note                         | Single-source |
+
 ## Relations {#relations}
 
 The Shebarader claims authority over every Dunhari people, and the tribes find the claim hilarious. In practice the two live together through trade agreements, marriages between the court and the sheikhs' houses, and carefully negotiated arrangements at the edge of the sown. The standing army is strong enough to hold the oases and too slow to catch anyone in the open desert, where the nomads go wherever they like.

@@ -43,7 +43,7 @@ data:
         - {ref: being-arvanir, role: actor}
         - {ref: being-toradhtaravren, role: witness}
       follows:
-        - event: lore-dunavarresynod
+        - event: lore-dunavarresynod#dissolution
           how: enabled
           note: only a government that answers to nobody outside its closed session could order the end of a people and not be asked to explain it
       accounts:

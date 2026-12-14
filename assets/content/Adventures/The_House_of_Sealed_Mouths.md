@@ -223,7 +223,7 @@ Read or paraphrase this as the skiff grounds:
 > [!WARNING]
 > Running for the river is the route that closes most. A party that reaches the river and keeps going leaves its names on the releases and the steward's accounts closed, and it can only undo that by coming back. Make the cost plain through what the party already holds, the jar and the cook's _no_, and do not stop the party going.
 
-**Clues and rewards.** The stitches hold the dead to him, and with them cut, the dead refuse him and the party's witnessing both. The knocking under the floor is Wenlegir, alive, signaling with his heels from a natron bed. The steward's words in the passage leave no doubt what he is, and the names in the jar leave no doubt what the party is.
+**Clues and rewards.** The stitches hold the dead to him, and with them cut, the dead refuse him and the party's witnessing both. The knocking under the floor is Wenlegir, alive, signaling with his heels from a salt bed. The steward's words in the passage leave no doubt what he is, and the names in the jar leave no doubt what the party is.
 
 **Consequences.** By the end of this scene the gate is barred from inside, and the party knows it is a prisoner. Every attendant destroyed is one fewer at the end, and the steward knows the count. A character carried below arrives in Scene Four on a table, unsewn, with until dusk.
 
@@ -233,9 +233,9 @@ Read or paraphrase this as the skiff grounds:
 
 **Purpose.** The confrontation with the steward on his Hallowed Ground, before the dead of the house, where everything the party learned can be turned against him and where its own witnessing can be unsaid.
 
-> The hall is long and low, and it goes back into the cliff further than the lamps reach. Natron beds run down one side, tables down the middle, and on every bed and every shelf lies a wrapped body with its mouth sewn. On the main table an old woman lies wrapped to the throat. Her lips are stitched shut, and her eyes are open, and they are turned toward the stair you came down.
+> The hall is long and low, and it goes back into the cliff further than the lamps reach. Salt beds run down one side, tables down the middle, and on every bed and every shelf lies a wrapped body with its mouth sewn. On the main table an old woman lies wrapped to the throat. Her lips are stitched shut, and her eyes are open, and they are turned toward the stair you came down.
 
-**Situation.** The preparation hall is long, low and cut back into the cliff. Natron beds run down one side and embalming tables down the middle, with gutters in the floor that drain into the dark mouths of the drains. Bronze partitions hang on tracks from the roof beams, so that the hall can be closed into bays for the seventy days of the first grade. At the far end is a stone niche, freshly cut, with a lamp in it and a name above it: Gezuhati's own. Above the main table is a light-shaft, closed with a new bronze shutter bolted from below. On the shelves and the beds lie the bound dead of the household who have not risen yet, every mouth sewn. On the main table lies [Zabegulu]{.name data-type="being/creature"}, the old mistress.
+**Situation.** The preparation hall is long, low and cut back into the cliff. Salt beds run down one side and embalming tables down the middle, with gutters in the floor that drain into the dark mouths of the drains. Bronze partitions hang on tracks from the roof beams, so that the hall can be closed into bays for the seventy days of the first grade. At the far end is a stone niche, freshly cut, with a lamp in it and a name above it: Gezuhati's own. Above the main table is a light-shaft, closed with a new bronze shutter bolted from below. On the shelves and the beds lie the bound dead of the household who have not risen yet, every mouth sewn. On the main table lies [Zabegulu]{.name data-type="being/creature"}, the old mistress.
 
 The steward stands at the second table with a curved needle in his hand, finishing Wenlegir. Wenlegir, a bondservant of the estate like his sister, lies in the salt to the chest, alive, his mouth sewn halfway.
 

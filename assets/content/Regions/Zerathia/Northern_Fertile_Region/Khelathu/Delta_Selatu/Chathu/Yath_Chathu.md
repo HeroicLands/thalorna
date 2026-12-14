@@ -3,7 +3,7 @@ shortcode: yathchathu
 name: {full: Yath-Chathu}
 type: place
 subType: settlement
-description: "A natron-works town on the white flats of Chathu Selat."
+description: "A salt-works town on the white flats of Chathu Selat."
 tags: [town]
 data:
   banner: khelathubnr
@@ -15,12 +15,12 @@ data:
   packFolder: regkhsett
   culture: khelathiclt
   government: selatchathu
-  notes: "A natron-works town on the white flats of Chathu Selat."
+  notes: "A salt-works town on the white flats of Chathu Selat."
 ---
 
 ## Overview {#overview}
 
-**Yath-Chathu** (about 6,500 people) is a natron-works town on the white flats of [[place-chathuselat|Chathu Selat]]. The mortuary temples and the glassmakers of the river buy the natron it digs, and the grain-barges that return up the coast bring its food.
+**Yath-Chathu** (about 6,500 people) is a salt-works town on the white flats of [[place-chathuselat|Chathu Selat]]. The mortuary temples and the glassmakers of the river buy the salt it digs, and the grain-barges that return up the coast bring its food.
 
 Diggers, dryers and bagmen live in rows of mud-brick sheds. The dust inflames the eyes and lungs, and a death in the pits goes unremarked unless the overseer wants a replacement.
 

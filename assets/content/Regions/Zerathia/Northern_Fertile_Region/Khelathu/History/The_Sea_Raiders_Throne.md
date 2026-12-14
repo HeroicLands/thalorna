@@ -21,7 +21,7 @@ data:
         locus: [place-zelamqelu]
         reach:
           - place: place-chathuselat
-            how: the landing and the burned port lie in the selat, and its natron flats are the raiders' first camp
+            how: the landing and the burned port lie in the selat, and its salt flats are the raiders' first camp
             knowledge: named
           - place: place-amqelmiglet
             how: the delta towns keep the raiders' garrisons for thirty years
@@ -45,7 +45,7 @@ The Keepers of the King-Lists say of the sea-raiders what they say of every conq
 
 ## The Landing
 
-The raiders came from the north, over the [[place-vylarianse|Vilérian Sea]], in numbers that the delta's watchers counted in ships and not in men. The Khelathi record keeps no name for their country, and the sea-raiders' own name for themselves, if they had one, was not entered. What the record keeps is the place they landed: the silt-islands of [[place-chathuselat|Chathu Selat]], where the river's mouths spread into reed and natron flat.
+The raiders came from the north, over the [[place-vylarianse|Vilérian Sea]], in numbers that the delta's watchers counted in ships and not in men. The Khelathi record keeps no name for their country, and the sea-raiders' own name for themselves, if they had one, was not entered. What the record keeps is the place they landed: the silt-islands of [[place-chathuselat|Chathu Selat]], where the river's mouths spread into reed and salt flat.
 
 The nearest port was [[place-zelamqelu|Zel-Amqelu]], a trading town on one of those islands. They burned it the day they landed. The port was never rebuilt, and its channel shifted soon after. The Khelathi river fleet of the day was a toll-boat fleet, built to meet traders at the mouths, and it did not meet the raiders.
 

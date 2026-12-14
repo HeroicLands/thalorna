@@ -9,14 +9,19 @@ data:
   culture: tantsouclt
   packFolder: tantsou
   events:
-    - when: 637
+    - id: accession
+      when: 637
+      stated: {calendar: clndrstrlgy, text: "Year 369 of the Sileng Dynasty"}
       kind: accession
       depth: region
       sources: [place-zhowen, lore-clndrstrlgy]
       summary: >-
         The Retired Emperor withdraws from the throne and the young Emperor receives the Mandate of Heaven. The year is Year 369 of the Sileng Dynasty and the first of his reign; the Sileng era goes on, and only the regnal count begins.
       standing: single-source
-      who: [{ref: affiliation-tantsouempr, role: actor}]
+      who:
+        - {ref: being-yanzhortrd, role: actor}
+        - {ref: being-tengrauemp, role: ruler}
+        - {ref: affiliation-tantsouempr, role: actor}
 ---
 
 The young Emperor's accession is the newest entry in the record of the [[affiliation-tantsouempr|Empire of Tantsou]]. The Retired Emperor, [[being-yanzhortrd|Yanzho]], withdrew from the throne, and the young Emperor, [[being-tengrauemp|Tengrau]], received the [[lore-mandatehvn|Mandate of Heaven]] in 637 AF, the eighteenth year of the 255th Generation.

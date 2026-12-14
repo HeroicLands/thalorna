@@ -3,7 +3,7 @@ shortcode: selatzbtrlpt
 name: {full: The Selat of Zebt-Relepet}
 type: affiliation
 subType: polity
-description: "Cavern-tombs and natron; a workmanlike mortuary selat—one of the upper-river selatu of Au'Khelathu."
+description: "Cavern-tombs and salt; a workmanlike mortuary selat—one of the upper-river selatu of Au'Khelathu."
 data:
   banner: khelathubnr
   templatePriority: null
@@ -73,7 +73,7 @@ data:
       stronghold: null
       population: {actual: 470}
       market: local
-      notes: "Place of Washing-Salt. A natron-diggers' village beside the flats, whose carts take natron to the embalmers."
+      notes: "Place of Washing-Salt. A salt-diggers' village beside the flats, whose carts take salt to the embalmers."
     - settlement: Lut-Khalqet
       polity: affiliation-selatzbtrlpt
       location: place-zebtrelptslt
@@ -96,7 +96,7 @@ sohl: {system: {commonSkills: [khelathlng]}}
 
 "We are not [[place-khelzuret|Khelzuret]]," a Lem'Nelgir of [[affiliation-wethur|Weth'ur]] at [[place-zebtrelepet|Zebt-Relepet]] tells a family that has come to arrange a burial. "Nobody makes a pilgrimage here, and I will not pretend otherwise. The tomb is cut, the body is dried and the words are said, and it is done properly."
 
-The Selat of Zebt-Relepet is one of the eighteen provinces of [[affiliation-upperrivrslt|the Upper River Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and about 380,000 people live on its land, [[place-zebtrelptslt|Zebt-Relepet Selat]]. It is a workmanlike mortuary selat of cavern-tombs and natron. The patron is [[lore-wethurdty|Weth'ur]], the Lord of Silent Passage, and the cult's chief temple and estates anchor the selat's religious life.
+The Selat of Zebt-Relepet is one of the eighteen provinces of [[affiliation-upperrivrslt|the Upper River Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and about 380,000 people live on its land, [[place-zebtrelptslt|Zebt-Relepet Selat]]. It is a workmanlike mortuary selat of cavern-tombs and salt. The patron is [[lore-wethurdty|Weth'ur]], the Lord of Silent Passage, and the cult's chief temple and estates anchor the selat's religious life.
 
 ## Character
 
@@ -104,11 +104,11 @@ This is a mortuary trade without a pilgrimage, and the [[affiliation-empireakhlt
 
 ## Current Situation {#present}
 
-Zebt-Relepet is a workmanlike mortuary selat of cavern-tombs and natron, and the Halzi'a and the temple of Weth'ur run it as steady work. A hungry year raises the work: more dead need more natron, and the cavern-tombs fill. The mortuary trade here is without pilgrimage, which means the selat has no foreign offerings to fall back on, and its income is from the Halzi'a's own people and the neighboring selatu. He sends the throne its natron tribute in full, since natron keeps, and delays the grain. The temple of Weth'ur buries the poor in common caverns without the fees, and the Halzi'a lets it, because a selat that cannot bury its dead is a selat that cannot be governed.
+Zebt-Relepet is a workmanlike mortuary selat of cavern-tombs and salt, and the Halzi'a and the temple of Weth'ur run it as steady work. A hungry year raises the work: more dead need more salt, and the cavern-tombs fill. The mortuary trade here is without pilgrimage, which means the selat has no foreign offerings to fall back on, and its income is from the Halzi'a's own people and the neighboring selatu. He sends the throne its salt tribute in full, since salt keeps, and delays the grain. The temple of Weth'ur buries the poor in common caverns without the fees, and the Halzi'a lets it, because a selat that cannot bury its dead is a selat that cannot be governed.
 
 ## Commerce and Currency {#commerce}
 
-Zebt-Relepet uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The [[affiliation-garhalzi|Gar-Hálzi]] chapter at the chief temple attests the weight-pieces and holds the granary accounts, and the natron that dries the dead is sold by weight like anything else. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full system.
+Zebt-Relepet uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The [[affiliation-garhalzi|Gar-Hálzi]] chapter at the chief temple attests the weight-pieces and holds the granary accounts, and the salt that dries the dead is sold by weight like anything else. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full system.
 
 ## History {#history}
 

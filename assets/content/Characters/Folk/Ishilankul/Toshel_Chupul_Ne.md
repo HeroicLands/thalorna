@@ -45,7 +45,7 @@ Toshel Ch'upul Ne' is a 57-year-old man who stands 5'6" tall with a medium build
 
 **Age 57. Keeper of the Conclave. Wants the next conclave held without a quarrel over its order.**
 
-Toshel Ch'upul Ne' is the Keeper of the Conclave of [[affiliation-itsanihierarchy|the Itsani Hierarchy]]. After each Living Flame he summons the Presiding Ch'alish Tq'an of every city to [[place-kultaqan|Kul'taq'an]], and he keeps the order in which they speak and choose. The next fire falls at the winter solstice, and he is already sending cords to every city the roads reach, to learn whose hierarch will come and in what order.
+Toshel Ch'upul Ne' is the Keeper of the Conclave of [[affiliation-itsanihierarchy|the Itsani Hierarchy]]. After each Living Flame he summons the Presiding Ch'alish Tq'an of every city to [[place-kultaqan|Kul'taq'an]], and he keeps the order in which they speak and choose. The next fire falls in the coming winters, and he is already sending cords to every city the roads reach, to learn whose hierarch will come and in what order.
 
 ## Background
 

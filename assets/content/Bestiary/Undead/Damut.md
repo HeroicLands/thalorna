@@ -423,6 +423,16 @@ At the last a damut is a frame of bone and leathery scraps held together by the 
 
 Not every damut was pulled back from the spirit realm. Some are what comes of a [[being-tereb|tereb]] ritual that failed, when the candidate lacked the strength, the devotion or the power to cross with the soul intact, or fought the transition. These start higher on the spectrum and decline more slowly, because the ritual partly worked, and a failed-ritual damut may keep its intelligence and its skill for months, and be mistaken for a tereb, before the slide begins. The end is the same.
 
+:::secret
+
+**Ledger-born damutu.**
+
+In [[place-aukhelathrgq|Au'Khelathu]] some damutu keep to a task or a household instead of following a hunger, and Khelathi priests read them as bound to an open entry in the Two Ledgers. Each is held by a working, and each ends in its own way. [[lore-khelathiclt|Khelathi culture]] holds the procedure for running them. Two are worked in full:
+
+- **The Unwrapped.** Quarrymen bound without their Names who haul stone at dusk and stand idle by day. They strike whoever breaks the line of work and ignore whoever joins it. They lie down when the entry is closed, or when the rite is said over them. See [[scenario-clublstvltadv|The Unwritten Vault]].
+- **The sewn household.** Servants of a funerary estate with their mouths stitched shut, who answer the steward and follow movement with their eyes. Their steward is a [[being-tereb|tereb]] whose working is the stitches. Cutting a stitch lets that servant refuse and lie down, and disowning the forged releases weakens the steward. See [[scenario-sldmouthsadv|The House of Sealed Mouths]].
+  :::
+
 ### The Hunger
 
 Every damut hungers for the flesh and blood of the living. It gains nothing from feeding: the flesh brings no sustenance or healing and passes through or lies rotting in a gut that no longer works. The hunger belongs to the broken soul, a futile attempt to take back the life it has lost. Blood draws it most, and a damut follows a bleeding man with particular intensity; warmth, breath and flesh all draw it. It prefers the living flesh and blood of its own kind before all others. Dead flesh and spilled blood do not attract it.

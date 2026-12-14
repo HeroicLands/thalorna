@@ -30,6 +30,16 @@ data:
       who: [{ref: affiliation-empireakhlth, role: actor}, {ref: affiliation-okharis, role: victim}]
       unresolved:
         - "what was given, and whether as tribute or guest-price; the Khelathi record keeps no sum"
+    - id: takoroaccession
+      when: ~629
+      kind: accession
+      depth: local
+      sources: [being-takorozanethar, affiliation-okharis]
+      summary: >-
+        Isoreth Zanethar dies and the kingship of Okharis comes to his son Tákoro Zanethar by descent, in the year the son is thirty; the Oracle's anointing makes it his in full.
+      standing: reconstructed
+      unresolved: ["the year of the anointing"]
+      who: [{ref: being-takorozanethar, role: ruler}]
 ---
 
 Okharis keeps no founding date, and its account of itself begins with a flame. A kingdom of herds and rain became one realm under three temple-cities, and its history touches the empire and Bethua at the frontier.
@@ -57,6 +67,16 @@ The one recorded attempt to bring Okharis under the empire's hand came in the ye
 ## The Eastern Clans and Bethua
 
 The frontier clans of the east pay tribute to the authorities of Bethua in exchange for grazing rights. Bethua won its independence from Pelagora about 535 AF with Khelathi gold and engineers ([[lore-bethuasep|the Separation of Bethua]]), and the patronage that war created is Bethua's own; Okharis keeps no patron.
+
+## The Kings
+
+The kingship passes by descent and is made whole by the Oracle's anointing. The record names the reigning King and his father, and gives no year for either reign; the one date follows from the son's age when his father died. The kings before them are not recorded.
+
+| King                                            | Reign as the notes give it                                                                                                                                        | Source                                    | Standing      |
+| ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- | ------------- |
+| the kings before Isoreth                        | not recorded                                                                                                                                                      | [[affiliation-okharis\|Okharis]]          | —             |
+| [Isoreth Zanethar]{.name data-type="being/npc"} | years not recorded; King until his death, when his son was thirty                                                                                                 | [[being-takorozanethar\|Tákoro Zanethar]] | single-source |
+| [[being-takorozanethar\|Tákoro Zanethar]]       | King by descent from his father's death at about 629, when he was thirty, and in full from the anointing; his birth is 599 and no year is given for the anointing | [[being-takorozanethar\|Tákoro Zanethar]] | reconstructed |
 
 ## What It Left {#what-it-left}
 

@@ -49,7 +49,7 @@ data:
       kind: miscgear
       system: {weight: 1}
     - key: embalmingmaterials
-      name: "Embalming materials (natron, unguents)"
+      name: "Embalming materials (salt, unguents)"
       kind: miscgear
       system: {weight: 2}
     - key: cookingherbs
@@ -136,7 +136,7 @@ sohl:
       type: miscgear
       system: {shortcode: herbalmedicines, weight: 1, value: 100, durability: 3}
     - key: embalmingmaterials
-      name: Embalming materials (natron, unguents)
+      name: Embalming materials (salt, unguents)
       type: miscgear
       system: {shortcode: embalmingmaterials, weight: 2, value: 100, durability: 3}
     - key: cookingherbs

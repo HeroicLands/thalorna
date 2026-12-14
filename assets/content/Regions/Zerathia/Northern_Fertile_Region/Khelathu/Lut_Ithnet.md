@@ -26,7 +26,7 @@ The house dwindled, as houses do. The last _Zabet'lutu_ of the line, [Zabegulu]{
 - **The basin and the water-gate.** A stone basin at the canal's end, a stair down to it, and a bronze gate that opens on the preparation hall. The basin is dry to the stones. Drain mouths open in the basin wall, each big enough for a crawling man, with a dark crust on their lips.
 
 :::secret {title="The drains"}
-The drains run from the gutters of the preparation hall, under the basin, to the canal. They are tight crawl-ways, and they are the one way into the hall that does not pass through the house. The crust on their lips is old resin and natron washed down from the tables.
+The drains run from the gutters of the preparation hall, under the basin, to the canal. They are tight crawl-ways, and they are the one way into the hall that does not pass through the house. The crust on their lips is old resin and salt washed down from the tables.
 :::
 
 - **The gatehouse.** The steward receives visitors at the bronze gate in the house wall, standing in the shade of the gatehouse, and a tablet waits on a stand there for the receipt the house asks of anyone who brings it business.
@@ -40,7 +40,7 @@ The receipt is one short line in Qalezu beneath a block in the sacred hand. The 
 :::
 
 - **The upper house.** Guest rooms over the hall, the steward's office, the record room with its shelves of tablets in clay jars, the kitchen, the servants' quarters and an offering chapel facing the cliff. Along the passage from the record room is a door with a new bronze lock, on the room where the dead of the house once waited for the hall below.
-- **The preparation hall.** A long, low hall below the house, cut back into the rock, with natron beds, embalming tables, drains that run out under the basin to the canal, and bronze partitions on tracks that close the hall into bays. A light-shaft opens to the sky above the main table. Its bronze shutter is new.
+- **The preparation hall.** A long, low hall below the house, cut back into the rock, with salt beds, embalming tables, drains that run out under the basin to the canal, and bronze partitions on tracks that close the hall into bays. A light-shaft opens to the sky above the main table. Its bronze shutter is new.
 
 :::secret {title="The light-shaft"}
 The shutter is bolted from below. Between mid-morning and mid-afternoon, opened, it drops a shaft of sun across the main table, and the steward cannot cross it without great cost. Out of those hours it shows only stars.

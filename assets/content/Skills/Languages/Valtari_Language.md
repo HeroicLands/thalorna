@@ -125,7 +125,7 @@ data:
     - form: durasu
       class: "n"
       field: "Ship, sea and road"
-      gloss: "salt; Helonik _duras_, natron"
+      gloss: "salt; Helonik _duras_, washing-salt"
     - form: ula
       class: n
       field: Ship, sea and road

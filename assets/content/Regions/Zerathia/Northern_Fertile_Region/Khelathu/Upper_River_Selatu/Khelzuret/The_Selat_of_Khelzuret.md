@@ -76,7 +76,7 @@ data:
       stronghold: null
       population: {actual: 540}
       market: local
-      notes: "Mound of Unguent. A west-bank village beside the resin-stores, whose people carry resin and natron to the embalmers' workshops."
+      notes: "Mound of Unguent. A west-bank village beside the resin-stores, whose people carry resin and salt to the embalmers' workshops."
     - settlement: Wal-Nelgat
       polity: affiliation-selatkhelzrt
       location: place-khelzuretslt

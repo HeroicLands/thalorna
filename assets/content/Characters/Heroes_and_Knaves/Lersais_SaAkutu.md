@@ -66,7 +66,7 @@ data:
       kind: miscgear
       system: {weight: 1}
     - key: bronzeandgold
-      name: Bronze and gold ceremonial khopesh (court occasions)
+      name: Bronze and gold ceremonial sickle-sword (court occasions)
       kind: miscgear
       system: {weight: 1}
     - {key: stdrtns, model: miscgear-stdrtns, kind: miscgear, system: {quantity: 3}}
@@ -153,7 +153,7 @@ sohl:
       type: miscgear
       system: {shortcode: goldpectoralcollar, value: 50, weight: 1, durability: 3}
     - key: bronzeandgold
-      name: Bronze and gold ceremonial khopesh (court occasions)
+      name: Bronze and gold ceremonial sickle-sword (court occasions)
       type: miscgear
       system: {shortcode: bronzeandgold, value: 25, weight: 1, durability: 3}
     - {key: stdrtns, model: thalorna-sohl-miscgear-stdrtns, system: {quantity: 3}}
@@ -485,7 +485,7 @@ sohl:
 
 ![[lersaissaaqt|Lersais Sa'Akutu]]{float=top-left}
 
-Lersais is a big, heavy-framed man of 6'2" with weathered olive skin, black hair and dark amber eyes under arched brows. His cheekbones are high, his nose straight and narrow and his chin pointed, and he holds his face still enough that other men fill the silence for him. In the drill-grounds he wears a plain soldier's kilt and breastplate and carries nothing he does not use. At court he wears the gold pectoral collar of his rank and a gold-headed mace, and the ceremonial bronze-and-gold khopesh hangs at his side on formal days. A large chest of documents and seals goes with him, with a leather case of campaign maps, a folded battle standard and a reinforced quiver.
+Lersais is a big, heavy-framed man of 6'2" with weathered olive skin, black hair and dark amber eyes under arched brows. His cheekbones are high, his nose straight and narrow and his chin pointed, and he holds his face still enough that other men fill the silence for him. In the drill-grounds he wears a plain soldier's kilt and breastplate and carries nothing he does not use. At court he wears the gold pectoral collar of his rank and a gold-headed mace, and the ceremonial bronze-and-gold sickle-sword hangs at his side on formal days. A large chest of documents and seals goes with him, with a leather case of campaign maps, a folded battle standard and a reinforced quiver.
 
 # Dossier {#dossier}
 
