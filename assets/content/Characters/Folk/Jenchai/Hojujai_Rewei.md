@@ -3,7 +3,7 @@ shortcode: reweihojujai
 name: {full: Hojujai Rewei, en: [Rewei, Lady Rewei, Dawn Jade]}
 type: being
 subType: npc
-description: "The widow of the last Teng Ja, thirty-eight, who has governed Hojujai as regent for her son since 629 AF and holds the house on a reading of the mountain that the next tremor can reverse."
+description: "The widow of the last Teng Ja, thirty-nine, who has governed Hojujai as regent for her son since 629 AF and holds the house on a reading of the mountain that the next tremor can reverse."
 tags: []
 data:
   icon: icon-person
@@ -387,7 +387,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Hojujai Rewei is a 38-year-old woman who stands 5'5" tall and is of light build. She has light skin, a clear complexion, long black hair worn bound low and dark brown eyes that do not leave the person speaking. The keys of the castle and its granary hang at her sash, and a white cord marks mourning for her husband.
+Hojujai Rewei is a 39-year-old woman who stands 5'5" tall and is of light build. She has light skin, a clear complexion, long black hair worn bound low and dark brown eyes that do not leave the person speaking. The keys of the castle and its granary hang at her sash, and a white cord marks mourning for her husband.
 
 # Dossier {#dossier}
 

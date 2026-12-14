@@ -3,7 +3,7 @@ shortcode: weilengjnch
 name: {full: Weileng, en: [Emperor Weileng, Jade Dawn]}
 type: being
 subType: npc
-description: "The nineteen-year-old Emperor of Jenchai, enthroned at eleven in the peace that ended the War of the Empty Seat, who has not conferred the vacant office of Teng Ja while the houses petition him for it."
+description: "The twenty-year-old Emperor of Jenchai, enthroned at eleven in the peace that ended the War of the Empty Seat, who has not conferred the vacant office of Teng Ja while the houses petition him for it."
 tags: []
 data:
   icon: icon-person
@@ -391,7 +391,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Weileng is a 19-year-old man who stands 5'8" tall and is of light build. He has golden skin, a smooth complexion, long black hair bound under the court's black cap, and dark brown eyes. He wears a jade ring on his sword hand and the Emperor's robes, which are heavier than he is, and he lets a silence stand until the other speaker fills it.
+Weileng is a 20-year-old man who stands 5'8" tall and is of light build. He has golden skin, a smooth complexion, long black hair bound under the court's black cap, and dark brown eyes. He wears a jade ring on his sword hand and the Emperor's robes, which are heavier than he is, and he lets a silence stand until the other speaker fills it.
 
 # Dossier {#dossier}
 

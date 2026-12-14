@@ -57,7 +57,7 @@ Every year the New Year begins at dawn on the summit of [[place-zojai|Zojai]], w
 
 ## The Situation and the Stakes {#the-situation}
 
-**The vacancy.** Teng Ja is the Emperor's sword-arm. The Emperor confers it on a Dauzhwo who has brought enough of the others to heel, and only he can confer it. [[being-weilengjnch|Weileng]] is nineteen and of age, and the eight Dauzhwo are testing whether he rules or is ruled. The office has not been conferred, and every house is waiting on one act that it cannot make for him.
+**The vacancy.** Teng Ja is the Emperor's sword-arm. The Emperor confers it on a Dauzhwo who has brought enough of the others to heel, and only he can confer it. [[being-weilengjnch|Weileng]] is twenty and of age, and the eight Dauzhwo are testing whether he rules or is ruled. The office has not been conferred, and every house is waiting on one act that it cannot make for him.
 
 **The favorite.** [[being-henzoshuiwo|Shuiwojai Henzo]] has covered the court's shortfall with his silver for three years, so the court is in his debt, and he has petitioned for the office. The Emperor has answered with a sealed letter that only he and the hands that sealed it have read. The houses that fear an office bought with money are the houses Henzo needs.
 
@@ -77,13 +77,13 @@ The stakes are the balance of the Nine, the Emperor's standing among his lords, 
 ## Who Moves It {#who-moves-it}
 
 [[being-weilengjnch|Weileng]], Emperor of Jenchai
-: Nineteen, patient, formal and watchful, enthroned at eleven. He issues the patent of every mountain and has a household guard and no other force. He has not conferred the office, and he lets a silence stand until the other speaker fills it.
+: Twenty, patient, formal and watchful, enthroned at eleven. He issues the patent of every mountain and has a household guard and no other force. He has not conferred the office, and he lets a silence stand until the other speaker fills it.
 
 [[being-fuzoretired|Fuzo]], the Retired Emperor
 : His father, who abdicated as the price of the peace and took vows. His household in Lengwou costs more than the court can pay, and the lords resent it. He advises and holds no authority, and a house that wins his ear has a voice the throne hears.
 
 [[being-henzoshuiwo|Shuiwojai Henzo]], Dauzhwo of Shuiwojai
-: Forty-seven, hearty and calculating, who speaks to envoys as a creditor. He leads the Strait bloc, holds the court's debt and wants the office.
+: Forty-eight, hearty and calculating, who speaks to envoys as a creditor. He leads the Strait bloc, holds the court's debt and wants the office.
 
 [[being-hojarinjai|Rinjai Hoja]], Dauzhwo of Rinjai
 : Twenty-nine, a raider lord sworn to Henzo, who holds a Tantsou prefect that the court wants returned and Henzo wants ransomed.
