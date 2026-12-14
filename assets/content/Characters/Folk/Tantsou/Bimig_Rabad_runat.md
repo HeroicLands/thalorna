@@ -21,17 +21,19 @@ data:
   species: flkkhazar
   born: "304.198"
   died: null
-  height: 4' 7"
-  weight: 140 lbs
+  height: 5' 0"
+  weight: 122 lbs
   frame: medium
   appearance:
-    eye_color: green
-    hair_color: grey
     skin_color: pale
     complexion: [weathered, clear]
-    hair_style: braided
-    facial_hair: none
-    extra_features: [fingertips callused flat by wire and knots]
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features:
+      - digits callused flat by wire and knots
+      - a tally-cord of knotted copper wire wound about the right forearm
   packFolder: ankaristantsou
 sohl:
   items:
@@ -370,7 +372,7 @@ sohl:
             shockValue: 2
             probWeight: 20
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-      weight: {base: 140, calc: "140"}
+      weight: {base: 122, calc: "122"}
       reachBase: 0
       bodyScaleBase: 1
       personalFatigue: "enc + 5"
@@ -387,7 +389,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Bimig Rabad-runát (_BEE-meeg rah-bahd-roo-NAHT_) is a Khazár woman of 4'7" and medium build, with pale skin, gray hair braided up under a close cap, clear green eyes and a clean-shaven chin. A tally-cord of knotted copper wire is wound about her right wrist, and she touches it when she is counting. She dresses as a prosperous artisan of the basins, in dark wool with a plain belt, and carries no weapon.
+Bimig Rabad-runát (_BEE-meeg rah-bahd-roo-NAHT_) is a Khazár woman of 5'0" and medium build, with clear pale skin, fan ears, a slit for a mouth and three slits on each side of her neck. Her digits are callused flat by wire and knots. A tally-cord of knotted copper wire is wound about her right forearm, and she runs her digits along it when she is counting. She dresses as a prosperous artisan of the basins, in dark wool with a plain belt, and carries no weapon.
 
 # Dossier {#dossier}
 
@@ -399,7 +401,7 @@ Bimig is an elder of the house of [Rabad-runát]{.name data-type="affiliation/li
 
 Bimig kept her house's ledgers for a century before the council sent her to the gate. She knows what the stronghold's iron fetches in the basins, what the villages owe it and what the caravans pay the oasis-holders beyond the pass, and she has never been caught in a sum.
 
-The gate on the western pass is the one the stronghold's people keep, and she has watched the oasis-holders' tolls rise with every thin season of the garrison. She holds that the tolls are a measure of how thin the frontier is, and she has begun sending her tally to the council in place of her opinion.
+The gate on the western pass is the one the stronghold's people keep, and she has followed the oasis-holders' tolls as they rose with every thin season of the garrison. She holds that the tolls are a measure of how thin the frontier is, and she has begun sending her tally to the council in place of her opinion.
 
 ## Psyche
 

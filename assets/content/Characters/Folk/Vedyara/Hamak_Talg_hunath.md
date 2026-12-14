@@ -19,17 +19,19 @@ data:
   species: flkkhazar
   born: "300.140"
   died: null
-  height: 4' 7"
-  weight: 145 lbs
+  height: 5' 0"
+  weight: 132 lbs
   frame: heavy
   appearance:
-    eye_color: dark_brown
-    hair_color: dark_brown
-    skin_color: medium
+    skin_color: pale
     complexion: [rough]
-    hair_style: knotted
-    facial_hair: full_beard
-    extra_features: [a right thumb flattened broad by years on the sounding hammer]
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features:
+      - the opposed digit of her right hand flattened broad by years on the sounding hammer
+      - a band of lime-white paint on each forearm
   packFolder: ankarisvedyara
 sohl:
   items:
@@ -363,7 +365,7 @@ sohl:
             shockValue: 2
             probWeight: 20
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-      weight: {base: 145, calc: "145"}
+      weight: {base: 132, calc: "132"}
       reachBase: 0
       bodyScaleBase: 1
       personalFatigue: "enc + 5"
@@ -380,7 +382,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Hamak Talg-hunáth (_HAH-mahk tahlg-hoo-NAHTH_) is a Khazár woman of about three hundred and forty years, 4'7" and of heavy build, with medium, rough skin, dark brown hair knotted at the nape, a full dark brown beard and dark brown eyes. Her right thumb is flattened broad by years on the sounding hammer, which she wears on a cord around her neck, and she wears a coat of felted wool stiff with the lime of the channels.
+Hamak Talg-hunáth (_HAH-mahk tahlg-hoo-NAHTH_) is a Khazár woman of about three hundred and forty years, 5'0" and of heavy build, with pale, rough skin and a band of lime-white paint on each forearm. She has no eyes and no nose, and her fan ears tip toward any wall she passes. The opposed digit of her right hand is flattened broad by years on the sounding hammer, which she wears on a cord around her neck. She knows the channels by the ground under her pads and by the note the hammer rings back, and she wears a coat of felted wool stiff with the lime of the channels.
 
 # Dossier {#dossier}
 

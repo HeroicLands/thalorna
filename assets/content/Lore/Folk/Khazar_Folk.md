@@ -3,7 +3,7 @@ shortcode: flkkhazar
 name: {full: Khazár Folk, en: [The Deep Folk, The Stone-Wrights, The Under-Kin]}
 type: lore
 subType: folk
-description: "The Deep Folk: a nearly blind elder people who hear through stone and sleep two years in three, in cliff cities that wake for a decade on stores their guardians and human wardens lay up while they sleep."
+description: "The Deep Folk: an eyeless elder people who know the world by smell, by the ground and by sound, and sleep two years in three, in cliff cities that wake for a decade on stores their guardians and human wardens lay up while they sleep."
 tags: [lore, lineage]
 data:
   packFolder: settinglore
@@ -27,13 +27,61 @@ Holds
 
 The **Khazari** are the second of the elder races, and most of them spend two years in every three asleep. A Khazari hold is a city in a cliff, cut where the ores and stones they value lie in ground too poor to feed it. For about two decades at a stretch most of its people lie asleep in their chambers, while a few of their own and the humans of the valleys below fill its storehouses; then the city wakes, lives for about a decade on what was stored, and sleeps again. A Khazár lives ninety to a hundred and ten years awake, and those years are spread across two hundred and seventy to three hundred and thirty years of the calendar.
 
-Like the Senali, the Khazari are a rumor to most humans. Miners and mountain folk tell of tunnels that wind the way water would, of a cliff that stood silent for twenty years and then rang with hammers for ten, and of figures with pale, filmed eyes who stood barefoot on the rock and turned their heads to listen to a traveler long before he saw them. The names the Deep Folk and the Under-Kin are human names, drawn from what humans saw of mines and tunnels. Educated city-dwellers dismiss these stories as superstition, which suits the Khazari perfectly.
+Like the Senali, the Khazari are a rumor to most humans. Miners and mountain folk tell of tunnels that wind the way water would, of a cliff that stood silent for twenty years and then rang with hammers for ten, and of pale, hairless figures with smooth faces and great fanned ears who crouched on the bare rock and turned their heads toward a traveler long before he saw them. The names the Deep Folk and the Under-Kin are human names, drawn from what humans saw of mines and tunnels. Educated city-dwellers dismiss these stories as superstition, which suits the Khazari perfectly.
 
-## Nature
+## Nature {#nature}
 
-The Khazari are nearly blind. Their eyes are small, pale and filmed, good for telling light from dark and a moving shape from a still one, and for little else. They perceive the world through what it does to stone: the broad, bare palms of their hands and the bare soles of their feet read a tremor in the rock, and a Khazár on a cliff ledge hears a mule on the track below, a cart on a bridge and a pick in a mine across the valley. They speak low, in tones that carry through rock better than through air, so two Khazari in different halls of one hold can talk through the wall between them. Open country is hard going for them: wind, rain and running water are noise, and full daylight is glare. Humans have been their eyes above ground for as long as humans have served them.
+The Khazari have no eyes. Their skin feels light, even very little of it, so a Khazár knows lamplight from darkness and day from night, and sees nothing. They know the world first by smell and by the ground. The broad, bare pads of all four limbs read a tremor in the rock, a low sound from the chest goes out through the stone and comes back, and a Khazár on a cliff ledge knows of a mule on the track below, a cart on a bridge and a pick in a mine across the valley. Sound in the air tells them less, and serves for detail close at hand. They speak low, in tones that carry through rock better than through air, so two Khazari in different halls of one hold can talk through the wall between them. Open country is hard going for them: wind, rain and running water are noise, and full daylight is a glare on the skin.
 
 The Khazari and humans are different kinds, and they cannot have children together. There is no half-Khazár and no human line with Khazari blood in it, whatever a song or a family story claims.
+
+### The Body {#body}
+
+A Khazár is about the size of a human, broad and powerful, with a digger's build. The shoulders are heavy, the forearm is heavier than the upper arm, and the shoulder girdle is wide and flexible on a spine that bends. The arms are nearly as long as the legs, as an ape's are, so the body works as well on four limbs as on two.
+
+Each of the four limbs ends in four digits, which the Khazari call _tald_, and on every limb one of the four is set opposite the others. The Khazari count the four limbs as alike and have no separate idea of a foot. Four digits on each of four limbs make sixteen, and that is why the Khazari count in sixteens, as the [[doc-khazariadvguide|Khazari Adventurer's Guide]] describes. The pads of the limbs are thick and the digits long enough for fine work. The digging claw of each digit is a blunt, hard nail with an edge like a trowel, and the outer edge of the hand and forearm is a ridge of bone, used to split and tap stone. The hind limbs are broad, flat and very sensitive, and a Khazár standing upright stands wide.
+
+The chest is deep and round as a barrel. It carries the low sound of the diaphragm, the reserves of the long sleep and a slow breath. The neck is short and thick, and the head sits low and wide on it.
+
+The face is smooth in the middle, with no eyes and no nose. The mouth is a slit with no lips and no chin, and it is used only for eating. Large ears like fans stand at the sides of the head, and below them, at the sides of the neck, are the slits.
+
+The skin is pale, almost colorless, thick and leathery where it meets rock. The light-sensing skin lies on the face, the scalp and the back, where nothing scrapes it. A Khazár has no hair on the scalp or the body and no beard, since hair would shade the light-sensing skin, muffle sound and trap dust. A few stiff sensory whiskers grow at the edges of the slits, on the brow ridge and along the outer forearm. A Khazár's personal marks go on the skin and the body: scars, paint, carved bands, and rings and clasps worn on the arms and on the ridge of the hand.
+
+### The Slits {#slits}
+
+Three slits lie on each side of the neck below the ears, six in all. The Khazari call them together the _huhavath_, and the six words _gamd_, _ganb_ and _galg_ on the left and _ramd_, _ranb_ and _ralg_ on the right probably name each slit, as people have a name for each finger. From outside the slits look like gills, and a slit and a gill are one kind of feature; the difference is what passes through them, and the slits pass air.
+
+A Khazár breathes, smells and speaks through the slits. Their edges fold and pucker as lips do, upright instead of across, so the labials of Khazari speech are made at the neck. The ear folds and the head carried low shelter them, and they keep out dust. They give the Khazari a great sense of smell, and the whiskers at their edges feel the air that moves through them.
+
+### The Ear {#the-ear}
+
+The ears are large and fanned, and folds in them close to muffle a loud sound. Glands near the ears make high sounds, up into pitches no human hears, and the diaphragm makes and takes in low ones, down below hearing.
+
+Smell and the ground lead. The low sound and the tremor in the rock give the large picture at long range, in coarse detail; short bursts of high sound give fine detail close by; smell and the skin's sense of light supply the rest. A Khazár uses all of it as a human uses sight, within its ranges and without effort.
+
+Its limits are noise and deadness: a loud or busy place, a sound loud enough to close the ear folds, and anything that swallows sound, such as wool, snow and thick cloth. A deafened Khazár is as good as blind.
+
+The [[lore-flkcharvad|Charvad]] of Velanthia also lack sight, and they know the world by sound; hearing is their sense, and a mind that hears together is theirs alone. The Khazari's senses are smell, the ground and touch, and sound in the air is the lesser part.
+
+### Climbing {#climbing}
+
+The Khazari move equally well upright or on all four limbs, and on four they climb rock faces. Their digits find and use cracks too fine for a human to hold, the thick pads, the hand ridge and the trowel-edged nails take the grip, and touch and sounding tell them whether a hold is sound before they trust it. They are heavy, so their climbing is power and not lightness. A Khazár on four limbs has no hand free to carry a tool, and her gear rides in a harness or a pack. A hold in a cliff face needs no stairs for its own people and is hard for outsiders to reach.
+
+### Reading One Another {#reading}
+
+The Khazari read one another's mood first by scent. A Khazár's body gives off its mood in its odor, and she does not choose what it says. The second channel is a rumble from the diaphragm, below human hearing. The visible signs, a movement of the ear folds or a flutter at the slits, count for little among the Khazari unless close sounding picks them up. They are the only signs a human can see, so a human reads a Khazár by the least of the channels.
+
+### The Lie Sense {#lie-sense}
+
+A Khazár can almost always tell when a human is lying. The cause is smell: a person who means to deceive gives off a scent of it. A person who sincerely believes a falsehood gives off no such scent, so what the Khazari detect is the intent to deceive and not an untrue fact. The Khazari know that it is smell. The human sources describe it as something uncanny, and none of them names smell. A human who means to beat it tries illness, strong scents, drugs or a sincere belief in the falsehood.
+
+Among the peoples that deal with holds, in [[affiliation-tantsouempr|Tantsou]], in [[place-eilwith|Eilwìth]] and among the warden families of [[place-vedyarargn|Vedyara]], the Khazari stand openly as witnesses, arbiters and negotiators. To most humans they are still a rumor.
+
+The same sense makes human crowds hard for them to bear. Humans generally reek, and a crowd of them is extremely unpleasant to a Khazár. Most Khazari refuse to enter a human home, politely where they can, and meet a human outdoors or at a doorway, and most will not stay long in a town or a city.
+
+### The Grukar {#grukar}
+
+The Khazari smell the [[lore-grukarfolk|Grukar]]. The slits read the pheromones and hormones of a nest, and hear no words in it. The smell carries only a short way and unevenly through tunnels, and a sleeper smells nothing, so a hold cannot detect a nest reliably. The Grukar, for their part, feel the Khazari's low sounding through the rock as vibration. Both peoples dig, and a worked hold is ready-made room for a brood, which is one reason the Grukar favor taking Khazari sites.
 
 ### The Slumber
 
@@ -106,7 +154,7 @@ The Khazari built one thing that all their other work was measured against, and 
 
 Khazartúrn was raised in 5123 BF and stood close to twenty-seven centuries—the seat of an entire people's craft-records, and the finest archive in the world at a date when humanity had not yet built a city anywhere. In **2427 BF**, in one of its slumbers, it was destroyed by a Senali outlaw wielding [[miscgear-secondvoice|the Second Voice]]—a relic that takes [[lore-grukarfolk|Grukar]] from their spawners and commands them directly, and so produced the one thing Grukar biology otherwise forbids: an army. The city was asleep. Its guardians held the gates and the refuge door and failed, and the sleepers died in their chambers without waking. The horde killed **everyone**—thirty thousand, the whole population—and is the worst thing that has ever happened to the Deep Folk on Thalorna. Afterward the other holds came, carried the fallen guardians to the chambers of their houses and left the sleepers where they lay, there being nothing like enough tombs; they cleaned the city to the condition it had been kept in and **sealed it for all generations**. Khazartúrn is not a ruin. It is intact, in good order, and full of its people: the greatest work of Khazari hands, and now the greatest grave in the world. The city outlived the whole of human prehistory by a margin nobody has ever remarked on: it fell about seventy years after [[affiliation-tantsouempr|Tantsou]] opened the dynastic record that is still the oldest human archive anyone can read, and not a line of that archive mentions it.
 
-No Khazár now alive saw Khazartúrn fall, or knew anyone who did: the three thousand years since are ten full Khazari lives laid end to end. The grudge belongs to the institution. The account of the fall is kept in the working archive of every hold and read at intervals, and it is the single most useful thing to know about how the Deep Folk behave. They are patient with everything in the world except Grukar, whom they kill on sight, everywhere, without deliberation—knowing perfectly well that the Grukar were compelled and chose none of it.
+No Khazár now alive lived through the fall of Khazartúrn, or knew anyone who did: the three thousand years since are ten full Khazari lives laid end to end. The grudge belongs to the institution. The account of the fall is kept in the working archive of every hold and read at intervals, and it is the single most useful thing to know about how the Deep Folk behave. They are patient with everything in the world except Grukar, whom they kill on first contact, everywhere, without deliberation—knowing perfectly well that the Grukar were compelled and chose none of it.
 
 A sleeping city cannot defend itself. Its sleepers cannot be roused in time to fight, its guardians are few, and an army that arrives without warning is the one thing it cannot survive. The Second Voice made the Grukar such an army, and the relic, recovered by the Senali and then lost at sea, has never been found again. The Khazari doctrine is prevention: **Grukar are ammunition**, and the only defense is that there be none within reach of a hold.
 
@@ -140,11 +188,11 @@ The slumber is the one thing every Khazár shares, and the Khazari quarrel over 
 
 ## Relations with Humanity
 
-The Khazari's relationship with humanity is narrower than the Senali's and deeper. Where the Senali are at least occasionally gracious—granting shelter to travelers, offering cryptic guidance—the Khazari do not seek human contact, do not accept human visitors, and do not negotiate or communicate with human governments. They depend on humans all the same. Every lived-in hold has its warden families in the valleys below: they farm for its storehouses, carry its stores up while it sleeps, guard its approaches beside its guardians, and factor for it in human markets.
+The Khazari's relationship with humanity is narrower than the Senali's and deeper. Where the Senali are at least occasionally gracious—granting shelter to travelers, offering cryptic guidance—the Khazari do not seek human contact, do not accept human visitors, and beyond the peoples that deal with holds do not negotiate or communicate with human governments. They depend on humans all the same. Every lived-in hold has its warden families in the valleys below: they farm for its storehouses, carry its stores up while it sleeps, guard its approaches beside its guardians, and factor for it in human markets.
 
-Very rarely—perhaps a handful of times in a human generation—a Khazár will appear in a human settlement. A solitary figure, heavily cloaked, led by a human guide, who buys specific materials (certain ores, certain chemicals, occasionally food that the holds cannot produce), pays in fine worked metal, says nothing beyond what the transaction requires, and leaves. These encounters are so rare that they are remembered for decades in the communities where they occur.
+Very rarely—perhaps a handful of times in a human generation—a Khazár will appear in a human settlement. A solitary figure, heavily cloaked, led by a human guide, who buys specific materials (certain ores, certain chemicals, occasionally food that the holds cannot produce), pays in fine worked metal, says nothing beyond what the transaction requires, does its business outdoors or at a doorway, and leaves the same day. These encounters are so rare that they are remembered for decades in the communities where they occur.
 
-No human _realm_ except Tantsou has a sustained relationship with them, no human scholar has been invited into a hold, and no crown on Thalorna has ever received an embassy from one. In Tantsou the Khazari are in charge of the key parts of the empire's great wall, [[place-tantsouwall|the Palewall]], whose living focus the Senali grew and whose northern stone the Khazari and the Senali engraved with sigils, and the empire's granaries fill their storehouses; see [[lore-elderraces|Elder Races]].
+Apart from the peoples that deal with holds, no human _realm_ has a sustained relationship with them, no human scholar has been invited into a hold, and no crown on Thalorna has ever received an embassy from one. In Tantsou the Khazari are in charge of the key parts of the empire's great wall, [[place-tantsouwall|the Palewall]], whose living focus the Senali grew and whose northern stone the Khazari and the Senali engraved with sigils, and the empire's granaries fill their storehouses; see [[lore-elderraces|Elder Races]].
 
 The best known of the warden peoples is that of the [[lore-vardain|Vardain]] of Eilwìth, who have lived beneath Vorgald for millennia: they farm for the hold, factor for it in human markets, and are protected by it, and Khazari engineers work openly in their valleys. It is a closer and older relationship than [[place-elavendre|Élavendre]]'s with the Senali, and almost nobody outside those valleys knows it exists. The other lived-in holds keep ties of their own with the peoples who feed them, and keep them as quietly.
 

@@ -25,7 +25,7 @@ data:
         reach:
           - place: place-ironfells
             how: >-
-              the hold in these mountains had stood seven centuries when the account reached it, and has killed Grukar on sight ever since without waiting to be asked
+              the hold in these mountains had stood seven centuries when the account reached it, and has killed Grukar on first contact ever since without waiting to be asked
             knowledge: named
           - place: place-eilwith
             how: >-
@@ -36,7 +36,7 @@ data:
             knowledge: named
           - place: place-grkrhlmrgn
             how: >-
-              colonies are killed on sight by a people that has never negotiated with anybody, for a reason no Grukar has ever been told
+              colonies are killed on first contact by a people that has never negotiated with anybody, for a reason no Grukar has ever been told
             knowledge: unlinked
           - place: place-xerathia
             how: >-
@@ -109,5 +109,5 @@ theirs used it; and they hunted him down themselves, took a long time about it, 
 nothing. Both positions are defensible and neither survives contact with the other. Only on
 [[place-eilwith|Eilwìth]], where the two peoples were already neighbors, did anybody try to repair it.
 
-The relic was never recovered a second time, which is why the Khazari kill Grukar on sight everywhere,
+The relic was never recovered a second time, which is why the Khazari kill Grukar on first contact everywhere,
 knowing perfectly well that the Grukar were its first victims and chose none of it.

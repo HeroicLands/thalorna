@@ -98,7 +98,7 @@ The hold is divided over it. [[being-halabhmkdnk|Halab Hamk-dunák]] wants the n
 
 ## Arms {#arms}
 
-The hold's defense is its cliff, its watch and its refuge, and its people kill Grukar on sight as every hold does. The empire leaves it alone on condition that its people help defend the empire in war.
+The hold's defense is its cliff, its watch and its refuge, and its people kill Grukar on first contact as every hold does. The empire leaves it alone on condition that its people help defend the empire in war.
 
 ## Holdings {#holdings}
 

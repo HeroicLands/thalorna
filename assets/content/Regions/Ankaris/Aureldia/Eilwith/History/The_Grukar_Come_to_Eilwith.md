@@ -26,7 +26,7 @@ data:
             how: the frontier steadings of the east budget losses to the forest edge as a standing cost
             knowledge: named
           - place: place-vorgald
-            how: the hold's rule of killing Grukar on sight, kept since Khazartúrn, finds new work on the island
+            how: the hold's rule of killing Grukar on first contact, kept since Khazartúrn, finds new work on the island
             knowledge: named
           - place: place-aldorathrgn
             how: the crown mounts formal campaigns against them about a dozen times in the centuries that follow, each declared a success
@@ -70,7 +70,7 @@ The [[lore-flkkhazar|Khazari]] of [[place-vorgald|Vorgald]] kill Grukar without 
 
 - **The forest peoples' war.** A war without campaigns or treaties, fought in every generation by everyone who lives in the interior.
 - **The Wiindmarch's losses.** A standing line in the steadings' accounts.
-- **Vorgald's rule.** Kill on sight, wherever found.
+- **Vorgald's rule.** Kill on first contact, wherever found.
 - **Aldorath's campaigns.** Perhaps a dozen, each declared a success, none visibly a difference.
 
 ## See Also {#see-also}

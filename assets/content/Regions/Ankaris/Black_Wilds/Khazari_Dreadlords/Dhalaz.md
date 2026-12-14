@@ -23,7 +23,7 @@ data:
 
 # Appearance {#appearance}
 
-Dhalaz was a Khazár woman, with the filmed, pale eyes and the bare, broad palms of her people.
+Dhalaz was a Khazár woman, with no eyes, the pale, hairless skin and the broad, four-fingered palms of her people.
 
 # Dossier {#dossier}
 

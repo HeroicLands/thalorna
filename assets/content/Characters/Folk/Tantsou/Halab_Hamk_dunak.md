@@ -21,17 +21,20 @@ data:
   species: flkkhazar
   born: "339.275"
   died: null
-  height: 4' 8"
-  weight: 150 lbs
+  height: 5' 0"
+  weight: 142 lbs
   frame: heavy
   appearance:
-    eye_color: blue
-    hair_color: brown
     skin_color: pale
     complexion: [weathered, scarred]
-    hair_style: braided
-    facial_hair: short_beard
-    extra_features: [three fingers on the right hand set crooked by frost]
+    face_shape: broad
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features:
+      - three digits on the right hand set crooked by frost
+      - a ring of braided iron on the left forearm
   packFolder: ankaristantsou
 sohl:
   items:
@@ -370,7 +373,7 @@ sohl:
             shockValue: 2
             probWeight: 20
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-      weight: {base: 150, calc: "150"}
+      weight: {base: 142, calc: "142"}
       reachBase: 0
       bodyScaleBase: 1
       personalFatigue: "enc + 5"
@@ -387,7 +390,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Halab Hamk-dunák (_HAH-lahb hahmk-doo-NAHK_) is a Khazár woman of 4'8" and heavy build, with pale, scarred skin, brown hair braided close, a short brown beard and blue eyes. Frost has set three fingers of her right hand crooked. She wears furs over a mail shirt, and a hammer with a long haft hangs at her belt.
+Halab Hamk-dunák (_HAH-lahb hahmk-doo-NAHK_) is a Khazár woman of 5'0" and heavy build, with pale, scarred skin, fanned ears and the three slits at each side of her neck, whose whiskers stiffen at a smell on the wind. Frost has set three digits of her right hand crooked, and a ring of braided iron circles her left forearm. She wears furs over a mail shirt, and a hammer with a long haft hangs at her belt. On the wall she reads the ground through the pads of all four limbs, and the tremor of riders reaches her before any sound does.
 
 # Dossier {#dossier}
 
@@ -397,7 +400,7 @@ Halab is an elder of the house of [Hamk-dunák]{.name data-type="affiliation/lin
 
 ## Background
 
-Halab came to the watch when the riders of [[being-wogenhenzhuo|Wogen Henzhwo]] first reached the stretch below the hold, and she has kept it through three winters of raids and one of the undead. She fights the Grukar on sight and is quick to start.
+Halab came to the watch when the riders of [[being-wogenhenzhuo|Wogen Henzhwo]] first reached the stretch below the hold, and she has kept it through three winters of raids and one of the undead. She fights the Grukar on first contact and is quick to start.
 
 She has no use for the Wandwo posted in the garrisons and sees them as a second wall between the hold and the empire. She has told the council so in the council's own hearing, more than once.
 

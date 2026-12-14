@@ -19,23 +19,23 @@ data:
   species: flkkhazar
   born: "288.041"
   died: null
-  height: 4' 10"
-  weight: 165 lbs
+  height: 5' 0"
+  weight: 135 lbs
   frame: heavy
   appearance:
-    eye_color: dark_brown
-    hair_color: grey
     skin_color: pale
     complexion: [weathered, wrinkled]
-    hair_style: braided
-    facial_hair: long_beard
-    extra_features: [ink-stained fingers]
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features: [ink-stained digits]
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-The Elder of Vorgald is a Khazár woman of about three hundred and fifty years, 4'10" and of heavy build, with pale, weathered and lined skin, gray hair braided close to the head, a long gray beard bound at the end, and dark brown eyes. Her fingers are stained with ink. At the council of the hold she wears a plain mantle and keeps her house's ledger open before her under a reading lamp, and she does not look up until a question is finished.
+The Elder of Vorgald is a Khazár woman of about three hundred and fifty years, 5'0" and of heavy build, with pale, weathered and lined skin, large fanned ears and three slits on each side of the neck, their edges gone gray and stiff with age. Her digits are stained with ink. At the council of the hold she wears a plain mantle and keeps her house's ledger open before her, the pages flat under the pads of her digits, and she does not turn her head until a question is finished. The ink and the old parchment of the archive hang about her.
 
 # Dossier {#dossier}
 

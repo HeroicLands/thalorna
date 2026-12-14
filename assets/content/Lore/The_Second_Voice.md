@@ -90,7 +90,7 @@ enough to imagine what it had at stake, and it is the same blindness that later 
 decide a Khazari city did not much signify.
 
 **They dealt with him themselves.** It took a long time—a Senalo with a Grukar army is not
-concluded quickly—and the Khazari spent that time watching them not manage it. When it was finished
+concluded quickly—and the Khazari spent that time waiting for them to fail. When it was finished
 the Senali handed over nothing, explained nothing, and offered no accounting of any kind.
 
 Both positions are defensible. _Your people knew, your people did it, and your people settled it in
@@ -129,7 +129,7 @@ have. Or it is in the hands of someone who does.
 
 The Khazari assume the worst, and their doctrine follows from it: **Grukar are ammunition.** A
 sleeping city cannot defend itself, and the only defense against a weapon that may still exist is that
-there is nothing within reach of a hold for it to pick up. They kill Grukar on sight, everywhere, without exception—knowing perfectly well that the
+there is nothing within reach of a hold for it to pick up. They kill Grukar on first contact, everywhere, without exception—knowing perfectly well that the
 Grukar were the Second Voice's first victims and chose none of it.
 
 ## See Also {#see-also}

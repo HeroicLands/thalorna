@@ -19,17 +19,17 @@ data:
   species: flkkhazar
   born: "290.214"
   died: null
-  height: 4' 5"
-  weight: 135 lbs
-  frame: medium
+  height: 5' 0"
+  weight: 140 lbs
+  frame: heavy
   appearance:
-    eye_color: dark_brown
-    hair_color: black
-    skin_color: light
-    complexion: [smooth]
-    hair_style: knotted
-    facial_hair: full_beard
-    extra_features: [fingers stained black to the second joint with the archive's ink]
+    skin_color: pale
+    complexion: [leathery]
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features: [digits stained black to the second joint with the archive's ink]
   packFolder: xerathiacentralrainforests
 sohl:
   items:
@@ -363,7 +363,7 @@ sohl:
             shockValue: 2
             probWeight: 20
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-      weight: {base: 135, calc: "135"}
+      weight: {base: 140, calc: "140"}
       reachBase: 0
       bodyScaleBase: 1
       personalFatigue: "enc + 5"
@@ -380,7 +380,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Likim Lakam-mulán (_LEE-keem lah-kahm-moo-LAHN_) is a Khazár woman of about three hundred and fifty years, 4'5" and of medium build, with light, smooth skin that rarely sees the sun, black hair knotted at the nape, a full black beard and dark brown eyes. Her fingers are stained black to the second joint with the archive's ink. She wears a long coat of dark felt, and a small lamp of bronze hangs from her belt.
+Likim Lakam-mulán (_LEE-keem lah-kahm-moo-LAHN_) is a Khazár woman of about three hundred and fifty years, 5'0" and of heavy build, with pale, leathery skin that rarely meets the sun, large fanned ears and three slits on each side of the neck. Her digits are stained black to the second joint with the archive's ink. She wears a long coat of dark felt, and a small bronze lamp hangs from her belt. Her mood goes before her in her scent, and a low rumble from her chest answers a question before she speaks.
 
 # Dossier {#dossier}
 
@@ -443,5 +443,5 @@ None.
 :::
 
 :::secret
-Likim's sight is going in the lamplight. She reads the oldest hands of the record from memory now, and she has taken no apprentice who reads them. She has told no one, because a keeper who cannot read the record has no standing to read it to the council. When a case turns on an entry she has not learned by heart, the council hears what she remembers, and nobody at the table can check it.
+The pads of Likim's digits no longer feel the oldest hands of the record, the shallowest cut. She reads them from memory now, and she has taken no apprentice who reads them. She has told no one, because a keeper who cannot read the record has no standing to read it to the council. When a case turns on an entry she has not learned by heart, the council hears what she remembers, and nobody at the table can check it.
 :::

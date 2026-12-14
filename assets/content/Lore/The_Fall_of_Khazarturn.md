@@ -56,7 +56,7 @@ and [Lummáv]{.name data-type="affiliation/lineage"}, the seven that fled to Tha
 Khazari have never bothered to explain to anyone else.
 
 A **lake** lies on the valley floor below the cliff, so still that the songs see the towers twice, and
-at noon it shines like worked silver. The seven looked down on it day and night, because each tower
+at noon it shines like worked silver. The seven kept watch over it day and night, because each tower
 was a **watch-tower** as well as a clan's seat. Every clan kept its own tower manned at every hour,
 and the Gurráz, the clan whose craft is guarding, kept the rota that said who stood the watch in
 which tower and when. In the city's slumbers the watch was the guardians' alone.
@@ -115,11 +115,11 @@ That is the detail the songs keep returning to, and it settles the question bett
 could. Birds came in at the skylights, and stayed, and nested in the high galleries, and were left alone—because a hall that a bird will live in is not a room. Whatever the Khazari had been trying to build,
 the birds are the proof they achieved it.
 
-The songs are Senali songs, and they tell what sighted guests saw. The Khazari, who are nearly blind,
+The songs are Senali songs, and they tell what sighted guests saw. The Khazari, who have no eyes,
 met the same halls with other senses: sun that warmed the floor and moved across it through the day,
 air that moved under the vaults, water sounding in every thoroughfare, and birdsong in the galleries,
 all of it open country to the ear and the skin. The painted skies were made for the eyes of guests; to their makers they
-were a play of light and shadow overhead.
+were a play of warmth and light on the skin overhead.
 
 The Deep Folk are not, by reputation, a people given to display. Khazartúrn is the exception and was always
 understood to be. It was the thing they made when they were doing their best.
@@ -385,7 +385,7 @@ The record exists to transmit a conclusion, and the conclusion is not revenge.
 The Khazari know the Grukar were compelled. It is written down. They know the colonies were broken to make
 the thing that killed Khazartúrn, and that no Grukar chose any part of it.
 
-They kill them on sight anyway—everywhere, immediately, without negotiation and without the enormous
+They kill them on first contact anyway—everywhere, immediately, without negotiation and without the enormous
 patience they extend to every other living thing in the world. Not because Grukar are wicked, but because
 **Grukar are ammunition**, the [[miscgear-secondvoice|Second Voice]] was never destroyed, and the only
 reliable defense against a weapon that may still exist is that there be nothing near a hold for it to

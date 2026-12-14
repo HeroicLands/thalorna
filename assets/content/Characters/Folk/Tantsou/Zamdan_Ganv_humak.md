@@ -21,17 +21,19 @@ data:
   species: flkkhazar
   born: "268.301"
   died: null
-  height: 5' 0"
-  weight: 185 lbs
+  height: 5' 4"
+  weight: 162 lbs
   frame: heavy
   appearance:
-    eye_color: grey
-    hair_color: black
-    skin_color: tanned
-    complexion: [weathered]
-    hair_style: cropped
-    facial_hair: full_beard
-    extra_features: [the fourth finger of the left hand gone to a falling block]
+    skin_color: pale
+    complexion: [leathery, rough]
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features:
+      - the fourth digit of the left hand gone to a falling block
+      - a carved bone band on each upper arm
   packFolder: ankaristantsou
 sohl:
   items:
@@ -370,7 +372,7 @@ sohl:
             shockValue: 2
             probWeight: 20
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-      weight: {base: 185, calc: "185"}
+      weight: {base: 162, calc: "162"}
       reachBase: 0
       bodyScaleBase: 1
       personalFatigue: "enc + 5"
@@ -387,7 +389,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Zamdan Ganv-humák (_ZAHM-dahn gahnv-hoo-MAHK_) is a Khazár man of 5'0" and heavy build, with tanned, weathered skin, black hair cropped close, a full black beard going gray at the chin and gray eyes. He has lost the ring finger of his left hand to a falling block. He wears a leather apron over a work coat and carries a hammer whose head is worn to a rounded wedge.
+Zamdan Ganv-humák (_ZAHM-dahn gahnv-hoo-MAHK_) is a Khazár man of 5'4" and heavy build, with pale, thick, leathery skin and a carved bone band on each upper arm. He has no eyes and no nose, and he turns his fan ears toward a wall as he works it. The slits on each side of his neck carry the dust of the stone he cuts, and the whiskers at their edges are stiff with it. He has lost the fourth digit of his left hand to a falling block. He wears a leather apron over a work coat and carries a hammer whose head is worn to a rounded wedge.
 
 # Dossier {#dossier}
 

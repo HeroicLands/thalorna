@@ -87,7 +87,7 @@ The Khazari of Tanv-durákh who serve their turn in the north keep the sigils ca
 
 ## Arms {#arms}
 
-The stronghold's defense is its cliff, its watch on the passes and its refuge, and its people kill Grukar on sight as every hold does. Its smiths make weapons and armor for the empire. On the wall its Khazari serve by turns, with those of [[affiliation-garngurazhld|Garn-guráz Hold]], at the gates on the major transit roads and in the north, and those of Wohou rank command there with human soldiers under them.
+The stronghold's defense is its cliff, its watch on the passes and its refuge, and its people kill Grukar on first contact as every hold does. Its smiths make weapons and armor for the empire. On the wall its Khazari serve by turns, with those of [[affiliation-garngurazhld|Garn-guráz Hold]], at the gates on the major transit roads and in the north, and those of Wohou rank command there with human soldiers under them.
 
 ## Holdings {#holdings}
 

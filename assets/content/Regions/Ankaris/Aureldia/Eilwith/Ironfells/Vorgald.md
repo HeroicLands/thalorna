@@ -127,7 +127,7 @@ The reason is recorded, and it is not a secret so much as a thing the Deep Folk 
 outsiders. In **2427 BF** a Senali outlaw wielding the Second Voice took tens of
 thousands of Grukar from their spawners and destroyed [[lore-khazarturn|Khazartúrn]], the greatest
 city the Khazari ever built. Every hold since has kept the account in its working archive and reads it,
-so a Khazár of Vorgald who has never seen a Grukar knows precisely what one is before it is in front of
+so a Khazár of Vorgald who has never met a Grukar knows precisely what one is before it is in front of
 them—and knows, equally, that it did not choose to be there.
 
 The Vardain know the outline. They were told once, a long time ago, and have never

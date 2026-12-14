@@ -47,7 +47,7 @@ A pilgrim who went higher than the glacier-springs of the Wall in the open weeks
 
 The seven clans are known on Thalorna from about 5300 BF ([[lore-khazararrv|The Coming of the Khazari]]) and raised Khazartúrn in 5123 BF. In its early centuries one clan held the leadership of the city, and the others contested farmland, the mines and the share of the gate. The council sent houses of two or three clans out to cut the first holds, and every hold since has been governed by its council so that no single house can lead it ([[lore-clansquarrel|The Quarrel of the Clans]]). Holds spread out from the city across the high places of the world through the centuries it stood.
 
-The Fall in 2427 BF came during one of the city's slumbers and killed everyone in it. The relic, recovered by the Senali and then lost at sea, has never been found again, and the Khazari have killed Grukar on sight and have not spoken to the Senali since ([[lore-fallkhazturn|The Fall of Khazartúrn]]). They sealed the city, and nobody has opened it.
+The Fall in 2427 BF came during one of the city's slumbers and killed everyone in it. The relic, recovered by the Senali and then lost at sea, has never been found again, and the Khazari have killed Grukar on first contact and have not spoken to the Senali since ([[lore-fallkhazturn|The Fall of Khazartúrn]]). They sealed the city, and nobody has opened it.
 
 ## See Also {#see-also}
 

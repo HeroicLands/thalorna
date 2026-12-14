@@ -61,7 +61,7 @@ A face of bedded brown rock, its layers lying almost level, with a shelf of brok
 
 # The Truth of the Shuttered Cliff {#truth .secret}
 
-**The hall.** The cliff is **Zalv-nugár**, "the watching of the margin", a watch-hall of the [[lore-flkkhazar|Khazari]], abandoned. A hold of the Grazian high country kept it to watch the low country where the desert meets the end of the wall, which is the one way round the mountains that needs no pass, and to turn back anyone who came up from that low country toward the hold's ground. The openings on the seam are its windows, and the slabs are its shutters, which the watch slid shut against the sun, the sand and the eyes of the road. A small company lived in it by turns and was supplied from the hold.
+**The hall.** The cliff is **Zalv-nugár**, "the watching of the margin", a watch-hall of the [[lore-flkkhazar|Khazari]], abandoned. A hold of the Grazian high country kept it to watch the low country where the desert meets the end of the wall, which is the one way round the mountains that needs no pass, and to turn back anyone who came up from that low country toward the hold's ground. The openings on the seam are its windows, and the slabs are its shutters, which the watch slid shut against the sun, the sand and the travelers of the road. A small company lived in it by turns and was supplied from the hold.
 
 **Its leaving.** The hold that kept it closed as the Khazari dwindled, and its houses went to other holds. The watch was called in with them. They left the hall swept and its shutters closed, and the wind and the heat of the rock have worked a slab or two open since, a little at a time.
 

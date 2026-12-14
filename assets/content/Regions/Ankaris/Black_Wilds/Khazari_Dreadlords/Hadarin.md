@@ -23,7 +23,7 @@ data:
 
 # Appearance {#appearance}
 
-Hadarin was a Khazár man, with the filmed, pale eyes and the bare, broad palms of his people.
+Hadarin was a Khazár man, with no eyes, the pale, hairless skin and the broad, four-fingered palms of his people.
 
 # Dossier {#dossier}
 

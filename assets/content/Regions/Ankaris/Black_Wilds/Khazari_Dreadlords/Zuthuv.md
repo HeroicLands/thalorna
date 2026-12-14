@@ -23,7 +23,7 @@ data:
 
 # Appearance {#appearance}
 
-Zuthuv was a Khazár woman, with the filmed, pale eyes and the bare, broad palms of her people.
+Zuthuv was a Khazár woman, with no eyes, the pale, hairless skin and the broad, four-fingered palms of her people.
 
 # Dossier {#dossier}
 

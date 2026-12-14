@@ -19,17 +19,19 @@ data:
   species: flkkhazar
   born: "240.088"
   died: null
-  height: 4' 6"
-  weight: 140 lbs
+  height: 5' 0"
+  weight: 138 lbs
   frame: heavy
   appearance:
-    eye_color: brown
-    hair_color: grey
-    skin_color: medium
+    skin_color: pale
     complexion: [weathered]
-    hair_style: braided
-    facial_hair: long_beard
-    extra_features: [a forearm ringed with the pale scars of old burns from the forge of her youth]
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features:
+      - a forearm ringed with the pale scars of old burns from the forge of her youth
+      - a ring of plain iron on the other arm
   packFolder: xerathiacentralrainforests
 sohl:
   items:
@@ -364,7 +366,7 @@ sohl:
             shockValue: 2
             probWeight: 20
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-      weight: {base: 140, calc: "140"}
+      weight: {base: 138, calc: "138"}
       reachBase: 0
       bodyScaleBase: 1
       personalFatigue: "enc + 5"
@@ -381,7 +383,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Valad Ramk-sumád (_VAH-lahd rahmk-soo-MAHD_) is a Khazár woman of about four hundred years, 4'6" and of heavy build, with medium, weathered skin, gray hair braided close to the head, a long gray beard tied off with a ring of plain iron, and brown eyes. Her left forearm is ringed with the pale scars of old burns. At the gate she wears a coat of undyed goat's wool over a leather jerkin, dark with the damp of the gorge, and she carries a staff of black iron.
+Valad Ramk-sumád (_VAH-lahd rahmk-soo-MAHD_) is a Khazár woman of about four hundred years, 5'0" and of heavy build, with pale, weathered skin, large fanned ears and three slits on each side of the neck. Her left forearm is ringed with the pale scars of old burns, and a ring of plain iron is clasped on the other arm. At the gate she wears a coat of undyed goat's wool over a leather jerkin, dark with the damp of the gorge, and she carries a staff of black iron whose butt she sets on the stone so that she feels the gate through it. She smells of iron and wet wool.
 
 # Dossier {#dossier}
 

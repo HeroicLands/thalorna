@@ -99,7 +99,7 @@ Gurráz./
 Guarding, the guards, the guarded./
 Gurráz went last. Last is the guard's place./
 Last of the seven; behind the seven, Puthakun, and behind Puthakun, what Puthakun held./
-At the narrows Gurráz turned and looked back./
+At the narrows Gurráz turned and listened back./
 Nothing followed. Gurráz says nothing followed./
 They set the shields down at the narrows and took up the tools./
 Count six./
@@ -190,7 +190,7 @@ Then the seven, as the count has them, Gurráz last./
 The way was a narrows, a squeeze, and it was not cut for us./
 Nobody cut it. We came through what was there./
 A narrows is passed one at a time, and that is why the count was kept by ones./
-Beards were held in the fist so they would not catch./
+Ears were held flat in the hand so they would not catch./
 Children were passed hand to hand over the heads, and counted at each hand./
 The old were carried, and complained of it, and were counted./
 The tools came last, in the hands of Gurráz, who had carried shields the whole way and now carried chisels,/
@@ -202,7 +202,7 @@ Puthakun did not come through with the seven./
 Puthakun stood in the narrows behind the last of them,/
 and what came after came that far and no farther./
 What came after, the song does not say./
-Gurráz looked back and saw Puthakun, and saw nothing follow./
+Gurráz turned and sensed Puthakun, and sensed nothing follow./
 When the last was through, Puthakun sealed the way./
 Sealed, the sealing, the sealed place; nothing was cut to shut it./
 Then Puthakun came through, after the last, and the way behind was wall./
@@ -377,7 +377,7 @@ gurráz./
 guráz, garzirez, girzath./
 favíz zavak, zavak garzir, gurráz./
 puthakun nuzám, bep kodz zi vog durákh./
-hutanp, gurráz zuvár bep vuzál,/
+hutanp, gurráz zuvár bep kulás,/
 khapav thuf nuzám. gurráz gunádh kedz./
 vogun pulát dhalzez, thunáp badakez./
 kamv nefk./
@@ -472,7 +472,7 @@ fozd nuzám tagín, gurráz favíz./
 tanp zi khazár thuf dulák, hutanp./
 gazun fudhál kodz zi gharm thunáz./
 tob tev tob, bep tavíz kamív./
-tavíz thanp durákh fanz./
+tavíz thanp durákh kasum./
 lafadez funád thanp tev thanp, kamivez./
 pabarez zumán, barthirez buráth vogun./
 gurráz favíz, kald nuv zadabez,/
@@ -485,7 +485,7 @@ puthakun thuf fudhál nuv fozd sarghez./
 vog zuvák kolg hutanp, nuzám favaz,/
 khapav zi nuzám nuzáv hutanp bep dumán./
 habad thuf murádh kodz./
-gurráz vuzám puthakun, khapav thuf nuzám./
+gurráz tuláp puthakun, khapav thuf nuzám./
 favaz fudhál, puthakun bugán raghav./
 bagan, bugán, hubagan./
 khazár thuf dulák tob dalk./

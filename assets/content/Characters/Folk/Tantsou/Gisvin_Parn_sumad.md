@@ -21,17 +21,20 @@ data:
   species: flkkhazar
   born: "222.063"
   died: null
-  height: 4' 8"
-  weight: 170 lbs
+  height: 5' 4"
+  weight: 160 lbs
   frame: heavy
   appearance:
-    eye_color: brown
-    hair_color: white
     skin_color: pale
     complexion: [weathered, wrinkled]
-    hair_style: knotted
-    facial_hair: braided_beard
-    extra_features: [hands grey with stone dust that no washing clears]
+    face_shape: broad
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features:
+      - forearms and the ridge of each hand grey with stone dust that no washing clears
+      - a carved band of the house on the left upper arm
   packFolder: ankaristantsou
 sohl:
   items:
@@ -370,7 +373,7 @@ sohl:
             shockValue: 2
             probWeight: 20
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-      weight: {base: 170, calc: "170"}
+      weight: {base: 160, calc: "160"}
       reachBase: 0
       bodyScaleBase: 1
       personalFatigue: "enc + 5"
@@ -387,7 +390,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Gisvin Parn-sumád (_GEES-veen pahrn-soo-MAHD_) is a Khazár man of 4'8" and heavy build, with pale, deeply lined skin, white hair knotted at the crown, a long white beard braided in three and brown eyes. His hands are gray with stone dust that no washing clears. He carries a plumb-line and a pair of bronze dividers in his belt, and he stops at every wall to put a palm against it.
+Gisvin Parn-sumád (_GEES-veen pahrn-soo-MAHD_) is a Khazár man of 5'4" and heavy build, with pale, deeply lined skin, fanned ears and the three slits at each side of his neck. His forearms and the ridge of each hand are gray with stone dust that no washing clears, and a band carved with his house's mark circles his left upper arm. He carries a plumb-line and a pair of bronze dividers in his belt, and he stops at every wall to lay the pads of his hand against it and learn what the stone holds. He knows a visitor by scent before the visitor is at the door, and the rumble of his chest runs low and slow when he is at ease.
 
 # Dossier {#dossier}
 

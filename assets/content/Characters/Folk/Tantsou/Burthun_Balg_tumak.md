@@ -21,17 +21,19 @@ data:
   species: flkkhazar
   born: "193.150"
   died: null
-  height: 4' 6"
-  weight: 135 lbs
+  height: 5' 4"
+  weight: 140 lbs
   frame: medium
   appearance:
-    eye_color: grey
-    hair_color: white
     skin_color: pale
     complexion: [wrinkled, weathered]
-    hair_style: long
-    facial_hair: long_beard
-    extra_features: [a back bent forward at the shoulders]
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features:
+      - a back bent forward at the shoulders
+      - a single copper bead on a thong at the throat
   packFolder: ankaristantsou
 sohl:
   items:
@@ -370,7 +372,7 @@ sohl:
             shockValue: 2
             probWeight: 20
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-      weight: {base: 135, calc: "135"}
+      weight: {base: 140, calc: "140"}
       reachBase: 0
       bodyScaleBase: 1
       personalFatigue: "enc + 5"
@@ -387,7 +389,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Burthun Balg-tumák (_BOOR-thoon bahlg-too-MAHK_) is a Khazár man of 4'6" and medium build, bent at the shoulders. His skin is pale and deeply lined, his white hair falls to the shoulder and his white beard to the belt, and his gray eyes are clear. A single copper bead hangs on a thong at his throat. He leans on a plain blackthorn staff and moves slowly and without pause.
+Burthun Balg-tumák (_BOOR-thoon bahlg-too-MAHK_) is a Khazár man of 5'4" and medium build, bent at the shoulders. His skin is pale and deeply lined, his ears are fanned and worn at the edges, and the slits at his neck are slow and deep. A single copper bead hangs on a thong at his throat. He leans on a plain blackthorn staff, taps the ground ahead of him with it, and moves slowly and without pause.
 
 # Dossier {#dossier}
 
@@ -397,7 +399,7 @@ Burthun is an elder of the house of [Balg-tumák]{.name data-type="affiliation/l
 
 ## Background
 
-Burthun has been Speaker for more years than the garrisons below the hold have had commanders. He has answered four generations of Wohou officers at the gate and remembers the first words of each. He has watched the garrisons below the hold change hands more times than he can count, and he keeps what he has seen in his head and nowhere else.
+Burthun has been Speaker for more years than the garrisons below the hold have had commanders. He has answered four generations of Wohou officers at the gate and remembers the first words of each. He has followed the garrisons below the hold as they changed hands more times than he can count, and he keeps what he has learned in his head and nowhere else.
 
 The infighting among the Wohou lords of the north has thinned the garrisons, and he answers each new request for hands with the same courtesy and the same answer: the hold sends what its council has sent before.
 

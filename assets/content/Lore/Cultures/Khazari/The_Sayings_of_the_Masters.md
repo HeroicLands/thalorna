@@ -38,7 +38,7 @@ Tap the stone and wait for the ring to finish. What you hear first is the hammer
 
 Sound a face in the cold of the morning, and sound it again when the sun has moved a hand's width across it. You will think somebody has changed the stone. Nobody has. Write both.
 
-Limestone answers the hand, granite answers the ear, slate answers the eye. Before you ask a face anything, know which of the three you are standing in front of.
+Limestone answers the hand, granite answers the ear, slate answers the slits. Before you ask a face anything, know which of the three you are standing in front of.
 
 Water has listened to this mountain for longer than we have been a people. Where it went, go. Where it would not go, do not make it.
 
@@ -62,7 +62,7 @@ ves tupák dalk bep puzál, bep hamk karím. hamk dhanív, damg. hamk favíz, da
 
 ves tupák khabar nalp dhanív larg, bep tupák vog hez tav larg funád rabak thanp sod vog. ves thudáv, khapav zuvár dalk. khazár thuf zuvár vog. ves lumáv zik.
 
-thalb gunádh tev thanp, talv tev kasum, sarv tev vazal. duráv ves thubágh khabar, ves ruthák kodz vem zi ves zuvák duráv.
+thalb gunádh tev thanp, talv tev kasum, sarv tev huhavath. duráv ves thubágh khabar, ves ruthák kodz vem zi ves zuvák duráv.
 
 baval sumág kedz gharm duráv gazun khazari. kolg baval funád, ves funád. kolg baval thuf funád, ves thuf dugár vog.
 
@@ -95,7 +95,7 @@ The course below was laid by a hand./
 The hand went down into the mountain./
 The course stayed up. It is yours now.
 
-Lay yours true. You will not see it struck./
+Lay yours true. You will not hear it struck./
 The striker is not born;/
 the stroke is already in the stone/
 and waits on the course, as you waited.
@@ -104,13 +104,13 @@ Raise it, and say the raising./
 Leave it, and say what you left./
 Between the raising and the striking/
 a house goes up and down the stair/
-and never once looks at its feet.
+and never once minds its footing.
 
 He said also, plainly: A course that needs a second course to hold it up was never a course. Enter it as a prop and take it out.
 
 And: Three cuts and no spoil is a claim. Thirty cuts and a cart of spoil is a confession. Both go on the lintel, in the same hand, and the lintel does not care which it is carrying.
 
-And: The hall is finished when the last person who saw it empty is dead, and nobody has asked why the pillar stands where it stands.
+And: The hall is finished when the last person who sounded it empty is dead, and nobody has asked why the pillar stands where it stands.
 
 Over every course he laid he said the charm his house says, _ramk dubáz_, the course lies still. An apprentice asked him what the charm did to the course. He said: Nothing. The course lies still because it was laid true. Say it anyway. It tells your hand that the course is finished, and a hand that has not been told goes back for one more blow.
 :::
@@ -134,13 +134,13 @@ sumád vog, gunádh samd‼/
 dhuráz vog, gunádh dharz‼/
 madan samd bep thamur/
 vagath sutáv bep nudháp satav/
-bep thuf vuzám tafanez tob kalat.
+bep thuf tuláp tafanez tob kalat.
 
 vog gunádh lez, ramk zi duháv khapív ramk pes durákh vog, ramk thuf. ves lumáv vog sakap bep rupál vog.
 
 bep, vem dulakez bep rapal thuf, mazadh. tob girm bep vunth dulakez bep gazav rapal, zanp-lumáv. zik zuvák lanat, ladhíp thanp, bep lanat thuf thudáv thaz vog buráth.
 
-bep, fanth karím tav favíz khazár zi vuzám vog maník thuvál, bep khazár thuf thubágh thaz tamb zuvák kolg.
+bep, fanth karím tav favíz khazár zi tuláp vog maník thuvál, bep khazár thuf thubágh thaz tamb zuvák kolg.
 
 khalvan zulám zalm vagíth sod tavíz ramk zi vog rumák, «ramk dubáz.» nabaf thubágh vog, «zalm bumár thaz tev ramk?» vog gunádh, «khapav thuf. ramk dubáz, gez vog ramík. ves zulám vog lez. zalm gunádh tev thanp, ramk karím, bep thanp zi thuf khumád kedz rugál pes tob thamur hez.»
 :::
@@ -204,7 +204,7 @@ Fill the refuge first.
 
 Count the caches at the turning of every year, aloud, before the records are read. Count them again on the first day of the thaw. A cache counted once a year has been counted by hope.
 
-When you grudge what goes down to the caches, go down and look at it waiting.
+When you grudge what goes down to the caches, go down and sense it waiting.
 
 If you are told to come down, bring your tools, because something is about to be decided that you will carry up again.
 
@@ -222,7 +222,7 @@ ves huráp hukhanf, dhanív.
 
 ves kumáv makasez tavíz vadhal-fusák, zagín, duráv hartir hurát limvathez. ves kumáv vogun hez, talz davan tob. makas zi kamív tob kalat tavíz vadhal, hapad kumáv vog.
 
-tav ves zumán kodz zi nudháp makasez, ves nudháp bep vuzám vog puzál.
+tav ves zumán kodz zi nudháp makasez, ves nudháp bep tuláp vog puzál.
 
 hiz vogun zugán ves nalív, ves buráth badakez, gez vasg muráz, bep ves buráth vog thuráp.
 
@@ -240,7 +240,7 @@ Nalpan of Talg-hunáth spanned gaps. The upper bridge of this hold, across the c
 
 A bridge is the place where the rock almost meets itself. Find that place. Where the rock does not almost meet, do not build a bridge. Build a stair.
 
-Snow reads a face for you. Watch where it lies in the third month and where it will not lie, and you have the joints and the drips without striking a blow.
+Snow reads a face for you. Mark where it lies in the third month and where it will not lie, and you have the joints and the drips without striking a blow.
 
 Frost opens what water entered. If you want to know where a cliff will shed, wait for the second winter and listen on the first warm morning. It will tell you, loudly, once.
 
@@ -252,7 +252,7 @@ nalpan talg-hunáth hunáth halghez. samíd hanthev kedz khardev, madan halgh sa
 
 hanthev, zavan zi dalk puzáv dalk. ves rukáv kodz zavan. kolg dalk thuf puzáv dalk, ves thuf hunáth. ves bumár satav.
 
-talg rukád khabar pes ves. ves vuzám kolg talg dubáz gamun vem bep kolg talg thuf dubáz, bep ves puvár bakathez bep darpez, gev ves thuf thumár tob thamur.
+talg rukád khabar pes ves. ves tuláp kolg talg dubáz gamun vem bep kolg talg thuf dubáz, bep ves puvár bakathez bep darpez, gev ves thuf thumár tob thamur.
 
 hals puthák kodz zi baval bugár. hiz ves tumás ruthák zavan zi khabar purád, ves puzál nalp zik bep sumág dhanív davan halíd. vog gunádh tev ves, zagín, tob kalat.
 
@@ -336,7 +336,7 @@ Everything the chain has told you about stone is true, and I add nothing to it. 
 
 We tap a face for a season before we open a window in it. We did not tap the valley. We built a granary and set a people beside it, as you set a prop, so that the hold would stand without listening to its own hunger.
 
-I have stood in that valley at the turning of their year with the channel I led running past my feet, full of the hold's water, and watched them carry the hold's bread to the foot of the stair inside the rock. They do not come up past the gate. They have not asked to. Nobody has gone down to ask them whether they would.
+I have stood in that valley at the turning of their year with the channel I led running past me, full of the hold's water, and sensed them carry the hold's bread to the foot of the stair inside the rock. They do not come up past the gate. They have not asked to. Nobody has gone down to ask them whether they would.
 
 I do not say the valley starves. It eats. I say that nobody in this hold ever sat in that valley for a season and listened to it, and that we would set aside the tools of an apprentice who treated a face that way.
 
@@ -350,7 +350,7 @@ tavíz gandh zi gathar-buzán gunádh tev ves dalk, varn, bep gaz thuf thunáz k
 
 gazun tupák khabar fask duráv gazun vunád vand. gazun thuf tupák khadhav. gazun puthák hutadhaf bep pulát tamur madan vog, kos ves vudár sakap, bep khardev zuvák bep thuf sumág gazam vog.
 
-gaz zuvák kolg khadhav vadhal-fusák vogun, khank zi gaz khunák ludháv dev tafanez, nuv baval khardev, bep gaz vuzám vogun buráth tadhaf khardev kolg satav buvár dalk. vogun thuf thuráp samíd tanv. vogun thuf thubágh. khazár thuf nudháp bep thubágh vogun, «vesun tumás zef?»
+gaz zuvák kolg khadhav vadhal-fusák vogun, khank zi gaz khunák ludháv dev gaz, nuv baval khardev, bep gaz tuláp vogun buráth tadhaf khardev kolg satav buvár dalk. vogun thuf thuráp samíd tanv. vogun thuf thubágh. khazár thuf nudháp bep thubágh vogun, «vesun tumás zef?»
 
 gaz thuf gunádh, khadhav gazím. vog gunát. gaz gunádh, khazár kedz khardev thuf durám kolg khadhav fask bep sumág vog, bep gazun pulát badakez nabaf zi thunáp khabar kos kodz.
 
@@ -398,7 +398,7 @@ butum gunádh kodz zi khardev thuf thunáz tanv. gaz hurát kodz zi khardev thun
 
 khank zi buráth ravíth ladhav kolg bavath khadhav, kedz khardev dulák vog, &$ tafanez, nuzám batím raghav ladhav, sakap thuf, vem mardhez fuvád vog. vog thunáz baval hubadarez vogun duráv vog nuzáv hutabar gazun.
 
-tamdhez navíd rald, 29, kolg magar zapal. zik nukás talz vadhal dazík, bep lamv zunáp vogun kob mardh gurzun khard-vurán, zi vudár vogun. vog vudár zik hez kolg magar zapal, bamur vog, gatharir ramk-sumád vuzál, bep mand zuvák nalív gharp, ladhíp thanp.
+tamdhez navíd rald, 29, kolg magar zapal. zik nukás talz vadhal dazík, bep lamv zunáp vogun kob mardh gurzun khard-vurán, zi vudár vogun. vog vudár zik hez kolg magar zapal, bamur vog, gatharir ramk-sumád kulás, bep mand zuvák nalív gharp, ladhíp thanp.
 
 nadarez hubadarez nalív, 17.
 
@@ -484,7 +484,7 @@ A ringing stone has nothing behind it. A dead one has water behind it, or a flaw
 
 The stone is in no hurry. Whatever hurry is in the workshop came in with you, and you can carry it out again.
 
-Hang the hammer you cannot lift where the apprentices can see it. It is still warranted.
+Hang the hammer you cannot lift where the apprentices can touch it. It is still warranted.
 
 A hammer-fall has a note, and a wrong note is no louder than a right one. It is shorter.
 
@@ -504,7 +504,7 @@ hamík dalk, maník khapív zalv. gadíb dalk, baval kolg khapív zalv, duz gaza
 
 dalk puzzál. khapav zi thuf puzál kolg hubamur nuzáv nuv ves, bep ves buráth vog hez.
 
-ves gukál damg zi ves thuf duzám kolg zavan zi nabafez vuzám vog. vog favíd lez.
+ves gukál damg zi ves thuf duzám kolg zavan zi nabafez tuláp vog. vog favíd lez.
 
 dank puvár hamk, bep gharíp hamk thuf zagín kos bamír hamk. vog nadív.
 
@@ -516,7 +516,7 @@ nabaf zi thuf khumád gadíb dalk khumád vog davan zi vog pulágh kob vog. ves 
 ::: {.verse form=prose lang=en work=the-sayings-of-the-masters-13}
 Tubur of Kaval-zunáth is the last name on the lead. She said:
 
-When a long work is finished, carry it up to the light and show it to the hold in the court. They have eaten the gate's bread on your account for the whole of it. Let them see what the bread bought.
+When a long work is finished, carry it up to the light and set it before the hold in the court. They have eaten the gate's bread on your account for the whole of it. Let them sense what the bread bought.
 
 If somebody who has never listened asks you whether the stone has a will, say that you have never needed to know, because it has a grain, and the grain is enough to be wrong about.
 
@@ -544,7 +544,7 @@ Here the hammer is given.
 ::: {.verse form=prose lang=khaz enc=khazpirzathenc work=the-sayings-of-the-masters-13}
 tubur kaval-zunáth, favíz mardh pabak. vog gunádh,
 
-tav narív bamur karím, ves buráth vog thuráp tev larg, bep khardev vuzám vog kolg hadan. vogun gunát tadhaf tanv pes ves taghív batam. vogun vuzám kodz zi tadhaf mukádh.
+tav narív bamur karím, ves buráth vog thuráp tev larg, bep khardev tuláp vog kolg hadan. vogun gunát tadhaf tanv pes ves taghív batam. vogun tuláp kodz zi tadhaf mukádh.
 
 hiz khazár zi thuf sumág thubágh ves, dalk puvár thabagh zef, ves gunádh, gaz thuf duháv ruthák, gez vog puvár magar, bep ves gharíp kob magar, kodz taghív.
 
@@ -558,7 +558,7 @@ zik. lamv lumáv gaz davan zi khazár bumár gaz. khazár fuvád gaz nuzám ves 
 
 dulák.
 
-vem. gaz gathír bimrath tavíz gatharir kedz khardev, bep nabaf thuf vuzám gaz. thuz gaz?
+vem. gaz gathír bimrath tavíz gatharir kedz khardev, bep nabaf thuf tuláp gaz. thuz gaz?
 
 dalk buvár gaz, dulák thuf.
 

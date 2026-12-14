@@ -10207,6 +10207,48 @@ data:
       concept: neck
       root: "n-l-k"
       frame: bare
+    - form: huhavath
+      class: n
+      field: Body and person
+      gloss: "the slits, the six together at the sides of the neck that breathe, smell and speak; where breathing is done"
+      root: "h-v-th"
+      frame: place
+    - form: gamd
+      class: n
+      field: Body and person
+      gloss: "the first of the three slits on the left side of the neck"
+      root: "g-m-d"
+      frame: bare
+    - form: ganb
+      class: n
+      field: Body and person
+      gloss: "the second of the three slits on the left side of the neck"
+      root: "g-n-b"
+      frame: bare
+    - form: galg
+      class: n
+      field: Body and person
+      gloss: "the third of the three slits on the left side of the neck"
+      root: "g-l-g"
+      frame: bare
+    - form: ramd
+      class: n
+      field: Body and person
+      gloss: "the first of the three slits on the right side of the neck"
+      root: "r-m-d"
+      frame: bare
+    - form: ranb
+      class: n
+      field: Body and person
+      gloss: "the second of the three slits on the right side of the neck"
+      root: "r-n-b"
+      frame: bare
+    - form: ralg
+      class: n
+      field: Body and person
+      gloss: "the third of the three slits on the right side of the neck"
+      root: "r-l-g"
+      frame: bare
     - form: tarb
       class: n
       field: Body and person
@@ -10234,6 +10276,12 @@ data:
       gloss: "a toenail (nail of the foot)"
       concept: toenail
       built: [nalgh, tafan]
+    - form: tald
+      class: n
+      field: Body and person
+      gloss: 'a digit, one of the four on each limb, finger and toe alike (for a Khazár tald is the digit of any limb; the older napal "finger" and napal tafan "toe" name the human finger and toe)'
+      root: "t-l-d"
+      frame: bare
     - form: damth
       class: n
       field: Body and person
@@ -12634,8 +12682,11 @@ data:
     - {root: f-n-z, sense: a beard, field: body}
     - {root: f-r-n, sense: "a vagina", field: body}
     - {root: f-r-th, sense: "feverish", field: body}
+    - {root: g-l-g, sense: "the third slit of the left side", field: body}
     - {root: g-l-z, sense: "greed", field: body}
     - {root: g-m-b, sense: "a belly", field: body}
+    - {root: g-m-d, sense: "the first slit of the left side", field: body}
+    - {root: g-n-b, sense: "the second slit of the left side", field: body}
     - {root: g-n-m, sense: "longing", field: body}
     - {root: g-n-r, sense: "a testicle", field: body}
     - {root: g-r-dh, sense: "a leg", field: body}
@@ -12682,7 +12733,10 @@ data:
     - {root: p-s-l, sense: "urine; to urinate", field: body}
     - {root: p-v-th, sense: "to breathe out", field: body}
     - {root: r-dh-m, sense: "regret", field: body}
+    - {root: r-l-g, sense: "the third slit of the right side", field: body}
+    - {root: r-m-d, sense: "the first slit of the right side", field: body}
     - {root: r-m-th, sense: "flesh", field: body}
+    - {root: r-n-b, sense: "the second slit of the right side", field: body}
     - {root: r-th-v, sense: blood, field: body}
     - {root: p-g-m, sense: "a shoulder, a back for loads", field: body}
     - {root: s-l-k, sense: "skin", field: body}
@@ -12694,6 +12748,7 @@ data:
     - {root: s-v-l, sense: "to suffer", field: body}
     - {root: t-b-n, sense: "to heal", field: body}
     - {root: t-f-n, sense: "a foot, a step", field: body}
+    - {root: t-l-d, sense: "a digit", field: body}
     - {root: t-l-p, sense: "a feeling; to feel by any sense", field: body}
     - {root: t-m-z, sense: "a taste, a flavor; to taste", field: body}
     - {root: t-r-b, sense: "an arm", field: body}
@@ -13200,7 +13255,7 @@ Khazari is short and hard, a stone-cutter's tongue. Most of its words have two s
 
 **The vowels.** _a_ most often, then _u_ and _i_. _e_ and _o_ are rare: they stand in a few short grammar words (_ves_, _vog_, tob, _bep_), in the gender and plural endings _-ev_, _-od_ and _-ez_, and in the two rarer given-name charges, and never in a frame. An acute marks a stressed last syllable, as in _dulák_.
 
-**The consonants.** The plain stops lead: _b_, _d_, _g_ and _k_ most, then _t_ and _p_. _l_, _r_, _m_, _n_, _z_ and _s_ are common. _th_, _dh_, _gh_ and _kh_ give the color and are used less, _th_ most often of them; _v_ and _f_ are rarer still. There is no _sh_.
+**The consonants.** The plain stops lead: _b_, _d_, _g_ and _k_ most, then _t_ and _p_. _l_, _r_, _m_, _n_, _z_ and _s_ are common. _th_, _dh_, _gh_ and _kh_ give the color and are used less, _th_ most often of them; _v_ and _f_ are rarer still. There is no _sh_. The labials _b_, _p_, _m_, _f_ and _v_ are made at the slits on the sides of the neck, the _huhavath_, whose edges fold and pucker as lips do, upright instead of across.
 
 **Clusters.** Two consonants close a syllable, as _lg_, _mg_, _mk_, _lk_, _lb_, _rg_, _nd_ and _ld_ do, and less often _lth_, _nth_, _rv_ and _nv_. No word opens on two.
 

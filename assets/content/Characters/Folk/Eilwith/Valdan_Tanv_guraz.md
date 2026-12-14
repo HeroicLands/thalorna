@@ -22,28 +22,31 @@ data:
   species: flkkhazar
   born: "344.117"
   died: null
-  height: 5' 1"
-  weight: 190 lbs
+  height: 5' 4"
+  weight: 158 lbs
   frame: heavy
   appearance:
-    eye_color: grey
-    hair_color: grey
     skin_color: pale
     complexion: [rough]
-    facial_hair: short_beard
-    extra_features: [an old scar along the line of the jaw]
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features:
+      - an old scar along the line of the jaw
+      - a carved band of gray stone worn on the left arm
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Valdan Tanv-guráz (_VAHL-dahn tahnv-goo-RAHZ_) is a Khazár man of about three hundred years, 5'1" and of heavy build, with pale, rough skin, gray hair and a gray beard worn short and square, and gray eyes. An old scar runs along the line of his jaw. At the Gate he wears a plain gray mantle over mail, and he carries no weapon there.
+Valdan Tanv-guráz (_VAHL-dahn tahnv-goo-RAHZ_) is a Khazár man of about three hundred years, 5'4" and of heavy build, with pale, rough skin, fan ears, a slit for a mouth and three slits on each side of his neck. An old scar runs along the line of his jaw, and a carved band of gray stone is worn on his left arm above the elbow. He speaks low and slowly, and his scent is steady. At the Gate he wears a plain gray mantle over mail, and he carries no weapon there.
 
 # Dossier {#dossier}
 
 **Speaker at the Gate of Vorgald. Wants the valleys fed, the hold fed, and the arrangement between them kept exact.**
 
-Valdan is an elder of the house of Tanv-guráz, the guarding of the gate, and sits for it at the council of [[affiliation-vrgldhld|Vorgald Hold]]. He is near the end of his third century, past the middle of a Khazár life. The council has sent him to the Gate as its Speaker, to hear what the [[lore-vardain|Vardain]] bring up from the Weighing Yard of [[place-vargate|Vargeit]] and to give the hold's answer. The Vardain call him the lord of the hold. Inside the rock no one does, and he does not correct the valleys.
+Valdan is an elder of the house of Tanv-guráz, the guarding of the gate, and sits for it at the council of [[affiliation-vrgldhld|Vorgald Hold]]. He is near the end of his third century, past the middle of a Khazár life. The council has sent him to the Gate as its Speaker, to hear what the [[lore-vardain|Vardain]] bring up from the Weighing Yard of [[place-vargate|Vargeit]] and to give the hold's answer. He meets them outdoors at the Gate, and the talk is short. The Vardain call him the lord of the hold. Inside the rock no one does, and he does not correct the valleys.
 
 At the autumn tally of 639 he asked the Reeve of the Valleys, [[being-davrimhssk|Davrim Hessek]], how many more mouths the granaries would carry through a snowbound winter, because people still come over [[place-sunderfells|the Sùndòrfells]] from the plain and the valleys still take them in. The Reeve gave him a number. Valdan has carried it to the council.
 

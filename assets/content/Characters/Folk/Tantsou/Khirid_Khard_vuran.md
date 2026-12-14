@@ -21,17 +21,20 @@ data:
   species: flkkhazar
   born: "426.241"
   died: null
-  height: 4' 9"
-  weight: 160 lbs
+  height: 5' 2"
+  weight: 175 lbs
   frame: massive
   appearance:
-    eye_color: grey
-    hair_color: black
     skin_color: pale
     complexion: [weathered, scarred]
-    hair_style: braided
-    facial_hair: short_beard
-    extra_features: [a healed Chaizho claw-score across the left forearm]
+    face_shape: broad
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features:
+      - a healed Chaizho claw-score across the left forearm
+      - bands of black paint on both upper arms
   packFolder: ankaristantsou
 sohl:
   items:
@@ -370,7 +373,7 @@ sohl:
             shockValue: 2
             probWeight: 20
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-      weight: {base: 160, calc: "160"}
+      weight: {base: 175, calc: "175"}
       reachBase: 0
       bodyScaleBase: 1
       personalFatigue: "enc + 5"
@@ -387,7 +390,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Khirid Khard-vurán (_KHEE-reed khahrd-voo-RAHN_) is a Khazár woman of 4'9" and massive build, with pale skin burned by wind, black hair braided close to the skull, a short black beard and gray eyes. A healed claw-score runs the length of her left forearm. On the ridges she wears mail under a white felt cloak, and at the wall she wears the dark coat of a Wohou officer over it, buttoned to the throat.
+Khirid Khard-vurán (_KHEE-reed khahrd-voo-RAHN_) is a Khazár woman of 5'2" and massive build, with pale skin burned by wind, fanned ears and the three slits at each side of her neck. A healed claw-score runs the length of her left forearm, and bands of black paint circle both upper arms. On the ridges she wears mail under a white felt cloak, and at the wall she wears the dark coat of a Wohou officer over it, buttoned to the throat. She climbs the ridges on all four limbs, carries her gear in a pack, and reads a pack of the Chaizho by its smell and by the tremor of its running before it is near.
 
 # Dossier {#dossier}
 
@@ -447,5 +450,5 @@ None. The council raised her and the empire named her.
 3. **The officer.** A young Wohou officer has asked to serve under her. Khirid does not know whether he is a student, a spy for the court party that wants the Elders fighting, or both.
 
 :::secret
-Khirid's count of the packs is the figure for the ridges she can see. She has told the council that the packs have also begun to move along the foot of the cliff by night, within a long bowshot of the terraces, and that the council has not decided to tell the Nouwen.
+Khirid's count of the packs is the figure for the ridges her senses reach. She has told the council that the packs have also begun to move along the foot of the cliff by night, within a long bowshot of the terraces, and that the council has not decided to tell the Nouwen.
 :::

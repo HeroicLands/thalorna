@@ -140,7 +140,7 @@ Nothing in the nest keeps a Grukar that cannot do its work. An Uk crippled at th
 
 ## Shelter, Teaching and Defense
 
-Shelter is the nest, dug and built by the Uk and arranged around the spawn-chamber. It is dark throughout, because every Grukar sees in the dark, and its fires burn for warmth and never for light: the Uk keep them fed in the outer chambers so that the spawn-chamber stays warm, and their smoke is what a neighbor sees of a nest. Teaching does not exist, because a Grukar hatches knowing what it will ever be given, and the only learning is the Hushk's in a fight and the Sha's in the world beyond the colony. Defense is the Hushk and the massed Uk, with the proto-Ahk at the chamber door, where their own selfish interest in the chamber holding makes them the best guards a colony has.
+Shelter is the nest, dug and built by the Uk and arranged around the spawn-chamber. It is dark throughout, because every Grukar sees in the dark, and its fires burn for warmth and never for light: the Uk keep them fed in the outer chambers so that the spawn-chamber stays warm, and their smoke is what a neighbor sees of a nest. Teaching does not exist, because a Grukar hatches knowing what it will ever be given, and the only learning is the Hushk's in a fight and the Sha's in the world beyond the colony. Defense is the Hushk and the massed Uk, with the proto-Ahk at the chamber door, where their own selfish interest in the chamber holding makes them the best guards a colony has. A nest is smelled and not heard, so the eyeless [[lore-flkkhazar|Khazari]] meet a nest through its scent and never through any word of it, and the nest feels the Khazari's low sounding in the rock as vibration, as it feels any digging.
 
 ## Kin and Age
 

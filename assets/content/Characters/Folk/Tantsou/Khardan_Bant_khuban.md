@@ -21,17 +21,21 @@ data:
   species: flkkhazar
   born: "249.112"
   died: null
-  height: 4' 11"
-  weight: 165 lbs
+  height: 5' 6"
+  weight: 170 lbs
   frame: heavy
   appearance:
-    eye_color: brown
-    hair_color: grey
     skin_color: pale
     complexion: [weathered, wrinkled]
-    hair_style: braided
-    facial_hair: long_beard
-    extra_features: [knuckles thickened by decades of carving]
+    face_shape: broad
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features:
+      - the digit joints thickened by decades of carving
+      - a hammered iron ring worn smooth on the left forearm
+      - an iron clasp on the right upper arm
   packFolder: ankaristantsou
 sohl:
   items:
@@ -370,7 +374,7 @@ sohl:
             shockValue: 2
             probWeight: 20
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-      weight: {base: 165, calc: "165"}
+      weight: {base: 170, calc: "170"}
       reachBase: 0
       bodyScaleBase: 1
       personalFatigue: "enc + 5"
@@ -387,7 +391,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Khardan Bant-khubán (_KHAHR-dahn bahnt-khoo-BAHN_) is a Khazár man of 4'11" and heavy build, with pale, weathered skin, gray hair braided in two plaits, a long gray beard bound with an iron clasp and brown eyes. A hammered iron ring, worn smooth, sits on his left thumb. At the gate he wears a plain gray coat of the stronghold's felt and nothing that marks his office.
+Khardan Bant-khubán (_KHAHR-dahn bahnt-khoo-BAHN_) is a Khazár man of 5'6" and heavy build, with pale, weathered skin, fanned ears and the three slits at each side of his neck, the whiskers at their edges gray. The joints of his digits are thickened by decades of carving. A hammered iron ring, worn smooth, circles his left forearm, and an iron clasp binds the sleeve above his right elbow. At the gate he wears a plain gray coat of the stronghold's felt and nothing that marks his office. He receives an officer outdoors at the gate and not in a room, and what the officer's scent says of his words is part of the answer he gives.
 
 # Dossier {#dossier}
 

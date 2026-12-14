@@ -42,7 +42,7 @@ Zagharan of Rabad-runát said that the vein his house had followed under the six
 
 Dirkhin of Tanv-guráz struck the table with the flat of his hand. The keeper entered it. He asked that it stand. It stands.
 
-Dirkhin said that the ordering had refused the working under the refuge four times in the record, and refused it now. "A working under the refuge is a way into the refuge that the refuge did not cut. A refuge is shut from inside or it is not a refuge." The share went by tower, he said, because the watch went by tower: the seventh tower kept a tower's watch with 672 as the fourth kept one with 2,310, every night, and drew a tower's share for it. The north shore was the valley's one road from the outflow. "A shore full of terraces and a tribe is a shore the watch cannot see across."
+Dirkhin said that the ordering had refused the working under the refuge four times in the record, and refused it now. "A working under the refuge is a way into the refuge that the refuge did not cut. A refuge is shut from inside or it is not a refuge." The share went by tower, he said, because the watch went by tower: the seventh tower kept a tower's watch with 672 as the fourth kept one with 2,310, every night, and drew a tower's share for it. The north shore was the valley's one road from the outflow. "A shore full of terraces and a tribe is a shore the watch cannot read across."
 
 Rikid of Khard-vurán said that her house had not read the north shore since the raising, and that she would read it for a season before she entered anything. The cliff had been read for an eighth spur when the second tower first asked for one, and the entry was that the cliff holds seven and no eighth.
 
@@ -64,7 +64,7 @@ zagharan rabad-runát gunádh, rabad zi vagath vog rubád nalív darb 6 nudháp.
 
 dirkhin tanv-guráz thumár lagan nuv thanp faríkh. lamvir lumáv kedz. vog thubágh, vog zuvák. vog zuvák.
 
-dirkhin gunádh, garz-vulád thuvár huganv nalív hukhanf bozd kalatez kolg lamv, bep thuvár vog kald. «huganv nalív hukhanf, pathak hukhanf zi hukhanf thuf dulák. hukhanf bugán hadín, duz vog thuf hukhanf.» fadhaz kos darbez, vog gunádh, gez garz kos darbez. darb 7 durákh garz tob darb nuv 2@0, kos darb 4 nuv 906, tavíz navath, bep guláp fadhaz darb. sadív mald, tob raghav khadhav gol nadar. «mald buvár tamdhez bep tamur, mald zi garz thuf vuzám.»
+dirkhin gunádh, garz-vulád thuvár huganv nalív hukhanf bozd kalatez kolg lamv, bep thuvár vog kald. «huganv nalív hukhanf, pathak hukhanf zi hukhanf thuf dulák. hukhanf bugán hadín, duz vog thuf hukhanf.» fadhaz kos darbez, vog gunádh, gez garz kos darbez. darb 7 durákh garz tob darb nuv 2@0, kos darb 4 nuv 906, tavíz navath, bep guláp fadhaz darb. sadív mald, tob raghav khadhav gol nadar. «mald buvár tamdhez bep tamur, mald zi garz thuf tuláp.»
 
 rikid khard-vurán gunádh, vagath vog thuf rukád sadív mald gol zagath-sumád, bep vog rukád vog fask duráv vog lumáv khapav. khabar rakíd tav darb 2 thubágh zars kabur, bep lamv, khabar buráth fozd, kabur thuf.
 

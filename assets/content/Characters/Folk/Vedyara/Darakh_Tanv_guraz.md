@@ -3,7 +3,7 @@ shortcode: darakhtnvgrz
 name: {full: Darakh Tanv-guráz, en: [The Warden of the Watch]}
 type: being
 subType: npc
-description: "Elder of the house of the guarding of the gate and Warden of the Watch of Talg-nugár Hold, who keeps the watch on the cols above the hold and wants nobody on the slopes above the valley who has not been seen first."
+description: "Elder of the house of the guarding of the gate and Warden of the Watch of Talg-nugár Hold, who keeps the watch on the cols above the hold and wants nobody on the slopes above the valley who has not been marked first."
 tags: []
 data:
   icon: icon-person
@@ -19,17 +19,19 @@ data:
   species: flkkhazar
   born: "440.301"
   died: null
-  height: 4' 10"
-  weight: 170 lbs
+  height: 5' 0"
+  weight: 165 lbs
   frame: massive
   appearance:
-    eye_color: grey
-    hair_color: black
     skin_color: pale
     complexion: [scarred]
-    hair_style: braided
-    facial_hair: short_beard
-    extra_features: [the tips of two fingers on her left hand lost to frost]
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features:
+      - the tips of two digits on her left hand lost to frost
+      - scars of wind and ice along both forearms
   packFolder: ankarisvedyara
 sohl:
   items:
@@ -367,7 +369,7 @@ sohl:
             shockValue: 2
             probWeight: 20
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-      weight: {base: 170, calc: "170"}
+      weight: {base: 165, calc: "165"}
       reachBase: 0
       bodyScaleBase: 1
       personalFatigue: "enc + 5"
@@ -384,11 +386,11 @@ sohl:
 
 # Appearance {#appearance}
 
-Darakh Tanv-guráz (_DAH-rahkh tahnv-goo-RAHZ_) is a Khazár woman of about two hundred years, 4'10" and of massive build, with pale skin scarred by wind and ice, black hair braided tight to the head, a short black beard and gray eyes. Frost has taken the tips of two fingers on her left hand. On the cols she wears a white felt cloak over mail and carries a short heavy spear and a coil of rope.
+Darakh Tanv-guráz (_DAH-rahkh tahnv-goo-RAHZ_) is a Khazár woman of about two hundred years, 5'0" and of massive build, with pale skin scarred by wind and ice along both forearms. She has no eyes and no nose, and her fan ears turn to every sound the cols carry. Frost has taken the tips of two digits on her left hand. On the cols she holds her head low so that the slits on each side of her neck stay clear of the cold, and she wears a white felt cloak over mail and carries a short heavy spear and a coil of rope.
 
 # Dossier {#dossier}
 
-**Warden of the Watch of [[affiliation-talgnugarhld|Talg-nugár Hold]]. Wants nobody on the slopes above the valley who has not been seen first, and nobody at the cliff at all.**
+**Warden of the Watch of [[affiliation-talgnugarhld|Talg-nugár Hold]]. Wants nobody on the slopes above the valley who has not been marked first, and nobody at the cliff at all.**
 
 Darakh is an elder of the house of [Tanv-guráz]{.name data-type="affiliation/lineage"}, the guarding of the gate, and sits for it at the council of Talg-nugár Hold. Her house keeps gates and approaches in more than one hold, and as Warden of the Watch she keeps the watchers on the cols above the hold and on the slopes above the valley its farmers work. Her given name is built on holding fast.
 
@@ -397,7 +399,7 @@ Darakh is an elder of the house of [Tanv-guráz]{.name data-type="affiliation/li
 Darakh is near the end of her second century, the youngest elder the council of the hold has seated, raised to it when her mother died on the col in a storm she had gone out into after a lost yak-train. She has spent more of her life above the snow line than in the rock, and the watchers of the cols are hers by choice as well as by office.
 
 :::secret
-It was her watchers who saw the silver prospector on the valley track last summer before the [Lunvharn]{.name data-type="affiliation"} did. She holds that a stranger who has been turned back once and is coming again with rope and porters is a stranger the old way has already failed, and on the council she wants the slope above the terraces brought down before the thaw so that the way he means to climb is gone.
+It was her watchers who scented the silver prospector on the valley track last summer before the [Lunvharn]{.name data-type="affiliation"} did. She holds that a stranger who has been turned back once and is coming again with rope and porters is a stranger the old way has already failed, and on the council she wants the slope above the terraces brought down before the thaw so that the way he means to climb is gone.
 :::
 
 ## Psyche
@@ -432,7 +434,7 @@ None. The council raised her.
 
 ### Enemies
 
-The [[lore-grukarfolk|Grukar]], whom her house kills on sight wherever they are found. On the council, [[being-kavalannlpfrd|Kavalan Nalp-furád]] and [[being-hamaktlghnth|Hamak Talg-hunáth]] oppose her over the slope.
+The [[lore-grukarfolk|Grukar]], whom her house kills on first contact wherever they are found. On the council, [[being-kavalannlpfrd|Kavalan Nalp-furád]] and [[being-hamaktlghnth|Hamak Talg-hunáth]] oppose her over the slope.
 
 ### Affiliations
 

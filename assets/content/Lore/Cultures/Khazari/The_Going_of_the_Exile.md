@@ -26,7 +26,7 @@ _From the record of Basur-khunák, as the holds copy it._
 
 In the year of the hold 484 the snow lay on the gate-road from the first day of the cold to the forty-first day of the thaw. Of the herd of the gate, 128 head driven up in the autumn, nine stood at the thaw. Of the tribe at the gate, 206 at the autumn count; 178 at the thaw. The hold's share from the gate was short by a third at the autumn count, and the elders opened the caches to the houses by need, and none to the gate.
 
-Gisvin of Tanv-guráz, keeper of the gate, sworn below in the year of the hold 423 that nothing of the hold's goes out by the gate but by the elders' word, went down to the caches on the thirty-second night of the cold, on the fortieth and on the fifty-first, and carried out by the gate: barley, twelve sacks by the gate-measure; dried meat, four; salt, one; oil, two jars. [Dunuk of Bamg-durákh]{.name data-type="being/npc"}, keeper of the caches, saw him on the third night and entered it. He was called down. He was asked. He said: I opened it. He said nothing else.
+Gisvin of Tanv-guráz, keeper of the gate, sworn below in the year of the hold 423 that nothing of the hold's goes out by the gate but by the elders' word, went down to the caches on the thirty-second night of the cold, on the fortieth and on the fifty-first, and carried out by the gate: barley, twelve sacks by the gate-measure; dried meat, four; salt, one; oil, two jars. [Dunuk of Bamg-durákh]{.name data-type="being/npc"}, keeper of the caches, sensed him on the third night and entered it. He was called down. He was asked. He said: I opened it. He said nothing else.
 
 The council sat in the deep hall on the fifty-fourth day. The oath was read from the stone where it was cut; the record was read; the record stood. An oath sworn below is broken: he does not go down again. The hold's stores were carried out of the hold: he is put out of the hold, with no house and no place in the refuge. His tools to [Tanv-guráz]{.name data-type="affiliation/lineage"}. Both were cut under the oath. He went out by the gate on the fifty-fifth day, in snow. The caches were made good by the houses before the thaw.
 
@@ -38,7 +38,7 @@ lamv basur-khunák, zi khardevez lamák.
 
 vadhal khardev 1^4. talg durákh raghav kolg tanv, nalp davan 1, talz davan 29. gavamez kolg tanv, 80 mavalez parath, 9 talz. tamur kolg tanv, $^ parath-kumáv, #2 talz. fadhaz zi tanv puvár, parath-kumáv, kalv thuf zuvák. pabarez puthák makasez, bep ruzáv vog tev vagathez kos duháv. pes tanv, tob thuf.
 
-gisvin tanv-guráz, tanvir, bunát kolg bamg vadhal khardev 1@7, «tob makas thuf fudhál tanv, gev nuv gandh pabarez.» vog nudháp makasez nalp navath 20, navath 28 bep navath 33, bep buráth vog fudhál tanv, taradh $ garadez tanv-mutház, malak maghíp 4, maltev 1, lazam 2 havamez. dunuk bamg-durákh, makasir, vuzám vog navath vem bep lumáv. vogun zugán vog, bep vog nudháp. vogun thubágh. vog gunádh, «gaz puthák vog.» vog thuf gunádh khapav.
+gisvin tanv-guráz, tanvir, bunát kolg bamg vadhal khardev 1@7, «tob makas thuf fudhál tanv, gev nuv gandh pabarez.» vog nudháp makasez nalp navath 20, navath 28 bep navath 33, bep buráth vog fudhál tanv, taradh $ garadez tanv-mutház, malak maghíp 4, maltev 1, lazam 2 havamez. dunuk bamg-durákh, makasir, tuláp vog navath vem bep lumáv. vogun zugán vog, bep vog nudháp. vogun thubágh. vog gunádh, «gaz puthák vog.» vog thuf gunádh khapav.
 
 savam durám husavam davan 36. vogun hurát bant gol dalk zi buvár vog. vogun hurát lamv. lamv zuvák. bant bamg guzár, vog thuf nudháp hez. makasez dhuráz khardev, khardev buláv vog, vagath thuf, zavan hukhanf thuf. badakez zi vog puvár, tanv-guráz guván. zik puráz nuláv bant. vog fudhál tanv davan 37, talg. vagathez huráp makasez duráv talz.
 
@@ -65,11 +65,11 @@ Somebody trims it now./
 .It burns the same.
 
 I am on the slope below the gate-road,/
-.where the gate can be seen./
+.where the gate can be sensed./
 From here it is a crack in the face/
 .with frost in it./
 That is as it should be./
-.I know where to look.
+.I know where to listen.
 
 Four bars go across the gate on the inside./
 .They are the oldest iron in the hold./
@@ -108,7 +108,7 @@ The third is Tanv-guráz. The fourth is Tanv-guráz./
 I know its sill by the chip in the left edge/
 .where my father set the lamp down hard./
 A chip is no cut. Nobody answers for a chip./
-.I looked at it every morning./
+.I touched it every morning./
 Behind the fifth opening a room, and behind the room/
 .the passage./
 Forty-one steps from the gatehouse to the first court/
@@ -265,7 +265,7 @@ and out through the gate between Gasvan's bars,/
 .and set it down in the snow./
 Each time I went down I took the lamp./
 .You go down with a lamp./
-Dunuk of Bamg-durákh saw me the third night./
+Dunuk of Bamg-durákh sensed me the third night./
 .She keeps the caches./
 She entered it. That is her work, and she did it./
 .I would have entered it./
@@ -283,7 +283,7 @@ An oath sworn below and broken: no going down./
 The hold's stores carried out of the hold:/
 .out of the hold./
 Both were cut under the oath while I stood there./
-.I did not see whose hand./
+.I did not sense whose hand./
 I heard the strokes. The hand was steady./
 .No wound in it.
 
@@ -372,7 +372,7 @@ gaz zuvák rald nalív raghav,/
 kelg, kazaf khabar zi hals buvár,/
 .kodz tanv zuvák./
 kedz varn, bep gaz ruthák zavan/
-.zi gaz vuzál.
+.zi gaz kulás.
 
 bozd sikarathez hunáth tanv, hadín,/
 .dhanív sakar khardev./
@@ -415,7 +415,7 @@ khozum vandez, vem bep bozd, tanv-guráz,/
 gaz ruthák zalv gol pard gaval,/
 .davag pugár lakamev./
 pard thuf dulák. khazár thuf fuvád vog./
-.dhanív larg, vazal./
+.dhanív larg, buláp./
 vand zop buvár padhar nuv narv,/
 .hutanv duráv,/
 zik girm bep khozum tafanez, hadan,/
@@ -577,7 +577,7 @@ zi gaz dulák nuv vem dulakez,/
 fudhál tanv, bep pulát vog kolg talg./
 .tavíz nadhap/
 gaz buráth lakamev, kos khazarez./
-.dunuk vuzám gaz/
+.dunuk tuláp gaz/
 navath vem. vog, makasir, lumáv kedz,/
 .bamur zi vog puvár,/
 vog bumár vog. hiz gaz makasir,/
@@ -596,7 +596,7 @@ bant bamg guzár, bep nadhap thuf,/
 makasez dhuráz khardev. kald/
 .gaz balív./
 khapav thanp puráz zik, gaz kolg./
-.gaz thuf vuzám./
+.gaz thuf tuláp./
 gaz khumád thamurez. thanp maríp./
 .gharp thuf zuvák.
 

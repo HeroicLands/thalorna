@@ -23,7 +23,7 @@ data:
 
 # Appearance {#appearance}
 
-Nagaran is a dead Khazár, with the filmed, pale eyes and the bare, broad palms of his people, and as still as stone. No breath moves him, and the cold of his presence reaches you before his eyes do. On his person is a headband set with dark ore, and the cold is strongest at it.
+Nagaran is a dead Khazár, with no eyes, the pale, hairless skin and the broad, four-fingered palms of his people, and as still as stone. No breath moves him, and the cold of his presence reaches you before the dead Khazár does. On his person is a headband set with dark ore, and the cold is strongest at it.
 
 # Dossier {#dossier}
 

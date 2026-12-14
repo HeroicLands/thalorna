@@ -87,7 +87,7 @@ The Khazari of Garn-guráz who serve their turn in the north keep the sigils eng
 
 ## Arms {#arms}
 
-The stronghold's own defense is the cliff, its watch and its refuge, and its war against the Grukar is the one every hold wages: a Grukar is killed on sight. Its smiths make the weapons the empire depends on, and the heaviest of them are among the few that pierce a Chaizho's hide reliably. On the wall, the stronghold's Khazari serve by turns, with the Khazari of [[affiliation-tanvdurakhhld|Tanv-durákh Hold]], at the gates on the major transit roads and in the north, and those of Wohou rank command the garrisons there with human soldiers under them.
+The stronghold's own defense is the cliff, its watch and its refuge, and its war against the Grukar is the one every hold wages: a Grukar is killed on first contact. Its smiths make the weapons the empire depends on, and the heaviest of them are among the few that pierce a Chaizho's hide reliably. On the wall, the stronghold's Khazari serve by turns, with the Khazari of [[affiliation-tanvdurakhhld|Tanv-durákh Hold]], at the gates on the major transit roads and in the north, and those of Wohou rank command the garrisons there with human soldiers under them.
 
 ## Holdings {#holdings}
 

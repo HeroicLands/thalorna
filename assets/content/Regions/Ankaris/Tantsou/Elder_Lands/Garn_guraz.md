@@ -34,7 +34,7 @@ When the Earthshatter broke the country at the stronghold's edge, it brought dow
 
 ## What Is There Now {#present}
 
-The stronghold stands toward the northern end of the line that holds the Chaizho in the broken country. Its sentries see packs on the ridges every season, and every season the count is higher. The Khazari and the Senali are holding the packs there at heavy cost, and the holds that fell in the Earthshatter cannot be rebuilt while the hunters range through their ruins.
+The stronghold stands toward the northern end of the line that holds the Chaizho in the broken country. Its sentries count packs on the ridges every season, and every season the count is higher. The Khazari and the Senali are holding the packs there at heavy cost, and the holds that fell in the Earthshatter cannot be rebuilt while the hunters range through their ruins.
 
 The court is divided over whose fight it is. The Emperor has taken the view that the Elder holds are all that stand between the Chaizho and the rice basins, without announcing it, and small companies of imperial soldiers armed with Khazárian-forged weapons are marching north to fight beside the Elders. They come to the stronghold's valleys under their own Wohou officers.
 
@@ -43,7 +43,7 @@ Its people serve their turns on the wall as well. Those in the north face the ri
 ## Dangerous Neighbors {#dangerous-neighbors}
 
 - **The Chaizho.** Packs of four to eight, taller than a man and nearly proof against ordinary steel, range the broken country at the stronghold's edge and test its walls at night.
-- **The north.** Beyond the wall lie the Black Wilds and the undead hordes the sigils keep out, and the [[lore-grukarfolk|Grukar]] raid the northern frontier. The Khazari kill Grukar on sight.
+- **The north.** Beyond the wall lie the Black Wilds and the undead hordes the sigils keep out, and the [[lore-grukarfolk|Grukar]] raid the northern frontier. The Khazari kill Grukar on first contact.
 
 ## What a Party Finds {#what-a-party-finds}
 

@@ -21,17 +21,19 @@ data:
   species: flkkhazar
   born: "382.020"
   died: null
-  height: 4' 10"
-  weight: 155 lbs
+  height: 5' 0"
+  weight: 136 lbs
   frame: heavy
   appearance:
-    eye_color: amber
-    hair_color: black
-    skin_color: tanned
-    complexion: [weathered]
-    hair_style: braided
-    facial_hair: stubble
-    extra_features: [a dark weal of old rope-burn about the neck]
+    skin_color: pale
+    complexion: [leathery, scarred]
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features:
+      - a dark weal of old rope-burn about the neck
+      - a band of red paint on each forearm
   packFolder: ankaristantsou
 sohl:
   items:
@@ -370,7 +372,7 @@ sohl:
             shockValue: 2
             probWeight: 20
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-      weight: {base: 155, calc: "155"}
+      weight: {base: 136, calc: "136"}
       reachBase: 0
       bodyScaleBase: 1
       personalFatigue: "enc + 5"
@@ -387,7 +389,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Murug Vald-sukár (_MOO-roog vahld-soo-KAHR_) is a Khazár woman of 4'10" and heavy build, with tanned, weathered skin, black hair in two tight braids, a dark stubble along the jaw and amber eyes. She wears the garrison's dark-red scarf over a mail shirt, and a Wohou officer's sword hangs at her hip with its sheath bound in cord.
+Murug Vald-sukár (_MOO-roog vahld-soo-KAHR_) is a Khazár woman of 5'0" and heavy build, with pale, leathery skin, a dark weal of old rope-burn about the neck and a band of red paint on each forearm. She has no eyes and no nose, and her face is smooth between the fan ears. The three slits on each side of her neck are edged with short whiskers, and she carries her head low to shelter them. She knows a visitor at the gate by smell before the footfall reaches her, and she reads the ground under the garrison's boots as she reads the pass. She wears the garrison's dark-red scarf over a mail shirt cut for a Khazár's frame, and a Wohou officer's sword hangs at her hip with its sheath bound in cord.
 
 # Dossier {#dossier}
 

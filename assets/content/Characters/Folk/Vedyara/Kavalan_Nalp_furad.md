@@ -19,17 +19,19 @@ data:
   species: flkkhazar
   born: "250.212"
   died: null
-  height: 5' 2"
-  weight: 185 lbs
+  height: 5' 4"
+  weight: 161 lbs
   frame: heavy
   appearance:
-    eye_color: brown
-    hair_color: grey
-    skin_color: light
-    complexion: [weathered]
-    hair_style: long
-    facial_hair: long_beard
-    extra_features: [a pale old scar across the bridge of the nose]
+    skin_color: pale
+    complexion: [weathered, scarred]
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features:
+      - a pale old scar across the right forearm
+      - two plain iron rings clasped on each upper arm
   packFolder: ankarisvedyara
 sohl:
   items:
@@ -364,7 +366,7 @@ sohl:
             shockValue: 2
             probWeight: 20
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-      weight: {base: 185, calc: "185"}
+      weight: {base: 161, calc: "161"}
       reachBase: 0
       bodyScaleBase: 1
       personalFatigue: "enc + 5"
@@ -381,7 +383,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Kavalan Nalp-furád (_kah-VAH-lahn nahlp-foo-RAHD_) is a Khazár man of about three hundred and ninety years, 5'2" and of heavy build, with light, weathered skin, long gray hair, a long gray beard worn in two plaits tied off with plain iron rings, and brown eyes. A pale old scar crosses the bridge of his nose. At the gate he wears a coat of undyed yak wool over a leather jerkin, and he carries a staff of black iron as tall as he is.
+Kavalan Nalp-furád (_kah-VAH-lahn nahlp-foo-RAHD_) is a Khazár man of about three hundred and ninety years, 5'4" and of heavy build, with pale, weathered skin, a pale old scar across the right forearm and two plain iron rings clasped on each upper arm. He has no eyes and no nose, and the whiskers at the slits on each side of his neck have gone white. At the gate he knows each hearth-head by smell before they speak, and he wears a coat of undyed yak wool over a leather jerkin and carries a staff of black iron as tall as he is.
 
 # Dossier {#dossier}
 

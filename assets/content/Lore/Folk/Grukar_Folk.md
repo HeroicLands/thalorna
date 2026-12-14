@@ -56,7 +56,7 @@ which is the constraint that has always kept the Grukar a frontier danger rather
 thousands of them from their spawners and used them as a weapon. The colonies so emptied did not
 recover; an Ahk cannot follow her own spawn, and does not stop existing afterward.
 
-The Khazari know this, have it written down, and kill Grukar on sight regardless.
+The Khazari know this, have it written down, and kill Grukar on first contact regardless.
 
 ## The Body {#body}
 
@@ -199,7 +199,7 @@ What a colony bargains for is what it needs: ground left alone, a herd, a river 
 
 ## Relations with Other Peoples
 
-The **Khazari** kill Grukar on sight, and the reason is Khazartúrn: they hold that the Grukar are ammunition, and that the only defense against another Second Voice is that there be no Grukar near a hold to be taken up. The Khazari of [[place-vorgald|Vorgald]] on Eilwìth fight the nests for the halls the Deep Folk cut and left.
+The **Khazari** kill Grukar on first contact, and the reason is Khazartúrn: they hold that the Grukar are ammunition, and that the only defense against another Second Voice is that there be no Grukar near a hold to be taken up. The Khazari of [[place-vorgald|Vorgald]] on Eilwìth fight the nests for the halls the Deep Folk cut and left. The Khazari are eyeless and know a Grukar by smell, and since a Grukar makes no voice in the air they are never told of a nest in any word, only by its scent. The Grukar feel the Khazari's low sounding through the rock as vibration, as they feel a footfall or a digging. Both peoples dig, one far more skillfully than the other, and a worked hold is ready-made room for a brood, which is another reason the nests favor taking Khazari sites.
 
 The **Senali** kill Grukar at the edge of a grove and say nothing about it to anyone. The Senali who remember what was known of the Second Voice before Khazartúrn disagree whether that silence should ever be broken.
 

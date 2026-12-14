@@ -19,17 +19,17 @@ data:
   species: flkkhazar
   born: "360.302"
   died: null
-  height: 5' 0"
-  weight: 175 lbs
+  height: 5' 2"
+  weight: 150 lbs
   frame: heavy
   appearance:
-    eye_color: grey
-    hair_color: dark_brown
-    skin_color: medium
+    skin_color: pale
     complexion: [rough]
-    hair_style: braided
-    facial_hair: full_beard
-    extra_features: [hands stained gray to the wrist by the lime of the cistern]
+    ears: fan
+    nose: none
+    mouth: slit
+    gill_slits: 3
+    extra_features: [arms stained gray to the elbow by the lime of the cistern]
   packFolder: xerathiacentralrainforests
 sohl:
   items:
@@ -363,7 +363,7 @@ sohl:
             shockValue: 2
             probWeight: 20
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-      weight: {base: 175, calc: "175"}
+      weight: {base: 150, calc: "150"}
       reachBase: 0
       bodyScaleBase: 1
       personalFatigue: "enc + 5"
@@ -380,7 +380,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Tubarun Tabar-suláth (_too-BAH-roon tah-bahr-soo-LAHTH_) is a Khazár man of about two hundred and eighty years, 5'0" and of heavy build, with medium, rough skin, dark brown hair in a single braid, a full dark brown beard and gray eyes. His hands are stained gray to the wrist by the lime of the cistern. He wears a leather apron over a working coat, always damp, and carries a sounding hammer and a knotted measuring cord at his belt.
+Tubarun Tabar-suláth (_too-BAH-roon tah-bahr-soo-LAHTH_) is a Khazár man of about two hundred and eighty years, 5'2" and of heavy build, with pale, rough skin, large fanned ears and three slits on each side of the neck, whose whiskers are white with lime dust. His arms are stained gray to the elbow by the lime of the cistern. He wears a leather apron over a working coat, always damp, and carries a sounding hammer and a measuring cord strung with beads at the measures at his belt. He smells of wet stone and lime, and the sounding of the water-line is the work he does best.
 
 # Dossier {#dossier}
 

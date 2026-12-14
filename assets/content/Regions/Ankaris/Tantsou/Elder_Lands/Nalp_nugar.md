@@ -39,7 +39,7 @@ Every garrison on the stretch has its [[lore-wanduo|Wandwo]], posted there from 
 ## Dangerous Neighbors {#dangerous-neighbors}
 
 - **The undead hordes** beyond the wall, which the northern stretch keeps out with the sigils' help.
-- **The Grukar**, whom the Khazari kill on sight, and who raid the frontier.
+- **The Grukar**, whom the Khazari kill on first contact, and who raid the frontier.
 - **Wogen's riders**, who come over the marches from the Black Wilds.
 - **The cold.** The north is cold-temperate, with hard winters and short summers.
 
