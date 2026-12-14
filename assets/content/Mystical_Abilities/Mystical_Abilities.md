@@ -12,7 +12,21 @@ data: {banner: packagebuild-none-image-mysticalabilitybnr}
 
 Arcane incantations are divided by tradition.
 
+- [[lore-wanduo|Wandwo]]
 - [[affiliation-zemorhodhis|Zemor Hodhis]]
+
+### Standard Petitions
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Name",
+       description  AS "Description"
+FROM notes
+WHERE type = 'mysticalability'
+  AND subType = 'arcaneincantation'
+  AND sohl.system.assocSkillCode = 'petitioncraft'
+ORDER BY name.full COLLATE NOCASE
+```
 
 ### Incantation Hidalis
 
