@@ -6,7 +6,7 @@ subType: polity
 description: "Naval power of the Helionite city-states—citizen-democracy of shipwrights and sailors whose galleys defend the eastern Vilérian Sea, loud and demagogue-ridden in assembly but the indispensable shield of its philosophical sister city-states."
 data:
   templatePriority: null
-  english: {demonym: "Pelagoran", reading: ""}
+  english: {demonym: "Pelagoran", reading: "peh-luh-GOR-un"}
   epithet: null
   symbol: null
   governance:

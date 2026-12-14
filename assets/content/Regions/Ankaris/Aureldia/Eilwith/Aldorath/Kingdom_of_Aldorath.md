@@ -6,7 +6,7 @@ subType: polity
 description: "Chivalric kingdom east of Eilwìth's great central lake—feudal, mystical, and deeply intertwined with prophecy and the legends of the lake's ancient power."
 data:
   templatePriority: null
-  english: {demonym: "Aldorathi", reading: ""}
+  english: {demonym: "Aldorathi", reading: "al-doh-RATH-ee"}
   epithet: null
   symbol: null
   governance:
@@ -327,6 +327,20 @@ Kingdom of Aldorath uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ar
 ## History {#history}
 
 The eastern barons crowned Drethar of Kings-hollow about 40 AF because they wanted a war-leader against the forest and a judge for their quarrels, and they crowned a man whose land they could ride across in a day ([[lore-kingshlwcrwn|the Crowning at Kings-hollow]]). In the reign of [Tenral]{.name data-type="being/npc"} the court moved to the lakeside at Dùnmir, and the kings kept the hall, the chapel and the graves at Kings-hollow. [Réncaris]{.name data-type="being/npc"}, a king of the second century, led the crown's first campaign against the Grukar, and a dozen more have followed it, each declared a success. Since the Nordmen took the Stormplein in 580 AF the passes over the Sùndòrfells have been the kingdom's frontier with [[affiliation-jrldmstrmvld|Stormveld]].
+
+### Reigns {#reigns}
+
+The kings of Drethar's line as the histories name them. Where a king or a year is not recorded, the row says so; the order of Réncaris and Tenral is not recorded either.
+
+| Monarch                                 | Reign                                                                     | Source                                                                         | Standing     |
+| --------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ------------ |
+| Drethar of Kings-hollow                 | crowned about 40 AF, the first king the barons remember; end not recorded | [[lore-kingshlwcrwn\|The Crowning at Kings-hollow]]                            | attested     |
+| not recorded                            | the kings after Drethar                                                   | —                                                                              | not recorded |
+| Réncaris                                | a king of the second century; years not recorded                          | [[lore-kingshlwcrwn\|The Crowning at Kings-hollow]]                            | attested     |
+| Tenral                                  | years not recorded; the court settled at Dùnmir in his reign              | [[place-dunmere\|Dùnmir]], [[lore-kingshlwcrwn\|The Crowning at Kings-hollow]] | attested     |
+| not recorded                            | the other kings before Aldrik                                             | —                                                                              | not recorded |
+| name not recorded, Aldrik's father      | to his death and burial at Kings-hollow; years not recorded               | [[lore-hstryaureldia\|The History of Aureldia]]                                | attested     |
+| [[being-aldrikdrthng\|Aldrik Drething]] | crowned at Kings-hollow in 631 AF                                         | [[being-aldrikdrthng\|Aldrik Drething]]                                        | attested     |
 
 ## Relations {#relations}
 

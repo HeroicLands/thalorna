@@ -8,7 +8,7 @@ tags: []
 data: {packFolder: deitiesitsani}
 ---
 
-Ts'en'ul Tq'an is the Sun at the World's Edge, the god of order, cosmic law and the solar cycle in the [[affiliation-itsanpnthn|Itsani Pantheon]]. His symbol is a radiant sun disk bisected by a horizon line. The [[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]] serves him, and his ritual is [[skill-tzenultqan|Ritual: Ts'en'ul Tq'an]].
+Ts'en'ul Tq'an is the Sun at the World's Edge, the god of order, cosmic law and the solar cycle in the [[affiliation-itsanpnthn|Itsani Pantheon]]. His symbol is a radiant sun disk bisected by a horizon line. The [[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]] serves him, and his ritual is [[skill-tzenultqan|Ritual: Ts'en'ul Tq'an]]. The priesthood teaches him through the telling [[lore-tzenransom|The Captive Who Was Ransomed]].
 
 ## Sovereign of the Fifth Age
 

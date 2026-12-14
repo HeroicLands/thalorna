@@ -34,7 +34,7 @@ The **Steward of the Sacred Foundation** keeps the estates of the precinct: the 
 
 Every Kì'ìch'chik person, from the highest Ts'enmah to the lowest bound laborer, is expected to make the pilgrimage to Ts'omal Ch'alish at least once. A pilgrim arrives at a hostel, is fed from the Steward's stores for three days, and on the third morning goes in through the eastern gate with an offering of cloth, cacao or blood and stands in the court at the foot of the stair. The priests at the gate tell each newcomer what is at stake: to have breathed the breath of creation in the shadow of the Ts'ultel Ch'alish is to have touched the divine, and to die without making the journey is to face the gods with an incomplete soul.
 
-The great festivals of the calendar fill Kul'taq'an to the horizon, and the Living Flame fills it most of all. The next falls at the winter solstice, and the Steward is raising new hostels on the lower slopes for the hundreds of thousands of pilgrims expected for it.
+The great festivals of the calendar fill Kul'taq'an to the horizon, and the Living Flame fills it most of all. The next falls in the coming winters, and the Steward is raising new hostels on the lower slopes for the hundreds of thousands of pilgrims expected for it.
 
 :::secret {title="The maize on credit"}
 The estates of the Sacred Foundation cannot feed the pilgrims of the next flame. The Steward has known it since he counted the hostels he needs. He has bought the maize he lacks from the trading houses of [[place-tsamash|Tsa'mash]], on credit, to be paid from the offerings the pilgrims bring, and the knotted cords that record the debt are held by [[being-pnqltslmksh|P'enqal Ts'alam K'ushi]], eldest of the merchant guild's elders there. If the pilgrims bring less than he expects, the holiest precinct on the continent owes its maize to a merchant of Tsa'mash. The Q'emul Tq'an has not been told.
@@ -42,7 +42,7 @@ The estates of the Sacred Foundation cannot feed the pilgrims of the next flame.
 
 ## What Is There Now {#present}
 
-The precinct is the seat of [[affiliation-itsanihierarchy|the Itsani Hierarchy]], and the Q'emul Tq'an lives within its walls. The Steward of the Sacred Foundation keeps the estates, the hostels and the storehouses, owes nothing to the city's Ts'enmah, and feeds every pilgrim for three days. The Living Flame falls at the winter solstice, and the Steward is raising new hostels on the lower slopes for the hundreds of thousands of pilgrims expected. Only the Q'emul Tq'an, the Ch'alish Tq'an of the great temples and the most senior Ch'alishbal climb the Sacred Mountain.
+The precinct is the seat of [[affiliation-itsanihierarchy|the Itsani Hierarchy]], and the Q'emul Tq'an lives within its walls. The Steward of the Sacred Foundation keeps the estates, the hostels and the storehouses, owes nothing to the city's Ts'enmah, and feeds every pilgrim for three days. The Living Flame falls in the coming winters, and the Steward is raising new hostels on the lower slopes for the hundreds of thousands of pilgrims expected. Only the Q'emul Tq'an, the Ch'alish Tq'an of the great temples and the most senior Ch'alishbal climb the Sacred Mountain.
 
 ## See Also {#see-also}
 

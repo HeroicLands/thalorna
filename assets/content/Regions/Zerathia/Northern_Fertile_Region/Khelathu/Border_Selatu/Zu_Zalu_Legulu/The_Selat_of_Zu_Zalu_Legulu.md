@@ -3,7 +3,7 @@ shortcode: selatzuzllgl
 name: {full: The Selat of Zu-Zalu-Legulu}
 type: affiliation
 subType: polity
-description: "The great southern march of Au'Khelathu—the cataract frontier where the river breaks into rapids and the empire ends, held by a soldier-Halzi'a who commands the fortress-line, taxes the gold-and-ivory road from the deep south, and watches the tribal lands beyond."
+description: "The great southern march of Au'Khelathu—the cataract frontier where the river breaks into rapids and the empire ends, held by a soldier-Halzi'a who commands the fortress-line, taxes the gold-and-ivory road from beyond the cataract, and watches the tribal lands beyond."
 data:
   banner: khelathubnr
   templatePriority: null
@@ -86,15 +86,6 @@ data:
       population: {actual: 800}
       market: local
       notes: "Place of the River-Bank. A mixed Khelathi-and-southern farm-and-trade village on the irrigated strip, whose settlers go hungry first when the flood is low."
-    - settlement: Iken
-      polity: affiliation-selatzuzllgl
-      location: place-zuzalulegulunome
-      type: village
-      fortification: walled
-      stronghold: fort
-      population: {actual: 700}
-      market: local
-      notes: "The river toll-fort beyond the cataract, where the garrison tolls the boats and caravans coming up from the south."
     - settlement: Lut-Barqet
       polity: affiliation-selatzuzllgl
       location: place-zuzalulegulunome
@@ -124,7 +115,7 @@ sohl: {system: {commonSkills: [khelathlng]}}
 
 ## Overview {#overview}
 
-The Selat of Zu-Zalu-Legulu holds [[place-zuzalulegulunome|Zu-Zalu-Legulu]], "the **Southern Land of Rule**," the great southern march of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], the selat where the empire ends and the tribal lands begin. Its soldier-[[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] is the warden of the southern frontier: he commands the cataract forts, taxes and escorts the gold, ivory, ebony and slaves that come up the river-road from the deep south, and watches the southern tribes, whose loyalty runs from grudging vassalage to open war.
+The Selat of Zu-Zalu-Legulu holds [[place-zuzalulegulunome|Zu-Zalu-Legulu]], "the **Southern Land of Rule**," the great southern march of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], the selat where the empire ends and the tribal lands begin. Its soldier-[[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] is the warden of the southern frontier: he commands the cataract forts, taxes and escorts the gold, ivory, ebony and slaves that come up the river-road from beyond the cataract, and watches the southern tribes, whose loyalty runs from grudging vassalage to open war.
 
 His patron is [[lore-qeztudty|Qeztu]], the war-god, whose cult is stronger on this frontier than anywhere in the empire. The land he holds is Zu-Zalu-Legulu.
 
@@ -145,7 +136,7 @@ Gold, ivory, ebony, hides, exotic animals and slaves come up the river from beyo
 
 ## Current Situation {#present}
 
-The cataract frontier is the warden-Halzi'a's selat, and he runs it as a soldier does: by what he can field. The gold, ivory and ebony road still comes up the river from the deep south, but the tribal embassies that bring tribute are fewer in a dry year, and the cattle-peoples beyond the cataract press harder on the border. The Halzi'a taxes the road, keeps the garrison fed from it and sends the capital the share of the gold that he says a dry year allows. The fortress at the seat, Balehen, is the strongest south of Galezkara, and the court knows exactly what a Halzi'a with a full fortress and a short throne might decide. He decides nothing in writing. He says that the border war that never quite ends is quiet, and the quiet costs more than usual.
+The cataract frontier is the warden-Halzi'a's selat, and he runs it as a soldier does: by what he can field. The gold, ivory and ebony road still comes up the river from beyond the cataract, but the tribal embassies that bring tribute are fewer in a dry year, and the cattle-peoples beyond the cataract press harder on the border. The Halzi'a taxes the road, keeps the garrison fed from it and sends the capital the share of the gold that he says a dry year allows. The fortress at the seat, Balehen, is the strongest south of Galezkara, and the court knows exactly what a Halzi'a with a full fortress and a short throne might decide. He decides nothing in writing. He says that the border war that never quite ends is quiet, and the quiet costs more than usual.
 
 :::secret {title="The gold-road tally"}
 The share sent to the capital is smaller than the road carries, and the Halzi'a keeps the remainder in Balehen.

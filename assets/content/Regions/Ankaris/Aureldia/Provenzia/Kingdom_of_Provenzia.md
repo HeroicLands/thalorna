@@ -436,6 +436,21 @@ From Dalenar on, each king worked to strengthen the crown inside the Charter's f
 
 Vélarik's nephew Kralen Lédravren succeeded him without a quarrel, kept the resumed lands and the Chancellor, and reigns now.
 
+### Reigns {#reigns}
+
+The kings of House Lédravren as the histories name them. Where a king or a year is not recorded, the row says so.
+
+| Monarch                                 | Reign                                         | Source                                                                                     | Standing     |
+| --------------------------------------- | --------------------------------------------- | ------------------------------------------------------------------------------------------ | ------------ |
+| Ilarven Lédravren                       | took the crown about 538 AF; end not recorded | [[affiliation-hseledravren\|House Lédravren]], [[lore-charterwar\|The War of the Charter]] | attested     |
+| not recorded                            | the first kings after Ilarven, before 567 AF  | [[affiliation-hseledravren\|House Lédravren]]                                              | not recorded |
+| Padran Lédravren                        | 567 to his death in 573 AF                    | [[lore-warprinces\|The War of the Princes]]                                                | attested     |
+| no king                                 | 573 to 575 AF, the War of the Princes         | [[lore-warprinces\|The War of the Princes]]                                                | attested     |
+| Dalenar Lédravren                       | from 575 AF; end not recorded                 | [[lore-warprinces\|The War of the Princes]]                                                | attested     |
+| not recorded                            | the kings after Dalenar, before 608 AF        | [[affiliation-hseledravren\|House Lédravren]]                                              | not recorded |
+| [[being-kingvelarikiii\|Vélarik III]]   | 608 to his death in 629 AF                    | [[lore-velarikreign\|The Reign of Vélarik III]]                                            | attested     |
+| [[being-kralenldrvn\|Kralen Lédravren]] | from 629 AF                                   | [[lore-velarikreign\|The Reign of Vélarik III]]                                            | attested     |
+
 ## Relations {#relations}
 
 [[affiliation-vylarinmpr|Vilérian Empire]]

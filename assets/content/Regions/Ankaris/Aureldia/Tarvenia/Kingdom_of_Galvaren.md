@@ -6,7 +6,7 @@ subType: polity
 description: "Green, mist-shrouded south-western shore of Tarvénia—seafaring kingdom of fishermen and dreamers, whose king sits at a Long Table with landed lords on one side and elected shipmasters on the other."
 data:
   templatePriority: null
-  english: {demonym: "Galvareni", reading: ""}
+  english: {demonym: "Galvareni", reading: "gal-vuh-REN-ee"}
   epithet: null
   symbol: null
   governance:
@@ -255,6 +255,15 @@ The house of Ervothandis holds the crown, and it passes to the late king's eldes
 ### The Present Reign (from 632 AF)
 
 Ganoth Ervothandis came to the throne in 632 AF. His reign has been a careful one, spent in keeping the crown solvent on the price of salt.
+
+### Reigns {#reigns}
+
+The kings of Galvaren as the histories name them. Where a king or a year is not recorded, the row says so.
+
+| King                                     | Reign                                               | Source                                   | Standing     |
+| ---------------------------------------- | --------------------------------------------------- | ---------------------------------------- | ------------ |
+| not recorded                             | the kings of the house of Ervothandis before Ganoth | —                                        | not recorded |
+| [[being-ganothervo\|Ganoth Ervothandis]] | from 632 AF                                         | [[being-ganothervo\|Ganoth Ervothandis]] | attested     |
 
 ## See Also
 

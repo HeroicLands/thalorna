@@ -6,7 +6,7 @@ subType: region
 description: The largest continent of Thalorna—home to Viléria, Taruzel, the Nordlands, the Kì'ìch'chik-facing west, and the far-eastern empires of Tantsou and Jenchai.
 tags: [continent, ankaris]
 data:
-  english: {demonym: "Ankarian", reading: ""}
+  english: {demonym: "Ankarian", reading: "ang-KAIR-ee-un"}
   lore: [humanflk, grukarfolk, flksenali, flkkhazar]
   parents: [worldthlrn]
   population: {actual: 290000000}

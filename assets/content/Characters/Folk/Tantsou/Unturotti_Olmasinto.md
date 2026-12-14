@@ -44,7 +44,7 @@ Unturotti Olmasinto is a man of 1,400 years who stands 4' 4" tall and is of ligh
 
 **Age 1,400. Lord of Eikkasto and sage. Wants the hall that kept him to learn what its counsel is worth, and the claim of the chroniclers answered by someone other than himself.**
 
-Unturotti Olmasinto is a lord of the [[affiliation-nclvkkst|Enclave of Eikkasto]], raised for things done at court. A lord holds no ground and governs nothing by the standing. For two centuries he has advised a human hall of the capital, and the empire's rolls carry him as [[lore-tanchei|Tanchei]]. Since a young Tanchei repeated the chroniclers' claim in his hearing, he has been in the wood and has not written to the hall. His hearth is Olmasinto, the hearth of moss on stone.
+Unturotti Olmasinto is a lord of the [[affiliation-nclvkkst|Enclave of Eikkasto]], raised for things done at court. A lord holds no ground and governs nothing by the standing. For two centuries he has advised a human hall of the capital, and the empire's rolls carry him as [[lore-tanchei|Tanchei]]. He kept a cutting of the grove rooted in tended ground beside the hall and tended it every day, and between his spells of service he went home to the grove before the sickness took hold. Since a young Tanchei repeated the chroniclers' claim in his hearing, he has been in the wood and has not written to the hall. His hearth is Olmasinto, the hearth of moss on stone.
 
 ## Background
 

@@ -6,7 +6,7 @@ subType: region
 description: "The land of the march kingdom of Bhumipal—dry foothills under the broken end of the Grazian wall, the road that goes round it into the desert, and the salt coast of the western sea."
 tags: [region, held]
 data:
-  english: {demonym: "Bhumipali", reading: ""}
+  english: {demonym: "Bhumipali", reading: "boo-mih-PAH-lee"}
   lore: [vedyariclt]
   parents: [vedyarargn]
   population: {actual: 2000000}

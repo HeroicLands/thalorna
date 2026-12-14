@@ -22,7 +22,7 @@ An estate lasts as long as its endowment. The restoration guilds keep the honore
 
 ## The Trade Around Them
 
-The mortuary trade of the western bank is the same work at the scale of a selat: the embalmers, tomb-builders and offering-priests of [[affiliation-selatkhelzrt|Khelzuret]] and [[affiliation-selatzbtrlpt|Zebt-Relepet]] live by the dead, the cliff tombs and the natron.
+The mortuary trade of the western bank is the same work at the scale of a selat: the embalmers, tomb-builders and offering-priests of [[affiliation-selatkhelzrt|Khelzuret]] and [[affiliation-selatzbtrlpt|Zebt-Relepet]] live by the dead, the cliff tombs and the salt.
 
 ## See Also {#see-also}
 

@@ -4,11 +4,11 @@ name: {full: Forest Drake}
 type: being
 subType: creature
 description: "A small, intelligent semi-arboreal drake ruling the forest canopy, solitary and fiercely territorial despite its modest draconic size."
-tags: [animal]
+tags: [mythic]
 data:
-  packFolder: animals
+  packFolder: mythic
   icon: icon-person
-  category: animal
+  category: mythic
   templatePriority: null
   archetypes: []
   occupation: null

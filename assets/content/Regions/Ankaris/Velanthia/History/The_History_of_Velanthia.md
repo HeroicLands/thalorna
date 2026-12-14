@@ -5,7 +5,40 @@ type: lore
 subType: history
 description: "A Game Master's reading history of the river-princes, the Hosts and the granaries of Velanthia, from the Hosts' founding lines about 390 AF through the Third Orghunoq, the Prince's Fort, the Border War, the Year of the Barns and the Thrall Rivers to the Tarvál Host's change of princes in 617 and the harvest of 640."
 tags: [history, velanthia]
-data: {culture: velanthclt, packFolder: velanthia}
+data:
+  culture: velanthclt
+  packFolder: velanthia
+  events:
+    - id: krodogoraccession
+      when: ~617
+      kind: accession
+      depth: local
+      standing: reconstructed
+      sources: [being-krdgrbrvgrch, affiliation-prncdmbrvvsh]
+      summary: >-
+        Krodogor Brevogorich becomes prince of Brevavesh at thirty, when his father, the last prince, dies holding the crossing. His note gives the age and his birth year and no accession year; the year is worked out from the two.
+      where: {locus: [place-brvvsh]}
+      who: [{ref: being-krdgrbrvgrch, role: ruler}]
+    - id: milogoraccession
+      when: ~621
+      kind: accession
+      depth: local
+      standing: reconstructed
+      sources: [being-mlgryrgrch, affiliation-prncdmbrlvsh]
+      summary: >-
+        Milogor Yarogorich becomes prince of Brelavesh at thirty-one, after his elder brother drowns at the landing. His note gives the age and his birth year and no accession year; the year is worked out from the two.
+      where: {locus: [place-brlvsh]}
+      who: [{ref: being-mlgryrgrch, role: ruler}]
+    - id: zhitovodaccession
+      when: ~615
+      kind: accession
+      depth: local
+      standing: reconstructed
+      sources: [being-zhtvddbrvdch, affiliation-prncdmzhtvsh]
+      summary: >-
+        Zhitovod Dobrovodich takes the river at thirty-four, by descent and the hall's oath, as the eldest son of the last prince. His note gives the age and his birth year and no accession year; the year is worked out from the two.
+      where: {locus: [place-zhtvsh]}
+      who: [{ref: being-zhtvddbrvdch, role: ruler}]
 ---
 
 [[place-velanthrgn|Velanthia]] keeps its history the way it keeps its grain: in many barns, none of them counted by the same hand. The river-courts keep coronation rolls, the Hosts keep their founding lines, the granary monasteries keep their vows and the merchant houses keep their ledgers, and no one of them keeps the whole. **The History of Velanthia** reads them together, from the first event the land dates to the harvest of 640 AF, and closes each part on what it left for a party to meet.
@@ -67,6 +100,21 @@ The Tarvál Host rode for the prince of Zhitavesh and held the eastern caravan r
 ## The Harvest of 640
 
 Every thread above runs into the present year. The rain came late to the eastern fields, and [[being-zhtvddbrvdch|Zhitovod Dobrovodich]] of [[place-zhtvsh|Zhitavesh]] faces a harvest that may not cover both his Hosts' pay and the forts' grain. [[being-mlgryrgrch|Milogor Yarogorich]] of [[place-brlvsh|Brelavesh]] holds the Tarvál Host on the port's silver and buys mills upriver against the lowland prince's wishes, and [[being-krdgrbrvgrch|Krodogor Brevogorich]] of [[place-brvvsh|Brevavesh]] holds the stone forts with wardens who are owed months. The Tarvál Host's ataman, [[being-vlkrkdgrch|Volkar Kodogorich]], is the son of the ataman who changed princes, and he lets the port hear what the steppe tribes offer him. The abbots keep the barns shut to every count ([[place-velanthrgn#present|Velanthia Region]], [[scenario-hrvstpy|The Harvest Pay]]{.show}).
+
+## The Princes {#reigns}
+
+Velanthia has no sovereign, so there is no line of kings: each princedom keeps its own princes. The notes name three living princes and, behind them, three princes they leave unnamed. A reign has a year here only where one note gives both the age at which the prince took the river and his birth year; no reign length is added up from any other.
+
+| Prince                                       | Princedom                               | Reign                                      | Source                                            | Standing      |
+| -------------------------------------------- | --------------------------------------- | ------------------------------------------ | ------------------------------------------------- | ------------- |
+| [[being-mlgryrgrch\|Milogor Yarogorich]]     | [[affiliation-prncdmbrlvsh\|Brelavesh]] | From about 621, at thirty-one; open        | His note: prince at thirty-one, born 590          | Reconstructed |
+| His elder brother, unnamed                   | Brelavesh                               | Not recorded; he drowned at the landing    | Milogor's note                                    | Single-source |
+| [[being-krdgrbrvgrch\|Krodogor Brevogorich]] | [[affiliation-prncdmbrvvsh\|Brevavesh]] | From about 617, at thirty; open            | His note: prince at thirty, born 587              | Reconstructed |
+| His father, the last prince, unnamed         | Brevavesh                               | Not recorded; he died holding the crossing | Krodogor's note                                   | Single-source |
+| [[being-zhtvddbrvdch\|Zhitovod Dobrovodich]] | [[affiliation-prncdmzhtvsh\|Zhitavesh]] | From about 615, at thirty-four; open       | His note: took the river at thirty-four, born 581 | Reconstructed |
+| His father, the last prince, unnamed         | Zhitavesh                               | Not recorded                               | Zhitovod's note                                   | Single-source |
+
+The three accessions fall about 615, 617 and 621, each worked from an age and a birth year; no note ties any of them to another event. No note names a prince of Velanthia before the three living ones.
 
 ## What It Left {#what-it-left}
 

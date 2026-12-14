@@ -243,6 +243,12 @@ The Convener is a party. The Ruwozi paramount summons the Lubemo, keeps its orde
 
 The nation has no king and no court to settle the matter, and its only means is the paramounts' convergence. A matter left unconverged waits for the next sitting, and the renewal of the Pact comes last in the order, so a Lubemo that fails on the war reaches the renewal with two of the five at odds.
 
+:::secret
+The [[affiliation-sengala|Sengala]] paramount leans toward the Kolembozi, whose river-trade the clan depends on, and has said so to nobody. The [[affiliation-fenjara|Fénjara]] lean as the Sengala lean and hold only while the Sengala's leaning holds. The leaning lasts as long as the Kolembozi keep the trade open and the Ruwozi keep their regiments at home; if the trade closes or the regiments march, the clan's answer changes.
+
+**Hook: the two conditions.** A party at Heto Lubemo that watches the Kolembozi trade and the Ruwozi regiments learns the moment the Sengala answer changes.
+:::
+
 ## The Drum-Network
 
 The Nyáluba maintain a continent-spanning communication system based on the **drum-language**—a tonal-mimetic encoding of the [[skill-nyalbnlng|Nyáluban tongue]] that can carry complex messages over long distances. Specialized **drum-speakers** maintain a network of relay stations across all five clan territories, and a message can travel from the Sengala northern margin to the Kolembozi eastern wetlands—a distance equivalent to the length of [[place-aureldirgn|Aureldia]]—in perhaps two days, depending on weather and relay availability.
@@ -324,6 +330,11 @@ The Nyáluba trade almost entirely by [[lore-bartercnmy|the Barter Economy]] and
 ## History {#history}
 
 The five clans swore the Long Pact nine generations ago and renew it at the Great Lubemo every fourth dry season ([[lore-nyalubahist|the History of the Nyáluba]]).
+
+## Hooks {#hooks}
+
+- **A dry channel.** A Kolembozi landing that fed a dozen households has no water in it. [[being-dryreachelder|The Reach-Elder of the Dry Landing]] wants the hand that cut the channel found and named.
+- **A herd at the wrong river.** A [[affiliation-ruwozi|Ruwozi]] household watered its herd by custom at a pool in Kolembozi country, and the diverted channel has left the pool dry. The Ruwozi say the [[affiliation-kolembozi|Kolembozi]] cut the channel, and the Kolembozi Reach-Elders say it was cut by hand and name no hand.
 
 ## See Also {#see-also}
 

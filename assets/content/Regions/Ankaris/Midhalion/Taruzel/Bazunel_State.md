@@ -6,7 +6,7 @@ subType: polity
 description: "City-state of scholars, artists, and shipwrights on Taruzel's southern coast—smaller and less martial than its sisters, but burning with the creative energy that makes it Taruzel's cultural heart."
 data:
   templatePriority: null
-  english: {demonym: "Bazunelian", reading: ""}
+  english: {demonym: "Bazunelian", reading: "bah-zoo-NEL-ee-un"}
   epithet: null
   symbol: null
   governance:

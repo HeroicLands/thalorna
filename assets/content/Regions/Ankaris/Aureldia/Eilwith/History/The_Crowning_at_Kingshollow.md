@@ -11,6 +11,7 @@ data:
   events:
     - when: ~40
       kind: founding
+      stated: {calendar: commoncal, text: "about 40 AF"}
       depth: region
       sources: [place-kingsholow, affiliation-kngdmldrth, place-aldorathrgn]
       summary: >-

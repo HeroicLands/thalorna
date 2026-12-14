@@ -91,7 +91,7 @@ Regnal year
 : "the Nth year of the [Emperor's Name] Emperor", or in full "Year N of the [Emperor's Name] Emperor of the [Dynasty Name] Dynasty", given beside the era year to name the reigning Emperor. It is not an era and never a separate calendar.
 
 Example
-: **"Year 5 of the Zhwozho Emperor of the Sileng Dynasty"** (Sileng Zhwozho Chi Nye)
+: **"Year 5 of the Zhwozho Emperor of the Sileng Dynasty"** (Sileng Zhwozho Chi Nye), an illustration of the form, in which the name stands for any Emperor's name; no Zhwozho Emperor is in the record
 
 **Dynasty-Based:** A new dynasty opens a new era, and its count begins at one. A new reign within a dynasty changes only the regnal year: the young Emperor received the [[lore-mandatehvn|Mandate of Heaven]] in Year 369 of the Sileng Dynasty, which is the first year of his reign, and the Sileng count runs on unbroken. A date of an older dynasty is never re-filed, converted or recalculated into the present era. To speak of an earlier era, a clerk states the dynasty's name and the year in it, and a document of the [Jenyan]{.name data-type="affiliation/lineage"} stays a document of the Jenyan. Scholars of the [Bureau of Records]{.name data-type="affiliation/governmental"} sometimes draw up a concordance of the eras for their own use; no office keeps one as a duty, and no filing is re-dated by it.
 

@@ -51,6 +51,19 @@ The upper river broke him. In 2298 ST (188 AF) the Halzi'a of [[affiliation-sela
 - The [[being-falseuqaa|False Uqa'a]]: the sixth, crowned 2285 ST (175 AF), thrown down 2298 ST (188 AF). The records name him by the epithet and no other.
 - [Zinlegir]{.name data-type="being/npc"}, Thaz'Lekhau of Uqa'a, who judged him; [Gezanlaghur]{.name data-type="being/npc"} of [[affiliation-anlaghetzaru|Anlaghet'Zaru]], Halzi'a of Anlagh-Zetun, whose rising delivered him to the temple.
 
+## Reigns
+
+The [[lore-garauu|king-list]] keeps the six reigns as regnal years under struck names. The crowning years of the first and of the last are recorded; for the four between them only the regnal years are.
+
+| Gar-Au                              | Reign as the list gives it                                                    | Source                                                                          | Standing      |
+| ----------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ------------- |
+| the first of the house, name struck | crowned 2201 ST (91 AF); thirty-one regnal years                              | [[lore-garauu\|Gar-Auu]]                                                        | single-source |
+| the second, name struck             | crowning year not recorded; twenty-two regnal years                           | [[lore-garauu\|Gar-Auu]]                                                        | single-source |
+| the third, name struck              | crowning year not recorded; four regnal years                                 | [[lore-garauu\|Gar-Auu]]                                                        | single-source |
+| the fourth, name struck             | crowning year not recorded; nineteen regnal years                             | [[lore-garauu\|Gar-Auu]]                                                        | single-source |
+| the fifth, name struck              | crowning year not recorded; thirteen regnal years                             | [[lore-garauu\|Gar-Auu]]                                                        | single-source |
+| the False Uqa'a, the sixth          | crowned 2285 ST (175 AF); fourteen regnal years; thrown down 2298 ST (188 AF) | [[lore-garauu\|Gar-Auu]], [[lore-judgfalseuq\|the Judgment of the False Uqa'a]] | attested      |
+
 ## Its End
 
 The age closes in 2298 ST (188 AF) with the entry the list writes in place of a name: _the house is closed, and its name with it_. The priesthood of Uqa'a raises the next house the same year, and the Keepers date a new age from that crowning ([[lore-akhpriestthr|the Priests' Thrones]]).

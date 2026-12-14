@@ -112,10 +112,7 @@ data:
       class: "n"
       field: "Water, works and the island"
       gloss: "fragrant oil, unguent"
-    - form: duras
-      class: "n"
-      field: "Water, works and the island"
-      gloss: "natron, washing-salt"
+    - {form: duras, class: "n", field: "Water, works and the island", gloss: "washing-salt"}
     - {form: plios, class: adj, field: "Water, works and the island", gloss: "full"}
     - form: asho
       class: art
@@ -1138,7 +1135,7 @@ The loans are overwhelmingly **concrete nouns**, and they pile up exactly where 
 |                        | _Azlet, Gelet, Shelu_       | the three seasons                 | the Khelathi agricultural year                                                                           |
 | Faith & divination     | _halzat_                    | the scales; the oracular weighing | Khelathi _halzat_, "the weighing"; tied to the [[affiliation-arldnpnthn\|Aethérian]] oracle's "weighing" |
 | Luxury & material      | _kinelat_                   | fragrant oil, unguent             | Khelathi _qinlat_, "sweet oil"                                                                           |
-|                        | _duras_                     | natron, cleaning-salt             | Khelathi _duras_, "washing-salt"                                                                         |
+|                        | _duras_                     | cleaning-salt                     | Khelathi _duras_, "washing-salt"                                                                         |
 
 _(These forms are illustrative; the pattern matters more than any single coinage.)_
 

@@ -6,7 +6,7 @@ subType: settlement
 description: "The white city at the head of the Chandramahi delta—the capital of the city-state, the gem market the whole region cuts for, and the nine quarters the Nine Houses keep."
 tags: [city, capital, river, market, craft, temple]
 data:
-  english: {demonym: "Chandrapuri", reading: ""}
+  english: {demonym: "Chandrapuri", reading: "chan-druh-POO-ree"}
   lore: [vedyariclt]
   parents: [chendrapurland]
   population: {actual: 90000}

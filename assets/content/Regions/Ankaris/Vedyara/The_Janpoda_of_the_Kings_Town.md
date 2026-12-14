@@ -7,7 +7,7 @@ description: The temple-republic of Rajepur—the villages of the central Mahano
 tags: []
 data:
   templatePriority: null
-  english: {demonym: "Rajapuri", reading: ""}
+  english: {demonym: "Rajapuri", reading: "rah-juh-POO-ree"}
   epithet: null
   symbol: null
   governance:

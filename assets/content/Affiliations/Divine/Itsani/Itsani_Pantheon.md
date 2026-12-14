@@ -180,6 +180,42 @@ Each of the Ten has its own specialist branch within the single Itsani priesthoo
 | Dreams         | **Nal'ik Ts'uqal**    | The Dreamer in Moonlight     | A crescent moon trailing threads of silver mist                                     | [[affiliation-naliktzuqal\|Faith of Nal'ik Ts'uqal]]     |
 | Fertility      | **Shaq'ik Ha'nal**    | The Blossom of Living Waters | A water lily blooming from a jade spring                                            | [[affiliation-xaqikhanal\|Faith of Shaq'ik Ha'nal]]      |
 
+### The Tellings
+
+The priesthood teaches each of the Ten through a telling, given by a particular office at a fixed moment, or by the household itself where the practice is the household's own, and ending in something the listener does.
+
+[[lore-tzenransom|The Captive Who Was Ransomed]]
+: told by a Dedicator of Captives to a warrior dedicating his first captive; a ransom taken against the vow is paid down at a household's threshold for three generations.
+
+[[lore-tzuqilsilnc|The Night the Children Called]]
+: told by a Speaker of the Trials before the night watch over the dead; the first mother to die is called through a wrong door in her child's voice, and kin keep silent until the Calling of the Dead.
+
+[[lore-puqilfeather|The House That Gave Thanks]]
+: told at the doorpost when the storm months begin; a widow thanks the storm-serpent aloud for sparing her roof, and the spared give at the rain-calling beside the ruined.
+
+[[lore-ixilanmark|The Glyph That Was Scraped Away]]
+: told by an observatory's examiners to a candidate whose prediction has failed; an astronomer scrapes away a prediction that comes true one round later, and no error is erased.
+
+[[lore-kanixfield|The Field That Gave Nothing]]
+: told by an Ul'omal at a failed field; the Golden Giver cuts and burns a barren field himself and asks for an account of the planting, and a dropped kernel is touched to the forehead.
+
+[[lore-kayikash|The Ash in the Wall]]
+: told while a wall is replastered; the builder's first house falls three times until the ash of a year's fire goes into its plaster, and the fire-keepers and the builder-priests end it differently.
+
+[[lore-piqalwall|The Wall That Stood Through the Wind]]
+: told by a Master of the Foundation at a foundation-laying on fallen ground; the builder takes apart the one wall the Fourth Age's wind left standing before she will build the fifth world.
+
+[[lore-xilanbead|The Bead That Waited]]
+: told by a road shrine keeper to a traveler setting out; the Walker of Paths leaves a bead on the stone at the city's edge and comes home with a seed from the road's end.
+
+[[lore-naliktold|The Dream Told Second]]
+: told by a dream-keeper at the door of the sleeping chamber; a Ts'enmah tells his dream of war first to his war-leader and puts a victory into it that was never there.
+
+[[lore-xaqikjar|Water Carried to Water]]
+: told by a water-priestess on the morning after a birth; a midwife's daughter carries river water to a sinking pool every day of a dry season, and a household gives back the water on its newborn's lips.
+
+The veneration of the Owl of the Serpent has a telling of its own, outside the faith: [[lore-pikulcount|The Owl's Count at the Door]], which the Namer of the Lost gives before reading the roll of the lost, and which the death-walkers tell with a different ending.
+
 ### Heterodoxy
 
 The tradition's gravest heresy came out of its own household, and its orthodox contemplative

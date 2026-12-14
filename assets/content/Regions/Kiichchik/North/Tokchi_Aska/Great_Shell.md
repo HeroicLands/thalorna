@@ -7,7 +7,7 @@ description: "The Great Shell, the largest of the shell towns: an island of heap
 tags: [town]
 data:
   culture: tokchiliclt
-  english: {demonym: "Koyoli", reading: ""}
+  english: {demonym: "Koyoli", reading: "koh-YOH-lee"}
   lore: [tokchiliclt]
   parents: [koyalorgn]
   population: {actual: 5000}

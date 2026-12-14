@@ -12,6 +12,7 @@ data:
     - id: burning
       when: 439
       until: 450
+      stated: {calendar: commoncal, text: "from 439 to 450 AF"}
       kind: war
       depth: region
       sources:

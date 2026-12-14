@@ -8,7 +8,7 @@ tags: []
 data: {packFolder: deitiesitsani}
 ---
 
-P'uqil Ch'akun is the Feathered Storm-Serpent of the [[affiliation-itsanpnthn|Itsani Pantheon]], the god of storms, chaos, rain, destruction and cosmic dissolution. His symbol is a feathered serpent coiled within a thundercloud, jade-tipped lightning in its jaws. The [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]] serves him, and his ritual is [[skill-puqilchaqun|Ritual: P'uqil Ch'akun]].
+P'uqil Ch'akun is the Feathered Storm-Serpent of the [[affiliation-itsanpnthn|Itsani Pantheon]], the god of storms, chaos, rain, destruction and cosmic dissolution. His symbol is a feathered serpent coiled within a thundercloud, jade-tipped lightning in its jaws. The [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]] serves him, and his ritual is [[skill-puqilchaqun|Ritual: P'uqil Ch'akun]]. The priesthood teaches him through the telling [[lore-puqilfeather|The House That Gave Thanks]].
 
 ## One God, Two Aspects
 

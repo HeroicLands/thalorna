@@ -6,7 +6,7 @@ subType: region
 description: The open desert of the Dunhara beyond the settled cities—sand seas, mesas and oases held by no fixed border, ranged by the tribal confederations of the Dunhari.
 tags: [region]
 data:
-  english: {demonym: "Dunharan", reading: ""}
+  english: {demonym: "Dunharan", reading: "dun-HAR-un"}
   lore: [humanflk]
   parents: [dunharargn]
   borders: [{to: amradadrgn, bearing: NW}]

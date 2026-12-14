@@ -6,7 +6,7 @@ subType: region
 description: "The land of the Danurkot Janpoda—villages along a defensible curve of the upper Sarveda, around the ancient bow-fort where the river leaves the northern hills."
 tags: [region, endowed]
 data:
-  english: {demonym: "Danurkot", reading: ""}
+  english: {demonym: "Danurkot", reading: "dah-NUR-koht"}
   lore: [vedyariclt]
   parents: [vedyarargn]
   population: {actual: 30000}

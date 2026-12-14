@@ -4,11 +4,11 @@ name: {full: Summitdrake}
 type: being
 subType: creature
 description: "A tyrannical, fiercely territorial drake of harsh high peaks that holds its storm-lashed dominion against all challengers for centuries."
-tags: [dreadspawn]
+tags: [dreadspawn, mythic]
 data:
-  packFolder: dreadspawn
+  packFolder: mythic
   icon: icon-person
-  category: dreadspawn
+  category: mythic
   templatePriority: null
   archetypes: []
   occupation: null

@@ -195,7 +195,7 @@ The [[affiliation-empireakhlth|Empire of Au'Khelathu]] gives them something to c
 
 The question that would settle the matter has no answer. Before any undertaking of consequence the King puts it to the Oracle, who speaks the god's answer. The question carried up this year, whether the King calls the Host, on whose terms and for whom, has come back with nothing. The silence is not a refusal. Each faction reads it for its own purpose: the priests of Zarhanis hold that the Flame asks the realm to wait, the council of Kaljekor that no one has forbidden the realm to trade, the Warden of Vuthraka that the frontier must be armed against whatever the Oracle will not say, and the chieftains that the god has no wish to stand behind the cities' ledgers.
 
-[[being-takorozanethar|Tákoro Zanethar]] holds the three temple-cities and the tribes together by ceremony, by the cooperation of the High Pyremant, the council and the chieftains, and by the gods' sanction he holds beside his descent. He cannot act on the strength of that sanction while the Oracle is silent. He will not call the Host, answer an embassy or set the tribute against the silence, and the Captain of the Host, who commands men drawn from the cities and the tribes together, waits for a summons that the King cannot give. The realm's harvests are rain-fed and untouched by the failing Khelathi flood, so the realm is not hungry. It is divided, and the divisions run along the line of the Settlement: the cities on one side, the clans on the other, and the King between them with nothing to say.
+[[being-takorozanethar|Tákoro Zanethar]] holds the three temple-cities and the tribes together by ceremony, by the cooperation of the High Pyremant, the council and the chieftains, and by the gods' sanction he holds beside his descent. He cannot act on the strength of that sanction while the Oracle is silent. He will not call the Host, answer an embassy or set the tribute against the silence, and the Captain of the Host, [[being-ngaluromara|Ngalu Rómara]], who commands men drawn from the cities and the tribes together, waits for a summons that the King cannot give. The realm's harvests are rain-fed and untouched by the failing Khelathi flood, so the realm is not hungry. It is divided, and the divisions run along the line of the Settlement: the cities on one side, the clans on the other, and the King between them with nothing to say.
 
 ## Commerce and Currency {#commerce}
 
@@ -204,6 +204,12 @@ Okharis uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]—temple-attested we
 ## History {#history}
 
 The kingdom grew from rain-fed country and the herds, under a compact between three temple-cities and the clans, and took the empire's count and coin without its government. The one recorded attempt to make its eastern cities tributary to the empire collapsed within a generation ([[lore-okharishist|the History of Okharis]], [[lore-templetrib|the Tribute of the Temple-Cities]]).
+
+## Hooks {#hooks}
+
+- **The envoy in the outer court.** [[being-takorozanethar|Tákoro Zanethar]] cannot grant a Khelathi envoy an audience and wants an honest guide to take the envoy to a chieftain's fold.
+- **The late count.** [[being-takorozanethar|Tákoro Zanethar]] wants a party that can ride out and count the herds of the clans that pay late and short, and bring him the true figure before the next moot.
+- **The held-back riders.** [[being-ngaluromara|Ngalu Rómara]] wants someone to ride the grazing country and learn which clans are keeping their horsemen at home.
 
 ## See Also {#see-also}
 

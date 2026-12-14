@@ -6,7 +6,7 @@ subType: region
 description: "A rugged frontier vale of the Talote, manorial estates and villages anchored by Torvila Keravel, troubled by banditry and facing Tarvénia."
 tags: [region, frontier, valley]
 data:
-  english: {demonym: "Keravian", reading: ""}
+  english: {demonym: "Keravian", reading: "keh-RAH-vee-un"}
   lore: []
   parents: [talothe]
   population: {actual: 9000}

@@ -61,6 +61,15 @@ data:
           how: enabled
           note: the colony the war ends is the one Pelagora kept under its treaty
       unresolved: [how long the war ran]
+    - id: amithena
+      when: ~634
+      kind: accession
+      depth: local
+      sources: [being-amithenakrvn, affiliation-sacredcollege, affiliation-zunelas]
+      summary: >-
+        The Sacred College elects Amithena of House Kervanion Metrissa at forty-five, and the oracle of Zunelas confirms the choice. She has worn the Purple Veil six years in 640 AF.
+      standing: single-source
+      who: [{ref: affiliation-sacredcollege, role: actor}, {ref: being-amithenakrvn, role: ruler}]
 ---
 
 Bethua has two histories, one before 535 AF and one after, and the second is built from the first.
@@ -86,6 +95,15 @@ The Matriarchy is a naval power, and the fleet wages a licensed privateer war on
 ## The Marches and the Frontier
 
 Bethua claims the [[place-sthmrchsrgn|South Marches]], where herd-clans pay it tribute for grazing rights, and the frontier clans of the Okharik east pay tribute to its authorities on the same terms ([[lore-okharishist|the History of Okharis]]). The frontier with the empire was never precisely drawn.
+
+## The Metrissai
+
+The Veil passes by election, for life, and the record dates one election: that of the reigning Metrissa. The Metrissai before her, and whoever held the Veil at the separation, are not recorded by name or year.
+
+| Metrissa                                            | Reign as the notes give it                                                                                                          | Source                                              | Standing      |
+| --------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- | ------------- |
+| the Metrissai of earlier reigns                     | not recorded                                                                                                                        | [[affiliation-mtrrchybth\|Matriarchy of Bethua]]    | —             |
+| [[being-amithenakrvn\|Amithena of House Kervanion]] | elected by the Sacred College at forty-five, about 634 AF, and confirmed by the oracle; six years of the Veil in 640 AF, and reigns | [[being-amithenakrvn\|Amithena of House Kervanion]] | single-source |
 
 ## What It Left {#what-it-left}
 

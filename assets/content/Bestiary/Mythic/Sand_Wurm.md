@@ -4,11 +4,11 @@ name: {full: Sand Wurm}
 type: being
 subType: creature
 description: "A subterranean apex predator up to a hundred feet long, using tremor sense to ambush prey from beneath the sand, virtually unstoppable underground."
-tags: [animal]
+tags: [mythic]
 data:
-  packFolder: animals
+  packFolder: mythic
   icon: icon-person
-  category: animal
+  category: mythic
   templatePriority: null
   archetypes: []
   occupation: null

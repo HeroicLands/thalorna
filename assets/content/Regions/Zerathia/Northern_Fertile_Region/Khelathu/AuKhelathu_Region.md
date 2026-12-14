@@ -104,6 +104,9 @@ Behind all of it stands the throne's standing. The [[lore-garauu|Gar-Au]] is 46 
 [[place-zumeleshrvr|The Zumelesh]]
 : the river the country is built on
 
+[[place-cataractcntry|The Cataract Country]]
+: the southern river frontier held by the three cataract selatu, from their fortress-towns on the Zumelesh up to the Northern Spurs
+
 [[affiliation-empireakhlth|Empire of Au'Khelathu]]
 : the realm that holds this region
 

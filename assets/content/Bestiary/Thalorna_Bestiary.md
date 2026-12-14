@@ -9,7 +9,7 @@ tags: []
 
 ## Animals
 
-Natural creatures of [[place-worldthlrn|Thalorna]].
+Natural creatures of [[place-worldthlrn|Thalorna]] only. Nothing made, raised or mythic is listed here.
 
 ```sql
 SELECT address.slug                   AS _ref,
@@ -25,7 +25,7 @@ WHERE type = 'being'
 
 ## Constructs
 
-See [[lore-golemcrtr|Constructs]].
+Things a mage has made to move, of clay, stone, iron or dead flesh, with no will of their own. See [[lore-golemcrtr|Constructs]].
 
 ```sql
 SELECT address.slug                   AS _ref,
@@ -41,7 +41,19 @@ WHERE type = 'being'
 
 ## Khezmelu
 
-See [[lore-dreadspawncrtr|Khezmelu]].
+See [[lore-dreadspawncrtr|Khezmelu]]. The made drakes are listed here and with the mythic creatures.
+
+```sql
+SELECT address.slug                   AS _ref,
+       name.full                      AS "Name",
+       shortcode                      AS "Shortcode",
+       sohl.system.body.weight.base   AS "Weight",
+       sohl.system.body.bodyScaleBase AS "BodyScale",
+       description                    AS "Description"
+FROM notes
+WHERE type = 'being'
+  AND list_contains(tags, 'dreadspawn')
+```
 
 ## Elementals
 
@@ -89,7 +101,7 @@ WHERE type = 'being'
 
 ## Undead
 
-See [[lore-undead|Undead]].
+The dead bound back into motion by necrotic force. See [[lore-undead|Undead]].
 
 ```sql
 SELECT address.slug                   AS _ref,
@@ -105,7 +117,7 @@ WHERE type = 'being'
 
 ## Mythic Creatures {#mythic}
 
-Rare but fantastic creatures whose existence relies on arcane forces.
+Rare creatures of legendary scale or kind, such as the dragons and the drakes, set apart from the ordinary animals. A drake that was made is also a khezmel and is listed both here and under Khezmelu.
 
 ```sql
 SELECT address.slug                   AS _ref,

@@ -14,6 +14,7 @@ data:
     - id: estaril
       when: ~525
       kind: accession
+      stated: {calendar: commoncal, text: "about 525 AF"}
       depth: region
       sources: [affiliation-kingdmlnrk, affiliation-kingdmtrvn, place-lezkora, place-torvaleth]
       summary: >-
@@ -24,6 +25,7 @@ data:
     - id: aurenthe
       when: ~618
       kind: accession
+      stated: {calendar: commoncal, text: "about 618 AF"}
       depth: region
       sources: [being-aurenthekir, affiliation-kngdmlvndr, affiliation-hsekirethel]
       summary: >-
@@ -34,6 +36,7 @@ data:
     - id: aldrik
       when: 631
       kind: accession
+      stated: {calendar: commoncal, text: "631 AF"}
       depth: region
       sources: [being-aldrikdrthng, affiliation-kngdmldrth]
       summary: >-
@@ -41,6 +44,73 @@ data:
       standing: attested
       where: {locus: [place-kingsholow]}
       who: [{ref: being-aldrikdrthng, role: ruler}]
+    - id: garvaneth
+      when: ~460
+      kind: accession
+      stated: {calendar: commoncal, text: "about 460 AF"}
+      depth: region
+      sources: [affiliation-kingdmtrvn, affiliation-kngdmstrth, lore-tarvfallsawy, place-lezkora]
+      summary: >-
+        The mountain lords meet at Lezkora and elect Garvaneth of Asturath the first High King of Tarvénia, to drive the Vilérian garrisons out of the lowlands.
+      standing: attested
+      where: {locus: [place-lezkora]}
+      who: [{ref: affiliation-kngdmstrth, role: actor}]
+      follows:
+        - event: lore-tarvfallsawy
+          how: caused
+          note: the lowlands stop paying the Empire, and the lords elect a king to drive the garrisons out
+    - id: ilarven
+      when: ~538
+      kind: accession
+      stated: {calendar: commoncal, text: "about 538 AF"}
+      depth: region
+      sources: [affiliation-hseledravren, affiliation-kngdmprvnz, lore-charterwar]
+      summary: >-
+        Ilarven Lédravren, of the Korvatis House of Lédravren, takes the crown of Provénzia on the terms of the Charter of Rights, a king the estates choose from among themselves.
+      standing: attested
+      where: {locus: [place-provenzrgn]}
+      who: [{ref: affiliation-hseledravren, role: ruler}]
+      follows:
+        - event: lore-charterwar
+          how: caused
+          note: the peace gives the estates a Charter that needs a holder
+    - id: padran
+      when: 567
+      kind: accession
+      stated: {calendar: commoncal, text: "567 AF"}
+      depth: local
+      sources: [affiliation-hseledravren, affiliation-kngdmprvnz, lore-warprinces]
+      summary: >-
+        Padran Lédravren begins his reign over Provénzia; he reigns six years and dies in 573 without naming an heir.
+      standing: attested
+      where: {locus: [place-provenzrgn]}
+      who: [{ref: affiliation-hseledravren, role: ruler}]
+    - id: dalenar
+      when: 575
+      kind: accession
+      stated: {calendar: commoncal, text: "575 AF"}
+      depth: region
+      sources: [affiliation-hseledravren, affiliation-kngdmprvnz, lore-warprinces]
+      summary: >-
+        The moderate houses end the War of the Princes by crowning a third man of House Lédravren, Dalenar Lédravren, who confirms the Charter of Rights and leaves the succession where it was.
+      standing: attested
+      where: {locus: [place-provenzrgn]}
+      who: [{ref: affiliation-hseledravren, role: ruler}]
+      follows:
+        - event: lore-warprinces
+          how: ended
+          note: the crowning of a third prince ends the war between the two
+    - id: ganoth
+      when: 632
+      kind: accession
+      stated: {calendar: commoncal, text: "632 AF"}
+      depth: local
+      sources: [being-ganothervo, affiliation-kngdmglvrn]
+      summary: >-
+        Ganoth Ervothandis comes to the throne of Galvaren, held by the house of Ervothandis.
+      standing: attested
+      where: {locus: [place-galvaren]}
+      who: [{ref: being-ganothervo, role: ruler}]
 ---
 
 A carter bringing a load down the Tribute Road stops at the last imperial milestone outside [[place-valdun|Valdun]] to water his team, and a traveler from the south asks him what [[place-aureldirgn|Aureldia]] is. He answers in four sentences. "The Empire counted this road to the stone you are leaning on and not a mile past it. My kingdom keeps its own law and its own line of kings, and above the tree line it keeps nothing the Lodge has not allowed. Tarvénia elects its king, and not quietly, and Provénzia has a charter because it fought nine years for one. Eilwìth is one island and several realms, and Kalipsa pays its tax to nobody." It is a fair summary of the last five centuries, and the ages below are the long form of it, carried back to the years before there were crowns.
@@ -105,7 +175,7 @@ In the middle of these years, about 390, Kalipsa fought itself. A Harbormaster w
 
 This age is counted from 432, the year [[lore-threewinters|the Three Winters]] began in the north, and not from the Empire's own decline, which began about 440 ([[lore-empirdclne|The Decline of the Vilérian Empire]]). The hunger drew the legions toward the northern raids and cut the pay of the soldiers left behind. From 439 to 450 the fleets of Nordheim went south each summer, to Provénzia's coast and to Élavendre's north shore ([[lore-southrnfleets|The Southern Fleets]]). On the north shore the Nordmen came in numbers and stayed to burn. [[place-sarmelis|Sarmelis]] burned more than once and was rebuilt on a firmer foundation each time, and King [Thélmoren]{.name data-type="being/npc"} swore that the crown would make no treaty with them. In the years after, about 455, the crown raised the fort at [[place-durmelen|Durmelen]] on the headland where the earliest landings struck, and the Great Fire on its tower led the chain of lamps that the shore's families had already begun to keep ([[lore-northshorefire|The Burning of the North Shore]]). Kalipsa met the same fleets differently. The houses built the navy on the tonnage levy, hung the harbor chain from the mole's head and raised the Lantern's tower, and the fleets that burned the shore passed the island by.
 
-The Empire's lowland garrisons were under-strength and underpaid, and the lowlands stopped paying them. About 458 the occupied lowlands of Tarvénia stopped paying the Empire, the mountain lords met at Lezkora and elected [Garvaneth]{.name data-type="being/npc"} of Asturath the first High King to drive out the garrisons, and the garrisons were out within seven years. He had no silver to pay the lords who had elected him, and he sold Valthari a charter of self-government for a yearly tribute ([[lore-tarvfallsawy|Tarvénia Falls Away]]). The Liénriki turned their watchtowers from the highlands to the coast. About 476 the second High King, [Mórezan]{.name data-type="being/npc"}, led a host down the pass into the thinned province of the West, and the provincial levy held the road at Malnebris for a day and a night and broke ([[lore-malnebris|The First Great Raid]]). The border families on both sides took it as the beginning of a war nobody declared. The Western March calls it the Summer War, because it is fought only while the passes are open, and counts it from that raid ([[lore-summerwar|The Summer War]]).
+The Empire's lowland garrisons were under-strength and underpaid, and the lowlands stopped paying them. About 458 the occupied lowlands of Tarvénia stopped paying the Empire, and about 460 the mountain lords met at Lezkora and elected [Garvaneth]{.name data-type="being/npc"} of Asturath the first High King to drive out the garrisons, and the garrisons were out within seven years. He had no silver to pay the lords who had elected him, and he sold Valthari a charter of self-government for a yearly tribute ([[lore-tarvfallsawy|Tarvénia Falls Away]]). The Liénriki turned their watchtowers from the highlands to the coast. About 476 the second High King, [Mórezan]{.name data-type="being/npc"}, led a host down the pass into the thinned province of the West, and the provincial levy held the road at Malnebris for a day and a night and broke ([[lore-malnebris|The First Great Raid]]). The border families on both sides took it as the beginning of a war nobody declared. The Western March calls it the Summer War, because it is fought only while the passes are open, and counts it from that raid ([[lore-summerwar|The Summer War]]).
 
 The raids had shown how little the governors could defend the province. By about 529 it paid for a frontier it could not see in levies and taxes that rose every year, and its estates refused the governor a levy and then refused his legion. The war ran nine years, to about 538, and the Tarvénian hosts came down the passes every season of it. The Forge preached the cause from every temple, still angry over the Blood Hills, and the port cities held the coast. The peace gave the estates a king of their own choosing, [Ilarven Lédravren]{.name data-type="being/npc"}, bound to a Charter of Rights, a Council of Peers and a levy only by consent ([[lore-charterwar|The War of the Charter]]). Nobody declared a kingdom, and the Provénzians date the Charter. About 539 the Empire recognized it and freed the crowns of Aureldia from its governors and its tax ([[lore-crownssettle|The Settlement of the Crowns]]). Élavendre's tribute lapsed with it, and Kalipsa has paid tax to nobody since. In the early sixth century [Hlurthann II]{.name data-type="being/npc"} of [[affiliation-kingdomlgn|Malagna]] married his crown's daughters into the island families, and the old houses have had the run of the Malagnan yards since.
 

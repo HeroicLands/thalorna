@@ -63,4 +63,5 @@ Why the forest river runs low, and what the Court's valley shows, is set out for
 - [[place-aukhelathrgq|Au'Khelathu Region]] · [[affiliation-empireakhlth|Empire of Au'Khelathu]] · [[lore-khelathiclt|Khelathi culture]]
 - [[lore-igelnarudty|Igelnaru]] · [[affiliation-zeghetnelgu|Zeghet'Nelgu]] · [[affiliation-garnul|Gar'Nul]]
 - [[affiliation-deltaselatu|The Delta Selatu]] · [[affiliation-upperrivrslt|the Upper River Selatu]]
+- [[place-cataractcntry|The Cataract Country]] · [[place-firstcataract|the First Cataract]] · [[place-secondcataract|the Second Cataract]]
 - [[place-luwabolu|Luwa Bolu]] · [[place-nrthrnsprs|the Northern Spurs]] · [[place-cntrlrnfrsts|Central Rainforests]]

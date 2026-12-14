@@ -9,6 +9,7 @@ data:
   banner: khelathubnr
   lore: []
   parents: [qeltlenlegirnome]
+  routes: [{to: garlegir, bearing: S, mode: land, days: 1}]
   population: {actual: 5300}
   type: town
   market: regional

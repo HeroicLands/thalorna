@@ -29,14 +29,14 @@ Everything on the west bank is built against thieves, and the wealthy build in l
 
 ## Economy
 
-The mortuary industry is the economy. Embalming, tomb construction and decoration, the making of coffins, grave-goods, amulets and funerary papyri, and the pilgrimage trade employ the overwhelming majority of the selat's people and draw wealth from every corner of the empire, because the dead of distant selatu are sent here for proper preparation and the rich pay to be buried, or at least commemorated, in sacred ground. Around that core the selat farms enough flood-silt grain to feed itself, quarries the stone its tomb-builders need from the western cliffs, and runs the natron and resin trades the embalmers depend on. It exports the one service nobody can finally do without.
+The mortuary industry is the economy. Embalming, tomb construction and decoration, the making of coffins, grave-goods, amulets and funerary papyri, and the pilgrimage trade employ the overwhelming majority of the selat's people and draw wealth from every corner of the empire, because the dead of distant selatu are sent here for proper preparation and the rich pay to be buried, or at least commemorated, in sacred ground. Around that core the selat farms enough flood-silt grain to feed itself, quarries the stone its tomb-builders need from the western cliffs, and runs the salt and resin trades the embalmers depend on. It exports the one service nobody can finally do without.
 
 ## Notable Features
 
 - The temple-city of Khelzuret and its great temples of Weth'ur and Hezmu'iri
 - The western-bank necropolis—the empire's most sacred burial ground
 - The embalmers' workshops and the tomb-builders' settlements of the west bank
-- The natron flats and resin-stores that supply the mummification trade
+- The salt flats and resin-stores that supply the mummification trade
 - The pilgrim-road and the festival of the dead that draws the whole empire
 
 ## Current Situation {#present}
