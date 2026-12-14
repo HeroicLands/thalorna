@@ -7,7 +7,7 @@ description: The kingdom of the cattle-roads—the crown of the arid central pla
 tags: []
 data:
   templatePriority: null
-  english: {demonym: "Gomargi", reading: ""}
+  english: {demonym: "Gomargi", reading: "goh-MAR-gee"}
   epithet: The Kingdom of the Cattle-Road
   symbol: A well-mouth between two horns
   governance:

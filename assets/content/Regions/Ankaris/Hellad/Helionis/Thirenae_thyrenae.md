@@ -6,7 +6,7 @@ subType: polity
 description: "Inland city-state of Helionis, the oldest and most prestigious, seat of the great academies, the Library of Thirenae and the first home of the Epistémion."
 data:
   templatePriority: null
-  english: {demonym: "Thirenean", reading: ""}
+  english: {demonym: "Thirenean", reading: "thih-REN-ee-un"}
   epithet: null
   symbol: null
   governance:

@@ -6,7 +6,7 @@ subType: polity
 description: "Mountainous heartland of Tarvénia, seat of the High King—kingdom of mountain fortresses never conquered by Viléria, spiritual core of Tarvenan independence."
 data:
   templatePriority: null
-  english: {demonym: "Asturathi", reading: ""}
+  english: {demonym: "Asturathi", reading: "as-too-RATH-ee"}
   epithet: null
   symbol: null
   governance:

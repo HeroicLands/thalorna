@@ -8,7 +8,7 @@ tags: [host, velanthia]
 data:
   culture: velanthclt
   templatePriority: null
-  english: {demonym: "Khoradian", reading: ""}
+  english: {demonym: "Khoradian", reading: "koh-RAH-dee-un"}
   epithet: null
   symbol: null
   governance:

@@ -6,7 +6,7 @@ subType: polity
 description: "Frost-realm of the far north, land of ice and stone—austere kingdom of hard men and women, surviving in one of the harshest climates on Ankaris."
 data:
   templatePriority: null
-  english: {demonym: "Malagnan", reading: ""}
+  english: {demonym: "Malagnan", reading: "muh-LAG-nun"}
   epithet: null
   symbol: null
   governance:

@@ -8,7 +8,7 @@ tags: [host, velanthia]
 data:
   culture: velanthclt
   templatePriority: null
-  english: {demonym: "Tarvalian", reading: ""}
+  english: {demonym: "Tarvalian", reading: "tar-VAL-ee-un"}
   epithet: null
   symbol: null
   governance:

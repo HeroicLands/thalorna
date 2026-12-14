@@ -6,7 +6,7 @@ subType: polity
 description: "Island kingdom of Eilwìth ruled directly by a synod of Thordimalon mages—unique on Ankaris as the only polity where the Arcane Order holds direct political power."
 data:
   templatePriority: null
-  english: {demonym: "Dunavarran", reading: ""}
+  english: {demonym: "Dunavarran", reading: "dun-uh-VAR-un"}
   epithet: null
   symbol: null
   governance:

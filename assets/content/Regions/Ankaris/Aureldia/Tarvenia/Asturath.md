@@ -6,7 +6,7 @@ subType: region
 description: "The land of the Kingdom of Asturath—the mountainous heartland of Tarvénia, whose narrow passes and hidden valleys have never been held by an invader."
 tags: [region]
 data:
-  english: {demonym: "Asturathi", reading: ""}
+  english: {demonym: "Asturathi", reading: "as-too-RATH-ee"}
   lore: [humanflk]
   parents: [tarvenirgn]
   population: {actual: 1000000}

@@ -6,7 +6,7 @@ subType: region
 description: "The land of the Kingdom of Vithgard, a small western coastal realm beside Nordheim."
 tags: [region]
 data:
-  english: {demonym: "Vithgardian", reading: ""}
+  english: {demonym: "Vithgardian", reading: "vith-GAR-dee-un"}
   lore: [nordheimnclt]
   parents: [nrdlndsrgn]
   population: {actual: 300000}

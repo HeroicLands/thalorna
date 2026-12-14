@@ -6,7 +6,7 @@ subType: polity
 description: "Green, mist-shrouded south-western shore of Tarvénia—seafaring kingdom of fishermen and dreamers, whose king sits at a Long Table with landed lords on one side and elected shipmasters on the other."
 data:
   templatePriority: null
-  english: {demonym: "Galvareni", reading: ""}
+  english: {demonym: "Galvareni", reading: "gal-vuh-REN-ee"}
   epithet: null
   symbol: null
   governance:

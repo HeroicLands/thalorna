@@ -7,7 +7,7 @@ description: "The chartered council of the merchant and moneylending houses that
 tags: []
 data:
   templatePriority: null
-  english: {demonym: "Olvestran", reading: ""}
+  english: {demonym: "Olvestran", reading: "ol-VES-trun"}
   epithet: null
   symbol: null
   governance:

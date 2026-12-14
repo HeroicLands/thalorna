@@ -7,7 +7,7 @@ description: Highland kingdom of the northern Vedyari passes—austere, martial,
 tags: []
 data:
   templatePriority: null
-  english: {demonym: "Shikhalayan", reading: ""}
+  english: {demonym: "Shikhalayan", reading: "shih-kuh-LAH-yun"}
   epithet: null
   symbol: null
   governance:

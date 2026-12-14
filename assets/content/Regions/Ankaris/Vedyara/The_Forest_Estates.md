@@ -7,7 +7,7 @@ description: The temple-estates of the lower Bharava—the one Vedyari arrangeme
 tags: []
 data:
   templatePriority: null
-  english: {demonym: "Bharavan", reading: ""}
+  english: {demonym: "Bharavan", reading: "buh-RAH-vun"}
   epithet: The God's Portion
   symbol: A felling-axe laid across a resin-bowl
   governance:

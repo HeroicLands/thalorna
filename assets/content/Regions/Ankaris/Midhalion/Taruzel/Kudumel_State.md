@@ -6,7 +6,7 @@ subType: polity
 description: "Easternmost city-state of Taruzel, facing the mainland across the strait, at the crossroads of sea and caravan routes—dusty, polyglot gateway where Taruzelian merchants negotiate with Dunhari caravaneers and desert nomads."
 data:
   templatePriority: null
-  english: {demonym: "Kudumelian", reading: ""}
+  english: {demonym: "Kudumelian", reading: "koo-doo-MEL-ee-un"}
   epithet: null
   symbol: null
   governance:

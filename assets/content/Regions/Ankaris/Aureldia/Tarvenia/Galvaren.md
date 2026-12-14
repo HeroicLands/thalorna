@@ -6,7 +6,7 @@ subType: region
 description: "The land of the Kingdom of Galvaren—the green, fog-bound south-western shore of Tarvénia, a country of rain, deep forests, drowned valleys and black cliffs facing the western reaches of the Vilérian Sea, whose fishing fleets are the largest in the west."
 tags: [region]
 data:
-  english: {demonym: "Galvareni", reading: ""}
+  english: {demonym: "Galvareni", reading: "gal-vuh-REN-ee"}
   lore: [humanflk]
   parents: [tarvenirgn]
   population: {actual: 1000000}

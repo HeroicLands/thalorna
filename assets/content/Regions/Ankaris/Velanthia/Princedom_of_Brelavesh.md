@@ -8,7 +8,7 @@ tags: [princedom, velanthia]
 data:
   culture: velanthclt
   templatePriority: null
-  english: {demonym: "Brelaveshi", reading: ""}
+  english: {demonym: "Brelaveshi", reading: "brel-uh-VESH-ee"}
   epithet: null
   symbol: null
   governance:

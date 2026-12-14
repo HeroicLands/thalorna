@@ -6,7 +6,7 @@ subType: polity
 description: "Inland Helionite city-state of terraced marble colonnades—oligarchic philosopher-republic and seat of a Epistémion chapterhouse, whose libraries hold some of the oldest texts in western Ankaris and whose citizens consider themselves uniquely qualified to instruct everyone else."
 data:
   templatePriority: null
-  english: {demonym: "Theradoni", reading: ""}
+  english: {demonym: "Theradoni", reading: "theh-ruh-DOH-nee"}
   epithet: null
   symbol: null
   governance:
