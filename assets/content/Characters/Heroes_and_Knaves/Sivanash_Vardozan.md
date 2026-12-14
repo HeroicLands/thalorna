@@ -486,7 +486,7 @@ The Collective's factor
 : His neighbor across the paved street, who issued the letter and watches what he does with it.
 
 [[being-umrtdrtn|Umarti Daritan]]
-: A captain of the march companies, whose company escorts his caravans on the second stage and whose arrears he has more than once advanced.
+: A captain of the march companies, whose company escorts his caravans on the far stretch of the second stage and whose arrears he has more than once advanced.
 
 ### Rivals
 

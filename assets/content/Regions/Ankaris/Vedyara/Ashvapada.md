@@ -26,7 +26,7 @@ The fair is the crown's, and the crown's officer weighs and records every sale. 
 
 ## The Escort Stage
 
-Ashvapada is the second stage of the escort. A caravan pays here for the run west to the wells of [[place-marukupa|Marukupa]], and the captain who takes the money is answerable for what happens on the stage. The arrangement is old, the rates are posted, and a caravan that refuses is not hindered and is also not looked for. The stage passes [[place-lantustal|Lantustal]], the cursed field of the march, and a caravan that leaves Ashvapada late in the day camps short of the chain.
+Ashvapada is the second stage of the escort. A caravan pays here for the run west to the wells of [[place-marukupa|Marukupa]], and two companies hold the stage: one the near stretch to the eastern chain post, the other the stretch beyond it. Each captain is answerable for what happens on the company's own stretch. The arrangement is old, the rates are posted, and a caravan that refuses is not hindered and is also not looked for. The stage passes [[place-lantustal|Lantustal]], the cursed field of the march, and a caravan that leaves Ashvapada late in the day camps short of the chain.
 
 ## The Monastery
 
