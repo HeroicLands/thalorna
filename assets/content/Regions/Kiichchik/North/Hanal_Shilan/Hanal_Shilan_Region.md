@@ -11,7 +11,7 @@ data:
   population: {actual: null}
   packFolder: hanalxilan
 
-# terran_analog: the Ohio River valley and its tributaries, west of the Appalachian Mountains, between the Great Lakes and the Mississippi
+# terran_analog: "motifs: a wooded river valley and its tributaries between great lakes to the north, a great river to the west and old ranges to the east, contested by two neighbors and held by a mixed market town"
 ---
 
 ## Overview {#overview}

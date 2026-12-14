@@ -84,11 +84,11 @@ The Red Quarry is an island in a shallow lake, in the broken country of groves a
 
 No blood may be shed on the quarry ground. The rule covers a nosebleed from a fall and a cut from a quarrying tool as strictly as a killing: anyone who bleeds there is taken back to the shore until the wound closes, and anyone who makes another bleed is Barred. Warriors leave their weapons on the shore, and enemies cut stone side by side. Each summer the nations come to quarry, to trade on the shore and to hold the council on the island. The delegates spend their first night there in the spring, and the Keeper of the Quarry and the Peace Wardens hold the ground while they do.
 
-The Rememberers recite one breach. A One Fire noble killed a Grass People war leader on the ground over a debt from the rolling-stone game. The council barred the whole One Fire from the island until his own kin gave him up to the Grass bands, and for the summers that took, no party of the One Fire could cross to make new kin. The One Fire tells the story as proof that it honored the compact. The Grass People tell it as proof of how long the One Fire took to do so.
+The Rememberers recite one breach. A Mound House man of the One Fire killed a Grass People war leader on the ground over a debt from the rolling-stone game. The council barred the whole One Fire from the island until his own kin gave him up to the Grass bands, and for the summers that took, no party of the One Fire could cross to make new kin. The One Fire tells the story as proof that it honored the compact. The Grass People tell it as proof of how long the One Fire took to do so.
 
 ## The Council
 
-The council sits for as long as the quarrying lasts. Each nation sends delegates according to its own custom: the Maple People send two speakers their great council names each spring, the One Fire sends nobles of the Sun's house, the Grass People send whichever war leaders and society heads the bands agree on, the Turquoise People send great-house kinsmen and a chamber elder, and the Cedar People send a noble of the house that sits first on their coast, with a Speaker to talk for him.
+The council sits for as long as the quarrying lasts. Each nation sends delegates according to its own custom: the Maple People send two speakers their great council names each spring, the One Fire sends men of the Holders' house, the Grass People send whichever war leaders and society heads the bands agree on, the Turquoise People send great-house kinsmen and a chamber elder, and the Cedar People send a noble of the house that sits first on their coast, with a Speaker to talk for him.
 
 The council has no power to bind a nation. A delegate can promise only what home has agreed, and an agreement means only that each nation will do what it promised. What the council does well is talk. It settles quarrels between stone kin of different nations, hears the news each nation brings, names the next Keeper of the Quarry, and decides whether a danger to one nation is a danger to all. The Rememberers of the Maple People open every sitting by reciting the agreements of past councils, and much of the work of a session is arguing over what an old agreement meant.
 
@@ -97,7 +97,7 @@ The council has no power to bind a nation. A delegate can promise only what home
 The five nations are rivals, and the compact contains their quarrels without settling them.
 
 - The Maple People and the One Fire contest [[place-hanalxilanrgn|Ha'nal Shi'lan]], the river frontier between their countries, and each accuses the other of raiding there under cover of stone kinship.
-- The Maple People distrust the One Fire as a kingdom: hereditary rule by a Sun-born house is what their whole constitution is built to prevent.
+- The Maple People distrust the One Fire as a kingdom: hereditary rule by the Holders' house is what their whole constitution is built to prevent.
 - The Grass People have the least patience with the settled nations' politics. Their bands raid the One Fire's western towns and the Maple People's western villages, and they leave the council early every summer.
 - The other nations suspect the Turquoise People of standing too close to the south, because the Turquoise People hold the desert trade and know the southern traders by name.
 - The One Fire is the nation most tempted to make a private bargain with the south, and the others know it.

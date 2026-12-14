@@ -17,7 +17,7 @@ data:
   packFolder: tokchiaska
   notes: "The Falcon Mound, the double-walled town on the western bank where the One Fire musters against the plains bands, the falcon dancers train, and maize is traded for robes in the same season as the raids."
 
-# terran_analog: the western Mississippian frontier towns on the prairie edge west of the river, with the palisaded Mississippian towns of the Missouri and Arkansas valleys as models; the falcon dancers' house is the Southeastern Ceremonial Complex's warrior cult
+# terran_analog: "motifs: a double-palisaded frontier town on a terrace where river bluffs give way to prairie, mustering against raiders and trading with them in the same year; a warriors' house where a dance of the stooping falcon is taught"
 ---
 
 ## Overview {#overview}
@@ -26,13 +26,13 @@ Kiyo Pokta is the town on the western bank that faces the grass. About 5,000 peo
 
 ## The Walls
 
-Kiyo Pokta is the only town of the One Fire with two palisades, one inside the other, with a dry ditch between them and square bastions every bowshot along both. The inner wall encloses the mound, the plaza, the granaries and the falcon house; the outer wall encloses the commoners' houses and the nearer fields. A plains war party on foot can burn the outer fields and drive off anyone caught in them, and in most years one does. It has never taken the inner wall.
+Kiyo Pokta is the only town of the One Fire with two palisades, one inside the other, with a dry ditch between them and square bastions every bowshot along both. The inner wall encloses the mound, the plaza, the granaries and the falcon house; the outer wall encloses the houses of the Basket households and the nearer fields. A plains war party on foot can burn the outer fields and drive off anyone caught in them, and in most years one does. It has never taken the inner wall.
 
 ## The Falcon House
 
-On the plaza's west side, facing the grass, stands the falcon house: a long council house with a copper falcon over its door, where the falcon dancers keep their headdresses and cloaks and young men of the western towns come to learn the dance and the war club. A boy who has taken his first captive is brought here by his mother's brother, painted, and taught the steps of the bird-man who strikes down the enemies of the sun. Before a war the dancers go out through the plaza in copper-plated headdresses and falcon-feather cloaks, and the whole town comes to watch.
+On the plaza's west side, facing the grass, stands the falcon house: a long council house with a copper falcon over its door, where the falcon dancers keep their headdresses and cloaks and young men of the western towns come to learn the dance and the war club. A boy who has taken his first captive is brought here by his mother's brother, painted, and taught the steps of the falcon's stoop, arms folded back, that drops on the enemies of the sun. Before a war the dancers go out through the plaza in copper-plated headdresses and falcon-feather cloaks, and the whole town comes to watch.
 
-When the Great Sun calls a war against the plains, the Falcon Chief, the _Kiyo Imala_, comes to Kiyo Pokta to raise it. The present Falcon Chief is [[being-naksochi|Naksochi]], the Great Sun's sister's son, a hard, popular man of about forty-five who has led three wars west and spends more of the year here than at [[place-hayopokta|Hayo Pokta]].
+When the Fire Holder calls a war against the plains, the Falcon Chief, the _Kiyo Imala_, comes to Kiyo Pokta to raise it. The present Falcon Chief is [[being-naksochi|Naksochi]], the Fire Holder's sister's son, a hard, popular man of about forty-five who has led three wars west and spends more of the year here than at [[place-hayopokta|Hayo Pokta]].
 
 ## The Present {#present}
 
@@ -42,7 +42,7 @@ The Mound Chief, [[being-ikinko|Ikinko]], is an old warrior who knows the plains
 
 :::secret {title="The Falcon Chief's war"}
 
-Naksochi wants a war, and wants it before the Great Sun dies. A victory would make him the obvious heir when the Sun Mother chooses, and captives from it would give the Keepers the following they want for the old Great Sun's funeral. He is pressing a war on two fronts: west against the plains, which Ikinko is quietly resisting by warning the band leaders he trades with, and north into Ha'nal Shi'lan through the war parties of [[place-hokpahosa|Hokpa Hosa]]. If either war starts, the shell towns read it as a funeral being stocked.
+Naksochi wants a war, and wants it before the Fire Holder dies. A victory would make him the obvious heir when the House Mother chooses, and captives from it would give the Keepers the following they want for the old Fire Holder's funeral. He is pressing a war on two fronts: west against the plains, which Ikinko is quietly resisting by warning the band leaders he trades with, and north into Ha'nal Shi'lan through the war parties of [[place-hokpahosa|Hokpa Hosa]]. If either war starts, the shell towns read it as a funeral being stocked.
 
 :::
 

@@ -46,7 +46,7 @@ Chasise is the best-known captain of [[place-koyalolint|Last Shore]], the southe
 
 :::secret {title="The bell"}
 
-Chasise has made the voyage both ways. Two years ago he followed the coast south for forty days to a river mouth where a town of fishers traded with southern merchants, and he came home with a cast copper bell of southern make, a bolt of dyed cotton and the knowledge that the southern merchants pay well for shell, feathers and slaves. His Shell Chief, [[being-tiloho|Tiloho]], and [[being-otoki|Otoki]] of [[place-koyohasko|Great Shell]] have kept the voyage quiet. They mean to sell the route to the next Great Sun, and the Keepers of the Fire at [[place-hayopokta|Sun Mound]] do not know that it exists.
+Chasise has made the voyage both ways. Two years ago he followed the coast south for forty days to a river mouth where a town of fishers traded with southern merchants, and he came home with a cast copper bell of southern make, a bolt of dyed cotton and the knowledge that the southern merchants pay well for shell, feathers and slaves. His Shell Chief, [[being-tiloho|Tiloho]], and [[being-otoki|Otoki]] of [[place-koyohasko|Great Shell]] have kept the voyage quiet. They mean to sell the route to the next Fire Holder, and the Keepers of the Fire at [[place-hayopokta|Sun Mound]] do not know that it exists.
 
 He does not like what the southern merchants pay for, and he has not said so to his chief. What he wants is to sail south again, past the river mouth where the bell came from, and see what the merchants' own country is.
 

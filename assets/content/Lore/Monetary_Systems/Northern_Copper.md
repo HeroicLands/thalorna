@@ -27,27 +27,27 @@ A little copper comes from the barren grounds of the far north. The barren-groun
 
 The Ardin figures are the reckoning the gear catalog uses. Raw lake copper runs about ten Ardin a pound at Hammerstone and dearer the farther it travels.
 
-| Form                                                   | Where                            | What it is for                                          | Ardin            |
-| ------------------------------------------------------ | -------------------------------- | ------------------------------------------------------- | ---------------- |
-| Lump or bar                                            | Hammerstone, the canoe routes    | Trade; maize from the Birch People                      | about 10 a pound |
-| Awl, knife or blade                                    | Every nation                     | Use, trade and gifts                                    | 5–40             |
-| [[weapongear-cuhdclub\|Copper-headed club]]            | The One Fire                     | War                                                     | 30               |
-| [[miscgear-cuplate\|Embossed plate]]                   | The One Fire's Suns and nobles   | Rank, gifts, wagers, burial                             | 140              |
-| Throat plate, the copper of office (_tsikenha katiro_) | The Maple People's speakers      | Office; it passes to whoever the longhouses choose next | never sold       |
-| [[miscgear-bcopper\|Beaten plate]] (_lukwa_)           | The Cedar coast                  | Gifts and payments, given by weight at feasts           | 240              |
-| [[miscgear-cubell\|Cast bell]]                         | Southern make, across the desert | A Sun's or a dancer's treasure                          | 60               |
+| Form                                                   | Where                                   | What it is for                                          | Ardin            |
+| ------------------------------------------------------ | --------------------------------------- | ------------------------------------------------------- | ---------------- |
+| Lump or bar                                            | Hammerstone, the canoe routes           | Trade; maize from the Birch People                      | about 10 a pound |
+| Awl, knife or blade                                    | Every nation                            | Use, trade and gifts                                    | 5–40             |
+| [[weapongear-cuhdclub\|Copper-headed club]]            | The One Fire                            | War                                                     | 30               |
+| [[miscgear-cuplate\|Embossed plate]]                   | The One Fire's Holders and Mound Houses | Rank, gifts, wagers, burial                             | 140              |
+| Throat plate, the copper of office (_tsikenha katiro_) | The Maple People's speakers             | Office; it passes to whoever the longhouses choose next | never sold       |
+| [[miscgear-bcopper\|Beaten plate]] (_lukwa_)           | The Cedar coast                         | Gifts and payments, given by weight at feasts           | 240              |
+| [[miscgear-cubell\|Cast bell]]                         | Southern make, across the desert        | A Holder's or a dancer's treasure                       | 60               |
 
-A cast bell is proof of a southern smith, because no one in the north casts. The Turquoise People's cloud dancers wear them at the knee, and a few reach the One Fire's Suns, who prize them above anything made at home.
+A cast bell is proof of a southern smith, because no one in the north casts. The Turquoise People's cloud dancers wear them at the knee, and a few reach the One Fire's Holders, who prize them above anything made at home.
 
 ## Copper as Payment
 
 Copper settles what the north will not settle with a club.
 
 - **Among the Maple People**, a wrong between nations or between clans is sweetened (_siwate_): the side at fault boils a night at the wronged side's kettle and sends furs, beads, copper and maple sugar until the kettle holders of the other side accept it. A killing within the Grove is paid with as many kettles of sugar as the dead person had lived thaws, in furs, beads and copper where the sugar runs short.
-- **Among the One Fire**, the Mound Chief sets the payment owed to an injured clan in maize, copper or labor. A chief rewards a deed with a copper ornament or an engraved gorget, a household troubled by its dead pays a Keeper in maize or copper to speak at the temple fire, and wagers on the rolling-stone game run up to a copper plate.
+- **Among the One Fire**, the Mound Chief sets the payment owed to an injured clan in maize, copper or labor. A chief rewards a deed with a copper ornament or an engraved gorget, a household troubled by its dead pays a Keeper in maize or copper to speak at the fire on the great mound, and wagers on the rolling-stone game run up to a copper plate.
 - **On the Cedar coast**, a killing is answered with a payment from the killer's house to the dead person's, in blankets and copper plates. A chief who takes a name or raises a count beam gives away a fortune in blankets, canoes, grease and copper while his Keeper of the Count says the count aloud, and every plate is given by weight. The greatest gift on that coast is not copper but a fishing place given for a season. The Bear House of Lamekis sells its captives for blankets, grease and copper.
 
-Copper also goes into the ground. The Maple People bury their dead with copper, beads and furs, so that no longhouse holds much copper for long. The One Fire's Suns are buried with their embossed plates. Robbing a grave of its copper is robbing the dead, and it brings the town's warriors down on whoever did it.
+Copper also goes into the ground. The Maple People bury their dead with copper, beads and furs, so that no longhouse holds much copper for long. The One Fire's Holders are buried with their embossed plates. Robbing a grave of its copper is robbing the dead, and it brings the town's warriors down on whoever did it.
 
 ## Weighing at Ha'nal Shi'lan
 

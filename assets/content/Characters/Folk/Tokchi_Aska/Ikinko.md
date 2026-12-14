@@ -48,7 +48,7 @@ Ikinko is an old warrior, sixty-two, with a limp from an arrow and a long memory
 
 :::secret {title="The Falcon Chief's war"}
 
-Naksochi wants a war west against the plains before the Great Sun dies, and Ikinko is quietly resisting it by warning the band leaders he trades with.
+Naksochi wants a war west against the plains before the Fire Holder dies, and Ikinko is quietly resisting it by warning the band leaders he trades with.
 
 A party that travels with the plains bands, or speaks their tongue, is the kind of messenger he needs and cannot be seen to use.
 
@@ -86,7 +86,7 @@ The falcon dancers and the warriors who muster at the mound.
 
 ### Patrons
 
-The Great Sun, whose fire the mound serves.
+The Fire Holder, whose fire the mound serves.
 
 ### Enemies
 

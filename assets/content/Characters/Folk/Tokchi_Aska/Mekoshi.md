@@ -84,7 +84,7 @@ A band that waits for the kinship to lapse before it raids.
 
 ### Affiliations
 
-- **[[affiliation-tokchiaska|One Fire]]**: a trader of the Sun's house.
+- **[[affiliation-tokchiaska|One Fire]]**: a trader of the Holders' house.
 - **[[affiliation-redstncmpct|Red Stone Compact]]**: a Stone Bearer.
 
 ## Plot Hooks

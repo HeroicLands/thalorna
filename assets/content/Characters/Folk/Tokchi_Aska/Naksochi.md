@@ -3,7 +3,7 @@ shortcode: naksochi
 name: {full: Naksochi}
 type: being
 subType: npc
-description: The Falcon Chief of the One Fire, the Sun Mother's son, who has led three wars west and is one of the two men she may name the Great Sun's heir.
+description: The Falcon Chief of the One Fire, the House Mother's son, who has led three wars west and is one of the two men she may name the Fire Holder's heir.
 tags: [generated]
 data:
   icon: icon-person
@@ -42,15 +42,15 @@ Naksochi is a 44-year-old man who stands 5'8" tall with a heavy build. He has ta
 
 # Dossier {#dossier}
 
-Naksochi is the Falcon Chief (_Kiyo Imala_) of the [[affiliation-tokchiaska|One Fire]], who comes to [[place-kiyopokta|Falcon Mound]] to raise a war when the Great Sun calls one against the plains. He is the son of the Sun Mother, [[being-shimaya|Shimaya]], and a sister's son of the Great Sun, [[being-opahiko|Opahiko]]: a hard, popular man of about forty-five who has led three wars west and spends more of the year at Kiyo Pokta than at [[place-hayopokta|Sun Mound]]. The Keepers of the Fire favor him and the western towns love him. He and the Mound Chief of Kiyo Pokta, [[being-ikinko|Ikinko]], are civil to each other in the falcon house.
+Naksochi is the Falcon Chief (_Kiyo Imala_) of the [[affiliation-tokchiaska|One Fire]], who comes to [[place-kiyopokta|Falcon Mound]] to raise a war when the Fire Holder calls one against the plains. He is the son of the House Mother, [[being-shimaya|Shimaya]], and a sister's son of the Fire Holder, [[being-opahiko|Opahiko]]: a hard, popular man of about forty-five who has led three wars west and spends more of the year at Kiyo Pokta than at [[place-hayopokta|Sun Mound]]. The Keepers of the Fire favor him and the western towns love him. He and the Mound Chief of Kiyo Pokta, [[being-ikinko|Ikinko]], are civil to each other in the falcon house.
 
-When the Sun Mother chooses the Great Sun's heir, his rival is her sister's son, [[being-sohiyo|Sohiyo]], whom the Shell Chiefs call their own. Every war that makes Naksochi the man the western towns follow also turns the Shell Chiefs further against him, and an heir needs every town to take his coal at the New Fire.
+When the House Mother chooses the Fire Holder's heir, his rival is her sister's son, [[being-sohiyo|Sohiyo]], whom the Shell Chiefs call their own. Every war that makes Naksochi the man the western towns follow also turns the Shell Chiefs further against him, and an heir needs every town to take his coal at the New Fire.
 
 :::secret {title="The Falcon Chief's war"}
 
-He wants a war, and wants it before the Great Sun dies. A victory would make him the obvious heir when the Sun Mother chooses, and captives from it would give the Keepers the following they want for the old Great Sun's funeral. He is pressing it on two fronts: west against the plains, which Ikinko is quietly resisting by warning the band leaders he trades with, and north into the [[place-hanalxilanrgn|Ha'nal Shi'lan Region]] through the war parties of [[place-hokpahosa|Two Rivers]]. If either war starts, the shell towns read it as a funeral being stocked.
+He wants a war, and wants it before the Fire Holder dies. A victory would make him the obvious heir when the House Mother chooses, and captives from it would give the Keepers the following they want for the old Fire Holder's funeral. He is pressing it on two fronts: west against the plains, which Ikinko is quietly resisting by warning the band leaders he trades with, and north into the [[place-hanalxilanrgn|Ha'nal Shi'lan Region]] through the war parties of [[place-hokpahosa|Two Rivers]]. If either war starts, the shell towns read it as a funeral being stocked.
 
-What he wants is to be named the Great Sun's heir, with a victory to show for it.
+What he wants is to be named the Fire Holder's heir, with a victory to show for it.
 
 :::
 
@@ -62,7 +62,7 @@ The war parties of Two Rivers go up the Maple People's valleys on Naksochi's ord
 
 ## Background
 
-He was born on Sun Mound as the Sun Mother's son and went west to Falcon Mound as a young man to train with the falcon dancers. Three wars against the plains have made him the war leader the western towns love, and the Falcon Chief the Keepers favor.
+He was born on Sun Mound as the House Mother's son and went west to Falcon Mound as a young man to train with the falcon dancers. Three wars against the plains have made him the war leader the western towns love, and the Falcon Chief the Keepers favor.
 
 ## Psyche
 
@@ -72,7 +72,7 @@ Hard and popular, a war leader who is easy with the western towns.
 
 ### Motivation
 
-He wants to be named the Great Sun's heir.
+He wants to be named the Fire Holder's heir.
 
 ### Strengths
 
@@ -80,7 +80,7 @@ He has led three wars west, and the Keepers of the Fire and the western towns fa
 
 ### Weaknesses
 
-He presses for war before the Great Sun dies, and a rival the coast calls its own stands against him.
+He presses for war before the Fire Holder dies, and a rival the coast calls its own stands against him.
 
 ## Social
 
@@ -88,11 +88,11 @@ He presses for war before the Great Sun dies, and a rival the coast calls its ow
 
 The falcon dancers and the warriors of Falcon Mound.
 
-[[being-ipasho|Ipasho]], the Eldest Keeper, who favors him openly and counts the Shell Chiefs his enemies; [[being-liyahi|Liyahi]], the Mound Chief of Two Rivers, who raises that town's warriors when the Falcon Chief calls a war; and his mother's brother [[being-opahiko|Opahiko]], the dying Great Sun.
+[[being-ipasho|Ipasho]], the Eldest Keeper, who favors him openly and counts the Shell Chiefs his enemies; [[being-liyahi|Liyahi]], the Mound Chief of Two Rivers, who raises that town's warriors when the Falcon Chief calls a war; and his mother's brother [[being-opahiko|Opahiko]], the dying Fire Holder.
 
 ### Patrons
 
-The Keepers of the Fire, and his mother the Sun Mother.
+The Keepers of the Fire, and his mother the House Mother.
 
 ### Enemies
 
@@ -100,7 +100,7 @@ The Keepers of the Fire, and his mother the Sun Mother.
 
 ### Affiliations
 
-- **[[affiliation-tokchiaska|One Fire]]**: Naksochi is the Falcon Chief and raises a war when the Great Sun calls one.
+- **[[affiliation-tokchiaska|One Fire]]**: Naksochi is the Falcon Chief and raises a war when the Fire Holder calls one.
 
 ## Plot Hooks
 
@@ -111,6 +111,6 @@ The Keepers of the Fire, and his mother the Sun Mother.
 
 :::secret {title="The Falcon Chief's war"}
 
-Naksochi wants a war before the Great Sun dies, west against the plains or north into Ha'nal Shi'lan, to win the Sun Mother's choice and to give the Keepers captives for the funeral. A party that marches with him helps stock that funeral.
+Naksochi wants a war before the Fire Holder dies, west against the plains or north into Ha'nal Shi'lan, to win the House Mother's choice and to give the Keepers captives for the funeral. A party that marches with him helps stock that funeral.
 
 :::

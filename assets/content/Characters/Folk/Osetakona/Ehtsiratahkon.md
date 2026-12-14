@@ -136,7 +136,7 @@ None by name. [[being-tiahwentahkon|Tiahwentahkon]], the war leader of New Clear
 
 :::secret {title="Affiliations"}
 
-- **[[affiliation-tokchiaska|One Fire]]**: Ehtsiratahkon is a daughter of a commoner household (_Omika_) of the copper landing.
+- **[[affiliation-tokchiaska|One Fire]]**: Ehtsiratahkon is a daughter of a Basket household (_Omika_) of the copper landing.
 - **[[affiliation-osetakona|Maple People]]**: She is clan kin (_atiakwahen_) of the Sturgeon clan of New Clearing, by birth.
 
 :::

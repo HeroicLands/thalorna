@@ -40,7 +40,7 @@ This time Hammerstone's speaker, [[being-tsikenhakahtiron|Tsikenhakahtiron]], do
 
 ## What Is Really Happening {#what-is-really-happening}
 
-**The copper.** Hammerstone hammers the Grove's copper and sells it every summer to the One Fire's traders, by way of the [[place-kahsiotargn|Falls Country]] and the rivers south. The One Fire makes the plates and headdresses of its Suns from it, and the heads of the war clubs it carries north. Tsikenhakahtiron says copper is the Copper People's maize, and a village does not stop planting because someone might steal its corn. The River People answer that it is their corn being stolen.
+**The copper.** Hammerstone hammers the Grove's copper and sells it every summer to the One Fire's traders, by way of the [[place-kahsiotargn|Falls Country]] and the rivers south. The One Fire makes the plates and headdresses of its Holders from it, and the heads of the war clubs it carries north. Tsikenhakahtiron says copper is the Copper People's maize, and a village does not stop planting because someone might steal its corn. The River People answer that it is their corn being stolen.
 
 **New Clearing.** Two autumns ago a One Fire war party burned [[place-tsiontaha|New Clearing]], the River People's southernmost village, after the summer's stone kinship had lapsed. The clubs were headed with Hammerstone copper. The village's war leader, [[being-tiahwentahkon|Tiahwentahkon]], wants a sweetening raid raised from every River People village, since the One Fire has never sweetened the deaths. The Sturgeon camp's kettle holder, [[being-otsitsentiotenha|Otsitsentiotenha]], refuses her consent, and without it no sweetening raid goes out. Tiahwentahkon means to tell the great council that the River People must have the copper stopped or go to war alone.
 
@@ -52,7 +52,7 @@ This time Hammerstone's speaker, [[being-tsikenhakahtiron|Tsikenhakahtiron]], do
 
 **The third captive.** The third captive taken from New Clearing, a girl of the Sturgeon clan, was not brought back because she would not come. She is Otsitsentiotenha's sister's daughter, and a household of traders on the copper landing at [[place-hokpahosa|Two Rivers]], the One Fire's northern landing, has taken her in as a daughter. She has sent word north that she is well and means to stay. Otsitsentiotenha has told no one, because a sweetening raid would be made on the town where the girl lives.
 
-**Raiding under the stone.** The One Fire's war parties from [[place-hokpahosa|Two Rivers]] go up the River People's valleys while their stone kinship still runs, on the orders of the Falcon Chief, who wants a war before the Great Sun dies. Its Mound Chief, [[being-liyahi|Liyahi]], buys Hammerstone's copper at his landing and has worked out that a war would close it. He has not decided which of his masters to betray.
+**Raiding under the stone.** The One Fire's war parties from [[place-hokpahosa|Two Rivers]] go up the River People's valleys while their stone kinship still runs, on the orders of the Falcon Chief, who wants a war before the Fire Holder dies. Its Mound Chief, [[being-liyahi|Liyahi]], buys Hammerstone's copper at his landing and has worked out that a war would close it. He has not decided which of his masters to betray.
 
 > [!IMPORTANT]
 > Neither nation is wrong about what it says. The copper is Hammerstone's to sell, and River People die under it. The scenario does not decide whether the trade stops: the council decides, and a council that cannot agree goes home and meets again.

@@ -3,7 +3,7 @@ shortcode: goesupwithsun
 name: {full: Who Goes Up with the Sun}
 type: scenario
 subType: adventure
-description: "The Great Sun of the One Fire is dying, the Keepers of the Fire want him buried with a full following, the Shell Chiefs say one coastal death breaks the Shell Promise, and the Sun Mother has not named the heir each side is counting on."
+description: "The Fire Holder of the One Fire is dying, the Keepers of the Fire want him buried with a full following, the Shell Chiefs say one coastal death breaks the Shell Promise, and the House Mother has not named the heir each side is counting on."
 tags: [gm]
 data:
   parents: []
@@ -30,41 +30,41 @@ data:
 
 ## Overview {#overview}
 
-[[being-opahiko|Opahiko]], the Great Sun of the [[affiliation-tokchiaska|One Fire]], is old and dying in the Suns' houses on the great mound of [[place-hayopokta|Sun Mound]]. When he dies he goes into the mound with his attendants, and the quarrel over who goes with him has already begun. The Keepers of the Fire want him buried with his wives, his retainers and his volunteers, as the rites require. The Shell Chiefs of the southern coast say that one coastal death, even a volunteer's, breaks the [Shell Promise]{.name data-type="lore/law"}, and they have let it be known that they will put their fires out.
+[[being-opahiko|Opahiko]], the Fire Holder of the [[affiliation-tokchiaska|One Fire]], is old and dying in the Holders' houses on the great mound of [[place-hayopokta|Sun Mound]]. When he dies he goes into the mound with his following, and the quarrel over who goes with him has already begun. In a long reign he cancelled the earth-debts of many households, and the Keepers of the Fire mean to collect them: his wives, his retainers and his volunteers, one for each household he cleared, as the rites require. The Shell Chiefs of the southern coast say that one coastal death, even a volunteer's, breaks the [Shell Promise]{.name data-type="lore/law"}, and they have let it be known that they will put their fires out.
 
-The Sun Mother, [[being-shimaya|Shimaya]], has not named his heir. Her son, the Falcon Chief [[being-naksochi|Naksochi]], is the Keepers' man; her sister's son, [[being-sohiyo|Sohiyo]], is the coast's. Every town in the nation is waiting, and every stranger on the river is asked whose message he carries.
+The House Mother, [[being-shimaya|Shimaya]], has not named his heir. Her son, the Falcon Chief [[being-naksochi|Naksochi]], is the Keepers' man; her sister's son, [[being-sohiyo|Sohiyo]], is the coast's. Every town in the nation is waiting, and every stranger on the river is asked whose message he carries.
 
 ## What Is Really Happening {#what-is-really-happening}
 
-**The promise.** The Third Gathering began when the Sun Mother Hoyani promised the shell towns that no person of the coast would ever again be given to a Sun's funeral. At every New Fire the Shell Chief of [[place-koyohasko|Great Shell]], [[being-otoki|Otoki]], recites it word for word before he takes the coal, with a Keeper beside him to say that it is kept.
+**The promise.** The Third Gathering began when the House Mother Hoyani promised the shell towns that no person of the coast would ever again be given to a Holder's funeral. At every New Fire, when the coast's shell reaches the great mound, the Shell Chief of [[place-koyohasko|Great Shell]], [[being-otoki|Otoki]], says it word for word at the foot of the ramp, a Holder carries the coast's first basket of shell up to the summit, and a Keeper says that the promise is kept before the coast takes the coal.
 
-**The Keepers.** [[being-ipasho|Ipasho]], the Eldest Keeper, holds that the Gathering has lasted because its Suns kept the rites, and that a Great Sun buried without a full following is sent up alone. He answers the Shell Chiefs that the promise covers the coast's people, and that nobody has asked him to bury a fisher. A following is drawn from the Great Sun's own household and from volunteers, and some of those volunteers are of the coast.
+**The Keepers.** [[being-ipasho|Ipasho]], the Eldest Keeper, holds that the Gathering has lasted because its Holders kept the rites, and that a Fire Holder buried without a full following is sent up alone. He answers the Shell Chiefs that the promise forbids giving the coast's people, and that nobody has asked him to bury a fisher. A following is drawn from the households whose debts the Fire Holder cancelled and from volunteers who offer to go for a household in debt, and some of those volunteers are coast people who serve in the Fire Holder's household and whose families' tribute debts he forgave.
 
-**The coal.** The One Fire holds together because every town takes its coal from the great mound at the New Fire. A town that refuses the coal has left the nation. The Great Sun can send the Falcon Chief against a town that refuses outright, and every such war is a Scattering beginning.
+**The coal.** The One Fire holds together because every town carries its year's silt up the great mound and takes its coal home at the New Fire. A town that refuses the coal has left the nation. The Fire Holder can send the Falcon Chief against a town that refuses outright, and every such war is a Scattering beginning.
 
-**The heir.** Shimaya chooses the next Great Sun from among her sons and her sisters' sons. Naksochi has led three wars west and the western towns love him. Sohiyo was raised at Great Shell for thirteen years as the coast's pledge and says he would keep the promise. Each man's friends tell her what the other's choice would cost.
+**The heir.** Shimaya chooses the next Fire Holder from among the grown Holders, and the two who stand out are her own son and her sister's son. Naksochi has led three wars west and the western towns love him. Sohiyo was raised at Great Shell for thirteen years as the coast's pledge and says he would keep the promise. Each man's friends tell her what the other's choice would cost.
 
-**The coast's candidate.** The Shell Chiefs mean Sohiyo to be the next Great Sun. They have told Shimaya, through Sohiyo's mother, that the coast will keep taking the coal if he is chosen, and that it will take the coal from nobody if the old Great Sun is buried with a single coastal attendant. Otoki also means to offer Sohiyo, and no one else, a sea route south for a lighter tribute.
+**The coast's candidate.** The Shell Chiefs mean Sohiyo to be the next Fire Holder. They have told Shimaya, through Sohiyo's mother, that the coast will keep taking the coal if he is chosen, and that it will take the coal from nobody if the old Fire Holder is buried with a single coast person in his following. Otoki also means to offer Sohiyo, and no one else, a sea route south for a lighter tribute.
 
 **The bell.** [[being-chasise|Chasise]], a captain of [[place-koyalolint|Last Shore]], followed the coast south for forty days to a river mouth where fishers traded with southern merchants, and came home with a cast copper bell of southern make. His Shell Chief, [[being-tiloho|Tiloho]], and Otoki have kept the voyage quiet. If the funeral breaks the promise, the coast means to deal with the south on its own account. The Keepers do not know the route exists.
 
-**The Falcon Chief's war.** Naksochi wants a war before the Great Sun dies: a victory to win the choice, and captives to give the Keepers a following that needs no coastal volunteer. He presses it west against the plains, where the Mound Chief of [[place-kiyopokta|Falcon Mound]], [[being-ikinko|Ikinko]], is quietly warning the band leaders he trades with, and north through the war parties of Two Rivers. If either war starts, the shell towns read it as a funeral being stocked.
+**The Falcon Chief's war.** Naksochi wants a war before the Fire Holder dies: a victory to win the choice, and captives to give the Keepers a following that needs no coastal volunteer. He presses it west against the plains, where the Mound Chief of [[place-kiyopokta|Falcon Mound]], [[being-ikinko|Ikinko]], is quietly warning the band leaders he trades with, and north through the war parties of Two Rivers. If either war starts, the shell towns read it as a funeral being stocked.
 
-**The fire in the hills.** In the hill towns of the Old Ranges, [[being-tinkapi|Tinkapi]] of [[place-tokchihinch|Other Fire]] keeps a coal of the rival Eastern Sun's fire alive in a clay pot in a hill farmer's house. She does not mean to use it. She means to have it if the funeral splits the nation.
+**The fire in the hills.** In the hill towns of the Old Ranges, [[being-tinkapi|Tinkapi]] of [[place-tokchihinch|Other Fire]] keeps a coal of the rival Eastern Fire Holder's fire alive in a clay pot in a hill farmer's house. She does not mean to use it. She means to have it if the funeral splits the nation.
 
 > [!IMPORTANT]
 > The Keepers believe the rites hold the world together, and the Shell Chiefs believe the promise holds the nation together. Both are defending the One Fire as they understand it. The scenario does not decide whom Shimaya chooses, or who goes into the mound.
 
 ## Hooks {#hooks}
 
-- **The messenger.** Otoki asks the party to carry the coast's tribute up the river to Sun Mound, with a message for the Sun Mother that he will not tell the party.
-- **The physician.** A household of the Suns hires the knower [[being-kachima|Kachima]] of [[place-ishochi|Ash]] to say what will happen to those who go with the Great Sun, and she brings the party as her bearers.
+- **The messenger.** Otoki asks the party to carry the coast's tribute up the river to Sun Mound, with a message for the House Mother that he will not tell the party.
+- **The physician.** A household of the Holders hires the knower [[being-kachima|Kachima]] of [[place-ishochi|Ash]] to say what will happen to those who go with the Fire Holder, and she brings the party as her bearers.
 - **The guide.** Ikinko asks the party, as strangers who can travel with the plains bands, to carry a word west that he cannot be seen to send.
-- **The guest.** Sohiyo meets the party on the river and invites it to Sun Mound as his guests, because a Sun with friends from far away is worth watching.
+- **The guest.** Sohiyo meets the party on the river and invites it to Sun Mound as his guests, because a Holder with friends from far away is worth watching.
 
 ## The Opening {#opening}
 
-The great plaza below Sun Mound at dusk. Smoke rises from the summit where the fire is fed, the Keepers' runners come and go on the ramp, and in the plaza a crowd of the Great Sun's household stands in silence, waiting for word. A group of young men and women wearing shell ornaments of the coast stand among them.
+The great plaza below Sun Mound at dusk. Smoke rises from the summit where the fire is fed, the Keepers' runners come and go on the ramp, and in the plaza a crowd of the Fire Holder's household stands in silence, waiting for word. A group of young men and women wearing shell ornaments of the coast stand among them.
 
 > "We have offered to go with him," one of them says. "Ask the Keepers whether they will take us."
 
@@ -75,9 +75,9 @@ The great plaza below Sun Mound at dusk. Smoke rises from the summit where the f
 
 ### Scene One: The Plaza at Sun Mound
 
-**Purpose.** The dying Sun, the volunteers and the waiting town.
+**Purpose.** The dying Holder, the volunteers and the waiting town.
 
-**Situation.** Sun Mound in the days of Opahiko's last illness. The Keepers keep the summit, the Suns' houses are closed, and every household in the town has an opinion.
+**Situation.** Sun Mound in the days of Opahiko's last illness. The Keepers keep the summit, the Holders' houses are closed, and every household in the town has an opinion.
 
 **NPCs.** Ipasho, courteous in a way that makes people uneasy. Sohiyo, an easy host. The coastal volunteers.
 
@@ -99,7 +99,7 @@ The great plaza below Sun Mound at dusk. Smoke rises from the summit where the f
 
 **Player choices.** Carry Otoki's tribute and message, ask Tiloho about the farthest south his captains have gone, or take passage with Chasise.
 
-**Clues and rewards.** Otoki recites the promise for the party word for word and asks it to say the words back. Tiloho's tall stories include a coast far south where people have seen men from the south itself. A party that sails with Chasise finds him the best captain on the coast and the least talkative.
+**Clues and rewards.** Otoki says the promise for the party word for word and asks it to say the words back. Tiloho's tall stories include a coast far south where people have seen men from the south itself. A party that sails with Chasise finds him the best captain on the coast and the least talkative.
 
 **Consequences.** A party that brings word of the coast's plans to the Keepers has given Ipasho a reason to demand the coal from Great Shell before the funeral.
 
@@ -121,11 +121,11 @@ The great plaza below Sun Mound at dusk. Smoke rises from the summit where the f
 
 **If bypassed.** Naksochi's war goes west in the spring, and Ikinko's warnings bring the bands out of its way.
 
-### Scene Four: The Sun Mother's House
+### Scene Four: The House Mother's House
 
 **Purpose.** The choice that nobody else can make.
 
-**Situation.** Shimaya's house on the great mound, with the Great Sun dying in the next room.
+**Situation.** Shimaya's house on the great mound, with the Fire Holder dying in the next room.
 
 **NPCs.** Shimaya, small, sharp-eyed and very hard to read.
 
@@ -135,7 +135,7 @@ The great plaza below Sun Mound at dusk. Smoke rises from the summit where the f
 
 **Consequences.** A party caught carrying a message for either candidate is not heard again.
 
-**What the Sun Mother can be told.** A party that tells Shimaya about the Last Shore's voyage south has handed her a weapon against the Shell Chiefs, and she uses it as she chooses.
+**What the House Mother can be told.** A party that tells Shimaya about the Last Shore's voyage south has handed her a weapon against the Shell Chiefs, and she uses it as she chooses.
 
 **If bypassed.** Shimaya chooses on what she already knows.
 
@@ -149,12 +149,12 @@ Opahiko dies before the summer. Shimaya names her heir, and whichever man she na
 
 A party that served the chosen heir has a friend on the great mound and an enemy in the man passed over. One that carried the coast's secret to the Keepers has the coast's lasting hatred and Ipasho's favor. One that kept the plains at peace has the bands' gratitude, which is worth a road west.
 
-Whatever the funeral does, the Shell Promise is tested at every New Fire after it, and Otoki recites it louder than before.
+Whatever the funeral does, the Shell Promise is tested at every New Fire after it, and Otoki says it louder than before.
 
 ## See Also {#see-also}
 
 [[place-hayopokta|Sun Mound]]
-: the great mound where the Great Sun is dying
+: the great mound where the Fire Holder is dying
 
 [[place-koyohasko|Great Shell]]
 : the leading shell town of the coast

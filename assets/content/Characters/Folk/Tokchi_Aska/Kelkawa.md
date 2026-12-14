@@ -42,7 +42,7 @@ Kelkawa is a 69-year-old woman who stands 5'3" tall with a medium build. She has
 
 # Dossier {#dossier}
 
-Kelkawa is the eldest woman of the largest clan of [[place-ishochi|Ash]], the swamp-edge town of the [[place-wikopihirgn|Dark Water]] that takes in the households whose fires have been put out elsewhere in the [[affiliation-tokchiaska|One Fire]]. The town's Mound Chief is a Noble sent there after a quarrel with the Keepers, who has decided he likes it. Its real authority is Kelkawa, who decides which put-out households stay.
+Kelkawa is the eldest woman of the largest clan of [[place-ishochi|Ash]], the swamp-edge town of the [[place-wikopihirgn|Dark Water]] that takes in the households whose fires have been put out elsewhere in the [[affiliation-tokchiaska|One Fire]]. The town's Mound Chief is a Mound House man sent there after a quarrel with the Keepers, who has decided he likes it. Its real authority is Kelkawa, who decides which put-out households stay.
 
 The town says it was founded by the coast women whom [Pakalo]{.name data-type="being/npc"} took down the river the night before the [Funeral of the Hundred]{.name data-type="lore/history"}, and that every old family in it descends from one of them. Kelkawa's family is the oldest. She tells the story every New Fire, after the coal is lit, and the shell towns send a canoe to hear it.
 

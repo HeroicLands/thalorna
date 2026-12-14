@@ -46,7 +46,7 @@ The Birch People's trade runs west as well. Every summer they meet the Grass Peo
 
 ## Current Situation {#present}
 
-The Copper People sell copper to the One Fire, which uses it for the plates and headdresses of its Suns and for the war clubs it carries into the River People's valleys. The River People have asked the great council three times to stop the trade, and three times the Copper People have refused to agree. A council of the Grove decides nothing until every nation agrees, so the copper still goes south, and the River People still bury dead killed under copper blades.
+The Copper People sell copper to the One Fire, which uses it for the plates and headdresses of its Holders and for the war clubs it carries into the River People's valleys. The River People have asked the great council three times to stop the trade, and three times the Copper People have refused to agree. A council of the Grove decides nothing until every nation agrees, so the copper still goes south, and the River People still bury dead killed under copper blades.
 
 ## See Also {#see-also}
 

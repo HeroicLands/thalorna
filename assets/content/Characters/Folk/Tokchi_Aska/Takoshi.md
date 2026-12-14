@@ -3,7 +3,7 @@ shortcode: takoshi
 name: {full: Takoshi}
 type: being
 subType: npc
-description: "A young Coal Bearer of the Great Sun's household, who carries his word between New Fires under the fire's protection, to towns deciding whether they take the next coal."
+description: "A young Coal Bearer of the Fire Holder's household, who carries his word between New Fires under the fire's protection, to towns deciding whether they take the next coal."
 tags: []
 data:
   icon: icon-person
@@ -42,13 +42,13 @@ Takoshi is a 20-year-old man who stands 5'8" tall with a light build. He has bro
 
 # Dossier {#dossier}
 
-**Age 20. Coal Bearer of the Great Sun. Wants to carry the coal at the next New Fire.**
+**Age 20. Coal Bearer of the Fire Holder. Wants to carry the coal at the next New Fire.**
 
-Takoshi, Carries the Coal, is a Coal Bearer (_Tako Wasilo_), an Honored runner of the Great Sun's household at [[place-hayopokta|Sun Mound]]. He carries the Great Sun's word to the towns of the [[affiliation-tokchiaska|One Fire]] between New Fires and carries the New Fire's coal to them when it is lit. A Coal Bearer is under the fire's protection, and a town that turns one away has refused the Great Sun himself.
+Takoshi, Carries the Coal, is a Coal Bearer (_Tako Wasilo_), a Full-Basket runner of the Fire Holder's household at [[place-hayopokta|Sun Mound]]. He carries the Fire Holder's word to the towns of the [[affiliation-tokchiaska|One Fire]] between New Fires and carries the New Fire's coal to the towns too far to fetch it. A Coal Bearer is under the fire's protection, and a town that turns one away has refused the Fire Holder himself.
 
 ## Background
 
-He is the son of an Honored house of Sun Mound and won his place by outrunning the household's other boys. He has carried the Great Sun's word for two years. The Great Sun, [[being-opahiko|Opahiko]], is old, and the month of his funeral is when the towns decide whether they take the next coal. Every word Takoshi carries now is read in the towns as a sign of the old man's health.
+He is the son of a Full-Basket household of Sun Mound and won his place by outrunning the household's other boys. He has carried the Fire Holder's word for two years. The Fire Holder, [[being-opahiko|Opahiko]], is old, and the month of his funeral is when the towns decide whether they take the next coal. Every word Takoshi carries now is read in the towns as a sign of the old man's health.
 
 ## Psyche
 
@@ -76,8 +76,8 @@ The other Coal Bearers of the household.
 
 ### Patrons
 
-- [[being-opahiko|Opahiko]]: the Great Sun he serves.
-- [[being-shimaya|Shimaya]]: the Sun Mother, who sends him with her own words as well.
+- [[being-opahiko|Opahiko]]: the Fire Holder he serves.
+- [[being-shimaya|Shimaya]]: the House Mother, who sends him with her own words as well.
 
 ### Enemies
 
@@ -85,7 +85,7 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-tokchiaska|One Fire]]**: a Coal Bearer of the Great Sun's household.
+- **[[affiliation-tokchiaska|One Fire]]**: a Coal Bearer of the Fire Holder's household.
 
 ## Plot Hooks
 
