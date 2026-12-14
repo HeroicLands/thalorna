@@ -79,5 +79,8 @@ For generations the tribes of the wilds fought one another over grazing, wells a
 [[lore-grukarfolk|Grukar Folk]]
 : the nests of the far north
 
+[[concoctiongear-ridersnuff|Rider's Snuff]]
+: the root snuff the riders carry
+
 [[place-ankrscntnnt|Ankaris Continent]]
 : parent continent

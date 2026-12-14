@@ -71,5 +71,8 @@ About 468 AF the spur that crosses the plateau begins to bend round Qiimod, wher
 [[affiliation-tribestrzd|Tribes of Atarzád]]
 : herders on the southern slopes
 
+[[lore-flrakhazrin|Flora of the Khazrin]]
+: the Mesa Joint-Stem that grows in the shade of the rock cisterns
+
 [[lore-celestialroad|The Celestial Road]]
 : the main road and its southern spur

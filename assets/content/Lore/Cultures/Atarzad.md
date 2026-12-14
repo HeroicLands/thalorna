@@ -209,6 +209,9 @@ A library is walled up in the Vurinkarvem cliff, in the Ozhmarod's ground. If it
 [[place-oasishirvn|Oasis of Shirvan]]
 : the holiest city of the belt, held by the Ozhmarod
 
+[[concoctiongear-twelvelampsmk|Twelve-Lamp Smoke]]
+: the lamp smoke the tribes keep long watches with
+
 ## Glossary {#glossary}
 
 The Atárzadi words here are built from the stems in the [[skill-atarzadilng#lexicon|Atárzadi Lexicon]].

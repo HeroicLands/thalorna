@@ -194,6 +194,10 @@ The seven princely houses are:
 
 The Council does not govern; it coordinates. The three ruling oases govern themselves, and the four exile houses keep their formal courts and work diplomatically and commercially in Amradad and beyond. What the Council does maintain is a single diplomatic position toward the Atarzád (no recognition, no treaty, a perpetual claim of sovereignty over the conquered cities) and the machinery of the diaspora: the legal codes by which Tellumi communities inside the Atarzád cities govern their own affairs, the funding of Tellumi shrines and schools in Amradad and the Taruzelian ports, and a quiet network of agents who tell the exile houses how matters stand in the lost cities.
 
+In the three oases the houses rule, the green stem of the Mesa Joint-Stem may not be sold or chewed ([[concoctiongear-jointstemchew|Joint-Stem Chew]]).
+
+In the same three oases, twelve-lamp smoke, the dried joint-stem burned in a lamp, is forbidden ([[concoctiongear-twelvelampsmk|Twelve-Lamp Smoke]]).
+
 ## The Diaspora and the Subject Population
 
 The civilization survived the Breaking in two ways: through the oases the Atarzád did not trouble to take, and through the subject population that stayed in the conquered cities. The second group is by far the larger, and it is the central fact of Tellumi life today.

@@ -165,6 +165,9 @@ Mernagord and Ushtra-ber stay under their own princes. In the generations after 
 [[place-dkrqrrgn|Diqraqor]]
 : The stone uplands to the north
 
+[[concoctiongear-wallvinetea|Wall-Vine Tea]]
+: the garden-wall leaf the caravans buy against the flux
+
 [[lore-celestialroad|The Celestial Road]]
 : The southern spur reaches the strip
 

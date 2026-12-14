@@ -139,7 +139,7 @@ The Khazrin's fuse is on the steppe. A dovaq is gathering the northern tribes by
 
 The Khazrin is the one overland artery between the Aureldian west and the Tantsou east. Silk, fine porcelain, brick tea, lacquer, jade, spices and medicines go west on camels, and silver and gold by weight, amber, coral, glass and horses go east. Everything on the list is light and dear, because nothing heavier is worth the price of crossing and no cart can cross.
 
-The tribes do little long-distance trading of their own. They are the road, and their hold on its wells makes them richer and more powerful than their tents suggest. Bizarian and Taruzeli merchants dominate the western end of the trade and Tantsou and Vedyari merchants the eastern; the middle belongs to whoever owns the water. [[lore-celestialroad|The Celestial Road]] gives the route, the costs, the waypoints and the reason merchants pay them.
+The tribes do little long-distance trading of their own. They are the road, and their hold on its wells makes them richer and more powerful than their tents suggest. Bizarian and Taruzeli merchants dominate the western end of the trade and Tantsou and Vedyari merchants the eastern; the middle belongs to whoever owns the water. [[lore-celestialroad|The Celestial Road]] gives the route, the costs, the waypoints and the reason merchants pay them. The caravans also buy the region's own remedy for the road, the [[concoctiongear-wallvinetea|Wall-Vine Tea]] of the Tellumel for the flux ([[lore-flrakhazrin|Flora of the Khazrin]]).
 
 ## Neighbors
 

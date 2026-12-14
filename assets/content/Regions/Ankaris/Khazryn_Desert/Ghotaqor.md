@@ -82,3 +82,6 @@ The fur trade to [[place-qisomrktcmp|Qiiso]] is the forest's one tie with the ro
 
 [[being-bujaltoliz|Bujaltoliz]]
 : a sealer and ice-fisher of the coast bands
+
+[[concoctiongear-lampsootblack|Lamp-Soot Eye-Black]]
+: the soot of the seal-oil lamps that the sealers paint under their eyes
