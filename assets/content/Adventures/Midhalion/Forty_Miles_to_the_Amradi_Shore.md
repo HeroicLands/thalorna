@@ -8,7 +8,7 @@ tags: [gm, draft]
 data:
   parents: []
   locations: [qudumel2, caravangate, nishurel, zupumun, valmakhend]
-  cast: [stybrzm, pelerezalven, tahruzgirani, venradzrdn]
+  cast: [stybrzm, pelerezalven, tahruzgirani, venradzrdn, vrlsmlkthn]
   factions: [sekran, ordoarcanis, balinuni, qudumel, kngdmmrdd]
   follows: []
   party: {size: standard, archetypes: [mariner, infiltrator, courtier, warrior]}
@@ -51,14 +51,14 @@ This is a chase in three legs: out of the town in one night, across forty miles 
 
 ### Wants and fears
 
-| Person                    | Wants                                               | Fears; what changes their behavior                                                                                                                        |
-| ------------------------- | --------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Pelere                    | A trade of her own; her mother to know she is alive | Trusting the wrong stranger; she comes once someone names the lamp, the widow and Velisara, which no stranger could know unless Sattuya told them         |
-| Sattuya                   | Pelere across before the sekeros reads her reports  | Being seen to send her; aboard the pursuer she helps only where no one aboard can see it, and stops helping if her own neck is plainly at stake           |
-| Tahruz                    | One more good crossing; Venrad to outlive his risks | His coaster seized on a foreign quay; he takes a passenger for a fair fare and turns back for nobody, but he hates racing his godson                      |
-| Venrad                    | The hardest passage anyone offers him               | Losing a race in front of the coast; he abandons the sekeros's contract if Tahruz asks him across the water and the sekeros insults him first             |
-| The sekeros               | Pelere enrolled and talking; her teachers' names    | A quarrel with the governor's watch on a foreign shore, where he has nothing to cite; he bargains before he fights where the law is not his               |
-| The circles' senior pupil | The circles kept hidden                             | That Pelere is the Sekran's; he helps her leave if he believes she runs from the sekeros, and warns the circles to scatter if he believes she runs to him |
+| Person                                              | Wants                                               | Fears; what changes their behavior                                                                                                                        |
+| --------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pelere                                              | A trade of her own; her mother to know she is alive | Trusting the wrong stranger; she comes once someone names the lamp, the widow and Velisara, which no stranger could know unless Sattuya told them         |
+| Sattuya                                             | Pelere across before the sekeros reads her reports  | Being seen to send her; aboard the pursuer she helps only where no one aboard can see it, and stops helping if her own neck is plainly at stake           |
+| Tahruz                                              | One more good crossing; Venrad to outlive his risks | His coaster seized on a foreign quay; he takes a passenger for a fair fare and turns back for nobody, but he hates racing his godson                      |
+| Venrad                                              | The hardest passage anyone offers him               | Losing a race in front of the coast; he abandons the sekeros's contract if Tahruz asks him across the water and the sekeros insults him first             |
+| The sekeros [[being-vrlsmlkthn\|Varelos Malkothen]] | Pelere enrolled and talking; her teachers' names    | A quarrel with the governor's watch on a foreign shore, where he has nothing to cite; he bargains before he fights where the law is not his               |
+| The circles' senior pupil                           | The circles kept hidden                             | That Pelere is the Sekran's; he helps her leave if he believes she runs from the sekeros, and warns the circles to scatter if he believes she runs to him |
 
 ## Hooks {#hooks}
 

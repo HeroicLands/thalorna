@@ -8,7 +8,7 @@ tags: [gm, draft]
 data:
   parents: []
   locations: [besikar2, taruzelrgn]
-  cast: [dnsherkn, zlmrzzn, kdmytlmn, rzznpddn]
+  cast: [dnsherkn, zlmrzzn, kdmytlmn, rzznpddn, smrmgshm]
   factions: [unchained, auricompct, crimsnldgr, vezakuni, besikar]
   follows: []
   party: {size: standard, archetypes: [infiltrator, skirmisher, trader, courtier]}
@@ -51,14 +51,14 @@ This is a heist in four movements: find the strongroom, learn the house, choose 
 
 ### Wants and fears
 
-| Person                              | Wants                                                                                         | Fears; what changes their behavior                                                                                                          |
-| ----------------------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Dannush                             | Every bond in the box burned; to be worthy of his father's hall                               | That the traitor is someone he loves; he agrees to a false night once a stranger says aloud what he has only thought                        |
-| Zilmar                              | His son's note out of the box; nobody killed                                                  | His son taken for a debt again; he passes this night to the enforcer unless the party gives him a way to save the note without the enforcer |
-| Kadumuya                            | The reconciliation sheet kept from the Pazasuni; balances paid before the next cargo goes out | A receipt in the wrong hands; she trades the docker's bond for the sheet without a moment's thought, because the bond is not hers           |
-| The docker                          | His family fed and his name clear                                                             | Going to sea and never coming back; he chooses proof over ashes if anyone offers him a way to stay                                          |
-| The Compact's enforcer              | A Breaker taken, quietly                                                                      | Losing Zilmar; he never names his informer, even to a party the Compact hires                                                               |
-| [[being-rzznpddn\|Razzina Padduni]] | The Yamuzel halls kept safe from a sold hall in Besikar                                       | Learning which hall it is too late; she pays well for a name with proof behind it                                                           |
+| Person                                         | Wants                                                                                         | Fears; what changes their behavior                                                                                                          |
+| ---------------------------------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Dannush                                        | Every bond in the box burned; to be worthy of his father's hall                               | That the traitor is someone he loves; he agrees to a false night once a stranger says aloud what he has only thought                        |
+| Zilmar                                         | His son's note out of the box; nobody killed                                                  | His son taken for a debt again; he passes this night to the enforcer unless the party gives him a way to save the note without the enforcer |
+| Kadumuya                                       | The reconciliation sheet kept from the Pazasuni; balances paid before the next cargo goes out | A receipt in the wrong hands; she trades the docker's bond for the sheet without a moment's thought, because the bond is not hers           |
+| The docker [[being-smrmgshm\|Samarum Gashumi]] | His family fed and his name clear                                                             | Going to sea and never coming back; he chooses proof over ashes if anyone offers him a way to stay                                          |
+| The Compact's enforcer                         | A Breaker taken, quietly                                                                      | Losing Zilmar; he never names his informer, even to a party the Compact hires                                                               |
+| [[being-rzznpddn\|Razzina Padduni]]            | The Yamuzel halls kept safe from a sold hall in Besikar                                       | Learning which hall it is too late; she pays well for a name with proof behind it                                                           |
 
 ## Hooks {#hooks}
 

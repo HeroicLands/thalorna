@@ -10334,6 +10334,7 @@ data:
     - {name: zurmelos orthemandis, tongue: vylari, kind: given}
     - {name: Captain Zurmelos, tongue: translation}
     - {name: teremos zenothenos, tongue: vylari, kind: given}
+    - {name: varelos malkothen, tongue: vylari, kind: given, built: [varelos, malkoth-, -en]}
     - {name: Marendos Teremos, tongue: translation}
     - {name: pirkelos holimandis, tongue: vylari, kind: given}
     - {name: Elder Pirkelos of Milanthos, tongue: translation}
