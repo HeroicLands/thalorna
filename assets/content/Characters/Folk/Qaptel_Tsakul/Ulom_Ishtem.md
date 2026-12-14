@@ -89,4 +89,4 @@ Blood-Denied, the lowest rank of [[affiliation-itsanihierarchy|the Itsani Hierar
 ## Plot Hooks
 
 1. **The way through the ash.** A party bound for the Ash Country can ask her the way, and she answers only a party that has asked the gate to knot her account; the matter is played in [[scenario-namesouthgate|A Name at the South Gate]]{.show}.
-2. **A second crossing.** She means to go south again, and she will take one companion who carries no priest's blessing.
+2. **A second crossing.** She means to go south again, and she will take one companion who carries no priest's blessing; the crossing is played in [[scenario-boonsentence|A Boon Named in a Sentence]]{.show}.

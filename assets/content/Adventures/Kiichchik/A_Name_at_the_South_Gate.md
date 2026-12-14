@@ -26,6 +26,8 @@ data:
     - hnltslchkl
     - ulmishtm
     - qmltsb
+    - pnqlchpl
+    - tslmtshlish
   factions:
     - qapteltzakl
     - tsumulob
@@ -82,9 +84,9 @@ The long court of Shelem Ch'alish before dawn. The gate priest climbs the pyrami
 
 **Purpose.** The gate, the waiting and the cost of waiting.
 
-**Situation.** The fortress in the weeks before the party's opened day. The cord-keeper knots its name and fee, the keepers of the storehouses sell it miasma cloths and water jars, and every cell, well and place at the evening rites has its price.
+**Situation.** The fortress in the weeks before the party's opened day. [[being-pnqlchpl|P'enqal Ch'upul]], the cord-keeper, knots its name and fee, the keepers of the storehouses sell it miasma cloths and water jars, and every cell, well and place at the evening rites has its price.
 
-**NPCs.** Ts'ultel Ne', lean and soft-spoken. The cord-keeper. A death-walker of [[affiliation-tzuqilixbal|Ts'uqil Ish'bal]], who will sit with each member of the party the night before it leaves.
+**NPCs.** Ts'ultel Ne', lean and soft-spoken. P'enqal Ch'upul, careful and literal. [[being-tslmtshlish|Ts'alam Toshel Ish]], a death-walker of the [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]], who will sit with each member of the party the night before it leaves.
 
 **Player choices.** Wait and pay, seek the gate's accounts as worthy or as desperate, or buy accounts from the returners in the court.
 

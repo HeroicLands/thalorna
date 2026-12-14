@@ -53,6 +53,9 @@ Each house keeps its rule and takes its price, and the returners' accounts knott
 [[place-xelemixbalrgn|Shelem Ish'bal Region]]
 : the oaths a warrior swears in the waste
 
+[[scenario-everyhouse|The Far Door of Every House]]{.show}
+: a scenario set here
+
 # The Truth of the Seven Houses {#truth .secret}
 
 The rules and the prices are exactly as the returners give them, and they hold for every party. A party that keeps a house's rule pays its price and comes out of the southern door. A party that breaks the rule pays the price again, doubled, before the far door lets it out.

@@ -86,3 +86,9 @@ The Thirst quarrels over its springs. A party crosses it from spring to spring, 
 
 [[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here
+
+[[scenario-everyhouse|The Far Door of Every House]]{.show}
+: a scenario set here
+
+[[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
+: a scenario set here

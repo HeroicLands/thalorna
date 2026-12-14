@@ -80,3 +80,9 @@ The gate is working. [[being-tsultelne|Ts'ultel Ne']] rules the court, and the Q
 
 [[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here
+
+[[scenario-everyhouse|The Far Door of Every House]]{.show}
+: a scenario that sets out from here
+
+[[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
+: a scenario that sets out from here

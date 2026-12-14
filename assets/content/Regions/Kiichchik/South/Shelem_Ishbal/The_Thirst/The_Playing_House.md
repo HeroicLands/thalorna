@@ -44,6 +44,9 @@ The court is swept though nobody keeps it, and at dusk the tall players come out
 [[place-xelemixbalrgn|Shelem Ish'bal Region]]
 : the oaths a warrior swears in the waste
 
+[[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
+: a scenario set here
+
 # The Truth of the Playing House {#truth .secret}
 
 The players play fair and play well, and they hold to the stakes exactly. They never leave the court and never come onto it before dusk or after dawn. A party that camps beside the court is not troubled. The game goes to seven points, and a match lasts most of a night.

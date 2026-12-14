@@ -50,7 +50,7 @@ He is a lean, soft-spoken man. He has never been through the south gate himself,
 
 ## Background
 
-He is a priest of the gate who served the court of Shelem Ch'alish, reading each day from the last table to reach the fortress and questioning the returners at the south gate before he was raised to Ch'alish Tq'an under the Q'aptelmah of Q'aptel Tsa'kul. He has recited the funeral of every member of every party that has gone out under his rule, and he has never gone through the south gate himself.
+He is a priest of the gate who served the court of Shelem Ch'alish, reading each day from the last table to reach the fortress and questioning the returners at the south gate before he was raised to Ch'alish Tq'an under the Q'aptelmah of Q'aptel Tsa'kul. He has had recited the funeral of every member of every party that has gone out under his rule, and he has never gone through the south gate himself.
 
 ## Psyche
 
@@ -79,7 +79,7 @@ The undecided gate-name
 : Whether the woman who came back from the waste receives a gate-name is his to decide, and he has not decided.
 
 Never gone out
-: He has recited every funeral of every party that went out under his rule and has not walked the road he sends others down.
+: He has had recited every funeral of every party that went out under his rule and has not walked the road he sends others down.
 
 ## Social
 

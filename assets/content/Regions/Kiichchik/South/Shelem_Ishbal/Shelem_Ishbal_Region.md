@@ -59,6 +59,38 @@ The waste has more ways to kill than any traveler can guard against at once:
 
 The plants are as bad. Thorny shrubs with spines that glow faintly in the dark grow wherever there is water, and whole valleys are carpeted with luminous fungi that light the night a sickly green.
 
+## A Day in the Waste
+
+The returners' accounts knotted at the gate give the waste's dangers country by country, and the troubles they name recur as far as the accounts reach. Roll a d8 for each day a party spends in the waste, and read the column for the country it is in.
+
+| d8  | The Ash Country                                                                                  | The Thirst                                                                                                | The Sick Forest                                                                           | The Dead Water                                                                           | The Long Winter                                                                       |
+| --- | ------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| 1   | an ash-storm rising off the plain within the hour                                                | a spring that is not where the account puts it                                                            | a cloud of spores hanging in the trees like smoke                                         | a mud bank that looks solid and takes a man to the waist                                 | wind off the ice that cuts like obsidian                                              |
+| 2   | a crust over a boiling pool that looks like any other ash                                        | a range that has looked a day's walk away for three days                                                  | a rotted tree falling without warning and bringing down others                            | a floating mat of weed that looks like a meadow                                          | a companion who sits down to rest and does not get up                                 |
+| 3   | a sinkhole where another party's tracks end                                                      | a flash flood filling a dry wash from a storm nobody saw                                                  | a pack in the branches overhead that nobody can count                                     | swarms rising off the water at dusk, and fever after                                     | snow-blindness on the white plains                                                    |
+| 4   | a heap of gray stones standing alone, with no ash on its top: a [[being-ashcairn\|Kulikok]]      | a low ridge in the gravel near a spring, with two small knobs at one end: a [[being-jarkeeper\|Ne'lumal]] | a slow, pale thing creeping toward the warmest sleeper: a [[being-threader\|P'iltsilok]]  | two eyes close together above a channel, which sink when looked at                       | a crevasse under a line roped too loosely                                             |
+| 5   | a row of gray shapes on the ridge behind, one more than the party: [[being-onemore\|Shush'ikul]] | a figure far off on the plain that walks like a man and is not one                                        | warm brown water full of threads, and none of it fit to drink                             | leeches as long as a forearm hanging in the reeds                                        | a white plain under a white sky, with no line between the ground and the air          |
+| 6   | a line of small lights at night, thorn shrubs at a seep whose water must not be drunk            | a night cold enough to kill a sleeper who lies down wet                                                   | a traveler of an earlier party sitting quietly against a tree, fungus growing on his arms | a raft pulled under in a deep channel by something never seen                            | a beast of the ice, white and very large                                              |
+| 7   | a glazed swathe of ash where fire has been breathed across it, running for miles                 | a scorpion-thing on a stony slope above a spring, larger than any in the ash                              | a valley glowing green at night, its floor full of sleepers                               | a sand ridge marked on the cords that is a channel this season                           | the ice shaking underfoot: a [[being-mtnshaker\|Ts'ultel Ts'akanal]] waking somewhere |
+| 8   | figures standing in the drifts, roped together, with the ash to their shoulders                  | the gear of a party that kept walking, bleached white on a dry lake                                       | a pale dome as tall as a house beside the only dry place to sleep                         | water red one day and milky green the next, glowing at night where something moves in it | breath freezing solid in the air                                                      |
+
+The waste is strange as well as deadly, and the accounts give its strangeness as plainly as its dangers. Roll a d12 once a day as well, or whenever a party trusts its eyes, and read the line.
+
+| d12 | What the party sees                                                                              |
+| --- | ------------------------------------------------------------------------------------------------ |
+| 1   | a green noon, with no cloud to account for it                                                    |
+| 2   | a white night with no moon in it                                                                 |
+| 3   | a red sky that lasts for days                                                                    |
+| 4   | a storm standing on the southern horizon that never arrives                                      |
+| 5   | a mountain a day's walk away that stays a day's walk away for a week                             |
+| 6   | a spring left the day before that is already a week behind                                       |
+| 7   | the voices of another party carrying across a basin at night, very clear, saying ordinary things |
+| 8   | every shadow pointing toward one place, whatever the hour                                        |
+| 9   | in the Ash Country, a stretch of ground where a footstep makes no sound, though a voice carries  |
+| 10  | in the Thirst, a ridge as cold as well water at noon                                             |
+| 11  | in the far south, curtains of colored light hanging over the ice                                 |
+| 12  | in the far south, a noon sun standing in a sky as dark as dusk                                   |
+
 ## What Comes Out
 
 What a returner carries home sells in the northern markets for prices that bankrupt lords: crystals that glow with their own light, metals that never rust, and organic matter that no healer or scholar can name. Every piece is priced by its rarity and by the blood it cost, and the blood cost is enormous. The treasure-seekers go for the ruins said to lie buried beneath ice and ash, which rumor fills with cities of fantastic architecture, devices whose purposes are forgotten, and wealth in forms that no longer exist.
@@ -125,4 +157,10 @@ No one lives in the waste to quarrel over it, and the bodies that send people in
 : the place the waste is named for
 
 [[scenario-namesouthgate|A Name at the South Gate]]{.show}
+: a scenario set here
+
+[[scenario-everyhouse|The Far Door of Every House]]{.show}
+: a scenario set here
+
+[[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
 : a scenario set here

@@ -3878,6 +3878,8 @@ data:
     - {name: "Toshel Ne'ok", tongue: kiichek, kind: given, built: [toshel, "ne'ok"]}
     - {name: "Ch'akul Ish", tongue: kiichek, kind: given, built: ["ch'akul", ish]}
     - {name: "P'enqal Q'aptel", tongue: kiichek, kind: given, built: ["p'enqal", "q'aptel"]}
+    - {name: "P'enqal Ch'upul", tongue: kiichek, kind: given, built: ["p'enqal", "ch'upul"]}
+    - {name: "Ts'alam Toshel Ish", tongue: kiichek, kind: given, built: ["ts'alam", toshel, ish]}
     # The heartland cities and the Sacred Mountain
     - name: "Kul'taq'an"
       tongue: kiichek

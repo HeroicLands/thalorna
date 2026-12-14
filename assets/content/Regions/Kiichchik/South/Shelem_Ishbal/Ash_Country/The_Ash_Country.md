@@ -91,3 +91,9 @@ The Ash Country quarrels over what comes out of it. The keepers of the storehous
 
 [[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here
+
+[[scenario-everyhouse|The Far Door of Every House]]{.show}
+: a scenario set here
+
+[[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
+: a scenario set here
