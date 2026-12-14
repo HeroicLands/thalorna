@@ -28,7 +28,7 @@ Tvarnmark's reputation rests on its weavers and textile workers. The looms produ
 
 ## Who Decides
 
-The town council is dominated by the great merchant families and the guild masters, and its decisions are made over ale, not in a shield-hall. Tvarnmark also keeps a strong militia, because the road from the mountains is not always peaceful and caravans need protection. The upper road from the town runs toward the [[place-shtrdpks|Shattered Peaks]], and a king's brother set out along it thirty-two years ago with forty companions seeking mithral ([[lore-nrgadhstry|Histories and Legends of Norgaad]] has the account).
+The town council is dominated by the great merchant families and the guild masters, and its decisions are made over ale, not in a shield-hall. Tvarnmark also keeps a strong militia, because the road from the mountains is not always peaceful and caravans need protection. The upper road from the town runs toward the [[place-shtrdpks|Shattered Peaks]], and a king's brother set out along it thirty-two years ago with forty companions seeking orelene ([[lore-nrgadhstry|Histories and Legends of Norgaad]] has the account).
 
 ## The Present {#present}
 

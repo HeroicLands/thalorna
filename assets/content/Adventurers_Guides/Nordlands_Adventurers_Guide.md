@@ -80,7 +80,7 @@ ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 ```
 
 :::secret
-**For the GM:** Every crown has a question it would rather nobody asked aloud. In Norgaad, a king's brother led forty companions up the road from [[place-tvarnmark|Tvarnmark]] toward the [[place-shtrdpks|Shattered Peaks]] seeking mithral thirty-two years ago, and most never came back; his line still claims the better right to the crown. In Malagna, the Grimvar keep [[miscgear-crwnwyrm|the Crown of the Wyrm]] in a howe at [[place-braldheim|Braldheim]], and the Hrafanvar say that fear, not piety, keeps their rivals from wearing it.
+**For the GM:** Every crown has a question it would rather nobody asked aloud. In Norgaad, a king's brother led forty companions up the road from [[place-tvarnmark|Tvarnmark]] toward the [[place-shtrdpks|Shattered Peaks]] seeking orelene thirty-two years ago, and most never came back; his line still claims the better right to the crown. In Malagna, the Grimvar keep [[miscgear-crwnwyrm|the Crown of the Wyrm]] in a howe at [[place-braldheim|Braldheim]], and the Hrafanvar say that fear, not piety, keeps their rivals from wearing it.
 :::
 
 ## Hall, Kin and Credit

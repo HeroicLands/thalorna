@@ -3,14 +3,14 @@ shortcode: shtrdpks
 name: {full: Shattered Peaks}
 type: place
 subType: region
-description: A small, jagged knot of frost-split mountains in the interior of Norgaad—five leagues of spires, scree, and ice, where mithral is rumored and expeditions go missing.
+description: A small, jagged knot of frost-split mountains in the interior of Norgaad—five leagues of spires, scree, and ice, where orelene is rumored and expeditions go missing.
 tags: [region]
 data: {lore: [], parents: [nrdlndsrgn], population: {actual: 0}, packFolder: nordlands}
 
 # terran_analog: "A compact alpine massif of the Norwegian or Swedish interior—the Sunnmøre Alps or the Kebnekaise group—a single shattered knot of peaks rather than a range."
 ---
 
-The Shattered Peaks do not hate those who climb them; they do not notice them, and that is worse. A prospector who came back down to [[place-tvarnmark|Tvarnmark]] with the last sledge of a party that went up hunting mithral crossed the saddle once, in three days of good weather, and would not call that luck to anyone going up behind him.
+The Shattered Peaks do not hate those who climb them; they do not notice them, and that is worse. A prospector who came back down to [[place-tvarnmark|Tvarnmark]] with the last sledge of a party that went up hunting orelene crossed the saddle once, in three days of good weather, and would not call that luck to anyone going up behind him.
 
 The Shattered Peaks are a compact massif in the mountain interior of the [[place-nrdlndsrgn|Nordlands]], within the [[affiliation-kingdmnrgd|Kingdom of Norgaad]]. They are small, about five leagues across, but no stretch of country on [[place-ankrscntnnt|Ankaris]] packs more broken stone into so little ground, and the [[lore-nordheimnclt|Nordmen]] who live around them reckon the five leagues as a wall.
 
@@ -32,19 +32,19 @@ No Nordman lives in the Shattered Peaks. The clans of the surrounding plateau, h
 
 The answer is a kept one. Above the eastern shoulder, where no guide takes a stranger, [[place-talgmukas|Talg-mukás]], a hold of the [[lore-flkkhazar|Khazari]], sleeps in the cliffs, and the [Intharuk]{.name data-type="affiliation/lineage"}, the plateau clan that guides the saddle, carry its stores up every autumn.
 
-## Mithral and the Expeditions
+## Orelene and the Expeditions
 
-Norgaad's miners, who work the richest iron and silver seams in the north, insist that the broken stone of the Peaks carries mithral, finer than silver, that no seam elsewhere yields. The claim has never been proved, and the massif's reputation rests on that gap: the rumor is rich enough to draw expeditions, and the country is hard enough to lose them. Parties climb in from Tvarnmark with hired guides, sledges, and tents built for extreme cold, and a fair number are never heard of again.
+Norgaad's miners, who work the richest iron and silver seams in the north, insist that the broken stone of the Peaks carries orelene, finer than silver, that no seam elsewhere yields. The claim has never been proved, and the massif's reputation rests on that gap: the rumor is rich enough to draw expeditions, and the country is hard enough to lose them. Parties climb in from Tvarnmark with hired guides, sledges, and tents built for extreme cold, and a fair number are never heard of again.
 
 The Peaks hide things as readily as they swallow people. A cache set in the right cleft is safe from anyone who does not already know the cleft, and the same rumor that brings prospectors brings those with reasons of their own to reach a place nobody else can.
 
 ## How the Nordmen See Them
 
-The Nordmen do not think the Shattered Peaks are cursed. They think they are honest: a place that makes no promises and kills the unready without malice. A Norgaadian who has crossed the saddle says so, and is believed. One who claims to have brought mithral out of the spires is not, and is asked to show it.
+The Nordmen do not think the Shattered Peaks are cursed. They think they are honest: a place that makes no promises and kills the unready without malice. A Norgaadian who has crossed the saddle says so, and is believed. One who claims to have brought orelene out of the spires is not, and is asked to show it.
 
 ## The Present {#present}
 
-Expeditions leave Tvarnmark for the Peaks with hired guides, sledges and tents built for extreme cold, chasing the mithral rumor that Norgaad's miners keep alive, and a fair number are never heard of again. The clans of the surrounding plateau graze caribou on the lower shoulders in summer and guide strangers over the saddle, but they go no higher than the grazing and do not stay past the first snow. Anyone with reasons of their own to reach a place nobody else visits can hide a cache in a cleft here, and the same rumor covers the trip.
+Expeditions leave Tvarnmark for the Peaks with hired guides, sledges and tents built for extreme cold, chasing the orelene rumor that Norgaad's miners keep alive, and a fair number are never heard of again. The clans of the surrounding plateau graze caribou on the lower shoulders in summer and guide strangers over the saddle, but they go no higher than the grazing and do not stay past the first snow. Anyone with reasons of their own to reach a place nobody else visits can hide a cache in a cleft here, and the same rumor covers the trip.
 
 ## See Also {#see-also}
 

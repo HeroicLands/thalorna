@@ -266,7 +266,7 @@ A rockback eats whatever it can find and catch: roots dug out of the scree, berr
 
 ## What the Herders Do
 
-The plateau clans who graze caribou on the lower shoulders of the Peaks know each bear on their ground and its round, and they move their herds to stay out of its way in the season it comes up. They do not hunt rockbacks; when one starts taking the herd, the clan sends for a party of hunters from the valleys and pays them in calves. Hunting a rockback is a feat a man boasts of for the rest of his life, done with heavy boar-spears set against the charge and a pack of dogs to hold it, and men die doing it. A bear's back-plates go to the armorers at Tvarnmark, who rivet them to a shield's face, and a skull-plate makes a helm-crown a jarl's man will pay a year's wage for. Prospectors climbing into the Peaks after the rumored mithral carry fire and noise, keep to the saddle route, and do not camp in caves.
+The plateau clans who graze caribou on the lower shoulders of the Peaks know each bear on their ground and its round, and they move their herds to stay out of its way in the season it comes up. They do not hunt rockbacks; when one starts taking the herd, the clan sends for a party of hunters from the valleys and pays them in calves. Hunting a rockback is a feat a man boasts of for the rest of his life, done with heavy boar-spears set against the charge and a pack of dogs to hold it, and men die doing it. A bear's back-plates go to the armorers at Tvarnmark, who rivet them to a shield's face, and a skull-plate makes a helm-crown a jarl's man will pay a year's wage for. Prospectors climbing into the Peaks after the rumored orelene carry fire and noise, keep to the saddle route, and do not camp in caves.
 
 ## Signs
 

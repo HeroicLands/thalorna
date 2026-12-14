@@ -120,7 +120,7 @@ Norgaad is a hereditary monarchy with a ting tradition, and its ting is the stro
 
 Of the king's household, the Lawspeaker matters most here. He keeps the law in memory and recites it at the assembly, and in Norgaad his is the voice that can call the Great Moot at Asgarthul when a kingdom wants a meeting between the septennial sittings of the [King of All Clans]{.name data-type="affiliation/governmental"} on [[place-domsey|Domsei]]. On Domsei, Norgaad's king takes one seat and its jarls five, and the kingdom holds that five seats undercount a realm of four hundred thousand.
 
-The crown carries one open question of right. A king's brother led an expedition up the road from [[place-tvarnmark|Tvarnmark]] toward the [[place-shtrdpks|Shattered Peaks]] thirty-two years ago, seeking mithral, and he and most of his forty companions never came back; the loss sustains a claim that the brother's line had the better right to the crown. The account is in [[lore-nrgadhstry|Histories and Legends of Norgaad]].
+The crown carries one open question of right. A king's brother led an expedition up the road from [[place-tvarnmark|Tvarnmark]] toward the [[place-shtrdpks|Shattered Peaks]] thirty-two years ago, seeking orelene, and he and most of his forty companions never came back; the loss sustains a claim that the brother's line had the better right to the crown. The account is in [[lore-nrgadhstry|Histories and Legends of Norgaad]].
 
 ## The Royal Line
 

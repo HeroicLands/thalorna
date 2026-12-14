@@ -36,7 +36,7 @@ data:
       stated: {calendar: domseycount, text: "402 SG"}
       sources: [lore-nrgadhstry, affiliation-kingdmnrgd, place-tvarnmark]
       summary: >-
-        Ilthorv, elder brother of King Ilthmil, leads forty companions up the road from Tvarnmark toward the Shattered Peaks seeking mithral, and he and most of them do not return.
+        Ilthorv, elder brother of King Ilthmil, leads forty companions up the road from Tvarnmark toward the Shattered Peaks seeking orelene, and he and most of them do not return.
       standing: attested
       names: [{name: the King's Brother on the Saddle, by: affiliation-kingdmnrgd}]
       where:
@@ -59,7 +59,7 @@ Norgaad's hulls sailed with [[lore-southrnfleets|the Southern Fleets]], and agai
 ## The King's Brother on the Saddle
 
 In 608, thirty-two years ago, an expedition led by Ilthorv, the king's elder brother, went up the road from [[place-tvarnmark|Tvarnmark]] toward
-the [[place-shtrdpks|Shattered Peaks]] seeking mithral. He and most of his forty companions did not
+the [[place-shtrdpks|Shattered Peaks]] seeking orelene. He and most of his forty companions did not
 return. Memorial stones on the upper road mark some of the lost. The fate of the party, and the
 rumored cache in a high cleft, are unresolved. The losses also sustain a claim that the dead brother's
 line had the better right to Norgaad's crown.
