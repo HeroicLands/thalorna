@@ -117,7 +117,7 @@ The gold reaches nobody else on the way. It leaves the [Gold Constitution]{.name
 
 The Maharava rules with a martial council of the eight valley **Samontas** and a small priestly court drawn from the temples of the upper valleys. The Samontas are the kingdom's real weight. Several of them hold estates down on the plain below the janpoda's wedge of upland, outside Suvargeri's territory and outside its constitution. A Samonta with land in both countries is the man both courts send for when something needs settling quietly.
 
-Succession is hereditary and is confirmed by the council, as it is in the larger kingdoms. The kingdom has changed hands by acclamation twice in four hundred years and by inheritance every other time. One of the two followed [[lore-hghlndwar|the Highland War]], when the council passed over an heir who had not ridden to [[place-sharamukha|Sharamukha]].
+Succession is hereditary and is confirmed by the council, as it is in the larger kingdoms. The crown passes by inheritance, and the one acclamation the kingdom's accounts describe followed [[lore-hghlndwar|the Highland War]], when the council passed over an heir who had not ridden to [[place-sharamukha|Sharamukha]].
 
 ## Current Situation {#present}
 
@@ -131,7 +131,17 @@ The eight Samontas hold the kingdom's weight, and the ones with estates on the p
 
 The kingdom's founding event is the last gold raid. About 80 BF raiders from a neighboring hill kingdom took a month's gold off Suvargeri's weighing-station and carried it down toward the gorges, along the road that runs past Bharyastan. Its king, Dursabira, had four hundred horse and a district that grew barley and walnuts. He rode the raiders down in a gorge, killed most of them, and brought the gold back to the weighing-station, where it weighed to the grain. At the next new moon he and Suvargeri's sabhra swore the treaty both sides still keep ([[lore-lastgldrd|the Last Gold Raid]]).
 
-About 335 the treaty was called again when the mountain kingdom of Daunapur marched on Suvargeri. Bharyastan's four hundred horse rode with the Danurkot graduates to the gorge-mouth of Sharamukha and stopped the host ([[lore-hghlndwar|the Highland War]]). The palace was fortified that year, and an heir who had not ridden to Sharamukha was passed over by the council at the next succession, one of the kingdom's two acclamations in four hundred years.
+About 335 the treaty was called again when the mountain kingdom of Daunapur marched on Suvargeri. Bharyastan's four hundred horse rode with the Danurkot graduates to the gorge-mouth of Sharamukha and stopped the host ([[lore-hghlndwar|the Highland War]]). The palace was fortified that year, and an heir who had not ridden to Sharamukha was passed over by the council at the next succession, the one acclamation the kingdom's accounts describe.
+
+### Reigns
+
+The notes name two kings of Bharyastan. Every other reign is not recorded.
+
+| Monarch                                     | Reign                                                             | Source                                 | Standing                                                    |
+| ------------------------------------------- | ----------------------------------------------------------------- | -------------------------------------- | ----------------------------------------------------------- |
+| **Dursabira**, first king                   | king about 80 BF, when he swore the gold treaty; end not recorded | [[lore-lastgldrd\|The Last Gold Raid]] | single-source                                               |
+| the heir passed over after the Highland War | about 335 AF; the council passed him over at the next succession  | [[lore-hghlndwar\|The Highland War]]   | unnamed; who the council acclaimed and when is not recorded |
+| **Pritivita**, the present Maharava         | born 568; the year he took the crown is not recorded              | this note                              | living ruler; his heir is the Yuvarava Kritakana            |
 
 ## Relations
 

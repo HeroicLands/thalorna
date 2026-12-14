@@ -63,7 +63,7 @@ Daunapur sent a column against the Bow-Fort in reprisal. It came in sight of the
 
 - **The Festival of the Returning.** Every autumn the graduates back from service abroad ritually re-enter the janpoda, and it was first kept for those who answered the recall.
 - **The struck roll.** The names of the graduates who stayed with Daunapur were struck from the academy rolls, and stay struck.
-- **The palace at [[place-bharyastan2|Bharyastan]]**, fortified that year in a way that would have been serious three centuries ago, and not since. A Bharyastani heir who had not ridden to Sharamukha was passed over by the council at the next succession, one of the kingdom's two acclamations in four hundred years.
+- **The palace at [[place-bharyastan2|Bharyastan]]**, fortified that year in a way that would have been serious three centuries ago, and not since. A Bharyastani heir who had not ridden to Sharamukha was passed over by the council at the next succession, the one acclamation the kingdom's accounts describe.
 - **Three centuries of quiet.** Neither Suvargeri nor Danurkot has been seriously threatened since.
 
 ## See Also {#see-also}

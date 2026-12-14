@@ -163,6 +163,16 @@ About 245 it rode up the road and held the empty march ([[lore-bhmplraise|the Ra
 
 The Third Compact was sworn at the Mahva-Melka of 240 ([[lore-thirdcmpct|the Third Compact]]), five years before the raising, and the kingdom holds no seat in the Assembly of the Compact that grew from it. Its history after the raising is the history of the road: the forts kept, the treaty renewed each generation, the companies paid or not paid.
 
+### Reigns
+
+The notes name one Maharava of Bhumipal. Every later reign, and the present Maharava's name, is not recorded.
+
+| Monarch                           | Reign                                                           | Source                                       | Standing |
+| --------------------------------- | --------------------------------------------------------------- | -------------------------------------------- | -------- |
+| **Kavrabira**, the first Maharava | about 245 AF, from the raising of the kingdom; end not recorded | [[lore-bhmplraise\|The Raising of Bhumipal]] | attested |
+| the Maharavas after him           | not recorded; the Martial Council has confirmed each            | [[lore-agepatrons\|The Age of Patrons]]      | unnamed  |
+| the present Maharava              | not recorded                                                    | this note                                    | unnamed  |
+
 ## Relations
 
 To the west and northwest lie the tribes and the Kingdom, and the whole of the kingdom's foreign policy is the road. Relations with the tribes are seasonal and conducted sheikh by sheikh; relations with the Kingdom are formal, cool and old.

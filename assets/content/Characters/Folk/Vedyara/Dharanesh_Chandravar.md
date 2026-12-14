@@ -414,7 +414,7 @@ Dharanesh was born into the Moon House of [[place-chendrapur2|Chendrapur]], the 
 
 ### The Reign
 
-He took the crown at the rites of the Varnuka ushtakas and has held it through a long peace. The two refusals that stand unexplained, the temples' refusal of a claimant to the crown and the crown's refusal of a House's succession, were made before and during his reign, and he is asked about the second by every House that has an heir.
+He took the crown at the rites of the Varnuka ushtakas and has held it through a long peace. The two refusals that stand unexplained, the temples' refusal of a claimant to the crown about 520 and the crown's refusal of a House's succession about 560, were both made before he was born, and he is asked about the second by every House that has an heir.
 
 ### Present Circumstances
 
@@ -438,7 +438,7 @@ The Bargain Kept
 ### Weaknesses
 
 The Two Refusals
-: He has refused a house's succession and a claimant's cause, and has never said why.
+: The temples refused a claimant to the crown, and the crown refused a house's succession, before he was born. The reasons were never given, and every House asks him for them.
 
 ## Social
 
@@ -453,7 +453,7 @@ The Two Refusals
 ## Plot Hooks
 
 The Succession Refused
-: A house of the Nine asks the party to find out what the Maharava saw in its heir that made him refuse the succession.
+: A house of the Nine asks the party to find out what the crown saw in its heir that made it refuse the succession.
 
 The Fleet's Commander
 : The temples have neither confirmed nor refused [[being-vjrtnsrntk|Vajratan Sirnataka]] in three years, and the Nine press three candidates of their own. Dharanesh asks the party to learn which House is pressing the Purohata, and to carry his answer to Vyalendra's offer of the Triyacharya's voice.
@@ -462,4 +462,4 @@ The Hour of the First Sailing
 : The Ganoka gives the first sailing by the computed year and the Purohata by the Surta temple's sighting, a day later. The Maharava asks the party to carry the question of which he will declare to [[being-darmejadar|Darmeja Daranir]], who means to cross the bar first, before the pilots' queue forms behind a rumor.
 
 The Second Refusal
-: A House has asked a third time why its heir was refused. Dharanesh asks the party to find which of the Nine has been telling the others what the crown meant.
+: A House has asked Dharanesh why its heir was refused. Dharanesh asks the party to find which of the Nine has been telling the others what the crown meant.

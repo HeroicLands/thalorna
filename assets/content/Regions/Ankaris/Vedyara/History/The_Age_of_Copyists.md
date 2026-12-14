@@ -22,7 +22,7 @@ About 20 BF the clans of the northern highlands chartered a king to hold the roa
 : [Nilapati]{.name data-type="being/npc"}, crowned about 125 BF, then nine kings nobody outside the cloth-court remembers, then the eleventh and last, unnamed in every account.
 
 Bharyastan
-: [Dursabira]{.name data-type="being/npc"}, who swore the gold treaty about 80 BF; his line has held the kingdom by inheritance since, broken twice by acclamation.
+: [Dursabira]{.name data-type="being/npc"}, who swore the gold treaty about 80 BF; his line has held the kingdom by inheritance since, apart from the one acclamation after the Highland War.
 
 [[affiliation-shikhalaya|Shikhalaya]]
 : [Himabira]{.name data-type="being/npc"}, chartered about 20 BF.

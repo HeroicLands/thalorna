@@ -150,6 +150,16 @@ The kingdom's law is the law of wells: the crown holds the wells and the drovewa
 
 About 360 a raid out of the river country took a great lineage's wells and the king, Vishanpal, did not ride to them. The great lineages walked their herds off the circuit, and for a century, to about 460, the moving court arrived at wells with nobody at them ([[lore-emptycrct|the Second Breaking and the Empty Circuit]]). The Rojni's standing camp keeps the hostages from that century.
 
+### Reigns
+
+The notes name two kings of Gomarga. Every other reign, and the present Maharava's name, is not recorded.
+
+| Monarch              | Reign                                                    | Source                                                        | Standing                                  |
+| -------------------- | -------------------------------------------------------- | ------------------------------------------------------------- | ----------------------------------------- |
+| **Vrishasura**       | king about 185 AF; the span of his reign is not recorded | [[lore-wellbrk1\|The First Breaking of the Well Bargain]]     | single-source: the standing camp's record |
+| **Vishanpal**        | king about 360 AF; the span of his reign is not recorded | [[lore-emptycrct\|The Second Breaking and the Empty Circuit]] | single-source: the standing camp's record |
+| the present Maharava | not recorded                                             | this note                                                     | unnamed in the notes                      |
+
 ## Outside the Ladder
 
 On the plateau an **Outcaste** is denied the wells before anything else is denied him. The well-circuit is closed to about one Gomargan in twenty, some sixty thousand people by the reckoning of the Rojni's standing camp, and the great lineages will not water stock where an Outcaste has drawn. They live along the dead droveways, where the old wells have silted and no Kupapala keeps them. Each band cuts its own tank in the rock to catch the rains, and a tank holds water into the dry season only if the band has cut it deep. When the first rain fills a tank, the bands nearest it meet at it and settle among themselves the order in which they draw until the next rains.

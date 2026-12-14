@@ -141,6 +141,16 @@ About 445 a kingdom up the river took the head-gate village of the Rajepur janpo
 
 Two later refusals are on the record and unexplained. About 520 the temples refused a claimant for the second time, and about 560 the crown refused a House's succession for the second time. The temples' first refusal was the one of 232.
 
+### Reigns
+
+The notes name three people in connection with the crown of Chendrapur. Every other reign is not recorded.
+
+| Monarch                                        | Reign                                                                  | Source                                         | Standing           |
+| ---------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------- | ------------------ |
+| Ratnasura, the dead king's son                 | never crowned: the temples refused him about 232 AF                    | [[lore-moonsettle\|The Moon House Settlement]] | attested; no reign |
+| **Elvunata**, a cousin of the dead king        | crowned about 232 AF on the terms of the Nine Houses; end not recorded | [[lore-moonsettle\|The Moon House Settlement]] | attested           |
+| **Dharanesh Chandravar**, the present Maharava | born 577; the year he took the crown is not recorded                   | [[being-dharanchandr\|Dharanesh Chandravar]]   | living ruler       |
+
 ## Relations
 
 Chendrapur is patron to the [[affiliation-rajeprjnpd|Janpoda of the King's-Town]] under a formal protection arrangement nearly two centuries old, and it has declined the kingdoms' requests to expel the Rajapuri scholar who argues for more dissolutions. It buys the gold of [[affiliation-suvrgrjnpd|the Janpoda of the Gold Mountain]] and the bows of [[affiliation-dnrktjnpd|the Janpoda of the Bow-Fort]], and stands on good terms with [[affiliation-shikhalaya|Shikhalaya]]. Its standing rival is Vyalendra, whose cloth its galleys carry under a hire neither city has ever made last more than a year. The [[affiliation-ordoarcanis|Order]] is licensed to stand at Chendramukhva and nowhere else in Vedyara. It dates from the season a kingdom up the river held Rajepur's head-gate ([[lore-rjprprotct|Rajepur Under Protection]]).

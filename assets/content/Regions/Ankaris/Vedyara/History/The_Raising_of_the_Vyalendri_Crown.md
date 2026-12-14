@@ -45,6 +45,13 @@ His line built what the Council still uses. They laid out the palace quarter at 
 
 The crown lasted eleven reigns. Nilapati is remembered by name; nine kings after him are remembered by nobody outside the cloth-court. The eleventh and last laid out the pleasure-house that is now [[place-sandyagrha|Sandyagriha]], and about 70 AF his line ended and the Loom-Council sat down in his hall ([[lore-vylndrkngs|the End of the Vyalendri Kingship]]). How the line ended stays unresolved.
 
+| Monarch                    | Reign                                           | Source                                                 | Standing                                      |
+| -------------------------- | ----------------------------------------------- | ------------------------------------------------------ | --------------------------------------------- |
+| **Nilapati**, first king   | crowned about 125 BF; end of reign not recorded | this note                                              | single-source: the cloth-court's account      |
+| the nine kings after him   | not recorded                                    | this note                                              | remembered by nobody outside the cloth-court  |
+| the eleventh and last king | not recorded; his line ended about 70 AF        | [[lore-vylndrkngs\|The End of the Vyalendri Kingship]] | tradition, which no record fixes more closely |
+| no monarch since           | the Loom-Council sits in the kings' hall        | [[lore-vylndrkngs\|The End of the Vyalendri Kingship]] | Vyalendra keeps no king                       |
+
 ## What It Left {#what-it-left}
 
 - **The palace quarter and the hall** of [[place-vyalendra3|Vyalendra]], where the Council sits on sixty-one seats round the step the dais stood on.

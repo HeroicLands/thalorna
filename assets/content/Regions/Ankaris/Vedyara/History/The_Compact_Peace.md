@@ -24,7 +24,7 @@ Gomarga
 : [Vishanpal]{.name data-type="being/npc"}, who did not ride.
 
 Bharyastan
-: the council passed over an heir who had not ridden to [[place-sharamukha|Sharamukha]], one of the kingdom's two acclamations in four centuries.
+: the council passed over an heir who had not ridden to [[place-sharamukha|Sharamukha]], the one acclamation the kingdom's accounts describe.
 
 [[affiliation-shikhalaya|Shikhalaya]]
 : the [Martial Council]{.name data-type="affiliation/governmental"} acclaimed a cousin over the heir about 370.

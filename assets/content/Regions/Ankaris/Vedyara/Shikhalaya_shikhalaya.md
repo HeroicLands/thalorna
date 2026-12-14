@@ -170,6 +170,18 @@ About 180 the ushtakas of the great temple-complexes won a voice the charter had
 
 About 510 a Maharava died suddenly in the open season, leaving a child son. The Priestly Court put forward a kinsman as regent, the Martial Council refused him and acclaimed the widow Jvalasundi, and she reigned in her own right until her son came of age and for some years after ([[lore-widowaccl|the Widow's Acclamation]]). Three reigns since have kept the present policy on [[place-gudesroad|the Guides' Road]]. The conch-door adventurer of about 240 ([[lore-conchdoor|the Conch-Door Incursion]]) came in over a col the kingdom does not hold.
 
+### Reigns
+
+The notes give no reign spans for the Maharavas of Shikhalaya: every span is not recorded.
+
+| Monarch                                | Reign                                                                                                | Source                                             | Standing                           |
+| -------------------------------------- | ---------------------------------------------------------------------------------------------------- | -------------------------------------------------- | ---------------------------------- |
+| **Himabira**, first king               | chartered about 20 BF; end not recorded                                                              | [[lore-passcharter\|The Charter of the Pass-Road]] | single-source                      |
+| a younger brother of the expected heir | acclaimed about 180 AF; name and reign not recorded                                                  | this note                                          | stated in one note                 |
+| a cousin of the heir                   | acclaimed about 370 AF; name and reign not recorded                                                  | [[lore-compactpeace\|The Compact Peace]]           | stated in one note                 |
+| **Jvalasundi**, the widow              | acclaimed about 510 AF; reigned until her son came of age and for some years after; end not recorded | [[lore-widowaccl\|The Widow's Acclamation]]        | attested                           |
+| the three reigns since                 | not recorded                                                                                         | this note                                          | unnamed; his successor is disputed |
+
 ## Relations
 
 To the south, Shikhalaya's dealings with the river-valley kingdoms are long-standing and mostly cordial. Trade bonds are strong, marriages between Shikhalayan princesses and southern courts are a regular feature of Vedyari diplomacy, and southern merchants treat the kingdom as an indispensable partner. Border friction flares from time to time over grazing rights and customs rates, and outright war is rare.
