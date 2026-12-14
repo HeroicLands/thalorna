@@ -8,7 +8,7 @@ tags: []
 data: {packFolder: deitiesitsani}
 ---
 
-K'anish Ha'kan is the Golden Giver of the [[affiliation-itsanpnthn|Itsani Pantheon]], the god of prosperity, agriculture, abundance and sustenance. His symbol is a maize stalk bearing golden flowers. The [[affiliation-kanixhakan|Faith of K'anish Ha'kan]] serves him, and his ritual is [[skill-kanixhakan|Ritual: K'anish Ha'kan]].
+K'anish Ha'kan is the Golden Giver of the [[affiliation-itsanpnthn|Itsani Pantheon]], the god of prosperity, agriculture, abundance and sustenance. His symbol is a maize stalk bearing golden flowers. The [[affiliation-kanixhakan|Faith of K'anish Ha'kan]] serves him, and his ritual is [[skill-kanixhakan|Ritual: K'anish Ha'kan]]. The priesthood teaches him through the telling [[lore-kanixfield|The Field That Gave Nothing]].
 
 ## The Maize God
 

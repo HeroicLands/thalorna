@@ -8,7 +8,7 @@ tags: []
 data: {packFolder: deitiesitsani}
 ---
 
-P'iqal Kul'qat is the Builder of the Sacred Peak in the [[affiliation-itsanpnthn|Itsani Pantheon]], the goddess of creation, building and renewal, of craftsmanship and architecture. Her symbol is a stepped pyramid beneath a crescent moon. The [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] serves her, and her ritual is [[skill-piqalkulqat|Ritual: P'iqal Kul'qat]].
+P'iqal Kul'qat is the Builder of the Sacred Peak in the [[affiliation-itsanpnthn|Itsani Pantheon]], the goddess of creation, building and renewal, of craftsmanship and architecture. Her symbol is a stepped pyramid beneath a crescent moon. The [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] serves her, and her ritual is [[skill-piqalkulqat|Ritual: P'iqal Kul'qat]]. The priesthood teaches her through the telling [[lore-piqalwall|The Wall That Stood Through the Wind]].
 
 ## The Builder
 

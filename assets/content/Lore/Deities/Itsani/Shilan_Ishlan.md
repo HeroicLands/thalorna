@@ -8,7 +8,7 @@ tags: []
 data: {packFolder: deitiesitsani}
 ---
 
-Shilan Ish'lan is the Walker of Paths in the [[affiliation-itsanpnthn|Itsani Pantheon]], the god of travel, trade, journeys, messengers, commerce and communication. His symbol is a footprint marked with a compass of cardinal stars. The [[affiliation-xilanixlan|Faith of Shilan Ish'lan]] serves him, and his ritual is [[skill-xilanixlan|Ritual: Shilan Ish'lan]].
+Shilan Ish'lan is the Walker of Paths in the [[affiliation-itsanpnthn|Itsani Pantheon]], the god of travel, trade, journeys, messengers, commerce and communication. His symbol is a footprint marked with a compass of cardinal stars. The [[affiliation-xilanixlan|Faith of Shilan Ish'lan]] serves him, and his ritual is [[skill-xilanixlan|Ritual: Shilan Ish'lan]]. The priesthood teaches him through the telling [[lore-xilanbead|The Bead That Waited]].
 
 ## God of the White Roads
 

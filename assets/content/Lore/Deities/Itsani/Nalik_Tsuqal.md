@@ -8,7 +8,7 @@ tags: []
 data: {packFolder: deitiesitsani}
 ---
 
-Nal'ik Ts'uqal is the Dreamer in Moonlight, the god of dreams, visions, prophecy and the moon in the [[affiliation-itsanpnthn|Itsani Pantheon]]. Her symbol is a crescent moon trailing threads of silver mist. The [[affiliation-naliktzuqal|Faith of Nal'ik Ts'uqal]] serves her, and her ritual is [[skill-naliktzuqal|Ritual: Nal'ik Ts'uqal]].
+Nal'ik Ts'uqal is the Dreamer in Moonlight, the god of dreams, visions, prophecy and the moon in the [[affiliation-itsanpnthn|Itsani Pantheon]]. Her symbol is a crescent moon trailing threads of silver mist. The [[affiliation-naliktzuqal|Faith of Nal'ik Ts'uqal]] serves her, and her ritual is [[skill-naliktzuqal|Ritual: Nal'ik Ts'uqal]]. The priesthood teaches her through the telling [[lore-naliktold|The Dream Told Second]].
 
 ## The Gentle Power
 

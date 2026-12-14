@@ -8,7 +8,7 @@ tags: []
 data: {packFolder: deitiesitsani}
 ---
 
-Ish'ilan Ch'alish is the Sacred Star of the [[affiliation-itsanpnthn|Itsani Pantheon]], the goddess of knowledge, wisdom and writing, of the calendar and of astronomy. Her symbol is a star within an open codex. The [[affiliation-ixilanchalix|Faith of Ish'ilan Ch'alish]] venerates her, and her ritual is [[skill-ixilanchalix|Ritual: Ish'ilan Ch'alish]].
+Ish'ilan Ch'alish is the Sacred Star of the [[affiliation-itsanpnthn|Itsani Pantheon]], the goddess of knowledge, wisdom and writing, of the calendar and of astronomy. Her symbol is a star within an open codex. The [[affiliation-ixilanchalix|Faith of Ish'ilan Ch'alish]] venerates her, and her ritual is [[skill-ixilanchalix|Ritual: Ish'ilan Ch'alish]]. The priesthood teaches her through the telling [[lore-ixilanmark|The Glyph That Was Scraped Away]].
 
 ## The First Codex
 
