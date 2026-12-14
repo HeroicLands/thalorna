@@ -44,7 +44,7 @@ Tuklaskapala is a 33-year-old man who stands 5'6" tall with a light build. He ha
 
 Tuklaskapala, Returns from the Mountain, is a nephew of [[being-lukwahakwa|Lukwahakwa]], chief of the [[affiliation-eaglehouse|Eagle House]] of [[place-tsilkasis|Eagle Beach]], and for six summers he has been the house's Seat Holder (_tukwamis_). Each summer he walks with a Speaker to the [Red Quarry]{.name data-type="place/site"}, over the [Grease Trail]{.name data-type="place/feature"} from [[place-mukwasis|Wolf Beach]] with the grease carriers and on across the plains, to hold the coast's seat at the council of the [[affiliation-redstncmpct|Red Stone Compact]]. He can promise nothing but what the first seat agreed before he left, which is usually nothing.
 
-At the last council the delegates of the [[affiliation-teyumi|Turquoise People]] asked him what the [[affiliation-kelwanuk|Cedar People]] would do if the [[affiliation-shuqash|Shell-Bead People]] smoked the compact's pipe and became pipe kin of every nation, the Cedar People included. He had no answer to give, and he has carried the question home. He has told his uncle that the [[affiliation-bearhouse|Bear House]]'s wealth is beads paid by frightened towns, and that the Eagle House should say so at its feast. Lukwahakwa has refused, saying that a house that asks where its rival's wealth came from invites the same question about its own.
+At the last council the delegates of the [[affiliation-teyumi|Turquoise People]] asked him what the [[affiliation-kelwanuk|Cedar People]] would do if the [[affiliation-shuqash|Shell-Bead People]] crossed to the island and became stone kin of every nation, the Cedar People included. He had no answer to give, and he has carried the question home. He has told his uncle that the [[affiliation-bearhouse|Bear House]]'s wealth is beads paid by frightened towns, and that the Eagle House should say so at its feast. Lukwahakwa has refused, saying that a house that asks where its rival's wealth came from invites the same question about its own.
 
 What he wants is an answer to carry back to the compact, and a coast willing to give one.
 
@@ -84,7 +84,7 @@ Overruled at home
 : Lukwahakwa has refused to let him say it at the feast, and the refusal limits what he can say anywhere.
 
 A question without an answer
-: The Turquoise People asked what the Cedar People would do if the Shell-Bead People smoked the compact's pipe, and he had no answer.
+: The Turquoise People asked what the Cedar People would do if the Shell-Bead People crossed to the island and became stone kin, and he had no answer.
 
 ## Social
 
@@ -106,7 +106,7 @@ A question without an answer
 ## Plot Hooks
 
 1. **The walk to the Quarry.** A party going east over the mountains can walk with Tuklaskapala and the grease carriers to the Red Quarry, and he is glad of company that knows what lies beyond the plains.
-2. **A question carried home.** The Turquoise People asked Tuklaskapala what the Cedar People would do if the Shell-Bead People smoked the compact's pipe. He asks the party to learn, on the Shell-Bead coast, whether they mean to.
+2. **A question carried home.** The Turquoise People asked Tuklaskapala what the Cedar People would do if the Shell-Bead People crossed to the island and became stone kin. He asks the party to learn, on the Shell-Bead coast, whether they mean to.
 3. **Saying it aloud.** Tuklaskapala wants witnesses from outside the coast when he says, at the Eagle House's feast, that the Bear House's beads are paid by frightened towns. He asks the party to be seated where it can be heard.
 4. **The chief of North Door.** Hiluqkanan pays the party to learn what the Eagle House's nephew will say at the feast. A party that goes to the Shell-Bead coast for Tuklaskapala starts at Hiluqkanan's door.
 5. **Seated beside him.** Tuklaskapala wants Kwayukapala seated beside him when he speaks, and asks the party to carry word to her at midsummer.

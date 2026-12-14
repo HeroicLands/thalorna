@@ -143,7 +143,7 @@ sohl:
     initSkillMult: 0
   flags: {"thalorna": {lang_family: Boreal}}
 
-# terran_analog: "Cree, of the Algonquian family, with Woods and Swampy Cree as the guide: its open syllables and its syllables closed on a breath before a stop (hk, ht, hp) or on s before a stop (sk, st, sp), its long built words, its leading sounds k, t, p, s, m, n, w and y, its three short vowels a, i and o, its words that open on a vowel or a single consonant, and its endings on -k, -sk, -hk and -n. Its long vowels are left out with the long e that only they carry, its final -w is left out because a reader cannot say it as written, its th, l and n dialect sound is left out, and none of its words is taken."
+# terran_analog: "Motifs: open syllables; syllables closed on a breath before a stop (hk, ht, hp) or on s before a stop (sk, st, sp); long built words; leading sounds k, t, p, s, m, n, w and y; three short vowels a, i and o; words that open on a vowel or a single consonant; endings on -k, -sk, -hk and -n. Departs: no long vowels and no long e; no final -w, which a reader cannot say as written; no dialect sound that shifts between th, l and n; and no word taken from any tongue."
 ---
 
 The Kawiskak Language is the tongue of the [[lore-kawiskakclt|Kawiskak]], the Spruce People of the northern forest. Fluency measures the range of what a speaker can say in it, from a trader's few words of fur, copper and price at the edge of the forest to the speech of someone raised in a winter band and taught its stories. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
@@ -176,11 +176,11 @@ A word of two syllables is stressed on the first, and a longer word on the secon
 
 ## Script and Literacy
 
-The Kawiskak Language has no script. A winter band marks its trail with a blaze cut in a spruce or a bent sapling pointing the way, and leaves a stick in the snow at a fork to say which way it went and how many days ago. A lodge keeps a birch-bark sheet scratched with the shapes of a shaking lodge's songs. Each of these is a mark that one band reads, and none of them writes a word.
+The Kawiskak Language has no script. A winter band marks its trail with a blaze cut in a spruce or a bent sapling pointing the way, and leaves a stick in the snow at a fork to say which way it went and how many days ago. A lake keeper may keep a birch-bark sheet scratched with a mark for each debt between the bands at her weirs. Each of these is a mark that one band reads, and none of them writes a word.
 
 ## Naming Traditions {#names}
 
-A child is named at its first summer gathering, by the oldest person of its band, from a dream. A name is two parts set together: a thing of the forest, the water or the sky, and something it does. _Kitoskapo_ is _kitosk_, a wolf, and _-apo_, runs: Wolf Runs. _Osipisa_ is _osipa_, a lake, and _-isa_, watches: Watches the Lake. Where the first part ends on a vowel and the second begins with one, the first vowel drops, so _osipa_ and _-isa_ give _osipisa_ and not _osipaisa_. A person keeps the name for life. A dead person's name is not spoken until the next summer gathering, and a child given a dead grandparent's name receives it there.
+A child is named at its first summer gathering, by the oldest person of its band. A name is two parts set together: a thing of the forest, the water or the sky, and something it does. _Kitoskapo_ is _kitosk_, a wolf, and _-apo_, runs: Wolf Runs. _Osipisa_ is _osipa_, a lake, and _-isa_, watches: Watches the Lake. Where the first part ends on a vowel and the second begins with one, the first vowel drops, so _osipa_ and _-isa_ give _osipisa_ and not _osipaisa_. A person keeps the name for life. A dead person's name is not spoken until the next summer gathering, and a child given a dead grandparent's name receives it there.
 
 A band is named with _-ak_, the people of it, on something it is known for: an animal of its ground, a lake, or a thing it trades. The _Kopiskak_ are the Beaver band and the _Apowak_ the Loon band. A person is "of" the band they winter with, and changes band by moving to another winter ground. The whole people are _kawiskak_, the people of the spruce, the same way.
 

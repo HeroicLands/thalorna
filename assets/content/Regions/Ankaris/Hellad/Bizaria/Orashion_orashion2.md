@@ -31,7 +31,15 @@ A guild council and merchant-princes govern [[affiliation-orashion|Órashion]], 
 
 ## Current Situation {#present}
 
-The League's trade in arms and metalwork depends on the goods the forges make, and the craft guilds set their quality and quantity. The guild masters sit on the council with as much authority as the merchant-princes, and the town's politics run more contentious than the merchant oligarchies' of Krusteikhos and Nesthiros.
+The League's trade in arms and metalwork depends on the goods the forges make, and the craft guilds set their quality and quantity. The guild masters sit on the council with as much authority as the merchant-princes, and the town's politics run more contentious than the merchant oligarchies' of Krusteikhos and Nesthiros. [[being-branarazhevr|Branara Zhevranzát]], the First of the Council and a guild master of the forges, will not let the other city-states set how much Órashion makes. A buyer has paid a merchant-prince for twice the blades the guilds have allowed this season, and some forge is filling the order. The merchant-diplomat house that brokers between the League council and the [[place-vezhnrholds|Vezhnur Holds]] asks for arms to carry up the passes as gifts.
+
+At the temple of [[affiliation-sacredforge|The Sacred Forge]], the Hammer-Priest [[being-trupaziosdra|Trupazios Dragidek]] holds that the rites of the priest [[being-helnmystks|Bazia Lokios]], which mend grief and broken households, depart from proper practice, and he has said that he will lay her next one before the Hamsarnor, the head of the faith.
+
+## Hooks {#hooks}
+
+- **Twice the blades.** [[being-branarazhevr|Branara Zhevranzát]] wants the forge that is filling the unallowed order found, and the guilds' seal put on its loads.
+- **Gifts for the passes.** Branara wants to know what the clans of the holds asked for before she lets the guilds make the arms.
+- **The next rite.** A foundry master asks [[being-helnmystks|Bazia Lokios]] for her rite that mends a household after betrayal, and performing it hands [[being-trupaziosdra|Trupazios Dragidek]] the case he wants.
 
 ## See Also {#see-also}
 

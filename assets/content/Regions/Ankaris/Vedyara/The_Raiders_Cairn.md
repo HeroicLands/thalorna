@@ -8,7 +8,7 @@ tags: [mountain, caravan]
 data: {lore: [], parents: [suvargerijnpd], population: {actual: null}, packFolder: vedyara}
 ---
 
-**The Raiders' Cairn** stands in a narrow gorge below the mountain road of [[place-suvargerijnpd|Suvargeri]], a half-day down from [[place-girimarga|Girimarga]], where the road drops to the stream and crosses it on stepping stones. About 80 BF the horse of [[affiliation-bharyastan|Bharyastan]] caught the raiders who had taken a month's gold off [[place-weighingstn|the weighing-station]], and killed most of them on the gravel below the crossing ([[lore-lastgldrd|the Last Gold Raid]]). The cairn marks the place.
+[The Raiders' Cairn]{.name ref=place-raiderscairn} stands in a narrow gorge below the mountain road of [[place-suvargerijnpd|Suvargeri]], a half-day down from [[place-girimarga|Girimarga]], where the road drops to the stream and crosses it on stepping stones. About 80 BF the horse of [[affiliation-bharyastan|Bharyastan]] caught the raiders who had taken a month's gold off [[place-weighingstn|the weighing-station]], and killed most of them on the gravel below the crossing ([[lore-lastgldrd|the Last Gold Raid]]). The cairn marks the place.
 
 ## The Stones
 

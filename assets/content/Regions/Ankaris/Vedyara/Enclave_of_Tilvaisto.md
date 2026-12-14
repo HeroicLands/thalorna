@@ -54,7 +54,7 @@ sohl: {system: {commonSkills: [senalilng]}}
 
 ## Overview {#overview}
 
-The **Enclave of Tilvaisto** is the community of about a hundred and fifty of the [[lore-flksenali|Senali Folk]] on the ridge in [[place-forestnoroad|the Forest of No Road]] that the gatherers of the upper [[place-bharavarivr|Bharava]] call [[place-standlights|the Standing Lights]]. _Tilvaisto_ is "the place of the seam of light", from _tilvai_, "the seam of light", and _-sto_, "the place of it". No Vedyari record names it, and no human has been on the ridge.
+The [Enclave of Tilvaisto]{.name ref=affiliation-nclvtlvst} is the community of about a hundred and fifty of the [[lore-flksenali|Senali Folk]] on the ridge in [[place-forestnoroad|the Forest of No Road]] that the gatherers of the upper [[place-bharavarivr|Bharava]] call [[place-standlights|the Standing Lights]]. _Tilvaisto_ is "the place of the seam of light", from _tilvai_, "the seam of light", and _-sto_, "the place of it". No Vedyari record names it, and no human has been on the ridge.
 
 ## How It Is Ruled {#how-it-is-ruled}
 

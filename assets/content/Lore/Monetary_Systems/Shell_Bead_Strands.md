@@ -60,7 +60,7 @@ The Cedar People's trading canoes come south each autumn for beads, and their wa
 
 The Turquoise People send traders over the mountains each summer for beads and shells, and the few beads that cross the desert pass through their hands first.
 
-East of the mountains shell is not money. The Dawn People drill white and purple beads on the [[place-tsiorhenrgn|Dawn Shore]], and the [[affiliation-osetakona|Maple People]]'s rememberers string them into memory belts that hold the Grove's agreements. A belt is a record and a gift. Shell from the east and south is weighed at [[place-hanalxilan2|Ha'nal Shi'lan]] with copper and grain, and nobody there measures a strand around a hand.
+East of the mountains shell is not money. The Dawn People drill white and purple beads on the [[place-tsiorhenrgn|Dawn Shore]], and the [[affiliation-osetakona|Maple People]] give them as gifts and bury them with their dead. Shell from the east and south is weighed at [[place-hanalxilan2|Ha'nal Shi'lan]] with copper and grain, and nobody there measures a strand around a hand.
 
 ## Practical Notes
 

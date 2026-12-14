@@ -17,7 +17,7 @@ data:
   packFolder: osetakona
   notes: "New Clearing, the River People's southernmost village, built down a valley toward Ha'nal Shi'lan, burned by the One Fire's raiders and rebuilt on the same ground out of stubbornness."
 
-# terran_analog: a frontier Iroquoian village of the upper Ohio drainage, such as the fortified Monongahela and Erie villages
+# terran_analog: motifs: a frontier farming village on rich bottomland, built for war with a double palisade, an earth bank and corner bastions, burned by a rival power and rebuilt on the same ground
 ---
 
 ## Overview {#overview}
@@ -30,21 +30,21 @@ New Clearing is built for war. Its palisade is double, with an earth bank betwee
 
 The burn still shows. The palisade stakes on the south side are new, the council house is new, and the ground where four longhouses stood is a row of fresh graves. The village lost fourteen people in the raid and three more were carried south as captives.
 
-## The War Leader and the Clan Mother
+## The War Leader and the Kettle Holder
 
-The village's war leader is [[being-tiahwentahkon|Tiahwentahkon]], Otter Comes, a man of thirty who led the party that followed the raiders south and brought back two of the three captives. He wants a mourning war for the dead, a large one, raised from every River People village, and he has asked the River People's council for it twice.
+The village's war leader is [[being-tiahwentahkon|Tiahwentahkon]], Otter Comes, a man of thirty who led the party that followed the raiders south and brought back two of the three captives. He wants a sweetening raid for the dead, a large one, raised from every River People village, and he has asked the River People's council for it twice.
 
-The clan mother of the Sturgeon clan, [[being-otsitsentiotenha|Otsitsentiotenha]], Sturgeon Waits, has refused to consent, and without the consent of the clan mothers whose names it is meant to raise, no mourning war goes out. She says the village came too far south, and that the clan mothers who chose this site chose it for the soil and forgot whose land it was beside. Tiahwentahkon answers that she chose it herself. Both are right, and the village knows it.
+The kettle holder of the Sturgeon camp, [[being-otsitsentiotenha|Otsitsentiotenha]], Sturgeon Waits, has refused to consent, and without the consent of the kettle holders whose longhouses lost the dead, no sweetening raid goes out. She says the village came too far south, and that the kettle holders who chose this site chose it for the soil and forgot whose land it was beside. Tiahwentahkon answers that she chose it herself. Both are right, and the village knows it.
 
 ## The Failing or the Quarrel {#present}
 
-The raiders came in autumn, after the pipe kinship of the summer had lapsed, and the One Fire calls the raid a fair act of war against a village built on its land. The River People call it a raid under cover of the pipe, because the war party's men had traded at New Clearing's landing that summer and seen its walls. Both accounts are told at every council of the [[affiliation-redstncmpct|Red Stone Compact]].
+The raiders came in autumn, after the stone kinship of the summer had lapsed, and the One Fire calls the raid a fair act of war against a village built on its land. The River People call it a raid under cover of the stone, because the war party's men had traded at New Clearing's landing that summer and seen its walls. Both accounts are told at every council of the [[affiliation-redstncmpct|Red Stone Compact]].
 
 Inside the Grove the village has a second grievance. The war clubs that burned New Clearing were headed with copper from [[place-kahnekwaroten|Hammerstone]], and the River People's speakers have asked the great council to stop the copper going south. The Copper People have refused.
 
 :::secret {title="The third captive"}
 
-The third captive taken from New Clearing, a girl of twelve of the Sturgeon clan, was not brought back because she would not come. She is Otsitsentiotenha's sister's daughter. A household of the One Fire's northern landing has taken her in as a daughter, and she has sent word north with a trader that she is well and means to stay. Otsitsentiotenha knows this and has told no one, because a mourning war would be fought against the town where her sister's daughter lives.
+The third captive taken from New Clearing, a girl of twelve of the Sturgeon clan, was not brought back because she would not come. She is Otsitsentiotenha's sister's daughter. A household of the One Fire's northern landing has taken her in as a daughter, and she has sent word north with a trader that she is well and means to stay. Otsitsentiotenha knows this and has told no one, because a sweetening raid would be made on the town where her sister's daughter lives.
 
 :::
 

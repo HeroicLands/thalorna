@@ -8,7 +8,7 @@ tags: [sacred, temple, mountain, inland]
 data: {lore: [], parents: [suvargerijnpd], population: {actual: null}, packFolder: vedyara}
 ---
 
-**The temple of Middle Suvargeri** stands in the central valley below the principal panning grounds, and [[place-weighingstn|the weighing-station]] and the common treasury stand beside it. The sabhra meets here one year in three like anywhere else, but the gold comes here every month of every year.
+[The temple of Middle Suvargeri]{.name ref=place-middlesuvtmpl} stands in the central valley below the principal panning grounds, and [[place-weighingstn|the weighing-station]] and the common treasury stand beside it. The sabhra meets here one year in three like anywhere else, but the gold comes here every month of every year.
 
 That gives the middle temple a weight the constitution never granted it. The priests of the other two say so at intervals, and the answer is that the treasury has to be somewhere.
 

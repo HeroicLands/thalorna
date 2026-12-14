@@ -31,7 +31,7 @@ The streams that feed the lake are the danger in winter: beaver ponds freeze ove
 
 ## What Is Told {#what-is-told}
 
-The Spruce People say that the keeper of the beaver lives in a lodge of his own at the bottom of the deepest lake. The Kopiskak's old people say it is this one, and that the beaver of the streams go home to him each winter to tell him how they were treated.
+The Spruce People say that the keeper of a lake lives at the bottom of its deepest water, and that the beaver of the streams that feed it are the keeper's people. The Kopiskak's old people say that the keeper of this lake is the eldest of the beaver, and that the beaver of the band's streams go home to it each winter to tell it how they were treated.
 
 ## Converging Interests {#present}
 
@@ -51,4 +51,4 @@ Two winters ago the Kopiskak's trail-breaker, [[being-kitoskapo|Kitoskapo]], gav
 : the Beaver band, who summer at the lake
 
 [[lore-ostinak|Givers]]
-: the faith: the keepers of the animals and the beaver bones returned to the stream
+: the faith: the keepers of the lakes and what a place can give

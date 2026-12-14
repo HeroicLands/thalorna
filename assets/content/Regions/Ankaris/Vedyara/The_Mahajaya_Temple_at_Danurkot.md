@@ -8,7 +8,7 @@ tags: [sacred, temple, inland]
 data: {lore: [], parents: [danurkotjnpd], population: {actual: null}, packFolder: vedyara}
 ---
 
-**The Mahajaya Temple at Danurkot** keeps a vigil for men who are not there. On the night before any major engagement involving Danurkot graduates, anywhere in [[place-vedyarargn|Vedyara]], its bowmen-priests stay awake for them.
+[The Mahajaya Temple at Danurkot]{.name ref=place-dnrktemple} keeps a vigil for men who are not there. On the night before any major engagement involving Danurkot graduates, anywhere in [[place-vedyarargn|Vedyara]], its bowmen-priests stay awake for them.
 
 The Mahajaya temple inside [[place-bowfort|the Bow-Fort]] is the religious and political heart of the [[affiliation-dnrktjnpd|Danurkot Janpoda]], and one of the major establishments of the goddess in inland Vedyara. Its great hall is where the sabhra meets, and its senior priest convenes it.
 

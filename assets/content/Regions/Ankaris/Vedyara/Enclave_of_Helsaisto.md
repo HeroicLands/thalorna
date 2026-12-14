@@ -54,7 +54,7 @@ sohl: {system: {commonSkills: [senalilng]}}
 
 ## Overview {#overview}
 
-The **Enclave of Helsaisto** is the community of about ninety of the [[lore-flksenali|Senali Folk]] at the head of the valley in [[place-forestnoroad|the Forest of No Road]] that the hostel-keepers of the upper [[place-bharavarivr|Bharava]] call [[place-hermitshollw|the Hermits' Hollow]]. _Helsaisto_ is "the place of shade", from _helsai_, "shade, shelter from the light", and _-sto_, "the place of it". Renunciants sit at its edge, and none of them has seen it.
+The [Enclave of Helsaisto]{.name ref=affiliation-nclvhlsst} is the community of about ninety of the [[lore-flksenali|Senali Folk]] at the head of the valley in [[place-forestnoroad|the Forest of No Road]] that the hostel-keepers of the upper [[place-bharavarivr|Bharava]] call [[place-hermitshollw|the Hermits' Hollow]]. _Helsaisto_ is "the place of shade", from _helsai_, "shade, shelter from the light", and _-sto_, "the place of it". Renunciants sit at its edge, and none of them has seen it.
 
 ## How It Is Ruled {#how-it-is-ruled}
 

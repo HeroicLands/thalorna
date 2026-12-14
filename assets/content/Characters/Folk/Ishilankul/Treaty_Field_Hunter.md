@@ -379,7 +379,7 @@ A treaty-field hunter wears a short cotton garment, sandals and a coil of bindin
 
 # Dossier {#dossier}
 
-This template represents an ordinary armed levy man on either side of a plateau treaty-hunt, including an opponent held captive. Use the named officers' own notes for their actions. A bound captive has neither the template's weapons nor free use of his hands until released.
+This template represents an ordinary armed levy man on either side of a plateau treaty-hunt, including an opponent held captive. The named officers have their own actions; this template does not give them. A bound captive has neither the template's weapons nor free use of his hands until released.
 
 ## Background
 

@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-The **Meghra-samedra** is the ocean south of [[place-vedyarargn|Vedyara]], and the name means the sea the cloud comes from. The rain that makes the subcontinent crosses this water, and the coast that takes it first takes the heaviest fall in [[place-worldthlrn|Thalorna]]. [[place-chandrmahi|The Chandramahi]] comes down to a delta on this sea, and the deep-water trade of Vedyara is worked from the harbors at its mouth.
+The [Meghra-samedra]{.name ref=place-meghrsmdra lang="vedy"} is the ocean south of [[place-vedyarargn|Vedyara]], and the name means the sea the cloud comes from. The rain that makes the subcontinent crosses this water, and the coast that takes it first takes the heaviest fall in [[place-worldthlrn|Thalorna]]. [[place-chandrmahi|The Chandramahi]] comes down to a delta on this sea, and the deep-water trade of Vedyara is worked from the harbors at its mouth.
 
 The shore is tropical and lush the whole of its length. Behind it the ground rises into the southern interior, where the forest products are gathered and the temple-domains hold what no janpoda holds.
 

@@ -46,7 +46,7 @@ data:
         - how many of the orghunoq's dead lie on the field
 ---
 
-A captain of the march companies puts it shortly to a new man: "The road goes round that ground, and so do you." The ground is [[place-lantustal|Lantustal]], and **the Fall of Marupal** is why it is there.
+A captain of the march companies puts it shortly to a new man: "The road goes round that ground, and so do you." The ground is [[place-lantustal|Lantustal]], and [the Fall of Marupal]{.name ref=lore-marupalfl} is why it is there.
 
 ## The March Before the Storm
 

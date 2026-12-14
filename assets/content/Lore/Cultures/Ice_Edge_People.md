@@ -193,7 +193,7 @@ A person is owed a share of every large catch taken by anyone in the village, a 
 
 Every catch shares out the same way: the first portions go to the houses without a provider (_ukanaq_), the widows, the orphans and the old, before the hunter's own kin take theirs. This is a rule, not a kindness, and a hunter who skips it is sung about at the next feast. A widow keeps her house, which was always hers, and lives on the shares until she remarries or a son or a son-in-law begins to hunt for her. An orphan is taken in by its mother's kin, or by a household that needs a child, and adoption is common and carries no shame. The stories make heroes of orphans, and Kavrukuvla is the living proof the coast points to.
 
-A stranger who reaches a village is fed in the men's house before anyone asks his business. A stranger of the Ice-Edge People is a guest anywhere on the coast. A stranger from outside, a Cedar trader or a forest hunter come down a river, is fed and watched, and the Red Stone Compact's pipe gives no one any standing here.
+A stranger who reaches a village is fed in the men's house before anyone asks his business. A stranger of the Ice-Edge People is a guest anywhere on the coast. A stranger from outside, a Cedar trader or a forest hunter come down a river, is fed and watched, and the Red Stone Compact's stone gives no one any standing here.
 
 ## Those Who Cannot Hunt
 

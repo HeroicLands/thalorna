@@ -11,7 +11,7 @@ data:
   population: {actual: null}
   packFolder: hanalxilan
 
-# terran_analog: the Ohio River valley and its tributaries, west of the Appalachian Mountains, between the Great Lakes and the Mississippi
+# terran_analog: "motifs: a wooded river valley and its tributaries between great lakes to the north, a great river to the west and old ranges to the east, contested by two neighbors and held by a mixed market town"
 ---
 
 ## Overview {#overview}
@@ -28,13 +28,13 @@ The rivers are also the frontier's roads. A canoeist can travel from the Maple P
 
 ## The Frontier
 
-Ha'nal Shi'lan is the oldest grievance in the [[affiliation-redstncmpct|Red Stone Compact]]. The Maple People's villages push down the valleys from the north, the One Fire's nobles push up them from the south, and each side's war parties burn the other's new villages and take captives. Each accuses the other of raiding under cover of pipe kinship, and the council at the quarry hears the same complaints every summer.
+Ha'nal Shi'lan is the oldest grievance in the [[affiliation-redstncmpct|Red Stone Compact]]. The Maple People's villages push down the valleys from the north, the One Fire's nobles push up them from the south, and each side's war parties burn the other's new villages and take captives. Each accuses the other of raiding under cover of stone kinship, and the council at the quarry hears the same complaints every summer.
 
 The fighting does not stop the trade. Copper, furs and dried fish come down from the Maple People, and shell, engraved copper and fine pottery come up from the One Fire; Grass People traders bring hides and robes from the west. The trading posts on the rivers, the largest of them the settlement that gives the region its name, are where the goods of the east change hands.
 
 ## Current Situation {#present}
 
-Both nations claim the land and neither holds it. The Maple People's villages push down the valleys from the north, the One Fire's nobles push up them from the south, and each side's war parties burn the other's new villages and take captives. Each accuses the other of raiding under cover of pipe kinship, and the council at the quarry hears the complaints every summer. The fighting does not stop the trade: copper, furs and dried fish come down, shell, engraved copper and fine pottery go up, and Grass People traders bring hides and robes from the west.
+Both nations claim the land and neither holds it. The Maple People's villages push down the valleys from the north, the One Fire's nobles push up them from the south, and each side's war parties burn the other's new villages and take captives. Each accuses the other of raiding under cover of stone kinship, and the council at the quarry hears the complaints every summer. The fighting does not stop the trade: copper, furs and dried fish come down, shell, engraved copper and fine pottery go up, and Grass People traders bring hides and robes from the west.
 
 ## See Also {#see-also}
 

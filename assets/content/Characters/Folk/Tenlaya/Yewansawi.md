@@ -3,7 +3,7 @@ shortcode: yewansawi
 name: {full: Yewansawi}
 type: being
 subType: npc
-description: "The head of a warrior society of the Cliff band, whose members police the drive at Thunder Cliff and break the bow of any man who starts the herd early."
+description: "The head of a warrior society of the Cliff band, whose members police the drive at Thunder Cliff and set any man who starts the herd early to carrying stones for the lanes."
 tags: []
 data:
   icon: icon-person
@@ -45,11 +45,11 @@ Yewansawi is a 39-year-old man who stands 5'11" tall with a heavy build. He has 
 
 **Age 39. Head of a warrior society of the Cliff band. Wants this autumn's drive at Thunder Cliff kept in order.**
 
-Yewansawi, Society Stands, is a society head (_yewan potun_) of the [[affiliation-tenlaya|Grass People]], chosen by the members of his warrior society from among themselves. His society belongs to the Cliff band, and at the drive at [[place-kuntontoshe|Thunder Cliff]] it takes its turn policing the camp: while a herd is in the basin nobody hunts, and a man caught stalking a bison for his own lodge has his bow broken on the spot and his lodge cover cut.
+Yewansawi, Society Stands, is a society head (_yewan potun_) of the [[affiliation-tenlaya|Grass People]], chosen by the members of his warrior society from among themselves. His society belongs to the Cliff band, and at the drive at [[place-kuntontoshe|Thunder Cliff]] it takes its turn policing the camp: while a herd is in the basin nobody hunts, and a man caught stalking a bison for his own lodge is sent off the line on the spot, his lodge's meat from the drive goes to the widows, and the society sets him to carrying stones up to the lanes.
 
 ## Background
 
-He counted his first coups on the [[affiliation-tokchiaska|One Fire]]'s western towns and was raised to the society at twenty. When the old head died, the society chose him, and he gave a feast for the whole camp. Last autumn the drive went too well, and the meat rotted below the cliff. This autumn the herds are thin, the bundle keeper [[being-mahintayu|Mahintayu]] will not open the bundle on the cliff until the bands give away a robe for every animal that rotted, and the hunt chief [[being-toshewiwan|Toshewiwan]] says the bands should not pay for a dry summer.
+He brought home his first deeds from the [[affiliation-tokchiaska|One Fire]]'s western towns and was raised to the society at twenty. When the old head died, the society chose him, and he gave a feast for the whole camp. Last autumn the drive went too well, and the meat rotted below the cliff. This autumn the herds are thin, the bundle keeper [[being-mahintayu|Mahintayu]] will not walk the lanes with the bundle until the bands give away a robe for every animal that rotted, and the hunt chief [[being-toshewiwan|Toshewiwan]] says the bands should not pay for a dry summer.
 
 ## Psyche
 
@@ -82,7 +82,7 @@ None.
 
 ### Enemies
 
-None. The young men whose bows he breaks hold it against him for a season.
+None. The young men he sets to carrying stones hold it against him for a season.
 
 ### Affiliations
 

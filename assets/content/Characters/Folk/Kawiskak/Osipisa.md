@@ -44,9 +44,9 @@ Osipisa is a 65-year-old woman who stands 5'1" tall with a medium build. She has
 
 Osipisa, Watches the Lake, is the lake keeper at the [[place-apowosipa|Apowosipa]], the Loon Lake, the northernmost summer lake of the [[place-kawiskakrgn|Kawiskak Region]], a few days below the treeline. She opens the weirs each spring, settles the quarrels of the eight bands who meet there, and holds more of the stories of the [[lore-kawiskakclt|Spruce People]] than anyone alive. Her weirs are the best-kept in the north, and her memory of every band's ground and of every debt between bands keeps the peace at the lake.
 
-Last winter a family from beyond the treeline, the hunter [[being-aqtukuvla|Aqtukuvla]], his wife [[being-nalikivi|Nalikivi]] and their two children, came to the frozen lake starving. The bands call them [Barren-Ground People]{.name data-type="lore/culture"}, as they call anyone who comes out of the barrens. A lodge-shaker of another band said they were _mohkisk_, and some of the young men wanted to drive them back onto the barrens. Osipisa stood on the ice in front of them and told the story of the [Loon Lake Killing]{.name data-type="lore/history"} from beginning to end. Then she fed the strangers from her own stores. They are still at the lake, and half the bands that meet there have not forgiven her.
+Last winter a family from beyond the treeline, the hunter [[being-aqtukuvla|Aqtukuvla]], his wife [[being-nalikivi|Nalikivi]] and their two children, came to the frozen lake starving. The bands call them [Barren-Ground People]{.name data-type="lore/culture"}, as they call anyone who comes out of the barrens. A water-reader of another band said they were _mohkisk_, and some of the young men wanted to drive them back onto the barrens. Osipisa stood on the ice in front of them and told the story of the [Loon Lake Killing]{.name data-type="lore/history"} from beginning to end. Then she fed the strangers from her own stores. They are still at the lake, and half the bands that meet there have not forgiven her.
 
-The lodge-shaker of the [[affiliation-apowak|Apowak]], the Loon band, [[being-yahkinisa|Yahkinisa]], has proposed that the strangers be given the hot fat in front of the whole lake at the summer gathering, so that everyone can see whether there is ice in them. Osipisa has refused. The fat is for one of the people whose heart is turning, she says, and giving it to the strangers says that they are _mohkisk_ without a hearing, which is the thing the rule forbids. The strangers have been asked nothing.
+The water-reader of the [[affiliation-apowak|Apowak]], the Loon band, [[being-yahkinisa|Yahkinisa]], has proposed that the whole lake hold a serving night for the strangers at the summer gathering, the strangers serving every band from whatever they have kept, so that everyone can see whether they have gone over. Osipisa has refused. The serving night is for one of the people whose hunger is carrying them over, she says, and holding it for the strangers says that they are _mohkisk_ without a hearing, which is the thing the rule forbids. The strangers have been asked nothing.
 
 What she wants is a hearing for the strangers before anyone at the lake judges them.
 
@@ -97,7 +97,7 @@ A stranger's guardian
 
 ### Enemies
 
-- [[being-yahkinisa|Yahkinisa]]: The lodge-shaker of the Loon band proposes the hot fat before the whole lake to see if there is ice in the strangers. Osipisa holds that the fat is for one of the people and that giving it to strangers names them mohkisk without a hearing, and the two are rivals in a quarrel the lake watches.
+- [[being-yahkinisa|Yahkinisa]]: The water-reader of the Loon band proposes that the whole lake hold a serving night for the strangers to see whether they have gone over. Osipisa holds that the serving night is for one of the people and that holding it for strangers names them mohkisk without a hearing, and the two are rivals in a quarrel the lake watches.
 
 ### Affiliations
 
@@ -108,5 +108,5 @@ A stranger's guardian
 1. **A hearing.** Osipisa asks the party to find someone who can speak with the Barren-Ground family at the lake, so that the lake can hear them before it judges them.
 2. **The weirs.** Osipisa opens the weirs each spring, and one of them has been broken in the night. She asks the party to learn by whom.
 3. **A debt between bands.** Two bands at the lake dispute an old debt, and Osipisa remembers it. She asks the party to carry her ruling to the band that will not like it.
-4. **The hearing Yahkinisa wants.** Yahkinisa asks the party to stand witness to the fat, and Osipisa asks it to stand with her at the summer gathering and say that a hearing comes first.
-5. **A test that is not a test.** A party that persuades Yahkinisa a hearing is the test she wants may end the quarrel as one question, and Osipisa asks the party to carry that proposal to the lodge-shaker in her own words.
+4. **The hearing Yahkinisa wants.** Yahkinisa asks the party to stand witness at the serving night, and Osipisa asks it to stand with her at the summer gathering and say that a hearing comes first.
+5. **A test that is not a test.** A party that persuades Yahkinisa a hearing is the test she wants may end the quarrel as one question, and Osipisa asks the party to carry that proposal to the water-reader in her own words.

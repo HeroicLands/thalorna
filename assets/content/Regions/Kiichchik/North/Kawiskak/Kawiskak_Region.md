@@ -14,8 +14,8 @@ data:
   population: {actual: 65000}
   packFolder: kiichchik
 
-# terran_analog: the boreal forest of northern Saskatchewan and Manitoba around Hudson Bay, from roughly the Edmonton–Saskatoon–Winnipeg line north to the treeline, on the Canadian Shield; the Bitter Water is Hudson Bay, the Fish Lake is Lake Winnipeg with the sturgeon of its rivers, the river that leaves it is the Nelson, and the Copper River is the Coppermine
-# terran_analog: the barren grounds of the Kivalliq and the Northwest Territories beyond the treeline; the Barren-Ground People stand for the late Dorset, the Tuniit of Inuit tradition, whom the Thule displaced between about 1000 and 1300
+# terran_analog: motifs: a boreal forest on bare scraped rock between parkland and the treeline, with more lakes than anyone has counted; a great salt bay cutting in from the north-east; a long lake fed by the rivers of the plains, with sturgeon falls on its rivers and one great river draining it through rapids to the bay; a copper-bearing river in the far north-west
+# terran_analog: motifs: barren grounds of tundra, gravel ridges and treeless lakes beyond the treeline; an older people of the open land who spear caribou at river crossings and gather copper from river gravels, pushed south toward the trees by newcomers moving along the coast
 ---
 
 ## Overview {#overview}
@@ -123,7 +123,7 @@ The bands hold their own winter ground and come down to a summer lake when the i
 : the Copper band
 
 [[lore-ostinak|Givers]]
-: the faith: the animals that give themselves, the shaking lodge and the ice in the heart
+: the faith: the animals that give themselves, reading the water and the serving night
 
-[[scenario-fatbeforelake|The Fat Before the Lake]]{.show}
+[[scenario-fatbeforelake|The Serving Night Before the Lake]]{.show}
 : a scenario set here

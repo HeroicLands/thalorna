@@ -31,7 +31,7 @@ The lake is far enough north that the barrens' weather comes down onto it withou
 
 ## What Is Told {#what-is-told}
 
-The bands of the Copper Lake say that the gravel ridge is a trail laid by the keeper of the caribou, for the herds to walk south on in the winter and north on in spring, and that a band that camps across it in the season of the herds goes hungry.
+The bands of the Copper Lake say that the gravel ridge is a trail laid by the keeper of the barrens, for the herds to walk south on in the winter and north on in spring, and that a band that camps across it in the season of the herds goes hungry.
 
 ## Converging Interests {#present}
 

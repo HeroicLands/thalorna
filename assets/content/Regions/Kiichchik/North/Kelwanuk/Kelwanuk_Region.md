@@ -14,7 +14,7 @@ data:
   packFolder: kelwanuk
   government: kelwanuk
 
-# terran_analog: the Pacific Northwest coast, from the Columbia River to the Alaska panhandle (Oregon, Washington and British Columbia), west of the crest of the Cascades and the Coast Mountains
+# terran_analog: a temperate rainforest coast of fjords, islands, outer surf beaches and salmon rivers, west of a range of snow-crowned volcanic peaks
 ---
 
 ## Overview {#overview}
@@ -39,11 +39,11 @@ The coast falls into three countries.
 
 ## Villages
 
-A village is a single row of plank houses facing a beach, with the canoes drawn up before them and the crest poles standing at their doors. Most hold a few hundred people in four to ten houses, each house a lineage of its own. The largest is [[place-tsilkasis|Tsilkasis]], Eagle Beach, at the mouth of a salmon river on a northern fjord, where the house that sits first on the coast lives. [[place-malkisis|Malkisis]], Orca Beach, the village of the Orca House, stands on the outer coast to the south. The houses that matter most to the coast are these.
+A village is a single row of plank houses facing a beach, with the canoes drawn up before them and the count beams notched over their doors. Most hold a few hundred people in four to ten houses, each house a lineage of its own. The largest is [[place-tsilkasis|Tsilkasis]], Eagle Beach, at the mouth of a salmon river on a northern fjord, where the house that sits first on the coast lives. [[place-malkisis|Malkisis]], Orca Beach, the village of the Orca House, stands on the outer coast to the south. The houses that matter most to the coast are these.
 
 - [[place-tsilkasis|Tsilkasis]], Eagle Beach, about 3,000, in the Long Inlets: the Eagle House, which holds the first seat.
 - [[place-malkisis|Malkisis]], Orca Beach, about 2,400, on the Outer Beaches: the Orca House, which keeps the count and frees slaves.
-- [[place-gwemlasis|Gwemlasis]], Thunderbird Beach, about 1,800, on the Outer Islands: the Thunderbird House, the canoe builders.
+- [[place-gwemlasis|Gwemlasis]], Adze Beach, about 1,800, on the Outer Islands: the Adze House, the canoe builders.
 - [[place-lamekis|Lamekis]], Bear Beach, about 1,500, at the mouth of the South River: the Bear House, which receives the beads of the south and challenges for the first seat.
 - [[place-mukwasis|Mukwasis]], Wolf Beach, about 1,200, in the Long Inlets: the Wolf House, at the foot of the Grease Trail over the mountains.
 

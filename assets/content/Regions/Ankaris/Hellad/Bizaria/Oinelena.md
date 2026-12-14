@@ -34,11 +34,17 @@ The coastal belt is the most densely settled part of the League, and Oinelena st
 
 ## The Present {#present}
 
-The oil guild and the wine guild share the town's presses and disagree about their share of the water that turns the mills. A dry winter has left both short, and each blames the other. Smugglers working the road from the coast sell uninspected wine without the guild's seal, and the Warden of the Weights has promised to deal with them before the autumn fair.
+The oil guild and the wine guild share the town's presses and disagree about their share of the water that turns the mills. A dry winter has left both short, and each blames the other. Smugglers working the road from the coast sell uninspected wine without the guild's seal, and the Warden of the Weights has promised to deal with them before the autumn fair. Casks bearing a copy of the guild's seal have turned up in the market as well, and the [[being-cllrmstrnln|Cellar Master of Oinelena]] who seals the terrace villages' casks is among those who want the copyist found.
 
 ## Where a Party Lodges {#lodging}
 
 The inns of the square are clean and close, and the best of them keeps its own cellar. The prefect's house takes officials.
+
+## Hooks {#hooks}
+
+- **The copied seal.** The [[being-cllrmstrnln|Cellar Master of Oinelena]] wants the copyist of the guild's seal found before the autumn fair.
+- **Water for the mills.** The cellar master wants a witness that the oil guild's mills turn on water the wine guild counts as its own, before the guilds' council meets.
+- **Whose grapes.** He wants to know whose grapes the smugglers on the coast road press.
 
 ## See Also {#see-also}
 

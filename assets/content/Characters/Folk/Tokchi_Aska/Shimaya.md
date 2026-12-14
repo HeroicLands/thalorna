@@ -3,13 +3,13 @@ shortcode: shimaya
 name: {full: Shimaya}
 type: being
 subType: npc
-description: The Sun Mother of the One Fire, who must choose the dying Great Sun's heir between her own son and her sister's son.
+description: The House Mother of the One Fire, who must choose the dying Fire Holder's heir between her own son and her sister's son.
 tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [courtier]
-  occupation: Sun Mother
+  occupation: House Mother
   lore: []
   culture: tokchiliclt
   homes: [hayopokta]
@@ -42,13 +42,13 @@ Shimaya is a 68-year-old woman who stands 5'2" tall with a light build. She has 
 
 # Dossier {#dossier}
 
-Shimaya is the Sun Mother (_Hayo Hanna_) of the [[affiliation-tokchiaska|One Fire]], the eldest woman of the Suns, who chooses each Great Sun from among her sons and her sisters' sons and advises him for as long as she lives. She lives in the Suns' houses on the great mound of [[place-hayopokta|Sun Mound]], and the Great Sun, [[being-opahiko|Opahiko]], is her brother, old and dying. She has not yet named his heir, and the whole nation is waiting to see whom she chooses.
+Shimaya is the House Mother (_Hayo Hanna_) of the [[affiliation-tokchiaska|One Fire]], the eldest woman of the Holders, who chooses each Fire Holder from among the grown Holders and advises him for as long as she lives. She lives in the Holders' houses on the great mound of [[place-hayopokta|Sun Mound]], and the Fire Holder, [[being-opahiko|Opahiko]], is her brother, old and dying. She has not yet named his heir, and the whole nation is waiting to see whom she chooses.
 
-The two Suns who stand out are her own son, the Falcon Chief [[being-naksochi|Naksochi]], a war leader the Keepers of the Fire favor and the western towns love, and her sister's son, [[being-sohiyo|Sohiyo]], who was the coast's pledge at [[place-koyohasko|Great Shell]] for thirteen years and whom the Shell Chiefs call their own. Each man's friends tell her what the other's choice would cost. The Keepers want Opahiko buried with a full following; the Shell Chiefs say that one coastal death breaks the [Shell Promise]{.name data-type="lore/law"} the Sun Mother Hoyani made at the start of the Third Gathering.
+The two Holders who stand out are her own son, the Falcon Chief [[being-naksochi|Naksochi]], a war leader the Keepers of the Fire favor and the western towns love, and her sister's son, [[being-sohiyo|Sohiyo]], who was the coast's pledge at [[place-koyohasko|Great Shell]] for thirteen years and whom the Shell Chiefs call their own. Each man's friends tell her what the other's choice would cost. The Keepers want Opahiko buried with a full following; the Shell Chiefs say that one coastal death breaks the [Shell Promise]{.name data-type="lore/law"} the House Mother Hoyani made at the start of the Third Gathering.
 
 :::secret {title="The coast's candidate"}
 
-The Shell Chiefs have told her, through Sohiyo's mother, that the coast will keep taking the coal if Sohiyo is chosen, and that it will take the coal from nobody if the old Great Sun is buried with a single coastal attendant.
+The Shell Chiefs have told her, through Sohiyo's mother, that the coast will keep taking the coal if Sohiyo is chosen, and that it will take the coal from nobody if the old Fire Holder is buried with a single coast person in his following.
 
 :::
 
@@ -56,7 +56,7 @@ She is sixty-eight, small, sharp-eyed and very hard to read. A party that brings
 
 ## Background
 
-She was born on Sun Mound as a Sun's daughter and grew up in the Suns' houses among the sisters and cousins from whom the Great Suns are chosen. She became Sun Mother when the eldest woman before her died, and has advised her brother Opahiko since he took the fire.
+She was born on Sun Mound as a Holder's daughter and grew up in the Holders' houses among the sisters and cousins from whom the Fire Holders are chosen. She became House Mother when the eldest woman before her died, and has advised her brother Opahiko since he took the fire.
 
 ## Psyche
 
@@ -70,7 +70,7 @@ She wants an heir from whom every town of the nation takes the coal.
 
 ### Strengths
 
-She chooses each Great Sun from among her sons and her sisters' sons.
+She chooses each Fire Holder from among the grown Holders.
 
 ### Weaknesses
 
@@ -80,13 +80,13 @@ Each candidate's friends tell her what the other's choice would cost, and either
 
 ### Companions
 
-The Suns' households of the great mound.
+The Holders' households of the great mound.
 
-Her brother [[being-opahiko|Opahiko]], the Great Sun; her son [[being-naksochi|Naksochi]], the Falcon Chief; and her sister's son [[being-sohiyo|Sohiyo]], the two Suns she may choose between.
+Her brother [[being-opahiko|Opahiko]], the Fire Holder; her son [[being-naksochi|Naksochi]], the Falcon Chief; and her sister's son [[being-sohiyo|Sohiyo]], the two Holders she may choose between.
 
 ### Patrons
 
-No one; she chooses the Great Sun.
+No one; she chooses the Fire Holder.
 
 ### Enemies
 
@@ -94,11 +94,11 @@ None is named.
 
 ### Affiliations
 
-- **[[affiliation-tokchiaska|One Fire]]**: Shimaya is the Sun Mother, the eldest woman of the Suns.
+- **[[affiliation-tokchiaska|One Fire]]**: Shimaya is the House Mother, the eldest woman of the Holders.
 
 ## Plot Hooks
 
 1. **True news.** Shimaya hears a party that brings her true news from the coast, the plains or the north, and asks for more.
-2. **A message for a candidate.** A party asked to carry a message to the Sun Mother for either candidate learns that she does not hear such a party again.
+2. **A message for a candidate.** A party asked to carry a message to the House Mother for either candidate learns that she does not hear such a party again.
 3. **Every town's coal.** Shimaya asks the party whether it believes every town would take the coal from her son, and sends it to find out.
 4. **Son and sister's son.** Shimaya asks the party what each of the two candidates would cost the nation, [[being-naksochi|Naksochi]] and [[being-sohiyo|Sohiyo]], and does not say which she hopes to hear.

@@ -441,7 +441,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Olgupal is a thin, careful man of thirty-six, 5'7", with brown skin, early gray in his hair and dark brown eyes that rest on a ledger more readily than on a face. The wrist-line of his caste, struck through, is bound in a strip of clean cloth that he never removes.
+Olgupal is a thin, careful man of thirty-six, 5'7", with brown skin, early gray in his hair and dark brown eyes that rest on a ledger more readily than on a face. The wrist-line of his station, struck through, is bound in a strip of clean cloth that he never removes.
 
 # Dossier {#dossier}
 
@@ -482,7 +482,7 @@ Every sending-down at the fort is written in the ledger beside the purchases.
 
 ### Weaknesses
 
-His Caste
+His Station
 : No free man of the household would take his word over the priest's.
 
 ### Affiliations

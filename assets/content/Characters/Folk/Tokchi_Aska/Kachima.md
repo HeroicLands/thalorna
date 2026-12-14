@@ -42,11 +42,11 @@ Kachima is a 60-year-old woman who stands 5'4" tall with a medium build. She has
 
 # Dossier {#dossier}
 
-Kachima is a knower (_iklilo_) of [[place-ishochi|Ash]], the largest swamp-edge town of the [[place-wikopihirgn|Dark Water]], and the most famous knower in the [[affiliation-tokchiaska|One Fire]]. The knowers heal, dream and read the swamp, and they bargain with the Water Panther for what it holds. She is said to have gone into [Ne' P'uqan]{.name data-type="place/feature"}, the Black Water, for three days and come back with a drowned Mound Chief's son alive. She is also said to keep a seeing stone (_lokaka_), a stone as clear as water and no bigger than a thumb's end, fed twice a year with deer's blood, in which its keeper sees a sick person's chances, a lost man's road, an enemy coming up the river.
+Kachima is a knower (_iklilo_) of [[place-ishochi|Ash]], the largest swamp-edge town of the [[place-wikopihirgn|Dark Water]], and the most famous knower in the [[affiliation-tokchiaska|One Fire]]. The knowers heal, dream and read the swamp, and they bargain with the Water Panther for what it holds. She is said to have gone into [Ne' P'uqan]{.name data-type="place/feature"}, the Black Water, for three days and come back with a drowned Mound Chief's son alive. She is also said to read her seeings (_lokaka_) from the silt of a place in the Black Water so deep that no other knower has reached its bottom, and to see in it, settling in her bowl, a sick person's chances, a lost man's road, an enemy coming up the river.
 
-The Keepers of the Fire distrust the knowers, because a knower who can bargain with the Water Panther can also send it, and every accusation of witchcraft in the One Fire falls on a knower first. The Keepers have tried twice to have Kachima put out. Both times the swamp towns refused to hand her over. The Keepers hold that there is no such stone.
+The Keepers of the Fire distrust the knowers, because a knower who can bargain with the Water Panther can also send it, and every accusation of witchcraft in the One Fire falls on a knower first. The Keepers have tried twice to have Kachima put out. Both times the swamp towns refused to hand her over. The Keepers hold that there is no such place.
 
-She is sixty, broad, slow-moving and amused by most things. Every knower in the nation is being asked what will happen to those who go with the old Great Sun, and she has been asked more often than any. Whatever she answers, a knower who speaks of the Great Sun's following gives the Keepers the accusation they have waited for, and she has not yet decided whether a frightened household's question is worth that. A party with a sickness, a lost companion or a question about the swamp can hire her, and she sets her price by what she thinks the party can bear.
+She is sixty, broad, slow-moving and amused by most things. Every knower in the nation is being asked what will happen to those who go with the old Fire Holder, and she has been asked more often than any. Whatever she answers, a knower who speaks of the Fire Holder's following gives the Keepers the accusation they have waited for, and she has not yet decided whether a frightened household's question is worth that. A party with a sickness, a lost companion or a question about the swamp can hire her, and she sets her price by what she thinks the party can bear.
 
 ## Background
 
@@ -93,6 +93,6 @@ The Keepers of the Fire, and [[being-ipasho|Ipasho]] first among them.
 ## Plot Hooks
 
 1. **A lost companion.** A party with a sickness, a lost companion or a question about the swamp can hire Kachima, and she sets her price by what she thinks the party can bear.
-2. **The seeing stone.** The Keepers say there is no such stone as the one Kachima is said to keep. A rich household of the Suns hires the party to find out.
-3. **What happens to those who go.** A household of Sun Mound hires Kachima to say what will happen to those who go with the old Great Sun, and she brings the party as her bearers up the river.
+2. **The deep place.** The Keepers say there is no such place in the Black Water as the one Kachima is said to read her silt from. A rich household of the Holders hires the party to find out.
+3. **What happens to those who go.** A household of Sun Mound hires Kachima to say what will happen to those who go with the old Fire Holder, and she brings the party as her bearers up the river.
 4. **Kelkawa's word.** A party that wants Kachima's help is sent first to [[being-kelkawa|Kelkawa]], who decides who stays in Ash, and is asked what the Keepers have been saying of the knower.

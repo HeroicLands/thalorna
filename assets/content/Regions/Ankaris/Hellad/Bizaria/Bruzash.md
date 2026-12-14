@@ -40,6 +40,11 @@ The founders disagree about tin. The southern merchants who bring it raise the p
 
 The founders' guild keeps a guest hall for buyers, and a bell-maker's widow lets rooms above her shop.
 
+## Hooks {#hooks}
+
+- **The tin in the gatehouse.** The [[being-bllfndrbrzsh|Bell-Founder of Bruzash]] wants to know who will claim the seized tin before the reeve writes to the capital about it.
+- **Tin from elsewhere.** The founder has bought a bag of tin from a supplier the reeve has not allowed, and she wants it brought into the town under escort.
+
 ## See Also {#see-also}
 
 [[affiliation-khryshteikhos|Krusteikhos]]

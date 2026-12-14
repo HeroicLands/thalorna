@@ -81,7 +81,7 @@ sohl: {system: {commonSkills: [vedyarlng]}}
 # terran_analog: "Medieval South Indian temple-republic that emerged from the ruins of a failed kingdom—a Chola-era brahmadeya village federation centered on a temple complex built atop or alongside an abandoned royal capital, governed by an assembly that explicitly preserves the memory of the displaced dynasty"
 ---
 
-The **Rajepur Janpoda** dissolved its own kingdom, and it has opened every session of its assembly since by reciting the kings it ended. It is the federation of the villages of the [[place-mahanodi|Mahanodi floodplain]] in the central plains, one of the larger and wealthier janpodas of the [[affiliation-janpdsvdyr|Mahva-Sangra]], and it took its name and its temple-seat from the ruins of a royal capital. Every Vedyari course in political philosophy teaches it as the classical case of a janpoda that _replaced_ a kingdom where the others grew up beside one. The janpoda holds the land of [[place-rajepurjnpd|Rajepur Janpoda]].
+The [Rajepur Janpoda]{.name ref=affiliation-rajeprjnpd lang="vedy"} dissolved its own kingdom, and it has opened every session of its assembly since by reciting the kings it ended. It is the federation of the villages of the [[place-mahanodi|Mahanodi floodplain]] in the central plains, one of the larger and wealthier janpodas of the [[affiliation-janpdsvdyr|Mahva-Sangra]], and it took its name and its temple-seat from the ruins of a royal capital. Every Vedyari course in political philosophy teaches it as the classical case of a janpoda that _replaced_ a kingdom where the others grew up beside one. The janpoda holds the land of [[place-rajepurjnpd|Rajepur Janpoda]].
 
 The "King's-Town" of the name is a memory. There has been no king here for eight hundred years and more.
 
@@ -193,7 +193,7 @@ The manuscript trade is the town's steadiest income, and the sugar the janpoda i
 
 ## Defense
 
-Rajepur has had no army since the dissolution. Its villages can muster perhaps a thousand fighting men at need, cultivators and artisans. Its answer to a military threat is threefold: an appeal to its patron city-state, [[affiliation-chendrapur|Chendrapur]], under a formal protection arrangement nearly two centuries old; an appeal to the Mahva-Sangra for inter-janapada disapproval of the aggressor; and the Mahanodi floodplain itself, which is hard ground for a sustained campaign in the wet season. The arrangement dates from the season a kingdom up the river held the head-gate at Khandapur ([[lore-rjprprotct|Rajepur Under Protection]]).
+Rajepur has had no army since the dissolution. Its villages can muster perhaps a thousand fighting men at need, cultivators and artisans. Its answer to a military threat is threefold: an appeal to its patron city-state, [[affiliation-chendrapur|Chendrapur]], under a formal protection arrangement nearly two centuries old; an appeal to the Mahva-Sangra for the disapproval of the other janpodas against the aggressor; and the Mahanodi floodplain itself, which is hard ground for a sustained campaign in the wet season. The arrangement dates from the season a kingdom up the river held the head-gate at Khandapur ([[lore-rjprprotct|Rajepur Under Protection]]).
 
 The janpoda has not been seriously threatened in living memory. The last armed conflict on Rajapuri ground was a bandit-clearing carried out jointly with two neighboring janpodas eighty-three years ago.
 

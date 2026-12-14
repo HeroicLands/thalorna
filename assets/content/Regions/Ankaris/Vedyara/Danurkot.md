@@ -17,7 +17,7 @@ data:
   notes: "The bow-fort town on the upper Sarveda, temple-seat of the Danurkot Janpoda and home of its four archery academies."
 ---
 
-**Danurkot** (2,000) is fullest in the month before the spring equinox, when aspirants from every part of [[place-vedyarargn|Vedyara]] and from three kingdoms beyond it climb the slope to [[place-bowfort|the bow-fort]] and every lodging-house in the town fills. It is the capital of the [[affiliation-dnrktjnpd|Danurkot Janpoda]] and the bow-fort the janpoda is named for. It stands on a low hill where [[place-sarvedarivr|the Sarveda]] bends west round an outcrop of red rock, at the point the river comes out of the northern hills into the plain.
+[Danurkot]{.name ref=place-danurkot lang="vedy"} (2,000) is fullest in the month before the spring equinox, when aspirants from every part of [[place-vedyarargn|Vedyara]] and from three kingdoms beyond it climb the slope to [[place-bowfort|the bow-fort]] and every lodging-house in the town fills. It is the capital of the [[affiliation-dnrktjnpd|Danurkot Janpoda]] and the bow-fort the janpoda is named for. It stands on a low hill where [[place-sarvedarivr|the Sarveda]] bends west round an outcrop of red rock, at the point the river comes out of the northern hills into the plain.
 
 The fort holds the [[affiliation-mahajaya|Mahajaya]] temple, the four academy halls, the sabhra chamber and the granary. The town proper spreads down the slope below the walls and along the riverbank. In extremity the walls take the whole janpoda, and the granary is stocked against that year by year.
 

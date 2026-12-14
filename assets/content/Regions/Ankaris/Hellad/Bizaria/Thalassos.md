@@ -34,6 +34,14 @@ The town keeps a shrine to [[lore-pozerasdty|Pozeras]], the Aureldian god of voy
 
 Ships caught by seasonal storms shelter in the harbor and pay for repairs and warehouse space, and the coin they leave buys the town's grain. The magistrate keeps minimal customs authority and leaves the harbor dues to bonded merchants, which suits independent traders and small-scale smugglers. Pilgrims on maritime vows leave offerings at the shrine of [[lore-pozerasdty|Pozeras]].
 
+The magistrate, [[being-grativahrhom|Grativáhr Homidek]], knows when not to look, and a League inspector is coming to see whether the town collects what it owes. Armed men off a ship from another port demand a fugitive who has taken sanctuary at the shrine, and the magistrate will not break the sanctuary and cannot make them leave. At the Gilded Gryphon the innkeeper [[being-aglrmlsns|Agélara Stetes]] has her father's offer before her: the merchant-prince [[being-selvazhikonz|Selvazhikon Zigakit]] of Krusteikhos will buy the inn for twice its worth and put a manager in it if she returns to his house.
+
+## Hooks {#hooks}
+
+- **Sanctuary at the shrine.** [[being-grativahrhom|Grativáhr Homidek]] asks a party to learn what the fugitive is wanted for and to see the armed men off without blood on the quay.
+- **Before the inspector comes.** Grativáhr wants to know what the League inspector already knows, and from whom, before he arrives.
+- **Twice its worth.** [[being-aglrmlsns|Agélara Stetes]] can take her father's money and lose the independence she chose, or refuse it and meet the pressure [[being-selvazhikonz|Selvazhikon Zigakit]] has put on her to close the inn.
+
 ## See Also {#see-also}
 
 [[affiliation-byzarianlg|Bizarian League]]

@@ -8,7 +8,7 @@ tags: [mountain, mining, sacred, inland]
 data: {lore: [], parents: [suvargerijnpd], population: {actual: null}, packFolder: vedyara}
 ---
 
-The **Gold Mountain**—_suvorna_ (gold), _girka_ (mountain)—stands at the head of [[place-bharavarivr|the Bharava]], and the janpoda, the temple-seat and the whole constitutional apparatus below it are named for it. The gold is alluvial. It comes out of the wash of the mountain's streams and not out of a shaft, and it has come out of them at much the same rate for fifteen centuries.
+The [Gold Mountain]{.name ref=place-goldmountain}—_suvorna_ (gold), _girka_ (mountain)—stands at the head of [[place-bharavarivr|the Bharava]], and the janpoda, the temple-seat and the whole constitutional apparatus below it are named for it. The gold is alluvial. It comes out of the wash of the mountain's streams and not out of a shaft, and it has come out of them at much the same rate for fifteen centuries.
 
 ## The Panning Grounds
 

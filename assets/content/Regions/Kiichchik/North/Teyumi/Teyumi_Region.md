@@ -15,7 +15,7 @@ data:
   packFolder: teyumi
   government: teyumi
 
-# terran_analog: the Colorado Plateau and the Four Corners (Arizona, New Mexico, southern Utah and Colorado), with the Sonoran lowlands of the Hohokam to the south
+# terran_analog: a high, dry plateau of mesas, canyons and juniper uplands, with hot canal-watered river lowlands at its desert edge
 ---
 
 ## Overview {#overview}
@@ -26,13 +26,13 @@ Teyumi Region is the land of the [[affiliation-teyumi|Teyumi]], the Turquoise Pe
 
 The uplands are high, dry and cold in winter. Mesas stand above canyons cut by streams that run in spring and after summer storms and are dry most of the rest of the year. The towns farm the mesa tops and the canyon floors without canals, planting corn a forearm deep where the snowmelt has soaked in and building small check dams of stone to hold the storm water. The great houses stand in the canyons and on the mesa rims, and the straight roads between them run over the tableland regardless of the ground, climbing cliffs by cut stairways. Signal fires on the highest mesas can carry a warning across the whole country in an evening.
 
-At the heart of the uplands lies the [[place-hosaoyalargn|Canyon of Houses]], Hosa Oyala, where the first great houses of the north stand close together under the cliffs and where every town sends pilgrims to the feast after harvest. The turquoise the people hold sacred comes from the hills north of it, where the camp of [[place-teyupotama|Teyu Potama]] digs it.
+At the heart of the uplands lies the [[place-hosaoyalargn|Canyon of Houses]], Hosa Oyala, where the first great houses of the north stand facing canyon walls cut with storerooms and where every town lodges and trades its corn at the feast after harvest. The turquoise the people hold sacred comes from the hills north of it, where the camp of [[place-teyupotama|Teyu Potama]] digs it.
 
 North of the canyon the land climbs to the [[place-wahaulahuvorgn|Cave Mesas]], high green-topped mesas cut by deep canyons, wetter than anywhere else in the region, where the towns have moved their houses into the alcoves under the cliffs.
 
 To the south and west the land drops into the hot lowlands of the [[place-kenuvasokorgn|Canal Plain]] at the desert's edge, where rivers come down from the mountains and the towns lead their water over the fields through miles of hand-dug canals. Beyond the last canal the desert begins, and [[place-kwatuhosa|Kwatuhosa]], the South House, stands at the mouth of the dry wash where the routes out of it end.
 
-Rain decides everything. A good year fills the storerooms of the great houses, and a run of dry years empties them; the rites of the chambers are held to bring the rain. The last three summers have been short.
+Rain decides everything. A good year fills the storerooms of the great houses, and a run of dry years empties them; the towns hold that the rain comes to a town whose storerooms stand open. The last three summers have been short.
 
 ## Neighbors and Trade
 
@@ -51,7 +51,7 @@ The towns trade cotton cloth, pottery and turquoise to the Grass People's bands 
 : the enclosing region
 
 [[place-hosaoyalargn|Canyon of Houses]]
-: the mother country at the heart of the uplands
+: the storehouse of the north, at the heart of the uplands
 
 [[place-wahaulahuvorgn|Cave Mesas]]
 : the high northern mesas and their cliff towns

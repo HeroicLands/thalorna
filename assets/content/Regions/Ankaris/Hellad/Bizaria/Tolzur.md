@@ -40,6 +40,11 @@ The warden and the March officer quarrel over which of them may seize a load tha
 
 The caravanserai row has beds in a courtyard and in rooms above it, and the better inns take payment in goods. The warden keeps a guest room for officials.
 
+## Hooks {#hooks}
+
+- **Mules on the tracks.** A string of mules has slipped past the gate by the mule-tracks, and the [[being-tllwrdntlzr|Toll Warden of Tolzur]] wants the load brought to his gate before the March officer seizes it. The governor, [[being-borazurdalve|Borazur Dalveshzát]], wants to know whose smugglers they are before the quarrel reaches the League council.
+- **After the gates close.** The warden wants to know whether any of his own gate watch go to the back room with the muleteers and clerks.
+
 ## See Also {#see-also}
 
 [[affiliation-argyrteikhos|Argirteikhos]]

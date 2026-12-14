@@ -12,7 +12,7 @@ data:
   culture: kawiskakclt
   packFolder: kawiskak
 
-# terran_analog: Lake Winnipeg and the sturgeon of its rivers
+# terran_analog: motifs: a very long lake with low sandy southern beaches and a bare rock northern shore, fed by the rivers of the plains, with sturgeon spawning below a falls each spring
 ---
 
 ## Overview {#overview}
@@ -35,7 +35,7 @@ The lake is big enough to make its own weather. A wind from the north raises wav
 
 ## What Is Told {#what-is-told}
 
-The bands say that the keeper of the fish lives under the weirs at the summer lakes, and at the Fish Lake the children are told not to shout near the weirs in case the keeper hears. The Okiskak say the sturgeon come to their falls every spring because the band has never kept back a fish from a hungry family that asked for one.
+The bands say that the keeper of each summer lake lives in its deepest water and hears everything done at its weirs, and at the Fish Lake the children are told not to shout near the weirs in case the keeper hears. The Okiskak say the sturgeon come to their falls every spring because the band has never kept back a fish from a hungry family that asked for one.
 
 ## Converging Interests {#present}
 

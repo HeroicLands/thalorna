@@ -8,7 +8,7 @@ tags: [sacred, river, inland]
 data: {lore: [], parents: [rajepurjnpd], population: {actual: null}, packFolder: vedyara}
 ---
 
-**The sandstone altar** in the main hall of the great [[affiliation-vyalendra|Vyalendra]] temple at [[place-rajepur|Rajepur]] is the oldest object in continuous ritual use in the janpoda, by three hundred years. It is the temple's original altar, cut at the founding of the dynastic capital twelve centuries ago: one block, of a workmanship the Rajapuri consider unmatched in the janpoda and possibly in the circuit.
+[The sandstone altar]{.name ref=place-sandstonealtr} in the main hall of the great [[affiliation-vyalendra|Vyalendra]] temple at [[place-rajepur|Rajepur]] is the oldest object in continuous ritual use in the janpoda, by three hundred years. It is the temple's original altar, cut at the founding of the dynastic capital twelve centuries ago: one block, of a workmanship the Rajapuri consider unmatched in the janpoda and possibly in the circuit.
 
 In Varnuka teaching, [[lore-vyalendradty|Vyalendra]] is the creator-deity of the [[affiliation-vrnkpnthn|Varnuka pantheon]], the world's first light and the shaper from whom all forms emerge. The altar is where his rites are performed at the spring festival, before fifteen thousand visitors in a town of eighteen hundred.
 

@@ -45,7 +45,7 @@ The Maharava of Bhumipal
 : Devanur's son, confirmed in the old collar and still paying his father's arrears. His **Montrin** wants the tower's record read, and his **Koshadyoksha** wants the collar's gold.
 
 [[being-umrtdrtn|Umarti Daritan]], captain of a march company
-: A Karmija graduate of the Swift Hand who rides the second stage past Lantustal. Her company has not been paid in full for two seasons, and she has begun looking for the money elsewhere.
+: A Karmija graduate of the Swift Hand who rides the far stretch of the second stage, past Lantustal. Her company has not been paid in full for two seasons, and she has begun looking for the money elsewhere.
 
 [[being-svnshvrdzn|Sivanash Vardozan]], the Dunhari factor at Sandyapur
 : The only man of the sand with a house in the town and the only one with a [[affiliation-mrchntclctvvdyr|Collective]] letter of credit. He has bought every bale he can carry on that letter, and if the road closes the letter is called.
@@ -61,14 +61,14 @@ The bodies
 
 ## Ways In {#ways-in}
 
-1. **The second stage.** A caravan needs escort from Ashvapada to the wells at Marukupa, and Umarti's company takes the money. The stage passes Lantustal, which the road bends round and the companies chain off at dusk. A caravan sold to that field has its own adventure: [[scenario-lastwagonadv|The Last Wagon on the Banner Ground]].
+1. **The second stage.** A caravan needs escort from Ashvapada to the wells at Marukupa. Another company holds the near stretch to the eastern chain post, and Umarti's company holds the stretch beyond it. The stage passes Lantustal, which the road bends round and the companies chain off at dusk. A caravan sold to that field has its own adventure: [[scenario-lastwagonadv|The Last Wagon on the Banner Ground]].
 2. **The sheikhs' meeting.** Sivanash asks the party to ride to the sheikhs with his offer for the tribes' surplus and to keep the road open on whatever terms they take. He has no standing to bind a sheikh and lies fluently in both languages.
 3. **The refusal.** Dritapaja asks the party to carry his refusal to Sandyapur and stand by it before the court. The Montrin receives them with courtesy and asks them what they think the record says.
 4. **The collar.** Umarti hires the party to recover the late king's gold from Chendrapur and bring it to [[place-ludrapur|Ludrapur]], where her company winters, before the Koshadyoksha's men bring it to Sandyapur.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-- The escort money comes in short at the season's end, the Martial Council is told the treasury will pay next season, and Umarti's company collects its arrears from the traffic on the second stage. Two other captains do the same within the month.
+- The escort money comes in short at the season's end, the Martial Council is told the treasury will pay next season, and Umarti's company collects its arrears from the traffic on its own stretch beyond the eastern chain post. Two other captains do the same within the month.
 - Sivanash's bales sit unsold at Sandyapur, the Collective calls his letter, and the crown loses the one man on the sand who could buy a raid before it rode. The sheikhs who would have sold to him raid the wells instead.
 - The road closes for the rest of the season. Grain and cotton stay in the river country, salt and horses stay on the sand, and the crown is obeyed at the wells by nobody.
 - The claimant with the seal finds a Samonta willing to hear him at the next council.

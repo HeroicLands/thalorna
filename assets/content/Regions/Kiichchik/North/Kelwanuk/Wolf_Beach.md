@@ -16,7 +16,7 @@ data:
   packFolder: kelwanuk
   notes: "Wolf Beach: the Wolf House's village at the head of the longest inlet, where the eulachon grease is rendered and carried over the mountains on the Grease Trail, and where a captive went over the passes for sale this summer."
 
-# terran_analog: a Nuxalk village at the head of the Bella Coola inlet, where the grease trail began, with a Nisga'a eulachon fishery
+# terran_analog: motifs: a village at the head of the longest inlet; an oil-fish run rendered in pits; a grease road over the passes that only one house holds
 ---
 
 ## Overview {#overview}

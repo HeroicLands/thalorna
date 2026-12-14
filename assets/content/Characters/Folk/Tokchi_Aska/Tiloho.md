@@ -48,7 +48,7 @@ He is fifty-five, loud, generous and a teller of tall stories, which are the tow
 
 :::secret {title="The bell"}
 
-The town's captain [[being-chasise|Chasise]] has made the voyage both ways. Two years ago he followed the coast south for forty days to a river mouth where a town of fishers traded with southern merchants, and came home with a cast copper bell of southern make, a bolt of dyed cotton and the knowledge that the southern merchants pay well for shell, feathers and slaves. Tiloho and [[being-otoki|Otoki]] of [[place-koyohasko|Great Shell]] have kept the voyage quiet. They mean to sell the route to the next Great Sun, and the Keepers of the Fire at [[place-hayopokta|Sun Mound]] do not know that it exists.
+The town's captain [[being-chasise|Chasise]] has made the voyage both ways. Two years ago he followed the coast south for forty days to a river mouth where a town of fishers traded with southern merchants, and came home with a cast copper bell of southern make, a bolt of dyed cotton and the knowledge that the southern merchants pay well for shell, feathers and slaves. Tiloho and [[being-otoki|Otoki]] of [[place-koyohasko|Great Shell]] have kept the voyage quiet. They mean to sell the route to the next Fire Holder, and the Keepers of the Fire at [[place-hayopokta|Sun Mound]] do not know that it exists.
 
 What he wants is the Last Shore made the coast's door to the south, with the tolls that come of keeping it.
 
@@ -107,6 +107,6 @@ None is named.
 
 :::secret {title="The bell"}
 
-Tiloho and Otoki have kept Chasise's voyage to the southern merchants' river mouth quiet, and mean to sell the route to the next Great Sun. Tiloho wants Last Shore made the coast's door to the south, with the tolls that come of keeping it.
+Tiloho and Otoki have kept Chasise's voyage to the southern merchants' river mouth quiet, and mean to sell the route to the next Fire Holder. Tiloho wants Last Shore made the coast's door to the south, with the tolls that come of keeping it.
 
 :::

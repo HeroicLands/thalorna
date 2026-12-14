@@ -62,7 +62,7 @@ data:
 # terran_analog: an Indian regnal era such as the Vikroma Samvat, counted from a capital; the name keeps clear of Mādhava, an epithet of Krishna, and is built from madru, sweetness, and stonu, a seat
 ---
 
-**The Madustan Count** is the [[place-vedyarargn|Vedyara Region]]'s own year-count, kept alongside—and never converted from—the BF/AF reckoning the western kingdoms date from the founding of the [[affiliation-vylarinmpr|Vilérian state]]. A Vedyaran date names the year of its age: the present year is the hundred and ninety-sixth of [[lore-agepatrons|the Age of Patrons]], written 196 AP. It is a solar calendar: twelve months of fixed length paired into six seasons, a week of seven days running through them, and the moon kept separately, in a temple almanac, for everything the rites require it for.
+[The Madustan Count]{.name ref=lore-mdstncnt} is the [[place-vedyarargn|Vedyara Region]]'s own year-count, kept alongside—and never converted from—the BF/AF reckoning the western kingdoms date from the founding of the [[affiliation-vylarinmpr|Vilérian state]]. A Vedyaran date names the year of its age: the present year is the hundred and ninety-sixth of [[lore-agepatrons|the Age of Patrons]], written 196 AP. It is a solar calendar: twelve months of fixed length paired into six seasons, a week of seven days running through them, and the moon kept separately, in a temple almanac, for everything the rites require it for.
 
 ## The Epoch
 

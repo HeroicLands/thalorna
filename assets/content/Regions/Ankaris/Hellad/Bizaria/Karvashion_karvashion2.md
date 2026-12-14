@@ -35,7 +35,14 @@ Karvashion has a stronger eastern character than the other League seats. [[affil
 
 ## Current Situation {#present}
 
-The caravansary masters pay tolls to the village councils of the [[place-southrnmrch|Southern March]] and gifts to the landed lord [[being-vaskan|Vaskan]] to keep the Dunhara road open and its wells clean.
+The caravansary masters pay tolls to the village councils of the [[place-southrnmrch|Southern March]] and gifts to the landed lord [[being-vaskan|Vaskan]] to keep the Dunhara road open and its wells clean. [[being-lazukashselv|Lazukash Selvazhazát]], the First of the Council, does that bargaining while he holds the seal. Inside the town a Dunhari merchant and a Karvashion house dispute a sale, and the Dunhari quarter claims the case under its own law while the house claims it for the city-state's court.
+
+In the evening bazaar a new crime boss, the merchant captain [[being-kemiashthala|Kemiásh Talassikot]], is moving onto ground held by [Khasrikon Damakláhr]{.name data-type="being/npc"}, and their war falls on the honest merchants between them. Both sides pay bribes, and [[being-dmtrnpdnkt|Ghorigios Pedinikot]], an officer of the bazaar patrol, is pressed to back whichever pays best.
+
+## Hooks {#hooks}
+
+- **One sale, two courts.** [[being-lazukashselv|Lazukash Selvazhazát]] wants the terms of the disputed sale carried to the Dunhari quarter and to the house, and ground found on which an arbitrator can take the case.
+- **Between two bosses.** [[being-dmtrnpdnkt|Ghorigios Pedinikot]] cannot side with [[being-kemiashthala|Kemiásh Talassikot]] or with Khasrikon without becoming one of them, and he wants someone outside the patrol to keep the honest merchants out of their war.
 
 ## See Also {#see-also}
 

@@ -14,7 +14,7 @@ Everyone who reaches Draskborg has lost something on the road. The fortress stan
 
 ## The Beacon-Tower {#inside}
 
-[Braldmil I]{.name data-type="being/npc"}, the son of [Skruldmil II]{.name data-type="being/npc"}, raised Draskborg and the beacon line on the ground the horde had burned, about 640, so that a raid seen on the frontier is known at Tvalgard the same night. [[lore-burningeast|The Burning of the East]] tells the war that made the ground, and [[lore-trgdahstry|Targud Histories]] sets the raising in the kingdom's account.
+[Braldmil I]{.name data-type="being/npc"}, the son of [Skruldmil II]{.name data-type="being/npc"}, raised Draskborg and the beacon line on the ground the horde had burned, about 560, so that a raid seen on the frontier is known at Tvalgard the same night. [[lore-burningeast|The Burning of the East]] tells the war that made the ground, and [[lore-trgdahstry|Targud Histories]] sets the raising in the kingdom's account.
 
 The tower was raised to watch the river and not to hold it. A palisade surrounds the rise, with one gate on the Tvalgard side, the tower with the beacon laid on top of it, and a hall under the tower that sleeps two shifts. The whole of its duty is to see what comes up the river, to light the _dresk_ so that Tvalgard sees it, and to hold the gate until Tvalgard comes. It is cold.
 

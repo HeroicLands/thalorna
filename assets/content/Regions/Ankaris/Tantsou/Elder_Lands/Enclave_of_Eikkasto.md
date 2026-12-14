@@ -58,6 +58,10 @@ The empire files the enclave's Senali by the work they do for it: most are [[lor
 - **The chroniclers' claim.** The empire's chroniclers hold that the Elder age closed with the Mandate of Heaven. The sages of Eikkasto refuse to argue it, and the Tanchei who share their caste take care not to raise it in their hearing.
 - **The watch on the edge.** The [[lore-wanduo|Wandwo]] watch the forest, as they watch every enclave, for Senalian magic leaving it.
 
+:::secret
+Eikkasto wants the close of the Elder age left to the enclave's own tellings, which Almaritti Unturonto keeps, and not argued at court. The chroniclers hold that it closed with the Mandate of Heaven, and a sage who advises a hall answers to the hearths of the wood for what is said there.
+:::
+
 ## Defense {#arms}
 
 Walls and armies do not protect the enclave. The land does: a path into the yews without the Senali's welcome leads out again where it went in. The enclave fights for the empire on its own ground, and in a great war the throne may call on it.

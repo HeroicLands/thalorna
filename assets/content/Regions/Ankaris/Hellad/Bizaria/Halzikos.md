@@ -40,6 +40,11 @@ Khazrin steppe bands and Black Flame warbands raid the herders' camps on the pla
 
 The caravanserai by the cistern is the only large lodging. The salt-masters rent rooms above the pans, where the smell of brine is strong and the price is low.
 
+## Hooks {#hooks}
+
+- **Inspectors from across the border.** The [[being-krvshnwtrwrdn|Karvashion Water-Warden]] wants witnesses to what the Amradi officers from [[place-dorvakhend|Dorvakhend]] do to the loads they inspect, because his complaints to Karvashion go unanswered.
+- **Cistern or pans.** The salt-masters want the pans guarded through the raiding season, and the warden will not take a man of the garrison off the cistern to do it.
+
 ## See Also {#see-also}
 
 [[affiliation-karvashion|Karvashion]]

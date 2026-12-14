@@ -14,7 +14,7 @@ data:
   government: triyangasampradeya
 ---
 
-Four priests stay on the shelf through the closed months so that someone is there to see the sun clear the peak on the morning the year turns. **The Surta temple** stands on the rock shelf beside the outflow at [[place-chandrprbh|Chandraprabhava]], where [[place-chandrmahi|the Chandramahi]] comes out of the ice under [[place-suryashkhr|Suryashikhar]]. It is small, and everything about it is built for two purposes: to survive a winter at that altitude, and to see the sun come over the peak.
+Four priests stay on the shelf through the closed months so that someone is there to see the sun clear the peak on the morning the year turns. [The Surta temple]{.name ref=place-surtatempl} stands on the rock shelf beside the outflow at [[place-chandrprbh|Chandraprabhava]], where [[place-chandrmahi|the Chandramahi]] comes out of the ice under [[place-suryashkhr|Suryashikhar]]. It is small, and everything about it is built for two purposes: to survive a winter at that altitude, and to see the sun come over the peak.
 
 The building is a single stone cell with a walled forecourt and a sighting terrace above it, cut back into the slope so that the forecourt's eastern parapet carries the marks a sighting is read against. Twelve priests of the [[affiliation-triyangasampradeya|Triyanga-sampradeya]] keep it, four of them through the closed months, in quarters dug into the hill behind.
 

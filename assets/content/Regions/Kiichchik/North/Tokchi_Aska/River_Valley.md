@@ -14,12 +14,12 @@ data:
   packFolder: tokchiaska
   government: tokchiaska
 
-# terran_analog: the central Mississippi valley from the mouth of the Ohio to the Missouri, the American Bottom around Cahokia above all, with its bluffs, oxbow lakes and levee ridges
+# terran_analog: "motifs: a wide floodplain of a great river below the meeting of two others, with bluffs, oxbow lakes and levee ridges, farmed in maize by mound towns"
 ---
 
 ## Overview {#overview}
 
-The River Valley (_hokpa sompiliha_) is the heartland of [[affiliation-tokchiaska|Tokchi Aska]], the One Fire: the floodplain of the great river and the bluffs that wall it, within the [[place-tokchiaskargn|Tokchi Aska Region]]. About 900,000 people live in it, more than in the rest of the nation together, in mound towns of one to fifteen thousand and in the hamlets that carry earth to them. Every Great Sun has ruled from it, and every Scattering has begun where its towns stopped sending maize.
+The River Valley (_hokpa sompiliha_) is the heartland of [[affiliation-tokchiaska|Tokchi Aska]], the One Fire: the floodplain of the great river and the bluffs that wall it, within the [[place-tokchiaskargn|Tokchi Aska Region]]. About 900,000 people live in it, more than in the rest of the nation together, in mound towns of one to fifteen thousand and in the hamlets that carry earth to them. Every Fire Holder has ruled from it, and every Scattering has begun where its towns stopped sending maize.
 
 A canoe on the river in summer is never out of sight of smoke. The towns stand on the old levee ridges a little above the floodplain, each round a plaza and its mounds, and between them the bottomland is a single field of maize, beans and squash broken by oxbow lakes, cane brakes and stands of cottonwood. A traveler coming downriver counts the towns by their great mounds, which rise above the tree line before the palisades come into view.
 
@@ -37,11 +37,11 @@ Across the river the bluffs give way to rolling prairie and open oak woods, and 
 
 ## What Moves on the River
 
-The river is the valley's road, and almost nothing moves overland that can go by water. In summer the dugouts carry maize up and down it to Hayo Pokta as tribute and back again as gifts, and the Great Sun's granary on the plaza takes in more than any town could eat. Copper comes down from the north through Hokpa Hosa, shell comes up from the [[place-koyalorgn|Shell Coast]], and robes and hides cross the river from the west. At the New Fire the traffic reverses for four days: runners carry coals from the great mound to every town, and canoes wait at the landings to take them on.
+The river is the valley's road, and almost nothing moves overland that can go by water. In summer the dugouts carry maize up and down it to Hayo Pokta as tribute and back again as gifts, and the Fire Holder's granary on the plaza takes in more than any town could eat. Copper comes down from the north through Hokpa Hosa, shell comes up from the [[place-koyalorgn|Shell Coast]], and robes and hides cross the river from the west. When the spring flood falls, the traffic turns toward the great mound: every town's canoes go up or down the river loaded with baskets of flood silt, wait at Hayo Pokta's landing while their carriers pass it up the ramp, and come home with a coal in the last empty basket.
 
 ## Floods
 
-The spring flood is the valley's gift and its fear. A town is sited where the old people say the water has never reached, and in a high year the mounds are the last dry ground, with families camped on their flanks among the graves. The year of a great flood is the year a town learns whether its Mound Chief kept the granary full. The Keepers read a high flood as a sign that the fire was badly kept, and the commoners notice that a flood fills the Keepers' storehouses with offerings.
+The spring flood is the valley's gift and its fear. A town is sited where the old people say the water has never reached, and in a high year the mounds are the last dry ground, with families camped on their flanks among the graves. The year of a great flood is the year a town learns whether its Mound Chief kept the granary full. The Keepers read a high flood as a sign that the fire was badly kept, and a flood fills the Keepers' storehouses with offerings.
 
 ## Current Situation {#present}
 
@@ -56,7 +56,7 @@ The western towns on the river's far bank build double palisades, keep their gra
 : the whole land of the One Fire
 
 [[place-hayopokta|Hayo Pokta]]
-: the Sun Mound, seat of the Great Sun
+: the Sun Mound, seat of the Fire Holder
 
 [[place-hokpahosa|Hokpa Hosa]]
 : Two Rivers, the northern gate of the valley

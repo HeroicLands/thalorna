@@ -54,7 +54,7 @@ She learned the robe from her father's sister and has painted forty winters on i
 
 ### Personality
 
-She is dry, sharp and patient, and she enjoys correcting a man's account of his own coups from the robe.
+She is dry, sharp and patient, and she enjoys correcting a man's account of his own deeds from the robe.
 
 ### Motivation
 
@@ -73,7 +73,7 @@ She will not paint a winter until it is over, and the bands that want a promise 
 ### Companions
 
 - [[being-mahintayu|Mahintayu]]: the band's bundle keeper.
-- [[being-kuntonsawi|Kuntonsawi]]: the young contrary of the band, whose backward speech she paints with care.
+- [[being-kuntonsawi|Kuntonsawi]]: the young man of the band whom the cliff gave back, whose fall she painted beside the spoiled meat.
 
 ### Patrons
 
@@ -90,4 +90,4 @@ None.
 ## Plot Hooks
 
 1. **The old robe.** The Cairn band's previous robe, with the first winters on it, was traded to the [[affiliation-teyumi|Turquoise People]] in a starving year, and Kohantiyu wants it bought back.
-2. **A winter in dispute.** Two bands claim the same coup from the same winter, and Kohantiyu asks a party to find a third robe that painted it.
+2. **A winter in dispute.** Two bands claim the same deed from the same winter, and Kohantiyu asks a party to find a third robe that painted it.

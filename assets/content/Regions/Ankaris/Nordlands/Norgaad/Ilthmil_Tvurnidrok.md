@@ -39,7 +39,7 @@ Ilthmil Tvurnidrok is king of the [[affiliation-kingdmnrgd|Kingdom of Norgaad]],
 
 ## Background
 
-Ilthmil was the younger of two brothers. The elder, Ilthorv, rode toward the [[place-shtrdpks|Shattered Peaks]] and did not come back, and the ting at Asgarthul acclaimed Ilthmil in his place. He has held the crown since and has sons of his own, and Ilthorv's line keeps its claim that the assembly chose wrongly. He brokers between Nordheim and Malagna when they quarrel, and he asks every year for the two more seats on [[place-domsey|Domsei]] that the old peace denied his kingdom.
+Ilthmil was the younger of two brothers, and in 604 the ting at Asgarthul acclaimed him over the elder, Ilthorv. Four years later Ilthorv rode toward the [[place-shtrdpks|Shattered Peaks]] and did not come back. Ilthmil has held the crown since 604 and has sons of his own, and Ilthorv's line keeps its claim that the assembly chose wrongly. He brokers between Nordheim and Malagna when they quarrel, and he asks every year for the two more seats on [[place-domsey|Domsei]] that the old peace denied his kingdom.
 
 ## Psyche
 

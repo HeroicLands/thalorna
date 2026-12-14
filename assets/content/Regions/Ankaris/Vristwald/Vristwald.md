@@ -106,7 +106,7 @@ under no obligation whatever to be brought.
 
 ## Villages, and Nothing Larger
 
-There are **no cities in Vristwald and no towns**. There never have been. At roughly 350 people per village, the region's half million people imply about **1,400 villages**; the villages with their own notes and the sixty in the roster below are examples, not a complete census.
+There are **no cities in Vristwald and no towns**. There never have been. At roughly 350 people per village, the region's half million people imply about **1,400 villages**; the villages with pages of their own and the sixty in the roster below are examples, not a complete census.
 
 What there is, is villages—thousands of them, scattered through forest clearings and strung along the
 riverbanks, ordinarily holding about 200 to 500 people behind a palisade. Below 200 a village cannot send
@@ -130,7 +130,7 @@ They simply never built anything worth capturing.
 
 ## Village Roster
 
-The named village notes are a small sample. This roster gives sixty usable villages without claiming that any one of them commands its neighbors. Their populations remain within the ordinary 200–500 band. Each totem names the village's single spirit bond; the leading seat identifies whose judgment usually prevails, while the other two seats remain in place.
+The villages with pages of their own are a small sample. This roster gives sixty usable villages without claiming that any one of them commands its neighbors. Their populations remain within the ordinary 200–500 band. Each totem names the village's single spirit bond; the leading seat identifies whose judgment usually prevails, while the other two seats remain in place.
 
 | Village                        | Reach                          | People | Totem                          | Leading seat | Character                                              |
 | ------------------------------ | ------------------------------ | -----: | ------------------------------ | ------------ | ------------------------------------------------------ |

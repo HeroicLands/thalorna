@@ -11,7 +11,7 @@ data:
     - id: twelfth
       when: ~600
       kind: battle
-      depth: region
+      depth: world
       sources:
         - affiliation-vylarinmpr
         - affiliation-vylrnmltry

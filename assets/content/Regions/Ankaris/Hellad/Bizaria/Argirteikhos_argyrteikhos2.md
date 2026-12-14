@@ -35,7 +35,15 @@ The five cities walled the foothill springs against a steppe host in 158 BF ([[l
 
 ## Current Situation {#present}
 
-The citadel's silver pays the League's way-forts through the common treasury, and the governor sits on the council that spends it.
+The citadel's silver pays the League's way-forts through the common treasury, and the governor sits on the council that spends it. The miners of the peaks have broken into a working closed since the siege, and [[being-soladeargira|Solade Argirakit]], the First of the Council, wants to know what is in it before the governor, [[being-borazurdalve|Borazur Dalveshzát]], sends his soldiers down. A merchant of the coast complains that coin struck in the town weighs light, and the council wants the complaint answered before it reaches the League council.
+
+At the Starlight Crown, the pass inn where caravan masters, garrison officers and monks of the Eastern Rite share the common room, a creditor has produced papers for a loan of thirty years ago that its proprietor, [[being-ftnshdkt|Stemios Hodikot]], believed long settled. With the interest the sum would ruin the inn, and the creditor says openly that he wants the Starlight Crown, not the coin.
+
+## Hooks {#hooks}
+
+- **The reopened working.** [[being-soladeargira|Solade Argirakit]] wants a party down the old working ahead of the governor's soldiers, and an account of what lies in it brought to her first. What the working holds is the Game Master's to decide.
+- **Clipped silver.** Solade wants the light coin traced back to the hand that clipped it before the coast merchant's complaint is read at the League council.
+- **A debt thirty years deferred.** [[being-ftnshdkt|Stemios Hodikot]] wants the creditor's claim answered and the creditor's purpose learned before the Starlight Crown changes hands.
 
 ## See Also {#see-also}
 

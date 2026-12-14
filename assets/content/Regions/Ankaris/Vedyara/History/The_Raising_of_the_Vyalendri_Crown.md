@@ -33,7 +33,7 @@ data:
         - the names of the nine kings between the first and the last, which nobody outside the cloth-court remembers
 ---
 
-A Vyalendri Loom-Master tells an apprentice that the pattern-book rule is older than the [Loom-Council]{.name data-type="affiliation/governmental"}. It is older than the kings too, and the city's own account of **the Raising of the Vyalendri Crown** says so: the weavers were drawing patterns for one hall only before any landholder thought of crowning himself among them.
+A Vyalendri Loom-Master tells an apprentice that the pattern-book rule is older than the [Loom-Council]{.name data-type="affiliation/governmental"}. It is older than the kings too, and the city's own account of [the Raising of the Vyalendri Crown]{.name ref=lore-vylndrcrwn} says so: the weavers were drawing patterns for one hall only before any landholder thought of crowning himself among them.
 
 ## The First King
 
@@ -44,6 +44,13 @@ His line built what the Council still uses. They laid out the palace quarter at 
 ## Eleven Reigns
 
 The crown lasted eleven reigns. Nilapati is remembered by name; nine kings after him are remembered by nobody outside the cloth-court. The eleventh and last laid out the pleasure-house that is now [[place-sandyagrha|Sandyagriha]], and about 70 AF his line ended and the Loom-Council sat down in his hall ([[lore-vylndrkngs|the End of the Vyalendri Kingship]]). How the line ended stays unresolved.
+
+| Monarch                    | Reign                                           | Source                                                 | Standing                                      |
+| -------------------------- | ----------------------------------------------- | ------------------------------------------------------ | --------------------------------------------- |
+| **Nilapati**, first king   | crowned about 125 BF; end of reign not recorded | this note                                              | single-source: the cloth-court's account      |
+| the nine kings after him   | not recorded                                    | this note                                              | remembered by nobody outside the cloth-court  |
+| the eleventh and last king | not recorded; his line ended about 70 AF        | [[lore-vylndrkngs\|The End of the Vyalendri Kingship]] | tradition, which no record fixes more closely |
+| no monarch since           | the Loom-Council sits in the kings' hall        | [[lore-vylndrkngs\|The End of the Vyalendri Kingship]] | Vyalendra keeps no king                       |
 
 ## What It Left {#what-it-left}
 

@@ -8,7 +8,7 @@ tags: [history, vedyara]
 data: {packFolder: vedyara, culture: vedyariclt}
 ---
 
-**The Compact Peace** is two centuries in which no Vedyari polity destroyed another, and they were not quiet centuries. [[lore-thirdcmpct|The Third Compact]] made unification unnecessary: the seats built roads, caravanserai and watch posts in common, and [[affiliation-mrchntclctvvdyr|the Merchant Collective]] learned to be the thing that crossed every border. Wars went on. They stopped ending kingdoms.
+[The Compact Peace]{.name ref=lore-compactpeace} is two centuries in which no Vedyari polity destroyed another, and they were not quiet centuries. [[lore-thirdcmpct|The Third Compact]] made unification unnecessary: the seats built roads, caravanserai and watch posts in common, and [[affiliation-mrchntclctvvdyr|the Merchant Collective]] learned to be the thing that crossed every border. Wars went on. They stopped ending kingdoms.
 
 ## What Happened
 
@@ -24,7 +24,7 @@ Gomarga
 : [Vishanpal]{.name data-type="being/npc"}, who did not ride.
 
 Bharyastan
-: the council passed over an heir who had not ridden to [[place-sharamukha|Sharamukha]], one of the kingdom's two acclamations in four centuries.
+: the council passed over an heir who had not ridden to [[place-sharamukha|Sharamukha]], the one acclamation the kingdom's accounts describe.
 
 [[affiliation-shikhalaya|Shikhalaya]]
 : the [Martial Council]{.name data-type="affiliation/governmental"} acclaimed a cousin over the heir about 370.

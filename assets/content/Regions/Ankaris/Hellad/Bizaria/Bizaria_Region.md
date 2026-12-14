@@ -109,7 +109,12 @@ Across the sea beyond the Taruzelian islands lie the coasts of [[place-xerathia|
 
 Bizaria is a province of the [[affiliation-vylarinmpr|empire]] in law and a League of five city-states in fact: imperial officers hold the passes, the tariffs and the muster, and the city-states keep their own councils beside the League council that sets the common tolls. Of its 1,200,000 people, [[affiliation-khryshteikhos|Krusteikhos]] and [[affiliation-nesthiros|Nesthiros]] govern about 300,000 each, and eight towns and villages with councils of their own answer to the League directly and hold about 27,000 between them.
 
-The eastern hinterland is the region's open danger, and [[affiliation-blackflame|the Black Flame]] is strong in its towns.
+The eastern hinterland is the region's open danger, and [[affiliation-blackflame|the Black Flame]] is strong in its towns. A dovaq of the northern steppe is gathering tribes, and the officers of the [[place-eastrnmrch|Eastern March]] are counting the steppe camps that winter in the foothills under the League's truce. A legate of the Empire is rumored to be on his way, and the merchants who chafe at the imperial hold want to know who he is before he arrives.
+
+## Hooks {#hooks}
+
+- **The legate's road.** [[being-kutmarzankri|Kutmarzan Krisakit]], Chair of the League Council, pays for word of which road the legate takes and which councilor he writes to first.
+- **The count of the camps.** [[being-bujalqiimod|Bujalqiimod Bujalur]], dovaq of the Bujalur, wants a witness the League trusts while his winter camps are counted in the Eastern March.
 
 ## See Also {#see-also}
 

@@ -8,7 +8,7 @@ tags: [river, trading, inland]
 data: {lore: [], parents: [vedyarargn], population: {actual: null}, packFolder: vedyara}
 ---
 
-The **Chandramahi** rises at [[place-chandrprbh|Chandraprabhava]], under [[place-suryashkhr|Suryashikhar]], and runs some twelve hundred miles south and west to a delta on the southern sea. It is the shortest of the four great rivers and the richest. The country it crosses is the gem country, and the city at its mouth has spent four centuries making sure nothing else is.
+The [Chandramahi]{.name ref=place-chandrmahi lang="vedy"} rises at [[place-chandrprbh|Chandraprabhava]], under [[place-suryashkhr|Suryashikhar]], and runs some twelve hundred miles south and west to a delta on the southern sea. It is the shortest of the four great rivers and the richest. The country it crosses is the gem country, and the city at its mouth has spent four centuries making sure nothing else is.
 
 Boats work the river from the delta up to the last of the terraces below the highland kingdom. Above that it is a mountain water and carries nothing but log-rafts.
 

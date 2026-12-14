@@ -836,7 +836,7 @@ The Velanthian Language is the tongue of [[place-velanthrgn|Velanthia Region]], 
 
 Velanthian is the speech of the river country, spoken from the forest margin in the west to the edge of the steppe in the east. It is unrelated to the [[skill-nordmalng|Nordmal Language]], to the [[skill-vylarilng|Vilari Language]] and to the tongues of Aureldia, and its monks write it in a variety of the [[skill-helnkscrpt|Helónika Script]]. The river-courts speak it with ceremony: a prince is addressed by his river, and a petition keeps a fixed order of salutations. The villages speak it plainly and fast. The grain-belt towns speak it beside Helonik, Bizarian and Vilari, which their merchants use at the ledger, and the eastern reach speaks it with words of the [[skill-sowideslng|Sovidur Language]] in it.
 
-The people who speak it are the [[lore-velanthclt|Velanthians]]. The culture note tells how they live; this page gives the sounds of the tongue, its words and the lists its names are drawn from.
+The people who speak it are the [[lore-velanthclt|Velanthians]]. How they live belongs to their culture; this page gives the sounds of the tongue, its words and the lists its names are drawn from.
 
 ## How Velanthian sounds
 

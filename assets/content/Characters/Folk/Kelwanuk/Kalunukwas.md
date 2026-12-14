@@ -96,7 +96,7 @@ The Eagle House's walkouts
 
 ### Companions
 
-- [[being-gunistalwa|Gunistalwa]]: The Keeper of the Masks gave a slave boy a dance place and a winter name, and she counts each freed slave a gift given. The Eagle House has refused both and walked out.
+- [[being-gunistalwa|Gunistalwa]]: The Keeper who calls the count at the debt nights of Malkisis recited a debt the Eagle House owes a slave boy, and she counts each freed slave a gift given. The Eagle House has refused both.
 - [[being-tsamalkalu|Tsamalkalu]]: The Keeper of the Count of the Bear House is her peer, and the Bear House has asked Kalunukwas whether she would count the Northern Strand as its gift. She will count what is given at the feast and nothing about where it came from.
 
 ### Patrons
@@ -117,7 +117,7 @@ The Eagle House's walkouts
 2. **A feast the count cannot pay.** A chief wants to give a feast to shame a rival, and his Keeper is too young to stop him. He asks Kalunukwas for her count of the rival's debts, and the party carries the request.
 3. **Counting the Strand.** The Bear House sends to ask Kalunukwas again whether she will count the Northern Strand as its gift, and the party is at her fire when the herald comes.
 4. **Tsamalkalu's question.** Tsamalkalu asks the party to put one question to Kalunukwas, how she stopped Kwemulkita's feast when the count could not pay it, and to bring her the answer.
-5. **A boy's winter name.** A party carries between the dance house and the count the question whether the boy's winter name can be counted as a gift given, and Kalunukwas and Gunistalwa each answer it.
+5. **A debt owed to a slave.** A party carries between the two Keepers the question whether a debt owed to a slave passes to him if he is freed, and Kalunukwas and Gunistalwa each answer it.
 
 :::secret {title="Why the fifth Kwemulkita frees slaves"}
 

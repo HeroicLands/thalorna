@@ -14,7 +14,7 @@ data:
   packFolder: tenlaya
   government: tenlaya
 
-# terran_analog: the Columbia Plateau and the northern Great Basin, with the camas prairies of Idaho and Oregon, the Snake and Columbia gorges, and Celilo Falls for the salmon falls; the western bands draw on the Plateau peoples in their way of life only
+# terran_analog: "dry plateaus of sage and bunchgrass between two mountain ranges, cut by deep river gorges, with wet meadows of edible blue-flowered bulbs, a great salmon falls and salt-lake basins to the south"
 ---
 
 ## Overview {#overview}

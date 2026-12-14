@@ -8,7 +8,7 @@ tags: [history, vedyara]
 data: {packFolder: vedyara, culture: vedyariclt}
 ---
 
-If **the Age of Copyists** has a sound, it is a stylus on a palm leaf. For three centuries after [[lore-fortydays|the Forty Days]], [[place-vedyarargn|Vedyara]] wrote things down: [[place-rajavalilib|the Rajavali Library]] kept the dissolved kingdom's record whole, the copying country of [[place-sarvedarivr|the Sarveda]] began, endowments were written and land-tenure was recorded, and the jurists began to write their commentaries. [[place-madustan|Madustan]] emptied in the same centuries without any event to explain it, and the scholars who name the age do not try.
+If [the Age of Copyists]{.name ref=lore-agecopyists} has a sound, it is a stylus on a palm leaf. For three centuries after [[lore-fortydays|the Forty Days]], [[place-vedyarargn|Vedyara]] wrote things down: [[place-rajavalilib|the Rajavali Library]] kept the dissolved kingdom's record whole, the copying country of [[place-sarvedarivr|the Sarveda]] began, endowments were written and land-tenure was recorded, and the jurists began to write their commentaries. [[place-madustan|Madustan]] emptied in the same centuries without any event to explain it, and the scholars who name the age do not try.
 
 ## What Happened
 
@@ -22,7 +22,7 @@ About 20 BF the clans of the northern highlands chartered a king to hold the roa
 : [Nilapati]{.name data-type="being/npc"}, crowned about 125 BF, then nine kings nobody outside the cloth-court remembers, then the eleventh and last, unnamed in every account.
 
 Bharyastan
-: [Dursabira]{.name data-type="being/npc"}, who swore the gold treaty about 80 BF; his line has held the kingdom by inheritance since, broken twice by acclamation.
+: [Dursabira]{.name data-type="being/npc"}, who swore the gold treaty about 80 BF; his line has held the kingdom by inheritance since, apart from the one acclamation after the Highland War.
 
 [[affiliation-shikhalaya|Shikhalaya]]
 : [Himabira]{.name data-type="being/npc"}, chartered about 20 BF.

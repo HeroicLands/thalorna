@@ -47,7 +47,12 @@ The March is a passage and a pasture. Its own produce is barley, cattle, timber 
 
 ## Current Situation {#present}
 
-The wagon trains come south along the grain road from late summer until snow closes the pass, and every wagon that crosses the frontier pays the imperial tariff and the League's toll. The lord of the March is expected to know the state of the Velanthian harvest before the council does, and the League pays and staffs the detachment at the customs posts and the pass-forts while imperial officers hold the passes and set the tariff.
+The wagon trains come south along the grain road from late summer until snow closes the pass, and every wagon that crosses the frontier pays the imperial tariff and the League's toll. The lord of the March is expected to know the state of the Velanthian harvest before the council does, and the League pays and staffs the detachment at the customs posts and the pass-forts while imperial officers hold the passes and set the tariff. The rain came late to Velanthia's eastern fields this year ([[place-velgrainroad|The Grain Road]]), and the riders of the [[affiliation-hstsvrt|Sevret Host]], who escort the road on the far side, take their own toll at the upper pass when their pay is late. The officers of the March's customs post wait on the far slope to see what the riders leave on the wagons before they name their own figure. A grain train is late at the last way-fort of the March, and in Krusteikhos [[being-ralenianomis|Ralenia Nomismakit]], the First of the Council, wants to know why before the League council meets.
+
+## Hooks {#hooks}
+
+- **What the riders leave.** A wagon master needs a go-between to settle what the [[being-cstmsffcrnrthrnmrch|Customs Officer of the Northern March]] and the Sevret riders each take from his wagons.
+- **The last way-fort.** [[being-ralenianomis|Ralenia Nomismakit]] wants a party to ride up the grain road and bring back the wagonmaster's account of the late train, and the March lord's, before the council meets.
 
 ## See Also {#see-also}
 

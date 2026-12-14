@@ -104,7 +104,7 @@ sohl: {system: {commonSkills: [vedyarlng]}}
 
 ## Overview
 
-**Bhumipal** ("earth-protector") is a kingdom that exists for one road. It holds the [[place-vedyarargn|Vedyara Region]]'s northwestern march: the dry foothills where the [[place-graznmntns|Grazian]] wall comes apart into [[place-wstrndscnt|the Western Descent]], the road that goes round the range's end into [[place-dunharargn|Dunhara]], and the arid shore of the [[place-sandvsmdr|Sandva-samedra]] south of them. The name is the ruling clan's before it is the kingdom's. Two million people live in it, nearly all of them within a day's walk of water. The Maharava keeps his court at [[place-sandyapur|Sandyapur]] on the coast, and the kingdom holds the land of [[place-bhumipalland|Bhumipal]]. The clan held the salt coast before the march was a kingdom of theirs; the kingdom before it was [Marupal]{.name data-type="affiliation/polity"}, which died with its last king under the steppe host in 235 ([[lore-marupalfl|the Fall of Marupal]]), and the clan took the empty march about 245 ([[lore-bhmplraise|the Raising of Bhumipal]]).
+[Bhumipal]{.name ref=affiliation-bhumipal lang="vedy"} ("earth-protector") is a kingdom that exists for one road. It holds the [[place-vedyarargn|Vedyara Region]]'s northwestern march: the dry foothills where the [[place-graznmntns|Grazian]] wall comes apart into [[place-wstrndscnt|the Western Descent]], the road that goes round the range's end into [[place-dunharargn|Dunhara]], and the arid shore of the [[place-sandvsmdr|Sandva-samedra]] south of them. The name is the ruling clan's before it is the kingdom's. Two million people live in it, nearly all of them within a day's walk of water. The Maharava keeps his court at [[place-sandyapur|Sandyapur]] on the coast, and the kingdom holds the land of [[place-bhumipalland|Bhumipal]]. The clan held the salt coast before the march was a kingdom of theirs; the kingdom before it was [Marupal]{.name data-type="affiliation/polity"}, which died with its last king under the steppe host in 235 ([[lore-marupalfl|the Fall of Marupal]]), and the clan took the empty march about 245 ([[lore-bhmplraise|the Raising of Bhumipal]]).
 
 [[place-marchroad|The march road]] is the one frontier of the subcontinent a loaded camel crosses without climbing, and the one by which a steppe host has come down into Vedyara. The court, the companies, the customs and the treaty all stand on that.
 
@@ -162,6 +162,16 @@ The Bhumipal were Samontas of the salt coast, a family with a fort, salt pans an
 About 245 it rode up the road and held the empty march ([[lore-bhmplraise|the Raising of Bhumipal]]). The first Maharava, [Kavrabira]{.name data-type="being/npc"}, seated his court at Sandyapur, swore the first treaty with Amradad, hired the first companies by the season and began the forts of [[place-marchroad|the march road]], one at each stage of water. Ludrapur, Marupal's burned capital, was never reoccupied as a court. The men who built the forts became the Martial Council that confirmed him, and it has confirmed every Maharava since.
 
 The Third Compact was sworn at the Mahva-Melka of 240 ([[lore-thirdcmpct|the Third Compact]]), five years before the raising, and the kingdom holds no seat in the Assembly of the Compact that grew from it. Its history after the raising is the history of the road: the forts kept, the treaty renewed each generation, the companies paid or not paid.
+
+### Reigns
+
+The notes name one Maharava of Bhumipal. Every later reign, and the present Maharava's name, is not recorded.
+
+| Monarch                           | Reign                                                           | Source                                       | Standing |
+| --------------------------------- | --------------------------------------------------------------- | -------------------------------------------- | -------- |
+| **Kavrabira**, the first Maharava | about 245 AF, from the raising of the kingdom; end not recorded | [[lore-bhmplraise\|The Raising of Bhumipal]] | attested |
+| the Maharavas after him           | not recorded; the Martial Council has confirmed each            | [[lore-agepatrons\|The Age of Patrons]]      | unnamed  |
+| the present Maharava              | not recorded                                                    | this note                                    | unnamed  |
 
 ## Relations
 

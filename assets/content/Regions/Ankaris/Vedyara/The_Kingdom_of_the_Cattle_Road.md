@@ -100,7 +100,7 @@ sohl: {system: {commonSkills: [vedyarlng]}}
 # terran_analog: "Transhumant pastoral kingship of the semi-arid Indian interior—a crown whose revenue is watering dues and droveway tolls rather than land tax, and whose court is itinerant for most of the year"
 ---
 
-**Gomarga** is the kingdom of [[place-vandyabhumi|Vandyabhumi]], the arid central plateau of [[place-vedyarargn|Vedyara]]. Its name is the thing it holds: _gho_ (cattle) _margha_ (road), the droveways that cross the plateau between wells, and the crown's claim runs along them and stops at their edges.
+[Gomarga]{.name ref=affiliation-gomarga lang="vedy"} is the kingdom of [[place-vandyabhumi|Vandyabhumi]], the arid central plateau of [[place-vedyarargn|Vedyara]]. Its name is the thing it holds: _gho_ (cattle) _margha_ (road), the droveways that cross the plateau between wells, and the crown's claim runs along them and stops at their edges.
 
 It is a kingdom in form and a water authority in fact, and the people who run it are the keepers of the wells.
 
@@ -138,7 +138,7 @@ The herd lineages are the kingdom's leverage and its risk. A Maharava who loses 
 
 Gomarga sells into the river valleys and the coast and buys grain, cloth and iron back. [[affiliation-mrchntclctvvdyr|The Merchant Collective]] has wanted a factor at the winter wells for a century and has not been given one: the crown's revenue is counted in stock and in watering dues, neither of which a letter of credit values well, and a Collective factor who could lend against a herd would be lending against the kingdom's only security. The Collective's houses buy plateau cattle at the edge of the plateau instead, from brokers who are usually the crown's own envoys.
 
-The [[affiliation-janpdsvdyr|Mahva-Sangra's roll]] carries the few plateau janpodas and not the kingdom, which is ordinary; a rajya is not a janpoda. What is not ordinary is that Gomarga sends nobody to the [Mahva-Melka]{.name data-type="lore/gathering"} at all in most cycles. The assembly meets on [[place-mahanodi|the Mahanodi]] in the season the herds move, and the crown is on its circuit.
+The [[affiliation-janpdsvdyr|Mahva-Sangra's roll]] carries the few plateau janpodas and not the kingdom, which is ordinary; a kingdom is not a janpoda. What is not ordinary is that Gomarga sends nobody to the [Mahva-Melka]{.name data-type="lore/gathering"} at all in most cycles. The assembly meets on [[place-mahanodi|the Mahanodi]] in the season the herds move, and the crown is on its circuit.
 
 ## Commerce and Currency {#commerce}
 
@@ -149,6 +149,16 @@ Gomarga uses [[lore-vdyrnbnkng|the Vedyaran banking system]], administered throu
 The kingdom's law is the law of wells: the crown holds the wells and the droveways, not the grazing, and says so at every accession. Its worst century followed two broken bargains. About 185 its king Vrishasura took three lineages' wells into the crown's own hand to pay for a war on the river; the lineages walked their herds off the circuit, the war was lost, the wells were returned, and the accession oath gained its clause about wells ([[lore-wellbrk1|the First Breaking of the Well Bargain]]). About 190 a coalition under Gomarga came down off the plateau against the river kingdom of Purnatir, and both lines broke among the war-elephants on the slope that became Gajastal ([[lore-fieldelephnt|the Field of Elephants]]).
 
 About 360 a raid out of the river country took a great lineage's wells and the king, Vishanpal, did not ride to them. The great lineages walked their herds off the circuit, and for a century, to about 460, the moving court arrived at wells with nobody at them ([[lore-emptycrct|the Second Breaking and the Empty Circuit]]). The Rojni's standing camp keeps the hostages from that century.
+
+### Reigns
+
+The notes name two kings of Gomarga. Every other reign, and the present Maharava's name, is not recorded.
+
+| Monarch              | Reign                                                    | Source                                                        | Standing                                  |
+| -------------------- | -------------------------------------------------------- | ------------------------------------------------------------- | ----------------------------------------- |
+| **Vrishasura**       | king about 185 AF; the span of his reign is not recorded | [[lore-wellbrk1\|The First Breaking of the Well Bargain]]     | single-source: the standing camp's record |
+| **Vishanpal**        | king about 360 AF; the span of his reign is not recorded | [[lore-emptycrct\|The Second Breaking and the Empty Circuit]] | single-source: the standing camp's record |
+| the present Maharava | not recorded                                             | this note                                                     | unnamed in the notes                      |
 
 ## Outside the Ladder
 

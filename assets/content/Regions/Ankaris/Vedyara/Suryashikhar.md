@@ -13,7 +13,7 @@ data:
   packFolder: vedyara
 ---
 
-**Suryashikhar** ("the sun's summit") is the highest point of [[place-sthrnwall|the Southern Wall]] and, by the reckoning of everyone who has stood under it, of the world. From the terraces below it the summit lights the better part of an hour before the valley does. The temples that can see it set the whole of the Vedyari ritual day from that moment.
+[Suryashikhar]{.name ref=place-suryashkhr lang="vedy"} ("the sun's summit") is the highest point of [[place-sthrnwall|the Southern Wall]] and, by the reckoning of everyone who has stood under it, of the world. From the terraces below it the summit lights the better part of an hour before the valley does. The temples that can see it set the whole of the Vedyari ritual day from that moment.
 
 No one climbs it. There is no prohibition and no legend of a climber punished. Above the last shrine there is nothing but ice, thin air and weather, and the people who know the mountain best are the ones least interested in going up.
 

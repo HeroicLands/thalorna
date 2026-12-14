@@ -8,7 +8,7 @@ tags: [sacred, pilgrimage, inland]
 data: {lore: [], parents: [vedyarargn], population: {actual: null}, packFolder: vedyara}
 ---
 
-The **Bharava-Devastena Hostels** form an endowed network of free hostels for traveling priests and ascetics, kept at twenty-three sites along the major Vedyari pilgrimage routes. It is paid for out of the gold of [[affiliation-suvrgrjnpd|Suvargeri]], and it is the largest single charity in the subcontinent that belongs to no city.
+The [Bharava-Devastena Hostels]{.name ref=place-bhrvdvstna} form an endowed network of free hostels for traveling priests and ascetics, kept at twenty-three sites along the major Vedyari pilgrimage routes. It is paid for out of the gold of [[affiliation-suvrgrjnpd|Suvargeri]], and it is the largest single charity in the subcontinent that belongs to no city.
 
 A renunciant who has given up worldly life still has to eat and sleep on the road. The Vedyari answer is that the devout keep him, and the Devastena is that answer built in stone at fixed intervals.
 

@@ -18,7 +18,7 @@ data:
   notes: "Vyalendra's outport at the mouth of the Nilachari—a mile of bale-yards, a customs shed and a road to the city, where the cloth is sealed, counted and put aboard."
 ---
 
-**Nilatir** (12,000) stands where the [Nilachari]{.name data-type="place/feature"} reaches the eastern sea, three days below the last of [[place-vyalendraland|Vyalendra Land]]'s valleys. It exists to put cloth on ships. Nothing is woven here and nothing is grown here worth the naming. The bolts come down the river road in covered boats, lie in the yards for a season, and leave in a hull.
+[Nilatir]{.name ref=place-nilatir lang="vedy"} (12,000) stands where the [Nilachari]{.name data-type="place/feature"} reaches the eastern sea, three days below the last of [[place-vyalendraland|Vyalendra Land]]'s valleys. It exists to put cloth on ships. Nothing is woven here and nothing is grown here worth the naming. The bolts come down the river road in covered boats, lie in the yards for a season, and leave in a hull.
 
 The town is one street a mile long with the bale-yards on the seaward side of it and the boat-quays on the landward. Behind the street are the lodging houses, the rope-walk, the chandlers and four temples. The [Loom-Council]{.name data-type="affiliation/governmental"} holds the place through the shrenis whose warehouses stand in it, and the master of the yards is a Loom-Master's factor and not a man of the town.
 

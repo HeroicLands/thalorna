@@ -35,16 +35,16 @@ The lake is close enough to the treeline that the barrens' wind reaches it. At f
 
 ## What Is Told {#what-is-told}
 
-Every Spruce band knows the story of the [Loon Lake Killing]{.name data-type="lore/history"}. Four generations ago, in a starving winter, a party of Barren-Ground People came south to the frozen lake, where two Spruce bands were wintering. A lodge-shaker's voices named them _mohkisk_, the starving spirit in human bodies, and the men of both bands killed them on the ice. Since then no lodge-shaker's word can name a person _mohkisk_ on its own, and the whole lake must hear the case in summer. Osipisa tells the story from beginning to end whenever it is asked for, and sometimes when it is not.
+Every Spruce band knows the story of the [Loon Lake Killing]{.name data-type="lore/history"}. Four generations ago, in a starving winter, a party of Barren-Ground People came south to the frozen lake, where two Spruce bands were wintering. A water-reader's reading named them _mohkisk_, gone over to the dead and walking out of the dead's country, and the men of both bands killed them on the ice. Since then no water-reader's word can name a person _mohkisk_ on its own, and the whole lake must hear the case in summer. Osipisa tells the story from beginning to end whenever it is asked for, and sometimes when it is not.
 
 ## Converging Interests {#present}
 
-The strangers are the lake's question this winter. The lodge-shaker of the Loon band, [[being-yahkinisa|Yahkinisa]], wants them given the hot fat in front of the whole lake at the summer gathering, so that everyone can see whether there is ice in them. Osipisa refuses, because giving them the fat names them _mohkisk_ without a hearing. Half the bands that meet at the lake have not forgiven her for feeding them, and some of the young men, [[being-pastokitak|Pastokitak]] among them, want the family sent back onto the barrens before the gathering decides anything. The Apowak's trail-breaker, [[being-ahpikapo|Ahpikapo]], has taken no side, and his band is splitting along the line between the two women. The strangers have been asked nothing.
+The strangers are the lake's question this winter. The water-reader of the Loon band, [[being-yahkinisa|Yahkinisa]], wants the whole lake to hold a serving night for them at the summer gathering, the strangers serving every band from whatever they have kept, so that everyone can see whether they have gone over. Osipisa refuses, because holding a serving night for them names them _mohkisk_ without a hearing. Half the bands that meet at the lake have not forgiven her for feeding them, and some of the young men, [[being-pastokitak|Pastokitak]] among them, want the family sent back onto the barrens before the gathering decides anything. The Apowak's trail-breaker, [[being-ahpikapo|Ahpikapo]], has taken no side, and his band is splitting along the line between the two women. The strangers have been asked nothing.
 
 ## Hooks {#hooks}
 
 - **The hearing.** Osipisa wants witnesses from outside the bands at the summer gathering, people with no ground to lose, to hear the strangers' case before anyone at the lake judges them.
-- **The fat.** Yahkinisa wants the fat given in front of the whole lake and a party to stand witness when it is, so that nobody can say afterward what was or was not seen.
+- **The serving night.** Yahkinisa wants the serving night held in front of the whole lake and a party to stand witness through it, so that nobody can say afterward what was or was not seen.
 - **The way north.** Pastokitak wants companions to take the family back to the edge of the barrens before the ice goes out, and wants it done without a hand raised against them.
 
 ## See Also {#see-also}
@@ -59,7 +59,7 @@ The strangers are the lake's question this winter. The lodge-shaker of the Loon 
 : the Spruce People and the Killing at Loon Lake
 
 [[lore-ostinak|Givers]]
-: the faith: the shaking lodge, the hot fat and the ice in the heart
+: the faith: reading the water, going over and the serving night
 
-[[scenario-fatbeforelake|The Fat Before the Lake]]{.show}
+[[scenario-fatbeforelake|The Serving Night Before the Lake]]{.show}
 : a scenario set here

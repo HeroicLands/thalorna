@@ -17,7 +17,7 @@ data:
   notes: "The upstream village of Rajepur, at the head-gate of the irrigation works and the Mahajaya shrine where the year's water is divided."
 ---
 
-**Khandapur** (940) is the upstream village of the janpoda and stands at the head of the irrigation works. Its [[affiliation-mahajaya|Mahajaya]] shrine is the one every cultivator in [[affiliation-rajeprjnpd|Rajepur]] comes to at planting, when the channels are blessed and the year's water is divided between the villages below.
+[Khandapur]{.name ref=place-khandapur lang="vedy"} (940) is the upstream village of the janpoda and stands at the head of the irrigation works. Its [[affiliation-mahajaya|Mahajaya]] shrine is the one every cultivator in [[affiliation-rajeprjnpd|Rajepur]] comes to at planting, when the channels are blessed and the year's water is divided between the villages below.
 
 The division is made at the shrine and recorded there. Nine tenths of it is the same every year. The tenth that is not is what the sabhra's reckoner and the shrine's priest argue over for three days, with the downstream headmen sitting in and saying a great deal.
 

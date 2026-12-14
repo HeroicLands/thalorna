@@ -109,7 +109,7 @@ sohl: {system: {commonSkills: [vedyarlng]}}
 
 ## Overview
 
-**Shikhalaya** ("the abode of the peaks") holds the door in the northern wall of the [[place-vedyarargn|Vedyara Region]], and what it sells at that door is time. It is the principal kingdom of the northern highlands of Vedyara and commands the great passes that carry the subcontinent's trade over the Grazian wall ([[place-graznmntns|The Grazian Mountains]]). Beyond the throat of the greatest of them the road forks: north to the southern edge-towns of the [[place-khzryndsrtrgn|Khazrin Desert Region]] and **[[lore-celestialroad|The Celestial Road]]** beyond, and northeast by the longer branch to the western frontier of [[place-tantsouregin|Tantsou]]. Its wealth is the wealth of the toll-road and the customs-house, and its politics are the politics of the march. The kingdom holds the land of [[place-shikhalayaland|Shikhalaya]], eight million people, and is seated at [[place-suryagarha|Suryagarha]], the fortress-capital built across the throat of [[place-suryadvar|Suryadvar]].
+[Shikhalaya]{.name ref=affiliation-shikhalaya lang="vedy"} ("the abode of the peaks") holds the door in the northern wall of the [[place-vedyarargn|Vedyara Region]], and what it sells at that door is time. It is the principal kingdom of the northern highlands of Vedyara and commands the great passes that carry the subcontinent's trade over the Grazian wall ([[place-graznmntns|The Grazian Mountains]]). Beyond the throat of the greatest of them the road forks: north to the southern edge-towns of the [[place-khzryndsrtrgn|Khazrin Desert Region]] and **[[lore-celestialroad|The Celestial Road]]** beyond, and northeast by the longer branch to the western frontier of [[place-tantsouregin|Tantsou]]. Its wealth is the wealth of the toll-road and the customs-house, and its politics are the politics of the march. The kingdom holds the land of [[place-shikhalayaland|Shikhalaya]], eight million people, and is seated at [[place-suryagarha|Suryagarha]], the fortress-capital built across the throat of [[place-suryadvar|Suryadvar]].
 
 A clerk at the Suryagarha customs-house, writing out a pass-token for a caravan master new to the road, explains the trade in a sentence. "The token costs you almost nothing. The date I write on it is what you are paying for, and you will pay for it whether or not you put a coin on this counter."
 
@@ -169,6 +169,18 @@ The smithing clans of the Silver Gorges were working the rock before the charter
 About 180 the ushtakas of the great temple-complexes won a voice the charter had not given them, and the Priestly Court got its hall forty paces from the Martial Council's door. In the same years the Council acclaimed a younger brother over the expected heir, the first of the acclamations the kingdom remembers.
 
 About 510 a Maharava died suddenly in the open season, leaving a child son. The Priestly Court put forward a kinsman as regent, the Martial Council refused him and acclaimed the widow Jvalasundi, and she reigned in her own right until her son came of age and for some years after ([[lore-widowaccl|the Widow's Acclamation]]). Three reigns since have kept the present policy on [[place-gudesroad|the Guides' Road]]. The conch-door adventurer of about 240 ([[lore-conchdoor|the Conch-Door Incursion]]) came in over a col the kingdom does not hold.
+
+### Reigns
+
+The notes give no reign spans for the Maharavas of Shikhalaya: every span is not recorded.
+
+| Monarch                                | Reign                                                                                                | Source                                             | Standing                           |
+| -------------------------------------- | ---------------------------------------------------------------------------------------------------- | -------------------------------------------------- | ---------------------------------- |
+| **Himabira**, first king               | chartered about 20 BF; end not recorded                                                              | [[lore-passcharter\|The Charter of the Pass-Road]] | single-source                      |
+| a younger brother of the expected heir | acclaimed about 180 AF; name and reign not recorded                                                  | this note                                          | stated in one note                 |
+| a cousin of the heir                   | acclaimed about 370 AF; name and reign not recorded                                                  | [[lore-compactpeace\|The Compact Peace]]           | stated in one note                 |
+| **Jvalasundi**, the widow              | acclaimed about 510 AF; reigned until her son came of age and for some years after; end not recorded | [[lore-widowaccl\|The Widow's Acclamation]]        | attested                           |
+| the three reigns since                 | not recorded                                                                                         | this note                                          | unnamed; his successor is disputed |
 
 ## Relations
 

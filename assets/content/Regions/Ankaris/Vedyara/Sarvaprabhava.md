@@ -14,7 +14,7 @@ data:
   government: vyalendra
 ---
 
-The last two days of the climb to **Sarvaprabhava** are a stair cut in rock, and there is no way to carry anybody up it. That is why fewer pilgrims see this source than any of the other three.
+The last two days of the climb to [Sarvaprabhava]{.name ref=place-sarvaprbhv lang="vedy"} are a stair cut in rock, and there is no way to carry anybody up it. That is why fewer pilgrims see this source than any of the other three.
 
 Sarvaprabhava is the source of [[place-sarvedarivr|the Sarveda]], in a hanging valley on the face of [[place-sthrnwall|the Southern Wall]] east of [[place-suryadvar|Suryadvar]]. It is the second of the four cosmic sources.
 

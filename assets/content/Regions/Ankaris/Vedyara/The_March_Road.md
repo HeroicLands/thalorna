@@ -13,7 +13,7 @@ data:
   packFolder: vedyara
 ---
 
-**The march road** runs from [[place-sandyapur|Sandyapur]] on the western coast north to [[place-ashvapada|Ashvapada]] under the foothills, west from there to the wells of [[place-marukupa|Marukupa]], and out of [[place-vedyarargn|Vedyara]] across the desert-margin toward the Dunhari oases and the emporia beyond them. It crosses no pass. It goes round the western end of the Grazian wall ([[place-graznmntns|The Grazian Mountains]]) through the broken country of [[place-wstrndscnt|the Western Descent]], and a loaded camel takes it without climbing anything worth the name.
+[The march road]{.name ref=place-marchroad} runs from [[place-sandyapur|Sandyapur]] on the western coast north to [[place-ashvapada|Ashvapada]] under the foothills, west from there to the wells of [[place-marukupa|Marukupa]], and out of [[place-vedyarargn|Vedyara]] across the desert-margin toward the Dunhari oases and the emporia beyond them. It crosses no pass. It goes round the western end of the Grazian wall ([[place-graznmntns|The Grazian Mountains]]) through the broken country of [[place-wstrndscnt|the Western Descent]], and a loaded camel takes it without climbing anything worth the name.
 
 It is the oldest trade route Vedyara has and the one that moves in bulk. The pass trade over the wall moves in bales three or four caravans to a season; this road moves grain and salt by the wagon, and it moves them for eight months of the year.
 

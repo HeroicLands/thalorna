@@ -69,7 +69,7 @@ A party poling up the river finds a landing of split logs below a meadow, a ditc
 ## See Also {#see-also}
 
 [[lore-grukarclt|Grukar]]
-: the culture note, and what each side understands of the line
+: their culture, and what each side understands of the line
 
 [[place-lervobor|Lervobor]]
 : the canoe nests of the slow rivers, among which the hamlet lies

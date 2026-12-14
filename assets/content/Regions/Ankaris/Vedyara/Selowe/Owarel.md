@@ -29,7 +29,7 @@ The houses stand back from the beach among breadfruit and coconut, each line's h
 
 ## The Holding {#the-holding}
 
-The lines hold the island. The [Inamo]{.name data-type="affiliation/lineage"} line holds the stream mouth, the mangroves and the slopes where the great trees grow, and it is the richest line in the islands. The [Kesolu]{.name data-type="affiliation/lineage"} line holds the southern taro pits and the best of the lagoon. Seven other lines hold the rest, and the Inamo and Kesolu between them fish the reef of [Esemo]{.name data-type="place/settlement"}, two days east.
+The lines hold the island. The [Inamo]{.name data-type="affiliation/lineage"} line holds the stream mouth, the mangroves and the slopes where the great trees grow, and it is the richest line in the islands. The [Kesolu]{.name data-type="affiliation/lineage"} line holds the southern taro pits and the best of the lagoon. Seven other lines hold the rest, and the Inamo and Kesolu between them fish the reef of [Esemo]{.name data-type="place/feature" lang="selw"}, two days east.
 
 ## Who Leads It {#who-leads}
 

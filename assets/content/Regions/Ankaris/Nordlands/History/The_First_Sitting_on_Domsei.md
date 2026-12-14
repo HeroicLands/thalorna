@@ -67,7 +67,7 @@ data:
           withholds: how many of the nine jarls were Malagna's
         - by: affiliation-skaldscrcl
           says: >-
-            The Circle keeps both tellings and recites neither as a judgment, because no ting has ever reckoned the dead of 287 and the grave-ale for them has never been drunk.
+            The Circle keeps both tellings and recites neither as a judgment, because no ting has ever reckoned the dead of 207 and the grave-ale for them has never been drunk.
           agrees: partly
       unresolved:
         - who struck first on the strand, which no telling the Circle keeps agrees on

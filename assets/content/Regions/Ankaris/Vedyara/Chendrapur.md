@@ -87,7 +87,7 @@ data:
 sohl: {system: {commonSkills: [vedyarlng]}}
 ---
 
-**Chendrapur**, the "Moon City," cuts the gems of a whole subcontinent and keeps the only standing war-fleet in [[place-vedyarargn|Vedyara]]. Its jewelers' work commands prices across all the known realms; royal courts from the [[affiliation-kngdmprvnz|Kingdom of Provénzia]] to the [[affiliation-tantsouempr|Empire of Tantsou]] commission pieces from its master craftspeople, and its merchant families have gathered wealth over generations. The city-state holds [[place-chendrapurland|Chendrapur Land]], the lower reaches of [[place-chandrmahi|the Chandramahi]] and its delta, and [[place-chendrapur2|Chendrapur]] at the head of the delta is its seat.
+[Chendrapur]{.name ref=affiliation-chendrapur lang="vedy"}, the "Moon City," cuts the gems of a whole subcontinent and keeps the only standing war-fleet in [[place-vedyarargn|Vedyara]]. Its jewelers' work commands prices across all the known realms; royal courts from the [[affiliation-kngdmprvnz|Kingdom of Provénzia]] to the [[affiliation-tantsouempr|Empire of Tantsou]] commission pieces from its master craftspeople, and its merchant families have gathered wealth over generations. The city-state holds [[place-chendrapurland|Chendrapur Land]], the lower reaches of [[place-chandrmahi|the Chandramahi]] and its delta, and [[place-chendrapur2|Chendrapur]] at the head of the delta is its seat.
 
 Its government is a bargain between two parties who cannot do without each other. The crown cannot cut a stone, and the nine great houses that cut them cannot clear a cargo.
 
@@ -140,6 +140,16 @@ The court's present shape dates from about 232, when the temples of Chendrapur r
 About 445 a kingdom up the river took the head-gate village of the Rajepur janpoda for a season. Chendrapur's money and a hired company put it out, and the janpoda signed a formal protection with the city for grain and copyists ([[lore-rjprprotct|Rajepur Under Protection]]). The protection is the model for the arrangements of the age ([[lore-agepatrons|the Age of Patrons]]): Chendrapur holds a weaker polity by protecting it, not by garrisoning it.
 
 Two later refusals are on the record and unexplained. About 520 the temples refused a claimant for the second time, and about 560 the crown refused a House's succession for the second time. The temples' first refusal was the one of 232.
+
+### Reigns
+
+The notes name three people in connection with the crown of Chendrapur. Every other reign is not recorded.
+
+| Monarch                                        | Reign                                                                  | Source                                         | Standing           |
+| ---------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------- | ------------------ |
+| Ratnasura, the dead king's son                 | never crowned: the temples refused him about 232 AF                    | [[lore-moonsettle\|The Moon House Settlement]] | attested; no reign |
+| **Elvunata**, a cousin of the dead king        | crowned about 232 AF on the terms of the Nine Houses; end not recorded | [[lore-moonsettle\|The Moon House Settlement]] | attested           |
+| **Dharanesh Chandravar**, the present Maharava | born 577; the year he took the crown is not recorded                   | [[being-dharanchandr\|Dharanesh Chandravar]]   | living ruler       |
 
 ## Relations
 

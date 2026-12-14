@@ -3,7 +3,7 @@ shortcode: tashusawi
 name: {full: Tashusawi}
 type: being
 subType: npc
-description: The oldest man of the falls band at Falling Water, who owns the platform where the first fish is taken and must decide what the camp does about the captive the Cedar People brought to sell.
+description: The oldest man of the falls band at Falling Water, who owns the oldest platform on the falls and must decide what the camp does about the captive the Cedar People brought to sell.
 tags: [generated]
 data:
   icon: icon-person
@@ -42,7 +42,7 @@ Tashusawi is a 72-year-old man who stands 5'9" tall with a heavy build. He has t
 
 # Dossier {#dossier}
 
-Tashusawi, Wind Runs, is the head of the western bands at [[place-hiyespito|Falling Water]], the salmon falls of the [[place-potontayuntorgn|Root Fields]] where the bands of the [[affiliation-tenlaya|Grass People]] take fish from platforms over the water. He is the oldest man of the falls band and owns the platform where the first fish is taken. He settles quarrels over platforms and keeps the peace of the trading, and his word holds because his band owns the best rocks on the river.
+Tashusawi, Wind Runs, is the head of the western bands at [[place-hiyespito|Falling Water]], the salmon falls of the [[place-potontayuntorgn|Root Fields]] where the bands of the [[affiliation-tenlaya|Grass People]] take fish from platforms over the water. He is the oldest man of the falls band and owns the oldest platform on the falls, the first that the camp lashes each summer. He settles quarrels over platforms and keeps the peace of the trading, and his word holds because his band owns the best rocks on the river.
 
 The falls are the great market of the west, and every summer the [[affiliation-kelwanuk|Cedar People]]'s traders come over the coast range with shell, dried sea fish, horn spoons and cedar boxes. This summer they brought a captive to sell: [[being-sitiqkal|Sitiqkal]], a girl of about twelve from the [[affiliation-shuqash|Shell-Bead People]] of the southern coast, kept as a slave in a Cedar house, with a price of twenty robes on her. The Grass People take captives in war and adopt them as kin, but they do not buy and sell people. The camp is divided. Some families want to buy her and adopt her, because a child bought out of a Cedar house is a child saved. Others say that a band that pays for a person teaches the Cedar People that the plains will pay. The carriers' leader, [[being-melumniksala|Melumniksala]], has said she will not take the girl back over the pass.
 
@@ -50,7 +50,7 @@ Tashusawi is seventy-two, white-haired and slow, and he has not decided. The tra
 
 ## Background
 
-He was born at Falling Water in the falls band and learned to take salmon from the platform where the first fish of the year is caught, which came to him from his father. He settled quarrels over platforms for the band's elders until he became the oldest man of the band, and he now keeps the peace of the trading.
+He was born at Falling Water in the falls band and learned to take salmon from the oldest platform on the falls, which came to him from his father. He settled quarrels over platforms for the band's elders until he became the oldest man of the band, and he now keeps the peace of the trading.
 
 ## Psyche
 
@@ -64,7 +64,7 @@ He wants an answer about the girl that the whole camp at the falls can live with
 
 ### Strengths
 
-He owns the platform where the first fish is taken, and his word holds because his band owns the best rocks on the river.
+He owns the oldest platform on the falls, and his word holds because his band owns the best rocks on the river.
 
 ### Weaknesses
 
@@ -93,4 +93,4 @@ None is named; the Cedar traders are partners and the quarrel is in his own camp
 1. **A bought child.** A party at the falls is asked what its own people do with a bought child, and its answer is weighed. The girl was taken in the oak valleys, where the Bear House raids in Gwemlasis hulls, and Melumniksala will not carry her back over the pass.
 2. **The traders packing.** The Cedar People's traders are packing to go back before the snow, and Tashusawi asks the party to keep them at the falls until the camp has decided about the girl.
 3. **The girl's own word.** A party that learns what Sitiqkal herself wants and brings it to Tashusawi changes what the camp can live with. He has to decide whether to say before the families that the answer came from her.
-4. **The first fish.** Tashusawi owns the platform where the first fish is taken, and a band disputes another's platform. He asks the party to stand by while he settles it.
+4. **The lashing.** The camp is lashing the platforms, and a band disputes another's platform before the last is lashed. He asks the party to stand by while he settles it.

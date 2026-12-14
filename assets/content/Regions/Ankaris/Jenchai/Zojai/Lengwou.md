@@ -3,7 +3,7 @@ shortcode: lengwou
 name: {full: Lengwou, en: [The Dawn Court]}
 type: place
 subType: settlement
-description: "Lengwou, the Emperor's capital on the lowest slope of Zojai—a town of 9,000 below the palace of a nineteen-year-old Emperor, with a Retired Emperor and a treasury that is owed 6,880 bales and received 4,100."
+description: "Lengwou, the Emperor's capital on the lowest slope of Zojai—a town of 9,000 below the palace of a twenty-year-old Emperor, with a Retired Emperor and a treasury that is owed 6,880 bales and received 4,100."
 tags: [town, capital, court]
 data:
   lore: [humanflk]
@@ -14,14 +14,14 @@ data:
   government: jenchaiempr
   packFolder: jenchai
   culture: jenchaiclt
-  notes: "Lengwou, the Emperor's capital on the lowest slope of Zojai—a town of 9,000 below the palace of a nineteen-year-old Emperor, with a Retired Emperor and a treasury that is owed 6,880 bales and received 4,100."
+  notes: "Lengwou, the Emperor's capital on the lowest slope of Zojai—a town of 9,000 below the palace of a twenty-year-old Emperor, with a Retired Emperor and a treasury that is owed 6,880 bales and received 4,100."
 ---
 
 Lengwou (the Dawn Court) is the capital of [[affiliation-jenchaiempr|Jenchai Empire]], a town of 9,000 people on the lowest slope of [[place-zojai|Zojai]], below the Emperor's palace; the islanders say _Rewu_. With Zojai it forms the imperial district of 20,000 people, assessed at 6,000 bales a year. It is the only town of the Nine that no Dauzhwo holds.
 
 ## The Court
 
-The Emperor is [[being-weilengjnch|Weileng]] (Jade Dawn), nineteen years old, enthroned in 632 AF at eleven, when his father, [[being-fuzoretired|Fuzo]], abdicated as the price of the peace that ended the [[lore-empseatwar|War of the Empty Seat]]. He is styled _Rongleng Tengzhei_, Son of Heaven of Ten Thousand Dawns. His father, the **Retired Emperor**, lives in Lengwou and keeps a household that the court cannot afford. The Emperor has a household guard and no other force.
+The Emperor is [[being-weilengjnch|Weileng]] (Jade Dawn), twenty years old, enthroned in 632 AF at eleven, when his father, [[being-fuzoretired|Fuzo]], abdicated as the price of the peace that ended the [[lore-empseatwar|War of the Empty Seat]]. He is styled _Rongleng Tengzhei_, Son of Heaven of Ten Thousand Dawns. His father, the **Retired Emperor**, lives in Lengwou and keeps a household that the court cannot afford. The Emperor has a household guard and no other force.
 
 The court is a pageant of ancient protocol, and its business is honor. The Emperor issues each Dauzhwo's patent of the mountain on every succession, and he grants the court dignities: **Celestial Minister**, **Caste-Registrar** and **Censor of Purity** confer precedence and no function, while **Omen-Reader** and **Keeper of the Sacred Texts** remain working posts of the Tanchei, the first with its observatory on [[place-zijai|Zijai]]. He holds the [Dawn Rite]{.name data-type="lore/custom"} on Zojai each New Year, where the order in which the lords' envoys stand is the year's political map. He also confers the office of **Teng Ja**, which stands vacant.
 

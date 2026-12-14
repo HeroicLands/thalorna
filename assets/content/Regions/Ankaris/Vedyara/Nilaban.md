@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-**Nilaban** (510) is the indigo village of the lower valley, in the [[place-danurkotjnpd|Danurkot Janpoda]], and its dyers can be told by their hands, which are blue to the wrist. It dyes for the weavers of [[place-karpasagram|Karpasagram]] and sends them the color the valley wears.
+[Nilaban]{.name ref=place-nilaban lang="vedy"} (510) is the indigo village of the lower valley, in the [[place-danurkotjnpd|Danurkot Janpoda]], and its dyers can be told by their hands, which are blue to the wrist. It dyes for the weavers of [[place-karpasagram|Karpasagram]] and sends them the color the valley wears.
 
 ## The Village {#the-village}
 

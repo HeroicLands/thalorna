@@ -8,7 +8,7 @@ tags: [river, sacred, inland]
 data: {lore: [], parents: [suvargerijnpd], population: {actual: null}, packFolder: vedyara}
 ---
 
-**The Rasikara stream** rises on the back slope of [[place-goldmountain|the Gold Mountain]] and yields no gold. Panning is forbidden in it by Suvargeri tradition, which is a prohibition on a thing nobody has a reason to do, and that is the point of it.
+[The Rasikara stream]{.name ref=place-rasikarastrm} rises on the back slope of [[place-goldmountain|the Gold Mountain]] and yields no gold. Panning is forbidden in it by Suvargeri tradition, which is a prohibition on a thing nobody has a reason to do, and that is the point of it.
 
 The shrine of [[affiliation-rasikara|Rasikara]] stands at its head. [[lore-rasikaradty|Rasikara]] is the god of fire and of the change fire compels, the burning that strips away corruption; the janpoda below is [[affiliation-mahajaya|Mahajaya]]'s through and through, and that tradition teaches that [[lore-mahajayadty|Mahajaya]] preserves. Not all of the mountain's water belongs to the preserver, and the stream is where that is admitted.
 

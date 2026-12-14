@@ -16,7 +16,7 @@ data:
 # terran_analog: Southern Africa—Namibia + Botswana + Zimbabwe + South Africa
 ---
 
-The Southern Savannahs are herd-country without kings, where clans and lineages follow the great herds across open grassland and count their wealth in cattle, and the one confederation that binds five clans by pact, the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]], is at war with itself over the rivers.
+In the herd-country without kings, whoever keeps the water in a dry year is the one every other clan must deal with. The Southern Savannahs are a land where clans and lineages follow the great herds across open grassland and count their wealth in cattle, and the one confederation that binds five clans by pact, the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]], is at war with itself over the rivers.
 
 They are the vast subtropical grasslands of southern [[place-xerathia|Zerathia]]—open herd-country that stretches from the southern edge of the [[place-cntrlrnfrsts|Central Rainforests]] to the continent's southern coasts. Where the northern crescent teems with irrigated cities and the central rainforests choke with jungle, the deep south is spare: wide skies, long horizons, great herds moving with the seasons, and scattered peoples who follow them.
 

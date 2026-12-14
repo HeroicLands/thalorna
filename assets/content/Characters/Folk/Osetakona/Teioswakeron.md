@@ -33,7 +33,7 @@ data:
     nose: straight
     brow: straight
     mouth: wide
-    extra_features: ["a runner's wampum string at his throat"]
+    extra_features: ["a runner's string of shell beads at his throat"]
   packFolder: kiichchikosetakona
 ---
 
@@ -49,7 +49,7 @@ Teioswakeron, Two Rivers Meet, is a runner (_takwarohen_) of the [[affiliation-o
 
 ## Background
 
-He was a fast boy and a good listener, and the clan mothers of Hammerstone put his name forward when the council wanted a runner who could reach Two Rivers, the One Fire's northern gate, and come back within a moon. He has carried the Grove's word to [[being-liyahi|Liyahi]], the Mound Chief of Two Rivers, three times, and he smoked the red pipe there. The copper trade with the [[affiliation-tokchiaska|One Fire]] has been an unboiled kettle for three councils, so every word he carries south says that nothing has been decided.
+He was a fast boy and a good listener, and the kettle holders of Hammerstone put his name forward when the council wanted a runner who could reach Two Rivers, the One Fire's northern gate, and come back within a moon. He has carried the Grove's word to [[being-liyahi|Liyahi]], the Mound Chief of Two Rivers, three times, and he has spent a night on the island beside him. The copper trade with the [[affiliation-tokchiaska|One Fire]] has been an unboiled kettle for three councils, so every word he carries south says that nothing has been decided.
 
 ## Psyche
 

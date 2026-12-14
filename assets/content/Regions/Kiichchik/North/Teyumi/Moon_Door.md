@@ -3,7 +3,7 @@ shortcode: yaluhepu
 name: {full: Moon Door, teyu: [yaluhepu]}
 type: place
 subType: settlement
-description: "The Moon Door: a small great house on a high ridge of the Cave Mesas, between two stone pillars through which the moon rises at the Far Rising, with a signal fire that can be seen from the Canyon of Houses."
+description: "The Moon Door: a small great house in a narrow canyon of the Cave Mesas, facing a cleft in the western wall into which the autumn full moon sets, where the stores of the north are counted in moons, with a signal fire on the rim that can be seen from the Canyon of Houses."
 tags: [village]
 data:
   culture: teyumiclt
@@ -14,32 +14,32 @@ data:
   type: village
   government: teyumi
   packFolder: teyumi
-  notes: "The Moon Door: a small great house on a high ridge of the Cave Mesas, between two stone pillars through which the moon rises at the Far Rising, with a signal fire that can be seen from the Canyon of Houses."
+  notes: "The Moon Door: a small great house in a narrow canyon of the Cave Mesas, facing a cleft in the western wall into which the autumn full moon sets, where the stores of the north are counted in moons, with a signal fire on the rim that can be seen from the Canyon of Houses."
 
-# terran_analog: Chimney Rock, the Chacoan outlier on a high mesa in southwestern Colorado whose great house looks between twin rock pillars at the moon's major standstill rising
+# terran_analog: a canyon-floor storehouse town; a cleft in a canyon wall used as a moon sight; stores reckoned in moons until the next harvest; an ordinary yearly lunar count that drifts against the harvest
 ---
 
 ## Overview {#overview}
 
-Two pillars of red rock stand on the end of a long ridge above the [[place-wahaulahuvorgn|Cave Mesas]], each as tall as a great house is high, and between them is a gap of sky. Once in a generation the moon rises in that gap. Yaluhepu, the Moon Door, is the small great house built on the ridge just below the pillars to watch for it: forty rooms and two chambers, reached by a stair cut into the ridge's spine, with about 300 people of the [[affiliation-teyumi|Turquoise People]] living in small houses on the slopes below. It is the farthest outlier of the great houses to the north, and the highest.
+The Cave Mesas are cut by narrow canyons, and in one of them, a day's walk from the cliff towns of the north, the western wall is split by a cleft as wide as a great house is long and cut almost to the canyon floor by a stream that no longer runs. From the far side of the canyon the cleft looks like a doorway in the rock. Yaluhepu, the Moon Door, is the small great house that stands facing it on the canyon floor, against the eastern wall beside a spring: eighty rooms and two long rows of storerooms, with about 300 people of the [[affiliation-teyumi|Turquoise People]] living in small houses along the spring's runoff. It is the storehouse of the northern towns. In a good year the cliff towns lodge corn in its storerooms, and in a bad one they draw it out again.
 
-## The Far Rising
+## The Door Moon
 
-The moon's rising wanders along the eastern horizon over the years, as the sun's does over a year, and at the far end of its wandering it rises farther north than at any other time. From the roof of the Moon Door that rising falls between the pillars. The towns call the year it happens the [Far Rising]{.name data-type="lore/gathering"}, and every town adds a story or a wing to a great house in that year.
+In the moons after the harvest the full moon goes down in the west before dawn, and seen from the roof of the Moon Door it sets into the cleft. The first full moon after the corn is in that sets there is the [Door Moon]{.name data-type="lore/gathering"}. On the morning after it the house head opens every storeroom of the house, and the women of the storeroom company count the jars in front of the cliff towns' carriers. From the Door Moon the house counts the moons to the green corn, and every storeroom in the north is reckoned against that count: a house with corn for eight moons, in a year with nine to the green corn, is a house one moon short, and every house head in the north knows by the canyon feast how many moons her storerooms hold.
 
-The watcher here is a moon watcher, an initiate who does for the moon what a sun watcher (_waimayo_) does for the sun, and the house's elders keep the count of moons since the last Far Rising in a song that adds a verse each winter. The moon has been rising closer to the gap every year. The watcher says it will rise inside it in two winters, or three.
+The watcher here is a moon watcher, who does for the moon what a sun watcher (_waimayo_) does for the sun. Twelve moons fall short of a year, so the full moon that sets in the cleft comes a little earlier every autumn, until one year it comes before the harvest is in. In that year the watcher has to choose. Counted from the early moon, the year runs a moon longer to the green corn and every storeroom in the north is a moon shorter. Counted from the next moon, the year is a moon shorter and the stores look sufficient.
 
 ## The Failing or the Quarrel {#present}
 
-That makes the Moon Door a house with an argument at its door. The Far Rising means building, and building means feeding the builders through a season. After three short summers, some rain chiefs say that a town that builds at the Far Rising will be answered with rain. Some house heads say there is not enough corn in the north to feed the builders, and that the Far Rising can be honored with a song.
+This autumn the full moon sets in the cleft before the canyon's harvest is in, and the Moon Door has an argument at its door. The rain chiefs who want a Dry Search at the canyon feast say the count must run from the early moon, which makes the north a moon short and the search necessary. The house heads who oppose it say the Door Moon has always been the first full moon after the corn is in, and that the count runs from the next one. The moon watcher has not yet said which moon she will name.
 
 ## The Fire
 
-On a ledge beside the eastern pillar the house keeps a signal fire ready, with a fire keeper (_kowayo_) always on the ridge to light it. A fire at the Moon Door can be seen from the rim of the [[place-hosaoyalargn|Canyon of Houses]] three days' walk to the south, and from every mesa in between. When the fire on the Moon Door burns, the cliff towns of the north draw up their ladders without waiting to be told why.
+On the rim above the canyon the house keeps a signal fire ready, with a fire keeper (_kowayo_) always on the ridge to light it. A fire above the Moon Door can be seen from the rim of the [[place-hosaoyalargn|Canyon of Houses]] three days' walk to the south, and from every mesa in between. When the fire above the Moon Door burns, the cliff towns of the north draw up their ladders without waiting to be told why.
 
 ## The Moon Clan
 
-Most of the families at the Moon Door are of the Moon clan, and the house's head and its rain chief are always of it. The clan says that it has watched the pillars since before there was a house, and every other clan in the north agrees, because no other clan wants to live on the ridge. The wind on it in winter is hard, the water is carried up from a spring an hour below, and the corn grows on terraces no wider than a bed.
+Most of the families at the Moon Door are fed from storerooms that carry the Moon clan's mark, and the house's head and its rain chief are always of that clan. The clan says that it has watched the cleft since before there was a house, and every other clan in the north agrees, because the canyon is narrow, the fields along its floor are small, and the sun reaches the house only in the middle of the day.
 
 ## See Also {#see-also}
 
@@ -47,10 +47,10 @@ Most of the families at the Moon Door are of the Moon clan, and the house's head
 : the Turquoise People and their towns
 
 [[place-wahaulahuvorgn|Cave Mesas]]
-: the northern mesa country below the ridge
+: the northern mesa country around the canyon
 
 [[place-hosaoyalargn|Canyon of Houses]]
 : the canyon that watches for the Moon Door's fire
 
 [[lore-lumaponu|Rain Road]]
-: the faith of the chambers and the round of their year
+: the faith of the storerooms and the round of their year

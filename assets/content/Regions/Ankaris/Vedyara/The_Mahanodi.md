@@ -8,7 +8,7 @@ tags: [river, pilgrimage, inland]
 data: {lore: [], parents: [vedyarargn], population: {actual: null}, packFolder: vedyara}
 ---
 
-**The Mahanodi** is the great river of [[place-vedyarargn|Vedyara]]: longest, widest, most populous along its banks, and the one a Vedyari means if he says "the river" and does not say which. It rises at [[place-mahaprbhva|Mahaprabhava]] and runs the length of the central plain to the eastern sea.
+The [Mahanodi]{.name ref=place-mahanodi lang="vedy"} is the great river of [[place-vedyarargn|Vedyara]]: longest, widest, most populous along its banks, and the one a Vedyari means if he says "the river" and does not say which. It rises at [[place-mahaprbhva|Mahaprabhava]] and runs the length of the central plain to the eastern sea.
 
 More people live within a day's walk of this water than live in any kingdom on the continent.
 

@@ -3,18 +3,18 @@ shortcode: theshadow
 name: {full: The Shadow}
 type: lore
 subType: cosmology
-description: "Chaos from outside creation: a corrupting force neither arcane, spiritual nor divine, behind the undead and the madness of the gods who touch it."
+description: "One account of chaos from outside creation: a corrupting force, neither arcane, spiritual nor divine, held to lie behind the undead and the madness of the gods who touch it."
 tags: []
 data: {packFolder: settinglore}
 ---
 
-The Shadow is chaos from _outside_: the void beyond creation. It is neither arcane, spiritual nor divine. It is not the formless potential of magic, it is not a soul or a spirit, and it is no god's power, though a god may draw on it. Whatever it touches it corrupts, mortal or divine alike.
+Those who hold this account say the Shadow is chaos from _outside_: the void beyond creation. By their telling it is neither arcane, spiritual nor divine. It is not the formless potential of magic, it is not a soul or a spirit, and it is no god's power, though a god may draw on it. Whatever it touches it corrupts, mortal or divine alike. This is one account among several readings of the dead who walk and of the harm seen around them; the observations belong to the setting, and the account of their cause is the holders'.
 
 ## The Shadow and the Dead
 
-The [[lore-undead|undead]] are largely the Shadow's result. The necrotic force that binds a spirit back into a body it has left is the Shadow working on that spirit, and the destruction or perversion of the soul in every undead body is its corruption. A necromancer, a ritual or a god's agent is the catalyst of a binding; the Shadow is what flows through the opening the catalyst makes.
+Its holders say the [[lore-undead|undead]] are largely the Shadow's result. In their telling, the necrotic force that binds a spirit back into a body it has left is the Shadow working on that spirit, and the destruction or perversion of the soul in every undead body is its corruption. A necromancer, a ritual or a god's agent is the catalyst of a binding; the Shadow is what flows through the opening the catalyst makes.
 
-Every undead is related to every other through that connection, across every belief and culture. The [[being-tereb|Tereb]] and the [[being-damut|Damut]] of the learned terms, the [[lore-nagengir|Nágengir]] and [[lore-haugverdir|Hrúmverdir]] of the north and the Threshold-Held of [[place-kiichchik|Kì'ìch'chik]] each carry the Shadow, whatever local theology names as the reason the dead walk. Each tradition's account of its own dead stands as that tradition tells it; the Shadow is the thread common to all of them.
+The account holds that every undead is related to every other through that connection, across every belief and culture. The [[being-tereb|Tereb]] and the [[being-damut|Damut]] of the learned terms, the [[lore-nagengir|Nágengir]] and [[lore-haugverdir|Hrúmverdir]] of the north and the Threshold-Held of [[place-kiichchik|Kì'ìch'chik]] each carry the Shadow, whatever local theology names as the reason the dead walk. Each tradition's account of its own dead stands as that tradition tells it; the holders of this account name the Shadow as the thread common to all of them. Others read the same dead as several causes, or use the name Shadow only for the harm seen in particular practices.
 
 ## The Shadow and the Gods
 

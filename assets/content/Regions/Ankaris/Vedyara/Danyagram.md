@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-**Danyagram** is a millet village on the dry western terraces of the [[place-suvargerijnpd|Suvargeri Janpoda]], and no village puts more into the janpoda's famine store. Millet asks little of a terrace, and these terraces have little to give, so the village is dry ground put to the one use it suits. A lean year elsewhere in the janpoda is eaten out of what these slopes grew.
+[Danyagram]{.name ref=place-danyagram lang="vedy"} is a millet village on the dry western terraces of the [[place-suvargerijnpd|Suvargeri Janpoda]], and no village puts more into the janpoda's famine store. Millet asks little of a terrace, and these terraces have little to give, so the village is dry ground put to the one use it suits. A lean year elsewhere in the janpoda is eaten out of what these slopes grew.
 
 ## The Village {#the-village}
 

@@ -10,7 +10,7 @@ data:
   icon: null
   templatePriority: null
   epithet: null
-  symbol: a bear holding a copper on a crest pole
+  symbol: a bear painted across a house front above a notched count beam
   governance:
     model: autocracy
     summary: >-
@@ -57,7 +57,7 @@ sohl: {system: {commonSkills: [kelwanuklng]}}
 
 ## The Bear House
 
-The village of [[place-lamekis|Bear Beach]] is the only one on the Cedar People's coast that needs two rows of houses, and at the end of the double row stands the Bear House's great house, its crest pole topped by a bear holding a copper. Every spring two plank canoes come up the empty shore from the south, low in the water with beads, and run in over the bar of the South River to its beach. Every summer the house's war canoes come back up the same river with captives.
+The village of [[place-lamekis|Bear Beach]] is the only one on the Cedar People's coast that needs two rows of houses, and at the end of the double row stands the Bear House's great house, its front painted with the bear its first chief speared on the sandspit in a hungry spring and gave, meat and hide, to every family on the beach, the gift the house's count begins with. Below the bear runs a count beam notched more closely than any other on the coast. Every spring two plank canoes come up the empty shore from the south, low in the water with beads, and run in over the bar of the South River to its beach. Every summer the house's war canoes come back up the same river with captives.
 
 The **Bear House**, the _lamekanuk_, is the noble house of Lamekis, the southernmost village of the [[affiliation-kelwanuk|Cedar People]], on a sandspit behind the river bar at the end of the [[place-yumisrgn|Outer Beaches]]. Its lineage has grown with its wealth until the whole village is its people, and its chief gives the greatest feasts on the coast.
 
@@ -82,8 +82,8 @@ The coast is divided about the house. The northern houses say that beads paid to
 ## What a Party Can Ask of It
 
 - **A captive.** The beach at Lamekis sells slaves to any house that can pay, and it sells captives back to their own people at the house's price.
-- **Paid witness.** The house pays witnesses (_nilkwamis_) to see and remember its feasts, and this winter's feast needs more than any before it.
-- **War canoes.** The house buys its war canoes from the Thunderbird House of [[place-gwemlasis|Thunderbird Beach]], and a party that can carry word or wealth between the two beaches is welcome at both.
+- **Witness.** The house names witnesses (_nilkwamis_) to see and remember its feasts, each paid when the gift is answered by the house that answers it, and this winter's feast names more than any before it.
+- **War canoes.** The house buys its war canoes from the Adze House of [[place-gwemlasis|Adze Beach]], and a party that can carry word or wealth between the two beaches is welcome at both.
 - **The river.** In danger the people of Lamekis take to their canoes and go up the South River, and they know it a mile wide and far inland.
 
 ## Quarrels and Debts {#present}

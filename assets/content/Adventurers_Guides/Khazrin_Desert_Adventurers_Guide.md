@@ -126,7 +126,7 @@ The Grazian Mountains close the south: year-round glaciers and enormous peaks, s
 
 ## People to Meet
 
-The dovaq who salts your tongue, the rider who answers for your caravan with his life and the shaman who reads the weather all have lives beyond a party's errand. The casts of the six tribes above come first, and every other tribe's people stand in the roster of its own note. A few of the road's people stand outside the tribes above and their rosters:
+The dovaq who salts your tongue, the rider who answers for your caravan with his life and the shaman who reads the weather all have lives beyond a party's errand. The casts of the six tribes above come first, and every other tribe's people stand in that tribe's own roster. A few of the road's people stand outside the tribes above and their rosters:
 
 [[being-gorenghakhiq|Gorenghakhiq]]
 : a careful guide of the grass who has crossed the Ghoshiqor many times and never lost a string

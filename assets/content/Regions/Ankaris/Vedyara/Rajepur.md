@@ -17,7 +17,7 @@ data:
   notes: "The temple-seat of the Rajepur Janpoda, standing in the street-plan of the royal capital the sabhra dissolved."
 ---
 
-**Rajepur** (1,800) is the capital of the [[affiliation-rajeprjnpd|Rajepur Janpoda]] and stands on the ground of the kingdom it replaced. The dynastic city was much the larger place. Eighteen hundred people now live inside a street-plan laid out for several times that many, and the empty ground shows in every quarter.
+[Rajepur]{.name ref=place-rajepur lang="vedy"} (1,800) is the capital of the [[affiliation-rajeprjnpd|Rajepur Janpoda]] and stands on the ground of the kingdom it replaced. The dynastic city was much the larger place. Eighteen hundred people now live inside a street-plan laid out for several times that many, and the empty ground shows in every quarter.
 
 The palace is gone. Its stones went into the enlargement of the great [[affiliation-vyalendra|Vyalendra]] temple, and its cellars stand open to the sky at the north end of the town, where children play and nobody builds.
 

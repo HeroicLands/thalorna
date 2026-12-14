@@ -41,7 +41,7 @@ data:
       depth: world
       sources: [affiliation-osetakona, place-tsiorhenten]
       summary: >-
-        A boat of men out of the sea falls on Tsiorhenten, the Dawn Place, burns the longhouses nearest the shore, kills six people and carries four away. The clan mother moves the village a day's walk inland, and it keeps its name.
+        A boat of men out of the sea falls on Tsiorhenten, the Dawn Place, burns the longhouses nearest the shore, kills six people and carries four away. The kettle holder of the Loon camp moves the village a day's walk inland, and it keeps its name.
       standing: attested
       where:
         locus: [place-tsiorhenten]
@@ -80,7 +80,7 @@ In 619 AF a strange ship stood off the Dawn Shore and was gone. The Maple People
 
 ## The Burning of the Dawn Place {#dawn-place}
 
-In 639 AF a boat of the same men came ashore at [[place-tsiorhenten|Tsiorhenten]]. They burned the longhouses nearest the water, killed six people and carried four away over the sea. [[being-tsiorhensiwen|Tsiorhensiwen]], the clan mother, moved the village a day's walk inland before its fields gave out. A village keeps its name when it moves, and the Dawn Place is still called the Dawn Place though it can no longer see the dawn.
+In 639 AF a boat of the same men came ashore at [[place-tsiorhenten|Tsiorhenten]]. They burned the longhouses nearest the water, killed six people and carried four away over the sea. [[being-tsiorhensiwen|Tsiorhensiwen]], the kettle holder of the Loon camp, moved the village a day's walk inland before its fields gave out. A village keeps its name when it moves, and the Dawn Place is still called the Dawn Place though it can no longer see the dawn.
 
 The Dawn People have asked the great council of the Grove for warriors to hold the coves. The western nations, a month's paddle from the coast, have sent none, and answer that one boat in twenty-one years is not a war.
 

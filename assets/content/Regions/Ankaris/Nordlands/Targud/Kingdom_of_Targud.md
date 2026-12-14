@@ -105,6 +105,56 @@ data:
     kingdmnrgd: unaligned
     kngdmvthgrd: unaligned
   packFolder: targud
+  events:
+    - id: skruldmil1
+      when: ~448
+      kind: accession
+      depth: local
+      sources: [lore-trgdahstry]
+      summary: >-
+        Skruldmil I takes the crown of Targud. He raises the first eastern watchtowers, and reigns until about 476.
+      standing: attested
+    - id: skruldmil2
+      when: ~524
+      kind: accession
+      depth: region
+      sources: [lore-burningeast, place-tvalgard]
+      summary: >-
+        Skruldmil II takes the crown of Targud. In his reign the Grukar horde burns the east, and in 533 he moves the hall to Tvalgard and orders every bundi onto the wall in turn. He reigns until about 550.
+      standing: single-source
+    - id: braldmil1
+      when: ~550
+      kind: accession
+      depth: region
+      sources: [lore-trgdahstry, place-driskborg]
+      summary: >-
+        Braldmil I, the son of Skruldmil II, takes the crown of Targud. He raises Draskborg and the beacon line on the burned ground, and reigns until about 578.
+      standing: single-source
+    - id: skruldmil3
+      when: ~606
+      kind: accession
+      depth: local
+      sources: [lore-trgdahstry]
+      summary: >-
+        Skruldmil III takes the crown of Targud, the first of the three kings who hold Tvalgard from 606. He reigns until about 620.
+      standing: attested
+    - id: thraldvir
+      when: ~620
+      kind: accession
+      depth: local
+      sources: [lore-trgdahstry]
+      summary: >-
+        Thraldvir, the son of Skruldmil III, takes the crown of Targud. His reign, which ends about 627, is the shortest in the line.
+      standing: single-source
+    - id: braldmil2
+      when: 627
+      kind: accession
+      depth: region
+      sources: [being-brldmldrskrk, lore-trgdahstry]
+      summary: >-
+        Braldmil Driskaruk is acclaimed king of Targud after the short reign of Thraldvir, the third king in a hard run of years. He is the present king.
+      standing: attested
+      who: [{ref: being-brldmldrskrk, role: ruler}]
 sohl: {system: {commonSkills: [nordmalng]}}
 ---
 
@@ -126,12 +176,19 @@ The forts are the kingdom's whole system of defense, and they have been since 53
 
 Targud's kings come from the [Driskaruk]{.name data-type="affiliation/lineage"}, whose name says they hold the crown as a charge kept against something, and the something has always been the east. They held their hall at Nulthgard until 533 and have held it at Tvalgard since.
 
-- [Skruldmil I]{.name data-type="being/npc"}, about 448 to 476, raised the first eastern watchtowers.
-- [Skruldmil II]{.name data-type="being/npc"}, about 524 to 550, lost the east to the Grukar horde, moved the hall to Tvalgard and founded the fort-rotation.
-- [Braldmil I]{.name data-type="being/npc"}, about 550 to 578, raised [[place-driskborg|Draskborg]] and the beacon line on the burned ground.
-- [Skruldmil III]{.name data-type="being/npc"}, about 606 to 620.
-- [Thraldvir]{.name data-type="being/npc"}, about 620 to 627, whose reign was the shortest in the line.
-- [[being-brldmldrskrk|Braldmil Driskaruk]], king since 627.
+### Reigns
+
+| King                                         | Reign                                                  | Remembered for                                                                              | Source                                               | Standing      |
+| -------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------------------------------------- | ---------------------------------------------------- | ------------- |
+| Not recorded                                 | from the acclamations, around 180 to 210, to about 448 | Targud's first king and the kings after him are not named                                   | [[lore-nordfirstsit\|The First Sitting on Domsei]]   | —             |
+| [Skruldmil I]{.name data-type="being/npc"}   | about 448 to 476                                       | Raised the first eastern watchtowers                                                        | [[lore-trgdahstry\|Histories and Legends of Targud]] | attested      |
+| Not recorded                                 | about 476 to 524                                       | —                                                                                           | —                                                    | —             |
+| [Skruldmil II]{.name data-type="being/npc"}  | about 524 to 550                                       | Lost the east to the Grukar horde, moved the hall to Tvalgard and founded the fort-rotation | [[lore-burningeast\|The Burning of the East]]        | single source |
+| [Braldmil I]{.name data-type="being/npc"}    | about 550 to 578                                       | Raised [[place-driskborg\|Draskborg]] and the beacon line on the burned ground              | [[lore-trgdahstry\|Histories and Legends of Targud]] | single source |
+| Not recorded                                 | about 578 to 606                                       | —                                                                                           | —                                                    | —             |
+| [Skruldmil III]{.name data-type="being/npc"} | about 606 to 620                                       | The first of three kings in a generation                                                    | [[lore-trgdahstry\|Histories and Legends of Targud]] | attested      |
+| [Thraldvir]{.name data-type="being/npc"}     | about 620 to 627                                       | His son, whose reign was the shortest in the line                                           | [[lore-trgdahstry\|Histories and Legends of Targud]] | single source |
+| [[being-brldmldrskrk\|Braldmil Driskaruk]]   | from 627                                               | The present king                                                                            | [[lore-trgdahstry\|Histories and Legends of Targud]] | attested      |
 
 Three kings in a generation is a hard run for a kingdom with three seats on Domsei, and the court at Tvalgard has learned to watch the men who stand closest to the present king. Braldmil II takes advice from his jester and denies it in public.
 

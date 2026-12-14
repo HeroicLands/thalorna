@@ -58,6 +58,10 @@ The empire files the enclave's Senali by the work they do for it. Most are [[lor
 - **The companies.** The Emperor's small companies of imperial soldiers are coming north to fight beside the Elders, and their commanders want the enclave's scouts to lead them into the broken country. The commanders count Senalian archers unreliable for holding back; the archers of Orvakkasto have been holding the line since the Earthshatter.
 - **The court.** One party at court holds that the northwest is the Elder peoples' land and its troubles theirs to settle. The Half Wood is the enclave that stands to lose most if that party wins.
 
+:::secret
+Orvakkasto wants the Emperor's companies to keep coming north, because more packs are counted every season and the enclave holds them at the edge of the standing half at heavy cost. The court's party that holds the northwest to be the Elders' own land to settle stands against it.
+:::
+
 ## Defense {#arms}
 
 Walls and armies do not protect a Senali enclave; the land does, and a path into the standing forest without the Senali's welcome leads out again where it went in. Against the Chaizho the enclave's defense is its archers and its blades, the few that pierce a Chaizho's hide reliably.

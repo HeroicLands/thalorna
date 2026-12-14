@@ -50,7 +50,7 @@ data:
       where: {locus: [place-suryagarha]}
 ---
 
-Forty paces separate the two council halls at [[place-suryagarha|Suryagarha]], and a good deal of [[affiliation-shikhalaya|Shikhalaya]]'s business is done walking them. The larger hall is as old as the kingdom. The smaller is two centuries younger. **The Charter of the Pass-Road** explains both, and it explains the one quarrel in the kingdom nobody will settle.
+Forty paces separate the two council halls at [[place-suryagarha|Suryagarha]], and a good deal of [[affiliation-shikhalaya|Shikhalaya]]'s business is done walking them. The larger hall is as old as the kingdom. The smaller is two centuries younger. [The Charter of the Pass-Road]{.name ref=lore-passcharter} explains both, and it explains the one quarrel in the kingdom nobody will settle.
 
 ## The Charter
 

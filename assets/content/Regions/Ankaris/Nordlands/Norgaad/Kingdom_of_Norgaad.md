@@ -105,6 +105,25 @@ data:
     kingdmtrgd: unaligned
     kngdmvthgrd: unaligned
   packFolder: norgaad
+  events:
+    - id: snirvthann
+      when: ~382
+      kind: accession
+      depth: region
+      sources: [lore-nordkinwars, lore-nrgadhstry]
+      summary: >-
+        Snirvthann takes the crown of Norgaad. After the ice at Skalfvatan he calls Nordheim and Malagna to his hall at Asgarthul and makes the peace of 391 from which the Great Moot comes, and he reigns until about 410.
+      standing: attested
+    - id: ilthmil
+      when: 604
+      kind: accession
+      depth: region
+      sources: [lore-nrgadhstry, being-lthmltvrndrk]
+      summary: >-
+        The ting at Asgarthul acclaims Ilthmil Tvurnidrok king of Norgaad over his elder brother Ilthorv. He is the present king, and Ilthorv's line holds that the ting chose wrongly.
+      standing: attested
+      where: {locus: [place-asgarthul]}
+      who: [{ref: being-lthmltvrndrk, role: ruler}]
 sohl: {system: {commonSkills: [nordmalng]}}
 ---
 
@@ -124,7 +143,16 @@ The crown carries one open question of right. A king's brother led an expedition
 
 ## The Royal Line
 
-Norgaad's kings come from the [Tvurnidrok]{.name data-type="affiliation/lineage"}, the royal clan at Asgarthul. Its most honored king is [Snirvthann]{.name data-type="being/npc"}, about 382 to 410, who called the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]] and the [[affiliation-kingdomlgn|Kingdom of Malagna]] to his hall after the ice at [[place-skalfvatan|Skalfvatan]] and made the peace from which the Great Moot comes; the same peace refused him the two more seats on Domsei that Norgaad has asked for ever since ([[lore-nordkinwars|The Kin-Wars]]). The present king is [[being-lthmltvrndrk|Ilthmil Tvurnidrok]], acclaimed about 604 over his elder brother [Ilthorv]{.name data-type="being/npc"}, the king's brother who was lost on the Saddle in 608. Ilthorv's line keeps the claim that the ting chose wrongly, and Ilthmil has sons of his own.
+Norgaad's kings come from the [Tvurnidrok]{.name data-type="affiliation/lineage"}, the royal clan at Asgarthul. Its most honored king is [Snirvthann]{.name data-type="being/npc"}, about 382 to 410, who called the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]] and the [[affiliation-kingdomlgn|Kingdom of Malagna]] to his hall after the ice at [[place-skalfvatan|Skalfvatan]] and made the peace from which the Great Moot comes; the same peace refused him the two more seats on Domsei that Norgaad has asked for ever since ([[lore-nordkinwars|The Kin-Wars]]). The present king is [[being-lthmltvrndrk|Ilthmil Tvurnidrok]], acclaimed in 604 over his elder brother [Ilthorv]{.name data-type="being/npc"}, the king's brother who was lost on the Saddle in 608. Ilthorv's line keeps the claim that the ting chose wrongly, and Ilthmil has sons of his own.
+
+### Reigns
+
+| King                                       | Reign                                                  | Remembered for                                                                        | Source                                                | Standing |
+| ------------------------------------------ | ------------------------------------------------------ | ------------------------------------------------------------------------------------- | ----------------------------------------------------- | -------- |
+| Not recorded                               | from the acclamations, around 180 to 210, to about 382 | Norgaad's first king, who sat on Domsei in 207, and the kings after him are not named | [[lore-nordfirstsit\|The First Sitting on Domsei]]    | —        |
+| Snirvthann                                 | about 382 to 410                                       | Made the peace at Asgarthul from which the Great Moot comes                           | [[lore-nrgadhstry\|Histories and Legends of Norgaad]] | attested |
+| Not recorded                               | about 410 to 604                                       | —                                                                                     | —                                                     | —        |
+| [[being-lthmltvrndrk\|Ilthmil Tvurnidrok]] | from 604                                               | The present king, acclaimed over his elder brother                                    | [[lore-nrgadhstry\|Histories and Legends of Norgaad]] | attested |
 
 ## The People and the Old Ways
 

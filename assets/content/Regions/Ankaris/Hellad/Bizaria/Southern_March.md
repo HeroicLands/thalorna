@@ -51,7 +51,12 @@ The March lives on stock and passage. It sends wool, hides, cheese and horses do
 
 ## Current Situation {#present}
 
-The village councils hold the March together, and the Dunhara road stays open on the strength of their villages and the League's detachment of conscript foot at the caravanserai-forts. The caravansary masters of [[place-karvashion2|Karvashion]] pay tolls to the village councils and gifts to [[being-vaskan|Lord Vaskan]] for the road's wells and their safety, and the March depends on the town for grain, coin and a market for its wool. The great hunts of [[being-vaskan|Lord Vaskan]] are the March's political season, and the League's merchant-princes and foreign envoys are invited to his fires. Imperial officers hold the passes, the tariff and the muster in law.
+The village councils hold the March together, and the Dunhara road stays open on the strength of their villages and the League's detachment of conscript foot at the caravanserai-forts. The caravansary masters of [[place-karvashion2|Karvashion]] pay tolls to the village councils and gifts to [[being-vaskan|Lord Vaskan]] for the road's wells and their safety, and the March depends on the town for grain, coin and a market for its wool. The great hunts of [[being-vaskan|Lord Vaskan]] are the March's political season, and the League's merchant-princes and foreign envoys are invited to his fires. Imperial officers hold the passes, the tariff and the muster in law. A caravan from Dunhara reports a well on the March road gone foul, and [[being-lazukashselv|Lazukash Selvazhazát]], the First of the Council of Karvashion, wants to know the cause before he says anything to the village councils. The beasts of Lord Vaskan's kennels and mews come from across the sea, from the yard of the Khelathi trainer [[being-akhrelrthllr|Akhrelu Reth'el'Leru]], and the rival trainer [[being-khelarven|Khelarven]], whom Vaskan passed over, has sabotaged Akhrelu's commissions before.
+
+## Hooks {#hooks}
+
+- **A well gone foul.** [[being-lazukashselv|Lazukash Selvazhazát]] wants to know whether the well failed or was spoiled, and to hear it before the March's village councils do.
+- **Beasts for the hunt.** [[being-vaskan|Lord Vaskan]] wants the next beasts from [[being-akhrelrthllr|Akhrelu Reth'el'Leru]]'s yard brought safe from the quay to his estate before the great hunt, with [[being-khelarven|Khelarven]]'s sabotage in mind.
 
 ## See Also {#see-also}
 

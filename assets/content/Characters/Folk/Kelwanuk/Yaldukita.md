@@ -102,7 +102,7 @@ Overreaching
 
 ### Patrons
 
-- [[being-dusdoltalwa|Dusdoltalwa]]: The chief of the Thunderbird House has sold the Bear House six war canoes in five years, more than to any other house.
+- [[being-dusdoltalwa|Dusdoltalwa]]: The chief of the Adze House has sold the Bear House six war canoes in five years, more than to any other house.
 
 ### Enemies
 
@@ -118,7 +118,7 @@ Overreaching
 
 1. **Guests from far away.** Yaldukita invites the party to his feast as strangers, so that his gifts are remembered on beaches his canoes do not reach.
 2. **Sitiqnush's price.** The Shell-Bead canoe master buying captives back on Yaldukita's beach cannot meet the price. Yaldukita offers the party the difference as a gift, which the party then owes.
-3. **Canoes from Gwemlasis.** Yaldukita sends the party to Thunderbird Beach for more war canoes, and asks it to learn on the way what the Eagle House has in its storehouses.
+3. **Canoes from Gwemlasis.** Yaldukita sends the party to Adze Beach for more war canoes, and asks it to learn on the way what the Eagle House has in its storehouses.
 4. **The Orca House at the feast.** Kwemulkita attends the third feast as a guest and means to free a slave before the Eagle House. Yaldukita wants the party to see that the evening stays his.
 5. **The girl's robes.** Yaldukita asks the party to bring him the twenty robes for the captive girl, and Ulsemhakwa sends the party to Falling Water to collect them.
 

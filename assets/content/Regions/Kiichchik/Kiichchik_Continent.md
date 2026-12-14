@@ -47,12 +47,12 @@ ORDER BY name.full COLLATE NOCASE
 
 ## The Nations of the North
 
-The north is held by five nations outside Kì'ìch'chik culture. Each is a confederacy of many towns or bands sharing a family of languages and a set of rites, and each has its own factions. They are rivals with standing grievances, and they are bound by the [[affiliation-redstncmpct|Red Stone Compact]], sworn over pipes of red stone and renewed each summer at a quarry where bloodshed is forbidden, to stand together when an outsider threatens one of them. All five stand outside Kì'ìch'chik society, keep their law and history in memory, and refuse Kì'ìch'chik speech and writing alike; Kì'ìch'chik scribes write about them as foreigners, and the script gives them no emblem glyphs.
+The north is held by five nations outside Kì'ìch'chik culture. Each is a confederacy of many towns or bands sharing a family of languages and a set of rites, and each has its own factions. They are rivals with standing grievances, and they are bound by the [[affiliation-redstncmpct|Red Stone Compact]], sealed by a night spent unarmed together in the hot spring of an island quarry where bloodshed is forbidden and by one drink shared among them, proved by the pieces of a red stone broken at dawn, and renewed each summer, to stand together when an outsider threatens one of them. All five stand outside Kì'ìch'chik society, keep their law and history in memory, and refuse Kì'ìch'chik speech and writing alike; Kì'ìch'chik scribes write about them as foreigners, and the script gives them no emblem glyphs.
 
 The south knows them by Kì'ìch'chik names, and the nation-names are exonyms its merchants and border scouts took from the animals on war-standards and camp-markings. These pages call each nation by its own description.
 
 [[affiliation-osetakona|Maple People]]
-: the Osetakona in their own tongue and Shik'ul Ch'akal, the Otter People, in the south's: farmers of the northeastern lakes and forests, governed by councils whose speakers the clan mothers name
+: the Osetakona in their own tongue and Shik'ul Ch'akal, the Otter People, in the south's: farmers of the northeastern lakes and forests, governed by councils whose speakers the longhouses choose each thaw at their sugar camps
 
 [[affiliation-tokchiaska|One Fire]]
 : Tokchi Aska in its own tongue; Ts'uma No'tun, the Ch'akun Ts'omalil ("Serpent People"), in Kì'ìch'chik: mound cities in the great river valley under Sun-born paramount chiefs, with seafaring provinces on the southern coasts

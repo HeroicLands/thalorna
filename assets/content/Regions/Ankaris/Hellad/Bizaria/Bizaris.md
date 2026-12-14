@@ -36,6 +36,16 @@ The heads of the twelve greatest guilds make up the [[affiliation-cncltwlvbzrs|t
 
 The [[affiliation-cncltwlvbzrs|Council of Twelve]] governs the town, whose workshops buy iron and copper from the mines of Órashion and silk thread from the eastern caravans.
 
+The chapterhouse of [[affiliation-panepistmm|The Academy]] in the town is divided over the treatises of [[being-dkhhrnbsrn|Dókhehran Fefes]] on the fall of the Helionite kingdoms. Its council has voted to close the restricted stacks to her at the end of the month, and its senior master, [[being-khezotontros|Kezoton Trosuskar]], who defends her theories, asks her to wait for the council's leave. A Helionite tablet brought back by an expedition that her patron, [[being-bufomazultch|Bufomazul Charzilzát]], paid for is claimed twice: by his first right of refusal on any artifact, and by Kezoton for the chapterhouse library.
+
+The hideworker [[being-krnzmrksns|Kreneze Vokoghis]] keeps her own workshop outside the [[affiliation-hideworkerscltv|Hideworkers' Collective]]. The Collective offers her a master's seat on its council if she trains her apprentices inside it and shares what she develops, and some of its members oppose the offer.
+
+## Hooks {#hooks}
+
+- **One volume before the month ends.** [[being-dkhhrnbsrn|Dókhehran Fefes]] needs one restricted volume copied while the stacks are still open to her, and [[being-khezotontros|Kezoton Trosuskar]] has asked her to wait for a leave that may never come.
+- **The tablet's keeper.** Dókhehran asks a party to carry the Helionite tablet either to the chapterhouse library or to [[being-bufomazultch|Bufomazul Charzilzát]] before his agents arrive, and which side receives it decides who reads it first.
+- **A seat on the Collective's council.** [[being-krnzmrksns|Kreneze Vokoghis]] wants to know which of the Collective's members oppose its offer, and why, before she answers it.
+
 ## See Also {#see-also}
 
 [[affiliation-byzarianlg|Bizarian League]]

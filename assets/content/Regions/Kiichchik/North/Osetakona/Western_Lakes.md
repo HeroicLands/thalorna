@@ -14,7 +14,7 @@ data:
   packFolder: osetakona
   government: osetakona
 
-# terran_analog: the upper Great Lakes, Lake Superior's Keweenaw Peninsula and Isle Royale for the copper, and the forest-prairie edge of Wisconsin and Minnesota for the Birch People
+# terran_analog: motifs: the upper great lakes with pure native copper on their shores and islands, and a forest that thins westward through oak openings into grassland
 ---
 
 ## Overview {#overview}
@@ -29,7 +29,7 @@ The westernmost lake is the [[place-tsknhkhnion|Copper Lake]], cold, deep and cl
 
 The lake is dangerous. Its storms come up in an hour, its water kills a swimmer with cold before he can drown, and its fogs hide the shore from a canoe a stone's throw out. The Copper People paddle it in big canoes with high ends, and they do not cross open water after the leaves turn.
 
-South and east of the Copper Lake the land softens into forest of birch, maple and pine, with small lakes in every hollow and rivers running south. The Birch People live here. Toward the southwest the trees thin into oak openings and then into tallgrass, and the villages there build double palisades. The grass belongs to the [[affiliation-tenlaya|Grass People]], and the [Red Quarry]{.name data-type="place/site"} lies out on it, a few days' walk from the Birch People's last villages.
+South and east of the Copper Lake the land softens into forest of birch, maple and pine, with small lakes in every hollow and rivers running south. The Birch People live here. Toward the southwest the trees thin into oak openings and then into tallgrass, and the villages there build double palisades. The grass belongs to the [[affiliation-tenlaya|Grass People]], and the [Red Quarry]{.name data-type="place/site"} lies on an island in a lake at its edge, a few days' walk from the Birch People's last villages.
 
 ## The Villages
 
@@ -42,11 +42,11 @@ The Copper People keep seven villages and the Birch People eleven, and the summe
 
 Copper goes east. It leaves Hammerstone as lumps, sheets and finished blades, crosses the lakes in the big canoes, comes over the portage at the falls into the [[place-kahsiotargn|Falls Country]] and goes on to every nation of the Grove and down the rivers to the [[affiliation-tokchiaska|One Fire]]. Furs and wild rice go with it. Coming the other way are dried fish and shell from the eastern shore, and maize, which the Copper People grow badly on their thin soil and buy from the Birch People.
 
-The Birch People's trade runs west as well. Every summer they meet the Grass People's bands at the forest's edge with maize, copper and birch canoes, and take robes, dried meat and red stone from the quarry in return. In a year when the bands raid instead, the same villages are the ones burned.
+The Birch People's trade runs west as well. Every summer they meet the Grass People's bands at the forest's edge with maize, copper and birch canoes, and take robes and dried meat in return. In a year when the bands raid instead, the same villages are the ones burned.
 
 ## Current Situation {#present}
 
-The Copper People sell copper to the One Fire, which uses it for the plates and headdresses of its Suns and for the war clubs it carries into the River People's valleys. The River People have asked the great council three times to stop the trade, and three times the Copper People have refused to agree. A council of the Grove decides nothing until every nation agrees, so the copper still goes south, and the River People still bury dead killed under copper blades.
+The Copper People sell copper to the One Fire, which uses it for the plates and headdresses of its Holders and for the war clubs it carries into the River People's valleys. The River People have asked the great council three times to stop the trade, and three times the Copper People have refused to agree. A council of the Grove decides nothing until every nation agrees, so the copper still goes south, and the River People still bury dead killed under copper blades.
 
 ## See Also {#see-also}
 

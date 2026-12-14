@@ -36,7 +36,15 @@ Relations with Nesthiros stay perpetually tense, with commercial rivalry, occasi
 
 ## Current Situation {#present}
 
-The merchant consortia that own the harborfront warehouses govern the town, and its rivalry with [[place-nesthiros2|Nesthiros]] reaches the League's councils as careful posturing.
+The merchant consortia that own the harborfront warehouses govern the town, and its rivalry with [[place-nesthiros2|Nesthiros]] reaches the League's councils as careful posturing. This season the posturing has a fight behind it: a merchantman of Krisamar and one of Nesthiros have fought off the coast, and the Chair of the Consortia, [[being-selvazhenaam|Selvazhena Amforakit]], wants the Krisamar crew's accounts sealed before Nesthiros lays its own before the League council. Someone is buying warehouses on the harborfront through a front man, a few at a time, and the chair goes with the most frontage.
+
+The yard of the master shipwright [[being-grgrsfthympls|Trufios Veghekos]] builds the joint fleet's warships under a standing contract with Admiral [[being-yulizehrankh|Yulizehran Kalkakit]], and the shipwrights of Nesthiros press the League council to move the work to their own yards.
+
+## Hooks {#hooks}
+
+- **A crew in the taverns.** [[being-selvazhenaam|Selvazhena Amforakit]] wants the Krisamar crew found in the harbor taverns, where they scattered as soon as they landed, and their accounts sealed before Nesthiros's are read.
+- **The front man.** Selvazhena wants to learn who pays for the harborfront warehouses before the buyer's frontage passes hers and the chair goes with it.
+- **The warship contract.** [[being-grgrsfthympls|Trufios Veghekos]] needs his yard's work defended before the League council while Nesthiros's shipwrights press to take it.
 
 ## See Also {#see-also}
 

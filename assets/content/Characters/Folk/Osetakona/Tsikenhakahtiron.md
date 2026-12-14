@@ -46,11 +46,11 @@ Tsikenhakahtiron, Holds Copper, of the Otter clan, is the speaker of [[place-kah
 
 Hammerstone sells copper to the traders of the [[affiliation-tokchiaska|One Fire]] every summer, by way of the [[place-kahsiotargn|Falls Country]] and the rivers south, and the One Fire's warriors carry copper-headed clubs into the valleys of the River People. The River People's speakers have asked the great council three times to stop the trade, and three times Hammerstone has refused to agree. A council of the Grove decides nothing until every nation agrees, so the copper still goes south. Copper, Tsikenhakahtiron says, is the Copper People's maize, and a village does not stop planting because someone might steal its corn. The River People's speakers answer that it is their corn being stolen.
 
-His clan mother, [[being-kenrisatsiotie|Kenrisatsiotie]], has not told him which answer she wants him to give at the next council, and the village knows she is thinking about it.
+His kettle holder, [[being-kenrisatsiotie|Kenrisatsiotie]], has not told him which answer she wants him to give at the next council, and the village knows she is thinking about it.
 
 ## Background
 
-He is the son of an Otter clan woman of Hammerstone and learned the smith's trade as his mother's brother's apprentice, choosing a hammerstone before he touched copper. He made throat plates for the speakers of the Kettle until the Copper People named him their own speaker on the great council.
+He is the son of an Otter clan woman of Hammerstone and learned the smith's trade as his mother's brother's apprentice, choosing a hammerstone before he touched copper. He made throat plates for the speakers of the Kettle until the Otter longhouses of Hammerstone chose him their own speaker on the great council.
 
 ## Psyche
 
@@ -75,7 +75,7 @@ An even voice
 
 ### Weaknesses
 
-His clan mother's silence
+His kettle holder's silence
 : Kenrisatsiotie has not told him which answer she wants, and he cannot be sure he is speaking for his village.
 
 The River People
@@ -89,7 +89,7 @@ The smiths of Hammerstone, the copper traders who go south to the One Fire every
 
 ### Patrons
 
-[[being-kenrisatsiotie|Kenrisatsiotie]], clan mother of the Hammerstone smiths, who named him her clan's speaker and can take the title back. [[being-liyahi|Liyahi]], Mound Chief of Two Rivers, is a client: he buys Hammerstone's copper at his landing, and a war would close it.
+[[being-kenrisatsiotie|Kenrisatsiotie]], kettle holder of the Hammerstone smiths, at whose kettle the Otter longhouses chose him their speaker, and who can call them back to choose again. [[being-liyahi|Liyahi]], Mound Chief of Two Rivers, is a client: he buys Hammerstone's copper at his landing, and a war would close it.
 
 ### Enemies
 
@@ -102,5 +102,5 @@ The smiths of Hammerstone, the copper traders who go south to the One Fire every
 ## Plot Hooks
 
 1. **A throat plate.** A party that wants a throat plate of the Grove's best work comes to Tsikenhakahtiron, who makes it and asks where the party has been.
-2. **The fourth asking.** The River People's speakers ask the great council a fourth time to stop the copper trade. Tsikenhakahtiron asks the party to learn, before the council, whether his clan mother means him to refuse. The question ends at Kenrisatsiotie's hearth, where she asks the party which answer a buyer outside the One Fire would give.
+2. **The fourth asking.** The River People's speakers ask the great council a fourth time to stop the copper trade. Tsikenhakahtiron asks the party to learn, before the council, whether his kettle holder means him to refuse. The question ends at Kenrisatsiotie's hearth, where she asks the party which answer a buyer outside the One Fire would give.
 3. **Another market.** Tsikenhakahtiron asks the party to find a buyer for Hammerstone's copper who does not carry it into the River People's valleys, so that he can keep the trade and give the River People something. Liyahi's landing is the market he would lose.

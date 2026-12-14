@@ -12,7 +12,7 @@ data:
       until: ~538
       stated: {calendar: commoncal, text: "from about 529 to 538 AF"}
       kind: war
-      depth: region
+      depth: world
       sources:
         - affiliation-kngdmprvnz
         - place-provenzrgn

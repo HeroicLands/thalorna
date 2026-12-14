@@ -46,7 +46,7 @@ Its wings grow from its back behind the shoulders: wide, bat-like membranes on l
 
 The head is broad and flat, with a short muzzle and a meat-eater's teeth, two large dark eyes, and big movable ears like a bat's. A crest of coarse dark bristles runs from the crown down the neck. Under the jaw hangs a throat sac that swells when a Wyrmhand speaks the low voice. The hide is leathery and close-grained, dusky olive to dark brown, and paler on the belly.
 
-Wyrmhands are male and female, lay eggs, and pair for life more often than not. The [[being-wyrmhand|Wyrmhand]] note gives the body's figures for play.
+Wyrmhands are male and female, lay eggs, and pair for life more often than not. The game figures for the body are given under [[being-wyrmhand|Wyrmhand]].
 
 ### Senses {#senses}
 
