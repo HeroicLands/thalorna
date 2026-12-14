@@ -25,6 +25,26 @@ data:
               the bureaus of the capital take the shape they keep, and the oldest archives of months date from these reigns
             knowledge: named
       who: [{ref: affiliation-rethsaar, role: actor}]
+    - id: gezuzneri
+      when: -121
+      stated: {calendar: khelathclndr, text: "1990 CM"}
+      kind: accession
+      depth: local
+      sources: [lore-garauu, lore-seahouse]
+      summary: >-
+        Gez'Uzner I of Gezer'Kuru is crowned in 1990 ST, the first Gar-Au the list measures to the month.
+      standing: attested
+      where: {locus: [place-galezkara]}
+    - id: githelretha
+      when: -86
+      stated: {calendar: khelathclndr, text: "2025 CM"}
+      kind: accession
+      depth: local
+      sources: [lore-garauu, lore-qalezusanction]
+      summary: >-
+        The queen Gith'el'Retha I of Amqelu'Gatau is crowned in 2025 ST. She sanctions Qalezu about 2030 ST.
+      standing: attested
+      where: {locus: [place-galezkara]}
 ---
 
 The Count of Months is the age in which the empire learns to write down how long things took. Before it, the king-list gives a reign in years and trusts the reader; from 1990 ST (121 BF) it gives the months beside the years, and a clerk who wants to know whether a flood was entered in the first reign or the second can finally find out.
@@ -46,6 +66,16 @@ Amqelu'Gatau
 : the queen Gith'el'Retha I, crowned 2025 ST (86 BF).
 
 The age holds fourteen houses and sixty-four reigns in all. The reigns are short, as befits a count of months: sixty-four of them share the age's 211 years, about three years each. The Keepers give the rest as the list gives them: a house, a run of reigns, and the months of each.
+
+## Reigns
+
+The Keepers' abstract names two Gar-Auu of the age with their crowning years, and gives the other sixty-two reigns without names.
+
+| Gar-Au                                  | Reign as the list gives it            | Source                                                                    | Standing     | Remembered for                                                       |
+| --------------------------------------- | ------------------------------------- | ------------------------------------------------------------------------- | ------------ | -------------------------------------------------------------------- |
+| Gez'Uzner I, of Gezer'Kuru              | crowned 1990 ST (121 BF)              | [[lore-garauu\|Gar-Auu]], [[lore-seahouse\|the Closing of the Sea House]] | attested     | the first reign the list measures to the month; the weigh-house rule |
+| Gith'el'Retha I, queen, of Amqelu'Gatau | crowned 2025 ST (86 BF)               | [[lore-garauu\|Gar-Auu]], [[lore-qalezusanction\|the Sanction of Qalezu]] | attested     | sanctions Qalezu as the bureaus' hand about 2030 ST                  |
+| The other sixty-two reigns of the age   | names and crowning years not recorded | [[lore-garauu\|Gar-Auu]]                                                  | not recorded |                                                                      |
 
 ## Its End
 

@@ -26,6 +26,17 @@ data:
             knowledge: named
       who: [{ref: affiliation-azletkutu, role: actor}]
       unresolved: [whether the lengths the list gives the early reigns were ever counted in years]
+    - id: zabuzner
+      when: -1580
+      stated: {calendar: khelathclndr, text: "531 FT"}
+      until: -1491
+      kind: accession
+      depth: local
+      sources: [lore-garauu, lore-sacredhand]
+      summary: >-
+        Zab'Uzner, the fifth Gar-Au of the First House, takes the throne in 531 ST by the Keepers' list, ninety years before the house closes. The priesthood of Reth'Sa'ar fixes the sacred hand in his reign.
+      standing: single-source
+      where: {locus: [place-zugernome]}
 ---
 
 The First Tablets are the oldest age [[lore-khelathclndr|the Khelathi count]] names, and the [[lore-garauu|king-list]] says almost nothing about it. Eleven Gar-Auu fill a thousand years, and each stands in the list as a name, a length and the formula _his deeds are the god's_. Schoolrooms and storytellers know the same thousand years as the Age of Divine Kings and the First Age.
@@ -46,6 +57,24 @@ The second house, [[affiliation-azletkutu|Azlet'Kutu]], takes the throne in 621 
 - Azlet'Kutu: [Kuz'el'Psaqa]{.name data-type="being/npc"} (100), [Legir'Uqa]{.name data-type="being/npc"} (80), [Gul'el'Psaqa]{.name data-type="being/npc"} (70), [Amqel'Uqa II]{.name data-type="being/npc"} (60), [Gez'el'Retha II]{.name data-type="being/npc"} (50) and [Lin'Uzner]{.name data-type="being/npc"} (26).
 
 The lengths are round, and they sum end to end, with none of the shared year a real succession leaves between one reign and the next. The Keepers do not dispute the arithmetic of the foreign scholars who count the age on their fingers. The tablets are the god's, and the house does not correct the god.
+
+## Reigns
+
+The Keepers' list gives each reign of the age as a length, and the lengths run end to end. Three crowning years are known: the first Gar-Au's in 1 ST, Zab'Uzner's in 531 ST and Kuz'el'Psaqa's in 621 ST. The other eight reigns have a length and no crowning year.
+
+| Gar-Au                                                          | Reign as the list gives it                                                  | Source                                                                       | Standing      | Remembered for                                                                   |
+| --------------------------------------------------------------- | --------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ------------- | -------------------------------------------------------------------------------- |
+| The first Gar-Au of the First House, entered by his title alone | crowned 1 ST (2110 BF); 150 years                                           | [[lore-garauu\|Gar-Auu]], [[lore-qettelgu\|the Qet Telgu]]                   | single-source | standing on the mound of Yath-Telgu, when the valley that "was many" becomes one |
+| Amqel'Uqa                                                       | 150 years; crowning year not recorded                                       | [[lore-garauu\|Gar-Auu]]                                                     | single-source |                                                                                  |
+| Gez'el'Retha                                                    | 110 years; crowning year not recorded                                       | [[lore-garauu\|Gar-Auu]]                                                     | single-source |                                                                                  |
+| Legir'el'Psaqa                                                  | 120 years; crowning year not recorded                                       | [[lore-garauu\|Gar-Auu]]                                                     | single-source |                                                                                  |
+| Zab'Uzner                                                       | reign runs from 531 ST (1580 BF) to 620 ST; 90 years                        | [[lore-garauu\|Gar-Auu]], [[lore-sacredhand\|the Fixing of the Sacred Hand]] | single-source | the fixing of the sacred hand and the classical register of the language         |
+| Kuz'el'Psaqa, first of Azlet'Kutu                               | house takes the throne in 621 ST (1490 BF); 100 years                       | [[lore-garauu\|Gar-Auu]]                                                     | single-source |                                                                                  |
+| Legir'Uqa                                                       | 80 years; crowning year not recorded                                        | [[lore-garauu\|Gar-Auu]]                                                     | single-source |                                                                                  |
+| Gul'el'Psaqa                                                    | 70 years; crowning year not recorded                                        | [[lore-garauu\|Gar-Auu]]                                                     | single-source |                                                                                  |
+| Amqel'Uqa II                                                    | 60 years; crowning year not recorded                                        | [[lore-garauu\|Gar-Auu]]                                                     | single-source |                                                                                  |
+| Gez'el'Retha II                                                 | 50 years; crowning year not recorded                                        | [[lore-garauu\|Gar-Auu]]                                                     | single-source |                                                                                  |
+| Lin'Uzner                                                       | 26 years; crowning year not recorded; the house closes in 1006 ST (1105 BF) | [[lore-garauu\|Gar-Auu]]                                                     | single-source | the first reign of a length a man could live                                     |
 
 ## Its End
 

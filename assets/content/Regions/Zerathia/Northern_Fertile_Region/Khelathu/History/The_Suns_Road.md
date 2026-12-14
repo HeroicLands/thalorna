@@ -25,6 +25,16 @@ data:
               an upriver house gathers a following here that will crown its own Gar-Au in the city in 1462 ST
             knowledge: named
       who: [{ref: affiliation-empireakhlth, role: actor}]
+    - id: anlaghelqari
+      when: -1105
+      stated: {calendar: khelathclndr, text: "1006 SR"}
+      kind: accession
+      depth: local
+      sources: [lore-garauu, lore-crossmound]
+      summary: >-
+        Anlagh'el'Qar I of Zu'Amqeletu is crowned in 1006 ST, the first Gar-Au of the age. He lays out the road on the solstice line and proclaims the sightline law.
+      standing: attested
+      where: {locus: [place-galezkara]}
 ---
 
 The Sun's Road is the age in which the capital was drawn. Everything a visitor to [[place-galezkara|Galezkara]] still follows with the eye, the straight road from the living city to the island to the necropolis, was laid in its opening reign, and the Keepers name the age for the road and not for any king.
@@ -41,6 +51,15 @@ The city grows on the road. The oldest quarters pile up on [[place-zuleri|Zu-Ler
 
 - Zu'Amqeletu: the first house of the age, and the first to rule from Galezkara. Anlagh'el'Qar I is crowned in 1006 ST (1105 BF).
 - The eight houses after it are entered as [The Middle Count]{.name data-type="lore/history"} enters all its houses, by a run of reigns and a closing formula. Their Ways lie in the necropolis at Zu-Gezer, ranked from the river outward.
+
+## Reigns
+
+The age holds forty-one reigns in nine houses. The Keepers' abstract names one Gar-Au of the age and his crowning year, and gives the other forty reigns without names.
+
+| Gar-Au                                            | Reign as the list gives it            | Source                                                                   | Standing     | Remembered for                                                                                                   |
+| ------------------------------------------------- | ------------------------------------- | ------------------------------------------------------------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------- |
+| Anlagh'el'Qar I, of Zu'Amqeletu                   | crowned 1006 ST (1105 BF)             | [[lore-garauu\|Gar-Auu]], [[lore-crossmound\|the Crossing to the Mound]] | attested     | the crossing to the mound, the Sun's Road on the solstice line, and the law that nothing stands in its sightline |
+| The other forty reigns of the age, in nine houses | names and crowning years not recorded | [[lore-garauu\|Gar-Auu]]                                                 | not recorded |                                                                                                                  |
 
 ## Its End
 

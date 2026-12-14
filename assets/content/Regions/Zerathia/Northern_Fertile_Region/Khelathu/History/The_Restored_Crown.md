@@ -20,6 +20,36 @@ data:
       standing: attested
       where: {locus: [place-galezkara]}
       who: [{ref: affiliation-empireakhlth, role: actor}]
+    - id: anlethuqai
+      when: -321
+      stated: {calendar: khelathclndr, text: "1790 RC"}
+      kind: accession
+      depth: local
+      sources: [lore-garauu, lore-sunhouse]
+      summary: >-
+        Anleth'Uqa I of Thelqen'Relu, the house of the sun, is crowned in 1790 ST and lays out Magu-Thelqen as a new capital.
+      standing: attested
+      where: {locus: [place-maguathen]}
+    - id: anlethuqaii
+      when: -303
+      stated: {calendar: khelathclndr, text: "1808 RC"}
+      kind: accession
+      depth: local
+      sources: [lore-garauu, lore-sunhouse]
+      summary: >-
+        Anleth'Uqa II, son of Anleth'Uqa I, is crowned in 1808 ST and rules from Magu-Thelqen until the house is gone by 1822.
+      standing: attested
+      where: {locus: [place-maguathen]}
+    - id: gulelretha
+      when: -151
+      stated: {calendar: khelathclndr, text: "1960 RC"}
+      kind: accession
+      depth: local
+      sources: [lore-garauu, lore-searaiders]
+      summary: >-
+        Gul'el'Retha, the chief of the sea-raiders, is crowned in 1960 ST, the first Gar-Au of the house of Malu'Thenoru.
+      standing: attested
+      where: {locus: [place-galezkara]}
 ---
 
 The Restored Crown is the Keepers' name for the years in which the throne sat at [[place-galezkara|Galezkara]] with no rival and no conqueror on it, apart from thirty years at the very end. A schoolroom in the valley teaches it as the age of tidy lists: reign follows reign, the list gives lengths a human life can hold, and the priesthood has no need to explain a crowning.
@@ -38,6 +68,20 @@ The age ends in two strokes. In 1960 ST (151 BF) raiders from across the sea bur
 - Thelqen'Relu, the house of the sun: [Anleth'Uqa I]{.name data-type="being/npc"}, crowned 1790 ST (321 BF), and his son [Anleth'Uqa II]{.name data-type="being/npc"}, crowned 1808 ST (303 BF).
 - Malu'Thenoru, the sea-raiders: [Gul'el'Retha]{.name data-type="being/npc"}, crowned 1960 ST (151 BF), and two reigns after him that the Keepers' abstract does not name.
 - The other houses of the age rule from Galezkara, and the list gives them as it gives all [The Middle Count]{.name data-type="lore/history"}: a house, a run of reigns and a closing formula. The royal necropolis at [[place-zugezer|Zu-Gezer]] holds their Ways, but not the sun-house's, which lies in its own city.
+
+## Reigns
+
+The list holds sixty-one reigns from 1671 to 1960 ST and three for the sea-raiders' house. The Keepers' abstract names and dates the Gar-Auu below, and gives the other reigns without names.
+
+| Gar-Au                                     | Reign as the list gives it                                                | Source                                                                      | Standing     | Remembered for                                                                      |
+| ------------------------------------------ | ------------------------------------------------------------------------- | --------------------------------------------------------------------------- | ------------ | ----------------------------------------------------------------------------------- |
+| Gez'el'Retha III, of Azlet'Ralu            | crowned 1671 ST (440 BF)                                                  | [[lore-garauu\|Gar-Auu]], [[lore-hillhouse\|the Closing of the Hill House]] | attested     | the first use of the name since the First Tablets: the crown is the old crown again |
+| The reigns between 1671 and 1790 ST        | names and crowning years not recorded                                     | [[lore-garauu\|Gar-Auu]]                                                    | not recorded |                                                                                     |
+| Anleth'Uqa I, of Thelqen'Relu              | crowned 1790 ST (321 BF)                                                  | [[lore-garauu\|Gar-Auu]], [[lore-sunhouse\|the Sun-House at Magu-Thelqen]]  | attested     | lays out Magu-Thelqen and moves the court there                                     |
+| Anleth'Uqa II, his son                     | crowned 1808 ST (303 BF); the house is gone by 1822 ST (289 BF)           | [[lore-garauu\|Gar-Auu]], [[lore-sunhouse\|the Sun-House at Magu-Thelqen]]  | attested     | keeps the court at Magu-Thelqen                                                     |
+| The other reigns of the age before 1960 ST | names and crowning years not recorded                                     | [[lore-garauu\|Gar-Auu]]                                                    | not recorded |                                                                                     |
+| Gul'el'Retha, of Malu'Thenoru              | crowned 1960 ST (151 BF)                                                  | [[lore-garauu\|Gar-Auu]], [[lore-searaiders\|the Sea-Raiders' Throne]]      | attested     | the sea-raiders' chief, crowned once Galezkara is in their hands                    |
+| The second and third of Malu'Thenoru       | names and crowning years not recorded; the third dies in 1990 ST (121 BF) | [[lore-garauu\|Gar-Auu]]                                                    | not recorded |                                                                                     |
 
 ## Its End
 
