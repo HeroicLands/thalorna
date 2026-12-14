@@ -12,6 +12,7 @@ data:
     - id: succession
       when: ~309
       until: ~325
+      stated: {calendar: commoncal, text: "about 309 to about 325 AF"}
       kind: accession
       depth: region
       sources:

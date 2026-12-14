@@ -64,6 +64,15 @@ data:
       unresolved:
         - the commander's Vilérian name, which neither record gives
         - which senatorial house will not speak of him
+    - id: barnakis
+      when: ~282
+      kind: accession
+      depth: region
+      stated: {calendar: commoncal, text: "about 282 AF"}
+      sources: [affiliation-vylarinmpr]
+      summary: >-
+        Barnakis begins his reign as Orzas. He spends its first fifteen years on the Empire's other frontiers before he sends the field army across the sea.
+      standing: single-source
 ---
 
 An archivist at the [[affiliation-imperialoffices|Imperial Offices]], asked by a visiting scholar for the muster rolls of the year 297, brings the roll and lays it on the table open at the right place. The strongest field army in the [[affiliation-vylarinmpr|Empire]] is entered in full, legion by legion, as it embarks. Its return is not entered, and the archivist does not offer a reason. "The roll ends at the quay," he says. "What happened after is in the other column."

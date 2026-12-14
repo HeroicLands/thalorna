@@ -11,6 +11,7 @@ data:
   events:
     - id: restoration
       when: ~326
+      stated: {calendar: commoncal, text: "about 326 AF"}
       kind: accession
       depth: region
       sources:

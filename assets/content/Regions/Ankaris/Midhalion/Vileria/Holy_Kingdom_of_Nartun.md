@@ -114,6 +114,28 @@ data:
     ordoarcanis: nemesis
     blackflame: nemesis
   packFolder: vylaria
+  events:
+    - id: daronos
+      when: ~144
+      kind: accession
+      depth: region
+      stated: {calendar: commoncal, text: "about 144 AF"}
+      sources: [affiliation-hlykngdmnrtm, lore-nartumrefuse, place-nartum]
+      summary: >-
+        The high priesthood of Nartun anoints Daronos, the first king of the kingdom it founds when it withdraws from imperial obedience. Every later king is of the house descended from him.
+      standing: attested
+    - id: kelvaras
+      when: ~629
+      kind: accession
+      depth: local
+      stated: {calendar: commoncal, text: "eleven years crowned in 640 AF"}
+      sources: [affiliation-hlykngdmnrtm, being-klvrsdrns, place-nartum]
+      summary: >-
+        The Holy Mother Ilvenas Sarkelis refuses the elder cousin of the royal house for a winter and then anoints the younger, Kelvaras Daronis, after the old king dies without a son.
+      standing: reconstructed
+      unresolved:
+        - the year of the anointing
+        - which the notes give only as eleven years before the present
 sohl: {system: {commonSkills: [vylarilng]}}
 ---
 
@@ -180,6 +202,17 @@ The kingdom was made by one refusal. Before it, [[place-nartum|Nartun]] was the 
 About 144 the high priesthood of Nartun withdrew from imperial obedience ([[lore-nartumrefuse|Nartun Refuses the Empire]]). It anointed a king of its own, [Daronos]{.name data-type="being/npc"}, the first to take the throne from the priesthood's hand, and raised the Order of the Sacred Flame to hold the city's walls and the land around it. The legions sent to bring the city back reached it in the autumn, found its gates shut and its knights on the walls, and turned back at the first winter. No Orzas has sent a second army.
 
 The kingdom keeps the shape the break gave it. Its people speak an older Vilari as a mark of the break, the Arcane Order has had no place in it, and its knights keep the old word for the god's fire that the Black Flame also uses. Its kings are of the house descended from Daronos, and the high priesthood has deposed some of them, so every king knows the names of the deposed. When the last king died without a son, the high priests divided between his two cousins, and the Holy Mother refused the elder for a winter and then anointed the younger, Kelvaras Daronis, who has reigned eleven years since.
+
+### The Kings {#kings}
+
+The notes name two kings of Nartun. A year the notes do not give reads "not recorded".
+
+| King                                   | Reign as the notes state it                                                                                                               | Source                                           | Standing      |
+| -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | ------------- |
+| Daronos                                | The first king, anointed about 144 when the high priesthood withdraws from imperial obedience. The end of his reign is not recorded.      | [[lore-nartumrefuse\|Nartun Refuses the Empire]] | attested      |
+| The kings after Daronos                | Names not recorded; reigns not recorded. All are of the house descended from him, and the high priesthood has deposed some of them.       | this note                                        | single-source |
+| The last king before Kelvaras, unnamed | Dies without a son. His name, his accession and the year of his death are not recorded.                                                   | this note                                        | single-source |
+| Kelvaras Daronis                       | Anointed about 629 and eleven years crowned in 640. The Holy Mother refuses his elder cousin Ormelas for a winter before she anoints him. | [[being-klvrsdrns\|Kelvaras Daronis]]            | reconstructed |
 
 ## Hooks {#hooks}
 
