@@ -408,3 +408,17 @@ Reasoning
 
 Creativity
 : 5-8 (1d4+4)
+
+## Plot Hooks
+
+1. **The stable that lost its birds.** A hippogriff that is beaten or caged leaves at the first chance and does not return to that house, and the steppe people hold the man who drove one off to have earned whatever follows. A house on the [[place-velanthrgn|Velanthian]] frontier has lost two of its three, the neighbors blame its stable-master, and the house hires a party to learn who struck the birds and where they went.
+2. **The unmown field.** The Hosts leave a field unmown for the pair that summers on their grass. A landholder new to the frontier wants the field cut, and the headman who has talked to the same pair for twenty years asks a party to speak for the birds before the Host meets.
+3. **A bird raised to the hand.** A lord on the shores of the inland sea wants a hippogriff raised to the hand, and the bond is the bird's to give and to keep. He hires a party to find a pair nesting on the [[place-graznmntns|Grazian]] pastures and watch it until the young are old enough to come near people.
+
+:::secret
+
+- **It does not fight if it can leave.** It takes off at the first threat and does not tire; a pursuit on the ground or in the air does not run it down. It strikes from the air only if it must, and climbs out before anything can answer.
+- **A cage does not hold it.** One that is beaten or caged leaves at the first chance and does not come back to that house.
+- **Kindness does.** It learns names and faces, follows a few plain words and keeps a kindness in mind for years. It chooses a rider freely and may refuse one without grudge.
+- **When it stays.** It stays and fights for a bonded rider in danger, and a pair with young on the ground meet a wolf pack together. Then it rears and strikes down with both forelegs and kicks behind as it backs away.
+  :::

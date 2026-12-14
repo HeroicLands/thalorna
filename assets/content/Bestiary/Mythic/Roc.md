@@ -369,3 +369,18 @@ Reasoning
 
 Creativity
 : 5-8 (1d4+4)
+
+## Plot Hooks
+
+1. **The Roc, or a roc.** The plateau tribes speak of the Roc of the north face as if there were one, and the guides of the high passes say there are a few. A caravan master out of [[place-vedyarargn|Vedyara Region]] wants to know which bird holds the ridges his strings cross before he sets his prices for the season, and hires a party to find the guides who know.
+2. **The feather over the door.** A roc's flight feather found under a ridge is hung over a shrine door. A shrine in the foothills lost its feather to rot, and its keepers want another, which means a search of the ridges in the weeks when the bird is not seen.
+3. **The party that shot at it.** A roc remembers a party that shot at it. The guides of one pass will not take a trader's string, because a hand with that string loosed an arrow at the bird years ago and they hold that the bird has not forgotten it. The trader hires a party to take his goods over by another road, or to clear his name with the guides.
+
+:::secret
+
+- **Cover.** In the open there is no defense. A party under an overhang or in a narrow gully cannot be stooped on, and that is the whole of a traveler's defense.
+- **The taken animal.** It stoops again and again at a party on an open ridge until something is taken. A string that loses one mule and lets it go is not followed.
+- **Arrows.** It ignores arrows that do not reach anything vital, and its plumage turns most arrows and blades. A wound that drives it off heals, and it is flying again in days.
+- **The hours.** It hunts by day. The guides cross open ridges at dawn and dusk, keep the animals under the crags in the hours it hunts, and stop the string under cover when its shadow crosses a valley.
+- **The nest.** A nesting roc attacks anything that comes near its peak and a good deal that does not. Forced to the ground by a wound or in defense of the nest, it fights with beak and talons and does not flee unless badly hurt.
+  :::

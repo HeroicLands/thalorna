@@ -414,3 +414,17 @@ Reasoning
 
 Creativity
 : 6-9 (1d4+5)
+
+## Plot Hooks
+
+1. **A pass no pair holds.** The guides of the Grazian roads reckon a crossing by which pair's country it runs through, and a wandering gryphon looks for a range of its own. A guide-clan's string has waited a week at the foot of a pass that a lone gryphon has taken to circling, and the guide-mother hires a party to learn whether it means to settle there or move on.
+2. **What the eyrie holds.** An eyrie keeps worked metal the gryphon took from the dead and from the living, and nobody robs one twice. A family in the [[place-nrdlndsrgn|Nordlands]] wants a drowned kinsman's sword-hilt back from a ledge no man can climb to, and the [[place-pssshrines|Pass-Shrines]] will not have the pair that holds it hunted.
+3. **The herder it watches.** A herder of the northern caribou clans says a gryphon has watched her from the same crag all season. The tales of the passes keep the names of bonded riders and nobody living has seen one, and a keeper of those tales hires a party to stay with her through the summer and see what the gryphon does.
+
+:::secret
+
+- **The eyrie.** It kills those who climb toward the eyrie and lets pass those who do not. A string kept to the road under the crag, with the goat left on the rock, is let through.
+- **Numbers.** Against many it stays high, strikes the weak and the separated, and leaves if the odds turn; it does not die for a meal. A party that keeps together and leaves no one at its edge gives it nothing to take, and it goes. Only in defense of the eyrie or the young does it fight until it cannot.
+- **The ground.** In the air nothing but another gryphon matches it. It lands for a foe it respects, and there it fights with both fore-talons, circling and using rock and slope, and takes to the air again when that serves it.
+- **Memory.** It remembers a face, and it holds a grudge for life and gratitude for as long. A man who wronged it is remembered for it, and so is a man who was kind to it.
+  :::

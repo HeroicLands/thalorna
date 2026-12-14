@@ -360,3 +360,17 @@ Reasoning
 
 Creativity
 : 5-8 (1d4+4)
+
+## Plot Hooks
+
+1. **What comes down from the hold.** A bad drake that has learned to take sheep is reported to the valley elders, who send to the [[lore-flkkhazar|Khazari]] at [[place-vorgald|Vorgald]], and something comes down from the hold and the drake is not seen again. A shepherd family in the Vardain Valleys cannot wait for the hold's answer and hires a party to shelter the flock in the days before it comes.
+2. **The skin for the gate.** At [[place-caerwynd|Kaerwiind]] a drake's skin hung on the gate is a soldier's proof of the passes. A young soldier has gone up toward the Sùndòrfells without leave to get one, and his sergeant hires a party to bring him back.
+3. **The rear of the string.** The smugglers who carry goods over the Sùndòrfells keep a man at the back watching the cliffs, and they go under an overhang when they hear rocks falling. A band that has lost three ponies in a season to rockfall hires a party to ride at the back for a crossing.
+
+:::secret
+
+- **Level ground.** Its wings cannot lift it from flat ground. It fights from ledges and from above, and when a fight goes against it, it runs to the nearest drop and glides away. Away from any drop it has no way out.
+- **Overhangs.** It pushes loose slabs onto prey it cannot reach, and it lures pursuers onto loose ground. A party goes under an overhang when it hears rocks falling and does not climb toward a lair.
+- **Roofs.** It follows the flocks down with the first snow, and the shepherds' folds with roofs of turf keep it off the flocks.
+- **Memory.** It remembers a man who hurt it and the path he came by.
+  :::

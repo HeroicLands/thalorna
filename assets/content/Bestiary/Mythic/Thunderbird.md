@@ -365,3 +365,17 @@ Reasoning
 
 Creativity
 : 5-8 (1d4+4)
+
+## Plot Hooks
+
+1. **Held at the hearth.** A guide-mother of the [[affiliation-osketguides|Osket]] who sees the thunderbird circling the summit at first light holds the caravan at the hearth, whatever the cloud is doing, and does not explain. A merchant on the plain pays by the day and will break his contract in a week, and he hires a party to learn what the lineage reads in the bird before he does.
+2. **The goat on the ledge.** The keepers of the [[affiliation-svapnasarisameja|Svapnasari-sameja]] leave a goat on a ledge above the shrine-tower and say the bird takes it. A keeper new to the tower doubts it, and asks a party to watch the ledge through a storm night and say what comes.
+3. **The man who shot at it.** The thunderbird knows the men who have shot at it, and an archer who loosed at it last season has joined a string for the monsoon crossing. The guide-mother will not take the string with him in it, and he asks a party to take him over the Southern Wall by another road.
+
+:::secret
+
+- **Rock.** A man on the ground has no way to escape it except by getting under rock; the Osket keep the mules hobbled close under overhangs on the high road and light no fires in the open on a storm day. On the ground it is clumsy and heavy, and it does not stay on the ground to fight if it can avoid it.
+- **Storms.** It hunts best in the worst weather, when the wind gives it lift and the cloud gives it cover. It hunts in daylight as well, but the storm is where it is strongest.
+- **The eyrie.** A thunderbird defending its eyrie attacks anything coming up the mountain, over and over, until the climbers are dead or gone.
+- **Arrows.** Missiles anger it more than they hurt it, and a man who has shot at it is the one it comes for. It heals wounds that would kill any other creature, and a bird shot and driven off one season is back on its peak the next.
+  :::

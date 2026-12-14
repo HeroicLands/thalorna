@@ -373,3 +373,17 @@ Reasoning
 
 Creativity
 : 11-14 (1d4+10)
+
+## Plot Hooks
+
+1. **The lowest spring tide.** Every generation some young man takes a boat out at the lowest spring tide to look at the sunken city, and most come back. A fisherman's son of [[place-durvolka|Durvolka]] has been asking the harbor tellers what lies at the bottom of the stair, and he knows the date of the tide. His mother hires a party to go with him or ahead of him.
+2. **The lamps.** A priest of the [[affiliation-arldnpnthn|Aureldian Pantheon]] blesses the Durvolka fleet each spring with lamps, and the drake keeps clear of a lit fleet. A Durvolka boat that worked the fishing grounds round the ruin after dark without lamps has come home with its nets cut as if by a blade, and the Pantheon priest who blesses the fleet asks a party to carry lamps out to those grounds before the dark of the moon.
+3. **The tide-tables.** A treasure-hunter from inland has bought a boat and wants the tellers' tide-tables for the sunken city. The tellers will not sell them, and the harbor wants a party to go with him so that the names told to the next young man do not grow longer.
+
+:::secret
+
+- **Light.** It shuns strong light. A lit fleet is let alone.
+- **Passages.** It fights from darkness and water and is clever in the narrow passages, where a party cannot spread out. It does not go far from the ruin.
+- **The hour.** A party that goes into the ruin at low tide has an hour before the sea comes back and the drake comes with it.
+- **Going deep.** It does not fight to the death. If a fight goes against it, it goes deep and waits, heals in the dark and comes back, so a wound does not end it.
+  :::

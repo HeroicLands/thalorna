@@ -395,3 +395,17 @@ Empathy
 
 Morality
 : 9-14 (1d6+8)
+
+## Plot Hooks
+
+1. **A lord's writ.** The Wardens have turned back more than one party from the lowlands that came with nets and a lord's writ, and did not turn them back gently. Another such party is on the road, and a Warden who wants no more blood in the forest hires a party to meet it first and turn it round without a fight.
+2. **A horn that passes.** The court physicians of the lowland kingdom test every horn they are shown, and every one has been false. One has now passed every test, and the physician who holds it hires a party to learn where it came from before its owner learns what the [[lore-aelendnppl|Áelendan]] say of a man who sells one.
+3. **The Thordimalon's question.** The [[affiliation-ordoarcanis|Thordimalon]] has not found out what a unicorn is, and the Áelendan will not say where one was last seen to anyone outside the tribe. A magister of the Order hires a party to carry a question into [[place-silvrfrsts|the Silver Forests]] that the tribes may choose to answer.
+
+:::secret
+
+- **Nothing made by men holds it.** It is faster than any horse, silent, and goes through forest as over open ground; once it has turned away it is not caught. Those who have fought one and lived say their blades would not bite and their wounds would not close.
+- **It stands for its foal.** It stands when its foal is threatened, when it is cornered with no way out, or for a reason of its own. It fights with the horn as a lance and with its hooves, and it fights to drive off rather than to kill, and does not pursue.
+- **Blood.** It leaves a country where blood has been shed in wrong and lingers where the land is at peace. Blood shed in wrong in a forest sends it elsewhere without a blow struck.
+- **Regard.** The one it lets near is never a cruel one. It cannot be taken.
+  :::

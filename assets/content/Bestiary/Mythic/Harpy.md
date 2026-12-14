@@ -406,3 +406,18 @@ Empathy
 
 Eloquence
 : 1-4 (1d4)
+
+## Plot Hooks
+
+1. **The third man.** The egg-crews that work the island cliffs lose a man to the harpies most seasons and go on taking the eggs. A steading that lives on the eggs has lost its third man in as many seasons, and it hires a party to hold the cliff-top, one man with a bow and another with a shield over the climber, for a season.
+2. **The headland flock.** A flock has taken to a headland near a steading, and the steading burns such a flock off by climbing to the nests at night with torches and pitch. Its young men are too few after the winter, and it hires a party for the climb.
+3. **What the woman did.** The fjord people hold that a harpy was a woman once and will not say what she did. A gudi asked about it answers that the Ten of the [[affiliation-asguardian|Asguardian Pantheon]] have never claimed the harpies and the harpies have never asked. A collector of northern tales hires a party as outsiders who might be told, and the last man to ask was sent away.
+
+:::secret
+
+- **Roofs and trees.** Under trees, under a roof or in a narrow gully the flock loses the wind and the height and fights badly, and that is where harpies are killed.
+- **Poor light.** They are at their worst at dawn and dusk, when the light is poor for a bowman, and they strike the archers first and then whoever is alone.
+- **Stones.** A flock over a boat drops stones and can sink it. A sail or a hide stretched over the rowers is the answer the crews use.
+- **Fire at night.** A flock that has settled near a steading is burned off by men who climb to the nests at night with torches and pitch and come down fast.
+- **The wounded.** A hurt harpy goes up where nothing can follow, and a flock that has been hurt at its nests defends them to the death.
+  :::
