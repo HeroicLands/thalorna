@@ -3,7 +3,7 @@ shortcode: wndrngrdg
 name: {full: The Wandering Ridge}
 type: place
 subType: site
-description: "A long ridge of the Drenavar Spine whose saddles, springs and gullies are never where they were the season before, and which closes over what is left on it: an Araelwen whose door lets in the fae as living ground."
+description: "A long ridge of the Drenavar Spine whose saddles, springs and gullies are never where they were the season before, and which closes over what is left on it: in the Áelendan account an Araelwen whose door lets in the fae as living ground."
 tags: [sacred, mountain, fae]
 data:
   lore: []
@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-[The Wandering Ridge]{.name ref=place-wndrngrdg lang=en} is a long, high ridge of [[place-drenavrspn|the Drenavar Spine]], grassed on its flanks and bare rock along its crest, that divides two of the range's high valleys. It is alive. Its saddle is not where it was the season before; its springs run and stop; its gullies open and close; scree moves uphill on it in the night. When it lies right, a crossing of its saddle is the shortest way between the two valleys by two days, and when it does not, the crossing ends at a drop that was not there. It is an [[lore-aralwen|Araelwen]] whose door lets in the fae as living ground, and it is sacred ground of the [[lore-aelendnppl|Áelendan]].
+[The Wandering Ridge]{.name ref=place-wndrngrdg lang=en} is a long, high ridge of [[place-drenavrspn|the Drenavar Spine]], grassed on its flanks and bare rock along its crest, that divides two of the range's high valleys. The Áelendan hold it to be alive. Its saddle is not where it was the season before; its springs run and stop; its gullies open and close; scree moves uphill on it in the night. When it lies right, a crossing of its saddle is the shortest way between the two valleys by two days, and when it does not, the crossing ends at a drop that was not there. The Áelendan hold it to be an [[lore-aralwen|Araelwen]] whose door lets in the fae as living ground, and it is sacred ground of the [[lore-aelendnppl|Áelendan]].
 
 It is the plainest case on the Spine of what travelers say of the whole range: that paths which were obvious one day have shifted or vanished by the next. People go to it to cross it, and the [[affiliation-ordoarcanis|Thordimalon]] goes to it to measure it twice and compare.
 
@@ -25,7 +25,7 @@ The [[affiliation-alndnwrdns|Áelendan Wardens]] of the Spine hold the ridge, an
 
 ## Layers {#history}
 
-What the ridge is, and how long it has been alive, is not known.
+What the ridge is, and how long the Áelendan hold it to have been alive, is not known.
 
 **The Áelendan account.** The Tradition Keepers hold that the ridge is fae and not [[lore-thekindred|Kindred]]: nothing is seated in it, it makes no bargain, and the song is not an offering but a courtesy, the asking of leave to walk on something that is alive. [[lore-urnelspr|Urnel]], the Kindred of the high corries, warns of avalanche elsewhere on the Spine; on the ridge the Áelendan do not look to him.
 

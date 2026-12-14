@@ -3,7 +3,7 @@ shortcode: hldhr
 name: {full: The Held Hour}
 type: place
 subType: site
-description: "A bowl of pale stone high on the Drenavar Spine where the light stands still at one hour of the afternoon whatever the sky is doing: an Araelwen that disturbs time, kept from its lip by a Warden watch."
+description: "A bowl of pale stone high on the Drenavar Spine where the light stands still at one hour of the afternoon whatever the sky is doing: in the Áelendan account an Araelwen that disturbs time, kept from its lip by a Warden watch."
 tags: [sacred, mountain, fae]
 data:
   lore: []
@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-[The Held Hour]{.name ref=place-hldhr lang=en} is a corrie above the tree line on [[place-drenavrspn|the Drenavar Spine]], a deep bowl of the pale marble the Áelendan call [khalmon]{lang="aele"}, with a lip of broken rock all round it and one way down into it. From the lip the bowl is lit as if by a sun of the middle afternoon. The light inside does not change when the real sun moves, when cloud comes over or when night falls outside, and the shadows on the bowl's floor point the way they pointed when the Áelendan first saw them. It is an [[lore-aralwen|Araelwen]] of the kind that disturbs time, and it is sacred ground of the [[lore-aelendnppl|Áelendan]].
+[The Held Hour]{.name ref=place-hldhr lang=en} is a corrie above the tree line on [[place-drenavrspn|the Drenavar Spine]], a deep bowl of the pale marble the Áelendan call [khalmon]{lang="aele"}, with a lip of broken rock all round it and one way down into it. From the lip the bowl is lit as if by a sun of the middle afternoon. The light inside does not change when the real sun moves, when cloud comes over or when night falls outside, and the shadows on the bowl's floor point the way they pointed when the Áelendan first saw them. The Áelendan hold it to be an [[lore-aralwen|Araelwen]] of the kind that disturbs time, and it is sacred ground of the [[lore-aelendnppl|Áelendan]].
 
 People go to it for the light. A traveler crossing the high country at night sees it from three valleys off, a bright cup in the dark of the range. The [[affiliation-ordoarcanis|Thordimalon]] wants it more than almost any other place on the Spine, because a place where the light stands still is a place where time can be measured against something.
 

@@ -3,7 +3,7 @@ shortcode: sngngtrn
 name: {full: The Singing Tarn}
 type: place
 subType: site
-description: "A tarn in a high meadow of the Drenavar Spine, with a stone islet at its center, whose water sings at dusk and draws whoever answers into it: an Araelwen whose door lets in the sirens of the pool."
+description: "A tarn in a high meadow of the Drenavar Spine, with a stone islet at its center, whose water sings at dusk and draws whoever answers into it: in the Áelendan account an Araelwen whose door lets in the sirens of the pool."
 tags: [sacred, mountain, lake, fae]
 data:
   lore: []
@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-[The Singing Tarn]{.name ref=place-sngngtrn lang=en} is a small, deep lake held in a corrie at the head of a high meadow on [[place-drenavrspn|the Drenavar Spine]], a [dulna]{lang="aele"} in the Áelendan word, with a bare islet of gray stone at its center. The water is black and very clear. On still evenings, between the last sun on the peaks and full dark, voices sing from it. They sing in no tongue anyone knows, they are beautiful, and a listener who answers them, by singing back or by calling across the water, walks into the tarn and does not come out. It is an [[lore-aralwen|Araelwen]] whose door lets in the sylphs and sirens of the pool, and it is sacred ground of the [[lore-aelendnppl|Áelendan]].
+[The Singing Tarn]{.name ref=place-sngngtrn lang=en} is a small, deep lake held in a corrie at the head of a high meadow on [[place-drenavrspn|the Drenavar Spine]], a [dulna]{lang="aele"} in the Áelendan word, with a bare islet of gray stone at its center. The water is black and very clear. On still evenings, between the last sun on the peaks and full dark, voices sing from it. They sing in no tongue anyone knows, they are beautiful, and a listener who answers them, by singing back or by calling across the water, walks into the tarn and does not come out. The Áelendan hold it to be an [[lore-aralwen|Araelwen]] whose door lets in the sylphs and sirens of the pool, and it is sacred ground of the [[lore-aelendnppl|Áelendan]].
 
 People go to it for the song. The meadow below is the best summer grazing in that part of the range, and the herders who use it have lost children, dogs and men to the water. The [[affiliation-ordoarcanis|Thordimalon]] wants the song written down.
 

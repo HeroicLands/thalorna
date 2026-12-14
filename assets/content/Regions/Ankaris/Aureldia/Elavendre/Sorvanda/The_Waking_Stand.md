@@ -3,7 +3,7 @@ shortcode: wkngstnd
 name: {full: The Waking Stand}
 type: place
 subType: site
-description: "A stand of vast silver-barked trees deep in the Silver Forests that are not birch and are not still, which wake, move and close round whoever camps among them: an Araelwen whose door lets in the fae as sentient trees."
+description: "A stand of vast silver-barked trees deep in the Silver Forests that are not birch and are not still, which wake, move and close round whoever camps among them: in the Áelendan account an Araelwen whose door lets in the fae as sentient trees."
 tags: [sacred, woodland, fae]
 data:
   lore: []
@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-[The Waking Stand]{.name ref=place-wkngstnd lang=en} is a stand of very large trees in the deep of [[place-silvrfrsts|the Silver Forests]], beyond [[place-sourimael|Sóurimel]] and well inside the sacred country. Their bark has the forests' sheen of metal in moonlight, but they are not birch, and no woodsman has put a name to their kind. Their branches move when there is no wind. The stand is not in the same shape from one visit to the next: a gap between two trunks is closed a season later, and a tree that stood at the edge stands in the middle. It is an [[lore-aralwen|Araelwen]] whose door lets in the fae as sentient trees, and it is sacred ground of the [[lore-aelendnppl|Áelendan]].
+[The Waking Stand]{.name ref=place-wkngstnd lang=en} is a stand of very large trees in the deep of [[place-silvrfrsts|the Silver Forests]], beyond [[place-sourimael|Sóurimel]] and well inside the sacred country. Their bark has the forests' sheen of metal in moonlight, but they are not birch, and no woodsman has put a name to their kind. Their branches move when there is no wind. The stand is not in the same shape from one visit to the next: a gap between two trunks is closed a season later, and a tree that stood at the edge stands in the middle. The Áelendan hold it to be an [[lore-aralwen|Araelwen]] whose door lets in the fae as sentient trees, and it is sacred ground of the [[lore-aelendnppl|Áelendan]].
 
 People go to it to see trees that wake. The [[affiliation-ordoarcanis|Thordimalon]] wants a cutting of one, and it is the one thing in the Silver Forests the Áelendan least want cut.
 

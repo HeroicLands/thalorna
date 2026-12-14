@@ -3,7 +3,7 @@ shortcode: fndr
 name: {full: The Fen Door}
 type: place
 subType: site
-description: "A cold cleft between two black alders deep in Olvalonke, the bog forest behind the Lísere shore, through which fell things come on the dark nights: an Araelwen whose door lets in demons, kept by a Warden watch far from the mountains."
+description: "A cold cleft between two black alders deep in Olvalonke, the bog forest behind the Lísere shore, through which, the Áelendan say, fell things come on the dark nights: in their account an Araelwen whose door lets in demons, kept by a Warden watch far from the mountains."
 tags: [sacred, woodland, coastal, haunted]
 data:
   lore: []
@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-[The Fen Door]{.name ref=place-fndr lang=en} is a cleft in a low mound of peat and old stone, between two black alders, deep in [[place-olvalonke|Olvalonke]], the wet, thick forest behind the [[place-lisere|Lísere]] shore. The ground round the mound is cold in every season, nothing grows within a few paces of the cleft, and the bog water near it does not freeze in the hardest winter. On dark nights, most often in the moonless weeks of winter, fell things come through it. It is an [[lore-aralwen|Araelwen]] whose door lets in demons and fell creatures, and it is sacred ground of the [[lore-aelendnppl|Áelendan]], the farthest from the mountains that the [[affiliation-alndnwrdns|Áelendan Wardens]] keep.
+[The Fen Door]{.name ref=place-fndr lang=en} is a cleft in a low mound of peat and old stone, between two black alders, deep in [[place-olvalonke|Olvalonke]], the wet, thick forest behind the [[place-lisere|Lísere]] shore. The ground round the mound is cold in every season, nothing grows within a few paces of the cleft, and the bog water near it does not freeze in the hardest winter. On dark nights, most often in the moonless weeks of winter, the Áelendan say that fell things come through it. They hold it to be an [[lore-aralwen|Araelwen]] whose door lets in demons and fell creatures, and it is sacred ground of the [[lore-aelendnppl|Áelendan]], the farthest from the mountains that the [[affiliation-alndnwrdns|Áelendan Wardens]] keep.
 
 People go to it because something has to be kept at it. The coast calls it the Door, and keeps out of that part of the wood. The [[affiliation-ordoarcanis|Thordimalon]] wants to know what comes through.
 
@@ -27,7 +27,7 @@ The crown's sheriffs of Lísere do not go into that part of Olvalonke, and its f
 
 ## Layers {#history}
 
-What is on the far side of the Door is not known, and the Áelendan do not say what they believe of it.
+What is on the far side of the Door is not known, and the Áelendan do not say what they believe lies there.
 
 **The Áelendan account.** The Tradition Keepers name the Door among the doors to fell things, with Talve, and sing it in the same breath. They hold that the watch at the Door is old, and that it has failed twice in the Keepers' memory, and they keep the names of the Wardens who died at it.
 
