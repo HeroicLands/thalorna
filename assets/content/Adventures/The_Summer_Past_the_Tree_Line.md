@@ -102,6 +102,19 @@ The stake is the crown's ceiling. Élavendren legitimacy runs through the old bl
 3. **The summer: the prince.** Yélaras rides for Ésalosa with the Order's friends behind him ([[scenario-thprncssmmr|The Prince's Summer]]).
 4. **The autumn: the capital and the fair.** A copied page of the Keeper's cipher surfaces in the book quarter ([[scenario-kprscphr|The Keeper's Cipher]]), and everyone who has a claim to make goes up to Elanmere to make it.
 
+## The Season Clock {#season-clock}
+
+The frame runs one season, from the thaw to the autumn fair at Elanmere. Three dates drive it: the thaw, the prince's summer and the autumn fair. The arcs place the Lirve stage in the spring. The notes give no calendar day, and they do not date when the Order's camps lose men or when the Wardens come to Péravel beyond saying it follows the thaw.
+
+| Stage                       | What happens without the party                                                                                                                                                                                                            | What the party can still do                                                         |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| The thaw                    | The passes open, and the Wardens' relief reaches the Fen Door late. Whatever came through at midwinter has had a season on the coast. The Order's parties go up, and the camps below the Held Hour and above the Singing Tarn go to work. | Bring hands to the Fen Door before the relief comes down, or take the Order's work. |
+| After the thaw              | The Order's camps on the Spine lose men, and one of them brings something down that the Wardens come to Péravel to ask about, which they have never done.                                                                                 | Carry a warning, sit a watch, or find the guard lost on the Wandering Ridge.        |
+| The spring                  | An Order fellow takes a cart and nets to the Wrought Hollow, and a licensed block behind Liranel is found to have been felled on Áelendan ground.                                                                                         | Play The Carpenters' Night and The Grove That Is Not Ours.                          |
+| The prince's summer         | Prince Yélaras rides to Ésalosa Lodge with his friends. One of them is caught cutting at the Waking Stand in the prince's company.                                                                                                        | Ride with the prince's company, as the Liaison to the Tribes asks.                  |
+| The autumn turn             | The tribes' council speaks to the crown, plainly and in public. A copied page of the Keeper's cipher surfaces in the book quarter.                                                                                                        | Play The Keeper's Cipher.                                                           |
+| The autumn fair at Elanmere | The heir's line is sung before an audience that has already judged him. The queen keeps her throne and loses the tribes' belief that the crown is of the old blood.                                                                       | Go up with a house's bard, or guard the fair.                                       |
+
 ## Ways In {#ways-in}
 
 1. **For the Order.** A fellow of the University, or the Fitter of Expeditions, hires a party in a Péravel or Liranel inn to keep a scholar alive for a season in the interior, half in advance, the ground unnamed until the party is past the tree line.

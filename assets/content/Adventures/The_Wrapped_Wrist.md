@@ -83,6 +83,30 @@ The Collective's agent at Suryagarha
 The bodies
 : The smithing clans; the Collective; the households' agents on the river road; the **Koshadyoksha**'s shed at the head of Nilatir's street, where every bale is opened; the Agmi-pantra and its Jvelita; the Threshold-keepers; and [[affiliation-twilighths|the Twilight House]], which teaches the wrap as a fashion.
 
+## Wants and Fears {#wants-and-fears}
+
+| Person                                       | Wants                                                                       | Fears; what changes their behavior                                                                   |
+| -------------------------------------------- | --------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| [[being-pydvrnt\|Piyadi Viranat]]            | A berth on a hull that clears the bar before the rains                      | None stated                                                                                          |
+| The Collective's agent at Suryagarha         | Piyadi found before she reaches the coast, and quietly                      | None stated                                                                                          |
+| [[being-shlbrvdsmndl\|Shilabir Vidsamondal]] | None stated                                                                 | The new faces below the water-line, whom he has warned the overseer four times in writing are unsafe |
+| [[being-garunyataray\|Garunya Tarayara]]     | A deck, where nobody asks to see his wrist                                  | None stated                                                                                          |
+| [[being-blknsrtn\|Balakin Saratin]]          | His tally struck, so that he walks into the winter wells a free man         | None stated                                                                                          |
+| The runaway weaver                           | The yards, where a runaway is not sent back                                 | Being taken on the road above Nilatir, where he is sent back                                         |
+| A graduate of the Academy of the High Draw   | His field across the border registered by a court that will not register it | The kingdom's own reading of his wrist, argued against the academy's grant                           |
+
+## The Season Clock {#season-clock}
+
+The frame runs from the end of the last open season, when Piyadi walks south, to the rains and the season after. The notes fix only three things: Piyadi's lead of a week, her place outside the bar three days before the rains, and the temples' silence for another season. They give no day for the weaver's stage or the Gorges' stage.
+
+| Stage                           | What happens without the party                                                                                                                                                                                                   | What the party can still do                                                                   |
+| ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| The end of the last open season | Piyadi walks south with her wrist wrapped, making for the Moon-Mouth.                                                                                                                                                            | Find her for the Collective's agent.                                                          |
+| The river road                  | The bonded weaver hides two days above Nilatir, where the households' agents watch the road. He is taken on the road above Nilatir and sent back to his loom village, and his household adds the cost of the agents to his bond. | Bring him down the river to the yards inside a bale, before the Koshadyoksha's shed opens it. |
+| The open weeks                  | A new face in the Gorges falls in, and the bonded men below it are entered in nobody's register.                                                                                                                                 | None named.                                                                                   |
+| Before the rains                | The agent's men reach Chendramukhva a week behind Piyadi. She is aboard a coaster outside the bar three days before the rains, and the figures go wherever the hull goes. The Collective's returns at Suryagarha stay short.     | None named.                                                                                   |
+| Another season                  | The temples go another season without confirming Vajratan, and the Nine Houses press their own candidates for the fleet.                                                                                                         | None named.                                                                                   |
+
 ## Ways In
 
 1. **Find the courier.** The Collective's agent hires the party to find Piyadi before she reaches the coast. He gives them her face, her cough and the road she must have taken, and does not say what she carries.

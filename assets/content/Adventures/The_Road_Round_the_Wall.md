@@ -54,10 +54,35 @@ The Maharava of Bhumipal
 : A Dorshaka of the [[affiliation-svapnasarisameja|Svapnasari-sameja]] who has kept the tower's record for twenty years. He has refused the court and the post in writing and has not said why.
 
 [[being-prtmjkydr|Pritimaja Kayadara]], goldsmith of Chendrapur
-: She holds the unfinished collar's materials and has abandoned the piece. Everyone on the march has a claim to the gold, and none of them is in Chendrapur.
+: He holds the unfinished collar's materials and has abandoned the piece. Everyone on the march has a claim to the gold, and none of them is in Chendrapur.
 
 The bodies
 : The Martial Council, which is the Samontas of the forts and the captains of the companies; the five companies; the sheikhs of the road tribes; the Collective's house at Sandyapur, the westernmost it keeps; and [[affiliation-kngdmmrdd|the Kingdom of Amradad]], bound to Bhumipal by a treaty that does not bind the tribes.
+
+## Wants and Fears {#wants-and-fears}
+
+| Person                                  | Wants                                                                                           | Fears; what changes their behavior                                                              |
+| --------------------------------------- | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| The Maharava of Bhumipal                | The tower's record read and the collar's gold, as his Tuldin and his Koshadyoksha want          | Not being obeyed at the wells, which is what happens to a Maharava who cannot pay the companies |
+| [[being-umrtdrtn\|Umarti Daritan]]      | Her company's arrears paid; the late king's gold brought to Ludrapur, where her company winters | None stated                                                                                     |
+| [[being-svnshvrdzn\|Sivanash Vardozan]] | The road kept open, so that the bales he has bought on the Collective's letter can be sold      | The road closing and the letter being called                                                    |
+| [[being-drtpjdvtn\|Dritapaja Devatuni]] | His refusal carried to Sandyapur and stood by before the court                                  | None stated                                                                                     |
+| [[being-prtmjkydr\|Pritimaja Kayadara]] | Work that outlasts him and is spoken of for generations                                         | None stated; everyone on the march has a claim to the gold, and none of them is in Chendrapur   |
+| The Dunhara Tribes                      | The road to cross their grazing by their forbearance                                            | A lean season: the grazing beyond Marukupa failed and the camels are thin                       |
+| The Tuldin and the post's commander     | To know whether the record shows a raid coming; the commander to sit in on the readings         | None stated                                                                                     |
+
+## The Season Clock {#season-clock}
+
+The frame is one lean season on the road, from the spring when the grazing beyond Marukupa failed to the council after the season's end. It names no calendar day. The notes give the stages from the escort money onward in this order and do not say whether the road closes before or after the season's end.
+
+| Stage            | What happens without the party                                                                                                                                                                                                                                | What the party can still do                                                                            |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| The spring       | The grazing beyond Marukupa has failed, the camels are thin and the sheikhs of the road tribes are meeting. The five companies are two seasons in arrears.                                                                                                    | Escort a caravan on the second stage, or ride to the sheikhs with Sivanash's offer.                    |
+| The season       | The tower keeps its refusal to the court and the post. The claimant with the seal is at Sandyapur.                                                                                                                                                            | Carry the Keeper's refusal to Sandyapur and stand by it, or go to Chendrapur for the late king's gold. |
+| The season's end | The escort money comes in short. The Martial Council is told the treasury will pay next season, and Umarti's company collects its arrears from the traffic on its own stretch beyond the eastern chain post. Two other captains do the same within the month. | Bring the gold to Ludrapur before the Koshadyoksha's men bring it to Sandyapur.                        |
+| The letter       | Sivanash's bales sit unsold at Sandyapur and the Collective calls his letter. The sheikhs who would have sold to him raid the wells instead.                                                                                                                  | Keep the road open on whatever terms the sheikhs take.                                                 |
+| The closing      | The road closes for the rest of the season. Grain and cotton stay in the river country, salt and horses stay on the sand, and the crown is obeyed at the wells by nobody.                                                                                     | Escort the caravans that keep the road open.                                                           |
+| The next council | The claimant finds a Samonta willing to hear him.                                                                                                                                                                                                             | None named.                                                                                            |
 
 ## Ways In {#ways-in}
 

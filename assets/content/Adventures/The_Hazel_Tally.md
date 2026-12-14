@@ -46,6 +46,16 @@ A hazel tally-stick is notched with rune-marks, and in one winter they surface a
 
 **The districts.** A hersvald of the pass country, a seeress who will not climb a fell, a wardens' tower that sets its beacon toward the river, a shield-maiden of Vrathavan with a broken crew-bond. Each wants one howe or one road made safe and none sees the whole.
 
+## Wants and Fears {#wants-and-fears}
+
+| Person                                               | Wants                                                                                                             | Fears; what changes their behavior              |
+| ---------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
+| [[being-hrndndskflfdrk\|Hrandinda Skalfidrok]]       | To ward the howes she can reach and hire arms for what she cannot; the party to hold the cape with her until dawn | Not knowing how many howes are set; she says so |
+| [[affiliation-nalok\|Nalok]]                         | The dead given the rest that only the goddess gives, which its Drottmadur believe they are owed                   | None stated                                     |
+| [[affiliation-nghtwghtcncl\|The Nightwight Council]] | What it is owed in the dead, which its reeves collect                                                             | None stated                                     |
+| A bereaved family                                    | A name said at a hearth, a stone raised or a grave-ale drunk                                                      | None stated                                     |
+| The districts                                        | One howe or one road made safe, each                                                                              | None stated                                     |
+
 ## The Arcs
 
 The frame follows the sticks. Each arc turns one strand of the winter, and none needs another to be played first.
@@ -81,6 +91,21 @@ A party with none of these has the cup, the lamp and its own courage, and holds 
 - **If the cape held and some strands were left.** The cape and the road to Vrathavan are kept. The halls of each unresolved strand pay its cost: the pass halls without lamps are taken if the hall-lord's band rode, the howes on the lake's roll wake if no one warded them, and the Vruthborg dead stay with the Ride if no one called them. The Raven Guard counts those halls in spring and credits the party with the rest.
 - **If the Reeve still held the cave.** The drowned of the cave row for the Council whatever happens on the cape, and the coast's halls without lamps are taken.
 - **If the cape fell.** The Ride comes down on Vrathavan's halls without lamps, and the shield-maiden of the Shield-Hall counts the dead with the Raven Guard in the spring.
+
+## The Season Clock {#season-clock}
+
+The frame runs from the Winter Nights, when the dead are honored, to the longest night of Jel, the ninth night, when the unmourned ride. One date is fixed: the Reeve of Quiet comes to Thraldholl on the flood of the ninth night of Jel. The pass, the lake and the mountain have no fixed night and each runs in a week or two of travel and play, in any order. The notes do not say how midwinter falls against the ninth night of Jel.
+
+| Stage                             | What happens without the party                                                                                                                                                                                                                                     | What the party can still do                                                                                                                                                          |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| The Winter Nights                 | The sticks surface across the north. The Raven Guard sends one warrior at a time, with a purse for hired arms.                                                                                                                                                     | Take a hire from Hrandinda or from a district, and read the sticks.                                                                                                                  |
+| Between the Winter Nights and Jel | The hall under Unthmilsfell wakes in full, and the pass road closes to anyone who cannot answer the cairns. The black at Dvilgvatan spreads a hand's breadth in a night, and Draskborg takes in refugees with ice in their limbs. The hammer at Vruthborg goes on. | Play the pass, the lake and the mountain in any order. Each gives the party something on the cape.                                                                                   |
+| Any ebb before the ninth night    | The coast runs on any ebb before the flood.                                                                                                                                                                                                                        | Speak the jarl's sons' names at the first oars on an earlier ebb and play Scene Four then, without the Reeve; free the drowned; or leave the coast for the flood of the ninth night. |
+| The flood of the ninth night      | The Reeve comes to Thraldholl. The hall is delivered, and the stones of the cape are defaced by every family that loses a ship.                                                                                                                                    | Play Scene Four of The Oarsmen of the Lowest Ebb as the adventure has it, then climb from the cave to the cape.                                                                      |
+| Moonrise on the ninth night       | The Jel-Ride comes down the gully road: the unmourned dead of every howe that still holds a shard. It finds more halls without lamps than the coast can name.                                                                                                      | Hold the cape with Hrandinda until dawn, with a lamp on every stone.                                                                                                                 |
+| The spring                        | The Raven Guard counts the howes and learns the tally from the howes that did not wake.                                                                                                                                                                            | None; the count follows the night.                                                                                                                                                   |
+
+Each strand the party resolves changes what the cape holds, and the frame does not name the leader of the Ride.
 
 ## Ways In {#ways-in}
 
