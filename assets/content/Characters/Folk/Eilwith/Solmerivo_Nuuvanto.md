@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-210.130"
   died: null
-  height: 6' 2"
-  weight: 165 lbs
+  height: 4'0"
+  weight: 71 lbs
   frame: medium
   appearance:
     eye_color: grey
@@ -28,15 +28,20 @@ data:
     skin_color: light
     complexion: [smooth]
     hair_style: tied_back
-    extra_features: [hands stained green-brown to the wrist]
+    ears: pointed
+    brow: long
+    extra_features:
+      - hands stained green-brown to the wrist
+      - eyebrows braided and ornamented with strips of beech bark
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Solmerivo Nuuvanto is a man of 848 years who stands 6'2" tall and is of medium build, broad in the
-shoulder for a Senalo. His black hair is tied up out of the way, his eyes are gray, and his light skin
-is smooth, though his hands are stained green-brown to the wrist from bark and sap. He wears a leather
+Solmerivo Nuuvanto is a man of 848 years who stands 4'0" tall and is of medium build, broad in the
+shoulder for a Senalo. His black hair is tied up out of the way, his eyes are large and gray, and his light skin
+is smooth. His ears are long and pointed, and his very long eyebrows are braided and ornamented with strips of
+beech bark. His hands are long and grasping, and they are stained green-brown to the wrist from bark and sap. He wears a leather
 apron over plain wool, and he smells of cut wood.
 
 # Dossier {#dossier}

@@ -42,7 +42,7 @@ sohl: {system: {commonSkills: [senalilng]}}
 
 ## Overview {#overview}
 
-The **Enclave of Hersellonku** is the community of the [[lore-flksenali|Senali Folk]] at [[place-hersellonku|Hersellonku]], the northernmost of the three conclaves they keep in [[place-kiichchik|Kì'ìch'chik]]. It lies in the deep pine wood on the far ridges of the [[place-tsitarargn|Pine Country]], where the rock and the cold lakes run on into country with no villages at all. Nobody outside it has counted its people. The [[affiliation-osetakona|Osetakona]] of the Grove know it only as the far ridges that the tall people hold, and it asks nothing of them.
+The **Enclave of Hersellonku** is the community of the [[lore-flksenali|Senali Folk]] at [[place-hersellonku|Hersellonku]], the northernmost of the three conclaves they keep in [[place-kiichchik|Kì'ìch'chik]]. It lies in the deep pine wood on the far ridges of the [[place-tsitarargn|Pine Country]], where the rock and the cold lakes run on into country with no villages at all. Nobody outside it has counted its people. The [[affiliation-osetakona|Osetakona]] of the Grove know it only as the far ridges that the hidden people hold, and it asks nothing of them.
 
 ## How It Is Ruled {#how-it-is-ruled}
 
@@ -71,12 +71,12 @@ Walls and armies do not protect a Senali conclave. The land does. A path toward 
 The conclave's country is the deep pine wood beyond the Pine People's last village: white and red pine older than any the canoe makers cut, a floor of needles and moss, and lakes clear to the bottom.
 
 :::secret {title="The hearths on the far lakes"}
-The hearths stand on the islands and stony shores of the far lakes, in dwellings of living pine that the conclave's grower sings into the shape of a house. A canoe passes within a spear's cast of them without seeing one. Hersellonku has raised nothing in stone, because the far lakes have never needed it.
+The hearths stand on the islands and stony shores of the far lakes, in dwellings of living pine that the conclave's grower sings into the shape of a house. A canoe passes within a spear's cast of them without seeing one. Hersellonku has raised nothing in stone or timber, as no Senali enclave does.
 :::
 
 ## History {#history}
 
-The Senali kept the far ridges before the Pine People came to the Grove, and the Pine People say only that the far ridges belong to the tall people and that they hunt elsewhere. No gift has passed in either direction.
+The Senali kept the far ridges before the Pine People came to the Grove, and the Pine People say only that the far ridges belong to the hidden people and that they hunt elsewhere. No gift has passed in either direction.
 
 ## Relations {#relations}
 

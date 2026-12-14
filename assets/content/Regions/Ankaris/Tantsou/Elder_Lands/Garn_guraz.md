@@ -28,7 +28,7 @@ The terrace villages are entered on the empire's registers as Nouwen, and they l
 
 ## Layers {#history}
 
-The cliff already held its caves when the Khazari found them, and the hold counts its years from that finding. No imperial record says when it was. The Senali and the Khazari were among the first builders of the wall, before the empire's dated record opens, and the stronghold stands inside it.
+The cliff already held its caves when the Khazari found them, and the hold counts its years from that finding. No imperial record says when it was. The Senali grew the living focus of the wall, and with the Khazari they engraved the sigils that carry its power, before the empire's dated record opens, and the stronghold stands inside it.
 
 When the Earthshatter broke the country at the stronghold's edge, it brought down Khazari holds in the cliff faces and tore up stretches of Senalian forest by the roots. Garn-guráz stood. The [[lore-chaizho|Chaizho]] came up out of the new fissures after it.
 
@@ -81,4 +81,4 @@ A party needs papers to come this far north, and the Nouwen of the terrace villa
 
 **The hold.** Behind the face, passages run back into the mountain along the rock's own joints to the council-hall, the forges, the archive, the tombs and, deepest, the refuge, sealed and provisioned for the whole hold and its villages to hold out a long time.
 
-**The sigils.** The Khazari of Garn-guráz who serve their turn in the north keep the sigils carved in the wall's northern stretch, which the Elder peoples carved when they first raised it. The sigils hold.
+**The sigils.** The Khazari of Garn-guráz who serve their turn in the north keep the sigils engraved in the stone of the wall's northern stretch, which the Senali and the Khazari engraved when the Senali grew the wall's living focus. The sigils hold.

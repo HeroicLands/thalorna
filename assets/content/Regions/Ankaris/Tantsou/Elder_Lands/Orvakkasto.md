@@ -24,7 +24,7 @@ The forest belongs to the Senali of the [[affiliation-nclvrvkkst|Enclave of Orva
 
 ## Layers {#history}
 
-The Senali raised their enclaves as the Elder peoples raised the wall, and no imperial record says when Orvakkasto was raised. The Senali and the Khazari were among the first builders of the wall, before the empire's dated record opens, and the forest lies inside it.
+The Senali grow their enclaves from living trees, and no imperial record says when Orvakkasto was grown. The Senali grew the living focus of the wall, and with the Khazari they engraved the sigils that carry its power, before the empire's dated record opens, and the forest lies inside it.
 
 The Earthshatter, the great earthquake of the northwest, tore up the northern half of the forest and opened fissures through it. The Chaizho came up out of the fissures after it.
 

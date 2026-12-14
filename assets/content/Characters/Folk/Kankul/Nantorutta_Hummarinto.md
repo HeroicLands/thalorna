@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-369.95"
   died: null
-  height: 6' 0"
-  weight: 125 lbs
+  height: 3' 11"
+  weight: 61 lbs
   frame: light
   appearance:
     eye_color: brown
@@ -28,13 +28,17 @@ data:
     skin_color: olive
     complexion: [smooth]
     hair_style: braided
-    extra_features: [a line of small vine-leaf marks tattooed along the inner left arm]
+    ears: pointed
+    brow: trailing
+    extra_features:
+      - a line of small vine-leaf marks tattooed along the inner left arm
+      - brows braided and pinned back
   packFolder: kiichchikkankul
 ---
 
 # Appearance {#appearance}
 
-Nantorutta Hummarinto is a woman of 1,010 years who stands 6' 0" tall and is of light build. Her black hair is braided and pinned in a crown, her eyes are brown, and her olive skin is faintly translucent. A line of small leaf marks runs along the inside of her left arm, one for each path she has walked. She wears a tunic of dyed bark-cloth in the greens of the forest floor, and she is almost always barefoot.
+Nantorutta Hummarinto is a woman of 1,010 years who stands 3' 11" tall and is of light build, slight and long in the limb, with large eyes, long pointed ears and long grasping fingers. Her brows trail down at the edges, braided and pinned back. Her black hair is braided and pinned in a crown, her eyes are brown, and her olive skin is faintly translucent. A line of small leaf marks runs along the inside of her left arm, one for each path she has walked. She wears a tunic of dyed bark-cloth in the greens of the forest floor, and she is almost always barefoot.
 
 # Dossier {#dossier}
 

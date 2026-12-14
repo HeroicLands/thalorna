@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-670.160"
   died: null
-  height: 6' 0"
-  weight: 140 lbs
+  height: 3' 11"
+  weight: 67 lbs
   frame: light
   appearance:
     eye_color: blue
@@ -28,13 +28,17 @@ data:
     skin_color: tanned
     complexion: [weathered, smooth]
     hair_style: cropped
-    extra_features: [forearms burned with small old scars from the forge]
+    extra_features:
+      - forearms burned with small old scars from the forge
+      - long eyebrows singed short at the ends by the forge
+    ears: pointed
+    brow: long
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-Kalpitti Lovanto is a man of 1,310 years who stands 6' 0" tall and is of light but strong build. His brown hair is cropped, his eyes are blue and his skin is tanned. His forearms are marked with small old burns. He wears a leather apron over a gray tunic and works at a small forge of clay and living wood.
+Kalpitti Lovanto is a man of 1,310 years who stands 3' 11" tall and is of light but strong build. His brown hair is cropped, his eyes are blue and his skin is tanned. His forearms are marked with small old burns. He wears a leather apron over a gray tunic and works at a small forge of clay and living wood. His long brows are singed shorter at the ends than a Senalo's usually hang, and his ears are long and pointed. His fingers are long and grasping, and he takes a branch by them and by his toes.
 
 # Dossier {#dossier}
 

@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-460.20"
   died: null
-  height: 6' 6"
-  weight: 165 lbs
+  height: 4'4"
+  weight: 82 lbs
   frame: light
   appearance:
     eye_color: green
@@ -28,13 +28,17 @@ data:
     skin_color: fair
     complexion: [smooth]
     hair_style: braided
-    extra_features: [a missing nail on the right forefinger]
+    ears: pointed
+    brow: long
+    extra_features:
+      - a missing nail on the right forefinger
+      - eyebrows braided and ornamented with pine needles
   packFolder: kiichchikosetakona
 ---
 
 # Appearance {#appearance}
 
-Hapirivo Vessonto is a man of 1,100 years who stands 6' 6" tall and is of light build. His silver hair is braided in two plaits that hang over his shoulders, his eyes are green, and his fair skin is weathered at the cheek and hands. The nail of his right forefinger is gone. He wears a hooded cloak of tight-woven wool and carries a stick of pine with a split top, which he sets in the ground when he stands to speak.
+Hapirivo Vessonto is a man of 1,100 years who stands 4'4" tall and is of light build. His silver hair is braided in two plaits that hang over his shoulders, his eyes are large and green, and his fair skin is weathered at the cheek and hands. His ears are long and pointed, and his very long eyebrows are braided and ornamented with pine needles where they come down at the outer edges. The nail of his right forefinger is gone. He wears a hooded cloak of tight-woven wool and carries a stick of pine with a split top, which he sets in the ground when he stands to speak.
 
 # Dossier {#dossier}
 

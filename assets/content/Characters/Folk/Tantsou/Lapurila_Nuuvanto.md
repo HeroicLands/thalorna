@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-1620.040"
   died: null
-  height: 6' 0"
-  weight: 115 lbs
+  height: 3' 11"
+  weight: 62 lbs
   frame: light
   appearance:
     eye_color: violet
@@ -28,13 +28,15 @@ data:
     skin_color: pale
     complexion: [translucent, wrinkled]
     hair_style: long
-    extra_features: []
+    extra_features: [long eyebrows braided and ornamented with silver wire]
+    ears: pointed
+    brow: trailing
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-Lapurila Nuuvanto is a woman of 2,260 years who stands 6' 0" tall and is of light build. Her silver hair hangs loose to the waist, her eyes are violet and her pale skin is thin as paper at the temples. She wears a gray cloak against the ridge wind and carries nothing. When she reads the sky she does not blink.
+Lapurila Nuuvanto is a woman of 2,260 years who stands 3' 11" tall and is of light build. Her silver hair hangs loose to the waist, her eyes are violet and her pale skin is thin as paper at the temples. She wears a gray cloak against the ridge wind and carries nothing. When she reads the sky she does not blink. Her very long brows come down at the edges almost like bangs, braided and ornamented with silver wire, and her ears are long and pointed. Her large violet eyes take in the sky without a blink, and she moves up the ridge trees from branch to branch.
 
 # Dossier {#dossier}
 

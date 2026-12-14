@@ -27,7 +27,7 @@ A traveler can pole a canoe along the swamp's western channels for days. The Sen
 
 ## The Plateau's People
 
-The people nearest the swamp are the hunters and fishers of the plateau's eastern rim, who go down in the dry season for feathers, hides and fish and keep to the swamp's edges. They say that the deep swamp belongs to the tall people, that a hunter who follows the herons inward comes home empty-handed and days late, and that nothing worse happens to him. They leave the deep swamp alone. The water priestesses of [[place-ixkulchalix|Ishkul Ch'alish]] count the swamp among the lowland's waters and hold no rite in it. Neither the Ts'enmah of [[affiliation-kuxiixbal|K'ushi Ish'bal]] nor the temples have ever sent anyone to the Senali, and the Senali have never come up to the plateau.
+The people nearest the swamp are the hunters and fishers of the plateau's eastern rim, who go down in the dry season for feathers, hides and fish and keep to the swamp's edges. They say that the deep swamp belongs to the heron people, that a hunter who follows the herons inward comes home empty-handed and days late, and that nothing worse happens to him. They leave the deep swamp alone. The water priestesses of [[place-ixkulchalix|Ishkul Ch'alish]] count the swamp among the lowland's waters and hold no rite in it. Neither the Ts'enmah of [[affiliation-kuxiixbal|K'ushi Ish'bal]] nor the temples have ever sent anyone to the Senali, and the Senali have never come up to the plateau.
 
 ## The Present {#present}
 

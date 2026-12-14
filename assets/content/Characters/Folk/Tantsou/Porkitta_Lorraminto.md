@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-890.258"
   died: null
-  height: 6' 0"
-  weight: 135 lbs
+  height: 3' 11"
+  weight: 66 lbs
   frame: light
   appearance:
     eye_color: green
@@ -28,13 +28,17 @@ data:
     skin_color: tanned
     complexion: [weathered, scarred]
     hair_style: braided
-    extra_features: [a scar from a Chaizho claw across the right shoulder]
+    extra_features:
+      - a scar from a Chaizho claw across the right shoulder
+      - long eyebrows braided close and bound with leather
+    ears: pointed
+    brow: long
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-Porkitta Lorraminto is a woman of 1,530 years who stands 6' 0" tall and is of light, wiry build. Her auburn hair is braided close, her eyes are green and her skin is tanned and weathered. A claw scar crosses her right shoulder. She wears a green-gray tunic and carries a short bow slung across her back.
+Porkitta Lorraminto is a woman of 1,530 years who stands 3' 11" tall and is of light, wiry build. Her auburn hair is braided close, her eyes are green and her skin is tanned and weathered. A claw scar crosses her right shoulder. She wears a green-gray tunic and carries a short bow slung across her back. Her long brows are braided close and bound with leather, and her ears are long and pointed. She moves through the branches of the standing half on all four limbs, and her toes grip as her fingers do.
 
 # Dossier {#dossier}
 

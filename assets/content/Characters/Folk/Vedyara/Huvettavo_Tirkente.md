@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "120.120"
   died: null
-  height: 6' 2"
-  weight: 160 lbs
+  height: 4' 3"
+  weight: 85 lbs
   frame: medium
   appearance:
     eye_color: hazel
@@ -28,13 +28,17 @@ data:
     skin_color: tanned
     complexion: [smooth]
     hair_style: short
-    extra_features: [a barred owl's feather tied behind the left ear]
+    ears: pointed
+    brow: long
+    extra_features:
+      - a barred owl's feather tied behind the left ear
+      - long eyebrows braided with owl down
   packFolder: ankarisvedyara
 ---
 
 # Appearance {#appearance}
 
-Huvettavo Tìrkente is a man of 520 years who stands 6' 2" tall and is of medium build. His brown hair is cut short, his eyes are hazel, and his skin is tanned. He wears a barred owl's feather tied behind his left ear, a short cloak of mottled brown and a quiver of pale arrows, and he can stand still among the trees long enough for birds to land near him.
+Huvettavo Tìrkente is a man of 520 years who stands 4' 3" tall and is of medium build for his people: long in the limb, with long grasping fingers and prehensile toes. His brown hair is cut short, his large eyes are hazel, and his sharp-featured face is tanned. His ears are long and pointed, and his very long eyebrows come down at the edges almost like bangs, braided with owl down. He wears a barred owl's feather tied behind his left ear, a short cloak of mottled brown and a quiver of pale arrows, and he can stand still among the trees, or lie along a branch, long enough for birds to land near him.
 
 # Dossier {#dossier}
 

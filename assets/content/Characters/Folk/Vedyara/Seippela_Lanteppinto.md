@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-220.31"
   died: null
-  height: 6' 2"
-  weight: 130 lbs
+  height: 4' 3"
+  weight: 77 lbs
   frame: light
   appearance:
     eye_color: violet
@@ -29,13 +29,15 @@ data:
     complexion: [clear]
     hair_texture: straight
     hair_style: long
-    extra_features: []
+    ears: pointed
+    brow: trailing
+    extra_features: [eyebrows braided with a thread of blue dye]
   packFolder: ankarisvedyara
 ---
 
 # Appearance {#appearance}
 
-Seippela Lanteppinto is a woman of 860 years who stands 6' 2" tall and is of light build. Her white hair hangs long and straight, with a single thread of blue dye tied in it at the left temple, her eyes are violet, and her olive skin is clear. She wears a gray-green cloak that is hard to see against the trees and goes barefoot on the forest floor.
+Seippela Lanteppinto is a woman of 860 years who stands 4' 3" tall and is of light build: slight, long in the limb, with long grasping fingers and prehensile toes. Her white hair hangs long and straight, with a single thread of blue dye tied in it at the left temple, and her large eyes are violet. Her sharp-featured face is olive and clear, her ears are long and pointed, and her very long eyebrows trail at the edges, braided with the same blue thread. She wears a gray-green cloak that is hard to see against the trees and goes barefoot on the forest floor, upright on the path and on all four limbs up a bank.
 
 # Dossier {#dossier}
 

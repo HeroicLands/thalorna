@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-382.110"
   died: null
-  height: 6' 0"
-  weight: 125 lbs
+  height: 3' 11"
+  weight: 61 lbs
   frame: light
   appearance:
     eye_color: blue
@@ -28,13 +28,15 @@ data:
     skin_color: pale
     complexion: [smooth]
     hair_style: braided
-    extra_features: []
+    ears: pointed
+    brow: trailing
+    extra_features: [brows braided with strands of gray moss]
   packFolder: xerathiacentralrainforests
 ---
 
 # Appearance {#appearance}
 
-Talvela Sìllente is a woman of 1,020 years who stands 6' tall and is of light build. Her black hair is braided with strands of gray moss, her eyes are blue, and her pale skin is smooth. She wears a dark green robe and goes barefoot, and when she is not singing she hums under her breath without seeming to know it.
+Talvela Sìllente is a woman of 1,020 years who stands 3' 11" tall and is of light build, slight and long in the limb, with large eyes, long pointed ears and long grasping fingers. Her brows trail down at the edges and are braided with strands of gray moss. Her black hair is braided with strands of gray moss, her eyes are blue, and her pale skin is smooth. She wears a dark green robe and goes barefoot, and when she is not singing she hums under her breath without seeming to know it.
 
 # Dossier {#dossier}
 

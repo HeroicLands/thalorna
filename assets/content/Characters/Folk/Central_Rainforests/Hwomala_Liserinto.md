@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "19.150"
   died: null
-  height: 5' 11"
-  weight: 120 lbs
+  height: 3' 10"
+  weight: 58 lbs
   frame: light
   appearance:
     eye_color: brown
@@ -28,13 +28,15 @@ data:
     skin_color: olive
     complexion: [clear]
     hair_style: tied_back
+    ears: pointed
+    brow: long
     extra_features: [fingertips stained green by crushed leaves]
   packFolder: xerathiacentralrainforests
 ---
 
 # Appearance {#appearance}
 
-Hwomala Liserinto is a woman of 620 years who stands 5' 11" tall, short for her people, and is of light build. Her dark brown hair is tied back out of the way, her eyes are brown, and her olive skin is clear, with fingertips stained green by crushed leaves. She carries a bag of herbs wrapped in wet moss and smells of the springs.
+Hwomala Liserinto is a woman of 620 years who stands 3' 10" tall, short for her people, and is of light build, slight and long in the limb, with long grasping fingers and large eyes. Her ears are long and pointed, and her long brows trail down at the edges. She goes upright on the ground and on all four limbs along the branches over the springs. Her dark brown hair is tied back out of the way, her eyes are brown, and her olive skin is clear, with fingertips stained green by crushed leaves. She carries a bag of herbs wrapped in wet moss and smells of the springs.
 
 # Dossier {#dossier}
 

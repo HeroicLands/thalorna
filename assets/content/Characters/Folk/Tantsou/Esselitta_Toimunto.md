@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-1200.143"
   died: null
-  height: 6' 1"
-  weight: 125 lbs
+  height: 4' 1"
+  weight: 67 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -28,13 +28,17 @@ data:
     skin_color: pale
     complexion: [smooth, clear]
     hair_style: long
-    extra_features: [long fingers stained dark by yew sap]
+    extra_features:
+      - long fingers stained dark by yew sap
+      - long eyebrows braided and bound with a ring of yew bark
+    ears: pointed
+    brow: trailing
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-Esselitta Toimunto is a woman of 1,840 years who stands 6' 1" tall and is of light build. Her silver hair is bound at the neck with a cord, her eyes are gray and her pale skin is smooth and still. She wears a gray robe, and a ring of polished yew is on her left hand. She sits very straight and listens with her whole face.
+Esselitta Toimunto is a woman of 1,840 years who stands 4' 1" tall and is of light build. Her silver hair is bound at the neck with a cord, her eyes are gray and her pale skin is smooth and still. She wears a gray robe, and a ring of polished yew is on her left hand. She sits very straight and listens with her whole face. Her long brows come down at the edges almost like bangs, braided and bound with rings of yew bark, and her ears are long and pointed. Her eyes are large, and her toes close on a branch as her long fingers do.
 
 # Dossier {#dossier}
 

@@ -71,17 +71,17 @@ Walls and armies do not protect a Senali conclave. The land does. A canoe that t
 The conclave's country is the deep of the swamp east of the plateau, where the rivers spread in the wet season into one sheet of water broken by islands of trees and floating meadows of weed.
 
 :::secret {title="The hearths among the herons"}
-The hearths of Ilkaivesto stand on the tree islands around the lagoon where the herons roost, in dwellings raised on the island trees and woven of living reed that the conclave's weaver grows into walls and floors. Ground that floods each wet season gives stone no footing, and the conclave has never laid any.
+The hearths of Ilkaivesto stand on the tree islands around the lagoon where the herons roost, in dwellings raised on the island trees and woven of living reed that the conclave's weaver grows into walls and floors. The conclave lays no stone and cuts no timber, as no Senali enclave does, and the living reed rides out the floods of each wet season.
 :::
 
 ## History {#history}
 
-The Senali kept the deep swamp before the plateau's people reached its rim. The rim hunters say that it belongs to the tall people and that a hunter who follows the herons inward comes home empty-handed and days late, and that nothing worse happens to him.
+The Senali kept the deep swamp before the plateau's people reached its rim. The rim hunters say that it belongs to the heron people and that a hunter who follows the herons inward comes home empty-handed and days late, and that nothing worse happens to him.
 
 ## Relations {#relations}
 
 - **[[affiliation-kuxiixbal|K'ushi Ish'bal]]** leaves the deep swamp alone. The water priestesses of [[place-ixkulchalix|Ishkul Ch'alish]] count it among the lowland's waters and hold no rite in it.
-- **The rim hunters** go down in the dry season for feathers, hides and fish, keep to the swamp's edges, and say the deep belongs to the tall people.
+- **The rim hunters** go down in the dry season for feathers, hides and fish, keep to the swamp's edges, and say the deep belongs to the heron people.
 - **[[affiliation-nclvlrnst|Enclave of Lirnasto]]** and **[[affiliation-nclvhrsllnk|Enclave of Hersellonku]]**, the conclaves of the center and the north, keep their own counsel, and the three take no part in one another's affairs.
 
 ## See Also {#see-also}

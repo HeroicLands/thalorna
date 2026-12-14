@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-1490.012"
   died: null
-  height: 6' 0"
-  weight: 118 lbs
+  height: 3' 11"
+  weight: 63 lbs
   frame: light
   appearance:
     eye_color: violet
@@ -28,13 +28,15 @@ data:
     skin_color: pale
     complexion: [translucent, wrinkled]
     hair_style: long
-    extra_features: []
+    extra_features: [long eyebrows braided and bound with white thread]
+    ears: pointed
+    brow: trailing
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-Lorramila Nwominto is a woman of 2,130 years who stands 6' 0" tall and is of light build. Her white hair is pinned flat at the crown and falls loose behind, her eyes are violet and her pale skin is faintly translucent, creased only about the eyes. She wears a gray wool robe and carries a notched tally-stick of birch at her belt. She holds a leaf as if it were made of glass.
+Lorramila Nwominto is a woman of 2,130 years who stands 3' 11" tall and is of light build. Her white hair is pinned flat at the crown and falls loose behind, her eyes are violet and her pale skin is faintly translucent, creased only about the eyes. She wears a gray wool robe and carries a notched tally-stick of birch at her belt. She holds a leaf as if it were made of glass. Her long white brows come down at the edges almost like bangs, braided and bound with white thread, and her ears are long and pointed. Her long fingers hold a leaf as if it were made of glass.
 
 # Dossier {#dossier}
 

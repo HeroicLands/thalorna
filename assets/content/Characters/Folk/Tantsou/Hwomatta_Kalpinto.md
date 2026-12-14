@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-430.185"
   died: null
-  height: 5' 10"
-  weight: 120 lbs
+  height: 3' 6"
+  weight: 53 lbs
   frame: light
   appearance:
     eye_color: hazel
@@ -28,13 +28,17 @@ data:
     skin_color: fair
     complexion: [smooth, freckled]
     hair_style: braided
-    extra_features: [a pale scar of old yew-pitch burn across the left palm]
+    extra_features:
+      - a pale scar of old yew-pitch burn across the left palm
+      - long eyebrows braided with small carved yew beads
+    ears: pointed
+    brow: long
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-Hwomatta Kalpinto is a woman of 1,070 years who stands 5' 10" tall and is of light build. Her brown hair is braided and wound about her head, her eyes are hazel and her fair skin is freckled. A pale old burn from pitch crosses her left palm. She wears a green tunic and a long leather apron, and her sleeves are pushed back to the elbow.
+Hwomatta Kalpinto is a woman of 1,070 years who stands 3' 6" tall and is of light build. Her brown hair is braided and wound about her head, her eyes are hazel and her fair skin is freckled. A pale old burn from pitch crosses her left palm. She wears a green tunic and a long leather apron, and her sleeves are pushed back to the elbow. Her long brows are braided and strung with small carved beads of yew, and her ears are long and pointed. She is the smallest of the hearths' carvers, and she goes up to a fallen limb on all four limbs, quick and sure on the branches.
 
 # Dossier {#dossier}
 

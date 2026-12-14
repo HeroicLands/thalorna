@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-1890.300"
   died: null
-  height: 6' 5"
-  weight: 150 lbs
+  height: 4'5"
+  weight: 85 lbs
   frame: light
   appearance:
     eye_color: violet
@@ -28,14 +28,19 @@ data:
     skin_color: pale
     complexion: [clear]
     hair_style: long
-    extra_features: [eyes that do not reflect firelight]
+    ears: pointed
+    brow: trailing
+    extra_features:
+      - eyes that do not reflect firelight
+      - eyebrows braided and ornamented with pale birch bark
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Unturovo Kilpente is a man of 2,528 years who stands 6'5" tall and is of light build. His silver hair
-is long and unbound, his eyes are violet, and his pale skin is clear. His eyes do not reflect
+Unturovo Kilpente is a man of 2,528 years who stands 4'5" tall and is of light build. His silver hair
+is long and unbound, his eyes are large and violet, and his pale skin is clear. His ears are long and
+pointed, and his long eyebrows, braided and ornamented with pale birch bark, trail down at the outer edges. His eyes do not reflect
 firelight. He wears a robe of undyed wool and walks with a staff of pale birch he does not need.
 
 # Dossier {#dossier}

@@ -19,22 +19,24 @@ data:
   species: flksenali
   born: "32.150"
   died: null
-  height: 5' 11"
-  weight: 130 lbs
+  height: 3' 7"
+  weight: 53 lbs
   frame: light
   appearance:
     eye_color: blue
     hair_color: blonde
     skin_color: fair
     complexion: [clear]
+    ears: pointed
+    brow: trailing
     hair_style: short
-    extra_features: [fingertips hardened from the loom]
+    extra_features: [fingertips hardened from the loom, brows tied back with a loop of thread]
   packFolder: aureldiaelavendre
 ---
 
 # Appearance {#appearance}
 
-Seltula Lorraminto is a 607-year-old woman who stands 5'11" tall and is of light build. She is young by Senali measure, with fair hair cut short so that it stays out of the warp and eyes of a deep blue. Her fingertips are hard from the loom.
+Seltula Lorraminto is a 607-year-old woman who stands 3'7" tall and is of light build. She is young by Senali measure, with fair hair cut short so that it stays out of the warp and eyes of a deep blue. Her fingertips are hard from the loom. Her ears are long and pointed, and her very long brows are tied back with a loop of thread so that they stay out of the warp.
 
 # Dossier {#dossier}
 

@@ -22,8 +22,8 @@ data:
   species: flksenali
   born: "-1450.40"
   died: null
-  height: 6' 0"
-  weight: 135 lbs
+  height: 3'10"
+  weight: 64 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -31,16 +31,22 @@ data:
     skin_color: fair
     complexion: [smooth]
     hair_style: braided
-    extra_features: [a long pale scar down the outside of the right forearm]
+    ears: pointed
+    brow: trailing
+    extra_features:
+      - a long pale scar down the outside of the right forearm
+      - eyebrows braided back along the temples and tied with gray thread
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Selkitte Ilevanto is a woman of 2,088 years who stands 6'0" tall and is of light build. Her blonde
-hair is braided tight to the head, her eyes are gray, and her fair skin is smooth, with a long pale
-scar down the outside of her right forearm. She dresses in gray and brown that vanish under the
-trees, and carries a longbow and a quiver of gray-fletched arrows.
+Selkitte Ilevanto is a woman of 2,088 years who stands 3'10" tall and is of light build. Her blonde
+hair is braided tight to the head, her eyes are large and gray, and her fair skin is smooth, with a long pale
+scar down the outside of her right forearm. Her ears are long and pointed, and her long eyebrows are braided
+back along the temples and tied with gray thread. She is light and quick on a branch and goes on all four limbs
+where the bough is narrow. She dresses in gray and brown that vanish under the
+trees, and carries a bow and a quiver of gray-fletched arrows.
 
 # Dossier {#dossier}
 

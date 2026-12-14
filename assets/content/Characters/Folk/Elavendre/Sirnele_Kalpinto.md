@@ -22,14 +22,16 @@ data:
   species: flksenali
   born: "308.30"
   died: null
-  height: 6' 2"
-  weight: 135 lbs
+  height: 3' 11"
+  weight: 65 lbs
   frame: light
   appearance:
     eye_color: blue
     hair_color: silver
     skin_color: pale
     complexion: [clear]
+    ears: pointed
+    brow: long
     hair_style: short
     extra_features: []
   packFolder: aureldiaelavendre
@@ -37,7 +39,7 @@ data:
 
 # Appearance {#appearance}
 
-Sìrnele Kalpinto is a 331-year-old woman who stands 6'2" tall and is of light build. Her silver hair is cut at the jaw, and her blue eyes are kind and tired. She carries a satchel of worked birch bark that smells of fern and smoke.
+Sìrnele Kalpinto is a 331-year-old woman who stands 3'11" tall and is of light build. Her silver hair is cut at the jaw, and her blue eyes are kind and tired. She carries a satchel of worked birch bark that smells of fern and smoke. Her ears are long and pointed, and her very long brows are pale as her hair. Her fingers are long and narrow, and she climbs to a sick-bed in the branches as readily as she walks to one on the ground.
 
 # Dossier {#dossier}
 

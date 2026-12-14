@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-110.300"
   died: null
-  height: 5' 11"
-  weight: 125 lbs
+  height: 3' 10"
+  weight: 58 lbs
   frame: light
   appearance:
     eye_color: brown
@@ -28,13 +28,17 @@ data:
     skin_color: light
     complexion: [clear]
     hair_style: braided
-    extra_features: [fingertips stained green by crushed leaves]
+    ears: pointed
+    brow: trailing
+    extra_features:
+      - fingertips stained green by crushed leaves
+      - eyebrows braided with fine green thread
   packFolder: ankarisvedyara
 ---
 
 # Appearance {#appearance}
 
-Nelpela Aunekkento is a woman of 750 years who stands 5' 11" tall, short for her people, and is of light build. Her dark brown hair is braided and pinned up out of the way, her eyes are brown, and her skin is light and clear. Her fingertips are stained green by crushed leaves. She carries a satchel of herbs wrapped in leaves and smells faintly of crushed mint.
+Nelpela Aunekkento is a woman of 750 years who stands 3' 10" tall, short for her people, and is of light build: slight, long in the limb, with long grasping fingers and prehensile toes. Her dark brown hair is braided and pinned up out of the way, her large eyes are brown, and her sharp-featured face is light and clear. Her ears are long and pointed, and her very long eyebrows trail at the edges, braided with fine green thread. Her fingertips are stained green by crushed leaves. She carries a satchel of herbs wrapped in leaves and smells faintly of crushed mint.
 
 # Dossier {#dossier}
 

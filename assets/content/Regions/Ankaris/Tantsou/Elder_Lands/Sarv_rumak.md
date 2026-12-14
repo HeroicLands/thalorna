@@ -23,7 +23,7 @@ Nobody holds it. It lies in the Elder lands the empire recognizes, and no Khazá
 
 ## Layers {#history}
 
-The cliff held its caves before the Khazari found them, and the hold kept its years from that finding, as every hold does. No imperial record says when it was. The Senali and the Khazari were among the first builders of the wall, before the empire's dated record opens, and the hold stood inside it.
+The cliff held its caves before the Khazari found them, and the hold kept its years from that finding, as every hold does. No imperial record says when it was. The Senali grew the living focus of the wall, and with the Khazari they engraved the sigils that carry its power, before the empire's dated record opens, and the hold stood inside it.
 
 The Earthshatter, the great earthquake of the northwest, brought down Khazari holds in the cliff faces, and Sarv-rumák was one of them. Its face came down in slabs along the layers of the stone, and the Chaizho came up out of the new fissures below it.
 

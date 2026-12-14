@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-400.305"
   died: null
-  height: 6' 3"
-  weight: 142 lbs
+  height: 4' 6"
+  weight: 86 lbs
   frame: light
   appearance:
     eye_color: green
@@ -28,13 +28,17 @@ data:
     skin_color: tanned
     complexion: [weathered, smooth]
     hair_style: braided
-    extra_features: [a calloused groove across the fingers of the right hand]
+    extra_features:
+      - a calloused groove across the fingers of the right hand
+      - long eyebrows braided and wound with green cord
+    ears: pointed
+    brow: long
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-Tirvalivo Lapurinto is a man of 1,040 years who stands 6' 3" tall and is of light, wiry build. His brown hair is braided and wound about the head, his eyes are green and his skin is tanned from the open edge of the wood. He wears a green-gray tunic and leggings cut for walking, and he carries an unstrung long bow stave as another man carries a staff.
+Tirvalivo Lapurinto is a man of 1,040 years who stands 4' 6" tall and is of light, wiry build. His brown hair is braided and wound about the head, his eyes are green and his skin is tanned from the open edge of the wood. He wears a green-gray tunic and leggings cut for walking, and he carries an unstrung bow stave as a traveler carries a staff. His long brows are braided and wound with green cord, and his ears are long and pointed. He is among the tallest of the Senali, and on the ground he walks upright.
 
 # Dossier {#dossier}
 

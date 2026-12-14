@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "79.50"
   died: null
-  height: 6' 3"
-  weight: 170 lbs
+  height: 4' 3"
+  weight: 85 lbs
   frame: medium
   appearance:
     eye_color: hazel
@@ -28,13 +28,15 @@ data:
     skin_color: tanned
     complexion: [smooth]
     hair_style: short
+    ears: pointed
+    brow: long
     extra_features: [a small white scar at the base of the throat]
   packFolder: kiichchikkankul
 ---
 
 # Appearance {#appearance}
 
-Kelsipavo Kossanto is a man of 560 years who stands 6' 3" tall and is of medium build. His short brown hair is bound with a strip of green bark, his eyes are hazel, and his tanned skin is tattooed on the shoulders with the paths of the old jungle in a fine blue line. A small white scar lies at the base of his throat, above a hollow reed on a cord. He wears a sleeveless jerkin of tanned hide and carries a throwing knife and a long bow.
+Kelsipavo Kossanto is a man of 560 years who stands 4' 3" tall and is of medium build for his people, long in the limb, with large eyes, long pointed ears and long grasping fingers. His long brows trail to the cheek at the edges. His short brown hair is bound with a strip of green bark, his eyes are hazel, and his tanned skin is tattooed on the shoulders with the paths of the old jungle in a fine blue line. A small white scar lies at the base of his throat, above a hollow reed on a cord. He wears a sleeveless jerkin of tanned hide and carries a throwing knife and a bow.
 
 # Dossier {#dossier}
 
@@ -89,7 +91,7 @@ Fire, though he has never seen it in the old trees.
 
 ## Plot Hooks
 
-1. **Turned at the line.** A party that crosses the line of old trees on a dare is turned back by paths that bend the way they came, and one of them glimpses a tall figure among the trees behind them the whole way out.
+1. **Turned at the line.** A party that crosses the line of old trees on a dare is turned back by paths that bend the way they came, and one of them glimpses a slight figure among the trees behind them the whole way out.
 2. **The wandering path.** A path at the edge of the jungle has taken to wandering, and two of the Ha'nalmah's hunters have come out of it days late, turned the wrong way. He asks a party to find whoever keeps it and to ask that it be mended.
 
 :::secret {title="The blaze inside the line"}

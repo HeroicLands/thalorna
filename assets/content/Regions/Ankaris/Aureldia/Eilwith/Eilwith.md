@@ -168,7 +168,7 @@ Nearly every human on Eilwìth today descends from those refugees, the Peshtar a
 The Joint Crown left roads. They are stretches of **fitted-stone road**, laid by Khazari masons in blocks no
 later mason on the island can match, and they run across the interior and the highlands where no later road
 runs. Most are broken by farms and fords, and a drover who comes to a whole stretch going his way uses it, because
-the footing is better than anything the realms have laid. The Senali, who built little in
+the footing is better than anything the realms have laid. The Senali, who build nothing in
 stone, planted the avenues beside them, and where a stretch survives whole there is often a line of oak or
 beech running along it that is far too old to have been set by anyone since.
 

@@ -19,14 +19,16 @@ data:
   species: flksenali
   born: "-410.190"
   died: null
-  height: 6' 3"
-  weight: 160 lbs
+  height: 4' 0"
+  weight: 78 lbs
   frame: medium
   appearance:
     eye_color: grey
     hair_color: white
     skin_color: light
     complexion: [smooth]
+    ears: pointed
+    brow: long
     hair_style: short
     extra_features: [long pale fingers stained gray-green with sap]
   packFolder: aureldiaelavendre
@@ -34,13 +36,13 @@ data:
 
 # Appearance {#appearance}
 
-Lirnavo Porkinto is a 1,048-year-old man who stands 6'3" tall and is of medium build, broad in the shoulder for a Senalo. His white hair is cut short, and his gray eyes are steady. His long fingers are stained gray-green with sap.
+Lirnavo Porkinto is a 1,048-year-old man who stands 4'0" tall and is of medium build, broad in the shoulder for a Senalo. His white hair is cut short, and his gray eyes are steady. His long fingers are stained gray-green with sap. His ears are long and pointed, and his very long brows are stained gray-green at the ends like his fingers. He works among the birch on all four limbs, and his long toes close on a branch as his fingers do.
 
 # Dossier {#dossier}
 
 Lirnavo Porkinto is a shaper of the living wood at [[affiliation-nclvlrss|the Enclave of Aelirosse]]. The enclave has no streets and no walls: its dwellings are worked into and around the living silver birch over the course of centuries, and he is one of those who work them. He does not cut. A dwelling of Aelirosse is sung and bent and waited for, a branch at a time, and a room he begins is finished by someone else.
 
-The Senali prefer to grow what they build, and he holds the preference as a craft. The birch law, that no standing silver birch is felled, is to him the law of his trade.
+The Senali grow what they live in and build nothing, and he holds that as a craft. The birch law, that no standing silver birch is felled, is to him the law of his trade.
 
 ## Psyche
 
@@ -72,4 +74,4 @@ He is slow to forgive a cut tree, and slower to forgive the one who cut it.
 
 ## Plot Hooks
 
-1. **The green bark.** The strip of bark in the chapterhouse at [[place-beravel|Péravel]] is still green. A party that brings it back to the Silver Forests finds a tall Senalo waiting for it at the wood's edge, with his hand held out.
+1. **The green bark.** The strip of bark in the chapterhouse at [[place-beravel|Péravel]] is still green. A party that brings it back to the Silver Forests finds a Senalo waiting for it at the wood's edge, with his hand held out.

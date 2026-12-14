@@ -3,7 +3,7 @@ shortcode: roadstops
 name: {full: The Ballad of the Road That Stops}
 type: lore
 subType: literature
-description: "The ballad the drovers of the Central Highlands sing on the road: a drover's lad lost in the fog who follows the old stone road south to the bank of oaks where it ends, the tall one among the trees who answers two questions with silence and the third with the fog, the three hills he wakes beneath, the answer he brings home, and the winter he brings the herds down by the road nobody else will take."
+description: "The ballad the drovers of the Central Highlands sing on the road: a drover's lad lost in the fog who follows the old stone road south to the bank of oaks where it ends, the slight one among the trees who answers two questions with silence and the third with the fog, the three hills he wakes beneath, the answer he brings home, and the winter he brings the herds down by the road nobody else will take."
 tags: [eilwith]
 data:
   culture: aelwythanclt
@@ -25,7 +25,7 @@ data:
 
 The road in the ballad is one of the [Crown Roads]{.name data-type="place/feature"}, the fitted-stone causeways that run across the island's interior where no later road runs, with lines of oak or beech beside them far too old to have been set by anyone living. Drovers use a stretch when it goes their way, because the footing is better than any road the realms have laid. One stretch runs straight from the highland grazing to the edge of [[place-hallowwood|Seirasto]] and stops there at a bank of oaks, with no gate and no road beyond, and the highlands tell their children not to take it. The roads are the work of [[lore-jointcrown|the Joint Crown]], the kingdom the [[lore-flksenali|Senali Folk]] and the [[lore-flkkhazar|Khazár Folk]] held together over the island before the [[lore-pelwarpepl|Pelwar]] came across in their tens of thousands, but the ballad does not know that, and neither do the people who sing it.
 
-The ballad is of [Edwald the Drover]{.name data-type="being/npc"}, a drover's lad, who takes that stretch in a fog. The tall one among the oaks is one of the Senali of Seirasto, whom the ballad never names; Seirasto receives nobody who asks why, and the third of Edwald's questions is a why. The three hills he wakes beneath, in the highland grass, are [[place-threesisters|the Three Sisters]], where the elder kingdom's king was killed. The highlands do not know what the name means. The drovers sing the green patch the beasts will not graze as a thing that happens, and leave it there.
+The ballad is of [Edwald the Drover]{.name data-type="being/npc"}, a drover's lad, who takes that stretch in a fog. The slight one among the oaks is one of the Senali of Seirasto, whom the ballad never names; Seirasto receives nobody who asks why, and the third of Edwald's questions is a why. The three hills he wakes beneath, in the highland grass, are [[place-threesisters|the Three Sisters]], where the elder kingdom's king was killed. The highlands do not know what the name means. The drovers sing the green patch the beasts will not graze as a thing that happens, and leave it there.
 
 The poem is in common meter, rhymed ABCB.
 
@@ -78,7 +78,7 @@ The road ran up unto the oaks/
 And stopped, as a man might die./
 
 And in among the oak-trees stood/
-A tall one, still and grey;/
+A slight one, still and grey;/
 He looked on Edwald and his kine,/
 And nothing would he say./
 
@@ -87,7 +87,7 @@ For he was taught it so:/
 Good even, sir, who laid this road?/
 For I would gladly know./
 
-The tall one looked upon the road,/
+The slight one looked upon the road,/
 And looked upon the kine,/
 And answered not a word to him,/
 Nor gave him any sign./
@@ -97,7 +97,7 @@ I'll ask of thee no more/
 But whither doth the old road go,/
 That stoppeth at thy door?/
 
-The tall one looked back up the road,/
+The slight one looked back up the road,/
 Back to the north and west,/
 Where three hills stand in the highland grass,/
 And the sun goes down to rest./
@@ -205,7 +205,7 @@ Dhò rod ràn òp òntu dhò oks/
 Ànd stopt, àz ò màn mait dai.
 
 Ànd ìn òmò́ng dhò oks dher stùd/
-Ò taal wòn, grei ànd stìl,/
+Ò slait wòn, grei ànd stìl,/
 Dhàt lùkt on Edwald ànd dhò kain/
 Ànd spok not, gùd nor ìl.
 
@@ -214,7 +214,7 @@ Dhen Edwald tùk hìz kàp ìn hànd,/
 «Gùd iivnìng, sùr. Huu leid dhìs rod?/
 Ai prai dhii, bii ìt told.»
 
-Dhò taal wòn lùkt òlóng dhò rod,/
+Dhò slait wòn lùkt òlóng dhò rod,/
 Ànd lùkt òpón dhò kain,/
 Ànd not ò wùrd hii geiv dhò làd,/
 Nor eni kaind òv sain.
@@ -224,7 +224,7 @@ Ai àsk òv dhii no mor/
 Bòt hwìdhòr goeth dhò old rod/
 Dhàt stopeth àt dhai dor?»
 
-Bàk òp dhò rod dhò taal wòn lùkt,/
+Bàk òp dhò rod dhò slait wòn lùkt,/
 Tuu dhò north ànd tuu dhò west,/
 Hwer thrii hìlz stànd ìn dhò hailònd gràs/
 Ànd dhò sòn goeth daun tuu rest.

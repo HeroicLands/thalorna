@@ -22,8 +22,8 @@ data:
   species: flksenali
   born: "-1982.30"
   died: null
-  height: 6' 3"
-  weight: 130 lbs
+  height: 4' 3"
+  weight: 71 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -32,13 +32,15 @@ data:
     complexion: [translucent]
     hair_texture: straight
     hair_style: long
+    ears: pointed
+    brow: trailing
     extra_features: []
   packFolder: xerathiacentralrainforests
 ---
 
 # Appearance {#appearance}
 
-Olmarnala Talvento is a woman of 2,620 years who stands 6' 3" tall and is of light build. Her white hair falls long and straight, her eyes are gray, and her pale skin is so fine that the veins show blue at her temples. She wears a long gray robe the color of the fog and no ornament, and she speaks so quietly that the hearths lean in to hear her.
+Olmarnala Talvento is a woman of 2,620 years who stands 4' 3" tall and is of light build, slight and long in the limb, with large eyes, long pointed ears and long grasping fingers. Her brows trail down at the edges like bangs. Her white hair falls long and straight, her eyes are gray, and her pale skin is so fine that the veins show blue at her temples. She wears a long gray robe the color of the fog and no ornament, and she speaks so quietly that the hearths lean in to hear her.
 
 # Dossier {#dossier}
 

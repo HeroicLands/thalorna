@@ -22,8 +22,8 @@ data:
   species: flksenali
   born: "310.45"
   died: null
-  height: 6' 3"
-  weight: 165 lbs
+  height: 4' 4"
+  weight: 88 lbs
   frame: medium
   appearance:
     eye_color: green
@@ -31,13 +31,17 @@ data:
     skin_color: fair
     complexion: [smooth]
     hair_style: short
-    extra_features: [a fresh scratch across the left cheek from a thorn]
+    ears: pointed
+    brow: trailing
+    extra_features:
+      - a fresh scratch across the left cheek from a thorn
+      - eyebrows braided with a single knotted cord
   packFolder: ankarisvedyara
 ---
 
 # Appearance {#appearance}
 
-Lernuvo Vaultinto is a man of 330 years who stands 6' 3" tall and is of medium build. His blond hair is cut short, his eyes are green, and his fair skin carries a fresh scratch across the left cheek from a thorn. He wears a short brown cloak and carries a bow, and he has a young man's habit of moving too fast for the shade.
+Lernuvo Vaultinto is a man of 330 years who stands 4' 4" tall and is of medium build for his people: long in the limb, with long grasping fingers and prehensile toes. His blond hair is cut short, his large eyes are green, and his sharp-featured fair face carries a fresh scratch across the left cheek from a thorn. His ears are long and pointed, and his very long eyebrows trail at the edges, braided with a single knotted cord. He wears a short brown cloak and carries a bow, and he has a young man's habit of moving too fast for the shade, upright on the path and on all four limbs through the branches.
 
 # Dossier {#dossier}
 

@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-629.95"
   died: null
-  height: 6' 4"
-  weight: 160 lbs
+  height: 4' 5"
+  weight: 76 lbs
   frame: light
   appearance:
     eye_color: blue
@@ -28,13 +28,17 @@ data:
     skin_color: fair
     complexion: [smooth]
     hair_style: braided
-    extra_features: [a scar of old webbing between the first two fingers of the left hand]
+    ears: pointed
+    brow: long
+    extra_features:
+      - a scar of old webbing between the first two fingers of the left hand
+      - long eyebrows braided with silver cord
   packFolder: kiichchikkuxiixbal
 ---
 
 # Appearance {#appearance}
 
-Ennumivo Sepullanto is a man of 1,270 years who stands 6' 4" tall and is of light build. His silver hair is braided and tied up out of the water, his eyes are blue, and his fair skin is weathered brown on the backs of the hands. A scar of old webbing lies between the first two fingers of his left hand. He wears a short tunic of woven reed and carries a long pole of grown wood.
+Ennumivo Sepullanto is a man of 1,270 years who stands 4' 5" tall and is of light build: long in the limb, with long grasping fingers and prehensile toes. His silver hair is braided and tied up out of the water, his large eyes are blue, and his sharp-featured face is fair, weathered brown on the backs of the hands. His ears are long and pointed, and his very long eyebrows are braided with silver cord. A scar of old webbing lies between the first two fingers of his left hand. He wears a short tunic of woven reed and carries a long pole of grown wood. He walks upright on a bank and goes on all four limbs along the branches of the tree islands.
 
 # Dossier {#dossier}
 

@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-220.080"
   died: null
-  height: 5' 11"
-  weight: 120 lbs
+  height: 3' 9"
+  weight: 59 lbs
   frame: light
   appearance:
     eye_color: green
@@ -28,13 +28,17 @@ data:
     skin_color: tanned
     complexion: [smooth, weathered]
     hair_style: braided
-    extra_features: [a row of small scars along the left wrist]
+    extra_features:
+      - a row of small scars along the left wrist
+      - long eyebrows braided and knotted with cord
+    ears: pointed
+    brow: trailing
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-Lantavola Almarinto is a woman of 860 years who stands 5' 11" tall and is of light build. Her dark brown hair is braided back, her eyes are green and her skin is tanned. A cord of knots is tied at her left wrist. She wears a gray-green cloak, and her bow is never out of reach.
+Lantavola Almarinto is a woman of 860 years who stands 3' 9" tall and is of light build. Her dark brown hair is braided back, her eyes are green and her skin is tanned. A cord of knots is tied at her left wrist. She wears a gray-green cloak, and her bow is never out of reach. Her long brows come down at the edges almost like bangs and are braided and knotted with cord like her wrist, and her ears are long and pointed. She keeps the watch from the branches, moving along them on all four limbs.
 
 # Dossier {#dossier}
 

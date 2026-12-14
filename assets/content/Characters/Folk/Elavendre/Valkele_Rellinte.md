@@ -3,7 +3,7 @@ shortcode: valkelerelli
 name: {full: Valkele Rellìnte}
 type: being
 subType: npc
-description: "A keeper of the court of worked stone at Ethalosse, the stone work older than the forest that the Senali keep though they prefer to grow what they build."
+description: "A keeper of the court of worked stone at Ethalosse, the stone work older than the forest that the Senali keep though they grow what they live in and build nothing."
 tags: []
 data:
   icon: icon-person
@@ -19,14 +19,16 @@ data:
   species: flksenali
   born: "221.260"
   died: null
-  height: 5' 11"
-  weight: 135 lbs
+  height: 3' 7"
+  weight: 53 lbs
   frame: light
   appearance:
     eye_color: grey
     hair_color: black
     skin_color: light
     complexion: [clear]
+    ears: pointed
+    brow: long
     hair_style: cropped
     extra_features: [stone dust in the grain of both palms]
   packFolder: aureldiaelavendre
@@ -34,13 +36,13 @@ data:
 
 # Appearance {#appearance}
 
-Valkele Rellìnte is a 418-year-old woman who stands 5'11" tall and is of light build. Her black hair is cropped short, and her gray eyes are the gray of the court's stone. There is stone dust in the grain of her palms.
+Valkele Rellìnte is a 418-year-old woman who stands 3'7" tall and is of light build. Her black hair is cropped short, and her gray eyes are the gray of the court's stone. There is stone dust in the grain of her palms. Her ears are long and pointed, and her very long brows are gray with the same dust.
 
 # Dossier {#dossier}
 
-Valkele Rellìnte is a keeper of the court of worked stone at [[affiliation-nclvthlss|the Enclave of Ethalosse]]. The court is older than the forest around it and older than stone should be, with grass in its cracks, and the Senali keep it, though they prefer to grow what they build. She keeps it. She sets back a stone the frost has lifted, clears what the wood drops into it and leaves the grass in its cracks where it grows.
+Valkele Rellìnte is a keeper of the court of worked stone at [[affiliation-nclvthlss|the Enclave of Ethalosse]]. The court is older than the forest around it and older than stone should be, with grass in its cracks, and the Senali keep it, though they grow what they live in and build nothing. She keeps it. She sets back a stone the frost has lifted, clears what the wood drops into it and leaves the grass in its cracks where it grows.
 
-The Senali can raise fine stone buildings when they must, and the few that stand are rare works among them. The court is one the enclave keeps rather than one it raised.
+The Senali do not build in stone, and the court is not their work: the enclave keeps it, and did not raise it.
 
 ## Psyche
 

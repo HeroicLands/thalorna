@@ -22,7 +22,7 @@ The name comes from the color of its walls, which are pale and shimmer in moonli
 
 Nobody gets into or out of Tantsou without proper papers and approvals. Near the major transit roads the wall has gates, each with its garrison, and they let people and trade pass.
 
-The wall is thousands of years old and has stood through many dynasties. The [[lore-elderraces|Elder peoples]] of the empire were among those who first raised it. The wall is long and the Khazari are few: they are in charge of its key parts and maintain it at its strategic places, which are the gates on the major transit roads, the stretches near the capital and the north. Humans alone build and maintain the great majority of the wall and fill most of its posts.
+The wall is thousands of years old and has stood through many dynasties. The Senali grew its living focus, and the Senali and the Khazari, the [[lore-elderraces|Elder peoples]] of the empire, engraved its sigils. The wall is long and the Khazari are few: they are in charge of its key parts and maintain it at its strategic places, which are the gates on the major transit roads, the stretches near the capital and the north. Humans alone build and maintain the great majority of the wall and fill most of its posts.
 
 ## Along the Wall {#inside}
 
@@ -31,7 +31,7 @@ The wall changes with the country it crosses.
 - **Near the capital and the populated lands** it is [[lore-flkkhazar|Khazari]] work in stone, built with the most elaborate techniques: highly carved, and in places gilded. Its watchtowers are guarded by soldiers in full dress kit.
 - **In the hinterlands** stone gives way to brick.
 - **Farther out** brick gives way to walls of rammed earth, with ditches dug before them.
-- **In the north** the wall lies beyond the Elder enclaves of the north-western mountain line, which stand inside it. [[place-blackwilds|The Black Wilds]] lie outside it, north of the marches. Its northern portion is ancient and carved with magic sigils, and there the wall has a second purpose: with the sigils' help it keeps out the powerful [[lore-undead|undead]] hordes beyond it. A large river, the [Pale]{.name data-type="place/feature"}, runs north of the wall there, and the wall follows it where it can. The river is Bwishou in Tantsou, Malíz-ladhav in Khazari and Syekkelanteppi in Senali. For several hundred miles along the northern perimeter a garrison stands every five miles, and the [[lore-wanduo|Wandwo]], the chattel sorcerers, are present at each of them constantly. They are there to reinforce the wall and to give backup against an attack on the wall in their region, and a garrison can call more sorcerers from the garrisons near it by smoke or fire signals. Each noble house of the [[lore-zhazho|Zhazho]] is charged with manning these garrisons from its own Wandwo.
+- **In the north** the wall lies beyond the Elder enclaves of the north-western mountain line, which stand inside it. [[place-blackwilds|The Black Wilds]] lie outside it, north of the marches. Its northern portion is ancient stone engraved with magic sigils and words of power, and a great living tree stands at the center of each of its forts. There the wall has a second purpose: with the sigils' help it keeps out the powerful [[lore-undead|undead]] hordes beyond it. A large river, the [Pale]{.name data-type="place/feature"}, runs north of the wall there, and the wall follows it where it can. The river is Bwishou in Tantsou, Malíz-ladhav in Khazari and Syekkelanteppi in Senali. For several hundred miles along the northern perimeter a garrison stands every five miles, and the [[lore-wanduo|Wandwo]], the chattel sorcerers, are present at each of them constantly. They are there to reinforce the wall and to give backup against an attack on the wall in their region, and a garrison can call more sorcerers from the garrisons near it by smoke or fire signals. Each noble house of the [[lore-zhazho|Zhazho]] is charged with manning these garrisons from its own Wandwo.
 - **In the far south** the wall ends at the Grazian Mountains. It does not cross the passes toward [[place-vedyarargn|Vedyara]], and [[place-kwisen|Kwisen]], below the Scholars' Door, is a way-station of the empire and not a gate of the wall.
 
 ### The Gates
@@ -81,12 +81,12 @@ Long ago the dead crept up to the wall under cover and made short breaches in it
 :::
 
 :::secret {title="Who keeps the northern sigils"}
-The Elder peoples among the wall's first builders, the survivors [[being-lanteppivolkn|Lanteppivo Ìlkenne]] led to the river, carved the sigils of the northern portion, the Khazari who maintain the north keep them, and they hold.
+The focus of the northern portion is the great tree at the center of each fort, with a shard of the white artifact embedded in it. The living tree extends its focus outward into the stone, and the sigils and words of power engraved there guide and extend that power along the wall: stone and wood together, both fundamental aspects of earth. Among the survivors [[being-lanteppivolkn|Lanteppivo Ìlkenne]] led to the river, the Senali grew the focus and the Senali and the Khazari engraved the sigils; the Khazari who maintain the north keep them, and they hold.
 :::
 
 ## History {#history}
 
-The wall is thousands of years old. It has stood through many dynasties, each a reassignment of the [[lore-mandatehvn|Mandate of Heaven]] from a decaying house to a more correctly classified successor, and it is older than the dynasty that holds the Mandate now. The Elder peoples were among those who first raised it, as they raised their enclaves. The Khazari keep its strategic places, and humans keep the rest.
+The wall is thousands of years old. It has stood through many dynasties, each a reassignment of the [[lore-mandatehvn|Mandate of Heaven]] from a decaying house to a more correctly classified successor, and it is older than the dynasty that holds the Mandate now. The Senali grew the living focus of its northern stretch, and with the Khazari they engraved its sigils. The Khazari keep its strategic places, and humans keep the rest.
 
 ## Hooks {#hooks}
 

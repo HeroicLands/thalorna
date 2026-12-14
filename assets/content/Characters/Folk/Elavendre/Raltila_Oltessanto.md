@@ -19,22 +19,24 @@ data:
   species: flksenali
   born: "-2214.12"
   died: null
-  height: 6' 4"
-  weight: 145 lbs
+  height: 4' 1"
+  weight: 69 lbs
   frame: light
   appearance:
     eye_color: violet
     hair_color: silver
     skin_color: pale
     complexion: [clear]
+    ears: pointed
+    brow: trailing
     hair_style: tied_back
-    extra_features: []
+    extra_features: [brows braided plain, without ornament]
   packFolder: aureldiaelavendre
 ---
 
 # Appearance {#appearance}
 
-Raltila Oltessanto is a 2,852-year-old woman who stands 6'4" tall and is of light build. Her silver hair is bound at the nape with a cord of plaited grass, and her violet eyes are steady and unhurried. She wears plain gray and no ornament.
+Raltila Oltessanto is a 2,852-year-old woman who stands 4'1" tall and is of light build. Her silver hair is bound at the nape with a cord of plaited grass, and her violet eyes are steady and unhurried. She wears plain gray and no ornament. Her ears are long and pointed, and her very long brows come down at the edges almost like bangs, braided plain like her hair.
 
 # Dossier {#dossier}
 

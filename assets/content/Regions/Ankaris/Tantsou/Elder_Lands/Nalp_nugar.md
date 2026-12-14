@@ -28,7 +28,7 @@ The terrace villages are entered on the empire's registers as Nouwen and live un
 
 ## Layers {#history}
 
-The cliff held its caves before the Khazari found them, and the hold counts its years from that finding. No imperial record says when it was. The Senali and the Khazari were among the first builders of the wall, before the empire's dated record opens, and the hold stands inside the wall's oldest stretch.
+The cliff held its caves before the Khazari found them, and the hold counts its years from that finding. No imperial record says when it was. The Senali grew the living focus of the wall, and with the Khazari they engraved the sigils that carry its power, before the empire's dated record opens, and the hold stands inside the wall's oldest stretch.
 
 ## What Is There Now {#present}
 
@@ -73,4 +73,4 @@ A party needs papers, and the garrisons below the hold ask for them at every pos
 
 **The hold.** Behind the face, passages run back into the mountain along its joints to the council-hall, the forges, the archive, the tombs and the refuge, sealed and provisioned for the whole hold and its villages.
 
-**The sigils.** The sigils on the stretch below the hold were carved by the Elder peoples when they first raised the wall, and the Khazari who serve their turns in the north, from Garn-guráz and Tanv-durákh, keep them. They hold.
+**The sigils.** The sigils on the stretch below the hold were engraved by the Senali and the Khazari when the Senali grew the wall's living focus, and the Khazari who serve their turns in the north, from Garn-guráz and Tanv-durákh, keep them. They hold.

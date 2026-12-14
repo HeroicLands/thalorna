@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-1039.95"
   died: null
-  height: 6' 5"
-  weight: 150 lbs
+  height: 4' 6"
+  weight: 79 lbs
   frame: light
   appearance:
     eye_color: green
@@ -28,13 +28,15 @@ data:
     skin_color: tanned
     complexion: [smooth]
     hair_style: long
+    ears: pointed
+    brow: trailing
     extra_features: [both palms stained green to the wrist]
   packFolder: kiichchikkankul
 ---
 
 # Appearance {#appearance}
 
-Hellurivo Tolkunto is a man of 1,680 years who stands 6' 5" tall and is of light build. His white hair hangs loose to the middle of his back, his eyes are a deep leaf-green, and his tanned skin is smooth as a young man's. Both palms are stained green to the wrist. He wears a tunic of undyed bark-cloth and carries a staff of grown wood that bears no mark of a blade.
+Hellurivo Tolkunto is a man of 1,680 years who stands 4' 6" tall and is of light build, slight and long in the limb, with large eyes, long pointed ears and long grasping fingers. His brows trail down at the edges like bangs. His white hair hangs loose to the middle of his back, his eyes are a deep leaf-green, and his tanned skin is smooth as a young man's. Both palms are stained green to the wrist. He wears a tunic of undyed bark-cloth and carries a staff of grown wood that bears no mark of a blade.
 
 # Dossier {#dossier}
 

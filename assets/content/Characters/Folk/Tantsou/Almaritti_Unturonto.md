@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-1010.115"
   died: null
-  height: 6' 2"
-  weight: 128 lbs
+  height: 4' 4"
+  weight: 78 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -28,13 +28,15 @@ data:
     skin_color: pale
     complexion: [smooth, wrinkled]
     hair_style: long
-    extra_features: [a deeply lined brow]
+    extra_features: [a deeply lined forehead, long eyebrows braided with plain thread]
+    ears: pointed
+    brow: trailing
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-Almaritti Unturonto is a man of 1,650 years who stands 6' 2" tall and is of light build. His gray hair is bound with a leather thong, his eyes are gray and his pale skin is lightly creased. He wears a gray coat and carries a short staff of yew. His voice carries across a clearing without being raised.
+Almaritti Unturonto is a man of 1,650 years who stands 4' 4" tall and is of light build. His gray hair is bound with a leather thong, his eyes are gray and his pale skin is lightly creased. He wears a gray coat and carries a short staff of yew. His voice carries across a clearing without being raised. His long brows trail past the corners of his eyes in two thread-bound braids, and his ears are long and pointed. He goes up into the branches as easily as he crosses a clearing, and his fingers are long and grasping.
 
 # Dossier {#dossier}
 
@@ -93,5 +95,5 @@ None.
 3. **The scribe.** A scribe at the forest's edge has been writing down what the village children repeat of the hearths' tellings. Almaritti wants the pages.
 
 :::secret
-One telling, which he gives only to the Eikkanno, tells how the Senali and the Khazari worked together on the wall's first raising, before the two peoples ceased to speak. He does not give it to the young, who would ask why the silence began.
+One telling, which he gives only to the Eikkanno, tells how the Senali grew the wall's living focus and worked with the Khazari on its sigils, before the two peoples ceased to speak. He does not give it to the young, who would ask why the silence began.
 :::

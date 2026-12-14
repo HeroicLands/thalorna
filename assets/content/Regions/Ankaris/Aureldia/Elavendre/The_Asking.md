@@ -1555,7 +1555,7 @@ tenvas onsaa salputos ummes senalo
 
 ::: {.verse form=lay lang=en work=asking-9}
 You had not seen us in the light./
-.We are, by day, too tall, too still,/
+.We are, by day, too small, too still,/
 .and not the gods you'd made. And, ill/
 as he was, Dhargan sat upright.
 
@@ -1662,7 +1662,7 @@ it anyway. It is good bread.
 
 ::: {.verse form=lay lang=sina enc=senaveldikkoenc work=asking-9}
 ahi sìltete ovuu ehii seikandaho ennos/
-.pama vautti ehii seikandaho pama surnai ehii/
+.pama sippu ehii seikandaho pama surnai ehii/
 .ahi raivas vennas oso seltìta ovuu evi salmira/
 mavisa eho onsa lerkavi [dhargan]{lang=aele} aiva leevirsehe
 

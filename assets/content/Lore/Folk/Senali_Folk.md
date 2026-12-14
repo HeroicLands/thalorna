@@ -37,7 +37,7 @@ To most humans the Senali are a rumor: a figure at the edge of an old wood, a pa
 
 ## Nature
 
-The Senali are not human, and the difference shows on the skin. A Senalo is slight: light in the bone, narrow in the hand and shoulder, of a height with a human or a little under. The skin has a grain. Under it runs a faint pattern like the grain of bark or the pale threads a fungus spreads through leaf-mold, plainest where the skin is thin, at the wrist, the temple and the throat. Inside the grove a Senalo moves little and slowly, and stands still for longer than a human can.
+The Senali are not human, and the difference shows at a glance: in a smaller body made for the branches, in a sharp face with long pointed ears and long trailing brows, and in a grain under the skin. [[lore-flksenali#body|The Body]] describes each.
 
 The Senali and humans are different kinds, and they cannot have children together. There is no half-Senalo and no human line with Senali blood in it, whatever a song or a noble house claims.
 
@@ -45,7 +45,25 @@ The grove-body is the underside of the forest: the roots of many trees joined by
 
 A Senalo lives for thousands of years while the grove lives. The eldest known have passed four thousand, and some who are alive now saw [[lore-khazarturn|Khazartúrn]] while it stood, more than three thousand years ago. Whether age alone ends a Senalo who never leaves the grove is a question the Senali do not answer.
 
-They grow most of what they live in: dwellings worked into living trees, water-courts, open ground that is plainly tended and not plainly cultivated. They can raise fine stone when they must, and the few stone works they keep are rare among them. The Senali keep no cities of their own. A people that cannot leave its forest has no use for one, and a weapon against cities meant nothing to them until [[miscgear-secondvoice|the Second Voice]] was turned on Khazartúrn.
+They grow everything they live in, and they do not build in stone or in timber at all. A Senali house, hall or hearth is a living tree, shaped and coaxed over long years into the form it holds; a water-court is living wood and clear water kept together; and their open ground is plainly tended and not plainly cultivated. The Senali keep no cities of their own. A people that cannot leave its forest has no use for one, and a weapon against cities meant nothing to them until [[miscgear-secondvoice|the Second Voice]] was turned on Khazartúrn.
+
+## The Body {#body}
+
+A Senalo is smaller than a human, between three and a half and four and a half feet tall, and slight: light in the bone, narrow in the hand and shoulder. An adult has an adult's proportions, with limbs long for the body. The Senali are a people of the trees. They live in the branches of their groves and move from branch to branch through a wooded country, and the ground is the place they cross between trees.
+
+### In the Trees {#in-the-trees}
+
+On level ground a Senalo walks upright. On branches and on steep ground a Senalo goes on all four limbs, and goes faster and more surely that way than a human does on a road. The fingers are long and grasping, and the toes grasp too, closing on a branch as the fingers do. They have no tail. Inside the grove a Senalo can keep still on a branch for longer than a human can stand still anywhere.
+
+### The Face {#the-face}
+
+The eyes are large, made for the dim light under the canopy, and most often gray, green or blue, now and then violet, brown or hazel. The features are sharp: the face usually angular, long or oval, the nose straight, narrow or arched, the mouth most often thin or small. The ears are long and pointed, and stand clear of the hair.
+
+The eyebrows are very long. At their outer edges they come down almost like bangs, framing the eyes, and a Senalo often braids them and ornaments them. The brows are, with the hair, the place where a Senalo wears personal marking. The hair is most often silver, white, fair or black, though brown and dark brown are common too, and it is straight or wavy, usually worn long or braided.
+
+### The Skin {#the-skin}
+
+The skin is usually pale, fair or light, and it has a grain. Under it runs a faint pattern like the grain of bark or the pale threads a fungus spreads through leaf-mold, plainest where the skin is thin, at the wrist, the temple and the throat. The pattern is the grove's, and it is the first thing to change when a Senalo stays away too long.
 
 ## The Pull {#the-pull}
 
@@ -213,7 +231,7 @@ Why the Senali have opened themselves to the Áelendan and the Élavendren royal
 
 ### Tantsou
 
-The [[affiliation-tantsouempr|Empire of Tantsou]] has a different kind of relationship with them—one that the Senali appear to have entered not out of affinity but under some form of coercion or obligation. The details are obscure even by Senalian standards, and western scholars know almost nothing about it. What is clear is that the Senalian enclaves within Tantsou's borders maintain a degree of formal contact with the imperial court that exists nowhere else in the world—not even in Élavendre. Whether this was negotiated, compelled, or arose from circumstances that predate human memory is a question the Senali will not answer and the [Celestial Bureaucracy]{.name data-type="affiliation/governmental"} considers settled. A grove cannot move, and an empire that holds the fire and the roads around it holds the people in it. The arrangement is ancient, and it endures. The Elder peoples were among those who first raised the empire's great wall, [[place-tantsouwall|the Palewall]], which stands beyond the northern enclaves, and the Senalian forests behind it are ground the dead of the north cannot cross. The Senali of Tantsou are a case of their own: the empire files them in its caste order, and nothing said of the Senali elsewhere settles how they stand there.
+The [[affiliation-tantsouempr|Empire of Tantsou]] has a different kind of relationship with them—one that the Senali appear to have entered not out of affinity but under some form of coercion or obligation. The details are obscure even by Senalian standards, and western scholars know almost nothing about it. What is clear is that the Senalian enclaves within Tantsou's borders maintain a degree of formal contact with the imperial court that exists nowhere else in the world—not even in Élavendre. Whether this was negotiated, compelled, or arose from circumstances that predate human memory is a question the Senali will not answer and the [Celestial Bureaucracy]{.name data-type="affiliation/governmental"} considers settled. A grove cannot move, and an empire that holds the fire and the roads around it holds the people in it. The arrangement is ancient, and it endures. The Senali grew the living focus of the empire's great wall, [[place-tantsouwall|the Palewall]], and with the Khazari they engraved the sigils of its northern stone; the wall stands beyond the northern enclaves, and the Senalian forests behind it are ground the dead of the north cannot cross. The Senali of Tantsou are a case of their own: the empire files them in its caste order, and nothing said of the Senali elsewhere settles how they stand there.
 
 ### Kì'ìch'chik
 

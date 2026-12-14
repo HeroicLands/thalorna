@@ -85,7 +85,7 @@ Dulthan stayed. He threw one brand at the nearest tree, and it caught. Dhargan w
 
 ## The Giving-Over
 
-In the morning the Áelendan counted, and Dhargan lay speared and breathing. The children came out of the wood, and the Senali came out with them. The people had not seen the Senali in the light before. They are by day too tall and too still, and not the gods the Áelendan had made of them.
+In the morning the Áelendan counted, and Dhargan lay speared and breathing. The children came out of the wood, and the Senali came out with them. The people had not seen the Senali in the light before. They are by day too small and too still, and not the gods the Áelendan had made of them.
 
 The wounded Dhargan was laid in the court of worked stone at [[place-ethalosse|Ethalosse]], where the last trees thin toward the pass. Hauletta spoke aloud, so that all could hear, which the Senali do not do. She told them they had not earned the wood, that nobody earns a wood, that they had broken it and would break more and would still come back each time with their hands spread. She told them that was the reason for the gift: not that they had kept it, but that they wanted it and had no deeper want. The wood had never been hers, and she gave what was not hers to give, which is how a thing like this is given. The night was the Senali's, she said, and the day the Áelendan's. The wood woke to them. They were to be its first light.
 

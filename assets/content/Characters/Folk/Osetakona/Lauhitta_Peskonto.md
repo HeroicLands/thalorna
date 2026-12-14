@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-179.95"
   died: null
-  height: 5' 11"
-  weight: 130 lbs
+  height: 3'8"
+  weight: 59 lbs
   frame: light
   appearance:
     eye_color: brown
@@ -28,13 +28,17 @@ data:
     skin_color: olive
     complexion: [smooth]
     hair_style: braided
-    extra_features: [hands stained green to the wrist with pine pitch]
+    ears: pointed
+    brow: long
+    extra_features:
+      - hands stained green to the wrist with pine pitch
+      - eyebrows braided and ornamented with pine resin beads
   packFolder: kiichchikosetakona
 ---
 
 # Appearance {#appearance}
 
-Lauhitta Peskonto is a woman of 820 years who stands 5' 11" tall and is of light build. Her black hair is braided and pinned up in a coil, her eyes are brown, and her olive skin is lined at the corners of the eyes. Her hands are stained green with pitch to the wrist and cannot be washed clean. She wears a long apron of oiled leather over a plain gown and carries a knife made of a single horn.
+Lauhitta Peskonto is a woman of 820 years who stands 3'8" tall and is of light build. Her black hair is braided and pinned up in a coil, her eyes are large and brown, and her olive skin is lined at the corners of the eyes. Her ears are long and pointed, and her very long eyebrows are braided and ornamented with beads of pine resin where they come down at the outer edges. Her hands are stained green with pitch to the wrist and cannot be washed clean. She wears a long apron of oiled leather over a plain gown and carries a knife made of a single horn.
 
 # Dossier {#dossier}
 

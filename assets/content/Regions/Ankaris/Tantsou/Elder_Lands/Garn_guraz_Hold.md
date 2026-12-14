@@ -82,7 +82,7 @@ The council's Speaker is [[being-khardanbntkhbn|Khardan Bant-khubán]]. [[being-
 - **The turns on the wall.** Every turn the council sends to the wall is a turn not at home against the Chaizho, and the north the stronghold's people keep faces the riders of [[being-wogenhenzhuo|Wogen Henzhwo]] and the undead hordes at once.
 
 :::secret
-The Khazari of Garn-guráz who serve their turn in the north keep the sigils carved in the wall's northern stretch, which the Elder peoples carved when they first raised the wall. The council cannot send fewer to the north without the sigils going unkept, whatever the Chaizho cost it at home.
+The Khazari of Garn-guráz who serve their turn in the north keep the sigils engraved in the stone of the wall's northern stretch, which the Senali and the Khazari engraved when the Senali grew the wall's living focus. The council cannot send fewer to the north without the sigils going unkept, whatever the Chaizho cost it at home.
 :::
 
 ## Arms {#arms}
@@ -96,7 +96,7 @@ The stronghold's own defense is the cliff, its watch and its refuge, and its war
 
 ## History {#history}
 
-The houses of the stronghold found its caves and count the hold's years from that finding. The Senali and the Khazari were among the first builders of [[place-tantsouwall|the Palewall]], before the empire's dated record opens. The account of [[lore-khazarturn|the Valley of Seven Towers]] is kept in the stronghold's archive and read at intervals, as it is in every hold. The Earthshatter brought down holds near Garn-guráz and spared it.
+The houses of the stronghold found its caves and count the hold's years from that finding. The Senali grew the living focus of [[place-tantsouwall|the Palewall]], and with the Khazari they engraved the sigils that carry its power, before the empire's dated record opens. The account of [[lore-khazarturn|the Valley of Seven Towers]] is kept in the stronghold's archive and read at intervals, as it is in every hold. The Earthshatter brought down holds near Garn-guráz and spared it.
 
 ## Relations {#relations}
 

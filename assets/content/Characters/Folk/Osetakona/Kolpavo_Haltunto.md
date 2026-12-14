@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "79.50"
   died: null
-  height: 6' 2"
-  weight: 170 lbs
+  height: 4'0"
+  weight: 78 lbs
   frame: medium
   appearance:
     eye_color: hazel
@@ -28,13 +28,17 @@ data:
     skin_color: tanned
     complexion: [smooth]
     hair_style: cropped
-    extra_features: [the first two fingers of the right hand whitened by a bowstring callus]
+    ears: pointed
+    brow: trailing
+    extra_features:
+      - the first two fingers of the right hand whitened by a bowstring callus
+      - eyebrows braided short and tied with pine root
   packFolder: kiichchikosetakona
 ---
 
 # Appearance {#appearance}
 
-Kolpavo Haltunto is a man of 560 years who stands 6' 2" tall and is of medium build. His dark brown hair is cropped close, his eyes are hazel, and his skin is tanned dark by wind off the lakes. The first two fingers of his right hand are whitened by a bowstring callus. He wears a leather jerkin stitched with pine root and carries a short bow and a long knife, and he moves through the pines without a sound.
+Kolpavo Haltunto is a man of 560 years who stands 4'0" tall and is of medium build. His dark brown hair is cropped close, his eyes are large and hazel, and his skin is tanned dark by wind off the lakes. His ears are long and pointed, and his long eyebrows are braided and tied with pine root where they trail down at the outer edges. The first two fingers of his right hand are whitened by a bowstring callus. He wears a leather jerkin stitched with pine root and carries a short bow and a long knife, and he moves through the pines without a sound.
 
 # Dossier {#dossier}
 

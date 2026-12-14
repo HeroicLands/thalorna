@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-1120.066"
   died: null
-  height: 6' 2"
-  weight: 128 lbs
+  height: 4' 4"
+  weight: 76 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -28,13 +28,15 @@ data:
     skin_color: pale
     complexion: [smooth, translucent]
     hair_style: long
-    extra_features: []
+    extra_features: [long eyebrows braided and ornamented with silver thread]
+    ears: pointed
+    brow: trailing
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-Nuuvatta Talvento is a woman of 1,760 years who stands 6' 2" tall and is of light build. Her silver hair falls straight to her knees, her eyes are gray and her pale skin is smooth and faintly translucent. She wears a robe of undyed linen with a sash, and a sprig of dried yarrow is always tucked into the sash. In the court's presence she wears the silk the empire gave the office, and she wears it as if borrowing it.
+Nuuvatta Talvento is a woman of 1,760 years who stands 4' 4" tall and is of light build. Her silver hair falls straight to her knees, her eyes are gray and her pale skin is smooth and faintly translucent. She wears a robe of undyed linen with a sash, and a sprig of dried yarrow is always tucked into the sash. In the court's presence she wears the silk the empire gave the office, and she wears it as if borrowing it. Her very long brows come down at the edges almost like bangs, braided and ornamented with silver thread, and her ears are long and pointed. Her large gray eyes rest on a petitioner without haste.
 
 # Dossier {#dossier}
 

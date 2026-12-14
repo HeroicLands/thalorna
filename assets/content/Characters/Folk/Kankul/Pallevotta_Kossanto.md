@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-579.95"
   died: null
-  height: 5' 10"
-  weight: 118 lbs
+  height: 3' 9"
+  weight: 55 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -28,13 +28,15 @@ data:
     skin_color: pale
     complexion: [smooth]
     hair_style: long
+    ears: pointed
+    brow: trailing
     extra_features: [a thin white mark across the throat]
   packFolder: kiichchikkankul
 ---
 
 # Appearance {#appearance}
 
-Pallevotta Kossanto is a woman of 1,220 years who stands 5' 10" tall and is of light build. Her silver hair falls loose past her knees, her eyes are a pale gray that seem to rest on something just beyond the speaker, and her skin is white as the limestone she kneels on. A thin mark crosses her throat. She wears a plain gown and kneels at the pools barefoot in the wet.
+Pallevotta Kossanto is a woman of 1,220 years who stands 3' 9" tall and is of light build, slight and long in the limb, with large eyes, long pointed ears and long grasping fingers. Her brows trail down at the edges like bangs. Her silver hair falls loose past her knees, her eyes are a pale gray that seem to rest on something just beyond the speaker, and her skin is white as the limestone she kneels on. A thin mark crosses her throat. She wears a plain gown and kneels at the pools barefoot in the wet.
 
 # Dossier {#dossier}
 

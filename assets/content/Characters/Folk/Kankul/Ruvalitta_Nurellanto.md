@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-109.95"
   died: null
-  height: 5' 8"
-  weight: 120 lbs
+  height: 3' 6"
+  weight: 48 lbs
   frame: light
   appearance:
     eye_color: blue
@@ -28,13 +28,15 @@ data:
     skin_color: fair
     complexion: [smooth]
     hair_style: braided
-    extra_features: [calluses ridged across both palms]
+    ears: pointed
+    brow: long
+    extra_features: [calluses ridged across both palms, brows braided with strands of green cord]
   packFolder: kiichchikkankul
 ---
 
 # Appearance {#appearance}
 
-Ruvalitta Nurellanto is a woman of 750 years who stands 5' 8" tall and is of light build. Her auburn hair is braided with a strand of green cord, her eyes are a clear blue, and her fair skin is freckled at the nose. Her palms are ridged with calluses from cord work. She wears a plain gown of bark-cloth and has a hank of vine cord looped at her belt that she knots without looking.
+Ruvalitta Nurellanto is a woman of 750 years who stands 3' 6" tall and is of light build, slight and long in the limb, with large eyes, long pointed ears and long grasping fingers. Her long brows trail to the cheek at the edges and are braided with strands of green cord. Her auburn hair is braided with a strand of green cord, her eyes are a clear blue, and her fair skin is freckled at the nose. Her palms are ridged with calluses from cord work. She wears a plain gown of bark-cloth and has a hank of vine cord looped at her belt that she knots without looking.
 
 # Dossier {#dossier}
 

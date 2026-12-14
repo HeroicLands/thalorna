@@ -66,7 +66,7 @@ The request came down with two carriers once word of [[being-aelithraenewyn|Áel
 The enclave is not of one mind about the Heart, and the division follows the pull.
 
 - **The young.** Ethalosse is the smallest of the three enclaves, and its grove has the least new ground; it has borne few children in many human lifetimes. A thing that quickens growth could raise in a few years ground the grove takes centuries to grow. Some of the young, who travel and know what the Order does with what it finds, want the Heart carried to a grove, and to Ethalosse first. One of them is abroad in the lowlands with a cutting in a box, looking among the parties hired in [[place-beravel|Péravel]] for one that would bring the Heart east and not to the Loremaster.
-- **The old.** The elders cannot leave the court, and they decide. They want the Heart left, and they give the carriers no reason. They remember exactly what they knew of the Heart before the scroll was found, and they keep it as they keep the silence over the Second Voice.
+- **The old.** The elders cannot leave the grove, and they decide. They want the Heart left, and they give the carriers no reason. They remember exactly what they knew of the Heart before the scroll was found, and they keep it as they keep the silence over the Second Voice.
 
 [[being-raltilaoltes|Raltila Oltessanto]] holds the enclave to the word the elders made, and she wants the young Senalo's bargaining stopped, because a Senalo who bargains with humans directly breaks the carrying she keeps.
 
@@ -84,7 +84,7 @@ Walls and armies do not protect a Senali enclave. A path that leads to one uninv
 
 ## The Court {#holdings}
 
-Ethalosse is spare by Senalian standards: a court of worked stone older than the forest around it, a few dwellings, and the long open way. The court is where carriers are received.
+Ethalosse is spare by Senalian standards: a court of worked stone older than the forest around it and older than the Senali's keeping of the wood, the work of another people that the Senali let stand, a few dwellings grown from living trees, and the long open way. The court is where carriers are received.
 
 ## History {#history}
 

@@ -96,7 +96,7 @@ The stronghold's defense is its cliff, its watch on the passes and its refuge, a
 
 ## History {#history}
 
-The houses of the stronghold found its caves and count the hold's years from that finding. The Senali and the Khazari were among the first builders of [[place-tantsouwall|the Palewall]], before the empire's dated record opens. The account of [[lore-khazarturn|the Valley of Seven Towers]] is kept in the stronghold's archive and read at intervals.
+The houses of the stronghold found its caves and count the hold's years from that finding. The Senali grew the living focus of [[place-tantsouwall|the Palewall]], and with the Khazari they engraved the sigils that carry its power, before the empire's dated record opens. The account of [[lore-khazarturn|the Valley of Seven Towers]] is kept in the stronghold's archive and read at intervals.
 
 ## Relations {#relations}
 

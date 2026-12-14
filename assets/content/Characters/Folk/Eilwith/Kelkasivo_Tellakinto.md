@@ -22,23 +22,28 @@ data:
   species: flksenali
   born: "-640.150"
   died: null
-  height: 6' 4"
-  weight: 160 lbs
+  height: 4'2"
+  weight: 75 lbs
   frame: light
   appearance:
     eye_color: green
     hair_color: black
     skin_color: light
     complexion: [clear]
-    extra_features: [a faint silver mark like a frost-fern at the left temple]
+    ears: pointed
+    brow: trailing
+    extra_features:
+      - a faint silver mark like a frost-fern at the left temple
+      - eyebrows braided and ornamented with small silver rings
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Kelkasivo Tellakinto is a man of 1,278 years who stands 6'4" tall and is of light build. His black
-hair is bound back at the neck, his eyes are green, and his light skin is clear, with a faint silver
-mark like a frost-fern at the left temple. He wears a gray cloak over a robe of fine dark green, and
+Kelkasivo Tellakinto is a man of 1,278 years who stands 4'2" tall and is of light build. His black
+hair is bound back at the neck, his eyes are large and green, and his light skin is clear, with a faint silver
+mark like a frost-fern at the left temple. His ears are long and pointed, and his long eyebrows, braided and
+ornamented with small silver rings, trail down at the outer edges. He wears a gray cloak over a robe of fine dark green, and
 he is the only Senalo of the wood an outsider is at all likely to see.
 
 # Dossier {#dossier}

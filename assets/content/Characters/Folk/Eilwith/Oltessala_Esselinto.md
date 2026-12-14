@@ -22,8 +22,8 @@ data:
   species: flksenali
   born: "-2310.200"
   died: null
-  height: 6' 3"
-  weight: 145 lbs
+  height: 4'1"
+  weight: 73 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -31,15 +31,20 @@ data:
     skin_color: pale
     complexion: [clear]
     hair_style: long
-    extra_features: [a thin white scar across the palm of the left hand]
+    ears: pointed
+    brow: long
+    extra_features:
+      - a thin white scar across the palm of the left hand
+      - eyebrows braided and ornamented with white cords
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Oltessala Esselinto is a woman of 2,948 years who stands 6'3" tall and is of light build. Her hair is
-white and falls loose to her waist, her eyes are gray and very steady, and her pale skin is clear and
-unlined. A thin white scar crosses the palm of her left hand. She wears a long gray-green robe and goes
+Oltessala Esselinto is a woman of 2,948 years who stands 4'1" tall and is of light build. Her hair is
+white and falls loose to her waist, her eyes are large, gray and very steady, and her pale skin is clear and
+unlined. Her ears are long and pointed, and her very long white eyebrows are braided and ornamented with
+white cords where they come down at the outer edges. A thin white scar crosses the palm of her left hand. She wears a long gray-green robe and goes
 barefoot in the wood in every season.
 
 # Dossier {#dossier}

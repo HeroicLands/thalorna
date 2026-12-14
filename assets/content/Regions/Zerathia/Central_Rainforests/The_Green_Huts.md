@@ -32,7 +32,7 @@ The salvage crew is armed, has dug a long way for nothing it can sell, and takes
 
 ## What a Party Finds {#what-a-party-finds}
 
-A ring of twelve living domes around a clearing of short grass that the forest has never closed over. Each dome has a low doorway on the side facing the clearing, framed by two trunks grown apart. Inside, the floor is laid with smooth stones of green river-stone, close-fitted and mossed at the edges, and the walls are a lattice of living trunks thick with leaves. In the center of the clearing a ring of the same green stones surrounds a hearth-pit, long cold and grown over with fern.
+A ring of twelve living domes around a clearing of short grass that the forest has never closed over. Each dome has a low doorway on the side facing the clearing, framed by two trunks grown apart. Inside, the floor is smooth stones of green river-stone, close-set and mossed at the edges, and the walls are a lattice of living trunks thick with leaves. In the center of the clearing a ring of the same green river-stones, bedded in the ground as the floors are, surrounds a hearth-pit, long cold and grown over with fern.
 
 The crew has lifted the floor of three domes and dug pits under them, cutting through roots. One dome has dropped its leaves over the dug floor and stands half bare. There is nothing under the floors but clay and roots, and no bones in any dome.
 
@@ -58,7 +58,7 @@ The crew has lifted the floor of three domes and dug pits under them, cutting th
 
 # The Truth of the Green Huts {#truth .secret}
 
-**The site.** The ring is **Lauppisto**, "the place of leaves", from _lauppi_, "leaves", and _-sto_, "the place of it": a camp of the [[lore-flksenali|Senali]], abandoned, which they kept in the dry season and left in the rains. Each dome was a sapling ring led over and grown together as it grew, until it made a house, and the green floors are river-stone the Senali carried up from the streams and laid. Nobody in the forest knows when the Senali last came, and the Senali do not say.
+**The site.** The ring is **Lauppisto**, "the place of leaves", from _lauppi_, "leaves", and _-sto_, "the place of it": a camp of the [[lore-flksenali|Senali]], abandoned, which they kept in the dry season and left in the rains. Each dome was a sapling ring led over and grown together as it grew, until it made a house, and the green floors are the bed of an old stream, its river-stones worn close together, over which the Senali led the saplings. The hearth-pit in the clearing is a hollow in the same stream bed, and the river-stones ringing it lie where the water left them. Nobody in the forest knows when the Senali last came, and the Senali do not say.
 
 **Why it stands empty.** The Senali stopped coming when the Yesoma began to range in that part of the forest. Rather than turn the bands' paths away from the ring, they left the ground to the people who lived on it, as the oldest Senali custom of restraint requires. The Yesoma found the camp empty, with its doorways open, and took it for a camp left to the dead.
 

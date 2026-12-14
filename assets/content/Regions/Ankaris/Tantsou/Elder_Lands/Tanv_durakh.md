@@ -28,7 +28,7 @@ The terrace villages are entered on the empire's registers as Nouwen and live un
 
 ## Layers {#history}
 
-The cliff held its caves before the Khazari found them, and the hold counts its years from that finding. No imperial record says when it was. The Senali and the Khazari were among the first builders of the wall, before the empire's dated record opens, and the stronghold stands inside it. The walls of the gate on the western pass are Khazari stone.
+The cliff held its caves before the Khazari found them, and the hold counts its years from that finding. No imperial record says when it was. The Senali grew the living focus of the wall, and with the Khazari they engraved the sigils that carry its power, before the empire's dated record opens, and the stronghold stands inside it. The walls of the gate on the western pass are Khazari stone.
 
 ## What Is There Now {#present}
 

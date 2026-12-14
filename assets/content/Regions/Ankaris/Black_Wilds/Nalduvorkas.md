@@ -31,7 +31,7 @@ data:
 
 # Appearance {#appearance}
 
-A tall Senalo stands before you, and a dark shard of ore is set into his brow. He speaks, and the sounds come in pieces that do not join into sense.
+A Senalo stands before you, no higher than your chest, and a dark shard of ore is set into his brow. He speaks, and the sounds come in pieces that do not join into sense.
 
 # Dossier {#dossier}
 

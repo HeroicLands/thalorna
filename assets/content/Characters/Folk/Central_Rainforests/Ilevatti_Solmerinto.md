@@ -22,8 +22,8 @@ data:
   species: flksenali
   born: "-582.200"
   died: null
-  height: 6' 4"
-  weight: 155 lbs
+  height: 4' 5"
+  weight: 80 lbs
   frame: light
   appearance:
     eye_color: green
@@ -31,13 +31,15 @@ data:
     skin_color: tanned
     complexion: [smooth]
     hair_style: braided
-    extra_features: []
+    ears: pointed
+    brow: trailing
+    extra_features: [brows braided with strands of black bark-cloth]
   packFolder: xerathiacentralrainforests
 ---
 
 # Appearance {#appearance}
 
-Ilevatti Solmerinto is a man of 1,220 years who stands 6' 4" tall and is of light build. His black hair is worn in a single braid down his back, his eyes are green, and his tanned skin is smooth. He wears a short tunic of undyed bark-cloth and goes barefoot, and he paces while he argues.
+Ilevatti Solmerinto is a man of 1,220 years who stands 4' 5" tall and is of light build, slight and long in the limb, with large eyes, long pointed ears and long grasping fingers. His brows trail down at the edges and are braided with strands of black bark-cloth. His black hair is worn in a single braid down his back, his eyes are green, and his tanned skin is smooth. He wears a short tunic of undyed bark-cloth and goes barefoot, and he paces while he argues.
 
 # Dossier {#dossier}
 

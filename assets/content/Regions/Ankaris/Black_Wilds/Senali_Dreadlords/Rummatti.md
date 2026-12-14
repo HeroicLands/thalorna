@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Rummatti stands as tall as any Senalo and as still as stone. No breath moves him, and the cold of his presence reaches you before his eyes do. On his person is a headband set with dark ore, and the cold is strongest at it.
+Rummatti stands at a Senalo's height, about four feet, and as still as stone. No breath moves him, and the cold of his presence reaches you before his eyes do. On his person is a headband set with dark ore, and the cold is strongest at it.
 
 # Dossier {#dossier}
 

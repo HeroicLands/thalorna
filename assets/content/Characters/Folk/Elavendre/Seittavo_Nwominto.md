@@ -19,14 +19,16 @@ data:
   species: flksenali
   born: "-1907.201"
   died: null
-  height: 6' 6"
-  weight: 165 lbs
+  height: 4' 4"
+  weight: 80 lbs
   frame: light
   appearance:
     eye_color: blue
     hair_color: black
     skin_color: fair
     complexion: [smooth]
+    ears: pointed
+    brow: long
     hair_style: shoulder_length
     extra_features: []
   packFolder: aureldiaelavendre
@@ -34,7 +36,7 @@ data:
 
 # Appearance {#appearance}
 
-Seittavo Nwominto is a 2,545-year-old man who stands 6'6" tall and is of light build. His black hair is cut level at the shoulder, and his eyes are a pale, clear blue. He wears a gray cloak over gray, and he carries nothing, not even a staff.
+Seittavo Nwominto is a 2,545-year-old man who stands 4'4" tall and is of light build. His black hair is cut level at the shoulder, and his eyes are a pale, clear blue. He wears a gray cloak over gray, and he carries nothing, not even a staff. His ears are long and pointed, and his very long brows fall to the cheekbone. He moves between the trees on all four limbs and stands upright only when he comes out into the open.
 
 # Dossier {#dossier}
 
@@ -76,5 +78,5 @@ The Wardens of [[place-siralonke|Siralonke]], some of whom he has known since th
 
 ## Plot Hooks
 
-1. **The tall man at the watch-hut.** A party held by the Wardens at a turf watch-hut on the edge of Siralonke sees a tall stranger come out of the trees at dusk, speak with the Warden and go back. The Warden will not say who he was.
+1. **The stranger at the watch-hut.** A party held by the Wardens at a turf watch-hut on the edge of Siralonke sees a slight stranger come out of the trees at dusk, speak with the Warden and go back. The Warden will not say who he was.
 2. **Something to say.** The Wardens of Lirve need the enclave's word on what the Order's guides are doing past the margins, and ask a party to stand at the edge of the wood with them while they wait.

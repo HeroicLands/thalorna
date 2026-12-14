@@ -27,7 +27,7 @@ A traveler who walks on into this wood finds pine and lakes and nothing else. Pa
 
 ## The Pine People
 
-The Pine People know the wood by the trees. Their canoe makers come north for the tallest pines in the Grove, and they take them from the near ridges and leave the far ones standing, because a cutter who goes on toward the far ridges comes home a day later than he meant, or by a lake he did not set out from, with no tree cut. Some summers a hunter sees a tall figure on a far shore at dusk, standing as still as the trees, and it is gone when he looks again. The Pine People say that the far ridges belong to the tall people, and they hunt elsewhere. Their speaker at [[place-kenrisaten|Snow Place]] sends nobody into the wood and asks nothing of it.
+The Pine People know the wood by the trees. Their canoe makers come north for the tallest pines in the Grove, and they take them from the near ridges and leave the far ones standing, because a cutter who goes on toward the far ridges comes home a day later than he meant, or by a lake he did not set out from, with no tree cut. Some summers a hunter sees a small figure on a far shore at dusk, standing as still as the trees, and it is gone when he looks again. The Pine People say that the far ridges belong to the hidden people, and they hunt elsewhere. Their speaker at [[place-kenrisaten|Snow Place]] sends nobody into the wood and asks nothing of it.
 
 The Senali ask nothing of the Pine People either. No gift has passed in either direction, and the conclave takes no part in the quarrel over the hunting bands, in the [[lore-tiatorenhsa|Answering]], or in anything else of the Grove's.
 
@@ -35,7 +35,7 @@ The Senali ask nothing of the Pine People either. No gift has passed in either d
 
 The far ridges draw people now. The bands driven south from the far woods follow moose and caribou along the rivers, and the Pine People's hills are too crowded to hold them, so they push on toward the ridges the Pine People leave alone. Two of them have come back from the pines after nine days and say they were gone for one. The Pine People's clan mothers count that as warning enough, and the band's spirit-doctor counts it as a place he would like to ask about.
 
-Nothing the bands report fits together, and nothing proves the ridges are inhabited. The Pine People say only that the tall people have not come down to the villages, and that the bands are no reason for them to.
+Nothing the bands report fits together, and nothing proves the ridges are inhabited. The Pine People say only that the hidden people have not come down to the villages, and that the bands are no reason for them to.
 
 :::secret {title="The hearths on the far lakes"}
 The Senali of Hersellonku keep about ninety in hearths on the islands and stony shores of the far lakes, in dwellings of living pine that a canoe passes within a spear's cast of without seeing. They are governed by an ommenda, a council that speaks until it agrees, and the Mervunno, the Keeper of the Stillness, holds the silence in which it speaks and says aloud what it concludes.

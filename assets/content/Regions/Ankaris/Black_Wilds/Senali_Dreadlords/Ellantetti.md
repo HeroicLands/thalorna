@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Ellantetti stands as tall as any Senalo and as still as stone. No breath moves him, and the cold of his presence reaches you before his eyes do. On his person is a ring set with dark ore, and the cold is strongest at it.
+Ellantetti stands at a Senalo's height, about four feet, and as still as stone. No breath moves him, and the cold of his presence reaches you before his eyes do. On his person is a ring set with dark ore, and the cold is strongest at it.
 
 # Dossier {#dossier}
 

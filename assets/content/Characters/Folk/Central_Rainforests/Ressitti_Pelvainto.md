@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-782.170"
   died: null
-  height: 6' 5"
-  weight: 160 lbs
+  height: 4' 6"
+  weight: 90 lbs
   frame: medium
   appearance:
     eye_color: violet
@@ -28,13 +28,15 @@ data:
     skin_color: light
     complexion: [smooth]
     hair_style: tied_back
+    ears: pointed
+    brow: trailing
     extra_features: [a pale scar across the back of the left hand]
   packFolder: xerathiacentralrainforests
 ---
 
 # Appearance {#appearance}
 
-Ressitti Pelvainto is a man of 1,420 years who stands 6' 5" tall and is of medium build. His gray hair is tied back at the neck, his eyes are violet, and his light skin is smooth, but a pale scar crosses the back of his left hand. He wears a gray-green cloak beaded with damp and carries a staff, and he moves through the fog as if it were clear air.
+Ressitti Pelvainto is a man of 1,420 years who stands 4' 6" tall and is of medium build for his people, long in the limb, with large eyes, long pointed ears and long grasping fingers. His brows trail down at the edges like bangs. His gray hair is tied back at the neck, his eyes are violet, and his light skin is smooth, but a pale scar crosses the back of his left hand. He wears a gray-green cloak beaded with damp and carries a staff, and he moves through the fog as if it were clear air.
 
 # Dossier {#dossier}
 

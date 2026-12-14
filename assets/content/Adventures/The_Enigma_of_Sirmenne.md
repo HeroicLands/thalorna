@@ -49,7 +49,7 @@ The party enters as hired guards for a treasure-seeking company, as the Order's 
 
 The forest edge below Sirmenne at dawn. Three camps within a bowshot of each other, a company of treasure-seekers, a pair of antiquarians with a mule, and the Order's tents with a cart under sacking. A boy comes running out of the trees.
 
-> "They're standing in the ruin," he says, "in the open, in the daylight. The tall ones. Just standing there."
+> "They're standing in the ruin," he says, "in the open, in the daylight. The small ones. Just standing there."
 
 ## Scenes {#scenes}
 
@@ -75,7 +75,7 @@ The forest edge below Sirmenne at dawn. Three camps within a bowshot of each oth
 
 **Situation.** [[place-sirmenne|Sirmenne]]: crumbling walls of worked stone among old trees, the outer precinct swept clean by Áelendan hands, and beyond it the inner court with its sealed doors.
 
-**NPCs and threats.** The Senali who stand at the ruin's edge, tall and silent, and do not answer questions. The Áelendan who keep the precinct and warn once.
+**NPCs and threats.** The Senali who stand at the ruin's edge, small and silent, and do not answer questions. The Áelendan who keep the precinct and warn once.
 
 **Player choices.** Approach openly, stay at the precinct's edge, or try for the inner court.
 

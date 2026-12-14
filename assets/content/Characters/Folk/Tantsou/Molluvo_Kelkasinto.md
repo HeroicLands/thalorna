@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-330.332"
   died: null
-  height: 6' 2"
-  weight: 138 lbs
+  height: 4' 4"
+  weight: 80 lbs
   frame: light
   appearance:
     eye_color: brown
@@ -28,13 +28,15 @@ data:
     skin_color: tanned
     complexion: [weathered, scarred]
     hair_style: cropped
-    extra_features: [a missing tip on the left ear]
+    extra_features: [a missing tip on the left ear, long eyebrows braided close to the temple]
+    ears: pointed
+    brow: long
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-Molluvo Kelkasinto is a man of 970 years who stands 6' 2" tall and is of light, wiry build. His black hair is cropped short, his eyes are brown and his skin is tanned and weathered. The tip of his left ear is gone. He wears a brown-green tunic and a quiver on the hip, and he moves without sound.
+Molluvo Kelkasinto is a man of 970 years who stands 4' 4" tall and is of light, wiry build. His black hair is cropped short, his eyes are brown and his skin is tanned and weathered. The tip of his left ear is gone. He wears a brown-green tunic and a quiver on the hip, and he moves without sound. His long brows are braided close to the temple, and his ears are long and pointed, the left one missing its tip. He crosses broken ground and branches alike on all four limbs, and his toes grip as his fingers do.
 
 # Dossier {#dossier}
 

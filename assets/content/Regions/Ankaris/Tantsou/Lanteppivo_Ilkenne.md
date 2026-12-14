@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Lanteppivo Ìlkenne is long dead, and the tale that keeps his name gives him no face: only a tall Senalo walking ahead of the people he leads.
+Lanteppivo Ìlkenne is long dead, and the tale that keeps his name gives him no face: only a Senalo walking ahead of the people he leads.
 
 # Dossier {#dossier}
 
@@ -52,7 +52,7 @@ While meditating, Lanteppivo received a vision: the black artifact in the counci
 
 When he came back to the city he found refugees, a council turned undead and the dead rising. He spent a year gathering the remnant of the Senali and the Khazari and leading them south, with the horde behind them. They crossed the great river, the [Pale]{.name data-type="place/feature"}, just ahead of it, found the dead hampered by the water, and chose to make their stand there.
 
-Some of the survivors labored on the wall section by section near the river while others fought the incursions across the water. The dead broke out again and again, and in the great battles the fallen rose again under the Dreadlords. The wall went up with astonishing speed. Its builders carved sigils into it and embedded shards of the white artifact in it, and it shone like a pearl in moonlight: the northern stretch of [[place-tantsouwall|the Palewall]].
+Some of the survivors worked on the wall section by section near the river while others fought the incursions across the water. The dead broke out again and again, and in the great battles the fallen rose again under the Dreadlords. The wall went up with astonishing speed. At the center of each fort the Senali grew a great living tree, and the Senali and the Khazari embedded a shard of the white artifact in it. The tree extends its focus outward into the stone, and the sigils and words of power the two peoples engraved there guide and extend that power along the wall, stone and wood together, both fundamental aspects of earth. It shone like a pearl in moonlight: the northern stretch of [[place-tantsouwall|the Palewall]].
 
 Lanteppivo died before the oath between the Elder peoples and the high lord who became the first Emperor of Tantsou. With that oath the rest of the white artifact went to the first Emperor.
 :::
@@ -112,7 +112,7 @@ The tale gives him none.
 ## See Also
 
 [[place-tantsouwall|The Palewall]]
-: the wall his people raised
+: the wall whose living focus his people grew and whose sigils they engraved with the Khazari
 
 [[lore-elderraces|Elder Races]]
 : the Senali and the Khazari of Tantsou

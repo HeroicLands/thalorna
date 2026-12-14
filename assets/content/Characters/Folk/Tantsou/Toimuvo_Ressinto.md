@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-650.091"
   died: null
-  height: 6' 1"
-  weight: 130 lbs
+  height: 4' 1"
+  weight: 71 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -28,13 +28,15 @@ data:
     skin_color: pale
     complexion: [smooth, clear]
     hair_style: long
-    extra_features: [a right thumb callused hard]
+    extra_features: [a right thumb callused hard, long eyebrows braided with woven bands]
+    ears: pointed
+    brow: trailing
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-Toimuvo Ressinto is a man of 1,290 years who stands 6' 1" tall and is of light build. His gray hair is tied at the nape, his eyes are gray and his pale skin is smooth. He wears a bone thimble on his right thumb and carries a roll of woven bands at his belt. His voice is soft, and he finishes a sentence only when he is certain it is the right one.
+Toimuvo Ressinto is a man of 1,290 years who stands 4' 1" tall and is of light build. His gray hair is tied at the nape, his eyes are gray and his pale skin is smooth. He wears a bone thimble on his right thumb and carries a roll of woven bands at his belt. His voice is soft, and he finishes a sentence only when he is certain it is the right one. His long brows come down at the edges almost like bangs, braided with narrow woven bands of his own making, and his ears are long and pointed. His long fingers weave as quickly as they climb.
 
 # Dossier {#dossier}
 

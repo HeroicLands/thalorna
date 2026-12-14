@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-**The Root Stair** is a spring in a narrow gorge of the foothills along the eastern edge of the [[place-dunhardsrtrgn|Dunhara Desert]], two days north of [[place-marchroad|The March Road]], where the desert's mountain margin climbs toward [[place-graznmntns|The Grazian Mountains]]. The water rises in a pool at the foot of the gorge's western wall. Above it, wild figs grow out of the cliff from cracks at the height of three men, and their roots come down the rock to the water in a mesh as thick as a man's arm, crossed and grown together so evenly that they make a ladder. At the top of the ladder the figs' crowns shade a ledge. Two tribes of the [[affiliation-dunhartrbs|Dunhara Tribes]] water their herds at the pool in the cool months, and their poets keep a verse about a tall stranger who drinks there at dawn and is gone before anyone comes down to the water.
+**The Root Stair** is a spring in a narrow gorge of the foothills along the eastern edge of the [[place-dunhardsrtrgn|Dunhara Desert]], two days north of [[place-marchroad|The March Road]], where the desert's mountain margin climbs toward [[place-graznmntns|The Grazian Mountains]]. The water rises in a pool at the foot of the gorge's western wall. Above it, wild figs grow out of the cliff from cracks at the height of three men, and their roots come down the rock to the water in a mesh as thick as a man's arm, crossed and grown together so evenly that they make a ladder. At the top of the ladder the figs' crowns shade a ledge. Two tribes of the [[affiliation-dunhartrbs|Dunhara Tribes]] water their herds at the pool in the cool months, and their poets keep a verse about a small stranger who drinks there at dawn and is gone before anyone comes down to the water.
 
 ## Who Holds It {#who-holds-it}
 
@@ -63,7 +63,7 @@ A gorge between walls of red rock, its floor trodden to dust by the herds, narro
 
 **The camp.** The gorge is **Nalleristo**, "the place of the root", a cool-season camp of the [[lore-flksenali|Senali]], abandoned. Companies of Senali came down to this spring from the mountains in the cool months, when the figs bear their winter crop, and stayed until it was eaten. They slept on the ledge out of the sun and above the floods, and when the crop was done they went back up into the mountains. They planted the figs in the cracks over the water and led the roots down the rock as they grew, so that the trees made the ladder, the shade and the floor of the ledge.
 
-**The leaving.** The visits dwindled with the Senali themselves, and the camp was empty long before either tribe walked its circuit. The tall stranger of the poets' verse is a story the tribes tell; whether any Senalo still crosses the margin and stops here is for the game master to decide.
+**The leaving.** The visits dwindled with the Senali themselves, and the camp was empty long before either tribe walked its circuit. The small stranger of the poets' verse is a story the tribes tell; whether any Senalo still crosses the margin and stops here is for the game master to decide.
 
 **The ledge.** A night on the ledge tells nobody whom the spring belongs to. It is a cool, quiet place where a tired person sleeps well, and that is all it is.
 

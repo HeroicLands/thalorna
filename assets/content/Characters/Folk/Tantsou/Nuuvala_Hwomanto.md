@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-1460.019"
   died: null
-  height: 5' 11"
-  weight: 118 lbs
+  height: 3' 9"
+  weight: 57 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -28,13 +28,17 @@ data:
     skin_color: pale
     complexion: [translucent]
     hair_style: long
-    extra_features: [a hand that stays warm in the cold]
+    extra_features:
+      - a hand that stays warm in the cold
+      - long eyebrows braided and tied with green thread
+    ears: pointed
+    brow: trailing
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-Nuuvala Hwomanto is a woman of 2,100 years who stands 5' 11" tall and is of light build. Her white hair hangs loose, her eyes are gray and her pale skin is faintly translucent. She wears a green wool robe and a pouch of herbs at the belt. Her hands are warm in any weather.
+Nuuvala Hwomanto is a woman of 2,100 years who stands 3' 9" tall and is of light build. Her white hair hangs loose, her eyes are gray and her pale skin is faintly translucent. She wears a green wool robe and a pouch of herbs at the belt. Her hands are warm in any weather. Her long white brows come down at the edges almost like bangs, braided and tied with green thread, and her ears are long and pointed. She goes up into the trees she tends from branch to branch.
 
 # Dossier {#dossier}
 

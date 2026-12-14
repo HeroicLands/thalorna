@@ -19,22 +19,24 @@ data:
   species: flksenali
   born: "-233.60"
   died: null
-  height: 6' 4"
-  weight: 160 lbs
+  height: 4' 1"
+  weight: 69 lbs
   frame: light
   appearance:
     eye_color: green
     hair_color: black
     skin_color: light
     complexion: [smooth]
+    ears: pointed
+    brow: trailing
     hair_style: cropped
-    extra_features: [a notch in the rim of the right ear]
+    extra_features: [a notch in the rim of the right ear, brows braided close to the skull]
   packFolder: aureldiaelavendre
 ---
 
 # Appearance {#appearance}
 
-Ilsettivo Unturonto is an 871-year-old man who stands 6'4" tall and is of light build. His black hair is cropped close, and his green eyes are never still. There is a notch in the rim of his right ear. He wears gray and moss-green and carries a short bow he has rarely drawn at anything but a deer.
+Ilsettivo Unturonto is an 871-year-old man who stands 4'1" tall and is of light build. His black hair is cropped close, and his green eyes are never still. There is a notch in the rim of his right ear. He wears gray and moss-green and carries a short bow he has rarely drawn at anything but a deer. His very long brows are braided close to the skull so that they do not catch in branches, and his ears are long and pointed. He goes through the wood on all four limbs wherever the ground is steep.
 
 # Dossier {#dossier}
 

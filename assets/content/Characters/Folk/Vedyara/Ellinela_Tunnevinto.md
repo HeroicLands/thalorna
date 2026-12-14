@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-730.250"
   died: null
-  height: 6' 1"
-  weight: 130 lbs
+  height: 4' 2"
+  weight: 70 lbs
   frame: light
   appearance:
     eye_color: blue
@@ -28,13 +28,15 @@ data:
     skin_color: olive
     complexion: [clear]
     hair_style: braided
-    extra_features: []
+    ears: pointed
+    brow: long
+    extra_features: [long eyebrows braided with pale thread]
   packFolder: ankarisvedyara
 ---
 
 # Appearance {#appearance}
 
-Ellinela Tunnevinto is a woman of 1,370 years who stands 6' 1" tall and is of light build. Her black hair is braided in many fine plaits gathered at the nape, her eyes are a deep blue, and her olive skin is clear. A small pipe of pale wood hangs from a cord at her belt. Her speaking voice is low, and the hollow goes quiet when she sings.
+Ellinela Tunnevinto is a woman of 1,370 years who stands 4' 2" tall and is of light build: slight, long in the limb, with long grasping fingers and prehensile toes. Her black hair is braided in many fine plaits gathered at the nape, her large eyes are a deep blue, and her sharp-featured face is olive and clear. Her ears are long and pointed, and her very long eyebrows come down at the edges almost like bangs, braided with pale thread. A small pipe of pale wood hangs from a cord at her belt. Her speaking voice is low, and the hollow goes quiet when she sings.
 
 # Dossier {#dossier}
 

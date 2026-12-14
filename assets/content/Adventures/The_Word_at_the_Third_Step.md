@@ -79,7 +79,7 @@ Hearing where a recitation breaks its sound takes a fluent ear in [[skill-dunhar
 
 ## What the Game Master Decides {#what-the-game-master-decides}
 
-- **Whether the stranger comes.** The poets of both tribes keep a verse about a tall stranger who drinks at the pool at dawn. [[place-rootstair|The Root Stair]] leaves whether anyone still comes to the Game Master; this scenario needs no stranger.
+- **Whether the stranger comes.** The poets of both tribes keep a verse about a small stranger who drinks at the pool at dawn. [[place-rootstair|The Root Stair]] leaves whether anyone still comes to the Game Master; this scenario needs no stranger.
 - **The flood.** Scene Six is optional. Without it, the clock runs on the mystic and the herds alone.
 - **Where Torvash's camp is.** The [[affiliation-trbtvrzvd|Tribe of Tevrazavad]] walks its circuit in the cool months and comes to its spring at midsummer. A ride of two or three days from the gorge suits the clock.
 - **The Kinless on the road.** The band of Kinless in [[place-shuttercliff|The Shuttered Cliff]] strikes caravans that come round the end of the wall without a guide. Whether they cross the party's road to the Black Spring is the Game Master's choice.

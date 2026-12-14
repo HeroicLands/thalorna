@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "329.200"
   died: null
-  height: 6' 2"
-  weight: 140 lbs
+  height: 4' 2"
+  weight: 77 lbs
   frame: medium
   appearance:
     eye_color: green
@@ -28,13 +28,15 @@ data:
     skin_color: fair
     complexion: [clear]
     hair_style: short
+    ears: pointed
+    brow: long
     extra_features: []
   packFolder: xerathiacentralrainforests
 ---
 
 # Appearance {#appearance}
 
-Lonkutti Nurellanto is a man of 310 years who stands 6' 2" tall and is of medium build. His brown hair is cut short, his eyes are green, and his fair skin is clear. He wears a moss-colored tunic and a gathering basket on his back, and he has the young of his people's habit of moving too quickly for the place he is in.
+Lonkutti Nurellanto is a man of 310 years who stands 4' 2" tall and is of medium build for his people, long in the limb, with large eyes, long pointed ears and long grasping fingers. His long brows trail to the cheek at the edges, and he goes up the trunks and along the branches on all four limbs. His brown hair is cut short, his eyes are green, and his fair skin is clear. He wears a moss-colored tunic and a gathering basket on his back, and he has the young of his people's habit of moving too quickly for the place he is in.
 
 # Dossier {#dossier}
 

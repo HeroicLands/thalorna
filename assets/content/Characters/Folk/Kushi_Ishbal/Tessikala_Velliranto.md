@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-1219.95"
   died: null
-  height: 6' 2"
-  weight: 130 lbs
+  height: 4' 3"
+  weight: 77 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -28,19 +28,23 @@ data:
     skin_color: pale
     complexion: [smooth]
     hair_style: long
-    extra_features: [a faint pearl-like sheen to the skin]
+    ears: pointed
+    brow: long
+    extra_features:
+      - a faint pearl-like sheen to the skin
+      - long eyebrows braided with white heron down
   packFolder: kiichchikkuxiixbal
 ---
 
 # Appearance {#appearance}
 
-Tessikala Velliranto is a woman of 1,860 years who stands 6' 2" tall and is of light build. Her white hair is worn loose and long, her eyes are a clear gray, and her pale skin has the faint sheen of a pearl. She wears a white heron's feather behind her right ear and a plain gown the color of the reeds. She stands in water to the ankle as readily as on a bank.
+Tessikala Velliranto is a woman of 1,860 years who stands 4' 3" tall and is of light build: slender, long in the limb, with long grasping fingers and prehensile toes. Her white hair is worn loose and long, her large eyes are a clear gray, and her sharp-featured face is pale with the faint sheen of a pearl. Her ears are long and pointed, and her very long eyebrows come down at the edges almost like bangs, braided with white heron down. She wears a white heron's feather behind her right ear and a plain gown the color of the reeds. She stands in water to the ankle as readily as on a bank, and she crosses the tree islands from branch to branch on all four limbs.
 
 # Dossier {#dossier}
 
 **Age 1,860. Lord of Ilkaivesto. Wants the herons left in peace.**
 
-Tessikala Velliranto is a lord of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]], raised by every voice of the hearths. Her hearth is Velliranto, the hearth of the heron's call. Neither the Ts'enmah nor the temples of [[affiliation-kuxiixbal|K'ushi Ish'bal]] have ever sent anyone to the conclave, and the rim hunters say only that the deep swamp belongs to the tall people.
+Tessikala Velliranto is a lord of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]], raised by every voice of the hearths. Her hearth is Velliranto, the hearth of the heron's call. Neither the Ts'enmah nor the temples of [[affiliation-kuxiixbal|K'ushi Ish'bal]] have ever sent anyone to the conclave, and the rim hunters say only that the deep swamp belongs to the heron people.
 
 ## Background
 

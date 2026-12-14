@@ -22,8 +22,8 @@ data:
   species: flksenali
   born: "-1660.140"
   died: null
-  height: 6' 3"
-  weight: 135 lbs
+  height: 4' 4"
+  weight: 75 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -31,13 +31,15 @@ data:
     skin_color: olive
     complexion: [smooth]
     hair_style: long
-    extra_features: []
+    ears: pointed
+    brow: long
+    extra_features: [long eyebrows braided with silver thread]
   packFolder: ankarisvedyara
 ---
 
 # Appearance {#appearance}
 
-Ossendatta Haundento is a woman of 2,300 years who stands 6' 3" tall and is of light build. Her silver hair falls loose to her waist, her eyes are a clear gray, and her olive skin is without a line. She wears a ring of braided grass on her left wrist, replaced each spring, and a long robe of undyed cloth the color of bark. She speaks quietly and seldom first.
+Ossendatta Haundento is a woman of 2,300 years who stands 4' 4" tall and is of light build: slender, long in the limb, with long grasping fingers and prehensile toes. Her silver hair falls loose to her waist, her large eyes are a clear gray, and her sharp-featured face is olive and without a line. Her ears are long and pointed, and her very long eyebrows come down at the edges almost like bangs, braided with silver thread. She wears a ring of braided grass on her left wrist, replaced each spring, and a long robe of undyed cloth the color of bark. She speaks quietly and seldom first.
 
 # Dossier {#dossier}
 

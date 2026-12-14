@@ -19,14 +19,16 @@ data:
   species: flksenali
   born: "-95.170"
   died: null
-  height: 6' 5"
-  weight: 155 lbs
+  height: 4' 2"
+  weight: 72 lbs
   frame: light
   appearance:
     eye_color: blue
     hair_color: dark_brown
     skin_color: fair
     complexion: [smooth]
+    ears: pointed
+    brow: long
     hair_style: tied_back
     extra_features: []
   packFolder: aureldiaelavendre
@@ -34,7 +36,7 @@ data:
 
 # Appearance {#appearance}
 
-Auldivo Sulmento is a 733-year-old man who stands 6'5" tall and is of light build. His dark brown hair is tied back, and his blue eyes are far-sighted and seldom blink. He wears gray and green and sits very still, often for a whole day.
+Auldivo Sulmento is a 733-year-old man who stands 4'2" tall and is of light build. His dark brown hair is tied back, and his blue eyes are far-sighted and seldom blink. He wears gray and green and sits very still, often for a whole day. His ears are long and pointed, and his very long brows fall to the cheekbone. He sits in the fork of a tree above the way with his long limbs folded under him.
 
 # Dossier {#dossier}
 

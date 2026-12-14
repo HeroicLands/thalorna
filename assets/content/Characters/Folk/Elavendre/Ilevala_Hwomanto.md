@@ -19,22 +19,26 @@ data:
   species: flksenali
   born: "160.190"
   died: null
-  height: 5' 10"
-  weight: 130 lbs
+  height: 3' 6"
+  weight: 51 lbs
   frame: light
   appearance:
     eye_color: green
     hair_color: dark_brown
     skin_color: fair
     complexion: [clear]
+    ears: pointed
+    brow: trailing
     hair_style: tied_back
-    extra_features: [soil worked into the creases of both hands]
+    extra_features:
+      - soil worked into the creases of both hands
+      - brows braided with a thread of green
   packFolder: aureldiaelavendre
 ---
 
 # Appearance {#appearance}
 
-Ilevala Hwomanto is a 479-year-old woman who stands 5'10" tall and is of light build. Her dark brown hair is tied up out of the way, and her green eyes look a long time at whatever she is shown. There is earth in the creases of her hands that does not wash out.
+Ilevala Hwomanto is a 479-year-old woman who stands 3'6" tall and is of light build. Her dark brown hair is tied up out of the way, and her green eyes look a long time at whatever she is shown. There is earth in the creases of her hands that does not wash out. Her ears are long and pointed, and her very long brows come down at the edges almost like bangs, braided with a thread of green. Her fingers are long and grasping, and her toes close on a branch as her fingers do.
 
 # Dossier {#dossier}
 

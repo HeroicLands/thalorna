@@ -19,22 +19,24 @@ data:
   species: flksenali
   born: "-2650.40"
   died: null
-  height: 6' 0"
-  weight: 135 lbs
+  height: 3' 8"
+  weight: 56 lbs
   frame: light
   appearance:
     eye_color: green
     hair_color: silver
     skin_color: light
     complexion: [clear]
+    ears: pointed
+    brow: trailing
     hair_style: braided
-    extra_features: []
+    extra_features: [brows braided in two thin ropes]
   packFolder: aureldiaelavendre
 ---
 
 # Appearance {#appearance}
 
-Sìlkele Hallesinto is a 3,288-year-old woman who stands 6'0" tall and is of light build. Her silver hair is braided in one long rope, and her eyes are green. Her voice is low in speech and carries a long way in song.
+Sìlkele Hallesinto is a 3,288-year-old woman who stands 3'8" tall and is of light build. Her silver hair is braided in one long rope, and her eyes are green. Her voice is low in speech and carries a long way in song. Her ears are long and pointed, and her very long brows come down at the edges almost like bangs, braided in two thin ropes.
 
 # Dossier {#dossier}
 

@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-1702.88"
   died: null
-  height: 6' 7"
-  weight: 175 lbs
+  height: 4'6"
+  weight: 89 lbs
   frame: light
   appearance:
     eye_color: blue
@@ -28,15 +28,20 @@ data:
     skin_color: fair
     complexion: [smooth]
     hair_style: short
-    extra_features: [the last two fingers of the right hand gone at the second joint]
+    ears: pointed
+    brow: long
+    extra_features:
+      - the last two fingers of the right hand gone at the second joint
+      - eyebrows braided and bound with a thread of bark at the outer edges
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Hallesitti Eilavanto is a man of 2,340 years who stands 6'7" tall and is of light build. His silver
-hair is cut short, his eyes are a pale blue, and his fair skin is smooth. The last two fingers of his
-right hand are gone at the second joint. He dresses in plain undyed wool, and he carries a long knife
+Hallesitti Eilavanto is a man of 2,340 years who stands 4'6" tall and is of light build. His silver
+hair is cut short, his eyes are large and a pale blue, and his fair skin is smooth. His ears are long and
+pointed, and his long eyebrows are braided and bound with a thread of bark where they come down at the
+outer edges. The last two fingers of his right hand are gone at the second joint. He dresses in plain undyed wool, and he carries a long knife
 at his belt and nothing else.
 
 # Dossier {#dossier}

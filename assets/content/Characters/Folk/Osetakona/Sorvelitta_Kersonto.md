@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-1330.20"
   died: null
-  height: 6' 4"
-  weight: 140 lbs
+  height: 4'2"
+  weight: 75 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -29,19 +29,23 @@ data:
     complexion: [smooth]
     hair_texture: straight
     hair_style: long
-    extra_features: [the left thumb stained amber by pine resin]
+    ears: pointed
+    brow: long
+    extra_features:
+      - the left thumb stained amber by pine resin
+      - eyebrows braided and ornamented with strands of pine root
   packFolder: kiichchikosetakona
 ---
 
 # Appearance {#appearance}
 
-Sorvelitta Kersonto is a woman of 1,970 years who stands 6' 4" tall and is of light build. Her white hair falls straight past her waist and is held at the nape by a cord of braided pine root, her eyes are a steady gray, and her pale skin is without a line. Her left thumb is stained amber by pine resin. She wears a plain tunic of undyed wool the color of dry needles and goes barefoot on the moss.
+Sorvelitta Kersonto is a woman of 1,970 years who stands 4'2" tall and is of light build. Her white hair falls straight past her waist and is held at the nape by a cord of braided pine root, her eyes are large and a steady gray, and her pale skin is without a line. Her ears are long and pointed, and her very long eyebrows are braided and ornamented with strands of pine root where they come down at the outer edges. Her left thumb is stained amber by pine resin. She wears a plain tunic of undyed wool the color of dry needles and goes barefoot on the moss.
 
 # Dossier {#dossier}
 
 **Age 1,970. Lord of Hersellonku. Wants every matter spoken to its end.**
 
-Sorvelitta Kersonto is a lord of the [[affiliation-nclvhrsllnk|Enclave of Hersellonku]], raised by every voice of the hearths, and the eldest of its lords. Her hearth is Kersonto, the hearth of the red pine. Nobody outside the far ridges has spoken with her: the Pine People of the [[place-tsitarargn|Pine Country]] know the far ridges only as the place the tall people hold, and no gift has passed in either direction.
+Sorvelitta Kersonto is a lord of the [[affiliation-nclvhrsllnk|Enclave of Hersellonku]], raised by every voice of the hearths, and the eldest of its lords. Her hearth is Kersonto, the hearth of the red pine. Nobody outside the far ridges has spoken with her: the Pine People of the [[place-tsitarargn|Pine Country]] know the far ridges only as the place the hidden people hold, and no gift has passed in either direction.
 
 ## Background
 

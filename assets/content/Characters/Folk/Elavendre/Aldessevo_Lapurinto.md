@@ -19,22 +19,26 @@ data:
   species: flksenali
   born: "-1302.250"
   died: null
-  height: 6' 7"
-  weight: 165 lbs
+  height: 4' 5"
+  weight: 83 lbs
   frame: light
   appearance:
     eye_color: grey
     hair_color: white
     skin_color: fair
     complexion: [smooth]
+    ears: pointed
+    brow: trailing
     hair_style: long
-    extra_features: [a burn scar across the back of the left hand]
+    extra_features:
+      - a burn scar across the back of the left hand
+      - brows braided and bound with gray thread
   packFolder: aureldiaelavendre
 ---
 
 # Appearance {#appearance}
 
-Aldessevo Lapurinto is a 1,940-year-old man who stands 6'7" tall and is of light build. His white hair is long and loose, and his gray eyes are pale as ash. An old burn crosses the back of his left hand, the only scar on him.
+Aldessevo Lapurinto is a 1,940-year-old man who stands 4'5" tall and is of light build. His white hair is long and loose, and his gray eyes are pale as ash. An old burn crosses the back of his left hand, the only scar on him. His ears are long and pointed, and his very long brows come down at the edges almost like bangs, braided and bound with gray thread. His limbs are long for his body, and he crosses a branch as readily as a floor.
 
 # Dossier {#dossier}
 

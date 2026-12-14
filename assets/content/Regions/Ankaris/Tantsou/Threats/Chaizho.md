@@ -81,7 +81,7 @@ The bone plates under a Chaizho's hide are veined with the grey metal of the sea
 : the Elder enclaves and their compact with the empire
 
 [[place-tantsouwall|The Palewall]]
-: the wall the Elder peoples were among the first to raise
+: the wall whose living focus the Senali grew
 
 [[place-garnguraz|Garn-guráz]]
 : the Khazari stronghold toward the northern end of the line

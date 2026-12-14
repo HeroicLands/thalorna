@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "219.90"
   died: null
-  height: 6' 1"
-  weight: 145 lbs
+  height: 4' 1"
+  weight: 79 lbs
   frame: medium
   appearance:
     eye_color: brown
@@ -28,13 +28,15 @@ data:
     skin_color: tanned
     complexion: [clear]
     hair_style: cropped
+    ears: pointed
+    brow: long
     extra_features: []
   packFolder: xerathiacentralrainforests
 ---
 
 # Appearance {#appearance}
 
-Kinsavo Tolkunto is a man of 420 years who stands 6' 1" tall and is of medium build. His dark brown hair is cropped close, his eyes are brown, and his tanned skin is clear. He wears a mottled green cloak over a bark-cloth tunic and carries a short bow, and in the trees he can stand still long enough for a bird to land on the bow.
+Kinsavo Tolkunto is a man of 420 years who stands 4' 1" tall and is of medium build for his people, long in the limb, with large eyes, long pointed ears and long grasping fingers. His long brows trail to the cheek at the edges, and he goes along the branches on all four limbs. His dark brown hair is cropped close, his eyes are brown, and his tanned skin is clear. He wears a mottled green cloak over a bark-cloth tunic and carries a short bow, and in the trees he can stand still long enough for a bird to land on the bow.
 
 # Dossier {#dossier}
 

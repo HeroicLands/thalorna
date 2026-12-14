@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-699.95"
   died: null
-  height: 5' 9"
-  weight: 115 lbs
+  height: 3'6"
+  weight: 51 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -28,13 +28,18 @@ data:
     skin_color: pale
     complexion: [smooth]
     hair_style: long
-    extra_features: [a clouded left eye, pale as lake ice]
+    ears: pointed
+    brow: trailing
+    extra_features:
+      - a clouded left eye
+      - pale as lake ice
+      - eyebrows braided and ornamented with strands of lake reed
   packFolder: kiichchikosetakona
 ---
 
 # Appearance {#appearance}
 
-Auverila Halkorinto is a woman of 1,340 years who stands 5' 9" tall and is of light build. Her long gray hair is loose and unbound, her skin is pale and fine as paper, and her left eye is clouded the color of lake ice. Her right eye is a clear gray. She wears a long gown of undyed linen and sits for hours at the edge of a lake with her feet in the water.
+Auverila Halkorinto is a woman of 1,340 years who stands 3'6" tall and is of light build. Her long gray hair is loose and unbound, her skin is pale and fine as paper, and her large left eye is clouded the color of lake ice. Her right eye is a clear gray. Her ears are long and pointed, and her long eyebrows, braided and ornamented with strands of lake reed, trail down at the outer edges. She wears a long gown of undyed linen and sits for hours at the edge of a lake with her feet in the water.
 
 # Dossier {#dossier}
 

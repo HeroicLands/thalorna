@@ -23,7 +23,7 @@ Nobody holds it. It lies in the Elder lands the empire recognizes, and no Senalo
 
 ## Layers {#history}
 
-The Senali raised their enclaves as the Elder peoples raised the wall, and no imperial record says when Kalpisto was raised. The Senali and the Khazari were among the first builders of the wall, before the empire's dated record opens, and the wood lay inside it.
+The Senali grow their enclaves from living trees, and no imperial record says when Kalpisto was grown. The Senali grew the living focus of the wall, and with the Khazari they engraved the sigils that carry its power, before the empire's dated record opens, and the wood lay inside it.
 
 The Earthshatter, the great earthquake of the northwest, tore up wide stretches of Senalian forest by the roots, and Kalpisto went down entire. The Chaizho came up out of the fissures that opened through it.
 

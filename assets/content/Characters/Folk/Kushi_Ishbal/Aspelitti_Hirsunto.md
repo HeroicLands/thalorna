@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "9.50"
   died: null
-  height: 6' 1"
-  weight: 165 lbs
+  height: 4' 2"
+  weight: 82 lbs
   frame: medium
   appearance:
     eye_color: brown
@@ -28,13 +28,17 @@ data:
     skin_color: tanned
     complexion: [smooth]
     hair_style: cropped
-    extra_features: [feet and shins stained dark by the swamp water]
+    ears: pointed
+    brow: trailing
+    extra_features:
+      - feet and shins stained dark by the swamp water
+      - eyebrows braided with a strip of dyed reed
   packFolder: kiichchikkuxiixbal
 ---
 
 # Appearance {#appearance}
 
-Aspelitti Hirsunto is a man of 630 years who stands 6' 1" tall and is of medium build. His dark brown hair is cropped close, his eyes are brown, and his tanned skin is stained dark on the shins and feet by the swamp. He wears a short kilt of woven reed and a belt with a long knife, and he carries a light pole of grown wood. He moves through water without sound.
+Aspelitti Hirsunto is a man of 630 years who stands 4' 2" tall and is of medium build for his people: long in the limb, with long grasping fingers and toes that close on a pole or a branch. His dark brown hair is cropped close, and his large eyes are brown. His sharp-featured face is tanned, and his shins and feet are stained dark by the swamp. His ears are long and pointed, and his very long eyebrows trail to the cheekbone at the edges and are braided with a strip of dyed reed. He wears a short kilt of woven reed and a belt with a knife, and he carries a light pole of grown wood. He walks upright in the shallows and goes on all four limbs along a root or a low branch, without a sound.
 
 # Dossier {#dossier}
 

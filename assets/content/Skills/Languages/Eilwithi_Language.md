@@ -2232,6 +2232,7 @@ data:
     - {form: hai, class: adj, field: Number and appearance, gloss: high, concept: high}
     - {form: lo, class: adj, field: Number and appearance, gloss: low, concept: low}
     - {form: taal, class: adj, field: Number and appearance, gloss: tall, concept: tall}
+    - {form: slait, class: adj, field: Number and appearance, gloss: slight}
     - {form: waid, class: adj, field: Number and appearance, gloss: wide, concept: wide}
     - {form: nàro, class: adj, field: Number and appearance, gloss: narrow, concept: narrow}
     - {form: hevi, class: adj, field: Number and appearance, gloss: heavy, concept: heavy}

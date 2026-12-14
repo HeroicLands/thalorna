@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-779.95"
   died: null
-  height: 6' 3"
-  weight: 140 lbs
+  height: 4' 4"
+  weight: 74 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -28,13 +28,17 @@ data:
     skin_color: pale
     complexion: [smooth]
     hair_style: long
-    extra_features: [a thin pale scar through the left eyebrow]
+    ears: pointed
+    brow: trailing
+    extra_features:
+      - a thin pale scar through the left eyebrow
+      - eyebrows braided and tied with heron quills
   packFolder: kiichchikkuxiixbal
 ---
 
 # Appearance {#appearance}
 
-Ulpesavo Velliranto is a man of 1,420 years who stands 6' 3" tall and is of light build. His long white hair is bound at the nape with a heron's quill, his eyes are gray, a thin pale scar runs through his left eyebrow, and his pale skin is almost without color. He wears a long robe of woven reed and sits at the lagoon's edge every evening, motionless, until the last flight has gone up.
+Ulpesavo Velliranto is a man of 1,420 years who stands 4' 4" tall and is of light build: slight, long in the limb, with long grasping fingers and prehensile toes. His long white hair is bound at the nape with a heron's quill, his large eyes are gray, and his sharp-featured face is pale, almost without color. His ears are long and pointed. His very long eyebrows trail at the edges, braided and tied off with small quills, and a thin pale scar runs through the left one. He wears a long robe of woven reed and sits at the lagoon's edge every evening, motionless, until the last flight has gone up.
 
 # Dossier {#dossier}
 

@@ -22,8 +22,8 @@ data:
   species: flksenali
   born: "-1890.95"
   died: null
-  height: 6' 4"
-  weight: 150 lbs
+  height: 4' 5"
+  weight: 80 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -32,13 +32,15 @@ data:
     complexion: [smooth]
     hair_texture: straight
     hair_style: long
-    extra_features: []
+    ears: pointed
+    brow: long
+    extra_features: [long eyebrows braided and tied with dried rowan berries]
   packFolder: ankarisvedyara
 ---
 
 # Appearance {#appearance}
 
-Rìssetti Loussinto is a man of 2,530 years who stands 6' 4" tall and is of light build. His silver hair falls long and straight, his eyes are gray, and his pale skin is unlined. He wears a cord of dried rowan berries at his throat and a long robe the dark green of shade under leaves, and he walks so slowly that the young of the enclave match their pace to his without noticing.
+Rìssetti Loussinto is a man of 2,530 years who stands 4' 5" tall and is of light build: slender, long in the limb, with long grasping fingers and prehensile toes. His silver hair falls long and straight, his large eyes are gray, and his sharp-featured face is pale and unlined. His ears are long and pointed, and his very long eyebrows come down at the edges almost like bangs, braided and tied off with dried rowan berries. He wears a cord of dried rowan berries at his throat and a long robe the dark green of shade under leaves, and he walks so slowly that the young of the enclave match their pace to his without noticing.
 
 # Dossier {#dossier}
 

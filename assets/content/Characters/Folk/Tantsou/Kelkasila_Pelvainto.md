@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-820.230"
   died: null
-  height: 5' 11"
-  weight: 124 lbs
+  height: 3' 9"
+  weight: 61 lbs
   frame: light
   appearance:
     eye_color: brown
@@ -28,13 +28,17 @@ data:
     skin_color: fair
     complexion: [smooth, freckled]
     hair_style: braided
-    extra_features: [fingers stained green to the first knuckle]
+    extra_features:
+      - fingers stained green to the first knuckle
+      - long eyebrows braided back under the hat
+    ears: pointed
+    brow: trailing
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-Kelkasila Pelvainto is a woman of 1,460 years who stands 5' 11" tall and is of light build. Her chestnut hair is braided and pinned under a wide straw hat, her eyes are brown and her fair skin is freckled across the nose. Her fingers are stained green to the first knuckle. She wears a leather apron over a green tunic, and a pair of small bronze shears hangs at her belt.
+Kelkasila Pelvainto is a woman of 1,460 years who stands 3' 9" tall and is of light build. Her chestnut hair is braided and pinned under a wide straw hat, her eyes are brown and her fair skin is freckled across the nose. Her fingers are stained green to the first knuckle. She wears a leather apron over a green tunic, and a pair of small bronze shears hangs at her belt. Her long brows trail to the cheek and are braided back under the hat, and her ears are long and pointed. She goes up through the branches of her clearings on all four limbs, gathering as she goes.
 
 # Dossier {#dossier}
 

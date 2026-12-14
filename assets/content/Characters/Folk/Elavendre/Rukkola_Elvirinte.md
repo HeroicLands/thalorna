@@ -19,21 +19,23 @@ data:
   species: flksenali
   born: "-3412.88"
   died: null
-  height: 6' 3"
-  weight: 145 lbs
+  height: 4' 0"
+  weight: 66 lbs
   frame: light
   appearance:
     eye_color: grey
     hair_color: white
     skin_color: pale
     complexion: [clear]
+    ears: pointed
+    brow: long
     extra_features: [a thin white line across the left palm]
   packFolder: aureldiaelavendre
 ---
 
 # Appearance {#appearance}
 
-Rukkola Elvìrinte is a 4,050-year-old woman who stands 6'3" tall and is of light build. Her hair is white and worn loose, and her gray eyes are the gray of the sea under cloud. She dresses in undyed gray, as the Senali of Serenthale do, and goes barefoot on every ground. She is very still, and when she turns her head the whole of her attention turns with it.
+Rukkola Elvìrinte is a 4,050-year-old woman who stands 4'0" tall and is of light build. Her hair is white and worn loose, and her gray eyes are the gray of the sea under cloud. She dresses in undyed gray, as the Senali of Serenthale do, and goes barefoot on every ground. She is very still, and when she turns her head the whole of her attention turns with it. Her ears are long and pointed, and her very long brows fall white to the cheek. Her bare toes close on a root or a branch as her fingers would.
 
 # Dossier {#dossier}
 

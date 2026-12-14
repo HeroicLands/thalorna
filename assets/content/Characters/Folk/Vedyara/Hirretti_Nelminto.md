@@ -22,8 +22,8 @@ data:
   species: flksenali
   born: "30.212"
   died: null
-  height: 6' 1"
-  weight: 165 lbs
+  height: 4' 2"
+  weight: 87 lbs
   frame: medium
   appearance:
     eye_color: brown
@@ -31,13 +31,17 @@ data:
     skin_color: tanned
     complexion: [smooth]
     hair_style: cropped
-    extra_features: [a lattice of fine white scars across the back of the left hand]
+    ears: pointed
+    brow: trailing
+    extra_features:
+      - a lattice of fine white scars across the back of the left hand
+      - eyebrows braided with strips of green moss cloth
   packFolder: ankarisvedyara
 ---
 
 # Appearance {#appearance}
 
-Hìrretti Nelminto is a man of 610 years who stands 6' 1" tall and is of medium build. His dark brown hair is cropped close, his eyes are brown, and his skin is tanned by the open hollows. The back of his left hand is laced with fine white scars from glowvine thorns. He wears a moss-green cloak over a leather jerkin and carries a short bow, a long knife and a pot of banked embers.
+Hìrretti Nelminto is a man of 610 years who stands 4' 2" tall and is of medium build for his people: long in the limb, with long grasping fingers and prehensile toes. His dark brown hair is cropped close, his large eyes are brown, and his sharp-featured face is tanned by the open hollows. His ears are long and pointed, and his very long eyebrows trail at the edges, braided with strips of green moss cloth. The back of his left hand is laced with fine white scars from glowvine thorns. He wears a moss-green cloak over a leather jerkin and carries a short bow, a knife and a pot of banked embers. He walks upright on the hollow floor and moves along the branches above it on all four limbs.
 
 # Dossier {#dossier}
 

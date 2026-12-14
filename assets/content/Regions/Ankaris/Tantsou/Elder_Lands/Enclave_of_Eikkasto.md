@@ -69,7 +69,7 @@ Walls and armies do not protect the enclave. The land does: a path into the yews
 
 ## History {#history}
 
-The Senali raised their enclaves as the Elder peoples raised the wall, and no imperial record says when Eikkasto was raised. The Senali and the Khazari were among the first builders of [[place-tantsouwall|the Palewall]], before the empire's dated record opens.
+The Senali grow their enclaves from living trees, and no imperial record says when Eikkasto was grown. The Senali grew the living focus of [[place-tantsouwall|the Palewall]], and with the Khazari they engraved the sigils that carry its power, before the empire's dated record opens.
 
 ## Relations {#relations}
 

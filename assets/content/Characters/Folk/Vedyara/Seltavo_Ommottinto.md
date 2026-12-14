@@ -22,8 +22,8 @@ data:
   species: flksenali
   born: "-900.66"
   died: null
-  height: 6' 5"
-  weight: 175 lbs
+  height: 4' 6"
+  weight: 101 lbs
   frame: medium
   appearance:
     eye_color: green
@@ -31,13 +31,17 @@ data:
     skin_color: tanned
     complexion: [smooth]
     hair_style: braided
-    extra_features: [old burn scars on both forearms]
+    ears: pointed
+    brow: long
+    extra_features:
+      - old burn scars on both forearms
+      - long eyebrows braided close and singed at the ends
   packFolder: ankarisvedyara
 ---
 
 # Appearance {#appearance}
 
-Seltavo Ommottinto is a man of 1,540 years who stands 6' 5" tall and is of medium build, broader in the shoulder than most of his people. His black hair is braided close to his head, his eyes are a dark green, and his skin is tanned by long seasons in the open hollows. Both forearms carry old burn scars, pale against the brown. He wears a leather jerkin blackened at the cuffs and carries a long knife and a pot of banked embers on a cord.
+Seltavo Ommottinto is a man of 1,540 years who stands 4' 6" tall and is of medium build, broader in the shoulder than most of his people, with long limbs, long grasping fingers and prehensile toes. His black hair is braided close to his head, his large eyes are a dark green, and his sharp-featured face is tanned by long seasons in the open hollows. His ears are long and pointed, and his very long eyebrows come down at the edges almost like bangs, braided close and singed at the ends. Both forearms carry old burn scars, pale against the brown. He wears a leather jerkin blackened at the cuffs and carries a knife and a pot of banked embers on a cord.
 
 # Dossier {#dossier}
 

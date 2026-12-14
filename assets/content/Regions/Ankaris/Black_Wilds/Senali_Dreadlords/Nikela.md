@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Nìkela stands as tall as any Senalo and as still as stone. No breath moves her, and the cold of her presence reaches you before her eyes do. On her person is a collar set with dark ore, and the cold is strongest at it.
+Nìkela stands at a Senalo's height, about four feet, and as still as stone. No breath moves her, and the cold of her presence reaches you before her eyes do. On her person is a collar set with dark ore, and the cold is strongest at it.
 
 # Dossier {#dossier}
 

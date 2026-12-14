@@ -35,7 +35,7 @@ The northern forest belt is raided from the west, and a raiding party coming dow
 
 ## What a Party Finds {#what-a-party-finds}
 
-A meadow of tall grass in a river bend, closed in by pines on the landward side. Along the bank stand a dozen willows, each trunk as thick as a cart, bent toward the river and joined overhead to the next, so that the row of them makes a long gallery of arches with its floor above the water. The floors of the arches are flat stones laid level and grown over with moss. Two arches at the downstream end stand open to the sky, their trunks cut through at the height of a man's knee, the stumps already putting up green shoots. In the shallows below the middle arch, a rounded stone the size of a sheep stands out of the water with a line of marks cut around it.
+A meadow of tall grass in a river bend, closed in by pines on the landward side. Along the bank stand a dozen willows, each trunk as thick as a cart, bent toward the river and joined overhead to the next, so that the row of them makes a long gallery of arches with its floor above the water. The floors of the arches are grown, the living roots and branches shaped level and covered over with moss. Two arches at the downstream end stand open to the sky, their trunks cut through at the height of a man's knee, the stumps already putting up green shoots. In the shallows below the middle arch, a rounded stone the size of a sheep stands out of the water with a line of marks cut around it.
 
 ## Hooks {#hooks}
 
@@ -53,7 +53,7 @@ A meadow of tall grass in a river bend, closed in by pines on the landward side.
 
 # The Truth of Teshobor {#truth .secret}
 
-**The camp.** The bend is **Lantavosto**, "the place of the slow river", a summer camp of the [[lore-flksenali|Senali]], abandoned. Senali traveling the river by boat put in here in the warm months, when the water ran low and slow, and slept in the willow arches over the water with their boats drawn up below; willows were their choice because a willow takes root from a cut bough and bends where it is led. Before the autumn rains they went on downstream or home.
+**The camp.** The bend is **Lantavosto**, "the place of the slow river", a summer camp of the [[lore-flksenali|Senali]], abandoned. Senali traveling the river in their boats of grown, living wood put in here in the warm months, when the water ran low and slow, and slept in the willow arches over the water with their boats drawn up below; willows were their choice because a willow takes root from a cut bough and bends where it is led. Before the autumn rains they went on downstream or home.
 
 **Its leaving.** The river traffic of the Senali ended when they left the open country of the river valleys for the remote forests, long before the village was built. Nothing in the arches harms the village or the newcomers.
 

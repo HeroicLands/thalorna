@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "22.60"
   died: null
-  height: 5' 11"
-  weight: 125 lbs
+  height: 3'8"
+  weight: 56 lbs
   frame: light
   appearance:
     eye_color: green
@@ -28,15 +28,20 @@ data:
     skin_color: light
     complexion: [smooth]
     hair_style: braided
-    extra_features: [frost-whitened tips to both ears]
+    ears: pointed
+    brow: trailing
+    extra_features:
+      - frost-whitened tips to both ears
+      - eyebrows braided and ornamented with bark beads
   packFolder: aureldiaaelwyth
 ---
 
 # Appearance {#appearance}
 
-Lovatta Hìssente is a woman of 617 years who stands 5'11" tall and is of light build. Her dark brown
-hair is worn in a single braid, her eyes are green, and her light skin is smooth, with the tips of
-both ears whitened by old frost. She travels in a hooded cloak of oiled wool and soft boots, and
+Lovatta Hìssente is a woman of 617 years who stands 3'8" tall and is of light build. Her dark brown
+hair is worn in a single braid, her eyes are large and green, and her light skin is smooth. Her long
+eyebrows are braided and ornamented with bark beads where they trail down at the outer edges, and the tips of
+her long pointed ears are whitened by old frost. She travels in a hooded cloak of oiled wool and soft boots, and
 carries a small wooden pipe on a cord at her neck.
 
 # Dossier {#dossier}

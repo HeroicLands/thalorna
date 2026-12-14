@@ -19,14 +19,16 @@ data:
   species: flksenali
   born: "-139.200"
   died: null
-  height: 6' 1"
-  weight: 140 lbs
+  height: 3' 10"
+  weight: 62 lbs
   frame: light
   appearance:
     eye_color: violet
     hair_color: silver
     skin_color: pale
     complexion: [translucent]
+    ears: pointed
+    brow: long
     hair_texture: straight
     hair_style: long
     extra_features: [a hand that does not cast a shadow in firelight]
@@ -35,7 +37,7 @@ data:
 
 # Appearance {#appearance}
 
-Ansorula Masserinto is a 777-year-old woman who stands 6'1" tall and is of light build. She is tall, slender and very still, with silver hair that falls straight to the knee and violet eyes that seem to see past the speaker. Her pale skin is faintly translucent. She wears a plain gray robe of undyed wool and nothing else, and she moves so quietly that a visitor does not hear her cross a stone floor.
+Ansorula Masserinto is a 777-year-old woman who stands 3'10" tall and is of light build. She is slight, long-limbed and very still, with silver hair that falls straight to the knee and violet eyes that seem to see past the speaker. Her pale skin is faintly translucent. She wears a plain gray robe of undyed wool and nothing else, and she moves so quietly that a visitor does not hear her cross a stone floor, though on a branch she goes on all four limbs without a sound. Her ears are long and pointed, and her very long brows fall past the temples.
 
 # Dossier {#dossier}
 

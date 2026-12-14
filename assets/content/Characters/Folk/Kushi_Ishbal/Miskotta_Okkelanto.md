@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-259.95"
   died: null
-  height: 5' 7"
-  weight: 115 lbs
+  height: 3' 8"
+  weight: 53 lbs
   frame: light
   appearance:
     eye_color: green
@@ -28,13 +28,17 @@ data:
     skin_color: olive
     complexion: [smooth]
     hair_style: braided
-    extra_features: [fingers scored with small white scars from reed edges]
+    ears: pointed
+    brow: trailing
+    extra_features:
+      - fingers scored with small white scars from reed edges
+      - eyebrows braided with fine green reed
   packFolder: kiichchikkuxiixbal
 ---
 
 # Appearance {#appearance}
 
-Miskotta Okkelanto is a woman of 900 years who stands 5' 7" tall and is of light build. Her brown hair is braided with a green reed, her eyes are green, and her olive skin is scored at the fingers with a hundred small white scars from reed edges. She wears a short gown woven of fine reed and goes barefoot in the shallows.
+Miskotta Okkelanto is a woman of 900 years who stands 3' 8" tall and is of light build: slight, long in the limb, with long grasping fingers and prehensile toes. Her brown hair is braided with a green reed, her large eyes are green, and her sharp-featured face is olive, her fingers scored with a hundred small white scars from reed edges. Her ears are long and pointed, and her very long eyebrows trail past the cheekbone and are braided with fine green reed. She wears a short gown woven of fine reed and goes barefoot in the shallows, upright on the ground and on all four limbs up the trunks of the tree islands.
 
 # Dossier {#dossier}
 
@@ -47,7 +51,7 @@ Miskotta Okkelanto is the reed-weaver of the [[affiliation-nclvlkvst|Enclave of 
 Miskotta wove her first mat at the edge of her mother's reed bed and has not stopped since. She learned to sing the reed in her second century.
 
 :::secret {title="The hearths among the herons"}
-Miskotta grows Ilkaivesto's dwellings: she sings the living reed into walls and floors and weaves it into the houses raised on the tree islands around the lagoon.
+Miskotta grows Ilkaivesto's dwellings: she sings the living trees of the tree islands around the lagoon into rooms, floors and screens, and weaves living reed through them.
 :::
 
 ## Psyche

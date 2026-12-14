@@ -51,7 +51,7 @@ The arrangement dates from the day the wood was given to the Áelendan in the co
 
 ## The Threshold
 
-Ethalosse itself is spare by Senalian standards: a court of worked stone that predates the forest around it, a stone work the Senali keep, though they prefer to grow what they build, a few dwellings, and the long open way down which visitors are watched arriving for a considerable
+Ethalosse itself is spare by Senalian standards: a court of worked stone that predates the forest around it, the work of an older people that the Senali, who build nothing in stone, let stand, a few dwellings grown from living trees, and the long open way down which visitors are watched arriving for a considerable
 time before they arrive. It is the one Senali settlement in Élavendre a human has a realistic chance of
 being invited to, which is not the same as a realistic chance.
 

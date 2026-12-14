@@ -19,22 +19,24 @@ data:
   species: flksenali
   born: "-1540.75"
   died: null
-  height: 6' 5"
-  weight: 155 lbs
+  height: 4' 2"
+  weight: 72 lbs
   frame: light
   appearance:
     eye_color: blue
     hair_color: blonde
     skin_color: fair
     complexion: [clear]
+    ears: pointed
+    brow: trailing
     hair_style: braided
-    extra_features: []
+    extra_features: [brows braided with birch catkins in spring]
   packFolder: aureldiaelavendre
 ---
 
 # Appearance {#appearance}
 
-Lauppivo Solmerinto is a 2,178-year-old man who stands 6'5" tall and is of light build. His fair hair is long and braided with birch catkins in spring, and his blue eyes are quick to smile. He wears gray, and an Áelendan cloak-pin of carved horn given to him by a chief of the forest's edge.
+Lauppivo Solmerinto is a 2,178-year-old man who stands 4'2" tall and is of light build. His fair hair is long and braided with birch catkins in spring, and his blue eyes are quick to smile. He wears gray, and an Áelendan cloak-pin of carved horn given to him by a chief of the forest's edge. His ears are long and pointed, and his very long brows come down at the edges almost like bangs, braided with catkins in spring as his hair is. He goes from branch to branch along the edge of the wood with a long, easy reach.
 
 # Dossier {#dossier}
 
@@ -76,5 +78,5 @@ The Áelendan households of the forest's edge, and the Tradition Keepers who hol
 
 ## Plot Hooks
 
-1. **A song at the observance.** A party guesting with an Áelendan household at the edge of the Silver Forests is present when a tall Senalo comes to the observance, sings, and goes back into the trees. A bard among the guests wants the song.
+1. **A song at the observance.** A party guesting with an Áelendan household at the edge of the Silver Forests is present when a Senalo comes to the observance, sings, and goes back into the trees. A bard among the guests wants the song.
 2. **The neighbors' word.** The Wardens want to know whether Aelirosse has heard who cut the bark from the Waking Stand. Lauppivo has heard what the households say, and the Wardens ask a party to sit with him at the next observance.

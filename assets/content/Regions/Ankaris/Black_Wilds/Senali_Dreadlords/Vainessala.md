@@ -33,7 +33,7 @@ data:
 
 # Appearance {#appearance}
 
-Vainessala stands as tall as any Senalo and as still as stone. No breath moves her, and the cold of her presence reaches you before her eyes do. On her person is a bracelet set with dark ore, and the cold is strongest at it.
+Vainessala stands at a Senalo's height, about four feet, and as still as stone. No breath moves her, and the cold of her presence reaches you before her eyes do. On her person is a bracelet set with dark ore, and the cold is strongest at it.
 
 # Dossier {#dossier}
 

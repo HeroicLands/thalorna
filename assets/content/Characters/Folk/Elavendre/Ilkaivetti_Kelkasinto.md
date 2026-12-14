@@ -19,14 +19,16 @@ data:
   species: flksenali
   born: "-870.300"
   died: null
-  height: 6' 2"
-  weight: 150 lbs
+  height: 3' 11"
+  weight: 65 lbs
   frame: light
   appearance:
     eye_color: grey
     hair_color: dark_brown
     skin_color: fair
     complexion: [smooth]
+    ears: pointed
+    brow: long
     hair_style: tied_back
     extra_features: [salt-whitened eyebrows]
   packFolder: aureldiaelavendre
@@ -34,13 +36,13 @@ data:
 
 # Appearance {#appearance}
 
-Ilkaivetti Kelkasinto is a 1,508-year-old man who stands 6'2" tall and is of light build. His dark brown hair is tied back from a face that has stood in a great deal of wind, and his eyebrows are white with salt. His gray eyes rarely rest on anything near.
+Ilkaivetti Kelkasinto is a 1,508-year-old man who stands 3'11" tall and is of light build. His dark brown hair is tied back from a face that has stood in a great deal of wind. His gray eyes rarely rest on anything near. His ears are long and pointed, and his very long brows are whiter with salt than anything else about him.
 
 # Dossier {#dossier}
 
 Ilkaivetti Kelkasinto is an elder of [[affiliation-nclvsrnthl|the Enclave of Serenthale]]. He spends more of his life at the edge of the wood above the coast cliffs of [[place-lirve|Lirve]] than in the enclave, where the deep forest runs almost to the sea, and he looks west.
 
-The Senali of Serenthale are held, by other Senali, to be concerned with the ocean in some way that the mountain enclaves are not. Ilkaivetti is the part of that concern that stands in the open air. Fishermen working the coast below the cliffs have seen a tall figure among the trees at the top, and say so in the taverns of [[place-portaelion|Port Aelion]].
+The Senali of Serenthale are held, by other Senali, to be concerned with the ocean in some way that the mountain enclaves are not. Ilkaivetti is the part of that concern that stands in the open air. Fishermen working the coast below the cliffs have seen a slight figure among the trees at the top, and say so in the taverns of [[place-portaelion|Port Aelion]].
 
 ## Psyche
 
@@ -76,4 +78,4 @@ Serenthale keeps a watch on the sea, unbroken since before there were humans on 
 
 ## Plot Hooks
 
-1. **The figure on the cliffs.** A fisherman of Port Aelion has seen the tall figure at the cliff-top three nights running and wants to know what it watches for before he takes his boat out again.
+1. **The figure on the cliffs.** A fisherman of Port Aelion has seen the slight figure at the cliff-top three nights running and wants to know what it watches for before he takes his boat out again.

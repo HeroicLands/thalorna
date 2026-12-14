@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-490.180"
   died: null
-  height: 6' 0"
-  weight: 125 lbs
+  height: 4' 1"
+  weight: 65 lbs
   frame: light
   appearance:
     eye_color: green
@@ -28,13 +28,15 @@ data:
     skin_color: pale
     complexion: [smooth]
     hair_style: braided
-    extra_features: [palms stained brown by bark and sap]
+    ears: pointed
+    brow: trailing
+    extra_features: [palms stained brown by bark and sap, eyebrows braided with willow bark thread]
   packFolder: ankarisvedyara
 ---
 
 # Appearance {#appearance}
 
-Eikkala Vettisento is a woman of 1,130 years who stands 6' 0" tall and is of light build. Her auburn hair is braided in a single plait down her back, her eyes are green, and her pale skin is smooth. Her palms are stained brown by bark and sap. She wears a plain tunic of undyed cloth and hums under her breath when she thinks nobody is listening.
+Eikkala Vettisento is a woman of 1,130 years who stands 4' 1" tall and is of light build: slight, long in the limb, with long grasping fingers and prehensile toes. Her auburn hair is braided in a single plait down her back, her large eyes are green, and her sharp-featured face is pale and smooth. Her ears are long and pointed, and her very long eyebrows trail past the cheekbone, braided with willow bark thread. Her palms are stained brown by bark and sap. She wears a plain tunic of undyed cloth and hums under her breath when she thinks nobody is listening. She walks upright on the ridge path and goes up a trunk on all four limbs.
 
 # Dossier {#dossier}
 

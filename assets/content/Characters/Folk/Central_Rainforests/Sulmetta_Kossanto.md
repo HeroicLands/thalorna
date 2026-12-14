@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-182.250"
   died: null
-  height: 5' 11"
-  weight: 125 lbs
+  height: 3' 10"
+  weight: 60 lbs
   frame: light
   appearance:
     eye_color: hazel
@@ -28,13 +28,15 @@ data:
     skin_color: olive
     complexion: [smooth, freckled]
     hair_style: tied_back
+    ears: pointed
+    brow: long
     extra_features: []
   packFolder: xerathiacentralrainforests
 ---
 
 # Appearance {#appearance}
 
-Sulmetta Kossanto is a woman of 820 years who stands 5' 11" tall, short for her people, and is of light build. Her auburn hair is tied back with a strip of bark-cloth, her eyes are hazel, and her olive skin is smooth and freckled across the nose. She wears a short brown robe and a carrying net at her shoulder, and she speaks the forest tongue slowly and with care.
+Sulmetta Kossanto is a woman of 820 years who stands 3' 10" tall, short for her people, and is of light build, slight and long in the limb, with large eyes, long pointed ears and long grasping fingers. Her long brows trail to the cheek at the edges. Her auburn hair is tied back with a strip of bark-cloth, her eyes are hazel, and her olive skin is smooth and freckled across the nose. She wears a short brown robe and a carrying net at her shoulder, and she speaks the forest tongue slowly and with care.
 
 # Dossier {#dossier}
 

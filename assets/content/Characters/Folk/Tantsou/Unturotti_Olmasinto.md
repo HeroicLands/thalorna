@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-760.277"
   died: null
-  height: 6' 2"
-  weight: 132 lbs
+  height: 4' 4"
+  weight: 78 lbs
   frame: light
   appearance:
     eye_color: blue
@@ -28,13 +28,17 @@ data:
     skin_color: pale
     complexion: [smooth]
     hair_style: long
-    extra_features: [a pale band on the third finger of the right hand]
+    extra_features:
+      - a pale band on the third finger of the right hand
+      - long eyebrows braided and bound with gray silk
+    ears: pointed
+    brow: trailing
   packFolder: ankaristantsou
 ---
 
 # Appearance {#appearance}
 
-Unturotti Olmasinto is a man of 1,400 years who stands 6' 2" tall and is of light build. His white hair is tied behind in the court's fashion, his eyes are blue and his pale skin is smooth. He wears a Tanchei robe of sober gray over his own long coat, and the jade seal ring of the hall he advised is on his right hand. He holds himself like a man who has learned how to be looked at.
+Unturotti Olmasinto is a man of 1,400 years who stands 4' 4" tall and is of light build. His white hair is tied behind in the court's fashion, his eyes are blue and his pale skin is smooth. He wears a Tanchei robe of sober gray over his own long coat, and the jade seal ring of the hall he advised is on his right hand. He holds himself like a man who has learned how to be looked at. His very long brows come down at the edges almost like bangs, braided and bound with gray silk, and his ears are long and pointed. He moves from branch to branch as easily as he crosses a hall.
 
 # Dossier {#dossier}
 
@@ -92,5 +96,5 @@ None. The hall he advised thinks he has abandoned it.
 3. **The rival hall.** A second hall has offered him a seat if he leaves the first. He wants to know what it is hoping to learn.
 
 :::secret
-In the hall's archive, Unturotti found a report, older than the dated record, that names the Senali and the Khazari as the wall's first raisers. He has told the Eikkanno and no one else, and the hall has not noticed that the report is gone.
+In the hall's archive, Unturotti found a report, older than the dated record, that names the Senali as the growers of the wall's living focus and the Senali and the Khazari as the engravers of its sigils. He has told the Eikkanno and no one else, and the hall has not noticed that the report is gone.
 :::

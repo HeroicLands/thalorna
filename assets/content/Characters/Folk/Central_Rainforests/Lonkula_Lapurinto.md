@@ -19,8 +19,8 @@ data:
   species: flksenali
   born: "-1082.60"
   died: null
-  height: 6' 0"
-  weight: 120 lbs
+  height: 3' 11"
+  weight: 60 lbs
   frame: light
   appearance:
     eye_color: blue
@@ -28,13 +28,15 @@ data:
     skin_color: light
     complexion: [smooth]
     hair_style: braided
-    extra_features: []
+    ears: pointed
+    brow: trailing
+    extra_features: [brows braided and bound with pale thread]
   packFolder: xerathiacentralrainforests
 ---
 
 # Appearance {#appearance}
 
-Lonkula Lapurinto is a woman of 1,720 years who stands 6' tall and is of light build. Her white hair is braided and wound about her head, her eyes are pale blue, and her light skin is smooth. She wears a plain gray robe that is always damp at the hem, and she walks the springs each dawn with a staff of pale wood.
+Lonkula Lapurinto is a woman of 1,720 years who stands 3' 11" tall and is of light build, slight and long in the limb, with large eyes, long pointed ears and long grasping fingers. Her brows trail down at the edges and are braided and bound with pale thread. Her white hair is braided and wound about her head, her eyes are pale blue, and her light skin is smooth. She wears a plain gray robe that is always damp at the hem, and she walks the springs each dawn with a staff of pale wood.
 
 # Dossier {#dossier}
 

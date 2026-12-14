@@ -22,8 +22,8 @@ data:
   species: flksenali
   born: "-1682.140"
   died: null
-  height: 6' 2"
-  weight: 130 lbs
+  height: 4' 2"
+  weight: 68 lbs
   frame: light
   appearance:
     eye_color: grey
@@ -32,13 +32,15 @@ data:
     complexion: [smooth]
     hair_texture: straight
     hair_style: long
-    extra_features: []
+    ears: pointed
+    brow: trailing
+    extra_features: [brows braided with a cord of vine]
   packFolder: xerathiacentralrainforests
 ---
 
 # Appearance {#appearance}
 
-Tellakila Hummarinto is a woman of 2,320 years who stands 6' 2" tall and is of light build. Her silver hair falls long and straight to her waist, her eyes are gray, and her olive skin is smooth. She wears a long robe the green of wet moss and a cord of braided vine at her wrist, and she stands so still while others speak that a speaker forgets she is there.
+Tellakila Hummarinto is a woman of 2,320 years who stands 4' 2" tall and is of light build, slight and long in the limb, with large eyes, long pointed ears and long grasping fingers. Her brows trail down at the edges and are braided with a cord of vine. Her silver hair falls long and straight to her waist, her eyes are gray, and her olive skin is smooth. She wears a long robe the green of wet moss and a cord of braided vine at her wrist, and she stands so still while others speak that a speaker forgets she is there.
 
 # Dossier {#dossier}
 

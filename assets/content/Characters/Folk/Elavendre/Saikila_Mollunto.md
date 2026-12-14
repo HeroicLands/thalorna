@@ -19,22 +19,24 @@ data:
   species: flksenali
   born: "-605.222"
   died: null
-  height: 6' 1"
-  weight: 140 lbs
+  height: 3' 10"
+  weight: 62 lbs
   frame: light
   appearance:
     eye_color: violet
     hair_color: black
     skin_color: light
     complexion: [smooth]
+    ears: pointed
+    brow: trailing
     hair_style: braided
-    extra_features: []
+    extra_features: [brows braided with white thread]
   packFolder: aureldiaelavendre
 ---
 
 # Appearance {#appearance}
 
-Saikila Mollunto is a 1,243-year-old woman who stands 6'1" tall and is of light build. Her black hair is worn in a crown of braids, and her eyes are violet. She dresses in gray, and in a white mantle on the nights she sings.
+Saikila Mollunto is a 1,243-year-old woman who stands 3'10" tall and is of light build. Her black hair is worn in a crown of braids, and her eyes are violet. She dresses in gray, and in a white mantle on the nights she sings. Her ears are long and pointed, and her very long brows come down at the edges almost like bangs, braided with white thread to match her crown.
 
 # Dossier {#dossier}
 
