@@ -3,7 +3,7 @@ shortcode: smrmgshm
 name: {full: Samarum Gashumi}
 type: being
 subType: npc
-description: "A docker of Besikar's waterfront and a Resident of the old city, bound by the city's court to seven years' work for a debt he says he repaid in coin."
+description: "A docker of Besikar's waterfront, Unfree and bound by the city's court to seven years' work for a debt he says he repaid in coin."
 tags: []
 data:
   icon: icon-person
@@ -13,7 +13,7 @@ data:
   lore: []
   culture: taruzelianclt
   homes: [besikar2]
-  affiliations: {cnfdrtntrzlnstts: {rank: 2}}
+  affiliations: {cnfdrtntrzlnstts: {rank: 1}}
   socialTies: {being-dnsherkn: acquaintance}
   gender: male
   species: humanflk
@@ -35,13 +35,13 @@ data:
 
 # Appearance {#appearance}
 
-Samarum Gashumi is a docker of the waterfront, and his hands show it: he has spent the last week carrying another man's bales on the quay without pay. He speaks plainly and holds out those hands when he tells his story.
+Samarum Gashumi is a docker of the waterfront, and his hands show it. He speaks plainly when he tells his story. The rest of his looks is the Game Master's to set.
 
 # Dossier {#dossier}
 
-Samarum carries cargo on the quays of [[place-besikar2|Besikar]] with a dockers' gang, and lives with his wife and their two children in a room five floors up a tenement stair in the old city. He is a Resident of the city, not a freeman, so he cannot plead in its court in his own name.
+Samarum carries cargo on the quays of [[place-besikar2|Besikar]] and lives with his wife and their two children in the old city. He is Unfree, bound in service for debt, not a freeman, so he cannot plead in its court in his own name.
 
-In a lean winter he borrowed from a moneylender of the waterfront. In the spring he repaid the whole sum in coin to the lender's evening runner, on the quay, in front of his gang. He was given no receipt. The lender then called the note as unpaid, the court found Samarum in default, and no freeman would stand as his _rumukum_ (surety). He is now bound to seven years' work for a debt he says he has already paid.
+In a lean winter he borrowed from a lender. In the spring he repaid the whole sum in coin to the lender's evening runner. He was given no receipt. The lender then called the note as unpaid, the court found Samarum in default, and no freeman would stand as his _rumukum_ (surety). He is now bound to seven years' work for a debt he says he has already paid.
 
 ## Psyche
 
@@ -57,8 +57,8 @@ He fears being sent to sea and never coming back. Offered a way to prove the deb
 
 ### Others
 
-- [[being-dnsherkn|Dannush Erkuni]]: A dock porter who works the same quay.
+- [[being-dnsherkn|Dannush Erkuni]]: A porter on Besikar's quays. The bond ties them: Dannush wants it burned where he can see the ashes. How they know each other beyond that is the Game Master's to set.
 
 ### Affiliations
 
-- **[[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]]**: a Resident of Besikar.
+- **[[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]]**: Unfree (rank 1), bound in service for debt in Besikar.
