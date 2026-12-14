@@ -6,7 +6,7 @@ subType: polity
 description: "City-state of Helionis governed by an oligarchy of wealthy patron families."
 data:
   templatePriority: null
-  english: {demonym: "Marthelean", reading: "mar-THEL-ee-un"}
+  english: {demonym: "Marthelean", reading: "mar-thuh-LEE-un"}
   epithet: null
   symbol: null
   governance:
