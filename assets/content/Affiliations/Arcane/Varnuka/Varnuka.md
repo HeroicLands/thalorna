@@ -31,7 +31,7 @@ data:
         description: >-
           "One under vow", who has completed one of the gods' Ordeals for Favor. The standing is held for life and is the only one devotion to a god confers.
       - level: 3
-        title: Ordained of a Sampradeya
+        title: Ordained of a Gorvasutka
         description: >-
           Ordained into one of the four schools and licensed to perform its rite. Each school carries its own ladder.
     offices: {}
@@ -44,7 +44,7 @@ data:
     vrnkpnthn: aligned
     ganokashalda: aligned
     thresholdkeepers: aligned
-    triyangasampradeya: aligned
+    triyangagorvasutka: aligned
   packFolder: pantheonsvarnuka
 sohl: {system: {commonSkills: []}}
 ---
@@ -65,7 +65,7 @@ Priesthood belongs to the school and never to the god, and each of the four sect
 [[affiliation-svapnasarisameja|Svapnasari-sameja]]
 : the dream-reading, performed by the Dorshaka, with the Great Vigil of pooled dreams for a great question
 
-[[affiliation-triyangasampradeya|Triyanga-sampradeya]]
+[[affiliation-triyangagorvasutka|Triyanga-gorvasutka]]
 : the Triple Blessing of shaping, preserving and transforming, the sect's civic rite at groundbreakings, coronations and the sighting of the year
 
 [[affiliation-vyalendravada|Vyalendravada]]
@@ -79,7 +79,7 @@ Priesthood belongs to the school and never to the god, and each of the four sect
 
 ## The Present {#present}
 
-The tradition has no single head. The sects, the colleges and the polities that issue warrants each hold their own part, and the disputes between them are settled court by court: the Reckoners' College computes a year that the sighting of the Triyanga-sampradeya does not always match, and the Threshold-keepers face a merchant house of Chendrapur trying to have their warrants read to cover a question the Council has never licensed. The mystical abilities of the tradition are its Ritual skills, those of the gods' Ordeals and those of the four sects.
+The tradition has no single head. The sects, the colleges and the polities that issue warrants each hold their own part, and the disputes between them are settled court by court: the Reckoners' College computes a year that the sighting of the Triyanga-gorvasutka does not always match, and the Threshold-keepers face a merchant house of Chendrapur trying to have their warrants read to cover a question the Council has never licensed. The mystical abilities of the tradition are its Ritual skills, those of the gods' Ordeals and those of the four sects.
 
 ## See Also {#see-also}
 

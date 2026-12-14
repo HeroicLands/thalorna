@@ -941,12 +941,18 @@ data:
       gloss: "a captain"
       built: [senta, "-ni"]
     - {form: dutsa, class: "n", field: "Station, rank and office", gloss: "an envoy"}
-    - {form: montra, class: "n", field: "Station, rank and office", gloss: "counsel"}
-    - form: montrin
+    - form: tulda
+      class: "n"
+      field: "Station, rank and office"
+      gloss: "counsel"
+      built: [tulu]
+      source: {kind: coined}
+    - form: tuldin
       class: "n"
       field: "Station, rank and office"
       gloss: "a counselor"
-      built: [montra, "-in"]
+      built: [tulda, "-in"]
+      source: {kind: coined}
     - form: patuta
       class: adj
       field: "Station, rank and office"
@@ -1072,11 +1078,13 @@ data:
       gloss: a follower
       concept: follower
     - {form: tre, class: num, field: "Gods, rites and the temple", gloss: three, concept: three}
-    - form: sampradeya
+    - form: gorvasutka
       class: n
       field: Gods, rites and the temple
       gloss: a tradition, a school of the faith
       concept: tradition
+      built: [gorva, sutka]
+      source: {kind: coined}
     - {form: vadsa, class: "n", field: "Gods, rites and the temple", gloss: "a doctrine"}
     - form: achorya
       class: "n"
@@ -7837,7 +7845,7 @@ data:
     - {name: svopna-achorya, tongue: vedyari, built: [svopna, achorya]}
     - {name: Keeper of the Dream-Record, tongue: translation}
     - {name: Chamber-Warden, tongue: translation}
-    - {name: triyanga-sampradeya, tongue: vedyari, built: [tre, angha, sampradeya]}
+    - {name: triyanga-gorvasutka, tongue: vedyari, built: [tre, angha, gorvasutka]}
     - {name: triyanga, tongue: vedyari, built: [tre, angha]}
     - {name: Tradition of the Three Forms, tongue: translation}
     - {name: Triyanga Tradition, tongue: translation}
@@ -7847,7 +7855,7 @@ data:
     - {name: Keeper of the Three Rites, tongue: translation}
     - {name: Varnuka Pantheon, tongue: translation}
     - {name: varnuka, tongue: vedyari, built: [varnuka]}
-    - {name: Ordained of a Sampradeya, tongue: translation}
+    - {name: Ordained of a Gorvasutka, tongue: translation}
     - {name: Householder, tongue: translation}
     - {name: Vreta-Holder, tongue: translation}
     - {name: vahrati, tongue: vedyari, built: [vahrati]}
@@ -8023,7 +8031,7 @@ data:
     - {name: maharava, tongue: vedyari, built: [maharava]}
     - {name: rojni, tongue: vedyari, built: [rojni]}
     - {name: yuvarava, tongue: vedyari, built: [yuvarava]}
-    - {name: montrin, tongue: vedyari, built: [montrin]}
+    - {name: tuldin, tongue: vedyari, built: [tuldin]}
     - {name: purohata, tongue: vedyari, built: [purohata]}
     - {name: rajagorva, tongue: vedyari, built: [rajagorva]}
     - {name: dandanayeka, tongue: vedyari, built: [dandanayeka]}
@@ -8270,7 +8278,7 @@ data:
     - {name: "Ritual: Pavanajitras", tongue: translation}
     - {name: "Ritual: Rasikara", tongue: translation}
     - {name: "Ritual: Svapnasari-sameja", tongue: translation}
-    - {name: "Ritual: Triyanga-sampradeya", tongue: translation}
+    - {name: "Ritual: Triyanga-gorvasutka", tongue: translation}
     - {name: "Ritual: Vahrati", tongue: translation}
     - {name: "Ritual: Vyalendra", tongue: translation}
     - {name: "Ritual: Vyalendravada", tongue: translation}
@@ -8467,6 +8475,11 @@ data:
     - {form: Vishali, instead: Pavandi, why: an Earth personal name}
     - {form: Jayavalli, instead: Jairavalsi, why: an Earth personal name}
     - {form: Yajna, instead: Votran, why: a whole word of the culture's model language}
+    - form: sampradeya
+      instead: gorvasutka
+      why: "Sanskrit sampradāya, a tradition, with one vowel shifted"
+    - {form: montra, instead: tulda, why: "Sanskrit mantra, counsel, with one vowel shifted"}
+    - {form: montrin, instead: tuldin, why: "Sanskrit mantrin, a minister, with one vowel shifted"}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

@@ -16,7 +16,7 @@ data:
   homes: [vyalendra3]
   affiliations:
     vyalendra2: {rank: 5, office: Triyacharya}
-    triyangasampradeya: {rank: 4, office: Triyacharya}
+    triyangagorvasutka: {rank: 4, office: Triyacharya}
     vrnkpnthn: {rank: 1}
   gender: male
   species: humanflk
@@ -91,7 +91,7 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 5}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 20}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 75}}
-    - {model: skill-triyangasampradeya, system: {masteryLevelBase: 60}}
+    - {model: skill-triyangagorvasutka, system: {masteryLevelBase: 60}}
     - {key: stf, model: thalorna-sohl-weapongear-stf}
     - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
     - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
@@ -430,7 +430,7 @@ Devamitran is a heavily built man of 65, 5' 6", with medium skin, gray hair and 
 
 Devamitran holds the office of **Triyacharya** in [[affiliation-vyalendra2|Vyalendra City-State]]. Its own account of the office: Senior priest of the city's Triyanga temple, who keeps the rites of all three forms and whose sanction the Council's acts require.
 
-Devamitran holds the office of **Triyacharya** in the [[affiliation-triyangasampradeya|Tradition of the Three Forms]]. Its own account of the office: "Master of the Three"—senior priest of a temple, ordained to serve all three forms at once. The rank is difficult to attain; most priests specialize in one and serve the others.
+Devamitran holds the office of **Triyacharya** in the [[affiliation-triyangagorvasutka|Tradition of the Three Forms]]. Its own account of the office: "Master of the Three"—senior priest of a temple, ordained to serve all three forms at once. The rank is difficult to attain; most priests specialize in one and serve the others.
 
 ## Background
 
@@ -465,7 +465,7 @@ The Hire Bargain
 [[affiliation-vyalendra2|Vyalendra City-State]]
 : Triyacharya, the senior priest of the city's Triyanga temple.
 
-[[affiliation-triyangasampradeya|Tradition of the Three Forms]]
+[[affiliation-triyangagorvasutka|Tradition of the Three Forms]]
 : Triyacharya, who serves all three forms at once.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]

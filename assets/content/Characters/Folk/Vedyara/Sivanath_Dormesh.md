@@ -3,18 +3,18 @@ shortcode: sivanadormes
 name: {full: Sivanath Dormesh}
 type: being
 subType: npc
-description: "Montrin of Bharyastan, who wants the treaty's wording kept exact through every renewal."
+description: "Tuldin of Bharyastan, who wants the treaty's wording kept exact through every renewal."
 tags: [administration]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [courtier, scholar]
-  occupation: Montrin
+  occupation: Tuldin
   tarona: Sentija
   lore: []
   culture: vedyariclt
   homes: [bharyastan2]
-  affiliations: {bharyastan: {rank: 5, office: Montrin}, vrnkpnthn: {rank: 1}}
+  affiliations: {bharyastan: {rank: 5, office: Tuldin}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "580.198"
@@ -406,7 +406,7 @@ Sivanath is a middle-sized man of 60, 5' 9", with golden skin, greying black hai
 
 ### The Minister
 
-Sivanath holds the office of **Montrin** in [[affiliation-bharyastan|the Kingdom of Bharyastan]]: the minister of the crown, one of the small council through which the kingdom is actually run. The kingdom's standing is the gold treaty, which sends its horse to [[place-suvargeri|Suvargeri]] for an annual weight of gold and is renewed at every succession.
+Sivanath holds the office of **Tuldin** in [[affiliation-bharyastan|the Kingdom of Bharyastan]]: the minister of the crown, one of the small council through which the kingdom is actually run. The kingdom's standing is the gold treaty, which sends its horse to [[place-suvargeri|Suvargeri]] for an annual weight of gold and is renewed at every succession.
 
 ### The Present
 
@@ -443,7 +443,7 @@ The Rising Tribute
 ### Affiliations
 
 [[affiliation-bharyastan|The Kingdom of Bharyastan]]
-: Montrin, a minister of the crown.
+: Tuldin, a minister of the crown.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.

@@ -48,7 +48,7 @@ data:
         description: >-
           The designated heir, commonly given a province to govern as his apprenticeship. Held by a Sentija of the royal line.
         heldBy: 4
-      Montrin:
+      Tuldin:
         description: >-
           Minister of the crown, one of the small council through which the kingdom is actually run. Held by a Ritrija or a Sentija.
         heldBy: 4
@@ -136,7 +136,7 @@ The councils can sit together only in the open season, because the chieftains of
 
 Succession is hereditary and contested. The Maharava's eldest son is the presumptive heir, but confirmation requires acclamation by the Martial Council, which has on several memorable occasions chosen a younger brother, a cousin, or once the late king's widow over the expected heir. The two councils do not at present agree about who is to be acclaimed next, and each has been arranging its business around the other long enough that everyone at court can name which side a given delay belongs to. The widow, [Jvalasundi]{.name data-type="being/npc"}, was acclaimed about 510 ([[lore-widowaccl|the Widow's Acclamation]]), and both councils argue from her reign today.
 
-The rest of the crown's household is the ordinary one of a Vedyari kingdom: the **Rojni** with her own revenues and voice, the **Yuvarava** given a province to learn on, **Montrins** who actually run the kingdom, the **Purohata** and the **Rajagorva**, the **Senapavi** of the host, **Dandanayekas** who keep the king's justice in the districts, the **Koshadyoksha** of the treasury, the **Dutsa** and the **Ganoka**.
+The rest of the crown's household is the ordinary one of a Vedyari kingdom: the **Rojni** with her own revenues and voice, the **Yuvarava** given a province to learn on, **Tuldins** who actually run the kingdom, the **Purohata** and the **Rajagorva**, the **Senapavi** of the host, **Dandanayekas** who keep the king's justice in the districts, the **Koshadyoksha** of the treasury, the **Dutsa** and the **Ganoka**.
 
 ## Current Situation {#present}
 

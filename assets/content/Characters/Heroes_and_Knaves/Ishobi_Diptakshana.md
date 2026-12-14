@@ -428,13 +428,13 @@ Her wrist-line is uncovered and reads Ritrija. She has never had cause to wrap i
 
 The **Ganoka** of [[affiliation-shikhalaya|Shikhalaya]] fixes the auspicious hour for campaigns, marriages and coronations. In the south the office is half ornament. In the highlands, where an ornamental priest is faintly ridiculous, a Ganoka is expected to be right, and a court that sends its host out at the wrong hour, or crowns a king on the wrong day, wants to know whose reckoning it was.
 
-Ishobi was born to a Ritrija household of [[place-suryagarha|Suryagarha]] and trained on the slate floor of [[place-ganokahall|the Ganoka-shalda]] at [[place-chendrapur2|the Moon City]], whose graduates keep the accounts of every court in Vedyara. She came home at twenty-six and was given the office at thirty, over two older men, because the Maharava's Montrin had seen her work. She works the college's tables on a slate in her room in the citadel, sights from its roof on any clear night, and gives her hour with both reckonings set side by side when they disagree.
+Ishobi was born to a Ritrija household of [[place-suryagarha|Suryagarha]] and trained on the slate floor of [[place-ganokahall|the Ganoka-shalda]] at [[place-chendrapur2|the Moon City]], whose graduates keep the accounts of every court in Vedyara. She came home at twenty-six and was given the office at thirty, over two older men, because the Maharava's Tuldin had seen her work. She works the college's tables on a slate in her room in the citadel, sights from its roof on any clear night, and gives her hour with both reckonings set side by side when they disagree.
 
 ## The Hour Both Councils Want
 
 [[being-vkrbrvrjyr|Vikrabir Virajyara]], the Maharava, means to have his son acclaimed as heir in his own lifetime, which the kingdom has never done. The [Martial Council]{.name data-type="affiliation/governmental"} is with him. The [Priestly Court]{.name data-type="affiliation/governmental"} is not, and will call the vote improper. An acclamation is a royal act, and its hour is the Ganoka's to fix.
 
-Both sides have understood what that means. The Maharava's Montrin has let her know which months the far chieftains can reach the capital. The Rajagorva, who holds that the elder line was wronged, has let her know which hours the Court would find hard to accept. Neither has asked her for a particular answer. Both have made sure she knows the question.
+Both sides have understood what that means. The Maharava's Tuldin has let her know which months the far chieftains can reach the capital. The Rajagorva, who holds that the elder line was wronged, has let her know which hours the Court would find hard to accept. Neither has asked her for a particular answer. Both have made sure she knows the question.
 
 She has done the reckoning and has not given it. She has checked it four times, against the college's tables and against her own sightings, and the answer has not moved.
 
@@ -477,7 +477,7 @@ The Satchel
 
 ### Patrons and Allies
 
-The Maharava's Montrin
+The Maharava's Tuldin
 : Who gave her the office and would like to be thanked for it.
 
 The reckoners of the Ganoka-shalda

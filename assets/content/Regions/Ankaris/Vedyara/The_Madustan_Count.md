@@ -163,7 +163,7 @@ A Vedyari scholar names a year by the age it falls in, the way a chronicle names
 
 ## Who Keeps It
 
-The [[affiliation-triyangasampradeya|Triyanga-sampradeya]], the largest and most orthodox of the Varnukan sects, sets the public year. Its high priests sight it at the [[place-surtatempl|Surta temple]], the pilgrim shrine at [[place-chandrprbh|Chandraprabhava]] where the Chandramahi comes out of the ice. The sighting is announced from there to every court and temple that keeps the Madustan count.
+The [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]], the largest and most orthodox of the Varnukan sects, sets the public year. Its high priests sight it at the [[place-surtatempl|Surta temple]], the pilgrim shrine at [[place-chandrprbh|Chandraprabhava]] where the Chandramahi comes out of the ice. The sighting is announced from there to every court and temple that keeps the Madustan count.
 
 The reckoners of the Ganoka-shalda compute the same year instead of sighting it, and the two methods do not always agree. A single day between the sighted year and the computed one is enough to move the date of a Melka, a Weighing or a coronation. Neither method is dropped for the other. A court states which one it follows.
 
@@ -173,7 +173,7 @@ Vedyara's neighbors keep their own counts and not the Madustan one. [[affiliatio
 
 ## See Also {#see-also}
 
-[[affiliation-triyangasampradeya|Triyanga-sampradeya]]
+[[affiliation-triyangagorvasutka|Triyanga-gorvasutka]]
 : sights the year at the Surta temple
 
 [[place-chandrprbh|Chandraprabhava]]

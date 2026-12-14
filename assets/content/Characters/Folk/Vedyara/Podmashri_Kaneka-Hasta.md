@@ -88,7 +88,7 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 5}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 35}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 75}}
-    - {model: skill-triyangasampradeya, system: {masteryLevelBase: 50}}
+    - {model: skill-triyangagorvasutka, system: {masteryLevelBase: 50}}
     - {key: stf, model: thalorna-sohl-weapongear-stf}
     - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
     - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}

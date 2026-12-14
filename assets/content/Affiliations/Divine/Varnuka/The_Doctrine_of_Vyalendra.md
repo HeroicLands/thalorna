@@ -18,7 +18,7 @@ data:
       - level: 0
         title: Patuta
         description: >-
-          "Fallen"—put out of the tradition and denied its rites and its teaching, and marked by a brand on the face that every house and sampradeya recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
+          "Fallen"—put out of the tradition and denied its rites and its teaching, and marked by a brand on the face that every house and gorvasutka recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
       - level: 1
         title: Upasoka
         description: >-
@@ -98,9 +98,9 @@ The Vyalendravada is a monistic sect and one of the oldest philosophical schools
 
 ### The Sect and Its Neighbors
 
-The sect is strongest among the building trades, the great shrena of masons and architects, and the philosophical academies of the [[place-vedyarargn|Vedyara Region]]. Its temples are fewer than the [[affiliation-triyangasampradeya|Triyanga-sampradeya]]'s, and they are magnificent buildings. A well-proportioned temple, the sect holds, is the fullest argument the doctrine has. Its priests are often trained as deeply in geometry and engineering as in theology, and several of the great public works of the Vedyaran cities are the sect's.
+The sect is strongest among the building trades, the great shrena of masons and architects, and the philosophical academies of the [[place-vedyarargn|Vedyara Region]]. Its temples are fewer than the [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]]'s, and they are magnificent buildings. A well-proportioned temple, the sect holds, is the fullest argument the doctrine has. Its priests are often trained as deeply in geometry and engineering as in theology, and several of the great public works of the Vedyaran cities are the sect's.
 
-Relations with the orthodox Triyanga-sampradeya are cordial and not without friction. Orthodox priests call the Vyalendravada's reading of the lesser gods reductive. Its scholars call the orthodox triad a teaching convenience mistaken for the deepest truth. Most Vedyarans move freely between the temples of both.
+Relations with the orthodox Triyanga-gorvasutka are cordial and not without friction. Orthodox priests call the Vyalendravada's reading of the lesser gods reductive. Its scholars call the orthodox triad a teaching convenience mistaken for the deepest truth. Most Vedyarans move freely between the temples of both.
 
 ### Clergy
 

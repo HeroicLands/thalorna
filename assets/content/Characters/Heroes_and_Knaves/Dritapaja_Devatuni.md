@@ -437,9 +437,9 @@ The crown's post below shares a cistern with the tower and, in a bad season, a w
 
 ## The Lean Season
 
-[[affiliation-bhumipal|Bhumipal]] knows a lean season is coming. The tribes of [[affiliation-dunhartrbs|Dunhara]] raid in lean seasons and trade in fat ones, and the companies on the march road are not paid. The Maharava's Montrin at Sandyapur has asked, by letter, whether the tower's record shows what the masters who crossed the sand this year dreamed of, and whether those dreams agree. Dunhari petitioners sleep at the tower as well as lowland masters, and the Montrin believes the record would show a raid coming.
+[[affiliation-bhumipal|Bhumipal]] knows a lean season is coming. The tribes of [[affiliation-dunhartrbs|Dunhara]] raid in lean seasons and trade in fat ones, and the companies on the march road are not paid. The Maharava's Tuldin at Sandyapur has asked, by letter, whether the tower's record shows what the masters who crossed the sand this year dreamed of, and whether those dreams agree. Dunhari petitioners sleep at the tower as well as lowland masters, and the Tuldin believes the record would show a raid coming.
 
-The commander of the post has gone further. He has asked to sit in on the morning readings for the rest of the season, so that he can hold a caravan whose master dreamed badly. Dritapaja has refused both, politely and in writing. The commander has the Montrin's letter, and the Montrin has the Maharava's ear.
+The commander of the post has gone further. He has asked to sit in on the morning readings for the rest of the season, so that he can hold a caravan whose master dreamed badly. Dritapaja has refused both, politely and in writing. The commander has the Tuldin's letter, and the Tuldin has the Maharava's ear.
 
 ## Psyche
 
@@ -470,7 +470,7 @@ Frailty
 : He is not strong and not young, and the tower is a long way from anyone who could help.
 
 The Letter
-: The Montrin's request was polite, and the next one may not be.
+: The Tuldin's request was polite, and the next one may not be.
 
 ## Social
 
@@ -487,7 +487,7 @@ The caravan masters of the march road
 The commander of the post at Marukupa
 : Who wants to hold caravans on the tower's readings.
 
-The Maharava's Montrin at Sandyapur
+The Maharava's Tuldin at Sandyapur
 : Who wants the record read for the tribes.
 
 ### Affiliations
@@ -510,10 +510,10 @@ The Sheikh's Son
 : A young [[affiliation-dunhartrbs|Dunhari]] man of a sheikh's house sleeps at the tower on his way east, and the commander wants to know what he dreamed. The young man asks the party to see him safely past the post in the morning, whatever the reading.
 
 The Captain's Question
-: [[being-umrtdrtn|Umarti Daritan]]'s company comes through Marukupa unpaid, and the march-captain asks Dritapaja, as a petitioner, to sleep in the chamber herself. Her dream is hers to give to the Montrin if she chooses. The commander knows she is in the tower and is waiting at the foot of the stair.
+: [[being-umrtdrtn|Umarti Daritan]]'s company comes through Marukupa unpaid, and the march-captain asks Dritapaja, as a petitioner, to sleep in the chamber herself. Her dream is hers to give to the Tuldin if she chooses. The commander knows she is in the tower and is waiting at the foot of the stair.
 
 :::secret {title="What the Game Master knows"}
 The copyist is a young Nidrapala of the tower whose brother is held in the post's cells. The commander promised the brother's release for the page.
 
-The record already shows what the Montrin hopes for. The dreams of the masters who crossed this year agree on a raid at the wells of Marukupa. Dritapaja has not said so, and he has told himself that reading it to the crown would make the dream true.
+The record already shows what the Tuldin hopes for. The dreams of the masters who crossed this year agree on a raid at the wells of Marukupa. Dritapaja has not said so, and he has told himself that reading it to the crown would make the dream true.
 :::

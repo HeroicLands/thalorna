@@ -33,7 +33,7 @@ data:
     - suvrgrjnpd
     - assmblycmpct
     - ganokashalda
-    - triyangasampradeya
+    - triyangagorvasutka
   follows: []
   party: {size: standard, archetypes: [courtier, scholar, cleric, warrior]}
   packFolder: adventures

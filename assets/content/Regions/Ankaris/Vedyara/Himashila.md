@@ -11,7 +11,7 @@ data:
   parents: [graznmntns, sthrnwall]
   population: {actual: null}
   packFolder: vedyara
-  government: triyangasampradeya
+  government: triyangagorvasutka
 ---
 
 [Himashila]{.name ref=place-himashila lang="vedy"} lies at the head of [[place-chandrprbh|Chandraprabhava]], on the shelf where [[place-chandrmahi|the Chandramahi]] comes out of the ice under [[place-suryashkhr|Suryashikhar]]. It is one piece, about the size of a cart, without a seam or a crack anywhere on it. Its upper face swells and hollows in long true runs, more like the whorl of a conch opened out than like anything built, and there is no ornament on it, no straight edge and no square corner.
@@ -28,7 +28,7 @@ There is nothing written on it. Not an inscription, not a mark, not a sign of an
 
 The spring beneath it does not freeze. That is the whole of it: no rite touches it, no procedure affects it, and nobody has ever produced an account of how a slab of anything keeps water running under a glacier.
 
-The [[affiliation-triyangasampradeya|Triyanga priests]] hold it the god's footstool and wash it at the turn of every season. [[affiliation-osketguides|The Osket]] hold it the mountain's own and step round it without touching. Neither has ever offered an explanation of the water, and neither has ever been asked for one by anybody who mattered.
+The [[affiliation-triyangagorvasutka|Triyanga priests]] hold it the god's footstool and wash it at the turn of every season. [[affiliation-osketguides|The Osket]] hold it the mountain's own and step round it without touching. Neither has ever offered an explanation of the water, and neither has ever been asked for one by anybody who mattered.
 
 ## The Nine Days
 
@@ -42,9 +42,9 @@ The slab is older than the record of the place. The [[lore-unnumbrdage|Unnumbere
 
 ## What Is There Now {#present}
 
-The slab is gray, faintly warm, and gives a little under a thumb and comes back, and it is unchanged by anything the ice or the temple does to it. Below it the spring runs through the winter. The [[affiliation-triyangasampradeya|Triyanga priests]] wash it at the turn of every season and hold it the god's footstool; [[affiliation-osketguides|the Osket]] hold it the mountain's own and step round it without touching. No rite touches the spring and nobody has produced an account of how a slab keeps water running under a glacier. The rock shelf around it is cut over with pilgrims' names and the temple's dated dedications, and every one stops at the slab's edge. A fair number of pilgrims will not touch it twice. The temple has entered nothing about [[lore-nineice|the Nine Days of Ice]], on the ground that nine days of weather is not an entry, and the reckoners of the [[affiliation-ganokashalda|Ganoka-shalda]] want it entered.
+The slab is gray, faintly warm, and gives a little under a thumb and comes back, and it is unchanged by anything the ice or the temple does to it. Below it the spring runs through the winter. The [[affiliation-triyangagorvasutka|Triyanga priests]] wash it at the turn of every season and hold it the god's footstool; [[affiliation-osketguides|the Osket]] hold it the mountain's own and step round it without touching. No rite touches the spring and nobody has produced an account of how a slab keeps water running under a glacier. The rock shelf around it is cut over with pilgrims' names and the temple's dated dedications, and every one stops at the slab's edge. A fair number of pilgrims will not touch it twice. The temple has entered nothing about [[lore-nineice|the Nine Days of Ice]], on the ground that nine days of weather is not an entry, and the reckoners of the [[affiliation-ganokashalda|Ganoka-shalda]] want it entered.
 
 ## See Also {#see-also}
 
 - [[place-chandrprbh|Chandraprabhava]] · [[place-suryashkhr|Suryashikhar]] · [[place-chandrmahi|the Chandramahi]]
-- [[affiliation-triyangasampradeya|Triyanga-sampradeya]] · [[affiliation-osketguides|the Osket]]
+- [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]] · [[affiliation-osketguides|the Osket]]

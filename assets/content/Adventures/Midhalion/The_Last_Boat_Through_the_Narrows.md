@@ -48,6 +48,9 @@ On the fourteenth of Brazemandi [[place-yamuzel2|Yamuzel]] holds the [[lore-flee
 > [!IMPORTANT]
 > Zabuzum Jakuduni is never resolved. He hears every offer the party carries, and he may help the party, refuse it or go his own way, but no scene decides whether he leads the rising. If the table asks, he has not decided, and nothing in this scenario decides for him.
 
+> [!NOTE]
+> Zilmar's informing is also the hidden turn of [[scenario-dbtpdqtdsk|A Debt Paid at the Quiet Desk]]{.show}. In one campaign, let a party uncover him once.
+
 ## Hooks {#hooks}
 
 - **The thief.** The stewards of the admirals' family pay a party to see that the Khamisar survey book in the fortress archive is burned before the Review.

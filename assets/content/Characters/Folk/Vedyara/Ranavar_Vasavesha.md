@@ -460,7 +460,7 @@ The Sheikhs' Offer
 : A sheikh of the Dunhara tribes has offered the unpaid company a place at his fire. Ranavar asks the party to learn whether the captain has accepted.
 
 The Dream-Tower
-: The Montrin and the monastery quarrel over who may read the sleepers' record at Svapnastambha. Ranavar asks a party to carry his written word to the tower's commander before the next reading.
+: The Tuldin and the monastery quarrel over who may read the sleepers' record at Svapnastambha. Ranavar asks a party to carry his written word to the tower's commander before the next reading.
 
 The Collar's Gold
 : The late king's gold, lapis and half-fee for an unfinished collar sit in the Moon City. Ranavar asks the party to recover them before the Koshadyoksha's men learn of them.

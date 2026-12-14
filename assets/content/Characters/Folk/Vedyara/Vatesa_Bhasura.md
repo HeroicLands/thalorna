@@ -465,7 +465,7 @@ The households of the garden
 : Ritrija, senior priest of a riverside temple.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
-: Ordained of a sampradeya.
+: Ordained of a gorvasutka.
 
 [[affiliation-kamavrata|Kamavrata]]
 : Vretin of the Garden Year.

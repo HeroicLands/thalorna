@@ -33,7 +33,7 @@ It carries [[skill-vedyarlng|Vedyari]]—Classical Vedyari for anything that mat
 
 ## Where the writing lives
 
-The temple, which in a Vedyari janpoda is also the record office, the school, the granary insurance pool and the bank. It keeps the boundary stones, the genealogical registers and the legal codes, and its authority over all three is documentary. The [[affiliation-triyangasampradeya|Triyanga-sampradeya]] sets the calendar the public year runs on, and the calendar is published in the classical script; a mistake in it is a theological matter before it is an administrative one. Vedyari mathematics and astronomy have their own notation, taught alongside the syllabary and unreadable without it.
+The temple, which in a Vedyari janpoda is also the record office, the school, the granary insurance pool and the bank. It keeps the boundary stones, the genealogical registers and the legal codes, and its authority over all three is documentary. The [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]] sets the calendar the public year runs on, and the calendar is published in the classical script; a mistake in it is a theological matter before it is an administrative one. Vedyari mathematics and astronomy have their own notation, taught alongside the syllabary and unreadable without it.
 
 ## Who has it
 

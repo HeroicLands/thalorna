@@ -481,4 +481,4 @@ The Gate's Tally
 : The clans' tally at the gate and Tarvika's returns no longer agree. The clans want to know where the difference goes, and so does the customs-house at Suryagarha.
 
 The Crown's Question
-: A **Montrin** of Shikhalaya's crown wants to know what the lower workings truly yield before the lease is renewed, and hires the party to find out from the inside.
+: A **Tuldin** of Shikhalaya's crown wants to know what the lower workings truly yield before the lease is renewed, and hires the party to find out from the inside.

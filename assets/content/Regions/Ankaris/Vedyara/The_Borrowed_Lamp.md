@@ -16,7 +16,7 @@ data:
     - affiliation-rasikara
     - affiliation-kalavrata
     - lore-bloodfield
-    - affiliation-triyangasampradeya
+    - affiliation-triyangagorvasutka
   lang: vedy
   packFolder: vedyara
 ---
@@ -241,7 +241,7 @@ torona bhe agmi kaldun, agmi torona bhe kaldun,/
 Twelve lines the first night, and twelve out./
 .A hundred by the ninth day./
 On the ninth day a priest came up the river road from Rajepur, the king's town,/
-.Dormanata, an Achorya of [[affiliation-triyangasampradeya|the Triyanga]], with no soldier behind him./
+.Dormanata, an Achorya of [[affiliation-triyangagorvasutka|the Triyanga]], with no soldier behind him./
 He stood on the road above the east bank in the heat and he put the case,/
 .and it is a true case, and we sing it whole./
 He said: The dead are Kalavrata's. He takes every soul on, asked or not./
@@ -662,6 +662,6 @@ gaurtir ehu agmi trum aisu milka, trina bhe, ghaul bhe,/
 - [[lore-bloodfield|Blood-fields]]—what a _shorukshetra_ is and what the burning does to one
 - [[lore-agmipartng|The Three Partings of the Agmi-pantra]]—the quarrel Dormanata's four counts open
 - [[affiliation-kalavrata|Kalavrata]] · [[affiliation-rasikara|Rasikara]] · [[affiliation-vahrati|Vahrati]]—the three gods the dialogue turns on
-- [[affiliation-triyangasampradeya|Triyanga-sampradeya]]—the orthodox school Dormanata speaks for
+- [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]]—the orthodox school Dormanata speaks for
 - [[lore-rcitkngsmhnd|Recitation of the Kings of Mahanodi]]—the cruel king, by his vice and not his name
 - [[place-rajepur|Rajepur]] · [[place-mahanodi|the Mahanodi]]

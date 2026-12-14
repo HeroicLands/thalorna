@@ -204,7 +204,7 @@ vi ghomrastonu sartu druk muku,/
 .kenu mova anshe./
 senta shetka shem groha tral vramu,/
 .potka durul adnu./
-montra ro koshta le kodri ushta,/
+tulda ro koshta le kodri ushta,/
 .mo vi kenu ushta./
 vi grima ehu shalda tral gentak,/
 .ravhu, vena lampur.

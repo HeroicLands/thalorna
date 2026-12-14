@@ -445,7 +445,7 @@ Vikrabir wants the question answered while he is alive to hear the answer. He ha
 
 Vikrabir is patient, dry and very hard to surprise. He listens more than he speaks at either council, and when he does speak he speaks to the benches, not to the man who asked. He is courteous to his brother, generous to his brother's household and has never once been alone in a room with him in thirteen years.
 
-He likes the open season and dislikes the closed one, when the far chieftains are snowed into their valleys and the capital belongs to the Priestly Court and the clerks. He walks the forty paces between the two halls himself rather than send a Montrin, because the walk is where the kingdom's business is done.
+He likes the open season and dislikes the closed one, when the far chieftains are snowed into their valleys and the capital belongs to the Priestly Court and the clerks. He walks the forty paces between the two halls himself rather than send a Tuldin, because the walk is where the kingdom's business is done.
 
 ### Motivation
 

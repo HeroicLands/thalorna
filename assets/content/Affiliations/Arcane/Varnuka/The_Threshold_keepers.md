@@ -57,7 +57,7 @@ data:
   parents: [thalorna-note-affiliation-varnuka, thalorna-note-affiliation-vrnkpnthn]
   relations:
     vrnkpnthn: aligned
-    triyangasampradeya: aligned
+    triyangagorvasutka: aligned
     ganokashalda: aligned
     passshrineushtakas: aligned
     chayavreta: nemesis
@@ -66,7 +66,7 @@ sohl:
   system:
     commonSkills:
       - kalavrata
-      - triyangasampradeya
+      - triyangagorvasutka
       - sohl-sohl-skill-law
       - sohl-sohl-skill-pysn
       - sohl-sohl-skill-folklr
@@ -120,7 +120,7 @@ The gap belongs to the household, not to the court. A family that will not have 
 
 ## The Present {#present}
 
-The prohibition on trade is the one under pressure. A merchant house of [[place-chendrapur2|Chendrapur]] is trying to have the warrants read to cover a question they refuse, and [[affiliation-triyangasampradeya|the Council of the Triyacharyas]] has never licensed a third use beyond inheritance and an unwitnessed killing. Several polities issue no warrants at all, and in those that do, each consultation answers to the court that warranted it and is entered in the Keeper of the Register's record.
+The prohibition on trade is the one under pressure. A merchant house of [[place-chendrapur2|Chendrapur]] is trying to have the warrants read to cover a question they refuse, and [[affiliation-triyangagorvasutka|the Council of the Triyacharyas]] has never licensed a third use beyond inheritance and an unwitnessed killing. Several polities issue no warrants at all, and in those that do, each consultation answers to the court that warranted it and is entered in the Keeper of the Register's record.
 
 The keepers have one enemy they name. The question put at a killing is the only instrument in Vedyara that reaches past [[affiliation-chayavreta|the Chaya-vreta]]'s unremembered face, and the lines of the vow teach their students that a death is where their work becomes dangerous.
 
@@ -132,7 +132,7 @@ The keepers have one enemy they name. The question put at a killing is the only 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : the cycle-gods
 
-[[affiliation-triyangasampradeya|Council of the Triyacharyas]]
+[[affiliation-triyangagorvasutka|Council of the Triyacharyas]]
 : which licenses the practice
 
 [[affiliation-chayavreta|The Chaya-vreta]]

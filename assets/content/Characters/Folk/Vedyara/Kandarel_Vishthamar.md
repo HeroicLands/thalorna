@@ -3,18 +3,18 @@ shortcode: kandarvishth
 name: {full: Kandarel Vishthamar}
 type: being
 subType: npc
-description: "Montrin of Shikhalaya, who wants the date on the pass-token left in the crown's gift for another season."
+description: "Tuldin of Shikhalaya, who wants the date on the pass-token left in the crown's gift for another season."
 tags: [administration]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [courtier, scholar]
-  occupation: Montrin
+  occupation: Tuldin
   tarona: Sentija
   lore: []
   culture: vedyariclt
   homes: [suryagarha]
-  affiliations: {shikhalaya: {rank: 5, office: Montrin}, vrnkpnthn: {rank: 1}}
+  affiliations: {shikhalaya: {rank: 5, office: Tuldin}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "578.333"
@@ -402,13 +402,13 @@ Kandarel is a middle-sized man of 62, 5' 10", with brown skin, gray hair and amb
 
 # Dossier {#dossier}
 
-## The Montrin
+## The Tuldin
 
-Kandarel holds the office of **Montrin** in [[affiliation-shikhalaya|Shikhalaya]]. Its own account of the office: Minister of the crown, one of the small council through which the kingdom is actually run.
+Kandarel holds the office of **Tuldin** in [[affiliation-shikhalaya|Shikhalaya]]. Its own account of the office: Minister of the crown, one of the small council through which the kingdom is actually run.
 
 ## Background
 
-Kandarel rose in the customs-house of [[place-suryagarha|Suryagarha]] and became Montrin, a minister of the crown and one of the small council through which the kingdom is actually run. The customs-house is the kingdom's chief revenue.
+Kandarel rose in the customs-house of [[place-suryagarha|Suryagarha]] and became Tuldin, a minister of the crown and one of the small council through which the kingdom is actually run. The customs-house is the kingdom's chief revenue.
 
 He holds that the date on the pass-token stays in the crown's gift for another season.
 
@@ -437,7 +437,7 @@ The Silent Minister
 ### Affiliations
 
 [[affiliation-shikhalaya|Shikhalaya]]
-: Montrin.
+: Tuldin.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.

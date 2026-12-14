@@ -17,7 +17,7 @@ data:
   affiliations:
     rajeprjnpd: {rank: 5}
     vrnkpnthn: {rank: 3, office: Achorya}
-    triyangasampradeya: {rank: 3, office: Achorya of a Form}
+    triyangagorvasutka: {rank: 3, office: Achorya of a Form}
     rasikara: {rank: 2}
   gender: female
   species: humanflk
@@ -81,7 +81,7 @@ sohl:
     - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 20}}
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 20}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 60}}
-    - {model: skill-triyangasampradeya, system: {masteryLevelBase: 60}}
+    - {model: skill-triyangagorvasutka, system: {masteryLevelBase: 60}}
     - {model: skill-rasikara, system: {masteryLevelBase: 65}}
     - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
     - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
@@ -408,7 +408,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Manduli is a big, deep-voiced woman of fifty, 5'8" and heavy, brown-skinned and smooth-faced, with black hair cut short for the fire and brown eyes that do not blink at smoke. She wears the plain linen robe and single cord of an ordained priest of the [[affiliation-triyangasampradeya|Triyanga-sampradeya]], and [[affiliation-rasikara|Rasikara]]'s gray ash-mark on her brow every day. Both her palms carry the burn-scars of the Walk of Coals.
+Manduli is a big, deep-voiced woman of fifty, 5'8" and heavy, brown-skinned and smooth-faced, with black hair cut short for the fire and brown eyes that do not blink at smoke. She wears the plain linen robe and single cord of an ordained priest of the [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]], and [[affiliation-rasikara|Rasikara]]'s gray ash-mark on her brow every day. Both her palms carry the burn-scars of the Walk of Coals.
 
 # Dossier {#dossier}
 
@@ -476,9 +476,9 @@ The temple kitchen
 : Ritrija, and a seated member of the sabhra in the temple's turn.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
-: Ordained of a sampradeya.
+: Ordained of a gorvasutka.
 
-[[affiliation-triyangasampradeya|Triyanga-sampradeya]]
+[[affiliation-triyangagorvasutka|Triyanga-gorvasutka]]
 : Achorya of Rasikara's form at the great temple.
 
 [[affiliation-rasikara|Rasikara]]

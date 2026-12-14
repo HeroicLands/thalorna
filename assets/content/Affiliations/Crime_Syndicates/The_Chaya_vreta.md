@@ -53,7 +53,7 @@ data:
   relations:
     vrnkpnthn: unaligned
     svapnasarisameja: nemesis
-    triyangasampradeya: nemesis
+    triyangagorvasutka: nemesis
     ganokashalda: unaligned
     passshrineushtakas: unaligned
     thresholdkeepers: nemesis
@@ -108,7 +108,7 @@ What the vow fears is not a court. It is the gap between the conch and the pyre:
 
 ## The Present {#present}
 
-The condemnation stands open and nobody pursues it. The Council of the Dream holds it; [[affiliation-triyangasampradeya|the Council of the Triyacharyas]] states it and leaves the pursuit to courts that cannot find anyone to try; and the Sameja's monasteries seat no holder of the vow. The lines go on teaching one student or two apiece, and nobody can say how many lines there are, or where any one of them is taught.
+The condemnation stands open and nobody pursues it. The Council of the Dream holds it; [[affiliation-triyangagorvasutka|the Council of the Triyacharyas]] states it and leaves the pursuit to courts that cannot find anyone to try; and the Sameja's monasteries seat no holder of the vow. The lines go on teaching one student or two apiece, and nobody can say how many lines there are, or where any one of them is taught.
 
 The shadow-brotherhoods hire preparers by the job, and the lines that refuse them go on refusing. What the lines watch is the Threshold-keepers' warrant. It is licensed for inheritance and for murder and refused for trade, and a merchant house of [[place-chendrapur2|Chendrapur]] is trying to have it read the other way.
 
@@ -127,5 +127,5 @@ One line is taught in the upper rooms of [[place-waitinghouse|the Waiting House]
 [[affiliation-thresholdkeepers|The Threshold-keepers]]
 : the one question a line cannot misdirect
 
-[[affiliation-triyangasampradeya|Council of the Triyacharyas]]
+[[affiliation-triyangagorvasutka|Council of the Triyacharyas]]
 : which holds an unlicensed working in a god's name to be Patuta

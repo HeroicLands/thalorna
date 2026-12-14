@@ -20,6 +20,6 @@ A household that keeps him leaves the open book on its reading-stand from dawn t
 
 [[place-suryashkhr|Suryashikhar]] is the peak the dawn strikes first along the whole of [[place-sthrnwall|the Southern Wall]], and the older mountain reckoning gives it to him. The herders who keep that reckoning say the summit lit while the valley still stands in shadow is his shape written on the land.
 
-[[place-surtatempl|The Surta temple]] below it and [[place-himashila|Himashila]] beside its outflow are kept in practice by the [[affiliation-triyangasampradeya|Triyanga-sampradeya]]. They sight the civil year there and call the slab a footstool without saying whose. The older attribution and the temple's silence have never been made to meet, and neither contradicts the other.
+[[place-surtatempl|The Surta temple]] below it and [[place-himashila|Himashila]] beside its outflow are kept in practice by the [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]]. They sight the civil year there and call the slab a footstool without saying whose. The older attribution and the temple's silence have never been made to meet, and neither contradicts the other.
 
 Jnanasura keeps no priesthood of his own. Devotion to him is the household observance. A devotee who wants more takes one of his **Ordeals for Favor**, undertaken alone and answerable to no school.

@@ -41,7 +41,7 @@ data:
   economy: []
   lore: [kalavratadty]
   parents: [vrnkpnthn]
-  relations: {kalavrata: aligned, agmipantra: aligned, triyangasampradeya: unaligned}
+  relations: {kalavrata: aligned, agmipantra: aligned, triyangagorvasutka: unaligned}
   packFolder: pantheonsvarnuka
 sohl:
   system:
@@ -114,7 +114,7 @@ The Quiet Song keeps no house of its own. It meets at the deathbed, at the Long 
 
 ## Politics {#present}
 
-The orthodox [[affiliation-triyangasampradeya|Tradition of the Three Forms]] has never ruled on the movement, and its temples answer it one by one. At [[place-sangema|Sangema]] a temple court has been asked whether a cord over the wrist hides a station, and has not answered; a wrapped wrist is no offense in itself, and the court does not want to say that this one is. Some village priests forbid sitters at the deathbeds of their janpoda's households. Others send for them when a household has nobody.
+The orthodox [[affiliation-triyangagorvasutka|Tradition of the Three Forms]] has never ruled on the movement, and its temples answer it one by one. At [[place-sangema|Sangema]] a temple court has been asked whether a cord over the wrist hides a station, and has not answered; a wrapped wrist is no offense in itself, and the court does not want to say that this one is. Some village priests forbid sitters at the deathbeds of their janpoda's households. Others send for them when a household has nobody.
 
 The Agmi-pantra carries the songs and wants the singers. A chapter root of the middle river holds that the Quiet Song is the lay order his sect has always lacked, and wants its song-keepers to take the Purgation and its Lamp-sitters to walk with his Jvelitas. The song-keepers want the Jvelitas to keep carrying the songs and to stop offering the rite.
 

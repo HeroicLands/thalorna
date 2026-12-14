@@ -18,7 +18,7 @@ data:
       - level: 0
         title: Patuta
         description: >-
-          "Fallen"—put out of the tradition and denied its rites and its teaching, and marked by a brand on the face that every house and sampradeya recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
+          "Fallen"—put out of the tradition and denied its rites and its teaching, and marked by a brand on the face that every house and gorvasutka recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
       - level: 1
         title: Upasoka
         description: >-
@@ -96,9 +96,9 @@ The Svapnasari-sameja is a small, respected mystical sect centered on the [[lore
 
 ### Where You Find It
 
-The Sameja's temples stand at a remove from civic life: a monastery in the uplands, a tower at the edge of the desert, a walled compound in the quietest quarter of a city. The priests keep their own hours and often their own silence. The sect is small beside the [[affiliation-triyangasampradeya|Triyanga-sampradeya]], and its counsel carries weight all the same.
+The Sameja's temples stand at a remove from civic life: a monastery in the uplands, a tower at the edge of the desert, a walled compound in the quietest quarter of a city. The priests keep their own hours and often their own silence. The sect is small beside the [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]], and its counsel carries weight all the same.
 
-Its relationship with the orthodox Triyanga-sampradeya is cautious but cooperative. The orthodox hierarchy does not contest the Sameja's expertise on dreams, and the Sameja does not contest the orthodox hierarchy's authority over public religion. Each tradition has work the other could not do.
+Its relationship with the orthodox Triyanga-gorvasutka is cautious but cooperative. The orthodox hierarchy does not contest the Sameja's expertise on dreams, and the Sameja does not contest the orthodox hierarchy's authority over public religion. Each tradition has work the other could not do.
 
 ### Clergy
 
