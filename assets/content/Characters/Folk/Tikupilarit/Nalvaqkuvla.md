@@ -42,17 +42,17 @@ Nalvaqkuvla is a 38-year-old man who stands 5'7" tall with a medium build. He ha
 
 # Dossier {#dossier}
 
-Nalvaqkuvla, Sea Hunting, is a boat-holder (_kalviaqtiq_) of [[place-imlakkagaq|Whale Point]] and one of the hardest whalers of the [[affiliation-tikupilarit|Ice-Edge People]]. He sleeps in the first men's house, whose Asking dances the mask of the boat-holder of the [Taking]{.name data-type="lore/history"}, and he is one of the two boat-holders its leading man, [[being-tikumalu|Tikumalu]], sends east along the northern ice every spring after the whales.
+Nalvaqkuvla, Sea Hunting, is a boat-holder (_kalviaqtiq_) of [[place-imlakkagaq|Whale Point]] and one of the hardest whalers of the [[affiliation-tikupilarit|Ice-Edge People]]. He belongs to the first winter house, which recites the whale of the boat-holder of the [Taking]{.name data-type="lore/history"} at every midwinter, and he is one of the two boat-holders its leading man, [[being-tikumalu|Tikumalu]], sends east along the northern ice every spring after the whales.
 
 He has wintered twice in the east, with the East People, the coast's kin who followed the whales and stayed. He came home both times with a full boat and stories of a coast of good points and few people, and of the older people of the eastern tundra who hunt at the breathing holes on foot and have neither boats nor dogs. He calls them by the coast's name for them, Those Who Give Way, and he means it.
 
-He is thirty-eight, handsome, generous with his catch and well liked by his crew, and he has said in the men's house that a point the whales give is a point the whales meant to be taken. The speaker of [[place-kavrumiq|Walrus Place]] says the Taking was a gift not answered; Nalvaqkuvla says it was a gift received. A party that wants to go east along the northern ice can ship in his boat, and finds out on the way what he means to do when he gets there.
+He is thirty-eight, handsome, generous with his catch and well liked by his crew, and he has said in the winter house that a point the whales give is a point the whales meant to be taken. The speaker of [[place-kavrumiq|Walrus Place]] says the Taking was a gift not answered; Nalvaqkuvla says it was a gift received. A party that wants to go east along the northern ice can ship in his boat, and finds out on the way what he means to do when he gets there.
 
-In his second winter in the east a family of the older people shared a breathing hole with his crew when the ice failed them. He does not say so in the men's house, because a man who owes Those Who Give Way cannot also call their point a gift.
+In his second winter in the east a family of the older people shared a breathing hole with his crew when the ice failed them. He does not say so in the winter house, because a man who owes Those Who Give Way cannot also call their point a gift.
 
 ## Background
 
-He was born into the first men's house of Whale Point and paddled in a boat-holder's crew from boyhood. Tikumalu chose him to command one of the two boats sent east because he brought a full catch home from every season, and he has wintered twice in the east since.
+He was born into the first winter house of Whale Point and paddled in a boat-holder's crew from boyhood. Tikumalu chose him to command one of the two boats sent east because he brought a full catch home from every season, and he has wintered twice in the east since.
 
 ## Psyche
 
@@ -82,7 +82,7 @@ His crew, who share his catch.
 
 [[being-tikumalu|Tikumalu]], who sends him east every spring.
 
-He sleeps in Tikumalu's men's house and sails east on his word.
+He belongs to Tikumalu's winter house and sails east on his word.
 
 ### Enemies
 
@@ -90,7 +90,7 @@ He sleeps in Tikumalu's men's house and sails east on his word.
 
 ### Affiliations
 
-- **[[affiliation-tikupilarit|Ice-Edge People]]**: Nalvaqkuvla is a boat-holder of Whale Point and sleeps in the first men's house.
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Nalvaqkuvla is a boat-holder of Whale Point and belongs to the first winter house.
 
 ## Plot Hooks
 

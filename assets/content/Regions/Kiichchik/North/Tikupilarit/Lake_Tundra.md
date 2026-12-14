@@ -14,7 +14,7 @@ data:
   packFolder: tikupilarit
   government: tikupilarit
 
-# terran_analog: the Yukon-Kuskokwim delta of western Alaska, with its thousands of lakes and its river villages, rising inland to the spruce forest of the Athabaskan country
+# terran_analog: a vast lake-strewn subarctic river delta of fishing and fowling villages, rising inland to spruce forest held by forest hunters
 ---
 
 ## Overview {#overview}
@@ -31,15 +31,15 @@ Inland the land rises slowly. A few days' paddle up either river the willows gro
 
 ## Villages
 
-A river village stands on the highest bank of its channel, a men's house and a ring of sod houses, with fish racks along the water and a weir across the channel below it. In summer most families move to fish camps along the river and come back when the ice forms. The best known is [[place-taqvamiq|Taqvamiq]], Weir Place, on a channel of the northern river, home of the woman the coast names when it says what a woman should be.
+A river village stands on the highest bank of its channel, a winter house and a ring of sod houses, with fish racks along the water and a weir across the channel below it. In summer most families move to fish camps along the river and come back when the ice forms. The best known is [[place-taqvamiq|Taqvamiq]], Weir Place, on a channel of the northern river, home of the woman the coast names when it says what a woman should be.
 
 ## Trade
 
-The river villages trade dried fish, bird skins, caribou hides and grass mats down to the coast at the Messenger Feast, for seal oil, ivory and walrus hide, without which a river household cannot light its lamps or make its boat lines. In spring the forest hunters bring caribou hides, wolverine and marten fur and birch bark up to the edge of the tundra and trade them for oil and dried fish. Neither side speaks the other's tongue, and the trade is done with signs.
+The river villages trade dried fish, bird skins, caribou hides and grass mats down to the coast at the Sent-Share Feast, for seal oil, ivory and walrus hide, without which a river household cannot light its lamps or make its boat lines. In spring the forest hunters bring caribou hides, wolverine and marten fur and birch bark up to the edge of the tundra and trade them for oil and dried fish. Neither side speaks the other's tongue, and the trade is done with signs.
 
 ## Current Situation {#present}
 
-The river villages trade dried fish, bird skins and caribou hides down to the coast at the Messenger Feast for seal oil, ivory and walrus hide, without which a river household cannot light its lamps or make its boat lines. In spring the forest hunters bring caribou hides, wolverine and marten fur and birch bark up to the edge of the tundra and trade them for oil. In summer most families move to fish camps along the river and come back when the ice forms.
+The river villages trade dried fish, bird skins and caribou hides down to the coast at the Sent-Share Feast for seal oil, ivory and walrus hide, without which a river household cannot light its lamps or make its boat lines. In spring the forest hunters bring caribou hides, wolverine and marten fur and birch bark up to the edge of the tundra and trade them for oil. In summer most families move to fish camps along the river and come back when the ice forms.
 
 ## See Also {#see-also}
 

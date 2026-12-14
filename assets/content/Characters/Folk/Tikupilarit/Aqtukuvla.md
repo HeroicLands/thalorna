@@ -58,7 +58,7 @@ What he wants is to feed his children, and to be asked, by someone who can under
 
 ## Background
 
-He grew up a hunter of caribou and fish on the tundra lakes, where the Ice-Edge People keep to the river channels behind the coast, and he learned young that a catch is for giving. He took his wife in a Messenger Feast bargain between his village and hers. When the herds failed on his family's ground and others pressed in behind them, he did not wait for the next winter to decide for him, and the family walked south into the trees with what they could carry.
+He grew up a hunter of caribou and fish on the tundra lakes, where the Ice-Edge People keep to the river channels behind the coast, and he learned young that a catch is for giving. He took his wife in a Sent-Share Feast bargain between his village and hers. When the herds failed on his family's ground and others pressed in behind them, he did not wait for the next winter to decide for him, and the family walked south into the trees with what they could carry.
 
 :::secret {title="Meat for the lake"}
 Early in the winter, when the herds did not come, he showed [[being-ahpikapo|Ahpikapo]], trail-breaker of the Loon band, how his people take the forest caribou in the bogs, by walking them into deep snow on the lee of a ridge. The two hunt together before dawn every few days. Ahpikapo brings the meat back to the camp and lets the band believe he found it alone, and Aqtukuvla does not ask to be named. The meat is what keeps his family fed.

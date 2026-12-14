@@ -14,7 +14,7 @@ data:
   packFolder: tikupilarit
   government: tikupilarit
 
-# terran_analog: the Bering Sea coast of Alaska from Bristol Bay north past Norton Sound and the Seward Peninsula to Point Hope, with Nunivak, St. Lawrence and King Island offshore; Whale Point is Point Hope, Cliff Place is King Island, and the coast running east from Whale Point is the Arctic coast the Thule followed
+# terran_analog: a shallow northern sea that freezes from the shore each winter, a low treeless coast of capes, spits and lagoons, a few offshore islands, one of them a sheer rock, a whaling cape at the northern tip, and an arctic coast running east from it
 ---
 
 ## Overview {#overview}
@@ -33,17 +33,17 @@ The winters are long and dark, with storms off the pack that drive snow sideways
 
 ## Villages
 
-A village is a men's house dug half into a beach ridge, with the women's sod houses around it, drying racks for fish and meat, kayaks on racks above the dogs' reach, and a cemetery of driftwood boxes on the tundra behind. Most hold a hundred to three hundred people. The largest is [[place-kavrumiq|Kavrumiq]], Walrus Place, on a cape in the middle of the coast, where the coast's greatest men's house stands and the Messenger Feast began. [[place-imlakkagaq|Imlak Kagaq]], Whale Point, at the northern tip, is the richest, and the crews of the East People set out from it. [[place-simimanik|Simi Manik]], Trading Shore, is the southernmost, where the Cedar People come to trade.
+A village is a winter house dug half into a beach ridge, with the families' sod houses around it, drying racks for fish and meat, kayaks on racks above the dogs' reach, and a cemetery of driftwood boxes on the tundra behind. Most hold a hundred to three hundred people. The largest is [[place-kavrumiq|Kavrumiq]], Walrus Place, on a cape in the middle of the coast, where the coast's greatest winter house stands and the Sent-Share Feast began. [[place-imlakkagaq|Imlak Kagaq]], Whale Point, at the northern tip, is the richest, and the crews of the East People set out from it. [[place-simimanik|Simi Manik]], Trading Shore, is the southernmost, where the Cedar People come to trade.
 
 North of Whale Point the coast turns east along the northern ocean, and that coast belongs to the East People, the kin who have gone east along the ice. The home coast knows it only from the crews that come back.
 
 ## Trade
 
-The coast trades with itself at the Messenger Feast: oil, ivory and walrus hide from the capes go to the river villages, and dried fish, caribou skins and wood from up the rivers come back. Whale Point sends whale bone and baleen south, and Napamiq's ivory carving goes everywhere. At midsummer the Cedar People bring cedar boxes, eulachon grease and copper to Trading Shore and take ivory, furs, gut parkas and oil. Almost nothing from farther south reaches the coast.
+The coast trades with itself at the Sent-Share Feast: oil, ivory and walrus hide from the capes go to the river villages, and dried fish, caribou skins and wood from up the rivers come back. Whale Point sends whale bone and baleen south, and Napamiq's ivory carving goes everywhere. At midsummer the Cedar People bring cedar boxes, eulachon grease and copper to Trading Shore and take ivory, furs, gut parkas and oil. Almost nothing from farther south reaches the coast.
 
 ## Current Situation {#present}
 
-The coast trades with itself at the Messenger Feast: oil, ivory and walrus hide from the capes for dried fish, caribou skins and wood from up the rivers. Whale Point sends whale bone and baleen south, and Napamiq's ivory carving goes everywhere. At midsummer the Cedar People bring cedar boxes, eulachon grease and copper to Trading Shore. North of Whale Point the coast belongs to the East People, kin who have gone east along the ice, and the home coast knows it only from the crews that come back.
+The coast trades with itself at the Sent-Share Feast: oil, ivory and walrus hide from the capes for dried fish, caribou skins and wood from up the rivers. Whale Point sends whale bone and baleen south, and Napamiq's ivory carving goes everywhere. At midsummer the Cedar People bring cedar boxes, eulachon grease and copper to Trading Shore. North of Whale Point the coast belongs to the East People, kin who have gone east along the ice, and the home coast knows it only from the crews that come back.
 
 ## See Also {#see-also}
 
@@ -59,5 +59,5 @@ The coast trades with itself at the Messenger Feast: oil, ivory and walrus hide 
 [[place-kelwanukrgn|Kelwanuk Region]]
 : the Cedar People's fjords to the south
 
-[[scenario-bladdericehole|Bladders for the Ice Hole]]{.show}
+[[scenario-sharenotsent|The Share Not Sent]]{.show}
 : a scenario set here

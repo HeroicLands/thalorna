@@ -3,7 +3,7 @@ shortcode: tikupilaritlng
 name: {full: Tikupilarit Language}
 type: skill
 subType: language
-description: "The unwritten tongue of the Ice-Edge People of the far northwestern coast: long words ending on q and k, built from short roots, spoken in the men's houses from the walrus capes to the river villages of the Lake Tundra."
+description: "The unwritten tongue of the Ice-Edge People of the far northwestern coast: long words ending on q and k, built from short roots, spoken in the winter houses from the walrus capes to the river villages of the Lake Tundra."
 tags: []
 data:
   roman: "aceghiklmnpqrstuvwyáéíú0123456789-"
@@ -16,10 +16,10 @@ data:
       holds: "The kayak and the skin boat, the harpoon and its float, the hunt and the gear for it."
     - name: "Seal, walrus and whale"
       holds: "The animals of sea, river and tundra, and what is made of them."
-    - name: "The men's house and the masks"
-      holds: "The men's house, the winter feasts, the masks, the souls, the names and the dead."
+    - name: "The winter house and the shares"
+      holds: "The winter house, the feasts, the shares, the shaman, the souls, the names and the dead."
     - name: "Kin and village"
-      holds: "Kin, the village and the men's house, and a person's standing."
+      holds: "Kin, the village and the winter house, and a person's standing."
     - {name: "Body and feeling", holds: "The body, the senses, health, needs and the passions."}
     - name: "Everyday speech"
       holds: "Ordinary words for daily life: numbers, pronouns, questions, time, place and the rest."
@@ -28,7 +28,7 @@ data:
       gloss: "one who does it or keeps it"
       attaches: "added"
       attachesTo: [n, v]
-      examples: ["kuvla > kuvlatiq, a hunter", "talqun > talquntiq, a mask maker"]
+      examples: ["kuvla > kuvlatiq, a hunter", "nali > nalitiq, a provider"]
     - form: "-qun"
       gloss: "the act or the thing of it: a noun made from a verb"
       attaches: "added"
@@ -291,7 +291,7 @@ data:
     - form: "malqa"
       class: n
       field: "Kayak, harpoon and the hunt"
-      gloss: "a first catch: a child's first seal, bird or fish, given away whole"
+      gloss: "a first catch: a child's first seal, bird or fish, shared out whole to the houses without a provider"
       source: {kind: coined}
     - form: "ivruk"
       class: n
@@ -326,7 +326,7 @@ data:
     - form: "ivi"
       class: v
       field: "Kayak, harpoon and the hunt"
-      gloss: "to give a drink of fresh water, as a woman gives one to each seal brought in"
+      gloss: "to give a drink"
       source: {kind: coined}
     - form: "simi"
       class: v
@@ -367,7 +367,7 @@ data:
     - form: "kuplaq"
       class: n
       field: "Seal, walrus and whale"
-      gloss: "a bladder; the bladder of a seal, which holds its soul"
+      gloss: "a bladder; the bladder of a seal or a walrus, dried for a bag or a float"
       source: {kind: coined}
     - form: "kivak"
       class: n
@@ -388,133 +388,117 @@ data:
     - form: "kalgaq"
       class: n
       field: "Seal, walrus and whale"
-      gloss: "a raven; Raven, who made the land and lost the sun"
+      gloss: "a raven"
       source: {kind: coined}
     - form: "kaniaq"
       class: n
-      field: "The men's house and the masks"
-      gloss: "a men's house: the great half-buried house where men and boys sleep, work and bathe and the village holds its feasts"
+      field: "The winter house and the shares"
+      gloss: "a winter house: the great half-buried house where the whole village works, eats and talks through the dark months and holds its councils and feasts"
       source: {kind: coined}
     - form: "pagik"
       class: n
-      field: "The men's house and the masks"
-      gloss: "a house; a sod house where women, girls and small children live"
+      field: "The winter house and the shares"
+      gloss: "a house; a sod house where one family sleeps"
       concept: abode
-      source: {kind: coined}
-    - form: "aqsun"
-      class: n
-      field: "The men's house and the masks"
-      gloss: "a fire bath: the dry heat of the men's house fire, taken with the door shut"
-      source: {kind: coined}
-    - form: "talqun"
-      class: n
-      field: "The men's house and the masks"
-      gloss: "a mask"
-      source: {kind: coined}
-    - form: "talquntiq"
-      class: n
-      field: "The men's house and the masks"
-      gloss: "a mask maker, who carves a mask as a shaman describes it"
-      built: ["talqun", "-tiq"]
       source: {kind: coined}
     - form: "aklu"
       class: v
-      field: "The men's house and the masks"
+      field: "The winter house and the shares"
       gloss: "to go beneath; to dive under the ice"
       source: {kind: coined}
     - form: "aklutiq"
       class: n
-      field: "The men's house and the masks"
+      field: "The winter house and the shares"
       gloss: "a shaman: one who goes beneath the sea to the houses of the animals"
       built: ["aklu", "-tiq"]
       source: {kind: coined}
     - form: "tinaq"
       class: n
-      field: "The men's house and the masks"
+      field: "The winter house and the shares"
       gloss: "a soul; the soul of a person or an animal"
       source: {kind: coined}
     - form: "kamuq"
       class: n
-      field: "The men's house and the masks"
+      field: "The winter house and the shares"
       gloss: "a ghost; one of the dead"
       source: {kind: coined}
     - form: "kilu"
       class: n
-      field: "The men's house and the masks"
-      gloss: "a name; a name that has been carried before"
+      field: "The winter house and the shares"
+      gloss: "a name; a name given by the one who fed a child's mother through the winter she carried it"
       concept: name-noun
       source: {kind: coined}
     - form: "kilutiq"
       class: n
-      field: "The men's house and the masks"
-      gloss: "a namesake: one who carries a dead person's name, and with it something of that person"
+      field: "The winter house and the shares"
+      gloss: "a name-child: a child named by the house that fed its mother"
       built: ["kilu", "-tiq"]
       source: {kind: coined}
     - form: "tamak"
       class: n
-      field: "The men's house and the masks"
+      field: "The winter house and the shares"
       gloss: "a feast; a gift feast"
       source: {kind: coined}
     - form: "malu"
       class: v
-      field: "The men's house and the masks"
+      field: "The winter house and the shares"
       gloss: "to run"
       concept: run
       source: {kind: coined}
     - form: "malutiq"
       class: n
-      field: "The men's house and the masks"
-      gloss: "a messenger: a runner who carries one village's invitation and requests to another"
+      field: "The winter house and the shares"
+      gloss: "a runner: one who carries one village's sent share to another as its invitation to a feast"
       built: ["malu", "-tiq"]
       source: {kind: coined}
     - form: "kalvi"
       class: v
-      field: "The men's house and the masks"
+      field: "The winter house and the shares"
       gloss: "to dance"
       source: {kind: coined}
     - form: "tumvak"
       class: n
-      field: "The men's house and the masks"
-      gloss: "a drum: a hoop of driftwood covered with walrus stomach, struck from below with a wand"
+      field: "Seal, walrus and whale"
+      gloss: "a drum: a hoop of driftwood covered with walrus stomach"
       source: {kind: coined}
     - form: "tayu"
       class: v
-      field: "The men's house and the masks"
+      field: "The winter house and the shares"
       gloss: "to ask; to ask for something"
       concept: ask
       source: {kind: coined}
     - form: "tayuqun"
       class: n
-      field: "The men's house and the masks"
-      gloss: "an asking; the Asking, the masked dance that asks the animals to come"
+      field: "The winter house and the shares"
+      gloss: "an asking; a request, as of the animals or of a shaman"
       built: ["tayu", "-qun"]
       source: {kind: coined}
     - form: "akluqun"
       class: n
-      field: "The men's house and the masks"
+      field: "The winter house and the shares"
       gloss: "a going beneath; a shaman's journey to the houses of the animals and the dead, and the faith named for it"
       built: ["aklu", "-qun"]
       source: {kind: coined}
     - form: "kaliqun"
       class: n
-      field: "The men's house and the masks"
-      gloss: "a telling: the gathering in the men's house at which hidden breaches of the Rules are spoken aloud"
+      field: "The winter house and the shares"
+      gloss: "a telling: the gathering in the winter house at which hidden breaches of the Rules are spoken aloud and answered with shares"
       built: ["kali", "-qun"]
       source: {kind: coined}
     - form: "nuqan"
       class: n
-      field: "The men's house and the masks"
+      field: "The winter house and the shares"
       gloss: "a rule; one of the Rules the elders teach"
       concept: rule
       source: {kind: coined}
     - form: "kipi"
       class: v
-      field: "The men's house and the masks"
+      field: "The winter house and the shares"
       gloss: "to give way; to step aside and make room"
       source: {kind: coined}
     - form: "kipirit"
       class: n
-      field: "The men's house and the masks"
+      field: "The winter house and the shares"
       gloss: "Those Who Give Way: the coast's name for the older people of the eastern tundra"
       built: ["kipi", "-rit"]
       source: {kind: coined}
@@ -557,7 +541,7 @@ data:
     - form: "talvaq"
       class: n
       field: "Kin and village"
-      gloss: "a village; the people of one men's house"
+      gloss: "a village; the people of one winter house"
       concept: community
       source: {kind: coined}
     - form: "utkiq"
@@ -575,7 +559,7 @@ data:
     - form: "kalitiq"
       class: n
       field: "Kin and village"
-      gloss: "a speaker: the elder who speaks first and last at a men's house council"
+      gloss: "a speaker: the elder who speaks first and last at a council of the winter house"
       built: ["kali", "-tiq"]
       source: {kind: coined}
     - form: "ukanaq"
@@ -586,7 +570,7 @@ data:
     - form: "tiqlak"
       class: n
       field: "Kin and village"
-      gloss: "a youth of the men's house: a boy who sleeps there and hunts, but has no wife and no kayak of his own"
+      gloss: "a youth: a young man who hunts for his elders, but has no wife and no kayak of his own"
       source: {kind: coined}
     - form: "tikupilarit"
       class: n
@@ -5969,19 +5953,11 @@ data:
     - {name: Whale Point, tongue: translation}
     - {name: simi manik, tongue: tikupilarit, kind: place, built: [simi, manik]}
     - {name: Trading Shore, tongue: translation}
-    - {name: malutiq tamak, tongue: tikupilarit, built: [malutiq, tamak]}
-    - {name: Messenger Feast, tongue: translation}
-    - {name: kuplaq tamak, tongue: tikupilarit, built: [kuplaq, tamak]}
-    - {name: Bladder Feast, tongue: translation}
-    - {name: kamuq tamak, tongue: tikupilarit, built: [kamuq, tamak]}
-    - {name: Feast of the Dead, tongue: translation}
-    - {name: tayuqun, tongue: tikupilarit, built: [tayu, -qun]}
-    - {name: Asking, tongue: translation}
+    - {name: Sent-Share Feast, tongue: translation}
+    - {name: Recital of Shares, tongue: translation}
     - {name: Rules of the Catch, tongue: translation}
     - {name: akluqun, tongue: tikupilarit, built: [aklu, -qun]}
     - {name: Going Beneath, tongue: translation}
-    - {name: Keeper in the Moon, tongue: translation}
-    - {name: Raven, tongue: translation}
     - {name: Taking, tongue: translation}
     - {name: taluqivi, tongue: tikupilarit, kind: given, built: [taluq, ivi]}
     - {name: kilnaqivi, tongue: tikupilarit, kind: given, built: [kilnaq, ivi]}
@@ -6015,7 +5991,7 @@ sohl:
 # terran_analog: "The Eskimo-Aleut languages, with Central Alaskan Yup'ik as the guide: its long words built from a short root and many endings, its weighting toward words of two, three and four syllables, its nouns ending on -q and -k, its plural in -t, its leading sounds k, q, t, n, m, p and v, its g, r and l found only inside a word, and its vowels a, i and u with a rarer e. Its voiceless laterals and nasals and its fricative g and r are said as plain l, n, g and r, its long vowels are left out, its ergative cases and its verb endings are left out, and none of its words, nor any Iñupiaq or Inuit word, is taken."
 ---
 
-The Tikupilarit Language is the tongue of the [[affiliation-tikupilarit|Tikupilarit]], the Ice-Edge People of the far northwestern coast. Fluency measures the range of what a speaker can say in it, from a Cedar trader's few dozen words for ivory, oil and a fair count to the speech of an elder who can tell the Rules of the Catch, the stories of Raven and the history of every name in a village. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+The Tikupilarit Language is the tongue of the [[affiliation-tikupilarit|Tikupilarit]], the Ice-Edge People of the far northwestern coast. Fluency measures the range of what a speaker can say in it, from a Cedar trader's few dozen words for ivory, oil and a fair count to the speech of an elder who can tell the Rules of the Catch, the story of the sea's share and the history of every name in a village. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 ## Overview
 
@@ -6027,7 +6003,7 @@ Nobody writes it. The Ice-Edge People keep their Rules, their names and their hi
 
 ## How the Tikupilarit Language sounds
 
-The Tikupilarit Language is a tongue of long words with hard endings. A sentence sounds to a stranger like ice cracking: runs of _k_ and _q_ and _t_, with _a_, _i_ and _u_ between them and a word closing on a consonant at every pause. _Piluk_ is a seal, _kaniaq_ a men's house, and _tikupilarit_ the Ice-Edge People.
+The Tikupilarit Language is a tongue of long words with hard endings. A sentence sounds to a stranger like ice cracking: runs of _k_ and _q_ and _t_, with _a_, _i_ and _u_ between them and a word closing on a consonant at every pause. _Piluk_ is a seal, _kaniaq_ a winter house, and _tikupilarit_ the Ice-Edge People.
 
 **The vowels.** _a_ leads, then _i_ and _u_, with _e_ far behind. There is no _o_. Each has its plain value. Two vowels stand together only as _ia_ or _ua_, and each is then said on its own: _kaniaq_ is ka-NI-aq, _kalviaq_ is kal-VI-aq.
 
@@ -6071,9 +6047,9 @@ A verb does not change, and every verb ends on a vowel. _Kiva_ is to see, and _i
 
 ### Nouns and the Plural
 
-A noun takes _-t_ for more than one. A final _q_ or _k_ becomes _t_: _piluk_, a seal, _pilut_, seals; _kaniaq_, a men's house, _kaniat_, men's houses. A noun ending on _n_ adds _-it_: _talqun_, a mask, _talqunit_, masks. Any other noun adds _-t_: _napa_, a cliff, _napat_, cliffs. A number or a word of quantity leaves the noun as it is: _maqan piluk_, two seals.
+A noun takes _-t_ for more than one. A final _q_ or _k_ becomes _t_: _piluk_, a seal, _pilut_, seals; _kaniaq_, a winter house, _kaniat_, winter houses. A noun ending on _n_ adds _-it_: _simiqun_, an exchange, _simiqunit_, exchanges. Any other noun adds _-t_: _napa_, a cliff, _napat_, cliffs. A number or a word of quantity leaves the noun as it is: _maqan piluk_, two seals.
 
-The owner stands before what is owned, with nothing between them: _ikan pagik_ is my house, and _utkiq kaniaq_ the elder's men's house.
+The owner stands before what is owned, with nothing between them: _ikan pagik_ is my house, and _utkiq kaniaq_ the elder's winter house.
 
 ### Pronouns
 
@@ -6085,7 +6061,7 @@ A question asking for a yes or a no opens with _qa_: _qa aqi piluk kiva_ is "do 
 
 ### Building Words
 
-Five endings make most of the built words. _-tiq_ makes a person of an act or a thing: _kuvla_, to hunt, gives _kuvlatiq_, a hunter, and _talqun_, a mask, gives _talquntiq_, a mask maker. _-qun_ makes a noun of a verb: _tayu_, to ask, gives _tayuqun_, an asking. _-rit_ makes a people: _tikupila_, the ice edge, gives _tikupilarit_, the people of the ice edge. _-miq_ makes a place: _kavru_, a walrus, gives _kavrumiq_, Walrus Place. _-tiaq_ makes an ordinal of a number. Two nouns set side by side make a compound, the first saying which: _imlak_, a whale, and _kagaq_, a cape, give _imlak kagaq_, Whale Point.
+Five endings make most of the built words. _-tiq_ makes a person of an act or a thing: _kuvla_, to hunt, gives _kuvlatiq_, a hunter, and _nali_, to feed, gives _nalitiq_, a provider. _-qun_ makes a noun of a verb: _tayu_, to ask, gives _tayuqun_, an asking. _-rit_ makes a people: _tikupila_, the ice edge, gives _tikupilarit_, the people of the ice edge. _-miq_ makes a place: _kavru_, a walrus, gives _kavrumiq_, Walrus Place. _-tiaq_ makes an ordinal of a number. Two nouns set side by side make a compound, the first saying which: _imlak_, a whale, and _kagaq_, a cape, give _imlak kagaq_, Whale Point.
 
 ## Everyday speech
 
@@ -6093,17 +6069,17 @@ _Tavi_, "you have come", is the greeting at a door or a landing, and _pinaku_ th
 
 A catch is shared with one word, _kavi_, give: the woman who cuts a seal says it as she hands a share to the child who carries it, and the house that receives it answers _aqavi_. A share is never refused. A guest is told _amu_, eat, before anything else is said.
 
-_Ikan pagik_ is my house, and _utkiq kaniaq_ the elder's men's house. _Umaq_ is mother and _utak_ father, _kiliq_ a child.
+_Ikan pagik_ is my house, and _utkiq kaniaq_ the elder's winter house. _Umaq_ is mother and _utak_ father, _kiliq_ a child.
 
 Numbers count by hands and by persons: _inak_, _maqan_, _tavlu_, _siqan_, _tamaq_, one to five, _tamaq_ being a hand's count; _ipak inak_, across one, is six, and so on to _ipak siqan_, nine; _apqan_, both hands, is ten. Twenty is _talik nimak_, a whole person, fingers and toes. _Itqaq_ is a hundred and _apqan itqaq_ a thousand. A number takes _-tiaq_ to give its place: _inaktiaq_, first, _tavlutiaq_, third.
 
 ## Script and Literacy
 
-The Tikupilarit Language has no script. A hunter carves his own mark on his harpoon heads, so that a seal found dead with a head in it is known as his, and a woman sews her family's pattern into the border of a parka. A speaker keeps a village's count of names and gifts in memory, and a mask shows what a shaman saw. None of these marks writes a word.
+The Tikupilarit Language has no script. A hunter carves his own mark on his harpoon heads, so that a seal found dead with a head in it is known as his, and a woman sews her family's pattern into the border of a parka. A speaker keeps a village's count of names and gifts in memory, and the cutting women keep its shares. None of these marks writes a word.
 
 ## Naming Traditions
 
-A child is named for the most recent of the village's dead, or for one of its own family's, and is treated as that person come back: called by the kin words the dead person was called by, given their tools, and fed first by their widow. A name is two words set together, a thing of the world and an act: _Taluqivi_, Lake Giving Drink, _Kavrukuvla_, Walrus Hunting. Every name has been carried before, and a family knows the line of everyone who carried it. A person away from home adds the village: _Kavrukuvla of Kavrumiq_.
+A child is named by the one who fed its mother through the winter she carried it: usually her own household, but often a provider, a grandmother or a whole house that sent her shares when her own were thin. The namer chooses the name and never gives one a living person of the village already carries, and the child is a name-child (_kilutiq_) of the feeding house. A name is two words set together, a thing of the world and an act: _Taluqivi_, Lake Giving Drink, _Kavrukuvla_, Walrus Hunting. A speaker knows who named everyone in the village. A person away from home adds the village: _Kavrukuvla of Kavrumiq_.
 
 ### Name Lists
 
@@ -6115,7 +6091,7 @@ A child is named for the most recent of the village's dead, or for one of its ow
 
 ## Tikupilarit Lexicon {#lexicon}
 
-A seal is _piluk_, a walrus _kavru_ and a whale _imlak_. A kayak is _ulvak_, a skin boat _kalviaq_, a harpoon _naqlik_, and the toggling head that holds in the wound _pikluq_. A men's house is _kaniaq_, a mask _talqun_, and a namesake _kilutiq_. This page is the word-hoard of the Tikupilarit: its words, the endings that build new ones, and the register of every name the setting gives the Ice-Edge People, their villages and their offices.
+A seal is _piluk_, a walrus _kavru_ and a whale _imlak_. A kayak is _ulvak_, a skin boat _kalviaq_, a harpoon _naqlik_, and the toggling head that holds in the wound _pikluq_. A winter house is _kaniaq_, a soul _tinaq_, and a name-child _kilutiq_. This page is the word-hoard of the Tikupilarit: its words, the endings that build new ones, and the register of every name the setting gives the Ice-Edge People, their villages and their offices.
 
 The Tikupilarit Language is unwritten, and the spellings on this page are the setting's one roman transcription of it. The tongue has no capital letters, so a word or a name stands here in lowercase; the prose of these pages capitalizes a name as it does any other.
 
@@ -6200,12 +6176,12 @@ WHERE language = 'thalorna-note-skill-tikupilaritlng' AND field = 'Seal, walrus 
 ORDER BY position
 ```
 
-### The men's house and the masks
+### The winter house and the shares
 
 ```sql
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss", built_text AS "Built from"
 FROM words
-WHERE language = 'thalorna-note-skill-tikupilaritlng' AND field = 'The men''s house and the masks'
+WHERE language = 'thalorna-note-skill-tikupilaritlng' AND field = 'The winter house and the shares'
 ORDER BY position
 ```
 
@@ -6238,7 +6214,7 @@ ORDER BY position
 
 ## Making names {#making-names}
 
-**A person** carries two words set together, a thing of the world and an act, and the name has always been carried before: _taluqivi_ is _taluq_, a lake, and _ivi_, to give a drink. **A place** names what is there: _-miq_ makes a place of a thing, so Kavrumiq is _kavru_, a walrus, and _-miq_, Walrus Place, and two words side by side name a cape or a stretch of country, as _imlak kagaq_, Whale Point, and _tiku manik_, the Ice Coast. **A people** takes _-rit_: _mapirit_ are the East People.
+**A person** carries two words set together, a thing of the world and an act, chosen by the one who fed the person's mother: _taluqivi_ is _taluq_, a lake, and _ivi_, to give a drink. **A place** names what is there: _-miq_ makes a place of a thing, so Kavrumiq is _kavru_, a walrus, and _-miq_, Walrus Place, and two words side by side name a cape or a stretch of country, as _imlak kagaq_, Whale Point, and _tiku manik_, the Ice Coast. **A people** takes _-rit_: _mapirit_ are the East People.
 
 **The people** are _tikupilarit_, the people of the ice edge, and the name these pages give them is the Ice-Edge People. They call the kin who have gone east _mapirit_, the East People, and the older people of the eastern tundra _kipirit_, Those Who Give Way. The south has no name for them.
 

@@ -52,7 +52,7 @@ Each nation is a confederacy of many towns or bands that share a family of langu
 
 The Shell-Bead People, the Shuqash in their own tongue, live on the western coast south of the Cedar People, on the islands offshore and in the oak valleys behind it. They hold some sixty independent towns under hereditary chiefs, rich in fish and acorns, with plank canoes that cross to the islands and a currency of drilled shell beads, the only true money in the north. Mountains and desert shelter them, so they see no need for the compact, and the Cedar People and the Turquoise People both trade with them and court them.
 
-The Ice-Edge People, the Tikupilarit in their own tongue, live on the far northwestern coast beyond the Cedar People's fjords, where the sea freezes every winter. They are some two hundred villages of sea hunters, each ruled by the talk of its men's house, who take seal, walrus and whale from kayaks and skin boats with toggling harpoons. They are remote, self-sufficient and uninterested in the quarrels of the south, and they barely know the compact's name.
+The Ice-Edge People, the Tikupilarit in their own tongue, live on the far northwestern coast beyond the Cedar People's fjords, where the sea freezes every winter. They are some two hundred villages of sea hunters, each ruled by the talk of its winter house, who take seal, walrus and whale from kayaks and skin boats with toggling harpoons. They are remote, self-sufficient and uninterested in the quarrels of the south, and they barely know the compact's name.
 
 ## The Desert and the South
 

@@ -44,7 +44,7 @@ Nagaqkali is a 36-year-old woman who stands 5'0" tall with a heavy build. She ha
 
 Nagaqkali, Spring Speaks, is a widow (_ukanaq_) of [[place-imlakkagaq|Whale Point]], fed by right from the first shares of every catch in the village, as every widow of the [[affiliation-tikupilarit|Ice-Edge People]] is. Four springs ago she went east along the northern ice with her husband's crew when the leading boat-holder, [[being-tikumalu|Tikumalu]], sent two boats after the whales. They wintered among the East People, the coast's kin who followed the whales and stayed, and her husband drowned in a lead the next spring. She came home the summer after with her two children, in the other boat.
 
-The boat-holders of Whale Point count it a blessing that so many crews stay east, proof that the whales chose them. Nagaqkali has seen the East People's points, and she says that the whales chose nothing: the East People are hungry, quarrelsome and short of women, and the older people of the eastern tundra, Those Who Give Way, keep well away from them. She has said it at the Feast of the Dead, which a widow may, and the first men's house has not forgiven her.
+The boat-holders of Whale Point count it a blessing that so many crews stay east, proof that the whales chose them. Nagaqkali has seen the East People's points, and she says that the whales chose nothing: the East People are hungry, quarrelsome and short of women, and the older people of the eastern tundra, Those Who Give Way, keep well away from them. She has said it at the Recital of Shares, where a widow may speak when her husband's shares are recited, and the first winter house has not forgiven her.
 
 She is thirty-six, sharp-tongued and unafraid of the boat-holders. A party that wants to know what the east is really like should ask her before it ships with anyone. She knows the eastern points, the leads and the camps, and she can be persuaded to go back only for a reason she believes.
 
@@ -64,11 +64,11 @@ She wants Whale Point's boats kept home in spring, so that no other wife buries 
 
 ### Strengths
 
-She knows the eastern points, the leads and the camps, and she may speak at the Feast of the Dead.
+She knows the eastern points, the leads and the camps, and she may speak at the Recital of Shares when her husband's shares are recited.
 
 ### Weaknesses
 
-The first men's house has not forgiven her, and a widow's share is the only support she has.
+The first winter house has not forgiven her, and a widow's share is the only support she has.
 
 ## Social
 
@@ -76,7 +76,7 @@ The first men's house has not forgiven her, and a widow's share is the only supp
 
 Her two children.
 
-[[being-kilnaqaklu|Kilnaqaklu]] and the silent second men's house, the only one at Whale Point that has not shunned her.
+[[being-kilnaqaklu|Kilnaqaklu]] and the silent second winter house, the only one at Whale Point that has not shunned her.
 
 ### Patrons
 
@@ -86,7 +86,7 @@ The village, which feeds her from the first shares of every catch.
 
 [[being-tikumalu|Tikumalu]], who sends crews east.
 
-[[being-nalvaqkuvla|Nalvaqkuvla]], who means to take a point in the east whoever hunts from it, while she says the whales chose nothing. Her husband drowned in the east on a voyage Tikumalu sent, and Tikumalu's men's house has not forgiven her for speaking against his voyages at the Feast of the Dead.
+[[being-nalvaqkuvla|Nalvaqkuvla]], who means to take a point in the east whoever hunts from it, while she says the whales chose nothing. Her husband drowned in the east on a voyage Tikumalu sent, and Tikumalu's winter house has not forgiven her for speaking against his voyages at the Recital of Shares.
 
 ### Affiliations
 

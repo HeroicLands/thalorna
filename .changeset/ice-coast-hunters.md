@@ -4,7 +4,7 @@
 
 **Peoples and cultures**
 
-- The sea hunters of the far northwestern coast are the Ice-Edge People, the Tikupilarit in their own tongue, whose kayaks, toggling harpoons, men's houses and winter masks keep a bargain with the animals they hunt.
+- The sea hunters of the far northwestern coast are the Ice-Edge People, the Tikupilarit in their own tongue, whose kayaks, toggling harpoons and winter houses keep a bargain with the animals they hunt.
 
 **Places**
 

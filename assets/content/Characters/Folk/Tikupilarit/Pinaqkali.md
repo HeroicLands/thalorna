@@ -45,7 +45,7 @@ Pinaqkali is a 10-year-old boy who stands 4'2" tall with a light build. He has t
 
 **Age 10. The elder child of the strangers at the Loon Lake. Has picked up words of the lake's tongue from the camp children, and wants to play with them.**
 
-Pinaqkali, Wind Speaking, is the elder child of [[being-aqtukuvla|Aqtukuvla]] and [[being-nalikivi|Nalikivi]], the family of the [[affiliation-tikupilarit|Ice-Edge People]] who came south through the trees last winter and reached the [[place-apowosipa|Apowosipa]], the Loon Lake, starving. He carries his father's father's name, as a child of his people carries the name of one of the family's dead, and his parents call him by the kin word they used for the old man.
+Pinaqkali, Wind Speaking, is the elder child of [[being-aqtukuvla|Aqtukuvla]] and [[being-nalikivi|Nalikivi]], the family of the [[affiliation-tikupilarit|Ice-Edge People]] who came south through the trees last winter and reached the [[place-apowosipa|Apowosipa]], the Loon Lake, starving. He carries the name his father's father gave him, as a child of his people carries the name given by whoever fed its mother through the winter she carried it, and the old man, dead now, fed her that winter.
 
 The family's lodge stands at the edge of the camp of the [[affiliation-apowak|Apowak]], the Loon band of the [[lore-kawiskakclt|Spruce People]], and his mother keeps both children beside it. Pinaqkali slips away. The children of the camp stand at a distance to look at the lodge, and he has gone out to stand with them, and in a winter and a spring he has learned their words for food, for come here and go away, for the lake and the ice, and for the thing their parents are afraid of.
 
@@ -100,7 +100,7 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-tikupilarit|Ice-Edge People]]**: Pinaqkali is a boy of his people (_tiqlak_), who would sleep in the men's house if the family had one.
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Pinaqkali is a boy of his people (_tiqlak_), who would sit on the hunters' bench of a winter house if the family had one.
 
 ## Plot Hooks
 

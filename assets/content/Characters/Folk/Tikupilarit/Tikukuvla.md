@@ -3,13 +3,13 @@ shortcode: tikukuvla
 name: {full: Tikukuvla}
 type: being
 subType: npc
-description: A young hunter of Walrus Place who wants Whale Point made to answer for the bladders it no longer sends, and would bring back the bone armor to do it.
+description: A young hunter of Walrus Place who wants Whale Point made to answer for the shares it no longer sends, and would bring back the bone armor to do it.
 tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [warrior, skirmisher]
-  occupation: Youth of the men's house
+  occupation: Youth of the winter house
   lore: []
   culture: tikupilaritclt
   homes: [kavrumiq]
@@ -42,9 +42,9 @@ Tikukuvla is a 22-year-old man who stands 5'4" tall with a heavy build. He has t
 
 # Dossier {#dossier}
 
-Tikukuvla, Ice Hunting, is a youth (_tiqlak_) of the men's house of [[place-kavrumiq|Walrus Place]], unmarried, with no kayak of his own, who hunts for his parents and his elders and is the best shot with a bow among the young men of the [[affiliation-tikupilarit|Ice-Edge People]]'s largest village. He is twenty-two and restless.
+Tikukuvla, Ice Hunting, is a youth (_tiqlak_) of the winter house of [[place-kavrumiq|Walrus Place]], unmarried, with no kayak of his own, who hunts for his parents and his elders and is the best shot with a bow among the young men of the [[affiliation-tikupilarit|Ice-Edge People]]'s largest village. He is twenty-two and restless.
 
-Since the speaker of his men's house, [[being-kavrukali|Kavrukali]], said at the Bladder Feast that the Taking was a gift taken and not answered, [[place-imlakkagaq|Whale Point]] has not sent its bladders to Kavrumiq's ice hole. Tikukuvla takes that as an insult to his village, and says so on the benches. He has been asking the old men which families still keep a set of the bone and ivory armor of the war years, and how it was laced. Wars between whole peoples have not happened in living memory; the coast's telling of how they ended hangs from the roof above the speaker's place, and Tikukuvla looks at it more than the old men like.
+Since the speaker of his winter house, [[being-kavrukali|Kavrukali]], said at the Recital of Shares that the Taking was a gift taken and not answered, [[place-imlakkagaq|Whale Point]] has sent no share of its whales to Kavrumiq, and the widows' sleds of Walrus Place have come back empty from every whale since. Tikukuvla takes that as an insult to his village, and says so on the benches. He has been asking the old men which families still keep a set of the bone and ivory armor of the war years, and how it was laced. Wars between whole peoples have not happened in living memory; the coast's telling of how they ended hangs from the roof above the speaker's place, and Tikukuvla looks at it more than the old men like.
 
 A party that wants a guide on the tundra, or a bow in a fight, finds him eager and good. A party that brings word from Whale Point is questioned hard, and a party that insults Walrus Place in his hearing has a feud on its hands.
 
@@ -60,7 +60,7 @@ Restless, eager and quick to take offense for his village.
 
 ### Motivation
 
-He wants Whale Point brought to Walrus Place's ice hole with its bladders, whatever it takes to bring it.
+He wants Whale Point's sleds back on the road to Walrus Place with their shares, whatever it takes to bring them.
 
 ### Strengths
 
@@ -74,7 +74,7 @@ He takes the Whale Point quarrel as a personal insult and asks after armor no on
 
 ### Companions
 
-The young men of the men's house.
+The young men of the winter house.
 
 His friend [[being-nalaqmalu|Nalaqmalu]], who calls the quarrel foolish.
 
@@ -88,7 +88,7 @@ Whale Point, and anyone who insults Walrus Place in his hearing, [[being-nalvaqk
 
 ### Affiliations
 
-- **[[affiliation-tikupilarit|Ice-Edge People]]**: Tikukuvla is a youth of the men's house of Walrus Place.
+- **[[affiliation-tikupilarit|Ice-Edge People]]**: Tikukuvla is a youth of the winter house of Walrus Place.
 
 ## Plot Hooks
 

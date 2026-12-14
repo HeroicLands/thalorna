@@ -23,7 +23,7 @@ Simi Manik, Trading Shore, is the last village on the [[place-tikumanikrgn|Ice C
 
 ## The Midsummer Trade
 
-Every midsummer the [[affiliation-kelwanuk|Cedar People]] come north in a few large canoes and land on the beach under the headland. They bring bent cedar boxes, eulachon grease in boxes, cedar-bark mats and now and then a sheet of hammered copper, and they take walrus ivory, fox and wolverine furs, gut parkas, seal oil and carved bone. The trade lasts three days. Neither side sleeps in the other's camp, and the bargaining is done with signs and a few dozen words each has learned of the other's tongue. Much of what the Cedar People bring goes north up the coast at the Messenger Feasts, and a cedar box is a gift any provider is glad of.
+Every midsummer the [[affiliation-kelwanuk|Cedar People]] come north in a few large canoes and land on the beach under the headland. They bring bent cedar boxes, eulachon grease in boxes, cedar-bark mats and now and then a sheet of hammered copper, and they take walrus ivory, fox and wolverine furs, gut parkas, seal oil and carved bone. The trade lasts three days. Neither side sleeps in the other's camp, and the bargaining is done with signs and a few dozen words each has learned of the other's tongue. Much of what the Cedar People bring goes north up the coast at the Sent-Share Feasts, and a cedar box is a gift any provider is glad of.
 
 ## The Watch
 

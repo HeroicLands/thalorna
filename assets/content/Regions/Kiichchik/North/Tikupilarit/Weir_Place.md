@@ -27,7 +27,7 @@ The village follows the river. In spring the seals come up from the sea after th
 
 ## The Woman of the Shares
 
-[[being-taluqivi|Taluqivi]], Lake Giving Drink, the oldest woman of the village, has given the drink of water to every seal brought into Taqvamiq for fifty years, and taught every girl of the village to cut and to sew. She is remembered for the hungry winter, eighteen years ago, when the fish failed and she took charge of every cache in the village and divided them so that every house had the same. The coast names her when it says what a woman should be, and the Feast of the Dead at Taqvamiq is the best attended on the river, because the families who were fed that winter come back to honor her dead.
+[[being-taluqivi|Taluqivi]], Lake Giving Drink, the oldest woman of the village, has cut seals at Taqvamiq for fifty years and recited its shares at midwinter for most of them, and taught every girl of the village to cut, to name the shares and to sew. She is remembered for the hungry winter, eighteen years ago, when the fish failed and she took charge of every cache in the village and divided them so that every house had the same. The coast names her when it says what a woman should be, and Taqvamiq's Recital of Shares is the longest on the river, because the shares of that winter are still recited in it, and the families who were fed then come back from all along the river to hear their houses named.
 
 ## Trade
 
@@ -35,7 +35,7 @@ In spring, when the river opens, the forest hunters come down from the spruce co
 
 ## The Failing or the Quarrel {#present}
 
-The three weirs feed the village and the river can fail: it did eighteen years ago, and every house ate alike only because [[being-taluqivi|Taluqivi]] divided the caches. She is the oldest woman of Taqvamiq now, and the village's custom of the shared drink and the Feast of the Dead still rests on her. The forest hunters who camp across the channel every spring do not enter the village, and nobody of Taqvamiq goes up the river past the first spruce.
+The three weirs feed the village and the river can fail: it did eighteen years ago, and every house ate alike only because [[being-taluqivi|Taluqivi]] divided the caches. She is the oldest woman of Taqvamiq now, and the village's midwinter recital still rests on her memory; no other woman of the village can recite the hungry winter whole. The forest hunters who camp across the channel every spring do not enter the village, and nobody of Taqvamiq goes up the river past the first spruce.
 
 ## See Also {#see-also}
 
