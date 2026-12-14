@@ -14,7 +14,7 @@ data:
 
 ## Overview {#overview}
 
-**The Hermits' Hollow** is the hostel-keepers' name for a deep, shaded valley on the western side of [[place-forestnoroad|the Forest of No Road]], where a stream comes down out of the trees below the Grazian foothills. It is the place in the forest that renunciants go into. A renunciant who means to disappear for years takes the pilgrim road up [[place-bharavarivr|the Bharava]] to [[place-bhrvdvstna|the free hostel]] at the foot of the stream, turns off the road, and walks up into the shade, and the hostel-keepers do not ask him where he is bound.
+[The Hermits' Hollow]{.name ref=place-hermitshollw} is the hostel-keepers' name for a deep, shaded valley on the western side of [[place-forestnoroad|the Forest of No Road]], where a stream comes down out of the trees below the Grazian foothills. It is the place in the forest that renunciants go into. A renunciant who means to disappear for years takes the pilgrim road up [[place-bharavarivr|the Bharava]] to [[place-bhrvdvstna|the free hostel]] at the foot of the stream, turns off the road, and walks up into the shade, and the hostel-keepers do not ask him where he is bound.
 
 Most of them do not come back. The ones who do come back after five years, or ten, or twenty, thin and quiet, and they are received at the hostels with reverence and not questioned, as the observance requires.
 
@@ -51,7 +51,7 @@ The hostel feeds them, because the endowment of [[affiliation-suvrgrjnpd|Suvarge
 
 # The Truth of the Hermits' Hollow {#truth .secret}
 
-**The enclave.** The head of the hollow is **Helsaisto**, "the place of shade", an enclave of about ninety [[lore-flksenali|Senali]], the [[affiliation-nclvhlsst|Enclave of Helsaisto]]. Its hearths stand under the great trees above the flat stone, a short walk from where a renunciant sits. No renunciant has seen them, and until this spring no hearth had spoken to one.
+**The enclave.** The head of the hollow is [Helsaisto]{.name ref=affiliation-nclvhlsst lang="sina"}, "the place of shade", an enclave of about ninety [[lore-flksenali|Senali]], the [[affiliation-nclvhlsst|Enclave of Helsaisto]]. Its hearths stand under the great trees above the flat stone, a short walk from where a renunciant sits. No renunciant has seen them, and until this spring no hearth had spoken to one.
 
 **The renunciants.** The enclave lets a renunciant who comes up the stream sit at the stone for as long as he sits there and asks for nothing. The fruit on the stone is left by the hearths, and the paths turn him back if he walks on toward them. A renunciant who has sat long enough to be no trouble to anyone is left alone; one who goes looking is led round in the shade until he finds himself back at the hostel. The hearths count this a keeping of guest-right, and they keep it without ever speaking to the man.
 

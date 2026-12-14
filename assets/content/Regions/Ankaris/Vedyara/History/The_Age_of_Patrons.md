@@ -8,7 +8,7 @@ tags: [history, vedyara]
 data: {packFolder: vedyara, culture: vedyariclt}
 ---
 
-A Vedyari polity of the present rarely fears a neighbor's army. It fears its patron's displeasure, its own succession and the factor of [[affiliation-mrchntclctvvdyr|the Merchant Collective of Vedyara]] at the gate, and **the Age of Patrons** is the two centuries in which that became true. It is the age a traveler walks into.
+A Vedyari polity of the present rarely fears a neighbor's army. It fears its patron's displeasure, its own succession and the factor of [[affiliation-mrchntclctvvdyr|the Merchant Collective of Vedyara]] at the gate, and [the Age of Patrons]{.name ref=lore-agepatrons} is the two centuries in which that became true. It is the age a traveler walks into.
 
 ## What Happened
 

@@ -134,7 +134,7 @@ The expeditions that come back from Iseron say that an old ice dragon holds its 
 
 Most humans have never seen a dragon, and in the west most do not believe in them. The Helionite academies teach that there never were any; the [[lore-aelendnppl|Áelendan People]] hold that the Republic's mounts were great drakes that men called dragons; the Empire says nothing. Where dragons live, the people round them know them as neighbors of a dangerous kind: a power to be paid, avoided or petitioned through its seneschal, and a household to trade with.
 
-**The Thordimalon** has a reason to fear dragons that has nothing to do with the debt. Every dragon's ground is country where the Order's mages cannot work and its writ cannot be enforced, and every dragon treats every mage as a threat to its death. The Order hopes the dragons forget, and spends money on learning where they are.
+The [Thordimalon]{.name ref=affiliation-ordoarcanis lang="vyl"} has a reason to fear dragons that has nothing to do with the debt. Every dragon's ground is country where the Order's mages cannot work and its writ cannot be enforced, and every dragon treats every mage as a threat to its death. The Order hopes the dragons forget, and spends money on learning where they are.
 
 **The Senali groves** are the other places where magic goes silent and the dead do not rise. A dragon and a grove are natural allies, or rivals for the same people fleeing the Order.
 

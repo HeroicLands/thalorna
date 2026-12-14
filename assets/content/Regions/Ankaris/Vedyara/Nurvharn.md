@@ -17,7 +17,7 @@ data:
   notes: "The Hvarn winter house under the Eastern Reach—one long settlement where the whole people gathers for the closed months and the council sits."
 ---
 
-**Nurvharn** lies in a sheltered head-valley below the cols of [[place-estrnreach|the Eastern Reach]], and it is where [[affiliation-hvarnguides|the Hvarn]] spend the winter. Two hundred and ninety people live there year-round. Through the closed months there are three times that many, because the hearths come down off the high pastures and the whole people is in one valley until the thaw.
+[Nurvharn]{.name ref=place-nurvhrn lang="hvar"} lies in a sheltered head-valley below the cols of [[place-estrnreach|the Eastern Reach]], and it is where [[affiliation-hvarnguides|the Hvarn]] spend the winter. Two hundred and ninety people live there year-round. Through the closed months there are three times that many, because the hearths come down off the high pastures and the whole people is in one valley until the thaw.
 
 The village is built differently from the [[affiliation-osketguides|Osket]] villages in the west. It is not stacked houses on a slope but one long house under a single turf roof, added to at either end as hearths have grown, and the households open into one another along its length. Inside it is warm, dark, crowded and startlingly clean.
 

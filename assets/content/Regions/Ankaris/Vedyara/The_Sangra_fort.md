@@ -14,7 +14,7 @@ data:
   government: janpdsvdyr
 ---
 
-**The Sangra-fort** stands on the Vedyari col of [[place-shankhadvr|Shankhadvar]], under the black face of [[place-kalashkhr|Kalashikhar]]. It is a squat stone work with a cistern, a granary, a signal-tower and quarters for sixty men, and it is the only standing garrison the [[affiliation-janpdsvdyr|Janpodas of Vedyara]] maintain anywhere in the [[place-vedyarargn|Vedyara Region]].
+[The Sangra-fort]{.name ref=place-sangrafort} stands on the Vedyari col of [[place-shankhadvr|Shankhadvar]], under the black face of [[place-kalashkhr|Kalashikhar]]. It is a squat stone work with a cistern, a granary, a signal-tower and quarters for sixty men, and it is the only standing garrison the [[affiliation-janpdsvdyr|Janpodas of Vedyara]] maintain anywhere in the [[place-vedyarargn|Vedyara Region]].
 
 ## Why It Is There
 

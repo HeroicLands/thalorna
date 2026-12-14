@@ -34,7 +34,7 @@ data:
         - why Vishanpal did not ride; the standing camp's record enters that he did not, and not why
 ---
 
-"He filled the well," the plateau says of a man who broke his word, and the saying comes from this century. **The Second Breaking and the Empty Circuit** recounts the hundred years in which [[affiliation-gomarga|Gomarga]] was a kingdom of wells with no herds at them.
+"He filled the well," the plateau says of a man who broke his word, and the saying comes from this century. [The Second Breaking and the Empty Circuit]{.name ref=lore-emptycrct} recounts the hundred years in which [[affiliation-gomarga|Gomarga]] was a kingdom of wells with no herds at them.
 
 ## The Second Half
 

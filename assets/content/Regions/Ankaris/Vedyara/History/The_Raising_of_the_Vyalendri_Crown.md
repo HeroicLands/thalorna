@@ -33,7 +33,7 @@ data:
         - the names of the nine kings between the first and the last, which nobody outside the cloth-court remembers
 ---
 
-A Vyalendri Loom-Master tells an apprentice that the pattern-book rule is older than the [Loom-Council]{.name data-type="affiliation/governmental"}. It is older than the kings too, and the city's own account of **the Raising of the Vyalendri Crown** says so: the weavers were drawing patterns for one hall only before any landholder thought of crowning himself among them.
+A Vyalendri Loom-Master tells an apprentice that the pattern-book rule is older than the [Loom-Council]{.name data-type="affiliation/governmental"}. It is older than the kings too, and the city's own account of [the Raising of the Vyalendri Crown]{.name ref=lore-vylndrcrwn} says so: the weavers were drawing patterns for one hall only before any landholder thought of crowning himself among them.
 
 ## The First King
 

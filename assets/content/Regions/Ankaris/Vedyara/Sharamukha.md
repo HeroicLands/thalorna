@@ -8,7 +8,7 @@ tags: [mountain, sacred, frontier]
 data: {lore: [], parents: [suvargerijnpd], population: {actual: null}, packFolder: vedyara}
 ---
 
-**Sharamukha**, the mouth of arrows, is where the gold road comes down out of the hills below [[place-suvargerijnpd|Suvargeri]] through a gorge barely wide enough for two carts, and opens onto the valley floor. About 335 AF the mountain kingdom of [Daunapur]{.name data-type="affiliation/polity"} came up this road toward the gold, and [[affiliation-bharyastan|Bharyastan]]'s horse and the [[affiliation-dnrktjnpd|Danurkot Janpoda]]'s recalled graduates stopped it at the mouth ([[lore-hghlndwar|the Highland War]]).
+[Sharamukha]{.name ref=place-sharamukha lang="vedy"}, the mouth of arrows, is where the gold road comes down out of the hills below [[place-suvargerijnpd|Suvargeri]] through a gorge barely wide enough for two carts, and opens onto the valley floor. About 335 AF the mountain kingdom of [Daunapur]{.name data-type="affiliation/polity"} came up this road toward the gold, and [[affiliation-bharyastan|Bharyastan]]'s horse and the [[affiliation-dnrktjnpd|Danurkot Janpoda]]'s recalled graduates stopped it at the mouth ([[lore-hghlndwar|the Highland War]]).
 
 ## What Is There
 

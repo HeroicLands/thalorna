@@ -40,7 +40,7 @@ data:
         - which of the two kings died on the field; every chronicle of the period records the battle and none agrees on that
 ---
 
-Every chronicle of [[lore-hundredcrwn|the Hundred Crowns]] records **the Field of Elephants**, and none of them records a winner. That is the point a Vedyari teacher makes first: both armies came off the field broken, and the age's Shroshtins took the lesson the kings could not.
+Every chronicle of [[lore-hundredcrwn|the Hundred Crowns]] records [the Field of Elephants]{.name ref=lore-fieldelephnt}, and none of them records a winner. That is the point a Vedyari teacher makes first: both armies came off the field broken, and the age's Shroshtins took the lesson the kings could not.
 
 ## The War
 

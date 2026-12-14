@@ -40,7 +40,7 @@ data:
         - whether any heir of Marupal survived; the Bhumipal title rests on there being none
 ---
 
-"The name is the ruling clan's before it is the kingdom's," a [[affiliation-bhumipal|Bhumipal]] court officer says, and **the Raising of Bhumipal** is how that came to be. The march kingdom of [[place-vedyarargn|Vedyara]] is named for the family that took it, and its court sits at the wrong end of its own road because that family lived there.
+"The name is the ruling clan's before it is the kingdom's," a [[affiliation-bhumipal|Bhumipal]] court officer says, and [the Raising of Bhumipal]{.name ref=lore-bhmplraise} is how that came to be. The march kingdom of [[place-vedyarargn|Vedyara]] is named for the family that took it, and its court sits at the wrong end of its own road because that family lived there.
 
 ## The Clan on the Spit
 

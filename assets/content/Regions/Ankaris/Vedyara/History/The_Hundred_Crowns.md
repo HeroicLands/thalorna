@@ -8,7 +8,7 @@ tags: [history, vedyara]
 data: {packFolder: vedyara, culture: vedyariclt}
 ---
 
-"One of the hundred small kingdoms of [[place-vedyarargn|Vedyara]]" is still how a Vedyari describes a court of forty people and a fort above each valley, and the phrase comes from this age. In **the Hundred Crowns** the kingdoms really were that many, and they were at war with each other for most of a century and a half: for water on the rivers, for ore in the hills, for fields wherever a field could be taken. Kingdoms absorbed janpodas and released them again, and mountain dynasties rose and fell fast enough that their names changed every few reigns.
+"One of the hundred small kingdoms of [[place-vedyarargn|Vedyara]]" is still how a Vedyari describes a court of forty people and a fort above each valley, and the phrase comes from this age. In [the Hundred Crowns]{.name ref=lore-hundredcrwn} the kingdoms really were that many, and they were at war with each other for most of a century and a half: for water on the rivers, for ore in the hills, for fields wherever a field could be taken. Kingdoms absorbed janpodas and released them again, and mountain dynasties rose and fell fast enough that their names changed every few reigns.
 
 ## What Happened
 

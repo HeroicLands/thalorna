@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-**Tamraban** (910) is the smelting village, a mile below the panning ground on the same stream. It takes its name from the copper that was worked here before the iron was, and the copper is long finished.
+[Tamraban]{.name ref=place-tamraban lang="vedy"} (910) is the smelting village, a mile below the panning ground on the same stream. It takes its name from the copper that was worked here before the iron was, and the copper is long finished.
 
 The iron comes from a poor seam on the back slope and would not be worth carrying anywhere else. The charcoal and the knowledge make the work, and the bloom sells as far as the eastern coast. The village burns its own charcoal in the slope forest under a cutting-rotation the sabhra sets.
 

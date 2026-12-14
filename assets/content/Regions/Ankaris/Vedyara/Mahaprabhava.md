@@ -14,7 +14,7 @@ data:
   government: vrnkpnthn
 ---
 
-**Mahaprabhava** is where [[place-mahanodi|the Mahanodi]] leaves the ice, in a broad cirque at the head of the central valleys where [[place-sthrnwall|the Southern Wall]] stands back a little from the plain. The road to it is a road and not a track. A fit person walks up from the last town in six days, and this is accordingly the source-pilgrimage the ordinary devout make. Above the last fields it passes [[place-puranastan|Puranastan]], the terraced hill the upper river calls the old seat of its first kings.
+[Mahaprabhava]{.name ref=place-mahaprbhva lang="vedy"} is where [[place-mahanodi|the Mahanodi]] leaves the ice, in a broad cirque at the head of the central valleys where [[place-sthrnwall|the Southern Wall]] stands back a little from the plain. The road to it is a road and not a track. A fit person walks up from the last town in six days, and this is accordingly the source-pilgrimage the ordinary devout make. Above the last fields it passes [[place-puranastan|Puranastan]], the terraced hill the upper river calls the old seat of its first kings.
 
 In a good year a quarter of a million people come up. The valley below the cirque holds a seasonal town of tents, kitchens, water-sellers, barbers, clerks, thieves and physicians that exists for eleven weeks and is gone by the twelfth, and the janpodas whose land it stands on have a standing arrangement about the rubbish which is the longest-running piece of inter-janapada administration anybody can name.
 

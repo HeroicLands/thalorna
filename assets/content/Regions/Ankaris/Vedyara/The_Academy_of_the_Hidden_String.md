@@ -10,7 +10,7 @@ data: {lore: [], parents: [danurkotjnpd], population: {actual: null}, packFolder
 
 A recruiting officer for one of the patron kingdoms, briefing the junior who will carry his offer to [[affiliation-dnrktjnpd|Danurkot]], puts it this way: "Write the contract as though the master were reading over your shoulder, because he will. He alone decides what is dishonorable, and nobody can overrule him, not the sabhra and not the other three masters."
 
-The **Academy of the Hidden String** teaches ambush and concealment archery. Its graduates serve as scouts and on the operations a kingdom does not name in its dispatches, and it is the hardest of the four halls to get into and the hardest to recruit out of.
+The [Academy of the Hidden String]{.name ref=place-hiddenstring} teaches ambush and concealment archery. Its graduates serve as scouts and on the operations a kingdom does not name in its dispatches, and it is the hardest of the four halls to get into and the hardest to recruit out of.
 
 Its hall is against the west wall of [[place-bowfort|the Bow-Fort]], it has no shooting ground anyone can point to, and its students train in the broken country upstream for weeks at a time.
 

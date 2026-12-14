@@ -35,7 +35,7 @@ data:
       where: {locus: [place-rajepur]}
 ---
 
-Every Vedyari student of political philosophy learns **the Age of Kingdoms** by the forty days that ended it, and that is a pity, because the two and a half centuries before them are the age the classical tongue was written in. The name is the scholars' own, from the [[skill-vedyarlng|Vedyari grammars]]: it is the first age of [[lore-mdstncnt|the Madustan count]], 1 AK to 239 AK, which is 480 to 242 BF.
+Every Vedyari student of political philosophy learns [the Age of Kingdoms]{.name ref=lore-agekingdoms} by the forty days that ended it, and that is a pity, because the two and a half centuries before them are the age the classical tongue was written in. The name is the scholars' own, from the [[skill-vedyarlng|Vedyari grammars]]: it is the first age of [[lore-mdstncnt|the Madustan count]], 1 AK to 239 AK, which is 480 to 242 BF.
 
 ## What Happened
 

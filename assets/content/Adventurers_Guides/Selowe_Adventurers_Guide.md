@@ -20,7 +20,7 @@ The [[lore-seloweclt|Selowe]] are the people of the sea-roads, about 9,000 of th
 
 The house the canoe is drawn up in is a canoe-house (kelumon), and it belongs to a line (uteli). Each line holds its own land, its own stretch of reef and lagoon, and its canoes, and its line-mother decides who plants, who fishes and who sails. When you land, the line whose canoe carried you is your host. You eat at its canoe-house, sleep where its line-mother tells you, and go out on its canoe if it asks.
 
-A stranger on a Selowe island has no line, and a person with no line has no voice. On Owarel you will see the lineless at every canoe-house: castaways, the children of outsiders, and some three hundred descendants of the people of the atoll of [Esemo]{.name data-type="place/settlement"}, whom a storm drove off their island two generations ago. They bail the canoes and sleep under the thatch. A line may adopt one of them, and lines often do. The rest stay lineless.
+A stranger on a Selowe island has no line, and a person with no line has no voice. On Owarel you will see the lineless at every canoe-house: castaways, the children of outsiders, and some three hundred descendants of the people of the atoll of [Esemo]{.name data-type="place/feature" lang="selw"}, whom a storm drove off their island two generations ago. They bail the canoes and sleep under the thatch. A line may adopt one of them, and lines often do. The rest stay lineless.
 
 The line feeds its own: its widows, its orphans, its sick and its old eat from its land as long as the line eats. It also fetches its own. If one of a line's people is stranded on another island, the line sends a canoe for them, whatever it costs, and that is a voyage you may be hired to paddle.
 

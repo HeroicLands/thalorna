@@ -8,7 +8,7 @@ tags: [sacred, temple, mountain, inland]
 data: {lore: [], parents: [suvargerijnpd], population: {actual: null}, packFolder: vedyara}
 ---
 
-**The temple of Upper Suvargeri** stands at the junction of the two highest streams off [[place-goldmountain|the Gold Mountain]]. It is one of the three great temples of [[affiliation-mahajaya|Mahajaya]] that hold the janpoda between them, built within a century of the other two, of the same size, and housing an altar of comparable craftsmanship.
+[The temple of Upper Suvargeri]{.name ref=place-uppersuvtmpl} stands at the junction of the two highest streams off [[place-goldmountain|the Gold Mountain]]. It is one of the three great temples of [[affiliation-mahajaya|Mahajaya]] that hold the janpoda between them, built within a century of the other two, of the same size, and housing an altar of comparable craftsmanship.
 
 No one of the three controls the janpoda and no one priesthood controls the gold. The convening of the sabhra rotates annually among the three senior priests, and by long custom the sabhra cannot meet in one temple in two successive years.
 

@@ -8,7 +8,7 @@ tags: [ruin, hill, fortified]
 data: {lore: [], parents: [vedyarargn], population: {actual: null}, packFolder: vedyara}
 ---
 
-On the ridges above the upper reaches of [[place-sarvedarivr|the Sarveda]], [[place-bharavarivr|the Bharava]] and the upper reaches of [[place-mahanodi|the Mahanodi]] there are forts that belong to nobody. Each was the seat of a small kingdom of [[lore-hundredcrwn|the Hundred Crowns]], or of one of the mountain dynasties "whose names change as their dynasties rise and fall," and each was left when its kingdom stopped. The janpodas below call them **the Crownless Forts**, and they have never counted them.
+On the ridges above the upper reaches of [[place-sarvedarivr|the Sarveda]], [[place-bharavarivr|the Bharava]] and the upper reaches of [[place-mahanodi|the Mahanodi]] there are forts that belong to nobody. Each was the seat of a small kingdom of [[lore-hundredcrwn|the Hundred Crowns]], or of one of the mountain dynasties "whose names change as their dynasties rise and fall," and each was left when its kingdom stopped. The janpodas below call them [the Crownless Forts]{.name ref=place-crownlessfts}, and they have never counted them.
 
 ## What Is There
 

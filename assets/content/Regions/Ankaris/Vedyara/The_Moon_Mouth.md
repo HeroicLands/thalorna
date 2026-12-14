@@ -21,7 +21,7 @@ data:
   notes: "The deep-water port at the Chandramahi's mouth—the bar, the roadstead, the yards that build Chendrapur's galleys, and the one place in Vedyara the Thordimalon is licensed to stand."
 ---
 
-**Chendramukhva** (16,000, market 5) stands on the seaward edge of the delta, where the last navigable channel of [[place-chandrmahi|the Chandramahi]] crosses the bar into the [[place-meghrsmdra|Southern Sea]]. The name means the moon's mouth, and it is the mouth of [[place-chendrapur2|the Moon City]] in every sense that matters: nothing reaches the white city from the sea, and nothing leaves it for the sea, except through here.
+[Chendramukhva]{.name ref=place-chandrmukha lang="vedy"} (16,000, market 5) stands on the seaward edge of the delta, where the last navigable channel of [[place-chandrmahi|the Chandramahi]] crosses the bar into the [[place-meghrsmdra|Southern Sea]]. The name means the moon's mouth, and it is the mouth of [[place-chendrapur2|the Moon City]] in every sense that matters: nothing reaches the white city from the sea, and nothing leaves it for the sea, except through here.
 
 The town is small for what passes through it. A deep-water hull cannot cross the bar and a river craft cannot cross the open water, so everything is handled twice, and the handling is the town's whole life. The warehouses run three deep behind the quays. Behind them are the yards, the rope-walks, the sail-lofts, the chandlers and the pilots' quarter, and behind those the marsh.
 

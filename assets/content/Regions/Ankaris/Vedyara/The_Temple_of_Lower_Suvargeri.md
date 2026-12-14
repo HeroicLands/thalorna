@@ -8,7 +8,7 @@ tags: [sacred, temple, mountain, inland]
 data: {lore: [], parents: [suvargerijnpd], population: {actual: null}, packFolder: vedyara}
 ---
 
-**The temple of Lower Suvargeri** stands at the foot of [[place-goldmountain|the Gold Mountain]], where [[place-bharavarivr|the Bharava]] proper begins. It is the temple outsiders meet, because the road up the valley reaches it first and because the jewelers' quarter is at its gate.
+[The temple of Lower Suvargeri]{.name ref=place-lowersuvtmpl} stands at the foot of [[place-goldmountain|the Gold Mountain]], where [[place-bharavarivr|the Bharava]] proper begins. It is the temple outsiders meet, because the road up the valley reaches it first and because the jewelers' quarter is at its gate.
 
 Its altar, its fabric and its endowment are the equals of the other two. What it has that they do not is traffic.
 

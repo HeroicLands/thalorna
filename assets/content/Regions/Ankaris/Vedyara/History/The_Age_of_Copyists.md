@@ -8,7 +8,7 @@ tags: [history, vedyara]
 data: {packFolder: vedyara, culture: vedyariclt}
 ---
 
-If **the Age of Copyists** has a sound, it is a stylus on a palm leaf. For three centuries after [[lore-fortydays|the Forty Days]], [[place-vedyarargn|Vedyara]] wrote things down: [[place-rajavalilib|the Rajavali Library]] kept the dissolved kingdom's record whole, the copying country of [[place-sarvedarivr|the Sarveda]] began, endowments were written and land-tenure was recorded, and the jurists began to write their commentaries. [[place-madustan|Madustan]] emptied in the same centuries without any event to explain it, and the scholars who name the age do not try.
+If [the Age of Copyists]{.name ref=lore-agecopyists} has a sound, it is a stylus on a palm leaf. For three centuries after [[lore-fortydays|the Forty Days]], [[place-vedyarargn|Vedyara]] wrote things down: [[place-rajavalilib|the Rajavali Library]] kept the dissolved kingdom's record whole, the copying country of [[place-sarvedarivr|the Sarveda]] began, endowments were written and land-tenure was recorded, and the jurists began to write their commentaries. [[place-madustan|Madustan]] emptied in the same centuries without any event to explain it, and the scholars who name the age do not try.
 
 ## What Happened
 

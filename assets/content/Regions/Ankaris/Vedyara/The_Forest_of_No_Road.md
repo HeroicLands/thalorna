@@ -8,7 +8,7 @@ tags: [forest, frontier, strange, inland]
 data: {lore: [], parents: [estrnreach], population: {actual: null}, packFolder: vedyara}
 ---
 
-The **Forest of No Road** is the country below [[place-estrnreach|the Eastern Reach]], at the headwaters of [[place-bharavarivr|the Bharava]] above the gold highlands. No janpoda has ever sent an assembly into it. No sabhra meets in it, no temple-domain claims it, and the name is what the pilgrim road's hostel-keepers call the ground the road does not enter.
+The [Forest of No Road]{.name ref=place-forestnoroad} is the country below [[place-estrnreach|the Eastern Reach]], at the headwaters of [[place-bharavarivr|the Bharava]] above the gold highlands. No janpoda has ever sent an assembly into it. No sabhra meets in it, no temple-domain claims it, and the name is what the pilgrim road's hostel-keepers call the ground the road does not enter.
 
 There are ways through it. There is no road.
 

@@ -79,7 +79,7 @@ data:
 sohl: {system: {commonSkills: [vedyarlng]}}
 ---
 
-The **Middle Sarveda Janpoda** is the janpoda of the [[place-sarvedarivr|Sarveda circuit]] to which [[place-dirmapur|Dirmapur]] belongs. The town holds no seat of its own at the [Mahva-Melka]{.name data-type="lore/gathering"}.
+The [Middle Sarveda Janpoda]{.name ref=affiliation-mddlsrvdjnpd} is the janpoda of the [[place-sarvedarivr|Sarveda circuit]] to which [[place-dirmapur|Dirmapur]] belongs. The town holds no seat of its own at the [Mahva-Melka]{.name data-type="lore/gathering"}.
 
 ## Current Situation {#present}
 

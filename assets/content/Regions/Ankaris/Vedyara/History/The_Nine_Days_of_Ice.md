@@ -35,7 +35,7 @@ data:
       unresolved: [why the spring froze]
 ---
 
-The spring at [[place-chandrprbh|Chandraprabhava]] does not freeze. That is why [[place-surtatempl|the Surta temple]] stands beside it, why [[place-suryadvar|Suryadvar]] below has water in the months the other passes have none, and why a citadel was worth building across the pass. Two winters ago it froze for nine days, and the temple has refused to record **the Nine Days of Ice**.
+The spring at [[place-chandrprbh|Chandraprabhava]] does not freeze. That is why [[place-surtatempl|the Surta temple]] stands beside it, why [[place-suryadvar|Suryadvar]] below has water in the months the other passes have none, and why a citadel was worth building across the pass. Two winters ago it froze for nine days, and the temple has refused to record [the Nine Days of Ice]{.name ref=lore-nineice}.
 
 ## The Nine Days
 

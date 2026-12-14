@@ -70,11 +70,11 @@ data:
         - when the First and Second Compacts were sworn
 ---
 
-A Standards clerk of [[affiliation-mrchntclctvvdyr|the Merchant Collective]] begins a new factor's history lesson with a date, which is rare in [[place-vedyarargn|Vedyara]]: the [Mahva-Melka]{.name data-type="lore/gathering"} of 240 AF. That is where **the Third Compact** was sworn, and every weight, road-tax and letter of credit the factor will handle in his working life runs on it.
+A Standards clerk of [[affiliation-mrchntclctvvdyr|the Merchant Collective]] begins a new factor's history lesson with a date, which is rare in [[place-vedyarargn|Vedyara]]: the [Mahva-Melka]{.name data-type="lore/gathering"} of 240 AF. That is where [the Third Compact]{.name ref=lore-thirdcmpct} was sworn, and every weight, road-tax and letter of credit the factor will handle in his working life runs on it.
 
 ## The Name
 
-The formal name is the **Third Janpoda Compact**, and it comes from the Melka. Twice before, the janpodas had sworn compacts among themselves at the twelve-yearly assembly, on the roads they shared and the water they drank, and nobody now can say when. The merchants put their law to the same assembly and took the same form for it, so it was sworn as the third. In running speech it is the Third Compact, or simply the Compact.
+The formal name is the [Third Janpoda Compact]{.name ref=lore-thirdcmpct}, and it comes from the Melka. Twice before, the janpodas had sworn compacts among themselves at the twelve-yearly assembly, on the roads they shared and the water they drank, and nobody now can say when. The merchants put their law to the same assembly and took the same form for it, so it was sworn as the third. In running speech it is the Third Compact, or simply the Compact.
 
 ## The Generation Before It
 

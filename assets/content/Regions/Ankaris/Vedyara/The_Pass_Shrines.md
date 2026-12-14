@@ -14,7 +14,7 @@ data:
   government: passshrineushtakas
 ---
 
-**The Pass-Shrines** are the temples at the high points of the crossing roads: one at [[place-meghadvar|Meghadvar]], one at [[place-suryadvar|Suryadvar]], one at [[place-tamradvar|Tamradvar]], one at [[place-jnanadvar|Jnanadvar]], one at [[place-shankhadvr|Shankhadvar]]. There is none on [[place-gudesroad|the Guides' Road]], and there never has been.
+[The Pass-Shrines]{.name ref=place-pssshrines} are the temples at the high points of the crossing roads: one at [[place-meghadvar|Meghadvar]], one at [[place-suryadvar|Suryadvar]], one at [[place-tamradvar|Tamradvar]], one at [[place-jnanadvar|Jnanadvar]], one at [[place-shankhadvr|Shankhadvar]]. There is none on [[place-gudesroad|the Guides' Road]], and there never has been.
 
 They are not large. A shrine is a walled court, a hall, a store of fuel and grain, a cistern and quarters for eight to twenty people, built low into the rock on the lee side of the col. What sets them apart is that they are occupied in winter.
 

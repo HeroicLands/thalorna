@@ -8,7 +8,7 @@ tags: [sacred, river, pilgrimage, inland]
 data: {lore: [], parents: [bharanya], population: {actual: null}, packFolder: vedyara}
 ---
 
-**The Mahajaya Temple at Bharanya**, the great temple at [[place-bharanya|Bharanya]], stands on the oldest of the town's mounds, above the highest water of the lower reaches of [[place-mahanodi|the Mahanodi]]. It is one of the three largest pilgrim-temples in the inland part of the [[place-vedyarargn|Vedyara Region]] and the largest establishment of [[affiliation-mahajaya|Mahajaya]] outside [[place-suvargerijnpd|Suvargeri]].
+[The Mahajaya Temple at Bharanya]{.name ref=place-bhrnytemple}, the great temple at [[place-bharanya|Bharanya]], stands on the oldest of the town's mounds, above the highest water of the lower reaches of [[place-mahanodi|the Mahanodi]]. It is one of the three largest pilgrim-temples in the inland part of the [[place-vedyarargn|Vedyara Region]] and the largest establishment of [[affiliation-mahajaya|Mahajaya]] outside [[place-suvargerijnpd|Suvargeri]].
 
 [[lore-mahajayadty|Mahajaya]] is the preserver-goddess of the [[affiliation-vrnkpnthn|Varnuka pantheon]], mistress of order, of prosperity and of the keeping of dorma. A river that moves its bed and drowns towns is exactly the condition her observance addresses, and the lower Mahanodi is the most devoted stretch of water in the subcontinent.
 

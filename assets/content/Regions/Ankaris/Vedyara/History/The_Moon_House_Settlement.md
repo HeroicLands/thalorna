@@ -54,7 +54,7 @@ They put a cousin of the dead king, [Elvunata]{.name data-type="being/npc"}, on 
 ## What It Left {#what-it-left}
 
 - **The hall of nine seats**, and a court that has run on these terms for four centuries.
-- **The Great Bazaar** as crown ground, where a foreign factor buys on the floor as a Kulena does.
+- [The Great Bazaar]{.name ref=place-greatbazaar} as crown ground, where a foreign factor buys on the floor as a Kulena does.
 - **Two refusals on each side.** The temples have refused a claimant twice, and the crown has refused a House's succession twice, and neither side has explained either.
 
 Three years later [[lore-hndrdbnnrs|the Storm]] came down [[place-wstrndscnt|the Western Descent]], and the city's new court spent its first years watching the west.

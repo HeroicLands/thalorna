@@ -14,7 +14,7 @@ data:
 
 ## Overview {#overview}
 
-**The Standing Lights** is what the gatherers and the hostel-keepers of the upper [[place-bharavarivr|Bharava]] call a long wooded ridge in [[place-forestnoroad|the Forest of No Road]], three or four days' walk above the last estate on the river. Nobody has stood on it. The name is for what is seen from the margin on a clear night: a scatter of lights high along the crest, pale and steady, that stand where they are for hours and do not flicker, drift or die down as a camp's fire does.
+[The Standing Lights]{.name ref=place-standlights} is what the gatherers and the hostel-keepers of the upper [[place-bharavarivr|Bharava]] call a long wooded ridge in [[place-forestnoroad|the Forest of No Road]], three or four days' walk above the last estate on the river. Nobody has stood on it. The name is for what is seen from the margin on a clear night: a scatter of lights high along the crest, pale and steady, that stand where they are for hours and do not flicker, drift or die down as a camp's fire does.
 
 Lower down, among the trees below the crest, other lights show: soft green, blue and violet beads that pulse slowly and smell, when the wind comes down off the ridge, of overripe fruit. The gatherers know those for [[being-glowvine|glowvines]], burn the ones they find near their paths in daylight, and never walk toward a light in the forest after dark. The pale lights on the crest are not glowvines, the gatherers say, and they say nothing more about them.
 
@@ -54,7 +54,7 @@ Two gathering bands took the license. One came back to the margin after nine day
 
 # The Truth of the Standing Lights {#truth .secret}
 
-**The enclave.** The ridge is **Tilvaisto**, "the place of the seam of light", an enclave of about a hundred and fifty [[lore-flksenali|Senali]], the [[affiliation-nclvtlvst|Enclave of Tilvaisto]]. Its hearths are grown into the old trees along the crest, and the pale lights are their lamps, seen where the forest lets them be seen. The voices are the hearths singing. The paths that vanish and the walk that ends on the bank it began from are the ridge's keeping, the same that every enclave has, and they harm nobody.
+**The enclave.** The ridge is [Tilvaisto]{.name ref=affiliation-nclvtlvst lang="sina"}, "the place of the seam of light", an enclave of about a hundred and fifty [[lore-flksenali|Senali]], the [[affiliation-nclvtlvst|Enclave of Tilvaisto]]. Its hearths are grown into the old trees along the crest, and the pale lights are their lamps, seen where the forest lets them be seen. The voices are the hearths singing. The paths that vanish and the walk that ends on the bank it began from are the ridge's keeping, the same that every enclave has, and they harm nobody.
 
 **The glowvines.** The low lights are glowvines, as the gatherers say. Many of them hang in the deepest hollow below the ridge, under the stream the second band followed, and over many seasons one and another creeps out of it along the roots into the smaller hollows toward the crest. The enclave's wardens burn each one that reaches them. The deep hollow itself the wardens have never cleared.
 

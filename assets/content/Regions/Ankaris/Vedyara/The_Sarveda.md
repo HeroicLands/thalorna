@@ -8,7 +8,7 @@ tags: [river, inland]
 data: {lore: [], parents: [vedyarargn], population: {actual: null}, packFolder: vedyara}
 ---
 
-**The Sarveda** is the river that copies the subcontinent's books.
+The [Sarveda]{.name ref=place-sarvedarivr lang="vedy"} is the river that copies the subcontinent's books.
 
 It rises at [[place-sarvaprbhv|Sarvaprabhava]] on the face of [[place-sthrnwall|the Southern Wall]] and runs south-east to the eastern coast. Its upper valley is defensible hill country and holds the bow-fort janpoda that trains half the archers in [[place-vedyarargn|Vedyara]]; its middle valley is flat, wet, densely settled and, by a long accident of temple endowment, the copying country of the subcontinent.
 

@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-**Uttaratir** (560) is the Rajapuri village on the far bank. It is the only village of the [[place-rajepurjnpd|Rajepur Janpoda]] north of [[place-mahanodi|the Mahanodi]], and it is reached by ferry for eight months of the year. The other four months the ferry does not run, and Uttaratir waits on its own bank until it does.
+[Uttaratir]{.name ref=place-uttaratir lang="vedy"} (560) is the Rajapuri village on the far bank. It is the only village of the [[place-rajepurjnpd|Rajepur Janpoda]] north of [[place-mahanodi|the Mahanodi]], and it is reached by ferry for eight months of the year. The other four months the ferry does not run, and Uttaratir waits on its own bank until it does.
 
 Anyone with business there plans by the ferry's season, not by the road.
 

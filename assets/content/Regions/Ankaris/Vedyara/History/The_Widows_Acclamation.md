@@ -27,7 +27,7 @@ data:
         - who the Priestly Court's candidate was; the Court's own record names him and the Martial Council's does not
 ---
 
-[[affiliation-shikhalaya|Shikhalaya]]'s [Martial Council]{.name data-type="affiliation/governmental"} has on several memorable occasions acclaimed someone other than the expected heir: a younger brother, a cousin, and "once the late king's widow." **The Widow's Acclamation** is that once, and both councils argue from it today.
+[[affiliation-shikhalaya|Shikhalaya]]'s [Martial Council]{.name data-type="affiliation/governmental"} has on several memorable occasions acclaimed someone other than the expected heir: a younger brother, a cousin, and "once the late king's widow." [The Widow's Acclamation]{.name ref=lore-widowaccl} is that once, and both councils argue from it today.
 
 ## The Open Season
 

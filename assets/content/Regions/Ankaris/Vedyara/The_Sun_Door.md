@@ -17,7 +17,7 @@ data:
   packFolder: vedyara
 ---
 
-**Suryadvar** is the greatest of the northern passes and the only one whose season is long enough to be called a season. It leaves the terraces beneath the walls of [[place-suryagarha|Suryagarha]], climbs the western flank of [[place-suryashkhr|Suryashikhar]], and twenty days above the fortress reaches the fork where the road divides: north for the southern edge-towns of the [[place-khzryndsrtrgn|Khazrin Desert Region]] and **[[lore-celestialroad|The Celestial Road]]** beyond, north-east by the longer branch for the western frontier of [[place-tantsouregin|Tantsou]]. From the fork it is thirty days to either end.
+[Suryadvar]{.name ref=place-suryadvar lang="vedy"} is the greatest of the northern passes and the only one whose season is long enough to be called a season. It leaves the terraces beneath the walls of [[place-suryagarha|Suryagarha]], climbs the western flank of [[place-suryashkhr|Suryashikhar]], and twenty days above the fortress reaches the fork where the road divides: north for the southern edge-towns of the [[place-khzryndsrtrgn|Khazrin Desert Region]] and **[[lore-celestialroad|The Celestial Road]]** beyond, north-east by the longer branch for the western frontier of [[place-tantsouregin|Tantsou]]. From the fork it is thirty days to either end.
 
 Three caravans in four that cross the wall in any year cross here.
 

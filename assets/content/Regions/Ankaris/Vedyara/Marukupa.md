@@ -18,7 +18,7 @@ data:
   notes: "The last Vedyari wells on the march road, where the foothills give out and the sand begins—a well-village, a company post, and the Sameja's tower above it."
 ---
 
-**Marukupa** (900, market 3) is the last Vedyari water on [[place-marchroad|the march road]]. The name means the desert well, and there are four of them, sunk in a rock shelf where the foothills give out. West of here a caravan is on the sand for two days before it reaches a Dunhari well, and the arithmetic of that gap governs the whole of the traffic.
+[Marukupa]{.name ref=place-marukupa lang="vedy"} (900, market 3) is the last Vedyari water on [[place-marchroad|the march road]]. The name means the desert well, and there are four of them, sunk in a rock shelf where the foothills give out. West of here a caravan is on the sand for two days before it reaches a Dunhari well, and the arithmetic of that gap governs the whole of the traffic.
 
 The village is a well-yard, a walled serai, a market of eight or ten permanent stalls, and the crown's post. The post holds a company detachment through the season and a skeleton of it through the rest, and its commander is the man who decides whether a caravan may go on. He is obeyed, because a party that has gone on against his word is not looked for either.
 

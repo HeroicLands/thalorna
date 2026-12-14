@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-**Ikshukshetra** (870) is the sugarcane village, on the wet ground inside the river bend, and when the cane stands high a visitor walking the paths between the fields cannot see over it. It is one of the villages of the [[place-danurkotjnpd|Danurkot Janpoda]], and its cane is part of the janpoda's modest surplus for export.
+[Ikshukshetra]{.name ref=place-ikshukshetra lang="vedy"} (870) is the sugarcane village, on the wet ground inside the river bend, and when the cane stands high a visitor walking the paths between the fields cannot see over it. It is one of the villages of the [[place-danurkotjnpd|Danurkot Janpoda]], and its cane is part of the janpoda's modest surplus for export.
 
 ## The Village {#the-village}
 

@@ -13,7 +13,7 @@ data:
   culture: hvarnclt
 ---
 
-The **Eastern Reach** is where [[place-graznmntns|the Grazian Mountains]] leave the [[place-vedyarargn|Vedyara Region]]'s northern margin and swing east toward the western frontier of [[place-tantsouregin|Tantsou]]. It is the overland barrier between the two great eastern civilizations, and the only reason either of them has ever had to think about the other.
+The [Eastern Reach]{.name ref=place-estrnreach} is where [[place-graznmntns|the Grazian Mountains]] leave the [[place-vedyarargn|Vedyara Region]]'s northern margin and swing east toward the western frontier of [[place-tantsouregin|Tantsou]]. It is the overland barrier between the two great eastern civilizations, and the only reason either of them has ever had to think about the other.
 
 The Reach is lower than [[place-sthrnwall|the Southern Wall]] and narrower, which does not make it kinder. What it lacks in altitude it makes up in weather. A [[affiliation-hvarnguides|Hvarn]] **Fort-carrier**, walking a lowland factor up toward the cols, says it in two sentences: "The storms come up the eastern valleys with no warning you will notice. Count the season in days, as you would count a meal, because the Wall's weeks are not ours." Two crossings serve it—[[place-jnanadvar|Jnanadvar]], which envoys and scholars use, and [[place-shankhadvr|Shankhadvar]] under [[place-kalashkhr|Kalashikhar]], which almost nobody uses—and both are Hvarn ground.
 

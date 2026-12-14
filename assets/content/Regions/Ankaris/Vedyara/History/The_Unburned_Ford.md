@@ -36,7 +36,7 @@ data:
       unresolved: [how many died at the ford; the chronicle says thousands and gives no figure]
 ---
 
-The [[lore-rcitkngsmhnd|Recitation of the Kings of Mahanodi]] names the six last kings by their vices, and the second is "a cruel man" who "judged in anger and judged in haste." The recitation says nothing more. The chronicle in [[place-rajavalilib|the Rajavali Library]] says what he did, and the Memory-Keeper's commentary calls it the first count in the indictment [[lore-fortydays|the Forty Days]] would read out sixty years later. Scholars call it **the Unburned Ford**.
+The [[lore-rcitkngsmhnd|Recitation of the Kings of Mahanodi]] names the six last kings by their vices, and the second is "a cruel man" who "judged in anger and judged in haste." The recitation says nothing more. The chronicle in [[place-rajavalilib|the Rajavali Library]] says what he did, and the Memory-Keeper's commentary calls it the first count in the indictment [[lore-fortydays|the Forty Days]] would read out sixty years later. Scholars call it [the Unburned Ford]{.name ref=lore-unburnford}.
 
 ## The Rising
 

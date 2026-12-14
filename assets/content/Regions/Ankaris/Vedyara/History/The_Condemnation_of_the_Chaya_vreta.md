@@ -29,7 +29,7 @@ data:
         - who led the line when it was condemned; the Council's register names the line and not its master
 ---
 
-The [[affiliation-svapnasarisameja|Svapnasari-sameja]] reads dreams for anyone who asks, and the asking is the whole of its ethics. **The Condemnation of the Chaya-vreta** is the one time its [Council of the Dream]{.name data-type="affiliation/governmental"} ruled on a line that did not wait to be asked.
+The [[affiliation-svapnasarisameja|Svapnasari-sameja]] reads dreams for anyone who asks, and the asking is the whole of its ethics. [The Condemnation of the Chaya-vreta]{.name ref=lore-chayacondm} is the one time its [Council of the Dream]{.name data-type="affiliation/governmental"} ruled on a line that did not wait to be asked.
 
 ## The Line
 

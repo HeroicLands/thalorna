@@ -79,7 +79,7 @@ data:
 sohl: {system: {commonSkills: [vedyarlng]}}
 ---
 
-The **Lower Mahanodi Janpoda** is the janpoda of the [[place-mahanodi|Mahanodi circuit]] to which [[place-bharanya|Bharanya]] belongs. The town holds no seat of its own at the [Mahva-Melka]{.name data-type="lore/gathering"}; what it has instead is the standing of its [[affiliation-mahajaya|Mahajaya]] temple, which is greater than the janpoda's and older.
+The [Lower Mahanodi Janpoda]{.name ref=affiliation-lwrmhndjnpd} is the janpoda of the [[place-mahanodi|Mahanodi circuit]] to which [[place-bharanya|Bharanya]] belongs. The town holds no seat of its own at the [Mahva-Melka]{.name data-type="lore/gathering"}; what it has instead is the standing of its [[affiliation-mahajaya|Mahajaya]] temple, which is greater than the janpoda's and older.
 
 ## Current Situation {#present}
 

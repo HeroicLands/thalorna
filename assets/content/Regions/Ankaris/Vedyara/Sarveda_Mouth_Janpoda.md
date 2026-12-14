@@ -79,7 +79,7 @@ data:
 sohl: {system: {commonSkills: [vedyarlng]}}
 ---
 
-The **Sarveda Mouth Janpoda** is the janpoda in which [[place-naughat|Naughat]] sits. The landing is held by the temple of [[affiliation-mahajaya|Mahajaya]] at the town and by the sabhra of the janpoda, and the anchorage dues are the sabhra's largest single revenue.
+The [Sarveda Mouth Janpoda]{.name ref=affiliation-srvdmthjnpd} is the janpoda in which [[place-naughat|Naughat]] sits. The landing is held by the temple of [[affiliation-mahajaya|Mahajaya]] at the town and by the sabhra of the janpoda, and the anchorage dues are the sabhra's largest single revenue.
 
 The janpoda burns its dead at [[place-dahanaghat|Dahanaghat]], the stair on the north bank a mile above the town.
 

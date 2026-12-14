@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-**Vrundelv** is a bridge in the high northern country where [[place-graznmntns|the Grazian Mountains]] begin their arc, far above the last trees. It is one span of stone, no wider than two yaks abreast, thrown across a gorge whose river runs out of sight below. On one side it touches a ledge at the foot of a cliff, and on the other it lands on a hanging meadow that nothing else reaches. The [[affiliation-hvarnguides|Hvarn]] who drive their yaks up to that meadow in summer call the place Vrundelv, "the old door", from [[skill-hvarnlng|Hvarn]] _vrun_, "old", and _delv_, "a door", because they say there is a door in the cliff and nobody can find it.
+[Vrundelv]{.name ref=place-vrundelv lang="hvar"} is a bridge in the high northern country where [[place-graznmntns|the Grazian Mountains]] begin their arc, far above the last trees. It is one span of stone, no wider than two yaks abreast, thrown across a gorge whose river runs out of sight below. On one side it touches a ledge at the foot of a cliff, and on the other it lands on a hanging meadow that nothing else reaches. The [[affiliation-hvarnguides|Hvarn]] who drive their yaks up to that meadow in summer call the place Vrundelv, "the old door", from [[skill-hvarnlng|Hvarn]] _vrun_, "old", and _delv_, "a door", because they say there is a door in the cliff and nobody can find it.
 
 ## Who Holds It {#who-holds-it}
 

@@ -8,7 +8,7 @@ tags: [history, vedyara]
 data: {packFolder: vedyara, culture: vedyariclt}
 ---
 
-The oldest things in [[place-vedyarargn|Vedyara]] that carry a date are temples, and that is the whole character of **the Founding Age**. Its states are hardly remembered. Its institutions are still running.
+The oldest things in [[place-vedyarargn|Vedyara]] that carry a date are temples, and that is the whole character of [the Founding Age]{.name ref=lore-foundingage}. Its states are hardly remembered. Its institutions are still running.
 
 ## What Happened
 

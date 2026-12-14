@@ -8,7 +8,7 @@ tags: [ruin, river, inland]
 data: {lore: [], parents: [rajepurjnpd], population: {actual: null}, packFolder: vedyara}
 ---
 
-The **Drowned Capital** lies under [[place-mahanodi|the Mahanodi]] in the reach below [[place-rajepur|Rajepur]]. It was a royal seat of [[lore-mhndkngdm|the Kingdom of Mahanodi]], and the river took it when the channel moved.
+The [Drowned Capital]{.name ref=place-drownedcptl} lies under [[place-mahanodi|the Mahanodi]] in the reach below [[place-rajepur|Rajepur]]. It was a royal seat of [[lore-mhndkngdm|the Kingdom of Mahanodi]], and the river took it when the channel moved.
 
 The Mahanodi has changed its course four times within written record, each time by miles, and each time it has left towns standing on dry ground and drowned others that were nowhere near it the year before. This is the one everybody names. The fishermen of the reach still foul their nets on masonry that has not been above water in six hundred years.
 
