@@ -21,7 +21,7 @@ The necropolis spreads across the arid part of the plateau, a treeless upland of
 
 ## Who Holds It {#who-holds-it}
 
-Nikhtion governs itself, apart from any of the League's city-states. A council of senior priests and hereditary keepers of the tombs administers it. The council collects fees from bereaved families, maintains the burial chambers, oversees the festivals that honor the dead and sets the rate of a keeping, and it holds every family's agreement in its chest. The keepers do the daily work. A family renews its keeping before one of the priests who keep the chambers, and the keepers' clerk writes what is said at the renewal in the margin of the receipt. The population is small: priests, custodians, caretakers and the merchants who serve the steady stream of mourners.
+Nikhtion governs itself, apart from any of the League's city-states. A council of senior priests and hereditary keepers of the tombs administers it, and [[being-kkhbnlfkt|Kekhebon Lofikot]] is the senior keeper on it. The council collects fees from bereaved families, maintains the burial chambers, oversees the festivals that honor the dead and sets the rate of a keeping, and it holds every family's agreement in its chest. The keepers do the daily work. A family renews its keeping before one of the priests who keep the chambers, such as [[being-lnkhstsdk|Lenekha Stesidek]], a Limor of the Faith of Sélmoros, and the keepers' clerk writes what is said at the renewal in the margin of the receipt. The population is small: priests, custodians, caretakers and the merchants who serve the steady stream of mourners.
 
 Its weight in the League is out of proportion to that number. Every major merchant family keeps ancestral tombs here, and no noble wishes to offend the people who guard his ancestors' rest, so the council holds a soft power in League politics that no census of its residents would suggest.
 
@@ -67,7 +67,7 @@ No record names the builders of the stepped tombs, and nothing is established ab
 
 The council's business is the keeping, and every year some keeping runs out. An endowment runs for the years it was paid for; when it runs out, the clerk writes "unrenewed" and the chamber door is closed. The council may look for anyone who owes the keeping of a house whose last heir has died, because a closed door is the rite's dread made into stone.
 
-The governors of Argirteikhos want the number of the second winter's dead, and the House of the East Gate will not open its sealed book until every man in it is kept. The receipts for the house's yearly payment are in the keepers' hands, and the keepers have never asked the count.
+The governors of Argirteikhos want the number of the second winter's dead, and the House of the East Gate will not open its sealed book until every man in it is kept. The receipts for the house's yearly payment are in the keepers' hands, and neither Kekhebon nor any other keeper has ever asked the count.
 
 The colony costs the herders and the caravan halts on the Nesthiros road stock every season. The council has never asked the League's cities for help against it.
 
@@ -124,8 +124,8 @@ The stepped tombs and rock-cut chambers of the oldest quarter were standing when
 
 ## Hooks {#hooks}
 
-- **The tampered gate.** A keeper reports that the lock on a gated stair has been worked at, and the council hires a party to go with the keepers' round at midday and be out of the oldest quarter before dusk. How far down the round goes is for the GM to set.
-- **The true count.** A merchant accuses his partner of a false count of a shared cargo, and the partner asks to be taken to the chamber where [[lore-lifekitvarn|Kitvarion of the Gate]] is kept, to state his count there. The party is asked to take him, and the priests who keep the chamber say only that it is a chamber the garrison pays for.
+- **The tampered gate.** Kekhebon Lofikot, the senior keeper, reports that the lock on a gated stair has been worked at, and the council hires a party to go with the keepers' round at midday and be out of the oldest quarter before dusk. How far down the round goes is for the GM to set.
+- **The true count.** A merchant accuses his partner of a false count of a shared cargo, and the partner asks to be taken to the chamber where [[lore-lifekitvarn|Kitvarion of the Gate]] is kept, to state his count there. The party is asked to take him, and the priests who keep the chamber, Lenekha Stesidek among them, say only that it is a chamber the garrison pays for.
 - **The drained flocks.** The herders and caravan masters of the Nesthiros road lose stock to the colony every season, and the council has never asked the League's cities for help against it.
 
 ## See Also {#see-also}
@@ -144,6 +144,12 @@ The stepped tombs and rock-cut chambers of the oldest quarter were standing when
 
 [[being-nghtwrth|Nightwraith]]
 : the colony under the oldest quarter
+
+[[being-kkhbnlfkt|Kekhebon Lofikot]]
+: the senior keeper on the council
+
+[[being-lnkhstsdk|Lenekha Stesidek]]
+: a Limor of the Faith of Sélmoros who keeps chambers in the city
 
 [[lore-silkkeeping|The Keeping of the Silk House]]
 : the lament sung at a renewal of a keeping

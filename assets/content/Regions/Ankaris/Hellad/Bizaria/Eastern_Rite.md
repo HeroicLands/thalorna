@@ -91,7 +91,7 @@ A party meets the rite on the road and at the bedside. A caravan is blessed befo
 
 ## Hooks {#hooks}
 
-- **An open account.** A merchant house's endowment at Nikhtion has run out with its last heir, and the tomb-keepers hire a party to find anyone who owes the keeping.
+- **An open account.** A merchant house's endowment at Nikhtion has run out with its last heir, and the tomb-keepers, through their senior keeper [[being-kkhbnlfkt|Kekhebon Lofikot]], hire a party to find anyone who owes the keeping.
 - **The copy.** A house of the rite sends a party to Argirteikhos to bring back the Life of Kitvarion under the lending house's seal, and the road is the Eastern March in a winter of counting.
 - **The cantor's name.** Three monasteries claim the cantor of the Hymn of the First Terms, and none keeps a record of him. One of them asks a party to find one before the others do.
 

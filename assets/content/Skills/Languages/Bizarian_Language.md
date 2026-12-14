@@ -3394,6 +3394,7 @@ data:
     - {name: Hulition, tongue: byzarian, built: [hulit-, -ion], gloss: wood place}
     - {name: Ikhtirion, tongue: byzarian, built: [ikhtir, -ion], gloss: fish place}
     - {name: Karvashion, tongue: byzarian, kind: place}
+    - {name: Kekhebon Lofikot, tongue: byzarian, kind: given}
     - {name: Kelvashion, tongue: byzarian, built: [kelvash, -ion], gloss: bell place}
     - {name: Kezvunash, tongue: byzarian, kind: given}
     - {name: Kezvunion, tongue: byzarian, built: [kezvun, -ion], gloss: hawk place}
@@ -3403,6 +3404,7 @@ data:
     - {name: Krenel, tongue: byzarian, kind: place}
     - {name: Kreniza, tongue: byzarian, kind: given}
     - {name: Krusteikhos, tongue: byzarian, kind: place}
+    - {name: Lenekha Stesidek, tongue: byzarian, kind: given}
     - {name: Limenteikhos, tongue: byzarian, built: [limen-, téikh-, -os], gloss: harbor wall}
     - {name: Litorion, tongue: byzarian, built: [litor-, -ion], gloss: stone place}
     - {name: Marendas, tongue: byzarian, kind: deity}
