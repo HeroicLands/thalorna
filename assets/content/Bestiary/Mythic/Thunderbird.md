@@ -4,11 +4,11 @@ name: {full: Thunderbird}
 type: being
 subType: creature
 description: "An enormous apex aerial predator with a sixty-to-eighty-foot wingspan that rides storm winds above remote mountain peaks and canyons."
-tags: [animal]
+tags: [mythic]
 data:
-  packFolder: animals
+  packFolder: mythic
   icon: icon-person
-  category: animal
+  category: mythic
   templatePriority: null
   archetypes: []
   occupation: null

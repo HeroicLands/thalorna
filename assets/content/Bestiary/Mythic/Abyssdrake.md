@@ -1,14 +1,14 @@
 ---
-shortcode: flooddrake
-name: {full: Chengsou, en: [The Flood-Drake]}
+shortcode: abyssdrk
+name: {full: Abyssdrake}
 type: being
 subType: creature
-description: "A long, hornless made drake of a Tantsou river that rides a high spring flood down through the farmland and tears through the dikes and weirs that hold the river in."
-tags: [dreadspawn, image-needed]
+description: "A rare, intelligent draconic ambush predator of lightless depths that guards sunken ruins, trenches, and underwater sanctuaries."
+tags: [dreadspawn, mythic]
 data:
-  packFolder: dreadspawn
+  packFolder: mythic
   icon: icon-person
-  category: dreadspawn
+  category: mythic
   templatePriority: null
   archetypes: []
   occupation: null
@@ -73,7 +73,7 @@ sohl:
             block: {disabled: true, modifier: 0, successLevelMod: 0}
             counterstrike: {disabled: false, modifier: 0, successLevelMod: 0}
           traits: {noBlock: true}
-    - name: Raking Claws
+    - name: Shadow Claws
       type: skill
       system:
         shortcode: claw
@@ -84,7 +84,7 @@ sohl:
         strikeMode:
           type: melee
           shortcode: claw
-          name: Raking Claws
+          name: Shadow Claws
           minParts: 1
           assocSkillCode: null
           attack: {disabled: false, spread: 8, modifier: 0}
@@ -94,6 +94,27 @@ sohl:
             block: {disabled: true, modifier: 0, successLevelMod: 0}
             counterstrike: {disabled: false, modifier: 0, successLevelMod: 0}
           traits: {noBlock: true}
+    - name: Corrosive Breath
+      type: skill
+      system:
+        shortcode: breath
+        subType: combattechnique
+        masteryLevelBase: 73
+        combatCategory: missile
+        impairedByRoles: [manipulator]
+        strikeMode:
+          type: missile
+          shortcode: breath
+          name: Corrosive Breath
+          minParts: 1
+          assocSkillCode: null
+          attack: {disabled: false, spread: 0, modifier: 0}
+          impactBase: {numDice: 1, die: 4, modifier: 5, aspect: fire}
+          projectileType: none
+          maxVolleyMult: 1
+          baseRangeBase: 60
+          drawBase: 0
+          traits: {}
   system:
     body:
       structure:
@@ -233,15 +254,15 @@ sohl:
     currentMoveMedium: terrestrial
     movementProfiles:
       - medium: terrestrial
-        feetPerRound: 30
-        leaguesPerWatch: 2
+        feetPerRound: 60
+        leaguesPerWatch: 4
         encumbrance: "floor(wt/4)"
         strMod: "-5 * floor((str - 10) / 2)"
         factors: []
         disabled: false
-      - medium: aquatic
+      - medium: aerial
         feetPerRound: 100
-        leaguesPerWatch: 12
+        leaguesPerWatch: 10
         encumbrance: "floor(wt/4)"
         strMod: "-5 * floor((str - 10) / 2)"
         factors: []
@@ -250,65 +271,79 @@ sohl:
 
 # Appearance {#appearance}
 
-The river has been rising for three days with the snowmelt from the mountains, brown and fast and full of broken reeds, and the corvée is out on the dike with baskets of earth. Then the men nearest the water drop their baskets and run. A swell is coming down the middle of the river, higher than the rest of the flood and moving faster, and something is riding it: a long back, scaled the color of river mud, as long as three oxen nose to tail from its blunt head to the whip of its tail, with no horns and no crest. It turns out of the current toward the dike and rides the swell in.
+![[abyssdrk|Abyssdrake]]{float=top-left}
+
+The tide is at its lowest, and the stones of the drowned street are out of the water for the one hour in the month they show: weed-hung walls, a doorway, a stair going down into black water. Something is lying along the stair. It is longer than a fishing boat and black as wet slate, and it is so still that you see it only because the light catches a row of fins down its back, each one rimmed in a faint, sickly green. Then it turns its head, and two eyes open in it, burning a cold, hard blue. The smell of brine and rotten eggs comes up off the water, and a hiss you feel in your breastbone more than hear.
 
 # Dossier {#dossier}
 
-**Chengsou** (the Flood-Drake) is a [[lore-dreadspawncrtr|khezmel]] in the shape of a long, hornless river drake that comes down one of the great rivers of the [[place-tantsouregin|Tantsou Region]] with a high spring flood and breaks the river's banks. It is named in the [[skill-tantsoulng|Tantsou Language]] from _cheng_, to rise, and _sou_, a serpent: _the rising serpent_. It rides the high water, rams and tears the dikes and weirs that hold the river in its course, and when the flood is through the breach it goes back to the deep water and rests there until the next high flood. Only one is known, and the [[lore-tanchei|Tanchei]] register it as they register every khezmel met inside the [[affiliation-tantsouempr|Empire of Tantsou]].
+The Abyssdrake is a [[lore-dreadspawncrtr|khezmel]] made in the shape of a sea-drake: twenty to thirty feet of black-scaled, finned, serpentine body that hunts in lightless water and comes up out of it at night, with jaws, claws and a breath of corrosive vapor. Off the fog-bound coast of [[place-galvaren|Galvaren]], where the fishing towns tell stories of drowned cities and take them seriously, the abyssdrake is the reason one of those stories is told as a warning. It keeps a sunken ruin under the cliffs and kills what comes into it, and it has done so for longer than any family on the coast can remember.
 
-**Maker and purpose (as told).** The Tanchei file it as an open commission of the [[lore-dreadspawncrtr#open-commissions|Bureau of Creation]] and credit it, by the elements of its entry, to the office of Water. The river districts say it was made to test the dikes, and that a district whose banks hold against it has passed. Scholars class it a single.
+**Maker and purpose (as told).** The harbor tellers of the coast say it keeps the gate of a city the sea took for its pride, set there to guard the treasure at the bottom of the stair. They name no one who set it, and scholars class it a single.
 
 ## Presentation
 
-The chengsou is long and low, twenty to thirty feet of thick, scaled body on four short, clawed legs, with a heavy tail longer than the rest of it. Its scales are brown and dull green, the colors of a river in flood, and paler underneath. Its head is blunt and flat, with small eyes set high and nostrils that close under water, and a wide mouth of hooked teeth. It has no horns, no crest and no beard. In the water it swims with its legs folded against its sides and its tail driving it, and it is very fast. On the bank it walks with its belly near the ground and moves heavily.
+The body is long and slender, scaled in a black that seems to swallow light, with a pointed head, a mouth of backward-curving teeth, and a ridge of jagged fins over each eye. A crest of spines runs the length of the back, each rimmed in a faint violet or green glow. Along each flank runs a broad, black fin like a ray's wing, which drives it through the water and which it spreads, out of the water, to lift itself into the air in slow, heavy, gliding flight. The claws are long and dark as iron. It smells of brine and sulfur and something rotting. It moves smoothly and without hurry in water and on land, and it makes a low, thrumming hiss when it is roused.
 
 ## In the Land
 
-The chengsou lives in the river and nowhere else. Through the summer, autumn and winter it lies in the deepest reach of its river, a pool below the mountains where the water is cold and slow, and is seldom seen. When the snowmelt raises the river high in spring it comes down with the flood through the basin's farmland, past the terraces, the river villages and the market towns, as far as the high water carries it. It goes back upstream as the river falls.
+The abyssdrake keeps the drowned ruin off the Galváreni coast that the fishing towns call the sunken city: a few streets of fitted stone under the cliffs, uncovered at the lowest spring tides and drowned the rest of the month, with stairs that go down into flooded passages and sea-caves no one has followed to their end. Its lair is somewhere in those passages. It hunts the seal rocks and the fishing grounds round the ruin by night, and on dark nights it lifts out of the sea and glides along the cliffs, and boats coming home late have seen it against the stars. It does not go far from the ruin. Whatever the ruin held, the drake has outlived it, and it stays.
 
 ## Key Behaviors
 
-The chengsou breaks banks. It rides the strongest current of the flood, and wherever a dike, a weir or an embankment holds the river in, it turns against it and rams and tears at it until the water goes through. It attacks the people on a dike only when they stand in its way, and it eats the fish and the drowned beasts of the flood. When the river has broken through, it goes on downstream to the next bank. It does not leave the water, and as the flood falls it falls back with it.
+The drake hunts alone, mostly at night and in deep, dark water, and lies up in the drowned passages by day. It is a patient ambusher and will wait days in one place for prey to come. It is intelligent and holds its ground the way a lord holds a manor: it drives seals, sharks and boats out of the water round the ruin without eating them, and it attacks anything that goes down into the ruin itself. A fishing boat that keeps its distance is usually let alone. A party that goes into the ruin at low tide has an hour before the sea comes back and the drake comes with it.
 
-## What the Districts Do
+## What the Fishing Towns Do
 
-The river districts of the basin live by their dikes. The district corvée raises and mends the banks before the floods, and in a year of heavy snow on the mountains the magistrates call the corvée early and set watchers on the river below the mountains. When it comes down, the districts send runners ahead of it from one dike to the next. The Tanchei keep its entry in the register, with every breach and every district it has drowned, and the [[lore-wohou|Wohou]] who hold the districts treat it as they treat every khezmel: as an operation for heavy force, with a [[lore-wanduo|Wandwo]] to assess it first.
+The fishermen of the coast set their nets well wide of the ruin, sail home before dark in the dark of the moon, and do not anchor within sight of the sunken city. The harbor tellers of [[place-durvolka|Durvolka]] say the drake keeps the gate of a city that the sea took for its pride, and that what lies at the bottom of the stair is the city's treasure, still waiting. Every generation some young man takes a boat out at the lowest spring tide to look, and most of them come back. The ones who do not are remembered by name at the harbor, and their names are told to the next young man. A priest of one of the faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] blesses the fleet each spring with lamps, and the drake, which shuns strong light, keeps clear of a lit fleet.
 
 ## Signs
 
-- A swell running down the middle of a flooded river faster than the flood around it.
-- Breaches in a dike torn outward from the river side, the earth gouged by claws.
-- A broken weir with its posts snapped off below the waterline.
-- Long gouges in the river face of a dike below the flood line, of four clawed feet and a dragged tail.
-- Drowned cattle in a flooded field with the bites of a large mouth in them.
+- Seals hauled out on rocks far from their usual grounds, and none on the rocks near the ruin.
+- Nets and lobster-pots near the ruin cut cleanly, as if by a blade, and dragged down.
+- A smell of brine and rotten eggs on a still evening, rising off the water.
+- Patches of water where the weed and the barnacles on the rocks are dead and bleached.
+- A long shape against the stars, gliding along the cliffs on a moonless night.
 
 ## Combat Strategy
 
-The chengsou fights from the water and with the current behind it. It comes at a boat or a bank at speed, rams with its whole weight behind its head, and seizes and drags under whatever it has struck. It rakes with its forefeet at anyone who tries to hold it on a bank. Its strength is in the flood: in deep, fast water it is quicker than any boat and hard to hit, and it tears a breach in a dike faster than the men on it can fill one. In shallow water or on dry ground it is slow, it cannot ram, and its reach is no more than its jaws and claws.
+The drake fights from darkness and water. It strikes from below or out of a flooded passage, bites and claws, and pulls back into the dark to judge what it has hit. It uses its corrosive breath against a group, then closes on whoever is left standing. It drags what it seizes down into deep water. It does not fight to the death: if a fight goes against it, it goes deep and waits, and heals in the dark, and comes back. It is clever in tight places, fights in the narrow passages where a party cannot spread out, and avoids strong light.
 
 ## Attack Methods
 
 ### Serpent Bite
 
-It drives in head first with the weight of its body behind the blow, then seizes with its hooked teeth and twists, dragging what it holds into the water.
+The drake lunges with its whole length behind its jaws and seizes. The backward teeth hold, and once it has a grip it pulls its victim toward deep water.
 
-### Raking Claws
+### Shadow Claws
 
-A rake of its clawed forefeet, used to tear at a dike or at anyone who stands over it on a bank.
+The forefeet rake with long black claws that cut through cloth, leather and flesh. The drake claws to hold and tear while it bites, and to keep a victim from getting away.
+
+### Corrosive Breath
+
+The drake breathes out a stream of hot, stinking vapor and fluid that blisters skin, eats into leather and pits iron. The burns go on eating into exposed skin for a while after the breath has passed.
 
 ## Special Abilities
 
-### Riding the Flood
+### Shadow Adaptation
 
-In a flooded river it swims faster than any boat can row, and it rides the swell in so that its weight and the water strike a bank together.
+In darkness or murky water the drake is nearly invisible, and in complete darkness it strikes a man who cannot see in the dark before he knows it is there.
 
-### Bank-Breaker
+### Regeneration
 
-Its claws and its weight are suited to earth and timber. A dike or a weir that it reaches does not stand long.
+In darkness or water the drake heals far faster than any natural creature. Sunlight or strong, steady light stops its healing entirely, and a drake kept in light cannot heal at all.
 
-### Low Water
+### Aquatic Propulsion
 
-Out of deep water it is a heavy, slow beast, and it does not leave the river by choice.
+Its long body, its tail and its winglike fins make it much faster in water than any swimmer, and it turns and dives where nothing that walks can follow.
+
+### Gliding Flight
+
+Out of the water the drake spreads its fins and lifts itself into the air, slowly and heavily, and glides along cliffs and over the water on dark nights.
+
+### Light Aversion
+
+The drake shuns strong light. A bright lamp, a fire or a lit blessing held up in its face drives it back into the dark and keeps it from healing.
 
 ## Attributes
 
@@ -333,37 +368,8 @@ Aura
 Will
 : 15-18 (1d4+14)
 
-Creativity
-: 11-14 (1d4+10)
-
 Reasoning
 : 9-12 (1d4+8)
 
-## Plot Hooks
-
-1. **The banks unmended.** The corvée of a river district was taken last season to build a Prince's hall, and the district's dikes have gone a year unmended. The watchers below the mountains have seen the swell, and the magistrate hires a party to hold the worst of the banks until the flood is past.
-2. **The weir.** A town's weir was torn down in the last flood, and without it the town's channels run dry all summer. The magistrate needs it rebuilt before the snowmelt and guarded while the river rises.
-3. **The entry.** A Tanchei registrar wants the chengsou's entry in the register made complete: its length, its weight and the pool where it rests. She hires a party to go upriver and measure it in its sleep.
-
-:::secret {title="What beats the chengsou"}
-
-- **A dam.** It rides the current and goes where the current goes. A channel dammed across its path, or a boom of chained timbers across the river, turns it aside as it turns the water.
-- **A drained channel.** Drawn into a side channel or a breach and stranded there by closing the channel behind it and letting the water out, it is a slow beast on mud and can be killed.
-- **The sacrificed bank.** It goes through the first breach the flood makes and follows the water. A district that breaks its own dike upstream, away from its town, draws the flood and the chengsou with it onto the open fields. The town is saved and that season's harvest on those fields is lost, and the Tanchei record the loss.
-- **Two banks.** Two districts face each other across the river, and a dike broken on one bank saves the other. Each magistrate wants a party to break the other bank's dike before the chengsou arrives, and neither wants the other to know.
-
-:::
-
-## See Also
-
-[[lore-dreadspawncrtr|Khezmelu]]
-: the made creatures, and how they differ from constructs and undead
-
-[[place-tantsouregin|Tantsou Region]]
-: the river basins its river runs through
-
-[[lore-tanchei|Tanchei]]
-: the scholar caste that keeps its entry in the register
-
-[[being-abyssdrk|Abyssdrake]]
-: another made drake of the water, which keeps a drowned ruin
+Creativity
+: 11-14 (1d4+10)

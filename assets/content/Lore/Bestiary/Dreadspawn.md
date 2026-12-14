@@ -120,5 +120,5 @@ SELECT address.slug                   AS _ref,
        description                    AS "Description"
 FROM notes
 WHERE type = 'being'
-  AND data.category = 'dreadspawn'
+  AND list_contains(tags, 'dreadspawn')
 ```
