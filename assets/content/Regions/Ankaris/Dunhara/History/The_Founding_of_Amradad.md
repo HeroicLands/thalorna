@@ -44,7 +44,8 @@ data:
         - which tribes of the confederation settled and which went back to the circuits
         - whether the first Shebarader was ever chosen war-leader by any tribe outside his own confederation
     - id: walls
-      when: ~236
+      when: 235
+      stated: {calendar: commoncal, text: "the spring of 235"}
       kind: raising
       depth: region
       sources: [affiliation-kngdmmrdd, place-tahrodan]
