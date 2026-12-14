@@ -112,6 +112,9 @@ The fire in Kudumel's oldest temple was burning before the empire came to the is
 [[place-taruzelrgn|Taruzel Region]]
 : the regional overview
 
+[[scenario-frtymlsmrd|Forty Miles to the Amradi Shore]]{.show}
+: a scenario: a letter-writer of the caravan courts run across the strait ahead of an inquirer
+
 # The Truth of Kudumel {#truth .secret}
 
 **The underground is three circles, and they talk.** The fire-priests, the sand-diviners and the meditation teachers of the back courts each keep a circle of pupils, and the three circles meet. Once a month, on the night of the new moon, their senior members share a meal in a caravansary near the southern wall whose keeper is a fire-priest's brother, and trade pupils, warnings and what each has learned of the Thordimalon. Some of the hill guides who take caravans across Nishurel are pupils of the sand-diviners. The Thordimalon's chapter pays an informer in the Caravansary Quarter for the names of anyone teaching a practice the Order would claim. The informer is a pupil of the fire-priests, and the names he sells are the names the circles give him.
