@@ -3,7 +3,7 @@ shortcode: henzoshuiwo
 name: {full: Shuiwojai Henzo, en: [Henzo, Lord Henzo, Tiger Lord]}
 type: being
 subType: npc
-description: "The Dauzhwo of Shuiwojai, forty-seven, whose silver has carried the court's budget for three years, who leads the Strait bloc and who wants the vacant office of Teng Ja."
+description: "The Dauzhwo of Shuiwojai, forty-eight, whose silver has carried the court's budget for three years, who leads the Strait bloc and who wants the vacant office of Teng Ja."
 tags: []
 data:
   icon: icon-person
@@ -391,7 +391,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Shuiwojai Henzo is a 47-year-old man who stands 5'10" tall and is of medium build. He has tawny, weathered skin, a square face with a white scar across the left cheek, black hair gone gray at the temples and tied in a lacquered topknot, and dark brown eyes under heavy brows. He wears dark blue silk with salt-white seams and a long sword he does not hand to attendants. He laughs readily, and his eyes do not join in.
+Shuiwojai Henzo is a 48-year-old man who stands 5'10" tall and is of medium build. He has tawny, weathered skin, a square face with a white scar across the left cheek, black hair gone gray at the temples and tied in a lacquered topknot, and dark brown eyes under heavy brows. He wears dark blue silk with salt-white seams and a long sword he does not hand to attendants. He laughs readily, and his eyes do not join in.
 
 # Dossier {#dossier}
 

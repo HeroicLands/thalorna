@@ -61,7 +61,7 @@ The current balance rests on three or four roughly equal Dauzhwo, none willing t
 
 ## Current Situation {#present}
 
-In 640 AF the eight houses that hold their mountains around the Emperor's own wait on one decision. The Emperor [[being-weilengjnch|Weileng]], nineteen and of age, has not conferred the vacant office of Teng Ja, and every domain shapes its year around the vacancy. The Strait bloc of Shuiwojai and Rinjai backs [[being-henzoshuiwo|Shuiwojai Henzo]], whose silver carries the court. The loyalists, Hojujai and Muwojai, hold for the Hojujai heir. Zenjai and Wojai are courted by both, and either one's choice ends the balance among the Nine.
+In 640 AF the eight houses that hold their mountains around the Emperor's own wait on one decision. The Emperor [[being-weilengjnch|Weileng]], twenty and of age, has not conferred the vacant office of Teng Ja, and every domain shapes its year around the vacancy. The Strait bloc of Shuiwojai and Rinjai backs [[being-henzoshuiwo|Shuiwojai Henzo]], whose silver carries the court. The loyalists, Hojujai and Muwojai, hold for the Hojujai heir. Zenjai and Wojai are courted by both, and either one's choice ends the balance among the Nine.
 
 The signs of it are on the roads. Muwojai's garrisons and toll-keepers watch every envoy bound for [[place-lengwou|Lengwou]], and the lords' envoys fill the town's inns ahead of the Dawn Rite, where the seating is the year's political map. [[place-hojai|Hojai]] rumbles, and the omen-readers disagree on what it says of the regent who holds the mountain. In the north the granaries are empty after a winter on half rations.
 
