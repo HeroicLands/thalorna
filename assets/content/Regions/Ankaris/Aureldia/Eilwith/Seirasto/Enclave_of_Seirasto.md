@@ -241,6 +241,10 @@ The war with the Grukar goes on at every edge, as it does every year. The warden
 off the northern and eastern edges since the thaw, and along the Dùnmir road they fight in woods
 that is the Grukar's own.
 
+:::secret
+Seirasto wants the dead of [[place-haulonna|Haulonna]] loosed, so that the hearths can sing the lament to its closing line. The valley lies in [[affiliation-kngdmnrdhm|Nordheim]], where the Nordmen's songs give the fall of the grove to [[affiliation-nahild|Nahild]] and the highland clans mark the edge of the blight with cairns, and the Keeper holds the wood and nothing beyond it.
+:::
+
 ## Arms {#arms}
 
 Walls and armies do not protect Seirasto against travelers. The wood does: a path that leads

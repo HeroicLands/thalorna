@@ -83,6 +83,8 @@ The council's Speaker is [[being-bimigrbdrnt|Bimig Rabad-runát]]. [[being-zamda
 
 :::secret
 The Khazari of Tanv-durákh who serve their turn in the north keep the sigils carved in the wall's northern stretch with those of Garn-guráz. The sigils hold.
+
+Tanv-durákh wants its turns kept for the gate on the western pass, since every turn sent north leaves that gate thinner. The court's party that counts the stronghold among the Elders who ought to be fighting the Chaizho in the broken country would count it otherwise.
 :::
 
 ## Arms {#arms}

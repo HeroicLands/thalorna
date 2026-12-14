@@ -60,6 +60,8 @@ The understanding holds while the realm presses on it. [[affiliation-kankul|K'an
 
 :::secret {title="What the Keeper has not said"}
 The Keeper has watched the edge towns for as long as the understanding has stood, and knows which stands the realm's foresters have marked. The conclave has settled what it does about a hunter who walks in: the paths turn him round. It has not settled what it does about fire, and the Keeper has told no one, the hearths included.
+
+Lirnasto wants the stands the realm's foresters have marked left standing, and the edge towns of [[affiliation-kankul|K'ankul]] held where they are.
 :::
 
 ## Defense {#arms}

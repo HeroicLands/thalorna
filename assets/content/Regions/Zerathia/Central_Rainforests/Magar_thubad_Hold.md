@@ -104,6 +104,7 @@ Master of Works
 ## Current Situation {#present}
 
 :::secret
+Magar-thubád wants to remain a hold no realm can find, and the factor's question about where the Pewaye buy their iron is the first thread toward it.
 
 - **The iron downriver.** A Pewaye trader of the gate sold a machete of the hold's iron at an [[affiliation-empireakhlth|Au'Khelathu]] trading post last season, and the post's factor is asking every river trader where the Pewaye of that river buy their iron. The community has not told the hold, and the council does not know.
 

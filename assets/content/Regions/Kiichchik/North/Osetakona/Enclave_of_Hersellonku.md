@@ -60,6 +60,8 @@ The hunting bands driven south from the far woods are crowding the Pine People's
 
 :::secret {title="What the council has not agreed"}
 The ommenda has met more often since the bands came. It has not agreed to turn them back by force and has not agreed to let them in, and until it agrees the pines do the turning: a hunter is walked in a circle, set down by a lake he has already passed, and sent home. The Mervunno holds the silence while the hearths argue, and the argument is older than the bands, because the hearths disagree on whether the Senali keep these ridges for themselves or for the wood.
+
+Hersellonku wants the hunting bands out of the ridges, and the council has not agreed how far it will go to turn them.
 :::
 
 ## Defense {#arms}

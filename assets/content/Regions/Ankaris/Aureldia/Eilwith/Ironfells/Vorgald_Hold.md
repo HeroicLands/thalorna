@@ -98,6 +98,10 @@ Keeper of the Dead
 - **The conduits.** A conduit above [[place-kalm|Kalm]] failed in the autumn frost and the Master of Works sent engineers down within the week. They mended it and went on to recut a stretch of the old channel no Vardain alive has seen them touch.
 - **The Synod.** The [[affiliation-dunavarsynod|Synod]] of [[affiliation-kingdmdnvr|Dúnavarre]] sent another letter up with the autumn caravan to Vargeit, as it does most years, and the Reeve sent it up to the Gate. The hold has not answered.
 
+:::secret
+Vorgald wants the valleys to keep taking in the people who come over the Sùndòrfells from the thrall-fields of Stormveld, and wants the Reeve's number at the autumn tally to be one the granaries can carry. The Nordmen of Stormveld, who keep those fields and whose thralls try the crossing every summer, stand against it in this.
+:::
+
 ## Holdings {#holdings}
 
 [[place-vorgald|Vorgald]]

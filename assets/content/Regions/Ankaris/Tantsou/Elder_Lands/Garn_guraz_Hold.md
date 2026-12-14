@@ -83,6 +83,8 @@ The council's Speaker is [[being-khardanbntkhbn|Khardan Bant-khubán]]. [[being-
 
 :::secret
 The Khazari of Garn-guráz who serve their turn in the north keep the sigils engraved in the stone of the wall's northern stretch, which the Senali and the Khazari engraved when the Senali grew the wall's living focus. The council cannot send fewer to the north without the sigils going unkept, whatever the Chaizho cost it at home.
+
+Garn-guráz wants its turns on the wall fewer, so that more of its people stand at home against the Chaizho, and it cannot have them while the sigils need keeping.
 :::
 
 ## Arms {#arms}
