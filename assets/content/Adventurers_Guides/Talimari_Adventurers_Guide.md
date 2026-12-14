@@ -67,6 +67,7 @@ Elissara's dredge lies idle forty days each spring under a clause of the city's 
 ## Where to Read Next
 
 - [[lore-flktalimari|Talimari Folk]] for their bodies, their speech, their brood, their bands and their waters
+- [[lore-tlmrrounds|Talimari Rounds and Transport]] and [[lore-tlmrgrnds|Talimari Tended Grounds]] for the animals a band keeps, the routes it follows and the grounds it tends
 - [[lore-talimariclt|Talimari]] for a band's year, the gathering, the law between bands and the courtesies of the waterline
 - [[place-vylarismths|The Mouths]] for the river mouth below Elissara, a nursery and a gathering ground
 - [[place-aelissium|Elissara]] for the city built on it

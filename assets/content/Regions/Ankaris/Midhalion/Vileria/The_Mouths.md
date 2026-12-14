@@ -28,7 +28,7 @@ In the shallows of the side channels and the lagoons stand stones that are not t
 
 **The city.** Elissara's dredge works the main channel from the end of the spring to the autumn, and its stakes and lights are renewed every winter. The city's harbor watch patrols the channel and the Sea Basin and leaves the rest of the Mouths to the province, which leaves it to the marsh.
 
-**The Talimari.** One band holds the Mouths the year round, about thirty Talimari who follow the eels and the mullet through the channels and the lagoons and hire out as pilots at the wet steps below Elissara's [Sea Gate]{.name data-type="place/structure"}. In spring the bands of the coast, the open sea and the lower river come in to the gathering, as many as forty in a good year, and the lagoons hold mothers brooding in the shallows for the weeks of the flood. After the gathering the visiting bands go out again, and the band of the Mouths and the nursery-keepers stay the year with the hatchlings.
+**The Talimari.** One band holds the Mouths the year round, about thirty Talimari who follow the eels and the mullet through the channels and the lagoons and hire out as pilots at the wet steps below Elissara's [Sea Gate]{.name data-type="place/structure"}. In spring the bands of the coast, the open sea and the lower river come in to the gathering, as many as forty in a good year, and the lagoons hold mothers brooding in the shallows for the weeks of the flood. After the gathering the visiting bands go out again, and the band of the Mouths and the nursery-keepers stay the year with the hatchlings. The band keeps [[being-wrdeel|Ward Eels]] at its beds in the outer lagoons, picks the [[being-bdbrr|Bed Borer]] off those beds at every tide, and crosses the salt-meadows between the channels in wet slings carried by [[being-prtgcrb|Portage Crabs]]. Spring is also the season the [[being-sknlmpry|Skin Lamprey]] comes down the river to the nursery shallows.
 
 ## Dangers {#dangers}
 
@@ -69,6 +69,9 @@ No account dates the close season, any more than it dates the charter it sits in
 
 [[lore-talimariclt|Talimari]]
 : the gathering, the nursery season and the bearing-stones
+
+[[lore-tlmrgrnds|Talimari Tended Grounds]]
+: the beds, weirs and reed-beds of the Mouths, and the animals that work them
 
 [[place-vylarianse|Vilérian Sea]]
 : the sea the Mouths open on

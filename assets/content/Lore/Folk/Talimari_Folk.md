@@ -111,7 +111,7 @@ A band tends its grounds as a forager tends a country. Shellfish beds are kept a
 
 ## Their Animals {#animals}
 
-The Talimari keep animals as the land peoples keep the ox, the horse and the dog. Their beasts of burden tow sledges, nets and loads along the bottom and through the water, and carry the wet slings at a long portage. Fast animals carry riders over open water, small ones carry word between bands, and guard and hunting animals keep the grounds and drive the shoals. Lake bands keep different animals from ocean bands and forage differently, and that is one more thing that separates them. Their wolves and locusts are their own as well: the predators and pests of a Talimari range are not the sea monsters human sailors fear. Living materials and trained animals do for the Talimari the work that fire and metal do on land, and their animal-craft is beyond anything humans have.
+The Talimari keep animals as the land peoples keep the ox, the horse and the dog, and each kind has its own note. Their beasts of burden tow sledges, nets and loads: the [[being-hlray|Haul Ray]] along the bottom of the sea, the [[being-rvrhlr|River Hauler]] against a river's current, and the [[being-prtgcrb|Portage Crab]], which carries the wet sling over a long portage. The [[being-searnr|Sea Runner]] carries a rider across open water, and the [[being-crddrtr|Cord Darter]] carries a knotted cord to the band that raised it. The [[being-wrdeel|Ward Eel]] guards a band's beds, weirs and nurseries, and the [[being-shldrvr|Shoal Driver]] drives a shoal into its traps. The predators and pests of a Talimari range are their own as well and are not the sea monsters human sailors fear: the [[being-sknlmpry|Skin Lamprey]] of the rivers and lakes, which fastens to brooding mothers, and the [[being-bdbrr|Bed Borer]], which empties a shellfish bed. Lake bands keep different animals from ocean bands and forage differently, and that is one more thing that separates them. [[lore-tlmrgrnds|Talimari Tended Grounds]] sets out the beds, traps and weirs the animals work, and [[lore-tlmrrounds|Talimari Rounds and Transport]] sets out the routes they travel. Living materials and trained animals do for the Talimari the work that fire and metal do on land, and their animal-craft is beyond anything humans have.
 
 ## The Giants {#giants}
 
@@ -171,6 +171,12 @@ No band is like another, and no Talimari speaks for its people. Every band has i
 
 [[being-talimarignt|Talimari Giant]]
 : the ten-armed beast of the open water kin to the Talimari
+
+[[lore-tlmrgrnds|Talimari Tended Grounds]]
+: the beds, traps, weirs and reed-beds a band tends, and the animals that guard and work them
+
+[[lore-tlmrrounds|Talimari Rounds and Transport]]
+: the routes, trails and portages, and the animals that tow, carry, ride and bear word
 
 [[skill-talimarilng|Talimari Pattern-Speech]]
 : their speech of color and movement

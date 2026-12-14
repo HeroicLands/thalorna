@@ -34,7 +34,7 @@ Provénzia's memory of the sea is colored accordingly. The
 
 ## The Talimari
 
-Ocean bands of the [[lore-flktalimari|Talimari]] come into the gulf in spring on their way to the river mouths of the coast, where they breed, and go out to the cold banks for the summer fish. A ship that hires a Talimari pilot at the gulf's harbor comes in through water its master cannot read.
+Ocean bands of the [[lore-flktalimari|Talimari]] come into the gulf in spring on their way to the river mouths of the coast, where they breed, and go out to the cold banks for the summer fish. A ship that hires a Talimari pilot at the gulf's harbor comes in through water its master cannot read. The bands of the gulf tow their goods along its sandy bottom on sledges behind [[being-hlray|Haul Rays]], and two long furrows running straight across the sand mark where one has passed.
 
 ## Converging Interests {#present}
 

@@ -341,3 +341,6 @@ Creativity
 
 [[lore-seloweclt|Selowe]]
 : the sea-road people, who tell of arms over the outrigger
+
+[[lore-tlmrrounds|Talimari Rounds and Transport]]
+: the routes some bands bend round the waters the giants hunt

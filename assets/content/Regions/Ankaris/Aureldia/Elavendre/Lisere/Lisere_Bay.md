@@ -39,7 +39,7 @@ long and unfriendly, and it is not chiefly about the Varokh.
 
 ## The Talimari
 
-The bay is [[lore-flktalimari|Talimari]] water as well. Its bands follow the herring along both shores, and each spring they come in to the river mouths on the bay to breed. A raider's boat crossing the bay at night passes over bands that watch it go and tell nobody on either shore.
+The bay is [[lore-flktalimari|Talimari]] water as well. Its bands follow the herring along both shores, and each spring they come in to the river mouths on the bay to breed. A raider's boat crossing the bay at night passes over bands that watch it go and tell nobody on either shore. The bands drive the herring into stone traps with packs of [[being-shldrvr|Shoal Drivers]], and a pack that is not called off follows its shoal into the harbor at [[place-sarmelis|Sarmelis]] and through its nets.
 
 ## Converging Interests {#present}
 

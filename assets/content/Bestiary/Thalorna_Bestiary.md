@@ -79,6 +79,22 @@ WHERE type = 'being'
   AND data.category = 'talimari'
 ```
 
+## Talimari Animals
+
+The animals the Talimari keep to tow, carry, ride, guard and hunt, and the pests and predators of their grounds. See [[lore-tlmrgrnds|Talimari Tended Grounds]] and [[lore-tlmrrounds|Talimari Rounds and Transport]].
+
+```sql
+SELECT address.slug                   AS _ref,
+       name.full                      AS "Name",
+       shortcode                      AS "Shortcode",
+       sohl.system.body.weight.base   AS "Weight",
+       sohl.system.body.bodyScaleBase AS "BodyScale",
+       description                    AS "Description"
+FROM notes
+WHERE type = 'being'
+  AND data.category = 'talimari-animal'
+```
+
 ## Goblins
 
 See [[lore-goblinfolk|Goblins]].

@@ -36,7 +36,7 @@ The Aldorathi shore lives off the lake as much as off the land. Its hamlets fish
 
 The western shore uses it less. The free steadings of the Highlands water cattle and horses there, and the reed-cutters of [[place-koldmere|Koldmir]] work the bays at the northern end.
 
-A band of the [[lore-flktalimari|Talimari]] uses it most of all. It follows the char and the eels round the lake through the year, from the reed-beds of the northern bays to the deep water under the western shore, and trades eels and the lake's freshwater pearls for hooks and needles at the slates of the eastern hamlets. Each spring it goes down the gray river past the mills of the Aldorveil to the tidal reach below [[place-greywater|Greiwater]], where its children are born, and comes back up with the yearlings in the summer.
+A band of the [[lore-flktalimari|Talimari]] uses it most of all. It follows the char and the eels round the lake through the year, from the reed-beds of the northern bays to the deep water under the western shore, and trades eels and the lake's freshwater pearls for hooks and needles at the slates of the eastern hamlets. Each spring it goes down the gray river past the mills of the Aldorveil to the tidal reach below [[place-greywater|Greiwater]], where its children are born, and comes back up with the yearlings in the summer. A [[being-rvrhlr|River Hauler]] tows the yearlings and the band's goods up the gray river against the current, and the band sends word to the sea bands and the river bands by [[being-crddrtr|Cord Darter]]. In spring the [[being-sknlmpry|Skin Lamprey]] runs down the same river to the tidal reach, where the band's mothers brood.
 
 Both shores keep the lake's observances. A household that has something to ask leaves bread or a coin at the water's margin at dusk, and the [[affiliation-kngdmldrth|Aldorathi]] court seers read the mists from the shore below Dùnmir castle, as the kings' seers have since before the court came to the city.
 
@@ -64,6 +64,9 @@ At Dùnmir the court waits on the mists. King [[being-aldrikdrthng|Aldrik Drethi
 
 [[lore-flktalimari|Talimari Folk]]
 : the people of the water, whose lake band keeps the lake
+
+[[lore-tlmrrounds|Talimari Rounds and Transport]]
+: the animals the lake band tows and sends word with
 
 [[place-cntrlhghlnds|The Central Highlands]]
 : the upland the lake lies in

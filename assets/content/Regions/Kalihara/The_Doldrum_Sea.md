@@ -30,7 +30,7 @@ The hulls of other ships are part of the danger. A crew that rows across to one 
 
 ## The Talimari
 
-The ocean bands of the [[lore-flktalimari|Talimari]] cross the calms on their rounds, far from any coast, and they feed under the weed. A becalmed crew that sees arms at the weed-line seldom knows whether it has seen a Talimari band or one of the giant beasts kin to them, and the stories it brings home do not distinguish.
+The ocean bands of the [[lore-flktalimari|Talimari]] cross the calms on their rounds, far from any coast, and they feed under the weed. A becalmed crew that sees arms at the weed-line seldom knows whether it has seen a Talimari band or one of the giant beasts kin to them, and the stories it brings home do not distinguish. Crews also tell of a silver line on the water that no ship outruns.
 
 ## Converging Interests {#present}
 

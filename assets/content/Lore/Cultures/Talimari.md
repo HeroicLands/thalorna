@@ -66,7 +66,7 @@ A band's year is a round, and most bands keep the same one for generations.
 - **Autumn** is the grounds. The shellfish beds are harvested by rule, the eel weirs are rebuilt, and the trading with the land people is heaviest, because the band needs metal for the winter's work.
 - **Winter** is the deep water. A band holds close to its best ground, repairs its nets and cordage, and settles its quarrels before the spring.
 
-Bands cross between waters at the portages their routes have always used, and the trails along the bottom are marked by cairns that carry the marks of the bands that keep them. Moving a cairn is a declaration of war.
+Bands cross between waters at the portages their routes have always used, and the trails along the bottom are marked by cairns that carry the marks of the bands that keep them. Moving a cairn is a declaration of war. [[lore-tlmrrounds|Talimari Rounds and Transport]] sets out the routes and the animals that tow, carry and ride along them, and [[lore-tlmrgrnds|Talimari Tended Grounds]] sets out the beds, traps and weirs a band keeps along the way.
 
 ## The Gathering {#gathering}
 
@@ -128,6 +128,8 @@ For a player, the one thing to understand first is that every Talimari was born 
 ## See Also {#see-also}
 
 - [[lore-flktalimari|Talimari Folk]]—their bodies, their speech, their brood and their waters
+- [[lore-tlmrgrnds|Talimari Tended Grounds]]—the beds, traps, weirs and reed-beds a band tends, and the animals that guard and work them
+- [[lore-tlmrrounds|Talimari Rounds and Transport]]—the routes, trails and portages, and the animals that tow, carry, ride and bear word
 - [[doc-talimariadvguide|Talimari Adventurer's Guide]]—a first meeting at the waterline
 - [[place-vylarismths|The Mouths]]—the river mouth of the Vilaris, a nursery and a gathering ground
 - [[skill-talimarilng|Talimari Pattern-Speech]]—how they speak, and the welcome of the water
