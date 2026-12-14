@@ -19,7 +19,7 @@ data:
   socialTies: {being-khardanbntkhbn: friend}
   gender: male
   species: flkkhazar
-  born: "222.063"
+  born: "312.063"
   died: null
   height: 5' 4"
   weight: 160 lbs
@@ -368,7 +368,7 @@ Gisvin is an elder of the house of [Parn-sumád]{.name data-type="affiliation/li
 
 ## Background
 
-Gisvin has laid the foundation of every wall the stronghold has raised for the empire in four centuries, and he refuses a commission for any ground he has not walked. He has laid out the terraces below the cliff twice over, once in his youth and once after the Earthshatter shifted the springs.
+Gisvin has laid the foundation of every wall the stronghold has raised for the empire in more than two centuries, and he refuses a commission for any ground he has not walked. He has laid out the terraces below the cliff twice over, once in his youth and once after the Earthshatter shifted the springs.
 
 He has no taste for the north. The fortresses the court wants raised in the broken country stand on ground the Earthshatter has cracked, and he has said so in writing, in the dry language a Tanchei clerk can file.
 

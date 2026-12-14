@@ -17,7 +17,7 @@ data:
   socialTies: {being-valdantnvgrz: acquaintance, being-rimiktbrslth: acquaintance}
   gender: female
   species: flkkhazar
-  born: "288.041"
+  born: "318.041"
   died: null
   height: 5' 0"
   weight: 135 lbs
@@ -35,7 +35,7 @@ data:
 
 # Appearance {#appearance}
 
-The Elder of Vorgald is a Khazár woman of about three hundred and fifty years, 5'0" and of heavy build, with pale, weathered and lined skin, large fanned ears and three slits on each side of the neck, their edges gone gray and stiff with age. Her digits are stained with ink. At the council of the hold she wears a plain mantle and keeps her house's ledger open before her, the pages flat under the pads of her digits, and she does not turn her head until a question is finished. The ink and the old parchment of the archive hang about her.
+The Elder of Vorgald is a Khazár woman of about three hundred and twenty years, 5'0" and of heavy build, with pale, weathered and lined skin, large fanned ears and three slits on each side of the neck, their edges gone gray and stiff with age. Her digits are stained with ink. At the council of the hold she wears a plain mantle and keeps her house's ledger open before her, the pages flat under the pads of her digits, and she does not turn her head until a question is finished. The ink and the old parchment of the archive hang about her.
 
 # Dossier {#dossier}
 

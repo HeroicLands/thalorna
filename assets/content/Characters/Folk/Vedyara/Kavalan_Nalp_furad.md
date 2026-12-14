@@ -17,7 +17,7 @@ data:
   socialTies: {being-hamaktlghnth: friend, being-darakhtnvgrz: rival}
   gender: male
   species: flkkhazar
-  born: "250.212"
+  born: "315.212"
   died: null
   height: 5' 4"
   weight: 161 lbs
@@ -351,7 +351,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Kavalan Nalp-furád (_kah-VAH-lahn nahlp-foo-RAHD_) is a Khazár man of about three hundred and ninety years, 5'4" and of heavy build, with pale, weathered skin, a pale old scar across the right forearm and two plain iron rings clasped on each upper arm. He has no eyes and no nose, and the whiskers at the slits on each side of his neck have gone white. At the gate he knows each hearth-head by smell before they speak, and he wears a coat of undyed yak wool over a leather jerkin and carries a staff of black iron as tall as he is.
+Kavalan Nalp-furád (_kah-VAH-lahn nahlp-foo-RAHD_) is a Khazár man of about three hundred and twenty-five years, 5'4" and of heavy build, with pale, weathered skin, a pale old scar across the right forearm and two plain iron rings clasped on each upper arm. He has no eyes and no nose, and the whiskers at the slits on each side of his neck have gone white. At the gate he knows each hearth-head by smell before they speak, and he wears a coat of undyed yak wool over a leather jerkin and carries a staff of black iron as tall as he is.
 
 # Dossier {#dossier}
 
@@ -361,7 +361,7 @@ Kavalan is an elder of the house of [Nalp-furád]{.name data-type="affiliation/l
 
 ## Background
 
-Kavalan is near the end of a Khazár life, in his three hundred and ninetieth year. He was named in a good year and apprenticed to the archive, where he learned the hold's records before he learned its gate. He came to the gate in middle life, when the Speaker before him died in the deep, and he has stood there since. He knows the valley's hearth-heads by name, their fathers' names and the yields of their terraces for a hundred years, and the eldest of them brings the valley's word to him at every tally.
+Kavalan is near the end of a Khazár life, in his three hundred and twenty-fifth year. He was named in a good year and apprenticed to the archive, where he learned the hold's records before he learned its gate. He came to the gate in middle life, when the Speaker before him died in the deep, and he has stood there since. He knows the valley's hearth-heads by name, their fathers' names and the yields of their terraces for a hundred years, and the eldest of them brings the valley's word to him at every tally.
 
 :::secret {title="At the council"}
 In the autumn [[being-ourn|Ourn]]{.name}, the eldest of the [Lunvharn]{.name data-type="affiliation"} hearth-heads, brought up the word of a lowland prospector walked back down from the upper fields, and Kavalan carried it to the council. He holds that the valley's way with strangers has kept the hold for longer than the record of any house, and that the hold has no business improving on it.

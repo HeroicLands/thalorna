@@ -17,7 +17,7 @@ data:
   socialTies: {being-likimlkmmln: friend, being-tubaruntbrslth: acquaintance}
   gender: female
   species: flkkhazar
-  born: "240.088"
+  born: "310.088"
   died: null
   height: 5' 0"
   weight: 138 lbs
@@ -351,7 +351,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Valad Ramk-sumád (_VAH-lahd rahmk-soo-MAHD_) is a Khazár woman of about four hundred years, 5'0" and of heavy build, with pale, weathered skin, large fanned ears and three slits on each side of the neck. Her left forearm is ringed with the pale scars of old burns, and a ring of plain iron is clasped on the other arm. At the gate she wears a coat of undyed goat's wool over a leather jerkin, dark with the damp of the gorge, and she carries a staff of black iron whose butt she sets on the stone so that she feels the gate through it. She smells of iron and wet wool.
+Valad Ramk-sumád (_VAH-lahd rahmk-soo-MAHD_) is a Khazár woman of about three hundred and thirty years, 5'0" and of heavy build, with pale, weathered skin, large fanned ears and three slits on each side of the neck. Her left forearm is ringed with the pale scars of old burns, and a ring of plain iron is clasped on the other arm. At the gate she wears a coat of undyed goat's wool over a leather jerkin, dark with the damp of the gorge, and she carries a staff of black iron whose butt she sets on the stone so that she feels the gate through it. She smells of iron and wet wool.
 
 # Dossier {#dossier}
 
@@ -361,7 +361,7 @@ Valad is an elder of the house of [Ramk-sumád]{.name data-type="affiliation/lin
 
 ## Background
 
-Valad is at the far end of a Khazár life, in her four hundredth year. She learned the forge before she learned the course, and the burns on her arm are from the years she spent at a quenching trough before her house called her back to its own craft. She raised stairs and channel walls in the gorge for thirty years, and she knows every course of stone between the gate and the river. She came to the gate when the Speaker before her went out to another hold with his work in order.
+Valad is at the far end of a Khazár life, in her three hundred and thirtieth year. She learned the forge before she learned the course, and the burns on her arm are from the years she spent at a quenching trough before her house called her back to its own craft. She raised stairs and channel walls in the gorge for thirty years, and she knows every course of stone between the gate and the river. She came to the gate when the Speaker before her went out to another hold with his work in order.
 
 Her house keeps the hold's account of the year its water failed, when the timber it had brought up for its own line was given to the gate. She holds that the gift was the house's best entry in the record, and that the gate's gardens are as much the hold's work as any hall in the rock.
 

@@ -17,7 +17,7 @@ data:
   socialTies: {being-kavalannlpfrd: friend, being-darakhtnvgrz: rival}
   gender: female
   species: flkkhazar
-  born: "300.140"
+  born: "325.140"
   died: null
   height: 5' 0"
   weight: 132 lbs
@@ -350,7 +350,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Hamak Talg-hunáth (_HAH-mahk tahlg-hoo-NAHTH_) is a Khazár woman of about three hundred and forty years, 5'0" and of heavy build, with pale, rough skin and a band of lime-white paint on each forearm. She has no eyes and no nose, and her fan ears tip toward any wall she passes. The opposed digit of her right hand is flattened broad by years on the sounding hammer, which she wears on a cord around her neck. She knows the channels by the ground under her pads and by the note the hammer rings back, and she wears a coat of felted wool stiff with the lime of the channels.
+Hamak Talg-hunáth (_HAH-mahk tahlg-hoo-NAHTH_) is a Khazár woman of about three hundred and fifteen years, 5'0" and of heavy build, with pale, rough skin and a band of lime-white paint on each forearm. She has no eyes and no nose, and her fan ears tip toward any wall she passes. The opposed digit of her right hand is flattened broad by years on the sounding hammer, which she wears on a cord around her neck. She knows the channels by the ground under her pads and by the note the hammer rings back, and she wears a coat of felted wool stiff with the lime of the channels.
 
 # Dossier {#dossier}
 

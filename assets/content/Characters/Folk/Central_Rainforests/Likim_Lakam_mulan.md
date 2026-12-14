@@ -17,7 +17,7 @@ data:
   socialTies: {being-valadrmksmd: friend, being-tubaruntbrslth: friend}
   gender: female
   species: flkkhazar
-  born: "290.214"
+  born: "320.214"
   died: null
   height: 5' 0"
   weight: 140 lbs
@@ -348,7 +348,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Likim Lakam-mulán (_LEE-keem lah-kahm-moo-LAHN_) is a Khazár woman of about three hundred and fifty years, 5'0" and of heavy build, with pale, leathery skin that rarely meets the sun, large fanned ears and three slits on each side of the neck. Her digits are stained black to the second joint with the archive's ink. She wears a long coat of dark felt, and a small bronze lamp hangs from her belt. Her mood goes before her in her scent, and a low rumble from her chest answers a question before she speaks.
+Likim Lakam-mulán (_LEE-keem lah-kahm-moo-LAHN_) is a Khazár woman of about three hundred and twenty years, 5'0" and of heavy build, with pale, leathery skin that rarely meets the sun, large fanned ears and three slits on each side of the neck. Her digits are stained black to the second joint with the archive's ink. She wears a long coat of dark felt, and a small bronze lamp hangs from her belt. Her mood goes before her in her scent, and a low rumble from her chest answers a question before she speaks.
 
 # Dossier {#dossier}
 

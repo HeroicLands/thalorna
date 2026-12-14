@@ -19,7 +19,7 @@ data:
   socialTies: {being-zamdangnvhmk: rival, being-murugvldskr: friend}
   gender: female
   species: flkkhazar
-  born: "304.198"
+  born: "340.198"
   died: null
   height: 5' 0"
   weight: 122 lbs
