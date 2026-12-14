@@ -16,7 +16,7 @@ data:
       depth: region
       sources: [affiliation-jenchaiempr, affiliation-hojujaidmn, place-zojai]
       summary: >-
-        The Emperor confers the office of Teng Ja, Heaven's Blade, on the Dauzhwo of Hojujai, Henwo. For sixteen years Henwo is the lord the other lords obey. He speaks for the Emperor to them, keeps the peace between the houses by force, and forwards the rice of the court estates to the court that depends on him.
+        The Emperor, Fuzo, confers the office of Teng Ja, Heaven's Blade, on the Dauzhwo of Hojujai, Henwo. This is a conferral of an office, not the accession of an Emperor: the throne is not in question, and the office runs from the conferral to Henwo's death. For sixteen years Henwo is the lord the other lords obey. He speaks for the Emperor to them, keeps the peace between the houses by force, and forwards the rice of the court estates to the court that depends on him.
       standing: attested
       where:
         locus: [place-zojai]
@@ -98,6 +98,19 @@ The court was ready to confer the office on the regency. [[affiliation-shuiwojai
 The office has stood vacant since the peace, and the race to fill it is the realm's central contest. The Strait, which is Shuiwojai and the lesser island's [[affiliation-rinjaidmn|Rinjai Domain]], wants [[being-henzoshuiwo|Shuiwojai Henzo]] named Teng Ja. The loyalists, Hojujai and Muwojai, want it for the Hojujai heir when he comes of age, or for nobody. Henzo's silver has covered the shortfall in the court's budget for three years, and the court is in his debt. He has petitioned for the office, and Weileng has answered with a sealed letter ([[affiliation-shuiwojaidmn|Shuiwojai Domain]]). [[affiliation-wojaidmn|Wojai Domain]] and [[affiliation-zenjaidmn|Zenjai Domain]] belong to neither bloc, and either joining one ends the balance. The Emperor confers the office, and he is nineteen years old and of age. The houses are testing whether he rules or is ruled.
 
 **What it left.** An office nobody holds, two blocs that each have the numbers to lose the realm and not to win it, and a young Emperor who has the one thing left to confer.
+
+## The Emperors {#emperors}
+
+The realm keeps no regnal count and no dynasty calendar, so its reigns are known by the years the notes give in AF and by who followed whom. Where the notes name no Emperor or no year, the table says so.
+
+| Emperor                                                                                         | Reign                                                                                                                                  | Source                                                                         | Standing                                                            |
+| ----------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------- |
+| The imperial governor who led the Secession (name not recorded)                                 | Begins at the Secession, about 280 BF; the end is not recorded                                                                         | [[lore-jenchaiscs\|The Secession of Jenchai]]                                  | Claimed descent; the name is not recorded                           |
+| The Emperors of the unbroken line between the governor and Fuzo (names and reigns not recorded) | Not recorded                                                                                                                           | This note                                                                      | The islanders claim the line is unbroken; no Emperor of it is named |
+| [[being-fuzoretired\|Fuzo]] (Calm Dragon), known only by his vow name                           | Accession year not recorded; he "held it for decades" and conferred the office of Teng Ja in 613 AF; abdicated in 632 AF and took vows | [[being-fuzoretired\|Fuzo]]; [[lore-empseatwar\|The War of the Empty Seat]]    | Attested for 613 and 632 AF; the start of the reign is not recorded |
+| [[being-weilengjnch\|Weileng]] (Jade Dawn), style Rongleng Tengzhei                             | Enthroned in 632 AF at eleven; reigning in 640 AF                                                                                      | [[being-weilengjnch\|Weileng]]; [[lore-empseatwar\|The War of the Empty Seat]] | Attested; reigning                                                  |
+
+The one holder of the office of Teng Ja the notes name is [[being-henwohojujai|Hojujai Henwo]], from 613 to 629 AF. It is an office the Emperor confers, not a throne, and it has stood vacant since 629 AF.
 
 ## See Also {#see-also}
 

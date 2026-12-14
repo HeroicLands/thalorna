@@ -387,6 +387,16 @@ sohl:
         strMod: "-5 * floor((str - 10) / 2)"
         disabled: false
     defaultCombatGroup: null
+  events:
+    - id: succession
+      when: 620
+      kind: accession
+      depth: local
+      sources: [affiliation-shuiwojaidmn]
+      summary: >-
+        Shuiwojai Henzo becomes Dauzhwo of Shuiwojai at twenty-eight. In the years that follow he builds the largest fleet of the eight houses.
+      standing: attested
+      who: [{ref: being-henzoshuiwo, role: actor}]
 ---
 
 # Appearance {#appearance}

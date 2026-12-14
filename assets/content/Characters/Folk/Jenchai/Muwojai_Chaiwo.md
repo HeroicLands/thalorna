@@ -384,6 +384,16 @@ sohl:
         strMod: "-5 * floor((str - 10) / 2)"
         disabled: false
     defaultCombatGroup: null
+  events:
+    - id: succession
+      when: 615
+      kind: accession
+      depth: local
+      sources: [affiliation-muwojaidmn]
+      summary: >-
+        Muwojai Chaiwo becomes Dauzhwo of Muwojai at thirty-seven. His father leaves him the patent, the roads and the Weiju, who keep the court's strongroom at Tsaimu.
+      standing: attested
+      who: [{ref: being-chaiwomuwoj, role: actor}]
 ---
 
 # Appearance {#appearance}
