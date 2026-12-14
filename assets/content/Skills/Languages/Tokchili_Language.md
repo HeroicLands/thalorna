@@ -17,10 +17,10 @@ data:
     - name: "Fire, maize and mound"
       holds: "The fire every town keeps, the maize that feeds it, and the earth the towns carry up into mounds."
     - name: Rank and office
-      holds: "The standings of the One Fire, from captive to Sun, and the words its offices are built from."
+      holds: "The standings of the One Fire, from stranger to Holder, and the words its offices are built from."
     - name: The stone game and war
       holds: "The rolling-stone game, the falcon dancers and the copper of the war chiefs."
-    - {name: The dead, holds: "The words of a Sun's funeral and of those who die with him."}
+    - {name: The dead, holds: "The words of a Holder's funeral and of those who die with him."}
     - name: The coast
       holds: "Shell, canal and canoe: the words the shell towns of the gulf give the rest of the tongue."
     - {name: Kin and clan, holds: "The beasts the mothers' clans are named for."}
@@ -79,17 +79,17 @@ data:
     - form: tamoli
       class: n
       field: "Rank and office"
-      gloss: "a Noble; one of the ranked lineages below the Suns"
+      gloss: "a Mound House; a lineage that holds a town's mound by feeding its carriers"
       source: {kind: coined}
     - form: amosi
       class: n
       field: "Rank and office"
-      gloss: "an Honored; a commoner raised for a deed"
+      gloss: "a Full-Basket household; one whose earth-account stands above its share"
       source: {kind: coined}
     - form: omika
       class: n
       field: "Rank and office"
-      gloss: "a commoner; one who owes maize, labor and war"
+      gloss: "a Basket household; one that owes maize, labor and war"
       source: {kind: coined}
     - form: ilampo
       class: n
@@ -99,7 +99,7 @@ data:
     - form: poktimala
       class: n
       field: "Rank and office"
-      gloss: "a Mound Chief; the Noble who holds a town from the house on its mound"
+      gloss: "a Mound Chief; the head of the Mound House that holds a town from the house on its mound"
       built: ["pokta", "imala"]
       source: {kind: coined}
     - form: wasilo
@@ -131,7 +131,7 @@ data:
     - form: tiwilo
       class: n
       field: "The dead"
-      gloss: "one who walks with a dead Sun; a funeral attendant who dies with the Sun"
+      gloss: "one who walks with a dead Holder; one of the following who goes into the mound with a Holder, as a cancelled debt collected"
       built: ["tiwa", "-ilo"]
       source: {kind: coined}
     - form: iklilo
@@ -143,13 +143,13 @@ data:
     - form: ompaka
       class: n
       field: "The dead"
-      gloss: "a saying: a knower's cure, spoken under the breath to a sickness or a power, learned for a price"
+      gloss: "a saying: what a knower says low to a sickness while the river mud is on, telling it where it is going"
       built: ["ompa", "-ka"]
       source: {kind: coined}
     - form: lokaka
       class: n
       field: "The dead"
-      gloss: "a seeing stone: a knower's clear stone, held to be a scale from the Water Panther's brow, fed with blood"
+      gloss: "a seeing: what a knower reads in river silt settling in a bowl of water"
       built: ["loka", "-ka"]
       source: {kind: coined}
     - form: koyo
@@ -196,7 +196,7 @@ data:
     - form: hayo
       class: n
       field: Everyday speech
-      gloss: "the sun; also a Sun, one of the paramount house"
+      gloss: "the sun; also a Holder, one of the paramount house"
       concept: "sun"
       source: {kind: coined}
     - form: tokchi
@@ -5808,26 +5808,25 @@ data:
     - {name: amosi, tongue: tokchili, built: ["amosi"]}
     - {name: apiyo, tongue: tokchili, kind: given}
     - {name: Ash, tongue: translation}
-    - {name: Calling of Thunder, tongue: translation}
     - {name: chasise, tongue: tokchili, kind: given}
     - {name: Coal Bearer, tongue: translation}
     - {name: Dark Water, tongue: translation}
+    - {name: Eastern Fire Holder, tongue: translation}
     - {name: Eastern Mothers, tongue: translation}
-    - {name: Eastern Sun, tongue: translation}
     - {name: Falcon Chief, tongue: translation}
     - {name: Falcon Mound, tongue: translation}
+    - {name: Fire Holder, tongue: translation}
     - {name: Fire-Bringer, tongue: translation}
     - {name: Fire-Keeping, tongue: translation}
     - {name: Funeral of the Hundred, tongue: translation}
-    - {name: Going to the River, tongue: translation}
     - {name: Great Shell, tongue: translation}
-    - {name: Great Sun, tongue: translation}
     - {name: hayo, tongue: tokchili, built: ["hayo"]}
     - {name: hayo hanna, tongue: tokchili, built: ["hayo", "hanna"]}
     - {name: hayo hasko, tongue: tokchili, built: ["hayo", "hasko"]}
     - {name: hayo pokta, tongue: tokchili, kind: place, built: ["hayo", "pokta"]}
     - {name: hokpa hosa, tongue: tokchili, kind: place, built: ["hokpa", "hosa"]}
     - {name: hokpa sompiliha, tongue: tokchili, kind: place, built: ["hokpa", "sompiliha"]}
+    - {name: House Mother, tongue: translation}
     - {name: hoyani, tongue: tokchili, kind: given}
     - {name: ichasa, tongue: tokchili, kind: given}
     - {name: ikinko, tongue: tokchili, kind: given}
@@ -5871,7 +5870,6 @@ data:
     - {name: Shell Promise, tongue: translation}
     - {name: shimaya, tongue: tokchili, kind: given}
     - {name: sohiyo, tongue: tokchili, kind: given}
-    - {name: Sun Mother, tongue: translation}
     - {name: tako wasilo, tongue: tokchili, built: ["tako", "wasilo"]}
     - {name: tamoli, tongue: tokchili, built: ["tamoli"]}
     - {name: tamoska, tongue: tokchili, kind: given}
@@ -5902,7 +5900,7 @@ sohl:
   flags: {"thalorna": {lang_family: Tokchili}}
 
 # terran_analog: the Muskogean languages, with Mvskoke (Creek) and Choctaw as the guide for syllable shape, word length and sound weighting. The voiceless l of both is left out, and no word on this page is the Creek, Choctaw or Chickasaw word for its meaning.
-# terran_analog: the coastal accent stands for the Calusa, whose own language is unrecorded; it is given no separate tongue.
+# terran_analog: "motifs: a quicker coastal accent of the same tongue for the shell towns; it is given no separate tongue."
 ---
 
 Tokchili is a tongue of the Tokchili family. Fluency measures the sophistication of expression in Tokchili, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
@@ -5911,9 +5909,9 @@ Tokchili is a tongue of the Tokchili family. Fluency measures the sophistication
 
 Tokchili is the speech of the [[affiliation-tokchiaska|Tokchi Aska]], the One Fire: about 1,500,000 people in the mound towns of the great river valley, the old eastern ranges and the shell islands of the gulf coast. Its name means "of the fire". A speaker of Tokchili is someone whose hearth was lit from the fire on the great mound at [[place-hayopokta|Hayo Pokta]], and the word for the tongue and the word for belonging to the nation are the same word.
 
-Nobody writes it. The One Fire keeps its law, its genealogies and its treaties in memory, and the Keepers of the Fire recite the line of the Suns aloud at every New Fire. The southern city-states write about the One Fire in their own glyphs and call it Ts'uma No'tun, and no Tokchili speaker reads what they write.
+Nobody writes it. The One Fire keeps its law, its genealogies and its treaties in memory, and the Keepers of the Fire recite the line of the Holders aloud at every New Fire. The southern city-states write about the One Fire in their own glyphs and call it Ts'uma No'tun, and no Tokchili speaker reads what they write.
 
-The tongue is spoken in two accents that understand each other easily. The heartland accent of the river towns is the speech of the court, the Keepers and the rolling-stone yards. The coastal accent of the shell towns is quicker and drops the breath before a consonant, so that _hokpa_ (river) comes out nearer _okpa_. The coast also gives the rest of the tongue its words for shell, canal and canoe, and a heartland noble who uses them too freely is mocked at court for sounding like a fisherman.
+The tongue is spoken in two accents that understand each other easily. The heartland accent of the river towns is the speech of the court, the Keepers and the rolling-stone yards. The coastal accent of the shell towns is quicker and drops the breath before a consonant, so that _hokpa_ (river) comes out nearer _okpa_. The coast also gives the rest of the tongue its words for shell, canal and canoe, and a heartland Mound House man who uses them too freely is mocked at court for sounding like a fisherman.
 
 ## How Tokchili sounds
 
@@ -5979,7 +5977,7 @@ Nouns do not change for number. _Talko_ is a town or the towns, and a count or _
 
 Three endings make new words from old ones.
 
-- _-ilo_ makes the doer of a verb, and takes the place of its last vowel: _hapa_ (to keep) gives _hapilo_ (a keeper), and _tiwa_ (to walk) gives _tiwilo_ (one who walks with a dead Sun).
+- _-ilo_ makes the doer of a verb, and takes the place of its last vowel: _hapa_ (to keep) gives _hapilo_ (a keeper), and _tiwa_ (to walk) gives _tiwilo_ (one who walks with a dead Holder).
 - _-li_ makes "of it" or "belonging to it": _tokchi_ (fire) gives _tokchili_ (of the fire), and _koyo_ (shell) gives _koyoli_ (of the shell).
 - _-ka_ makes the state or the thing of a word: _ilampo_ (a captive) gives _ilampoka_ (captivity).
 
@@ -5997,7 +5995,7 @@ Numbers count by tens. _Aska_ (one), _hosa_ (two), _tachi_ (three), _osko_ (four
 
 ## Script and Literacy
 
-Tokchili has no script and no writing tradition. The One Fire keeps its records in memory, and its Keepers of the Fire carry the longest of them: the line of the Suns, the agreements of past Great Suns with the towns, and the count of what each town owes. A notched stick tallies a town's baskets of maize or earth, and a Keeper reads it as a reminder of a count already known.
+Tokchili has no script and no writing tradition. The One Fire keeps its records in memory, and its Keepers of the Fire carry the longest of them: the line of the Holders, the agreements of past Fire Holders with the towns, and the count of what each town owes. A notched stick tallies a town's baskets of maize or earth, and a Keeper reads it as a reminder of a count already known.
 
 The carvings on shell gorgets and copper plates are emblems, never words. A falcon dancer on a gorget names no one; it shows what its wearer belongs to.
 
@@ -6005,7 +6003,7 @@ The parallel readings on these pages transcribe speech. They use the editorial p
 
 ## Naming Traditions
 
-A child is named at the first New Fire after its birth by its mother's brother, who chooses the name and owns the right to change it. A boy's name commonly ends in _-o_ and a girl's in _-a_ or _-i_, but nothing forbids the other ending; [Making names](#making-names) gives the parts a new name is built from. A man earns a war name for a deed, and a war name replaces his child's name in public. Nobody uses a Sun's child name after the Sun takes office; a Great Sun is addressed as _Hayo Hasko_ (Great Sun) and spoken of by the name of his mound.
+A child is named at the first New Fire after its birth by its mother's brother, who chooses the name and owns the right to change it. A boy's name commonly ends in _-o_ and a girl's in _-a_ or _-i_, but nothing forbids the other ending; [Making names](#making-names) gives the parts a new name is built from. A man earns a war name for a deed, and a war name replaces his child's name in public. Nobody uses a Fire Holder's child name after he takes office; he is addressed as _Hayo Hasko_, the Fire Holder, and spoken of by the name of his mound.
 
 Clans are counted through the mother, and each is named for a beast or a power: the Wind (_hoyali_), the Bird (_tasoki_), the Deer (_alopa_), the Bear (_kalamo_) and the Panther (_yohaka_) are the five largest. A clan name is never part of a personal name, and a stranger who asks a person's clan is asking whom the person may marry.
 
@@ -6072,7 +6070,7 @@ ORDER BY position
 
 ### Rank and office
 
-The standings run from the _ilampo_ (captive) to the _hayo_ (Sun), and the offices are built by putting a word before _imala_ (chief) or _hapilo_ (keeper).
+The standings run from the _isaplo_ (stranger) to the _hayo_ (Holder), and the offices are built by putting a word before _imala_ (chief) or _hapilo_ (keeper).
 
 ```sql
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss", built_text AS "Built from"

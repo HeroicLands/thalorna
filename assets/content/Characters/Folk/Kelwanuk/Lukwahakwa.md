@@ -46,7 +46,7 @@ Lukwahakwa, Copper Lifted, is the ninth chief of the [[affiliation-eaglehouse|Ea
 
 The first to hold his name gave the [Killing Feast]{.name data-type="lore/history"} on this beach, and the people of Tsilkasis do not speak of it to guests. The house has sat first on the coast for four generations of chiefs since.
 
-The [[affiliation-bearhouse|Bear House]] of [[place-lamekis|Bear Beach]] has given two feasts in four years that the Eagle House has not matched, and gives a third this winter. Lukwahakwa has broken one copper already to answer the second, and his commoners have worked two summers at the weir and the rendering pits for the feast he has not given. If he cannot answer, the next feast of the coast seats the Bear House first. Tuklaskapala has told him that the Bear House's wealth is beads paid by frightened towns, and that the Eagle House should say so at its feast. Lukwahakwa has answered that the first chiefs of the Eagle House grew rich on captives too, and that a house that asks where its rival's wealth came from invites the same question about its own.
+The [[affiliation-bearhouse|Bear House]] of [[place-lamekis|Bear Beach]] has given two feasts in four years that the Eagle House has not matched, and gives a third this winter. Lukwahakwa has given away the season of one of his weirs already to answer the second, and his commoners have worked two summers at the weir and the rendering pits for the feast he has not given. If he cannot answer, the next feast of the coast seats the Bear House first. Tuklaskapala has told him that the Bear House's wealth is beads paid by frightened towns, and that the Eagle House should say so at its feast. Lukwahakwa has answered that the first chiefs of the Eagle House grew rich on captives too, and that a house that asks where its rival's wealth came from invites the same question about its own.
 
 ## Background
 
@@ -62,7 +62,7 @@ Lukwahakwa is the ninth chief of the Eagle House and carries the weight of it. H
 
 ### Motivation
 
-He wants a feast great enough to answer the Bear House, so that the first seat stays with the Eagle House. He has broken one copper and wants no more to be broken.
+He wants a feast great enough to answer the Bear House, so that the first seat stays with the Eagle House. He has given away one weir for a season and wants to give away no more.
 
 ### Strengths
 
@@ -91,13 +91,13 @@ A tired commons
 ### Companions
 
 - [[being-tuklaskapala|Tuklaskapala]]: His nephew and Seat Holder holds the coast's seat at the Red Stone Compact. The two disagree about saying where the Bear House's wealth comes from.
-- [[being-kwayukapala|Kwayukapala]]: She leads his northern canoes and brings the ivory and furs he needs to answer the Bear House. She thinks ivory is worth more to the house than another broken copper.
-- [[being-kwemlatsuma|Kwemlatsuma]]: The carver of the Raven House made the Eagle House's posts, and Lukwahakwa has ordered a pole of him for the answering feast.
+- [[being-kwayukapala|Kwayukapala]]: She leads his northern canoes and brings the ivory and furs he needs to answer the Bear House. She thinks ivory is worth more to the house than another weir given away for a season.
+- [[being-kwemlatsuma|Kwemlatsuma]]: The carver of the Raven House made the Eagle House's posts, and Lukwahakwa has ordered a post of him for the answering feast.
 
 ### Enemies
 
 - [[being-yaldukita|Yaldukita]]: The chief of the Bear House gives feasts the Eagle House has not matched, and Lukwahakwa wants the first seat to stay where it is.
-- [[being-dusdoltalwa|Dusdoltalwa]]: The chief of the Thunderbird House says his house sat first before the Eagle House climbed past it on canoes it sold.
+- [[being-dusdoltalwa|Dusdoltalwa]]: The chief of the Adze House says his house sat first before the Eagle House climbed past it on canoes it sold.
 
 ### Affiliations
 
@@ -109,5 +109,5 @@ A tired commons
 1. **Gifts from far away.** Lukwahakwa asks the party what its own people give at a feast to shame a rival, and wants some of it brought to Eagle Beach before his answering feast.
 2. **The commoners' summers.** The commoners of the Eagle House have worked two summers for a feast still to be given, and some of them say so aloud. Lukwahakwa asks the party to learn how many will work a third.
 3. **The nephew's speech.** Tuklaskapala means to say at the Eagle House's feast where the Bear House's wealth comes from, whether his uncle permits it or not. Lukwahakwa asks the party to keep his nephew at his place until the gifts are given.
-4. **The pole for the feast.** Lukwahakwa orders a pole from Kwemlatsuma for the answering feast and asks the party to find another carver when Kwemlatsuma says it takes a year.
-5. **Ivory for the answer.** Lukwahakwa asks the party to paddle north with Kwayukapala and see that her canoes come home full, and Kwayukapala asks the party to persuade him to give ivory rather than break a copper.
+4. **The post for the feast.** Lukwahakwa orders a post from Kwemlatsuma for the answering feast and asks the party to find another carver when Kwemlatsuma says it takes a year.
+5. **Ivory for the answer.** Lukwahakwa asks the party to paddle north with Kwayukapala and see that her canoes come home full, and Kwayukapala asks the party to persuade him to give ivory rather than another weir.

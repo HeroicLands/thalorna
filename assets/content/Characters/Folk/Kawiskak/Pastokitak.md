@@ -52,12 +52,12 @@ Pastokitak, Snowshoe Goes Far, is a hunter of the [[affiliation-apowak|Apowak]],
 
 ## Background
 
-Pastokitak runs his own trapline on the band's ground, alone, as the young men do. He was one of the young men on the ice last winter when the family of [Barren-Ground People]{.name data-type="lore/culture"} came starving to the lake and a lodge-shaker of another band named them _mohkisk_. He wanted them driven back onto the barrens, and he was standing with the others when the lake keeper, [[being-osipisa|Osipisa]], stepped onto the ice in front of the strangers and told the story of the [Loon Lake Killing]{.name data-type="lore/history"} from beginning to end.
+Pastokitak runs his own trapline on the band's ground, alone, as the young men do. He was one of the young men on the ice last winter when the family of [Barren-Ground People]{.name data-type="lore/culture"} came starving to the lake and a water-reader of another band named them _mohkisk_. He wanted them driven back onto the barrens, and he was standing with the others when the lake keeper, [[being-osipisa|Osipisa]], stepped onto the ice in front of the strangers and told the story of the [Loon Lake Killing]{.name data-type="lore/history"} from beginning to end.
 
 He has not forgiven her for it, and he has not forgotten the story either. He says now that the family should be taken back to the edge of the barrens before the ice goes out, by people who will see them there safely, and that nobody should lay a hand on them. The young men who stood with him on the ice say he has gone soft. The families who side with Osipisa say he has not changed at all.
 
 :::secret {title="The three days on the trapline"}
-In the last hare winter Pastokitak was caught alone on his trapline by a storm and ate nothing for most of a week. On the last three days he thought of nothing but meat, and he found himself thinking of the band's children in a way he has never told anyone. He came back to camp, ate, and was himself again, and nobody gave him the fat. He believes the ice began in him and went away on its own, and he is afraid of the strangers because he knows exactly what a starving person thinks. He has never said any of this aloud.
+In the last hare winter Pastokitak was caught alone on his trapline by a storm and ate nothing for most of a week. On the last three days he thought of nothing but meat, and when a hare came into his snare he ate it alone, raw, and hid the next one under the snow for himself. He has never told anyone. He came back to camp, ate, and was himself again, and nobody held a serving night for him. He believes he began to go over and came back on his own, and he is afraid of the strangers because he knows exactly what a starving person does. He has never said any of this aloud.
 :::
 
 ## Psyche

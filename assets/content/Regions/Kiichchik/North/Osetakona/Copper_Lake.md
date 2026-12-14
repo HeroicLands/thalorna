@@ -12,7 +12,7 @@ data:
   population: {actual: 0}
   packFolder: osetakona
 
-# terran_analog: Lake Superior, with the Keweenaw Peninsula and Isle Royale for the copper
+# terran_analog: motifs: the largest and coldest of the great lakes, with pure native copper on a peninsula of its shore and on a long island out in the lake
 ---
 
 ## Overview {#overview}
@@ -29,7 +29,7 @@ South and east of the lake the land softens into forest of birch, maple and pine
 
 ## Who Uses It {#who-uses-it}
 
-The Copper People keep seven villages, and their summer camps are scattered along the shore. Each summer, after the [Sap Feast]{.name data-type="lore/gathering"} and the planting, the men of Hammerstone cross to the island in the big canoes and dig. They light fires on the rock and throw cold water on it to crack it, pry the copper out with stones and wooden wedges, and leave tobacco at each pit before they dig. They come home before the autumn storms.
+The Copper People keep seven villages, and their summer camps are scattered along the shore. Each summer, after the [Sap Feast]{.name data-type="lore/gathering"} and the planting, the men of Hammerstone cross to the island in the big canoes and dig. They light fires on the rock and throw cold water on it to crack it, pry the copper out with stones and wooden wedges, and leave sugar at each pit before they dig. They come home before the autumn storms.
 
 At Hammerstone the smiths beat the copper cold into sheets, bars, blades, awls and throat plates. It leaves the lake as lumps, sheets and finished blades, crossing the lakes in the big canoes with furs and wild rice, and comes over the portage at the falls into the [[place-kahsiotargn|Falls Country]]. The Copper People grow maize badly on the thin soil of the shore and buy it from the Birch People with copper.
 
@@ -39,7 +39,7 @@ The lake's storms come up in an hour, its water kills a swimmer with cold before
 
 ## What Is Told {#what-is-told}
 
-The Copper People hold that the copper belongs to the [Great Sturgeon]{.name data-type="lore/deity"} under the lake, and that the pure lumps are scales it has shed, which is why the copper shines and why a digger leaves tobacco at the pit before he takes any. They say a canoe that crosses the Copper Lake without tobacco on the water is a canoe the Sturgeon may tip over. In the faith of the Grove, the [[lore-tiatorenhsa|Answering]], a twist of copper in the sand of the lake is one of the small things a power puts in a person's way. Such a thing is a charm, and like every power it wants something.
+The Copper People hold that the copper belongs to the [Great Sturgeon]{.name data-type="lore/deity"} under the lake, and that the pure lumps are scales it has shed, which is why the copper shines and why a digger leaves sugar at the pit before he takes any. They say a canoe that crosses the Copper Lake without sugar on the water is a canoe the Sturgeon may tip over. In the faith of the Grove, the [[lore-tiatorenhsa|Answering]], a twist of copper in the sand of the lake is one of the small things a power puts in a person's way. Such a thing is a charm, and like every power it wants something.
 
 ## Converging Interests {#present}
 

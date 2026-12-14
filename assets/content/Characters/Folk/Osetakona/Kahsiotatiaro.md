@@ -3,7 +3,7 @@ shortcode: kahsiotatiaro
 name: {full: Kahsiotatiaro}
 type: being
 subType: npc
-description: A grandson of Hammerstone's clan mother, married into a New Clearing longhouse, who stands scout on the village ridges and would have the copper stopped.
+description: A grandson of Hammerstone's kettle holder, married into a New Clearing longhouse, who stands scout on the village ridges and would have the copper stopped.
 tags: []
 data:
   icon: icon-person
@@ -45,7 +45,7 @@ Kahsiotatiaro is a 20-year-old man who stands 5'9" tall with a lean build. He ha
 
 **Age 20. A Hammerstone man married into a New Clearing longhouse, and one of the village's scouts. Wants the copper stopped, and wants to be counted a man of New Clearing.**
 
-Kahsiotatiaro, Looks at the Falls, is a grandson of [[being-kenrisatsiotie|Kenrisatsiotie]], clan mother of the copper smiths of [[place-kahnekwaroten|Hammerstone]]. He grew up at Hammerstone's hearths, and two springs ago he married into a longhouse of [[place-tsiontaha|New Clearing]], the River People's southernmost village, as a man of the [[affiliation-osetakona|Maple People]] goes to live with his wife's clan. That autumn a war party of the [[affiliation-tokchiaska|One Fire]] burned the village, and the war clubs that did it were headed with Hammerstone copper.
+Kahsiotatiaro, Looks at the Falls, is a grandson of [[being-kenrisatsiotie|Kenrisatsiotie]], kettle holder of the copper smiths of [[place-kahnekwaroten|Hammerstone]]. He grew up at Hammerstone's hearths, and two springs ago he married into a longhouse of [[place-tsiontaha|New Clearing]], the River People's southernmost village, as a man of the [[affiliation-osetakona|Maple People]] goes to live with his wife's clan. That autumn a war party of the [[affiliation-tokchiaska|One Fire]] burned the village, and the war clubs that did it were headed with Hammerstone copper.
 
 He helped rebuild the longhouse behind the double palisade, and he stands on the ridges as one of the scouts of the war leader, [[being-tiahwentahkon|Tiahwentahkon]]. At the village's fires he is still the Hammerstone man, and when the copper is spoken of the talk stops while he is there.
 
@@ -55,7 +55,7 @@ What he wants is the copper stopped, and his wife's village to count him as its 
 
 ## Background
 
-He learned the hearths at Hammerstone as a boy and carried charcoal for the smiths, and he knows the weight of a copper plate by the feel of it in his hand. He met his wife at a Green Corn feast at the Kettle and went downriver to her longhouse the next spring. He was on a hunt the night the One Fire came, and he came home to the burned village the following morning.
+He learned the hearths at Hammerstone as a boy and carried charcoal for the smiths, and he knows the weight of a copper plate by the feel of it in his hand. He met his wife at a Sap Feast at the Kettle and went downriver to her longhouse the next spring. He was on a hunt the night the One Fire came, and he came home to the burned village the following morning.
 
 ## Psyche
 
@@ -91,7 +91,7 @@ The scouts of New Clearing, who trust him on the ridges, and his wife's longhous
 
 ### Patrons
 
-- [[being-kenrisatsiotie|Kenrisatsiotie]]: his grandmother, the clan mother of Hammerstone, who wants to know what her grandchildren in the River People's longhouses would have her do before she tells her speaker anything.
+- [[being-kenrisatsiotie|Kenrisatsiotie]]: his grandmother, the kettle holder of Hammerstone, who wants to know what her grandchildren in the River People's longhouses would have her do before she tells her speaker anything.
 - [[being-tiahwentahkon|Tiahwentahkon]]: the war leader of New Clearing, whom he serves as a scout, and who means to raise the young men of New Clearing himself if the council refuses again.
 
 ### Enemies
@@ -106,4 +106,4 @@ None by name. The River People who say that Hammerstone's kin should not eat at 
 
 1. **What the grandchildren would have.** A party sent by Kenrisatsiotie to ask her grandchildren what they would have her do finds Kahsiotatiaro on the ridge above New Clearing. He says stop the copper, and asks the party to carry his answer back without his name on it. Kenrisatsiotie will want to know whose answer it is.
 2. **The young men go south.** If the council refuses again and Tiahwentahkon takes the young men of New Clearing south without consent, Kahsiotatiaro has to choose between going with them, against clubs headed with his grandmother's copper, and staying behind as the Hammerstone man who would not go.
-3. **Beside the River People's speakers.** Tiahwentahkon brings his scouts to the Kettle. If Kahsiotatiaro sits with the River People when they ask for the copper to be stopped, Hammerstone's speaker sees his own clan mother's grandson among them, and Kenrisatsiotie learns her answer from the council rather than from him.
+3. **Beside the River People's speakers.** Tiahwentahkon brings his scouts to the Kettle. If Kahsiotatiaro sits with the River People when they ask for the copper to be stopped, Hammerstone's speaker sees his own kettle holder's grandson among them, and Kenrisatsiotie learns her answer from the council rather than from him.

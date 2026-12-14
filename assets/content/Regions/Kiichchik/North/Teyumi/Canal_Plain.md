@@ -14,7 +14,7 @@ data:
   packFolder: teyumi
   government: teyumi
 
-# terran_analog: the Phoenix basin of the Salt and Gila rivers in southern Arizona, the country of the Hohokam canal builders
+# terran_analog: a hot desert river basin farmed by long hand-dug canals, with water turns allotted by upstream towns
 ---
 
 ## Overview {#overview}
@@ -31,7 +31,7 @@ The canals change all of that. A main canal leaves a river at a head gate of sto
 
 The lowland towns are spread out along the canals, each a scatter of adobe household compounds around a great house on a platform mound. [[place-kenuvahosa|Kenuvahosa]], the Canal House, is the largest, at the head of the main canal of the northern river. Each town that holds a head gate has a canal chief (_kenuvamota_) of its great-house kin, who names the water turns of every household on his canal, and the towns downstream on the same canal take what he lets through.
 
-That makes the plain quarrelsome in a dry year. When the rivers run low in early summer, the upstream towns take water first and the downstream towns wait, and the quarrels go to the chamber elders and then to the canyon feast, where the canyon towns, who have no canals, hear them with a patience the lowlanders find hard to bear. The lowlanders speak their tongue quickly, clipping the long vowels, and the canyon towns say that they plant twice a year because they cannot wait.
+That makes the plain quarrelsome in a dry year. When the rivers run low in early summer, the upstream towns take water first and the downstream towns wait, and the quarrels go to the elders of the canal companies and then to the canyon feast, where the canyon towns, who have no canals, hear them with a patience the lowlanders find hard to bear. The lowlanders speak their tongue quickly, clipping the long vowels, and the canyon towns say that they plant twice a year because they cannot wait.
 
 ## Trade and Danger
 
@@ -41,7 +41,7 @@ The desert begins at the last canal. Southern traders who cross it usually bear 
 
 ## Current Situation {#present}
 
-In a dry year the upstream towns take water first and the downstream towns wait, and the quarrels go to the chamber elders and then to the canyon feast. Every summer a trading party goes west from [[place-kenuvahosa|Kenuvahosa]] over the mountains and along the desert springs to the Shell-Bead People's coast, carrying turquoise and cotton cloth and bringing back shell. The plain grows more cotton than the rest of the nation together. The towns keep signal fires on the rocky hills between the rivers, and a trader who comes up out of the desert at a canal town is fed like any other guest.
+In a dry year the upstream towns take water first and the downstream towns wait, and the quarrels go to the elders of the canal companies and then to the canyon feast. Every summer a trading party goes west from [[place-kenuvahosa|Kenuvahosa]] over the mountains and along the desert springs to the Shell-Bead People's coast, carrying turquoise and cotton cloth and bringing back shell. The plain grows more cotton than the rest of the nation together. The towns keep signal fires on the rocky hills between the rivers, and a trader who comes up out of the desert at a canal town is fed like any other guest.
 
 ## See Also {#see-also}
 

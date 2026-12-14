@@ -11,7 +11,7 @@ data:
     - when: 573
       until: 575
       kind: war
-      depth: region
+      depth: world
       sources:
         - affiliation-kngdmprvnz
         - place-ceravelvale

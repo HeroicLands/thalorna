@@ -3,7 +3,7 @@ shortcode: watotenlargn
 name: {full: Long Grass, tenl: [wato tenla]}
 type: place
 subType: region
-description: "The wet eastern prairie of grass taller than a man, burned every spring to bring the herds, where the Grass People's raiding trails run east to the One Fire and the Maple People and the Red Quarry lies in the north-east."
+description: "The wet eastern prairie of grass taller than a man, burned every spring to bring the herds, where the Grass People's raiding trails run east to the One Fire and the Maple People and the island of the Red Quarry lies in a lake in the north-east."
 tags: [region]
 data:
   culture: tenlayaclt
@@ -14,7 +14,7 @@ data:
   packFolder: tenlaya
   government: tenlaya
 
-# terran_analog: the tallgrass prairie of Iowa, eastern Nebraska, southern Minnesota and the eastern Dakotas, with the prairie fires set by its hunters, the raid trails toward the Mississippian towns, and the Pipestone quarry in its north-east
+# terran_analog: a wet tallgrass prairie, with spring fires set by its hunters to draw the herds, fire-and-pound hunting, raid trails toward the river towns of a mound-building chiefdom, and a neutral quarry on a lake island at its north-eastern edge
 ---
 
 ## Overview {#overview}
@@ -29,13 +29,13 @@ There are no cliffs. The bands of the Long Grass take the herds with fire and wi
 
 ## The Red Quarry
 
-In the north-east, where the grass meets the forest of the [[affiliation-osetakona|Maple People]] and the river country of the [[affiliation-tokchiaska|One Fire]], a low ridge of hard pink rock breaks the prairie. Under it lies the soft red stone of the [Red Quarry]{.name data-type="place/site"}, where the [[affiliation-redstncmpct|Red Stone Compact]] meets each summer and no blood may be shed. The bands of the Long Grass camp nearest to it and know its ground best, and they remember that [Kanwesawi]{.name data-type="being/npc"}, Coyote Runs, the war leader killed there by a One Fire noble, was one of their own. His band still keeps the robe he wore, with the hole in it.
+In the north-east, where the grass breaks into groves and sloughs before the forest of the [[affiliation-osetakona|Maple People]], a shallow lake holds a long island of hard red rock, with a hot spring steaming at its southern end. It is the [Red Quarry]{.name data-type="place/site"}, where the [[affiliation-redstncmpct|Red Stone Compact]] meets each summer and no blood may be shed. The bands of the Long Grass camp nearest to it and know its shore best, and they remember that [Kanwesawi]{.name data-type="being/npc"}, Coyote Runs, the war leader killed there by a One Fire noble, was one of their own. His band still keeps the robe he wore, with the hole in it.
 
 ## The Raid Trails
 
-Raiding is the Long Grass's other harvest. Trails worn by war parties run east out of the grass to the One Fire's western towns, two weeks' walk on foot, and north-east to the villages of the [Birch People]{.name data-type="affiliation"}, the western nation of the Maple People, who raid back and adopt the captives they take. A young man of the Long Grass makes his first coup on one of these trails, and a war leader (_yashenka_) who brings a party home rich gives it all away within a moon and raises another. The towns the bands raid do not strike back at the bands, which have already moved on. They strike back down the river at [[place-henushewan|Henu Shewan]], the Forks, and the other villages that cannot move.
+Raiding is the Long Grass's other harvest. Trails worn by war parties run east out of the grass to the One Fire's western towns, two weeks' walk on foot, and north-east to the villages of the [Birch People]{.name data-type="affiliation"}, the western nation of the Maple People, who raid back for goods and take no captives. A young man of the Long Grass brings home his first deed from one of these trails, and a war leader (_yashenka_) who brings a party home rich gives it all away within a moon and raises another. The towns the bands raid do not strike back at the bands, which have already moved on. They strike back down the river at [[place-henushewan|Henu Shewan]], the Forks, and the other villages that cannot move.
 
-The greatest raiding band of the Long Grass is the Coyote band (Kanweya), whose warriors paint coyotes on their shields. Southern traders who met them first named the whole nation after them, and the Grass People still find that funny. The Coyote band's war leader [[being-kanwewiwe|Kanwewiwe]], Coyote Fights, is Kanwesawi's sister's son, and he has counted more coups on the One Fire than any man alive.
+The greatest raiding band of the Long Grass is the Coyote band (Kanweya), whose warriors paint coyotes on their shields. Southern traders who met them first named the whole nation after them, and the Grass People still find that funny. The Coyote band's war leader [[being-kanwewiwe|Kanwewiwe]], Coyote Fights, is Kanwesawi's sister's son, and he has brought home more deeds from the One Fire's towns than any man alive.
 
 ## Borders and Neighbors
 
@@ -43,11 +43,11 @@ West, the Long Grass ends at the Village River and its villages. East and south-
 
 ## What Moves Through It
 
-Robes, hides and dried meat go east, to the One Fire's towns for shell beads, engraved shell, copper and fine pottery, and to the Maple People for corn, copper and maple sugar, in trade in summer and as plunder in autumn. Captives go both ways. Red stone comes down from the quarry as pipe bowls, carried by delegates and traders under the compact's peace.
+Robes, hides and dried meat go east, to the One Fire's towns for shell beads, engraved shell, copper and fine pottery, and to the Maple People for corn, copper and maple sugar, in trade in summer and as plunder in autumn. Captives go one way, into the grass. Red stone comes off the island only as the pieces that its stone kin wear home.
 
 ## Current Situation {#present}
 
-The Red Stone Compact meets each summer at the Red Quarry in the northeast, and the bands raid and trade with the One Fire's western towns in the same season. Raiding is the grass's other harvest: war trails run east to the One Fire and northeast to the Birch People, who raid back and adopt the captives they take. The Coyote band is the greatest of the raiding bands, and its war leader [[being-kanwewiwe|Kanwewiwe]] has counted more coups on the One Fire than any man alive. Robes, hides and dried meat go east for shell, copper, corn and maple sugar, and red stone comes down from the quarry as pipe bowls under the compact's peace.
+The Red Stone Compact meets each summer at the Red Quarry in the northeast, and the bands raid and trade with the One Fire's western towns in the same season. Raiding is the grass's other harvest: war trails run east to the One Fire and northeast to the Birch People, who raid back for goods and take no captives. The Coyote band is the greatest of the raiding bands, and its war leader [[being-kanwewiwe|Kanwewiwe]] has brought home more deeds from the One Fire's towns than any man alive. Robes, hides and dried meat go east for shell, copper, corn and maple sugar, and red stone comes off the island only as the pieces its stone kin wear home.
 
 ## See Also {#see-also}
 

@@ -14,7 +14,7 @@ data:
   packFolder: osetakona
   government: osetakona
 
-# terran_analog: the Allegheny plateau and the upper Ohio valley, western Pennsylvania and southwestern New York, with the Erie and Monongahela country as models
+# terran_analog: motifs: a high plateau of oak, chestnut and maple cut by steep valleys that widen southward into rich bottomlands, a frontier where farming villages build for war
 ---
 
 ## Overview {#overview}
@@ -25,7 +25,7 @@ A River People village moves every ten to twenty years like any other, and for t
 
 ## Geography
 
-The northern part of the country is a high plateau of oak, chestnut, hickory and maple, with deep soil in the valleys and the springs that feed the rivers. Each river cuts a steep valley as it runs south, and the valleys widen as they go, until the lowest are broad bottomlands with soil as good as any in the north. That bottomland is why the villages move south. A clan mother walking the forest for the next site looks downstream first.
+The northern part of the country is a high plateau of oak, chestnut, hickory and maple, with deep soil in the valleys and the springs that feed the rivers. Each river cuts a steep valley as it runs south, and the valleys widen as they go, until the lowest are broad bottomlands with soil as good as any in the north. That bottomland is why the villages move south. A kettle holder walking the forest for the next site looks for maples first and downstream second.
 
 Below the plateau the valleys open into Ha'nal Shi'lan, the wooded river country that the Grove and the One Fire both claim. Neither holds it. The River People farm its northern valleys and the One Fire's towns its southern ones, and the war parties of both cross the middle.
 
@@ -37,11 +37,11 @@ The River People keep fourteen villages, most of them double-palisaded, and the 
 
 ## What Moves Through It
 
-In peace the rivers carry trade south: copper, furs and maple sugar going down to the One Fire's northern landing, and shell, pots and engraved gorgets coming up. The One Fire's towns have no maples, and they pay for the sugar in shell. In war the same rivers carry raiding parties both ways. Most years have both, the trade in summer under the pipe and the raids in autumn after the pipe kinship lapses.
+In peace the rivers carry trade south: copper, furs and maple sugar going down to the One Fire's northern landing, and shell, pots and engraved gorgets coming up. The One Fire's towns have no maples, and they pay for the sugar in shell. In war the same rivers carry raiding parties both ways. Most years have both, the trade in summer under the stone and the raids in autumn after the stone kinship lapses.
 
 ## Current Situation {#present}
 
-The River People accuse the One Fire of raiding their valleys under cover of pipe kinship, and say so at every council of the [[affiliation-redstncmpct|Red Stone Compact]]. The One Fire answers that the River People's villages are being built on its land. Within the Grove the River People have a second grievance: the copper of the [[place-kahnionrgn|Western Lakes]] goes south to the One Fire and comes back as war clubs, and the Copper People will not agree to stop selling it. The River People's speakers raise the question at every great council, and every great council ends without agreeing.
+The River People accuse the One Fire of raiding their valleys under cover of stone kinship, and say so at every council of the [[affiliation-redstncmpct|Red Stone Compact]]. The One Fire answers that the River People's villages are being built on its land. Within the Grove the River People have a second grievance: the copper of the [[place-kahnionrgn|Western Lakes]] goes south to the One Fire and comes back as war clubs, and the Copper People will not agree to stop selling it. The River People's speakers raise the question at every great council, and every great council ends without agreeing.
 
 ## See Also {#see-also}
 

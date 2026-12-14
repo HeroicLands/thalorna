@@ -44,7 +44,7 @@ Kwayukapala is a 35-year-old woman who stands 5'2" tall with a heavy build. She 
 
 Kwayukapala, Returns from the North, is a noble of the [[affiliation-eaglehouse|Eagle House]] at [[place-tsilkasis|Eagle Beach]], who leads its few big canoes north every midsummer past the glaciers to [[place-simimanik|Trading Shore]], the southernmost village of the [[affiliation-tikupilarit|Ice-Edge People]]. She takes bent cedar boxes, eulachon grease, cedar-bark mats and now and then a sheet of copper, and brings home walrus ivory, fox and wolverine furs, gut parkas and carved bone for the Eagle House's feasts. The trade lasts three days. Neither side sleeps in the other's camp, and the bargaining is done with signs and the few dozen words each has learned of the other's speech, of which she knows more than any other noble of the [[affiliation-kelwanuk|Cedar People]].
 
-The watch on the headland at Trading Shore looks for Cedar war canoes, and has reason to. Kwayukapala comes in trade canoes, lands under the headland where she is expected, and keeps her paddlers on their own side of the beach. She is thirty-five, weather-burned, and impatient with her chief's feasts; she thinks the ivory she brings home is worth more to the Eagle House than another broken copper.
+The watch on the headland at Trading Shore looks for Cedar war canoes, and has reason to. Kwayukapala comes in trade canoes, lands under the headland where she is expected, and keeps her paddlers on their own side of the beach. She is thirty-five, weather-burned, and impatient with her chief's feasts; she thinks the ivory she brings home is worth more to the Eagle House than another weir given away for a season.
 
 This winter the Eagle House must answer the [[affiliation-bearhouse|Bear House]]'s third feast, and its chief, [[being-lukwahakwa|Lukwahakwa]], needs every tusk and fur she can bring. Her canoes take a few passengers who can paddle, and a party that wants to reach the [[place-tikumanikrgn|Ice Coast]], or to come home from it, can earn a place in one.
 
@@ -64,7 +64,7 @@ Kwayukapala is thirty-five, weather-burned and impatient with her chief's feasts
 
 ### Motivation
 
-She wants a road to the north that only the Eagle House can paddle. She believes that ivory buys more for the house than another broken copper does.
+She wants a road to the north that only the Eagle House can paddle. She believes that ivory buys more for the house than another weir given away for a season does.
 
 ### Strengths
 
@@ -80,7 +80,7 @@ A steady hand
 ### Weaknesses
 
 Impatient with the feasts
-: She thinks little of the broken coppers and says so to a chief who needs them.
+: She thinks little of giving the weirs away and says so to a chief who needs them.
 
 A narrow road
 : The Eagle House depends on her for the northern trade, and the loss of her canoes would be a loss of the ivory it needs.
@@ -97,7 +97,7 @@ Mistrusted at the headland
 
 ### Patrons
 
-- [[being-lukwahakwa|Lukwahakwa]]: The chief of the Eagle House needs every tusk and fur she brings to answer the Bear House. She thinks ivory is worth more to the house than another broken copper.
+- [[being-lukwahakwa|Lukwahakwa]]: The chief of the Eagle House needs every tusk and fur she brings to answer the Bear House. She thinks ivory is worth more to the house than another weir given away for a season.
 
 ### Affiliations
 
@@ -110,4 +110,4 @@ Mistrusted at the headland
 2. **Words for the trade.** Kwayukapala wants someone who can learn the Ice-Edge People's speech faster than she has, and offers the party a share of the ivory if it stays a winter at Trading Shore and comes home with words.
 3. **Every tusk.** Lukwahakwa needs every tusk Kwayukapala brings for the answering feast, and a storm has kept her canoes on a beach in the north past their time. The Eagle House sends the party to find them.
 4. **A word to the other traveler.** At midsummer Kwayukapala is away and asks the party to carry word to Tuklaskapala. He asks the party to see her seated beside him when he speaks at the feast.
-5. **Ivory for a copper.** Kwayukapala asks the party to persuade Lukwahakwa to give the ivory rather than break another copper, and Lukwahakwa asks the party to paddle north with her and see that the canoes come home full.
+5. **Ivory for a weir.** Kwayukapala asks the party to persuade Lukwahakwa to give the ivory rather than another weir, and Lukwahakwa asks the party to paddle north with her and see that the canoes come home full.

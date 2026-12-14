@@ -31,7 +31,7 @@ data:
       - level: 3
         title: Old One
         description: >-
-          An old man or woman who eats from the first share of every kill, reads the shoulder blade, names the children at the summer lake, and whose word the fire waits for.
+          An old man or woman who eats from the first share of every kill, reads the water, names the children at the summer lake, and whose word the fire waits for.
     offices:
       Trail-breaker: >-
         The one the band follows: moves it early, chooses where it winters and where it sets its traps along the beaver streams, and leads only as long as those choices keep the band fed.
@@ -51,7 +51,7 @@ The Kopiskak, the Beaver band, are a winter band of the [[lore-kawiskakclt|Spruc
 
 ## How It Is Led {#how-it-is-led}
 
-Kitoskapo has broken the band's trail for eleven winters, and the band has never lost one of its people to hunger under him, because he moves early. The families decide everything else at the evening fire, and the old people's word carries the furthest there. The eldest of them is [[being-wipikwomin|Wipikwomin]], Birch Sings, who reads the shoulder blade for the band and names its children at the summer lake.
+Kitoskapo has broken the band's trail for eleven winters, and the band has never lost one of its people to hunger under him, because he moves early. The families decide everything else at the evening fire, and the old people's word carries the furthest there. The eldest of them is [[being-wipikwomin|Wipikwomin]], Birch Sings, who reads the water for the band and names its children at the summer lake.
 
 ## Range, Wells and Grounds {#range}
 
@@ -77,7 +77,7 @@ The Kopiskak summer at the Beaver Lake with the bands around them, and camp on t
 
 - **The empty lodges.** Tomaskasin wants companions to walk the beaver streams with him at the thaw and count the lodges, so that the band knows what it has before the lake asks.
 - **The strangers' word.** Kitoskapo wants the Barren-Ground band he sheltered found at the edge of the barrens and asked, in front of witnesses, which streams its hunters trapped.
-- **The keeper's due.** Wipikwomin wants beaver bones gathered from every stream the strangers trapped and returned to the water, so that the keeper of the beaver hears that the band is sorry.
+- **The keeper's due.** Wipikwomin wants every trap the strangers left found and pulled from the band's streams before the thaw, so that the keeper of the Beaver Lake hears that the band is sorry.
 
 ## See Also {#see-also}
 

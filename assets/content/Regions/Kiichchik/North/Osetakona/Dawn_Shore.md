@@ -14,7 +14,7 @@ data:
   packFolder: osetakona
   government: osetakona
 
-# terran_analog: the lower St. Lawrence and the Gulf of St. Lawrence, with the St. Lawrence Iroquoian villages of Stadacona and Hochelaga, and the coasts of Maine and the Maritimes
+# terran_analog: motifs: the wide lower reach and estuary of a great river opening into a gulf, with fishing coves, rocky headlands and longhouse villages on its terraces
 ---
 
 ## Overview {#overview}
@@ -37,13 +37,13 @@ The Dawn People keep nine palisaded villages along the river and three on the sh
 
 ## What Moves Through It
 
-The river carries the Dawn People's goods west: dried eel and fish, seal oil, clams, and the shells of the whelk and the clam from which the white and purple beads of the memory belts are cut. Every bead in every belt of the Grove began as a shell on this shore, and the Dawn People's bead makers are the best in the north. Copper and maize come east in return, by way of the Falls Country.
+The river carries the Dawn People's goods west: dried eel and fish, seal oil, clams, and the shells of the whelk and the clam from which white and purple beads are cut. Nearly every bead in the Grove began as a shell on this shore, most of them go into the ground with the dead, and the Dawn People's bead makers are the best in the north. Copper and maize come east in return, by way of the Falls Country.
 
 Nothing comes from the sea. Twice in twenty-one summers a strange boat has come out of it, and the second time the men in it burned a village and carried four people away. The Dawn People now keep watchers on the headlands from the thaw to the first snow, with signal fires laid ready, and a smoke on a headland empties the coves in an afternoon.
 
 ## Current Situation {#present}
 
-The Dawn People want the Grove to treat the sea as a border. They have asked the great council for warriors to hold the coves and for the next Kettle to stand nearer the shore, so that the council can see what it is deciding about. The western nations, a month's paddle away, answer that one boat in twenty-one years is not a war. The Dawn People answer that the boat came back, and that the council will hear about the third one from them too. The Grove has carried the same question to the [[affiliation-redstncmpct|Red Stone Compact]], and there it meets its own answer: three summers ago, when the [[affiliation-teyumi|Turquoise People]] sent the pipe against a southern war party, the Grove did not smoke.
+The Dawn People want the Grove to treat the sea as a border. They have asked the great council for warriors to hold the coves and for the next Kettle to stand nearer the shore, so that the council can see what it is deciding about. The western nations, a month's paddle away, answer that one boat in twenty-one years is not a war. The Dawn People answer that the boat came back, and that the council will hear about the third one from them too. The Grove has carried the same question to the [[affiliation-redstncmpct|Red Stone Compact]], and there it meets its own answer: three summers ago, when the [[affiliation-teyumi|Turquoise People]] sent its summons against a southern war party, the Grove did not cross.
 
 ## See Also {#see-also}
 

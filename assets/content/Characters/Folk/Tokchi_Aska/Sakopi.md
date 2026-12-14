@@ -3,7 +3,7 @@ shortcode: sakopi
 name: {full: Sakopi}
 type: being
 subType: npc
-description: "The Keeper of the Yard at Hayo Pokta, who holds the wagers and judges the throws when the towns' champions play the rolling-stone game before the Great Sun."
+description: "The Keeper of the Yard at Hayo Pokta, who holds the wagers and judges the bowls when the towns' champions play the rolling-stone game before the Fire Holder."
 tags: []
 data:
   icon: icon-person
@@ -45,14 +45,14 @@ Sakopi is a 50-year-old man who stands 5'7" tall with a heavy build. He has brow
 
 **Age 50. Keeper of the Yard at Hayo Pokta. Wants the matches played and the wagers paid.**
 
-Sakopi, Stone Rolls, is the Keeper of the Yard (_Sakko Hapilo_) of [[place-hayopokta|Sun Mound]], the great yard of beaten clay below the great mound of the [[affiliation-tokchiaska|One Fire]]. He keeps the yard for the rolling-stone game, holds the wagers and judges the throws, and in the Stone Season after the harvest, when the towns send their champions to play before the Great Sun, he holds more wagers than anyone in the nation. A Keeper of the Yard holds a share of each town's power, and Sakopi holds a share of the nation's.
+Sakopi, Stone Rolls, is the Keeper of the Yard (_Sakko Hapilo_) of [[place-hayopokta|Sun Mound]], the great yard of beaten clay below the great mound of the [[affiliation-tokchiaska|One Fire]]. He keeps the yard for the rolling-stone game, holds the wagers and judges the bowls, and in the Stone Season after the harvest, when the towns send their champions to play before the Fire Holder, he holds more wagers than anyone in the nation. A Keeper of the Yard holds a share of each town's power, and Sakopi holds a share of the nation's.
 
 ## Background
 
-He is a Noble by birth and was a fair player in his youth, never a champion. He has kept the great yard for fifteen years, and the Mound Chiefs who come for the great council in the Stone Season settle their rivalries through their champions on his clay. This season the Great Sun, [[being-opahiko|Opahiko]], is old, and the towns are wagering on more than the game.
+He was born to a Mound House and was a fair player in his youth, never a champion. He has kept the great yard for fifteen years, and the Mound Chiefs who come for the great council in the Stone Season settle their rivalries through their champions on his clay. This season the Fire Holder, [[being-opahiko|Opahiko]], is old, and the towns are wagering on more than the game.
 
 :::secret {title="The heir's wager"}
-Mound Chiefs have placed wagers with Sakopi on whom the Sun Mother names as heir, the Falcon Chief or her sister's son, and the wagers are large enough that a town's coal could turn on them. Sakopi holds them in his storehouse under other names. Wagering on the Great Sun's death is a crime against the fire, and if it is known that he holds them, he goes into the earth with the old Great Sun's following.
+Mound Chiefs have placed wagers with Sakopi on whom the House Mother names as heir, the Falcon Chief or her sister's son, and the wagers are large enough that a town's coal could turn on them. Sakopi holds them in his storehouse under other names. Wagering on the Fire Holder's death is a crime against the fire, and if it is known that he holds them, he goes into the earth with the old Fire Holder's following.
 :::
 
 ## Psyche
@@ -67,7 +67,7 @@ He wants the matches played and the wagers paid, and his share taken from each.
 
 ### Strengths
 
-Every Mound Chief trusts his scale and his eye for a throw.
+Every Mound Chief trusts his scale and his eye for a bowl.
 
 ### Weaknesses
 
@@ -81,7 +81,7 @@ He cannot refuse a large wager.
 
 ### Patrons
 
-- [[being-opahiko|Opahiko]]: the Great Sun whose yard he keeps.
+- [[being-opahiko|Opahiko]]: the Fire Holder whose yard he keeps.
 
 ### Enemies
 

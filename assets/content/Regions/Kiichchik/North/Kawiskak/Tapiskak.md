@@ -31,7 +31,7 @@ data:
       - level: 3
         title: Old One
         description: >-
-          An old man or woman who eats from the first share of every kill, reads the shoulder blade, remembers the rule that opens the trade with food, and whose word the fire waits for.
+          An old man or woman who eats from the first share of every kill, reads the water, remembers the rule that opens the trade with a meal, and whose word the fire waits for.
     offices:
       Trail-breaker: >-
         The one the band follows: chooses where it winters and when it goes north to the treeline, leaves the copper trade to the one who has always made it, and leads only as long as the band is fed.
@@ -59,7 +59,7 @@ The band's winter ground runs north from the Copper Lake almost to the edge of t
 
 ## Relations {#relations}
 
-The Tapiskak have traded with the Barren-Ground band from the hills above the Copper River for as long as their old people remember. Each late summer the two meet at the treeline, the Tapiskak give the gift of food that opens the trade, and the copper changes hands for gum, bark and shafts. The copper goes south from the Copper Lake from band to band, to the Fish Lake and the [[affiliation-tenlaya|Grass People]], and to the villages of the Pine People of the [[affiliation-osetakona|Maple People]], and the Tapiskak are known by name in camps far to the south where none of them has been.
+The Tapiskak have traded with the Barren-Ground band from the hills above the Copper River for as long as their old people remember. Each late summer the two meet at the treeline, the Tapiskak cook the meal that opens the trade and eat it with the Barren-Ground band, and the copper changes hands for gum, bark and shafts. The copper goes south from the Copper Lake from band to band, to the Fish Lake and the [[affiliation-tenlaya|Grass People]], and to the villages of the Pine People of the [[affiliation-osetakona|Maple People]], and the Tapiskak are known by name in camps far to the south where none of them has been.
 
 ## History {#history}
 

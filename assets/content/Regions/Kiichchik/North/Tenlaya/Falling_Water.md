@@ -16,7 +16,7 @@ data:
   packFolder: tenlaya
   notes: "Falling Water: the salmon falls of the Root Fields and their summer camp, where the western bands take fish from platforms over the water and trade with the Cedar People's summer traders, who have brought a captive to sell."
 
-# terran_analog: Celilo Falls on the Columbia, the great fishing and trading place of the Plateau peoples, with its dip-net platforms, its first-salmon rite and its summer trade fair
+# terran_analog: "a great salmon falls on a plateau river, with family-owned dip-net platforms, fish dried in the gorge wind and a summer trade fair where the plains and the coast meet"
 ---
 
 ## Overview {#overview}
@@ -29,15 +29,15 @@ The salmon come up the river from the sea in runs, one after another, from early
 
 The platforms belong to families, and pass from father to son. A family lets kin and guests fish from its platform, and anyone who asks is given a turn, but the first fish of each day goes to the family. The women of the camp clean the fish, split them and dry them on racks in the wind off the gorge, and pound the dried fish into a meal that keeps for years.
 
-## The First Fish
+## Lashing the Platforms
 
-Nobody fishes until the first salmon of the year is caught and eaten. When the scouts at the foot of the gorge send word that the fish are coming, the bundle keeper (_chekanka_) of the falls band catches one fish from the oldest platform, cooks it on a fire of driftwood, and shares it in tiny pieces among everyone in the camp. Its bones are put back in the river, whole and in order, with the head pointing upstream, so that it can go home and tell the others it was treated well. Then the fishing begins.
+Nobody fishes in a summer until every platform over the falls is standing. When the scouts at the foot of the gorge send word that the fish are coming, the whole camp goes out onto the rocks, and every family's platform is lashed by every family together, beginning at the oldest rock and working out to the newest, with the poles passed hand to hand over the white water. It takes days, and the fish mass below the ledge the whole time. A family that dips a net before the last platform is lashed is put off the rocks for the summer. Then the fishing begins.
 
 ## The Trading
 
-The falls are the great market of the west. The western bands bring dried salmon, salmon oil, roots and berries; bands from the [[place-wehioshtergn|Cairn Plain]] come over the passes with robes, dried bison meat and red-painted rawhide cases; the [[affiliation-kelwanuk|Cedar People]]'s traders come over the coast range with shell, dried sea fish, carved horn spoons and cedar boxes. People gamble for days at the hand game, singing to confuse the guesser, and lose robes, bows, lodge covers and, once in a while, a dog team. A trade at the falls is binding once both sides have eaten together.
+The falls are the great market of the west. The western bands bring dried salmon, salmon oil, roots and berries; bands from the [[place-wehioshtergn|Cairn Plain]] come over the passes with robes, dried bison meat and red-painted rawhide cases; the [[affiliation-kelwanuk|Cedar People]]'s traders come over the coast range with shell, dried sea fish, carved horn spoons and cedar boxes. People gamble for days at the hand game, singing to confuse the guesser, and lose robes, bows, lodge covers and, once in a while, a dog team. A trade at the falls is binding once both sides have torn a strip of dried salmon between them and eaten their halves.
 
-The western bands' head at the falls is [[being-tashusawi|Tashusawi]], Wind Runs, the oldest man of the falls band, who owns the platform where the first fish is taken. He settles quarrels over platforms and keeps the peace of the trading, and his word holds because his band owns the best rocks on the river.
+The western bands' head at the falls is [[being-tashusawi|Tashusawi]], Wind Runs, the oldest man of the falls band, who owns the oldest platform on the falls, the first lashed each summer. He settles quarrels over platforms and keeps the peace of the trading, and his word holds because his band owns the best rocks on the river.
 
 ## The Present {#present}
 
@@ -56,4 +56,4 @@ The girl is [[being-sitiqkal|Sitiqkal]], and nobody at the falls has asked her a
 : the coast traders who come over the passes
 
 [[lore-nipanheshehin|Earth's Breath]]
-: the faith, and the rite of the first fish
+: the faith, and the lashing of the platforms

@@ -3,7 +3,7 @@ shortcode: lshnty
 name: {full: "Loshantiyu"}
 type: being
 subType: npc
-description: "A Grass People delegate named by the council of the Red Stone Compact to live at the quarry until the next summer, who admits those who come to cut stone and holds them to its peace."
+description: "A Grass People delegate named by the council of the Red Stone Compact to live at the quarry until the next summer, who rows every party across for its night on the island and holds them to its peace."
 tags: []
 data:
   icon: icon-person
@@ -33,19 +33,19 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["a red stone pipe carved with horses"]
+    extra_features: ["a piece of red stone on a cord at his neck"]
   packFolder: kiichchiktenlaya
 ---
 
 # Appearance {#appearance}
 
-Loshantiyu is a 40-year-old man who stands 5' 6" tall with a medium build. He has tawny, weathered skin, short black hair, and black eyes under straight brows in a square face. He carries a red stone pipe carved with horses.
+Loshantiyu is a 40-year-old man who stands 5' 6" tall with a medium build. He has tawny, weathered skin, short black hair, and black eyes under straight brows in a square face. He wears a piece of red stone on a cord at his neck.
 
 # Dossier {#dossier}
 
 **Age 40. Keeper of the Quarry. Wants a peaceful summer and the stone cut without blood.**
 
-Loshantiyu is the Keeper of the Quarry of [[affiliation-redstncmpct|the Red Stone Compact]], a delegate of the [[affiliation-tenlaya|Grass People]] named by the council to live at the quarry until the next summer. He admits those who come to cut stone and holds them to its peace, and he turns away anyone who bleeds. The post passes to a different nation each year, and this year it is his.
+Loshantiyu is the Keeper of the Quarry of [[affiliation-redstncmpct|the Red Stone Compact]], a delegate of the [[affiliation-tenlaya|Grass People]] named by the council to live on the island of the quarry until the next summer. He keeps the boats that cross to it, though his own people have no boats fit for the lake, rows every party across for its night in the spring, admits those who come to cut stone and holds them all to its peace, and he turns away anyone who bleeds. The post passes to a different nation each year, and this year it is his.
 
 ## Background
 
@@ -91,4 +91,4 @@ Raiders who would use the quarry as a base.
 ## Plot Hooks
 
 1. **A nosebleed.** A One Fire trader has bled on the quarry, and Loshantiyu asks a party to see him off the ground before anyone calls it a breach.
-2. **A stranger's pipe.** A stranger has asked to smoke the red pipe and gives no home, and he wants somebody to learn who he is.
+2. **A stranger's crossing.** A stranger has asked to cross for a night in the spring and gives no home, and he wants somebody to learn who he is.

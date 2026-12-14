@@ -4,7 +4,7 @@
 
 **Places**
 
-- The Cedar People's Long Inlets, Outer Beaches and Outer Islands have their own pages, with Orca Beach, Thunderbird Beach, Wolf Beach and Bear Beach beside Eagle Beach.
+- The Cedar People's Long Inlets, Outer Beaches and Outer Islands have their own pages, with Orca Beach, Adze Beach, Wolf Beach and Bear Beach beside Eagle Beach.
 
 **Peoples and cultures**
 

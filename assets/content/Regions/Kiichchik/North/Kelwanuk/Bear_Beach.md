@@ -16,7 +16,7 @@ data:
   packFolder: kelwanuk
   notes: "Bear Beach: the Bear House's village at the mouth of the South River, the southernmost of the coast, which receives the Northern Strand of beads, sells captives to every house, and means to take the first seat."
 
-# terran_analog: the Chinookan towns at the mouth of the Columbia, the great slave and trade market of the Northwest Coast
+# terran_analog: motifs: a sandspit trading town behind a great river's bar; a slave market fed by raids on a richer, weaker neighbor; tribute paid to keep raiders away and given on as gifts
 ---
 
 ## Overview {#overview}
@@ -45,7 +45,7 @@ Tsamalkalu knows what Yaldukita has not admitted. There are more beads on the Sh
 
 ## The Village
 
-The houses stand in a double row on the sandspit, the only village on the coast that needs two rows, with the Bear House's great house at the end, its crest pole topped by a bear holding a copper. Behind the spit lie marshes and a lagoon full of wildfowl, and the river beyond is a mile wide. The village has no headland refuge; it has the river, and in danger its people take to the canoes and go upstream.
+The houses stand in a double row on the sandspit, the only village on the coast that needs two rows, with the Bear House's great house at the end, a bear painted across its front and a count beam notched more closely than any other on the coast over its door. Behind the spit lie marshes and a lagoon full of wildfowl, and the river beyond is a mile wide. The village has no headland refuge; it has the river, and in danger its people take to the canoes and go upstream.
 
 ## History {#history}
 
@@ -62,7 +62,7 @@ Twenty years ago Bear Beach was a minor village of a minor house. Yaldukita, Giv
 : Wolf Beach, where the Bear House sent a captive over the mountains
 
 [[place-gwemlasis|Gwemlasis]]
-: Thunderbird Beach, where the Bear House buys its war canoes
+: Adze Beach, where the Bear House buys its war canoes
 
 [[affiliation-kelwanuk|Kelwanuk]]
 : the Cedar People and the order of seats

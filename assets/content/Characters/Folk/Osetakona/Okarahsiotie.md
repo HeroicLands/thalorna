@@ -3,13 +3,13 @@ shortcode: okarahsiote
 name: {full: Okarahsiotie}
 type: being
 subType: npc
-description: "A ceremony keeper of the Rapids People at First Sugar, who names the days of the Sap Feast and boils the first sugar of the First Grove that opens every great council."
+description: "A feast keeper of the Rapids People at First Sugar, who names the nights of the Sap Feast and boils the first sugar of the First Grove that opens every great council."
 tags: []
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [cleric]
-  occupation: Ceremony keeper
+  occupation: Feast keeper
   lore: []
   culture: osetakonaclt
   homes: [tsinikasiwa]
@@ -42,13 +42,13 @@ Okarahsiotie is a 52-year-old woman who stands 5'3" tall with a medium build. Sh
 
 # Dossier {#dossier}
 
-**Age 52. Ceremony keeper at First Sugar. Wants the rites of the year kept in their order.**
+**Age 52. Feast keeper at First Sugar. Wants the feasts of the thaw kept in their order.**
 
-Okarahsiotie, Sun at the Treetops, is a ceremony keeper (_otekwahen_) of the [[affiliation-osetakona|Maple People]], named by the clan mothers of [[place-tsinikasiwa|First Sugar]] to keep the rites of the year, name their days and lead them. Her village stands within a walk of the sugar bush where the Grove began, and the first sugar boiled there is passed round at the opening of every great council. She boils it.
+Okarahsiotie, Sun at the Treetops, is a feast keeper (_otekwahen_) of the [[affiliation-osetakona|Maple People]], chosen by the kettle holders of [[place-tsinikasiwa|First Sugar]] to name the nights of the Sap Feast and the dead's kettle and to tend their fires. Her village stands within a walk of the sugar bush where the Grove began, and the first sugar boiled there is passed round at the opening of every great council. She boils it.
 
 ## Background
 
-She has kept the rites of the Rapids People for twenty years: the Sap Feast, the planting, the green corn and the midwinter. The clan mother of First Sugar, [[being-osetarahion|Osetarahion]], has offered the village to the great council as its new seat, and if the council agrees, Okarahsiotie becomes the keeper of the rites at which the whole Grove gathers. She has said nothing about it in public. She has told Osetarahion that a council's seat brings a council's quarrels to the sugar bush.
+She has kept the feasts of the Rapids People for twenty years: the Sap Feast at the First Grove and the dead's kettle in the old clearings. The kettle holder of First Sugar, [[being-osetarahion|Osetarahion]], has offered the village to the great council as its new seat, and if the council agrees, Okarahsiotie becomes the keeper of the feasts at which the whole Grove gathers. She has said nothing about it in public. She has told Osetarahion that a council's seat brings a council's quarrels to the sugar bush.
 
 ## Psyche
 
@@ -58,15 +58,15 @@ She is warm, strict and unhurried, and she treats every rite as the most importa
 
 ### Motivation
 
-She wants the rites kept in their order and the sugar bush left as it is.
+She wants the feasts kept in their order and the sugar bush left as it is.
 
 ### Strengths
 
-She knows the rites of every season by heart, and no clan mother questions the day she names.
+She knows the signs of the run by heart, and no kettle holder questions the night she names.
 
 ### Weaknesses
 
-She resists any change to a rite, even one the clan mothers ask for.
+She resists any change to a rite, even one the kettle holders ask for.
 
 ## Social
 
@@ -76,7 +76,7 @@ She resists any change to a rite, even one the clan mothers ask for.
 
 ### Patrons
 
-- [[being-osetarahion|Osetarahion]]: the clan mother who named her.
+- [[being-osetarahion|Osetarahion]]: the kettle holder who chose her.
 
 ### Enemies
 
@@ -84,9 +84,9 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-osetakona|Maple People]]**: a ceremony keeper of the Rapids People.
+- **[[affiliation-osetakona|Maple People]]**: a feast keeper of the Rapids People.
 
 ## Plot Hooks
 
 1. **The sap that did not run.** One stand of the First Grove's maples gave no sap this spring, and Okarahsiotie wants to know whether someone has cut or girdled the trees.
-2. **The new seat.** Okarahsiotie asks a party to carry her own word, not her clan mother's, to the Keeper of the Kettle before the council decides where it sits.
+2. **The new seat.** Okarahsiotie asks a party to carry her own word, not her kettle holder's, to the Keeper of the Kettle before the council decides where it sits.

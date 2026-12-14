@@ -42,7 +42,7 @@ Tsawahakwa is a 31-year-old man who stands 5'7" tall with a heavy build. He has 
 
 # Dossier {#dossier}
 
-Tsawahakwa, Lifts the Sea, is a war canoe captain (_yakwismis_) of the [[affiliation-bearhouse|Bear House]] at [[place-lamekis|Bear Beach]], a young noble of the [[affiliation-kelwanuk|Cedar People]] who holds a small name of the house and commands forty paddlers in a black-and-red Gwemlasis hull. Each raiding season he takes his canoe south past the river bar to the great bay and up the rivers into the oak valleys behind the Shell-Bead coast, where nobody pays the Strand and nobody is protected by it. The captives he brings back are sold on the beach at Lamekis to any house that can pay.
+Tsawahakwa, Lifts the Sea, is a war canoe captain (_yakwismis_) of the [[affiliation-bearhouse|Bear House]] at [[place-lamekis|Bear Beach]], a young noble of the [[affiliation-kelwanuk|Cedar People]] who holds a small name of the house and commands forty paddlers in an adze-marked Gwemlasis hull. Each raiding season he takes his canoe south past the river bar to the great bay and up the rivers into the oak valleys behind the Shell-Bead coast, where nobody pays the Strand and nobody is protected by it. The captives he brings back are sold on the beach at Lamekis to any house that can pay.
 
 He is thirty-one, quick, well-liked by his paddlers, and openly ambitious: every captive he brings home is a gift his chief, [[being-yaldukita|Yaldukita]], can give or sell, and a captain whose canoe makes the house rich can hope for a greater name at the next feast. He treats the Shell-Bead canoe master who comes north to buy captives back, [[being-sitiqnush|Sitiqnush]], with the courtesy the house shows an honored guest, and charges him what the house tells him to.
 
@@ -56,7 +56,7 @@ A party can meet him on the beach at Lamekis, buy a captive from him, sign on as
 
 ## Background
 
-Tsawahakwa was born a young noble of the Bear House at Bear Beach and was set in a canoe as a boy, learning the river bar and the oak valleys behind the Shell-Bead coast from older captains. He took command of a black-and-red Gwemlasis hull and its forty paddlers once he had proved himself in several raiding seasons, and his chief has given him a small name of the house.
+Tsawahakwa was born a young noble of the Bear House at Bear Beach and was set in a canoe as a boy, learning the river bar and the oak valleys behind the Shell-Bead coast from older captains. He took command of an adze-marked Gwemlasis hull and its forty paddlers once he had proved himself in several raiding seasons, and his chief has given him a small name of the house.
 
 He was set in a canoe as a boy because he was quick, and he has learned that the house's ranks are read by what a captain brings home.
 
@@ -73,7 +73,7 @@ He wants a name high enough to seat him beside his chief, and the captives to bu
 ### Strengths
 
 A captain of forty
-: He commands forty paddlers in a black-and-red Gwemlasis hull.
+: He commands forty paddlers in an adze-marked Gwemlasis hull.
 
 Keeps his word
 : He fights well and keeps his word to anyone who has paid him.
@@ -96,7 +96,7 @@ Courtesy to the buyer
 
 ### Companions
 
-- [[being-kelwatsuma|Kelwatsuma]]: The master builder of the Thunderbird House built the black-and-red hull that carries him into the oak valleys behind the Shell-Bead coast.
+- [[being-kelwatsuma|Kelwatsuma]]: The master builder of the Adze House built the adze-marked hull that carries him into the oak valleys behind the Shell-Bead coast.
 
 ### Patrons
 

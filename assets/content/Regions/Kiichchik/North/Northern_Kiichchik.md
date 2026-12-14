@@ -20,7 +20,7 @@ data:
   population: {actual: 3500000}
   packFolder: kiichchik
 
-# terran_analog: "The present United States and southern Canada around 1100: the Haudenosaunee and their Algonquian neighbors, the Mississippian chiefdoms at the height of Cahokia, the pre-horse Plains hunters and Plains Village farmers, the Ancestral Puebloans of Chaco Canyon and Mesa Verde, and the Pacific Northwest coast. The two peoples outside the compact are drawn from California (the Chumash and the acorn peoples) and Alaska (the Unangan, Yup'ik and Iñupiat, and the early Thule). The compact draws on the calumet ceremony and the Pipestone quarry; the sea raiders are the Norse voyages of about 1000 to 1100, and the arctic newcomers the Thule expansion of about 1000 to 1300."
+# terran_analog: "the northern half of a continent held by rival nations with very different ways of life: lake-country farming confederacies, river-mound chiefdoms, on-foot plains hunters beside farming villages, desert towns of many-storied stone houses and a cedar coast of ranked houses, with an acorn-and-bead coast and an arctic sea-hunting coast outside their peace; a standing peace whose council binds no one, sealed by a night shared unarmed on one bloodless island and proved by a split tally; sea raiders from across the eastern ocean; arctic newcomers moving east with better boats"
 ---
 
 ## Overview {#overview}
@@ -34,7 +34,7 @@ The north is a land of copper and maize, longhouse and mound, buffalo jump and g
 Each nation is a confederacy of many towns or bands that share a family of languages and a set of rites. None of them is a single state, and each has its own factions. Each is listed under the name these pages give it. The [[skill-kiichek|Kì'ì'chek]] name beside it is the one the south's merchants gave, from the animals on its war-standards and camp-markings.
 
 [[affiliation-osetakona|Maple People]]
-: Osetakona in their own tongue, the people of the maple, and Shik'ul Ch'akal in the south's, the Otter People. Eight nations of palisaded longhouse villages in the northeastern lakes and forests, joined in a league they call the Grove and governed by consensus councils whose speakers the clan mothers name and depose. The Maple People are the compact's diplomats and its memory, and they distrust kings on principle.
+: Osetakona in their own tongue, the people of the maple, and Shik'ul Ch'akal in the south's, the Otter People. Eight nations of palisaded longhouse villages in the northeastern lakes and forests, joined in a league they call the Grove and governed by consensus councils whose speakers the longhouses choose each thaw at their sugar camps. The Maple People are the compact's diplomats and its memory, and they distrust kings on principle.
 
 [[affiliation-tokchiaska|One Fire]]
 : Tokchi Aska in its own tongue, Ts'uma No'tun in the south's, the Serpent People. Mound cities in the valley of the great river, ruled by paramount chiefs who claim descent from the Sun, with seafaring provinces on the southern shell coasts and the old eastern ranges at its back. It is the richest and most populous nation, the most centralized, and the one the others trust least.
@@ -78,13 +78,13 @@ Whether a danger to one nation is a danger to all is the question the compact ar
 
 [[place-hanalxilanrgn|Ha'nal Shi'lan]] is the wooded river frontier between the Maple People and the One Fire, which both claim and neither holds. Its trading posts are where the goods of the east change hands, and its raids are the oldest grievance the compact contains.
 
-The [Red Quarry]{.name data-type="place/site"}, where the compact's council meets, lies on the prairie where the lands of the Grass People, the Maple People and the One Fire meet. No blood may be shed there.
+The [Red Quarry]{.name data-type="place/site"}, where the compact's council meets, is an island of red rock in a lake where the Grass People's eastern prairie gives way to the Maple People's forests, with a hot spring at its southern end. No blood may be shed there.
 
 North of the Maple People and the grasslands lies the [[place-kawiskakrgn|Kawiskak Region]], the boreal forest of spruce, rock and lakes, which runs out into tundra at the treeline. It is sparse hunting country, held by the family bands of the [[lore-kawiskakclt|Spruce People]], who meet at the fishing lakes in summer and trade furs and copper south at the forest's edge. Beyond the treeline small bands of caribou hunters live on the barren grounds, between the Maple People's reach and the Ice-Edge People's coast.
 
 ## Current Situation {#present}
 
-The compact holds, and none of the three dangers has brought its nations to act as one. The Maple People ask the other four for help against the men from the water, and the One Fire and the Grass People answer them coolly. The Turquoise People remember that only the Grass People answered their pipe against the south three summers ago. On the plains the One Fire and the Grass People are trading raids, and in the deep snow a war party of the One Fire burned the Forks. In the far north the Spruce People's bands decide one by one whether to feed the hungry families coming south through the trees or drive them back onto the barrens.
+The compact holds, and none of the three dangers has brought its nations to act as one. The Maple People ask the other four for help against the men from the water, and the One Fire and the Grass People answer them coolly. The Turquoise People remember that only the Grass People answered their summons against the south three summers ago. On the plains the One Fire and the Grass People are trading raids, and in the deep snow a war party of the One Fire burned the Forks. In the far north the Spruce People's bands decide one by one whether to feed the hungry families coming south through the trees or drive them back onto the barrens.
 
 ## See Also {#see-also}
 

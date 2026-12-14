@@ -31,7 +31,7 @@ data:
       - level: 3
         title: Old One
         description: >-
-          An old man or woman who eats from the first share of every kill, reads the shoulder blade, keeps the rule of the falls, and whose word the fire waits for.
+          An old man or woman who eats from the first share of every kill, reads the water, keeps the rule of the falls, and whose word the fire waits for.
     offices:
       Trail-breaker: >-
         The one the band follows: moves it seldom, chooses the winter ground above the lake and the day the band goes up the river to the falls, and leads only as long as those choices keep the band fed.

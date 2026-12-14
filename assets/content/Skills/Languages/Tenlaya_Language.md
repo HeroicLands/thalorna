@@ -13,11 +13,11 @@ data:
     - name: "Grass and sky"
       holds: "The plain and its grass, the sky and the weather, the rivers, hills and growing things."
     - name: "The herds and the hunt"
-      holds: "The bison, the drive and the pound, the dogs and the travois, the bow and the coup."
+      holds: "The bison, the drive and the pound, the dogs and the travois, the bow and the deed."
     - name: "Lodge and field"
       holds: "The earth lodge and the hide lodge, the village crops and stores, and the things of a household."
-    - name: "Pipe and vision"
-      holds: "The pipe and the bundles, the vision and the dances, the giveaway and the dead."
+    - name: "Bundles and the dead"
+      holds: "The bundles and their keepers, the summer gathering and the dances, the telling and the dead."
     - name: "Band and kin"
       holds: "Kin, band and village, the societies, a person's standing and the offices of a season."
     - {name: "Body and feeling", holds: "The body, the senses, health, needs and the passions."}
@@ -429,7 +429,7 @@ data:
     - form: "sketa"
       class: n
       field: "The herds and the hunt"
-      gloss: "a coup: a blow struck or a touch laid on a living enemy, counted and told"
+      gloss: "a deed: something done for the band at a cost to the doer, and told by others at the summer gathering"
       source: {kind: coined}
     - form: "chatelan"
       class: n
@@ -850,90 +850,58 @@ data:
       gloss: "field"
       concept: field
       source: {kind: coined}
-    - form: "opoya"
-      class: n
-      field: "Pipe and vision"
-      gloss: "a pipe: a pipe of stone and wood, smoked to make kin and to bind a promise"
-      source: {kind: coined}
     - form: "tunse"
       class: adj
-      field: "Pipe and vision"
+      field: "Bundles and the dead"
       gloss: "holy; full of the power that moves the world"
       source: {kind: coined}
     - form: "chekan"
       class: n
-      field: "Pipe and vision"
-      gloss: "a bundle: a wrapped hide holding the holy things of a village or a band"
+      field: "Bundles and the dead"
+      gloss: "a bundle: a wrapped hide holding the keepings of a village or a band, a band's lane stones or a village's oldest seed corn"
       source: {kind: coined}
     - form: "nashe"
       class: n
-      field: "Pipe and vision"
-      gloss: "a soul; what walks the Spirit Road after death"
-      source: {kind: coined}
-    - form: "pishan"
-      class: n
-      field: "Pipe and vision"
-      gloss: "a sweat lodge: a low lodge of bent willows where steam from hot stones cleans the body and the heart"
-      source: {kind: coined}
-    - form: "shiyota"
-      class: n
-      field: "Pipe and vision"
-      gloss: "a vision: what comes to someone who fasts alone on a hill"
+      field: "Bundles and the dead"
+      gloss: "a soul; what walks the lane of the dead after death"
       source: {kind: coined}
     - form: "hekawa"
       class: n
-      field: "Pipe and vision"
-      gloss: "the summer gathering: the camp where every band comes together for the dances"
+      field: "Bundles and the dead"
+      gloss: "the summer gathering: the camp where every band comes together to restack the lanes and dance"
       source: {kind: coined}
     - form: "kahun"
       class: v
-      field: "Pipe and vision"
+      field: "Bundles and the dead"
       gloss: "to dance"
       source: {kind: coined}
     - form: "wokashe"
       class: n
-      field: "Pipe and vision"
-      gloss: "a giveaway: a feast at which a family gives away its goods to honor someone"
-      source: {kind: coined}
-    - form: "wechan"
-      class: n
-      field: "Pipe and vision"
-      gloss: "a scaffold: the raised platform on which the bands lay their dead under the sky"
+      field: "Bundles and the dead"
+      gloss: "a telling: the sitting along a restacked lane at the summer gathering, when people stand and tell what others did for the band"
       source: {kind: coined}
     - form: "chekanka"
       class: n
-      field: "Pipe and vision"
-      gloss: "a bundle keeper: the one who keeps a village's or a band's holy bundle and its songs"
+      field: "Bundles and the dead"
+      gloss: "a bundle keeper: the one who keeps a village's or a band's bundle and its songs"
       built: ["chekan", "-ka"]
       source: {kind: coined}
     - form: "keshunka"
       class: n
-      field: "Pipe and vision"
+      field: "Bundles and the dead"
       gloss: "a year-robe keeper: the one who paints a picture for each winter on a band's robe and tells them in order"
       built: ["keshun", "-ka"]
       source: {kind: coined}
     - form: "machonka"
       class: n
-      field: "Pipe and vision"
-      gloss: "a doctor: one whose vision gave a power to heal, who doctors with songs and roots"
+      field: "Bundles and the dead"
+      gloss: "a doctor: one who has learned songs and roots from an older doctor, and doctors with them"
       built: ["machon", "-ka"]
-      source: {kind: coined}
-    - form: "kewitaka"
-      class: n
-      field: "Pipe and vision"
-      gloss: "a contrary: one who has dreamed of the Thunders, and says and does everything backward until he is freed"
-      built: ["kewita", "-ka"]
-      source: {kind: coined}
-    - form: "nashe chekan"
-      class: n
-      field: "Pipe and vision"
-      gloss: "a soul bundle: a lock of a dead person's hair, wrapped and kept and fed for a year"
-      built: ["nashe", "chekan"]
       source: {kind: coined}
     - form: "skewa keshun"
       class: n
-      field: "Pipe and vision"
-      gloss: "a year-robe: a robe painted with one picture for each winter, the count of a band's years"
+      field: "Bundles and the dead"
+      gloss: "a year-robe: a robe painted with one picture for each winter in two lines down its length, the history of a band"
       built: ["skewa", "keshun"]
       source: {kind: coined}
     - form: "chayu"
@@ -944,7 +912,7 @@ data:
     - form: "shuwa"
       class: n
       field: "Band and kin"
-      gloss: "kin; a relative by birth, marriage or adoption, owed a share of the meat"
+      gloss: "kin; a relative by birth, marriage or adoption, owed a portion of the meat"
       concept: kin
       source: {kind: coined}
     - form: "yashen"
@@ -967,14 +935,8 @@ data:
     - form: "apuchuka"
       class: n
       field: "The herds and the hunt"
-      gloss: "a caller: the one who leads a herd into a drive lane, walking before it in a calf's hide"
+      gloss: "a caller: the one who leads a herd into a drive lane, crouching before it until it follows"
       built: ["apuchu", "-ka"]
-      source: {kind: coined}
-    - form: "tanshe kesho"
-      class: n
-      field: "The herds and the hunt"
-      gloss: "a bison stone: a small curled stone found on the grass, said to sing, carried by a caller on a drive"
-      built: ["tanshe", "kesho"]
       source: {kind: coined}
     - form: "teyenka"
       class: n
@@ -991,7 +953,7 @@ data:
     - form: "chitenka"
       class: n
       field: "Band and kin"
-      gloss: "one with a name: a person whose deeds and gifts have been told at a giveaway, and who may sit in council"
+      gloss: "one with a name: a person whose deeds and gifts have been told at the summer gathering, and who may sit in council"
       built: ["chiten", "-ka"]
       source: {kind: coined}
     - form: "yashenka"
@@ -1029,12 +991,6 @@ data:
       field: "Band and kin"
       gloss: "an outcast: one who eats with the dogs, fed by no lodge"
       built: ["tewi", "-ya"]
-      source: {kind: coined}
-    - form: "opoya shuwa"
-      class: n
-      field: "Band and kin"
-      gloss: "pipe kin: those who have smoked the pipe together"
-      built: ["opoya", "shuwa"]
       source: {kind: coined}
     - form: "tenlaya"
       class: n
@@ -5959,11 +5915,8 @@ data:
     - {name: tanshe yawa, tongue: tenlaya, kind: place, built: [tanshe, yawa]}
     - {name: chiti hesun, tongue: tenlaya, built: [chiti, hesun]}
     - {name: Burned Village, tongue: translation}
-    - {name: loshi opoya, tongue: tenlaya, built: [loshi, opoya]}
-    - {name: Corn Pipe, tongue: translation}
+    - {name: Corn Hoe, tongue: translation}
     - {name: Winter of the Ditch, tongue: translation}
-    - {name: Breathing Hole, tongue: translation}
-    - {name: Spirit Road, tongue: translation}
     - {name: Red Quarry, tongue: translation}
     - {name: moshentiyu, tongue: tenlaya, kind: given, built: [moshen, tiyu]}
     - {name: loshitayu, tongue: tenlaya, kind: given, built: [loshi, tayu]}
@@ -6055,7 +6008,7 @@ West of the mountains the bands that fish the salmon falls and dig roots on the 
 
 The tongue is related to nothing in the south. A southern trader who has learned [[skill-kiichek|Kì'ì'chek]] from childhood hears nothing he knows in it. The Grass People have no use for southern speech either, and those who trade with the [[affiliation-teyumi|Turquoise People]] for southern goods do it in the Teyumi tongue or by signs.
 
-Nobody writes it. The Grass People keep their law in songs, their treaties in pipes and their years on painted robes, and the pictures on a robe name a winter, never a word.
+Nobody writes it. The Grass People keep their law in songs, their promises in torn meat and their years on painted robes, and the pictures on a robe name a winter, never a word.
 
 ## How the Tenlaya Language sounds
 
@@ -6129,13 +6082,13 @@ Numbers count by tens: _ishe_, _henu_, _shapo_, _nesho_, _kotan_, one to five; _
 
 ## Script and Literacy
 
-The Tenlaya Language has no script. The Grass People keep the count of their years on a robe: each band's year-robe keeper (_keshunka_) paints one small picture for each winter, in a spiral out from the center, and names the winter by it. A picture of a lodge with its door painted black is the winter a great man died; a ditch with flames above it is the Winter of the Ditch. The keeper can recite the whole spiral, winter by winter, and that recitation is the band's history. The pictures name a winter. None of them writes a word.
+The Tenlaya Language has no script. The Grass People keep the count of their years on a robe: each band's year-robe keeper (_keshunka_) paints one small picture for each winter, in two lines running down the robe from head to tail like the lines of a drive lane, and names the winter by it. A picture of a lodge with its door painted black is the winter a great man died; a ditch with flames above it is the Winter of the Ditch. The keeper can recite the whole robe, winter by winter, and that recitation is the band's history. The pictures name a winter. None of them writes a word.
 
-Warriors paint their coups on their robes and lodge covers in the same way, and the drive lanes on the plains are marked with cairns (_wehi_) older than any band. Neither is writing. The Grass People have seen southern writing on goods that came north through the Turquoise People, and see no use in it.
+The drive lanes on the plains are marked with cairns (_wehi_) older than any band, and they are not writing either. The Grass People have seen southern writing on goods that came north through the Turquoise People, and see no use in it.
 
 ## Naming Traditions
 
-A child is named on the fourth day of its life by a grandparent or a respected elder, and the name is two words of the dictionary set together, most often a thing of the land or the sky and a thing it does: _Kuntonwiwan_, Stands in Thunder, _Shiwetuta_, Bright Moon. A first name is a hope. A person who does something worth telling takes a new name for it, given at a giveaway or a society dance, and a man who has counted many coups may have had four or five names by the time he is old. _Keshunwinte_, Gives Robes, is a name earned that way.
+A child is named at the first drive after its birth by a grandparent or a respected elder, and the name is two words of the dictionary set together, most often a thing of the land or the sky and a thing it does: _Kuntonwiwan_, Stands in Thunder, _Shiwetuta_, Bright Moon. A first name is a hope. A person who does something worth telling takes a new name for it, given when it is told at the summer gathering, and a person who has done many deeds may have had four or five names by the time he is old. _Keshunwinte_, Gives Robes, is a name earned that way.
 
 A place is named the same way, with two words set side by side, the first saying which: a thing and what is known of it, or what stands there and where. _Tanshe Yawa_ is Bison Ford, _Henu Shewan_, two rivers, the Forks, _Kunton Toshe_ Thunder Cliff and _Kopen Mokin_ Flint Hill. A country is named for what it gives: _Wehi Oshte_, the Cairn Plain, is the country of the drive lanes, and _Potonta Yunto_, the Root Fields, the country where the western bands dig roots.
 
@@ -6234,12 +6187,12 @@ WHERE language = 'thalorna-note-skill-tenlayalng' AND field = 'Lodge and field'
 ORDER BY position
 ```
 
-### Pipe and vision
+### Bundles and the dead
 
 ```sql
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss", built_text AS "Built from"
 FROM words
-WHERE language = 'thalorna-note-skill-tenlayalng' AND field = 'Pipe and vision'
+WHERE language = 'thalorna-note-skill-tenlayalng' AND field = 'Bundles and the dead'
 ORDER BY position
 ```
 

@@ -3,7 +3,7 @@ shortcode: tuvuhalux
 name: {full: Tuvuhalu}
 type: being
 subType: npc
-description: "The sun watcher of the Grandmother House, who reads the sunrise against marks on the great house wall and names the days of the planting and the rites."
+description: "The sun watcher of the Grandmother House, who reads the noon shadow of the great house across the stones of its plaza and names the days of the sealing, the planting and the rites."
 tags: []
 data:
   icon: icon-person
@@ -45,11 +45,11 @@ Tuvuhalu is a 58-year-old man who stands 5' 6" tall with a light build. He has t
 
 **Age 58. Sun watcher. Wants the count of days kept exact.**
 
-Tuvuhalu, Standing Sun, is the sun watcher (_waimayo_) of [[place-yaahosa|Grandmother House]], an initiate of the [[affiliation-teyumi|Turquoise People]] who reads the sunrise against marks on the great house wall and names the days of the planting and the rites. He is the one the rain chief asks before the canyon feast. [[being-lumasana|Lumasana]] of the Moon Door sends him her count of moons to check against his own.
+Tuvuhalu, Standing Sun, is the sun watcher (_waimayo_) of [[place-yaahosa|Grandmother House]], a townsperson of the [[affiliation-teyumi|Turquoise People]] who reads the noon shadow of the great house across the stones of its plaza and names the days of the sealing, the planting and the rites. He is the one the rain chief asks before the canyon feast. [[being-lumasana|Lumasana]] of the Moon Door sends him her count of moons to check against his own.
 
 ## Background
 
-He spent his first twenty years on the roof of the house at dawn, learning where the sun stands on each day. He keeps the marks on the wall with a chisel of obsidian, and he has recut each mark once.
+He spent his first twenty years sitting by the line of stones in the plaza at noon, learning where the shadow's edge falls on each day. He keeps the stones himself, and he has lifted and reset each of them once.
 
 ## Psyche
 
@@ -89,5 +89,5 @@ None.
 
 ## Plot Hooks
 
-1. **A cloudy week.** The sun has not shown for nine days and the planting waits, and Tuvuhalu asks the party to carry a message to Lumasana asking for her count.
-2. **The old marks.** One mark on the wall is a hand's breadth from where the count puts it, and Tuvuhalu asks the party whether a stranger's calendar can say which is right.
+1. **A cloudy week.** The sun has not shown at noon for nine days and the planting waits, and Tuvuhalu asks the party to carry a message to Lumasana asking for her count.
+2. **The stone out of place.** One stone in the plaza sits a hand's breadth from where the count puts it, and Tuvuhalu asks the party whether a stranger's calendar can say which is right.

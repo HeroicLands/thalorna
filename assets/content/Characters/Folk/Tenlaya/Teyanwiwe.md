@@ -58,7 +58,7 @@ He is quiet, intense and proud, and he dislikes being asked what he saw by anyon
 
 ### Motivation
 
-He wants to be the scout whose report finds the herd, and to be named for it at a giveaway.
+He wants to be the scout whose report finds the herd, and to have it told at the summer gathering.
 
 ### Strengths
 

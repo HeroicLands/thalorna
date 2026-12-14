@@ -14,7 +14,7 @@ data:
   packFolder: kelwanuk
   government: kelwanuk
 
-# terran_analog: the outer coast of Washington and northern Oregon, from Cape Flattery to the Columbia mouth: Makah whaling villages such as Ozette, and the Chinookan towns at the mouth of the Columbia, the great slave and trade market of the coast
+# terran_analog: motifs: an exposed outer surf coast of whaling villages; a great river mouth with a sandspit market for slaves and trade
 ---
 
 ## Overview {#overview}

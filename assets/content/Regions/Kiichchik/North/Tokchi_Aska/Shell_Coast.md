@@ -3,7 +3,7 @@ shortcode: koyalorgn
 name: {full: Shell Coast, tokc: [koyalo koyoli]}
 type: place
 subType: region
-description: "Salt marsh, mangrove and barrier islands on a warm, shallow gulf, where the shell towns of the One Fire stand on heaps of their own shells, dig canals for their canoes and take the Great Sun's coal on the terms of the Shell Promise."
+description: "Salt marsh, mangrove and barrier islands on a warm, shallow gulf, where the shell towns of the One Fire stand on heaps of their own shells, dig canals for their canoes and take the Fire Holder's coal on the terms of the Shell Promise."
 tags: [region]
 data:
   culture: tokchiliclt
@@ -14,14 +14,14 @@ data:
   packFolder: tokchiaska
   government: tokchiaska
 
-# terran_analog: the Gulf coast of Florida from Tampa Bay to the Ten Thousand Islands, the Calusa country, with Mound Key and Pineland as the models for the shell towns and their canals
+# terran_analog: "motifs: a warm shallow gulf coast of salt marsh, mangrove and barrier islands, with fishing towns that never farm on heaps of their own shell cut by canals"
 ---
 
 ## Overview {#overview}
 
-The Shell Coast (_koyalo koyoli_) is the gulf shore of [[affiliation-tokchiaska|Tokchi Aska]], the One Fire, at the southern end of the [[place-tokchiaskargn|Tokchi Aska Region]]. About 220,000 people live on it, in shell towns on the islands and the estuary shores, and they have never farmed. They are the _koyoli_, the people of the shell: carvers, fishers and the north's only seafarers on the gulf.
+The Shell Coast (_koyalo koyoli_) is the gulf shore of [[affiliation-tokchiaska|Tokchi Aska]], the One Fire, at the southern end of the [[place-tokchiaskargn|Tokchi Aska Region]]. About 220,000 people live on it, in shell towns on the islands and the estuary shores, and they have never farmed. They are the _koyoli_, the people of the shell: net-makers, fishers and the north's only seafarers on the gulf.
 
-The coast belongs to the One Fire on terms. Its towns take the Great Sun's coal at the New Fire and send tribute up the river, in shell, dried fish and canoes and never in people. That last condition is the [Shell Promise]{.name data-type="lore/law"}, and the coast's Shell Chiefs recite it at every New Fire before they take the coal.
+The coast belongs to the One Fire on terms. Its towns take the Fire Holder's coal at the New Fire and send tribute up the river, in shell, dried fish and canoes and never in people. That last condition is the [Shell Promise]{.name data-type="lore/law"}. At every New Fire the coast's Shell Chiefs bring its shell to the great mound, say the promise at the foot of the ramp and watch a Holder carry their first basket up.
 
 ## Geography
 
@@ -39,11 +39,11 @@ The coast has some fifty shell towns of a few hundred to a few thousand people, 
 
 ## What Moves Along the Coast
 
-The coast's canoes are its roads. Heavy dugouts, some lashed in pairs under a platform, carry dried fish, shell and carved wood between the towns, and the larger ones go up the delta and the great river to the heartland. Whelk and conch shell is the coast's great export: the heartland's engravers cut it into gorgets and cups, and a Noble's chest is measured in it. In late winter the heartland's traders come down the river with maize, copper and pottery to the Shell Fair. The south lies far down the gulf beyond the Last Shore, and the coast's captains argue over how far.
+The coast's canoes are its roads. Heavy dugouts, some lashed in pairs under a platform, carry dried fish, shell and nets between the towns, and the larger ones go up the delta and the great river to the heartland. Whelk and conch shell is the coast's great export: the heartland's engravers cut it into gorgets and cups, and a Mound House man's chest is measured in it. In late winter the heartland's traders come down the river with maize, copper and pottery to the Shell Fair. The south lies far down the gulf beyond the Last Shore, and the coast's captains argue over how far.
 
 ## Current Situation {#present}
 
-Some fifty shell towns stand on the coast, each under its Shell Chief, and the greater chiefs collect tribute from the lesser. The chiefs meet at the Shell Fair at [[place-koyohasko|Koyo Hasko]] every late winter. Heavy dugouts carry dried fish, shell and carved wood between the towns, and the larger ones go up the delta and the great river to the heartland, whose engravers cut whelk and conch into gorgets and cups. In late summer the gulf storms can flatten a town in a night.
+Some fifty shell towns stand on the coast, each under its Shell Chief, and the greater chiefs collect tribute from the lesser. The chiefs meet at the Shell Fair at [[place-koyohasko|Koyo Hasko]] every late winter. Heavy dugouts carry dried fish, shell and nets between the towns, and the larger ones go up the delta and the great river to the heartland, whose engravers cut whelk and conch into gorgets and cups. In late summer the gulf storms can flatten a town in a night.
 
 ## See Also {#see-also}
 

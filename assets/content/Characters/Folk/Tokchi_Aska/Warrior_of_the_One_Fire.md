@@ -3,7 +3,7 @@ shortcode: onefirewrrr
 name: {full: Warrior of the One Fire}
 type: being
 subType: npc
-description: "A commoner warrior of the One Fire's western towns, who musters at Falcon Mound when the Falcon Chief raises a war against the plains and fights with the war club and the bow."
+description: "A Basket-household warrior of the One Fire's western towns, who musters at Falcon Mound when the Falcon Chief raises a war against the plains and fights with the war club and the bow."
 tags: []
 data:
   icon: icon-person
@@ -39,13 +39,13 @@ data:
 
 # Appearance {#appearance}
 
-A Warrior of the One Fire is a farmer of about twenty-four from the western towns of the river valley, painted for war, with a war club, a bow and a quiver, and a knife at his belt. The nobles who lead him wear embossed copper; he does not.
+A Warrior of the One Fire is a farmer of about twenty-four from the western towns of the river valley, painted for war, with a war club, a bow and a quiver, and a knife at his belt. The Mound House men who lead him wear embossed copper; he does not.
 
 # Dossier {#dossier}
 
-**Commoner warrior of the western towns of the [[affiliation-tokchiaska|One Fire]]. Answers the Falcon Chief's muster at [[place-kiyopokta|Falcon Mound]].**
+**Basket-household warrior of the western towns of the [[affiliation-tokchiaska|One Fire]]. Answers the Falcon Chief's muster at [[place-kiyopokta|Falcon Mound]].**
 
-A warrior of the One Fire is an _Omika_, a commoner who owes his Mound Chief maize, baskets of earth for the mound and service in war. When the Great Sun calls a war against the plains, the Falcon Chief, [[being-naksochi|Naksochi]], comes to Falcon Mound to raise it, and the warriors of the western towns gather there behind its two palisades. He learned the war club in the falcon house as a young man, and a deed in war is the one road by which a commoner is raised to Honored.
+A warrior of the One Fire is an _Omika_, a man of a Basket household who owes his Mound Chief maize, baskets of earth for the mound and service in war. When the Fire Holder calls a war against the plains, the Falcon Chief, [[being-naksochi|Naksochi]], comes to Falcon Mound to raise it, and the warriors of the western towns gather there behind its two palisades. He learned the war club in the falcon house as a young man, and a deed in war is the one road by which a Basket household is raised to a Full-Basket household.
 
 ## Background
 
@@ -53,7 +53,7 @@ A warrior of the One Fire is an _Omika_, a commoner who owes his Mound Chief mai
 
 **The falcon house.** He has watched the falcon dancers go out through the plaza in copper-plated headdresses before a war, and hopes to take a captive and be brought to the falcon house to learn their steps.
 
-**Now.** Naksochi wants a war before the Great Sun dies, and the western towns have heard the drum more often this year than last.
+**Now.** Naksochi wants a war before the Fire Holder dies, and the western towns have heard the drum more often this year than last.
 
 ## Psyche
 
@@ -63,11 +63,11 @@ Steady and loyal to his town, and eager for the deed that would raise him.
 
 ### Motivation
 
-He wants to be raised to Honored for a deed in war, and to bring captives home.
+He wants to win his household earth for a deed in war, enough to see it counted a Full-Basket household, and to bring captives home.
 
 ### Strengths
 
-He fights in a disciplined party under a noble, with the club and the bow, and he has the double palisades of the western towns at his back.
+He fights in a disciplined party under a Mound House man, with the club and the bow, and he has the double palisades of the western towns at his back.
 
 ### Weaknesses
 

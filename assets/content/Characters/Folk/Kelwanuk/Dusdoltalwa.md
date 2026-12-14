@@ -3,13 +3,13 @@ shortcode: dusdoltalwa
 name: {full: Dusdoltalwa}
 type: being
 subType: npc
-description: The chief of the Thunderbird House at Gwemlasis, who sells war canoes to any house that pays and is selling the most of them to the Bear House.
+description: The chief of the Adze House at Gwemlasis, who sells war canoes to any house that pays and is selling the most of them to the Bear House.
 tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [courtier, trader]
-  occupation: Chief of the Thunderbird House
+  occupation: Chief of the Adze House
   lore: []
   culture: kelwanukclt
   homes: [gwemlasis]
@@ -42,17 +42,17 @@ Dusdoltalwa is a 52-year-old man who stands 5'7" tall with a medium build. He ha
 
 # Dossier {#dossier}
 
-Dusdoltalwa, Thunder Speaks, is the chief of the Thunderbird House at [[place-gwemlasis|Thunderbird Beach]], whose poles are the oldest on the coast of the [[affiliation-kelwanuk|Cedar People]]. His house says it sat first for longer than anyone can count, until the [[affiliation-eaglehouse|Eagle House]] climbed past it four generations of chiefs ago, and climbed on canoes the Thunderbird House sold it. Dusdoltalwa says so without bitterness, because he does not think his house has finished.
+Dusdoltalwa, Thunder Speaks, is the chief of the Adze House at [[place-gwemlasis|Adze Beach]], whose count beams are the oldest on the coast of the [[affiliation-kelwanuk|Cedar People]]. His house says it sat first for longer than anyone can count, until the [[affiliation-eaglehouse|Eagle House]] climbed past it four generations of chiefs ago, and climbed on canoes the Adze House sold it. Dusdoltalwa says so without bitterness, because he does not think his house has finished.
 
-He sells canoes to every house that pays. In five years he has sold six to the [[affiliation-bearhouse|Bear House]] of [[place-lamekis|Bear Beach]], more than to any other house, and the Bear House pays in beads from the south and climbs the order of seats faster than any house in living memory. Dusdoltalwa has not said whether he is helping it climb or helping it climb past the Eagle House and then fall. The Thunderbird House rises in either case. His village has no eulachon river and buys its grease from the inlets, and in a bad salmon year he trades a canoe for a winter's grease.
+He sells canoes to every house that pays. In five years he has sold six to the [[affiliation-bearhouse|Bear House]] of [[place-lamekis|Bear Beach]], more than to any other house, and the Bear House pays in beads from the south and climbs the order of seats faster than any house in living memory. Dusdoltalwa has not said whether he is helping it climb or helping it climb past the Eagle House and then fall. The Adze House rises in either case. His village has no eulachon river and buys its grease from the inlets, and in a bad salmon year he trades a canoe for a winter's grease.
 
 He is fifty-two, heavy and genial, a generous host and a slow payer. His master builder, [[being-kelwatsuma|Kelwatsuma]], has never sat at his feasts. A party that wants a canoe, or wants to know who is buying them, talks to Dusdoltalwa. He tells the truth about a buyer when the truth weakens a rival, and the party that carries it does his work for him.
 
 ## Background
 
-Dusdoltalwa was raised as heir of the Thunderbird House at Thunderbird Beach, whose poles are the oldest on the coast, and grew up among its cedars and canoe sheds on the island. He succeeded to the chief's name when his house was already second to the Eagle House, and he has spent his chieftainship selling the hulls his master builder makes and trading canoes for grease in the lean years.
+Dusdoltalwa was raised as heir of the Adze House at Adze Beach, whose count beams are the oldest on the coast, and grew up among its cedars and canoe sheds on the island. He succeeded to the chief's name when his house was already second to the Eagle House, and he has spent his chieftainship selling the hulls his master builder makes and trading canoes for grease in the lean years.
 
-He knows that his house sold the Eagle House the canoes it climbed on, and he has turned the lesson into a trade in which the Thunderbird House rises whichever house buys.
+He knows that his house sold the Eagle House the canoes it climbed on, and he has turned the lesson into a trade in which the Adze House rises whichever house buys.
 
 ## Psyche
 
@@ -62,12 +62,12 @@ Dusdoltalwa is heavy, genial and generous at his own fire. He slows his payments
 
 ### Motivation
 
-He wants the Thunderbird House first on the coast again, whichever house has to fall to put it there. Selling canoes to every house is how he keeps each of them depending on him.
+He wants the Adze House first on the coast again, whichever house has to fall to put it there. Selling canoes to every house is how he keeps each of them depending on him.
 
 ### Strengths
 
 The best hulls on the coast
-: His master builder's war canoes are painted black and red with a thunderbird on the bow, and every house wants one.
+: His master builder's war canoes carry the Adze House's adze cut small into the bow, and every house wants one.
 
 A host
 : Guests leave his fire well fed, and he is slow to anger.
@@ -95,16 +95,16 @@ Neglect of his builder
 
 ### Enemies
 
-- [[being-lukwahakwa|Lukwahakwa]]: The Eagle House climbed past the Thunderbird House on canoes it sold, and Dusdoltalwa wants his house first on the coast again.
+- [[being-lukwahakwa|Lukwahakwa]]: The Eagle House climbed past the Adze House on canoes it sold, and Dusdoltalwa wants his house first on the coast again.
 
 ### Affiliations
 
-- [[affiliation-kelwanuk|Cedar People]]: He is the chief of the Thunderbird House, whose poles are the oldest on the coast.
+- [[affiliation-kelwanuk|Cedar People]]: He is the chief of the Adze House, whose count beams are the oldest on the coast.
 
 ## Plot Hooks
 
 1. **Who is buying.** A house that has lost a canoe to raiders wants to know who bought the hull. Dusdoltalwa tells the party, because the answer weakens a rival.
 2. **A winter's grease.** The salmon run fails, and Dusdoltalwa sends the party up the Long Inlets with a war canoe to trade for a winter's grease, at a price the Wolf House sets.
 3. **A canoe of one's own.** The party wants a canoe. Dusdoltalwa sells one at a fair price and asks, as part of it, that the party paddle it past Eagle Beach on the day the Eagle House gives its answering feast.
-4. **The builder's seat.** A rival chief who seats Kelwatsuma at a feast wins the Thunderbird House's best canoes from under Dusdoltalwa, and a party that carries the idea to that chief earns his enmity.
+4. **The builder's seat.** A rival chief who seats Kelwatsuma at a feast wins the Adze House's best canoes from under Dusdoltalwa, and a party that carries the idea to that chief earns his enmity.
 5. **The Eagle House's feast.** Dusdoltalwa asks the party to paddle past Eagle Beach on the day the Eagle House gives its answering feast.
