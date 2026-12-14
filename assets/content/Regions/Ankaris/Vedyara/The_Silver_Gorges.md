@@ -39,3 +39,4 @@ The clans' charcoal-burners have found the junipers of Qorshel, the valley an [[
 - [[affiliation-mrchntclctvvdyr|Merchant Collective of Vedyara]]
 - [[scenario-wallopenwks|The Weeks the Wall Is Open]]{.show}
 - [[scenario-wrappedwrist|The Wrapped Wrist]]{.show}
+- [[scenario-slpabvtrrc|The Slope Above the Terraces]]{.show}

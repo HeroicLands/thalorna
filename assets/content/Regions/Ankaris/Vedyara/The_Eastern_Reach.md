@@ -42,3 +42,4 @@ Two crossings serve the Reach and both are Hvarn ground: [[place-jnanadvar|Jnana
 - [[place-forestnoroad|The Forest of No Road]]
 - [[place-sangrafort|The Sangra-fort]]
 - [[being-listener|The Listener]], the ice dragon of the high Reach
+- [[scenario-slpabvtrrc|The Slope Above the Terraces]]{.show}

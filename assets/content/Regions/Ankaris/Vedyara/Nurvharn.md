@@ -37,3 +37,4 @@ Lowlanders come here, not many and not often. A Hvarn **Fort-carrier** meeting a
 
 - [[place-estrnreach|The Eastern Reach]] · [[affiliation-hvarnguides|the Hvarn]] · [[place-sangrafort|the Sangra-fort]]
 - [[place-jnanadvar|Jnanadvar]] · [[place-shankhadvr|Shankhadvar]]
+- [[scenario-slpabvtrrc|The Slope Above the Terraces]]{.show}

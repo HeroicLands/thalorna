@@ -64,6 +64,9 @@ The rumor of halls above the tree line is older than any account of the valley, 
 [[place-slvrgorges|The Silver Gorges]]
 : the lapis and silver valleys the prospector comes from
 
+[[scenario-slpabvtrrc|The Slope Above the Terraces]]
+: a scenario: a climb at the thaw
+
 # The Truth of Hvolvern {#truth .secret}
 
 **The hold.** The cliff is the face of [[affiliation-talgnugarhld|Talg-nugár Hold]], a lived-in Khazari hold of about six hundred, whose name means "the watching of the snow". Its homes are set in the face behind the ledges and hollows, the lights are the glow of its forges and hearths at the windows, and the haze along the face is the smoke of its flues, which follow the fissures of the rock and let it out along the cliff. Its passages run back into the mountain to the council-hall, the forges, the archive, the tombs and the refuge.

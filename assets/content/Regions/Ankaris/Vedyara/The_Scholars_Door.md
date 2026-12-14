@@ -46,3 +46,4 @@ Three interests meet at the door. The [[affiliation-tantsouempr|Empire of Tantso
 - [[scenario-wallopenwks|The Weeks the Wall Is Open]]{.show}
 - [[scenario-doornvrexst|A Door That Has Never Existed]]{.show}
 - [[scenario-pgrgstrhld|A Page the Register Can Hold]]{.show}
+- [[scenario-slpabvtrrc|The Slope Above the Terraces]]{.show}
