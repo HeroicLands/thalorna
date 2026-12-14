@@ -45,7 +45,7 @@ Gezer'Kuru
 Amqelu'Gatau
 : the queen Gith'el'Retha I, crowned 2025 ST (86 BF).
 
-The age holds fourteen houses in all. The Keepers give the rest as the list gives them: a house, a run of reigns, and the months of each.
+The age holds fourteen houses and sixty-four reigns in all. The reigns are short, as befits a count of months: sixty-four of them share the age's 211 years, about three years each. The Keepers give the rest as the list gives them: a house, a run of reigns, and the months of each.
 
 ## Its End
 
