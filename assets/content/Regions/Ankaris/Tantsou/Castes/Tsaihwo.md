@@ -89,5 +89,8 @@ Most [[lore-flksenali|Senali Folk]] and [[lore-flkkhazar|Khazár Folk]] who live
 [[lore-tseising|Law and Honor]]
 : the law the Wonong enforce
 
+[[concoctiongear-beadroot|Bead-Root]]
+: the dearest root on an herb-master's shelf
+
 [[affiliation-tantsouempr|Empire of Tantsou]]
 : overview of imperial society and structure

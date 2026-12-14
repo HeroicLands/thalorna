@@ -87,3 +87,6 @@ The Senali grow their enclaves from living trees, and no imperial record says wh
 
 [[lore-senaliclt|The Senali]]
 : the culture
+
+[[concoctiongear-beadroot|Bead-Root]]
+: the red root the forest sends

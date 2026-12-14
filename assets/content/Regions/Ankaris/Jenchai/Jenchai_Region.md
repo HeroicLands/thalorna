@@ -125,6 +125,12 @@ The page of Buiwu's record that set the north-shore watch is missing. The court'
 [[place-tantsouregin|Tantsou Region]]
 : the Tantsou mainland region
 
+[[lore-flrajenchai|Flora of Jenchai]]
+: the red weed of the tide pools and the heatleaf of the lava
+
+[[lore-fumaroleyelw|Fumarole Yellow]]
+: the sulfur of Hojai's vents
+
 [[place-ankrscntnnt|Ankaris Continent]]
 : parent continent
 

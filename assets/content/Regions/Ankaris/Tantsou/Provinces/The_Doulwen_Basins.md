@@ -58,5 +58,8 @@ The Celestial Road runs west from Doulwen through the Khazrin toward the [[place
 [[lore-tantsoumrchclt|Tantsou Frontier Peoples]]
 : the peoples of the passes
 
+[[concoctiongear-beadrootcrdl|Bead-Root Cordial]]
+: a costly cordial that goes west by the road
+
 [[place-tantsouregin|Tantsou Region]]
 : the region

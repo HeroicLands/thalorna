@@ -90,6 +90,9 @@ The Shuiwojai and Rinjai fleets make the strait pay: tolls and ransoms on its wa
 [[place-surtasamdra|The Eastern Sea]]
 : the open water to the south
 
+[[concoctiongear-straitcalm|Strait-Calm Draught]]
+: the seasickness tea of the crews who cross it
+
 [[place-rojai|Rojai]] and [[place-rinjai|Rinjai]]
 : the two mountains that face the strait
 

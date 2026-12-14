@@ -75,5 +75,14 @@ The Tantsou draw no line between health of the body and health of the spirit. Bo
 [[lore-ancstrwrshp|Ancestor Worship]]
 : spirit-caused sickness and the Leigen
 
+[[concoctiongear-burningfelt|Burning Felt]]
+: the felt cones of the physicians' burning
+
+[[concoctiongear-quarntvinegar|Quarantine Vinegar]]
+: the vinegar of the healers' quarantines
+
+[[lore-flratantsou|Flora of Tantsou]]
+: the felt-leaf, the paddy fern and the bead-root
+
 [[affiliation-tantsouempr|Empire of Tantsou]]
 : overview of imperial society

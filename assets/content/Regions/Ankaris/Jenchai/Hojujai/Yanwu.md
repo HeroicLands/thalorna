@@ -45,6 +45,9 @@ In 640 AF Yanwu waits on the mountain. [[being-zijahojujai|Hojujai Zija]] is fou
 [[place-hojai|Hojai]]
 : the mountain
 
+[[lore-fumaroleyelw|Fumarole Yellow]]
+: the sulfur of Hojai's vents, weighed and sold at the market
+
 [[place-jenchairgn|Jenchai Region]]
 : the islands and the strait
 

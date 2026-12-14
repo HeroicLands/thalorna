@@ -78,6 +78,12 @@ Hunger, and the risings of the Nouwen in the districts where the tribute is coll
 [[place-vedyarargn|Vedyara Region]]
 : the land beyond the passes
 
+[[lore-terraceclay|Terrace Clay]]
+: the yellow clay of the terraces
+
+[[concoctiongear-hungerstillpl|Hunger-Stilling Pill]]
+: the clay pill eaten in a hungry year
+
 [[place-tantsouregin|Tantsou Region]]
 : the region
 

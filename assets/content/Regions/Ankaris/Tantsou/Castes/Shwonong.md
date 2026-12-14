@@ -89,5 +89,8 @@ A Shwonong is necessary and distrusted. The empire needs his barges, his warehou
 [[affiliation-haluozhao|Ha Lwo Zhau]]
 : the Black Lotus Society, which buys what the law denies
 
+[[concoctiongear-hungerstillpl|Hunger-Stilling Pill]]
+: a remedy whose price the law on gouging watches in a hungry year
+
 [[affiliation-tantsouempr|Empire of Tantsou]]
 : overview of imperial society and structure

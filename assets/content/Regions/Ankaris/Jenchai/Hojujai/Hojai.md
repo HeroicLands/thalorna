@@ -22,6 +22,8 @@ The summit shrine is kept by the domain's Tanchei, who hold the mountain record:
 
 The shrine's voice is its [[affiliation-ninwo|Ninwo]]. The seat is held by the younger sister of the dead Teng Ja, [[being-henwohojujai|Hojujai Henwo]], who gave up her granted name at her seating and is called the Ninwo of Hojai. Three called Ninwo serve beside her, all daughters of the sulfur-diggers of the vents, where the mountain sickness takes more girls than on any other mountain of the Nine. The summit rock is hot underfoot, and the Ninwo of Hojai come down from every rite with blistered feet.
 
+The yellow sulfur crust that forms on the summit rock inside the shrine gate is the shrine's. Only the called Ninwo may rake it there, and the shrine sells it only at its gate ([[lore-fumaroleyelw|Fumarole Yellow]]).
+
 When the mountain erupts, the retainers of the house clear the villages in its path and hold the roads while the people leave.
 
 92,000 people live on Hojai: the whole of the [[affiliation-hojujaidmn|Hojujai Domain]], which holds the castle town of [[place-yanwu|Yanwu]] (6,000 people) and the villages of its roll.
@@ -51,6 +53,12 @@ While [[being-weilengjnch|Weileng]] has not conferred the office of Teng Ja, the
 
 [[being-pyrclsm|Pyroclasm]]
 : the fire elemental of the erupting mountains
+
+[[lore-fumaroleyelw|Fumarole Yellow]]
+: the sulfur of the vents and the summit crust
+
+[[concoctiongear-fumyellowpwdr|Fumarole Yellow Powder]]
+: the ground sulfur sold as an ointment base and a fumigant
 
 [[place-jenchairgn|Jenchai Region]]
 : the islands and the strait

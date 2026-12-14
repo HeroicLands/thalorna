@@ -66,5 +66,8 @@ The raiders of the Jenchai houses strike the eastern coast from across the strai
 [[place-easternstrt|The Eastern Strait]]
 : the water between the coast and the islands
 
+[[concoctiongear-paddyfernash|Paddy-Fern Ash]]
+: the fern ash of the paddies
+
 [[place-tantsouregin|Tantsou Region]]
 : the region

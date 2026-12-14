@@ -69,5 +69,8 @@ The riders of the Black Wilds in the northern districts, the Grukar raids from t
 [[lore-tantsoumrchclt|Tantsou Frontier Peoples]]
 : the soldier-settlers of the marches
 
+[[concoctiongear-wallrootlnmt|Wall-Root Liniment]]
+: the root spirit of the garrison colonies
+
 [[place-tantsouregin|Tantsou Region]]
 : the region
