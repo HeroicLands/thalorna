@@ -50,11 +50,17 @@ The March's own people are few and hard. In the passes live the mining villages 
 
 ## The Count of the Camps {#present}
 
-Word has come down the road that a dovaq of the northern steppe is gathering tribes under his banner. The Lord Commander's officers are counting the steppe camps that winter in the foothills under the League's truce, the riders in each and the horses they hold, and the camps know what a count is for. The [[affiliation-bjlrtrb|Bujalur]], whose camps winter there, have sold the March horses for generations; the [[affiliation-grnrtrb|Gorenur]] of the Hek'ar edge raid its herds every spring, and the League follows their tracks to whichever camp they cross.
+Word has come down the road that a dovaq of the northern steppe is gathering tribes under his banner. The officers of the Lord Commander, [[being-mazitosrekha|Mazitos Rekhazur]], are counting the steppe camps that winter in the foothills under the League's truce, the riders in each and the horses they hold, and the camps know what a count is for. The [[affiliation-bjlrtrb|Bujalur]], whose camps winter there, have sold the March horses for generations; the [[affiliation-grnrtrb|Gorenur]] of the Hek'ar edge raid its herds every spring, and the League follows their tracks to whichever camp they cross.
 
 ## Economy
 
 The March produces silver, tolls and contracts. The mines in the ranges around Argirteikhos are the League's single greatest source of revenue, and their output is minted in the town and spent, in large part, on the March itself. Every caravan crossing the passes pays the League's toll and the imperial tariff at the outer caravanserai and the pass-fort, and the collectors are League officers rather than city-state ones, paid by the League and taking the tariff at the rate imperial officers set. Supplying the garrison—grain, fodder, remounts, leather, iron—is a business in its own right, and the merchant houses that hold the contracts are among the wealthiest in Argirteikhos. Beyond that there are horses bought from the steppe clans, wool from the upland herds, and the small, steady trade in what the smugglers bring over the mule-tracks and nobody asks about.
+
+## Hooks {#hooks}
+
+- **A witness at the count.** [[being-bujalqiimod|Bujalqiimod Bujalur]], dovaq of the Bujalur, wants someone the March trusts to stand beside his truce-rider when the officers come to count the camps ([[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}).
+- **Fewer riders than at the trough.** [[being-mazitosrekha|Mazitos Rekhazur]] wants to know why the easternmost camp, under [[being-bujalyitboq|Bujalyitboq Bujalur]], counts fewer riders than it waters at the trough.
+- **A brand the garrison knows.** The [[being-hrsdlrcrvns|Horse-Dealer of the Outer Caravanserais]] holds a horse from the fair that carries the March's brand, and he wants to know who sold it before a patrol asks him.
 
 ## See Also {#see-also}
 

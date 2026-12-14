@@ -40,6 +40,11 @@ Dry-country bands that raid the Dunhara road drive off herds from the outlying v
 
 The caravanserai has bed space and stabling. Rooms above the water-sellers' stalls are cheaper and quieter at night.
 
+## Hooks {#hooks}
+
+- **A train camped outside the wall.** A Dunhari caravan master refuses the risen water fee and camps his train outside the wall, and the [[being-krvshnwtrwrdn|Karvashion Water-Warden]] wants him persuaded rather than driven off.
+- **The driven herds.** The outlying villages want the herds the dry-country bands have taken followed and brought back, because the town will not ride out.
+
 ## See Also {#see-also}
 
 [[affiliation-karvashion|Karvashion]]

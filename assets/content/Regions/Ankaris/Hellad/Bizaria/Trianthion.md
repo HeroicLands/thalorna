@@ -28,6 +28,14 @@ The company's instructions were the standard ones for such work: enter the villa
 The man is [[being-ghymrhrptrks|Ghimaráhr Rores]], who served in the company's ranks and never returned to the company's camp after Trianthion. The company's standing position is that he is a deserter and a security risk whose silence cannot be assumed. A quiet bounty stands on him, and [[being-parzheliontr|Parzhelion Trividek]] is the reason it has never been retired. No one in the company knows where he is.
 :::
 
+:::secret {title="Hooks"}
+**The smith at Kostaros.** [[being-ghymrhrptrks|Ghimaráhr Rores]] keeps a smithy at the edge of [[place-kostaros|Kostaros]], and the party that finds the smithy must choose whether the company or the League hears of it first, because what the bounty is for turns on who reaches him. If he testifies in public, the League must act on Trianthion; if the company finds him first, it will not have to. Whether he can be brought to speak is the Game Master's to decide.
+:::
+
+## Hooks {#hooks}
+
+- **The first-sergeant's inquiry.** [[being-parzheliontr|Parzhelion Trividek]] is said to keep a standing inquiry for any rumor of the swordsman who walked out, and a party that brings him one learns how much the company wants that man found.
+
 ## See Also {#see-also}
 
 [[affiliation-irnwlvscmpny|The Iron Wolves Company]]

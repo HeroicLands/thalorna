@@ -24,6 +24,19 @@ Before a traveler sees Veridon, he sees the compound outside it: the fortified p
 
 The company is the village's employer, its customer and its protection, and it is also the company that is said to have done what was done at [[place-trianthion|Trianthion]]. The arrangement has given Veridon stability, and it has given its people a manner a stranger cannot read: their attitudes toward the company are opaque to outsiders. About the company next door, Veridon's people say what it drinks and what it pays, and nothing more.
 
+[[being-kenazursamid|Kenazur Samidek]], the Eldest of the village council, speaks for the village to the company's quartermaster. The company pays the village for the ground its compound stands on, and the payment is a season late. Horses sold at the village market carry the brand of a march lord's stables, and the man who sold them has gone.
+
+:::secret
+The older people of Veridon remember the autumn the company came home with a wagon of children in its baggage, and some of those children grew up in the compound as its servants and were later sworn to it. Nobody in the village speaks of it, because the company is the village's living. Which contract brought them, and from where, is the Game Master's to decide. A child of that wagon who learns where he came from is a sworn member with a reason to open the company's archives.
+
+**Hook: the wagon.** Asked the right way, and given a reason, the [[being-trvrnrvrdn|Taverner of Veridon]] remembers the wagon of children and which of them still drink in his house.
+:::
+
+## Hooks {#hooks}
+
+- **The late ground rent.** [[being-kenazursamid|Kenazur Samidek]] wants someone from outside the village to raise the late payment with the quartermaster, so that the village is not seen to ask.
+- **Another lord's brand.** Kenazur wants the branded horses returned to their owner quietly, before the march lord's riders come asking how they reached Veridon.
+
 ## See Also {#see-also}
 
 [[affiliation-irnwlvscmpny|The Iron Wolves Company]]

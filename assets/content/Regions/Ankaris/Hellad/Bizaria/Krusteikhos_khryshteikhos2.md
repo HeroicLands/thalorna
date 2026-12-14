@@ -35,7 +35,15 @@ The councils of the five cities met at the plateau's edge in 157 BF to swear [[l
 
 ## Current Situation {#present}
 
-The League council meets in the Merchant Hall on the forts' pay, the common tolls, the joint fleet and army, the three marches and quarrels between city-states.
+The League council meets in the Merchant Hall on the forts' pay, the common tolls, the joint fleet and army, the three marches and quarrels between city-states. Its chair, [[being-kutmarzankri|Kutmarzan Krisakit]], keeps it to that list, so that the imperial officers who hold the passes find no quarrel between members they can claim to settle for the League. A legate of the [[affiliation-vylarinmpr|Vilérian Empire]] is rumored to be on his way, and nobody in the Hall can yet say who he is or which councilor he writes to first. Nesthiros and the merchants of [[place-chrysamar|Krisamar]] have skirmished again over the coastal trade, and each port means to bring its own account to the Hall.
+
+The grain road is the city's own business. [[being-ralenianomis|Ralenia Nomismakit]], the First of the Council, holds the city-state's seal for her term and keeps both the grain contracts with Velanthia and the custom that a younger son of a Krustéikhian house holds the [[place-northrnmrch|Northern March]], while houses of the other four city-states think the road too profitable to stay one city's concern. The harbor towns buy their bread from the plateau villages by way of Krusteikhos, and the buyers of [[place-kostaros|Kostaros]] want to know whether the city's bankers set the price the villages ask after a dry year.
+
+## Hooks {#hooks}
+
+- **Who the legate is.** [[being-kutmarzankri|Kutmarzan Krisakit]] pays for the legate's name, the road he takes and the councilor he writes to first, and he wants them before the council hears the rumor as fact. Who the legate is, and what he carries, is the Game Master's to decide.
+- **Two ports before one table.** Kutmarzan wants both crews' accounts of the latest skirmish between Nesthiros and Krisamar brought to the Merchant Hall with witnesses, before either port asks an imperial officer to judge the quarrel.
+- **The price on the plateau.** The [[being-grnbyrkstrsh|Grain Buyer of Kostaros Harbor]] wants to know whether the bankers of Krusteikhos set the plateau villages' price, and the answer lies in the counting houses of the city and the houses that [[being-ralenianomis|Ralenia Nomismakit]]'s own house lends to.
 
 ## See Also {#see-also}
 

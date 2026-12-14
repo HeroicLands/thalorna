@@ -40,6 +40,11 @@ The cohort whose sons became the clans of the holds took the Black Flame with it
 
 The pass inn takes caravan guards and muleteers in a long common room, and rooms above are rented by the night. The factor's house hosts visiting merchants of Órashion.
 
+## Hooks {#hooks}
+
+- **A day ahead.** A caravan master hires a [[being-vzhnrtrdr|Vezhnur Outrider]] at the guest hall and wants a party to ride beside him, because the mountain bands are on the lower road.
+- **Which story is true.** The merchant-diplomat house of the family of [[being-euthlshnshrzt|Eutalash Nesharzát, The Diplomatic Blade Dancer]] keeps a factor in the town, and the factor wants to know which of the stories about [[being-zekaztrosusk|Zekáz Trosuskar]] are true before the house's next business goes up the passes.
+
 ## See Also {#see-also}
 
 [[affiliation-orashion|Órashion]]

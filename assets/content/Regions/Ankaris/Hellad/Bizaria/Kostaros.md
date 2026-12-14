@@ -24,7 +24,7 @@ The hills behind the harbor are terraced for olives and vines and cannot feed a 
 
 ## The Present {#present}
 
-The [[affiliation-cnclkstrsh|Council of Kostaros Harbor]] governs the town and answers to the [[affiliation-byzarianlg|Bizarian League]], which the empire holds as a province. The council charges anchorage dues to the ships that lie in the harbor, and it wants them paid and its own bread bought cheap. Coasting ships call here, and the harbor's merchants buy grain from a ship that sells it.
+The [[affiliation-cnclkstrsh|Council of Kostaros Harbor]] governs the town and answers to the [[affiliation-byzarianlg|Bizarian League]], which the empire holds as a province. The council charges anchorage dues to the ships that lie in the harbor, and it wants them paid and its own bread bought cheap. Coasting ships call here, and the harbor's merchants buy grain from a ship that sells it. The council's Speaker, [[being-stidolialime|Stidolia Limenikot]], has two matters before it: a coaster that slipped out by night owing three seasons of anchorage dues, and a sealed contract addressed only to "the council at Kostaros" that binds the harbor to buy grain at a price the council never agreed. A cargo that the [[being-grnbyrkstrsh|Grain Buyer of Kostaros Harbor]] bought weighs short at the harbor scales.
 
 The two Kostaroses are taken for one another, and a traveler who asks the way to Kostaros on this coast needs to say which he means. The Helionite city lies along the coast, no more than about 23 leagues away, under a day by a coaster under sail ([[doc-seatravel|Travel at Sea]]).
 
@@ -33,6 +33,12 @@ The two Kostaroses are taken for one another, and a traveler who asks the way to
 - [[being-fylzstnkt|Fileze Stenikot]] is a mercenary whom the [[affiliation-vllgcnclmrshfld|Village Council of Marshfeld]] hires every year against bandits and raiders.
 - [[being-nmshrprklvs|Nomasáhr Paraklavos]] is a litigant in the League's commercial courts.
 - [[being-agapevrzns|Agápeia Varzanes]] is a miner.
+
+## Hooks {#hooks}
+
+- **Addressed to the council at Kostaros.** [[being-stidolialime|Stidolia Limenikot]] wants to know whether the sealed contract was meant for the Helionite city and misdirected by an honest clerk, or written to trap the harbor, and who sent it.
+- **Three seasons of dues.** Stidolia has heard that the coaster lies in a neighboring harbor of the coast, and she wants its master, its dues or a sealed promise of them brought back.
+- **Short at the scales.** The [[being-grnbyrkstrsh|Grain Buyer of Kostaros Harbor]] wants to know whether the seller or the harbor's weigher cheated her.
 
 ## See Also {#see-also}
 

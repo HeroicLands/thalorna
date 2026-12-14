@@ -40,6 +40,11 @@ The dry ground where the [[place-thirstground|Thirsting Ground]] lies is a morni
 
 The officers' mess takes travelers with a commission or a letter. The inn at the commissary gate takes the rest, at a price that rises when the garrison's pay is late.
 
+## Hooks {#hooks}
+
+- **Orders from two directions.** The commandant answers to the military governor, [[being-borazurdalve|Borazur Dalveshzát]], and the Lord Commander, [[being-mazitosrekha|Mazitos Rekhazur]], draws on the same garrison, so a party that carries one of their orders to the barracks carries it into the other's command.
+- **The supply wagons.** The commissary wants guards for the wagons on the road below, which mountain bands and steppe raiders both test.
+
 ## See Also {#see-also}
 
 [[affiliation-argyrteikhos|Argirteikhos]]

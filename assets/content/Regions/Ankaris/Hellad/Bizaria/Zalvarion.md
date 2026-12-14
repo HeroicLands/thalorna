@@ -40,6 +40,11 @@ Bands from the high country come down to the lower valleys when the snow lies de
 
 The wagoners' inn at the foot of the main adit takes anyone who pays in advance. Better rooms are the mine overseers' guest house, which hosts buyers and surveyors, and a monastery cell in the upper valley.
 
+## Hooks {#hooks}
+
+- **Winter escort.** The mine owners would rather pay a party for one winter train than the guild council's guards for the season.
+- **The fraternity's men.** [[being-karvashenaha|Karvashena Halikot]], who oversees one of the great adits, says with the other overseers that the miners' fraternity keeps the peace, and the owners who pay for the escorts want to know whom its armed men answer to.
+
 ## See Also {#see-also}
 
 [[affiliation-orashion|Órashion]]

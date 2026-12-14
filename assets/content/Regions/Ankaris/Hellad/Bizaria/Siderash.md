@@ -40,6 +40,11 @@ The fixed price has not moved while the cost of grain has. The smelters grumble 
 
 The smelters' hall serves a long table in the evening and lets its loft to travelers. The bailiff's house takes buyers from the capital.
 
+## Hooks {#hooks}
+
+- **A load too heavy for the squad.** The [[being-blffsdrsh|Bailiff of Siderash]] wants guards for a heavy load of ore that the city's squad cannot spare men for.
+- **A rider from the March.** A rider of the [[place-northrnmrch|Northern March]] comes to the gate to seize a load, and the bailiff wants him refused without offense.
+
 ## See Also {#see-also}
 
 [[affiliation-khryshteikhos|Krusteikhos]]

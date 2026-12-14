@@ -35,11 +35,19 @@ The fortress isle has no fields, so the city buys its bread: Velanthian grain co
 
 ## Current Situation {#present}
 
-The admiralty's galleys guard the eastern trade that the city lives on, and the council shares the city's government with the admiralty.
+The admiralty's galleys guard the eastern trade that the city lives on, and the council shares the city's government with the admiralty. [[being-sudinmargara|Sudin Margarakit]], the First of the Council, argues the cost of keeping the galleys at sea. A merchantman of Nesthiros and one of [[place-chrysamar|Krisamar]] have fought off the coast and each port tells the story its own way, and Sudin wants the truth from the crews before the League council hears it from Krisamar. A Consul Abroad writes from a port of [[place-midhalnrgn|Midhalión]] that a Nesthirian cargo is held there under a disputed contract. The city's shipwrights press the League council to move the joint fleet's warship contract from Krisamar to their own yards.
+
+A Velanthian grain shipment is delayed on the lowland road, and the fortress isle feels it in its kitchens first. At the Copper Kettle the cook [[being-drshkrplytms|Dorashkar Tredis]] still sets a full table for the merchants and scholars who come for it.
 
 ## History {#history}
 
 In [[lore-heladeastwar|the Eastern War]] of about 129 AF a fleet from the Vilérian coast took the harbors in a season, and the League, Nesthiros with it, was annexed as a province.
+
+## Hooks {#hooks}
+
+- **The city's side of the fight.** [[being-sudinmargara|Sudin Margarakit]] wants the crews of the skirmish questioned before Krisamar's account reaches the Merchant Hall.
+- **A cargo held abroad.** Sudin asks a party to carry the city's copy of the terms to the consul in Midhalión and to bring the cargo home, or the reason it stays.
+- **Flour for the Copper Kettle.** [[being-drshkrplytms|Dorashkar Tredis]] needs flour while the Velanthian shipment is held on the lowland road, without lowering a standard he never compromises.
 
 ## See Also {#see-also}
 
