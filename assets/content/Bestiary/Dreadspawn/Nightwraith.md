@@ -238,7 +238,7 @@ sohl:
 
 ![[nghtwrth|Nightwraith]]{float=top-left}
 
-The oldest quarter of the city of the dead is all stepped tombs and stairs going down into the limestone, and at dusk the stairs begin to breathe. A warm, sour wind comes up out of them, and then the first shape: a bat with a wingspan wider than a cart is long, gray-black and thin as a starved dog, its skin like old leather pulled tight over the bones so that every vein shows. It hangs for a moment in the stairwell, turning its head with its great ears toward you. Then another comes up past it, and another, and they rise over the tombs in a slow spiral against the last of the light, and the sound they make is too high to hear and goes into your teeth.
+The oldest quarter of the city of the dead is all stepped tombs and stairs going down into the limestone, and at dusk the stairs begin to breathe. A warm, sour wind comes up out of them, and then the first shape: a bat with a wingspan wider than a cart is long, gray-black and starved to the bone, its skin like old leather pulled tight over the bones so that every vein shows. It hangs for a moment in the stairwell, turning its head with its great ears toward you. Then another comes up past it, and another, and they rise over the tombs in a slow spiral against the last of the light, and the sound they make is too high to hear and goes into your teeth.
 
 # Dossier {#dossier}
 

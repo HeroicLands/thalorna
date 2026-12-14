@@ -12,7 +12,7 @@ The khezmelu are the made creatures: living things with no parents of their kind
 
 ## What Anyone Can See {#seen}
 
-Two things hold for every khezmel, whatever shape it has and wherever it is met. It is alive, with the spark of life and an intelligence of some kind, and it cannot breed: no khezmel has been seen with a mate, a nest, an egg or a young one, and when one is killed nothing younger takes its place. Every one of them is as barren as a mule.
+Two things hold for every khezmel, whatever shape it has and wherever it is met. It is alive, with the spark of life and an intelligence of some kind, and it cannot breed: no khezmel has been seen with a mate, a nest, an egg or a young one, and when one is killed nothing younger takes its place.
 
 Beyond those two, the class is as wide as it can be. A khezmel can look and act like nearly anything—a troll, a drake, a toad, an oak that stands on its roots, a pool of slime, a wolf joined to an octopus—and some have a terrible beauty while others look assembled from mismatched parts. Most of them are dangerous, and most of them keep to one place. Some behave as guardians, holding one cliff, ford or tomb and outlasting whatever was in it; some hunt across a country; and some do things whose purpose nobody has worked out.
 
