@@ -1309,6 +1309,36 @@ Material, bestiary
 Folk, culture, custom, gathering
 : Let people demonstrate a practice, story, or gathering while explaining who participates, what it means, and how it varies. A single speaker does not stand for everyone.
 
+Handout
+: Give the document itself, in its writer's voice, and nothing a reader of the page could not see. [Handouts](#handouts) sets out the form.
+
+#### Handouts
+
+A handout is one in-world document that an adventure puts in the party's hands: a letter, a page of a ledger or day-book, a tally, an entry in a roll, a petition, a note on the back of a warrant. It is a `lore` note with `subType: handout`, filed in the Handouts folder under Lore (shortcode `handouts`, the value of `packFolder`). It carries its usual tags and also `printable`, which marks it as a page the GM prints and gives to the table; `printable` adds to the other tags and does not replace them. Each document is its own note, so a scene can hand over one page without the rest.
+
+**The file sits with its adventure.** A handout's file lives in the adventure's own directory, beside the adventure note: `assets/content/Adventures/<adventure>/<handout>.md` where the adventure is `Adventures/<adventure>/<adventure>.md`, or `assets/content/Adventures/<region>/<adventure>/<handout>.md` where the adventure sits under a region directory. This is a rule of the whole Adventures tree: the directory of an adventure holds every note that belongs to it, such as its handouts, maps, special plants and creatures, characters and concoctions, as `Adventures/Blood_and_Ashes_in_Keravel_Vale/` and `Adventures/Embassy_from_Dunavarre_to_Tantsou/` do. An adventure that is a single flat file becomes a directory, with its note moved inside, when it gains a second note. The path is only repository organisation: `packFolder: handouts` decides where the note appears in the compendium.
+
+**The body names its adventure, then is the document.** Its first line is `A handout of [[adventure-shortcode|Title]].`, naming the adventure by the shortcode of the adventure note. The rest gives the text as the page bears it, in the writer's own words and register, in about 50 to 200 words. A mark a reader sees but cannot quote, such as a seal, a crossing-out, a second hand, a column of tally strokes or a stain, is described in a short italic line where it falls on the page. Apart from that first line, the body has no Overview, See Also, alert or secret block, and the `description` says what the document is without saying what it shows.
+
+**The adventure keeps the reading.** What the document reveals, the clue in it and how the GM presents it stay in the scenario, which links to the handout by `[[shortcode|text]]` where it first introduces the document. A handout carries `printable` with its usual tags, and never the `gm` tag; it holds no secret and no fact beyond what the party learns by reading it. Its names, dates and words are the ones its adventure already uses, and it coins none.
+
+```
+---
+shortcode: ""
+name: {full: ""} # what the party calls the document, such as "The Factor's Day-Book"
+type: lore
+subType: handout
+description: "" # what the document is, never what it reveals
+tags: [printable] # never gm
+data:
+  packFolder: handouts
+---
+
+A handout of [[adventure-shortcode|Adventure Title]].
+
+<the document's text>
+```
+
 #### Lore template
 
 A lore note carries almost no data: what it is lives in its prose. The sections differ
