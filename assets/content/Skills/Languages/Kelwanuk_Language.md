@@ -17,11 +17,11 @@ data:
     - name: Cedar and the forest
       holds: "The cedar, the forest, and the beasts that give the houses their crests."
     - name: The house and its goods
-      holds: "The plank house, its posts and poles, its canoes, its boxes, its blankets and its coppers."
+      holds: "The plank house, its posts, its canoes, its boxes, its blankets and its copper."
     - name: "Names, gifts and rank"
       holds: "Names and seats, the giving feast, debts, rank, and the offices of a house."
-    - name: Winter dances and the dead
-      holds: "The masked dances of winter, the powers of sea and forest, and the names of the dead."
+    - name: The count and the dead
+      holds: "The debt nights, the powers of sea and forest, the healers, and the names of the dead."
     - name: Kin and the house
       holds: "Kin, marriage and household, and a person's place in a house."
     - {name: Body and feeling, holds: "The body, the senses, health, needs and the passions."}
@@ -47,7 +47,7 @@ data:
       gloss: "the gathering or the season for it"
       attaches: "replaces the final vowel"
       replaces: vowel
-      examples: ["kita > kitala, a giving feast", "hilam > hilamala, the winter dances"]
+      examples: ["kita > kitala, a giving feast", "tsamal > tsamalala, the salmon run"]
     - form: "-is"
       gloss: "the shore of it, or the way toward it: a place or a direction"
       attaches: "replaces the final vowel"
@@ -122,7 +122,7 @@ data:
     - form: "gelem"
       class: n
       field: "Sea, river and sky"
-      gloss: "winter, the season of rain, feasts and dances"
+      gloss: "winter, the season of rain, feasts and the debt nights"
       source: {kind: coined}
     - form: "lawis"
       class: n
@@ -429,7 +429,7 @@ data:
     - form: "gwemlas"
       class: n
       field: "Cedar and the forest"
-      gloss: "the thunderbird, whose wings make the thunder; a crest of the first houses"
+      gloss: "an adze; the crest of the Adze House, whose founder hollowed a hull with one for every family of the island"
       source: {kind: coined}
     - form: "giha"
       class: n
@@ -546,23 +546,23 @@ data:
     - form: "lukwa"
       class: n
       field: "The house and its goods"
-      gloss: "copper; a copper, the beaten sheet shaped like a shield that is a house's greatest wealth"
+      gloss: "copper; a plate of cold-beaten copper, given by weight"
       concept: metal
       source: {kind: coined}
     - form: "kwemla"
       class: n
       field: "The house and its goods"
-      gloss: "a crest; a being a house has the right to carve, wear and dance"
+      gloss: "a crest; the mark a house carves and wears, taken from the gift that founded it"
       source: {kind: coined}
     - form: "gelas"
       class: n
       field: "The house and its goods"
-      gloss: "a carved pole"
+      gloss: "a carved beam"
       source: {kind: coined}
     - form: "kwemlagelas"
       class: n
       field: "The house and its goods"
-      gloss: "a crest pole, carved with a house's crests and set before its door"
+      gloss: "a count beam, notched for a house's great gifts and set across its front above the door"
       built: ["kwemla", "gelas"]
       source: {kind: coined}
     - form: "lemis"
@@ -584,7 +584,7 @@ data:
     - form: "gunis"
       class: n
       field: "The house and its goods"
-      gloss: "a mask"
+      gloss: "a carved face"
       source: {kind: coined}
     - form: "neku"
       class: n
@@ -998,7 +998,7 @@ data:
     - form: "nilkwamis"
       class: n
       field: "Names, gifts and rank"
-      gloss: "a witness; a guest paid at a feast to see and remember"
+      gloss: "a witness; a guest named at a feast to see and remember, and paid when the gift is answered"
       built: ["nilkwa", "-mis"]
       source: {kind: coined}
     - form: "tukwamis"
@@ -1262,59 +1262,31 @@ data:
       gloss: "secret"
       concept: secret
       source: {kind: coined}
-    - form: "hilam"
-      class: n
-      field: "Winter dances and the dead"
-      gloss: "a winter dance; the masked drama of a house's ancestors"
-      source: {kind: coined}
-    - form: "hilamala"
-      class: n
-      field: "Winter dances and the dead"
-      gloss: "the winter dances; the season when the houses put away their summer names"
-      built: ["hilam", "-ala"]
-      source: {kind: coined}
     - form: "temkwas"
       class: n
-      field: "Winter dances and the dead"
-      gloss: "a power of the sea or the forest; a being that gave a house its crest"
+      field: "The count and the dead"
+      gloss: "a power of the sea or the forest; a being that owns what the coast takes from it"
       source: {kind: coined}
     - form: "hemnis"
       class: n
-      field: "Winter dances and the dead"
+      field: "The count and the dead"
       gloss: "a healer; one a power has taught"
-      source: {kind: coined}
-    - form: "melis medak"
-      class: n
-      field: "Winter dances and the dead"
-      gloss: "the canoe of the dead: the healers' journey together to the Village of the Dead to bring back a soul"
-      built: ["melis", "medak"]
       source: {kind: coined}
     - form: "hakwa"
       class: v
-      field: "Winter dances and the dead"
+      field: "The count and the dead"
       gloss: "to lift; to raise the name of the dead at a feast"
       concept: lift
       source: {kind: coined}
-    - form: "gwaltsis"
-      class: n
-      field: "Winter dances and the dead"
-      gloss: "the Wild One; a dancer whom a forest power has taken and the songs bring back"
-      source: {kind: coined}
-    - form: "gunismis"
-      class: n
-      field: "Winter dances and the dead"
-      gloss: "a keeper of the masks; the head of a winter dance society, who rules the house in the dancing season"
-      built: ["gunis", "-mis"]
-      source: {kind: coined}
     - form: "nakpulalas"
       class: n
-      field: "Winter dances and the dead"
-      gloss: "a meeting; the first meeting of an ancestor with a power, and the faith that keeps those meetings"
+      field: "The count and the dead"
+      gloss: "a meeting; the meeting of a gift with its answer, and the faith that keeps those meetings"
       built: ["nakpula", "-las"]
       source: {kind: coined}
     - form: "tsulayekwa"
       class: n
-      field: "Winter dances and the dead"
+      field: "The count and the dead"
       gloss: "a cold name; the name of the dead, waiting for an heir to lift it"
       built: ["tsula", "yekwa"]
       source: {kind: coined}
@@ -5817,7 +5789,7 @@ data:
       examples: [tsawanukwas, tsawahakwa]
     - {form: pelas-, position: opening, sense: a blanket, word: pelas, examples: [pelaskita]}
     - {form: gelem-, position: opening, sense: winter, word: gelem, examples: [gelemtalwa]}
-    - {form: lukwa-, position: opening, sense: a copper, word: lukwa, examples: [lukwahakwa]}
+    - {form: lukwa-, position: opening, sense: copper, word: lukwa, examples: [lukwahakwa]}
     - {form: kwemul-, position: opening, sense: a whale, word: kwemul, examples: [kwemulkita]}
     - {form: kwemla-, position: opening, sense: a crest, word: kwemla, examples: [kwemlatsuma]}
     - {form: malkis-, position: opening, sense: an orca, word: malkis, examples: [malkistalwa]}
@@ -5831,7 +5803,7 @@ data:
     - {form: yaldu-, position: opening, sense: wealth, word: yaldu, examples: [yaldukita]}
     - {form: dusdol-, position: opening, sense: thunder, word: dusdol, examples: [dusdoltalwa]}
     - {form: tuklas-, position: opening, sense: a mountain, word: tuklas, examples: [tuklaskapala]}
-    - {form: gunis-, position: opening, sense: a mask, word: gunis, examples: [gunistalwa]}
+    - {form: gunis-, position: opening, sense: a carved face, word: gunis, examples: [gunistalwa]}
     - {form: ulsem-, position: opening, sense: fire, word: ulsem, examples: [ulsemhakwa]}
     - {form: kwayu-, position: opening, sense: the north, word: kwayu, examples: [kwayukapala]}
     - form: -nukwas
@@ -5912,9 +5884,6 @@ data:
     - {name: Orca House, tongue: translation}
     - {name: Raven House, tongue: translation}
     - {name: Killing Feast, tongue: translation}
-    - {name: Great Water, tongue: translation}
-    - {name: Cedar Woman, tongue: translation}
-    - {name: Welcoming, tongue: translation}
     - {name: kalunukwas, tongue: kelwanuk, kind: given, built: [kalu, nukwas]}
     - {name: kelwakita, tongue: kelwanuk, built: [kelwa, kita]}
     - {name: melumkita, tongue: kelwanuk, built: [melum, kita]}
@@ -5946,7 +5915,7 @@ data:
     - {name: yatsala, tongue: kelwanuk, kind: place, built: [yatsu, -ala]}
     - {name: Outer Islands, tongue: translation}
     - {name: gwemlasis, tongue: kelwanuk, kind: place, built: [gwemlas, -is]}
-    - {name: Thunderbird Beach, tongue: translation}
+    - {name: Adze Beach, tongue: translation}
     - {name: mukwasis, tongue: kelwanuk, kind: place, built: [mukwas, -is]}
     - {name: Wolf Beach, tongue: translation}
     - {name: lamekis, tongue: kelwanuk, kind: place, built: [lamek, -is]}
@@ -5955,19 +5924,12 @@ data:
     - {name: South River, tongue: translation}
     - {name: nakpulalas, tongue: kelwanuk, built: [nakpula, -las]}
     - {name: Meeting, tongue: translation}
-    - {name: tsawa hemkis, tongue: kelwanuk, kind: deity, built: [tsawa, hemkis]}
-    - {name: Sea Chief, tongue: translation}
-    - {name: lak temkwas, tongue: kelwanuk, kind: deity, built: [lak, temkwas]}
-    - {name: Hungry Power, tongue: translation}
-    - {name: gunismis, tongue: kelwanuk, built: [gunis, -mis]}
-    - {name: Keeper of the Masks, tongue: translation}
     - {name: tukwamis, tongue: kelwanuk, built: [tukwa, -mis]}
     - {name: Seat Holder, tongue: translation}
     - {name: Eagle Beach, tongue: translation}
     - {name: Grease Trail, tongue: translation}
-    - {name: Bringing Back, tongue: translation}
     - {name: Village of the Dead, tongue: translation}
-    - {name: Thunderbird House, tongue: translation}
+    - {name: Adze House, tongue: translation}
     - {name: Wolf House, tongue: translation}
     - {name: Bear House, tongue: translation}
     - {name: tsawahakwa, tongue: kelwanuk, kind: given, built: [tsawa, hakwa]}
@@ -5983,7 +5945,7 @@ sohl:
     initSkillMult: 0
   flags: {"thalorna": {lang_family: Kelwanuk}}
 
-# terran_analog: "The Wakashan languages, with Kwak'wala as the guide for syllable shape, word length and sound weighting and Nuu-chah-nulth as a second guide: long words built up from short roots with many endings, a leaning toward k, kw, gw, ts, l, m, n, s, w and y, words that end on -s, -la, -is and -las, and no r. The ejectives, the lateral fricatives and affricates, the uvulars and the glottalized resonants are left out, x is softened to h, the frequent glottal stop survives only as a rare catch between vowels, and no word on this page is a Kwak'wala, Nuu-chah-nulth, Haisla, Heiltsuk, Makah or Chinook Jargon word."
+# terran_analog: "Motifs: long words built up from short roots with many endings; a leaning toward k, kw, gw, ts, l, m, n, s, w and y; words that end on -s, -la, -is and -las; no r; no ejectives, lateral fricatives or affricates, uvulars or glottalized resonants; x softened to h; a glottal stop only as a rare catch between vowels."
 ---
 
 The Kelwanuk Language is the tongue of the [[affiliation-kelwanuk|Kelwanuk]], the Cedar People of the western coast. Fluency measures the range of what a speaker can say in it, from a southern trader's handful of words for oil, copper and price to the speech of a Speaker who can recite a house's names and seats, in order, at a feast. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
@@ -5994,7 +5956,7 @@ Every village of the Cedar People speaks the Kelwanuk Language, and every house 
 
 The tongue is related to nothing in the south and to nothing spoken over the mountains. A trader of the [[affiliation-tenlaya|Grass People]] who comes over the passes in summer bargains with signs and with the few dozen words each side has learned of the other's speech, and the coast does the same with the [[affiliation-shuqash|Shell-Bead People]] to the south.
 
-Nobody writes it. The Cedar People keep their names, their histories and their debts in memory, and the carving on a crest pole shows a house's crests without spelling a word.
+Nobody writes it. The Cedar People keep their names, their histories and their debts in memory, and the notches on a count beam show a house's gifts without spelling a word.
 
 ## How the Kelwanuk Language sounds
 
@@ -6040,7 +6002,7 @@ Stress follows the rule of [[doc-prnncthlrn|Pronouncing Thalorna]], and Kelwanuk
 
 ### Sentence Structure
 
-The verb comes first. Then comes the one who acts, then whatever is acted on: _kita hik lukwa_, I give a copper. A word of time or place stands at the end, and _hela_, not, stands before the verb it denies: _hela kita hik_, I do not give.
+The verb comes first. Then comes the one who acts, then whatever is acted on: _kita hik lukwa_, I give copper. A word of time or place stands at the end, and _hela_, not, stands before the verb it denies: _hela kita hik_, I do not give.
 
 ### Verbs
 
@@ -6060,7 +6022,7 @@ A question opens with one of the question words: _lanen_ who, _koga_ what, _ande
 
 ### Building Words
 
-Six endings make most of the built words. _-las_ makes a noun of an act or a quality: _kita_, to give, gives _kitalas_, a gift, and _nilkwa_, to see, gives _nilkwalas_, a sight. _-mis_ makes a person of a thing or an act: _talwa_, to speak, gives _talwamis_, a Speaker, and _temla_, a house, gives _temlamis_, a commoner, one of the house. _-anuk_ makes a people or a house's people: _kelwa_, cedar, gives _kelwanuk_. _-ala_ makes a gathering or a season, _-is_ a shore or a direction, and _-gas_ an ordinal. Two words set side by side make a compound, the first saying which: _kwemla_, a crest, and _gelas_, a pole, give _kwemlagelas_, a crest pole.
+Six endings make most of the built words. _-las_ makes a noun of an act or a quality: _kita_, to give, gives _kitalas_, a gift, and _nilkwa_, to see, gives _nilkwalas_, a sight. _-mis_ makes a person of a thing or an act: _talwa_, to speak, gives _talwamis_, a Speaker, and _temla_, a house, gives _temlamis_, a commoner, one of the house. _-anuk_ makes a people or a house's people: _kelwa_, cedar, gives _kelwanuk_. _-ala_ makes a gathering or a season, _-is_ a shore or a direction, and _-gas_ an ordinal. Two words set side by side make a compound, the first saying which: _kwemla_, a crest, and _gelas_, a carved beam, give _kwemlagelas_, a count beam.
 
 ## Everyday speech
 
@@ -6074,13 +6036,13 @@ Numbers count by tens: _kes_, _nisa_, _yulas_, _lakwis_, _tulim_, one to five; _
 
 ## Script and Literacy
 
-The Kelwanuk Language has no script. The carving on a crest pole, a house post or a box shows a house's crests and the beings of its histories, and a person who knows the house can read the history the pole stands for. No mark on a pole spells a word, and two carvers can carve the same crest in two different ways.
+The Kelwanuk Language has no script. The notches on a count beam show a house's gifts, the carving on a house post or a box shows its crest and its founding gift, and a person who knows the house can read the history each mark stands for. No mark spells a word: two carvers can carve the same crest in two different ways, and a notch says only that a gift was given and witnessed.
 
-What the coast needs to keep, it keeps in memory. A house's Keeper of the Count holds every gift it has given and received, and the guests paid to witness a feast hold what they saw. When two memories disagree, the chiefs of both houses settle it, and the settlement is itself remembered.
+What the coast needs to keep, it keeps in memory. A house's Keeper of the Count holds every gift it has given and received, and the guests named to witness a feast hold what they saw. When two memories disagree, the chiefs of both houses settle it, and the settlement is itself remembered.
 
 ## Naming Traditions
 
-A name on the coast is property. Each house owns its names, and each name carries a seat at the feasts, a set of crests, and rights to particular fishing places, songs and dances. A person holds a series of names through a life. A child is given a small name at its first year; a young person takes a second name at a feast that its parents give; an adult claims the names of the house that come to it, by inheritance from either parent or through marriage, and each claim is made good with a giving feast. When a person dies, the name waits for an heir to lift it.
+A name on the coast is property. Each house owns its names, and each name carries a seat at the feasts, a set of crests, and rights to particular fishing places and songs. A person holds a series of names through a life. A child is given a small name at its first year; a young person takes a second name at the feast of its first giving; an adult claims the names of the house that come to it, by inheritance from either parent or through marriage, and each claim is made good with a giving feast. When a person dies, the name waits for an heir to lift it.
 
 A name is made from the words of the dictionary, most often a thing of the house's crests or its wealth and a thing it does: _Lukwahakwa_ is Copper Lifted, _Kalunukwas_ is Counts the Tides. [Making names](#making-names) gives the parts a new name is built from. A house keeps some names for women and some for men, and a name passes from a man to a woman or the other way where the house has no other heir. A house's people are named with _-anuk_ on its crest: the _Tsilkasanuk_ are the Eagle House.
 
@@ -6090,7 +6052,7 @@ A name is made from the words of the dictionary, most often a thing of the house
 
 **Men's names:** Lukwahakwa, Kwemulkita, Kwemlatsuma, Malkistalwa, Tumlahakwa, Yakwiskita, Yaldukita, Dusdoltalwa, Tuklaskapala, Gunistalwa, Kelwatsuma, Ulsemhakwa, Tsawahakwa
 
-**Houses:** Tsilkasanuk (Eagle), Malkisanuk (Orca), Telukanuk (Raven), Mukwasanuk (Wolf), Lamekanuk (Bear), Telikanuk (Frog), Gwemlasanuk (Thunderbird)
+**Houses:** Tsilkasanuk (Eagle), Malkisanuk (Orca), Telukanuk (Raven), Mukwasanuk (Wolf), Lamekanuk (Bear), Telikanuk (Frog), Gwemlasanuk (Adze)
 
 ## Kelwanuk Lexicon {#lexicon}
 
@@ -6199,12 +6161,12 @@ WHERE language = 'thalorna-note-skill-kelwanuklng' AND field = 'Names, gifts and
 ORDER BY position
 ```
 
-### Winter dances and the dead
+### The count and the dead
 
 ```sql
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss", built_text AS "Built from"
 FROM words
-WHERE language = 'thalorna-note-skill-kelwanuklng' AND field = 'Winter dances and the dead'
+WHERE language = 'thalorna-note-skill-kelwanuklng' AND field = 'The count and the dead'
 ORDER BY position
 ```
 
@@ -6239,7 +6201,7 @@ ORDER BY position
 
 ## Making names {#making-names}
 
-**A person** carries a name of two words set together, owned by a house: _lukwahakwa_ is _lukwa_, a copper, and _hakwa_, to lift.
+**A person** carries a name of two words set together, owned by a house: _lukwahakwa_ is _lukwa_, copper, and _hakwa_, to lift.
 
 A house makes a new name when it has more heirs than names, and the chief who makes it gives a feast to show it to the coast, because a name nobody has witnessed is no name. The new name sets a thing of the house's crests, its catch or its wealth before what it does, both words whole and unchanged: _yaldu_ (wealth) and _kita_ (to give) make _Yaldukita_, Gives Wealth, and _tuklas_ (a mountain) and _kapala_ (to return) make _Tuklaskapala_, Returns from the Mountain. Now and then the act comes first, as in _Kalunukwas_, Counts the Tides. A name is not a woman's or a man's by its parts; a house keeps some of its names for women and some for men. The parts below are the ones the houses' names already use.
 
@@ -6250,9 +6212,9 @@ SELECT '`' || form || '`' AS "Element",
 FROM elements WHERE language = 'thalorna-note-skill-kelwanuklng' ORDER BY position
 ```
 
-**A house** is its crest with _-anuk_: _tsilkasanuk_, the Eagle House. **A village** is named for its beach with _-is_: _tsilkasis_ is _tsilkas_, an eagle, and _-is_, the shore of it, Eagle Beach, where the first Tsilkas came ashore. Every village of the coast is named this way, for the crest of the house that first came ashore there, so _gwemlasis_ is Thunderbird Beach and _lamekis_ Bear Beach, whatever houses live there now. **A country** is named for what it is, with the word that describes it first: _tuyala hapas_, the Long Inlets, and _tsawis yumis_, the seaward beaches, the Outer Beaches.
+**A house** is its crest with _-anuk_: _tsilkasanuk_, the Eagle House. **A village** is named for its beach with _-is_: _tsilkasis_ is _tsilkas_, an eagle, and _-is_, the shore of it, Eagle Beach, where the first Tsilkas gave the catch of the river mouth. Every village of the coast is named this way, for the crest of the house that founded it, so _gwemlasis_ is Adze Beach and _lamekis_ Bear Beach, whatever houses live there now. **A country** is named for what it is, with the word that describes it first: _tuyala hapas_, the Long Inlets, and _tsawis yumis_, the seaward beaches, the Outer Beaches.
 
-**The people** are _kelwanuk_, the people of the cedar, and the name these pages give them is the Cedar People. The south calls them _Ish'bal Ki'ahk_, after the eagles carved on the poles at Eagle Beach, where its traders first met them.
+**The people** are _kelwanuk_, the people of the cedar, and the name these pages give them is the Cedar People. The south calls them _Ish'bal Ki'ahk_, after the eagles painted across the house fronts at Eagle Beach, where its traders first met them.
 
 ## Scope {#scope}
 

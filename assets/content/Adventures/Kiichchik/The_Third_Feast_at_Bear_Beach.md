@@ -34,11 +34,11 @@ Every house that eats at Lamekis this winter eats on the Bear House's wealth, an
 
 ## What Is Really Happening {#what-is-really-happening}
 
-**The order of seats.** No house on the coast commands another. A house rises by giving more than its rivals can answer, and the Keepers of the Count of every house remember each gift, who gave it and what is still owed. The Eagle House has sat first for four generations of chiefs. Its chief, [[being-lukwahakwa|Lukwahakwa]], has broken one copper already to answer the second feast, and his commoners have worked two summers at the weir and the rendering pits for the feast he has still to give.
+**The order of seats.** No house on the coast commands another. A house rises by giving more than its rivals can answer, and the Keepers of the Count of every house remember each gift, who gave it and what is still owed. The Eagle House has sat first for four generations of chiefs. Its chief, [[being-lukwahakwa|Lukwahakwa]], has given the season of one of his weirs to the Bear House already to answer the second feast, and his commoners have worked two summers at the weir and the rendering pits for the feast he has still to give.
 
 **What the Eagle House needs.** Lukwahakwa needs more than his own beach makes. The ivory, furs and carved bone that [[being-kwayukapala|Kwayukapala]] brings home from the Ice-Edge People's beach each midsummer are the rarest gifts the Eagle House can give, and he is counting on every tusk. His nephew and Seat Holder, [[being-tuklaskapala|Tuklaskapala]], wants the Eagle House to say at its own feast that the Bear House's beads are paid by frightened towns. Lukwahakwa has refused, because the first chiefs of the Eagle House grew rich on captives too, and a house that asks where its rival's wealth came from invites the same question.
 
-**The other houses.** The Orca House of [[place-malkisis|Orca Beach]] frees a slave before the guests at each of its feasts, and the Eagle House's people have twice walked out rather than accept the gift. The Thunderbird House of [[place-gwemlasis|Thunderbird Beach]] sells war canoes to any house that pays, and has sold more to the Bear House in the last five years than to anyone. [[being-dusdoltalwa|Dusdoltalwa]], its chief, means his own house to rise whichever house falls.
+**The other houses.** The Orca House of [[place-malkisis|Orca Beach]] frees a slave before the guests at each of its feasts, and the Eagle House's people have twice walked out rather than accept the gift. The Adze House of [[place-gwemlasis|Adze Beach]] sells war canoes to any house that pays, and has sold more to the Bear House in the last five years than to anyone. [[being-dusdoltalwa|Dusdoltalwa]], its chief, means his own house to rise whichever house falls.
 
 **The buyer from the south.** Three times a year the Shell-Bead canoe master [[being-sitiqnush|Sitiqnush]] comes north from [[place-tikoqhipay|North Door]] and buys captives back from the Bear House at its own price, and Yaldukita treats him as an honored guest. He is at Lamekis for the feast, with a short strand and an old canoe.
 
@@ -53,14 +53,14 @@ Tsamalkalu has not decided whether to stop him at the count. A Keeper who reads 
 
 ## Hooks {#hooks}
 
-- **The witness.** Yaldukita's herald invites the party to the feast as strangers from far away, because a chief wants his gifts remembered on beaches his own canoes do not reach.
+- **The witness.** Yaldukita's herald invites the party to the feast as witnesses from far away, because a chief wants his gifts remembered on beaches his own canoes do not reach. A witness is paid when the gift is answered, by the house that answers it, so the party has a stake in the Eagle House's answer.
 - **The buyer.** Sitiqnush hires the party as paddlers for his voyage north, and asks it to watch the beach at Lamekis while he bargains.
 - **The answer.** Lukwahakwa asks the party to find what the Eagle House can give that the Bear House cannot, before his own feast.
 - **The canoe.** Dusdoltalwa offers the party a share of a canoe's price to carry a message to Lamekis and bring back what is said about it.
 
 ## The Opening {#opening}
 
-The beach at Lamekis under rain, with canoes drawn up three deep below the great houses and smoke rising from every roof. The Bear House's poles stand freshly painted. On the shingle a crew of paddlers in black-and-red hulls unloads boxes, and among them walk people with no names in the house, carrying the heaviest.
+The beach at Lamekis under rain, with canoes drawn up three deep below the great houses and smoke rising from every roof. The Bear House's painted front stands fresh from the brush. On the shingle a crew of paddlers in adze-marked hulls unloads boxes, and among them walk people with no names in the house, carrying the heaviest.
 
 > "The Eagle House has not landed," a paddler says. "Count the canoes again tomorrow."
 
@@ -107,15 +107,15 @@ The beach at Lamekis under rain, with canoes drawn up three deep below the great
 
 **Purpose.** The canoes, and the man who knows every hull on the coast.
 
-**Situation.** Gwemlasis on the outer islands, where the war canoes are built. Hulls in every stage stand under sheds, and a new one, painted black and red, waits on the beach for the Bear House's paddlers.
+**Situation.** Gwemlasis on the outer islands, where the war canoes are built. Hulls in every stage stand under sheds, and a new one, the adze fresh-cut in its bow, waits on the beach for the Bear House's paddlers.
 
 **NPCs.** Dusdoltalwa, genial and slow to pay. [[being-kelwatsuma|Kelwatsuma]], the master builder, who has no seat at any feast and speaks to cedar more readily than to people.
 
-**Player choices.** Ask Kelwatsuma whose canoes have taken captives, buy a canoe from Dusdoltalwa, or carry word between the Thunderbird House and either rival.
+**Player choices.** Ask Kelwatsuma whose canoes have taken captives, buy a canoe from Dusdoltalwa, or carry word between the Adze House and either rival.
 
 **Clues and rewards.** Kelwatsuma knows every war canoe on the coast by the set of its bow. He can name which house owns each hull on the beach. Dusdoltalwa tells the party whatever weakens the house the party seems to favor.
 
-**Consequences.** A party that tells Dusdoltalwa what it saw at Lamekis has given the Thunderbird House something to sell.
+**Consequences.** A party that tells Dusdoltalwa what it saw at Lamekis has given the Adze House something to sell.
 
 **If bypassed.** The new hull goes to Lamekis before the feast, and the party sees it on the beach there.
 

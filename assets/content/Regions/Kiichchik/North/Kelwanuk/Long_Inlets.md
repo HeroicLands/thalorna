@@ -14,7 +14,7 @@ data:
   packFolder: kelwanuk
   government: kelwanuk
 
-# terran_analog: the mainland inlets and fjords of the British Columbia coast north of Vancouver Island and the Alaska panhandle, the country of the Tsimshian, Nisga'a, Haisla, Nuxalk and Tlingit; the eulachon rivers are the Nass and the Kitimat, and the Grease Trail is the Nuxalk grease trail inland from Bella Coola
+# terran_analog: motifs: long mainland fjords running into the mountains; oil-fish rivers at their heads; a grease road over the passes to the dry interior
 ---
 
 ## Overview {#overview}

@@ -16,16 +16,16 @@ data:
   packFolder: kelwanuk
   notes: "Orca Beach: the whaling village of the Orca House on the outer coast, where twenty slaves were killed at a feast, where the count that ended the killing is still kept, and where slaves are now freed as gifts."
 
-# terran_analog: a Makah whaling village of the outer Washington coast, such as Ozette, with Kwakwaka'wakw houses and feasts
+# terran_analog: motifs: an outer-coast whaling village of plank houses; open-canoe whaling with shell harpoons and sealskin floats; a house that keeps the coast's record of debts
 ---
 
 ## Overview {#overview}
 
-At the north end of the beach at Malkisis there is a stretch of sand, between two black rocks, where nobody draws up a canoe and children are told not to play. That is where the twenty died. Malkisis, Orca Beach, is the village of the Orca House, on a whaling beach of the [[place-yumisrgn|Outer Beaches]] where an orca walked out of the sea in the first days and took off its fin to become the first chief. About 2,400 [[affiliation-kelwanuk|Kelwanuk]] live here, in eleven plank houses facing the surf, and it is the second village of the coast after [[place-tsilkasis|Tsilkasis]].
+At the north end of the beach at Malkisis there is a stretch of sand, between two black rocks, where nobody draws up a canoe and children are told not to play. That is where the twenty died. Malkisis, Orca Beach, is the village of the Orca House, on a whaling beach of the [[place-yumisrgn|Outer Beaches]] where the first chief of the Orca House gave the first whale taken on the outer coast to every family that helped haul it ashore. About 2,400 [[affiliation-kelwanuk|Kelwanuk]] live here, in eleven plank houses facing the surf, and it is the second village of the coast after [[place-tsilkasis|Tsilkasis]].
 
 ## The Whalers
 
-Malkisis hunts whales. In spring, when the whales pass north close inshore, eight-man canoes go out from the beach with a harpooner in the bow, and a whale struck with a harpoon of mussel shell is held with sealskin floats until it tires, then killed with lances and towed home, sometimes over two days. The harpooner is always a noble of the Orca House, and he has spent the winter bathing in the sea at night, scrubbing with hemlock, and praying to the whale to give itself. The whole village cuts up the whale on the beach, and every house takes its share in the order of seats.
+Malkisis hunts whales. In spring, when the whales pass north close inshore, eight-man canoes go out from the beach with a harpooner in the bow, and a whale struck with a harpoon of mussel shell is held with sealskin floats until it tires, then killed with lances and towed home, sometimes over two days. The harpooner is always a noble of the Orca House. Before the whale is cut, Kalunukwas stands over it on the beach and counts it aloud as a gift from the sea, and then the whole village cuts it up, and every house takes its share in the order of seats.
 
 ## The Count
 
@@ -45,11 +45,11 @@ Kwemulkita frees slaves because Kalunukwas told him to, privately, five winters 
 
 ## The Village
 
-The houses face the surf behind a bank of driftwood logs that breaks the winter waves. Behind them, in the edge of the forest, stand the grave houses of the Orca House's dead and a mortuary pole carved with an orca, on which the first Kwemulkita lies in his box. On the headland to the south is the refuge, walled with logs. The winter dance house stands apart from the others at the forest edge, and in the dark months the Keeper of the Masks of Malkisis, [[being-gunistalwa|Gunistalwa]], a commoner, rules it; the [[lore-nakpulalas|Meeting]], the faith of the coast, tells of the boy he brought back last winter.
+The houses face the surf behind a bank of driftwood logs that breaks the winter waves. Above the beach the black rock of the point is cut with clefts, and in them lie the boxes of the Orca House's dead, the first Kwemulkita's highest of all, above the stretch of shore where the whales come in. On the headland to the south is the refuge, walled with logs. In the dark months the Keepers of the Count of the eleven houses sit in the Orca House for the debt nights, and the Keeper they chose to call it is [[being-gunistalwa|Gunistalwa]], a commoner of one of the lesser houses; the [[lore-nakpulalas|Meeting]], the faith of the coast, tells of the debt to a slave boy that he called aloud last winter.
 
 ## History {#history}
 
-Malkisis says its first chief was an orca who walked out of the sea and took off its fin. The chief who held the name Kwemulkita at the Killing Feast killed twenty on the beach, at the stretch of sand between the two black rocks, and the first Kalunukwas refused to count them as a gift: a dead man is given to nobody. Her ruling is the law of every feast on the coast, and the Orca House has kept the count since. The fifth Kwemulkita holds the name of the chief who killed the twenty.
+Malkisis says its first chief gave the first whale taken on the outer coast to every family that helped haul it ashore, and that the Orca House's count begins with that whale. The chief who held the name Kwemulkita at the Killing Feast killed twenty on the beach, at the stretch of sand between the two black rocks, and the first Kalunukwas refused to count them as a gift: a dead man is given to nobody. Her ruling is the law of every feast on the coast, and the Orca House has kept the count since. The fifth Kwemulkita holds the name of the chief who killed the twenty.
 
 Between two black rocks at the north end of the beach, nobody draws up a canoe and children are told not to play. That is where the twenty died at the [Killing Feast]{.name data-type="lore/history"}, in the time of the chief whose name the fifth Kwemulkita holds. The first Kalunukwas, Keeper of the Count of the Orca House, refused to count the twenty, and her ruling that a dead man is given to nobody is the law of every feast on the coast. The seventh Kalunukwas holds forty years of the coast's gifts and debts. The fifth Kwemulkita has freed a slave before the guests at each of his last three feasts.
 
@@ -65,7 +65,7 @@ Between two black rocks at the north end of the beach, nobody draws up a canoe a
 : Eagle Beach, the Orca House's rival
 
 [[lore-nakpulalas|Meeting]]
-: the faith, and the Wild One of Malkisis
+: the faith, and the debt owed to a slave of Malkisis
 
 [[scenario-thirdfeastbb|The Third Feast at Bear Beach]]{.show}
 : a scenario set here

@@ -3,7 +3,7 @@ shortcode: yatsalargn
 name: {full: Outer Islands, kelw: [yatsala]}
 type: place
 subType: region
-description: "The great islands off the middle of the Cedar People's coast, across a strait a day wide: the oldest cedars, the canoe builders of the Thunderbird House, and the house that sat first before the Eagle House."
+description: "The great islands off the middle of the Cedar People's coast, across a strait a day wide: the oldest cedars, the canoe builders of the Adze House, and the house that sat first before the Eagle House."
 tags: [region]
 data:
   culture: kelwanukclt
@@ -14,7 +14,7 @@ data:
   packFolder: kelwanuk
   government: kelwanuk
 
-# terran_analog: Haida Gwaii, with the Haida canoe builders who sold their great dugouts up and down the coast, and the west coast of Vancouver Island
+# terran_analog: motifs: great forested islands across a stormy strait; island canoe builders who sell seagoing dugouts up and down the coast
 ---
 
 ## Overview {#overview}
@@ -31,7 +31,7 @@ The islands themselves are mountains with forest to the summits. On the strait s
 
 The islands hold some twenty villages, on the sheltered beaches facing the strait.
 
-- [[place-gwemlasis|Gwemlasis]], Thunderbird Beach, about 1,800 people: the Thunderbird House, the canoe builders, which sat first on the coast before the Eagle House.
+- [[place-gwemlasis|Gwemlasis]], Adze Beach, about 1,800 people: the Adze House, the canoe builders, which sat first on the coast before the Eagle House.
 
 ## What Moves Through It
 
@@ -41,7 +41,7 @@ Everything else comes in: grease from the inlets, because the islands have no eu
 
 ## Current Situation {#present}
 
-The Thunderbird House sold war canoes to the Eagle House for the raids that made the Eagle House rich, and now it sells them to the Bear House of [[place-lamekis|Lamekis]]. The island chiefs argue among themselves whether to keep selling to every house that pays, or to sell only to the house they want to see sit first.
+The Adze House sold war canoes to the Eagle House for the raids that made the Eagle House rich, and now it sells them to the Bear House of [[place-lamekis|Lamekis]]. The island chiefs argue among themselves whether to keep selling to every house that pays, or to sell only to the house they want to see sit first.
 
 ## See Also {#see-also}
 
@@ -49,7 +49,7 @@ The Thunderbird House sold war canoes to the Eagle House for the raids that made
 : the whole coast of the Cedar People
 
 [[place-gwemlasis|Gwemlasis]]
-: Thunderbird Beach, the canoe builders' village
+: Adze Beach, the canoe builders' village
 
 [[place-hapasrgn|Long Inlets]]
 : the northern fjords across the strait

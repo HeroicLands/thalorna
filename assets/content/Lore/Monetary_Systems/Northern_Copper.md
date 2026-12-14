@@ -3,7 +3,7 @@ shortcode: nrthcopprcrncy
 name: {full: Northern Copper, oset: [tsikenha], kelw: [lukwa]}
 type: lore
 subType: economy
-description: "How the north of Kì'ìch'chik reckons its wealth in cold-hammered lake copper: weighed at Ha'nal Shi'lan, given and broken at feasts, paid for a death, worn for office and buried with the dead."
+description: "How the north of Kì'ìch'chik reckons its wealth in cold-hammered lake copper: weighed at Ha'nal Shi'lan, given at feasts, paid for a death, worn for office and buried with the dead."
 tags: [reference, currency, kiichchik, economy]
 ---
 
@@ -11,7 +11,7 @@ At [[place-hanalxilan2|Ha'nal Shi'lan]] the Weigher sets a copper blade in one p
 
 Copper is the north's wealth, but it is not the north's money. The only true money north of the desert is the [[lore-shellbeadcrncy|shell-bead strand]] of the western coast. Nobody counts copper into a hand, and nothing in the north is priced in it the way the Bead Coast prices in strands. Copper is what a chief gives away, what a killer's kin pay, what a speaker wears while he speaks and what a family lays in the grave. Where it is weighed and traded, it comes nearest to money.
 
-**Scope.** Copper is wealth among every people of the north: the [[affiliation-osetakona|Maple People]], who dig it; the [[affiliation-tokchiaska|One Fire]], who buy it; the [[affiliation-kelwanuk|Cedar People]], who beat it into coppers and break them; and the [[lore-kawiskakclt|Spruce People]] and the barren-ground bands beyond them, who carry the far north's copper south. South of the desert copper is one metal among several, cast as well as hammered, and the money there is [[lore-cacaojadecrncy|cacao and jade]].
+**Scope.** Copper is wealth among every people of the north: the [[affiliation-osetakona|Maple People]], who dig it; the [[affiliation-tokchiaska|One Fire]], who buy it; the [[affiliation-kelwanuk|Cedar People]], who beat it into plates and give them at their feasts; and the [[lore-kawiskakclt|Spruce People]] and the barren-ground bands beyond them, who carry the far north's copper south. South of the desert copper is one metal among several, cast as well as hammered, and the money there is [[lore-cacaojadecrncy|cacao and jade]].
 
 ## Where It Comes From
 
@@ -34,7 +34,7 @@ The Ardin figures are the reckoning the gear catalog uses. Raw lake copper runs 
 | [[weapongear-cuhdclub\|Copper-headed club]]            | The One Fire                     | War                                                    | 30               |
 | [[miscgear-cuplate\|Embossed plate]]                   | The One Fire's Suns and nobles   | Rank, gifts, wagers, burial                            | 140              |
 | Throat plate, the copper of office (_tsikenha katiro_) | The Maple People's speakers      | Office; it goes back to the clan mother with the title | never sold       |
-| [[miscgear-bcopper\|A copper]] (_lukwa_)               | The Cedar coast                  | A house's greatest wealth, given and broken at feasts  | 600, rising      |
+| [[miscgear-bcopper\|Beaten plate]] (_lukwa_)           | The Cedar coast                  | Gifts and payments, given by weight at feasts          | 240              |
 | [[miscgear-cubell\|Cast bell]]                         | Southern make, across the desert | A Sun's or a dancer's treasure                         | 60               |
 
 A cast bell is proof of a southern smith, because no one in the north casts. The Turquoise People's cloud dancers wear them at the knee, and a few reach the One Fire's Suns, who prize them above anything made at home.
@@ -45,7 +45,7 @@ Copper settles what the north will not settle with a club.
 
 - **Among the Maple People**, a wrong between nations or between clans is sweetened (_siwate_): the side at fault sends furs, beads, copper and maple sugar until the clan mothers of the other side accept it. A killing within the Grove is paid with ten belts' worth of furs, beads and copper for a man and fifteen for a woman.
 - **Among the One Fire**, the Mound Chief sets the payment owed to an injured clan in maize, copper or labor. A chief rewards a deed with a copper ornament or an engraved gorget, a household troubled by its dead pays a Keeper in maize or copper to speak at the temple fire, and wagers on the rolling-stone game run up to a copper plate.
-- **On the Cedar coast**, a killing is answered with a payment from the killer's house to the dead person's, in blankets and coppers. A chief who takes a name or raises a pole gives away or destroys a fortune in blankets, canoes, grease and copper while his Keeper of the Count says the count aloud, and a chief who breaks a copper, cutting off a piece and giving it to a rival, obliges the rival to break one of equal worth. The Bear House of Lamekis sells its captives for blankets, grease and copper.
+- **On the Cedar coast**, a killing is answered with a payment from the killer's house to the dead person's, in blankets and copper plates. A chief who takes a name or raises a count beam gives away a fortune in blankets, canoes, grease and copper while his Keeper of the Count says the count aloud, and every plate is given by weight. The greatest gift on that coast is not copper but a fishing place given for a season. The Bear House of Lamekis sells its captives for blankets, grease and copper.
 
 Copper also goes into the ground. At the Maple People's Feast of Bones each clan lays its dead in the great pit with copper, beads and furs, so that no longhouse holds much copper for long. The One Fire's Suns are buried with their embossed plates. Robbing a grave of its copper is robbing the dead, and it brings the town's warriors down on whoever did it.
 
@@ -63,11 +63,11 @@ The south fights in steel, and a cold-hammered copper blade does not stand again
 
 ### Judging Copper
 
-Lake copper is pure, soft and bright, and a smith knows good metal by how it moves under the hammer. A blade that has been folded badly splits along the fold, and a sheet beaten too thin tears at the edge. The value of worked copper is in the work: a plate a smith spent a month on is worth many times its weight in lumps, and a named copper of the Cedar coast is worth whatever its last giving made it.
+Lake copper is pure, soft and bright, and a smith knows good metal by how it moves under the hammer. A blade that has been folded badly splits along the fold, and a sheet beaten too thin tears at the edge. The value of worked copper is in the work: a plate a smith spent a month on is worth many times its weight in lumps, and a beaten plate of the Cedar coast is worth its weight and its month of work.
 
 ### Carrying Copper
 
-Copper is heavy, and the north moves it by canoe. A pound of lake copper is a fair-sized lump, a Cedar copper weighs about six pounds, and a canoe-load from Hammerstone is the wealth of a village. Over the portages it goes on the backs of the paddlers, a few pounds each.
+Copper is heavy, and the north moves it by canoe. A pound of lake copper is a fair-sized lump, a Cedar plate weighs about six pounds, and a canoe-load from Hammerstone is the wealth of a village. Over the portages it goes on the backs of the paddlers, a few pounds each.
 
 ## Where Used
 
@@ -84,7 +84,7 @@ Copper is heavy, and the north moves it by canoe. A pound of lake copper is a fa
 : the Maple People, their sweetening and their Feast of Bones
 
 [[lore-kelwanukclt|Kelwanuk]]
-: the Cedar People, their feasts and their coppers
+: the Cedar People, their feasts and their plates
 
 [[lore-tokchiliclt|Tokchili]]
 : the One Fire, their plates and their payments
