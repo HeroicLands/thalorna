@@ -71,10 +71,7 @@ Every stage also carries the three demands every cult of Helionis makes: the sta
 
 **What a stage reveals.** No stage hands its initiate an answer, a prophecy, a vision or a working, and no exercise produces a dream or an answer about Zunelas. What a stage gives is the society's next exercise and the company of the people who have met it. What a campaign makes of that company follows the readings in the Mysteries of Helionis.
 
-**What disclosure costs.** What follows when an initiate tells an outsider, or an initiate of a lower stage, what his stage revealed, the GM decides. Worked readings:
-
-- **He loses the stage, and his sponsor answers for him.** The initiates of the stage take it from him, and whoever brought him in answers to them for the choice. This makes every candidate somebody's risk. It rules out a disclosure that costs nobody but the person who made it.
-- **He is turned away.** The society names him Veil-Denied and says so to the people who need to know. This makes disclosure public in its consequence though not in its content. It rules out a quiet return to a lower stage.
+**What disclosure costs.** An initiate who tells an outsider, or an initiate of a lower stage, what his stage revealed loses that stage, and whoever brought him in answers to the initiates of the stage for the choice. This makes every candidate somebody's risk, and it rules out a disclosure that costs nobody but the person who made it.
 
 **Does it drive play?** Pick before play if a character joins the society or an adventure enters it, as the Mysteries of Helionis directs; otherwise leave it open.
 :::
