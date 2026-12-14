@@ -405,7 +405,7 @@ Hvirnorv can raise armies of the dead, bind spirits, drain life force, and proje
 
 [The Temple of Eidgar]{.name data-type="place/structure"}—The entire faith of Eidgar has sworn to destroy Hvirnorv for the desecration of their temple. Their finest warriors and most powerful blessings are dedicated to this purpose.
 
-**The [[lore-flksenali|Senali]] of [[place-haulonna|Haulonna]]**—The Senali whose sanctuary was later devastated by [[being-hlskmylsvrtrnr|Hlusmil]] under Hvirnorv's indirect influence seek to eliminate all of Nahild's champions.
+**The [[lore-flksenali|Senali]] of [[place-haulonna|Haulonna]]**—The Senali whose grove was later devastated by [[being-hlskmylsvrtrnr|Hlusmil]] under Hvirnorv's indirect influence seek to eliminate all of Nahild's champions.
 
 The riding judges of [[place-logthul|Logthul]]—They hold the standing the songs give [[being-vrldrvonhnd|Vraldorv One-Hand]], who swore an oath to bring the necromancer to justice, and they count Hvirnorv the first quarry of that oath.
 

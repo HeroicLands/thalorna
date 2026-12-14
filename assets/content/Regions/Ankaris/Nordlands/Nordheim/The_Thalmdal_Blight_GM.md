@@ -12,7 +12,7 @@ data: {packFolder: nordheim}
 
 ## The Valley and Its Edge {#valley}
 
-[[place-haulonna|Thalmdal]] is the Nordmen's name for Haulonna, a [[lore-flksenali|Senali]] grove in the forested mountains of [[place-nordheim|Nordheim]]'s interior, between the high plateau and the glacial valleys. The songs of the [[doc-heroessgrd|Heroes of Asguard]] say that the Nightwight [[being-hlskmylsvrtrnr|Hlusmil Svartrunar]] broke it in [The Age of Halls]{.name data-type="lore/calendar"} by cutting runes into its earth, and that he holds the dead valley still. The Senali have not said how the grove was opened.
+[[place-haulonna|Thalmdal]] is the Nordmen's name for Haulonna, a [[lore-flksenali|Senali]] grove in the forested mountains of [[place-nordheim|Nordheim]]'s interior, between the high plateau and the glacial valleys. The songs of the [[doc-heroessgrd|Heroes of Asguard]] say that the Nightwight [[being-hlskmylsvrtrnr|Hlusmil Svartrunar]] broke it in [The Age of Halls]{.name data-type="lore/calendar"} by cutting runes into its earth, and that he holds the dead valley still. He is the one dead thing known to have crossed a grove's edge, and Haulonna is the single known breach of the rule that the dead cannot enter. The songs credit the goddess's direct intercession; the Senali's lament says that what he served put a hand under him, and that they do not know how.
 
 The valley is a ruin of dead trees that will not fall, over dark water. Its edge is the blight, and the edge is what the highland clans meet: a line in the forest that moves outward a little in every bad year and has never been seen to move back.
 
