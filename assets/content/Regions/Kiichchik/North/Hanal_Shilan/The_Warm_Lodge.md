@@ -33,7 +33,7 @@ Inside it is warm. Not hot: warm, through a winter that freezes the rivers from 
 
 The [[affiliation-hanalxilanmktcncl|Ha'nal Shi'lan Market Council]] holds its winter sittings in the Warm Lodge, when the river is frozen, the canoes are drawn up and the town's quarrels have had a season to grow. The council house of bark and poles is built against the dome's south face, so that a councilor walks from the one into the other through the oval. The Family Heads and the Quarter Elders sit on mats along the curve of the wall, and the council fire is laid in the oval itself, for the smoke rather than the heat. A few old people of the town, by long custom, sleep inside through the worst of the cold.
 
-The Maple People hold that a spirit keeps the lodge and warms it for guests who honor it. Their traders who winter in the town leave tobacco at the oval when they first go in each season, and speak quietly inside. The council pays the same courtesy, since many of its families are of Maple blood, and it suits a market town to agree with its best customers.
+The Maple People hold that a spirit keeps the lodge and warms it for guests who honor it. Their traders who winter in the town leave a cake of maple sugar at the oval when they first go in each season, and speak quietly inside. The council pays the same courtesy, since many of its families are of Maple blood, and it suits a market town to agree with its best customers.
 
 ## What Is There Now {#present}
 
@@ -63,7 +63,7 @@ The dome stands gray on the bank, warm inside through the winter and faintly lit
 
 The Warm Lodge is working badly. It is gray and gives under the hand all over, so it is not dead, but it is less warm each winter, and the oval is narrowing. The old women's stick is right: a hand's breadth in three winters. The lodge shows no change a party can find anywhere on it.
 
-Nothing anyone does affects it. The Maple traders doubled their tobacco last winter, and the oval narrowed as much as in the winter before. A cedar log wedged in the oval holds nothing open: the gray closes round it as it narrows and the log stays where it was put, gripped, until it is pulled out. Whether the oval will close altogether, and when, cannot be established. Neither can whether anyone inside when it closes would be shut in.
+Nothing anyone does affects it. The Maple traders doubled their sugar last winter, and the oval narrowed as much as in the winter before. A cedar log wedged in the oval holds nothing open: the gray closes round it as it narrows and the log stays where it was put, gripped, until it is pulled out. Whether the oval will close altogether, and when, cannot be established. Neither can whether anyone inside when it closes would be shut in.
 
 > [!TIP]
 > The lodge is a clock the town has not yet noticed. Its stakes are the town's: without the winter sittings in the warm, the council meets in a bark house in the coldest months, and the traders who winter at Ha'nal Shi'lan for its warmth may winter elsewhere.

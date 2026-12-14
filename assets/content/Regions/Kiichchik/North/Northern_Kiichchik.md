@@ -34,7 +34,7 @@ The north is a land of copper and maize, longhouse and mound, buffalo jump and g
 Each nation is a confederacy of many towns or bands that share a family of languages and a set of rites. None of them is a single state, and each has its own factions. Each is listed under the name these pages give it. The [[skill-kiichek|Kì'ì'chek]] name beside it is the one the south's merchants gave, from the animals on its war-standards and camp-markings.
 
 [[affiliation-osetakona|Maple People]]
-: Osetakona in their own tongue, the people of the maple, and Shik'ul Ch'akal in the south's, the Otter People. Eight nations of palisaded longhouse villages in the northeastern lakes and forests, joined in a league they call the Grove and governed by consensus councils whose speakers the clan mothers name and depose. The Maple People are the compact's diplomats and its memory, and they distrust kings on principle.
+: Osetakona in their own tongue, the people of the maple, and Shik'ul Ch'akal in the south's, the Otter People. Eight nations of palisaded longhouse villages in the northeastern lakes and forests, joined in a league they call the Grove and governed by consensus councils whose speakers the longhouses choose each thaw at their sugar camps. The Maple People are the compact's diplomats and its memory, and they distrust kings on principle.
 
 [[affiliation-tokchiaska|One Fire]]
 : Tokchi Aska in its own tongue, Ts'uma No'tun in the south's, the Serpent People. Mound cities in the valley of the great river, ruled by paramount chiefs who claim descent from the Sun, with seafaring provinces on the southern shell coasts and the old eastern ranges at its back. It is the richest and most populous nation, the most centralized, and the one the others trust least.

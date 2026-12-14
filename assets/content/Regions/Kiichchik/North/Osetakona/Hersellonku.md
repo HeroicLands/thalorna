@@ -33,7 +33,7 @@ The Senali ask nothing of the Pine People either. No gift has passed in either d
 
 ## The Present {#present}
 
-The far ridges draw people now. The bands driven south from the far woods follow moose and caribou along the rivers, and the Pine People's hills are too crowded to hold them, so they push on toward the ridges the Pine People leave alone. Two of them have come back from the pines after nine days and say they were gone for one. The Pine People's clan mothers count that as warning enough, and the band's spirit-doctor counts it as a place he would like to ask about.
+The far ridges draw people now. The bands driven south from the far woods follow moose and caribou along the rivers, and the Pine People's hills are too crowded to hold them, so they push on toward the ridges the Pine People leave alone. Two of them have come back from the pines after nine days and say they were gone for one. The Pine People's kettle holders count that as warning enough, and the band's water-reader counts it as a place whose waters he would like to sit beside.
 
 Nothing the bands report fits together, and nothing proves the ridges are inhabited. The Pine People say only that the hidden people have not come down to the villages, and that the bands are no reason for them to.
 
@@ -45,7 +45,7 @@ The ommenda has met more often since the bands came. It has not agreed to turn t
 
 ## Hooks {#hooks}
 
-- **Days lost in the pines.** Hunters of a band driven south from the far woods have been following moose onto the far ridges, and two of them came back after nine days believing they had been gone for one. The band's spirit-doctor wants a party to bring back the third, who has not come back, and the Pine People's clan mothers want the band told to hunt elsewhere before the young men use this as their reason to drive it off.
+- **Days lost in the pines.** Hunters of a band driven south from the far woods have been following moose onto the far ridges, and two of them came back after nine days believing they had been gone for one. The band's water-reader wants a party to bring back the third, who has not come back, and the Pine People's kettle holders want the band told to hunt elsewhere before the young men use this as their reason to drive it off.
 - **The tallest tree.** A canoe maker of the Falls Country has been promised a hull for the great council's next voyage and means to cut it from a pine he saw on a far ridge. He hires a party to clear the way and carry the trunk out, and the Pine People who would usually guide him say no.
 
 ## See Also {#see-also}

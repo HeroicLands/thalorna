@@ -33,7 +33,7 @@ In the north-east, where the grass breaks into groves and sloughs before the for
 
 ## The Raid Trails
 
-Raiding is the Long Grass's other harvest. Trails worn by war parties run east out of the grass to the One Fire's western towns, two weeks' walk on foot, and north-east to the villages of the [Birch People]{.name data-type="affiliation"}, the western nation of the Maple People, who raid back and adopt the captives they take. A young man of the Long Grass makes his first coup on one of these trails, and a war leader (_yashenka_) who brings a party home rich gives it all away within a moon and raises another. The towns the bands raid do not strike back at the bands, which have already moved on. They strike back down the river at [[place-henushewan|Henu Shewan]], the Forks, and the other villages that cannot move.
+Raiding is the Long Grass's other harvest. Trails worn by war parties run east out of the grass to the One Fire's western towns, two weeks' walk on foot, and north-east to the villages of the [Birch People]{.name data-type="affiliation"}, the western nation of the Maple People, who raid back for goods and take no captives. A young man of the Long Grass makes his first coup on one of these trails, and a war leader (_yashenka_) who brings a party home rich gives it all away within a moon and raises another. The towns the bands raid do not strike back at the bands, which have already moved on. They strike back down the river at [[place-henushewan|Henu Shewan]], the Forks, and the other villages that cannot move.
 
 The greatest raiding band of the Long Grass is the Coyote band (Kanweya), whose warriors paint coyotes on their shields. Southern traders who met them first named the whole nation after them, and the Grass People still find that funny. The Coyote band's war leader [[being-kanwewiwe|Kanwewiwe]], Coyote Fights, is Kanwesawi's sister's son, and he has counted more coups on the One Fire than any man alive.
 
@@ -43,11 +43,11 @@ West, the Long Grass ends at the Village River and its villages. East and south-
 
 ## What Moves Through It
 
-Robes, hides and dried meat go east, to the One Fire's towns for shell beads, engraved shell, copper and fine pottery, and to the Maple People for corn, copper and maple sugar, in trade in summer and as plunder in autumn. Captives go both ways. Red stone comes off the island only as the pieces that its stone kin wear home.
+Robes, hides and dried meat go east, to the One Fire's towns for shell beads, engraved shell, copper and fine pottery, and to the Maple People for corn, copper and maple sugar, in trade in summer and as plunder in autumn. Captives go one way, into the grass. Red stone comes off the island only as the pieces that its stone kin wear home.
 
 ## Current Situation {#present}
 
-The Red Stone Compact meets each summer at the Red Quarry in the northeast, and the bands raid and trade with the One Fire's western towns in the same season. Raiding is the grass's other harvest: war trails run east to the One Fire and northeast to the Birch People, who raid back and adopt the captives they take. The Coyote band is the greatest of the raiding bands, and its war leader [[being-kanwewiwe|Kanwewiwe]] has counted more coups on the One Fire than any man alive. Robes, hides and dried meat go east for shell, copper, corn and maple sugar, and red stone comes off the island only as the pieces its stone kin wear home.
+The Red Stone Compact meets each summer at the Red Quarry in the northeast, and the bands raid and trade with the One Fire's western towns in the same season. Raiding is the grass's other harvest: war trails run east to the One Fire and northeast to the Birch People, who raid back for goods and take no captives. The Coyote band is the greatest of the raiding bands, and its war leader [[being-kanwewiwe|Kanwewiwe]] has counted more coups on the One Fire than any man alive. Robes, hides and dried meat go east for shell, copper, corn and maple sugar, and red stone comes off the island only as the pieces its stone kin wear home.
 
 ## See Also {#see-also}
 

@@ -14,7 +14,7 @@ data:
   packFolder: osetakona
   government: osetakona
 
-# terran_analog: the Niagara frontier, the Finger Lakes and the upper St. Lawrence, Haudenosaunee country in western and central New York; the Lake of Islands is the Thousand Islands and the Beaver marshes the Montezuma wetlands
+# terran_analog: motifs: a great falls between the largest lakes and the rapids below it; long narrow lakes in rows with good soil and maple between them; inland marshes; a lake of hundreds of rocky pine islands left empty
 ---
 
 ## Overview {#overview}
@@ -48,7 +48,7 @@ Every road in the Grove runs through the Falls Country. Copper from the [[place-
 
 ## Current Situation {#present}
 
-The Falls People host the council and feed it, and they say so. The other nations accept the hosting and resent the hearing: a council that always sits in the Falls Country always sits among the Falls People's clan mothers, who sit where they can hear. The Kettle is about to move, and the Dawn People want the next one nearer the sea. The Rapids People have offered First Sugar, between the two, and the clan mothers of the Falls People have not answered.
+The Falls People host the council and feed it, and they say so. The other nations accept the hosting and resent the hearing: a council that always sits in the Falls Country always sits among the Falls People's kettle holders, who sit where they can hear and whose camps feed it. The Kettle is about to move, and the Dawn People want the next one nearer the sea. The Rapids People have offered First Sugar, between the two, and the kettle holders of the Falls People have not answered.
 
 ## See Also {#see-also}
 

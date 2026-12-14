@@ -1099,7 +1099,7 @@ data:
     - form: "ohniakaro"
       class: n
       field: "Longhouse and village"
-      gloss: "a memory belt: a belt of shell beads whose rows record an agreement"
+      gloss: "a memory mold: a wooden sugar mold carved inside with the marks of one agreement"
       source: {kind: coined}
     - form: "kahserionta"
       class: n
@@ -1299,7 +1299,7 @@ data:
     - form: "ohwatsiera"
       class: n
       field: "Clan and council"
-      gloss: "a lineage; the line of mothers that holds a longhouse and its titles"
+      gloss: "a lineage; the line of mothers that holds a longhouse and its place at a sugar camp"
       concept: lineage
       source: {kind: coined}
     - form: "atiakwa"
@@ -1511,31 +1511,19 @@ data:
     - form: "ohsiren"
       class: n
       field: "Clan and council"
-      gloss: "a name; a name belongs to a clan, and is given, laid down and raised again"
+      gloss: "a name; made new for each child and never given to anyone else"
       concept: name-noun
       source: {kind: coined}
     - form: "sirente"
       class: v
       field: "Clan and council"
-      gloss: "to name; to give a name from the clan's names"
+      gloss: "to name; to make a name and give it"
       concept: name-verb
-      source: {kind: coined}
-    - form: "ohsiren tsiatak"
-      class: n
-      field: "Clan and council"
-      gloss: "a name lying down: the name of one who has died, not yet given again"
-      built: ["ohsiren", "tsiatak"]
-      source: {kind: coined}
-    - form: "ohsiren tsieren"
-      class: n
-      field: "Clan and council"
-      gloss: "the raising of a name: giving a dead person's name to a child or an adoptee"
-      built: ["ohsiren", "tsieren"]
       source: {kind: coined}
     - form: "ohsiren kahsta"
       class: n
       field: "Clan and council"
-      gloss: "a title; a name of office, held by a lineage"
+      gloss: "a title; the name of an office, such as the Keeper of the Kettle"
       concept: title
       built: ["ohsiren", "kahsta"]
       source: {kind: coined}
@@ -1629,7 +1617,7 @@ data:
     - form: "otsenta riakse"
       class: n
       field: "Clan and council"
-      gloss: "a mourning war: a raid to take captives who will fill the places of the dead"
+      gloss: "a sweetening raid: a raid on killers who will not sweeten a death, to carry off the sweetening they refused, with no captives and no killing"
       built: ["otsenta", "riakse"]
       source: {kind: coined}
     - form: "kahsiotatsi"
@@ -1653,7 +1641,7 @@ data:
     - form: "atsiorie"
       class: v
       field: "Clan and council"
-      gloss: "to adopt; to take a captive or a stranger into a clan as kin"
+      gloss: "to adopt; to take a stranger into a clan as kin"
       source: {kind: coined}
     - form: "tionkwasa"
       class: n
@@ -1725,7 +1713,7 @@ data:
     - form: "kontiesa"
       class: n
       field: "Clan and council"
-      gloss: "a clan mother; the woman who heads a clan's line, names its speaker and can take his name back"
+      gloss: "a kettle holder; the woman who holds a sugar camp and its great kettle, and hosts the choosing of its speaker"
       source: {kind: coined}
     - form: "katiro"
       class: n
@@ -1735,7 +1723,7 @@ data:
     - form: "katirohen"
       class: n
       field: "Clan and council"
-      gloss: "a speaker; the man a clan mother names to sit and speak for her clan in council"
+      gloss: "a speaker; the man the longhouses of a sugar camp choose each thaw to sit and speak for them in council"
       built: ["katiro", "-hen"]
       source: {kind: coined}
     - form: "rostahsa"
@@ -1747,7 +1735,7 @@ data:
     - form: "sakwentahen"
       class: n
       field: "Clan and council"
-      gloss: "a rememberer, who keeps the league's agreements in memory and the belts that hold them"
+      gloss: "a rememberer, who keeps the league's agreements in memory and the molds that hold them"
       built: ["sakwenta", "-hen"]
       source: {kind: coined}
     - form: "rotsikwen"
@@ -1769,13 +1757,13 @@ data:
     - form: "otekwahen"
       class: n
       field: "Clan and council"
-      gloss: "a ceremony keeper, named by the clan mothers to keep the rites of the year"
+      gloss: "a feast keeper, chosen by the kettle holders to name the nights of the feasts and tend their fires"
       built: ["otekwa", "-hen"]
       source: {kind: coined}
     - form: "ehniatehen"
       class: n
       field: "Clan and council"
-      gloss: "a healer; one of the society of those who were healed"
+      gloss: "a healer; one who reads hard dreams and tends the sick"
       built: ["ehniate", "-hen"]
       source: {kind: coined}
     - form: "tsiotarie kenniato"
@@ -1793,7 +1781,7 @@ data:
     - form: "tsiotsi okwaria"
       class: n
       field: "Clan and council"
-      gloss: "a sapling; one the great council lets sit and speak without a line's title, for as long as he lives"
+      gloss: "a sapling; one the great council lets sit and speak without being chosen at any camp, for as long as he lives"
       built: ["tsiotsi", "okwaria"]
       source: {kind: coined}
     - form: "tsiotarie"
@@ -1862,19 +1850,13 @@ data:
     - form: "kahiotsiten"
       class: n
       field: "Clan and council"
-      gloss: "the pit of bones: the common grave where a village lays all its dead together when it moves"
+      gloss: "a burial ground; the graves outside a village's palisade, left to the maples when it moves"
       built: ["kahiotsi", "-ten"]
-      source: {kind: coined}
-    - form: "kahiotsi ohnerakwa"
-      class: n
-      field: "Clan and council"
-      gloss: "the Feast of Bones, held when a village moves, when its dead are laid together and set free to go west"
-      built: ["kahiotsi", "ohnerakwa"]
       source: {kind: coined}
     - form: "ohnionsaro"
       class: n
       field: "Clan and council"
-      gloss: "a soul; the part of a person that dreams, and that walks west after the Feast of Bones"
+      gloss: "a soul; the part of a person that dreams, and that walks west when no one living remembers it"
       source: {kind: coined}
     - form: "kiontsa ohnerakwa"
       class: n
@@ -6470,10 +6452,6 @@ data:
     - {name: Dawn Place, tongue: translation}
     - {name: kiontsa ohnerakwa, tongue: osetakona, built: [kiontsa, ohnerakwa]}
     - {name: Sap Feast, tongue: translation}
-    - {name: kahiotsi ohnerakwa, tongue: osetakona, built: [kahiotsi, ohnerakwa]}
-    - {name: Feast of Bones, tongue: translation}
-    - {name: Green Corn, tongue: translation}
-    - {name: Long Night, tongue: translation}
     - {name: Bitter Winters, tongue: translation}
     - {name: Grafting, tongue: translation}
     - {name: Breaking, tongue: translation}
@@ -6550,8 +6528,6 @@ data:
     - {name: Cold Pot, tongue: translation}
     - {name: tiatorenhsa, tongue: osetakona, built: [tiatoren, -hsa]}
     - {name: Answering, tongue: translation}
-    - {name: otsiterie, tongue: osetakona, built: [otsiterie]}
-    - {name: Grandmother, tongue: translation}
     - {name: teria tsiaken, tongue: osetakona, built: [teria, tsiaken]}
     - {name: Warm Brother, tongue: translation}
     - {name: otsiskwen tsiaken, tongue: osetakona, built: [otsiskwen, tsiaken]}
@@ -6582,11 +6558,11 @@ Every nation of the Maple People speaks the Osetakona Language, and every nation
 
 The tongue carries the marks of the people it has taken in. Many of the Maple People were born elsewhere and adopted, and an adopted grandmother who learned the language at twenty keeps her first tongue's vowels for life. A handful of words for lake fish and island birds survive from the Island People, the nation the Grove broke and took in, and nowhere else.
 
-Nobody writes it. The Maple People keep their law in the memory of the rememberers and in the memory belts, whose rows of white and purple shell beads hold an agreement without spelling a word of it.
+Nobody writes it. The Maple People keep their law in the memory of the rememberers and in the memory molds, wooden sugar molds whose carved marks hold an agreement without spelling a word of it.
 
 ## How the Osetakona Language sounds
 
-The Osetakona Language is long-worded and soft, and nothing in it is made with the lips. A speaker's mouth hardly closes, and a southern ear hears a run of open vowels broken by _t_, _k_, _n_, _r_ and _s_: _kahnisa_ is a longhouse and _kontiesa_ a clan mother.
+The Osetakona Language is long-worded and soft, and nothing in it is made with the lips. A speaker's mouth hardly closes, and a southern ear hears a run of open vowels broken by _t_, _k_, _n_, _r_ and _s_: _kahnisa_ is a longhouse and _kontiesa_ a kettle holder.
 
 **The vowels.** _a_ leads, with _e_ and _i_ close behind and _o_ after them. There is no _u_. _ai_ runs as one sound, as in _eye_. Any other two vowels side by side are said apart, _ie_ among them: _kontiesa_ is kon-ti-E-sa, and _ohiatse_, a river, is o-hi-A-tse.
 
@@ -6664,15 +6640,15 @@ Numbers count by tens: _tsini_, _kiara_, _nonke_, _tiokwa_, _rensa_, one to five
 
 ## Script and Literacy
 
-The Osetakona Language has no script. The Maple People keep their agreements in memory belts (_ohniakaro_), belts of white and purple shell beads strung in rows, whose patterns a rememberer can read: a row of white for a road kept open, a purple diamond for each nation that agreed, a broken row for a promise broken. A belt holds what was agreed and who agreed it. It does not hold the words, and the words are the rememberer's to recite. A belt without a rememberer is a string of beads.
+The Osetakona Language has no script. The Maple People keep their agreements in memory molds (_ohniakaro_), wooden sugar molds carved inside with marks a rememberer reads with the fingers: a straight channel for a road kept open, a notch for each nation that agreed, a cut across the channel for a promise broken. A mold holds what was agreed and who agreed it. It does not hold the words, and the words are the rememberer's to recite. A mold without a rememberer is a sugar mold.
 
 The Maple People have heard of the south's glyphs from the One Fire's traders and want nothing to do with them. A thing written down can be read by anyone, in secret, without the council present, and that is reason enough.
 
 ## Naming Traditions
 
-A name belongs to a clan, not to the person who carries it. Each clan holds a stock of names, and a name is carried by one living person at a time. When the carrier dies, the name lies down (_ohsiren tsiatak_), and the clan is a person short until the name is raised (_ohsiren tsieren_) and given to someone new: a child, or an adopted captive who takes the dead person's place in the house along with the name. A child is named by its clan mother at the next Green Corn or Long Night after its birth, from the names lying down.
+A name belongs to the person who carries it. A child's mother makes its name and says it over the kettle at the child's first Sap Feast, and the name is never given to anyone else, before or after its carrier dies. A stranger taken in is given a new name in the same way at the first Sap Feast after the adoption.
 
-A name is two words of the dictionary set together, most often a thing and what it does: _Kiontsarosta_, Boils the Sap; _Skahniotiaro_, Watches the Elk. [Making names](#making-names) gives the parts a new name is built from. A child carries a child's name until its youth, and then takes an adult name from the same stock. A speaker's title is a name too, and the one name that is never left lying down.
+A name is two words of the dictionary set together, most often a thing and what it does: _Kiontsarosta_, Boils the Sap; _Skahniotiaro_, Watches the Elk. [Making names](#making-names) gives the parts a new name is built from. A child carries a child's name until its youth, and takes an adult name on the morning it pours the sugar of its first run tended alone.
 
 ### Name Lists
 
@@ -6780,7 +6756,7 @@ ORDER BY position
 
 ### Clan and council
 
-Every office of the Grove is a word of this field with _-hen_ on it: the one who keeps the words (_katirohen_), the memory (_sakwentahen_) or the rites (_otekwahen_). The clan mother's title (_kontiesa_) is the one that is not built from anything.
+Every office of the Grove is a word of this field with _-hen_ on it: the one who keeps the words (_katirohen_), the memory (_sakwentahen_) or the feasts (_otekwahen_). The kettle holder's word (_kontiesa_) is the one that is not built from anything.
 
 ```sql
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss", built_text AS "Built from"
@@ -6809,9 +6785,9 @@ ORDER BY position
 
 ## Making names {#making-names}
 
-**A person** carries a name from the clan's stock, two words set together: _kiontsarosta_ is _kiontsa_, sap, and _rosta_, to boil.
+**A person** carries a name made new for them, two words set together: _kiontsarosta_ is _kiontsa_, sap, and _rosta_, to boil.
 
-A new name is made when a clan mother adds one to her clan's stock, which she does when the clan has grown and the names lying down run short. She takes a thing of the lake, the forest or the sky and sets after it what it does, both words whole and unchanged: _tsihkwa_ (a loon) and _kariote_ (to speak) make _Tsihkwakariote_, Loon Speaks, and _tsikenha_ (copper) and _kahtiron_ (to hold) make _Tsikenhakahtiron_, Holds Copper. A name is the same for a girl or a boy, and _siwen_ (sweet) may stand at either end. The parts below are the ones the clan stocks already use.
+A new name is made for every child. Its mother takes a thing of the lake, the forest or the sky and sets after it what it does, both words whole and unchanged: _tsihkwa_ (a loon) and _kariote_ (to speak) make _Tsihkwakariote_, Loon Speaks, and _tsikenha_ (copper) and _kahtiron_ (to hold) make _Tsikenhakahtiron_, Holds Copper. A name is the same for a girl or a boy, and _siwen_ (sweet) may stand at either end. The parts below are the ones the names already use.
 
 ```sql
 SELECT '`' || form || '`' AS "Element",

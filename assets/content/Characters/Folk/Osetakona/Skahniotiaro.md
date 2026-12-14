@@ -42,7 +42,7 @@ Skahniotiaro is a 38-year-old man who stands 5'8" tall with a light build. He ha
 
 # Dossier {#dossier}
 
-Skahniotiaro of the Elk clan is a speaker of the Birch People at [[place-kaniestraten|Birches]], on the western edge of the [[place-kahnionrgn|Western Lakes]] where the forest ends and the grass begins. He was born among the [[affiliation-tenlaya|Grass People]] and taken in a mourning war at nine. An Elk clan mother whose son had drowned that spring adopted him and raised her son's name onto him, and he became her son in full: he hunted for her longhouse, cleared her daughters' fields and grew up speaking two tongues. Six years ago she named him her clan's speaker.
+Skahniotiaro of the Elk clan is a speaker of the Birch People at [[place-kaniestraten|Birches]], on the western edge of the [[place-kahnionrgn|Western Lakes]] where the forest ends and the grass begins. He was born among the [[affiliation-tenlaya|Grass People]] and came to Birches at nine, in a hungry winter, when his band left him at the village's gate to be fed. An Elk kettle holder took him in, and he tended her longhouse's kettle beside her through his first run and became her son in full on the morning its sugar was poured: he hunted for her longhouse, cleared her daughters' fields and grew up speaking two tongues. Six years ago the Elk longhouses chose him their speaker at her kettle, and they have chosen him at every thaw since.
 
 He keeps nothing. Every hide he brings home goes to the longhouse, and he is the poorest man in his village and the best fed. He carries the council's word without adding to it, and he has never been caught saying more than was agreed. The great council of the [[affiliation-osetakona|Maple People]] usually names him one of the Grove's two speakers to the [Red Quarry]{.name data-type="place/site"}, a few days' walk from Birches, because no speaker of the Grove talks to the Grass People better. Twice he has carried the compact's summons to his birth people, stood in their camp as a Maple speaker talking in their own tongue, crossed to the island with their men and brought back a truce. The western villages hold him up as what a man should be.
 
@@ -50,7 +50,7 @@ The last raid on Birches, two springs ago, came from his birth band, and two of 
 
 ## Background
 
-An Elk clan mother of Birches whose son had drowned adopted him in the son's place, and he grew up in her longhouse speaking both tongues, hunting for it and clearing her daughters' fields. She named him her clan's speaker six years ago, and the great council has sent him to the Red Quarry since.
+An Elk kettle holder of Birches took him in at her kettle when his band left him at the village's gate in a hungry winter, and he grew up in her longhouse speaking both tongues, hunting for it and clearing her daughters' fields. Her longhouses chose him their speaker six years ago, and the great council has sent him to the Red Quarry since.
 
 ## Psyche
 
@@ -89,7 +89,7 @@ The Elk clan longhouse of [[being-kaniestrakerens|Kaniestrakerens]], his mother 
 
 ### Patrons
 
-[[being-kaniestrakerens|Kaniestrakerens]], the old clan mother who adopted him at nine in place of her drowned son and named him her clan's speaker. She alone in Birches can take the title back.
+[[being-kaniestrakerens|Kaniestrakerens]], the old kettle holder who took him in at nine at her kettle, and at whose camp he is chosen speaker. She alone in Birches can call the Elk longhouses back to choose again.
 
 ### Enemies
 
@@ -103,4 +103,4 @@ None declared. The half of Birches that doubts him asks questions, and the Grass
 
 1. **The crossing.** The great council sends Skahniotiaro with the compact's summons to his birth band, and he asks the party to walk with him and cross to the island as witnesses neither side can call kin.
 2. **The Red Quarry.** A party going to the Red Quarry walks with the Grove's speakers, and Skahniotiaro carries the council's word without adding to it.
-3. **Watched.** The half of Birches that doubts him asks Kaniestrakerens to take back his title, and she sends the party onto the grass to learn why the raid came from his band. Someone in Birches asks the party to follow Skahniotiaro on his next visit to his birth band and report what he says there.
+3. **Watched.** The half of Birches that doubts him asks Kaniestrakerens to call the Elk longhouses back to choose again, and she sends the party onto the grass to learn why the raid came from his band. Someone in Birches asks the party to follow Skahniotiaro on his next visit to his birth band and report what he says there.

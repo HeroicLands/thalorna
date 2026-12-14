@@ -28,7 +28,7 @@ The palisade is single and old, with bark longhouses inside it and a council hou
 
 ## The Failing or the Quarrel {#present}
 
-Snow Place is where the Pine People's divisions sit down together. Some of its clan mothers want to adopt the bands family by family, some want to trade with them and keep them outside the palisade, and the young men want them driven off before they are too many. [[being-okwiahasterio|Okwiahasterio]], the nation's speaker, has taken a band's spirit-doctor into the village and let him raise a shaking lodge outside the palisade, and goes to hear him. The healers of the Grove call it witchcraft, and the question has gone to the great council.
+Snow Place is where the Pine People's divisions sit down together. Some of its kettle holders want to adopt the bands family by family, some want to trade with them and keep them outside the palisade, and the young men want them driven off before they are too many. [[being-okwiahasterio|Okwiahasterio]], the nation's speaker, has asked a band's water-reader to sit the night alone at the river below the falls, and goes down at dawn to hear what the water said. The healers of the Grove call it witchcraft, and the question has gone to the great council.
 
 The village sends nobody into the far wood to the north and west, and asks nothing of it. The hunters of Snow Place hunt the near hills.
 

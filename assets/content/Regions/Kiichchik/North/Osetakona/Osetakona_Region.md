@@ -14,7 +14,7 @@ data:
   packFolder: osetakona
   government: osetakona
 
-# terran_analog: the Northeast and the Great Lakes: New York, New England, Ontario and Quebec; the largest lakes are the Great Lakes, the Great Falls is Niagara, the Great River is the St. Lawrence, and the Copper Lake is Lake Superior
+# terran_analog: motifs: a temperate country of great freshwater lakes joined by rivers and portages, draining east over a great falls and down a wide river to a rocky ocean shore; mixed hardwood and pine forest; pure native copper on the westernmost lake
 ---
 
 ## Overview {#overview}
@@ -29,7 +29,7 @@ The lakes drain east through the [Great Falls]{.name data-type="place/feature"},
 
 The forests are mixed: pine and spruce in the north, maple, birch, oak and chestnut in the south. The villages stand in the southern forests, where the women clear fields for corn, beans and squash, and every spring the sugar maples are tapped for sap. Each village has its sugar bush, and the first boiling of the year is its Sap Feast. The forests also give game, nuts, berries and the medicinal plants that make the Maple People's healers wanted across the north.
 
-A village lasts ten to twenty years in one place. Then its fields are worn out and its firewood is a long walk away, and it moves a few miles to a new clearing (_tahsiren_), burned and cut by the men the year before. The forest is full of old village sites: rings of rotted palisade posts, fields gone back to brush, and the low mound of a pit of bones that no one disturbs.
+A village lasts ten to twenty years in one place. Then its fields are worn out and its firewood is a long walk away, and it moves a few miles to a new clearing (_tahsiren_), burned and cut by the men the year before. The forest is full of old village sites: rings of rotted palisade posts, fields gone back to brush, and stands of sugar maple grown up over the old graves, which no one taps except for the dead.
 
 East, the land comes down to the ocean in rocky shores, river mouths and fishing coves. From that ocean twice in twenty-one years have come strange boats, and a year ago one of them burned [[place-tsiorhenten|Tsiorhenten]], a village of the Dawn People, which has since moved inland. North, the forest thins into the boreal country of the [[place-kawiskakrgn|Kawiskak Region]] and then tundra, held only by small bands of caribou hunters, and from there come the peoples the newcomers from the ice have driven south.
 

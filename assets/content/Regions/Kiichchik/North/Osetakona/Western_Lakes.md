@@ -14,7 +14,7 @@ data:
   packFolder: osetakona
   government: osetakona
 
-# terran_analog: the upper Great Lakes, Lake Superior's Keweenaw Peninsula and Isle Royale for the copper, and the forest-prairie edge of Wisconsin and Minnesota for the Birch People
+# terran_analog: motifs: the upper great lakes with pure native copper on their shores and islands, and a forest that thins westward through oak openings into grassland
 ---
 
 ## Overview {#overview}

@@ -3,7 +3,7 @@ shortcode: tsiorhenten
 name: {full: Dawn Place, oset: [tsiorhenten]}
 type: place
 subType: settlement
-description: "The Dawn Place: the Dawn People's village that the men from the water burned, moved a day inland out of sight of the sea, with four names neither lying down nor given."
+description: "The Dawn Place: the Dawn People's village that the men from the water burned, moved a day inland out of sight of the sea, with four places at the kettle neither closed nor given up."
 tags: [village]
 data:
   culture: osetakonaclt
@@ -15,20 +15,20 @@ data:
   market: local
   government: osetakona
   packFolder: osetakona
-  notes: "The Dawn Place: the Dawn People's village that the men from the water burned, moved a day inland out of sight of the sea, with four names neither lying down nor given."
+  notes: "The Dawn Place: the Dawn People's village that the men from the water burned, moved a day inland out of sight of the sea, with four places at the kettle neither closed nor given up."
 
-# terran_analog: a St. Lawrence Iroquoian village such as Stadacona, after the European voyages along the Gulf of St. Lawrence
+# terran_analog: motifs: a palisaded longhouse village on a sea cove, moved inland out of sight of the water after a raid by seafarers from across the ocean
 ---
 
 ## Overview {#overview}
 
-Tsiorhenten means the Dawn Place, and it can no longer see the dawn. Until last summer the village stood on a terrace above a cove of the [[place-tsiorhenrgn|Dawn Shore]], facing the sea, where the sun came up out of the water every morning. Then a boat of men out of the sea fell on it, burned the longhouses nearest the shore, killed six people and carried four away. The clan mother [[being-tsiorhensiwen|Tsiorhensiwen]] moved the village a day's walk inland, a year before its fields gave out, to a clearing among spruce hills with no view of the water. A village keeps its name when it moves, so the Dawn Place it still is. About 900 people of the Dawn People live in it, fewer than before the raid.
+Tsiorhenten means the Dawn Place, and it can no longer see the dawn. Until last summer the village stood on a terrace above a cove of the [[place-tsiorhenrgn|Dawn Shore]], facing the sea, where the sun came up out of the water every morning. Then a boat of men out of the sea fell on it, burned the longhouses nearest the shore, killed six people and carried four away. The kettle holder [[being-tsiorhensiwen|Tsiorhensiwen]] moved the village a day's walk inland, a year before its fields gave out, to a clearing among spruce hills with no view of the water. A village keeps its name when it moves, so the Dawn Place it still is. About 900 people of the Dawn People live in it, fewer than before the raid.
 
 ## The Village
 
 The new village is raw. Its palisade is double, which no village of the Dawn Shore built before, and its stakes are still white where the bark came off. Inside stand twenty-two longhouses, three of them still roofed with hides because there was not time to peel enough bark, and the council house is half built. The fields are new clearings, full of stumps, and the first harvest was thin. The women walk back to the old fields by the shore to bring in what the raid left standing, and they go in groups, with the young men along.
 
-The old village stands empty on its terrace above the cove, its burned longhouses black among the ones that did not burn. Nobody lives there, and nobody has torn it down. The dead of twelve years still lie in their graves outside its palisade, and the village owes them a Feast of Bones it has not yet held.
+The old village stands empty on its terrace above the cove, its burned longhouses black among the ones that did not burn. Nobody lives there, and nobody has torn it down. The dead of twelve years still lie in their graves outside its palisade. By the Grove's custom they stay there, and in a generation the maples will have the clearing and the village's grandchildren will come back each thaw to boil the dead's kettle among them, within sight of the sea.
 
 ## The Watch
 
@@ -36,19 +36,19 @@ From the thaw to the first snow the Dawn Place keeps watchers on the headland ab
 
 ## Tsiorhensiwen
 
-The clan mother of the Loon clan is the village's first voice, and the Dawn People's council is still arguing about her. She refused a mourning war after the raid, because there was no one within reach who had done the village harm. She raised two of the six names onto children born in the winter, and left the other four lying down. The four who were carried off she has not counted as dead. Their names are held, neither lying down nor given, in a way no clan mother of the Grove has had to manage before, and their places at the fires stand empty.
+The kettle holder of the Loon camp is the village's first voice, and the Dawn People's council is still arguing about her. She refused a sweetening raid after the raid, because there was no one within reach who had done the village harm. At the thaw she closed the places of the six dead and gave places at her kettle to two children born in the winter. The four who were carried off she has not counted as dead, and she has not closed their places. Through every night of the run they stand untended, neither closed nor given up, in a way no kettle holder of the Grove has had to keep before.
 
 The young men call her old and cold, and some of them want to take a canoe out along the coast to look for the men from the water. Their war leader, [[being-atoniatienha|Atoniatienha]], has agreed to wait one more year.
 
 ## The Failing or the Quarrel {#present}
 
-The Dawn Place has two quarrels. The first is the Feast of Bones: the old village's dead are still in the ground by the sea, and the clan mothers cannot agree whether to hold the feast at the old site, where the boat came, or carry the bones inland. The second is the four names, and whether a name can be held open forever.
+The Dawn Place has two quarrels. The first is the dead: the old village's dead are in the ground by the sea, where the boat came, and the kettle holders cannot agree whether the village's grandchildren should ever be sent back to boil the dead's kettle there, or whether the dead should be carried inland, which the Grove has never done. The second is the four places, and whether a place at the kettle can be held open forever.
 
-:::secret {title="The belt over the sea"}
+:::secret {title="The mold over the sea"}
 
-The men from the water took more than four people. They took the Dawn People's joining belt, the memory belt of white and purple beads that records the day the Dawn People came into the Grove, which the nation's rememberer kept in her longhouse at the old village. It is now on a shelf in a jarl's house across the ocean, among things nobody there can read.
+The men from the water took more than four people. They took the Dawn People's joining mold, the memory mold of carved maple that records the day the Dawn People poured their first sap into the great kettle, which the nation's rememberer kept in her longhouse at the old village. It is now on a shelf in a jarl's house across the ocean, among things nobody there can read.
 
-Only Tsiorhensiwen and the rememberer, [[being-tsihkwakariote|Tsihkwakariote]] of the Loon clan, know it is gone. A nation whose joining belt is lost has, by the Grove's own reckoning, nothing to show for its place in the Grove, and the Falls People's clan mothers have never liked the Dawn People's claims. So the rememberer is stringing a new belt from memory, at night, in a closed longhouse, row by row, and means to carry it to the next great council as the old one. In a people that holds secrecy to be the root of evil, the two women are doing the one thing the Grove calls witchcraft. They have also, without knowing it, given the people across the sea a reason to come back: the belt is the most discussed thing in the jarl's house.
+Only Tsiorhensiwen and the rememberer, [[being-tsihkwakariote|Tsihkwakariote]] of the Loon clan, know it is gone. A nation whose joining mold is lost has, by the Grove's own reckoning, nothing to show for its place in the Grove, and nothing to press its sugar in when the great council renews the joining, and the Falls People's kettle holders have never liked the Dawn People's claims. So the rememberer is carving a new mold from memory, at night, in a closed longhouse, mark by mark, and means to carry it to the next great council as the old one. In a people that holds secrecy to be the root of evil, the two women are doing the one thing the Grove calls witchcraft. They have also, without knowing it, given the people across the sea a reason to come back: the mold is the most discussed thing in the jarl's house.
 
 :::
 
@@ -65,7 +65,7 @@ Only Tsiorhensiwen and the rememberer, [[being-tsihkwakariote|Tsihkwakariote]] o
 : the Maple People and their Grove
 
 [[lore-osetakonaclt|Osetakona]]
-: the culture, its names and its mourning wars
+: the culture, its places at the kettle and its sweetening raids
 
 [[lore-mplshrstrngrs|The Strangers on the Maple Coast]]
 : the ship and the raid as the shore remembers them, and the four who stand between the shores

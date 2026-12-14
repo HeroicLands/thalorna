@@ -42,7 +42,7 @@ Atoniatienha is a 28-year-old man who stands 5'7" tall with a medium build. He h
 
 # Dossier {#dossier}
 
-Atoniatienha is the war leader (_rotsikwen_) of the young men of [[place-tsiorhenten|Dawn Place]], the village of the Dawn People of the [[affiliation-osetakona|Maple People]] that a boat of men out of the sea burned last summer. The raiders killed six people and carried four away. The clan mother of the Loon clan, [[being-tsiorhensiwen|Tsiorhensiwen]], refused a mourning war, because there was no one within reach who had done the village harm, and moved the village a day's walk inland to a clearing with no view of the water.
+Atoniatienha is the war leader (_rotsikwen_) of the young men of [[place-tsiorhenten|Dawn Place]], the village of the Dawn People of the [[affiliation-osetakona|Maple People]] that a boat of men out of the sea burned last summer. The raiders killed six people and carried four away. The kettle holder of the Loon clan, [[being-tsiorhensiwen|Tsiorhensiwen]], refused a sweetening raid, because there was no one within reach who had done the village harm, and moved the village a day's walk inland to a clearing with no view of the water.
 
 The young men call her old and cold. Some of them want to take a canoe out along the coast to look for the men from the water, and Atoniatienha has agreed to wait one more year. He is twenty-eight, a strong paddler and a good shot, and the young men follow him because he has kept them from going without him. He sends two of them at a time to the headland above the old cove from the thaw to the first snow. They have lit the signal fire four times since the raid, each time for a whale.
 
@@ -93,11 +93,11 @@ Four false alarms
 ### Companions
 
 - [[being-tsihkwakariote|Tsihkwakariote]]: The Rememberer asks every traveler what lies across the sea, as he does, and cannot tell him why.
-- [[being-tiahwentahkon|Tiahwentahkon]]: The war leader of New Clearing is held back by a clan mother's refusal as he is.
+- [[being-tiahwentahkon|Tiahwentahkon]]: The war leader of New Clearing is held back by a kettle holder's refusal as he is.
 
 ### Patrons
 
-- [[being-tsiorhensiwen|Tsiorhensiwen]]: The clan mother of the Loon clan refused the mourning war and moved the village inland. He has agreed to wait one more year, and she asks the party to go with him and bring him home.
+- [[being-tsiorhensiwen|Tsiorhensiwen]]: The kettle holder of the Loon clan refused the sweetening raid and moved the village inland. He has agreed to wait one more year, and she asks the party to go with him and bring him home.
 
 ### Affiliations
 
@@ -109,4 +109,4 @@ Four false alarms
 2. **The signal fire.** The watch on the headland lights the fire, and the young men run to the cove expecting a whale. The party is on the shore when they arrive, and the thing in the water is not a whale.
 3. **One more year.** The year Atoniatienha promised to wait is nearly over, and he means to take a canoe along the coast. Tsiorhensiwen asks the party to go with him, and to bring him home.
 4. **Whether the young men will follow.** Tiahwentahkon sends the party to ask whether the young men of Dawn Place will join him when Atoniatienha's year ends.
-5. **The belt and the canoe.** A party that answers one of Atoniatienha's questions is sent to Tsihkwakariote, and a canoe along the coast could bring home what she wants without asking.
+5. **The mold and the canoe.** A party that answers one of Atoniatienha's questions is sent to Tsihkwakariote, and a canoe along the coast could bring home what she wants without asking.

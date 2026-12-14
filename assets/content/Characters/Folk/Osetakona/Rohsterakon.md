@@ -45,11 +45,11 @@ Rohsterakon is a 59-year-old man who stands 5'8" tall with a heavy build. He has
 
 **Age 59. Keeper of the Kettle. Wants the great council to boil its matters down.**
 
-Rohsterakon, Holds the Fire, is the Keeper of the Kettle (_ostakahen_) of the [[affiliation-osetakona|Maple People]]: a speaker of the nation that hosts the great council at [[place-ostakaten|Kettle]], chosen by its clan mothers. He opens each council by burning tobacco on the council fire and passing round the first sugar of the First Grove, tends the fire while the nations speak in the order they joined, and states each agreement once it is reached so that a rememberer can repeat it back. While he keeps the Kettle he may not argue for any side.
+Rohsterakon, Holds the Fire, is the Keeper of the Kettle (_ostakahen_) of the [[affiliation-osetakona|Maple People]]: a speaker of the nation that hosts the great council at [[place-ostakaten|Kettle]], chosen by its kettle holders. He opens each council by melting a lump of the First Grove's first sugar on the council fire and passing round the rest, tends the fire while the nations speak in the order they joined, and states each agreement once it is reached so that a rememberer can repeat it back. While he keeps the Kettle he may not argue for any side.
 
 ## Background
 
-He was his clan's speaker for many years before the clan mothers made him keeper, and he gave up his voice in council to take it. The copper trade with the [[affiliation-tokchiaska|One Fire]] has been an unboiled kettle for three councils, and the clan mother of [[place-tsinikasiwa|First Sugar]], [[being-osetarahion|Osetarahion]], has offered her village as the council's new seat. Both questions come to him, and he can decide neither.
+He was his camp's speaker for many years before the kettle holders made him keeper, and he gave up his voice in council to take it. The copper trade with the [[affiliation-tokchiaska|One Fire]] has been an unboiled kettle for three councils, and the kettle holder of [[place-tsinikasiwa|First Sugar]], [[being-osetarahion|Osetarahion]], has offered her village as the council's new seat. Both questions come to him, and he can decide neither.
 
 ## Psyche
 
@@ -78,7 +78,7 @@ His office forbids him to say what he thinks, and he thinks a great deal.
 
 ### Patrons
 
-The clan mothers of the host nation who chose him.
+The kettle holders of the host nation who chose him.
 
 ### Enemies
 

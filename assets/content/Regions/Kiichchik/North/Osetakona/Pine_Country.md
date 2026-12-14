@@ -14,7 +14,7 @@ data:
   packFolder: osetakona
   government: osetakona
 
-# terran_analog: the Canadian Shield north of Lake Ontario and the Ottawa valley, the edge of the boreal forest; the hunting bands are Algonquian peoples such as the Algonquin, Nipissing and Cree
+# terran_analog: motifs: the scraped granite edge of a northern forest, thin soil and cold lakes where maize ripens in some years and not in others; a farming nation that fishes through the ice and gathers wild rice; hunting bands driven south from the far woods camping along its rivers
 ---
 
 ## Overview {#overview}
@@ -39,9 +39,9 @@ The Pine People keep six palisaded villages, smaller than the southern nations' 
 
 The hunting bands of the far woods have always come south in summer to trade furs and meat for maize at the Pine People's villages, and gone home before the snow. For three summers now some of them have not gone home. They say that newcomers from the ice have taken their coasts and their caribou crossings, and they are camped along the Pine People's rivers in birchbark lodges, a few dozen families at a time, hunting the Pine People's hills.
 
-The Pine People's villages are divided over what to do with them. Some clan mothers want to adopt them, family by family, as the Grove has always taken in captives, and raise the names that sickness has left lying down. Some want to trade with them and keep them outside the palisade. The young men want to drive them off before they are too many. The bands, for their part, have not asked to be adopted, and do not want their names laid down.
+The Pine People's villages are divided over what to do with them. Some kettle holders want to adopt them, family by family, as the Grove has always taken in strangers, and give them places at the kettles that sickness has left short of hands. Some want to trade with them and keep them outside the palisade. The young men want to drive them off before they are too many. The bands, for their part, have not asked to be adopted, and do not want to tend a Maple kettle through a run to become Maple kin.
 
-The Pine People's speaker [[being-okwiahasterio|Okwiahasterio]], Watches the Bear, has taken a band's spirit-doctor into his village, and the healers of the Grove call it witchcraft. The quarrel belongs to the [[lore-tiatorenhsa|Answering]], the faith of the Grove.
+The Pine People's speaker [[being-okwiahasterio|Okwiahasterio]], Watches the Bear, has asked a band's water-reader to sit the night at the river below his village and tell what the water says, and the healers of the Grove call it witchcraft. The quarrel belongs to the [[lore-tiatorenhsa|Answering]], the faith of the Grove.
 
 ## What Moves Through It
 
@@ -49,7 +49,7 @@ Furs go south: beaver, marten, otter and moose hide, down the rivers to the Fall
 
 ## Current Situation {#present}
 
-Hunting bands from the far woods have camped along the Pine People's rivers in birchbark lodges for three summers now. They say that newcomers from the ice have taken their coasts and caribou crossings, and they are asking to come in. The villages are divided. Some clan mothers want to adopt the bands family by family, as the Grove has always taken in captives. Some want to trade with them and keep them outside the palisade, and the young men want to drive them off before they are too many. The Pine People's runners carry the bands' news of the newcomers to the Kettle every spring.
+Hunting bands from the far woods have camped along the Pine People's rivers in birchbark lodges for three summers now. They say that newcomers from the ice have taken their coasts and caribou crossings, and they are asking to come in. The villages are divided. Some kettle holders want to adopt the bands family by family, as the Grove has always taken in strangers. Some want to trade with them and keep them outside the palisade, and the young men want to drive them off before they are too many. The Pine People's runners carry the bands' news of the newcomers to the Kettle every spring.
 
 ## See Also {#see-also}
 
@@ -66,7 +66,7 @@ Hunting bands from the far woods have camped along the Pine People's rivers in b
 : the Senali conclave on the far ridges
 
 [[lore-tiatorenhsa|Answering]]
-: the faith of the Grove, and its quarrel with the bands' spirit-doctors
+: the faith of the Grove, and its quarrel with the bands' water-readers
 
 [[affiliation-redstncmpct|Red Stone Compact]]
 : the compact that knows the newcomers from the ice only by what the Pine People report

@@ -3,7 +3,7 @@ shortcode: coppersouth
 name: {full: Copper Going South}
 type: scenario
 subType: adventure
-description: "The Grove's great council sits at the Kettle for the last time before it moves, the River People ask a fourth time for the copper trade with the One Fire to be stopped, and Hammerstone's speaker does not know which answer his own clan mother wants him to give."
+description: "The Grove's great council sits at the Kettle for the last time before it moves, the River People ask a fourth time for the copper trade with the One Fire to be stopped, and Hammerstone's speaker does not know which answer his own kettle holder wants him to give."
 tags: [gm]
 data:
   parents: []
@@ -36,21 +36,21 @@ data:
 
 The great council of the [[affiliation-osetakona|Maple People]] sits at [[place-ostakaten|Kettle]] by the Great Falls, and it is the last council before the Kettle moves. The River People of the [[place-tionhsekargn|Southern Rivers]] will ask it, for the fourth time, to stop the copper of the [[place-kahnionrgn|Western Lakes]] going south to the [[affiliation-tokchiaska|One Fire]], whose war clubs come back up their valleys headed with it. The Copper People of [[place-kahnekwaroten|Hammerstone]] have refused three times. A council of the Grove decides nothing until every nation agrees, so one refusal is enough.
 
-This time Hammerstone's speaker, [[being-tsikenhakahtiron|Tsikenhakahtiron]], does not know what his clan mother wants him to say. The party arrives in the days before the council, when every nation's runners are carrying offers between the fires and nobody has spoken in council.
+This time Hammerstone's speaker, [[being-tsikenhakahtiron|Tsikenhakahtiron]], does not know what his kettle holder wants him to say. The party arrives in the days before the council, when every nation's runners are carrying offers between the fires and nobody has spoken in council.
 
 ## What Is Really Happening {#what-is-really-happening}
 
 **The copper.** Hammerstone hammers the Grove's copper and sells it every summer to the One Fire's traders, by way of the [[place-kahsiotargn|Falls Country]] and the rivers south. The One Fire makes the plates and headdresses of its Suns from it, and the heads of the war clubs it carries north. Tsikenhakahtiron says copper is the Copper People's maize, and a village does not stop planting because someone might steal its corn. The River People answer that it is their corn being stolen.
 
-**New Clearing.** Two autumns ago a One Fire war party burned [[place-tsiontaha|New Clearing]], the River People's southernmost village, after the summer's stone kinship had lapsed. The clubs were headed with Hammerstone copper. The village's war leader, [[being-tiahwentahkon|Tiahwentahkon]], wants a mourning war raised from every River People village. Its Sturgeon clan mother, [[being-otsitsentiotenha|Otsitsentiotenha]], refuses her consent, and without it no war goes out. Tiahwentahkon means to tell the great council that the River People must have the copper stopped or go to war alone.
+**New Clearing.** Two autumns ago a One Fire war party burned [[place-tsiontaha|New Clearing]], the River People's southernmost village, after the summer's stone kinship had lapsed. The clubs were headed with Hammerstone copper. The village's war leader, [[being-tiahwentahkon|Tiahwentahkon]], wants a sweetening raid raised from every River People village, since the One Fire has never sweetened the deaths. The Sturgeon camp's kettle holder, [[being-otsitsentiotenha|Otsitsentiotenha]], refuses her consent, and without it no sweetening raid goes out. Tiahwentahkon means to tell the great council that the River People must have the copper stopped or go to war alone.
 
-**The clan mother.** [[being-kenrisatsiotie|Kenrisatsiotie]] named Tsikenhakahtiron to his title and can take it back. She has grandchildren married into River People longhouses. A speaker who says in council what his clan has not agreed is warned twice in private, once before the clan, and then loses his title and his copper.
+**The kettle holder.** [[being-kenrisatsiotie|Kenrisatsiotie]] holds the sugar camp where the Otter longhouses of Hammerstone chose Tsikenhakahtiron at the thaw, and she can call them back to her kettle to choose again at any season. She has grandchildren married into River People longhouses. A speaker who says in council what his longhouses have not agreed is called back to his camp, and the longhouses choose another before he speaks again.
 
-**The hosts and the move.** The Falls People host the council and feed it, and their clan mothers sit where they can hear every word. The Kettle moves after this council. The Dawn People want it nearer the sea; [[being-osetarahion|Osetarahion]] of the Rapids People has offered [[place-tsinikasiwa|First Sugar]], beside the First Grove, and sent sugar to every Falls clan mother with the offer. None has answered. Every nation at the council has a vote it can trade for a vote on the move.
+**The hosts and the move.** The Falls People host the council and feed it, and their kettle holders sit where they can hear every word. The Kettle moves after this council. The Dawn People want it nearer the sea; [[being-osetarahion|Osetarahion]] of the Rapids People has offered [[place-tsinikasiwa|First Sugar]], beside the First Grove, and sent sugar to every Falls kettle holder with the offer. None has answered. Every nation at the council has a vote it can trade for a vote on the move.
 
 **The gravest answer.** A nation that will neither keep an agreement nor sweeten its breach can have its pot let go cold: no sugar at the Sap Feast, no runner received, no speaker fed at the Kettle. The River People's speakers have begun to say the words in private. The council has never let a pot go cold over a trade.
 
-**The third captive.** The third captive taken from New Clearing, a girl of the Sturgeon clan, was not brought back because she would not come. She is Otsitsentiotenha's sister's daughter, and a household of traders on the copper landing at [[place-hokpahosa|Two Rivers]], the One Fire's northern landing, has taken her in as a daughter. She has sent word north that she is well and means to stay. Otsitsentiotenha has told no one, because a mourning war would be fought against the town where the girl lives.
+**The third captive.** The third captive taken from New Clearing, a girl of the Sturgeon clan, was not brought back because she would not come. She is Otsitsentiotenha's sister's daughter, and a household of traders on the copper landing at [[place-hokpahosa|Two Rivers]], the One Fire's northern landing, has taken her in as a daughter. She has sent word north that she is well and means to stay. Otsitsentiotenha has told no one, because a sweetening raid would be made on the town where the girl lives.
 
 **Raiding under the stone.** The One Fire's war parties from [[place-hokpahosa|Two Rivers]] go up the River People's valleys while their stone kinship still runs, on the orders of the Falcon Chief, who wants a war before the Great Sun dies. Its Mound Chief, [[being-liyahi|Liyahi]], buys Hammerstone's copper at his landing and has worked out that a war would close it. He has not decided which of his masters to betray.
 
@@ -59,7 +59,7 @@ This time Hammerstone's speaker, [[being-tsikenhakahtiron|Tsikenhakahtiron]], do
 
 ## Hooks {#hooks}
 
-- **The runner.** Osetarahion asks the party to carry sugar and a message to a Falls clan mother, and to bring back any answer at all.
+- **The runner.** Osetarahion asks the party to carry sugar and a message to a Falls kettle holder, and to bring back any answer at all.
 - **The witness.** Tiahwentahkon asks the party, as strangers who have been south, to tell the council what the One Fire's warriors carry.
 - **The trader.** Kenrisatsiotie asks the party what the One Fire would pay for copper elsewhere, and who else sells it.
 - **The rememberer.** [[being-ohnakensakwenta|Ohnakensakwenta]] sends the party to the Kettle to listen to the council's rememberers and come back and tell him whether they recite the agreement on trade aright.
@@ -81,13 +81,13 @@ The landing below the Great Falls, with the river loud and the canoes of eight n
 
 **Situation.** The Kettle in the days before the council. Runners go between the fires with strings of beads and small gifts, and nobody has spoken in council.
 
-**NPCs.** [[being-taroskwakerens|Taroskwakerens]], a sapling of the council with no line's title, who says what he thinks. Osetarahion, warm and relentless. Tiahwentahkon, scarred and impatient.
+**NPCs.** [[being-taroskwakerens|Taroskwakerens]], a sapling of the council, chosen at no camp, who says what he thinks. Osetarahion, warm and relentless. Tiahwentahkon, scarred and impatient.
 
 **Player choices.** Carry Osetarahion's sugar, hear Tiahwentahkon's case, or ask Taroskwakerens what the council will do.
 
-**Clues and rewards.** Taroskwakerens says the Falls clan mothers will trade their silence on copper for the Kettle staying in their country, and that the Rapids People will trade theirs for First Sugar. Tiahwentahkon says that if the council refuses again he will raise the young men of New Clearing himself, consent or none.
+**Clues and rewards.** Taroskwakerens says the Falls kettle holders will trade their silence on copper for the Kettle staying in their country, and that the Rapids People will trade theirs for First Sugar. Tiahwentahkon says that if the council refuses again he will raise the young men of New Clearing himself, consent or none.
 
-**Consequences.** A party seen carrying sugar for the Rapids People is watched by every Falls clan mother at the Kettle.
+**Consequences.** A party seen carrying sugar for the Rapids People is watched by every Falls kettle holder at the Kettle.
 
 **If bypassed.** The party learns at the council itself that every vote was traded before it began.
 
@@ -105,11 +105,11 @@ The landing below the Great Falls, with the river loud and the canoes of eight n
 
 **Consequences.** A party that brings Kenrisatsiotie a buyer outside the One Fire gives her an answer that costs Hammerstone less, and she tells her speaker which answer to give.
 
-**If bypassed.** Tsikenhakahtiron goes to the council without his clan mother's word and refuses, as before.
+**If bypassed.** Tsikenhakahtiron goes to the council without his kettle holder's word and refuses, as before.
 
 ### Scene Three: New Clearing
 
-**Purpose.** The village that buried the dead, and the clan mother who will not send a war.
+**Purpose.** The village that buried the dead, and the kettle holder who will not send a raid.
 
 **Situation.** New Clearing behind its double palisade on the black bottomland, its scouts on the ridges, its women in the fields.
 
@@ -117,7 +117,7 @@ The landing below the Great Falls, with the river loud and the canoes of eight n
 
 **Player choices.** Ask Otsitsentiotenha why she refuses the war, offer to go south to the One Fire's northern landing, or carry Tiahwentahkon's threat to her.
 
-**A pair of moccasins.** A party that offers to travel south is asked by Otsitsentiotenha to carry a small thing, a pair of moccasins, to a household she names only once the party has agreed: the trading household on the copper landing at Two Rivers that took the girl in. A party that delivers them meets the girl and hears from her that she will not come home. What the party says at the Kettle afterward is its own choice, and every choice costs the clan mother something.
+**A pair of moccasins.** A party that offers to travel south is asked by Otsitsentiotenha to carry a small thing, a pair of moccasins, to a household she names only once the party has agreed: the trading household on the copper landing at Two Rivers that took the girl in. A party that delivers them meets the girl and hears from her that she will not come home. What the party says at the Kettle afterward is its own choice, and every choice costs the kettle holder something.
 
 **Consequences.** A party that presses Otsitsentiotenha in public is answered that the village came too far south, and nothing more.
 
@@ -127,7 +127,7 @@ The landing below the Great Falls, with the river loud and the canoes of eight n
 
 **Purpose.** The question asked a fourth time.
 
-**Situation.** The great council in the council longhouse at the Kettle, with the speakers seated by nation, the rememberers reciting the agreements, and the Falls clan mothers seated where they can hear.
+**Situation.** The great council in the council longhouse at the Kettle, with the speakers seated by nation, the rememberers reciting the agreements, and the Falls kettle holders seated where they can hear.
 
 **NPCs.** Every speaker of the Grove. [[being-kwentsatiatoren|Kwentsatiatoren]], the eldest healer, who sits at the edge and watches faces. Taroskwakerens, who speaks when he chooses.
 
@@ -141,11 +141,11 @@ The landing below the Great Falls, with the river loud and the canoes of eight n
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-The council ends without agreeing. Tiahwentahkon takes the young men of New Clearing south in the spring without the clan mothers' consent, and the One Fire answers at the next stone kinship's end with another war party up the valleys. Hammerstone's copper still goes south, by the Falls Country, and the Kettle moves to wherever the Falls clan mothers allow.
+The council ends without agreeing. Tiahwentahkon takes the young men of New Clearing south in the spring without the kettle holders' consent, and the One Fire answers at the next stone kinship's end with another war party up the valleys. Hammerstone's copper still goes south, by the Falls Country, and the Kettle moves to wherever the Falls kettle holders allow.
 
 ## Aftermath {#aftermath}
 
-A party that carried the Rapids People's sugar has Osetarahion's friendship and the Falls clan mothers' long memory. One that found Hammerstone another buyer has changed the trade of the north, and the Spruce People or the Turquoise People hear of it.
+A party that carried the Rapids People's sugar has Osetarahion's friendship and the Falls kettle holders' long memory. One that found Hammerstone another buyer has changed the trade of the north, and the Spruce People or the Turquoise People hear of it.
 
 **The girl in the south.** A party that carried the moccasins south knows why Otsitsentiotenha refuses the war, and she knows that it knows.
 

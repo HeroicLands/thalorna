@@ -52,7 +52,7 @@ The north is held by five nations outside Kì'ìch'chik culture. Each is a confe
 The south knows them by Kì'ìch'chik names, and the nation-names are exonyms its merchants and border scouts took from the animals on war-standards and camp-markings. These pages call each nation by its own description.
 
 [[affiliation-osetakona|Maple People]]
-: the Osetakona in their own tongue and Shik'ul Ch'akal, the Otter People, in the south's: farmers of the northeastern lakes and forests, governed by councils whose speakers the clan mothers name
+: the Osetakona in their own tongue and Shik'ul Ch'akal, the Otter People, in the south's: farmers of the northeastern lakes and forests, governed by councils whose speakers the longhouses choose each thaw at their sugar camps
 
 [[affiliation-tokchiaska|One Fire]]
 : Tokchi Aska in its own tongue; Ts'uma No'tun, the Ch'akun Ts'omalil ("Serpent People"), in Kì'ìch'chik: mound cities in the great river valley under Sun-born paramount chiefs, with seafaring provinces on the southern coasts

@@ -48,7 +48,7 @@ Tehonwatsa is a Peace Warden of [[affiliation-redstncmpct|the Red Stone Compact]
 
 ## Background
 
-He was a war leader before the clan mothers named him warden. He accepts the discipline as a harder test of his skill than a raid.
+He was a war leader before the kettle holders named him warden. He accepts the discipline as a harder test of his skill than a raid.
 
 ## Psyche
 
