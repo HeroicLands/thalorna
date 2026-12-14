@@ -22,8 +22,8 @@ Negative
 Minor Trait
 : Self-sufficient.
 
-Major Disorder
-: Obsessive, from an extreme stubbornness and rigid habits.
+Possible tension
+: Holds to a course so firmly that a companion's useful warning goes unheard.
 
 2. **Bass: Stealthy and Opportunistic**
 
@@ -42,8 +42,8 @@ Negative
 Minor Trait
 : Reticent.
 
-Major Disorder
-: Predatory Stalking, in which the person works on others covertly and with cold calculation, manipulating and exploiting them without pity or remorse, for control, mastery or gain at their expense.
+Possible tension
+: Treats another person's trust as an opportunity to gain control.
 
 3. **Bear: Solitary and Calm**
 
@@ -62,8 +62,8 @@ Negative
 Minor Trait
 : Introverted.
 
-Major Disorder
-: Avoidant, a shyness so extreme that the person shuns company altogether.
+Possible tension
+: Declines a needed companion's help and takes on the work alone.
 
 4. **Bison: Stoic and Protective**
 
@@ -82,8 +82,8 @@ Negative
 Minor Trait
 : Reliable.
 
-Major Disorder
-: Stoic, a stony outward calm over a guarding that has passed all measure: the person is overprotective, inflexible and set against change. The condition carries the clinging dependence of the Codependent as well, so that rigid feeling, excessive caution and an overwhelming need to guard and control their surroundings and the people close to them are what the person relies on to feel safe and settled.
+Possible tension
+: Guards the household so closely that its members cannot choose for themselves.
 
 5. **Boar: Willful and Determined**
 
@@ -102,8 +102,8 @@ Negative
 Minor Trait
 : Assertive.
 
-Major Disorder
-: Stubborn, from a defiance and obstinacy that never let up.
+Possible tension
+: Keeps resisting a proposal after its original objection has been answered.
 
 6. **Bobcat: Secretive and Cautious**
 
@@ -122,8 +122,8 @@ Negative
 Minor Trait
 : Vigilant.
 
-Major Disorder
-: Anxiety, in which heightened caution grows into a reluctance to be seen in company.
+Possible tension
+: Keeps a plan so private that allies do not know when help is needed.
 
 7. **Bull: Destructive and Unpredictable**
 
@@ -142,8 +142,8 @@ Negative
 Minor Trait
 : Decisive.
 
-Major Disorder
-: Chronic Anger, which breaks out in fits of aggressive rage.
+Possible tension
+: Lets anger turn an argument into a threat.
 
 8. **Catfish: Nocturnal and Opportunistic**
 
@@ -162,8 +162,8 @@ Negative
 Minor Trait
 : Adaptable.
 
-Major Disorder
-: Antisocial, from taking every advantage a situation offers with no thought for others.
+Possible tension
+: Takes an opening without considering whom the decision will cost.
 
 9. **Chicken: Timid and Skittish**
 
@@ -182,8 +182,8 @@ Negative
 Minor Trait
 : Cautious.
 
-Major Disorder
-: Anxiety, a constant worry and fear.
+Possible tension
+: Waits for a safer moment until a useful opportunity passes.
 
 10. **Cow: Gentle and Routine-Oriented**
 
@@ -202,8 +202,8 @@ Negative
 Minor Trait
 : Calm.
 
-Major Disorder
-: Depression, which comes of a lack of initiative and a resistance to change.
+Possible tension
+: Keeps an old routine after a change is needed.
 
 11. **Crow: Curious and Resourceful**
 
@@ -222,8 +222,8 @@ Negative
 Minor Trait
 : Innovative.
 
-Major Disorder
-: Narcissistic, given to vindictive and manipulative behavior.
+Possible tension
+: Uses a discovered secret to settle a slight.
 
 12. **Deer: Alert and Elusive**
 
@@ -242,8 +242,8 @@ Negative
 Minor Trait
 : Responsive.
 
-Major Disorder
-: Anxiety, a watchfulness so intense, joined to an elusive nature and a sharp alarm at any sign of danger, that the person is always on guard, overly aware of the surroundings and quick to withdraw from any threat or slip away from it. Living in that constant alarm and flight makes ordinary dealings with others, and steady work, hard to keep up.
+Possible tension
+: Leaves a promising meeting early after noticing a possible danger.
 
 13. **Donkey: Patient and Obstinate**
 
@@ -262,8 +262,8 @@ Negative
 Minor Trait
 : Persistent.
 
-Major Disorder
-: Stubborn, an extreme patience joined to a deep obstinacy: the person is usually calm and persistent, but under provocation or pressure the stubbornness and inflexibility harden sharply, and adversity meets steady determination and an ever harder resistance to change.
+Possible tension
+: Holds a position under pressure after it stops serving the work.
 
 14. **Dove: Gentle and Companionable**
 
@@ -282,8 +282,8 @@ Negative
 Minor Trait
 : Agreeable.
 
-Major Disorder
-: Codependent, from leaning on companions for comfort and on others to make decisions.
+Possible tension
+: Lets a companion make a decision the person wanted to make.
 
 15. **Duck: Adaptable and Social**
 
@@ -302,8 +302,8 @@ Negative
 Minor Trait
 : Sociable.
 
-Major Disorder
-: Narcissistic, a dependence on the approval and attention of others.
+Possible tension
+: Changes a position to win approval before weighing its consequences.
 
 16. **Eagle: Merciless and Focused**
 
@@ -322,8 +322,8 @@ Negative
 Minor Trait
 : Goal-oriented.
 
-Major Disorder
-: Antisocial, a ruthless and aggressive pursuit of goals.
+Possible tension
+: Pursues a goal after others ask for the cost to be considered.
 
 17. **Falcon: Precise and Relentless**
 
@@ -342,8 +342,8 @@ Negative
 Minor Trait
 : Precise.
 
-Major Disorder
-: Obsessive, from a perfectionism that never lets up.
+Possible tension
+: Keeps correcting a task after it is good enough to use.
 
 18. **Fox: Cunning and Resourceful**
 
@@ -362,8 +362,8 @@ Negative
 Minor Trait
 : Resourceful.
 
-Major Disorder
-: Antisocial, from manipulative and deceitful behavior.
+Possible tension
+: Uses a misleading account when an honest agreement was possible.
 
 19. **Goat: Curious and Determined**
 
@@ -382,8 +382,8 @@ Negative
 Minor Trait
 : Inquisitive.
 
-Major Disorder
-: Impulsive, given to rash and restless exploring.
+Possible tension
+: Follows a new path without first telling companions where it leads.
 
 20. **Goose: Territorial and Aggressive**
 
@@ -402,8 +402,8 @@ Negative
 Minor Trait
 : Assertive.
 
-Major Disorder
-: Impulsive, from extreme aggression and a difficulty in keeping relationships steady.
+Possible tension
+: Treats a boundary dispute as a challenge that must be fought.
 
 21. **Hamster: Cautious and Hoarding**
 
@@ -422,8 +422,8 @@ Negative
 Minor Trait
 : Prudent.
 
-Major Disorder
-: Obsessive, a compulsion to gather and store far beyond need.
+Possible tension
+: Stores more than the household can keep in good condition.
 
 22. **Hawk: Observant and Swift**
 
@@ -442,8 +442,8 @@ Negative
 Minor Trait
 : Focused.
 
-Major Disorder
-: Obsessive, from a fixed attention that hardens into compulsion.
+Possible tension
+: Watches one problem so closely that another is missed.
 
 23. **Hedgehog: Defensive and Solitary**
 
@@ -462,8 +462,8 @@ Negative
 Minor Trait
 : Self-protective.
 
-Major Disorder
-: Avoidant, a liking for solitude so strong that the person keeps almost no company.
+Possible tension
+: Refuses a practical offer of help while protecting private time.
 
 24. **Horse: Free-Spirited and Independent**
 
@@ -482,8 +482,8 @@ Negative
 Minor Trait
 : Adventurous.
 
-Major Disorder
-: Aggressive, from a refusal to conform and a habit of reckless behavior.
+Possible tension
+: Leaves a shared task for a new course without warning the group.
 
 25. **Jaguar: Stealthy and Powerful**
 
@@ -502,8 +502,8 @@ Negative
 Minor Trait
 : Cunning.
 
-Major Disorder
-: Antisocial, marked by a solitary and calculating nature.
+Possible tension
+: Makes a plan alone and withholds a detail the others need.
 
 26. **Leopard: Independent and Secretive**
 
@@ -522,8 +522,8 @@ Negative
 Minor Trait
 : Independent.
 
-Major Disorder
-: Avoidant, from odd or eccentric behavior and a life kept apart from others.
+Possible tension
+: Keeps a decision private when it affects a companion too.
 
 27. **Lion: Dominant and Far-sighted**
 
@@ -542,8 +542,8 @@ Negative
 Minor Trait
 : Assertive.
 
-Major Disorder
-: Narcissistic, marked by dominance and a need for admiration.
+Possible tension
+: Takes the lead without hearing a colleague's claim.
 
 28. **Lynx: Elusive and Nocturnal**
 
@@ -562,8 +562,8 @@ Negative
 Minor Trait
 : Watchful.
 
-Major Disorder
-: Avoidant, a withdrawal from company and a preference for being alone.
+Possible tension
+: Withdraws from a conversation before a needed agreement is made.
 
 29. **Otter: Playful and Curious**
 
@@ -582,8 +582,8 @@ Negative
 Minor Trait
 : Playful.
 
-Major Disorder
-: Impulsive, a restlessness and a constant need for something to do.
+Possible tension
+: Begins another activity before the promised task is finished.
 
 30. **Owl: Mysterious and Patient**
 
@@ -602,8 +602,8 @@ Negative
 Minor Trait
 : Enigmatic.
 
-Major Disorder
-: Avoidant, an extreme turning inward and a coldness of feeling.
+Possible tension
+: Holds back a response when another person needs a clear answer.
 
 31. **Ox: Strong and Dependable**
 
@@ -622,8 +622,8 @@ Negative
 Minor Trait
 : Resilient.
 
-Major Disorder
-: Codependent, from a reliability carried too far and a dependence on routine.
+Possible tension
+: Keeps carrying a shared burden without asking the group to help.
 
 32. **Parrot: Social and Vocal**
 
@@ -642,8 +642,8 @@ Negative
 Minor Trait
 : Expressive.
 
-Major Disorder
-: Narcissistic, a constant need for attention and approval.
+Possible tension
+: Speaks over another person to hold the room's attention.
 
 33. **Pigeon: Loyal and Oriented**
 
@@ -662,8 +662,8 @@ Negative
 Minor Trait
 : Loyal.
 
-Major Disorder
-: Obsessive, from a rigid keeping of routines and loyalties.
+Possible tension
+: Keeps a familiar arrangement after those involved ask to change it.
 
 34. **Rabbit: Nervous and Quick**
 
@@ -682,8 +682,8 @@ Negative
 Minor Trait
 : Nervous.
 
-Major Disorder
-: Anxiety, a persistent fearfulness and a readiness to startle.
+Possible tension
+: Abandons an errand after a warning that has not been checked.
 
 35. **Sea Bass: Cautious and Opportunistic**
 
@@ -702,8 +702,8 @@ Negative
 Minor Trait
 : Vigilant.
 
-Major Disorder
-: Suspicious, from extreme caution and mistrust.
+Possible tension
+: Withholds trust from an ally after the agreed proof has been given.
 
 36. **Shark: Relentless and Instinctive**
 
@@ -722,8 +722,8 @@ Negative
 Minor Trait
 : Driven.
 
-Major Disorder
-: Antisocial, marked by a relentless pursuit of goals and no fellow feeling for others.
+Possible tension
+: Presses toward a goal while ignoring the cost to others.
 
 37. **Sheep: Docile and Social**
 
@@ -742,8 +742,8 @@ Negative
 Minor Trait
 : Agreeable.
 
-Major Disorder
-: Codependent, from leaning too heavily on the community and its leaders.
+Possible tension
+: Defers to a leader despite having evidence the leader needs to hear.
 
 38. **Snake: Silent and Patient**
 
@@ -762,8 +762,8 @@ Negative
 Minor Trait
 : Calm.
 
-Major Disorder
-: Avoidant, marked by withdrawal from company and by a hostility that shows only in sullen, roundabout ways.
+Possible tension
+: Shows displeasure indirectly rather than naming a specific grievance.
 
 39. **Stag: Proud and Vigilant**
 
@@ -782,8 +782,8 @@ Negative
 Minor Trait
 : Confident.
 
-Major Disorder
-: Narcissistic, marked by excessive pride and a constant guard against any threat to the person's self-esteem.
+Possible tension
+: Defends a personal slight when the group needs an answer to a practical question.
 
 40. **Sturgeon: Resilient and Steadfast**
 
@@ -802,8 +802,8 @@ Negative
 Minor Trait
 : Patient.
 
-Major Disorder
-: Avoidant, from a reserve that holds the person back from others and a strong resistance to change.
+Possible tension
+: Keeps to an old agreement after its terms no longer fit the work.
 
 41. **Trout: Swift and Wary**
 
@@ -822,8 +822,8 @@ Negative
 Minor Trait
 : Perceptive.
 
-Major Disorder
-: Anxiety, from constant watchfulness and wariness.
+Possible tension
+: Turns back from an approach before checking whether it is safe.
 
 42. **Tuna: Driven and Enduring**
 
@@ -842,8 +842,8 @@ Negative
 Minor Trait
 : Driven.
 
-Major Disorder
-: Obsessive, from a drive and persistence that never ease.
+Possible tension
+: Keeps working past an agreed stopping point and delays the group.
 
 43. **Turkey: Proud and Cautious**
 
@@ -862,8 +862,8 @@ Negative
 Minor Trait
 : Vigilant.
 
-Major Disorder
-: Suspicious, marked by caution and an excess of pride.
+Possible tension
+: Refuses another person's advice to avoid appearing uncertain.
 
 44. **Whale: Majestic and Communicative**
 
@@ -882,8 +882,8 @@ Negative
 Minor Trait
 : Sensitive.
 
-Major Disorder
-: Avoidant, from a keen sensitivity to how others regard the person and a fear of rejection.
+Possible tension
+: Does not offer a needed idea because the reception is uncertain.
 
 45. **Wolf: Cooperative and Far-sighted**
 
@@ -902,8 +902,8 @@ Negative
 Minor Trait
 : Team-oriented.
 
-Major Disorder
-: Codependent, from leaning on the group to decide and a lack of independence.
+Possible tension
+: Waits for the group to choose when a decision was entrusted to one person.
 
 1. **Badger:**
 
