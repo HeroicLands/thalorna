@@ -312,7 +312,7 @@ Its coloring and clothing make it nearly invisible in dense foliage.
 
 ### Toxin Knowledge
 
-It knows the poisons of the forest and how to take and use them.
+It knows the poisons of the forest and how to take and use them. The best known outside the forest is the canopy-dart gum, cooked from the numbing paste of the leaf-mold toad ([[lore-fnavristwald|Fauna of Vristwald]]).
 
 ### Tracking
 

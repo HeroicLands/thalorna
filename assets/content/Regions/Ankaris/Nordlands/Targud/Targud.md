@@ -47,3 +47,6 @@ Targud lives with its border. East of the forts lies burned ground where neither
 [[place-dvulgvangur|Dvulgvangur]]
 
 [[place-nulthgard|Nulthgard]]
+
+[[concoctiongear-bitterbellbait|Bitterbell Bait]]
+: the tundra root the hunters lay against the wolves at the herds

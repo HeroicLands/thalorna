@@ -199,7 +199,7 @@ The villages with pages of their own are a small sample. This roster gives sixty
 
 Vristwald exports what a forest exports. Furs above all, out of the northern taiga and worth more by
 weight than anything else the country produces; also amber, wax, honey, hides, tallow, timber and river
-fish.
+fish. The black pitch scraped from the bee hollows with the honey goes down the same rivers as a wound plaster ([[lore-fnavristwald|Fauna of Vristwald]]).
 
 And **slaves**.
 

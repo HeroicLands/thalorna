@@ -53,3 +53,6 @@ The coast keeps its own rhythm. [[place-hvarnvik|Hvarnvík]] holds the one harbo
 [[place-holafell|Holafell]]
 
 [[place-thraldholl|Thraldholl]]
+
+[[lore-aditgreen|Adit Green]]
+: the crust of the old silver adits, a wound remedy and a poison

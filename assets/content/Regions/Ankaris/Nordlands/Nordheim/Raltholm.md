@@ -39,3 +39,6 @@ The horn is the district's strain. Raltholm is asked for both men and grain, and
 
 [[place-nordheim|Nordheim]]
 : the land the kingdom holds
+
+[[concoctiongear-aditgreenpwd|Adit Green Powder]]
+: the Norgaad wound powder the apothecary dresses old sores with

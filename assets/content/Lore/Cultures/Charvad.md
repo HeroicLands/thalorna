@@ -229,6 +229,7 @@ Several things are known to no one, the Charvad included, and are not supplied h
 - [[lore-velanthclt|Velanthian]]—the farmers, the turn of their fields, the princes and the monasteries of the grain belt
 - [[skill-velanthlng|The Velanthian Language]]—the tongue the persons speak and their names are made in
 - [[doc-charvadadvguide|Charvad Adventurer's Guide]]—a stranger's way in
+- [[lore-flravelanthia|Flora of Velanthia]]—the ravine root-galls the persons gather and give leave to gather
 
 ## Glossary {#glossary}
 
