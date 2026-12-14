@@ -269,7 +269,7 @@ Marginal failure
 : the petition is returned with errors and has no effect. The filing time and the weariness are spent; the materials are not. The Game Master names the gravest missed factor, or an error in the wording if none was missed, and the petition can be refiled once it is corrected.
 
 Critical failure
-: backlash. The Lei filed comes back through the petitioner and harms him, and the subject too if the petition touched one, in proportion to the petition's size. A missed factor shapes the backlash: the building falls along the error in the plans.
+: backlash. The Lei filed comes back through the petitioner and harms him, and the subject too if the petition touched one. A missed factor shapes the backlash: the building falls along the error in the plans.
 
 ## Example: Mending a Broken Shin
 
@@ -296,11 +296,11 @@ Marginal failure
 : the petition is returned with errors. The bone is as the physician left it; the hour and the weariness are spent and the materials kept. The Game Master names the patient's fear, and the petition is refiled once he has been calmed and has consented. Earth's record falls a little.
 
 Critical failure
-: backlash. The knitting runs past the break into the knee and locks it, the Wandwo suffers in proportion to the petition, and Earth's record falls a great deal.
+: backlash. The knitting runs past the break into the knee and locks it, the Wandwo suffers the backlash, and Earth's record falls a great deal.
 
 ## Example: Reinforcing a Wall
 
-Along [[place-tantsouwall|the Palewall]] a garrison stands every five miles, and Wandwo serve at each one to reinforce the wall and back the soldiers against an attack on their stretch of it. A garrison short of sorcerers calls more from its neighbors by smoke or fire.
+Along [[place-tantsouwall|the Palewall]] a garrison stands at short intervals, and Wandwo serve at each one to reinforce the wall and back the soldiers against an attack on their stretch of it. A garrison short of sorcerers calls more from its neighbors by smoke or fire.
 
 An assault is coming against one section. The garrison's Wandwo asks that the section hold against it for one watch: Earth, the domain of persistence, as the source, the end a fixed time. The garrison's builder reads the ground beneath the section, the old breach filled with rubble and the weight of the fighting platform; the Wandwo writes both in, chalks the petition along the foot of the wall and files it with the garrison's materials while his apprentice holds the lamp. On a success the section resists the attack for the watch, and the Game Master describes how the particular assault is impeded. The petition holds one section for one watch; it repairs nothing and makes nothing invulnerable.
 
