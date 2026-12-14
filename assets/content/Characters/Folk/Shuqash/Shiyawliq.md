@@ -47,7 +47,7 @@ Shiyawliq, Clear Sea, is the chief of [[place-shuqwil|Bead Place]], the largest 
 
 She is fifteen now, tall for her age, and quicker than the island's canoe masters find comfortable. Shuqwil has little water and almost no wood, and everything it eats that the sea does not give it comes over from the mainland by canoe. The canoe masters who carry it would like a larger share of the cargoes, and every spring one of them tests her: a late crossing, a higher price, a cargo of wood that comes short. She has answered each test so far, twice by going over their heads to the chief of [[place-kulaywil|Canoe Place]], [[being-shuqkanan|Shuqkanan]], which won her the cargo and cost her a favor.
 
-A party that can paddle, or that owns a canoe outside the brotherhood's reach, is worth a great deal to her, and she knows it. She is careful not to say so to anyone of the [[affiliation-canoekin|Canoe Kin]].
+A party that can paddle, or that owns a canoe outside the Kin's reach, is worth a great deal to her, and she knows it. She is careful not to say so to anyone of the [[affiliation-canoekin|Canoe Kin]].
 
 ## Background
 
@@ -77,7 +77,7 @@ She is fifteen, and a man who does not respect her youth is not afraid of her; s
 
 [[being-ayulchim|Ayulchim]], the town's counter, who held her beads for three winters.
 
-- [[being-ayulnush|Ayulnush]]: a young paddler of Shiyawlesh's crew who has said in the brotherhood's hearing that the crossing costs the town too much, and who knows the channel well enough to paddle another way across.
+- [[being-ayulnush|Ayulnush]]: a young paddler of Shiyawlesh's crew who has said in the Kin's hearing that the crossing costs the town too much, and who knows the channel well enough to paddle another way across.
 
 ### Patrons
 
@@ -93,6 +93,6 @@ The canoe masters of Bead Island, first among them [[being-shiyawlesh|Shiyawlesh
 
 ## Plot Hooks
 
-1. **A canoe outside the brotherhood.** Shiyawliq quietly asks a party that owns a canoe outside the Canoe Kin's reach to carry wood to Bead Island through a winter of storms. The party needs someone who knows the channel, and Ayulnush of the Canoe Kin is the one who might paddle it, at the cost of his oath.
+1. **A canoe outside the Kin.** Shiyawliq quietly asks a party that owns a canoe outside the Canoe Kin's reach to carry wood to Bead Island through a winter of storms. The party needs someone who knows the channel, and Ayulnush of the Canoe Kin is the one who might paddle it, at the cost of his oath.
 2. **A favor owed.** Shiyawliq went over the canoe masters' heads to Shuqkanan twice and owes her a favor. Shuqkanan names it: bring the headman of Oak Place, Ayullesh, to her fire. Shiyawliq asks the party to help her pay it.
 3. **The spring test.** Shiyawlesh tests the young chief this spring with a late crossing, and the town is hungry. She asks the party to bring the canoe in on her terms, and Ayulchim counts the cargo beside her.

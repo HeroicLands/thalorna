@@ -122,7 +122,7 @@ data:
     - form: "tumai"
       class: n
       field: "Sea, shore and sky"
-      gloss: "the west; where the sun and the dead go down"
+      gloss: "the west; where the sun goes down"
       concept: west
       source: {kind: coined}
     - form: "lumuq"
@@ -350,11 +350,6 @@ data:
       field: "Oak and acorn"
       gloss: "an acorn granary: a woven store on legs, out of the reach of mice"
       source: {kind: coined}
-    - form: "lipush"
-      class: n
-      field: "Oak and acorn"
-      gloss: "the dream drink, brewed from a thorn-apple root"
-      source: {kind: coined}
     - form: "alsiliq"
       class: n
       field: "Oak and acorn"
@@ -459,7 +454,7 @@ data:
     - form: "hamil"
       class: n
       field: "Canoe, bead and house"
-      gloss: "a strand of beads, measured once around the hand"
+      gloss: "a strand of beads, as long as a grown forearm"
       source: {kind: coined}
     - form: "kulai"
       class: n
@@ -530,12 +525,12 @@ data:
     - form: "tishal"
       class: n
       field: "Canoe, bead and house"
-      gloss: "paint; a painting on a rock"
+      gloss: "paint"
       source: {kind: coined}
     - form: "kulayash"
       class: n
       field: "Canoe, bead and house"
-      gloss: "the Canoe Kin, the hereditary brotherhood that alone builds and sails the plank canoes; one of its members"
+      gloss: "the Canoe Kin, the plank holders who alone build, own and sail the plank canoes; one of its members"
       built: ["kulai", "-ash"]
       source: {kind: coined}
     - form: "alkulai"
@@ -877,7 +872,7 @@ data:
     - form: "tuwai"
       class: n
       field: "Sky keepers and rites"
-      gloss: "a soul; one of the dead on the way west"
+      gloss: "a soul; one of the dead"
       source: {kind: coined}
     - form: "mul"
       class: v
@@ -894,13 +889,13 @@ data:
     - form: "hipalshuq"
       class: n
       field: "Sky keepers and rites"
-      gloss: "a crossing strand: the beads a person keeps apart all their life to pay their passage to the Far Island"
+      gloss: "a crossing strand: the beads a person keeps apart all their life and gives to the sea at death, to pay their way up into the sky"
       built: ["hipal", "shuq"]
       source: {kind: coined}
     - form: "altiyup"
       class: n
       field: "Sky keepers and rites"
-      gloss: "an astronomer-priest, a sworn keeper of the sky, the days and the measure"
+      gloss: "an astronomer-priest, a keeper of the sky, the days, the tides and the measure"
       built: ["al-", "tiyup"]
       source: {kind: coined}
     - form: "pilikin"
@@ -914,12 +909,6 @@ data:
       field: "Sky keepers and rites"
       gloss: "a sorcerer: one who sends sickness to collect a debt that was never owed"
       built: ["al-", "pashaq"]
-      source: {kind: coined}
-    - form: "sitiq tahai"
-      class: n
-      field: "Sky keepers and rites"
-      gloss: "the Morning Star, the eldest star, who plays the Sun for the year's lives at midwinter"
-      built: ["sitiq", "tahai"]
       source: {kind: coined}
     - form: "hilaq"
       class: n
@@ -5874,10 +5863,6 @@ data:
     - {name: Oak Valleys, tongue: translation}
     - {name: shuq siwaq, tongue: shuqash, kind: place, built: [shuq, siwaq]}
     - {name: Bead Island, tongue: translation}
-    - {name: tishal hapuq, tongue: shuqash, kind: place, built: [tishal, hapuq]}
-    - {name: Painted Cave, tongue: translation}
-    - {name: hikiw siwaq, tongue: shuqash, kind: place, built: [hikiw, siwaq]}
-    - {name: Far Island, tongue: translation}
     - {name: tiyup tahai, tongue: shuqash, built: [tiyup, tahai]}
     - {name: Sky Elder, tongue: translation}
     - {name: tiyup pilikin, tongue: shuqash, built: [tiyup, pilikin]}
@@ -5885,7 +5870,7 @@ data:
     - {name: Canoe Kin, tongue: translation}
     - {name: Measure of Kulaiwil, tongue: translation}
     - {name: Paddle of Shiyawkal, tongue: translation}
-    - {name: Holding of the Sun, tongue: translation}
+    - {name: Reckoning, tongue: translation}
     - {name: First Crossing, tongue: translation}
     - {name: Acorn Gathering, tongue: translation}
     - {name: Feast of Strands, tongue: translation}
@@ -5972,7 +5957,7 @@ Every town of the Shell-Bead People speaks the Shuqash Language, from the drilli
 
 The tongue is related to nothing spoken by the [[affiliation-kelwanuk|Cedar People]] to the north or the [[affiliation-teyumi|Turquoise People]] over the mountains, and the south has never heard it. Cedar and Turquoise traders bargain with signs, numbers and a few dozen words, and the first words they learn are the numbers, _shuq_, a bead, and _hamil_, a strand.
 
-Nobody writes it. The Shell-Bead People keep their counts, their songs and their law in memory, and the paintings on the walls of their caves keep visions and days, never words.
+Nobody writes it. The Shell-Bead People keep their counts, their songs and their law in memory, and the astronomer-priests' day cord keeps the days, never words.
 
 ## How the Shuqash Language sounds
 
@@ -6046,11 +6031,11 @@ Numbers count by tens: _hika_, _shimu_, _kalaq_, _suyuk_, _matish_, one to five;
 
 ## Script and Literacy
 
-The Shuqash Language has no script. A counter who must hold a large number until a feast ties knots in a cord, one knot for each ten strands; the knots hold the number, and the counter holds what it was for. The astronomer-priests paint suns, wheels and sky beings on the walls of their caves, and a painting may mark a day or keep a vision. None of these marks writes a word.
+The Shuqash Language has no script. A counter who must hold a large number until a feast ties knots in a cord, one knot for each ten strands; the knots hold the number, and the counter holds what it was for. The astronomer-priests keep the year on the day cord, a bead for every day, and move a knot along it at each dawn. None of these marks writes a word.
 
 ## Naming Traditions
 
-A child is named on its fourth day by an astronomer-priest, who reads the sky of the night it was born and joins a being of the sky or the sea to an act: _Ayulchim_, Moon Rising, _Sitiqnush_, Star Walking. A family that dislikes the name may pay for a second reading. The name is the one a person uses for life. A person away from home adds the town: _Sitiqnush of Tikoq Hipai_.
+A child is named by its mother's mother on the day she gives it its first bead, and the name joins a thing of the sky or the sea to an act: _Ayulchim_, Moon Rising, _Sitiqnush_, Star Walking. The name is the one a person uses for life. A person away from home adds the town: _Sitiqnush of Tikoq Hipai_.
 
 ### Name Lists
 
@@ -6118,7 +6103,7 @@ ORDER BY position
 
 ### Sea, shore and sky
 
-The four quarters are named for what lies in them: _tikoq_, the north, is the raiders' quarter, and _tumai_, the west, is where the sun and the dead go down.
+The four quarters are named for what lies in them: _tikoq_, the north, is the raiders' quarter, and _tumai_, the west, is where the sun goes down.
 
 ```sql
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss", built_text AS "Built from"
@@ -6185,7 +6170,7 @@ ORDER BY position
 
 ## Making names {#making-names}
 
-**A person** carries two words set together, given by an astronomer-priest from the sky of the birth night: _ayulchim_ is _ayul_, the moon, and _chim_, to rise. **A place** names what it is or what is there: _-wil_ makes a place of a thing, so Kulaiwil is _kulai_, a canoe, and _-wil_, Canoe Place, and two words side by side name a stretch of coast or country, as _shuq halaq_, the Bead Coast, and _tulish lumuq_, the Oak Valleys. **A body of people** takes _-ash_: _kulayash_ are the Canoe Kin.
+**A person** carries two words set together, given by the mother's mother with the first bead: _ayulchim_ is _ayul_, the moon, and _chim_, to rise. **A place** names what it is or what is there: _-wil_ makes a place of a thing, so Kulaiwil is _kulai_, a canoe, and _-wil_, Canoe Place, and two words side by side name a stretch of coast or country, as _shuq halaq_, the Bead Coast, and _tulish lumuq_, the Oak Valleys. **A body of people** takes _-ash_: _kulayash_ are the Canoe Kin.
 
 **The people** are _shuqash_, the people of the bead, and the name these pages give them is the Shell-Bead People. The valleys call themselves _tulishash_, the oak people, and the coast calls them _kowiqash_, the acorn people. The south has no name for them.
 

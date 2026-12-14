@@ -3,7 +3,7 @@ shortcode: kulaynush
 name: {full: Kulainush}
 type: being
 subType: npc
-description: The Keeper of the Store of the Canoe Kin at Kulaiwil, an old master sewer who pays the brotherhood's drowned, crippled and widowed from the only common store on the coast.
+description: The Keeper of the Store of the Canoe Kin at Kulaiwil, an old master sewer who pays the Kin's drowned, crippled and widowed from the only common store on the coast.
 tags: [generated]
 data:
   icon: icon-person
@@ -43,15 +43,15 @@ Kulainush is a 66-year-old man who stands 5'5" tall with a medium build. He has 
 
 # Dossier {#dossier}
 
-Kulainush, Canoe Walking, is a master sewer (_alsulik_) of the [[affiliation-canoekin|Canoe Kin]] and the brotherhood's **Keeper of the Store**, in the long reed house at the east end of the beach at [[place-kulaywil|Canoe Place]] where the [Paddle of Shiyawkal]{.name data-type="lore/custom"} hangs above the hearth. Every voyage of the brotherhood pays a share of its cargo into the store, and Kulainush pays from it, for life, any brother drowned, crippled or too old to paddle, and his widow and his children after him. It is the only common store on the coast of the [[affiliation-shuqash|Shell-Bead People]], and it is a great part of why no chief commands the brotherhood.
+Kulainush, Canoe Walking, is a master sewer (_alsulik_) of the [[affiliation-canoekin|Canoe Kin]] and the Kin's **Keeper of the Store**, in the long reed house at the east end of the beach at [[place-kulaywil|Canoe Place]] where the [Paddle of Shiyawkal]{.name data-type="lore/custom"} hangs above the hearth. Every voyage of the Kin pays a share of its cargo into the store, and Kulainush pays from it, for life, any holder or paddler drowned, crippled or too old to paddle, and the family left behind. It is the only common store on the coast of the [[affiliation-shuqash|Shell-Bead People]], and it is a great part of why no chief commands the Kin.
 
-He is sixty-six and has not paddled to the islands in ten years. His hands still fit a bow plank better than any but two of the master sewers, and he sits with the others to judge a brother. He has voted twice to make a man a Broken Canoe, and he pays the families of both from the store, because the oath protects the art and not the men who break it.
+He is sixty-six and has not paddled to the islands in ten years. His hands still fit a bow plank better than any but two of the master sewers, and he sits with the others to judge a holder. He has voted twice to make a man a Broken Canoe, and he pays the families of both from the store, because the oath protects the art and not the men who break it.
 
-The chief of Kulaiwil, [[being-shuqkanan|Shuqkanan]], would like the store's beads in her storehouse at a good rate of keeping, and he has refused her three times. A party can meet him at the brotherhood's house, where he hears requests for crossings and for canoes, and a party that brings home the body of a drowned brother, or news of one, is owed by the store and paid.
+The chief of Kulaiwil, [[being-shuqkanan|Shuqkanan]], would like the store's beads in her storehouse at a good rate of keeping, and he has refused her three times. A party can meet him at the Kin's house, where he hears requests for crossings and for canoes, and a party that brings home the body of a drowned holder, or news of one, is owed by the store and paid.
 
 ## Background
 
-He took the oath of the Canoe Kin as a boy in the long reed house at Canoe Place and learned the bow plank behind the reed-mat screen, where nobody outside the brotherhood walks. He became a master sewer and, in time, the Keeper of the Store, paying from the common store the brothers the voyages leave drowned, crippled or too old.
+He took the oath of the Canoe Kin with his first plank in the long reed house at Canoe Place and learned the bow plank behind the reed-mat screen, where nobody who holds no plank walks. He became a master sewer and, in time, the Keeper of the Store, paying from the common store the holders and paddlers the voyages leave drowned, crippled or too old.
 
 ## Psyche
 
@@ -61,7 +61,7 @@ Patient, exact and unhurried, an old sewer who counts a debt the way he counts a
 
 ### Motivation
 
-He wants no brother's widow left to her kin while the store holds a strand.
+He wants no holder's widow left to her kin while the store holds a strand.
 
 ### Strengths
 
@@ -75,13 +75,13 @@ He is stubborn about the oath and cannot bring himself to bargain with the chief
 
 ### Companions
 
-The master sewers of the Canoe Kin who sit with him to judge a brother, and the canoe masters of the brotherhood, [[being-shiyawlesh|Shiyawlesh]] among the greediest.
+The master sewers of the Canoe Kin who sit with him to judge a holder, and the canoe masters of the Kin, [[being-shiyawlesh|Shiyawlesh]] among the greediest.
 
-- [[being-ayulnush|Ayulnush]]: a young brother of Shiyawlesh's crew, sworn and with his seam sewn, who may be brought before the master sewers for paddling the young chief's other way across.
+- [[being-ayulnush|Ayulnush]]: a young holder of Shiyawlesh's crew, sworn and holding one plank, who may be brought before the master sewers for paddling the young chief's other way across.
 
 ### Patrons
 
-The brotherhood, whose cargo shares fill the store.
+The Kin, whose cargo shares fill the store.
 
 ### Enemies
 
@@ -94,7 +94,7 @@ The brotherhood, whose cargo shares fill the store.
 
 ## Plot Hooks
 
-1. **A drowned brother.** A party that brings home the body of a drowned brother of the Canoe Kin, or news of one, is owed by the store and paid.
-2. **A crossing.** Kulainush hears requests for crossings and for canoes at the brotherhood's house. A party that needs a canoe asks him.
+1. **A drowned holder.** A party that brings home the body of a drowned holder of the Canoe Kin, or news of one, is owed by the store and paid.
+2. **A crossing.** Kulainush hears requests for crossings and for canoes at the Kin's house. A party that needs a canoe asks him.
 3. **The chief's offer.** Shuqkanan offers the store a good rate of keeping a fourth time, and Kulainush asks the party what other peoples do with a common store.
-4. **A canoe outside the brotherhood.** Shiyawlesh asks the brotherhood to judge whoever paddles a canoe hired for the young chief outside it, and Kulainush must decide whether the oath reaches a stranger. If the paddler is Ayulnush, a sworn brother, the oath reaches him, and Kulainush must decide whether crossing for the island's own chief is teaching the art to an outsider.
+4. **A canoe outside the Kin.** Shiyawlesh asks the Kin to judge whoever paddles a canoe hired for the young chief outside it, and Kulainush must decide whether the oath reaches a stranger. If the paddler is Ayulnush, a sworn holder, the oath reaches him, and Kulainush must decide whether crossing for the island's own chief is teaching the art to an outsider.

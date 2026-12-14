@@ -3,7 +3,7 @@ shortcode: hipalhalaq
 name: {full: Crossing Shore, shuq: [hipal halaq]}
 type: place
 subType: settlement
-description: "The Crossing Shore: a small town on the westernmost headland of the Bead Coast, where the souls of the dead go down to the sea and the astronomer-priests sing them across."
+description: "The Crossing Shore: a small town above a long rock shelf at the east end of the Bead Coast's channel, where the astronomer-priests send strands after the dead whose own were too short."
 tags: [village]
 data:
   culture: shuqashclt
@@ -14,30 +14,30 @@ data:
   market: local
   government: shuqash
   packFolder: shuqash
-  notes: "The Crossing Shore: a small town on the westernmost headland of the Bead Coast, where the souls of the dead go down to the sea and the astronomer-priests sing them across."
+  notes: "The Crossing Shore: a small town above a long rock shelf at the east end of the Bead Coast's channel, where the astronomer-priests send strands after the dead whose own were too short."
 ---
 
 ## Overview {#overview}
 
-Where the Bead Coast turns north, a high headland of dark rock runs out into the open ocean, and the wind never stops. On the sheltered side of it, above a small cove, stands Hipal Halaq, the Crossing Shore, a town of about 600 people. Every one of the [[affiliation-shuqash|Shuqash]], the Shell-Bead People, expects to pass through it once, three days after death, on the way to the Far Island.
+At the east end of the channel, past [Pitashwil]{.name data-type="place/settlement"}, a shelf of flat dark rock runs out from the shore farther than anywhere else on the coast, and at the lowest tides a person can walk out on it for most of an hour. Above it stands Hipal Halaq, the Crossing Shore, a town of about 600 people. The [[affiliation-shuqash|Shuqash]], the Shell-Bead People, give their own dead to the sea at their own towns' beaches; they come here for the dead whose crossing strands were too short.
 
-## The Point
+## The Shelf
 
-A path runs from the town along the top of the headland to its tip. Halfway along it is a pool in the rocks where the souls are said to bathe, and at the tip is a flat ledge above the surf, the place where the souls go down to the canoe of the dead. Sea lions haul out on the rocks below the ledge and bark day and night. The people of the [[place-shuqhalaqrgn|Bead Coast]] hold that they are the souls who could not pay their fare, and nobody hunts them here.
+At the seaward end of the shelf a ridge of rock stands above even the highest tide. The astronomer-priests teach that the ebb runs out farther here than anywhere on the [[place-shuqhalaqrgn|Bead Coast]], so that a strand sent from the ridge at the top of the flood has the longest ebb to carry it up to the sky.
 
-The living go out to the ledge for the [Feast of Strands]{.name data-type="lore/gathering"}. Families from every town bring beads, the astronomer-priests sing the names of the dead, and for each name they were paid to send they throw a strand from the ledge into the surf. The town feeds and houses the mourners, and the mourners pay for it.
+The living come out to the ridge for the [Feast of Strands]{.name data-type="lore/gathering"}, in the days after the Reckoning. Families from every town bring beads for dead whose strands were short, canoes carry the priests the short way out to the ridge at the flood, a trip inside the kelp that the winter storms do not stop, and for each dead person they were paid to send the priests call the name across the water and send a strand into the sea. The town feeds and houses the mourners, and the mourners pay for it.
 
 ## The Town
 
-Hipal Halaq is a fishing town that lives on the dead. Its chief, [[being-tiyuplesh|Tiyuplesh]], Sky Running, keeps the path, the pool and the ledge, and takes a bead in ten of every mourner's gift, as any chief takes from a cargo landed on his beach. The astronomer-priests keep a house at the landward end of the path, and the town's best houses stand nearest it.
+Hipal Halaq is a fishing town that lives on the dead. Its chief, [[being-tiyuplesh|Tiyuplesh]], Sky Running, keeps the path down to the shelf and the canoes that go out to the ridge, and takes a bead in ten of every mourner's gift, as any chief takes from a cargo landed on his beach. The astronomer-priests keep a house at the head of the path, and the town's best houses stand nearest it.
 
-:::secret {title="The strands in the surf"}
-The strands thrown from the ledge land on a rock shelf that the lowest tides of the year uncover. Every winter the town's divers bring up what the surf has not scattered, and the chief and the astronomer-priests of the house divide it. Tiyuplesh holds that the strands have already paid for the crossing by the time they reach the shelf, and that what the sea leaves is the town's. The Sky Elder knows of the practice and has not stopped it. The dives are made at night, and the secret is the town's most valuable possession: the Feast of Strands, and the priests' fees for it, depend on every family believing that its strands went across with its dead.
+:::secret {title="The strands on the shelf"}
+The strands sent from the ridge settle in the pools of the shelf, which the lowest tides of the year uncover. Every winter the town's divers bring up what the surf has not scattered, and the chief and the astronomer-priests of the house divide it. A strand given to the sea is never dived for, and taking one back is stealing a crossing strand, which is punished by death. Tiyuplesh holds that the strands have already paid for the crossing by the time they settle on the shelf, and that what the sea leaves is the town's. The Sky Elder knows of the practice and has not stopped it. The dives are made at night, and the secret is the town's most valuable possession: the Feast of Strands, and the priests' fees for it, depend on every family believing that its strands went up with its dead.
 :::
 
 ## The Failing or the Quarrel {#present}
 
-Hipal Halaq lives on the Feast of Strands. Families from every town come to the ledge, the town feeds and houses the mourners, and the mourners pay for it. [[being-tiyuplesh|Tiyuplesh]] takes a bead in ten of every mourner's gift, and the town's best houses stand nearest the astronomer-priests' house at the landward end of the path. The town has no other trade to speak of, and the sea lions that bark below the ledge are left alone.
+Hipal Halaq lives on the Feast of Strands. Families from every town come to the ridge, the town feeds and houses the mourners, and the mourners pay for it. [[being-tiyuplesh|Tiyuplesh]] takes a bead in ten of every mourner's gift, and the town's best houses stand nearest the astronomer-priests' house at the head of the path. The town has no other trade to speak of.
 
 ## See Also {#see-also}
 
@@ -50,5 +50,5 @@ Hipal Halaq lives on the Feast of Strands. Families from every town come to the 
 [[place-shuqhalaqrgn|Bead Coast]]
 : the coast, the channel and the islands
 
-[[scenario-cupbasketprice|A Cup for the Price of a Basket]]{.show}
+[[scenario-cupbasketprice|A Day for the Price of a Basket]]{.show}
 : a scenario set here

@@ -47,13 +47,13 @@ Shiyawlesh, Sea Running, is a canoe master (_alkulai_) of the [[affiliation-cano
 
 He is thirty-eight, strong, cheerful and openly greedy, and he does not think of himself as a villain. The town's chief, [[being-shiyawliq|Shiyawliq]], is fifteen, and every spring he tests her: a crossing put off a few days, a price raised, a cargo of wood a few bundles short. Twice she has gone over his head to the chief of [[place-kulaywil|Canoe Place]] and won. He respects her more for it and has not stopped. The town's counter, [[being-ayulchim|Ayulchim]], counts every cargo he lands, and he has never caught her out.
 
-A party that wants to reach Bead Island hires him or one of his brothers; he takes passengers for strands and decides who comes aboard. A party that offers the young chief another way to bring her wood across makes an enemy of every canoe master on the island, and Shiyawlesh first.
+A party that wants to reach Bead Island hires him or one of his fellow holders; he takes passengers for strands and decides who comes aboard. A party that offers the young chief another way to bring her wood across makes an enemy of every canoe master on the island, and Shiyawlesh first.
 
-His brothers of the Canoe Kin carry for him as he carries for them, and the brotherhood expects him to keep the island's price where it is. If the young chief finds another way across, his brothers' canoes sit idle first, and he pushes her partly because he cannot be seen to let her go.
+His fellow holders of the Canoe Kin carry for him as he carries for them, and the Kin expects him to keep the island's price where it is. If the young chief finds another way across, his fellow holders' canoes sit idle first, and he pushes her partly because he cannot be seen to let her go.
 
 ## Background
 
-He is a Bead Island man who took the oath of the Canoe Kin as a youth and learned the crossings between the island and the mainland, carrying the wood, acorns and meat the town cannot grow. He rose to a plank canoe of his own and now carries more than any other master of the island.
+He is a Bead Island man who took the oath of the Canoe Kin with his first plank as a youth and learned the crossings between the island and the mainland, carrying the wood, acorns and meat the town cannot grow. He rose to the keel plank of a canoe of his own and now carries more than any other master of the island.
 
 ## Psyche
 
@@ -77,13 +77,13 @@ He tests every chief he serves, and the tests are petty enough to cost him the g
 
 ### Companions
 
-His brothers of the Canoe Kin, who crew the canoes he commands.
+His fellow holders of the Canoe Kin, who crew the canoes he commands.
 
-- [[being-ayulnush|Ayulnush]]: the best young paddler on the island, a sworn brother in his crew whom he praises, and whose mother's house went hungry the winter the canoes sat ashore.
+- [[being-ayulnush|Ayulnush]]: the best young paddler on the island, a sworn holder in his crew whom he praises, and whose mother's house went hungry the winter the canoes sat ashore.
 
 ### Patrons
 
-The master sewers of the brotherhood, who back his claim to the island's cargoes, [[being-kulaynush|Kulainush]] first among them: Kulainush keeps the brotherhood's store and sits in judgment of a brother.
+The master sewers of the Kin, who back his claim to the island's cargoes, [[being-kulaynush|Kulainush]] first among them: Kulainush keeps the Kin's store and sits in judgment of a holder.
 
 ### Enemies
 
@@ -96,6 +96,6 @@ The master sewers of the brotherhood, who back his claim to the island's cargoes
 
 ## Plot Hooks
 
-1. **Passage to Bead Island.** A party that wants to reach Bead Island hires Shiyawlesh or one of his brothers, and he decides who comes aboard.
+1. **Passage to Bead Island.** A party that wants to reach Bead Island hires Shiyawlesh or one of his fellow holders, and he decides who comes aboard.
 2. **A cargo short.** Shiyawlesh lands a cargo of wood a few bundles short, and the young chief asks the party to learn where the bundles went. Ayulchim counted the cargo as it landed and asks the same, and Shiyawlesh hires a party of his own.
-3. **Another way across.** A party that offers the young chief another way to bring her wood across makes an enemy of every canoe master on the island, and Shiyawlesh first. He asks the brotherhood to judge whoever paddles it, and Kulainush must decide whether the oath reaches a stranger. The one brother who knows the channel and might paddle it is Ayulnush, of his own crew.
+3. **Another way across.** A party that offers the young chief another way to bring her wood across makes an enemy of every canoe master on the island, and Shiyawlesh first. He asks the Kin to judge whoever paddles it, and Kulainush must decide whether the oath reaches a stranger. The one holder who knows the channel and might paddle it is Ayulnush, of his own crew.

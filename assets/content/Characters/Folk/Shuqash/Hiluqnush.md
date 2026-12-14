@@ -3,7 +3,7 @@ shortcode: hiluqnush
 name: {full: Hiluqnush}
 type: being
 subType: npc
-description: "A master sewer of the Canoe Kin at Kulaiwil, who shapes the bow planks behind the reed screen and sits with the other master sewers to judge a brother."
+description: "A master sewer of the Canoe Kin at Kulaiwil, who shapes the bow planks behind the reed screen and sits with the other master sewers to judge a holder."
 tags: []
 data:
   icon: icon-person
@@ -43,13 +43,13 @@ Hiluqnush is a 58-year-old man who stands 5'5" tall with a medium build. He has 
 
 # Dossier {#dossier}
 
-**Age 58. Master sewer of the Canoe Kin. Wants the art kept inside the brotherhood.**
+**Age 58. Master sewer of the Canoe Kin. Wants the art kept inside the Kin.**
 
-Hiluqnush, Sews the Bow, is one of the master sewers (_alsulik_) of the [[affiliation-canoekin|Canoe Kin]] at [[place-kulaywil|Canoe Place]], the few dozen canoe masters who know how the bow and keel planks of a plank canoe are shaped and fitted. Every new canoe of the brotherhood is built under one of them, behind the screen of reed mats in the yard, and Hiluqnush has built more of them than any sewer living. When a brother is accused, he sits with the other master sewers to judge him.
+Hiluqnush, Sews the Bow, is one of the master sewers (_alsulik_) of the [[affiliation-canoekin|Canoe Kin]] at [[place-kulaywil|Canoe Place]], the few dozen canoe masters who know how the bow and keel planks of a plank canoe are shaped and fitted. Every new canoe of the Kin is built under one of them, behind the screen of reed mats in the yard, and Hiluqnush has built more of them than any sewer living. When a holder is accused, he sits with the other master sewers to judge him.
 
 ## Background
 
-He was presented to the brotherhood at twelve, sewed his seam, paddled to Bead Island in his father's crew and swore on the [Paddle of Shiyawkal]{.name data-type="lore/custom"}. He owned his own canoe at twenty-five and was taken behind the screen at thirty. He has sat in judgment on two Broken Canoes, and he broke up the canoe of the second with his own adze on the beach.
+He was given a plank of his father's canoe at coming of age, paddled to Bead Island in its crew, swore on the [Paddle of Shiyawkal]{.name data-type="lore/custom"} and sewed his first seam the next winter. He bought the keel plank of his own canoe at twenty-five and was taken behind the screen at thirty. He has sat in judgment on two Broken Canoes, and he counted the beads himself when the other holders bought back the second man's planks.
 
 ## Psyche
 
@@ -59,7 +59,7 @@ He is gruff, careful and slow to praise, and he talks to the planks more than to
 
 ### Motivation
 
-He wants the art of the plank canoe kept inside the brotherhood, because the brotherhood lives on it.
+He wants the art of the plank canoe kept inside the Kin, because the Kin lives on it.
 
 ### Strengths
 
@@ -78,11 +78,11 @@ He suspects every stranger in the yard of wanting the art, and he has driven off
 
 ### Patrons
 
-None. The brotherhood answers to no chief.
+None. The Kin answers to no chief.
 
 ### Enemies
 
-Any man outside the brotherhood who builds a plank canoe.
+Anyone outside the Kin who builds a plank canoe.
 
 ### Affiliations
 
@@ -91,5 +91,5 @@ Any man outside the brotherhood who builds a plank canoe.
 
 ## Plot Hooks
 
-1. **The canoe up the coast.** A plank canoe nobody in the brotherhood built has been seen beached at a northern town, and Hiluqnush wants it found, and its builder named, before the [First Crossing]{.name data-type="lore/gathering"}.
+1. **The canoe up the coast.** A plank canoe nobody in the Kin built has been seen beached at a northern town, and Hiluqnush wants it found, and its builder named, before the [First Crossing]{.name data-type="lore/gathering"}.
 2. **A buyer.** Hiluqnush has a finished canoe and no buyer he trusts, and a party that wants one has to persuade him that it does not mean to take it apart.

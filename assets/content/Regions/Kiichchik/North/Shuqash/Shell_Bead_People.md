@@ -14,7 +14,7 @@ data:
   governance:
     model: oligarchy
     summary: >-
-      No town rules another. Each town is ruled by a hereditary chief of its chief's kin, who holds its beads, gives its feasts, pays its debts and tries its cases with its counter. The Canoe Kin, who alone build and sail the plank canoes, and the astronomer-priests, who keep the sky and the Measure, reach across every town and answer to none of its chiefs.
+      No town rules another. Each town is ruled by a hereditary chief of its chief's kin, who holds its beads, gives its feasts, pays its debts and tries its cases with its counter. The Canoe Kin, the plank holders who alone build and sail the plank canoes, and the astronomer-priests, who keep the sky and the Measure, reach across every town and answer to none of its chiefs.
     ranks:
       - level: 0
         title: tutuq
@@ -27,24 +27,24 @@ data:
       - level: 2
         title: hilaqash
         description: >-
-          Chief's kin: of the lineage a town takes its chiefs from, rich enough to give feasts and pay the debts of others, and the families from which the astronomer-priests are drawn.
+          Chief's kin: of the lineage a town takes its chiefs from, rich enough to give feasts and pay the debts of others, and the families who can lend the priests' house the beads that go with a child.
       - level: 3
         title: hilaq
         description: >-
           A town chief: named heir by the dying chief and accepted by the town at a first feast, who holds the town's beads and storehouse, gives its feasts and answers for its debts.
     offices:
       alpilik: >-
-        Counter: a townsperson or one of the chief's kin who keeps the town's count of beads, debts and gifts in memory, recites it at every feast and at every grave, and checks the town's measuring cord at midwinter.
+        Counter: a townsperson or one of the chief's kin who keeps the town's count of beads, debts and gifts in memory, recites it at every feast and at every grave, carries the crossing strands of the town's dead into the sea, and checks the town's measuring cord at the Reckoning.
       altuku: >-
         Herald: one of the chief's kin who carries the chief's word to other towns, announces feasts, names gifts and faults aloud, and proclaims a new chief.
       alkulai: >-
-        Canoe master: a man of the Canoe Kin who owns a plank canoe, commands its crew of eight to twelve, and pays the brotherhood's store a share of every voyage.
+        Canoe master: the holder of a plank canoe's keel plank, who commands the canoe and its crew of eight to twelve, and pays the Canoe Kin's store a share of every voyage.
       alsulik: >-
         Master sewer: a canoe master of long standing whom the Canoe Kin trust with the fitting of a canoe's bow and keel planks, the part of the art taught to no one else.
       altiyup: >-
-        Astronomer-priest: one of the chief's kin who has paid the society's entry and learned the sky, and who names children, keeps the calendar, paints the caves and gives the dream drink.
+        Astronomer-priest: one of the chief's kin given to the priests' house for life with a loan of forty strands, who has learned the sky and the tides, keeps the calendar and the day cord, and names the days and the tides for every launch and every first shell.
       tiyup tahai: >-
-        Sky Elder: the eldest astronomer-priest, who sits at Kulaiwil, keeps the Measure and hears the quarrels between towns and between chiefs and priests at the Holding of the Sun.
+        Sky Elder: the eldest astronomer-priest, who sits at Kulaiwil, keeps the Measure and hears the quarrels between towns and between chiefs and priests at the Reckoning.
   seat: null
   range: [shuqhalaqrgn, tulishlumuqrgn]
   population: {actual: 350000}
@@ -88,8 +88,8 @@ data:
     plural: "Shell-Bead People"
 sohl: {system: {commonSkills: [shuqashlng]}}
 
-# terran_analog: the California coast from Point Conception to Monterey Bay, the Santa Barbara Channel and its islands, and the Central Valley and Sierra Nevada foothills behind the Coast Ranges
-# terran_analog: the Chumash above all, with the Yokuts, Salinan and Miwok of the valleys and foothills; the Canoe Kin is the Brotherhood of the Tomol, the astronomer-priests are the 'alchuklash of the 'antap society, Bead Island is Santa Cruz Island, and the Measure stands for the custom of measuring olivella strands around the hand
+# terran_analog: "Landscape: a temperate coast of summer fog and winter rain, with a sheltered island channel, kelp forests and tar seeps, behind which a coastal range divides it from an inland valley of oak savanna and reed marsh under snow mountains."
+# terran_analog: "Motifs: independent towns under hereditary chiefs bound by marriage between chiefly lineages; shell-disk money checked against a standard measure; a canoe guild held in plank shares; a priesthood of the sky and the tides that keeps the calendar and the measure."
 ---
 
 ## Overview {#overview}
@@ -100,39 +100,39 @@ They are rich, and they are rich because the sea and the oaks between them feed 
 
 ## Who Rules
 
-The town rules, and nothing rules the towns. A town (_kilaw_) is a few hundred to a few thousand people in domed reed houses along a beach or a river mouth, with a sweathouse, a dancing ground, a feathered pole on the hill above it and a chief's storehouse in the middle. Its chief (_hilaq_), a man or a woman, holds the town's beads. Every canoe that lands on the town's beach pays the chief a bead in ten of its cargo, and every household brings a share of its catch and its acorns. From that store the chief feeds the poor in a bad year, gives the feasts, pays what the town owes other towns and ransoms its people from raiders. The chief tries cases with the counter (_alpilik_) beside them, and the herald (_altuku_) carries the chief's word.
+The town rules, and nothing rules the towns. A town (_kilaw_) is a few hundred to a few thousand people in domed reed houses along a beach or a river mouth, with a dancing ground and a chief's storehouse in the middle. Its chief (_hilaq_), a man or a woman, holds the town's beads. Every canoe that lands on the town's beach pays the chief a bead in ten of its cargo, and every household brings a share of its catch and its acorns. From that store the chief feeds the poor in a bad year, gives the feasts, pays what the town owes other towns and ransoms its people from raiders. The chief tries cases with the counter (_alpilik_) beside them, and the herald (_altuku_) carries the chief's word.
 
 The office passes within the chief's kin (_hilaqash_), the town's richest lineage. A dying chief names an heir, usually a child or a sister's child, the herald proclaims the name, and the town accepts the heir by coming to the heir's first feast. A town that stays away has refused the heir, and the chief's kin must name another. That has happened in living memory at two towns, both times to an heir who had let the town's dead go without crossing strands.
 
-A chief takes several wives, each from the chief's kin of another town, and every such marriage ties two towns together. The chief of [[place-kulaywil|Kulaiwil]], [[being-shuqkanan|Shuqkanan]], Bright Bead, is a woman whose own marriage and her five daughters' marriages tie Kulaiwil to six other towns, and no chief on the coast quarrels with her lightly. That is the nearest thing the coast has to a ruler, and she rules nobody.
+A chief marries into the chief's kin of another town and marries each child into another, and every such marriage ties two towns together. The chief of [[place-kulaywil|Kulaiwil]], [[being-shuqkanan|Shuqkanan]], Bright Bead, is a woman whose own marriage and her five daughters' marriages tie Kulaiwil to six other towns, and no chief on the coast quarrels with her lightly. That is the nearest thing the coast has to a ruler, and she rules nobody.
 
 ## The Bead
 
-The beads are made on the islands, above all at [[place-shuqwil|Shuqwil]] on Bead Island, where nearly every household drills. A driller breaks the shell of a small olive snail, grinds a disk from it on a sandstone slab, drills it through with a stone point on a pump drill, and strings it. A good driller makes one strand (_hamil_) a day, a cord of beads long enough to reach once around a grown hand. The islands have little water and less wood, so they live by trading beads to the mainland for acorns, seeds, deer meat and the wood the drillers burn.
+The beads are made on the islands, above all at [[place-shuqwil|Shuqwil]] on Bead Island, where nearly every household drills. A driller breaks the shell of a small olive snail, grinds a disk from it on a sandstone slab, drills it through with a stone point on a pump drill, and strings it. A good driller makes one strand (_hamil_) a day, a cord of beads as long as a grown forearm. The islands have little water and less wood, so they live by trading beads to the mainland for acorns, seeds, deer meat and the wood the drillers burn.
 
-Every price on the coast is counted in strands, and the count holds because the strands are checked. The astronomer-priests keep the [Measure of Kulaiwil]{.name data-type="lore/custom"}, a cord of exact length, and each town's counter brings the town's measuring cord to be checked against it at the [Holding of the Sun]{.name data-type="lore/gathering"} every midwinter. A counter whose cord is found short loses the office, and the short cord is cut in front of the gathered chiefs.
+Every price on the coast is counted in strands, and the count holds because the strands are checked. The astronomer-priests keep the [Measure of Kulaiwil]{.name data-type="lore/custom"}, a cord of exact length, and each town's counter brings the town's measuring cord to be checked against it at the [Reckoning]{.name data-type="lore/gathering"} every autumn, when the first winter storm closes the sea road. A counter whose cord is found short loses the office, and the short cord is cut in front of the gathered chiefs.
 
 Beads leave the coast in two directions. The [[affiliation-kelwanuk|Cedar People]] take them north, by trade and as the [Northern Strand]{.name data-type="lore/custom"}, and a Cedar chief gives them away at his feasts as he gives copper. The [[affiliation-teyumi|Turquoise People]] take them east over the mountains and a trail of desert springs, with abalone shell for their runners, and pay in turquoise and cotton cloth. The coast has more beads than it had a generation ago and each strand buys a little less, and the island drillers complain of it.
 
 ## The Canoe Kin
 
-The Canoe Kin (_kulayash_) are a hereditary brotherhood of canoe builders and sailors, about two thousand men in the coast towns, all of them descended from [Shiyawkal]{.name data-type="being/npc"}, who sewed the first plank canoe on the beach at Kulaiwil. Only they may build, own or command a plank canoe (_kulai_). Anyone may paddle in one for wages, and anyone may hire one, but a man outside the brotherhood who builds a canoe has it broken up on the beach by the brotherhood's men, and no chief stops them.
+The Canoe Kin (_kulayash_) are the company that holds the plank canoes, about two thousand people in the coast towns. Every plank canoe (_kulai_) is held in shares, one to a plank; its cargoes are divided by the planks each holder holds, and the holder of the keel plank commands it. The first holders were the families who fed [Shiyawkal]{.name data-type="being/npc"} through the winter he spent building his second canoe at Kulaiwil, and whom he paid with its planks. Only a holder may build, own or command a plank canoe. Anyone may paddle in one for wages, and anyone may hire one, but someone outside the Kin who builds a canoe has it broken up on the beach by the Kin's men, and no chief stops them.
 
-A son of the Canoe Kin is presented to the brotherhood at twelve. To enter it he must sew one seam of two planks that holds water overnight, and paddle to Bead Island and back in his father's crew. At Kulaiwil he then swears on the [Paddle of Shiyawkal]{.name data-type="lore/custom"}, which hangs in the brotherhood's house above the beach, that he will teach the sewing of a canoe to no one outside the brotherhood. A man with no sons may bring his daughter's husband into the brotherhood by paying it a hundred strands.
+A youth of a plank-holding family is given a plank of the family canoe at coming of age and paddles to Bead Island and back in its crew; an outsider may buy a plank, with the consent of the canoe's other holders. Either way the new holder swears on the [Paddle of Shiyawkal]{.name data-type="lore/custom"}, which hangs in the Kin's house above the beach at Kulaiwil, to teach the sewing of a canoe to no one who holds no plank. A share passes at death to whichever child the holder names, son or daughter.
 
-A canoe master (_alkulai_) owns a canoe and commands its crew. The master sewers (_alsulik_), a few dozen canoe masters of long standing, are the brotherhood's inner circle: only they know how the bow and keel planks are shaped and fitted, and every new canoe is built under one of them. A member who teaches the art to an outsider is put out of the brotherhood, his canoe is broken up, and no canoe of the Canoe Kin will carry him or his family again, not to the islands and not across the strait at the end. Every voyage pays a share of its cargo into the brotherhood's store, and the store pays for life any member drowned, crippled or too old to paddle, and his widow and children.
+The master sewers (_alsulik_), a few dozen canoe masters of long standing, are the Kin's inner circle: only they know how the bow and keel planks are shaped and fitted, and every new canoe is built under one of them. A holder who teaches the art to someone who holds no plank is put out of the Kin, his planks are bought back by the other holders, and no canoe of the Kin will carry him or his family again. Every voyage pays a share of its cargo into the Kin's store, and the store pays for life any holder or paddler drowned, crippled or too old to paddle, and the family left behind.
 
-The Canoe Kin need the chiefs, who buy their cargoes and buy their canoes, and the chiefs need the Canoe Kin, who alone can reach the islands. A chief who pushes the brotherhood too hard finds that no canoe lands on his beach that spring.
+The Canoe Kin need the chiefs, who buy their cargoes and their planks, and the chiefs need the Canoe Kin, who alone can reach the islands. A chief who pushes the Kin too hard finds that no canoe lands on his beach that spring.
 
 ## The Astronomer-Priests
 
-The astronomer-priests (_altiyup_) are one sworn society across all the towns. Entry costs forty strands and years of teaching, so nearly all of them are chief's kin, and every chief's heir is expected to join. An initiate learns the sky: the rising points of the sun along the mountains through the year, the moon's months, the stars that rise before dawn in each season. They learn the songs, the healing herbs, the mixing of the dream drink (_lipush_), and the painting of the sky beings on the walls of the caves in the mountains, the greatest of them [Tishal Hapuq]{.name data-type="place/site"}, the Painted Cave, above [[place-tulishwil|Tulishwil]].
+The astronomer-priests (_altiyup_) are one house across all the towns. A family that gives a child to the house lends it forty strands with the child, and the house holds those beads until the priest dies or is put out, so nearly all priests are chief's kin. An initiate learns the sky over many years: the rising points of the sun along the mountains through the year, the moon's months and the tides she draws, the stars that rise before dawn in each season. They learn the songs, the healing herbs, and the keeping of the day cord, the long cord at Kulaiwil with a bead for every day of the year.
 
-They name every child, read the sky for every launch, marriage and burial, keep the calendar and the Measure, and decide whether a misfortune is sorcery. They sing the dead across at [[place-hipalhalaq|Hipal Halaq]] and are paid by the strand. Their eldest, the [Sky Elder]{.name data-type="lore/custom"} (_tiyup tahai_), sits at Kulaiwil and is the only person whose word is heard in every town. The present Sky Elder is [[being-tiyupliq|Tiyupliq]], Clear Sky, a woman of the chief's kin of Kulaiwil who has held the post for nineteen winters.
+They read the sky for every launch, marriage and burial, name the day and the tide for every youth's first shell, keep the calendar and the Measure, and decide whether a misfortune is sorcery. They send strands after the dead whose own were too short at [[place-hipalhalaq|Hipal Halaq]] and are paid by the strand. Their eldest, the [Sky Elder]{.name data-type="lore/custom"} (_tiyup tahai_), sits at Kulaiwil and is the only person whose word is heard in every town. The present Sky Elder is [[being-tiyupliq|Tiyupliq]], Clear Sky, a woman of the chief's kin of Kulaiwil who has held the post for nineteen winters.
 
 ## The Towns Together
 
-No council binds the towns. What holds them is marriage between chiefly houses, the bead and its Measure, the Canoe Kin's sea road, the astronomer-priests' calendar, and the gathering of chiefs at Kulaiwil at the Holding of the Sun, where the Sky Elder hears the quarrels the towns could not settle. A quarrel that the Sky Elder cannot settle is fought on a set field between the two towns' men with bows, and the fighting stops when one man falls; his town is paid for him, and both towns feast afterward.
+No council binds the towns. What holds them is marriage between chiefly houses, the bead and its Measure, the Canoe Kin's sea road, the astronomer-priests' calendar, and the gathering of chiefs at Kulaiwil at the Reckoning, where the Sky Elder hears the quarrels the towns could not settle. A town that will not pay what the Sky Elder names finds every other beach closed to it: no other town lets its people land or sells it anything until it pays.
 
 ## The Raiders and the Courting
 
@@ -146,7 +146,7 @@ The towns are courted and none belongs to anyone. The [[affiliation-bearhouse|Be
 
 ## History {#history}
 
-The towns date their wealth from Shiyawkal, who sewed the first plank canoe on the beach at Kulaiwil and taught the art to his sons alone; before him the coast was fishing camps that reached the islands only in calm weather. In the lifetime of the present elders' great-grandparents the Cedar People's war canoes began to come south for slaves, and Hiluqchim, chief of Tikoq Hipai, paid them a hundred strands and had his herald guide them past the coast towns into the Oak Valleys. The Shell-Bead People call it the Pointing, and the Northern Strand that the northern towns send every spring began with it. Kowiqnaq led the valley villages into the hills the next summer and set the watch fires they still light. Within living memory the towns have twice refused a chief's heir who let the town's dead go without crossing strands.
+The towns date their wealth from Shiyawkal, who sewed the first plank canoe on the beach at Kulaiwil and paid for his second with its planks; before him the coast was fishing camps that reached the islands only in calm weather. In the lifetime of the present elders' great-grandparents the Cedar People's war canoes began to come south for slaves, and Hiluqchim, chief of Tikoq Hipai, paid them a hundred strands and had his herald guide them past the coast towns into the Oak Valleys. The Shell-Bead People call it the Pointing, and the Northern Strand that the northern towns send every spring began with it. Kowiqnaq led the valley villages into the hills the next summer and set the watch fires they still light. Within living memory the towns have twice refused a chief's heir who let the town's dead go into the sea without crossing strands.
 
 ## See Also {#see-also}
 
@@ -175,4 +175,4 @@ The towns date their wealth from Shiyawkal, who sewed the first plank canoe on t
 : the compact the Shell-Bead People have not joined
 
 [[lore-tiyuppilikin|Sky's Count]]
-: the faith: the sky's count, the guardians and the sorcerers
+: the faith: the sky's count, the first shell and the sorcerers

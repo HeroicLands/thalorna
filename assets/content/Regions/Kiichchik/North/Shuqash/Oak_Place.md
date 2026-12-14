@@ -3,7 +3,7 @@ shortcode: tulishwil
 name: {full: Oak Place, shuq: [tulishwil]}
 type: place
 subType: settlement
-description: "Oak Place: the largest town of the Oak Valleys, where the coast comes over the pass for the Acorn Gathering and the Painted Cave lies in the canyon above."
+description: "Oak Place: the largest town of the Oak Valleys, where the coast comes over the pass for the Acorn Gathering and the first watch fire stands on the ridge above."
 tags: [town]
 data:
   culture: shuqashclt
@@ -14,7 +14,7 @@ data:
   market: local
   government: shuqash
   packFolder: shuqash
-  notes: "Oak Place: the largest town of the Oak Valleys, where the coast comes over the pass for the Acorn Gathering and the Painted Cave lies in the canyon above."
+  notes: "Oak Place: the largest town of the Oak Valleys, where the coast comes over the pass for the Acorn Gathering and the first watch fire stands on the ridge above."
 ---
 
 ## Overview {#overview}
@@ -29,11 +29,11 @@ Tulishwil has no rich chief. Its headman, [[being-ayullesh|Ayullesh]], Moon Runn
 
 ## The Acorn Gathering
 
-In autumn, when the acorns fall, the coast families come over the pass with beads, dried fish, shell and tar, and the town fills with their camps for a month. The [Acorn Gathering]{.name data-type="lore/gathering"} is a market, a festival and a marriage fair at once: acorns and baskets go to the coast, beads come to the valley, the young men play the hoop-and-pole game for strands on the flat by the creek, and the families of coast and valley arrange their marriages. The coast sets the prices, and the valley grumbles about them every year.
+In autumn, when the acorns fall, the coast families come over the pass with beads, dried fish, shell and tar, and the town fills with their camps for a month. The [Acorn Gathering]{.name data-type="lore/gathering"} is a market, a festival and a marriage fair at once: acorns and baskets go to the coast, beads come to the valley, the young men run races for strands on the flat by the creek, and the families of coast and valley arrange their marriages. The coast sets the prices, and the valley grumbles about them every year.
 
-## The Painted Cave
+## The Canyon
 
-An hour's climb up the canyon, under an overhang of sandstone, is [Tishal Hapuq]{.name data-type="place/site"}, the Painted Cave. Its walls and ceiling are covered with the astronomer-priests' paintings, wheels, suns and sky beings in red, black and white. The priests come up from the coast at midwinter to paint and to take the dream drink there, and the town feeds them. Nobody from the town goes into the cave, and the priests pay the headman a strand each winter for the climb.
+The canyon above the town is the headman's family's wealth: its slopes hold the oldest oaks in the valley, and its creek runs all summer when others go dry. The path to the coast climbs out of it to the pass, and in late summer the grandmothers of the valley villages walk it with the grandchildren they are taking over the mountains to dive for the first shell.
 
 On the ridge across the canyon stands the first watch fire that [Kowiqnaq]{.name data-type="being/npc"}, Acorn Seed, built after the [Pointing]{.name data-type="lore/history"}. A boy of the town keeps it ready from spring to autumn.
 
@@ -55,5 +55,5 @@ Tulishwil keeps its wealth in granaries and its safety in a watch fire. A boy of
 [[place-kulaywil|Kulaiwil]]
 : Canoe Place, over the pass on the coast
 
-[[scenario-cupbasketprice|A Cup for the Price of a Basket]]{.show}
+[[scenario-cupbasketprice|A Day for the Price of a Basket]]{.show}
 : a scenario set here

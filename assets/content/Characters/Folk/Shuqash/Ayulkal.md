@@ -3,13 +3,13 @@ shortcode: ayulkal
 name: {full: Ayulkal}
 type: being
 subType: npc
-description: A grandmother of a valley village above Tulishwil, who has given the dream drink to thirty children and lost one to it this autumn, and is grinding the root again.
+description: A grandmother of a valley village above Tulishwil, who has taken thirty children over the pass to dive for the first shell, lost one to the sea this summer, and has promised the walk to the next.
 tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [healer]
-  occupation: Grandmother and root-grinder
+  occupation: Grandmother and herbalist
   lore: []
   culture: shuqashclt
   homes: [tulishlumuqrgn]
@@ -42,25 +42,25 @@ Ayulkal is a 68-year-old woman who stands 5'4" tall with a medium build. She has
 
 # Dossier {#dossier}
 
-Ayulkal, Moon Arriving, is a grandmother of a valley village above [[place-tulishwil|Oak Place]], in the [[place-tulishlumuqrgn|Oak Valleys]] of the [[affiliation-shuqash|Shell-Bead People]]. Once in a life, at coming of age, a child of the coast takes the dream drink (_lipush_), brewed from the root of the thorn-apple, and meets in the dream the guardian that stands by it for life. The drink belongs to the astronomer-priests by their society's oath, and they mix it to the weight and age of the one who drinks, because a cup too strong kills. In the valleys the grandmothers give it to their own grandchildren, in a basket by a night fire, without beads and without a priest, and Ayulkal has given it to thirty children.
+Ayulkal, Moon Arriving, is a grandmother of a valley village above [[place-tulishwil|Oak Place]], in the [[place-tulishlumuqrgn|Oak Valleys]] of the [[affiliation-shuqash|Shell-Bead People]]. Once in a life, at coming of age, a child of the Shell-Bead People dives for the first shell, the shell of the first bead it drills for its own crossing strand. On the coast the astronomer-priests name the day and the tide for the dive, reading both from the moon, because a dive on the wrong tide drowns, and they take a strand for it. In the valleys the grandmothers take their own grandchildren over the pass to a cove where the beds come close to shore, choose the day themselves and watch from the rocks, without beads and without a priest, and Ayulkal has taken thirty children.
 
-This autumn the thirty-first, her daughter's daughter, died of a cup too strong. At the [Acorn Gathering]{.name data-type="lore/gathering"} the Sky Elder, [[being-tiyupliq|Tiyupliq]], asked the valley headmen to forbid the grandmothers' cup, and the headman of Tulishwil, [[being-ayullesh|Ayullesh]], refused while the priests charge for theirs. The priests have not lowered their price, and Ayulkal is grinding the root again.
+At the end of this summer the thirty-first, her daughter's daughter, drowned at the cove. At the [Acorn Gathering]{.name data-type="lore/gathering"} the Sky Elder, [[being-tiyupliq|Tiyupliq]], asked the valley headmen to forbid the grandmothers' cove, and the headman of Tulishwil, [[being-ayullesh|Ayullesh]], refused while the priests charge for their day. The priests have not lowered their price, and Ayulkal has promised her next grandchild the walk over the pass.
 
 She is sixty-eight, small and bent, and she does not explain herself to strangers. She knows the valley's plants better than anyone in it, and a party that needs a poison named, a fever broken or a root found in the oak country has nobody better to ask. A party sent by the priests to stop her finds the whole village between her house and the path.
 
 ## Background
 
-She grew up in a valley village above Oak Place and learned the roots and the dream cup from the grandmother who raised her, in the valley way, by a night fire and without a priest. She has ground the root and given the cup to her grandchildren since, and she knows the valley's plants better than anyone in it.
+She grew up in a valley village above Oak Place and learned the roots, and the walk over the pass to the cove, from the grandmother who raised her, in the valley way and without a priest. She has taken her grandchildren over the pass since, and she knows the valley's plants better than anyone in it.
 
 ## Psyche
 
 ### Personality
 
-Ayulkal is small, bent and stubborn. She does not explain herself to strangers and does not apologize to priests. She grieves the dead girl and grinds the root again, and neither fact softens the other.
+Ayulkal is small, bent and stubborn. She does not explain herself to strangers and does not apologize to priests. She grieves the drowned girl and has promised the walk to the next child, and neither fact softens the other.
 
 ### Motivation
 
-She wants to give her grandchildren the sky's dreams with her own hands, whatever the priests or the dead girl's mother say. She holds that the cup belongs to the family and not to a price.
+She wants to give her grandchildren their first shell with her own hands, whatever the priests or the drowned girl's mother say. She holds that the first shell belongs to the family and not to a price.
 
 ### Strengths
 
@@ -70,30 +70,30 @@ Plants
 The whole village
 : A party sent to stop her finds the whole village between her house and the path.
 
-The cup
-: She has given it to thirty children and weighs it by eye.
+The cove
+: She has taken thirty children there and reads the water by its look.
 
 ### Weaknesses
 
-The dead girl
-: The thirty-first child died of a cup too strong, and she cannot say what the right weight was.
+The drowned girl
+: The thirty-first child drowned at the cove, and she cannot say what was wrong with the day.
 
-Weighing by eye
-: She has always weighed the cup by eye, and the priests weigh it to the child.
+Reading by eye
+: She has always read the tide by the look of the water, and the priests read it from the moon.
 
 ## Social
 
 ### Companions
 
-The grandmothers of the valley villages who give the cup to their own grandchildren, and her daughter, whose daughter died.
+The grandmothers of the valley villages who take their own grandchildren over the pass, and her daughter, whose daughter drowned.
 
 ### Patrons
 
-[[being-ayullesh|Ayullesh]], the headman of Oak Place, who refused to forbid the grandmothers' cup while the priests charge for theirs.
+[[being-ayullesh|Ayullesh]], the headman of Oak Place, who refused to forbid the grandmothers' cove while the priests charge for their day.
 
 ### Enemies
 
-[[being-tiyupliq|Tiyupliq]], the Sky Elder, who asked the headmen to forbid the cup, and the astronomer-priests who send to stop her.
+[[being-tiyupliq|Tiyupliq]], the Sky Elder, who asked the headmen to forbid the cove, and the astronomer-priests who send to stop her.
 
 ### Affiliations
 
@@ -103,4 +103,4 @@ The grandmothers of the valley villages who give the cup to their own grandchild
 
 1. **A poison named.** A party that needs a poison named, a fever broken or a root found in the oak country has nobody better to ask than Ayulkal.
 2. **The priests' errand.** A party sent by the priests to stop Ayulkal answers to Ayullesh first, and finds the whole village between her house and the path.
-3. **Weighing the cup.** Ayulkal asks the party how the priests weigh the dream drink to the child, because she has always weighed it by eye. Ayullesh wants the answer carried to Kulaiwil with his words.
+3. **Reading the tide.** Ayulkal asks the party how the priests read the tide from the moon, because she has always read it by the look of the water. Ayullesh wants the answer carried to Kulaiwil with his words.

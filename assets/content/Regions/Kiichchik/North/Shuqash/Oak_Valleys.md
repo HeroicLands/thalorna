@@ -14,14 +14,14 @@ data:
   packFolder: shuqash
   government: shuqash
 
-# terran_analog: the Central Valley of California with the inner Coast Ranges and the Sierra Nevada foothills, the country of the Yokuts, Salinan and Miwok, with its tule marshes and lakes and its oak savanna
+# terran_analog: "Landscape: oak savanna on rolling foothills around a long, flat inland valley of reed marshes, seasonal lakes and slow rivers, walled by snow mountains on the east and draining north to a great bay. Motifs: acorn granaries, bedrock mortars, leaching and watertight coiled baskets; villages led by headmen whose standing comes from owning oak groves."
 ---
 
 ## Overview {#overview}
 
 The Oak Valleys (_tulish lumuq_) are the inland country of the [[affiliation-shuqash|Shuqash]], the Shell-Bead People, behind the coastal mountains of [[place-northkiichchik|Northern Kì'ìch'chik]]. They are oak savanna on rolling foothills, around a great flat valley of reed marshes, lakes and rivers that runs north and south for weeks of walking, with a wall of snow mountains on its eastern side. About 120,000 people live in them, in hundreds of villages of a few dozen to a few hundred people, and they live on acorns.
 
-The valley people call themselves _tulishash_, the oak people. They speak the same tongue as the coast, name their children by the same sky and pay the same astronomer-priests, and the coast calls them _kowiqash_, acorn people, in a tone they notice.
+The valley people call themselves _tulishash_, the oak people. They speak the same tongue as the coast, keep the same crossing strands and live by the same astronomer-priests' calendar, and the coast calls them _kowiqash_, acorn people, in a tone they notice.
 
 ## Geography
 
@@ -35,7 +35,7 @@ Every village lives by the oaks. In autumn the whole village gathers acorns into
 
 ## Villages
 
-A village stands where a stream leaves the foothills, with its domed houses, its granaries, a sweathouse and a dancing ground, and a flat rock nearby pitted with dozens of mortar holes. Few villages have a chief of the coast kind, rich in beads; most are led by a headman whose standing comes from his family's oaks. The largest town is [[place-tulishwil|Tulishwil]], Oak Place, where the coast families come over the pass every autumn for the [Acorn Gathering]{.name data-type="lore/gathering"}. In the canyon above it is [Tishal Hapuq]{.name data-type="place/site"}, the Painted Cave, the holiest of the astronomer-priests' caves.
+A village stands where a stream leaves the foothills, with its domed houses, its granaries, a bathing pool dammed in the stream and a dancing ground, and a flat rock nearby pitted with dozens of mortar holes. Few villages have a chief of the coast kind, rich in beads; most are led by a headman whose standing comes from his family's oaks. The largest town is [[place-tulishwil|Tulishwil]], Oak Place, where the coast families come over the pass every autumn for the [Acorn Gathering]{.name data-type="lore/gathering"}. The valley grandmothers take their grandchildren over the same pass to a cove of the coast to dive for the first shell, on days they choose themselves and without the priests' naming of the tide.
 
 ## Watch Fires
 
@@ -62,5 +62,5 @@ The valleys pay no Northern Strand and keep no watchers on headlands. They keep 
 [[place-northkiichchik|Northern Kì'ìch'chik]]
 : the enclosing region
 
-[[scenario-cupbasketprice|A Cup for the Price of a Basket]]{.show}
+[[scenario-cupbasketprice|A Day for the Price of a Basket]]{.show}
 : a scenario set here
