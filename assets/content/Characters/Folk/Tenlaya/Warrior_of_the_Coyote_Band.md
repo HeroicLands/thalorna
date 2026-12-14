@@ -3,7 +3,7 @@ shortcode: cytbndwrrr
 name: {full: Warrior of the Coyote Band}
 type: being
 subType: npc
-description: "A society warrior of the Coyote band of the Long Grass, who paints a coyote on his shield, goes out under Kanwewiwe against the One Fire and counts coups for his name."
+description: "A society warrior of the Coyote band of the Long Grass, who paints a coyote on his shield, goes out under Kanwewiwe against the One Fire and brings home deeds for his name."
 tags: []
 data:
   icon: icon-person
@@ -45,7 +45,7 @@ A Warrior of the Coyote Band is a young man of about twenty-five, lean from the 
 
 **Society warrior of the Coyote band of the [[place-watotenlargn|Long Grass]]. Follows the war leader [[being-kanwewiwe|Kanwewiwe]].**
 
-A warrior of the Coyote band is a _yewanka_, admitted to a warrior society of the [[affiliation-tenlaya|Grass People]] after proving himself on raids. His society polices the drives and defends the camp, and when the war leader raises a raiding party he goes with it for the season. His standing rises with the coups he counts and the robes, copper and captives he brings home, and he hopes one day to have his deeds told aloud at a giveaway and be a man with a name.
+A warrior of the Coyote band is a _yewanka_, admitted to a warrior society of the [[affiliation-tenlaya|Grass People]] after proving himself on raids. His society polices the drives and defends the camp, and when the war leader raises a raiding party he goes with it for the season. His standing rises with what he brings home from the raids, robes and copper given away before he reaches his own lodge, and he hopes one day to have deeds told of him at the summer gathering and be a man with a name.
 
 ## Background
 
@@ -63,7 +63,7 @@ Proud, open-handed and quick to take offense on his band's behalf.
 
 ### Motivation
 
-He wants coups, a name and his band's honor kept.
+He wants deeds, a name and his band's honor kept.
 
 ### Strengths
 

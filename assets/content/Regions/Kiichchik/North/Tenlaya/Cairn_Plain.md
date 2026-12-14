@@ -14,7 +14,7 @@ data:
   packFolder: tenlaya
   government: tenlaya
 
-# terran_analog: the High Plains along the Rocky Mountain Front from Montana to Alberta, with the Porcupine Hills and Head-Smashed-In for the drive country, and Wind Cave in the Black Hills for the Breathing Hole
+# terran_analog: "a high, dry short-grass plain under a mountain front, with warm winter winds that bare the grass, long drive lanes of cairns and cliff drives along cut river valleys"
 ---
 
 ## Overview {#overview}
@@ -33,13 +33,13 @@ The cairns (_wehi_) are what give the plain its name. They run in pairs of lines
 
 The greatest of the drops is [[place-kuntontoshe|Kunton Toshe]], Thunder Cliff, at the head of a river valley in the foothills, where four lanes converge on a single sandstone cliff and several bands drive together each autumn. Below it the bone bed is deeper than a man is tall, and the camp where the women butcher and dry the meat holds more people for a month than any village on the river.
 
-## The Breathing Hole
+## The Warm Wind
 
-In the low pine-covered hills along the western edge of the plain, under the foothills, is the [Breathing Hole]{.name data-type="place/feature"}, a small opening in the rock at the foot of a ridge from which a wind blows out in winter, warm enough to melt the snow around it, and into which the wind blows in summer. The bands say the people and the herds came up out of it into the light, and the oldest songs of the [[lore-nipanheshehin|Earth's Breath]] say it is the earth breathing. Bands camp near it on their way north and south and leave tobacco, robes and painted sticks at its mouth. Nobody goes far inside.
+The warm wind that comes down off the mountains in midwinter is the plain's other wonder. It comes without warning, out of a clear sky, roaring in the cottonwoods, and by morning the snow is gone from the high grass and running in the coulees. The oldest songs of the [[lore-nipanheshehin|Earth's Breath]] say it is the earth breathing out, and when it comes, every band in the valleys climbs up onto the grass to stand in it with their mouths open and their robes off, children too, until it drops. The bands say that the lanes were found by people who followed the herds west onto the grass the wind had bared, and the herds still come.
 
 ## The Summer Gathering
 
-In early summer the bands of the Cairn Plain gather for the summer gathering (_hekawa_) at the [Cottonwood Bend]{.name data-type="place/site"}, a wide meadow inside a loop of the largest river of the plain, where one great cottonwood stands alone above the grass. The camp circle there is a mile around, with every band in its place and the door of every lodge facing the sunrise, and the pledge dance is held around a pole cut from a younger cottonwood within sight of the old one. The bands choose their hunt chiefs for the autumn here, settle the year's quarrels, and arrange which bands will drive together at Thunder Cliff.
+In early summer the bands of the Cairn Plain gather for the summer gathering (_hekawa_) at the [Cottonwood Bend]{.name data-type="place/site"}, a wide meadow inside a loop of the largest river of the plain, where one great cottonwood stands alone above the grass. The camp circle there is a mile around, with every band in its place. From it the bands walk out together to the old lanes above the bend and restack their fallen cairns, line abreast across the grass, with every lodge carrying stones up from the riverbed below the cottonwood. The bands choose their hunt chiefs for the autumn here, settle the year's quarrels, and arrange which bands will drive together at Thunder Cliff.
 
 ## Borders and Neighbors
 
@@ -51,7 +51,7 @@ The herds move through it first, and the bands follow them. Meat, fat, robes and
 
 ## Current Situation {#present}
 
-The bands gather for the summer gathering at the Cottonwood Bend in early summer, and every band takes its place in the mile-wide camp circle. Each autumn the bands drive the herds between the cairn lanes, and several bands drive together at [[place-kuntontoshe|Kunton Toshe]]. Meat, fat, robes and hides go east to the villages each autumn, mountain sheep horn, obsidian and dried roots come over the passes from the western bands, and robes and pemmican go south to the Turquoise People.
+The bands gather for the summer gathering at the Cottonwood Bend in early summer, every band takes its place in the mile-wide camp circle, and together they walk the old lanes above the bend and restack them. Each autumn the bands drive the herds between the cairn lanes, and several bands drive together at [[place-kuntontoshe|Kunton Toshe]]. Meat, fat, robes and hides go east to the villages each autumn, mountain sheep horn, obsidian and dried roots come over the passes from the western bands, and robes and pemmican go south to the Turquoise People.
 
 ## See Also {#see-also}
 
@@ -68,4 +68,4 @@ The bands gather for the summer gathering at the Cottonwood Bend in early summer
 : the dry country beyond the mountains
 
 [[lore-nipanheshehin|Earth's Breath]]
-: the faith of the Breathing Hole and the herds
+: the faith of the warm wind and the herds

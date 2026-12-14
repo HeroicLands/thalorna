@@ -3,7 +3,7 @@ shortcode: kanwewiwe
 name: {full: Kanwewiwe}
 type: being
 subType: npc
-description: The war leader of the Coyote band of the Long Grass, who has counted more coups on the One Fire than any man alive and whose raid brought the One Fire down on the Forks.
+description: The war leader of the Coyote band of the Long Grass, who has brought home more deeds from the One Fire's towns than any man alive and whose raid brought the One Fire down on the Forks.
 tags: [generated]
 data:
   icon: icon-person
@@ -42,7 +42,7 @@ Kanwewiwe is a 38-year-old man who stands 5'8" tall with a medium build. He has 
 
 # Dossier {#dossier}
 
-Kanwewiwe, Coyote Fights, is the war leader (_yashenka_) of the Coyote band (Kanweya) of the [[place-watotenlargn|Long Grass]], the greatest raiding band of the [[affiliation-tenlaya|Grass People]], whose warriors paint coyotes on their shields. He has counted more coups on the [[affiliation-tokchiaska|One Fire]] than any man alive. He is the sister's son of [Kanwesawi]{.name data-type="being/npc"}, Coyote Runs, the war leader killed at the [Red Quarry]{.name data-type="place/site"} by a One Fire noble, and his band still keeps the robe Kanwesawi wore, with the hole in it.
+Kanwewiwe, Coyote Fights, is the war leader (_yashenka_) of the Coyote band (Kanweya) of the [[place-watotenlargn|Long Grass]], the greatest raiding band of the [[affiliation-tenlaya|Grass People]], whose warriors paint coyotes on their shields. He has brought home more deeds from the towns of the [[affiliation-tokchiaska|One Fire]] than any man alive. He is the sister's son of [Kanwesawi]{.name data-type="being/npc"}, Coyote Runs, the war leader killed at the [Red Quarry]{.name data-type="place/site"} by a One Fire noble, and his band still keeps the robe Kanwesawi wore, with the hole in it.
 
 The autumn before last he raided two of the One Fire's western towns and brought home robes, copper and a dozen captives. The One Fire's war party struck back at what does not move. It burned eighteen lodges of the river village of [[place-henushewan|The Forks]] and carried off thirty-one people, while the Coyote band was a hundred miles away on the winter grass. The lodge owners of the Forks have said they will shut their cache pits against his band this autumn unless it brings back the thirty-one first.
 
@@ -50,7 +50,7 @@ He is thirty-eight, tall, scarred, generous and proud, and he laughs at the Fork
 
 ## Background
 
-He was raised in the lodges of the Coyote band on the Long Grass, the sister's son of its war leader Kanwesawi. He made his first coup young on the raid trails east to the One Fire, and he took the band's war leadership after Kanwesawi was killed at the Red Quarry. His band keeps the robe Kanwesawi wore, with the hole in it.
+He was raised in the lodges of the Coyote band on the Long Grass, the sister's son of its war leader Kanwesawi. He brought home his first deed young from the raid trails east to the One Fire, and he took the band's war leadership after Kanwesawi was killed at the Red Quarry. His band keeps the robe Kanwesawi wore, with the hole in it.
 
 ## Psyche
 
@@ -64,7 +64,7 @@ He wants his mother's brother's death at the Red Quarry paid for by the One Fire
 
 ### Strengths
 
-He has counted more coups on the One Fire than any man alive, and his band follows him gladly.
+He has brought home more deeds from the One Fire's towns than any man alive, and his band follows him gladly.
 
 ### Weaknesses
 

@@ -3,7 +3,7 @@ shortcode: wahontiyu
 name: {full: Wahontiyu}
 type: being
 subType: npc
-description: "A doctor of Bison Ford whose vision gave her the power to heal, who cures with songs, roots and the sweat lodge by finding the rule a sick person broke."
+description: "A doctor of Bison Ford who learned her songs and roots from an old doctor of the village, and who cures by finding the rule a sick person broke."
 tags: []
 data:
   icon: icon-person
@@ -43,7 +43,7 @@ Wahontiyu is a 48-year-old woman who stands 5'4" tall with a medium build. She h
 
 **Age 48. Doctor of Bison Ford. Wants the sick to name the rule they broke.**
 
-Wahontiyu, Otter Heals, is a doctor (_machonka_) of the [[affiliation-tenlaya|Grass People]] at [[place-tansheyawa|Bison Ford]]. Her vision, at fifteen, gave her an otter's power to heal, and she cures with songs, roots and the sweat lodge by finding the rule a sick person broke and setting it right. She is paid in robes.
+Wahontiyu, Otter Heals, is a doctor (_machonka_) of the [[affiliation-tenlaya|Grass People]] at [[place-tansheyawa|Bison Ford]]. She carried and dug roots for an old doctor of the village from the age of fifteen until the old woman died, and learned her songs one at a time, and she cures with songs and roots by listening to a sick person's breath, finding the rule they broke and setting it right. She is paid in robes.
 
 ## Background
 

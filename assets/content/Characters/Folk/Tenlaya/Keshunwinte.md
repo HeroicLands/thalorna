@@ -42,7 +42,7 @@ Keshunwinte is a 35-year-old man who stands 6'0" tall with a medium build. He ha
 
 # Dossier {#dossier}
 
-Keshunwinte, Gives Robes, is a hunter of the Cairn band of the [[place-wehioshtergn|Cairn Plain]], and the [[affiliation-tenlaya|Grass People]] name him when they say what a man should be. He was born Kuntonwiwan, Stands in Thunder, and earned the name he carries in his twentieth winter, when he came home from his first raid with four robes taken from a town of the [[affiliation-tokchiaska|One Fire]] and gave all four away before he reached his mother's lodge. He has counted seven coups since. He has been hunt chief of his band twice, and both times he laid the office down on the day the season ended, which the bands admire more than either drive.
+Keshunwinte, Gives Robes, is a hunter of the Cairn band of the [[place-wehioshtergn|Cairn Plain]], and the [[affiliation-tenlaya|Grass People]] name him when they say what a man should be. He was born Kuntonwiwan, Stands in Thunder, and earned the name he carries in his twentieth winter, when he came home from his first raid with four robes taken from a town of the [[affiliation-tokchiaska|One Fire]] and gave all four away before he reached his mother's lodge. Seven deeds have been told of him since. He has been hunt chief of his band twice, and both times he laid the office down on the day the season ended, which the bands admire more than either drive.
 
 He is thirty-five, lean, quiet, and owns almost nothing; what he takes he gives, and what he is given he gives again. His band keeps the drive lanes at [[place-kuntontoshe|Thunder Cliff]], and this autumn he is among the lodges gathering in the valley below it, where the bundle keeper, [[being-mahintayu|Mahintayu]], will not open the bundle until the bands that wasted the herd have paid for it. He has already given his robes.
 
@@ -64,7 +64,7 @@ He wants to die with nothing left in his lodge to give.
 
 ### Strengths
 
-He keeps his word, counts seven coups, and has twice laid down the office of hunt chief on the day the season ended.
+He keeps his word, has had seven deeds told of him, and has twice laid down the office of hunt chief on the day the season ended.
 
 ### Weaknesses
 
@@ -74,7 +74,7 @@ He owns almost nothing, so no one can bind him with a debt and no one can reward
 
 ### Companions
 
-The lodges of the Cairn band, which keeps the drive lanes at Thunder Cliff. [[being-kanwewiwe|Kanwewiwe]], the war leader of the Coyote band, is a friend: in the quarrel at the Forks Keshunwinte offers his own hands on the burned lodges and his share of the next hunt on the Coyote band's behalf. [[being-mahintayu|Mahintayu]], the bundle keeper of the Cairn band, is a friend: her demand that the bands give away a robe for every animal that rotted is the giving he is named for, and he has none left to give.
+The lodges of the Cairn band, which keeps the drive lanes at Thunder Cliff. [[being-kanwewiwe|Kanwewiwe]], the war leader of the Coyote band, is a friend: in the quarrel at the Forks Keshunwinte offers his own hands on the burned lodges and his share of the next hunt on the Coyote band's behalf. [[being-mahintayu|Mahintayu]], the bundle keeper of the Cairn band, is a friend: her demand that the bands give away a robe for every animal that rotted is the kind of giving he is named for, and he has none left to give.
 
 ### Patrons
 

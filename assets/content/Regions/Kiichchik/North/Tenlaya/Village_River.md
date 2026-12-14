@@ -14,7 +14,7 @@ data:
   packFolder: tenlaya
   government: tenlaya
 
-# terran_analog: the middle Missouri valley of the Dakotas, with the Knife River flint quarries upstream and the fortified Plains Village sites downstream, around 1100
+# terran_analog: "a broad wooded river valley through a grassland, with earth-lodge farming villages on its terraces, flint quarries upstream and ever more heavily fortified villages downstream toward a hostile chiefdom"
 ---
 
 ## Overview {#overview}
@@ -29,7 +29,7 @@ The valley is the only timber on the plains for days in any direction, and every
 
 ## The Villages
 
-Some forty villages stand along the river and its larger tributaries, each on its own terrace, each a day or two from the next. The largest is [[place-tansheyawa|Tanshe Yawa]], Bison Ford, in the middle reach, where the herds cross and the bands come in each autumn for the trading under the [[miscgear-cornpipe|Corn Pipe]]{.name}. Upstream, where the river comes out of rougher country, [[place-kopenmokin|Kopen Mokin]], Flint Hill, digs the best flint on the plains out of the bluffs above it. Downstream, where the eastern river joins it and the One Fire's country begins, [[place-henushewan|Henu Shewan]], the Forks, keeps the deepest ditch on the river and takes the counter-raids first.
+Some forty villages stand along the river and its larger tributaries, each on its own terrace, each a day or two from the next. The largest is [[place-tansheyawa|Tanshe Yawa]], Bison Ford, in the middle reach, where the herds cross and the bands come in each autumn for the trading under the [[miscgear-cornhoe|Corn Hoe]]{.name}. Upstream, where the river comes out of rougher country, [[place-kopenmokin|Kopen Mokin]], Flint Hill, digs the best flint on the plains out of the bluffs above it. Downstream, where the eastern river joins it and the One Fire's country begins, [[place-henushewan|Henu Shewan]], the Forks, keeps the deepest ditch on the river and takes the counter-raids first.
 
 A traveler going downstream sees the villages change. Upstream they are open, with shallow ditches and lodges scattered along the terraces. Toward Tanshe Yawa the ditches deepen and the palisades double. Below it, every village is a fort, with bastions on its corners and a second ditch outside the first, and the fields are worked by women with men standing watch on the bluffs. The difference is the raids, and the villagers know exactly how far down the river the One Fire's war parties come.
 
@@ -47,7 +47,7 @@ The river is the plains' road. Bull boats carry corn and robes from village to v
 
 ## Current Situation {#present}
 
-Last autumn a war party of the Coyote band came home from the One Fire's western towns with robes and captives, and in midwinter the One Fire answered by burning a third of the lodges of the Forks. The lodge owners of the Forks have said that they will not open their cache pits to the Coyote band at this autumn's trading, Corn Pipe or no Corn Pipe, and every village on the river is waiting to see what the bundle keeper of Tanshe Yawa says about it.
+Last autumn a war party of the Coyote band came home from the One Fire's western towns with robes and captives, and in midwinter the One Fire answered by burning a third of the lodges of the Forks. The lodge owners of the Forks have said that they will not open their cache pits to the Coyote band at this autumn's trading, Corn Hoe or no Corn Hoe, and every village on the river is waiting to see what the bundle keeper of Tanshe Yawa says about it.
 
 ## See Also {#see-also}
 
@@ -55,7 +55,7 @@ Last autumn a war party of the Coyote band came home from the One Fire's western
 : the grasslands around the river
 
 [[place-tansheyawa|Tanshe Yawa]]
-: Bison Ford, the largest of the villages, where the Corn Pipe is kept
+: Bison Ford, the largest of the villages, where the Corn Hoe is kept
 
 [[place-kopenmokin|Kopen Mokin]]
 : Flint Hill, the upstream village of the flint pits

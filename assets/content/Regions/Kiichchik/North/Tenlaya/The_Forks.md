@@ -17,7 +17,7 @@ data:
   packFolder: tenlaya
   notes: "The Forks: the fortified downstream village of the Village River, nearest the One Fire, a third burned last winter in answer to the Coyote band's raids, whose lodge owners now refuse that band at the autumn trading."
 
-# terran_analog: the fortified Initial Coalescent and Plains Village sites of the lower Missouri in South Dakota, such as Crow Creek and Fay Tolton, with bastioned ditches and burned lodges
+# terran_analog: "a frontier farming village of earth lodges inside double bastioned ditches and a palisade, partly burned by a winter raid"
 ---
 
 ## Overview {#overview}
@@ -38,9 +38,9 @@ The village knows this, and says it. The lodge owners of the Forks have said at 
 
 ## The Failing or the Quarrel {#present}
 
-[[being-shewantiyu|Shewantiyu]], River Heart, is the eldest lodge owner of the Forks, a thin, hard woman whose lodge was one of the eighteen that burned. Her youngest daughter is among the thirty-one captives. At the end of the winter she called the lodge owners together in the bundle lodge, and they agreed that when the bands come in this autumn, the Forks will open its cache pits to every band that comes, as the [[miscgear-cornpipe|Corn Pipe]]{.name} binds it to, except the Coyote band. They have sent word to the Coyote band that if it wants corn from the Forks, it can bring back the thirty-one first.
+[[being-shewantiyu|Shewantiyu]], River Heart, is the eldest lodge owner of the Forks, a thin, hard woman whose lodge was one of the eighteen that burned. Her youngest daughter is among the thirty-one captives. At the end of the winter she called the lodge owners together in the bundle lodge, and they agreed that when the bands come in this autumn, the Forks will open its cache pits to every band that comes, as the [[miscgear-cornhoe|Corn Hoe]]{.name} binds it to, except the Coyote band. They have sent word to the Coyote band that if it wants corn from the Forks, it can bring back the thirty-one first.
 
-The village speaker (_hoyanka_) of the Forks, [[being-hetanwinte|Hetanwinte]], Sun Gives, is a careful man who has bargained with the bands for fifteen years and has kin in three of them. He has said in council that a village which shuts its pits against a band under the Corn Pipe is doing what the [Burned Village]{.name data-type="place/site"} did, and the lodge owners have answered that the Burned Village shut its pits against the hungry, and the Coyote band is not hungry. Both have sent runners to the bundle keeper of [[place-tansheyawa|Tanshe Yawa]], who keeps the Corn Pipe, and he has not yet answered either.
+The village speaker (_hoyanka_) of the Forks, [[being-hetanwinte|Hetanwinte]], Sun Gives, is a careful man who has bargained with the bands for fifteen years and has kin in three of them. He has said in council that a village which shuts its pits against a band under the Corn Hoe is doing what the [Burned Village]{.name data-type="place/site"} did, and the lodge owners have answered that the Burned Village shut its pits against the hungry, and the Coyote band is not hungry. Both have sent runners to the bundle keeper of [[place-tansheyawa|Tanshe Yawa]], who keeps the Corn Hoe, and he has not yet answered either.
 
 ## The Captives
 
@@ -54,7 +54,7 @@ A trade is possible. The One Fire's towns would ransom their own people for robe
 : the valley of the villages
 
 [[place-tansheyawa|Tanshe Yawa]]
-: Bison Ford, where the Corn Pipe is kept
+: Bison Ford, where the Corn Hoe is kept
 
 [[place-watotenlargn|Long Grass]]
 : the eastern prairie of the raiding bands
