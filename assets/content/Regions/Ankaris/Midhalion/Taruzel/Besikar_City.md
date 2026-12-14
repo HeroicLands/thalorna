@@ -121,6 +121,9 @@ Independence put new masters in the old buildings. The Auric Compact took the _t
 [[place-taruzelrgn|Taruzel Region]]
 : the regional overview
 
+[[scenario-dbtpdqtdsk|A Debt Paid at the Quiet Desk]]{.show}
+: a scenario: a strongroom night on the Guild Quarter for a docker's bond
+
 # The Truth of Besikar {#truth .secret}
 
 **Who holds the old city's votes.** Fourteen tenement blocks of the old city stand on the Roll, entered at the Closing because their owners were enrolled houses then, and the Roll gives each block one vote. The Chancellor's book shows fourteen different owners. Eleven of them are nominees of the Qizikuni: a ship's chandler, two widows, a notary and the rest, each paid a small yearly sum to sign what he is given. The eleven votes go where the house says, and the families who live in those blocks have never been told that the buildings they sleep in vote. The tenement in the first hook is the twelfth block to come up for sale, and one of its three buyers is a Qizikuni nominee.
