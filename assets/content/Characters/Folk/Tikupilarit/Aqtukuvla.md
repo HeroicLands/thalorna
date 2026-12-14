@@ -96,7 +96,7 @@ He cannot speak for himself at the lake, and he will not press a point. A man wh
 
 ### Enemies
 
-None by name. Some of the young men of the Loon band wanted to drive his family back onto the barrens, and the lodge-shaker [[being-yahkinisa|Yahkinisa]] wants the family tested with the hot fat.
+None by name. Some of the young men of the Loon band wanted to drive his family back onto the barrens, and the water-reader [[being-yahkinisa|Yahkinisa]] wants the whole lake to hold a serving night for the family.
 
 ### Affiliations
 

@@ -44,9 +44,9 @@ Tapiskostin is a 51-year-old man who stands 5'6" tall with a medium build. He ha
 
 # Dossier {#dossier}
 
-**Age 51. Copper trader of the Copper band. Wants to stand at the treeline next late summer and give the Barren-Ground band its gift of food.**
+**Age 51. Copper trader of the Copper band. Wants to stand at the treeline next late summer and cook the meal that opens the trade with the Barren-Ground band.**
 
-Tapiskostin, Copper Gives, is the trader of the [[affiliation-tapiskak|Tapiskak]], the Copper band of the [[lore-kawiskakclt|Spruce People]], who summer at the [[place-tapiskosipa|Tapiskosipa]], the Copper Lake, in the north-west of the [[place-kawiskakrgn|Kawiskak Region]]. Every late summer of his life he has gone up from the lake to the edge of the trees to meet a band of the [Barren-Ground People]{.name data-type="lore/culture"} from the hills above the [Copper River]{.name data-type="place/feature"}, first behind his father and then in his place. He gives the band the gift of food that opens the trade, and then trades spruce gum, birch bark and spear-shaft wood for the lumps of pure copper its people dig from the river gravels.
+Tapiskostin, Copper Gives, is the trader of the [[affiliation-tapiskak|Tapiskak]], the Copper band of the [[lore-kawiskakclt|Spruce People]], who summer at the [[place-tapiskosipa|Tapiskosipa]], the Copper Lake, in the north-west of the [[place-kawiskakrgn|Kawiskak Region]]. Every late summer of his life he has gone up from the lake to the edge of the trees to meet a band of the [Barren-Ground People]{.name data-type="lore/culture"} from the hills above the [Copper River]{.name data-type="place/feature"}, first behind his father and then in his place. He cooks the meal that opens the trade and eats it with the band, and then trades spruce gum, birch bark and spear-shaft wood for the lumps of pure copper its people dig from the river gravels.
 
 ## Background
 
@@ -55,7 +55,7 @@ He speaks the Barren-Ground People's tongue, and he knows the band's hunters by 
 This year the band did not come to the treeline. Tapiskostin waited past the time, then went north to look for it and found its tracks going back toward [[place-stonerooms|the Stone Rooms]], the rooms cut into a cliff where it keeps its winter meat above a caribou crossing. Last spring hunters of the [[affiliation-tikupilarit|Ice-Edge People]]'s eastern kin came inland from the coast and took caribou at that crossing, and the band expects them again at the thaw. Tapiskostin has the band's copper to lose, his own band's goods piled at the lake, and no wish to go onto the barrens alone.
 
 :::secret {title="His son on the barrens"}
-Tapiskostin has a son in the Barren-Ground band, born to a woman of that band after a summer at the treeline long ago. The boy is grown and hunts at the crossing, and each late summer he comes to the treeline with the copper and sits beside his father while the food is given. Nobody at the Copper Lake knows, Tapiskostin's own wife among them. He wants the copper back, but he is going north for his son.
+Tapiskostin has a son in the Barren-Ground band, born to a woman of that band after a summer at the treeline long ago. The boy is grown and hunts at the crossing, and each late summer he comes to the treeline with the copper and sits beside his father at the meal. Nobody at the Copper Lake knows, Tapiskostin's own wife among them. He wants the copper back, but he is going north for his son.
 :::
 
 ## Psyche
@@ -66,7 +66,7 @@ Tapiskostin is dry, watchful and very patient, a man who can sit at the treeline
 
 ### Motivation
 
-He wants to stand at the treeline next late summer and give the Barren-Ground band its gift of food, as he has every year of his life, with the trade going on as it always has.
+He wants to stand at the treeline next late summer and cook the meal that opens the trade with the Barren-Ground band, as he has every year of his life, with the trade going on as it always has.
 
 ### Strengths
 
@@ -97,7 +97,7 @@ None by name. The Ice-Edge kin who take the crossing are his enemies without kno
 ## Plot Hooks
 
 1. **The missing band.** Tapiskostin wants companions to go north beyond the treeline with him at the end of the thaw, find the Barren-Ground band at its crossing and bring the copper trade back.
-2. **The gift of food.** The trade cannot open without the gift, and the Copper Lake's stores are lean. Tapiskostin wants meat laid up before the thaw that he can carry north to give.
+2. **The opening meal.** The trade cannot open without the meal, and the Copper Lake's stores are lean. Tapiskostin wants meat laid up before the thaw that he can carry north to cook for the band.
 
 :::secret {title="His son on the barrens"}
 

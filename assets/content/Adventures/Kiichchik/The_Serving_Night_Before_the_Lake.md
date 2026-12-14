@@ -1,9 +1,9 @@
 ---
 shortcode: fatbeforelake
-name: {full: The Fat Before the Lake}
+name: {full: The Serving Night Before the Lake}
 type: scenario
 subType: adventure
-description: "A starving family from beyond the treeline has wintered at Loon Lake on the lake keeper's stores, the Loon band's lodge-shaker wants them given the hot fat before the whole summer gathering, the lake keeper says that names them starving spirits without a hearing, and nobody has asked the strangers anything."
+description: "A starving family from beyond the treeline has wintered at Loon Lake on the lake keeper's stores, the Loon band's water-reader wants the whole summer gathering to hold a serving night for them, at which they would serve the lake from whatever they have kept, the lake keeper says that names them gone over to the dead without a hearing, and nobody has asked the strangers anything."
 tags: [gm]
 data:
   parents: []
@@ -17,25 +17,25 @@ data:
 
 ## Overview {#overview}
 
-Summer has come to the [[place-apowosipa|Apowosipa]], the Loon Lake, the northernmost summer lake of the [[place-kawiskakrgn|Kawiskak Region]], and the family bands of the [[lore-kawiskakclt|Spruce People]] are coming in from their winter grounds to fish its weirs and settle the year's quarrels. Last winter a family of the [[affiliation-tikupilarit|Ice-Edge People]] came south through the trees to the frozen lake, starving. The forest bands call anyone who comes out of the barrens the Barren-Ground People, and the lake has given the family that name. A lodge-shaker of another band said they were _mohkisk_, the starving spirit in human bodies, and some of the young men wanted to drive them back onto the barrens. The lake keeper fed them from her own stores instead. They are still at the lake.
+Summer has come to the [[place-apowosipa|Apowosipa]], the Loon Lake, the northernmost summer lake of the [[place-kawiskakrgn|Kawiskak Region]], and the family bands of the [[lore-kawiskakclt|Spruce People]] are coming in from their winter grounds to fish its weirs and settle the year's quarrels. Last winter a family of the [[affiliation-tikupilarit|Ice-Edge People]] came south through the trees to the frozen lake, starving. The forest bands call anyone who comes out of the barrens the Barren-Ground People, and the lake has given the family that name. A water-reader of another band said they were _mohkisk_, gone over to the dead and walking out of the dead's country, and some of the young men wanted to drive them back onto the barrens. The lake keeper fed them from her own stores instead. They are still at the lake.
 
-Now the whole lake is gathering, and the lodge-shaker of the Loon band has a proposal: give the strangers the hot fat before everyone, so that all can see whether there is ice in them. The lake keeper has refused. The party arrives with the bands.
+Now the whole lake is gathering, and the water-reader of the Loon band has a proposal: the whole lake should hold a serving night for the strangers, at which they bring out whatever food they have kept and serve it to every band, so that all can see whether they have gone over. The lake keeper has refused. The party arrives with the bands.
 
 ## What Is Really Happening {#what-is-really-happening}
 
-**The old shame.** Four generations ago, at this lake, a lodge-shaker's voices named a starving party of Barren-Ground People _mohkisk_, and the bands killed them on the ice. That was the [Loon Lake Killing]{.name data-type="lore/history"}. Since then no lodge-shaker's word can name a person _mohkisk_ on its own; the whole lake must hear the case in summer.
+**The old shame.** Four generations ago, at this lake, a water-reader's reading named a starving party of Barren-Ground People _mohkisk_, and the bands killed them on the ice without holding a serving night for them. That was the [Loon Lake Killing]{.name data-type="lore/history"}. Since then no water-reader's word can name a person _mohkisk_ on its own; the whole lake must hear the case in summer.
 
 **One name for two peoples.** The party killed on the ice were of the older people of the open land, the copper traders of the treeline, to whom the name first belonged. The family at the lake is Ice-Edge, of the people whose kin are pushing those copper traders off the coasts and south toward the trees. The forest bands use one name for both, and most of the lake takes the family for kin of the dead, come back out of the dead's country as the dead come back. Nobody at the lake can ask the family otherwise, and the family does not know what the name carries. The hearing turns on this misunderstanding: once the strangers can speak, the lake learns that they are not the people it killed, and learns in the same breath that their people are the ones driving the treeline's copper traders south.
 
-**The lake keeper.** [[being-osipisa|Osipisa]] opens the weirs each spring, settles the quarrels of the bands that meet at the lake, and holds more of the Spruce People's stories than anyone alive. On the ice last winter she stood in front of the strangers and told the story of the killing from beginning to end, and then fed them. Half the bands at the lake have not forgiven her. She says the hot fat is for one of the people whose heart is turning, and that giving it to the strangers says they are _mohkisk_ without a hearing, which is the thing the rule forbids.
+**The lake keeper.** [[being-osipisa|Osipisa]] opens the weirs each spring, settles the quarrels of the bands that meet at the lake, and holds more of the Spruce People's stories than anyone alive. On the ice last winter she stood in front of the strangers and told the story of the killing from beginning to end, and then fed them. Half the bands at the lake have not forgiven her. She says the serving night is for one of the people whose hunger is carrying them over, and that holding it for the strangers says they are _mohkisk_ without a hearing, which is the thing the rule forbids. The strangers have no shares at the lake to be named back to, and nothing to serve but what she gave them.
 
-**The lodge-shaker.** [[being-yahkinisa|Yahkinisa]] builds the shaking lodge for the Loon band, and the spirits answer the band's questions through her mouth. She is asked often. She says the fat never harmed anyone, and that a lake that will not look is a lake afraid of what it might see. She wants the strangers tested so that nobody need be afraid of them, or of the lake's old shame.
+**The water-reader.** [[being-yahkinisa|Yahkinisa]] reads the water for the Loon band, sitting the night beside it and telling at dawn what it said. She is asked often. She says a serving night never harmed anyone, since it is only a meal shared, and that a lake that will not look is a lake afraid of what it might see. She wants the strangers tested so that nobody need be afraid of them, or of the lake's old shame.
 
 **The bands.** Nobody gives orders in a band. Each trail-breaker leads for as long as his choices feed his people, and each band that meets the Barren-Ground People, as the forest bands call anyone from beyond the treeline, decides alone what they are. The older people of the barrens are coming south again, pushed off their land by the Ice-Edge kin, and Ice-Edge families follow them into the trees when the herds fail. [[being-kitoskapo|Kitoskapo]], trail-breaker of the Beaver band, gave half his ground for a winter to a starving band of them two winters ago, and says nothing either way.
 
 **The strangers.** The family of [[being-aqtukuvla|Aqtukuvla]] and [[being-nalikivi|Nalikivi]] has been asked nothing. Nobody at the lake speaks their tongue well, and the parents have watched every argument about them without understanding a word. Only their elder child, [[being-pinaqkali|Pinaqkali]], has picked up a few words of the lake's tongue from the camp children, and nobody has thought to ask him.
 
-**The hunter.** The family's man, [[being-aqtukuvla|Aqtukuvla]], hunts with [[being-ahpikapo|Ahpikapo]], trail-breaker of the Loon band, in whose camp the strangers' lodge stands. Early in the winter, when the herds did not come, the stranger showed him how his people take the forest caribou in the bogs, by walking them into deep snow on the lee of a ridge, and the two go out together before dawn every few days. Ahpikapo brings the meat back and lets the band believe he found it alone. He has decided for himself that there is no ice in the stranger and does not say so, because his band would split on the day he did, and because a man who takes meat from a stranger and then speaks for him at the lake is a man bought.
+**The hunter.** The family's man, [[being-aqtukuvla|Aqtukuvla]], hunts with [[being-ahpikapo|Ahpikapo]], trail-breaker of the Loon band, in whose camp the strangers' lodge stands. Early in the winter, when the herds did not come, the stranger showed him how his people take the forest caribou in the bogs, by walking them into deep snow on the lee of a ridge, and the two go out together before dawn every few days. Ahpikapo brings the meat back and lets the band believe he found it alone. He has decided for himself that the stranger has not gone over and does not say so, because his band would split on the day he did, and because a man who takes meat from a stranger and then speaks for him at the lake is a man bought.
 
 > [!IMPORTANT]
 > Osipisa and Yahkinisa both want the lake free of the old shame, by opposite roads. The scenario does not decide what the strangers are. It decides whether the lake gives them a hearing, a test, or neither.
@@ -43,7 +43,7 @@ Now the whole lake is gathering, and the lodge-shaker of the Loon band has a pro
 ## Hooks {#hooks}
 
 - **The lost.** The party is lost in the forest in winter and found by Kitoskapo's band, which takes it to the lake for the summer gathering.
-- **The witness.** Yahkinisa asks the party, as strangers to the lake, to stand witness when the fat is given.
+- **The witness.** Yahkinisa asks the party, as strangers to the lake, to stand witness at the serving night.
 - **The escort.** Osipisa asks the party to take the strangers away from the lake before the gathering, somewhere they can winter safely.
 - **The tongue.** A party that speaks any tongue of the far north, or can make signs with the barrens' people, is the only company at the lake that can ask the strangers anything at length. A party with neither has the family's elder child, who has a few words of the lake's tongue.
 
@@ -72,19 +72,19 @@ The Loon Lake at the first of the summer gathering, with birch-bark canoes comin
 
 **Consequences.** A party that offers to speak for the strangers, or to find someone who can, has given Osipisa what a hearing needs.
 
-**If bypassed.** Osipisa refuses the fat at the gathering, and nothing more.
+**If bypassed.** Osipisa refuses the serving night at the gathering, and nothing more.
 
-### Scene Two: The Shaking Lodge
+### Scene Two: The Water-Reader
 
-**Purpose.** The lodge-shaker and her voices.
+**Purpose.** The water-reader and her nights.
 
-**Situation.** The Loon band's camp at dusk, with Yahkinisa's narrow tower of poles and hides raised at its edge.
+**Situation.** The weirs at the lake's outlet at dusk, where Yahkinisa sits down beside the moving water to read it through the night.
 
 **NPCs.** Yahkinisa, thin, with a carrying voice. The Loon band.
 
-**Player choices.** Ask her to go into the lodge for the party's own question, ask what the voices say of the strangers, or argue against the fat.
+**Player choices.** Ask her to read the water for the party's own question, ask what the water says of the strangers, or argue against the serving night.
 
-**Clues and rewards.** Yahkinisa goes into the lodge for a question the party asks, and the lodge shakes and answers. She does not ask the voices about the strangers, because no lodge-shaker's word can name a person _mohkisk_ on its own, and she says so. She asks the party whether its own people test a stranger they fear.
+**Clues and rewards.** Yahkinisa sits the night by the water for a question the party asks, walks the weir at dawn and tells the party what the water said. She does not ask the water about the strangers, because no water-reader's word can name a person _mohkisk_ on its own, and she says so. She asks the party whether its own people test a stranger they fear.
 
 **Consequences.** A party that persuades Yahkinisa that a hearing is the test she wants has turned the lake's quarrel into one question instead of two.
 
@@ -110,27 +110,27 @@ A party with no shared tongue and no patience for signs has Pinaqkali. Nalikivi 
 
 ### Scene Four: The Gathering
 
-**Purpose.** The fat, the hearing, or neither.
+**Purpose.** The serving night, the hearing, or neither.
 
-**Situation.** The whole lake gathered on the shore, the bands seated by their trail-breakers, the fat heating over a fire, the strangers brought to the center.
+**Situation.** The whole lake gathered on the shore at evening, the bands seated by their trail-breakers along the water, the strangers brought to the center.
 
 **NPCs.** Osipisa, Yahkinisa, Kitoskapo, Ahpikapo, the trail-breakers of the other bands.
 
-**Player choices.** Speak for the strangers, stand witness to the fat, carry the strangers' words, or take them away before the fire is hot.
+**Player choices.** Speak for the strangers, stand witness at the serving night, carry the strangers' words, or take them away before dusk.
 
-**Clues and rewards.** Kitoskapo speaks if the party has asked him to, and says that the band he fed wintered on his ground and harmed nobody. Ahpikapo speaks only if the party has learned where his meat comes from, by following the two men out before dawn or from Pinaqkali, and asks him to before the lake. If the strangers' own words reach the gathering, some bands hear that the dead have not come back and some hear that the family's people are emptying the barrens; the party can press either reading or set both before the lake. The lake can hold a hearing, give the fat, or send the strangers on. If the fat is given, starving people forced to drink it hot are sick on it, and the scenario does not say what they bring up: the Loon band reads any sickness as ice melting, and Osipisa reads it as hungry people made to drink what their bodies cannot hold.
+**Clues and rewards.** Kitoskapo speaks if the party has asked him to, and says that the band he fed wintered on his ground and harmed nobody. Ahpikapo speaks only if the party has learned where his meat comes from, by following the two men out before dawn or from Pinaqkali, and asks him to before the lake. If the strangers' own words reach the gathering, some bands hear that the dead have not come back and some hear that the family's people are emptying the barrens; the party can press either reading or set both before the lake. The lake can hold a hearing, hold the serving night, or send the strangers on. If the serving night is held, the strangers are told, in words they cannot follow, to bring out everything they have kept and serve it to every band while old people they cannot understand name shares the family never had, at a custom nobody has explained to them, and the scenario does not say what they do. They have nothing but what Osipisa gave them, a mother who has known famine keeps back what she can for her children, and nobody has told the family that everything kept is to be brought out. The Loon band reads any food still kept back as the mark of one gone over, and Osipisa reads it as what any family does that has starved.
 
-**Consequences.** A hearing that lets the strangers speak is a thing the lake has not done since the killing, and it binds every band that sat through it. The fat given without a hearing satisfies the Loon band and leaves half the lake ashamed. Strangers sent on into the forest meet the next band alone.
+**Consequences.** A hearing that lets the strangers speak is a thing the lake has not done since the killing, and it binds every band that sat through it. A serving night held without a hearing satisfies the Loon band and leaves half the lake ashamed. Strangers sent on into the forest meet the next band alone.
 
-**If bypassed.** The lake argues until the weirs close, and gives the fat on the last day.
+**If bypassed.** The lake argues until the weirs close, and holds the serving night on the last evening.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-The lake argues through the summer. On the last day of the gathering the Loon band gives the strangers the hot fat before whoever is still there, and Osipisa walks away from the fire. Whatever the lake sees in them, the family leaves the lake before the freeze-up, and the bands that meet the next Barren-Ground people coming south remember what the Loon Lake did.
+The lake argues through the summer. On the last evening of the gathering the Loon band holds the serving night for the strangers before whoever is still there, and Osipisa walks away from the shore. Whatever the lake sees in them, the family leaves the lake before the freeze-up, and the bands that meet the next Barren-Ground people coming south remember what the Loon Lake did.
 
 ## Aftermath {#aftermath}
 
-A party that made a hearing possible is welcome at the Loon Lake for as long as Osipisa keeps it. One that stood witness to the fat has the Loon band's thanks. One that took the strangers away has a family of the barrens who owe it their lives, and a guide to the treeline and the copper trade beyond it.
+A party that made a hearing possible is welcome at the Loon Lake for as long as Osipisa keeps it. One that stood witness at the serving night has the Loon band's thanks. One that took the strangers away has a family of the barrens who owe it their lives, and a guide to the treeline and the copper trade beyond it.
 
 ## See Also {#see-also}
 

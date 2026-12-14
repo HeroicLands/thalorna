@@ -21,7 +21,7 @@ Most of it is dug on the shores of the [[place-tsknhkhnion|Copper Lake]] in the 
 
 At Hammerstone a smith (_tsikenhahen_) sets a lump on a flat anvil stone and beats it with a round hammerstone held in both hands, folding and beating it again until it is a sheet, a bar or the rough shape of a blade, then grinds and polishes it with sand and water. The fire only softens copper that has grown hard under the hammer. A good smith makes an awl in a morning, a knife in a day and a speaker's throat plate in a month.
 
-A little copper comes from the barren grounds of the far north. The barren-ground bands bring it to the treeline and trade it to the Spruce People's forest bands for spruce gum, birch bark and wood for spear shafts, and from there it goes south from hand to hand. The trade at the treeline opens every year with a gift of food from the Spruce People to the barren-ground bands, before anything is traded.
+A little copper comes from the barren grounds of the far north. The barren-ground bands bring it to the treeline and trade it to the Spruce People's forest bands for spruce gum, birch bark and wood for spear shafts, and from there it goes south from hand to hand. The trade at the treeline opens every year with a meal that the Spruce People cook for the barren-ground bands and eat with them, before anything is traded.
 
 ## The Forms It Takes
 
