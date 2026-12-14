@@ -3,7 +3,7 @@ shortcode: dbtpdqtdsk
 name: {full: A Debt Paid at the Quiet Desk}
 type: scenario
 subType: adventure
-description: "A Besikar docker is bound for a debt he says he paid, his bond lies in a counting-house strongroom on the Guild Quarter, and the veterans' hall that plans the night's work to take it has one Keeper who tells the Auric Compact every night it decides."
+description: "A Besikar docker is bound for a debt he says he paid, his bond lies in a counting-house strongroom on the Guild Quarter, and the veterans' halls that keep the Unchained oath are planning the night's work to take it."
 tags: [gm, draft]
 data:
   parents: []
@@ -21,7 +21,7 @@ data:
 
 > The evening gun has hardly sounded over the Guild Quarter when the runners come up the quay with their satchels chained to their wrists. One of them stops at a door between two warehouses, knocks twice, and goes in. Above the door a lamp is lit in a long room of desks. From the roof across the lane a young porter with a broken link on a cord at his throat watches the lamp and counts the windows.
 
-A docker of [[place-besikar2|Besikar]]'s waterfront is bound to work off a debt he says he has already paid. The paper that binds him is a sealed bond in a strongroom, and the strongroom is behind the counting room of [[being-kdmytlmn|Kadumuya Telmuni]] on the Guild Quarter. [[being-dnsherkn|Dannush Erkuni]], a Link of the [[affiliation-unchained|Unchained]], wants the bond found and burned where the docker can see the ashes. The veterans' halls that keep the oath plan such a night together, and one of the two halls that will plan this one belongs to [[being-zlmrzzn|Zilmar Ezzinu]], who has told the [[affiliation-auricompct|Auric Compact]] about every strongroom night decided in his loft for two years.
+A docker of [[place-besikar2|Besikar]]'s waterfront is bound to work off a debt he says he has already paid. The paper that binds him is a sealed bond in a strongroom, and the strongroom is behind the counting room of [[being-kdmytlmn|Kadumuya Telmuni]] on the Guild Quarter. [[being-dnsherkn|Dannush Erkuni]], a Link of the [[affiliation-unchained|Unchained]], wants the bond found and burned where the docker can see the ashes. The veterans' halls that keep the oath plan such a night together, and one of the two halls that will plan this one belongs to [[being-zlmrzzn|Zilmar Ezzinu]], who informs for the [[affiliation-auricompct|Auric Compact]]. Three Breakers of the Besikar halls have been taken in the last two years, and each of those nights was decided in his loft.
 
 This is a heist in four movements: find the strongroom, learn the house, choose the night, and go in. The party can be hired by the hall, by the Compact or by Kadumuya herself, and each employer puts it on a different side of the same door. Run it for a standard party. An infiltrator and a climber matter more than a fighter, someone who can pass as a merchant's agent opens the counting room by day. Drawing blood on the night breaks the oath of the people the party works beside.
 
@@ -29,8 +29,8 @@ This is a heist in four movements: find the strongroom, learn the house, choose 
 
 - **The trouble.** The docker paid his debt in coin to a lender's runner, who carried it to Kadumuya's desk. Her clerks entered the coin on a cargo account under another name, and the lender called the note anyway. The docker has no receipt and is bound for seven years' work.
 - **The prize.** Kadumuya's strongroom holds the docker's bond, the clerks' sheet that shows where his coin went, the bonds of six other bound men and women, and the loan note of Zilmar's son.
-- **The snare.** Zilmar meets the Compact's enforcer on the first night of each month. Any strongroom night his hall hears of before that meeting has marines waiting inside it.
-- **The clock.** Five days, from the hook to the night the halls choose, with Zilmar's meeting on the third.
+- **The snare.** Zilmar meets the Compact's enforcer on the first night of each month and passes on the strongroom nights he chooses. A night he passes on has marines waiting inside it.
+- **The clock.** Five days, from the hook to the night the halls choose. The third day is the first of the month, and Zilmar meets the enforcer that night.
 - **The choices.** Which papers to take, which to burn, whom to tell the night, and whether to expose the man who sold three Breakers.
 - **If nobody acts.** The halls send their Links on the decided night, the marines take the Breaker, and the docker works his seven years.
 
@@ -40,9 +40,9 @@ This is a heist in four movements: find the strongroom, learn the house, choose 
 
 **The strongroom.** The Ledger lender rents shelf space in Kadumuya's strongroom, as smaller lenders on the Quarter rent room in the strongrooms of larger houses. The room holds the house's own cargo papers, the reconciliation sheets of the season, and a box of the lender's bonds: the docker's and six others. The box also holds a loan note signed by Zilmar's son for his share in a fishing boat. The son is not in default, and his note is not a bond.
 
-**Kadumuya.** She is a principal of the Crimson Ledger and handles the laundering accounts of its council through her managers. She does not know the docker's name. She knows that a reconciliation sheet showing one man's coin entered against another venture's account is exactly what the [Pazasuni]{.name data-type="affiliation"} of the [[affiliation-vezakuni|Vezakuni]] would need, if the younger councilors win the vote for its stronger powers. The sheet proves a transfer between two ventures. It does not prove her place on the Ledger's council.
+**Kadumuya.** She is a principal of the Crimson Ledger and handles the laundering accounts of its council through her managers. She does not know the docker's name. She knows that a reconciliation sheet showing one man's coin entered against another venture's account is exactly what the [Pazasuni]{.name data-type="affiliation"} of the [[affiliation-vezakuni|Council of the Guild-Wardens]] (the Vezakuni) would need, if the younger councilors win the vote for its stronger powers. The sheet proves a transfer between two ventures. It does not prove her place on the Ledger's council.
 
-**The halls.** Dannush's hall sends its Links for the climbing; Zilmar's loft is where the Old Hands of both halls decide the night. That custom is older than the outlawing, and every strongroom night of the Besikar waterfront in two years has been set there. Zilmar meets the Compact's enforcer at midnight on the first night of each month in a chandler's back room on the quay and tells him what the loft has decided. The enforcer brings marines, as he did on the night the third Breaker was taken. Zilmar is paid in the forgiveness of debts the enforcer never names, and he tells himself that he informs to keep the young Links alive.
+**The halls.** Dannush's hall sends its Links for the climbing; Zilmar's loft is where the Old Hands of both halls decide the night. That custom is older than the outlawing, and the three nights on which Breakers were taken in the last two years were all set there. Zilmar meets the Compact's enforcer at midnight on the first night of each month in a chandler's back room on the quay and tells him whichever of the loft's nights he chooses to pass on. The enforcer brings marines, as he did on the night the third Breaker was taken. Zilmar is paid in the forgiveness of debts the enforcer never names, and he tells himself that he informs to keep the young Links alive.
 
 **What Zilmar wants this time.** When he hears which strongroom the halls mean to open, he learns that his son's note sits in the same box. He wants the note out and the night ruined, and he cannot have both through the Compact. If the party seems likely to reach the box, he asks it privately to bring the note to him, which tells a careful party that he knows more about the box than the loft was told.
 
@@ -51,19 +51,19 @@ This is a heist in four movements: find the strongroom, learn the house, choose 
 
 ### Wants and fears
 
-| Person                                                                            | Wants                                                                                         | Fears; what changes their behavior                                                                                                |
-| --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Dannush                                                                           | Every bond in the box burned; to be worthy of his father's hall                               | That the traitor is someone he loves; he agrees to a false night once a stranger says aloud what he has only thought              |
-| Zilmar                                                                            | His son's note out of the box; nobody killed                                                  | His son taken for a debt again; he informs as usual unless the party gives him a way to save the note without the enforcer        |
-| Kadumuya                                                                          | The reconciliation sheet kept from the Pazasuni; balances paid before the next cargo goes out | A receipt in the wrong hands; she trades the docker's bond for the sheet without a moment's thought, because the bond is not hers |
-| The docker (no being note; the bound docker of Dannush's quay)                    | His family fed and his name clear                                                             | Going to sea and never coming back; he chooses proof over ashes if anyone offers him a way to stay                                |
-| The Compact's enforcer (no being note; the office the Compact's governance names) | A Breaker taken, quietly                                                                      | Losing Zilmar; he never names his informer, even to a party the Compact hires                                                     |
-| [[being-rzznpddn\|Razzina Padduni]]                                               | The Yamuzel halls kept safe from a sold hall in Besikar                                       | Learning which hall it is too late; she pays well for a name with proof behind it                                                 |
+| Person                              | Wants                                                                                         | Fears; what changes their behavior                                                                                                          |
+| ----------------------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Dannush                             | Every bond in the box burned; to be worthy of his father's hall                               | That the traitor is someone he loves; he agrees to a false night once a stranger says aloud what he has only thought                        |
+| Zilmar                              | His son's note out of the box; nobody killed                                                  | His son taken for a debt again; he passes this night to the enforcer unless the party gives him a way to save the note without the enforcer |
+| Kadumuya                            | The reconciliation sheet kept from the Pazasuni; balances paid before the next cargo goes out | A receipt in the wrong hands; she trades the docker's bond for the sheet without a moment's thought, because the bond is not hers           |
+| The docker                          | His family fed and his name clear                                                             | Going to sea and never coming back; he chooses proof over ashes if anyone offers him a way to stay                                          |
+| The Compact's enforcer              | A Breaker taken, quietly                                                                      | Losing Zilmar; he never names his informer, even to a party the Compact hires                                                               |
+| [[being-rzznpddn\|Razzina Padduni]] | The Yamuzel halls kept safe from a sold hall in Besikar                                       | Learning which hall it is too late; she pays well for a name with proof behind it                                                           |
 
 ## Hooks {#hooks}
 
 - **The hall's errand.** Dannush needs people a moneylender's clerk does not know by sight to learn which strongroom holds the docker's bond, and then to go in with him. The hall pays nothing; the docker's wife feeds the party, and the hall hides it for a week if it crosses the Compact.
-- **The Yamuzel letter.** Razzina sends the party to Besikar with the same request in her own hand and a second, private one: learn which Besikar hall the Compact hears from, and bring her proof she can read to the Old Hands of Yamuzel.
+- **The Yamuzel letter.** Razzina sends the party to Besikar with a request in her own hand: a dock worker of Yamuzel's Veterans' Quarter is bound for a debt he says he paid, and his bond lies in the same box as the Besikar docker's. She adds a second, private request: learn which Besikar hall the Compact hears from, and bring her proof she can read to the Old Hands of Yamuzel.
 - **The counting-house errand.** Kadumuya hires messengers to carry a receipt to another port and return with its acknowledgment. A party that takes the work is inside her counting room by day, handed papers, and paid well; the hall wants it for exactly that reason.
 - **The Compact's contract.** The Compact's enforcers want a Breaker taken before the next strongroom night and hire a party the halls do not know by sight. The first hall the party drinks in is Zilmar's. Run the adventure from the other side of the door: the party learns the halls' plan, and the enforcer's confidence tells it that the Compact already knows.
 
@@ -80,13 +80,13 @@ Dannush says only that the hall burns bonds, and that it needs to know where thi
 
 ## The Clock {#clock}
 
-The adventure runs five days. Tell the players the day at each dawn. A party can work on several fronts in a day by splitting, with fewer people at each.
+The adventure runs five days. The third day is the first of the month. Tell the players the day at each dawn. A party can work on several fronts in a day by splitting, with fewer people at each.
 
 | Day    | What happens without the party                                                                                                                                                     | What the party can still do                                         |
 | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
 | First  | The hook; the docker begins his second week of bound work                                                                                                                          | Ask on the quay; follow the evening runner                          |
 | Second | Kadumuya's counting room is open from first light to the evening gun; at night the Old Hands of both halls meet in Zilmar's loft and set the strongroom night for the fourth night | Scout the house by day; attend the loft, or keep the target from it |
-| Third  | Midnight: Zilmar meets the enforcer in the chandler's back room                                                                                                                    | Watch the chandler's; go in tonight, before the meeting matters     |
+| Third  | The first of the month; at midnight Zilmar meets the enforcer in the chandler's back room                                                                                          | Watch the chandler's; go in tonight, before the meeting matters     |
 | Fourth | Kadumuya dines at a guild dinner; the enforcer places marines inside the strongroom at dusk if Zilmar has told him                                                                 | The decided night                                                   |
 | Fifth  | The docker's wife sells her loom                                                                                                                                                   | Aftermath                                                           |
 
@@ -147,7 +147,7 @@ The halls set the fourth night because Kadumuya is out of her house at the guild
 
 **Choices.** Watch both doors; follow the enforcer; follow Zilmar home; or confront Zilmar on the quay.
 
-**What the party learns.** Anyone who watches both doors sees the two men on the same night. Zilmar knows he has been seen before he reaches the end of the quay, because his son is the lookout on the corner. Confronted, he does not deny it. He says that the young Links die in strongrooms if the halls are impatient, that he kept the day of the Yamuzel rising from the enforcer, if he has, and that his son's note is in the box.
+**What the party learns.** Anyone who watches both doors sees the two men on the same night. Zilmar knows he has been seen before he reaches the end of the quay, because his son is the lookout on the corner. Confronted, he does not deny it. He says that the young Links die in strongrooms if the halls are impatient, that he kept the day of the Yamuzel rising from the enforcer, and that his son's note is in the box.
 
 **Setback and reroute.** A party that does not watch the chandler's learns the truth on the night, from where the marines wait. A party that goes in on the third night, before the meeting, avoids the trap and learns nothing about Zilmar, unless he asks for his son's note, which he does before the night if he believes the party will reach the box.
 
@@ -211,7 +211,7 @@ The Old Hands choose the fourth night in Zilmar's loft. Zilmar tells the enforce
 [[affiliation-crimsnldgr|The Crimson Ledger]]
 : the lender and the counting house behind it
 
-[[affiliation-vezakuni|Vezakuni]]
+[[affiliation-vezakuni|The Council of the Guild-Wardens]]
 : the guild council whose Pazasuni want evidence of the Ledger's reach
 
 [[scenario-mnthbfrrvw|The Month Before the Review]]{.show}

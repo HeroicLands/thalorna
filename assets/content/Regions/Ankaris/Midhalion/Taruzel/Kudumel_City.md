@@ -113,7 +113,7 @@ The fire in Kudumel's oldest temple was burning before the empire came to the is
 : the regional overview
 
 [[scenario-frtymlsmrd|Forty Miles to the Amradi Shore]]{.show}
-: a scenario: a letter-writer of the caravan courts run across the strait ahead of an inquirer
+: a scenario: a chase across the strait to the Amradi shore
 
 # The Truth of Kudumel {#truth .secret}
 
