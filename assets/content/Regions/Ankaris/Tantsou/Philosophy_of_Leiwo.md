@@ -131,7 +131,7 @@ Marriage, ritual and daily custom are all arranged to keep Lei flowing properly 
 [[lore-wanduo|Wandwo]]
 : the sorcerers who work Lei through the petition
 
-[[skill-petitioncraft|Petition Craft]]
+[[skill-petition|Petition]]
 : the skill of filing the standard petitions, the few workings that are quick to begin
 
 [[lore-castelaws|Caste Laws]]

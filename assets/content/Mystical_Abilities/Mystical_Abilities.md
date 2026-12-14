@@ -24,7 +24,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
-  AND sohl.system.assocSkillCode = 'petitioncraft'
+  AND sohl.system.assocSkillCode = 'petition'
 ORDER BY name.full COLLATE NOCASE
 ```
 
