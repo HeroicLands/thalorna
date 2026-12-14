@@ -117,46 +117,6 @@ sohl:
             shockValue: 5
             probWeight: 500
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-          - name: Left Eye
-            shortcode: leyeloc
-            bodyPartCode: headpart
-            bleedingSusceptibility: medium
-            amputability: none
-            shockValue: 5
-            probWeight: 15
-            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-          - name: Right Eye
-            shortcode: reyeloc
-            bodyPartCode: headpart
-            bleedingSusceptibility: medium
-            amputability: none
-            shockValue: 5
-            probWeight: 15
-            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-          - name: Nose
-            shortcode: noseloc
-            bodyPartCode: headpart
-            bleedingSusceptibility: medium
-            amputability: none
-            shockValue: 5
-            probWeight: 30
-            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-          - name: Left Cheek
-            shortcode: lcheekloc
-            bodyPartCode: headpart
-            bleedingSusceptibility: medium
-            amputability: none
-            shockValue: 4
-            probWeight: 60
-            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-          - name: Right Cheek
-            shortcode: rcheekloc
-            bodyPartCode: headpart
-            bleedingSusceptibility: medium
-            amputability: none
-            shockValue: 4
-            probWeight: 60
-            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
           - name: Left Ear
             shortcode: learloc
             bodyPartCode: headpart
@@ -181,14 +141,6 @@ sohl:
             shockValue: 4
             probWeight: 30
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
-          - name: Jaw
-            shortcode: jawloc
-            bodyPartCode: headpart
-            bleedingSusceptibility: medium
-            amputability: none
-            shockValue: 4
-            probWeight: 60
-            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
           - name: Neck
             shortcode: neckloc
             bodyPartCode: headpart
@@ -196,6 +148,22 @@ sohl:
             amputability: low
             shockValue: 5
             probWeight: 200
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Neck Slits
+            shortcode: lnslitloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: high
+            amputability: none
+            shockValue: 5
+            probWeight: 120
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Neck Slits
+            shortcode: rnslitloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: high
+            amputability: none
+            shockValue: 5
+            probWeight: 120
             protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
           - name: Right Shoulder
             shortcode: rshldloc
