@@ -129,6 +129,30 @@ WHERE type = 'mysticalability'
 ORDER BY name.full COLLATE NOCASE
 ```
 
+## Itsani Day-Table Workings
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Name",
+       description  AS "Description"
+FROM notes
+WHERE type = 'mysticalability'
+  AND list_contains(tags, 'itsani-day-working')
+ORDER BY name.full COLLATE NOCASE
+```
+
+## Ritual Action
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Name",
+       description  AS "Description"
+FROM notes
+WHERE type = 'mysticalability'
+  AND subType = 'ritualaction'
+ORDER BY name.full COLLATE NOCASE
+```
+
 ## Spirit Action
 
 ```sql {allow-empty=true}
