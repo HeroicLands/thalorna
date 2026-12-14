@@ -1,0 +1,28 @@
+---
+shortcode: stdpetcharm
+name: {full: "Charm"}
+type: mysticalability
+subType: arcaneincantation
+description: "Makes a close subject consider the caster a friend."
+tags: [tantsou]
+data:
+  kind: spell
+  icon: icon-divination
+  assocSkill: skill-petition
+  templatePriority: null
+  packFolder: stdpetitions
+sohl:
+  system:
+    assocSkillCode: petition
+    masteryLevelBase: 0
+    levelBase: 2
+    charges: {value: null, max: null}
+---
+
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
+
+A close subject considers the caster a friend and wants to help.
+
+The Tantsou file this petition with the administration of Spirit, the domain of the soul and consciousness, which the celestial bureaus govern together.
+
+It is a standard petition, one of the few Tantsou workings that are quick to begin: it needs only a simple component of the element at hand. Filing it is wearying, because the petitioner spends their own power in calling on the administration. Use [[skill-petition|Petition]] for the player-invoked test.

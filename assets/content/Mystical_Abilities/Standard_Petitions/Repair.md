@@ -1,0 +1,28 @@
+---
+shortcode: stdpetrepair
+name: {full: "Repair"}
+type: mysticalability
+subType: arcaneincantation
+description: "Knits a broken or shattered object together."
+tags: [tantsou]
+data:
+  kind: spell
+  icon: icon-tree
+  assocSkill: skill-petition
+  templatePriority: null
+  packFolder: stdpetitions
+sohl:
+  system:
+    assocSkillCode: petition
+    masteryLevelBase: 0
+    levelBase: 2
+    charges: {value: null, max: null}
+---
+
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
+
+A broken or shattered object knits together.
+
+The Tantsou file this petition with the administration of Earth, the domain of stability, foundation and persistence, whose lord is [[lore-daotouwochaidty|Dautou Wochai]].
+
+It is a standard petition, one of the few Tantsou workings that are quick to begin: it needs only a simple component of the element at hand. Filing it is wearying, because the petitioner spends their own power in calling on the administration. Use [[skill-petition|Petition]] for the player-invoked test.
