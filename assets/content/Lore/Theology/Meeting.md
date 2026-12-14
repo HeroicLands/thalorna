@@ -18,17 +18,21 @@ The forest's gift comes before every other. The Cedar People say that in the fir
 
 ## The Powers
 
-The Cedar People hold that the sea and the forest have powers (_temkwas_) in them, and they give those powers no faces and few names. A power owns what the coast takes from it. The coast does not say what a power is like, only what it is owed.
+The Cedar People hold that there are powers (_temkwas_) in the sea, the forest, the sky and the animals, and they give those powers no faces and few names. A power owns what the coast takes from it. The coast does not say what a power is like, only what it is owed.
 
 - **The forest** is owed the asking. A carver speaks to a cedar before he cuts it, tells it what it will become and asks it to give, and a woman stripping bark takes one strip from each tree and says aloud what she has taken. A house that clears a slope of cedar without asking has taken without return, and the coast holds that the powers of the forest remember it.
 - **The sea** is owed the count. Every whale, every seal and every canoe-load of halibut is counted aloud on the beach before it is cut, as a gift from the sea, and the shares go out in the order of seats.
 - **The salmon** are owed the free-run days. Each house's Keeper counts the run aloud as it comes up the river, and the village answers it by leaving its weirs open on the days the Keepers fix, so that the fish go upriver untouched. A village that wastes salmon, or keeps its weirs shut through the free-run days, has taken without return, and the coast holds that the run fails there.
 
+The sky has powers too, in the wind and the rain that come in off the sea, and every kind of animal has an eldest among its kind. The coast keeps no count with the sky. It asks an animal power when it hunts that power's kind, as a carver asks a cedar, and the salmon are the animal power it owes most.
+
 The [Village of the Dead]{.name data-type="place/settlement"} lies beyond the edge of the sea, the coast says, and the dead live there as on the coast, in houses, by fires, waiting for their names to be lifted.
 
 ## The Healers
 
-A healer (_hemnis_) is a person a power has taught. The teaching comes in a sickness or in a dream, often both: a person lies near death, travels in a dream to where a power keeps its house, and comes back with a song and the power's help. A healer cures by singing that song, by drawing out a sickness the power shows them, and, in the worst cases, by going into a trance and traveling to the Village of the Dead to learn what a hungry dead kinsman claims. A healer is paid in blankets and charges a chief more.
+A healer (_hemnis_) is a person a power has taught. The teaching comes in a sickness or in a dream, often both: a person lies near death, travels in a dream to where a power keeps its house, and comes back with a song and the power's help. The power may be one of the sea, the forest, the sky or an animal kind. A healer cures by singing that song, by drawing out a sickness the power shows them, and, in the worst cases, by going under a canopy of burning fern and traveling to the Village of the Dead to learn what a hungry dead kinsman claims. A healer is paid in blankets and charges a chief more.
+
+The canopy is the healer's road to the dead. The healer sits at the banked fire, the household lowers a canopy of cedar-bark mats over the healer and the coals together, and dried fronds of [[concoctiongear-windfallfern|Windfall Fern]] go onto the coals beneath it. The household sits on the benches outside, keeps still and speaks the sick person's name aloud until the healer answers from under the mats in a flat voice, as if from far off. The household lifts the canopy, and the healer never lifts it from inside. A canopy left down too long kills the healer under it, and a healer who goes under it with no sick person to answer for is said to be owed by the fern.
 
 The healers belong to no house's order. A slave can be taught by a power as readily as a chief, and the coast says so, and has never known what to do about it.
 
@@ -38,7 +42,7 @@ The healer whom the northern inlets send for is [[being-dimasnilkwa|Dimasnilkwa]
 
 The Cedar People hold that the dead keep count too. A dead kinsman who says a debt of his was never answered may take the soul of a living person of his house and hold it until the debt is paid, and the person sickens while the soul is gone.
 
-When a healer finds that a soul has been taken, the healer goes to the Village of the Dead in trance, at night, with the sick person's household on the benches and the fire banked low, and asks the dead kinsman what he claims. The healer comes back and says the claim aloud. Then the house's Keeper of the Count searches the house's count for it. A debt the Keeper finds unanswered, the house pays at the sick person's side, before witnesses, with the Keeper counting it aloud, and the healer goes back to the dead with the count and asks for the soul.
+When a healer finds that a soul has been taken, the healer goes to the Village of the Dead under the canopy, at night, with the sick person's household on the benches speaking the sick person's name and the fire banked low, and asks the dead kinsman what he claims. The healer comes back and says the claim aloud. Then the house's Keeper of the Count searches the house's count for it. A debt the Keeper finds unanswered, the house pays at the sick person's side, before witnesses, with the Keeper counting it aloud, and the healer goes back to the dead with the count and asks for the soul.
 
 A claim that no Keeper remembers is harder. A claim no witness remembers was never made, on the coast, and the dead do not always accept that. The healer must bargain, going back and forth between the house and the Village of the Dead for as many nights as it takes, and the house pays the healer for every night. The household pays the witnesses and feeds the whole house when it is over, so a hard paying costs as much as a small giving feast. Dimasnilkwa has bargained more souls back than any healer of the inlets. No house has ever paid a healer to bargain for the soul of a slave, because a slave has no count to search, and none of the healers has offered to go for nothing.
 

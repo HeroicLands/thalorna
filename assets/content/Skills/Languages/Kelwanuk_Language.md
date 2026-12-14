@@ -21,7 +21,7 @@ data:
     - name: "Names, gifts and rank"
       holds: "Names and seats, the giving feast, debts, rank, and the offices of a house."
     - name: The count and the dead
-      holds: "The debt nights, the powers of sea and forest, the healers, and the names of the dead."
+      holds: "The debt nights, the powers, the healers, and the names of the dead."
     - name: Kin and the house
       holds: "Kin, marriage and household, and a person's place in a house."
     - {name: Body and feeling, holds: "The body, the senses, health, needs and the passions."}
@@ -1265,7 +1265,7 @@ data:
     - form: "temkwas"
       class: n
       field: "The count and the dead"
-      gloss: "a power of the sea or the forest; a being that owns what the coast takes from it"
+      gloss: "a power of the sea, the forest, the sky or an animal kind; a being that owns what the coast takes from it"
       source: {kind: coined}
     - form: "hemnis"
       class: n

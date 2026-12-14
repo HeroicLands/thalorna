@@ -3,11 +3,11 @@ shortcode: tiyuppilikin
 name: {full: "Sky's Count", shuq: [tiyup pilikin]}
 type: lore
 subType: theology
-description: "The faith of the Shell-Bead People: the sky keeps a count of what the world owes, the Sun collects it, the astronomer-priests read the year's balance at the Reckoning and name the tides for the first shell, and they judge the sorcerers who collect debts nobody owed."
+description: "The faith of the Shell-Bead People: the sky keeps a count of what the world owes, the Sun collects it, the astronomer-priests read the year's balance at the Reckoning and name the tides for the first shell, and they judge the sorcerers who collect debts nobody owed; beside them the shamans, whom the sea or the sky chose, drink the Counting Pod the priests count out."
 tags: [religion]
 data: {culture: shuqashclt, packFolder: shuqash}
 
-# terran_analog: "Motifs: a faith of cosmic credit, in which the sky lends days and the sun collects its debt in lives; a sky that is a country of towns; a priesthood that reads the sun, the moon and the tides and announces the year's balance; sickness treated as a debt the body carries; sorcery as the collection of a debt never owed; fear of poisoners. The setting's own: the beads as fallen stars, the first shell dived for at coming of age, and the priests' house entered by a loan."
+# terran_analog: "Motifs: a faith of cosmic credit, in which the sky lends days and the sun collects its debt in lives; a sky that is a country of towns; a priesthood that reads the sun, the moon and the tides and announces the year's balance; sickness treated as a debt the body carries; sorcery as the collection of a debt never owed; fear of poisoners. The setting's own: the beads as fallen stars, the first shell dived for at coming of age, the priests' house entered by a loan, and shamans outside the house who drink a dose the priests count against their beads."
 ---
 
 ## Overview
@@ -25,6 +25,8 @@ The sky is a country with towns in it, above the one the people live in, and its
 **The Moon** (_ayul_) is the Sun's sister and the sky's counter. She keeps the tally of every month in her waxing and waning, and she counts the sea in and out on every shore, so that the tides keep her count. On her own nights she watches the women of the towns, who keep the household counts as she keeps the sky's.
 
 **The fallen stars** are the beads. In the oldest songs the sky once held more stars than it does now, and the stars that fell into the western sea became the olive snails whose shells the islanders drill. A strand of beads is a little of the sky's own wealth, and counting it is a small copy of the work the priests do. A crossing strand given to the sea at death goes back up with the soul that paid it, and the dead live in the sky's towns.
+
+**The sea and the rest** have persons of their own. The sea takes the crossing strands and the drowned, the animals of the kelp beds and the oak slopes keep their own counsel, and the ground that grows the acorns is owed its share like any lender. The coast pays them their beads and their meal, and the shamans deal with them more than the priests do. The priests' count is the sky's.
 
 ## The Sky's Reckoning
 
@@ -51,6 +53,12 @@ The astronomer-priests learn the sky over many years: the rising points of the s
 - **They heal.** A sickness is a debt the body has been made to carry. A priest called to the sick first reckons it: the sick person and the family must say every debt they owe and every debt owed to them, and those that can be paid are paid that day. Then the priest sweats the sick, gives them herbs, and names his fee.
 - **They judge sorcery.** It is told below.
 
+## The Shamans
+
+Beside the priests' house, and outside it, are the shamans. A shaman is a person the coast says the sea or the sky chose: a diver who came up from the beds after the canoe had given them up, a child who lived through a fever that killed its brothers, a fisher washed ashore alive after a night in the water. The coast says such a person comes back changed, and an older shaman teaches them what the change means. A shaman lends the house no strands, swears no oath and keeps no count, and most shamans are the children of fishers and gatherers. They hold no office and judge nothing.
+
+How a shaman deals with the sea, the animals and the ground is the Game Master's to decide. A shaman's chief work for the priests is to drink. The priests hold [[concoctiongear-countingpod|Counting Pod]] by the house's oath: they gather the pods, roast the seeds and count each dose out seed by seed against the drinker's own strand, so that a longer strand takes more seeds and a shorter one takes few. In a hard sickness a priest counts the cup and a shaman drinks it at the sick person's side. The household sits around them through the night, awake and still, each holding their own crossing strand and telling it aloud bead by bead. The shaman grows drowsy, then wakes with wide pupils, says that bright points wheel and gather overhead, and speaks in short, counted phrases, and the priest reckons the sickness's debt from what the shaman says. Then the shaman sleeps a long, hard sleep that nothing breaks until it ends. The family pays the priest, and the priest pays the shaman.
+
 ## The Short Strand
 
 A sorcerer (_alpashaq_) is someone who collects a debt that was never owed. The coast holds that a person with a priest's learning and none of a priest's oath can send sickness into another person and draw their luck, their health or their life out of them, as a creditor draws beads. The only motive the coast recognizes is the count: envy of a neighbor's catch, a grudge over a bride-price, a debt the sorcerer believes he is owed and could not collect.
@@ -61,7 +69,9 @@ The priests are the only judges of sorcery, and they are paid for each judgment.
 
 ## The Grandmothers' Shore
 
-The naming of the tide for the first shell is the priests' by the house's oath, and it is not only theirs in fact. In the [[place-tulishlumuqrgn|Oak Valleys]] the grandmothers take their own grandchildren over the passes to a cove under the mountains where the beds come close to shore, as they say their grandmothers did. They choose the day themselves, read the water by its look, and watch from the rocks, without beads, without a canoe and without a priest. A valley youth who has dived from the grandmothers' cove counts the shell as theirs. The coast towns call it a short strand, a first shell taken with no count kept.
+The naming of the tide for the first shell is the priests' by the house's oath, and it is not only theirs in fact. Neither is the pod. In the [[place-tulishlumuqrgn|Oak Valleys]] the grandmothers take their own grandchildren over the passes to a cove under the mountains where the beds come close to shore, as they say their grandmothers did. They choose the day themselves, read the water by its look, and watch from the rocks, without beads, without a canoe and without a priest. A valley youth who has dived from the grandmothers' cove counts the shell as theirs. The coast towns call it a short strand, a first shell taken with no count kept.
+
+The counting pod grows wild on the valley slopes, and the grandmothers gather it themselves. A grandmother roasts the seeds and gives a cup to a sick grandchild, or to a valley shaman sitting with the sick, and counts the seeds by eye instead of against a strand. The priests say that the pod is theirs by oath and that a dose counted by eye is a short strand of another kind, because the margin between a dose and too much is narrow and a child's strand is short. The grandmothers answer that a priest's cup is priced for the coast.
 
 At the end of this summer a girl of a valley village above Tulishwil drowned at the cove on a day chosen by her mother's mother, [[being-ayulkal|Ayulkal]], Moon Arriving, who had taken thirty children over the pass before her. At the [Acorn Gathering]{.name data-type="lore/gathering"} the [Sky Elder]{.name data-type="lore/custom"}, [[being-tiyupliq|Tiyupliq]], Clear Sky, asked the headmen of the valleys to forbid the grandmothers' cove. [[being-ayullesh|Ayullesh]], Moon Running, the headman of Tulishwil, said that he would forbid it in the year a priest named the day for a valley child for the price of a basket. The priests have not lowered their price, and Ayulkal has promised her next grandchild the walk over the pass.
 

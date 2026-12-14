@@ -27,7 +27,9 @@ The drinker grows drowsy, then wakes with wide pupils. The drinker says that bri
 
 ## Who Takes It
 
-The astronomer-priests of the Shell-Bead People hold the pod by oath and give it in sickness. The price a priest asks is the Game Master's to set.
+The astronomer-priests of the Shell-Bead People hold the pod by oath and count each dose. In a hard sickness a priest counts the cup and a shaman drinks it at the sick person's side, and the priest reckons the sickness from what the shaman says. The price a priest asks is the Game Master's to set.
+
+In the [[place-tulishlumuqrgn|Oak Valleys]] the grandmothers gather the pod wild and count the seeds by eye, for a sick grandchild or for a valley shaman sitting with the sick. The priests hold that this breaks their oath.
 
 ## Its Dangers
 
@@ -39,7 +41,7 @@ The dose is small and the margin narrow. Few who drink it come to crave it.
 : the faith of the Shell-Bead People, whose priests hold the pod
 
 [[lore-shuqashclt|Shell-Bead People]]
-: the people who grow and count the seeds
+: the people who gather and count the seeds
 
 [[place-tulishlumuqrgn|Oak Valleys]]
 : the foothills where the vine grows

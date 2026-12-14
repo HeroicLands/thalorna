@@ -44,7 +44,7 @@ data:
     - name: "tsulayekwa"
       definition: "A cold name: the name of the dead, waiting for an heir to lift it."
     - name: "temkwas"
-      definition: "A power of the sea or the forest; a being that owns what the coast takes from it and teaches the healers."
+      definition: "A power of the sea, the forest, the sky or an animal kind; a being that owns what the coast takes from it and teaches the healers."
     - {name: "hemnis", definition: "A healer, whom a power has taught."}
     - name: "nakpulalas"
       definition: "The Meeting: the meeting of a gift with its answer, and the faith that keeps those meetings."
@@ -161,7 +161,7 @@ The dead are laid in a cedar box with their robes and tools, and the box is set 
 
 The living reach the dead through memory. A gift the dead gave, named at the fire, feeds them, and a house names its newly dead most often in the months after a death. The great reach is the lifting feast, which gives the dead person a name in the village of the dead and gives the heir the name on the coast.
 
-The dead reach the living through dreams and sickness. A dead kinsman who holds that a debt of his was never answered may take a living soul as surety for it. A healer (_hemnis_), a person whom a power of the forest or the sea has taught, goes into a trance, travels to the village of the dead and asks what the dead person claims, and the house pays it before witnesses at the sick person's side. The healer charges blankets, and charges more for a chief. The great cost is the feast: lifting a chief's name costs a house the wealth of a year or more, and the commoners of the house pay most of it in work.
+The dead reach the living through dreams and sickness. A dead kinsman who holds that a debt of his was never answered may take a living soul as surety for it. A healer (_hemnis_), a person whom a power has taught, most often in a sickness that nearly killed them, goes to the village of the dead under a canopy of cedar-bark mats with [[concoctiongear-windfallfern|Windfall Fern]] burning on the coals beneath it, while the household keeps still on the benches outside and speaks the sick person's name aloud. The healer comes back with what the dead person claims, and the house pays it before witnesses at the sick person's side. The healer charges blankets, and charges more for a chief. The great cost is the feast: lifting a chief's name costs a house the wealth of a year or more, and the commoners of the house pay most of it in work.
 
 ## What a Person Owes
 
