@@ -85,10 +85,10 @@ The cults are secret, and what they do is kept among their initiates.
 
 A Helionite does not experience religion as a separate sphere with its own authority. Temples are civic property, and priesthoods are civic offices, frequently held by men who also hold magistracies, so the worship of a city-state's patron is part of the city-state's public business. Her priestesses keep the flames in the winter vigil, and the ranks of the wider priesthood are set out in the Faith of Zunelas.
 
-The mystery cults are another kind of body. They are societies and not offices, they admit their members by stages of initiation, and they are secret. A person a cult has turned away from its rites is Veil-Denied.
+The mystery cults are another kind of body. They are societies and not offices, they admit their members by stages of initiation, and they are secret. A person a cult has turned away from its rites is Veil-Denied. Two of the cults are known by name in their own towns: [[affiliation-hairelion|Hairelion]], the House of the Choosing, in Kalidria, and [[affiliation-melthion|Melthion]], the House of the Seen, in Theradon.
 
 :::secret
-**The stages.** Every cult sorts the people around it into three standings: the devotee, who keeps the open festivals and has not been initiated; the initiate, who has been admitted and receives the cult's knowledge stage by stage; and the Veil-Denied, whom it has turned away. Within the initiates, how many stages a cult keeps and what separates one from the next the GM decides. Whether the cults share one ladder or each keeps its own, the GM decides.
+**The stages.** Every cult sorts the people around it into three standings: the devotee, who keeps the open festivals and has not been initiated; the initiate, who has been admitted and receives the cult's knowledge stage by stage; and the Veil-Denied, whom it has turned away. Within the initiates, how many stages a cult keeps and what separates one from the next the GM decides. Whether the cults share one ladder or each keeps its own, the GM decides. Hairelion and Melthion each keep three stages, and their notes give what each stage demands, what a stage reveals and the readings of what disclosure costs.
 
 **What every stage demands.** Three demands hold at every stage of every cult:
 
@@ -116,9 +116,11 @@ The cults reach beyond the city-states. The Velvet Hand, the syndicate that trad
 In [[place-vylariargn|Viléria]] the mystery traditions of Helionis offer initiation to a curious aristocracy, and a _kurthos_ (senator) may worship Árdavon in public and sit through a Helionite mystery initiation for the connections. The [[affiliation-ordoarcanis|Thordimalon]] watches Viléria's marketplace of faiths with unease, because religious variety opens doors for magical traditions it cannot control. In Thirenae and Theradon the Order's Helionis chapter works under [[lore-heladconcordat|the Concordat of Theory]], which lets a philosopher study and dispute arcane theory without joining it so long as he does not practice.
 
 :::secret
-**Initiates in office.** An initiate who holds a magistracy answers to two things at once: a public office in a culture that demands proof before witnesses, and a private bond his city cannot see. A wrong an initiate does quietly for his cult and leaves unanswered is the worst of wrongs by Helionite reckoning, because the concealment is as much the injury as the act, so its discovery costs him twice. Which magistrates of which city-state are initiated the GM decides. Decide an initiate only when an adventure needs him, and keep the choice in the campaign.
+**Initiates in office.** An initiate who holds a magistracy answers to two things at once: a public office in a culture that demands proof before witnesses, and a private bond his city cannot see. A wrong an initiate does quietly for his cult and leaves unanswered is the worst of wrongs by Helionite reckoning, because the concealment is as much the injury as the act, so its discovery costs him twice. Which magistrates of which city-state are initiated the GM decides, with two exceptions the cult notes fix: [[being-aghrnsrmks|Ághranes Ramikos]], the arsir of Kalidria, is an initiate of the second stage of Hairelion, and [[being-nmdrsafrs|Namidrós Afiros]], the arsir of Theradon, is an initiate of the third stage of Melthion. Decide any other initiate only when an adventure needs him, and keep the choice in the campaign.
 
-**How a party learns who is bound.** Membership comes to light through events: a vote that goes against a magistrate's known interest, two officials of rival factions acting together, a patron who knows what a lower stage was never told, a sponsor who answers for a stranger. Give the party the act and the witnesses, and let the party draw the connection. Reading this page tells a player nothing about any person's membership.
+**How a party learns who is bound.** Membership comes to light through events: a vote that goes against a magistrate's known interest, two officials of rival factions acting together, a patron who knows what a lower stage was never told, a sponsor who answers for a stranger. Give the party the act and the witnesses, and let the party draw the connection. The public text of this page tells a player nothing about any person's membership.
+
+**Private knowledge.** The public text of every cult's note says that the cult exists, what it asks for and how a party meets it, and names no member. Who belongs, what a stage demands and what an initiate wants stay in the secret blocks, and a player learns them only through events in play: the party carries an errand, protects a witness or watches two officials act together, and draws the connection itself. A player who reads a cult's public note knows the cult is there and nothing about the people the party is dealing with. When a character learns a member's name, the knowledge is the character's and its source is in the fiction, and an initiate who learns that an outsider knows has cause to find out who told.
 
 **Outsiders the cults watch.** The cults weigh people outside them by what they know and whose side they are on. They leave [[being-talirbshrn|Talira Basiron]], an alchemist of [[place-thyrenae2|Thirenae]], carefully alone, because they take her for someone who knows dangerous things and has joined no side.
 
@@ -185,3 +187,9 @@ A party meets the closed side as a question of who answers to whom. In a city-st
 
 [[lore-heladconcordat|The Concordat of Theory]]
 : the line between arcane theory and practice that Thirenae and Theradon agreed with the Order
+
+[[affiliation-hairelion|Hairelion]]
+: the House of the Choosing, a mystery cult of Kalidria
+
+[[affiliation-melthion|Melthion]]
+: the House of the Seen, a mystery cult of Theradon

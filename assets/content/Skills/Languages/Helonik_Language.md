@@ -6211,6 +6211,10 @@ data:
     - {name: Kumethis Agóranides, tongue: helonic, kind: given}
     - {name: Ghígnirion Tázines, tongue: helonic, kind: given}
     - {name: Órasima Khalivras, tongue: helonic, kind: given}
+    - {name: Hairelion, tongue: helonic, kind: body, gloss: the place of the choosing}
+    - {name: The House of the Choosing, tongue: translation}
+    - {name: Melthion, tongue: helonic, kind: body, gloss: the place of seeing}
+    - {name: The House of the Seen, tongue: translation}
   retired:
     - {form: Altinkale, instead: Krusteikhos, why: a town named with an Earth phrase}
     - {form: Altinkalan, instead: Krustéikhian, why: the demonym of a retired name}
