@@ -6,7 +6,7 @@ subType: region
 description: "The land of the Kingdom of Targud—the easternmost Nordmen kingdom, deep forest and tundra borderland against the Grukar."
 tags: [region]
 data:
-  english: {demonym: "Targudian", reading: ""}
+  english: {demonym: "Targudian", reading: "tar-GOO-dee-un"}
   lore: [nordheimnclt]
   parents: [nrdlndsrgn]
   borders: [{to: velanthrgn, bearing: S}]

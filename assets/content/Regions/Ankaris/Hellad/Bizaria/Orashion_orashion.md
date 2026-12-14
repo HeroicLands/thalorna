@@ -6,7 +6,7 @@ subType: polity
 description: "City-state of the Bizarian League—the League's forge city-state in the mountain interior, built on its mines, basalt walls and guild masters."
 data:
   templatePriority: null
-  english: {demonym: "Orashian", reading: ""}
+  english: {demonym: "Orashian", reading: "oh-RASH-ee-un"}
   epithet: null
   symbol: null
   governance:

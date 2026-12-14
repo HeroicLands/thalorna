@@ -6,7 +6,7 @@ subType: polity
 description: "Largest and most fertile of Tarvénia's three kingdoms in the central-southern lowlands—wealthy, populous, and politically ambitious, with the richest farmland in the realm."
 data:
   templatePriority: null
-  english: {demonym: "Lienriki", reading: ""}
+  english: {demonym: "Lienriki", reading: "lyen-RIK-ee"}
   epithet: null
   symbol: null
   governance:

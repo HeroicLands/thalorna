@@ -6,7 +6,7 @@ subType: region
 description: "The land of the Kingdom of Malagna, between Norgaad and Targud in the northern Nordlands."
 tags: [region]
 data:
-  english: {demonym: "Malagnan", reading: ""}
+  english: {demonym: "Malagnan", reading: "muh-LAG-nun"}
   lore: [nordheimnclt]
   parents: [nrdlndsrgn]
   borders: [{to: velanthrgn, bearing: SE}, {to: grkrhlmrgn, bearing: SW}]

@@ -6,7 +6,7 @@ subType: polity
 description: "Vedyara's preeminent center of gemcraft and jewelry, standing marble-bright on the Chandramahi River—artisans whose work commands prices across the known realms."
 data:
   templatePriority: null
-  english: {demonym: "Chandrapuri", reading: ""}
+  english: {demonym: "Chandrapuri", reading: "chan-druh-POO-ree"}
   epithet: null
   symbol: null
   governance:

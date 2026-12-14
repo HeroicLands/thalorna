@@ -6,7 +6,7 @@ subType: region
 description: The frozen southernmost continent—all but uninhabited, too cold in winter for anyone to live there, crossed only by summer hunters from the south, and holding ruins in its interior.
 tags: [continent, iseron]
 data:
-  english: {demonym: "Iseronian", reading: ""}
+  english: {demonym: "Iseronian", reading: "ee-seh-ROH-nee-un"}
   lore: [humanflk]
   parents: [worldthlrn]
   population: {actual: null}

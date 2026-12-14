@@ -6,7 +6,7 @@ subType: settlement
 description: "A great commercial city of Tarvénia behind the Twin Gate, home to the mother-houses of the Order of the Sealed Word and the Twinblade Order, the master register of contested oaths, and the moneylenders who make it one of the costliest markets in the west."
 tags: [city]
 data:
-  english: {demonym: "Olvestran", reading: ""}
+  english: {demonym: "Olvestran", reading: "ol-VES-trun"}
   lore: []
   parents: [tarvenirgn]
   population: {actual: 30000}
