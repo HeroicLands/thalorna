@@ -97,7 +97,7 @@ data:
       when: 620
       kind: accession
       depth: local
-      sources: [affiliation-shuiwojaidmn]
+      sources: [being-henzoshuiwo]
       summary: >-
         Shuiwojai Henzo becomes Dauzhwo of Shuiwojai at twenty-eight. In the years that follow he builds the largest fleet of the eight houses.
       standing: attested

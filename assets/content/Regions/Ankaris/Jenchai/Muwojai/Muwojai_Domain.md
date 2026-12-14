@@ -93,7 +93,7 @@ data:
       when: 615
       kind: accession
       depth: local
-      sources: [affiliation-muwojaidmn]
+      sources: [being-chaiwomuwoj]
       summary: >-
         Muwojai Chaiwo becomes Dauzhwo of Muwojai at thirty-seven. His father leaves him the patent, the roads and the Weiju, who keep the court's strongroom at Tsaimu.
       standing: attested
