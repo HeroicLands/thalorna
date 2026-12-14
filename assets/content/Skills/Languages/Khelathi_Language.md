@@ -7275,7 +7275,7 @@ data:
       gloss: goat
       source: {kind: coined}
     - {form: shalgar, class: n, field: Everyday speech, gloss: tent, source: {kind: coined}}
-    - {form: nezqet, class: n, field: Everyday speech, gloss: natron, source: {kind: coined}}
+    - {form: nezqet, class: n, field: Everyday speech, gloss: salt, source: {kind: coined}}
     - {form: sharmet, class: n, field: Everyday speech, gloss: sack, source: {kind: coined}}
     - form: wathetar
       class: n

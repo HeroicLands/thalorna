@@ -379,9 +379,9 @@ None of it is generous and all of it works. A Khelathi does not starve for being
 
 ## The Burial
 
-Death and burial in [[affiliation-empireakhlth|Au'Khelathu]] is a graded industry: the rich take months of preparation, the prosperous weeks, and the poor must scrape by for the best they can. The first grade runs seventy days and uses natron, costly resins, fine linen and an amulet at every joint; the second is a shorter course with cheaper oils; the third is a wash, a wrapping and a prayer.
+Death and burial in [[affiliation-empireakhlth|Au'Khelathu]] is a graded industry: the rich take months of preparation, the prosperous weeks, and the poor must scrape by for the best they can. The first grade runs seventy days and uses salt, costly resins, fine linen and an amulet at every joint; the second is a shorter course with cheaper oils; the third is a wash, a wrapping and a prayer.
 
-Tombs grade the same way. The Gar-Auu and their kin lie in the rock-cut Ways of the royal necropolis, the great nobles raise mastabas in the cemeteries that flank them, and the scribes and merchants buy niches in shared galleries further out. The poor go into pit-graves in the open desert—which, being hot and dry, mummifies a pauper for free, and often better than a cheap embalming would.
+Tombs grade the same way. The Gar-Auu and their kin lie in the rock-cut Ways of the royal necropolis, the great nobles raise stone tombs in the cemeteries that flank them, and the scribes and merchants buy niches in shared galleries further out. The poor go into pit-graves in the open desert—which, being hot and dry, mummifies a pauper for free, and often better than a cheap embalming would.
 
 Because the weighing of life spares nobody, nobody wants to be left without the minimum rites—and a whole apparatus exists to bury the poor decently. The temples keep paupers' fields and say the words over the destitute, and ordinary folk pay into burial clubs, which are neighborhood and guild societies whose one purpose is that no member goes to the West unwrapped. A laborer will go hungry before he misses a payment.
 
