@@ -51,6 +51,22 @@ See [[lore-elemcrtr|Elementals]].
 
 See [[lore-grukarfolk|Grukar]].
 
+## Talimari
+
+See [[lore-flktalimari|Talimari Folk]]. The giant beasts kin to the Talimari are listed with the animals.
+
+```sql
+SELECT address.slug                   AS _ref,
+       name.full                      AS "Name",
+       shortcode                      AS "Shortcode",
+       sohl.system.body.weight.base   AS "Weight",
+       sohl.system.body.bodyScaleBase AS "BodyScale",
+       description                    AS "Description"
+FROM notes
+WHERE type = 'being'
+  AND data.category = 'talimari'
+```
+
 ## Goblins
 
 See [[lore-goblinfolk|Goblins]].

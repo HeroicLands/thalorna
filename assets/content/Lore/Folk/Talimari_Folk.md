@@ -163,6 +163,15 @@ No band is like another, and no Talimari speaks for its people. Every band has i
 [[place-vylarismths|The Mouths]]
 : the river mouth of the Vilaris, a nursery and a gathering ground
 
+[[being-talimari|Talimari]]
+: the common Talimari body and its figures for play
+
+[[being-talimariwar|Talimari Warrior]]
+: the larger, hook-clawed Talimari that any brood may hatch
+
+[[being-talimarignt|Talimari Giant]]
+: the ten-armed beast of the open water kin to the Talimari
+
 [[skill-talimarilng|Talimari Pattern-Speech]]
 : their speech of color and movement
 
