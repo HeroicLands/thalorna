@@ -205,6 +205,19 @@ The lords of Lyenrik have contested the crown more often than anyone, and [Estar
 
 About 629 AF the hearth of the High Hall went out, and the greater candidates, the king of Lyenrik, [[being-zenotholtr|Zenoth Oltris]], among them, could each block the others. The lords gave their voices instead to [[being-ularrekgarr|Ularrek Garrundeta]], an old lord of Asturath's high valleys, who swore the terms and lit the hearth ([[lore-ularrekelect|The Election of Ularrek]]). He holds the crown still, as the guest of the king of Asturath at Lezkora, and the next election is already being bought.
 
+### Reigns {#reigns}
+
+The High Kings as the histories name them. Every date is an "about". Where a High King or a year is not recorded, the row says so.
+
+| High King                                 | Reign                                                                                                    | Source                                          | Standing     |
+| ----------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------------------------- | ------------ |
+| Garvaneth of Asturath                     | elected about 460 AF, the first High King; end not recorded                                              | [[lore-tarvfallsawy\|Tarvénia Falls Away]]      | attested     |
+| Mórezan                                   | the second High King, who took a host down the western pass about 476 AF; accession and end not recorded | [[lore-malnebris\|The First Great Raid]]        | attested     |
+| not recorded                              | any High King after Mórezan and before about 525 AF                                                      | —                                               | not recorded |
+| Estaril of Lyenrik                        | from about 525 AF, the first of several Liénriki High Kings; end not recorded                            | [[lore-hstryaureldia\|The History of Aureldia]] | attested     |
+| not recorded                              | the High Kings after Estaril and before about 629 AF, several of them lords of Lyenrik                   | —                                               | not recorded |
+| [[being-ularrekgarr\|Ularrek Garrundeta]] | from about 629 AF                                                                                        | [[lore-ularrekelect\|The Election of Ularrek]]  | attested     |
+
 ## See Also {#see-also}
 
 [[place-tarvenirgn|Tarvénia Region]]

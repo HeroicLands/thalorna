@@ -88,7 +88,7 @@ The great plaza of Kul'taq'an at midday, crowded with pilgrims, porters and the 
 
 **Purpose.** The holy city, the Sun Lord and the coming conclave.
 
-**Situation.** Kul'taq'an in the season before the Living Flame. The precinct of [[place-tzomalchalix|The Sacred Foundation]] is being made ready, and the hostels fill with priests' households.
+**Situation.** Kul'taq'an in the seasons before the Living Flame. The precinct of [[place-tzomalchalix|The Sacred Foundation]] is being made ready, and the hostels fill with priests' households.
 
 **NPCs.** Toshel Ishtem Ts'ultel, lean, who wears the white cloak of the Patterned Cloaks to his court. Runners of Ch'um Ish'lan at the dispatch.
 

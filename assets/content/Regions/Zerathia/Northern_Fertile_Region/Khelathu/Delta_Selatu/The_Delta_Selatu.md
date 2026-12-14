@@ -99,7 +99,7 @@ The Delta worships [[lore-thubaidty|Thuba'i]], god of prosperity, abundance and 
 
 ## Economy
 
-Trade and garden farming drive the Delta. Its ports handle the whole of the empire's seaborne commerce: papyrus, linen, gold, grain and artisan work go out, and timber, metals, spices and luxuries come in. The garden strip supplies the empire's high tables, and the export markets of Midhalión, with wine, oil, citrus and dates the drier interior cannot grow. The marshes yield fish, fowl, salt, natron and papyrus, and papyrus is close to a monopoly: delta paper is traded across half the world. The upper river grows the empire's bread, and the Delta grows its wealth.
+Trade and garden farming drive the Delta. Its ports handle the whole of the empire's seaborne commerce: papyrus, linen, gold, grain and artisan work go out, and timber, metals, spices and luxuries come in. The garden strip supplies the empire's high tables, and the export markets of Midhalión, with wine, oil, citrus and dates the drier interior cannot grow. The marshes yield fish, fowl, salt and papyrus, and papyrus is close to a monopoly: delta paper is traded across half the world. The upper river grows the empire's bread, and the Delta grows its wealth.
 
 ## Notable Features
 
@@ -107,7 +107,7 @@ Trade and garden farming drive the Delta. Its ports handle the whole of the empi
 - The cosmopolitan ports of [[place-amqelmiglet|Amqel-Miglet]], with their foreign merchant quarters and Taruzelian factories
 - The coastal garden strip of citrus, olive, vine, fig and date
 - The papyrus marshes that give the empire its paper monopoly
-- The salt-pans and natron flats that supply the embalmers of the whole empire
+- The salt-pans and salt flats that supply the embalmers of the whole empire
 
 ## The Selatu
 
@@ -120,7 +120,7 @@ Ten selatu make up the delta class, each under its hereditary [[affiliation-empi
 | [[affiliation-selatgezazab\|The Selat of Gezazabu]]     | [[place-gezazabu\|Gezazabu]]        | [[lore-thubaidty\|Thuba'i]]                                 | ~750,000   | Western delta port; salt-fish, curing-houses, and the trade road to [[affiliation-mtrrchybth\|Bethua]]                           |
 | [[affiliation-selatgrshbzt\|The Selat of Gar-Shebazet]] | [[place-garshebazet\|Gar-Shebazet]] | [[affiliation-shebazet\|Faith of Shebazet]] (cobra-goddess) | ~650,000   | Papyrus marshes; fowling, reed-craft, and the empire's paper-cutting                                                             |
 | [[affiliation-selatizetge\|The Selat of Izet-Ge]]       | [[place-izet\|Izet]]                | [[lore-thubaidty\|Thuba'i]]                                 | ~600,000   | Date-palm plantations and the sweet delta wines                                                                                  |
-| [[affiliation-selatchathu\|The Selat of Chathu]]        | [[place-chathu\|Chathu]]            | [[lore-wethurdty\|Weth'ur]]                                 | ~550,000   | The sea-margin; salt-pans, natron flats, and the curing of the lesser villages' catch                                            |
+| [[affiliation-selatchathu\|The Selat of Chathu]]        | [[place-chathu\|Chathu]]            | [[lore-wethurdty\|Weth'ur]]                                 | ~550,000   | The sea-margin; salt-pans, salt flats, and the curing of the lesser villages' catch                                              |
 | [[affiliation-selatltchlsr\|The Selat of Lut-Chelsur]]  | [[place-lutchelsur\|Lut-Chelsur]]   | [[affiliation-chelsur\|Faith of Chelsur]] (crocodile-god)   | ~500,000   | Eastern marsh; the great crocodile cult and the river-beast hunters                                                              |
 | [[affiliation-selatgarzant\|The Selat of Gar-Zanit]]    | [[place-garzanit\|Gar-Zanit]]       | [[lore-psaqarudty\|Saq'aru]]                                | ~450,000   | Flax fields and the linen-weaving towns whose cloth clothes the empire                                                           |
 | [[affiliation-selatkhelaga\|The Selat of Khelaga]]      | [[place-khelaga\|Khelaga]]          | [[lore-uqaadty\|Uqa'a]]                                     | ~350,000   | The delta apex, where the river first divides; old shrines and customs-stations                                                  |

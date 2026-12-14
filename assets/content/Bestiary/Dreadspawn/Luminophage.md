@@ -179,7 +179,7 @@ The body is a translucent dome of pale chitin, white to wan gray, shading into a
 
 ## In the Land
 
-Zebt-Relepet is a plain, workmanlike mortuary selat, its cliffs cut with cavern-tombs for the dead and its flats dug for the natron the embalmers need. The luminophage holds the oldest of the cavern-tombs, deep in the cliffs, where the passages run back past the sealed chambers into natural caves no one mapped. It hangs in a chamber for weeks, then drifts along the passages to another. It feeds on bats, on the cave crickets and lizards of the tombs, on the jackals and foxes that come in after the offerings, and on the tomb-cutters, priests and robbers who carry lamps into the dark. It never comes out into daylight.
+Zebt-Relepet is a plain, workmanlike mortuary selat, its cliffs cut with cavern-tombs for the dead and its flats dug for the salt the embalmers need. The luminophage holds the oldest of the cavern-tombs, deep in the cliffs, where the passages run back past the sealed chambers into natural caves no one mapped. It hangs in a chamber for weeks, then drifts along the passages to another. It feeds on bats, on the cave crickets and lizards of the tombs, on the jackals and foxes that come in after the offerings, and on the tomb-cutters, priests and robbers who carry lamps into the dark. It never comes out into daylight.
 
 ## Key Behaviors
 

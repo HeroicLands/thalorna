@@ -254,13 +254,22 @@ The Kingdom of Asturath uses the [[lore-vylrncrncy|Vilérian currency]] (Solden 
 
 The legions of the [[affiliation-vylarinmpr|Vilérian Empire]] took the lowlands about 60 AF and sent expeditions into the mountains. The fourth, the worst of them, was let into the gorge below Lezkora by the mountain lord [Tórsaro]{.name data-type="being/npc"}, who closed both ends of it, and the legion died there in two days ([[lore-horngorgebtl|The Battle of the Horn Gorge]]). The Empire held the lowland approaches thereafter and left the mountains alone.
 
-### The First High King (about 458 to 476 AF)
+### The First High Kings (about 458 to 525 AF)
 
 With the lowlands in revolt against the Empire, the mountain lords met at Lezkora about 460 AF and elected [Garvaneth]{.name data-type="being/npc"} of Asturath the first High King to drive the garrisons out ([[lore-tarvfallsawy|Tarvénia Falls Away]]). His successor [Mórezan]{.name data-type="being/npc"} took a host down the western pass about 476 AF, and the lords of Tarvénia have gone down the passes into Provénzia every season the snow allows since ([[lore-summerwar|The Summer War]]).
 
 ### The Crown at Lezkora (from about 525 AF)
 
-The lords of Lyenrik took the High Kingship from about 525 AF and have contested it at every election since. The High King has still most often been an Astúrathi lord, and the present one is.
+[Estaril]{.name data-type="being/npc"} of Lyenrik held the High Kingship from about 525 AF, the first of several Liénriki High Kings, and the lords of Lyenrik have contested it at every election since. The High King has still most often been an Astúrathi lord, and the present one is.
+
+### Reigns {#reigns}
+
+The kings of Asturath as the histories name them. Where a king or a year is not recorded, the row says so.
+
+| King                                                                        | Reign                              | Source                                 | Standing     |
+| --------------------------------------------------------------------------- | ---------------------------------- | -------------------------------------- | ------------ |
+| not recorded                                                                | the kings before Alzemo            | —                                      | not recorded |
+| [[being-alzemozold\|Alzemo Zolduregi]], of the royal house of the Zolduregi | accession not recorded; reigns now | [[being-alzemozold\|Alzemo Zolduregi]] | attested     |
 
 ## See Also {#see-also}
 

@@ -11,6 +11,7 @@ data:
     - id: resumption
       when: 608
       kind: accession
+      stated: {calendar: commoncal, text: "608 AF"}
       depth: region
       sources:
         - affiliation-kngdmprvnz
@@ -49,6 +50,7 @@ data:
     - id: succession
       when: 629
       kind: accession
+      stated: {calendar: commoncal, text: "629 AF"}
       depth: region
       sources: [affiliation-kngdmprvnz, being-kingvelarikiii, being-kralenldrvn, place-jalnazdal]
       summary: >-
@@ -68,10 +70,12 @@ data:
           agrees: full
     - id: greatseal
       when: 624
+      kind: accession
+      stated: {calendar: commoncal, text: "624 AF"}
       depth: region
       sources: [being-velzoreaitv, place-athavel, place-degavel]
       summary: >-
-        Vélarik III gives the great seal to Velzore Aitevis, Count of Atavel, and the rivalry between Atavel and Degavel takes the shape it has in the Council now.
+        Vélarik III gives the great seal to Velzore Aitevis, Count of Atavel, who holds it as Chancellor, and the rivalry between Atavel and Degavel takes the shape it has in the Council now.
       standing: attested
       where: {locus: [place-jalnazdal]}
       who: [{ref: being-kingvelarikiii, role: actor}, {ref: being-velzoreaitv, role: actor}]

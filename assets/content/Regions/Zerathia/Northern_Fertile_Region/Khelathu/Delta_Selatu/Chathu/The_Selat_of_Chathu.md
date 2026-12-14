@@ -3,7 +3,7 @@ shortcode: selatchathu
 name: {full: The Selat of Chathu}
 type: affiliation
 subType: polity
-description: "The sea-margin; salt-pans, natron flats, and the curing of the lesser villages' catch—one of the delta selatu of Au'Khelathu."
+description: "The sea-margin; salt-pans, salt flats, and the curing of the lesser villages' catch—one of the delta selatu of Au'Khelathu."
 data:
   banner: khelathubnr
   templatePriority: null
@@ -90,7 +90,7 @@ data:
       stronghold: null
       population: {actual: 840}
       market: local
-      notes: "Wheat Place. A grain village of the inland fields, beside the carters' road on which the natron goes upriver and the grain comes back."
+      notes: "Wheat Place. A grain village of the inland fields, beside the carters' road on which the salt goes upriver and the grain comes back."
   population: {actual: 550000}
   territorial_population: {actual: 550000}
   economy: [affiliation-garhalzi, lore-aukhlthcrncy]
@@ -103,19 +103,19 @@ sohl: {system: {commonSkills: [khelathlng]}}
 
 ## Overview {#overview}
 
-[[place-chathu|Chathu]] is the delta's sea-margin, and the salt in it is the reason every embalmer in the empire knows the name. The selat is one of the delta selatu of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], a country of salt-pans, natron flats and the curing of the lesser villages' catch. [[being-thafushathue|Thafu Shathu'Egu]] holds it as hereditary [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] (governor), commanding its levies, collecting its taxes and dispensing its justice, and answers to the [[lore-garauu|Gar-Au]] at a distance that varies with the strength of the throne. The patron is [[lore-wethurdty|Weth'ur]], and the selat's religious life runs through his temples and their estates. The land it holds is [[place-chathuselat|Chathu Selat]].
+[[place-chathu|Chathu]] is the delta's sea-margin, and the salt in it is the reason every embalmer in the empire knows the name. The selat is one of the delta selatu of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], a country of salt-pans, salt flats and the curing of the lesser villages' catch. [[being-thafushathue|Thafu Shathu'Egu]] holds it as hereditary [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] (governor), commanding its levies, collecting its taxes and dispensing its justice, and answers to the [[lore-garauu|Gar-Au]] at a distance that varies with the strength of the throne. The patron is [[lore-wethurdty|Weth'ur]], and the selat's religious life runs through his temples and their estates. The land it holds is [[place-chathuselat|Chathu Selat]].
 
 "Salt is the easiest thing in the empire to weigh and the hardest to weigh honestly," says the Halzi'a's steward of revenue, tapping a ledger. "Every pan swears its heap is lighter than my scales say, and every pan is wrong in the same direction."
 
 ## Character
 
-The seat is Chathu, where the Halzi'a keeps court and the selat's chief temple of [[affiliation-wethur|Weth'ur]] stands. Weth'ur is the god held to guide souls through the underworld and keep the tombs, and a selat whose natron dries the dead has a natural claim on him.
+The seat is Chathu, where the Halzi'a keeps court and the selat's chief temple of [[affiliation-wethur|Weth'ur]] stands. Weth'ur is the god held to guide souls through the underworld and keep the tombs, and a selat whose salt dries the dead has a natural claim on him.
 
 The selat's coast is where the sea-raiders landed in 1960 ST (151 BF) and burned the port of [[place-zelamqelu|Zel-Amqelu]], which the selat never rebuilt ([[lore-searaiders|the Sea-Raiders' Throne]]).
 
 ## Current Situation {#present}
 
-The salt-pans and natron flats of Chathu profit from a low river, since less fresh water runs into the margin and the brine concentrates. The Halzi'a sells salt and natron upriver at a better price than he has had, and sells them for grain, which he stores in the temple vaults of Weth'ur. The embalmers of the upper river need the natron more as the dead multiply, and the lesser villages' catch is cured in the extra salt and carried up the delta channels. The selat's tribute is in salt, and the accounts enter part of the pans' yield as damp spoilage. The Halzi'a is one of the few delta Halzi'a with grain in his own vaults.
+The salt-pans and salt flats of Chathu profit from a low river, since less fresh water runs into the margin and the brine concentrates. The Halzi'a sells salt upriver at a better price than he has had, and sells them for grain, which he stores in the temple vaults of Weth'ur. The embalmers of the upper river need the salt more as the dead multiply, and the lesser villages' catch is cured in the extra salt and carried up the delta channels. The selat's tribute is in salt, and the accounts enter part of the pans' yield as damp spoilage. The Halzi'a is one of the few delta Halzi'a with grain in his own vaults.
 
 :::secret
 The spoilage is invented. The Halzi'a sends less salt than the pans yield and enters the difference as damp spoilage, because nobody in the capital can prove a salt-pan's yield from the capital.
@@ -125,7 +125,7 @@ The spoilage is invented. The Halzi'a sends less salt than the pans yield and en
 
 ## Commerce and Currency {#commerce}
 
-Chathu uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The local chapter of [[affiliation-garhalzi|Gar-Hálzi]] attached to the chief temple attests the weight-pieces and holds the granary accounts, and in a selat that sells salt and natron by weight, the chapter's scales settle most disputes. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full system.
+Chathu uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The local chapter of [[affiliation-garhalzi|Gar-Hálzi]] attached to the chief temple attests the weight-pieces and holds the granary accounts, and in a selat that sells salt by weight, the chapter's scales settle most disputes. See [[lore-aukhlthcrncy|Au'Khelathu Currency]] for the full system.
 
 ## History {#history}
 
@@ -133,7 +133,7 @@ The sea-raiders' landing is told in [[place-chathu#history|Chathu's history]] ([
 
 ## Hooks {#hooks}
 
-- **Salt for grain.** Find an upriver route for [[being-thafushathue|Thafu Shathu'Egu]]'s salt and natron, and negotiate an exchange for grain.
+- **Salt for grain.** Find an upriver route for [[being-thafushathue|Thafu Shathu'Egu]]'s salt, and negotiate an exchange for grain.
 
 ## See Also {#see-also}
 

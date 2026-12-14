@@ -93,7 +93,7 @@ The relation between the living and the dead continues past the sealing. On set 
 
 A Thaz'Lekhau (High Priest) heads the priesthood and oversees the mortuary temples and the vast mortuary industry. The Thaz'Lekhau keeps the standards of sacred practice and sees that all the dead, whatever their status, receive fitting preparation and burial. Below stand the Lem'Nelgir (ordained priests), who oversee individual mortuary temples and perform the rites of embalming and burial.
 
-These priests work closer to the realities of death and decay than most. A Lem'Nelgir must be trained in theology and ritual and in the practical techniques of mummification: removing the organs, treating the body with natron salt and special oils, wrapping and positioning the mummy. The priesthood therefore joins spiritual authority to technical knowledge.
+These priests work closer to the realities of death and decay than most. A Lem'Nelgir must be trained in theology and ritual and in the practical techniques of mummification: removing the organs, treating the body with salt and special oils, wrapping and positioning the mummy. The priesthood therefore joins spiritual authority to technical knowledge.
 
 The Wazu (acolytes) train for that double charge. They study the sacred texts and learn the prayers that guide souls, and they apprentice under master embalmers to learn the technical processes that preserve the body. Some never reach full priesthood and become master embalmers, called Wer'Khat, who gain significant status and wealth from their skill.
 

@@ -24,16 +24,18 @@ data:
       depth: region
       when: -2270
       until: -1710
+      stated: {calendar: clndrstrlgy, text: "Year 1 of the Rauchai Dynasty"}
       summary: >-
         The Zhazho houses put the Mandate to the Rauchai Dynasty, the first reassignment the archive records whole. The longest dynasty in the record carries the register to the coasts, unmakes a conspiracy of Wandwo against the throne, and ends when a Prince has its last Emperor killed at the year's audit.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
     - id: lazhwo
-      kind: accession
+      kind: revolt
       depth: region
       when: -1710
       until: -1697
+      stated: {calendar: clndrstrlgy, text: "Year 1 of the Lazhwo Dynasty"}
       summary: >-
         A Prince of the court takes the throne by coup after killing the last Rauchai Emperor, and his Lazhwo Dynasty reigns thirteen years while the other Princes refuse its filings. The Princes bring their armies to the capital, and the usurper's son is given Rwising.
       standing: single-source
@@ -44,6 +46,7 @@ data:
       depth: region
       when: -1697
       until: -1477
+      stated: {calendar: clndrstrlgy, text: "Year 1 of the Gwoleng Dynasty"}
       summary: >-
         The Princes put the Mandate to the Gwoleng Dynasty, whose scholars fix the classical tongue in the forms the treatises still use. It ends when the general Kwo Daurauzho is lost in the north.
       standing: single-source
@@ -54,18 +57,20 @@ data:
       depth: region
       when: -1477
       until: -1267
+      stated: {calendar: clndrstrlgy, text: "Year 1 of the Kwizhen Dynasty"}
       summary: >-
         The Mandate passes to the Kwizhen Dynasty. Two Princes march on the capital together in its second century and quarrel at the gate, and both houses are struck from the register. It ends when the Wohou captain of the palace guard seizes the palace and the Emperor's seals.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
     - id: rindou
-      kind: accession
+      kind: revolt
       depth: region
       when: -1267
       until: -1222
+      stated: {calendar: clndrstrlgy, text: "Year 1 of the Rindou Dynasty"}
       summary: >-
-        The captain's house reigns as the Rindou Dynasty, filed anew by the court's Tanchei because the record has no form for an Emperor of the Wohou. Its second Emperor is killed in his own hall by men no court names, and the Princes move the Mandate.
+        The Wohou captain of the palace guard takes the throne by coup, seizing the palace and the Emperor's seals, and his house reigns as the Rindou Dynasty, filed anew by the court's Tanchei because the record has no form for an Emperor of the Wohou. Its second Emperor is killed in his own hall by men no court names, and the Princes move the Mandate.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
@@ -74,6 +79,7 @@ data:
       depth: region
       when: -1222
       until: -992
+      stated: {calendar: clndrstrlgy, text: "Year 1 of the Lwozhi Dynasty"}
       summary: >-
         The Princes put the Mandate to the Lwozhi Dynasty. In its last years silk is carried west and the first road crosses the Khazrin. It ends when the warrior-sage Lei Weiyanleng is lost in the north.
       standing: single-source
@@ -84,16 +90,18 @@ data:
       depth: region
       when: -992
       until: -467
+      stated: {calendar: clndrstrlgy, text: "Year 1 of the Chenghen Dynasty"}
       summary: >-
         The Mandate passes to the Chenghen Dynasty, which holds it five hundred and twenty-five years; the Houweng Emperor reigns under it, and a Prince's plot in the Jade Fan Dance to seize the young Emperor fails. It ends in a war of succession between two claimants of the house that runs for a generation.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
     - id: tuimai
-      kind: accession
+      kind: conquest
       depth: region
       when: -467
       until: -367
+      stated: {calendar: clndrstrlgy, text: "Year 1 of the Tuimai Dynasty"}
       summary: >-
         A Prince of the north brings the garrisons of the marches south, ends the war of succession by taking the capital and founds the Tuimai Dynasty, the one dynasty made by conquest. After floods and failed harvests the Princes move the Mandate without a battle.
       standing: single-source
@@ -104,6 +112,7 @@ data:
       depth: region
       when: -367
       until: -167
+      stated: {calendar: clndrstrlgy, text: "Year 1 of the Leiyou Dynasty"}
       summary: >-
         The Princes put the Mandate to the Leiyou Dynasty, in whose reign the island province of Jenchai breaks away. It ends when the seer-champion Shou Zhiwengmei is lost in the north.
       standing: single-source
@@ -114,18 +123,20 @@ data:
       depth: region
       when: -167
       until: 39
+      stated: {calendar: clndrstrlgy, text: "Year 1 of the Chwenzhai Dynasty"}
       summary: >-
         The Mandate passes to the Chwenzhai Dynasty. A Zhazho house tries to take the palace with its Wandwo in its first century and fails; a second Zhazho house tries the same and succeeds.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
     - id: haja
-      kind: accession
+      kind: revolt
       depth: region
       when: 39
       until: 67
+      stated: {calendar: clndrstrlgy, text: "Year 1 of the Haja Dynasty"}
       summary: >-
-        The Zhazho house whose Wandwo held the bridges takes the seals and reigns as the Haja Dynasty for twenty-eight years, accepted by neither the Princes nor the Celestial Ministers. Its last Emperor is killed in the palace, and the house is struck from the register of the living castes.
+        A Zhazho house takes the throne by coup, its Wandwo holding the bridges to the palace while its lord takes the seals, and reigns as the Haja Dynasty for twenty-eight years, accepted by neither the Princes nor the Celestial Ministers. Its last Emperor is killed in the palace, and the house is struck from the register of the living castes.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
@@ -134,6 +145,7 @@ data:
       depth: region
       when: 67
       until: 269
+      stated: {calendar: clndrstrlgy, text: "Year 1 of the Jenyan Dynasty"}
       summary: >-
         The Princes put the Mandate to the Jenyan Dynasty, whose first Emperors restore the registers the Haja broke. It ends when the Emperor's own champion, Dou Tuijingwo, is lost in the north.
       standing: single-source
@@ -143,6 +155,7 @@ data:
       kind: accession
       depth: region
       when: 269
+      stated: {calendar: clndrstrlgy, text: "Year 1 of the Sileng Dynasty"}
       summary: >-
         The Princes put the Mandate to the Sileng Dynasty, which holds its court at Zhowen and reigns to the present, past the vigor of its founding centuries. One Prince's coup fails under it.
       standing: single-source
@@ -177,6 +190,24 @@ data:
       who:
         - {ref: being-shouzhiwengmei, role: victim}
         - {ref: affiliation-tantsouempr, role: victim}
+    - id: rindoufall
+      kind: fall
+      depth: region
+      when: -1222
+      summary: >-
+        The second Emperor of the Rindou Dynasty is killed in his own hall by men no court ever names, and the Princes, who never accepted a house that began below them, put the Mandate to the Lwozhi before he has a successor.
+      standing: single-source
+      where: {locus: [place-tantsouregin]}
+      who: [{ref: affiliation-tantsouempr, role: victim}]
+    - id: hajafall
+      kind: fall
+      depth: region
+      when: 67
+      summary: >-
+        The last Emperor of the Haja Dynasty, which took the throne by its sorcerers, is killed in the palace. The Princes put the Mandate to the Jenyan, and the Haja house is struck from the register of the living castes, though its page in the record stands.
+      standing: single-source
+      where: {locus: [place-tantsouregin]}
+      who: [{ref: affiliation-tantsouempr, role: victim}]
     - id: jenyanfall
       kind: fall
       depth: region
@@ -364,6 +395,30 @@ The four champions took the places of fallen Elder lords of the old council of N
 :::
 
 **What it left.** A dynasty that has held the Mandate for centuries and is judged by its own historians to be wearing, a court that remembers four dynasties lost with their champions, and a north whose enemy knows the wall from the inside.
+
+## The Reigns {#reigns}
+
+The Bureau keeps a page for every reign, but the histories outside it name few Emperors. Each dynasty's era opens at Year 1 in the year the Mandate passed to it, and a reign is counted inside the era it falls in ([[lore-clndrstrlgy|Calendar and Astrology]]). Where no account names an Emperor or gives a reign's years, the table says so, and what a reign is remembered for is given in the accounts' own terms. Every row rests on the empire's own record alone.
+
+| Dynasty   | Emperor                                                          | Reign as the record states it                                                                                                     | Remembered for                                                                                                | Source                                               | Standing      |
+| --------- | ---------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- | ------------- |
+| Chaiyan   | not recorded; the last died with no son                          | founding not recorded; the archive opens in its reign about 2500 BF, and it ends about 2270 BF                                    | its clerks fixed the dynasty, the emperor and the year that every entry still carries                         | this history                                         | single source |
+| Rauchai   | not recorded; the last killed at the year's audit                | Year 1 of the Rauchai Dynasty, 2270 BF, to 1710 BF                                                                                | the longest dynasty in the record, which carried the register to the coasts                                   | this history                                         | single source |
+| Lazhwo    | the usurping Prince, not named; his son given Rwising in 1697 BF | Year 1 of the Lazhwo Dynasty, 1710 BF, thirteen years to 1697 BF                                                                  | the shortest house in the record, its filings refused and half the registers kept twice                       | this history                                         | single source |
+| Gwoleng   | not recorded                                                     | Year 1 of the Gwoleng Dynasty, 1697 BF, to 1477 BF                                                                                | its scholars fixed the classical tongue in the forms the treatises still use                                  | this history                                         | single source |
+| Kwizhen   | not recorded                                                     | Year 1 of the Kwizhen Dynasty, 1477 BF, to 1267 BF                                                                                | two Princes who quarreled at the gate, the best-known failed coup in the record                               | this history                                         | single source |
+| Rindou    | two Emperors, neither named; the second killed in 1222 BF        | Year 1 of the Rindou Dynasty, 1267 BF, forty-five years to 1222 BF                                                                | a house that began below the Princes, filed anew because the record has no form for an Emperor of the Wohou   | this history                                         | single source |
+| Lwozhi    | not recorded                                                     | Year 1 of the Lwozhi Dynasty, 1222 BF, to 992 BF                                                                                  | silk carried west and the first road across the Khazrin                                                       | this history                                         | single source |
+| Chenghen  | not recorded, but for the Houweng Emperor                        | Year 1 of the Chenghen Dynasty, 992 BF, to 467 BF                                                                                 | the second-longest dynasty, which held the Mandate for five hundred and twenty-five years                     | this history                                         | single source |
+| Chenghen  | the Houweng Emperor                                              | seventeen years, from Year 1 of the Houweng Emperor to his death in the seventeenth; the Chenghen years of the reign not recorded | his seventeen years, recorded in the Annal of Jenshou                                                         | [[lore-annaljenshou\|The Annal of Jenshou]]          | single source |
+| Tuimai    | not recorded; the first a Prince of the north                    | Year 1 of the Tuimai Dynasty, 467 BF, by conquest, to 367 BF                                                                      | the one dynasty made by conquest                                                                              | this history                                         | single source |
+| Leiyou    | not recorded                                                     | Year 1 of the Leiyou Dynasty, 367 BF, to 167 BF                                                                                   | the Secession of Jenchai                                                                                      | this history                                         | single source |
+| Chwenzhai | not recorded                                                     | Year 1 of the Chwenzhai Dynasty, 167 BF, to 39 AF                                                                                 | a Zhazho house that tried to take the palace with its own Wandwo and failed                                   | this history                                         | single source |
+| Haja      | not recorded; the last killed in the palace                      | Year 1 of the Haja Dynasty, 39 AF, twenty-eight years to 67 AF                                                                    | the house that took the throne by its sorcerers, never accepted by the Princes or the Celestial Ministers     | this history                                         | single source |
+| Jenyan    | not recorded                                                     | Year 1 of the Jenyan Dynasty, 67 AF, to 269 AF                                                                                    | its first Emperors restoring the registers the Haja had broken                                                | this history                                         | single source |
+| Sileng    | not recorded before the Retired Emperor                          | Year 1 of the Sileng Dynasty, 269 AF, reigning                                                                                    | its court at Zhowen, and one Prince's coup that failed under it                                               | this history                                         | single source |
+| Sileng    | [[being-yanzhortrd\|Yanzho]], the Retired Emperor                | accession not recorded; withdrew in 637 AF, Year 369 of the Sileng Dynasty                                                        | the steppe united and the general rose in the last years of his reign                                         | [[lore-tantsouaccsn\|The Young Emperor's Accession]] | single source |
+| Sileng    | [[being-tengrauemp\|Tengrau]], the young Emperor                 | from 637 AF, Year 369 of the Sileng Dynasty and the first year of his reign; reigning, past the third year                        | the famine and the Earthshatter in the first years of his reign, and the river that burst its dikes in 639 AF | [[lore-tantsouaccsn\|The Young Emperor's Accession]] | single source |
 
 ## The Young Emperor's Reign, the 255th Generation
 

@@ -26,7 +26,7 @@ The land is the river strip, with fields and villages between the canals and the
 
 ## Economy
 
-The selat feeds its granaries from the flood like the rest of the valley. Its particular trade is metalwork: bronze and gold, and the ceremonial arms of the nobility, the khopesh, the mace of command and the collar of rank that a Halzi'a puts on for court.
+The selat feeds its granaries from the flood like the rest of the valley. Its particular trade is metalwork: bronze and gold, and the ceremonial arms of the nobility, the sickle-sword, the mace of command and the collar of rank that a Halzi'a puts on for court.
 
 ## Notable Features
 

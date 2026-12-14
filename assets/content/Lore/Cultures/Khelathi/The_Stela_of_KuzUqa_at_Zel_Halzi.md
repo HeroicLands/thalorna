@@ -132,7 +132,7 @@ Tents of the army: five hundred and four, and the great tent, and its poles of c
 Boats of the fishermen of the west bank, taken for the crossing: twenty-two, and given back./
 Dogs of the camp: not counted. They stayed on the field./
 Men of the baggage, living: four hundred and sixty. They were given to the dykes of Lenen-Nezut./
-Natron in the store of the embalmers at Lenen-Nezut, by the sack: ninety-two. Counted, and left./
+Salt in the store of the embalmers at Lenen-Nezut, by the sack: ninety-two. Counted, and left./
 Reed pens and palettes of the army's scribes, taken up from the field: sixty-three. They were given to the bureau./
 Wheat in the granary of Lenen-Nezut: not taken./
 Seal of the Halzi'a of Lenen-Nezut: one. It was given back into his hand./
