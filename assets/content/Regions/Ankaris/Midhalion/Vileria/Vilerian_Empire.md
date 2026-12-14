@@ -187,7 +187,7 @@ The calendar is a product of Vilérian political authority, not a feature of the
 
 ## Culture and Society
 
-The [[lore-vylarianclt|Vilérian]] note gives the people's manners and what they hold a person owes. In brief, Vilérians are proud and live in the memory of greatness, and their cities show both: magnificent temples, forums and aqueducts stand beside crumbling tenements and neglected public works. The aristocracy clings to the old forms: elaborate social hierarchy, patronage networks, and a Senate that still debates while its authority erodes.
+The people's manners and what they hold a person owes are set out under [[lore-vylarianclt|Vilérian]] culture. In brief, Vilérians are proud and live in the memory of greatness, and their cities show both: magnificent temples, forums and aqueducts stand beside crumbling tenements and neglected public works. The aristocracy clings to the old forms: elaborate social hierarchy, patronage networks, and a Senate that still debates while its authority erodes.
 
 Society is stratified, and the ladder is short to state:
 

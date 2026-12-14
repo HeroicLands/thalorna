@@ -15,7 +15,7 @@ tags: [reference, demographics, worldbuilding]
 
 A working demographic model of the inhabited world. [[place-worldthlrn|Thalorna]] in **640 AF** is a pre-industrial, overwhelmingly agrarian world in which some **85–90% of people live on the land**, in countless small villages and farms, and only a thin urban crust lives in the named cities and towns. The figures below are population _totals_ for whole regions—not the sum of named settlements, which are only the notable places.
 
-Every figure here is **derived from the region and polity notes themselves**, rounded to two significant digits. Where a region's note states a number, that number governs and this page follows it; where the region's own note states nothing, the figure is the sum of the lands inside it. The world comes to roughly **360 million** souls, comparable to Earth around the 14th–15th centuries.
+Every figure here is **derived from the regions and polities themselves**, rounded to two significant digits. Where a region states a number of its own, that number governs and this page follows it; where a region states none, the figure is the sum of the lands inside it. The world comes to roughly **360 million** souls, comparable to Earth around the 14th–15th centuries.
 
 ### By Region
 
@@ -112,7 +112,7 @@ Every figure here is **derived from the region and polity notes themselves**, ro
 
 **A 1-million capital is feedable.** [[place-orzara|Orzara]] at ~1M is ~5% of Viléria proper—high, but sustainable for a primate imperial city supplied by [[place-hylen|Hilen]]'s grain, [[place-salkhalon|Salkalon]]'s fisheries and seaborne imports, and the state granaries run by the Veramus of the Grain.
 
-**The Aureldian kingdoms are itemized, not estimated.** [[place-provenzrgn|Provénzia]], [[place-elavendre|Élavendre]], [[place-tarvenirgn|Tarvénia]], [[place-eilwith|Eilwìth]] and [[affiliation-calypsa|Kalipsa]] each carry a worked figure on their own notes, and the bloc is their sum. It comes to about **11,000,000**—an order of magnitude below the Vilérian Empire's, which is why no Aureldian crown can face Orzara alone and why the faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]], not a treaty, are what hold the west together.
+**The Aureldian kingdoms are itemized, not estimated.** [[place-provenzrgn|Provénzia]], [[place-elavendre|Élavendre]], [[place-tarvenirgn|Tarvénia]], [[place-eilwith|Eilwìth]] and [[affiliation-calypsa|Kalipsa]] each carry a worked figure of their own, and the bloc is their sum. It comes to about **11,000,000**—an order of magnitude below the Vilérian Empire's, which is why no Aureldian crown can face Orzara alone and why the faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]], not a treaty, are what hold the west together.
 
 **The thin urban crust.** Across the world the named towns and cities of a thousand people or more hold between 5% and 10% of a region's population; the mercantile coasts of Hellád sit at 10% and [[place-taruzelrgn|Taruzel]]'s run higher, toward 12–15%, and the frontier and pastoral country of the [[place-nrdlndsrgn|Nordlands]], [[place-vrystwald|Vristwald]] and the deserts lower, toward 3–5%. A region whose named settlements sum to much more than that is missing people from its countryside, not holding an unusual number of them in towns.
 

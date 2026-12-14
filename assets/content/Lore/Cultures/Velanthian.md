@@ -312,7 +312,7 @@ No office joins the rivers. When the whole country must act, against a great ste
 
 A Velanthian carries a given name and a house name. A given name is a thing of the river country with a closing: _Brelovod_, _Dobrogor_, _Zhitena_, _Radora_. A house name says whose line it is or whose seat: _Brelovodich_ is the line of a founder named Brelovod, _Duvavesh_ is the house of the oak seat, _Volkarov_ the house of Volkar. The eastern reach gives some of its names a steppe word, and a name such as _Kodogor_ or _Sovidena_ places its bearer on the frontier as clearly as an accent would. A sown Velanthian adds his sowing when a field asks for it, and a sowing is named by the Seated at its opening for the harvest it opened on: the sowing of the hail, the sowing of the late rain.
 
-The courtly and liturgical tongue is [[skill-velanthlng|Velanthian]], unrelated to the tongues of the Nordlands or of Aureldia, and written in a variety of [[skill-helnkscrpt|the Helónika]]. The language note gives its sounds, its words and the lists the names are drawn from.
+The courtly and liturgical tongue is [[skill-velanthlng|Velanthian]], unrelated to the tongues of the Nordlands or of Aureldia, and written in a variety of [[skill-helnkscrpt|the Helónika]]. The Velanthian language page gives its sounds, its words and the lists the names are drawn from.
 
 ## Greetings and Manners {#greetings}
 

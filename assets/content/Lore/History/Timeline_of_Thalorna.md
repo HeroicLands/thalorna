@@ -8,7 +8,7 @@ tags: [history]
 data: {packFolder: settinglore}
 ---
 
-The **Timeline of Thalorna** sets the dated events of the world's history notes in one order, from the oldest year any record gives to the present. Each table is read from the events the notes record, so a row always states the event as its own note does: what happened, linked to the note that tells it in full, the year in the Vilérian count, and the places it happened. A year marked with a tilde is approximate, and an event that runs over several years is listed at the year it opens, with the year it closes beside it. Events of world and of regional reach both appear. Events the notes leave undated, such as the first Ankarian trade at Kalihara's ports, have no row.
+The **Timeline of Thalorna** sets the dated events of the world's history notes in one order, from the oldest year any record gives to the present. Each table is read from the events the notes record, so a row always states the event as its own account does: what happened, linked to the account that tells it in full, the year in the Vilérian count, and the places it happened. A year marked with a tilde is approximate, and an event that runs over several years is listed at the year it opens, with the year it closes beside it. Events of world and of regional reach both appear. Events the notes leave undated, such as the first Ankarian trade at Kalihara's ports, have no row.
 
 ## Reckoning the Years {#reckoning}
 
