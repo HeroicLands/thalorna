@@ -1258,7 +1258,7 @@ data:
     - form: veldikko
       class: "n"
       field: "Song, speech, memory and the telling"
-      gloss: "the gathered hand; the Senali script"
+      gloss: "the written hand; the Senali script"
       built: [veldi, "-kko"]
     - form: kilpekki
       class: "n"
