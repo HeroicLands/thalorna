@@ -7270,6 +7270,7 @@ data:
     - {name: razzina padduni, tongue: taruzeli, kind: given}
     - {name: nazzuna tarshuni, tongue: taruzeli, kind: given}
     - {name: zilmar ezzinu, tongue: taruzeli, kind: given}
+    - {name: samarum gashumi, tongue: taruzeli, kind: given, built: [samar-, -um, gashum-, -i]}
     - {name: taruzelian, tongue: taruzeli}
     - {name: qaturum, tongue: taruzeli, built: [qatur-, -um], gloss: the one that stops}
     - {name: The Hull-Gripper, tongue: translation}

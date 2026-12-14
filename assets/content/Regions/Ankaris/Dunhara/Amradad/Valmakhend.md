@@ -70,3 +70,6 @@ The inns on the quay take drivers by the night and keep the animals in yards beh
 
 [[scenario-undrtmplsl|What Passes Under the Seal]]{.show}
 : a scenario: a whole caravan held under one fire-temple's seal, and a toll dispute at the gate
+
+[[scenario-frtymlsmrd|Forty Miles to the Amradi Shore]]{.show}
+: a scenario: a chase across the strait that ends at this quay

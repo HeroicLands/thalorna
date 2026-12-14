@@ -141,6 +141,9 @@ The bodies
 
 **The last boat.** The last boat of the Review belongs to the Free Captains, brought through each year by a captain chosen by lot. This year the lot fell to Nazzuna Tarshuni, who carries the rebels' original written promise of prize money, and the Commander of the Marines has put a League galley off the cape to wait for her.
 
+> [!NOTE]
+> Zilmar's informing is also the hidden turn of [[scenario-dbtpdqtdsk|A Debt Paid at the Quiet Desk]]{.show}. In one campaign, let a party uncover him once.
+
 ## The Hooks It Gathers {#hooks}
 
 [[lore-fleetreview|The Fleet Review]] · [[place-yamuzel2|Yamuzel]] · [[place-khamisar|Khamisar]]
