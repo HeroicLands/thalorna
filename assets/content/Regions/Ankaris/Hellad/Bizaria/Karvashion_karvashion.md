@@ -133,6 +133,11 @@ The caravansary masters and the village councils of the Southern March keep the 
 
 The Compact of the Five joined Karvashion to the other four cities about 157 BF, and the Eastern War of about 129 AF left its council of caravansary masters in place.
 
+## Hooks {#hooks}
+
+- **The price of the wells.** [[being-lazukashselv|Lazukash Selvazhazát]] wants the masters' gifts carried to [[being-vaskan|Lord Vaskan]] and his answer brought back, so the masters learn before the next caravans leave whether the cost of the road has changed.
+- **Tolls and tallies.** Lazukash wants the village councils' count of the tolls the masters paid set beside what the city-state's own record of tolls and customs shows, before either side raises the matter at the League table.
+
 ## See Also
 
 [[affiliation-byzarianlg|Bizarian League]]

@@ -141,6 +141,11 @@ The council and the admiralty share one table, and the fleet that keeps pirates 
 
 The captains of Nesthiros have traded with the coasts of Midhalión and Zerathia for a thousand years, and the Eastern War of about 129 AF brought the city-state into the empire with the rest of the League.
 
+## Hooks {#hooks}
+
+- **What the galleys cost.** [[being-sudinmargara|Sudin Margarakit]] wants the admiralty's reckoning of keeping the galleys at sea set against the dues the Harbormaster levies, before the council asks who pays for them.
+- **Who shares the dock.** Sudin wants to know whom the Taruzelian merchantmen at the shared docks sell to before the League's galleys are sent against them.
+
 ## See Also
 
 [[affiliation-byzarianlg|Bizarian League]]

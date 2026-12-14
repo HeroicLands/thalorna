@@ -125,6 +125,11 @@ The guilds and the merchant-princes share the council, and the guilds decide how
 
 Órashion entered the Compact of the Five with the other four cities about 157 BF. The Eastern War of about 129 AF annexed the League as a province, and the guild council kept its seat.
 
+## Hooks {#hooks}
+
+- **Seal against seal.** [[being-branarazhevr|Branara Zhevranzát]] wants a quarrel between a guild's seal and a merchant-prince's order taken to an arbitrator's table before it reaches the council floor, where the guild master and the prince sit with equal authority.
+- **The buyer's first door.** A buyer has gone to a merchant-prince before a guild, and Branara wants him turned back to the guild that controls the quality and quantity of what he wants, before an order is promised that the guild has not agreed to fill.
+
 ## See Also
 
 [[affiliation-byzarianlg|Bizarian League]]

@@ -131,6 +131,11 @@ The silver of the peaks pays for the pass and the joint army, and the other four
 
 The town held out for two years of siege about 132 AF ([[lore-heladcitadel|the Siege of the Silver Citadel]]), and the imperial _usos_'s office it accepted in the settlement survives as the military governor's seat.
 
+## Hooks {#hooks}
+
+- **Two commands, one road.** [[being-borazurdalve|Borazur Dalveshzát]] wants the garrison's record of what crossed the pass last season set beside the monks' record of it and the account of [[being-mazitosrekha|Mazitos Rekhazur]], the Lord Commander of the Eastern March, so that when the League council asks which command was watching, the answer is written.
+- **The soldier at the table.** [[being-soladeargira|Solade Argirakit]] wants the silver shipped to the common treasury checked against the March garrison's pay before the other four city-states ask what their soldier at the table costs them.
+
 ## See Also
 
 [[affiliation-byzarianlg|Bizarian League]]

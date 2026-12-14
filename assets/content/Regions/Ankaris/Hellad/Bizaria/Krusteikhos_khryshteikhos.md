@@ -149,6 +149,11 @@ The bankers who sit in the Merchant Hall also hold the grain contracts with Vela
 
 The Compact of the Five bound the five cities about 157 BF. The Eastern War of about 129 AF dissolved it by edict and annexed the League as a province, and the city councils stayed in place.
 
+## Hooks {#hooks}
+
+- **Where the votes are taken.** [[being-ralenianomis|Ralenia Nomismakit]] wants the Treasurer's list of loans raised against the customs set beside the pay of the forts before the council votes on it, so that no seat votes without knowing whose house is repaid.
+- **The younger son.** Ralenia wants a private account of how the Lord of the [[place-northrnmrch|Northern March]] keeps his commission, because the other four city-states accept the custom only while the council can revoke it.
+
 ## See Also
 
 [[affiliation-byzarianlg|Bizarian League]]

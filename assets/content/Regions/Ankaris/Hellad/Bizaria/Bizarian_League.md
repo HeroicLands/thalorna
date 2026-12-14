@@ -202,6 +202,12 @@ Each city-state strikes its own coin, and the League as a whole uses the [[lore-
 
 The five cities bound themselves in [[lore-heladcompact|the Compact of the Five]] in 157 BF, the year after they walled the foothill springs together in [[lore-heladwells|the Battle of the Wells]]. [[lore-heladeastwar|The Eastern War]] of about 129 to about 134 AF annexed the League as a province and dissolved the Compact by edict, and the cities kept their councils. The councils swore the Compact again in about 491 AF, paid and staffed the frontier garrisons themselves and took the three marches as common territory ([[lore-heladreswear|The Re-swearing of the Compact]]). The settlement of about 539 AF freed the Aureldian crowns only, and the League stayed a province in law ([[lore-crownssettle|The Settlement of the Crowns]]).
 
+## Hooks {#hooks}
+
+- **A name both sides will take.** [[being-kutmarzankri|Kutmarzan Krisakit]] wants a dispute between two chartered men settled in the Merchant Hall, where each has refused every name the other has put forward for arbiter. He wants the two to agree on one both will name under the [[lore-heladordinance|Ordinance of Arbiters]].
+- **The commission under review.** Kutmarzan wants an account of the Eastern March from someone who answers to neither the garrison nor the Lord Commander before the council next sits on the commissions it can revoke.
+- **Whose tariff.** The merchants chafe at the roll and tariff the imperial officers set, and Kutmarzan wants the clerks of the Merchant Hall to put the officers' figures beside the council's own before the next session, with a party to carry both.
+
 ## See Also {#see-also}
 
 [[place-byzariargn|Bizaria Region]]
