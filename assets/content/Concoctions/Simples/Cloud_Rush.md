@@ -3,7 +3,7 @@ shortcode: cloudrush
 name: {full: Cloud Rush}
 type: concoctiongear
 subType: mundane
-description: "Cut stems of a blue-green rush from springs and canal heads, boiled in a pot on a hearth so a fasting person breathes the steam under a hood or cloth."
+description: "Cut stems of a blue-green rush from springs and canal heads, boiled in a pot on a hearth so a sick person breathes the steam under a hood or cloth."
 tags: [kiichchik, teyumi]
 data:
   kind: simples
@@ -21,22 +21,22 @@ Cloud rush is a blue-green rush that grows only at springs and at the heads of c
 
 ## How It Is Taken
 
-At the end of a fast each person in turn sits at the hearth over a pot of water with the cut stems boiled in it, and breathes the steam under their own hood or cloth. The next person waits until the one before has finished. Water is never wasted among the Turquoise People, and this is the one time it is given up as a made cloud.
+At a sickbed, once the quarrels in the room are settled, the sick person sits at the hearth over a pot of water with the cut stems boiled in it, and breathes the steam under a hood or cloth. Water is never wasted among the Turquoise People, and this is the one time it is given up as a made cloud.
 
-The one who breathes grows light-headed and warm, and the eyes run. The steam smells of rain. Some weep or laugh, and most sleep by the hearth until morning.
+The one who breathes grows light-headed and warm, and the eyes run. The steam smells of rain. Most fall asleep by the hearth before the pot is cold, and the household eats while they sleep.
 
 ## Who Takes It
 
-Those who have fasted take it, one after another, each under their own cloth.
+Only the sick take it, under a company elder's eye. Nobody else breathes from the pot.
 
 ## Its Dangers
 
-People faint under the cloth, and the pot scalds anyone who falls against it. In a dry year the springs are stripped of rush, and who may cut what is left becomes a quarrel.
+The sick faint under the cloth, and the pot scalds anyone who falls against it. In a dry year the springs are stripped of rush, and who may cut what is left becomes a quarrel.
 
 ## See Also
 
 [[lore-lumaponu|Rain Road]]
-: the faith of the Turquoise People, whose people breathe the cloud
+: the faith of the Turquoise People, whose sick breathe the cloud
 
 [[lore-teyumiclt|Turquoise People]]
 : the people who cut and boil the rush

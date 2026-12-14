@@ -14,7 +14,7 @@ data:
   governance:
     model: theocracy
     summary: >-
-      Each town is ruled by the lineage that keeps its great house and holds its rites: a rain chief who orders the town's year and calls the opening of its storerooms, and a house head who keeps the storerooms. The women of the lineage choose both. Company elders settle the quarrels of the work companies and the sicknesses held to come from them, the runners shame the town by repeating its words, and in a dry year the company elders name the dry hearts a rain chief may put out. A war chief commands only while the ladders are up, and in the lowlands a canal chief allots the water. The towns are bound by roads, marriage and the canyon feast, and no town commands another.
+      Each town is ruled by the lineage that keeps its great house: a rain chief who orders the town's year and calls the opening of its storerooms, and a house head who keeps the storerooms and opens them. The women of the lineage choose the rain chief and the house head. The house head and the company elders, who come from the same kin, keep the town's rites. Company elders settle the quarrels of the work companies and the sicknesses held to come from them, the runners shame the town by repeating its words, and in a dry year the company elders name the dry hearts and put them out. The rain chief and the sun watcher hold lay offices, and neither has any say over who is put out. A war chief commands only while the ladders are up, and in the lowlands a canal chief allots the water. The towns are bound by roads, marriage and the canyon feast, and no town commands another.
     ranks:
       - level: 0
         title: pesayo
@@ -34,13 +34,13 @@ data:
           Great-house kin: of the lineage that keeps a great house and holds its rites, from which the town's rain chief and house head come.
     offices:
       lumamota: >-
-        Rain chief: a man of the great-house kin who orders the town's year, calls the opening of its storerooms, and settles what its companies cannot.
+        Rain chief: a man of the great-house kin who orders the town's year, calls the opening of its storerooms, and settles what its companies cannot; a lay office with no rite and no say over who is put out.
       hosamota: >-
         House head: the senior woman of the great-house kin, who keeps the storerooms, decides who is fed, and swears that no one starves below her ladders while her storerooms hold corn.
       pelumota: >-
         Company elder: a member who teaches the songs of one work company, settles the quarrels of its members, and is called to their sickbeds to settle the grudges held to cause sickness.
       waimayo: >-
-        Sun watcher: a townsperson who reads the noon shadow of the great house across the stones of its plaza and names the days of the sealing, the planting and the rites.
+        Sun watcher: a townsperson who reads the noon shadow of the great house across the stones of its plaza and names the days of the sealing, the planting and the rites; a lay office with no say over who is put out.
       kwatuyo: >-
         Keeper of the South Road: a man of the great-house kin of Kwatuhosa who receives everyone who comes out of the desert, decides what goes north and at what price, and hears what the south is doing.
       tahemota: >-
@@ -105,17 +105,17 @@ The nation holds three countries and the mesa land between them. The [[place-hos
 
 ## Who Rules
 
-The great house rules its town, and its storerooms are the reason it rules. Each town's great house is kept by one lineage, the great-house kin (_hosayo_), and that lineage gives the town both its rulers. The rain chief (_lumamota_) orders the town's year: when it plants, when it seals, when it opens its storerooms, whom it expels. His sister or his mother is the house head (_hosamota_), who keeps the storerooms and decides who is fed. The two argue their disagreements inside the lineage, and the town hears the result.
+The great house rules its town, and its storerooms are the reason it rules. Each town's great house is kept by one lineage, the great-house kin (_hosayo_), and that lineage gives the town both its rulers. The rain chief (_lumamota_) orders the town's year: when it plants, when it seals, when it opens its storerooms. He keeps no rite, and whom the town puts out is the company elders' word alone. His sister or his mother is the house head (_hosamota_), who keeps the storerooms and decides who is fed. The two argue their disagreements inside the lineage, and the town hears the result.
 
 Below them, every adult is a member (_peluyo_) of at least one work company (_pelu_), the people who keep the house's roads, walls, storerooms, runners or canals together. The company elders (_pelumota_) teach the songs, settle most quarrels inside their own companies, and are called to the sickbeds of their members. A sun watcher (_waimayo_) reads where the noon shadow of the great house falls among the stones of its plaza, and names the days on which everything else happens. The runners (_ponuyo_) give back, at the opening of the storerooms, every promise made in their hearing since the last one and whether it was kept, and that recitation is the first punishment a town gives.
 
-The authority is real because the storerooms are. A great house that feeds its town in a dry year keeps its people and draws families from the canyons around it. One whose storerooms run empty loses them, and its rain chief's rites are doubted with it. Every house head swears, on taking her office, that no one starves below her ladders while her storerooms hold corn. The oath comes from the [Year of Shut Doors]{.name data-type="lore/history"}, when the great houses of the canyon kept their storerooms full for the opening and the hungry starved below their walls.
+The authority is real because the storerooms are. A great house that feeds its town in a dry year keeps its people and draws families from the canyons around it. One whose storerooms run empty loses them, and its rain chief's word is doubted with it. Every house head swears, on taking her office, that no one starves below her ladders while her storerooms hold corn. The oath comes from the [Year of Shut Doors]{.name data-type="lore/history"}, when the great houses of the canyon kept their storerooms full for the opening and the hungry starved below their walls.
 
 ## How the Rulers Are Chosen
 
 The women of the great-house kin choose both rulers, and the town does not vote. When a house head dies, the senior women of the lineage meet in her rooms and choose her successor from among the women of the lineage, usually the eldest who has kept a household of her own. The new house head swears her oath at the next new moon, in her own plaza or in the doorway of the Door House.
 
-A rain chief is chosen as a boy. The house head picks a boy of the lineage when he finishes his first full turn, and the rain chief teaches him the rain songs for twenty years. When the rain chief dies, the boy he taught succeeds him if the women of the lineage agree, and they usually do, because nobody else knows the songs. A rain chief is never deposed. A town whose rain fails tells him so through the runners, who recite even a rain chief's broken promises at the opening of the storerooms, and a rain chief whose promises are given back unkept two summers running keeps to his rooms and leaves the town's year to the boy he has trained.
+A rain chief is chosen as a boy. The house head picks a boy of the lineage when he finishes his first full turn, and the rain chief teaches him the songs of the year for twenty years. When the rain chief dies, the boy he taught succeeds him if the women of the lineage agree, and they usually do, because nobody else knows the songs. A rain chief is never deposed. A town whose year goes badly tells him so through the runners, who recite even a rain chief's broken promises at the opening of the storerooms, and a rain chief whose promises are given back unkept two summers running keeps to his rooms and leaves the town's year to the boy he has trained.
 
 ## War and the Ladders
 
@@ -141,7 +141,7 @@ The storeroom doors of the great houses ring with southern bells, and some elder
 
 ## Drought
 
-Drought is the Turquoise People's great fear. A town's fields, its canals and the corn in its great house all depend on the rain, and the opening of the storerooms exists to call it. The towns hold that rain comes to hearts at peace, and a dry year ends with a search for the dry hearts (_pesatasi_) that are keeping it away. Those found are put out as the Dry (_pesayo_), by the rain chief, on the word of the company elders (_pelumota_) after a [Dry Search]{.name data-type="lore/custom"}, for which every storeroom of the town is shut until the dry hearts are named. The last three summers have been short of rain, and the rain chief of the Grandmother House has asked for a Dry Search at this autumn's canyon feast, the first there since the Year of Shut Doors.
+Drought is the Turquoise People's great fear. A town's fields, its canals and the corn in its great house all depend on the rain, and the opening of the storerooms exists to call it. The towns hold that rain comes to hearts at peace, and a dry year ends with a search for the dry hearts (_pesatasi_) that are keeping it away. Those found are put out as the Dry (_pesayo_) by the company elders (_pelumota_) after a [Dry Search]{.name data-type="lore/custom"}, for which every storeroom of the town is shut until the dry hearts are named. The last three summers have been short of rain, and the rain chief of the Grandmother House has asked for a Dry Search at this autumn's canyon feast, the first there since the Year of Shut Doors.
 
 ## Current Situation {#present}
 

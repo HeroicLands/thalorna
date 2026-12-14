@@ -14,6 +14,8 @@ data: {culture: osetakonaclt, packFolder: osetakona}
 
 The last spoonful of every pot in a Maple People longhouse is left at the edge of the fire, and the woman who scrapes it out says to whom: to the dead of the house, to the corn, to the fire itself. Everything that lives or moves, the Maple People hold, wants something. The dead want food. The soul wants what it dreams. The maple wants to be thanked before it is tapped, the lake before it is crossed, and the sickness that has got into a child wants to be given something and sent away. Each of these is a power (_tsiotarie_), and the faith of the [[lore-osetakonaclt|Osetakona]] is the work of finding out what each power wants and giving it. They call it the Answering (_tiatorenhsa_).
 
+The powers are in the ground and the rock, in the sky's heat and cold, in the lakes and the rivers, and in the animals, each kind of which is a people with wants of its own: a hunter thanks the deer he has killed before he cuts it, and a fisher thanks the lake for its fish. The Maple People speak most often to the two Brothers, to the Great Sturgeon and to the powers in the things they handle every day.
+
 A visitor to the Grove sees little of it at first. There is no temple, no priesthood and no image to bow to. What a visitor sees is sugar: a crumb dropped into the river before a canoe goes out, a crumb on a stump before a tree is cut, and a lump melted on the fire before anyone speaks in council, so that the smell of it fills the house. Sugar is the one gift the powers cannot make for themselves, because it takes both heats and a person's work to make it.
 
 ## The Warm Brother and the Cold Brother
@@ -30,11 +32,13 @@ The [Great Sturgeon]{.name data-type="lore/deity"} (_otsitsen kahten_) is the ol
 
 ## The Healers
 
-The healers (_ehniatehen_) serve the households of the Grove. A healer learns from an older one, tending the sick beside her for years before any household sends for the younger one alone. A person who is sick may send for a healer, and the healer asks what the person has dreamed. The eldest healer at [[place-ostakaten|Ostakaten]] is [[being-kwentsatiatoren|Kwentsatiatoren]], Moon Answers, a woman of the Porcupine clan who began tending the sick beside her grandmother at six. She is said to read a dream from its first three words.
+The healers (_ehniatehen_) serve the households of the Grove. A healer learns from an older one, tending the sick beside her for years before any household sends for the younger one alone. Most healers came through a sickness, a drowning or a hungry winter that should have killed them, and the Maple People say that a power chose them then and that the older healer only teaches what the power began. A person who is sick may send for a healer, and the healer asks what the person has dreamed. The eldest healer at [[place-ostakaten|Ostakaten]] is [[being-kwentsatiatoren|Kwentsatiatoren]], Moon Answers, a woman of the Porcupine clan who began tending the sick beside her grandmother at six. She is said to read a dream from its first three words.
 
 ## The Dreams
 
 Every person's soul (_ohnionsaro_) has wishes of its own, and it says them in dreams (_kahsentsia_). A wish ungranted makes the soul sick and then the body, so the Answering begins at home: a person who wakes from a strong dream tells it plainly at the fire, and the household does what the dream asks, whether it is a dish, a visit or a dance. A dream nobody can read goes to the healers.
+
+A healer who cannot read a dream from its telling gives the dreamer a [[concoctiongear-dreamcake|dream cake]], a cake of the first sugar with the dried flower of the sap-night lily crumbled through it, to eat at night and dream it again. The dreamer sleeps among the household and never apart from it. The household lies down close around the dreamer, near enough to touch, and keeps the fire fed through the night, while the healer sits up at the dreamer's side. The sleep is deep and hard to break; the sleeper murmurs, and the eyes move under the lids. In the morning the dreamer tells the dream at the fire, whole and in order, the healer reads it, and the household does what it asks. Some sleepers cannot be woken, and some come to want the dreams for their own sake. A person who eats a dream cake alone, out of a healer's sight, is dealing with a power in secret.
 
 The night of the first boil at the Sap Feast is the great answering of the year. The whole camp sits up at the great kettle, and anyone who has carried a want through the winter in a dream says it aloud at that fire, before everyone, in plain words. The camp answers it from the first sugar, or with whatever the dream asked, before the sugar is poured. A want said and answered at the kettle is a soul made well for the year. The Maple People say that a camp that answers well is a village that is healthy in spring.
 
@@ -54,7 +58,7 @@ The charm is the one power the Grove keeps out of sight, and its feast is the re
 
 **Sugar** is the speech of the living to the powers. It is melted on the fire before a council, dropped in water before a crossing, laid at a tree before cutting and at a pit before digging.
 
-**The healers** answer households that send for them when someone is sick.
+**The healers** answer households that send for them when someone is sick, and sit up with a dreamer who has eaten a dream cake.
 
 **The dead's kettle** is boiled each thaw in the old clearings, where the dead lie under the maples that have grown over them. The dead stay near their graves until no one living remembers sitting at a fire with them, and then they walk west along the river of stars (_tsikahse ohiatse_) to the village of the dead.
 

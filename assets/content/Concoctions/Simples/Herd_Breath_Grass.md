@@ -3,7 +3,7 @@ shortcode: herdbreathgrass
 name: {full: Herd-Breath Grass}
 type: concoctiongear
 subType: mundane
-description: "Fresh, resin-sticky seed heads of a high-plains bunchgrass, crushed into a hide pouch and breathed through the night by a doctor lying in the herd's path."
+description: "Fresh, resin-sticky seed heads of a high-plains bunchgrass, crushed into a hide pouch and breathed through the night by a caller lying in the herd's path, or by a doctor beside the sick."
 tags: [kiichchik, tenlaya]
 data:
   kind: simples
@@ -21,22 +21,22 @@ Herd-breath grass is a tall bunchgrass of the high, dry plain under the western 
 
 ## How It Is Taken
 
-The seed heads are crushed into a hide pouch. The doctor lies down in the herd's path at dusk and breathes from the open pouch through the night, drawing the smell in through the nose. Nothing is burned and nothing is ground to powder.
+The seed heads are crushed into a hide pouch. The caller lies down in the herd's path at dusk and breathes from the open pouch through the night, drawing the smell in through the nose. Nothing is burned and nothing is ground to powder. A doctor breathes from the pouch in the same way at a sick person's side through the night.
 
-The doctor grows calm enough to lie still for hours, without fear and with little feeling of the cold. The breathing of the herd sounds loud and near to the doctor long before the herd comes into sight.
+The one who breathes it grows calm enough to lie still for hours, without fear and with little feeling of the cold. The caller hears the breathing of the herd loud and near long before the herd comes into sight, and the doctor listens to the sick person's breath.
 
 ## Who Takes It
 
-Only the doctors of the Grass People take it.
+Only the callers and the doctors of the Grass People take it: a caller on the night before a drive, and a doctor beside a sick person whose broken rule cannot be found.
 
 ## Its Dangers
 
-A doctor who stays down too long is overrun. The grass brings nosebleeds. A doctor who breathes it out of season is distrusted. It makes no one faster when the herd runs.
+A caller who stays down too long is overrun. The grass brings nosebleeds. A caller who breathes it out of the drive season, or a doctor who breathes it away from a sickbed, is distrusted. It makes no one faster when the herd runs.
 
 ## See Also
 
 [[lore-nipanheshehin|Earth's Breath]]
-: the faith of the Grass People, whose doctors lie in the herd's path
+: the faith of the Grass People, whose callers lie in the herd's path
 
 [[lore-tenlayaclt|Grass People]]
 : the people who cut and breathe the grass

@@ -54,7 +54,7 @@ data:
     - name: "Tokchi Hapilo"
       definition: "A Keeper of the Fire: a priest of the hereditary priesthood of Mound House rank that feeds the fire on the great mound, remembers every household's earth-account, recites the line of the Holders and conducts every funeral; built from tokchi (fire) and hapilo (a keeper)."
     - name: "iklilo"
-      definition: "A knower: one called by a dream or an illness to cure, divine and deal with what lies under the river; built from ikla (to know) and -ilo (one who does it)."
+      definition: "A knower: one called, most often by a near drowning, a long illness or a lightning strike, to cure, divine and deal with what lies under the river; built from ikla (to know) and -ilo (one who does it)."
     - name: "tokchi hapaka"
       definition: "Fire-Keeping, the faith of the One Fire: the keeping of the fire that came down from the sun, in every hearth, on every mound and in every person who must come to it clean."
   appearanceProfile:
@@ -145,6 +145,8 @@ A council speaks with fire in its hands. A clay pot with a coal from the mound f
 Most days the town's real worship is work on the mound. Every household owes its town so many baskets of earth a year, an _amoka_ at a time, and the work crews go up the ramp in the cool of the morning singing. The labor is a tax, a prayer and a social occasion at once, and a household that falls behind on its earth is talked about.
 
 Twice a month, at the full and the dark of the moon, the Keepers hold rites on the great mound, open to anyone in the plaza below.
+
+The other half of the faith is the knowers (_iklilo_), unranked curers outside the Keepers' order, most often people who came through a near drowning, a long sickness or a lightning strike, whom the knowers say a power of the river chose. They deal with the river's country, its hungry dead and the Drowned Ground under it, which the Keepers will not touch, and for a hard bargain a knower wears [[concoctiongear-knowersmud|knower's mud]] in a house whose hearth is raked over, with the household sitting round her in the dark, each with a hand on her, as [[lore-tokchihapaka|Fire-Keeping]] tells.
 
 ## The Year
 

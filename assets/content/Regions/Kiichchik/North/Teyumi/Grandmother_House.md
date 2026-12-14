@@ -33,7 +33,7 @@ At the end of every canyon feast the carriers pass their corn hand to hand from 
 
 ## The Shadow Stones
 
-A line of flat stones runs across the plaza of the Grandmother House from the foot of its north wall toward the wash, and the house's shadow crosses them at noon, longer in winter and shorter in summer. The sun watcher (_waimayo_) sits by the line each noon and reads where the shadow's edge falls. The days on which its edge first reaches certain stones are the working days of the year, and on each of them he calls the sealing, the planting or the opening from the plaza. Every town reads its own shadow across its own stones, but the canyon feast is held on the day the Grandmother House names, and runners (_ponuyo_) carry the count out along the roads so that the towns can start walking in time.
+A line of flat stones runs across the plaza of the Grandmother House from the foot of its north wall toward the wash, and the house's shadow crosses them at noon, longer in winter and shorter in summer. The sun watcher (_waimayo_) sits by the line each noon and reads where the shadow's edge falls. The days on which its edge first reaches certain stones are the working days of the year, and as each comes he announces it from the plaza as the day of the sealing, the planting or the opening. Every town reads its own shadow across its own stones, but the canyon feast is held on the day the Grandmother House names, and runners (_ponuyo_) carry the count out along the roads so that the towns can start walking in time.
 
 ## The Present {#present}
 

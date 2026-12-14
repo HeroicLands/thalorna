@@ -8,5 +8,5 @@
 
 **Peoples and cultures**
 
-- The One Fire's councils, Coal Bearers and succession are described, and its faith, Fire-Keeping, has its own page with its Keepers, knowers, Thunderers and Water Panther.
+- The One Fire's councils, Coal Bearers and succession are described, and its faith, Fire-Keeping, has its own page with its Keepers, knowers and the Drowned Ground under the river.
 - Tokchili names can be built from their parts, with new names in the lists.

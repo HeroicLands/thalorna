@@ -137,7 +137,7 @@ data:
     - form: iklilo
       class: n
       field: "The dead"
-      gloss: "a knower; one called by a dream or an illness to cure, divine and deal with what lies under the river"
+      gloss: "a knower; one called, most often by a near drowning, a long illness or a lightning strike, to cure, divine and deal with what lies under the river"
       built: ["ikla", "-ilo"]
       source: {kind: coined}
     - form: ompaka
@@ -5811,6 +5811,7 @@ data:
     - {name: chasise, tongue: tokchili, kind: given}
     - {name: Coal Bearer, tongue: translation}
     - {name: Dark Water, tongue: translation}
+    - {name: Drowned Ground, tongue: translation}
     - {name: Eastern Fire Holder, tongue: translation}
     - {name: Eastern Mothers, tongue: translation}
     - {name: Falcon Chief, tongue: translation}
@@ -5882,9 +5883,7 @@ data:
     - {name: tokchi hinchaka, tongue: tokchili, kind: place, built: ["tokchi", "hinchaka"]}
     - {name: tokchili, tongue: tokchili, kind: people, built: ["tokchi", "-li"]}
     - {name: Two Rivers, tongue: translation}
-    - {name: Water Panther, tongue: translation}
     - {name: wiko pihipo, tongue: tokchili, kind: place, built: ["wiko", "pihipo"]}
-    - {name: wiko yohaka, tongue: tokchili, kind: deity, built: ["wiko", "yohaka"]}
     - {name: osaki pokta, tongue: tokchili, built: ["osaki", "pokta"], gloss: Maize Hill}
     - {name: talko falisi, tongue: tokchili, built: ["talko", "falisi"], gloss: New Town}
     - {name: tasoki wikali, tongue: tokchili, built: ["tasoki", "wikali"], gloss: Bird Lake}

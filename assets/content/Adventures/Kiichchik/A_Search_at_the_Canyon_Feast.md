@@ -23,7 +23,7 @@ Up the canyon, [[place-hepuhosa|Door House]] feeds every family that comes down 
 
 ## What Is Really Happening {#what-is-really-happening}
 
-**The search.** In the [[lore-lumaponu|Rain Road]] a Dry Search shuts and seals every storeroom of a town, so that the whole town goes hungry together while it lasts. The company elders sit in the storeroom court and question every household in turn, whom it holds a grudge against and who holds one against it, and at the dawn after the questioning has gone round they name the people most often named from the storeroom doors. Each is sent to the elder of his company or put out as one of the Dry. A search at the canyon feast shuts the canyon's storerooms on every town and some twelve thousand carriers at once, with the short towns' lodged corn behind the seals, and once it is called nobody can stop it short of the naming.
+**The search.** In the [[lore-lumaponu|Rain Road]] a Dry Search shuts and seals every storeroom of a town, so that the whole town goes hungry together while it lasts. The company elders sit in the storeroom court and question every household in turn, whom it holds a grudge against and who holds one against it, and at the dawn after the questioning has gone round they name the people most often named from the storeroom doors. Each is sent to the elder of his company or put out as one of the Dry. The call and the naming are the elders' alone: a rain chief may ask for a search, but his office is a lay one and gives him no say over who is put out. A search at the canyon feast shuts the canyon's storerooms on every town and some twelve thousand carriers at once, with the short towns' lodged corn behind the seals, and once it is called nobody can stop it short of the naming.
 
 **The two houses.** Waimahalu speaks first at the feast. His elder sister, [[being-yalutseya|Yalutseya]], house head of the Grandmother House, decides who eats. She swore her house head's oath, that no one starves below her ladders while her storerooms hold corn, in the doorway of the Door House, and her house has twice given corn to it this year. She has said nothing in public about her brother's search, which in the canyon is itself a statement. [[being-teyuhesi|Teyuhesi]], house head of the Door House, answers Waimahalu by saying nothing and opening another storeroom.
 
@@ -41,7 +41,7 @@ Up the canyon, [[place-hepuhosa|Door House]] feeds every family that comes down 
 ## Hooks {#hooks}
 
 - **The guest.** The party arrives hungry at the Door House, is fed without being asked where it came from, and is asked to stand with the house at the feast.
-- **The suspect.** Waimahalu's company elders watch the party from the first day, because strangers who eat the canyon's corn in a dry year are the first thing a search looks at.
+- **The suspect.** The Grandmother House's company elders watch the party from the first day, because strangers who eat the canyon's corn in a dry year are the first thing a search looks at.
 - **The friend.** Yalusana's company is eating from its members' own stores, and she asks the party to help it through the winter.
 - **The question.** Yalutseya asks the party, privately, to tell her truly who is coming down the roads and why.
 
@@ -122,7 +122,7 @@ The plaza of the Grandmother House at evening, with the canyon's towns arriving 
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-Waimahalu calls the search and Yalutseya does not speak. The canyon's storerooms are sealed, the company elders question the towns while the carriers go hungry, and at the naming dawn the dry hearts are named, many of them from the Door House's rooms. Those put out walk away from their towns with what they can carry. Teyuhesi refuses to seal her own storerooms and keeps her doorway open, and the canyon watches her storerooms empty.
+The company elders call the search at Waimahalu's asking, and Yalutseya does not speak. The canyon's storerooms are sealed, the company elders question the towns while the carriers go hungry, and at the naming dawn the dry hearts are named, many of them from the Door House's rooms. Those put out walk away from their towns with what they can carry. Teyuhesi refuses to seal her own storerooms and keeps her doorway open, and the canyon watches her storerooms empty.
 
 ## Aftermath {#aftermath}
 
