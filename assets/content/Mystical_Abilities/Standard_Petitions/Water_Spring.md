@@ -23,6 +23,6 @@ sohl:
 
 A spring of water issues from the ground, about 13 gallons or 2 cubic feet of water.
 
-The Tantsou file this petition with the administration of Water, the domain of flow, adaptation and passage between states, whose lord is [[lore-zhoushouzhodty|Zhoushou Zho]]. In their account water and its flow are Water's own matter.
+The Tantsou file this petition with the administration of Water, the domain of flow, adaptation and passage between states, whose lord is [[lore-zhoushouzhodty|Zhoushou Zho]].
 
-It is a standard petition: rapid to file, and needing only a simple component of the element at hand. Filing it is wearying, because the petitioner spends their own power in calling on the administration. Use [[skill-petitioncraft|Petition Craft]] for the player-invoked test.
+It is a standard petition, one of the few Tantsou workings that are quick to begin: it needs only a simple component of the element at hand. Filing it is wearying, because the petitioner spends their own power in calling on the administration. Use [[skill-petitioncraft|Petition Craft]] for the player-invoked test.

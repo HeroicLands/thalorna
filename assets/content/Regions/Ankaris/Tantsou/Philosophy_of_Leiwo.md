@@ -132,7 +132,7 @@ Marriage, ritual and daily custom are all arranged to keep Lei flowing properly 
 : the sorcerers who work Lei through the petition
 
 [[skill-petitioncraft|Petition Craft]]
-: the skill of filing the standard petitions
+: the skill of filing the standard petitions, the few workings that are quick to begin
 
 [[lore-castelaws|Caste Laws]]
 : the castes and the Lei each carries

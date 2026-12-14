@@ -7,7 +7,7 @@ description: "Decreases the temperature of an object, air included."
 tags: [tantsou]
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-water
   assocSkill: skill-petitioncraft
   templatePriority: null
   packFolder: stdpetitions
@@ -23,6 +23,6 @@ sohl:
 
 The petition decreases the temperature of an object, air included.
 
-The Tantsou file this petition with the administration of Fire, the domain of transformation, purification and passage, whose lord is [[lore-rinhodaowengdty|Rinho Dauweng]]. In their account heat is Fire's matter, whether it is given or withheld.
+The Tantsou file this petition with the administration of Water, the domain of flow, adaptation and passage between states, whose lord is [[lore-zhoushouzhodty|Zhoushou Zho]].
 
-It is a standard petition: rapid to file, and needing only a simple component of the element at hand. Filing it is wearying, because the petitioner spends their own power in calling on the administration. Use [[skill-petitioncraft|Petition Craft]] for the player-invoked test.
+It is a standard petition, one of the few Tantsou workings that are quick to begin: it needs only a simple component of the element at hand. Filing it is wearying, because the petitioner spends their own power in calling on the administration. Use [[skill-petitioncraft|Petition Craft]] for the player-invoked test.

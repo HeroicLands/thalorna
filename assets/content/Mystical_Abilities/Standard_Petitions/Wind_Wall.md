@@ -23,6 +23,6 @@ sohl:
 
 A wall of wind rises around the caster and deflects projectiles and other airborne objects.
 
-The Tantsou file this petition with the administration of Air, the domain of breath, speech and the medium through which every other sorted thing moves, whose lord is [[lore-wengdaozhouwodty|Wengdau Zhouwo]]. In their account the wall is moving air, and moving air is Air's charge.
+The Tantsou file this petition with the administration of Air, the domain of breath, speech and the medium through which every other sorted thing moves, whose lord is [[lore-wengdaozhouwodty|Wengdau Zhouwo]].
 
-It is a standard petition: rapid to file, and needing only a simple component of the element at hand. Filing it is wearying, because the petitioner spends their own power in calling on the administration. Use [[skill-petitioncraft|Petition Craft]] for the player-invoked test.
+It is a standard petition, one of the few Tantsou workings that are quick to begin: it needs only a simple component of the element at hand. Filing it is wearying, because the petitioner spends their own power in calling on the administration. Use [[skill-petitioncraft|Petition Craft]] for the player-invoked test.

@@ -23,6 +23,6 @@ sohl:
 
 The subject becomes inconspicuous: drastically less noticeable, unremarkable and hidden in plain sight, the effect increasing in shadows.
 
-The Tantsou file this petition with the administration of Spirit, the domain of the soul and consciousness, which the celestial bureaus govern together. In their account noticing belongs to consciousness, which is Spirit's, and the petition works on what others notice.
+The Tantsou file this petition with the administration of Spirit, the domain of the soul and consciousness, which the celestial bureaus govern together.
 
-It is a standard petition: rapid to file, and needing only a simple component of the element at hand. Filing it is wearying, because the petitioner spends their own power in calling on the administration. Use [[skill-petitioncraft|Petition Craft]] for the player-invoked test.
+It is a standard petition, one of the few Tantsou workings that are quick to begin: it needs only a simple component of the element at hand. Filing it is wearying, because the petitioner spends their own power in calling on the administration. Use [[skill-petitioncraft|Petition Craft]] for the player-invoked test.

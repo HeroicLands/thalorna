@@ -23,6 +23,6 @@ sohl:
 
 The petition gives minor healing: it closes open wounds, stops bleeding and mends hurts of the same small kind. Healing beyond that is a bespoke petition.
 
-The Tantsou file this petition with the administration of Metal, the domain of distinction, boundary and enforcement, whose lord is [[lore-wojingjadty|Wojing Ja]]. In their account Metal holds the boundary between self and other, which Tantsou healers place in the body's defenses, and the petition asks it to redraw that boundary where a wound has broken it.
+The Tantsou file this petition with the administration of Metal, the domain of distinction, boundary and enforcement, whose lord is [[lore-wojingjadty|Wojing Ja]].
 
-It is a standard petition: rapid to file, and needing only a simple component of the element at hand. Filing it is wearying, because the petitioner spends their own power in calling on the administration. Use [[skill-petitioncraft|Petition Craft]] for the player-invoked test.
+It is a standard petition, one of the few Tantsou workings that are quick to begin: it needs only a simple component of the element at hand. Filing it is wearying, because the petitioner spends their own power in calling on the administration. Use [[skill-petitioncraft|Petition Craft]] for the player-invoked test.

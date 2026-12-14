@@ -23,6 +23,6 @@ sohl:
 
 The sound of the subject is muted.
 
-The Tantsou file this petition with the administration of Air, the domain of breath, speech and the medium through which every other sorted thing moves, whose lord is [[lore-wengdaozhouwodty|Wengdau Zhouwo]]. In their account sound moves through air, and so it is Air's business.
+The Tantsou file this petition with the administration of Air, the domain of breath, speech and the medium through which every other sorted thing moves, whose lord is [[lore-wengdaozhouwodty|Wengdau Zhouwo]].
 
-It is a standard petition: rapid to file, and needing only a simple component of the element at hand. Filing it is wearying, because the petitioner spends their own power in calling on the administration. Use [[skill-petitioncraft|Petition Craft]] for the player-invoked test.
+It is a standard petition, one of the few Tantsou workings that are quick to begin: it needs only a simple component of the element at hand. Filing it is wearying, because the petitioner spends their own power in calling on the administration. Use [[skill-petitioncraft|Petition Craft]] for the player-invoked test.
