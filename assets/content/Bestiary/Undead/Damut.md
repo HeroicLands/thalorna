@@ -540,7 +540,7 @@ Shadow
 : the cloaked one: the sentient undead
 
 [[lore-theshadow|The Shadow]]
-: the corrupting force from outside creation that every undead carries
+: the corrupting force from outside creation that, in its holders' account, every undead carries
 
 [[lore-haugverdir|Hrúmverdir]]
 : the Faith of Nahild's raised dead, and the northern folk word's wider use

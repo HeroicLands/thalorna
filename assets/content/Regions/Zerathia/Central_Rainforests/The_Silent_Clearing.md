@@ -3,7 +3,7 @@ shortcode: slntclrng
 name: {full: The Silent Clearing, en: [The Hush, The Dead Circle]}
 type: place
 subType: site
-description: "A perfect circle in the deep forest where nothing grows and no bird calls: a wound where the Shadow touched the world, from which the forest's undead come."
+description: "A perfect circle in the deep forest where nothing grows and no bird calls: a wound that some say the Shadow touched into the world, from which the forest's undead come."
 tags: [haunted, shadow, undead]
 data:
   lore: [humanflk]
@@ -16,9 +16,9 @@ In the heart of the [[place-cntrlrnfrsts|Central Rainforests]], far from any riv
 
 ## What It Is
 
-The Clearing is a wound. [[lore-theshadow|The Shadow]] is chaos from outside creation, and it touched the world here. The Clearing is where the touch landed, and the forest around it has not healed. The cause is not agreed. The tribes who know the place tell of a star that fell silent, a sorcerer's rite that went wrong, and a god's folly. None of the accounts is verified, and the Shadow does not explain itself.
+The Clearing is a wound, and the forest around it has not healed. Those who hold the account of [[lore-theshadow|the Shadow]], chaos from outside creation, say it touched the world here and that the Clearing is where the touch landed. The cause is not agreed. The tribes who know the place tell of a star that fell silent, a sorcerer's rite that went wrong, and a god's folly. None of the accounts is verified, and the Shadow does not explain itself.
 
-What is certain is that the dead come out of it. The undead that roam the forest, which the tribes distinguish from the bound dead of ruins and the restless dead of their own graves, trace to the circle. They rise from the gray soil at dusk. They are [[being-damut|damutu]], the driven dead, bound by the Shadow and given one purpose, and they walk outward along the game trails until the sun puts them down. The forest tribes call them the **Quiet Dead**, because they make no sound.
+What is certain is that the dead come out of it. The undead that roam the forest, which the tribes distinguish from the bound dead of ruins and the restless dead of their own graves, trace to the circle. They rise from the gray soil at dusk. They are [[being-damut|damutu]], the driven dead, bound (the Shadow's holders say) by the Shadow and given one purpose, and they walk outward along the game trails until the sun puts them down. The forest tribes call them the **Quiet Dead**, because they make no sound.
 
 ## What Lies There
 
@@ -61,7 +61,7 @@ The forest tribes teach their children to turn back at the first silence, and a 
 : the region
 
 [[lore-theshadow|The Shadow]]
-: chaos from outside creation
+: chaos from outside creation, in its holders' account
 
 [[lore-undead|Undead]]
 : the dead made animate

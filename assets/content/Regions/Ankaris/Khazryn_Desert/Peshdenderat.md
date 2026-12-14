@@ -78,7 +78,7 @@ The gallery lies below the level of the lower basin, at the foot of an old pilgr
 : the Ozhmarod who rule the city
 
 [[lore-theshadow|The Shadow]]
-: the chaos from outside creation
+: the account of chaos from outside creation
 
 [[scenario-drywellshirvn|The Well That Reads]]{.show}
 : a scenario set here

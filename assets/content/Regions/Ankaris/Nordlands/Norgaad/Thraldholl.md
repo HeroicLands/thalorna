@@ -41,7 +41,7 @@ Ashore, the cape works on the people of [[place-vrathavan|Vrathavan]]. Crews cal
 
 ## The Drowned {#dangerous-neighbors}
 
-The dead at the oars are not ghosts. Each is a body the sea returned, kept in the cold and bound by the jarl's craft with a fragment of the soul dragged back from the spirit realm. The Nordmen name them for what they are, the _hafnár_, the dead who linger in the open sea, and every one of them carries the Shadow that holds an undead together. They row a ship that does not move. Their eyes are open, and the water runs out of them when they turn their heads.
+The dead at the oars are not ghosts. Each is a body the sea returned, kept in the cold and bound by the jarl's craft with a fragment of the soul dragged back from the spirit realm. The Nordmen name them for what they are, the _hafnár_, the dead who linger in the open sea, and, as the holders of the account of the Shadow tell it, every one of them carries the Shadow that holds an undead together. They row a ship that does not move. Their eyes are open, and the water runs out of them when they turn their heads.
 
 Kin have begun to deface the stones of the cape. In Vrathavan the mothers of the drowned do not say their sons' names aloud on a night of east wind.
 

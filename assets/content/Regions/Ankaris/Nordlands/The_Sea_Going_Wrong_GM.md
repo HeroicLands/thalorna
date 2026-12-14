@@ -86,7 +86,7 @@ The sea was Hafvald's before the Ásvinir came north, and the coastal observance
 
 ### The Unstoned Dead {#unstoned}
 
-The drowned are the cause and not the consequence. The coasts have lost more men to the sea than they have raised stones for, and the stoneless dead who ride with the Jel-Ride do not stay on land. They go back to the water, and [[lore-theshadow|the Shadow]] that every undead answers to works the sea through them: they turn the whales, they raise the swell, and they foul the nets. Each new stoneless death adds to them.
+The drowned are the cause and not the consequence. The coasts have lost more men to the sea than they have raised stones for, and the stoneless dead who ride with the Jel-Ride do not stay on land. They go back to the water, and, in the account of those who hold with [[lore-theshadow|the Shadow]], the Shadow that every undead answers to works the sea through them: they turn the whales, they raise the swell, and they foul the nets. Each new stoneless death adds to them.
 
 - **What it makes true.** The remedy is a stone and a grave-ale for every drowned man of the coast, a work of years that needs carvers, kin who will name the dead and halls willing to hold the ale for men they never fed. A coast that raises its stones grows quiet.
 - **Where it leads.** A campaign about the dead and their reckoning. The hidden gudi of Nahild want the drowned left stoneless and say so to the grieving, and some of the grieving listen. A party can hunt the names of the drowned through the halls, protect a carver, or stand at a grave-ale on a headland while the sea comes up below it.

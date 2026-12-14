@@ -48,7 +48,7 @@ The guides who have been down call the retainers sealed in the alcoves **dust-sw
 The [[affiliation-ashanpnthn|Ashaian priests]] of the cities say that the dead of Mezhvadez have taken the [Ghuzdak]{.name data-type="lore/cosmology"} in their mouths and that the bridge is a razor for them. The tribes say nothing and avoid the place.
 
 :::secret {title="What holds the dead"}
-Whatever the king's people believed, their dead are held to the world by [[lore-theshadow|the Shadow]], the chaos outside creation from which every undead thing stems. The dust-sworn are kept moving by it. The keeper at the center of the vault is something more, because she was set there to keep a door, and the door is not a door into the earth.
+Whatever the king's people believed, their dead are held to the world, say those who hold the account of [[lore-theshadow|the Shadow]], by that chaos outside creation, from which they say every undead thing stems. The dust-sworn are kept moving by it. The keeper at the center of the vault is something more, because she was set there to keep a door, and the door is not a door into the earth.
 :::
 
 ## What the Tribes Say

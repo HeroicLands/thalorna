@@ -23,4 +23,4 @@ The faiths of Zerathia
 : The rainforest and savannah traditions of Zerathia do not map onto the pantheon model of western Ankaris, and Ankarian scholars have not documented them systematically ([[lore-pnthnrgnlmp|the Pantheon Regional Map]]).
 
 The walking dead
-: Every tradition gives its own account of why the dead walk, and each account stands as that tradition tells it. [[lore-theshadow|The Shadow]] is the thread common to all of them.
+: Every tradition gives its own account of why the dead walk, and each account stands as that tradition tells it. Those who hold the account of [[lore-theshadow|the Shadow]] name it as the thread common to all of them.

@@ -43,7 +43,7 @@ The kingdom does not act on it, and those who know of the lake keep their distan
 
 The tradition holds that [[lore-nahilddty|Nahild]] wears [[lore-ginnauga|Ginnauga]], the Eye of the Void, at her neck, and that her need to gaze into it drives her further into madness. The Eye is a source of [[lore-theshadow|the Shadow]], and the Shadow corrupts whatever it touches. A caustic dread seeps from it into the mortal world, and the tradition does not say where. At Dvilgvatan the seep has found a place to come through. The ice over it will not melt and does not hold a footprint, and a body left on it does not rot. The black spreads outward from the center a hand's breadth in a hard winter.
 
-The dead who freeze on the lake do not stay frozen. The Nordmen who know the lake name them **Ginnborn**, the children of the void: travelers, raiders and refugees who died on the black ice and stood up again with ice in their limbs. They are [[lore-undead|undead]] of the plainest kind, bodies driven by the Shadow with a last hunger left in them, and the cold they carry kills slowly.
+The dead who freeze on the lake do not stay frozen. The Nordmen who know the lake name them **Ginnborn**, the children of the void: travelers, raiders and refugees who died on the black ice and stood up again with ice in their limbs. They are [[lore-undead|undead]] of the plainest kind, bodies driven (in the account of the Shadow's holders) by the Shadow with a last hunger left in them, and the cold they carry kills slowly.
 
 ## Reaching It {#what-a-party-finds}
 
@@ -78,7 +78,7 @@ From [[place-tvalgard|Tvalgard]] to Draskborg is a day and a half by the sledge 
 : the Eye of the Void
 
 [[lore-theshadow|The Shadow]]
-: what the Eye pours into the world
+: the account of what the Eye pours into the world
 
 [[lore-burningeast|The Burning of the East]]
 : the war that made the ground

@@ -41,7 +41,7 @@ The knocking leaves marks. In the morning the outer face of the cedar is scored 
 ## The Dead Behind It
 
 :::secret {title="The keepers of the record-house"}
-The Gate-dead is not the [[lore-theshadow|Shadow's whole work]], but it is the Shadow's work. The dead of the record-house, the keepers who would not leave their cellar when the city emptied, died without a name read over them and have lain for five centuries unreceived. They were few, and a few dead do not tear the world. What they did was leave a gap, an oath in a mouth with nobody to take it back, and the Shadow came in by the gap. The undead of every land are the same corruption wearing a local face. This one wears the face of a man who kept an oath past sense.
+Those who hold the account of the Shadow say the Gate-dead is not [[lore-theshadow|the Shadow's whole work]], but is its work. The dead of the record-house, the keepers who would not leave their cellar when the city emptied, died without a name read over them and have lain for five centuries unreceived. They were few, and a few dead do not tear the world. What they did was leave a gap, an oath in a mouth with nobody to take it back, and, as they tell it, the Shadow came in by the gap. They say the undead of every land are the same corruption wearing a local face. This one wears the face of a man who kept an oath past sense.
 :::
 
 It cannot enter a barred door. It can be answered. That is the danger of the gate and the reason the town does not sleep deeply.

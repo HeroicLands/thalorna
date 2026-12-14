@@ -25,7 +25,7 @@ The [[affiliation-nahild|Faith of Nahild]] takes an obsidian shard and the Eye o
 ## See Also {#see-also}
 
 [[lore-theshadow|The Shadow]]
-: the corrupting force the Eye pours into the world
+: the account of the corrupting force the Eye pours into the world
 
 [[lore-nahilddty|Nahild]]
 : the goddess who wears the Eye and draws on it

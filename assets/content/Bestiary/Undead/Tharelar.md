@@ -492,4 +492,4 @@ Shadow
 : the north's howe-wardens
 
 [[lore-theshadow|The Shadow]]
-: the corrupting force from outside creation that every undead carries
+: the corrupting force from outside creation that, in its holders' account, every undead carries

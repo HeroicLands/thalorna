@@ -478,7 +478,7 @@ thermi dver tharv halv thenva helm.
 : the wider class and its learned distinctions
 
 [[lore-theshadow|The Shadow]]
-: the corrupting force every undead carries
+: the corrupting force that, in its holders' account, every undead carries
 
 [[lore-haugverdir|Hrúmverdir]]
 : the mindless dead of Nahild's legions, and the folk word's wider use

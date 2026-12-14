@@ -61,7 +61,7 @@ The ring is the reason the north is grave without being hopeless. A people who k
 : the giants' enclosure in the void
 
 [[lore-theshadow|The Shadow]]
-: the chaos that comes out of the void
+: the account of the chaos that comes out of the void
 
 [[affiliation-asguardian|Asguardian Pantheon]]
 : the Ten

@@ -10,7 +10,7 @@ data: {banner: creaturebnr}
 
 Two kinds of hrúmverdir lie in the northern howes, and the first question to ask of one is which kind it is. The [[affiliation-nahild|Faith of Nahild]] says its goddess raises one kind and sends it against the living; the other keeps its own mound and its own tale, and nobody can tell you ahead of time what it wants.
 
-_Hrúmverdir_, the howe-wardens, is a northern word for [[lore-undead|undead]] put to two uses. Both name a body that moves after death, and both name something touched by [[lore-theshadow|the Shadow]], which binds every undead to every other across every belief and culture. The two uses keep their own meanings, and the word does not make one of the other.
+_Hrúmverdir_, the howe-wardens, is a northern word for [[lore-undead|undead]] put to two uses. Both name a body that moves after death, and both name something that the holders of the account of [[lore-theshadow|the Shadow]] say it has touched, binding every undead to every other across every belief and culture. The two uses keep their own meanings, and the word does not make one of the other.
 
 ## Nahild's Raised Dead
 
@@ -25,7 +25,7 @@ A presence that haunts a place without a body is a spirit and not one of the hr�
 ## See Also {#see-also}
 
 [[lore-theshadow|The Shadow]]
-: the corrupting force every undead carries
+: the corrupting force that, in its holders' account, every undead carries
 
 [[lore-undead|Undead]]
 : the wider class and its learned distinctions

@@ -41,7 +41,7 @@ On some nights the platform is empty. Nobody has watched it become so. A shepher
 The tower has one entrance, a stone stair on the outside, narrow and without rail, that climbs to a door of bronze at the height of three men. Below the platform are a ring of chambers where the Expositors lived and kept the rite's records, and below those a round pit, the **well of bones**, where what the birds leave is swept after a year. The tower stands on a stone shelf, with a small enclosure on the east side where the mourners' fire is kindled.
 
 :::secret {title="What holds the dead"}
-[[lore-theshadow|The Shadow]] works through the opening that was made, as it works wherever a spirit is bound back into the flesh it has left; the Tower's dead are held in their bodies, and the undead of every land stem from the same corruption. Nothing about the Empty Tower is natural, and no one who has seen the Expositor's work believes that it was done for any reason but grief.
+[[lore-theshadow|The Shadow]] works through the opening that was made, as it works wherever a spirit is bound back into the flesh it has left; the Tower's dead are held in their bodies, and, in the account of the Shadow's holders, the undead of every land stem from the same corruption. Nothing about the Empty Tower is natural, and no one who has seen the Expositor's work believes that it was done for any reason but grief.
 :::
 
 ## The Tower Shut {#present}

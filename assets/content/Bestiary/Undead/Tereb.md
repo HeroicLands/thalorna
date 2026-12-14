@@ -524,4 +524,4 @@ Creativity
 : the Faith of Nahild's favored terebu
 
 [[lore-theshadow|The Shadow]]
-: the corrupting force from outside creation that every undead carries
+: the corrupting force from outside creation that, in its holders' account, every undead carries

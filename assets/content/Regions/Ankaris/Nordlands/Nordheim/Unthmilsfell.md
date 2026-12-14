@@ -21,7 +21,7 @@ Unthmil was a hall-lord in [The Age of Halls]{.name data-type="lore/calendar"}, 
 
 ## Whose Dead {#who-holds-it}
 
-The dead are [[lore-undead|undead]]: the war-band are hrúmverdir of the oldest kind, the _eidnár_ or oath-corpses, men bound to an oath past the death that should have released them, and the man in the high seat is something nearer a [[lore-nagengir|nágengir]] than the folk word allows. Every undead carries [[lore-theshadow|the Shadow]], and the Shadow needs a way in. The undrunk grave-ale is the way. A dead man who is owed his reckoning and never receives it is held between the howe and the halls, and the black glass in the prow-post gives the Shadow something to grip.
+The dead are [[lore-undead|undead]]: the war-band are hrúmverdir of the oldest kind, the _eidnár_ or oath-corpses, men bound to an oath past the death that should have released them, and the man in the high seat is something nearer a [[lore-nagengir|nágengir]] than the folk word allows. Those who hold the account of [[lore-theshadow|the Shadow]] say every undead carries it and that it needs a way in. In their telling the undrunk grave-ale is the way. A dead man who is owed his reckoning and never receives it is held between the howe and the halls, and the black glass in the prow-post gives the Shadow something to grip.
 
 The glass is not from the fell. The gudi of Horgsvangur know it by its look, the gray-black of the ice at [[place-dvilgvatan|Dvilgvatan]].
 
@@ -88,7 +88,7 @@ From the farms below Horgsvangur the pass road climbs for two days. In summer th
 : the howe-wardens
 
 [[lore-theshadow|The Shadow]]
-: what holds every undead
+: what, in its holders' account, holds every undead
 
 [[place-horgsvangur|Horgsvangur]]
 : the altar-field below the pass
