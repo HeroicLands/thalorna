@@ -23,6 +23,8 @@ The test cuts the other way too. Most children born in the compounds to Wandwo p
 
 **Ritual.** The great rites need Wandwo and nobody else: the rites that turn a storm from the rice terraces, that strengthen or loosen the classification of a stretch of land, and, it is said, that hasten or slow the passing of time within a ring of stones. They demand precision and great reserves of power, and a province that loses its ritualists in war is a province that cannot answer a flood.
 
+**Public works.** Tantsou sets its sorcerers to the empire's public work. In the hospitals a Wandwo works beside the physicians: the physician diagnoses and can set a bone, bind a wound or turn the body's Lei with needles, but cannot heal by petition, and the Wandwo knits bones, seals wounds and draws out infection where ordinary care is not enough. Most people never need him. A Wandwo trained as a physician as well is possible but rare, because his owner will not spend so valuable a sorcerer on one task. Architects call on Wandwo to strengthen structures, festival planners to secure good weather and auspicious circumstances, and farmers and herders to bring rain and keep their fields and herds. The greatest of these workings, a ward over a city or the containment of plague, are shared petitions to which many Wandwo add their seals.
+
 **The northern wall.** In the north, along several hundred miles of the perimeter of [[place-tantsouwall|the Palewall]], a garrison stands every five miles, and Wandwo are present at each of them constantly, to reinforce the wall and to give backup against an attack on it in their region. A garrison can call more sorcerers from the garrisons near it by smoke or fire signals. Each noble house of the Zhazho is charged with manning these garrisons from its own Wandwo. The posting is bitter cold and generally miserable. For most Wandwo it is a one-year posting and often a mark of distinction for those who have served; a Wandwo sent as punishment serves five years. Service for more than a year is a permanent mark on the record and a mark of disrepute, and a Wandwo who served longer rarely mentions it except to superiors who already know.
 
 ## The Monopoly
@@ -80,6 +82,12 @@ No member of the [[lore-flksenali|Senali Folk]] or the [[lore-flkkhazar|Khazár 
 
 [[lore-tseising|Law and Honor]]
 : the penalties that enforce the monopoly
+
+[[skill-petition|Petition]]
+: the skill the Wandwo file their petitions with
+
+[[mysticalability-bespokepetition|Bespoke Petition]]
+: how a petition is drafted and filed for one particular request
 
 [[affiliation-tantsouempr|Empire of Tantsou]]
 : overview of imperial structure and governance

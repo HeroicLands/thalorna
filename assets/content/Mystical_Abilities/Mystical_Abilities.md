@@ -17,6 +17,8 @@ Arcane incantations are divided by tradition.
 
 ### Standard Petitions
 
+A request beyond the standard petitions is a [[mysticalability-bespokepetition|Bespoke Petition]], drafted for one particular case.
+
 ```sql
 SELECT address.slug AS _ref,
        name.full    AS "Name",
@@ -25,6 +27,7 @@ FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'petition'
+  AND shortcode <> 'bespokepetition'
 ORDER BY name.full COLLATE NOCASE
 ```
 

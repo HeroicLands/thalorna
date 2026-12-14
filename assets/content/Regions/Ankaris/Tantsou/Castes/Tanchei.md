@@ -13,6 +13,8 @@ A Prince with his army mustered and the passes open waits for a woman in a blue 
 
 **They read the sky.** A Tanchei astrologer casts the charts that set the date of a coronation, a campaign, a wedding or the laying of a foundation, and reads the unlooked-for sign—a comet, a two-headed calf, a well that runs red—as a message from the bureaus of heaven. Her report says whether the empire still stands in harmony with the celestial order, and a Prince who acts against it does so knowing every scholar in his province has the document. [[lore-clndrstrlgy|Calendar and Astrology]] sets out the reckoning they use.
 
+Reading heaven's signs is the Tanchei's monopoly, and no one else may do it. A [[lore-wanduo|Wandwo]] may time a divination so that a sign comes when a house needs one, but only a Tanchei says what the sign means, and a sign with no Tanchei to read it stands unread until one comes. A Wandwo drafting a great petition consults a Tanchei for the same reason: the celestial alignment of the day bears on the petition, and only a Tanchei can read it.
+
 **They keep the texts.** Certain sacred books and relics may be held, read and interpreted by the Tanchei alone: the cosmological treatises, the formulae of the great rites and the oldest records of the empire's place in the sorted order. Possessing one of them is a crime for anyone of another caste.
 
 **They counsel and they draft.** The Tanchei advise the [[lore-zhazho|Zhazho]] and the [[lore-wohou|Wohou]] on the [Teng Lou]{.name data-type="lore/law"} (Heavenly Law) and on what the classification requires. They draft new law in consultation with the Princes, and the clerks, registrars and census officials who keep the [Dau Nong Chou]{.name data-type="lore/law"} are theirs.
