@@ -84,3 +84,6 @@ The coves were fished before the city was a city, and the shore's families count
 
 [[scenario-vrellnesspring|The Key Above the Dye Vats]]{.show}
 : a scenario: a locked spring-house and the question of who owns the water
+
+[[lore-covewhelk|Cove Whelk]]
+: the dye-shellfish of the Vrellnes rocks and its purple-red dye

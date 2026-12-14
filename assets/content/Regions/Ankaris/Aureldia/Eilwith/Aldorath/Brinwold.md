@@ -45,3 +45,4 @@ The vale's lords want men from the uplands for the Wiindmarch's levy, and the up
 
 - [[affiliation-kngdmldrth|Kingdom of Aldorath]] · [[place-brynhallow|Brinhallow]] · [[place-ashford|Ashford]]
 - [[being-brnwldtnnt|Lake-Shore Tenant of Brinwold]] · [[scenario-reedgillnets|Nets from Both Shores]]{.show}
+- [[concoctiongear-fleecetar|Fleece Tar]]—the peat-tar dressing the flock-keepers put on scab and fly-strike

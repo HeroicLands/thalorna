@@ -241,3 +241,4 @@ over on a small scale, and all of them are written down somewhere that could be 
 
 - [[affiliation-kngdmprvnz|Kingdom of Provénzia]] · [[place-provenzrgn|Provénzia Region]]
 - [[affiliation-olvenia|Faith of Ólvenia]] · [[affiliation-lizelas|Faith of Lizelas]]
+- [[concoctiongear-bitterkerneloil|Bitter Kernel Oil]]—the pressed oil of the kernels, a cough drop and a poison

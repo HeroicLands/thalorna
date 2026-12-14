@@ -48,3 +48,6 @@ A stranger in Teilvari is taken for the Order's scout by the Seilvri and for a S
 
 [[scenario-seilvririte|Three Nights for the Hùshwùd]]{.show}
 : a scenario: three nights among a people's dead while knights bar the wood
+
+[[concoctiongear-quietleaf|Quiet-Leaf]]
+: the leaf the households grow in their clearings and chew before a quarrel is heard

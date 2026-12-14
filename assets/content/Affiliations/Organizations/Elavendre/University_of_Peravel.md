@@ -162,3 +162,4 @@ The Fitter of Expeditions does not know the ledger exists. The Sekran does.
 
 - [[place-beravel|Péravel]] · [[affiliation-ordoarcanis|The Order]] · [[affiliation-panepistmm|The Academy of Knowledge]]
 - [[affiliation-groveconcl|The Grove Council]] · [[lore-aralwen|Araelwen]]
+- [[concoctiongear-fellowlungsyrup|Fellowship Lung Syrup]]—the cough syrup the herb-wives of the fellowship of Earth make

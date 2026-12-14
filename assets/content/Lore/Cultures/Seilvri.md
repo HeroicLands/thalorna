@@ -119,3 +119,6 @@ The Seilvri speak [[skill-peshtarilng|Peshtari]] in the softest of its ways, far
 
 [[lore-aelwythanclt|Eilwìthan]]
 : the culture of the realm that makes war on them
+
+[[concoctiongear-quietleaf|Quiet-Leaf]]
+: the leaf the Elder gives each household before a quarrel is heard

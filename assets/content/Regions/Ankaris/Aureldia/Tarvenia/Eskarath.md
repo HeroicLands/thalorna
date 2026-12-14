@@ -61,3 +61,6 @@ When the Empire took the lowlands, a _therkos_ sent to rule Eskarath directly lo
 
 [[place-elavendre|Élavendre]]
 : Northern neighbor
+
+[[concoctiongear-starcaptea|Starcap Tea]]
+: the stomach tea of the highland households, brewed by the clans' own herb-lore

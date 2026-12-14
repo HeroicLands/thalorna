@@ -118,3 +118,6 @@ A party meets the Mother at the stone. A company hiring in Tsaberis, a sale at T
 
 [[affiliation-ardavon|Faith of Árdavon]], [[affiliation-lusinia|Faith of Lusinia]], [[affiliation-brazemas|Faith of Brazemas]]
 : the gods of the gate, the wheel and the storm, whom the valleys keep beside her
+
+[[concoctiongear-starcaptea|Starcap Tea]]
+: the stomach tea of the high meadows that the wise-women give

@@ -293,3 +293,6 @@ The Áelendan reckon themselves from the band that came over the eastern pass in
 
 [[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}
 : a scenario set here
+
+[[lore-flraelavendre|Flora of Élavendre]]
+: the Moonbacked Fern of the high woods, its frond tea and its root poultice

@@ -97,3 +97,6 @@ The factor is the Bataren bookseller who keeps the shop below [[being-zdmdrvs|Ze
 
 [[place-sirmenne|Sirmenne]]
 : the ruin whose account the scriptorium copied
+
+[[concoctiongear-licentiatetinct|Licentiate's Tincture]]
+: the cramp and cough tincture compounded for the academy's licentiates
