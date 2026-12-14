@@ -82,7 +82,7 @@ The heartland lives on borrowed money and waits on an old man's death. The [[aff
 
 ## Notable Features
 
-[[miscgear-vylsteel|Vilérian Steel]]
+[[miscgear-vylsteel|Thalbezara Steel]]
 : the empire's most famous export, an alloy of unmatched quality whose forging is a closely guarded secret.
 
 The Vilérian Roads

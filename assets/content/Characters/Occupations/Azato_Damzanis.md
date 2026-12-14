@@ -466,7 +466,7 @@ He has no friends, his apprentices resent his exacting coldness, and his name is
 ## Plot Hooks
 
 1. **The old records.** An apprentice of the Epistémion has found references to the project Azato and Hiltheris Tholmaris worked on before their rupture, and asks innocent questions about it. Azato hires a party to find the rest of the records before anyone else does.
-2. **The steel.** The _kurthos_ who funds him has heard that the forging of [[miscgear-vylsteel|Vilérian Steel]] involves an alchemical process the Steel Houses keep as their own, and he wants Azato to learn it. Azato needs a party to bring him samples from a Steel House's bench, which is espionage against the most jealously kept secret in the Empire.
+2. **The steel.** The _kurthos_ who funds him has heard that the forging of [[miscgear-vylsteel|Thalbezara Steel]] involves an alchemical process the Steel Houses keep as their own, and he wants Azato to learn it. Azato needs a party to bring him samples from a Steel House's bench, which is espionage against the most jealously kept secret in the Empire.
 3. **The young priest.** Zenothen Gurimandis has begun to train a young priest to take Azato's monthly confessions after him. The young man is warm, idealistic and worried for Azato's soul, and he has begun to visit the estate uninvited. Azato wants him kept away.
 4. **The examination.** An apprentice of Azato's comes before Tholmarar Orthemandis's examination board and is failed on a point of mineral theory that is Azato's, not his. Azato hires a party to learn what else the board asked the boy about his master's work.
 

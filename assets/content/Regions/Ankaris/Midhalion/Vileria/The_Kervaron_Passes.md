@@ -27,7 +27,7 @@ The road is remembered for its gift. Every Vilérian train pays the [[affiliatio
 
 ## What Moves on It {#what-moves-on-it}
 
-**Steel and iron go west.** [[miscgear-vylsteel|Vilérian Steel]] is the road's richest cargo, carried in bar and blade to the autumn fairs of Tarvénia, and the steel factors of [[place-orzara|Orzara]] want their mules over the saddle before the fairs open.
+**Steel and iron go west.** [[miscgear-vylsteel|Thalbezara Steel]] is the road's richest cargo, carried in bar and blade to the autumn fairs of Tarvénia, and the steel factors of [[place-orzara|Orzara]] want their mules over the saddle before the fairs open.
 
 **Cloth, wine and oil go west with it**, in the mule trains of the Orzara and Alessan houses.
 

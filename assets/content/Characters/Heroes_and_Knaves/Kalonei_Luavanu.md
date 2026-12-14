@@ -534,7 +534,7 @@ The Order from Thalbezara
 : A master of the [Steel Guild]{.name data-type="affiliation/guild"} sends for Kalonei through the single gate of [Thalbezara]{.name data-type="place/site"}, the walled Steel Town, and orders charcoal burned to a dozen exact specifications in small lots, with Kalonei's notes on each burn. The guild pays far above the price and asks him to tell no one. Kalonei asks a party to learn what the guild wants with his notes before he hands over his journals.
 
 :::secret {title="The Order from Thalbezara"}
-The guild has lost a third of its secret: the Bench of the Fire, how long, how hot and how slowly each firing of Vilérian Steel runs, died with its old master, and the guild is rebuilding the firing by trial. Kalonei's journals are the closest record of controlled burning in the Smoke. The old master's last apprentice, whom the guild has never found, buys his charcoal through a smith of the Smoke, and he knows the firing.
+The guild has lost a third of its secret: the Bench of the Fire, how long, how hot and how slowly each firing of Thalbezara Steel runs, died with its old master, and the guild is rebuilding the firing by trial. Kalonei's journals are the closest record of controlled burning in the Smoke. The old master's last apprentice, whom the guild has never found, buys his charcoal through a smith of the Smoke, and he knows the firing.
 :::
 
 The Shrine's Kiln-Yard

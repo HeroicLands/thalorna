@@ -3,7 +3,7 @@ shortcode: provinclys
 name: {full: Province of Alessa}
 type: affiliation
 subType: polity
-description: "Heartland province of the Vilérian Empire—its urban, political, and institutional core, holding the imperial capital, the Senate, and the Thordimalon; it trades in influence, law, and Vilérian Steel and leans on its sister provinces for food."
+description: "Heartland province of the Vilérian Empire—its urban, political, and institutional core, holding the imperial capital, the Senate, and the Thordimalon; it trades in influence, law, and Thalbezara Steel and leans on its sister provinces for food."
 data:
   templatePriority: null
   english: {demonym: Vylarian, reading: vy-LAIR-ee-un}

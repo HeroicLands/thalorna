@@ -66,7 +66,7 @@ Midhalión is the densest trading economy in Thalorna, and its commerce runs on 
 Every major class of goods in Thalorna moves through the region:
 
 From the northern shore
-: Vilérian steel, Helionite wisdom and oil, Taruzelian spice and cloth, Provénzian art, Tarvenan grain.
+: Thalbezara steel, Helionite wisdom and oil, Taruzelian spice and cloth, Provénzian art, Tarvenan grain.
 
 From the southern shore
 : Khelathi grain, papyrus and gold, Okharik bronzework, Bethuan leather and textiles.

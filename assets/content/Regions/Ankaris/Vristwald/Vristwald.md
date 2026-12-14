@@ -297,7 +297,7 @@ outlasted every enemy it ever had without ever once threatening to conquer one.
 
 Each Varokh village has its own triad of elders and its own war-band. Villages distrust and often fight one another. When imminent danger demands several villages' strength, their elders can agree on a joint response and raise a common War Chief; both the agreement and his wider command end with that response. This brief unity has broken more than one Vilérian legion without leaving a government behind it.
 
-Varokh culture prizes personal courage, loyalty to one's war-band, and a deep reverence for the forest and its spirits. Their oral traditions are rich with tales of giant-slayers, spirit-walkers, and great heroes. Craftwork—particularly woodcarving, leatherwork, and ironsmithing—is highly valued, and Varokh weapons, while less refined than Vilérian steel, are sturdy and effective.
+Varokh culture prizes personal courage, loyalty to one's war-band, and a deep reverence for the forest and its spirits. Their oral traditions are rich with tales of giant-slayers, spirit-walkers, and great heroes. Craftwork—particularly woodcarving, leatherwork, and ironsmithing—is highly valued, and Varokh weapons, while less refined than Thalbezara steel, are sturdy and effective.
 
 Settlements range from small forest homesteads to hilltop fortresses surrounded by timber palisades. The Varokh practice a mix of agriculture and hunting, with the forest providing much of their sustenance.
 

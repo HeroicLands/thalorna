@@ -27,7 +27,7 @@ A sailing master of the [[affiliation-seamensgld|Seamen's Guild of Elissara]], s
 
 **Grain.** The capital eats grain from two places: down the River Vilaris from Hilen, and across the sea from the Khelathi delta. The grain ships sail the grain lane in fleets from the delta harbors to Elissara, where the barges take the cargo up the river, and the capital counts every hull that comes in. Tarvenan grain goes east through the middle narrows to the northern ports in deep-laden hulls of its own.
 
-**Metal, oil and wine.** [[miscgear-vylsteel|Vilérian Steel]] and Vilérian wine go out of the northern ports; Helionite olive oil and manuscripts go from Helionis; Okharik bronze and worked metal come up from the southwestern shore.
+**Metal, oil and wine.** [[miscgear-vylsteel|Thalbezara Steel]] and Vilérian wine go out of the northern ports; Helionite olive oil and manuscripts go from Helionis; Okharik bronze and worked metal come up from the southwestern shore.
 
 **The eastern goods.** Taruzelian spices and textiles, and the silk, porcelain, tea and jade that come to the islands by the caravan ferries from the Amradi shore, go west through the narrows of Taruzel to every harbor on the sea.
 
