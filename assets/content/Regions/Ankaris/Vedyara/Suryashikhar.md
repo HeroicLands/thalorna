@@ -30,4 +30,4 @@ Nobody climbs the summit. No prohibition forbids it and no legend punishes a cli
 ## See Also {#see-also}
 
 - [[place-sthrnwall|The Southern Wall]] · [[place-chandrprbh|Chandraprabhava]] · [[place-himashila|Himashila]]
-- [[place-suryadvar|Suryadvar]] · [[affiliation-triyangasampradeya|Triyanga-sampradeya]]
+- [[place-suryadvar|Suryadvar]] · [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]]

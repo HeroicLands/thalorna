@@ -60,7 +60,7 @@ data:
   parents: [thalorna-note-affiliation-varnuka, thalorna-note-affiliation-vrnkpnthn]
   relations:
     vrnkpnthn: aligned
-    triyangasampradeya: rival
+    triyangagorvasutka: rival
     passshrineushtakas: unaligned
     thresholdkeepers: aligned
     chayavreta: unaligned
@@ -100,7 +100,7 @@ The work is written in the mathematical and astronomical notation that is taught
 
 ### The Year, and the Day the Two Methods Differ
 
-The public year of [[lore-mdstncnt|the Madustan count]] is sighted—by the [[affiliation-triyangasampradeya|Triyanga-sampradeya]], at [[place-surtatempl|the Surta temple]] above [[place-chandrprbh|Chandraprabhava]], where [[place-chandrmahi|the Chandramahi]] comes out of the ice. The college computes the same year instead, and the two figures are not always the same figure.
+The public year of [[lore-mdstncnt|the Madustan count]] is sighted—by the [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]], at [[place-surtatempl|the Surta temple]] above [[place-chandrprbh|Chandraprabhava]], where [[place-chandrmahi|the Chandramahi]] comes out of the ice. The college computes the same year instead, and the two figures are not always the same figure.
 
 A single day is enough to move a [Weighing]{.name data-type="lore/custom"}, a coronation or a festival, and neither method is dropped for the other. A court declares which it follows and lives with the consequence, and the declaration is a political act disguised as an administrative one: to follow the computation is to say the temple's sighting is a ceremony, and to follow the sighting is to say the college is a trade.
 
@@ -114,7 +114,7 @@ The college computes the hour. It does not say whether the thing done at the hou
 
 ## The Present {#present}
 
-The quarrel over the year is the college's standing business, and every sailing season puts it to work. The first sailing out of [[place-chandrmukha|the Moon-Mouth]] is given by the hour: a court's Ganoka gives it by the college's computed year, the **Purohata** holds it by the Surta temple's sighting, and the two can stand a day apart. Masters who mean to be first over the bar wait on which one [[affiliation-chendrapur|Chendrapur]]'s Maharava declares. No authority can settle the dispute, since [[affiliation-triyangasampradeya|the Council of the Triyacharyas]] has no ground to license a calculation, so it is settled court by court, one declaration at a time.
+The quarrel over the year is the college's standing business, and every sailing season puts it to work. The first sailing out of [[place-chandrmukha|the Moon-Mouth]] is given by the hour: a court's Ganoka gives it by the college's computed year, the **Purohata** holds it by the Surta temple's sighting, and the two can stand a day apart. Masters who mean to be first over the bar wait on which one [[affiliation-chendrapur|Chendrapur]]'s Maharava declares. No authority can settle the dispute, since [[affiliation-triyangagorvasutka|the Council of the Triyacharyas]] has no ground to license a calculation, so it is settled court by court, one declaration at a time.
 
 The rest of the work goes on under the same rule. The Tide-reader revises the harbor tables each season, the Reckoner of the Weighing signs the assay at [[place-suvargeri|Suvargeri]], and every figure the college publishes stands for as long as it names its method.
 
@@ -123,7 +123,7 @@ The rest of the work goes on under the same rule. The Tide-reader revises the ha
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : the cycle-gods
 
-[[affiliation-triyangasampradeya|Triyanga-sampradeya]]
+[[affiliation-triyangagorvasutka|Triyanga-gorvasutka]]
 : sights the year the college computes
 
 [[affiliation-thresholdkeepers|The Threshold-keepers]]

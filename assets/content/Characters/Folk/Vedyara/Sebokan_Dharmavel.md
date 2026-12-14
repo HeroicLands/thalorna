@@ -14,7 +14,7 @@ data:
   lore: []
   culture: vedyariclt
   homes: [vyalendra3]
-  affiliations: {triyangasampradeya: {rank: 2, office: Seboka}, vrnkpnthn: {rank: 1}}
+  affiliations: {triyangagorvasutka: {rank: 2, office: Seboka}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "616.178"
@@ -88,7 +88,7 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 10}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 15}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 70}}
-    - {model: skill-triyangasampradeya, system: {masteryLevelBase: 60}}
+    - {model: skill-triyangagorvasutka, system: {masteryLevelBase: 60}}
     - {key: stf, model: thalorna-sohl-weapongear-stf}
     - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
     - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
@@ -425,7 +425,7 @@ Sebokan is a middle-sized man of 24, 5' 4", with dark brown skin, dark brown hai
 
 ## The Seboka
 
-Sebokan holds the office of **Seboka** in the [[affiliation-triyangasampradeya|Tradition of the Three Forms]]. Its own account of the office: "Servant"—acolytes and assistants, who train at least five years in all three forms before requesting ordination to one.
+Sebokan holds the office of **Seboka** in the [[affiliation-triyangagorvasutka|Tradition of the Three Forms]]. Its own account of the office: "Servant"—acolytes and assistants, who train at least five years in all three forms before requesting ordination to one.
 
 ## Background
 
@@ -455,7 +455,7 @@ The Eagerness
 
 ### Affiliations
 
-[[affiliation-triyangasampradeya|Tradition of the Three Forms]]
+[[affiliation-triyangagorvasutka|Tradition of the Three Forms]]
 : Seboka, an acolyte in training.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]

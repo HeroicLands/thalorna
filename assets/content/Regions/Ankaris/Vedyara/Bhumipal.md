@@ -48,7 +48,7 @@ data:
         description: >-
           The designated heir, commonly given a province to govern as his apprenticeship. Held by a Sentija of the royal line.
         heldBy: 4
-      Montrin:
+      Tuldin:
         description: >-
           Minister of the crown, one of the small council through which the kingdom is actually run. Held by a Ritrija or a Sentija.
         heldBy: 4
@@ -147,7 +147,7 @@ The crown's standing is a matter of arrears. The Maharava keeps the road by payi
 
 The **Martial Council** confirms the line of Maharavas and sits before and after each caravan season. Its Samontas hold the forts and the wells between them, and a Samonta's loyalty to the court lasts as long as the court's pay. The **Priestly Court**, small and drawn from the town temples, keeps the calendar and the law, and its **Ganoka** fix the hours for the crown's ceremonies.
 
-The treaty with [[affiliation-kngdmmrdd|the Kingdom of Amradad]] is in force and is not the danger. The danger is the [[affiliation-dunhartrbs|Dunhara tribes]], who signed nothing, and a lean season sends their sheikhs to the road. Meanwhile the dream-tower at [[place-svapnastambha|Svapnastambha]] is a dispute between the **Montrin** and the monastery over who may read the sleepers' record, and the Collective's letters on the sand are exposed to a closed road.
+The treaty with [[affiliation-kngdmmrdd|the Kingdom of Amradad]] is in force and is not the danger. The danger is the [[affiliation-dunhartrbs|Dunhara tribes]], who signed nothing, and a lean season sends their sheikhs to the road. Meanwhile the dream-tower at [[place-svapnastambha|Svapnastambha]] is a dispute between the **Tuldin** and the monastery over who may read the sleepers' record, and the Collective's letters on the sand are exposed to a closed road.
 
 ## Economy
 
@@ -198,7 +198,7 @@ At dusk the march companies chain off [[place-lantustal|Lantustal]], where Marup
 ## Hooks
 
 - **The collar's gold.** [[being-umrtdrtn|Umarti Daritan]]'s company has not been paid in full for two seasons, and a lean season is coming. The late king's gold, lapis and half-fee for an unfinished collar sit with [[being-prtmjkydr|Pritimaja Kayadara]] in [[place-chendrapur2|the Moon City]], and she asks the party to recover them and bring them to [[place-ludrapur|Ludrapur]] before the **Koshadyoksha**'s men bring them to Sandyapur.
-- **The tower's record.** The Maharava's Montrin wants to know whether the dreams recorded at [[place-svapnastambha|Svapnastambha]] show a raid coming, and the post's commander wants to sit in on the readings. [[being-drtpjdvtn|Dritapaja Devatuni]] has refused both in writing, and asks the party to carry his refusal to [[place-sandyapur|Sandyapur]] and stand by it before the court.
+- **The tower's record.** The Maharava's Tuldin wants to know whether the dreams recorded at [[place-svapnastambha|Svapnastambha]] show a raid coming, and the post's commander wants to sit in on the readings. [[being-drtpjdvtn|Dritapaja Devatuni]] has refused both in writing, and asks the party to carry his refusal to [[place-sandyapur|Sandyapur]] and stand by it before the court.
 - **The only letter on the sand.** [[being-svnshvrdzn|Sivanash Vardozan]] has bought every bale he can carry on his Collective letter, and if the road closes the letter is called. He asks the party to ride to the sheikhs' meeting with his offer for the tribes' surplus and keep the road open on whatever terms they take.
 
 ## See Also

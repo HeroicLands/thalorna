@@ -13,12 +13,12 @@ data:
   governance:
     model: council
     summary: >-
-      This god has no priesthood of its own. Varnuka ordains into a sampradeya—a school—not to a god, so what structure exists here is the household observance and the ordeal: devotion to purgation by fire, served by the Agmi-Pralayas, the spirits of purging flame, and beyond that the Ordeals for Favor, which are undertaken by individuals and confer standing for life.
+      This god has no priesthood of its own. Varnuka ordains into a school, not to a god, so what structure exists here is the household observance and the ordeal: devotion to purgation by fire, served by the Agmi-Pralayas, the spirits of purging flame, and beyond that the Ordeals for Favor, which are undertaken by individuals and confer standing for life.
     ranks:
       - level: 0
         title: Patuta
         description: >-
-          "Fallen"—put out of Varnukan observance, and marked by a brand on the face that every house and sampradeya recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
+          "Fallen"—put out of Varnukan observance, and marked by a brand on the face that every house and gorvasutka recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
       - level: 1
         title: Upasoka
         description: >-
@@ -61,7 +61,7 @@ Pantheon
 
 "Carry the ember in with both hands and do not stop on the way. It came off your hearth, and it has one place to go." The keeper of a cremation ground says this to a young man about to light his father's pyre, and says it flatly, as a man tells a newcomer where to put his feet. The devotion called Rasikara honors [[lore-rasikaradty|Rasikara]], and its cult is not comfortable. Its keepers do not pretend it is. Its shrines stand at a city's edge and at its cremation grounds, and its devotees are ascetics, warriors, healers of wasting diseases and the keepers of the cremation-fires.
 
-In Varnukan theology, Rasikara is the god of fire and of the change fire compels, the burning that strips away corruption and the kindling that starts new growth. [[lore-mahajayadty|Mahajaya]] preserves and [[lore-vyalendradty|Vyalendra]] shapes; Rasikara breaks. The Varnukan faith holds the breaking sacred, and he is venerated for courage: the courage to meet what must be destroyed with the fire proper to the task. The [[affiliation-triyangasampradeya|Triyanga-sampradeya]] keeps him in balance with the other two forms, and the [[affiliation-agmipantra|Agmi-pantra]] carries his purification onto the road.
+In Varnukan theology, Rasikara is the god of fire and of the change fire compels, the burning that strips away corruption and the kindling that starts new growth. [[lore-mahajayadty|Mahajaya]] preserves and [[lore-vyalendradty|Vyalendra]] shapes; Rasikara breaks. The Varnukan faith holds the breaking sacred, and he is venerated for courage: the courage to meet what must be destroyed with the fire proper to the task. The [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]] keeps him in balance with the other two forms, and the [[affiliation-agmipantra|Agmi-pantra]] carries his purification onto the road.
 
 ### What You See at His Shrines
 
@@ -90,5 +90,5 @@ Rasikaran households keep an unbroken hearth-flame, carried forward from parent 
 
 - [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 - [[lore-rasikaradty|Rasikara]]—the god, and the theology of the sacred breaking
-- [[affiliation-triyangasampradeya|Triyanga-sampradeya]]—the orthodox tri-form tradition, which venerates Rasikara as destroyer-renewer alongside Vyalendra and Mahajaya
+- [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]]—the orthodox tri-form tradition, which venerates Rasikara as destroyer-renewer alongside Vyalendra and Mahajaya
 - [[affiliation-agmipantra|Agmi-pantra]]—the ascetic Rasikara-focused reformist path

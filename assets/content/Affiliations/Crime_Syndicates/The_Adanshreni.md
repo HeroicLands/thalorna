@@ -92,7 +92,7 @@ The shrena has a theology, which it takes seriously and most priests do not. _**
 
 Nothing, the shrena teaches, is owned. Wealth is held for a term, as a body is held for a term, and karmu sets the term and not the holder. Everything in a strongbox is already in transit, and the shrena is the hand it passes through. In this reading the taker performs a service. He takes on the karmic weight of the taking, and the owner is relieved of an attachment he would otherwise have carried into the next life.
 
-The [[affiliation-triyangasampradeya|Triyanga]] tradition condemns this as self-serving nonsense of the most transparent kind, and says so at length. The clergy of [[affiliation-vahrati|Vahrati]] (Decay) are markedly less hostile, since dispossession and dissolution are their doctrine too, and a few of their temples accept shrena endowments. Every taker makes an offering to [[lore-pvnjtrsdty|Pavanajitras]] before going out on the roads, which means that the shrena and the caravan it is about to rob have prayed to the same god that morning.
+The [[affiliation-triyangagorvasutka|Triyanga]] tradition condemns this as self-serving nonsense of the most transparent kind, and says so at length. The clergy of [[affiliation-vahrati|Vahrati]] (Decay) are markedly less hostile, since dispossession and dissolution are their doctrine too, and a few of their temples accept shrena endowments. Every taker makes an offering to [[lore-pvnjtrsdty|Pavanajitras]] before going out on the roads, which means that the shrena and the caravan it is about to rob have prayed to the same god that morning.
 
 ## Structure
 

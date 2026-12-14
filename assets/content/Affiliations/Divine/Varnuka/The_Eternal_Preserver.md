@@ -13,12 +13,12 @@ data:
   governance:
     model: council
     summary: >-
-      This god has no priesthood of its own. Varnuka ordains into a sampradeya—a school—not to a god, so what structure exists here is the household observance and the ordeal: devotion to honest increase—the sown field and the fair measure—guarded by the Nivara-Kshetras, the spirits of the fields, and beyond that the Ordeals for Favor, which are undertaken by individuals and confer standing for life.
+      This god has no priesthood of its own. Varnuka ordains into a school, not to a god, so what structure exists here is the household observance and the ordeal: devotion to honest increase—the sown field and the fair measure—guarded by the Nivara-Kshetras, the spirits of the fields, and beyond that the Ordeals for Favor, which are undertaken by individuals and confer standing for life.
     ranks:
       - level: 0
         title: Patuta
         description: >-
-          "Fallen"—put out of Varnukan observance, and marked by a brand on the face that every house and sampradeya recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
+          "Fallen"—put out of Varnukan observance, and marked by a brand on the face that every house and gorvasutka recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
       - level: 1
         title: Upasoka
         description: >-
@@ -87,4 +87,4 @@ A small brass scale sits on the household shrine beside the sheaf of the current
 
 - [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 - [[lore-mahajayadty|Mahajaya]]—the goddess, and the theology of preservation
-- [[affiliation-triyangasampradeya|Triyanga-sampradeya]]—the orthodox tri-form tradition, which venerates Mahajaya as preserver alongside Vyalendra and Rasikara
+- [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]]—the orthodox tri-form tradition, which venerates Mahajaya as preserver alongside Vyalendra and Rasikara

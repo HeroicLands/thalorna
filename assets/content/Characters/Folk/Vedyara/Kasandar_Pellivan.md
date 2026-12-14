@@ -3,18 +3,18 @@ shortcode: kasandpelliv
 name: {full: Kasandar Pellivan}
 type: being
 subType: npc
-description: "Montrin of Bhumipal, who wants the monastery at Svapnastambha kept from reading the sleepers' record without the crown's leave."
+description: "Tuldin of Bhumipal, who wants the monastery at Svapnastambha kept from reading the sleepers' record without the crown's leave."
 tags: [administration]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [courtier, scholar]
-  occupation: Montrin
+  occupation: Tuldin
   tarona: Sentija
   lore: []
   culture: vedyariclt
   homes: [sandyapur]
-  affiliations: {bhumipal: {rank: 5, office: Montrin}, vrnkpnthn: {rank: 1}}
+  affiliations: {bhumipal: {rank: 5, office: Tuldin}, vrnkpnthn: {rank: 1}}
   gender: male
   species: humanflk
   born: "583.32"
@@ -402,13 +402,13 @@ Kasandar is a middle-sized man of 57, 5' 6", with golden skin, greying brown hai
 
 # Dossier {#dossier}
 
-## The Montrin
+## The Tuldin
 
-Kasandar holds the office of **Montrin** in [[affiliation-bhumipal|Bhumipal]]. Its own account of the office: Minister of the crown, one of the small council through which the kingdom is actually run.
+Kasandar holds the office of **Tuldin** in [[affiliation-bhumipal|Bhumipal]]. Its own account of the office: Minister of the crown, one of the small council through which the kingdom is actually run.
 
 ## Background
 
-Kasandar rose through the court of [[place-sandyapur|Sandyapur]] and became Montrin, one of the Maharava's small council. The dream-tower at Svapnastambha is a dispute between him and the monastery over who may read the sleepers' record.
+Kasandar rose through the court of [[place-sandyapur|Sandyapur]] and became Tuldin, one of the Maharava's small council. The dream-tower at Svapnastambha is a dispute between him and the monastery over who may read the sleepers' record.
 
 He holds that the monastery must not read it without the crown's leave.
 
@@ -437,7 +437,7 @@ The Slow Answer
 ### Affiliations
 
 [[affiliation-bhumipal|Bhumipal]]
-: Montrin.
+: Tuldin.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 : Upasoka, a lay devotee.
@@ -445,10 +445,10 @@ The Slow Answer
 ## Plot Hooks
 
 The Sleepers' Record
-: The Montrin hires the party to carry a sealed demand to the monastery at Svapnastambha and to bring back what the abbot says in reply.
+: The Tuldin hires the party to carry a sealed demand to the monastery at Svapnastambha and to bring back what the abbot says in reply.
 
 The Tower's Record
-: The Maharava's Montrin wants to know whether the dreams recorded at Svapnastambha show a raid coming, and the post's commander wants to sit in on the readings. Kasandar asks the party to carry [[being-drtpjdvtn|Dritapaja Devatuni]]'s written refusal back to Sandyapur and stand by it.
+: The Maharava's Tuldin wants to know whether the dreams recorded at Svapnastambha show a raid coming, and the post's commander wants to sit in on the readings. Kasandar asks the party to carry [[being-drtpjdvtn|Dritapaja Devatuni]]'s written refusal back to Sandyapur and stand by it.
 
 The Commander's Seat
 : The post's commander has asked to sit in on the readings without the crown's leave. Kasandar asks the party to learn what he intends to do with what he hears.

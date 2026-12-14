@@ -547,7 +547,7 @@ The Common People of Her Estates
 
 ### Enemies
 
-Sabhasadaka [Montra Deshponde]{.name data-type="being/npc"}
+Sabhasadaka [Tulda Deshponde]{.name data-type="being/npc"}
 : The leader of the traditionalist faction within the great houses. He views Pritarika's reforms as a mortal threat to the order of the great houses and has made it his mission to discredit her, expose weaknesses in her administration, and ultimately force her removal or replacement with a more conservative leader.
 
 Orthodox priests of the three temples

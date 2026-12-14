@@ -161,7 +161,7 @@ The classical education starts from **the commentaries, the legal codes and the 
 
 ## The Year
 
-Vedyara keeps [[lore-mdstncnt|the Madustan count]]. The public year is sighted by the [[affiliation-triyangasampradeya|Triyanga-sampradeya]] at [[place-surtatempl|the Surta temple]] where [[place-chandrmahi|the Chandramahi]] comes out of the ice, and computed, separately, by the reckoners at [[place-chendrapur2|Chendrapur]]. The two figures differ by a day often enough that a court states which one it follows before it fixes a coronation, a [Weighing]{.name data-type="lore/custom"} or a festival, and a household that has traveled for the wrong one has no recourse.
+Vedyara keeps [[lore-mdstncnt|the Madustan count]]. The public year is sighted by the [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]] at [[place-surtatempl|the Surta temple]] where [[place-chandrmahi|the Chandramahi]] comes out of the ice, and computed, separately, by the reckoners at [[place-chendrapur2|Chendrapur]]. The two figures differ by a day often enough that a court states which one it follows before it fixes a coronation, a [Weighing]{.name data-type="lore/custom"} or a festival, and a household that has traveled for the wrong one has no recourse.
 
 The ritual year and the agricultural year are the same year. The monsoon sets both, [[lore-meghonatadty|Meghonata]] is petitioned at its onset by every household that grows anything, and the great pilgrim assembly falls in the dry season because that is when the roads carry.
 

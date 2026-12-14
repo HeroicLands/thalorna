@@ -17,7 +17,7 @@ data:
   affiliations:
     bhrvdvbhon: {rank: 5, office: Devapavi}
     vrnkpnthn: {rank: 3}
-    triyangasampradeya: {rank: 3, office: Achorya}
+    triyangagorvasutka: {rank: 3, office: Achorya}
   gender: male
   species: humanflk
   born: "575.10"
@@ -91,7 +91,7 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 25}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 75}}
-    - {model: skill-triyangasampradeya, system: {masteryLevelBase: 60}}
+    - {model: skill-triyangagorvasutka, system: {masteryLevelBase: 60}}
     - {key: stf, model: thalorna-sohl-weapongear-stf}
     - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
     - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
@@ -422,7 +422,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Bhrijivara is a slight old man of 5'8", brown-skinned and deeply lined, with white hair cut close and white stubble he shaves on rite days. His eyes are dark and quick. He wears a plain linen robe with the single cord of an ordained priest of the [[affiliation-triyangasampradeya|Triyanga-sampradeya]], and he walks barefoot inside the temple court and in sandals beyond it. On felling days he wears [[affiliation-rasikara|Rasikara]]'s gray ash-mark on his brow, pressed there with a bronze [[miscgear-ashmarkstamp|Ash-Mark Stamp]] he has carried for forty years.
+Bhrijivara is a slight old man of 5'8", brown-skinned and deeply lined, with white hair cut close and white stubble he shaves on rite days. His eyes are dark and quick. He wears a plain linen robe with the single cord of an ordained priest of the [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]], and he walks barefoot inside the temple court and in sandals beyond it. On felling days he wears [[affiliation-rasikara|Rasikara]]'s gray ash-mark on his brow, pressed there with a bronze [[miscgear-ashmarkstamp|Ash-Mark Stamp]] he has carried for forty years.
 
 # Dossier {#dossier}
 
@@ -430,7 +430,7 @@ Bhrijivara is a slight old man of 5'8", brown-skinned and deeply lined, with whi
 
 The forest of [[place-bharavaban|Bharavaban]] is held in estates endowed to the temples of the lower Bharava, and the [[affiliation-bhrvdvbhon|Forest Estates]] is the whole of its government. Each estate is kept by a **Shetrapalda**, an ordained keeper, and above the keeper there is the **Devapavi** of his mother-temple and nothing else.
 
-Bhrijivara is Devapavi of a mother-temple on the south bank of the lower river, whose endowment runs inland from the pilgrim road to the last gathering grounds before the interior. He holds the endowment itself and confirms the keeper of every estate cut out of it: eleven estates, eleven keepers, and the licenses, seasons and tribute of all of them. He is **Ritrija** by birth, ordained an Achorya of the Triyanga-sampradeya to the form of Rasikara, the god of fire and of the change fire compels, whose mark is set on a man's brow before any work that destroys what came before. In a forest held for the gods and paid for by felling, that is the form a mother-temple needs, and he has served it for forty years.
+Bhrijivara is Devapavi of a mother-temple on the south bank of the lower river, whose endowment runs inland from the pilgrim road to the last gathering grounds before the interior. He holds the endowment itself and confirms the keeper of every estate cut out of it: eleven estates, eleven keepers, and the licenses, seasons and tribute of all of them. He is **Ritrija** by birth, ordained an Achorya of the Triyanga-gorvasutka to the form of Rasikara, the god of fire and of the change fire compels, whose mark is set on a man's brow before any work that destroys what came before. In a forest held for the gods and paid for by felling, that is the form a mother-temple needs, and he has served it for forty years.
 
 ## The Last Estate
 
@@ -467,7 +467,7 @@ The Law of the Endowment
 : He knows the terms of every gift his temple holds, back to the first, and the Devabhona's long argument with the plains about why an endowment cannot be revoked by a body it predates.
 
 Rite and Learning
-: He is a senior priest of the Triyanga-sampradeya, ordained to Rasikara's form, and his rites are correct.
+: He is a senior priest of the Triyanga-gorvasutka, ordained to Rasikara's form, and his rites are correct.
 
 ### Weaknesses
 
@@ -503,11 +503,11 @@ The Agmi-pantra chapter
 [[affiliation-bhrvdvbhon|Bharava-Devabhona]]
 : Devapavi of a mother-temple on the south bank, holding its endowment and confirming its eleven keepers.
 
-[[affiliation-triyangasampradeya|Triyanga-sampradeya]]
+[[affiliation-triyangagorvasutka|Triyanga-gorvasutka]]
 : An Achorya, ordained to the form of Rasikara.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
-: Ordained of a sampradeya.
+: Ordained of a gorvasutka.
 
 ## Plot Hooks
 

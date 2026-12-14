@@ -11,16 +11,16 @@ data:
   parents: [chandrprbh]
   population: {actual: null}
   packFolder: vedyara
-  government: triyangasampradeya
+  government: triyangagorvasutka
 ---
 
 Four priests stay on the shelf through the closed months so that someone is there to see the sun clear the peak on the morning the year turns. [The Surta temple]{.name ref=place-surtatempl} stands on the rock shelf beside the outflow at [[place-chandrprbh|Chandraprabhava]], where [[place-chandrmahi|the Chandramahi]] comes out of the ice under [[place-suryashkhr|Suryashikhar]]. It is small, and everything about it is built for two purposes: to survive a winter at that altitude, and to see the sun come over the peak.
 
-The building is a single stone cell with a walled forecourt and a sighting terrace above it, cut back into the slope so that the forecourt's eastern parapet carries the marks a sighting is read against. Twelve priests of the [[affiliation-triyangasampradeya|Triyanga-sampradeya]] keep it, four of them through the closed months, in quarters dug into the hill behind.
+The building is a single stone cell with a walled forecourt and a sighting terrace above it, cut back into the slope so that the forecourt's eastern parapet carries the marks a sighting is read against. Twelve priests of the [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]] keep it, four of them through the closed months, in quarters dug into the hill behind.
 
 ## The Year
 
-The orthodox civil year of [[place-vedyarargn|Vedyara]] is declared from this terrace. The high priests sight the turn against the parapet marks and announce it to every court and temple that keeps [[lore-mdstncnt|the Madustan count]], and the announcement is what fixes a [Mahva-Melka]{.name data-type="lore/gathering"}, a [Weighing]{.name data-type="lore/custom"} and a coronation. The shrine is older than its dated record: the temple's dedications on the rock shelf begin four centuries ago, when the Triyanga-sampradeya took the sighting of the year here.
+The orthodox civil year of [[place-vedyarargn|Vedyara]] is declared from this terrace. The high priests sight the turn against the parapet marks and announce it to every court and temple that keeps [[lore-mdstncnt|the Madustan count]], and the announcement is what fixes a [Mahva-Melka]{.name data-type="lore/gathering"}, a [Weighing]{.name data-type="lore/custom"} and a coronation. The shrine is older than its dated record: the temple's dedications on the rock shelf begin four centuries ago, when the Triyanga-gorvasutka took the sighting of the year here.
 
 The reckoners at [[place-chendrapur2|Chendrapur]] (see [[place-ganokahall|the Ganoka-shalda]]) compute the same turn and get a different day. They have got a different day for as long as anyone has checked. The temple does not argue the point in public and has never had to: the sighting is the one that is announced, and the computation is the one every treasurer keeps beside it.
 
@@ -42,7 +42,7 @@ The temple's senior priest is one of the three who sit as [The Council of Three]
 
 ## The Present {#present}
 
-Twelve priests of the [[affiliation-triyangasampradeya|Triyanga-sampradeya]] keep the temple, and four stay through the closed months so that someone sees the sun clear the peak on the morning the year turns. About thirty thousand pilgrims a year reach the shelf in the open months, perhaps a tenth of them carried the last stage. The temple lodges them in four long sheds paid for by the offerings of the lowland temples, and the priests read nobody's station at the gate: the god is looking at the mountain and not at the queue. The high priests sight the turn against the parapet marks and announce it to every court and temple that keeps [[lore-mdstncnt|the Madustan count]], while the reckoners at [[place-chendrapur2|Chendrapur]] compute a different day, and the temple does not argue the point in public. The slab at [[place-himashila|Himashila]] is washed at the turn of every season. The senior priest sits on [The Council of Three]{.name data-type="affiliation/governmental"}.
+Twelve priests of the [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]] keep the temple, and four stay through the closed months so that someone sees the sun clear the peak on the morning the year turns. About thirty thousand pilgrims a year reach the shelf in the open months, perhaps a tenth of them carried the last stage. The temple lodges them in four long sheds paid for by the offerings of the lowland temples, and the priests read nobody's station at the gate: the god is looking at the mountain and not at the queue. The high priests sight the turn against the parapet marks and announce it to every court and temple that keeps [[lore-mdstncnt|the Madustan count]], while the reckoners at [[place-chendrapur2|Chendrapur]] compute a different day, and the temple does not argue the point in public. The slab at [[place-himashila|Himashila]] is washed at the turn of every season. The senior priest sits on [The Council of Three]{.name data-type="affiliation/governmental"}.
 
 ## See Also {#see-also}
 
@@ -55,7 +55,7 @@ Twelve priests of the [[affiliation-triyangasampradeya|Triyanga-sampradeya]] kee
 [[lore-mdstncnt|The Madustan count]]
 : the year it declares
 
-[[affiliation-triyangasampradeya|Triyanga-sampradeya]]
+[[affiliation-triyangagorvasutka|Triyanga-gorvasutka]]
 : the sect that keeps it
 
 [[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}

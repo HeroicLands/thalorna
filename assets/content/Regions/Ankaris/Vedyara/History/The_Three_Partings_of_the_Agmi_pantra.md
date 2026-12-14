@@ -13,7 +13,7 @@ data:
       when: ~-200
       kind: schism
       depth: region
-      sources: [affiliation-agmipantra, affiliation-triyangasampradeya]
+      sources: [affiliation-agmipantra, affiliation-triyangagorvasutka]
       summary: >-
         The sect refuses the orthodox teaching that the unburned dead are Kalavrata's affair and not a priest's, and is put out of the city temples. Its priests take to the road with their vessels, and the sect has been itinerant since.
       standing: single-source
@@ -80,4 +80,4 @@ A generation later the same Council put up a statue of the priest it had banned,
 - [[affiliation-agmipantra|Agmi-pantra]]—the sect
 - [[lore-kindlford|The Kindling at the Ford]] · [[place-gajastal|Gajastal]]
 - [[place-vyalendra3|Vyalendra]]—the city of the statue
-- [[affiliation-triyangasampradeya|Council of the Triyacharyas]]—the orthodox hierarchy
+- [[affiliation-triyangagorvasutka|Council of the Triyacharyas]]—the orthodox hierarchy

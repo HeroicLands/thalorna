@@ -33,7 +33,7 @@ data:
           says: >-
             The purging fire is owed to the dead before it is owed to anyone else. The founder burned the ground nobody else would burn, and the ember in every vessel is that fire still.
           agrees: full
-        - by: affiliation-triyangasampradeya
+        - by: affiliation-triyangagorvasutka
           says: >-
             The unburned dead are Kalavrata's affair. A fire carried off a battlefield is a fire, and the sect's founding is a story the sect tells.
           agrees: disputes

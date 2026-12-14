@@ -14,7 +14,7 @@ In Vedyari theology, Vyalendra is the architect of existence. He gave shape to e
 
 The faithful hold that every founded city, every raised temple, every bridge and irrigation channel repeats the original act of cosmic shaping in miniature. To build well is to serve him. To build poorly is to mar the pattern the world was made from.
 
-[[affiliation-vyalendravada|Vyalendravada]] carries the doctrine furthest and holds him the one deity from whom all the others emanate. The [[affiliation-triyangasampradeya|Triyanga-sampradeya]] reads him as one face of a triad with [[lore-mahajayadty|Mahajaya]] and [[lore-rasikaradty|Rasikara]]. Both agree that no city stands without his shaping and no builder works without invoking him.
+[[affiliation-vyalendravada|Vyalendravada]] carries the doctrine furthest and holds him the one deity from whom all the others emanate. The [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]] reads him as one face of a triad with [[lore-mahajayadty|Mahajaya]] and [[lore-rasikaradty|Rasikara]]. Both agree that no city stands without his shaping and no builder works without invoking him.
 
 A golden lotus medallion is worn by master craftsmen and senior clergy as a mark of vocation. A knotted measuring cord consecrates the foundation of every major work. A carved foundation-stone incised with his invocation is the first stone laid in any building of consequence, and a household founding its own home buries a smaller one beneath the first pillar.
 

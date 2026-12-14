@@ -48,7 +48,7 @@ data:
         description: >-
           The designated heir, commonly given a province to govern as his apprenticeship. Held by a Sentija of the royal line.
         heldBy: 4
-      Montrin:
+      Tuldin:
         description: >-
           Minister of the crown, one of the small council through which the kingdom is actually run. Held by a Ritrija or a Sentija.
         heldBy: 4

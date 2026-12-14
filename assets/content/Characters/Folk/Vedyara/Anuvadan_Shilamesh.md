@@ -89,7 +89,7 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 10}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 35}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 80}}
-    - {model: skill-triyangasampradeya, system: {masteryLevelBase: 70}}
+    - {model: skill-triyangagorvasutka, system: {masteryLevelBase: 70}}
     - {key: stf, model: thalorna-sohl-weapongear-stf}
     - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
     - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
@@ -473,7 +473,7 @@ A Promise in Season
 : Anuvadan wants the Maharava to make one public promise before the next caravan season and keep it where the captains can see. He asks the party to carry a list of the five companies' complaints to the court and find which is the cheapest to answer.
 
 The Sleeper's Question
-: The Rajagorva dozed through the Montrin's case against the monastery at Svapnastambha and woke to answer a question nobody had put. He asks the party to find out what the abbot would say if he were asked the same.
+: The Rajagorva dozed through the Tuldin's case against the monastery at Svapnastambha and woke to answer a question nobody had put. He asks the party to find out what the abbot would say if he were asked the same.
 
 The Companies' Pay
 : [[being-umrtdrtn|Umarti Daritan]]'s company has gone two seasons without full pay. Anuvadan asks the party to ride to the company's camp and learn whether its captain still takes his orders from the crown.

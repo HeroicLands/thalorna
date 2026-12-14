@@ -472,7 +472,7 @@ Both sides of the acclamation question
 : Ritrija, sitting in the Priestly Court.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]
-: Ordained of a sampradeya.
+: Ordained of a gorvasutka.
 
 [[affiliation-vyalendravada|Vyalendravada]]
 : Parema-Achorya of the temple of Jnanasura at Suryagarha.

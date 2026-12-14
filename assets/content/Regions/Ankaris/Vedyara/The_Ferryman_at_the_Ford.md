@@ -113,7 +113,7 @@ ganstal aisu torona letrak lam orsa, le vena ushta druk aisu nirnak jannuk, le v
 
 ganstal birsa torona navu lam orsa, le teskabirsa orkhu ro aisu kema, ve lam ro ganona nuvrak le taranpal shem nau dandra shem tarpu, le uhu ghaul trum vena ve jannuk ganu.
 
-ganstal tre torona stovira orsa, le vena trum aisu nau bhe daushu, le ve vi druk keru varsu bremu karmak druk uvas brondu, drunem bremu karmak druk nortu orsa le nyuru dahu ro jvelaka nortu orsa, le navu tirsa ro purohata anva lampu, nodra vi ro jvelaka le vi ro dahanashila orsa, sartu birsa, le dvarnavoli ro devra jalmavru jnenru. ehu navu tirsa ro purohata ro montra orsa, le nu brel ro montra ushta vranu.
+ganstal tre torona stovira orsa, le vena trum aisu nau bhe daushu, le ve vi druk keru varsu bremu karmak druk uvas brondu, drunem bremu karmak druk nortu orsa le nyuru dahu ro jvelaka nortu orsa, le navu tirsa ro purohata anva lampu, nodra vi ro jvelaka le vi ro dahanashila orsa, sartu birsa, le dvarnavoli ro devra jalmavru jnenru. ehu navu tirsa ro purohata ro tulda orsa, le nu brel ro tulda ushta vranu.
 
 ganstal sotra torona lamnyur ushta ro nirnak jannuk orsa, le dopranu anra birsa mova ro tirsa pa lam pomu, le uhu birsa lam vena ro sartu ormona bhe torona ro lam tirmun, le vena ro lamlam ro lam kenu levu.
 

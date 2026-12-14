@@ -33,7 +33,7 @@ data:
 
 **The late king's debts.** [[being-devanurvasa|Devanur Vasavesha]] ruled for twenty-eight years by promising, and died four years ago owing the captains. His last order, a collar for his heir, was never finished. The gold, the lapis and the half-fee sit with [[being-prtmjkydr|Pritimaja Kayadara]] in [[place-chendrapur2|the Moon City]], and the **Koshadyoksha** calls their keeping theft.
 
-**The tower's record.** [[place-svapnastambha|Svapnastambha]], the dream-tower above the wells at Marukupa, is the last roof a traveler sleeps under before the sand. A master going west sleeps there and is read before he loads, and the house has kept the record of those readings for three hundred years. The court's **Montrin** wants to know whether the record shows a raid coming. The post's commander wants to sit in on the readings. The tower has refused both in writing.
+**The tower's record.** [[place-svapnastambha|Svapnastambha]], the dream-tower above the wells at Marukupa, is the last roof a traveler sleeps under before the sand. A master going west sleeps there and is read before he loads, and the house has kept the record of those readings for three hundred years. The court's **Tuldin** wants to know whether the record shows a raid coming. The post's commander wants to sit in on the readings. The tower has refused both in writing.
 
 **The title.** Bhumipal's title to the march rests on the march kingdom of [Marupal]{.name data-type="affiliation/polity"} having died with its last king on [[place-lantustal|the Banner Ground]] and left no heir. A claimant with a seal and a genealogy through an unrecorded daughter has reached Sandyapur in the worst year to be asked the question.
 
@@ -42,7 +42,7 @@ The stakes are whether the road stays open through the lean season, whether the 
 ## Who Moves It {#who-moves-it}
 
 The Maharava of Bhumipal
-: Devanur's son, confirmed in the old collar and still paying his father's arrears. His **Montrin** wants the tower's record read, and his **Koshadyoksha** wants the collar's gold.
+: Devanur's son, confirmed in the old collar and still paying his father's arrears. His **Tuldin** wants the tower's record read, and his **Koshadyoksha** wants the collar's gold.
 
 [[being-umrtdrtn|Umarti Daritan]], captain of a march company
 : A Karmija graduate of the Swift Hand who rides the far stretch of the second stage, past Lantustal. Her company has not been paid in full for two seasons, and she has begun looking for the money elsewhere.
@@ -63,7 +63,7 @@ The bodies
 
 1. **The second stage.** A caravan needs escort from Ashvapada to the wells at Marukupa. Another company holds the near stretch to the eastern chain post, and Umarti's company holds the stretch beyond it. The stage passes Lantustal, which the road bends round and the companies chain off at dusk. A caravan sold to that field has its own adventure: [[scenario-lastwagonadv|The Last Wagon on the Banner Ground]].
 2. **The sheikhs' meeting.** Sivanash asks the party to ride to the sheikhs with his offer for the tribes' surplus and to keep the road open on whatever terms they take. He has no standing to bind a sheikh and lies fluently in both languages.
-3. **The refusal.** Dritapaja asks the party to carry his refusal to Sandyapur and stand by it before the court. The Montrin receives them with courtesy and asks them what they think the record says.
+3. **The refusal.** Dritapaja asks the party to carry his refusal to Sandyapur and stand by it before the court. The Tuldin receives them with courtesy and asks them what they think the record says.
 4. **The collar.** Umarti hires the party to recover the late king's gold from Chendrapur and bring it to [[place-ludrapur|Ludrapur]], where her company winters, before the Koshadyoksha's men bring it to Sandyapur.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}

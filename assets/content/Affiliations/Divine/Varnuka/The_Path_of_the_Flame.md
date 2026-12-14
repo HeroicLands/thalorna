@@ -18,7 +18,7 @@ data:
       - level: 0
         title: Patuta
         description: >-
-          "Fallen"—put out of the tradition and denied its rites and its teaching, and marked by a brand on the face that every house and sampradeya recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
+          "Fallen"—put out of the tradition and denied its rites and its teaching, and marked by a brand on the face that every house and gorvasutka recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
       - level: 1
         title: Upasoka
         description: >-

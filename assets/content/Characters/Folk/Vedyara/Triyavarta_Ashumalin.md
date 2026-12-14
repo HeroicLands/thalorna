@@ -15,7 +15,7 @@ data:
   culture: vedyariclt
   homes: [chendrapur2]
   affiliations:
-    triyangasampradeya: {rank: 3, office: Keeper of the Three Rites}
+    triyangagorvasutka: {rank: 3, office: Keeper of the Three Rites}
     vrnkpnthn: {rank: 1}
   gender: female
   species: humanflk
@@ -89,7 +89,7 @@ sohl:
     - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 10}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 15}}
     - {model: skill-vdykshrscrpt, system: {masteryLevelBase: 75}}
-    - {model: skill-triyangasampradeya, system: {masteryLevelBase: 55}}
+    - {model: skill-triyangagorvasutka, system: {masteryLevelBase: 55}}
     - {key: stf, model: thalorna-sohl-weapongear-stf}
     - {key: lrobe, model: thalorna-sohl-armorgear-lrobe}
     - {key: ltsndls, model: thalorna-sohl-armorgear-ltsndls}
@@ -426,7 +426,7 @@ Triyavarta is a slight woman of 58, 5' 5", with tanned skin, gray hair and hazel
 
 ## The Keeper of the Three Rites
 
-Triyavarta holds the office of **Keeper of the Three Rites** in the [[affiliation-triyangasampradeya|Tradition of the Three Forms]]. Its own account of the office: Charged with the temple's observance of all three forms in their proper proportion, which is what the Tradition exists to maintain.
+Triyavarta holds the office of **Keeper of the Three Rites** in the [[affiliation-triyangagorvasutka|Tradition of the Three Forms]]. Its own account of the office: Charged with the temple's observance of all three forms in their proper proportion, which is what the Tradition exists to maintain.
 
 ## Background
 
@@ -456,7 +456,7 @@ The Correction
 
 ### Affiliations
 
-[[affiliation-triyangasampradeya|Tradition of the Three Forms]]
+[[affiliation-triyangagorvasutka|Tradition of the Three Forms]]
 : Keeper of the Three Rites, who holds the temple's three forms in proportion.
 
 [[affiliation-vrnkpnthn|Varnuka Pantheon]]

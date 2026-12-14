@@ -13,12 +13,12 @@ data:
   governance:
     model: council
     summary: >-
-      Varnuka organizes by school, not by god. None of the ten deities has a priesthood of its own; ordination is into one of the four sampradeya, which then serve whichever gods their doctrine requires. What a devotee holds toward a particular god is therefore the household observance and, if they undertake one, that god's Ordeal for Favor.
+      Varnuka organizes by school, not by god. None of the ten deities has a priesthood of its own; ordination is into one of the four gorvasutka, which then serve whichever gods their doctrine requires. What a devotee holds toward a particular god is therefore the household observance and, if they undertake one, that god's Ordeal for Favor.
     ranks:
       - level: 0
         title: Patuta
         description: >-
-          "Fallen"—put out of Varnukan observance, and marked by a brand on the face that every house and sampradeya recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
+          "Fallen"—put out of Varnukan observance, and marked by a brand on the face that every house and gorvasutka recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
       - level: 1
         title: Upasoka
         description: >-
@@ -29,9 +29,9 @@ data:
         description: >-
           "One under vow"—has completed one of the gods' Ordeals for Favor, which is the only standing devotion to a god confers, and is held for life.
       - level: 3
-        title: Ordained of a Sampradeya
+        title: Ordained of a Gorvasutka
         description: >-
-          Ordained into one of the four schools—Agmi-pantra, Svapnasari Sameja, Triyanga Sampradeya, Vyalendravada—each of which carries its own ladder. Priesthood in Varnuka belongs to the school, never to the god.
+          Ordained into one of the four schools—Agmi-pantra, Svapnasari Sameja, Triyanga Gorvasutka, Vyalendravada—each of which carries its own ladder. Priesthood in Varnuka belongs to the school, never to the god.
     offices:
       Householder:
         description: >-
@@ -41,7 +41,7 @@ data:
         Under, or having completed, a named Ordeal for Favor of a particular god.
       Achorya:
         description: >-
-          The working priest of a sampradeya, whose ordination is to the school and whose service is to whichever gods its doctrine requires.
+          The working priest of a gorvasutka, whose ordination is to the school and whose service is to whichever gods its doctrine requires.
         heldBy: 3
   seat: null
   population: {actual: null}
@@ -57,9 +57,9 @@ Asked which of the ten gods is the chief one, the keeper of one of [[place-bhrvd
 
 The **Varnuka** is a single faith with a plural pantheon. Ten deities and spirit-courts are honored across the tradition, and none of them is a religion of its own. None has a priesthood of its own either: a priest is ordained into one of the faith's schools, which then serve whichever gods their doctrine requires.
 
-The schools go by several titles, sampradeya, pantra and sameja among them, and there are dozens of them in most regions and hundreds in some. Each has its own theological emphasis, its own temple style and its own favored rites. A school may venerate one god, a small group of them, or the whole pantheon read in one key, and a single god may be the focus of several schools that read him differently. Most temples belong to one school. The lay faithful move between schools and temples easily and attend whichever shrine suits the occasion.
+The schools go by several titles, gorvasutka, pantra and sameja among them, and there are dozens of them in most regions and hundreds in some. Each has its own theological emphasis, its own temple style and its own favored rites. A school may venerate one god, a small group of them, or the whole pantheon read in one key, and a single god may be the focus of several schools that read him differently. Most temples belong to one school. The lay faithful move between schools and temples easily and attend whichever shrine suits the occasion.
 
-Four schools stand out among them, and each has a priestly ladder of its own: the [[affiliation-triyangasampradeya|Tradition of the Three Forms]], the orthodox civic faith of most of Vedyara; [[affiliation-vyalendravada|The Doctrine of Vyalendra]], scholarly and tied to the academies and the building trades; [[affiliation-agmipantra|The Path of the Flame]], ascetic and reformist; and the [[affiliation-svapnasarisameja|Svapnasari-sameja]], the contemplative assembly of dream-readers.
+Four schools stand out among them, and each has a priestly ladder of its own: the [[affiliation-triyangagorvasutka|Tradition of the Three Forms]], the orthodox civic faith of most of Vedyara; [[affiliation-vyalendravada|The Doctrine of Vyalendra]], scholarly and tied to the academies and the building trades; [[affiliation-agmipantra|The Path of the Flame]], ascetic and reformist; and the [[affiliation-svapnasarisameja|Svapnasari-sameja]], the contemplative assembly of dream-readers.
 
 ## Where a Person Stands
 
@@ -67,7 +67,7 @@ Four standings run through the faith.
 
 - **Upasoka** is the lay devotee, who keeps the household observances of whichever gods the household honors. Most devotion to a god consists of this: a Householder keeps the shrine and its observances.
 - **Vretin** ("one under vow") has completed one of the gods' **Ordeals for Favor**, the only standing that devotion to a god confers, and holds it for life. [[lore-vowdevoteernk|Vow-Bound Devotee]] sets out what the vow asks and what a household owes the person who holds it. A Vreta-Holder is someone under, or having completed, a named ordeal of a particular god.
-- **Ordained of a Sampradeya** is a priest of one of the four schools: Agmi-pantra, Svapnasari-sameja, Triyanga-sampradeya or Vyalendravada. Each carries its own ladder, and priesthood belongs to the school and never to the god. The working priest of a school is its **Achorya**.
+- **Ordained of a Gorvasutka** is a priest of one of the four schools: Agmi-pantra, Svapnasari-sameja, Triyanga-gorvasutka or Vyalendravada. Each carries its own ladder, and priesthood belongs to the school and never to the god. The working priest of a school is its **Achorya**.
 - **Patuta** ("fallen") is a person put out of Varnukan observance, marked by a brand on the face that every house and school recognizes. The sentence can be forgiven, and the forgiven person carries proof of the forgiveness for life.
 
 ## Principal Gods
@@ -301,8 +301,8 @@ Local Worship
 
 **The four schools:**
 
-[[affiliation-triyangasampradeya|Tradition of the Three Forms]]
-: Triyanga-sampradeya: orthodox civic religion and balanced veneration of the cosmic triad
+[[affiliation-triyangagorvasutka|Tradition of the Three Forms]]
+: Triyanga-gorvasutka: orthodox civic religion and balanced veneration of the cosmic triad
 
 [[affiliation-vyalendravada|The Doctrine of Vyalendra]]
 : Vyalendravada: monistic and scholarly, tied to the great academies and the building trades

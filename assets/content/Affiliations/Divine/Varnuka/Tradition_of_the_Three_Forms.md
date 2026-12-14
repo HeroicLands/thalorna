@@ -1,6 +1,6 @@
 ---
-shortcode: triyangasampradeya
-name: {full: Tradition of the Three Forms, en: [Triyanga Tradition], vedy: [triyanga-sampradeya]}
+shortcode: triyangagorvasutka
+name: {full: Tradition of the Three Forms, en: [Triyanga Tradition], vedy: [triyanga-gorvasutka]}
 type: affiliation
 subType: faithtradition
 description: "Orthodox, foundational religion of most of Vedyara, balanced veneration of the cosmic triad."
@@ -18,7 +18,7 @@ data:
       - level: 0
         title: Patuta
         description: >-
-          "Fallen"—put out of the tradition and denied its rites and its teaching, and marked by a brand on the face that every house and sampradeya recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
+          "Fallen"—put out of the tradition and denied its rites and its teaching, and marked by a brand on the face that every house and gorvasutka recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
       - level: 1
         title: Upasoka
         description: >-
@@ -54,7 +54,7 @@ data:
         heldBy: 3
       Keeper of the Three Rites:
         description: >-
-          Charged with the temple's observance of all three forms in their proper proportion, which is what the Sampradeya exists to maintain.
+          Charged with the temple's observance of all three forms in their proper proportion, which is what the Gorvasutka exists to maintain.
         heldBy: 4
   seat: null
   population: {actual: null}
@@ -71,7 +71,7 @@ data:
 sohl:
   system:
     commonSkills:
-      - triyangasampradeya
+      - triyangagorvasutka
       - sohl-sohl-skill-eng
       - sohl-sohl-skill-agri
       - sohl-sohl-skill-mrcn
@@ -85,10 +85,10 @@ sohl:
 # terran_analog: the Hindu Trimūrti of Brahmā, Vishnu and Shiva; the name keeps clear of trimūrti and is built from tre, three, and angha, a body
 ---
 
-## Triyanga-sampradeya—The Tradition of the Three Forms
+## Triyanga-gorvasutka—The Tradition of the Three Forms
 
 Tradition
-: **Triyanga-sampradeya**—_Tradition of the Three Forms_
+: **Triyanga-gorvasutka**—_Tradition of the Three Forms_
 
 Deities Venerated
 : [[affiliation-vyalendra|Vyalendra]], [[affiliation-mahajaya|Mahajaya]], [[affiliation-rasikara|Rasikara]]—as three faces of a single cosmic truth; lesser gods observed as occasion requires
@@ -156,4 +156,4 @@ That single rule is why Vedyara looks, to an outsider, as though its priests hol
 
 ### Geographic Presence
 
-The Triyanga-sampradeya is the dominant school throughout Vedyara and along the major river-valleys. It is less influential in the uplands and in the more remote villages, where older folk traditions and minor sects persist. Its greatest temples stand at the capitals of its large kingdoms and cities, where the school is inseparable from civic authority.
+The Triyanga-gorvasutka is the dominant school throughout Vedyara and along the major river-valleys. It is less influential in the uplands and in the more remote villages, where older folk traditions and minor sects persist. Its greatest temples stand at the capitals of its large kingdoms and cities, where the school is inseparable from civic authority.

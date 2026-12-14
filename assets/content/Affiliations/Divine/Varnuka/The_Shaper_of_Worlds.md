@@ -13,12 +13,12 @@ data:
   governance:
     model: council
     summary: >-
-      This god has no priesthood of its own. Varnuka ordains into a sampradeya—a school—not to a god, so what structure exists here is the household observance and the ordeal: devotion to the shaping of the world, inspired by the Shilpra-Kalas, the crafting spirits who move mortals to art, architecture and innovation, and beyond that the Ordeals for Favor, which are undertaken by individuals and confer standing for life.
+      This god has no priesthood of its own. Varnuka ordains into a school, not to a god, so what structure exists here is the household observance and the ordeal: devotion to the shaping of the world, inspired by the Shilpra-Kalas, the crafting spirits who move mortals to art, architecture and innovation, and beyond that the Ordeals for Favor, which are undertaken by individuals and confer standing for life.
     ranks:
       - level: 0
         title: Patuta
         description: >-
-          "Fallen"—put out of Varnukan observance, and marked by a brand on the face that every house and sampradeya recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
+          "Fallen"—put out of Varnukan observance, and marked by a brand on the face that every house and gorvasutka recognizes. The sentence can be forgiven; the forgiven person carries proof of the forgiveness for life.
       - level: 1
         title: Upasoka
         description: >-
@@ -63,7 +63,7 @@ Pantheon
 
 In Varnukan theology, Vyalendra is the architect of existence. He gave shape to the earth, the skies and all living things, and he gives shape to every new work of human making. Varnukan theology holds that every founded city, every raised temple, every dedicated bridge and irrigation channel repeats the original act of cosmic shaping in miniature. To build well is to serve him, and to build poorly is to mar the pattern the world itself was made from.
 
-His worship is strongest in the cities of the [[place-vedyarargn|Vedyara Region]], where he is invoked at the founding of settlements, the laying of foundations and the consecration of public works. Master architects, temple-builders and the shrena of masons and engineers all maintain household shrines to him. At [[affiliation-rajeprjnpd|Rajepur]] the great Vyalendra temple is the heart of the janpoda, and its senior priest convenes the sabhra. [[affiliation-triyangasampradeya|Triyanga-sampradeya]] reads him as one form of three, and [[affiliation-vyalendravada|Vyalendravada]] holds him supreme.
+His worship is strongest in the cities of the [[place-vedyarargn|Vedyara Region]], where he is invoked at the founding of settlements, the laying of foundations and the consecration of public works. Master architects, temple-builders and the shrena of masons and engineers all maintain household shrines to him. At [[affiliation-rajeprjnpd|Rajepur]] the great Vyalendra temple is the heart of the janpoda, and its senior priest convenes the sabhra. [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]] reads him as one form of three, and [[affiliation-vyalendravada|Vyalendravada]] holds him supreme.
 
 ### What You See at His Temples
 
@@ -89,5 +89,5 @@ A small lotus-medallion hangs above the threshold of a Vyalendran household, and
 
 - [[affiliation-vrnkpnthn|Varnuka Pantheon]]
 - [[lore-vyalendradty|Vyalendra]]—the god, and where his source-temple stands
-- [[affiliation-triyangasampradeya|Triyanga-sampradeya]]—the orthodox tri-form tradition, which venerates Vyalendra as the shaper alongside Mahajaya and Rasikara
+- [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]]—the orthodox tri-form tradition, which venerates Vyalendra as the shaper alongside Mahajaya and Rasikara
 - [[affiliation-vyalendravada|Vyalendravada]]—the monistic sect that holds Vyalendra as the supreme deity from whom all others emanate

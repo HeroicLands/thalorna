@@ -453,7 +453,7 @@ The Sheikhs' Table
 : Parivel asks the party to ride with him to a meeting of the Dunhara sheikhs and to keep the Maharava's escort out of sight.
 
 The Renewal
-: The treaty with Amradad is due for renewal and the Montrin wants a clause amended. Parivel asks the party to carry the draft to the court of Amradad and bring back its reading.
+: The treaty with Amradad is due for renewal and the Tuldin wants a clause amended. Parivel asks the party to carry the draft to the court of Amradad and bring back its reading.
 
 The Arrears
 : One company has gone two seasons without its full pay, and a sheikh has offered it a place at his fire. Parivel asks a party to find out which captain has been approached.

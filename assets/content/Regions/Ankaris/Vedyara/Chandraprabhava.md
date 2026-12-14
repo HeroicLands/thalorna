@@ -11,7 +11,7 @@ data:
   parents: [graznmntns, sthrnwall]
   population: {actual: null}
   packFolder: vedyara
-  government: triyangasampradeya
+  government: triyangagorvasutka
 ---
 
 [Chandraprabhava]{.name ref=place-chandrprbh lang="vedy"} is where [[place-chandrmahi|the Chandramahi]] comes out of the ice under [[place-suryashkhr|Suryashikhar]]. The [[affiliation-vrnkpnthn|Varnuka tradition]] does not treat this as the place the river happens to begin; it treats it as the place the river began, once, at the beginning, and has been beginning ever since.
@@ -39,4 +39,4 @@ The spring runs through the winter while every other source on the wall shuts un
 ## See Also {#see-also}
 
 - [[place-chandrmahi|The Chandramahi]] · [[place-suryashkhr|Suryashikhar]] · [[place-himashila|Himashila]]
-- [[place-suryadvar|Suryadvar]] · [[affiliation-triyangasampradeya|Triyanga-sampradeya]]
+- [[place-suryadvar|Suryadvar]] · [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]]
