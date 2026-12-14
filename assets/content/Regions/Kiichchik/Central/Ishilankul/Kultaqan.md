@@ -50,7 +50,7 @@ Kul'taq'an has its own Ts'enmah, chosen from its royal line by the four P'eshalm
 
 ## The Coming Fire
 
-The present year is 4158 of the Fifth Age, Eleven Death, and the next [[lore-itsaniclndr#round|Living Flame]] falls at the winter solstice. When the fire has been drawn, the Presiding Ch'alish Tq'an of every city come to Kul'taq'an, each carrying a coal of his own city's new fire in a covered jar, and choose the Q'emul Tq'an for the next fifty-two years. The **Keeper of the Conclave** is already sending to every city the cords reach, to learn whose hierarch will come and in what order they will speak. The Steward is raising new hostels on the lower slopes, and the wards are called out by turns to carry stone for them. Envoys of a dozen cities have taken houses near the plaza for the two years ahead, and in the evenings they visit one another.
+The present year is 4158 of the Fifth Age, Eleven Death, and the next [[lore-itsaniclndr#round|Living Flame]] falls in the coming winters, at the turn of the round. When the fire has been drawn, the Presiding Ch'alish Tq'an of every city come to Kul'taq'an, each carrying a coal of his own city's new fire in a covered jar, and choose the Q'emul Tq'an for the next fifty-two years. The **Keeper of the Conclave** is already sending to every city the cords reach, to learn whose hierarch will come and in what order they will speak. The Steward is raising new hostels on the lower slopes, and the wards are called out by turns to carry stone for them. Envoys of a dozen cities have taken houses near the plaza for the two years ahead, and in the evenings they visit one another.
 
 ## History {#history}
 
