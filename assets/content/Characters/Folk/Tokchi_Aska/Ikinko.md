@@ -42,7 +42,7 @@ Ikinko is a 62-year-old man who stands 5'8" tall with a medium build. He has taw
 
 # Dossier {#dossier}
 
-Ikinko is the Mound Chief (_Poktimala_) of [[place-kiyopokta|Falcon Mound]], the double-walled town on the western bank where the [[affiliation-tokchiaska|One Fire]] musters against the plains bands and the falcon dancers train. Every autumn, under the red pipe, the bands bring robes, dried meat, fat and hides to a trading ground below the outer wall, and the town's women trade maize, beans, pots and tobacco for them. Every spring and summer, when the pipe kinship has lapsed, the young men of both sides go raiding. Captives cross the grass in both directions.
+Ikinko is the Mound Chief (_Poktimala_) of [[place-kiyopokta|Falcon Mound]], the double-walled town on the western bank where the [[affiliation-tokchiaska|One Fire]] musters against the plains bands and the falcon dancers train. Every autumn, under the red stone, the bands bring robes, dried meat, fat and hides to a trading ground below the outer wall, and the town's women trade maize, beans, pots and tobacco for them. Every spring and summer, when the stone kinship has lapsed, the young men of both sides go raiding. Captives cross the grass in both directions.
 
 Ikinko is an old warrior, sixty-two, with a limp from an arrow and a long memory. He knows the band leaders by name, and wants the autumn trade more than another war. He and the Falcon Chief, [[being-naksochi|Naksochi]], are civil to each other in the falcon house.
 
@@ -72,7 +72,7 @@ He wants the autumn trade with the plains bands kept, and no war west while he h
 
 ### Strengths
 
-He knows the band leaders by name, and the plains bands trust his word under the red pipe.
+He knows the band leaders by name, and the plains bands trust his word under the red stone.
 
 ### Weaknesses
 
@@ -99,7 +99,7 @@ The Great Sun, whose fire the mound serves.
 ## Plot Hooks
 
 1. **A band that will receive the party.** A party crossing between the One Fire and the grass passes Ikinko's walls, and he can find it a band that will receive it.
-2. **The autumn trade.** Ikinko asks the party to witness the autumn trading under the red pipe below the outer wall, and to tell him if anyone breaks the peace of the ground.
+2. **The autumn trade.** Ikinko asks the party to witness the autumn trading under the red stone below the outer wall, and to tell him if anyone breaks the peace of the ground.
 3. **Captives across the grass.** A captive of the plains bands held at Falcon Mound has kin who want to buy him back. Ikinko asks the party to carry the offer west.
 4. **The muster.** Naksochi's warriors muster at the mound Ikinko keeps, and Ikinko asks the party what it has heard of the war the Falcon Chief wants.
 

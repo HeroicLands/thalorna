@@ -42,7 +42,7 @@ This time Hammerstone's speaker, [[being-tsikenhakahtiron|Tsikenhakahtiron]], do
 
 **The copper.** Hammerstone hammers the Grove's copper and sells it every summer to the One Fire's traders, by way of the [[place-kahsiotargn|Falls Country]] and the rivers south. The One Fire makes the plates and headdresses of its Suns from it, and the heads of the war clubs it carries north. Tsikenhakahtiron says copper is the Copper People's maize, and a village does not stop planting because someone might steal its corn. The River People answer that it is their corn being stolen.
 
-**New Clearing.** Two autumns ago a One Fire war party burned [[place-tsiontaha|New Clearing]], the River People's southernmost village, after the summer's pipe kinship had lapsed. The clubs were headed with Hammerstone copper. The village's war leader, [[being-tiahwentahkon|Tiahwentahkon]], wants a mourning war raised from every River People village. Its Sturgeon clan mother, [[being-otsitsentiotenha|Otsitsentiotenha]], refuses her consent, and without it no war goes out. Tiahwentahkon means to tell the great council that the River People must have the copper stopped or go to war alone.
+**New Clearing.** Two autumns ago a One Fire war party burned [[place-tsiontaha|New Clearing]], the River People's southernmost village, after the summer's stone kinship had lapsed. The clubs were headed with Hammerstone copper. The village's war leader, [[being-tiahwentahkon|Tiahwentahkon]], wants a mourning war raised from every River People village. Its Sturgeon clan mother, [[being-otsitsentiotenha|Otsitsentiotenha]], refuses her consent, and without it no war goes out. Tiahwentahkon means to tell the great council that the River People must have the copper stopped or go to war alone.
 
 **The clan mother.** [[being-kenrisatsiotie|Kenrisatsiotie]] named Tsikenhakahtiron to his title and can take it back. She has grandchildren married into River People longhouses. A speaker who says in council what his clan has not agreed is warned twice in private, once before the clan, and then loses his title and his copper.
 
@@ -52,7 +52,7 @@ This time Hammerstone's speaker, [[being-tsikenhakahtiron|Tsikenhakahtiron]], do
 
 **The third captive.** The third captive taken from New Clearing, a girl of the Sturgeon clan, was not brought back because she would not come. She is Otsitsentiotenha's sister's daughter, and a household of traders on the copper landing at [[place-hokpahosa|Two Rivers]], the One Fire's northern landing, has taken her in as a daughter. She has sent word north that she is well and means to stay. Otsitsentiotenha has told no one, because a mourning war would be fought against the town where the girl lives.
 
-**Raiding under the pipe.** The One Fire's war parties from [[place-hokpahosa|Two Rivers]] go up the River People's valleys while their pipe kinship still runs, on the orders of the Falcon Chief, who wants a war before the Great Sun dies. Its Mound Chief, [[being-liyahi|Liyahi]], buys Hammerstone's copper at his landing and has worked out that a war would close it. He has not decided which of his masters to betray.
+**Raiding under the stone.** The One Fire's war parties from [[place-hokpahosa|Two Rivers]] go up the River People's valleys while their stone kinship still runs, on the orders of the Falcon Chief, who wants a war before the Great Sun dies. Its Mound Chief, [[being-liyahi|Liyahi]], buys Hammerstone's copper at his landing and has worked out that a war would close it. He has not decided which of his masters to betray.
 
 > [!IMPORTANT]
 > Neither nation is wrong about what it says. The copper is Hammerstone's to sell, and River People die under it. The scenario does not decide whether the trade stops: the council decides, and a council that cannot agree goes home and meets again.
@@ -141,7 +141,7 @@ The landing below the Great Falls, with the river loud and the canoes of eight n
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-The council ends without agreeing. Tiahwentahkon takes the young men of New Clearing south in the spring without the clan mothers' consent, and the One Fire answers at the next pipe kinship's end with another war party up the valleys. Hammerstone's copper still goes south, by the Falls Country, and the Kettle moves to wherever the Falls clan mothers allow.
+The council ends without agreeing. Tiahwentahkon takes the young men of New Clearing south in the spring without the clan mothers' consent, and the One Fire answers at the next stone kinship's end with another war party up the valleys. Hammerstone's copper still goes south, by the Falls Country, and the Kettle moves to wherever the Falls clan mothers allow.
 
 ## Aftermath {#aftermath}
 

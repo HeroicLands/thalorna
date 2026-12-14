@@ -186,7 +186,7 @@ In return a person is owed what the band and the village give. Anyone of the peo
 
 The open hand is the first resort, and the drive's share rule the second. A widow keeps her lodge and her children, and her lodge takes the first share of every drive; in a village she keeps her lodge and fields as well, because they were always hers. A widower goes back to his mother's or sister's lodge. An orphan is never without a mother, because the Grass People call a mother's sisters mothers and a father's brothers fathers, and one of them takes the child in as a matter of course. Feeding the poor is a duty, and it is also the road to a name: a man who wants to be followed feeds the people nobody else will.
 
-A stranger who walks into a camp is fed once, and then asked who he is. A stranger with no kin among the Grass People and no pipe of the [[affiliation-redstncmpct|Red Stone Compact]] is anyone's to kill or to take captive. A captive child is usually adopted, and grows up as one of the people.
+A stranger who walks into a camp is fed once, and then asked who he is. A stranger with no kin among the Grass People and no piece of the [[affiliation-redstncmpct|Red Stone Compact]]'s stone is anyone's to kill or to take captive. A captive child is usually adopted, and grows up as one of the people.
 
 ## Those Who Cannot Work
 

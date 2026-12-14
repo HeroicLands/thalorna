@@ -146,7 +146,7 @@ The Maple People value most the open word, the agreement everyone has reached, t
 
 [[being-skahniotiaro|Skahniotiaro]] of the Elk clan is a speaker of the Birch People at [[place-kaniestraten|Birches]] in the western forest, and the western villages name him when they say what a man should be. He was born among the Grass People and taken in a mourning war at nine. An Elk clan mother whose son had drowned that spring adopted him, raised her son's name onto him, and he became her son in full: he hunted for her longhouse, cleared her daughters' fields, and grew up speaking two tongues. Six years ago she named him her clan's speaker.
 
-The western villages admire three things in him, and all three are the open word in practice. He keeps nothing: every hide he brings home goes to the longhouse, and he is the poorest man in his village and the best fed. He carries the council's word without adding to it, and he has never been caught saying more than was agreed. And he has twice carried a compact pipe to his birth people, standing in their camp as a Maple speaker and talking in their own tongue, and twice brought back a truce. His cost is that no one, including Skahniotiaro, can say which people he would stand with if a truce failed. Some in his village still watch him, after nearly thirty years.
+The western villages admire three things in him, and all three are the open word in practice. He keeps nothing: every hide he brings home goes to the longhouse, and he is the poorest man in his village and the best fed. He carries the council's word without adding to it, and he has never been caught saying more than was agreed. And he has twice carried the compact's summons to his birth people, standing in their camp as a Maple speaker and talking in their own tongue, and twice crossed to the island with their men and brought back a truce. His cost is that no one, including Skahniotiaro, can say which people he would stand with if a truce failed. Some in his village still watch him, after nearly thirty years.
 
 ## The Woman Admired
 
@@ -219,7 +219,7 @@ In return a person is owed a place at a fire, a share of the pot, a name from th
 
 The longhouse is the first and nearly the last resort. A hungry person in a standing longhouse shames the whole house, so in practice there is no one destitute while a clan stands. A widow keeps her house, her fields and her children, because they were never her husband's. A widower goes back to his mother's or his sister's longhouse. An orphan belongs to its mother's clan, and the clan mother sets it at a sister's fire without being asked. These are duties, not kindnesses, and a clan mother who neglects one is talked about at every fire in the village.
 
-A stranger who walks into a longhouse is fed once, without question, and then asked what he wants. A stranger who carries a compact pipe is owed food, shelter and a guide to the next village. The duty stops at the edge of the clan. A captive the clan mothers have not yet adopted and a person whose name has been taken back are owed nothing, and in a bad winter they are the ones who go hungry.
+A stranger who walks into a longhouse is fed once, without question, and then asked what he wants. A stranger who carries a piece of the compact's stone is owed food, shelter and a guide to the next village. The duty stops at the edge of the clan. A captive the clan mothers have not yet adopted and a person whose name has been taken back are owed nothing, and in a bad winter they are the ones who go hungry.
 
 ## Those Who Cannot Work
 

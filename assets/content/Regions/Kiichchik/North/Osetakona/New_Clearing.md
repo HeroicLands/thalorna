@@ -38,7 +38,7 @@ The clan mother of the Sturgeon clan, [[being-otsitsentiotenha|Otsitsentiotenha]
 
 ## The Failing or the Quarrel {#present}
 
-The raiders came in autumn, after the pipe kinship of the summer had lapsed, and the One Fire calls the raid a fair act of war against a village built on its land. The River People call it a raid under cover of the pipe, because the war party's men had traded at New Clearing's landing that summer and seen its walls. Both accounts are told at every council of the [[affiliation-redstncmpct|Red Stone Compact]].
+The raiders came in autumn, after the stone kinship of the summer had lapsed, and the One Fire calls the raid a fair act of war against a village built on its land. The River People call it a raid under cover of the stone, because the war party's men had traded at New Clearing's landing that summer and seen its walls. Both accounts are told at every council of the [[affiliation-redstncmpct|Red Stone Compact]].
 
 Inside the Grove the village has a second grievance. The war clubs that burned New Clearing were headed with copper from [[place-kahnekwaroten|Hammerstone]], and the River People's speakers have asked the great council to stop the copper going south. The Copper People have refused.
 

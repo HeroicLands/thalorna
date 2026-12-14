@@ -43,7 +43,7 @@ Nothing comes from the sea. Twice in twenty-one summers a strange boat has come 
 
 ## Current Situation {#present}
 
-The Dawn People want the Grove to treat the sea as a border. They have asked the great council for warriors to hold the coves and for the next Kettle to stand nearer the shore, so that the council can see what it is deciding about. The western nations, a month's paddle away, answer that one boat in twenty-one years is not a war. The Dawn People answer that the boat came back, and that the council will hear about the third one from them too. The Grove has carried the same question to the [[affiliation-redstncmpct|Red Stone Compact]], and there it meets its own answer: three summers ago, when the [[affiliation-teyumi|Turquoise People]] sent the pipe against a southern war party, the Grove did not smoke.
+The Dawn People want the Grove to treat the sea as a border. They have asked the great council for warriors to hold the coves and for the next Kettle to stand nearer the shore, so that the council can see what it is deciding about. The western nations, a month's paddle away, answer that one boat in twenty-one years is not a war. The Dawn People answer that the boat came back, and that the council will hear about the third one from them too. The Grove has carried the same question to the [[affiliation-redstncmpct|Red Stone Compact]], and there it meets its own answer: three summers ago, when the [[affiliation-teyumi|Turquoise People]] sent its summons against a southern war party, the Grove did not cross.
 
 ## See Also {#see-also}
 

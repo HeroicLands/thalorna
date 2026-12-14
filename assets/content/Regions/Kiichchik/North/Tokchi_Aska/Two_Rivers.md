@@ -28,7 +28,7 @@ The town belongs to [[affiliation-tokchiaska|Tokchi Aska]], the One Fire, and it
 
 ## The Copper Landing
 
-Below the bluff a long beach serves as the landing, and in summer it is the busiest shore in the north. Canoes of the [[affiliation-osetakona|Maple People]] come down the eastern river under the red pipe with copper, furs, maple sugar and dried fish, and the town's traders meet them with shell, maize, pots and engraved gorgets. Copper is the reason for all of it. The heartland's smiths need it, the Maple People's lake country has it, and Hokpa Hosa takes a share of every sheet that passes. The Mound Chief's own factor weighs the copper on the beach against stones of known weight, and his count is the price.
+Below the bluff a long beach serves as the landing, and in summer it is the busiest shore in the north. Canoes of the [[affiliation-osetakona|Maple People]] come down the eastern river under the red stone with copper, furs, maple sugar and dried fish, and the town's traders meet them with shell, maize, pots and engraved gorgets. Copper is the reason for all of it. The heartland's smiths need it, the Maple People's lake country has it, and Hokpa Hosa takes a share of every sheet that passes. The Mound Chief's own factor weighs the copper on the beach against stones of known weight, and his count is the price.
 
 ## The Town
 
@@ -36,7 +36,7 @@ The town's mound stands at the bluff's edge, high enough to see both rivers for 
 
 ## The Mound Chief
 
-The Mound Chief, [[being-liyahi|Liyahi]], is a Noble of about forty who has smoked the red pipe with more Maple People than any man of the heartland. He collects the town's maize and earth, judges its clans, leads its warriors and keeps the peace of the landing. Every summer he sees off the One Fire's delegates to the [[affiliation-redstncmpct|Red Stone Compact]], who go up the great river from his landing toward the [Red Quarry]{.name data-type="place/site"}, and every autumn he sends war parties up the eastern valleys against the Maple People's new villages. He sees no contradiction in either.
+The Mound Chief, [[being-liyahi|Liyahi]], is a Noble of about forty who has spent the night on the island with more Maple People than any man of the heartland. He collects the town's maize and earth, judges its clans, leads its warriors and keeps the peace of the landing. Every summer he sees off the One Fire's delegates to the [[affiliation-redstncmpct|Red Stone Compact]], who go up the great river from his landing toward the [Red Quarry]{.name data-type="place/site"}, and every autumn he sends war parties up the eastern valleys against the Maple People's new villages. He sees no contradiction in either.
 
 ## The Present {#present}
 
@@ -46,9 +46,9 @@ Hokpa Hosa lives on trade with a people it is at war with, and its households ar
 The Keepers' house on the mound wants captives for the next Sun's funeral, and says so to nobody outside it.
 :::
 
-:::secret {title="Raiding under the pipe"}
+:::secret {title="Raiding under the stone"}
 
-The Maple People accuse the One Fire of raiding Ha'nal Shi'lan under cover of pipe kinship, and in Hokpa Hosa the charge is true. Liyahi's war parties go up the valleys while their pipe kinship still runs, on the orders of the Falcon Chief, [[being-naksochi|Naksochi]], who wants a war with the Maple People before the Great Sun dies. A war would bring captives for the funeral the Keepers want and a victory for the man who hopes the Sun Mother names him heir. Liyahi has worked out that a war would also close his landing, and he has not decided which of the two to betray.
+The Maple People accuse the One Fire of raiding Ha'nal Shi'lan under cover of stone kinship, and in Hokpa Hosa the charge is true. Liyahi's war parties go up the valleys while their stone kinship still runs, on the orders of the Falcon Chief, [[being-naksochi|Naksochi]], who wants a war with the Maple People before the Great Sun dies. A war would bring captives for the funeral the Keepers want and a victory for the man who hopes the Sun Mother names him heir. Liyahi has worked out that a war would also close his landing, and he has not decided which of the two to betray.
 
 :::
 

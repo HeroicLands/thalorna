@@ -46,7 +46,7 @@ The village speaker (_hoyanka_) of the Forks, [[being-hetanwinte|Hetanwinte]], S
 
 The thirty-one are in the One Fire's western towns, and some of them are probably alive. The One Fire takes captives to adopt, to work and sometimes to kill at the funeral of a great man, and nobody at the Forks knows which of these the thirty-one have met. The Coyote band's own captives, taken from the same towns, are being raised in its lodges as its own children, and Kanwewiwe has said that they are Grass People now and not his to give.
 
-A trade is possible. The One Fire's towns would ransom their own people for robes, and would sell back the captives from the Forks for more. Somebody would have to walk two weeks into the One Fire's country under a compact pipe to arrange it, and the Forks has nobody the One Fire would listen to.
+A trade is possible. The One Fire's towns would ransom their own people for robes, and would sell back the captives from the Forks for more. Somebody would have to walk two weeks into the One Fire's country under the compact's stone to arrange it, and the Forks has nobody the One Fire would listen to.
 
 ## See Also {#see-also}
 

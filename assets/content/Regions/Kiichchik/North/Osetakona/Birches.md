@@ -28,11 +28,11 @@ From the palisade of Birches a watcher can see the forest end. To the east and n
 
 Inside the double palisade stand twenty-eight longhouses and a council house, with the clan animals carved over the doors. Outside lie the fields, the sugar bush and a long beach on a lake where the village builds canoes: bark peeled in one sheet from a single birch in early summer, sewn over cedar frames with spruce root and sealed with spruce gum. A canoe from Birches is wanted from the Copper Lake to the sea.
 
-On the grass side of the palisade, a long bowshot out, stands a ring of posts with no roof. It is the trading ground. Every summer the Grass People's bands come in to it with robes, dried meat and red stone from the [Red Quarry]{.name data-type="place/site"}, and the village carries out maize, copper, canoes and sugar. Nobody from either side goes past the ring armed while the trading lasts.
+On the grass side of the palisade, a long bowshot out, stands a ring of posts with no roof. It is the trading ground. Every summer the Grass People's bands come in to it with robes and dried meat, and the village carries out maize, copper, canoes and sugar. Nobody from either side goes past the ring armed while the trading lasts.
 
 ## Skahniotiaro
 
-The village's speaker was born among the [[affiliation-tenlaya|Grass People]] and taken in a mourning war at nine. An Elk clan mother of Birches, [[being-kaniestrakerens|Kaniestrakerens]], Birch Hears, adopted him in place of a son who had drowned, and six years ago she named him her clan's speaker. He speaks both tongues, and he has twice carried a compact pipe out across the grass to his birth people and twice brought home a truce. Kaniestrakerens is old now and sits by the fire, and the village's clan mothers ask her first.
+The village's speaker was born among the [[affiliation-tenlaya|Grass People]] and taken in a mourning war at nine. An Elk clan mother of Birches, [[being-kaniestrakerens|Kaniestrakerens]], Birch Hears, adopted him in place of a son who had drowned, and six years ago she named him her clan's speaker. He speaks both tongues, and he has twice carried the compact's summons out across the grass to his birth people, twice crossed to the island with their men and twice brought home a truce. Kaniestrakerens is old now and sits by the fire, and the village's clan mothers ask her first.
 
 Skahniotiaro goes to the Red Quarry each summer as one of the Grove's delegates, because the Red Quarry is a few days' walk from Birches and no speaker of the Grove talks to the Grass People better. He is the poorest man in the village and the best fed.
 
@@ -42,7 +42,7 @@ The Grass People raid Birches in some springs, when a band's young men want war 
 
 ## The Present {#present}
 
-The village argues about Skahniotiaro, in the way the Grove argues about adopted men. The last raid, two springs ago, came from his birth band, and two of the village's young men died. He carried the pipe to the band that summer and brought home a truce and two of their sons as hostages, raised in the village as Elk kin. Half the village calls it the best answer anyone could have given. The other half asks why the raid came from his band, and why the truce was so easy to get. Kaniestrakerens has heard both, and has not taken his copper.
+The village argues about Skahniotiaro, in the way the Grove argues about adopted men. The last raid, two springs ago, came from his birth band, and two of the village's young men died. He took the band's men across to the island that summer, sat the night in the spring with them and brought home a truce and two of their sons as hostages, raised in the village as Elk kin. Half the village calls it the best answer anyone could have given. The other half asks why the raid came from his band, and why the truce was so easy to get. Kaniestrakerens has heard both, and has not taken his copper.
 
 ## See Also {#see-also}
 

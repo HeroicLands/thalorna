@@ -44,7 +44,7 @@ Tehonwatsa is a 43-year-old man who stands 5' 6" tall with a medium build. He ha
 
 **Age 43. Peace Warden. Wants the council ground kept bloodless without drawing blood himself.**
 
-Tehonwatsa is a Peace Warden of [[affiliation-redstncmpct|the Red Stone Compact]], sworn for one council to keep the peace of the ground. He may disarm and expel anyone who breaks it, and he may not draw blood himself. He stands at the edge with the other wardens and takes the weapons of everyone who enters.
+Tehonwatsa is a Peace Warden of [[affiliation-redstncmpct|the Red Stone Compact]], sworn for one council to keep the peace of the ground. He may disarm and expel anyone who breaks it, and he may not draw blood himself. He stands on the shore with the other wardens and takes the weapons of everyone who crosses.
 
 ## Background
 
@@ -58,7 +58,7 @@ He is calm, firm and slow to anger, and he never threatens.
 
 ### Motivation
 
-He wants the council ground kept bloodless without drawing blood himself, since a warden who spills it is a Pipe-Breaker.
+He wants the council ground kept bloodless without drawing blood himself, since a warden who spills it is Barred.
 
 ### Strengths
 

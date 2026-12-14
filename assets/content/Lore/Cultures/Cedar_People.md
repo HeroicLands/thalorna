@@ -173,7 +173,7 @@ In return a person is owed what the house gives. A member of a house is owed a p
 
 The house is the first and last resort. A widow keeps her own names and her own property, which never belonged to her husband, and stays in his house or goes back to her own with her children as she chooses. An orphan belongs to the house of either parent, and the house that takes the child in gives it a small name and raises it with the rest. A person who has lost everything at feasts goes back to their house's fire and is fed there.
 
-The chief's duty to feed his house in a bad winter is a duty, not a kindness, because the face of the name depends on it. A chief whose house goes hungry while he saves for a feast loses face, and his own people leave him for a kinsman's house. Nobody of a house is homeless. A stranger who reaches a village is fed, and then asked what house he belongs to. A stranger with no house on the coast and no pipe of the [[affiliation-redstncmpct|Red Stone Compact]] has no name and is anyone's to take.
+The chief's duty to feed his house in a bad winter is a duty, not a kindness, because the face of the name depends on it. A chief whose house goes hungry while he saves for a feast loses face, and his own people leave him for a kinsman's house. Nobody of a house is homeless. A stranger who reaches a village is fed, and then asked what house he belongs to. A stranger with no house on the coast and no piece of the [[affiliation-redstncmpct|Red Stone Compact]]'s stone has no name and is anyone's to take.
 
 ## Those Who Cannot Work
 

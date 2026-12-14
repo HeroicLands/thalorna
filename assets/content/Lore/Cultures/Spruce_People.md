@@ -96,7 +96,7 @@ The hard case is the old person who cannot keep up on the winter trail. Most ban
 
 The Spruce People trade with the compact nations at the edges of the forest and nowhere else. The northern bands of the [[affiliation-tenlaya|Grass People]] come to the Fish Lake each summer with bison fat, pounded meat and tobacco, and go home with furs and birch-bark canoes. The Pine People of the [[affiliation-osetakona|Maple People]] trade maple sugar, corn and flint for furs and the copper of the barren grounds at their northern villages. The forest bands like the goods and distrust the people. To a Spruce band a nation that lives in one place all year is a nation that must always want more ground, and every winter some of the Pine People's hunters are found on a Spruce band's ground without having asked.
 
-No Spruce band holds a red pipe of the [[affiliation-redstncmpct|Red Stone Compact]], and the compact nations count them as strangers. A Spruce trader who goes south past the Fish Lake does it with a band of the Grass People that he has married into or traded with for years, and he is that band's guest and no one else's.
+No Spruce band holds a piece of the red stone of the [[affiliation-redstncmpct|Red Stone Compact]], and the compact nations count them as strangers. A Spruce trader who goes south past the Fish Lake does it with a band of the Grass People that he has married into or traded with for years, and he is that band's guest and no one else's.
 
 ## The Killing at Loon Lake
 

@@ -133,7 +133,7 @@ No town commands another. The towns of different canyons are bound by their road
 
 In the [[affiliation-redstncmpct|Red Stone Compact]], the Turquoise People are represented by great-house kinsmen and a chamber elder. They are the compact's early warning, and they ask the other nations for warriors whenever the south comes. The other nations suspect them of being too close to the south, because they hold the desert trade and know the southern traders by name.
 
-The canyon feast chooses the delegates each year, a great-house kinsman of a canyon house and one of an outlying town, with a chamber elder to keep them honest, and they walk a month to the [Red Quarry]{.name data-type="place/site"}. They come with one demand, every summer: that a southern war party is everyone's danger. Three years ago, when a war party was sighted at the desert's edge, the Turquoise People sent Pipe Bearers to every nation. The Grass People smoked and sent warriors, who arrived after the war party had turned back into the desert. The Maple People did not smoke. The towns have not forgotten either answer.
+The canyon feast chooses the delegates each year, a great-house kinsman of a canyon house and one of an outlying town, with a chamber elder to keep them honest, and they walk a month to the [Red Quarry]{.name data-type="place/site"}. They come with one demand, every summer: that a southern war party is everyone's danger. Three years ago, when a war party was sighted at the desert's edge, the Turquoise People sent Stone Bearers to every nation. The Grass People crossed to the island, drank with the Turquoise People's bearers and sent warriors, who arrived after the war party had turned back into the desert. The Maple People did not cross. The towns have not forgotten either answer.
 
 ## The Northern Gate
 
@@ -153,7 +153,7 @@ The canyon feast this autumn decides whether the Grandmother House holds its Dry
 
 ## History {#history}
 
-The towns count themselves daughters of the Canyon of Houses, where Teyuwesa led the people north out of country that is desert now. Generations ago the Year of Shut Doors lasted nine years, until Hepuluma let down the ladders of the Door House, and the oath every house head swears comes from her; the last Dry Search at the canyon feast was held in those years. A generation ago the towns of the Cave Mesas lived on the mesa tops beside their fields, and now most of them live in the alcoves of the cliffs. Three years ago, when a war party was sighted at the desert's edge, the Turquoise People sent Pipe Bearers to every nation.
+The towns count themselves daughters of the Canyon of Houses, where Teyuwesa led the people north out of country that is desert now. Generations ago the Year of Shut Doors lasted nine years, until Hepuluma let down the ladders of the Door House, and the oath every house head swears comes from her; the last Dry Search at the canyon feast was held in those years. A generation ago the towns of the Cave Mesas lived on the mesa tops beside their fields, and now most of them live in the alcoves of the cliffs. Three years ago, when a war party was sighted at the desert's edge, the Turquoise People sent Stone Bearers to every nation.
 
 ## See Also {#see-also}
 

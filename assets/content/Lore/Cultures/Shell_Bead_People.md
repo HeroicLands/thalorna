@@ -186,7 +186,7 @@ In return a person is owed food from the chief's storehouse in a bad year, ranso
 
 The household is the first resort and the chief the second. A widow keeps her own beads, which a woman always holds apart from her husband's, and she keeps her house, which belongs to her family. A widower goes back to his mother's or his sister's house. An orphan goes to its mother's kin, and if the kin cannot feed it the chief takes it into his house, where it works and is fed until it is grown; the chief owes it that by right. A household that cannot pay its debts sends a member to work as a bond-worker, and this is the commonest way the poor are kept: fed, housed and working, in someone else's house, for years.
 
-A stranger who reaches a town is fed once at the chief's house and asked his business. A stranger with no kin on the coast and nothing to trade is fed and sent on, and the [[affiliation-redstncmpct|Red Stone Compact]]'s pipe gives him no standing here.
+A stranger who reaches a town is fed once at the chief's house and asked his business. A stranger with no kin on the coast and nothing to trade is fed and sent on, and the [[affiliation-redstncmpct|Red Stone Compact]]'s stone gives him no standing here.
 
 ## Those Who Cannot Work
 
@@ -212,7 +212,7 @@ The arrangement became the [Northern Strand]{.name data-type="lore/custom"}. Eve
 
 The blind spot is still there, and thoughtful Shuqash argue over it. The coast holds that anything can be settled with a count: a theft, a killing, a war between towns, a raid from the north. That belief keeps the peace between sixty towns that answer to no one, and the coast is proud of it. It also prices people. A debtor's child works off the debt in another's house, a valley village that cannot pay is the one the raiders find, and the Northern Strand buys the coast's safety with the valleys' risk every spring. Some chiefs hold that the Strand is the count working as it should, and that the valleys should pay their share and be covered. Others answer that the Pointing put a price on the valley people that no one ever agreed to, and that a count the counted never agreed to is a short strand.
 
-A second argument runs alongside it. The Turquoise People's traders say that the compact makes kin of everyone who smokes its pipe, and that pipe kin of the compact owe each other safe passage, the Cedar People included. If the Shell-Bead People joined, the raids would have to stop. The chiefs answer that the compact would ask for warriors against the south, a people they have never seen, and that the Strand costs less. The young men who paddle with Sitiqnush say that nobody has ever asked the valleys which costs less.
+A second argument runs alongside it. The Turquoise People's traders say that the compact makes kin of everyone who spends a night on its island, and that stone kin of the compact owe each other safe passage, the Cedar People included. If the Shell-Bead People joined, the raids would have to stop. The chiefs answer that the compact would ask for warriors against the south, a people they have never seen, and that the Strand costs less. The young men who paddle with Sitiqnush say that nobody has ever asked the valleys which costs less.
 
 ## See Also {#see-also}
 

@@ -114,7 +114,7 @@ The Ice-Edge People deal with outsiders as little as they can.
 - **The forest hunters.** Up the rivers of the Lake Tundra the land rises into spruce, and the hunters of the forest come down in spring with caribou hides and wolverine fur to trade for oil and dried fish at [[place-taqvamiq|Taqvamiq]] and the other river villages. The two sides do not marry and speak through signs.
 - **The East People.** The kin who have gone east from Whale Point along the frozen coast (_mapirit_) are Ice-Edge People still, and a crew of them that comes home is a guest in any men's house. They now hold the northern coast for a summer's travel east.
 - **Those Who Give Way.** The older people of the eastern tundra (_kipirit_), whom the East People are pushing south, are known on the home coast only from the East People's stories.
-- **The compact.** The coast has heard of the [[affiliation-redstncmpct|Red Stone Compact]] from the Cedar People, as a gathering of chiefs a summer's journey to the south and east. It has no dealings with it, and the compact's pipe gives no one any standing here.
+- **The compact.** The coast has heard of the [[affiliation-redstncmpct|Red Stone Compact]] from the Cedar People, as a gathering of chiefs a summer's journey to the south and east. It has no dealings with it, and the compact's stone gives no one any standing here.
 
 ## War
 

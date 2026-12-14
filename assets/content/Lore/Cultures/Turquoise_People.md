@@ -172,7 +172,7 @@ In return a person is owed what the great house gives. A townsperson is owed cor
 
 The household is the first resort and the storeroom the second. Because the house belongs to the women, a widow keeps her home, her fields and her children, and loses only a pair of hands. A widower goes back to his mother's or his sister's house, and is fed there. An orphan belongs to its mother's clan, and the clan's women take it in without being asked. A household that cannot feed itself goes to the great house, and the house head feeds it from the storerooms. That is a duty, sworn, and the town watches it kept.
 
-A stranger who reaches a great house is fed once, without question, and then asked what he wants. A stranger with no kin among the Turquoise People and no pipe of the [[affiliation-redstncmpct|Red Stone Compact]] is fed and sent on.
+A stranger who reaches a great house is fed once, without question, and then asked what he wants. A stranger with no kin among the Turquoise People and no piece of the [[affiliation-redstncmpct|Red Stone Compact]]'s stone is fed and sent on.
 
 ## Those Who Cannot Work
 

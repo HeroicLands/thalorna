@@ -3,7 +3,7 @@ shortcode: liyahi
 name: {full: Liyahi}
 type: being
 subType: npc
-description: The Mound Chief of Two Rivers, the One Fire's northern gate, who smokes the red pipe with the Maple People and sends war parties up their valleys.
+description: The Mound Chief of Two Rivers, the One Fire's northern gate, who shares the island's spring with the Maple People and sends war parties up their valleys.
 tags: [generated]
 data:
   icon: icon-person
@@ -42,13 +42,13 @@ Liyahi is a 40-year-old man who stands 5'8" tall with a medium build. He has bro
 
 # Dossier {#dossier}
 
-Liyahi is the Mound Chief (_Poktimala_) of [[place-hokpahosa|Two Rivers]], the northern gate of the [[affiliation-tokchiaska|One Fire]], where the river from the [[place-hanalxilanrgn|Ha'nal Shi'lan Region]] meets the great river and the copper of the north is bought. He is a Noble of about forty who has smoked the red pipe with more of the [[affiliation-osetakona|Maple People]] than any man of the heartland. He collects the town's maize and earth, judges its clans, leads its warriors and keeps the peace of the landing.
+Liyahi is the Mound Chief (_Poktimala_) of [[place-hokpahosa|Two Rivers]], the northern gate of the [[affiliation-tokchiaska|One Fire]], where the river from the [[place-hanalxilanrgn|Ha'nal Shi'lan Region]] meets the great river and the copper of the north is bought. He is a Noble of about forty who has spent the night on the island with more of the [[affiliation-osetakona|Maple People]] than any man of the heartland. He collects the town's maize and earth, judges its clans, leads its warriors and keeps the peace of the landing.
 
 Every summer he sees off the One Fire's delegates to the [[affiliation-redstncmpct|Red Stone Compact]], who go up the great river from his landing toward the Red Quarry, and every autumn he sends war parties up the eastern valleys against the Maple People's new villages. He sees no contradiction in either.
 
-:::secret {title="Raiding under the pipe"}
+:::secret {title="Raiding under the stone"}
 
-The Maple People accuse the One Fire of raiding Ha'nal Shi'lan under cover of pipe kinship, and in Hokpa Hosa the charge is true. Liyahi's war parties go up the valleys while their pipe kinship still runs, on the orders of the Falcon Chief, [[being-naksochi|Naksochi]], who wants a war with the Maple People before the Great Sun dies. A war would bring captives for the funeral the Keepers want and a victory for the man who hopes the Sun Mother names him heir. Liyahi has worked out that a war would also close his landing, and he has not decided which of the two to betray.
+The Maple People accuse the One Fire of raiding Ha'nal Shi'lan under cover of stone kinship, and in Hokpa Hosa the charge is true. Liyahi's war parties go up the valleys while their stone kinship still runs, on the orders of the Falcon Chief, [[being-naksochi|Naksochi]], who wants a war with the Maple People before the Great Sun dies. A war would bring captives for the funeral the Keepers want and a victory for the man who hopes the Sun Mother names him heir. Liyahi has worked out that a war would also close his landing, and he has not decided which of the two to betray.
 
 What he wants is his landing kept open, whichever of his masters he has to betray to keep it.
 
@@ -60,7 +60,7 @@ He is tall, cheerful and sharp, and he makes strangers welcome on his landing be
 
 ## Background
 
-He is a Noble of Two Rivers who spent his youth as a pipe-bearer and interpreter on the landing, where the Maple People's canoes put in. He learned their speech there, was made Mound Chief when the one before him died, and has kept the landing open since.
+He is a Noble of Two Rivers who spent his youth as a Stone Bearer and interpreter on the landing, where the Maple People's canoes put in. He learned their speech there, was made Mound Chief when the one before him died, and has kept the landing open since.
 
 ## Psyche
 
@@ -74,11 +74,11 @@ He wants his landing kept open.
 
 ### Strengths
 
-He has smoked the red pipe with more of the Maple People than any man of the heartland.
+He has spent the night on the island with more of the Maple People than any man of the heartland.
 
 ### Weaknesses
 
-He sees no contradiction in sending delegates to the Red Stone Compact and war parties against the Maple People, and the Maple People he smokes with know whose war parties come up their valleys.
+He sees no contradiction in sending delegates to the Red Stone Compact and war parties against the Maple People, and the Maple People he shares the spring with know whose war parties come up their valleys.
 
 ## Social
 
@@ -105,8 +105,8 @@ None is named.
 3. **The compact's delegates.** Liyahi sees off the One Fire's delegates to the Red Stone Compact each summer, and asks the party to travel with them and come back with what was said.
 4. **The copper buyer.** A party that brings Hammerstone's copper down to Two Rivers finds Liyahi the buyer, and learns that [[being-tsikenhakahtiron|Tsikenhakahtiron]] defends that market at his council.
 
-:::secret {title="Raiding under the pipe"}
+:::secret {title="Raiding under the stone"}
 
-Liyahi's war parties go up the Maple People's valleys while their pipe kinship still runs, on the Falcon Chief's orders. He has worked out that a war would close his landing. A party that can show him a way to keep both his landing and his master's favor is worth more to him than any trader.
+Liyahi's war parties go up the Maple People's valleys while their stone kinship still runs, on the Falcon Chief's orders. He has worked out that a war would close his landing. A party that can show him a way to keep both his landing and his master's favor is worth more to him than any trader.
 
 :::

@@ -54,9 +54,9 @@ What he wants is to be named the Great Sun's heir, with a victory to show for it
 
 :::
 
-:::secret {title="Raiding under the pipe"}
+:::secret {title="Raiding under the stone"}
 
-The war parties of Two Rivers go up the Maple People's valleys on Naksochi's orders while their pipe kinship with the Maple People still runs. Liyahi sends them.
+The war parties of Two Rivers go up the Maple People's valleys on Naksochi's orders while their stone kinship with the Maple People still runs. Liyahi sends them.
 
 :::
 
