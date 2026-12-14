@@ -138,7 +138,7 @@ The herd lineages are the kingdom's leverage and its risk. A Maharava who loses 
 
 Gomarga sells into the river valleys and the coast and buys grain, cloth and iron back. [[affiliation-mrchntclctvvdyr|The Merchant Collective]] has wanted a factor at the winter wells for a century and has not been given one: the crown's revenue is counted in stock and in watering dues, neither of which a letter of credit values well, and a Collective factor who could lend against a herd would be lending against the kingdom's only security. The Collective's houses buy plateau cattle at the edge of the plateau instead, from brokers who are usually the crown's own envoys.
 
-The [[affiliation-janpdsvdyr|Mahva-Sangra's roll]] carries the few plateau janpodas and not the kingdom, which is ordinary; a rajya is not a janpoda. What is not ordinary is that Gomarga sends nobody to the [Mahva-Melka]{.name data-type="lore/gathering"} at all in most cycles. The assembly meets on [[place-mahanodi|the Mahanodi]] in the season the herds move, and the crown is on its circuit.
+The [[affiliation-janpdsvdyr|Mahva-Sangra's roll]] carries the few plateau janpodas and not the kingdom, which is ordinary; a kingdom is not a janpoda. What is not ordinary is that Gomarga sends nobody to the [Mahva-Melka]{.name data-type="lore/gathering"} at all in most cycles. The assembly meets on [[place-mahanodi|the Mahanodi]] in the season the herds move, and the crown is on its circuit.
 
 ## Commerce and Currency {#commerce}
 

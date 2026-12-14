@@ -82,7 +82,7 @@ data:
   packFolder: vedyara
 sohl: {system: {commonSkills: [vedyarlng]}}
 
-# terran_analog: "Medieval South Indian temple-republic with a martial-caste specialty—Chola-era brahmadeya village federation centered on a fortified temple complex, distinguished by hereditary archery training traditions"
+# terran_analog: "Medieval South Indian temple-republic with a martial specialty—Chola-era village federation centered on a fortified temple complex, distinguished by hereditary archery training traditions"
 ---
 
 The [Danurkot Janpoda]{.name ref=affiliation-dnrktjnpd lang="vedy"} trains the archers of every kingdom in [[place-vedyarargn|Vedyara]], and it will train a student of any station, the lowest included. It is the federation of the villages of the upper [[place-sarvedarivr|Sarveda valley]], governed jointly through the great hall of **[[place-dnrktemple|The Mahajaya Temple at Danurkot]]** inside [[place-bowfort|the Bow-Fort]] at [[place-danurkot|Danurkot]], the "Bow-Fort" the janpoda takes its name from. The janpoda holds the land of [[place-danurkotjnpd|Danurkot Janpoda]].

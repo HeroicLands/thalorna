@@ -13,7 +13,7 @@ data:
   packFolder: vedyara
   government: dnrktjnpd
 
-# terran_analog: "Medieval South Indian temple-republic with a martial-caste specialty—Chola-era brahmadeya village federation centered on a fortified temple complex, distinguished by hereditary archery training traditions"
+# terran_analog: "Medieval South Indian temple-republic with a martial specialty—Chola-era village federation centered on a fortified temple complex, distinguished by hereditary archery training traditions"
 ---
 
 Danurkot Janpoda is the upper valley of [[place-sarvedarivr|the Sarveda]] in the [[place-vedyarargn|Vedyara Region]], thirty thousand people along a long defensible curve of the river where it comes out of the northern hill country into the inland plain. It is the land of the temple-republic of [[affiliation-dnrktjnpd|Danurkot Janpoda]], which a sabhra governs.

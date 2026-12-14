@@ -193,7 +193,7 @@ The manuscript trade is the town's steadiest income, and the sugar the janpoda i
 
 ## Defense
 
-Rajepur has had no army since the dissolution. Its villages can muster perhaps a thousand fighting men at need, cultivators and artisans. Its answer to a military threat is threefold: an appeal to its patron city-state, [[affiliation-chendrapur|Chendrapur]], under a formal protection arrangement nearly two centuries old; an appeal to the Mahva-Sangra for inter-janapada disapproval of the aggressor; and the Mahanodi floodplain itself, which is hard ground for a sustained campaign in the wet season. The arrangement dates from the season a kingdom up the river held the head-gate at Khandapur ([[lore-rjprprotct|Rajepur Under Protection]]).
+Rajepur has had no army since the dissolution. Its villages can muster perhaps a thousand fighting men at need, cultivators and artisans. Its answer to a military threat is threefold: an appeal to its patron city-state, [[affiliation-chendrapur|Chendrapur]], under a formal protection arrangement nearly two centuries old; an appeal to the Mahva-Sangra for the disapproval of the other janpodas against the aggressor; and the Mahanodi floodplain itself, which is hard ground for a sustained campaign in the wet season. The arrangement dates from the season a kingdom up the river held the head-gate at Khandapur ([[lore-rjprprotct|Rajepur Under Protection]]).
 
 The janpoda has not been seriously threatened in living memory. The last armed conflict on Rajapuri ground was a bandit-clearing carried out jointly with two neighboring janpodas eighty-three years ago.
 

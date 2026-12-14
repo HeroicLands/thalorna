@@ -16,7 +16,7 @@ data:
   governance:
     model: confederation
     summary: >-
-      The Mahva-Sangra convenes and does not govern. It has no legislature, no taxation and no standing institution between gatherings—only the offices the Melka itself needs, and consensus among senior priests, enforced by the withdrawal of inter-janapada goodwill.
+      The Mahva-Sangra convenes and does not govern. It has no legislature, no taxation and no standing institution between gatherings—only the offices the Melka itself needs, and consensus among senior priests, enforced by the withdrawal of goodwill between janpodas.
     ranks:
       - level: 0
         title: Bihra
@@ -113,7 +113,7 @@ Those ten days settle the next twelve years, in open consultation between delega
 - the public denunciation of a janpoda judged to have behaved shamefully;
 - the recognition of newly formed janpodas, and the formal mourning of those that have collapsed since the last Melka. The mourning remembered longest is [Tirnugram]{.name data-type="affiliation/polity"}'s, burned in its own hall by the conch-door adventurer ([[lore-silenthall|the Silenced Hall]]).
 
-The Melka keeps only the offices the gathering itself needs, and none of them holds anything between gatherings. The **Sabhapavi of the Melka**, the senior priest of [[place-sangema|Sangema]], the temple on the ground, convenes the assembly and puts its business. Decisions come from consensus among the senior priests, reached in the open. A janpoda that ignores the consensus meets its peers' disapproval and a slow withdrawal of cooperation, and the sanction has teeth: most janpodas live on inter-janapada trade and water-sharing arrangements that can be quietly degraded once the Sangra turns against them.
+The Melka keeps only the offices the gathering itself needs, and none of them holds anything between gatherings. The **Sabhapavi of the Melka**, the senior priest of [[place-sangema|Sangema]], the temple on the ground, convenes the assembly and puts its business. Decisions come from consensus among the senior priests, reached in the open. A janpoda that ignores the consensus meets its peers' disapproval and a slow withdrawal of cooperation, and the sanction has teeth: most janpodas live on trade and water-sharing arrangements that can be quietly degraded once the Sangra turns against them.
 
 The Dutsa's warning to a foreigner with business at a Melka is about the calendar. "Come for the last ten days and you have missed the thirty that decide who listens to you. The priests who settle the water at the end are the same priests who watched you at the bathing place at the beginning."
 
