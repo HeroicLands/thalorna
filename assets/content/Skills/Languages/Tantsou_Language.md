@@ -5954,7 +5954,7 @@ data:
     - {name: Chengsou, tongue: tanvuri, built: [cheng, sou], gloss: the rising serpent}
     - {name: Chengzho, tongue: tanvuri, kind: given, built: [cheng, zho]}
     - {name: Chwensen, tongue: tanvuri, built: [chwen, sen], gloss: frost gate}
-    - {name: Chwenwong, tongue: tanvuri, built: [chwen, wong], gloss: frost sea}
+    - {name: Chwenwong, tongue: tanvuri, kind: place, built: [chwen, wong], gloss: frost sea}
     - {name: Chwenzhai, tongue: tanvuri, kind: body, built: [chwen, zhai]}
     - {name: Chyau Chai Tui Sen, tongue: tanvuri, kind: given, built: [chyau, chai, tui, sen]}
     - {name: Champion, tongue: translation}
@@ -5982,7 +5982,7 @@ data:
     - {name: Dependent, tongue: translation}
     - {name: Disowned, tongue: translation}
     - {name: District Registrar, tongue: translation}
-    - {name: Dochai, tongue: tanvuri, built: [do, chai], gloss: pine peak}
+    - {name: Dochai, tongue: tanvuri, kind: place, built: [do, chai], gloss: pine peak}
     - {name: Dou Chou, tongue: tanvuri, built: [dou, chou]}
     - {name: Dou Sei, tongue: tanvuri, built: [dou, sei]}
     - {name: Doulwen, tongue: tanvuri, kind: place, built: [dou, lwen]}
@@ -6008,7 +6008,7 @@ data:
     - {name: Foreign Resident, tongue: translation}
     - {name: Gap-Maker, tongue: translation}
     - {name: Gauchai, tongue: tanvuri, built: [gau, chai], gloss: stone peak}
-    - {name: Gaushou, tongue: tanvuri, built: [gau, shou], gloss: stone river}
+    - {name: Gaushou, tongue: tanvuri, kind: place, built: [gau, shou], gloss: stone river}
     - {name: Genealogist, tongue: translation}
     - {name: Genhwen, tongue: tanvuri, built: [gen, hwen]}
     - {name: "Genhwen, The Minister of Entropy", tongue: translation}
@@ -6084,7 +6084,7 @@ data:
     - {name: Lwoshou, tongue: tanvuri, built: [lwo, shou], gloss: lotus river}
     - {name: Lwozhi, tongue: tanvuri, kind: body, built: [lwo, zhi]}
     - {name: Magistrate, tongue: translation}
-    - {name: Mainou, tongue: tanvuri, built: [mai, nou], gloss: horse field}
+    - {name: Mainou, tongue: tanvuri, kind: place, built: [mai, nou], gloss: horse field}
     - {name: Mandate of Heaven, tongue: translation}
     - {name: Marriage, tongue: translation}
     - {name: Marriage-Broker, tongue: translation}
@@ -6164,7 +6164,7 @@ data:
     - {name: "Ritual: Zhoushou Zho", tongue: translation}
     - {name: Road Assessor, tongue: translation}
     - {name: Rongnou, tongue: tanvuri, built: [rong, nou], gloss: myriad fields}
-    - {name: Rowou, tongue: tanvuri, built: [ro, wou], gloss: reed court}
+    - {name: Rowou, tongue: tanvuri, kind: place, built: [ro, wou], gloss: reed court}
     - {name: Sand Ship, tongue: translation}
     - {name: Seal-Forger, tongue: translation}
     - {name: Seal-Holder, tongue: translation}

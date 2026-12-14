@@ -6634,7 +6634,11 @@ data:
     - {name: The Crag-Roc, tongue: translation}
     - {name: revnarakhem, tongue: dunhari, built: [revnar, -akhem], gloss: the meeting camp}
     - {name: sevnemakhem, tongue: dunhari, built: [sevnem, -akhem], gloss: the waiting camp}
-    - {name: shamvarakhem, tongue: dunhari, built: [shamvar, -akhem], gloss: the wool camp}
+    - name: shamvarakhem
+      tongue: dunhari
+      kind: place
+      built: [shamvar, -akhem]
+      gloss: the wool camp
     - name: qazramavad
       tongue: dunhari
       kind: place

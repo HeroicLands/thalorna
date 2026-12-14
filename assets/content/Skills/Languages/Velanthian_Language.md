@@ -616,7 +616,7 @@ data:
     - {name: Ovrodar, tongue: velanthian}
     - {name: Krodogor, tongue: velanthian, kind: given}
     - {name: Krodash, tongue: velanthian}
-    - {name: Krodan, tongue: velanthian}
+    - {name: Krodan, tongue: velanthian, kind: given}
     - {name: Lervash, tongue: velanthian, kind: given}
     - {name: Lervogor, tongue: velanthian}
     - {name: Lervik, tongue: velanthian}
@@ -678,7 +678,7 @@ data:
     - {name: Yarvena, tongue: velanthian}
     - {name: Yarana, tongue: velanthian, kind: given}
     - {name: Teshena, tongue: velanthian, kind: given}
-    - {name: Teshora, tongue: velanthian}
+    - {name: Teshora, tongue: velanthian, kind: given}
     - {name: Teshana, tongue: velanthian}
     - {name: Brevena, tongue: velanthian}
     - {name: Brevana, tongue: velanthian, kind: given}
@@ -701,7 +701,7 @@ data:
     - {name: Sulvena, tongue: velanthian}
     - {name: Sedrana, tongue: velanthian}
     - {name: Sedrena, tongue: velanthian, kind: given}
-    - {name: Mevrena, tongue: velanthian}
+    - {name: Mevrena, tongue: velanthian, kind: given}
     - {name: Torvena, tongue: velanthian}
     - {name: Torvora, tongue: velanthian}
     - {name: Rezdena, tongue: velanthian}
@@ -711,7 +711,7 @@ data:
     - {name: Zvekena, tongue: velanthian}
     - {name: Zvekora, tongue: velanthian}
     - {name: Karvena, tongue: velanthian}
-    - {name: Sokena, tongue: velanthian}
+    - {name: Sokena, tongue: velanthian, kind: given}
     - {name: Sokora, tongue: velanthian}
     - {name: Kodena, tongue: velanthian, gloss: horse}
     - {name: Kodora, tongue: velanthian, gloss: horse}
@@ -773,7 +773,7 @@ data:
     - {name: Vlidashov, tongue: velanthian}
     - {name: Brevekov, tongue: velanthian, kind: byname}
     - {name: Lervikov, tongue: velanthian, kind: byname}
-    - {name: Sulvikov, tongue: velanthian}
+    - {name: Sulvikov, tongue: velanthian, kind: byname}
     - {name: Torvikov, tongue: velanthian}
     - {name: Mevrekov, tongue: velanthian, kind: byname}
     - {name: Duvashov, tongue: velanthian, kind: byname}

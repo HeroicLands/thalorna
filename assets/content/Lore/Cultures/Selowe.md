@@ -36,6 +36,8 @@ data:
       definition: "The number of sea-roads a navigator has sailed and keeps, which sets the navigator's seat in an island's council"
     - name: "last road"
       definition: "The road a dead person's line sails in the year after the death, which the Selowe believe the dead sail with the canoe"
+    - name: "nekisa"
+      definition: "The name of an Inamo canoe, built of the elements neki and -sa: the bird brings"
   appearanceProfile:
     frame: {light: 2, medium: 5, heavy: 3}
     eye_color: {dark_brown: 6, brown: 4}
