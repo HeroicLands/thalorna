@@ -46,3 +46,4 @@ Five shrines stand at the summits of the crossing roads, and none stands on [[pl
 
 - [[place-graznmntns|The Grazian Mountains]] · [[place-sthrnwall|the Southern Wall]] · [[place-gudesroad|the Guides' Road]]
 - [[affiliation-vrnkpnthn|Varnuka Pantheon]] · [[affiliation-osketguides|the Osket]] · [[affiliation-hvarnguides|the Hvarn]]
+- [[scenario-slpabvtrrc|The Slope Above the Terraces]]{.show}

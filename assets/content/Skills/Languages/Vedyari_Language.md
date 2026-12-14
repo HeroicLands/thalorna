@@ -8367,6 +8367,7 @@ data:
     - {name: Captain Nagarit, tongue: translation}
     - {name: tarvika tamraksha, tongue: vedyari}
     - {name: Overseer Tarvika, tongue: translation}
+    - {name: somabir jvalayana, tongue: vedyari}
     - {name: tanavarna shuravan, tongue: vedyari}
     - {name: Maharava Tanavarna Shuravan, tongue: translation}
     - {name: Maharava Tanavarna, tongue: translation}

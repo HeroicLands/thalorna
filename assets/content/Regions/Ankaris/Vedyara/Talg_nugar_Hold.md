@@ -145,3 +145,6 @@ The Hvarn of [[place-nurvhrn|Nurvharn]] know the Lunvharn as kin who keep anothe
 
 [[affiliation-vrgldhld|Vorgald Hold]]
 : another lived-in hold, fed by the Vardain
+
+[[scenario-slpabvtrrc|The Slope Above the Terraces]]{.show}
+: a scenario: a climb at the thaw
