@@ -74,7 +74,7 @@ The contain is filed with the domain that restrains the effect in nature: Water 
 
 An end that is only a fixed time is part of the petition's duration. An end on a condition ("until the bone stands whole") is a part of the work like any other, and is filed.
 
-**Materials.** A part of the work can be done by hand instead of being filed: a trench of charcoal feeds a fire, a splint holds a limb. Whatever is done by hand need not be asked for, and the petition is easier for it. A material may stand in for a sustain, a contain or an end, never for the source, and for no more than two parts of one petition.
+**Materials.** A part of the work can be done by hand instead of being filed: a trench of charcoal feeds a fire, a splint holds a limb. Whatever is done by hand need not be asked for, and the petition is easier for it. A material may stand in for a sustain, a contain or an end, never for the source, and for no more than two parts of one petition. A part done partly by a material and partly filed counts as one of those two.
 
 ### How the Elements Combine
 
@@ -139,7 +139,7 @@ The petition form does best at great shared workings, and several Wandwo may act
 
 **What a joint petition gains.** It reaches further and lasts longer than one petitioner could carry, and it can work several elements at once, each in the hands of a Wandwo who knows that administration.
 
-**What it costs.** The signers must coordinate before they file, which lengthens the drafting. Each of them is more wearied than by a petition of his own of the same part, because the parts must be kept in step. One signer's error spoils the whole petition. On a backlash every signer bears it.
+**What it costs.** The signers must coordinate before they file, which lengthens the drafting. One signer's error spoils the whole petition. On a backlash every signer bears it.
 
 **Who may act together.** In law every Wandwo belongs to the [[lore-zhazho|Zhazho]] house that owns him, and a Prince keeps his province's sorcerers as his own. A joint petition gathers the sorcerers of one house, or of several whose owners agree. Within the task he is set a Wandwo chooses his own methods, and his owner does not instruct him in his art. How houses lend sorcerers to one another and who commands a mixed company of them is the Game Master's to set.
 
@@ -161,7 +161,7 @@ Spoken
 
 **The materials of the writing** follow the request and its administrations: what the petition is written on, the ink and its substance, the hand it is written in and the seals pressed on it. The petitioner chooses among:
 
-- surfaces: spirit paper, parchment and vellum, a tablet of hardwood or wax, stone, and the ground itself;
+- surfaces: paper, spirit paper, parchment and vellum, a tablet of hardwood or wax, stone, and the ground itself;
 - inks and marks: black oak-gall ink, which does not fade, red vermilion, blue indigo, green verdigris, chalk, charcoal, and the line cut in wood or stone;
 - hands: the formal [[skill-tengchouscript|Teng Chou]], precise and angular with nothing elided, or the running hand, Dou Chou, quick and joined;
 - seals: the carved seal pressed in red clay or in sealing wax, which makes a Tantsou document real;
@@ -253,7 +253,7 @@ Ward
 
 ## Weariness
 
-Filing a bespoke petition is more wearying than filing a standard one, and the larger the petition, the more it takes from the petitioner. The signers share the weariness among them. The rules set the amount.
+Filing a bespoke petition wearies the petitioner. The rules set the amount.
 
 ## Results
 
@@ -269,7 +269,7 @@ Marginal failure
 : the petition is returned with errors and has no effect. The filing time and the weariness are spent; the materials are not. The Game Master names the gravest missed factor, or an error in the wording if none was missed, and the petition can be refiled once it is corrected.
 
 Critical failure
-: backlash. The Lei filed comes back through the petitioner and harms him, and the subject too if the petition touched one, in proportion to the petition's size, and the weariness is far greater than drafted. A missed factor shapes the backlash: the building falls along the error in the plans.
+: backlash. The Lei filed comes back through the petitioner and harms him, and the subject too if the petition touched one, in proportion to the petition's size. A missed factor shapes the backlash: the building falls along the error in the plans.
 
 ## Example: Mending a Broken Shin
 
@@ -284,7 +284,7 @@ The physician reads the depths of the pulse, the heat and moisture of the limb, 
 
 The petition names one administration and two parts of the work, reaches one person and asks the administration for no lasting labor: about as small as a bespoke petition comes, an hour or so of filing. The Wandwo writes in the splinter and the swelling. The patient is afraid, and nobody has asked whether he consents; that factor is missed. Nobody consulted a Tanchei, and the heavens happen not to bear on this case. The Wandwo is in good standing with Earth, which eases the filing.
 
-A Wandwo working alone, with no physician, files the contain with Water as well, to keep the knitting in line and the fluids in their place: a second administration and a third part of the work, a harder petition and most of a watch of filing, and he knows only what his own eyes have found.
+A Wandwo working alone, with no physician, files the contain with Metal as well, the domain of the body's boundaries, to keep the knitting within the break: a second administration and a third part of the work, a harder petition and most of a watch of filing, and he knows only what his own eyes have found.
 
 Critical success
 : the bone knits whole and straight, quicker than drafted or without stiffness. The extra detail covers the patient's fear. Earth's record of the Wandwo rises.
@@ -296,7 +296,7 @@ Marginal failure
 : the petition is returned with errors. The bone is as the physician left it; the hour and the weariness are spent and the materials kept. The Game Master names the patient's fear, and the petition is refiled once he has been calmed and has consented. Earth's record falls a little.
 
 Critical failure
-: backlash. The knitting runs past the break into the knee and locks it, the Wandwo suffers in proportion to the petition and is left far more wearied than drafted, and Earth's record falls a great deal.
+: backlash. The knitting runs past the break into the knee and locks it, the Wandwo suffers in proportion to the petition, and Earth's record falls a great deal.
 
 ## Example: Reinforcing a Wall
 
@@ -323,7 +323,7 @@ A besieging Prince's Wandwo petition to open a gallery under an enemy wall.
 - **Source**: Earth, moving soil and stone toward the wall's foundation.
 - **Contain**: Earth again, holding the gallery's roof and sides in place, filed by a second signer.
 - **End**: a condition, when the gallery reaches the foundation, filed by the carrier.
-- **Materials**: the army's timbers prop the gallery, standing in for part of the contain.
+- **Materials**: the army's timbers prop the gallery, standing in for part of the contain. That shared part counts as one of the two parts materials may take.
 - **The ledger**: a miner and a builder read the ground. The factors are the soil and stone and how they lie, water below, the old workings and hollows, the weight of the wall above, and the defenders' own countermines, which the Game Master keeps. The petition is filed in the field, chalked on the ground at the gallery's mouth, with apprentices holding the lamps.
 
 ## Example: A Festival's Auspicious Circumstances
@@ -332,6 +332,6 @@ A festival planner engages Wandwo to secure the day: fair weather and good omens
 
 - **The carrier**: the senior Wandwo, who drafts with a Tanchei's reading of the heavens beside him.
 - **Source**: Air, a clear sky and a gentle wind over the festival ground.
-- **Spirit's part**: a signer files with Spirit, through which petitions go up to the celestial bureaus, asking for circumstances in keeping with the Tanchei's reading.
+- **Sustain**: Spirit, through which directives come down from the celestial bureaus, holding the circumstances to the Tanchei's reading for as long as the festival lasts, filed by a second signer.
 - **End**: the festival's close, a fixed time.
 - **The ledger**: the season and the prevailing wind, the water in the sky, the heavens, which only the Tanchei reads, and the rites and petitions already filed for the district. A good omen is read by a Tanchei and nobody else; the Wandwo secures the circumstances and the Tanchei says what the signs mean. What further parts such a petition needs is the Game Master's to set.
