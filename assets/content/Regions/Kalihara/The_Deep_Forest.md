@@ -26,9 +26,13 @@ The forest is held in reaches, each by its own lineage, and the Kuathivil hold t
 
 Inside the forest nothing is seen beyond the next trunks, and the light on the floor is green at noon. From the shore where the forest comes down to the water, [[place-klhrmassif|the Massif]] stands across the lake and the cleared land of [[place-klhrestrrc|the Eastern Terraces]] shows on the far side. From the inner face of the Ring the forest is a single green floor reaching to the lake.
 
-## The Cost of Crossing
+## Dangers {#dangers}
 
-No road crosses the Deep Forest. The forest lineages keep paths through their own reaches and lead a traveler from one reach to the next, and a stranger off those paths is lost within a day. The crossing from [[place-klhrwstsddl|the Western Saddle]] to the lakeshore takes three or four days on foot. In [[lore-walksreckon|Deepwater]] the streams flood the lower forest and the paths along them go under water.
+No road crosses the Deep Forest, and losing the way is its first danger. The forest lineages keep paths through their own reaches and lead a traveler from one reach to the next, and a stranger off those paths is lost within a day. The crossing from [[place-klhrwstsddl|the Western Saddle]] to the lakeshore takes three or four days on foot. In [[lore-walksreckon|Deepwater]] the streams flood the lower forest and the paths along them go under water.
+
+On the lower slopes of [[place-klhrring|the Ring]] lies the range of [[being-mbrydct|the Ember-eyed Cat]]. It is the one beast of the forest that takes grown people, and it hunts from the low branches over a path. A traveler who goes under a bough without looking up gives it the first strike. Its eyes return lamp-light as two steady green points, and the people who walk the ridge tracks at dusk carry a lit lamp so that the points are seen before the cat drops. Forest birds going silent along a ridge at dusk is one of its signs.
+
+The forest's other beasts are a danger of another kind, because nobody outside the forest lineages has an account of them, and a stranger who goes in without a guide has nothing to go by.
 
 ## Converging Interests {#present}
 

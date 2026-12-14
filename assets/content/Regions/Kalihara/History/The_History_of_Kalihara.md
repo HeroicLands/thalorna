@@ -24,7 +24,19 @@ The custodians' tradition places the teachers on the island more than a hundred 
 
 The island counts its years from the year its tradition gives for the morning it woke to find its teachers gone. The count is kept in Walks, the ten years between one [Tenth-Year Walk]{.name data-type="lore/custom"} and the next, and Visvaan's archive puts them at some eight hundred by its own count ([[lore-walksreckon|The Reckoning by Walks]]). Everything after the departure is the keeping: the custodians tending the works by procedure, exactly, every morning, and the lineages holding the land, each named for the feature it tends.
 
-In the first generations after the departure the offices went to the people the works answered. The offices passed into the lineages and became hereditary, and the answering did not follow the blood. The order of standing and the map of who is answered have disagreed ever since, and the island has lived with the disagreement for the eighty centuries it counts without a quarrel it could not settle by agreement.
+In the first generations after the departure the offices went to the people the works answered. The offices passed into the lineages and became hereditary, and the answering did not follow the blood. The order of standing and the map of who is answered have disagreed ever since, and by the island's own account it has lived with the disagreement for the eighty centuries it counts without a quarrel it could not settle by agreement.
+
+## How the Record Is Kept
+
+The record is recited and tended like anything else on the island, as the [[lore-kaliharanclt|Kaliharan]] culture note sets out. The one quarrel the lineages recite is the one they settled by agreement when the offices passed into the blood, and the archive keeps it as the passing of the offices and nothing more ([[lore-klhroffices|The Passing of the Offices]]).
+
+A Kaliharan taken by anger is sick, and the island helps him with quiet, company and rest until he is well, and says nothing of it after ([[lore-kaliharanclt|Kaliharan]]).
+
+:::secret
+
+The record has been kept by letting go. There has been violence and war on the island, and the accounts were changed so that none of it is recited. The traces lie outside the record: a reef spear on nearly every household wall, lineages that recite a shared boundary differently, generations shorter in one account than in its neighbors', agreements held by the Vaarnei that end quarrels no account holds, and contracts in the High Registry that do not match what the port households recite. The helping is restraint: Harbor-Wardens and the Kin of a lineage take the angry and the unreconciled from their houses and bind them until they are brought back into accord, and the restrained are not in the record. The island calls it help and sees no force in it; only an outsider sees the paradox. The Kaliharan culture note sets out what is done.
+
+:::
 
 ## The Elder Peoples
 
@@ -52,7 +64,7 @@ The silkan carry the count of failures and keep it within their rank. The Bearer
 
 ## What It Leaves Today {#what-it-left}
 
-- **One civilization on one island.** No war, no conquest and no change of dynasty in the eighty centuries the island counts, and a people who say their civilization was given to them.
+- **One civilization on one island.** A record that holds no war, no conquest and no change of dynasty in the eighty centuries the island counts, and a people who say their civilization was given to them.
 - **The door at the ports.** Four eastern ports open to the world, an interior almost never opened to anyone, and an outsider who is admitted walked through the Cloud Pass blindfolded.
 - **A failing nobody can mend.** White works on the crest, in the villages and on the reef, a lake over its marks, and a council of custodians asked, more often each Walk, whether a procedure kept exactly for eighty centuries may be changed.
 
@@ -66,6 +78,9 @@ The silkan carry the count of failures and keep it within their rank. The Bearer
 
 [[lore-walksreckon|The Reckoning by Walks]]
 : how the island counts its years
+
+[[lore-klhroffices|The Passing of the Offices]]
+: the quarrel the lineages recite and the archive does not
 
 [[lore-elderrefusd|The Elder Peoples Refused]] and [[lore-klhrprttrd|The Ankarian Trade at the Ports]]
 : the elder peoples and the merchants of the continent

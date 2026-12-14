@@ -10,6 +10,7 @@ data:
   lore:
     - humanflk
     - hstrykalihara
+    - klhroffices
     - elderrefusd
     - klhrprttrd
     - lasttendings
@@ -53,7 +54,7 @@ The Kaliharans are one people and two kinds. The Kaliharan of the interior keeps
 
 ## Politics and Power
 
-The region is held by Kalihara, one polity of lineages and ports under [[affiliation-councilisland|the Council of the Island]], a single Council seated at Ilovanu and governed by layered councils whose composition no foreigner has been told. The custodians of Thari-vaan carry great influence and do not rule. Below the Council the interior is organized around its villages, in six districts governed by assemblies of delegates, each with six market towns where its lineages trade and meet: among them [[place-manoroa|Manoroa]] and [[place-sorinei|Sorinei]] in the valleys behind the eastern ports, [[place-siravao|Siravao]] at the foot of the Southern Stair, [[place-kalorakaan|Kalorakaan]] on the west coast, [[place-ithorianu|Ithorinu]], [[place-koathevoi|Koathivai]] and [[place-vaanari|Vaanari]] on the terraces, and [[place-narukaan|Narukaan]] on the northern lake shore. There is no rival power on the island and never has been: Kalihara has never had an empire, never fought a war of conquest, and never admitted a settler it did not choose.
+The region is held by Kalihara, one polity of lineages and ports under [[affiliation-councilisland|the Council of the Island]], a single Council seated at Ilovanu and governed by layered councils whose composition no foreigner has been told. The custodians of Thari-vaan carry great influence and do not rule. Below the Council the interior is organized around its villages, in six districts governed by assemblies of delegates, each with six market towns where its lineages trade and meet: among them [[place-manoroa|Manoroa]] and [[place-sorinei|Sorinei]] in the valleys behind the eastern ports, [[place-siravao|Siravao]] at the foot of the Southern Stair, [[place-kalorakaan|Kalorakaan]] on the west coast, [[place-ithorianu|Ithorinu]], [[place-koathevoi|Koathivai]] and [[place-vaanari|Vaanari]] on the terraces, and [[place-narukaan|Narukaan]] on the northern lake shore. There is no rival power on the island and, by the island's own account, never has been: Kalihara has never had an empire, never fought a war of conquest, and never admitted a settler it did not choose.
 
 ## Current Situation {#present}
 
@@ -67,7 +68,7 @@ The region is quiet on its face, and the quarrels in it are all about the works.
 
 ## History {#history}
 
-The region's people have lived on the island for as long as their record runs, and the record is recited, not written. In their own account they were given their civilization by teachers who left them the works. They received the [[lore-flksenali|Senali]] and the [[lore-flkkhazar|Khazari]] with courtesy and refused both settlement ([[lore-elderrefusd|The Elder Peoples Refused]]), and they let the merchants of the continent trade at four eastern ports and no farther ([[lore-klhrprttrd|The Ankarian Trade at the Ports]]). The failing of the works is the region's recent history: the Rites of Last Tending quicken from about 565 AF and three wind-stones go white ([[lore-lasttendings|The Quickening of the Last Tendings]]), the current-stones falter from about 615 ([[lore-klhrcurfalt|The Faltering of the Current-Stones]]), the lake rises from about 590, and the Ring trembles from about 630 ([[lore-klhrlakerise|The Rising of the Lake]]). [[lore-hstrykalihara|The History of Kalihara]] tells it as one account.
+The region's people have lived on the island for as long as their record runs, and the record is recited, not written. In their own account they were given their civilization by teachers who left them the works. Their lineages recite one quarrel over the offices that came to the edge of fighting and was settled by agreement, which the custodians' record keeps only as the offices passing into the blood ([[lore-klhroffices|The Passing of the Offices]]). They received the [[lore-flksenali|Senali]] and the [[lore-flkkhazar|Khazari]] with courtesy and refused both settlement ([[lore-elderrefusd|The Elder Peoples Refused]]), and they let the merchants of the continent trade at four eastern ports and no farther ([[lore-klhrprttrd|The Ankarian Trade at the Ports]]). The failing of the works is the region's recent history: the Rites of Last Tending quicken from about 565 AF and three wind-stones go white ([[lore-lasttendings|The Quickening of the Last Tendings]]), the current-stones falter from about 615 ([[lore-klhrcurfalt|The Faltering of the Current-Stones]]), the lake rises from about 590, and the Ring trembles from about 630 ([[lore-klhrlakerise|The Rising of the Lake]]). [[lore-hstrykalihara|The History of Kalihara]] tells it as one account.
 
 ## See Also {#see-also}
 

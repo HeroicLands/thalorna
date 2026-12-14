@@ -217,7 +217,57 @@ A custodian's duties are reduced as strength fails, and retirement is not recogn
 
 ## Shelter, Teaching and Defense
 
-Shelter is the household's, and in the interior the line's. Teaching begins with the first account at six or seven and is carried by the household and, in the week after the first rain, by the Ithakan who visit in rotation. A child chosen at eight to twelve goes to an interior sanctuary for fifteen to twenty years of formation, living among the archives and the works. Defense is the island's approaches: the pilots, [[affiliation-wardensapproaches|the Wardens of the Approaches]], the currents the works are held to shape, and the ridgelines. [[affiliation-kalihara|Kalihara]] has never had an empire and never fought a war of conquest.
+Shelter is the household's, and in the interior the line's. Teaching begins with the first account at six or seven and is carried by the household and, in the week after the first rain, by the Ithakan who visit in rotation. A child chosen at eight to twelve goes to an interior sanctuary for fifteen to twenty years of formation, living among the archives and the works. Defense is the island's approaches: the pilots, [[affiliation-wardensapproaches|the Wardens of the Approaches]], the currents the works are held to shape, and the ridgelines. By its own account [[affiliation-kalihara|Kalihara]] has never had an empire and never fought a war of conquest.
+
+## What the Island Does Not Call War
+
+Force on Kalihara is quiet, it is done by procedure, and none of it is called war.
+
+The penalties, from the first concern to the Severed, are the plainest case, and one more falls on the custodians alone. A custodian who is Turned Out of [[affiliation-keepershouse|the Keepers' House]] keeps rank among the Ithakan and loses the House's winter shelter at [[place-kuomethei|Kuomithei]], high on the southern crest, where the custodians winter because [Deepwater]{.name data-type="lore/calendar"} closes the high paths.
+
+The island's way is to carry a quarrel between lineages, not to fight it out. An assembly settles a matter by agreement, and a matter with a standing objection goes back to the villages and returns at the next turning. The drowned households of [[place-koathevoi|Koathivai]] have asked for ground that the households above them hold, and the households above speak against it. The assembly cannot agree, and the matter waits.
+
+At the island's edge, force belongs to the defense of the approaches and to [[affiliation-wardensapproaches|the Wardens of the Approaches]].
+
+Where the island does kill, a council decides it first. A village that loses a person to a [[being-mngbhmth|Mangrove Behemoth]] puts the matter to its council, and only if the council holds that this animal has learned to take people do the men kill it, with long spears from behind a stake fence. The [[being-mbrydct|Ember-eyed Cat]] is treated the same way, and an animal that has not learned to take people is left alone.
+
+### The Accounts
+
+The island says it has no quarrel, and its accounts agree. Every household says its accounts over at Deepwater so that none drifts, the eldest corrects the reciter, and a line the household has agreed to let go is not said again. The Kaliharans hold that a quarrel recited is a quarrel kept, and that an account is a part of the whole like any other, to be handed on no worse than it was received. The lineages tend their recitations that way, and so does the archive at [[place-veshvaan|Visvaan]]. The one quarrel the lineages recite is the one they settled by agreement, over the offices in the first generations after the teachers left ([[lore-klhroffices|The Passing of the Offices]]).
+
+### Helping
+
+A Kaliharan taken by anger is sick, and the island helps him. Anger is the balance broken inside a person, as neglect is the balance broken in a garden, and the answer is the one the island gives to any part let go: tending. Someone of the household sits with him so that he is never alone, he is given quiet, dark and cool water, and a physician may give him [[concoctiongear-stillwater|still-water]], the sleeping draught of [[place-ithorianu|Ithorinu]], so that he rests. A household that needs more help sends him to a house of healers, such as the south's house at [Ovanari]{.name data-type="place/settlement"}. He is told that he is sick, that nobody blames him and that he will come home when he is well, and when he comes home nothing is said of it.
+
+:::secret
+
+**What helping is.** The island restrains people, and the restraint is force by any measure a foreigner brings. The islanders do not see it that way, the restrainers included: everything below is, in their own words, help, tending and bringing back into accord, done for the person's good and the island's, whether or not the person understands it. Nobody on the island speaks of it otherwise, and nobody speaks of it much at all. The restrained are not in the accounts, and when they come home the lines that held them are let go at the next Deepwater. The paradox, that a people who say they have no quarrel hold people down, is visible only from outside.
+
+**Whom it reaches.** Anger is the plainest case, and the same sickness is found in anyone out of accord: a person who will not be reconciled to what the household or lineage has agreed, a lineage that holds out against the other lineages of its district, a stranger who stays past the welcome of the ports, and a person who keeps asking about the lines the accounts have let go.
+
+**What is done.** The help is graded, and it goes as far as the island judges the sickness asks. A sitting-companion of the household comes first, day and night, in turns. Then a quiet room, dark with a band over the window or over the eyes, woven as the bands for the Cloud Pass are woven, and cold water from the household's spring when the anger rises. Then holding: a soft net knotted by the reef villages' net-makers for the willing, wide padded bands of beaten bark cloth from [Malokaan]{.name data-type="place/settlement"}, and hard binding with plaited cord for the rest, with still-water to make the person sleep. Ovanari's house of healers keeps a quiet house for those a household cannot hold.
+
+**Who does it.** At the ports the Harbor-Wardens and the watchers of [[affiliation-wardensapproaches|the Wardens of the Approaches]] do it, to Kaliharans and foreigners alike. Inland, Kin of a lineage do it at their Elder's word, and a household whose own kin will not do it sends for the Wardens. They come several together, take the person to the ground, hold and bind him, and carry or drag him from his house. A child of an unreconciled household may be taken aside to another household of the lineage to be raised in accord, and an adult who will not be reconciled is kept apart until he is. The restrainers count the struggle as part of the sickness and the work as help, and the island agrees with them.
+
+**How they learn it.** A restrainer learns the work by [silkari]{.name data-type="lore/custom"}, watching until anger or holding-out can be seen before it shows, and by kaan-vaar, holding the grips and the knots by exact repetition so that the procedure is the same in every hand.
+
+**How the restrained are kept.** The household feeds its own at its hearth's hours, and the companion eats with them; the neighbors who visit in the week after the first rain visit them too. A person is judged well the way the island judges anything: given a small part to tend, a corner of a garden or the household's count of birds, and let go when the part is in good order through a full turning. The household judges the tending, so a restrained person has no say in when he is well, and saying he is not sick is what the sick are held to say.
+
+**What an outsider sees.** A person taken from his house by several pairs of hands, bound, held in the dark under a sleeping draught until those holding him are satisfied, is a prisoner in any tongue of the continent, and a child raised elsewhere for her household's dissent has been taken. The foreign quarters of [[place-ilovanu|Ilovanu]] have both words, and they tell stories of nets and of quiet houses, and of a neighbor who was there one season and not the next. The port households do not answer them, and the island's account is that it has never imprisoned anyone.
+
+**The traces.** There has been violence on the island, and there has been war. The accounts were changed: the lines that held the fighting were agreed away at Deepwater until no household recites them, and the island's saying that it has no quarrel is the result. What a looker can find are the traces the recitation does not reach. A [[weapongear-reefspear|reef spear]] hangs on the wall of nearly every household. Two lineages that share a boundary recite its history differently, and one lineage's account of a generation is sometimes shorter than its neighbors' accounts of the same years. The Vaarnei hold agreements whose terms read as the end of a quarrel no recitation holds. The contracts in the High Registry do not always agree with what the port households recite of the same years.
+
+:::
+
+:::secret {title="Hooks"}
+
+- **The net-house.** A foreign factor carried by boat along the coast south of Ilovanu sees nets drying on a frame behind a closed house, too soft and too fine for fish, and hears someone inside.
+- **The sailor kept for accord.** A foreign sailor who stayed ashore past his ship's sailing has been taken by the Harbor-Wardens to be helped. His shipmates want him back, and [[being-ithovalimarth|Ithovali Marithoa]], Harbor-Warden of Ilovanu, says he is being tended and will come home when he is well, and anyone who takes him out answers to [[affiliation-councilisland|the Council of the Island]].
+- **The family from abroad.** A Vedyaran family of Ilovanu's foreign quarter married a son into a port household, and the household has had him helped; they want to know where he is, and the household answers that he is resting.
+- **Help for a guest.** A member of the party admitted inland loses his temper at the gate of [[affiliation-lineagekuethori|the Lineage Kuithori]], and his hosts, kind and certain, offer him a quiet room and a companion, and the Kin of the Lineage stand ready at the word of its Elder, [[being-avaelithkueth|Availith Kuithori]], to help him into it.
+- **The account that does not match.** A Vaarnei holds an agreement that returns ground to a lineage after a quarrel, and no lineage recites the quarrel.
+
+:::
 
 ## The Line at Every Age
 

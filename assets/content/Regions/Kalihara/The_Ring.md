@@ -27,6 +27,12 @@ Overland travel across the Ring is impractical for anyone who does not know the 
 
 The custodians hold that [[place-sulvaan|the Warm]] keeps the Ring's mountains asleep. Nothing confirms it.
 
+## Dangers {#dangers}
+
+[[lore-walksreckon|Deepwater]] closes the high paths, and the custodians of the wind-stones winter at [[place-kuomethei|Kuomithei]] for that reason.
+
+The lower slopes belong to [[being-mbrydct|the Ember-eyed Cat]], which lives in the steep forest there and takes grown people. The porters on the ridgeline tracks carry a lit lamp at dusk to see its eyes in the branches.
+
 ## Converging Interests {#present}
 
 The crest carries the island's weather and its quarrels. Three of [[place-windstones|the wind-stones]] along it have gone bone-white and hard, and two more work badly. Storms now come over the southern crest whole, the [Kuomanei]{.name data-type="affiliation/lineage"}, who keep the crest paths of the south, have lost terrace walls in [Deepwater]{.name data-type="lore/calendar"} that stood a hundred years, and the terraces under the Cloud Pass have had a dry [Wet-Turn]{.name data-type="lore/calendar"}. The pass lineages argue whether the two stones that work badly are failing at all, and the Avoluthei say the stone of their pass is well. The count of the dead works is kept at [[place-kuomethei|Kuomithei]], high on the southern crest.

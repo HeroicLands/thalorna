@@ -105,7 +105,7 @@ data:
       holder: its households
       population: {actual: 8000}
       market: regional
-      notes: "At the western end of the south coast, the herb market and the south's house of healers."
+      notes: "At the western end of the south coast, the herb market and the south's house of healers, with its quiet house for those taken by anger."
     - settlement: Reithavo
       polity: affiliation-thuari
       location: place-klhrsthstr
@@ -404,7 +404,7 @@ Each market town is larger than any village and belongs to no lineage; its house
 : high on the stair's outer face below the crest, the basket and spice-bark market that supplies the crest lineages and Kuomithei; the market of [Avothani]{.name data-type="place/settlement"}
 
 [Ovanari]{.name data-type="place/settlement"}
-: at the western end of the south coast, the herb market and the south's house of healers
+: at the western end of the south coast, the herb market and the south's house of healers, with its quiet house for those taken by anger
 
 Most of Thuari's people live in hamlets and farms no list names. The district counts them without naming them: its territorial total stands about 370,000 people above its named towns and villages.
 

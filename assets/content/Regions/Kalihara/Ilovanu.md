@@ -42,7 +42,7 @@ The population of the quarter is as mixed as any port on the Vilérian Sea: nati
 - **The harbor-warden's inquiry stops everything.** A cargo held for inquiry stays held until the warden is satisfied, whatever the factor paid for it, and nothing moves it faster.
 - **The household name is not yours.** A Kaliharan addressed by the short name her own house uses gives the full name back once, evenly, and the conversation turns formal for good.
 - **There is no one to bribe for the interior.** The port has no guide inland to sell, and a merchant who asks for one has told the wardens something about himself.
-- **Ilovanu has no enemies to be neutral between.** There is one power on the island and never has been another; the city's peace is the island's, and the quarrels of the realms across the water stop at the breakwater.
+- **Ilovanu has no enemies to be neutral between.** By the island's own account there is one power on the island and never has been another; the city's peace is the island's, and the quarrels of the realms across the water stop at the breakwater.
 
 ## Who Meets Here
 
