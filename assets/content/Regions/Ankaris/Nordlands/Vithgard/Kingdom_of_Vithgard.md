@@ -105,6 +105,27 @@ data:
     kingdmnrgd: unaligned
     kingdmtrgd: unaligned
   packFolder: vithgard
+  events:
+    - id: tvarnthann
+      when: ~588
+      kind: accession
+      depth: region
+      sources: [lore-vthgrdsccwrs, lore-vthgdhstry]
+      summary: >-
+        Tvarnthann of the Thalmidrok takes the crown of Vithgard. He reigns through the failed whaling winter that ends in the burning at Askholm, and dies in the winter dark of 614 with no heir the ting has acclaimed.
+      standing: attested
+    - id: snirvmil
+      when: 621
+      kind: accession
+      depth: region
+      sources: [lore-vthgrdsccwrs, being-snrvmlthlmdrk]
+      summary: >-
+        After the truce sworn at Logstead, Snirvmil Thalmidrok, the elder son of Tvarnthann, is acclaimed king at the kingdom's ting, and his half-brother Glirvorv keeps Hrandstead as its jarl for his life. Snirvmil is the present king.
+      standing: attested
+      where: {locus: [place-logstead]}
+      who: [{ref: being-snrvmlthlmdrk, role: ruler}]
+      follows:
+        - {event: lore-vthgrdsccwrs#truce, how: caused, note: the truce gave Snirvmil the crown}
 sohl: {system: {commonSkills: [nordmalng]}}
 ---
 
@@ -124,8 +145,16 @@ Law is kept in more than one place. The kingdom's own ting sits at [[place-logst
 
 Vithgard's kings come from the [Thalmidrok]{.name data-type="affiliation/lineage"} at Thrunborg. [Tvarnthann]{.name data-type="being/npc"} reigned from about 588 to 614, through the failed whaling winter that ended in the burning at [[place-askholm|Askholm]], and died in the winter dark without an heir the ting had acclaimed. His two sons by two wives fought seven summers for the crown, and in 621 a Sworn Hand brought them to Logstead to swear the truce the kingdom lives under ([[lore-vthgrdsccwrs|The Vithgard Succession Wars]]).
 
-- [[being-snrvmlthlmdrk|Snirvmil Thalmidrok]], the elder, is king at Thrunborg, acclaimed by the kingdom's ting after the truce.
-- [[being-glrvrvthlmdrk|Glirvorv Thalmidrok]], his half-brother, holds the Hrandstead district as its jarl for his life, with his own ting under him and no voice in the succession.
+### Reigns
+
+| King                                         | Reign                                                  | Remembered for                                                                               | Source                                              | Standing |
+| -------------------------------------------- | ------------------------------------------------------ | -------------------------------------------------------------------------------------------- | --------------------------------------------------- | -------- |
+| Not recorded                                 | from the acclamations, around 180 to 210, to about 588 | Vithgard's first king, the last of the five acclaimed, and the kings after him are not named | [[lore-nordfirstsit\|The First Sitting on Domsei]]  | —        |
+| [Tvarnthann]{.name data-type="being/npc"}    | about 588 to 614                                       | Reigned through the failed whaling winter and died with no heir acclaimed                    | [[lore-vthgrdsccwrs\|The Vithgard Succession Wars]] | attested |
+| Contested                                    | 614 to 621                                             | His two sons, each a king to one ting, fought seven summers for the crown                    | [[lore-vthgrdsccwrs\|The Vithgard Succession Wars]] | attested |
+| [[being-snrvmlthlmdrk\|Snirvmil Thalmidrok]] | from 621                                               | The elder son, king at Thrunborg, acclaimed by the kingdom's ting after the truce            | [[lore-vthgrdsccwrs\|The Vithgard Succession Wars]] | attested |
+
+[[being-glrvrvthlmdrk|Glirvorv Thalmidrok]], Snirvmil's half-brother, holds the Hrandstead district as its jarl for his life, with his own ting under him and no voice in the succession.
 
 The truce says nothing of what becomes of Hrandstead when Glirvorv dies, and both brothers' halls have been counting the years since 621.
 

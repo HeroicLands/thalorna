@@ -106,6 +106,46 @@ data:
     kngdmvthgrd: unaligned
     kngdmlvndr: unaligned
   packFolder: malagna
+  events:
+    - id: hlurthann1
+      when: ~400
+      kind: accession
+      depth: region
+      sources: [lore-nordkinwars, lore-mlgnahstry]
+      summary: >-
+        Hlurthann I, the younger son of the king who drowned at Skalfvatan, is king of Malagna. He turns the kingdom from the contested north to the western trade, the Hlurthidrok name themselves from him, and he reigns until about 443.
+      standing: attested
+      follows:
+        - event: lore-nordkinwars#skalfvatan
+          how: caused
+          note: the crown passed to Gnirthorv's younger son after the king went through the ice
+      unresolved:
+        - whether Hlurthann I took the crown at his father's death in 386 or about 400, which the histories leave open
+    - id: hlurthann2
+      when: ~520
+      kind: accession
+      depth: local
+      sources: [lore-mlgnahstry]
+      summary: >-
+        Hlurthann II takes the crown of Malagna. He marries the crown's daughters into the island families of Kalipsa, and reigns until about 552.
+      standing: attested
+    - id: gnaldrorv
+      when: ~552
+      kind: accession
+      depth: region
+      sources: [lore-mlgnahstry]
+      summary: >-
+        Gnaldrorv, Hlurthann II's son, takes the crown of Malagna. In his reign the Málstead wergild splits the Grimvar and the Hrafanvar and he chooses neither, and he reigns until about 582.
+      standing: attested
+    - id: hlurthann3
+      when: ~606
+      kind: accession
+      depth: region
+      sources: [lore-mlgnahstry, being-knghlrthni]
+      summary: >-
+        Hlurthann III is acclaimed king of Malagna. He is the present king, aging, with no heir the ting has acclaimed.
+      standing: attested
+      who: [{ref: being-knghlrthni, role: ruler}]
 sohl: {system: {commonSkills: [nordmalng]}}
 ---
 
@@ -129,10 +169,20 @@ Law reaches the farms through [[place-malstead|Málstead]]. When Gnarthborg's ow
 
 Malagna's kings come from the [Hlurthidrok]{.name data-type="affiliation/lineage"}, who reckon their line from [Hlurthann I]{.name data-type="being/npc"} and not from the king before him. That king, [Gnirthorv]{.name data-type="being/npc"}, took the host across the frozen border lake of [[place-skalfvatan|Skalfvatan]] in 386 and went through the ice with eleven hundred men, and his arm-ring is still under it ([[lore-nordkinwars|The Kin-Wars]]).
 
-- **Hlurthann I**, about 400 to 443, turned the kingdom to the western trade after Skalfvatan and built the hulls of [[lore-southrnfleets|the Southern Fleets]] in Gnarthborg's yards.
-- [Hlurthann II]{.name data-type="being/npc"}, about 520 to 552, married the crown's daughters into the island families of [[affiliation-calypsa|Kalipsa]].
-- [Gnaldrorv]{.name data-type="being/npc"}, about 552 to 582, would not choose between the [[affiliation-grimvar|Grimvar]] and the [[affiliation-hrafanvar|Hrafanvar]] when the Málstead wergild split them.
-- [[being-knghlrthni|Hlurthann III]], acclaimed about 606, the present king.
+### Reigns
+
+| King                                        | Reign                                    | Remembered for                                                                                                                                                         | Source                                                | Standing      |
+| ------------------------------------------- | ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- | ------------- |
+| Not recorded                                | from the acclamations, around 180 to 210 | Malagna's first king, who sat on Domsei in 207, and the kings after him are not named                                                                                  | [[lore-nordfirstsit\|The First Sitting on Domsei]]    | —             |
+| Gnirthorv                                   | not recorded to 386                      | Took the host across the frozen lake of Skalfvatan and went through the ice                                                                                            | [[lore-nordkinwars\|The Kin-Wars]]                    | single source |
+| Hlurthann I                                 | about 400 to 443                         | His younger son, who turned the kingdom to the western trade after Skalfvatan and built the hulls of [[lore-southrnfleets\|the Southern Fleets]] in Gnarthborg's yards | [[lore-mlgnahstry\|Histories and Legends of Malagna]] | attested      |
+| Not recorded                                | about 443 to 520                         | —                                                                                                                                                                      | —                                                     | —             |
+| [Hlurthann II]{.name data-type="being/npc"} | about 520 to 552                         | Married the crown's daughters into the island families of [[affiliation-calypsa\|Kalipsa]]                                                                             | [[lore-mlgnahstry\|Histories and Legends of Malagna]] | attested      |
+| [Gnaldrorv]{.name data-type="being/npc"}    | about 552 to 582                         | Would not choose between the [[affiliation-grimvar\|Grimvar]] and the [[affiliation-hrafanvar\|Hrafanvar]] when the Málstead wergild split them                        | [[lore-mlgnahstry\|Histories and Legends of Malagna]] | attested      |
+| Not recorded                                | about 582 to 606                         | —                                                                                                                                                                      | —                                                     | —             |
+| [[being-knghlrthni\|Hlurthann III]]         | from about 606                           | The present king                                                                                                                                                       | [[lore-mlgnahstry\|Histories and Legends of Malagna]] | attested      |
+
+Other notes say the crown passed to Gnirthorv's younger son, or to the line of Hlurthann I, right after the ice of 386, with no year after it: [[lore-nordkinwars|The Kin-Wars]] has "the crown passes to Gnirthorv's younger son, Hlurthann I" and "His younger son, Hlurthann I, took the crown", [[lore-hstrynrdlnds|The History of the Nordlands]] has "Malagna's crown passed to Gnirthorv's younger son", and the [[affiliation-grimvar|Grimvar]] and [[affiliation-hrafanvar|Hrafanvar]] notes both have "Malagna's crown passed to the line of Hlurthann I after the ice at Skalfvatan in 386". The histories of Malagna and the kingdom note give about 400, so whether he took the crown in 386 or about 400 is left open.
 
 Hlurthann III is aging and has no acclaimed heir. The ting will choose among the Hlurthidrok when he dies, and the Grimvar and the Hrafanvar each mean to be the clan whose candidate it chooses.
 

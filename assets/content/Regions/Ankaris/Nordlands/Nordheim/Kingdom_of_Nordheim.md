@@ -106,6 +106,69 @@ data:
     kngdmvthgrd: unaligned
     vrystwldtrbs: rival
   packFolder: nordheim
+  events:
+    - id: svalthorv
+      when: ~190
+      kind: accession
+      depth: local
+      sources: [lore-nordfirstsit, place-knalthstead]
+      summary: >-
+        Nordheim's ting acclaims Svalthorv of the Knalthidrok, the first king acclaimed in the north, and the first royal hall is raised at Knalthstead. He reigns until he is killed on the strand of Domsei at the first sitting in 207.
+      standing: reconstructed
+      where: {locus: [place-knalthstead]}
+    - id: snilthorv
+      when: 207
+      kind: accession
+      depth: local
+      sources: [lore-nordfirstsit, lore-domseycount]
+      summary: >-
+        Snilthorv, Svalthorv's son, takes the crown after his father's death on the strand, keeps Domsei as the wergild given to Nordheim, and convenes the sittings from then on. He reigns until 238.
+      standing: single-source
+      follows:
+        - event: lore-nordfirstsit#slaughter
+          how: caused
+          note: his father died in the killing on the strand
+    - id: thrildorv
+      when: ~375
+      kind: accession
+      depth: region
+      sources: [lore-nordkinwars]
+      summary: >-
+        Thrildorv takes the crown of Nordheim in the Kin-Wars. He holds the far shore of Skalfvatan in 386 when Malagna's host goes through the ice, and reigns until about 401.
+      standing: single-source
+    - id: bruldmil
+      when: ~423
+      kind: accession
+      depth: local
+      sources: [lore-threewinters, lore-nrdhmhstry]
+      summary: >-
+        Bruldmil takes the crown of Nordheim. He is king through the Three Winters and swears the door-seat oath at the sitting of 438, and reigns until 439.
+      standing: single-source
+    - id: thraskmil
+      when: 439
+      kind: accession
+      depth: region
+      sources: [lore-southrnfleets, lore-nrdhmhstry]
+      summary: >-
+        Thraskmil, Bruldmil's son, takes the crown of Nordheim and sends the fleets south that summer. He reigns until 469.
+      standing: attested
+    - id: vruthorv
+      when: ~570
+      kind: accession
+      depth: region
+      sources: [lore-stormveldtkn]
+      summary: >-
+        Vruthorv takes the crown of Nordheim. In 580 he sends the fleets of three kingdoms to the north of Eilwìth and takes the plain of Stormveld, and he reigns until 609.
+      standing: single-source
+    - id: hvarnorv
+      when: 609
+      kind: accession
+      depth: region
+      sources: [being-hvrnrvknlthdrk, lore-nrdhmhstry]
+      summary: >-
+        Hvarnorv Knalthidrok is acclaimed king of Nordheim. He is the present king, and he has named neither of his two grown grandsons as his heir.
+      standing: attested
+      who: [{ref: being-hvrnrvknlthdrk, role: ruler}]
 sohl: {system: {commonSkills: [nordmalng]}}
 ---
 
@@ -134,15 +197,22 @@ The standings run from [[lore-nidingrnk|niding]], the outlaw beyond the ting's p
 
 ## The Royal Line
 
-The crown has stayed in one clan since the acclamations: the [Knalthidrok]{.name data-type="affiliation/lineage"}, who keep the hall at Knalthstead and the royal howes on the slope below it. The ting chooses each king from among them, and a king's name rings the generations in its vowels as every Nordmal name does. The skalds recite the whole line at a sitting; these are the kings a newcomer hears of first.
+The crown has stayed in one clan since the acclamations: the [Knalthidrok]{.name data-type="affiliation/lineage"}, who keep the hall at Knalthstead and the royal howes on the slope below it. The ting chooses each king from among them, and a king's name rings the generations in its vowels as every Nordmal name does. The skalds recite the whole line at a sitting; these are the kings a newcomer hears of first, and the years whose kings the histories do not name stand as not recorded.
 
-- [Svalthorv]{.name data-type="being/npc"}, about 190 to 207, the first king acclaimed, killed on the strand of Domsei at the first sitting ([[lore-nordfirstsit|The First Sitting on Domsei]]).
-- [Snilthorv]{.name data-type="being/npc"}, 207 to 238, his son, who took Domsei's keeping as his father's wergild and first convened the sittings.
-- [Thrildorv]{.name data-type="being/npc"}, about 375 to 401, who held the shore at [[place-skalfvatan|Skalfvatan]] when Malagna's host went through the ice ([[lore-nordkinwars|The Kin-Wars]]).
-- [Bruldmil]{.name data-type="being/npc"}, about 423 to 439, king of [[lore-threewinters|the Three Winters]], who swore the door-seat oath at the sitting of 438.
-- [Thraskmil]{.name data-type="being/npc"}, 439 to 469, who sent the hulls south ([[lore-southrnfleets|The Southern Fleets]]).
-- [Vruthorv]{.name data-type="being/npc"}, about 570 to 609, who sent three kingdoms' fleets to [[place-eilwith|Eilwìth]] ([[lore-stormveldtkn|The Taking of Stormveld]]).
-- [[being-hvrnrvknlthdrk|Hvarnorv Knalthidrok]], king since 609.
+### Reigns
+
+| King                                           | Reign            | Remembered for                                                                              | Source                                                 | Standing      |
+| ---------------------------------------------- | ---------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------ | ------------- |
+| [Svalthorv]{.name data-type="being/npc"}       | about 190 to 207 | The first king acclaimed, killed on the strand of Domsei at the first sitting               | [[lore-nordfirstsit\|The First Sitting on Domsei]]     | reconstructed |
+| [Snilthorv]{.name data-type="being/npc"}       | 207 to 238       | His son, who took Domsei's keeping as his father's wergild and first convened the sittings  | [[lore-domseycount\|The Domsei Count]]                 | single source |
+| Not recorded                                   | 238 to about 375 | Nordheim's fifth king, who died in 340, is not named                                        | [[lore-hstrynrdlnds\|The History of the Nordlands]]    | —             |
+| [Thrildorv]{.name data-type="being/npc"}       | about 375 to 401 | Held the shore at [[place-skalfvatan\|Skalfvatan]] when Malagna's host went through the ice | [[lore-nordkinwars\|The Kin-Wars]]                     | single source |
+| Not recorded                                   | about 401 to 423 | —                                                                                           | —                                                      | —             |
+| [Bruldmil]{.name data-type="being/npc"}        | about 423 to 439 | King of the Three Winters, who swore the door-seat oath at the sitting of 438               | [[lore-threewinters\|The Three Winters]]               | single source |
+| [Thraskmil]{.name data-type="being/npc"}       | 439 to 469       | Sent the hulls south                                                                        | [[lore-southrnfleets\|The Southern Fleets]]            | attested      |
+| Not recorded                                   | 469 to about 570 | —                                                                                           | —                                                      | —             |
+| [Vruthorv]{.name data-type="being/npc"}        | about 570 to 609 | Sent three kingdoms' fleets to [[place-eilwith\|Eilwìth]]                                   | [[lore-stormveldtkn\|The Taking of Stormveld]]         | single source |
+| [[being-hvrnrvknlthdrk\|Hvarnorv Knalthidrok]] | from 609         | The present king                                                                            | [[lore-nrdhmhstry\|Histories and Legends of Nordheim]] | attested      |
 
 Hvarnorv is old. He has grown grandsons and has named neither, and the ting at Knalthstead will not be asked to choose between them while he lives. Each grandson has jarls who would sit behind him at the sixty-third sitting, and each knows which seats those are.
 
