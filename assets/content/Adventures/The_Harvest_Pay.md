@@ -92,6 +92,24 @@ The stakes are whether the Hosts are paid and stay, whether the forts are fed th
 The bodies
 : The three princes' halls and retinues; the councils of the three Hosts and their clan heads; the heads of the granary houses, who meet when a mediator is needed; the assembly of the merchant houses at Brelavesh, divided between the port and the grain towns; the paid wardens of the forts; the Soqritur, whose riders watch the gathering from within sight of its fires; and the March's customs officers on the far side of [[place-krvgr|Karvogora]].
 
+## Wants and Fears
+
+| Person                                       | Wants                                                                          | Fears; what changes their behavior                                                                |
+| -------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
+| [[being-zhtvddbrvdch\|Zhitovod Dobrovodich]] | His two Hosts paid and the forts fed out of one harvest                        | A short harvest he cannot measure; the pay he owes is his whole hold on two Hosts                 |
+| [[being-mlgryrgrch\|Milogor Yarogorich]]     | His tolls and mills kept, and his Host paid more each year                     | The fewest soldiers of the three; the Tarvál Host lets him hear what the steppe tribes offer it   |
+| [[being-krdgrbrvgrch\|Krodogor Brevogorich]] | The garrison paid and fed                                                      | Trusting two princes to keep his forts                                                            |
+| [[being-vlkrkdgrch\|Volkar Kodogorich]]      | The eastern caravan roads' toll posts kept, and his Host's price heard         | Promising too soon; his Host changed sides once, under his father                                 |
+| [[being-svdnvlktch\|Sovidan Volketich]]      | His riders paid on the day it is promised                                      | Late pay; his riders then take their own toll at the passes                                       |
+| [[being-blknkldv\|Belukan Kelodov]]          | The river communities' toll for his Host, and the prince's arrears paid        | Each side watching which way he turns                                                             |
+| [[being-rdrbskvnch\|Radora Boskvanich]]      | The barns full when the villages are hungry, and no prince's price on any sack | An outsider's count; she trusts no outsider with one, and the monks have twice refused the prince |
+| [[being-tshdrslvnch\|Teshodar Sulvanich]]    | The houses' assembly kept whole                                                | Naming a figure first; he is never the first to name one                                          |
+| [[being-dvkrdvdch\|Duvek Radovodich]]        | The monastery's barn counted and the prince told the truth                     | A famine year in which the villages blame the prince                                              |
+| [[being-vrklrvgrch\|Ovrik Lervogorich]]      | The silver in the barracks before the wardens sell another night               | Wardens who sell a night's passage to the fur hunters to make up their pay                        |
+| [[being-trvkmvrnch\|Torvik Mevranich]]       | The houses' tolls accepted after his audit                                     | Having no soldiers to make them accept it                                                         |
+
+Every house that opens its barn to a prince has shown its price, so each wants the count left alone.
+
 ## The Arcs
 
 The frame follows the season from the late rain to the snow, and each arc turns one part of the reckoning.
@@ -103,6 +121,21 @@ The frame follows the season from the late rain to the snow, and each arc turns 
 5. **The grass.** At Banner Field the three atamans sit in the ring and each names his price. The Tarvál Host comes from feasting the port's envoys, the Khorad Host brings the horses the steppe prizes, and the river villages the Khorad Host has told to stop paying the Soqritur are asked to pay two masters. [[scenario-twcllctrssmkrv|Two Collectors at Semukarov]] runs one river village's answer, and [[scenario-lttrvlkvsh|The Letter at the Gate of Volkavesh]] runs a forged excuse for the Tarvál Host's toll.
 
 The arcs run in any order, and each moves the reckoning whether or not the party finishes it. A delivery the party carries between two of these powers is read as a message.
+
+## The Season Clock
+
+The frame runs from the late rain to the snow on the passes. The stages follow the harvest.
+
+| Stage                  | What happens without the party                                                                                                                                     | What the party can still do                                                        |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------- |
+| The late rain          | The rain comes late to the eastern fields, and a short harvest is likely. Every sack is worth more than it was.                                                    | Learn how short the harvest will be, or carry a count to a prince.                 |
+| Before the harvest     | The three atamans gather at Banner Field to hear one another's price, and settle whether the Hosts answer the tribes together or each alone.                       | Carry a message between two powers, or witness the ring.                           |
+| The harvest            | The houses buy the crop before it is cut and lend against the next. The port houses cut credit, and the grain-town houses call it a way to buy cheap.              | Carry a sealed offer to the grain towns, or learn what the port houses mean to do. |
+| The pay                | The princes owe their Hosts and the forts. If the pay is late, the Sevret Host's riders take their own toll at the passes, and the wardens sell a night's passage. | Escort the quarter's silver up the river road, or carry grain to the forts.        |
+| The last wagon trains  | The last trains of the season go over Karvogora, and the Host's riders are owed their pay.                                                                         | Carry a train over the pass.                                                       |
+| The snow on the passes | The passes close. Whatever the princes owed is the Hosts' reckoning with them, and each prince has learned what his promise is worth.                              | Bring the last of the grain, or the silver, before the snow.                       |
+
+A late payment is read as a message at every stage. The season ends when the snow closes the passes, and what was not paid by then is carried into the winter.
 
 ## Ways In {#ways-in}
 

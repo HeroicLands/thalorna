@@ -77,11 +77,41 @@ The stakes are who holds the harbor, the forts, the customs and the navy for the
 The bodies
 : The Council and its houses; [[affiliation-bondsyndcts|the Bond Syndicates]], among them the Gull and the Two Ships; the arbitrators of [[lore-sealaw|the Sea-Law]]; the pilots' guild; and the Customs Officer's tally-men.
 
+## Wants and Fears {#wants-and-fears}
+
+| Person                                      | Wants                                                                                              | Fears; what changes their behavior                                                                    |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| [[being-hrundthrsk\|Hrundselda Thraskumak]] | A count taken by someone in neither party's pay, and a levy that does not break the squadrons      | Being said to have counted for her house, with two Norodari hulls building in her yards               |
+| [[being-knilthtvrn\|Knilthorv Tvarnidrok]]  | The office next, with the census rule applied                                                      | A new count that turns the old houses' voices into a minority; he asks for the rule before the census |
+| [[being-kubasornrd\|Kubasor Norodari]]      | Proof that the pilots' boat was off its station, and that the old houses have bought an arbitrator | Coming to the census three hulls short                                                                |
+| [[being-vraldkrldd\|Vraldselda Kruldidrok]] | The Gull's bonds refused before the hearing, or the loss shared with the Two Ships                 | Paying every loss of the autumn, which would wind the syndicate up                                    |
+| [[being-thilmrlthm\|Thilminda Ralthumak]]   | To sit in the third chair, if both parties accept her                                              | Neither party trusts her; she is the third chair only if both accept                                  |
+| [[being-knurvhnrvn\|Knurvorv Hnirvendik]]   | His roster believed: none of the three masters took a pilot                                        | The pilots' boat being found off its station                                                          |
+| [[being-mirvirnlth\|Mirvir Nulthumak]]      | The census roll beyond question, because it is his                                                 | Totals that do not agree with the Customs Officer's, which he checks with him each spring             |
+| [[being-tvilgrlthr\|Tvilgorv Rultharuk]]    | Totals he can check with the Clerk each spring                                                     | Counting with tally-men whom both parties have bought                                                 |
+
+Both parties promise to lower the tonnage levy, and the houses that pay most of it want it lowest. The Harbormaster holds that it cannot fall while the squadrons sail.
+
 ## The Arcs {#arcs}
 
 1. **The count.** [[scenario-kalipsahulls|The Third Night and the Spring Count]] joins the hearing on the lost hulls to the census, and is the frame's main arc.
 2. **The shore's water.** [[scenario-vrellnesspring|The Key Above the Dye Vats]] runs beside the election: the South Shore villages have no voice on the Council, the city and the villages dispute the springs after a dry summer, and the Harbormaster has not told the watch to force the spring-house door.
 3. **The Mole.** [[scenario-oldmoleface|Before the Stone Is Covered]] asks the Harbormaster for leave that she can grant only in part, and she can call a sitting rather than claim a power she does not have.
+
+## The Season Clock {#season-clock}
+
+The frame runs from the autumn losses to the spring sitting. It names no calendar day; the stages follow the order in which the Council's business falls due.
+
+| Stage                     | What happens without the party                                                                                                                                            | What the party can still do                                                                   |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| The autumn losses         | Three Norodari hulls go down in fog on the Kalipsa Run. The Gull refuses the bonds. The city's carts find the spring-house of Vrellnes locked.                            | Take the watch on the Run, or go to the spring-house before the carters turn back.            |
+| The winter                | The Norodari buy hulls through the Valtari broker at Sarmelis. Thraskumak builds two hulls for delivery before the census. A storm exposes a carved face in the Old Mole. | Record a hull, take copies of the carving, or carry the old houses' proof of the census rule. |
+| The third chair           | The hearing waits on the third arbitrator until the two chosen arbitrators agree. Each party claims the other has tried to buy one.                                       | Put Thilminda forward, or ask for a missing witness.                                          |
+| The hearing               | The arbitrators find for or against the masters. If they find the masters refused a pilot, the syndicates pay nothing.                                                    | Bring the pilots' roster, a witness from the bay or the Gull's book.                          |
+| The census                | The tally-men count the quays for both parties. The Clerk enters the totals on the roll that the Harbormaster certifies.                                                  | Count the hulls once, from outside both parties' pay.                                         |
+| The spring sitting of 640 | The Council puts the question. Hrundselda leaves the office. The levy stays where the Council puts it.                                                                    | Be in the hall when the Clerk counts the voices.                                              |
+
+Each stage fixes what the next stage can use. A hull counted at the census is the product of the hearing's finding and the winter's buying, and the sitting counts what the census wrote.
 
 ## Ways In {#ways-in}
 

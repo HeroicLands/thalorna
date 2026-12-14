@@ -122,6 +122,25 @@ The stakes are the spring's trade between the strait and the interior, the peace
 The bodies
 : The Council of the Twelve at [[place-toqelez|Toqelez]], where [Khemozor of Zhoqarod]{.name data-type="being/npc"} is the name the tents speak most for Zhudek; the Council of the Princes and the exile courts of Amradad; the Teghumod at Ashkarad's gates, the Ozhmarod at Shirvan and the [Tozhirod]{.name data-type="affiliation"} at Kethramír; Kethramír's guides' company, whose word closes the road to a cheat; the [[affiliation-gldbrdpshnr|Guild Board of Pashinar]] and its Warden of the Weights; and Aqeshat's followers in every held city.
 
+## Wants and Fears
+
+| Person                                           | Wants                                                                                           | Fears; what changes their behavior                                                                                           |
+| ------------------------------------------------ | ----------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| [[being-llmnblnn\|Ellamuna Balinuni]]            | Every caravan of the strait landing at the Caravan Gate                                         | Goods that go round the Gate and sell under the price of goods that paid; her house calls in a factor's debt to make a point |
+| [[being-sunhemakarve\|Sunhema Karvemun]]         | A road nobody else has                                                                          | Tolls that keep rising at the held cities' gates, and an uneasy steppe                                                       |
+| [[being-hemvanaymern\|Hemvanai of Mernagord]]    | His city kept free by being useful to everyone                                                  | A hundred guards a few days' ride from an Atarzád tribe; he gives the compact neither answer                                 |
+| [[being-mureshashirv\|Muresha of Shirvan]]       | Every tablet that comes out of Shirvan, and no talks with the Atarzád                           | Mernagord's talks, which she calls treason                                                                                   |
+| [[being-gureshayzarg\|Gureshai of Zargandur]]    | A count of the Zhoqarod at every gate, and to know whether the union will press the held cities | The northern union pressing the held cities                                                                                  |
+| [[being-nimeshayashk\|Nimeshai of Ashkarad]]     | His loans to the craft families kept quiet                                                      | The Teghumod noticing the pattern of his loans                                                                               |
+| [[being-narvunakethr\|Narvuna of Kethramír]]     | Her banned commentary read                                                                      | A copy found in a bale of cloth                                                                                              |
+| [[being-sighotornozh\|Sighotor son of Nozhikor]] | His reading heard before the Council of the Twelve acclaims a Zhudek                            | The Burqalod elders talking of who comes after him                                                                           |
+| [[being-kenbeshay\|Kenbeshai]]                   | The quarter fed in the god's name                                                               | The Tozhirod magistrate, who would like him to feed fewer                                                                    |
+| [[being-shrmnhthvn\|Sharminah Tahvan]]           | The Tellumi expelled from the held cities, by the Prophet's preaching                           | A challenge to her reading of the god's will; she cannot compromise on a principle, and despises Kenbeshai's mercy           |
+| [[being-khilodlunbii\|Khilodlun Biilokur]]       | Her tribe grown by taking in the families of smaller tribes                                     | Neighbors who count her dependents and liken her tribe to an orghun before he has a banner                                   |
+| [[being-ghotazkharu\|Ghotazkharu Koserur]]       | His three-well tribe kept together                                                              | Choosing between the Jobizur's protection and his tribe's independence                                                       |
+
+Every tribe, oasis and caravan on the road wants to choose whether to pay the dovaq, wall itself or bargain before it is chosen for it.
+
 ## The Arcs
 
 The frame follows the road east and points beyond its end, each arc turning one strand of the choosing.
@@ -133,6 +152,21 @@ The frame follows the road east and points beyond its end, each arc turning one 
 5. **Up the spur.** The spur leaves Kethramír for Qiiso, about twenty days across [[place-dkrqrrgn|Diqraqor]], past the empty walls of [[place-qimod|Qiimod]], where the last union came down in the week of the autumn market. Beyond Qiiso the main road runs west to [[place-longdry|the Long Dry]], where [[scenario-weightwell|The Weight upon the Well]]{.show} waits off the track, and [[scenario-wludwtchmn|The Watchman beneath Vulud]]{.show} lies in the sands.
 
 The arcs run in the road's order or out of it, and each moves the choosing whether or not the party finishes it. A party that carries one answer up the road carries it past everyone else who has been asked.
+
+## The Season Clock
+
+The frame runs from the first sailing across the Zupumun to the weeks when the spring caravans fill Kethramír's yards. Distances are in a loaded camel's days; a rider on a good horse takes about half.
+
+| Stage                       | What happens without the party                                                                                                                                                         | What the party can still do                                                                   |
+| --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| The first sailing of spring | The Warden of the Weights reads the season's names on the Forgetting at Pashinar, and a master whose name is read cannot lodge, borrow or trade. The caravans bring word of the dovaq. | Clear a master's name, or carry a bargain between the two courts at Kudumel.                  |
+| The crossing                | The caravan crosses the strait to Valmakhend in a day with a fair wind, on the Balinuni ferries.                                                                                       | Find a ferry that is not full, or cross at night to the north beaches of Nishurel.            |
+| Through Amradad             | The caravan pays its toll at the gates of Tahrodan, and goes round the end of the Grazian wall by the Western Descent, the one stretch crossed without a guide.                        | Carry word to the Descent, or follow the march road that opens onto it.                       |
+| Mernagord                   | Sunhema Karvemun looks for a road no one else has. Hemvanai gives the Atarzád compact neither answer.                                                                                  | Carry a question to either.                                                                   |
+| The belt road               | Four days to Shirvan, four to Ashkarad, three to Zargandur, two to Kaldar and two to Kethramír. Every held city tolls its gates, and the tolls have risen.                             | Count the Zhoqarod at Zargandur, or learn what the quarrymen opened in the Vurinkarvem cliff. |
+| Kethramír                   | The spring caravans fill the yards, the guides' company rules on a cheat, and the Council of the Twelve has decided neither the Prophet's case nor the steppe's.                       | Climb the pilgrim track to Toqelez, three days, with word of the road.                        |
+
+The frame does not say whether the union rises. By the end of the stages every tribe, oasis and caravan has answered, and the answers are what the next spring starts from.
 
 ## Ways In {#ways-in}
 

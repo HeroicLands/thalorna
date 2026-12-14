@@ -112,6 +112,23 @@ The stakes are the balance of the Nine, the Emperor's standing among his lords, 
 The bodies
 : The Strait bloc, the loyalists and the Independents; the toll-keepers of Muwojai at the ferry; the [Weiju]{.name data-type="affiliation/lineage"} who keep the court's roll at [Tsaimu]{.name data-type="place/settlement"}; the [[lore-tanchei|Tanchei]] of the court's Omen-Reader, whose instruments fix the day of every imperial act; the merchant house of Yuwu that holds the bell; the [Jaju]{.name data-type="affiliation/lineage"} smiths of Tsaigen; and the envoy from the [[affiliation-tantsouempr|Empire of Tantsou]] who has asked at the Dawn Court for a prefect.
 
+## Wants and Fears {#wants-and-fears}
+
+| Person                                         | Wants                                                                                 | Fears; what changes their behavior                                                                                  |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| [[being-weilengjnch\|Weileng]]                 | The lords to come to him, and his own hand on the act that every house is waiting for | Being ruled, not ruling; he lets a silence stand until the other speaker fills it                                   |
+| [[being-fuzoretired\|Fuzo]]                    | His household kept at Lengwou                                                         | The lords' resentment of what his household costs the court; a house that wins his ear has a voice the throne hears |
+| [[being-henzoshuiwo\|Shuiwojai Henzo]]         | The office of Teng Ja, for the silver he has spent on the court                       | The houses that fear an office bought with money, which are the houses he needs; he answers an envoy as a creditor  |
+| [[being-hojarinjai\|Rinjai Hoja]]              | The prefect kept and the oath kept, and one deed that leaves him standing before both | Disappointing the court or Henzo; he chooses by the nearest obligation                                              |
+| [[being-reweihojujai\|Hojujai Rewei]] and Zija | The office held for the boy when he comes of age, or left to nobody                   | The next tremor reversing her reading of the mountain; she has named a price to Zenjai and Wojai                    |
+| [[being-chaiwomuwoj\|Muwojai Chaiwo]]          | The ferry, the passes and the roads kept, and a successor who keeps the gate shut     | No grown heir; every bloc is courting the men who might follow him                                                  |
+| [[being-wojaidoja\|Wojai Doja]]                | To choose whom he lets redeem the bell, and to name his price to nobody yet           | Naming his price too soon to one bloc; he has named it to neither                                                   |
+| [[being-zenjaitsuiwo\|Zenjai Tsuiwo]]          | Grain for his province before the first snow                                          | A winter on short stores; he puts his spears behind whichever bloc feeds his province                               |
+| [[being-wejairowo\|Wejai Rowo]]                | To be asked next, and a foreign letter read without learning more than he intends     | Not being asked; he holds a foreign hull's cargo and a survivor who claims to be an envoy                           |
+| [[being-tsuijairezo\|Tsuijai Rezo]]            | To know who asked his smiths to begin the blade early                                 | An early order from a bidder he cannot name; he has named his price to no bloc                                      |
+
+Every envoy who waits at Lengwou wants a place near the front on the morning of the rite and fears the seating that shows what his house is worth. The merchant house at Yuwu that holds the bell wants its pawn redeemed and its holder named; Doja chooses which house pays.
+
 ## The Arcs
 
 The frame follows the year's end from the first frost to the rite, and each arc turns one strand of the contest.
@@ -123,6 +140,21 @@ The frame follows the year's end from the first frost to the rite, and each arc 
 5. **The independents and the rite.** At [[place-tsaigenfrg|The Forge of Tsaigen]] the smiths are being asked to begin a blade early, and at [[place-weworeefs|The Wewo Reefs]] a foreign survivor's letters wait on a lord's choice. At [[place-zojaishrn|The Summit Shrine of Zojai]] the envoys take their places at dawn, the bell sounds or does not, and the voice answers the Emperor or does not.
 
 The arcs run in any order, and each moves the contest whether or not the party finishes it. A party that carries one answer between two houses carries it past everyone else who has asked.
+
+## The Season Clock {#season-clock}
+
+The frame has no fixed day count. It runs in stages, and the table moves from one to the next when the story has used the last.
+
+| Stage                       | What happens without the party                                                                                                                  | What the party can still do                                                                              |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| The first frost             | The envoys gather at Lengwou. The sealed letter leaves for Hawu by way of the ferry. Zenjai and Wojai hear prices.                              | Take a commission from a bloc, carry the letter, or learn who has named what.                            |
+| Before the first snow       | The rice races to Buiwu. Henzo reads the Emperor's answer; what he does with it is for the Game Master to decide.                               | Carry or count the rice, or watch who reads the letter first.                                            |
+| The first snow              | The shoulder roads to the north close, with the granaries half empty. Zenjai's spears go to the house that fed him, or to neither.              | Reach the north by the roads still open, or bring Tsuiwo word of a load that will not arrive in time.    |
+| The weeks of cold           | The envoys wait in Lengwou's inns. The smiths of Tsaigen are asked to begin the blade early, and the letters on the Wewo Reefs wait to be read. | Find who ordered the blade, or reach the survivor's letters before the first house that wants them does. |
+| The eve of the rite         | The bell goes up Zojai with whichever house Doja lets redeem it, or stays in its strong-room. Retinues take their places.                       | Escort a retinue, or carry a house's bid for the bell.                                                   |
+| First light of the New Year | The bell sounds or does not. The envoys stand in the order the court has set, and the Ninwo answers the Emperor or the voice is late.           | Stand at the summit and see who is seated where.                                                         |
+
+The seating on the morning of the rite is the year's verdict. A stage the party skips still happens, and its result is on the mountain at first light.
 
 ## Ways In {#ways-in}
 

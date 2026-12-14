@@ -84,6 +84,22 @@ The priests of the Sanctuary
 [[being-hdlbrrnthrn|Head Librarian of Thirenae]] and the [[being-thrnrdrclrk|Clerk of the Thordimalon at Thirenae]]
 : The keeper of a library that has lost a book, and the clerk who speaks for the chapter's petition to close its presses of arcane theory.
 
+## Wants and Fears
+
+| Body                                                                | Wants                                                                    | Fears; what changes their behavior                                                                                            |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
+| The bench of arbiters                                               | A finding the city-states do not make a war of                           | A finding nobody believes, which is worth less than none; it gives its finding once, at the closing                           |
+| The priests of the Sanctuary                                        | The altar clean and the tablets undisturbed                              | A stained altar; they cleanse it only when the bench names who paid for the death                                             |
+| [[affiliation-athenikos\|Ghenthos]]                                 | The Games to go on, and its patron families' names kept clear            | The Games stopped and its patron families' names drawn in; its envoys answer questions with questions and offer their records |
+| [[affiliation-korinthea\|Marthelea]]                                | The guilty named by the book, and its judges' honor beyond question      | A verdict resting on a rumor that the temple has to overturn                                                                  |
+| [[affiliation-kostaros2\|Kostaros]]                                 | The bench to hear its envoys at last                                     | Being named guilty because it has no seat to answer from; its envoys are loud and the first to be shouted at                  |
+| [[affiliation-thyrenae\|Thirenae]], Pelagora, Kalidria and Theradon | The Games to go on and their own delegations unaccused                   | The delegations going home armed; the dead herald is one of theirs                                                            |
+| [[being-grnptrnkstrs\|Grain Patron of Kostaros]]                    | To know what became of her ship before the assembly of Kostaros asks her | A family in her city asking and being suspected                                                                               |
+| [[being-hdlbrrnthrn\|Head Librarian of Thirenae]]                   | The lost book found                                                      | The common assembly hearing the loss before the book is found                                                                 |
+| [[being-thrnrdrclrk\|Clerk of the Thordimalon at Thirenae]]         | The chapter's petition to close the presses of arcane theory heard       | The assembly refusing the petition                                                                                            |
+
+Every public body in the frame has to defend what it decides before people competent to judge it, so what each fears is a finding that cannot stand.
+
 ## The Arcs
 
 The frame gathers the three Helionis adventures and the season of war between them. The Games open it, and the rest run in any order.
@@ -94,6 +110,21 @@ The frame gathers the three Helionis adventures and the season of war between th
 4. **The book.** [[scenario-scndwtnsthrn|The Second Witness]] runs at Thirenae at any point in the year. A codex vanishes from the [[place-thyrnelbrry|Library of Thirenae]] the night before a student's find in it can be witnessed, and in seven days the common assembly hears the loss and the Order's petition. It asks the question the bench asks at the Sanctuary, in a library instead of a portico.
 
 Each arc moves the year whether or not the party finishes it, and each ends with a public body giving a finding the party has had the chance to shape.
+
+## The Season Clock
+
+The frame runs from the Games in Theldin to the closing of the sea lanes in Khemion. The stages follow the Hellád Calendar's months.
+
+| Stage                           | What happens without the party                                                                                                                                                              | What the party can still do                                                               |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| Theldin, the first day          | The herald is found dead on the altar steps at dawn. The priests postpone the oath, and the events run from noon with no truce sworn.                                                       | Search the portico, speak to the camps, or carry the priests' request to read the tablet. |
+| Theldin, the sixth day          | The bench gives its finding at the closing. The heralds swear the truce or leave unsworn. If the finding names no one who paid, the altar stays stained.                                    | Bring proof to the bench before it sits.                                                  |
+| After the closing               | The season the Truce allows for war opens. Heralds touch the Heralds' Stone before each war season. If the heralds left unsworn, no city-state is sure that a herald is safe on its ground. | Escort an ambassador across a field, or settle which side of the ridge a herald crosses.  |
+| Nikhtin, the lengthening nights | The last grain ship of the sailing year is three weeks late to Kostaros, and the assembly votes in ten days on taking the grain contract from the house whose ship it is.                   | Find the ship, or find who benefits from its lateness.                                    |
+| Any point in the year           | A codex vanishes from the Library of Thirenae the night before a student's find in it can be witnessed. In seven days the common assembly hears the loss and the Order's petition.          | Find the codex, or find a second witness.                                                 |
+| Khemion, the sea lanes close    | The year's last ships sail or do not. The next meeting opens with the bench asked for its finding on this year's death.                                                                     | Bring the year's findings to the next bench.                                              |
+
+Each arc moves the year whether or not the party finishes it, and each ends before a public body that cannot be ordered.
 
 ## Ways In {#ways-in}
 

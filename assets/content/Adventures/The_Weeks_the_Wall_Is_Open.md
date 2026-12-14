@@ -83,6 +83,37 @@ The stakes are a reign's succession, a road that pays more by the pound than any
 The bodies
 : The Martial Council and the Priestly Court, forty paces apart at Suryagarha; the customs-house and its clerks; [[place-pssshrines|the Pass-Shrines]], whose register is not a customs document; the Osket lineages and the Hvarn hearths; the smithing clans; the Sangra-fort's commander in the first of his three years; and the [[place-tantsouregin|Tantsou]] quarter, which hears what happens beyond the wall months before the south does.
 
+## Wants and Fears
+
+| Person                                     | Wants                                                                   | Fears; what changes their behavior                                                                                                   |
+| ------------------------------------------ | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| [[being-vkrbrvrjyr\|Vikrabir Virajyara]]   | His own son acclaimed in his lifetime                                   | A council undoing his acclamation with the next; he needs the far chieftains at Suryagarha, and they reach it only in the open weeks |
+| [[being-asvrshmbtn\|Asvari Shambatan]]     | The warden's fee kept in her clan's hand and out of the crown's         | The fee folded into the crown's token by whoever reigns next; her vote is wanted                                                     |
+| [[being-ishbdptkshn\|Ishobi Diptakshana]]  | The sighting brought down from the Surta temple before the councils sit | Crowning on the wrong day; she has set both reckonings side by side, and a court that errs asks whose it was                         |
+| [[being-viduliyadan\|Viduliya Danasur]]    | Her temple's east window glazed                                         | What a gift from either council buys in an acclamation year                                                                          |
+| [[being-nshng\|Nushang]]                   | The man she sold the road to dead before the window opens               | The road becoming known below the shrines; then her hearth is put out of the Osket                                                   |
+| [[being-ubrn\|Ubren]]                      | The road-holder's right on Suryadvar, which his hearth has withheld     | The knot beside the Eleven on his hearth's cord; if the frame from the ice is shown, he means to ask for the road again              |
+| [[being-krvlydbr\|Krivalaya Adibar]]       | His bows sent over the sixth road                                       | The shrines asking which guide took him                                                                                              |
+| [[being-tarvikatamrak\|Tarvika Tamraksha]] | The lease kept                                                          | A fall in the new faces; she holds the four letters and does not know whether the clans or the Collective answer for the men below   |
+| [[being-dlzhvrstn\|Delzh Vrestun]]         | The Sangra-fort supplied                                                | One hearth having taken Shikhalayan silver into its winter store, against a draw the council has not made                            |
+
+The Sangra-fort's commander wants the rest of his garrison back before the window closes, and he wants nothing said at Suryagarha about how many men were found.
+
+## The Season Clock
+
+The frame runs through one open season. The doors do not shut together, so the stages follow the passes.
+
+| Stage                     | What happens without the party                                                                                                                                         | What the party can still do                                                  |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| The thaw                  | The thaw brings a frame with a Collective seal out of the ice on the col. The man Nushang showed the road takes his first party over it.                               | Carry her request below the shrines, or find whose frame it was.             |
+| The open weeks begin      | The caravanserai under Suryagarha fills. The customs-house clerk dates each pass-token as he pleases. Both councils are called.                                        | Get a token dated, carry a gift, or learn which clerk is watched.            |
+| The far chieftains arrive | Vikrabir needs them at Suryagarha, and they can reach it only now. The Priestly Court refuses to sit for a living king's successor.                                    | Bring the sighting down from the Surta temple before the councils sit.       |
+| The Storm-Door's window   | The Storm-Door gives the shortest window of all before the monsoon cloud comes back onto the col. Where its window falls among the others is the Game Master's choice. | Cross it before the cloud, or move a caravan to another door.                |
+| The Copper-Door shuts     | The Copper-Door shuts a week before the Sun-Door. A caravan that has not crossed waits for the Sun-Door or a year.                                                     | Bring a caravan through in time, or get its pass-token redated.              |
+| The Sun-Door shuts        | The last caravan crosses or waits a year. The Sangra-fort has stood the season at thirty men. A new face in the Gorges may have fallen in.                             | Bring up the rest of the garrison, or give a witness of a fall to the clans. |
+
+The wall then stays closed for months, and what the open weeks did not settle waits a year. The hour for the acclamation falls in the closed season by the computed year and a day into the open season by the sighted one.
+
 ## Ways In
 
 1. **On the road.** A caravan master's pass-token is dated for the last week of the season, and he hires the party to get the date moved at the customs-house without his name on the request. The clerk who can move it has not named a price, and every clerk is watched in an acclamation year.

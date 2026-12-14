@@ -65,6 +65,35 @@ The stakes are the price of a season's cloth, who commands the only war-fleet in
 The bodies
 : The Moon House and its harbor officers; the Nine Houses; the Loom-Council of Vyalendra and its Dutsa; the Pilots' Shrena, whose charts are not sold; [[affiliation-mrchntclctvvdyr|the Merchant Collective]]'s house at the bar, which has the cargo and not the chart; the Khelathi factors' street; the Tantsou junk-masters; and the sabhra of [[affiliation-srvdmthjnpd|the Sarveda Mouth Janpoda]], whose anchorage dues at [[place-naughat|Naughat]] are argued after they are paid.
 
+## Wants and Fears
+
+| Person                                      | Wants                                                                     | Fears; what changes their behavior                                                                                     |
+| ------------------------------------------- | ------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| [[being-vjrtnsrntk\|Vajratan Sirnataka]]    | His confirmation before the temples of the coast                          | Another season unconfirmed; Vyalendra's offer would confirm him and cost his Maharava a lever the Moon House values    |
+| The Dutsa of Vyalendra                      | The galley hire fixed for three years at this season's rate               | The hire argued out and settled late, at Chendrapur's price                                                            |
+| [[being-priturajasam\|Prituraja Samudraya]] | The new hull built, and Senapavi Vikramada as her master                  | A yard bill drawn on a Collective letter against both coasters; he has not yet asked the man he wants                  |
+| [[being-darmejadar\|Darmeja Daranir]]       | To be first over the bar, and to see Senapavi and Prituraja's hull fail   | Losing the queue; he pays well to learn which hour the Maharava declares before the queue is drawn                     |
+| The Pilots' Shrena                          | The queue kept, and their charts unsold                                   | A master who buys the hour before their queue is drawn; the Tantsou junks lie outside the bar rather than take a pilot |
+| The Khelathi factors                        | Their walled street at Chendramukhva, with its own well and weights, kept | None the frame gives; the Vedyari houses have never found a way around their rates                                     |
+| [[being-jslvrdb\|Jasili Varidaba]]          | Crews made up at her counter in the eleven weeks of the season            | A season that opens late or short                                                                                      |
+
+Every master wants the first sailing given by the hour his own reckoning gives. The Ganoka gives it by the Reckoners' College's computed year, and the Purohata holds it by the Surta temple's sighting, a day later.
+
+## The Season Clock
+
+The rains close the coast for four months and then stop. The season that follows is eleven weeks at the Moon-Mouth, and the cargo is loaded, carried and sold inside it.
+
+| Stage                        | What happens without the party                                                                                                                           | What the party can still do                                                              |
+| ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| The rains' end               | The galley hire is argued and left unsettled. The commander is unconfirmed. The deep-water hull stands half built in the yard.                           | Carry the confirmation inquiry, or find the hull's keel timber, three months late.       |
+| The first sailing            | The Ganoka gives the hour by the computed year, and the Purohata holds it a day later by the sighting. The pilots draw the queue.                        | Learn which hour the Maharava declares before the queue is drawn.                        |
+| The bar                      | Hulls cross in the order of the pilots' queue, and the master first over the bar sells first.                                                            | Sign on a hull, or keep a master in his place in the queue.                              |
+| The weeks of the season      | Crews are made up at Jasili's counter. The long passage west is priced in Khelathi hands. The Collective's house at the bar may call in the yard letter. | Stand over the letter, or find the master who is carrying the cargo.                     |
+| Late in the season           | The Tantsou junks come round the eastern capes and lie outside the bar rather than take a pilot.                                                         | Carry a message to a junk-master, or collect a master's anchorage dues at his next port. |
+| The bar closes for the rains | A hull that missed the window winters where it lies at the owner's expense. The half-built hull is sold in the yard.                                     | Get a hull through before the bar closes.                                                |
+
+A hull that misses the window loses the year, and the stages after it are the same for everyone but the hulls that crossed.
+
 ## Ways In
 
 1. **On the deck.** The party signs on at the quay, where nobody asks to see a wrist. Darmeja wants to know which hour the Maharava declares before the pilots' queue is drawn, and pays well for it.
