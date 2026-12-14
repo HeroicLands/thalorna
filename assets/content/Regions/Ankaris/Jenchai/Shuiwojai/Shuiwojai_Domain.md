@@ -92,6 +92,16 @@ data:
   relations: {jenchaiempr: aligned, hojujaidmn: rival, rinjaidmn: aligned, tantsouempr: nemesis}
   packFolder: jenchai
   culture: jenchaiclt
+  events:
+    - id: succession
+      when: 620
+      kind: accession
+      depth: local
+      sources: [being-henzoshuiwo]
+      summary: >-
+        Shuiwojai Henzo becomes Dauzhwo of Shuiwojai at twenty-eight. In the years that follow he builds the largest fleet of the eight houses.
+      standing: attested
+      who: [{ref: being-henzoshuiwo, role: actor}]
 sohl: {system: {commonSkills: [jurthatlng]}}
 ---
 
