@@ -47,3 +47,6 @@ The villages and estate-towns
 
 [[place-linmut|Linmut]]
 : Selat capital
+
+[[place-secondcataract|The Second Cataract]]
+: The rapids round the island fortress

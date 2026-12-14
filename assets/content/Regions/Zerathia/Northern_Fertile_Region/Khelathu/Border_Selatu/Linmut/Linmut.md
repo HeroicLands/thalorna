@@ -58,3 +58,6 @@ The victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|
 
 [[affiliation-wethur|Faith of Weth'ur]]
 : Patron cult
+
+[[place-secondcataract|The Second Cataract]]
+: The rapids round the island

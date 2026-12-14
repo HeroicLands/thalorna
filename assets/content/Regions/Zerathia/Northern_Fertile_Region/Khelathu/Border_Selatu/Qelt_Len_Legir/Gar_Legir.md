@@ -9,6 +9,7 @@ data:
   banner: khelathubnr
   lore: []
   parents: [qeltlenlegirnome]
+  routes: [{to: qeltlen, bearing: N, mode: land, days: 1}]
   population: {actual: 3900}
   type: town
   market: local

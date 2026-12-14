@@ -8,6 +8,7 @@ tags: [mountain]
 data:
   lore: []
   parents: [cntrlrnfrsts]
+  borders: [{to: cataractcntry, bearing: N}]
   population: {actual: null}
   packFolder: centralrainforests
   notes: "The highland spurs above the northern edge of the Central Rainforests."
@@ -31,6 +32,9 @@ data:
 
 [[place-zumeleshrvr|The Zumelesh]]
 : the river its gorges feed
+
+[[place-cataractcntry|The Cataract Country]]
+: the dry river country to the north, below the gorges
 
 :::secret
 [[place-magarthubad|Magar-thubád]]

@@ -9,6 +9,7 @@ data:
   banner: khelathubnr
   lore: []
   parents: [zuzalulegulunome]
+  routes: [{to: zelzalu, bearing: S, mode: land, days: 1}]
   population: {actual: 5700}
   type: town
   market: regional
@@ -49,7 +50,7 @@ The garrison barracks hold the frontier army. [[place-zinhenzalu|Zinhen-Zalu]] h
 
 ## Government, Faith and Trade {#government-faith-trade}
 
-The toll-house and tribute-store tax everything that comes up from the south. [[place-yathlegulu|Yath-Legulu]], the portage town at the foot of the cataract, unloads the southern boats and carries their cargo around the rapids to the fortress's scales, and a southern boat with fever aboard is held at the rapids until its crew is cleared. The soldiers' pay is the coin the local markets run on. The war-god's cult is stronger here than anywhere in the empire.
+The toll-house and tribute-store tax everything that comes up from the south. [[place-yathlegulu|Yath-Legulu]], the portage town at the head of the cataract, unloads the southern boats and carries their cargo around the rapids to the fortress's scales, and a southern boat with fever aboard is held at the rapids until its crew is cleared. The soldiers' pay is the coin the local markets run on. The war-god's cult is stronger here than anywhere in the empire.
 
 ## Within the Walls {#within-the-walls}
 
@@ -68,3 +69,6 @@ The toll-house and tribute-store tax everything that comes up from the south. [[
 
 [[affiliation-borderselatu|The Border Selatu]]
 : Selat-class
+
+[[place-firstcataract|The First Cataract]]
+: The rapids the fortress commands
