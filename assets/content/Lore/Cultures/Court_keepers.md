@@ -102,3 +102,6 @@ An outsider sees a sacred tree hung with offerings, an old man or woman who spea
 
 [[place-slntclrng|The Silent Clearing]]
 : the place with no spirit
+
+[[lore-spiritcrts|The Spirit-Courts]]
+: what a court is, who keeps it and what happens there

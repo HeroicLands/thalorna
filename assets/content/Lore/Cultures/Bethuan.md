@@ -257,6 +257,9 @@ The sin is the Spadai. The realm takes boys young, unmakes them, binds them by o
 [[affiliation-empireakhlth|Empire of Au'Khelathu]]
 : the patron
 
+[[lore-placemen|The Place of Men]]
+: the law that makes every man the charge of a woman, and the account the realm gives for it
+
 ## Glossary {#glossary}
 
 Every Bethuan word and term of art these notes use, the [[skill-khelathlng|Khelathi]] loanwords among them.

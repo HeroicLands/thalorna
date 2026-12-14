@@ -103,6 +103,9 @@ To the **far south** lie the coasts of an unnamed ocean and whatever exists beyo
 [[place-oldhetos|The Old Hetos]]
 : the dry-stone enclosures of the southeastern highlands
 
+[[place-wstrnsvnh|Western Savannah]]
+: the dry country west of the Ruwozi, outside the Long Pact
+
 [[place-dryreach|The Dry Reach]]
 : the dry channel in Kolembozi country, whose diversion both clans of the war have asked the Fénjara to read
 
