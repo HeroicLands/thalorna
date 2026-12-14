@@ -195,6 +195,9 @@ ORDER BY name.full COLLATE NOCASE
 [[place-marchroad|The march road]]
 : the land route round the wall's western end
 
+[[place-vedyararoads|Roads and Rivers of Vedyara]]
+: travel times, closing seasons and encounter tables for the roads, the rivers and the crossings
+
 [[place-vandyabhumi|Vandyabhumi]]
 : the dry interior plateau
 

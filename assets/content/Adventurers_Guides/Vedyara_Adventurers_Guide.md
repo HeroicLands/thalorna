@@ -24,7 +24,7 @@ Follow the rivers into the [[place-rajepurjnpd|central plains]] and a village's 
 
 Away from the rivers, [[place-vandyabhumi|Vandyabhumi]] follows herds and watering rights across a dry plateau. Its ruined capital still stands beside the routes drovers use. Along the lower course of [[place-bharavarivr|the Bharava]], the pilgrim road enters [[place-bharavaban|Bharavaban]], forest held by temple estates, with no village assembly to speak for those who gather its products. Both places reward travelers who ask whose ground they cross and whose account of it they have heard.
 
-The monsoon changes the journey as much as a border does. It sets planting and pilgrimage seasons, fills the eastern and southern coasts with rain, and determines when ships sail. These roads cross one Vedyari world, but each calls for different guides, patrons, and dues.
+The monsoon changes the journey as much as a border does. It sets planting and pilgrimage seasons, fills the eastern and southern coasts with rain, and determines when ships sail. These roads cross one Vedyari world, but each calls for different guides, patrons, and dues. [[place-vedyararoads|Roads and Rivers of Vedyara]] gives each road's travel time, the season that closes it and what a party meets on the way.
 
 ## Who Holds Power
 
