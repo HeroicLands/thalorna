@@ -3,6 +3,7 @@ shortcode: embsydnvrtantsou
 name: {full: Embassy from Dúnavarre to Tantsou}
 type: scenario
 subType: adventure
+description: "The Dúnavarre Synod commissions an embassy to the Empire of Tantsou, and the opening adventure takes it to Péravel in the Kingdom of Élavendre, where a request for scholarly assistance puts its diplomatic standing at risk."
 tags: [gm]
 data:
   parents: []
