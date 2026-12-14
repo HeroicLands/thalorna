@@ -49,6 +49,9 @@ A stand of oaks on a grassy brow, set well apart, each trunk thick enough that t
 [[place-turash|Turash]]
 : a sealed passage in the mines of the range
 
+[[lore-hiveoakbee|Hive-Oak Bee]]
+: the black bee of the hollow oaks and its bitter honey
+
 # The Truth of Kladerash {#truth .secret}
 
 **The camp.** The brow is **Helluristo**, "the place of the green light under leaves", a summer camp of the [[lore-flksenali|Senali]], abandoned. A company of Senali came to the hill each year in the high summer, when the bees' comb is full, and slept on the open brow under the oaks. Over the years they opened hollows in the living trunks as the oaks grew and led the bark to heal round them, so that each tree became a stack of hives, and they took a share of the honey before they went on and left the bees the rest.

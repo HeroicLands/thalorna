@@ -174,3 +174,9 @@ To the veterans' children, who inherited the war's grievance along with its stor
 
 [[lore-hstrymdhln|The History of Viléria and Midhalión]]
 : The islands' centuries as a province and the war that ended them
+
+[[lore-wrecksponge|Wreck Sponge]]
+: the red sponge the divers cut from the wrecks in the island channels
+
+[[concoctiongear-harborsmoke|Harbor Smoke]]
+: the pipe mixture of the quays, lawful at one and contraband at the next

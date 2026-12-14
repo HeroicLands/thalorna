@@ -590,3 +590,8 @@ The Plague's Cure
 
 The Suicide's Inheritance
 : One of Harkis' few real friends among underworld figures—a woman named [Sylvara]{.name data-type="being/npc"} who operated as an information broker—takes her own life after a business failure, leaving Harkis as her sole named heir. Her estate includes not only significant wealth but documents and records of secrets known only to her—blackmail material on numerous figures throughout Viléria's underworld and legitimate circles. Sylvara left explicit instructions that Harkis should decide whether these secrets should be released, destroyed, or held in perpetuity. The decision he makes will shape politics and crime in Viléria for decades, and Harkis realizes he has suddenly been positioned as a figure of real power, a responsibility he never sought.
+
+## See Also
+
+[[concoctiongear-manyrootelect|Many-Root Electuary]]
+: the antidote paste the Apothecaries of Orzara compound under the guild's seal

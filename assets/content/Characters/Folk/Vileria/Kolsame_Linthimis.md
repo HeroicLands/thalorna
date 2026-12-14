@@ -104,3 +104,8 @@ The sweeps Kolsame orders to show the Veramus numbers fall on the stairs of peop
 
 **The Sand Beneath the Crust.** At the opening of the river-gate halls Kolsame commands the Watch picket. She holds the crowd for whoever the Veramus of the Grain names, and a party standing beside the granary-keeper stands where she will look first.
 :::
+
+## See Also
+
+[[concoctiongear-manyrootelect|Many-Root Electuary]]
+: the Apothecaries' sealed paste, whose counterfeits are sold outside the guild

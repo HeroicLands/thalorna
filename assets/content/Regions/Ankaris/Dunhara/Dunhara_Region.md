@@ -145,3 +145,9 @@ Amradad taxes the caravans that pass through its cities and spends the revenue o
 
 [[place-ankrscntnnt|Ankaris Continent]]
 : the parent continent
+
+[[lore-flradunhara|Flora of Dunhara]]
+: the wadi tear-tree whose resin goes north as Dunhari incense
+
+[[lore-palefloorsalt|Pale Floor Salt]]
+: the bitter salt the caravans cut from the Pale Floor

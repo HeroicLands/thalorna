@@ -221,6 +221,12 @@ The Cartographers' Guild rests on the same ethic in a smaller place: its seal ma
 [[skill-byzarnlng|Bizarian]]
 : the tongue and its vocabulary of agreement
 
+[[concoctiongear-wadiresin|Wadi Resin]]
+: the Dunhari incense inspected in the bazaars
+
+[[concoctiongear-terracegum|Terrace Gum]]
+: the Helionite chewing gum the League carries east and seals
+
 ## Glossary {#glossary}
 
 The full dictionary is in the [[skill-byzarnlng#dictionary|Bizarian Language]].

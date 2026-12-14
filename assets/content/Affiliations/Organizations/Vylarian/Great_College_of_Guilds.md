@@ -226,3 +226,8 @@ Across the strait the [[affiliation-vezakuni|Vezakuni]] goes unrecognized, and t
 - **The Danvar Charter Review.** The _rozimoi_ have begun a routine compliance review of the Danvar's guild charter. Such reviews are usually procedural, but this one has drawn the attention of the [Reformist Faction]{.name data-type="affiliation"}, and a sub-committee with Reformist members will conduct it. An adverse finding could in principle justify revoking the charter, though no one believes the revocation would be allowed to happen. The review's political outcomes may be large regardless.
 - **The Insulted Crown.** A senior Vilérian _therkalen_, on a routine inspection of the Tarvénian chapter, said publicly that the Aureldian governments are "honorary participants" and not full members of the Tevran. The remark was widely reported. The Tarvénian crown demands a formal disavowal and the Tevraks is preparing one, while the [Conservative Faction]{.name data-type="affiliation"} at the Vilérian court regards the disavowal as a humiliating concession. The _therkalen_'s career hangs on how the Tevraks handles it.
 - **The Withdrawn Recognition.** On a _rozimos_'s adverse finding, an Aureldian guild's seal-recognition has been temporarily suspended, so its masters can no longer seal work that other member territories will honor. The affected government has protested vigorously. The suspension is procedurally proper and politically explosive, and the Tevraks must decide whether to back the _rozimos_, override the finding or refer the matter to the full Council for political cover.
+
+## See Also
+
+[[concoctiongear-manyrootelect|Many-Root Electuary]]
+: the paste against poisons and fevers that the Apothecaries compound once a year in public at Orzara
