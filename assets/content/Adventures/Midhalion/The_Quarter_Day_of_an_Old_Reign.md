@@ -131,6 +131,26 @@ The stakes are a reign's succession, the credit of the whole west's clearing, an
 The bodies
 : [[affiliation-sorvan|The Imperial Guard]] and its watch-captains; the [[affiliation-seldan|Seldan]]; [[affiliation-tarmex|the Tarmeks Orzan]]; [[affiliation-citywatchorz|the City Watch]], veteran-staffed and scorned by the Guard; the houses of [[affiliation-mardovanes|Mardovanes]], [[affiliation-varkalenis|Varkalenis]] and [[affiliation-thalurates|Thalurates]]; the League's clerks at Elissara; and the society on the River Circle stair.
 
+## Wants and Fears
+
+| Person                                            | Wants                                                                                                         | Fears; what changes their behavior                                                                                     |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| [[being-zrmlshlrkls\|Zarmelas Helarkales]]        | The succession spent slowly                                                                                   | None stated; he has no cash and has adopted nobody                                                                     |
+| [[being-klvnsmrdvns\|Kolvenas Mardovanes]]        | To reign as his own man                                                                                       | A donative nobody will pay until the adoption is sealed; his brother's house will not pay until the adoption is sealed |
+| [[being-hlzrsvndrn\|Halzoras Vendaren]]           | The throne's paper honored whole                                                                              | None stated; the Guard favors him and he has promised a donative paid in Veldis silver                                 |
+| [[being-dlmrsvrklns\|Dalmeras Varkalenis]]        | The gods given their due, and the throne for that and for his house                                           | None stated                                                                                                            |
+| [[being-drvnsrlln\|Dorvanis Arelliani Septarius]] | His own family raised                                                                                         | None stated                                                                                                            |
+| [[being-amrzvlds\|Amarza Veldis]]                 | Her rider at every rollover: the auditors kept out of the chapter books and the throne's share of the fee cut | The throne defaulting, and the city burning                                                                            |
+| [[being-krznsthlrts\|Korzenas Thalurates]]        | The next rollover offered cheaper and without riders, and a daughter married to the next Orzas                | None stated                                                                                                            |
+| [[being-nthrsmrdvns\|Nethoras Mardovanes]]        | A duty on foreign grain, and the next Orzas owing the Grain House for bread                                   | None stated                                                                                                            |
+| [[being-mthszrtml\|Methisi Azeret'Mulu]]          | Returns, as Au'Khelathu instructs, and the throne's grain contract                                            | The hawks in the Seldan closing the Strangers' Row; he buys votes through the debts he holds to keep it open           |
+| [[being-mrndsvskln\|Marendos Vaskelen]]           | Trade free                                                                                                    | None stated                                                                                                            |
+| [[being-ylzmsmlvrts\|Yalzemas Molvarates]]        | The right to collect Hilen's land tax for ten years                                                           | None stated                                                                                                            |
+| [[being-mrznszlmrs\|Merzanas Zelmaris]]           | None stated                                                                                                   | Rents that fall due the day after pension day                                                                          |
+| [[being-rzmsplthn\|Razemos Pelthen]]              | The accession games promised to the Warrens' crowd                                                            | None stated                                                                                                            |
+| [[being-shttrkssm\|Shattar Kassumi]]              | The citizenship the paymaster promised                                                                        | None stated                                                                                                            |
+| [[being-trzmsbrkrts\|Torzemos Brakarates]]        | A reign that will not press the Ashen Temple                                                                  | Any claimant's promise to proscribe the Black Flame                                                                    |
+
 ## The Arcs
 
 The frame gathers three Orzara scenarios and points at the provinces, each turning one strand of the knot.
@@ -142,6 +162,21 @@ The frame gathers three Orzara scenarios and points at the provinces, each turni
 5. **The holy kingdom.** [[scenario-bxsldkngsrng|A Box Sealed with the King's Ring]] carries Nartun's quarrel, and the old blood's offer, to the Orzas's door.
 
 The arcs run in any order, and each moves the knot whether or not the party finishes it. A party that closes one gap opens another, because the house that pays for the closing names its price.
+
+## The Season Clock
+
+The frame runs through one season in Orzara. The notes fix two days, the quarter day and the day after pension day, and no calendar beyond them; they do not say how far pension day falls from the quarter day. The stages follow the pressures, and the order of the middle stages is the Game Master's.
+
+| Stage           | What happens without the party                                                                                                                                              | What the party can still do                                                                 |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| The quarter day | The throne borrows the silver that pays the pension, and the lenders ask a little more for it. Amarza Veldis gets her rider, or Korzenas Thalurates undercuts her.          | Take the leverage a house wants before the adoption is announced.                           |
+| The low river   | The river runs low at Ostenna, the reserve is opened, and the porters reach sand in the first hour. The throne buys grain on borrowed money.                                | Learn who sells first and at what price.                                                    |
+| Pension day     | A pay-hall comes up short. Sathemar Ardelen holds the queue with a promise he cannot keep, and the Irons and the Black Flame's preachers take something from the afternoon. | Put the veterans' queue back on its feet, or learn who closed the pay-hall's doors at noon. |
+| The day after   | The rents of Nerval fall due.                                                                                                                                               | Find a widow's token or a let stair.                                                        |
+| The donative    | The Guard Camp expects the donative on the day of the adoption, and more watch-captains lean toward the man who pays now.                                                   | Weigh a promise against coin in the cookshops.                                              |
+| The adoption    | The Orzas grows weaker, and the adoption is not yet made.                                                                                                                   | Carry a piece of leverage, a witness or a vote to the Heights.                              |
+
+The quarter day returns with a higher price on every roll-over. A party that closes one gap opens another, because the house that pays for the closing names its price.
 
 ## Ways In {#ways-in}
 

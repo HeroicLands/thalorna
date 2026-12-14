@@ -110,12 +110,42 @@ The stakes are whether the Confederation pays what it owes the people who won it
 The bodies
 : The Grand Council and its weighted votes; the three guilds; the Merazuni; the Commander of the Marines at the Strait Fortress, whose sergeants grew up in the Veterans' Quarter; the [[affiliation-shoalsbrthd|Shoals Brotherhood]]; and the Khelathi factorage on the Guild Quarter of Besikar, which holds the houses' notes.
 
+## Wants and Fears
+
+| Person                                  | Wants                                                                                                                                | Fears; what changes their behavior                                                            |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- |
+| [[being-rzznpddn\|Razzina Padduni]]     | A captain the whole coast would follow                                                                                               | None stated; she has stopped believing in petitions                                           |
+| [[being-zlmrzzn\|Zilmar Ezzinu]]        | Patience, and the veterans' petition carried to the Arch-Consul before every session                                                 | None stated                                                                                   |
+| [[being-nzzntrshn\|Nazzuna Tarshuni]]   | The Confederation to pay what it owes, in public                                                                                     | None stated                                                                                   |
+| [[being-zbzmjkdn\|Zabuzum Jakuduni]]    | None stated; he answers none of the offers                                                                                           | None stated; he is loyal to his crew before any cause                                         |
+| [[being-dlzrtndn\|Delzuru Tanaduni]]    | A League toll on every hull through the narrows, and the outlaws hired rather than hunted                                            | None stated                                                                                   |
+| [[being-trmnqzkn\|Tirmana Qizikuni]]    | An audit of the Merazuni's strongroom, a candidate for the Kubasum's chair, and the house outlasting the Confederation               | The other houses, who are tempted and wary about the council seats that pass to an heir       |
+| [[being-yshdyjkdn\|Yushuduya Jakuduni]] | None stated                                                                                                                          | None stated; Tirmana presses for an audit of the strongroom and has a candidate for her chair |
+| [[being-dnshkmn\|Danashu Kumuni]]       | A quiet year                                                                                                                         | None stated; he has promised the veterans' petition the first reading of the summer session   |
+| [[being-llmnblnn\|Ellamuna Balinuni]]   | The order of business bought before dawn by her steward                                                                              | None stated                                                                                   |
+| [[being-brshrskn\|Abarash Rusakuni]]    | A Vezakuni charter that makes the Design Yards a trade of their own, free of the League, so the house can sell its lines to any yard | None stated                                                                                   |
+
 ## The Arcs
 
 1. **The Review itself.** [[scenario-lstbtnrrws|The Last Boat Through the Narrows]] runs the month's last days in Yamuzel, the plots on Khamisar and the morning of the Review.
 2. **The receipts.** [[scenario-frmnspttn|The Freeman's Petition]] asks the party to carry the outlaws' claim into the Grand Council Hall.
 3. **The strait.** [[scenario-hllsndrfrtrs|The Hulls Under the Fortress]] crosses to the narrows from the Vilérian side, where the empire's hand and the League's toll meet.
 4. **The seats.** [[scenario-clsdroll|The Closed Roll]] follows the Qizikuni's letters, the audit and the treasury's missing clerk through Besikar.
+
+## The Season Clock
+
+The frame runs through the month before the Fleet Review, which Yamuzel holds on the fourteenth of Brazemandi. The notes give no other day in the month, so the stages follow the pressures and not the calendar, and the order of the first four is the Game Master's.
+
+| Stage              | What happens without the party                                                                                                                                                                     | What the party can still do                                       |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| The calls          | Au'Khelathu presses the houses for the war debt. The houses call in what the cities owe the Auric Compact sooner and dearer, and the calls fall on shopkeepers, fishermen and the veterans' halls. | Find a veteran's bond, or carry a message between halls.          |
+| The crates         | Crossbows, boarding pikes and Vilérian silver go into a Hitusuni warehouse under a Merchantry seal and out to the coves and the halls by night.                                                    | Learn where a crate goes, or take a crate's safe passage for pay. |
+| The plots          | The admirals' family clears the plots on Khamisar with marines who are veterans' sons.                                                                                                             | Be there when the plots are cleared, or count the boats.          |
+| The petition       | The veterans' petition is carried to the Arch-Consul before every session.                                                                                                                         | Carry the outlaws' claim into the Grand Council Hall.             |
+| The Review         | On the fourteenth of Brazemandi the veterans' boats come down the narrows at the tail of the line. Whether they close it depends on who is on the water and who has been warned.                   | Be on the water, or warn a captain.                               |
+| The summer session | The session opens a few weeks after the Review with the veterans' petition read first. The audit, the debt's interest, the toll and the indemnity wait on the order Danashu sets.                  | Press for the audit, or answer the Balinuni's second copy.        |
+
+The Compact learns three delivery dates and makes three arrests while the party does nothing.
 
 ## Ways In {#ways-in}
 

@@ -111,6 +111,21 @@ The stakes are who swears the terms at the stone, whether they are kept in the h
 The bodies
 : The council of mountain lords in the castle at Lezkora; the Court of Pleas and the Roll of Houses at Torvaleth; the Long Table at Durvolka; the owners' council and the Arbitrators at the Charter Hall; the Biltzarrath at Gaztorai; the brothers of the Sealed Word.
 
+## Wants and Fears
+
+| Person                                     | Wants                                                                                                                     | Fears; what changes their behavior                                                      |
+| ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| [[being-ularrekgarr\|Ularrek Garrundeta]]  | The terms of the crown kept, the hearth lit when he dies, and a successor who will not sell the mountains to the lowlands | Being remembered as the king chosen because no one else could win                       |
+| [[being-alzemozold\|Alzemo Zolduregi]]     | The crown back among Asturath's own, without being seen to hasten its coming                                              | The crown going to the king of Lyenrik, whose wealth would buy the electors             |
+| [[being-zenotholtr\|Zenoth Oltris]]        | To stand for the crown, with a free hand on Valthari's charter and the toll at Bruthena                                   | None stated; he prefers a record to an oath                                             |
+| [[being-ganothervo\|Ganoth Ervothandis]]   | A crown that stays solvent                                                                                                | The salt price and a harbor side at the Long Table that is learning to resent the crown |
+| [[being-orthemaiken\|Orthema Ikentsis]]    | None stated                                                                                                               | The houses that disagree with her using her house's trade against her                   |
+| [[being-elutsaribot\|Elutsar Ibotsena]]    | None stated                                                                                                               | Anyone who writes things down; he distrusts them                                        |
+| [[being-carengrvth\|Kárenna Graveth]]      | None stated                                                                                                               | Not knowing whether the High King's word or the lowland court's patronage is heavier    |
+| [[being-hiltheratsol\|Hilthera Tsoluregi]] | Lyenrik's answer to the free city                                                                                         | None stated                                                                             |
+| [[being-dalenavlrn\|Dálena Valaron]]       | None stated                                                                                                               | Her house's note and her crew's refusal, which pull her two ways                        |
+| [[being-gaztorogerd\|Gaztoro Gerdoiena]]   | The terms sworn, and the arrangement with the highlands kept                                                              | A candidate who offers the highlands a road, a gift or a muster promised in advance     |
+
 ## The Arcs
 
 The frame follows the season and points beyond its end, each arc turning one strand of the choosing.
@@ -122,6 +137,22 @@ The frame follows the season and points beyond its end, each arc turning one str
 5. **The hearth.** The arcs end at the stone. The party stands in the hall when the roll is written, in the city while the lords bargain between the days of voting, or at the foot of the climb when the heralds ride out.
 
 The arcs run in the order of the season or out of it, and each moves the choosing whether or not the party finishes it. A party that carries one fact up the road carries it past everyone else who has been asked.
+
+## The Season Clock
+
+The frame runs from the thaw that opens the plateau road to the first snow, with the hearth lit. It gives no calendar day, and nobody in it decides when Ularrek dies. The arcs run in the order of the season or out of it, so the order of the strike, the coast, the terms and the solstice meadow is the Game Master's.
+
+| Stage               | What happens without the party                                                                                                                                                                  | What the party can still do                                                       |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| The thaw            | The plateau road opens. Lowland lords send men up it one and two at a time, and the mountain lords count them at the gate.                                                                      | Carry a letter, a sum or a count of the lords' men up the road.                   |
+| The strike          | A company from the old king's own valley waits for a ship in Valthari. The strike ends when the council moves the share.                                                                        | Take the strike's two sides to the same table, or see the company aboard in time. |
+| The coast           | The Masters' Hall elects its three, and the harbor side hardens.                                                                                                                                | Learn who is buying a seat at the Masters' Hall.                                  |
+| The terms           | The terms in writing are read in the inns to lowland lords, and the mountain lords hear of them at the stone for the first time.                                                                | Carry the terms to a king who will not leave his rooms.                           |
+| The solstice meadow | The Biltzarrath hears a herald and a factor in the same hour.                                                                                                                                   | Learn whom a gift is meant to serve.                                              |
+| The hearth          | The old king stays in his rooms and the lords go on climbing. If the hearth goes out, the heralds ride to every lord who has a seat in the hall, and each finds the others already in the city. | Stand in the hall when the roll is written, or wait at the foot of the climb.     |
+| The first snow      | The season ends with the hearth lit or out, as the table chose.                                                                                                                                 | Carry one fact up the road before anyone else is asked.                           |
+
+The hearth stays lit while there is a High King and goes out when there is none, and the table chooses whether the heralds ride before the first snow.
 
 ## Ways In {#ways-in}
 

@@ -79,6 +79,19 @@ Three pressures run through the season:
 
 **The coast.** [[affiliation-cnclhrthm|The Council of Herthema]] keeps the roll that says who may take hire, and a captain who loses a season loses the council's goodwill. In [[place-valthari|Valthari]] the idle houses hold paper on half of Tarvénia, and [[being-kanarrektsuk|Kanarrek Tsukurreta]] of a valley company waits on its quay for a ship the seamen will not sail.
 
+## Wants and Fears
+
+| Person                                      | Wants                                                                                                                     | Fears; what changes their behavior                                                                                 |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| [[being-pramizamozk\|Prámiza Mozkarreta]]   | A contract kept to the letter, every word of it and nothing it does not say                                               | A clause that stops where she did not expect; she has her clerk read it again, slower, and tell her where it stops |
+| [[being-tharozozurg\|Tharozo Zurgaregi]]    | One good season: the remounts at Durvalis, the ransoms and the pasture beyond the saddle                                  | None stated                                                                                                        |
+| [[being-kaldrokanar\|Kaldro Kanarris]]      | The first crossing counted as the season's terms                                                                          | None stated                                                                                                        |
+| [[being-tergadanmiri\|Térgadan Mirindi]]    | The high pasture and the grove held under the Kindred Pact                                                                | A host on the shepherds' way, which is a host on the clan's ground                                                 |
+| [[being-randiramiri\|Rándira Mirindi]]      | The high pasture and the grove held under the Kindred Pact                                                                | A host on the shepherds' way, which is a host on the clan's ground                                                 |
+| [[being-tordimakalv\|Tordima Kalvezis]]     | A rite said over Malnebris                                                                                                | None stated                                                                                                        |
+| [[being-kanarrektsuk\|Kanarrek Tsukurreta]] | A ship from the quay                                                                                                      | A ship the seamen will not sail                                                                                    |
+| [[being-ularrekgarr\|Ularrek Garrundeta]]   | The terms of the crown kept, the hearth lit when he dies, and a successor who will not sell the mountains to the lowlands | Being remembered as the king chosen because no one else could win                                                  |
+
 ## The Arcs
 
 1. **The thaw: the yard and the bough.** The company camps in the baron's valley, the barons meet at Kemthoza, and a bough-carrier who should be back is not ([[scenario-greenbough|The Green Bough]]). The arc shows the table what the contract names, what it leaves out and how Prámiza reads the difference.
@@ -88,6 +101,20 @@ Three pressures run through the season:
 5. **The first snow: the reckoning.** The saddle closes. The host is home, or it is on the far side, or it is crossing by a road the contract does not name, and the clerk reads the last clause again. At [[place-herthema|Herthema]] the council counts the season, and the hook is [[affiliation-kraveldo|Kraveldo]]'s _The struck file-leader_.
 
 The arcs run in the order of the season. The first is a finished adventure, and the others are built from the hooks named in them.
+
+## The Season Clock
+
+The frame runs from the thaw to the first snow and gives no calendar day. Its stages follow the five arcs.
+
+| Stage           | What happens without the party                                                                                                                                                                                                                                 | What the party can still do                                                                                                           |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| The thaw        | The company camps in the baron's valley, the barons meet at Kemthoza, and a bough-carrier who should be back is not. The barons' men watch the coast company in the yard.                                                                                      | Learn what the contract names and what it leaves out, or find who struck the file-leader from the roll.                               |
+| The summer      | The host's road is the baron's to choose; the company keeps the letter of a contract that names the pass.                                                                                                                                                      | Take the company down Grumagando under the green bough's custom and hold the file it is given, or watch the cairn above Mirgon Lodge. |
+| The high summer | The company's pay, advanced by someone, comes into the open as the chest. In Valthari a house's note decides whether a pilot sails.                                                                                                                            | Ask who advanced the chest, or follow a house's note in Valthari.                                                                     |
+| The hearth      | If the table lets the old king die, a herald rides down the plateau road, the lords who have benches begin to climb, and the host's client is called away from the host the contract names. The company must give up one of its pass, its contract or its pay. | Carry word to the March, or keep the company's contract.                                                                              |
+| The first snow  | The saddle closes. The host is home, or on the far side, or crossing by a road the contract does not name, and the clerk reads the last clause again. At Herthema the council counts the season.                                                               | Bring the company back before the snow, or answer the council.                                                                        |
+
+The first host over the saddle is the baron's, and not by the war pass. If the party does nothing, the snow closes the saddle with the host on the far side and the company winters in the baron's valley on its captain's silver.
 
 ## Ways In {#ways-in}
 

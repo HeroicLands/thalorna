@@ -70,6 +70,19 @@ The stakes are who holds Belsaren when the season ends, whether its Tanevar vill
 [[being-branwldrgr|Branval Dorgal]] and [[affiliation-slntlncmpny|the Silent Talon]]
 : The mercenaries Tarlas hired before the party, quartered at Belsaren and failing. Branval's own house lost its lands in the vale, and he means to have them back.
 
+## Wants and Fears
+
+| Person                                                       | Wants                                                                                                       | Fears; what changes their behavior                                                                                                                                          |
+| ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[being-jarvelplnvr\|Jarvel al Pélanvri na Torvila Keravel]] | The vale quiet before anyone at court asks how it got that way                                              | His brother the Earl of Degavel wants the vale quiet before the Council of Peers sits, and the Count of Atavel asks in Council why the Pélanvri cannot keep their own roads |
+| [[being-tarlasplnvr\|Tarlas al Pélanvri na Belsaren]]        | The raids ended before the autumn                                                                           | The autumn, when his time to end the raids runs out                                                                                                                         |
+| [[being-diravekldrm\|Dirave al Kaldremis]]                   | The Tanevar given their old lord's justice                                                                  | None stated; he is growing desperate enough to spend the Tanevar to get it                                                                                                  |
+| [[being-kilanilvrl\|Kilan Ilovrel na Ilovren]]               | Belsaren given a new lord, which is the advice he offers the Marshal                                        | None stated                                                                                                                                                                 |
+| [[being-sateretrvl\|Satere Torvilis]]                        | None stated; he speaks for half the village                                                                 | Tarlas's hangings, which send Tanevar sons to the woods                                                                                                                     |
+| [[being-revotakrms\|Revota Kiramis]]                         | None stated; she speaks for half the village, the Provénzian minority who have done well under the new lord | A Tanevar majority who feed the outlaws                                                                                                                                     |
+| [[being-nilaratlgn\|Nilara Tolgen]]                          | To know why Ilovren's patrols are always late                                                               | None stated                                                                                                                                                                 |
+| [[being-branwldrgr\|Branval Dorgal]]                         | His house's lost lands in the vale back                                                                     | A company that is failing at Belsaren                                                                                                                                       |
+
 ## The Arcs
 
 The five adventures run in order, and each opens from what the one before it uncovers.
@@ -81,6 +94,21 @@ The five adventures run in order, and each opens from what the one before it unc
 5. **The shrine.** [[scenario-maulgashng|Maul of Gashang]]: the trapped cave, its guardian, the maul, and the choice of what to do with it.
 
 The first two can be played as one evening's adventure and its sequel, and they finish on their own. The last three need the first two behind them. A party that skips the village and goes straight for the relic meets the same people in a worse order.
+
+## The Season Clock
+
+The frame runs through one raiding season, from the first caravan of the spring to the battle-night vigil. It gives no calendar day. Its stages follow the raids, Tarlas's deadline and the Council.
+
+| Stage                   | What happens without the party                                                                                                                                                             | What the party can still do                                                    |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
+| The first caravan       | The outlaws strike as one band under a leader who seems to know every escort's orders. Tarlas answers with a hanging.                                                                      | Take Tarlas's silver, or ride with a convoy and learn who knows its orders.    |
+| The summer of raids     | The raids go on, and each hanging sends another Tanevar family's sons to the woods. The Silent Talon fails at Belsaren.                                                                    | Bait the outlaws on the Old South Road, or ask the village for the cave.       |
+| The cave                | Dirave's band holds the cave below the ridge, and the village does not talk.                                                                                                               | Assault the cave, or carry a Tanevar elder's message to the lord in the woods. |
+| Before the Council sits | The frame gives no date for the sitting. The Earl of Degavel wants the vale quiet before the Council of Peers sits, and the Count of Atavel asks why the Pélanvri cannot keep their roads. | Bring the Marshal results he can show the Council.                             |
+| The autumn              | Tarlas's time to end the raids runs out. He hangs the innkeeper, and the Tanevar of Belsaren go over to the outlaws to a family. The Marshal loses patience and gives Belsaren to Kilan.   | Find what the cave and the letter show before the Marshal decides.             |
+| The battle-night vigil  | The Forge's knights keep the vigil in the Blood Hills, and the Flame's keepers at the shrine are more numerous than they can remember.                                                     | Go into the blood-field, reach the shrine and choose what to do with the maul. |
+
+A party that skips the village and goes straight for the relic meets the same people in a worse order.
 
 ## Ways In {#ways-in}
 
