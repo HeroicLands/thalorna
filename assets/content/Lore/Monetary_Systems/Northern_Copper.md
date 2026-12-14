@@ -35,9 +35,9 @@ The Ardin figures are the reckoning the gear catalog uses. Raw lake copper runs 
 | [[miscgear-cuplate\|Embossed plate]]                   | The One Fire's Holders and Mound Houses | Rank, gifts, wagers, burial                             | 140              |
 | Throat plate, the copper of office (_tsikenha katiro_) | The Maple People's speakers             | Office; it passes to whoever the longhouses choose next | never sold       |
 | [[miscgear-bcopper\|Beaten plate]] (_lukwa_)           | The Cedar coast                         | Gifts and payments, given by weight at feasts           | 240              |
-| [[miscgear-cubell\|Cast bell]]                         | Southern make, across the desert        | A Holder's or a dancer's treasure                       | 60               |
+| [[miscgear-cubell\|Cast bell]]                         | Southern make, across the desert        | A Holder's treasure, or a great house's door bell       | 60               |
 
-A cast bell is proof of a southern smith, because no one in the north casts. The Turquoise People's cloud dancers wear them at the knee, and a few reach the One Fire's Holders, who prize them above anything made at home.
+A cast bell is proof of a southern smith, because no one in the north casts. The Turquoise People hang them on the storeroom doors of their great houses, and a few reach the One Fire's Holders, who prize them above anything made at home.
 
 ## Copper as Payment
 

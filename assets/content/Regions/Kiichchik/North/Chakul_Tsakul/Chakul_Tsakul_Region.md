@@ -12,7 +12,7 @@ data:
   population: {actual: 0}
   packFolder: chakultzakul
 
-# terran_analog: A deadly Mojave-like desert barrier spanning the California–Texas analog through northern Mexico; the Sonoran-like extent is intensified. Approximate comparison only.
+# terran_analog: a vast, deadly hot desert of salt flats, dunes and barren mesas, uninhabited, that filters a thin trade in light, precious goods between two civilizations; ruins of vanished builders
 ---
 
 ## Overview {#overview}

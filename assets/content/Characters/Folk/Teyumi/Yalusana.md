@@ -3,17 +3,17 @@ shortcode: yalusana
 name: {full: Yalusana}
 type: being
 subType: npc
-description: A clown of the Grandmother House who swept the plaza for dry hearts with a turkey feather on the last day of the rain dances, and whose chamber has had no corn since.
+description: A runner of the Grandmother House who recited the rain chief's own unkept promise beside his call for a Dry Search on the night of the opening, and whose company has had no corn since.
 tags: [generated]
 data:
   icon: icon-person
   templatePriority: null
   archetypes: [entertainer]
-  occupation: Clown
+  occupation: Runner
   lore: []
   culture: teyumiclt
   homes: [yaahosa]
-  affiliations: {teyumi: {rank: 2, office: pukiya}}
+  affiliations: {teyumi: {rank: 2, office: ponuyo}}
   gender: female
   species: humanflk
   born: "611.160"
@@ -42,57 +42,57 @@ Yalusana is a 28-year-old woman who stands 5'1" tall with a medium build. She ha
 
 # Dossier {#dossier}
 
-Yalusana, Moon Flame, is a clown (_pukiya_) of [[place-yaahosa|Grandmother House]], an initiate of the [[affiliation-teyumi|Turquoise People]] who dances among the cloud dancers in the rain dances and mocks, by name, whoever has misbehaved since spring. A clown's mockery is part of the rite, and nobody may answer it in the plaza.
+Yalusana, Moon Flame, is a runner (_ponuyo_) of [[place-yaahosa|Grandmother House]], a member of the runners' company of the [[affiliation-teyumi|Turquoise People]], who carries word along the straight roads and, on the night of the opening of the storerooms, gives back from the roof edge every promise made in her hearing since the last one, word for word, with who made it and whether it was kept. A runner's recitation is part of the rite, and nobody argues with it.
 
-This summer, on the last day of the rain dances, two clowns swept the plaza with a turkey feather, peering under the pots and the ladders for dry hearts, while a third followed them with a lump of quartz held to his eye and named every dog, every pot and every child he passed. Yalusana was one of the two with the feather, and the search was her idea. The rain chief, [[being-waimahalu|Waimahalu]], who has asked for a Dry Search at the canyon feast, laughed as he had to. He has not sent the clowns' chamber its corn.
+This summer, on the night of the opening, Yalusana recited the promise the rain chief, [[being-waimahalu|Waimahalu]], made at the last opening, that no town would go short while the canyon held corn, and then the words he said at the last canyon feast, that the company elders should search the towns for dry hearts. She said nothing of her own, as the rule requires. Waimahalu, who has asked for a Dry Search at the canyon feast, could not answer. He has not sent the runners' company its corn.
 
-She is twenty-eight, small, quick and very funny, and off the plaza she is shy. Her chamber is eating from its members' own stores, and some of its older members blame her for it. A party at the Grandmother House at feast time may find itself mocked by name in front of the whole canyon, which is an honor, and a party that helps her chamber through the winter finds her a loyal friend.
+She is twenty-eight, small, quick and exact, and off the roof edge she is shy. Her company is eating from its members' own stores, and some of its older members blame her for it. A party that makes a promise in her hearing at feast time hears it recited in front of the whole canyon, with whether it was kept, and a party that helps her company through the winter finds her a loyal friend.
 
 ## Background
 
-She was raised in the Grandmother House and entered the clowns' chamber as a girl because she could make the old women laugh. She has been a clown for most of her adult life, and the plaza knows her only as the clown who names people aloud.
+She was raised in the Grandmother House and ran her first stage of the north road as a girl, and the runners took her into their company because she could give back an old woman's whole bargain over seed corn a year after it was struck, without a word wrong. She has run the roads for most of her adult life, and the terraces know her best as the runner who never misses a promise.
 
 ## Psyche
 
 ### Personality
 
-Small, quick and very funny on the plaza, shy off it.
+Small, quick and exact on the roof edge, shy off it.
 
 ### Motivation
 
-She wants to dance at the canyon feast and make the whole plaza laugh at the Dry Search before the bear doctors begin it.
+She wants to recite at the canyon feast every promise the canyon houses made to the short towns at the last one, before the company elders begin the Dry Search.
 
 ### Strengths
 
-She mocks by name where no one may answer, and she thinks of the plaza jest first.
+She gives back promises by name where no one argues with her, and she remembers every word she hears.
 
 ### Weaknesses
 
-Her chamber is eating from its own stores because of her jest, and its older members blame her for it.
+Her company is eating from its own stores because of her recitation, and its older members blame her for it.
 
 ## Social
 
 ### Companions
 
-The clowns of her chamber, and the cloud dancers she dances among.
+The runners of her company.
 
-[[being-yalutseya|Yalutseya]], the house head, who like her wants the canyon feast to end without a Dry Search and decides who eats while the chamber lives on its own stores.
+[[being-yalutseya|Yalutseya]], the house head, who like her wants the canyon feast to end without a Dry Search and decides who eats while the company lives on its own stores.
 
 ### Patrons
 
-The clowns' chamber, which gives her the license to mock.
+The runners' company, whose rule that a runner repeats and does not add lets her recite a rain chief's promises.
 
 ### Enemies
 
-[[being-waimahalu|Waimahalu]], who has withheld the chamber's corn.
+[[being-waimahalu|Waimahalu]], who has withheld the company's corn.
 
 ### Affiliations
 
-- **[[affiliation-teyumi|Turquoise People]]**: Yalusana is a clown and an initiate of the clowns' chamber.
+- **[[affiliation-teyumi|Turquoise People]]**: Yalusana is a runner and a member of the runners' company.
 
 ## Plot Hooks
 
-1. **Mocked by name.** A party at the Grandmother House at feast time may find itself mocked by name in front of the whole canyon, which is an honor.
-2. **A winter's stores.** A party that helps Yalusana's chamber through the winter finds her a loyal friend.
-3. **The plaza laughing.** Yalusana asks the party to help her make the whole plaza laugh at the Dry Search before the bear doctors begin it.
-4. **The chamber's hunger.** Yalusana asks the party to put her chamber's hunger to [[being-yalutseya|Yalutseya]], and whether the house head feeds the chamber is the first thing she says in public.
+1. **Given back by name.** A party that makes a promise in Yalusana's hearing at feast time hears it recited in front of the whole canyon, with whether it was kept.
+2. **A winter's stores.** A party that helps Yalusana's company through the winter finds her a loyal friend.
+3. **The last feast's promises.** Yalusana asks the party to find the carriers of the far towns who heard what the canyon houses promised at the last feast, so that she can recite the whole of it before the company elders begin.
+4. **The company's hunger.** Yalusana asks the party to put her company's hunger to [[being-yalutseya|Yalutseya]], and whether the house head feeds the company is the first thing she says in public.

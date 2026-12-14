@@ -15,8 +15,8 @@ data:
     - {name: Field and canal, holds: "Corn, the field crops, the canals and the growing things."}
     - name: The house and the road
       holds: "The great houses, their rooms and stores, the roads, and the goods that travel on them."
-    - name: Chamber and rite
-      holds: "The sunken chambers, their offices, and the dances that call the rain."
+    - name: Company and rite
+      holds: "The work companies, the offices of the great house, and the rites that keep the stores and call the rain."
     - {name: Kin and town, holds: "Kin, clan and household, and a person's standing in a town."}
     - {name: Body and feeling, holds: "The body, the senses, health, needs and the passions."}
     - name: Everyday speech
@@ -30,7 +30,7 @@ data:
       gloss: "one who belongs to it, keeps it or does it"
       attaches: "added"
       attachesTo: [n]
-      examples: ["pelu > peluyo, an initiate of a chamber", "kwatu > kwatuyo, the southerner"]
+      examples: ["pelu > peluyo, a member of a work company", "kwatu > kwatuyo, the southerner"]
     - form: "-mi"
       gloss: "the people of it: a clan, or a whole people"
       attaches: "added"
@@ -65,7 +65,7 @@ data:
     - form: "omalo"
       class: n
       field: "Rain, sky and stone"
-      gloss: "a cloud; the dead come back as rain-bearers"
+      gloss: "a cloud"
       concept: cloud
       source: {kind: coined}
     - form: "muva"
@@ -833,71 +833,42 @@ data:
       source: {kind: coined}
     - form: "pelu"
       class: n
-      field: "Chamber and rite"
-      gloss: "a sunken ritual chamber, round and roofed, entered by a ladder through its roof"
+      field: "Company and rite"
+      gloss: "a work company of a great house: the people who keep one of its works together"
       source: {kind: coined}
-    - form: "halu"
-      class: n
-      field: "Chamber and rite"
-      gloss: "a dance; a rite danced in the plaza"
-      source: {kind: coined}
-    - form: "omaloyo"
-      class: n
-      field: "Chamber and rite"
-      gloss: "a cloud dancer, a masked dancer who stands for the cloud-dead"
-      built: ["omalo", "-yo"]
-      source: {kind: coined}
-    - form: "pukiya"
-      class: n
-      field: "Chamber and rite"
-      gloss: "a clown of the rites, who mocks wrongdoing in the plaza"
-      source: {kind: coined}
+    - {form: "halu", class: n, field: "Everyday speech", gloss: "a dance", source: {kind: coined}}
     - form: "pesatasi"
       class: n
-      field: "Chamber and rite"
+      field: "Company and rite"
       gloss: "a dry heart; one whose bitterness is held to keep the rain away"
       built: ["pesa", "tasi"]
       source: {kind: coined}
     - form: "pelumota"
       class: n
-      field: "Chamber and rite"
-      gloss: "a chamber elder, who leads the rites of a chamber"
+      field: "Company and rite"
+      gloss: "a company elder, who settles the quarrels of a work company and the sicknesses held to come from them"
       built: ["pelu", "mota"]
       source: {kind: coined}
     - form: "lumamota"
       class: n
-      field: "Chamber and rite"
-      gloss: "a rain chief, who keeps the rain rites of a town and orders its year"
+      field: "Company and rite"
+      gloss: "a rain chief, who orders a town's year and calls the opening of its storerooms"
       built: ["luma", "mota"]
       source: {kind: coined}
     - form: "waimayo"
       class: n
-      field: "Chamber and rite"
-      gloss: "a sun watcher, who reads the sunrise against a great house wall"
+      field: "Company and rite"
+      gloss: "a sun watcher, who reads the noon shadow of a great house across the stones of its plaza"
       built: ["waima", "-yo"]
       source: {kind: coined}
     - form: "peluyo"
       class: n
-      field: "Chamber and rite"
-      gloss: "an initiate of a chamber"
+      field: "Company and rite"
+      gloss: "a member of a work company"
       built: ["pelu", "-yo"]
       source: {kind: coined}
-    - form: "matsau"
-      class: n
-      field: "Chamber and rite"
-      gloss: "a bear, the healer and guardian painted on chamber walls"
-      source: {kind: coined}
-    - form: "matsauyo"
-      class: n
-      field: "Chamber and rite"
-      gloss: "a bear doctor, an initiate of the Bear chamber who sucks out sickness and names who sent it"
-      built: ["matsau", "-yo"]
-      source: {kind: coined}
-    - form: "pohiwa"
-      class: n
-      field: "Chamber and rite"
-      gloss: "a snake; the Water Serpent, who lives under the springs and lets the water out of the ground"
-      source: {kind: coined}
+    - {form: "matsau", class: n, field: Everyday speech, gloss: "a bear", source: {kind: coined}}
+    - {form: "pohiwa", class: n, field: Everyday speech, gloss: "a snake", source: {kind: coined}}
     - form: "pesayo"
       class: n
       field: "Kin and town"
@@ -5889,7 +5860,7 @@ data:
     - {name: Canyon of Houses, tongue: translation}
     - {name: Old Houses, tongue: translation}
     - {name: Year of Shut Doors, tongue: translation}
-    - {name: Far Rising, tongue: translation}
+    - {name: Door Moon, tongue: translation}
     - {name: tseyahesi, tongue: teyumi, kind: given, built: [tseya, hesi]}
     - {name: hepuluma, tongue: teyumi, kind: given, built: [hepu, luma]}
     - {name: omalohesi, tongue: teyumi, built: [omalo, hesi]}
@@ -5940,7 +5911,6 @@ data:
     - {name: kenuva soko, tongue: teyumi, kind: place, built: [kenuva, soko]}
     - {name: wahaula huvo, tongue: teyumi, kind: place, built: [wahaula, huvo]}
     - {name: luma ponu, tongue: teyumi, built: [luma, ponu]}
-    - {name: muva pohiwa, tongue: teyumi, kind: deity, built: [muva, pohiwa]}
     - {name: Grandmother House, tongue: translation}
     - {name: Door House, tongue: translation}
     - {name: Canal House, tongue: translation}
@@ -5949,10 +5919,7 @@ data:
     - {name: Canal Plain, tongue: translation}
     - {name: Cave Mesas, tongue: translation}
     - {name: Rain Road, tongue: translation}
-    - {name: Water Serpent, tongue: translation}
-    - {name: Grandmother Below, tongue: translation}
     - {name: Dry Search, tongue: translation}
-    - {name: Feeding the Serpent, tongue: translation}
     - {name: mehuhosa, tongue: teyumi, built: [mehu, hosa], gloss: the Storeroom House}
     - {name: sumihosa, tongue: teyumi, built: [sumi, hosa], gloss: the Cotton House}
     - {name: huvohosa, tongue: teyumi, built: [huvo, hosa], gloss: the Mesa House}
@@ -5968,7 +5935,7 @@ sohl:
 # terran_analog: "Hopi, of the Uto-Aztecan family: its syllable structure (open syllables, long vowels, a glottal stop between vowels), its weighting toward words of two and three syllables, and its leading sounds p, t, k, kw, m, n, l, s, h, w, y and v. Its long and falling vowels are reduced to the doubled vowels of the spelling guide, its front rounded vowel and uvular stop are left out, and none of its words is taken."
 ---
 
-The Teyumi Language is the tongue of the [[affiliation-teyumi|Teyumi]], the Turquoise People of the desert's northern rim. Fluency measures the range of what a speaker can say in it, from a southern trader's few dozen words of price and water to the speech of someone raised in a great house and taught the songs of a chamber. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+The Teyumi Language is the tongue of the [[affiliation-teyumi|Teyumi]], the Turquoise People of the desert's northern rim. Fluency measures the range of what a speaker can say in it, from a southern trader's few dozen words of price and water to the speech of someone raised in a great house and taught the songs of a company. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 ## Overview
 
@@ -6044,7 +6011,7 @@ A question opens with _ka_ or with one of the question words built on it: _kayo_
 
 ### Building Words
 
-Four endings make most of the built words. _-ni_ makes a noun of an act or a quality: _tauvo_, to see, gives _tauvoni_, a sight, and _pesa_, dry, gives _pesani_, drought. _-yo_ makes a person of a thing: _pelu_, a sunken chamber, gives _peluyo_, an initiate. _-mi_ makes a people or a clan: _teyu_, turquoise, gives _teyumi_. _-sa_ makes an ordinal of a number. Two nouns set side by side make a compound, the first saying which: _pelu_ and _mota_, head, give _pelumota_, a chamber elder.
+Four endings make most of the built words. _-ni_ makes a noun of an act or a quality: _tauvo_, to see, gives _tauvoni_, a sight, and _pesa_, dry, gives _pesani_, drought. _-yo_ makes a person of a thing: _pelu_, a work company, gives _peluyo_, a member of one. _-mi_ makes a people or a clan: _teyu_, turquoise, gives _teyumi_. _-sa_ makes an ordinal of a number. Two nouns set side by side make a compound, the first saying which: _pelu_ and _mota_, head, give _pelumota_, a company elder.
 
 ## Everyday speech
 
@@ -6052,21 +6019,19 @@ _Kawisa_ is the greeting at a door, and _nusan_ the word at parting. _Wita_ than
 
 _Ne ho tauvo_ means "I see you", and it is what a host says to a guest who has come a long way: the guest is seen, and so is safe. _Ka ho muva hila_ asks whether a guest will drink water, and it is asked before anything else. _Luma hakwe_, "the rain comes", is said when the first drops fall, and nothing else is said until the shower ends.
 
-_Ne wala_ is my house, and a man who says it means his wife's or his mother's, because the house belongs to the women. _Ema_ is mother and _yema_ father, _atai_ a child, _yaa_ a grandmother and _lotsa_ a grandfather. _Lowai_ is a clan, and every Turquoise speaker can name theirs.
+_Ne wala_ is my house, and a man who says it means the household he lives in, his wife's or his mother's, which belongs to its women either way. _Ema_ is mother and _yema_ father, _atai_ a child, _yaa_ a grandmother and _lotsa_ a grandfather. _Lowai_ is a clan, and every Turquoise speaker can name theirs.
 
 Numbers count by tens: _heta_, _tolai_, _vuna_, _keli_, _teni_, one to five; _tupa_ is ten, _tolai tupa_ twenty, _tauva_ a hundred. A number takes _-sa_ to give its place: _hetasa_, first, _kelisa_, fourth.
 
 ## Script and Literacy
 
-The Teyumi Language has no script. The Turquoise People count the days against marks pecked on the walls of the great houses and the cliffs, where a shaft of sunrise strikes a spiral on the morning of a festival, and they peck clan signs beside the roads and the springs. These marks name a clan or a day. None of them writes a word.
+The Teyumi Language has no script. The Turquoise People count the days by the noon shadow of each great house across a line of stones set in its plaza, and they cut clan marks on the doors of the storerooms and beside the roads and the springs. These marks name a clan or a day. None of them writes a word.
 
 The southern traders carry writing with them, and the Turquoise People have seen it for generations. No Teyumi has learned it, and the Keepers of the South Road prefer it that way: what passes through Kwatuhosa is counted in the Keeper's head, and nobody in the south holds a record of it.
 
 ## Naming Traditions
 
-A child is named by the women of its father's clan on the morning it is first shown to the sun, and the name is two words of the dictionary set together, most often a thing of the sky or the field and a thing it does: _Lumawesa_, rain walking, _Tseyahesi_, corn star. The name says nothing of the child and something of the clan that gave it. The clan itself comes from the mother, and is named with _-mi_ on the thing it keeps: the _Omalomi_ are the Cloud clan and the _Matsaumi_ the Bear clan.
-
-A person who is initiated into a chamber takes a second name there, used only inside the chamber and never told to an outsider. The first name is the one the town uses for life.
+A child is named by the house head on the day it first eats corn from its row of the storerooms, and the name is two words of the dictionary set together, most often a thing of the sky or the field and a thing it does: _Lumawesa_, rain walking, _Tseyahesi_, corn star. The name says nothing of the child and something of the house that fed it. The clan is the row of storerooms that feeds a person, nearly always the mother's, and is named with _-mi_ on the mark cut on its doors: the _Omalomi_ are the Cloud clan and the _Matsaumi_ the Bear clan.
 
 ### Name Lists
 
@@ -6078,7 +6043,7 @@ A person who is initiated into a chamber takes a second name there, used only in
 
 ## Teyumi Lexicon {#lexicon}
 
-A great house is _hosa_, its storeroom _mehu_, and the round chamber sunk into its plaza _pelu_. The rain is _luma_, a cloud _omalo_, and turquoise, rain made stone, _teyu_. This page is the word-hoard of the Teyumi: its words, the endings that build new ones, and the register of every name the setting gives the Turquoise People, their towns and their offices.
+A great house is _hosa_, its storeroom _mehu_, and the work company that keeps it _pelu_. The rain is _luma_, a cloud _omalo_, and turquoise, rain made stone, _teyu_. This page is the word-hoard of the Teyumi: its words, the endings that build new ones, and the register of every name the setting gives the Turquoise People, their towns and their offices.
 
 The Teyumi Language is unwritten, and the spellings on this page are the setting's one roman transcription of it. The tongue has no capital letters, so a word or a name stands here in lowercase; the prose of these pages capitalizes a name as it does any other.
 
@@ -6161,14 +6126,14 @@ WHERE language = 'thalorna-note-skill-teyumilng' AND field = 'The house and the 
 ORDER BY position
 ```
 
-### Chamber and rite
+### Company and rite
 
 Every office of a town is a word of this field or of the last: a head (_mota_) of something, or one who keeps it (_-yo_).
 
 ```sql
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss", built_text AS "Built from"
 FROM words
-WHERE language = 'thalorna-note-skill-teyumilng' AND field = 'Chamber and rite'
+WHERE language = 'thalorna-note-skill-teyumilng' AND field = 'Company and rite'
 ORDER BY position
 ```
 
@@ -6201,9 +6166,9 @@ ORDER BY position
 
 ## Making names {#making-names}
 
-**A person** carries two words set together, given by the father's clan: _lumawesa_ is _luma_, rain, and _wesa_, to walk. **A clan** is a word of the sky or the field with _-mi_: _omalomi_, the Cloud clan. **A place** names what it is or where it stands: Kwatuhosa is _kwatu_, the south, and _hosa_, a great house, the South House at the desert's edge, and _hosa oyala_ is the Canyon of Houses.
+**A person** carries two words set together, given by the house head who first feeds it: _lumawesa_ is _luma_, rain, and _wesa_, to walk. **A clan** is a word of the sky or the field with _-mi_: _omalomi_, the Cloud clan. **A place** names what it is or where it stands: Kwatuhosa is _kwatu_, the south, and _hosa_, a great house, the South House at the desert's edge, and _hosa oyala_ is the Canyon of Houses.
 
-**The people** are _teyumi_, the people of the turquoise, and the name these pages give them is the Turquoise People. The south calls them _Ishtem Tsul_, the Bear People, after the bears painted on their chamber walls.
+**The people** are _teyumi_, the people of the turquoise, and the name these pages give them is the Turquoise People. The south calls them _Ishtem Tsul_, the Bear People, after the Bear clan that keeps the South House, the first great house a southern trader reaches.
 
 ## Scope {#scope}
 

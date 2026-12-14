@@ -112,7 +112,7 @@ The beads are made on the islands, above all at [[place-shuqwil|Shuqwil]] on Bea
 
 Every price on the coast is counted in strands, and the count holds because the strands are checked. The astronomer-priests keep the [Measure of Kulaiwil]{.name data-type="lore/custom"}, a cord of exact length, and each town's counter brings the town's measuring cord to be checked against it at the [Holding of the Sun]{.name data-type="lore/gathering"} every midwinter. A counter whose cord is found short loses the office, and the short cord is cut in front of the gathered chiefs.
 
-Beads leave the coast in two directions. The [[affiliation-kelwanuk|Cedar People]] take them north, by trade and as the [Northern Strand]{.name data-type="lore/custom"}, and a Cedar chief gives them away at his feasts as he gives copper. The [[affiliation-teyumi|Turquoise People]] take them east over the mountains and a trail of desert springs, with abalone shell for their dancers, and pay in turquoise and cotton cloth. The coast has more beads than it had a generation ago and each strand buys a little less, and the island drillers complain of it.
+Beads leave the coast in two directions. The [[affiliation-kelwanuk|Cedar People]] take them north, by trade and as the [Northern Strand]{.name data-type="lore/custom"}, and a Cedar chief gives them away at his feasts as he gives copper. The [[affiliation-teyumi|Turquoise People]] take them east over the mountains and a trail of desert springs, with abalone shell for their runners, and pay in turquoise and cotton cloth. The coast has more beads than it had a generation ago and each strand buys a little less, and the island drillers complain of it.
 
 ## The Canoe Kin
 

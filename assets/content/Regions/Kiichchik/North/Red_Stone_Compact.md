@@ -88,7 +88,7 @@ The Rememberers recite one breach. A Mound House man of the One Fire killed a Gr
 
 ## The Council
 
-The council sits for as long as the quarrying lasts. Each nation sends delegates according to its own custom: the Maple People send two speakers their great council names each spring, the One Fire sends men of the Holders' house, the Grass People send whichever war leaders and society heads the bands agree on, the Turquoise People send great-house kinsmen and a chamber elder, and the Cedar People send a noble of the house that sits first on their coast, with a Speaker to talk for him.
+The council sits for as long as the quarrying lasts. Each nation sends delegates according to its own custom: the Maple People send two speakers their great council names each spring, the One Fire sends men of the Holders' house, the Grass People send whichever war leaders and society heads the bands agree on, the Turquoise People send great-house kinsmen and a company elder, and the Cedar People send a noble of the house that sits first on their coast, with a Speaker to talk for him.
 
 The council has no power to bind a nation. A delegate can promise only what home has agreed, and an agreement means only that each nation will do what it promised. What the council does well is talk. It settles quarrels between stone kin of different nations, hears the news each nation brings, names the next Keeper of the Quarry, and decides whether a danger to one nation is a danger to all. The Rememberers of the Maple People open every sitting by reciting the agreements of past councils, and much of the work of a session is arguing over what an old agreement meant.
 
