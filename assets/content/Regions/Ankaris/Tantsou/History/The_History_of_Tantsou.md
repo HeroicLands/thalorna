@@ -3,7 +3,7 @@ shortcode: hstrytantsou
 name: {full: The History of Tantsou}
 type: lore
 subType: history
-description: "A Game Master's reading history of the Empire of Tantsou in the order its years run, from the Great Convergence its calendar counts from, through the Elder peoples' wall, the opening of the oldest human record, the road west, the fourteen dynasties and the Secession of Jenchai, to the young Emperor's reign from 637 AF in the 255th Generation."
+description: "A Game Master's reading history of the Empire of Tantsou in the order its years run, from the Great Convergence its calendar counts from, through the Elder peoples' wall, the opening of the oldest human record, the road west, the fourteen dynasties and the Secession of Jenchai, to the young Emperor's reign from 637 AF."
 tags: [history, tantsou]
 data:
   culture: tantsouclt
@@ -221,11 +221,11 @@ data:
 
 The [[affiliation-tantsouempr|Empire of Tantsou]] has the longest written past of any human realm, and most of it is filed rather than told. The Bureau of Records can produce an emperor, a dynasty and a year for every reign since its first entry, and the Celestial Order can name the year the cosmos was first set in order. Between those two instruments stands a long silence that the empire treats as a matter of custody, and in that silence the Elder peoples keep an account of their own that the empire's archive does not hold. **The History of Tantsou** follows the dated record from the beginning the calendar counts from to the young Emperor's court, and closes each part on what it left.
 
-The years below are years of [[lore-commoncal|the Vilérian Calendar]], so that they read beside every other history of the world. Inside the empire a year is written two ways ([[lore-clndrstrlgy|Calendar and Astrology]]). Law and trade write it by the dynasty: each dynasty is its own era, counted from its founding, so that 640 AF is Year 372 of the Sileng Dynasty, and the reigning Emperor's year may be given beside it. A new reign changes only that regnal count, and a date of an older dynasty stays in its own era. The Tanchei write it by the [Celestial Calendar]{.name data-type="lore/calendar"}, which counts from the Great Convergence in Generations of twenty-seven years. The Convergence fell in 6239 BF, so a year before the Founding is the Celestial year 6,240 less its number, and a year after it is the Celestial year 6,239 more. The present, 640 AF, is the 6,879th year of the Convergence: the twenty-first year of the 255th Generation, the Year of the Golden Dragon, in the Descending phase, with six years left before the 256th opens.
+The years below are years of [[lore-commoncal|the Vilérian Calendar]] where the accounts give one, and a year an account gives only in the empire's own reckoning stays in that reckoning. Inside the empire a year is written two ways ([[lore-clndrstrlgy|Calendar and Astrology]]). Law and trade write it by the dynasty: each dynasty is its own era, counted from its founding, and 640 AF is Year 372 of the Sileng Dynasty, with the reigning Emperor's year given beside it. A new reign changes only that regnal count, and a date of an older dynasty stays in its own era. The Tanchei write it by the [Celestial Calendar]{.name data-type="lore/calendar"}, which counts from the Great Convergence, in 6239 BF, in Generations of twenty-seven years. The present, 640 AF, is the twenty-first year of the 255th Generation, the Year of the Golden Dragon, in the Descending phase, with six years left before the 256th opens.
 
 ## The Spine {#spine}
 
-Each line gives the Vilérian year, the Generation in which it falls, and the account the year rests on. A year that no Tantsou archive can give is marked _about_ and attributed to the people who hold it. The deepest dates are known only through the Elder peoples, who keep their own reckoning and do not share it.
+Each line gives the year as its account states it, in the Vilérian count where the account gives one, and the account the year rests on. A year that no Tantsou archive can give is marked _about_ and attributed to the people who hold it. The deepest dates are known only through the Elder peoples, who keep their own reckoning and do not share it.
 
 6239 BF, the first year of the first Generation
 : [[lore-greatcnvrg|The Great Convergence]], the zero of the Celestial Calendar and, the Celestial Order teaches, the first appointment under the Mandate of Heaven. It is held as revelation, and nothing in the mortal record touches it.
@@ -236,50 +236,50 @@ About 5300 BF, by the Khazari account
 Between about 5300 and about 2500 BF, by the Elder peoples' account
 : The Senali grow the living focus of [[place-tantsouwall|the Palewall]], and with the Khazari they engrave the sigils that carry its power, before the empire's dated record opens ([[affiliation-garngurazhld|Garn-guráz Hold]]). The empire's archive holds no year for it.
 
-About 2500 BF, about the 139th Generation
+About 2500 BF
 : [[lore-tantsoudyn|The Opening of the Tantsou Record]]: a clerk of the Bureau of Records enters a dynasty, an emperor and a year together, on a dynasty already reigning.
 
 About 2500 BF to 640 AF
 : Fourteen dynasties hold the Mandate in the record, from the [Chaiyan]{.name data-type="affiliation/lineage"}, on whose reign the archive opens, to the [Sileng]{.name data-type="affiliation/lineage"}, which holds it now. Four fall with a champion lost in the north, three are made by a coup and one by conquest, as The Dynasties below sets out.
 
-2427 BF, the sixth year of the 142nd Generation
+2427 BF
 : The Khazari city of [[place-khazarturn|Khazartúrn]] falls ([[lore-fallkhazturn|The Fall of Khazartúrn]]), and the Old Compact ends with it. Elsewhere in the world, but for one attempt on Eilwìth, the two Elder peoples have kept apart since, and in Tantsou they have not.
 
-About 1000 BF, about the 195th Generation
+About 1000 BF
 : Silk worth carrying west draws the first road across the Khazrin, and [[lore-towercities|the Tower Cities]] rise along it. Their league ends about 190 BF in [[lore-frstorqwnq|the First Orghunoq]].
 
-About 280 BF, about the 221st Generation, by the empire's own count
+About 280 BF, by the empire's own count
 : [[lore-jenchaiscs|The Secession of Jenchai]]. Neither archive gives the year.
 
-About 240 AF, the 240th Generation
+About 240 AF
 : By the Vedyari account an adventurer with Tantsou backing takes a few hundred men over the conch-door into the eastern janpodas of Vedyara, and a confederation army of the temple-republics drives him back ([[lore-conchdoor|The Conch-Door Incursion]]).
 
-269 AF, the first year of the 242nd Generation
+269 AF, Year 1 of the Sileng Dynasty
 : The Mandate passes to the Sileng after the fall of the champion [[being-doutuijingwo|Dou Tuijingwo]] brings down the [Jenyan]{.name data-type="affiliation/lineage"}.
 
-About 468 AF, the 249th Generation
+About 468 AF
 : [[lore-thrdorqwnq|The Third Orghunoq]] destroys [[place-qimod|Qiimod]] and never comes near enough to threaten the empire.
 
-About 633 AF, the fourteenth year of the 255th Generation
+About 633 AF
 : [[being-wogenhenzhuo|Wogen Henzhwo]] has bound the tribes of the Black Wilds to him ([[lore-wogenunion|Wogen's Union of the Black Wilds]]).
 
-634 AF, the fifteenth year
+634 AF
 : [[being-tuijawengyan|Tuija Wengyan]] wins a battle against a direct imperial order and is stripped of his rank and exiled; by the next year he is in revolt ([[lore-tuijarevolt|The Revolt of Tuija Wengyan]]).
 
-About 635 AF, the sixteenth year
+About 635 AF
 : Hard winters drive the united tribes south, and Wogen's riders come into the northern districts of Kwozheng.
 
-637 AF, the eighteenth year
+637 AF
 : The Retired Emperor, [[being-yanzhortrd|Yanzho]], withdraws, and the young Emperor, [[being-tengrauemp|Tengrau]], receives the Mandate in Year 369 of the Sileng Dynasty ([[lore-tantsouaccsn|The Young Emperor's Accession]]). The southern harvests fail that year and every year after ([[lore-southfamine|The Famine in the South]]).
 
-638 AF, the nineteenth year
+638 AF
 : The Earthshatter, the [Kwojen Touhwen]{.name data-type="lore/history"}, breaks the northwest, and the [[lore-chaizho|Chaizho]] come up out of its fissures.
 
-639 AF, the twentieth year, the third of the reign
+The third year of the young Emperor's reign
 : A river bursts its dikes, and the court asks whose filing has lapsed ([[lore-mandatehvn|Mandate of Heaven]]).
 
 640 AF, the twenty-first year of the 255th Generation
-: Year 372 of the Sileng Dynasty and the year after the third of the young Emperor's reign, which the Vilérian count makes the fourth, with famine in the south, a condemned general in the border provinces, a united steppe in the north and the Chaizho in the northwest, and six years remain before the 256th Generation opens.
+: Year 372 of the Sileng Dynasty and the year after the third of the young Emperor's reign, with famine in the south, a condemned general in the border provinces, a united steppe in the north and the Chaizho in the northwest, and six years remain before the 256th Generation opens.
 
 ## The Great Convergence, 6239 BF
 
@@ -315,7 +315,7 @@ By about 1000 BF the empire was old enough to have silk worth carrying west, and
 
 ## The Secession of Jenchai, about 280 BF
 
-The island province east of the strait broke away in a bloody war, led by the imperial governor from whom the Emperors of the Nine Mountains claim descent, and no imperial expedition has retaken it ([[lore-jenchaiscs|The Secession of Jenchai]]). In the nine centuries since, the two sides have not agreed on a word of it. The empire calls the islands a renegade province and has never recognized their sovereignty. The islanders hold that heaven withdrew its favor from the mainland and gave it to them, and offer their unbroken line of Emperors as proof, where the mainland's line has been broken by conquest and civil war. The date is the empire's own count of the stalemate, about the 221st Generation in the Celestial reckoning, and neither archive gives the year. The islands' side is told in [[lore-hstryjenchai|The History of Jenchai]].
+The island province east of the strait broke away in a bloody war, led by the imperial governor from whom the Emperors of the Nine Mountains claim descent, and no imperial expedition has retaken it ([[lore-jenchaiscs|The Secession of Jenchai]]). In the nine centuries since, the two sides have not agreed on a word of it. The empire calls the islands a renegade province and has never recognized their sovereignty. The islanders hold that heaven withdrew its favor from the mainland and gave it to them, and offer their unbroken line of Emperors as proof, where the mainland's line has been broken by conquest and civil war. The date is the empire's own count of the stalemate, and neither archive gives the year. The islands' side is told in [[lore-hstryjenchai|The History of Jenchai]].
 
 **What it left.** A perpetual low war at sea across [[place-easternstrt|the Eastern Strait]], with raids on the imperial coast and the occasional disaster in either direction.
 
@@ -400,31 +400,31 @@ The four champions took the places of fallen Elder lords of the old council of N
 
 The Bureau keeps a page for every reign, but the histories outside it name few Emperors. Each dynasty's era opens at Year 1 in the year the Mandate passed to it, and a reign is counted inside the era it falls in ([[lore-clndrstrlgy|Calendar and Astrology]]). Where no account names an Emperor or gives a reign's years, the table says so, and what a reign is remembered for is given in the accounts' own terms. Every row rests on the empire's own record alone.
 
-| Dynasty   | Emperor                                                          | Reign as the record states it                                                                                                     | Remembered for                                                                                                | Source                                               | Standing      |
-| --------- | ---------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- | ------------- |
-| Chaiyan   | not recorded; the last died with no son                          | founding not recorded; the archive opens in its reign about 2500 BF, and it ends about 2270 BF                                    | its clerks fixed the dynasty, the emperor and the year that every entry still carries                         | this history                                         | single source |
-| Rauchai   | not recorded; the last killed at the year's audit                | Year 1 of the Rauchai Dynasty, 2270 BF, to 1710 BF                                                                                | the longest dynasty in the record, which carried the register to the coasts                                   | this history                                         | single source |
-| Lazhwo    | the usurping Prince, not named; his son given Rwising in 1697 BF | Year 1 of the Lazhwo Dynasty, 1710 BF, thirteen years to 1697 BF                                                                  | the shortest house in the record, its filings refused and half the registers kept twice                       | this history                                         | single source |
-| Gwoleng   | not recorded                                                     | Year 1 of the Gwoleng Dynasty, 1697 BF, to 1477 BF                                                                                | its scholars fixed the classical tongue in the forms the treatises still use                                  | this history                                         | single source |
-| Kwizhen   | not recorded                                                     | Year 1 of the Kwizhen Dynasty, 1477 BF, to 1267 BF                                                                                | two Princes who quarreled at the gate, the best-known failed coup in the record                               | this history                                         | single source |
-| Rindou    | two Emperors, neither named; the second killed in 1222 BF        | Year 1 of the Rindou Dynasty, 1267 BF, forty-five years to 1222 BF                                                                | a house that began below the Princes, filed anew because the record has no form for an Emperor of the Wohou   | this history                                         | single source |
-| Lwozhi    | not recorded                                                     | Year 1 of the Lwozhi Dynasty, 1222 BF, to 992 BF                                                                                  | silk carried west and the first road across the Khazrin                                                       | this history                                         | single source |
-| Chenghen  | not recorded, but for the Houweng Emperor                        | Year 1 of the Chenghen Dynasty, 992 BF, to 467 BF                                                                                 | the second-longest dynasty, which held the Mandate for five hundred and twenty-five years                     | this history                                         | single source |
-| Chenghen  | the Houweng Emperor                                              | seventeen years, from Year 1 of the Houweng Emperor to his death in the seventeenth; the Chenghen years of the reign not recorded | his seventeen years, recorded in the Annal of Jenshou                                                         | [[lore-annaljenshou\|The Annal of Jenshou]]          | single source |
-| Tuimai    | not recorded; the first a Prince of the north                    | Year 1 of the Tuimai Dynasty, 467 BF, by conquest, to 367 BF                                                                      | the one dynasty made by conquest                                                                              | this history                                         | single source |
-| Leiyou    | not recorded                                                     | Year 1 of the Leiyou Dynasty, 367 BF, to 167 BF                                                                                   | the Secession of Jenchai                                                                                      | this history                                         | single source |
-| Chwenzhai | not recorded                                                     | Year 1 of the Chwenzhai Dynasty, 167 BF, to 39 AF                                                                                 | a Zhazho house that tried to take the palace with its own Wandwo and failed                                   | this history                                         | single source |
-| Haja      | not recorded; the last killed in the palace                      | Year 1 of the Haja Dynasty, 39 AF, twenty-eight years to 67 AF                                                                    | the house that took the throne by its sorcerers, never accepted by the Princes or the Celestial Ministers     | this history                                         | single source |
-| Jenyan    | not recorded                                                     | Year 1 of the Jenyan Dynasty, 67 AF, to 269 AF                                                                                    | its first Emperors restoring the registers the Haja had broken                                                | this history                                         | single source |
-| Sileng    | not recorded before the Retired Emperor                          | Year 1 of the Sileng Dynasty, 269 AF, reigning                                                                                    | its court at Zhowen, and one Prince's coup that failed under it                                               | this history                                         | single source |
-| Sileng    | [[being-yanzhortrd\|Yanzho]], the Retired Emperor                | accession not recorded; withdrew in 637 AF, Year 369 of the Sileng Dynasty                                                        | the steppe united and the general rose in the last years of his reign                                         | [[lore-tantsouaccsn\|The Young Emperor's Accession]] | single source |
-| Sileng    | [[being-tengrauemp\|Tengrau]], the young Emperor                 | from 637 AF, Year 369 of the Sileng Dynasty and the first year of his reign; reigning, past the third year                        | the famine and the Earthshatter in the first years of his reign, and the river that burst its dikes in 639 AF | [[lore-tantsouaccsn\|The Young Emperor's Accession]] | single source |
+| Dynasty   | Emperor                                                          | Reign as the record states it                                                                                                     | Remembered for                                                                                                        | Source                                               | Standing      |
+| --------- | ---------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- | ------------- |
+| Chaiyan   | not recorded; the last died with no son                          | founding not recorded; the archive opens in its reign about 2500 BF, and it ends about 2270 BF                                    | its clerks fixed the dynasty, the emperor and the year that every entry still carries                                 | this history                                         | single source |
+| Rauchai   | not recorded; the last killed at the year's audit                | Year 1 of the Rauchai Dynasty, 2270 BF, to 1710 BF                                                                                | the longest dynasty in the record, which carried the register to the coasts                                           | this history                                         | single source |
+| Lazhwo    | the usurping Prince, not named; his son given Rwising in 1697 BF | Year 1 of the Lazhwo Dynasty, 1710 BF, thirteen years to 1697 BF                                                                  | the shortest house in the record, its filings refused and half the registers kept twice                               | this history                                         | single source |
+| Gwoleng   | not recorded                                                     | Year 1 of the Gwoleng Dynasty, 1697 BF, to 1477 BF                                                                                | its scholars fixed the classical tongue in the forms the treatises still use                                          | this history                                         | single source |
+| Kwizhen   | not recorded                                                     | Year 1 of the Kwizhen Dynasty, 1477 BF, to 1267 BF                                                                                | two Princes who quarreled at the gate, the best-known failed coup in the record                                       | this history                                         | single source |
+| Rindou    | two Emperors, neither named; the second killed in 1222 BF        | Year 1 of the Rindou Dynasty, 1267 BF, forty-five years to 1222 BF                                                                | a house that began below the Princes, filed anew because the record has no form for an Emperor of the Wohou           | this history                                         | single source |
+| Lwozhi    | not recorded                                                     | Year 1 of the Lwozhi Dynasty, 1222 BF, to 992 BF                                                                                  | silk carried west and the first road across the Khazrin                                                               | this history                                         | single source |
+| Chenghen  | not recorded, but for the Houweng Emperor                        | Year 1 of the Chenghen Dynasty, 992 BF, to 467 BF                                                                                 | the second-longest dynasty, which held the Mandate for five hundred and twenty-five years                             | this history                                         | single source |
+| Chenghen  | the Houweng Emperor                                              | seventeen years, from Year 1 of the Houweng Emperor to his death in the seventeenth; the Chenghen years of the reign not recorded | his seventeen years, recorded in the Annal of Jenshou                                                                 | [[lore-annaljenshou\|The Annal of Jenshou]]          | single source |
+| Tuimai    | not recorded; the first a Prince of the north                    | Year 1 of the Tuimai Dynasty, 467 BF, by conquest, to 367 BF                                                                      | the one dynasty made by conquest                                                                                      | this history                                         | single source |
+| Leiyou    | not recorded                                                     | Year 1 of the Leiyou Dynasty, 367 BF, to 167 BF                                                                                   | the Secession of Jenchai                                                                                              | this history                                         | single source |
+| Chwenzhai | not recorded                                                     | Year 1 of the Chwenzhai Dynasty, 167 BF, to 39 AF                                                                                 | a Zhazho house that tried to take the palace with its own Wandwo and failed                                           | this history                                         | single source |
+| Haja      | not recorded; the last killed in the palace                      | Year 1 of the Haja Dynasty, 39 AF, twenty-eight years to 67 AF                                                                    | the house that took the throne by its sorcerers, never accepted by the Princes or the Celestial Ministers             | this history                                         | single source |
+| Jenyan    | not recorded                                                     | Year 1 of the Jenyan Dynasty, 67 AF, to 269 AF                                                                                    | its first Emperors restoring the registers the Haja had broken                                                        | this history                                         | single source |
+| Sileng    | not recorded before the Retired Emperor                          | Year 1 of the Sileng Dynasty, 269 AF, reigning                                                                                    | its court at Zhowen, and one Prince's coup that failed under it                                                       | this history                                         | single source |
+| Sileng    | [[being-yanzhortrd\|Yanzho]], the Retired Emperor                | accession not recorded; withdrew in 637 AF, Year 369 of the Sileng Dynasty                                                        | the steppe united and the general rose in the last years of his reign                                                 | [[lore-tantsouaccsn\|The Young Emperor's Accession]] | single source |
+| Sileng    | [[being-tengrauemp\|Tengrau]], the young Emperor                 | from 637 AF, Year 369 of the Sileng Dynasty and the first year of his reign; reigning, past the third year                        | the famine and the Earthshatter in the first years of his reign, and the river that burst its dikes in the third year | [[lore-tantsouaccsn\|The Young Emperor's Accession]] | single source |
 
-## The Young Emperor's Reign, the 255th Generation
+## The Young Emperor's Reign, from 637 AF
 
-The newest entries in the record are the Retired Emperor's withdrawal and the young Emperor's accession, in 637 AF, the eighteenth year of the 255th Generation, whose twenty-first year is the present. The troubles of the present time gathered around them: the steppe united and the general rose in the last years of the Retired Emperor's reign, and the famine and the Earthshatter belong to the first years of the new one.
+The newest entries in the record are the Retired Emperor's withdrawal and the young Emperor's accession, in 637 AF. The troubles of the present time gathered around them: the steppe united and the general rose in the last years of the Retired Emperor's reign, and the famine and the Earthshatter belong to the first years of the new one.
 
-**The accession.** The Retired Emperor, [[being-yanzhortrd|Yanzho]], withdrew from the throne, and the young Emperor, [[being-tengrauemp|Tengrau]], received the Mandate of Heaven in 637 AF, Year 369 of the Sileng Dynasty and the first year of his reign. The era is the Sileng's and goes on: a new reign begins a regnal count and nothing more, and the filings of the Retired Emperor's years stand in the record as they were entered ([[lore-tantsouaccsn|The Young Emperor's Accession]]). The reign is past its third year: in that year, 639 AF, a river burst its dikes, and the court's first question was whose filing had lapsed ([[lore-mandatehvn|Mandate of Heaven]]).
+**The accession.** The Retired Emperor, [[being-yanzhortrd|Yanzho]], withdrew from the throne, and the young Emperor, [[being-tengrauemp|Tengrau]], received the Mandate of Heaven in 637 AF, Year 369 of the Sileng Dynasty and the first year of his reign. The era is the Sileng's and goes on: a new reign begins a regnal count and nothing more, and the filings of the Retired Emperor's years stand in the record as they were entered ([[lore-tantsouaccsn|The Young Emperor's Accession]]). The reign is past its third year: in that year a river burst its dikes, and the court's first question was whose filing had lapsed ([[lore-mandatehvn|Mandate of Heaven]]).
 
 **The famine.** From 637 AF, the first year of the new reign, the southern rice harvests failed every year, and the granaries of [[affiliation-mwonouprv|Mwonou Province]] stood empty. The delta of [[affiliation-wongsenprv|Wongsen Province]] stayed green under the rain its Prince's water-gifted Wandwo call, and the dry provinces bought his rice at the price he named. Some at court say his sorcerers are behind the drought, and nobody has proven it ([[lore-southfamine|The Famine in the South]]). The same years saw the Prince of [[affiliation-doulwenprv|Doulwen Province]], [[being-chengzhodlwn|Chengzho]], rise at the young Emperor's side.
 

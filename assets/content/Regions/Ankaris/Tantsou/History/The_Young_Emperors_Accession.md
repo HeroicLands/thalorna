@@ -24,7 +24,7 @@ data:
         - {ref: affiliation-tantsouempr, role: actor}
 ---
 
-The young Emperor's accession is the newest entry in the record of the [[affiliation-tantsouempr|Empire of Tantsou]]. The Retired Emperor, [[being-yanzhortrd|Yanzho]], withdrew from the throne, and the young Emperor, [[being-tengrauemp|Tengrau]], received the [[lore-mandatehvn|Mandate of Heaven]] in 637 AF, the eighteenth year of the 255th Generation.
+The young Emperor's accession is the newest entry in the record of the [[affiliation-tantsouempr|Empire of Tantsou]]. The Retired Emperor, [[being-yanzhortrd|Yanzho]], withdrew from the throne, and the young Emperor, [[being-tengrauemp|Tengrau]], received the [[lore-mandatehvn|Mandate of Heaven]] in 637 AF.
 
 The year is Year 369 of the [Sileng]{.name data-type="affiliation/lineage"} Dynasty and the first year of the new reign. A new reign opens no era: the era is the dynasty's, and the Sileng count runs on unbroken, while the regnal count begins at one ([[lore-clndrstrlgy|Calendar and Astrology]]). The filings of the Retired Emperor's years stand in the chancellery on the shores of [[place-zhowen|Zhowen]] as they were entered, and nobody re-dates them.
 

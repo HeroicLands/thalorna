@@ -11,6 +11,7 @@ data:
     - kind: catastrophe
       depth: region
       when: 639
+      stated: {calendar: clndrstrlgy, text: "the third year of the young Emperor's reign"}
       summary: >-
         In the third year of the young Emperor's reign a river bursts its dikes, and the court's first question is not how many have drowned but whose filing has lapsed.
       standing: single-source
