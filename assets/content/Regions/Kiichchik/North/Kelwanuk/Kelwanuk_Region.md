@@ -6,6 +6,7 @@ subType: region
 description: "Western fjords, cedar rainforest and salmon rivers between the sea and a wall of volcanic peaks—the land of the Cedar People, on the far western coast of Northern Kì'ìch'chik."
 tags: [region]
 data:
+  borders: [{to: tikumanikrgn, bearing: N}]
   culture: kelwanukclt
   english: {demonym: "Cedar People", reading: "SEE-der PEE-pul", plural: "Cedar People"}
   lore: [kelwanukclt]

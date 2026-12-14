@@ -6,6 +6,11 @@ subType: region
 description: "The great grassland and its migrating herds, the river villages and the dry country beyond the mountains—the land of the Grass People, at the center of Northern Kì'ìch'chik."
 tags: [region]
 data:
+  borders:
+    - {to: kawiskakrgn, bearing: N}
+    - {to: osetakonargn, bearing: E}
+    - {to: tokchiaskargn, bearing: E}
+    - {to: teyumirgn, bearing: SW}
   culture: tenlayaclt
   english: {demonym: "Grass People", reading: "GRASS PEE-pul", plural: "Grass People"}
   lore: [tenlayaclt]

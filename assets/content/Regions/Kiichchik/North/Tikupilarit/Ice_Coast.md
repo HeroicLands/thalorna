@@ -6,6 +6,7 @@ subType: region
 description: "Low capes, cliff islands and a shallow sea that freezes every winter, on the far northwestern coast of Northern Kì'ìch'chik—the hunting shore of the Ice-Edge People."
 tags: [region]
 data:
+  borders: [{to: kelwanukrgn, bearing: S}]
   culture: tikupilaritclt
   english: {demonym: "Ice-Edge People", reading: "ISE-ej PEE-pul", plural: "Ice-Edge People"}
   lore: [tikupilaritclt]

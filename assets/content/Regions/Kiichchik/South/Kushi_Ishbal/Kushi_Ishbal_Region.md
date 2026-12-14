@@ -6,6 +6,7 @@ subType: region
 description: "The high altiplano of grassland, sacred lake and mountain passes that is the land of K'ushi Ish'bal, in Southern Kì'ìch'chik."
 tags: [region]
 data:
+  borders: [{to: ixbaltzakurgn, bearing: N}, {to: qapteltzaklrgn, bearing: S}]
   culture: southkiichchikclt
   lore: [southkiichchikclt]
   parents: [southkiichchik]

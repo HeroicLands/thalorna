@@ -6,6 +6,7 @@ subType: region
 description: "The great river valley, the old eastern ranges, and the swamps and shell coasts of the south—the land of the One Fire, in Northern Kì'ìch'chik."
 tags: [region]
 data:
+  borders: [{to: hanalxilanrgn, bearing: NE}, {to: tenlayargn, bearing: W}]
   english: {demonym: "Fire People", reading: "FIRE PEE-pul", plural: "Fire People"}
   lore: [tokchiliclt]
   parents: [northkiichchik]
@@ -51,7 +52,7 @@ The great towns of the One Fire are its mound towns, and each country has its ow
 
 ## Borders and Trade
 
-To the north the valley opens into [[place-hanalxilanrgn|Ha'nal Shi'lan]], the wooded river frontier the One Fire contests with the [[affiliation-osetakona|Maple People]]. To the west, across the river, the land rises into the grasslands of the [[affiliation-tenlaya|Grass People]], whose bands raid the western towns. Shell from the coast goes up the river to the heartland's engravers, copper comes down from the Maple People's lake country in trade and in plunder, and the few southern goods that reach the region come overland through the [[affiliation-teyumi|Turquoise People]].
+To the northeast the valley opens into [[place-hanalxilanrgn|Ha'nal Shi'lan]], the wooded river frontier the One Fire contests with the [[affiliation-osetakona|Maple People]]. To the west, across the river, the land rises into the grasslands of the [[affiliation-tenlaya|Grass People]], whose bands raid the western towns. Shell from the coast goes up the river to the heartland's engravers, copper comes down from the Maple People's lake country in trade and in plunder, and the few southern goods that reach the region come overland through the [[affiliation-teyumi|Turquoise People]].
 
 ## Current Situation {#present}
 

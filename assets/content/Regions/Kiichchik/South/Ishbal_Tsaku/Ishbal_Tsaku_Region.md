@@ -6,6 +6,7 @@ subType: region
 description: "Snow-crowned mountains, terraced highlands and jungle river valleys—the land of Ish'bal Tsa'ku, in Southern Kì'ìch'chik."
 tags: [region]
 data:
+  borders: [{to: kuxiixbalrgn, bearing: S}]
   culture: southkiichchikclt
   lore: [southkiichchikclt]
   parents: [southkiichchik]

@@ -6,6 +6,7 @@ subType: region
 description: "Toxic mineral flats, geothermal vents and storm-wracked scrubland—the land of Q'aptel Tsa'kul, the threshold of the southern wastes."
 tags: [region]
 data:
+  borders: [{to: kuxiixbalrgn, bearing: N}, {to: xelemixbalrgn, bearing: S}]
   culture: southkiichchikclt
   lore: [southkiichchikclt]
   parents: [southkiichchik]

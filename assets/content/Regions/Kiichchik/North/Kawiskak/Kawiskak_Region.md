@@ -6,6 +6,7 @@ subType: region
 description: "Spruce, rock, muskeg and ten thousand lakes between the northern grass and the treeline, with the barren grounds beyond—the land of the Spruce People, in Northern Kì'ìch'chik."
 tags: [region]
 data:
+  borders: [{to: tenlayargn, bearing: S}, {to: osetakonargn, bearing: SE}]
   culture: kawiskakclt
   english: {demonym: "Spruce People", reading: "SPROOSS PEE-pul", plural: "Spruce People"}
   lore: [kawiskakclt]
