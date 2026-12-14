@@ -128,6 +128,14 @@ The selat takes its cut of everything that passes: harbor-fees, customs, warehou
 
 Gar-Anlaghet is the empire's sea-gate, and in a short-flood year its harbor is where the empire finds out how much grain the world will sell it. The Halzi'a, who is first of the delta and richest in the empire, sends the throne the customs duty that the Overseer of the Sea-Gate collects and keeps the selat's own harbor fees. The Taruzelian factories and the foreign factors hold grain and are asking prices; the merchant families who run the selat buy and sell on both sides of the transaction. The Halzi'a lends the throne silver at interest and sends its tribute in the form of loans. He presses the Bethuan Trade-Houses, through the Gar-Hálzi correspondents, to sell their surplus, and the price he can get decides whether Galezkara is fed. The merchant-Halzi'a hold what the throne needs.
 
+[[being-zabegezu2|Zabegezu]] is the Halzi'a of Gar-Anlaghet. His seal-ring is missing, and his head housekeeper, [[being-mertlnlghkhl|Mertelu Anlagh'Khelesu]], is looking for it before he learns it is gone.
+
+:::secret
+A lamp-boy in Zabegezu's household works for a Taruzelian factor. He took the ring to an engraver in the foreign quarter to copy its seal; the engraver has not finished, and the ring remains outside the house. The factor intends to use the copy to seal a letter of credit in the Halzi'a's name before the Bethuan grain is sold.
+
+A party looking for the ring for [[being-mertlnlghkhl|Mertelu Anlagh'Khelesu]] can follow it to the engraver and decide what to do about the copy and the factor's intended letter.
+:::
+
 ## For the Worldbuilder
 
 Gar-Anlaghet is the empire's commercial nerve, and it plays like a great trading port anywhere: customs and smuggling, brokerage and fraud, foreign agents and merchant feuds, and constant friction between [[lore-khelathiclt|Khelathi]] customs men and Taruzelian factors who both want the trade on their own terms. The Halzi'a balances profit against the Gar-Au's suspicion that the delta is one bad harvest from selling out the empire. Adventures here are mercantile intrigue, dockside crime, insurance and cargo swindles, the theft and recovery of bonded goods, foreign espionage in the cosmopolitan quarters, and the dangerous question of who really controls the harbor-fees. Money, foreign goods and information are abundant. Grain, loyalty and any transaction without a cut taken somewhere are scarce.
@@ -139,6 +147,10 @@ Gar-Anlaghet uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]], but its harbor
 ## History {#history}
 
 **The Selat of Gar-Anlaghet** is one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Its seat, [[place-garanlaghet|Gar-Anlaghet]], records the same membership ([[place-garanlaghet#history|Gar-Anlaghet's history]]). The delta's recorded events are told in the histories of [[affiliation-selatchathu#history|Chathu]] and [[affiliation-selatkhelaga#history|Khelaga]].
+
+## Hooks {#hooks}
+
+- **The housekeeper's search.** [[being-mertlnlghkhl|Mertelu Anlagh'Khelesu]] asks a party to recover the Halzi'a's seal-ring and name whoever took it.
 
 ## See Also {#see-also}
 

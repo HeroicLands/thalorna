@@ -317,6 +317,18 @@ Beyond Bethua lies [[affiliation-okharis|Okharis]], an independent kingdom that 
 
 The [[affiliation-mtrrchybth|Matriarchy of Bethua]], the empire's partner on the shore, draws its grain from aqueducts instead of the flood, and its surplus is the only reliable one on the coast. The delta's merchant houses press the Bethuan Trade-Houses to sell it, and what Bethua decides sets the price of bread in the ports.
 
+Four reckonings in the empire's four classes do not close, and each is in a named officer's hands. [[being-khelansisgth|Khelansi Sa'Gathau]], the Halzi'a of the Capital Selat, has one granary that has given two different tallies in a month. [[being-zinurilsltr|Zinuri Les'Leretu]], the Overseer of the Granaries, seeks help independent of the Halzi'a to account for a figure in the capital's receipts before he signs the year's reckoning. [[being-gakhotigzt|Gakhoti Gul'Zetu]], the Overseer of the Sea-Gate, has a harbor-master reporting that the weights at one quay run light against his standard. [[being-anlaghergrq|Anlagher Gar'Raku]], the Commander of the Marches, has a garrison unpaid for two months, and says the pay left Balku on time.
+
+:::secret
+The gap the central bureaus guard is not all the flood's and not all the Halzi'a's. At the Gar-Au's private instruction, Khelansi enters small lots of Bethuan grain bought through the Genzet'Palu as the render of [[affiliation-selatyathlmt|the Selat of Yath-Lemet]], which never sent them; Gakhoti lands the grain duty-free at night, with the customs rolls entering the ships as ballast. A Halzi'a of the upper river keeps part of his render in his own sacks against a third bad year, and his scribes enter the sacks as the river's shortfall.
+
+Separately, Anlagher has paid his garrisons for two years from the crown's share of the Balku mines, and the reasons he sends the capital cover what he took.
+
+The capital's entries balance, but Zinuri cannot account for the credit to Yath-Lemet in his reckoning.
+
+**Hook: the credit nobody sent.** Zinuri hires strangers whom no Halzi'a owns to find where the grain credited to Yath-Lemet came from before he signs.
+:::
+
 ## History {#history}
 
 Khelathi history is counted in dynasties—ruling houses that rise, flourish and give way to successors. The empire has passed through unity and fragmentation many times, and the Khelathi regard the cycle with an equanimity that baffles younger civilizations: every collapse has ended in reunification under a new dynasty claiming the unbroken mandate of the gods. The reigning dynasty, the house of [[affiliation-zumeku|Zu'Meku]], has held the throne for two and a half centuries, and it is the latest in a line that runs back past reliable record.
@@ -364,6 +376,13 @@ The festival calendar
 ## Commerce and Currency
 
 The empire strikes no round coin. Its temples attest weight-pieces of copper, silver and gold in gezan and qelu units, and the Gar-Hálzi temple-treasuries do the banking. A familiar sealed piece passes at face value; unfamiliar metal is weighed and assayed.
+
+## Hooks {#hooks}
+
+- **The granary counted by hand.** [[being-khelansisgth|Khelansi Sa'Gathau]] asks a party outside the bureaus to count the granary whose two tallies disagree.
+- **The unsigned reckoning.** [[being-zinurilsltr|Zinuri Les'Leretu]] seeks people independent of the Halzi'a to account for a figure in the capital's receipts before he signs.
+- **The light stones.** [[being-gakhotigzt|Gakhoti Gul'Zetu]] asks a party to re-weigh a quay's stones before the harbor-master does.
+- **The garrison's two months.** [[being-anlaghergrq|Anlagher Gar'Raku]] asks a party to find where the garrison's missing pay went.
 
 ## See Also
 

@@ -106,8 +106,12 @@ The seat is [[place-yathleteru|Yath-Leteru]], where the Halzi'a keeps court and 
 
 Selat-Leteru has few people and many shrines, and in a failing-flood year the shrines are the selat's busiest trade. Pilgrims come to the marsh-temples of Uzn'era to ask for renewal, and they bring offerings of grain that the temple estates store and feed them from. The Halzi'a's revenue is the pilgrims' boat-fares and lodgings, which are up, and the temple estates' offerings, which are also up. He sends the throne a tribute in the incense and oils the shrines make, and he says the pilgrims eat the grain. The smallest of the delta selatu is the one that has gained.
 
-:::secret {title="The temple granaries"}
+[[being-igurethelqet|Igu Reth'El'Qetu]], the Halzi'a, wants the pilgrims to keep coming to the marsh-temples, since their boat-fares and offerings are the selat's living.
+
+:::secret
 The Halzi'a keeps the offered grain. He has no army and no ambition, and he hopes the throne does not notice that the pilgrims eat less than the granaries receive.
+
+A party tracing the offerings can compare what the granaries receive with what the pilgrims eat, then decide whether to bring the surplus to the throne's attention or protect [[being-igurethelqet|Igu Reth'El'Qetu]]'s secret.
 :::
 
 ## Commerce and Currency {#commerce}
@@ -117,6 +121,10 @@ Selat-Leteru uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The local chap
 ## History {#history}
 
 **The Selat of Selat-Leteru** is one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. The delta's recorded events are told in the histories of [[affiliation-selatchathu#history|Chathu]] and [[affiliation-selatkhelaga#history|Khelaga]].
+
+## Hooks {#hooks}
+
+- **The pilgrims' grain.** [[being-igurethelqet|Igu Reth'El'Qetu]] tells the throne that the pilgrims eat the grain the temple estates store, while the boat-fares and the offerings both rise.
 
 ## See Also {#see-also}
 
