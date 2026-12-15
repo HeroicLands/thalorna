@@ -71,7 +71,7 @@ sohl: {system: {commonSkills: [ekpelulng]}}
 
 ## Overview {#overview}
 
-The Luwala Tribe is four bands of [[lore-luwandoclt|Luwando]] who hold the lower reach of the [[place-luwagbasa|Luwa Gbasa]], the Dark River, below the drowned plain. Its seat is [[place-luwalacamp|Luwala Camp]], the last river camp on the black water. Every boat that goes up the river meets the Luwala first. The tribe has no town, so its urban share is zero.
+The Luwala Tribe is four bands of [[lore-luwandoclt|Luwando]] who hold the lower reach of the [[place-luwagbasa|Luwa Gbasa]], the Dark River, below the drowned plain. Its seat is [[place-luwalacamp|Luwala Camp]], the last river camp on the black water. Every boat that goes up the river meets the Luwala first. The tribe has no town and lives in its river camps.
 
 ## How It Is Led {#how-it-is-led}
 

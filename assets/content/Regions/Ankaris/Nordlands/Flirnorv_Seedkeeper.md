@@ -27,7 +27,7 @@ Flirnorv is a broad, slow-spoken man of forty-eight with a farmer's hands, a bea
 
 # Dossier {#dossier}
 
-Flirnorv Seedkeeper is the steward of harvests of [[place-hvulgdal|Hvulgdal]]. [[being-hlaskynda|Jarl Hlaskinda]] has given him authority over the management of her lands' harvests: when the fields are sown, what is stored against the winter, and what goes to market.
+Flirnorv Seedkeeper is the steward of harvests of [[place-hvulgdal|Hvulgdal]]. [[being-hlaskynda|Jarl Hlaskinda]] has put her harvests in his hands, and he decides when the fields are sown, what is stored against the winter and what goes to market.
 
 A farmer of the dale with a quarrel over seed-corn or a share of the threshing takes it to Flirnorv before the jarl, and the dale accepts his word on it. He keeps the seed-corn store under the jarl's hall, and the byname comes from the key to it.
 

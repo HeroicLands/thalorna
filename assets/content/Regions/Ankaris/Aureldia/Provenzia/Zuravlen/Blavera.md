@@ -25,17 +25,17 @@ like this; [[place-palnebris|Palnebris]] is the exception that gets talked about
 
 ## The Manor
 
-- **Demesne.** Around sixty hectares in three great fields, worked in rotation—winter grain, spring
+- **Demesne.** Around a hundred and fifty acres in three great fields, worked in rotation—winter grain, spring
   grain, fallow—with the fallow grazed and dunged.
 - **Tenancies.** Some forty-five holdings in scattered strips across the fields, held by labor service
   and rent in grain. The arrangement is old, intricate and understood by everyone born to it.
 - **Banalities.** The lord's **mill** on the river and the lord's **oven**. Both are resented in the
   ordinary way and neither is seriously contested.
 - **The fold.** Blavera's own flock is folded on the fallow at night, which is where its yields come
-  from. Its surplus dung is sold up the valley, and this is Blavera's quiet second income.
-- **Orchard.** Perhaps four hectares, dried in the baron's yards at [[place-elthrembis|Eltrembis]] like everybody else's.
-  Enough to matter in a good year and not enough to ruin the manor in a bad one, which is precisely
-  the point.
+  from. Its surplus dung is sold up the valley, and this is Blavera's second income.
+- **Orchard.** Perhaps ten acres, dried in the baron's yards at [[place-elthrembis|Eltrembis]] like everybody else's.
+  Enough to matter in a good year and not enough to ruin the manor in a bad one, and it is kept
+  that size on purpose.
 
 ## Officers and Custom
 
@@ -47,7 +47,7 @@ and the fold.
 
 When frost takes the blossom, Palnebris borrows and Blavera eats. In such years grain prices in the
 barony rise sharply and Blavera's lord becomes, briefly and unaccustomedly, an important man—a
-reversal that has caused more trouble in Zuravlen's history than any outside enemy.
+reversal that has caused trouble in Zuravlen more than once.
 
 ## The Quarrel {#present}
 

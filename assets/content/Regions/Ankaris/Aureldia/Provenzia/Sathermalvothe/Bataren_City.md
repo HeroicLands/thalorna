@@ -34,7 +34,7 @@ manner if no longer in law.
 Bataren is none of that. It faces the **open ocean**, trades with [[place-elavendre|Élavendre]],
 [[place-eilwith|Eilwìth]] and the northern seas beyond, and takes its money from fish, timber, northern
 furs and freight the south has no interest in. Two roads carry that trade north. By sea, its ships coast up to [[place-portaelion|Port Aelion]] in two days. By land, [[place-darvenaroad|the Darvena Road]] leaves its landward gate for [[place-liranel|Liranel]], five days through the deep wood of [[place-darvena|Darvena]], and it is the chief trade road between the two kingdoms. South, the road of the northern coast runs to [[place-harivrencity|Hárivren]] and the highway south. Its weather is gray where the south is bright. Its
-building is heavy and low. A Provénzian from [[place-valarencity|Válaren]] finds Bataren cold in every sense and says so.
+building is heavy and low. To the Provénzians of [[place-valarencity|Válaren]], Bataren is cold in every sense.
 
 ## The Élavendren
 
