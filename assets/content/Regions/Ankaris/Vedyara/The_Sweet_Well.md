@@ -13,7 +13,7 @@ data:
   packFolder: vedyara
 ---
 
-[Madukupa]{.name ref=place-madukupa lang="vedy"}, the sweet well, is a limestone rise in the broken foothills a day's ride north of [[place-marchroad|the march road]], with a fort on its crown and a well inside the fort. Of all the wells under the end of [[place-graznmntns|the Grazian Mountains]], the Grazian wall, this one has never run low. The drought that emptied every well within forty miles left it brimming, and the caravan-masters who water at it say the water is faintly sweet, like a honey-rinse. The fort around it is the seat of a **Samonta** of [[affiliation-bhumipal|Bhumipal]], who holds the well and a hundred horse of the Maharava and charges nothing for water.
+[madukupa]{.name ref=place-madukupa lang="vedy"}, the sweet well, is a limestone rise in the broken foothills a day's ride north of [[place-marchroad|the march road]], with a fort on its crown and a well inside the fort. Of all the wells under the end of [[place-graznmntns|the Grazian Mountains]], the Grazian wall, this one has never run low. The drought that emptied every well within forty miles left it brimming, and the caravan-masters who water at it say the water is faintly sweet, like a honey-rinse. The fort around it is the seat of a **Samonta** of [[affiliation-bhumipal|Bhumipal]], who holds the well and a hundred horse of the Maharava and charges nothing for water.
 
 ## What Is Said of It
 

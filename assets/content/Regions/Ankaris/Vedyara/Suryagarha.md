@@ -18,7 +18,7 @@ data:
   notes: "The fortress-capital of Shikhalaya, built across the throat of Suryadvar—citadel, customs-house and caravanserai, full for two months of the year and garrisoned for twelve."
 ---
 
-[Suryagarha]{.name ref=place-suryagarha lang="vedy"} (40,000) is built on the road and not beside it. It is the capital of the kingdom of [[affiliation-shikhalaya|Shikhalaya]] and stands across the throat of [[place-suryadvar|Suryadvar]], the greatest of the northern passes, so that there is no way up onto the wall by that crossing, and no way down off it into [[place-vedyarargn|Vedyara]], that does not go beneath the walls. The city exists because of that one fact and would not otherwise be where it is.
+[suryagarha]{.name ref=place-suryagarha lang="vedy"} (40,000) is built on the road and not beside it. It is the capital of the kingdom of [[affiliation-shikhalaya|Shikhalaya]] and stands across the throat of [[place-suryadvar|Suryadvar]], the greatest of the northern passes, so that there is no way up onto the wall by that crossing, and no way down off it into [[place-vedyarargn|Vedyara]], that does not go beneath the walls. The city exists because of that one fact and would not otherwise be where it is.
 
 The site is a shelf of rock where the gorge narrows to something a wall can be thrown across, with the terraced valleys falling away south behind it and twenty days of ice above it to the fork. Everything the city eats comes up the terrace road. Everything it is rich from comes down the pass.
 

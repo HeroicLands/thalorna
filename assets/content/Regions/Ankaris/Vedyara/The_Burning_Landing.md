@@ -14,7 +14,7 @@ data:
   packFolder: vedyara
 ---
 
-[Dahanaghat]{.name ref=place-dahanaghat lang="vedy"}, the burning landing, is a broad stone stair on the north bank of [[place-sarvedarivr|the Sarveda]], a mile above [[place-naughat|Naughat]] where the river bends, and it is where the dead of the [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]] are carried to be burned. A household that lives within a day's cart of it brings its dead here. Beside the stair stands the janpoda's temple of the passage, and the river carries away what the pyres leave.
+[dahanaghat]{.name ref=place-dahanaghat lang="vedy"}, the burning landing, is a broad stone stair on the north bank of [[place-sarvedarivr|the Sarveda]], a mile above [[place-naughat|Naughat]] where the river bends, and it is where the dead of the [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]] are carried to be burned. A household that lives within a day's cart of it brings its dead here. Beside the stair stands the janpoda's temple of the passage, and the river carries away what the pyres leave.
 
 ## What Is Said of It
 

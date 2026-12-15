@@ -8,7 +8,7 @@ tags: [river, sacred, inland]
 data: {lore: [], parents: [rajepurjnpd], population: {actual: null}, packFolder: vedyara}
 ---
 
-[Olurtaran]{.name ref=place-olurtaran lang="vedy"}, the ford of the restless dead, is a wide gravel crossing of the upper reaches of [[place-mahanodi|the Mahanodi]] above the fields of [[place-rajepurjnpd|Rajepur]], and the oldest _shorukshetra_ (blood-field) in [[place-vedyarargn|Vedyara]] that anyone can date. About 300 BF a king of [[lore-mhndkngdm|Mahanodi]] destroyed a rising of the upper-river villages here and forbade the pyre to the dead ([[lore-unburnford|the Unburned Ford]]). Some thousands lay through a monsoon with no conch, no lamp and no fire, and the way behind them never closed.
+[olurtaran]{.name ref=place-olurtaran lang="vedy"}, the ford of the restless dead, is a wide gravel crossing of the upper reaches of [[place-mahanodi|the Mahanodi]] above the fields of [[place-rajepurjnpd|Rajepur]], and the oldest _shorukshetra_ (blood-field) in [[place-vedyarargn|Vedyara]] that anyone can date. About 300 BF a king of [[lore-mhndkngdm|Mahanodi]] destroyed a rising of the upper-river villages here and forbade the pyre to the dead ([[lore-unburnford|the Unburned Ford]]). Some thousands lay through a monsoon with no conch, no lamp and no fire, and the way behind them never closed.
 
 ## The Two Banks
 
@@ -26,7 +26,7 @@ So the upper river keeps its rules. Nobody crosses after sunset. A drover who mu
 
 ## Who Comes
 
-- The [Agmi-pantra]{.name ref=affiliation-agmipantra lang="vedy"}, once in every twelve years, for the [Night of the Kindled Road]{.name data-type="lore/gathering"} at the autumn equinox: every Flame-priest within reach lights his vessel into one fire on the east bank.
+- The [agmi-pantra]{.name ref=affiliation-agmipantra lang="vedy"}, once in every twelve years, for the [Night of the Kindled Road]{.name data-type="lore/gathering"} at the autumn equinox: every Flame-priest within reach lights his vessel into one fire on the east bank.
 - **Scholars of the six kings** from [[place-rajepur|Rajepur]], who want to stand where the chronicle's first count against the line was made.
 - **Drovers** who need the crossing, and who keep to the rules.
 

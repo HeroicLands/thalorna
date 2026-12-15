@@ -14,7 +14,7 @@ data:
   government: triyangagorvasutka
 ---
 
-[Himashila]{.name ref=place-himashila lang="vedy"} lies at the head of [[place-chandrprbh|Chandraprabhava]], on the shelf where [[place-chandrmahi|the Chandramahi]] comes out of the ice under [[place-suryashkhr|Suryashikhar]]. It is one piece, about the size of a cart, without a seam or a crack anywhere on it. Its upper face swells and hollows in long true runs, more like the whorl of a conch opened out than like anything built, and there is no ornament on it, no straight edge and no square corner.
+[himashila]{.name ref=place-himashila lang="vedy"} lies at the head of [[place-chandrprbh|Chandraprabhava]], on the shelf where [[place-chandrmahi|the Chandramahi]] comes out of the ice under [[place-suryashkhr|Suryashikhar]]. It is one piece, about the size of a cart, without a seam or a crack anywhere on it. Its upper face swells and hollows in long true runs, more like the whorl of a conch opened out than like anything built, and there is no ornament on it, no straight edge and no square corner.
 
 ## What It Is Like
 

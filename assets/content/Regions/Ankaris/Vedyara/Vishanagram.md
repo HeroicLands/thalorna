@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-[Vishanagram]{.name ref=place-vishanagram lang="vedy"} (720) is the horn and sinew village below the fort, in the [[place-danurkotjnpd|Danurkot Janpoda]], and the soaking-pits make it a village to approach with the wind in your favor. It supplies the bowyers their facings and backings, the horn and sinew that give a Danurkot bow its strength.
+[vishanagram]{.name ref=place-vishanagram lang="vedy"} (720) is the horn and sinew village below the fort, in the [[place-danurkotjnpd|Danurkot Janpoda]], and the soaking-pits make it a village to approach with the wind in your favor. It supplies the bowyers their facings and backings, the horn and sinew that give a Danurkot bow its strength.
 
 ## The Village {#the-village}
 

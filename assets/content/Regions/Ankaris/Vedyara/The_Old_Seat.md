@@ -8,7 +8,7 @@ tags: [hill, pilgrimage, ruin]
 data: {lore: [], parents: [rajepurjnpd], population: {actual: null}, packFolder: vedyara}
 ---
 
-[Puranastan]{.name ref=place-puranastan lang="vedy"}, the old seat, is a terraced hill above the upper reaches of [[place-mahanodi|the Mahanodi]] on the pilgrim road to [[place-mahaprbhva|Mahaprabhava]]. The villages of the upper river call it the ancestor's seat and graze goats on it. Their legend is that the first kings of [[lore-mhndkngdm|Mahanodi]] sat here before they moved to [[place-rajepur|Rajepur]] in 480 BF, and were hallowed on an altar that stood on the top terrace.
+[puranastan]{.name ref=place-puranastan lang="vedy"}, the old seat, is a terraced hill above the upper reaches of [[place-mahanodi|the Mahanodi]] on the pilgrim road to [[place-mahaprbhva|Mahaprabhava]]. The villages of the upper river call it the ancestor's seat and graze goats on it. Their legend is that the first kings of [[lore-mhndkngdm|Mahanodi]] sat here before they moved to [[place-rajepur|Rajepur]] in 480 BF, and were hallowed on an altar that stood on the top terrace.
 
 [[place-rajavalilib|The Rajavali Library]] does not record it. The kingdom's chronicle begins its count at Rajepur, and where the kings kept their seat before then is a question the library leaves open. Puranastan is legend and not record, and Rajepur's scholars say so when they are asked.
 

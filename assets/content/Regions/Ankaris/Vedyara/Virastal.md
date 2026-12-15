@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-[Virastal]{.name ref=place-virastal lang="vedy"} (680) is the lineage village of **Sentija** households on the hill above the ford, in the [[place-danurkotjnpd|Danurkot Janpoda]]. Born to arms, its men owe service in the host, and when the sabhra calls the muster they come down off the hill in greater numbers than any other village sends.
+[virastal]{.name ref=place-virastal lang="vedy"} (680) is the lineage village of **Sentija** households on the hill above the ford, in the [[place-danurkotjnpd|Danurkot Janpoda]]. Born to arms, its men owe service in the host, and when the sabhra calls the muster they come down off the hill in greater numbers than any other village sends.
 
 ## The Village {#the-village}
 

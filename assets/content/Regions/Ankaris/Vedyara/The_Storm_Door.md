@@ -15,7 +15,7 @@ data:
   packFolder: vedyara
 ---
 
-[Meghadvar]{.name ref=place-meghadvar lang="vedy"}, the storm-door, is the westernmost of the six crossings of [[place-sthrnwall|the Southern Wall]]. It climbs under [[place-meghashkhr|Meghashikhar]] out of the north-western marches and comes down thirty days later among the southern edge-towns of the [[place-khzryndsrtrgn|Khazrin]].
+[meghadvar]{.name ref=place-meghadvar lang="vedy"}, the storm-door, is the westernmost of the six crossings of [[place-sthrnwall|the Southern Wall]]. It climbs under [[place-meghashkhr|Meghashikhar]] out of the north-western marches and comes down thirty days later among the southern edge-towns of the [[place-khzryndsrtrgn|Khazrin]].
 
 Nobody holds its throat. There is no fortress on this road, no customs-house and no toll: the [[affiliation-svapnasarisameja|Svapnasari-sameja]] keeps a shrine-tower at the summit that says the blessing over a caravan and takes what is offered, and beyond that the door is open to whoever can get a guide.
 

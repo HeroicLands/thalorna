@@ -8,7 +8,7 @@ tags: [inland, frontier]
 data: {lore: [], parents: [vandyabhumi], population: {actual: null}, packFolder: vedyara}
 ---
 
-[Gajastal]{.name ref=place-gajastal lang="vedy"}, the elephant ground, is the long slope of coarse grass where [[place-vandyabhumi|Vandyabhumi]]'s plateau comes down to the plain of [[place-mahanodi|the Mahanodi]]. About 190 AF the coalition of [[affiliation-gomarga|Gomarga]] and the river kingdom of [Purnatir]{.name data-type="affiliation/polity"} met here with their war-elephants, both lines broke, and the dead were left to the rains ([[lore-fieldelephnt|the Field of Elephants]]). It is the second _shorukshetra_ (blood-field) in [[place-vedyarargn|Vedyara]], and the shallowest: a recurrence, slight, and wide.
+[gajastal]{.name ref=place-gajastal lang="vedy"}, the elephant ground, is the long slope of coarse grass where [[place-vandyabhumi|Vandyabhumi]]'s plateau comes down to the plain of [[place-mahanodi|the Mahanodi]]. About 190 AF the coalition of [[affiliation-gomarga|Gomarga]] and the river kingdom of [Purnatir]{.name data-type="affiliation/polity"} met here with their war-elephants, both lines broke, and the dead were left to the rains ([[lore-fieldelephnt|the Field of Elephants]]). It is the second _shorukshetra_ (blood-field) in [[place-vedyarargn|Vedyara]], and the shallowest: a recurrence, slight, and wide.
 
 ## What Is There
 

@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-[Puranagram]{.name ref=place-puranagram lang="vedy"} (410) is a village a mile below [[place-rajepur|Rajepur]], and it is built out of the old kingdom. Its houses are brick robbed from the ruins of the old kingdom, so that the walls of this [[place-rajepurjnpd|Rajepur Janpoda]] village carry the kingdom's masonry.
+[puranagram]{.name ref=place-puranagram lang="vedy"} (410) is a village a mile below [[place-rajepur|Rajepur]], and it is built out of the old kingdom. Its houses are brick robbed from the ruins of the old kingdom, so that the walls of this [[place-rajepurjnpd|Rajepur Janpoda]] village carry the kingdom's masonry.
 
 The sabhra put the palace's stones into the temple by decree. The brick in Puranagram went into its houses without one.
 

@@ -8,7 +8,7 @@ tags: [ruin, frontier, fortified]
 data: {lore: [], parents: [bhumipalland], population: {actual: null}, packFolder: vedyara}
 ---
 
-[Ludrapur]{.name ref=place-ludrapur lang="vedy"}, the walled town, was the capital of the march before [[affiliation-bhumipal|Bhumipal]] existed. It lies a few miles off [[place-marchroad|the march road]] between [[place-sandyapur|Sandyapur]] and [[place-ashvapada|Ashvapada]], on a rise above a seasonal river that is dry for eight months of the year. In 235 AF the host of [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came down the road after destroying the kingdom's army at [[place-lantustal|Lantustal]], and burned it ([[lore-marupalfl|the Fall of Marupal]]). Nobody has lived in it since.
+[ludrapur]{.name ref=place-ludrapur lang="vedy"}, the walled town, was the capital of the march before [[affiliation-bhumipal|Bhumipal]] existed. It lies a few miles off [[place-marchroad|the march road]] between [[place-sandyapur|Sandyapur]] and [[place-ashvapada|Ashvapada]], on a rise above a seasonal river that is dry for eight months of the year. In 235 AF the host of [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] came down the road after destroying the kingdom's army at [[place-lantustal|Lantustal]], and burned it ([[lore-marupalfl|the Fall of Marupal]]). Nobody has lived in it since.
 
 ## What Is There
 

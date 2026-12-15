@@ -15,7 +15,7 @@ data:
   packFolder: vedyara
 ---
 
-[Jnanadvar]{.name ref=place-jnanadvar lang="vedy"}, the scholars' door, crosses [[place-estrnreach|the Eastern Reach]] north-east to the western frontier of [[place-tantsouregin|Tantsou]]. It is a month and a half of travel and the least dangerous of the eastern crossings, which is a comparison and no recommendation.
+[jnanadvar]{.name ref=place-jnanadvar lang="vedy"}, the scholars' door, crosses [[place-estrnreach|the Eastern Reach]] north-east to the western frontier of [[place-tantsouregin|Tantsou]]. It is a month and a half of travel and the least dangerous of the eastern crossings, which is a comparison and no recommendation.
 
 It carries the goods a caravan can afford to move slowly and the people nobody else will carry: manuscripts, medicines, instruments, the occasional astronomer, and the envoys of both sides. The name is not ironic. More scholarship has crossed the wall by this road than by all the others together. The [[place-pssshrines|Pass-Shrine]] at its summit keeps the fullest crossing-register on the range, because the people who use it are the people who write things down.
 

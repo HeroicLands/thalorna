@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-[Pushpaban]{.name ref=place-pushpaban lang="vedy"} (270) grows flowers for the temple, and once a year the town of [[place-rajepur|Rajepur]] depends on it. The village is a ring of gardens in the [[place-rajepurjnpd|Rajepur Janpoda]], and its garland-makers supply the [Spring Festival of Vyalendra]{.name data-type="lore/gathering"} (see [[affiliation-vyalendra|Vyalendra]]), when the town takes perhaps fifteen thousand visitors, better than fifty times Pushpaban's own number.
+[pushpaban]{.name ref=place-pushpaban lang="vedy"} (270) grows flowers for the temple, and once a year the town of [[place-rajepur|Rajepur]] depends on it. The village is a ring of gardens in the [[place-rajepurjnpd|Rajepur Janpoda]], and its garland-makers supply the [Spring Festival of Vyalendra]{.name data-type="lore/gathering"} (see [[affiliation-vyalendra|Vyalendra]]), when the town takes perhaps fifteen thousand visitors, better than fifty times Pushpaban's own number.
 
 Come for the festival and every garland you see in the temple precinct was made from a flower grown here.
 

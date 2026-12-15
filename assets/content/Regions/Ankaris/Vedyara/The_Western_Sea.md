@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-The [Sandva-samedra]{.name ref=place-sandvsmdr lang="vedy"} is the ocean west of [[place-vedyarargn|Vedyara]], and the name means the sea of evening. It takes the short western coast of Vedyara, which runs south from the desert-margin below the western end of [[place-graznmntns|the Grazian Mountains]]. The shore is arid where the other two are lush. No great river reaches it, and the country behind it is march country and not river country.
+The [sandva-samedra]{.name ref=place-sandvsmdr lang="vedy"} is the ocean west of [[place-vedyarargn|Vedyara]], and the name means the sea of evening. It takes the short western coast of Vedyara, which runs south from the desert-margin below the western end of [[place-graznmntns|the Grazian Mountains]]. The shore is arid where the other two are lush. No great river reaches it, and the country behind it is march country and not river country.
 
 There is no deep natural harbor on the whole of this coast. The anchorages are open roadsteads behind sand spits, and a master lies in one with his cables ready and an eye on the weather.
 

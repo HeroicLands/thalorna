@@ -19,7 +19,7 @@ data:
   notes: "The white city at the head of the Chandramahi delta—the capital of the city-state, the gem market the whole region cuts for, and the nine quarters the Nine Houses keep."
 ---
 
-[Chendrapur]{.name ref=place-chendrapur2 lang="vedy"} (90,000, market 6) is the capital and principal settlement of [[affiliation-chendrapur|Chendrapur]], and it stands at the head of the [[place-chandrmahi|Chandramahi delta]] where the river divides and the tide stops. It is built of a pale limestone that weathers whiter rather than grayer, which is where the [Moon City]{.name ref=place-chendrapur2} comes from, and the temples and the shrena halls are kept washed so that the name stays true.
+[chendrapur]{.name ref=place-chendrapur2 lang="vedy"} (90,000, market 6) is the capital and principal settlement of [[affiliation-chendrapur|Chendrapur]], and it stands at the head of the [[place-chandrmahi|Chandramahi delta]] where the river divides and the tide stops. It is built of a pale limestone that weathers whiter rather than grayer, which is where the [Moon City]{.name ref=place-chendrapur2} comes from, and the temples and the shrena halls are kept washed so that the name stays true.
 
 The city is the last place on the river a hull of any size can reach and the first place above it where a cargo is safe from the sea. That is the whole reason it is here. Everything else about it—the gemcraft, the court, the reckoners, the wealth—stands on that one fact of the ground.
 

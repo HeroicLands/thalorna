@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-[Vrishatir]{.name ref=place-vrishatir lang="vedy"} is a cattle village on the upper reaches of [[place-bharavarivr|the Bharava]], in the [[place-suvargerijnpd|Suvargeri Janpoda]]. It keeps the draft oxen that the terraces and the smelters both depend on, so a plowing season on the slopes and a charcoal haul to the furnaces start from the same herds.
+[vrishatir]{.name ref=place-vrishatir lang="vedy"} is a cattle village on the upper reaches of [[place-bharavarivr|the Bharava]], in the [[place-suvargerijnpd|Suvargeri Janpoda]]. It keeps the draft oxen that the terraces and the smelters both depend on, so a plowing season on the slopes and a charcoal haul to the furnaces start from the same herds.
 
 ## The Village {#the-village}
 

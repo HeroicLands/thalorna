@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-The [Surta-samedra]{.name ref=place-surtasamdra lang="vedy"} is the warm ocean east of [[place-vedyarargn|Vedyara]], and the name means the sea the sun rises from. It takes the eastern coast of Vedyara from the forest country in the north down to the turn of the land in the south, and it carries the greater part of the subcontinent's sea trade. Three of the four great rivers come down to it. [[place-mahanodi|The Mahanodi]], [[place-sarvedarivr|the Sarveda]] and [[place-bharavarivr|the Bharava]] each reach the sea on this coast, and the ports stand at their mouths and nowhere else.
+The [surta-samedra]{.name ref=place-surtasamdra lang="vedy"} is the warm ocean east of [[place-vedyarargn|Vedyara]], and the name means the sea the sun rises from. It takes the eastern coast of Vedyara from the forest country in the north down to the turn of the land in the south, and it carries the greater part of the subcontinent's sea trade. Three of the four great rivers come down to it. [[place-mahanodi|The Mahanodi]], [[place-sarvedarivr|the Sarveda]] and [[place-bharavarivr|the Bharava]] each reach the sea on this coast, and the ports stand at their mouths and nowhere else.
 
 It is a shallow sea close inshore and a deep one a day out. The bars at the river mouths shift with every monsoon, and a master who has not worked a mouth within the year takes a local pilot over it or waits for one.
 

@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-[Sarasapada]{.name ref=place-sarasapada lang="vedy"} is a village at the foot of the great tank, in the [[place-suvargerijnpd|Suvargeri Janpoda]]. The tank's sluices water six villages below it, and Sarasapada sits at the head of that water. The share each village draws is for the sabhra's reckoner to compute, and the level of the tank is the first thing anyone in Sarasapada reads in a dry year.
+[sarasapada]{.name ref=place-sarasapada lang="vedy"} is a village at the foot of the great tank, in the [[place-suvargerijnpd|Suvargeri Janpoda]]. The tank's sluices water six villages below it, and Sarasapada sits at the head of that water. The share each village draws is for the sabhra's reckoner to compute, and the level of the tank is the first thing anyone in Sarasapada reads in a dry year.
 
 ## The Village {#the-village}
 

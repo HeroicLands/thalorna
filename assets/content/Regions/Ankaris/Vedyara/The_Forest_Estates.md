@@ -87,7 +87,7 @@ sohl: {system: {commonSkills: [vedyarlng]}}
 # terran_analog: "Temple-estate tenure of the medieval Indian forest belt—devadana holdings under ordained managers, worked by forest-dwelling communities under license and yielding resin, lac, hardwood and spice instead of land revenue"
 ---
 
-The [Bharava-Devabhona]{.name ref=affiliation-bhrvdvbhon lang="vedy"} is the government of [[place-bharavaban|Bharavaban]], the forest country of the lower reaches of [[place-bharavarivr|the Bharava]]. _Devabhona_ is the god's portion: land given to a temple in perpetuity, out of which the temple is fed. Here the land given was forest, the gift was made many times over across fourteen centuries, and what accumulated is the only country in [[place-vedyarargn|Vedyara]] where no assembly sits and no sabhra meets.
+The [bharava-devabhona]{.name ref=affiliation-bhrvdvbhon lang="vedy"} is the government of [[place-bharavaban|Bharavaban]], the forest country of the lower reaches of [[place-bharavarivr|the Bharava]]. _Devabhona_ is the god's portion: land given to a temple in perpetuity, out of which the temple is fed. Here the land given was forest, the gift was made many times over across fourteen centuries, and what accumulated is the only country in [[place-vedyarargn|Vedyara]] where no assembly sits and no sabhra meets.
 
 It is counted among the polities of Vedyara because it governs. It fits none of the three forms, and every Vedyari treatise that reaches it says so and moves on.
 

@@ -8,7 +8,7 @@ tags: [frontier, hill, caravan]
 data: {lore: [], parents: [bhumipalland], population: {actual: null}, packFolder: vedyara}
 ---
 
-The march companies of [[affiliation-bhumipal|Bhumipal]] call it [Lantustal]{.name ref=place-lantustal lang="vedy"}, the banner ground, and they say the word in daylight. After dark they call it nothing. It is the fan of stony ground where the foothills of [[place-wstrndscnt|the Western Descent]] open onto [[place-marchroad|the march road]], a day and a half west of [[place-ashvapada|Ashvapada]], and it is the thinnest _shorukshetra_ (blood-field) in [[place-vedyarargn|Vedyara]]: a dread, and a _ghurakshetra_ (cursed field).
+The march companies of [[affiliation-bhumipal|Bhumipal]] call it [lantustal]{.name ref=place-lantustal lang="vedy"}, the banner ground, and they say the word in daylight. After dark they call it nothing. It is the fan of stony ground where the foothills of [[place-wstrndscnt|the Western Descent]] open onto [[place-marchroad|the march road]], a day and a half west of [[place-ashvapada|Ashvapada]], and it is the thinnest _shorukshetra_ (blood-field) in [[place-vedyarargn|Vedyara]]: a dread, and a _ghurakshetra_ (cursed field).
 
 ## How It Was Made
 

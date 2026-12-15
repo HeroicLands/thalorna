@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-Two hundred and forty horses stand at [Ashvatir]{.name ref=place-ashvatir lang="vedy"} (600) in an ordinary year, on four miles of water-meadow above the town, and the village's whole work is grazing, breaking and keeping them. It keeps the horses of [[place-swifthand|the Academy of the Swift Hand]].
+Two hundred and forty horses stand at [ashvatir]{.name ref=place-ashvatir lang="vedy"} (600) in an ordinary year, on four miles of water-meadow above the town, and the village's whole work is grazing, breaking and keeping them. It keeps the horses of [[place-swifthand|the Academy of the Swift Hand]].
 
 The academy breeds none of them. They are bought as three-year-olds out of the mountain kingdoms, brought down in the autumn, and sold on after six or seven years to anyone who wants a steady horse that has been shot over. A Danurkot-schooled horse fetches half again what it cost.
 

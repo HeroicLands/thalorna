@@ -100,7 +100,7 @@ sohl: {system: {commonSkills: [vedyarlng]}}
 # terran_analog: "Transhumant pastoral kingship of the semi-arid Indian interior—a crown whose revenue is watering dues and droveway tolls rather than land tax, and whose court is itinerant for most of the year"
 ---
 
-[Gomarga]{.name ref=affiliation-gomarga lang="vedy"} is the kingdom of [[place-vandyabhumi|Vandyabhumi]], the arid central plateau of [[place-vedyarargn|Vedyara]]. Its name is the thing it holds: _gho_ (cattle) _margha_ (road), the droveways that cross the plateau between wells, and the crown's claim runs along them and stops at their edges.
+[gomarga]{.name ref=affiliation-gomarga lang="vedy"} is the kingdom of [[place-vandyabhumi|Vandyabhumi]], the arid central plateau of [[place-vedyarargn|Vedyara]]. Its name is the thing it holds: _gho_ (cattle) _margha_ (road), the droveways that cross the plateau between wells, and the crown's claim runs along them and stops at their edges.
 
 It is a kingdom in form and a water authority in fact, and the people who run it are the keepers of the wells.
 

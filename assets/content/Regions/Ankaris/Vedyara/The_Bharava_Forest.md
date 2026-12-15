@@ -16,7 +16,7 @@ data:
 # terran_analog: "Central and peninsular Indian forest belt under temple-estate tenure—hardwood, resin, lac and spice country worked by forest-dwelling communities and held as endowed land by temples rather than by village federations"
 ---
 
-[Bharavaban]{.name ref=place-bharavaban lang="vedy"} is the forest country of the lower reaches of [[place-bharavarivr|the Bharava]]: six hundred miles of closed canopy between the foot of the gold-bearing highlands and the coastal farmland, and the largest single stretch of [[place-vedyarargn|Vedyara]] that no janpoda has ever federated.
+[bharavaban]{.name ref=place-bharavaban lang="vedy"} is the forest country of the lower reaches of [[place-bharavarivr|the Bharava]]: six hundred miles of closed canopy between the foot of the gold-bearing highlands and the coastal farmland, and the largest single stretch of [[place-vedyarargn|Vedyara]] that no janpoda has ever federated.
 
 The region's own reckoning counts it as the southern tropical interior, a third country beside the river valleys and the coast, and it runs on a tenure the rest of the subcontinent does not use. The forest is held in estates endowed to temples. No sabhra meets in it, no assembly sits in it, and the roll the [[affiliation-janpdsvdyr|Mahva-Sangra]] keeps has no entry for any part of it.
 

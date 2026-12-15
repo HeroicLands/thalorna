@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-Everything in [Shiraban]{.name ref=place-shiraban lang="vedy"} (760) is counted in bundles of five hundred shafts. The village cuts the reed the arrows are shafted from, in the marsh where a dead channel of [[place-sarvedarivr|the Sarveda]] holds water through the dry season. The reed is cut green, bundled, and straightened over a slow fire.
+Everything in [shiraban]{.name ref=place-shiraban lang="vedy"} (760) is counted in bundles of five hundred shafts. The village cuts the reed the arrows are shafted from, in the marsh where a dead channel of [[place-sarvedarivr|the Sarveda]] holds water through the dry season. The reed is cut green, bundled, and straightened over a slow fire.
 
 The fletchers work in the village too. Their feathers come from the geese it keeps for the purpose and from the gray herons of the marsh, which are taken under a sabhra license and counted at the taking.
 

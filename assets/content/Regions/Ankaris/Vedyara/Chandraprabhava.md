@@ -14,7 +14,7 @@ data:
   government: triyangagorvasutka
 ---
 
-[Chandraprabhava]{.name ref=place-chandrprbh lang="vedy"} is where [[place-chandrmahi|the Chandramahi]] comes out of the ice under [[place-suryashkhr|Suryashikhar]]. The [[affiliation-vrnkpnthn|Varnuka tradition]] does not treat this as the place the river happens to begin; it treats it as the place the river began, once, at the beginning, and has been beginning ever since.
+[chandraprabhava]{.name ref=place-chandrprbh lang="vedy"} is where [[place-chandrmahi|the Chandramahi]] comes out of the ice under [[place-suryashkhr|Suryashikhar]]. The [[affiliation-vrnkpnthn|Varnuka tradition]] does not treat this as the place the river happens to begin; it treats it as the place the river began, once, at the beginning, and has been beginning ever since.
 
 [[place-surtatempl|The Surta temple]] stands on the shelf beside the outflow, and the pilgrimage to it is the most demanding of the four source-pilgrimages and the most made. Some thirty thousand people a year reach the shelf in the open months. Perhaps a tenth of them are carried the last stage.
 

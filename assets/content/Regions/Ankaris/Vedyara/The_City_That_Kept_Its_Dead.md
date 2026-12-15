@@ -13,7 +13,7 @@ data:
   packFolder: vedyara
 ---
 
-[Sorhupur]{.name ref=place-sorhupur lang="vedy"}, the ancestors' town, lies in the interior of [[place-bharavaban|Bharavaban]] beyond every season's path the estates cut, and the forest has closed over it so completely that the gathering peoples walk past its causeway without seeing stone. It was a city of the [Sorhu-vreta]{.name data-type="affiliation/faithtradition"}, the ancestors' vow, a sect that taught that the passage through [[lore-kalavratadty|Kalavrata]]'s gate is a loss and that a household's dead belong at its hearth. The sect held its dead instead of releasing them, and the forest says nothing of what came after.
+[sorhupur]{.name ref=place-sorhupur lang="vedy"}, the ancestors' town, lies in the interior of [[place-bharavaban|Bharavaban]] beyond every season's path the estates cut, and the forest has closed over it so completely that the gathering peoples walk past its causeway without seeing stone. It was a city of the [Sorhu-vreta]{.name data-type="affiliation/faithtradition"}, the ancestors' vow, a sect that taught that the passage through [[lore-kalavratadty|Kalavrata]]'s gate is a loss and that a household's dead belong at its hearth. The sect held its dead instead of releasing them, and the forest says nothing of what came after.
 
 ## What the Forest Says
 

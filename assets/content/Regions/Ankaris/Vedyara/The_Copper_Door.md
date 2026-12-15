@@ -19,7 +19,7 @@ data:
   packFolder: vedyara
 ---
 
-[Tamradvar]{.name ref=place-tamradvar lang="vedy"}, the copper-door, goes up through [[place-slvrgorges|the Silver Gorges]] and over the shoulder of [[place-estrnreach|the Eastern Reach]] into the marches where the [[place-khzryndsrtrgn|Khazrin]] runs out against [[place-tantsouregin|Tantsou]]. It is a working road for its first four days and a pass thereafter, and the transition is not marked by anything except the last of the ore-carts turning back.
+[tamradvar]{.name ref=place-tamradvar lang="vedy"}, the copper-door, goes up through [[place-slvrgorges|the Silver Gorges]] and over the shoulder of [[place-estrnreach|the Eastern Reach]] into the marches where the [[place-khzryndsrtrgn|Khazrin]] runs out against [[place-tantsouregin|Tantsou]]. It is a working road for its first four days and a pass thereafter, and the transition is not marked by anything except the last of the ore-carts turning back.
 
 Its season opens with [[place-suryadvar|Suryadvar]]'s and shuts a week earlier, which is enough to make the last caravan of the year a gamble and the last caravan of the year the most profitable.
 

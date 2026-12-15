@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-[Mashakshetra]{.name ref=place-mashakshetra lang="vedy"} (490) is the village the rest of the [[place-rajepurjnpd|Rajepur Janpoda]] looks to when the rice fails. It stands on the higher ground, above the wet fields of the floodplain, and grows pulse, the dry-ground third of the standard Vedyari mix of rice, cotton and pulse.
+[mashakshetra]{.name ref=place-mashakshetra lang="vedy"} (490) is the village the rest of the [[place-rajepurjnpd|Rajepur Janpoda]] looks to when the rice fails. It stands on the higher ground, above the wet fields of the floodplain, and grows pulse, the dry-ground third of the standard Vedyari mix of rice, cotton and pulse.
 
 Say the rice has failed at [[place-vrihistal|Vrihistal]], the largest of the rice villages. A farmer there needs no reckoner to tell him where the winter's food is coming from; he is already looking uphill. In a good rice year nobody gives Mashakshetra a thought.
 
