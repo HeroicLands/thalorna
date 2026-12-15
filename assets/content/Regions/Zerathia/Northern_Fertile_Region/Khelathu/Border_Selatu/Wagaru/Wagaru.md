@@ -37,12 +37,12 @@ The Halzi'a of the selat rules from Wagaru as a hereditary military governor wit
 
 ## The Present {#present}
 
-The weighing-house is where a short flood shows. The Halzi'a's share and the crown's share of the gold go over the same scales, and the figure sent north to the capital's clerks is lower than a visitor counting the carts would reckon. The Halzi'a answers questions with the garrison's weights, and the ledger stays with the temple of Saq'aru.
+The weighing-house is where a short flood shows. The Halzi'a's share and the crown's share of the gold go over the same scales, and the figure for the crown's share goes north to the capital's clerks.
 
 Caravans keep arriving under escort, because the factions at court want gold above all else. The road is kept safe for all comers, and the mess-halls of Yath-Wagaru, fed by the grain carts, empty within a week if one delivery is skipped.
 
-:::secret {title="The assayers' ledger"}
-The ledger records the true weights, and the gap between the figure sent to the capital and the metal that remains in Wagaru's strong-room is wider than the road's traffic explains. The Halzi'a keeps the best of the road's cargo for himself until the throne decides who it is, and the priests of Saq'aru know the true figures.
+:::secret
+The ledger records the true weights, the Halzi'a answers the capital's questions with the garrison's weights, and the gap between the figure sent to the capital and the metal that remains in Wagaru's strong-room is wider than the road's traffic explains. The Halzi'a keeps the best of the road's cargo for himself until the throne decides who it is, and the priests of Saq'aru know the true figures.
 :::
 
 ## History {#history}

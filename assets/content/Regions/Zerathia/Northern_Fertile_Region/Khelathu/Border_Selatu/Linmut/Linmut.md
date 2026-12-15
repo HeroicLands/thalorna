@@ -35,10 +35,10 @@ The Halzi'a commands the fortress and its levies as a hereditary military govern
 
 The toll-house learns the state of the river before the temple does: boatmen who run the rapids report the stage at the landing long before any priest reads the Measure. Boats from below the cataract carry less silt, and boats from upriver carry less ivory and gold because the southern road is thin. As the gateway of the south, the Halzi'a is the first governor who can tell what traffic on the whole river is doing, and he has known for two years that it is short.
 
-The toll is revenue he can send or keep, and he enters a part of it against the fortress's upkeep. The capital wants this in writing; he sends the stage of the river and omits the sum. The cataract takes a ferry now and then, and the river is the only road the town has.
+The cataract takes a ferry now and then, and the river is the only road the town has.
 
-:::secret {title="The toll-house books"}
-The part entered against the fortress's upkeep is larger than the upkeep costs. The Halzi'a keeps the difference, and leaves out the sum because the sum would show it.
+:::secret
+The capital wants the toll's figures in writing. The Halzi'a enters a part of the toll against the fortress's upkeep, and the part entered is larger than the upkeep costs. He keeps the difference. To the capital he sends the stage of the river and omits the sum, because the sum would show it.
 :::
 
 ## History {#history}

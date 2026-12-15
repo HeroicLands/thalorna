@@ -57,8 +57,8 @@ data:
         description: >-
           Only the Thaz'Lekhau of Uqa'a and the Gar-Au may enter the small, dark, ancient sanctuary at the heart of the Great Temple, where the god's image dwells.
         heldBy: 4
-      Warden of the Binding: >-
-        Maintains the wards the priesthood set on the cursed Way of the False Uqa'a, whose death-magic was sealed into the tomb with him. The order is unchanged in four and a half centuries and has never been relaxed: any soul seen seeking the cursed road is killed where they stand.
+      Warden of the Cursed Road: >-
+        Keeps the cursed Way of the False Uqa'a and the guard's order on it. The order is unchanged in four and a half centuries and has never been relaxed: any soul seen seeking the cursed road is killed where they stand.
       Bearer of the God's Image: >-
         On the high festivals the image of Uqa'a is borne in procession down the Sun's Road—the monumental avenue lined with sphinxes and ram-statues—and across the water to the island on its stone causeways.
       Keeper of the Solstice Rites: >-

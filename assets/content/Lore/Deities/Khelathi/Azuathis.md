@@ -22,8 +22,8 @@ The frontier reads him more gently, and the temples count that reading as the sa
 
 The temples hunt as heresy any cult that would wake the [[being-falseuqaa|False Uqa'a]].
 
-:::secret {title="The Sect of the Waking"}
-A hidden sect holds the False Uqa'a to be Azu'athis's instrument and counts waking him as worship. That it exists at all is a secret the temples keep close.
+:::secret
+A hidden sect holds the False Uqa'a to be Azu'athis's instrument and counts waking him as worship. The temples keep close who belongs to it.
 :::
 
 ## See Also {#see-also}

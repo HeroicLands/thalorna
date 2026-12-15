@@ -3,7 +3,7 @@ shortcode: belekos
 name: {full: Belekos}
 type: place
 subType: settlement
-description: "A city of merchant houses above the grain valleys of Alessa, where the great families live over their counting rooms, buy art to be seen buying it and quietly move their money out of an empire they no longer trust to last."
+description: "A city of merchant houses above the grain valleys of Alessa, where the great families live over their counting rooms, buy art to be seen buying it and, the factors say, hedge against an empire they no longer trust to last."
 tags: [city, merchant]
 data:
   lore: []
@@ -13,7 +13,7 @@ data:
   type: city
   packFolder: vylaria
   government: provinclys
-  notes: "A city of merchant houses above the grain valleys of Alessa, where the great families live over their counting rooms, buy art to be seen buying it and quietly move their money out of an empire they no longer trust to last."
+  notes: "A city of merchant houses above the grain valleys of Alessa, where the great families live over their counting rooms, buy art to be seen buying it and, the factors say, hedge against an empire they no longer trust to last."
 ---
 
 ## Overview {#overview}
@@ -38,7 +38,7 @@ Not every house is old. Some are families from elsewhere who came for the grain 
 
 ## Hedging Against the Empire
 
-Belekos feels the weight of the empire's decline differently from provincial cities like [[place-velysara|Velisara]]. Its merchants do not mourn lost grandeur. They are quietly relocating assets, establishing trading partnerships with other realms and hedging their bets against an empire that may not endure.
+Belekos feels the weight of the empire's decline differently from provincial cities like [[place-velysara|Velisara]]. Its merchants do not mourn lost grandeur. The factors say they are making partnerships with other realms and hedging their bets against an empire that may not endure.
 
 The factors say among themselves that true power is already shifting away from the imperial court, and that the merchants of cities like Belekos, not the _kurthoi_ (senators) in the capital, increasingly control the flow of goods and gold that sustains civilization. The great houses do not say it where a _kurthos_ can hear.
 
@@ -48,7 +48,7 @@ Belekos is a chartered town under the [[affiliation-provinclys|Province of Aless
 
 ## Politics {#present}
 
-The great houses rule Belekos and are quietly leaving it. They fill every council seat for what it decides, the river dues, the warehouse leases and the city's bids for imperial grain, and they buy art in public to be seen buying it while they move their money out of an empire they no longer trust to last. A house that fell last year left a townhouse, a warehouse and a gladiator under contract, and its creditors and its last son race to collect them. A glassworker is making a window of a rival house's broken emblem, to be set where the rival must pass it every morning. A clerk of a great house is offering to sell a ledger his master keeps apart from the one read in the hall.
+The great houses rule Belekos. They fill every council seat for what it decides, the river dues, the warehouse leases and the city's bids for imperial grain, and they buy art in public to be seen buying it, and the factors say they no longer trust the empire to last. A house that fell last year left a townhouse, a warehouse and a gladiator under contract, and its creditors and its last son race to collect them. A glassworker is making a window of a rival house's broken emblem, to be set where the rival must pass it every morning. A clerk of a great house wants passage out of Alessa and has something to sell.
 
 ## Where a Party Lodges {#lodging}
 
@@ -58,11 +58,11 @@ Inns stand by the gate and along the river, and the good ones are near the gate,
 
 The empire's histories record no event of Belekos's own. The city's history is its houses', which have built their wealth over centuries on the grain of the valleys below and the trade that carries it away. Each generation rebuilds its fronts in the newest manner, so the arena is the only old building the houses have not replaced. Not every house is old: the Helionite-descended Kalethos household came for the grain trade two generations ago and stayed.
 
-The decline reached Belekos as a question of trust rather than of loss ([[lore-empirdclne|The Decline of the Vilérian Empire]]). As the far provinces went their own way and the Empire drew back to its core, the great houses began quietly moving their money and their partnerships out of an empire they no longer trust to last.
+The decline reached Belekos as a question of trust rather than of loss ([[lore-empirdclne|The Decline of the Vilérian Empire]]). As the far provinces went their own way and the Empire drew back to its core, the factors say the great houses have begun hedging against an empire they no longer trust to last.
 
 ## Hooks {#hooks}
 
-- **The other ledger.** A clerk of a great house offers to sell a party a copy of a ledger his master keeps apart from the one read in the hall. He wants passage out of Alessa as part of the price.
+- **The clerk's price.** A clerk of a great house has something to sell a party, and he wants passage out of Alessa as part of the price.
 - **The fallen house.** A house that fell last year has left a townhouse, a warehouse and a gladiator under contract, and its creditors hire a party to collect all three before the house's last son does.
 - **The window.** A glassworker is commissioned to make a window showing a rival house's emblem broken, for a house that means to set it where the rival must pass it every morning.
 
@@ -87,4 +87,4 @@ The decline reached Belekos as a question of trust rather than of loss ([[lore-e
 
 The great houses have already left, on paper. Over the twelve years since the [[affiliation-cnfdrtntrzlnstts|Confederation of Taruzelian States]] won its independence, the five largest houses have each opened accounts with banking houses of the Taruzelian cities and bought shares in Taruzelian ships through agents whose names are not their own. Each house keeps a second ledger of these holdings in its counting room, written by one trusted clerk in a cipher the houses share. Trading with Taruzel is no crime in law, and the Senate has never forgiven it either. The houses' gold now sits where the empire cannot tax or seize it, and the houses have agreed among themselves that if the empire falls, they will be Taruzelian partners before they are Vilérian subjects.
 
-The cipher is the weak point. Every house uses the same one, so any clerk who sells one ledger has sold the key to all five, and the clerk offering his copy knows it.
+The cipher is the weak point. Every house uses the same one, so any clerk who sells one ledger has sold the key to all five. The clerk who wants passage out of Alessa is offering a copy of the second ledger his master keeps apart from the one read in the hall, and he knows the copy is the key to all five.

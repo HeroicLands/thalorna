@@ -36,8 +36,8 @@ Balehen's stores are the frontier's stores. The fortress eats the barley and oni
 
 The court knows what a Halzi'a with a full fortress and a short throne might decide, and the Halzi'a decides nothing in writing. He says that the border war that never quite ends is quiet, and that the quiet costs more than usual.
 
-:::secret {title="The gold-road tally"}
-The share sent to the capital is smaller than the road carries, and the Halzi'a keeps the remainder in Balehen.
+:::secret
+Whatever the Halzi'a has decided about the throne, he has kept it out of writing. What it is, and who in the garrison knows it, is the Game Master's to decide.
 :::
 
 ## The Holder {#holder}

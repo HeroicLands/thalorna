@@ -39,8 +39,8 @@ data:
         heldBy: 1
       Hunted: >-
         Most of what the temple-inquisitors and the Meglai turn up is harmless desperation rather than the sect they are actually looking for—which does not soften what happens to it.
-      The Sect of the Waking: >-
-        The cult the priesthood of Uqa'a fears in its bones: the sect that seeks the cursed road across the water and would wake the False Uqa'a—the sorcerer-king embalmed alive, his death-magic sealed into the tomb with him, who loosed would rise a terebu with his wits and his sorcery entire, and is held to mean famine and worse across the empire. That any such cult exists at all is a secret the temple keeps close, and the reason the kill-on-sight order on the cursed road has never once been relaxed.
+      The Sect of the Cursed Road: >-
+        The cult the priesthood of Uqa'a fears in its bones: the sect that seeks the cursed road across the water and would wake the False Uqa'a. The temple keeps close who belongs to it, and the sect is the reason the kill-on-sight order on the cursed road has never once been relaxed.
   seat: null
   range: [aukhelathrgq]
   population: {actual: null}
