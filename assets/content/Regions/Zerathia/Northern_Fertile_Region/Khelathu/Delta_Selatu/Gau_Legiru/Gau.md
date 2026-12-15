@@ -25,7 +25,7 @@ You smell Gau before you see it: crushed olive and warm citrus peel carried inla
 
 ## Politics {#present}
 
-Gau lives on winter rain and sea air, not on the flood, so the garden coast is the one corner of the delta that two low floods have barely touched. The vintners' slopes and olive terraces bear as they did, and the villas of the delta's merchant-princes fill with relatives from the ports. The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] hosts them. What the selat lacks is grain, which it has always imported and now pays dear for. He trades wine and oil for bread-grain at prices that lighten the empire's tax, and he sends the throne a tribute in luxury goods instead of the grain it asked for. The gentry at the villas talk of the court's quarrel as a matter of marriage alliances, and the Halzi'a lets them. He has no reason to refuse the throne anything.
+Gau lives on winter rain and sea air, not on the flood, so the garden coast is the one corner of the delta that two low floods have barely touched. The vintners' slopes and olive terraces bear as they did, and the villas of the delta's merchant-princes fill with relatives from the ports. The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], [[being-qeltiemhequ2|Qelti Emheku]], hosts them. What the selat lacks is grain, which it has always imported and now pays dear for. He trades wine and oil for bread-grain at prices that lighten the empire's tax, and he sends the throne a tribute in luxury goods instead of the grain it asked for. The gentry at the villas talk of the court's quarrel as a matter of marriage alliances, and the Halzi'a lets them. He has no reason to refuse the throne anything.
 
 ## Order and Law {#order-and-law}
 

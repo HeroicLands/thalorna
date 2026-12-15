@@ -33,7 +33,7 @@ The Halzi'a of Selat-Leteru governs from the seat, a hereditary office held by a
 
 ## The Present {#present}
 
-Yath-Leteru has few people and many shrines, and in a failing-flood year the shrines are its busiest trade. Pilgrims come to the marsh-temples to ask for renewal, and they bring offerings of grain that the temple estates store and feed them from. The Halzi'a's revenue is the pilgrims' boat-fares and lodgings and the temple estates' offerings, and both are up. He sends the throne a tribute in the incense and oils the shrines make, and he says that the pilgrims eat the grain. The smallest of the delta selatu is the one that has gained. The villagers eat more than they usually do and count the crowded islands a poor trade for their quiet. The temple courtyard, quiet in an ordinary season, is full.
+Yath-Leteru has few people and many shrines, and in a failing-flood year the shrines are its busiest trade. Pilgrims come to the marsh-temples to ask for renewal, and they bring offerings of grain that the temple estates store and feed them from. The Halzi'a's revenue is the pilgrims' boat-fares and lodgings and the temple estates' offerings, and both are up. The Halzi'a, [[being-igurethelqet|Igu Reth'El'Qetu]], sends the throne a tribute in the incense and oils the shrines make, and he says that the pilgrims eat the grain. The smallest of the delta selatu is the one that has gained. The villagers eat more than they usually do and count the crowded islands a poor trade for their quiet. The temple courtyard, quiet in an ordinary season, is full.
 
 ## See Also {#see-also}
 

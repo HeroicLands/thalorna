@@ -31,7 +31,7 @@ The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Zu-Ger h
 
 ## The Present {#present}
 
-The throne's offerings to the first kings are paid in grain and oil, and the villages that carry them to the tombs report that the loads are smaller. The temple of Hezmu'iri holds the rest, and the stewards ask which foundation's dead are owed first. A foundation whose king is forgotten loses its grain, and the stewards do not forget him quickly. The estate-towns farm what the flood leaves, and the Halzi'a sends the tribute the selat owes and holds back nothing, with a respectful note about the unfinished rites.
+The throne's offerings to the first kings are paid in grain and oil, and the villages that carry them to the tombs report that the loads are smaller. The temple of Hezmu'iri holds the rest, and the stewards ask which foundation's dead are owed first. A foundation whose king is forgotten loses its grain, and the stewards do not forget him quickly. The estate-towns farm what the flood leaves, and the Halzi'a, [[being-akhegegozuge|Akhegego Zu'Gezaru]], sends the tribute the selat owes and holds back nothing, with a respectful note about the unfinished rites.
 
 ## See Also {#see-also}
 

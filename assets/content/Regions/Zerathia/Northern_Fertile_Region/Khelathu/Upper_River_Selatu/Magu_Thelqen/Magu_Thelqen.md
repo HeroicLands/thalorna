@@ -33,7 +33,7 @@ The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Magu-The
 
 ## The Present {#present}
 
-The quarters are half empty, and the people who live in them are of two kinds: the estate-dwellers whose families have always lived there, and the families from dry villages who have walked in. The Legha'lutu take the newcomers as bondsmen for their food. The estates' fields are poorer, and the estate-towns' stores are the selat's reserve. The empty temple-city has become a place to shelter. The Halzi'a lets the newcomers stay in the empty quarters and sends the throne a tithe of the estates' grain.
+The quarters are half empty, and the people who live in them are of two kinds: the estate-dwellers whose families have always lived there, and the families from dry villages who have walked in. The Legha'lutu take the newcomers as bondsmen for their food. The estates' fields are poorer, and the estate-towns' stores are the selat's reserve. The empty temple-city has become a place to shelter. The Halzi'a, [[being-meranlaghush|Meranlaghu Shethes'Ralu]], lets the newcomers stay in the empty quarters and sends the throne a tithe of the estates' grain.
 
 ## See Also {#see-also}
 

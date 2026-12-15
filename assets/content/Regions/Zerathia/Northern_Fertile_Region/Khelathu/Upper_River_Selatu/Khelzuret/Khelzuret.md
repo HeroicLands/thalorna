@@ -25,7 +25,7 @@ Khelzuret is the empire's great temple-city of the dead and the capital of [[aff
 
 ## Politics {#present}
 
-The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Khelzuret shares the city uneasily with the Thaz'Lekhau of the mortuary temples, who hold more land and more coin than the throne's governor. The temples of Weth'ur and Hezmu'iri settle what the dead are owed, and the Halzi'a settles what the living owe. Two low floods have thinned the pilgrimage: mourners arrive fewer and poorer, and the embalmers' quarters fill more slowly. The walled company-village of [[place-zelqar|Zel-Qar]] across the water draws its rations from the selat's granaries, and its workers' complaints reach the Halzi'a before anyone else's. The temple priesthoods do not complain, since a short year sends them more of the dead, and the Halzi'a has no standing to ask them to share.
+The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Khelzuret, [[being-leshirethelk|Leshi Reth'El'Khelensu]], shares the city uneasily with the Thaz'Lekhau of the mortuary temples, who hold more land and more coin than the throne's governor. The temples of Weth'ur and Hezmu'iri settle what the dead are owed, and the Halzi'a settles what the living owe. Two low floods have thinned the pilgrimage: mourners arrive fewer and poorer, and the embalmers' quarters fill more slowly. The walled company-village of [[place-zelqar|Zel-Qar]] across the water draws its rations from the selat's granaries, and its workers' complaints reach the Halzi'a before anyone else's. The temple priesthoods do not complain, since a short year sends them more of the dead, and the Halzi'a has no standing to ask them to share.
 
 ## What the City Lives By {#lives}
 

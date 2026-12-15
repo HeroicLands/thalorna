@@ -31,7 +31,7 @@ The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Yath-Lem
 
 ## The Present {#present}
 
-A low river leaves the farmers and the beasts in the same few pools. The farmers fetch water at dawn and keep watch for crocodiles, and the temple of Chelsur has more offerings than usual. The villages are each a few families who cannot leave, and the fields along the gorge are narrow and narrower. The barges that bring bread are fewer, because the neighboring selatu have less to send. The Halzi'a sends the whole of what he owes, a week late, with a clerk's note about the river.
+A low river leaves the farmers and the beasts in the same few pools. The farmers fetch water at dawn and keep watch for crocodiles, and the temple of Chelsur has more offerings than usual. The villages are each a few families who cannot leave, and the fields along the gorge are narrow and narrower. The barges that bring bread are fewer, because the neighboring selatu have less to send. The Halzi'a, [[being-mentothaakhel|Mentotha Akhelo'Naru]], sends the whole of what he owes, a week late, with a clerk's note about the river.
 
 ## See Also {#see-also}
 

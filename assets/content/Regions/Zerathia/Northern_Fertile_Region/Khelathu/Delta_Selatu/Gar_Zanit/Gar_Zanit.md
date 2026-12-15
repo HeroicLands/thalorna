@@ -23,7 +23,7 @@ Gar-Zanit is a city of looms. "Listen," says a master weaver, holding a hand up 
 
 ## Politics {#present}
 
-The flax fields of Gar-Zanit depend on wet ground, and two low floods leave the retting pits and flax beds short of water. The cloth that clothes the empire is thinner, the weavers of the linen towns work for fewer wages, and the Halzi'a's tax in cloth comes in lighter than the rolls expect. He pays the throne in the cloth he has and enters the missing bolts as a failed crop. The temple of Saq'aru holds the weavers' guild-stores, and in a year of idle looms those stores feed the weavers' families. The funerary trades upriver are buying linen for their wrappings, and the Halzi'a sells to them first, since they pay in silver and the throne pays in promises. The city sells fewer bolts and more rope.
+The flax fields of Gar-Zanit depend on wet ground, and two low floods leave the retting pits and flax beds short of water. The cloth that clothes the empire is thinner, the weavers of the linen towns work for fewer wages, and the Halzi'a's tax in cloth comes in lighter than the rolls expect. The Halzi'a, [[being-zarapisletre|Zarapis Let'Rethetu]], pays the throne in the cloth he has and enters the missing bolts as a failed crop. The temple of Saq'aru holds the weavers' guild-stores, and in a year of idle looms those stores feed the weavers' families. The funerary trades upriver are buying linen for their wrappings, and the Halzi'a sells to them first, since they pay in silver and the throne pays in promises. The city sells fewer bolts and more rope.
 
 ## Order and Law {#order-and-law}
 

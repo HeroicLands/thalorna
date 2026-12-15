@@ -35,7 +35,7 @@ The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Iuthnet 
 
 ## The Present {#present}
 
-The births continue in a hungry year, and the shrines are full. The villages bring their pregnant women to the temple for the grain the shrines give, and the estate-mistresses distribute it. The fields are poorer, and the people near the temple are fed while those far from it are not. The road to Iuthnet is crowded with families who have walked there. The Zabet'lutu send the estate grain to the birth-shrines first, and the Halzi'a's render is paid from what remains. The temple's stores are the seat's reserve, and they are drawn down.
+The births continue in a hungry year, and the shrines are full. The villages bring their pregnant women to the temple for the grain the shrines give, and the estate-mistresses distribute it. The fields are poorer, and the people near the temple are fed while those far from it are not. The road to Iuthnet is crowded with families who have walked there. The Zabet'lutu send the estate grain to the birth-shrines first, and the render of the Halzi'a, [[being-amqelzinetzu|Amqelzinet Zu'Gathau]], is paid from what remains. The temple's stores are the seat's reserve, and they are drawn down.
 
 ## See Also {#see-also}
 

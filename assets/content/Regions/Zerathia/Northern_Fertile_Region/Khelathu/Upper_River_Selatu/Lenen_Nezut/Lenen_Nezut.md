@@ -33,7 +33,7 @@ The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Lenen-Ne
 
 ## The Present {#present}
 
-The pasture dries earlier this year, and the herders ask the Halzi'a for water-rights on the canals. The villages hold their harvests close, and the ram-cult's feasts keep the town fed. The Halzi'a gives the water to the temple's herds first and to the breeders' herds second, and the breeders feel the order. Remounts are sold to the buyers who come, at prices that suit the buyers. No render has gone to the throne this year, only the Halzi'a's letters about the flood.
+The pasture dries earlier this year, and the herders ask the Halzi'a, [[being-gerragezeelan|Gerra Geze'el'Anlaghu]], for water-rights on the canals. The villages hold their harvests close, and the ram-cult's feasts keep the town fed. The Halzi'a gives the water to the temple's herds first and to the breeders' herds second, and the breeders feel the order. Remounts are sold to the buyers who come, at prices that suit the buyers. No render has gone to the throne this year, only the Halzi'a's letters about the flood.
 
 ## See Also {#see-also}
 

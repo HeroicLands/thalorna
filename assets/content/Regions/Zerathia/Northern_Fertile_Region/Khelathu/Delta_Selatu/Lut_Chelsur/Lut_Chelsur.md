@@ -33,7 +33,7 @@ The Halzi'a of Lut-Chelsur governs from the seat, a hereditary office held by a 
 
 ## The Present {#present}
 
-In a low-water year the river-beasts crowd into the few pools that remain, and the god's own animals take more farmers and children than in an ordinary year. The priests protect the animals, the hunters kill the ones that have taken people, and the Halzi'a arbitrates. He grants the hunters leave to take more than the temple allows, and the temple estates lose their share of the hide render as a result. The selat's tribute in hides and beast-products is down, and he enters the shortfall as a lost season. The estate-towns near the seat have the temple's protection and the court to settle disputes. The outer marsh villages have neither, and they bring their quarrels to the Halzi'a rather than to the priests. He decides them by the harvest.
+In a low-water year the river-beasts crowd into the few pools that remain, and the god's own animals take more farmers and children than in an ordinary year. The priests protect the animals, the hunters kill the ones that have taken people, and the Halzi'a, [[being-zobagulumeku|Zobagulu Meku'Girahu]], arbitrates. He grants the hunters leave to take more than the temple allows, and the temple estates lose their share of the hide render as a result. The selat's tribute in hides and beast-products is down, and he enters the shortfall as a lost season. The estate-towns near the seat have the temple's protection and the court to settle disputes. The outer marsh villages have neither, and they bring their quarrels to the Halzi'a rather than to the priests. He decides them by the harvest.
 
 ## See Also {#see-also}
 

@@ -35,7 +35,7 @@ The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Anzet-Qe
 
 ## The Present {#present}
 
-The flood has come low two years running, and the offerings brought to the temple of Hezmu'iri are fewer. The farmers who work the desert-edge tombs leave their fields for the pay of tomb-work, and the fields go unplanted. The guard posts are doubled because hunger makes thieves, and the temple's dole is smaller than the guards remember. The Halzi'a pays his tribute in the produce of the desert-edge tombs and enters the grain shortfall as the river's, and the Overseer's figures cannot easily dispute it. The jackal-cult's festivals are held with fewer offerings and more dread.
+The flood has come low two years running, and the offerings brought to the temple of Hezmu'iri are fewer. The farmers who work the desert-edge tombs leave their fields for the pay of tomb-work, and the fields go unplanted. The guard posts are doubled because hunger makes thieves, and the temple's dole is smaller than the guards remember. The Halzi'a, [[being-thuguluanlag|Thugulu Anlagh'Khelesu]], pays his tribute in the produce of the desert-edge tombs and enters the grain shortfall as the river's, and the Overseer's figures cannot easily dispute it. The jackal-cult's festivals are held with fewer offerings and more dread.
 
 ## See Also {#see-also}
 

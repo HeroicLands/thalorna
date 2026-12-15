@@ -31,7 +31,7 @@ The Halzi'a of Chathu governs from the seat, a hereditary office held by a Zabu 
 
 ## The Present {#present}
 
-The flood has come low two years running, and for Chathu that is profit. Less fresh water reaches the margin, the brine thickens, and the pans yield more. The Halzi'a sells salt upriver at a better price than he has had, and he sells them for grain, which he stores in the temple vaults of Weth'ur. The embalmers of the upper river need the salt more as the dead multiply. The lesser villages' catch is cured in the extra salt and carried up the channels, so the coast eats better than the fields inland do. The selat's tribute is paid in salt, and the accounts enter part of the pans' yield as damp spoilage. Few delta Halzi'a have grain in their own vaults, and he is one of them. The townsfolk say little about the flood, since the sea is not short.
+The flood has come low two years running, and for Chathu that is profit. Less fresh water reaches the margin, the brine thickens, and the pans yield more. The Halzi'a, [[being-thafushathue|Thafu Shathu'Egu]], sells salt upriver at a better price than he has had, and he sells them for grain, which he stores in the temple vaults of Weth'ur. The embalmers of the upper river need the salt more as the dead multiply. The lesser villages' catch is cured in the extra salt and carried up the channels, so the coast eats better than the fields inland do. The selat's tribute is paid in salt, and the accounts enter part of the pans' yield as damp spoilage. Few delta Halzi'a have grain in their own vaults, and he is one of them. The townsfolk say little about the flood, since the sea is not short.
 
 ## History {#history}
 

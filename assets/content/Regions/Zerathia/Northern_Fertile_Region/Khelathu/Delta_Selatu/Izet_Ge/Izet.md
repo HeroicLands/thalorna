@@ -23,7 +23,7 @@ Izet is the city where the delta's dates and wine are sold. At a stall near the 
 
 ## Politics {#present}
 
-Izet-Ge has dates and wine, and a hungry year is a good one for dates. The palms root deep and bear well, and a sack of dried dates feeds a village when a sack of wheat cannot be bought. The Halzi'a's strength is the vaults of Thuba'i, whose temples hold wine and granaries together. He fills the temple granaries with dates and with the grain he receives for the wine, and the vaults are full. The render he sends the throne is paid in sweet wine, which the court accepts at a price the delta's merchants find generous. A family with a palm-grove eats while a family with a wheat plot does not. The farmers who grow barley between the groves have less to sell, and the villages near the seat know that the vaults are full.
+Izet-Ge has dates and wine, and a hungry year is a good one for dates. The palms root deep and bear well, and a sack of dried dates feeds a village when a sack of wheat cannot be bought. The Halzi'a's strength is the vaults of Thuba'i, whose temples hold wine and granaries together. The Halzi'a, [[being-imsithemeluk|Imsithe Melu'Khelariu]], fills the temple granaries with dates and with the grain he receives for the wine, and the vaults are full. The render he sends the throne is paid in sweet wine, which the court accepts at a price the delta's merchants find generous. A family with a palm-grove eats while a family with a wheat plot does not. The farmers who grow barley between the groves have less to sell, and the villages near the seat know that the vaults are full.
 
 ## Order and Law {#order-and-law}
 

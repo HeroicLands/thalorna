@@ -33,7 +33,7 @@ The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Legirusi
 
 ## The Present {#present}
 
-The flood-season gangs that cut and haul stone are larger this year, because the villages' own fields are dry and the men have nothing else to do. The estate-towns send their sons to the quarries for the ration, and the stone-barges ride lower than usual on the shallow river. The pay is food, and food is what the villages need. The Halzi'a's render is short in grain and full in stone. The treasury at the capital accepts the stone and does not say what it makes of the grain.
+The flood-season gangs that cut and haul stone are larger this year, because the villages' own fields are dry and the men have nothing else to do. The estate-towns send their sons to the quarries for the ration, and the stone-barges ride lower than usual on the shallow river. The pay is food, and food is what the villages need. The render of the Halzi'a, [[being-garedishalet|Garedi Shaleth'Ulu]], is short in grain and full in stone. The treasury at the capital accepts the stone and does not say what it makes of the grain.
 
 ## See Also {#see-also}
 

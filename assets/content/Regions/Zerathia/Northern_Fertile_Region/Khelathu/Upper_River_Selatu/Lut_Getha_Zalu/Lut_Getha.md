@@ -33,7 +33,7 @@ The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Lut-Geth
 
 ## The Present {#present}
 
-A short flood has raised the price of fuel, and the smiths work the ceremonial arms of the nobility at a slower rate. The estate-towns send their grain to feed the smiths, and the villages are poorer for it. The smith-towns' trade is the best on the upper river and holds in a hungry year, because the nobility's orders do not stop. The Halzi'a's render is short in grain and paid in bronze and gold.
+A short flood has raised the price of fuel, and the smiths work the ceremonial arms of the nobility at a slower rate. The estate-towns send their grain to feed the smiths, and the villages are poorer for it. The smith-towns' trade is the best on the upper river and holds in a hungry year, because the nobility's orders do not stop. The render of the Halzi'a, [[being-kheladenthlt|Kheladen Itha'Letu]], is short in grain and paid in bronze and gold.
 
 ## See Also {#see-also}
 

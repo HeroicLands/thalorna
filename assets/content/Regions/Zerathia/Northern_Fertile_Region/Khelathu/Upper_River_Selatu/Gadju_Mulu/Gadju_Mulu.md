@@ -33,7 +33,7 @@ The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Gadju-Mu
 
 ## The Present {#present}
 
-The flood-basin is half dry this year. The villages that cut flax and take waterfowl have lost their wet ground and their reed, and the estate-towns round the seat work to reopen drained channels. The people are fed on fowl and fish from the remaining pools, and the granaries at the seat have fed more of the dole than in other years. The temple keeps its festivals, because its priests teach that gratitude does not wait for plenty, and the festivals have become a way of eating. The Halzi'a sends the throne the linen and what reed there is, and the waterfowl of the remaining pools stay in the selat.
+The flood-basin is half dry this year. The villages that cut flax and take waterfowl have lost their wet ground and their reed, and the estate-towns round the seat work to reopen drained channels. The people are fed on fowl and fish from the remaining pools, and the granaries at the seat have fed more of the dole than in other years. The temple keeps its festivals, because its priests teach that gratitude does not wait for plenty, and the festivals have become a way of eating. The Halzi'a, [[being-aguriithalet|Aguri Itha'Letu]], sends the throne the linen and what reed there is, and the waterfowl of the remaining pools stay in the selat.
 
 ## See Also {#see-also}
 

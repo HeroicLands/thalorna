@@ -23,7 +23,7 @@ Zebt-Relepet is a city that does its work. It is the capital of [[affiliation-se
 
 ## Politics {#present}
 
-The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Zebt-Relepet keeps his court and granaries beside the chief temple of Weth'ur, and the two stand closer than in most seats, because the salt the temple's workers dig is the selat's real wealth. Two low floods have cut the plain's harvest, and the mortuary trade has held steady through them: the neighboring selatu's estates pay less for their dead, and still pay. The Halzi'a sends the throne its salt in full, since salt keeps, and delays the grain. The estate-towns eat from the temple of Weth'ur's stores, which are better than the farmers' own, so the temple's steward is heard in the city as the Halzi'a is. The scribal bureau holds the tax rolls and keeps the salt weights.
+The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Zebt-Relepet, [[being-linnuseretga|Linnuseret Gaset'Zabu]], keeps his court and granaries beside the chief temple of Weth'ur, and the two stand closer than in most seats, because the salt the temple's workers dig is the selat's real wealth. Two low floods have cut the plain's harvest, and the mortuary trade has held steady through them: the neighboring selatu's estates pay less for their dead, and still pay. The Halzi'a sends the throne its salt in full, since salt keeps, and delays the grain. The estate-towns eat from the temple of Weth'ur's stores, which are better than the farmers' own, so the temple's steward is heard in the city as the Halzi'a is. The scribal bureau holds the tax rolls and keeps the salt weights.
 
 ## What the City Lives By {#lives}
 

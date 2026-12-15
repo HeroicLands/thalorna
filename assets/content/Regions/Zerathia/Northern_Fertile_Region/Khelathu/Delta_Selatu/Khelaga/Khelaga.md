@@ -33,7 +33,7 @@ The Halzi'a of Khelaga governs from the seat, a hereditary office held by a Zabu
 
 ## The Present {#present}
 
-The apex is where the river first shows how short the water is. The channels run low, the two forks carry less, and the ferries that cross them touch bottom. Barges bound for the ports are lightened or wait on the quay under the customs-stations' eye, and the Halzi'a collects customs on every one that passes and enters a barge as delayed when it is held at the fork. The old shrines of Uqa'a are full of petitioners who ask the river to rise, and the priests who watch the division report to the Halzi'a what they report to [[place-themeasure|the Measure]]. Low channels leave more water standing along the Chariot Field's bank, and the priests cannot spare the stores that pay for Readings while the granaries are short. The Halzi'a does not pay for one either.
+The apex is where the river first shows how short the water is. The channels run low, the two forks carry less, and the ferries that cross them touch bottom. Barges bound for the ports are lightened or wait on the quay under the customs-stations' eye, and the Halzi'a, [[being-akhreluzekum|Akhrelu Zeku'Maku]], collects customs on every one that passes and enters a barge as delayed when it is held at the fork. The old shrines of Uqa'a are full of petitioners who ask the river to rise, and the priests who watch the division report to the Halzi'a what they report to [[place-themeasure|the Measure]]. Low channels leave more water standing along the Chariot Field's bank, and the priests cannot spare the stores that pay for Readings while the granaries are short. The Halzi'a does not pay for one either.
 
 ## History {#history}
 

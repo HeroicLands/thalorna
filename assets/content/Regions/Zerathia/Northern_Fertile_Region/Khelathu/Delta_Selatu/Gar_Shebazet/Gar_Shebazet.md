@@ -33,7 +33,7 @@ The Halzi'a of Gar-Shebazet governs from the seat, a hereditary office held by a
 
 ## The Present {#present}
 
-A low flood shrinks the marshes that grow the paper, and Gar-Shebazet feels it first. The papyrus beds come in thin, the cutters pole farther into the marsh for less, and the channels between the beds have silted. The fowlers do well, since the birds crowd into the pools that remain, but the villages eat fowl and fish and go short of bread. The Halzi'a answers for the paper to bureaus that count the empire's tribute, so a shortage reaches [[place-galezkara|Galezkara]] quickly. He sends the reed in the quantity the beds allow and holds back the better stock for the temple of Shebazet. The scribes complain that the sheets are thin and ask for the whole thick stems the marsh no longer grows, and that complaint is the capital's only sign that the delta is short.
+A low flood shrinks the marshes that grow the paper, and Gar-Shebazet feels it first. The papyrus beds come in thin, the cutters pole farther into the marsh for less, and the channels between the beds have silted. The fowlers do well, since the birds crowd into the pools that remain, but the villages eat fowl and fish and go short of bread. The Halzi'a, [[being-gezuhatigeza|Gezuhati Gez'Aqeu]], answers for the paper to bureaus that count the empire's tribute, so a shortage reaches [[place-galezkara|Galezkara]] quickly. He sends the reed in the quantity the beds allow and holds back the better stock for the temple of Shebazet. The scribes complain that the sheets are thin and ask for the whole thick stems the marsh no longer grows, and that complaint is the capital's only sign that the delta is short.
 
 ## See Also {#see-also}
 

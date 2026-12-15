@@ -33,7 +33,7 @@ The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Gekhenu 
 
 ## The Present {#present}
 
-By the temple's reckoning the river did not rise at its appointed time, and the astronomers say so on the roofs. The villages report the water's stage each week, and the estate-towns round the seat plant what the silt allows. The harvest is smaller, and the temple's stipends to the paper-and-ink towns are smaller with it. The astronomers' count is the one thing in the selat that is not short, which is why the Halzi'a's render reports cite it, and why a scribe at the Overseer's bureau at Anlagh-Zetun cannot easily set a figure against them. The render the Halzi'a sends the throne is on time, and the scribes' note beside it says why it is small.
+By the temple's reckoning the river did not rise at its appointed time, and the astronomers say so on the roofs. The villages report the water's stage each week, and the estate-towns round the seat plant what the silt allows. The harvest is smaller, and the temple's stipends to the paper-and-ink towns are smaller with it. The astronomers' count is the one thing in the selat that is not short, which is why the Halzi'a's render reports cite it, and why a scribe at the Overseer's bureau at Anlagh-Zetun cannot easily set a figure against them. The Halzi'a, [[being-balirasagath|Balira Sa'Gathau]], sends the throne a render on time, and the scribes' note beside it says why it is small.
 
 ## See Also {#see-also}
 
