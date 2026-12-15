@@ -4,7 +4,7 @@ name: {full: The Ravenswood Brigands, en: [The Brigands of Ravenswood, The Raven
 type: affiliation
 subType: criminal
 description: "A loose confederation of bandits who live off Bizaria's eastern trade routes from Ravenswood and demand tribute from the caravans that pass, at feud with the teamster Órashkar Naulakit and hunted in their own wood by a spirit."
-tags: [brigands, bizaria, hellad]
+tags: [company, brigands, bizaria, hellad]
 data:
   culture: byzarianclt
   templatePriority: null

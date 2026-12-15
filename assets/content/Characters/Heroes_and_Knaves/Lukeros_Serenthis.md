@@ -4,7 +4,7 @@ name: {full: Lukeros Serenthis, given: Lukeros, clan: Serenthis}
 type: being
 subType: character
 description: "A physician of a wealthy Belekos family who stole his sister Kivella out of the Thordimalon's hands and now pays for their passage aboard the Tamzir with his skill and his dwindling gold."
-tags: [tamzir-crew, tradesfolk]
+tags: [heroes-and-knaves, tamzir-crew, tradesfolk]
 data:
   banner: tamzirbnr
   icon: icon-person

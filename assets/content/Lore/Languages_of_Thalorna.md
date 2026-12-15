@@ -3,6 +3,7 @@ shortcode: lnggsthlrn
 name: {full: Languages of Thalorna}
 type: doc
 subType: reference
+description: "The languages spoken across Thalorna, the polities that speak them and their linguistic heritage, with every language and script note."
 data:
   banner: null
   metres:
@@ -197,3 +198,11 @@ WHERE type = 'skill'
   AND subType = 'language'
 ORDER BY name.full COLLATE NOCASE
 ```
+
+## Elsewhere in Thalorna {#elsewhere}
+
+- [[doc-prnncthlrn|Pronouncing Thalorna]]: how the words of every language are written in our letters and said.
+- [[doc-titlelexcn|Title Lexicon]]: the words each people uses for its ranks and offices.
+- [[doc-peoples|Peoples]]: the folk and the peoples who speak these languages.
+- [[doc-polities|Polities]]: the realms, tribes and city-states, land by land.
+- [[doc-lore|Lore]]: every lore note of the setting.

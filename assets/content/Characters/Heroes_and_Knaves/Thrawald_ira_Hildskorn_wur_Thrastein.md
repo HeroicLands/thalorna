@@ -4,7 +4,7 @@ name: {full: Thrawald ira Hildskorn wur Thrastein, given: Thrawald, clan: Hildsk
 type: being
 subType: character
 description: "The largest man in the Blackpine Wolves, a Varokh deserter from an imperial border garrison who swings a battleaxe for the gang on the old trade road."
-tags: [blackpine-wolves, brigand, vrystwald, underworld]
+tags: [heroes-and-knaves, blackpine-wolves, brigand, vrystwald, underworld]
 data:
   icon: icon-person
   templatePriority: null

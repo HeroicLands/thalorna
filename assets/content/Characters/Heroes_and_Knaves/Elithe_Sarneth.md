@@ -4,7 +4,7 @@ name: {full: Élithe Sarneth, given: Élithe, clan: Sarneth}
 type: being
 subType: character
 description: "A healer and alchemist of Péravel who rides as the Silent Talon's field medic."
-tags: [hero, silent-talon, guilded]
+tags: [heroes-and-knaves, hero, silent-talon, guilded]
 data:
   icon: icon-person
   templatePriority: null

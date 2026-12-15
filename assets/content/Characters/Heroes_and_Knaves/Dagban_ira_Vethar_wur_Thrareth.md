@@ -4,7 +4,7 @@ name: {full: Dagbán ira Vethar wur Thrareth, given: Dagbán, clan: Vethar}
 type: being
 subType: character
 description: "A pockmarked, ice-eyed Varokh runaway serf who leads the Blackpine Wolves along the old Vilérian trade road through Vristwald."
-tags: [blackpine-wolves, brigand, serf, vrystwald, underworld]
+tags: [heroes-and-knaves, blackpine-wolves, brigand, serf, vrystwald, underworld]
 data:
   icon: icon-person
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: The Jackals of the South Marches, en: [The Jackals, The Unhoused, A
 type: affiliation
 subType: venture
 description: "A warband of the Houseless gathered in the drylands south of Bethua—exiled Bethuan women and cast-out Spadai eunuch-warriors, padded with marcher men—led by the renegade spear-sister Argirira the Jackal."
-tags: [organization, mercenary, raiders, bethua, south-marches, exiles]
+tags: [company, organization, mercenary, raiders, bethua, south-marches, exiles]
 data:
   culture: bethuanclt
   templatePriority: null

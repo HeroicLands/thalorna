@@ -4,7 +4,7 @@ name: {full: Tornis Kubri, given: Tornis, clan: Kubri, tarv: [Kalen]}
 type: being
 subType: character
 description: "A charming, forgettable scout of the Silent Talon who watches the eastern frontier at Kávrenath for the band."
-tags: [hero, silent-talon, unguilded, soldiery]
+tags: [heroes-and-knaves, hero, silent-talon, unguilded, soldiery]
 data:
   icon: icon-person
   templatePriority: null

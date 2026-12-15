@@ -3,30 +3,50 @@ shortcode: companies
 name: {full: Companies}
 type: doc
 subType: reference
-description: Warbands, mercenary companies, hunting bands, and ships' crews of note.
+description: The warbands, mercenary companies, hunting bands, outlaw bands and ships' crews of note in Thalorna, grouped by the kind of body each is.
 tags: []
 data: {banner: companybnr, packFolder: politiescompanies}
 ---
 
-Companies are among the groups of individuals of note in [[place-worldthlrn|the world of Thalorna]]. The following is a short and incomplete list:
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
+
+Companies are among the groups of individuals of note in [[place-worldthlrn|the world of Thalorna]]: a handful of named people bound to one another by a contract, an oath, a clan's need or a ship's deck.
+
+## Where to begin {#where-to-begin}
 
 [[affiliation-blckpnwlvs|The Blackpine Wolves]]
-: A volatile band of road bandits operating in the Vristwald, preying on merchant caravans along the old Vilérian trade road. Led by the ruthless former serf Dagbán ira Vethar wur Thrareth, the six outlaws are held together only by desperation—and riddled with internal tensions that threaten to tear them apart.
+: six road bandits of the Vristwald, held together only by desperation
 
 [[affiliation-slntlncmpny|Silent Talon]]
-: A mercenary company based out of Provénzia, specializing in both battlefield operations and covert missions. Led by Captain Branval Dorgal, a dispossessed noble seeking to reclaim his family's lost lands, the five-member band has earned a reputation for discretion and precision in morally gray contracts.
+: a five-member mercenary company of Provénzia, known for discretion in morally gray contracts
 
 [[affiliation-thetamzir|The Crew of the Tamzir]]
-: The crew of a weathered coastal trader plying the Vilérian Sea under Captain Zabuzum Jakuduni, a disillusioned war veteran. They juggle legitimate trade with smuggling and contract work that respectable captains refuse—all while harboring the fugitive Serenthis siblings, one of whom possesses extraordinary and dangerous arcane power.
+: a coastal trader's crew on the Vilérian Sea, juggling honest trade with smuggling
 
-[[affiliation-tghsvrnksrr|Tigh'Savaran of the Koserur]]
-: An elite warband of twelve mounted horse-archers and lancers from the Khazrin steppe, sworn to the Koserur tribe. Led by the scarred veteran Orqazkenod Koserur, they face an existential crisis: drought, rival raids, and the kidnapping of women and children by the Kenodur—with one season to set things right or watch their tribe fragment.
+## The companies {#every-company}
 
-[[affiliation-wldjgrrndgrskld|Wuljagar of the Garskald]]
-: A tribal hunting company of seven skilled hunters from the central Vristwald, tasked with feeding the Garskald clan of two hundred. Ecological collapse—shifting elk migrations and a mysterious boar plague—is driving them beyond the [[place-blackthornrdg|Blackthorn Ridge]] into wild, uncharted territory where the elders warn of things that are "not animals."
+The companies of note, under the kind of body each is. A venture works for pay or profit, an outlaw band lives outside the law, and an order is bound by a charter or an oath to a duty.
 
-[[affiliation-irnwlvscmpny|The Iron Wolves Company]]
-: A Bizarian free company that takes the contracts other companies refuse—village suppressions, unlawful concerns, broken strikes—and charges a premium for never flinching. Captain Filazur Zighidek runs it as a business; the killing at [[place-trianthion|Trianthion]], laid to the company twenty-six years past, is the reputation he trades on and the wound the company has never closed.
+```sql {section-level=3}
+SELECT address.slug AS _ref,
+       CASE subType
+         WHEN 'venture' THEN 'Ventures'
+         WHEN 'criminal' THEN 'Outlaw bands'
+         WHEN 'order' THEN 'Orders'
+         ELSE 'Other companies'
+       END AS _section,
+       name.full AS "Company",
+       description AS "Who they are"
+FROM notes
+WHERE type = 'affiliation'
+  AND list_contains(tags, 'company')
+ORDER BY CASE subType WHEN 'venture' THEN 1 WHEN 'criminal' THEN 2 WHEN 'order' THEN 3 ELSE 4 END,
+         nameSort COLLATE NOACCENT.NOCASE
+```
 
-[[affiliation-zeghetnelgu|Zeghet'Nelgu]]
-: A hereditary order of hunter-wardens from the Meglai caste, charged under a seven-generation Gar-Au's charter with conducting sacred ritual hunts of hippopotami and crocodiles along the Upper Zumelesh River. With herds surging to unprecedented levels and the temple priesthood questioning their worthiness, Steersman Azunmat Khelafiru has called for the most ambitious hunt in a generation to save their charter—and their legacy.
+## Elsewhere in Thalorna {#elsewhere}
+
+- [[doc-affiliation|Affiliations]]: every organized body a character can belong to.
+- [[doc-polities|Polities]]: the realms, tribes and city-states the companies work within.
+- [[doc-being|Beings]]: every named person in the setting, people by people.
+- [[doc-heroesknvs|Heroes and Knaves]]: the ready-made people of the setting.

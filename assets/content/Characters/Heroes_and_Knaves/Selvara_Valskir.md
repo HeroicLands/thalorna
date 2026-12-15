@@ -4,7 +4,7 @@ name: {full: Sélvara Valskir, given: Sélvara, clan: Valskir}
 type: being
 subType: character
 description: "The first mate of the Tamzir, a fisherman's daughter from the coast near Nebralis who has fought beside Zabuzum Jakuduni since she was fourteen."
-tags: [tamzir-crew, tradesfolk]
+tags: [heroes-and-knaves, tamzir-crew, tradesfolk]
 data:
   banner: tamzirbnr
   icon: icon-person

@@ -4,7 +4,7 @@ name: {full: Anlaghafu, given: Anlaghafu, khel: [anla]}
 type: being
 subType: character
 description: "High priest of Qe'aret at Khelunu, whose judgment carries into the courts and whose enemies find it difficult to reach him"
-tags: [generated]
+tags: [heroes-and-knaves, generated]
 data:
   icon: icon-person
   templatePriority: null
