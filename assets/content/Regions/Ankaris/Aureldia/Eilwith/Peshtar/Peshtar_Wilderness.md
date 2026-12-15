@@ -1,12 +1,11 @@
 ---
 shortcode: pshtrwldrns
-name: {full: Peshtar Wilderness, en: [Peshtar Highlands]}
+name: {full: Peshtar Wilderness, en: [Peshtar Highlands], demonym: Peshtaran}
 type: place
 subType: region
 description: Ungoverned highland forests of the Peshtar tribes—animist, shamanic, and fiercely independent within the Misty Isle of Eilwìth.
 tags: [region]
 data:
-  english: {demonym: "Peshtar", reading: "PESH-tar", plural: "Peshtar"}
   lore: [humanflk]
   parents: [eilwith]
   borders:

@@ -1,12 +1,11 @@
 ---
 shortcode: besikar2
-name: {full: Besikar}
+name: {full: Besikar, demonym: Besikarian}
 type: place
 subType: settlement
 description: "The largest and wealthiest city of Taruzel and the seat of its Grand Council: a marble Guild Quarter along the finest anchorage on the Vilérian Sea, a Khelathi factorage on its own quay, and an old city of covered bazaars and tenements whose people have no vote."
 tags: [city, port, capital]
 data:
-  english: {demonym: "Besikarian", reading: "beh-sih-KAIR-ee-un"}
   lore: [humanflk]
   parents: [qalirel]
   population: {actual: 400000}

@@ -1,13 +1,12 @@
 ---
 shortcode: potontayuntorgn
-name: {full: Root Fields, tenl: [potonta yunto]}
+name: {full: Root Fields, tenl: [potonta yunto], demonym: Potonta Yuntoya}
 type: place
 subType: region
 description: "The dry plateaus and basins beyond the western mountains, cut by deep river gorges, where the western bands of the Grass People dig roots in the camas meadows and take salmon at the falls."
 tags: [region]
 data:
   culture: tenlayaclt
-  english: {demonym: "Grass People", reading: "GRASS PEE-pul", plural: "Grass People"}
   lore: [tenlayaclt]
   parents: [tenlayargn]
   population: {actual: 60000}

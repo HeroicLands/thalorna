@@ -1,13 +1,12 @@
 ---
 shortcode: tsitarargn
-name: {full: Pine Country, oset: [tsitaraten]}
+name: {full: Pine Country, oset: [tsitaraten], demonym: Tsitaratenkona}
 type: place
 subType: region
 description: "The Grove's cold northern edge, where the Pine People farm short summers among the pines and the hunting bands driven south from the far woods are asking to come in."
 tags: [region]
 data:
   culture: osetakonaclt
-  english: {demonym: "Maple People", reading: "MAY-pul PEE-pul", plural: "Maple People"}
   lore: [osetakonaclt]
   parents: [osetakonargn]
   population: {actual: 70000}

@@ -1,13 +1,12 @@
 ---
 shortcode: taluqnapiqrgn
-name: {full: Lake Tundra, tiku: [taluq napiq]}
+name: {full: Lake Tundra, tiku: [taluq napiq], demonym: Taluq Napiqrit}
 type: place
 subType: region
 description: "A flat, wet delta of countless lakes and river channels behind the Ice Coast—the fishing and fowling country of the Ice-Edge People's river villages."
 tags: [region]
 data:
   culture: tikupilaritclt
-  english: {demonym: "Ice-Edge People", reading: "ISE-ej PEE-pul", plural: "Ice-Edge People"}
   lore: [tikupilaritclt]
   parents: [northkiichchik]
   population: {actual: 18000}

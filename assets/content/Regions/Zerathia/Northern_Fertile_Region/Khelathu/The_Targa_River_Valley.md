@@ -1,13 +1,12 @@
 ---
 shortcode: targavalley
-name: {full: The Targa River Valley}
+name: {full: The Targa River Valley, demonym: Khelathi}
 type: place
 subType: region
 description: "The valley of the Targa River in Au'Khelathu, where an ancient monolith stands alone carrying the first fragments of a prophecy that the astrologers' road follows."
 tags: [valley, sacred]
 data:
   culture: khelathiclt
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: null}

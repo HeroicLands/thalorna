@@ -1,13 +1,12 @@
 ---
 shortcode: tokchiaskargn
-name: {full: Tokchi Aska Region, en: [One Fire Region, Ts'uma No'tun Region]}
+name: {full: Tokchi Aska Region, en: [One Fire Region, Ts'uma No'tun Region], demonym: Tokchi Aska}
 type: place
 subType: region
 description: "The great river valley, the old eastern ranges, and the swamps and shell coasts of the south—the land of the One Fire, in Northern Kì'ìch'chik."
 tags: [region]
 data:
   borders: [{to: hanalxilanrgn, bearing: NE}, {to: tenlayargn, bearing: W}]
-  english: {demonym: "Fire People", reading: "FIRE PEE-pul", plural: "Fire People"}
   lore: [tokchiliclt]
   parents: [northkiichchik]
   population: {actual: 1500000}

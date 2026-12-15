@@ -1,12 +1,11 @@
 ---
 shortcode: chendrapurland
-name: {full: Chendrapur Land}
+name: {full: Chendrapur Land, demonym: Chendrapuri}
 type: place
 subType: region
 description: "The land of the city-state of Chendrapur—the lower Chandramahi and its delta, the gem-road up the valley behind it, and the roadstead at the river mouth where the galleys lie."
 tags: [region, held]
 data:
-  english: {demonym: "Chandrapuri", reading: "chan-druh-POO-ree"}
   lore: [vedyariclt]
   parents: [vedyarargn]
   population: {actual: 6000000}

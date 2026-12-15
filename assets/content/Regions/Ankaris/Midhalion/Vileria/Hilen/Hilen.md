@@ -1,12 +1,11 @@
 ---
 shortcode: hylen
-name: {full: Hilen}
+name: {full: Hilen, demonym: Hilenen}
 type: place
 subType: region
 description: "The breadbasket of the Vilérian Empire—the land of the Province of Hilen, fertile lowlands and terraced hill-country of vast estates producing the grain, wine and oil that feed the empire."
 tags: [region]
 data:
-  english: {demonym: Vylarian, reading: vy-LAIR-ee-un}
   lore: [humanflk]
   parents: [vylariargn]
   population: {actual: 7000000}

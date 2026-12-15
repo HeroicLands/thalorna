@@ -1,16 +1,11 @@
 ---
 shortcode: vardanreach
-name: {full: Vardanriich}
+name: {full: Vardanriich, demonym: Vardanriichan}
 type: place
 subType: region
 description: "The Vardain nation's name for the north of Eilwìth—the plain, the fells and the high valleys—which kept the Khazari's friendship for millennia until the Nordmen took it sixty years ago."
 tags: [region, history]
-data:
-  english: {demonym: "Vardain", reading: "VAR-dane", plural: "Vardain"}
-  lore: [vardain]
-  parents: [eilwith]
-  population: {actual: 0}
-  packFolder: eilwith
+data: {lore: [vardain], parents: [eilwith], population: {actual: 0}, packFolder: eilwith}
 ---
 
 ## Overview {#overview}

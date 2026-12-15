@@ -1,12 +1,11 @@
 ---
 shortcode: ondareth
-name: {full: Ondareth}
+name: {full: Ondareth, demonym: Ondarethan}
 type: place
 subType: region
 description: "The land of the Republic of Ondareth—the west and south-west of Eilwìth, from its fog-bound western coast to the upland edge of the Central Highlands, living by fishing, middling farms, horses and the carrying trade, with the legion's frontier at its northern end."
 tags: [region, coastal]
 data:
-  english: {demonym: "Ondarethan", reading: "on-DAR-eth-un"}
   lore: [humanflk]
   parents: [eilwith]
   borders:

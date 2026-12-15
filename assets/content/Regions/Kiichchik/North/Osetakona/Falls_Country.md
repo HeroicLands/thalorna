@@ -1,13 +1,12 @@
 ---
 shortcode: kahsiotargn
-name: {full: Falls Country, oset: [kahsiotaten]}
+name: {full: Falls Country, oset: [kahsiotaten], demonym: Kahsiotatenkona}
 type: place
 subType: region
 description: "The heart of the Grove around the Great Falls and down the Great River: the Kettle, the longest portage in the north, the Beaver People's marshes and the empty Lake of Islands."
 tags: [region]
 data:
   culture: osetakonaclt
-  english: {demonym: "Maple People", reading: "MAY-pul PEE-pul", plural: "Maple People"}
   lore: [osetakonaclt]
   parents: [osetakonargn]
   population: {actual: 280000}

@@ -1,12 +1,11 @@
 ---
 shortcode: leonrik
-name: {full: Lyenrik}
+name: {full: Lyenrik, demonym: Lyenriki}
 type: place
 subType: region
 description: "The land of the Kingdom of Lyenrik—the central-southern lowlands of Tarvénia between the mountains and the coast, the richest farmland in the west, watched by a chain of towers down its red river."
 tags: [region]
 data:
-  english: {demonym: "Lienriki", reading: "lee-en-RIK-ee"}
   lore: [humanflk]
   parents: [tarvenirgn]
   population: {actual: 1000000}

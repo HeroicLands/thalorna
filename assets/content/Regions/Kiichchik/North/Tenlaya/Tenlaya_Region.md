@@ -1,6 +1,6 @@
 ---
 shortcode: tenlayargn
-name: {full: Tenlaya Region}
+name: {full: Tenlaya Region, demonym: Tenlaya}
 type: place
 subType: region
 description: "The great grassland and its migrating herds, the river villages and the dry country beyond the mountains—the land of the Grass People, at the center of Northern Kì'ìch'chik."
@@ -12,7 +12,6 @@ data:
     - {to: tokchiaskargn, bearing: E}
     - {to: teyumirgn, bearing: SW}
   culture: tenlayaclt
-  english: {demonym: "Grass People", reading: "GRASS PEE-pul", plural: "Grass People"}
   lore: [tenlayaclt]
   parents: [northkiichchik]
   population: {actual: 300000}

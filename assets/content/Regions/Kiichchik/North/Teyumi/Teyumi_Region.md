@@ -1,6 +1,6 @@
 ---
 shortcode: teyumirgn
-name: {full: Teyumi Region}
+name: {full: Teyumi Region, demonym: Teyumi}
 type: place
 subType: region
 description: "Mesas, canyons and canal lowlands on the northern rim of the desert—the land of the Turquoise People, in Northern Kì'ìch'chik."
@@ -8,7 +8,6 @@ tags: [region]
 data:
   borders: [{to: chakultzklrgn, bearing: S}, {to: tenlayargn, bearing: NE}]
   culture: teyumiclt
-  english: {demonym: "Turquoise People", reading: "TUR-kwoyz PEE-pul", plural: "Turquoise People"}
   lore: [teyumiclt]
   parents: [northkiichchik]
   population: {actual: 150000}

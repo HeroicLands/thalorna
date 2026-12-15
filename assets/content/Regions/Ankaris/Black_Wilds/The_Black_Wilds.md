@@ -1,12 +1,11 @@
 ---
 shortcode: blackwilds
-name: {full: The Black Wilds, tant: [Hwenhatou]}
+name: {full: The Black Wilds, tant: [Hwenhatou], demonym: Hwenhatoutsou}
 type: place
 subType: region
 description: "The steppe and broken hill-country north of the Empire of Tantsou, beyond its northern marches: grazing and wells fought over by the horse-riding tribes, the far-northern Grukar nests, and the riders of Wogen Henzhwo's confederation in Tantsou's northern districts."
 tags: [region, steppe, frontier]
 data:
-  english: {demonym: "Hwenhatoutsou", reading: "hwen-hah-TOO-tsoo", plural: "Hwenhatoutsou"}
   lore: [humanflk, grukarfolk]
   parents: [ankrscntnnt]
   population: {actual: null}

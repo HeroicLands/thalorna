@@ -1,13 +1,12 @@
 ---
 shortcode: koyohasko
-name: {full: Great Shell, tokc: [koyo hasko]}
+name: {full: Great Shell, tokc: [koyo hasko], demonym: Koyoli}
 type: place
 subType: settlement
 description: "The Great Shell, the largest of the shell towns: an island of heaped shell cut by canals, seat of the leading Shell Chief, home of the Holders' pledge and the ground of the Shell Fair."
 tags: [town]
 data:
   culture: tokchiliclt
-  english: {demonym: "Koyoli", reading: "koh-YOH-lee"}
   lore: [tokchiliclt]
   parents: [koyalorgn]
   population: {actual: 5000}

@@ -1,12 +1,11 @@
 ---
 shortcode: kostarosdst
-name: {full: Kostaros District}
+name: {full: Kostaros District, demonym: Kostaran}
 type: place
 subType: region
 description: "The land of the Helionite city-state of Kostaros—the coastal district it governs, including the city of Mirtelos."
 tags: [region]
 data:
-  english: {demonym: "Kostaran", reading: "kos-TAR-un"}
   lore: [humanflk]
   parents: [helionis]
   population: {actual: 70000}

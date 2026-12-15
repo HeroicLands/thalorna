@@ -1,12 +1,11 @@
 ---
 shortcode: xerathia
-name: {full: Zerathia}
+name: {full: Zerathia, demonym: Zerathian}
 type: place
 subType: region
 description: The southern continent—fertile crescent along the Vilérian Sea, trackless equatorial rainforests in the interior, and endless savannahs in the deep south.
 tags: [continent]
 data:
-  english: {demonym: "Zerathian", reading: "zeh-RATH-ee-un"}
   lore: [humanflk, flksenali, flkkhazar]
   parents: [worldthlrn]
   borders: [{to: sandvsmdr, bearing: E}]

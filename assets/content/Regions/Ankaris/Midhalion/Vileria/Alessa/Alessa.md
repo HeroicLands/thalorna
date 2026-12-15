@@ -1,12 +1,11 @@
 ---
 shortcode: alyssa
-name: {full: Alessa}
+name: {full: Alessa, demonym: Alessen}
 type: place
 subType: region
 description: "The heartland of the Vilérian Empire—the land of the Province of Alessa, a near-continuous quilt of towns, villas and senatorial estates around the imperial capital, knit by the oldest Vilérian roads."
 tags: [region]
 data:
-  english: {demonym: Vylarian, reading: vy-LAIR-ee-un}
   lore: [humanflk]
   parents: [vylariargn]
   population: {actual: 7000000}

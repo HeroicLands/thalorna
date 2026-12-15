@@ -1,12 +1,11 @@
 ---
 shortcode: teilvari
-name: {full: Teilvari}
+name: {full: Teilvari, demonym: Teilvarian}
 type: place
 subType: region
 description: "The deep old forest of western Dúnavarre along the edge of Seirasto, the last country of the Seilvri, into which the Order of the Just Blade cuts a road a few miles deeper every summer."
 tags: [region, forest]
 data:
-  english: {demonym: "Seilvri", reading: "SAYL-vree", plural: "Seilvri"}
   lore: [humanflk]
   parents: [dunavarre]
   borders: [{to: hallowwood, bearing: W}]

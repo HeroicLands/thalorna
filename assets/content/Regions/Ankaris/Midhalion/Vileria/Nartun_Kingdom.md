@@ -1,12 +1,11 @@
 ---
 shortcode: nartumkngdm
-name: {full: Nartun Kingdom}
+name: {full: Nartun Kingdom, demonym: Nartuni}
 type: place
 subType: region
 description: "The land of the Holy Kingdom of Nartun—forested uplands in the north-east of the Viléria Region, between Hilen's estates and the forest-steppe of Velanthia, held in great part by its temples and worked by woodsmen, charcoalers and carvers."
 tags: [region]
 data:
-  english: {demonym: "Nartuni", reading: "nar-TOO-nee"}
   lore: [humanflk]
   parents: [vylariargn]
   population: {actual: 2500000}

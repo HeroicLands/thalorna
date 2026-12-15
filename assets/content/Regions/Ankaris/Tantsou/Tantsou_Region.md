@@ -1,12 +1,11 @@
 ---
 shortcode: tantsouregin
-name: {full: Tantsou Region}
+name: {full: Tantsou Region, demonym: Tantsoutsou}
 type: place
 subType: region
 description: The Tantsou heartland—the mountain-guarded river basins and plains of Ankaris's far east, cradle of the Empire of Tantsou.
 tags: [region]
 data:
-  english: {demonym: Tantsou, reading: TANT-soo, plural: Tantsou}
   lore:
     - humanflk
     - celestlrdr

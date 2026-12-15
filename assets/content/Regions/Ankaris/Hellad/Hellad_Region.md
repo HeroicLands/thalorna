@@ -1,12 +1,11 @@
 ---
 shortcode: heladrgn
-name: {full: Hellád Region}
+name: {full: Hellád Region, demonym: Helladian}
 type: place
 subType: region
 description: Crossroads region of southern Ankaris—a transitional zone of city-states, trade routes, and mixed faiths between Aureldia and the eastern realms.
 tags: [region]
 data:
-  english: {demonym: "Helladian", reading: "heh-LAD-ee-un"}
   lore:
     - humanflk
     - heladwells

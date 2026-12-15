@@ -1,12 +1,11 @@
 ---
 shortcode: jenchairgn
-name: {full: Jenchai Region, en: [Jenchai Archipelago]}
+name: {full: Jenchai Region, en: [Jenchai Archipelago], demonym: Jenchaizu}
 type: place
 subType: region
 description: The Jenchai archipelago—a great volcanic island, a lesser island and their islets, carrying the nine volcanic peaks of the Nine Mountains, east of Tantsou and sovereign home of the feudal realm of Jenchai.
 tags: [region]
 data:
-  english: {demonym: "Jenchai", reading: "JEN-chy", plural: "Jenchai"}
   lore: [humanflk, tsaigenverse, hstryjenchai, empseatwar]
   parents: [ankrscntnnt]
   borders: [{to: easternstrt, bearing: W}]

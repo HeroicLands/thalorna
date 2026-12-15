@@ -1,13 +1,12 @@
 ---
 shortcode: khelzuretslt
-name: {full: Khelzuret Selat}
+name: {full: Khelzuret Selat, demonym: Khelathi}
 type: place
 subType: region
 description: "The mortuary country of the upper river—the temple-city of Khelzuret on the east bank and the great necropolis facing it across the water, the land of the Selat of Khelzuret."
 tags: [region]
 data:
   banner: khelathubnr
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 700000}

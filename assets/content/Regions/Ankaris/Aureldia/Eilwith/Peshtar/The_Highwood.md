@@ -1,12 +1,11 @@
 ---
 shortcode: highwood
-name: {full: The Haiwùd}
+name: {full: The Haiwùd, demonym: Haiwùdan}
 type: place
 subType: region
 description: "The pine highlands of the southern Peshtar Wilderness, above Ondareth's northern frontier at Kaermauth, and the country of the Bradhar."
 tags: [region, forest, mountain, frontier]
 data:
-  english: {demonym: "Bradhar", reading: "BRAD-har", plural: "Bradhar"}
   lore: [humanflk]
   parents: [pshtrwldrns]
   borders: [{to: nordmoor, bearing: N}, {to: stormwood, bearing: E}, {to: ondareth, bearing: S}]

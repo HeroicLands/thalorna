@@ -1,13 +1,12 @@
 ---
 shortcode: tulishlumuqrgn
-name: {full: Oak Valleys, shuq: [tulish lumuq]}
+name: {full: Oak Valleys, shuq: [tulish lumuq], demonym: Tulishash}
 type: place
 subType: region
 description: "Oak-studded foothills, a great reed-marsh valley and the snow mountains beyond it—the acorn-and-basket country of the Shell-Bead People, behind the western coast of Northern Kì'ìch'chik."
 tags: [region]
 data:
   culture: shuqashclt
-  english: {demonym: "Tulishash", reading: "too-LISH-ash"}
   lore: [shuqashclt]
   parents: [northkiichchik]
   population: {actual: 120000}

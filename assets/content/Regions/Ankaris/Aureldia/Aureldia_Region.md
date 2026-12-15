@@ -1,13 +1,12 @@
 ---
 shortcode: aureldirgn
-name: {full: Aureldia Region}
+name: {full: Aureldia Region, demonym: Aureldien}
 type: place
 subType: region
 description: The western heartland of the Aureldian faiths—a mosaic of kingdoms, city-states, and island realms bound by the Twelve rather than by crown.
 tags: [region, aureldia]
 data:
   culture: aureldianclt
-  english: {demonym: "Aureldian", reading: "aw-REL-dee-un"}
   lore:
     - humanflk
     - grukarfolk

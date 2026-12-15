@@ -1,12 +1,11 @@
 ---
 shortcode: salkhalon
-name: {full: Salkalon}
+name: {full: Salkalon, demonym: Salkalonen}
 type: place
 subType: region
 description: "The maritime province of the Vilérian Empire—the land of the Province of Salkalon, a working coast of shipyards, naval bases and fishing towns with agrarian estate-country behind it."
 tags: [region]
 data:
-  english: {demonym: Vylarian, reading: vy-LAIR-ee-un}
   lore: [humanflk]
   parents: [vylariargn]
   population: {actual: 5000000}
