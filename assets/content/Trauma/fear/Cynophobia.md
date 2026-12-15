@@ -3,6 +3,7 @@ shortcode: cynophb
 name: {full: Cynophobia}
 type: trauma
 subType: fear
+description: "Cynophobia is an intense, irrational fear of dogs."
 tags: []
 data:
   kind: fear

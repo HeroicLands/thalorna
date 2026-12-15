@@ -3,6 +3,7 @@ shortcode: vnstrphb
 name: {full: Venustraphobia}
 type: trauma
 subType: fear
+description: "Venustraphobia is an intense, irrational fear of beautiful women."
 tags: []
 data:
   kind: fear

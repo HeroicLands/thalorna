@@ -3,6 +3,7 @@ shortcode: polydact
 name: {full: Polydactyly}
 type: trauma
 subType: physcond
+description: "Polydactyly is a condition wherein a person is born with extra digits—additional fingers on a hand or additional toes on a foot."
 tags: []
 data:
   kind: physcond

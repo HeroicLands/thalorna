@@ -3,6 +3,7 @@ shortcode: thntphb
 name: {full: Thanatophobia}
 type: trauma
 subType: fear
+description: "Thanatophobia is an intense, irrational fear of mortality or the dying process."
 tags: []
 data:
   kind: fear

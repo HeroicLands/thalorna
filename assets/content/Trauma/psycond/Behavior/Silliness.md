@@ -3,6 +3,7 @@ shortcode: sllnss
 name: {full: Silliness}
 type: trauma
 subType: psycond
+description: "Silliness is a bent toward frivolity and play, an inability or unwillingness to take matters seriously when gravity is demanded."
 tags: []
 data:
   kind: quirk

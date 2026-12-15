@@ -3,6 +3,7 @@ shortcode: zoophb
 name: {full: Zoophobia}
 type: trauma
 subType: fear
+description: "Zoophobia is an intense, irrational fear of animals."
 tags: []
 data:
   kind: fear

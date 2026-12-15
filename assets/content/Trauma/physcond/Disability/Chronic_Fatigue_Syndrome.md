@@ -3,6 +3,7 @@ shortcode: cfs
 name: {full: Chronic Fatigue Syndrome}
 type: trauma
 subType: physcond
+description: "Chronic Fatigue Syndrome (CFS) is a crushing weariness that rest does not lift."
 tags: []
 data:
   kind: physcond

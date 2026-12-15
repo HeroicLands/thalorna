@@ -3,6 +3,7 @@ shortcode: cacophb
 name: {full: Cacophobia}
 type: trauma
 subType: fear
+description: "Cacophobia is an intense, irrational fear of ugliness, whether in objects, people, or situations."
 tags: []
 data:
   kind: fear

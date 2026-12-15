@@ -3,6 +3,7 @@ shortcode: clptphb
 name: {full: Cleptophobia}
 type: trauma
 subType: fear
+description: "Cleptophobia is an intense, irrational fear of theft or being stolen from."
 tags: []
 data:
   kind: fear

@@ -3,6 +3,7 @@ shortcode: biblphb
 name: {full: Bibliophobia}
 type: trauma
 subType: fear
+description: "Bibliophobia is an intense, irrational fear of books."
 tags: []
 data:
   kind: fear

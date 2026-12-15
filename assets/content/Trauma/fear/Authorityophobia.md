@@ -3,6 +3,7 @@ shortcode: arithphb
 name: {full: Authorityophobia}
 type: trauma
 subType: fear
+description: "Authorityophobia is an intense, irrational fear of authority figures or being in authoritative environments."
 tags: []
 data:
   kind: fear

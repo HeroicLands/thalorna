@@ -3,6 +3,7 @@ shortcode: gynophb
 name: {full: Gynophobia}
 type: trauma
 subType: fear
+description: "Gynophobia is an intense, irrational fear of women."
 tags: []
 data:
   kind: fear

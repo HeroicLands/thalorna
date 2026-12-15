@@ -3,6 +3,7 @@ shortcode: emetophb
 name: {full: Emetophobia}
 type: trauma
 subType: fear
+description: "Emetophobia is an intense, irrational fear of vomiting."
 tags: []
 data:
   kind: fear

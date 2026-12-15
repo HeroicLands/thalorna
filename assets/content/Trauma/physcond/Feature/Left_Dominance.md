@@ -3,6 +3,7 @@ shortcode: ldmnc
 name: {full: Left Dominance}
 type: trauma
 subType: physcond
+description: "Left Dominance is the natural favoring of the left side of the body."
 tags: []
 data:
   kind: physcond

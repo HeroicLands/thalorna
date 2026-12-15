@@ -3,6 +3,7 @@ shortcode: btnphb
 name: {full: Botanophobia}
 type: trauma
 subType: fear
+description: "Botanophobia is an intense, irrational fear of plants."
 tags: []
 data:
   kind: fear

@@ -3,6 +3,7 @@ shortcode: glrntd
 name: {full: Goal-oriented}
 type: trauma
 subType: psycond
+description: "A goal-oriented person fixes on reaching particular aims and ends."
 tags: []
 data:
   kind: quirk

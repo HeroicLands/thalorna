@@ -3,6 +3,7 @@ shortcode: deafness
 name: {full: Deafness}
 type: trauma
 subType: physcond
+description: "Deafness is the complete loss of hearing: the deaf person hears no sound at all."
 tags: []
 data:
   kind: physcond

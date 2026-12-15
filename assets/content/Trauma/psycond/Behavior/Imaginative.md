@@ -3,6 +3,7 @@ shortcode: imgntv
 name: {full: Imaginative}
 type: trauma
 subType: psycond
+description: "An imaginative person thinks inventively, pictures things vividly in the mind, and explores what lies beyond the ordinary."
 tags: []
 data:
   kind: quirk

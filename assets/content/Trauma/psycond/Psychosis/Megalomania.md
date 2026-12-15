@@ -3,6 +3,7 @@ shortcode: mglmn
 name: {full: Megalomania}
 type: trauma
 subType: psycond
+description: "Megalomania is an obsession with power, wealth or superiority."
 tags: []
 data:
   kind: disorder

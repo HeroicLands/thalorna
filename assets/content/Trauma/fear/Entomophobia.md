@@ -3,6 +3,7 @@ shortcode: entmphb
 name: {full: Entomophobia}
 type: trauma
 subType: fear
+description: "Entomophobia is an intense, irrational fear of insects."
 tags: []
 data:
   kind: fear

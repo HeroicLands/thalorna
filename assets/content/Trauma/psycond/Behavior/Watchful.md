@@ -3,6 +3,7 @@ shortcode: watchful
 name: {full: Watchful}
 type: trauma
 subType: psycond
+description: "Watchfulness is the habit of attending closely to one's surroundings."
 tags: []
 data:
   kind: quirk

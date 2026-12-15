@@ -3,6 +3,7 @@ shortcode: mlnphb
 name: {full: Melanophobia}
 type: trauma
 subType: fear
+description: "Melanophobia is an intense, irrational fear of the color black or things associated with black."
 tags: []
 data:
   kind: fear

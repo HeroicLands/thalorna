@@ -3,6 +3,7 @@ shortcode: clstrphb
 name: {full: Claustrophobia}
 type: trauma
 subType: fear
+description: "Claustrophobia is an intense, irrational fear of confined spaces."
 tags: []
 data:
   kind: fear

@@ -3,6 +3,7 @@ shortcode: inttv
 name: {full: Intuitive}
 type: trauma
 subType: psycond
+description: "An intuitive person understands ideas, situations and people by instinct, without reasoning it out step by step."
 tags: []
 data:
   kind: quirk

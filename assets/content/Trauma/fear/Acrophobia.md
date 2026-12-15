@@ -3,6 +3,7 @@ shortcode: acrophb
 name: {full: Acrophobia}
 type: trauma
 subType: fear
+description: "Acrophobia is an intense, irrational fear of heights."
 tags: []
 data:
   kind: fear

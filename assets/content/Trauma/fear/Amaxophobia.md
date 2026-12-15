@@ -3,6 +3,7 @@ shortcode: amaxphb
 name: {full: Amaxophobia}
 type: trauma
 subType: fear
+description: "Amaxophobia is an intense, irrational fear of driving or being in a cart, wagon, or other vehicle."
 tags: []
 data:
   kind: fear

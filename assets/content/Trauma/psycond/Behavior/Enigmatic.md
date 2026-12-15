@@ -3,6 +3,7 @@ shortcode: engmtc
 name: {full: Enigmatic}
 type: trauma
 subType: psycond
+description: "An enigmatic person has an air of mystery that makes others curious about them."
 tags: []
 data:
   kind: quirk

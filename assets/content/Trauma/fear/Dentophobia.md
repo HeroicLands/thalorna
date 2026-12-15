@@ -3,6 +3,7 @@ shortcode: dentophb
 name: {full: Dentophobia}
 type: trauma
 subType: fear
+description: "Dentophobia is an intense, irrational fear of dental procedures."
 tags: []
 data:
   kind: fear

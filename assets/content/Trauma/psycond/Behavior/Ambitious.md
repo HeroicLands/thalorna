@@ -3,6 +3,7 @@ shortcode: ambx
 name: {full: Ambitious}
 type: trauma
 subType: psycond
+description: "Ambition is a strong desire for success, power or renown."
 tags: []
 data:
   kind: quirk

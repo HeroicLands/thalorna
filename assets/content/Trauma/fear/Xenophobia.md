@@ -3,6 +3,7 @@ shortcode: xenophb
 name: {full: Xenophobia}
 type: trauma
 subType: fear
+description: "Xenophobia is an intense, irrational fear of strangers or foreigners."
 tags: []
 data:
   kind: fear

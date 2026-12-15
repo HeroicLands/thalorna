@@ -3,6 +3,7 @@ shortcode: ctglphb
 name: {full: Catagelophobia}
 type: trauma
 subType: fear
+description: "Catagelophobia is an intense, irrational fear of being ridiculed or humiliated."
 tags: []
 data:
   kind: fear

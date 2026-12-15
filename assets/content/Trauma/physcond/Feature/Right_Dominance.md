@@ -3,6 +3,7 @@ shortcode: rdmnc
 name: {full: Right Dominance}
 type: trauma
 subType: physcond
+description: "Right Dominance is the natural favoring of the right side of the body."
 tags: []
 data:
   kind: physcond

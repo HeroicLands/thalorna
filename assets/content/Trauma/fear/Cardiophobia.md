@@ -3,6 +3,7 @@ shortcode: crdphb
 name: {full: Cardiophobia}
 type: trauma
 subType: fear
+description: "Cardiophobia is an intense, irrational fear of heart-related issues."
 tags: []
 data:
   kind: fear

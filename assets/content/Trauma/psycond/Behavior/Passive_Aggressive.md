@@ -3,6 +3,7 @@ shortcode: passivea
 name: {full: Passive-Aggressive}
 type: trauma
 subType: psycond
+description: "A passive-aggressive person shows anger, resistance or disagreement only sidelong."
 tags: []
 data:
   kind: quirk

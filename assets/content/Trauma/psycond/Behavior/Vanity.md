@@ -3,6 +3,7 @@ shortcode: vanity
 name: {full: Vanity}
 type: trauma
 subType: psycond
+description: "Vanity is too great a pride in one's looks, achievements or qualities, usually with a preoccupation with how others see one."
 tags: []
 data:
   kind: quirk

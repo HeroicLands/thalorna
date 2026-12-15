@@ -3,6 +3,7 @@ shortcode: galeophb
 name: {full: Galeophobia}
 type: trauma
 subType: fear
+description: "Galeophobia is an intense, irrational fear of sharks."
 tags: []
 data:
   kind: fear

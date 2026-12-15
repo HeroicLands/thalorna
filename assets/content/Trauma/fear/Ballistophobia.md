@@ -3,6 +3,7 @@ shortcode: ballphb
 name: {full: Ballistophobia}
 type: trauma
 subType: fear
+description: "Ballistophobia is an intense, irrational fear of projectiles."
 tags: []
 data:
   kind: fear

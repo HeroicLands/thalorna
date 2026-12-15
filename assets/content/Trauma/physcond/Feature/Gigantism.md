@@ -3,6 +3,7 @@ shortcode: ggntsm
 name: {full: Gigantism}
 type: trauma
 subType: physcond
+description: "Gigantism is abnormal, excessive growth caused by too much growth hormone, so that a person reaches extraordinary height and size."
 tags: []
 data:
   kind: physcond

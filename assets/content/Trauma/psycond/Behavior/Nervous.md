@@ -3,6 +3,7 @@ shortcode: nervous
 name: {full: Nervous}
 type: trauma
 subType: psycond
+description: "Chronic Nervousness refers to a persistent state of anxiety and unease."
 tags: []
 data:
   kind: quirk

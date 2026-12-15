@@ -3,6 +3,7 @@ shortcode: mchvlln
 name: {full: Machiavellian}
 type: trauma
 subType: psycond
+description: "A Machiavellian person manipulates, deceives and uses others for their own gain, with little regard for right and wrong."
 tags: []
 data:
   kind: disorder

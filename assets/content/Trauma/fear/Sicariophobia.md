@@ -3,6 +3,7 @@ shortcode: scrphb
 name: {full: Sicariophobia}
 type: trauma
 subType: fear
+description: "Sicariophobia is an intense, irrational fear of being murdered or of murder itself."
 tags: []
 data:
   kind: fear

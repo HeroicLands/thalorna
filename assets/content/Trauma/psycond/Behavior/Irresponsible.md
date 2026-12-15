@@ -3,6 +3,7 @@ shortcode: irrespon
 name: {full: Irresponsible}
 type: trauma
 subType: psycond
+description: "An irresponsible person neglects duties, promises and consequences for the pleasure of the moment."
 tags: []
 data:
   kind: disorder

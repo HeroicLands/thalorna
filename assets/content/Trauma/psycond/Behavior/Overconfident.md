@@ -3,6 +3,7 @@ shortcode: overconf
 name: {full: Overconfident}
 type: trauma
 subType: psycond
+description: "Overconfidence is a settled habit of mind in which a person always overrates their abilities, knowledge or judgment."
 tags: []
 data:
   kind: disorder

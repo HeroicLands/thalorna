@@ -3,6 +3,7 @@ shortcode: cdpndnt
 name: {full: Codependent}
 type: trauma
 subType: psycond
+description: "Codependency is leaning too heavily, in heart and spirit, on another person, usually one who needs care."
 tags: []
 data:
   kind: disorder

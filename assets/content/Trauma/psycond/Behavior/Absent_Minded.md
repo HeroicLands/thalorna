@@ -3,6 +3,7 @@ shortcode: absntmd
 name: {full: Absent-Minded}
 type: trauma
 subType: psycond
+description: "An absent-minded person is forgetful, easily distracted, and often lost in thought."
 tags: []
 data:
   kind: quirk

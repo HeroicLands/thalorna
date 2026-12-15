@@ -3,6 +3,7 @@ shortcode: ephbphb
 name: {full: Ephebiphobia}
 type: trauma
 subType: fear
+description: "Ephebiphobia is an intense, irrational fear of teenagers or adolescents."
 tags: []
 data:
   kind: fear

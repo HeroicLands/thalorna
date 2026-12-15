@@ -3,6 +3,7 @@ shortcode: kmpnphb
 name: {full: Koumpounophobia}
 type: trauma
 subType: fear
+description: "Koumpounophobia is an intense, irrational fear of buttons."
 tags: []
 data:
   kind: fear

@@ -3,6 +3,7 @@ shortcode: cmpssnt
 name: {full: Compassionate}
 type: trauma
 subType: psycond
+description: "A compassionate person feels deep sympathy for others and cares about their welfare."
 tags: []
 data:
   kind: quirk

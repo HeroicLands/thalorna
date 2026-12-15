@@ -3,6 +3,7 @@ shortcode: eqnphb
 name: {full: Equinophobia}
 type: trauma
 subType: fear
+description: "Equinophobia is an intense, irrational fear of horses."
 tags: []
 data:
   kind: fear

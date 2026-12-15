@@ -3,6 +3,7 @@ shortcode: chrmphb
 name: {full: Chromophobia}
 type: trauma
 subType: fear
+description: "Chromophobia is an intense, irrational fear of colors or a specific color."
 tags: []
 data:
   kind: fear

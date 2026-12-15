@@ -3,6 +3,7 @@ shortcode: dysphr
 name: {full: Dysphoria}
 type: trauma
 subType: psycond
+description: "Dysphoria is a deep unease or discontent, a restless, anxious discomfort of the spirit."
 tags: []
 data:
   kind: quirk

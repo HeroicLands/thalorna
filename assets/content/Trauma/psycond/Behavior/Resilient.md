@@ -3,6 +3,7 @@ shortcode: rslnt
 name: {full: Resilient}
 type: trauma
 subType: psycond
+description: "Resilience is the power to recover quickly from hardship, setback and trouble."
 tags: []
 data:
   kind: quirk

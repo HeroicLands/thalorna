@@ -3,6 +3,7 @@ shortcode: iatrophb
 name: {full: Iatrophobia}
 type: trauma
 subType: fear
+description: "Iatrophobia is an intense, irrational fear of physicians or medical treatment."
 tags: []
 data:
   kind: fear

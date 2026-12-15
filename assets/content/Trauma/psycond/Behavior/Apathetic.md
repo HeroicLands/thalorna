@@ -3,6 +3,7 @@ shortcode: apthtc
 name: {full: Apathetic}
 type: trauma
 subType: psycond
+description: "Apathy is a deep, spreading want of interest, eagerness or care for the things others find absorbing or important."
 tags: []
 data:
   kind: disorder

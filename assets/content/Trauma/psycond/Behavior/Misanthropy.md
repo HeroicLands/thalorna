@@ -3,6 +3,7 @@ shortcode: msnthrpy
 name: {full: Misanthropy}
 type: trauma
 subType: psycond
+description: "Misanthropy is a deep-rooted distrust or dislike of people in general."
 tags: []
 data:
   kind: disorder

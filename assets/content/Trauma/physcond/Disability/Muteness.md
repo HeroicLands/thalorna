@@ -3,6 +3,7 @@ shortcode: muteness
 name: {full: Muteness}
 type: trauma
 subType: physcond
+description: "Muteness is the complete inability to speak, either due to physical, neurological, or psychological factors."
 tags: []
 data:
   kind: physcond

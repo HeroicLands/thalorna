@@ -3,6 +3,7 @@ shortcode: cunning
 name: {full: Cunning}
 type: trauma
 subType: psycond
+description: "A cunning person gets what they want through cleverness, scheming and quiet manipulation."
 tags: []
 data:
   kind: quirk

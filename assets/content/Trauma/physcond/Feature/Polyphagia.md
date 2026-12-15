@@ -3,6 +3,7 @@ shortcode: plyphg
 name: {full: Polyphagia}
 type: trauma
 subType: physcond
+description: "Polyphagia is an unquenchable hunger that strikes from within the body itself."
 tags: []
 data:
   kind: physcond

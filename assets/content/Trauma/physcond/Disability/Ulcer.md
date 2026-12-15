@@ -3,6 +3,7 @@ shortcode: ulcer
 name: {full: Ulcer}
 type: trauma
 subType: physcond
+description: "An ulcer is an open sore on the skin or inside the body, most often in the stomach or the gut."
 tags: []
 data:
   kind: physcond

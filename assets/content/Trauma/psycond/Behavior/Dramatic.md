@@ -3,6 +3,7 @@ shortcode: dramatic
 name: {full: Dramatic}
 type: trauma
 subType: psycond
+description: "A dramatic person shows their feelings and meets events in an exaggerated, theatrical way."
 tags: []
 data:
   kind: disorder

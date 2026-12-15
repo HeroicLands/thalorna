@@ -3,6 +3,7 @@ shortcode: vitiligo
 name: {full: Vitiligo}
 type: trauma
 subType: physcond
+description: "Vitiligo is a loss of color from the skin in patches, leaving uneven white marks across the body."
 tags: []
 data:
   kind: physcond

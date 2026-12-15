@@ -3,6 +3,7 @@ shortcode: clrphb
 name: {full: Coulrophobia}
 type: trauma
 subType: fear
+description: "Coulrophobia is an intense, irrational fear of clowns."
 tags: []
 data:
   kind: fear

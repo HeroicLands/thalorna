@@ -3,6 +3,7 @@ shortcode: cautious
 name: {full: Cautious}
 type: trauma
 subType: psycond
+description: "A cautious person weighs the risks and likely outcomes before they act."
 tags: []
 data:
   kind: quirk

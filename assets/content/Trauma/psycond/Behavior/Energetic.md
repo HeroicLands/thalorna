@@ -3,6 +3,7 @@ shortcode: enrgtc
 name: {full: Energetic}
 type: trauma
 subType: psycond
+description: "An energetic person has a great natural store of vigor of body and mind."
 tags: []
 data:
   kind: disorder

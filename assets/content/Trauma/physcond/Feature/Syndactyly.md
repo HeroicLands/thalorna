@@ -3,6 +3,7 @@ shortcode: syndacty
 name: {full: Syndactyly}
 type: trauma
 subType: physcond
+description: "Syndactyly is a condition of the flesh wherein two or more digits are bound together."
 tags: []
 data:
   kind: physcond

@@ -3,6 +3,7 @@ shortcode: htntlrnc
 name: {full: Heat Intolerance}
 type: trauma
 subType: physcond
+description: "Heat intolerance is an unusual sensitivity to heat: a person with it suffers in warm places where others are merely warm."
 tags: []
 data:
   kind: physcond

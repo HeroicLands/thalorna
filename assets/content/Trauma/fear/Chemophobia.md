@@ -3,6 +3,7 @@ shortcode: chemophb
 name: {full: Chemophobia}
 type: trauma
 subType: fear
+description: "Chemophobia is an intense, irrational fear of chemicals or chemical compounds."
 tags: []
 data:
   kind: fear

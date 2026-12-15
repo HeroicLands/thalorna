@@ -3,6 +3,7 @@ shortcode: necrophb
 name: {full: Necrophobia}
 type: trauma
 subType: fear
+description: "Necrophobia is an intense, irrational fear of death or dead things."
 tags: []
 data:
   kind: fear

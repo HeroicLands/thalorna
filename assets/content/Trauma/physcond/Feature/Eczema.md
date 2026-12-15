@@ -3,6 +3,7 @@ shortcode: eczema
 name: {full: Eczema}
 type: trauma
 subType: physcond
+description: "Eczema (also known as atopic dermatitis) is a lasting sickness of the skin, which turns inflamed, itchy, dry and red."
 tags: []
 data:
   kind: physcond

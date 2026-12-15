@@ -3,6 +3,7 @@ shortcode: chrptphb
 name: {full: Chiroptophobia}
 type: trauma
 subType: fear
+description: "Chiroptophobia is an intense, irrational fear of bats."
 tags: []
 data:
   kind: fear

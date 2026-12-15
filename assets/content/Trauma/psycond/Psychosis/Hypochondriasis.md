@@ -3,6 +3,7 @@ shortcode: hypochon
 name: {full: Hypochondriasis}
 type: trauma
 subType: psycond
+description: "Hypochondriasis, also called health anxiety, is a fixed belief that one is gravely ill when a healer finds little or nothing wrong."
 tags: []
 data:
   kind: quirk

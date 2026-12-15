@@ -3,6 +3,7 @@ shortcode: calm
 name: {full: Calm}
 type: trauma
 subType: psycond
+description: "A calm person stays composed, steady and at peace through strain, conflict and hardship."
 tags: []
 data:
   kind: quirk

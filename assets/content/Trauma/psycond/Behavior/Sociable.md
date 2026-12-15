@@ -3,6 +3,7 @@ shortcode: sociable
 name: {full: Sociable}
 type: trauma
 subType: psycond
+description: "Sociability is the natural draw toward others, the ease of mind that comes in company and conversation."
 tags: []
 data:
   kind: quirk

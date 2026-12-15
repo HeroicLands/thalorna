@@ -3,6 +3,7 @@ shortcode: astrphb
 name: {full: Astraphobia}
 type: trauma
 subType: fear
+description: "Astraphobia is an intense, irrational fear of thunder and lightning."
 tags: []
 data:
   kind: fear

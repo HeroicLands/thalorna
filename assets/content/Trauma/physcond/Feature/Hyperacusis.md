@@ -3,6 +3,7 @@ shortcode: hyprcss
 name: {full: Hyperacusis}
 type: trauma
 subType: physcond
+description: "Hyperacusis is a sharpened hearing that turns everyday sounds unbearably loud or painful."
 tags: []
 data:
   kind: physcond

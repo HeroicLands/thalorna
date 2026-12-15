@@ -3,6 +3,7 @@ shortcode: arthrts
 name: {full: Arthritis}
 type: trauma
 subType: physcond
+description: "Arthritis is swelling and stiffness of the joints, bringing pain and a loss of easy movement."
 tags: []
 data:
   kind: physcond

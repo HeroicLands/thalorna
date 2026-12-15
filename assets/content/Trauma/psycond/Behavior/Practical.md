@@ -3,6 +3,7 @@ shortcode: prctcl
 name: {full: Practical}
 type: trauma
 subType: psycond
+description: "A practical person looks for the realistic, thrifty, workable way to solve a problem or do the day's work."
 tags: []
 data:
   kind: quirk

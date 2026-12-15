@@ -3,6 +3,7 @@ shortcode: precise
 name: {full: Precise}
 type: trauma
 subType: psycond
+description: "A precise person works with great accuracy and care for detail, so that every part of their task is exact and carefully measured."
 tags: []
 data:
   kind: quirk

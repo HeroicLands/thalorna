@@ -3,6 +3,7 @@ shortcode: avoidant
 name: {full: Avoidant}
 type: trauma
 subType: psycond
+description: "Avoidance is a deep-rooted fear of rejection, criticism or disapproval that drives a person away from company."
 tags: []
 data:
   kind: disorder

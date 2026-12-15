@@ -3,6 +3,7 @@ shortcode: gamophb
 name: {full: Gamophobia}
 type: trauma
 subType: fear
+description: "Gamophobia is an intense, irrational fear of marriage or commitment."
 tags: []
 data:
   kind: fear

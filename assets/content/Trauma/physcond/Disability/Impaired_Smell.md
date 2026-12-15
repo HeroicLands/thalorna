@@ -3,6 +3,7 @@ shortcode: impaire2
 name: {full: Impaired Smell}
 type: trauma
 subType: physcond
+description: "Impaired Smell is a diminished ability to detect and perceive odors."
 tags: []
 data:
   kind: physcond

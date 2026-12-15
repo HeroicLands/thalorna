@@ -3,6 +3,7 @@ shortcode: cnfdnt
 name: {full: Confident}
 type: trauma
 subType: psycond
+description: "Confidence is a person's belief in their own abilities, decisions and judgment."
 tags: []
 data:
   kind: quirk

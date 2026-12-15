@@ -3,6 +3,7 @@ shortcode: dwarfism
 name: {full: Dwarfism}
 type: trauma
 subType: physcond
+description: "Dwarfism is a medical condition characterized by significantly shorter stature and disproportionate body growth."
 tags: []
 data:
   kind: physcond

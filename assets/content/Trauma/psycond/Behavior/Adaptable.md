@@ -3,6 +3,7 @@ shortcode: adapt
 name: {full: Adaptable}
 type: trauma
 subType: psycond
+description: "An adaptable person adjusts easily to new situations, challenges and surroundings."
 tags: []
 data:
   kind: quirk

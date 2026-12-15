@@ -3,6 +3,7 @@ shortcode: musophb
 name: {full: Musophobia}
 type: trauma
 subType: fear
+description: "Musophobia is an intense, irrational fear of mice or rats."
 tags: []
 data:
   kind: fear

@@ -3,6 +3,7 @@ shortcode: asthma
 name: {full: Asthma}
 type: trauma
 subType: physcond
+description: "Asthma is a chronic condition of the lungs, where the airways become narrowed and inflamed, causing difficulty in breathing."
 tags: []
 data:
   kind: physcond

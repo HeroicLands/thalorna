@@ -3,6 +3,7 @@ shortcode: lgyrphb
 name: {full: Ligyrophobia}
 type: trauma
 subType: fear
+description: "Ligyrophobia is an intense, irrational fear of loud noises."
 tags: []
 data:
   kind: fear

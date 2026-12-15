@@ -3,6 +3,7 @@ shortcode: thmtphb
 name: {full: Thaumatophobia}
 type: trauma
 subType: fear
+description: "Thaumatophobia is an intense, irrational fear of magic or supernatural occurrences."
 tags: []
 data:
   kind: fear

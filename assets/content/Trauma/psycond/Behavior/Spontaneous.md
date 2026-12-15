@@ -3,6 +3,7 @@ shortcode: spntns
 name: {full: Spontaneous}
 type: trauma
 subType: psycond
+description: "Spontaneity is the tendency to act on impulse, without lengthy deliberation or planning."
 tags: []
 data:
   kind: quirk

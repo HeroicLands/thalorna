@@ -3,6 +3,7 @@ shortcode: selfsuf
 name: {full: Self-sufficient}
 type: trauma
 subType: psycond
+description: "Self-sufficiency is the capacity and inclination to provide for oneself without constant reliance upon others."
 tags: []
 data:
   kind: quirk

@@ -3,6 +3,7 @@ shortcode: stoic
 name: {full: Stoic}
 type: trauma
 subType: psycond
+description: "A stoic person bears pain, hardship and inner turmoil without showing what they feel or seeming moved by it."
 tags: []
 data:
   kind: disorder

@@ -3,6 +3,7 @@ shortcode: ergophb
 name: {full: Ergophobia}
 type: trauma
 subType: fear
+description: "Ergophobia is an intense, irrational fear of work or the workplace."
 tags: []
 data:
   kind: fear

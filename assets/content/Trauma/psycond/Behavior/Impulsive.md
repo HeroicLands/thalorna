@@ -3,6 +3,7 @@ shortcode: implsv
 name: {full: Impulsive}
 type: trauma
 subType: psycond
+description: "An impulsive person acts on the urge, wish or feeling of the moment without weighing what will come of it later."
 tags: []
 data:
   kind: disorder

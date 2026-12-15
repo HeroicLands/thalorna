@@ -3,6 +3,7 @@ shortcode: advs
 name: {full: Adventurous}
 type: trauma
 subType: psycond
+description: "An adventurous person welcomes risk, seeks out the new, and meets the unknown with eagerness."
 tags: []
 data:
   kind: quirk

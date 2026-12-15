@@ -3,6 +3,7 @@ shortcode: frigophb
 name: {full: Frigophobia}
 type: trauma
 subType: fear
+description: "Frigophobia is an intense, irrational fear of cold or cold things."
 tags: []
 data:
   kind: fear

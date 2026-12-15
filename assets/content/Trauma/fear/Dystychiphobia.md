@@ -3,6 +3,7 @@ shortcode: dystychi
 name: {full: Dystychiphobia}
 type: trauma
 subType: fear
+description: "Dystychiphobia is an intense, irrational fear of accidents."
 tags: []
 data:
   kind: fear

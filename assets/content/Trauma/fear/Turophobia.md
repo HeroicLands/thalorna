@@ -3,6 +3,7 @@ shortcode: turophb
 name: {full: Turophobia}
 type: trauma
 subType: fear
+description: "Turophobia is an intense, irrational fear of cheese."
 tags: []
 data:
   kind: fear

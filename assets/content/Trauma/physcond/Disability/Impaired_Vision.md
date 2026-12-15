@@ -3,6 +3,7 @@ shortcode: imprdvsn
 name: {full: Impaired Vision}
 type: trauma
 subType: physcond
+description: "Impaired Vision is a condition where one's ability to see clearly is reduced, causing difficulties in performing everyday tasks."
 tags: []
 data:
   kind: physcond

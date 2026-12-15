@@ -3,6 +3,7 @@ shortcode: decisive
 name: {full: Decisive}
 type: trauma
 subType: psycond
+description: "A decisive person makes clear, quick, confident decisions without hesitating."
 tags: []
 data:
   kind: quirk

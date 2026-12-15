@@ -3,6 +3,7 @@ shortcode: indpndnt
 name: {full: Independent}
 type: trauma
 subType: psycond
+description: "An independent person thinks, acts and decides for themselves, leaning little on others for guidance or help."
 tags: []
 data:
   kind: quirk

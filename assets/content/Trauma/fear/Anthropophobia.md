@@ -3,6 +3,7 @@ shortcode: anthpphb
 name: {full: Anthropophobia}
 type: trauma
 subType: fear
+description: "Anthropophobia is an intense, irrational fear of people or society."
 tags: []
 data:
   kind: fear

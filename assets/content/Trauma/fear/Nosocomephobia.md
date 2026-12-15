@@ -3,6 +3,7 @@ shortcode: nscmphb
 name: {full: Nosocomephobia}
 type: trauma
 subType: fear
+description: "Nosocomephobia is an intense, irrational fear of sick people or being around those who are ill."
 tags: []
 data:
   kind: fear

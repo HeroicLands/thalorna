@@ -3,6 +3,7 @@ shortcode: sspcs
 name: {full: Suspicious}
 type: trauma
 subType: psycond
+description: "Suspicion is a wariness toward others' intentions and a tendency to doubt their sincerity or honesty."
 tags: []
 data:
   kind: quirk

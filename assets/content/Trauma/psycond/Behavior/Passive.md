@@ -3,6 +3,7 @@ shortcode: passive
 name: {full: Passive}
 type: trauma
 subType: psycond
+description: "A passive person avoids pressing their own way, avoids conflict, and avoids taking charge."
 tags: []
 data:
   kind: disorder

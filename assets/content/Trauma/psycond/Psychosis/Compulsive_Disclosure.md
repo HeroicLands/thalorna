@@ -3,6 +3,7 @@ shortcode: cmpldsr
 name: {full: Compulsive Disclosure}
 type: trauma
 subType: psycond
+description: "Compulsive Disclosure is an urge a person cannot master to tell others personal, private or sensitive things."
 tags: []
 data:
   kind: disorder

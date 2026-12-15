@@ -3,6 +3,7 @@ shortcode: antscl
 name: {full: Antisocial}
 type: trauma
 subType: psycond
+description: "An antisocial person avoids others or draws away from them, and would rather be alone than in company."
 tags: []
 data:
   kind: disorder

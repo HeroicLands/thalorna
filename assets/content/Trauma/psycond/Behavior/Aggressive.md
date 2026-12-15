@@ -3,6 +3,7 @@ shortcode: aggr
 name: {full: Aggressive}
 type: trauma
 subType: psycond
+description: "An aggressive person meets challenge, conflict and frustration with hostility, a show of dominance, or threats."
 tags: []
 data:
   kind: disorder

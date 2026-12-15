@@ -3,6 +3,7 @@ shortcode: indgphb
 name: {full: Indigiphobia}
 type: trauma
 subType: fear
+description: "Indigiphobia is an intense, irrational fear of indigenous people."
 tags: []
 data:
   kind: fear

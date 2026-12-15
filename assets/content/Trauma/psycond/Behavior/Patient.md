@@ -3,6 +3,7 @@ shortcode: patient
 name: {full: Patient}
 type: trauma
 subType: psycond
+description: "A patient person stays calm and composed through delays, challenges and difficulties."
 tags: []
 data:
   kind: quirk

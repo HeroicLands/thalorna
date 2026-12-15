@@ -3,6 +3,7 @@ shortcode: ptchphb
 name: {full: Ptochophobia}
 type: trauma
 subType: fear
+description: "Ptochophobia is an intense, irrational fear of poverty or becoming poor."
 tags: []
 data:
   kind: fear

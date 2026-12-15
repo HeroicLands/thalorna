@@ -3,6 +3,7 @@ shortcode: pteromer
 name: {full: Pteromerhanophobia}
 type: trauma
 subType: fear
+description: "Pteromerhanophobia is an intense, irrational fear of flying creatures, including birds, bats, or any creature with wings."
 tags: []
 data:
   kind: fear

@@ -3,6 +3,7 @@ shortcode: pyrophb
 name: {full: Pyrophobia}
 type: trauma
 subType: fear
+description: "Pyrophobia is an intense, irrational fear of fire."
 tags: []
 data:
   kind: fear

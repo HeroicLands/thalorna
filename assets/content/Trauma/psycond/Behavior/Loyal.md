@@ -3,6 +3,7 @@ shortcode: loyal
 name: {full: Loyal}
 type: trauma
 subType: psycond
+description: "Loyal refers to an individual's steadfast commitment and dedication to a person, cause, or group."
 tags: []
 data:
   kind: quirk

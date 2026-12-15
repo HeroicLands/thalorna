@@ -3,6 +3,7 @@ shortcode: impaired
 name: {full: Impaired Hearing}
 type: trauma
 subType: physcond
+description: "Impaired Hearing is a dulling of the ears that makes talk and the sounds of the world hard to follow."
 tags: []
 data:
   kind: physcond

@@ -3,6 +3,7 @@ shortcode: amnsttl
 name: {full: Total Amnesia}
 type: trauma
 subType: psycond
+description: "Total Amnesia is the loss of every memory of one's own life: who one is, what one has done, everything one knew of oneself."
 tags: []
 data:
   kind: disorder

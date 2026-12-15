@@ -3,6 +3,7 @@ shortcode: drgrphb
 name: {full: Duergarphobia}
 type: trauma
 subType: fear
+description: "Duergarphobia is a deep, unreasoning fear of dwarves, above all the dwarves of the tales."
 tags: []
 data:
   kind: fear

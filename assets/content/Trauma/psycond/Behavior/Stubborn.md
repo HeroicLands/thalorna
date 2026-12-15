@@ -3,6 +3,7 @@ shortcode: stubborn
 name: {full: Stubborn}
 type: trauma
 subType: psycond
+description: "A stubborn person resists change, clings to their opinions and decisions, and will not give ground."
 tags: []
 data:
   kind: disorder

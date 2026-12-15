@@ -3,6 +3,7 @@ shortcode: tmrntd
 name: {full: Team-oriented}
 type: trauma
 subType: psycond
+description: "Team-orientation is the natural bent toward cooperation and collective endeavor."
 tags: []
 data:
   kind: quirk

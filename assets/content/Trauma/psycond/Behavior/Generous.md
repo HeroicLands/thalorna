@@ -3,6 +3,7 @@ shortcode: generous
 name: {full: Generous}
 type: trauma
 subType: psycond
+description: "A generous person gives or shares their goods, time and care with others and expects nothing back."
 tags: []
 data:
   kind: quirk

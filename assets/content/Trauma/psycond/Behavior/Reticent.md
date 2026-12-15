@@ -3,6 +3,7 @@ shortcode: reticent
 name: {full: Reticent}
 type: trauma
 subType: psycond
+description: "Reticence is the virtue of restraint in speech—the habit of measuring words before they leave the tongue."
 tags: []
 data:
   kind: quirk

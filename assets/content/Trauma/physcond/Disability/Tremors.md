@@ -3,6 +3,7 @@ shortcode: tremors
 name: {full: Tremors}
 type: trauma
 subType: physcond
+description: "Tremors are a rhythmic shaking of the hands, arms or legs that the person cannot stop."
 tags: []
 data:
   kind: physcond

@@ -3,6 +3,7 @@ shortcode: dysphn
 name: {full: Dysphonia}
 type: trauma
 subType: physcond
+description: "Dysphonia is a failing of the voice: it turns hoarse or weak, or the person struggles to speak at all."
 tags: []
 data:
   kind: physcond

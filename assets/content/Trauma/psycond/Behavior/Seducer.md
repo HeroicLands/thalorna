@@ -3,6 +3,7 @@ shortcode: seducer
 name: {full: Seducer}
 type: trauma
 subType: psycond
+description: "A seducer uses charm, flirtation and seduction to manipulate others, control them, or win power over them."
 tags: []
 data:
   kind: quirk

@@ -3,6 +3,7 @@ shortcode: tinnitus
 name: {full: Tinnitus}
 type: trauma
 subType: physcond
+description: "Tinnitus is a ringing, buzzing or whistling in the ears that no outside sound makes."
 tags: []
 data:
   kind: physcond

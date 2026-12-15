@@ -3,6 +3,7 @@ shortcode: barophb
 name: {full: Barophobia}
 type: trauma
 subType: fear
+description: "Barophobia is an intense, irrational fear of gravity or the effects of gravity."
 tags: []
 data:
   kind: fear

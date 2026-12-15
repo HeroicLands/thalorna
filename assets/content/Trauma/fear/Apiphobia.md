@@ -3,6 +3,7 @@ shortcode: apiphb
 name: {full: Apiphobia}
 type: trauma
 subType: fear
+description: "Apiphobia is an intense, irrational fear of bees."
 tags: []
 data:
   kind: fear

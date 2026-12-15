@@ -3,6 +3,7 @@ shortcode: humble
 name: {full: Humble}
 type: trauma
 subType: psycond
+description: "A humble person is modest, unassuming and respectful of others."
 tags: []
 data:
   kind: quirk

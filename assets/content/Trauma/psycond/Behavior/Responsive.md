@@ -3,6 +3,7 @@ shortcode: rspnsv
 name: {full: Responsive}
 type: trauma
 subType: psycond
+description: "Responsiveness is the habit of reacting swiftly and favorably to the needs of others or changes in circumstance."
 tags: []
 data:
   kind: quirk

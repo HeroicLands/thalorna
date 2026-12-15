@@ -3,6 +3,7 @@ shortcode: cnfrmst
 name: {full: Conformist}
 type: trauma
 subType: psycond
+description: "The Conformist has a strong wish to fit in with the customs of their people."
 tags: []
 data:
   kind: disorder

@@ -3,6 +3,7 @@ shortcode: lepidopt
 name: {full: Lepidopterophobia}
 type: trauma
 subType: fear
+description: "Lepidopterophobia is an intense, irrational fear of butterflies or moths."
 tags: []
 data:
   kind: fear

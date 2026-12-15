@@ -3,6 +3,7 @@ shortcode: thghtfl
 name: {full: Thoughtful}
 type: trauma
 subType: psycond
+description: "Thoughtfulness is the habit of considering consequences before acting."
 tags: []
 data:
   kind: quirk

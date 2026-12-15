@@ -3,6 +3,7 @@ shortcode: phagophb
 name: {full: Phagophobia}
 type: trauma
 subType: fear
+description: "Phagophobia is an intense, irrational fear of swallowing or choking."
 tags: []
 data:
   kind: fear

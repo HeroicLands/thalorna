@@ -3,6 +3,7 @@ shortcode: agorphb
 name: {full: Agoraphobia}
 type: trauma
 subType: fear
+description: "Agoraphobia is an intense, irrational fear of open or crowded spaces where escape might be difficult."
 tags: []
 data:
   kind: fear

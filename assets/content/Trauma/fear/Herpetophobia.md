@@ -3,6 +3,7 @@ shortcode: hrptphb
 name: {full: Herpetophobia}
 type: trauma
 subType: fear
+description: "Herpetophobia is an intense, irrational fear of reptiles, particularly snakes and lizards."
 tags: []
 data:
   kind: fear

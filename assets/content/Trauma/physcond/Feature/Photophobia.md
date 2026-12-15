@@ -3,6 +3,7 @@ shortcode: photophb
 name: {full: Photophobia}
 type: trauma
 subType: physcond
+description: "Photophobia is a condition characterized by an intense sensitivity and light."
 tags: []
 data:
   kind: physcond

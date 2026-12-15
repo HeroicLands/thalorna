@@ -3,6 +3,7 @@ shortcode: kind
 name: {full: Kind}
 type: trauma
 subType: psycond
+description: "Kind refers to an individual's natural inclination to be compassionate, caring, and considerate towards others."
 tags: []
 data:
   kind: quirk

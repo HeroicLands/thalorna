@@ -3,6 +3,7 @@ shortcode: obsssv
 name: {full: Obsessive}
 type: trauma
 subType: psycond
+description: "An obsessive person fixes hard on particular thoughts, tasks or ideas."
 tags: []
 data:
   kind: disorder

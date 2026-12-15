@@ -3,6 +3,7 @@ shortcode: agree
 name: {full: Agreeable}
 type: trauma
 subType: psycond
+description: "An agreeable person works with others, feels for them, and stands by them."
 tags: []
 data:
   kind: quirk

@@ -3,6 +3,7 @@ shortcode: reliable
 name: {full: Reliable}
 type: trauma
 subType: psycond
+description: "A reliable person does their duty, keeps their promises and meets what is expected of them, every time."
 tags: []
 data:
   kind: quirk

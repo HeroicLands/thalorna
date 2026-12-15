@@ -3,6 +3,7 @@ shortcode: blndnss
 name: {full: Blindness}
 type: trauma
 subType: physcond
+description: "Total Blindness is the complete loss of sight: the blind person cannot see light, shapes or anything else."
 tags: []
 data:
   kind: physcond

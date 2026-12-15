@@ -3,6 +3,7 @@ shortcode: sclss
 name: {full: Scoliosis}
 type: trauma
 subType: physcond
+description: 'Scoliosis is a sideways bend of the spine, often into an "S" or "C" shape.'
 tags: []
 data:
   kind: physcond

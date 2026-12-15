@@ -3,6 +3,7 @@ shortcode: innvtv
 name: {full: Innovative}
 type: trauma
 subType: psycond
+description: "An innovative person thinks up new ideas, new ways of working and new answers to problems."
 tags: []
 data:
   kind: quirk

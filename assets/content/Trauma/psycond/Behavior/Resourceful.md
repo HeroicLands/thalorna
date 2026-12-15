@@ -3,6 +3,7 @@ shortcode: rsrcfl
 name: {full: Resourceful}
 type: trauma
 subType: psycond
+description: "Resourcefulness is the gift of finding swift and clever solutions to difficulties."
 tags: []
 data:
   kind: quirk

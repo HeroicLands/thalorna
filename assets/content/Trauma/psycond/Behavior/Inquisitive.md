@@ -3,6 +3,7 @@ shortcode: inqstv
 name: {full: Inquisitive}
 type: trauma
 subType: psycond
+description: "An inquisitive person is curious by nature and eager to seek out knowledge, ask questions, and explore new ideas and experiences."
 tags: []
 data:
   kind: quirk

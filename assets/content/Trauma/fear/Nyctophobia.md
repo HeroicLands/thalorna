@@ -3,6 +3,7 @@ shortcode: nyctophb
 name: {full: Nyctophobia}
 type: trauma
 subType: fear
+description: "Nyctophobia is an intense, irrational fear of the dark."
 tags: []
 data:
   kind: fear

@@ -3,6 +3,7 @@ shortcode: mtcls
 name: {full: Meticulous}
 type: trauma
 subType: psycond
+description: "Meticulous refers to an individual's attention to detail, precision, and thoroughness in their work or tasks."
 tags: []
 data:
   kind: quirk

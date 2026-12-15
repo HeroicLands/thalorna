@@ -3,6 +3,7 @@ shortcode: nrcssstc
 name: {full: Narcissistic}
 type: trauma
 subType: psycond
+description: "A narcissistic person has a swollen sense of their own importance, of what they are owed, and a hunger for admiration."
 tags: []
 data:
   kind: disorder

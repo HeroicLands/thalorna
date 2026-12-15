@@ -3,6 +3,7 @@ shortcode: ovrchvr
 name: {full: Overachiever}
 type: trauma
 subType: psycond
+description: "An overachiever always strives to do more and better than is expected or required."
 tags: []
 data:
   kind: disorder

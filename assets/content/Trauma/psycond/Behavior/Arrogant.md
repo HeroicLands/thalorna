@@ -3,6 +3,7 @@ shortcode: arrogant
 name: {full: Arrogant}
 type: trauma
 subType: psycond
+description: "Arrogance is a swollen sense of one's own importance, a belief that one stands above others, and a want of humility."
 tags: []
 data:
   kind: disorder

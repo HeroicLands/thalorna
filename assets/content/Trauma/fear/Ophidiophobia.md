@@ -3,6 +3,7 @@ shortcode: ophdphb
 name: {full: Ophidiophobia}
 type: trauma
 subType: fear
+description: "Ophidiophobia is an intense, irrational fear of snakes."
 tags: []
 data:
   kind: fear

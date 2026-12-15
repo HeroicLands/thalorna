@@ -3,6 +3,7 @@ shortcode: shrtbrth
 name: {full: Shortness of Breath}
 type: trauma
 subType: physcond
+description: "Shortness of Breath is labored breathing: every breath is work, and none comes easily."
 tags: []
 data:
   kind: physcond

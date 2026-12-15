@@ -3,6 +3,7 @@ shortcode: focused
 name: {full: Focused}
 type: trauma
 subType: psycond
+description: "A focused person can bend their whole mind on a task, a thought or an aim."
 tags: []
 data:
   kind: quirk

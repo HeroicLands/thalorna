@@ -3,6 +3,7 @@ shortcode: indcsv
 name: {full: Indecisive}
 type: trauma
 subType: psycond
+description: "An indecisive person struggles to make decisions or choose between options."
 tags: []
 data:
   kind: disorder

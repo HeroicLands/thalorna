@@ -3,6 +3,7 @@ shortcode: albinism
 name: {full: Albinism}
 type: trauma
 subType: physcond
+description: "Albinism is a condition wherein the body produces little or no pigment in skin, hair, and eyes."
 tags: []
 data:
   kind: physcond

@@ -3,6 +3,7 @@ shortcode: thlssphb
 name: {full: Thalassophobia}
 type: trauma
 subType: fear
+description: "Thalassophobia is an intense, irrational fear of the sea or large bodies of water."
 tags: []
 data:
   kind: fear

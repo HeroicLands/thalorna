@@ -3,6 +3,7 @@ shortcode: pediophb
 name: {full: Pediophobia}
 type: trauma
 subType: fear
+description: "Pediophobia is an intense, irrational fear of dolls."
 tags: []
 data:
   kind: fear

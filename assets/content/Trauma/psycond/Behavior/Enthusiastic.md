@@ -3,6 +3,7 @@ shortcode: enthsstc
 name: {full: Enthusiastic}
 type: trauma
 subType: psycond
+description: "Enthusiasm is a lively, eager, energetic spirit toward tasks, ideas and new experiences."
 tags: []
 data:
   kind: quirk

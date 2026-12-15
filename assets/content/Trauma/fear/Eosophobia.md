@@ -3,6 +3,7 @@ shortcode: eosophb
 name: {full: Eosophobia}
 type: trauma
 subType: fear
+description: "Eosophobia is an intense, irrational fear of dawn or daylight."
 tags: []
 data:
   kind: fear

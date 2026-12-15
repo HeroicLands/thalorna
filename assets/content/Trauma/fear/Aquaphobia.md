@@ -3,6 +3,7 @@ shortcode: aquaphb
 name: {full: Aquaphobia}
 type: trauma
 subType: fear
+description: "Aquaphobia is an intense, irrational fear of water."
 tags: []
 data:
   kind: fear

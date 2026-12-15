@@ -3,6 +3,7 @@ shortcode: optimism
 name: {full: Optimism}
 type: trauma
 subType: psycond
+description: "Optimism is a hopeful view of life: the optimist expects good things to happen and trusts that hardships can be overcome."
 tags: []
 data:
   kind: disorder

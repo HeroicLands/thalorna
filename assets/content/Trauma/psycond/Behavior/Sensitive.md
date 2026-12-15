@@ -3,6 +3,7 @@ shortcode: snstv
 name: {full: Sensitive}
 type: trauma
 subType: psycond
+description: "Sensitivity is an openness to feeling—one's own emotions and those of others register acutely, with little filtering."
 tags: []
 data:
   kind: quirk

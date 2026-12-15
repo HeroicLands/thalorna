@@ -3,6 +3,7 @@ shortcode: clflwrr
 name: {full: Cauliflower Ear}
 type: trauma
 subType: physcond
+description: "Cauliflower ear is a deformity born of repeated trauma to the cartilage of the ear."
 tags: []
 data:
   kind: physcond

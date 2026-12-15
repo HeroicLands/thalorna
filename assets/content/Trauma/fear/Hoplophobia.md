@@ -3,6 +3,7 @@ shortcode: hoplophb
 name: {full: Hoplophobia}
 type: trauma
 subType: fear
+description: "Hoplophobia is an intense, irrational fear of weapons or armed combat."
 tags: []
 data:
   kind: fear

@@ -3,6 +3,7 @@ shortcode: frvls
 name: {full: Frivolous}
 type: trauma
 subType: psycond
+description: "A frivolous person is lighthearted and shallow, and takes little seriously."
 tags: []
 data:
   kind: quirk

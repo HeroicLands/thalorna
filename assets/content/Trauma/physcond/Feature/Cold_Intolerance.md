@@ -3,6 +3,7 @@ shortcode: coldinto
 name: {full: Cold Intolerance}
 type: trauma
 subType: physcond
+description: "Cold intolerance is an unusual sensitivity to cold."
 tags: []
 data:
   kind: physcond

@@ -3,6 +3,7 @@ shortcode: mglphb
 name: {full: Megalophobia}
 type: trauma
 subType: fear
+description: "Megalophobia is an intense, irrational fear of large objects."
 tags: []
 data:
   kind: fear

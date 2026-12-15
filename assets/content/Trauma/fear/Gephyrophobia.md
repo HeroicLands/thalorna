@@ -3,6 +3,7 @@ shortcode: gphyrphb
 name: {full: Gephyrophobia}
 type: trauma
 subType: fear
+description: "Gephyrophobia is an intense, irrational fear of bridges or crossing bridges."
 tags: []
 data:
   kind: fear

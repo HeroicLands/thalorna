@@ -3,6 +3,7 @@ shortcode: selfpro
 name: {full: Self-protective}
 type: trauma
 subType: psycond
+description: "Self-protectiveness is the habit of guarding oneself—one's goods, one's feelings, one's vulnerability—against harm."
 tags: []
 data:
   kind: quirk

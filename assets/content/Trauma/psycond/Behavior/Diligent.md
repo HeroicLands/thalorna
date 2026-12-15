@@ -3,6 +3,7 @@ shortcode: diligent
 name: {full: Diligent}
 type: trauma
 subType: psycond
+description: "A diligent person puts steady, careful effort into their work and their duties."
 tags: []
 data:
   kind: quirk

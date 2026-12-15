@@ -3,6 +3,7 @@ shortcode: ombrophb
 name: {full: Ombrophobia}
 type: trauma
 subType: fear
+description: "Ombrophobia is an intense, irrational fear of rain."
 tags: []
 data:
   kind: fear

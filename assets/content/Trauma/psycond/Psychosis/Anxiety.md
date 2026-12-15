@@ -3,6 +3,7 @@ shortcode: anxiety
 name: {full: Anxiety}
 type: trauma
 subType: psycond
+description: "Anxiety is worry, fear or nervousness out of all measure, enough to shape a person's days."
 tags: []
 data:
   kind: disorder

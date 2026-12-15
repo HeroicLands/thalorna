@@ -3,6 +3,7 @@ shortcode: numbness
 name: {full: Numbness}
 type: trauma
 subType: physcond
+description: "Numbness is the dulling or loss of the sense of touch, from a faint deadening to no feeling at all."
 tags: []
 data:
   kind: physcond

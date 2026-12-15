@@ -3,6 +3,7 @@ shortcode: bipolar
 name: {full: Bipolar Disorder}
 type: trauma
 subType: psycond
+description: "Bipolar is a mental health condition characterized by extreme mood swings."
 tags: []
 data:
   kind: disorder

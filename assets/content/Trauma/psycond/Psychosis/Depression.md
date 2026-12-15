@@ -3,6 +3,7 @@ shortcode: dprssn
 name: {full: Depression}
 type: trauma
 subType: psycond
+description: "Depression is a lasting darkness of mood: sadness and hopelessness that do not lift, and a loss of joy in what once gave pleasure."
 tags: []
 data:
   kind: disorder

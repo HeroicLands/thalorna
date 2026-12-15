@@ -3,6 +3,7 @@ shortcode: alfrphb
 name: {full: Alfarphobia}
 type: trauma
 subType: fear
+description: "Alfarphobia is a deep, unreasoning fear of elves, above all the elves of tale and legend."
 tags: []
 data:
   kind: fear

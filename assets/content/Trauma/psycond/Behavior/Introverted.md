@@ -3,6 +3,7 @@ shortcode: intrvrtd
 name: {full: Introverted}
 type: trauma
 subType: psycond
+description: "An introverted person turns inward and finds comfort in solitude or in small, close company."
 tags: []
 data:
   kind: quirk

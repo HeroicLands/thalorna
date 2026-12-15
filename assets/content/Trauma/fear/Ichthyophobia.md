@@ -3,6 +3,7 @@ shortcode: ichthyop
 name: {full: Ichthyophobia}
 type: trauma
 subType: fear
+description: "Ichthyophobia is an intense, irrational fear of fish."
 tags: []
 data:
   kind: fear

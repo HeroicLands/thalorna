@@ -3,6 +3,7 @@ shortcode: lmbwknss
 name: {full: Limb Weakness}
 type: trauma
 subType: physcond
+description: "Limb Weakness is a partial loss of strength or control in one or more limbs."
 tags: []
 data:
   kind: physcond

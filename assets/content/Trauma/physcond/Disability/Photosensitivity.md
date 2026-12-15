@@ -3,6 +3,7 @@ shortcode: photosen
 name: {full: Photosensitivity}
 type: trauma
 subType: physcond
+description: "Photosensitivity is an unnatural sensitivity to light, usually sunlight, which brings discomfort or pain wherever it falls."
 tags: []
 data:
   kind: physcond

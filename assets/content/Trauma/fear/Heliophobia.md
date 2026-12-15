@@ -3,6 +3,7 @@ shortcode: heliophb
 name: {full: Heliophobia}
 type: trauma
 subType: fear
+description: "Heliophobia is an intense, irrational fear of the sun or sunlight."
 tags: []
 data:
   kind: fear

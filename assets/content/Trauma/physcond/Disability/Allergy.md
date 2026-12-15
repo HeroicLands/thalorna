@@ -3,6 +3,7 @@ shortcode: alrgmjr
 name: {full: Allergy}
 type: trauma
 subType: physcond
+description: "Allergy is an overreaction of the body's humors to a normally harmless substance, such as pollen, food, or animal hair."
 tags: []
 data:
   kind: physcond

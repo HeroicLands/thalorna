@@ -3,6 +3,7 @@ shortcode: dementia
 name: {full: Dementia}
 type: trauma
 subType: psycond
+description: "Dementia is the failing of the mind: memory, thought and behavior all slip away."
 tags: []
 data:
   kind: disorder

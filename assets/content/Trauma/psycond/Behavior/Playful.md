@@ -3,6 +3,7 @@ shortcode: playful
 name: {full: Playful}
 type: trauma
 subType: psycond
+description: "A playful person is lighthearted and fun-loving, with a ready wit, a love of the moment, and a wish to bring others joy."
 tags: []
 data:
   kind: quirk

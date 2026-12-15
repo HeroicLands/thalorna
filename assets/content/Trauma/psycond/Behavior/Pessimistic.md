@@ -3,6 +3,7 @@ shortcode: pssmstc
 name: {full: Pessimistic}
 type: trauma
 subType: psycond
+description: "A pessimist expects things to go badly and dwells on the worst that could happen."
 tags: []
 data:
   kind: quirk

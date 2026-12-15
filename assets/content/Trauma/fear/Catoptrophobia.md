@@ -3,6 +3,7 @@ shortcode: ctptrphb
 name: {full: Catoptrophobia}
 type: trauma
 subType: fear
+description: "Catoptrophobia is an intense, irrational fear of mirrors or reflections."
 tags: []
 data:
   kind: fear

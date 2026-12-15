@@ -3,6 +3,7 @@ shortcode: hmtphb
 name: {full: Haematophobia}
 type: trauma
 subType: fear
+description: "Haematophobia is an intense, irrational fear of blood."
 tags: []
 data:
   kind: fear

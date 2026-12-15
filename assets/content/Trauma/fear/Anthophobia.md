@@ -3,6 +3,7 @@ shortcode: anthphb
 name: {full: Anthophobia}
 type: trauma
 subType: fear
+description: "Anthophobia is an intense, irrational fear of flowers."
 tags: []
 data:
   kind: fear

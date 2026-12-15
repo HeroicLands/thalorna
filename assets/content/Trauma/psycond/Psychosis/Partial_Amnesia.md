@@ -3,6 +3,7 @@ shortcode: amnsprtl
 name: {full: Partial Amnesia}
 type: trauma
 subType: psycond
+description: "Partial Amnesia is the loss of the memory of certain events, people or stretches of time."
 tags: []
 data:
   kind: disorder

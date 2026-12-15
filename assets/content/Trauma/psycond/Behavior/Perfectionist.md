@@ -3,6 +3,7 @@ shortcode: prfctnst
 name: {full: Perfectionist}
 type: trauma
 subType: psycond
+description: "A perfectionist strives to be flawless and sets very high standards for themselves or their work."
 tags: []
 data:
   kind: disorder

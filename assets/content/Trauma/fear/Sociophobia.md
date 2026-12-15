@@ -3,6 +3,7 @@ shortcode: sociophb
 name: {full: Sociophobia}
 type: trauma
 subType: fear
+description: "Sociophobia, also known as social phobia or social anxiety disorder, is an intense, irrational fear of social situations."
 tags: []
 data:
   kind: fear

@@ -3,6 +3,7 @@ shortcode: aracphb
 name: {full: Arachnophobia}
 type: trauma
 subType: fear
+description: "Arachnophobia is an intense, irrational fear of spiders."
 tags: []
 data:
   kind: fear

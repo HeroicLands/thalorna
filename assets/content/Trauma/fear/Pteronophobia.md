@@ -3,6 +3,7 @@ shortcode: ptrnphb
 name: {full: Pteronophobia}
 type: trauma
 subType: fear
+description: "Pteronophobia is an intense, irrational fear of feathers or being tickled by feathers."
 tags: []
 data:
   kind: fear

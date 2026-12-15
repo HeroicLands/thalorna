@@ -3,6 +3,7 @@ shortcode: clubfoot
 name: {full: Clubfoot}
 type: trauma
 subType: physcond
+description: "Clubfoot is a congenital malformation in which one or both feet twist inward or take on an unnatural shape."
 tags: []
 data:
   kind: physcond

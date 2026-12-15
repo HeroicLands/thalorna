@@ -3,6 +3,7 @@ shortcode: neurofib
 name: {full: Neurofibromatosis}
 type: trauma
 subType: physcond
+description: "Neurofibromatosis is a genetic disorder that causes tumors, known as neurofibromas, to grow along nerves."
 tags: []
 data:
   kind: physcond

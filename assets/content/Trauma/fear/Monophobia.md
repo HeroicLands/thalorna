@@ -3,6 +3,7 @@ shortcode: monophb
 name: {full: Monophobia}
 type: trauma
 subType: fear
+description: "Monophobia is an intense, irrational fear of being alone."
 tags: []
 data:
   kind: fear

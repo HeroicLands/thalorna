@@ -3,6 +3,7 @@ shortcode: glssphb
 name: {full: Glossophobia}
 type: trauma
 subType: fear
+description: "Glossophobia is an intense, irrational fear of public speaking or speaking in front of a group."
 tags: []
 data:
   kind: fear

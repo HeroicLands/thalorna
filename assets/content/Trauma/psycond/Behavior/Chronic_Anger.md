@@ -3,6 +3,7 @@ shortcode: angerchr
 name: {full: Chronic Anger}
 type: trauma
 subType: psycond
+description: "Chronic Anger is an anger that lasts and never lets go, shaping a person's days and souring their friendships."
 tags: []
 data:
   kind: quirk

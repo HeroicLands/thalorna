@@ -3,6 +3,7 @@ shortcode: schizop
 name: {full: Schizophrenia}
 type: trauma
 subType: psycond
+description: "Schizophrenia is a grave sickness of the mind that changes how a person thinks, feels and acts."
 tags: []
 data:
   kind: disorder

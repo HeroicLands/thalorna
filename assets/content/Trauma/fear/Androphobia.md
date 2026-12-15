@@ -3,6 +3,7 @@ shortcode: andphb
 name: {full: Androphobia}
 type: trauma
 subType: fear
+description: "Androphobia is an intense, irrational fear of men."
 tags: []
 data:
   kind: fear

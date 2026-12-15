@@ -3,6 +3,7 @@ shortcode: obesity
 name: {full: Obesity}
 type: trauma
 subType: physcond
+description: "Obesity is a great excess of body fat, heavy enough to endanger health."
 tags: []
 data:
   kind: physcond

@@ -3,6 +3,7 @@ shortcode: mnstrphb
 name: {full: Monstraphobia}
 type: trauma
 subType: fear
+description: "Monstraphobia is a deep, unreasoning fear of strange creatures, the beasts that seem monstrous or not of this world."
 tags: []
 data:
   kind: fear

@@ -3,6 +3,7 @@ shortcode: morbusmo
 name: {full: Morbus Monstruosus}
 type: trauma
 subType: physcond
+description: "Morbus Monstruosus is a growth of many or large neurofibromas: harmless tumors that grow from the nerves."
 tags: []
 data:
   kind: physcond

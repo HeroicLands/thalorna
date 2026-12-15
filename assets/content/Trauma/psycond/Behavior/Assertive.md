@@ -3,6 +3,7 @@ shortcode: assrtv
 name: {full: Assertive}
 type: trauma
 subType: psycond
+description: "An assertive person says what they think, need and want plainly and with confidence, neither bullying nor yielding."
 tags: []
 data:
   kind: quirk

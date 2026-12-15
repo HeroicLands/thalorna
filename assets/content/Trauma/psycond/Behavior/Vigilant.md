@@ -3,6 +3,7 @@ shortcode: vigilant
 name: {full: Vigilant}
 type: trauma
 subType: psycond
+description: "Vigilance is the habit of watchful attentiveness to potential dangers and problems before they arise."
 tags: []
 data:
   kind: quirk
