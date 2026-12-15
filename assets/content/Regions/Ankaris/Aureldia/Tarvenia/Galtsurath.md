@@ -1,6 +1,6 @@
 ---
 shortcode: biltzarrath
-name: {full: Biltzarrath}
+name: {full: Galtsurath}
 type: affiliation
 subType: governmental
 description: "The common council of the Free Territory of Eskarath: elders of the highland clans, meeting at the summer solstice in the high meadow of Gaztorai, deciding by custom and consensus what touches the whole territory."
@@ -56,7 +56,7 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview {#overview}
 
-The Biltzarrath is the common council of the [[affiliation-frtrtryskrth|Free Territory of Eskarath]]: a council of elders drawn from the highland clans, which decides the matters that touch the whole territory. It meets once a year, at the summer solstice, in the high meadow of [[place-gaztorai|Gaztorai]]. It has no permanent seat beyond the meadow, no hall, no clerks and no written constitution. It works by oral tradition and by consensus, and what it decides carries the weight of centuries of custom.
+The Galtsurath is the common council of the [[affiliation-frtrtryskrth|Free Territory of Eskarath]]: a council of elders drawn from the highland clans, which decides the matters that touch the whole territory. It meets once a year, at the summer solstice, in the high meadow of [[place-gaztorai|Gaztorai]]. It has no permanent seat beyond the meadow, no hall, no clerks and no written constitution. It works by oral tradition and by consensus, and what it decides carries the weight of centuries of custom.
 
 ## Who Sits {#who-sits}
 

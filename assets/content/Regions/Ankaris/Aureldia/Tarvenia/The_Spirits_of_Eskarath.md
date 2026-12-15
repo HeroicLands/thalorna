@@ -13,7 +13,7 @@ data:
   governance:
     model: custom
     summary: >-
-      Kept by the highland clans at the shrines of their own ground, with no temple and no head; the Biltzarrath refuses outside regulation of it on the territory's behalf.
+      Kept by the highland clans at the shrines of their own ground, with no temple and no head; the Galtsurath refuses outside regulation of it on the territory's behalf.
     ranks:
       - level: 0
         title: Outsider
@@ -51,7 +51,7 @@ The Eskárathi have magical traditions of their own: herb-lore, weather-reading 
 
 The folk practices of the Eskárathi have more in common with the [[lore-aelendnppl|Áelendan]] traditions across the border in [[place-elavendre|Élavendre]], and with [[affiliation-theoldway|the Old Way]] they keep, than with anything in lowland Tarvénia. That affinity, and the Eskárathi's distinctness from the Tarveni, leaves them belonging fully to neither Tarvénia nor Élavendre.
 
-The [[affiliation-ordoarcanis|Thordimalon]] has never established a presence in Eskarath. The few of its agents who have ventured into the highlands report the herb-lore, the weather-reading and the ancestral communion, and the Eskárathi refuse to submit any of it to outside regulation. The [[affiliation-biltzarrath|Biltzarrath]] holds to that refusal.
+The [[affiliation-ordoarcanis|Thordimalon]] has never established a presence in Eskarath. The few of its agents who have ventured into the highlands report the herb-lore, the weather-reading and the ancestral communion, and the Eskárathi refuse to submit any of it to outside regulation. The [[affiliation-biltzarrath|Galtsurath]] holds to that refusal.
 
 ## How a Party Meets It {#how-a-party-meets-it}
 

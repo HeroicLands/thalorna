@@ -57,7 +57,7 @@ Every town keeps its assembly its own way, and the bones are the same.
 - At [[place-nebralis|Nebralis]] the free men of the town and its country keep the [Freemen's Assembly]{.name data-type="affiliation/governmental"} beside a council the harbor houses are taking hold of.
 - At [[place-tsaberis|Tsaberis]] the town's householders keep the fold and the market in an assembly of their own beside the shepherds' council and the king's Drove-Warden.
 
-The [[affiliation-biltzarrath|Biltzarrath]] of Eskarath and the [[affiliation-consejarath|Konsezarath]] of Valthari are not village assemblies. They are the governing councils of a free territory and a free city, and they keep their own law.
+The [[affiliation-biltzarrath|Galtsurath]] of Eskarath and the [[affiliation-consejarath|Konsezarath]] of Valthari are not village assemblies. They are the governing councils of a free territory and a free city, and they keep their own law.
 
 ## History {#history}
 

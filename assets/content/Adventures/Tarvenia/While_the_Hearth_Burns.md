@@ -67,7 +67,7 @@ The hearth in [[place-lezkorahall|the High Hall]] burns while there is a High Ki
 
 **The free city.** The [[affiliation-consejarath|Konsezarath]] of Valthari has no voice in the hall and a charter that is one of the terms. It cannot agree whether to pay the year's tribute and no more or to back the likeliest lord. Its seamen are on strike, its idle houses hold paper on half of Tarvénia, and its debts reach farther up the plateau road than its councilors know.
 
-**The highlands.** The Eskárathi send their warriors when the High King calls the ban against a foreign enemy, and the rest of Tarvénia leaves them alone in return. The Speaker of the Biltzarrath, [[being-gaztorogerd|Gaztoro Gerdoiena]], goes to Lezkora to hear the terms sworn, because the arrangement is one of them. A candidate who offers the highlands a road, a gift or a muster to be promised in advance is a candidate who has not read the arrangement.
+**The highlands.** The Eskárathi send their warriors when the High King calls the ban against a foreign enemy, and the rest of Tarvénia leaves them alone in return. The Speaker of the Galtsurath, [[being-gaztorogerd|Gaztoro Gerdoiena]], goes to Lezkora to hear the terms sworn, because the arrangement is one of them. A candidate who offers the highlands a road, a gift or a muster to be promised in advance is a candidate who has not read the arrangement.
 
 **The Order and the roll.** The brothers of the [[affiliation-ordrsldwrd|Order of the Sealed Word]] keep the hall's roll between elections and write down each voice. The keeper of the roll writes the terms. Whoever keeps the terms keeps the crown.
 
@@ -109,7 +109,7 @@ The stakes are who swears the terms at the stone, whether they are kept in the h
 : Her house's note and her crew's refusal pull her two ways.
 
 The bodies
-: The council of mountain lords in the castle at Lezkora; the Court of Pleas and the Roll of Houses at Torvaleth; the Long Table at Durvolka; the owners' council and the Arbitrators at the Charter Hall; the Biltzarrath at Gaztorai; the brothers of the Sealed Word.
+: The council of mountain lords in the castle at Lezkora; the Court of Pleas and the Roll of Houses at Torvaleth; the Long Table at Durvolka; the owners' council and the Arbitrators at the Charter Hall; the Galtsurath at Gaztorai; the brothers of the Sealed Word.
 
 ## Wants and Fears
 
@@ -133,7 +133,7 @@ The frame follows the season and points beyond its end, each arc turning one str
 1. **The free city.** [[scenario-crssbwsndlqy|Crossbows on an Idle Quay]] runs the strike in Valthari, where a company from the old king's own valley waits for a ship and a Valthari house holds the note on its pay.
 2. **The coast.** [[scenario-nghtshp|The Night Ship]] runs the salt, the herring crews and the Masters' Hall, where the silver of a Valthari house is buying a seat that would cut the crown of Galvaren's purse.
 3. **The plateau.** [[scenario-trmsnwrtng|The Terms in Writing]] runs Lezkora, where a clerk carries the terms of the crown, written fair by Lyenrik's clerks, to a king who will not leave his rooms.
-4. **The highlands.** [[scenario-gftfrldrs|A Gift for the Elders]] runs the solstice meadow, where Lyenrik asks the Biltzarrath for a road and the old arrangement is tested over a spring.
+4. **The highlands.** [[scenario-gftfrldrs|A Gift for the Elders]] runs the solstice meadow, where Lyenrik asks the Galtsurath for a road and the old arrangement is tested over a spring.
 5. **The hearth.** The arcs end at the stone. The party stands in the hall when the roll is written, in the city while the lords bargain between the days of voting, or at the foot of the climb when the heralds ride out.
 
 The arcs run in the order of the season or out of it, and each moves the choosing whether or not the party finishes it. A party that carries one fact up the road carries it past everyone else who has been asked.
@@ -148,7 +148,7 @@ The frame runs from the thaw that opens the plateau road to the first snow, with
 | The strike          | A company from the old king's own valley waits for a ship in Valthari. The strike ends when the council moves the share.                                                                        | Take the strike's two sides to the same table, or see the company aboard in time. |
 | The coast           | The Masters' Hall elects its three, and the harbor side hardens.                                                                                                                                | Learn who is buying a seat at the Masters' Hall.                                  |
 | The terms           | The terms in writing are read in the inns to lowland lords, and the mountain lords hear of them at the stone for the first time.                                                                | Carry the terms to a king who will not leave his rooms.                           |
-| The solstice meadow | The Biltzarrath hears a herald and a factor in the same hour.                                                                                                                                   | Learn whom a gift is meant to serve.                                              |
+| The solstice meadow | The Galtsurath hears a herald and a factor in the same hour.                                                                                                                                    | Learn whom a gift is meant to serve.                                              |
 | The hearth          | The old king stays in his rooms and the lords go on climbing. If the hearth goes out, the heralds ride to every lord who has a seat in the hall, and each finds the others already in the city. | Stand in the hall when the roll is written, or wait at the foot of the climb.     |
 | The first snow      | The season ends with the hearth lit or out, as the table chose.                                                                                                                                 | Carry one fact up the road before anyone else is asked.                           |
 
@@ -167,7 +167,7 @@ The hearth stays lit while there is a High King and goes out when there is none,
 - The strike ends when the council moves the share, and a Valthari house holds a debt on the valley of the High King of Tarvénia.
 - The Masters' Hall elects its three, the harbor side hardens, and the crown of Galvaren loses a seat's worth of salt.
 - The terms in writing are read in the inns to lowland lords, and the mountain lords hear of them at the stone for the first time.
-- The Biltzarrath hears a herald and a factor in the same hour, and the survey stakes stay in the ground.
+- The Galtsurath hears a herald and a factor in the same hour, and the survey stakes stay in the ground.
 - The old king stays in his rooms, and the lords go on climbing. When the hearth goes out, the heralds ride to every lord who has a seat in the hall, and each finds the others already in the city.
 
 ## The Secret {#the-secret}

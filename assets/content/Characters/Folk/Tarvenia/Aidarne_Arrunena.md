@@ -3,7 +3,7 @@ shortcode: aidarnearrun
 name: {full: Aidarne Arrunena, en: [Keeper of the Feud]}
 type: being
 subType: npc
-description: "The Keeper of the Feud of the Biltzarrath, an elder of Leparrun who reckons the blood owed and paid between the kindreds of Eskarath so that the sitting can settle a feud."
+description: "The Keeper of the Feud of the Galtsurath, an elder of Leparrun who reckons the blood owed and paid between the kindreds of Eskarath so that the sitting can settle a feud."
 tags: []
 data:
   icon: icon-person
@@ -40,7 +40,7 @@ Aidarne Arrunena is a 57-year-old woman who stands 5'4" tall and is of light bui
 
 # Dossier {#dossier}
 
-Aidarne Arrunena is an elder of a clan of [[place-leparrun|Leparrun]] and the Keeper of the Feud of the [[affiliation-biltzarrath|Biltzarrath]]. She reckons the blood owed and paid between the kindreds of [[affiliation-frtrtryskrth|Eskarath]], so that the sitting can settle a feud, and she will not close a sitting until she has given her count.
+Aidarne Arrunena is an elder of a clan of [[place-leparrun|Leparrun]] and the Keeper of the Feud of the [[affiliation-biltzarrath|Galtsurath]]. She reckons the blood owed and paid between the kindreds of [[affiliation-frtrtryskrth|Eskarath]], so that the sitting can settle a feud, and she will not close a sitting until she has given her count.
 
 The Otsanena owe blood in a feud they cannot end, and someone has offered to pay it for them. Aidarne has heard of the offer and not of its price.
 
@@ -79,7 +79,7 @@ Anyone who pays blood in silver to buy a clan's voice.
 ### Affiliations
 
 - **[[affiliation-frtrtryskrth|Free Territory of Eskarath]]**: Aidarne sits as a Delegate.
-- **[[affiliation-biltzarrath|Biltzarrath]]**: She reckons the feuds as Keeper of the Feud.
+- **[[affiliation-biltzarrath|Galtsurath]]**: She reckons the feuds as Keeper of the Feud.
 - **[[affiliation-eskrthsprts|The Spirits of Eskarath]]**: She keeps the forebears of her clan.
 
 ## Plot Hooks

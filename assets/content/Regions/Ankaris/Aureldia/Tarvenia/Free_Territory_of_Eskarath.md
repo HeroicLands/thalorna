@@ -37,7 +37,7 @@ data:
       - level: 5
         title: Delegate
         description: >-
-          An elder sent by a clan to the Biltzarrath at the solstice, who may argue there and may not bind the clan that sent him.
+          An elder sent by a clan to the Galtsurath at the solstice, who may argue there and may not bind the clan that sent him.
     offices:
       Speaker of the Council:
         description: >-
@@ -45,11 +45,11 @@ data:
         heldBy: 5
       Host-Caller:
         description: >-
-          Held by a Delegate. Summons the warriors of the clans when the Biltzarrath has weighed a call of the ban against the terms of the crown and agreed that it stands.
+          Held by a Delegate. Summons the warriors of the clans when the Galtsurath has weighed a call of the ban against the terms of the crown and agreed that it stands.
         heldBy: 5
       Truce-Warden:
         description: >-
-          Held by a Delegate. Answers for the peace of Gaztorai from the first day of the Biltzarrath's sitting to the last, and enforces it on anyone who breaks it.
+          Held by a Delegate. Answers for the peace of Gaztorai from the first day of the Galtsurath's sitting to the last, and enforces it on anyone who breaks it.
         heldBy: 5
       Water-Warden:
         description: >-
@@ -120,7 +120,7 @@ Pantheon
 : [[affiliation-arldnpnthn|Aureldian]] (nominal), over [[affiliation-eskrthsprts|The Spirits of Eskarath]]
 
 Government
-: Council of elders (the [[affiliation-biltzarrath|Biltzarrath]]) drawn from highland clans
+: Council of elders (the [[affiliation-biltzarrath|Galtsurath]]) drawn from highland clans
 
 ## Overview {#overview}
 
@@ -130,7 +130,7 @@ The Free Territory of Eskarath holds the land of [[place-eskarath|Eskarath]]. Th
 
 The Eskárathi are not Tarveni. They know it, the Tarveni know it, and both sides have long since agreed to a mutual arrangement: the Eskárathi provide fearsome mountain warriors when the High King calls the ban against a foreign threat, and in return, the rest of Tarvénia leaves them alone. This arrangement has held for centuries, with occasional interruptions when an ambitious High King or Vilérian _therkos_ (governor) tries to impose direct rule—attempts that have invariably ended badly for the outsider; the first Vilérian _therkos_ to try it lost his escort in the high meadows and was not replaced ([[lore-lowlandstaken|The Lowlands Taken]]).
 
-Eskari culture is ancient, insular, and deeply rooted in the highland landscape. The people live in scattered mountain communities governed by clan elders, and major decisions affecting the territory as a whole are made by the [[affiliation-biltzarrath|Biltzarrath]]—a council of elders that meets in the high mountain meadow of [[place-gaztorai|Gaztorai]] at the summer solstice. The Biltzarrath has no hall and no seat but the meadow, no bureaucracy, and no written constitution; it operates on oral tradition and consensus, and its decisions carry the weight of centuries of custom.
+Eskari culture is ancient, insular, and deeply rooted in the highland landscape. The people live in scattered mountain communities governed by clan elders, and major decisions affecting the territory as a whole are made by the [[affiliation-biltzarrath|Galtsurath]]—a council of elders that meets in the high mountain meadow of [[place-gaztorai|Gaztorai]] at the summer solstice. The Galtsurath has no hall and no seat but the meadow, no bureaucracy, and no written constitution; it operates on oral tradition and consensus, and its decisions carry the weight of centuries of custom.
 
 The Eskárathi nominally honor the gods of the [[affiliation-arldnpnthn|Aureldian Pantheon]], but in practice that worship is layered over a much older animistic tradition, [[affiliation-eskrthsprts|The Spirits of Eskarath]]. The highland people venerate mountain spirits, forest guardians, and ancestral figures alongside (or instead of) the Aureldian gods. Shrines to local spirits are found at mountain passes, springs, and ancient oak groves, and the folk practices of the Eskárathi have more in common with the [[lore-aelendnppl|Áelendan traditions]] across the border in [[place-elavendre|Élavendre]] than with anything in lowland Tarvénia. This cultural affinity with the Élavendren highlands—and the ethnic distinctiveness from the Tarveni—gives the Eskárathi a liminal quality, belonging fully to neither Tarvénia nor Élavendre.
 
@@ -138,18 +138,18 @@ The [[affiliation-ordoarcanis|Thordimalon]] has never established a presence in 
 
 ## Current Situation {#present}
 
-The arrangement with the crown stands. When the lords of Tarvénia elect a High King, the Speaker of the Biltzarrath goes up to Lezkora to hear the terms of the crown sworn, because the old arrangement with Eskarath is one of them ([[affiliation-kingdmtrvn|Kingdom of Tarvénia]]). The terms allow the ban only against an enemy from outside Tarvénia, and the Biltzarrath weighs every call against them before its Host-Caller summons a single warrior. The Thordimalon, which catalogues and licenses magic where it is established, has never established itself here, and the Eskárathi refuse to submit their own traditions to it.
+The arrangement with the crown stands. When the lords of Tarvénia elect a High King, the Speaker of the Galtsurath goes up to Lezkora to hear the terms of the crown sworn, because the old arrangement with Eskarath is one of them ([[affiliation-kingdmtrvn|Kingdom of Tarvénia]]). The terms allow the ban only against an enemy from outside Tarvénia, and the Galtsurath weighs every call against them before its Host-Caller summons a single warrior. The Thordimalon, which catalogues and licenses magic where it is established, has never established itself here, and the Eskárathi refuse to submit their own traditions to it.
 
 :::secret
 
-- **The road.** Lyenrik's factor asks the Biltzarrath for a toll-road over [[place-leparrunpass|The Pass of Leparrun]] as a matter of trade. His mistress, Lyenrik's Master of Commerce, wants it because a road a host can use would let a king's men into the highlands without asking, and the terms the High King swears allow the ban only against an enemy from outside Tarvénia. The factor does not know it.
+- **The road.** Lyenrik's factor asks the Galtsurath for a toll-road over [[place-leparrunpass|The Pass of Leparrun]] as a matter of trade. His mistress, Lyenrik's Master of Commerce, wants it because a road a host can use would let a king's men into the highlands without asking, and the terms the High King swears allow the ban only against an enemy from outside Tarvénia. The factor does not know it.
 - **The spring.** The clan that has drawn from Ibotsain's spring out of turn also took the offering from the spring's shrine before dawn, and its elder, [[being-zorganotsan|Zorgan Otsanena]], takes that as a sign that the spirit of the place hears his claim. The factor has sat at his hearth twice and offered to pay the blood his clan owes in a feud it cannot end ([[scenario-gftfrldrs|A Gift for the Elders]]).
 
 :::
 
 ## How It Is Held {#how-it-is-held}
 
-A household holds its own flock and its own people, and its head speaks for them in the valley. The elders of a clan settle what the young dispute, and send some of their number to the Biltzarrath as delegates. Four posts are held from among them: delegates hold the Speaker of the Council, the Host-Caller and the Truce-Warden, and an elder holds the Water-Warden, who keeps the peace between clans over a shared spring.
+A household holds its own flock and its own people, and its head speaks for them in the valley. The elders of a clan settle what the young dispute, and send some of their number to the Galtsurath as delegates. Four posts are held from among them: delegates hold the Speaker of the Council, the Host-Caller and the Truce-Warden, and an elder holds the Water-Warden, who keeps the peace between clans over a shared spring.
 
 ## Commerce and Currency {#commerce}
 
@@ -157,7 +157,7 @@ The Free Territory of Eskarath uses the [[lore-vylrncrncy|Vilérian currency]] (
 
 ## Holdings {#holdings}
 
-The clans hold their own valleys, under their own elders. The Biltzarrath sits at [[place-gaztorai|Gaztorai]], a high meadow. The territory's villages include [[place-ibotsain|Ibotsain]] at its spring, [[place-leparrun|Leparrun]] below its pass and [[place-gerdoibun|Gerdoibun]] in its valley of oaks.
+The clans hold their own valleys, under their own elders. The Galtsurath sits at [[place-gaztorai|Gaztorai]], a high meadow. The territory's villages include [[place-ibotsain|Ibotsain]] at its spring, [[place-leparrun|Leparrun]] below its pass and [[place-gerdoibun|Gerdoibun]] in its valley of oaks.
 
 ## History {#history}
 
@@ -183,7 +183,7 @@ The Eskárathi were in the highlands centuries before the Tarveni came. When the
 [[affiliation-frctyvlthr|Free City of Valthari]]
 : Fellow Tarvenan free polity
 
-[[affiliation-biltzarrath|Biltzarrath]]
+[[affiliation-biltzarrath|Galtsurath]]
 : The territory's common council
 
 [[affiliation-eskrthsprts|The Spirits of Eskarath]]

@@ -3,7 +3,7 @@ shortcode: arrunomendur
 name: {full: Arruno Mendurena, en: [Host-Caller Arruno]}
 type: being
 subType: npc
-description: "The Host-Caller of Eskarath, an elder of Leparrun who summons the warriors of the clans once the Biltzarrath has weighed a call of the ban against the terms of the crown and agreed that it stands."
+description: "The Host-Caller of Eskarath, an elder of Leparrun who summons the warriors of the clans once the Galtsurath has weighed a call of the ban against the terms of the crown and agreed that it stands."
 tags: []
 data:
   icon: icon-person
@@ -40,7 +40,7 @@ Arruno Mendurena is a 55-year-old man who stands 6'0" tall and is of heavy build
 
 # Dossier {#dossier}
 
-Arruno Mendurena is an elder of the mountain clan at [[place-leparrun|Leparrun]] and the Host-Caller of the [[affiliation-frtrtryskrth|Free Territory of Eskarath]]. When the High King of Tarvénia calls the ban, the [[affiliation-biltzarrath|Biltzarrath]] weighs the call against the terms of the crown, and only once it has agreed that the call stands does Arruno summon the warriors of the clans. When the council agrees that a threat concerns every clan, he summons the common muster.
+Arruno Mendurena is an elder of the mountain clan at [[place-leparrun|Leparrun]] and the Host-Caller of the [[affiliation-frtrtryskrth|Free Territory of Eskarath]]. When the High King of Tarvénia calls the ban, the [[affiliation-biltzarrath|Galtsurath]] weighs the call against the terms of the crown, and only once it has agreed that the call stands does Arruno summon the warriors of the clans. When the council agrees that a threat concerns every clan, he summons the common muster.
 
 He watches the survey stakes on Leparrun's pass the way another man watches a raiding party.
 
@@ -79,7 +79,7 @@ Whoever drove the survey stakes above Leparrun.
 ### Affiliations
 
 - **[[affiliation-frtrtryskrth|Free Territory of Eskarath]]**: Arruno holds the office of Host-Caller, as a Delegate.
-- **[[affiliation-biltzarrath|Biltzarrath]]**: He summons the common muster as Host-Caller.
+- **[[affiliation-biltzarrath|Galtsurath]]**: He summons the common muster as Host-Caller.
 - **[[affiliation-eskrthsprts|The Spirits of Eskarath]]**: He keeps the shrine to the spirit of the pass.
 
 ## Plot Hooks

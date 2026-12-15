@@ -4852,7 +4852,7 @@ data:
     - {name: Dúrgalis, tongue: tarveni}
     - {name: Council of Dúrgalis, tongue: translation}
     - {name: Eskarath, tongue: tarveni}
-    - {name: Biltzarrath, tongue: tarveni}
+    - {name: Galtsurath, tongue: tarveni, built: [galtsur], gloss: the high meadow}
     - {name: Free City of Valthari, tongue: translation}
     - {name: Struck from the Roll, tongue: translation}
     - {name: Unfree, tongue: translation}
@@ -5319,6 +5319,9 @@ data:
     - {name: Oztunis, tongue: tarveni, built: [oztuka, nis], gloss: the little crag}
     - {name: Galtsando, tongue: tarveni, built: [galtsur, gando], gloss: the meadow pass}
   retired:
+    - form: Biltzarrath
+      instead: Galtsurath
+      why: "a name built of a word of an Earth tongue, for the assembly"
     - form: Consejarath
       instead: Konsezarath
       why: "respelled to Pronouncing Thalorna: no c outside ch, and Tarveni writes no j"

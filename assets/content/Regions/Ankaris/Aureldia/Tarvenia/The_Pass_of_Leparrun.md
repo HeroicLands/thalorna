@@ -16,7 +16,7 @@ What the pass is known for is the counting. Before a crossing the guide stands a
 
 ## Who Holds It {#who-holds-it}
 
-The pass belongs to the [[affiliation-frtrtryskrth|Free Territory of Eskarath]], and the elders of Leparrun keep its stone and its shrine. The guides are men and women of the village who know the way over, its water, its seasons and its dangers, and a traveler who wants the pass hires one at a price that is not haggled. What touches the pass beyond the village, such as a road over it, goes to the [[affiliation-biltzarrath|Biltzarrath]] at its summer meeting.
+The pass belongs to the [[affiliation-frtrtryskrth|Free Territory of Eskarath]], and the elders of Leparrun keep its stone and its shrine. The guides are men and women of the village who know the way over, its water, its seasons and its dangers, and a traveler who wants the pass hires one at a price that is not haggled. What touches the pass beyond the village, such as a road over it, goes to the [[affiliation-biltzarrath|Galtsurath]] at its summer meeting.
 
 ## Layers {#history}
 
@@ -26,7 +26,7 @@ The pass belongs to the [[affiliation-frtrtryskrth|Free Territory of Eskarath]],
 
 ## What Is There Now {#present}
 
-A line of survey stakes runs up the snow-patches below the saddle and over it. They were set by a surveyor working for [[being-galtsathol|Galtsa Tholmaris]], a factor of [[affiliation-kingdmlnrk|Lyenrik]], who wants the Biltzarrath to let a toll-road cross the pass. Since the stakes went in, the guides say, the pass has not given back a lowland name. Most of them now take no lowlander over at all, and the surveyor goes up with two hired guides. The elders of Leparrun have sent word to the Biltzarrath that the pass has answered the road, and the factor says that an echo is not a vote.
+A line of survey stakes runs up the snow-patches below the saddle and over it. They were set by a surveyor working for [[being-galtsathol|Galtsa Tholmaris]], a factor of [[affiliation-kingdmlnrk|Lyenrik]], who wants the Galtsurath to let a toll-road cross the pass. Since the stakes went in, the guides say, the pass has not given back a lowland name. Most of them now take no lowlander over at all, and the surveyor goes up with two hired guides. The elders of Leparrun have sent word to the Galtsurath that the pass has answered the road, and the factor says that an echo is not a vote.
 
 ## Dangerous Neighbors {#dangerous-neighbors}
 
@@ -42,7 +42,7 @@ From Leparrun the climb to the stone takes the morning. The shrine's ledge holds
 
 - **The silent names.** A lowland trader refused at the stone wants a party to learn whether the guides called his name at all.
 - **The stakes.** The elders of Leparrun want the surveyor's line followed over the saddle, to learn how far into the clans' ground it runs.
-- **The factor's road.** Galtsa Tholmaris wants a party to cross the pass with the counting and say before the Biltzarrath that the pass gave its names back.
+- **The factor's road.** Galtsa Tholmaris wants a party to cross the pass with the counting and say before the Galtsurath that the pass gave its names back.
 
 ## See Also {#see-also}
 

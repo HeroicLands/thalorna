@@ -3,7 +3,7 @@ shortcode: elutsaribot
 name: {full: Elutsar Ibotsena, en: [Elder Elutsar]}
 type: being
 subType: npc
-description: An elder of Ibotsain in Eskarath, who settles what the young of the spring's clans dispute from his memory of custom and takes the water order to the Biltzarrath when a quarrel will not end.
+description: An elder of Ibotsain in Eskarath, who settles what the young of the spring's clans dispute from his memory of custom and takes the water order to the Galtsurath when a quarrel will not end.
 tags: []
 data:
   icon: icon-person
@@ -37,7 +37,7 @@ Elutsar Ibotsena is a 65-year-old man who stands 5'6" tall and is of light build
 
 # Dossier {#dossier}
 
-Elutsar Ibotsena is an elder of [[place-ibotsain|Ibotsain]], the highland village of about six hundred round the spring in [[place-eskarath|Eskarath]]. The elders of the village's clans settle what the young dispute from their memory of custom and precedent, and Elutsar is the eldest of them, with the longest memory of what the Water-Warden ruled and when. A quarrel over the water that the elders cannot end goes to the [[affiliation-biltzarrath|Biltzarrath]] at the solstice.
+Elutsar Ibotsena is an elder of [[place-ibotsain|Ibotsain]], the highland village of about six hundred round the spring in [[place-eskarath|Eskarath]]. The elders of the village's clans settle what the young dispute from their memory of custom and precedent, and Elutsar is the eldest of them, with the longest memory of what the Water-Warden ruled and when. A quarrel over the water that the elders cannot end goes to the [[affiliation-biltzarrath|Galtsurath]] at the solstice.
 
 Each household holds its own flock and its own people, and its head speaks for them. The spring and the pasture below it are shared with the clans of the neighboring valleys, and the Water-Warden of the Free Territory keeps the order in which each clan draws on them. A shrine to the spring's spirit stands at the water.
 
@@ -53,7 +53,7 @@ He wants the order of the water kept as he was taught it, and the shrine's offer
 
 ### Strengths
 
-He remembers every ruling of every Water-Warden for sixty years and the name of the household each one touched. Strangers who come with a respectful gift find the way into the Biltzarrath's business through him.
+He remembers every ruling of every Water-Warden for sixty years and the name of the household each one touched. Strangers who come with a respectful gift find the way into the Galtsurath's business through him.
 
 ### Weaknesses
 
@@ -80,6 +80,6 @@ A neighboring clan that draws from the spring out of its turn and claims an olde
 
 ## Plot Hooks
 
-1. **The water out of turn.** A clan from the next valley has drawn from the spring out of its turn three times and says the old order gave it the right. Elutsar asks a party to carry his account of the ruling to the Water-Warden before the Biltzarrath meets.
+1. **The water out of turn.** A clan from the next valley has drawn from the spring out of its turn three times and says the old order gave it the right. Elutsar asks a party to carry his account of the ruling to the Water-Warden before the Galtsurath meets.
 2. **The offering at the shrine.** The offering that has gone to the spring's shrine at the solstice has been taken by someone before dawn. Elutsar will say nothing of it to the clans until a party has learned who.
-3. **A stranger's gift.** A Tarvenan factor arrives with a gift for the elders and a request that the Biltzarrath let a toll-road cross the pass. Elutsar asks a party to learn whom the factor serves before the council hears him.
+3. **A stranger's gift.** A Tarvenan factor arrives with a gift for the elders and a request that the Galtsurath let a toll-road cross the pass. Elutsar asks a party to learn whom the factor serves before the council hears him.

@@ -26,7 +26,7 @@ The village keeps its herds in the valley and on the pastures above the grove. I
 
 ## Who Leads It {#who-leads}
 
-The elders of Gerdoibun's clans lead it, settling what the young dispute from their memory of custom and precedent, and they send their delegates to the [[affiliation-biltzarrath|Biltzarrath]] each summer.
+The elders of Gerdoibun's clans lead it, settling what the young dispute from their memory of custom and precedent, and they send their delegates to the [[affiliation-biltzarrath|Galtsurath]] each summer.
 
 ## See Also {#see-also}
 

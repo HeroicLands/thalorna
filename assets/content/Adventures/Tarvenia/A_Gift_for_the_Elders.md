@@ -32,7 +32,7 @@ data:
 
 ## Overview {#overview}
 
-A week before the summer solstice a Tarvenan factor, [[being-galtsathol|Galtsa Tholmaris]], comes up to [[place-ibotsain|Ibotsain]] with a gift for the elders and a request. He asks that the [[affiliation-biltzarrath|Biltzarrath]] let a toll-road cross the pass above [[place-leparrun|Leparrun]], and he asks it with the courtesy of a man who has been told to be courteous. [[being-elutsaribot|Elutsar Ibotsena]], the eldest elder of the village, will say nothing of it to the clans until a party has learned whom the factor serves. The spring's water order is already in quarrel, an offering at its shrine has been taken before dawn, and survey stakes have been driven near a grove across the border that the Wardens hold sacred.
+A week before the summer solstice a Tarvenan factor, [[being-galtsathol|Galtsa Tholmaris]], comes up to [[place-ibotsain|Ibotsain]] with a gift for the elders and a request. He asks that the [[affiliation-biltzarrath|Galtsurath]] let a toll-road cross the pass above [[place-leparrun|Leparrun]], and he asks it with the courtesy of a man who has been told to be courteous. [[being-elutsaribot|Elutsar Ibotsena]], the eldest elder of the village, will say nothing of it to the clans until a party has learned whom the factor serves. The spring's water order is already in quarrel, an offering at its shrine has been taken before dawn, and survey stakes have been driven near a grove across the border that the Wardens hold sacred.
 
 The party arrives for any of those: a gift to carry, a messenger to follow, a guide's hire over the pass, or the Warden's errand from the other side of the range.
 
@@ -40,18 +40,18 @@ The party arrives for any of those: a gift to carry, a messenger to follow, a gu
 
 **The factor.** Galtsa Tholmaris is a factor of Lyenrik's Master of Commerce, [[being-hiltheratsol|Hilthera Tsoluregi]]. The road is Lyenrik's. Valthari buys most of what Lyenrik sells, at prices Valthari sets, and a toll-road over Leparrun's pass to the Élavendre border would give the lowland kingdom a northern market and a second buyer. Zenoth Oltris wants it laid, or promised, before the next election, as proof that Lyenrik does not need the free city's charter to be rich.
 
-**The road is more than a road.** The terms a High King swears allow the ban only against an enemy from outside Tarvénia, and the Biltzarrath weighs every call against them before the Host-Caller, [[being-arrunomendur|Arruno Mendurena]], summons a warrior. A road a host can use lets a king's men enter the highlands without asking. The factor does not say so, and he does not know it. His mistress does.
+**The road is more than a road.** The terms a High King swears allow the ban only against an enemy from outside Tarvénia, and the Galtsurath weighs every call against them before the Host-Caller, [[being-arrunomendur|Arruno Mendurena]], summons a warrior. A road a host can use lets a king's men enter the highlands without asking. The factor does not say so, and he does not know it. His mistress does.
 
 **The quarrel.** A neighboring clan, the Otsanena, has drawn from Ibotsain's spring out of its turn three times. Their elder, [[being-zorganotsan|Zorgan Otsanena]], claims an older order and has not carried the claim to the Water-Warden, [[being-soraineleper|Soraine Leparena]]. The factor has sat at his hearth twice. He has offered to pay the blood owed in a feud the Otsanena cannot end, a debt that the Keeper of the Feud, [[being-aidarnearrun|Aidarne Arrunena]], counts in the meadow, and he has not yet said what he wants in return.
 
 **The offering.** The offering left at the spring's shrine has been taken before dawn. The clan that took it is the same. Zorgan took it as a sign that his claim is heard by the spirit of the place, and no one else knows.
 
-**The herald.** [[being-carengrvth|Kárenna Graveth]], Herald of the Crown, is on the road to Gaztorai with the High King's greeting for the solstice, which heralds have carried to the meadow for as long as there has been a Biltzarrath. Hilthera Tsoluregi is her patron. The greeting is true. Kárenna does not mean to lie, and she will say nothing of the road until the council has taken the greeting. She is a mediator who argues for peace and who can argue for what she does not believe. A herald from the crown standing in the meadow beside a factor from Lyenrik looks like the crown's request, and Kárenna knows how it looks.
+**The herald.** [[being-carengrvth|Kárenna Graveth]], Herald of the Crown, is on the road to Gaztorai with the High King's greeting for the solstice, which heralds have carried to the meadow for as long as there has been a Galtsurath. Hilthera Tsoluregi is her patron. The greeting is true. Kárenna does not mean to lie, and she will say nothing of the road until the council has taken the greeting. She is a mediator who argues for peace and who can argue for what she does not believe. A herald from the crown standing in the meadow beside a factor from Lyenrik looks like the crown's request, and Kárenna knows how it looks.
 
-**The Warden.** [[being-tergadanmiri|Térgadan Mirindi]], who settles quarrels with the barons below the range, has found survey stakes near a sacred grove on the northern arm. He does not know who drove them, and the clans of the Toravar will not wait for the Biltzarrath to speak.
+**The Warden.** [[being-tergadanmiri|Térgadan Mirindi]], who settles quarrels with the barons below the range, has found survey stakes near a sacred grove on the northern arm. He does not know who drove them, and the clans of the Toravar will not wait for the Galtsurath to speak.
 
 > [!IMPORTANT]
-> The Biltzarrath decides by agreement and no one delegate can bind a clan. The scenario does not decide whether the road is agreed. A party's work is to see that each clan carries the true account home, and that no clan is bought in the dark.
+> The Galtsurath decides by agreement and no one delegate can bind a clan. The scenario does not decide whether the road is agreed. A party's work is to see that each clan carries the true account home, and that no clan is bought in the dark.
 
 ## Hooks {#hooks}
 
@@ -127,7 +127,7 @@ Ibotsain at dusk. The village stands round its spring, and the factor's gift lie
 
 ### Scene Four: The Meadow
 
-**Purpose.** The Biltzarrath, the greeting and the gift.
+**Purpose.** The Galtsurath, the greeting and the gift.
 
 **Situation.** [[place-gaztorai|Gaztorai]], the high meadow, on the day of the solstice. The council sits in the open under the Truce-Warden's peace. There is no hall, no clerk and no record.
 
@@ -137,13 +137,13 @@ Ibotsain at dusk. The village stands round its spring, and the factor's gift lie
 
 **Clues and rewards.** A delegate can argue for his clan and cannot bind it. The Keeper of the Feud will not close the sitting until he has given his count, and the factor's silver can be named at the count.
 
-**Consequences.** If the factor's offer is named, the Biltzarrath refuses the road and the offer together. If it is not named, the clans carry home a question none of them can answer alone, and the road goes on as a promise.
+**Consequences.** If the factor's offer is named, the Galtsurath refuses the road and the offer together. If it is not named, the clans carry home a question none of them can answer alone, and the road goes on as a promise.
 
 **If bypassed.** The council hears the herald and the factor, and the Otsanena take the offer on their way down.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-The factor pays the blood the Otsanena owe. The Otsanena carry the road to the meadow as their own proposal, and the Biltzarrath, which cannot bind a clan, sends the question home to the valleys. The surveyor completes his line. In a year there is a road the Eskárathi did not agree to, and the arrangement has been quietly pressed.
+The factor pays the blood the Otsanena owe. The Otsanena carry the road to the meadow as their own proposal, and the Galtsurath, which cannot bind a clan, sends the question home to the valleys. The surveyor completes his line. In a year there is a road the Eskárathi did not agree to, and the arrangement has been quietly pressed.
 
 ## Aftermath {#aftermath}
 
@@ -154,7 +154,7 @@ The old arrangement holds or it does not by the next ban. A party that named the
 [[place-gaztorai|Gaztorai]]
 : the meadow where the council sits
 
-[[affiliation-biltzarrath|Biltzarrath]]
+[[affiliation-biltzarrath|Galtsurath]]
 : the council that weighs the road
 
 [[affiliation-frtrtryskrth|Free Territory of Eskarath]]

@@ -29,11 +29,11 @@ The Eskárathi are not Tarveni, and both peoples know it. They speak [[skill-esk
 
 ## Who Holds It {#who-holds-it}
 
-The clans hold their own valleys, and their elders govern them. What touches the whole territory goes to the [[affiliation-biltzarrath|Biltzarrath]], the council of elders that meets at the summer solstice in the high meadow of [[place-gaztorai|Gaztorai]]. The territory acknowledges the High King of [[affiliation-kingdmtrvn|Tarvénia]] in the loosest sense the word allows.
+The clans hold their own valleys, and their elders govern them. What touches the whole territory goes to the [[affiliation-biltzarrath|Galtsurath]], the council of elders that meets at the summer solstice in the high meadow of [[place-gaztorai|Gaztorai]]. The territory acknowledges the High King of [[affiliation-kingdmtrvn|Tarvénia]] in the loosest sense the word allows.
 
 ## Places {#places}
 
-- [[place-gaztorai|Gaztorai]]: the high meadow where the Biltzarrath sits
+- [[place-gaztorai|Gaztorai]]: the high meadow where the Galtsurath sits
 - [[place-ibotsain|Ibotsain]]: a village round a spring and its shrine
 - [[place-leparrun|Leparrun]]: a village below a pass, with a shrine on the pass
 - [[place-leparrunpass|The Pass of Leparrun]]: the saddle above it, where the guides call a party's names at the stone and the rock gives them back
@@ -41,7 +41,7 @@ The clans hold their own valleys, and their elders govern them. What touches the
 
 ## Current Situation {#present}
 
-The old arrangement holds: the Eskárathi send their warriors when the High King calls the ban against a foreign threat, and the rest of Tarvénia leaves them alone. The Biltzarrath weighs every call against the terms the High King swore. Every attempt by an ambitious High King or a Vilérian _therkos_ to rule the highlands directly has ended badly for the outsider. The [[affiliation-ordoarcanis|Thordimalon]] has no presence here, and the Eskárathi refuse it any say over their herb-lore, their weather-reading and their ancestral communion.
+The old arrangement holds: the Eskárathi send their warriors when the High King calls the ban against a foreign threat, and the rest of Tarvénia leaves them alone. The Galtsurath weighs every call against the terms the High King swore. Every attempt by an ambitious High King or a Vilérian _therkos_ to rule the highlands directly has ended badly for the outsider. The [[affiliation-ordoarcanis|Thordimalon]] has no presence here, and the Eskárathi refuse it any say over their herb-lore, their weather-reading and their ancestral communion.
 
 ## Faiths {#faiths}
 

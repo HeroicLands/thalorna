@@ -36,7 +36,7 @@ Galtsa Tholmaris is a 39-year-old man who stands 5' 9" tall and is of light buil
 
 # Dossier {#dossier}
 
-Galtsa Tholmaris is a factor in the household of [[being-hiltheratsol|Hilthera Tsoluregi]], the Master of Commerce of Lyenrik. He has been sent to the highlands of [[place-eskarath|Eskarath]] with a gift for the elders and a request that the [[affiliation-biltzarrath|Biltzarrath]] let a toll-road cross the pass above [[place-leparrun|Leparrun]]. He has been told to be courteous, and he is. He does not know what the road is for beyond its toll.
+Galtsa Tholmaris is a factor in the household of [[being-hiltheratsol|Hilthera Tsoluregi]], the Master of Commerce of Lyenrik. He has been sent to the highlands of [[place-eskarath|Eskarath]] with a gift for the elders and a request that the [[affiliation-biltzarrath|Galtsurath]] let a toll-road cross the pass above [[place-leparrun|Leparrun]]. He has been told to be courteous, and he is. He does not know what the road is for beyond its toll.
 
 ## Psyche
 

@@ -36,7 +36,7 @@ Soraine Leparena is a 63-year-old woman who stands 5' 4" tall and is of light bu
 
 # Dossier {#dossier}
 
-Soraine Leparena is an elder of Leparrun and holds the post of Water-Warden of the [[affiliation-frtrtryskrth|Free Territory of Eskarath]]. She keeps the peace between clans over a shared spring and the order in which each draws on it, and she hears the quarrel over [[place-ibotsain|Ibotsain]]'s water before it goes to the [[affiliation-biltzarrath|Biltzarrath]].
+Soraine Leparena is an elder of Leparrun and holds the post of Water-Warden of the [[affiliation-frtrtryskrth|Free Territory of Eskarath]]. She keeps the peace between clans over a shared spring and the order in which each draws on it, and she hears the quarrel over [[place-ibotsain|Ibotsain]]'s water before it goes to the [[affiliation-biltzarrath|Galtsurath]].
 
 ## Psyche
 

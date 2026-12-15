@@ -40,7 +40,7 @@ Gaztoro Gerdoiena is a 66-year-old man who stands 5'8" tall and is of light buil
 
 # Dossier {#dossier}
 
-Gaztoro Gerdoiena is an elder of the clan of the oaks at [[place-gerdoibun|Gerdoibun]] and the Speaker of the Council of the [[affiliation-frtrtryskrth|Free Territory of Eskarath]]. At the summer solstice, in the high meadow of [[place-gaztorai|Gaztorai]], he presides over the [[affiliation-biltzarrath|Biltzarrath]]: he gives each delegate his turn in the meadow, keeps the order of speaking and closes the sitting when the clans have agreed or have agreed to go home. When the lords of Tarvénia make a High King, he goes up to [[place-lezkora|Lezkora]] to hear the terms of the crown sworn, because the old arrangement with Eskarath is one of them.
+Gaztoro Gerdoiena is an elder of the clan of the oaks at [[place-gerdoibun|Gerdoibun]] and the Speaker of the Council of the [[affiliation-frtrtryskrth|Free Territory of Eskarath]]. At the summer solstice, in the high meadow of [[place-gaztorai|Gaztorai]], he presides over the [[affiliation-biltzarrath|Galtsurath]]: he gives each delegate his turn in the meadow, keeps the order of speaking and closes the sitting when the clans have agreed or have agreed to go home. When the lords of Tarvénia make a High King, he goes up to [[place-lezkora|Lezkora]] to hear the terms of the crown sworn, because the old arrangement with Eskarath is one of them.
 
 He keeps no record of the sittings but his memory, and the clans hold that to be the point of choosing an old man.
 
@@ -66,7 +66,7 @@ He presides and cannot bind, and a delegate who wants to stall the meadow can.
 
 ### Companions
 
-The other delegates of the Biltzarrath and the elders of Gerdoibun.
+The other delegates of the Galtsurath and the elders of Gerdoibun.
 
 ### Patrons
 
@@ -79,7 +79,7 @@ Anyone who would make the arrangement a matter of writing.
 ### Affiliations
 
 - **[[affiliation-frtrtryskrth|Free Territory of Eskarath]]**: Gaztoro holds the office of Speaker of the Council, as a Delegate.
-- **[[affiliation-biltzarrath|Biltzarrath]]**: He presides over its sitting as Speaker of the Council.
+- **[[affiliation-biltzarrath|Galtsurath]]**: He presides over its sitting as Speaker of the Council.
 - **[[affiliation-eskrthsprts|The Spirits of Eskarath]]**: He keeps the shrine in the oak grove of his own village.
 
 ## Plot Hooks

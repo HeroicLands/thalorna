@@ -26,7 +26,7 @@ Ibotsain lives by its herds. Each household holds its own flock and its own peop
 
 ## Who Leads It {#who-leads}
 
-The elders of the village's clans settle what the young dispute, from their memory of custom and precedent. A quarrel over the water that they cannot end goes to the [[affiliation-biltzarrath|Biltzarrath]] at the solstice.
+The elders of the village's clans settle what the young dispute, from their memory of custom and precedent. A quarrel over the water that they cannot end goes to the [[affiliation-biltzarrath|Galtsurath]] at the solstice.
 
 ## See Also {#see-also}
 

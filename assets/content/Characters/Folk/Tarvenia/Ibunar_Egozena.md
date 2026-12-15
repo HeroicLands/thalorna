@@ -3,7 +3,7 @@ shortcode: ibunaregoz
 name: {full: Ibunar Egozena, en: [Lawkeeper Ibunar]}
 type: being
 subType: npc
-description: "The Lawkeeper of the Biltzarrath, an elder of Ibotsain who recites the customs the clans of Eskarath hold in common and settles the sitting's question where two clans' customs differ."
+description: "The Lawkeeper of the Galtsurath, an elder of Ibotsain who recites the customs the clans of Eskarath hold in common and settles the sitting's question where two clans' customs differ."
 tags: []
 data:
   icon: icon-person
@@ -40,7 +40,7 @@ Ibunar Egozena is a 61-year-old man who stands 5'6" tall and is of light build. 
 
 # Dossier {#dossier}
 
-Ibunar Egozena is an elder of a clan of [[place-ibotsain|Ibotsain]] and the Lawkeeper of the [[affiliation-biltzarrath|Biltzarrath]]. At the sitting he recites the customs the clans of [[affiliation-frtrtryskrth|Eskarath]] hold in common, and where two clans' customs differ he settles which one the sitting's question turns on. There is no written law in the highlands; there is Ibunar, and the Lawkeeper before him.
+Ibunar Egozena is an elder of a clan of [[place-ibotsain|Ibotsain]] and the Lawkeeper of the [[affiliation-biltzarrath|Galtsurath]]. At the sitting he recites the customs the clans of [[affiliation-frtrtryskrth|Eskarath]] hold in common, and where two clans' customs differ he settles which one the sitting's question turns on. There is no written law in the highlands; there is Ibunar, and the Lawkeeper before him.
 
 He and [[being-elutsaribot|Elutsar Ibotsena]] have argued the customs of the water at Elutsar's hearth for forty winters.
 
@@ -79,7 +79,7 @@ None but time.
 ### Affiliations
 
 - **[[affiliation-frtrtryskrth|Free Territory of Eskarath]]**: Ibunar sits as a Delegate.
-- **[[affiliation-biltzarrath|Biltzarrath]]**: He recites the common customs as Lawkeeper.
+- **[[affiliation-biltzarrath|Galtsurath]]**: He recites the common customs as Lawkeeper.
 - **[[affiliation-eskrthsprts|The Spirits of Eskarath]]**: He keeps the shrine at the spring with his village.
 
 ## Plot Hooks

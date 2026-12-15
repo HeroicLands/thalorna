@@ -3,7 +3,7 @@ shortcode: uzarneolden
 name: {full: Uzarne Oldena, en: [Truce-Warden Uzarne]}
 type: being
 subType: npc
-description: "The Truce-Warden of Eskarath, an elder of Ibotsain who answers for the peace of the meadow at Gaztorai from the first day of the Biltzarrath's sitting to the last and enforces it on anyone who breaks it."
+description: "The Truce-Warden of Eskarath, an elder of Ibotsain who answers for the peace of the meadow at Gaztorai from the first day of the Galtsurath's sitting to the last and enforces it on anyone who breaks it."
 tags: []
 data:
   icon: icon-person
@@ -40,7 +40,7 @@ Uzarne Oldena is a 52-year-old woman who stands 5'9" tall and is of medium build
 
 # Dossier {#dossier}
 
-Uzarne Oldena is an elder of a herding clan of [[place-ibotsain|Ibotsain]] and the Truce-Warden of the [[affiliation-frtrtryskrth|Free Territory of Eskarath]]. From the first day of the [[affiliation-biltzarrath|Biltzarrath]]'s sitting at [[place-gaztorai|Gaztorai]] to the last, she answers for the peace of the meadow, and she enforces it on anyone who breaks it, delegate, herald or stranger.
+Uzarne Oldena is an elder of a herding clan of [[place-ibotsain|Ibotsain]] and the Truce-Warden of the [[affiliation-frtrtryskrth|Free Territory of Eskarath]]. From the first day of the [[affiliation-biltzarrath|Galtsurath]]'s sitting at [[place-gaztorai|Gaztorai]] to the last, she answers for the peace of the meadow, and she enforces it on anyone who breaks it, delegate, herald or stranger.
 
 In the free territory a woman holds office outright, and nobody in the meadow mistakes her for anything but the Truce-Warden.
 
@@ -79,7 +79,7 @@ Anyone who would settle a feud in the meadow with a knife.
 ### Affiliations
 
 - **[[affiliation-frtrtryskrth|Free Territory of Eskarath]]**: Uzarne holds the office of Truce-Warden, as a Delegate.
-- **[[affiliation-biltzarrath|Biltzarrath]]**: She holds the peace of the meadow as Truce-Warden.
+- **[[affiliation-biltzarrath|Galtsurath]]**: She holds the peace of the meadow as Truce-Warden.
 - **[[affiliation-eskrthsprts|The Spirits of Eskarath]]**: She keeps the shrine at Ibotsain's spring with her village.
 
 ## Plot Hooks
