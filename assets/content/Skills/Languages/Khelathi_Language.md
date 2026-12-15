@@ -8459,15 +8459,15 @@ sohl:
   flags: {"thalorna": {lang_family: Khelathi (isolate)}}
 ---
 
-Khelathi is a tongue of the Khelathi (isolate) family. Fluency measures the sophistication of expression in Khelathi, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Khelathi is a tongue of the Khelathi (isolate) family. Fluency measures how much of Khelathi a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 The roman inventory includes `j` and `J` for established place names such as Gar-Medjatozo, alongside the ordinary word sounds.
 
 ## Overview
 
-Khelathi is the ancient and sacred tongue of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], the monumental empire spanning the southern reaches of the [[place-xerathia|Zerathia]] continent. For over three millennia, Khelathi has been the language of state, ritual, and sacred knowledge, bound up with the religious and magical traditions on which Khelathi civilization rests. Even as vernacular speech has evolved, the written and ritual languages remain largely frozen in their classical forms, creating a diglossia between the formal religious register and the spoken dialects of common life.
+Khelathi is the ancient and sacred tongue of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], the empire of monuments that spans the southern reaches of the [[place-xerathia|Zerathia]] continent. For over three millennia it has been the language of the state, of ritual and of sacred knowledge, bound up with the religious and magical traditions on which the empire rests. The spoken language has moved on while the written and ritual language has stayed close to its classical form, so a Khelathi uses one register in daily speech and another in the temple, the court and the written word.
 
-Khelathi is spoken by an estimated 8-12 million people across the Khelathi Empire and its trading colonies. It is also the liturgical tongue of several mystery cults and esoteric orders, giving it prestige and mystical authority far beyond its geographic boundaries.
+Khelathi is spoken by an estimated 8-12 million people across the Khelathi Empire and its trading colonies. Several mystery cults and esoteric orders use it as their liturgical tongue, and through them it carries prestige and mystical authority well beyond the lands where it is spoken.
 
 ## How Khelathi sounds
 
@@ -8487,7 +8487,7 @@ Khelathi is the old river-speech of the temples. It is heavy with _q_ and _z_ an
 
 ### Consonant System
 
-Khelathi possesses a distinctive consonantal inventory with several features that create its characteristic timbre:
+These are the consonants of Khelathi:
 
 **Stops and Affricates:**
 
@@ -8773,25 +8773,25 @@ Khelathi is written in two hands, and the division between them is one of trade 
 
 **Vowels and Foreign Spellings:** Neither hand records vowels. The phonetic signs carry consonants, and a reader supplies the vowels out of the word he already knows. The spellings other tongues give to Khelathi words are transliterations written in the [[skill-semrnscrpt|Semaron]], and the vowels a foreigner reads in one of them are a convenience his own scholars supply where the Khelathi scripts write nothing at all. A Khelathi says his name in the three vowels the language has; a foreigner writes it in the letters his own alphabet gives him, and the two need not agree.
 
-**Literacy:** Formal training in sacred Khelathi script is restricted to the priesthood, royal scribes, and members of the esoteric orders. Among the nobility, perhaps one in five can read the Qalezu script, and a smaller number the sacred form. Professional scribes handle all written communication for the rest of the population; even guildsmen and merchants rely entirely on scribes for contracts and records. The gulf between the literate few and the non-literate majority is steep and has become a marker of social prestige and magical authority.
+**Literacy:** Formal training in sacred Khelathi script is restricted to the priesthood, royal scribes, and members of the esoteric orders. Among the nobility, perhaps one in five can read the Qalezu script, and a smaller number the sacred form. Professional scribes handle all written communication for the rest of the population; even guildsmen and merchants rely entirely on scribes for contracts and records. Reading marks the few who can do it as people of standing, and as people with a claim to magical authority.
 
 ## Historical Development
 
 ### Proto-Khelathi
 
-Khelathi is an isolate language with no widely-accepted external relatives. Its ancient origins are lost in myth and speculation. Some scholars propose that it represents a linguistic refuge—a language family that once spread widely but was supplanted by the expansion of other tongues, leaving Khelathi as its sole surviving member. Certain lexical and structural features show vague similarities to northern [[skill-okharclng|Okharik]], but these connections are tenuous and disputed.
+Khelathi is an isolate with no widely accepted external relatives, and its origins are lost in myth and guesswork. It may be the last survivor of a family that once spread widely and gave way as other tongues expanded. A few words and structures resemble northern [[skill-okharclng|Okharik]], but the resemblance is slight and disputed.
 
 ### Classical Period (Age of Monuments)
 
-The standardization of Classical Khelathi occurred during the early dynasties of the Khelathi Empire, roughly 2,300 years before present, under [Zab'Uzner]{.name data-type="being/npc"}, the fifth Gar-Au of the First House ([[lore-sacredhand|the Fixing of the Sacred Hand]]). This period saw the composition of the great temple inscriptions, the codification of ritual languages, and the establishment of scribal schools that have persisted to the present day. The language of this period—frozen in written form—remains the prestige register.
+The standardization of Classical Khelathi occurred during the early dynasties of the Khelathi Empire, roughly 2,300 years before present, under [Zab'Uzner]{.name data-type="being/npc"}, the fifth Gar-Au of the First House ([[lore-sacredhand|the Fixing of the Sacred Hand]]). The great temple inscriptions were composed then, the ritual languages were fixed in writing, and the scribal schools that still train scribes today were founded. The language of this period—frozen in written form—remains the prestige register.
 
 ### Development of Qalezu
 
-Around 800 years ago, the widening gap between the laborious sacred script and the practical needs of administration led to the development of Qalezu Khelathi, sanctioned by the queen [Gith'el'Retha I]{.name data-type="being/npc"} of [Amqelu'Gatau]{.name data-type="affiliation/lineage"} ([[lore-qalezusanction|the Sanction of Qalezu]]). While structurally identical to Classical Khelathi, Qalezu represents an orthographic reform rather than a linguistic one. However, its rapid adoption by the merchant class and administrative bureaucracies has gradually introduced vernacular features into what is written, accelerating the divergence between formal and colloquial speech.
+Around 800 years ago, the widening gap between the laborious sacred script and the practical needs of administration led to the development of Qalezu Khelathi, sanctioned by the queen [Gith'el'Retha I]{.name data-type="being/npc"} of [Amqelu'Gatau]{.name data-type="affiliation/lineage"} ([[lore-qalezusanction|the Sanction of Qalezu]]). Qalezu changed how the language was written and not the language itself, which is the same as Classical Khelathi. The merchants and the administration took it up quickly, and through them features of the spoken language keep creeping into what is written, widening the gap between formal and colloquial speech.
 
 ### Modern Divergence
 
-The spoken vernaculars of contemporary Khelathi show considerable divergence from Classical Khelathi:
+Spoken Khelathi today differs from Classical Khelathi:
 
 Vowel Lengthening and Shortening
 : Classical long/short distinctions are becoming phonetically eroded
@@ -8799,7 +8799,7 @@ Vowel Lengthening and Shortening
 Lexical Borrowing
 : Trade languages, particularly maritime pidgins, have introduced numerous loanwords
 
-Yet religious conservatism has resulted in Classical Khelathi being actively reinforced through education and ritual. The priesthood has successfully resisted reforms that would modernize the written system, maintaining the sanctity and untranslatability of the sacred texts.
+The temples hold the other way. Classical Khelathi is kept alive through education and ritual, and the priesthood has blocked the reforms that would modernize the written system, holding that the sacred texts are holy and cannot be translated.
 
 ## Regional Dialects
 
@@ -9031,7 +9031,7 @@ FROM retired WHERE language = 'thalorna-note-skill-khelathlng' ORDER BY position
 
 ### Cultural Significance
 
-In Khelathi tradition, names are sacred utterances that encapsulate divine principles, royal genealogy, and magical potency. The bestowing of a name is a ritualistic act, often overseen by priests. Personal names are believed to carry the essence of the person and to establish sympathetic connections to the divine realm. Secret names, known only to the individual and the priesthood, are thought to confer protection and magical authority.
+Every Khelathi name is held to be a sacred utterance that carries a divine principle, a royal descent and a magical power, and priests often oversee the rite of naming. Personal names are believed to carry the essence of the person and to establish sympathetic connections to the divine realm. Secret names, known only to the individual and the priesthood, are thought to confer protection and magical authority.
 
 ### Register
 
@@ -9117,7 +9117,7 @@ it claims a tie that does not exist. A title always takes the given name:
 
 ### Titles and Epithets
 
-Formal address involves extensive titulature; individuals of rank may have five to ten titles reflecting their position, accomplishments, and piety. These are often written before the personal name and may be abbreviated in daily speech but elaborated in formal or religious contexts.
+Formal address involves extensive titulature; individuals of rank may have five to ten titles for their position, deeds and piety. These are often written before the personal name and may be abbreviated in daily speech but elaborated in formal or religious contexts.
 
 ### Throne Names
 

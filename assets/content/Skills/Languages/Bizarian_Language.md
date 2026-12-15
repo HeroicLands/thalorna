@@ -3449,7 +3449,7 @@ sohl:
 # terran_analog: the eastern roots are Persian or Turkic.
 ---
 
-Bizarian is a tongue of the [Helonik Family]{.name data-type="lore"}. Fluency measures the sophistication of expression in Bizarian, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Bizarian is a tongue of the [Helonik Family]{.name data-type="lore"}. Fluency measures how much of Bizarian a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 The tongue of the [[affiliation-byzarianlg|Bizarian League]] and the crossroads trading emporia of the eastern frontier. Bizarian is a product of geography and commerce: a grammatical foundation from [[skill-helonclng|Helonik Language]] layered with centuries of vocabulary, phonetic patterns, and structural innovations from the great trading networks that flow through [[place-byzariargn|Bizaria]]. It is the language of merchants, diplomats, and cosmopolitan traders; a fluent speaker is recognized as someone who knows the world beyond provincial borders.
 

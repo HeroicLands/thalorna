@@ -6410,7 +6410,7 @@ sohl:
   flags: {"thalorna": {lang_family: Pelwar}}
 ---
 
-Nordmal is a tongue of the [Pelwar Family]{.name data-type="lore"}. Fluency measures the sophistication of expression in Nordmal, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Nordmal is a tongue of the [Pelwar Family]{.name data-type="lore"}. Fluency measures how much of Nordmal a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 Nordmal is the tongue of the frozen north, spoken across the five [[lore-nordheimnclt|Nordmen]] kingdoms of [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], [[affiliation-kingdomlgn|Kingdom of Malagna]], [[affiliation-kingdmnrgd|Kingdom of Norgaad]], [[affiliation-kingdmtrgd|Kingdom of Targud]], and [[affiliation-kngdmvthgrd|Kingdom of Vithgard]], as well as in [[place-stormveld|Stormveld]], in north-central [[place-eilwith|Eilwìth]], where Nordman settlers rule Eilwìthan communities.
 

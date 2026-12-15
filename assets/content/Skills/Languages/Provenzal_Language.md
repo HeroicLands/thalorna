@@ -7834,17 +7834,17 @@ sohl:
 # terran_analog: Provenzal is patterned on Occitan and Galician-Portuguese in tone (open vowels, liquids, consonants softened between vowels, nasal vowels from a lost n, finals worn to -a and a support -e), as a Romance tongue of the coast, with a layer of learned words taken back from the empire's law books like the learned doublets of the Romance tongues, and a layer of poetic loans from the north. Every inherited word is derived by the tables below from an ancient Vilari root, and every loan from a row of the Vilari or Élavendri lexicon; every word is checked against Earth word lists.
 ---
 
-Provenzal is a tongue of the [Pelwar Family]{.name data-type="lore"}. Fluency measures the sophistication of expression in Provenzal, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Provenzal is a tongue of the [Pelwar Family]{.name data-type="lore"}. Fluency measures how much of Provenzal a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
-Provenzal is the melodic tongue of [[place-provenzrgn|Provénzia Region]], a realm where commerce meets artistry and the traditions of courtly culture flourish. Spoken in the prosperous merchant cities and cultivated courts of the southern coast, Provenzal is the language of síladors, merchants, and nobles who trade in beauty as readily as silk and spices.
+Provenzal is the melodic tongue of [[place-provenzrgn|Provénzia Region]]. It is spoken in the rich merchant cities and cultivated courts of the southern coast, where courtly traditions flourish beside the trade in silk and spices, and it is the language of síladors, merchants and nobles.
 
 The roman repertoire retains `q` and `Q` for the formal greeting's fixed que. This formula does not add a new sound to the ordinary palette.
 
 ## Overview
 
-Provenzal speakers pride themselves on the liquid grace of their language. Where [[skill-vylarilng|Vilari]] is formal and structured, Provenzal is flowing and emotional. The language carries the influence of both its Vilari administrative heritage and the fey-touched [[skill-elvndrlng|Élavendri]] to the north, having absorbed melodic patterns and poetic vocabulary from both neighbors while maintaining its own distinctive character.
+Provenzal speakers are proud of how their language flows. Where [[skill-vylarilng|Vilari]] is formal and structured, Provenzal is flowing and emotional. It carries the influence of its Vilari administrative heritage and of the fey-touched [[skill-elvndrlng|Élavendri]] to the north, and it has taken melodic patterns and poetic vocabulary from both.
 
-The language is inseparable from [[lore-provenzianclt|Provenzal]] culture: love songs and courtly poetry are composed in Provenzal, sung by traveling bards, and memorized by citizens of all classes. To speak Provenzal without grace is considered a personal failing.
+Love songs and courtly poetry are composed in Provenzal, sung by traveling bards and memorized by citizens of all classes. In [[lore-provenzianclt|Provenzal]] culture, speaking the language without grace counts as a personal failing.
 
 The [[skill-provnzlng#lexicon|Provenzal Lexicon]] gives the words with their sources, the inherited and the learned side by side.
 
@@ -7872,13 +7872,13 @@ Provenzal is marked by a high proportion of sonorant consonants and open vowel p
 
 **Prosody:** The language favors a rising intonation at phrase boundaries, creating a naturally questioning, inviting quality. Stress follows the rule of [[doc-prnncthlrn|Pronouncing Thalorna]], and Provénzian favors short words, so it often lands at the front (FA-ris, AR-vel).
 
-**Distinctive Features:** Provenzal employs consonant lenition and assimilation freely—a trademark of the language's fluid character. The consonant _j_ marks the boundary between formal and familiar speech (similar to Vilari's formal registers but less rigid). Regional variation is accepted and even celebrated; each city is known for its distinctive pronunciation patterns.
+**Distinctive Features:** Provenzal softens and assimilates its consonants freely. The consonant _j_ marks the boundary between formal and familiar speech (similar to Vilari's formal registers but less rigid). Provénzians accept regional variation and take pride in it, and each city is known for its own pronunciation.
 
 ## Grammar Notes
 
-**Word Order:** Provenzal employs a flexible Subject-Verb-Object (SVO) word order, allowing poetic inversion for effect. Object pronouns frequently precede verbs, creating a flowing, musical clause structure. This flexibility makes Provenzal ideal for poetry and song.
+**Word Order:** Provenzal employs a flexible Subject-Verb-Object (SVO) word order, allowing poetic inversion for effect. Object pronouns often stand before the verb. The free order suits poetry and song.
 
-**Gender:** Provenzal maintains two primary genders (masculine and feminine) marked through article and adjective agreement. Neuter nouns have been largely absorbed into one of the primary genders over centuries of change. The gender system is somewhat irregular, reflecting the language's mixed heritage.
+**Gender:** Provenzal maintains two primary genders (masculine and feminine) marked through article and adjective agreement. Neuter nouns have been largely absorbed into one of the primary genders over centuries of change. The gender system is somewhat irregular, a legacy of the language's mixed heritage.
 
 **Articles and Definiteness:** Provenzal employs a complex system of articles that marks both definiteness and closeness to the speaker (near/far/neutral distinctions). Some dialects employ four-way distinctions; others reduce this to two.
 
@@ -7956,15 +7956,15 @@ _Ziromon_ is a general arrangement; _zirotal_ keeps its precedence and room-orde
 
 ## Script & Literacy
 
-Provenzal is written in the [[skill-semrnscrpt|Semaron]], the Vilérian alphabet, which is the common script of [[place-aureldirgn|Aureldia]] and is used across the region by tongues that share no descent with one another. Local scribal traditions have developed distinctive letterforms, and a flowing, decorative hand is conventional for poetry and formal documents.
+Provenzal is written in the [[skill-semrnscrpt|Semaron]], the Vilérian alphabet, which is the common script of [[place-aureldirgn|Aureldia]] and is used across the region by tongues that share no descent with one another. Local scribal traditions have developed their own letterforms, and a flowing, decorative hand is conventional for poetry and formal documents.
 
 The borrowing shows where the letters run out. The Semaron sets one sign to one sound and has no sign for a nasal vowel, so Provenzal's nasal coloring arrived with nothing of its own to be written in. Provenzal scribes set the imperial curl above a vowel to show a nasal; the curl belongs to the Semaron spelling, and the transliteration on these pages writes no nasal vowels. A Vilérian reading a Provenzal page therefore reads every nasal as a long vowel, which is the most frequent misreading in cross-border correspondence and the reason a careful Provenzal clerk spells a nasal out in full whenever the letter is bound for an imperial reader.
 
-True literacy is confined to the clergy, professional scribes, and perhaps a third of the nobility (courtly culture values refinement, and literate lords are admired, but many still rely on personal secretaries). Provénzia's commercial orientation means that merchant guildsmen often possess functional literacy—enough to recognize trade marks, prices, and simple labels—but even wealthy traders rely on scribes and solicitors for contracts, correspondence, and formal documents. The vast majority of the population cannot read or write. The language's close association with poetry and song means that many non-literate speakers can recite and compose in Provenzal through oral tradition alone.
+True literacy is confined to the clergy, professional scribes, and perhaps a third of the nobility (courtly culture values refinement, and literate lords are admired, but many still rely on personal secretaries). Provénzia lives by trade, and its merchant guildsmen often possess functional literacy—enough to recognize trade marks, prices, and simple labels—but even wealthy traders rely on scribes and solicitors for contracts, correspondence, and formal documents. The vast majority of the population cannot read or write. The language's close association with poetry and song means that many non-literate speakers can recite and compose in Provenzal through oral tradition alone.
 
 ## Élavendri Influence
 
-Provenzal's distinctive character owes much to centuries of contact with [[skill-elvndrlng|Élavendri]] speakers along the northern border. This influence is visible in three domains:
+Centuries of contact with [[skill-elvndrlng|Élavendri]] speakers along the northern border have shaped Provenzal in its vocabulary, its sounds and its poetic grammar:
 
 **Borrowed Vocabulary:** Provenzal has absorbed Élavendri words wholesale in the domains of art, emotion, magic, and nature—areas where the Pelwar southern tongues had limited vocabulary. Key borrowings include:
 
@@ -7986,13 +7986,13 @@ _thal_ (shadow, mystery—from Élavendri _-thal_)
 _ve_ (truly, in truth—from Élavendri particle _ve_)
 : an emphatic particle used in oaths and poetry
 
-**Phonological Traces:** The Élavendri nasal vowels entered Provenzal through these borrowings and spread to native words by analogy—this is the origin of Provenzal's distinctive nasalization, which sets it apart from Vilari and [[skill-tarvenlng|Tarveni]].
+**Phonological Traces:** The Élavendri nasal vowels entered Provenzal through these borrowings and spread to native words by analogy—this is the origin of Provenzal's nasal vowels, which set it apart from Vilari and [[skill-tarvenlng|Tarveni]].
 
-**Poetic Grammar:** Provenzal poetry freely employs Élavendri word order (VSO) and the Élavendri copula _en_ alongside native Provenzal _ez_. The use of _en_ in verse is considered elevated and archaic—a sílador who can weave Élavendri phrasing into Provenzal song demonstrates mastery of both traditions.
+**Poetic Grammar:** Provenzal poetry freely employs Élavendri word order (VSO) and the Élavendri copula _en_ alongside native Provenzal _ez_. The use of _en_ in verse is considered elevated and archaic—a sílador who can work Élavendri phrasing into Provenzal song shows mastery of both traditions.
 
 ## Historical Development
 
-Provenzal developed from Proto-Pelwar stock through a different path than Vilari, maintaining more direct contact with the fey-speaking populations to the north. The language absorbed significant Élavendri vocabulary, particularly in domains of art, emotion, and magic. The resulting blend created a tongue that is simultaneously familiar to Vilari speakers (allowing trade and diplomacy) and distinctly its own.
+Provenzal developed from Proto-Pelwar stock through a different path than Vilari, maintaining more direct contact with the fey-speaking populations to the north. The language absorbed significant Élavendri vocabulary, particularly in domains of art, emotion, and magic. Vilari speakers still find enough of it familiar for trade and diplomacy.
 
 Unlike Vilari's imperial standardization, Provenzal evolved through artistic and commercial competition among city-states. This led to a language more resistant to formal regulation—there is no official "High Provenzal" equivalent to Vilari's imperial register.
 
@@ -8023,19 +8023,19 @@ Unlike Vilari's imperial standardization, Provenzal evolved through artistic and
 
 ## Related Languages
 
-Provenzal occupies a unique position among Pelwar languages as a bridge between the imperial Vilari tradition and the fey-touched Élavendri north. It shares fundamental Pelwar grammar with Vilari and [[skill-tarvenlng|Tarveni]], but has absorbed so much Élavendri vocabulary and phonetic influence that mutual intelligibility is limited. Speakers of Provenzal and Élavendri often find common ground in poetic expression, though everyday conversation remains challenging.
+Provenzal stands between the imperial Vilari tradition and the fey-touched Élavendri north. It shares fundamental Pelwar grammar with Vilari and [[skill-tarvenlng|Tarveni]], but has absorbed so much Élavendri vocabulary and phonetic influence that mutual intelligibility is limited. Provenzal and Élavendri speakers often find common ground in verse; everyday conversation between them is hard.
 
 The relationship to [[skill-nordmalng|Nordmal Language]] and [[skill-varokhlng|Varokhi Language]] is more distant; northern speakers find Provenzal almost incomprehensibly soft, while Provenzal speakers consider northern tongues harsh and inexpressive.
 
 ## Naming Traditions
 
-Provenzal names reflect the culture's emphasis on beauty and emotional resonance. Given names are often chosen for their melodic quality as much as their meaning. Double names (Pál-ara, Bór-vel) are common among nobility, each part carrying meaning or honoring ancestors.
+Given names are often chosen for their sound as much as for their meaning. Double names (Pál-ara, Bór-vel) are common among nobility, each part carrying meaning or honoring ancestors.
 
-Provenzal naming practices show greater acceptance of variation and personal choice than other Pelwar-speaking regions. A person might be known by multiple names in different contexts—a formal name, a merchant's name, and a sílador's name are all acceptable. Married women commonly retain their birth names rather than adopting their husband's, a practice unique among the [[place-midhalnrgn|Midhalión cultures]].
+Provenzal naming allows more variation and personal choice than naming in the other Pelwar-speaking regions. A person might be known by multiple names in different contexts—a formal name, a merchant's name, and a sílador's name are all acceptable. Married women commonly retain their birth names rather than adopting their husband's, a practice unique among the [[place-midhalnrgn|Midhalión cultures]].
 
 The tradition of "love names" is widespread: a person might grant an intimate friend or lover a special private name not used in public. Using a love name in public is a serious breach of intimacy.
 
-Élavendri influence is visible in Provenzal naming—the morphemes _-ael_ (light/radiance), _th-_ (shadow/mystery), and _-aen_ (flowing/becoming) appear frequently in given names, particularly in the northern Nordavene tradition where Élavendri contact is strongest. A name like _Lánael_ or _Brénael_ marks a family that values the fey-touched poetic tradition; a name like _Thalyra_ or _Tharyn_ carries connotations of mystery and depth.
+Élavendri influence is visible in Provenzal naming—the morphemes _-ael_ (light/radiance), _th-_ (shadow/mystery), and _-aen_ (flowing/becoming) appear frequently in given names, particularly in the northern Nordavene tradition where Élavendri contact is strongest. A name like _Lánael_ or _Brénael_ marks a family that values the fey-touched poetic tradition; a name like _Thalyra_ or _Tharyn_ suggests mystery and depth.
 
 ### Name Lists
 

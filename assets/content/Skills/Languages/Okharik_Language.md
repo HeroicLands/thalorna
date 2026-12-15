@@ -5105,7 +5105,7 @@ sohl:
   flags: {"thalorna": {lang_family: Okharik (isolate)}}
 ---
 
-Okharik is a tongue of the Okharik (isolate) family. Fluency measures the sophistication of expression in Okharik, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Okharik is a tongue of the Okharik (isolate) family. Fluency measures how much of Okharik a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 The roman repertoire includes the established name spelling `j` (Jákora, Nánjeri) and the straight catch apostrophe (Nkaru'thar, N'aleya).
 

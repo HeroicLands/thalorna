@@ -7538,7 +7538,7 @@ sohl:
 # terran_analog: Áelendi is patterned on a conservative mountain branch of a family whose lowland daughters changed fast, with a deep layer of borrowings from a neighbor it shares nothing else with, in the way the Celtic tongues of the uplands kept old sounds and took words from their neighbors. Every loan is taken from a row of the Senali lexicon, and every word is checked against Earth word lists.
 ---
 
-Áelendi is a tongue of the [Pelwar Family]{.name data-type="lore"}. Fluency measures the sophistication of expression in Áelendi, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill; see below for the linguistic and cultural background of the tongue itself.
+Áelendi is a tongue of the [Pelwar Family]{.name data-type="lore"}. Fluency measures how much of Áelendi a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill; see below for the linguistic and cultural background of the tongue itself.
 
 Áelendi is the most conservative member of the entire Pelwar language family, preserved and spoken by the [[lore-aelendnppl|Áelendan people]]—the "People of the Pact", whose culture is described in [[lore-aelendanclt|Áelendan]]—who dwell in the mountains of central [[place-elavendre|Élavendre]]. The Áelendan consider themselves the guardians of an ancient compact with the land itself, and their language reflects this sacred role.
 

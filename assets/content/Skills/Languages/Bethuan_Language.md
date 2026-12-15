@@ -963,7 +963,7 @@ sohl:
 # terran_analog: the fossilized article is Arabic al- frozen into Spanish loans such as alcazar and almacén.
 ---
 
-Bethuan is a tongue of the [Helonik Family]{.name data-type="lore"}. Fluency measures the sophistication of expression in Bethuan, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Bethuan is a tongue of the [Helonik Family]{.name data-type="lore"}. Fluency measures how much of Bethuan a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 The tongue of the [[affiliation-mtrrchybth|Matriarchy of Bethua]], spoken by a people who preserved—and transformed—the ancient [[skill-helonclng|Helonik heritage]] in isolation. Bethuan descends from the common Helonik ancestor on a path of its own: it keeps older phonetic features lost elsewhere, and it has developed a grammatical feature unknown among the Helonik sisters, a system of **gender registers** that mirrors and reinforces the matriarchal social order. Formal educated speech in Bethuan employs a distinctly elevated, feminized register; masculine speech carries a markedly different grammatical flavor.
 

@@ -9565,7 +9565,7 @@ sohl:
   flags: {"thalorna": {lang_family: Pelwar}}
 ---
 
-Eilwìthi is the speech of the island of [[place-eilwith|Eilwìth]]. Fluency measures the sophistication of expression in Eilwìthi, from the halting phrases of a visitor to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Eilwìthi is the speech of the island of [[place-eilwith|Eilwìth]]. Fluency measures how much of Eilwìthi a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 The [[skill-aelwthlng#lexicon|Eilwìthi Lexicon]] gives words and useful phrases, the elements the island's names are built from, and the names in use.
 

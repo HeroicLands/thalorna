@@ -13239,7 +13239,7 @@ sohl:
   flags: {"thalorna": {lang_family: Elder}}
 ---
 
-Khazari is a tongue of the Elder family. Fluency measures the sophistication of expression in Khazari, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Khazari is a tongue of the Elder family. Fluency measures how much of Khazari a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 ## Overview
 

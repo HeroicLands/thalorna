@@ -5902,7 +5902,7 @@ sohl:
 # terran_analog: "motifs: a quicker coastal accent of the same tongue for the shell towns; it is given no separate tongue."
 ---
 
-Tokchili is a tongue of the Tokchili family. Fluency measures the sophistication of expression in Tokchili, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Tokchili is a tongue of the Tokchili family. Fluency measures how much of Tokchili a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 ## Overview
 

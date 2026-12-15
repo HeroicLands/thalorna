@@ -4079,15 +4079,15 @@ sohl:
 # terran_analog: Kì'ì'chek reads a Mayan register—glottal stops, crisp ordinary consonants, counting by twenties, titles built with a lord-ending and a servant-ending. The words on this page are made to the rules and none is the Yucatec, K'iche' or Nahuatl word for its meaning.
 ---
 
-Kì'ì'chek is a tongue of the Kì'ì'chek (independent isolate) family. Fluency measures the sophistication of expression in Kì'ì'chek, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Kì'ì'chek is a tongue of the Kì'ì'chek (independent isolate) family. Fluency measures how much of Kì'ì'chek a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 The roman inventory also keeps the curly catch apostrophe `'` in established names such as Ishkul Ch'alish and Ne' Ki'ahkul, as the phonetic rules below record. It has the same lexical catch role as the straight apostrophe, not a quotation or pause role. New ordinary words use the straight apostrophe.
 
 ## Overview
 
-Kì'ì'chek is the ancient language of the [[place-kiichchik|Kì'ìch'chik city-states]], a civilization that predates human settlement of [[place-ankrscntnnt|Ankaris]] by millennia. Spoken across an entire separate continent, Kì'ì'chek stands alone—no known linguistic relatives exist anywhere on [[place-worldthlrn|Thalorna]]. The language is deeply connected to Kì'ìch'chik cosmology, mathematics, and spiritual worldview. To the untrained ear, Kì'ì'chek sounds exotic and mysterious: a cascade of glottal stops and sharp consonants interspersed with clear vowel sounds, with rising phrase endings in ceremonial performance; pitch does not distinguish everyday word meanings.
+Kì'ì'chek is the ancient language of the [[place-kiichchik|Kì'ìch'chik city-states]], a civilization that predates human settlement of [[place-ankrscntnnt|Ankaris]] by millennia. It is spoken across a continent of its own and has no known relative anywhere on [[place-worldthlrn|Thalorna]]. To an outsider it is a run of glottal stops and sharp consonants broken by clear vowels, and in ceremonial performance its phrases rise at the end; pitch does not distinguish everyday word meanings.
 
-Kì'ì'chek employs a complex hieroglyphic writing system that encodes both phonetic and logographic information. The language reflects the Kì'ìch'chik obsession with order, hierarchy, astronomical cycles, and the sacred balance between the natural and divine worlds.
+Kì'ì'chek is written in hieroglyphs that record both sound and meaning. The language is bound up with Kì'ìch'chik cosmology and mathematics, and with the Kì'ìch'chik concern for order, rank, the astronomical cycles and the sacred balance of the natural and divine worlds.
 
 ## How Kì'ì'chek sounds
 
@@ -4109,7 +4109,7 @@ Kì'ì'chek is clipped and glottal, built of short syllables with separately sou
 
 ### Consonants
 
-Kì'ì'chek phonology is dominated by hard stops and sibilants, creating a percussive, rhythmic quality:
+Hard stops and sibilants dominate Kì'ì'chek, and they give its speech a percussive beat:
 
 Glottal stops (')
 : Fundamental to the language; often serve as syllable delimiters
@@ -4141,7 +4141,7 @@ Stress typically falls on the second-to-last syllable unless marked otherwise. C
 
 ### Distinctive Phonetic Patterns
 
-Analyzing the name corpus reveals consistent patterns:
+The recorded names follow these patterns:
 
 - Names frequently begin with consonants such as K', B, T, H and N
 - Glottal stops often mark syllable boundaries, preventing consonant clusters
@@ -4158,11 +4158,11 @@ Kì'ì'chek employs a **Subject-Object-Verb (SOV)** word order, fundamentally di
 Example
 : _Ish'ik ha'nal nal'un_—"The lagoon (subj.) eats (verb) the river (obj.)"
 
-This structure reflects Kì'ìch'chik philosophical priorities: establishing who acts and what is acted upon before revealing the action itself.
+The word order follows Kì'ìch'chik thought, which establishes who acts and what is acted upon before naming the action.
 
 ### Word Order for Modifiers
 
-Adjectives follow nouns; adverbs precede verbs. This allows the listener to ground themselves in the noun before applying descriptive qualities.
+Adjectives follow nouns; adverbs precede verbs. The listener hears the thing first and its qualities after it.
 
 ## Everyday speech
 
@@ -4273,13 +4273,13 @@ Literacy is a sliding scale. Almost everyone knows the 24 core glyphs and a few 
 
 ## Historical Development
 
-Kì'ì'chek emerged in the earliest Kì'ìch'chik settlements, predating the development of their complex calendar and astronomical mathematics. Over millennia, the language absorbed vocabulary related to celestial observation, architectural achievement, and ritual practice, but its core structure remained stable.
+Kì'ì'chek emerged in the earliest Kì'ìch'chik settlements, before their calendar and its astronomical mathematics were worked out. Over millennia it took in words for watching the sky, for building and for ritual, while its core structure stayed the same.
 
-The language preserves archaic elements in formal speech and sacred texts—older verb forms and syllable patterns not used in everyday conversation. This linguistic conservatism reflects Kì'ìch'chik reverence for ancestral knowledge.
+Formal speech and the sacred texts keep older verb forms and syllable patterns that everyday conversation has dropped. The Kì'ìch'chik keep them out of reverence for what their ancestors knew.
 
 ## Regional Dialects
 
-The Kì'ìch'chik city-states share one language, with mutually intelligible local dialects. Temples, shared religious practice, and communication along the white roads maintain intelligibility across the city-state network. The northern Indigenous nations are outside Kì'ìch'chik culture and this language community; their languages are distinct and are not Kì'ìch'chik dialects.
+The Kì'ìch'chik city-states share one language, with mutually intelligible local dialects. The temples and their shared religion hold the dialects together, and so does the traffic along the white roads between the city-states. The northern Indigenous nations are outside Kì'ìch'chik culture and this language community; their languages are distinct and are not Kì'ìch'chik dialects.
 
 ## Sample Phrases
 
@@ -4300,15 +4300,15 @@ _Ni ch'ul ti ts'omashal ha'kan_
 
 ## Related Languages
 
-Kì'ì'chek exists in **complete isolation** on Thalorna. No other language shares its grammatical structure, phonological inventory, or root vocabulary. Scholars debate whether this reflects a historical separation (a separate diaspora) or merely the vast age of both the language and the Kì'ìch'chik civilization.
+Kì'ì'chek stands in **complete isolation** on Thalorna: no other language shares its grammar, its sounds or its roots. Whether the isolation comes from an old separation (a diaspora of its own) or only from the great age of the language and the Kì'ìch'chik civilization is an open question.
 
-Minimal borrowing occurs between Kì'ì'chek and other Thalorna languages. A few terms related to exotic Kì'ìch'chik goods have entered maritime pidgins (e.g., _ch'ishal_—the bitter bean drink), but Kì'ì'chek speakers pride themselves on linguistic purity.
+Kì'ì'chek and the other languages of Thalorna borrow little from each other. A few names of Kì'ìch'chik goods have reached the maritime pidgins (e.g., _ch'ishal_—the bitter bean drink), and Kì'ì'chek speakers take pride in keeping foreign words out of their own tongue.
 
 ## Naming Traditions
 
 ### Structure and Convention
 
-Kì'ìch'chik names are **compound forms without gender distinction**—a person's name is equally valid regardless of sex. Names often function as brief poetic statements, encapsulating qualities, achievements, or circumstances of birth.
+Kì'ìch'chik names are **compound forms without gender distinction**—a person's name is equally valid regardless of sex. A name is often a short statement of a quality, a deed or the circumstances of a birth.
 
 ### Components
 
@@ -4316,11 +4316,11 @@ Kì'ìch'chik names are **compound forms without gender distinction**—a person
 2. **Secondary element**: Modifies or completes the meaning (e.g., Ne'ok, Ts'alam, Ne')
 3. **Tertiary element** (optional): For high-ranking individuals or complex biographical claims (e.g., Ch'akul Ts'ultel Ish'bal Tsul)
 
-Names with three or more elements signal importance: nobility, priesthood, or exceptional deeds. Commoners typically carry two-element names.
+Names with three or more elements signal importance: nobility, priesthood or great deeds. Commoners typically carry two-element names.
 
 ### Philosophical Naming
 
-Names encode philosophy. A child born during floods might be named _Ne' Ishkul_ ("water within the lake") to mark the auspicious conjunction. A warrior who survived wounds might be renamed _Tsul Ne'ok_ ("strength flows") to commemorate resilience.
+A name can record a circumstance of a life. A child born during floods might be named _Ne' Ishkul_ ("water within the lake") to mark the auspicious conjunction. A warrior who survived wounds might be renamed _Tsul Ne'ok_ ("strength flows") to mark that survival.
 
 ### Titles and Honorifics
 

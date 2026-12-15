@@ -7031,7 +7031,7 @@ sohl:
 # terran_analog: Tantsou is Chinese-shaped, on the model of Mandarin: one syllable to a morpheme, an initial, a final and a tone, words of one or two syllables compounded modifier-first. It leaves out Mandarin's -ang, its bare -e, its q, x, c and z, and every medial glide but w before o, i and en, and y before e and au. A root collides only when it is the Mandarin syllable for the same meaning; a written word of two or more syllables collides when it is a common Mandarin word or a well-known name.
 ---
 
-Tantsou is a tonal tongue of single-syllable words. Fluency measures the sophistication of expression in Tantsou, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Tantsou is a tonal tongue of single-syllable words. Fluency measures how much of Tantsou a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 The language is known natively as **Tantsou**, the name of the people (_tan_, celestial, and _tsou_, people) and of the country they hold. It is the common tongue of the [[affiliation-tantsouempr|Tantsou empire]]; [[skill-jurthatlng|Jurthati]] is its island daughter. This document gives the sounds, the grammar, the way names are built and the compound words of the court, the calendar and the [[lore-celestlrdr|Celestial Order]]. [[skill-tantsoulng#lexicon|The lexicon]] holds the full word-hoard.
 
@@ -7315,7 +7315,7 @@ Each kind of hull the yards build is named as one word. The two [[doc-vesseljunk
 
 ## Script & Literacy
 
-Tantsou employs a **logographic writing system** in which each character represents a morpheme. Characters are organized by semantic radicals. One root is one syllable and one character, so a compound word is written as a row of characters, one to a syllable, and no character is ever two roots fused. Because a character stands for a meaning, roots that sound alike are written with different characters. The system is extraordinarily rich but demands years of intensive study.
+Tantsou employs a **logographic writing system** in which each character represents a morpheme. Characters are organized by semantic radicals. One root is one syllable and one character, so a compound word is written as a row of characters, one to a syllable, and no character is ever two roots fused. Because a character stands for a meaning, roots that sound alike are written with different characters. Learning it takes years of study.
 
 **Formal Script ([[skill-tengchouscript|Teng Chou]], "Celestial Record"):** The standard script used in imperial documents, religious texts, and classical literature. Characters are drawn with precise, angular strokes. Approximately 3,000-4,000 characters are required for general educated reading; scholars may master 6,000 or more.
 
@@ -7325,13 +7325,13 @@ Tantsou employs a **logographic writing system** in which each character represe
 
 ## Historical Development
 
-Tantsou is a language isolate with no widely-accepted external relatives. Older forms of the language, preserved in bronze inscriptions and classical texts, show considerable similarity to the modern tongue: its structure is conservative, and a continuous scholarly tradition preserves its forms.
+Tantsou is a language isolate with no widely-accepted external relatives. Older forms of the language, preserved in bronze inscriptions and classical texts, closely resemble the modern tongue: its structure is conservative, and a continuous scholarly tradition preserves its forms.
 
 **Classical Period (Age of Dynasties, ~2,300 years ago):** The standardization of the classical language occurred during the early dynasties of the empire. The language of this period is preserved in classical texts and bronze inscriptions, and remains largely comprehensible to educated modern speakers.
 
 **Literary Standardization (~1,200 years ago):** A major literary standardization fixed the characters and their meanings in the _[Dau Chou]{.name data-type="lore"}_ ("Great Record"). This standardization has held; scholars can read texts 2,000 years old with only minor difficulty.
 
-**Modern Tantsou:** The spoken language has undergone some phonological change—a drifting melody, minor vowel shifts—but the conservatism of the writing system and the prestige of classical education have kept the language extraordinarily stable.
+**Modern Tantsou:** The spoken language has undergone some phonological change—a drifting melody, minor vowel shifts—but the conservative writing system and the prestige of a classical education have kept the language stable.
 
 ## Regional Dialects
 
@@ -7345,7 +7345,7 @@ Tantsou is a language isolate with no widely-accepted external relatives. Older 
 
 ## Naming Traditions
 
-In Tantsou tradition, names are auspicious utterances invoking favorable qualities, celestial principles, or virtuous ancestors. The bestowing of a name is an occasion of considerable importance, often conducted by a learned scholar or priest who consults astrological and classical texts.
+Before a name is bestowed, a scholar or priest often consults the astrological and classical texts, for a naming is an important occasion. Tantsou names are meant to bring good fortune by invoking favorable qualities, celestial principles or virtuous ancestors.
 
 Names follow a **family-name-first pattern**. The family name (_zhau_) precedes the given name, creating names of two to four compound elements. Given names are constructed from the vocabulary through compounding—a name like _Tuija_ ("Iron Blade") or _Lwoleng_ ("Lotus-Dawn") is simultaneously a name and a meaningful phrase. A name is written as one word.
 

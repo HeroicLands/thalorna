@@ -7630,17 +7630,17 @@ sohl:
 # terran_analog: Élavendri is patterned on the way a conservative highland tongue becomes a lowland one, in the tone of the Romance speech of Gaul becoming the speech of Paris (long vowels broken into diphthongs, consonants softened between vowels, final vowels reduced to a murmured e, the breathed stops loosened into fricatives), and its Senali layer, carried down through Áelendi, gives it the color of the Breton lai. Every inherited word is derived by the tables below from a row of the Áelendi lexicon, and every learned word from a row of the Vilari lexicon; every word is checked against Earth word lists, Breton and Parisian speech among them.
 ---
 
-Élavendri is a tongue of the [Pelwar Family]{.name data-type="lore"}. Fluency measures the sophistication of expression in Élavendri, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Élavendri is a tongue of the [Pelwar Family]{.name data-type="lore"}. Fluency measures how much of Élavendri a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
-Élavendri is the lyrical tongue of the realm of [[place-elavendre|Élavendre]], a language steeped in magic and nature and shaped by the fey-touched peoples who dwell in what the Élavendren hold to be the borderlands between human and faerie realms. Where [[skill-vylarilng|Vilari]] is precise and administrative, Élavendri is fluid and suggestive—a language that reaches toward meanings beyond the grasp of ordinary words. It is the language of courts and verse: in western [[place-aureldirgn|Aureldia Region]] Élavendri is held to be the modern language of love, the courts and art, with [[skill-helonclng|Helonik]] its classical counterpart. The [[lore-vylarianclt|Vilérian]] people do not hold it so. Its grammar draws fine distinctions of rank, courtesy and feeling that the other western tongues leave unsaid, and nobles beyond Élavendre learn it as a mark of breeding. On [[place-eilwith|Eilwìth]] the traveled and educated commonly speak it beside [[skill-aelwthlng|Eilwìthi]], and the learned of Élavendre commonly speak Eilwìthi in return; the two tongues have long borrowed words from each other.
+Élavendri is the tongue of the realm of [[place-elavendre|Élavendre]], shaped by the fey-touched peoples who dwell in what the Élavendren hold to be the borderlands between human and faerie realms, and magic and the natural world run through it. Where [[skill-vylarilng|Vilari]] is precise and administrative, Élavendri is fluid and suggestive, and a sentence often implies more than it states. It is the language of courts and verse: in western [[place-aureldirgn|Aureldia Region]] Élavendri is held to be the modern language of love, the courts and art, with [[skill-helonclng|Helonik]] its classical counterpart. The [[lore-vylarianclt|Vilérian]] people do not hold it so. Its grammar draws fine distinctions of rank, courtesy and feeling that the other western tongues leave unsaid, and nobles beyond Élavendre learn it as a mark of breeding. On [[place-eilwith|Eilwìth]] the traveled and educated commonly speak it beside [[skill-aelwthlng|Eilwìthi]], and the learned of Élavendre commonly speak Eilwìthi in return; the two tongues have long borrowed words from each other.
 
 The roman inventory includes `j` and `J` for the registered Élavendri name Jeldor; the repertoire records established names as well as ordinary word sounds.
 
 ## Overview
 
-Élavendri speakers understand their language as more than communication; it is an art form and a path to understanding the deeper patterns of magic and nature. The language employs numerous words for subtle states of being, gradations of light, types of growth, and magical phenomena that have no equivalents in neighboring tongues.
+To its speakers Élavendri is an art, and a way to study the patterns of magic and nature. It has many words with no equivalent in the neighboring tongues: for subtle states of being, for degrees of light, for kinds of growth and for magical phenomena.
 
-The language is marked by a preference for alliteration, assonance, and poetic phrasing even in everyday speech. A simple greeting in Élavendri carries overtones of blessing and ritual. The language lies close to music, and many of its features are better understood through melody than through grammar.
+Even everyday speech leans on alliteration and assonance and on the phrasing of verse. A plain greeting carries overtones of blessing and ritual. The language lies close to music, and many of its features are better understood through melody than through grammar.
 
 The [[skill-elvndrlng#lexicon|Élavendri Lexicon]] gives the words with their sources, each traced to its [[skill-aelendlng|Áelendi]] or imperial original.
 
@@ -7660,13 +7660,13 @@ The [[skill-elvndrlng#lexicon|Élavendri Lexicon]] gives the words with their so
 
 ## Phonology
 
-Élavendri employs one of the richest vowel systems of any Pelwar language, with extensive use of diphthongs and subtle vocalic gradations. Consonants are relatively soft, with the language favoring liquids and sonorants over hard stops:
+Élavendri has one of the richest vowel systems of the Pelwar languages, with many diphthongs and fine gradations between vowel sounds. Its consonants are relatively soft, favoring liquids and sonorants over hard stops:
 
 **Consonants:** The language reduces the number of stops (only t, d, k, g are common) and favors fricatives (th, s, sh, ch) and liquids (l, r). Aspiration (marking with h after a consonant) is phonemic and creates meaningful distinctions.
 
 **Vowels:** Élavendri allows complex diphthongs. Vowel harmony principles influence word formation—words tend to maintain vowel colors across morphemes.
 
-**Prosody:** The language naturally divides into musical phrases, each with characteristic pitch contours. This has made Élavendri ideal for poetry and music, and difficult for non-native speakers to acquire.
+**Prosody:** The language naturally divides into musical phrases, each with characteristic pitch contours. This suits Élavendri to poetry and music, and makes it hard for a non-native speaker to learn.
 
 **Distinctive Features:** The language makes heavy use of the "fey fricative" _th_, which features prominently in words related to magic, fey beings, and abstraction. The combination th- at the beginning of words often indicates magical or abstract concepts.
 
@@ -7727,13 +7727,13 @@ and named speakers identify dialogue without quotation marks.
 
 Élavendri is written in the [[skill-semrnscrpt|Semaron]], the same alphabet used in Vilari and neighboring regions, with diacritics added for pitch. The lowlands took it up readily, as they take up anything that serves. The Áelendan rune-row [[skill-thrvrdhscrpt|Thurarth]] and the [[skill-clthndscrpt|Veldikko]] of the [[lore-flksenali|Senali]] belong to the highlanders, who carve in the one and write [[skill-aelendlng|Áelendi]] in the other, so two peoples who can hold a conversation cannot read a word of each other. Ancient texts in the region are Áelendi, and an Élavendri who reads one has learned a second tongue and a second script to do it.
 
-A distinctive scribal tradition employs flowing, connected letterforms that reflect the language's musical nature. Decorative elements (flourishes, miniatures) are common in high-quality texts. True literacy is confined to the priesthood, professional scribes, those training for magical arts (for whom reading is an absolute necessity), and perhaps one noble in four. The common folk of Élavendre, like those elsewhere on [[place-worldthlrn|Thalorna]], are almost entirely non-literate and rely on scribes for any written communication.
+Élavendri scribes write a flowing, joined hand, and flourishes and miniatures are common in fine copies. True literacy is confined to the priesthood, professional scribes, those training in the magical arts (who cannot study without reading), and perhaps one noble in four. The common folk of Élavendre, like those elsewhere on [[place-worldthlrn|Thalorna]], are almost entirely non-literate and rely on scribes for any written communication.
 
 ## Historical Development
 
 Élavendri developed from Proto-Pelwar stock in the northern forests and mountains of Élavendre. The language absorbed deep influence from the non-Pelwar populations of the region—people of fey heritage, indigenous forest dwellers, and magical practitioners—resulting in a tongue with features quite foreign to other Pelwar languages.
 
-The most conservative member of the Pelwar family is [[skill-aelendlng|Áelendi]], spoken by the [[lore-aelendnppl|Áelendan]] people in the mountainous interior of Élavendre, whose speech and writing have not changed in hundreds of years. The Élavendri are much less conservative. They have adapted to the new realities of their situation far more fluidly than the Áelendan, and Élavendri proper is the "modernized" variant that has absorbed more external influences and grammatical simplification, particularly the loss of one gender and some synthetic verb forms. The same readiness is part of why they took up the Semaron.
+The most conservative member of the Pelwar family is [[skill-aelendlng|Áelendi]], spoken by the [[lore-aelendnppl|Áelendan]] people in the mountainous interior of Élavendre, whose speech and writing have not changed in hundreds of years. The Élavendri are much less conservative. They have taken up new ways far more readily than the Áelendan, and Élavendri proper is the "modernized" variant that has absorbed more external influences and grammatical simplification, particularly the loss of one gender and some synthetic verb forms. The same readiness is part of why they took up the Semaron.
 
 ## Regional Dialects
 
@@ -7764,19 +7764,19 @@ For the ancestral Pelwar tongue of the [[lore-aelendnppl|Áelendan]]—the most 
 
 ## Related Languages
 
-Élavendri stands somewhat apart from its Pelwar siblings, having developed under heavy influence from fey and pre-human populations. Its deep connection to Áelendi marks both as descendents of a northern branch of Proto-Pelwar, distinct from the southern branch that gave rise to Vilari, Tarveni, and the others.
+Élavendri stands somewhat apart from the other Pelwar languages, because fey and pre-human peoples shaped it heavily. It and Áelendi descend from a northern branch of Proto-Pelwar, distinct from the southern branch that gave rise to Vilari, Tarveni, and the others.
 
 Élavendri speakers find Provenzal somewhat intelligible, particularly in poetic contexts—Provenzal has absorbed substantial Élavendri vocabulary in the domains of art, emotion, and magic (words like _thel_, _sil_, _daren_, _thal-_, _ael-_), and Provenzal sílador poetry frequently employs Élavendri word order and the copula _en_. An Élavendri speaker hearing a Provenzal love song will catch familiar words amid the foreign grammar. Vilari and Tarveni speakers find Élavendri quite difficult. The northern languages [[skill-nordmalng|Nordmal Language]] and [[skill-varokhlng|Varokhi Language]] share some phonetic features with Élavendri but remain largely mutually unintelligible.
 
 ## Naming Traditions
 
-Élavendri names are often compound forms, combining roots related to nature, magic, and abstract qualities. A name might literally translate as "Bright-Stream" or "Shadow-Watcher" or "Keeper-of-Deep-Words." The meanings are taken seriously—a name is considered to shape character and destiny.
+Élavendri names are often compound forms, combining roots related to nature, magic, and abstract qualities. A name might literally translate as "Bright-Stream" or "Shadow-Watcher" or "Keeper-of-Deep-Words." The Élavendri hold that a name shapes its bearer's character and fate.
 
 Many Élavendri individuals have both a "sun name" (used in formal and public contexts) and a "shadow name" (used only among intimates and at night). The shadow name is considered the true name, encoding the person's essential nature.
 
 The [[lore-aelendnppl|Áelendan]] of the interior name from a stock of their own, built on roots the lowlands no longer say and closed with endings the lowlands have lost; see [[skill-aelendlng|Áelendi Language]] for it. The two sets are not interchangeable, and an Élavendri hearing an Áelendi clan name knows the mountains are being spoken of before the speaker says so.
 
-Élavendri names are typically melodic and employ frequent use of the fey fricative (th) and liquid consonants (l, r). Many names incorporate the morpheme _-ael_ (light), _-thal_ (shadow), or _-síl_ (song).
+Élavendri names lean on the fey fricative (th) and the liquids (l, r). Many names incorporate the morpheme _-ael_ (light), _-thal_ (shadow), or _-síl_ (song).
 
 ## Male Given Names
 

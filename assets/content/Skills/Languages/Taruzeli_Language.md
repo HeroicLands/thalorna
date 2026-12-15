@@ -7418,7 +7418,7 @@ sohl:
 # terran_analog: Taruzeli reads an Akkadian-and-Phoenician register of a Semitic maritime trade tongue. The roots coined here are made to the rules and are not the Akkadian, Phoenician, Arabic or Hebrew word for their meaning, and every name in the register is built from them.
 ---
 
-Taruzeli is a tongue of the [Taruzelik Family]{.name data-type="lore"}. Fluency measures the sophistication of expression in Taruzeli, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Taruzeli is a tongue of the [Taruzelik Family]{.name data-type="lore"}. Fluency measures how much of Taruzeli a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 ## Overview
 

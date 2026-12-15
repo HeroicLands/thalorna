@@ -8493,7 +8493,7 @@ sohl:
 # terran_analog: Vedyari reads Indian. Its words and names take the sound of Sanskrit and Hindi and keep clear of the whole words, and the joining rules are Sanskrit vowel sandhi; the corpus relies on that resemblance for common nouns, titles and offices. It keeps clear of the Sanskrit names for the four stations (Karmija, Danhija, Sentija, Ritrija), for the word for station (tarona), and for the gods, whose names are coined. The coined roots in this lexicon (every row attested `—`) are made to the rules and are not the Sanskrit, Hindi or Tamil word for their meaning.
 ---
 
-Vedyari is a tongue of the Vedyari (isolate) family. Fluency measures the sophistication of expression in Vedyari, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Vedyari is a tongue of the Vedyari (isolate) family. Fluency measures how much of Vedyari a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 ## Overview
 

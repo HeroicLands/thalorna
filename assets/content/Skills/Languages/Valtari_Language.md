@@ -5728,7 +5728,7 @@ sohl:
   flags: {"thalorna": {lang_family: Pidgin (contact language)}}
 ---
 
-Valtari is a tongue of the Pidgin (contact) family. Fluency measures the sophistication of expression in Valtari, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Valtari is a tongue of the Pidgin (contact) family. Fluency measures how much of Valtari a speaker commands, from a traveler's few words to the easy speech of the docks. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 ## Overview
 
