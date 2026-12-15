@@ -1,13 +1,12 @@
 ---
 shortcode: hosaoyalargn
-name: {full: Canyon of Houses, teyu: [hosa oyala]}
+name: {full: Canyon of Houses, teyu: [hosa oyala], demonym: Hosa Oyalami}
 type: place
 subType: region
 description: "A canyon of great houses with storerooms cut into both its walls, at the heart of the Teyumi Region, with the turquoise hills to the north—the storehouse and market of the Turquoise People, where every town lodges and trades its corn after the harvest."
 tags: [region]
 data:
   culture: teyumiclt
-  english: {demonym: "Turquoise People", reading: "TUR-kwoyz PEE-pul", plural: "Turquoise People"}
   lore: [teyumiclt]
   parents: [teyumirgn]
   population: {actual: 25000}

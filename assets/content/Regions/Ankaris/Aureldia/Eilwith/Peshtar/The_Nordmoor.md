@@ -1,12 +1,11 @@
 ---
 shortcode: nordmoor
-name: {full: The Nordmuur}
+name: {full: The Nordmuur, demonym: Nordmuuran}
 type: place
 subType: region
 description: "The cliff coast and open moor of the Peshtar Wilderness's north and north-west, where the Lonagar herd, fish and trade with the coasters at their inlets."
 tags: [region, coastal, moor]
 data:
-  english: {demonym: "Lonagar", reading: "LON-uh-gar", plural: "Lonagar"}
   lore: [humanflk]
   parents: [pshtrwldrns]
   borders: [{to: nordfells, bearing: E}, {to: highwood, bearing: S}, {to: stormwood, bearing: SE}]

@@ -1,13 +1,12 @@
 ---
 shortcode: wikopihirgn
-name: {full: Dark Water, tokc: [wiko pihipo]}
+name: {full: Dark Water, tokc: [wiko pihipo], demonym: Wiko Pihipoli}
 type: place
 subType: region
 description: "The cypress swamps and black-water rivers below the Old Ranges, where a few swamp-edge towns of the One Fire hunt the margins, carve their coils and take in those no other town will give a coal."
 tags: [region]
 data:
   culture: tokchiliclt
-  english: {demonym: "Fire People", reading: "FIRE PEE-pul", plural: "Fire People"}
   lore: [tokchiliclt]
   parents: [tokchiaskargn]
   population: {actual: 50000}

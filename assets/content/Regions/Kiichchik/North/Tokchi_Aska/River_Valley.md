@@ -1,13 +1,12 @@
 ---
 shortcode: hokpargn
-name: {full: River Valley, tokc: [hokpa sompiliha]}
+name: {full: River Valley, tokc: [hokpa sompiliha], demonym: Hokpa Sompilihali}
 type: place
 subType: region
 description: "The floodplain of the great river, with its oxbow lakes, its bluffs and its mound towns—the heartland of the One Fire and the richest farmland in the north."
 tags: [region]
 data:
   culture: tokchiliclt
-  english: {demonym: "Fire People", reading: "FIRE PEE-pul", plural: "Fire People"}
   lore: [tokchiliclt]
   parents: [tokchiaskargn]
   population: {actual: 900000}

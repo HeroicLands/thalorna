@@ -1,12 +1,15 @@
 ---
 shortcode: bharavaban
-name: {full: The Bharava Forest, en: [The Forest Country], vedy: [bharavaban]}
+name:
+  full: The Bharava Forest
+  en: [The Forest Country]
+  vedy: [bharavaban]
+  demonym: Bharavabani
 type: place
 subType: region
 description: "The southern tropical interior of Vedyara—six hundred miles of forest along the lower Bharava, held in temple-estates where no assembly sits, and the source of the resin, lac, hardwood and spice the pilgrim road is endowed out of."
 tags: [region, endowed]
 data:
-  english: {demonym: "Bharavan", reading: "buh-RAH-vun"}
   lore: [vedyariclt, erthgvnclt]
   parents: [vedyarargn]
   population: {actual: 2400000}

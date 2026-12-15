@@ -1,13 +1,12 @@
 ---
 shortcode: hapasrgn
-name: {full: Long Inlets, kelw: [tuyala hapas]}
+name: {full: Long Inlets, kelw: [tuyala hapas], demonym: Tuyala Hapasanuk}
 type: place
 subType: region
 description: "The northern fjords of the Cedar People: arms of the sea running a day's paddle into the mountains, eulachon rivers at their heads, Eagle Beach, Wolf Beach and the Grease Trail over the passes."
 tags: [region]
 data:
   culture: kelwanukclt
-  english: {demonym: "Cedar People", reading: "SEE-der PEE-pul", plural: "Cedar People"}
   lore: [kelwanukclt]
   parents: [kelwanukrgn]
   population: {actual: 90000}

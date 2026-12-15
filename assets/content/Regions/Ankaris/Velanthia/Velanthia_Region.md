@@ -1,12 +1,11 @@
 ---
 shortcode: velanthrgn
-name: {full: Velanthia Region}
+name: {full: Velanthia Region, demonym: Velanthian}
 type: place
 subType: region
 description: The vast forest-steppe and grain-belt that bridges the Nordlands forests in the west and the Khazrin steppes in the east—a transitional zone of river-prince kingdoms whose fields are ruled by one generation for seven harvests and then the next, semi-settled frontier Hosts, and the constant pull and shove of two utterly different ways of life pressing on each other across a long frontier.
 tags: [region]
 data:
-  english: {demonym: "Velanthian", reading: "veh-LAN-thee-un"}
   lore:
     - humanflk
     - thrdorqwnq

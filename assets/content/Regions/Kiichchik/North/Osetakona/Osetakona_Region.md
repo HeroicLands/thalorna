@@ -1,6 +1,6 @@
 ---
 shortcode: osetakonargn
-name: {full: Osetakona Region}
+name: {full: Osetakona Region, demonym: Osetakona}
 type: place
 subType: region
 description: "Lakes, rivers, portage routes and maple forest running to the eastern ocean—the land of the Maple People, in Northern Kì'ìch'chik."
@@ -11,7 +11,6 @@ data:
     - {to: kawiskakrgn, bearing: NW}
     - {to: tenlayargn, bearing: W}
   culture: osetakonaclt
-  english: {demonym: "Maple People", reading: "MAY-pul PEE-pul", plural: "Maple People"}
   lore: [osetakonaclt]
   parents: [northkiichchik]
   population: {actual: 750000}

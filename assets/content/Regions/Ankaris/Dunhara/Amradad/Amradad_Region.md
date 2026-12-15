@@ -1,12 +1,11 @@
 ---
 shortcode: amradadrgn
-name: {full: Amradad Region}
+name: {full: Amradad Region, demonym: Amradadi}
 type: place
 subType: region
 description: "The settled north-western country of the Dunhara, from the eastern shore of the Vilérian Sea about 750 miles inland to three inland seas: two walled cities and their towns, the oases and wadi villages that feed them, the caravan roads that link them and the herders' steppe of the far east, held by the Kingdom of Amradad."
 tags: [region]
 data:
-  english: {demonym: "Amradi", reading: "am-RAD-ee"}
   lore: [humanflk]
   parents: [dunharargn]
   borders:

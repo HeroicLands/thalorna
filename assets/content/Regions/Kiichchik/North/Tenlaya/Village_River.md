@@ -1,13 +1,12 @@
 ---
 shortcode: hesunshewanrgn
-name: {full: Village River, tenl: [hesun shewan]}
+name: {full: Village River, tenl: [hesun shewan], demonym: Hesun Shewanya}
 type: place
 subType: region
 description: "The wooded valley of the great river of the plains, where the earth-lodge villages stand on their terraces above the corn and the bands winter in the bottoms—the farming heart of the Grass People."
 tags: [region]
 data:
   culture: tenlayaclt
-  english: {demonym: "Grass People", reading: "GRASS PEE-pul", plural: "Grass People"}
   lore: [tenlayaclt]
   parents: [tenlayargn]
   population: {actual: 70000}

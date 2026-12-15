@@ -1,16 +1,12 @@
 ---
 shortcode: shuqhalaqrgn
-name: {full: Bead Coast, shuq: [shuq halaq]}
+name: {full: Bead Coast, shuq: [shuq halaq], demonym: Shuq Halaqash}
 type: place
 subType: region
 description: "Gold summer hills, kelp-filled waters and a channel of islands on the western coast of Northern Kì'ìch'chik—the beaches and bead islands of the Shell-Bead People."
 tags: [region]
 data:
   culture: shuqashclt
-  english:
-    demonym: "Shell-Bead People"
-    reading: "SHEL-beed PEE-pul"
-    plural: "Shell-Bead People"
   lore: [shuqashclt]
   parents: [northkiichchik]
   population: {actual: 230000}

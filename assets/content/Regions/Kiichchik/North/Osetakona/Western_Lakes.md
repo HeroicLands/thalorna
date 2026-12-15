@@ -1,13 +1,12 @@
 ---
 shortcode: kahnionrgn
-name: {full: Western Lakes, oset: [kahnionten]}
+name: {full: Western Lakes, oset: [kahnionten], demonym: Kahniontenkona}
 type: place
 subType: region
 description: "The inland seas of the west, where the Copper People dig pure copper on the Copper Lake's shore and the Birch People hold the forest's edge against the grass."
 tags: [region]
 data:
   culture: osetakonaclt
-  english: {demonym: "Maple People", reading: "MAY-pul PEE-pul", plural: "Maple People"}
   lore: [osetakonaclt]
   parents: [osetakonargn]
   population: {actual: 160000}

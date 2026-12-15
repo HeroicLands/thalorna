@@ -1,13 +1,12 @@
 ---
 shortcode: tsiorhenrgn
-name: {full: Dawn Shore, oset: [tsiorhen]}
+name: {full: Dawn Shore, oset: [tsiorhen], demonym: Tsiorhenkona}
 type: place
 subType: region
 description: "The Grove's eastern edge, where the Great River widens into the sea and the Dawn People fish its coves—the shore where the men from the water came ashore."
 tags: [region]
 data:
   culture: osetakonaclt
-  english: {demonym: "Maple People", reading: "MAY-pul PEE-pul", plural: "Maple People"}
   lore: [osetakonaclt]
   parents: [osetakonargn]
   population: {actual: 100000}

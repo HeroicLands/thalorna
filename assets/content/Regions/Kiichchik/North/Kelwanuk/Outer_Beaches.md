@@ -1,13 +1,12 @@
 ---
 shortcode: yumisrgn
-name: {full: Outer Beaches, kelw: [tsawis yumis]}
+name: {full: Outer Beaches, kelw: [tsawis yumis], demonym: Tsawis Yumisanuk}
 type: place
 subType: region
 description: "The southern coast of the Cedar People: surf beaches, whaling villages and the mouth of the South River, where beads and captives come up from the south and the Bear House grows rich."
 tags: [region]
 data:
   culture: kelwanukclt
-  english: {demonym: "Cedar People", reading: "SEE-der PEE-pul", plural: "Cedar People"}
   lore: [kelwanukclt]
   parents: [kelwanukrgn]
   population: {actual: 80000}

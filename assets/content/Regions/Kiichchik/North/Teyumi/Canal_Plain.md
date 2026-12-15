@@ -1,13 +1,12 @@
 ---
 shortcode: kenuvasokorgn
-name: {full: Canal Plain, teyu: [kenuva soko]}
+name: {full: Canal Plain, teyu: [kenuva soko], demonym: Kenuva Sokomi}
 type: place
 subType: region
 description: "Hot river lowlands at the desert's edge, watered by miles of hand-dug canals—the cotton fields and spread-out towns of the lowland Turquoise People, and the start of the western trail."
 tags: [region]
 data:
   culture: teyumiclt
-  english: {demonym: "Turquoise People", reading: "TUR-kwoyz PEE-pul", plural: "Turquoise People"}
   lore: [teyumiclt]
   parents: [teyumirgn]
   population: {actual: 50000}

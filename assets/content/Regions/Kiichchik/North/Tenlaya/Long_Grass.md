@@ -1,13 +1,12 @@
 ---
 shortcode: watotenlargn
-name: {full: Long Grass, tenl: [wato tenla]}
+name: {full: Long Grass, tenl: [wato tenla], demonym: Wato Tenlaya}
 type: place
 subType: region
 description: "The wet eastern prairie of grass taller than a man, burned every spring to bring the herds, where the Grass People's raiding trails run east to the One Fire and the Maple People and the island of the Red Quarry lies in a lake in the north-east."
 tags: [region]
 data:
   culture: tenlayaclt
-  english: {demonym: "Grass People", reading: "GRASS PEE-pul", plural: "Grass People"}
   lore: [tenlayaclt]
   parents: [tenlayargn]
   population: {actual: 80000}

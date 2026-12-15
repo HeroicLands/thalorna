@@ -1,12 +1,11 @@
 ---
 shortcode: dunharargn
-name: {full: Dunhara Region}
+name: {full: Dunhara Region, demonym: Dunharai}
 type: place
 subType: region
 description: "Vast southern desert of the Dunhari: the settled Kingdom of Amradad on the Vilérian shore and the tribal confederations of the open desert, sharing one faith of fire and light."
 tags: [region]
 data:
-  english: {demonym: "Dunharan", reading: "dun-HAR-un"}
   lore:
     - humanflk
     - exilecoming

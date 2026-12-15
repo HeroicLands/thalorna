@@ -1,12 +1,11 @@
 ---
 shortcode: nrdlndsrgn
-name: {full: Nordlands Region, nord: [nordheim]}
+name: {full: Nordlands Region, nord: [nordheim], demonym: Nordheimian}
 type: place
 subType: region
 description: The frozen fjord-lands of northern Ankaris—homeland of the Nordmen, seafarers and raiders of the Asguardian faith.
 tags: [region]
 data:
-  english: {demonym: Nordman, reading: NORD-mun, plural: Nordmen}
   lore:
     - nordheimnclt
     - aldarhringur
