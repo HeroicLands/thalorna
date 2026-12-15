@@ -40,15 +40,7 @@ Kelvuma of Ashkarad is a 52-year-old woman who stands 5'0" tall and is of medium
 
 Kelvuma of Ashkarad holds the office of Steward of the Exile Court of the [[affiliation-hseashkarad|House of Ashkarad]] and the office of Steward of the Exile Court of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]]. She lives at the exile court in [[place-shebarakhend|Shebarakhend]]. She runs the household in Amradad: its servants, its revenues and the clients who come for the house's protection. She is the one who knows how many people the house is still keeping.
 
-## Background
-
-Kelvuma is the Steward of the Exile Court of the [[affiliation-hseashkarad|House of Ashkarad]] and of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]]. She lives at the exile court in [[place-shebarakhend|Shebarakhend]] and runs the household in Amradad: its servants, its revenues and the clients who come for the house's protection.
-
 ## Psyche
-
-### Personality
-
-Kelvuma is tall and thin, with a ring of keys at her waist and a habit of counting under her breath.
 
 ### Motivation
 

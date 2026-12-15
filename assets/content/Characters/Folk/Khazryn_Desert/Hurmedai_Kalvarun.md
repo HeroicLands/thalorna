@@ -42,13 +42,13 @@ Hurmedai Kalvarun holds the office of Captain of the Household Guard of the [[af
 
 ## Background
 
-Hurmedai is the Captain of the Household Guard of the [[affiliation-hsemernagord|House of Mernagord]] and of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]]. He lives in [[place-mehrnagord|Mernagord]] and commands the hundred men of the largest guard of the three free houses. The guard holds the walls of the oasis and the road to the west, and it could not hold the city for a season. He does not pretend otherwise.
+Hurmedai commands the hundred men of the largest guard of the three free houses. The guard holds the walls of the oasis, and it could not hold the city for a season.
 
 ## Psyche
 
 ### Personality
 
-Hurmedai is broad and weathered, in a leather corselet with the house's mark, standing with his weight forward. He is blunt about what a hundred men can do and wary of those who dine with the prince.
+He is blunt about what a hundred men can do and wary of those who dine with the prince.
 
 ### Motivation
 

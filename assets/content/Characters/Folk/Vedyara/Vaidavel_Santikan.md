@@ -457,7 +457,7 @@ Vaidavel holds the office of **House Physician** in [[affiliation-twilighths|the
 
 ### The Present
 
-She is fifty-three, wears a gray physician's apron over silk and carries a small chest of herbs and oils at [[place-sandyagrha|the House of the Long Evening]]. The Mistress of the Long Evening is dying, and Vaidavel is the one person who knows how ill the Mistress is.
+She serves at [[place-sandyagrha|the House of the Long Evening]]. The Mistress of the Long Evening is dying, and Vaidavel is the one person who knows how ill the Mistress is.
 
 ## Psyche
 
@@ -478,9 +478,6 @@ The Quiet Chest
 : She can treat a Companion without any servant learning the cause.
 
 ### Weaknesses
-
-The Sleep-Talk
-: She hears too much and sleeps badly.
 
 The Mistress's Illness
 : She cannot save the Mistress, and the three candidates know it.

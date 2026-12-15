@@ -409,7 +409,7 @@ Sunavela holds the office of **Rojni** in [[affiliation-bhumipal|Bhumipal]]: the
 
 ### The Present
 
-She is fifty-seven and keeps one of the court's two keys to the queen's storerooms at her belt. The crown's standing is a matter of arrears, and one company has gone two seasons without its full pay. Her household is the one part of the court that pays its debts on the day they fall due.
+The crown's standing is a matter of arrears, and one company has gone two seasons without its full pay. Her household is the one part of the court that pays its debts on the day they fall due.
 
 ## Psyche
 
@@ -422,9 +422,6 @@ Sunavela is patient, dry and exact about who owes what to whom. She lends to a s
 She wants her own revenues kept apart from the crown's arrears. Her revenues are the household's, and a household that pays the crown's debts is a household that stops being a queen's.
 
 ### Strengths
-
-The Queen's Purse
-: Her household is the one part of the court that pays its debts on the day they fall due.
 
 The Exact Memory
 : She can recite who borrowed what from the court and when.

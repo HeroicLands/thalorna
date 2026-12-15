@@ -408,7 +408,7 @@ Dutavira is a heavily built man of 47, 5' 6", with tanned skin, dark brown hair 
 
 Dutavira holds the office of **Dutsa** in [[affiliation-mddlsrvdjnpd|Middle Sarveda Janpoda]]. Its own account of the office: The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka.
 
-Dutavira holds the office of **Dutsa** in [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]]. Its own account of the office: The envoy who carries the sabhra's word to a neighboring janpoda, to a patron court and to the Melka.
+Dutavira holds the office of **Dutsa** in [[affiliation-srvdmthjnpd|Sarveda Mouth Janpoda]] as well, under the same account of the office.
 
 ## Background
 

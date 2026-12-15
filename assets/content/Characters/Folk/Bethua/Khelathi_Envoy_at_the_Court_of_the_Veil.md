@@ -397,7 +397,7 @@ A Khelathi envoy of the [[affiliation-empireakhlth|Empire of Au'Khelathu]] asks 
 
 ## Background
 
-He rose as a courtier of a selat household, learned Bethuan on embassies to the north coast and carries the temples' correspondence to Bethua as his habit. He is received everywhere in Bethua as an official of the patron.
+He rose as a courtier of a selat household, learned Bethuan on embassies to the north coast and carries the temples' correspondence to Bethua as his habit.
 
 ## Psyche
 

@@ -409,11 +409,11 @@ Ranavar holds the office of **Maharava** in [[affiliation-bhumipal|Bhumipal]]: t
 
 ### The Arrears
 
-He is thirty-three and wears the old gold collar over a plain riding coat; the court's polish has never taken on him. He inherited a treasury that owes the companies a season's wages, and every payment he makes is already spoken for. A Maharava of the march who cannot pay the companies is not deposed. He is simply not obeyed at the wells, which comes to the same thing within a season.
+He inherited a treasury that owes the companies a season's wages, and every payment he makes is already spoken for. A Maharava of the march who cannot pay the companies is not deposed. He is simply not obeyed at the wells, which comes to the same thing within a season.
 
 ### The Present
 
-One company, Umarti Daritan's, has gone two seasons without its full pay, and a lean season is coming. The Dunhara tribes signed nothing, and a lean season sends their sheikhs to the road. He makes few promises and keeps each one, which the captains of the march road have begun to count in his favor.
+One company, Umarti Daritan's, has gone two seasons without its full pay, and a lean season is coming. The Dunhara tribes signed nothing, and a lean season sends their sheikhs to the road.
 
 ## Psyche
 
@@ -434,9 +434,6 @@ The Plain Rider
 : He rides the road himself and is known at the wells by the company captains.
 
 ### Weaknesses
-
-The Arrears
-: He inherited a treasury that owes the companies a season's wages, and every payment he makes is already spoken for.
 
 The Unpolished
 : The Priestly Court finds him wanting in ceremony, and the Samontas read the want as weakness.

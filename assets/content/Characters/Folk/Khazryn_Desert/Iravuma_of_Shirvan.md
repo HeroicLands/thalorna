@@ -40,10 +40,6 @@ Iravuma of Shirvan is a 49-year-old woman who stands 5'0" tall and is of light b
 
 Iravuma of Shirvan holds the office of Steward of the Exile Court of the [[affiliation-hseshirvan|House of Shirvan]] and the office of Steward of the Exile Court of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]]. She lives at the exile court in [[place-shebarakhend|Shebarakhend]]. She runs the court of the house that holds the First of the Seven, and she keeps its revenues in order. She has a ledger of every client of the house and every favor owed to it.
 
-## Background
-
-Iravuma is the Steward of the Exile Court of the [[affiliation-hseshirvan|House of Shirvan]] and of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]]. She lives at the exile court in [[place-shebarakhend|Shebarakhend]] and runs the court of the house that holds the First of the Seven. She keeps its revenues in order and holds a ledger of every client of the house and every favor owed to it.
-
 ## Psyche
 
 ### Personality

@@ -52,7 +52,7 @@ Kodubeyuk Mirjolur holds the office of Speaker among the Mirjolur, a [[lore-sowi
 
 ### Personality
 
-He has a deep carrying voice and the habit of letting a silence last until the other party fills it.
+He settles quarrels before they reach the moot.
 
 ### Motivation
 

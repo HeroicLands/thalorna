@@ -407,9 +407,7 @@ Dandarel holds the office of **Dandanayeka** in [[affiliation-shikhalaya|Shikhal
 
 ## Background
 
-Dandarel came to [[place-suryagarha|Suryagarha]] as a clerk of the customs-house and became the Dandanayeka as the crown's justice came to depend on a gate court. Caravan masters accept his judgments because they cannot afford to wait for a better one.
-
-He has heard the same five disputes so often that he has stopped listening to the fifth.
+Dandarel came to [[place-suryagarha|Suryagarha]] as a clerk of the customs-house and became the Dandanayeka as the crown's justice came to depend on a gate court.
 
 ## Psyche
 

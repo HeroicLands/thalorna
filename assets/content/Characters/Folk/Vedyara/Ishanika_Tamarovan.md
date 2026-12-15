@@ -413,11 +413,11 @@ Ishanika came to the Twilight House at [[place-sandyagrha|Sandyagrha]] as a girl
 
 ### The House's Mistress
 
-She governs the House, its curriculum and the sale of what it hears. The House keeps what the last Maharava's line left, and she has read it.
+The House keeps what the last Maharava's line left, and she has read it.
 
 ### Present Circumstances
 
-She is dying, and three candidates for her place each hold part of what the House knows. Every faction has a candidate and the campaign has begun. She wants the House's knowledge left to the right hands.
+She is dying, and three candidates for her place each hold part of what the House knows. Every faction has a candidate and the campaign has begun.
 
 ## Psyche
 

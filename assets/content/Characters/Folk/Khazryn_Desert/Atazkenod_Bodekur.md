@@ -40,13 +40,13 @@ Atazkenod Bodekur holds the office of Word-Keeper among the [[affiliation-bodekr
 
 ## Background
 
-Atazkenod is the Word-Keeper of the [[affiliation-bodekrtrb|Bodekur]]. The clans that came back to the sands after the last union broke swore a code at Akhaq before they cut a single mark, and the Word-Keeper holds it by heart and says it at every moot. He has said it for thirty years and has never changed a syllable. When one Bodekur wrongs another he names the price in beasts, and the two parties drive them over before they leave the moot.
+The clans that came back to the sands after the last union broke swore a code at Akhaq before they cut a single mark, and the Word-Keeper holds it by heart and says it at every moot.
 
 ## Psyche
 
 ### Personality
 
-Atazkenod is old, silent and sure. His lips move when he is not speaking, and he sits with his back to the tent pole so that no one stands behind him while he recites.
+Atazkenod is old, silent and sure.
 
 ### Motivation
 
