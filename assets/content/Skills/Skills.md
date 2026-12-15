@@ -42,6 +42,7 @@ SELECT address.slug AS _ref,
        END AS _section
 FROM notes
 WHERE type = 'skill'
+  AND documents IS NULL
   AND subType IS DISTINCT FROM 'mystical'
   AND subType IS DISTINCT FROM 'language'
   AND NOT list_contains(coalesce(tags, []), 'gm')

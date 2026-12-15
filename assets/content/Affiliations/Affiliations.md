@@ -116,6 +116,7 @@ SELECT address.slug AS _ref,
        description  AS "Description"
 FROM notes
 WHERE type = 'affiliation'
+  AND documents IS NULL
   AND coalesce(subType, '') NOT IN ('faithtradition', 'order', 'arcanetradition', 'spirittradition', 'polity')
   AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY CASE subType

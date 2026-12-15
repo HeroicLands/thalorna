@@ -224,6 +224,7 @@ SELECT address.slug AS _ref,
        description  AS "Description"
 FROM notes
 WHERE type = 'mysticalability'
+  AND documents IS NULL
   AND list_contains(tags, 'itsani-day-working')
   AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE

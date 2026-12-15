@@ -332,6 +332,23 @@ never a fact. A language scope uses `folders` (the notes' `data.packFolder`),
 `utils/address-only-queries.test.mjs` fails on any note that selects by file or
 folder.
 
+The notes table also holds one bare documentation-journal row for each item
+note: its `type`, slug, tags and `name`, with `documents` set and no `subType`,
+`description` or `data`. A listing fence over items, beings, affiliations,
+skills, trauma and the like therefore filters `documents IS NULL`. Without the
+filter the published page lists each item twice, once as the item and once as
+its journal row, and the journal row's cells are blank.
+
+```sql
+SELECT address.slug AS _ref,
+       name.full AS "Item",
+       data.value AS "Value"
+FROM notes
+WHERE type = 'miscgear'
+  AND documents IS NULL
+ORDER BY name.full COLLATE NOCASE
+```
+
 ## Scripts
 
 Every `npm run` script a person runs is listed here. Run `npm ci` once first.

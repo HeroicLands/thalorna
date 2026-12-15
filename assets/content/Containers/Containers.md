@@ -22,6 +22,7 @@ SELECT address.slug           AS _ref,
        description            AS "Description"
 FROM notes
 WHERE type = 'containergear' AND NOT list_contains(coalesce(tags, []), 'gm')
+  AND documents IS NULL
 ORDER BY name.full COLLATE NOACCENT.NOCASE
 ```
 

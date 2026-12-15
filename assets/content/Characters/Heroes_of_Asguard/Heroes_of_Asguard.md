@@ -30,6 +30,7 @@ SELECT address.slug    AS _ref,
        description     AS "What the songs tell"
 FROM notes
 WHERE type = 'being'
+  AND documents IS NULL
   AND list_contains(tags, 'heroes-of-asguard')
   AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY nameSort COLLATE NOACCENT.NOCASE

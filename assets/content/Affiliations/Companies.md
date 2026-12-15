@@ -39,6 +39,7 @@ SELECT address.slug AS _ref,
        description AS "Who they are"
 FROM notes
 WHERE type = 'affiliation'
+  AND documents IS NULL
   AND list_contains(tags, 'company')
   AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY CASE subType WHEN 'venture' THEN 1 WHEN 'criminal' THEN 2 WHEN 'order' THEN 3 ELSE 4 END,

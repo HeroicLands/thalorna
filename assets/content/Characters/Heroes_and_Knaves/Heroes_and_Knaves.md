@@ -61,6 +61,7 @@ homes(being, home) AS (
   SELECT b.address.canonical, unnest(b.data.homes)
   FROM notes b
   WHERE b.type = 'being'
+    AND b.documents IS NULL
     AND list_contains(b.tags, 'heroes-and-knaves')
     AND NOT list_contains(coalesce(b.tags, []), 'gm')
 ),
@@ -79,6 +80,7 @@ FROM notes b
 LEFT JOIN placed ON placed.being = b.address.canonical
 LEFT JOIN notes c ON c.address.canonical = b.data.culture AND NOT list_contains(coalesce(c.tags, []), 'gm')
 WHERE b.type = 'being'
+  AND b.documents IS NULL
   AND list_contains(b.tags, 'heroes-and-knaves')
   AND NOT list_contains(coalesce(b.tags, []), 'gm')
 ORDER BY placed.ord NULLS LAST, b.nameSort COLLATE NOACCENT.NOCASE

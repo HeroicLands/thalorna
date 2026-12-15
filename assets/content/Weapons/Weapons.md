@@ -27,6 +27,7 @@ SELECT data.category          AS _section,
        description            AS "Description"
 FROM notes
 WHERE type = 'weapongear' AND NOT list_contains(coalesce(tags, []), 'gm')
+  AND documents IS NULL
 ORDER BY data.category COLLATE NOCASE, name.full COLLATE NOCASE
 ```
 

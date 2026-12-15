@@ -63,6 +63,7 @@ WITH v AS (
          TRY_CAST(regexp_extract(name.full, '[0-9]+$') AS INTEGER) AS feet
   FROM notes
   WHERE type = 'vehicle' AND NOT list_contains(coalesce(tags, []), 'gm')
+    AND documents IS NULL
 )
 SELECT slug   AS _ref,
        vessel AS "Hull",

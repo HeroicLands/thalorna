@@ -82,6 +82,7 @@ SELECT address.slug AS _ref,
        description  AS "Overview"
 FROM notes
 WHERE list_contains(tags, 'pantheon') AND NOT list_contains(coalesce(tags, []), 'gm')
+  AND documents IS NULL
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -103,6 +104,7 @@ SELECT address.slug AS _ref,
        description  AS "Overview"
 FROM notes
 WHERE list_contains(tags, 'company') AND NOT list_contains(coalesce(tags, []), 'gm')
+  AND documents IS NULL
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -116,6 +118,7 @@ SELECT address.slug AS _ref,
        description  AS "Overview"
 FROM notes
 WHERE list_contains(tags, 'organization') AND NOT list_contains(coalesce(tags, []), 'gm')
+  AND documents IS NULL
 ORDER BY name.full COLLATE NOCASE
 ```
 

@@ -29,6 +29,7 @@ SELECT CASE subType
        description            AS "Description"
 FROM notes
 WHERE type = 'projectilegear' AND NOT list_contains(coalesce(tags, []), 'gm')
+  AND documents IS NULL
 ORDER BY _section, name.full COLLATE NOCASE
 ```
 

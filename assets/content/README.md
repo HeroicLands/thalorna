@@ -132,6 +132,11 @@ ORDER BY name.full COLLATE NOCASE
 Where no property states a membership a query needs, add the property to the
 notes. `CONTRIBUTING.md` gives the full rule.
 
+A listing over items, beings, affiliations, skills, trauma and the like also
+filters `documents IS NULL`: each item note has a bare documentation-journal
+row in the notes table, and without the filter the page lists the item twice
+with blank cells.
+
 ## Varokh names and totems
 
 A Varokh's `name.full` is the name in full that `Skills/Languages/Varokhi_Language.md` sets out: the given name, `ira` and the clan, `wur` and the village, as in `Athalwa ira Vithrúnd wur Eichengrund`. A `character` also states the two pieces in `name.given` and `name.clan` (an `npc` takes neither key), the clan is a kindred and never a village, and the village is the settlement `data.homes` names where it names one. A bare given name and clan is never written, in frontmatter or in prose. An earned Varokhi byname may stand after the given name in place of the clan and village, as `Thornak Bludtusk Barsk` does. A village's shared _wesk_ goes in its `data.lore`; personal totems may reflect individual personalities and are not mandatory.

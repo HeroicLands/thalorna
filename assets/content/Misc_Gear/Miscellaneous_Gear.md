@@ -58,6 +58,7 @@ SELECT CASE replace(data.packFolder, 'thalorna-none-folder-', '')
        description            AS "Description"
 FROM notes
 WHERE type = 'miscgear'
+  AND documents IS NULL
   AND data.category IS NULL
   AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY _section = 'Other named gear', _section COLLATE NOACCENT.NOCASE,

@@ -52,6 +52,7 @@ SELECT CASE data.packFolder
        description            AS "Description"
 FROM notes
 WHERE type = 'concoctiongear'
+  AND documents IS NULL
   AND data.kind IS DISTINCT FROM 'simples'
   AND data.kind IS DISTINCT FROM 'elixir'
   AND NOT list_contains(coalesce(tags, []), 'gm')

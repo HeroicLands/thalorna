@@ -97,6 +97,7 @@ SELECT address.slug AS _ref,
        coalesce(data.category, subType, 'Other') AS _section
 FROM notes
 WHERE type = 'trauma'
+  AND documents IS NULL
   AND ( (subType IN ('fatigue', 'physcond') AND data.category IN ('fatigue', 'physprivations'))
      OR (subType = 'physcond' AND data.category IN ('physdisability', 'physfeature'))
      OR (subType IN ('fear', 'psycond') AND data.category IN ('phobias', 'psybehavior', 'psypsychosis')) ) IS NOT TRUE
