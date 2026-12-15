@@ -70,6 +70,10 @@ Thalorna is a setting for Song of Heroic Lands. The notes on this site are the s
 - the tongues and who speaks them: [Languages of Thalorna](doc-lnggsthlrn/)
 - the ranks and forms of address of each people: [Title Lexicon](doc-titlelexcn/)
 - ships, crews and days at sea: [Seafaring Traditions](doc-vesseltradtn/) and [Travel at Sea](doc-seatravel/)
+- every hull in the setting, by the people whose yards build it: [Vehicles](doc-thlvehicles/)
+- the birthsigns of the Iltheron and every other mystery: [Mysteries](doc-thlmysteries/)
+- the fighting arts, scripts, rituals and spirit powers: [Skills](doc-thlskills/)
+- fatigue, fears, quirks and psychoses: [Trauma](doc-thltrauma/)
 - the world's unresolved mysteries, for the Game Master: [Running Thalorna's Mysteries](doc-mysteriesgm/)
 
 ## Every section
@@ -104,6 +108,7 @@ Thalorna is a setting for Song of Heroic Lands. The notes on this site are the s
 - [Lore](doc-lore/): myths, legends and background
 - [Languages of Thalorna](doc-lnggsthlrn/) and [Pronouncing Thalorna](doc-prnncthlrn/): the tongues and how to say them
 - [Title Lexicon](doc-titlelexcn/): ranks, offices and forms of address
+- [Mysteries](doc-thlmysteries/): the birthsigns of the Iltheron and every other mystery of the setting
 
 ### Gear
 
@@ -112,11 +117,17 @@ Thalorna is a setting for Song of Heroic Lands. The notes on this site are the s
 - [Concoctions](doc-concoctiongear/): infusions, potions, elixirs and poultices
 - [Containers](doc-containergear/): sacks, packs and pouches
 - [Miscellaneous Gear](doc-miscgear/): everyday equipment and sundry goods
+- [Vehicles](doc-thlvehicles/): every hull in the setting, by the people whose yards build it
 
 ### Magic and affliction
 
 - [Mystical Abilities](doc-mysticalability/): magical and supernatural powers, by tradition
 - [Afflictions](doc-affliction/): diseases, curses, poisons and other ailments
+
+### Skills and trauma
+
+- [Skills](doc-thlskills/): the fighting arts, scripts and lore, the rituals of each faith, and the spirit powers
+- [Trauma](doc-thltrauma/): fatigue and privation, fears, quirks and psychoses, grouped by kind
 
 ### Reference
 
