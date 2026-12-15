@@ -22,7 +22,7 @@ data:
 
 "You will smell the curing-houses long before you see the harbor," says a carter who loads at them, hauling a strap tight over a stack of salted barrels. "By the second day you stop noticing, and then you are one of us." The town is the capital of [[affiliation-selatgezazab|the Selat of Gezazabu]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], and its roughly 9,900 people live around a western delta port, its salt-fish and curing-houses, and the trade road to [[place-bethuargn|Bethua]].
 
-It holds the selat's chief temple of [[affiliation-thubai|Thuba'i]], the Halzi'a's court and granaries, the scribal bureau that keeps the tax rolls, and the markets that serve the surrounding villages and estate-towns.
+The Halzi'a keeps court at the seat, and the selat's chief temple there is [[affiliation-thubai|Thuba'i]]'s.
 
 ## What the Town Lives By {#what-the-town-lives-by}
 
@@ -40,7 +40,7 @@ The flood has come low two years running, and the road to Bethua has become the 
 
 ## History {#history}
 
-The victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts the standard of [[affiliation-selatgezazab|the Selat of Gezazabu]] among the fourteen standards of the selatu taken up from the field below [[place-lenennezut|Lenen-Nezut]], where the [[affiliation-thaulgau|Tha'Ulgau]] destroyed the last army of [[place-galezkara|Galezkara]] in 1612 ST (499 BF) ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]; [[lore-thaulgau|The Coming of the Tha'Ulgau]]).
+The victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] lists [[affiliation-selatgezazab|the Selat of Gezazabu]] among the fourteen whose standards were taken up below [[place-lenennezut|Lenen-Nezut]] ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]; [[lore-thaulgau|The Coming of the Tha'Ulgau]]).
 
 ## See Also {#see-also}
 

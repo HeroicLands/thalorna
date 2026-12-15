@@ -112,7 +112,7 @@ Zebt-Relepet uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The [[affiliat
 
 ## History {#history}
 
-**The Selat of Zebt-Relepet** is one of [[affiliation-upperrivrslt|the Upper River Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Its seat, [[place-zebtrelepet|Zebt-Relepet]], records the same membership ([[place-zebtrelepet#history|Zebt-Relepet's history]]). The histories of [[place-lenennezut|Lenen-Nezut]] ([[affiliation-selatlennnzt#history|its selat]]) and [[place-iqeru|Iqeru]] ([[affiliation-selatiqeru#history|its selat]]) hold the upriver throne and its war with Galezkara.
+**The Selat of Zebt-Relepet** is one of [[affiliation-upperrivrslt|the Upper River Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. The histories of [[place-lenennezut|Lenen-Nezut]] ([[affiliation-selatlennnzt#history|its selat]]) and [[place-iqeru|Iqeru]] ([[affiliation-selatiqeru#history|its selat]]) hold the upriver throne and its war with Galezkara.
 
 ## See Also {#see-also}
 

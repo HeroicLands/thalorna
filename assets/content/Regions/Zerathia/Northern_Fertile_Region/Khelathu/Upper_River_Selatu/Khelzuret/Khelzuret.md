@@ -29,7 +29,7 @@ The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Khelzure
 
 ## What the City Lives By {#lives}
 
-Khelzuret grows no grain, and about 90,000 people live in it on the strength of the dead. The farm and pilgrim villages of the east bank, [[place-garzekri|Gar-Zekri]], [[place-lutanpuqa|Lut-Anpuqa]], [[place-yathmulu|Yath-Mulu]] and [[place-zmagezer|Zma-Gezer]] among them, work the river margin and lodge the funeral parties, and the city buys the rest of its bread with the fees of embalming, the pilgrim-markets and the ferry-crossing. Trade here is the passage into death: linen, resin and salt brought in from other selatu, amulets and funerary papyri sent out. The city's danger lies across the water. The necropolis is built against thieves in layers, and the bound dead keep the deepest chambers.
+Khelzuret grows no grain, and its people live on the strength of the dead. The farm and pilgrim villages of the east bank, [[place-garzekri|Gar-Zekri]], [[place-lutanpuqa|Lut-Anpuqa]], [[place-yathmulu|Yath-Mulu]] and [[place-zmagezer|Zma-Gezer]] among them, work the river margin and lodge the funeral parties, and the city buys the rest of its bread with the fees of embalming, the pilgrim-markets and the ferry-crossing. Trade here is the passage into death: linen, resin and salt brought in from other selatu, amulets and funerary papyri sent out. The city's danger lies across the water. The necropolis is built against thieves in layers, and the bound dead keep the deepest chambers.
 
 ## Notable Features
 
@@ -41,7 +41,7 @@ Khelzuret grows no grain, and about 90,000 people live in it on the strength of 
 
 ## History {#history}
 
-The victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts the standard of [[affiliation-selatkhelzrt|the Selat of Khelzuret]] among the fourteen standards of the selatu taken up from the field below [[place-lenennezut|Lenen-Nezut]], where the [[affiliation-thaulgau|Tha'Ulgau]] destroyed the last army of [[place-galezkara|Galezkara]] in 1612 ST (499 BF) ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]; [[lore-thaulgau|The Coming of the Tha'Ulgau]]).
+On the victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]], the standard of [[affiliation-selatkhelzrt|the Selat of Khelzuret]] is one of the fourteen taken up below [[place-lenennezut|Lenen-Nezut]] ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]; [[lore-thaulgau|The Coming of the Tha'Ulgau]]).
 
 ## See Also {#see-also}
 

@@ -19,13 +19,13 @@ data:
 
 ## Overview {#overview}
 
-You hear Legirusi before you see it: chisels, hundreds of them, from first light. The town is the capital of [[affiliation-selatlegirus|the Selat of Legirusi]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], who keeps his court and granaries here beside the chief temple of the [[affiliation-psaqaru|Faith of Saq'aru]] and its workshops, the scribal bureau that keeps the tax rolls, and the markets that serve the villages and estate-towns. About 7,400 people live here, and most of them work stone or feed those who do.
+You hear Legirusi before you see it: chisels, hundreds of them, from first light. The town is the capital of [[affiliation-selatlegirus|the Selat of Legirusi]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], whose court and granaries stand beside the chief temple of the [[affiliation-psaqaru|Faith of Saq'aru]] and its workshops. About 7,400 people live here, and most of them work stone or feed those who do.
 
 "Square it, then square it again," a master mason tells an apprentice in a temple yard. "A fault in a house for the living is mended in a season. A fault in a tomb lasts forever."
 
 ## What the Town Lives By {#lives}
 
-Legirusi lives on stone. The chief temple of Saq'aru and its workshops take the blocks that the quarrymen cut, and the temples and tombs of the empire buy the carving. About 7,400 people live in the seat. [[place-zellegirusi|Zel-Legirusi]], about 7,000 people below the white cliffs, is the quarry town; [[place-yathlegirusi|Yath-Legirusi]], about 5,800, dresses and loads the blocks on the river bank; and [[place-lutlegirusi|Lut-Legirusi]], about 4,800, an estate-town with its own grain-lands and granary, houses the masters' families and the apprentices. The quarries lie in the white cliffs above Zel-Legirusi, and the temple's yards finish the blocks before they go downriver to the temples and tombs that ordered them. A block is marked with its quarry and its yard, so a flaw can be traced to the crew that cut it. The workshops buy their grain from the river farms, some by ferry from the opposite bank.
+Legirusi lives on stone. The chief temple of Saq'aru and its workshops take the blocks that the quarrymen cut, and the temples and tombs of the empire buy the carving. [[place-zellegirusi|Zel-Legirusi]], about 7,000 people below the white cliffs, is the quarry town; [[place-yathlegirusi|Yath-Legirusi]], about 5,800, dresses and loads the blocks on the river bank; and [[place-lutlegirusi|Lut-Legirusi]], about 4,800, an estate-town with its own grain-lands and granary, houses the masters' families and the apprentices. The quarries lie in the white cliffs above Zel-Legirusi, and the temple's yards finish the blocks before they go downriver to the temples and tombs that ordered them. A block is marked with its quarry and its yard, so a flaw can be traced to the crew that cut it. The workshops buy their grain from the river farms, some by ferry from the opposite bank.
 
 ## Who Rules and Keeps Order {#who-rules}
 

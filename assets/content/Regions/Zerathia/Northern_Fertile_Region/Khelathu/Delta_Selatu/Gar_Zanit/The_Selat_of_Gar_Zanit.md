@@ -121,7 +121,7 @@ Gar-Zanit uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]]. The local chapter
 
 ## History {#history}
 
-**The Selat of Gar-Zanit** is one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Its seat, [[place-garzanit|Gar-Zanit]], records the same membership ([[place-garzanit#history|Gar-Zanit's history]]). The delta's recorded events are told in the histories of [[affiliation-selatchathu#history|Chathu]] and [[affiliation-selatkhelaga#history|Khelaga]].
+**The Selat of Gar-Zanit** is one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. The delta's recorded events are told in the histories of [[affiliation-selatchathu#history|Chathu]] and [[affiliation-selatkhelaga#history|Khelaga]].
 
 ## Hooks {#hooks}
 

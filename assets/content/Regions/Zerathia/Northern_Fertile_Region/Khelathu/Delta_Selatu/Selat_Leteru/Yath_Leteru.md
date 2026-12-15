@@ -19,9 +19,9 @@ data:
 
 ## Overview {#overview}
 
-"You have come in a busy season," a temple steward of [[affiliation-uznera|Uzn'era]] says to a pilgrim stepping from a ferry onto the landing at Yath-Leteru. "The boats are crowded, and the courtyard is full." The town is the capital of [[affiliation-selatseltltr|the Selat of Selat-Leteru]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], with about 4,000 people, the smallest seat of the ten delta selatu.
+With about 4,000 people, Yath-Leteru is the smallest seat of the ten delta selatu. It is the capital of [[affiliation-selatseltltr|the Selat of Selat-Leteru]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], and it keeps the selat's chief temple of [[affiliation-uznera|Uzn'era]].
 
-It holds the selat's chief temple of Uzn'era, the Halzi'a's court and granaries, the scribal bureau that keeps the tax rolls, and the markets that serve the surrounding villages and estate-towns.
+"You have come in a busy season," a temple steward of Uzn'era says to a pilgrim stepping from a ferry onto the landing at Yath-Leteru. "The boats are crowded, and the courtyard is full."
 
 ## What the Town Lives By {#what-the-town-lives-by}
 

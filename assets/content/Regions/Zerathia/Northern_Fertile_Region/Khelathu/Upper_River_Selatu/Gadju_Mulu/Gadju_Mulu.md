@@ -19,13 +19,13 @@ data:
 
 ## Overview {#overview}
 
-"Come hungry, and leave your arguments at the gate," a flax-weaver tells a stranger on the morning of a feast at the temple of [[affiliation-thubai|Thuba'i]] in Gadju-Mulu. "The god takes it as an insult if you refuse his gifts, and the cooks take it worse."
+[[affiliation-thubai|Thuba'i]]'s temples keep wine vaults and granaries, and the granaries feed the dole, so in Gadju-Mulu the god of pleasure keeps grain as well as wine. The town is the capital of [[affiliation-selatgadjuml|the Selat of Gadju-Mulu]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], with about 6,100 people in the marshy flood-basin the selat is named for and the selat's chief temple of the Faith of Thuba'i. The character of the town is the selat's: "Green Waters," a wet country of flax and waterfowl.
 
-Gadju-Mulu is the capital of [[affiliation-selatgadjuml|the Selat of Gadju-Mulu]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], a town of about 6,100 in the marshy flood-basin the selat is named for. It holds the selat's chief temple of the Faith of Thuba'i, the Halzi'a's court and granaries, the scribal bureau that keeps the tax rolls, and the markets that serve the surrounding villages and estate-towns. Thuba'i's temples keep wine vaults and granaries, and the granaries feed the dole, so the god of pleasure keeps grain as well as wine. The character of the town is the selat's: "Green Waters," a wet country of flax and waterfowl.
+"Come hungry, and leave your arguments at the gate," a flax-weaver tells a stranger on the morning of a feast at the temple of Thuba'i in Gadju-Mulu. "The god takes it as an insult if you refuse his gifts, and the cooks take it worse."
 
 ## What the Town Lives By {#lives}
 
-Gadju-Mulu feeds on the marsh and on its temple. The flax of the flood-basin, retted and spun in towns such as [[place-zmamulu|Zma-Mulu]] (about 6,500), the largest flax town, goes to the linen the valley is known for, and the traders who buy it bring grain back from the dry country. [[place-gargadju|Gar-Gadju]], a market town of about 5,400 on the dry rim, takes the basin's flax, fowl and fish and feeds the traders with the rim farms' grain. The seat itself buys bread from the rim and sells the temple's wine and its tax-rolls in return, and about 6,100 people live on that exchange.
+Gadju-Mulu feeds on the marsh and on its temple. The flax of the flood-basin, retted and spun in towns such as [[place-zmamulu|Zma-Mulu]] (about 6,500), the largest flax town, goes to the linen the valley is known for, and the traders who buy it bring grain back from the dry country. [[place-gargadju|Gar-Gadju]], a market town of about 5,400 on the dry rim, takes the basin's flax, fowl and fish and feeds the traders with the rim farms' grain. The seat itself buys bread from the rim and sells the temple's wine and its tax-rolls in return, and the town lives on that exchange.
 
 ## Who Rules and Keeps Order {#who-rules}
 

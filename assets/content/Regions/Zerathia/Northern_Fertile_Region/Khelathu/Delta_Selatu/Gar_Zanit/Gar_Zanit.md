@@ -19,9 +19,7 @@ data:
 
 ## Overview {#overview}
 
-Gar-Zanit is a city of looms. "Listen," says a master weaver, holding a hand up in the lane outside her workshop, "that is every house on this street at work. When it stops, somebody has died or a festival has started." The city is the capital of [[affiliation-selatgarzant|the Selat of Gar-Zanit]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], home to about 34,000 people.
-
-It holds the selat's chief temple of [[affiliation-psaqaru|Saq'aru]], the Halzi'a's court and granaries, the scribal bureau that keeps the tax rolls, and the markets that serve the surrounding villages and estate-towns.
+Gar-Zanit is a city of looms. "Listen," says a master weaver, holding a hand up in the lane outside her workshop, "that is every house on this street at work. When it stops, somebody has died or a festival has started." The city is the capital of [[affiliation-selatgarzant|the Selat of Gar-Zanit]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], home to about 34,000 people and to the selat's chief temple of [[affiliation-psaqaru|Saq'aru]].
 
 ## Politics {#present}
 
@@ -37,7 +35,7 @@ Gar-Zanit lives by flax and linen. The flax is grown on the selat's fields, rett
 
 ## History {#history}
 
-Gar-Zanit is the capital of [[affiliation-selatgarzant|the Selat of Gar-Zanit]], one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and the seat of the selat's [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]].
+The delta's recorded events are told at [[place-chathu#history|Chathu]], where the sea-raiders landed in 1960 ST (151 BF), and at [[place-khelaga#history|Khelaga]], whose apex forts rose after the sea-raiders' house closed.
 
 ## See Also {#see-also}
 

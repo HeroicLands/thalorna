@@ -19,11 +19,11 @@ data:
 
 ## Overview {#overview}
 
-Chegu is the capital of an ancient royal selat. It is the seat of the [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of [[affiliation-selatzuger|the Selat of Zu-Ger]], "the Great Land," and about 7,600 people live here, among the Halzi'a's court and granaries, the chief temple of the [[affiliation-hezmuiri|Faith of Hezmu'iri]], the scribal bureau that keeps the tax rolls and the markets that serve the surrounding villages. The old burial-ground of the first dynasties lies beyond the cultivated land, and the temple of Hezmu'iri keeps watch over it ([[place-firsttablets|the Ground of the First Tablets]]).
+Chegu is the capital of an ancient royal selat. It is the seat of the [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of [[affiliation-selatzuger|the Selat of Zu-Ger]], "the Great Land," and about 7,600 people live here. The old burial-ground of the first dynasties lies beyond the cultivated land, and the chief temple of the [[affiliation-hezmuiri|Faith of Hezmu'iri]] keeps watch over it ([[place-firsttablets|the Ground of the First Tablets]]).
 
 ## What the Town Lives By {#lives}
 
-Chegu lives by the dead kings. The chief temple of Hezmu'iri keeps [[place-firsttablets|the Ground of the First Tablets]] on the desert edge, and the foundations that endow the tombs pay the town. About 7,600 people live in the seat. [[place-zelger|Zel-Ger]], about 7,400, is a mortuary-service town of priests, tomb-keepers and offering-bearers who buy their bread from the valley farms with the temple's stipend; [[place-lutger|Lut-Ger]], about 6,100, an estate-town with a granary the royal funerary estates fill; and [[place-yathger|Yath-Ger]], about 5,000, a river-landing where barges unload stone and timber for the burial-ground. The seat buys grain from the estates and sells the tombs' keeping.
+Chegu lives by the dead kings. The chief temple of Hezmu'iri keeps [[place-firsttablets|the Ground of the First Tablets]] on the desert edge, and the foundations that endow the tombs pay the town. [[place-zelger|Zel-Ger]], about 7,400, is a mortuary-service town of priests, tomb-keepers and offering-bearers who buy their bread from the valley farms with the temple's stipend; [[place-lutger|Lut-Ger]], about 6,100, an estate-town with a granary the royal funerary estates fill; and [[place-yathger|Yath-Ger]], about 5,000, a river-landing where barges unload stone and timber for the burial-ground. The seat buys grain from the estates and sells the tombs' keeping.
 
 ## Who Rules and Keeps Order {#who-rules}
 

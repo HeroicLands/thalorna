@@ -19,9 +19,7 @@ data:
 
 ## Overview {#overview}
 
-"We dry the dead here, in a manner of speaking," says a priest of [[affiliation-wethur|Weth'ur]] to a visitor who has asked about the white flats at the edge of town. "The salt is ours, and the embalmers of the whole empire buy it." Chathu is the capital of [[affiliation-selatchathu|the Selat of Chathu]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], a town of about 7,900 on the sea-margin of the delta.
-
-It holds the selat's chief temple of Weth'ur, the Halzi'a's court and granaries, the scribal bureau that keeps the tax rolls, and the markets that serve the surrounding villages and estate-towns.
+"We dry the dead here, in a manner of speaking," says a priest of [[affiliation-wethur|Weth'ur]] to a visitor who has asked about the white flats at the edge of town. "The salt is ours, and the embalmers of the whole empire buy it." Chathu is the capital of [[affiliation-selatchathu|the Selat of Chathu]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], a town of about 7,900 on the sea-margin of the delta, and the selat's chief temple of Weth'ur stands in it.
 
 ## What the Town Lives By {#what-the-town-lives-by}
 

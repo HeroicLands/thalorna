@@ -19,13 +19,13 @@ data:
 
 ## Overview {#overview}
 
-Magu-Thelqen was laid out all at once. The avenues run straight from the chief temple of the [[affiliation-uqaa|Faith of Uqa'a]], the squares are evenly spaced, and the whole plan is the work of one zealous dynasty. It is largely empty. About 5,500 people live in a town drawn for more, and they keep the [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]]'s court and granaries, the scribal bureau that keeps the tax rolls and the markets that serve the surrounding villages in the part of the city that still has roofs. This is the capital of [[affiliation-selatmaguthn|the Selat of Magu-Thelqen]], a temple-city that is still inhabited, and a long walk shows how much of it is not.
+Magu-Thelqen was laid out all at once. The avenues run straight from the chief temple of the [[affiliation-uqaa|Faith of Uqa'a]], the squares are evenly spaced, and the whole plan is the work of one zealous dynasty. It is largely empty. About 5,500 people live in a town drawn for more, and they keep the [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]]'s court and granaries in the part of the city that still has roofs. This is the capital of [[affiliation-selatmaguthn|the Selat of Magu-Thelqen]], a temple-city that is still inhabited, and a long walk shows how much of it is not.
 
 The plan is the work of the house of [[affiliation-thelqenrelu|Thelqen'Relu]], the house of the sun, whose two Gar-Auu laid the city out from the chief temple of Uqa'a and ruled from it for a generation. The city began to empty when the great temples of the [[affiliation-qearet|Faith of Qe'aret]] and the [[affiliation-rethsaar|Faith of Reth'Sa'ar]] refused the house's doctrine of one sun behind every god and the court went home to [[place-galezkara|Galezkara]] ([[lore-sunhouse|the Sun-House at Magu-Thelqen]]).
 
 ## What the Town Lives By {#lives}
 
-Magu-Thelqen is a planned city with too few people for its plan. About 5,500 live in it, on the temple's gardens and the estates' grain. [[place-lutthelqen|Lut-Thelqen]], about 4,300 people at the edge of the old city, grows vegetables and figs on the temple's terraces and sells them to the capital's markets, and [[place-garthelqen|Gar-Thelqen]], about 5,200, a half-empty temple town a short ride away, lives on the open lots its people farm between the empty houses. The estates round the town grow the selat's grain. Magu-Thelqen feeds itself from its gardens and its estates and buys little.
+Magu-Thelqen is a planned city with too few people for its plan. Its people live on the temple's gardens and the estates' grain. [[place-lutthelqen|Lut-Thelqen]], about 4,300 people at the edge of the old city, grows vegetables and figs on the temple's terraces and sells them to the capital's markets, and [[place-garthelqen|Gar-Thelqen]], about 5,200, a half-empty temple town a short ride away, lives on the open lots its people farm between the empty houses. The estates round the town grow the selat's grain. Magu-Thelqen feeds itself from its gardens and its estates and buys little.
 
 ## Who Rules and Keeps Order {#who-rules}
 

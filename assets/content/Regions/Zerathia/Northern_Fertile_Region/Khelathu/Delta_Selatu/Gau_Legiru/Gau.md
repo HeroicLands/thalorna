@@ -37,7 +37,7 @@ Gau is the market of the garden coast. Its great produce-markets buy the harvest
 
 ## History {#history}
 
-The victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts the standard of [[affiliation-selatgaulegr|the Selat of Gau-Legiru]] among the fourteen standards of the selatu taken up from the field below [[place-lenennezut|Lenen-Nezut]], where the [[affiliation-thaulgau|Tha'Ulgau]] destroyed the last army of [[place-galezkara|Galezkara]] in 1612 ST (499 BF) ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]; [[lore-thaulgau|The Coming of the Tha'Ulgau]]).
+The standard of [[affiliation-selatgaulegr|the Selat of Gau-Legiru]] is one of the fourteen the victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts from the field below [[place-lenennezut|Lenen-Nezut]] ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]).
 
 A name from Gau is one of the five that families have brought to the stela since, for a man who marched with the army of Galezkara and did not come home.
 

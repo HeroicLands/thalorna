@@ -21,7 +21,7 @@ data:
 
 **Linmut** (about 4,500 people) is the capital of [[affiliation-selatlinmut|the Selat of Linmut]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], a fortress-town on a river-island at the second cataract.
 
-Approach it from the water and the walls come first. Behind them stand the chief temple of [[affiliation-wethur|Weth'ur]], the Halzi'a's court and granaries, the scribal bureau that keeps the tax rolls, and the markets that serve the surrounding villages and estate-towns. "I cross all day, and the toll-house hears of every crossing," a ferryman at the landing says. Weth'ur, held to keep the passage from life to death orderly, is an apt patron for a town whose whole business is who may pass.
+Approach it from the water and the walls come first. Behind them stand the chief temple of [[affiliation-wethur|Weth'ur]] and the Halzi'a's court and granaries. "I cross all day, and the toll-house hears of every crossing," a ferryman at the landing says. Weth'ur, held to keep the passage from life to death orderly, is an apt patron for a town whose whole business is who may pass.
 
 ## What the Town Lives By {#what-the-town-lives-by}
 
@@ -43,7 +43,7 @@ The part entered against the fortress's upkeep is larger than the upkeep costs. 
 
 ## History {#history}
 
-The victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts the standard of [[affiliation-selatlinmut|the Selat of Linmut]] among the fourteen standards of the selatu taken up from the field below [[place-lenennezut|Lenen-Nezut]], where the [[affiliation-thaulgau|Tha'Ulgau]] destroyed the last army of [[place-galezkara|Galezkara]] in 1612 ST (499 BF) ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]; [[lore-thaulgau|The Coming of the Tha'Ulgau]]).
+The standard of [[affiliation-selatlinmut|the Selat of Linmut]], the toll-gate selat, is one of the fourteen on the victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]], taken up from the field below [[place-lenennezut|Lenen-Nezut]] in 1612 ST (499 BF) ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]).
 
 ## See Also {#see-also}
 

@@ -21,7 +21,7 @@ data:
 
 **Wagaru** (about 5,100 people) is the capital of [[affiliation-selatwagaru|the Selat of Wagaru]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], and the town sits on the southern gold-road.
 
-A priest of [[affiliation-psaqaru|Saq'aru]] in the chief temple tells the drivers who stop to give thanks for a safe stage: "Everything that comes up the road was in the ground first, and the ground is the god's workshop." Beside the temple stand the Halzi'a's court and granaries, the scribal bureau that keeps the tax rolls, and the markets that serve the surrounding villages and the drivers passing through.
+A priest of [[affiliation-psaqaru|Saq'aru]] in the chief temple tells the drivers who stop to give thanks for a safe stage: "Everything that comes up the road was in the ground first, and the ground is the god's workshop." Beside the temple stand the Halzi'a's court, the weighing-house and the markets that serve the drivers passing through.
 
 ## Arriving {#arriving}
 
@@ -47,7 +47,7 @@ The ledger records the true weights, and the gap between the figure sent to the 
 
 ## History {#history}
 
-The victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts the standard of [[affiliation-selatwagaru|the Selat of Wagaru]] among the fourteen standards of the selatu taken up from the field below [[place-lenennezut|Lenen-Nezut]], where the [[affiliation-thaulgau|Tha'Ulgau]] destroyed the last army of [[place-galezkara|Galezkara]] in 1612 ST (499 BF) ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]; [[lore-thaulgau|The Coming of the Tha'Ulgau]]).
+[[affiliation-selatwagaru|The Selat of Wagaru]] stands among the fourteen selatu whose standards were taken up from the field below [[place-lenennezut|Lenen-Nezut]], as the victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts them ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]).
 
 ## See Also {#see-also}
 

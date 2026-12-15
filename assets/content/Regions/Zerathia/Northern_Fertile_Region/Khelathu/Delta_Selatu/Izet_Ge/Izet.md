@@ -19,9 +19,7 @@ data:
 
 ## Overview {#overview}
 
-Izet is the city where the delta's dates and wine are sold. At a stall near the temple gate, a wine-seller ladles a dark, sweet pour into a clay cup for a passing carter and names the plantation it came from. "Drink it slowly," she says. "It was made slowly." The city is the capital of [[affiliation-selatizetge|the Selat of Izet-Ge]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], with about 45,000 people.
-
-It holds the selat's chief temple of [[affiliation-thubai|Thuba'i]], the Halzi'a's court and granaries, the scribal bureau that keeps the tax rolls, and the markets that serve the surrounding villages and estate-towns.
+Izet is the city where the delta's dates and wine are sold. At a stall near the temple gate, a wine-seller ladles a dark, sweet pour into a clay cup for a passing carter and names the plantation it came from. "Drink it slowly," she says. "It was made slowly." The city is the capital of [[affiliation-selatizetge|the Selat of Izet-Ge]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], with about 45,000 people. The Halzi'a's court is here, and so is the selat's chief temple of [[affiliation-thubai|Thuba'i]].
 
 ## Politics {#present}
 
@@ -37,7 +35,7 @@ Izet lives by the date-palm plantations and the sweet wines of the delta, which 
 
 ## History {#history}
 
-The victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts the standard of [[affiliation-selatizetge|the Selat of Izet-Ge]] among the fourteen standards of the selatu taken up from the field below [[place-lenennezut|Lenen-Nezut]], where the [[affiliation-thaulgau|Tha'Ulgau]] destroyed the last army of [[place-galezkara|Galezkara]] in 1612 ST (499 BF) ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]; [[lore-thaulgau|The Coming of the Tha'Ulgau]]).
+The victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts [[affiliation-selatizetge|the Selat of Izet-Ge]] among its fourteen standards, taken up on the field below [[place-lenennezut|Lenen-Nezut]] in 1612 ST (499 BF) ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]).
 
 ## See Also {#see-also}
 

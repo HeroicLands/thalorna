@@ -21,7 +21,7 @@ data:
 
 "Begin at the water-stair," a priest of [[affiliation-uqaa|Uqa'a]] tells a pilgrim fresh off a river-barge, "and look east at the hour the sun clears the reeds. That is the god arriving where his river divides." Khelaga is the capital of [[affiliation-selatkhelaga|the Selat of Khelaga]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], a town of about 6,000 at the delta apex.
 
-It holds the selat's chief temple of Uqa'a, the Halzi'a's court and granaries, the scribal bureau that keeps the tax rolls, and the markets that serve the surrounding villages and estate-towns.
+Uqa'a's priests keep the selat's chief temple at the seat, where the Halzi'a holds court.
 
 ## What the Town Lives By {#what-the-town-lives-by}
 
@@ -37,7 +37,7 @@ The apex is where the river first shows how short the water is. The channels run
 
 ## History {#history}
 
-The victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]] counts the standard of [[affiliation-selatkhelaga|the Selat of Khelaga]] among the fourteen standards of the selatu taken up from the field below [[place-lenennezut|Lenen-Nezut]], where the [[affiliation-thaulgau|Tha'Ulgau]] destroyed the last army of [[place-galezkara|Galezkara]] in 1612 ST (499 BF) ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]; [[lore-thaulgau|The Coming of the Tha'Ulgau]]).
+The standard of [[affiliation-selatkhelaga|the Selat of Khelaga]] is one of the fourteen on the victory stela of [Kuz'Uqa]{.name data-type="being/npc"} at [[place-zelhalzi|Zel-Halzi]], brought from the field below [[place-lenennezut|Lenen-Nezut]] ([[lore-stelaquzuqa|The Stela of Kuz'Uqa at Zel-Halzi]]).
 
 The forts and customs-stations at the apex rose in the reign that followed the closing of the sea-raiders' house in 1990 ST (121 BF) ([[lore-seahouse|The Closing of the Sea House]]). A Vilérian army met the chariot corps at the apex in 2407 ST (297 AF), and the corps broke on its line ([[lore-vylconquest|The Vilérian Conquest]]). About 318 AF the house raised after the foreign house closed starved the Vilérian garrisons out of the delta forts, and the forts returned to the Halzi'a of Khelaga and the delta selatu ([[lore-foreignhs|The Closing of the Foreign House]]).
 
