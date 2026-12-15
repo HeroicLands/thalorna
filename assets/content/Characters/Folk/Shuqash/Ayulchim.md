@@ -62,14 +62,8 @@ She wants to see Shiyawliq hold the town on her own count. She held the child ch
 
 ### Strengths
 
-The count
-: She cuts and restrings any strand that is short before it leaves, and a full-length strand anywhere on the coast is called an Ayulchim strand.
-
 Teaching
 : She taught more than a hundred girls to drill, and the mainland traders trust their work.
-
-Standing
-: The Shell-Bead People hold her up as what a woman should be.
 
 ### Weaknesses
 

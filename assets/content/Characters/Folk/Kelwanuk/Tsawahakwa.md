@@ -64,19 +64,13 @@ He was set in a canoe as a boy because he was quick, and he has learned that the
 
 ### Personality
 
-Tsawahakwa is thirty-one, quick and ambitious in the open. His paddlers like him because he fights beside them and keeps his word to anyone who has paid. He treats guests with courtesy and strangers with the same politeness until he has measured them.
+Tsawahakwa is thirty-one, quick and ambitious in the open. His paddlers like him because he fights beside them. He treats guests with courtesy and strangers with the same politeness until he has measured them.
 
 ### Motivation
 
 He wants a name high enough to seat him beside his chief, and the captives to buy it. Every raid is a rung toward that.
 
 ### Strengths
-
-A captain of forty
-: He commands forty paddlers in an adze-marked Gwemlasis hull.
-
-Keeps his word
-: He fights well and keeps his word to anyone who has paid him.
 
 Liked by his men
 : His paddlers follow him willingly.
@@ -100,7 +94,7 @@ Courtesy to the buyer
 
 ### Patrons
 
-- [[being-yaldukita|Yaldukita]]: His chief gives or sells every captive he brings back, and a captain whose canoe makes the house rich can hope for a greater name at the next feast.
+- [[being-yaldukita|Yaldukita]]: His chief at the Bear House.
 
 ### Affiliations
 
@@ -110,10 +104,9 @@ Courtesy to the buyer
 ## Plot Hooks
 
 1. **Paddlers wanted.** Tsawahakwa needs paddlers for the raiding season and offers the party places in his Gwemlasis hull. He tells it plainly where the canoe goes.
-2. **A canoe on the river.** A party in the oak valleys behind the Shell-Bead coast meets Tsawahakwa's canoe coming upriver, and he keeps his word to anyone who has paid him.
-3. **A captive bought.** A party buying a captive on the beach at Lamekis deals with Tsawahakwa, who names the house's price and will not move from it.
-4. **A strand short.** Sitiqnush comes up the beach a strand short for a child Tsawahakwa brought home. The captain can cover the difference from his own share and earn the canoe master's goodwill, or hold to the house's price in front of the beach and keep his chief's favor, and he asks the party which a stranger would think the better name.
-5. **Whose hull.** A party hunting a raiding canoe is told by Kelwatsuma that the hull is Tsawahakwa's, and Tsawahakwa answers any questions put to him by someone who has paid.
+2. **A captive bought.** A party buying a captive on the beach at Lamekis deals with Tsawahakwa, who names the house's price and will not move from it.
+3. **A strand short.** Sitiqnush comes up the beach a strand short for a child Tsawahakwa brought home. The captain can cover the difference from his own share and earn the canoe master's goodwill, or hold to the house's price in front of the beach and keep his chief's favor, and he asks the party which a stranger would think the better name.
+4. **Whose hull.** A party hunting a raiding canoe is told by Kelwatsuma that the hull is Tsawahakwa's, and Tsawahakwa answers any questions put to him by someone who has paid.
 
 :::secret {title="The Strand buys less"}
 

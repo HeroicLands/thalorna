@@ -66,7 +66,7 @@ He crosses rough water in a sewn canoe and is trusted by the Cedar chiefs becaus
 
 ### Weaknesses
 
-He is poor, his canoe is the oldest on the beach, and his wife's family says so in public.
+This voyage he cannot meet the Bear House's price for a captive.
 
 ## Social
 
@@ -76,7 +76,7 @@ A crew of eight, mostly young men of North Door who paddle for nothing. [[being-
 
 ### Patrons
 
-The Bear House at Bear Beach, which sells to him at its own price and treats him as an honored guest, and [[being-hiluqkanan|Hiluqkanan]], the chief of North Door, who praises him at every feast and has never paid toward a voyage.
+The Bear House at Bear Beach, and [[being-hiluqkanan|Hiluqkanan]], the chief of North Door.
 
 ### Enemies
 
@@ -89,7 +89,6 @@ No one among the Cedar People; his wife's family and the chief's empty praise co
 
 ## Plot Hooks
 
-1. **North by sea.** A party that wants to reach the Cedar People's beaches by sea needs a canoe master willing to take it, and Sitiqnush is the one who goes.
-2. **The price of a captive.** Sitiqnush cannot meet the Bear House's price for a captive this voyage, and asks the party to make Hiluqkanan pay toward one voyage in front of the other chiefs' heralds at the Strand count. Hiluqkanan offers the party hospitality to sail with Sitiqnush so that the town's name, not its beads, goes north.
-3. **A face among the paddlers.** When the Cedar trading canoes come to North Door in autumn, Sitiqnush walks the beach looking at the paddlers' faces. This year he sees one he knows, and asks the party to help him bring that person ashore.
-4. **A valley captive.** Sitiqnush brings home a valley captive from a village whose fire was lit too late, and the party carries her up the river past Ayullesh, who trusts no coast canoe. Hiluqyush sends the party to ask him what he saw at Bear Beach.
+1. **The price of a captive.** Sitiqnush asks the party to make Hiluqkanan pay toward one voyage in front of the other chiefs' heralds at the Strand count. Hiluqkanan offers the party hospitality to sail with Sitiqnush so that the town's name, not its beads, goes north.
+2. **A face among the paddlers.** When the Cedar trading canoes come to North Door in autumn, Sitiqnush walks the beach looking at the paddlers' faces. This year he sees one he knows, and asks the party to help him bring that person ashore.
+3. **A valley captive.** Sitiqnush brings home a valley captive from a village whose fire was lit too late, and the party carries her up the river past Ayullesh, who trusts no coast canoe. Hiluqyush sends the party to ask him what he saw at Bear Beach.

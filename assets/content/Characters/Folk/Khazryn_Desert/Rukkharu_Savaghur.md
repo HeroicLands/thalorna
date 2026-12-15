@@ -50,11 +50,11 @@ He is blunt, hungry and proud. He treats a raid as a debt the winter owes.
 
 ### Motivation
 
-He wants the gathering man's war so that the tribe may raid at someone else's cost. He wants the herds replaced and the camp heads who lost most restored.
+He wants the herds replaced and the camp heads who lost most restored.
 
 ### Strengths
 
-His riders follow him because the herds need them. He knows the border grass and its thinly watched herds.
+He knows the border grass and its thinly watched herds.
 
 ### Weaknesses
 

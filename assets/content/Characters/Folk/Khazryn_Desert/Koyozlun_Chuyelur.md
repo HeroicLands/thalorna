@@ -42,17 +42,17 @@ Koyozlun Chuyelur holds the office of Singer among the [[affiliation-chylrtrb|Ch
 
 ### The Singer
 
-Koyozlun is the Singer of the [[affiliation-chylrtrb|Chuyelur]], an old woman who has sung the tribe's raids for forty years. A child has no name until she gives it one, and a youth keeps a child's name until she has sung him for a raid. When two households quarrel past the moot's power to settle it, she hears both and gives judgment in a song, and the moot does not depart from it.
+Koyozlun is the Singer of the [[affiliation-chylrtrb|Chuyelur]], an old woman who has sung the tribe's raids for forty years. When two households quarrel past the moot's power to settle it, she hears both and gives judgment in a song, and the moot does not depart from it.
 
 ### The Uniter's Song
 
-Every bard of the steppe knows the song of the uniter, the one man who gathers the tribes and is remembered for it, and she sings it better than any. Word that a dovaq of the northern steppe is gathering tribes has set the young riders asking her for it every night. She refuses to sing any living man into it and says a singer who puts a living man in it has made an orghun with her own mouth.
+Every bard of the steppe knows the song of the uniter, the one man who gathers the tribes and is remembered for it, and she sings it better than any. Word that a dovaq of the northern steppe is gathering tribes has set the young riders asking her for it every night. A singer who puts a living man in it, she says, has made an orghun with her own mouth.
 
 ## Psyche
 
 ### Personality
 
-Koyozlun is tiny and straight, with a voice that carries across the camp without being raised. She is stern, unhurried and fond of her riders.
+Koyozlun is stern, unhurried and fond of her riders.
 
 ### Motivation
 

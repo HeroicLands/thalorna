@@ -50,16 +50,13 @@ The village grazes its horses, and he keeps the academy's mounts.
 
 ### Personality
 
-Kasuvar is patient with animals and short with people. He does not hurry a horse and does not tolerate being hurried.
+Kasuvar does not hurry a horse and does not tolerate being hurried.
 
 ### Motivation
 
 He wants the academy's horses sound and the village's dues from the academy paid, and he wants to be left to it.
 
 ### Strengths
-
-Horses
-: He knows every animal in the water-meadow by its gait.
 
 The Graduate
 : His standing as a graduate lets him speak to the academy's masters as an equal.

@@ -38,15 +38,15 @@ Kanakeli lives at [[place-kanakasetu|Kanakasetu]], in the [[place-suvargerijnpd|
 
 ## Background
 
-Kanakeli keeps the hostel, the bridge register and the village of [[place-kanakasetu|Kanakasetu]], in that order. The bridge village stands on the pilgrim road below the gold mountain and is one of the houses of the Bharava-Devastena, so every ascetic on the road comes under her roof.
+The bridge village of [[place-kanakasetu|Kanakasetu]] stands on the pilgrim road below the gold mountain and is one of the houses of the Bharava-Devastena, so every ascetic on the road comes under her roof.
 
-She has been warden since the old warden's eyes failed, and she has not turned anyone away.
+She has been warden since the old warden's eyes failed.
 
 ## Psyche
 
 ### Personality
 
-Kanakeli is warm, firm and tireless. She remembers every ascetic who has stayed more than a night.
+Kanakeli is warm, firm and tireless.
 
 ### Motivation
 

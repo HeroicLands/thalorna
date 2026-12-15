@@ -52,7 +52,7 @@ The commoners of a house do the fishing, rendering, weaving and carving that mak
 
 Kwemlatsuma was born a commoner of the Raven House at Eagle Beach and was set to the adze as a boy, learning from the master carver before him which cedars to ask and which to leave. He took the master carver's place when he was young and has stood posts before the doors of half the northern fjords' houses, though he has no seat at any of their feasts.
 
-He was taught that a post carries the house's name for as long as it stands, and that a post carved in a hurry stands for less time than the chief who ordered it.
+He was taught that a post carries the house's name for as long as it stands.
 
 ## Psyche
 
@@ -66,14 +66,11 @@ He wants work done in the time the cedar gives it, whoever is waiting for it. He
 
 ### Strengths
 
-Master carver
-: He has carved the house posts and count beams of half the noble houses of the northern fjords.
-
-Never late
-: A post of his takes a year, and he has never delivered one late.
+A year to a post
+: He gives each post its full year, as he was taught: a post carved in a hurry stands for less time than the chief who ordered it.
 
 Held up by the people
-: The Cedar People name him as what a man should be, and no chief wants to be the one who wronged him.
+: No chief wants to be the one who wronged him.
 
 ### Weaknesses
 

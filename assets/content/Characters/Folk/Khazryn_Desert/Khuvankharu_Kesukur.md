@@ -46,13 +46,13 @@ Khuvankharu is the dovaq of the [[affiliation-kskrtrb|Kesukur]], a man in his fi
 
 ### The Calling
 
-He leads the Calling at Vomek, where the names of the killed are spoken. The Kesukur say them in their own camp and never at the water, and the elders' witnessed word says they say them at the water when another tribe stands with them at the pool. The northern banner's riders have come to Todva and he has not answered them.
+The Kesukur say the names of the killed in their own camp and never at the oasis of Vomek, and the elders' witnessed word says they say them at Vomek when another tribe stands with them at its pool. The northern banner's riders have come to Todva and he has not answered them.
 
 ## Psyche
 
 ### Personality
 
-Khuvankharu is grave and long-faced, with a deer-hide cord at his wrist that holds one knot for each name he has been given to keep. He speaks only after the eldest.
+Khuvankharu speaks only after the eldest.
 
 ### Motivation
 

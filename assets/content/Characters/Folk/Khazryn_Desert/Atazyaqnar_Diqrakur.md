@@ -36,23 +36,19 @@ Atazyaqnar Diqrakur is a 47-year-old man who stands 5'8" tall and is of light bu
 
 # Dossier {#dossier}
 
-Atazyaqnar Diqrakur is the dovaq of the [[affiliation-dqrkrtrb|Diqrakur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-dkrqrrgn|Diqraqor]]. He holds the tribe's feud with the Atarzád and leads it, and he hires the tribe out as escorts to caravans bound for the Tellumel and Amradad. A tribe that guards a string does not raid it, he says, and the Diqrakur raid the outer gardens of the Tellumel when they dare.
+Atazyaqnar Diqrakur is the dovaq of the [[affiliation-dqrkrtrb|Diqrakur]], a [[lore-sowidesclt|Sovidur]] tribe of the [[place-dkrqrrgn|Diqraqor]]. He holds the tribe's feud with the Atarzád and leads it, and he hires the tribe out as escorts to caravans bound for the [[place-swoasisbelt|Tellumel]] and [[affiliation-kngdmmrdd|Amradad]]. A tribe that guards a string does not raid it, he says, and the Diqrakur raid the outer gardens of the Tellumel when they dare.
 
 ## Background
 
 ### The Row
 
-Atazyaqnar is the dovaq of the [[affiliation-dqrkrtrb|Diqrakur]], and a man is read by his row of standing stones. His row runs to twenty-two, eleven of them for Atarzád herdsmen of the [Burqalod]{.name data-type="affiliation/polity"}. The first stone is tattooed in a line of dots along his left wrist. At the tribe's gathering place, Khamaq, the stones climb both slopes above the cistern, and the dovaq is chosen from the longest rows.
-
-### The Escort
-
-He holds the tribe's feud with the Atarzád and leads it, and he hires the tribe out as escorts to caravans bound for the [[place-swoasisbelt|Tellumel]] and [[affiliation-kngdmmrdd|Amradad]]. A tribe that guards a string does not raid it, he says, and the Diqrakur raid the outer gardens of the Tellumel when they dare.
+Atazyaqnar is the dovaq of the [[affiliation-dqrkrtrb|Diqrakur]], and a man is read by his row of standing stones. His row runs to twenty-two, eleven of them for Atarzád herdsmen of the [Burqalod]{.name data-type="affiliation/polity"}. At the tribe's gathering place, Khamaq, the stones climb both slopes above the cistern, and the dovaq is chosen from the longest rows.
 
 ## Psyche
 
 ### Personality
 
-Atazyaqnar is square and slow in speech. He counts blood in stones and does not hurry a count.
+Atazyaqnar counts blood in stones and does not hurry a count.
 
 ### Motivation
 
@@ -62,9 +58,6 @@ He wants a host strong enough to clear the Atarzád off the plateau's slopes, an
 
 The Longest Row
 : He holds the tribe because his stones are the most and the newest.
-
-The Escort Trade
-: His riders guard strings to the oasis belt and are paid for it.
 
 ### Weaknesses
 

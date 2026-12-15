@@ -42,11 +42,11 @@ Kodutoliz Qibudur is the dovaq of the [[affiliation-qbdrtrb|Qibudur]], a [[lore-
 
 ### The Breeder
 
-Kodutoliz is the dovaq of the [[affiliation-qbdrtrb|Qibudur]], a breeder who sold his first string at twelve and keeps the lines of the tribe's stallions by heart, back seven generations. He owes his office to the traders, whose accounts bind half the central steppe to the tribe, and he consults them before the elders. He is solid and sun-weathered and runs a hand down any animal he passes.
+Kodutoliz is the dovaq of the [[affiliation-qbdrtrb|Qibudur]], a breeder who sold his first string at twelve and keeps the lines of the tribe's stallions by heart, back seven generations.
 
 ### The Dry Year
 
-His wells held in the drought that broke the [[affiliation-ksrrtrb|Koserur]], and a Qibudur riding party drove off nearly a third of the Koserur horses and killed two warriors. He calls it a dry-year bargain and has never said that it was luck.
+In the drought that broke the [[affiliation-ksrrtrb|Koserur]], a Qibudur riding party drove off nearly a third of the Koserur horses and killed two warriors. He calls it a dry-year bargain.
 
 ## Psyche
 

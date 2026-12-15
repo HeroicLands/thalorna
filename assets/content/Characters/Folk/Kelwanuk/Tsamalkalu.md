@@ -70,16 +70,13 @@ She grew up counting beside her predecessor at the Bear House's feasts and has k
 
 ### Personality
 
-Tsamalkalu is small, dry and exact. She speaks in a voice that carries the length of the great house without rising and does not repeat herself. She pays fairly and remembers everything, which is a combination few houses on the coast can say of anyone.
+Tsamalkalu is small, dry and exact, and she does not repeat herself.
 
 ### Motivation
 
-She wants every gift counted right, at every feast. Her whole position rests on the count being true when it is said aloud.
+Her whole position rests on the count being true when it is said aloud.
 
 ### Strengths
-
-Memory
-: She has kept the house's count for thirty years and has never been wrong in public.
 
 A Keeper among Keepers
 : The coast's other Keepers treat her as an equal.
@@ -102,7 +99,7 @@ Alone with the count
 
 ### Companions
 
-- [[being-kalunukwas|Kalunukwas]]: The Keeper of the Count of the Orca House is her peer. Kalunukwas has said she will count the Strand as whatever is given at the feast, and Tsamalkalu has said nothing about where the beads come from.
+- [[being-kalunukwas|Kalunukwas]]: The Keeper of the Count of the Orca House is her peer.
 
 ### Patrons
 
@@ -115,9 +112,8 @@ Alone with the count
 
 ## Plot Hooks
 
-1. **Trade at Lamekis.** A party trading in grease, copper or blankets at Bear Beach deals with Tsamalkalu in the end, and finds that she pays fairly and remembers everything.
-2. **The Keepers' question.** Kalunukwas sends the party to Tsamalkalu with a question between Keepers about how a freed slave is counted at another house's feast. Tsamalkalu answers it exactly.
-3. **A strand's worth.** Tsamalkalu asks a party that has come up from the south what a strand of beads buys on the Shell-Bead coast this year, and she listens very closely to the answer.
+1. **The Keepers' question.** Kalunukwas sends the party to Tsamalkalu with a question between Keepers about how a freed slave is counted at another house's feast. Tsamalkalu answers it exactly.
+2. **A strand's worth.** Tsamalkalu asks a party that has come up from the south what a strand of beads buys on the Shell-Bead coast this year, and she listens very closely to the answer.
 
 :::secret {title="The Strand buys less"}
 

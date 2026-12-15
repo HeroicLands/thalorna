@@ -42,11 +42,11 @@ Evurlun Oroqidur is the dovaq of the [[affiliation-rqdrtrb|Oroqidur]], a [[lore-
 
 ### The Sky
 
-Evurlun is the dovaq of the [[affiliation-rqdrtrb|Oroqidur]], whose given name means sky. She is the tribe's best reader of the stars after its eldest singer, and she was chosen for that as much as for her line. The tribe's moot fits round one fire, and she speaks last at it as every dovaq does. She looks up at the sky when she is asked a question, and then looks at the one who asked.
+Evurlun is the dovaq of the [[affiliation-rqdrtrb|Oroqidur]], whose given name means sky. She is the tribe's best reader of the stars after its eldest singer, and she was chosen for that as much as for her line.
 
 ### The Water
 
-She keeps the hidden oasis and sends rangers out when the stars say someone is lost. The tribe has never let a stranger walk out knowing the way. A traveler it carried to the water and sent home under oath has been offered a fortune at Qiiso for the way back, and a clerk of Kethramír holds the only written copy of the Buried Water the tribe knows of.
+The tribe has never let a stranger walk out knowing the way to the oasis. A traveler it carried to the water and sent home under oath has been offered a fortune at Qiiso for the way back, and a clerk of Kethramír holds the only written copy of the Buried Water the tribe knows of.
 
 ## Psyche
 
@@ -69,7 +69,7 @@ The Rangers
 ### Weaknesses
 
 The Secret Itself
-: The tribe has never let a stranger walk out knowing the way, which makes a leak the tribe's gravest breach.
+: A leak of the way to the oasis is the tribe's gravest breach.
 
 The Small Tribe
 : About forty families cannot carry a feud.

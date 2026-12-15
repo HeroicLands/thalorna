@@ -50,7 +50,7 @@ He is bold, charming and careful with other men's lives. He counts his riders be
 
 ### Motivation
 
-He wants the union's war, because a war would put his name in a song the singer has not refused to sing.
+He wants his own name sung, as his riders want theirs.
 
 ### Strengths
 

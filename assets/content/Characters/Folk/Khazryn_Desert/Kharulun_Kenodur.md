@@ -42,11 +42,11 @@ Kharulun Kenodur is the dovaq of the [[affiliation-kndrtrb|Kenodur]], a [[lore-s
 
 ### Patience
 
-Kharulun is the dovaq of the [[affiliation-kndrtrb|Kenodur]], a woman past sixty whose given name means patience. She has never sent a rider after a ransom that was late and never lowered a price. A ring of captives' hair-braid at her belt she does not explain. Every price she has set has been paid in the end, and the moot follows her for it.
+Kharulun is the dovaq of the [[affiliation-kndrtrb|Kenodur]], a woman past sixty whose given name means patience. She has never sent a rider after a ransom that was late and never lowered a price. A ring of captives' hair-braid at her belt she does not explain.
 
 ### The Price
 
-The Kenodur's demand on the Koserur is fifty horses, a share of the Koserur's well at Juchonkelod and permanent grazing on the southern steppe, in return for eight people taken from a southern graze. The Koserur dovaq has refused. Her son is the young man the tribe put forward for the marriage offer to a captive girl, which the tribe presents as generosity and which ends the quarrel without a ransom.
+The Kenodur's demand on the Koserur is fifty horses, a share of the Koserur's well at Juchonkelod and permanent grazing on the southern steppe, in return for eight people taken from a southern graze. The Koserur dovaq has refused. The marriage offer puts her son forward for a captive girl, which the tribe presents as generosity and which ends the quarrel without a ransom.
 
 ## Psyche
 

@@ -46,13 +46,13 @@ Khaaqidlun is the dovaq of the [[affiliation-khqdrtrb|Khaaqidur]], a woman of tw
 
 ### The Bargain
 
-A dovaq of the northern steppe is gathering tribes, and his riders have come as far east as Dujar. She has sent word to him that the Khaaqidur ride under his banner if the Budakur winter grazing is theirs when he has the steppe. Her elder brothers want to ride without the bargain. The garrison has been told that the Khaaqidur are sworn already.
+A dovaq of the northern steppe is gathering tribes, and his riders have come as far east as Dujar. The garrison has been told that the Khaaqidur are sworn already.
 
 ## Psyche
 
 ### Personality
 
-Khaaqidlun is slight and straight-backed, with a thin band of gold in her hair that came from her father. She is exact in what she promises and in what she asks.
+Khaaqidlun is exact in what she promises and in what she asks.
 
 ### Motivation
 
@@ -69,7 +69,7 @@ The Bargain
 ### Weaknesses
 
 The Brothers
-: Two elder brothers lead the riders and want to ride without the bargain, and only her uncle's word and her own can take the riders north.
+: Two elder brothers lead the riders, and only her uncle's word and her own can take them north.
 
 The Shaman's Two Answers
 : The smoke has said yes and no.

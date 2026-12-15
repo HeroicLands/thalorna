@@ -44,22 +44,17 @@ Kevatin lives at [[place-bharanya|Bharanya]], in [[place-mahanodi|the lower Maha
 
 Kevatin poled a causeway ferry at [[place-bharanya|Bharanya]] for twenty years before the boatmen made him master of their shrena. The town stands on mounds and goes under water in the flood season, and the shrena ferries the pilgrims to the temple.
 
-He keeps a private count of every landing the river has taken, and of what each rebuilding cost.
-
 ## Psyche
 
 ### Personality
 
-Kevatin is smooth, sensible and unsentimental about the river. He lets pilgrims bargain and never lets his boatmen undercut one another.
+Kevatin is smooth, sensible and unsentimental about the river.
 
 ### Motivation
 
 He wants the shrena to keep its place at the landing wherever it is rebuilt, and no hire cut below its rate.
 
 ### Strengths
-
-The Roster
-: He knows who poles which causeway and who takes the downstream runs.
 
 The Count
 : He has the cost of five landings in his head and can say what the sixth will take.

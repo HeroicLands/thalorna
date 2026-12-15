@@ -40,7 +40,7 @@ Moljibun Naqkhakur holds the office of Grain-Factor among the [[affiliation-nqkh
 
 ## Background
 
-He deals with the Velanthian grain-factors and the March's quartermasters in the same week, and he trusts neither. He carries the grain of [[place-velanthrgn|Velanthia]] east along the road to the springs before [[place-yemokwell|Yemok]] and sells it at the market-camps, and he is the tribe's best judge of what a camel-load of barley is worth to a buyer who has no other.
+He carries the grain of [[place-velanthrgn|Velanthia]] east along the road to the springs before [[place-yemokwell|Yemok]] and sells it at the market-camps, and he is the tribe's best judge of what a camel-load of barley is worth to a buyer who has no other.
 
 ## Psyche
 
@@ -50,7 +50,7 @@ He is shrewd, soft-spoken and tired of being called soft by tribes that eat his 
 
 ### Motivation
 
-He wants the tribe to pay the gathering man in barley and not in riders.
+He wants the gathering man's price paid out of the barley he carries.
 
 ### Strengths
 

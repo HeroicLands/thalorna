@@ -44,17 +44,17 @@ Ildrunai Penkerun holds the office of Envoy of the Council of the [[affiliation-
 
 ### The Attendant
 
-Ildrunai is the Envoy of the [[affiliation-cnclprinces|Council of the Princes]] and Envoy to the Kingdom of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]], an Attendant who carries the Council's single position to a foreign court and nothing else. He lives at the exile court in [[place-shebarakhend|Shebarakhend]], and he represents the exile houses at the court of Amradad, where the Council meets on the Kingdom's courtesy.
+Ildrunai is an Attendant who carries the Council's single position to a foreign court and nothing else.
 
 ### The Single Position
 
-The Council's position toward the Atarzád is no recognition, no treaty and a perpetual claim to Shirvan, Ashkarad, Zargandur and Kethramír. An envoy who carries anything softer carries it for his own house. He carries what the Council has agreed and has never carried a word of his own.
+The Council's position toward the Atarzád is no recognition, no treaty and a perpetual claim to Shirvan, Ashkarad, Zargandur and Kethramír. An envoy who carries anything softer carries it for his own house.
 
 ## Psyche
 
 ### Personality
 
-Ildrunai is neat and unremarkable, in a good coat of Amradad cut. He looks at a question until he is certain of it.
+Ildrunai alters nothing he carries.
 
 ### Motivation
 

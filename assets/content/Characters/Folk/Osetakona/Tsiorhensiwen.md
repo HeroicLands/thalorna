@@ -62,11 +62,11 @@ She grew up in the Loon clan's longhouse in the old village above the cove, wher
 
 ### Personality
 
-Tsiorhensiwen is firm, unhurried and willing to be thought cold. She refused a sweetening raid when the young men demanded it, kept the places of the four carried off open, and moved the village a day inland a year before its fields gave out. She does not defend any of it twice.
+Tsiorhensiwen is firm, unhurried and willing to be thought cold. She does not defend the refused raid, the open places or the move inland twice.
 
 ### Motivation
 
-She wants the four taken people brought home, or a true word that they are dead. Until then she keeps their places at the kettle neither closed nor given up, a thing no kettle holder of the Grove has had to keep before.
+She wants the four taken people brought home, or a true word that they are dead.
 
 ### Strengths
 
@@ -75,9 +75,6 @@ Judgment
 
 Holding places
 : She keeps four places at the kettle open and has shown the Dawn People that a place can wait.
-
-Standing with women
-: The women of the Dawn People hold her up as what a woman should be.
 
 ### Weaknesses
 
@@ -91,7 +88,7 @@ Four open places
 
 ### Companions
 
-The women of the Dawn People and the people who followed her to the spruce hills. [[being-tsihkwakariote|Tsihkwakariote]], the rememberer, is a friend and her closest ally, of the Loon clan like her. [[being-atoniatienha|Atoniatienha]], the young men's war leader, is her client: she refused the sweetening raid, and he has promised to wait one more year. She would trade the end of his promise for a true word of the four. [[being-otsitsentiotenha|Otsitsentiotenha]] of New Clearing is a friend at a distance, since both kettle holders refused a sweetening raid.
+The women of the Dawn People and the people who followed her to the spruce hills. [[being-tsihkwakariote|Tsihkwakariote]], the rememberer, is a friend and her closest ally, of the Loon clan like her. [[being-atoniatienha|Atoniatienha]], the young men's war leader, is her client: she refused the sweetening raid, and he has promised to wait one more year. [[being-otsitsentiotenha|Otsitsentiotenha]] of New Clearing is a friend at a distance, since both kettle holders refused a sweetening raid.
 
 ### Patrons
 

@@ -50,7 +50,7 @@ Tashusawi is seventy-two, white-haired and slow, and he has not decided. The tra
 
 ## Background
 
-He was born at Falling Water in the falls band and learned to take salmon from the oldest platform on the falls, which came to him from his father. He settled quarrels over platforms for the band's elders until he became the oldest man of the band, and he now keeps the peace of the trading.
+He was born at Falling Water in the falls band and learned to take salmon from the oldest platform on the falls, and he now keeps the peace of the trading.
 
 ## Psyche
 
@@ -64,11 +64,11 @@ He wants an answer about the girl that the whole camp at the falls can live with
 
 ### Strengths
 
-He owns the oldest platform on the falls, and his word holds because his band owns the best rocks on the river.
+He has long practice at settling quarrels over platforms, which he did for the band's elders until he became the oldest man of the band, and he holds the platform his father held.
 
 ### Weaknesses
 
-At seventy-two he has not decided, and the traders are packing to leave. He has not asked the girl what she wants either, because a head of the falls band who asks a captive in front of the camp may have to answer for what she says.
+He has not asked the girl what she wants, because a head of the falls band who asks a captive in front of the camp may have to answer for what she says.
 
 ## Social
 
@@ -90,7 +90,7 @@ None is named; the Cedar traders are partners and the quarrel is in his own camp
 
 ## Plot Hooks
 
-1. **A bought child.** A party at the falls is asked what its own people do with a bought child, and its answer is weighed. The girl was taken in the oak valleys, where the Bear House raids in Gwemlasis hulls, and Melumniksala will not carry her back over the pass.
+1. **A bought child.** The bought child the camp asks the party about is Sitiqkal, taken in the oak valleys, where the Bear House raids in Gwemlasis hulls, and Melumniksala will not carry her back over the pass.
 2. **The traders packing.** The Cedar People's traders are packing to go back before the snow, and Tashusawi asks the party to keep them at the falls until the camp has decided about the girl.
 3. **The girl's own word.** A party that learns what Sitiqkal herself wants and brings it to Tashusawi changes what the camp can live with. He has to decide whether to say before the families that the answer came from her.
 4. **The lashing.** The camp is lashing the platforms, and a band disputes another's platform before the last is lashed. He asks the party to stand by while he settles it.

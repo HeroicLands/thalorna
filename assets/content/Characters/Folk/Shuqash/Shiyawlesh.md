@@ -67,7 +67,7 @@ He wants a larger share of every cargo that crosses to Bead Island, and a chief 
 
 ### Strengths
 
-He carries more of the island's wood, acorns and meat than any other master, and he reads the weather over the crossing better than most.
+He reads the weather over the crossing better than most.
 
 ### Weaknesses
 
@@ -87,7 +87,7 @@ The master sewers of the Kin, who back his claim to the island's cargoes, [[bein
 
 ### Enemies
 
-[[being-shiyawliq|Shiyawliq]], the young chief, whom he tests every spring and who has twice gone over his head to [[being-shuqkanan|Shuqkanan]] and won, and [[being-ayulchim|Ayulchim]], the counter, a rival who counts every cargo he lands and has never been caught out by him. He respects the young chief more for it and has not stopped. Shuqkanan's rulings for her have cost him two cargoes.
+[[being-shiyawliq|Shiyawliq]], the young chief, whom he tests every spring and who has twice gone over his head to [[being-shuqkanan|Shuqkanan]] and won, and [[being-ayulchim|Ayulchim]], the counter, a rival who counts every cargo he lands and has never been caught out by him. Shuqkanan's rulings for her have cost him two cargoes.
 
 ### Affiliations
 
@@ -96,6 +96,5 @@ The master sewers of the Kin, who back his claim to the island's cargoes, [[bein
 
 ## Plot Hooks
 
-1. **Passage to Bead Island.** A party that wants to reach Bead Island hires Shiyawlesh or one of his fellow holders, and he decides who comes aboard.
-2. **A cargo short.** Shiyawlesh lands a cargo of wood a few bundles short, and the young chief asks the party to learn where the bundles went. Ayulchim counted the cargo as it landed and asks the same, and Shiyawlesh hires a party of his own.
-3. **Another way across.** A party that offers the young chief another way to bring her wood across makes an enemy of every canoe master on the island, and Shiyawlesh first. He asks the Kin to judge whoever paddles it, and Kulainush must decide whether the oath reaches a stranger. The one holder who knows the channel and might paddle it is Ayulnush, of his own crew.
+1. **A cargo short.** Shiyawlesh lands a cargo of wood a few bundles short, and the young chief asks the party to learn where the bundles went. Ayulchim counted the cargo as it landed and asks the same, and Shiyawlesh hires a party of his own.
+2. **Another way across.** Shiyawlesh asks the Kin to judge whoever paddles the young chief's wood across by another way, and Kulainush must decide whether the oath reaches a stranger. The one holder who knows the channel and might paddle it is Ayulnush, of his own crew.
