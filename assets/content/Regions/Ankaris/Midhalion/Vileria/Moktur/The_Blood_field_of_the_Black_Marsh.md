@@ -97,6 +97,9 @@ The Korvan's Cairn
 [[place-nrthmarch|The Northern March]]
 : the debatable land round it
 
+[[being-lntrnbrr|Lanternbearer]]
+: a light told of on a thin field
+
 # The Truth of the Black Marsh {#truth .secret}
 
 **The hungry spirits are a pack of six [[being-spctrwlf|Specterwolf]].** They gathered on the marsh because its dead were never called home, and on a field this thin they cross into the world any night of the year. In the thaw, when the water stands highest, they range out for miles, and that is when the march finds its gray-faced dead at the reed edge. They pass through the Causeway Tower's walls as through air, and living rock and undug earth stop them, which is why the tower's watch sleeps against the rock face of the shoulder. Killing the pack on the marsh does not end it: the wolves gather again within days.

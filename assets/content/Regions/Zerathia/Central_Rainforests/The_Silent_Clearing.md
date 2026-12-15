@@ -18,7 +18,7 @@ In the heart of the [[place-cntrlrnfrsts|Central Rainforests]], far from any riv
 
 The Clearing is a wound, and the forest around it has not healed. Those who hold the account of [[lore-theshadow|the Shadow]], chaos from outside creation, say it touched the world here and that the Clearing is where the touch landed. The cause is not agreed. The tribes who know the place tell of a star that fell silent, a sorcerer's rite that went wrong, and a god's folly. None of the accounts is verified, and the Shadow does not explain itself.
 
-What is certain is that the dead come out of it. The undead that roam the forest, which the tribes distinguish from the bound dead of ruins and the restless dead of their own graves, trace to the circle. They rise from the gray soil at dusk. They are [[being-damut|damutu]], the driven dead, bound (the Shadow's holders say) by the Shadow and given one purpose, and they walk outward along the game trails until the sun puts them down. The forest tribes call them the **Quiet Dead**, because they make no sound.
+What is certain is that the dead come out of it. The undead that roam the forest, which the tribes distinguish from the bound dead of ruins and the restless dead of their own graves, trace to the circle. They rise from the gray soil at dusk. They are [[being-damut|damutu]], the driven dead, bound (the Shadow's holders say) by the Shadow and given one purpose, and they walk outward along the game trails until the sun puts them down. The forest tribes call them the **[[being-quietdead|Quiet Dead]]**, because they make no sound.
 
 ## What Lies There
 
@@ -65,6 +65,9 @@ The forest tribes teach their children to turn back at the first silence, and a 
 
 [[lore-undead|Undead]]
 : the dead made animate
+
+[[being-quietdead|Quiet Dead]]
+: the silent dead that rise from the circle
 
 [[scenario-hshcrclslnt|The Hush at the Heart of the Wood]]{.show}
 : a scenario set here

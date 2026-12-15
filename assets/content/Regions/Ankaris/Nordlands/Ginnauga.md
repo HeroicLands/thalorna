@@ -35,3 +35,12 @@ The [[affiliation-nahild|Faith of Nahild]] takes an obsidian shard and the Eye o
 
 [[affiliation-nalok|Nalok]]
 : the Order of the Void, which widens its reach
+
+[[being-ginnborn|Ginnborn]]
+: the dead of the black ice at Dvilgvatan
+
+[[being-drdseep|Dreadseep]]
+: the dark that gathers in hollows round the lake
+
+[[lore-shadowspawn|Shadow-spawn]]
+: the creatures counted as the Shadow's work, and the marks read in them

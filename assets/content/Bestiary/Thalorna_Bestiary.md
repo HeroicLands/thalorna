@@ -147,6 +147,22 @@ WHERE type = 'being'
   AND data.category = 'mythic'
 ```
 
+## Shadow-spawn {#shadowspawn}
+
+The creatures that those who hold the account of the Shadow count as its work. See [[lore-shadowspawn|Shadow-spawn]], which also gathers four creatures listed under Spirit Creatures below.
+
+```sql
+SELECT address.slug                   AS _ref,
+       name.full                      AS "Name",
+       shortcode                      AS "Shortcode",
+       sohl.system.body.weight.base   AS "Weight",
+       sohl.system.body.bodyScaleBase AS "BodyScale",
+       description                    AS "Description"
+FROM notes
+WHERE type = 'being'
+  AND data.category = 'shadowspawn'
+```
+
 ## Spirit Creatures {#spirit}
 
 Spirits of the spirit realm that have taken on a physical form in the world.

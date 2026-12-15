@@ -240,3 +240,12 @@ In order of their making. A dash marks a field whose battle no record dates.
 
 [[affiliation-blackflame|The Black Flame]]
 : the cult that works fields to deepen them
+
+[[being-wthrroot|Witherroot]]
+: a root told of at a withering's edge
+
+[[being-lntrnbrr|Lanternbearer]]
+: a light told of on a thin field
+
+[[lore-shadowspawn|Shadow-spawn]]
+: the creatures counted as the Shadow's work

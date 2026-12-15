@@ -20,10 +20,19 @@ The account holds that every undead is related to every other through that conne
 
 Asguardian teaching holds that the gods are not proof against it: a god who tampers with the Shadow or studies it is touched by it, and nearly every god who has done so is at least partly insane from the contact. Among the [[affiliation-asguardian|Asguardian gods]], [[lore-nahilddty|Nahild]] draws on it openly through [[lore-ginnauga|Ginnauga]], the Eye of the Void, a powerful source of the Shadow, and her need to gaze into the Eye drives her deeper into madness.
 
+## Things It Makes {#things-it-makes}
+
+Those who hold this account count creatures as the Shadow's work, and each is counted so by its holders and not by every tradition that meets it. They say the seep of [[lore-ginnauga|Ginnauga]] at [[place-dvilgvatan|Dvilgvatan]] stands the dead of the black ice up as the [[being-ginnborn|Ginnborn]] and gathers a [[being-drdseep|Dreadseep]] in the hollows round the lake. They say the circle in the Central Rainforests, the [[place-slntclrng|Silent Clearing]], sends the [[being-quietdead|Quiet Dead]] out along the game trails, that the [[being-gatedead|Gate-dead]] at Veshkunvartun is one more of the walking dead, and that the [[being-wthrroot|Witherroot]] is one of its workings. The tribes and the temples give other causes, and each account stands as it is told. The [[being-lntrnbrr|Lanternbearer]] of the thin blood-fields is filed with these creatures because it shows one of the marks the holders read, and no tradition, theirs included, says it is the Shadow's.
+
+What a traveler sees in each is set out in [[lore-shadowspawn|Shadow-spawn]], with the marks the holders read, what lingering near them does to a person, and the beings already in the bestiary that the account could claim.
+
 ## See Also {#see-also}
 
 [[lore-ginnauga|Ginnauga]]
 : the Eye of the Void, Nahild's relic and a source of the Shadow
+
+[[lore-shadowspawn|Shadow-spawn]]
+: the creatures counted as its work, and the marks read in them
 
 [[lore-undead|Undead]]
 : the dead made to walk, and the learned and folk names for them

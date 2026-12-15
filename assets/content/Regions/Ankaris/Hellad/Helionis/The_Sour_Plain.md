@@ -56,6 +56,7 @@ The withering still spreads and the dead still stand on the anniversary. The bou
 - [[lore-bloodfield|Blood-fields]]—what a withering is
 - [[place-heavygrove|The Heavy Grove]] · [[place-quietdefile|The Quiet Defile]]—the war's two lesser fields
 - [[affiliation-measureschl|The School of the Measure]]—the school whose hearers walk the ring
+- [[being-wthrroot|Witherroot]]—a root told of at a withering's edge
 - [[place-korinthea2|Marthelea]] · [[place-helionis|Helionis]]
 
 :::secret
