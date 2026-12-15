@@ -30,7 +30,7 @@ data:
     hair_style: braided
     ears: pointed
     brow: long
-    extra_features: [calluses ridged across both palms, brows braided with strands of green cord]
+    extra_features: [calluses ridged across both palms]
   packFolder: kiichchikkankul
 ---
 

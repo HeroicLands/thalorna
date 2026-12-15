@@ -32,9 +32,7 @@ data:
     nose: none
     mouth: slit
     gill_slits: 3
-    extra_features:
-      - an old scar along the line of the jaw
-      - a carved band of gray stone worn on the left arm
+    extra_features: [an old scar along the line of the jaw]
   packFolder: aureldiaaelwyth
 ---
 

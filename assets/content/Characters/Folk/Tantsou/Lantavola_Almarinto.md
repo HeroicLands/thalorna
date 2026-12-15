@@ -28,9 +28,7 @@ data:
     skin_color: tanned
     complexion: [smooth, weathered]
     hair_style: braided
-    extra_features:
-      - a row of small scars along the left wrist
-      - long eyebrows braided and knotted with cord
+    extra_features: [a row of small scars along the left wrist]
     ears: pointed
     brow: trailing
   packFolder: ankaristantsou

@@ -31,9 +31,7 @@ data:
     nose: none
     mouth: slit
     gill_slits: 3
-    extra_features:
-      - digits callused flat by wire and knots
-      - a tally-cord of knotted copper wire wound about the right forearm
+    extra_features: [digits callused flat by wire and knots]
   packFolder: ankaristantsou
 sohl:
   items:

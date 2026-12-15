@@ -28,9 +28,7 @@ data:
     skin_color: tanned
     complexion: [weathered, smooth]
     hair_style: braided
-    extra_features:
-      - a calloused groove across the fingers of the right hand
-      - long eyebrows braided and wound with green cord
+    extra_features: [a calloused groove across the fingers of the right hand]
     ears: pointed
     brow: long
   packFolder: ankaristantsou

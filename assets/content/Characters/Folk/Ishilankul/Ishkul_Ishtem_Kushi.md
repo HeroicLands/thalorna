@@ -22,7 +22,7 @@ data:
   weight: 150 lbs
   frame: medium
   appearance:
-    skin_color: golden-brown
+    skin_color: golden
     hair_color: black
     complexion: []
     extra_features: [white scar across chin]
@@ -381,7 +381,7 @@ sohl:
 
 # Appearance {#appearance}
 
-Ishkul Ishtem K'ushi has golden-brown skin, cropped black hair and a white scar across his chin. His club and knife ride on opposite hips. He speaks quickly, gestures with an open palm and keeps checking the space behind his listeners.
+Ishkul Ishtem K'ushi has golden skin, cropped black hair and a white scar across his chin. His club and knife ride on opposite hips. He speaks quickly, gestures with an open palm and keeps checking the space behind his listeners.
 
 # Dossier {#dossier}
 

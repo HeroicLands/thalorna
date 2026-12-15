@@ -28,9 +28,7 @@ data:
     skin_color: fair
     complexion: [smooth, freckled]
     hair_style: braided
-    extra_features:
-      - fingers stained green to the first knuckle
-      - long eyebrows braided back under the hat
+    extra_features: [fingers stained green to the first knuckle]
     ears: pointed
     brow: trailing
   packFolder: ankaristantsou

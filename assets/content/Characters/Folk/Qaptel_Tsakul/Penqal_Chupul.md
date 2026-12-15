@@ -33,7 +33,7 @@ data:
     nose: broad
     brow: straight
     mouth: small
-    extra_features: [fingers calloused from knotting cord]
+    extra_features: []
   packFolder: kiichchikqapteltzakul
 ---
 

@@ -1614,7 +1614,7 @@ fraud.
    leaves `lang` out is in the note's own language.
 4. **The note's own proper-name subject first appears in full as a name span,**
    without a self-link. Use `ref=` with the note's address, for example
-   `[Azlet'Kutu]{.name ref=affiliation-azletkutu lang="khel"}`. Add the language
+   `[Azlet'kutu]{.name ref=affiliation-azletkutu lang="khel"}`. Add the language
    when it is not English. Common-noun subjects stay ordinary nouns.
 5. **Later name mentions use plain text or language marks, with natural aliases allowed.**
    Remove repeated semantic name marks or links, while judging useful structural,

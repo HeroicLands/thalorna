@@ -9110,7 +9110,7 @@ it claims a tie that does not exist. A title always takes the given name:
 
 **Clan or House Names:**
 
-- Typically elaborate compounds referencing mythological ancestors, founders, or place names, the seam between elements marked by the glottal and the following element capitalized
+- Typically elaborate compounds referencing mythological ancestors, founders, or place names, the seam between elements marked by the glottal and the following element written in lowercase
 - Often include hieratic epithets or divine titles
 - May reference the location of the family shrine or primary temple affiliation
 - Carry the collective _-u_: a house is named as the people of its founder, its shrine or its land, so the plural is what a reader hears at the end of every one

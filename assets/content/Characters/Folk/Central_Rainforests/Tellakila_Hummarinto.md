@@ -34,7 +34,7 @@ data:
     hair_style: long
     ears: pointed
     brow: trailing
-    extra_features: [brows braided with a cord of vine]
+    extra_features: []
   packFolder: xerathiacentralrainforests
 ---
 

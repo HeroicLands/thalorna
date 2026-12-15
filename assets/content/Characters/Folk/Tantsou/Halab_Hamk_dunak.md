@@ -32,9 +32,7 @@ data:
     nose: none
     mouth: slit
     gill_slits: 3
-    extra_features:
-      - three digits on the right hand set crooked by frost
-      - a ring of braided iron on the left forearm
+    extra_features: [three digits on the right hand set crooked by frost]
   packFolder: ankaristantsou
 sohl:
   items:
