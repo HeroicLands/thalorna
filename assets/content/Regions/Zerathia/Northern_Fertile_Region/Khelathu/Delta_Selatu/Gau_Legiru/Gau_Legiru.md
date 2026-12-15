@@ -1,13 +1,12 @@
 ---
 shortcode: gaulegirunome
-name: {full: Gau-Legiru}
+name: {full: Gau-Legiru, demonym: Khelathi}
 type: place
 subType: region
 description: "The garden coast of the delta—a wet, mild strip of citrus, olive, vine, fig and date along the Vilérian shore, the land of the Selat of Gau-Legiru."
 tags: [region]
 data:
   banner: khelathubnr
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 900000}

@@ -1,12 +1,11 @@
 ---
 shortcode: qudumel2
-name: {full: Kudumel}
+name: {full: Kudumel, demonym: Kudumelian}
 type: place
 subType: settlement
 description: "The easternmost town of Taruzel, on the island nearest the mainland: a dusty, polyglot crossroads of mudbrick and tile where the strait ferries land the caravan goods of Dunhara and the Khazrin, the guilds' enforcers are not welcome, and the eastern rites are practiced in the open."
 tags: [town, caravan]
 data:
-  english: {demonym: "Kudumelian", reading: "koo-doo-MEL-ee-un"}
   lore: [humanflk]
   parents: [nishurel]
   population: {actual: 9900}

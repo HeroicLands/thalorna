@@ -1,12 +1,11 @@
 ---
 shortcode: vyalendraland
-name: {full: Vyalendra Land}
+name: {full: Vyalendra Land, demonym: Vyalendri}
 type: place
 subType: region
 description: "The land of the city-state of Vyalendra—the Nilachari valleys of cotton and indigo, the loom villages that feed the city's halls, and the river road that carries the cloth down to the sea."
 tags: [region, held]
 data:
-  english: {demonym: "Vyalendri", reading: "vyah-LEN-dree"}
   lore: [vedyariclt]
   parents: [vedyarargn]
   population: {actual: 6000000}

@@ -1,12 +1,11 @@
 ---
 shortcode: khuqetmiglet
-name: {full: Khuqet-Miglet, en: [The Northern March]}
+name: {full: Khuqet-Miglet, en: [The Northern March], demonym: Khelathi}
 type: place
 subType: region
 description: Au'Khelathu's disputed northern desert-march—the dry country beyond the eastern border selatu, held for the caravan road to Dunhara and the Khazrin and for the depth it puts between the empire and its eastern neighbors, and never made a selat.
 tags: [region]
 data:
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   borders: [{to: dunharargn, bearing: NE}]

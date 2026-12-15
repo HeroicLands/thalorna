@@ -1,13 +1,12 @@
 ---
 shortcode: garanlghtslt
-name: {full: Gar-Anlaghet Selat}
+name: {full: Gar-Anlaghet Selat, demonym: Khelathi}
 type: place
 subType: region
 description: "The first country of the delta—the great harbor at the river's westernmost mouth and the marsh-channels and villa-coast around it, the land of the Selat of Gar-Anlaghet."
 tags: [region]
 data:
   banner: khelathubnr
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 1100000}

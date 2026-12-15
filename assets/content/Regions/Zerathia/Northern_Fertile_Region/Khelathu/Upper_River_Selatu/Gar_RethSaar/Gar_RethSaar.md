@@ -1,13 +1,12 @@
 ---
 shortcode: garrethsaarnome
-name: {full: Gar-Reth'Sa'ar}
+name: {full: Gar-Reth'Sa'ar, demonym: Khelathi}
 type: place
 subType: region
 description: "The learned country of the upper river—grain-land around the temple-city of Khelunu and its library-temple of Reth'Sa'ar, the land of the Selat of Gar-Reth'Sa'ar."
 tags: [region]
 data:
   banner: khelathubnr
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 700000}

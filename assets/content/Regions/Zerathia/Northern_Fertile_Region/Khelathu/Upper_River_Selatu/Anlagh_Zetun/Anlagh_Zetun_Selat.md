@@ -1,13 +1,12 @@
 ---
 shortcode: anlaghztnslt
-name: {full: Anlagh-Zetun Selat}
+name: {full: Anlagh-Zetun Selat, demonym: Khelathi}
 type: place
 subType: region
 description: "The great granary of Au'Khelathu—the broad flood-silt wheatlands, deep granaries and river-port of the empire's fullest storehouse, the land of the Selat of Anlagh-Zetun."
 tags: [region]
 data:
   banner: khelathubnr
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 800000}

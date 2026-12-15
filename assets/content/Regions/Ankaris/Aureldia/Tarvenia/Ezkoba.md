@@ -1,12 +1,11 @@
 ---
 shortcode: ezkoba
-name: {full: Ezkoba}
+name: {full: Ezkoba, demonym: Ezkoban}
 type: place
 subType: settlement
 description: "A cliff town of about 2,500 in the one cleft of the Black Cliffs north of Durvolka, which keeps the Long Lamp that brings the boats of the coast home in fog, and whose harbor teller is the senior teller of the Drowned Road."
 tags: [port, town]
 data:
-  english: {demonym: "Ezkoban", reading: "ez-KOH-bun"}
   lore: []
   parents: [galvaren]
   population: {actual: 2500}

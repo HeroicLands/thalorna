@@ -1,12 +1,11 @@
 ---
 shortcode: eskarath
-name: {full: Eskarath}
+name: {full: Eskarath, demonym: Eskarathi}
 type: place
 subType: region
 description: "The land of the Free Territory of Eskarath—the highlands along Tarvénia's northern border with Élavendre, home to a people older than the Tarveni migration."
 tags: [region]
 data:
-  english: {demonym: "Eskarathi", reading: "es-kuh-RATH-ee"}
   lore: [humanflk]
   parents: [tarvenirgn]
   population: {actual: 200000}

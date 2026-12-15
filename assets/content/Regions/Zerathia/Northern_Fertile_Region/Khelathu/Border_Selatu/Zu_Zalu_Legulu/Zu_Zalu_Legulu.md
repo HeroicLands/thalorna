@@ -1,13 +1,12 @@
 ---
 shortcode: zuzalulegulunome
-name: {full: Zu-Zalu-Legulu}
+name: {full: Zu-Zalu-Legulu, demonym: Khelathi}
 type: place
 subType: region
 description: "The southern march of Au'Khelathu—the cataract country where the valley narrows to a thread between desert and tribal frontier, the land of the Selat of Zu-Zalu-Legulu."
 tags: [region]
 data:
   banner: khelathubnr
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 320000}

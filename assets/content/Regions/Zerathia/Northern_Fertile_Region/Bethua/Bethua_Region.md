@@ -1,12 +1,11 @@
 ---
 shortcode: bethuargn
-name: {full: Bethua Region}
+name: {full: Bethua Region, demonym: Bethuan}
 type: place
 subType: region
 description: The central coast of Zerathia's northern shore, between Okharis and Au'Khelathu, and the engineered interior behind it—the widest and most reliable of the fertile littoral, held by the Matriarchy of Bethua.
 tags: [region]
 data:
-  english: {demonym: "Bethuan", reading: "BETH-oo-un"}
   lore: [humanflk]
   parents: [nrthrnfrtlrgn, xerathia]
   borders:

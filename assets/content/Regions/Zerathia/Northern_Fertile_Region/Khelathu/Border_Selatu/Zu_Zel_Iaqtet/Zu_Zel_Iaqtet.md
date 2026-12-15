@@ -1,13 +1,12 @@
 ---
 shortcode: zuzeliaqtetnome
-name: {full: Zu-Zel-Iaqtet}
+name: {full: Zu-Zel-Iaqtet, demonym: Khelathi}
 type: place
 subType: region
 description: "The eastern hills of Au'Khelathu—a rugged hill-and-desert march of gold, copper and turquoise mines and stone quarries, the land of the Selat of Zu-Zel-Iaqtet."
 tags: [region]
 data:
   banner: khelathubnr
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 350000}

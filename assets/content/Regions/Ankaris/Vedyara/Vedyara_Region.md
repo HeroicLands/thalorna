@@ -1,12 +1,11 @@
 ---
 shortcode: vedyarargn
-name: {full: Vedyara Region}
+name: {full: Vedyara Region, demonym: Vedyari}
 type: place
 subType: region
 description: The southeastern subcontinent of Ankaris, bounded to the north by the world's highest mountain range and on three sides by seas, with river plains, a dry plateau, and monsoon coasts.
 tags: [region, endowed, held]
 data:
-  english: {demonym: "Vedyari", reading: "ved-YAR-ee", adjective: "Vedyaran", plural: "Vedyari"}
   lore:
     - vedyariclt
     - chayacondm

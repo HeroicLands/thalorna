@@ -1,12 +1,11 @@
 ---
 shortcode: aukhelathrgq
-name: {full: Au'Khelathu Region}
+name: {full: Au'Khelathu Region, demonym: Khelathi}
 type: place
 subType: region
 description: The great river valley and delta of Zerathia's northern shore—a band of flood-fed abundance running hundreds of leagues inland, and the seat of the Empire of Au'Khelathu.
 tags: [region]
 data:
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [nrthrnfrtlrgn, xerathia]
   borders:

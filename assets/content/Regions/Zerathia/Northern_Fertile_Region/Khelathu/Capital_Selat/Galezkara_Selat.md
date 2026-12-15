@@ -1,13 +1,12 @@
 ---
 shortcode: galezkaraslt
-name: {full: Galezkara Selat}
+name: {full: Galezkara Selat, demonym: Khelathi}
 type: place
 subType: region
 description: "The vast central country surrounding the imperial city of Galezkara—its dense hinterland of temple-towns and market-villages and the royal necropolis on the western bank, the land of the Capital Selat."
 tags: [region]
 data:
   banner: khelathubnr
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   lore: [humanflk]
   parents: [aukhelathrgq]
   population: {actual: 2500000}

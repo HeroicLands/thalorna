@@ -1,12 +1,11 @@
 ---
 shortcode: byzariargn
-name: {full: Bizaria Region}
+name: {full: Bizaria Region, demonym: Bizarian}
 type: place
 subType: region
 description: The eastern Hellád—a warm coast, a steppe plateau and the mountain passes between them, held by the five merchant city-states of the Bizarian League and guarded by its three marches.
 tags: [region]
 data:
-  english: {demonym: "Byzarian", reading: "bih-ZAIR-ee-un"}
   lore: [humanflk]
   parents: [heladrgn]
   borders:
