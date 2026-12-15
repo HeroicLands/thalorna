@@ -3,6 +3,7 @@ shortcode: titlelexcn
 name: {full: Title Lexicon, en: [Titles, Forms of Address]}
 type: doc
 subType: reference
+description: "The ranks and offices of Thalorna's peoples and faiths set side by side, so that a title met in play can be placed and a title needed in play can be found."
 data: {banner: null}
 ---
 
@@ -296,3 +297,11 @@ the setting is older than its vocabulary.
 Nordmal `Jarl` occupy the same rung of their own ladders. That says they stand
 in the same relation to their sovereign, and nothing at all about which of them
 is the greater man.
+
+## Elsewhere in Thalorna {#elsewhere}
+
+- [[doc-peoples|Peoples]]: the folk and the peoples whose ladders these are.
+- [[doc-polities|Polities]]: the realms, tribes and city-states, land by land.
+- [[doc-affiliation|Affiliations]]: the faiths, orders and traditions whose standings are tabled here.
+- [[doc-lnggsthlrn|Languages of Thalorna]]: the languages these words come from.
+- [[doc-lore|Lore]]: every lore note of the setting.

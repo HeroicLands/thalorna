@@ -3,6 +3,7 @@ shortcode: prnncthlrn
 name: {full: Pronouncing Thalorna}
 type: doc
 subType: reference
+description: "How every word of every Thalorna language is written in our letters, and how each letter and mark is said."
 data:
   banner: null
   sounds:
@@ -260,3 +261,10 @@ When a line of a Thalorna tongue is written out, such as a quoted line of Elaven
 | `//`    | ends a stanza                                                                     |
 
 Such a line has no semicolon or colon: a pause is a comma, and two whole sentences are written as two. In verse, a line that opens with periods is indented one step for each period.
+
+## Elsewhere in Thalorna {#elsewhere}
+
+- [[doc-lnggsthlrn|Languages of Thalorna]]: the languages spoken across the world and the polities that speak them.
+- [[doc-titlelexcn|Title Lexicon]]: the words each people uses for its ranks and offices.
+- [[doc-peoples|Peoples]]: the folk and the peoples whose names these pages spell.
+- [[doc-lore|Lore]]: every lore note of the setting.
