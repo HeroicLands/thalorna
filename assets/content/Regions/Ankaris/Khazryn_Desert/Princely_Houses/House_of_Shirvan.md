@@ -61,6 +61,17 @@ data:
     tribestrzd: nemesis
     hsemernagord: unaligned
   packFolder: khazryndesert
+  events:
+    - id: muresha
+      when: ~625
+      kind: accession
+      stated: {calendar: commoncal, text: "about 625 AF"}
+      depth: local
+      sources: [being-mureshashirv, affiliation-hseshirvan]
+      summary: >-
+        Muresha of Shirvan inherits the house, its seat at the Council of the Princes and the first tablet on the death of her father, the heir-in-exile, and takes the first seat at twenty-six.
+      standing: single-source
+      who: [{ref: being-mureshashirv, role: ruler}]
 sohl: {system: {commonSkills: [tellumilng]}}
 ---
 
@@ -73,6 +84,14 @@ The **House of Shirvan** is the senior of the seven princely houses of the [[aff
 The heir-in-exile is [[being-mureshashirv|Muresha of Shirvan]], a scholar and theologian of about forty, unmarried, who has spent her life building one argument: that Shirvan belongs to her house by right, and that the Atarzád have nothing to set against the right but a promise. The case fills a small library at the court, and it is never finished. Every tablet that surfaces when a channel is dug out under the lower basin of Shirvan, and that the Tellumi water-masters carry away before the overseers see it, is a tablet the house wants to read, and the treaties between the seven cities are the ones it wants most. Some exile factions see Muresha as the focus of a more active phase of the claim. She has not said whether she wants to be one.
 
 The court keeps [[miscgear-shirvantab|the first tablet]]. The roll of the peaks says that the first lineage came down from the snow peak carrying a tablet of wet clay with nothing pressed on it, and pressed it at the spring with one word, _here_. The house shows it to nobody outside the house, and every Shirvan funeral answers the snow peak with the city's name.
+
+### Reigns
+
+| Prince or heir-in-exile                    | Reign                                                   | Remembered for                                                                         | Source                                     | Standing      |
+| ------------------------------------------ | ------------------------------------------------------- | -------------------------------------------------------------------------------------- | ------------------------------------------ | ------------- |
+| Not recorded                               | to the fall of Shirvan in the last year of the Breaking | The princes who ruled the Oasis of Shirvan are not named                               | [[lore-turembrkng\|The Breaking]]          | —             |
+| Not recorded                               | from the fall of Shirvan to about 625                   | The heirs-in-exile, the last of them Muresha's father, are not named                   | [[being-mureshashirv\|Muresha of Shirvan]] | —             |
+| [[being-mureshashirv\|Muresha of Shirvan]] | from about 625                                          | Took the first seat at the Council of the Princes at twenty-six, on her father's death | [[being-mureshashirv\|Muresha of Shirvan]] | single-source |
 
 ## What It Wants, and Who Stands in the Way {#present}
 

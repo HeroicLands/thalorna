@@ -66,6 +66,13 @@ A quarrel between the hordes goes to a speaker, a man chosen for the force and j
 
 The dovaq is [[being-mirjoltoliz|Mirjoltoliz Mirjolur]], "herd-spear", a man past seventy who has held the elder horde for thirty years. The head of the younger horde is [[being-orqazjilaq|Orqazjilaq Mirjolur]], "heat-lantern", a man of forty-five who holds the western cuttings and wants the rest of the rim.
 
+### Dovaqs
+
+| Dovaq                                       | Reign                                                     | Remembered for                           | Source                                      | Standing      |
+| ------------------------------------------- | --------------------------------------------------------- | ---------------------------------------- | ------------------------------------------- | ------------- |
+| Not recorded                                | before Mirjoltoliz                                        | The tribe's earlier dovaqs are not named | —                                           | —             |
+| [[being-mirjoltoliz\|Mirjoltoliz Mirjolur]] | has held the elder horde for thirty years, to the present | Head of the elder horde                  | [[being-mirjoltoliz\|Mirjoltoliz Mirjolur]] | single-source |
+
 ## Feuds
 
 On the western rim the younger horde cuts salt beside the [[affiliation-khldrtrb|Khilodur]], who cut the southern rim, and the two quarrel over the western cuttings. The Mirjolur call the Khilodur the builders' kin to their faces, and the Khilodur answer with blood. The elder horde holds no feud with the Khilodur and does not answer for the younger's.

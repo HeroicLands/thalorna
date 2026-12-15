@@ -66,6 +66,13 @@ The Voghalur keep what each of the three orghuns said to the tribes, as their el
 
 The dovaq is [[being-voghalghakhiqvghlr|Voghalghakhiq Voghalur]], "wolf-bow", a man of about forty who has held the office six years and who has never been inside a wall. The moot chooses the dovaq as every Sovidur moot does. The stone-keeper may refuse its choice, and the refusal stands: a man who has served a city, slept in a garrison or taken a gift from a customs-house is not invested at the stones.
 
+### Dovaqs
+
+| Dovaq                                                | Reign                                         | Remembered for                                                | Source                                               | Standing      |
+| ---------------------------------------------------- | --------------------------------------------- | ------------------------------------------------------------- | ---------------------------------------------------- | ------------- |
+| Not recorded                                         | before Voghalghakhiq                          | The tribe's earlier dovaqs are not named                      | —                                                    | —             |
+| [[being-voghalghakhiqvghlr\|Voghalghakhiq Voghalur]] | has held the office six years, to the present | Invested at the standing stones; has never been inside a wall | [[being-voghalghakhiqvghlr\|Voghalghakhiq Voghalur]] | single-source |
+
 ## Feuds
 
 The Voghalur are at blood-feud with the [[affiliation-kskrtrb|Kesukur]], who hold the names of the tribe the second orghun killed at [[place-wemaq|Vomek]] and say that the banner was a crime. The Voghalur say the same banner's words at Kholqon every autumn. Riders of the two tribes do not eat at one fire, and they keep apart at the hand-off wells under the truce.

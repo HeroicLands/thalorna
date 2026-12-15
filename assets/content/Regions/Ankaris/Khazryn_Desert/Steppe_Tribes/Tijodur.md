@@ -70,6 +70,13 @@ The moot chooses the dovaq, who leads the riders sent after a debt. The mound-ke
 
 The dovaq is [[being-tijodkharutjdr|Tijodkharu Tijodur]], "star-patience", a lean man of about forty whose father lies under a mound the [[affiliation-khqdrtrb|Khaaqidur]] owe for.
 
+### Dovaqs
+
+| Dovaq                                        | Reign                                                  | Remembered for                                                        | Source                                       | Standing      |
+| -------------------------------------------- | ------------------------------------------------------ | --------------------------------------------------------------------- | -------------------------------------------- | ------------- |
+| Not recorded                                 | before Tijodkharu                                      | The tribe's earlier dovaqs are not named                              | —                                            | —             |
+| [[being-tijodkharutjdr\|Tijodkharu Tijodur]] | to the present; the year he was chosen is not recorded | Will make no peace with the Khaaqidur while his father's mound stands | [[being-tijodkharutjdr\|Tijodkharu Tijodur]] | single-source |
+
 ## Feuds
 
 Most of the mounds at Kuyad are owed by the tribes of the high steppe and the stone desert, and the Khaaqidur owe for more of them than any other. Two hold men the Khaaqidur killed and took the heads of, and the skulls are cups at the Khaaqidur well. The Tijodur hold that a mound whose dead man lacks his head cannot be opened until the head comes home.

@@ -69,6 +69,14 @@ The house's head is [[being-nimeshayashk|Nimeshai of Ashkarad]], who grew rich i
 
 The court keeps the first tool. The roll of the peaks says that the second lineage came down from the white peak with tools and nothing more, and the house keeps one of them, a bronze adze with the handle gone. Each generation the handle is remade from a palm of the house's own groves, which grow below the walls of Ashkarad on ground the Teghumod hold.
 
+### Reigns
+
+| Prince or heir-in-exile                      | Reign                                                                              | Remembered for                                                            | Source                                       | Standing      |
+| -------------------------------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | -------------------------------------------- | ------------- |
+| Not recorded                                 | to the fall of Ashkarad in the fifth year of the Breaking                          | The princes who ruled Ashkarad are not named                              | [[lore-turembrkng\|The Breaking]]            | —             |
+| Not recorded                                 | from the fall of Ashkarad                                                          | The heirs-in-exile, the last of whom died without children, are not named | [[being-nimeshayashk\|Nimeshai of Ashkarad]] | —             |
+| [[being-nimeshayashk\|Nimeshai of Ashkarad]] | from the death of the last heir-in-exile, to the present; the year is not recorded | Chosen by the elders of the house as the cousin who could pay its debts   | [[being-nimeshayashk\|Nimeshai of Ashkarad]] | single-source |
+
 ## What It Wants, and Who Stands in the Way {#present}
 
 The house wants Ashkarad back with its workshops whole: the craft councils solvent, their masters alive and their secrets kept, so that the city it recovers is still the city it lost. It wants to know where the craft knowledge the Breaking scattered has gone, and the formula for the deep blue glaze that one council says died with a master in the war is the kind of thing it pays for.

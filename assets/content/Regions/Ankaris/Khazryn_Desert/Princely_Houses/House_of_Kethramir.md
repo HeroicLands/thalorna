@@ -57,6 +57,17 @@ data:
     ahurdaen: aligned
     tribestrzd: nemesis
   packFolder: khazryndesert
+  events:
+    - id: narvuna
+      when: ~630
+      kind: accession
+      stated: {calendar: commoncal, text: "about 630 AF"}
+      depth: local
+      sources: [being-narvunakethr, affiliation-hsekethramir]
+      summary: >-
+        Narvuna becomes head of the House of Kethramír in exile at forty-four, on the death of her elder brother.
+      standing: single-source
+      who: [{ref: being-narvunakethr, role: ruler}]
 sohl: {system: {commonSkills: [tellumilng]}}
 ---
 
@@ -69,6 +80,14 @@ The **House of Kethramír** is the priest-house of the [[affiliation-khzrncnfdrt
 The head of the house is [[being-narvunakethr|Narvuna of Kethramír]], herself a Delkoshekh of considerable reputation, the most rigorous of the exile theologians, and the author of major commentaries on the Breaking. Her best-known work is _[On the Ungrantable Land]{.name data-type="lore/literature"}_, the formal refutation of the Atarzád Promise: that no god, [[lore-atarosdty|Ataros]] included, can give one people the land of another. It is required reading in Tellumi religious education and contraband in Atarzád territory. A copy passes through Kethramír in every caravan from the west, hidden in a bale of cloth.
 
 The court keeps the oldest commentary any house owns, and keeps it in exile. Its people recite the house's losses in the Breaking without a change of voice, as the roll does, and a Tellumi who hears that a man is of Kethramír hears _priest-house_ without being told anything else.
+
+### Reigns
+
+| Prince or head in exile                      | Reign                                                       | Remembered for                                                              | Source                                       | Standing      |
+| -------------------------------------------- | ----------------------------------------------------------- | --------------------------------------------------------------------------- | -------------------------------------------- | ------------- |
+| Not recorded                                 | to the fall of Kethramír in the eighth year of the Breaking | The princes who ruled Kethramír are not named                               | [[lore-turembrkng\|The Breaking]]            | —             |
+| Not recorded                                 | from the fall of Kethramír to about 630                     | The heads in exile, the last of them Narvuna's elder brother, are not named | [[being-narvunakethr\|Narvuna of Kethramír]] | —             |
+| [[being-narvunakethr\|Narvuna of Kethramír]] | from about 630                                              | Became head at forty-four, when her elder brother died                      | [[being-narvunakethr\|Narvuna of Kethramír]] | single-source |
 
 ## What It Wants, and Who Stands in the Way {#present}
 

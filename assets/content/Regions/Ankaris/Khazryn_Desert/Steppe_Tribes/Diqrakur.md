@@ -66,6 +66,13 @@ The rows are the tribe's account of its feuds, and the stone-setter can say, row
 
 The dovaq is [[being-atazyaqnardqrkr|Atazyaqnar Diqrakur]], "great dusk", a man in his late forties whose row runs twenty-two stones, eleven of them for Atarzád herdsmen of the [Burqalod]{.name data-type="affiliation/polity"}. The Diqrakur hire out as escorts to caravans bound for the [[place-swoasisbelt|Tellumel]] and [[affiliation-kngdmmrdd|Amradad]], because a tribe that guards a string does not raid it, and they raid the outer gardens of the Tellumel when they dare.
 
+### Dovaqs
+
+| Dovaq                                          | Reign                                                  | Remembered for                                               | Source                                         | Standing      |
+| ---------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------ | ---------------------------------------------- | ------------- |
+| Not recorded                                   | before Atazyaqnar                                      | The tribe's earlier dovaqs are not named                     | —                                              | —             |
+| [[being-atazyaqnardqrkr\|Atazyaqnar Diqrakur]] | to the present; the year he was chosen is not recorded | Chosen from the longest rows; his row runs twenty-two stones | [[being-atazyaqnardqrkr\|Atazyaqnar Diqrakur]] | single-source |
+
 ## Feuds
 
 Since the Atarzád took four of the Tellumi cities and their flocks came up onto the plateau's southern slopes, the Diqrakur have fought them over the grazing, and the line between the two runs along wells. The Burqalod herds on the highland round Mount Burqal are the nearest, and most of the stones raised since then answer for Burqalod dead.

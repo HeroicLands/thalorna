@@ -61,6 +61,16 @@ The third orghun rode down the spur in the week of the autumn market. The carava
 
 The era left a town with its walls whole and nobody in it, a silence that kills anyone who sleeps there and a silence that the [[affiliation-kndrtrb|Kenodur]] sell water beside. It is the current era, and the tribes expect a fourth union and cannot say when it will come. Its history is told in [[lore-thrdorqwnq|the Third Orghunoq]].
 
+### The Orghuns
+
+| Orghun       | Reign                                                              | Remembered for                                                                          | Source                                                | Standing |
+| ------------ | ------------------------------------------------------------------ | --------------------------------------------------------------------------------------- | ----------------------------------------------------- | -------- |
+| Not recorded | from the first year of the Lantern Union, about 190 BF, to death   | Forced the tribes into one union for the first time and took the Tower League's cities  | [[lore-frstorqwnq\|The First Orghunoq]]               | —        |
+| Not recorded | from the first year of the Hundred Banners, about 232 AF, to death | Killed the last tribe that refused the banner at Vomek and rode to the walls of Amradad | [[lore-hndrdbnnrs\|The Storm of the Hundred Banners]] | —        |
+| Not recorded | from the first year of the Silent Market, about 468 AF, to death   | Killed everyone in Qiimod in the week of the autumn market                              | [[lore-thrdorqwnq\|The Third Orghunoq]]               | —        |
+
+None of the three orghuns' names is recorded, and each union broke up when its orghun died.
+
 ## Carrying a Date to the Vilérian Calendar
 
 Each era's count is a fixed offset from a Vilérian year, and the day of the season is the same day of the Vilérian year, so only the year changes.

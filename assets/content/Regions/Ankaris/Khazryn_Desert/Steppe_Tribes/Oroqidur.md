@@ -91,6 +91,13 @@ The Oroqidur are known for their rangers, who patrol the tribe's waters on foot 
 
 The dovaq is [[being-evurlunrqdr|Evurlun Oroqidur]], whose given name means sky. She is the tribe's best reader of the stars after its eldest singer, and she was chosen for that as much as for her line. The tribe has a handful of lineages and a moot that fits round one fire, and Evurlun speaks last at it as every dovaq does.
 
+### Dovaqs
+
+| Dovaq                                   | Reign                                                   | Remembered for                                              | Source                                  | Standing      |
+| --------------------------------------- | ------------------------------------------------------- | ----------------------------------------------------------- | --------------------------------------- | ------------- |
+| Not recorded                            | before Evurlun                                          | The tribe's earlier dovaqs are not named                    | —                                       | —             |
+| [[being-evurlunrqdr\|Evurlun Oroqidur]] | to the present; the year she was chosen is not recorded | Chosen for her reading of the stars as much as for her line | [[being-evurlunrqdr\|Evurlun Oroqidur]] | single-source |
+
 ## Current Situation {#present}
 
 The tribe keeps its water hidden and its rangers out on the sands. A traveler it carried to the water and sent home under oath has been offered a fortune at [[place-qisomrktcmp|Qiiso]] for the way back. A clerk of [[place-kethramir|Kethramír]] holds the only written copy of the Buried Water the tribe knows of, and Evurlun wants to know who else has read it.

@@ -72,6 +72,13 @@ The moot chooses the dovaq from the wall-sworn, and the dovaq leads the men nort
 
 The dovaq is [[being-ghotaqtolizghtkr|Ghotaqtoliz Ghotakur]], "forest-spear", a broad man of about fifty with two fingers lost to the cold, who has gone north twenty-six winters.
 
+### Dovaqs
+
+| Dovaq                                            | Reign                                                  | Remembered for                                                 | Source                                           | Standing      |
+| ------------------------------------------------ | ------------------------------------------------------ | -------------------------------------------------------------- | ------------------------------------------------ | ------------- |
+| Not recorded                                     | before Ghotaqtoliz                                     | The tribe's earlier dovaqs are not named                       | —                                                | —             |
+| [[being-ghotaqtolizghtkr\|Ghotaqtoliz Ghotakur]] | to the present; the year he was chosen is not recorded | Chosen because no man of the tribe had gone north more winters | [[being-ghotaqtolizghtkr\|Ghotaqtoliz Ghotakur]] | single-source |
+
 ## Feuds
 
 The Ghotakur and the Savaghur claim the same winter valleys along the forest edge, and the two tribes have been at feud over them for three generations. In the ice winter a Savaghur camp starving on its own valley moved into a Ghotakur one while the men were north, and the valley-mother drove it out into the snow. The Savaghur lost children on that road, and the Ghotakur hold that the valley was theirs to keep.

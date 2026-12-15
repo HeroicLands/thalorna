@@ -64,6 +64,13 @@ A Kesukur belongs to the line of his mother. The tents and the herds are the wom
 
 The dovaq is [[being-khuvankharukskr|Khuvankharu Kesukur]], "deer-patience", a man in his fifties chosen from among the sons of the last dovaq's sisters. His name carries the deer of the Khuvanur. The eldest, who speaks the calling, sits at the moot beside him and speaks before him on anything touching the dead.
 
+### Dovaqs
+
+| Dovaq                                          | Reign                                                  | Remembered for                                                                                              | Source                                         | Standing      |
+| ---------------------------------------------- | ------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------- | ---------------------------------------------- | ------------- |
+| Not recorded                                   | to Khuvankharu                                         | The last dovaq, whose sisters' sons the next dovaq was chosen from, and the dovaqs before him are not named | [[being-khuvankharukskr\|Khuvankharu Kesukur]] | —             |
+| [[being-khuvankharukskr\|Khuvankharu Kesukur]] | to the present; the year he was chosen is not recorded | Chosen from among the sons of the last dovaq's sisters                                                      | [[being-khuvankharukskr\|Khuvankharu Kesukur]] | single-source |
+
 ## Feuds
 
 The Kesukur are at blood-feud with the [[affiliation-vghlrtrb|Voghalur]] of the eastern stone desert, who keep the words of the three great unions at their standing stones, the words of the banner that killed the Khuvanur among them. The two tribes' riders keep apart under the truce at the hand-off wells and meet nowhere else by choice.

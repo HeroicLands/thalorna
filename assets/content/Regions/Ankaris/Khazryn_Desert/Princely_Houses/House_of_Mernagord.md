@@ -62,6 +62,18 @@ data:
     hsezargandur: unaligned
     tenhurmi: aligned
   packFolder: khazryndesert
+  events:
+    - id: hemvanai
+      when: ~607
+      kind: accession
+      stated: {calendar: commoncal, text: "about 607 AF"}
+      depth: local
+      sources: [being-hemvanaymern, affiliation-hsemernagord]
+      summary: >-
+        Hemvanai succeeds his father as prince of Mernagord at thirty-one, in a drought year, and spends his first summer buying grain from the Kingdom of Amradad on the house's credit.
+      standing: single-source
+      where: {locus: [place-mehrnagord]}
+      who: [{ref: being-hemvanaymern, role: ruler}]
 sohl: {system: {commonSkills: [tellumilng]}}
 ---
 
@@ -74,6 +86,13 @@ The **House of Mernagord** rules [[place-mehrnagord|Mernagord]], the largest of 
 The ruling prince is [[being-hemvanaymern|Hemvanai of Mernagord]]{.name}, in his sixties, cautious, and inclined to accommodation with the [[affiliation-kngdmmrdd|Kingdom of Amradad]] and, warily, with the [[affiliation-tribestrzd|Atarzád]]. His household guard of about a hundred men is the largest of the three free houses' guards, and it could not hold the city for a season. The [Ozhmarod]{.name data-type="affiliation/polity"}, the Atarzád tribe of the western belt, sit at [[place-oasishirvn|Shirvan]] a few days east. They leave Mernagord free because a free Tellumi city is more use to them than a conquered one: its prince is a channel to the Kingdom, and its salt reaches markets the Atarzád cannot.
 
 Atarzád merchants have sounded Hemvanai out about a limited normalization, a trade compact between his city and theirs. He has answered neither yes nor no.
+
+### Reigns
+
+| Prince                                        | Reign          | Remembered for                                                                                                 | Source                                        | Standing      |
+| --------------------------------------------- | -------------- | -------------------------------------------------------------------------------------------------------------- | --------------------------------------------- | ------------- |
+| Not recorded                                  | to about 607   | Hemvanai's father and the princes before him are not named                                                     | [[being-hemvanaymern\|Hemvanai of Mernagord]] | —             |
+| [[being-hemvanaymern\|Hemvanai of Mernagord]] | from about 607 | Succeeded his father at thirty-one, in a drought year, and bought grain from the Kingdom on the house's credit | [[being-hemvanaymern\|Hemvanai of Mernagord]] | single-source |
 
 ## The Western Account
 

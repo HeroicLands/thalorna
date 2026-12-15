@@ -72,6 +72,13 @@ A rider who kills an enemy of the tribe in a feud brings back the head. The skul
 
 The dovaq is [[being-khaaqidlunkhqdr|Khaaqidlun Khaaqidur]], "gold", a woman of twenty-four, the youngest of five, who keeps the sky-gold over two elder brothers who lead the riders. Her uncle [[being-atazbiiloqkhqdr|Atazbiiloq Khaaqidur]], an elder brother of the last dovaq, is Elder Kin. The brothers raid and keep a feud on their own word, but the tribe rides under another's banner only on the word of the Elder Kin and the dovaq together, and he counsels her bargain over theirs.
 
+### Dovaqs
+
+| Dovaq                                           | Reign                                                   | Remembered for                                                                                         | Source                                          | Standing      |
+| ----------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ----------------------------------------------- | ------------- |
+| Not recorded                                    | to Khaaqidlun                                           | The last dovaq, a younger brother of the Elder Kin Atazbiiloq, and the dovaqs before him are not named | [[being-khaaqidlunkhqdr\|Khaaqidlun Khaaqidur]] | —             |
+| [[being-khaaqidlunkhqdr\|Khaaqidlun Khaaqidur]] | to the present; the year she was chosen is not recorded | Keeps the sky-gold over two elder brothers who lead the riders                                         | [[being-khaaqidlunkhqdr\|Khaaqidlun Khaaqidur]] | single-source |
+
 ## Feuds
 
 The Khaaqidur and the [[affiliation-bdkrtrb|Budakur]] both winter on the eastern edge of the stone desert, and each claims the grazing the other drives its herds onto when the road shuts. Blood is owed both ways, and four cups at Dujar were Budakur heads. The Khaaqidur hold the Budakur in contempt as the garrison's dogs, paid in silk and sending their sons to the Empire.

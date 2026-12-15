@@ -67,6 +67,13 @@ The Empire's pay comes once a year, in silk, silver and grain, and the clan head
 
 The dovaq is [[being-budaqjilaqbdkr|Budaqjilaq Budakur]], "vulture-lantern", a man of sixty who spent four years at the garrison as a boy and speaks the Empire's tongue better than any rider on the road.
 
+### Dovaqs
+
+| Dovaq                                        | Reign                                                  | Remembered for                                                           | Source                                       | Standing      |
+| -------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------------------ | -------------------------------------------- | ------------- |
+| Not recorded                                 | before Budaqjilaq                                      | The tribe's earlier dovaqs are not named                                 | —                                            | —             |
+| [[being-budaqjilaqbdkr\|Budaqjilaq Budakur]] | to the present; the year he was chosen is not recorded | Spent four years at the garrison as a boy and speaks the Empire's tongue | [[being-budaqjilaqbdkr\|Budaqjilaq Budakur]] | single-source |
+
 ## Feuds
 
 The Budakur's nearest enemies are the [[affiliation-vghlrtrb|Voghalur]] to the west, who take nothing from Tantsou and despise those who do. The two tribes mark the same well in a dry watercourse on their border, and blood has been owed both ways over it for longer than the clan heads remember. The Budakur are also at feud with the [[affiliation-khqdrtrb|Khaaqidur]] over the winter grazing on the stone desert's eastern edge, and four of the gold-rimmed skull cups at the Khaaqidur well were Budakur heads.

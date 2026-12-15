@@ -57,6 +57,17 @@ data:
     tribestrzd: nemesis
     hsemernagord: unaligned
   packFolder: khazryndesert
+  events:
+    - id: gureshai
+      when: ~623
+      kind: accession
+      stated: {calendar: commoncal, text: "about 623 AF"}
+      depth: local
+      sources: [being-gureshayzarg, affiliation-hsezargandur]
+      summary: >-
+        Gureshai's father, the heir-in-exile of the House of Zargandur, dies of a fever when the boy is eleven, and Gureshai is heir-in-exile after him.
+      standing: single-source
+      who: [{ref: being-gureshayzarg, role: ruler}]
 sohl: {system: {commonSkills: [tellumilng]}}
 ---
 
@@ -69,6 +80,14 @@ The **House of Zargandur** is the war-house of the [[affiliation-khzrncnfdrtn|Te
 On the last morning of Zargandur the house's cavalry rode out of the north gate to meet the [Zhoqarod]{.name data-type="affiliation/polity"} host, and it was killed on the pasture to the last rider, the house's princes among them. The ground is the [[place-henhulpedin|Henhutpedin]], the blood-field, and the names of the riders were never read over them. The house keeps those names on its tablet. The princes' signets lie with the palace household in the trench at [[place-relvanvesul|Relvanvesut]], and the house would give a great deal for one signet to prove who died in the palace and where.
 
 The heir is [[being-gureshayzarg|Gureshai of Zargandur]], twenty-seven, who trains as a soldier in the Kingdom's own forces. Kingdom law forbids the exile retinues any military activity, so the Kingdom's ranks are the one place in Amradad a Tellumi prince can learn war in the open. He is widely understood to be preparing for a reclamation, though he has set no date, and the militant faction of the exile community organizes round him more each year. His preparations are the only serious military planning the Confederation does.
+
+### Reigns
+
+| Prince or heir-in-exile                       | Reign                       | Remembered for                                                                                                               | Source                                        | Standing      |
+| --------------------------------------------- | --------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- | ------------- |
+| Not recorded                                  | to about 540                | The house's princes, killed with its cavalry on the Henhutpedin on the last morning of Zargandur, are not named              | [[lore-zargandfall\|The Fall of Zargandur]]   | —             |
+| Not recorded                                  | from about 540 to about 623 | The heirs-in-exile, the last of them Gureshai's father, a scholar of the old commentaries who died of a fever, are not named | [[being-gureshayzarg\|Gureshai of Zargandur]] | —             |
+| [[being-gureshayzarg\|Gureshai of Zargandur]] | from about 623              | Heir-in-exile from his father's death, when he was eleven; holds a commission in the Kingdom's cavalry                       | [[being-gureshayzarg\|Gureshai of Zargandur]] | single-source |
 
 ## What It Wants, and Who Stands in the Way {#present}
 

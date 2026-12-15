@@ -60,6 +60,18 @@ data:
     tribestrzd: unaligned
     hsevahurdash: unaligned
   packFolder: khazryndesert
+  events:
+    - id: nartemai
+      when: ~625
+      kind: accession
+      stated: {calendar: commoncal, text: "about 625 AF"}
+      depth: local
+      sources: [being-nartemayusht, affiliation-hseushtraber]
+      summary: >-
+        Nartemai succeeds his father as prince of Ushtra-ber at thirty-six, and in his first year restores three forms of the court his father had let lapse.
+      standing: single-source
+      where: {locus: [place-ushtraber]}
+      who: [{ref: being-nartemayusht, role: ruler}]
 sohl: {system: {commonSkills: [tellumilng]}}
 ---
 
@@ -72,6 +84,13 @@ The **House of Ushtra-ber** rules [[place-ushtraber|Ushtra-ber]], the last found
 The prince is [[being-nartemayusht|Nartemai of Ushtra-ber]]{.name}, fifty, hard-faced and exact. His court keeps ceremonial forms that have been forgotten everywhere else in the belt. A petitioner kneels at a marked place on the floor and says nothing until the Keeper of the Tablets has read the petition aloud, and every decision is pressed on a clay tablet before the petitioner leaves the room. A stranger who presents himself the way he would at an exile court in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] is made to go back and do the whole ceremony again. A visitor who learns the forms before arriving finds the court helpful, because the forms are the only hospitality the house offers.
 
 The city is built the same way: dressed stone, shuttered windows against the wind, streets swept every dawn, and a shrine to [[affiliation-zurathra|Zúrathra]] at the head of the valley that is a spring in a stone ring with a single lamp.
+
+### Reigns
+
+| Prince                                         | Reign          | Remembered for                                                                                      | Source                                         | Standing      |
+| ---------------------------------------------- | -------------- | --------------------------------------------------------------------------------------------------- | ---------------------------------------------- | ------------- |
+| Not recorded                                   | to about 625   | Nartemai's father, who let three forms of the court lapse, and the princes before him are not named | [[being-nartemayusht\|Nartemai of Ushtra-ber]] | —             |
+| [[being-nartemayusht\|Nartemai of Ushtra-ber]] | from about 625 | Succeeded at thirty-six and restored the three lapsed forms in his first year                       | [[being-nartemayusht\|Nartemai of Ushtra-ber]] | single-source |
 
 ## What It Wants, and Who Stands in the Way {#present}
 

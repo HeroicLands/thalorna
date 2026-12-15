@@ -87,6 +87,13 @@ The Kenodur winter in the ravines at the northern edge of Diqraqor, where the ro
 
 The dovaq is [[being-kharulunkndr|Kharulun Kenodur]], a woman past sixty whose given name means patience, and she has earned it. She has never sent a rider after a ransom that was late, and she has never lowered a price. Her son is the young man the Kenodur have put forward for the marriage offer below. The moot follows her because every price she has set has been paid in the end.
 
+### Dovaqs
+
+| Dovaq                                    | Reign                                                   | Remembered for                                                       | Source                                   | Standing      |
+| ---------------------------------------- | ------------------------------------------------------- | -------------------------------------------------------------------- | ---------------------------------------- | ------------- |
+| Not recorded                             | before Kharulun                                         | The tribe's earlier dovaqs are not named                             | —                                        | —             |
+| [[being-kharulunkndr\|Kharulun Kenodur]] | to the present; the year she was chosen is not recorded | Has never lowered a price, and every price she has set has been paid | [[being-kharulunkndr\|Kharulun Kenodur]] | single-source |
+
 ## The Price
 
 The Kenodur's demand on the Koserur is fifty horses, a share of the Koserur's central well at [Juchonkelod]{.name data-type="place/site"} and permanent grazing on the southern steppe, in return for eight people taken from a southern graze. The Koserur dovaq has refused. The Kenodur are in no hurry: each season the captives spend in a Kenodur camp makes them more Kenodur, and a price the Koserur cannot pay today only rises as they have less left to lose.

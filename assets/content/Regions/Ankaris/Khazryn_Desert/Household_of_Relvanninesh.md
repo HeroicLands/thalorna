@@ -66,6 +66,13 @@ The household is governed above all by the Tellumi law of the guest, and keeps i
 
 Nimeshun is a cadet line of the craft house of Ashkarad, whose princes held a small oasis of their own and grew rich on silvered glass. When the Atarzád took Ashkarad in the fifth year of [[lore-turembrkng|The Breaking]], about 543 AF, the household of twelve was in the palace, and it has sat there since.
 
+### Reigns
+
+| Prince                       | Reign                                                                                                        | Remembered for                                        | Source                       | Standing      |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------- | ---------------------------- | ------------- |
+| Not recorded                 | before the taking of Ashkarad                                                                                | The princes of Nimeshun before Garmelul are not named | —                            | —             |
+| [[being-garmelul\|Garmelul]] | prince when Ashkarad was taken, about 543, and at the table since; the year he became prince is not recorded | The last prince of the cadet house of Nimeshun        | [[being-garmelul\|Garmelul]] | single-source |
+
 ## Meeting It
 
 A party that comes up the line of glass rods from Ashkarad meets the steward at the gate, and within the hour is seated at the long table with the prince's family. The household is polite, curious and very hungry for news, and the prince asks for every scrap of it from the belt and from Amradad.

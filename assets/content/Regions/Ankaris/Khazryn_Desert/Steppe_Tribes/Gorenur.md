@@ -65,6 +65,13 @@ Each of the five lines is ruled by its white-beards, its eldest men, and a line-
 
 The dovaq is [[being-gorenyemok|Gorenyemok Gorenur]], "storm-oath", a man of about thirty-five who has led the spring raids for six years and has never come home without horses.
 
+### Dovaqs
+
+| Dovaq                                    | Reign                                                  | Remembered for                                                           | Source                                   | Standing      |
+| ---------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------------------ | ---------------------------------------- | ------------- |
+| Not recorded                             | before Gorenyemok                                      | The tribe's earlier dovaqs are not named                                 | —                                        | —             |
+| [[being-gorenyemok\|Gorenyemok Gorenur]] | has led the spring raids for six years, to the present | Chosen by the white-beards of the five lines at Khelid to lead the raids | [[being-gorenyemok\|Gorenyemok Gorenur]] | single-source |
+
 ## Raiding
 
 A Gorenur raid rides out in the first storm of spring, when wind and sleet come down off the passes, crosses the open grass inside it and comes on the March's foothill herds while the patrols are in the forts. The herd is driven east into the grass and the storm closes behind it. Nobody is killed who does not fight, and a herd taken from a tribe that has paid the Gorenur is returned.

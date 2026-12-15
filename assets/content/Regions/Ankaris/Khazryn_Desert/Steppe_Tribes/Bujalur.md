@@ -65,6 +65,13 @@ Each winter camp has its own head, who answers for every rider of it to the dova
 
 The dovaq is [[being-bujalqiimod|Bujalqiimod Bujalur]], "seal-silent", a man of about fifty-five who speaks the League's tongue and has sold horses to the March for thirty winters.
 
+### Dovaqs
+
+| Dovaq                                      | Reign                                                  | Remembered for                                                             | Source                                     | Standing      |
+| ------------------------------------------ | ------------------------------------------------------ | -------------------------------------------------------------------------- | ------------------------------------------ | ------------- |
+| Not recorded                               | before Bujalqiimod                                     | The tribe's earlier dovaqs are not named                                   | —                                          | —             |
+| [[being-bujalqiimod\|Bujalqiimod Bujalur]] | to the present; the year he was chosen is not recorded | Chosen by the camp heads at Tuvaq; holds the tribe's truce with the League | [[being-bujalqiimod\|Bujalqiimod Bujalur]] | single-source |
+
 ## Feuds
 
 The Bujalur are at feud with the [[affiliation-grnrtrb|Gorenur]] of the Hek'ar edge, who raid the March's herds every spring and drive them east across the grass. The League follows the tracks, and the tracks cross the Bujalur winter ground. Blood has been owed between the two tribes since a Gorenur raid that the March answered by burning a Bujalur camp, and the Bujalur hold that the Gorenur drove the herd through that camp on purpose.

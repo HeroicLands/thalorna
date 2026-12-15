@@ -70,6 +70,13 @@ The silver goes to the dovaq, and the dovaq gives it out to the clan heads by he
 
 The dovaq is [[being-vuraqlunvrkr|Vuraqlun Vurakur]], "silver", a woman of about fifty with four children married across the frontier, one into each of the four largest paying communities.
 
+### Dovaqs
+
+| Dovaq                                    | Reign                                                   | Remembered for                                | Source                                   | Standing      |
+| ---------------------------------------- | ------------------------------------------------------- | --------------------------------------------- | ---------------------------------------- | ------------- |
+| Not recorded                             | before Vuraqlun                                         | The tribe's earlier dovaqs are not named      | —                                        | —             |
+| [[being-vuraqlunvrkr\|Vuraqlun Vurakur]] | to the present; the year she was chosen is not recorded | Has four children married across the frontier | [[being-vuraqlunvrkr\|Vuraqlun Vurakur]] | single-source |
+
 ## Feuds
 
 The Vurakur are rivals of the [[affiliation-sqrtrtrb|Soqritur]], their neighbors on the margin, who hold a river community on the frontier under a law of their own and take its fish and grain. The Vurakur hold that every community on that stretch of the frontier is theirs to ask, and the Soqritur hold that the one they keep is not. No blood has been shed over it, and both tribes count each other's riders.

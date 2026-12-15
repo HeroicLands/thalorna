@@ -68,6 +68,17 @@ data:
   parents: []
   relations: {ksrrtrb: unaligned}
   packFolder: khazryndesert
+  events:
+    - id: khilodlun
+      when: ~631
+      kind: accession
+      stated: {calendar: commoncal, text: "about 631 AF"}
+      depth: local
+      sources: [being-khilodlunbii, affiliation-jbzrtrb]
+      summary: >-
+        The Jobizur elders choose Khilodlun Biilokur dovaq at forty-six, when the last dovaq dies in a hard spring, because she has kept the forest bands' trust for twenty years and no family of the old lines can agree on a man.
+      standing: single-source
+      who: [{ref: being-khilodlunbii, role: ruler}]
 sohl: {system: {commonSkills: [sowideslng]}}
 ---
 
@@ -90,6 +101,13 @@ A circle of shamans advises the dovaq on the weather, the rites and the moving o
 ## The Dovaq
 
 The dovaq is [[being-khilodlunbii|Khilodlun Biilokur]], a weathered woman in her fifties. She was born to a family of the [Biilokur]{.name data-type="affiliation/polity"} that came in to the Jobizur in a bad year, and the Jobizur let taken-in families keep the tribe-name they arrived with for as long as they choose. Hers is the first such family to give the tribe a dovaq. She consults Razanash before the elders, and the elders let her, because the herds have been fat in every year of her office.
+
+### Dovaqs
+
+| Dovaq                                      | Reign          | Remembered for                                                                     | Source                                     | Standing      |
+| ------------------------------------------ | -------------- | ---------------------------------------------------------------------------------- | ------------------------------------------ | ------------- |
+| Not recorded                               | to about 631   | The last dovaq, who died in a hard spring, and the dovaqs before him are not named | [[being-khilodlunbii\|Khilodlun Biilokur]] | —             |
+| [[being-khilodlunbii\|Khilodlun Biilokur]] | from about 631 | Chosen at forty-six; the first dovaq from a family the tribe took in               | [[being-khilodlunbii\|Khilodlun Biilokur]] | single-source |
 
 ## Taking In
 

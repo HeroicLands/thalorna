@@ -64,6 +64,13 @@ The moot chooses the dovaq as every Sovidur moot does, and the moot is where the
 
 The dovaq is [[being-vilaqlunnqkhkr|Vilaqlun Naqkhakur]], "cloth", a woman in her forties who has been to Velanthia twice and sits as easily in a Velanthian factor's hall as at her own fire.
 
+### Dovaqs
+
+| Dovaq                                        | Reign                                                   | Remembered for                                                            | Source                                       | Standing      |
+| -------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------------------------- | -------------------------------------------- | ------------- |
+| Not recorded                                 | before Vilaqlun                                         | The tribe's earlier dovaqs are not named                                  | —                                            | —             |
+| [[being-vilaqlunnqkhkr\|Vilaqlun Naqkhakur]] | to the present; the year she was chosen is not recorded | Chosen by a moot of housemasters and herders; has been to Velanthia twice | [[being-vilaqlunnqkhkr\|Vilaqlun Naqkhakur]] | single-source |
+
 ## Feuds
 
 The [[affiliation-chylrtrb|Chuyelur]] to the south raid the Naqkhakur flocks every spring and carry off girls as brides, and send the bride-price after them in horses. The Naqkhakur pay ransom for those they can and take the horses for the rest, and their herders count every bride the Chuyelur have taken in the last ten springs. The two tribes have been at blood-feud since a Naqkhakur herder killed a Chuyelur raider at a pan two springs ago.

@@ -61,6 +61,13 @@ The Guredur are a tribe of camel-camps, each under its own head, and the dovaq i
 
 The dovaq is [[being-guredkenodgrdr|Guredkenod Guredur]], "camel-sword", a lean man past fifty who owns fewer camels than three of his camp heads and feeds more guests than all of them.
 
+### Dovaqs
+
+| Dovaq                                        | Reign                                                  | Remembered for                                                                        | Source                                       | Standing      |
+| -------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------------------------------- | -------------------------------------------- | ------------- |
+| Not recorded                                 | before Guredkenod                                      | The tribe's earlier dovaqs are not named                                              | —                                            | —             |
+| [[being-guredkenodgrdr\|Guredkenod Guredur]] | to the present; the year he was chosen is not recorded | Owns fewer camels than three of his camp heads and feeds more guests than all of them | [[being-guredkenodgrdr\|Guredkenod Guredur]] | single-source |
+
 ## The Brother-Share
 
 The weaker camps on the Guredur sand, families of no great tribe who water at seeps the Guredur could take, pay a share of their herds each year. The Guredur call it the brother-share and the payers brothers. It buys protection: a raid on a brother's camels is answered by the Guredur as a raid on their own. It does not buy a place in the tribe's feuds, and a brother's blood-debts are his own.

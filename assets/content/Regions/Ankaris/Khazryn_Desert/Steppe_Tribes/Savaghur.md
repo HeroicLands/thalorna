@@ -62,6 +62,13 @@ The Savaghur are a summer tribe and a winter scatter. From the first frost to th
 
 The dovaq is [[being-savaghbiiloqsvghr|Savaghbiiloq Savaghur]], "moon-banner", a man of about forty-five who was chosen at Bovi this spring, after the winter killed the old dovaq's herds and the moot put him out.
 
+### Dovaqs
+
+| Dovaq                                              | Reign            | Remembered for                                                                                                | Source                                             | Standing      |
+| -------------------------------------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- | ------------- |
+| Not recorded                                       | to this spring   | The old dovaq, put out by the moot after the winter killed his herds, and the dovaqs before him are not named | [[being-savaghbiiloqsvghr\|Savaghbiiloq Savaghur]] | —             |
+| [[being-savaghbiiloqsvghr\|Savaghbiiloq Savaghur]] | from this spring | Chosen at Bovi because he knows the cost of every offer                                                       | [[being-savaghbiiloqsvghr\|Savaghbiiloq Savaghur]] | single-source |
+
 ## The Ice Winter
 
 Last winter a thaw came early and froze again, and the grass in the valleys lay under a skin of ice that no hoof could break. The horses and sheep starved standing. Some camps lost half their herds, and some lost all of them. Four families went in to the Jobizur in the spring, who took them in as they take in every family that comes in a bad year, and let them keep the Savaghur name for as long as they choose.

@@ -66,6 +66,13 @@ The families who herd for the Qodirur are upland kin of no great tribe, too poor
 
 The dovaq is [[being-diqkhunlunqdrr|Diqkhunlun Qodirur]], "red", a woman of about fifty who holds the ring, the store and the clients, and who rules all three. The moot sits inside the ring and gives its counsel, and she takes it when she chooses. It is more than any other Sovidur moot accepts, and the Qodirur accept it because the ring has never fallen.
 
+### Dovaqs
+
+| Dovaq                                        | Reign                                                   | Remembered for                            | Source                                       | Standing      |
+| -------------------------------------------- | ------------------------------------------------------- | ----------------------------------------- | -------------------------------------------- | ------------- |
+| Not recorded                                 | before Diqkhunlun                                       | The tribe's earlier dovaqs are not named  | —                                            | —             |
+| [[being-diqkhunlunqdrr\|Diqkhunlun Qodirur]] | to the present; the year she was chosen is not recorded | Holds the ring, the store and the clients | [[being-diqkhunlunqdrr\|Diqkhunlun Qodirur]] | single-source |
+
 The Qodirur hire out as escorts on the southern spur, as the plateau tribes do, and an escorted string waters at the ring once on its way down to the [[place-swoasisbelt|Tellumel]].
 
 ## Feuds

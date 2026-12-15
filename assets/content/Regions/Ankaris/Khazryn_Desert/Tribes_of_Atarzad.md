@@ -112,6 +112,21 @@ data:
   parents: []
   relations: {ashanpnthn: aligned, khzrncnfdrtn: nemesis, kngdmmrdd: unaligned}
   packFolder: khazryndesert
+  events:
+    - id: shirvanzhudek
+      when: ~626
+      kind: accession
+      stated: {calendar: commoncal, text: "about 626 AF"}
+      depth: region
+      sources:
+        - affiliation-tribestrzd
+        - affiliation-cncltwelve
+        - being-sighotornozh
+        - affiliation-khzrncnfdrtn
+      summary: >-
+        The Council of the Twelve asks the Toqel's reading and acclaims a Zhudek to put down the Tellumi rising in the Shirvan district. He dies in office when the rising is done, and no Zhudek has been acclaimed since.
+      standing: attested
+      who: [{ref: affiliation-cncltwelve, role: actor}, {ref: being-sighotornozh, role: witness}]
   english: {demonym: "Atarzad", reading: "ah-tar-ZAHD", plural: "Atarzad"}
 sohl: {system: {commonSkills: [atarzadilng]}}
 
@@ -190,6 +205,15 @@ The Atarzád have no king. Yotekhor brought the prohibition down from the mounta
 What the Atarzád have instead is the Council of the Twelve, the _ghizolukhem_, which convenes annually at **[[place-toqelez|Toqelez]]** (the priestly seat at the foot of Mount Burqal) for a six-week session. Each tribe sends its Rezhul (hereditary chieftain), the senior elders of its principal lineages, and its senior priest. The Council sets common policy on defense, taxation, the disposition of disputed territories, the adjudication of inter-tribal disputes, and the renewal of the Covenant.
 
 In times of major crisis—full-scale war, drought, religious schism, or a particularly dangerous Tellumi uprising—the Council may acclaim a **Zhudek** (Judge), a single figure granted broad temporary executive authority. The Zhudek is by tradition always a prophet or a warrior of demonstrated capability, always selected after consultation with the Toqel (who interprets the will of Ataros through the Unconsuming Flame), and always serves only for the duration of the crisis. Twenty-three Zhudek have been acclaimed in the three generations since the Conquest. The current generation has had none; the last died fourteen years ago after suppressing a Tellumi-led rebellion in the Shirvan district.
+
+### Zhudek
+
+| Zhudek       | Reign                                                 | Remembered for                                                                                                                               | Source                                           | Standing |
+| ------------ | ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | -------- |
+| Nozhikor     | through the War of the Twelve Years, about 539 to 550 | Yotekhor's successor, under whom the tribes took four Tellumi cities                                                                         | [[place-unconsflame\|Unconsuming Flame]]         | attested |
+| Not recorded | from the Conquest to about 626                        | The Zhudek acclaimed after the Conquest, each for one crisis, are not named; two served in the first ten years of the present Toqel's office | [[being-sighotornozh\|Sighotor son of Nozhikor]] | —        |
+| Not recorded | from about 626 to the end of the Shirvan rising       | Acclaimed for the Tellumi rising in the Shirvan district, and died in office when it was put down                                            | [[being-sighotornozh\|Sighotor son of Nozhikor]] | attested |
+| None         | since the Shirvan rising                              | No Zhudek has been acclaimed since                                                                                                           | —                                                | —        |
 
 ## Religion
 

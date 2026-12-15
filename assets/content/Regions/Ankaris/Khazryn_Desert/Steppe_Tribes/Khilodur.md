@@ -64,6 +64,13 @@ No other tribe gives the Khilodur a daughter, so they marry within themselves, a
 
 The dovaq is [[being-iqodlunkhil|Iqodlun Khilodur]], "white", a woman in her thirties, the youngest dovaq on the central sands.
 
+### Dovaqs
+
+| Dovaq                                   | Reign                                                   | Remembered for                                                                         | Source                                  | Standing      |
+| --------------------------------------- | ------------------------------------------------------- | -------------------------------------------------------------------------------------- | --------------------------------------- | ------------- |
+| Not recorded                            | before Iqodlun                                          | The tribe's earlier dovaqs are not named                                               | —                                       | —             |
+| [[being-iqodlunkhil\|Iqodlun Khilodur]] | to the present; the year she was chosen is not recorded | Chosen by the moot at Iqod over two older men; the youngest dovaq on the central sands | [[being-iqodlunkhil\|Iqodlun Khilodur]] | single-source |
+
 ## The Builders' Kin
 
 The grass tribes hold that the lake went down into the earth and will come up again where the last of its people is buried. They say the Khilodur are those people's last kin, that they bury their dead in the dry as the builders did, and that the tribe keeps the mounds. The Khilodur lay out their dead under open sky on the dunes, faces to the sky, as every rider does, and they say so to anyone who asks. They take nothing from the mounds, and they say that too. Nobody on the steppe can say where the Khilodur look came from, and the Khilodur do not try.

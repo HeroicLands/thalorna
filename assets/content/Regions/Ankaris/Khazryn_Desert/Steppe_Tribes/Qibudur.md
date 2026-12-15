@@ -89,6 +89,13 @@ The Qibudur trade as much as they raid. A Qibudur horse-trader carries the tribe
 
 The dovaq is [[being-kodutolizqbdr|Kodutoliz Qibudur]], "horse-spear", a breeder who sold his first string at twelve and keeps the lines of the tribe's stallions by heart, back seven generations. He owes his office to the traders, whose accounts bind half the central steppe to the tribe, and he consults them before the elders.
 
+### Dovaqs
+
+| Dovaq                                      | Reign                                                  | Remembered for                                                     | Source                                     | Standing      |
+| ------------------------------------------ | ------------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------ | ------------- |
+| Not recorded                               | before Kodutoliz                                       | The tribe's earlier dovaqs are not named                           | —                                          | —             |
+| [[being-kodutolizqbdr\|Kodutoliz Qibudur]] | to the present; the year he was chosen is not recorded | Owes his office to the traders, whom he consults before the elders | [[being-kodutolizqbdr\|Kodutoliz Qibudur]] | single-source |
+
 ## The Raid
 
 In the year the Koserur wells failed, a Qibudur riding party drove off nearly a third of the Koserur horses and killed two warriors. The Qibudur call it a dry-year bargain and say they have no quarrel with the Koserur. The Koserur call it an insult they cannot yet answer. The Qibudur horse-trader [[being-kodujibunqbdr|Kodujibun Qibudur]] now holds a Koserur archer's debt and wants it repaid in information about the Koserur wells.

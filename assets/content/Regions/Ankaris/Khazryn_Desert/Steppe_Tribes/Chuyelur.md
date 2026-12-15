@@ -61,6 +61,13 @@ The Chuyelur have a dovaq and a moot like every tribe, and they have [[being-koy
 
 The dovaq is [[being-atazdovaqchylr|Atazdovaq Chuyelur]], "dusk-chief", a man of about forty whose name the singer gave him for a raid on the March's herds that every Chuyelur child can sing.
 
+### Dovaqs
+
+| Dovaq                                        | Reign                                                  | Remembered for                                      | Source                                       | Standing      |
+| -------------------------------------------- | ------------------------------------------------------ | --------------------------------------------------- | -------------------------------------------- | ------------- |
+| Not recorded                                 | before Atazdovaq                                       | The tribe's earlier dovaqs are not named            | —                                            | —             |
+| [[being-atazdovaqchylr\|Atazdovaq Chuyelur]] | to the present; the year he was chosen is not recorded | Named by the singer for a raid on the March's herds | [[being-atazdovaqchylr\|Atazdovaq Chuyelur]] | single-source |
+
 ## Raiding and Brides
 
 The Chuyelur raid the herds of the [[place-eastrnmrch|Eastern March]] in spring and the flocks of the margin tribes in any season. They take brides by raid as well, a girl carried off from a neighbor's camp, and send the bride-price after her in horses so that the taking is a marriage and not a feud. Most of the brides come from the [[affiliation-nqkhkrtrb|Naqkhakur]] to the north, who pay ransom when they can, and two springs ago a Naqkhakur herder killed a Chuyelur raider at a clay pan. The two tribes have been at blood-feud since, and the singer has sung the dead raider's name at every fire.

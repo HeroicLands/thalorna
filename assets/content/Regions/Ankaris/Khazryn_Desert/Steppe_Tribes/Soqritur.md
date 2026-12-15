@@ -70,6 +70,13 @@ The moot chooses the dovaq, and the dovaq holds both laws and judges by the ride
 
 The dovaq is [[being-sqrtlnsqrtr|Soqritlun Soqritur]], "fish", a woman of about forty who speaks the village's Velanthian as well as her own tongue.
 
+### Dovaqs
+
+| Dovaq                                     | Reign                                                   | Remembered for                                         | Source                                    | Standing      |
+| ----------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------ | ----------------------------------------- | ------------- |
+| Not recorded                              | before Soqritlun                                        | The tribe's earlier dovaqs are not named               | —                                         | —             |
+| [[being-sqrtlnsqrtr\|Soqritlun Soqritur]] | to the present; the year she was chosen is not recorded | Chosen by the moot for her judgment in the riders' law | [[being-sqrtlnsqrtr\|Soqritlun Soqritur]] | single-source |
+
 ## Feuds
 
 The Soqritur are rivals of the [[affiliation-vrkrtrb|Vurakur]], their neighbors to the south, who take a yearly silver from the frontier communities and hold that every community on that stretch is theirs to ask. The village pays the Soqritur and nobody else, and the Soqritur have twice turned the Vurakur silver-rider back from the river.

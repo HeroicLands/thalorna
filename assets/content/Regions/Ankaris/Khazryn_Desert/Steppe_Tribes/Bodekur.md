@@ -68,6 +68,13 @@ The moot chooses the dovaq from any line, and the dovaq leads the tribe in every
 
 The dovaq is [[being-bodeklunbodekr|Bodeklun Bodekur]], "owned water", a woman of fifty-five who can say the Word as well as its keeper.
 
+### Dovaqs
+
+| Dovaq                                      | Reign                                                   | Remembered for                                | Source                                     | Standing      |
+| ------------------------------------------ | ------------------------------------------------------- | --------------------------------------------- | ------------------------------------------ | ------------- |
+| Not recorded                               | before Bodeklun                                         | The tribe's earlier dovaqs are not named      | —                                          | —             |
+| [[being-bodeklunbodekr\|Bodeklun Bodekur]] | to the present; the year she was chosen is not recorded | Chosen by the moot for her memory of the Word | [[being-bodeklunbodekr\|Bodeklun Bodekur]] | single-source |
+
 ## Feuds
 
 The Bodekur and the Guredur both mark [Jibun]{.name data-type="place/site"}, "the debt", a deep well in the sands between their ranges. The Guredur cut their mark on it while the Bodekur were away. The Bodekur cut theirs over the Guredur's when they came home, the Guredur cut theirs back over the Bodekur's, and blood has been owed both ways since. The Word prices a killing between Bodekur; it says nothing about a killing by a Guredur, and the tribe answers those with blood.
