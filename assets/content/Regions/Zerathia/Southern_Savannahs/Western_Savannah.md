@@ -23,6 +23,8 @@ The Western Savannah is the dry half of the herd-country without kings: the gras
 
 It is the western and southwestern part of the [[place-sthrnsvnhs|Southern Savannahs]], and it is remembered for its water, which is scarce, and its painted caves, which look older than any living tradition.
 
+The herd-country's rule holds here with no one to soften it: where no king answers for the wells, whoever keeps the water through a dry year is the one every other clan must deal with.
+
 ## The Land {#the-land}
 
 The country changes as a traveler goes west and south from the Ruwozi pans. Nearest Ruwozi country lies the grass beyond the pans. Rain is seasonal and unreliable, and the great herds pass through twice a year on their migrations.
