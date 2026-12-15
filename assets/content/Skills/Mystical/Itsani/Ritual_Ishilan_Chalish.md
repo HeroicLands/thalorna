@@ -17,7 +17,7 @@ sohl:
 ## Ritual: Ish'ilan Ch'alish
 
 Working
-: [The Reckoning]{.name data-type="lore/custom"}, the computation of where the planets of the Tq'an count meet and part, from which the Reckoner of Conjunctions issues the opened and closed days to every other branch. At a smaller scale it is the prediction an astronomer derives from the record and stakes his name on: an eclipse, a conjunction, the hour of a solstice, worked so that it holds
+: [[mysticalability-itsreckoning|The Reckoning]], the computation of where the planets of the Tq'an count meet and part, from which the Reckoner of Conjunctions issues the opened and closed days to every other branch. At a smaller scale it is the prediction an astronomer derives from the record and stakes his name on: an eclipse, a conjunction, the hour of a solstice, worked so that it holds
 
 Position
 : The instant of a conjunction, read against the Ish'ilan count of the fixed stars and the Tq'an count of the planets. The great festivals that mark the ages fall in the stellar count, and the observatory's night watches are kept whether or not anything is expected

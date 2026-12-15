@@ -96,7 +96,7 @@ Its name joins _ish'ilan_, a star and the count of the fixed stars, with _sh'ulu
 
 ## The Working
 
-The Star House enables. It speaks one working, the reckoning of [[skill-ixilanchalix|Ritual: Ish'ilan Ch'alish]], a few drops of blood on the page at the instant of a conjunction, and it speaks that working more often than any other body speaks any working at all. Everything else it does is arithmetic.
+The Star House enables. It speaks one working, [[mysticalability-itsreckoning|The Reckoning]], a few drops of blood on the page at the instant of a conjunction, and it speaks that working more often than any other body speaks any working at all. Everything else it does is arithmetic.
 
 A day-table is the four counts joined. The **Ts'obanal** of the house each carry one count forward: the sun's year, the 260 days, the moon, the fixed stars. A **Table-Maker** joins their figures into one table for one city, because a city's sighting lines and its sacred peak set its counts apart from its neighbors' by a small, fixed amount. The finished table names, for each day of the coming twenty-day months, which of the Ten it is opened to and which it is closed to. The First of the Star House signs it, the **Master of the Cords** has it knotted into _k'otsel_ cord, and the Speaking Road carries it to the city, where the Reckoner checks it against his own stones and issues it.
 

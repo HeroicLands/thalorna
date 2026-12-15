@@ -12,6 +12,7 @@ data: {banner: packagebuild-none-image-mysticalabilitybnr}
 
 Arcane incantations are divided by tradition.
 
+- [[lore-chumtsena|Ch'um Ts'ena]]
 - [[lore-khelunulekha|Khelunu Lekhau]]
 - [[lore-wanduo|Wandwo]]
 - [[affiliation-zemorhodhis|Zemor Hodhis]]
@@ -202,7 +203,7 @@ ORDER BY name.full COLLATE NOCASE
 
 ## Itsani Day-Table Workings
 
-The set forms listed here are spoken with [[skill-speaking|Speaking]] or with their branch's ritual skill, each where and when its form allows. A working at a city's scale is described under [[mysticalability-itsgreatworkings|Great Workings]].
+The set forms listed here are spoken with [[skill-speaking|Speaking]], each where and when its form allows, and the branch a priest serves decides which of them he is taught. Each branch's ritual skill is its worship of its god. A working at a city's scale is described under [[mysticalability-itsgreatworkings|Great Workings]].
 
 ```sql
 SELECT address.slug AS _ref,
@@ -216,7 +217,7 @@ ORDER BY name.full COLLATE NOCASE
 
 ## Ritual Action
 
-```sql
+```sql {allow-empty=true}
 SELECT address.slug AS _ref,
        name.full    AS "Name",
        description  AS "Description"

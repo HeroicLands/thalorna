@@ -15,7 +15,7 @@ sohl: {system: {assocSkillCode: speaking, masteryLevelBase: 0, levelBase: 2}}
 
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-In [[lore-chumtsena|Ch'um Ts'ena]] a working has two scales. A priest who calls rain on one field, binds one vow or blesses one caravan pays from his own account and draws on nothing else. A great working pays from what the whole city has given: a storm brought onto a city's fields, the serpent bound for a season, the sun held to its road at the winter solstice. Nothing is improvised at a city's scale either. A great working is not a larger form drafted for the occasion; it is the branch's set form spoken by more priests, for longer and at a greater price, in stages its codices fix.
+In [[lore-chumtsena|Ch'um Ts'ena]] a working has two scales. A priest who [[mysticalability-itsraincall|calls rain]] on one field, [[mysticalability-itsvowbind|binds one vow]] or [[mysticalability-itstravelbless|blesses one caravan]] pays from his own account and draws on nothing else. A great working pays from what the whole city has given: a storm brought onto a city's fields, the serpent bound for a season, the sun held to its road at the winter solstice. Nothing is improvised at a city's scale either. A great working is not a larger form drafted for the occasion; it is the branch's set form spoken by more priests, for longer and at a greater price, in stages its codices fix.
 
 A great working is spoken with the [[skill-speaking|Speaking]] skill. This account describes how the priesthood understands its own practice; it decides nothing about how another tradition's magic works.
 
@@ -31,9 +31,9 @@ The Binding of the Return
 : holds the sun to its road at the winter solstice, the first day of Ch'ulikal, when the sun's year opens. The Keeper of the Binding speaks it with the Ts'enmah, and it spends from the city's whole account, so a city in deficit at the year's close goes into the solstice afraid. It belongs to [[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]].
 
 The Moon Water
-: the blessing of every well, spring, reservoir and sacred pool of a city in a single night, on the first full moon of the rains, by the Master of the Moon Water of [[affiliation-xaqikhanal|Faith of Shaq'ik Ha'nal]] and her procession, so that the water stays clean through the year. It is paid in water carried far and poured, and a working paid in that coin, or in the work [[lore-piqalkulqatdty|P'iqal Kul'qat]] takes or the words [[lore-naliktzuqaldty|Nal'ik Ts'uqal]] takes, cannot draw a city into deficit.
+: the blessing of every well, spring, reservoir and sacred pool of a city in a single night, on the first full moon of the rains, by the Master of the Moon Water of [[affiliation-xaqikhanal|Faith of Shaq'ik Ha'nal]] and her procession, so that the water stays clean through the year. It is paid in water carried far and poured, and a working paid in that coin, or in the work [[lore-piqalkulqatdty|P'iqal Kul'qat]] takes or the words [[lore-naliktzuqaldty|Nal'ik Ts'uqal]] takes, cannot draw a city into deficit. Its lesser form, at one patient's scale, is [[mysticalability-itswaterheal|Water Healing]].
 
-Every great working's price reaches its god through the flame of [[affiliation-kayikchalix|Faith of K'ayik Ch'alish]]. In the priesthood's teaching an offering that is not burned has not been delivered, so the fire-keepers' feeding is the act by which a city's payment arrives.
+Every great working's price reaches its god through the flame of [[affiliation-kayikchalix|Faith of K'ayik Ch'alish]]. In the priesthood's teaching an offering that is not burned has not been delivered, so the fire-keepers' feeding, [[mysticalability-itsfeedflame|The Feeding of the Flame]], is the act by which a city's payment arrives.
 
 ## The City's Account
 
@@ -64,7 +64,7 @@ No stage is spoken on a closed day, and no stage can be hurried: in the priestho
 The rains are late. The city's account stood in surplus at the last announcement, and its table opens the coming days to the storm.
 
 One field
-: before the city acts, a Ch'alishbal of the water-priests calls rain on one field on a day opened to the storm. He pays from his own account and draws on nothing else. This is a set form at a priest's scale, not a great working, and rain on one field does nothing for the city's.
+: before the city acts, a Ch'alishbal of the water-priests calls rain on one field on a day opened to the storm. He pays from his own account and draws on nothing else. This is the set form [[mysticalability-itsraincall|Rain-Calling]] at a priest's scale, not a great working, and rain on one field does nothing for the city's.
 
 The first stage, the routine calling
 : the **Master of the Rain-Calling** leads a short procession up the highest pyramid, sets the archaic chant and pours the sacred water. The water-priests pay from their own account and with the water they pour, and the city's account is untouched. From the street it is the ordinary procession of the dry months. A city in deficit can still speak this stage, since it draws nothing from the city.

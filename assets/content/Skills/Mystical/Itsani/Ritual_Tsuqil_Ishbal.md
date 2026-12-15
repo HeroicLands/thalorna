@@ -17,7 +17,7 @@ sohl:
 ## Ritual: Ts'uqil Ish'bal
 
 Working
-: [The Recitation of the Trials]{.name data-type="lore/custom"}, spoken over the newly dead through the night after death, naming each chamber of [[place-chaltzumaq|Ch'al Ts'umaq]] in the order the soul will meet it and each deception in the order it will be offered. A soul recited for correctly passes through. A misspoken line, or a recitation in the wrong form for the night, delays it or strands it among the ts'uqilob. At each turning of the moon the [Taq'tsuqalil]{.name data-type="lore/custom"}, the Calling of the Dead, speaks the names of everyone lost since the last turning at the sacred pools
+: [[mysticalability-itsrecitation|The Recitation of the Trials]], spoken over the newly dead through the night after death, naming each chamber of [[place-chaltzumaq|Ch'al Ts'umaq]] in the order the soul will meet it and each deception in the order it will be offered. A soul recited for correctly passes through. A misspoken line, or a recitation in the wrong form for the night, delays it or strands it among the ts'uqilob. At each turning of the moon the [Taq'tsuqalil]{.name data-type="lore/custom"}, the Calling of the Dead, speaks the names of everyone lost since the last turning at the sacred pools
 
 Position
 : Death keeps no calendar, so the funerary codices hold a form of the recitation for each night of the Ts'uqal count, and the death-walkers learn all thirty. The night of the moon on which a person dies decides which is said. The Calling falls at the dark of the moon, when the count turns

@@ -96,7 +96,7 @@ The Blood-Workers make the workings portable. A city's greatest workings wait on
 
 **The captives.** In a city, a warrior's vow over a captive is received by the Dedicator of Captives and the captive waits for a festival. In the field, the band's **Dedicator of the Field** receives the vow on the spot and assigns the captive to a working the band will speak on its next opened day. A band that has taken well can bring a storm onto the next field days ahead of the battle. A band that has killed where it could have taken has nothing to bring.
 
-The workings a band spends are the ones a city spends, in set forms learned whole at Ishtal'hun: the rain-calling and the storm of [[skill-puqilchaqun|Ritual: P'uqil Ch'akun]], the binding of vows of [[skill-tzenultqan|Ritual: Ts'en'ul Tq'an]], the traveler's blessing of [[skill-xilanixlan|Ritual: Shilan Ish'lan]]. Each band marches with a death-walker of [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]] lent from the city, because soldiers who know they will be recited for climb a stair they would not otherwise climb.
+The workings a band spends are the ones a city spends, in set forms learned whole at Ishtal'hun and spoken with [[skill-speaking|Speaking]]: the rain-calling and the storm of [[mysticalability-itsraincall|Rain-Calling]], the binding of vows of [[mysticalability-itsvowbind|Binding a Vow]], the traveler's blessing of [[mysticalability-itstravelbless|Traveler's Blessing]]. Each band marches with a death-walker of [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]] lent from the city, because soldiers who know they will be recited for climb a stair they would not otherwise climb.
 
 ## Recruitment
 

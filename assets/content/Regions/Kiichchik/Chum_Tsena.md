@@ -12,7 +12,7 @@ data: {packFolder: kiichchik}
 
 "Nothing is worked on a day nobody has opened," the Master of Initiates tells each year's Tq'an'ik on the morning they are admitted. "You will learn the words for ten years. The words are the easy part." The rest of the training is the consequence of that warning.
 
-**Ch'um Ts'ena**, the Speaking of the Day, is the [[affiliation-itsanpnthn|Itsani Pantheon]] priesthood's account of how a working is made. Its name joins _ch'um-_, to speak, with _ts'ena_, the day. It is not a school beside the temple, and it has no mages of its own: it is what the one priesthood of [[place-kiichchik|Kì'ìch'chik Continent]] knows about the power its rites carry, taught to every Ch'alishbal as part of the calendar. Its grammar is the calendar, its scale is the blood-ledger, and its proof is the arithmetic of the observatories. Its newer set forms are spoken with the [[skill-speaking|Speaking]] skill, and its older day-workings name their branch's ritual skill.
+**Ch'um Ts'ena**, the Speaking of the Day, is the [[affiliation-itsanpnthn|Itsani Pantheon]] priesthood's account of how a working is made. Its name joins _ch'um-_, to speak, with _ts'ena_, the day. It is not a school beside the temple, and it has no mages of its own: it is what the one priesthood of [[place-kiichchik|Kì'ìch'chik Continent]] knows about the power its rites carry, taught to every Ch'alishbal as part of the calendar. Its grammar is the calendar, its scale is the blood-ledger, and its proof is the arithmetic of the observatories. Its set forms are spoken with the [[skill-speaking|Speaking]] skill, and each branch keeps its own ritual skill for the worship of its god.
 
 ### The Same Potential, Cut by Time
 
@@ -100,7 +100,7 @@ The priesthood teaches that no working can be spoken into that day, because no g
 - [[affiliation-itsanpnthn|Itsani Pantheon]]—the Ten and the one priesthood that serves them
 - [[affiliation-ixilanchalix|Faith of Ish'ilan Ch'alish]]—the observatories and the Reckoner of Conjunctions
 - [[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]]—the solstices and the Warden of the Debt
-- [[skill-speaking|Speaking]] and [[mysticalability-itsgreatworkings|Great Workings]]—the skill of the newer set forms, and the city-scale workings
+- [[skill-speaking|Speaking]] and [[mysticalability-itsgreatworkings|Great Workings]]—the skill of the set forms, and the city-scale workings
 - [[affiliation-tzumaqkalanil|Ts'umaq K'alanil]]—the heresy that speaks without a day
 - [[lore-khelunulekha|Khelunu Lekhau]] and [[affiliation-zemorhodhis|Zemor Hodhis]]—the same potential, cut by function and by substance
 - [[doc-magictruth#frameworks-the-plurality-of-coherent-grammars|The Truth of Magic]]—the metaphysics beneath every framework
