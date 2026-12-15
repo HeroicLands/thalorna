@@ -31,7 +31,7 @@ The clans of the fjord bring him their hunting quarrels, and the village of [[pl
 ## Hooks {#hooks}
 
 - **A refused stand.** Gnarthorv Snarvaruk refuses guests when the season or the ground demands it. A party whose patron has promised a stand that must be left has to carry the refusal back to Lady Nulthira.
-- **The fjord's quarrel.** The clans of the fjord bring him their hunting quarrels. A party that arrives with one finds him at the manor or in the village below, and finds that he rules on it in the lady's name.
+- **The fjord's quarrel.** A party that arrives with a hunting quarrel from the clans of the fjord finds him at the manor or in the village below, and finds that he rules on it in the lady's name.
 
 ## See Also {#see-also}
 

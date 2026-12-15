@@ -64,7 +64,7 @@ A [[affiliation-hrafanvar|Hrafanvar]] shipwright killed the boy. The Hrafanvar o
 
 ## The Crown in the Howe
 
-The Grimvar keep [[miscgear-crwnwyrm|the Crown of the Wyrm]] in a howe at Braldheim. Their tellers say a _landormur_ lies beneath it and warms the chamber, and that one man who went down thought the Crown looked back at him. They read the guardian as a sign that the Crown is more than a king's ornament. The Hrafanvar read the same story the other way and say fear, not piety, keeps the Grimvar from wearing it.
+One man who went down, the tellers add, thought the Crown looked back at him. They read the guardian as a sign that the Crown is more than a king's ornament. The Hrafanvar read the same story the other way and say fear, not piety, keeps the Grimvar from wearing it.
 
 ## At a Glance
 
