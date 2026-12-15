@@ -24,7 +24,7 @@ Use Palnebris as the model of a **manor run for a single high-value crop**.
 
 ## The Manor
 
-- **Demesne.** Some forty hectares of terrace, almost all orchard, worked by labor services and—at
+- **Demesne.** About a hundred acres of terrace, almost all orchard, worked by labor services and—at
   harvest—by hired hands the manor cannot do without.
 - **Tenancies.** Around fifty holdings, most of them small terrace strips. Rent is paid in fruit,
   reckoned at the grading table's marks, which means a tenant's rent depends on a stranger's judgment
