@@ -3,7 +3,7 @@ shortcode: polities
 name: {full: Polities}
 type: doc
 subType: reference
-description: Every state, kingdom, empire, tribe and other political body of Thalorna, land by land, with its people where its note states one.
+description: Every state, kingdom, empire, tribe and other political body of Thalorna, land by land, with the people of each.
 tags: [draft]
 data: {banner: null}
 ---
@@ -31,7 +31,7 @@ A polity is a body that rules: an empire, a kingdom, a city-state, a league of c
 
 ## Polities, land by land {#by-land}
 
-Each polity is listed under every land where its seat, its range or a place it governs lies, so one that crosses a border appears under both. A polity placed in none of these lands comes last under Other places. The People column names the people the polity's note gives it, and is blank where the note gives none. A polity whose note is kept for the Game Master alone is not listed here.
+Each polity is listed under every land where its seat, its range or a place it governs lies, so one that crosses a border appears under both. A polity placed in none of these lands comes last under Other places. The People column names the people the polity's note states, or else the one its parent bodies or the places it rules share. A polity whose note is kept for the Game Master alone is not listed here.
 
 ```sql {section-level=3}
 WITH RECURSIVE edges(child, parent) AS (
