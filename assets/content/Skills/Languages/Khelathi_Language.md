@@ -8139,14 +8139,14 @@ data:
   retired:
     - {form: Gar-Meglay, instead: Gar-Meglai, why: closing ay is not a spelling}
     - {form: Chelsuk, instead: Chelsur, why: "ends in none of a vowel, n, t, s, r, l, z or th"}
-    - {form: Wal'Enrauqo, instead: Wal'Enraku, why: a house name that does not end in `-u`}
+    - {form: Wal'Enrauqo, instead: Wal'enraku, why: a house name that does not end in `-u`}
     - {form: athen, instead: thelqen, why: the name of a god from outside the setting}
-    - {form: Athen'Uqa, instead: Thelqen'Uqa, why: the name of a god from outside the setting}
+    - {form: Athen'Uqa, instead: Thelqen'uqa, why: the name of a god from outside the setting}
     - {form: Magu-Athen, instead: Magu-Thelqen, why: the name of a god from outside the setting}
     - form: Khelut-Athen
       instead: Khelut-Thelqen
       why: the name of a god from outside the setting
-    - {form: Âthen'Rêlu, instead: Thelqen'Relu, why: the name of a god from outside the setting}
+    - {form: Âthen'Rêlu, instead: Thelqen'relu, why: the name of a god from outside the setting}
     - {form: lagar, instead: mazgar, why: a real word}
     - {form: lagaru, instead: mazgaru, why: a real word}
     - {form: Uznêra, instead: Uzn'era, why: "one of the Twelve, written without its pause"}
@@ -8474,7 +8474,7 @@ Khelathi is spoken by an estimated 8-12 million people across the Khelathi Empir
 
 Khelathi is the old river-speech of the temples. It is heavy with _q_ and _z_ and the catch of the apostrophe.
 
-**The vowels.** _a_, _e_ and _u_ lead. _au_ opens sacred names, as in _Au'Khelathu_.
+**The vowels.** _a_, _e_ and _u_ lead. _au_ opens sacred names, as in _Au'khelathu_.
 
 **The consonants.** _q_, _z_, _l_, _kh_, _ch_, _g_, _t_, _n_, _m_ and _w_. The apostrophe marks the catch in the throat, at the seam of a compound and before a vowel. _ch_ is one sound, as in "church", and opens a word as freely as _kh_ does.
 
@@ -8516,7 +8516,7 @@ Voiced
 
 **Liquids & Semi-vowels:** l, r, w, y
 
-**Distinctive Glottal:** the catch, a glottal stop that is phonemically significant. The spelling writes it with an apostrophe. Khelathi-zethu writes it as a sign of its own. Qalezu writes a catch before a consonant as three reed dabs in a triangle over that consonant, and keeps a catch sign of its own only where no consonant follows, as at the end of _Uqa'a_ or the start of _Au'Khelathu_.
+**Distinctive Glottal:** the catch, a glottal stop that is phonemically significant. The spelling writes it with an apostrophe. Khelathi-zethu writes it as a sign of its own. Qalezu writes a catch before a consonant as three reed dabs in a triangle over that consonant, and keeps a catch sign of its own only where no consonant follows, as at the end of _Uqa'a_ or the start of _Au'khelathu_.
 
 **Gemination:** Double consonants appear frequently and carry grammatical weight (particularly in verbal and nominal derivations).
 
@@ -8538,8 +8538,8 @@ Khelathi distinguishes three cardinal vowels, each with short and long variants:
 particularly in nominal and verbal inflections.
 
 **The catch is written with an apostrophe, at the seam of a compound and before a
-vowel.** It stands between a consonant and a vowel (`Weth'ur`, `Zu'Gezaru`),
-between the parts of a compound (`Gar'Loru`) and between two vowels (`Qe'aret`),
+vowel.** It stands between a consonant and a vowel (`Weth'ur`, `Zu'gezaru`),
+between the parts of a compound (`Gar'loru`) and between two vowels (`Qe'aret`),
 and it gives a word a pause where a reader expects a consonant. That pause is what
 a sacred or lineage name has and an ordinary one lacks—`Qe'aret` and `Saq'aru`
 pause; `Mani` and `Dari` do not. A word that begins with a vowel carries no
@@ -9008,7 +9008,7 @@ FROM words WHERE language = 'thalorna-note-skill-khelathlng' AND field = 'Doing'
 
 ### The hunt and its offices
 
-The sacred hunt of _Zeghet'Nelgu_ has its own words. The beasts are _zagul_ the crocodile, _igelzut_ the hippopotamus and _igelqat_ the river cat; the gear is _zugel_ a harpoon, _shenulet_ a net, _tulaz_ a bow and _shebigel_ a reed boat. _Nelgat_ is an offering and _nelgu_ a mighty one; _zeghetar_ is a hunter.
+The sacred hunt of _Zeghet'nelgu_ has its own words. The beasts are _zagul_ the crocodile, _igelzut_ the hippopotamus and _igelqat_ the river cat; the gear is _zugel_ a harpoon, _shenulet_ a net, _tulaz_ a bow and _shebigel_ a reed boat. _Nelgat_ is an offering and _nelgu_ a mighty one; _zeghetar_ is a hunter.
 
 An office is an agent in _-ar_ and, where it holds something, elu and what it holds, as every construct does. The harpooner is _zugelar_ and the bearer is _tuqal_. The butcher of the offering is _tegular elu nelgat_, the one who divides the take. The keeper of the charter is _lagathar elu qathur_, and the scout of the marshes is _mazelar elu shebazet_, the same _mazelar_ that is a surveyor. The boat-steerer is the _igelar_, the boatman.
 
@@ -9039,14 +9039,14 @@ Every Khelathi name is held to be a sacred utterance that carries a divine princ
 **The pause is the register.** A god, a throne, a great institution or a house
 carries a glottal hiatus between two vowels, or a seam before a vowel. An
 ordinary personal name carries neither, and a reader hears the difference without
-being told: `Qe'aret` and `Reth'el'Leru` pause, `Aguri` and `Khelemur` do not.
+being told: `Qe'aret` and `Reth'el'leru` pause, `Aguri` and `Khelemur` do not.
 
 So a name states a standing before it states anything else, and the standing
 decides what follows the given name.
 
 | Standing                                                    | How a person is named                     | Example                              |
 | ----------------------------------------------------------- | ----------------------------------------- | ------------------------------------ |
-| `Iru'palu`, `Zabu`, `Zemelu`, priestly and scribal lineages | given + house                             | `Rethute Reth'el'Leru`               |
+| `Iru'palu`, `Zabu`, `Zemelu`, priestly and scribal lineages | given + house                             | `Rethute Reth'el'leru`               |
 | `Zelar`                                                     | given + `ez` + place, village or district | `Aguri ez Zileti`, `Khelemur ez Iku` |
 | Bondsman                                                    | given + `ez` + the estate that holds him  | `Gezebari ez Lut-Psaqa`              |
 | Outcast, `Name Struck`                                      | given alone                               | `Ahmuze`, and nothing after it       |
@@ -9088,7 +9088,7 @@ to a near name names nobody the archive holds.
 and the apprentice who lives under his roof. They are the people whose promises go
 unentered, and the near name goes unentered for the same reason. Between strangers
 it claims a tie that does not exist. A title always takes the given name:
-`Thaz'Lekhau Anlaghafu`, never the near name after the title.
+`Thaz'lekhau Anlaghafu`, never the near name after the title.
 
 ### Naming Patterns
 
@@ -9114,7 +9114,7 @@ it claims a tie that does not exist. A title always takes the given name:
 - Often include hieratic epithets or divine titles
 - May reference the location of the family shrine or primary temple affiliation
 - Carry the collective _-u_: a house is named as the people of its founder, its shrine or its land, so the plural is what a reader hears at the end of every one
-- Examples: _Qar'kuzu_ (house of the balance, on `Qar`), _Zu'Zekenu_ (land of the ancestral realm), _Gar'Anlaghau_ (house of the living)
+- Examples: _Qar'kuzu_ (house of the balance, on `Qar`), _Zu'zekenu_ (land of the ancestral realm), _Gar'anlaghau_ (house of the living)
 
 ### Titles and Epithets
 
@@ -9131,16 +9131,16 @@ consonant it takes the linking `el`, as a house name does.
 
 | Throne name      | Built from               | Sense                   |
 | ---------------- | ------------------------ | ----------------------- |
-| `Amqel'Uqa`      | `amqel` + `Uqa`          | beloved of the sun-lord |
-| `Zab'Uzner`      | `zab` + `Uzner`          | lord of the healer      |
-| `Anlagh'Uqa`     | `anlagh` + `Uqa`         | life of the sun-lord    |
-| `Gez'el'Qar`     | `gez` + `el` + `Qar`     | enduring in order       |
-| `Legir'el'Retha` | `legir` + `el` + `Retha` | fair in knowledge       |
-| `Kuz'el'Psaqa`   | `quz` + `el` + `Psaqa`   | strong in the making    |
+| `Amqel'uqa`      | `amqel` + `Uqa`          | beloved of the sun-lord |
+| `Zab'uzner`      | `zab` + `Uzner`          | lord of the healer      |
+| `Anlagh'uqa`     | `anlagh` + `Uqa`         | life of the sun-lord    |
+| `Gez'el'qar`     | `gez` + `el` + `Qar`     | enduring in order       |
+| `Legir'el'retha` | `legir` + `el` + `Retha` | fair in knowledge       |
+| `Kuz'el'psaqa`   | `quz` + `el` + `Psaqa`   | strong in the making    |
 
 **A throne name is used again, and the king-lists number its bearers across the
-whole list rather than within one house.** `Zab'Uzner` II reigned nearly two
-thousand years after the first `Zab'Uzner`, in a house that had no tie to his.
+whole list rather than within one house.** `Zab'uzner` II reigned nearly two
+thousand years after the first `Zab'uzner`, in a house that had no tie to his.
 
 A founder may keep his own given name as his throne name, seamless as it was, and
 the house after him keeps it in his honor. Every Gar-Au of the reigning house has
@@ -9153,8 +9153,8 @@ of body it is, the **work** it does or the **name** it is founded on, and whose
 it is.
 
 ```
-Lin'Zethu elu Au'Khelathu     the scribes' guild of the Empire
-Lin'Melnu elu Galezkara       the smiths' guild of Galezkara
+Lin'zethu elu Au'khelathu     the scribes' guild of the Empire
+Lin'melnu elu Galezkara       the smiths' guild of Galezkara
 ```
 
 The head-word is the part a listener parses first, and it is the part that says
@@ -9162,35 +9162,35 @@ whether the body is a trade, a household, a priesthood or a court.
 
 | Head-word | What it names                           | Example                         |
 | --------- | --------------------------------------- | ------------------------------- |
-| _Gar-_    | a house: a family, a lineage, an office | _Gar-Sa'Akutu_, _Gar-Meglai_    |
-| _Lin'_    | a sworn body of a trade                 | _Lin'Githar_, the weavers       |
+| _Gar-_    | a house: a family, a lineage, an office | _Gar-Sa'akutu_, _Gar-Meglai_    |
+| _Lin'_    | a sworn body of a trade                 | _Lin'githar_, the weavers       |
 | _Lut-_    | a mansion: a god's temple, or an estate | _Lut-Uzn'era_, _Lut-Mulu_       |
-| _Lem'_    | an order, the servants of a god         | _Lem'Thuba'i_                   |
-| Genzet'   | a court or council                      | _Genzet'Uzn'era_                |
-| _Zab'_    | the lords of a thing                    | _Zab elu Au'Khelathu_           |
-| _Zeghet'_ | a company that goes out                 | _Zeghet'Nelgu_, the sacred hunt |
+| _Lem'_    | an order, the servants of a god         | _Lem'thuba'i_                   |
+| Genzet'   | a court or council                      | _Genzet'uzn'era_                |
+| _Zab'_    | the lords of a thing                    | _Zab elu Au'khelathu_           |
+| _Zeghet'_ | a company that goes out                 | _Zeghet'nelgu_, the sacred hunt |
 
 **The linking word is elu.** It is the same element that links the halves of a
-clan name—_Uqa'el'Leru_, the Uqa of Leru—standing free between a body and
+clan name—_Uqa'el'leru_, the Uqa of Leru—standing free between a body and
 whatever holds it. What follows elu is a realm, a city, a god or a house:
-_elu Au'Khelathu_ for a body chartered across the Empire, _elu Galezkara_ for
-one that answers to a single city, _elu Reth'Sa'ar_ for one attached to a
+_elu Au'khelathu_ for a body chartered across the Empire, _elu Galezkara_ for
+one that answers to a single city, _elu Reth'sa'ar_ for one attached to a
 temple.
 
-**The same trade in two places is two bodies, not one.** _Lin'Melnu elu
-Au'Khelathu_ is the imperial guild of metalworkers, chartered by the Gar-Au and
-holding across every selat; _Lin'Melnu elu Galezkara_ is the smiths of the
+**The same trade in two places is two bodies, not one.** _Lin'melnu elu
+Au'khelathu_ is the imperial guild of metalworkers, chartered by the Gar-Au and
+holding across every selat; _Lin'melnu elu Galezkara_ is the smiths of the
 capital, who answer to their own masters and to the city. A smith may belong to
 both, to one, or to neither, and which he names when asked says a great deal
 about him.
 
 **A god's establishments share his name and differ by head-word.** The temple of
-Uzn'era is _Lut-Uzn'era_; the priesthood serving in it is _Lem'Uzn'era_; the
-council that governs its holdings is _Genzet'Uzn'era_. A speaker who says the
+Uzn'era is _Lut-Uzn'era_; the priesthood serving in it is _Lem'uzn'era_; the
+council that governs its holdings is _Genzet'uzn'era_. A speaker who says the
 wrong one has said something else entirely, and the distinction matters in any
 dispute over property, since the three hold different things.
 
-**A house is _Gar-_ whether the tie is blood or office.** _Gar-Sa'Akutu_ is a
+**A house is _Gar-_ whether the tie is blood or office.** _Gar-Sa'akutu_ is a
 family; _Gar-Meglai_ is the frontier command; _Gar-Gezanu_ is the service that
 collects the Gar-Au's dues. What they share is that each has a head who answers
 for it, which is what the head-word asserts.
@@ -9215,7 +9215,7 @@ These name what a body does, and stand between the head-word and elu.
 | _lemzabu_ | a great house's steward   | _qethar_  | the old way, traditionalists |
 
 Several are the ordinary word doing double duty: gezan is a weight of metal
-before it is a debt, so _Lin'Gezan_ is heard as "the guild of the weighing" and
+before it is a debt, so _Lin'gezan_ is heard as "the guild of the weighing" and
 only then as the collectors; _mazgar_ is a measure of grain, so the merchants who
 deal only in volume are _Mazgaru_ whatever they think of the name. _zaglu_ is the
 funerary figure, which is why the toymakers carry it and why the trade is
@@ -9229,7 +9229,7 @@ such doublets, kept because the temples attest the weights and write their
 records in the sacred hand.
 
 **Foreigners keep their own word and put it after.** A Vilérian factor writes
-_Lin'Zethu elu Au'Khelathu_ in a contract and says "the Scribes' Guild" in the
+_Lin'zethu elu Au'khelathu_ in a contract and says "the Scribes' Guild" in the
 tavern, and both are understood. A Khelathi doing business abroad does the same
 in reverse, which is how the trade tongues along the coast came by the words.
 
@@ -9449,104 +9449,104 @@ in reverse, which is how the trade tongues along the coast came by the words.
 
 ### Clan or Tribe Names
 
-- Azlet'Kutu
-- Azlet'Ralu
-- Akhelo'Naru
-- Thelqen'Relu
-- Amralo'Methu
-- Akun'Rasheku
-- Anlaghet'Zaru
-- Anlaghe'Relu
-- Anlagh'Khelesu
-- Anlagh'Zeketu
-- Azu'Qehetu
-- Azeret'Mulu
-- Zin'el'Relu
-- Zin'Lepau
-- Zin'Gatau
-- Balene'Reku
-- Gezedu'Garu
-- Gezer'Kuru
-- Gez'Aqeu
-- Gez'Gathu
-- Geze'el'Anlaghu
-- Qelt'Leru
-- Qelt'Gultau
-- Qelt'Lefetu
-- La'Girau
-- Let'Lerau
-- Let'Rethetu
-- Let'Thariu
-- Let'Gerau
-- Iku'Iqenu
-- Ithu'Gataku
-- Igu'Maathu
-- Igu'Thisu
-- Itha'Letu
-- Iqe'Leru
-- Iuthi'Gehtiu
-- Geza'Uzu
-- Gul'el'Khosetu
-- Gul'Loruru
-- Gul'Zekeru
-- Gul'Zekhenu
-- Gul'Zetu
-- Gul'Thaketu
-- Khelemu'Gathau
-- Qelt'Agetu
-- Mathu'Gehru
-- Malu'Shegatu
-- Malu'Thenoru
-- Meku'Girahu
-- Meku'Qeru
-- Meku'Lefru
-- Meku'Gataru
-- Amqelu'Gatau
-- Melu'Khelariu
-- Zab'Anlethu
-- Les'Leretu
-- Le'Kheleshu
-- Lisubu'Iqiu
-- Gar'Anlaghau
-- Gar'Labeu
-- Gar'Loru
-- Gar'Raku
-- Gar'Ga'Athu
-- Uqa'Qerahu
-- Reth'el'Leru
-- Reth'el'Qetu
-- Reth'el'Khelensu
-- Reth'el'Kheletu
-- Sa'Akutu
-- Sa'Aqethu
-- Sa'Muku
-- Sa'Gathau
-- Sa'Lethetu
-- Uzner'Au
-- Zeku'Maku
-- Zet'Maathu
-- Shathu'Egu
-- Shathu'uthu'Uku
-- Shathu'Kheleru
+- Azlet'kutu
+- Azlet'ralu
+- Akhelo'naru
+- Thelqen'relu
+- Amralo'methu
+- Akun'rasheku
+- Anlaghet'zaru
+- Anlaghe'relu
+- Anlagh'khelesu
+- Anlagh'zeketu
+- Azu'qehetu
+- Azeret'mulu
+- Zin'el'relu
+- Zin'lepau
+- Zin'gatau
+- Balene'reku
+- Gezedu'garu
+- Gezer'kuru
+- Gez'aqeu
+- Gez'gathu
+- Geze'el'anlaghu
+- Qelt'leru
+- Qelt'gultau
+- Qelt'lefetu
+- La'girau
+- Let'lerau
+- Let'rethetu
+- Let'thariu
+- Let'gerau
+- Iku'iqenu
+- Ithu'gataku
+- Igu'maathu
+- Igu'thisu
+- Itha'letu
+- Iqe'leru
+- Iuthi'gehtiu
+- Geza'uzu
+- Gul'el'khosetu
+- Gul'loruru
+- Gul'zekeru
+- Gul'zekhenu
+- Gul'zetu
+- Gul'thaketu
+- Khelemu'gathau
+- Qelt'agetu
+- Mathu'gehru
+- Malu'shegatu
+- Malu'thenoru
+- Meku'girahu
+- Meku'qeru
+- Meku'lefru
+- Meku'gataru
+- Amqelu'gatau
+- Melu'khelariu
+- Zab'anlethu
+- Les'leretu
+- Le'kheleshu
+- Lisubu'iqiu
+- Gar'anlaghau
+- Gar'labeu
+- Gar'loru
+- Gar'raku
+- Gar'ga'athu
+- Uqa'qerahu
+- Reth'el'leru
+- Reth'el'qetu
+- Reth'el'khelensu
+- Reth'el'kheletu
+- Sa'akutu
+- Sa'aqethu
+- Sa'muku
+- Sa'gathau
+- Sa'lethetu
+- Uzner'au
+- Zeku'maku
+- Zet'maathu
+- Shathu'egu
+- Shathu'uthu'uku
+- Shathu'kheleru
 - Shaleth'ulu
-- Shethu'Zekenu
-- Shethes'Ralu
-- Zu'Gezaru
-- Zu'Letetu
-- Zu'Gezasaru
-- Zu'Maathu
-- Zu'Magetu
-- Zu'Meqetu
-- Zu'Amqeletu
-- Zu'Meku
-- Zu'Murrau
-- Zu'Lemetu
-- Zu'Gathau
-- Zu'Zekenu
-- Zu'Zereketu
-- Tha'Ulgau
-- Retha'Mogau
-- Thoten'Ralu
-- Retha'Ganu
-- Gaset'Zabu
-- Wal'Enraku
+- Shethu'zekenu
+- Shethes'ralu
+- Zu'gezaru
+- Zu'letetu
+- Zu'gezasaru
+- Zu'maathu
+- Zu'magetu
+- Zu'meqetu
+- Zu'amqeletu
+- Zu'meku
+- Zu'murrau
+- Zu'lemetu
+- Zu'gathau
+- Zu'zekenu
+- Zu'zereketu
+- Tha'ulgau
+- Retha'mogau
+- Thoten'ralu
+- Retha'ganu
+- Gaset'zabu
+- Wal'enraku

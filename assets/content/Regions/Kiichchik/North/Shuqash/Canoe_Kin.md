@@ -20,6 +20,10 @@ data:
         title: Broken Canoe
         description: >-
           Put out of the Kin for teaching the sewing of a canoe to someone who holds no plank. His planks are bought back by the other holders of his canoes at half their worth, he may never hold another, and no canoe of the Kin carries him or his family again.
+      - level: 1
+        title: Plank Heir
+        description: >-
+          A youth of a plank-holding family who paddles in the family canoe's crew before the plank is given at coming of age.
       - level: 2
         title: Plank Holder
         description: >-
