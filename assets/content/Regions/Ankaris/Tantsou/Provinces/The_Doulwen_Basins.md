@@ -1,6 +1,6 @@
 ---
 shortcode: doulwenbsns
-name: {full: The Doulwen Basins}
+name: {full: The Doulwen Basins, demonym: Doulwentsou}
 type: place
 subType: region
 description: "The western basins of Tantsou below the mountains and the passes toward the Khazrin, where the Celestial Road comes down into the empire and every caravan is documented, classified and taxed; the land of Doulwen Province."

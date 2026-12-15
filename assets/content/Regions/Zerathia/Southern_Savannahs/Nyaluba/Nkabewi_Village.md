@@ -1,6 +1,6 @@
 ---
 shortcode: nkabewivlg
-name: {full: Nkabewi}
+name: {full: Nkabewi, demonym: Nkabewizi}
 type: place
 subType: settlement
 description: "The Sengala paramount's great cattle-fold at the forest margin, a village of herders and trading households and the clan's seat."

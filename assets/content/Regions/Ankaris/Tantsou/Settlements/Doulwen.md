@@ -1,6 +1,6 @@
 ---
 shortcode: doulwen
-name: {full: Doulwen, en: [Road's End]}
+name: {full: Doulwen, demonym: Doulwentsou, en: [Road's End]}
 type: place
 subType: settlement
 description: "Doulwen, the seat of Doulwen Province in the west of Tantsou, where the caravans of the Celestial Road unload below the passes; about 150,000 people."

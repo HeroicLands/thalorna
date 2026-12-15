@@ -1,6 +1,6 @@
 ---
 shortcode: zhowen
-name: {full: Zhowen, en: [Dragon's Center]}
+name: {full: Zhowen, demonym: Zhowentsou, en: [Dragon's Center]}
 type: place
 subType: settlement
 description: "Zhowen, the imperial capital of Tantsou—two mirrored cities facing each other across a wide river, with the walled enclave of the Zhazho on the island between them and a bridge to it from each shore; about two million people, fed by tribute grain and by the rice of the richest Prince."

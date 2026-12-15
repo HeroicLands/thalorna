@@ -1,6 +1,6 @@
 ---
 shortcode: vargate
-name: {full: Vargeit}
+name: {full: Vargeit, demonym: Vargeiti}
 type: place
 subType: settlement
 description: "The Vardain town at the foot of the road to Vorgald—the single point at which Khazari work passes into human hands, and the closest any outsider will get to the Deep Folk."

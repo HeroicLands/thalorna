@@ -1,6 +1,6 @@
 ---
 shortcode: zojai
-name: {full: Zojai, en: [Lord's Peak, Dragon's Mountain]}
+name: {full: Zojai, demonym: Zojaizu, en: [Lord's Peak, Dragon's Mountain]}
 type: place
 subType: region
 description: "Zojai, the Emperor's own mountain in the interior of the great island beside Zijai—the seat of the Dawn Rite, and the limit of the imperial person's world."

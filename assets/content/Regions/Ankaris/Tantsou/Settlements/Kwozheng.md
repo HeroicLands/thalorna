@@ -1,6 +1,6 @@
 ---
 shortcode: kwozheng
-name: {full: Kwozheng, en: [Old Wall]}
+name: {full: Kwozheng, demonym: Kwozhengtsou, en: [Old Wall]}
 type: place
 subType: settlement
 description: "Kwozheng, the seat of Kwozheng Province in the north of Tantsou, behind the fortified marches; about 110,000 people, fed by the tribute grain sent north to the garrisons."

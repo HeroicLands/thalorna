@@ -1,6 +1,6 @@
 ---
 shortcode: mirgonlodge
-name: {full: Mirgon Lodge, en: [Mirgon, The Lodge under the Cairn]}
+name: {full: Mirgon Lodge, demonym: Mirgondi, en: [Mirgon, The Lodge under the Cairn]}
 type: place
 subType: settlement
 description: "The winter lodge of the Mirindi, an Áelendan clan of the Toravar's western arm, under the boundary cairn where the clan's ground begins, a day's climb above Kemthoza and the valleys of the Western March."

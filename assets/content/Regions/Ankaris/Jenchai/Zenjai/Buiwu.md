@@ -1,6 +1,6 @@
 ---
 shortcode: buiwu
-name: {full: Buiwu, en: [White Hall]}
+name: {full: Buiwu, demonym: Buiwuzu, en: [White Hall]}
 type: place
 subType: settlement
 description: "The castle town of House Zenjai on the lower slope of Zenjai—a granary, a hall and a stable-yard, seat of the northern lord Zenjai Tsuiwo."

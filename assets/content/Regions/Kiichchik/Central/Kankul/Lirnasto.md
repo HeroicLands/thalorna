@@ -1,6 +1,6 @@
 ---
 shortcode: lirnasto
-name: {full: Lirnasto}
+name: {full: Lirnasto, demonym: Lirnastonu}
 type: place
 subType: settlement
 description: "The central conclave of the Senali in Kì'ìch'chik, in the uncut high jungle of the limestone lowlands, which the realm of K'ankul keeps its people out of by an old understanding."

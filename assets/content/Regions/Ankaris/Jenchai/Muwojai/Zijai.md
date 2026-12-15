@@ -1,6 +1,6 @@
 ---
 shortcode: zijai
-name: {full: Zijai, en: [Star Peak]}
+name: {full: Zijai, demonym: Zijaizu, en: [Star Peak]}
 type: place
 subType: region
 description: "Zijai, the cedar mountain of the interior of the great island beside the Emperor's own Zojai, with the omen-readers' observatory on its summit."

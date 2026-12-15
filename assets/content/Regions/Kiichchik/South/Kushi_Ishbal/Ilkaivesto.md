@@ -1,6 +1,6 @@
 ---
 shortcode: ilkaivesto
-name: {full: Ilkaivesto}
+name: {full: Ilkaivesto, demonym: Ilkaivestonu}
 type: place
 subType: settlement
 description: "The southern conclave of the Senali in Kì'ìch'chik, in the great swamp of the lowland below K'ushi Ish'bal's plateau, the last green country north of the wastes."

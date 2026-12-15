@@ -1,6 +1,6 @@
 ---
 shortcode: kwozhngmrch
-name: {full: The Kwozheng Marches}
+name: {full: The Kwozheng Marches, demonym: Kwozhengtsou}
 type: place
 subType: region
 description: "The cold north of Tantsou—its hard-wintered basins, its cold coast and the fortified marches of watchtowers and garrison colonies toward the Grukar nests and the Black Wilds, whose riders are in the northern districts; the land of Kwozheng Province."

@@ -1,6 +1,6 @@
 ---
 shortcode: jenshou
-name: {full: Jenshou, en: [Nine Waters]}
+name: {full: Jenshou, demonym: Jenshoutsou, en: [Nine Waters]}
 type: place
 subType: settlement
 description: "Jenshou, a river town of the Mwonou Uplands where a great river breaks into nine channels across its own silt, with its lower town and district hall on a mound and its upper town and terraces behind the Tablet Bank; about 7,000 people."

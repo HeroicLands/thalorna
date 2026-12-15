@@ -1,6 +1,6 @@
 ---
 shortcode: hallowwood
-name: {full: Seirasto, en: [The Hallowwùd]}
+name: {full: Seirasto, demonym: Seirastonu, en: [The Hallowwùd]}
 type: place
 subType: region
 description: "The fae forest of southern Eilwìth, where the Senali reside—closed to outsiders, tolerating embassies from Dúnavarre and welcoming only those from Élavendre and the Áelendan."

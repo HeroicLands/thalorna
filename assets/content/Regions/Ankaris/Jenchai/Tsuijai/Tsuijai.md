@@ -1,6 +1,6 @@
 ---
 shortcode: tsuijai
-name: {full: Tsuijai, en: [Iron Peak]}
+name: {full: Tsuijai, demonym: Tsuijaizu, en: [Iron Peak]}
 type: place
 subType: region
 description: "Tsuijai, the volcanic mountain of the north-west uplands of the great island—iron sand, mines, charcoal slopes and the forge-village of the swordsmiths."

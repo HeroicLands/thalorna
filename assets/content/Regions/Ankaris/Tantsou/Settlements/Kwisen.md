@@ -1,6 +1,6 @@
 ---
 shortcode: kwisen
-name: {full: Kwisen, en: [Gray Gate]}
+name: {full: Kwisen, demonym: Kwisentsou, en: [Gray Gate]}
 type: place
 subType: settlement
 description: "Kwisen, the frontier way-station of the celestial administration beyond the Scholars' Door, where every traveler down from the pass is fed, housed, classified and entered in a register kept without a gap for four hundred years; about 70 people."

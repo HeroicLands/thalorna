@@ -1,6 +1,6 @@
 ---
 shortcode: ethalosse
-name: {full: Ethalosse}
+name: {full: Ethalosse, demonym: Ethalossenu}
 type: place
 subType: settlement
 description: "The threshold enclave on the edge of the Áelendan tribal lands—small, deliberately placed, and the point through which the Senali deal with the rest of humanity by way of Áelendan intermediaries."

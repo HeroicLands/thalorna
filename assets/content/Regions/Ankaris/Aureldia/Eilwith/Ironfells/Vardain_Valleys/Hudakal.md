@@ -1,6 +1,6 @@
 ---
 shortcode: barakth
-name: {full: Hudakal}
+name: {full: Hudakal, demonym: Hudakali}
 type: place
 subType: settlement
 description: "The oldest of the Vardain villages and the nearest to the Gate—where the tallies are kept and the Khazari schedule is reckoned."

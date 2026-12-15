@@ -1,6 +1,6 @@
 ---
 shortcode: aelirosse
-name: {full: Aelirosse}
+name: {full: Aelirosse, demonym: Aelirossenu}
 type: place
 subType: settlement
 description: "The Senali enclave of the Silver Forests—one of the three, seated near the Uron Tekhi and closer to the Áelendan than any Senalian community elsewhere in the world."

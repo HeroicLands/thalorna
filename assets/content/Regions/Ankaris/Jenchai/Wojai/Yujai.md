@@ -1,6 +1,6 @@
 ---
 shortcode: yujai
-name: {full: Yujai, en: [Moon Peak]}
+name: {full: Yujai, demonym: Yujaizu, en: [Moon Peak]}
 type: place
 subType: region
 description: "Yujai, the volcanic mountain of the south coast of the great island, above the best harbor in the realm and the terraces of House Wojai."

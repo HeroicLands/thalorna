@@ -1,6 +1,6 @@
 ---
 shortcode: wongsendlta
-name: {full: The Wongsen Delta}
+name: {full: The Wongsen Delta, demonym: Wongsentsou}
 type: place
 subType: region
 description: "The delta of Tantsou's great rivers and the eastern and southern coasts—rice country under rain the other provinces lack, tributary kingdoms on the southern shore, and a coast the Jenchai raiders plunder; the land of Wongsen Province."

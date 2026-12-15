@@ -1,6 +1,6 @@
 ---
 shortcode: tengmou
-name: {full: Tengmou, en: [Heaven's Wood]}
+name: {full: Tengmou, demonym: Tengmoutsou, en: [Heaven's Wood]}
 type: place
 subType: settlement
 description: "Tengmou, a town of the Mwonou Uplands above a valley of terraces and irrigation ditches, where the lanterns are lit along the terraces at the Moon Festival and the old women tell the tale of the petition with every seal; about 3,500 people."

@@ -1,6 +1,6 @@
 ---
 shortcode: rojai
-name: {full: Rojai, en: [Thunder Peak]}
+name: {full: Rojai, demonym: Rojaizu, en: [Thunder Peak]}
 type: place
 subType: region
 description: "Rojai, the volcanic mountain on the west coast of the great island, facing the strait—salt pans on its shore, terraces on its shoulders and the shipyards of House Shuiwojai."

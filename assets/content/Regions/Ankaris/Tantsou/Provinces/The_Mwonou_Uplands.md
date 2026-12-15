@@ -1,6 +1,6 @@
 ---
 shortcode: mwonouplnd
-name: {full: The Mwonou Uplands}
+name: {full: The Mwonou Uplands, demonym: Mwonoutsou}
 type: place
 subType: region
 description: "The terraced uplands of southwestern Tantsou below the Grazian Mountains, where the long passes come down from Vedyara—a country the rain has failed, starving and restless; the land of Mwonou Province."

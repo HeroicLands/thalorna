@@ -1,6 +1,6 @@
 ---
 shortcode: vardainvalleys
-name: {full: The Vardain Valleys}
+name: {full: The Vardain Valleys, demonym: Vardain}
 type: place
 subType: region
 description: "The high valleys beneath Vorgald—a town, eight villages and some nine thousand people, held by the Khazari and belonging to no Eilwìthan realm."

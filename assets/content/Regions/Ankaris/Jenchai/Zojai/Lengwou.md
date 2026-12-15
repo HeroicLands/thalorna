@@ -1,6 +1,6 @@
 ---
 shortcode: lengwou
-name: {full: Lengwou, en: [The Dawn Court]}
+name: {full: Lengwou, demonym: Lengwouzu, en: [The Dawn Court]}
 type: place
 subType: settlement
 description: "Lengwou, the Emperor's capital on the lowest slope of Zojai—a town of 9,000 below the palace of a twenty-year-old Emperor, with a Retired Emperor and a treasury that is owed 6,880 bales and received 4,100."

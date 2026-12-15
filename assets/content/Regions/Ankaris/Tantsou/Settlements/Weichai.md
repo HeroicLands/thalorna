@@ -1,6 +1,6 @@
 ---
 shortcode: weichai
-name: {full: Weichai, en: [Jade Peak]}
+name: {full: Weichai, demonym: Weichaitsou, en: [Jade Peak]}
 type: place
 subType: settlement
 description: "Weichai, a market town of the Mwonou Uplands at the foot of its terraced hill, whose Leigen teach the hearth account every terrace heir learns from and whose clans have given the realm a famous scholar and a frontier registrar; about 4,800 people."

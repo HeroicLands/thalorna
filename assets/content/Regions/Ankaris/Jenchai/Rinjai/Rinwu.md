@@ -1,6 +1,6 @@
 ---
 shortcode: rinwu
-name: {full: Rinwu, en: [Red Hall]}
+name: {full: Rinwu, demonym: Rinwuzu, en: [Red Hall]}
 type: place
 subType: settlement
 description: "The castle town of House Rinjai above the main harbor of the lesser island—a granary, a hall and the berths of twenty-five raiding ships, seat of the lord sworn to Shuiwojai."

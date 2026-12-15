@@ -1,6 +1,6 @@
 ---
 shortcode: ndelushivlg
-name: {full: Ndelushi}
+name: {full: Ndelushi, demonym: Ndelushizi}
 type: place
 subType: settlement
 description: "The Ngonzi paramount's great cattle-fold on the highland terraces, a village of herders and goldsmiths and the clan's seat."

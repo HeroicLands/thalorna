@@ -1,6 +1,6 @@
 ---
 shortcode: jaunou
-name: {full: Jaunou, en: [Yellow Field]}
+name: {full: Jaunou, demonym: Jaunoutsou, en: [Yellow Field]}
 type: place
 subType: settlement
 description: "Jaunou, a market town in the south of the Mwonou Uplands at the heart of the southern famine: its river dry in its bed, its granaries empty, its rice bought from Wongsen at the Prince of Wongsen's price; about 4,200 people."

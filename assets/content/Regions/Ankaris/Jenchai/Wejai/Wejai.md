@@ -1,6 +1,6 @@
 ---
 shortcode: wejai
-name: {full: Wejai, en: [Wind Peak]}
+name: {full: Wejai, demonym: Wejaizu, en: [Wind Peak]}
 type: place
 subType: region
 description: "Wejai, the volcanic mountain of the open-ocean east of the great island—dunes, reefs and a cape shrine on the coast that the summer typhoons strike first."

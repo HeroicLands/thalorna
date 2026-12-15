@@ -1,6 +1,6 @@
 ---
 shortcode: wongsen
-name: {full: Wongsen, en: [Sea Gate]}
+name: {full: Wongsen, demonym: Wongsentsou, en: [Sea Gate]}
 type: place
 subType: settlement
 description: "Wongsen, the port city and seat of Wongsen Province on the southeastern coast of Tantsou, with a walled foreign quarter and the granaries of the delta's rice; about 80,000 people."

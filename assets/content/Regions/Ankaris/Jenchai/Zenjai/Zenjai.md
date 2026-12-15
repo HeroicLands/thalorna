@@ -1,6 +1,6 @@
 ---
 shortcode: zenjai
-name: {full: Zenjai, en: [Snow Peak]}
+name: {full: Zenjai, demonym: Zenjaizu, en: [Snow Peak]}
 type: place
 subType: region
 description: "Zenjai, the volcanic mountain of the cold north of the great island—one harvest a year on its terraces, timber and horse pastures above them."

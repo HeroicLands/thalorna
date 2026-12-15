@@ -1,6 +1,6 @@
 ---
 shortcode: vellick
-name: {full: Vellik}
+name: {full: Vellik, demonym: Velliki}
 type: place
 subType: settlement
 description: "The smiths' village of the Vardain valleys—the only humans anywhere taught anything of Khazari technique, and forbidden to teach it onward."

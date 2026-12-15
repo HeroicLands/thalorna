@@ -1,6 +1,6 @@
 ---
 shortcode: lombesavlg
-name: {full: Lombesa}
+name: {full: Lombesa, demonym: Lombesazi}
 type: place
 subType: settlement
 description: "The Lobwezi paramount's seat round its ancient baobab, a village of cultivators and griots that took in the households of two baobabs that died."

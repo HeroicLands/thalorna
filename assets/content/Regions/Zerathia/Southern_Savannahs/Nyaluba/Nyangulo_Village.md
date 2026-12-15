@@ -1,6 +1,6 @@
 ---
 shortcode: nyangulovlg
-name: {full: Nyangulo}
+name: {full: Nyangulo, demonym: Nyangulozi}
 type: place
 subType: settlement
 description: "The Kolembozi paramount's great cattle-fold at the edge of the eastern wetlands, a village of fishing households and reed-canoe landings, and the clan's seat."

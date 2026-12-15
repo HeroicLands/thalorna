@@ -1,6 +1,6 @@
 ---
 shortcode: mwonou
-name: {full: Mwonou, en: [Green Field]}
+name: {full: Mwonou, demonym: Mwonoutsou, en: [Green Field]}
 type: place
 subType: settlement
 description: "Mwonou, the seat of Mwonou Province in the southwest of Tantsou, in an upland basin below the Grazian Mountains; about 160,000 people, fed by the basin's terraces and paddies and, in a bad year, by rice bought from the delta."

@@ -1,6 +1,6 @@
 ---
 shortcode: rinjai
-name: {full: Rinjai, en: [Red Peak]}
+name: {full: Rinjai, demonym: Rinjaizu, en: [Red Peak]}
 type: place
 subType: region
 description: "Rinjai, the volcanic mountain of the lesser island at the strait's mouth—steep, cut with coves, and the base of the realm's raiders."

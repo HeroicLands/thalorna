@@ -1,6 +1,6 @@
 ---
 shortcode: mevrobor
-name: {full: Mevrobor, en: [The Honey Pine Wood]}
+name: {full: Mevrobor, demonym: Mevroborian, en: [The Honey Pine Wood]}
 type: place
 subType: settlement
 description: "A hamlet of runaways on a river meadow among the canoe nests of Grukarholm, which answers to no prince and lives below a Grukar nest's ridge on terms neither side has ever said aloud."

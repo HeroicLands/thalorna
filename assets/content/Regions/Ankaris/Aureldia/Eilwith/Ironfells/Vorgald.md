@@ -1,6 +1,6 @@
 ---
 shortcode: vorgald
-name: {full: Vorgald}
+name: {full: Vorgald, demonym: Vorgaldi}
 type: place
 subType: settlement
 description: "A Khazari hold in the eastern heights of the Aiòrnfells—known to exist, effectively impossible to reach, and holding no relationship with any realm on Eilwìth."

@@ -1,6 +1,6 @@
 ---
 shortcode: mbolewevlg
-name: {full: Mbolewe}
+name: {full: Mbolewe, demonym: Mbolewezi}
 type: place
 subType: settlement
 description: "The Ruwozi paramount's great cattle-fold in the central grasslands, a village of herding households and the clan's seat."

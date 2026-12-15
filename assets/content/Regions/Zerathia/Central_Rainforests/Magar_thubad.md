@@ -1,6 +1,6 @@
 ---
 shortcode: magarthubad
-name: {full: Magar-thubád, en: [The Following of the Grain]}
+name: {full: Magar-thubád, demonym: Magar-thubadi, en: [The Following of the Grain]}
 type: place
 subType: settlement
 description: "A lived-in Khazari hold in a limestone range, fed by the farming community at its gate, whose water-line is the long tunnel the holds tell apprentices about."
