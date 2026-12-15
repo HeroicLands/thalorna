@@ -20,15 +20,13 @@ data:
 
 ## Overview {#overview}
 
-**Erthhaven** (410 people) occupies the earth shelter in [[place-vandstein|Vandstein]]. A sheltered terrace catches the last warmth before the high passes close. The Shaman keeps a bear den above it undisturbed, even in a lean spring when its occupant took sheep. The Other Chief has arranged to replace the lost animals from the winter store. The War Chief calls that payment a bounty on restraint and says his hunters will take the bear if it returns; the next thaw will test which elder the households obey.
+**Erthhaven** (410 people) holds the earth shelter in [[place-vandstein|Vandstein]], a sheltered terrace that catches the last warmth before the high passes close. A bear den lies on the slope above it.
 
-The Shaman holds the strongest of the village's three seats and keeps the [[lore-bearttm|bear]] as its single totem. A narrow forest track, used by messengers and small parties, leads to [[place-thrastein|Thrastein]], which keeps its own council.
-
-The Shaman is [[being-thlrnrthrnd|Thalrún ira Erthrúnd wur Erthhaven]].
+The [[lore-bearttm|bear]] is the village's totem, and the Shaman who keeps it, [[being-thlrnrthrnd|Thalrún ira Erthrúnd wur Erthhaven]], holds the strongest of the three seats.
 
 ## The Present {#present}
 
-Thalrún keeps the bear den above the terrace undisturbed, and the Other Chief's arrangement to replace the lost sheep from the winter store is carried out. The War Chief calls the payment a bounty on restraint and keeps his hunters ready for the bear's return. The households wait for the next thaw to learn which elder they obey.
+Thalrún keeps the bear den above the terrace undisturbed, even in a lean spring when its occupant took sheep. The Other Chief has arranged to replace the lost animals from the winter store, and that arrangement is carried out. The War Chief calls the payment a bounty on restraint and says his hunters will take the bear if it returns. The households wait for the next thaw to learn which elder they obey.
 
 ## See Also {#see-also}
 

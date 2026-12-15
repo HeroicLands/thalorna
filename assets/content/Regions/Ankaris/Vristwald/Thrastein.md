@@ -22,15 +22,13 @@ data:
 
 ## Overview {#overview}
 
-**Thrastein** (290 people) occupies the unyielding crag in [[place-vandstein|Vandstein]]. A standing stone watches an overgrown Vilérian post in the southern highlands. The War Chief keeps the ruin under watch and wants its buried iron recovered for the village. The Shaman says the stone marks ground that should remain unopened. A traveler has brought a Vilérian claim to the post, giving the Other Chief a chance to bargain for iron while both of her fellow elders reject the bargain for different reasons.
+A standing stone watches an overgrown Vilérian post in the southern highlands, on the unyielding crag of [[place-vandstein|Vandstein]] where **Thrastein** (290 people) stands.
 
-The War Chief holds the strongest of the three seats, and the Shaman keeps the [[lore-stagttm|stag]] as the village’s single totem. Narrow forest tracks, used by messengers and small parties, lead to [[place-vandgrund|Vandgrund]] and [[place-erthhaven|Erthhaven]], each with its own council.
-
-The Shaman is [[being-vthldfrdskld|Vithilda ira Frodskald wur Thrastein]].
+The Shaman, [[being-vthldfrdskld|Vithilda ira Frodskald wur Thrastein]], keeps the [[lore-stagttm|stag]] as the village's totem.
 
 ## The Present {#present}
 
-The War Chief keeps the ruin under watch and wants its buried iron recovered for the village. The Shaman, Vithilda, says the standing stone marks ground that should stay unopened. A traveler has brought a Vilérian claim to the post, which gives the Other Chief a chance to bargain for iron, and both of her fellow elders reject the bargain for different reasons. Vithilda has also told her people not to cross the gorge north of the passes after dark, and she gives no reason. The War Chief's young men are beginning to test the order.
+The War Chief, who holds the village's strongest seat, keeps the ruin under watch and wants its buried iron recovered for the village. The Shaman, Vithilda, says the standing stone marks ground that should stay unopened. A traveler has brought a Vilérian claim to the post, which gives the Other Chief a chance to bargain for iron, and both of her fellow elders reject the bargain for different reasons. Vithilda has also told her people not to cross the gorge north of the passes after dark, and she gives no reason. The War Chief's young men are beginning to test the order.
 
 ## See Also {#see-also}
 

@@ -22,15 +22,15 @@ data:
 
 ## Overview {#overview}
 
-**Arnstein** (340 people) occupies the eagle crag in [[place-falkhaven|Falkhaven]]. A bare stone above the western forest holds an eagle nest and a sightline across the Nordmal frontier. The Shaman forbids quarrying the crag and has stopped a family from cutting a winter shelter into it. When the last storm took their roof, the Other Chief offered timber from his own stores; accepting it would concede that a household debt can answer a sacred prohibition.
+A bare stone above the western forest holds an eagle nest and a sightline across the Nordmal frontier. This is the eagle crag of [[place-falkhaven|Falkhaven]], and **Arnstein** (340 people) occupies it.
 
-The Shaman holds the strongest of the village's three seats and keeps the [[lore-eaglettm|eagle]] as its single totem.
+The Shaman keeps the crag's [[lore-eaglettm|eagle]] as the village's totem.
 
 The Other Chief is [[being-grmrkrnthl|Grimrik ira Arnthúl wur Arnstein]].
 
 ## The Present {#present}
 
-The Shaman's ban on quarrying and cutting stands, and Grimrik's offer of timber from his own stores for the household that lost its roof stands beside it. Whether the household takes the timber is the village's question, and neither elder settles it alone, because the other two seats keep their own authority. Messengers and small parties come and go by the forest tracks toward [[place-falkensten|Falkenstein]] and [[place-edrihaven|Edrihaven]].
+The Shaman, whose seat is the strongest of the three, forbids quarrying the crag and has stopped a family from cutting a winter shelter into it. When the last storm took the family's roof, Grimrik offered timber from his own stores, and accepting it would concede that a household debt can answer a sacred prohibition. The ban stands and the offer stands beside it. Whether the household takes the timber is the village's question, and neither elder settles it alone, because the other two seats keep their own authority. Messengers and small parties come and go by the forest tracks toward [[place-falkensten|Falkenstein]] and [[place-edrihaven|Edrihaven]].
 
 ## See Also {#see-also}
 

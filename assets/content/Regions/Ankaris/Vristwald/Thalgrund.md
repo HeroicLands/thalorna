@@ -20,15 +20,13 @@ data:
 
 ## Overview {#overview}
 
-**Thalgrund** (230 people) occupies the dale bottom in [[place-edriwald|Edriwald]]. A wet dale narrows the eastern bay path to one ford. The Other Chief allocates its raised fields among households and claims a share of each harvest for winter stores. The War Chief calls that share a tax and has promised the younger families new clearings beyond the ford. There is room for a daughter village, but the two sides disagree about who owns the stores that would keep it alive.
+**Thalgrund** (230 people) sits at the dale bottom of [[place-edriwald|Edriwald]], where a wet dale narrows the eastern bay path to one ford.
 
-The Other Chief holds the strongest of the three seats, and the Shaman keeps the [[lore-badgerttm|badger]] as the village’s single totem. A narrow forest track, used by messengers and small parties, leads to [[place-eichholt|Eichholt]], which has its own council.
-
-The Other Chief is [[being-frdhldmwld|Fródhilda ira Domwald wur Thalgrund]].
+Its Shaman keeps the [[lore-badgerttm|badger]] as the village totem, and its Other Chief is [[being-frdhldmwld|Fródhilda ira Domwald wur Thalgrund]].
 
 ## The Present {#present}
 
-The Other Chief, Fródhilda, allocates the raised fields among households and claims a share of each harvest for winter stores, and the War Chief calls that share a tax. The War Chief has promised the younger families new clearings beyond the ford. There is room for a daughter village, but the two elders disagree about who owns the stores that would keep it alive.
+Fródhilda holds Thalgrund's strongest seat. As Other Chief she allocates the raised fields among households and claims a share of each harvest for winter stores, and the War Chief calls that share a tax. The War Chief has promised the younger families new clearings beyond the ford. There is room for a daughter village, but the two elders disagree about who owns the stores that would keep it alive.
 
 ## See Also {#see-also}
 

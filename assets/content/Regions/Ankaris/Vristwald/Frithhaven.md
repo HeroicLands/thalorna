@@ -22,13 +22,11 @@ data:
 
 ## Overview {#overview}
 
-**Frithhaven** (420 people) occupies the kindred haven in [[place-thornwald|Thornwald]]. A quiet lake inlet shelters both [[lore-varokhiclt|Varokh]] fishing boats and Velanthian skiffs. The Other Chief insists on a truce at the water and has taken children of both sides into her household as surety. When a Velanthian captain failed to return a captive, the War Chief demanded one of those children in payment. The Shaman has barred the lake shore to both men until the child is returned. [[being-sndwrhldvth|Sundwira ira Hildvith wur Frithhaven]] keeps the stable at the landing and hears both sides' grooms.
-
-The Other Chief holds the strongest of the three seats, and the Shaman keeps the [[lore-goosettm|goose]] as the village’s single totem. Narrow forest tracks, used by messengers and small parties, lead to [[place-thornhaven|Thornhaven]] and [[place-vethholt|Vethholt]], each with its own council.
+In **Frithhaven** (420 people), the kindred haven of [[place-thornwald|Thornwald]], a quiet lake inlet shelters both [[lore-varokhiclt|Varokh]] fishing boats and Velanthian skiffs. [[being-sndwrhldvth|Sundwira ira Hildvith wur Frithhaven]] keeps the stable at the landing.
 
 ## The Present {#present}
 
-The truce at the water holds while the question of the child stays open. The Other Chief keeps children of both sides in her household as surety, the War Chief has demanded one of them in payment for a captive a Velanthian captain did not return, and the Shaman keeps the lake shore barred to both men until the child is returned. Sundwira at the landing stable hears both sides' grooms as they wait.
+The Other Chief, the strongest of the three elders, insists on a truce at the water and has taken children of both sides into her household as surety. The truce holds while the question of the child stays open: a Velanthian captain failed to return a captive, the War Chief demanded one of those children in payment, and the Shaman, keeper of the village's [[lore-goosettm|goose]] totem, holds the lake shore barred to both men until the child is returned. Sundwira at the landing stable hears both sides' grooms as they wait.
 
 ## See Also {#see-also}
 

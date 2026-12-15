@@ -20,13 +20,13 @@ data:
 
 ## Overview {#overview}
 
-**Hildholt** (250 people) occupies the battle copse in [[place-skathwald|Skathwald]]. A ring of short trees hides a refuge beside a narrow stream, and one horn from its palisade brings the people of [[place-wulfstein|Wulfstein]], its neighbor, to its gate. Whether the refuge holds them is a test of whose word binds the village.
+A ring of short trees in [[place-skathwald|Skathwald]] hides a refuge beside a narrow stream. This battle copse is **Hildholt** (250 people), and one horn from its palisade brings the people of [[place-wulfstein|Wulfstein]], its neighbor, to its gate.
 
-The Other Chief holds the strongest of the three seats, and the Shaman keeps the [[lore-crowttm|crow]] as the village’s single totem. Wulfstein answers the horn along a narrow forest track used by messengers and small parties; no village commands the next one along the path. Past the copse the forest runs out into alder and reed at the marsh edge, where the paths toward the cause-walk at [[place-grimhreth|Grimhreth]] begin, and the palisade's night watch listens toward them.
+The Shaman keeps the [[lore-crowttm|crow]] as Hildholt's totem. Wulfstein answers the horn along a forest track, and no village commands the next one along the path. Past the copse the forest runs out into alder and reed at the marsh edge, where the paths toward the cause-walk at [[place-grimhreth|Grimhreth]] begin, and the palisade's night watch listens toward them.
 
 ## The Present {#present}
 
-The refuge is the village's open argument. The Other Chief has promised the people of Wulfstein room inside the palisade during a Grukar alarm, the War Chief wants the gate shut after the first warning horn, and families who sheltered here last winter have begun bringing food in ahead of time. The night watch, [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]] among it, listens toward the marsh edge, where the paths to Grimhreth begin, and the stores hold two hundred and fifty residents and no more.
+The refuge is the village's open argument, and whether it holds the people of Wulfstein is a test of whose word binds the village. The Other Chief, whose seat outranks the other two, has promised them room inside the palisade during a Grukar alarm, the War Chief wants the gate shut after the first warning horn, and families who sheltered here last winter have begun bringing food in ahead of time. The night watch, [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]] among it, listens toward the marsh edge, where the paths to Grimhreth begin, and the stores hold two hundred and fifty residents and no more.
 
 ## See Also {#see-also}
 

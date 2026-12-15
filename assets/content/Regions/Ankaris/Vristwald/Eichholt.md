@@ -22,15 +22,13 @@ data:
 
 ## Overview {#overview}
 
-**Eichholt** (390 people) occupies the oak copse in [[place-edriwald|Edriwald]]. Oak trees crowd a bayward ridge above the landing, and the Shaman has marked the oldest as the deer’s shelter. The village cuts only fallen timber there. A young warband has begun taking live oak for boats after a raid burned its own hulls; the War Chief will not disarm men whose boats keep rival raiders away. Their quarrel is now over which trunks can be called fallen after an axe has touched them.
-
-The Shaman holds the strongest of the village's three seats and keeps the [[lore-deerttm|deer]] as its single totem. Narrow forest tracks, used by messengers and small parties, lead to [[place-edrihaven|Edrihaven]] and [[place-thalgrund|Thalgrund]], each with its own council.
+Oaks crowd a bayward ridge above the landing of **Eichholt** (390 people), the oak copse of [[place-edriwald|Edriwald]], and the Shaman has marked the oldest as the shelter of the [[lore-deerttm|deer]], the village's totem.
 
 The War Chief is [[being-grmhrchrth|Grimhár ira Eichrith wur Eichholt]].
 
 ## The Present {#present}
 
-The Shaman's mark on the oldest oaks holds, and the village cuts only fallen timber there. The young warband that lost its hulls to a raid keeps taking live oak for boats, and the War Chief, Grimhár, will not disarm men whose boats keep rival raiders away. Villagers argue trunk by trunk over which count as fallen once an axe has touched them.
+The Shaman holds the strongest seat in Eichholt, and the mark on the oldest oaks holds: the village cuts only fallen timber there. The young warband whose hulls a raid burned keeps taking live oak for boats, and the War Chief, Grimhár, will not disarm men whose boats keep rival raiders away. Villagers argue trunk by trunk over which count as fallen once an axe has touched them.
 
 ## See Also {#see-also}
 

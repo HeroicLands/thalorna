@@ -22,15 +22,11 @@ data:
 
 ## Overview {#overview}
 
-**Wulfstein** (320 people) occupies the wolf crag in [[place-skathwald|Skathwald]]. This rocky lookout is named for wolves seen on its ledges, though its village keeps the lynx as its totem. The Shaman maintains small warning fires on the high stones. The War Chief has ordered them dark during Grukar incursions so the sentries can see movement below. A missing hunting party has made both arguments urgent: the fires might guide survivors home, or guide pursuers after them.
-
-The Shaman, who keeps the [[lore-lynxttm|lynx]], holds the strongest of the village's three seats. Narrow forest tracks, used by messengers and small parties, lead to [[place-skathburg|Skathburg]] and [[place-hildholt|Hildholt]], each with its own council.
-
-The village's reciter, [[being-hrskldldskld|Harskald ira Eldskald wur Wulfstein]], has a sister's son among the missing hunters.
+**Wulfstein** (320 people) is the wolf crag of [[place-skathwald|Skathwald]], a rocky lookout named for wolves seen on its ledges, though its village keeps the lynx as its totem. The village's reciter is [[being-hrskldldskld|Harskald ira Eldskald wur Wulfstein]].
 
 ## The Present {#present}
 
-The Shaman keeps small warning fires on the high stones, and the War Chief orders them dark during Grukar incursions so the sentries can see movement below. A hunting party is missing, Harskald's sister's son among it, and both arguments press: the fires might guide survivors home, or guide pursuers after them.
+The Shaman, who keeps the [[lore-lynxttm|lynx]] and holds the strongest of the three seats, maintains small warning fires on the high stones, and the War Chief orders them dark during Grukar incursions so the sentries can see movement below. A hunting party is missing, Harskald's sister's son among it, and both arguments press: the fires might guide survivors home, or guide pursuers after them.
 
 ## See Also {#see-also}
 

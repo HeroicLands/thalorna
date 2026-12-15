@@ -20,15 +20,13 @@ data:
 
 ## Overview {#overview}
 
-**Thornreth** (360 people) occupies the thorn clearing in [[place-thornwald|Thornwald]]. A cut through thorn scrub opens toward the Velanthian grain fields. The War Chief has made the gate broad enough for the neighboring prince’s wagons and keeps armed escorts ready for them. The women who bargain at the gate say his escorts have begun deciding prices as well as safety. The Other Chief holds the customary right to speak for the village in trade and now refuses to witness bargains struck under arms.
+**Thornreth** (360 people) lies in the thorn clearing of [[place-thornwald|Thornwald]], where a cut through thorn scrub opens toward the Velanthian grain fields. [[being-thrnnhldwld|Thornina ira Hildwald wur Thornreth]] is one of the women who bargain at its gate.
 
-The War Chief holds the strongest of the three seats, and the Shaman keeps the [[lore-foxttm|fox]] as the village’s single totem. A narrow forest track, used by messengers and small parties, leads to [[place-thornhaven|Thornhaven]], which has its own council.
-
-[[being-thrnnhldwld|Thornina ira Hildwald wur Thornreth]] was the first of the gate women to send a wagoner away rather than strike a price beside an escort's spear.
+The [[lore-foxttm|fox]] is the totem the Shaman keeps.
 
 ## The Present {#present}
 
-The gate is broad enough for the neighboring prince's wagons, and armed escorts wait for them. The women who bargain at the gate say the escorts have begun to decide prices as well as safety, and Thornina sends a wagoner away rather than strike a price beside an escort's spear. The Other Chief, who holds the customary right to speak for the village in trade, refuses to witness bargains struck under arms.
+The War Chief, whose seat outweighs the other two, has made the gate broad enough for the neighboring prince's wagons and keeps armed escorts ready for them. The women who bargain at the gate say the escorts have begun to decide prices as well as safety, and Thornina was the first of them to send a wagoner away rather than strike a price beside an escort's spear. The Other Chief, who holds the customary right to speak for the village in trade, refuses to witness bargains struck under arms.
 
 ## See Also {#see-also}
 

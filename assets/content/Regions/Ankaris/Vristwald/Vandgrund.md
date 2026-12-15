@@ -20,15 +20,13 @@ data:
 
 ## Overview {#overview}
 
-**Vandgrund** (370 people) occupies the exacting valley floor in [[place-vandstein|Vandstein]]. A steep valley below the Vilérian passes gives just enough arable ground to feed its households. The Other Chief counts every sack that travels uphill and sets aside grain for the road’s winter closure. A family trading with pass guides has hidden part of its harvest rather than surrender it to the common store. The Shaman supports a public reckoning; the War Chief fears a harsh judgment will drive the guides away.
+**Vandgrund** (370 people) farms the exacting valley floor of [[place-vandstein|Vandstein]], a steep valley below the Vilérian passes with just enough arable ground to feed its households.
 
-The Other Chief holds the strongest of the three seats, and the Shaman keeps the [[lore-goatttm|goat]] as the village’s single totem. A narrow forest track, used by messengers and small parties, leads to [[place-thrastein|Thrastein]], which has its own council.
-
-The Other Chief is [[being-vndhlmblthskr|Vandhelm ira Balthskorn wur Vandgrund]].
+The [[lore-goatttm|goat]] is the totem its Shaman keeps, and the Other Chief is [[being-vndhlmblthskr|Vandhelm ira Balthskorn wur Vandgrund]].
 
 ## The Present {#present}
 
-The Other Chief, Vandhelm, counts every sack that travels uphill and sets aside grain for the winter closure of the road. A family trading with pass guides has hidden part of its harvest rather than surrender it to the common store. The Shaman supports a public reckoning, and the War Chief fears a harsh judgment will drive the guides away.
+The Other Chief, Vandhelm, sits in the strongest seat, counts every sack that travels uphill and sets aside grain for the winter closure of the road. A family trading with pass guides has hidden part of its harvest rather than surrender it to the common store. The Shaman supports a public reckoning, and the War Chief fears a harsh judgment will drive the guides away.
 
 ## See Also {#see-also}
 
