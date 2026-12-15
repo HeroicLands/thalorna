@@ -69,7 +69,7 @@ Three of [[affiliation-borderselatu|the Border Selatu]] hold the cataract fronti
 [[affiliation-selatlinmut|The Selat of Linmut]]
 : The island fortress at the Second Cataract, held by [[being-minraqizulem|Minraqi Zu'Lemetu]], who reads the river's stage each morning and fixes the toll by it.
 
-When a raid or a war runs past one march, the Commander of the Marches calls the frontier garrisons together. The office is held by [[being-anlaghergrq|Anlagher Gar'Raku]], Halzi'a of [[affiliation-selatiaqetlq|the Selat of Iaqet-Leqa]], who keeps his court at [[place-balqu|Balku]], the seat of the eastern mining march.
+When a raid or a war runs past one march, the Commander of the Marches calls the frontier garrisons together. The office is held by [[being-anlaghergrq|Anlagher Gar'Raku]], Halzi'a of [[affiliation-selatiaqetlq|the Selat of Iaqet-Leqa]], who keeps his court as Commander at [[place-balqu|Balku]], the seat of the eastern mining march.
 
 Upstream of Zinhen-Zalu no Khelathi governs, and the tribes beyond answer to the throne only as far as the garrison can make them.
 

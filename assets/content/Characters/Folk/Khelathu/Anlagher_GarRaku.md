@@ -59,7 +59,7 @@ Anlagher Gar'Raku is a 57-year-old man who stands 6'0" tall with a heavy build. 
 
 # Dossier {#dossier}
 
-Anlagher Gar'Raku is the Commander of the Marches of [[affiliation-borderselatu|The Border Selatu]]. He is the Halzi'a of [[affiliation-selatiaqetlq|The Selat of Iaqet-Leqa]], the dry garrison selat of the eastern wells, and the Gar-Au named him Commander from among the frontier Halzi'a. He keeps his court at [[place-balqu|Balku]], beside the Halzi'a of [[affiliation-selatzuzlqtt|The Selat of Zu-Zel-Iaqtet]], where he calls the ten marches' garrisons and levies together when a raid or a war runs past one selat.
+Anlagher Gar'Raku is the Commander of the Marches of [[affiliation-borderselatu|The Border Selatu]]. He is the Halzi'a of [[affiliation-selatiaqetlq|The Selat of Iaqet-Leqa]], the dry garrison selat of the eastern wells, and the Gar-Au named him Commander from among the frontier Halzi'a. He holds his court as Halzi'a at [[place-iaqetleqa|Iaqet-Leqa]], the seat of his selat, and keeps his court as Commander of the Marches at [[place-balqu|Balku]], beside the Halzi'a of [[affiliation-selatzuzlqtt|The Selat of Zu-Zel-Iaqtet]], where he calls the ten marches' garrisons and levies together when a raid or a war runs past one selat.
 
 ## Background
 
