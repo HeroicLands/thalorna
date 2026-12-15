@@ -10,7 +10,7 @@ data: {lore: [flkkhazar], parents: [ankrscntnnt], population: {actual: 0}, packF
 
 ## Overview {#overview}
 
-[Farz-sumád]{.name ref=place-farzsumad lang="khaz"}, "the raising of the forge", is the second hold the [[lore-flkkhazar|Khazár Folk]] cut outside Khazartúrn.
+[farz-sumád]{.name ref=place-farzsumad lang="khaz"}, "the raising of the forge", is the second hold the [[lore-flkkhazar|Khazár Folk]] cut outside Khazartúrn.
 
 :::secret {title="Where it lies"}
 It lies in a cave on the ridge north of the city's valley in [[place-sthrnwall|the Southern Wall]] of [[place-graznmntns|the Grazian Mountains]], a day's walk beyond [[place-zghrgunav|Zaghar-gunáv]].

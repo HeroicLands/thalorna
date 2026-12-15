@@ -17,7 +17,7 @@ data:
   notes: "The western Osket village between the storm-door and the sixth road—herders who take two caravans a year and keep something worth a great deal more."
 ---
 
-[Tsokhar]{.name ref=place-tsokhar lang="oske"} sits in a high valley between [[place-meghadvar|Meghadvar]] and [[place-gudesroad|the Guides' Road]], on the only ground in the western wall that will carry a herd through a winter. Three hundred and eighty people live there. It has a weekly market in the open season, a smith, and nothing else a lowlander would call a trade.
+[tsokhar]{.name ref=place-tsokhar lang="oske"} sits in a high valley between [[place-meghadvar|Meghadvar]] and [[place-gudesroad|the Guides' Road]], on the only ground in the western wall that will carry a herd through a winter. Three hundred and eighty people live there. It has a weekly market in the open season, a smith, and nothing else a lowlander would call a trade.
 
 By the standards of [[place-oskhelt|Oskhelt]] it is poor. Two caravans a year come over the storm-door in a good season, the share of [[affiliation-osketguides|the Osket]] from two caravans does not keep a village, and Tsokhar accordingly lives off its yaks and its horses the way it did before there was any trade at all.
 

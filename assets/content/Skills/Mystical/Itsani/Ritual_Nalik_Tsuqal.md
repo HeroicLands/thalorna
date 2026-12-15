@@ -20,7 +20,7 @@ Working
 : The true dream. A petitioner admitted to a dream-chamber with a stated question, prepared by prayer and breath and sometimes a mild draught, dreams an answer to it. On waking he recites what he saw before he speaks to anyone else, and a Reader of Symbols reads it against the archive and states its reliability with the reading. On such a night a petitioner prepared in the branch's further way may dream the answer of an ancestor
 
 Position
-: The dark of the moon, in the [Ts'uqal]{lang="kiichek"} count, when, her faith teaches, the boundary between waking and dream is thinnest. The Warden of the Dark Moon fixes the nights, and admission on them is oversubscribed for months
+: The dark of the moon, in the [ts'uqal]{lang="kiichek"} count, when, her faith teaches, the boundary between waking and dream is thinnest. The Warden of the Dark Moon fixes the nights, and admission on them is oversubscribed for months
 
 Cost
 : Words: the goddess takes cacao, flowers, incense and the spoken word, and a composed prayer is worth more to her than any other gift

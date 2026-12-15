@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-[Mulvern]{.name ref=place-mulvern lang="hvar"} is a cliff at the head of a high valley in the northern country where [[place-graznmntns|the Grazian Mountains]] begin their arc. Below it the valley floor is stepped into terraces, their walls standing and their beds grown over with turf, and below the terraces lies a field of low cairns. A spring comes out of the foot of the cliff into a channel cut in the rock and led along the slope. High in the face a narrow cleft runs up from a ledge, and from the valley floor it looks like any crack in the rock. The [[affiliation-hvarnguides|Hvarn]] who summer their yaks in the valley call the place Mulvern, "the empty house", from [[skill-hvarnlng|Hvarn]] _mulv_, "empty", and _vern_, "a house", and they call the cleft its gate.
+[mulvern]{.name ref=place-mulvern lang="hvar"} is a cliff at the head of a high valley in the northern country where [[place-graznmntns|the Grazian Mountains]] begin their arc. Below it the valley floor is stepped into terraces, their walls standing and their beds grown over with turf, and below the terraces lies a field of low cairns. A spring comes out of the foot of the cliff into a channel cut in the rock and led along the slope. High in the face a narrow cleft runs up from a ledge, and from the valley floor it looks like any crack in the rock. The [[affiliation-hvarnguides|Hvarn]] who summer their yaks in the valley call the place Mulvern, "the empty house", from [[skill-hvarnlng|Hvarn]] _mulv_, "empty", and _vern_, "a house", and they call the cleft its gate.
 
 ## Who Holds It {#who-holds-it}
 

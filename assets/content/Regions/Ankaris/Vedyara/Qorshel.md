@@ -15,7 +15,7 @@ data:
 
 ## Overview {#overview}
 
-[Qorshel]{.name ref=place-qorshel lang="oske"} is a hanging valley high on the Vedyari face of [[place-graznmntns|the Grazian Mountains]], west of [[place-forestnoroad|the Forest of No Road]] and well above the last trees, where the eastern end of [[place-sthrnwall|the Southern Wall]] meets [[place-estrnreach|the Eastern Reach]]. A herders' path climbs to it in two days from the lower road of [[place-tamradvar|Tamradvar]]. Its name is [[skill-osketlng|Osket]], "the green", from _qorsh_, "green", and it is the right name: the valley's turf is thick and bright when every other valley at that height is gravel and thin grass, and its flowers open at the thaw and are still open at the first snow.
+[qorshel]{.name ref=place-qorshel lang="oske"} is a hanging valley high on the Vedyari face of [[place-graznmntns|the Grazian Mountains]], west of [[place-forestnoroad|the Forest of No Road]] and well above the last trees, where the eastern end of [[place-sthrnwall|the Southern Wall]] meets [[place-estrnreach|the Eastern Reach]]. A herders' path climbs to it in two days from the lower road of [[place-tamradvar|Tamradvar]]. Its name is [[skill-osketlng|Osket]], "the green", from _qorsh_, "green", and it is the right name: the valley's turf is thick and bright when every other valley at that height is gravel and thin grass, and its flowers open at the thaw and are still open at the first snow.
 
 In the middle of the valley floor stands a ring of junipers, each far taller than a juniper grows at that height, their trunks twisted together so that the ring is one wall of living wood with gaps in it like doorways. A spring rises inside the ring and runs out under it.
 
@@ -65,7 +65,7 @@ A level valley floor of bright, close turf, starred with small blue and white fl
 
 # The Truth of Qorshel {#truth .secret}
 
-**The site.** The valley is [Saikisto]{.name data-type="place/site" lang="sina"}, "the place of flowers", a summer site of the [[lore-flksenali|Senali]], abandoned. Senali came up to it in the warm months and went down before the snow. The junipers are their work: each was led and bent as it grew until the ring made a wall against the wind and the alcoves made rooms, and the flowers are a mountain flower the Senali sowed for its long blooming. The marks around the basin are [[skill-clthndscrpt|Veldikko]], naming the place. Nobody on either face of the range knows when the Senali last came up, and the Senali do not say.
+**The site.** The valley is [saikisto]{.name data-type="place/site" lang="sina"}, "the place of flowers", a summer site of the [[lore-flksenali|Senali]], abandoned. Senali came up to it in the warm months and went down before the snow. The junipers are their work: each was led and bent as it grew until the ring made a wall against the wind and the alcoves made rooms, and the flowers are a mountain flower the Senali sowed for its long blooming. The marks around the basin are [[skill-clthndscrpt|Veldikko]], naming the place. Nobody on either face of the range knows when the Senali last came up, and the Senali do not say.
 
 **The junipers.** The ring is alive and nothing in it harms anyone. The cut trunks grow back from the stump within a few summers, faster than any juniper grows. The charcoal is good because the wood is old and dense, and nothing else about it is strange.
 

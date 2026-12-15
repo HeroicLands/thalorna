@@ -51,7 +51,7 @@ The hostel feeds them, because the endowment of [[affiliation-suvrgrjnpd|Suvarge
 
 # The Truth of the Hermits' Hollow {#truth .secret}
 
-**The enclave.** The head of the hollow is [Helsaisto]{.name ref=affiliation-nclvhlsst lang="sina"}, "the place of shade", an enclave of about ninety [[lore-flksenali|Senali]], the [[affiliation-nclvhlsst|Enclave of Helsaisto]]. Its hearths stand under the great trees above the flat stone, a short walk from where a renunciant sits. No renunciant has seen them, and until this spring no hearth had spoken to one.
+**The enclave.** The head of the hollow is [helsaisto]{.name ref=affiliation-nclvhlsst lang="sina"}, "the place of shade", an enclave of about ninety [[lore-flksenali|Senali]], the [[affiliation-nclvhlsst|Enclave of Helsaisto]]. Its hearths stand under the great trees above the flat stone, a short walk from where a renunciant sits. No renunciant has seen them, and until this spring no hearth had spoken to one.
 
 **The renunciants.** The enclave lets a renunciant who comes up the stream sit at the stone for as long as he sits there and asks for nothing. The fruit on the stone is left by the hearths, and the paths turn him back if he walks on toward them. A renunciant who has sat long enough to be no trouble to anyone is left alone; one who goes looking is led round in the shade until he finds himself back at the hostel. The hearths count this a keeping of guest-right, and they keep it without ever speaking to the man.
 

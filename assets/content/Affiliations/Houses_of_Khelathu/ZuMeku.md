@@ -43,7 +43,7 @@ sohl: {system: {commonSkills: []}}
 
 ## Overview {#overview}
 
-"Every one of us is [Meqes]{lang="khel"}," a palace scribe tells a clerk new to the court, "and the number is how you tell which." [Zu'Meku]{.name ref=affiliation-zumeku lang="khel"} is the house that holds the throne of [[affiliation-empireakhlth|Au'Khelathu]]. Its head [Meqes I]{.name data-type="being/npc"} stood beside the child [Kuz'el'Retha III]{.name data-type="being/npc"} and was crowned in the child's second year ([[lore-childfloods|the Child of Three Floods]]), in 390 AF. He kept his own given name as his throne name, and every Gar-Au of the house since has been crowned [Meqes]{lang="khel"}. The house is two and a half centuries old, the longest-lived in the Near Count ([[lore-akhhsmeqes|the House of Meqes]]).
+"Every one of us is [meqes]{lang="khel"}," a palace scribe tells a clerk new to the court, "and the number is how you tell which." [zu'meku]{.name ref=affiliation-zumeku lang="khel"} is the house that holds the throne of [[affiliation-empireakhlth|Au'Khelathu]]. Its head [Meqes I]{.name data-type="being/npc"} stood beside the child [Kuz'el'Retha III]{.name data-type="being/npc"} and was crowned in the child's second year ([[lore-childfloods|the Child of Three Floods]]), in 390 AF. He kept his own given name as his throne name, and every Gar-Au of the house since has been crowned [meqes]{lang="khel"}. The house is two and a half centuries old, the longest-lived in the Near Count ([[lore-akhhsmeqes|the House of Meqes]]).
 
 ## The House Now {#the-house-now}
 

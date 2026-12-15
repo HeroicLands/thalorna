@@ -17,7 +17,7 @@ data:
   notes: "The principal Osket village, above the throat of Suryadvar—stacked stone on a south-facing slope, full for two months of the year and shut for ten."
 ---
 
-[Oskhelt]{.name ref=place-oskhelt lang="oske"} is the one place on the wall where a lowlander arranges a crossing instead of being granted one. It stands on a south-facing slope above the upper stages of [[place-suryadvar|Suryadvar]], four days' climb from [[place-suryagarha|Suryagarha]] and well above anything that will grow grain, and it is the largest settlement of [[affiliation-osketguides|the Osket]].
+[oskhelt]{.name ref=place-oskhelt lang="oske"} is the one place on the wall where a lowlander arranges a crossing instead of being granted one. It stands on a south-facing slope above the upper stages of [[place-suryadvar|Suryadvar]], four days' climb from [[place-suryagarha|Suryagarha]] and well above anything that will grow grain, and it is the largest settlement of [[affiliation-osketguides|the Osket]].
 
 The houses are stacked stone, built into the slope with the beast-floor beneath and the living-floor above, roofed in slate and turf and sharing walls wherever the ground allows. Six hundred and forty people winter here. In the open season the figure doubles and more.
 

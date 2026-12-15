@@ -30,7 +30,7 @@ The weather follows the same monsoon as the mainland coast. The rains come up ou
 
 ## Peoples {#peoples}
 
-The Selowe are nearly everyone. They live in lines, the kin descended through mothers, and each island is ruled by the council of its navigators beside the line-mothers; [[affiliation-selowe|the Sea-Road People]] describes the councils. On Owarel a few hundred lineless people live at the canoe-houses as bailers, most of them the descendants of the people of [Esemo]{.name data-type="place/feature" lang="selw"}.
+The Selowe are nearly everyone. They live in lines, the kin descended through mothers, and each island is ruled by the council of its navigators beside the line-mothers; [[affiliation-selowe|the Sea-Road People]] describes the councils. On Owarel a few hundred lineless people live at the canoe-houses as bailers, most of them the descendants of the people of [esemo]{.name data-type="place/feature" lang="selw"}.
 
 The ocean bands of the [[lore-flktalimari|Talimari]] range the islands on their rounds. They follow the shoals through the reef passes, feed in the lagoons in season, and cross the deep water between the islands on routes of their own. A few bands come each spring to brood in the brackish shallows of Owarel's stream mouth, the only such water in the islands. The Selowe meet them at sea more often than any other humans do, and the two peoples trade and quarrel in movement-speech.
 
@@ -40,7 +40,7 @@ A trader from a Vedyari colony comes out with the Selowe canoes now and then and
 
 - **[[place-owarel|Owarel]]**, the high island, with about 1,400 people, the largest canoe-houses, both of Owarel's schools of navigators and the stream mouth where the Talimari brood.
 - **[Tolarel]{.name data-type="place/settlement"}**, the reef island, the largest atoll of the east, with about 600 people and the canoe-houses of the [Wesira]{.name data-type="affiliation/lineage"} line.
-- [Esemo]{.name data-type="place/feature" lang="selw"}, the lagoon, two days east of Owarel, empty since a storm salted its taro pits two generations ago. Owarel's lines fish its reef.
+- [esemo]{.name data-type="place/feature" lang="selw"}, the lagoon, two days east of Owarel, empty since a storm salted its taro pits two generations ago. Owarel's lines fish its reef.
 - **[Nekarel]{.name data-type="place/feature"}**, the bird island, a sandbar of seabirds and turtle nests on the road between Owarel and Tolarel, where canoes put in for eggs and water from the rain catch.
 
 ## The Present {#present}

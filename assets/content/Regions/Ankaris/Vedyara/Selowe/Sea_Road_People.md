@@ -98,7 +98,7 @@ Islands deal with each other through their navigators, who carry the councils' w
 
 The two schools of Owarel are quarreling over the dead. The line-mother of the [Kesolu]{.name data-type="affiliation/lineage"} line died late in the sailing season, and her line wants her last road to [Tolarel]{.name data-type="place/settlement"} sailed before the rains. Kesolu's own navigator is [Lemou]{.name data-type="being/npc"}, master of the Lemowe, who says the dead need no canoe and will not steer into the storms that come as the rains arrive. Yeleli has offered to steer it for the Yeluwe, and Lemou has forbidden every Lemowe steersman to crew for her. The council has not met on it, because Yeleli would open it and Lemou would sit second.
 
-On Tolarel the Lemowe have taken a road back from [Tiraufe]{.name data-type="being/npc"} of the [Wesira]{.name data-type="affiliation/lineage"} line, and nobody on the island will say why. The lineless people of [Esemo]{.name data-type="place/feature" lang="selw"} on Owarel are asking every navigator for a canoe home.
+On Tolarel the Lemowe have taken a road back from [Tiraufe]{.name data-type="being/npc"} of the [Wesira]{.name data-type="affiliation/lineage"} line, and nobody on the island will say why. The lineless people of [esemo]{.name data-type="place/feature" lang="selw"} on Owarel are asking every navigator for a canoe home.
 
 ## Law {#law}
 

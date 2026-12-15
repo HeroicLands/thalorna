@@ -54,7 +54,7 @@ Two gathering bands took the license. One came back to the margin after nine day
 
 # The Truth of the Standing Lights {#truth .secret}
 
-**The enclave.** The ridge is [Tilvaisto]{.name ref=affiliation-nclvtlvst lang="sina"}, "the place of the seam of light", an enclave of about a hundred and fifty [[lore-flksenali|Senali]], the [[affiliation-nclvtlvst|Enclave of Tilvaisto]]. Its hearths are grown into the old trees along the crest, and the pale lights are their lamps, seen where the forest lets them be seen. The voices are the hearths singing. The paths that vanish and the walk that ends on the bank it began from are the ridge's keeping, the same that every enclave has, and they harm nobody.
+**The enclave.** The ridge is [tilvaisto]{.name ref=affiliation-nclvtlvst lang="sina"}, "the place of the seam of light", an enclave of about a hundred and fifty [[lore-flksenali|Senali]], the [[affiliation-nclvtlvst|Enclave of Tilvaisto]]. Its hearths are grown into the old trees along the crest, and the pale lights are their lamps, seen where the forest lets them be seen. The voices are the hearths singing. The paths that vanish and the walk that ends on the bank it began from are the ridge's keeping, the same that every enclave has, and they harm nobody.
 
 **The glowvines.** The low lights are glowvines, as the gatherers say. Many of them hang in the deepest hollow below the ridge, under the stream the second band followed, and over many seasons one and another creeps out of it along the roots into the smaller hollows toward the crest. The enclave's wardens burn each one that reaches them. The deep hollow itself the wardens have never cleared.
 

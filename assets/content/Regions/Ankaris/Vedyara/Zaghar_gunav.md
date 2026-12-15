@@ -10,7 +10,7 @@ data: {lore: [flkkhazar], parents: [ankrscntnnt], population: {actual: 0}, packF
 
 ## Overview {#overview}
 
-[Zaghar-gunáv]{.name ref=place-zghrgunav lang="khaz"}, "the delving of ore", is the first hold the [[lore-flkkhazar|Khazár Folk]] cut anywhere but in Khazartúrn, and the first place their record calls a hold, _khardev_.
+[zaghar-gunáv]{.name ref=place-zghrgunav lang="khaz"}, "the delving of ore", is the first hold the [[lore-flkkhazar|Khazár Folk]] cut anywhere but in Khazartúrn, and the first place their record calls a hold, _khardev_.
 
 :::secret {title="Where it lies"}
 It lies in a cave on the ridge north of the city's valley in [[place-sthrnwall|the Southern Wall]] of [[place-graznmntns|the Grazian Mountains]], two days' walk from the city. Its sister hold, [[place-farzsumad|Farz-sumád]], lies a day farther along the same ridge.
