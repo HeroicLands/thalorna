@@ -26,7 +26,7 @@ Dunkelwald's argument with the wider tribes is the oldest kind a conservative vi
 
 ## The Present {#present}
 
-The village keeps its full rites by the clock of the hunt and the hearth. Eldrún tends the sacred groves, and the council's vote turns on her word first. Frodwin keeps the oral history, and Theodbán works the small vein that supplies the village's tools. The young hunters who leave for a landing village's trade and a War Chief's warband do not come home, and the warband thins each generation, though the elders keep their answer that the Deepwood's way has outlasted every easier one.
+The village keeps its full rites by the clock of the hunt and the hearth, and this year its quarrel with the young who leave has come back to it on the Deepwood paths. Three young hunters who had left Dunkelwald for a landing village's trade killed a goblin on those paths this spring, and since then the goblins have taken from every party, gift or no gift, and two of Dunkelwald's own trappers have been found in pits ([[place-vethgfttr|The Gift Trees]]). Eldrún wants the gifts doubled at every tree. The War Chief, [Vethgar ira Domhár wur Dunkelwald]{.name data-type="being/npc"}, whose warband thins each generation, wants the whole hunting band out on the paths, and the young men who stayed want to go with him. The Other Chief sides with whichever seat will open the paths first. The council's vote turns on the Shaman's word, as it always has, and this year Vethgar is asking whether it should. Frodwin keeps the oral history, and Theodbán works the small vein that supplies the village's tools.
 
 ## See Also {#see-also}
 

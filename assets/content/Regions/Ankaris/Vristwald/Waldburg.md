@@ -28,7 +28,7 @@ Waldburg has no treasury, no standing garrison and no wall around anything but t
 
 ## The Present {#present}
 
-Furs, amber and captives pass through the crossing in every trading season, and Wítharik's river-boats carry them down to the Nordmen buyers. The Frithmund Arnhilda holds the peace at the seasonal market, where traders swear on the ringed stone and a killing is answered at once by every tribe present. The Other Chief hears more bargains and kin debts than one person can settle promptly, and the War Chief guards the palisade and the visiting war-bands. Wíthgar forges weapons for the visiting warriors. The elders of other villages come only when imminent danger needs several villages to act together, bring their fragments of the Sundered Talisman and acclaim a common Harthúl; when the response ends they leave.
+Furs, amber and captives pass through the crossing in every trading season, and Wítharik's river-boats carry them down to the Nordmen buyers. The Frithmund Arnhilda holds the peace at the seasonal market, where traders swear on the ringed stone and a killing is answered at once by every tribe present. The Other Chief hears more bargains and kin debts than one person can settle promptly, and the War Chief guards the palisade and the visiting war-bands. Wíthgar forges weapons for the visiting warriors. Every season the upriver villages bring the market their complaint that [[place-grimholt|Grimholt]], fortified as well as it is, acts like more than a village, and the market never settles it. The elders of other villages come only when imminent danger needs several villages to act together, bring their fragments of the Sundered Talisman and acclaim a common Harthúl; when the response ends they leave.
 
 ## See Also {#see-also}
 

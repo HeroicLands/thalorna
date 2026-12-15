@@ -26,7 +26,7 @@ The Other Chief holds the strongest of the three seats, and the Shaman keeps the
 
 ## The Present {#present}
 
-The refuge is the village's open argument. The Other Chief has promised the people of Wulfstein room inside the palisade during a Grukar alarm, the War Chief wants the gate shut after the first warning horn, and families who sheltered here last winter have begun bringing food in ahead of time. The night watch listens toward the marsh edge, where the paths to Grimhreth begin, and the stores hold two hundred and fifty residents and no more.
+The refuge is the village's open argument. The Other Chief has promised the people of Wulfstein room inside the palisade during a Grukar alarm, the War Chief wants the gate shut after the first warning horn, and families who sheltered here last winter have begun bringing food in ahead of time. The night watch, [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]] among it, listens toward the marsh edge, where the paths to Grimhreth begin, and the stores hold two hundred and fifty residents and no more.
 
 ## See Also {#see-also}
 

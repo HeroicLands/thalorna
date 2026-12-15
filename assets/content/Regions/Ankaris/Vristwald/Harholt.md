@@ -24,7 +24,7 @@ When the [Stormhand Brotherhood]{.name data-type="affiliation/venture"} marched 
 
 ## The Present {#present}
 
-A muster gathers under the old pines each thaw, and the War Chief, who holds the leading seat, hosts it. The western villages still meet there when a danger is common to all of them.
+A muster gathers under the old pines each thaw, and the War Chief, who holds the leading seat, hosts it. The western villages' elders meet there when a danger is common to all of them, and they have not agreed that [[affiliation-sonsmuspell|the Sons of Eldheim]] are one. The Sons have burned villages on the western shore since about 635; the shore villages are the ones burning, the inland villages would have to send their war-bands to the coast for a season, and [[being-thrnkbldtscbr|Thornak Bludtusk Barsk]] argues for a common muster ([[lore-westernshore|The Sons on the Western Shore]]).
 
 ## See Also {#see-also}
 

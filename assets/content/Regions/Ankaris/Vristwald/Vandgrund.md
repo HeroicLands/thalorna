@@ -28,7 +28,7 @@ The Other Chief is [[being-vndhlmblthskr|Vandhelm ira Balthskorn wur Vandgrund]]
 
 ## The Present {#present}
 
-The Other Chief counts every sack that travels uphill and sets aside grain for the winter closure of the road. A family trading with pass guides has hidden part of its harvest rather than surrender it to the common store. The Shaman supports a public reckoning, and the War Chief fears a harsh judgment will drive the guides away.
+The Other Chief, Vandhelm, counts every sack that travels uphill and sets aside grain for the winter closure of the road. A family trading with pass guides has hidden part of its harvest rather than surrender it to the common store. The Shaman supports a public reckoning, and the War Chief fears a harsh judgment will drive the guides away.
 
 ## See Also {#see-also}
 

@@ -24,7 +24,7 @@ Its western waters run to the bay; others pass through neighboring lands, among 
 
 ## The Present {#present}
 
-Each landing answers to its own elders while boats and traders connect them. In summer a river party outpaces walkers, spring thaw stops both, and winter ice turns the channels into sled and war-band roads. Furs go down from the northern trap grounds, and Velanthian goods come back up toward [[place-grimholt|Grimholt]] and [[place-waldburg|Waldburg]].
+Each landing answers to its own elders while boats and traders connect them. In summer a river party outpaces walkers, spring thaw stops both, and winter ice turns the channels into sled and war-band roads. Furs go down from the northern trap grounds, and Velanthian goods come back up toward [[place-grimholt|Grimholt]] and [[place-waldburg|Waldburg]]. The villages upriver of Grimholt bring their complaint against its landing, that a landing fortified that well acts like more than a village, to the Waldburg market every season, and the market never settles it.
 
 ## See Also {#see-also}
 

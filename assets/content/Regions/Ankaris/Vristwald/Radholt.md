@@ -24,7 +24,7 @@ The alarm sounds the moment anyone is missing near [[place-grimak|Grimak]]. The 
 
 ## The Present {#present}
 
-The grove council keeps the decision to sound the alarm, and it sounds the moment anyone is missing near [[place-grimak|Grimak]]. The whole village goes out with torches before dark. The Shaman holds the leading seat under the crow.
+The grove council keeps the decision to sound the alarm, and it sounds the moment anyone is missing near [[place-grimak|Grimak]]. The whole village goes out with torches before dark. At the thicket's edge the young nest of [[place-thraholt|Thraholt]] grows, and the Skathwald elders have not decided whether to muster against it. The Shaman holds the leading seat under the crow.
 
 ## See Also {#see-also}
 

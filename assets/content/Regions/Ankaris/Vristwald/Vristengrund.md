@@ -22,7 +22,7 @@ data:
 
 ## The Present {#present}
 
-The elders sit without a chief over them, and the village is the one the tellings credit with the custom of splitting a village at five hundred people.
+The elders sit without a chief over them, and the village is the one the tellings credit with the custom of splitting a village at five hundred people. Its paths are the Deepwood's, and since the bargain at [[place-vethgfttr|the Gift Trees]] broke this spring the goblins have taken from every party on them, gift or no gift.
 
 ## See Also {#see-also}
 

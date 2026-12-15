@@ -30,7 +30,7 @@ The village's reciter, [[being-hrskldldskld|Harskald ira Eldskald wur Wulfstein]
 
 ## The Present {#present}
 
-The Shaman keeps small warning fires on the high stones, and the War Chief orders them dark during Grukar incursions so the sentries can see movement below. A hunting party is missing, and both arguments press: the fires might guide survivors home, or guide pursuers after them.
+The Shaman keeps small warning fires on the high stones, and the War Chief orders them dark during Grukar incursions so the sentries can see movement below. A hunting party is missing, Harskald's sister's son among it, and both arguments press: the fires might guide survivors home, or guide pursuers after them.
 
 ## See Also {#see-also}
 

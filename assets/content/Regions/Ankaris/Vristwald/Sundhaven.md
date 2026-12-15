@@ -24,7 +24,7 @@ Varokh villages name each winter for what happened in it, and Sundhaven's is the
 
 ## The Present {#present}
 
-The whale's ribs stand over the village gate, and the Shaman, who holds the leading seat, keeps the story of the winter the whale came ashore. Sundhaven's winter is named for it ([[lore-wintertally|The Tally of Winters]]).
+The whale's ribs stand over the village gate, and the Shaman, who holds the leading seat, keeps the story of the winter the whale came ashore. Sundhaven's winter is named for it ([[lore-wintertally|The Tally of Winters]]). The village stands on the shore where [[affiliation-sonsmuspell|the Sons of Eldheim]] have come ashore and burned villages since about 635, and the western elders have not agreed to a common muster against them.
 
 ## See Also {#see-also}
 

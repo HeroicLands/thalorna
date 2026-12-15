@@ -24,7 +24,7 @@ The village sings its lament at the turning of the seasons beside [[place-mahnhr
 
 ## The Present {#present}
 
-The village sings its lament beside [[place-mahnhrom|Mahnhrum]] at the turning of each season. The old people still say which of the three lost villages their kindred came from, and the Other Chief holds the leading seat under the rabbit totem. A Grukar raid that takes another of its people reopens the question at the mound.
+The village sings its lament beside [[place-mahnhrom|Mahnhrum]] at the turning of each season, and the old people still say which of the three lost villages their kindred came from. A day's walk east the young nest of [[place-thraholt|Thraholt]] grows at the edge of Grimak, and the Skathwald elders have not decided whether to muster against it. A Grukar raid that takes another of Mahnreth's people opens the old argument at the mound at once: whether to open it for the new name or raise another. The Other Chief holds the leading seat under the rabbit totem.
 
 ## See Also {#see-also}
 
@@ -38,7 +38,7 @@ The village sings its lament beside [[place-mahnhrom|Mahnhrum]] at the turning o
 : the kinsmen's mound beside it
 
 [[place-weskstein|Weskstein]]
-: the village that grew up round a lost village's totem stone
+: the village that grew up around a lost village's totem stone
 
 [[lore-grimakburning|The Burning at Grimak]]
 : the war that made the clearing

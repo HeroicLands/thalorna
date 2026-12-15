@@ -24,7 +24,7 @@ Eagle villages set a watch on the cliff where the birds nest and read the pair's
 
 ## The Present {#present}
 
-The cliff watch keeps its eyes on the water for hulls out of [[place-stormveld|Stormveld]], and the War Chief, who holds the leading seat, answers for what the village does when one appears. The eagle pair on the cliff are still read as omens, and no one in the village will kill one.
+The cliff watch keeps its eyes on the water for hulls out of [[place-stormveld|Stormveld]]. The Sons have burned several villages of this shore since Arnwern, and the elders have raised no common muster against them. The War Chief, who holds the leading seat, answers for what Arnholt does when a hull appears. [[being-thrnkbldtscbr|Thornak Bludtusk Barsk]] argues for a muster and wants its command. The eagle pair on the cliff are still read as omens, and no one in the village will kill one.
 
 ## See Also {#see-also}
 

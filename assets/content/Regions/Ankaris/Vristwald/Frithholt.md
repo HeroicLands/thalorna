@@ -22,7 +22,7 @@ data:
 
 ## The Present {#present}
 
-The village goes on sheltering displaced kin without claiming them as its own, and the Other Chief holds the leading seat. It is the village nearest the old lost ground.
+The village goes on sheltering displaced kin without claiming them as its own, and the Other Chief holds the leading seat. It is the village nearest the old lost ground and one of the villages nearest [[place-thraholt|Thraholt]], the young Grukar nest at the edge of the Grimak thicket, and the Skathwald elders have not decided whether to muster against it.
 
 ## See Also {#see-also}
 

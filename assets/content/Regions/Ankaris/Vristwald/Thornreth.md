@@ -28,7 +28,7 @@ The War Chief holds the strongest of the three seats, and the Shaman keeps the [
 
 ## The Present {#present}
 
-The gate is broad enough for the neighboring prince's wagons, and armed escorts wait for them. The women who bargain at the gate say the escorts have begun to decide prices as well as safety. The Other Chief, who holds the customary right to speak for the village in trade, refuses to witness bargains struck under arms.
+The gate is broad enough for the neighboring prince's wagons, and armed escorts wait for them. The women who bargain at the gate say the escorts have begun to decide prices as well as safety, and Thornina sends a wagoner away rather than strike a price beside an escort's spear. The Other Chief, who holds the customary right to speak for the village in trade, refuses to witness bargains struck under arms.
 
 ## See Also {#see-also}
 

@@ -30,7 +30,7 @@ The War Chief is [[being-grmhrchrth|Grimhár ira Eichrith wur Eichholt]].
 
 ## The Present {#present}
 
-The Shaman's mark on the oldest oaks holds, and the village cuts only fallen timber there. The young warband that lost its hulls to a raid keeps taking live oak for boats, and the War Chief will not disarm men whose boats keep rival raiders away. Villagers argue trunk by trunk over which count as fallen once an axe has touched them.
+The Shaman's mark on the oldest oaks holds, and the village cuts only fallen timber there. The young warband that lost its hulls to a raid keeps taking live oak for boats, and the War Chief, Grimhár, will not disarm men whose boats keep rival raiders away. Villagers argue trunk by trunk over which count as fallen once an axe has touched them.
 
 ## See Also {#see-also}
 

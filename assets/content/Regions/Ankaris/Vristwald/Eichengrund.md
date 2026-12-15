@@ -26,7 +26,7 @@ Eichengrund's tension is the one that follows its War Chief rather than the vill
 
 ## The Present {#present}
 
-Athalwa's hall is the busiest building in the clearing, with envoys, petitioners and her sworn warriors coming and going, and the warband trains for siegecraft as much as for the field. The kin who want a man in her seat make their case to anyone who stays long enough, and her warband answers with her visions and her victories. Thornak's hunting band and the Weskár's boar rites go on alongside the quarrel, and the village works its forest rather than merely living in it.
+Athalwa's hall is the busiest building in the clearing, with envoys, petitioners and her sworn warriors coming and going, and the warband trains for siegecraft as much as for the field. The kin who want a man in her seat make their case to anyone who stays long enough, and her warband answers with her visions and her victories. Thornak argues among the elders for a common muster against [[affiliation-sonsmuspell|the Sons of Eldheim]] on the western shore, and Eichengrund's own Shaman opposes him ([[lore-westernshore|The Sons on the Western Shore]]). The Weskár's boar rites go on alongside both quarrels, and the village works its forest rather than merely living in it.
 
 ## See Also {#see-also}
 

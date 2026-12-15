@@ -28,7 +28,7 @@ The Shaman is [[being-thlrnrthrnd|Thalrún ira Erthrúnd wur Erthhaven]].
 
 ## The Present {#present}
 
-The bear den above the terrace is left undisturbed, and the Other Chief's arrangement to replace the lost sheep from the winter store is carried out. The War Chief calls the payment a bounty on restraint and keeps his hunters ready for the bear's return. The households wait for the next thaw to learn which elder they obey.
+Thalrún keeps the bear den above the terrace undisturbed, and the Other Chief's arrangement to replace the lost sheep from the winter store is carried out. The War Chief calls the payment a bounty on restraint and keeps his hunters ready for the bear's return. The households wait for the next thaw to learn which elder they obey.
 
 ## See Also {#see-also}
 
