@@ -3,6 +3,7 @@ shortcode: genhen
 name: {full: "Ritual: Genhwen", en: [The Minister of Entropy], tant: [Genhwen]}
 type: skill
 subType: mystical
+description: "A petition to Hwen Sei, the Bureau of Unraveling, which conducts authorized unraveling."
 tags: [tengwou, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

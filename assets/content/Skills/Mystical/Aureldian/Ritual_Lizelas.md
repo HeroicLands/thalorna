@@ -3,6 +3,7 @@ shortcode: lizelas
 name: {full: "Ritual: Lizelas", en: [The Nurturer], vyl: [Lizelas]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Faith of Lizelas, the Nurturer."
 tags: [aureldian, faith-skill, draft]
 data: {icon: lizelas, templatePriority: null, packFolder: aureldian}
 sohl:

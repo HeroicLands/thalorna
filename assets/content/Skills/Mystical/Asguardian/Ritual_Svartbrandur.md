@@ -3,6 +3,7 @@ shortcode: svartbrandur
 name: {full: "Ritual: Svartbrandur", en: [The Flameborn Path]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Faith of Svartbrandur, the Flameborn Path."
 tags: [asguardian, faith-skill, draft]
 data: {icon: svartbrandur, templatePriority: null, packFolder: asguardian}
 sohl:

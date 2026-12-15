@@ -3,6 +3,7 @@ shortcode: azravan
 name: {full: "Ritual: Azravan", en: [Lord of the Final Horizon]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Faith of Azravan, Lord of the Final Horizon."
 tags: [ashalan, faith-skill, draft]
 data: {templatePriority: null, packFolder: ashalan}
 sohl:

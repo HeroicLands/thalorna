@@ -3,6 +3,7 @@ shortcode: velgrimur
 name: {full: "Ritual: Velgrimur", en: [The Serpent's Path]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Faith of Velgrimur, the Serpent's Path."
 tags: [asguardian, faith-skill, draft]
 data: {icon: velgrimur, templatePriority: null, packFolder: asguardian}
 sohl:

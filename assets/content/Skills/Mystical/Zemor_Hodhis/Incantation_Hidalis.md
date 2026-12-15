@@ -3,6 +3,7 @@ shortcode: hidalis
 name: {full: Incantation Hidalis}
 type: skill
 subType: mystical
+description: "The incantation skill of Rhezin Hidalis."
 tags: [zemor-hodhis, draft]
 data: {icon: hidalis, templatePriority: null, packFolder: zemorhodhis}
 sohl:

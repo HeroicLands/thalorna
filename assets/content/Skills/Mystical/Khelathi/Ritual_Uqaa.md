@@ -3,6 +3,7 @@ shortcode: ritualuqaa
 name: {full: "Ritual: Uqa'a", en: [The Solar Flame]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Faith of Uqa'a, the Solar Flame."
 tags: [khelathi, faith-skill, draft]
 data: {icon: uqaa, templatePriority: null, packFolder: regkhskl}
 sohl:

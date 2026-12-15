@@ -3,6 +3,7 @@ shortcode: wansouzhuo
 name: {full: "Ritual: Wansou Zhwo", en: [The Chief Auditor of Souls], tant: [Wansou Zhwo]}
 type: skill
 subType: mystical
+description: "A petition to Singwou, the Ministry of Final Account, for the safe passage of a relative who has died."
 tags: [tengwou, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

@@ -6,6 +6,7 @@ name:
   tant: [Watsai]
 type: skill
 subType: mystical
+description: "The deliberate corruption of the imperial classification apparatus from within."
 tags: [celestial-pantheon, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

@@ -3,6 +3,7 @@ shortcode: meghonata
 name: {full: "Ritual: Meghonata", en: [Lord of Thunder], vedy: [meghonata]}
 type: skill
 subType: mystical
+description: "One of Meghonata's Ordeals for Favor, for which the weather sets the hour and the devotee does not."
 tags: [varnuka, faith-skill]
 data: {templatePriority: null, packFolder: varnuka}
 sohl:

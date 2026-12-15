@@ -6,6 +6,7 @@ name:
   tant: [Hwenzhwo]
 type: skill
 subType: mystical
+description: "No petition is filed and no prayer is said, because invocation requires categorizing and Hwenzhwo is the refusal of category."
 tags: [celestial-pantheon, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

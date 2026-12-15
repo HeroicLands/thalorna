@@ -3,6 +3,7 @@ shortcode: yozhuo
 name: {full: "Ritual: Yozhwo", en: [The Custodian of Lost Seals, The Seal-Thief], tant: [Yozhwo]}
 type: skill
 subType: mystical
+description: "A petition made directly to the Custodian of Lost Seals, who deals with mortals only rarely."
 tags: [celestial-pantheon, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

@@ -3,6 +3,7 @@ shortcode: vyalendra
 name: {full: "Ritual: Vyalendra", en: [The Shaper of Worlds], vedy: [vyalendra]}
 type: skill
 subType: mystical
+description: "One of Vyalendra's Ordeals for Favor, each a trial of the builder's own hands and hunger."
 tags: [varnuka, faith-skill]
 data: {templatePriority: null, packFolder: varnuka}
 sohl:

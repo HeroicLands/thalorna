@@ -6,6 +6,7 @@ name:
   vedy: [agmi-pantra]
 type: skill
 subType: mystical
+description: "The Purgation: a fast, a formal confession and the burning of an object that stands for what is to be released."
 tags: [varnuka, faith-skill]
 data: {templatePriority: null, packFolder: varnuka}
 sohl:

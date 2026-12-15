@@ -3,6 +3,7 @@ shortcode: blackflame
 name: {full: "Ritual: The Black Flame", en: [The Black Flame, Ústaran Heresy]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Black Flame."
 tags: [aureldian, faith-skill, draft]
 data: {icon: blackflame, templatePriority: null, packFolder: aureldian}
 sohl:

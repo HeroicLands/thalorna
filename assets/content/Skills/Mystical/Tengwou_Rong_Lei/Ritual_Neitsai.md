@@ -3,6 +3,7 @@ shortcode: neitsai
 name: {full: "Ritual: Neitsai", en: [The Minister of Continuity], tant: [Neitsai]}
 type: skill
 subType: mystical
+description: "A petition to Tsai Sei, the Bureau of Creation, which keeps things what they were classified as."
 tags: [tengwou, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

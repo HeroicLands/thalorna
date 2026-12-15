@@ -3,6 +3,7 @@ shortcode: piqalkulqat
 name: {full: "Ritual: P'iqal Kul'qat", en: [Builder of the Sacred Peak], kiichek: [P'iqal Kul'qat]}
 type: skill
 subType: mystical
+description: "Two workings, at a work's beginning and its end: the Kul'qat Tik'il, the foundation-laying, and the Kul'qat Ts'apel, the dedication."
 tags: [itsani, faith-skill]
 data: {icon: null, templatePriority: null, packFolder: itsani}
 sohl:

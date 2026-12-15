@@ -3,6 +3,7 @@ shortcode: kanixhakan
 name: {full: "Ritual: K'anish Ha'kan", en: [The Golden Giver], kiichek: [K'anish Ha'kan]}
 type: skill
 subType: mystical
+description: "The blessing of the seed at the Chuqtik."
 tags: [itsani, faith-skill]
 data: {icon: null, templatePriority: null, packFolder: itsani}
 sohl:

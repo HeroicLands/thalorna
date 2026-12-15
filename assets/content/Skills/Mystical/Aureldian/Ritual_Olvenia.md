@@ -3,6 +3,7 @@ shortcode: olvenia
 name: {full: "Ritual: Ólvenia", en: [Ólvenia, The Bountiful One]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Faith of Ólvenia, the Bountiful One."
 tags: [aureldian, faith-skill, draft]
 data: {icon: olvenia, templatePriority: null, packFolder: aureldian}
 sohl:

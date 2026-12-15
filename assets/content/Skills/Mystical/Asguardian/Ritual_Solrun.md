@@ -3,6 +3,7 @@ shortcode: solrun
 name: {full: "Ritual: Solrún", en: [The Golden Path]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Faith of Solrún, the Golden Path."
 tags: [asguardian, faith-skill, draft]
 data: {icon: solrun, templatePriority: null, packFolder: asguardian}
 sohl:

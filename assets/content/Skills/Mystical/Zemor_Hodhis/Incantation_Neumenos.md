@@ -3,6 +3,7 @@ shortcode: neumenos
 name: {full: Incantation Neumenos}
 type: skill
 subType: mystical
+description: "The incantation skill of Rhezin Neumenos."
 tags: [zemor-hodhis, draft]
 data: {icon: neumenos, templatePriority: null, packFolder: zemorhodhis}
 sohl:

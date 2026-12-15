@@ -3,6 +3,7 @@ shortcode: kentra
 name: {full: Incantation Kentra}
 type: skill
 subType: mystical
+description: "The incantation skill of Kentra."
 tags: [zemor-hodhis, draft]
 data: {icon: kentra, templatePriority: null, packFolder: zemorhodhis}
 sohl:

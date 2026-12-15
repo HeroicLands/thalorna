@@ -3,6 +3,7 @@ shortcode: zefaris
 name: {full: Incantation Zefaris}
 type: skill
 subType: mystical
+description: "The incantation skill of Rhezin Zefaris."
 tags: [zemor-hodhis, draft]
 data: {icon: zefaris, templatePriority: null, packFolder: zemorhodhis}
 sohl:

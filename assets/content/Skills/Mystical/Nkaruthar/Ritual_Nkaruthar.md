@@ -6,6 +6,7 @@ name:
   okha: [Nkaru'thar]
 type: skill
 subType: mystical
+description: "The ritual skill of Nkaru'thar, the Eternal Flame."
 tags: [nkaruthar, faith-skill, draft]
 data: {templatePriority: null, packFolder: nkaruthar}
 sohl:

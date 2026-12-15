@@ -3,6 +3,7 @@ shortcode: daotouwochai
 name: {full: "Ritual: Dautou Wochai", tant: [Dautou Wochai]}
 type: skill
 subType: mystical
+description: "A formal petition to the Lord of Metal."
 tags: [celestial-pantheon, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

@@ -6,6 +6,7 @@ name:
   vedy: [svapnasari-sameja]
 type: skill
 subType: mystical
+description: "The dream-reading: a petitioner sleeps at the monastery and a Dorshaka records what is dreamed."
 tags: [varnuka, faith-skill]
 data: {templatePriority: null, packFolder: varnuka}
 sohl:

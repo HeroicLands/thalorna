@@ -3,6 +3,7 @@ shortcode: zunelas
 name: {full: "Ritual: Zunelas", en: [Zunelas, The Veiled Dreamer]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Faith of Zunelas, the Veiled Dreamer."
 tags: [aureldian, faith-skill, draft]
 data: {icon: zunelas, templatePriority: null, packFolder: aureldian}
 sohl:

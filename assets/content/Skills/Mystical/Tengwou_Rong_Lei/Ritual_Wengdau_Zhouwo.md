@@ -3,6 +3,7 @@ shortcode: wengdaozhouwo
 name: {full: "Ritual: Wengdau Zhouwo", tant: [Wengdau Zhouwo]}
 type: skill
 subType: mystical
+description: "A petition to the Lord of Earth."
 tags: [celestial-pantheon, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

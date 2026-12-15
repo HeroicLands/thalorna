@@ -3,6 +3,7 @@ shortcode: marendas
 name: {full: "Ritual: Marendas", en: [Keeper of Sacred Wisdom], biza: [Marendas]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Faith of Marendas, Keeper of Sacred Wisdom."
 tags: [aureldian, faith-skill, draft]
 data: {icon: marendas, templatePriority: null, packFolder: aureldian}
 sohl:

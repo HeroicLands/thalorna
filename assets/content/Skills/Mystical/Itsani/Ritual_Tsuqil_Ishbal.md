@@ -3,6 +3,7 @@ shortcode: tzuqilixbal
 name: {full: "Ritual: Ts'uqil Ish'bal", en: [The Death Jaguar], kiichek: [Ts'uqil Ish'bal]}
 type: skill
 subType: mystical
+description: "The Recitation of the Trials, spoken over the newly dead through the night after death."
 tags: [itsani, faith-skill]
 data: {icon: null, templatePriority: null, packFolder: itsani}
 sohl:

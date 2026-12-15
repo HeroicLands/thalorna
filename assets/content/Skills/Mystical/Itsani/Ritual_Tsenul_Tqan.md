@@ -6,6 +6,7 @@ name:
   kiichek: [Ts'en'ul Tq'an]
 type: skill
 subType: mystical
+description: "The Binding of the Return, the winter-solstice chant said to hold the sun to its road, and at the scale of one person the binding of a vow."
 tags: [itsani, faith-skill]
 data: {icon: null, templatePriority: null, packFolder: itsani}
 sohl:

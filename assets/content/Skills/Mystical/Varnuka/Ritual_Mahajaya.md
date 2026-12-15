@@ -3,6 +3,7 @@ shortcode: mahajaya
 name: {full: "Ritual: Mahajaya", en: [The Eternal Preserver], vedy: [mahajaya]}
 type: skill
 subType: mystical
+description: "One of Mahajaya's Ordeals for Favor: a long public trust, kept where the community can watch it fail or hold."
 tags: [varnuka, faith-skill]
 data: {templatePriority: null, packFolder: varnuka}
 sohl:

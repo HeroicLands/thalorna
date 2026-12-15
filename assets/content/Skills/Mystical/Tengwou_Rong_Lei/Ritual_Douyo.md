@@ -3,6 +3,7 @@ shortcode: douyo
 name: {full: "Ritual: Douyo", en: [The Lost Road, The Guide Who Leads Astray], tant: [Douyo]}
 type: skill
 subType: mystical
+description: "A small rite the handlers of the Nwotsou Rwi perform just before going to work, invoking the Guide Who Leads Astray."
 tags: [celestial-pantheon, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

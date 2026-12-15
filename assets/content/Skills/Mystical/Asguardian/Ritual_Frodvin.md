@@ -3,6 +3,7 @@ shortcode: frodvin
 name: {full: "Ritual: Frodvin", en: [The Verdant Path]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Faith of Frodvin, the Verdant Path."
 tags: [asguardian, faith-skill, draft]
 data: {icon: frodvin, templatePriority: null, packFolder: asguardian}
 sohl:

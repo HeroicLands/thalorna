@@ -3,6 +3,7 @@ shortcode: sirvadar
 name: {full: "Ritual: Sirvadar", en: [The Wandering Guide]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Faith of Sirvadar, the Wandering Guide."
 tags: [ashalan, faith-skill, draft]
 data: {templatePriority: null, packFolder: ashalan}
 sohl:

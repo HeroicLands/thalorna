@@ -3,6 +3,7 @@ shortcode: fawo
 name: {full: "Ritual: Fawo", en: [The Minister of Material Fortune], tant: [Fawo]}
 type: skill
 subType: mystical
+description: "A petition to Falou Sei, the Bureau of Allocation, which holds the schedules by which harvest quality and commercial fortune are distributed."
 tags: [tengwou, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

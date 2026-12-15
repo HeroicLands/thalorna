@@ -3,6 +3,7 @@ shortcode: youwei
 name: {full: "Ritual: Youbwi", tant: [Youbwi]}
 type: skill
 subType: mystical
+description: "Mortals do not petition Youbwi: a clerk-priest checks that the petition is in order, then burns it."
 tags: [celestial-pantheon, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

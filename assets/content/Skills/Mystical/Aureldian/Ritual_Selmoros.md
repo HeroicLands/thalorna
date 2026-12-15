@@ -3,6 +3,7 @@ shortcode: selmoros
 name: {full: "Ritual: Sélmoros", en: [The Silent Judge], elav: [Sélmoros]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Faith of Sélmoros, the Silent Judge."
 tags: [aureldian, faith-skill, draft]
 data: {icon: selmoros, templatePriority: null, packFolder: aureldian}
 sohl:

@@ -3,6 +3,7 @@ shortcode: nuowo
 name: {full: "Ritual: Nwowo", en: [The Minister of Dissolution], tant: [Nwowo]}
 type: skill
 subType: mystical
+description: "A petition to Nwo Sei, the Bureau of Returns."
 tags: [tengwou, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

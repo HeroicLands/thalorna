@@ -3,6 +3,7 @@ shortcode: pirethos
 name: {full: Incantation Pirethos}
 type: skill
 subType: mystical
+description: "The incantation skill of Rhezin Pirethos."
 tags: [zemor-hodhis, draft]
 data: {icon: pirethos, templatePriority: null, packFolder: zemorhodhis}
 sohl:

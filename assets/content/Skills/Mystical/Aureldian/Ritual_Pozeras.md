@@ -3,6 +3,7 @@ shortcode: pozeras
 name: {full: "Ritual: Pozeras", en: [The Wayfarer], vyl: [Pozeras]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Faith of Pozeras, the Wayfarer."
 tags: [aureldian, faith-skill, draft]
 data: {icon: pozeras, templatePriority: null, packFolder: aureldian}
 sohl:

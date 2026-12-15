@@ -6,6 +6,7 @@ name:
   kiichek: [P'uqil Ch'akun]
 type: skill
 subType: mystical
+description: "Two workings for the god's two aspects: the k'ishkan ch'alish, the rain-calling, and the Ts'umaq'tsuqalil, the Binding of the Serpent."
 tags: [itsani, faith-skill]
 data: {icon: null, templatePriority: null, packFolder: itsani}
 sohl:

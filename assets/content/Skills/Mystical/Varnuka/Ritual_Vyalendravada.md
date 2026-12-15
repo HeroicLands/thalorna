@@ -6,6 +6,7 @@ name:
   vedy: [vyalendravada]
 type: skill
 subType: mystical
+description: "The Tracing of the Pattern: the temple's central diagram is refreshed in chalk on the sanctum floor each day and the priest walks its lines."
 tags: [varnuka, faith-skill]
 data: {templatePriority: null, packFolder: varnuka}
 sohl:

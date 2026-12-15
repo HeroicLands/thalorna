@@ -3,6 +3,7 @@ shortcode: fisera
 name: {full: Incantation Fisera}
 type: skill
 subType: mystical
+description: "The incantation skill of Rhezin Fisera."
 tags: [zemor-hodhis, draft]
 data: {icon: fisera, templatePriority: null, packFolder: zemorhodhis}
 sohl:

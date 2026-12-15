@@ -3,6 +3,7 @@ shortcode: zurathra
 name: {full: "Ritual: Zúrathra", en: [Mother of the Oasis]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Faith of Zúrathra, Mother of the Oasis."
 tags: [ashalan, faith-skill, draft]
 data: {templatePriority: null, packFolder: ashalan}
 sohl:

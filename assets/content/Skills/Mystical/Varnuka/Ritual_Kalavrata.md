@@ -3,6 +3,7 @@ shortcode: kalavrata
 name: {full: "Ritual: Kalavrata", en: [The Gatekeeper of Death], vedy: [kalavrata]}
 type: skill
 subType: mystical
+description: "One of Kalavrata's Ordeals for Favor, undertaken beside the dying or the dead."
 tags: [varnuka, faith-skill]
 data: {templatePriority: null, packFolder: varnuka}
 sohl:

@@ -6,6 +6,7 @@ name:
   vedy: [pavanajitras]
 type: skill
 subType: mystical
+description: "One of Pavanajitras' Ordeals for Favor, kept on the road itself and at no shrine."
 tags: [varnuka, faith-skill]
 data: {templatePriority: null, packFolder: varnuka}
 sohl:

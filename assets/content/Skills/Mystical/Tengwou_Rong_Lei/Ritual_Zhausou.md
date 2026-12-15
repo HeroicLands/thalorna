@@ -3,6 +3,7 @@ shortcode: zhaosou
 name: {full: "Ritual: Zhausou", en: [The Unsorted, The Walking Contradiction], tant: [Zhausou]}
 type: skill
 subType: mystical
+description: "The Nwotsou Rwi invokes Zhausou in its recruitment rituals."
 tags: [celestial-pantheon, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

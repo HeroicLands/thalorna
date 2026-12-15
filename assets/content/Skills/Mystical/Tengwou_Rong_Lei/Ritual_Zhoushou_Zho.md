@@ -3,6 +3,7 @@ shortcode: zhoushouzho
 name: {full: "Ritual: Zhoushou Zho", tant: [Zhoushou Zho]}
 type: skill
 subType: mystical
+description: "A petition to the Lord of Water."
 tags: [celestial-pantheon, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

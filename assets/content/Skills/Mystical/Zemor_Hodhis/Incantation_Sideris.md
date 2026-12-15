@@ -3,6 +3,7 @@ shortcode: sideris
 name: {full: Incantation Sideris}
 type: skill
 subType: mystical
+description: "The incantation skill of Rhezin Sideris."
 tags: [zemor-hodhis, draft]
 data: {icon: sideris, templatePriority: null, packFolder: zemorhodhis}
 sohl:

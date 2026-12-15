@@ -3,6 +3,7 @@ shortcode: rinhodaoweng
 name: {full: "Ritual: Rinho Dauweng", tant: [Rinho Dauweng]}
 type: skill
 subType: mystical
+description: "A petition to the Lord of Wood."
 tags: [celestial-pantheon, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

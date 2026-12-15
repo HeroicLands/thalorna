@@ -3,6 +3,7 @@ shortcode: kayikchalix
 name: {full: "Ritual: K'ayik Ch'alish", en: [The Sacred Flame], kiichek: [K'ayik Ch'alish]}
 type: skill
 subType: mystical
+description: "The feeding of the flame, by which an offering burned with the branch's formula is said to be delivered to the god it was given for."
 tags: [itsani, faith-skill]
 data: {icon: null, templatePriority: null, packFolder: itsani}
 sohl:

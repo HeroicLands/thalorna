@@ -3,6 +3,7 @@ shortcode: weizhuo
 name: {full: "Ritual: Weizhwo", tant: [Weizhwo]}
 type: skill
 subType: mystical
+description: "The celestial notarization of a record."
 tags: [celestial-pantheon, faith-skill]
 data: {templatePriority: null, packFolder: tengwouronglei}
 sohl:

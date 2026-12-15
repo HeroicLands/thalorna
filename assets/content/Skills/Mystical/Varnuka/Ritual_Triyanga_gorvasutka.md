@@ -6,6 +6,7 @@ name:
   vedy: [triyanga-gorvasutka]
 type: skill
 subType: mystical
+description: "The Triple Blessing: the three Achoryas or their deputies speak the formulas of shaping, preserving and transforming in sequence."
 tags: [varnuka, faith-skill]
 data: {templatePriority: null, packFolder: varnuka}
 sohl:

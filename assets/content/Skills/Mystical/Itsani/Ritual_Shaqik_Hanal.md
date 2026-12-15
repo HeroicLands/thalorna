@@ -6,6 +6,7 @@ name:
   kiichek: [Shaq'ik Ha'nal]
 type: skill
 subType: mystical
+description: "The Ts'uqal Ne', the Moon Water, in which every well, spring, reservoir and sacred pool of a city is visited and blessed in a single night."
 tags: [itsani, faith-skill]
 data: {icon: null, templatePriority: null, packFolder: itsani}
 sohl:

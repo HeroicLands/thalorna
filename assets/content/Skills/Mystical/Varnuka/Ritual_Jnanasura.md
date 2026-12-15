@@ -3,6 +3,7 @@ shortcode: jnanasura
 name: {full: "Ritual: Jnanasura", en: [The Radiant Sage], vedy: [jnanasura]}
 type: skill
 subType: mystical
+description: "One of Jnanasura's Ordeals for Favor, a trial of the mind and not of the body, undertaken alone and without preparation from any school."
 tags: [varnuka, faith-skill]
 data: {templatePriority: null, packFolder: varnuka}
 sohl:

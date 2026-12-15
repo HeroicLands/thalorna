@@ -3,6 +3,7 @@ shortcode: sacredforge
 name: {full: "Ritual: The Sacred Forge", en: [The Sacred Forge, Ústaran Orthodox]}
 type: skill
 subType: mystical
+description: "The ritual skill of the Sacred Forge."
 tags: [aureldian, faith-skill, draft]
 data: {icon: sacredforge, templatePriority: null, packFolder: aureldian}
 sohl:

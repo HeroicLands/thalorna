@@ -3,6 +3,7 @@ shortcode: naliktzuqal
 name: {full: "Ritual: Nal'ik Ts'uqal", en: [The Dreamer in Moonlight], kiichek: [Nal'ik Ts'uqal]}
 type: skill
 subType: mystical
+description: "The true dream: a petitioner admitted to a dream-chamber with a stated question dreams an answer to it."
 tags: [itsani, faith-skill]
 data: {icon: null, templatePriority: null, packFolder: itsani}
 sohl:
