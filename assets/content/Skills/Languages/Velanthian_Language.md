@@ -245,6 +245,16 @@ data:
       holds: "The glider of the forest-steppe's oak groves and ravines that a Charvad person is made of."
     - name: "The eastern loans"
       holds: "The words the eastern reach took from Sovidur: the raid, the ransom, the safe-conduct, the guest, the banner and the horse."
+  affixes:
+    - form: "-ian"
+      gloss: "one from it, of a place"
+      attaches: "replaces the final vowel"
+      examples: ["Mevrobor > Mevroborian"]
+    - form: "-i"
+      where: "after _sh_"
+      gloss: "one from it, of a place"
+      attaches: "added"
+      examples: ["Brelavesh > Brelaveshi"]
   words:
     - form: zhuvar
       class: n

@@ -58,6 +58,12 @@ data:
       - y
       - ng
       - r
+  affixes:
+    - form: "-n"
+      where: "after a vowel"
+      gloss: "one from it, of a place"
+      attaches: "added"
+      examples: ["Anthira > Anthiran", "Askelia > Askelian", "Meliora > Melioran"]
   words:
     - form: dómissa
       class: n

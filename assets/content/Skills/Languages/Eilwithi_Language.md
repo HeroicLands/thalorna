@@ -27,6 +27,13 @@ data:
       holds: Truth, certainty, inference, alternatives and logical connections.
     - name: Ability and conversation
       holds: Ability, permission, obligation and everyday exchanges.
+  affixes:
+    - form: "-an"
+      gloss: "one from it, of a place"
+      attaches: "added; replaces a final _-e_"
+      replaces: e
+      attachesTo: [n]
+      examples: ["Brinwold > Brinwoldan", "Thornburi > Thornburian", "Reivònmuur > Reivònmuuran"]
   words:
     - {form: ìgzà́kt, class: v, gloss: require or demand, field: Ordinary speech}
     - {form: kongkòr, class: v, gloss: overcome or subdue, field: Ordinary speech}

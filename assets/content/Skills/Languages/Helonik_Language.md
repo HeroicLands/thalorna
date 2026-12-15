@@ -66,6 +66,11 @@ data:
       attaches: "replaces a closing vowel"
       replaces: vowel
       examples: ["Niktar- > Niktarites, one from the harbor of Niktar"]
+    - form: "-ites"
+      where: "after a closing vowel group or an old-stock place ending"
+      gloss: "one from a place"
+      attaches: "replaces the vowel group, or the ending _-os_, _-on_, _-ion_ or _-is_"
+      examples: ["Daminea > Daminites", "Mirtelos > Mirtelites", "Helionis > Helionites"]
     - form: "-ion"
       gloss: "the place of it, or a man's name on a root"
       attaches: "replaces a closing vowel"

@@ -22,9 +22,13 @@ data:
       holds: "Ordinary words and complete spoken expressions for daily life."
   affixes:
     - form: "-zi"
-      gloss: "the people of it: a clan, named for its totem"
+      gloss: "the people of it: a clan, named for its totem; one from it, of a place"
       attaches: "added"
-      examples: ["ruwo > ruwozi, the lion-clan"]
+      examples:
+        - "ruwo > ruwozi, the lion-clan"
+        - "Lombesa > Lombesazi"
+        - "Ndelushi > Ndelushizi"
+        - "Nyangulo > Nyangulozi"
     - form: "-inya"
       gloss: "the quality of it: a noun of what a thing is"
       attaches: "added"

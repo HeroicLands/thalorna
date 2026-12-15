@@ -43,6 +43,12 @@ data:
       holds: "The numbers, the pronouns, the article and the particles."
     - name: "Color and the look of things"
       holds: "The colors: black, white, red, green, yellow, blue, gray and brown."
+  affixes:
+    - form: "-ian"
+      gloss: "one from it, of a place"
+      attaches: "replaces the final vowel"
+      examples: ["Lirve > Lirvian", "Péravel > Péravelian", "Lísere > Líserian"]
+    - {form: "-n", where: "after _-ia_", gloss: "one from it, of a place", attaches: "added"}
   words:
     - form: sóurethende
       class: n

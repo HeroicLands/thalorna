@@ -90,7 +90,11 @@ data:
       attaches: "replaces the final vowel"
       replaces: vowel
       attachesTo: [n]
-      examples: ["orz- > orzen"]
+      examples:
+        - "orz- > orzen"
+        - "Alessar > Alessaren"
+        - "Velisara > Velisaren"
+        - "Tholkezora > Tholkezoren"
     - form: "-ara"
       gloss: "a town of it"
       attaches: "replaces the final vowel"

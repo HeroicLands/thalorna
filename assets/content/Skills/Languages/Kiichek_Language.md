@@ -70,9 +70,13 @@ data:
       attaches: "added"
       examples: ["ts'en > ts'enmah, the Sun Lord"]
     - form: "-alil"
-      gloss: "one of its company"
+      gloss: "one of its company; one from it, of a place"
       attaches: "added"
-      examples: ["ts'om > ts'omalil, one who belongs"]
+      examples:
+        - "ts'om > ts'omalil, one who belongs"
+        - "Shelem > Shelemalil"
+        - "K'ankul > K'ankulalil"
+        - "Ne'ok Ba'ate > Ne'ok Ba'atealil"
     - form: "-al"
       gloss: "the thing it rests in, or the one who tends it"
       attaches: "added"

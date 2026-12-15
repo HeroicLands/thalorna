@@ -69,7 +69,10 @@ data:
       examples: ["ghor > ghorondi"]
     - {form: "-undi", gloss: "those of, after _u_", attaches: "added", examples: ["dul > dulundi"]}
     - {form: "-ndi", gloss: "those of, after a vowel", attaches: "added"}
-    - {form: "-di", gloss: "those of, after _n_", attaches: "added", examples: ["dhan > dhandi"]}
+    - form: "-di"
+      gloss: "those of, after _n_; one from it, of a place"
+      attaches: "added"
+      examples: ["dhan > dhandi", "Mirgon Lodge > Mirgondi"]
     - {form: "an-", gloss: "not; un-", attaches: "added", examples: ["írthathen > ánirthathen"]}
     - form: "-ar"
       gloss: "marked by it: an adjective, or a man known by the deed"

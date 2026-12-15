@@ -37,9 +37,13 @@ data:
       attaches: "added"
       examples: ["zevr- > zevrogar, a wind-reader"]
     - form: "-i"
-      gloss: "of it, marked by it; a clan of secondary descent"
+      gloss: "of it, marked by it; a clan of secondary descent; one from it, of a place"
       attaches: "added"
-      examples: ["qeshv- > qeshvi, lightning-marked"]
+      examples:
+        - "qeshv- > qeshvi, lightning-marked"
+        - "Golmakhend > Golmakhendi"
+        - "Nozhavad > Nozhavadi"
+        - "Tahrodan > Tahrodani"
     - form: "-esh"
       gloss: "a company of them, a following"
       attaches: "added"

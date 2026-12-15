@@ -7592,9 +7592,13 @@ data:
       examples: ["_nuuvaho_, in, on, among starlight", '_rosel_ > _roselo_ "in the morning"']
     - form: -nu
       front: -nì
-      gloss: one of a collective
+      gloss: one of a collective; one from it, of a place
       kind: derivation
-      examples: [_nuuva_ > _nuuvanu_ "a single star"]
+      examples:
+        - _nuuva_ > _nuuvanu_ "a single star"
+        - "Seirasto > Seirastonu"
+        - "Serenthale > Serenthalenu"
+        - "Hersellonku > Hersellonkunu"
     - form: -nno
       front: -nne
       gloss: the one who does it

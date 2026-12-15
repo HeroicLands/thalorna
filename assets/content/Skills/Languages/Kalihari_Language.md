@@ -25,6 +25,16 @@ data:
       gloss: "the one who does it, or who is marked by it"
       attaches: "added"
       examples: ["kula- > kulanei, one who flows"]
+    - form: "-n"
+      where: "after a vowel"
+      gloss: "one from it, of a place"
+      attaches: "added"
+      examples: ["Manoroa > Manoroan", "Sorinei > Sorinein", "Kuithori > Kuithorin"]
+    - form: "-ei"
+      where: "after a consonant"
+      gloss: "one from it, of a place"
+      attaches: "added"
+      examples: ["Vasuran > Vasuranei", "Narukaan > Narukaanei", "Nalurithan > Nalurithanei"]
   grammar: {verbs: {invariant: true}}
   words:
     - form: "kaan-"

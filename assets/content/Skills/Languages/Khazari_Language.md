@@ -12273,6 +12273,9 @@ data:
     - {form: -od, gloss: Neuter, examples: ["_galdod_, fire"]}
     - {zero: true, gloss: Singular, examples: ["_dalk_, stone"]}
     - {form: -ez, gloss: Plural, examples: ["_dalkez_, stones"]}
+    - form: -i
+      gloss: "one from it, of a place"
+      examples: ["Vorgald > Vorgaldi", "Dorrin > Dorrini", "Koldbek > Koldbeki"]
   roots:
     - {root: b-l-g, sense: copper, field: stone}
     - {root: b-z-th, sense: bronze, field: stone}

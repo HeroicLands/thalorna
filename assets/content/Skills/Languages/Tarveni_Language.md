@@ -48,6 +48,17 @@ data:
       holds: "The numbers, the pronouns, the article and the particles."
     - name: Feelings and personal bonds
       holds: "The passions, the four loves, affection, friendship, trust, doubt and the feelings named in ordinary speech."
+  affixes:
+    - form: "-i"
+      where: "after a consonant"
+      gloss: "one from it, of a place"
+      attaches: "added"
+      examples: ["Ardalis > Ardalisi", "Kávrenath > Kávrenathi", "Threskon > Threskoni"]
+    - form: "-n"
+      where: "after a vowel"
+      gloss: "one from it, of a place"
+      attaches: "added"
+      examples: ["Lezkora > Lezkoran", "Thórgila > Thórgilan", "Ornetho > Ornethon"]
   words:
     - form: semna
       class: n f

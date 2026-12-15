@@ -28,6 +28,12 @@ data:
     - {form: "limen-", sense: "harbor", word: limenir, examples: ["Limenteikhos"]}
     - {form: "litor-", sense: "a stone or rock", word: litorin, examples: ["Litorion"]}
     - {form: "skit-", sense: "leather", word: skitin, examples: ["Skitena"]}
+  affixes:
+    - form: "-ian"
+      gloss: "one from it, of a place"
+      attaches: "replaces the final vowel, a final _-os_ or _-is_, or the _-ion_ of a name in _-ion_"
+      examples: ["Halzikos > Halzikian", "Vezhrelion > Vezhrelian", "Selímara > Selímarian"]
+    - {form: "-n", where: "after _-ia_", gloss: "one from it, of a place", attaches: "added"}
   words:
     - form: arkhidin
       class: n

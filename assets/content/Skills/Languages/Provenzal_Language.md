@@ -73,6 +73,15 @@ data:
       attaches: "replaces the final vowel"
       replaces: vowel
       examples: ["marend- > marendalo"]
+    - form: "-ian"
+      gloss: "one from it, of a place"
+      attaches: "replaces the final vowel"
+      examples: ["Lizela > Lizelian", "Atavel > Atavelian", "Talote > Talotian"]
+    - form: "-n"
+      where: "after _-ia_"
+      gloss: "one from it, of a place"
+      attaches: "added"
+      examples: ["Provénzia Region > Provénzian"]
   words:
     - form: veramis
       class: n f

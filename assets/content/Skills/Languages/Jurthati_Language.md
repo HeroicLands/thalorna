@@ -52,9 +52,13 @@ data:
       attaches: "added"
       native: [{text: 󲁂, enc: jurttengchouenc}]
     - form: "-zu"
-      gloss: "a tribe, a people or a caste; the compound form of _tsu_"
+      gloss: "a tribe, a people or a caste; one from it, of a place; the compound form of _tsu_"
       attaches: "added"
-      examples: ["nu > nuzu, the bound folk"]
+      examples:
+        - "nu > nuzu, the bound folk"
+        - "Rinjai > Rinjaizu"
+        - "Yanwu > Yanwuzu"
+        - "Lengwou > Lengwouzu"
       native: [{text: 󲀛, enc: jurttengchouenc}]
     - form: "-dan"
       gloss: "the honorific form of a verb, said of the act of one above the speaker; the compound form of _tan_"

@@ -24,6 +24,15 @@ data:
     - {name: Needs and common things, holds: "Food, drink, shelter and the things of a household."}
     - {name: Kin, holds: "Family and kin."}
   grammar: {verbs: {invariant: true}}
+  affixes:
+    - form: "-tsou"
+      gloss: "one from it, of a place; the word _tsou_, a people, set after the name"
+      attaches: "added"
+      examples:
+        - "Doulwen > Doulwentsou"
+        - "Hachai > Hachaitsou"
+        - "The Kwozheng Marches > Kwozhengtsou"
+      native: [{text: 󱀪, enc: tanttengchouenc}]
   words:
     - form: ho
       class: "n"
