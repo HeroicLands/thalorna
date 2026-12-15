@@ -1,6 +1,6 @@
 ---
 shortcode: perisa
-name: {full: Perisa}
+name: {full: Perisa, demonym: Perisan}
 type: place
 subType: settlement
 description: "Perisa is the greatest of the aqueduct-head towns, where the main northern channel leaves the hills for the plain, a long day inland from Bethura."

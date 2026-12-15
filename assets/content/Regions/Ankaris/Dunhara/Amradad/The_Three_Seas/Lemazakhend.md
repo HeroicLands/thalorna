@@ -1,6 +1,6 @@
 ---
 shortcode: lemazakhend
-name: {full: Lemazakhend}
+name: {full: Lemazakhend, demonym: Lemazakhendi}
 type: place
 subType: settlement
 description: "A walled reed and fishing town of about 2,000 on the southern shore of the Far Sea, across the bay from Morvadez, that dries fish and cuts reed for the towns of the seas and buys its grain from the passing trains."

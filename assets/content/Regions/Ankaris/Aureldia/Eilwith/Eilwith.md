@@ -1,6 +1,6 @@
 ---
 shortcode: eilwith
-name: {full: Eilwìth, en: [The Misty Isle]}
+name: {full: Eilwìth, en: [The Misty Isle], demonym: Eilwìthan}
 type: place
 subType: region
 description: "Great island north-west of Élavendre across the cold sea—deeply legendary. The Peshtar Wilderness holds the north-west, Stormveld the mountainous north, Ondareth the west and south-west, and Aldorath and Dúnavarre the east and south-east, around a great central lake."

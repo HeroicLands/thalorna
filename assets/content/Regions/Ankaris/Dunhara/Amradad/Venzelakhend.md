@@ -1,6 +1,6 @@
 ---
 shortcode: venzelakhend
-name: {full: Venzelakhend}
+name: {full: Venzelakhend, demonym: Venzelakhendi}
 type: place
 subType: settlement
 description: "A walled market town of about 5,000 on an Amradi caravan road, among olive terraces, whose presses send lamp oil to the fire-temples and table oil across the strait."

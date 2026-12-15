@@ -1,6 +1,6 @@
 ---
 shortcode: delmavad
-name: {full: Delmavad}
+name: {full: Delmavad, demonym: Delmavadi}
 type: place
 subType: settlement
 description: "A walled oasis town of about 3,000 on the western shore of the Mirror Sea, whose fresh springs water palms, barley and fodder enough to feed itself and the fort at Gharzadez, and where desert tribes water their herds under compact."

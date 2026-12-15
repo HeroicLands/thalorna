@@ -1,6 +1,6 @@
 ---
 shortcode: oinelena
-name: {full: Oinelena}
+name: {full: Oinelena, demonym: Oinelenian}
 type: place
 subType: settlement
 description: "A lowland market town of about 4,500 on the terraced hills behind the coast, held by Krusteikhos, that presses the wine and oil of the coastal belt and ships both from the quays of the seaport."

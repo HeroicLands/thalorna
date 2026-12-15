@@ -1,6 +1,6 @@
 ---
 shortcode: gharzadez
-name: {full: Gharzadez}
+name: {full: Gharzadez, demonym: Gharzadezi}
 type: place
 subType: settlement
 description: "A walled fort town of about 4,000 on the eastern shore of the Mirror Sea, where the March Road comes out of the Dunhara Desert into the Kingdom, living on the road's tolls and fed by Vedyaran grain and the dates of Delmavad."

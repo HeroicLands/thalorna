@@ -1,6 +1,6 @@
 ---
 shortcode: meliora
-name: {full: Meliora}
+name: {full: Meliora, demonym: Melioran}
 type: place
 subType: settlement
 description: "A wheat-market town on the central plain of Bethua Region, between Perisa and the coast road."

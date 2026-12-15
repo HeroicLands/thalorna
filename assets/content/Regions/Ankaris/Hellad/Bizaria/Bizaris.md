@@ -1,6 +1,6 @@
 ---
 shortcode: byzaris
-name: {full: Bizaris}
+name: {full: Bizaris, demonym: Bizarian}
 type: place
 subType: settlement
 description: "Craft Town"

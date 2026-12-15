@@ -1,6 +1,6 @@
 ---
 shortcode: orashion2
-name: {full: Órashion}
+name: {full: Órashion, demonym: Órashian}
 type: place
 subType: settlement
 description: "Blackstone, the League's forge town of basalt walls, mines and guild masters, where the forges burn day and night."

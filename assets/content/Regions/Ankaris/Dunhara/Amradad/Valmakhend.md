@@ -1,6 +1,6 @@
 ---
 shortcode: valmakhend
-name: {full: Valmakhend}
+name: {full: Valmakhend, demonym: Valmakhendi}
 type: place
 subType: settlement
 description: "The Amradi landing where the caravan roads reach the sea and the Balinuni ferries cross in a day to Kudumel and Pashinar: a quay of broad ferries and camels, a shipyard and the pilots of the Kingdom's coast."

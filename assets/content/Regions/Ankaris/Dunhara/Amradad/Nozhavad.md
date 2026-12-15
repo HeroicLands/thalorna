@@ -1,6 +1,6 @@
 ---
 shortcode: nozhavad
-name: {full: Nozhavad}
+name: {full: Nozhavad, demonym: Nozhavadi}
 type: place
 subType: settlement
 description: "A walled oasis town of about 3,000 on the March Road between Gharzadez and Tahrodan, near the desert edge, that lives on lodging and fodder for the caravans and feeds itself from its spring gardens."

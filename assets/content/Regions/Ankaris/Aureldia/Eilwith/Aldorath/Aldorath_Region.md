@@ -1,6 +1,6 @@
 ---
 shortcode: aldorathrgn
-name: {full: Aldorath Region}
+name: {full: Aldorath Region, demonym: Aldorathi}
 type: place
 subType: region
 description: >-

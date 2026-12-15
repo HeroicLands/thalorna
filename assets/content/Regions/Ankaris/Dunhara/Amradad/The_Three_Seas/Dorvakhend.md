@@ -1,6 +1,6 @@
 ---
 shortcode: dorvakhend
-name: {full: Dorvakhend}
+name: {full: Dorvakhend, demonym: Dorvakhendi}
 type: place
 subType: settlement
 description: "A walled caravan town of about 4,000 on the southern shore of the Bitter Sea, where the road from Bizaria meets the Khazrin road, fed by the barley of two fresh streams and the dues of every load bound west."

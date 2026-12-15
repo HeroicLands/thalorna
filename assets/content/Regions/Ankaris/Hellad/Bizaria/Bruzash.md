@@ -1,6 +1,6 @@
 ---
 shortcode: bruzash
-name: {full: Bruzash}
+name: {full: Bruzash, demonym: Bruzashian}
 type: place
 subType: settlement
 description: "A copper mining and bronze casting town of about 2,700 in the northern hills, held by Krusteikhos, that casts bells and harness fittings from its own ore and lives on plateau grain."

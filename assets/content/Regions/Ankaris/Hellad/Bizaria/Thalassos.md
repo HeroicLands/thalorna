@@ -1,6 +1,6 @@
 ---
 shortcode: thalassos
-name: {full: Thálassos}
+name: {full: Thálassos, demonym: Thálassian}
 type: place
 subType: settlement
 description: "Harbor Town"

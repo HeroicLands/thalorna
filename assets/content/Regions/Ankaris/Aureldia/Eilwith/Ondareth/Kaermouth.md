@@ -1,6 +1,6 @@
 ---
 shortcode: kaermouth
-name: {full: Kaermauth}
+name: {full: Kaermauth, demonym: Kaermauthan}
 type: place
 subType: settlement
 description: "The Republic of Ondareth's frontier town at the northern end of its coast, where the legion keeps its camp at a river mouth facing the Peshtar forest."

@@ -1,6 +1,6 @@
 ---
 shortcode: tahrodan
-name: {full: Tahrodan}
+name: {full: Tahrodan, demonym: Tahrodani}
 type: place
 subType: settlement
 description: "The inland fortress city of the Amradi caravan road, largest in the Kingdom, where every caravan from the interior pays its toll on the way down to the port."

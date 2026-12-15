@@ -1,6 +1,6 @@
 ---
 shortcode: tessira
-name: {full: Tessira}
+name: {full: Tessira, demonym: Tessiran}
 type: place
 subType: settlement
 description: "A cistern town on the dry southwestern plain of Bethua Region, at the end of a long branch channel."

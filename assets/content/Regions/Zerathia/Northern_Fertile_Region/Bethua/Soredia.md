@@ -1,6 +1,6 @@
 ---
 shortcode: soredia
-name: {full: Soredia}
+name: {full: Soredia, demonym: Soredian}
 type: place
 subType: settlement
 description: "A qanat town in the dry southern interior of Bethua Region, built above the mother-well of a tunnel-channel that runs for leagues underground."

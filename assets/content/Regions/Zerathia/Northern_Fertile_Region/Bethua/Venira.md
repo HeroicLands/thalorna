@@ -1,6 +1,6 @@
 ---
 shortcode: venira
-name: {full: Venira}
+name: {full: Venira, demonym: Veniran}
 type: place
 subType: settlement
 description: "An aqueduct-head town on the middle plain of Bethua Region, where a branch channel divides to feed three irrigated strips."

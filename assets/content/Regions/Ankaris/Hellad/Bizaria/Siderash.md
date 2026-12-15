@@ -1,6 +1,6 @@
 ---
 shortcode: siderash
-name: {full: Siderash}
+name: {full: Siderash, demonym: Siderashian}
 type: place
 subType: settlement
 description: "An iron mining town of about 3,200 on the northern slopes above the plateau, held by Krusteikhos, that sends bar iron down the grain road and buys its bread from the plateau villages."

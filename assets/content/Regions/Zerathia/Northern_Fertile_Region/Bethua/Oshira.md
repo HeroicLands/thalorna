@@ -1,6 +1,6 @@
 ---
 shortcode: ashira
-name: {full: Oshira}
+name: {full: Oshira, demonym: Oshiran}
 type: place
 subType: settlement
 description: "Oshira is a coastal town on Bethua's western shore and the ancestral seat of House Khalath-Mara, whose wine and olive oil sail north under the Fleet's convoys."

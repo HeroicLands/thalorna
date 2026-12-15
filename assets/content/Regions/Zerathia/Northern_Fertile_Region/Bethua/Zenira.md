@@ -1,6 +1,6 @@
 ---
 shortcode: zenira
-name: {full: Zenira}
+name: {full: Zenira, demonym: Zeniran}
 type: place
 subType: settlement
 description: "Zenira is the school-town of the engineering corps in Bethua Region, where young women learn to survey a channel and sink a well."

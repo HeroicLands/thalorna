@@ -1,6 +1,6 @@
 ---
 shortcode: kolenara
-name: {full: Kolenara}
+name: {full: Kolenara, demonym: Kolenaran}
 type: place
 subType: settlement
 description: "Kolenara is the market town on the Marches road, on the eastern edge of the cultivated strips of Bethua Region, where herders from the dry south bring wool, hides and cattle."

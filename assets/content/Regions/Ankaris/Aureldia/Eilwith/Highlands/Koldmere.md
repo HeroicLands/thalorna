@@ -1,6 +1,6 @@
 ---
 shortcode: koldmere
-name: {full: Koldmir}
+name: {full: Koldmir, demonym: Koldmiran}
 type: place
 subType: settlement
 description: "A free reed-cutting and fishing village on the north-western shore of Lake Eilìssa, at the end of the lake where the village and Aldorath's Brinwold both claim the reed-beds."

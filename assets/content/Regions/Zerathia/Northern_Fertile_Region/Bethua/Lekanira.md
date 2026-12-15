@@ -1,6 +1,6 @@
 ---
 shortcode: lekanira
-name: {full: Lekanira}
+name: {full: Lekanira, demonym: Lekaniran}
 type: place
 subType: settlement
 description: "A legume-and-millet town in the dry interior of Bethua Region, at the foot of a qanat line."

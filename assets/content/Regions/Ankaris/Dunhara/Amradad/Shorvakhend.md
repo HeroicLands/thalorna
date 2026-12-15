@@ -1,6 +1,6 @@
 ---
 shortcode: shorvakhend
-name: {full: Shorvakhend}
+name: {full: Shorvakhend, demonym: Shorvakhendi}
 type: place
 subType: settlement
 description: "A walled market town of about 4,000 on Amradad's northern border, where the drove and caravan road from the Southern March comes down, living on the sheep trade, its wool and the barley of its dry fields."

@@ -1,6 +1,6 @@
 ---
 shortcode: kelmira
-name: {full: Kelmira}
+name: {full: Kelmira, demonym: Kelmiran}
 type: place
 subType: settlement
 description: "A qanat town on the eastern plain of Bethua Region, close to the border with Au'Khelathu."

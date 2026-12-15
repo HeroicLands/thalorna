@@ -1,6 +1,6 @@
 ---
 shortcode: vezhrelion
-name: {full: Vezhrelion}
+name: {full: Vezhrelion, demonym: Vezhrelian}
 type: place
 subType: settlement
 description: "A pass town of about 3,000 on the road between Órashion and the eastern passes, held by Órashion, where the clans of the high holds trade, in country where the Black Flame has a strong presence."

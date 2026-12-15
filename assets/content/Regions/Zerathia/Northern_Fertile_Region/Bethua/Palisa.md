@@ -1,6 +1,6 @@
 ---
 shortcode: palisa
-name: {full: Palisa}
+name: {full: Palisa, demonym: Palisan}
 type: place
 subType: settlement
 description: "A wool-and-cheese town on the grassland margin of Bethua Region."

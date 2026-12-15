@@ -1,6 +1,6 @@
 ---
 shortcode: veridon
-name: {full: Veridon}
+name: {full: Veridon, demonym: Veridonian}
 type: place
 subType: settlement
 description: "A small village of the Bizarian hinterland that lives off the fortified compound of the Iron Wolves Company just outside it."

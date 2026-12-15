@@ -1,6 +1,6 @@
 ---
 shortcode: khryshteikhos2
-name: {full: Krusteikhos}
+name: {full: Krusteikhos, demonym: Krustéikhian}
 type: place
 subType: settlement
 description: "The Golden Fortress, wealthiest city of the Bizarian League, where eastern goods are banked and the League council meets in the Merchant Hall."

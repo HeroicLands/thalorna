@@ -1,6 +1,6 @@
 ---
 shortcode: rezhakhend
-name: {full: Rezhakhend}
+name: {full: Rezhakhend, demonym: Rezhakhendi}
 type: place
 subType: settlement
 description: "A walled salt town of about 2,500 on the flat western shore of the Far Sea, on the northern border, that rakes salt from the summer pans and buys its bread from Dorvakhend's villages."

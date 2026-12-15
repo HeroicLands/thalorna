@@ -1,6 +1,6 @@
 ---
 shortcode: nykhtion
-name: {full: Nikhtion}
+name: {full: Nikhtion, demonym: Nikhtian}
 type: place
 subType: region
 description: "The League's city of the dead in the arid highlands inland from Nesthiros, where every great house keeps its tombs: newer districts kept by day and watched by braziers at night, and an oldest quarter of stepped tombs whose gated stairs go down past a nightwraith roost further than anyone has mapped."

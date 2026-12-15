@@ -1,6 +1,6 @@
 ---
 shortcode: zalvarion
-name: {full: Zalvarion}
+name: {full: Zalvarion, demonym: Zalvarian}
 type: place
 subType: settlement
 description: "A copper and lead mining town of about 3,600 in the northern mountains, held by Órashion, that buys its grain from the high valleys and sends ore down to the forge town's smelters."

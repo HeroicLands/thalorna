@@ -1,6 +1,6 @@
 ---
 shortcode: kingsholow
-name: {full: Kings-hollow}
+name: {full: Kings-hollow, demonym: Kings-hollowan}
 type: place
 subType: settlement
 description: "The old royal manor of Aldorath—a small town around a hunting seat the kings still use, where they are still crowned and still buried."

@@ -1,6 +1,6 @@
 ---
 shortcode: caerwynd
-name: {full: Kaerwiind}
+name: {full: Kaerwiind, demonym: Kaerwiindan}
 type: place
 subType: settlement
 description: "Aldorath's northern fortress, watching the interior and the forest margin—a garrison town whose whole reason is the country beyond it."

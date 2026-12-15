@@ -1,6 +1,6 @@
 ---
 shortcode: velgavad
-name: {full: Velgavad}
+name: {full: Velgavad, demonym: Velgavadi}
 type: place
 subType: settlement
 description: "A walled well-town of about 3,500 on the Khazrin road east of Tahrodan, the last town before the Three Seas, that sells water and fodder to the caravans and eats the barley of a short wadi."

@@ -1,6 +1,6 @@
 ---
 shortcode: thornbury
-name: {full: Thornburi}
+name: {full: Thornburi, demonym: Thornburian}
 type: place
 subType: settlement
 description: "The seat of the Republic of Ondareth—where the Senate sits beneath its portico and the republic's offices are bought."

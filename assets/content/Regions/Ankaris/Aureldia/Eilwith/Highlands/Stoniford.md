@@ -1,6 +1,6 @@
 ---
 shortcode: stonyford
-name: {full: Stoniford}
+name: {full: Stoniford, demonym: Stonifordan}
 type: place
 subType: settlement
 description: "The market town of Ondareth's upland edge, by the Central Highlands, where the road from Thornburi crosses a highland river on a stretch of the old Crown Road, and where the island buys its horses."

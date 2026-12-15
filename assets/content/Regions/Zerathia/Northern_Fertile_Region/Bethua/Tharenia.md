@@ -1,6 +1,6 @@
 ---
 shortcode: tharenia
-name: {full: Tharenia}
+name: {full: Tharenia, demonym: Tharenian}
 type: place
 subType: settlement
 description: "Tharenia is the second port of the Matriarchy, on a sheltered bay a day's sail east of Bethura."

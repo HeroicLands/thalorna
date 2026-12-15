@@ -1,6 +1,6 @@
 ---
 shortcode: chrysamar
-name: {full: Krisamar}
+name: {full: Krisamar, demonym: Krisamarian}
 type: place
 subType: settlement
 description: "Port Town"

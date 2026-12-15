@@ -1,6 +1,6 @@
 ---
 shortcode: selimara
-name: {full: Selímara}
+name: {full: Selímara, demonym: Selímarian}
 type: place
 subType: settlement
 description: "Trading Town"

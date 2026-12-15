@@ -1,6 +1,6 @@
 ---
 shortcode: tolzur
-name: {full: Tolzur}
+name: {full: Tolzur, demonym: Tolzurian}
 type: place
 subType: settlement
 description: "A walled toll town of about 3,500 where the Amradad road leaves the Eastern March's foothills, held by Argirteikhos, that lives on tolls, remounts and the spring-fed farms around it."

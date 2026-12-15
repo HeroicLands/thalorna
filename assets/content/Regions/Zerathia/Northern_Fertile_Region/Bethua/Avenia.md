@@ -1,6 +1,6 @@
 ---
 shortcode: avenia
-name: {full: Avenia}
+name: {full: Avenia, demonym: Avenian}
 type: place
 subType: settlement
 description: "An olive-hill town on the western upland of Bethua Region, not far from Oshira."

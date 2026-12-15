@@ -1,6 +1,6 @@
 ---
 shortcode: qarvelakhend
-name: {full: Qarvelakhend}
+name: {full: Qarvelakhend, demonym: Qarvelakhendi}
 type: place
 subType: settlement
 description: "A walled town of about 8,000 on the edge of the open desert, where the Kingdom of Amradad buys the tribes' herds, keeps its southern host, and grave-goods from the desert change hands."

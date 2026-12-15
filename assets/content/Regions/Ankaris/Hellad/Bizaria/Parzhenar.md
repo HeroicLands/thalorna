@@ -1,6 +1,6 @@
 ---
 shortcode: parzhenar
-name: {full: Parzhenar}
+name: {full: Parzhenar, demonym: Parzhenarian}
 type: place
 subType: settlement
 description: "A garrison town of about 4,200 below the pass road, held by Argirteikhos, where the Eastern March's soldiers, remounts and supply wagons are kept."

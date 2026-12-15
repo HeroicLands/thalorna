@@ -1,6 +1,6 @@
 ---
 shortcode: brynwold
-name: {full: Brinwold}
+name: {full: Brinwold, demonym: Brinwoldan}
 type: place
 subType: region
 description: "The wool uplands of Aldorath—poorer, older and freer than the vale below, running the flocks whose clip is known across Thalorna."

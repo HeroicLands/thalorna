@@ -1,6 +1,6 @@
 ---
 shortcode: thelmira
-name: {full: Thelmira}
+name: {full: Thelmira, demonym: Thelmiran}
 type: place
 subType: settlement
 description: "A citrus-and-fig town on the coastal strip of Bethua Region, where cisterns hold the winter rain for the summer groves."

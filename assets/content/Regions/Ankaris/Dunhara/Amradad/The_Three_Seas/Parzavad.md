@@ -1,6 +1,6 @@
 ---
 shortcode: parzavad
-name: {full: Parzavad}
+name: {full: Parzavad, demonym: Parzavadi}
 type: place
 subType: settlement
 description: "A walled oasis town of about 3,500 on the open plain between the Bitter Sea and the Mirror Sea, where the herding clans sell their flocks at the autumn fair and pay the herd tax, and which lives on the herders' trade."

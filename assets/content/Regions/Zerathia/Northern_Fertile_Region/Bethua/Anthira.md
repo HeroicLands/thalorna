@@ -1,6 +1,6 @@
 ---
 shortcode: anthira
-name: {full: Anthira}
+name: {full: Anthira, demonym: Anthiran}
 type: place
 subType: settlement
 description: "An olive-and-barley town on the foothills of Bethua Region, where the first channels leave the hills."

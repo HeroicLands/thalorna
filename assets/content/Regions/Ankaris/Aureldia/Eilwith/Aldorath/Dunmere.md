@@ -1,6 +1,6 @@
 ---
 shortcode: dunmere
-name: {full: Dùnmir}
+name: {full: Dùnmir, demonym: Dùnmiran}
 type: place
 subType: settlement
 description: "The seat of the Kingdom of Aldorath and the only true city in it—a walled market and castle town where the whole business of a feudal realm is transacted."

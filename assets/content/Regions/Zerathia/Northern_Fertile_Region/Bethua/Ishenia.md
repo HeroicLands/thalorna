@@ -1,6 +1,6 @@
 ---
 shortcode: ishenia
-name: {full: Ishenia}
+name: {full: Ishenia, demonym: Ishenian}
 type: place
 subType: settlement
 description: "A vine-and-barley town of the coastal hills of Bethua Region."

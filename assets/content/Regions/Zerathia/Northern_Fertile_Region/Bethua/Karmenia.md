@@ -1,6 +1,6 @@
 ---
 shortcode: karmenia
-name: {full: Karmenia}
+name: {full: Karmenia, demonym: Karmenian}
 type: place
 subType: settlement
 description: "A pottery-and-olive harbor on the coast of Bethua Region, east of Bethura."

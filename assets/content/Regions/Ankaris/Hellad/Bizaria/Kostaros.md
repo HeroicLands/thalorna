@@ -1,6 +1,6 @@
 ---
 shortcode: kostaros
-name: {full: Kostaros}
+name: {full: Kostaros, demonym: Kostarian}
 type: place
 subType: settlement
 description: "Port Town"

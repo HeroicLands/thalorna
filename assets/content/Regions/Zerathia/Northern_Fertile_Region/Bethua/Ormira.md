@@ -1,6 +1,6 @@
 ---
 shortcode: ormira
-name: {full: Ormira}
+name: {full: Ormira, demonym: Ormiran}
 type: place
 subType: settlement
 description: "An aqueduct-head town on the hill-edge of Bethua Region, where cisterns store the spring melt for the summer."

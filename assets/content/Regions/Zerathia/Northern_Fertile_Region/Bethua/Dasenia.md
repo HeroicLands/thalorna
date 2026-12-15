@@ -1,6 +1,6 @@
 ---
 shortcode: dasenia
-name: {full: Dasenia}
+name: {full: Dasenia, demonym: Dasenian}
 type: place
 subType: settlement
 description: "A grain-and-flour town at the head of a canal on the plain of Bethua Region."

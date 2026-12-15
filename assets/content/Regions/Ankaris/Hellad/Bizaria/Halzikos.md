@@ -1,6 +1,6 @@
 ---
 shortcode: halzikos
-name: {full: Halzikos}
+name: {full: Halzikos, demonym: Halzikian}
 type: place
 subType: settlement
 description: "A caravan stop of about 3,000 on the northern shore of the Bitter Sea in the arid hinterland, held by Karvashion, that works salt and fish and waters the caravans bound for Amradad."

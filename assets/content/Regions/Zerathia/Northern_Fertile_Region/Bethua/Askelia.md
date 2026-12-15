@@ -1,6 +1,6 @@
 ---
 shortcode: askelia
-name: {full: Askelia}
+name: {full: Askelia, demonym: Askelian}
 type: place
 subType: settlement
 description: "A waystation town on the Marches road, a day south of Kolenara."
