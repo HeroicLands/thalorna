@@ -23,11 +23,15 @@ Position
 : The Reckoner of the Feeding fixes the hour at which each flame is fed, so this working is placed within the day as well as in the counts, and an early feeding is a fault. The Living Flame is drawn at sunrise on the winter solstice that closes the fifty-two-year round
 
 Cost
-: The offering itself, whatever it is, received with the same formula for a king's heart and a farmer's kernel. A flame that goes out is paid for with a human sacrifice in expiation. Initiates who seek it bear the ritual burning of the forearms
+: The offering itself, whatever it is, and received with the same formula for the greatest gift and a farmer's kernel. A flame that goes out must be expiated. Initiates who seek it bear the ritual burning of the forearms
 
 Performed by
 : The Warden of the Eternal Flame for his own fire; the Master of the Living Flame with the highest hierarch at the round's close; the Keeper of the Ash for its issue
 
 The fire-keepers are the least doctrinal branch of the priesthood and the one through which all the others' doctrine is paid. It is one of the ten workings of [[lore-chumtsena|Ch'um Ts'ena]].
+
+:::secret
+In the branch's own reckoning the greatest gift its formula receives is a king's heart, since the price of every great working of the other nine, the sun's captives included, passes through the flame. The branch's codices hold that a flame which goes out is paid for with a human sacrifice in expiation.
+:::
 
 See [[affiliation-kayikchalix|Faith of K'ayik Ch'alish]].

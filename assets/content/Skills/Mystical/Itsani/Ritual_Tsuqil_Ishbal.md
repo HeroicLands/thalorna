@@ -23,11 +23,15 @@ Position
 : Death keeps no calendar, so the funerary codices hold a form of the recitation for each night of the Ts'uqal count, and the death-walkers learn all thirty. The night of the moon on which a person dies decides which is said. The Calling falls at the dark of the moon, when the count turns
 
 Cost
-: Little blood. The Ish'bal'ob give their own at the third landing of the descent. The family pays a fee, and the fee buys the length and accuracy of the recitation, not the god's favor: the priests sell memory, not mercy
+: The family pays a fee, and the fee buys the length and accuracy of the recitation, not the god's favor: the priests sell memory, not mercy. The Ish'bal'ob pay a share from their own account at the third landing of the descent
 
 Performed by
 : The Speaker of the Trials and the Ish'bal'ob; a road shrine keeper says the short form over a traveler who dies on the road
 
 This is the working the whole city relies on and the one it most often pays for short. A shortened recitation is a real working, correctly spoken, that names fewer of the chambers, and the family that buys it knows what it has bought. It is one of the ten workings of [[lore-chumtsena|Ch'um Ts'ena]].
+
+:::secret
+In the priesthood's own reckoning the coin of the dead is blood, and the share the Ish'bal'ob pay at the third landing of the descent is their own blood.
+:::
 
 See [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]].

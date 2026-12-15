@@ -26,7 +26,7 @@ Position
 : The Moon Water falls on the first full moon of the rains, in the Ts'uqal count. Healing is worked on days the Reckoner opens to the water. The water-marking of a newborn keeps no day at all and is given the hour the child is born
 
 Cost
-: Little blood and a great deal of water: clean water carried some distance and poured, with flowers, incense and jade
+: Carried water: clean water carried some distance and poured, with flowers, incense and jade, and little else
 
 Performed by
 : The Master of the Moon Water and her procession; the Ch'alishbal Pul'ik for healing; the Speaker of the First Water at a birth

@@ -2,7 +2,7 @@
 shortcode: itsvowbind
 name: {full: "Binding a Vow"}
 type: mysticalability
-subType: divineincantation
+subType: arcaneincantation
 description: "A solar priest binds one willing person to a clear vow."
 tags: [itsani-day-working]
 data:

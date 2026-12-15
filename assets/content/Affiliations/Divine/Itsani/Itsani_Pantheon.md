@@ -225,7 +225,7 @@ wing sits uncomfortably close to the same argument.
 : a fallen celestial agent of [[affiliation-tzuqilixbal|Ts'uqil Ish'bal]], once the guardian of Ch'al Ts'umaq's threshold, who concluded that the underworld is a trap rather than a passage and began opening the boundary it was set to keep shut.
 
 [[affiliation-tzumaqkalanil|Ts'umaq K'alanil]], the Serpent Awakeners
-: hunted jungle sects who teach that the Fifth Age is beyond saving and that hastening [[affiliation-puqilchaqun|P'uqil Ch'akun]]'s awakening would be a mercy, and who can demonstrably pull the recently dead back out of the labyrinth.
+: hunted jungle sects who teach that the Fifth Age is beyond saving and that hastening [[affiliation-puqilchaqun|P'uqil Ch'akun]]'s awakening would be a mercy, and whose recently dead rise again, pulled back, they say, out of Ch'al Ts'umaq.
 
 [[affiliation-pikob|Pik'ob]], the Owl Keepers
 : orthodox, not heterodox: the contemplative order that tends the sacred groves and teaches acceptance of dissolution. Its theology shares a root with the Awakener heresy, and the order keeps a Warden of the Drifting to put out of its groves any philosopher moving from acceptance toward acceleration.

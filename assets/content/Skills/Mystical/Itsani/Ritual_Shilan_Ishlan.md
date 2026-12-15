@@ -23,7 +23,7 @@ Position
 : The day of departure. A family planning a journey pays to find it a day opened to the road, and the blessing is given on it. The blessing reaches as far as the shrines that keep the count, and no further
 
 Cost
-: Light and often: a thumb's blood at the shrine stone on leaving, a few drops at a crossroads, something of the journey left on returning. The branch holds that a traveler gives his god the miles
+: Light and often: a small offering at the shrine stone on leaving, another at a crossroads, something of the journey left on returning. The branch holds that a traveler gives his god the miles
 
 Performed by
 : The Master of the Blessing for a caravan; any Road Shrine Keeper for a single traveler and for the dawn speaking

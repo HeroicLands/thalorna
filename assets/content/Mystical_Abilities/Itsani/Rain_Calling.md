@@ -2,7 +2,7 @@
 shortcode: itsraincall
 name: {full: "Rain-Calling"}
 type: mysticalability
-subType: divineincantation
+subType: arcaneincantation
 description: "Calls rain onto a city's fields, or a field band's smaller plot, within days."
 tags: [itsani-day-working]
 data:

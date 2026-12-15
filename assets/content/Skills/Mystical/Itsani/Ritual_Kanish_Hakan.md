@@ -23,7 +23,7 @@ Position
 : The seed month of the Ts'en count, Shikal, on the days the temple has opened for sowing; the harvest rites fall in K'anishal, the golden flower
 
 Cost
-: Light: a few drops on the seed at planting and on the first ear at harvest. The god prefers the labor to the blood, and the farmer's work in the field is counted as part of the price
+: Work: a small offering on the seed at planting and on the first ear at harvest, and the labor besides. The god prefers the labor to any other gift, and the farmer's work in the field is counted as part of the price
 
 Performed by
 : The Ul'omal for maize and the Ts'ultsik for cacao, under the Master of the Chuqtik

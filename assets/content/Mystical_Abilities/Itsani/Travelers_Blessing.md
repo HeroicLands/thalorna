@@ -2,7 +2,7 @@
 shortcode: itstravelbless
 name: {full: "Traveler's Blessing"}
 type: mysticalability
-subType: divineincantation
+subType: arcaneincantation
 description: "Blesses a traveler or caravan for one named journey."
 tags: [itsani-day-working]
 data:

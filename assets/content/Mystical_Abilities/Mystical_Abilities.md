@@ -148,6 +148,8 @@ ORDER BY name.full COLLATE NOCASE
 
 ## Itsani Day-Table Workings
 
+The set forms listed here are spoken with [[skill-speaking|Speaking]] or with their branch's ritual skill, each where and when its form allows. A working at a city's scale is described under [[mysticalability-itsgreatworkings|Great Workings]].
+
 ```sql
 SELECT address.slug AS _ref,
        name.full    AS "Name",
@@ -215,18 +217,6 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'divinedevotion'
-ORDER BY name.full COLLATE NOCASE
-```
-
-## Divine Incantation
-
-```sql {allow-empty=true}
-SELECT address.slug AS _ref,
-       name.full    AS "Name",
-       description  AS "Description"
-FROM notes
-WHERE type = 'mysticalability'
-  AND subType = 'divineincantation'
 ORDER BY name.full COLLATE NOCASE
 ```
 

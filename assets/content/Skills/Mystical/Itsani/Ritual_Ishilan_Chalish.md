@@ -23,7 +23,7 @@ Position
 : The instant of a conjunction, read against the Ish'ilan count of the fixed stars and the Tq'an count of the planets. The great festivals that mark the ages fall in the stellar count, and the observatory's night watches are kept whether or not anything is expected
 
 Cost
-: The smallest and most exact in the tradition: a few drops of the astronomer's own blood, let at the instant of the conjunction and offered on the page rather than at an altar
+: The smallest and most exact in the tradition: a little from the astronomer's own account, given at the instant of the conjunction and offered on the page rather than at an altar
 
 Performed by
 : The Reckoner of Conjunctions for the city's days; any Ch'alishbal of the observatory for a prediction, examined in the open before the assembled priests

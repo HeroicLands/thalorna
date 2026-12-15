@@ -105,7 +105,7 @@ The Severers hold a reason for the law that the rest of the priesthood is not as
 
 ## What the Order Forbids
 
-**The Awakeners.** [[affiliation-tzumaqkalanil|The Serpent Awakeners]] (Ts'umaq K'alanil) work on no day the tables open, and what they do works. The serpent-keepers of [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]] hunt the cells; the Severers try what the serpent-keepers bring them, and pronounce.
+**The Awakeners.** [[affiliation-tzumaqkalanil|The Serpent Awakeners]] (Ts'umaq K'alanil) work on no day the tables open, and something follows when they do. The serpent-keepers of [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]] hunt the cells; the Severers try what the serpent-keepers bring them, and pronounce.
 
 **The charm-sellers.** In every market there are people who sell a blessing, a cure or a curse on any day a buyer asks for one. The Severers hold that such a charm is either nothing, which is fraud and the city's business, or a closed-day working, which is theirs. Most are found to be nothing. The order keeps the few that are not.
 

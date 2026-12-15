@@ -49,7 +49,7 @@ An orthodox Kì'ì'chek household keeps watch at a deathbed with its own kin and
 The rule answers the Guide of the Newly Dead, who must be present at the moment of a death for the owl to take the soul back. A household whose dead has had only a shortened recitation is the household the Namer of the Lost comes to, and it shuts its door on him; in the poorer quarters the door is often opened.
 
 :::secret
-**What a table can see.** The roll of the lost exists, its names are real deaths, and nobody has shown that any name on it is false. The owl's adherents can demonstrably pull the recently dead back out of the labyrinth, and the Threshold-Held walk as [[being-tereb|terebu]] until the owl releases them. What the roll counts is the GM's to decide.
+**What a table can see.** The roll of the lost exists, its names are real deaths, and nobody has shown that any name on it is false. The owl's adherents say they pull the recently dead back out of the labyrinth, and the Threshold-Held walk as [[being-tereb|terebu]] until the owl releases them. What the roll counts is the GM's to decide.
 
 - **The trap fills.** The lost accumulate behind the door age after age, the owl's opening relieves them, and the orthodox recitation is a guide through a labyrinth that loses more souls with every age. This rules out the recitation as a guarantee for anyone, the full recitation included.
 - **The owl fills it.** The lost are few, the passage works for those who are guided through it, and the roll grows because of the owl's own releases: every soul it takes back and later lets go enters the labyrinth unguided, and those are the roll's newest names. This rules out reading the roll as evidence for the owl; its argument is made of its own work.

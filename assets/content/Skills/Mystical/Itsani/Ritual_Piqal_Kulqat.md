@@ -23,7 +23,7 @@ Position
 : A day the Reckoner opens to the Builder, with the lines set from the astronomers' alignments, so that the stellar count and the Tq'an count both stand in the first course
 
 Cost
-: Jade and blood go into the first course, and blood again at the dedication; between the two the goddess takes work rather than blood, and the branch's festivals are working days on which the city's craftspeople repair the temples for nothing
+: Work: jade and an offering go into the first course, and an offering again at the dedication; between the two the goddess takes work, and the branch's festivals are working days on which the city's craftspeople repair the temples for nothing
 
 Performed by
 : The Master of the Foundation and the Master of the Dedication; the Master of the Cord sets the lines and answers for a structure out of true

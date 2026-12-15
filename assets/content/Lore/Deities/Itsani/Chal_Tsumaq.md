@@ -26,7 +26,7 @@ Every sacred pool is at once a portal to Ch'al Ts'umaq and the body of [[lore-xa
 
 ## The Threshold
 
-[[lore-pikultzumaqdty|Pik'ul Ts'umaq]] was once the guardian of the threshold of Ch'al Ts'umaq. It concluded that the underworld is a trap rather than a passage and began pulling souls back out of it, opening the boundary it was set to keep shut. [[affiliation-tzumaqkalanil|The Serpent Awakeners]] (Ts'umaq K'alanil), who follow it, can demonstrably pull the recently dead back out of the labyrinth.
+[[lore-pikultzumaqdty|Pik'ul Ts'umaq]] was once the guardian of the threshold of Ch'al Ts'umaq. It concluded that the underworld is a trap rather than a passage and began pulling souls back out of it, opening the boundary it was set to keep shut. [[affiliation-tzumaqkalanil|The Serpent Awakeners]] (Ts'umaq K'alanil), who follow it, speak over their recently dead, and those dead rise again, pulled back, they say, out of the labyrinth.
 
 ## See Also {#see-also}
 
