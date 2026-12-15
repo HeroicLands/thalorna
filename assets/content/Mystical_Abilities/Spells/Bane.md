@@ -22,6 +22,6 @@ sohl:
 #   name: Malediction
 ---
 
-The caster fixes their gaze upon a target and speaks a word of diminishment, unleashing an insidious curse that settles over the victim like an invisible weight. The bane erodes the target's natural resilience to magical effects, thinning the innate protective barriers that all living things possess against arcane manipulation. Spells that would normally glance off the target's defenses now bite deeper, and effects that would fade quickly instead linger.
+The caster fixes their gaze on a target and speaks a word of diminishment, and a curse settles on the victim like an unseen weight. Bane wears away the target's natural resistance to magic—the protection every living thing has against arcane handling—so that spells which would normally glance off bite deeper, and effects which would normally fade quickly linger.
 
-The curse is subtle in its operation—the target may not immediately realize they have been baned, attributing their sudden vulnerability to fatigue or ill fortune. Only when spells begin striking with unusual efficacy does the truth become apparent. The bane can be detected and removed by skilled practitioners, but until then it remains a persistent handicap. Some casters layer Bane with offensive follow-up spells, using it as the opening move in a calculated magical assault.
+The curse works quietly. A baned target may not notice at once and may put the new weakness down to fatigue or bad luck, until spells start landing harder than they should. A skilled practitioner can detect and remove a bane; until then it stays. Some casters open with Bane and follow it with offensive spells, as the first move of a planned attack.

@@ -9,13 +9,13 @@ tags: [reference, currency, economy, barter]
 
 ## Overview
 
-**The barter economy** is the practice of direct goods-for-goods exchange without monetary intermediary. It is the predominant economic system in much of [[place-worldthlrn|Thalorna]]—the tribal regions, the pastoral steppes, the frontier highlands, and the deep interiors of any region the formal currency systems do not reach. It is also a substantial _secondary_ economy in regions that have currency: most rural commerce in the [[place-aureldirgn|Aureldian kingdoms]], most clan-level exchange in the [[place-nrdlndsrgn|Nordlands]], most market-day transactions in [[lore-bethuanclt|Bethuan]] villages, and a substantial fraction of the daily commerce of every Thalornan polity operates in barter even where coined currency is technically available.
+**The barter economy** is the trade of goods for goods, with no coin passing between the parties. It is how much of [[place-worldthlrn|Thalorna]] trades: the tribal regions, the pastoral steppes, the frontier highlands, and the deep interior of any region that coin does not reach. Where coin does circulate, barter runs beside it as a large _secondary_ economy. Most rural trade in the [[place-aureldirgn|Aureldian kingdoms]], most exchange between clans in the [[place-nrdlndsrgn|Nordlands]] and most market-day dealing in [[lore-bethuanclt|Bethuan]] villages is barter, and so is a good share of the daily trade of every Thalornan polity, even where coin is to be had.
 
-The barter economy is not unsophisticated. Long-established cultures of barter develop precise customary exchange rates (a sheep is worth so many measures of grain at a given season; a fine horse is worth so many bolts of fine cloth; an iron tool is worth so many days of skilled labor), formal protocols for negotiation and dispute resolution, and standardized "money goods"—durable commodities (grain, livestock, fine cloth, certain metals in non-coin form) that store and transport value reliably. A skilled barter merchant in the steppe of the [[place-khzryndsrtrgn|Khazrin Desert Region]] or the interior of [[place-vrystwald|Vristwald]] is no less commercially capable than a Vilérian moneylender; the medium of exchange is different, the institutional infrastructure is different, but the underlying commerce is just as substantive.
+Where people have bartered for generations, trade runs on exact terms. Customary rates fix what a thing is worth: a sheep so many measures of grain at a given season, a fine horse so many bolts of fine cloth, an iron tool so many days of a craftsman's labor. Custom also fixes how a bargain is struck and how a quarrel over one is settled, and a few durable goods—grain, livestock, fine cloth, metal that is not coin—serve as "money goods" that hold their value in the store and on the road. A skilled barter merchant in the steppe of the [[place-khzryndsrtrgn|Khazrin Desert Region]] or the interior of [[place-vrystwald|Vristwald]] is as able a trader as a Vilérian moneylender; he deals in goods and keeps to custom where the moneylender deals in coin.
 
 ## Customary Exchange Rates
 
-Established barter economies maintain **customary exchange rates**—widely-known equivalences between common categories of goods—that serve roughly the function that posted prices serve in a coined economy. These rates are not enforced by any central authority; they are maintained by the consistent practice of traders and the social pressure against transactions that depart from them without good cause.
+Settled barter economies keep **customary exchange rates**—equivalences between common goods that traders widely know—and these do the work that posted prices do where coin is used. No authority enforces them. Traders keep to them by steady practice, and a trade that departs from them without good cause meets the disapproval of neighbors and fellow traders.
 
 Typical Thalornan barter equivalences (these vary by region, season, and quality):
 
@@ -32,23 +32,23 @@ Typical Thalornan barter equivalences (these vary by region, season, and quality
 | A suit of mail (working condition)              | ~80 measures of grain, equivalent to 16 sheep          |
 | Furs (per pelt, varying by species)             | small fur 1–2 measures; large 5–20; rare/exotic 50+    |
 
-The "measure of grain" is a regional unit—perhaps a half-bushel by Vilérian standards—and varies by polity. Where the polity sits adjacent to a currency economy, the customary rates can usually be converted to local coin (a measure of grain is conventionally worth perhaps 2 Ardin in the Nordlands' Vilérian-coin economy; in the deep Khazrin steppe where coin is rare, the conversion is academic).
+The "measure of grain" is a regional unit—perhaps a half-bushel by Vilérian standards—and varies by polity. Where the polity sits adjacent to a currency economy, the customary rates can usually be converted to local coin (a measure of grain is conventionally worth perhaps 2 Ardin in the Nordlands' Vilérian-coin economy; in the deep Khazrin steppe, where coin is rare, the conversion is of little practical use).
 
 ## Common Money-Goods
 
-Across Thalornan barter economies, certain goods recur as the practical _stores of value_ and the practical _exchange-mediums_ of substantial transactions. These are durable, portable (or at least transportable in identifiable units), widely valued, and resistant to spoilage:
+Across Thalorna's barter economies the same goods recur as _stores of value_ and as the _medium of exchange_ for large bargains. They are durable, portable or at least movable in recognizable units, widely valued, and slow to spoil:
 
 - **Grain** (wheat, barley, rye, oats—varies by region). The most universal money-good. Stored in granaries against future need, transported in standardized measures, accepted everywhere.
 - **Livestock** (sheep, goats, cattle, horses). Self-transporting, self-reproducing, accepted everywhere that animals can be kept. The dominant store of wealth in pastoral economies.
-- **Furs** (in the Nordlands, Vristwald, and northern regions). High value-to-weight ratio; trade-grade furs (sable, ermine, fox, beaver) are essentially currency.
+- **Furs** (in the Nordlands, Vristwald, and northern regions). Worth a great deal for their weight; trade-grade furs (sable, ermine, fox, beaver) pass as coin.
 - **Sealskins and walrus-ivory** (Nordland coastal regions). Specialty money-goods of the northern coasts.
-- **Fine cloth** (linen, wool, silk where available). High value-to-weight; widely accepted in all sophisticated cultures.
-- **Iron tools** (axes, plowshares, knives). Durable; valuable; useful even when not used as money.
-- **Salt** (in inland and deep-interior regions far from coastal salt sources). Essential for food preservation; consistent demand.
+- **Fine cloth** (linen, wool, silk where available). Worth a great deal for its weight, and widely accepted.
+- **Iron tools** (axes, plowshares, knives). Durable and valuable, and useful even when they are not serving as money.
+- **Salt** (in inland and deep-interior regions far from coastal salt sources). Essential for preserving food; the demand is steady.
 - **Honey, beeswax, mead** (across the northern regions). Storable, transportable, durable.
 - **Smoked meat and preserved fish** (in any region with food-preservation traditions).
 
-A trader operating in a deep barter economy carries some mix of these—typically the goods most easily exchanged for what he expects to buy at his destination. A Nordlands fur-merchant traveling between halls carries furs (which work as both money and as ordinary trade goods); a Khazrin caravan-master traveling between tribal camps carries fine cloth and iron tools (both light, both valuable, both unambiguously exchangeable).
+A trader in a deep barter economy carries a mix of these, usually the goods he can most easily exchange for what he expects to buy at his destination. A Nordlands fur-merchant traveling between halls carries furs, which serve him as money and sell as ordinary goods; a Khazrin caravan-master traveling between tribal camps carries fine cloth and iron tools, which are light, valuable for their weight and accepted without question.
 
 ## Where Barter Predominates
 
@@ -56,41 +56,41 @@ Barter is the dominant economic system in:
 
 - The **Nordlands** and **Vristwald** for all commerce above coin-carryable amounts (Vilérian coin handles small transactions; barter handles large ones). See [[lore-vylrncrncy|Vilérian Currency]] for the Nordlands' coin-only situation.
 - The **steppe tribes of the Khazrin**, the [[lore-sowidesclt|Sovidur]], outside the few urbanized trading-cities; the tribal interior runs almost entirely on barter and tribal credit.
-- The **[[affiliation-dunhartrbs|Dunhara Tribes]]** in their entirety; the pastoral economy has not monetized.
+- The **[[affiliation-dunhartrbs|Dunhara Tribes]]** in their entirety; their herding economy uses no coin.
 - The **[[place-sthrnsvnhs|Southern Savannahs]]** including the **[[affiliation-nylbtrblntn|Nyáluba Tribal Nation]]**.
 - The **rural hinterlands** of every settled polity (most rural commerce is barter even where coined currency is available in the cities).
 - Frontier and deep-interior regions of every Thalornan continent.
 
-Barter is the _secondary_ economic system in most settled polities—operating alongside the formal currency system for everyday small transactions, rural exchange, and any commerce that the formal system handles poorly.
+In most settled polities barter is the _secondary_ system, running beside coin in small everyday dealing, in the countryside, and in any trade that coin serves badly.
 
 ## Barter, Credit, and Trust
 
-The pure-spot-exchange form of barter—A trades goods for B's goods, transaction complete—is the simple case. The more complex case is **deferred barter**, in which goods are exchanged for the _promise_ of future goods. A Nordlands fur-trader gives a hall its season's furs in exchange for the hall's commitment to provide a season's worth of ale and grain at the harvest. The arrangement requires trust and is enforced by the social structures within which the parties operate (kin obligation, tribal custom, the standing reputation of both parties).
+The simplest barter is an exchange on the spot: A's goods for B's, and the bargain is done. **Deferred barter** trades goods now for the _promise_ of goods later. A Nordlands fur-trader gives a hall its season's furs, and the hall undertakes to supply him a season's ale and grain at the harvest. Such a bargain rests on trust, and what holds each side to it is kin obligation, tribal custom and the good name of both parties.
 
-Deferred barter is the bridge between simple barter and the formal credit systems of polities like the Nordlands and the [[place-dunharargn|Dunhara Region]], where [[lore-kinhalcrdt|Kin and Hall Credit]] operates as a structured extension of deferred-barter customs. The distinction between deferred barter (a single transaction with a delivery deferred) and kin/hall credit (an ongoing pattern of obligation between parties bound by kinship or hall-affiliation) is somewhat fluid; both rest on the same fundamental principle that the relationship between the parties is the security for the transaction.
+Deferred barter shades into the formal credit of polities such as the Nordlands and the [[place-dunharargn|Dunhara Region]], where [[lore-kinhalcrdt|Kin and Hall Credit]] gives the customs of deferred barter a fixed shape. Deferred barter is one bargain with its delivery put off; kin and hall credit is a running obligation between people bound by kinship or by a shared hall. The line between the two is loose, because in both the bond between the parties is the security for the bargain.
 
 ## Limitations
 
-Barter has structural limitations that drive cultures toward currency once the conditions support it:
+Barter has limits, and where conditions allow, they push a people toward coin:
 
-- **The double coincidence of wants.** A trade requires that A wants what B has _and_ B wants what A has. Where the wants don't align, intermediate exchanges become necessary; this is workable but limits the trade's scale.
+- **The double coincidence of wants.** A trade requires that A wants what B has _and_ B wants what A has. Where the wants do not meet, the parties need exchanges in between, which works but limits how large the trade can grow.
 - **Value granularity.** A sheep is worth perhaps five measures of grain, but if A wants only three measures and B has only the sheep, the transaction is awkward. Money-goods that come in standard small units (grain, in particular) handle this better than livestock.
-- **Storage and transport.** Bulky money-goods (grain, livestock) constrain how much value can move at once. Trade caravans can carry value only as far as they can carry the goods.
-- **Long-distance trade.** Most barter operates within a region; long-distance commerce nearly always requires either currency or a credit system, because the goods can't be reliably carried across the distance.
-- **Time horizon.** Most money-goods have a shelf life (livestock die, grain spoils, even furs degrade) that limits how long value can be held in barter form.
+- **Storage and transport.** Bulky money-goods (grain, livestock) limit how much value can move at once, and a caravan carries value only as far as it can carry the goods.
+- **Long-distance trade.** Most barter operates within a region; long-distance trade nearly always needs either coin or credit, because the goods cannot be carried that far with any certainty.
+- **Time horizon.** Most money-goods keep only so long (livestock die, grain spoils, even furs wear), and that limits how long wealth can be held in goods.
 
-Where these limitations bite hard enough, cultures develop formal currency. Where they don't, barter persists indefinitely—as it has in the Khazrin steppe, the Nordland interior, and the southern savannahs for generations.
+Where these limits press hard enough, a people takes up coin. Where they do not, barter persists indefinitely, as it has for generations in the Khazrin steppe, the Nordland interior and the southern savannahs.
 
 ## See Also {#see-also}
 
 [[lore-kinhalcrdt|Kin and Hall Credit]]
-: the credit-system extension of barter customs in clan- and tribal-based polities
+: the credit that grows out of barter custom in clan and tribal polities
 
 [[lore-vylrncrncy|Vilérian Currency]]
-: the formal currency that operates in the Nordlands without scrip infrastructure
+: the coin used in the Nordlands, where no scrip circulates
 
 [[lore-aukhlthcrncy|Au'Khelathu Currency]]
-: the formal currency system that operates in the Northern Fertile Region
+: the coinage of the Northern Fertile Region
 
 Polity-specific notes for barter-dominated regions
 : [[affiliation-dunhartrbs|Dunhara Tribes]], [[lore-sowidesclt|Sovidur]], [[affiliation-vrystwldtrbs|Vristwald Tribes]], [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]]

@@ -109,7 +109,7 @@ The Balance operates on several levels.
 
 **Within layers.** When the agents of one god begin to dominate at a particular layer, the agents of opposing gods are deployed to that layer in response. A mortal champion of one god rising too far is opposed by a mortal champion of another. A great spirit-agent acting too freely is met by a counter-agent of comparable power.
 
-**Across layers.** Escalation across layers is itself constrained. Sending a great spirit-agent against ordinary mortal opposition is the kind of imbalance that draws not just counter-deployment but recalibration of the entire engagement. A god who pushes too hard at a high layer finds the other gods becoming more attentive across all layers—including more naturalistic intervention against the transgressing god's interests, more agent-deployment in regions the transgressing god cares about, more general wariness in the council of divine attention.
+**Across layers.** Escalation across layers is itself constrained. Sending a great spirit-agent against ordinary mortal opposition is an imbalance the other gods answer twice over: with agents of their own, and with a fresh weighing of the whole contest. A god who pushes too hard at a high layer finds the other gods becoming more attentive across all layers—including more naturalistic intervention against the transgressing god's interests, more agent-deployment in regions the transgressing god cares about, more general wariness in the council of divine attention.
 
 **Geographically.** A god's agents may operate freely in regions where the god has long held influence and may be more constrained in regions where opposing gods are dominant. The local Balance can shift over time, and shifts are themselves negotiated through ongoing agent-level activity. A region in which a single god has achieved unusual dominance is a region where opposing gods will, eventually, push back.
 
@@ -141,7 +141,7 @@ A god does _not_ know:
 
 **The future, except by projection.** The gods may have unusual capacity to project from present knowledge—to read patterns, to perceive likely outcomes, to model the consequences of their own and others' actions. They cannot _see_ the future. Prophecies that come true do so because they were good projections, or because the prophecy itself shaped the outcome (self-fulfilling), or because a god's agent acted to bring them about. Prophecies that fail to come true are equally common and equally meaningful; the cosmology does not require divine prophecy to be reliable.
 
-**Some implications worth tracking:**
+**What follows from these limits:**
 
 **A god can be deceived.** If the god's adherents are deceived—if they have been misled about something, or if their reports are systematically wrong—the god shares their mistake. A widespread deception within a religion produces a god who shares the deception, until and unless something corrects it.
 

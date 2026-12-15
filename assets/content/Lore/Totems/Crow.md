@@ -14,16 +14,16 @@ Mischievous and vindictive, crows are highly intelligent birds that can hold gru
 
 ## Human Personality
 
-A Crow person is curious, playful and good at solving problems, and enjoys tricks. Wit gets such a person through tangled situations.
+A Crow person is curious and playful, good at working problems out, and fond of tricks. Wit gets such a person through tangled situations.
 
 Physical
 : Keen, observant eyes; lean and agile.
 
 Behavioral
-: Highly curious, resourceful in problem-solving and tool use.
+: Highly curious; resourceful in working out difficulties and in using tools.
 
 Positive
-: Resourceful, innovative, and problem-solving.
+: Resourceful, inventive, and good at working things out.
 
 Negative
 : Mischievous, vindictive, and may play tricks on others.

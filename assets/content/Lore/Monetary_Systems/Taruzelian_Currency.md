@@ -14,17 +14,17 @@ A Vilérian changer who is handed a Taruzelian Solden puts it on the scale befor
 
 ## Overview
 
-The Taruzelian currency is the Confederation's post-secession monetary system. It uses the same denomination structure as the [[lore-vylrncrncy|Vilérian currency]]—Solden (gold), Ardin (silver), Ogdel (Bit, 1/8 of an Ardin)—at the same nominal conversion ratios (1 Solden = 160 Ardin = 1,280 Bits), but the coins are _Taruzelian-struck_ and the supporting banking infrastructure is the Confederation's own [[affiliation-merazuni|Merazuni]] ("House of the Treasury"), not the Vilérian treasury, [[affiliation-tarmex|the Tarmeks Orzan]].
+The Taruzelian currency is the coinage the Confederation has issued since its secession. It uses the same denomination structure as the [[lore-vylrncrncy|Vilérian currency]]—Solden (gold), Ardin (silver), Ogdel (Bit, 1/8 of an Ardin)—at the same nominal conversion ratios (1 Solden = 160 Ardin = 1,280 Bits), but the coins are _Taruzelian-struck_, and the treasury that issues and clears them is the Confederation's own [[affiliation-merazuni|Merazuni]] ("House of the Treasury"), not the Vilérian treasury, [[affiliation-tarmex|the Tarmeks Orzan]].
 
-The Taruzelian Solden is, by standard Vilérian assay, **slightly underweight**—about 7 percent below the Vilérian gold content. The discount is acknowledged in cross-border transactions but not advertised; in inter-Taruzelian commerce the coin passes at face value. Taruzelian Ardin are struck to the full Vilérian standard (about 1.5 g, three parts silver to one of alloy) and pass at full value in all systems where silver is silver.
+The Taruzelian Solden is, by standard Vilérian assay, **slightly underweight**—about 7 percent below the Vilérian gold content. The shortfall is allowed for across the border but not advertised; between Taruzelian states the coin passes at face value. Taruzelian Ardin are struck to the full Vilérian standard (about 1.5 g, three parts silver to one of alloy) and pass at full value in all systems where silver is silver.
 
-The Merazuni issues scrip (the Taruzelian equivalent of Vilérian traveler's notes and master notes) honored at any Merazuni-affiliated moneylender house across the Confederation. The scrip is not honored at any chapter of [[affiliation-danvar|the Danvar]], the Vilérian institution; cross-border travel between Taruzelian and Vilérian territory requires conversion to physical coin at a changer's office (typically Helionite intermediaries who maintain accounts at both institutions).
+The Merazuni issues scrip (the Taruzelian equivalent of Vilérian traveler's notes and master notes) honored at any Merazuni-affiliated moneylender house across the Confederation. No chapter of [[affiliation-danvar|the Danvar]], the Vilérian institution, honors it, so a traveler crossing between Taruzelian and Vilérian territory changes it for coin at a changer's office, usually a Helionite house that keeps accounts with both.
 
-The Taruzelian currency exists because the Confederation refused to remain dependent on Vilérian banking infrastructure after secession but had no realistic alternative to the existing denomination structure. The result is Vilérian denominations under Taruzelian sovereignty: a Confederation politically independent of the empire and commercially next door to it.
+After the secession the Confederation would not leave its money in the keeping of Vilérian houses, and it had no realistic alternative to the existing denominations. Its coinage is therefore Vilérian denominations under Taruzelian sovereignty: a Confederation politically independent of the empire and commercially next door to it.
 
 ## The Institutions Behind It
 
-The institutional infrastructure of the Taruzelian currency—the Merazuni, the Kubasum's office, the [Treasurers' Guild]{.name data-type="affiliation/guild"} (the Taruzelian moneylenders' guild), the cross-border scrip arrangements with Helionite intermediaries, the inter-system tensions and their resolutions—is described in detail in the [[affiliation-vezakuni|Vezakuni]] institutional note (see the _Kubasum's Office_ section).
+The bodies behind the Taruzelian currency—the Merazuni, the Kubasum's office and the [Treasurers' Guild]{.name data-type="affiliation/guild"} (the Taruzelian moneylenders' guild)—are set out in the [[affiliation-vezakuni|Vezakuni]] note, in its _Kubasum's Office_ section, together with the scrip arrangements with Helionite houses across the border and the disputes between the two systems and how they are settled.
 
 ## Conversion Ratios
 
@@ -49,13 +49,13 @@ For game purposes, Taruzelian coin converts to Vilérian and Khelathi currencies
 ## See Also {#see-also}
 
 [[affiliation-vezakuni|Vezakuni]]
-: the chartering institution; full description of the Merazuni, the Kubasum's office, and the Taruzelian banking infrastructure
+: the chartering institution, with the Merazuni, the Kubasum's office and the houses that hold and change Taruzelian coin in full
 
 [[lore-vylrncrncy|Vilérian Currency]]
-: the parent denomination system from which the Taruzelian currency was derived
+: the denominations the Taruzelian currency takes as its own
 
 [[affiliation-tarmex|Tarmeks Orzan]]
-: the Vilérian institutional counterpart; structurally separate, politically non-recognizing
+: the Vilérian counterpart of the Merazuni; the two are separate, and neither recognizes the other
 
 [[lore-valuewrks|How Value Works]]
 : how a base value becomes a price in a place, and the default pars

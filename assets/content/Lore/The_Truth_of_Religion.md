@@ -53,7 +53,7 @@ Several recognizable types appear in the pantheons of Thalorna and elsewhere:
 
 The variation matters for play. A campaign that involves serious engagement with a particular deity should establish, at least in the GM's notes, where on this spectrum the deity falls. The decision shapes how the god's religion functions, what kinds of stories are possible around it, and what (if anything) the players' characters might encounter as the god's actual disposition toward their work.
 
-A consequence worth noting: because some gods may need or desire worship, while others do not, the relationship between the health of a religion and the health of its god is not uniform across the pantheon. A worship-desiring god whose religion is fading may be diminished, distressed, or in extreme cases dying. An indifferent god whose religion is fading is unaffected—the religion is just _a religion_, declining for its own institutional reasons, with no consequence to the deity at all. The GM may decide for any given declining religion in the world which of these two pictures applies, and the answer should not be assumed to be the same across deities.
+Because some gods may need or desire worship, while others do not, the relationship between the health of a religion and the health of its god is not uniform across the pantheon. A worship-desiring god whose religion is fading may be diminished, distressed, or in extreme cases dying. An indifferent god whose religion is fading is unaffected—the religion is just _a religion_, declining for its own institutional reasons, with no consequence to the deity at all. The GM may decide for any given declining religion in the world which of these two pictures applies, and the answer should not be assumed to be the same across deities.
 
 A further wrinkle: a god worshipped under multiple names by multiple traditions may exhibit _different dispositions toward different traditions_. The disposition is not a fixed property of the god in isolation; it is a property of the god's relationship to a particular tradition. The same being might be worship-desiring with respect to one religion that names it, aloof toward another, and indifferent to a third. Why a god relates differently to different traditions is among the questions mortals cannot answer—perhaps the traditions differ in ways the god cares about, perhaps the god's attention has simply landed differently across them, perhaps some other principle is at work. The GM's per-deity decisions therefore extend to per-tradition decisions: which tradition is this god most engaged with, and which is it indifferent toward?
 
@@ -276,7 +276,7 @@ Consider the farmer who attends weekly services dedicated to an agricultural god
 
 - **Teaches.** The priest, drawing on the religion's accumulated tradition, talks about practical matters. Feeding times. Milking technique. How to identify and treat parasites. When to plant and when to harvest. The signs of weather. The care of pregnant animals. Soil management. Some of this the farmer already knew; some refines what they knew; some is new. Across many services, knowledge accumulates.
 
-- **Reinforces good practice.** The priest treats the practical work as morally weighty—as something that matters cosmically. Tending the flock well is not just labor; it is participation in the god's design, a sacred duty, an expression of the values the religion holds. This framing changes the farmer's relationship to the work. Tasks that might have been tedious become meaningful. Standards of care that might have slipped get held to.
+- **Reinforces good practice.** The priest treats the practical work as morally weighty—as something that matters cosmically. In the priest's teaching, tending the flock well is a share in the god's design and a sacred duty. The farmer comes to see the work differently. Tasks that might have been tedious become meaningful. Standards of care that might have slipped get held to.
 
 - **Connects the work to a moral community.** The farmer's neighbors are at the same service. They hear the same teachings. They will notice if his fields fall into disarray, his animals look unwell, his practices grow careless. The social pressure is gentle but persistent. Doing well is partly maintained by knowing that the community is watching with the same set of expectations.
 
@@ -294,7 +294,7 @@ The one-month duration is roughly how long emotional reinforcement lasts before 
 
 ### Implications
 
-This mechanism produces a number of consequences worth tracking:
+This mechanism has several consequences:
 
 **Religions of fictitious gods produce real blessings.** A fictitious agricultural god whose religion has good holy texts, well-trained priests, well-attended services, and a tradition of practical teaching produces real +2 ML bonuses to Agriculture and Animalcraft for its adherents. The god's existence is irrelevant to the mechanism. The blessing is teaching plus inspiration. The teaching and the inspiration are real regardless.
 

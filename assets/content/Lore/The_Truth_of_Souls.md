@@ -246,7 +246,7 @@ This is structurally different from how a dragon's body works (a dragon has a re
 
 ### Manifestation, Destruction, and Reassembly
 
-An elemental in the material plane can be **destroyed**—its material body undone, the channeling-projection dispersed. This is what happens when an elemental is "killed" in the standard fantasy sense of being defeated in material combat. The body breaks apart; the magical effect dissipates; what was a fire elemental is suddenly just smoke and embers. From the material-plane observer's perspective, the elemental has been killed. From the cosmological perspective, the elemental's _soul_ has not been killed. The soul has retreated into the spirit realm, where it persists as a powerful spirit.
+An elemental in the material plane can be **destroyed**—its material body undone, the channeling-projection dispersed. This is what happens when an elemental is beaten in material combat and, as people say, "killed". The body breaks apart; the magical effect dissipates; what was a fire elemental is suddenly just smoke and embers. From the material-plane observer's perspective, the elemental has been killed. From the cosmological perspective, the elemental's _soul_ has not been killed. The soul has retreated into the spirit realm, where it persists as a powerful spirit.
 
 After destruction, the elemental's spirit needs time to gather itself, to re-establish the configuration that allows continuous channeling, and to reassert manifestation in the material plane. The time varies enormously. A minor elemental may reassemble within minutes or hours; a great elemental may need centuries. During the period of non-manifestation, the spirit is present in the spirit realm but is not exerting itself in the material plane.
 
@@ -268,7 +268,7 @@ Mortals can sometimes summon elementals (see Summoning, below) or bind them (a m
 
 Dragons in Thalorna are mortals.
 
-This is the crucial point that distinguishes dragons from much of the standard fantasy treatment. They are not gods; they are not demi-divine; they are not spirit-realm entities; they are not extraplanar beings. They are _mortal creatures of the material plane_—born, living, aging (slowly), and dying like any other mortal species. They have bodies—actual, physical bodies of immense size and power. They have lifespans—long, possibly very long, but finite. They have souls, which is to say Aura, in measurable quantities. They die. When they die, their souls transit to the spirit realm, just like the souls of any other mortal.
+This is the crucial point about dragons. They are not gods; they are not demi-divine; they are not spirit-realm entities; they are not extraplanar beings. They are _mortal creatures of the material plane_—born, living, aging (slowly), and dying like any other mortal species. They have bodies—actual, physical bodies of immense size and power. They have lifespans—long, possibly very long, but finite. They have souls, which is to say Aura, in measurable quantities. They die. When they die, their souls transit to the spirit realm, just like the souls of any other mortal.
 
 What makes dragons unusual is _the scale of what they are_. Their souls are extraordinarily strong. Their Aura is vast—far beyond mortal-human range, approaching but not reaching the scale of gods. This is a property of their species, the way a mortal of any species has whatever Aura range their species permits. A dragon's Aura is to a human's as a great river is to a stream: the same stuff, the same kind of phenomenon, but at a different magnitude.
 
@@ -345,13 +345,13 @@ Necromancy proper produces several kinds of effects, depending on the practition
 
 This is the "I command you to speak from beyond the grave" practice that appears in folk tradition. It is real, it is illegal in most places, and it produces real but limited results. The bound soul is angry, often vague, sometimes deceptive. Information extracted under this kind of compulsion is unreliable.
 
-**Animation of Corpses.** A necromancer can pull a soul (or a fragment of one) and bind it to a corpse, animating the body. The result is a damut—undead in the standard sense. Damutu are described in detail in [[lore-undead|Undead]].
+**Animation of Corpses.** A necromancer can pull a soul (or a fragment of one) and bind it to a corpse, animating the body. The result is a damut, a kind of undead. Damutu are described in detail in [[lore-undead|Undead]].
 
 The simplest form of this work is _fragmentation animation_: the necromancer does not care about the integrity of the soul being pulled and just grabs enough soul-stuff to drive a corpse into motion. The result is an unintelligent damut—a zombie or similar. This is the easiest form of necromancy, achievable by relatively unskilled practitioners. It also damages the soul severely; what was pulled is fragmented, and whatever remains of the original person is destroyed in the process.
 
 More skillful animation seeks to retrieve the soul intact (or nearly so) and bind it to the corpse with more delicacy. This is much harder. It produces damutu further along the spectrum of degradation—the Recently Returned, who retain identity and personality, at least at first. This kind of work is what people commission when they want a specific dead person back, knowing the result will be diminished. The diminishment is not optional; even the most skillful necromantic work cannot fully restore the soul to its body's animation. The soul has departed, and the framework binding it back is a poor substitute for the natural body-soul coupling.
 
-**Sponsored Tereb Creation.** The most sophisticated form of necromantic work is the creation of a tereb. It requires necromantic skill and a subject, willing or unwilling, who has undergone the preparatory rituals during life. Terebu are described in detail in [[lore-undead|Undead]].
+**Sponsored Tereb Creation.** The creation of a tereb is the most demanding necromantic work. It requires necromantic skill and a subject, willing or unwilling, who has undergone the preparatory rituals during life. Terebu are described in detail in [[lore-undead|Undead]].
 
 ### What Necromancy Costs the Practitioner
 
@@ -370,7 +370,7 @@ These costs are sufficient to make necromancy difficult and dangerous as a pract
 
 The undead are beings that should be dead but are not, animated through necromantic or related work. The category includes everything from the simplest reanimated zombies (**damutu**) to the most powerful undying lords (**terebu**); the two learned terms are Khelathi, and every scholarly tradition uses them.
 
-The undead are produced by mechanisms grounded in the soul-cosmology established in this document—the pulling-back of souls from the spirit realm, the binding of soul-substance to material bodies, the elaborate rituals by which powerful individuals arrange to persist past death. The cosmological foundation belongs here; the development of the undead themselves—damutu along their spectrum of degradation, terebu with their consent-and-quality dynamics, the social and political structures of undead communities, and practical guidance for running them—is treated in detail in [[lore-undead|Undead]].
+The undead are produced by mechanisms grounded in the soul-cosmology established in this document—the pulling-back of souls from the spirit realm, the binding of soul-substance to material bodies, the elaborate rituals by which powerful individuals arrange to persist past death. The cosmological foundation belongs here; the development of the undead themselves—damutu along their spectrum of degradation, terebu and the part that consent and the quality of the making play in them, the social and political structures of undead communities, and practical guidance for running them—is treated in detail in [[lore-undead|Undead]].
 
 The key cosmological points to keep in mind when reading other documents:
 
@@ -426,7 +426,7 @@ The damaged soul's fate is therefore proportionally worse, on average, than the 
 
 ## GM Notes: Running Soul Material
 
-**The dark default is significant.** The cosmological position that unprotected souls face predation is one of the most consequential pieces of Thalorna's metaphysics. It changes the moral and existential weight of religion, ancestor practices, and other tradition-maintenance work. The GM should keep this in mind when running campaigns: characters who think about death seriously should think about _what awaits them_. Characters who are committed unbelievers, as opposed to the casually irreligious, should know, or be confronted with, what the cosmology holds for them. The GM does not need to make every campaign about post-mortem destinations, but the option is always there.
+**The dark default is significant.** The cosmological position that unprotected souls face predation is one of the most consequential pieces of Thalorna's metaphysics. Because of it, religion, ancestor practices and the other traditions people keep up bear on what becomes of a soul after death, and they carry a moral weight to match. The GM should keep this in mind when running campaigns: characters who think about death seriously should think about _what awaits them_. Characters who are committed unbelievers, as opposed to the casually irreligious, should know, or be confronted with, what the cosmology holds for them. The GM does not need to make every campaign about post-mortem destinations, but the option is always there.
 
 **Most NPCs do not know all of this.** The dark default, the spirit realm's structure, the universal first transit, the existence of cross-planar visitors—these are not commonly known. Most of Thalorna's mortals know what their tradition teaches them, which is partial and possibly mistaken. A wise village priest will know roughly what their religion holds; a Senali sage will know much more; a peasant who has never thought about the question will know almost nothing. The GM should let the setting's knowledge be unevenly distributed.
 
