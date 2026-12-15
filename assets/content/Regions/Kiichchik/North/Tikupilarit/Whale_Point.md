@@ -27,7 +27,7 @@ In spring, when leads open in the ice off the point, the great whales pass north
 
 The boat-holders (_kalviaqtiq_) of Whale Point are the richest men on the coast, and the winter houses here are each the house of a few of them, their crews and their families. The talk in them is less equal than anywhere else on the coast.
 
-## The Failing or the Quarrel {#present}
+## The Boats Gone East {#present}
 
 Whale Point is where the East People came from. Its crews have followed the whales east along the northern ice every spring for three generations, and many have not come home: they winter in the east and stay. The village's boat-holders count it a blessing, proof that the whales chose them. Its leading boat-holder, [[being-tikumalu|Tikumalu]], Ice Running, is a great-grandson of [Imlakaklu]{.name data-type="being/npc"}, Whale Diving, the boat-holder of the [Taking]{.name data-type="lore/history"}. He sends two boats east every spring, and at every Recital of Shares his winter house recites Imlakaklu's whale as a share sent to every house of the village.
 

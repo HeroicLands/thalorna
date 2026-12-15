@@ -39,7 +39,7 @@ A gap in the reeds beside the village is where the old drove track leaves the ro
 
 Hendrel is led by the head of its oldest line, [[being-taldorpardal|Taldor Párdalen]], who keeps the beacon-house and sits on the council of the [[affiliation-beaconfamlys|Beacon Families]]. The village judges its own quarrels in the beacon-house, and the grove-elder who tries cases in the villages of this coast comes down twice a year. The crown's sheriff collects what Hendrel owes through a clerk who comes in the autumn and does not stay the night.
 
-## The Failing or the Quarrel {#present}
+## The Ford After Dusk {#present}
 
 A beacon-station that keeps its light on the stretch behind the Ford is raided less than its neighbors, and Hendrel loses fewer people to raiders than any village on the shore. The village treats that as a matter of being careful and as nothing else. A scholar from the [[affiliation-ordoarcanis|Order]] has passed through, asking about the Ford and then about the families' kin, and has been told the road is open and the Ford is shut after dusk.
 

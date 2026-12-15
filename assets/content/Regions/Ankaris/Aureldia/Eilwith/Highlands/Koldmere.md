@@ -33,7 +33,7 @@ The land is the villagers' own, held in small farms, with the moor above it graz
 
 Koldmir governs itself by [[affiliation-koldmermoot|its own village moot]] and has no lord. The moot chooses a reed-reeve each spring to set the cutting and keep the boats, and the reeve speaks for the village to anyone who comes asking, and to the Ondarethan senators at [[place-stonyford|Stoniford]], who buy its fish and its reed. [[being-elfithwgdn|Elfith Wigden]] has been chosen four springs running.
 
-## The Failing or the Quarrel {#present}
+## The Reed-Beds {#present}
 
 The best reed-beds lie east of the village, across the lake's northern end under the Sùndòrfells, where the hill tenants of [[place-brynwold|Brinwold]] in [[affiliation-kngdmldrth|Aldorath]] claim them too. Each side cuts the other's nets and impounds the other's boats. This winter Brinwold's men took two Koldmir boats and the reed in them, and Elfith Wigden has asked the Stoniford senators to take the matter to [[place-thornbury|Thornburi]] and put the [[affiliation-repblcndrth|Republic of Ondareth]]'s weight behind the village. They have promised to, as they promise every year.
 

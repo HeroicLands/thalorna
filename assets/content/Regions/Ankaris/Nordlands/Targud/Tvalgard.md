@@ -34,7 +34,7 @@ The hall is said to hold [Vrellbrandur]{.name data-type="weapongear"}, the blood
 
 Tvalgard's one argument with itself is whether a border town this grim can also be a capital. The [[affiliation-kingdmtrgd|Kingdom of Targud]] has answered it the only way it knows how: by making the wall the capital's whole point and building nothing around it that does not serve that wall.
 
-## The Failing or the Quarrel {#present}
+## The Two Shifts {#present}
 
 The late harvest keeps the second shift of bundi on their farms, and the first shift has been asked to stand a second stint on the wall. [[being-thlmslddrknt|Thilmselda Drekanótt]]'s hall has beds for one shift and not two, so the men of the first sleep in the lofts and the stables, and the Lawspeaker's circuit hears more quarrels over bedding than over land.
 

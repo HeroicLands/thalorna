@@ -35,7 +35,7 @@ The speaker of the winter house is the oldest man of the village and the most li
 
 Kavrumiq hosts more Sent-Share Feasts than any other village, and guests come to it from the river villages and the islands. It gives walrus hide for boat covers, oil and ivory, and takes dried fish, caribou skins, wood and bird skins in return.
 
-## The Failing or the Quarrel {#present}
+## The Silence at the Recital {#present}
 
 Whale Point has sent no share of its whales to Kavrumiq since the Recital of Shares four winters ago, when the speaker of the winter house said that the Taking was a gift taken and not answered. Kavrumiq's midwinter recital has a silence now where Whale Point's whales used to be named, and every Sent-Share Feast it hosts is held with that silence in the hall. The provider [[being-kavrukuvla|Kavrukuvla]] sits nearest the elders, and the orphans of the village eat from his catch first.
 

@@ -30,7 +30,7 @@ No hersvald keeps a hall here. Thraldfjord answers to the one at [[place-ralthol
 
 What the village has never had is a season it could fully trust, and that is the whole of its character: good catches come, but nobody here plans a winter on the assumption that they will.
 
-## The Failing or the Quarrel {#present}
+## The Nets {#present}
 
 The nets are the quarrel. [[being-knlthvrstrmrt|Knulthvir Stormrót]]'s dispute over a drowned kinsman's nets has gone to the district's Lawspeaker twice without a ruling either side accepts, and the households that will not marry into one another keep the fjord's drownings in memory.
 

@@ -28,7 +28,7 @@ Carvers, turners, coopers and joiners work the timber that the lumber settlement
 
 Dremenna holds of a temple under the high priesthood, and the village keeps its own peace. [[being-pirkelarrevo|Pirkelar Revothandis]], the village elder, settles disputes over shared timber and workshop boundaries from a bench in the street, and her word stands unless one party carries the quarrel to the temple's court in the holy city. A knight of the [[affiliation-sacredflame|Order of the Sacred Flame]] rides through at the quarter-days to hear any complaint that the elder cannot resolve, and the village is glad to see him go.
 
-## The Failing or the Quarrel {#present}
+## The Dying Forest {#present}
 
 The timber the village carves comes down from a forest that is dying. [[being-ardmsvlthmn|Ardemos Velthamen]], the lay baron who holds the forest above Dremenna of the temple of Sélmoros, says in the king's hall that the priors' cutting is killing it. Mass-made bowls and boxes from the south sell in the market at half the craftsmen's price, and [[being-pirkelarrevo|Pirkelar Revothandis]], the elder, suspects that someone in the village lets the pedlars in.
 

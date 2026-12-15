@@ -29,7 +29,7 @@ In the moons after the harvest the full moon goes down in the west before dawn, 
 
 The watcher here is a moon watcher, who does for the moon what a sun watcher (_waimayo_) does for the sun. Twelve moons fall short of a year, so the full moon that sets in the cleft comes a little earlier every autumn, until one year it comes before the harvest is in. In that year the watcher has to choose. Counted from the early moon, the year runs a moon longer to the green corn and every storeroom in the north is a moon shorter. Counted from the next moon, the year is a moon shorter and the stores look sufficient.
 
-## The Failing or the Quarrel {#present}
+## Which Moon {#present}
 
 This autumn the full moon sets in the cleft before the canyon's harvest is in, and the Moon Door has an argument at its door. The rain chiefs who want a Dry Search at the canyon feast say the count must run from the early moon, which makes the north a moon short and the search necessary. The house heads who oppose it say the Door Moon has always been the first full moon after the corn is in, and that the count runs from the next one. The moon watcher has not yet said which moon she will name.
 

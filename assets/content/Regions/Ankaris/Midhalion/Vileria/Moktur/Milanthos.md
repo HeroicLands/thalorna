@@ -38,7 +38,7 @@ It was Pirkelos who first encouraged Azendas to take up healing, and when the Te
 
 Milanthos is a village of the province with no charter of its own. Its taxes are collected by the revenue's men from Tirellan at the end of the harvest, its roads are the _pozerus_'s, and its quarrels go to Pirkelos and the heads of the oldest families, who sit on the bench under the lime tree. The village's militia is a list of every man who can carry a spear, kept by Pirkelos, and it musters at the Blockhouse when the smoke from the ridge says a war-band is out.
 
-## The Failing or the Quarrel {#present}
+## The Smallest Harvest {#present}
 
 The temple and the revenue both think Milanthos gives too little. Its harvest receipts to the temple of [[affiliation-lizelas|Lizelas]] at Tirellan are the smallest on the circuit, and an auditor of the revenue is riding out to learn why. Pirkelos, the elder, would rather she did not visit the Blockhouse. A blight has come into the barley on the upper strips that the priest's blessing has not stopped, and some of the farmers whisper that the goddess has turned from [[being-azendsdmtr|Azendas Damator]]. The militia has eighteen men fit to carry a spear when the smoke calls them out.
 

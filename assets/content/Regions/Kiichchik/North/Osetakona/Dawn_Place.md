@@ -40,7 +40,7 @@ The kettle holder of the Loon camp is the village's first voice, and the Dawn Pe
 
 The young men call her old and cold, and some of them want to take a canoe out along the coast to look for the men from the water. Their war leader, [[being-atoniatienha|Atoniatienha]], has agreed to wait one more year.
 
-## The Failing or the Quarrel {#present}
+## The Dead and the Four Places {#present}
 
 The Dawn Place has two quarrels. The first is the dead: the old village's dead are in the ground by the sea, where the boat came, and the kettle holders cannot agree whether the village's grandchildren should ever be sent back to boil the dead's kettle there, or whether the dead should be carried inland, which the Grove has never done. The second is the four places, and whether a place at the kettle can be held open forever.
 

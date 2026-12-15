@@ -36,7 +36,7 @@ The fields belong to House Khalithon, the water belongs to the [[affiliation-ord
 
 The Dómissa of House Khalithon, [[being-tazithakhlthn|Tázitha of House Khalithon]], holds the village and the cantons around it. Her steward lives in the village and keeps the House's roll of tenants and shares. The Order keeps a Hiora at the head gate who opens and closes the channels and answers to the Order, and the two offices seldom agree on whose word a gate answers to. The village levy drills under veterans of the Dómissa's guard, the women who trained [[being-lmbhrpdhnn|Lámbira]], and the [[affiliation-spearsisterhood|Spear-Sisterhood]] counts the levy among the hands it can call on for the southern posts.
 
-## The Failing or the Quarrel {#present}
+## The Grain Sale {#present}
 
 Sehela keeps its fields green while the Khelathi flood fails. Its grain comes from the _katelun_ and not from the river, so the village's harvest is part of the surplus that the [[affiliation-councilhouses|Council of Houses]] wants sold to Bethua's Khelathi patron and the [[affiliation-sacredcollege|Sacred College]] wants kept in the cisterns. Tázitha of Khalithon sits in the quarrel as a landholder. A sale takes grain her tenants would need in a dry year, and a refusal leaves her House out of the profit.
 

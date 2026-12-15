@@ -36,7 +36,7 @@ The village's war leader is [[being-tiahwentahkon|Tiahwentahkon]], Otter Comes, 
 
 The kettle holder of the Sturgeon camp, [[being-otsitsentiotenha|Otsitsentiotenha]], Sturgeon Waits, has refused to consent, and without the consent of the kettle holders whose longhouses lost the dead, no sweetening raid goes out. She says the village came too far south, and that the kettle holders who chose this site chose it for the soil and forgot whose land it was beside. Tiahwentahkon answers that she chose it herself. Both are right, and the village knows it.
 
-## The Failing or the Quarrel {#present}
+## The Burning and the Copper {#present}
 
 The raiders came in autumn, after the stone kinship of the summer had lapsed, and the One Fire calls the raid a fair act of war against a village built on its land. The River People call it a raid under cover of the stone, because the war party's men had traded at New Clearing's landing that summer and seen its walls. Both accounts are told at every council of the [[affiliation-redstncmpct|Red Stone Compact]].
 

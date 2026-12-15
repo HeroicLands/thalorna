@@ -36,8 +36,7 @@ The court at the head of the fjord decides slowly and on counsel. Jarl Glarvthan
 
 ## Hooks {#hooks}
 
-- **The counselor first.** An envoy who tries to hurry the jarl past his counselor finds the hall in no hurry at all. A party that wants a decision on war or diplomacy courts Nalthorv Firstword, who sits in Hnirmil's seat, before it courts the jarl.
-- **Squalls.** Weather comes down the fjord fast, and the boatmen read the sky before anything else. A party leaving by water on the counselor's word leaves when the sky allows.
+- **The counselor's hearing.** A decision on war or diplomacy waits on Nalthorv Firstword, so a party that wants the jarl's answer has to win the counselor first, and a party that goes around him finds the hall in no hurry. Whether Nalthorv's counsel is Jarl Glarvthann's own mind or the jarl's way of putting off a hard answer is the Game Master's to decide.
 
 ## See Also {#see-also}
 

@@ -39,7 +39,7 @@ One regular customer is not on the crown's books: the watch at the Fen Door. A W
 
 The village is led by [[being-solmerekalme|Sólmere Kálmereth]], the head of the oldest line and keeper of the beacon-house, who sits on the council of the [[affiliation-beaconfamlys|Beacon Families]]. She is a woman of fifty-nine, broad and slow-spoken. She keeps the beacon-roster and the bake-house accounts in her head. The grove-elder of the coast tries the village's cases when he comes down, and he stays for the bread.
 
-## The Failing or the Quarrel {#present}
+## The Watch at the Fen Door {#present}
 
 The watch at [[place-fndr|the Fen Door]] is down to one Warden, and since midwinter she has come to the yard herself and left no message but the list. Sólmere has had her say twice, without being asked, that the Door wants hands, and that she will take them from anyone except the Order's. A dog and a child's pony have gone from the forest edge in the same weeks, and the village says it was wolves.
 

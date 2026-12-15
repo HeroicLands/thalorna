@@ -28,13 +28,7 @@ The sale holds wherever the buyer takes the thrall. The five kingdoms hold the s
 
 ## The Present {#present}
 
-Kruldheim is a market for people. A household that wants a thrall comes here or to the Nalthmark road, a factor names the terms, and the buyer leaves with the thrall. The standing goes with the thrall to the buyer's hall, and whatever shelter and food the thrall has there comes from that household.
-
-## Hooks {#hooks}
-
-- **The terms.** A factor who sells at Kruldheim puts the terms to a first-time buyer in one sentence. A party hired to stand beside a buyer hears the sentence and what it leaves out.
-- **The two markets.** The Nordmen buy people here or along the Nalthmark road. A party escorting a purchase from either place carries a person whose standing goes with them into every hall from the Nalthmark to the northern coast.
-- **The household's standing.** Whatever shelter or food a thrall has comes from the standing of the household that bought them. A party that learns which household bought a particular thrall learns what that person has.
+The [[affiliation-fctrsfkrldhm|Factors of Kruldheim]] run the market, selling on behalf of the households that bring thralls, and [[being-knrvldtllymn|Knurvald Tallyman]] keeps his tally of the households that buy.
 
 ## See Also {#see-also}
 

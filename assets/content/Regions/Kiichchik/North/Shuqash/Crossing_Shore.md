@@ -35,7 +35,7 @@ Hipal Halaq is a fishing town that lives on the dead. Its chief, [[being-tiyuple
 The strands sent from the ridge settle in the pools of the shelf, which the lowest tides of the year uncover. Every winter the town's divers bring up what the surf has not scattered, and the chief and the astronomer-priests of the house divide it. A strand given to the sea is never dived for, and taking one back is stealing a crossing strand, which is punished by death. Tiyuplesh holds that the strands have already paid for the crossing by the time they settle on the shelf, and that what the sea leaves is the town's. The Sky Elder knows of the practice and has not stopped it. The dives are made at night, and the secret is the town's most valuable possession: the Feast of Strands, and the priests' fees for it, depend on every family believing that its strands went up with its dead.
 :::
 
-## The Failing or the Quarrel {#present}
+## The Feast of Strands {#present}
 
 Hipal Halaq lives on the Feast of Strands. Families from every town come to the ridge, the town feeds and houses the mourners, and the mourners pay for it. [[being-tiyuplesh|Tiyuplesh]] takes a bead in ten of every mourner's gift, and the town's best houses stand nearest the astronomer-priests' house at the head of the path. The town has no other trade to speak of.
 

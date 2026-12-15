@@ -34,7 +34,7 @@ The village is held by the Soqritur under a second law of the tribe's own. It ke
 
 Beyukan Semukarov, the headman, keeps the river law among the households and settles a quarrel over a net or a mooring by the old custom. The tribe's river-warden sits beside him and hears with him any case between a villager and a rider, and a rider who wrongs a villager is judged by the two together. The dovaq of the tribe, [[being-sqrtlnsqrtr|Soqritlun Soqritur]], comes down to the village each spring when the ice breaks and takes the first fish of the year from the water with a hook, and the village and the tribe eat together on the river flats.
 
-## The Failing or the Quarrel {#present}
+## Two Tolls {#present}
 
 The Velanthian Hosts of the frontier have told the communities to stop paying the tribes, and the ataman of the Khorad Host has sent riders to the headman to say so. Beyukan has answered that the village pays the Soqritur and is protected for it, and that it will pay whoever gives it protection. The Vurakur, who take a yearly silver from the frontier communities, have answered for the villages that stopped paying with more riders, and the village fears it is next whoever it pays. The headman wants the village to pay one toll and not two, and each side wants to hear that he is theirs.
 

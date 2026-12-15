@@ -20,7 +20,7 @@ data:
 
 With the first snow every hersvald in the kingdom comes to Thrunborg for the dark: the king's hall stands in the middle, the garrison holds the gate, and the ting's business is done by firelight, with cloaks kept on and tongues held.
 
-Thrunborg is the seat of the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]], a fortified town of roughly 700 souls built around the royal hall where the king holds court and the kingdom's jarls gather to settle disputes and plan its defense. The town's garrison guards the approach from the ice-choked coast, and its markets draw traders from across [[place-vithgard|Vithgard]]'s scattered settlements. In winter the kingdom's hersvaldar come within its walls for the long dark, when the ting's business is conducted by firelight and the velvur read the season's portents for the year ahead.
+Thrunborg is the seat of the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]], a fortified town of roughly 700 souls built around the royal hall where the king holds court and the kingdom's jarls gather to settle disputes and plan its defense. The town's garrison guards the approach from the ice-choked coast, and its markets draw traders from across [[place-vithgard|Vithgard]]'s scattered settlements.
 
 Its name comes from [[lore-thrunvalddty|Thrunvald]], the Thunderer of the [[affiliation-asguardian|Asguardian Pantheon]]: a _-borg_, a stronghold on a height, said to be held from a god and not from any mortal founder.
 
@@ -41,7 +41,7 @@ Thrunborg has held the crown of Vithgard since the acclamations, when the [Thalm
 
 ## The Present {#present}
 
-With the first snow the kingdom's hersvaldar come within the walls of Thrunborg for the long dark. The king's hall stands in the middle of the town, the garrison holds the gate against the ice-choked coast, and the ting's business is done by firelight with cloaks kept on. The velvur read the season's portents for the year ahead, and the winter markets draw traders from across [[place-vithgard|Vithgard]]'s scattered settlements.
+[[being-snrvmlthlmdrk|Snirvmil Thalmidrok]] holds the hall, acclaimed after the truce of 621, and the hersvaldar who come in with the first snow sit at a ting under a king whose crown came from that truce. The velvur, the wandering seeresses of the north, read the season's portents for the year ahead. Snirvmil's brother [[being-glrvrvthlmdrk|Glirvorv Thalmidrok]] holds [[place-hrandstead|Hrandstead]] for his life as its jarl, with no voice in the succession, and the truce does not say who holds Hrandstead's seat after him. How the ting at Thrunborg speaks of that is the Game Master's to decide.
 
 ## See Also {#see-also}
 

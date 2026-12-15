@@ -18,7 +18,7 @@ data:
 
 ## Overview {#overview}
 
-A bard who walks through the gates of Tvurnholm is looked at twice. The city of the [[place-nrdlndsrgn|Nordlands]] is known for its strict laws and its rigid social order. Everyone in Tvurnholm knows their place, and the city's rulers have long held that order to be its greatest strength.
+A bard who walks through the gates of Tvurnholm is looked at twice. The city of the [[place-nrdlndsrgn|Nordlands]] is known for its strict laws and its rigid social order. The city's rulers have long held that order to be its greatest strength.
 
 ## The Riots
 
@@ -32,12 +32,12 @@ The name is a reckoner's word: _tvurn-_ is two things that must be counted as on
 
 ## The Present {#present}
 
-Tvurnholm keeps to strict laws and a rigid order, and everyone in the city knows their place. The Rulers of Tvurnholm govern it as a council, and at every new year they read the bounty on Skulfmil Fire-Tongue into their rolls. Their watch-captain is [[being-knrvrvskldrk|Knurvorv Skalfaruk]], the marshal of the watch, who answers to the council for the order of the streets. A bard who passes the gates is looked at twice.
+Tvurnholm keeps to strict laws and a rigid order, and the [[affiliation-rlrsftvrnhlm|Rulers of Tvurnholm]] govern it as a council. At every new year they read the bounty on Skulfmil Fire-Tongue into their rolls. Their watch-captain is [[being-knrvrvskldrk|Knurvorv Skalfaruk]], the marshal of the watch, who answers to the council for the order of the streets. The order is the council's, and the city is not of one mind about it. This year, in the days before the new-year reading, the old tale of the riots is told in the lanes after the watch has passed, and the marshal wants the teller found before the reading.
 
 ## Hooks {#hooks}
 
 - **The bounty.** The Rulers of Tvurnholm read the bounty on Skulfmil Fire-Tongue into their rolls at every new year. A party that carries his tales, or brings a bard of his stamp, finds the roll waiting.
-- **A bard at the gate.** A bard through the gates is looked at twice. A party with a skald among it needs a patron in the city before it needs a lodging.
+- **The tale in the lanes.** Someone tells Skulfmil's tale in the lanes after the watch has passed, and the marshal of the watch wants the teller found before the new-year reading. A party that carries Skulfmil's tales is heard in the same lanes the watch is searching.
 
 ## See Also {#see-also}
 

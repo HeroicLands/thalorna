@@ -29,7 +29,7 @@ Every autumn walrus haul out in thousands on the island's rocks, and the men of 
 
 Napamiq's shaman, [[being-pinaqaklu|Pinaqaklu]], Wind Diving, is a woman, and the coast holds her the strongest shaman alive. Villages send men across the ice in late winter to ask her to go beneath for them. When she goes, the whole village comes down the ladders from the cliff at dusk carrying lamps, and sets them out across the ice from the foot of the cliff to the edge of the open water, a line of lights the visitors watch from the winter house door until she comes back along it.
 
-## The Failing or the Quarrel {#present}
+## The Walrus and the Ice {#present}
 
 Napamiq lives by one animal and buys the rest. The island has little besides walrus, so a poor autumn on the rocks leaves the village trading carved ivory and hide for food it cannot take from the sea, and every winter it waits for the ice to bear its people across to the mainland. Its standing on the coast rests on [[being-pinaqaklu|Pinaqaklu]], whose goings beneath draw men from other villages across the ice each late winter, and every family of the island keeps lamp oil back for the nights she goes.
 

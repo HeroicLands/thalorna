@@ -26,7 +26,7 @@ Kenrisaten means the Snow Place. It is the largest of the six palisaded villages
 
 The palisade is single and old, with bark longhouses inside it and a council house in the middle that is the biggest building the Pine People own. The maize patches lie on the deep soil along the river, and the village hopes each year for a late frost. Outside the palisade, along the river, stand the birchbark lodges of the hunting bands, a few dozen families at a time.
 
-## The Failing or the Quarrel {#present}
+## The Bands Outside the Palisade {#present}
 
 Snow Place is where the Pine People's divisions sit down together. Some of its kettle holders want to adopt the bands family by family, some want to trade with them and keep them outside the palisade, and the young men want them driven off before they are too many. [[being-okwiahasterio|Okwiahasterio]], the nation's speaker, has asked a band's water-reader to sit the night alone at the river below the falls, and goes down at dawn to hear what the water said. The healers of the Grove call it witchcraft, and the question has gone to the great council.
 

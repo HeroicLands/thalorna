@@ -33,7 +33,7 @@ The village follows the river. In spring the seals come up from the sea after th
 
 In spring, when the river opens, the forest hunters come down from the spruce country upriver with caribou hides, wolverine and marten fur and rolls of birch bark, and camp across the channel. The trade is done with signs over a fire on the bank: oil and dried fish for hides and fur. The forest hunters do not enter the village, and nobody of Taqvamiq goes up the river past the first spruce.
 
-## The Failing or the Quarrel {#present}
+## The Three Weirs {#present}
 
 The three weirs feed the village and the river can fail: it did eighteen years ago, and every house ate alike only because [[being-taluqivi|Taluqivi]] divided the caches. She is the oldest woman of Taqvamiq now, and the village's midwinter recital still rests on her memory; no other woman of the village can recite the hungry winter whole. The forest hunters who camp across the channel every spring do not enter the village, and nobody of Taqvamiq goes up the river past the first spruce.
 

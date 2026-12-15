@@ -25,7 +25,7 @@ The village has no shrine in the lowland style, no registrar and no magistrate. 
 Every household of Hachai is struck from the register: outlaws who fled a sentence, and [[lore-noutsou|Nwitsou]] who escaped their owners. [[place-jenshouhall|The District Hall of Jenshou]] has no page for the village, and so no tribute, levy or tablet is owed for it. The [[being-hachaihdmn|Headman of Hachai]] sets the village's rule himself, and the first rule is that nobody leaves to be counted.
 :::
 
-## The Failing or the Quarrel {#present}
+## The Boy at the Weichai Market {#present}
 
 Hachai trades little with the lowlands. What it sells goes down to the Weichai market with one household's boy.
 

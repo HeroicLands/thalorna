@@ -35,7 +35,7 @@ The lines hold the island. The [Inamo]{.name data-type="affiliation/lineage"} li
 
 The council of navigators leads, with [[being-yeleli|Yeleli]] of the Inamo and of the Yeluwe as first navigator. [Lemou]{.name data-type="being/npc"} of the Kesolu, master of the Lemowe, sits second. The Inamo line-mother, [Toleli]{.name data-type="being/npc"}, sits with the council on any matter of the trees or the stream mouth.
 
-## The Failing or the Quarrel {#present}
+## The Kesolu Canoe {#present}
 
 The Kesolu line-mother died late in the sailing season, and her line wants her last road to [Tolarel]{.name data-type="place/settlement"} sailed now, before the rains, so that she is not kept waiting on the island through them. Lemou, the line's own navigator, will not steer into the storms that come as the rains arrive, says the dead need no canoe, and will sail the road at [the Turning]{.name data-type="lore/gathering"}, when the rains end and the sailing opens. Yeleli has offered to steer it, and Lemou has forbidden every Lemowe steersman to crew for her. The council has not met, and the Kesolu canoe stays on the beach.
 
