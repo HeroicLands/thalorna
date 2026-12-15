@@ -435,7 +435,7 @@ FROM tongues WHERE language = 'thalorna-note-skill-peshtarilng' ORDER BY positio
 
 ```sql
 SELECT '**' || name || '**' AS "Name",
-       coalesce(array_to_string(list_transform(list_sort(list_distinct(list_transform(notes, n -> split_part(n, '#', 1)))), n -> '[[' || n || '|' || name || ']]'), ', '), '—') AS "Notes",
+       coalesce(nullif(array_to_string(list_transform(list_sort(list_distinct(list_transform(list_filter(notes, a -> NOT list_contains(gm.addrs, split_part(a, '#', 1))), n -> split_part(n, '#', 1)))), n -> '[[' || n || '|' || name || ']]'), ', '), ''), '—') AS "Notes",
        '`' || tongue || '`' AS "Tongue"
-FROM register WHERE language = 'thalorna-note-skill-peshtarilng' ORDER BY position
+FROM register, (SELECT coalesce(list(g.address.canonical), []) AS addrs FROM entries g WHERE list_contains(coalesce(g.tags, []), 'gm')) AS gm WHERE language = 'thalorna-note-skill-peshtarilng' ORDER BY position
 ```

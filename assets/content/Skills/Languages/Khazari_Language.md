@@ -13901,7 +13901,7 @@ a name older than the rules is listed among the words older than the rules above
 
 ```sql
 SELECT name AS "Name",
-       coalesce(array_to_string(list_transform(list_sort(list_distinct(list_transform(notes, n -> split_part(n, '#', 1)))), n -> '[[' || n || '|]]'), ', '), '—') AS "Address",
+       coalesce(nullif(array_to_string(list_transform(list_sort(list_distinct(list_transform(list_filter(notes, a -> NOT list_contains(gm.addrs, split_part(a, '#', 1))), n -> split_part(n, '#', 1)))), n -> '[[' || n || '|]]'), ', '), ''), '—') AS "Address",
        '`' || tongue || '`' AS "Language",
        CASE tongue
          WHEN 'khazari' THEN '`' || array_to_string(built[1:len(built) - 1], '`' || ' + ' || '`') || '`' || ' ' || built[len(built)]
@@ -13910,7 +13910,7 @@ SELECT name AS "Name",
               WHEN strip_accents(lower(name)) = strip_accents(lower(built[1])) THEN 'an unmarked spelling of `' || built[1] || '`'
               ELSE 'a glossed name on the word `' || built[1] || '`' END
          ELSE '—' END AS "Derivation"
-FROM register WHERE language = 'thalorna-note-skill-khazarlng' ORDER BY position
+FROM register, (SELECT coalesce(list(g.address.canonical), []) AS addrs FROM entries g WHERE list_contains(coalesce(g.tags, []), 'gm')) AS gm WHERE language = 'thalorna-note-skill-khazarlng' ORDER BY position
 ```
 
 ### Language tags
