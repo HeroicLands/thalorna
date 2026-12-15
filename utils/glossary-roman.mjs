@@ -32,9 +32,9 @@
  *
  * Findings are written `file:line:column: warning: message`, the path first and
  * relative to the working directory, to stderr; the summary goes to stdout. A
- * finding has warning severity, so the exit status is 0 while any remain; the
- * `--strict` flag makes a finding exit 1. A missing or unreadable index is an
- * error and exits 1.
+ * finding is written with warning severity and the exit status is 0 while any
+ * remain; the `--strict` flag makes a finding exit 1, and CI runs the guard with
+ * it. A missing or unreadable index is an error and exits 1.
  *
  *     npm run build:deps && npm run build:content-index
  *     node utils/glossary-roman.mjs [root] [--index <metadata.jsonl>] [--strict]

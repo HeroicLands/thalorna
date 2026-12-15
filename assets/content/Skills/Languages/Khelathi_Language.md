@@ -8135,6 +8135,7 @@ data:
       gloss: turn; change direction or facing
       source: {kind: coined}
     - {form: qezmel, class: v, field: Doing, gloss: press, source: {kind: coined}}
+    - {form: zethel, class: v, field: Everyday speech, gloss: seek out, source: {kind: coined}}
   retired:
     - {form: Gar-Meglay, instead: Gar-Meglai, why: closing ay is not a spelling}
     - {form: Chelsuk, instead: Chelsur, why: "ends in none of a vowel, n, t, s, r, l, z or th"}

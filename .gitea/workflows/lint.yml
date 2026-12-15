@@ -476,16 +476,25 @@ jobs:
                   fi
                   node utils/veldikko-guard.mjs --index build/content-index/thalorna-metadata.jsonl
 
-            # Warning severity: findings are reported and the step passes.
-            - name: Glossary guards
+            # Strict: a finding fails the step. Each guard has its own step so a
+            # failure of the first does not hide the findings of the second.
+            - name: Glossary roman guard
               if: ${{ !cancelled() && steps.publication_reset.outcome == 'success' }}
               run: |
                   if [ ! -f build/content-index/.publication-ready ]; then
-                      echo "Glossary guards: no fresh content index was published in this run." >&2
+                      echo "Glossary roman guard: no fresh content index was published in this run." >&2
                       exit 1
                   fi
-                  node utils/glossary-roman.mjs --index build/content-index/thalorna-metadata.jsonl
-                  node utils/glossary-explained.mjs --index build/content-index/thalorna-metadata.jsonl
+                  node utils/glossary-roman.mjs --index build/content-index/thalorna-metadata.jsonl --strict
+
+            - name: Glossary explained guard
+              if: ${{ !cancelled() && steps.publication_reset.outcome == 'success' }}
+              run: |
+                  if [ ! -f build/content-index/.publication-ready ]; then
+                      echo "Glossary explained guard: no fresh content index was published in this run." >&2
+                      exit 1
+                  fi
+                  node utils/glossary-explained.mjs --index build/content-index/thalorna-metadata.jsonl --strict
 
             # Keep JSON intermediates, compiled packs, the standard content index and its
             # hash for acceptance inspection.

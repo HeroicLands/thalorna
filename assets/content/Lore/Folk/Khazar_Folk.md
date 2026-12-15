@@ -39,7 +39,7 @@ The Khazari and humans are different kinds, and they cannot have children togeth
 
 A Khazár is about the size of a human, broad and powerful, with a digger's build. The shoulders are heavy, the forearm is heavier than the upper arm, and the shoulder girdle is wide and flexible on a spine that bends. The arms are nearly as long as the legs, as an ape's are, so the body works as well on four limbs as on two.
 
-Each of the four limbs ends in four digits, which the Khazari call _tald_, and on every limb one of the four is set opposite the others. The Khazari count the four limbs as alike and have no separate idea of a foot. Four digits on each of four limbs make sixteen, and that is why the Khazari count in sixteens, as the [[doc-khazariadvguide|Khazari Adventurer's Guide]] describes. The pads of the limbs are thick and the digits long enough for fine work. The digging claw of each digit is a blunt, hard nail with an edge like a trowel, and the outer edge of the hand and forearm is a ridge of bone, used to split and tap stone. The hind limbs are broad, flat and very sensitive, and a Khazár standing upright stands wide.
+Each of the four limbs ends in four digits, which the Khazari call tald, and on every limb one of the four is set opposite the others. The Khazari count the four limbs as alike and have no separate idea of a foot. Four digits on each of four limbs make sixteen, and that is why the Khazari count in sixteens, as the [[doc-khazariadvguide|Khazari Adventurer's Guide]] describes. The pads of the limbs are thick and the digits long enough for fine work. The digging claw of each digit is a blunt, hard nail with an edge like a trowel, and the outer edge of the hand and forearm is a ridge of bone, used to split and tap stone. The hind limbs are broad, flat and very sensitive, and a Khazár standing upright stands wide.
 
 The chest is deep and round as a barrel. It carries the low sound of the diaphragm, the reserves of the long sleep and a slow breath. The neck is short and thick, and the head sits low and wide on it.
 
@@ -49,7 +49,7 @@ The skin is pale, almost colorless, thick and leathery where it meets rock. The 
 
 ### The Slits {#slits}
 
-Three slits lie on each side of the neck below the ears, six in all. The Khazari call them together the _huhavath_, and the six words _gamd_, _ganb_ and _galg_ on the left and _ramd_, _ranb_ and _ralg_ on the right probably name each slit, as people have a name for each finger. From outside the slits look like gills, and a slit and a gill are one kind of feature; the difference is what passes through them, and the slits pass air.
+Three slits lie on each side of the neck below the ears, six in all. The Khazari call them together the huhavath, and the six words _gamd_, _ganb_ and _galg_ on the left and _ramd_, _ranb_ and _ralg_ on the right probably name each slit, as people have a name for each finger. From outside the slits look like gills, and a slit and a gill are one kind of feature; the difference is what passes through them, and the slits pass air.
 
 A Khazár breathes, smells and speaks through the slits. Their edges fold and pucker as lips do, upright instead of across, so the labials of Khazari speech are made at the neck. The ear folds and the head carried low shelter them, and they keep out dust. They give the Khazari a great sense of smell, and the whiskers at their edges feel the air that moves through them.
 

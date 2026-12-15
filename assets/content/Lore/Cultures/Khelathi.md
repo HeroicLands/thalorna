@@ -70,6 +70,7 @@ data:
       definition: "A court office held by a Zabu: the companion of the Gar-Au; as a title it comes before its holder's name"
     - {name: "yaleth", definition: "To turn, to change direction or facing"}
     - {name: "qezmel", definition: "To press"}
+    - {name: "zethel", definition: "To seek out"}
   appearanceProfile:
     frame: {scant: 1, light: 4, medium: 5, heavy: 2}
     eye_color: {brown: 5, dark_brown: 4, hazel: 2, amber: 1}

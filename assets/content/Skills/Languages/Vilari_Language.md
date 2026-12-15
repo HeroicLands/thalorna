@@ -11745,7 +11745,7 @@ A guild is _tevran_, a body chartered for one craft, and the guilds of a city to
 
 ### Coin, trade and the counting-table
 
-The empire's money has three names, each a step down. The gold coin, _solden_, is struck only at the capital with the sovereign's face on it; the silver coin, _ardin_, is the coin of account in which prices are reckoned; and the _ogdel_, the Bit of the market, is one eighth of a silver coin, a wedge, _kezilon_, cut from it with a blade when change is wanted.
+The empire's money has three names, each a step down. The gold coin, Solden, is struck only at the capital with the sovereign's face on it; the silver coin, Ardin, is the coin of account in which prices are reckoned; and the Ogdel, the Bit of the market, is one eighth of a silver coin, a wedge, _kezilon_, cut from it with a blade when change is wanted.
 
 The moneylender, _fezumos_, lends at interest, _fezumalon_, and issues paper notes against the treasury's reserves. The merchant, _delamos_, is respectable and rich and is never quite a gentleman, since a man of standing lives from land.
 

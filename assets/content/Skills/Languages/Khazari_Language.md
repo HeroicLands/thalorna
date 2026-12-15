@@ -13255,7 +13255,7 @@ Khazari is short and hard, a stone-cutter's tongue. Most of its words have two s
 
 **The vowels.** _a_ most often, then _u_ and _i_. _e_ and _o_ are rare: they stand in a few short grammar words (_ves_, _vog_, tob, _bep_), in the gender and plural endings _-ev_, _-od_ and _-ez_, and in the two rarer given-name charges, and never in a frame. An acute marks a stressed last syllable, as in _dulák_.
 
-**The consonants.** The plain stops lead: _b_, _d_, _g_ and _k_ most, then _t_ and _p_. _l_, _r_, _m_, _n_, _z_ and _s_ are common. _th_, _dh_, _gh_ and _kh_ give the color and are used less, _th_ most often of them; _v_ and _f_ are rarer still. There is no _sh_. The labials _b_, _p_, _m_, _f_ and _v_ are made at the slits on the sides of the neck, the _huhavath_, whose edges fold and pucker as lips do, upright instead of across.
+**The consonants.** The plain stops lead: _b_, _d_, _g_ and _k_ most, then _t_ and _p_. _l_, _r_, _m_, _n_, _z_ and _s_ are common. _th_, _dh_, _gh_ and _kh_ give the color and are used less, _th_ most often of them; _v_ and _f_ are rarer still. There is no _sh_. The labials _b_, _p_, _m_, _f_ and _v_ are made at the slits on the sides of the neck, the huhavath, whose edges fold and pucker as lips do, upright instead of across.
 
 **Clusters.** Two consonants close a syllable, as _lg_, _mg_, _mk_, _lk_, _lb_, _rg_, _nd_ and _ld_ do, and less often _lth_, _nth_, _rv_ and _nv_. No word opens on two.
 

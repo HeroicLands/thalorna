@@ -923,7 +923,7 @@ ORDER BY position
 
 ### River and trade
 
-The river is worked by the _lodar_, the boatman, and its cargoes are sold by the _torgel_, a merchant, who belongs to a torgad, a merchant house. A crossing with its ferry is a _perevad_ and the shore settlement where boats load is a _bregad_.
+The river is worked by the _lodar_, the boatman, and its cargoes are sold by the _torgel_, a merchant, who belongs to a torgad, a merchant house. A crossing with its ferry is a perevad and the shore settlement where boats load is a _bregad_.
 
 ```sql
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss"
