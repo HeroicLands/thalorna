@@ -1,6 +1,6 @@
 ---
 shortcode: khelzuret
-name: {full: Khelzuret}
+name: {full: Khelzuret, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Temple City (Necropolis)"

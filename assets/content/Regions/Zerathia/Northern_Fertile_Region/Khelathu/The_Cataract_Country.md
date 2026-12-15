@@ -1,6 +1,6 @@
 ---
 shortcode: cataractcntry
-name: {full: The Cataract Country}
+name: {full: The Cataract Country, demonym: Khelathi}
 type: place
 subType: region
 description: "The dry river frontier held by the three cataract selatu, from their fortress-towns on the Zumelesh up to the gorges of the Northern Spurs, where the Zumelesh stops being a road, the empire's fortress-line ends, and the water that feeds Au'Khelathu comes down through land the empire watches but does not hold."

@@ -1,6 +1,6 @@
 ---
 shortcode: zmachelsur
-name: {full: Zma-Chelsur}
+name: {full: Zma-Chelsur, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A hunters' landing in the eastern marsh of Lut-Chelsur Selat, reached by boat from Lut-Chelsur."

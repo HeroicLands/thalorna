@@ -1,6 +1,6 @@
 ---
 shortcode: anzetqeltnome
-name: {full: Anzet-Qelt}
+name: {full: Anzet-Qelt, demonym: Khelathi}
 type: place
 subType: region
 description: "Jackal-cult and desert-edge tombs; embalmers and tomb-guards—the land of the Selat of Anzet-Qelt, one of the upper-river selatu of Au'Khelathu."

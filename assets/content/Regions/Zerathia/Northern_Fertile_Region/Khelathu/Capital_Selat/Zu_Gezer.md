@@ -1,6 +1,6 @@
 ---
 shortcode: zugezer
-name: {full: Zu-Gezer}
+name: {full: Zu-Gezer, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Necropolis City"

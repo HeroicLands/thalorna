@@ -1,6 +1,6 @@
 ---
 shortcode: khuqet
-name: {full: Khuqet}
+name: {full: Khuqet, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Khuqet-Imntiqa."

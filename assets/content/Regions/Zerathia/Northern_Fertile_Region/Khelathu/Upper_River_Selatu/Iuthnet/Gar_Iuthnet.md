@@ -1,6 +1,6 @@
 ---
 shortcode: gariuthnet
-name: {full: Gar-Iuthnet}
+name: {full: Gar-Iuthnet, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A farm-and-market town of Iuthnet Selat, on the river road, that supplies the shrines with flour, oil and honey."

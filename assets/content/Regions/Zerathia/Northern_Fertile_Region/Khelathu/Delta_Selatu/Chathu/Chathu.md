@@ -1,6 +1,6 @@
 ---
 shortcode: chathu
-name: {full: Chathu}
+name: {full: Chathu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Chathu."

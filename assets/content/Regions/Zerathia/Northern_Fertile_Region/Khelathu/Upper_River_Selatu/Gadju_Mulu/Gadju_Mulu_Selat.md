@@ -1,6 +1,6 @@
 ---
 shortcode: gadjumuluslt
-name: {full: Gadju-Mulu Selat}
+name: {full: Gadju-Mulu Selat, demonym: Khelathi}
 type: place
 subType: region
 description: "“Green Waters”—marshy floodbasin, flax and waterfowl, the wettest of the upper selatu—the land of the Selat of Gadju-Mulu, one of the upper-river selatu of Au'Khelathu."

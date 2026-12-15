@@ -1,6 +1,6 @@
 ---
 shortcode: yathpelgun
-name: {full: Yath-Pelgun}
+name: {full: Yath-Pelgun, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A harvest-festival town in Selat-Pelgun, on the river a day's ride from Iku."

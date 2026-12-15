@@ -1,6 +1,6 @@
 ---
 shortcode: lutgekhenu
-name: {full: Lut-Gekhenu}
+name: {full: Lut-Gekhenu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "An estate-town of the library-temples in Gekhenu Selat, two days from Gekhenu."

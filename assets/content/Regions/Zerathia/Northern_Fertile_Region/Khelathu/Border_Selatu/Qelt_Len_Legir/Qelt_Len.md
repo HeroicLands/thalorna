@@ -1,6 +1,6 @@
 ---
 shortcode: qeltlen
-name: {full: Qelt-Len}
+name: {full: Qelt-Len, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Qelt-Len-Legir."

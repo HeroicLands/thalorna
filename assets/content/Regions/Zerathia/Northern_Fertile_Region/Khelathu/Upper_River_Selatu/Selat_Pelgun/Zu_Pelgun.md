@@ -1,6 +1,6 @@
 ---
 shortcode: zupelgun
-name: {full: Zu-Pelgun}
+name: {full: Zu-Pelgun, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A well-and-pasture town of Selat-Pelgun on the edge of the desert, where herders bring their flocks to water."

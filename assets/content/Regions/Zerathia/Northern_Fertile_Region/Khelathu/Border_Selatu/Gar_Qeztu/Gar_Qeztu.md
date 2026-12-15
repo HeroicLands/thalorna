@@ -1,6 +1,6 @@
 ---
 shortcode: garqeztu
-name: {full: Gar-Qeztu}
+name: {full: Gar-Qeztu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Gar-Qeztu."

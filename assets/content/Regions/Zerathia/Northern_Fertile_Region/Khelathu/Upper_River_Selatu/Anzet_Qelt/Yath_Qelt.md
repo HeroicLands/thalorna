@@ -1,6 +1,6 @@
 ---
 shortcode: yathqelt
-name: {full: Yath-Qelt}
+name: {full: Yath-Qelt, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A tomb-guards' town at the edge of the necropolis in Anzet-Qelt Selat."

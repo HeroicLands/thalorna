@@ -1,6 +1,6 @@
 ---
 shortcode: yathgetha
-name: {full: Yath-Getha}
+name: {full: Yath-Getha, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A charcoal-and-ore depot of Lut-Getha-Zalu Selat, on the mound where the hill-roads meet the river."

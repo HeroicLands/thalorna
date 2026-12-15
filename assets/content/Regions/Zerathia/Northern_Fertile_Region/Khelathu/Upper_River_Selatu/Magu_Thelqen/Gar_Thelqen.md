@@ -1,6 +1,6 @@
 ---
 shortcode: garthelqen
-name: {full: Gar-Thelqen}
+name: {full: Gar-Thelqen, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A half-empty temple town in Magu-Thelqen Selat, a short ride from Magu-Thelqen."

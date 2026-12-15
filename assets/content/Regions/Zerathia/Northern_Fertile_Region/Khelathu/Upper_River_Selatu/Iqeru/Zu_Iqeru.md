@@ -1,6 +1,6 @@
 ---
 shortcode: zuiqeru
-name: {full: Zu-Iqeru}
+name: {full: Zu-Iqeru, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A canal-head town in Iqeru Selat where the main irrigation canal leaves the river."

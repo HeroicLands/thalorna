@@ -1,6 +1,6 @@
 ---
 shortcode: zelpelgun
-name: {full: Zel-Pelgun}
+name: {full: Zel-Pelgun, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A caravan-yard town in Selat-Pelgun, at the end of the eastern desert roads beside Iku."

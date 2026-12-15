@@ -1,6 +1,6 @@
 ---
 shortcode: wagaru
-name: {full: Wagaru}
+name: {full: Wagaru, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Wagaru."

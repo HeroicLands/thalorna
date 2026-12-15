@@ -1,6 +1,6 @@
 ---
 shortcode: luthawu
-name: {full: Lut-Thawu}
+name: {full: Lut-Thawu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A papyrus-cutting town in Gar-Shebazet Selat, a day downstream of Gar-Shebazet."

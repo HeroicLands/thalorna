@@ -1,6 +1,6 @@
 ---
 shortcode: zebtrelptslt
-name: {full: Zebt-Relepet Selat}
+name: {full: Zebt-Relepet Selat, demonym: Khelathi}
 type: place
 subType: region
 description: "Cavern-tombs and salt; a workmanlike mortuary selat—the land of the Selat of Zebt-Relepet, one of the upper-river selatu of Au'Khelathu."

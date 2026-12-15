@@ -1,6 +1,6 @@
 ---
 shortcode: yathger
-name: {full: Yath-Ger}
+name: {full: Yath-Ger, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A river-landing town of Zu-Ger Selat where the barges of the burial-ground unload stone and timber."

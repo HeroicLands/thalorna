@@ -1,6 +1,6 @@
 ---
 shortcode: yathqeztu
-name: {full: Yath-Qeztu}
+name: {full: Yath-Qeztu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A canal-mound town in Gar-Qeztu Selat, a day downstream of Gar-Qeztu."

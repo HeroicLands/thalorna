@@ -1,6 +1,6 @@
 ---
 shortcode: zellenen
-name: {full: Zel-Lenen}
+name: {full: Zel-Lenen, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A horse-pasture town in Lenen-Nezut Selat, on the dry plain behind the old capital of Lenen-Nezut."

@@ -1,6 +1,6 @@
 ---
 shortcode: garwagaru
-name: {full: Gar-Wagaru}
+name: {full: Gar-Wagaru, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A caravan station in Wagaru Selat where the gold road meets the tribute route from the south."

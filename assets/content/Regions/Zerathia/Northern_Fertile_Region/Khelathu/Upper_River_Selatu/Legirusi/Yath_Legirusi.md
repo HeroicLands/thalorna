@@ -1,6 +1,6 @@
 ---
 shortcode: yathlegirusi
-name: {full: Yath-Legirusi}
+name: {full: Yath-Legirusi, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A stone-carving town of Legirusi Selat on the river bank, where the rough blocks are dressed and loaded."

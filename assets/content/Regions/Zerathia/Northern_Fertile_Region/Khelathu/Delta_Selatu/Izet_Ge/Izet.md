@@ -1,6 +1,6 @@
 ---
 shortcode: izet
-name: {full: Izet}
+name: {full: Izet, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Izet-Ge."

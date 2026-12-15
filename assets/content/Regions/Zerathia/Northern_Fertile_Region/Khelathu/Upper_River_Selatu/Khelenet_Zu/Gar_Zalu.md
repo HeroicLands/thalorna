@@ -1,6 +1,6 @@
 ---
 shortcode: garzalu
-name: {full: Gar-Zalu}
+name: {full: Gar-Zalu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "An assize-market town of Khelenet-Zu Selat on the road to the capital."

@@ -1,6 +1,6 @@
 ---
 shortcode: galezkara
-name: {full: Galezkara}
+name: {full: Galezkara, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Imperial City (Capital)"

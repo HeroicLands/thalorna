@@ -1,6 +1,6 @@
 ---
 shortcode: lenennezut
-name: {full: Lenen-Nezut}
+name: {full: Lenen-Nezut, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Lenen-Nezut."

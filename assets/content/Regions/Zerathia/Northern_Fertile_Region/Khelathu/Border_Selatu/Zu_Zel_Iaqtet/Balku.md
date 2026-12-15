@@ -1,6 +1,6 @@
 ---
 shortcode: balqu
-name: {full: Balku}
+name: {full: Balku, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Fortified Mining City"

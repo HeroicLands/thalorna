@@ -1,6 +1,6 @@
 ---
 shortcode: lutimntiqa
-name: {full: Lut-Imntiqa}
+name: {full: Lut-Imntiqa, demonym: Khelathi}
 type: place
 subType: settlement
 description: "An estate-town of date and barley land in Khuqet-Imntiqa Selat, two days from Khuqet along the oasis chain."

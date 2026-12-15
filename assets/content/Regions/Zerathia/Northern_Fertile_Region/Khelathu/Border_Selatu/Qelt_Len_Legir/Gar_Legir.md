@@ -1,6 +1,6 @@
 ---
 shortcode: garlegir
-name: {full: Gar-Legir}
+name: {full: Gar-Legir, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A walled garrison town in Qelt-Len-Legir Selat, a day's march south of Qelt-Len."

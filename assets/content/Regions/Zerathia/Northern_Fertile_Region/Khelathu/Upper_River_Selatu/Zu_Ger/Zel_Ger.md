@@ -1,6 +1,6 @@
 ---
 shortcode: zelger
-name: {full: Zel-Ger}
+name: {full: Zel-Ger, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A mortuary-service town in Zu-Ger Selat, close to the old royal burial-ground beside Chegu."

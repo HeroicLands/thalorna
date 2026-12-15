@@ -1,6 +1,6 @@
 ---
 shortcode: garger
-name: {full: Gar-Ger}
+name: {full: Gar-Ger, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A hinterland village of the Capital Selat"

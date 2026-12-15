@@ -1,6 +1,6 @@
 ---
 shortcode: yathiaqet
-name: {full: Yath-Iaqet}
+name: {full: Yath-Iaqet, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A quarry-and-turquoise town in the hills of Iaqet-Leqa Selat, north of Iaqet-Leqa."

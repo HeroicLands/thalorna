@@ -1,6 +1,6 @@
 ---
 shortcode: gezazabu
-name: {full: Gezazabu}
+name: {full: Gezazabu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Gezazabu."

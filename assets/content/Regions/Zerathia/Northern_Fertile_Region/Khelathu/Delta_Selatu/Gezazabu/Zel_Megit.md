@@ -1,6 +1,6 @@
 ---
 shortcode: zelmegit
-name: {full: Zel-Megit}
+name: {full: Zel-Megit, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A ferry-and-curing town in Gezazabu Selat, on the westernmost channel and the road that leads toward Bethua."

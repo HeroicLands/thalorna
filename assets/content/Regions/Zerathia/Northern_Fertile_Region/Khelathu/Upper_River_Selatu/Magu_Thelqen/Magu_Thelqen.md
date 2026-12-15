@@ -1,6 +1,6 @@
 ---
 shortcode: maguathen
-name: {full: Magu-Thelqen}
+name: {full: Magu-Thelqen, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Magu-Thelqen."

@@ -1,6 +1,6 @@
 ---
 shortcode: maguiuthnet
-name: {full: Magu-Iuthnet}
+name: {full: Magu-Iuthnet, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A birth-shrine town in Iuthnet Selat, in a garden ring around a shrine of the mother-goddess."

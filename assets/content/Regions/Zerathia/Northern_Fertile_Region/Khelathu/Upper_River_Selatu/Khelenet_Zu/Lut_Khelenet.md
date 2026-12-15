@@ -1,6 +1,6 @@
 ---
 shortcode: lutkhelenet
-name: {full: Lut-Khelenet}
+name: {full: Lut-Khelenet, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A land-survey town in Khelenet-Zu Selat, where the scribes who remeasure the fields after each flood train and lodge."

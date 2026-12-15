@@ -1,6 +1,6 @@
 ---
 shortcode: garanlaghet
-name: {full: Gar-Anlaghet}
+name: {full: Gar-Anlaghet, demonym: Khelathi}
 type: place
 subType: settlement
 description: "City (Port)"

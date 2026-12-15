@@ -1,6 +1,6 @@
 ---
 shortcode: lutzechi
-name: {full: Lut-Zechi}
+name: {full: Lut-Zechi, demonym: Khelathi}
 type: place
 subType: settlement
 description: "An estate-town of the salt-fish merchants in Gezazabu Selat, inland from the curing-houses."

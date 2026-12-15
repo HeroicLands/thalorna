@@ -1,6 +1,6 @@
 ---
 shortcode: zeliuthnet
-name: {full: Zel-Iuthnet}
+name: {full: Zel-Iuthnet, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A healing-temple town in Iuthnet Selat, upstream of Iuthnet."

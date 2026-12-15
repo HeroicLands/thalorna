@@ -1,6 +1,6 @@
 ---
 shortcode: magulut
-name: {full: Magu-Lut}
+name: {full: Magu-Lut, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A herb-garden town in Gar-Lut Selat, a short walk from the healing-shrines of Gar-Lut."

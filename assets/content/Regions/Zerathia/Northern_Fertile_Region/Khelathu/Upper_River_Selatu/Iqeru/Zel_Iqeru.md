@@ -1,6 +1,6 @@
 ---
 shortcode: zeliqeru
-name: {full: Zel-Iqeru}
+name: {full: Zel-Iqeru, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A grain-market town in the wheatlands of Iqeru Selat, a day from Iqeru."

@@ -1,6 +1,6 @@
 ---
 shortcode: yathleteru
-name: {full: Yath-Leteru}
+name: {full: Yath-Leteru, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Selat-Leteru."

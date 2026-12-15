@@ -1,6 +1,6 @@
 ---
 shortcode: iqeru
-name: {full: Iqeru}
+name: {full: Iqeru, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Iqeru, seat of the chief temple of Uqa'a, the solar flame."

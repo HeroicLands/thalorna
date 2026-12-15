@@ -1,6 +1,6 @@
 ---
 shortcode: garleteru
-name: {full: Gar-Leteru}
+name: {full: Gar-Leteru, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A pilgrims' lodging town on the mainland shore in Selat-Leteru, opposite the shrine-islands that Yath-Leteru serves."

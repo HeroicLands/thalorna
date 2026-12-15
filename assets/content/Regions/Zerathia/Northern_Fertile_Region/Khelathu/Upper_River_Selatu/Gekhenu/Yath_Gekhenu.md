@@ -1,6 +1,6 @@
 ---
 shortcode: yathgekhenu
-name: {full: Yath-Gekhenu}
+name: {full: Yath-Gekhenu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A paper-and-ink town in Gekhenu Selat, downstream of Gekhenu."

@@ -1,6 +1,6 @@
 ---
 shortcode: gau
-name: {full: Gau}
+name: {full: Gau, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Market & Temple City"

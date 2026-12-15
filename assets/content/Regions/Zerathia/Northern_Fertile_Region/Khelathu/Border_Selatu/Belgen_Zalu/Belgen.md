@@ -1,6 +1,6 @@
 ---
 shortcode: belgen
-name: {full: Belgen}
+name: {full: Belgen, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Belgen-Zalu."

@@ -1,6 +1,6 @@
 ---
 shortcode: zelqeztu
-name: {full: Zel-Qeztu}
+name: {full: Zel-Qeztu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A remount-and-fodder market town in Gar-Qeztu Selat, a short ride from the drill-grounds at Gar-Qeztu."

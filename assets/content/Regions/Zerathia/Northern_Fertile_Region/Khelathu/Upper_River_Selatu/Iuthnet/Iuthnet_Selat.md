@@ -1,6 +1,6 @@
 ---
 shortcode: iuthnetselat
-name: {full: Iuthnet Selat}
+name: {full: Iuthnet Selat, demonym: Khelathi}
 type: place
 subType: region
 description: "Healing-temples and birth-shrines; the great cult of the mother-goddess—the land of the Selat of Iuthnet, one of the upper-river selatu of Au'Khelathu."

@@ -1,6 +1,6 @@
 ---
 shortcode: yathnezut
-name: {full: Yath-Nezut}
+name: {full: Yath-Nezut, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A ram-shrine town in Lenen-Nezut Selat, upstream of Lenen-Nezut."

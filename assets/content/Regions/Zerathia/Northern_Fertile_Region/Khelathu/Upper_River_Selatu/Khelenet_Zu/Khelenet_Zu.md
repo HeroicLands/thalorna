@@ -1,6 +1,6 @@
 ---
 shortcode: khelenetzu
-name: {full: Khelenet-Zu}
+name: {full: Khelenet-Zu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Khelenet-Zu."

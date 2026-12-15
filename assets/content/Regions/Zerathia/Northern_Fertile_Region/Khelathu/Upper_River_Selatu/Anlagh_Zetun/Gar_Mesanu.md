@@ -1,6 +1,6 @@
 ---
 shortcode: garmesanu
-name: {full: Gar-Mesanu}
+name: {full: Gar-Mesanu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A grain-village of 160 people in the flood-basin country of Anlagh-Zetun Selat"

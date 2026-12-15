@@ -1,6 +1,6 @@
 ---
 shortcode: yathwagaru
-name: {full: Yath-Wagaru}
+name: {full: Yath-Wagaru, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A gold-mining town in the hills of Wagaru Selat, on the road south from Wagaru."

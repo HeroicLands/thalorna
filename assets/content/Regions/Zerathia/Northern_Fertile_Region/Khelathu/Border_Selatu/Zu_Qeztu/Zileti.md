@@ -1,6 +1,6 @@
 ---
 shortcode: zileti
-name: {full: Zileti}
+name: {full: Zileti, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Zu-Qeztu."

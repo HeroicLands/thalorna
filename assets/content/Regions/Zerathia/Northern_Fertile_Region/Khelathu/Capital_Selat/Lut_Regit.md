@@ -1,6 +1,6 @@
 ---
 shortcode: lutregyt
-name: {full: Lut-Regit}
+name: {full: Lut-Regit, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A village of the country around Galezkara, rendering grain and labor to the capital and taking the city's custom in return"

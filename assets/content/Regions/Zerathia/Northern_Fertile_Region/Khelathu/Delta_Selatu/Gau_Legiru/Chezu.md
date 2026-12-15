@@ -1,6 +1,6 @@
 ---
 shortcode: chezu
-name: {full: Chezu}
+name: {full: Chezu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Wine Town"

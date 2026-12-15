@@ -1,6 +1,6 @@
 ---
 shortcode: lutzileti
-name: {full: Lut-Zileti}
+name: {full: Lut-Zileti, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A stud-estate town in Zu-Qeztu Selat, a short ride from Zileti on the canal that waters the pasture."

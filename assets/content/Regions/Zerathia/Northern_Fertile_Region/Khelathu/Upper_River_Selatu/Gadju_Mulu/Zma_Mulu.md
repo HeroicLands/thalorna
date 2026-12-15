@@ -1,6 +1,6 @@
 ---
 shortcode: zmamulu
-name: {full: Zma-Mulu}
+name: {full: Zma-Mulu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A flax-and-waterfowl town in the floodbasin of Gadju-Mulu Selat, a short punt from Gadju-Mulu."

@@ -1,6 +1,6 @@
 ---
 shortcode: lutger
-name: {full: Lut-Ger}
+name: {full: Lut-Ger, demonym: Khelathi}
 type: place
 subType: settlement
 description: "An estate-town of Zu-Ger Selat with a granary that the royal funerary estates fill."

@@ -1,6 +1,6 @@
 ---
 shortcode: iaqetleqa
-name: {full: Iaqet-Leqa}
+name: {full: Iaqet-Leqa, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Iaqet-Leqa."

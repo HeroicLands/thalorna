@@ -1,6 +1,6 @@
 ---
 shortcode: lutthelqen
-name: {full: Lut-Thelqen}
+name: {full: Lut-Thelqen, demonym: Khelathi}
 type: place
 subType: settlement
 description: "An estate-town of Magu-Thelqen Selat, at the edge of the old planned city."

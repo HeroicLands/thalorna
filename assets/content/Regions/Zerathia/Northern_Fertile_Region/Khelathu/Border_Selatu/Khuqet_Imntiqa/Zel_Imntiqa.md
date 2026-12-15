@@ -1,6 +1,6 @@
 ---
 shortcode: zelimntiqa
-name: {full: Zel-Imntiqa}
+name: {full: Zel-Imntiqa, demonym: Khelathi}
 type: place
 subType: settlement
 description: "An oasis market town in Khuqet-Imntiqa Selat, a week of dry track west of the river and the nearest large place to Khuqet."

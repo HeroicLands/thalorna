@@ -1,6 +1,6 @@
 ---
 shortcode: zeltelgu
-name: {full: Zel-Telgu}
+name: {full: Zel-Telgu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A market town on the marsh-edge of Gar-Shebazet Selat, where the marsh villages sell fish and reeds and the river farms sell grain and beer."

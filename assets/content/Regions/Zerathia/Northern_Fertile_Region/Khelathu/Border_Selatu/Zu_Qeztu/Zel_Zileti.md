@@ -1,6 +1,6 @@
 ---
 shortcode: zelzileti
-name: {full: Zel-Zileti}
+name: {full: Zel-Zileti, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Zel-Zileti is the horse-fair town of Zu-Qeztu Selat, a half-day west of Zileti."

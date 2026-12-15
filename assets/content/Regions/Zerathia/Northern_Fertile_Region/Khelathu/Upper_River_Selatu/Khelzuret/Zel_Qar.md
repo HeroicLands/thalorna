@@ -1,6 +1,6 @@
 ---
 shortcode: zelqar
-name: {full: Zel-Qar}
+name: {full: Zel-Qar, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Tomb-Workers' Village (walled)"

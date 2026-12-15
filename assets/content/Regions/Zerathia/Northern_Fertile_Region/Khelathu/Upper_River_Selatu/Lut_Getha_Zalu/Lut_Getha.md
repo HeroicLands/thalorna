@@ -1,6 +1,6 @@
 ---
 shortcode: lutgetha
-name: {full: Lut-Getha}
+name: {full: Lut-Getha, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Lut-Getha-Zalu."

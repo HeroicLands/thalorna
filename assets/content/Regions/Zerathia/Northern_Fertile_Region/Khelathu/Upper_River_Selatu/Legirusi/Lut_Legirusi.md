@@ -1,6 +1,6 @@
 ---
 shortcode: lutlegirusi
-name: {full: Lut-Legirusi}
+name: {full: Lut-Legirusi, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A mason's estate-town in Legirusi Selat, with its own grain-lands and its own granary."

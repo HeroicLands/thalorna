@@ -1,6 +1,6 @@
 ---
 shortcode: zelleqa
-name: {full: Zel-Leqa}
+name: {full: Zel-Leqa, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A well-station town in Iaqet-Leqa Selat, on the caravan track that leaves Iaqet-Leqa eastward into the dry country."

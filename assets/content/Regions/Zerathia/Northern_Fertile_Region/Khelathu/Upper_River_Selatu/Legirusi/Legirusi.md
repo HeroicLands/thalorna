@@ -1,6 +1,6 @@
 ---
 shortcode: legirusi
-name: {full: Legirusi}
+name: {full: Legirusi, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Legirusi."

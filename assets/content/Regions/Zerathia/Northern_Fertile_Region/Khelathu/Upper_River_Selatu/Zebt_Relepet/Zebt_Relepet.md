@@ -1,6 +1,6 @@
 ---
 shortcode: zebtrelepet
-name: {full: Zebt-Relepet}
+name: {full: Zebt-Relepet, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Zebt-Relepet."

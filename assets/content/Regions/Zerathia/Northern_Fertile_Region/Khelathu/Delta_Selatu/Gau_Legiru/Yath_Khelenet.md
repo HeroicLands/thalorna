@@ -1,6 +1,6 @@
 ---
 shortcode: yathkhelenet
-name: {full: Yath-Khelenet}
+name: {full: Yath-Khelenet, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A farm-and-press village of Gau-Legiru, tending vines and olives and sending the year's oil and wine to the harbor"

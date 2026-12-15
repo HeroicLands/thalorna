@@ -1,6 +1,6 @@
 ---
 shortcode: chegu
-name: {full: Chegu}
+name: {full: Chegu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Zu-Ger."

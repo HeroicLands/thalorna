@@ -1,6 +1,6 @@
 ---
 shortcode: zelkhelaga
-name: {full: Zel-Khelaga}
+name: {full: Zel-Khelaga, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A shrine-and-estate town in Khelaga Selat, upstream of Khelaga on the western channel."

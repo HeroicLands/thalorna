@@ -1,6 +1,6 @@
 ---
 shortcode: garzanit
-name: {full: Gar-Zanit}
+name: {full: Gar-Zanit, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Gar-Zanit."

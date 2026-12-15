@@ -1,6 +1,6 @@
 ---
 shortcode: zmachathu
-name: {full: Zma-Chathu}
+name: {full: Zma-Chathu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A fish-curing town on the sea-margin of Chathu Selat, where the catch of the lesser coast villages is brought to be salted."

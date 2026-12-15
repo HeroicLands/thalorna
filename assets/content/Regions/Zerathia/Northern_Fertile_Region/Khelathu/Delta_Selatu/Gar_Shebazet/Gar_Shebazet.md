@@ -1,6 +1,6 @@
 ---
 shortcode: garshebazet
-name: {full: Gar-Shebazet}
+name: {full: Gar-Shebazet, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Gar-Shebazet."

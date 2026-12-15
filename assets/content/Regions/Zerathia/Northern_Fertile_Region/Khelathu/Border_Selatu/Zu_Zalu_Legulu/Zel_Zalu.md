@@ -1,6 +1,6 @@
 ---
 shortcode: zelzalu
-name: {full: Zel-Zalu}
+name: {full: Zel-Zalu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A river-terrace town in Zu-Zalu-Legulu Selat, where the valley narrows above the First Cataract, a day south of Balehen."

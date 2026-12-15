@@ -1,6 +1,6 @@
 ---
 shortcode: garlegulu
-name: {full: Gar-Legulu}
+name: {full: Gar-Legulu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Temple-Estate City"

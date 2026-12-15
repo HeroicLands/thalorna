@@ -1,6 +1,6 @@
 ---
 shortcode: khelunu
-name: {full: Khelunu}
+name: {full: Khelunu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Temple City (Scribal)"

@@ -1,6 +1,6 @@
 ---
 shortcode: zelchathu
-name: {full: Zel-Chathu}
+name: {full: Zel-Chathu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A salt-town on the pans of Chathu Selat, a short march inland from the sea-margin capital at Chathu."

@@ -1,6 +1,6 @@
 ---
 shortcode: yathlinmut
-name: {full: Yath-Linmut}
+name: {full: Yath-Linmut, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Yath-Linmut is the mainland landing town opposite the river-island fortress of Linmut, in Linmut Selat."

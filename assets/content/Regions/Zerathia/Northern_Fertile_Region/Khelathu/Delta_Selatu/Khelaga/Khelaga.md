@@ -1,6 +1,6 @@
 ---
 shortcode: khelaga
-name: {full: Khelaga}
+name: {full: Khelaga, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Khelaga."

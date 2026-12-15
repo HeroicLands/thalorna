@@ -1,6 +1,6 @@
 ---
 shortcode: gargetha
-name: {full: Gar-Getha}
+name: {full: Gar-Getha, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A smithing town in Lut-Getha-Zalu Selat, close to Lut-Getha."

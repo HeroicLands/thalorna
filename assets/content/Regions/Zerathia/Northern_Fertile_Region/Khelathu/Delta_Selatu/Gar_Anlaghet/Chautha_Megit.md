@@ -1,6 +1,6 @@
 ---
 shortcode: chauthamegit
-name: {full: Chautha-Megit}
+name: {full: Chautha-Megit, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A fishing-and-ferry community of the marsh-channels around Gar-Anlaghet, living by its boats, its nets, and the custom of the great port"

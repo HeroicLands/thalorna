@@ -1,6 +1,6 @@
 ---
 shortcode: garzekhemu
-name: {full: Gar-Zekhemu}
+name: {full: Gar-Zekhemu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A grain-village of 180 people in the farm-and-market country around Galezkara"

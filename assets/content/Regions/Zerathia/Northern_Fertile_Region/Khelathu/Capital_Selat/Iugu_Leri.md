@@ -1,6 +1,6 @@
 ---
 shortcode: iuguleri
-name: {full: Iugu-Leri}
+name: {full: Iugu-Leri, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A farm-and-market village of the Capital Selat, one of the scores that ring Galezkara within half a day's barge of its wharves"

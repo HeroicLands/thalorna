@@ -1,6 +1,6 @@
 ---
 shortcode: garshelu
-name: {full: Gar-Shelu}
+name: {full: Gar-Shelu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "An orchard community of the Gau-Legiru garden strip, of about 460 people, whose fruit and oil go out through the selat's little harbors"

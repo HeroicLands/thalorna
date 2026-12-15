@@ -1,6 +1,6 @@
 ---
 shortcode: linmut
-name: {full: Linmut}
+name: {full: Linmut, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Linmut."

@@ -1,6 +1,6 @@
 ---
 shortcode: yathzekri
-name: {full: Yath-Zekri}
+name: {full: Yath-Zekri, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A harbor town of Gezazabu Selat, south of the capital on a mud-bar coast."

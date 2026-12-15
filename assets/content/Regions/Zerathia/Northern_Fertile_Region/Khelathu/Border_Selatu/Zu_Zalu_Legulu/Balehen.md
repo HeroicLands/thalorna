@@ -1,6 +1,6 @@
 ---
 shortcode: balehen
-name: {full: Balehen}
+name: {full: Balehen, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Fortress Town"

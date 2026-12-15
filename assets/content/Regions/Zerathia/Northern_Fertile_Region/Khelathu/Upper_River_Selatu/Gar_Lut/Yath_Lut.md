@@ -1,6 +1,6 @@
 ---
 shortcode: yathlut
-name: {full: Yath-Lut}
+name: {full: Yath-Lut, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A spring-side town in Gar-Lut Selat, built on a mound above a mineral spring that the healers prize."

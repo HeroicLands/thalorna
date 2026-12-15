@@ -1,6 +1,6 @@
 ---
 shortcode: lutchelsur
-name: {full: Lut-Chelsur}
+name: {full: Lut-Chelsur, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Lut-Chelsur."

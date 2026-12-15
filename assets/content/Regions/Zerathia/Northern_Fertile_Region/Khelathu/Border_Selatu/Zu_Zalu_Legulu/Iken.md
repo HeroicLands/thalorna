@@ -1,6 +1,6 @@
 ---
 shortcode: iken
-name: {full: Iken}
+name: {full: Iken, demonym: Khelathi}
 type: place
 subType: settlement
 description: "The walled river toll-fort beyond the cataract in Zu-Zalu-Legulu Selat, where the garrison tolls the boats and caravans coming up from the south."

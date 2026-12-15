@@ -1,6 +1,6 @@
 ---
 shortcode: gargadju
-name: {full: Gar-Gadju}
+name: {full: Gar-Gadju, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A market town on the dry rim of Gadju-Mulu Selat."

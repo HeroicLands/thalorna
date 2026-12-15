@@ -1,6 +1,6 @@
 ---
 shortcode: yathchathu
-name: {full: Yath-Chathu}
+name: {full: Yath-Chathu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A salt-works town on the white flats of Chathu Selat."

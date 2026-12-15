@@ -1,6 +1,6 @@
 ---
 shortcode: megitgar
-name: {full: Megit-Gar}
+name: {full: Megit-Gar, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Fishing & Victualing City"

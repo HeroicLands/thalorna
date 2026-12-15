@@ -1,6 +1,6 @@
 ---
 shortcode: zelqelt
-name: {full: Zel-Qelt}
+name: {full: Zel-Qelt, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Zel-Qelt is the supply town below the forward forts of Qelt-Len-Legir Selat, at the head of the cataract road from Qelt-Len."

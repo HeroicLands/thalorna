@@ -1,6 +1,6 @@
 ---
 shortcode: yathshebazet
-name: {full: Yath-Shebazet}
+name: {full: Yath-Shebazet, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A reed-and-fowling town in the papyrus marshes of Gar-Shebazet Selat, reached by punt from Gar-Shebazet."

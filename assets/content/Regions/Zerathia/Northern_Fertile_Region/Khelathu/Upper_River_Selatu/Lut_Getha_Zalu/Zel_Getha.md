@@ -1,6 +1,6 @@
 ---
 shortcode: zelgetha
-name: {full: Zel-Getha}
+name: {full: Zel-Getha, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A gold-and-bronze craft town of Lut-Getha-Zalu Selat, on the river road."

@@ -1,6 +1,6 @@
 ---
 shortcode: zellegirusi
-name: {full: Zel-Legirusi}
+name: {full: Zel-Legirusi, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A quarry town in Legirusi Selat, below the white cliffs."

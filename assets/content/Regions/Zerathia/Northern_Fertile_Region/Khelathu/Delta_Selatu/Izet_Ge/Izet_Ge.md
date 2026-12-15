@@ -1,6 +1,6 @@
 ---
 shortcode: izetgenome
-name: {full: Izet-Ge}
+name: {full: Izet-Ge, demonym: Khelathi}
 type: place
 subType: region
 description: "Date-palm plantations and the sweet delta wines—the land of the Selat of Izet-Ge, one of the delta selatu of Au'Khelathu."

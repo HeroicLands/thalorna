@@ -1,6 +1,6 @@
 ---
 shortcode: zelanzet
-name: {full: Zel-Anzet}
+name: {full: Zel-Anzet, demonym: Khelathi}
 type: place
 subType: settlement
 description: "An embalmers' town at the desert edge in Anzet-Qelt Selat, close to Anzet."

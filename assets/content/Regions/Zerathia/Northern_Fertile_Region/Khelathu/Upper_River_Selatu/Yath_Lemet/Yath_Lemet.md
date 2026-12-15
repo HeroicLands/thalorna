@@ -1,6 +1,6 @@
 ---
 shortcode: yathlemet
-name: {full: Yath-Lemet}
+name: {full: Yath-Lemet, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Yath-Lemet."

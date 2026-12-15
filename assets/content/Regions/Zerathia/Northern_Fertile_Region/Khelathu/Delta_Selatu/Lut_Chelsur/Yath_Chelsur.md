@@ -1,6 +1,6 @@
 ---
 shortcode: yathchelsur
-name: {full: Yath-Chelsur}
+name: {full: Yath-Chelsur, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A mound-town of the crocodile-keepers in Lut-Chelsur Selat, a half-day from Lut-Chelsur."

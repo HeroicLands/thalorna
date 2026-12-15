@@ -1,6 +1,6 @@
 ---
 shortcode: anlaghzetun
-name: {full: Anlagh-Zetun}
+name: {full: Anlagh-Zetun, demonym: Khelathi}
 type: place
 subType: settlement
 description: "City (Granary Capital)"

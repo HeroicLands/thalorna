@@ -1,6 +1,6 @@
 ---
 shortcode: yathzabes
-name: {full: Yath-Zabes}
+name: {full: Yath-Zabes, demonym: Khelathi}
 type: place
 subType: settlement
 description: "One of the farm-and-market villages of the Capital Selat, of about 450 people, feeding the capital's granaries and drawing its living from the same traffic"

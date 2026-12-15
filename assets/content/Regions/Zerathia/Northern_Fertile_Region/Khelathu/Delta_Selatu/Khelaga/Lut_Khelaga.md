@@ -1,6 +1,6 @@
 ---
 shortcode: lutkhelaga
-name: {full: Lut-Khelaga}
+name: {full: Lut-Khelaga, demonym: Khelathi}
 type: place
 subType: settlement
 description: "A customs town at the delta apex in Khelaga Selat, a short sail from Khelaga."

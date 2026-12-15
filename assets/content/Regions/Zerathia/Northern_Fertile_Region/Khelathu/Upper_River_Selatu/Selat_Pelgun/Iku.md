@@ -1,6 +1,6 @@
 ---
 shortcode: iqu
-name: {full: Iku}
+name: {full: Iku, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Selat capital of Selat-Pelgun."

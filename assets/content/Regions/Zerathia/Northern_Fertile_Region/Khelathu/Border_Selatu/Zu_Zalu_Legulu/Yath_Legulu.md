@@ -1,6 +1,6 @@
 ---
 shortcode: yathlegulu
-name: {full: Yath-Legulu}
+name: {full: Yath-Legulu, demonym: Khelathi}
 type: place
 subType: settlement
 description: "Yath-Legulu is the portage town at the head of the cataract in Zu-Zalu-Legulu Selat, where boats from the south unload to be carried around the rapids."

@@ -1,6 +1,6 @@
 ---
 shortcode: amqelulegez
-name: {full: Amqelu-Legez}
+name: {full: Amqelu-Legez, demonym: Khelathi}
 type: place
 subType: settlement
 description: "River City (Grain Port)"
