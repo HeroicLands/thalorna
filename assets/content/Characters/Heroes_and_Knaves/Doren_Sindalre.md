@@ -4,7 +4,7 @@ name: {full: Doren Sindalre, given: Doren, clan: Sindalre}
 type: being
 subType: character
 description: "The Silent Talon's axeman, a hill farmer's son of the Talote whose village the Tarvénian raiders burned, standing with the company at Belsaren."
-tags: [hero, silent-talon, unguilded, soldiery]
+tags: [heroes-and-knaves, hero, silent-talon, unguilded, soldiery]
 data:
   icon: icon-person
   templatePriority: null

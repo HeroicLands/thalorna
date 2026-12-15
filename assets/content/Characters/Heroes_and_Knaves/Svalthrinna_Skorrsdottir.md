@@ -4,7 +4,7 @@ name: {full: Svalthrinna Skorrsdottir, given: Svalthrinna, clan: Iseldur}
 type: being
 subType: character
 description: "A shieldmaiden born at Knalthstead in Nordheim, half Nordman and half of the conquered coast, who left home after killing a garrison soldier and now fights for the crew of the Tamzir."
-tags: [tamzir-crew, soldiery]
+tags: [heroes-and-knaves, tamzir-crew, soldiery]
 data:
   banner: tamzirbnr
   icon: icon-person

@@ -4,7 +4,7 @@ name: {full: Dámasun Gholaron, given: Dámasun, clan: Gholaron, helo: [Kléandi
 type: being
 subType: character
 description: "A Helionite priest from the southern hill country, known as Kléandir, who serves among the crew of the Tamzir and tells little of his thirty missing years."
-tags: [tamzir-crew, clergy]
+tags: [heroes-and-knaves, tamzir-crew, clergy]
 data:
   banner: tamzirbnr
   icon: icon-person

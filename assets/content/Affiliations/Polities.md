@@ -3,7 +3,7 @@ shortcode: polities
 name: {full: Polities}
 type: doc
 subType: reference
-description: Every state, kingdom, empire, tribe and other political body of Thalorna, land by land, with its people and its seat.
+description: Every state, kingdom, empire, tribe and other political body of Thalorna, land by land, with its people where its note states one.
 tags: [draft]
 data: {banner: null}
 ---
@@ -31,7 +31,7 @@ A polity is a body that rules: an empire, a kingdom, a city-state, a league of c
 
 ## Polities, land by land {#by-land}
 
-Each polity is listed under every land where its seat, its range or a place it governs lies, so one that crosses a border appears under both. A polity placed in none of these lands comes last under Other places. The People column names the people the polity's note gives it. A polity whose note is kept for the Game Master alone is not listed here.
+Each polity is listed under every land where its seat, its range or a place it governs lies, so one that crosses a border appears under both. A polity placed in none of these lands comes last under Other places. The People column names the people the polity's note gives it, and is blank where the note gives none. A polity whose note is kept for the Game Master alone is not listed here.
 
 ```sql {section-level=3}
 WITH RECURSIVE edges(child, parent) AS (
@@ -105,12 +105,10 @@ SELECT p.address.slug AS _ref,
        coalesce(placed.label, 'Other places') AS _section,
        p.name.full AS "Polity",
        c.name.full AS "People",
-       s.name.full AS "Seat",
        p.description AS "What it is"
 FROM notes p
 LEFT JOIN placed ON placed.polity = p.address.canonical
 LEFT JOIN notes c ON c.address.canonical = p.data.culture
-LEFT JOIN notes s ON s.address.canonical = p.data.seat
 WHERE p.type = 'affiliation'
   AND p.subType = 'polity'
 ORDER BY placed.ord NULLS LAST, p.nameSort COLLATE NOACCENT.NOCASE

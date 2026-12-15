@@ -3,7 +3,7 @@ shortcode: companies
 name: {full: Companies}
 type: doc
 subType: reference
-description: Every warband, mercenary company, hunting band, outlaw band and ship's crew of note in Thalorna, grouped by the kind of body it is.
+description: The warbands, mercenary companies, hunting bands, outlaw bands and ships' crews of note in Thalorna, grouped by the kind of body each is.
 tags: []
 data: {banner: companybnr, packFolder: politiescompanies}
 ---
@@ -23,9 +23,9 @@ Companies are among the groups of individuals of note in [[place-worldthlrn|the 
 [[affiliation-thetamzir|The Crew of the Tamzir]]
 : a coastal trader's crew on the Vilérian Sea, juggling honest trade with smuggling
 
-## Every company {#every-company}
+## The companies {#every-company}
 
-Every company, under the kind of body it is. A venture works for pay or profit, an outlaw band lives outside the law, and an order is bound by a charter or an oath to a duty.
+The companies of note, under the kind of body each is. A venture works for pay or profit, an outlaw band lives outside the law, and an order is bound by a charter or an oath to a duty.
 
 ```sql {section-level=3}
 SELECT address.slug AS _ref,

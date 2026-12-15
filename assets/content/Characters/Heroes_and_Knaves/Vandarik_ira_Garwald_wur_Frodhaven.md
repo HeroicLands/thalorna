@@ -4,7 +4,7 @@ name: {full: Vandarik ira Garwald wur Fródhaven, given: Vandarik, clan: Garwald
 type: being
 subType: character
 description: "A smooth-spoken Varokh confidence man and gambler who gathers word of caravans for the Blackpine Wolves in the taverns of the border towns."
-tags: [blackpine-wolves, brigand, vrystwald, underworld]
+tags: [heroes-and-knaves, blackpine-wolves, brigand, vrystwald, underworld]
 data:
   icon: icon-person
   templatePriority: null

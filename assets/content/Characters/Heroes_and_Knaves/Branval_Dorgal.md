@@ -4,7 +4,7 @@ name: {full: Branval Dorgal, given: Branval, clan: Dorgal}
 type: being
 subType: character
 description: "The captain of the Silent Talon, a landless son of the ruined House Dorgal, quartered with his company at Belsaren under contract to clear the bandits from its roads."
-tags: [hero, silent-talon, soldiery]
+tags: [heroes-and-knaves, hero, silent-talon, soldiery]
 data:
   icon: icon-person
   templatePriority: null

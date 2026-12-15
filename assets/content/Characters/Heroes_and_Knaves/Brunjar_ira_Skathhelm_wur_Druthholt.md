@@ -4,7 +4,7 @@ name: {full: Brunjár ira Skathhelm wur Druthholt, given: Brunjár, clan: Skathh
 type: being
 subType: character
 description: "The youngest of the Blackpine Wolves, a freckle-faced Varokh lookout who signals the gang's ambushes with bird calls and carries a sling."
-tags: [blackpine-wolves, brigand, vrystwald, underworld]
+tags: [heroes-and-knaves, blackpine-wolves, brigand, vrystwald, underworld]
 data:
   icon: icon-person
   category: npc

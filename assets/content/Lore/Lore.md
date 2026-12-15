@@ -55,7 +55,7 @@ SELECT address.slug AS _ref,
        description  AS "What it holds"
 FROM notes
 WHERE type = 'lore'
-ORDER BY _section COLLATE NOACCENT.NOCASE, nameSort COLLATE NOACCENT.NOCASE
+ORDER BY _section = 'Other lore', _section COLLATE NOACCENT.NOCASE, nameSort COLLATE NOACCENT.NOCASE
 ```
 
 ## Elsewhere in Thalorna {#elsewhere}

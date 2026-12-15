@@ -106,19 +106,21 @@ SELECT address.slug AS _ref,
          WHEN 'governmental' THEN 'Offices and institutions of government'
          WHEN 'fellowship' THEN 'Fellowships'
          WHEN 'lineage' THEN 'Lineages and noble houses'
+         ELSE 'Other bodies'
        END AS _section,
        name.full    AS "Name",
        description  AS "Description"
 FROM notes
 WHERE type = 'affiliation'
-  AND subType IN ('guild', 'venture', 'criminal', 'governmental', 'fellowship', 'lineage')
+  AND coalesce(subType, '') NOT IN ('faithtradition', 'order', 'arcanetradition', 'spirittradition', 'polity')
 ORDER BY CASE subType
            WHEN 'guild' THEN 1
            WHEN 'venture' THEN 2
            WHEN 'criminal' THEN 3
            WHEN 'governmental' THEN 4
            WHEN 'fellowship' THEN 5
-           ELSE 6
+           WHEN 'lineage' THEN 6
+           ELSE 7
          END,
          nameSort COLLATE NOACCENT.NOCASE
 ```

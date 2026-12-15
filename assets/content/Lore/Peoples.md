@@ -10,7 +10,7 @@ data: {banner: peoplebnr}
 
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-Thalorna is not a world of humans alone. A **folk** is a kind of being that speaks, keeps customs and raises children: humans are one folk, and the Senali, the Khazár, the Talimari, the Grukar, the dragons and others are folk of their own. Some lineages are written up beside the folk, such as the Pelwar, whose migrations gave rise to many human peoples of Ankaris. A **people** is a culture: the Vedyari, the Nordheimn and the Khelathi are peoples, each with its own beliefs, its own mores and its own idea of what a person owes. Nearly every named person in the setting is of a folk and of a people.
+Thalorna is not a world of humans alone. Humans are one **folk**, and the Senali, the Khazár, the Talimari, the Grukar, the dragons and others are folk of their own. Some lineages are written up beside the folk, such as the Pelwar, whose migrations gave rise to many human peoples of Ankaris. A **people** is a culture: the Vedyari, the Nordheimn and the Khelathi are peoples, each with its own beliefs, its own mores and its own idea of what a person owes. Nearly every named person in the setting is of a folk and of a people.
 
 ## Where to begin {#where-to-begin}
 
@@ -31,18 +31,19 @@ Thalorna is not a world of humans alone. A **folk** is a kind of being that spea
 
 ## Folk and lineages {#folk}
 
-Every folk and every lineage written up beside them, with what sets it apart. The Named people column counts the people of the setting who are of that folk.
+Every folk and every lineage written up beside them, with what sets it apart. The Named people column counts the people of the setting whose note names that folk or lineage as theirs, and is blank where none does.
 
 ```sql
 SELECT f.address.slug AS _ref,
        f.name.full    AS "Folk or lineage",
        f.description  AS "What sets it apart",
-       count(b.address.canonical) AS "Named people"
+       nullif(count(b.address.canonical), 0) AS "Named people"
 FROM notes f
 LEFT JOIN notes b
   ON b.type = 'being'
  AND b.subType <> 'creature'
- AND b.data.species = f.address.canonical
+ AND (b.data.species = f.address.canonical
+      OR list_contains(b.data.lore, f.address.canonical))
 WHERE f.type = 'lore'
   AND f.subType = 'folk'
 GROUP BY f.address.slug, f.name.full, f.description, f.nameSort

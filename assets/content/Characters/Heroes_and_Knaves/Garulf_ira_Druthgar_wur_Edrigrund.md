@@ -4,7 +4,7 @@ name: {full: Garulf ira Druthgar wur Edrigrund, given: Garulf, clan: Druthgar}
 type: being
 subType: character
 description: "A huge Varokh sellsword who has served as the Tamzir's muscle for eight years and carries a battleaxe he calls Vara."
-tags: [tamzir-crew, soldiery]
+tags: [heroes-and-knaves, tamzir-crew, soldiery]
 data:
   banner: tamzirbnr
   icon: icon-person

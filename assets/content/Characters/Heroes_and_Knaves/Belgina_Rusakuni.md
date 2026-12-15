@@ -4,7 +4,7 @@ name: {full: Belgina Rusakuni, given: Belgina, clan: Rusakuni}
 type: being
 subType: character
 description: "The Tamzir’s shipwright, raised in a Pashinar timber yard, whose gift for repairs keeps the battered smuggling vessel afloat."
-tags: [tamzir-crew, tradesfolk]
+tags: [heroes-and-knaves, tamzir-crew, tradesfolk]
 data:
   banner: tamzirbnr
   icon: icon-person

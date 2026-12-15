@@ -4,7 +4,7 @@ name: {full: Hrodar ira Arnthúl wur Erthhaven, given: Hrodar, clan: Arnthúl, e
 type: being
 subType: character
 description: "A gaunt Varokh timber cutter turned woodsman of the Blackpine Wolves, nicknamed the Crow, who bears the Vilérian Empire a cold, personal grudge."
-tags: [blackpine-wolves, brigand, vrystwald, underworld]
+tags: [heroes-and-knaves, blackpine-wolves, brigand, vrystwald, underworld]
 data:
   icon: icon-person
   templatePriority: null
