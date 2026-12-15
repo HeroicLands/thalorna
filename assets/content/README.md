@@ -42,6 +42,14 @@ no `data.pack`.
 tags: [gm]
 ```
 
+The website runs every page's `sql` fences for the whole audience, GM material
+included, so a table on a page not tagged `gm` leaves out the `gm` notes itself.
+Every `notes` or `entries` reference in such a fence carries
+`NOT list_contains(coalesce(<alias>.tags, []), 'gm')`, in the `WHERE` of its
+`FROM` and in the `ON` of its `JOIN`, as the example under
+[Selecting other notes](#selecting-other-notes) does. A table on a `gm` page
+leaves the filter out. `CONTRIBUTING.md` gives the full rule.
+
 ## Event metadata
 
 Any `lore` note may carry a `data.events` list. Each entry records one event's
@@ -117,6 +125,7 @@ FROM notes
 WHERE type = 'affiliation'
   AND subType = 'governmental'
   AND data.culture = 'thalorna-note-lore-khelathiclt'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 

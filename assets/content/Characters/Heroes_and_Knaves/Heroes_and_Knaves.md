@@ -14,12 +14,12 @@ The Heroes and Knaves are the ready-made people of the setting: a variety of cha
 WITH RECURSIVE edges(child, parent) AS (
   SELECT c.address.canonical, unnest(c.data.parents)
   FROM notes c
-  WHERE c.type = 'place'
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 up(start, addr, depth) AS (
   SELECT p.address.canonical, p.address.canonical, 0
   FROM notes p
-  WHERE p.type = 'place'
+  WHERE p.type = 'place' AND NOT list_contains(coalesce(p.tags, []), 'gm')
   UNION
   SELECT up.start, edges.parent, up.depth + 1
   FROM up
@@ -53,7 +53,7 @@ members(land, label, ord, link, continent, region) AS (
 located(place, label, ord) AS (
   SELECT up.start, m.label, m.ord
   FROM up
-  JOIN notes r ON r.address.canonical = up.addr AND r.type = 'place'
+  JOIN notes r ON r.address.canonical = up.addr AND r.type = 'place' AND NOT list_contains(coalesce(r.tags, []), 'gm')
   JOIN members m ON m.region = r.shortcode
   QUALIFY row_number() OVER (PARTITION BY up.start ORDER BY up.depth) = 1
 ),
@@ -62,6 +62,7 @@ homes(being, home) AS (
   FROM notes b
   WHERE b.type = 'being'
     AND list_contains(b.tags, 'heroes-and-knaves')
+    AND NOT list_contains(coalesce(b.tags, []), 'gm')
 ),
 placed(being, label, ord) AS (
   SELECT DISTINCT homes.being, located.label, located.ord
@@ -76,9 +77,10 @@ SELECT b.address.slug AS _ref,
        b.description AS "Who they are"
 FROM notes b
 LEFT JOIN placed ON placed.being = b.address.canonical
-LEFT JOIN notes c ON c.address.canonical = b.data.culture
+LEFT JOIN notes c ON c.address.canonical = b.data.culture AND NOT list_contains(coalesce(c.tags, []), 'gm')
 WHERE b.type = 'being'
   AND list_contains(b.tags, 'heroes-and-knaves')
+  AND NOT list_contains(coalesce(b.tags, []), 'gm')
 ORDER BY placed.ord NULLS LAST, b.nameSort COLLATE NOACCENT.NOCASE
 ```
 

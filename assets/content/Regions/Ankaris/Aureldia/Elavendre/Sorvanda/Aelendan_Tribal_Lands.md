@@ -74,7 +74,9 @@ WHERE p.type = 'affiliation'
     WHERE l.type = 'place'
       AND l.data.government IN (p.address.canonical, p.documentation)
       AND (l.shortcode = 'alndntrblnds' OR list_contains(l.data.parents, 'thalorna-note-place-alndntrblnds'))
+      AND NOT list_contains(coalesce(l.tags, []), 'gm')
   )
+      AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ORDER BY p.name.full COLLATE NOCASE
 ```
 

@@ -40,6 +40,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'affiliation'
   AND list_contains(tags, 'company')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY CASE subType WHEN 'venture' THEN 1 WHEN 'criminal' THEN 2 WHEN 'order' THEN 3 ELSE 4 END,
          nameSort COLLATE NOACCENT.NOCASE
 ```

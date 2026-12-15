@@ -26,7 +26,7 @@ SELECT data.category          AS _section,
        data.weight            AS "Weight",
        description            AS "Description"
 FROM notes
-WHERE type = 'weapongear'
+WHERE type = 'weapongear' AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY data.category COLLATE NOCASE, name.full COLLATE NOCASE
 ```
 

@@ -68,6 +68,7 @@ FROM notes
 WHERE type = 'affiliation'
   AND subType = 'polity'
   AND data.culture = 'thalorna-note-lore-sowidesclt'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 

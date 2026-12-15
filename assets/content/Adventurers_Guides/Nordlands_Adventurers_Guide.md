@@ -36,6 +36,7 @@ Between Nordheim and Vithgard lies [[place-hringstead|Hringstead]], neutral grou
 WITH RECURSIVE edges(parent, place) AS (
   SELECT unnest(n.data.parents), n.address.canonical
   FROM notes n
+  WHERE NOT list_contains(coalesce(n.tags, []), 'gm')
 ),
 nordlands(place) AS (
   SELECT 'thalorna-note-place-nrdlndsrgn'
@@ -53,6 +54,7 @@ WHERE type = 'place'
   AND address.canonical IN (SELECT place FROM nordlands)
   AND data.population.apparent >= 400
   AND state = 'full'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 ```
 
@@ -76,6 +78,7 @@ FROM notes
 WHERE type = 'affiliation'
   AND subType = 'polity'
   AND data.culture = 'thalorna-note-lore-nordheimnclt'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 ```
 
@@ -138,6 +141,7 @@ WHERE type = 'being'
   AND data.culture = 'thalorna-note-lore-nordheimnclt'
   AND subType IN ('npc', 'character')
   AND state = 'full'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 

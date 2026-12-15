@@ -41,7 +41,8 @@ SELECT s.address.slug AS _ref,
         FROM entries p
         WHERE p.type = 'affiliation'
           AND p.documents IS NULL
-          AND s.data.government IN (p.address.canonical, p.documentation)) AS "Government",
+          AND s.data.government IN (p.address.canonical, p.documentation)
+          AND NOT list_contains(coalesce(p.tags, []), 'gm')) AS "Government",
        -- No field states why a place stands where it does, so "For" projects nothing.
        NULL AS "For"
 FROM entries s
@@ -49,6 +50,7 @@ LEFT JOIN market m ON m.value = s.data.market
 WHERE s.type = 'place'
   AND s.subType = 'settlement'
   AND list_contains(s.data.parents, 'thalorna-note-place-vyalendraland')
+  AND NOT list_contains(coalesce(s.tags, []), 'gm')
 ORDER BY s.name.full COLLATE NOCASE
 ```
 

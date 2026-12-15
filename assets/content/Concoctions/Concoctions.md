@@ -30,6 +30,7 @@ SELECT
 FROM notes
 WHERE type = 'concoctiongear'
   AND data.kind = 'simples'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOACCENT.NOCASE
 ```
 
@@ -53,6 +54,7 @@ FROM notes
 WHERE type = 'concoctiongear'
   AND data.kind IS DISTINCT FROM 'simples'
   AND data.kind IS DISTINCT FROM 'elixir'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY CASE data.packFolder
            WHEN 'thalorna-none-folder-mild'   THEN 1
            WHEN 'thalorna-none-folder-strong' THEN 2
@@ -74,6 +76,7 @@ SELECT
 FROM notes
 WHERE type = 'concoctiongear'
   AND data.kind = 'elixir'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOACCENT.NOCASE
 ```
 

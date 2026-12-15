@@ -21,6 +21,7 @@ SELECT address.slug                   AS _ref,
 FROM notes
 WHERE type = 'being'
   AND data.category = 'animal'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ```
 
 ## Constructs
@@ -37,6 +38,7 @@ SELECT address.slug                   AS _ref,
 FROM notes
 WHERE type = 'being'
   AND data.category = 'construct'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ```
 
 ## Khezmelu
@@ -53,6 +55,7 @@ SELECT address.slug                   AS _ref,
 FROM notes
 WHERE type = 'being'
   AND list_contains(tags, 'dreadspawn')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ```
 
 ## Elementals
@@ -77,6 +80,7 @@ SELECT address.slug                   AS _ref,
 FROM notes
 WHERE type = 'being'
   AND data.category = 'talimari'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ```
 
 ## Talimari Animals
@@ -93,6 +97,7 @@ SELECT address.slug                   AS _ref,
 FROM notes
 WHERE type = 'being'
   AND data.category = 'talimari-animal'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ```
 
 ## Goblins
@@ -113,6 +118,7 @@ SELECT address.slug                   AS _ref,
 FROM notes
 WHERE type = 'being'
   AND data.category = 'folk'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ```
 
 ## Undead
@@ -129,6 +135,7 @@ SELECT address.slug                   AS _ref,
 FROM notes
 WHERE type = 'being'
   AND data.category = 'helspawn'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ```
 
 ## Mythic Creatures {#mythic}
@@ -145,6 +152,7 @@ SELECT address.slug                   AS _ref,
 FROM notes
 WHERE type = 'being'
   AND data.category = 'mythic'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ```
 
 ## Shadow-spawn {#shadowspawn}
@@ -161,6 +169,7 @@ SELECT address.slug                   AS _ref,
 FROM notes
 WHERE type = 'being'
   AND data.category = 'shadowspawn'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ```
 
 ## Spirit Creatures {#spirit}
@@ -177,4 +186,5 @@ SELECT address.slug                   AS _ref,
 FROM notes
 WHERE type = 'being'
   AND data.category = 'spirit'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ```

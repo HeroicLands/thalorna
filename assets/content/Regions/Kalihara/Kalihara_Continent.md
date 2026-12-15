@@ -54,6 +54,7 @@ FROM notes
 WHERE type = 'place'
   AND subType = 'region'
   AND list_contains(data.parents, 'thalorna-note-place-klhrcntnnt')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 

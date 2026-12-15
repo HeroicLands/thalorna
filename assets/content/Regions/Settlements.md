@@ -20,12 +20,12 @@ The settlements whose notes mark them as a capital or a metropolis, largest firs
 WITH RECURSIVE edges(child, parent) AS (
   SELECT c.address.canonical, unnest(c.data.parents)
   FROM notes c
-  WHERE c.type = 'place'
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 up(start, addr, depth) AS (
   SELECT p.address.canonical, p.address.canonical, 0
   FROM notes p
-  WHERE p.type = 'place'
+  WHERE p.type = 'place' AND NOT list_contains(coalesce(p.tags, []), 'gm')
   UNION
   SELECT up.start, edges.parent, up.depth + 1
   FROM up
@@ -59,14 +59,14 @@ members(land, label, ord, link, continent, region) AS (
 located(location, label, ord, link) AS (
   SELECT up.start, m.label, m.ord, m.link
   FROM up
-  JOIN notes r ON r.address.canonical = up.addr AND r.type = 'place'
+  JOIN notes r ON r.address.canonical = up.addr AND r.type = 'place' AND NOT list_contains(coalesce(r.tags, []), 'gm')
   JOIN members m ON m.region = r.shortcode
   QUALIFY row_number() OVER (PARTITION BY up.start ORDER BY up.depth, m.ord) = 1
 ),
 continents(start, name, sort) AS (
   SELECT up.start, min(c.name.full), min(c.nameSort)
   FROM up
-  JOIN notes c ON c.address.canonical = up.addr
+  JOIN notes c ON c.address.canonical = up.addr AND NOT list_contains(coalesce(c.tags, []), 'gm')
   WHERE c.type = 'place'
     AND list_contains(c.tags, 'continent')
   GROUP BY up.start
@@ -74,7 +74,7 @@ continents(start, name, sort) AS (
 worlds(start, name) AS (
   SELECT up.start, min(w.name.full)
   FROM up
-  JOIN notes w ON w.address.canonical = up.addr
+  JOIN notes w ON w.address.canonical = up.addr AND NOT list_contains(coalesce(w.tags, []), 'gm')
   WHERE w.type = 'place'
     AND w.subType = 'world'
     AND w.shortcode <> 'worldthlrn'
@@ -96,6 +96,7 @@ LEFT JOIN worlds ON worlds.start = r.address.canonical
 WHERE r.type = 'place'
   AND r.subType = 'settlement'
   AND (r.data.type = 'metropolis' OR list_contains(r.tags, 'capital'))
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -107,12 +108,12 @@ Every settlement and district, under the land of the [[doc-regions|Regions]] pag
 WITH RECURSIVE edges(child, parent) AS (
   SELECT c.address.canonical, unnest(c.data.parents)
   FROM notes c
-  WHERE c.type = 'place'
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 up(start, addr, depth) AS (
   SELECT p.address.canonical, p.address.canonical, 0
   FROM notes p
-  WHERE p.type = 'place'
+  WHERE p.type = 'place' AND NOT list_contains(coalesce(p.tags, []), 'gm')
   UNION
   SELECT up.start, edges.parent, up.depth + 1
   FROM up
@@ -146,14 +147,14 @@ members(land, label, ord, link, continent, region) AS (
 located(location, label, ord, link) AS (
   SELECT up.start, m.label, m.ord, m.link
   FROM up
-  JOIN notes r ON r.address.canonical = up.addr AND r.type = 'place'
+  JOIN notes r ON r.address.canonical = up.addr AND r.type = 'place' AND NOT list_contains(coalesce(r.tags, []), 'gm')
   JOIN members m ON m.region = r.shortcode
   QUALIFY row_number() OVER (PARTITION BY up.start ORDER BY up.depth, m.ord) = 1
 ),
 continents(start, name, sort) AS (
   SELECT up.start, min(c.name.full), min(c.nameSort)
   FROM up
-  JOIN notes c ON c.address.canonical = up.addr
+  JOIN notes c ON c.address.canonical = up.addr AND NOT list_contains(coalesce(c.tags, []), 'gm')
   WHERE c.type = 'place'
     AND list_contains(c.tags, 'continent')
   GROUP BY up.start
@@ -161,7 +162,7 @@ continents(start, name, sort) AS (
 worlds(start, name) AS (
   SELECT up.start, min(w.name.full)
   FROM up
-  JOIN notes w ON w.address.canonical = up.addr
+  JOIN notes w ON w.address.canonical = up.addr AND NOT list_contains(coalesce(w.tags, []), 'gm')
   WHERE w.type = 'place'
     AND w.subType = 'world'
     AND w.shortcode <> 'worldthlrn'
@@ -178,7 +179,7 @@ SELECT coalesce(located.label,
             ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical)) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 LEFT JOIN located ON located.location = r.address.canonical
@@ -186,6 +187,7 @@ LEFT JOIN continents ON continents.start = r.address.canonical
 LEFT JOIN worlds ON worlds.start = r.address.canonical
 WHERE r.type = 'place'
   AND r.subType IN ('settlement', 'district')
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY located.ord NULLS LAST,
          continents.sort COLLATE NOACCENT.NOCASE NULLS LAST,
          worlds.name NULLS LAST,
@@ -199,4 +201,3 @@ ORDER BY located.ord NULLS LAST,
 - [[doc-continents|Continents]]: the continents and the lands of each.
 - [[doc-polities|Polities]]: the realms and governments that hold these settlements.
 - [[doc-adventurersguides|Adventurer's Guides]]: a player and GM introduction to each land and people.
-- [[doc-scenario|Adventures]]: campaign frames and adventures to run, gathered by the land they are set in.

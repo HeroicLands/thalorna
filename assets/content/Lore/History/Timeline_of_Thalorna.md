@@ -72,9 +72,10 @@ SELECT e.note                                          AS _ref,
        string_agg(p.name.full, ', '
                   ORDER BY list_position(e."where".locus, p.address.canonical)) AS "Where"
 FROM events e
-LEFT JOIN notes p ON list_contains(e."where".locus, p.address.canonical)
+LEFT JOIN notes p ON list_contains(e."where".locus, p.address.canonical) AND NOT list_contains(coalesce(p.tags, []), 'gm')
 WHERE e.whenYear <= 0
   AND e.depth IS DISTINCT FROM 'local'
+  AND NOT EXISTS (SELECT 1 FROM entries g WHERE g.address.canonical = e.note AND list_contains(coalesce(g.tags, []), 'gm'))
 GROUP BY e.note, e.address, e.summary, e.whenIn['thalorna-note-lore-commoncal'],
          e.untilIn['thalorna-note-lore-commoncal'], e.whenSort, e.whenOrder
 ORDER BY e.whenSort, e.whenOrder, e.address
@@ -92,9 +93,10 @@ SELECT e.note                                          AS _ref,
        string_agg(p.name.full, ', '
                   ORDER BY list_position(e."where".locus, p.address.canonical)) AS "Where"
 FROM events e
-LEFT JOIN notes p ON list_contains(e."where".locus, p.address.canonical)
+LEFT JOIN notes p ON list_contains(e."where".locus, p.address.canonical) AND NOT list_contains(coalesce(p.tags, []), 'gm')
 WHERE e.whenYear BETWEEN 1 AND 589
   AND e.depth IS DISTINCT FROM 'local'
+  AND NOT EXISTS (SELECT 1 FROM entries g WHERE g.address.canonical = e.note AND list_contains(coalesce(g.tags, []), 'gm'))
 GROUP BY e.note, e.address, e.summary, e.whenIn['thalorna-note-lore-commoncal'],
          e.untilIn['thalorna-note-lore-commoncal'], e.whenSort, e.whenOrder
 ORDER BY e.whenSort, e.whenOrder, e.address
@@ -112,9 +114,10 @@ SELECT e.note                                          AS _ref,
        string_agg(p.name.full, ', '
                   ORDER BY list_position(e."where".locus, p.address.canonical)) AS "Where"
 FROM events e
-LEFT JOIN notes p ON list_contains(e."where".locus, p.address.canonical)
+LEFT JOIN notes p ON list_contains(e."where".locus, p.address.canonical) AND NOT list_contains(coalesce(p.tags, []), 'gm')
 WHERE e.whenYear BETWEEN 590 AND 640
   AND e.depth IS DISTINCT FROM 'local'
+  AND NOT EXISTS (SELECT 1 FROM entries g WHERE g.address.canonical = e.note AND list_contains(coalesce(g.tags, []), 'gm'))
 GROUP BY e.note, e.address, e.summary, e.whenIn['thalorna-note-lore-commoncal'],
          e.untilIn['thalorna-note-lore-commoncal'], e.whenSort, e.whenOrder
 ORDER BY e.whenSort, e.whenOrder, e.address

@@ -44,6 +44,7 @@ FROM notes
 WHERE type = 'affiliation'
   AND subType = 'polity'
   AND data.packFolder = 'thalorna-none-folder-vedyara'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY data.governance.model, name.full COLLATE NOCASE
 ```
 
@@ -66,6 +67,7 @@ WHERE type = 'place'
   AND subType = 'settlement'
   AND data.packFolder = 'thalorna-none-folder-vedyara'
   AND data.population.apparent >= 1500
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 ```
 
@@ -109,6 +111,7 @@ WHERE type = 'being'
   AND data.culture = 'thalorna-note-lore-vedyariclt'
   AND subType IN ('npc', 'character')
   AND state = 'full'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 

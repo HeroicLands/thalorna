@@ -176,6 +176,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'skill'
   AND subType = 'script'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -196,6 +197,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'skill'
   AND subType = 'language'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 

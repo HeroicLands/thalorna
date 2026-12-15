@@ -37,9 +37,10 @@ SELECT b.address.slug AS _ref,
        b.data.occupation AS "Occupation",
        b.description AS "Who they are"
 FROM notes b
-LEFT JOIN notes c ON c.address.canonical = b.data.culture
+LEFT JOIN notes c ON c.address.canonical = b.data.culture AND NOT list_contains(coalesce(c.tags, []), 'gm')
 WHERE b.type = 'being'
   AND b.subType <> 'creature'
+  AND NOT list_contains(coalesce(b.tags, []), 'gm')
 ORDER BY c.nameSort IS NULL, c.nameSort COLLATE NOACCENT.NOCASE, b.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -70,6 +71,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'being'
   AND subType = 'creature'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY _section = 'Other creatures', _section COLLATE NOACCENT.NOCASE, nameSort COLLATE NOACCENT.NOCASE
 ```
 

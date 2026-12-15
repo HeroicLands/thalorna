@@ -46,6 +46,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'lore'
   AND subType = 'spirit'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY CASE WHEN _section = 'Other peoples' THEN 1 ELSE 0 END,
          _section COLLATE NOACCENT.NOCASE,
          CASE WHEN list_contains(tags, 'religion') THEN 0 ELSE 1 END,
@@ -70,6 +71,7 @@ FROM notes
 WHERE type = 'skill'
   AND subType = 'mystical'
   AND list_contains(tags, 'spirit-power')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY CASE WHEN _section = 'Other peoples' THEN 1 ELSE 0 END,
          _section COLLATE NOACCENT.NOCASE,
          nameSort COLLATE NOACCENT.NOCASE
@@ -100,6 +102,7 @@ WHERE type = 'affiliation'
   AND documents IS NULL
   AND (subType = 'spirittradition'
        OR (list_contains(tags, 'spirits') AND list_contains(tags, 'deity')))
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY CASE _section
            WHEN 'Faiths with a host of spirits' THEN 2
            WHEN 'Other traditions'              THEN 1
@@ -128,6 +131,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'mysticalability'
   AND subType IN ('spiritaction', 'spiritrite', 'spiritpower', 'spirittalent')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY CASE subType
            WHEN 'spiritaction' THEN 1
            WHEN 'spiritrite'   THEN 2
@@ -149,6 +153,7 @@ FROM notes
 WHERE type = 'being'
   AND subType = 'creature'
   AND list_contains(tags, 'spirit')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY nameSort COLLATE NOACCENT.NOCASE
 ```
 

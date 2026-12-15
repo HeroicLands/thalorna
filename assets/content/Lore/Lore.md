@@ -54,7 +54,7 @@ SELECT address.slug AS _ref,
        name.full    AS "Name",
        description  AS "What it holds"
 FROM notes
-WHERE type = 'lore'
+WHERE type = 'lore' AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY _section = 'Other lore', _section COLLATE NOACCENT.NOCASE, nameSort COLLATE NOACCENT.NOCASE
 ```
 

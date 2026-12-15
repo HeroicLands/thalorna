@@ -39,6 +39,7 @@ WHERE type = 'place'
   AND subType = 'settlement'
   AND data.culture = 'thalorna-note-lore-helioniteclt'
   AND data.population.apparent >= 4000
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 ```
 
@@ -65,6 +66,7 @@ FROM notes
 WHERE type = 'affiliation'
   AND subType = 'polity'
   AND data.culture = 'thalorna-note-lore-helioniteclt'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 ```
 
@@ -140,6 +142,7 @@ WHERE type = 'being'
   AND data.culture = 'thalorna-note-lore-helioniteclt'
   AND subType IN ('npc', 'character')
   AND state = 'full'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 

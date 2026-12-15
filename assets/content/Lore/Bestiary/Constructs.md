@@ -22,6 +22,7 @@ SELECT address.slug                   AS _ref,
 FROM notes
 WHERE type = 'being'
   AND data.category = 'construct'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ```
 
 ## See Also {#see-also}

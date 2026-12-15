@@ -44,6 +44,7 @@ FROM notes
 WHERE type = 'skill'
   AND subType IS DISTINCT FROM 'mystical'
   AND subType IS DISTINCT FROM 'language'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY CASE subType
            WHEN 'combat'          THEN 1
            WHEN 'combattechnique' THEN 2
@@ -72,6 +73,7 @@ FROM notes
 WHERE type = 'skill'
   AND subType = 'mystical'
   AND list_contains(tags, 'spirit-power')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY _section COLLATE NOACCENT.NOCASE,
          nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -103,6 +105,7 @@ FROM notes
 WHERE type = 'skill'
   AND subType = 'mystical'
   AND NOT list_contains(tags, 'spirit-power')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY CASE WHEN _section = 'Other mystical skills' THEN 1 ELSE 0 END,
          _section COLLATE NOACCENT.NOCASE,
          nameSort COLLATE NOACCENT.NOCASE

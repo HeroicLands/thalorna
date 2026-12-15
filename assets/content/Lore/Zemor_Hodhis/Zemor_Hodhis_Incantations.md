@@ -21,6 +21,7 @@ FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'pirethos'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
 ```
 
@@ -35,6 +36,7 @@ FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'zefaris'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
 ```
 
@@ -49,6 +51,7 @@ FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'fisera'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
 ```
 
@@ -63,6 +66,7 @@ FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'hidalis'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
 ```
 
@@ -77,6 +81,7 @@ FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'sideris'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
 ```
 
@@ -91,6 +96,7 @@ FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'neumenos'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
 ```
 
@@ -105,6 +111,7 @@ FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'kentra'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
 ```
 

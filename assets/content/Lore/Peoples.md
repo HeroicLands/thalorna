@@ -44,8 +44,10 @@ LEFT JOIN notes b
  AND b.subType <> 'creature'
  AND (b.data.species = f.address.canonical
       OR list_contains(b.data.lore, f.address.canonical))
+ AND NOT list_contains(coalesce(b.tags, []), 'gm')
 WHERE f.type = 'lore'
   AND f.subType = 'folk'
+  AND NOT list_contains(coalesce(f.tags, []), 'gm')
 GROUP BY f.address.slug, f.name.full, f.description, f.nameSort
 ORDER BY f.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -58,12 +60,12 @@ Every people, under each land where a place states it as that place's people. A 
 WITH RECURSIVE edges(child, parent) AS (
   SELECT c.address.canonical, unnest(c.data.parents)
   FROM notes c
-  WHERE c.type = 'place'
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 up(start, addr, depth) AS (
   SELECT p.address.canonical, p.address.canonical, 0
   FROM notes p
-  WHERE p.type = 'place'
+  WHERE p.type = 'place' AND NOT list_contains(coalesce(p.tags, []), 'gm')
   UNION
   SELECT up.start, edges.parent, up.depth + 1
   FROM up
@@ -97,7 +99,7 @@ members(land, label, ord, link, continent, region) AS (
 located(place, label, ord) AS (
   SELECT up.start, m.label, m.ord
   FROM up
-  JOIN notes r ON r.address.canonical = up.addr AND r.type = 'place'
+  JOIN notes r ON r.address.canonical = up.addr AND r.type = 'place' AND NOT list_contains(coalesce(r.tags, []), 'gm')
   JOIN members m ON m.region = r.shortcode
   QUALIFY row_number() OVER (PARTITION BY up.start ORDER BY up.depth) = 1
 ),
@@ -107,6 +109,7 @@ placed(culture, label, ord) AS (
   JOIN located ON located.place = pl.address.canonical
   WHERE pl.type = 'place'
     AND pl.data.culture IS NOT NULL
+    AND NOT list_contains(coalesce(pl.tags, []), 'gm')
 ),
 counts(culture, n) AS (
   SELECT b.data.culture, count(*)
@@ -114,6 +117,7 @@ counts(culture, n) AS (
   WHERE b.type = 'being'
     AND b.subType <> 'creature'
     AND b.data.culture IS NOT NULL
+    AND NOT list_contains(coalesce(b.tags, []), 'gm')
   GROUP BY b.data.culture
 )
 SELECT c.address.slug AS _ref,
@@ -126,6 +130,7 @@ LEFT JOIN placed ON placed.culture = c.address.canonical
 LEFT JOIN counts ON counts.culture = c.address.canonical
 WHERE c.type = 'lore'
   AND c.subType = 'culture'
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ORDER BY placed.ord NULLS LAST, c.nameSort COLLATE NOACCENT.NOCASE
 ```
 

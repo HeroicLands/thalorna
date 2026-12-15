@@ -300,8 +300,28 @@ FROM notes
 WHERE type = 'place'
   AND subType = 'settlement'
   AND list_contains(data.parents, 'thalorna-note-place-byzariargn')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 ```
+
+**A table on a page not tagged `gm` leaves out the `gm` notes itself.** The
+website runs every page's `sql` fences for the whole audience, GM material
+included, so a table without the filter lists `gm` notes on a player page. Every
+`notes` or `entries` reference in such a fence carries
+`NOT list_contains(coalesce(<alias>.tags, []), 'gm')`: in the `WHERE` of its
+`FROM`, and in the `ON` of its `JOIN`, so a `LEFT JOIN` keeps its row and drops
+only the `gm` match. `coalesce` keeps a note with no `tags`, which a bare
+`list_contains` on a missing list would drop. A relation keyed by note rather
+than a note itself, such as `events`, filters on its note:
+
+```sql
+AND NOT EXISTS (SELECT 1 FROM entries g
+                WHERE g.address.canonical = e.note
+                  AND list_contains(coalesce(g.tags, []), 'gm'))
+```
+
+A page tagged `gm` leaves the filter out, so its tables list the `gm` notes
+alongside the rest.
 
 The same table filtered on `file.folder = 'Regions/Ankaris/Hellad/Bizaria'`
 would empty the moment the directory moved. Where a set reaches through several

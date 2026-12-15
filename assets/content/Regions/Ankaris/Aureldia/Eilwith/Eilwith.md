@@ -91,12 +91,12 @@ vines, which is the single most improbable fact about the island's agriculture.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place'
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'eilwith'
+  WHERE r.type = 'place' AND r.shortcode = 'eilwith' AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -112,8 +112,9 @@ WHERE p.type = 'affiliation'
     SELECT 1
     FROM notes l
     JOIN lands ON l.address.canonical = lands.addr
-    WHERE l.data.government IN (p.address.canonical, p.documentation)
+    WHERE l.data.government IN (p.address.canonical, p.documentation) AND NOT list_contains(coalesce(l.tags, []), 'gm')
   )
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ORDER BY p.name.full COLLATE NOCASE
 ```
 

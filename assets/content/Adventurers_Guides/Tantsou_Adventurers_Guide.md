@@ -91,6 +91,7 @@ The empire is the throne's own basins around Zhowen and four provinces, each hel
 WITH RECURSIVE edges(parent, place) AS (
   SELECT unnest(n.data.parents), n.address.canonical
   FROM notes n
+  WHERE NOT list_contains(coalesce(n.tags, []), 'gm')
 ),
 tantsou(place) AS (
   SELECT 'thalorna-note-place-tantsouregin'
@@ -108,6 +109,7 @@ WHERE type = 'place'
   AND address.canonical IN (SELECT place FROM tantsou)
   AND data.population.apparent >= 1000
   AND state = 'full'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 ```
 
@@ -132,6 +134,7 @@ WHERE type = 'being'
   AND data.culture = 'thalorna-note-lore-tantsouclt'
   AND subType IN ('npc', 'character')
   AND state = 'full'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 

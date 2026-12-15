@@ -53,6 +53,7 @@ SELECT c.address.slug AS _ref,
 FROM notes c
 WHERE c.type = 'place'
   AND list_contains(c.tags, 'continent')
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ORDER BY c.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -69,6 +70,7 @@ FROM notes
 WHERE type = 'place'
   AND subType IN ('world', 'celestial')
   AND shortcode <> 'worldthlrn'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY subType DESC, nameSort COLLATE NOACCENT.NOCASE
 ```
 

@@ -31,6 +31,7 @@ SELECT address.slug    AS _ref,
 FROM notes
 WHERE type = 'being'
   AND list_contains(tags, 'heroes-of-asguard')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -45,6 +46,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type <> 'being'
   AND list_contains(tags, 'heroes-of-asguard')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY nameSort COLLATE NOACCENT.NOCASE
 ```
 

@@ -26,6 +26,7 @@ SELECT coalesce(data.material, 'Other') AS _section,
 FROM notes
 WHERE type = 'armorgear'
   AND data.kind IS DISTINCT FROM 'clothing'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY _section COLLATE NOACCENT.NOCASE, name.full COLLATE NOACCENT.NOCASE
 ```
 
@@ -41,6 +42,7 @@ SELECT coalesce(data.material, 'Other') AS _section,
 FROM notes
 WHERE type = 'armorgear'
   AND data.kind = 'clothing'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY _section COLLATE NOACCENT.NOCASE, name.full COLLATE NOACCENT.NOCASE
 ```
 

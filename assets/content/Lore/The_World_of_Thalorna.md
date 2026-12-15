@@ -46,6 +46,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'place'
   AND list_contains(tags, 'continent')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -80,7 +81,7 @@ SELECT address.slug AS _ref,
        name.full    AS "Pantheon",
        description  AS "Overview"
 FROM notes
-WHERE list_contains(tags, 'pantheon')
+WHERE list_contains(tags, 'pantheon') AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -101,7 +102,7 @@ SELECT address.slug AS _ref,
        name.full    AS "Company",
        description  AS "Overview"
 FROM notes
-WHERE list_contains(tags, 'company')
+WHERE list_contains(tags, 'company') AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -114,7 +115,7 @@ SELECT address.slug AS _ref,
        name.full    AS "Organization",
        description  AS "Overview"
 FROM notes
-WHERE list_contains(tags, 'organization')
+WHERE list_contains(tags, 'organization') AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 

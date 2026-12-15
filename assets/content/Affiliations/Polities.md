@@ -37,12 +37,12 @@ Each polity is listed under every land where its seat, its range or a place it g
 WITH RECURSIVE edges(child, parent) AS (
   SELECT c.address.canonical, unnest(c.data.parents)
   FROM notes c
-  WHERE c.type = 'place'
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 up(start, addr, depth) AS (
   SELECT p.address.canonical, p.address.canonical, 0
   FROM notes p
-  WHERE p.type = 'place'
+  WHERE p.type = 'place' AND NOT list_contains(coalesce(p.tags, []), 'gm')
   UNION
   SELECT up.start, edges.parent, up.depth + 1
   FROM up
@@ -76,7 +76,7 @@ members(land, label, ord, link, continent, region) AS (
 located(place, label, ord) AS (
   SELECT up.start, m.label, m.ord
   FROM up
-  JOIN notes r ON r.address.canonical = up.addr AND r.type = 'place'
+  JOIN notes r ON r.address.canonical = up.addr AND r.type = 'place' AND NOT list_contains(coalesce(r.tags, []), 'gm')
   JOIN members m ON m.region = r.shortcode
   QUALIFY row_number() OVER (PARTITION BY up.start ORDER BY up.depth) = 1
 ),
@@ -85,16 +85,19 @@ grounds(polity, place) AS (
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
+    AND NOT list_contains(coalesce(p.tags, []), 'gm')
   UNION
   SELECT p.address.canonical, unnest(p.data.range)
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
+    AND NOT list_contains(coalesce(p.tags, []), 'gm')
   UNION
   SELECT g.data.government, g.address.canonical
   FROM notes g
   WHERE g.type = 'place'
     AND g.data.government IS NOT NULL
+    AND NOT list_contains(coalesce(g.tags, []), 'gm')
 ),
 placed(polity, label, ord) AS (
   SELECT DISTINCT grounds.polity, located.label, located.ord
@@ -108,9 +111,10 @@ SELECT p.address.slug AS _ref,
        p.description AS "What it is"
 FROM notes p
 LEFT JOIN placed ON placed.polity = p.address.canonical
-LEFT JOIN notes c ON c.address.canonical = p.data.culture
+LEFT JOIN notes c ON c.address.canonical = p.data.culture AND NOT list_contains(coalesce(c.tags, []), 'gm')
 WHERE p.type = 'affiliation'
   AND p.subType = 'polity'
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ORDER BY placed.ord NULLS LAST, p.nameSort COLLATE NOACCENT.NOCASE
 ```
 

@@ -124,6 +124,7 @@ FROM notes
 WHERE type = 'place'
   AND subType = 'feature'
   AND list_contains(data.parents, 'thalorna-note-place-graznmntns')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -137,6 +138,7 @@ FROM notes
 WHERE type = 'place'
   AND subType = 'site'
   AND list_contains(data.parents, 'thalorna-note-place-graznmntns')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 

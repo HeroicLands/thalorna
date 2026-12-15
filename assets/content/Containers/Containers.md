@@ -21,7 +21,7 @@ SELECT address.slug           AS _ref,
        data.weight            AS "Weight",
        description            AS "Description"
 FROM notes
-WHERE type = 'containergear'
+WHERE type = 'containergear' AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOACCENT.NOCASE
 ```
 

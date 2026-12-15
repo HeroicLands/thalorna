@@ -38,6 +38,7 @@ FROM notes
 WHERE type = 'trauma'
   AND subType IN ('fatigue', 'physcond')
   AND data.category IN ('fatigue', 'physprivations')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY CASE data.category WHEN 'fatigue' THEN 1 ELSE 2 END,
          nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -58,6 +59,7 @@ FROM notes
 WHERE type = 'trauma'
   AND subType = 'physcond'
   AND data.category IN ('physdisability', 'physfeature')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY CASE data.category WHEN 'physdisability' THEN 1 ELSE 2 END,
          nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -79,6 +81,7 @@ FROM notes
 WHERE type = 'trauma'
   AND subType IN ('fear', 'psycond')
   AND data.category IN ('phobias', 'psybehavior', 'psypsychosis')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY CASE data.category WHEN 'phobias' THEN 1 WHEN 'psybehavior' THEN 2 ELSE 3 END,
          nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -97,6 +100,7 @@ WHERE type = 'trauma'
   AND ( (subType IN ('fatigue', 'physcond') AND data.category IN ('fatigue', 'physprivations'))
      OR (subType = 'physcond' AND data.category IN ('physdisability', 'physfeature'))
      OR (subType IN ('fear', 'psycond') AND data.category IN ('phobias', 'psybehavior', 'psypsychosis')) ) IS NOT TRUE
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY _section COLLATE NOACCENT.NOCASE,
          nameSort COLLATE NOACCENT.NOCASE
 ```

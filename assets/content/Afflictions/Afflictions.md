@@ -24,6 +24,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'affliction'
   AND subType = 'disease'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -36,6 +37,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'affliction'
   AND subType = 'poisontoxin'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -48,6 +50,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'trauma'
   AND data.category = 'physprivations'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -63,6 +66,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'trauma'
   AND subType = 'fatigue'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -75,6 +79,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'trauma'
   AND subType = 'fear'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -87,5 +92,6 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'trauma'
   AND subType = 'psycond'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```

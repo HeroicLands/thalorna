@@ -95,7 +95,7 @@ polities AS (
   SELECT n.data.packFolder AS folder, n.name.full AS polity,
          n.data.governance.ranks AS ranks
   FROM notes n
-  WHERE n.type = 'affiliation' AND n.subType = 'polity'
+  WHERE n.type = 'affiliation' AND n.subType = 'polity' AND NOT list_contains(coalesce(n.tags, []), 'gm')
 ),
 peoples AS (
   SELECT o.people, p.polity, p.ranks
@@ -112,7 +112,7 @@ SELECT min(lr.address.slug)                   AS _ref,
            r.description
        )                                       AS "What it is"
 FROM peoples p, unnest(p.ranks) AS t(r)
-LEFT JOIN notes lr ON concat(lr.package, '-note-', lr.type, '-', lr.shortcode) = r.lore
+LEFT JOIN notes lr ON concat(lr.package, '-note-', lr.type, '-', lr.shortcode) = r.lore AND NOT list_contains(coalesce(lr.tags, []), 'gm')
 WHERE p.people IS NOT NULL
 GROUP BY p.people, r.level, r.title, "What it is"
 ORDER BY p.people, r.level, r.title COLLATE NOCASE, "Polities"
@@ -132,7 +132,7 @@ WITH bodies AS (
   SELECT n.subType, n.name.full AS body, n.data.packFolder AS folder,
          n.data.parents AS parents, n.data.governance.ranks AS ranks
   FROM notes n
-  WHERE n.type = 'affiliation'
+  WHERE n.type = 'affiliation' AND NOT list_contains(coalesce(n.tags, []), 'gm')
 ),
 homes AS (
   SELECT b.*,
@@ -141,6 +141,7 @@ homes AS (
            FROM notes h
            WHERE list_contains(b.parents,
                                concat(h.package, '-note-', h.type, '-', h.shortcode))
+             AND NOT list_contains(coalesce(h.tags, []), 'gm')
          )) AS home
   FROM bodies b
 ),
@@ -191,7 +192,7 @@ SELECT min(lr.address.slug)                   AS _ref,
            r.description
        )                                       AS "What it is"
 FROM traditions t, unnest(t.ranks) AS u(r)
-LEFT JOIN notes lr ON concat(lr.package, '-note-', lr.type, '-', lr.shortcode) = r.lore
+LEFT JOIN notes lr ON concat(lr.package, '-note-', lr.type, '-', lr.shortcode) = r.lore AND NOT list_contains(coalesce(lr.tags, []), 'gm')
 WHERE t.tradition IS NOT NULL
 GROUP BY t.tradition, r.level, r.title, "What it is"
 ORDER BY t.tradition, r.level, r.title COLLATE NOCASE, "Bodies"
@@ -255,7 +256,7 @@ WITH people_of(folder, people) AS (
 polities AS (
   SELECT n.data.packFolder AS folder, to_json(n.data.governance.offices) AS offices
   FROM notes n
-  WHERE n.type = 'affiliation' AND n.subType = 'polity'
+  WHERE n.type = 'affiliation' AND n.subType = 'polity' AND NOT list_contains(coalesce(n.tags, []), 'gm')
 ),
 peoples AS (
   SELECT o.people, p.offices

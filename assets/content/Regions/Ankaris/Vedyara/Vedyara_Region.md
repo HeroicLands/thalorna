@@ -151,6 +151,7 @@ FROM notes
 WHERE type = 'place'
   AND subType = 'region'
   AND list_contains(data.parents, 'thalorna-note-place-vedyarargn')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -164,6 +165,7 @@ FROM notes
 WHERE type = 'place'
   AND subType = 'settlement'
   AND list_contains(data.parents, 'thalorna-note-place-vedyarargn')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -177,6 +179,7 @@ FROM notes
 WHERE type = 'place'
   AND subType = 'site'
   AND list_contains(data.parents, 'thalorna-note-place-vedyarargn')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 

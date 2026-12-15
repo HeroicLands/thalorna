@@ -57,8 +57,10 @@ FROM notes a
 LEFT JOIN notes p
   ON p.address.canonical = a.data.parents[1]
  AND p.type = 'affiliation'
+ AND NOT list_contains(coalesce(p.tags, []), 'gm')
 WHERE a.type = 'affiliation'
   AND a.subType IN ('faithtradition', 'order')
+  AND NOT list_contains(coalesce(a.tags, []), 'gm')
 ORDER BY p.subType IN ('faithtradition', 'order') NULLS FIRST,
          _section COLLATE NOACCENT.NOCASE,
          a.nameSort COLLATE NOACCENT.NOCASE
@@ -75,6 +77,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'affiliation'
   AND subType = 'arcanetradition'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -89,6 +92,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'affiliation'
   AND subType = 'spirittradition'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -113,6 +117,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'affiliation'
   AND coalesce(subType, '') NOT IN ('faithtradition', 'order', 'arcanetradition', 'spirittradition', 'polity')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY CASE subType
            WHEN 'guild' THEN 1
            WHEN 'venture' THEN 2

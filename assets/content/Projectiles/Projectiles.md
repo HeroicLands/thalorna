@@ -28,7 +28,7 @@ SELECT CASE subType
        data.weight            AS "Weight",
        description            AS "Description"
 FROM notes
-WHERE type = 'projectilegear'
+WHERE type = 'projectilegear' AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY _section, name.full COLLATE NOCASE
 ```
 

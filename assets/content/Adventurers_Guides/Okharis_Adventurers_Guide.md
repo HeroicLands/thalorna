@@ -43,6 +43,7 @@ WHERE type = 'being'
   AND data.culture = 'thalorna-note-lore-okharinclt'
   AND subType IN ('npc', 'character')
   AND state = 'full'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 

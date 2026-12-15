@@ -24,4 +24,5 @@ SELECT address.slug                   AS _ref,
 FROM notes
 WHERE type = 'being'
   AND data.category = 'goblin'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ```

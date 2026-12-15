@@ -32,7 +32,7 @@ SELECT address.slug AS _ref,
          ELSE 'Other mysteries'
        END AS _section
 FROM notes
-WHERE type = 'mystery'
+WHERE type = 'mystery' AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY CASE subType WHEN 'birthsign' THEN 1 ELSE 2 END,
          nameSort COLLATE NOACCENT.NOCASE
 ```

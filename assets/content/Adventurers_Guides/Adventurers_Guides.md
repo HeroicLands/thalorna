@@ -45,11 +45,11 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'doc'
   AND subType = 'settingguide'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY nameSort COLLATE NOACCENT.NOCASE
 ```
 
 ## Elsewhere in Thalorna {#elsewhere}
 
-- [[doc-scenario|Adventures]]: campaign frames and adventures to run, gathered by the land they are set in.
 - [[doc-peoples|Peoples]]: the peoples, races and lineages of the world.
 - [[place-worldthlrn|The World of Thalorna]]: the shape of the world, its continents and its seas.

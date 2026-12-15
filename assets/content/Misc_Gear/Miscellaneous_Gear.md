@@ -29,6 +29,7 @@ SELECT upper(left(data.category, 1)) || substr(data.category, 2)
 FROM notes
 WHERE type = 'miscgear'
   AND data.category IS NOT NULL
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY _section COLLATE NOACCENT.NOCASE, name.full COLLATE NOACCENT.NOCASE
 ```
 
@@ -58,6 +59,7 @@ SELECT CASE replace(data.packFolder, 'thalorna-none-folder-', '')
 FROM notes
 WHERE type = 'miscgear'
   AND data.category IS NULL
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY _section = 'Other named gear', _section COLLATE NOACCENT.NOCASE,
          name.full COLLATE NOACCENT.NOCASE
 ```

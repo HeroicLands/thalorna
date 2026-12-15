@@ -30,6 +30,7 @@ WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'petition'
   AND shortcode <> 'bespokepetition'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -50,6 +51,7 @@ WHERE type = 'mysticalability'
   AND shortcode <> 'composedform'
   AND NOT list_contains(tags, 'lekhau-restricted')
   AND data.assocAffiliation <> 'thalorna-note-affiliation-garzelgut'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
 ```
 
@@ -66,6 +68,7 @@ WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'lekhau'
   AND list_contains(tags, 'lekhau-restricted')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
 ```
 
@@ -83,6 +86,7 @@ WHERE type = 'mysticalability'
   AND sohl.system.assocSkillCode = 'lekhau'
   AND data.assocAffiliation = 'thalorna-note-affiliation-garzelgut'
   AND NOT list_contains(tags, 'lekhau-restricted')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
 ```
 
@@ -96,6 +100,7 @@ FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'hidalis'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -109,6 +114,7 @@ FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'kentra'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -122,6 +128,7 @@ FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'neumenos'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -135,6 +142,7 @@ FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'fisera'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -148,6 +156,7 @@ FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'pirethos'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -161,6 +170,7 @@ FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'sideris'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -174,6 +184,7 @@ FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'arcaneincantation'
   AND sohl.system.assocSkillCode = 'zefaris'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -186,6 +197,7 @@ SELECT address.slug AS _ref,
 FROM entries
 WHERE type = 'mysticalability'
   AND subType = 'arcanetalent'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -198,6 +210,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'shamanicrite'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -212,6 +225,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'mysticalability'
   AND list_contains(tags, 'itsani-day-working')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -224,6 +238,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'ritualaction'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -236,6 +251,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'spiritaction'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -248,6 +264,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'spiritpower'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -260,6 +277,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'benediction'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -272,6 +290,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'divinedevotion'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -284,6 +303,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'spirittalent'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -296,6 +316,7 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'alchemy'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -308,5 +329,6 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'mysticalability'
   AND subType = 'divination'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```

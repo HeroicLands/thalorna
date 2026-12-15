@@ -95,6 +95,7 @@ WHERE type = 'place'
   AND subType = 'settlement'
   AND data.culture = 'thalorna-note-lore-vylarianclt'
   AND data.population.apparent >= 9000
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 ```
 
@@ -131,6 +132,7 @@ WHERE type = 'being'
   AND data.culture = 'thalorna-note-lore-vylarianclt'
   AND subType IN ('npc', 'character')
   AND state = 'full'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 

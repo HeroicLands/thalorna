@@ -42,6 +42,7 @@ FROM notes
 WHERE type = 'affiliation'
   AND subType = 'governmental'
   AND data.culture = 'thalorna-note-lore-khelathiclt'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -111,6 +112,7 @@ WHERE type = 'place'
   AND subType = 'settlement'
   AND data.culture = 'thalorna-note-lore-khelathiclt'
   AND data.population.apparent >= 20000
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 ```
 
@@ -148,6 +150,7 @@ FROM notes
 WHERE type = 'affiliation'
   AND subType IN ('guild', 'order')
   AND (name.full LIKE 'Lin''%' OR name.full LIKE 'Lem''%')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -160,6 +163,7 @@ FROM notes
 WHERE type = 'affiliation'
   AND subType = 'lineage'
   AND data.culture = 'thalorna-note-lore-khelathiclt'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
@@ -176,6 +180,7 @@ WHERE type = 'being'
   AND data.culture = 'thalorna-note-lore-khelathiclt'
   AND subType IN ('npc', 'character')
   AND state = 'full'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 

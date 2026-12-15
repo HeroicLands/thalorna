@@ -42,6 +42,7 @@ The eight domains are the great lords' own. Their castle towns and the capital a
 WITH RECURSIVE edges(parent, place) AS (
   SELECT unnest(n.data.parents), n.address.canonical
   FROM notes n
+  WHERE NOT list_contains(coalesce(n.tags, []), 'gm')
 ),
 jenchai(place) AS (
   SELECT 'thalorna-note-place-jenchairgn'
@@ -59,6 +60,7 @@ WHERE type = 'place'
   AND address.canonical IN (SELECT place FROM jenchai)
   AND data.population.apparent >= 1000
   AND state = 'full'
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 ```
 
@@ -73,6 +75,7 @@ WHERE type = 'affiliation'
   AND subType = 'polity'
   AND data.culture = 'thalorna-note-lore-jenchaiclt'
   AND list_contains(data.parents, 'thalorna-note-affiliation-jenchaiempr')
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 ```
 
@@ -129,6 +132,7 @@ WHERE type = 'being'
   AND data.born IS NOT NULL
   AND state = 'full'
   AND data.died IS NULL
+  AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY name.full COLLATE NOCASE
 ```
 
