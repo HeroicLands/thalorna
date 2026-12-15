@@ -12,6 +12,7 @@ data: {banner: packagebuild-none-image-mysticalabilitybnr}
 
 Arcane incantations are divided by tradition.
 
+- [[lore-khelunulekha|Khelunu Lekhau]]
 - [[lore-wanduo|Wandwo]]
 - [[affiliation-zemorhodhis|Zemor Hodhis]]
 
@@ -29,6 +30,59 @@ WHERE type = 'mysticalability'
   AND sohl.system.assocSkillCode = 'petition'
   AND shortcode <> 'bespokepetition'
 ORDER BY name.full COLLATE NOCASE
+```
+
+### Khelunu Lekhau
+
+The Khelathi forms are spoken or set down with [[skill-lekhau|Lekhau]], and the House of the [[lore-khelunulekha|Khelunu Lekhau]] a lekhau belongs to decides which of them are lawfully theirs to set. A form written for one case is [[mysticalability-composedform|A Composed Form]].
+
+#### Standing Forms
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Name",
+       description  AS "Description"
+FROM notes
+WHERE type = 'mysticalability'
+  AND subType = 'arcaneincantation'
+  AND sohl.system.assocSkillCode = 'lekhau'
+  AND shortcode <> 'composedform'
+  AND NOT list_contains(tags, 'lekhau-restricted')
+  AND data.assocAffiliation <> 'thalorna-note-affiliation-garzelgut'
+ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
+```
+
+#### Restricted Forms
+
+A restricted form is held by the Khel-Gebu, and setting one lawfully needs the named assent of a Wer Khel-Gebu, recorded at [[place-khelunu|Khelunu]]. Plague of the Red Land is taught and never lawfully worked, and no named assent makes a setting of it lawful. Rot of the Seventh Day is a form of [[lore-zelgut|Zelgút]] with a lawful use, and it is listed here.
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Name",
+       description  AS "Description"
+FROM notes
+WHERE type = 'mysticalability'
+  AND subType = 'arcaneincantation'
+  AND sohl.system.assocSkillCode = 'lekhau'
+  AND list_contains(tags, 'lekhau-restricted')
+ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
+```
+
+#### Forms of Zelgút
+
+The forms of [[lore-zelgut|Zelgút]] listed here are taught so that the realm can ward against them, and working any of them is a capital matter.
+
+```sql
+SELECT address.slug AS _ref,
+       name.full    AS "Name",
+       description  AS "Description"
+FROM notes
+WHERE type = 'mysticalability'
+  AND subType = 'arcaneincantation'
+  AND sohl.system.assocSkillCode = 'lekhau'
+  AND data.assocAffiliation = 'thalorna-note-affiliation-garzelgut'
+  AND NOT list_contains(tags, 'lekhau-restricted')
+ORDER BY sohl.system.levelBase, name.full COLLATE NOCASE
 ```
 
 ### Incantation Hidalis
