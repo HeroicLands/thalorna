@@ -157,3 +157,12 @@ The [[lore-flktalimari|Talimari]] keep the waters of Kì'ìch'chik as they keep 
 
 [[place-xelemixbalrgn|Shelem Ish'bal]]
 : The forsaken southern wastes
+
+[[place-worldthlrn|The World of Thalorna]]
+: world overview
+
+[[doc-continents|Continents]]
+: every continent and the lands it holds
+
+[[doc-regions|Regions]], [[doc-setlements|Settlements]], [[doc-locations|Locations]]
+: every region, settlement and location of the world, under the land it lies in

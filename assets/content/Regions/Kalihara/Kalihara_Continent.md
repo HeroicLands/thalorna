@@ -127,3 +127,9 @@ Ankarian contact with Kalihara is commercially significant and culturally thin: 
 
 [[place-worldthlrn|The World of Thalorna]]
 : world overview
+
+[[doc-continents|Continents]]
+: every continent and the lands it holds
+
+[[doc-regions|Regions]], [[doc-setlements|Settlements]], [[doc-locations|Locations]]
+: every region, settlement and location of the world, under the land it lies in

@@ -42,3 +42,9 @@ ORDER BY name.full COLLATE NOCASE
 
 [[place-isrncntnnt|Iseron Continent]]
 : Southern neighbor, the frozen continent
+
+[[doc-continents|Continents]]
+: every continent and the lands it holds
+
+[[doc-regions|Regions]], [[doc-setlements|Settlements]], [[doc-locations|Locations]]
+: every region, settlement and location of the world, under the land it lies in

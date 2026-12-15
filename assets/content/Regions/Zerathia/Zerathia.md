@@ -118,3 +118,9 @@ Beyond the Vilérian Sea, Zerathia's contact with the rest of Thalorna is thin. 
 
 [[place-venariasea|Venaria Sea]]
 : the sea on the astrologers' pilgrim road
+
+[[doc-continents|Continents]]
+: every continent and the lands it holds
+
+[[doc-regions|Regions]], [[doc-setlements|Settlements]], [[doc-locations|Locations]]
+: every region, settlement and location of the world, under the land it lies in

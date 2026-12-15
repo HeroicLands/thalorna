@@ -61,3 +61,9 @@ The ruins are what draw the occasional expedition south.
 
 [[lore-flksenali|Senali]], [[lore-flkkhazar|Khazari]]
 : Elder Races, whose relationship (if any) to the Iseronian ruins is unknown
+
+[[doc-continents|Continents]]
+: every continent and the lands it holds
+
+[[doc-regions|Regions]], [[doc-setlements|Settlements]], [[doc-locations|Locations]]
+: every region, settlement and location of the world, under the land it lies in
