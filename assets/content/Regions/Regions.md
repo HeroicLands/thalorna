@@ -4,7 +4,7 @@ name: {full: Regions}
 type: doc
 subType: reference
 description: Every region of Thalorna, from the great lands of each continent to the provinces, valleys, mountains and seas within them, grouped by continent and land.
-tags: [draft]
+tags: []
 data: {banner: regionbnr}
 ---
 

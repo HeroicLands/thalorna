@@ -4,7 +4,7 @@ name: {full: Continents}
 type: doc
 subType: reference
 description: The continents of Thalorna, each with its lands, its population and a line on what it is, where to start among them, and the other worlds the traditions name.
-tags: [draft]
+tags: []
 data: {banner: continentbnr}
 ---
 

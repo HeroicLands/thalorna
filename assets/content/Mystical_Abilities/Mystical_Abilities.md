@@ -4,7 +4,7 @@ name: {full: Mystical Abilities}
 type: doc
 subType: reference
 description: Magical and supernatural powers.
-tags: [draft]
+tags: []
 data: {banner: packagebuild-none-image-mysticalabilitybnr}
 ---
 

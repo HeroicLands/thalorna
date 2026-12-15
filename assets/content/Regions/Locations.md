@@ -4,7 +4,7 @@ name: {full: Locations}
 type: doc
 subType: reference
 description: Every ruin, landmark, building, natural feature and road of Thalorna, under the land it lies in.
-tags: [draft]
+tags: []
 data: {banner: sitebnr}
 ---
 

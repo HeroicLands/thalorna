@@ -4,7 +4,7 @@ name: {full: Adventures}
 type: doc
 subType: reference
 description: The hub for Thalorna's playable adventures and campaign frames, grouped by land, with a start-here five.
-tags: [draft, gm]
+tags: [gm]
 data: {banner: null}
 ---
 
