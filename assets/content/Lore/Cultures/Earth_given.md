@@ -163,6 +163,12 @@ The bands' thoughtful members argue about one blind spot more than any other. A 
 [[lore-bloodfield|Blood-fields]]
 : what the unburned dead leave behind
 
+[[lore-flravedyara|Flora of Vedyara]]
+: the resin tree of the grave-lines and the bark the bands strip
+
+[[concoctiongear-pilgrimresin|Pilgrim Resin]]
+: the resin the bands gather for the license
+
 ## Glossary {#glossary}
 
 The Earth-given tongue is unwritten, and the terms of this glossary are the renderings the margin uses for them. Every other Vedyari word is in the [[lore-vedyariclt#glossary|Vedyari glossary]].

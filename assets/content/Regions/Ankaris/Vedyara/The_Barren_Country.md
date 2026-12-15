@@ -103,3 +103,6 @@ The query names the settlements of the plateau. A herd walks between wells for m
 [[place-gajastal|The Elephant Ground]]
 
 [[place-shunyakupa|The Empty Well]]
+
+[[lore-wellwhite|Well-White]]
+: the crust that grows on the well rims

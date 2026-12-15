@@ -226,6 +226,9 @@ The sin is the sale of the road. The Osket remember in detail the two occasions 
 [[miscgear-guidecord|The Guide-Cord]]
 : the knotted route-record
 
+[[concoctiongear-rockcushsmoke|Rock-Cushion Smoke]]
+: the cushion burned against fleas and lice in the winter houses
+
 ## Glossary {#glossary}
 
 The full dictionary is in the [[skill-osketlng#lexicon|Osket Language note]].

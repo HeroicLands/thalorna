@@ -27,3 +27,11 @@ Among the apothecaries of the [[place-vedyarargn|Vedyara Region]], the shrena ha
 :::secret {title="What the Game Master knows"}
 Chandratar does sell it, and three draughts have gone to [Sandvi]{.name data-type="being/npc"} of the great house [Velyara]{.name data-type="affiliation/lineage"}.
 :::
+
+## See Also {#see-also}
+
+[[place-vyalendraland|Vyalendra Land]]
+: the indigo valleys whose vats it is distilled from
+
+[[concoctiongear-indigocoolslv|Indigo Cooling Salve]]
+: the burn salve made from the clear upper water of the same vats

@@ -109,3 +109,12 @@ The query names the settlements of the forest country. A gathering group moves w
 
 [[scenario-kptdeadsorhupur|A Lamp Offered by Dry Hands]]{.show}
 : a scenario set here
+
+[[lore-flravedyara|Flora of Vedyara]]
+: the resin and bark trees the gatherers take from
+
+[[concoctiongear-pilgrimresin|Pilgrim Resin]]
+: the estate resin that the hostels burn
+
+[[concoctiongear-fluxbark|Flux Bark]]
+: one of the medicinal barks the forest sends down

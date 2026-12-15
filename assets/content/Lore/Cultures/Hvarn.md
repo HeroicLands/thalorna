@@ -216,6 +216,9 @@ The sin is the Unhoused. A person put out of the winter house for a fault the co
 [[place-ushtraber|Ushtra-ber]]
 : the lowland city where the hearths buy grain in autumn
 
+[[concoctiongear-rockcushsmoke|Rock-Cushion Smoke]]
+: the cushion burned against fleas and lice in the long house
+
 ## Glossary {#glossary}
 
 The full dictionary is in the [[skill-hvarnlng#lexicon|Hvarn Language note]].

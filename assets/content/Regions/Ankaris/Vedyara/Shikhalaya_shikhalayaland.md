@@ -91,3 +91,6 @@ The terrain limits highland farming. The great terraced fields of the lower vall
 
 [[affiliation-osketguides|The Osket]]
 : The guides who take every caravan over
+
+[[concoctiongear-splintmossplr|Splint-Moss Plaster]]
+: the moss cast the highland healers pack round a broken limb

@@ -77,3 +77,6 @@ What leaves is cloth, and it leaves by water. The river road down to the coast i
 
 [[affiliation-dnrktjnpd|Danurkot Janpoda]]
 : where the commander of the city watch is always found
+
+[[concoctiongear-indigocoolslv|Indigo Cooling Salve]]
+: the dye-villages' burn salve from spent vats

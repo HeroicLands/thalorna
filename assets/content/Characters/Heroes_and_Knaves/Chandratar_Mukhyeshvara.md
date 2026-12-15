@@ -452,7 +452,7 @@ Chandratar is a man of 5'7" and medium build, tawny-skinned, with graying dark b
 
 ## The Apothecary of Rajepur
 
-Chandratar was born to a Danhija family of the merchant shrena in [[place-rajepur|Rajepur]] and apprenticed as a boy under [Shimri Dormendra]{.name data-type="being/npc"}, who taught him which herbs heal, which kill and how the two kinds work together. He rose quickly in the apothecaries' shrena of the towns of [[place-mahanodi|the Mahanodi]], and for twenty years his remedies have been the ones the temple infirmary asks for first. At the [Spring Festival of Vyalendra]{.name data-type="lore/gathering"}, when the town takes eight times its own number in pilgrims, his shop is the first place a hostel keeper sends a feverish stranger.
+Chandratar was born to a Danhija family of the merchant shrena in [[place-rajepur|Rajepur]] and apprenticed as a boy under [Shimri Dormendra]{.name data-type="being/npc"}, who taught him which herbs heal, which kill and how the two kinds work together. He rose quickly in the apothecaries' shrena of the towns of [[place-mahanodi|the Mahanodi]], and for twenty years his remedies have been the ones the temple infirmary asks for first. At the [Spring Festival of Vyalendra]{.name data-type="lore/gathering"}, when the town takes eight times its own number in pilgrims, his shop is the first place a hostel keeper sends a feverish stranger. For fevers his shop sells the [[concoctiongear-rajepurfvrpl|Rajepur Fever Pill]], which the shrena apothecaries of the Mahanodi roll from flux bark and pilgrim resin.
 
 Rajepur keeps no garrison and no armory, and its watch is twelve men who lock the granary at night. A death in the town goes to the sabhra, and the sabhra has no one to send but the people it already knows.
 

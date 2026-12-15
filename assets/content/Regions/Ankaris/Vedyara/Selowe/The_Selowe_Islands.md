@@ -112,3 +112,6 @@ The Selowe say their first canoes came out of the sunrise and found every island
 
 [[lore-flktalimari|Talimari Folk]]
 : the people of the water, whose ocean bands cross the islands
+
+[[concoctiongear-coralcutwash|Coral-Cut Wash]]
+: the shrub sap poured into reef cuts
