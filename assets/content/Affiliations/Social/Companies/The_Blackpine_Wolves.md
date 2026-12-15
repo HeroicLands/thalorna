@@ -38,13 +38,13 @@ data:
 sohl: {system: {commonSkills: []}}
 ---
 
-The Blackpine Wolves are a small, vicious band of road bandits who prey on travelers along the crumbling old Vilérian trade road that threads through the dark pine forests of [[place-vrystwald|Vristwald]]. They are not a disciplined military company or a romantic band of outlaws—they are desperate, violent men and one very dangerous woman, held together by fear of their leader and the absence of better options.
+The Blackpine Wolves are a small, vicious band of road bandits who prey on travelers along the crumbling old Vilérian trade road that threads through the dark pine forests of [[place-vrystwald|Vristwald]]. They are six desperate, violent people, five men and one very dangerous woman, held together by fear of their leader and the absence of better options, and no oath, discipline or cause binds them.
 
 ## Organization
 
 The gang is led by [[being-dagulfvthr|Dagbán ira Vethar wur Thrareth]], a [[lore-varokhiclt|Varokh]] runaway serf with a cruel streak and a gift for ambush. He rules through unpredictability and sudden violence, rewarding loyalty one day and punishing imagined slights the next. There is no formal hierarchy below him, though [[being-thrwldhldskrn|Thrawald ira Hildskorn wur Thrastein]] is a de facto second-in-command by virtue of seniority and sheer physical size.
 
-The current membership stands at six:
+Every member but Vandarik was driven to the road by the Empire's failures. The six are:
 
 [[being-dagulfvthr|Dagbán]]
 : Balthár. Former shepherd turned brigand. Cold, watchful, and feared.
@@ -78,9 +78,9 @@ Resistance is met with swift, overwhelming violence. Compliance is met with robb
 
 Stolen goods are fenced through contacts Vandarik maintains in border towns, at a fraction of their value.
 
-## Internal Tensions
+## Internal Tensions {#present}
 
-The Blackpine Wolves are not a stable organization. Several fault lines threaten to tear the gang apart:
+The gang is coming apart along five lines:
 
 - **Dagbán's paranoia** is worsening. He suspects betrayal from every direction and has become more erratic in his punishments.
 - **Skathilda's ambition** is poorly concealed. She is smarter, faster, and more ruthless than Dagbán, and everyone knows it—including Dagbán.
@@ -88,14 +88,13 @@ The Blackpine Wolves are not a stable organization. Several fault lines threaten
 - **Brunjár's conscience** makes him a liability. He has shown mercy to captives and may eventually break under the weight of his guilt.
 - **Hrodar's vendetta** against the empire could lead him into reckless action that exposes the gang.
 
-Only Thrawald is stable—because he doesn't care enough about anything to cause trouble.
+Only Thrawald is stable, because he does not care enough about anything to cause trouble.
 
-## Using the Blackpine Wolves
+## Hooks {#hooks}
 
-The gang works best as a recurring low-level threat for parties traveling through Vristwald. They can serve as:
+The gang is a recurring threat on the road for a party traveling through Vristwald.
 
-- A straightforward combat encounter (road ambush)
-- A moral dilemma (Brunjár's guilt, Skathilda's offer to betray the gang)
-- A source of information about the Vristwald interior (captured or cooperative members)
-- A complication in larger plots (the gang's activities draw unwanted attention to the area)
-- An object lesson in what happens to people ground down by imperial exploitation (every member of the gang except Vandarik was driven to banditry by the empire's failures)
+- **Both sides of the road.** A caravan [[being-vndrcgrwld|Vandarik]] has scouted in a border tavern meets felled trees and [[being-dagulfvthr|Dagbán]]'s ambush from both sides at once.
+- **Skathilda's offer.** [[being-skthldfrdbn|Skathilda]] offers to betray the gang to a party that can rid her of Dagbán.
+- **The reluctant lookout.** [[being-brunjarskathhel|Brunjár]] has spared captives before, and taken or persuaded he can tell a party what the gang knows of the Vristwald interior.
+- **Hrodar's war.** [[being-hrodrrnthl|Hrodar]]'s vendetta against the Empire draws attention to the stretch of road, and the trouble falls on whoever is traveling it.

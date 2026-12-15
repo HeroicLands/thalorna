@@ -20,11 +20,11 @@ data:
 
 Thornwald is where eastern [[place-vrystwald|Vristwald]] meets [[place-velanthrgn|Velanthia]]. Forest gives way to the grain belt by degrees, while a political frontier runs through landings and villages whose families have long traded and married across it. This is the forest's most permeable contact with a settled neighbor. A [[lore-varokhiclt|Varokh]] trader can know a Velanthian river market well and still owe no obedience to its prince.
 
-[[place-thornhaven|Thornhaven]] shows the mixture plainly: its people share work and kin with the river folk beyond the line, while its own three elders must decide which bargains serve the village. River traffic carries goods in both directions. The further a traveler follows the water, the less useful a simple division between forest village and grain country becomes.
+[[place-thornhaven|Thornhaven]] shows the mixture plainly: its people share work and kin with the river folk beyond the line, while its own three elders must decide which bargains serve the village. River traffic carries goods in both directions, and along the water the line between forest village and grain country blurs.
 
 ## The Present {#present}
 
-Traders and families cross the frontier at the landings and villages, and a Varokh trader can know a Velanthian market well and still owe its prince nothing. [[place-thornhaven|Thornhaven]]'s three elders decide which bargains serve the village. At [[place-thornryth|Thornreth]] the gate is broad and guarded for Velanthian wagons, at [[place-frithhaven|Frithhaven]] the lake inlet shelters boats of both peoples under a truce, and at [[place-vethholt|Vethholt]] the Shaman reads the owls before anyone crosses the ford.
+Traders and families cross the frontier at the landings and villages, and a Varokh trader can know a Velanthian market well and still owe its prince nothing. [[place-thornhaven|Thornhaven]]'s three elders decide which bargains serve the village. The heir of [[place-brvvsh|Brevavesh]] wants the half-burned fort at Theodburg held again with a forest war-band in it, and his agents are asking which village would send one ([[lore-princesfort|The Prince's Fort]]). At [[place-thornryth|Thornreth]] the gate is broad and guarded for Velanthian wagons, at [[place-frithhaven|Frithhaven]] the lake inlet shelters boats of both peoples under a truce, and at [[place-vethholt|Vethholt]] the Shaman reads the owls before anyone crosses the ford.
 
 ## See Also {#see-also}
 

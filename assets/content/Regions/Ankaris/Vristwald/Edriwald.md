@@ -25,7 +25,7 @@ The conflict here concerns sacred ground. [[affiliation-alndnwrdns|Áelendan War
 
 ## The Present {#present}
 
-A party following the bay learns at each landing whose claim its path crosses. The [[affiliation-alndnwrdns|Áelendan Wardens]] keep [[lore-varokhiclt|Varokh]] parties out of the places they guard, and no village council in Edriwald binds the rest of Vristwald to an answer. At Edrihaven, [[place-eichholt|Eichholt]] and [[place-thalgrund|Thalgrund]] the village elders argue their own quarrels, and the Morthal Watch keeps counting what crosses at its causeway on the bay road.
+At [[place-edrihaven|Edrihaven]] the way to the shore now crosses the village grove and passes the Listening Water, where the Áelendan Wardens have warned three parties of strangers this year, and the village's elders cannot agree whether to keep the path open. [[place-eichholt|Eichholt]] and [[place-thalgrund|Thalgrund]] have their own quarrels, and the Morthal Watch keeps counting what crosses at its causeway on the bay road.
 
 ## See Also {#see-also}
 

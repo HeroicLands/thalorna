@@ -84,7 +84,7 @@ sohl: {system: {commonSkills: [varokhlng]}}
 
 ## Overview {#overview}
 
-The Vristwald Tribes are the [[lore-varokhiclt|Varokh]] clans and villages of the dense forests between the [[lore-nordheimnclt|Nordmen]] kingdoms to the north and the [[affiliation-vylarinmpr|Vilérian Empire]] to the south. They share a language and a fierce commitment to their ancestral forests, but distrust other tribes and fight among themselves. This name gathers a people, not a government over them.
+The Vristwald Tribes are the [[lore-varokhiclt|Varokh]] clans and villages of the dense forests between the [[lore-nordheimnclt|Nordmen]] kingdoms to the north and the [[affiliation-vylarinmpr|Vilérian Empire]] to the south. They share a language, a forest and a way of governing each village by three elders, and they distrust and often fight one another. The name gathers a people; no government stands over them, and a common War Chief is raised only for a danger several villages must meet together.
 
 ## Government {#how-it-is-ruled}
 
@@ -96,13 +96,13 @@ Nothing solidly organized sits above a village. Varokh generally distrust other 
 
 ## The Present {#present}
 
-The villages govern themselves, each by its own council of three elders, and no village answers to another. A joint response happens only when danger presses several villages at once: their elders agree, acclaim a common War Chief and call a muster, and the muster ends with the danger. Between those times the market at [[place-waldburg|Waldburg]] runs on custom and mutual interest, goods move by barter and clan credit, and coin changes hands only in Vilérian money.
+Each village meets its own trouble under its own three seats. On the western bay [[affiliation-sonsmuspell|the Sons of Eldheim]] burn villages, and Nordheim settlers hold an [Eichthúl]{.name data-type="affiliation/lineage"} grove at the Posts at Hrindstead. Along the [[place-moldunriver|Moldún]] an imperial logging camp fells trees the Garskald hold sacred, and [Grimhelm ira Garskald]{.name data-type="being/npc"}, War Chief of their village, cannot afford a quarrel with the Empire. In [[place-skathwald|Skathwald]] the villages keep their watches against Grukar incursions that come in small numbers and never stop. The fur and thrall trade goes down the rivers to the market at [[place-waldburg|Waldburg]], which runs on custom and each party's interest.
 
 ## Character
 
 The Varokh descend from the [[lore-pelwarpepl|Pelwar]], the stock the Vilérians, the Élavendri and the Nordmen also come from, and from the [Varkhad]{.name data-type="lore/folk"} who took the forest from them two thousand years ago. The Varokh, however, never settled into cities or kingdoms. They remained in the forests, living as hunters, herders, and seasonal farmers in the clearings.
 
-The [[place-vrystwald|Vristwald]]'s frontier with [[affiliation-provncmktr|Moktur province]] is the Vilérian Empire's most persistent military problem. Varokh raiding parties strike south into imperial territory for cattle, weapons, and slaves, then disappear back into forests that the legions cannot effectively patrol. The empire has tried everything—punitive expeditions, frontier forts, alliances with friendly chiefs, resettlement schemes—but the forest always wins.
+The [[place-vrystwald|Vristwald]]'s frontier with [[affiliation-provncmktr|Moktur province]] is the Vilérian Empire's most persistent military problem. Varokh raiding parties strike south into imperial territory for cattle, weapons, and slaves, then disappear back into forests that the legions cannot effectively patrol. The Empire has tried punitive expeditions, frontier forts, alliances with friendly chiefs and resettlement schemes, and none of them has held the forest.
 
 ## Commerce and Currency {#commerce}
 

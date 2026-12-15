@@ -78,7 +78,7 @@ The Grukar fight hardest at the spawner, and the muster had to cut its way to th
 
 ## What It Left {#what-it-left}
 
-- **[[place-grimak|Grimak]], the fierce thicket.** A ring of burned stumps around a black hollow, regrown with thorn. It is a [[lore-bloodfield|blood-field]]: the people taken there died unreceived, and something in the thicket calls Varokh names in a grandmother's voice.
+- **[[place-grimak|Grimak]], the fierce thicket.** A ring of burned stumps around a black hollow, regrown with thorn. The Varokh count it a [[lore-bloodfield|blood-field]], because the people taken there died unreceived, and those who have gone near it say something in the thicket calls Varokh names in a grandmother's voice.
 - **[[place-mahnhrom|Mahnhrum]], the empty mound.** A kinsmen's mound with grave goods and no dead in it, for the taken. A Grukar raid that takes another of the village's people opens the old argument at once: whether to open the mound for the new name, or raise another.
 - **[[place-mahnryth|Mahnreth]].** A refugee clearing that became a lasting village, whose old people can still say which of the three lost villages their kindred came from.
 - **The custom at [[place-frithholt|Frithholt]].** Frithholt, the village nearest the old lost ground, shelters displaced kin without claiming them as its own, and has since the Waking.

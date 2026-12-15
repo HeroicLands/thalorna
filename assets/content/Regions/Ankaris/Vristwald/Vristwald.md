@@ -29,14 +29,14 @@ data:
 
 ## Overview {#overview}
 
-South and east of the [[place-nrdlndsrgn|Nordlands]] proper lies the roadless interior of Vristwald—the [[lore-varokhiclt|Varokh]] homeland of taiga, mixed forest, slow brown rivers, and lake systems. [[place-aureldirgn|Aureldia]] lies to its south and [[place-velanthrgn|Velanthia]] to its east. The Varokh, descendants of the [[lore-pelwarpepl|Pelwar]] and of the [Varkhad]{.name data-type="lore/folk"} who conquered them, live in independent villages across the region: northern taiga clans whose lifeways are closer to the Nordmal than to their southern kindred; central forest-river villages that fish, farm in clearings, and trade along the rivers; and eastern frontier villages that deal with Velanthian grain-belt princes on terms ranging from cautious commerce to open raid. Vristwald is filled with dark pine and birch forests, fog-covered river valleys, and ancient ruins.
+South and east of the [[place-nrdlndsrgn|Nordlands]] proper lies the roadless interior of Vristwald—the [[lore-varokhiclt|Varokh]] homeland of taiga, mixed forest, slow brown rivers, and lake systems. [[place-aureldirgn|Aureldia]] lies to its south and [[place-velanthrgn|Velanthia]] to its east. The Varokh, descendants of the [[lore-pelwarpepl|Pelwar]] and of the [Varkhad]{.name data-type="lore/folk"} who conquered them, live in independent villages across the region: northern taiga clans whose lifeways are closer to the Nordmal than to their southern kindred; central forest-river villages that fish, farm in clearings, and trade along the rivers; and eastern frontier villages that deal with Velanthian grain-belt princes on terms ranging from cautious commerce to open raid. It is a country of villages and nothing larger: no town, no capital and no road an invading army can use, and every army sent into it has been beaten. Outsiders know it for its furs, its river slave trade and its fighting men.
 
 ## Geography
 
 Vristwald occupies the forest country between the Nordmal [[affiliation-kngdmvthgrd|kingdoms of Vithgard]] and [[affiliation-kngdmnrdhm|Nordheim]] to the north, Velanthia to the east, and [[place-tarvenirgn|Tarvénia]] and the [[affiliation-vylarinmpr|Vilérian Empire]]'s [[place-vylariargn|Viléria]] to the south. It covers some eighty-five thousand square miles: a main block about 370 miles east to west and 300 north to south, and a western arm that runs another 250 miles along the north shore of the bay facing [[place-elavendre|Élavendre]]. The landscape is dominated by:
 
 The **northern taiga**
-: a belt of boreal forest of spruce, pine, fir, and birch along the Nordmal border, lightly populated by hunter-fisher-trapper Varokh clans whose lifeways look more taiga-clan than Nordmal. The taiga's furs are a major Vristwaldi export.
+: a belt of boreal forest of spruce, pine, fir, and birch along the Nordmal border, lightly populated by Varokh clans who hunt, fish and trap. The taiga's furs are a major Vristwaldi export.
 
 The **central mixed-forest belt**
 : the heartland: dense mixed woodlands of pine, spruce, oak, beech, and birch, broken by clearings, rivers, and the great inland lakes. Most of the Varokh population lives here, scattered across innumerable small forest-clearings and along the river-courses.
@@ -56,7 +56,7 @@ The climate is harsh-continental: long bitter winters with deep snow, brief warm
 The Varokh call Vristwald their **primeval homeland** and defend it as one, and the claim is true—but
 it is true twice over, in two ways that ought to contradict each other and do not.
 
-The country was Pelwar first. Those were peaceful people: herders and cultivators, tribal but not
+The country was Pelwar first. The Pelwar were herders and cultivators who lived in tribes and never
 organized for conquest, and they had the forest and the rivers for a very long time before anyone
 disturbed them.
 
@@ -70,11 +70,11 @@ So a Varokh defending Vristwald against an invader is descended from the people 
 **and** from the people who invaded them, and has no way of telling which ancestor is doing the
 defending. Nobody up there distinguishes, and after two thousand years there is nobody who could.
 
-What is not in doubt is which half the **ferocity** came from. The Pelwar who stayed to be conquered were
-not the ones who broke armies in the forest. The Varokh are, and they got the temperament from the people
-who conquered their other ancestors.
+One account gives the **ferocity** to the Varkhad half: the Pelwar who stayed to be conquered were
+not the ones who broke armies in the forest, and the Varokh are. The working day, set out
+under Who Does What below, gives a plainer reason.
 
-It also explains a thing that puzzles Aureldian scholars: how the Varokh can be simultaneously descended from the people
+The double descent also explains a thing that puzzles Aureldian scholars: how the Varokh can be simultaneously descended from the people
 who **drove [[lore-pelwarmigr|the Pelwar Migration]]**—the great displacement that scattered Pelwar peoples across half a
 continent and eventually onto [[place-eilwith|Eilwìth]]—and themselves descend from the Pelwar. Both are correct.
 The Varkhad drove out the Pelwar who would not stay, and the Varokh are the children of the Varkhad and the Pelwar who did.
@@ -82,20 +82,18 @@ The Varkhad drove out the Pelwar who would not stay, and the Varokh are the chil
 ## Population
 
 Vristwald holds about **500,000** people, spread thinly across some eighty-five thousand square miles—about
-six souls to the square mile, averaged out, which is a figure that means nothing until you stand in the
-forest and understand that the average is a lie in both directions.
+six souls to the square mile, an average that misleads in both directions.
 
-The taiga is sparsely inhabited by hunters, fishers and trappers; most people live in mixed-forest clearings and along river courses. The river landings and the [[place-thornwald|Velanthian reach]] draw more people than the deep interior. These patterns run across all five frontier reaches, and none of the reaches is a government.
+The taiga is sparsely inhabited by hunters, fishers and trappers; most people live in mixed-forest clearings and along river courses. The river landings and the [[place-thornwald|Velanthian reach]] draw more people than the deep interior, and the same pattern holds in each of the five reaches.
 
 That is a **small** people by any standard an Aureldian would apply—a fraction of what the
 Nordlands carry, and a rounding error beside the grain kingdoms of the west. The
 Varokh are not numerous. They have never been numerous.
 
-It is also, man for man, the most dangerous population in the north—and the people best placed to
-judge that say so themselves. The Nordmen are feared along every coast within
-reach of a longship, and the [[lore-nordheimnclt|Nordmen]] regard the Varokh as **worse**: harder, less reachable, and less
-inclined to stop. That is not a concession Nordmen make about anybody, and they make it about these
-neighbors without argument. It is the Varkhad half talking, two thousand years on.
+It is also, man for man, the most dangerous population in the north, and the
+[[lore-nordheimnclt|Nordmen]] say so. The Nordmen are feared along every coast within reach of a longship,
+and they regard the Varokh as **worse**: harder, less reachable, and less inclined to stop. That is not a
+concession Nordmen make about anybody, and they make it about these neighbors without argument.
 
 And the numbers have never made the slightest difference, because numbers are not what has beaten every
 army sent in here. **There is nothing to capture.** No capital, no heartland, no field the Varokh have to hold and
@@ -120,10 +118,10 @@ growing. Above 500, the three elders could no longer govern directly; someone wo
 someone between them and the people. The Varokh refuse that hierarchy. Instead the village splits, and
 a daughter village of its own kin takes ground the parent once used. That division often gives the two
 villages their first feud. Waldburg, with 800 people at its river crossing, is the
-conspicuous exception, and its size strains its triad. The repeated split,
-rather than growth into towns, makes Vristwald a country of many villages and no urban center.
+conspicuous exception, and its size strains its triad. The repeated split
+makes Vristwald a country of many villages and no urban center.
 
-This is the plainest statement of what the Varokh are. A people with no urban places has no seat of
+The split is the plainest statement of what the Varokh are. A people with no urban places has no seat of
 power to seize, no treasury to sack, no walls whose fall decides anything, and no single point at which
 it can be made to submit. It is also why the "nothing to capture" problem is not a tactic they adopted.
 They simply never built anything worth capturing.
@@ -203,8 +201,7 @@ fish. The black pitch scraped from the bee hollows with the honey goes down the 
 
 And **slaves**.
 
-It would be strange if they did not. They raid, and raiding produces captives as surely as it produces
-cattle; their northeastern frontier meets the [[place-velanthrgn|Velanthian]]
+They raid, and raiding produces captives as surely as it produces cattle; their northeastern frontier meets the [[place-velanthrgn|Velanthian]]
 grain-belt, which is full of villages worth raiding; the rivers that carry their furs run straight to
 markets in every direction; and the best customers in the world are their immediate neighbors. The
 Nordmen run a thrall economy—the Jarldom of
@@ -219,10 +216,9 @@ seldom knows where the goods entered the trade.
 
 The Aureldian kingdoms deplore this and buy the furs, which travel the same rivers in the same boats.
 
-The trade has an irony in it. The Varokh
-exist because the Varkhad conquered the Pelwar and drove the survivors west, south and east in the
-Migration. Two thousand years on, their descendants make a living moving displaced people down the same
-rivers.
+The Varokh exist because the Varkhad conquered the Pelwar and drove the survivors west, south and east
+in the Migration. Two thousand years on, their descendants make a living moving displaced people down the
+same rivers.
 
 ## Who Does What
 
@@ -236,8 +232,8 @@ good many, and they are worked hard and are not, in the ordinary case, going any
 practices it, is judged on it, and spends the working life an Aureldian peasant gives to the plow
 giving it to weapons instead—because there are slaves to do the plowing.
 
-This is the real answer to why the Varokh are fiercer than the Nordmen, and it is
-not temperament. A Nordman is a farmer and fisherman who raids in season. A Varokh warrior is a warrior,
+The working day explains why the Varokh are fiercer than the Nordmen better than any
+account of their blood. A Nordman is a farmer and fisherman who raids in season. A Varokh warrior is a warrior,
 and has been since he was old enough to hold something. The difference is not courage. It is **hours**.
 
 **The women do everything else.** The trapping and the trade, which are the same job seen from two ends—the traplines through the winter taiga produce the furs, and the river-boats carry them down to market
@@ -278,16 +274,17 @@ Neither half has ever managed without the other, and neither has ever been fooli
 The north holds three peoples who are all, in their different ways, frightening, and the difference
 between them is not courage. It is **how much of themselves they can bring to one place at one time**.
 
-- The Grukar of [[place-grkrhlmrgn|Grukarholm]] cannot concentrate at all. Ahks do
-  not cooperate, so fifty thousand of them are fifty thousand in scores of colonies that will never combine.
+- The Grukar of [[place-grkrhlmrgn|Grukarholm]] cannot concentrate at all. One colony's spawner, the
+  [[being-grkrahk|Grukar-ahk]], does not cooperate with another's, so fifty thousand Grukar are fifty
+  thousand in scores of colonies that will never combine.
   Permanently terrifying at a frontier; permanently incapable of taking anything.
 - The [[lore-varokhiclt|Varokh]] concentrate as far as tribes and war-bands allow, and no further. They can put a
   frightening number of extremely dangerous people into a forest, and they cannot put an army into a field
   and keep it there for a season. So they are unconquerable and not expansionist—a people nobody can
   beat and who cannot, in the ordinary sense, win.
 - The Nordmen are less fierce than the Varokh and vastly more organized: five
-  kingdoms, jarls, a ting, and above all **fleets**. Which is why it is the Nordmen and not the Varokh who
-  crossed open water, took an eighth of Eilwìth and are still holding it sixty years later.
+  kingdoms, jarls, a ting, and above all **fleets**. The fleets carried the Nordmen, and not the Varokh,
+  across open water, where they took an eighth of Eilwìth and are still holding it sixty years later.
 
 Ferocity decides who wins the fight. Concentration decides who keeps the ground. Vristwald has an
 abundance of the first and a permanent shortage of the second, and the result is a country that has
@@ -297,9 +294,9 @@ outlasted every enemy it ever had without ever once threatening to conquer one.
 
 Each Varokh village has its own triad of elders and its own war-band. Villages distrust and often fight one another. When imminent danger demands several villages' strength, their elders can agree on a joint response and raise a common War Chief; both the agreement and his wider command end with that response. This brief unity has broken more than one Vilérian legion without leaving a government behind it.
 
-Varokh culture prizes personal courage, loyalty to one's war-band, and a deep reverence for the forest and its spirits. Their oral traditions are rich with tales of giant-slayers, spirit-walkers, and great heroes. Craftwork—particularly woodcarving, leatherwork, and ironsmithing—is highly valued, and Varokh weapons, while less refined than Thalbezara steel, are sturdy and effective.
+A Varokh is judged on courage, on loyalty to the war-band, and on how the forest and its spirits are treated. The tellings the Varokh value are of giant-slayers, spirit-walkers and heroes; [[lore-giantslayers|The Lay of the Giant Slayers]] is recited at Waldburg under the market peace. Woodcarvers, leatherworkers and smiths are valued, and a Varokh blade is plainer than [[miscgear-vylsteel|Thalbezara steel]] and sturdy.
 
-Settlements range from small forest homesteads to hilltop fortresses surrounded by timber palisades. The Varokh practice a mix of agriculture and hunting, with the forest providing much of their sustenance.
+A village stands behind a timber palisade, often on a rise above its clearing or its river, with fields cut from the forest around it and traplines and fishing grounds beyond. The forest supplies much of what it eats.
 
 ## Religion
 
@@ -309,17 +306,19 @@ The village's rites are its own, even when a visitor or a household member bring
 
 ## Magic
 
-Legends tell of giants who once roamed these lands, and of great heroes whose spirits still protect the people. The deep forests are said to harbor ancient powers—fae creatures, elemental spirits, and what remains of whatever civilization left the crumbling ruins that dot the landscape. The Varokh's magical traditions are rooted in nature: herbalism, divination through natural signs, and communion with forest spirits.
+The Varokh tell of giants who once walked the forest and of heroes whose spirits still guard the villages. The deep forest is said to hold older powers: fae, elemental spirits, and whatever remains of the people who raised the oldest ruins. Varokh magic is a matter of herbs, of reading signs in the forest, and of speaking with its spirits.
 
 The [[affiliation-ordoarcanis|Thordimalon]] considers Vristwald a lawless frontier and has made periodic attempts to extend its authority here, always with limited success. The Varokh view the Arcane Order as just another face of Vilérian imperial overreach.
 
 ## Relations
 
-To the **west** lies the [[place-nrdlndsrgn|Nordlands]]. The Varokh and the Nordmen share Pelwar ancestry and a great deal of cultural similarity (martial values, broad religious practice, similar architecture), but competition for resources along the long forest frontier keeps tensions simmering. Periodic Nordmal expeditions push into western Vristwald; periodic Varokh counter-raids push back. Trade is substantial despite the friction, and intermarriage among border-clan and border-jarl households is common.
+To the **north and west** lies the [[place-nrdlndsrgn|Nordlands]]. The Varokh and the Nordmen share Pelwar ancestry and a great deal of cultural similarity (martial values, broad religious practice, similar architecture), but competition for resources along the long forest frontier keeps tensions simmering. Periodic Nordmal expeditions push into western Vristwald; periodic Varokh counter-raids push back. Trade is substantial despite the friction, and intermarriage among border-clan and border-jarl households is common.
 
 In the forests around [[place-grkrhlmrgn|Grukarholm]], Vristwald's forest thickens with [[lore-grukarfolk|Grukar]]—which is all Grukarholm means, since the name describes a people's prevalence and nothing else. Vristwaldi-Grukar relations are uniformly hostile, but there is no Grukar polity and so no fixed border to hold: the Varokh meet country where the Grukar grow thicker and country where they thin, by degree rather than by edge. The raiding runs both ways and always has, long enough that no living War Chief remembers a time before it.
 
-The Grukar are not a rival people but something wholly alien, and nothing passes between the two sides: no trade, no envoy, no intermarriage and no ransom. A nest makes terms only through its Sha, and the Varokh kill a Sha on sight rather than hear one, so there is nobody to carry a ransom to, and nothing taken from the Grukar is worth keeping. A Grukar makes a poor slave, and the Grukar consider human flesh a delicacy, so a Varokh taken is eaten rather than held. Every colony answers to its own spawner, who cares nothing for any other colony's survival, so what comes out of that country is never one war but an endless scatter of small incursions. The same absence of a line is why the danger is never confined to it: a colony that outgrows its ground does not cross a border to bud, because there is none to cross—it goes far enough into unclaimed forest and wakes, and Vristwald's own forest serves as well as any other. What this costs the Varokh returns nothing they can use, and the clearings deepest in Grukar country are the poorest in Vristwald and the most constantly at war.
+To the Varokh the Grukar are no rival people at all, and nothing passes between the two sides: no trade, no envoy, no intermarriage and no ransom. A nest makes terms only through its Sha, and the Varokh kill a Sha on sight rather than hear one, so there is nobody to carry a ransom to, and nothing taken from the Grukar is worth keeping. A Grukar makes a poor slave, and the Grukar consider human flesh a delicacy, so a Varokh taken is eaten rather than held. Every colony answers to its own spawner, who cares nothing for any other colony's survival, so what comes out of that country is an endless scatter of small incursions and never one war.
+
+The same absence of a line is why the danger is never confined to it: a colony that outgrows its ground does not cross a border to bud, because there is none to cross—it goes far enough into unclaimed forest and wakes, and Vristwald's own forest will do as well as any other. The war costs the Varokh and returns them nothing they can use: the clearings deepest in Grukar country are the poorest in Vristwald and the most constantly at war.
 
 To the **east** lies [[place-velanthrgn|Velanthia]]. The Vristwald-Velanthian frontier is the most permeable border in the region: the Varokh forest peoples and the Velanthian river-prince and grain-belt populations have intermarried, traded, and shared frontier garrisons for many generations. The Velanthian princes consider those frontier tribes useful auxiliaries and unreliable subjects in approximately equal measure.
 
@@ -346,11 +345,11 @@ The forest holds its villages one by one, each under its own three seats, and no
 
 The Varokh keep no written history, and they count time by winters from the last thing every hearth remembers; [[lore-wintertally|the Tally of Winters]] sets out that count and the seven ages it divides into, and [[lore-hstryvrystwld|The History of Vristwald]] tells the ages as one account. The forest's past in brief:
 
-- **[[lore-takingwood|The Taking of the Wood]] (~1250 BF).** The mixed Varkhad–Pelwar host came in from the east and the Pelwar who would not stay were driven west along the bay ([[lore-takingwood|The Taking of the Wood]]).
+- **[[lore-takingwood|The Taking of the Wood]] (~1250 BF).** The mixed Varkhad–Pelwar host came in from the east and the Pelwar who would not stay were driven west along the bay.
 - **[The Mound Centuries]{.name data-type="lore/calendar"}.** Twelve centuries of villages, totems and mounds, the custom of splitting at five hundred, and the first meeting with the [[lore-grukarfolk|Grukar]] in the country that has been called Skathwald since.
-- **[[lore-legionsroad|The Legions' Road]] (~40–260 AF).** The Empire cut a road north out of [[place-moktur|Moktur]], bought the War Chiefs nearest it, lost a legion at the [[place-moldunriver|Moldún]] ford in 211 and gave the road up ([[lore-legionsroad|The Legions' Road]], [[lore-skathhrethlss|the Loss of the Legion at Skathhreth]]).
+- **[[lore-legionsroad|The Legions' Road]] (~40–260 AF).** The Empire cut a road north out of [[place-moktur|Moktur]], bought the War Chiefs nearest it, lost a legion at the [[place-moldunriver|Moldún]] ford in 211 and gave the road up ([[lore-skathhrethlss|the Loss of the Legion at Skathhreth]]).
 - **[The Southern Raiding]{.name data-type="lore/calendar"} (~260–580 AF).** [[lore-threewinters|The Three Winters]] sent the war-bands south for grain, one of them carried off a legion's eagle, and in the famine-emptied east the Skathwald villages burned a Grukar nest ([[lore-hungerraids|The Hunger Raids]], [[lore-grimakburning|the Burning at Grimak]], [[lore-princesfort|the Prince's Fort]]).
-- **[[lore-thrallrivers|The Thrall Rivers]] (580–628 AF).** Stormveld's demand for thralls from the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] made the rivers the forest's road to the world and [[place-waldburg|Waldburg]] its market, and the western villages broke a Nordmal company of six hundred ([[lore-thrallrivers|The Thrall Rivers]], [[lore-stormhandfld|the Stormhand's Field]]).
+- **[[lore-thrallrivers|The Thrall Rivers]] (580–628 AF).** Stormveld's demand for thralls from the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] made the rivers the forest's road to the world and [[place-waldburg|Waldburg]] its market, and the western villages broke a Nordmal company of six hundred ([[lore-stormhandfld|the Stormhand's Field]]).
 - **[The Posts at Hrindstead]{.name data-type="lore/calendar"} (628 AF to now).** Nordheim settlers hold an [Eichthúl]{.name data-type="affiliation/lineage"} grove, and [[affiliation-sonsmuspell|the Sons of Eldheim]] burn villages on the western bay ([[lore-nalthmrktkng|The Nalthmark Land-Taking]], [[lore-westernshore|the Sons on the Western Shore]]).
 
 The forest's two [[lore-bloodfield|blood-fields]] are [[place-skathhreth|Skathhreth]] and [[place-grimak|Grimak]].
@@ -394,8 +393,10 @@ The forest's two [[lore-bloodfield|blood-fields]] are [[place-skathhreth|Skathhr
 : parent continent
 
 [[place-blackthornrdg|Blackthorn Ridge]]
+: the ridge north of the Garskald's hunting grounds
 
 [[place-vethreth|Vethreth]]
 : the set-apart clearing beyond Blackthorn Ridge
 
 [[place-vethengrund|Véthengrund]]
+: the hidden bottom land of the Sacred Pools

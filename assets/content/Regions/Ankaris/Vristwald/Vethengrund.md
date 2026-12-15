@@ -10,7 +10,7 @@ data: {lore: [varokhiclt], parents: [vrystwald], population: {actual: 0}, packFo
 
 ## Overview {#overview}
 
-Véthengrund is a hidden valley floor in the forests of [[place-vrystwald|Vristwald]], and its name sets it apart: _véth-_, hallowed, joined by _-en-_ to _-grund_, bottom land. It holds **the Sacred Pools of Véthengrund**, a series of ancient springs the Varokh believe are the dwelling places of water spirits, and those spirits are said to hold knowledge of the natural world and the secrets of immortality.
+Véthengrund is a hidden valley floor in the forests of [[place-vrystwald|Vristwald]], and its name sets it apart: _véth-_, hallowed, joined by _-en-_ to _-grund_, bottom land. It holds **the Sacred Pools of Véthengrund**, a chain of ancient springs that the Varokh believe are the homes of water spirits. The spirits, they say, know how the forest's living things work, and know how a life might be made to last.
 
 ## Layers {#history}
 
@@ -18,13 +18,13 @@ The pools are older than any telling that names them. The Varokh hold that the w
 
 ## The Pools and Their Guardians
 
-The legends promise much: bathing in the waters of Véthengrund is said to cleanse the soul, grant visions of the future, and give a warrior deep wisdom. Nature spirits guard the pools, and nobody reaches the water by walking up to it. A pilgrim must first perform a long series of rituals, offerings and trials—purification rites, the riddles the water spirits pose, and the ground itself around the pools—and may find rivals there who want the same blessing. Those who prove themselves are said to come away with foresight or with waters that heal.
+The tellings say that a pilgrim who bathes in the pools comes out cleansed, sees what is coming, and goes home wiser than he came. They also say that spirits of the place guard the water and that nobody reaches it by walking up to it. A pilgrim performs the purification rites first, then makes the offerings, then answers the riddles the tellings put in the water spirits' mouths, and then crosses the valley floor, which the tellings count a trial of its own. Pilgrims who come through are said to carry home foresight or water that heals.
 
 A Varokh hunter close to his clan's spirits is the kind of pilgrim the pools draw. [[being-thrnkbldtscbr|Thornak Bludtusk Barsk]], whose bond is with the boar, is such a hunter.
 
 ## The Present {#present}
 
-The pools draw pilgrims who are close to their clan's spirits, and each must pass the purification rites, the offerings, the riddles of the water spirits and the trials of the ground itself before reaching the water. Rivals who want the same blessing may already be camped there. The nature spirits guard the valley floor, and no pilgrim reaches the springs by walking up to them.
+Hunters close to their clan's spirits, such as [[being-thrnkbldtscbr|Thornak Bludtusk Barsk]], are the pilgrims the pools draw, and each comes for the blessing the tellings promise, so a pilgrim who arrives can find a rival already camped by the springs.
 
 ## See Also {#see-also}
 

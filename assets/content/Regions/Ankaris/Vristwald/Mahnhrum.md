@@ -16,7 +16,7 @@ data: {lore: [], parents: [mahnryth], population: {actual: 0}, packFolder: vryst
 
 The mound is a kindred mound of the Skathwald kind, earth over a timber chamber, and the chamber holds what a burial would hold: a hunter's spear and knife for each of the taken whose kin brought one, a woman's keys and spindle, a child's carved animal. Nothing in it has a body to belong to. The goods are the only names the taken have left, and the lament recites them.
 
-A Shaman can call home only the dead whose names are known and whose bodies were given a rite, and the taken had neither, which is why the mound stays empty. A Grukar raid that takes another of the village's people opens the old argument at once: whether to open the mound for the new name, or raise another.
+The Varokh hold that a Shaman can call home only the dead whose names are known and whose bodies were given a rite. The taken had neither, so the mound stays empty. A Grukar raid that takes another of the village's people opens the old argument at once: whether to open the mound for the new name, or raise another.
 
 ## The Present {#present}
 

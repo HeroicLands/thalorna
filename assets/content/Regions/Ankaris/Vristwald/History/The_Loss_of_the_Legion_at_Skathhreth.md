@@ -96,7 +96,7 @@ The villages along the road did something they had never done. Their elders met,
 
 The legion reached the Moldún in heavy rain, with the river high and the ford barely passable, and began to cross because the alternative was another week in the forest. Dorgulf waited until the column was strung out across the water, its van on the north bank and its baggage still on the south, and then the muster came out of the trees on both banks at once. A legion in a river cannot form a line. The fight lasted an afternoon, and the river did as much of the killing as the war-bands did. The eagle went into the water with the men around it, and nobody on either side saw where.
 
-The Empire struck the legion from its list, as a legion that loses its eagle must be struck. In the forest the dead were not carried home, because there was nobody to carry them home to: several thousand men died far from their gods' ground and no rite was performed over any of them. The ford has been a thin [[lore-bloodfield|blood-field]] since.
+The Empire struck the legion from its list, as a legion that loses its eagle must be struck. In the forest the dead were not carried home, because there was nobody to carry them home to: several thousand men died far from their gods' ground and no rite was performed over any of them. The Varokh have counted the ford a thin [[lore-bloodfield|blood-field]] since.
 
 ## The Winter He Would Not Give It Back
 
@@ -112,7 +112,7 @@ The tellings disagree about what became of him, and the Varokh keep all three:
 
 ## What It Left {#what-it-left}
 
-- **[[place-skathhreth|Skathhreth]].** The thinnest blood-field in the forest, upstream of which Vilérian loggers are felling the [Garskald]{.name data-type="affiliation/lineage"}'s sacred trees without knowing what the ford is.
+- **[[place-skathhreth|Skathhreth]].** The thinnest blood-field in the forest by the Varokh count, upstream of which Vilérian loggers are felling the [Garskald]{.name data-type="affiliation/lineage"}'s sacred trees without knowing what the ford is.
 - **The eagle in the river.** Moktur has wanted it back for four centuries, and a _Lusar_ who raised it would make a career.
 - **The Sundered Talisman.** Fragments kept by village elders across the forest, laid together at Waldburg when a common War Chief is acclaimed. Some villages' fragments have been lost, traded or stolen in four hundred winters, and nobody has ever counted how many remain.
 - **The rule.** The forest's suspicion of any War Chief whose renown outgrows his village. [[being-thrnkbldtscbr|Thornak Bludtusk Barsk]]'s ambition to rally the villages against [[affiliation-sonsmuspell|the Sons of Eldheim]] is measured against Dorgulf's winter by every elder who hears it.

@@ -20,7 +20,7 @@ data:
 
 - **The crossing.** Before the battle the ford was a river crossing like any other on the Moldún, used by hunters and by the herds, and the Empire's [[lore-legionsroad|Legions' Road]] came north toward it out of [[place-moktur|Moktur]].
 - **The legion, 211 AF.** A Vilérian legion marched up the road to burn [[place-waldburg|Waldburg]] and was taken at the ford in the rain by the first common muster anyone can name. The next spring the elders broke the talisman of the common command at Waldburg, so that the muster's War Chief could not keep it.
-- **The field.** The dead were never judged or called home, and the ford became a blood-field. The Empire gave up its posts along the road about 260, and the ford was left to the column, the hungry spirits and the river.
+- **The field.** The dead were never judged or called home, and the ford became a blood-field. The Empire gave up its posts along the road about 260, and the ford was left to the river, to the column seen on the water at dusk and, the Varokh hold, to the hungry spirits.
 - **The loggers.** A Vilérian logging camp has set itself up upstream on the Moldún, and its men water their oxen below the ford.
 
 ## What Crosses
@@ -41,7 +41,7 @@ The ford is crossed by day or not at all, and never in the thaw-week. Each sprin
 
 ## The Present {#present}
 
-The ford is crossed by day or not at all. Each spring the Shamans of the nearest villages walk to the north bank together and lay a line of ash from the trees to the water, and in the week of the battle the column is seen wading at dusk. Treasure-hunters come for the legion iron the river gives up after a flood, and the Vilérian loggers upstream water their oxen below the ford and call the column fog. Mokturan officers want the lost eagle back, and every village near the Moldún can name someone found on the gravel after a thaw-week.
+The ford is crossed by day or not at all, and the field has new neighbors. The imperial logging camp upstream fells trees the Garskald hold sacred, its men water their oxen below the ford and call the column fog, and the Garskald want the camp gone. Mokturan officers still want the eagle out of the riverbed, and treasure-hunters still come for the legion iron a flood gives up.
 
 ## Hooks {#hooks}
 

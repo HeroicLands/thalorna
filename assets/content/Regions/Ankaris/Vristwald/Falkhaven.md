@@ -20,11 +20,11 @@ data:
 
 Falkhaven is [[place-vrystwald|Vristwald]]'s western arm, the long reach of forest that runs south of [[place-vithgard|Vithgard]] along the bay to the ocean. The Nordmal kingdoms are close enough for trade to matter more here than anywhere else in the [[lore-varokhiclt|Varokh]] forest. Furs, amber and captives reach buyers by water; goods and travelers from the western ports enter by the same landings. A boat's arrival is a village matter, settled by the women who keep its stores and accounts, rather than by an authority over the coast.
 
-[[place-falkensten|Falkenstein]] stands at the western forest's edge and guards an easier crossing into the [[place-nrdlndsrgn|Nordlands]]. Its contested hill explains the other face of this contact: a market season can follow a raid, and neither erases the memory of the other. Inland, the taiga grows thinly inhabited and difficult to cross. Along the shore and the rivers, people and news move more readily than they do through the trees.
+[[place-falkensten|Falkenstein]] stands at the western forest's edge and guards an easier crossing into the [[place-nrdlndsrgn|Nordlands]]. Nordmal expeditions and Varokh counter-raids have both gone over its hill, so a market season on this shore can follow a raid, and neither erases the memory of the other. Inland, the taiga grows thinly inhabited and difficult to cross. Along the shore and the rivers, people and news move more readily than they do through the trees.
 
 ## The Present {#present}
 
-Boats come and go at the forest landings, and each arrival is settled by the women who keep the stores and accounts. [[place-arnholt|Arnholt]]'s cliff watch looks for hulls out of [[place-stormveld|Stormveld]], and each thaw the villages' musters assemble at [[place-harholt|Harholt]]. The market season and the raid share the same shore, and people on it remember both.
+Since about 635 [[affiliation-sonsmuspell|the Sons of Eldheim]] have come ashore out of [[place-stormveld|Stormveld]] and burned villages on this shore, [[place-arnwern|Arnwern]] first and worst ([[lore-westernshore|The Sons on the Western Shore]]). [[place-arnholt|Arnholt]]'s cliff watch looks for their hulls, and each thaw the villages' musters assemble at [[place-harholt|Harholt]], but the western elders have not agreed to a common muster against the Sons, and [[being-thrnkbldtscbr|Thornak Bludtusk Barsk]] argues for one. Between raids, boats come and go at the forest landings, and each arrival is settled by the women who keep the stores and accounts.
 
 ## See Also {#see-also}
 

@@ -57,17 +57,15 @@ sohl: {system: {commonSkills: []}}
 
 **Wuljagar erund Garskald:** _[[lore-varokhiclt|Varokhi]] Deep Forest Hunting Party_ _[[skill-varokhlng|Varokhi]]: "The Wild Hunt of the Speakers of the Spear"_
 
-The deep [[place-vrystwald|Vristwald]] forests belong to those who know them, and the Wuljagar of clan [Garskald]{.name data-type="affiliation/lineage"}—the Speakers of the Spear—know them as well as anything human can. This is no rabble of amateur poachers. These are the clan's dedicated hunting company: skilled trackers and killers of great game who operate under strict tribal law and the direct authority of their village's War Chief. They hunt elk, boar, and brown bear in the primeval forests north of the [[affiliation-vylarinmpr|Vilérian Empire]]'s border, where the trees grow so thick that midday looks like dusk. They are prideful, territorial, and absolutely deadly to those foolish enough to interfere with their kill or poach their grounds.
+The deep [[place-vrystwald|Vristwald]] forests belong to those who know them, and the Wuljagar of clan [Garskald]{.name data-type="affiliation/lineage"}—the Speakers of the Spear—know them as well as anything human can. The Wuljagar is the clan's hunting company: trackers and killers of great game who hunt under the village's law and answer directly to its War Chief. They hunt elk, boar, and brown bear in the primeval forests north of the [[affiliation-vylarinmpr|Vilérian Empire]]'s border, where the trees grow so thick that midday looks like dusk. They are proud and territorial, and they kill people who interfere with a kill or poach their grounds.
 
 The Wuljagar exists because the Garskald cannot survive without it. The Garskald of the central forest number perhaps two hundred souls—warriors, farmers, children, elders—in one village and the company's seasonal camps. The forest provides, but only to those who know how to take from it. The Wuljagar feeds the clan.
 
 ## Backstory
 
-The Garskald have hunted the central Vristwald for as long as anyone can remember. Their territory—bounded by the [[place-moldunriver|Moldún River]] to the south and [[place-blackthornrdg|Blackthorn Ridge]] to the north—is rich hunting ground: dense stands of oak and pine sheltering elk, boar, bear, and the smaller game that keeps the clan fed between the great hunts. The Garskald's skill as hunters has always been their identity and their pride. Other clans are warriors or smiths or farmers. The Garskald are hunters. It is who they are.
+The Garskald have hunted the central Vristwald for as long as anyone can remember. Their territory—bounded by the [[place-moldunriver|Moldún River]] to the south and [[place-blackthornrdg|Blackthorn Ridge]] to the north—is rich hunting ground: dense stands of oak and pine sheltering elk, boar, bear, and the smaller game that keeps the clan fed between the great hunts. Other clans are known for their warriors, their smiths or their fields; the Garskald are known as hunters, and they are proud of it.
 
-But the forest is changing, and the Garskald are struggling to understand why.
-
-It started eighteen months ago, when the elk herds that normally winter in the [[place-vethwald|Deepwood]] valleys failed to arrive. [Thalmund ira Garskald]{.name data-type="being/npc"}—the clan's Wurlár and the Wuljagar's leader—led scouting parties deep into the northern forest and found the answer: the herds had shifted their migration routes, moving west into territory claimed by the [Hildskorn]{.name data-type="affiliation/lineage"} clan. The cause was unclear—Thalmund suspects that Vilérian logging operations along the southern edge of the forest have disrupted the ancient paths the herds follow—but the result was immediate. The Garskald's winter meat stores fell to half their normal levels. Children went hungry. The War Chief of the Garskald's village, an aging warrior named [Grimhelm ira Garskald]{.name data-type="being/npc"}, was forced to trade weapons and iron tools to the Hildskorn for dried meat—a humiliation that still burns.
+For eighteen months the hunting has failed, and the Garskald do not know why. It started when the elk herds that normally winter in the [[place-vethwald|Deepwood]] valleys failed to arrive. [Thalmund ira Garskald]{.name data-type="being/npc"}—the clan's Wurlár and the Wuljagar's leader—led scouting parties deep into the northern forest and found the answer: the herds had shifted their migration routes, moving west into territory claimed by the [Hildskorn]{.name data-type="affiliation/lineage"} clan. The cause was unclear—Thalmund suspects that Vilérian logging operations along the southern edge of the forest have disrupted the ancient paths the herds follow—but the result was immediate. The Garskald's winter meat stores fell to half their normal levels. Children went hungry. The War Chief of the Garskald's village, an aging warrior named [Grimhelm ira Garskald]{.name data-type="being/npc"}, was forced to trade weapons and iron tools to the Hildskorn for dried meat—a humiliation that still burns.
 
 Then the boar population crashed. A disease—something that causes swelling in the joints and eventual paralysis—swept through the central Vristwald's boar herds, killing or disabling nearly half the breeding population. [Radris ira Garskald]{.name data-type="being/npc"}, the Wuljagar's healer and naturalist, has examined the sick animals and believes the disease originated in the south, possibly carried north by animals fleeing the Vilérian logging. She has not been able to cure it, and she fears it may spread to the domestic pigs the clan keeps in its village.
 
@@ -77,7 +75,7 @@ Grimhelm has given his reluctant blessing. The Wuljagar is preparing to march no
 
 ## Organization
 
-The party is led by **Thalmund ira Garskald**, a scarred veteran Wurlár in his fifties with an unforgiving reputation and three kills of the great northern bear to his name. He leads by example and unquestioned authority—a Varokh hunting company is not a democracy. Thalmund answers directly to the War Chief and holds his position through demonstrated skill and the respect of every warrior in the Vristwald. But this season's failures have shaken confidence in his leadership for the first time, and the younger hunters smell opportunity.
+The party is led by **Thalmund ira Garskald**, a scarred veteran Wurlár in his fifties with an unforgiving reputation and three kills of the great northern bear to his name. He leads by example and unquestioned authority—a Varokh hunting company is not a democracy. Thalmund answers directly to the War Chief and holds his position by his skill and the respect of the clan's warriors. This season's failures have shaken confidence in his leadership for the first time, and the younger hunters smell opportunity.
 
 The current roster stands at seven—every experienced hunter the clan can spare:
 
@@ -94,7 +92,7 @@ Thalmund ira Garskald
 : Bow-hunter. Deadly at range, but growing old and increasingly bitter about younger rivals. His eyesight is going—he's missed shots he would have made five years ago—and his pride makes him sharp-tongued and difficult.
 
 [Skaldár ira Arnthúl]{.name data-type="being/npc"}
-: Heavy weapons specialist. Massive and strong, carries a battle-axe and makes ambush kills on the largest game. He is the War Chief's nephew, which gives him political weight beyond his skill, and he knows it.
+: Axeman. Massive and strong, carries a battle-axe and makes ambush kills on the largest game. He is the War Chief's nephew, which gives him political weight beyond his skill, and he knows it.
 
 Radris ira Garskald
 : Sundmund and naturalist. Knows the forest's plants and can treat wounds; trusted advisor to Thalmund. She has been studying the boar disease obsessively, and her concern is deepening—she believes it may not be natural.
@@ -116,13 +114,13 @@ Thalmund's hunts are elaborate affairs, planned weeks in advance through careful
 
 When a major kill is made—a great bear, a prime bull elk—the entire party participates in the ceremony. The animal is butchered according to ancient custom, with prayers to the forest spirits and the ancestors. Prime cuts go to the War Chief and the village's other elders; the bones are carved for tools and amulets; the hide is worked into leather and furs. Nothing is wasted.
 
-The Wuljagar does not hunt for sport or trophy. They hunt to feed the clan, to honor the animals they kill, and to maintain the balance of the forest. This is sacred work in Varokh culture, and they execute it with absolute seriousness.
+The Wuljagar hunts to feed the clan and to honor the animals it kills, never for sport or a trophy, and the Varokh count the work sacred.
 
 The northern expedition will test every skill the Wuljagar possesses. They will be operating in unknown territory, without prepared camps or familiar trails, in weather that may turn lethal. Thalmund has allocated three weeks for the hunt—one week to reach the northern valleys, one week to hunt, one week to return with the meat. If they take longer, the deep snows will close Blackthorn Ridge behind them, and they will not get home until spring. The clan cannot afford to lose its hunters for that long.
 
-## Internal Dynamics
+## Internal Dynamics {#present}
 
-The Wuljagar functions with strong cohesion, but the food crisis has exposed fault lines:
+The company holds together, but the food crisis has opened fault lines in it, and one pressure comes from outside. A new imperial logging camp on the Moldún, within sight of the Garskald's southern boundary markers, is felling ancient trees the Varokh hold sacred, and the Empire's logging has been pushing deeper into the forest for the past three years. [Grimhelm ira Garskald]{.name data-type="being/npc"}, the War Chief, wants it gone and cannot afford a fight with the Empire. Within the company:
 
 - **Harulf's challenge** to Thalmund's authority is the most visible tension. He argues—not without reason—that negotiating shared hunting rights with the Hildskorn is safer than gambling the entire company on an expedition into unknown territory. The fact that Harulf has been courting the daughter of the War Chief of a Hildskorn village adds a personal dimension to his preference for diplomacy. Thalmund sees the boy's argument as cowardice dressed up as prudence, and has said so publicly.
 - **Ermulf's decline** is a slow-motion catastrophe. His eyesight is failing, his reflexes are a half-step slower than they were, and he knows it. The northern hunt will demand the best from every hunter, and Ermulf may no longer be the best. He has compensated so far with cunning and experience, but a missed shot at the wrong moment—a charging bear, a startled elk herd—could cost lives. He will not step down voluntarily. In Varokh culture, a hunter who admits he can no longer hunt is admitting he is ready to die.
@@ -130,22 +128,10 @@ The Wuljagar functions with strong cohesion, but the food crisis has exposed fau
 - **Skaldár's political weight** as the War Chief's nephew creates an uncomfortable dynamic. He is a good hunter but not a great one, and he knows his position in the Wuljagar owes something to his bloodline. If the northern hunt goes badly, Skaldár's report to the War Chief will carry more weight than Thalmund's—and Skaldár and Harulf have been talking.
 - **Thornil's sensitivity** stands out in a group of hardened killers. He struggles with the violence of the hunt, despite his growing skill. Thalmund sees in the boy something the others do not—a depth of attention to the forest that the more experienced hunters have lost. Thornil notices things: shifts in birdsong, changes in the soil, the subtle wrongness that Radris has been trying to articulate. Whether this sensitivity is a gift or a liability depends on what they find beyond the ridge.
 
-## Plot Hooks
+## Hooks {#hooks}
 
-- **The Northern Hunt.** The Wuljagar is preparing to cross Blackthorn Ridge into unclaimed territory—a desperate gamble to find elk herds that will keep the Garskald alive through winter. They could use additional hands: fighters who can handle themselves in deep forest, a healer to supplement Radris, or anyone who has traveled the country beyond the ridge. The work is hard, the territory is unknown, and the clan's survival depends on success.
-- **The Hildskorn Dispute.** The elk herds that normally feed the Garskald have migrated into Hildskorn territory. Harulf ira Garskald wants to negotiate—his relationship with the daughter of the War Chief of a Hildskorn village could open a door. Thalmund refuses, viewing it as surrendering the clan's independence. A mediator who could broker a deal between the two clans would be worth a great deal—but both sides have pride invested in the outcome, and a clumsy intervention could trigger a feud.
-- **The Boar Plague.** Radris is convinced that the disease killing the Vristwald's boar herds is not natural. She wants to trace it to its source—south, toward the Vilérian border, where the empire's logging operations have been pushing deeper into the forest for the past three years. If the disease is connected to the Vilérian presence, the implications are enormous: not just for the Garskald, but for every Varokh clan that depends on the forest. Radris needs someone to accompany her on a scouting expedition south—someone who can handle Vilérian soldiers if the investigation takes them into imperial territory.
-- **The Stone Circles.** The elders' stories about the land beyond Blackthorn Ridge are more than superstition. There are stone circles in the northern forest—ancient, moss-covered, carved with symbols that are neither Varokh nor Vilérian. The few hunters who have seen them from a distance report an unsettling feeling of being watched. If the Wuljagar crosses the ridge, they will enter territory where these ruins are common—and whatever purpose they served may not be entirely in the past.
-- **The Vilérian Logging Camp.** A new Vilérian logging operation has established itself along the Moldún River, within sight of the Garskald's southern boundary markers. The loggers are cutting deep into the forest, felling ancient trees that the Varokh consider sacred. The War Chief wants them gone but cannot afford a military confrontation with the empire. A more subtle approach—sabotage, negotiation, or finding leverage over the logging company's patron—would be worth exploring.
-
-## Using the Wuljagar
-
-The company works well as:
-
-- A territorial threat to parties traveling through the Vristwald who appear to be encroaching on hunting grounds
-- A source of deep knowledge about Varokh politics, tribal movements, and the forest's ecology
-- An encounter that forces moral choices about competing claims to resources
-- A complication in wilderness travel—the Wuljagar's ambush sites and territorial markers are everywhere, invisible to outsiders
-- A potential resource if the party can establish peaceful relations: guidance through dangerous forests, information about Varokh culture and politics, and a safe camp in hostile territory
-- A gateway to the mysteries of the northern Vristwald—the stone circles, the ancient ruins, and whatever is driving the animals south
-- A window into the economics of subsistence—the brutal arithmetic of feeding a clan when the forest turns hostile
+- **The Northern Hunt.** Thalmund ira Garskald takes on outsiders who can fight in deep forest, help Radris with the wounded, or know the country beyond [[place-blackthornrdg|Blackthorn Ridge]], for three weeks before the snows close it.
+- **The Hildskorn Dispute.** Harulf ira Garskald wants a mediator to open talks with the Hildskorn over the elk grounds, and Thalmund calls any such talk surrender; a clumsy go-between could start a feud.
+- **The Boar Plague.** Radris ira Garskald wants an escort south along the trail of the boar disease toward the imperial logging, where the trail may cross into the Empire's territory and its soldiers.
+- **The Stone Circles.** The circles beyond the ridge, carved with symbols that are neither Varokh nor imperial, lie on the hunt's road, and the hunters who have seen them from a distance speak of being watched. Thalmund ira Garskald calls the elders' stories grandmother tales, and Radris ira Garskald is not so certain.
+- **The Logging Camp.** Grimhelm ira Garskald wants the camp on the Moldún gone without a fight he cannot afford: sabotage, a bargain, or leverage over whoever backs the loggers.
