@@ -49,6 +49,7 @@ The disabilities and the physical features a body carries.
 ```sql {section-level=3}
 SELECT address.slug AS _ref,
        name.full    AS "Name",
+       description  AS "What it is",
        CASE data.category
          WHEN 'physdisability' THEN 'Physical disabilities'
          WHEN 'physfeature'    THEN 'Physical features'
@@ -68,6 +69,7 @@ Fears, the habits and quirks a person lives with, and the psychoses.
 ```sql {section-level=3}
 SELECT address.slug AS _ref,
        name.full    AS "Name",
+       description  AS "What it is",
        CASE data.category
          WHEN 'phobias'      THEN 'Fears'
          WHEN 'psybehavior'  THEN 'Behaviors'

@@ -83,6 +83,7 @@ The ritual skill of each faith and the incantation skills of the arcane ways, gr
 ```sql {section-level=3}
 SELECT address.slug AS _ref,
        name.full    AS "Skill",
+       description  AS "What it is",
        CASE
          WHEN list_contains(tags, 'asguardian')         THEN 'Asguardian Pantheon'
          WHEN list_contains(tags, 'ashalan')            THEN 'The Twelve of the Flame'
