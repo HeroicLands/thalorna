@@ -77,7 +77,8 @@ data:
     - {name: "Ankren"}
     - {name: "gulmen"}
     - {name: "palvethos"}
-    - {name: "Lusos"}
+    - name: "Lusos"
+      definition: "The speaker for the citizen body, who interposes against a magistrate's act on its behalf; the Orzas holds the title himself for what it lets him block"
     - {name: "tavos"}
     - {name: "tavalen"}
     - {name: "vornos"}

@@ -8376,10 +8376,15 @@ data:
     - {name: zel-qalwun, tongue: khelathi, built: [zel-, qalwun], gloss: the place of the cistern}
     - name: zel-galthar
       tongue: khelathi
+      kind: place
       built: [zel-, galthar]
       gloss: the place of the river-bank
     - {name: lut-barqet, tongue: khelathi, built: [lut-, barqet], gloss: the estate of barley}
-    - {name: zel-galzar, tongue: khelathi, built: [zel-, galzar], gloss: the place of the tower}
+    - name: zel-galzar
+      tongue: khelathi
+      kind: place
+      built: [zel-, galzar]
+      gloss: the place of the tower
     - {name: lut-theqet, tongue: khelathi, built: [lut-, theqet], gloss: the estate of wheat}
     - name: lut-mazqat
       tongue: khelathi

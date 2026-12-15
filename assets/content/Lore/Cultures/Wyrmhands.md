@@ -7,6 +7,9 @@ description: "The Wyrmhands—how a household of the dragons' seneschals lives: 
 tags: []
 data:
   lang: taqr
+  glossary:
+    - name: "taqra"
+      definition: "The speaking: the Wyrmhands' own name for their tongue of short open words, which a household speaks among itself and in which its elders give a hatchling the name humans use"
   appearanceProfile:
     frame: {heavy: 6, massive: 3, medium: 1}
     eye_color: {dark_brown: 7, amber: 3}

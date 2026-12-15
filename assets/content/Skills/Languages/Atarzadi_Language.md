@@ -4613,11 +4613,13 @@ data:
     - {name: kelumez, tongue: atarzadi, built: [kelum, -ez], gloss: "the holding of sheep"}
     - name: burqal
       tongue: atarzadi
+      kind: place
       built: [burqal]
       gloss: "the mountain: Mount Burqal, the mountain of the Promise"
     - {name: Mount Burqal, tongue: translation}
     - name: toqelez
       tongue: atarzadi
+      kind: place
       built: [toqel, -ez]
       gloss: "the holding of the keeper: the priestly seat at the foot of Mount Burqal"
   retired:
