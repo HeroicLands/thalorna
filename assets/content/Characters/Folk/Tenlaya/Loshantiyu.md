@@ -33,7 +33,7 @@ data:
     nose: straight
     brow: straight
     mouth: full
-    extra_features: ["a piece of red stone on a cord at his neck"]
+    extra_features: []
   packFolder: kiichchiktenlaya
 ---
 

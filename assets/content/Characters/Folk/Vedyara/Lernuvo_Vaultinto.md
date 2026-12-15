@@ -33,9 +33,7 @@ data:
     hair_style: short
     ears: pointed
     brow: trailing
-    extra_features:
-      - a fresh scratch across the left cheek from a thorn
-      - eyebrows braided with a single knotted cord
+    extra_features: [a fresh scratch across the left cheek from a thorn]
   packFolder: ankarisvedyara
 ---
 

@@ -34,7 +34,6 @@ data:
     gill_slits: 3
     extra_features:
       - the digit joints thickened by decades of carving
-      - a hammered iron ring worn smooth on the left forearm
       - an iron clasp on the right upper arm
   packFolder: ankaristantsou
 sohl:

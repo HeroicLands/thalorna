@@ -30,9 +30,7 @@ data:
     hair_style: braided
     ears: pointed
     brow: long
-    extra_features:
-      - a scar of old webbing between the first two fingers of the left hand
-      - long eyebrows braided with silver cord
+    extra_features: [a scar of old webbing between the first two fingers of the left hand]
   packFolder: kiichchikkuxiixbal
 ---
 

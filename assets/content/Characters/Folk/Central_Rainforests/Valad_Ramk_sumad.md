@@ -29,9 +29,7 @@ data:
     nose: none
     mouth: slit
     gill_slits: 3
-    extra_features:
-      - a forearm ringed with the pale scars of old burns from the forge of her youth
-      - a ring of plain iron on the other arm
+    extra_features: [a forearm ringed with the pale scars of old burns from the forge of her youth]
   packFolder: xerathiacentralrainforests
 sohl:
   items:

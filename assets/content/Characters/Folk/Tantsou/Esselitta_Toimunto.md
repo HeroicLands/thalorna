@@ -28,9 +28,7 @@ data:
     skin_color: pale
     complexion: [smooth, clear]
     hair_style: long
-    extra_features:
-      - long fingers stained dark by yew sap
-      - long eyebrows braided and bound with a ring of yew bark
+    extra_features: [long fingers stained dark by yew sap]
     ears: pointed
     brow: trailing
   packFolder: ankaristantsou

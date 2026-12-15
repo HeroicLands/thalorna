@@ -31,9 +31,7 @@ data:
     nose: none
     mouth: slit
     gill_slits: 3
-    extra_features:
-      - a back bent forward at the shoulders
-      - a single copper bead on a thong at the throat
+    extra_features: [a back bent forward at the shoulders]
   packFolder: ankaristantsou
 sohl:
   items:
