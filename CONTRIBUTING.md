@@ -155,29 +155,52 @@ _Thrall_: the full name must identify the culture's particular standing. The
 note takes the culture's own word, entered in that language's dictionary, and
 the translated word stays in its description.
 
-## Other names
+## Names
 
-A note's `name.full` is its English name: the title of its page, its compendium
-entry and its index line. Every other name the subject goes by is listed under
-the code of the language it is in, a code `package-build.config.yaml`
-`languages:` declares, or `en` for another English name:
+A note's `name.full` is the title English text uses: the title of its page, its
+compendium entry and its index line. For an in-world subject it is the
+subject's Rómandon name, spelled by
+[Pronouncing Thalorna](assets/content/Lore/Pronouncing_Thalorna.md) with its
+marks. For an English-named subject, such as a creature known as _Giant Badger_
+or a spell, it is the English name. A note may leave `name.full` out, and its
+title is then its single language form, or failing that the form in the note's
+own language (`data.lang`); a note with neither is an error. A `name.full` that
+only repeats that form draws a warning; leave it out.
+
+Every other name the subject goes by is listed under the code of the language
+it is in, a code `package-build.config.yaml` `languages:` declares, or `en` for
+an English alternate:
 
 ```yaml
-name: { full: Grass People, kiichek: ["P'enqal Ch'akal"], tenl: [tenlaya] }
+name:
+  full: Stóraldstjori
+  en: [Saga-Master]
+  nord: { full: sogmadur }
 ```
 
-- The first form in a list is that language's standard form.
-- `full` already counts as English, so `en` never repeats it.
+- A setting language takes a map: `full`, the name as that language writes
+  it; `demonym`, that language's word for one of the people, on a note that
+  states a demonym at all; and `aliases`, its further forms. Write the map for
+  every language but English. The list form there
+  (`vedy: [bharava-devabhona, devabhona]`, whose first item is the standard
+  form and the rest aliases) is deprecated and converts to the map
+  `vedy: { full: bharava-devabhona, aliases: [devabhona] }`.
+- `name.en` is a list of English alternates, never the title, since the English
+  title is `name.full`. `en: { aliases: [Saga-Master] }` says the same. `full`
+  never repeats under `en`, and `en` takes no `full` or `demonym`.
+- Every form under a setting language, and every demonym, is Rómandon and
+  follows Pronouncing Thalorna. There is no English respelling of a name: an
+  in-world name keeps its spelling and its marks wherever English text uses it.
 - A form under a caseless language is written lowercase, as its roman is.
-- A people gives its English name as `full`, its own name first under its own
-  language, and another people's name for it under that people's language.
+- A people gives its own name under its own language, and another people's name
+  for it under that people's language.
 - A name is a genuine other name: an exonym, a folk name or an endonym that
   someone in the setting uses, or an explanatory phrase. It is never a respelling
   of the full name or a fragment of it.
-- A respelling is unnecessary. Resolution folds case, diacritics and a leading
-  article, so `Kardeth` already finds `Kárdeth` and `Sons of Eldheim` already
-  finds `The Sons of Eldheim`. A singular or plural of the full name is a
-  respelling too.
+- A respelling is never a form. Matching ignores case, a leading article, and
+  the regular possessive and plural, so `Sons of Eldheim` matches
+  `The Sons of Eldheim`. It never ignores a mark: `Kardeth` written for
+  `Kárdeth` is a misspelling, not a second form.
 - A word of the full name is found by the editor's completion and the content
   index, which match any part of a name, so it is not listed as a form.
   A note whose full name opens with a descriptor, such as `Kingdom of`, `Faith
@@ -185,6 +208,20 @@ of` or `Ritual:`, keeps the bare name under `en` because the printed index
   files a note only under the first word of its full name.
 - A former name is not a form. A note answers to its current name; renames
   are recorded in git, and links resolve by address.
+
+A name anywhere in the corpus, in body text, a `.name` span, a link label or a
+table, secret blocks included, is one of its note's declared forms: `name.full`,
+a language's `full` or `aliases`, an English alternate, or, where the text uses
+a demonym, a declared demonym. A spelling that is not a declared form is an
+error, and a difference in a mark is always one. A short form needs no
+declaration when it is the full name without its leading article, a being's
+first or last word, or a place or polity without a trailing generic word such
+as _Region_, _City_, _Language_ or _Tribe_. No guard checks this rule;
+reviewers do.
+
+A `.name` span that names a subject with no note carries both `data-type` and
+`lang`. A span that leaves `lang` out is in the note's own language, and the
+name is checked against that language.
 
 ## A note's language
 
@@ -197,9 +234,30 @@ whose region speaks another tongue.
 
 ## Demonyms
 
-A people's adjective or demonym, such as _Vylarian_, _Vedyari_ or _Helionite_, is
-an ordinary word, not a name. It is never marked as a name, and nothing requires
-it to be linked; link it to its culture note only where that helps a reader.
+`name.demonym` is the word for one of the people a note stands for, such as
+_Vilérian_ beside _Viléria_, or _Khelathi_. It is a Rómandon word, spelled by
+Pronouncing Thalorna with its marks, and never an English respelling. A
+demonym follows its language's own pattern: where the language's note states
+the pattern, follow it.
+
+```yaml
+name: { full: Vilérian, demonym: Vilérian }
+```
+
+- A note that stands for a people, a `lore` note of subType `culture` or `folk`
+  or an `affiliation` of subType `polity`, always states `name.demonym`, also
+  where it equals `name.full`. Nothing derives it.
+- A `place` of subType `region` or `settlement` states the demonym its people
+  use. No other note states one.
+- A language's map may state that language's own word for the people as its
+  `demonym`.
+- There is no adjective or plural key. The plural is the demonym plus _s_, and a
+  note whose demonym keeps one form in the plural says so in its body, at the
+  demonym's first use.
+
+A demonym is an ordinary word, not a name. It is never marked as a name, it
+resolves no link label or name span, and nothing requires it to be linked; link
+it to its culture note only where that helps a reader.
 
 ## Rank-note scope
 
@@ -286,7 +344,7 @@ only `format` and `lint:markdown:fix` write.
 | `npm run lint:verse`                                                                | Checks that every poem is a well-formed `.verse` block.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | After writing or editing verse.                                                                |
 | `npm run lint:veldikko`                                                             | Checks that Veldikko lexicon forms, derived forms and names encode into the Veldikko block.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | After editing the Senali or Áelendi language notes.                                            |
 | `npm run lint:glossary-roman`                                                       | Reads the content index and reports each italic use of a culture's common glossary word (an entry marked `common: true`, its English plural or possessive, or the plural its dictionary word or its language's plural rule declares) in prose: an italic span that shows exactly one such word, with a link or `[…]{…}` span read as its label. A span with other words (a phrase, a title, a foreign-language quotation) and a word cited as a word (a morpheme with a hyphen at its edge, or a span after `the word(s)`, `the term(s)`, `the name(s)`, `the ending(s)`, `the suffix`, `the prefix`, `the stem`, `the root`, `the form(s)`, `the particle`, `the morpheme`, `as in`, `such as`, `for example` or `e.g.`, which also lets a plain use after such a phrase through) are not reported. Verse divs, inline `[…]{.verse}` quotations, titles of works (`data-type="lore/literature"`) and literature notes are not read. Findings are warnings and the command exits 0; `--strict` makes a finding exit 1. Build the index first with `npm run build:deps && npm run build:content-index`; `--index <file>` names another. | After editing prose or a glossary; CI runs it after the content build.                         |
-| `npm run lint:glossary-explained`                                                   | Reads the content index and reports each native word of a language that a note uses with no explaining entry in the glossary of a culture speaking it (a word that culture declares in its `data.english` table is English and needs none), once on its first use, and each glossary entry that shows a reader nothing: no definition of its own and no sense of a dictionary word, rank or office it names. Findings are warnings and the command exits 0; `--strict` makes a finding exit 1. It needs the content index, as `lint:glossary-roman` does.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | After using a native word or editing a glossary; CI runs it after the content build.           |
+| `npm run lint:glossary-explained`                                                   | Reads the content index and reports each native word of a language that a note uses with no explaining entry in the glossary of a culture speaking it (a word that culture declares in its `data.english` block needs none; the guard reads that key while notes carry it), once on its first use, and each glossary entry that shows a reader nothing: no definition of its own and no sense of a dictionary word, rank or office it names. Findings are warnings and the command exits 0; `--strict` makes a finding exit 1. It needs the content index, as `lint:glossary-roman` does.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | After using a native word or editing a glossary; CI runs it after the content build.           |
 | `npm run lint:affix-replaces`                                                       | Checks that an affix's `attaches` prose and its `replaces` key agree.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | After editing an affix.                                                                        |
 | `npm run lint:vowel-pairs`                                                          | Reads every coined form for two vowels side by side that lack a diaeresis.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | After coining words; CI runs it.                                                               |
 | `npm run lint:spelling`                                                             | Checks the spelling of every coined form of a language note.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | After coining words.                                                                           |
@@ -316,9 +374,7 @@ unmatched entry.
 body, and fails on an unused or unmatched entry.
 
 `lint:earth-names` reads note content. A README beside the notes that does not
-open on frontmatter is a guide, not a note, so no entry addresses it; where a
-guide shows the `data.english` key in a template, the key's block and its
-comments document the field and pass by the rule itself.
+open on frontmatter is a guide, not a note, so no entry addresses it.
 
 ### Build
 

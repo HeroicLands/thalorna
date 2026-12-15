@@ -237,6 +237,10 @@ Every vowel or vowel group makes one syllable, and _y_ is never a vowel: it is t
 
 A hyphen inside a word keeps two letters from forming a group, without adding a sound or a second stress: _as-ha_ has an _s_ and then an _h_, [/ˈɑshɑ/]{.ipa}, while _asha_ has the _sh_ of _ship_, [/ˈɑʃɑ/]{.ipa}. A compound is read as one word, with one stress. A stem written with a hyphen at its end, such as _zevr-_, is never said alone; it is always joined to an ending that opens on a vowel.
 
+## Names of peoples
+
+The name of a people of the setting, and the word for one of its people, are Rómandon like the name of any in-world subject, and this guide reads them. A people's name is written the way its own language writes it, and the word for one person follows that language's own pattern; where the language's note states the pattern, the word follows it. English text uses the same spelling, marks and all; a people's name has no separate English spelling. So _Vilérian_, the word for one of the [[lore-vylarianclt|Vilérian]] people, is said _vee-LEH-ree-ahn_, [/viˈlɛriɑn/]{.ipa}. Without its acute the word would take the usual stress, _vee-leh-REE-ahn_, so the mark is part of how the word is written.
+
 ## Punctuation
 
 When a line of a Thalorna tongue is written out, such as a quoted line of Elavendri or a verse of a Senali poem, it uses one shared set of punctuation, and each mark says what kind of sentence it closes. English prose around it keeps ordinary English punctuation, and these marks appear only inside the line itself. Most of them look familiar. Three are worth learning, because they carry what a voice would: `‼` closes an order, `«` and `»` open and close a quotation, and `‹` and `›` mark a quotation inside another.

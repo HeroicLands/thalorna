@@ -708,7 +708,8 @@ Every being uses this format:
 shortcode: ""
 name:
   full: ""
-  en: [] # other names in the reader's language; a name in another tongue goes under that language's code
+  en: [] # English alternates; the English title is full
+  # <code>: {full: "", aliases: []} # the name in a setting language, under that language's code, in Rómandon
   given: "" # character only
   clan: "" # character only
 type: being
@@ -1186,19 +1187,16 @@ should not exist.
 ```
 ---
 shortcode: ""
-name: {full: ""}
+name:
+  full: "" # the title English text uses: the Rómandon name of an in-world body
+  demonym: "" # polity only, and always stated: a Rómandon word for one of its people, e.g. Vilérian; omit for every other subType
+  # <code>: {full: "", demonym: "", aliases: []} # the name in a setting language, under that language's code, in Rómandon
 type: affiliation
 subType: polity # appropriate affiliation type
 description: "" # descriptive title for this affiliation
 tags: [draft]
 data:
   templatePriority: null
-  english: # polity only: the English name of its people; omit for every other subType
-    demonym: "" # English word for one of the people, letters A to Z with no diacritic, capitalized, e.g. Vylarian
-    reading: "" # how English says the demonym, capitals marking the stress, e.g. vy-LAIR-ee-un
-    # adjective: "" # optional; only where English uses one besides the demonym
-    # plural: "" # optional; only where it is not the demonym with an s added
-    land: "" # optional; omit unless English names the land, e.g. Vylaria
   epithet: null
   symbol: null
   governance:
@@ -1409,7 +1407,9 @@ government through containment. Omitted or null governments do not match.
 ```
 ---
 shortcode: ""
-name: {full: ""}
+name:
+  full: ""
+  demonym: "" # the Rómandon word for one of its people, where they have one; omit otherwise
 type: place
 subType: settlement
 description: "" # short description of the settlement
@@ -1450,7 +1450,9 @@ TBD.
 ```
 ---
 shortcode: ""
-name: {full: ""}
+name:
+  full: ""
+  demonym: "" # the Rómandon word for one of its people, where they have one; omit otherwise
 type: place
 subType: region
 description: "" # Short one-line description of the region
@@ -1604,7 +1606,9 @@ fraud.
 3. **If no surviving note exists, mark the first use with a typed name span:**
    `[Full Name]{.name data-type="type/subType"}`. Use the declared type and
    subtype, or a bare type where appropriate; do not invent an unknown full
-   name or classification.
+   name or classification. The span also states its language,
+   `[Full Name]{.name data-type="type/subType" lang="khel"}`; a span that
+   leaves `lang` out is in the note's own language.
 4. **The note's own proper-name subject first appears in full as a name span,**
    without a self-link. Use `ref=` with the note's address, for example
    `[Azlet'Kutu]{.name ref=affiliation-azletkutu lang="khel"}`. Add the language

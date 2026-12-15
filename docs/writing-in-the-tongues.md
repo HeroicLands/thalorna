@@ -852,22 +852,35 @@ register:
 ### 7.1 A note's names by language
 
 The register lists the names a language gives; a note lists its own names. A
-note's `name.full` is its English name, and every other name it goes by is
+note's `name.full` is the title English text uses: the Rómandon name of an
+in-world subject, or the English name of an English-named subject. A note may
+leave `full` out, and its title is then its single language form, or failing
+that the form in the note's own language. Every other name it goes by is
 listed under the code of its language, the code `package-build.config.yaml`
-`languages:` maps to that language's note, or `en`:
+`languages:` maps to that language's note, or `en` for an English alternate:
 
 ```yaml
-name: { full: Turquoise People, kiichek: [Ishtem Tsul], teyu: [teyumi] }
+name:
+  full: Stóraldstjori
+  en: [Saga-Master]
+  nord: { full: sogmadur }
 ```
 
-- **The first form under a code** is that language's standard form.
-- **`en` never repeats `full`**, which already counts as English.
+- **A setting language takes a map** of `full`, the name as that language
+  writes it; `demonym`, its word for one of the people, on a note that states a
+  demonym; and `aliases`, its further forms. The list form
+  (`vedy: [bharava-devabhona, devabhona]`, standard form first) is deprecated
+  for every language but English and converts to the map.
+- **`name.en` is a list of English alternates**, never the title. It never
+  repeats `full` and takes no `full` or `demonym`.
+- **Every language form and every demonym is Rómandon**, spelled by Pronouncing
+  Thalorna with its marks. No name has an English respelling.
 - **A caseless language's forms are lowercase**: Tenlaya, Khelathi, Nordmal and
   every other tongue whose `data.roman` holds no capital letter. A note's forms
   follow `data.roman`, not the register, so a note's Vilari form keeps its
   capital while Vilari's register writes the same name in lowercase.
-- **A people** gives its English name as `full`, its own name first under its own
-  code, and another people's name for it, an exonym, under that people's code.
+- **A people** gives its own name under its own code, and another people's name
+  for it, an exonym, under that people's code.
   A name a note carries this way needs no `exonym:<tongue>` or `translation`
   row in the register.
 - **Names match whatever their case**, so `[tenlaya]{.name}` names the note whose
