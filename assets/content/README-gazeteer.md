@@ -365,6 +365,9 @@ and days of its `data.routes`, and by its `data.borders`. Distance is given in
 days of travel, with miles where a note needs them. A route or border is stated
 from both ends: the far note returns it.
 
+Setting prose gives areas in acres, lengths in miles, feet and inches, and
+weights in pounds.
+
 Maps exist only where the owner commissions them. Where the layout of a site or a
 building drives play, the note describes its connected areas instead: the
 entrances, each area, the ways between them and the distances.
