@@ -1,6 +1,6 @@
 ---
 shortcode: gandelis
-name: {full: Gandelis}
+name: {full: Gandelis, demonym: Gandelisian}
 type: place
 subType: settlement
 description: "A chartered town on the upper rim of the Berav basin, where the last royal road ends at a gate and the Wardens' ground begins, and where companies of hired guards are outfitted for the forest."

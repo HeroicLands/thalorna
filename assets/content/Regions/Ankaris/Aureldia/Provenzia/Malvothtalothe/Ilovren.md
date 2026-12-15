@@ -1,6 +1,6 @@
 ---
 shortcode: ilovren
-name: {full: Ilovren}
+name: {full: Ilovren, demonym: Ilovrenian}
 type: place
 subType: settlement
 description: "A lordship of Keravel Vale and the fortified seat of Kilan Ilovrel, a calculating lord who offers the Marshal his help against the vale's bandits and has an eye on his neighbors' land."

@@ -1,6 +1,6 @@
 ---
 shortcode: mylanthos
-name: {full: Milanthos}
+name: {full: Milanthos, demonym: Milanthosen}
 type: place
 subType: settlement
 description: "A farming village on the Tirellan circuit whose elder, a retired militia commander, shelters the healer-priest Azendas Damator."

@@ -1,6 +1,6 @@
 ---
 shortcode: vindara
-name: {full: Vindara}
+name: {full: Vindara, demonym: Vindaren}
 type: place
 subType: settlement
 description: "A prosperous wine town on the terraced hillsides of Hilen, all vintners, coopers and cellars cut into the slope, whose casks go down to the ports of Salkalon and whose two greatest vineyard houses have been at feud over one terrace wall for eleven years."

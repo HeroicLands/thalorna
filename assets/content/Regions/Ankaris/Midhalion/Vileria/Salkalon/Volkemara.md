@@ -1,6 +1,6 @@
 ---
 shortcode: volkhemara
-name: {full: Volkemara}
+name: {full: Volkemara, demonym: Volkemaren}
 type: place
 subType: settlement
 description: "A harbor town of boats and curing-sheds on the Salkalon coast, one of the province's four great fishing towns, whose net-masters set the price of salt fish in the capital and whose people keep the old rule that the sea's dead are not asked after."

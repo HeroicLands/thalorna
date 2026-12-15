@@ -1,6 +1,6 @@
 ---
 shortcode: dremenna
-name: {full: Dremenna}
+name: {full: Dremenna, demonym: Dremennen}
 type: place
 subType: settlement
 description: "A woodcrafters' village in a valley of the Nartun Kingdom, a street of open workshops where carvers, turners, coopers and joiners work the timber that comes down from the forest, and whose village elder keeps the peace."

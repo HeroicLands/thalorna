@@ -1,6 +1,6 @@
 ---
 shortcode: portaelion
-name: {full: Port Aelion}
+name: {full: Port Aelion, demonym: Aelionian}
 type: place
 subType: settlement
 description: "The kingdom's chief harbor, where the Lirve cliffs yield to sheltered water, the Admiral keeps his flag, the Envoys' College sends out its bards, and the tides keep their own hours."

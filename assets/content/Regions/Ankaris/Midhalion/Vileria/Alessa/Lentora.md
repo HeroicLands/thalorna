@@ -1,6 +1,6 @@
 ---
 shortcode: lentora
-name: {full: Lentora}
+name: {full: Lentora, demonym: Lentoren}
 type: place
 subType: settlement
 description: "The second city of Alessa, an old inland city of baths, guildhalls and magistrates' benches where the lesser senatorial houses and the propertied families do the province's ordinary business, and where a seat on the council can ruin the man who holds it."

@@ -1,6 +1,6 @@
 ---
 shortcode: gwefavel
-name: {full: Gefavel}
+name: {full: Gefavel, demonym: Gefavelian}
 type: place
 subType: region
 description: "The lands of the Princess of Gefavel in the valleys of the Satvote, held by a cadet branch of House Lédravren that lost its grants and the great seal under Vélarik III and means to win both back."

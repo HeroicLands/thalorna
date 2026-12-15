@@ -1,6 +1,6 @@
 ---
 shortcode: velysara
-name: {full: Velisara}
+name: {full: Velisara, demonym: Velisaren}
 type: place
 subType: settlement
 description: "A secondary city of Alessa, white-columned and visibly mended, which keeps the old patrician forms, a famous fire-school of the Thordimalon, the largest temple of the Black Flame in the province and, a day's ride away, the fenced ground where the Therona ended."

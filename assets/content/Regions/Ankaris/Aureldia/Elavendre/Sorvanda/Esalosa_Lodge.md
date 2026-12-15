@@ -1,6 +1,6 @@
 ---
 shortcode: eshalshldg
-name: {full: Ésalosa Lodge}
+name: {full: Ésalosa Lodge, demonym: Ésalosian}
 type: place
 subType: settlement
 description: "Áelendan settlement and ceremonial center"

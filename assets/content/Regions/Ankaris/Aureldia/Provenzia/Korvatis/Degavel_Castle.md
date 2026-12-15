@@ -1,6 +1,6 @@
 ---
 shortcode: degavelcstl
-name: {full: Degavel Castle, prov: [Torvila Degavel]}
+name: {full: Degavel Castle, demonym: Degavelian, prov: [Torvila Degavel]}
 type: place
 subType: settlement
 description: "The castle town of the earldom of Degavel in the Korvatis, seat of Rutal Pélanvri, Earl of Degavel, where the southern levy musters and the Pélanvri keep their house."

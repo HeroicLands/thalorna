@@ -1,6 +1,6 @@
 ---
 shortcode: delara
-name: {full: Delara}
+name: {full: Delara, demonym: Delaren}
 type: place
 subType: settlement
 description: "A market city of inns, drovers' yards and warehouses on one of the great roads into the capital, whose weekly market gathers the produce of the heartland's estates and weighs it on the city's own bronze measures before it goes on to Orzara."

@@ -1,6 +1,6 @@
 ---
 shortcode: sathvothe
-name: {full: Satvote}
+name: {full: Satvote, demonym: Satvotian}
 type: place
 subType: region
 description: "Provénzia's northern quarter—the Élavendren borderland, the Áelendan mountains that no crown truly holds, and the sea-frontier through which the Nordheim raids came."

@@ -1,6 +1,6 @@
 ---
 shortcode: harnasel
-name: {full: Harnasel}
+name: {full: Harnasel, demonym: Harnaselian}
 type: place
 subType: settlement
 description: "The beacon village nearest Olvalonke on the Lísere coast, which bakes the bread the Wardens' night watch at the Fen Door lives on and keeps its lamps lit every night of the winter."

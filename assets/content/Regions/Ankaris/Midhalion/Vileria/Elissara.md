@@ -1,6 +1,6 @@
 ---
 shortcode: aelissium
-name: {full: Elissara}
+name: {full: Elissara, demonym: Elissaren}
 type: place
 subType: settlement
 description: "A chartered free city of about 40,000 at the mouth of the River Vilaris, outside the provinces, where the capital's sea-borne supply goes from ship to barge and the trade guilds govern under the Orzas's charter."

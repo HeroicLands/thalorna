@@ -1,6 +1,6 @@
 ---
 shortcode: ruthelmar
-name: {full: Ruthelmar}
+name: {full: Ruthelmar, demonym: Ruthelmarian}
 type: place
 subType: settlement
 description: "The market town at the head of barge navigation on the Berav, forty miles inland, where the basin's grain and cattle are sold to the factors of Péravel and where the Gandelis road begins."

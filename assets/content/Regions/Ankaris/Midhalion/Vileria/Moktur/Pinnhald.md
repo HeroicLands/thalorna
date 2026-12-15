@@ -1,6 +1,6 @@
 ---
 shortcode: pinnhald
-name: {full: Pinnhald}
+name: {full: Pinnhald, demonym: Pinnhalden}
 type: place
 subType: settlement
 description: "A half-Varokh logging town of about three thousand on the forested slopes, where timber is felled and floated down the mountain rivers to the shipwrights of Salkalon, and the town answers first to its headmen and the timber-lords who hold the cutting-rights."

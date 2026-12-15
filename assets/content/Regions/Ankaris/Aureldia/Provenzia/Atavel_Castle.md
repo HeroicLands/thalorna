@@ -1,6 +1,6 @@
 ---
 shortcode: atavelcstl
-name: {full: Atavel Castle, prov: [Torvila Atavel]}
+name: {full: Atavel Castle, demonym: Atavelian, prov: [Torvila Atavel]}
 type: place
 subType: settlement
 description: "The castle town of the county of Atavel in the western basins of the Talote, the Count of Atavel's seat, where his steward keeps the county for an absent count and the count's brother keeps a second court."

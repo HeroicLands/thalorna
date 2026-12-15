@@ -1,6 +1,6 @@
 ---
 shortcode: braldvik
-name: {full: Bralvik}
+name: {full: Bralvik, demonym: Bralviken}
 type: place
 subType: settlement
 description: "Salkalon's largest fishing town, famous for its smoke-fish, and the one place on the Vilérian coast with a Nordmal name, given by a raiding crew stranded there in 443 AF."

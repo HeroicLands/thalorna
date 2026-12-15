@@ -1,6 +1,6 @@
 ---
 shortcode: aravantia
-name: {full: Aravantara}
+name: {full: Aravantara, demonym: Aravantaren}
 type: place
 subType: settlement
 description: "The provincial capital of Hilen: a walled city of yards, scales and granaries where the breadbasket's grain, wine and oil are weighed and taxed on their way to the capital, governed by an appointed therkos and run by the councils of the old landed houses."

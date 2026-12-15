@@ -1,6 +1,6 @@
 ---
 shortcode: messora
-name: {full: Messora}
+name: {full: Messora, demonym: Messoren}
 type: place
 subType: settlement
 description: "A harvest-market town of the southern Hilen estates, shuttered for most of the year, where the factors of the great houses settle the season's accounts with their tenants at the stone tables of the square and keep their counting-rooms and storehouses."

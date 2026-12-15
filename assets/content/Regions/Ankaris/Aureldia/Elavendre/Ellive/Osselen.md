@@ -1,6 +1,6 @@
 ---
 shortcode: osselen
-name: {full: Ósselen}
+name: {full: Ósselen, demonym: Ósselenian}
 type: place
 subType: settlement
 description: "A reed-cutters' village in the tidal marsh between Péravel and the sea, where the Berav braids through its beds, and where a drowned guard has just been found with a Warden's arrow in him."

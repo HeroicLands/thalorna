@@ -1,6 +1,6 @@
 ---
 shortcode: valarencity
-name: {full: Válaren City}
+name: {full: Válaren City, demonym: Válarenian}
 type: place
 subType: settlement
 

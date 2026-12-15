@@ -1,6 +1,6 @@
 ---
 shortcode: corvinus
-name: {full: Korvenara}
+name: {full: Korvenara, demonym: Korvenaren}
 type: place
 subType: settlement
 description: "The garrison town of Alessa, grown against the walls of a legion's camp built for more soldiers than it holds; it keeps the camp's hours, takes the province's recruits at fifteen and settles its veterans at thirty-five."

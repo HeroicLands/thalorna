@@ -1,6 +1,6 @@
 ---
 shortcode: skoraz
-name: {full: Soraks}
+name: {full: Soraks, demonym: Soraksen}
 type: place
 subType: settlement
 description: "A road-city of northern Alessa whose road no longer leads anywhere: about four thousand people among colonnades built for thirty thousand, living by the province's northern court and registry and by selling their city's stone."

@@ -1,6 +1,6 @@
 ---
 shortcode: stennvold
-name: {full: Stennvold}
+name: {full: Stennvold, demonym: Stennvolden}
 type: place
 subType: settlement
 description: "A high furnace town of about four thousand in a valley that is never free of smoke, where half-Varokh furnace-men smelt the ore of Zargonara for the smelt-masters who pay them, and the metal goes out under guard to the most jealous taxation in the empire."

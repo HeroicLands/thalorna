@@ -1,6 +1,6 @@
 ---
 shortcode: kalvanel
-name: {full: Kalvanel}
+name: {full: Kalvanel, demonym: Kalvanelian}
 type: place
 subType: settlement
 description: "A chartered pilgrims' village at the birch edge of the Tribal Lands, whose charter binds it to lodge any pilgrim for three nights and to refuse every hired company, and where a young scholar has come to ask leave."

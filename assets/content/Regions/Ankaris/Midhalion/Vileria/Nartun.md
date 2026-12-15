@@ -1,6 +1,6 @@
 ---
 shortcode: nartum
-name: {full: Nartun}
+name: {full: Nartun, demonym: Nartuni}
 type: place
 subType: settlement
 description: "The holy city of the Holy Kingdom of Nartun, about sixty thousand people on a long wooded height: the Holy Mother's hall at the summit, the king's hall on the terrace beneath it, twelve temples with their schools and treasuries, and walls held by the Order of the Sacred Flame."

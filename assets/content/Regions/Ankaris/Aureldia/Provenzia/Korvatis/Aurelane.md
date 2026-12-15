@@ -1,6 +1,6 @@
 ---
 shortcode: aureliane
-name: {full: Aurelane}
+name: {full: Aurelane, demonym: Aurelanian}
 type: place
 subType: settlement
 description: "The old Vilérian foundation of the southern interior—once the provincial capital and still the seat of Provénzian law and learning, a city of enormous prestige and diminished consequence."

@@ -1,6 +1,6 @@
 ---
 shortcode: kalderenna
-name: {full: Kalderenna}
+name: {full: Kalderenna, demonym: Kalderennen}
 type: place
 subType: settlement
 description: "A lumber settlement at the forest's edge in the Nartun Kingdom, all sawpits, timber yards and smoking charcoal clamps, whose fellers, sawyers and charcoal-burners work stands the prior marks and answer to a knight of the Flame."

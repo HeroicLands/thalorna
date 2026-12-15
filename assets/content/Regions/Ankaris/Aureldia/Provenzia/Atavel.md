@@ -1,6 +1,6 @@
 ---
 shortcode: athavel
-name: {full: Atavel}
+name: {full: Atavel, demonym: Atavelian}
 type: place
 subType: region
 description: "A county in the western basins of the Talote, held by Velzore Aitevis, Count of Atavel and Chancellor, who is divided from his brother over the inheritance and locked in rivalry with the Earl of Degavel."

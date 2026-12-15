@@ -1,6 +1,6 @@
 ---
 shortcode: granaria
-name: {full: Kelborara}
+name: {full: Kelborara, demonym: Kelboraren}
 type: place
 subType: settlement
 description: "The chief grain-market of central Hilen: a town of granaries, weighing-yards and sack-carriers where the harvest of a hundred estates is gathered and measured, and where an empty granary is the empire's first warning that its bread is short."

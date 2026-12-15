@@ -1,6 +1,6 @@
 ---
 shortcode: ostenna
-name: {full: Ostenna}
+name: {full: Ostenna, demonym: Ostennen}
 type: place
 subType: settlement
 description: "A small river-port town on the River Vilaris where the road meets the barges, whose boatmen, warehousemen and toll-clerks pass a great part of the capital's grain downstream and decide between them which barge goes and which one waits."

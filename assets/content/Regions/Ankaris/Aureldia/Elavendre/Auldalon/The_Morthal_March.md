@@ -1,6 +1,6 @@
 ---
 shortcode: morthalmrch
-name: {full: The Morthal March}
+name: {full: The Morthal March, demonym: Morthalian}
 type: place
 subType: region
 description: "The strip of shore and wooded hill east of Durmelen where Lísere gives way to the hills of Áuldalon, and the one land road round the head of Lísere Bay into Vristwald, held for the crown by the Morthal Watch."

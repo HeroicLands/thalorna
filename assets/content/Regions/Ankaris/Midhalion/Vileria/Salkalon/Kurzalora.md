@@ -1,6 +1,6 @@
 ---
 shortcode: kurzalora
-name: {full: Kurzalora}
+name: {full: Kurzalora, demonym: Kurzaloren}
 type: place
 subType: settlement
 description: "A pilgrimage town of the Salkalon coast below a shrine of Brazemas on the height above the sea, where sailors climb to make and keep their vows, the coast keeps its storm vigil each spring, and the admirals want the shrine's tower for a signal station."

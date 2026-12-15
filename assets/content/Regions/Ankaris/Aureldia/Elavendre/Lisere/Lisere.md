@@ -1,6 +1,6 @@
 ---
 shortcode: lisere
-name: {full: Lísere}
+name: {full: Lísere, demonym: Líserian}
 type: place
 subType: region
 description: "The northern coast of Élavendre, wrapped around Lísere Bay—cold but temperate, rich in fish, facing Vristwald across the water, and the kingdom's most raided shore."

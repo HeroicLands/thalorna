@@ -1,6 +1,6 @@
 ---
 shortcode: korvathis
-name: {full: Korvatis}
+name: {full: Korvatis, demonym: Korvatisian}
 type: place
 subType: region
 description: "The warm Vilérian shore and its hinterland—half of Provénzia's people and most of its money, holding the capital, the great ports, the old imperial city and the law."
