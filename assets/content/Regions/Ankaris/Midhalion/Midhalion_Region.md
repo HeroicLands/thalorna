@@ -1,11 +1,12 @@
 ---
 shortcode: midhalnrgn
-name: {full: Midhalión Region}
+name: {full: Midhalión Region, demonym: Midhalionen}
 type: place
 subType: region
 description: The Midhalión basin—a cross-continental constellation of polities ringing the Vilérian Sea, successor-lands of the old Vilérian Empire.
 tags: [region]
 data:
+  lang: vyl
   lore: [humanflk, grukarfolk, flksenali, flkkhazar, empirdclne, hstrymdhln]
   parents: [ankrscntnnt]
   population: {actual: 38000000}

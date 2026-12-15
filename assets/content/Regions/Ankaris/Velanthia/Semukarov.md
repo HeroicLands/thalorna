@@ -1,11 +1,12 @@
 ---
 shortcode: smkrv
-name: {full: Semukarov}
+name: {full: Semukarov, demonym: Semukarovian}
 type: place
 subType: settlement
 description: "The village of fishers and barley farmers at a bend of the river on the Khazrin frontier, which the Soqritur hold under a second law."
 tags: [village, velanthia]
 data:
+  lang: velt
   lore: []
   parents: [velanthrgn]
   population: {actual: 400}

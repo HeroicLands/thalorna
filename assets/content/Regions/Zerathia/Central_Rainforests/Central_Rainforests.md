@@ -6,6 +6,7 @@ subType: region
 description: Trackless equatorial jungle at the heart of Zerathia—teeming with life, disease, and scattered tribes whose spirit-traditions resist outside systematization.
 tags: [region]
 data:
+  lang: ekpe
   lore:
     - humanflk
     - flksenali

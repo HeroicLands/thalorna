@@ -1,11 +1,16 @@
 ---
 shortcode: longwinter
-name: {full: The Long Winter, kiichek: ["Ne'kulal"]}
+name: {full: The Long Winter, demonym: Ne'kulalalil, kiichek: ["Ne'kulal"]}
 type: place
 subType: region
 description: "The far south of the waste, months beyond the gate, where winter never ends, breath freezes solid and the ruins of an older age are said to lie under the ice."
 tags: [region, waste, ice]
-data: {lore: [], parents: [xelemixbalrgn], population: {actual: null}, packFolder: xelemixbal}
+data:
+  lang: kiichek
+  lore: []
+  parents: [xelemixbalrgn]
+  population: {actual: null}
+  packFolder: xelemixbal
 
 # terran_analog: Patagonia, the southern Andean icefields and Tierra del Fuego.
 ---

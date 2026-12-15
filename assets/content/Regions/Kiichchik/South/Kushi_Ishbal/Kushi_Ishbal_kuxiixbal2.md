@@ -1,11 +1,12 @@
 ---
 shortcode: kuxiixbal2
-name: {full: K'ushi Ish'bal}
+name: {full: K'ushi Ish'bal, demonym: K'ushi Ish'balalil}
 type: place
 subType: settlement
 description: "Seat of the plateau realm, a thin-aired garrison city that outfits expeditions into the southern wastes."
 tags: [city]
 data:
+  lang: kiichek
   lore: []
   parents: [kuxiixbalrgn]
   population: {actual: 2300}

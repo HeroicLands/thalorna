@@ -1,12 +1,13 @@
 ---
 shortcode: southkiichchik
-name: {full: Southern Kì'ìch'chik}
+name: {full: Southern Kì'ìch'chik, demonym: Kì'ìch'chik}
 type: place
 subType: region
 description: "The southern reaches of Kì'ìch'chik, where mountains give way to a garrison plateau, a poisoned threshold and the forsaken wastes."
 tags: [region]
 data:
   culture: southkiichchikclt
+  lang: kiichek
   lore: [southkiichchikclt]
   parents: [kiichchik]
   population: {actual: 3500000}

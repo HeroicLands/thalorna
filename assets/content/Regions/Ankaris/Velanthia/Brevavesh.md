@@ -1,11 +1,12 @@
 ---
 shortcode: brvvsh
-name: {full: Brevavesh}
+name: {full: Brevavesh, demonym: Brevaveshi}
 type: place
 subType: settlement
 description: "The fortress-town seat of the frontier princedom, which lives on its garrison's wages and eats the grain the lowlands send."
 tags: [town, fortified, frontier, velanthia]
 data:
+  lang: velt
   lore: []
   parents: [velanthrgn]
   routes: [{to: velriverroad, bearing: SE, mode: land, days: 5, terrain: [forest, road]}]

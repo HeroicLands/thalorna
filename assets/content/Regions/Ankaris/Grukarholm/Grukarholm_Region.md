@@ -1,11 +1,12 @@
 ---
 shortcode: grkrhlmrgn
-name: {full: Grukarholm Region}
+name: {full: Grukarholm Region, demonym: Grukar}
 type: place
 subType: region
 description: A landlocked concentration of Grukar nests amid dense mixed forest, vast marshlands and slow rivers, overlying the eastern edge of Vristwald and the northwestern reaches of Velanthia.
 tags: [region]
 data:
+  lang: gruk
   lore: [grukarfolk, grukarclt, hstrygrkrhlm, grimakburning]
   borders:
     - {to: vrystwald, bearing: W}

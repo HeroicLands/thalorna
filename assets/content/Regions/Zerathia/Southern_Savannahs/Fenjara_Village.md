@@ -1,11 +1,12 @@
 ---
 shortcode: fenjaravlg
-name: {full: Fénjara Village}
+name: {full: Fénjara Village, demonym: Fénjara}
 type: place
 subType: settlement
 description: "Village of the Fénjara, set back in the gallery forest where the savannah gives way to close bush—the tribe's seat, and the home of its spirit-trackers."
 tags: [village]
 data:
+  lang: nyal
   lore: []
   parents: [sthrnsvnhs]
   population: {actual: 250}

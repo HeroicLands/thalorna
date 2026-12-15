@@ -1,11 +1,12 @@
 ---
 shortcode: hasembecamp
-name: {full: Hasembe Camp}
+name: {full: Hasembe Camp, demonym: Hasembe}
 type: place
 subType: settlement
 description: "The well-camp on the Marches Road where the Hasembe hire out their riders and sell water to caravans."
 tags: [camp, well, south-marches]
 data:
+  lang: okha
   lore: []
   parents: [sthmrchsrgn]
   population: {actual: 1200}

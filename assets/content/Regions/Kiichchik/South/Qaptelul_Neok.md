@@ -1,11 +1,12 @@
 ---
 shortcode: qptlulneok
-name: {full: Q'aptel'ul Ne'ok}
+name: {full: Q'aptel'ul Ne'ok, demonym: Q'aptel'ul Ne'okalil}
 type: place
 subType: settlement
 description: "The garrison town at the southern edge of K'ushi Ish'bal's plateau, where the last cord of the Speaking Road is read, the Blood-Workers keep their southern garrison, and every expedition south is outfitted."
 tags: [garrison, town]
 data:
+  lang: kiichek
   lore: []
   parents: [kuxiixbalrgn]
   population: {actual: 1000}

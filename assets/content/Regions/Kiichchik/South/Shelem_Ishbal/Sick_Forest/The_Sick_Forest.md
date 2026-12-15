@@ -1,11 +1,16 @@
 ---
 shortcode: sickforest
-name: {full: The Sick Forest, kiichek: ["Shikesh Ts'ik'al"]}
+name: {full: The Sick Forest, demonym: Shikesh Ts'ik'alalil, kiichek: ["Shikesh Ts'ik'al"]}
 type: place
 subType: region
 description: "A rotting forest east of the Ash Country, where fungi grow the size of houses, spores bring madness or death, and the valleys glow green at night."
 tags: [region, waste, forest]
-data: {lore: [], parents: [xelemixbalrgn], population: {actual: null}, packFolder: xelemixbal}
+data:
+  lang: kiichek
+  lore: []
+  parents: [xelemixbalrgn]
+  population: {actual: null}
+  packFolder: xelemixbal
 
 # terran_analog: the Chaco and the Atlantic forest of the Paraná basin.
 ---

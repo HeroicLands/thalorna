@@ -1,11 +1,12 @@
 ---
 shortcode: brlvsh
-name: {full: Brelavesh}
+name: {full: Brelavesh, demonym: Brelaveshi}
 type: place
 subType: settlement
 description: "The river-port seat of the port princedom and Velanthia's one city, where the merchant houses' warehouses line the quays."
 tags: [city, port, river, velanthia]
 data:
+  lang: velt
   lore: []
   parents: [velanthrgn]
   routes:

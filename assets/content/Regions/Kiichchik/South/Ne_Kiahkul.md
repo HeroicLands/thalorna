@@ -1,11 +1,12 @@
 ---
 shortcode: nekiahkul
-name: {full: Ne' Ki'ahkul}
+name: {full: Ne' Ki'ahkul, demonym: Ne' Ki'ahkulalil}
 type: place
 subType: settlement
 description: "The forge town on the flank of a smoking mountain in Ish'bal Tsa'ku, whose smith kin make the steel the warriors of the south carry and the obsidian the priests cut with."
 tags: [town, mining]
 data:
+  lang: kiichek
   lore: []
   parents: [ixbaltzakurgn]
   population: {actual: 1000}

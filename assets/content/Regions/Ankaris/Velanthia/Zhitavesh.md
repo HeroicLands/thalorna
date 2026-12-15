@@ -1,11 +1,12 @@
 ---
 shortcode: zhtvsh
-name: {full: Zhitavesh}
+name: {full: Zhitavesh, demonym: Zhitaveshi}
 type: place
 subType: settlement
 description: "The walled seat of the grain princedom, a town of the lowland belt with the prince's granary and the great granary monastery at its market square."
 tags: [town, velanthia]
 data:
+  lang: velt
   lore: []
   parents: [velanthrgn]
   routes:

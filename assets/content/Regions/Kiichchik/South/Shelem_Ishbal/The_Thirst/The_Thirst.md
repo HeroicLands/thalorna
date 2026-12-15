@@ -1,11 +1,16 @@
 ---
 shortcode: thethirst
-name: {full: The Thirst, kiichek: ["Ts'ikukal"]}
+name: {full: The Thirst, demonym: Ts'ikukalalil, kiichek: ["Ts'ikukal"]}
 type: place
 subType: region
 description: "The kindest country of the waste, a hot desert of gravel, creosote and dry lakes along the western coast, where water lies a week apart and distances lie."
 tags: [region, waste, desert]
-data: {lore: [], parents: [xelemixbalrgn], population: {actual: null}, packFolder: xelemixbal}
+data:
+  lang: kiichek
+  lore: []
+  parents: [xelemixbalrgn]
+  population: {actual: null}
+  packFolder: xelemixbal
 
 # terran_analog: the Atacama coast and the Monte desert of western Argentina, in the character of the Mojave.
 ---

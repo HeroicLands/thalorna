@@ -1,11 +1,12 @@
 ---
 shortcode: tvskvsh
-name: {full: Tveskavesh}
+name: {full: Tveskavesh, demonym: Tveskaveshi}
 type: place
 subType: settlement
 description: "The walled market town at the foot of the southern range, where the grain wagons of the lowlands change teams for the pass road and the ore of the mining country comes down."
 tags: [town, velanthia]
 data:
+  lang: velt
   lore: []
   parents: [velanthrgn]
   routes: [{to: velgrainroad, bearing: N, mode: land, days: 2, terrain: [plain, road]}]

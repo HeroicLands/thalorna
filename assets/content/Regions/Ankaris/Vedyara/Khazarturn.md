@@ -1,11 +1,12 @@
 ---
 shortcode: khazarturn
-name: {full: Khazartúrn, en: [The City of the Seven Towers]}
+name: {full: Khazartúrn, demonym: Khazarturni, en: [The City of the Seven Towers]}
 type: place
 subType: settlement
 description: "The sealed city of the Khazari, cut into the cliff of a mountain valley around seven spurs finished as towers, intact, in good order and the tomb of the thirty thousand who died in it."
 tags: [mountain, sacred]
 data:
+  lang: khaz
   lore: [flkkhazar]
   parents: [ankrscntnnt]
   population: {actual: 0}

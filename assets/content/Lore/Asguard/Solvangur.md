@@ -1,11 +1,16 @@
 ---
 shortcode: solvangur
-name: {full: Solvangur, en: [The Sun-Field]}
+name: {full: Solvangur, demonym: Solvangurian, en: [The Sun-Field]}
 type: place
 subType: region
 description: "Solrún's region of Asguard, the open field taking the other half of the honored dead, with the hall of the same name at its head."
 tags: [asguardian]
-data: {lore: [], parents: [asguard], population: {actual: null}, packFolder: settinglore}
+data:
+  lang: nord
+  lore: []
+  parents: [asguard]
+  population: {actual: null}
+  packFolder: settinglore
 ---
 
 The skalds give Solvangur to [[lore-solrundty|Solrún]]: it is her region of [[place-asguard|Asguard]], and the destination of the half of the honored dead who do not go to [[place-valsal|Valsal]]. The field is Solvangur and the hall at the head of it is [[place-solvangurhall|Sólrunsholl]].

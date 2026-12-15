@@ -1,11 +1,12 @@
 ---
 shortcode: tvsknv
-name: {full: Tveskanov}
+name: {full: Tveskanov, demonym: Tveskanovian}
 type: place
 subType: settlement
 description: "The muster town of the Sevret Host, close under the southern range, where its riders gather for the pass patrols."
 tags: [town, velanthia]
 data:
+  lang: velt
   lore: []
   parents: [velanthrgn]
   population: {actual: 3000}

@@ -1,6 +1,6 @@
 ---
 shortcode: centralkiichchik
-name: {full: Central Kì'ìch'chik}
+name: {full: Central Kì'ìch'chik, demonym: Kì'ìch'chik}
 type: place
 subType: region
 description: "The heartland of Kì'ìch'chik, four realms of pyramid-cities, observatories and trade roads bound by one priesthood."

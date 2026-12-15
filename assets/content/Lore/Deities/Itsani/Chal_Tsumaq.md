@@ -1,11 +1,11 @@
 ---
 shortcode: chaltzumaq
-name: {full: Ch'al Ts'umaq}
+name: {full: Ch'al Ts'umaq, demonym: Ch'al Ts'umaqalil}
 type: place
 subType: region
 description: "The Itsani underworld beneath every sinkhole, cave and sacred spring—a labyrinth of chambers, trials and deceptions the soul must pass to be reborn."
 tags: []
-data: {lore: [], parents: [], population: {actual: 0}, packFolder: settinglore}
+data: {lang: kiichek, lore: [], parents: [], population: {actual: 0}, packFolder: settinglore}
 ---
 
 ## Overview {#overview}

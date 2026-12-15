@@ -1,11 +1,12 @@
 ---
 shortcode: thumbelcamp
-name: {full: Thumbel Camp}
+name: {full: Thumbel Camp, demonym: Thumbelé}
 type: place
 subType: settlement
 description: "A Dorumbe clan's tents around a rock-cistern in the western belt of the South Marches, where the clan's pens stand beside the water."
 tags: [camp, well, south-marches]
 data:
+  lang: okha
   lore: []
   parents: [sthmrchsrgn]
   population: {actual: 900}

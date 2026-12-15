@@ -6,6 +6,7 @@ subType: region
 description: "The dry west of the Southern Savannahs—open grass west of Ruwozi country that thins into pale stone and red sand, ranged by small nomadic tribes outside the Long Pact, and ending in the far-southwestern desert the savannah peoples hold to be the home of their dead."
 tags: [region]
 data:
+  lang: nyal
   lore: [humanflk, herdclanclt]
   parents: [sthrnsvnhs]
   borders: []

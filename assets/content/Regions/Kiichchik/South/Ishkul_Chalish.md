@@ -1,11 +1,12 @@
 ---
 shortcode: ixkulchalix
-name: {full: Ishkul Ch'alish}
+name: {full: Ishkul Ch'alish, demonym: Ishkul Ch'alishalil}
 type: place
 subType: settlement
 description: "The temple-city of the sacred lake of K'ushi Ish'bal, whose priests own the lake, its boats and the greatest herds of the plateau, and whose southern shore they have closed."
 tags: [city, temple]
 data:
+  lang: kiichek
   lore: []
   parents: [kuxiixbalrgn]
   population: {actual: 1100}

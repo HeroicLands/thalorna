@@ -1,11 +1,12 @@
 ---
 shortcode: xelemchalix
-name: {full: Shelem Ch'alish}
+name: {full: Shelem Ch'alish, demonym: Shelem Ch'alishalil}
 type: place
 subType: settlement
 description: "The gate of the south: a fortress-temple of Q'aptel Tsa'kul at the edge of the waste, where parties wait for an opened day, hear their own funeral recited, and leave through the last gate on the continent."
 tags: [fortress, village]
 data:
+  lang: kiichek
   lore: []
   parents: [qapteltzaklrgn]
   population: {actual: 900}

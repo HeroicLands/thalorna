@@ -1,11 +1,12 @@
 ---
 shortcode: dorumbecamp
-name: {full: Dorumbe Camp}
+name: {full: Dorumbe Camp, demonym: Dorumbe}
 type: place
 subType: settlement
 description: "The well-camp at the foot of the western spurs where the elders of the Dorumbe sit and the tribute stock is gathered."
 tags: [camp, well, south-marches]
 data:
+  lang: okha
   lore: []
   parents: [sthmrchsrgn]
   population: {actual: 1500}

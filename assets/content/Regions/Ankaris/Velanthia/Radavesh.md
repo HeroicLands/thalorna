@@ -1,11 +1,12 @@
 ---
 shortcode: rdvsh
-name: {full: Radavesh}
+name: {full: Radavesh, demonym: Radaveshi}
 type: place
 subType: settlement
 description: "A palisaded river landing where the fur boats of the northern forest unload."
 tags: [town, port, river, velanthia]
 data:
+  lang: velt
   lore: []
   parents: [velanthrgn]
   population: {actual: 4000}

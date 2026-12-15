@@ -1,11 +1,12 @@
 ---
 shortcode: ixbaltzaku2
-name: {full: Ish'bal Tsa'ku}
+name: {full: Ish'bal Tsa'ku, demonym: Ish'bal Tsa'kualil}
 type: place
 subType: settlement
 description: "Seat of a mountain-and-river realm of fortress-cities, gold-working and absolute priestly control of trade."
 tags: [city]
 data:
+  lang: kiichek
   lore: []
   parents: [ixbaltzakurgn]
   population: {actual: 4500}

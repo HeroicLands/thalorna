@@ -1,11 +1,12 @@
 ---
 shortcode: vylarianse
-name: {full: Vilérian Sea}
+name: {full: Vilérian Sea, demonym: Vilérian}
 type: place
 subType: region
 description: The great inland sea at the heart of Midhalión—highway of empire, maritime artery of the Aureldian and Ashaian faiths.
 tags: [region]
 data:
+  lang: vyl
   lore: []
   parents: [ankrscntnnt, xerathia]
   borders:

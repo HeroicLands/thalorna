@@ -1,11 +1,12 @@
 ---
 shortcode: qapteltzaklrgn
-name: {full: Q'aptel Tsa'kul Region}
+name: {full: Q'aptel Tsa'kul Region, demonym: Q'aptel Tsa'kulalil}
 type: place
 subType: region
 description: "Toxic mineral flats, geothermal vents and storm-wracked scrubland—the land of Q'aptel Tsa'kul, the threshold of the southern wastes."
 tags: [region]
 data:
+  lang: kiichek
   borders: [{to: kuxiixbalrgn, bearing: N}, {to: xelemixbalrgn, bearing: S}]
   culture: southkiichchikclt
   lore: [southkiichchikclt]

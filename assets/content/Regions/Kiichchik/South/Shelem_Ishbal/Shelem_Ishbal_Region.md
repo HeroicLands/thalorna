@@ -1,11 +1,12 @@
 ---
 shortcode: xelemixbalrgn
-name: {full: Shelem Ish'bal Region}
+name: {full: Shelem Ish'bal Region, demonym: Shelem Ish'balalil}
 type: place
 subType: region
 description: "The waste at the bottom of Kì'ìch'chik: ash, desert, sick forest, dead water and ice, under a sky of the wrong colors, where distances lie and most who go in feed the ground."
 tags: [region, waste]
 data:
+  lang: kiichek
   borders: [{to: qapteltzaklrgn, bearing: N}]
   lore: []
   parents: [southkiichchik]

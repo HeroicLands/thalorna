@@ -1,11 +1,12 @@
 ---
 shortcode: chakultzklrgn
-name: {full: Ch'akul Tsa'kul Region}
+name: {full: Ch'akul Tsa'kul Region, demonym: Ch'akul Tsa'kulalil}
 type: place
 subType: region
 description: "Sand seas, mesas and salt flats—the land of Ch'akul Tsa'kul, the desert barrier at the southern edge of Northern Kì'ìch'chik."
 tags: [region]
 data:
+  lang: kiichek
   borders: [{to: teyumirgn, bearing: N}]
   lore: []
   parents: [northkiichchik]

@@ -1,11 +1,12 @@
 ---
 shortcode: vlkvsh
-name: {full: Volkavesh}
+name: {full: Volkavesh, demonym: Volkaveshi}
 type: place
 subType: settlement
 description: "The palisaded muster town of the Tarvál Host, where its ataman sits and the caravans pay the toll."
 tags: [town, velanthia]
 data:
+  lang: velt
   lore: []
   parents: [velanthrgn]
   population: {actual: 3500}

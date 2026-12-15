@@ -1,11 +1,12 @@
 ---
 shortcode: dbrvsh
-name: {full: Dobravesh}
+name: {full: Dobravesh, demonym: Dobraveshi}
 type: place
 subType: settlement
 description: "The lowland's second grain market, a walled town where a monastic barn and the prince's granary stand side by side."
 tags: [town, velanthia]
 data:
+  lang: velt
   lore: []
   parents: [velanthrgn]
   population: {actual: 5000}

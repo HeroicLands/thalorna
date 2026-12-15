@@ -1,11 +1,12 @@
 ---
 shortcode: krdshv
-name: {full: Krodashov}
+name: {full: Krodashov, demonym: Krodashovian}
 type: place
 subType: settlement
 description: "The muster town of the Khorad Host on the steppe margin, where the Host holds its gatherings."
 tags: [town, velanthia]
 data:
+  lang: velt
   lore: []
   parents: [velanthrgn]
   population: {actual: 2500}

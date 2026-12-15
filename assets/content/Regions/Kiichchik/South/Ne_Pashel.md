@@ -1,11 +1,12 @@
 ---
 shortcode: nepaxel
-name: {full: Ne' P'ashel}
+name: {full: Ne' P'ashel, demonym: Ne' P'ashelalil}
 type: place
 subType: settlement
 description: "The river-junction market town of Ish'bal Tsa'ku, where llama-trains from the highlands meet the jungle canoes, the cargo waits for an opened day, and the two halves of the town quarrel over every wharf."
 tags: [town, market]
 data:
+  lang: kiichek
   lore: []
   parents: [ixbaltzakurgn]
   population: {actual: 1400}

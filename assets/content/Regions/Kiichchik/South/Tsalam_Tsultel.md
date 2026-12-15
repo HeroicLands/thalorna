@@ -1,11 +1,12 @@
 ---
 shortcode: tzalamtzltl
-name: {full: Ts'alam Ts'ultel}
+name: {full: Ts'alam Ts'ultel, demonym: Ts'alam Ts'ultelalil}
 type: place
 subType: settlement
 description: "The fortress of the high pass of Ish'bal Tsa'ku, cut into living rock above the clouds, where every load that crosses the mountains is declared, counted and tolled, and the valleys serve their turn on the walls."
 tags: [fortress, city]
 data:
+  lang: kiichek
   lore: []
   parents: [ixbaltzakurgn]
   population: {actual: 1100}

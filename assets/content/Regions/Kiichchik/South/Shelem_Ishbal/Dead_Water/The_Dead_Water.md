@@ -1,11 +1,16 @@
 ---
 shortcode: deadwater
-name: {full: The Dead Water, kiichek: ["Ne' Ts'uqil"]}
+name: {full: The Dead Water, demonym: Ne' Ts'uqilalil, kiichek: ["Ne' Ts'uqil"]}
 type: place
 subType: region
 description: "The swamps of the waste's great rivers, south of the Sick Forest: reed, mud and fever, with things in the water that are neither snake nor lizard and a lake whose water is sweet."
 tags: [region, waste, swamp]
-data: {lore: [], parents: [xelemixbalrgn], population: {actual: null}, packFolder: xelemixbal}
+data:
+  lang: kiichek
+  lore: []
+  parents: [xelemixbalrgn]
+  population: {actual: null}
+  packFolder: xelemixbal
 
 # terran_analog: the Iberá wetlands and the lower Paraná with its delta.
 ---

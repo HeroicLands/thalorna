@@ -1,11 +1,12 @@
 ---
 shortcode: ixbaltzakurgn
-name: {full: Ish'bal Tsa'ku Region}
+name: {full: Ish'bal Tsa'ku Region, demonym: Ish'bal Tsa'kualil}
 type: place
 subType: region
 description: "Snow-crowned mountains, terraced highlands and jungle river valleys—the land of Ish'bal Tsa'ku, in Southern Kì'ìch'chik."
 tags: [region]
 data:
+  lang: kiichek
   borders: [{to: kuxiixbalrgn, bearing: S}]
   culture: southkiichchikclt
   lore: [southkiichchikclt]
