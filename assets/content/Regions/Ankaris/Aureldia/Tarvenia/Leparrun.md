@@ -1,6 +1,6 @@
 ---
 shortcode: leparrun
-name: {full: Leparrun}
+name: {full: Leparrun, demonym: Leparruni}
 type: place
 subType: settlement
 description: "A small highland village of Eskarath below a mountain pass, named for the stone that marks the pass and the shrine to the pass's spirit beside it, whose guides take travelers over at a price."

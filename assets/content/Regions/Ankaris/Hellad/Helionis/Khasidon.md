@@ -1,6 +1,6 @@
 ---
 shortcode: khasidon
-name: {full: Khasidon}
+name: {full: Khasidon, demonym: Khasidites}
 type: place
 subType: settlement
 description: "A walled iron-mining town of about 3,500 in the Helionite mountains, held by Thirenae, whose furnaces burn day and night on grain bought from the foothill lowlands."

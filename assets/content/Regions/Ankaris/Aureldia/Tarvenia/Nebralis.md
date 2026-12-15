@@ -1,6 +1,6 @@
 ---
 shortcode: nebralis
-name: {full: Nebralis}
+name: {full: Nebralis, demonym: Nebralisi}
 type: place
 subType: settlement
 description: "A port town of about 6,000 on Tarvénia's coast, growing rich on its harbor, where the merchant houses that control the harbor trade are taking hold of the council while the fishing families, the farms above the town and their priestess keep the Freemen's Assembly."

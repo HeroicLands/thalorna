@@ -1,6 +1,6 @@
 ---
 shortcode: thyrenae2
-name: {full: Thirenae}
+name: {full: Thirenae, demonym: Thirenean}
 type: place
 subType: settlement
 description: "The oldest and most prestigious Helionite town, seat of the great academies, the Library of Thirenae and the first home of the Epistémion."

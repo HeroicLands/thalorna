@@ -1,6 +1,6 @@
 ---
 shortcode: myrtillos
-name: {full: Mirtelos}
+name: {full: Mirtelos, demonym: Mirtelites}
 type: place
 subType: settlement
 description: "A coastal Helionite city of about 20,000 people on the Kostaros District shore, fed by the grain ships that call at its quays."

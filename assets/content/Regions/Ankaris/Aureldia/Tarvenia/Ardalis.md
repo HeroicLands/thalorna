@@ -1,6 +1,6 @@
 ---
 shortcode: ardalis
-name: {full: Ardalis}
+name: {full: Ardalis, demonym: Ardalisi}
 type: place
 subType: settlement
 description: "The iron town of Asturath, a day's climb below Lezkora on the plateau road, whose forges make the crossbows and blades the mountain companies carry abroad."

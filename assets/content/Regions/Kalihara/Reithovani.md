@@ -1,6 +1,6 @@
 ---
 shortcode: reithovani
-name: {full: Reithovani}
+name: {full: Reithovani, demonym: Reithovanin}
 type: place
 subType: settlement
 description: "A fishing village on the eastern coast of Kalihara, a half-day south of Ilovanu, whose fishing-stone has gone white and whose kaan-vaar has done something to the village that nobody names."

@@ -1,6 +1,6 @@
 ---
 shortcode: torvaleth
-name: {full: Torvaleth}
+name: {full: Torvaleth, demonym: Torvalethi}
 type: place
 subType: settlement
 description: "The red-brick capital of the Kingdom of Lyenrik, a market town at the ford of the Thalsira that holds the king's hall, the Court of Pleas, the cattle market of the lowlands and the greatest harvest fair in Tarvénia."

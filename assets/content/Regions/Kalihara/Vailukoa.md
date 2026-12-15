@@ -1,6 +1,6 @@
 ---
 shortcode: vaelukoa
-name: {full: Vailukoa}
+name: {full: Vailukoa, demonym: Vailukoan}
 type: place
 subType: settlement
 description: "A reef village on Kalihara's eastern coast, between Nalurithan and the approaches off Thilvari, beside a current-stone that has run intermittently for a generation, where the island's pilots are raised."

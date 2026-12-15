@@ -1,6 +1,6 @@
 ---
 shortcode: hadrithon
-name: {full: Hadrithon}
+name: {full: Hadrithon, demonym: Hadrithites}
 type: place
 subType: settlement
 description: "A walled marble-quarrying town of about 2,900 on a white cliff of the Helionite mountains, held by Marthelea, whose blocks go down a single paved road to the builders of Marthelea."

@@ -1,6 +1,6 @@
 ---
 shortcode: theradon2
-name: {full: Theradon}
+name: {full: Theradon, demonym: Theradoni}
 type: place
 subType: settlement
 description: "An inland Helionite town of terraced marble, old libraries and a Epistémion chapterhouse, whose citizens consider themselves qualified to instruct everyone else."

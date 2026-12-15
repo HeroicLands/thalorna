@@ -1,6 +1,6 @@
 ---
 shortcode: rakiria
-name: {full: Rakiria}
+name: {full: Rakiria, demonym: Rakirites}
 type: place
 subType: settlement
 description: "A walled gold-mining town of about 2,400 on a high shelf of the Helionite mountains, held by Ghenthos, small in output and heavy with guards, living on grain carried up from the southern lowlands."

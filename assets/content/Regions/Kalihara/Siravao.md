@@ -1,6 +1,6 @@
 ---
 shortcode: siravao
-name: {full: Siravao}
+name: {full: Siravao, demonym: Siravaon}
 type: place
 subType: settlement
 description: "In the valley behind Vasuran at the foot of the Southern Stair."

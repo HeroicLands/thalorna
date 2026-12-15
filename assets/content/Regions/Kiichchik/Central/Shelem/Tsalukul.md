@@ -1,6 +1,6 @@
 ---
 shortcode: tsalukul
-name: {full: "Ts'alukul"}
+name: {full: "Ts'alukul", demonym: Ts'alukulalil}
 type: place
 subType: settlement
 description: "The City of Rivers: the Shelem river town built across several tributaries of the Misty River, where the jungle's feathers, hides, cacao and herbs are gathered for the north, governed by a council of merchant families and priests."

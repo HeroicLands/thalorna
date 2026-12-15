@@ -1,6 +1,6 @@
 ---
 shortcode: chalpuuts
-name: {full: "Ch'al Pu'uts"}
+name: {full: "Ch'al Pu'uts", demonym: Ch'al Pu'utsalil}
 type: place
 subType: settlement
 description: "Beneath the Mesa: the Shelem town at the foot of a sheer-walled table mountain, where oath-bound herbalists sell the vision-vine and plants found nowhere else, and the rarest goods of the jungle change hands."

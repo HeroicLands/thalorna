@@ -1,6 +1,6 @@
 ---
 shortcode: xelem2
-name: {full: Shelem}
+name: {full: Shelem, demonym: Shelemalil}
 type: place
 subType: settlement
 description: "The seat of the river realm, the Land of Birds: a long ridge city where two great rivers meet, ruled by one of Shelem's few Sun Lords, whose macaw yards and feather market supply the north."

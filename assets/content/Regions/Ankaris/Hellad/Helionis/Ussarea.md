@@ -1,6 +1,6 @@
 ---
 shortcode: ussarea
-name: {full: Ussarea}
+name: {full: Ussarea, demonym: Ussarites}
 type: place
 subType: settlement
 description: "A walled caravan town of about 2,300 at the foot of the last ridge in north-eastern Helionis, held by Thirenae, living on water, fodder and lodging for the trains that cross the salt pan below it on the road to the inland seas."

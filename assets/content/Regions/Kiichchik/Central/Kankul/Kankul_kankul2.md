@@ -1,6 +1,6 @@
 ---
 shortcode: kankul2
-name: {full: K'ankul}
+name: {full: K'ankul, demonym: K'ankulalil}
 type: place
 subType: settlement
 description: "The seat of the realm of astronomers and scribes in the limestone lowlands of the east: a white city around a round tower, home of the Star House that reckons the days for every city the cords reach."

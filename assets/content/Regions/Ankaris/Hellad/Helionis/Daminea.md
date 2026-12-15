@@ -1,6 +1,6 @@
 ---
 shortcode: daminea
-name: {full: Daminea}
+name: {full: Daminea, demonym: Daminites}
 type: place
 subType: settlement
 description: "A walled caravan town of about 2,800 at the foot of the last ridge, over a seasonal marsh on the road to the inland seas, held by Ghenthos, living on the wool and horse trade of the steppe margin and buying its bread from the farms upstream."

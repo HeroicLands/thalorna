@@ -1,6 +1,6 @@
 ---
 shortcode: lezkora
-name: {full: Lezkora}
+name: {full: Lezkora, demonym: Lezkoran}
 type: place
 subType: settlement
 description: "The fortress-city on a cliff-walled plateau in Asturath's central mountains, seat of the kings of Asturath and of Tarvénia's elected High King, reached by one road and one gate."

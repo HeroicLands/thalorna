@@ -1,6 +1,6 @@
 ---
 shortcode: neokbaatergn
-name: {full: Ne'ok Ba'ate Region}
+name: {full: Ne'ok Ba'ate Region, demonym: Ne'ok Ba'atealil}
 type: place
 subType: region
 description: "The volcanic isthmus and its two coasts—the land of Ne'ok Ba'ate, the corridor binding Central Kì'ìch'chik to the south."

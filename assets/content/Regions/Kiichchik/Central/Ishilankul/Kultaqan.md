@@ -1,6 +1,6 @@
 ---
 shortcode: kultaqan
-name: {full: "Kul'taq'an"}
+name: {full: "Kul'taq'an", demonym: Kul'taq'analil}
 type: place
 subType: settlement
 description: "The Seat of the Priests: the plateau city of Ish'ilankul where the Q'emul Tq'an sits at the Sacred Foundation, the Speaking Road has its central dispatch, and every pilgrim of the continent hopes to come once."

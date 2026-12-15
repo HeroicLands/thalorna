@@ -1,6 +1,6 @@
 ---
 shortcode: lishepikum
-name: {full: "Lishep'ikum"}
+name: {full: "Lishep'ikum", demonym: Lishep'ikumalil}
 type: place
 subType: settlement
 description: "The Thrice-Built: the K'ankul city whose temple groups stand on an artificial platform raised three times, each over the last, to give its reckoners a clean horizon on every side."

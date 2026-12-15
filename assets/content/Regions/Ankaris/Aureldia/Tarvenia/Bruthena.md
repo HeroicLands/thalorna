@@ -1,6 +1,6 @@
 ---
 shortcode: bruthena
-name: {full: Bruthena}
+name: {full: Bruthena, demonym: Bruthenan}
 type: place
 subType: settlement
 description: "The castle town at the last bridge over the Thalsira, where the river barges unload for the road to Valthari and the southern tower of Lyenrik's watch-chain looks over the salt marsh to the sea."

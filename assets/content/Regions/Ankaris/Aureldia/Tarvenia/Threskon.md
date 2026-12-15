@@ -1,6 +1,6 @@
 ---
 shortcode: threskon
-name: {full: Threskon}
+name: {full: Threskon, demonym: Threskoni}
 type: place
 subType: settlement
 description: "The salt town of the Free City of Valthari, a harbor of about 2,500 in a lagoon behind the dunes of Tarvénia's sandy southern coast, whose pans salt the herring and cod of Galvaren."

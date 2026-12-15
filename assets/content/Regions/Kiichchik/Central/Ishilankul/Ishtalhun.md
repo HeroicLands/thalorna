@@ -1,6 +1,6 @@
 ---
 shortcode: ishtalhun
-name: {full: "Ishtal'hun"}
+name: {full: "Ishtal'hun", demonym: Ishtal'hunalil}
 type: place
 subType: settlement
 description: "The Place of Obsidian Blood: a city of Ish'ilankul under a ridge of volcanic glass, which makes the plateau's blades and mirrors, trains its captive-warriors, and holds the training ground of the Blood-Workers."

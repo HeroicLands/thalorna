@@ -1,6 +1,6 @@
 ---
 shortcode: gerdoibun
-name: {full: Gerdoibun}
+name: {full: Gerdoibun, demonym: Gerdoibuni}
 type: place
 subType: settlement
 description: "A highland village of Eskarath in a valley of old oaks, whose grove holds a shrine to the forest guardians."

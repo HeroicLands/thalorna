@@ -1,6 +1,6 @@
 ---
 shortcode: qokulqat
-name: {full: "Q'o Kul'qat"}
+name: {full: "Q'o Kul'qat", demonym: Q'o Kul'qatalil}
 type: place
 subType: settlement
 description: "The Twin Pyramid: the independent city of Ne'ok Ba'ate whose two pyramids stand side by side, one a hand's width higher, whose carvers cut the finest stones on the continent, and whose jade comes out of the mountains behind it."

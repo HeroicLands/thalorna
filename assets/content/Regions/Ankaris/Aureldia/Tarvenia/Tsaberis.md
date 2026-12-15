@@ -1,6 +1,6 @@
 ---
 shortcode: tsaberis
-name: {full: Tsaberis}
+name: {full: Tsaberis, demonym: Tsaberisi}
 type: place
 subType: settlement
 description: "The drove town of Asturath's high valleys north of Lezkora, where in one spring week the flocks go up to the summer meadows and the young men go down to the coast under contract."

@@ -1,6 +1,6 @@
 ---
 shortcode: tarvenirgn
-name: {full: Tarvénia Region}
+name: {full: Tarvénia Region, demonym: Tarvénian}
 type: place
 subType: region
 description: "The land of the oath stone, where every oath that matters is sworn on a stone held to be a piece of the Mother who is the mountains: three petty kingdoms, a free city and a free territory under an elected High King, whose crossbow companies keep their contracts to the letter."

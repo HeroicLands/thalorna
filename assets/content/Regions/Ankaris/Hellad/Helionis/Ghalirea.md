@@ -1,6 +1,6 @@
 ---
 shortcode: ghalirea
-name: {full: Ghalirea}
+name: {full: Ghalirea, demonym: Ghalirites}
 type: place
 subType: settlement
 description: "A walled copper-mining town of about 2,600 on a green-stained hillside of the Helionite mountains, held by Thirenae and fed by grain that climbs the passes from the coast."

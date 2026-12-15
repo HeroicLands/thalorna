@@ -1,6 +1,6 @@
 ---
 shortcode: kalorakaan
-name: {full: Kalorakaan}
+name: {full: Kalorakaan, demonym: Kalorakaanei}
 type: place
 subType: settlement
 description: "On the west coast where the Western Saddle road comes down to the sea."

@@ -1,6 +1,6 @@
 ---
 shortcode: enthara
-name: {full: Enthara}
+name: {full: Enthara, demonym: Entharan}
 type: place
 subType: settlement
 description: "Lyenrik's wine town, terraced into the south face of the eastern hills above the Thalsira, whose vintage is bought on the vine by Valthari's merchant houses."

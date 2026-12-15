@@ -1,6 +1,6 @@
 ---
 shortcode: kavrenath
-name: {full: Kávrenath}
+name: {full: Kávrenath, demonym: Kávrenathi}
 type: place
 subType: settlement
 description: "The frontier town at Asturath's eastern edge, where the road climbs toward the Kervaron Spine and the imperial frontier, home of the Warden of the March and of the crossbow companies of the valleys above it."

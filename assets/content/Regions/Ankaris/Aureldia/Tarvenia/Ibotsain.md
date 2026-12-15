@@ -1,6 +1,6 @@
 ---
 shortcode: ibotsain
-name: {full: Ibotsain}
+name: {full: Ibotsain, demonym: Ibotsaini}
 type: place
 subType: settlement
 description: "A highland village of Eskarath built round a spring with a shrine to its spirit, whose water and pasture the neighboring clans share by an order the Water-Warden keeps."

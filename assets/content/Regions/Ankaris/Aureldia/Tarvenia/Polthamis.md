@@ -1,6 +1,6 @@
 ---
 shortcode: polthamis
-name: {full: Polthamis}
+name: {full: Polthamis, demonym: Polthamisi}
 type: place
 subType: settlement
 description: "A Tarvenan city whose Great Temple of Árdavon trains the faith's priests in theology, law and the sword, and whose prelate seals the arbitrations and commissions of its traveling priests."

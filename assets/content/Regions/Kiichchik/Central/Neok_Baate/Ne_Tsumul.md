@@ -1,6 +1,6 @@
 ---
 shortcode: netsumul
-name: {full: "Ne' Ts'umul"}
+name: {full: "Ne' Ts'umul", demonym: Ne' Ts'umulalil}
 type: place
 subType: settlement
 description: "Red Water: the city above the great river of Ne'ok Ba'ate, whose astronomical monuments rival K'ankul's, whose fire temple carries the stair text of the Late Fire, and whose builder-priests keep the register of the realm's shut temples."

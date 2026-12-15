@@ -1,6 +1,6 @@
 ---
 shortcode: mubaria
-name: {full: Mubaria}
+name: {full: Mubaria, demonym: Mubarites}
 type: place
 subType: settlement
 description: "The largest caravan town of the Helionite hinterland, about 3,000 people at the foot of the last ridge, held by Theradon, where the roads from Bizaria and the steppe meet on the way to the inland seas and almost everything sold is carried in."

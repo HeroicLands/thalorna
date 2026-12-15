@@ -1,6 +1,6 @@
 ---
 shortcode: athenikos2
-name: {full: Ghenthos}
+name: {full: Ghenthos, demonym: Ghenthan}
 type: place
 subType: settlement
 description: "A Helionite town in which each year is named for its Arsir and the assembly of citizens stays sovereign over the wealthy families who hold it."

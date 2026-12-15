@@ -1,6 +1,6 @@
 ---
 shortcode: sorinei
-name: {full: Sorinei}
+name: {full: Sorinei, demonym: Sorinein}
 type: place
 subType: settlement
 description: "The gem-gravel and spice market of the river valleys behind Nalurithan, where the lineages trade among themselves and keep Nalurithan's merchant houses from reaching inland."

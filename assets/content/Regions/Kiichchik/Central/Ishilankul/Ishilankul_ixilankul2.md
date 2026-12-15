@@ -1,6 +1,6 @@
 ---
 shortcode: ixilankul2
-name: {full: Ish'ilankul}
+name: {full: Ish'ilankul, demonym: Ish'ilankulalil}
 type: place
 subType: settlement
 description: "The Seat of the Stars: the city of the Q'emulmah, first of the Sun Lords, where the plateau's tribute is counted in the Court of Tribute and a priest watches the sky from every temple summit through the night."

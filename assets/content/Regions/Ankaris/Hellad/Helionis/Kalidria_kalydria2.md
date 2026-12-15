@@ -1,6 +1,6 @@
 ---
 shortcode: kalydria2
-name: {full: Kalidria}
+name: {full: Kalidria, demonym: Kalidrian}
 type: place
 subType: settlement
 description: "The artists' town of Helionis, where patron families compete to fund the finest theater and the Academy of the Silver Veil trains the hetairin."

@@ -1,6 +1,6 @@
 ---
 shortcode: khaddaria
-name: {full: Khaddaria}
+name: {full: Khaddaria, demonym: Khaddarites}
 type: place
 subType: region
 description: "The mountain and steppe-edge hinterland of Helionis: mining country of about 300,000 people in twelve fortified towns and the villages that ring them, held by five of the city-states and open to marauders and the Black Flame."

@@ -1,6 +1,6 @@
 ---
 shortcode: nechakalkul
-name: {full: "Ne' Ch'akalkul"}
+name: {full: "Ne' Ch'akalkul", demonym: Ne' Ch'akalkulalil}
 type: place
 subType: settlement
 description: "The Great Water Seat: the K'ankul city whose pyramids stand at the edge of a field of sacred pools, and whose court reckoners have the most exact count of the bright star K'inish'ilan on the continent."

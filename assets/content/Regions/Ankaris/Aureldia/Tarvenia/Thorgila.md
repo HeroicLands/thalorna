@@ -1,6 +1,6 @@
 ---
 shortcode: thorgila
-name: {full: Thórgila}
+name: {full: Thórgila, demonym: Thórgilan}
 type: place
 subType: settlement
 description: "A hill town of about 2,500 in Tarvénia, with no sea in sight, whose autumn horse fair and its verse-duel set the measure for the fairs of the Thórgila valleys, and whose farms are run by women while their men are away under contract."

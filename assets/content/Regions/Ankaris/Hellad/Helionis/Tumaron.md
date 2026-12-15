@@ -1,6 +1,6 @@
 ---
 shortcode: tumaron
-name: {full: Tumaron}
+name: {full: Tumaron, demonym: Tumarites}
 type: place
 subType: settlement
 description: "A walled tin-washing town of about 2,700 at the mouth of a gorge in the Helionite mountains, held by Theradon, whose tin is rare enough that every marauder in the hills knows its road."

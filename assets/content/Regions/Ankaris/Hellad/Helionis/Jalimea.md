@@ -1,6 +1,6 @@
 ---
 shortcode: jalimea
-name: {full: Jalimea}
+name: {full: Jalimea, demonym: Jalimites}
 type: place
 subType: settlement
 description: "A walled pigment-mining town of about 2,200 in the colored hills of the Helionite mountains, held by Kalidria, whose ochre, malachite and azurite are ground into the paints of the city-state's painters."

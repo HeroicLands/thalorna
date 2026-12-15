@@ -1,6 +1,6 @@
 ---
 shortcode: narukaan
-name: {full: Narukaan}
+name: {full: Narukaan, demonym: Narukaanei}
 type: place
 subType: settlement
 description: "On the northern lake shore beside the Kuathivil's oldest stand."
