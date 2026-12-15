@@ -3,7 +3,7 @@ shortcode: peoples
 name: {full: Peoples}
 type: doc
 subType: reference
-description: Every folk and every people of Thalorna, the folk by kind and the peoples by the continent and the lands their places lie in, each with the count of its named people.
+description: Every folk and every people of Thalorna, the folk by kind and the peoples by the lands they live in, each with the count of its named people.
 tags: [draft]
 data: {banner: peoplebnr}
 ---
@@ -49,9 +49,9 @@ GROUP BY f.address.slug, f.name.full, f.description, f.nameSort
 ORDER BY f.nameSort COLLATE NOACCENT.NOCASE
 ```
 
-## The peoples, continent by continent {#peoples}
+## The peoples, land by land {#peoples}
 
-Every people, under each continent where a place states it as that place's people. A people found on two continents is listed under both. The Lands column names the lands those places lie in, and the Named people column counts the people of the setting who belong to it; [[doc-being|Beings]] lists them by name, people by people.
+Every people, under each land where a place states it as that place's people. A people found in two lands is listed under both. A people whose places lie outside these lands, or whom no place names, comes last under Other places. The Named people column counts the people of the setting who belong to it; [[doc-being|Beings]] lists them by name, people by people.
 
 ```sql {section-level=3}
 WITH RECURSIVE edges(child, parent) AS (
@@ -59,34 +59,55 @@ WITH RECURSIVE edges(child, parent) AS (
   FROM notes c
   WHERE c.type = 'place'
 ),
-up(start, addr) AS (
-  SELECT p.address.canonical, p.address.canonical
+up(start, addr, depth) AS (
+  SELECT p.address.canonical, p.address.canonical, 0
   FROM notes p
   WHERE p.type = 'place'
   UNION
-  SELECT up.start, edges.parent
+  SELECT up.start, edges.parent, up.depth + 1
   FROM up
   JOIN edges ON edges.child = up.addr
 ),
-lands(addr, land, continent) AS (
-  SELECT r.address.canonical, r.name.full, c.name.full
-  FROM notes r
-  JOIN edges ON edges.child = r.address.canonical
-  JOIN notes c ON c.address.canonical = edges.parent
-  WHERE r.type = 'place'
-    AND r.subType = 'region'
-    AND c.type = 'place'
-    AND list_contains(c.tags, 'continent')
+declared(land, label, ord, link, continent, regions) AS (
+  VALUES ('aureldia', 'Aureldia', 1, 'aureldirgn', 'ankrscntnnt', ['aureldirgn']),
+         ('elavendre', 'Élavendre', 2, 'elavendre', 'ankrscntnnt', ['elavendre']),
+         ('provenzia', 'Provénzia', 3, 'provenzrgn', 'ankrscntnnt', ['provenzrgn']),
+         ('tarvenia', 'Tarvénia', 4, 'tarvenirgn', 'ankrscntnnt', ['tarvenirgn']),
+         ('kalipsa-aelwyth', 'Kalipsa and Eilwìth', 5, 'calypsaisle', 'ankrscntnnt', ['eilwith', 'calypsaisle']),
+         ('hellad', 'Hellád', 6, 'heladrgn', 'ankrscntnnt', ['heladrgn']),
+         ('midhalion', 'Midhalión', 7, 'midhalnrgn', 'ankrscntnnt', ['midhalnrgn', 'vylariargn', 'taruzelrgn']),
+         ('velanthia', 'Velanthia', 8, 'velanthrgn', 'ankrscntnnt', ['velanthrgn']),
+         ('grukarholm', 'Grukarholm', 9, 'grkrhlmrgn', 'ankrscntnnt', ['grkrhlmrgn']),
+         ('nordlands', 'Nordlands', 10, 'nrdlndsrgn', 'ankrscntnnt', ['nrdlndsrgn']),
+         ('vristwald', 'Vristwald', 11, 'vrystwald', 'ankrscntnnt', ['vrystwald']),
+         ('dunhara', 'Dunhara', 12, 'dunharargn', 'ankrscntnnt', ['dunharargn']),
+         ('vedyara', 'Vedyara', 13, 'vedyarargn', 'ankrscntnnt', ['vedyarargn', 'graznmntns']),
+         ('khazryn', 'Khazrin Desert', 14, 'khzryndsrtrgn', 'ankrscntnnt', ['khzryndsrtrgn']),
+         ('tantsou', 'Tantsou', 15, 'tantsouregin', 'ankrscntnnt', ['tantsouregin', 'blackwilds']),
+         ('jenchai', 'Jenchai', 16, 'jenchairgn', 'ankrscntnnt', ['jenchairgn']),
+         ('zerathia', 'Zerathia', 17, 'xerathia', 'xerathia', ['nrthrnfrtlrgn', 'cntrlrnfrsts', 'sthmrchsrgn', 'sthrnsvnhs', 'velkhara']),
+         ('kalihara', 'Kalihara', 18, 'kaliharargn', 'klhrcntnnt', ['kaliharargn']),
+         ('kiichchik', 'Kì''ìch''chik', 19, 'kiichchik', 'kiichchik', ['northkiichchik', 'centralkiichchik', 'southkiichchik'])
 ),
-placed(culture, land, continent) AS (
-  SELECT DISTINCT pl.data.culture, lands.land, lands.continent
+members(land, label, ord, link, continent, region) AS (
+  SELECT land, label, ord, link, continent, unnest(regions)
+  FROM declared
+),
+located(place, label, ord) AS (
+  SELECT up.start, m.label, m.ord
+  FROM up
+  JOIN notes r ON r.address.canonical = up.addr AND r.type = 'place'
+  JOIN members m ON m.region = r.shortcode
+  QUALIFY row_number() OVER (PARTITION BY up.start ORDER BY up.depth) = 1
+),
+placed(culture, label, ord) AS (
+  SELECT DISTINCT pl.data.culture, located.label, located.ord
   FROM notes pl
-  JOIN up ON up.start = pl.address.canonical
-  JOIN lands ON lands.addr = up.addr
+  JOIN located ON located.place = pl.address.canonical
   WHERE pl.type = 'place'
     AND pl.data.culture IS NOT NULL
 ),
-members(culture, n) AS (
+counts(culture, n) AS (
   SELECT b.data.culture, count(*)
   FROM notes b
   WHERE b.type = 'being'
@@ -95,18 +116,16 @@ members(culture, n) AS (
   GROUP BY b.data.culture
 )
 SELECT c.address.slug AS _ref,
-       coalesce(placed.continent, 'No land stated') AS _section,
+       coalesce(placed.label, 'Other places') AS _section,
        c.name.full AS "People",
-       array_to_string(list_sort(list_distinct(list(placed.land))), ', ') AS "Lands",
        c.description AS "Who they are",
-       coalesce(any_value(members.n), 0) AS "Named people"
+       coalesce(counts.n, 0) AS "Named people"
 FROM notes c
 LEFT JOIN placed ON placed.culture = c.address.canonical
-LEFT JOIN members ON members.culture = c.address.canonical
+LEFT JOIN counts ON counts.culture = c.address.canonical
 WHERE c.type = 'lore'
   AND c.subType = 'culture'
-GROUP BY c.address.slug, placed.continent, c.name.full, c.description, c.nameSort
-ORDER BY placed.continent IS NULL, placed.continent, c.nameSort COLLATE NOACCENT.NOCASE
+ORDER BY placed.ord NULLS LAST, c.nameSort COLLATE NOACCENT.NOCASE
 ```
 
 ## Elsewhere in Thalorna {#elsewhere}

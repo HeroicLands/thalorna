@@ -3,12 +3,12 @@ shortcode: heroesknvs
 name: {full: Heroes and Knaves}
 type: doc
 subType: reference
-description: "The ready-made people of the setting, from several cultures and occupations, listed continent by continent with their land, their people and their work."
+description: "The ready-made people of the setting, from several cultures and occupations, listed land by land with their people and their work."
 ---
 
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-The Heroes and Knaves are the ready-made people of the setting: a variety of characters from several cultures and occupations. They are gathered here by the continent they live on, and each row names the land, the people and the work of the character.
+The Heroes and Knaves are the ready-made people of the setting: a variety of characters from several cultures and occupations. They are gathered here by the land they live in, and each row names the people and the work of the character. A character with homes in two lands is listed under both. A character whose home lies in none of these lands comes last under Other places.
 
 ```sql {section-level=2}
 WITH RECURSIVE edges(child, parent) AS (
@@ -16,24 +16,46 @@ WITH RECURSIVE edges(child, parent) AS (
   FROM notes c
   WHERE c.type = 'place'
 ),
-up(start, addr) AS (
-  SELECT p.address.canonical, p.address.canonical
+up(start, addr, depth) AS (
+  SELECT p.address.canonical, p.address.canonical, 0
   FROM notes p
   WHERE p.type = 'place'
   UNION
-  SELECT up.start, edges.parent
+  SELECT up.start, edges.parent, up.depth + 1
   FROM up
   JOIN edges ON edges.child = up.addr
 ),
-lands(addr, land, continent) AS (
-  SELECT r.address.canonical, r.name.full, c.name.full
-  FROM notes r
-  JOIN edges ON edges.child = r.address.canonical
-  JOIN notes c ON c.address.canonical = edges.parent
-  WHERE r.type = 'place'
-    AND r.subType = 'region'
-    AND c.type = 'place'
-    AND list_contains(c.tags, 'continent')
+declared(land, label, ord, link, continent, regions) AS (
+  VALUES ('aureldia', 'Aureldia', 1, 'aureldirgn', 'ankrscntnnt', ['aureldirgn']),
+         ('elavendre', 'Élavendre', 2, 'elavendre', 'ankrscntnnt', ['elavendre']),
+         ('provenzia', 'Provénzia', 3, 'provenzrgn', 'ankrscntnnt', ['provenzrgn']),
+         ('tarvenia', 'Tarvénia', 4, 'tarvenirgn', 'ankrscntnnt', ['tarvenirgn']),
+         ('kalipsa-aelwyth', 'Kalipsa and Eilwìth', 5, 'calypsaisle', 'ankrscntnnt', ['eilwith', 'calypsaisle']),
+         ('hellad', 'Hellád', 6, 'heladrgn', 'ankrscntnnt', ['heladrgn']),
+         ('midhalion', 'Midhalión', 7, 'midhalnrgn', 'ankrscntnnt', ['midhalnrgn', 'vylariargn', 'taruzelrgn']),
+         ('velanthia', 'Velanthia', 8, 'velanthrgn', 'ankrscntnnt', ['velanthrgn']),
+         ('grukarholm', 'Grukarholm', 9, 'grkrhlmrgn', 'ankrscntnnt', ['grkrhlmrgn']),
+         ('nordlands', 'Nordlands', 10, 'nrdlndsrgn', 'ankrscntnnt', ['nrdlndsrgn']),
+         ('vristwald', 'Vristwald', 11, 'vrystwald', 'ankrscntnnt', ['vrystwald']),
+         ('dunhara', 'Dunhara', 12, 'dunharargn', 'ankrscntnnt', ['dunharargn']),
+         ('vedyara', 'Vedyara', 13, 'vedyarargn', 'ankrscntnnt', ['vedyarargn', 'graznmntns']),
+         ('khazryn', 'Khazrin Desert', 14, 'khzryndsrtrgn', 'ankrscntnnt', ['khzryndsrtrgn']),
+         ('tantsou', 'Tantsou', 15, 'tantsouregin', 'ankrscntnnt', ['tantsouregin', 'blackwilds']),
+         ('jenchai', 'Jenchai', 16, 'jenchairgn', 'ankrscntnnt', ['jenchairgn']),
+         ('zerathia', 'Zerathia', 17, 'xerathia', 'xerathia', ['nrthrnfrtlrgn', 'cntrlrnfrsts', 'sthmrchsrgn', 'sthrnsvnhs', 'velkhara']),
+         ('kalihara', 'Kalihara', 18, 'kaliharargn', 'klhrcntnnt', ['kaliharargn']),
+         ('kiichchik', 'Kì''ìch''chik', 19, 'kiichchik', 'kiichchik', ['northkiichchik', 'centralkiichchik', 'southkiichchik'])
+),
+members(land, label, ord, link, continent, region) AS (
+  SELECT land, label, ord, link, continent, unnest(regions)
+  FROM declared
+),
+located(place, label, ord) AS (
+  SELECT up.start, m.label, m.ord
+  FROM up
+  JOIN notes r ON r.address.canonical = up.addr AND r.type = 'place'
+  JOIN members m ON m.region = r.shortcode
+  QUALIFY row_number() OVER (PARTITION BY up.start ORDER BY up.depth) = 1
 ),
 homes(being, home) AS (
   SELECT b.address.canonical, unnest(b.data.homes)
@@ -41,16 +63,14 @@ homes(being, home) AS (
   WHERE b.type = 'being'
     AND list_contains(b.tags, 'heroes-and-knaves')
 ),
-placed(being, land, continent) AS (
-  SELECT DISTINCT homes.being, lands.land, lands.continent
+placed(being, label, ord) AS (
+  SELECT DISTINCT homes.being, located.label, located.ord
   FROM homes
-  JOIN up ON up.start = homes.home
-  JOIN lands ON lands.addr = up.addr
+  JOIN located ON located.place = homes.home
 )
 SELECT b.address.slug AS _ref,
-       coalesce(placed.continent, 'No home stated') AS _section,
+       coalesce(placed.label, 'Other places') AS _section,
        b.name.full AS "Name",
-       placed.land AS "Land",
        c.name.full AS "People",
        b.data.occupation AS "Occupation",
        b.description AS "Who they are"
@@ -59,7 +79,7 @@ LEFT JOIN placed ON placed.being = b.address.canonical
 LEFT JOIN notes c ON c.address.canonical = b.data.culture
 WHERE b.type = 'being'
   AND list_contains(b.tags, 'heroes-and-knaves')
-ORDER BY placed.continent IS NULL, placed.continent, placed.land, b.nameSort COLLATE NOACCENT.NOCASE
+ORDER BY placed.ord NULLS LAST, b.nameSort COLLATE NOACCENT.NOCASE
 ```
 
 ## Elsewhere in Thalorna {#elsewhere}

@@ -31,7 +31,7 @@ A polity is a body that rules: an empire, a kingdom, a city-state, a league of c
 
 ## Polities, land by land {#by-land}
 
-Each polity is listed under every land where its seat, its range or a place it governs lies, so one that crosses a border appears under both. The lands come continent by continent. The People column names the people the polity's note gives it. A polity whose note is kept for the Game Master alone is not listed here.
+Each polity is listed under every land where its seat, its range or a place it governs lies, so one that crosses a border appears under both. A polity placed in none of these lands comes last under Other places. The People column names the people the polity's note gives it. A polity whose note is kept for the Game Master alone is not listed here.
 
 ```sql {section-level=3}
 WITH RECURSIVE edges(child, parent) AS (
@@ -39,24 +39,46 @@ WITH RECURSIVE edges(child, parent) AS (
   FROM notes c
   WHERE c.type = 'place'
 ),
-up(start, addr) AS (
-  SELECT p.address.canonical, p.address.canonical
+up(start, addr, depth) AS (
+  SELECT p.address.canonical, p.address.canonical, 0
   FROM notes p
   WHERE p.type = 'place'
   UNION
-  SELECT up.start, edges.parent
+  SELECT up.start, edges.parent, up.depth + 1
   FROM up
   JOIN edges ON edges.child = up.addr
 ),
-lands(addr, land, continent) AS (
-  SELECT r.address.canonical, r.name.full, c.name.full
-  FROM notes r
-  JOIN edges ON edges.child = r.address.canonical
-  JOIN notes c ON c.address.canonical = edges.parent
-  WHERE r.type = 'place'
-    AND r.subType = 'region'
-    AND c.type = 'place'
-    AND list_contains(c.tags, 'continent')
+declared(land, label, ord, link, continent, regions) AS (
+  VALUES ('aureldia', 'Aureldia', 1, 'aureldirgn', 'ankrscntnnt', ['aureldirgn']),
+         ('elavendre', 'Élavendre', 2, 'elavendre', 'ankrscntnnt', ['elavendre']),
+         ('provenzia', 'Provénzia', 3, 'provenzrgn', 'ankrscntnnt', ['provenzrgn']),
+         ('tarvenia', 'Tarvénia', 4, 'tarvenirgn', 'ankrscntnnt', ['tarvenirgn']),
+         ('kalipsa-aelwyth', 'Kalipsa and Eilwìth', 5, 'calypsaisle', 'ankrscntnnt', ['eilwith', 'calypsaisle']),
+         ('hellad', 'Hellád', 6, 'heladrgn', 'ankrscntnnt', ['heladrgn']),
+         ('midhalion', 'Midhalión', 7, 'midhalnrgn', 'ankrscntnnt', ['midhalnrgn', 'vylariargn', 'taruzelrgn']),
+         ('velanthia', 'Velanthia', 8, 'velanthrgn', 'ankrscntnnt', ['velanthrgn']),
+         ('grukarholm', 'Grukarholm', 9, 'grkrhlmrgn', 'ankrscntnnt', ['grkrhlmrgn']),
+         ('nordlands', 'Nordlands', 10, 'nrdlndsrgn', 'ankrscntnnt', ['nrdlndsrgn']),
+         ('vristwald', 'Vristwald', 11, 'vrystwald', 'ankrscntnnt', ['vrystwald']),
+         ('dunhara', 'Dunhara', 12, 'dunharargn', 'ankrscntnnt', ['dunharargn']),
+         ('vedyara', 'Vedyara', 13, 'vedyarargn', 'ankrscntnnt', ['vedyarargn', 'graznmntns']),
+         ('khazryn', 'Khazrin Desert', 14, 'khzryndsrtrgn', 'ankrscntnnt', ['khzryndsrtrgn']),
+         ('tantsou', 'Tantsou', 15, 'tantsouregin', 'ankrscntnnt', ['tantsouregin', 'blackwilds']),
+         ('jenchai', 'Jenchai', 16, 'jenchairgn', 'ankrscntnnt', ['jenchairgn']),
+         ('zerathia', 'Zerathia', 17, 'xerathia', 'xerathia', ['nrthrnfrtlrgn', 'cntrlrnfrsts', 'sthmrchsrgn', 'sthrnsvnhs', 'velkhara']),
+         ('kalihara', 'Kalihara', 18, 'kaliharargn', 'klhrcntnnt', ['kaliharargn']),
+         ('kiichchik', 'Kì''ìch''chik', 19, 'kiichchik', 'kiichchik', ['northkiichchik', 'centralkiichchik', 'southkiichchik'])
+),
+members(land, label, ord, link, continent, region) AS (
+  SELECT land, label, ord, link, continent, unnest(regions)
+  FROM declared
+),
+located(place, label, ord) AS (
+  SELECT up.start, m.label, m.ord
+  FROM up
+  JOIN notes r ON r.address.canonical = up.addr AND r.type = 'place'
+  JOIN members m ON m.region = r.shortcode
+  QUALIFY row_number() OVER (PARTITION BY up.start ORDER BY up.depth) = 1
 ),
 grounds(polity, place) AS (
   SELECT p.address.canonical, p.data.seat
@@ -74,14 +96,13 @@ grounds(polity, place) AS (
   WHERE g.type = 'place'
     AND g.data.government IS NOT NULL
 ),
-placed(polity, land, continent) AS (
-  SELECT DISTINCT grounds.polity, lands.land, lands.continent
+placed(polity, label, ord) AS (
+  SELECT DISTINCT grounds.polity, located.label, located.ord
   FROM grounds
-  JOIN up ON up.start = grounds.place
-  JOIN lands ON lands.addr = up.addr
+  JOIN located ON located.place = grounds.place
 )
 SELECT p.address.slug AS _ref,
-       coalesce(placed.land, 'No land stated') AS _section,
+       coalesce(placed.label, 'Other places') AS _section,
        p.name.full AS "Polity",
        c.name.full AS "People",
        s.name.full AS "Seat",
@@ -92,7 +113,7 @@ LEFT JOIN notes c ON c.address.canonical = p.data.culture
 LEFT JOIN notes s ON s.address.canonical = p.data.seat
 WHERE p.type = 'affiliation'
   AND p.subType = 'polity'
-ORDER BY placed.continent IS NULL, placed.continent, placed.land, p.nameSort COLLATE NOACCENT.NOCASE
+ORDER BY placed.ord NULLS LAST, p.nameSort COLLATE NOACCENT.NOCASE
 ```
 
 ## Elsewhere in Thalorna {#elsewhere}
