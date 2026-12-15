@@ -4,7 +4,7 @@ name: {full: Lore}
 type: doc
 subType: reference
 description: Every lore note of Thalorna—histories, myths, deities, customs, laws, calendars, literature and the peoples—grouped by what each is about, with the guides to the setting's languages, sounds and titles.
-tags: [draft]
+tags: []
 data: {banner: null}
 ---
 
