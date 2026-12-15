@@ -4,7 +4,7 @@ name: {full: Peoples}
 type: doc
 subType: reference
 description: Every folk and every people of Thalorna, the folk by kind and the peoples by the lands they live in, each with the count of its named people.
-tags: [draft]
+tags: []
 data: {banner: peoplebnr}
 ---
 

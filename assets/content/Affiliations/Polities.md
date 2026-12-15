@@ -4,7 +4,7 @@ name: {full: Polities}
 type: doc
 subType: reference
 description: Every state, kingdom, empire, tribe and other political body of Thalorna, land by land, with the people of each.
-tags: [draft]
+tags: []
 data: {banner: null}
 ---
 
