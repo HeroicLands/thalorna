@@ -37,7 +37,7 @@ The Halzi'a of the selat rules from Wagaru as a hereditary military governor wit
 
 ## The Present {#present}
 
-The weighing-house is where a short flood shows. The Halzi'a's share and the crown's share of the gold go over the same scales, and the figure for the crown's share goes north to the capital's clerks.
+The weighing-house is where a short flood shows. The share of the Halzi'a, [[being-lennithotenr|Lenni Thoten'Ralu]], and the crown's share of the gold go over the same scales, and the figure for the crown's share goes north to the capital's clerks.
 
 Caravans keep arriving under escort, because the factions at court want gold above all else. The road is kept safe for all comers, and the mess-halls of Yath-Wagaru, fed by the grain carts, empty within a week if one delivery is skipped.
 
