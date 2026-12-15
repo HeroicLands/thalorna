@@ -9,7 +9,8 @@ data:
   packFolder: regkhhist
   culture: khelathiclt
   events:
-    - when: -1490
+    - id: firsttablets
+      when: -1490
       stated: {calendar: khelathclndr, text: "621 FT"}
       kind: accession
       depth: region

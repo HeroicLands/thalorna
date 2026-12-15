@@ -7,6 +7,7 @@ description: "A Trial Runner learning the shrine stages outside Tsa'mash, who pr
 tags: []
 data:
   icon: icon-person
+  templatePriority: null
   archetypes: [skirmisher]
   occupation: Trial Runner
   lore: []

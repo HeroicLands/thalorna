@@ -9,7 +9,8 @@ data:
   packFolder: regkhhist
   culture: khelathiclt
   events:
-    - when: -440
+    - id: restoredcrown
+      when: -440
       stated: {calendar: khelathclndr, text: "1671 RC"}
       kind: accession
       depth: region

@@ -8,6 +8,7 @@ description: "An armed levy hunter trained to disarm and bind opponents on the p
 tags: []
 data:
   icon: icon-person
+  templatePriority: null
   archetypes: [warrior]
   occupation: Treaty-field levy hunter
   lore: []

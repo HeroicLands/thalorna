@@ -8,6 +8,7 @@ description: "A Patterned Cloak of Q'o Kul'qat who walks its treaty fields as Ma
 tags: []
 data:
   icon: icon-person
+  templatePriority: null
   archetypes: [warrior]
   occupation: Marshal of the Hunt
   lore: []
@@ -20,7 +21,11 @@ data:
   height: 5' 6"
   weight: 150 lbs
   frame: medium
-  appearance: {skin_color: brown, hair_color: black, extra_features: [flat healed nose]}
+  appearance:
+    skin_color: brown
+    hair_color: black
+    complexion: []
+    extra_features: [flat healed nose]
   packFolder: kiichchikneokbaate
   items:
     - {key: clb, model: weapongear-clb, kind: weapon}

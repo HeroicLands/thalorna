@@ -9,7 +9,8 @@ data:
   packFolder: regkhhist
   culture: khelathiclt
   events:
-    - when: -121
+    - id: countofmonths
+      when: -121
       stated: {calendar: khelathclndr, text: "1990 CM"}
       kind: making
       depth: region

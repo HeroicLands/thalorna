@@ -8,6 +8,7 @@ description: "A levy veteran of Kul'taq'an who drills returning frontier fighter
 tags: []
 data:
   icon: icon-person
+  templatePriority: null
   archetypes: [warrior]
   occupation: Levy veteran
   lore: []
@@ -23,6 +24,7 @@ data:
   appearance:
     skin_color: golden-brown
     hair_color: black
+    complexion: []
     extra_features: [white scar across chin]
   packFolder: kiichchikixilankul
   items:

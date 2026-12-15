@@ -26,7 +26,6 @@ data:
     complexion: []
     extra_features: []
 sohl:
-  kbcat: dreadspawn
   attrRollFormula:
     end: 1d4+16
     dex: 1d4+3

@@ -9,7 +9,8 @@ data:
   packFolder: regkhhist
   culture: khelathiclt
   events:
-    - when: -721
+    - id: sunsroad
+      when: -721
       stated: {calendar: khelathclndr, text: "1390 DR"}
       kind: accession
       depth: region
