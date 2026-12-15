@@ -81,7 +81,7 @@ The Houses share one ladder: [Wazu]{lang="khel"} of the House, [Lekhau]{lang="kh
 - It is transferable through labor. A correct inscription works for whoever set it correctly.
 - Error does not fail but executes. A working wrong in its form does what was actually written.
 
-Because correctness is doctrine, innovation in form is dangerous and perfecting the established form is the whole of the discipline. The tradition's mystical abilities are the [Lekhau]{lang="khel"} skills, one for each House.
+Because correctness is doctrine, innovation in form is dangerous and perfecting the established form is the whole of the discipline. The tradition's mystical abilities are set with one skill, [[skill-lekhau|Lekhau]], and the House is the license that decides which forms a lekhau may lawfully set.
 
 ## The Present {#present}
 

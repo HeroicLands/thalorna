@@ -24,4 +24,4 @@ inscribed truly is a thing made real, then a name struck from every surface is a
 The dead so treated are held not to continue—there is no one left for the scale to weigh. The
 empire has performed it as a sentence, on dynasties whose monuments were quarried and whose names
 were cut from every wall, and the priesthood insists that those cases were lawful acts of state
-rather than workings of [[lore-zelgut|Zelgút]] (Isfet). [[affiliation-garzelgut|Gar-Zelgút]]'s own instructors do not labor the distinction.
+rather than workings of [[lore-zelgut|Zelgút]]. [[affiliation-garzelgut|Gar-Zelgút]]'s own instructors do not labor the distinction.

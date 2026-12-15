@@ -19,15 +19,15 @@ magical practice in the known world. It holds that the arcane divides into eight
 region of the cosmic order over which a correctly known name has authority. Its practitioners are the
 lekhau, those who hold sacred power; the title of every high priest in the empire—Thaz'Lekhau, "Great of Sacred Power"—names the greatest of them.
 
-It predates the [[affiliation-zemorhodhis|Zemor Hodhis]] by some thousands of years, and it is not a variant of
-it. The two traditions are not rival schools within one framework. They are two complete and
-incompatible accounts of the same thing.
+By the Khelathi count it predates the [[affiliation-zemorhodhis|Zemor Hodhis]] by some thousands of years, and the
+temples teach that it is not a variant of it. In their account the two traditions are not rival schools
+within one framework but two complete and incompatible accounts of the same thing.
 
 ### The Same Ocean, Cut Differently
 
-Both traditions agree on the underlying fact. There is one undifferentiated reservoir of arcane
-force permeating existence—what the **[[affiliation-ordoarcanis|Arcane Order]]** names the [Dynaris]{.name data-type="lore/arcana"}—and all practice consists of
-reaching into it. The disagreement is about where its divisions lie.
+Both traditions teach the same premise: one undifferentiated reservoir of arcane
+force permeating existence—what the **[[affiliation-ordoarcanis|Arcane Order]]** names the [Dynaris]{.name data-type="lore/arcana"}—and all practice as
+reaching into it. Their disagreement is about where its divisions lie.
 
 The Thordimalon partitions the ocean by _substance_: fire, water, air,
 earth, metal, spirit. Its doctrine is not that this is a serviceable model but that it is the
@@ -40,12 +40,12 @@ arcane, and the tradition makes no apology for that: in [[affiliation-empireakhl
 mage barely exists. The philosophy is taught to priests as part of ordinary temple education, and
 the power it gives is licensed by temple authority, not held by a separate class of mage.
 
-_The two partitions cut across one another._ There is no table of equivalences and there cannot be
-one, because neither set of lines is a subdivision of the other. A working in the [[place-zulaten|Zulaten]] draws on what a
+_The two partitions cut across one another_, the Khelathi teach. In their account there is no table of
+equivalences and there cannot be one, because neither set of lines is a subdivision of the other. A working in the [[place-zulaten|Zulaten]] draws on what a
 Marendos (master) would have to call Spirit and Earth at once; a working of the River spans his Water and his
-Earth. This is the practical reason the traditions cannot see each other. An Arcane Order observer watching a
+Earth. The temples give this as the practical reason the traditions cannot see each other. In the Khelathi telling, an Arcane Order observer watching a
 lekhau does not see foreign magic—he sees _impure_ magic, several **rheza** (currents) braided into a single
-coherent act, which by his own doctrine should not be castable at all. And it works in front of him.
+coherent act, which by his own doctrine should not be castable at all. In the Khelathi story the working is done in front of him all the same.
 
 The Khelathi find the reverse just as absurd. To divide the arcane by material substance strikes them
 as classifying a library by the color of the bindings: true of the objects, and silent about what
@@ -78,18 +78,19 @@ practitioners set down. Below them all is Name Struck: expelled, and the record 
 erased, which in this tradition is the whole of the sentence.
 
 _[[lore-rethzethu|Reth'zethu]] and [[lore-qeltnu|Qelt'nu]] are named for the two soul-components the funerary rites already preserve_—the _reth_ that is inscribed and the _qelt_ that is embalmed, the one written on every surface and the
-other wrapped in linen. The pairing was not invented for the philosophy; the philosophy noticed it.
+other wrapped in linen. The tradition holds that the pairing was not invented for the philosophy; the philosophy noticed it.
 
 ### The Frame: Qar'kuzu and Zelgút
 
 The eight are not eight equal parts. Two of them are the frame, and six work inside it.
 
-Khelathi theology is organized around a single tension—order against chaos. [[lore-qarquzu|Qar'kuzu]], the truth
-that judges, is what [[lore-qearetdty|Qe'aret]] imposed on the primordial darkness before creation, and it
-is the condition under which anything at all can continue to exist: law, judgment, binding, wards,
-oaths, and the weighing of the heart. [[lore-zelgut|Zelgút]], the unmaking, is what [[lore-azuathisdty|Azu'athis]] is
-and what he never stops trying to restore: decay, curses, the serpent, entropy. It is not evil in the
-moral sense so much as _prior_—the state that obtained before the world and would obtain again.
+Khelathi theology is organized around a single tension—order against chaos. In the temples' account
+[[lore-qarquzu|Qar'kuzu]], the truth that judges, is what [[lore-qearetdty|Qe'aret]] imposed on the primordial
+darkness before creation, and it is the condition under which anything at all can continue to exist:
+law, judgment, binding, wards, oaths, and the weighing of the heart. [[lore-zelgut|Zelgút]], the unmaking,
+is in the same account what [[lore-azuathisdty|Azu'athis]] is and what he never stops trying to restore:
+decay, curses, the serpent, entropy. The temples teach that it is not evil in the moral sense so much
+as _prior_—the state that obtained before the world and would obtain again.
 
 Every other domain occupies a position within that framework, and the tradition teaches them as such.
 A lekhau does not learn [[lore-athenuqa|Thelqen'Uqa]] as a subject and Qar'kuzu as another subject; they learn Thelqen'Uqa as one
@@ -116,8 +117,8 @@ execution, on the reasoning that their existence invites catastrophe on the real
 The arrangement has an obvious and much-remarked consequence. _The people best equipped to work Zelgút
 are the ones the temples have trained to recognize it_, and a scholar of the treatises carries a
 permanent shadow of suspicion no amount of orthodoxy quite removes. The temples accept this as the
-price of a defense that works, and they are not wrong to: the sect that would break the seal on the
-cursed road is the thing the priesthood of Uqa'a fears in its bones, and it is priests who know how it
+price of a defense that works. The sect that would break the seal on the
+cursed road is the thing the priesthood of Uqa'a fears in its bones, and the temples hold that it is priests who know how it
 would be done.
 
 ### The Three Pairs
@@ -143,7 +144,7 @@ Reth'zethu, the name set down, is speech, writing, true names, knowledge, memory
 the made body, is craft, stone, flesh, shaping, animation, transformation. Khelathi funerary practice
 already treats these as inseparable: the soul has several components, each needing its own rites, and
 the dead are preserved twice over—the body by embalming and the name by inscription on every
-available surface. Destroy either and the person ends. This is why the erasure of a name is the
+available surface. The Khelathi hold that if either is destroyed the person ends. This is why the erasure of a name is the
 gravest sentence the empire can pass, and why a disgraced house has its monuments quarried and its
 names struck from every wall.
 
@@ -168,19 +169,19 @@ the shape the temple believes reality has.
 
 ### Correct Address in Practice
 
-Because the domains are functions rather than substances, the technique of reaching them is not the
-Arcane Order's either. Khelathi power derives from knowledge of sacred words, divine names and ritual formulae,
+Because the tradition teaches the domains as functions rather than substances, its technique for
+reaching them is not the Arcane Order's either. It teaches that power derives from knowledge of sacred words, divine names and ritual formulae,
 kept in temple libraries open only to the initiated—so the act of magic is one of _correct
 address_: the true name, in the exact form, spoken or set down.
 
-Correctness is not a matter of care but of doctrine. A properly executed tomb painting does not depict
+Correctness is not a matter of care but of doctrine. In the tradition's teaching a properly executed tomb painting does not depict
 the afterlife; it _is_ the afterlife, made real through correct form. Khelathi art is therefore
 conservative to a degree foreigners mistake for lack of skill—innovation in form is not undervalued
 but actively dangerous, and perfection of the established form is the whole of the discipline.
 
-Three practical consequences follow, and they mark Khelathi working out as unmistakable:
+The tradition draws three practical consequences from this, and they mark Khelathi working out as unmistakable:
 
-- _It is installed rather than cast._ The characteristic Khelathi working is inscribed and stands—seals, curses, wards, and the bound dead set to wake when a chamber is broken. Some have stood for
+- _It is installed rather than cast._ The characteristic Khelathi working is inscribed and stands—seals, curses, wards, and the bound dead set to wake when a chamber is broken. The temples count some that have stood for
   six hundred years.
 - _It is transferable through labor._ A correct inscription works for whoever set it correctly,
   which is why the craftsmen who cut the tombs are the most watched community in their selat, and why

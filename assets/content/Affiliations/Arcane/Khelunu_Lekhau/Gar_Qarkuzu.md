@@ -15,7 +15,7 @@ data:
   governance:
     model: meritocracy
     summary: >-
-      The House of the Balance holds the domain by which anything is made to stay as it was set: the oath that binds, the ward that stands, the seal that is not opened. Its work is the most conservative in the tradition and the most consequential, because an Order working done correctly outlives everyone who witnessed it.
+      The House of the Balance holds the domain by which anything is made to stay as it was set: the oath that binds, the ward that stands, the seal that is not opened. Its work is the most conservative in the tradition and the most consequential, because a Qar'kuzu working done correctly outlives everyone who witnessed it.
     ranks:
       - level: 0
         title: Name Struck

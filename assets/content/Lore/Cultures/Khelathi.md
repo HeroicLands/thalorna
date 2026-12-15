@@ -393,7 +393,7 @@ All that wealth in the ground has bred the profession that follows it. Tomb robb
 
 Khelathi art is highly developed and bound by fixed rules: the painter draws the face in profile with the shoulders square to the viewer, rank sets the size of a figure, not distance, and the palette has not changed in living memory or in any memory before it. Foreigners read this as a failure of invention. The Khelathi read it as the point.
 
-Art here is a magical act that creates eternal reality, and correct form is the mechanism by which it works. A properly executed tomb painting does not depict the afterlife—it _is_ the afterlife, made real through right practice. An innovation is therefore an error, and an error in a tomb lasts forever. The builders of the pyramids and obelisks regard themselves as craftsmen of the creator god and not servants of the Gar-Au, and their precision is devotional before it is structural.
+The Khelathi hold that art is a magical act that creates eternal reality, and that correct form is the mechanism by which it works. In their teaching a properly executed tomb painting does not depict the afterlife—it _is_ the afterlife, made real through right practice. An innovation is therefore an error, and an error in a tomb lasts forever. The builders of the pyramids and obelisks regard themselves as craftsmen of the creator god and not servants of the Gar-Au, and their precision is devotional before it is structural.
 
 The same seriousness runs through the sciences. Khelathi physicians combine advanced surgery with magical theory and see no tension between them, and Khelathi astronomers chart the heavens with a precision that exceeds anything in western Ankaris.
 

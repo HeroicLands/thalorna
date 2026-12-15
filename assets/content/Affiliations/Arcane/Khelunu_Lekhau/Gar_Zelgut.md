@@ -15,7 +15,7 @@ data:
   governance:
     model: oligarchy
     summary: >-
-      The House nobody joins. Gar-Zelgút is the warded college seated inside the temples of Uqa'a and Reth'Sa'ar that holds the treatises on the chaos god, and its members are seconded to it from the other Houses rather than admitted. It exists because you cannot ward what you cannot describe, and every seal, threshold-curse and tomb-binding in the empire is an Order working built around an exact account of what it is built against. To study Isfet is lawful and closely watched. To work it is capital.
+      The House nobody joins. Gar-Zelgút is the warded college seated inside the temples of Uqa'a and Reth'Sa'ar that holds the treatises on the chaos god, and its members are seconded to it from the other Houses rather than admitted. It exists because you cannot ward what you cannot describe, and every seal, threshold-curse and tomb-binding in the empire is a Qar'kuzu working built around an exact account of what it is built against. To study the chaos god is lawful and closely watched. To work Zelgút is capital.
     ranks:
       - level: 0
         title: Name Struck

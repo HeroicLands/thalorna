@@ -19,7 +19,7 @@ sohl:
     charges: {value: null, max: null}
 ---
 
-Knitting of Flesh is the great healing form, and one of the few workings in the tradition with a cost carried by the
-practitioner rather than the material: the mender is emptied by it and cannot work another that
+Knitting of Flesh is the great healing form. Every form wearies the one who sets it, and this is one of the few heavy
+enough to empty the practitioner: the mender is emptied by it and cannot work another that
 day. [[affiliation-garnlghkhlth|Gar-Anlagh'Khelathu]] shares reduced versions with the temples of [[affiliation-uznera|Uzn'era]], whose priestesses do most of the
 empire's actual healing and are, by the House's own admission, better at it.
