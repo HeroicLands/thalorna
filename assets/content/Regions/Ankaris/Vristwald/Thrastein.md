@@ -30,7 +30,7 @@ The Shaman is [[being-vthldfrdskld|Vithilda ira Frodskald wur Thrastein]].
 
 ## The Present {#present}
 
-The War Chief keeps the ruin under watch and wants its buried iron recovered for the village. The Shaman says the standing stone marks ground that should stay unopened. A traveler has brought a Vilérian claim to the post, which gives the Other Chief a chance to bargain for iron, and both of her fellow elders reject the bargain for different reasons.
+The War Chief keeps the ruin under watch and wants its buried iron recovered for the village. The Shaman, Vithilda, says the standing stone marks ground that should stay unopened. A traveler has brought a Vilérian claim to the post, which gives the Other Chief a chance to bargain for iron, and both of her fellow elders reject the bargain for different reasons. Vithilda has also told her people not to cross the gorge north of the passes after dark, and she gives no reason. The War Chief's young men are beginning to test the order.
 
 ## See Also {#see-also}
 

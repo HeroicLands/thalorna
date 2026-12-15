@@ -24,7 +24,7 @@ The Garskald recite no founding for the camp; the company has hunted these cross
 
 ## The Present {#present}
 
-The camp is a working hunting station on the Moldún, and the hunters of the Garskald's company use its crossings when the herds move. The Vilérian logging operation sits along the same river, within sight of the clan's southern boundary markers. The Summer Lodge and the Winter Hold carry the company through the rest of the year.
+The camp is a working hunting station on the Moldún, and the hunters of the Garskald's company use its crossings when the herds move. The Vilérian logging operation sits along the same river, within sight of the clan's southern boundary markers. [Thalmund ira Garskald]{.name data-type="being/npc"}, who leads the company, suspects that the logging along the forest's southern edge has disrupted the paths the herds follow. [Grimhelm ira Garskald]{.name data-type="being/npc"}, War Chief of the Garskald's village, wants the loggers gone and cannot afford a fight with the Empire. The Summer Lodge and the Winter Hold carry the company through the rest of the year.
 
 ## See Also {#see-also}
 
