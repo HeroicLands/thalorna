@@ -55,13 +55,13 @@ The empires, republics, tribes and faiths of humanity range from lush subtropica
 Thalorna is a setting for Song of Heroic Lands. The notes on this site are the setting itself: its continents, realms and settlements, its peoples and their languages, its faiths and orders, its creatures and its gear, and adventures to run in it. The same notes become the Thalorna compendiums of items, actors and journals for Foundry VTT.
 
 - **For players**, the background is open to read. An Adventurer's Guide introduces one culture to a newcomer and ends with the ways a campaign begins there. Passages that would spoil an adventure are marked as spoilers and stay hidden until you choose to show them.
-- **For Game Masters**, the adventures and campaign frames are written to run, and every note written for the Game Master alone carries a banner that says so.
+- **For Game Masters**, [The Game Master's Desk](doc-thlgmdesk/) holds the adventures and campaign frames, written to run, and every note written for the Game Master alone carries a banner that says so.
 
 ## Where to start
 
 - **New to Thalorna?** Read [What Makes Thalorna Different](doc-thlrnpllrs/), nine things that set the world apart, each with a note to read and a hook a party can follow. Then [The World of Thalorna](place-worldthlrn/) gives the shape of the world, its continents and its seas.
 - **Making a character?** Choose an [Adventurer's Guide](doc-adventurersguides/) for the land or people your character comes from or is bound for.
-- **Running a game?** [Adventures](doc-scenario/) gathers every adventure and campaign frame by land, and opens with five that each run on their own in a different land.
+- **Running a game?** [The Game Master's Desk](doc-thlgmdesk/) gathers every adventure and campaign frame by land, opens with five that each run on their own in a different land, and lists every note written for the Game Master alone.
 
 ## If you want
 
@@ -74,14 +74,16 @@ Thalorna is a setting for Song of Heroic Lands. The notes on this site are the s
 - the birthsigns of the Iltheron and every other mystery: [Mysteries](doc-thlmysteries/)
 - the fighting arts, scripts, rituals and spirit powers: [Skills](doc-thlskills/)
 - fatigue, fears, quirks and psychoses: [Trauma](doc-thltrauma/)
-- the world's unresolved mysteries, for the Game Master: [Running Thalorna's Mysteries](doc-mysteriesgm/)
 
 ## Every section
 
-### Guides and adventures
+### Guides
 
 - [Adventurer's Guides](doc-adventurersguides/): an introduction to each land and people
-- [Adventures](doc-scenario/): campaign frames and adventures, by land
+
+### For Game Masters
+
+- [The Game Master's Desk](doc-thlgmdesk/): the adventures and campaign frames, the readings of the world's mysteries and every note written for the Game Master alone
 
 ### The world
 
@@ -109,6 +111,7 @@ Thalorna is a setting for Song of Heroic Lands. The notes on this site are the s
 - [Languages of Thalorna](doc-lnggsthlrn/) and [Pronouncing Thalorna](doc-prnncthlrn/): the tongues and how to say them
 - [Title Lexicon](doc-titlelexcn/): ranks, offices and forms of address
 - [Mysteries](doc-thlmysteries/): the birthsigns of the Iltheron and every other mystery of the setting
+- [Spirits of Thalorna](doc-thlspirits/): the spirits the peoples deal with, by tradition, with their lore, skills, traditions and abilities
 
 ### Gear
 
@@ -135,3 +138,4 @@ Thalorna is a setting for Song of Heroic Lands. The notes on this site are the s
 - [Units Reference](doc-ntsrfrnc/): the setting's units of measure and their conversions
 - [World Population of Thalorna](doc-wrldppltnthlrn/): the people of each continent and region
 - [Core Vocabulary](doc-coreconcepts/): the concepts every human language of Thalorna can express
+- [Everything Else](doc-thleverything/): every compendium folder, and every note of a kind no other section page lists

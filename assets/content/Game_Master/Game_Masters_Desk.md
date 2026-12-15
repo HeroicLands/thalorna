@@ -83,7 +83,7 @@ ORDER BY ord, type, subType NULLS FIRST, nameSort COLLATE NOACCENT.NOCASE
 
 The section pages for players, one line each.
 
-<!-- Mirror of the homepage's Every section list: update both. -->
+<!-- Mirror of the homepage's Every section list, without its For Game Masters section, which points here: update both. -->
 
 ### Guides
 
@@ -115,6 +115,7 @@ The section pages for players, one line each.
 - [[doc-lnggsthlrn|Languages of Thalorna]] and [[doc-prnncthlrn|Pronouncing Thalorna]]: the tongues and how to say them
 - [[doc-titlelexcn|Title Lexicon]]: ranks, offices and forms of address
 - [[doc-thlmysteries|Mysteries]]: the birthsigns of the Iltheron and every other mystery of the setting
+- [[doc-thlspirits|Spirits of Thalorna]]: the spirits the peoples deal with, by tradition, with their lore, skills, traditions and abilities
 
 ### Gear
 
