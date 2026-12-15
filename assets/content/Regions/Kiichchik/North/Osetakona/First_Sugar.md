@@ -1,6 +1,6 @@
 ---
 shortcode: tsinikasiwa
-name: {full: First Sugar, oset: [tsinikwen kasiwa]}
+name: {full: First Sugar, demonym: Tsinikwen Kasiwakona, oset: [tsinikwen kasiwa]}
 type: place
 subType: settlement
 description: "First Sugar, the Rapids People's chief village on the Great River, which always stands within a walk of the sugar bush where the Grove began, and which wants to be the next Kettle."

@@ -1,6 +1,6 @@
 ---
 shortcode: tsiontaha
-name: {full: New Clearing, oset: [tsiontaha tahsiren]}
+name: {full: New Clearing, demonym: Tsiontaha Tahsirenkona, oset: [tsiontaha tahsiren]}
 type: place
 subType: settlement
 description: "New Clearing, the River People's southernmost village, built down a valley toward Ha'nal Shi'lan, burned by the One Fire's raiders and rebuilt on the same ground out of stubbornness."

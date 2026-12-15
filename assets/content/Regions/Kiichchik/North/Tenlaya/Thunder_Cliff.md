@@ -1,6 +1,6 @@
 ---
 shortcode: kuntontoshe
-name: {full: Thunder Cliff, tenl: [kunton toshe]}
+name: {full: Thunder Cliff, demonym: Kunton Tosheya, tenl: [kunton toshe]}
 type: place
 subType: settlement
 description: "Thunder Cliff: the greatest drive on the Cairn Plain, where four lanes of cairns meet at one sandstone cliff and several bands drive and butcher together each autumn, and where last year's meat rotted below the drop."

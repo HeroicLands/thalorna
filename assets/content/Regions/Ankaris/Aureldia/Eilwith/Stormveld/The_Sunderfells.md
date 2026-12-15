@@ -1,6 +1,6 @@
 ---
 shortcode: sunderfells
-name: {full: The Sùndòrfells}
+name: {full: The Sùndòrfells, demonym: Sùndòrfellsan}
 type: place
 subType: region
 description: "Stormveld's southern mountain march—the northern arm of the Aiòrnfells, holding the two passes that are the only ways between the Jarldom and Aldorath."

@@ -1,6 +1,6 @@
 ---
 shortcode: seloweislnds
-name: {full: The Selowe Islands}
+name: {full: The Selowe Islands, demonym: Selowe}
 type: place
 subType: region
 description: "Some twenty low coral islands and one high wooded one, strung across ten days of open water beyond the Surta-samedra Islands—the home of the Selowe, the sea-road people, and a crossing ground of the Talimari ocean bands."

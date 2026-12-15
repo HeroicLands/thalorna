@@ -1,6 +1,6 @@
 ---
 shortcode: nordfells
-name: {full: The Nordfells}
+name: {full: The Nordfells, demonym: Nordfellsan}
 type: place
 subType: region
 description: "The northern mountains of Stormveld—half the Jarldom's ground and almost none of its people, facing the northern sea the Nordmen came over."
