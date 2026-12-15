@@ -269,7 +269,7 @@ kinds:
           - { id: the-village, heading: The Village, status: warranted }
           - { id: the-holding, heading: The Holding, status: warranted }
           - { id: who-leads, heading: Who Leads It, status: warranted }
-          - { id: present, heading: The Failing or the Quarrel, status: required, needs: summary }
+          - { id: present, heading: The Present, status: required, needs: summary }
           - { id: what-is-seen, heading: What Is Seen from It, status: warranted }
           - { id: cost-of-reaching-it, heading: The Cost of Reaching It, status: warranted }
           - { id: history, heading: History, status: optional }
