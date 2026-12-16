@@ -6,7 +6,7 @@ subType: adventure
 description: "The bridge goes into the river behind the party, and the only roof north of the gorge belongs to a keeper who opens the door before anyone knocks."
 tags: [gm]
 data:
-  parents: []
+  parents: [ncntdfrgmnt]
   locations: [dunkelholt]
   cast: [othrcvndwld, athalwen, siremos, sndrnechrnd, choir, arngrskldrth, arnric]
   factions: [ordoarcanis, blckpnwlvs]
@@ -39,10 +39,10 @@ The sally passage the legions cut drops from a drain under the woodshed, runs be
 
 ## What Is Really Happening {#what-is-really-happening}
 
-The full truth of the house—who Sundrún is, what sits by the brazier, what Othric's bargain buys, and what the Choir obeys—is in [[place-dunkelholt#truth|the truth of Dunkelholt]]. In short: Sundrún is Siremos, the old man in the cellar is his former body bound as a decoy, and every warning she gives is true, because a true warning herds a party toward the cellar better than a lie. This section covers what the truth does at the table: where the party can find it, how it lands on each route, and what the party wants once it knows.
+The full truth of the house is in [[place-dunkelholt#truth|the truth of Dunkelholt]]: who Sundrún is, what sits by the brazier, what Othric's bargain buys, and what the Choir obeys. In short: Sundrún is Siremos, the old man in the cellar is his former body bound as a decoy, and every warning she gives is true, because a true warning herds a party toward the cellar better than a lie. This section covers what the truth does at the table: where the party can find it, how it lands on each route, and what the party wants once it knows.
 
 > [!IMPORTANT]
-> Sundrún's confession in Scene Two is a performance, and every fact in it is true. The party must be able to find each of those facts without her—at the cut rope, in the woodshed, in the factor's day-book and in the luggage—so that a party that never trusts her still knows what she would have told it, and a party that does trust her can check her.
+> Sundrún's confession in Scene Two is a performance, and every fact in it is true. The party must be able to find each of those facts without her, at the cut rope, in the woodshed, in the factor's day-book and in the luggage, so that a party that never trusts her still knows what she would have told it, and a party that does trust her can check her.
 
 ### The planted clues
 
@@ -350,3 +350,6 @@ The house does not wait. A party that keeps to the barracks loft and makes no mo
 
 [[affiliation-ordoarcanis|Thordimalon]]
 : the order whose Sekran wants the Master
+
+[[scenario-ncntdfrgmnt|The Uncounted Fragments]]
+: the campaign frame this scenario belongs to

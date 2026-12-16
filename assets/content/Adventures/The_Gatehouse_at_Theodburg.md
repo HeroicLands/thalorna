@@ -6,7 +6,7 @@ subType: adventure
 description: "The heir of Brevavesh wants the half-burned fort at Theodburg held again by his men and a forest war-band together, and he has begun asking which village would send one; at Thornhaven, the village he asks, no prince's agent has asked the Other Chief to witness a bargain in a century."
 tags: [gm]
 data:
-  parents: [hrvstpy]
+  parents: [hrvstpy, ncntdfrgmnt]
   locations: [brvvsh, thornwald, thornhaven]
   cast:
     - krdgrbrvgrch
@@ -180,3 +180,6 @@ The heir rides to Thornhaven alone and strikes his bargain with the War Chief in
 
 [[scenario-threewatchthd|The Three Watches at Theodburg]]{.show}
 : a siege at the shared fort after a witnessed bargain
+
+[[scenario-ncntdfrgmnt|The Uncounted Fragments]]
+: the Vristwald campaign frame this scenario also belongs to

@@ -7,7 +7,7 @@ subType: adventure
 description: A treaty-hunt between Kul'taq'an and Q'o Kul'qat brings rival takers and outside witnesses to a stone-marked field below the plateau.
 tags: [gm]
 data:
-  parents: []
+  parents: [clsghtthrnd]
   locations: [ixilankulrgn, kultaqan, qokulqat]
   cast:
     - penqalneok
@@ -158,3 +158,8 @@ The dispute becomes a chase, then a knife threat. The opposing band rushes; a ca
 **Lives lost.** Protecting survivors and giving honest testimony still matter. No witness can waive the killer's treaty penalty. A society member who breaks the taking law faces its Elders' judgment; Ishkul's lack of a cord does not exempt his city from treaty compensation. Aid to wounded men of both sides gives the Marshals time to prevent further deaths.
 
 P'enqal honors the party's agreed pay for truthful witness work even if its testimony frustrates Kul'taq'an. Q'emul offers introductions to households seeking ransom escorts. Taking goods from captives or demanding payment to release protected men destroys those offers and brings a claim before the Elders.
+
+## See Also {#see-also}
+
+[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+: the campaign frame this scenario belongs to

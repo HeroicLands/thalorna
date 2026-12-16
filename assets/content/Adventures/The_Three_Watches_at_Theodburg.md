@@ -6,7 +6,7 @@ subType: adventure
 description: "The shared garrison at Theodburg faces a siege at its river crossing, with a damaged approach, a dwindling store and relief still on the road."
 tags: [gm]
 data:
-  parents: [hrvstpy]
+  parents: [hrvstpy, ncntdfrgmnt]
   locations: [brvvsh, thornwald, thornhaven]
   cast:
     - hrfbrvvsh
@@ -120,3 +120,6 @@ The garrison rings the alarm and contests the landing. Withrún goes to warn the
 
 [[scenario-hrvstpy|The Harvest Pay]]
 : the campaign frame this scenario belongs to
+
+[[scenario-ncntdfrgmnt|The Uncounted Fragments]]
+: the Vristwald campaign frame this scenario also belongs to

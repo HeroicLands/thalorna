@@ -6,7 +6,7 @@ subType: adventure
 description: "At the end of winter a Varokh fur hunter needs carriers to bring a season's furs out of the Grukar-infested margin of the Drowned Country across the cause-walk at Grimhreth before the thaw closes it, and the night watcher at Hildholt has heard a step on the logs."
 tags: [gm]
 data:
-  parents: []
+  parents: [ncntdfrgmnt]
   locations: [hildholt, grimhreth, skathengrund, skathak]
   cast: [skthrkrvndvth, wlfrnrfrdrnd, ncrtcmr, grukaruk]
   factions: [vrystwldtrbs]
@@ -188,3 +188,6 @@ Wulfrún hears no second step and keeps the horn silent. Skathrik goes in alone,
 
 [[place-grkrhlmrgn|Grukarholm Region]]
 : the country of the nests
+
+[[scenario-ncntdfrgmnt|The Uncounted Fragments]]
+: the campaign frame this scenario belongs to

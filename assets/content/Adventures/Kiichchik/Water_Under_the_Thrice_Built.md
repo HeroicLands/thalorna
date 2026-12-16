@@ -6,7 +6,7 @@ subType: adventure
 description: "A rescue beneath Lishep'ikum's sweating platform, where the party chooses between opening a buried drain, bracing a trapped mason's refuge and clearing the eastern plazas."
 tags: [gm]
 data:
-  parents: []
+  parents: [clsghtthrnd]
   locations: [lishepikum]
   cast: [tosheltsalam, shelempuqem]
   factions: [kankul]
@@ -140,3 +140,6 @@ During continuing rain, the clock advances as the builders struggle with the wal
 
 [[being-shelempuqem|Shelem Puq'em]]
 : the mason at the trapped threshold
+
+[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+: the campaign frame this scenario belongs to

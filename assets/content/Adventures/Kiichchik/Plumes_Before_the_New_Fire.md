@@ -6,7 +6,7 @@ subType: adventure
 description: "The round of fifty-two years is near its turning, the heartland's four realms are spending what each holds to change or keep the choice of the next Q'emul Tq'an, and a Sun Lord of Kul'taq'an needs feathers that the river towns of Shelem have not decided to sell him."
 tags: [gm]
 data:
-  parents: []
+  parents: [clsghtthrnd]
   locations:
     - kultaqan
     - tsamash
@@ -171,3 +171,6 @@ Whatever the conclave chooses, the realms that spent most this season are owed b
 
 [[affiliation-riverhouses|The River Houses]]
 : the merchant families of Shelem's rivers
+
+[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+: the campaign frame this scenario belongs to

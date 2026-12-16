@@ -6,7 +6,7 @@ subType: adventure
 description: "A search for a missing Trial Runner on the white road, where a message must reach its shrine and a search party must choose whom to bring home first."
 tags: [gm, draft]
 data:
-  parents: []
+  parents: [clsghtthrnd]
   locations: [tsamash, kultaqan]
   cast: [pqmtslishtm, tshlishkpqm, ntslmishbl, kshishtmchkl, tslne]
   factions: [chumishlan, xilanixlan, tzenultqan]
@@ -151,3 +151,6 @@ Toshel gives the party a meal and speaks of its work to travelers. Puq'em offers
 
 [[affiliation-chumishlan|Ch'um Ish'lan]]
 : the two posts and their disputed authority
+
+[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+: the campaign frame this scenario belongs to

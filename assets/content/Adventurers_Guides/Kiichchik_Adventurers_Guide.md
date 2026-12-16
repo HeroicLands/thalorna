@@ -185,6 +185,10 @@ A party with no city of its own is useful to everyone: to walk beside the litter
 | The River Houses of Shelem                     | the landing price for every plume                                   | a plateau caravan buying upriver of the landings |
 | The Marshals of the treaty-hunts               | every field kept to its stones and its count                        | the two societies crowding onto one captive      |
 
+:::secret {title="The campaign frame"}
+[[scenario-clsghtthrnd|The Close of the Eightieth Round]] runs the round's last year as one campaign, from the winter solstice that opens it to the conclave after the Living Flame.
+:::
+
 ### Beyond the Cords
 
 The quarrel at the edge of the waste is about arithmetic. The Severers' Examiner of Ledgers wants an outsider hired as a porter beside a band of the Blood-Workers on its next march south. The Captain of the Southern Garrison wants a lost field ledger brought back out of the Ash Country. A Blood-Denied woman who went out alone and came back wants a gate-name, and Ts'ultel Ne' has not decided whether she may have one. [[scenario-namesouthgate|A Name at the South Gate]]{.show} opens the frame at the gate.
