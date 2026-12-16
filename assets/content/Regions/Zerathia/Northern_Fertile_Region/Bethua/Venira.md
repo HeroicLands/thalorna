@@ -19,17 +19,13 @@ data:
 
 ## Overview {#overview}
 
-**Venira** (about 7,200 people) is an aqueduct-head town on the middle plain of [[place-bethuargn|Bethua Region]], where a branch channel divides to feed three irrigated strips. The strips feed the town, and its granaries hold the strips' wheat for the coast.
-
-Channel-wardens, gate-keepers and grain-measurers run it, and the head-priestess of the gate rules on disputes over water. A neighbor who steals water at night answers to the wardens, and a dry year sets the strips against each other.
+At **Venira**, on the middle plain of [[place-bethuargn|Bethua Region]], a branch channel divides three ways. Each branch feeds an irrigated strip.
 
 ## See Also {#see-also}
 
 [[place-bethuargn|Bethua Region]]
-: The region it lies in
 
 [[affiliation-mtrrchybth|Matriarchy of Bethua]]
-: The realm that holds it
 
 [[place-bethura|Bethura]]
-: The capital
+: Aqueduct grain reaches Bethura's bonded warehouses.

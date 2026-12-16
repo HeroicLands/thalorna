@@ -19,17 +19,17 @@ data:
 
 ## Overview {#overview}
 
-**Lissira** (about 5,200 people) is a salt-and-fishing port on the western coast of [[place-bethuargn|Bethua Region]], a day's ride from [[place-ashira|Oshira]]. The pans and the fishing boats earn the coin that buys its bread from the inland strips.
-
-Salters, net-makers and coasting skippers keep the harbor busy. A raiding galley from the Vilérian Sea makes the town man its walls, and a failed salt harvest puts its people in debt to the grain-sellers.
+Along the shore a day's ride from [[place-ashira|Oshira]] lies **Lissira**, a salt-and-fishing port on the western coast of [[place-bethuargn|Bethua Region]]. The coastal cities of Bethua have been prosperous trading ports for as long as anyone cares to remember.
 
 ## See Also {#see-also}
 
 [[place-bethuargn|Bethua Region]]
-: The region it lies in
+: The coast road links all three countries of the northern shore.
 
 [[affiliation-mtrrchybth|Matriarchy of Bethua]]
-: The realm that holds it
+: The Bethuan fleet escorts the trade convoys.
 
 [[place-bethura|Bethura]]
-: The capital
+
+[[place-ashira|Oshira]]
+: A day's ride along the shore, on the western coast.

@@ -19,17 +19,14 @@ data:
 
 ## Overview {#overview}
 
-**Ishenia** (about 3,900 people) is a vine-and-barley town of the coastal hills of [[place-bethuargn|Bethua Region]]. The terraced vines feed it, and the wine goes down to the harbors.
-
-Vintners, coopers and carters keep to the pressing season's rhythm. A hailstorm can strip a vineyard overnight, and a House that holds the press can set the price of every cup.
+Vines and barley are the crops of **Ishenia**, a town of the coastal hills of [[place-bethuargn|Bethua Region]]. Bethuan coastal wine is a premium export throughout the [[place-midhalnrgn|Midhalión Region]] and beyond.
 
 ## See Also {#see-also}
 
 [[place-bethuargn|Bethua Region]]
-: The region it lies in
+: Citrus, grape, olive, fig, date-palm and pomegranate grow on the coastal strip.
 
 [[affiliation-mtrrchybth|Matriarchy of Bethua]]
-: The realm that holds it
+: Coastal wine, olive oil and preserved fruits are premium exports.
 
 [[place-bethura|Bethura]]
-: The capital

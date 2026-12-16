@@ -19,17 +19,13 @@ data:
 
 ## Overview {#overview}
 
-**Lekanira** (about 4,300 people) is a legume-and-millet town in the dry interior of [[place-bethuargn|Bethua Region]], at the foot of a qanat line. Its strip feeds it, and its beans are sold to the Fleet.
-
-Bean-merchants, porters and cistern-wardens work the yards. A failed qanat condemns the strip in a season, and the town's women meet in council the same week.
+**Lekanira** lies in the dry interior of [[place-bethuargn|Bethua Region]], at the foot of a line of tunnel qanats. The notes say every Bethuan child is taught that without the engineer-priestesses of the [[affiliation-orderwaters|Order of the Waters]] the interior would be empty steppe. Legumes and millet grow inside the irrigated strips.
 
 ## See Also {#see-also}
 
 [[place-bethuargn|Bethua Region]]
-: The region it lies in
 
 [[affiliation-mtrrchybth|Matriarchy of Bethua]]
-: The realm that holds it
+: The Order of the Waters maintains the canals and underground channels.
 
 [[place-bethura|Bethura]]
-: The capital

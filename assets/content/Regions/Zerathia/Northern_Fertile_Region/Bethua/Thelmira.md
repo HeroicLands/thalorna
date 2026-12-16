@@ -19,17 +19,13 @@ data:
 
 ## Overview {#overview}
 
-**Thelmira** (about 4,000 people) is a citrus-and-fig town on the coastal strip of [[place-bethuargn|Bethua Region]], where cisterns hold the winter rain for the summer groves. The orchards feed it, and the fruit is shipped from its small harbor to [[place-bethura|Bethura]].
-
-Orchard-women, packers and boatmen keep the harbor lively in the picking weeks. A dry winter leaves the cisterns short, and the water-wardens ration the groves by the House's order.
+On the coast at **Thelmira**, the citrus and fig groves rely through summer on winter rain held in cisterns. The coastal strip's sea-tempered winters carry citrus, grape, olive, fig, date-palm and pomegranate.
 
 ## See Also {#see-also}
 
 [[place-bethuargn|Bethua Region]]
-: The region it lies in
 
 [[affiliation-mtrrchybth|Matriarchy of Bethua]]
-: The realm that holds it
 
 [[place-bethura|Bethura]]
-: The capital
+: Bethura sits among the same orchards of citrus, olive and vine as the other ports.

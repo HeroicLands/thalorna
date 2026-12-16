@@ -19,17 +19,13 @@ data:
 
 ## Overview {#overview}
 
-**Anthira** (about 5,800 people) is an olive-and-barley town on the foothills of [[place-bethuargn|Bethua Region]], where the first channels leave the hills. The terraces feed it, and the presses send their oil to the coast.
-
-Terrace-women, pressers and mule-drivers carry the work. A late frost kills the blossom, and a hill-slide can cut the road to the plain for a season.
+The first channels leave the hills at **Anthira**, an olive-and-barley town on the foothills of [[place-bethuargn|Bethua Region]]. Its population is about 5,800.
 
 ## See Also {#see-also}
 
 [[place-bethuargn|Bethua Region]]
-: The region it lies in
+: Seasonal streams and deep wells supply the inland channels.
 
 [[affiliation-mtrrchybth|Matriarchy of Bethua]]
-: The realm that holds it
 
 [[place-bethura|Bethura]]
-: The capital

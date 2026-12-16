@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-**Oshira** (about 7,000 people) is a town on [[place-bethuargn|Bethua Region]]'s western coast and the ancestral seat of [House Khalath-Mara]{.name data-type="affiliation/lineage"}, the oldest and most prestigious of the Great Houses. It lies on the coast road west of [[place-bethura|Bethura]], on a bay open to the north, with the olive uplands of [[place-avenia|Avenia]] at its back and the salt port of [[place-lissira|Lissira]] a day's ride along the shore. Bethuans call it a city when they speak of the House, and it is a town in size and a capital in how its House carries itself.
+**Oshira** is a town on [[place-bethuargn|Bethua Region]]'s western coast and the ancestral seat of [House Khalath-Mara]{.name data-type="affiliation/lineage"}, the oldest and most prestigious of the Great Houses. It lies on the coast road west of [[place-bethura|Bethura]], on a bay open to the north, with the olive uplands of [[place-avenia|Avenia]] at its back and the salt port of [[place-lissira|Lissira]] a day's ride along the shore. Bethuans call it a city when they speak of the House, and it is a town in size and a capital in how its House carries itself.
 
 ## Arriving {#arriving}
 
@@ -46,10 +46,10 @@ The House keeps a guest-hall for correspondents of other Houses, and a Great Hou
 ## See Also {#see-also}
 
 [[place-bethuargn|Bethua Region]]
-: The region it lies in
+: The coast road leads west through Bethura to Kaljekor.
 
 [[affiliation-mtrrchybth|Matriarchy of Bethua]]
-: The realm that holds it
+: Its Council of Houses seats the matriarchs of the clans.
 
 [[place-bethura|Bethura]]
 : The capital, east along the coast road

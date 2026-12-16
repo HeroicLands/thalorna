@@ -19,17 +19,14 @@ data:
 
 ## Overview {#overview}
 
-**Palisa** (about 4,800 people) is a wool-and-cheese town on the grassland margin of [[place-bethuargn|Bethua Region]]. The irrigated strips along the stream feed it, and its flocks supply the coastal weavers.
-
-Shepherds, fullers and dyers share its lower quarter. A drought thins the pasture, and a wolf-year sends the shepherds into the town for shelter.
+On the grassland margin of [[place-bethuargn|Bethua Region]] stands **Palisa**, a wool-and-cheese town. Between the irrigated strips the open grassland pastures sheep, cattle and the fine Bethuan horses.
 
 ## See Also {#see-also}
 
 [[place-bethuargn|Bethua Region]]
-: The region it lies in
+: Sheep, cattle and horses graze between the irrigated strips.
 
 [[affiliation-mtrrchybth|Matriarchy of Bethua]]
-: The realm that holds it
+: The realm's cavalry is known for the fine Bethuan horses.
 
 [[place-bethura|Bethura]]
-: The capital

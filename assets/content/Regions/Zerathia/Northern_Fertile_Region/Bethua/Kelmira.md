@@ -19,17 +19,14 @@ data:
 
 ## Overview {#overview}
 
-**Kelmira** (about 5,000 people) is a qanat town on the eastern plain of [[place-bethuargn|Bethua Region]], close to the border with [[place-aukhelathrgq|Au'Khelathu]]. The tunnel-channel that waters it feeds its fields, and the town's grain goes to the Fleet's granaries on the coast.
-
-Border watchwomen share its walls with the engineers. A quarrel with a Khelathi neighbor over a boundary well can draw armed riders, and a low-water year puts the channel's flow in question.
+**Kelmira** is a qanat town on the eastern plain of [[place-bethuargn|Bethua Region]], close to the border with [[place-aukhelathrgq|Au'Khelathu]]. A qanat is a tunnel-channel. The frontier with Au'Khelathu is poorly defined and a recurring source of friction.
 
 ## See Also {#see-also}
 
 [[place-bethuargn|Bethua Region]]
-: The region it lies in
+: Khelathi herders graze closer to the water in the dry years.
 
 [[affiliation-mtrrchybth|Matriarchy of Bethua]]
-: The realm that holds it
+: Bethua lies west of the Empire of Au'Khelathu, its patron.
 
 [[place-bethura|Bethura]]
-: The capital

@@ -19,17 +19,14 @@ data:
 
 ## Overview {#overview}
 
-**Kolenara** (about 6,700 people) is the market town on the Marches road, on the eastern edge of the cultivated strips of [[place-bethuargn|Bethua Region]], where herders from the dry south bring wool, hides and cattle. Strip grain and imported iron feed and clothe the traders.
-
-Caravan-masters, tribute-clerks and horse-dealers fill its inns. A late tribute from the southern clans leaves the clerks quarreling over arrears, and raiders watch the road at the town's edge.
+Herders from the dry south bring wool, hides and cattle to **Kolenara**, the market town on the Marches road, on the eastern edge of the cultivated strips of [[place-bethuargn|Bethua Region]]. The road runs south from [[place-bethura|Bethura]] to the frontier posts and wells of the [[place-sthmrchsrgn|South Marches]]. The town has about 6,700 people.
 
 ## See Also {#see-also}
 
 [[place-bethuargn|Bethua Region]]
-: The region it lies in
+: The Marches road crosses the irrigated strips on its way to the southern wells.
 
 [[affiliation-mtrrchybth|Matriarchy of Bethua]]
-: The realm that holds it
+: Nomads of the southern borderlands pay tribute rather than submit.
 
 [[place-bethura|Bethura]]
-: The capital

@@ -19,17 +19,12 @@ data:
 
 ## Overview {#overview}
 
-**Perisa** (about 8,500 people) is the greatest of the aqueduct-head towns, where the main northern channel leaves the hills for the plain, a long day inland from [[place-bethura|Bethura]]. The irrigated strips below the head feed it, and the engineer-priestesses who keep the channel eat from them.
-
-The engineering corps trains its surveyors here, and the town's market sells the plain's wheat to the coast. A breach in the channel above floods the lower town and drains the strips below, and the priestesses answer for it to the Council of Houses.
+The main northern channel leaves the hills at **Perisa**, the greatest of the aqueduct-head towns, a long day inland from [[place-bethura|Bethura]]. The towns of the region stand at a channel's head, on a harbor or on the Marches road. Its grain comes from strips that the engineer-priestesses of the [[affiliation-orderwaters|Order of the Waters]] keep alive.
 
 ## See Also {#see-also}
 
 [[place-bethuargn|Bethua Region]]
-: The region it lies in
 
 [[affiliation-mtrrchybth|Matriarchy of Bethua]]
-: The realm that holds it
 
 [[place-bethura|Bethura]]
-: The capital

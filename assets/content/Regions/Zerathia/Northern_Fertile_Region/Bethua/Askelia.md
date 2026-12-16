@@ -19,17 +19,14 @@ data:
 
 ## Overview {#overview}
 
-**Askelia** (about 3,200 people) is a waystation town on the Marches road, a day south of [[place-kolenara|Kolenara]]. A small irrigated strip feeds it, and the caravans that stop for water buy its bread.
-
-Well-keepers, drovers and innkeepers earn from the traffic. A dry-season raid on the road makes caravans wait for an escort, and the town's watchwomen take the first blow.
+**Askelia** is a waystation town on the Marches road, a day south of [[place-kolenara|Kolenara]]. The Marches road runs south from [[place-bethura|Bethura]] across the irrigated strips to the frontier posts and wells of the [[place-sthmrchsrgn|South Marches]]. The patrols of the [[affiliation-spearsisterhood|Spear-Sisterhood]], the women who form the core of Bethua's army, are stretched between the eastern frontier and the southern posts, and the towns on the road feel it when a caravan arrives with no escort.
 
 ## See Also {#see-also}
 
 [[place-bethuargn|Bethua Region]]
-: The region it lies in
+: The Marches road runs south from Bethura across the irrigated strips.
 
 [[affiliation-mtrrchybth|Matriarchy of Bethua]]
-: The realm that holds it
+: The Hégissa of the southern cantons holds the frontier posts.
 
 [[place-bethura|Bethura]]
-: The capital

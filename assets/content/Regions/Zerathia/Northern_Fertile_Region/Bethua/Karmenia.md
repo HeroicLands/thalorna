@@ -19,17 +19,14 @@ data:
 
 ## Overview {#overview}
 
-**Karmenia** (about 4,100 people) is a pottery-and-olive harbor on the coast of [[place-bethuargn|Bethua Region]], east of [[place-bethura|Bethura]]. The terraced groves behind it feed it, and the jars it fires carry the oil of half the coast.
-
-Potters, oil-pressers and jar-stackers fill its lower quarter. A kiln fire can burn the whole row, and a blight in the groves shuts the presses for a year.
+East of [[place-bethura|Bethura]] on the coast of [[place-bethuargn|Bethua Region]] lies **Karmenia**, a pottery-and-olive harbor. Bethuan olive oil is among the premium exports of the coast, and the orchard-ports press it.
 
 ## See Also {#see-also}
 
 [[place-bethuargn|Bethua Region]]
-: The region it lies in
+: The coast road runs east from Bethura to Gezazabu.
 
 [[affiliation-mtrrchybth|Matriarchy of Bethua]]
-: The realm that holds it
 
 [[place-bethura|Bethura]]
-: The capital
+: Bethura decides what the orchard-ports owe for their wine and oil.
