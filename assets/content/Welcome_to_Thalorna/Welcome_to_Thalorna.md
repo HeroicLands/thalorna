@@ -41,16 +41,16 @@ The empires, republics, tribes and faiths of humanity range from lush subtropica
 
 ## Welcome to Thalorna
 
-Thalorna is a setting for the RPG [Song of Heroic Lands](/sohl/). The notes on this site are the setting itself: its continents, realms and settlements, its peoples and their languages, its faiths and orders, its creatures and its gear, and adventures to run in it. The same notes become the Thalorna compendiums of items, actors and journals for Foundry VTT.
+Thalorna is a setting for the RPG [Song of Heroic Lands](/sohl/). These pages are the setting itself: its continents, realms and settlements, its peoples and their languages, its faiths and orders, its creatures and its gear, and adventures to run in it. The same pages are available on the website, in the PDF, and become the compendiums of items, actors and journals for Foundry VTT.
 
-- **For players**, the background is open to read. An Adventurer's Guide introduces one culture to a newcomer and ends with the ways a campaign begins there. Passages that would spoil an adventure are marked as spoilers and stay hidden until you choose to show them.
-- **For Game Masters**, [[doc-thlgmdesk|The Game Master's Desk]] holds the adventures and campaign frames, written to run, and every note written for the Game Master alone carries a banner that says so.
+- **For players**, the background is open to read. Each culture has an **Adventurer's Guide** that introduces the culture to a newcomer and provides guidance on the language, customs, political systems, history, and geography. Passages that would spoil an adventure are marked as spoilers and stay hidden unless you choose to view them.
+- **For Game Masters**, the [[doc-thlgmdesk|Thalorna Game Master Portal]] holds the adventuresm campaign frames, and GM-specific information that will assist them in running adventures within Thalorna. Players beware: there are spoilers aplenty within those pages.
 
 ## Where to start
 
-- **New to Thalorna?** Read [[doc-thlrnpllrs|What Makes Thalorna Different]], nine things that set the world apart, each with a note to read and a hook a party can follow. Then [[place-worldthlrn|The World of Thalorna]] gives the shape of the world, its continents and its seas.
-- **Making a character?** Choose an [[doc-adventurersguides|Adventurer's Guide]] for the land or people your character comes from or is bound for.
-- **Running a game?** [[doc-thlgmdesk|The Game Master's Desk]] gathers every adventure and campaign frame by land, opens with five that each run on their own in a different land, and lists every note written for the Game Master alone.
+- **New to Thalorna?** Read [[doc-thlrnpllrs|What Makes Thalorna Different]], the things that set Thalorna apart. Then [[place-worldthlrn|The World of Thalorna]] gives a geographical overview of the shape of the world, its continents and its seas.
+- **Making a character?** Choose an [[doc-adventurersguides|Adventurer's Guide]] for a land or people your character will come from or is bound for.
+- **Running a game?** The [[doc-thlgmdesk|Thalorna Game Master Portal]] gathers every adventure, campaign frame, and GM-specific detail by land, and opens with five that each run on their own in a different land.
 
 ## If you want
 
@@ -72,7 +72,7 @@ Thalorna is a setting for the RPG [Song of Heroic Lands](/sohl/). The notes on t
 
 ### For Game Masters
 
-- [[doc-thlgmdesk|The Game Master's Desk]]: the adventures and campaign frames, the readings of the world's mysteries and every note written for the Game Master alone
+- [[doc-thlgmdesk|Thalorna Game Master Portal]]: the adventures and campaign frames, the readings of the world's mysteries and every note written for the Game Master alone
 
 ### The world
 

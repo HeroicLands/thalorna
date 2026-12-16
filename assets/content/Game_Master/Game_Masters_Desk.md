@@ -1,9 +1,9 @@
 ---
 shortcode: thlgmdesk
-name: {full: The Game Master's Desk}
+name: {full: Game Master Portal}
 type: doc
 subType: reference
-description: The Game Master's landing page for Thalorna, with the adventures, the readings of the world's mysteries and every note written for the Game Master alone, then the section pages players read.
+description: The Game Master's landing page for Thalorna, with the adventures, the readings of the world's mysteries and every note written for the Game Master alone.
 tags: [gm]
 ---
 
@@ -15,11 +15,9 @@ This page is for the Game Master. Its first half gathers what is written for you
 
 ## For the Game Master {#for-the-gm}
 
-### What Game Master material is {#gm-material}
+Most of the materials for Thalorna are open to players and GMs to peruse. Nothing is truly secret. But some materials are spoilers: knowing the answers ahead of time spoils the fun of discovery. And nowhere more than with adventures.
 
-- **A note written for the Game Master alone** carries the `gm` tag. The site shows such a note with a banner that says it is Game Master material. In Foundry VTT its documents sit in the ordinary journals, actors and items compendiums, beside every other note's.
-- **An adventure is Game Master material as a whole.** Its truth is stated plainly, with no secret sections. A plain quotation in an adventure is text to read or paraphrase to the players, and its tips and warnings speak to you.
-- **Every note without the `gm` tag separates the player's view from yours.** What would spoil play sits in secret sections and secret blocks. Foundry shows them to the Game Master alone. On the site a secret is a spoiler that stays hidden until the reader chooses to show it.
+This page is a guidesign to those parts of Thalorna that have those spoilers. It is for the GM to use in running and preparing adventures and campaigns. To the extent possible such spoilers have been placed within "secret" sections in the open documentation, but some pages are **ALL** spoilers; even the title of the page might itself be a spoiler. Those pages are all linked from this page, and all information linked from this page should be considered spoilers.
 
 ### Where to start {#where-to-start}
 
