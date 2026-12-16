@@ -528,7 +528,9 @@ lexicon guards (`fonts`). A push to `main`, the nightly run and a manual run of
 the Lint workflow run all three. A pull request runs `fonts` only when it
 changes a font guard, an encoding or language note, the fonts package pin or
 the language configuration, so content validation reaches a pull request's
-notes after the merge. The aggregate content, prose and registry check (`lint`)
+notes after the merge. A pull request runs `guards` when it changes a file under
+`utils/`, `utils/outline-registry.yaml`, `package-build.config.yaml`,
+`package.json` or a file under `.gitea/workflows/`. The aggregate content, prose and registry check (`lint`)
 treats a long job skipped because it was not required as passed, and on a push
 to `main`, a nightly run or a manual run requires all three to succeed. On a `WIP:` pull request the long jobs are skipped and the
 aggregate runs a short guard and fails, so the required check blocks the merge. Remove the prefix

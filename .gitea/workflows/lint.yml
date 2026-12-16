@@ -4,9 +4,10 @@
 # in one content session. On a push to main, the nightly run and a manual run,
 # the aggregate check includes content failures; a pull request skips the compile.
 #
-# A pull request runs the fast jobs, and the font guards when a file they read
-# changes. A push to main, the nightly run and a manual run also run the compile,
-# the utility tests and the font guards.
+# A pull request runs the fast jobs, the font guards when a file they read
+# changes, and the coverage lint and utility tests when a file under utils/,
+# package-build.config.yaml, package.json or .gitea/workflows/ changes. A push to main, the nightly run and a
+# manual run also run the compile, the utility tests and the font guards.
 # A pull request checks formatting on its changed files only.
 # Each job restores node_modules by Node version and package-lock.json hash;
 # npm ci runs on cache misses. build/ is gitignored, so content builds start cold.
@@ -51,6 +52,8 @@ jobs:
             full: ${{ steps.scope.outputs.full }}
             # true when the font lexicon guards run: a full run, or a change to a file they read.
             fonts: ${{ steps.scope.outputs.fonts }}
+            # true when the coverage lint and the utility tests run: a full run, or a change under utils/ or .gitea/workflows/, or to package-build.config.yaml or package.json.
+            guards: ${{ steps.scope.outputs.guards }}
         steps:
             - name: Decide whether the pull request is ready
               id: ready
@@ -82,6 +85,7 @@ jobs:
                       push | schedule | workflow_dispatch) full=true ;;
                   esac
                   fonts=$full
+                  guards=$full
                   if [ "$full" = false ]; then
                       base=$(git merge-base "origin/$BASE_REF" HEAD 2> /dev/null) || base=
                       head=HEAD
@@ -91,36 +95,48 @@ jobs:
                           tokens=()
                           while IFS= read -r -d '' token; do tokens+=("$token"); done < "$RUNNER_TEMP/changed.list"
                           i=0
-                          while [ "$i" -lt "${#tokens[@]}" ] && [ "$fonts" = false ]; do
+                          while [ "$i" -lt "${#tokens[@]}" ] && { [ "$fonts" = false ] || [ "$guards" = false ]; }; do
                               case "${tokens[$i]}" in
                                   R* | C*) paths=("${tokens[$((i + 1))]}" "${tokens[$((i + 2))]}"); i=$((i + 3)) ;;
                                   *) paths=("${tokens[$((i + 1))]}"); i=$((i + 2)) ;;
                               esac
                               for file in "${paths[@]}"; do
+                                  # Inputs of the coverage lint and the utility tests: everything under
+                                  # utils/ (the outline registry included), package-build.config.yaml,
+                                  # whose exceptions section the coverage lint reads, package.json, whose
+                                  # scripts the tests assert, and the workflows the tests read.
+                                  if printf '%s\n' "$file" | grep -qE '^(utils/.*|package-build\.config\.yaml|package\.json|\.gitea/workflows/.*)$'; then
+                                      guards=true
+                                  fi
                                   # Font, lexicon and encoding inputs of the font guards: the guards and
                                   # their helpers, the font package pin, the revision in this workflow,
                                   # the language configuration, and every language or encoding note.
-                                  if printf '%s\n' "$file" | grep -qE '^(utils/(font-[^/]*|encoding-[^/]*|aelwythi-encoding\.mjs|aelwythi-note\.mjs|note-index\.mjs)|package\.json|package-lock\.json|package-build\.config\.yaml|\.gitea/workflows/lint\.yml)$'; then
-                                      fonts=true
-                                  else
-                                      case "$file" in
-                                          assets/content/*.md)
-                                              for rev in "$base" "$head"; do
-                                                  if git show "$rev:$file" 2> /dev/null | grep -qE '^subType: *"?language"?[[:space:]]*$|^[[:space:]]+mappings:'; then
-                                                      fonts=true
-                                                  fi
-                                              done
-                                              ;;
-                                      esac
+                                  # Once the decision is true the later files need no further check.
+                                  if [ "$fonts" = false ]; then
+                                      if printf '%s\n' "$file" | grep -qE '^(utils/(font-[^/]*|encoding-[^/]*|aelwythi-encoding\.mjs|aelwythi-note\.mjs|note-index\.mjs)|package\.json|package-lock\.json|package-build\.config\.yaml|\.gitea/workflows/lint\.yml)$'; then
+                                          fonts=true
+                                      else
+                                          case "$file" in
+                                              assets/content/*.md)
+                                                  for rev in "$base" "$head"; do
+                                                      if git show "$rev:$file" 2> /dev/null | grep -qE '^subType: *"?language"?[[:space:]]*$|^[[:space:]]+mappings:'; then
+                                                          fonts=true
+                                                      fi
+                                                  done
+                                                  ;;
+                                          esac
+                                      fi
                                   fi
                               done
                           done
                       else
                           # A base git cannot resolve.
                           fonts=true
+                          guards=true
                       fi
                   fi
                   echo "full=$full" >> "$GITHUB_OUTPUT"
+                  echo "guards=$guards" >> "$GITHUB_OUTPUT"
                   echo "fonts=$fonts" >> "$GITHUB_OUTPUT"
 
     format:
@@ -200,7 +216,7 @@ jobs:
     guards:
         name: Reference people and utility tests
         needs: gate
-        if: ${{ needs.gate.outputs.ready == 'true' && needs.gate.outputs.full == 'true' }}
+        if: ${{ needs.gate.outputs.ready == 'true' && needs.gate.outputs.guards == 'true' }}
         runs-on: lint
 
         steps:

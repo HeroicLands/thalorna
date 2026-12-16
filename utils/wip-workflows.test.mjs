@@ -186,8 +186,8 @@ test("every expensive job skips WIP while ready and non-PR work remains applicab
         heavy.some((entry) => entry.gate === "requested"),
         "reusable e2e is covered",
     );
-    // The lint gate also publishes the full-run and font-guard decisions.
-    const full = { full: "true", fonts: "true" };
+    // The lint gate also publishes the full-run, guards and font-guard decisions.
+    const full = { full: "true", guards: "true", fonts: "true" };
     for (const { job, gate, output } of heavy) {
         assert.ok(job);
         assert.ok([job.needs ?? []].flat().includes(gate), job.name);

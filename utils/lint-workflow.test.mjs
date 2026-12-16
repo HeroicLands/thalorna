@@ -49,7 +49,7 @@ test("required statuses aggregate every independent check", () => {
         }
 });
 
-test("the gate publishes the full and fonts decisions and the long jobs follow them", () => {
+test("the gate publishes the full, guards and fonts decisions and the long jobs follow them", () => {
     assert.deepEqual(Object.keys(workflow.on).sort(), [
         "pull_request",
         "push",
@@ -59,8 +59,12 @@ test("the gate publishes the full and fonts decisions and the long jobs follow t
     assert.equal(workflow.on.schedule[0].cron, "0 9 * * *");
     assert.equal(workflow.jobs.gate.outputs.full, "${{ steps.scope.outputs.full }}");
     assert.equal(workflow.jobs.gate.outputs.fonts, "${{ steps.scope.outputs.fonts }}");
+    assert.equal(workflow.jobs.gate.outputs.guards, "${{ steps.scope.outputs.guards }}");
     const ready = "needs.gate.outputs.ready == 'true'";
-    assert.equal(workflow.jobs.guards.if, `\${{ ${ready} && needs.gate.outputs.full == 'true' }}`);
+    assert.equal(
+        workflow.jobs.guards.if,
+        `\${{ ${ready} && needs.gate.outputs.guards == 'true' }}`,
+    );
     assert.equal(workflow.jobs.build.if, `\${{ ${ready} && needs.gate.outputs.full == 'true' }}`);
     assert.equal(workflow.jobs.fonts.if, `\${{ ${ready} && needs.gate.outputs.fonts == 'true' }}`);
     assert.equal(workflow.jobs.format.needs, undefined);
@@ -117,12 +121,16 @@ const plain = "---\ntype: person\nshortcode: p\n---\nbody\n";
 
 test("a push, a nightly run and a manual run run every long check", (t) => {
     for (const event of ["push", "schedule", "workflow_dispatch"])
-        assert.deepEqual(gateScope(t, event), { full: "true", fonts: "true" }, event);
+        assert.deepEqual(
+            gateScope(t, event),
+            { full: "true", guards: "true", fonts: "true" },
+            event,
+        );
 });
 
 test("a pull request runs the font guards only when a file they read changes", (t) => {
     const pull = (options) => gateScope(t, "pull_request", options);
-    assert.deepEqual(pull(), { full: "false", fonts: "false" });
+    assert.deepEqual(pull(), { full: "false", guards: "false", fonts: "false" });
     assert.equal(
         pull({ change: ({ write }) => write(`${CONTENT_DIR}/a/Person.md`, plain) }).fonts,
         "false",
@@ -138,6 +146,31 @@ test("a pull request runs the font guards only when a file they read changes", (
         "true",
     );
     assert.equal(pull().full, "false");
+});
+
+test("a pull request runs the coverage lint and utility tests only when their inputs change", (t) => {
+    const pull = (options) => gateScope(t, "pull_request", options).guards;
+    assert.equal(pull(), "false");
+    assert.equal(
+        pull({ change: ({ write }) => write(`${CONTENT_DIR}/a/Person.md`, plain) }),
+        "false",
+    );
+    for (const file of [
+        "utils/x.mjs",
+        "utils/outline-registry.yaml",
+        "package-build.config.yaml",
+        "package.json",
+        ".gitea/workflows/lint.yml",
+    ])
+        assert.equal(pull({ change: ({ write }) => write(file, "x\n") }), "true", file);
+    // A font input sorts before the utils/ file, so the scan continues past fonts=true.
+    const both = gateScope(t, "pull_request", {
+        change: ({ write }) => {
+            write("package-lock.json", "x\n");
+            write("utils/x.mjs", "x\n");
+        },
+    });
+    assert.deepEqual(both, { full: "false", guards: "true", fonts: "true" });
 });
 
 test("a deleted, renamed or retyped language or encoding note counts for the font guards", (t) => {
