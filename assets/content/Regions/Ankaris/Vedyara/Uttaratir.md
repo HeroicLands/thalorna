@@ -1,6 +1,6 @@
 ---
 shortcode: uttaratir
-name: {full: Uttaratir}
+name: {full: Uttaratir, demonym: Uttaratiri}
 type: place
 subType: settlement
 description: "The one Rajapuri village on the north bank, reached by ferry for eight months of the year."

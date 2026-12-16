@@ -1,6 +1,6 @@
 ---
 shortcode: shaligroma
-name: {full: Shaligroma}
+name: {full: Shaligroma, demonym: Shaligromi}
 type: place
 subType: settlement
 description: "The largest of the rice villages, on the flood-plain the Sarveda silts and does not cut."

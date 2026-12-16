@@ -1,6 +1,6 @@
 ---
 shortcode: gokshetra
-name: {full: Gokshetra}
+name: {full: Gokshetra, demonym: Gokshetri}
 type: place
 subType: settlement
 description: "Cattle village on the upland grazing north of the valley."

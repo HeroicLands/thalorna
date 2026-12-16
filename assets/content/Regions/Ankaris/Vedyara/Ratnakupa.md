@@ -1,6 +1,6 @@
 ---
 shortcode: ratnakupa
-name: {full: Ratnakupa}
+name: {full: Ratnakupa, demonym: Ratnakupi}
 type: place
 subType: settlement
 description: "Lapidary village below Lower Suvargeri, whose cutters rough out the stones the jewelers' quarter sets."

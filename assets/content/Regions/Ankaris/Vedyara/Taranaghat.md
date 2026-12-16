@@ -1,6 +1,6 @@
 ---
 shortcode: taranaghat
-name: {full: Taranaghat}
+name: {full: Taranaghat, demonym: Taranaghati}
 type: place
 subType: settlement
 description: "The crossing village where the Sarveda leaves the hills, and the only place a loaded cart gets over the river above the bow-fort."

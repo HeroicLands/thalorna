@@ -1,6 +1,6 @@
 ---
 shortcode: mashakshetra
-name: {full: Mashakshetra}
+name: {full: Mashakshetra, demonym: Mashakshetri}
 type: place
 subType: settlement
 description: "Pulse village of the higher ground, which carries the janpoda through a failed rice year."

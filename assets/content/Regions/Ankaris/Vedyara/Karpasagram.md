@@ -1,6 +1,6 @@
 ---
 shortcode: karpasagram
-name: {full: Karpasagram}
+name: {full: Karpasagram, demonym: Karpasagrami}
 type: place
 subType: settlement
 description: "Cotton village of the lower curve, whose Karmija weaver workshops clothe most of the janpoda."

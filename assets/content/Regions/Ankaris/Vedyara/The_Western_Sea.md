@@ -1,6 +1,6 @@
 ---
 shortcode: sandvsmdr
-name: {full: The Western Sea, vedy: [sandva-samedra]}
+name: {full: The Western Sea, vedy: [sandva-samedra], demonym: Sandva-samedri}
 type: place
 subType: region
 description: "The western ocean off Vedyara—the sea of evening, an arid shore with no natural harbor on it, and the water Vedyari sailors know least."

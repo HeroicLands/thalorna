@@ -1,6 +1,6 @@
 ---
 shortcode: pushpaban
-name: {full: Pushpaban}
+name: {full: Pushpaban, demonym: Pushpabani}
 type: place
 subType: settlement
 description: "Flower gardens for the temple, whose garland-makers supply the spring festival."

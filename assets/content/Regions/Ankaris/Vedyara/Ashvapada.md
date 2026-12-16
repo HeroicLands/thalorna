@@ -1,6 +1,6 @@
 ---
 shortcode: ashvapada
-name: {full: Ashvapada}
+name: {full: Ashvapada, demonym: Ashvapadi}
 type: place
 subType: settlement
 description: "The horse fair of the march, where the road turns west under the foothills—the crown's second escort-stage, and the largest gathering of animals anywhere in Vedyara."

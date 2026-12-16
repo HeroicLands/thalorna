@@ -1,6 +1,6 @@
 ---
 shortcode: muktoshvara
-name: {full: Muktoshvara}
+name: {full: Muktoshvara, demonym: Muktoshvari}
 type: place
 subType: settlement
 description: "The downstream village of Rajepur, whose Rasikara cremation-ground receives the dead of every constituent village."

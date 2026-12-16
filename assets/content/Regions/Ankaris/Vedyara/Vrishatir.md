@@ -1,6 +1,6 @@
 ---
 shortcode: vrishatir
-name: {full: Vrishatir}
+name: {full: Vrishatir, demonym: Vrishatiri}
 type: place
 subType: settlement
 description: "Cattle village on the upper Bharava, which keeps the draft oxen the terraces and the smelters both depend on."

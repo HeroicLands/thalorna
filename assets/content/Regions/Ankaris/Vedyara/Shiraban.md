@@ -1,6 +1,6 @@
 ---
 shortcode: shiraban
-name: {full: Shiraban}
+name: {full: Shiraban, demonym: Shirabani}
 type: place
 subType: settlement
 description: "The reed village in the marsh of the dead channel, which shafts and fletches the janpoda's arrows."
