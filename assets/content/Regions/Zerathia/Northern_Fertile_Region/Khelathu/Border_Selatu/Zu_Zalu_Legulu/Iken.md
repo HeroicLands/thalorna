@@ -29,8 +29,6 @@ The fortress-line villages, Iken among them, are strung along the river and its 
 
 Iken is one of the places where [[affiliation-empireakhlth|the Empire of Au'Khelathu]] planted its fortress-line, on the ground where the river breaks into the rapids of [[place-firstcataract|the First Cataract]] and the desert closes in on both banks. The Cataract Country is remembered for that line: the double walls of [[place-balehen|Balehen]], the toll-fort of Iken beyond the rapids, and [[place-zinhenzalu|Zinhen-Zalu]], the deepest garrison.
 
-Iken is a fort of [[place-zuzalulegulunome|Zu-Zalu-Legulu Selat]], one of [[affiliation-borderselatu|the Border Selatu]].
-
 :::secret
 When Iken was raised, by whom, under what name, and what it has withstood are the Game Master's to decide.
 :::

@@ -20,7 +20,7 @@ data:
 
 ## Overview {#overview}
 
-After each flood, scribes remeasure the fields of [[place-khelenetzslt|Khelenet-Zu Selat]], and this year the work is slower and the quarrels longer. These scribes train and lodge at **Lut-Khelenet**. The surveyors' schools keep their pupils and households in the town, away from the assize, so its 7,900 people outnumber those of the seat at [[place-khelenetzu|Khelenet-Zu]]. The farms around Lut-Khelenet feed the scribes' households, and the surveyors' fees keep the town granary full. Most townsmen are cord-stretchers, surveyors or setters of boundary stones. Boundary disputes that the surveyors cannot settle go to the assize at Khelenet-Zu.
+**Lut-Khelenet** is where the scribes who remeasure the fields of [[place-khelenetzslt|Khelenet-Zu Selat]] train and lodge. Its 7,900 people outnumber the 6,700 of the seat at [[place-khelenetzu|Khelenet-Zu]]. The farms of the plain feed the town. The town's trades are cord-stretching, surveying and the setting of boundary stones. Boundary disputes that the surveyors cannot settle go to the assize at Khelenet-Zu.
 
 ## See Also {#see-also}
 

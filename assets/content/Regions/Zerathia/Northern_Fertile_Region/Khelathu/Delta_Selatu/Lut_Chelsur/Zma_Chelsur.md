@@ -31,4 +31,4 @@ Hunters of river-beasts go out into the eastern marsh of [[place-lutchelsrslt|Lu
 : Its governor licenses each crocodile cull
 
 [[place-lutchelsur|Lut-Chelsur]]
-: Where the hunters buy their grain, a boat journey away
+: The capital, a boat journey away, whose temple estates grow the marsh's grain

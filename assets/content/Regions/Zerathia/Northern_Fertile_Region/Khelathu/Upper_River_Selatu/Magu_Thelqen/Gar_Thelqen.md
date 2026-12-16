@@ -20,7 +20,7 @@ data:
 
 ## Overview {#overview}
 
-The wide avenues of **Gar-Thelqen** were laid out for more people than ever came. Only about 5,200 people live there, and half the temple town stands empty. Fugitives shelter in the empty quarters, and a squatter in a house that has an owner may find the owner's agent at the door. Gar-Thelqen lies a short ride from [[place-maguathen|Magu-Thelqen]] in [[place-maguathenslt|Magu-Thelqen Selat]]. The townspeople farm the open lots between the empty houses and eat what the lots yield.
+Only about 5,200 people live in **Gar-Thelqen**, and half the temple town stands empty. It lies a short ride from [[place-maguathen|Magu-Thelqen]] in [[place-maguathenslt|Magu-Thelqen Selat]]. The townspeople farm the open lots between the empty houses and eat what the lots yield.
 
 ## See Also {#see-also}
 
