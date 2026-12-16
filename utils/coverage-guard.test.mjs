@@ -230,6 +230,11 @@ for (const name of Object.keys(RULES).filter((n) => n.startsWith("query-excluded
     });
 }
 
+test("a children query with the gm filter points to the children that are not tagged gm", () => {
+    const { found } = run("gm-filter-gm-child", {}, "unpointed-child");
+    assert.deepEqual(files(found), ["secret.md"]);
+});
+
 test("a unique item's links inside code do not count", () => {
     assert.deepEqual(files(run("unique-code-link", {}, "unique-linked").found), ["Code.md"]);
 });

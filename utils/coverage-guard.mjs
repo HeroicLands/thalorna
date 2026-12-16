@@ -109,6 +109,7 @@ const NOTE_COLUMNS = new Set([
     "tags",
     "data",
     "documentation",
+    "documents",
 ]);
 
 /**
@@ -134,14 +135,18 @@ function columnPath(ref, binding) {
  * query is not exactly the supported form: a projection of plain column
  * references (or a lone `*`), `FROM notes` with an optional alias that every
  * qualifier must match, a `WHERE` of one `list_contains(data.parents, '<parent>')`
- * and optional `type = '<literal>'` and `subType = '<literal>'` joined by `AND`,
- * and an optional `ORDER BY` of column references. A function call, aggregate,
+ * optional `type = '<literal>'` and `subType = '<literal>'`, the gm filter
+ * `NOT list_contains(coalesce(<alias>.tags, []), 'gm')` and the journal-row
+ * filter `documents IS NULL`, each at most once and joined by `AND`, and an
+ * optional `ORDER BY` of column references. The gm filter makes the query select
+ * only the notes not tagged `gm`; the journal-row filter selects no fewer notes,
+ * because a note a page points to is never a documentation-journal row. A function call, aggregate,
  * `DISTINCT`, expression, literal, subquery, comment or any other clause is
  * unsupported, and so is a field such as `data.type`, which is not the note's
  * `type`.
  *
  * @param {string} sql - The text of a fenced `sql` block.
- * @returns {{target: string, type?: string, subType?: string} | undefined}
+ * @returns {{target: string, type?: string, subType?: string, excludesGm: boolean} | undefined}
  */
 function readChildrenQuery(sql) {
     if (/--|\/\*|;[\s\S]*\S/.test(sql)) return undefined;
@@ -165,11 +170,29 @@ function readChildrenQuery(sql) {
     }
     const found = {};
     let target;
+    let excludesGm = false;
+    let excludesJournal = false;
     for (const raw of conditions.split(/\s+AND\s+/i)) {
         const condition = raw.trim();
         const parents = /^list_contains\(\s*([\w.]+)\s*,\s*'([^']+)'\s*\)$/i.exec(condition);
         const narrowing = /^([\w.]+)\s*=\s*'([^']*)'$/.exec(condition);
-        if (parents && columnPath(parents[1], binding) === "data.parents" && target === undefined)
+        const noGm =
+            /^NOT\s+list_contains\(\s*coalesce\(\s*([\w.]+)\s*,\s*\[\s*\]\s*\)\s*,\s*'gm'\s*\)$/i.exec(
+                condition,
+            );
+        const noJournal = /^([\w.]+)\s+IS\s+NULL$/i.exec(condition);
+        if (noGm) {
+            if (excludesGm || columnPath(noGm[1], binding) !== "tags") return undefined;
+            excludesGm = true;
+        } else if (noJournal) {
+            if (excludesJournal || columnPath(noJournal[1], binding) !== "documents")
+                return undefined;
+            excludesJournal = true;
+        } else if (
+            parents &&
+            columnPath(parents[1], binding) === "data.parents" &&
+            target === undefined
+        )
             target = parents[2];
         else if (narrowing) {
             const key = columnPath(narrowing[1], binding);
@@ -178,7 +201,7 @@ function readChildrenQuery(sql) {
         } else return undefined;
     }
     if (target === undefined) return undefined;
-    return { target, type: found.type, subType: found.subtype };
+    return { target, type: found.type, subType: found.subtype, excludesGm };
 }
 
 /** Place-valued references that give a note with no place parents its lands. */
@@ -302,9 +325,11 @@ export function check({
 
     // The children queries a body holds. Only one complete form counts: a single
     // `SELECT … FROM notes WHERE list_contains(data.parents, '<parent>')`,
-    // narrowed only by `type = '<literal>'` and `subType = '<literal>'` joined by
-    // `AND`, with an optional `ORDER BY`. A query with any other clause,
-    // predicate, comment or nesting points to nothing.
+    // narrowed only by `type = '<literal>'` and `subType = '<literal>'`, the gm
+    // filter and `documents IS NULL` joined by `AND`, with an optional
+    // `ORDER BY`. A query with any other clause, predicate, comment or nesting
+    // points to nothing. A query with the gm filter points to no note tagged
+    // `gm`; a query without it points to every note it selects, as before.
     const queriesOf = (n) => {
         if (!n.queries) {
             n.queries = [];
@@ -321,6 +346,7 @@ export function check({
                 [parent.address, `thalorna-note-${parent.address}`, parent.fm.shortcode].includes(
                     q.target,
                 ) &&
+                !(q.excludesGm && asList(child.fm.tags).includes("gm")) &&
                 (q.type ?? child.fm.type) === child.fm.type &&
                 (q.subType ?? child.fm.subType) === child.fm.subType,
         );

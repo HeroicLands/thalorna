@@ -2573,6 +2573,406 @@
                     "words": 0
                 }
             }
+        },
+        "query-included-gm-filter": {
+            "notes": {
+                "World.md": {
+                    "fm": {
+                        "shortcode": "worldx",
+                        "type": "place",
+                        "subType": "world",
+                        "tags": [],
+                        "data": {
+                            "parents": []
+                        }
+                    },
+                    "body": "The world. [[place-reach|Reach]]",
+                    "words": 0
+                },
+                "Reach.md": {
+                    "fm": {
+                        "shortcode": "reach",
+                        "type": "place",
+                        "subType": "region",
+                        "tags": ["region"],
+                        "data": {
+                            "parents": ["worldx"]
+                        }
+                    },
+                    "body": "A land.\n\n```sql\nSELECT address.slug AS _ref, name.full AS \"Settlement\"\nFROM notes\nWHERE type = 'place'\n  AND subType = 'settlement'\n  AND list_contains(data.parents, 'thalorna-note-place-reach')\n  AND NOT list_contains(coalesce(tags, []), 'gm')\n  AND documents IS NULL\nORDER BY name.full COLLATE NOCASE\n```",
+                    "words": 0
+                },
+                "town.md": {
+                    "fm": {
+                        "shortcode": "town",
+                        "type": "place",
+                        "subType": "settlement",
+                        "tags": ["town"],
+                        "data": {
+                            "parents": ["reach"]
+                        }
+                    },
+                    "body": "A town.",
+                    "words": 0
+                }
+            }
+        },
+        "query-included-gm-filter-aliased-reordered": {
+            "notes": {
+                "World.md": {
+                    "fm": {
+                        "shortcode": "worldx",
+                        "type": "place",
+                        "subType": "world",
+                        "tags": [],
+                        "data": {
+                            "parents": []
+                        }
+                    },
+                    "body": "The world. [[place-reach|Reach]]",
+                    "words": 0
+                },
+                "Reach.md": {
+                    "fm": {
+                        "shortcode": "reach",
+                        "type": "place",
+                        "subType": "region",
+                        "tags": ["region"],
+                        "data": {
+                            "parents": ["worldx"]
+                        }
+                    },
+                    "body": "A land.\n\n```sql\nSELECT p.address.slug AS _ref\nFROM notes p\nWHERE p.documents IS NULL\n  AND list_contains(p.data.parents, 'thalorna-note-place-reach')\n  AND p.type = 'place'\n  AND NOT list_contains(coalesce(p.tags, []), 'gm')\n```",
+                    "words": 0
+                },
+                "town.md": {
+                    "fm": {
+                        "shortcode": "town",
+                        "type": "place",
+                        "subType": "settlement",
+                        "tags": ["town"],
+                        "data": {
+                            "parents": ["reach"]
+                        }
+                    },
+                    "body": "A town.",
+                    "words": 0
+                }
+            }
+        },
+        "query-included-gm-child-unfiltered": {
+            "notes": {
+                "World.md": {
+                    "fm": {
+                        "shortcode": "worldx",
+                        "type": "place",
+                        "subType": "world",
+                        "tags": [],
+                        "data": {
+                            "parents": []
+                        }
+                    },
+                    "body": "The world. [[place-reach|Reach]]",
+                    "words": 0
+                },
+                "Reach.md": {
+                    "fm": {
+                        "shortcode": "reach",
+                        "type": "place",
+                        "subType": "region",
+                        "tags": ["region"],
+                        "data": {
+                            "parents": ["worldx"]
+                        }
+                    },
+                    "body": "A land.\n\n```sql\nSELECT address.slug AS _ref\nFROM notes\nWHERE type = 'place'\n  AND subType = 'settlement'\n  AND list_contains(data.parents, 'thalorna-note-place-reach')\n```",
+                    "words": 0
+                },
+                "town.md": {
+                    "fm": {
+                        "shortcode": "town",
+                        "type": "place",
+                        "subType": "settlement",
+                        "tags": ["gm"],
+                        "data": {
+                            "parents": ["reach"]
+                        }
+                    },
+                    "body": "A town.",
+                    "words": 0
+                }
+            }
+        },
+        "query-excluded-other-tag-filter": {
+            "notes": {
+                "World.md": {
+                    "fm": {
+                        "shortcode": "worldx",
+                        "type": "place",
+                        "subType": "world",
+                        "tags": [],
+                        "data": {
+                            "parents": []
+                        }
+                    },
+                    "body": "The world. [[place-reach|Reach]]",
+                    "words": 0
+                },
+                "Reach.md": {
+                    "fm": {
+                        "shortcode": "reach",
+                        "type": "place",
+                        "subType": "region",
+                        "tags": ["region"],
+                        "data": {
+                            "parents": ["worldx"]
+                        }
+                    },
+                    "body": "A land.\n\n```sql\nSELECT address.slug AS _ref\nFROM notes\nWHERE type = 'place'\n  AND list_contains(data.parents, 'thalorna-note-place-reach')\n  AND NOT list_contains(coalesce(tags, []), 'hidden')\n```",
+                    "words": 0
+                },
+                "town.md": {
+                    "fm": {
+                        "shortcode": "town",
+                        "type": "place",
+                        "subType": "settlement",
+                        "tags": ["town"],
+                        "data": {
+                            "parents": ["reach"]
+                        }
+                    },
+                    "body": "A town.",
+                    "words": 0
+                }
+            }
+        },
+        "query-excluded-gm-filter-without-coalesce": {
+            "notes": {
+                "World.md": {
+                    "fm": {
+                        "shortcode": "worldx",
+                        "type": "place",
+                        "subType": "world",
+                        "tags": [],
+                        "data": {
+                            "parents": []
+                        }
+                    },
+                    "body": "The world. [[place-reach|Reach]]",
+                    "words": 0
+                },
+                "Reach.md": {
+                    "fm": {
+                        "shortcode": "reach",
+                        "type": "place",
+                        "subType": "region",
+                        "tags": ["region"],
+                        "data": {
+                            "parents": ["worldx"]
+                        }
+                    },
+                    "body": "A land.\n\n```sql\nSELECT address.slug AS _ref\nFROM notes\nWHERE type = 'place'\n  AND list_contains(data.parents, 'thalorna-note-place-reach')\n  AND NOT list_contains(tags, 'gm')\n```",
+                    "words": 0
+                },
+                "town.md": {
+                    "fm": {
+                        "shortcode": "town",
+                        "type": "place",
+                        "subType": "settlement",
+                        "tags": ["town"],
+                        "data": {
+                            "parents": ["reach"]
+                        }
+                    },
+                    "body": "A town.",
+                    "words": 0
+                }
+            }
+        },
+        "query-excluded-gm-filter-foreign-alias": {
+            "notes": {
+                "World.md": {
+                    "fm": {
+                        "shortcode": "worldx",
+                        "type": "place",
+                        "subType": "world",
+                        "tags": [],
+                        "data": {
+                            "parents": []
+                        }
+                    },
+                    "body": "The world. [[place-reach|Reach]]",
+                    "words": 0
+                },
+                "Reach.md": {
+                    "fm": {
+                        "shortcode": "reach",
+                        "type": "place",
+                        "subType": "region",
+                        "tags": ["region"],
+                        "data": {
+                            "parents": ["worldx"]
+                        }
+                    },
+                    "body": "A land.\n\n```sql\nSELECT p.address.slug AS _ref\nFROM notes p\nWHERE type = 'place'\n  AND list_contains(data.parents, 'thalorna-note-place-reach')\n  AND NOT list_contains(coalesce(q.tags, []), 'gm')\n```",
+                    "words": 0
+                },
+                "town.md": {
+                    "fm": {
+                        "shortcode": "town",
+                        "type": "place",
+                        "subType": "settlement",
+                        "tags": ["town"],
+                        "data": {
+                            "parents": ["reach"]
+                        }
+                    },
+                    "body": "A town.",
+                    "words": 0
+                }
+            }
+        },
+        "query-excluded-documents-not-null": {
+            "notes": {
+                "World.md": {
+                    "fm": {
+                        "shortcode": "worldx",
+                        "type": "place",
+                        "subType": "world",
+                        "tags": [],
+                        "data": {
+                            "parents": []
+                        }
+                    },
+                    "body": "The world. [[place-reach|Reach]]",
+                    "words": 0
+                },
+                "Reach.md": {
+                    "fm": {
+                        "shortcode": "reach",
+                        "type": "place",
+                        "subType": "region",
+                        "tags": ["region"],
+                        "data": {
+                            "parents": ["worldx"]
+                        }
+                    },
+                    "body": "A land.\n\n```sql\nSELECT address.slug AS _ref\nFROM notes\nWHERE type = 'place'\n  AND list_contains(data.parents, 'thalorna-note-place-reach')\n  AND documents IS NOT NULL\n```",
+                    "words": 0
+                },
+                "town.md": {
+                    "fm": {
+                        "shortcode": "town",
+                        "type": "place",
+                        "subType": "settlement",
+                        "tags": ["town"],
+                        "data": {
+                            "parents": ["reach"]
+                        }
+                    },
+                    "body": "A town.",
+                    "words": 0
+                }
+            }
+        },
+        "query-excluded-gm-filter-repeated": {
+            "notes": {
+                "World.md": {
+                    "fm": {
+                        "shortcode": "worldx",
+                        "type": "place",
+                        "subType": "world",
+                        "tags": [],
+                        "data": {
+                            "parents": []
+                        }
+                    },
+                    "body": "The world. [[place-reach|Reach]]",
+                    "words": 0
+                },
+                "Reach.md": {
+                    "fm": {
+                        "shortcode": "reach",
+                        "type": "place",
+                        "subType": "region",
+                        "tags": ["region"],
+                        "data": {
+                            "parents": ["worldx"]
+                        }
+                    },
+                    "body": "A land.\n\n```sql\nSELECT address.slug AS _ref\nFROM notes\nWHERE type = 'place'\n  AND list_contains(data.parents, 'thalorna-note-place-reach')\n  AND NOT list_contains(coalesce(tags, []), 'gm')\n  AND NOT list_contains(coalesce(tags, []), 'gm')\n```",
+                    "words": 0
+                },
+                "town.md": {
+                    "fm": {
+                        "shortcode": "town",
+                        "type": "place",
+                        "subType": "settlement",
+                        "tags": ["town"],
+                        "data": {
+                            "parents": ["reach"]
+                        }
+                    },
+                    "body": "A town.",
+                    "words": 0
+                }
+            }
+        },
+        "gm-filter-gm-child": {
+            "notes": {
+                "World.md": {
+                    "fm": {
+                        "shortcode": "worldx",
+                        "type": "place",
+                        "subType": "world",
+                        "tags": [],
+                        "data": {
+                            "parents": []
+                        }
+                    },
+                    "body": "The world. [[place-reach|Reach]]",
+                    "words": 0
+                },
+                "Reach.md": {
+                    "fm": {
+                        "shortcode": "reach",
+                        "type": "place",
+                        "subType": "region",
+                        "tags": ["region"],
+                        "data": {
+                            "parents": ["worldx"]
+                        }
+                    },
+                    "body": "A land.\n\n```sql\nSELECT address.slug AS _ref\nFROM notes\nWHERE type = 'place'\n  AND subType = 'settlement'\n  AND list_contains(data.parents, 'thalorna-note-place-reach')\n  AND NOT list_contains(coalesce(tags, []), 'gm')\n  AND documents IS NULL\n```",
+                    "words": 0
+                },
+                "town.md": {
+                    "fm": {
+                        "shortcode": "town",
+                        "type": "place",
+                        "subType": "settlement",
+                        "tags": ["town"],
+                        "data": {
+                            "parents": ["reach"]
+                        }
+                    },
+                    "body": "A town.",
+                    "words": 0
+                },
+                "secret.md": {
+                    "fm": {
+                        "shortcode": "secret",
+                        "type": "place",
+                        "subType": "settlement",
+                        "tags": ["gm"],
+                        "data": {
+                            "parents": ["reach"]
+                        }
+                    },
+                    "body": "A hidden town.",
+                    "words": 0
+                }
+            }
         }
     }
 }
