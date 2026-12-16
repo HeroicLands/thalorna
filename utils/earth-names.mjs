@@ -838,6 +838,9 @@ const COMMON = /\bCommon[- ](?:tongue|Tongue|Speech)\b/g;
 // Any case: no people in the setting calls its year-count common.
 const COMMON_CALENDAR = /\bcommon calendar\b/gi;
 
+/** A byte-order mark and any blank lines that precede a note's opening delimiter. */
+const LEADING_BLANK = /^\uFEFF?(?:[ \t]*\r?\n)*/;
+
 /**
  * @param {string} file path relative to the working directory
  * @param {string} text
@@ -849,8 +852,11 @@ export function findEarthNames(file, text, names = earthMatcher(), waived = () =
     // Only an executable encoding document can use Roman as an orthographic
     // label. Names of peoples and places in its ordinary prose still count.
     let encodingDocument = false;
+    // A byte-order mark or blank lines before the opening `---` do not make a
+    // note a guide: the structure decides, not the first bytes.
+    const opening = text.replace(LEADING_BLANK, "");
     if (/^  mappings:/m.test(text)) {
-        const frontmatter = /^---\r?\n([\s\S]*?)\r?\n---/.exec(text);
+        const frontmatter = /^---\r?\n([\s\S]*?)\r?\n---/.exec(opening);
         if (frontmatter) {
             let note;
             try {
@@ -871,11 +877,11 @@ export function findEarthNames(file, text, names = earthMatcher(), waived = () =
     let inRetired = false;
     let inMap = false;
     let inEnglish = false;
-    // A Markdown file that does not open on frontmatter is not a note but a
-    // guide beside the notes; where it shows the `data.english` key in a
-    // template, the key's block and its comments document the field, so they
-    // pass.
-    const guide = file.endsWith(".md") && !/^---\r?\n/.test(text);
+    // A Markdown file with no frontmatter block, after an optional byte-order
+    // mark and leading blank lines, is not a note but a guide beside the notes;
+    // where it shows the `data.english` key in a template, the key's block and
+    // its comments document the field, so they pass.
+    const guide = file.endsWith(".md") && !/^---\r?\n/.test(opening);
     return text.split("\n").flatMap((line, i) => {
         if (/^ {0,2}\S/.test(line)) {
             inRetired = RETIRED_KEY.test(line);

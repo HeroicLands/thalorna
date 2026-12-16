@@ -151,6 +151,23 @@ test("the data.english key passes and the word elsewhere is still refused", () =
     assert.equal(findEarthNames("a.md", asNote("data:\n    english: x\n")).length, 1);
 });
 
+test("a note that opens on a byte-order mark or blank lines is still a note, not a guide", () => {
+    const yaml = "data:\n  english: {demonym: English}\n";
+    const note = `---\n${yaml}---\n`;
+    assert.equal(findEarthNames("a.md", note).length, 1);
+    for (const prefix of ["\uFEFF", "\n", "\r\n\r\n", "\uFEFF\n\n"]) {
+        assert.equal(
+            findEarthNames("a.md", prefix + note).length,
+            1,
+            `a note after ${JSON.stringify(prefix)} refuses its English demonym`,
+        );
+    }
+    // A guide has no frontmatter at all, so it stays exempt after a byte-order mark too.
+    const block = "data:\n  english: # the English name of its people\n    demonym: English\n";
+    assert.deepEqual(findEarthNames("README-guide.md", "\uFEFF" + block), []);
+    assert.deepEqual(findEarthNames("README-guide.md", "\n" + block), []);
+});
+
 test("the data.english key passes in a flow-style data map", () => {
     assert.deepEqual(findEarthNames("a.md", 'data: {english: {demonym: "Goblin"}}'), []);
     assert.deepEqual(
