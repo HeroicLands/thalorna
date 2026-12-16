@@ -33,7 +33,7 @@ Two buildings face each other across the water above the bridge. On the Hilen ba
 
 ## What Ashenmir Lives By
 
-The two kinds of traffic of the Overview are grain going up and timber coming down. Wagons from the Hilen estates carry grain, wine and oil across the bridge into the kingdom, whose forested uplands grow little wheat. Wagons and pack-trains from the kingdom bring down charcoal, timber, wooden goods and the work of Nartunese woodcrafters, which sell well on the estates. Every load crosses the bridge, and every load pays the emperor's customs at the Customs House on the way in or out.
+The two kinds of traffic that meet at Ashenmir are grain going up and timber coming down. Wagons from the Hilen estates carry grain, wine and oil across the bridge into the kingdom, whose forested uplands grow little wheat. Wagons and pack-trains from the kingdom bring down charcoal, timber, wooden goods and the work of Nartunese woodcrafters, which sell well on the estates. Every load crosses the bridge, and every load pays the emperor's customs at the Customs House on the way in or out.
 
 The town lives on serving both. It has a horse and mule market, where the Nartunese pack-trains change animals, wheelwrights and harness-makers, inns for carters and drovers, the warehouses of grain dealers who buy on the estates and sell across the stream, and the agents of timber merchants who buy across the stream and sell on the estates. A few families of the town have kin on both banks, and the town's speech carries words of the kingdom's old-fashioned Vilari that a man from Aravantara does not use.
 

@@ -26,7 +26,7 @@ A bard who walks through the gates of [[place-tvurnholm|Tvurnholm]] is looked at
 
 ## Overview {#overview}
 
-Tvurnholm is a city of strict laws and rigid order, where everyone knows their place and the council holds that order to be its strength. The song of Skulfmil Fire-Tongue tells how a disguised bard told stories that questioned the laws, mocked the rulers and brought the city to riot. The council put the largest bounty in northern history on his head, dead or alive, and its registrar still reads the bounty into the rolls at every new year.
+Tvurnholm is a city of strict laws and rigid order, which the council holds to be its strength and which the city is not of one mind about. The song of Skulfmil Fire-Tongue tells how a disguised bard told stories that questioned the laws, mocked the rulers and brought the city to riot. The council put the largest bounty in northern history on his head, dead or alive, and its registrar still reads the bounty into the rolls at every new year.
 
 This year a cooper's journeyman tells the old stories in the lanes after the watch has passed, and the marshal of the watch wants him found before the reading. The party comes to the city for the festival, for a commission or for the bounty itself, and walks into a city that has begun to ask a question it has not asked in generations.
 

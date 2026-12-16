@@ -20,7 +20,7 @@ data:
 
 ## Overview {#overview}
 
-Tahrodan is the toll fortress at the crossroads of the caravan roads and the largest city of the [[affiliation-kngdmmrdd|Kingdom of Amradad]], twenty thousand people inside walls that every caravan from the desert interior must pass on its way down to the port of [[place-valmakhend|Valmakhend]] and the merchant towns of [[place-taruzelrgn|Taruzel]] beyond the strait. The roads from [[place-byzariargn|Bizaria]], from [[place-vedyarargn|Vedyara]] and from the [[place-khzryndsrtrgn|Khazrin]] meet under its walls, and only one road leaves them for the sea. The city stands inland, on the road, and has no harbor of its own. Its oasis could feed a town of a quarter its size; the rest of its bread is bought with the tolls taken at its gates, which are one of the pillars of the Shebarader's treasury.
+Tahrodan is the toll fortress at the crossroads of the caravan roads and the largest city of the [[affiliation-kngdmmrdd|Kingdom of Amradad]], twenty thousand people inside walls that every caravan from the desert interior must pass on its way down to the port of [[place-valmakhend|Valmakhend]] and the merchant towns of [[place-taruzelrgn|Taruzel]] beyond the strait. The roads from [[place-byzariargn|Bizaria]], from [[place-vedyarargn|Vedyara]] and from the [[place-khzryndsrtrgn|Khazrin]] meet under its walls, and only one road leaves them for the sea. The city stands inland, on the road, and has no harbor of its own. Its oasis could feed a town of a quarter its size; the rest of its bread is bought with the tolls taken at its gates, which are one of the pillars of the treasury of the Shebarader, the Kingdom's ruler.
 
 ## History {#history}
 

@@ -36,7 +36,7 @@ The three trades of the toll-clerk's lesson run the town between them. The boatm
 
 ## Who Rules and Keeps Order {#who-rules}
 
-Ostenna is a chartered town under the [[affiliation-provinclys|Province of Alessa]], with two _tavemoi_ elected each year and a council of _kurthaloi_ who answer for its taxes; by custom one _tavemos_ is a boatman and the other a warehouseman. The Toll House is not the town's. Its clerks collect the river toll for the _karezos_ (imperial steward) at [[place-alyssar|Alessar]], and no barge leaves the Landing without their stamp on its manifest. Order on the water belongs to the fraternity, and order on the quays to whoever is loading: a thief caught on the Landing is dealt with there, and the _tavemoi_ hear about it afterward if at all.
+Ostenna is a chartered town under the [[affiliation-provinclys|Province of Alessa]], with two _tavemoi_ elected each year and a council of _kurthaloi_ who answer for its taxes; by custom one _tavemos_ is a boatman and the other a warehouseman. The Toll House is not the town's. Its clerks collect the river toll for the _karezos_ (revenue officer) at [[place-alyssar|Alessar]], and no barge leaves the Landing without their stamp on its manifest. Order on the water belongs to the fraternity, and order on the quays to whoever is loading: a thief caught on the Landing is dealt with there, and the _tavemoi_ hear about it afterward if at all.
 
 ## The Present {#present}
 
