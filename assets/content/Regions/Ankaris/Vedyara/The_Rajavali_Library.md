@@ -32,7 +32,7 @@ What a visiting scholar is not shown without the Memory-Keeper's word is the cor
 
 ## The Present {#present}
 
-The **Memory-Keeper** keeps the library as one of the four duties his family holds. The office is consultative and ceremonial and carries no vote. The temple scriptoria recopy the palm-leaf on a thirty-year cycle, two readers check each page against its source before the old leaf is burned, and the manuscript trade the town lives on is the same men selling their spare capacity. Historians come from across the region and are admitted. The correspondence shelf in [[place-shitakoshta|Shitakoshta]] is shown only with the Memory-Keeper's word: it holds letters to and from janpodas and kingdoms about the dissolution and about whether it should be repeated elsewhere, some of it sixty years old and some of it arrived this year.
+[[being-shemarajap|Shemapal Rajapali]]'s letters hold the janpoda up to the kingdoms as the pattern of a crown that dissolved itself, and he wants one more kingdom to follow it before the Melka. The library's copyists keep and copy his letters and warn him when a courier is watched, and the kingdoms that call him a radical have asked [[affiliation-chendrapur|Chendrapur]] to expel him.
 
 ## See Also {#see-also}
 

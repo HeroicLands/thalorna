@@ -25,7 +25,7 @@ The seats descend by house and not by turn, so a Chandrapuri village changes han
 
 ## Current Situation {#present}
 
-Away from the city the villages answer to a person: a **Kulena**, the head of one of the [Nine Houses]{.name data-type="affiliation"}, in the valley quarters a house has kept for generations, or the Maharava's own people on the crown's fields at the river mouth. A temple holds ground only where it has been endowed with it outright, which is uncommon here. A seat descends by house and not by turn, so a village changes hands at a marriage or a bankruptcy and never at an election, and the Houses' rise and fall can be read off the map of the valley. The gem trade organizes the whole land. Valley villages are workshops with fields attached, each specialized in one stage of the work: a village that saws and a village that polishes may be an hour apart and will not do each other's work. The floodplain grows two rice crops a year, with cotton on the drier ground, and is the most productive and the least regarded land in the city-state. The shore villages are the poorest and the least attached to the land. The fleet lies at [[place-chandrmukha|the Moon-Mouth]], and the sailing season governs the land's year as firmly as the monsoon governs its planting.
+The Nine Houses hold the valley quarters under their bargain with the crown, and both sides press on its edges. A Kulena's seat descends within his house and the crown confirms each succession, and the crown's second refusal of a House's succession, about 560, still has the other eight houses looking for the Maharava's reasons. The valley's villages go with those seats.
 
 ## Settlements {#settlements}
 

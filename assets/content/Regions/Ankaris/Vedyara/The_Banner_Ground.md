@@ -66,7 +66,7 @@ The ground was a wayside stretch of the old march before it was a field. A squat
 
 ## What Is There Now {#present}
 
-The march companies of [[affiliation-bhumipal|Bhumipal]] say the name Lantustal in daylight and after dark call it nothing. The field is the thinnest _shorukshetra_ (blood-field) in [[place-vedyarargn|Vedyara]]: a dread comes on anyone who lingers, day or night, as one's own fear, and horses bolt from it. The march lives by three rules. The road goes round, at a cost of half a day. A company post at each end of the bend shuts a chain across the road at sunset, and a caravan that arrives late camps where it is. A line of whitewashed stones marks the edge, and a herder who sees a beast cross it lets the beast go. The saying on the march is _cross where the sun can see you, and do not answer anything that calls_. The [[affiliation-svapnasarisameja|Svapnasari]] dream-readers at Ashvapada log the dreams of everyone who slept within sight of the field. [[affiliation-dunhartrbs|Dunhari]] raiders are herded onto the field when the companies can manage it, a practice denied. Khazrin travelers leave offerings at the stones for their own dead, and nobody else who knows what the field is goes there.
+The march road is in a lean season, and its companies go unpaid. The field's chain-walkers are **Outcastes**, and each dawn they reset posts the companies find loosened.
 
 ## Hooks {#hooks}
 

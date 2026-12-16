@@ -22,7 +22,7 @@ The stream's water is used for nothing else. It runs off the back slope into bro
 
 ## Converging Interests {#present}
 
-The shrine at the head of the stream has three priests and a hearth that is not allowed to go out, and it keeps no other business. A Suvargeri who is about to raze a condemned house, fell a diseased tree or cut a blighted harvest comes up first. The priests trace the ash-mark on his brow and speak the formula of purging, and the work is done afterward. Most of the janpoda's people come two or three times in a life and nobody comes twice in a season. Panning is forbidden and the water is used for nothing else; it runs off the back slope into broken country and joins [[place-bharavarivr|the Bharava]] well below the janpoda, and the villages on that side take their water from wells.
+The stream is the one water on the mountain left unworked. The twenty-eight hereditary families pan every other stream on it at the sabhra's wage.
 
 ## See Also {#see-also}
 

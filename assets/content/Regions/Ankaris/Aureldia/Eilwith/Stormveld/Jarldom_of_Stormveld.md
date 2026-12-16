@@ -302,7 +302,7 @@ The Jarldom strikes no coin, and where a deal is made in money it is made in the
 
 ## History {#history}
 
-The fleets of Nordheim, Norgaad and Vithgard took the Vardain plain in one season in 580 AF, and the jarls who took it have held it since under a High Jarl they elect ([[lore-stormveldtkn|the Taking of Stormveld]]). The thralls have risen twice, and neither rising reached its second year. Ulthorv Hrindaruk, born on the plain the year after the taking, was elected High Jarl at the Midsomar moot of 629 AF, after an election his men won by holding the moot-field. Since 638 the jarls of the plain's edges have made pacts with one another against the tribes of the forest and the free coasters of the north shore.
+The fleets of Nordheim, Norgaad and Vithgard took the Vardain plain in one season in 580 AF, and the jarls who took it have held it since under a High Jarl they elect ([[lore-stormveldtkn|the Taking of Stormveld]]). Ulthorv Hrindaruk, born on the plain the year after the taking, was elected High Jarl at the Midsomar moot of 629 AF, after an election his men won by holding the moot-field. Since 638 the jarls of the plain's edges have made pacts with one another against the tribes of the forest and the free coasters of the north shore.
 
 ### The High Jarls
 

@@ -31,7 +31,7 @@ The temples make a different claim, and make it at an accession: the rites are p
 
 ## The Present {#present}
 
-The Maharava sits one stair tread above his court, and nine seats of identical height, stone and distance from the dais hold the [Nine Houses]{.name data-type="affiliation"}. A **Kulena** takes his seat by his house's charter and the crown's confirmation, and the crown has twice refused a confirmation and has never explained either refusal. The oldest court remains unrebuilt, and the rule against rebuilding it is the crown's argument for itself: the Houses rise and fall and the crown does not move. At an accession the rites are performed in that court by the **Purohata** with the [[affiliation-vrnkpnthn|Varnuka ushtakas]], and the man is not king until they are done. Visiting envoys from the kingdoms find the low dais charming or insolent depending on what they came to ask for.
+The hall holds the bargain between crown and Nine, and both sides press on its edges. The temples' second refusal of a claimant to the crown, about 520, and the crown's second refusal of a House's succession, about 560, both stand unexplained, and each sends the other eight houses looking for reasons. A crack has opened across the floor of the oldest court, and the court must decide whether a repair is a rebuilding.
 
 ## See Also {#see-also}
 

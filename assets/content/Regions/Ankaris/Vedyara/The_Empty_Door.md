@@ -38,7 +38,7 @@ The wall is undated and has no recorded builder. Nothing is written on it, so th
 
 ## What Is There Now {#present}
 
-The wall stands on the col, about two men high and four across, pierced by one smooth oval that has never been seen closed. Nothing is built around it and nothing is on the far side but more col. It is gray, without seam or crack, and it cannot be marked, moved, entered, chipped or taken from, and nothing is written on it. Going through it is going through a hole in a wall in a high cold place, and everyone who has done it reports exactly that. Every [[affiliation-osketguides|Osket]] crossing of the road walks through it, in single file, hooded lowlanders and all, rather than round it, which would be easier and shorter. The lineages will discuss the weather, the road, the fee and the dead, and on this one subject they stop talking. [[place-pssshrines|The Pass-Shrines]] bless nobody who goes this way, and the reasons given for the refusal change.
+The opening stands on a road the lowlands do not admit. [[place-gudesroad|The Guides' Road]] is on no register at Suryagarha, and the Shikhalayan crown holds that it does not exist, though its own wardens know it is there. The road is open when the western doors are shut, and every party the Osket take over it goes through the oval.
 
 ## See Also {#see-also}
 

@@ -30,7 +30,7 @@ The hill is legend and not record. The upper-river villages say the first kings 
 
 ## What Is There Now {#present}
 
-Five terraces faced in dry stone climb the southern face of the hill, planted with nothing but grass and a few old trees, and goats keep the grass short. The top terrace carries a ring of dressed stone about forty paces across, with a gap on the river side that may have been a gate, and in the middle a shallow rectangular hollow edged in stone that the villages call the altar's place. Nothing stands in it. Pilgrims climbing to the source stop on the top terrace for the view, which runs a day down the valley. [[place-rajavalilib|The Rajavali Library]] does not record the place, and Rajepur's scholars say that it is legend and not record when they are asked.
+The hill has changed hands and nothing on it has changed. A family of the upper river has bought it, quietly and through two intermediaries, and the villages keep the family's name to themselves.
 
 ## Hooks {#hooks}
 

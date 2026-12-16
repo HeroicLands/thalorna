@@ -34,7 +34,7 @@ The town was a royal seat of [[lore-mhndkngdm|the Kingdom of Mahanodi]], and the
 
 ## What Is There Now {#present}
 
-The river runs over the masonry in the reach below [[place-rajepur|Rajepur]], deep, and fast in the wet season. Nothing has been raised from it, and the fishermen treat the site as a hazard and not an opportunity. The extent of what lies down there is guessed from where the nets catch, because the chronicle carries no plan of the town. A fisherman of the reach gives a newcomer one rule for these waters: do not set a net twice in the same place. The sabhra governed the town the river drowned and not a king, and the kingly name has stuck because the buildings that make the hazard are the royal ones. Towns the other river moves left on dry ground stand as oxbow towns, with landing stairs that go down to grass; a few kept their people, and the best known is [[place-rushaghat|Rushaghat]].
+The river may be moving again. This year's rains have filled the dead channel at [[place-rushaghat|Rushaghat]] to the third step, farther than the river has come in living memory, and it is still rising. A cultivator plowing Rushaghat's old riverbed has turned up a mooring post with a bronze plate cut with a king's seal and a date in the old count, and [[place-rajavalilib|the Rajavali Library]]'s copyists want it to date one of the moves the record never dated.
 
 ## See Also {#see-also}
 

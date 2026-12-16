@@ -30,7 +30,7 @@ The source is the destination of the great pilgrimage of the Mahanodi, and the r
 
 ## What Is There Now {#present}
 
-The road to the source is a road and not a track, and a fit person walks up from the last town in six days, so this is the source-pilgrimage the ordinary devout make. In a good year a quarter of a million people come up. A seasonal town of tents, kitchens, water-sellers, barbers, clerks, thieves and physicians stands in the valley below the cirque for eleven weeks and is gone by the twelfth, and the janpodas whose land it stands on keep a standing arrangement about the rubbish, the longest-running piece of inter-janpoda administration anybody can name. The glacier-mouth is a blue cave some sixty feet across that moves a few yards up or down the cirque from decade to decade, and where it stands in a given year is read as a statement. The rite is a pilgrim going to the water, saying nothing, and coming away, and the priests regard every attempted elaboration's abandonment as the mountain's own editing.
+This season the pilgrims climb past a hill with a new owner: a family of the upper river has bought [[place-puranastan|Puranastan]], quietly and through two intermediaries, and the villages below it keep the family's name to themselves. Correspondents of [[being-shemarajap|Shemapal Rajapali]] come up the same road looking for the stone the first kings were hallowed on, and have not found it.
 
 ## See Also {#see-also}
 

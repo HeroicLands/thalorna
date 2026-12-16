@@ -37,7 +37,7 @@ The north-eastern branch has carried a Tantsou community down into Suryagarha fo
 
 ## Converging Interests {#present}
 
-Three caravans in four that cross the wall in any year cross here. The kingdom of [[affiliation-shikhalaya|Shikhalaya]] holds the throat with the fortress across the road, weighs every bale on entry and again on exit, and draws its largest revenue and its largest litigation from the difference. A pass-token is cheap and the inspection is not, and the delay between applying and receiving one decides who crosses early in the season and who waits a year. [[affiliation-osketguides|The Osket]] guide the crossing under Shikhalayan clan-wardens who hold the warden-right by inheritance. A warden names the fee, the lineage names the season, and a warden who overrules a lineage on a question of weather does it exactly once. A Tantsou community of merchants and clerks lives down in [[place-suryagarha|Suryagarha]], an imperial envoy comes every few decades and is received with great courtesy, and neither side has tried to rule the other.
+The thaw has brought down out of the ice on the col a pack-frame with a [[affiliation-mrchntclctvvdyr|Merchant Collective]] seal, from the caravan that lost eleven people the season [[being-asvrshmbtn|Asvari Shambatan]] overruled a guide-mother, and the Collective's factor is on his way to it. The spring beside [[place-surtatempl|the Surta temple]] froze for the Nine Days of Ice two winters ago and the temple has entered nothing, so the houses that price their winter crossings off that water cannot tell whether it will hold this year.
 
 ## Hooks {#hooks}
 

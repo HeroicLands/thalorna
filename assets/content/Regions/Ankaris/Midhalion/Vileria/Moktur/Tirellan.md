@@ -71,7 +71,7 @@ Order in the streets rests on the towers. A shopkeeper robbed in the night goes 
 
 ## Politics {#present}
 
-Tirellan is the province in small, governed by a man the capital neither commands nor replaces. Tholmaras Nelamen pays his riders on the day, keeps the posting-road with his own officers, and holds the frontier quiet, and the city counts that as loyalty. The legion at [[place-dolvar|Dolvar]] is paid when the treasury's coin arrives. Letters from the south reach the city in eleven days and answers take thirty to come back, and a cloth merchant of the capital wants to know where his wait. A clerk of the [[affiliation-imperialoffices|Imperial Offices]] has come up to measure the road and write down where its milestones stand, and the _pozerus_ is courteous to him. In the forum the border lords watch one another at the state's offerings, and someone leaves wine and red cloth in the Eagle Shrine by night for the cashiered Fourth.
+Tirellan is the province in small, governed by a man the capital neither commands nor replaces. Tholmaras Nelamen holds the frontier quiet, and the city counts that as loyalty. Letters from the south reach the city in eleven days and answers take thirty to come back, and a cloth merchant of the capital wants to know where his wait. A clerk of the [[affiliation-imperialoffices|Imperial Offices]] has come up to measure the road and write down where its milestones stand, and the _pozerus_ is courteous to him. In the forum the border lords watch one another at the state's offerings, and someone leaves wine and red cloth in the Eagle Shrine by night for the cashiered Fourth.
 
 ## Where a Party Lodges {#lodging}
 

@@ -89,7 +89,7 @@ The anchorage dues at Naughat are the sabhra's largest revenue, and the temple o
 
 ## History {#history}
 
-The landing at Naughat is held jointly by the temple of Mahajaya and the sabhra of the janpoda, and the terms of the division are kept in the temple's records. The janpoda burns its dead at Dahanaghat, the stair on the north bank a mile above the town.
+The landing at Naughat is held jointly by the temple of Mahajaya and the sabhra of the janpoda, and the terms of the division are kept in the temple's records.
 
 ## Hooks
 

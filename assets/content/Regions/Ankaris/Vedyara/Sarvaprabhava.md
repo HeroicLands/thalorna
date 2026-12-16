@@ -32,7 +32,7 @@ The temple on the shelf has been rebuilt eleven times on the same footing, each 
 
 ## What Is There Now {#present}
 
-Fewer pilgrims reach this source than any of the other three, because the last two days are a stair cut in rock and nobody can be carried up it. [[place-vyalsrctmp|The source-temple]] is [[affiliation-vyalendra|Vyalendra]]'s, and its priests are shapers and builders and no kind of scholar. Every day of the open season a priest reads the outflow against a graduated post set in the rock, and the readings go down to the reckoners in the lowlands with the last caravan of the year. The series is the best single record of the wall's melt anybody has. [[affiliation-mrchntclctvvdyr|The Merchant Collective]] has twice offered to buy a copy and been refused without a reason, which it reads as the price going up.
+The temple on the shelf is in its ninth decade, close to the shortest interval between rebuildings its record allows, and its oldest hands say the walls are going out of true from the bottom. Perhaps four hundred pilgrims a year finish the stair, nearly all from the villages of the upper Sarveda, and most of them come to ask the Shaper for a child.
 
 ## See Also {#see-also}
 
