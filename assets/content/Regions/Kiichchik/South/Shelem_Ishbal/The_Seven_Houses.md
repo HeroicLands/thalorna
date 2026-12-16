@@ -56,6 +56,11 @@ Each house keeps its rule and takes its price, and the returners' accounts knott
 [[scenario-everyhouse|The Far Door of Every House]]{.show}
 : a scenario set here
 
+:::secret
+[[scenario-thscndknt|The Second Knot]]
+: a party sworn to pass all seven houses goes south beside a band of priest-soldiers
+:::
+
 # The Truth of the Seven Houses {#truth .secret}
 
 The rules and the prices are exactly as the returners give them, and they hold for every party. A party that keeps a house's rule pays its price and comes out of the southern door. A party that breaks the rule pays the price again, doubled, before the far door lets it out.

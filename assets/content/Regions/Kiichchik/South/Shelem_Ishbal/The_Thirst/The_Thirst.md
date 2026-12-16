@@ -97,3 +97,8 @@ The Thirst quarrels over its springs. A party crosses it from spring to spring, 
 
 [[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
 : a scenario set here
+
+:::secret
+[[scenario-thscndknt|The Second Knot]]
+: Ulom Ishtem does not know where the springs lie, and they lie a week apart
+:::

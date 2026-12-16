@@ -71,3 +71,8 @@ The heartland has one religion and one priesthood. The [[affiliation-itsanpnthn|
 
 [[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here
+
+:::secret
+[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+: in the last year before the Living Flame, a Sun Lord wants a letter carried around the fast post
+:::

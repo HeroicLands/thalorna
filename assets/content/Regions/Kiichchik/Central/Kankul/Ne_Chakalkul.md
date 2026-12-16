@@ -62,3 +62,8 @@ The court reckoners have watched [K'inish'ilan]{.name data-type="place/celestial
 
 [[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here
+
+:::secret
+[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+: its court astronomer has the right count of the sky, finds an error in the Star House's tables and wants her count proved before every city's envoys
+:::

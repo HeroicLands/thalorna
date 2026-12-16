@@ -61,3 +61,8 @@ The town is plain and quiet. There is little music, little painted stone and alm
 
 [[scenario-namesouthgate|A Name at the South Gate]]{.show}
 : a scenario set here
+
+:::secret
+[[scenario-thscndknt|The Second Knot]]
+: the captain of the Blood-Workers' garrison here wants his bands to come back from the south, and the Severers' inspections of their ledgers insult him
+:::

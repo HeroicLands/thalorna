@@ -102,3 +102,8 @@ The Ash Country quarrels over what comes out of it. The keepers of the storehous
 
 [[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
 : a scenario set here
+
+:::secret
+[[scenario-thscndknt|The Second Knot]]
+: the field ledger of a band that came back with half its men is still lost somewhere in this country
+:::

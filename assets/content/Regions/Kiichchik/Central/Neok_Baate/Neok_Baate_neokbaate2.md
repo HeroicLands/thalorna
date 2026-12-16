@@ -66,3 +66,8 @@ The city grew where the one road over the volcanic spine crosses its saddle, and
 
 [[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here
+
+:::secret
+[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+: its Sun Lord wants the isthmus cities to agree on what they send to Ish'ilankul and sends his letters in sealed gourds by his own household
+:::

@@ -64,3 +64,8 @@ The war canoes carry more than escorts. Sealed gourds come out to the island fro
 
 [[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here
+
+:::secret
+[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+: its ruler wants her war canoes to answer to her alone, and they carry the sealed gourds of Ne'ok Ba'ate's Sun Lord along the coast
+:::

@@ -62,3 +62,8 @@ The city takes its name from the rock in the middle of its market plaza, and the
 
 [[scenario-runnerbetween|Between the Two Shrines]]{.show}
 : a missing-runner search on the white road outside the city
+
+:::secret
+[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+: Nelush Puq'em's agent here sells her family's feathers straight to a trading house, so they never pass the landings
+:::

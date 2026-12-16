@@ -38,3 +38,8 @@ The Other Chief, Vandhelm, sits in the strongest seat, counts every sack that tr
 
 [[affiliation-vrystwldtrbs|Vristwald Tribes]]
 : the wider web of independent villages
+
+:::secret
+[[scenario-ncntdfrgmnt|The Uncounted Fragments]]
+: its pass guides send parties to Othric's guesthouse, and Othric's kin here send him word of each party
+:::

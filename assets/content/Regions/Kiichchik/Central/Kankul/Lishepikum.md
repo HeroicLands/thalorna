@@ -55,4 +55,7 @@ The platform has been raised three times. Each time the builders filled the cour
 :::secret
 [[scenario-waterunderthethrice|Water Under the Thrice-Built]]
 : a storm incident opens a flooded section of the buried drain; rescue, controlled drainage and evacuation offer different ways to meet the failing eastern facing
+
+[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+: the platform's eastern wall leaks after each storm, and its Sun Lord wants the crack hidden
 :::

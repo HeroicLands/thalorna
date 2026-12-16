@@ -33,3 +33,8 @@ What remains is a burned clearing on the lake, which the Sons have begun to fort
 
 [[lore-westernshore|The Sons on the Western Shore]]
 : the burning of Arnwern
+
+:::secret
+[[scenario-ncntdfrgmnt|The Uncounted Fragments]]
+: the first village the Sons burned, where the families of the captives want them brought out of the clearing the Sons now hold
+:::

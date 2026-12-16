@@ -36,3 +36,8 @@ Hosting the thaw muster falls to Harholt's War Chief, the holder of its leading 
 
 [[lore-stormhandfld|The Stormhand's Field]]
 : the battle fought from the pines
+
+:::secret
+[[scenario-ncntdfrgmnt|The Uncounted Fragments]]
+: the western war-bands gather under its pines at the thaw. The elders can lay their fragments together here, carry them to Waldburg or take them home
+:::

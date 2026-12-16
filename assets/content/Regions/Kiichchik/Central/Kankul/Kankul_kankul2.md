@@ -78,3 +78,8 @@ The Star House computes the day-tables for every city the cords reach, and the s
 
 [[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here
+
+:::secret
+[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+: its Sun Lord believes the central hall reads more letters than it carries, and wants one carried to Ne'ok Ba'ate that no priest reads
+:::

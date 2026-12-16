@@ -54,6 +54,11 @@ The terraces are soft and slide, and an ash-storm can rise in the time it takes 
 [[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
 : the adventure of a woman who plays the Playing House for a boon
 
+:::secret
+[[scenario-thscndknt|The Second Knot]]
+: the first day's descent of the journey south, with the House of Frost a week below, where the band, if it marches, pours its blood
+:::
+
 # The Truth of the Ash Stair {#truth .secret}
 
 The standing dead are only dead. Nothing on the Stair walks, and the open eyes are ash-glazed and blind. The returners' warning is about a sight that breaks a party's nerve, and it is a good warning: more parties turn back after a long look at the dead than after any storm.

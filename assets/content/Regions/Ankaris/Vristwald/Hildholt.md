@@ -44,3 +44,8 @@ The refuge is the village's open argument, and whether it holds the people of Wu
 
 [[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]{.show}
 : a scenario: a step on the logs at Hildholt, and a fur hunter who needs carriers before the thaw
+
+:::secret
+[[scenario-ncntdfrgmnt|The Uncounted Fragments]]
+: its night watcher heard one step on the log path three nights ago, and she has not blown the alarm horn
+:::

@@ -48,3 +48,8 @@ Since about 635 [[affiliation-sonsmuspell|the Sons of Eldheim]] have come ashore
 [[place-harholt|Harholt]]
 
 [[place-sundhaven|Sundhaven]]
+
+:::secret
+[[scenario-ncntdfrgmnt|The Uncounted Fragments]]
+: the western reach where the Sons of Eldheim land and burn villages, and where the shore villages want a common muster
+:::

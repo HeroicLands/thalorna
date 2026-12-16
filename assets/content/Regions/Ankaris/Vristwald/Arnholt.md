@@ -36,3 +36,8 @@ The cliff watch keeps its eyes on the water for hulls out of [[place-stormveld|S
 
 [[lore-westernshore|The Sons on the Western Shore]]
 : the campaign the watch looks for
+
+:::secret
+[[scenario-ncntdfrgmnt|The Uncounted Fragments]]
+: its cliff watch looks for the Sons of Eldheim's ships, and the shore villages fear them
+:::

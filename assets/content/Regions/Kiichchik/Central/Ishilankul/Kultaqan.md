@@ -83,3 +83,8 @@ The city grew around the vent at the [[place-tzomalchalix|Sacred Foundation]], w
 
 [[scenario-thecornerstones|The Corner Stones]]{.show}
 : a treaty-hunt adventure near the plateau boundary
+
+:::secret
+[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+: the holy city where the high priests carry their coals and choose the next Q'emul Tq'an, and where the central hall keeps an extra copy of every cord
+:::

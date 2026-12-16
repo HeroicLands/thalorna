@@ -47,6 +47,11 @@ The court is swept though nobody keeps it, and at dusk the tall players come out
 [[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
 : a scenario set here
 
+:::secret
+[[scenario-thscndknt|The Second Knot]]
+: Ulom Ishtem comes here with one companion who has received no priest's blessing, and plays at dusk for her second knot
+:::
+
 # The Truth of the Playing House {#truth .secret}
 
 The players play fair and play well, and they hold to the stakes exactly. They never leave the court and never come onto it before dusk or after dawn. A party that camps beside the court is not troubled. The game goes to seven points, and a match lasts most of a night.

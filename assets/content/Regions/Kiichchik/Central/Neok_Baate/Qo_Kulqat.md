@@ -63,3 +63,8 @@ The first pyramid on the platform was raised by the royal house, and the second 
 
 [[scenario-thecornerstones|The Corner Stones]]{.show}
 : a treaty-hunt adventure near the plateau boundary
+
+:::secret
+[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+: a city of Ne'ok Ba'ate, the isthmus realm that holds the one road south
+:::

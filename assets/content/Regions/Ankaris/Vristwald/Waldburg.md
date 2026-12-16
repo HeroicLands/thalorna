@@ -18,7 +18,7 @@ data:
 
 ## Overview {#overview}
 
-Waldburg is a river crossing and a market. Furs, amber and captives taken on three frontiers pass through it on their way elsewhere, and eight hundred people live behind its timber palisade—the largest number gathered in one place in [[place-vrystwald|Vristwald]]. It remains a village, but at a size that strains the direct rule of its three elders. The Other Chief must hear more bargains and kin debts than one person can settle promptly, while the War Chief must guard both the palisade and the visiting war-bands. Waldburg keeps the dove as its totem: a bird under whose sign rival traders may set a quarrel aside long enough to deal.
+Waldburg is a river crossing and a market. Furs, amber and captives taken on three frontiers pass through it on their way elsewhere, and eight hundred people live behind its timber palisade. That is the largest number gathered in one place in [[place-vrystwald|Vristwald]]. It remains a village, but at a size that strains the direct rule of its three elders. The Other Chief must hear more bargains and kin debts than one person can settle promptly, while the War Chief must guard both the palisade and the visiting war-bands. Waldburg keeps the dove as its totem: a bird under whose sign rival traders may set a quarrel aside long enough to deal.
 
 The crossing is also a place elders know how to reach when imminent danger requires several villages to act together. They may meet here, bring fragments of the [[lore-skathhrethlss|Sundered Talisman]], which the elders broke at this crossing after the battle at [[place-skathhreth|Skathhreth]] so that no War Chief could keep the common command, and acclaim a common Harthúl (War Chief) for that response. Waldburg's own War Chief has no claim to that command by virtue of living here. Once the response ends, the visitors leave and the council is gone. No one can summon them back for ordinary business, and the market gives Waldburg no claim over any other village.
 
@@ -40,3 +40,8 @@ Waldburg has no treasury, no standing garrison and no wall around anything but t
 
 [[lore-thrallrivers|The Thrall Rivers]]
 : How the market grew and its peace took shape
+
+:::secret
+[[scenario-ncntdfrgmnt|The Uncounted Fragments]]
+: the forest's market, where elders have met before and where the elders may carry their fragments at the thaw
+:::

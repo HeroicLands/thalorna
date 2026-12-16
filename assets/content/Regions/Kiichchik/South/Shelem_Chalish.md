@@ -87,3 +87,8 @@ The gate is working. [[being-tsultelne|Ts'ultel Ne']] rules the court, and the Q
 
 [[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
 : a scenario that sets out from here
+
+:::secret
+[[scenario-thscndknt|The Second Knot]]
+: three disputes wait on rulings the gate has not made, and a Blood-Denied woman stands at the north gate with no second knot
+:::

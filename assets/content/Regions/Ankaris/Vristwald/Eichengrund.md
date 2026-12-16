@@ -40,3 +40,8 @@ The quarrel over Athalwa's seat began when her brother [[being-domricyravit|Domr
 
 [[being-athlwvthrnd|Athalwa]]
 : War Chief of Eichengrund, seated here
+
+:::secret
+[[scenario-ncntdfrgmnt|The Uncounted Fragments]]
+: Thornak Bludtusk Barsk leads the village's hunting band and wants to command a common muster against the Sons
+:::

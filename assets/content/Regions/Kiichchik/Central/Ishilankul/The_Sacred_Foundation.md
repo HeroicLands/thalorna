@@ -63,3 +63,8 @@ The precinct is the seat of [[affiliation-itsanihierarchy|the Itsani Hierarchy]]
 
 [[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
 : a scenario set here
+
+:::secret
+[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+: the holy precinct has bought maize on credit from the Tsa'mash trading houses to feed the pilgrims of the flame, and the head of the priesthood has not been told
+:::

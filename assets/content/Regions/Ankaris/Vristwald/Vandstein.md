@@ -48,3 +48,8 @@ Parties cross by the few passes, and the overgrown posts of the Legions' Road sh
 [[place-thrastein|Thrastein]]
 
 [[place-vandgrund|Vandgrund]]
+
+:::secret
+[[scenario-ncntdfrgmnt|The Uncounted Fragments]]
+: the pass guides of Vandgrund in this highland send their parties to the guesthouse at Dunkelholt
+:::

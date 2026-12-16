@@ -51,3 +51,8 @@ Traders and families cross the frontier at the landings and villages, and a Varo
 
 [[scenario-threewatchthd|The Three Watches at Theodburg]]{.show}
 : a siege at the shared fort after a witnessed bargain
+
+:::secret
+[[scenario-ncntdfrgmnt|The Uncounted Fragments]]
+: the heir of Brevavesh asks the war-band of Thornhaven, a village of this forest, to stand beside his own men in his half-burned fort
+:::

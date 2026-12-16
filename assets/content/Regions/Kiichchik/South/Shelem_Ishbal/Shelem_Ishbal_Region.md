@@ -165,3 +165,8 @@ No one lives in the waste to quarrel over it, and the bodies that send people in
 
 [[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
 : a scenario set here
+
+:::secret
+[[scenario-thscndknt|The Second Knot]]
+: another band came back from the waste with half its men, and the Blood-Workers' captain wants its field ledger found before the Severers ask for it
+:::

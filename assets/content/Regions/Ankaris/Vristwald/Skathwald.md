@@ -59,3 +59,8 @@ A young nest, [[place-thraholt|Thraholt]], grows at the edge of the Grimak thick
 [[place-weskstein|Weskstein]]
 
 [[place-wulfstein|Wulfstein]]
+
+:::secret
+[[scenario-ncntdfrgmnt|The Uncounted Fragments]]
+: the young Grukar nest of Thraholt grows here, and the elders have not agreed to raise a muster against it
+:::
