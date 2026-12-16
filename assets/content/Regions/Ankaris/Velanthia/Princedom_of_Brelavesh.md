@@ -1,6 +1,6 @@
 ---
 shortcode: prncdmbrlvsh
-name: {full: Princedom of Brelavesh}
+name: {full: Princedom of Brelavesh, demonym: Brelaveshi}
 type: affiliation
 subType: polity
 description: "The river-princedom of the port, where the merchant houses of the rivers crowd the quays and the prince lives on tolls and silver."
@@ -8,7 +8,6 @@ tags: [princedom, velanthia]
 data:
   culture: velanthclt
   templatePriority: null
-  english: {demonym: "Brelaveshi", reading: "brel-uh-VESH-ee"}
   epithet: null
   symbol: null
   governance:

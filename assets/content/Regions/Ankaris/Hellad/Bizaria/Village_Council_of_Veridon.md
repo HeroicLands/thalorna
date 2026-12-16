@@ -1,11 +1,12 @@
 ---
 shortcode: vllgcnclvrdn
-name: {full: Village Council of Veridon}
+name: {full: Village Council of Veridon, demonym: Veridonian}
 type: affiliation
 subType: polity
 description: "The governing council of the company village of Veridon in the Bizarian hinterland."
 tags: []
 data:
+  lang: biza
   templatePriority: null
   epithet: null
   symbol: null

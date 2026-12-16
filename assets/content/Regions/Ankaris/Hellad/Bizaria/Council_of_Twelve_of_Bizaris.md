@@ -1,10 +1,11 @@
 ---
 shortcode: cncltwlvbzrs
-name: {full: Council of Twelve of Bizaris}
+name: {full: Council of Twelve of Bizaris, demonym: Bizarian}
 type: affiliation
 subType: polity
 description: "The council of the heads of the twelve greatest guilds, which governs the League town of Bizaris through its guilds."
 data:
+  lang: biza
   templatePriority: null
   epithet: null
   symbol: null

@@ -1,11 +1,12 @@
 ---
 shortcode: vllgcnclmrshfld
-name: {full: Village Council of Marshfeld}
+name: {full: Village Council of Marshfeld, demonym: Bizarian}
 type: affiliation
 subType: polity
 description: "The governing council of the farming village of Marshfeld in Bizaria."
 tags: []
 data:
+  lang: biza
   templatePriority: null
   epithet: null
   symbol: null

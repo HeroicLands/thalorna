@@ -1,12 +1,11 @@
 ---
 shortcode: korinthea
-name: {full: Marthelea}
+name: {full: Marthelea, demonym: Marthelean}
 type: affiliation
 subType: polity
 description: "City-state of Helionis governed by an oligarchy of wealthy patron families."
 data:
   templatePriority: null
-  english: {demonym: "Marthelean", reading: "mar-thuh-LEE-un"}
   epithet: null
   symbol: null
   governance:

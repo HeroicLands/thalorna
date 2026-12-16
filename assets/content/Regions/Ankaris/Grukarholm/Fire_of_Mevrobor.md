@@ -1,6 +1,6 @@
 ---
 shortcode: frmvrbr
-name: {full: Fire of Mevrobor}
+name: {full: Fire of Mevrobor, demonym: Mevroborian}
 type: affiliation
 subType: polity
 description: "The hamlet's fire at Mevrobor, where the runaways of the meadow argue out what to do and do what the fire agrees, answering to no prince."

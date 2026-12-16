@@ -1,11 +1,12 @@
 ---
 shortcode: cnclslmr
-name: {full: Council of Selímara}
+name: {full: Council of Selímara, demonym: Selímarian}
 type: affiliation
 subType: polity
 description: "The governing council of the market town of Selímara on the inland roads of Bizaria."
 tags: []
 data:
+  lang: biza
   templatePriority: null
   epithet: null
   symbol: null

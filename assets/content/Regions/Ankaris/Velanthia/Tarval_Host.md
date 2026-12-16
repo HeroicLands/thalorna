@@ -1,6 +1,6 @@
 ---
 shortcode: hsttrvl
-name: {full: Tarvál Host}
+name: {full: Tarvál Host, demonym: Tarválian}
 type: affiliation
 subType: polity
 description: "The Velanthian Host of the eastern caravan roads, which serves the prince of Brelavesh for pay and holds the toll posts where the Khazrin's goods enter the land."
@@ -8,7 +8,6 @@ tags: [host, velanthia]
 data:
   culture: velanthclt
   templatePriority: null
-  english: {demonym: "Tarvalian", reading: "tar-VAL-ee-un"}
   epithet: null
   symbol: null
   governance:

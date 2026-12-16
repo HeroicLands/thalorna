@@ -1,12 +1,12 @@
 ---
 shortcode: nesthiros
-name: {full: Nesthiros}
+name: {full: Nesthiros, demonym: Nesthirian}
 type: affiliation
 subType: polity
 description: "Island city-state of the Bizarian League, situated on a fortress isle in the Bizarian straits—maritime hub and key to the League's naval defense."
 data:
+  lang: biza
   templatePriority: null
-  english: {demonym: "Nesthirian", reading: "nes-THIR-ee-un"}
   epithet: null
   symbol: null
   governance:

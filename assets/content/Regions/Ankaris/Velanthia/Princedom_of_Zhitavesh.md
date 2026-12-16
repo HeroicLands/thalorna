@@ -1,6 +1,6 @@
 ---
 shortcode: prncdmzhtvsh
-name: {full: Princedom of Zhitavesh}
+name: {full: Princedom of Zhitavesh, demonym: Zhitaveshi}
 type: affiliation
 subType: polity
 description: "The river-princedom of the grain lowlands and their granaries, the most populous of Velanthia's three named princes and the one whose barns feed the others."
@@ -8,7 +8,6 @@ tags: [princedom, velanthia]
 data:
   culture: velanthclt
   templatePriority: null
-  english: {demonym: "Zhitaveshi", reading: "zhee-tuh-VESH-ee"}
   epithet: null
   symbol: null
   governance:

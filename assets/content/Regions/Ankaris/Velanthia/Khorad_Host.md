@@ -1,6 +1,6 @@
 ---
 shortcode: hstkhrd
-name: {full: Khorad Host}
+name: {full: Khorad Host, demonym: Khoradian}
 type: affiliation
 subType: polity
 description: "The Velanthian Host of the open steppe margin, nearest the Khazrin's tribes, which breeds the crossbred horses and speaks to the tribes for the prince of Zhitavesh."
@@ -8,7 +8,6 @@ tags: [host, velanthia]
 data:
   culture: velanthclt
   templatePriority: null
-  english: {demonym: "Khoradian", reading: "koh-RAH-dee-un"}
   epithet: null
   symbol: null
   governance:

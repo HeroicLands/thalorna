@@ -1,12 +1,12 @@
 ---
 shortcode: khryshteikhos
-name: {full: Krusteikhos}
+name: {full: Krusteikhos, demonym: Krustéikhian}
 type: affiliation
 subType: polity
 description: "Wealthiest city-state of the Bizarian League at the crossroads of eastern and western trade—a merchant-ruled fortress commanding half the League's wealth and two-thirds of its political will."
 data:
+  lang: biza
   templatePriority: null
-  english: {demonym: "Krusteikhian", reading: "kroo-STAYK-ee-un"}
   epithet: null
   symbol: null
   governance:

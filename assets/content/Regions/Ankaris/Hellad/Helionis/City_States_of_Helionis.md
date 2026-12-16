@@ -1,13 +1,12 @@
 ---
 shortcode: ctysttshlns
-name: {full: City-States of Helionis}
+name: {full: City-States of Helionis, demonym: Helionites}
 type: affiliation
 subType: polity
 description: "Confederation of independent city-states bound by shared culture, language, and games rather than political unity—philosophers, athletes, and seafarers in a region of eternal rivalry and honor."
 data:
   culture: helioniteclt
   templatePriority: null
-  english: {demonym: "Helionite", reading: "HEE-lee-uh-nite"}
   epithet: null
   symbol: null
   governance:

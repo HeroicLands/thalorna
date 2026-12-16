@@ -1,6 +1,6 @@
 ---
 shortcode: hstsvrt
-name: {full: Sevret Host}
+name: {full: Sevret Host, demonym: Sevretian}
 type: affiliation
 subType: polity
 description: "The Velanthian Host of the south-eastern margin under the range, which holds the pass roads for the prince of Zhitavesh and rides escort for the drovers of the grain road."
@@ -8,7 +8,6 @@ tags: [host, velanthia]
 data:
   culture: velanthclt
   templatePriority: null
-  english: {demonym: "Sevretian", reading: "seh-VREE-tee-un"}
   epithet: null
   symbol: null
   governance:

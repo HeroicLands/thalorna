@@ -1,10 +1,11 @@
 ---
 shortcode: mrchntcnsrtchr
-name: {full: Merchant Consortia of Krisamar}
+name: {full: Merchant Consortia of Krisamar, demonym: Krisamarian}
 type: affiliation
 subType: polity
 description: "The merchant consortia whose warehouses line the harbor of Krisamar and who operate independently of the strict governance of the League's city-states."
 data:
+  lang: biza
   templatePriority: null
   epithet: null
   symbol: null

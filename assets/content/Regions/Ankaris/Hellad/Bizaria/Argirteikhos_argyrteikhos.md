@@ -1,12 +1,12 @@
 ---
 shortcode: argyrteikhos
-name: {full: Argirteikhos}
+name: {full: Argirteikhos, demonym: Argirtéikhian}
 type: affiliation
 subType: polity
 description: "Mountain fortress city-state of the Bizarian League guarding the eastern passes—silver-mining garrison whose disciplined troops keep the trade routes open and whose ascetic monastic chronicler-tradition is the most serious in the region."
 data:
+  lang: biza
   templatePriority: null
-  english: {demonym: "Argirteikhian", reading: "ar-gir-TAYK-ee-un"}
   epithet: null
   symbol: null
   governance:

@@ -1,6 +1,6 @@
 ---
 shortcode: osketguides
-name: {full: The Osket}
+name: {full: The Osket, demonym: Osket}
 type: affiliation
 subType: polity
 description: The guide-people of the western and central crossings—hereditary lineages who hold the roads over the wall, keep the one road nobody else knows, and answer to no authority below the cols.
@@ -74,7 +74,6 @@ data:
     svapnasarisameja: aligned
     mrchntclctvvdyr: unaligned
   packFolder: vedyara
-  english: {demonym: "Osket", reading: "OS-ket", plural: "Osket"}
 sohl: {system: {commonSkills: [osketlng]}}
 ---
 

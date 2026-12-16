@@ -1,10 +1,11 @@
 ---
 shortcode: mgstrcythls
-name: {full: Magistracy of Thálassos}
+name: {full: Magistracy of Thálassos, demonym: Thálassian}
 type: affiliation
 subType: polity
 description: "The magistrate of the harbor town of Thálassos, who keeps minimal customs authority and leaves the harbor dues to a handful of bonded merchants."
 data:
+  lang: biza
   templatePriority: null
   epithet: null
   symbol: null

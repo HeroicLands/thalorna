@@ -1,6 +1,6 @@
 ---
 shortcode: hvarnguides
-name: {full: The Hvarn}
+name: {full: The Hvarn, demonym: Hvarn}
 type: affiliation
 subType: polity
 description: The guide-people of the Eastern Reach—fewer, poorer and better connected than the Osket, keeping the two eastern crossings and supplying the one fort on the wall.
@@ -77,7 +77,6 @@ data:
     shikhalaya: unaligned
     tantsouempr: unaligned
   packFolder: vedyara
-  english: {demonym: "Hvarn", reading: "HVARN", plural: "Hvarn"}
 sohl: {system: {commonSkills: [hvarnlng]}}
 ---
 

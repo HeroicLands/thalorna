@@ -1,11 +1,12 @@
 ---
 shortcode: cnclkstrsh
-name: {full: Council of Kostaros Harbor}
+name: {full: Council of Kostaros Harbor, demonym: Kostarian}
 type: affiliation
 subType: polity
 description: "The governing council of the daughter-port of Kostaros on the coast of Bizaria."
 tags: []
 data:
+  lang: biza
   templatePriority: null
   epithet: null
   symbol: null

@@ -1,6 +1,6 @@
 ---
 shortcode: prncdmbrvvsh
-name: {full: Princedom of Brevavesh}
+name: {full: Princedom of Brevavesh, demonym: Brevaveshi}
 type: affiliation
 subType: polity
 description: "The river-princedom of the frontier forts against the Grukar, poor in grain and rich in wardens, whose stone forts the prince raises and the lowland and port princes keep supplied."
@@ -8,7 +8,6 @@ tags: [princedom, velanthia]
 data:
   culture: velanthclt
   templatePriority: null
-  english: {demonym: "Brevaveshi", reading: "brev-uh-VESH-ee"}
   epithet: null
   symbol: null
   governance:

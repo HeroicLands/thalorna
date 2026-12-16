@@ -1,12 +1,11 @@
 ---
 shortcode: kostaros2
-name: {full: City-State of Kostaros, biza: [Kostaros]}
+name: {full: City-State of Kostaros, biza: [Kostaros], demonym: Kostaran}
 type: affiliation
 subType: polity
 description: "City-state of Helionis on the coast, governing the surrounding district including the city of Mirtelos."
 data:
   templatePriority: null
-  english: {demonym: "Kostaran", reading: "kos-TAR-un"}
   epithet: null
   symbol: null
   governance:

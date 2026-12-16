@@ -1,12 +1,12 @@
 ---
 shortcode: orashion
-name: {full: Órashion}
+name: {full: Órashion, demonym: Órashian}
 type: affiliation
 subType: polity
 description: "City-state of the Bizarian League—the League's forge city-state in the mountain interior, built on its mines, basalt walls and guild masters."
 data:
+  lang: biza
   templatePriority: null
-  english: {demonym: "Orashian", reading: "oh-RASH-ee-un"}
   epithet: null
   symbol: null
   governance:

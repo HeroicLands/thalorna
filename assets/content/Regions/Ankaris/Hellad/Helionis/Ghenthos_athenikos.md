@@ -1,12 +1,11 @@
 ---
 shortcode: athenikos
-name: {full: Ghenthos}
+name: {full: Ghenthos, demonym: Ghenthan}
 type: affiliation
 subType: polity
 description: "City-state of Helionis governed by an oligarchy of wealthy patron families."
 data:
   templatePriority: null
-  english: {demonym: "Ghenthan", reading: "GEN-thun"}
   epithet: null
   symbol: null
   governance:

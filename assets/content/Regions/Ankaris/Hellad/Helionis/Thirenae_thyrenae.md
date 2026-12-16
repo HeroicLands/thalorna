@@ -1,12 +1,11 @@
 ---
 shortcode: thyrenae
-name: {full: Thirenae}
+name: {full: Thirenae, demonym: Thirenean}
 type: affiliation
 subType: polity
 description: "Inland city-state of Helionis, the oldest and most prestigious, seat of the great academies, the Library of Thirenae and the first home of the Epistémion."
 data:
   templatePriority: null
-  english: {demonym: "Thirenean", reading: "thih-ruh-NEE-un"}
   epithet: null
   symbol: null
   governance:

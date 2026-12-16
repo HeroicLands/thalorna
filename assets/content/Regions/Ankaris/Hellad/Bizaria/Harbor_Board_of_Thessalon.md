@@ -1,11 +1,12 @@
 ---
 shortcode: hrbrbrdthsln
-name: {full: Harbor Board of Thessalon}
+name: {full: Harbor Board of Thessalon, demonym: Thessalonian}
 type: affiliation
 subType: polity
 description: "The governing board of the harbor of Thessalon in Bizaria, whose harbormaster runs it day to day."
 tags: []
 data:
+  lang: biza
   templatePriority: null
   epithet: null
   symbol: null

@@ -1,12 +1,11 @@
 ---
 shortcode: kalydria
-name: {full: Kalidria}
+name: {full: Kalidria, demonym: Kalidrian}
 type: affiliation
 subType: polity
 description: "Cultural jewel of the Helionite city-states—oligarchy of patron-families whose theaters, sculptors, and the Academy of the Silver Veil set artistic fashion across western Ankaris, and whose hetairin graduates carry an unofficial intelligence web through every salon worth knowing."
 data:
   templatePriority: null
-  english: {demonym: "Kalidrian", reading: "kuh-LID-ree-un"}
   epithet: null
   symbol: null
   governance:
