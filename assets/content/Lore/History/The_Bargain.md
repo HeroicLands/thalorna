@@ -3,7 +3,7 @@ shortcode: thebargain
 name: {full: The Bargain, en: [The Standing Lease]}
 type: lore
 subType: history
-description: "In 330 BF, holding the dragons' dead, the Vilérian Republic offers the one thing only it can offer—their return—and the dragons' price is the war; the term runs by the year, renewed, and nothing about it is ever written down."
+description: "In 330 BF the Vilérian Republic, holding jars of bound dragon souls, offers to return the souls to the dragons' ancestor pool if the dragons fight its war; the agreement runs as a term of years renewed every year, and its terms are never written down."
 tags: [history, spine]
 data:
   packFolder: settinglore
@@ -12,7 +12,7 @@ data:
       depth: world
       when: -330
       summary: >-
-        Holding what was taken at Theradon, the Republic offers the dragons the only thing it has that they want: the return of the bound to the ancestor pool. The dragons' price is the war. The agreement is not made for the war's duration but as a term of years renewed annually, which is why the Dragon Riders are a standing corps for nearly three centuries rather than a wartime expedient. Nothing of it is written down. What the Republic's chancery enters is a yearly appropriation for the keeping of a thing named only by a number, under a description it invented so that nobody would query the line.
+        The Republic holds the jars of bound dragon souls taken at Theradon, the only thing it has that the dragons want. It offers to return the bound souls to the dragon ancestor pool, the gathering of dead dragons in the spirit realm, and in exchange the dragons fight its war. The agreement runs as a term of years renewed every year, so the Dragon Riders stay a standing corps for nearly three centuries and outlast the war. None of its terms are written down. What the Republic's chancery enters is a yearly appropriation for the keeping of a thing named only by a number, under a description it invented so that nobody would query the line.
       standing: single-source
       where:
         locus: [place-vylariargn]
@@ -53,24 +53,15 @@ data:
         - whether the dragons hold the Republic's successors to an agreement the Republic never recorded
 ---
 
-**The Bargain** is the agreement the [Vilérian Republic]{.name data-type="affiliation/polity"} made with the dragons in 330 BF, during [[lore-helionscnq|the Conquest of Helionis]]. The Republic held the jars taken at [[lore-dragondead|Theradon]] and nothing else the dragons wanted. What it offered was the one thing only
-it could offer: the return of the bound to the pool that is the dragons' totem and afterlife at once.
-The dragons' price was the war.
+**The Bargain** is the agreement the [Vilérian Republic]{.name data-type="affiliation/polity"} made with the dragons in 330 BF, during [[lore-helionscnq|the Conquest of Helionis]]. It turned on a set of sealed jars holding the souls of dead dragons. A mage-warlord of [[place-theradon2|Theradon]] had killed dragons, taken their souls at the transit of death, the passage of a soul from the body to the spirit realm, and bound them into the jars, and the Republic took the jars when it took his workshop ([[lore-dragondead|The Dragon Dead at Theradon]]).
 
-The shape of the agreement is visible from outside, although none of its terms are known. It was not made for the war's duration. It was a _term of years, renewed_—which is why the [Dragon Riders]{.name data-type="affiliation"} were a standing corps for more than two and a half centuries after the last
-Helionite city-state fell, instead of disbanding with the legions that raised them, and why a
-Republican magistrate renewed a standing appropriation every year for the keeping of a thing his
-docket named only by a number. The chancery put a description on the line so that nobody would query
-it. The description was not true.
+The jars mattered because a dragon cannot be threatened with its body, only with its dead. A dead dragon's soul belongs in the dragon ancestor pool: the gathering of dead dragons in the spirit realm, which the dragons call their council and their memory together ([[lore-flkdragon|Dragon Folk]]). A soul bound in a jar cannot reach it. The jars were the one thing the Republic held that the dragons wanted, and the Republic offered to return the bound souls to the pool. In exchange the dragons fought the Republic's war against the Helionite mage-warlords.
 
-_Nothing of the terms was ever written down._ There is no treaty, no clause, no signature and no
-schedule; what exists is a renewal line with a lie on it, which is the only reason an arrangement of
-this kind survived at all. A party that establishes everything establishable—that something of the
-dragons' dead is held, where it is kept, and who keeps it—still cannot produce what was promised,
-because it was never anywhere to be produced.
+The agreement ran as a term of years, renewed every year. That is why the [Dragon Riders]{.name data-type="affiliation"} stayed a standing corps for more than two and a half centuries after the last Helionite city-state fell, instead of disbanding with the legions that raised them. It is also why a Republican magistrate renewed a standing appropriation every year for the keeping of a thing his docket named only by a number. The chancery put a false description on the line so that nobody would query it.
 
-Nearly three centuries later the term was not renewed and the return was refused, and
-[[lore-ridersdisb|what followed]] was a default rather than an ambush. The hold is still in force.
+None of the terms were ever written down. There is no treaty, no clause, no signature and no schedule. The yearly appropriation line, with its false description, is the only written trace of the agreement.
+
+About 45 BF the Republic did not renew the term and refused to return the bound souls, and the killing of the dragons followed ([[lore-ridersdisb|The Lease Refused]]). It suppressed the renewal records, because they were the evidence of the debt. The jars are still held.
 
 ## See Also {#see-also}
 

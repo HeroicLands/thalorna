@@ -13,7 +13,7 @@ data:
       depth: world
       sources: [place-theradon2]
       summary: >-
-        A Helionite mage-warlord of Theradon kills dragons and, at the transit of death, takes their souls and binds them into sealed jars. The Republic takes Theradon in the war's early years, takes his workshop with it, and carries the jars away. A dragon cannot be threatened with its body: it is a mortal creature of vast Aura, and its dead belong in the ancestor pool that is its totem and its afterlife at once. What the Republic now holds is the one thing in the world that can be held over a dragon, and it is still holding it.
+        A Helionite mage-warlord of Theradon kills dragons and, at the transit of death, takes their souls and binds them into sealed jars. The Republic takes Theradon in the war's early years, takes his workshop with it, and carries the jars away. A dragon cannot be threatened with its body: it is a mortal creature of vast Aura, and its dead belong in the dragon ancestor pool, the gathering of dead dragons in the spirit realm that the dragons call their council and their memory together. What the Republic now holds is the one thing in the world that can be held over a dragon, and it is still holding it.
       standing: single-source
       where:
         locus: [place-theradon2]
@@ -54,22 +54,19 @@ data:
 
 Dragons are mortal. They are not gods and not spirits: they are creatures of the material plane with
 real bodies, long lives and souls of vast scale, and when they die their souls transit to the spirit
-realm like anybody else's. The transit of death is the most dangerous window in a
-soul's existence, and a soul pulled back out of it and bound to a corporeal medium is not where it
-should be and cannot get to where it should be.
+realm like anybody else's. There a dead dragon's soul joins the dragon ancestor pool: the gathering of dead dragons in the spirit realm, which the dragons call their council and their memory together ([[lore-flkdragon|Dragon Folk]]). The passage from the body to the spirit realm, the transit of death, is the most dangerous moment in a soul's existence. A soul pulled back out of it and bound to an object cannot reach the pool.
 
 A dragon cannot be threatened with its body. It can be threatened with its dead.
 
-In The Dragon Dead at Theradon, during the early years of [[lore-helionscnq|the Conquest of Helionis]], a mage-warlord of
-[[place-theradon2|Theradon]] did the thing that follows from those two facts. He killed dragons,
-took their souls at the transit, and bound them. The [Vilérian Republic]{.name data-type="affiliation/polity"} took his city in 330 BF, took his
-workshop with it, and found the jars: bronze, lead-sealed, lettered in Helonik with an inventory
+During the early years of [[lore-helionscnq|the Conquest of Helionis]], a mage-warlord of
+[[place-theradon2|Theradon]] killed dragons, took their souls at the transit of death and bound them into jars. The [Vilérian Republic]{.name data-type="affiliation/polity"} took his city in 330 BF, took his
+workshop with it, and found the jars. They are bronze, lead-sealed, lettered in Helonik with an inventory
 number and nothing else.
 
 Theradon is an inland town of terraced marble and old libraries, and it fell early. Nothing about the
 way it fell is remarkable, which is a large part of why nobody has ever looked closely at what left
 it. What the Republic carried out of that workshop is the reason the rest of the war went the way it
-did, and the debt it created ([[lore-thebargain|the Bargain]]) has never been discharged.
+did. The Republic offered to return the bound souls to the pool if the dragons fought its war ([[lore-thebargain|the Bargain]]), and it has never returned them.
 
 ## See Also {#see-also}
 

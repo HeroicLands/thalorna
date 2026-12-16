@@ -286,7 +286,7 @@ When a dragon dies, its soul transits to the spirit realm. There it joins the _d
 
 What is certain is that the dragon ancestor pool is _powerful_. Other forces in the spirit realm do not challenge it. Predator spirits do not attack it. Other gods' agents do not interfere with it. The dragon ancestors' collective Aura, even diluted across however many dragon souls have accumulated, is enough to ward against any threat the realm contains. Dragons in death are even more imposing, as a collective, than they were individually in life.
 
-The pool functions as the dragons' totem and afterlife in one. Surviving dragons, in life, presumably have some relationship with their ancestor pool—whether through dreams, through ritual, through the mediation of dragons who serve as bridges to the dead, or through some other means is not part of mortal-accessible knowledge. The dragons share little of their internal cosmology.
+The dragons speak of the pool as their council and their memory together ([[lore-flkdragon|Dragon Folk]]). Surviving dragons, in life, presumably have some relationship with their ancestor pool—whether through dreams, through ritual, through the mediation of dragons who serve as bridges to the dead, or through some other means is not part of mortal-accessible knowledge. The dragons share little of their internal cosmology.
 
 ### The Bargain and Its Refusal
 

@@ -3,7 +3,7 @@ shortcode: ridersdisb
 name: {full: The Lease Refused, en: [The Disbanding of the Dragon Riders]}
 type: lore
 subType: history
-description: "Around 45 BF the standing lease of the dragons is not renewed, the return of what the Republic holds is refused, the killing follows, the Dragon Riders are disbanded and the Eyrie of Arvel is sealed."
+description: "Around 45 BF the Republic does not renew its yearly agreement with the dragons and refuses to return the bound dragon souls it holds; the killing follows, the Dragon Riders are disbanded and the Eyrie of Arvel is sealed."
 tags: [history, spine]
 data:
   packFolder: settinglore
@@ -12,7 +12,7 @@ data:
       kind: dissolution
       depth: world
       summary: >-
-        The standing lease of the dragons is not renewed. On the Arcane Order's counsel the Republic tells the dragons the term is ended and refuses the return of what it holds of theirs. The killing follows: many dragons die and some escape. The Dragon Riders are disbanded, the Eyrie of Arvel is sealed, and the records of the terms are suppressed rather than the records of the war. The hold is still in force, the survivors and the ancestor pool have not forgotten, and what the Republic took has never been given back.
+        The Republic does not renew its standing agreement with the dragons, a term of years renewed every year. On the Arcane Order's counsel it tells the dragons the term is ended and refuses to return the jars of bound dragon souls it took at Theradon. The killing follows: many dragons die and some escape. The Dragon Riders are disbanded, the Eyrie of Arvel is sealed, and the yearly appropriation line that shows the debt is suppressed. The terms themselves were never written down. The jars are still held, and the surviving dragons and the dragon ancestor pool, where dead dragons gather, have not forgotten.
       standing: single-source
       where:
         locus: [place-vylariargn]
@@ -65,29 +65,23 @@ data:
       unresolved:
         - where the mounts were housed, the galleries under Arvel being rooms for men and a chest
         - whether the ancestor pool will still receive what is held, after nearly ten centuries out of it
-        - where the one binding went that the Therona's count came up short of
+        - where the one binding went that was missing when the Arcane Magistracy counted its holdings again after the Therona of Alessa, the audit of 75 BF
 ---
 
-The account that follows holds that the dragons were real, and the question it answers is not what they were but _what the [Vilérian Republic]{.name data-type="affiliation/polity"} had of theirs_. Dragons are mortal, material and sapient, the destabilization of magic is a property of
-theirs and not a Vilérian invention, and the Republic and the dragons reached some kind of agreement.
-What is not recorded anywhere is the _terms_.
+This account holds that the dragons were real, and asks _what the [Vilérian Republic]{.name data-type="affiliation/polity"} had of theirs_. Dragons are mortal, material and sapient, magic comes apart near them by their own nature, and the Republic and the dragons reached an agreement.
+The _terms_ were never written down.
 
 A dragon cannot be threatened with its body. It can be threatened with its dead. In the early years of
-[[lore-helionscnq|the Helionite war]] a mage-warlord killed dragons and, at the transit, took their
-souls; the Republic took his workshop (see [[lore-dragondead|the Dragon Dead at Theradon]]) when it took his city, and found the jars. What it offered was
-the one thing only it could offer—the return of the bound to the pool—and the dragons' price for
-that was the war.
+[[lore-helionscnq|the Helionite war]] a mage-warlord killed dragons and took their souls at the transit of death, the passage of a soul from the body to the spirit realm. He bound them into sealed jars, and the Republic took his workshop when it took his city and found the jars ([[lore-dragondead|The Dragon Dead at Theradon]]). A dragon's soul belongs in the dragon ancestor pool: the gathering of dead dragons in the spirit realm, which the dragons call their council and their memory together. A bound soul cannot reach it. The Republic offered to return the bound souls to the pool, and in exchange the dragons fought its war.
 
-The [[lore-thebargain|Republic's terms]] were not "when the war ends" but a _term of years, renewed_. That is why the
-[Dragon Riders]{.name data-type="affiliation"} were a standing corps for nearly three centuries rather than a wartime expedient, and why a
+[[lore-thebargain|The agreement]] ran as a _term of years, renewed every year_, and outlasted the war. That is why the
+[Dragon Riders]{.name data-type="affiliation"} stayed a standing corps for nearly three centuries. It is also why a
 Republican magistrate renewed a standing appropriation every year for the keeping of a thing his
-docket named only by a number, under a cover-description the chancery invented so that nobody would
-query the line.
+docket named only by a number. The chancery put a false description on the line so that nobody would
+query it, and that line is the only written trace of the agreement.
 
-Then the term was not renewed, the return was refused, and the killing followed. So the betrayal is a
-_default_ rather than an ambush—and the reason the missing records are the terms and not the war
-is that what was suppressed is the evidence of a debt still owed and an object still held.
+Then the Republic let the term lapse and refused the return, and the killing followed. The records it suppressed are the renewal records, because they are the evidence of a debt still owed and an object still held.
 
-Two other readings stand over the same silence, and each is held in earnest: the Helionite academies hold that there were no dragons, and the [[lore-aelendnppl|Áelendan peoples]] hold that the mounts were drakes that men called dragons.
+Two other readings explain the same missing records, and each is held in earnest: the Helionite academies hold that there were no dragons, and the [[lore-aelendnppl|Áelendan peoples]] hold that the mounts were drakes that men called dragons.
 
-The dragons who survived went far from the west, and they have kept the debt ever since ([[lore-flkdragon|Dragon Folk]]). The eldest of those known by name, [[being-chumelshaqal|Ch'umel Sh'aqal]], flew in the war and came south after the refusal.
+The dragons who survived went far from the west, and they have remembered the debt ever since ([[lore-flkdragon|Dragon Folk]]). The eldest of those known by name, [[being-chumelshaqal|Ch'umel Sh'aqal]], flew in the war and came south after the refusal.

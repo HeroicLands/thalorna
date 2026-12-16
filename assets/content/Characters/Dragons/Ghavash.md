@@ -103,7 +103,7 @@ Everything he knows comes through one clerk, and the clerk could lie to him.
 :::secret {title="Hooks"}
 
 3. **The clerk's family.** Timan's family in the Amradi cities has heard he was taken alive, and hires a party to bring him home; Timan does not want to come.
-4. **The letter.** Among the letters in Ghavash's chest is one that names an appropriation the Empire still pays, and the dragon wants it read by someone who knows the chancery.
+4. **The letter.** Among the letters in Ghavash's chest is one that names the yearly appropriation the Republic renewed for nearly three centuries. The line paid for the keeping of a thing its docket named only by a number, and the dragon wants the letter read by someone who knows the chancery.
 
 :::
 
