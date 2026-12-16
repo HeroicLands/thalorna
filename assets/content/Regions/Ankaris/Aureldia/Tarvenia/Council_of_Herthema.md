@@ -1,11 +1,12 @@
 ---
 shortcode: cnclhrthm
-name: {full: Council of Herthema}
+name: {full: Council of Herthema, demonym: Hertheman}
 type: affiliation
 subType: polity
 description: "The council of merchants and master craftsmen that governs the walled coastal town of Herthema under a First of the Council and keeps its roll of sellswords."
 tags: []
 data:
+  lang: tarv
   templatePriority: null
   epithet: null
   symbol: null

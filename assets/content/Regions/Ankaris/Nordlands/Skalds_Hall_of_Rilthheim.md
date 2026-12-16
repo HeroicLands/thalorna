@@ -1,11 +1,12 @@
 ---
 shortcode: skldshllfrlt
-name: {full: "Skalds' Hall of Rilthheim"}
+name: {full: "Skalds' Hall of Rilthheim", demonym: Rilthheimian}
 type: affiliation
 subType: polity
 description: "A prestigious gathering of northern skalds and loremasters at Rilthheim that keeps archives of ancient sagas."
 tags: []
 data:
+  lang: nord
   templatePriority: null
   epithet: null
   symbol: null

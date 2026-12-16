@@ -1,12 +1,12 @@
 ---
 shortcode: frtrtryskrth
-name: {full: Free Territory of Eskarath}
+name: {full: Free Territory of Eskarath, demonym: Eskarathi}
 type: affiliation
 subType: polity
 description: "Highland territory on the border with Élavendre, home to an ancient pre-Tarveni people—fiercely independent even by Tarvenan standards, speaking their own language and following their own law."
 data:
+  lang: tarv
   templatePriority: null
-  english: {demonym: "Eskarathi", reading: "es-kuh-RATH-ee"}
   epithet: null
   symbol: null
   governance:

@@ -1,11 +1,12 @@
 ---
 shortcode: fctrsfkrldhm
-name: {full: Factors of Kruldheim}
+name: {full: Factors of Kruldheim, demonym: Kruldheimian}
 type: affiliation
 subType: polity
 description: "The factors who sell thralls at Kruldheim and put the terms of each sale to the buyer."
 tags: []
 data:
+  lang: nord
   templatePriority: null
   epithet: null
   symbol: null

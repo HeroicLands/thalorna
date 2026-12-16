@@ -1,11 +1,12 @@
 ---
 shortcode: frmrsflrnhm
-name: {full: Farmers of Flurnheim}
+name: {full: Farmers of Flurnheim, demonym: Flurnheimian}
 type: affiliation
 subType: polity
 description: "The farmers of Flurnheim, whose harvest feasts keep the verses of Odvar."
 tags: []
 data:
+  lang: nord
   templatePriority: null
   epithet: null
   symbol: null

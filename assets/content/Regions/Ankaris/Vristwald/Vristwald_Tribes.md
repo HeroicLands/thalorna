@@ -1,13 +1,12 @@
 ---
 shortcode: vrystwldtrbs
-name: {full: Vristwald Tribes}
+name: {full: Vristwald Tribes, demonym: Varokh}
 type: affiliation
 subType: polity
 description: "Varokh villages of the Vristwald, each governed by its own three elders and bound to no common seat or lasting council."
 data:
   culture: varokhiclt
   templatePriority: null
-  english: {demonym: "Varokh", reading: "vuh-ROKE", adjective: "Varokhi", plural: "Varokh"}
   epithet: null
   symbol: null
   governance:

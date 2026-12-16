@@ -1,11 +1,12 @@
 ---
 shortcode: jrldmfsnrvfj
-name: {full: Jarldom of Snarvfjord}
+name: {full: Jarldom of Snarvfjord, demonym: Snarvfjordian}
 type: affiliation
 subType: polity
 description: "The court at the head of the Snarvfjord fjord, where the jarl decides nothing of weight on war or diplomacy without the counselor in Hnirmil's seat."
 tags: []
 data:
+  lang: nord
   templatePriority: null
   epithet: null
   symbol: null

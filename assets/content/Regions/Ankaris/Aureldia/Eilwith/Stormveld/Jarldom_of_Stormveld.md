@@ -1,12 +1,12 @@
 ---
 shortcode: jrldmstrmvld
-name: {full: Jarldom of Stormveld}
+name: {full: Jarldom of Stormveld, demonym: Stormveldan}
 type: affiliation
 subType: polity
 description: "Loose confederation of Nordmen jarldoms on Eilwìth's fjord-like northern coast—Asguardian-worshipping settlements with strong ties to the Kingdom of Nordheim."
 data:
+  lang: nord
   templatePriority: null
-  english: {demonym: "Stormvelder", reading: "STORM-vel-der"}
   epithet: null
   symbol: null
   governance:

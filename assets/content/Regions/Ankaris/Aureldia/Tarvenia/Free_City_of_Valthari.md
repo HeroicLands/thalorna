@@ -1,12 +1,12 @@
 ---
 shortcode: frctyvlthr
-name: {full: Free City of Valthari}
+name: {full: Free City of Valthari, demonym: Valtharin}
 type: affiliation
 subType: polity
 description: "The free city-state of Tarvénia's sandy southern coast, governed by the merchant houses of the Konsezarath under a charter bought from the High King, the richest polity in Tarvénia and its window onto the Vilérian Sea trade."
 data:
+  lang: tarv
   templatePriority: null
-  english: {demonym: "Valtharin", reading: "val-THAR-in"}
   epithet: null
   symbol: null
   governance:

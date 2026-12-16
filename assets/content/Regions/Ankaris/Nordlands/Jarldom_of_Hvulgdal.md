@@ -1,11 +1,12 @@
 ---
 shortcode: jrldmfhvlgdl
-name: {full: Jarldom of Hvulgdal}
+name: {full: Jarldom of Hvulgdal, demonym: Hvulgdalian}
 type: affiliation
 subType: polity
 description: "The farming dale of Hvulgdal under Jarl Hlaskinda, whose harvests her steward Flirnorv Seedkeeper manages on her authority."
 tags: []
 data:
+  lang: nord
   templatePriority: null
   epithet: null
   symbol: null

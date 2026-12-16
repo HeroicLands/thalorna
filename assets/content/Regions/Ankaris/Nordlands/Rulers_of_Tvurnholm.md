@@ -1,11 +1,12 @@
 ---
 shortcode: rlrsftvrnhlm
-name: {full: Rulers of Tvurnholm}
+name: {full: Rulers of Tvurnholm, demonym: Tvurnholmian}
 type: affiliation
 subType: polity
 description: "The governing council of Tvurnholm, which keeps the city's strict laws and rigid order and reads the bounty on Skulfmil Fire-Tongue into its rolls at every new year."
 tags: []
 data:
+  lang: nord
   templatePriority: null
   epithet: null
   symbol: null

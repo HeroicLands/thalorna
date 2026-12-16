@@ -1,12 +1,12 @@
 ---
 shortcode: kingdmnrgd
-name: {full: Kingdom of Norgaad, nord: [norgaad]}
+name: {full: Kingdom of Norgaad, nord: [norgaad], demonym: Norgaadian}
 type: affiliation
 subType: polity
 description: "Central Nordmen kingdom of fjords, mountain passes, and silver-mines—diplomatic heartland of the five kingdoms, traditional convener of the Great Moot, and home of the most powerful velvur in the north."
 data:
+  lang: nord
   templatePriority: null
-  english: {demonym: "Norgaadian", reading: "nor-GAH-dee-un"}
   epithet: null
   symbol: null
   governance:

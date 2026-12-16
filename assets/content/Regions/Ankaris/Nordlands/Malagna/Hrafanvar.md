@@ -1,13 +1,13 @@
 ---
 shortcode: hrafanvar
-name: {full: Hrafanvar}
+name: {full: Hrafanvar, demonym: Hrafanvar}
 type: affiliation
 subType: polity
 description: "One of the two great clans of Malagna, under the crown at Gnarthborg, which keeps its half of the split oath-stave and holds the Málstead wergild settled."
 tags: []
 data:
+  lang: nord
   templatePriority: null
-  english: {demonym: "Hrafanvar", reading: "hrah-FAN-var"}
   epithet: null
   symbol: null
   governance:

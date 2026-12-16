@@ -1,12 +1,12 @@
 ---
 shortcode: kingdmlnrk
-name: {full: Kingdom of Lyenrik}
+name: {full: Kingdom of Lyenrik, demonym: Lyenriki}
 type: affiliation
 subType: polity
 description: "Largest and most fertile of Tarvénia's three kingdoms in the central-southern lowlands—wealthy, populous, and politically ambitious, with the richest farmland in the realm."
 data:
+  lang: tarv
   templatePriority: null
-  english: {demonym: "Lienriki", reading: "lee-en-RIK-ee"}
   epithet: null
   symbol: null
   governance:

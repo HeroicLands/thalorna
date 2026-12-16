@@ -1,11 +1,12 @@
 ---
 shortcode: cnclthrgl
-name: {full: Council of Thórgila}
+name: {full: Council of Thórgila, demonym: Thórgilan}
 type: affiliation
 subType: polity
 description: "The council of the free men of Thórgila, a hill town in Tarvénia, which governs the town and hears the quarrels of neighbors, and whose horse-judge settles the sales and the verse-duels of its autumn horse fair."
 tags: []
 data:
+  lang: tarv
   templatePriority: null
   epithet: null
   symbol: null

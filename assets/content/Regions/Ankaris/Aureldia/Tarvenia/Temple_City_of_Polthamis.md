@@ -1,11 +1,12 @@
 ---
 shortcode: tmplplthms
-name: {full: Temple City of Polthamis}
+name: {full: Temple City of Polthamis, demonym: Polthamisi}
 type: affiliation
 subType: polity
 description: "The temple city of Polthamis, ruled under a royal charter by the Árdavonian prelate of the Great Temple and his chapter, whose seal stands behind the arbitrations of the faith's traveling priests."
 tags: []
 data:
+  lang: tarv
   templatePriority: null
   epithet: null
   symbol: null

@@ -1,11 +1,12 @@
 ---
 shortcode: cnclfthhll
-name: {full: Council of the Hall}
+name: {full: Council of the Hall, demonym: Hringsteadian}
 type: affiliation
 subType: polity
 description: "The nine-seat council at the Compact-Hall of Hringstead, before which captains swear their companies into the Compact."
 tags: []
 data:
+  lang: nord
   templatePriority: null
   epithet: null
   symbol: null

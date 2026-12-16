@@ -1,11 +1,12 @@
 ---
 shortcode: hshldsfrlthv
-name: {full: Households of Ralthvík}
+name: {full: Households of Ralthvík, demonym: Ralthvíkian}
 type: affiliation
 subType: polity
 description: "The fishing households of Ralthvík, which furnish the widow's keel with a crew, provisions and gear, and the keeper who hears each quarrel before the boat sails."
 tags: []
 data:
+  lang: nord
   templatePriority: null
   epithet: null
   symbol: null

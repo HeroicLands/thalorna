@@ -1,13 +1,13 @@
 ---
 shortcode: grimvar
-name: {full: Grimvar}
+name: {full: Grimvar, demonym: Grimvar}
 type: affiliation
 subType: polity
 description: "One of the two great clans of Malagna, under the crown at Gnarthborg, which keeps the Crown of the Wyrm in its howe at Braldheim and holds the Málstead wergild unsettled."
 tags: []
 data:
+  lang: nord
   templatePriority: null
-  english: {demonym: "Grimvar", reading: "GRIM-var"}
   epithet: null
   symbol: null
   governance:

@@ -1,11 +1,12 @@
 ---
 shortcode: crtfjstctlgt
-name: {full: Court of Justice at Logthul}
+name: {full: Court of Justice at Logthul, demonym: Logthulian}
 type: affiliation
 subType: polity
 description: "The oldest seat of law in the northern territories, which takes the cases the district tings cannot and grants standing to judges who ride far beyond the town."
 tags: []
 data:
+  lang: nord
   templatePriority: null
   epithet: null
   symbol: null

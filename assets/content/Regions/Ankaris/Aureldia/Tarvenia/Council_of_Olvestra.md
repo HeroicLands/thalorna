@@ -1,13 +1,13 @@
 ---
 shortcode: cnclolvstr
-name: {full: Council of Ólvestra}
+name: {full: Council of Ólvestra, demonym: Ólvestran}
 type: affiliation
 subType: polity
 description: "The chartered council of the merchant and moneylending houses that governs the royal city of Ólvestra under the High King of Tarvénia, presided over by a First of the Council who answers to the crown for the city's yearly due."
 tags: []
 data:
+  lang: tarv
   templatePriority: null
-  english: {demonym: "Olvestran", reading: "ol-VES-trun"}
   epithet: null
   symbol: null
   governance:

@@ -1,12 +1,12 @@
 ---
 shortcode: kingdmtrgd
-name: {full: Kingdom of Targud, nord: [targud]}
+name: {full: Kingdom of Targud, nord: [targud], demonym: Targudian}
 type: affiliation
 subType: polity
 description: "Sparsely-peopled northern Nordmen kingdom of deep forests and tundra borderlands—hunters, trappers, and fur-traders whose loyalty to the Asguardian gods is as cold and unbending as the country itself."
 data:
+  lang: nord
   templatePriority: null
-  english: {demonym: "Targudian", reading: "tar-GOO-dee-un"}
   epithet: null
   symbol: null
   governance:

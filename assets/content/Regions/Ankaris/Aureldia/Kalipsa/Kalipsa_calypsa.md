@@ -1,6 +1,6 @@
 ---
 shortcode: calypsa
-name: {full: Kalipsa}
+name: {full: Kalipsa, demonym: Kalipsan}
 type: affiliation
 subType: polity
 description: "The free city-state of the Isle of Kalipsa, seventy-five miles off Élavendre's northern coast, governed by a Captains' Council of its seafaring houses and a Harbormaster of one term, and kept free by a navy out of all proportion to its size."
@@ -8,7 +8,6 @@ tags: []
 data:
   culture: kalipsanclt
   templatePriority: null
-  english: {demonym: "Calypsan", reading: "kuh-LIP-sun"}
   epithet: null
   symbol: null
   governance:

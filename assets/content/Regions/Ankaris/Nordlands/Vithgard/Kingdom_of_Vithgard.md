@@ -1,12 +1,12 @@
 ---
 shortcode: kngdmvthgrd
-name: {full: Kingdom of Vithgard, en: [Vithgard]}
+name: {full: Kingdom of Vithgard, en: [Vithgard], demonym: Vithgardian}
 type: affiliation
 subType: polity
 description: "Western coastal Nordmen kingdom of long winter nights, drift-ice coasts, and ivory-walled longhouses—whalers and seal-hunters whose shamanic tradition treats the long dark winter as the season when the worlds touch."
 data:
+  lang: nord
   templatePriority: null
-  english: {demonym: "Vithgardian", reading: "vith-GAR-dee-un"}
   epithet: null
   symbol: null
   governance:

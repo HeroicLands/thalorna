@@ -1,11 +1,12 @@
 ---
 shortcode: pwrsfgnldrhl
-name: {full: Powers of Gnaldurholm}
+name: {full: Powers of Gnaldurholm, demonym: Gnaldurholmian}
 type: affiliation
 subType: polity
 description: "The three powers that hold Gnaldurholm: the Gilded Cage, the Underworld Guild and the Morality Council."
 tags: []
 data:
+  lang: nord
   templatePriority: null
   epithet: null
   symbol: null

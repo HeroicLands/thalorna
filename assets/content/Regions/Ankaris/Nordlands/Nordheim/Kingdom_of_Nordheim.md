@@ -1,12 +1,12 @@
 ---
 shortcode: kngdmnrdhm
-name: {full: Kingdom of Nordheim}
+name: {full: Kingdom of Nordheim, demonym: Nordheimian}
 type: affiliation
 subType: polity
 description: "Vast Nordmen kingdom of the far north, dominated by Asguardian worship and seafaring tradition—realm of harsh winters, fearless raiders, and deep-rooted clan honor."
 data:
+  lang: nord
   templatePriority: null
-  english: {demonym: Nordman, reading: NORD-mun, plural: Nordmen}
   epithet: null
   symbol: null
   governance:

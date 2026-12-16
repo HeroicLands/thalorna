@@ -1,11 +1,12 @@
 ---
 shortcode: cnclnbrls
-name: {full: Council of Nebralis}
+name: {full: Council of Nebralis, demonym: Nebralisi}
 type: affiliation
 subType: polity
 description: "The council of aldermen that governs the port town of Nebralis, its seats held more and more by the merchant houses of the harbor and one by the leader of the fishing cooperative, beside the Freemen's Assembly of the town and its country."
 tags: []
 data:
+  lang: tarv
   templatePriority: null
   epithet: null
   symbol: null

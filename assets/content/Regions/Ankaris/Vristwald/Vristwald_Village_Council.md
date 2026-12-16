@@ -1,10 +1,11 @@
 ---
 shortcode: vrystwldvlgcncl
-name: {full: Vristwald Village Council}
+name: {full: Vristwald Village Council, demonym: Varokh}
 type: affiliation
 subType: polity
 description: "The three-seat council that governs each Varokh village of the Vristwald: Shaman, War Chief and Other Chief, each seat with its own authority."
 data:
+  lang: varo
   templatePriority: null
   epithet: null
   symbol: null
