@@ -74,7 +74,11 @@ Each stage takes one roll of the table below on the way in and one on the way ou
 
 Kobolu needs two paddlers to take a load of ivory down to the Morola's gorge landings in the fish run, when no Lihola can be spared, and the iron he brings back is the camp's stock for the year. A salvage crew on the Dark River has sent a woman ashore with iron to buy a guide, and [[being-siniluwala|Sini Luwala]], leader of the Luwala, wants her turned away without a fight. [[being-danokirola|Dano Kirola]], leader of the Kirola, needs someone to carry an answer to a herders' headman whose cattle are on the edge, and [[being-sepobalola|Sepo Balola]], leader of the Balola, needs someone to ride to the Sengala post and learn why the iron is late.
 
-A gift caravan for [[being-lpdkngldr|the Leopard King]] takes on porters on the gift road, a day short of the Court's valley, and the scenario [[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]{.show} starts there. At the Court [[being-dagbekpalula|Dagbe Kpalula]], the Speaker, tests each newcomer with small questions; [[being-ndokokpalula|Ndoko Kpalula]], the Court's war-leader, asks visitors what they saw on the Lower Terrace. In a temple drowned beneath the forest, withered hands turn bronze prayer-wheels without rest while the water around them keeps rising ([[scenario-whlsdrwnzgrt|Hands That Never Stop Turning]]{.show}). [[scenario-hshcrclslnt|The Hush at the Heart of the Wood]]{.show} starts at the rim of the clearing.
+A gift caravan for [[being-lpdkngldr|the Leopard King]] takes on porters on the gift road, a day short of the Court's valley, and an adventure starts there. At the Court [[being-dagbekpalula|Dagbe Kpalula]], the Speaker, tests each newcomer with small questions; [[being-ndokokpalula|Ndoko Kpalula]], the Court's war-leader, asks visitors what they saw on the Lower Terrace. In a temple drowned beneath the forest, withered hands turn bronze prayer-wheels without rest while the water around them keeps rising. Another adventure starts at the rim of the clearing.
+
+:::secret {title="Scenarios that begin here"}
+The adventures in this paragraph run as the scenarios [[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]{.show} (the gift caravan), [[scenario-whlsdrwnzgrt|Hands That Never Stop Turning]]{.show} (the drowned temple) and [[scenario-hshcrclslnt|The Hush at the Heart of the Wood]]{.show} (the rim of the clearing).
+:::
 
 ## Where to Read Next
 

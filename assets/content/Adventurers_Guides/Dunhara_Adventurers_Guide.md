@@ -80,17 +80,34 @@ ORDER BY name.full COLLATE NOCASE
 
 ## Ways In
 
-A party usually arrives as a caravan's escort. Escort duty passes from tribe to tribe as a caravan crosses each territory, and a dispute at a handover can strand the cargo between two sheikhs, as it does in [[scenario-trnbtwnshks|The Train Between Two Sheikhs]]{.show}, where a grain train waits at the last well before [[place-gharzadez|Gharzadez]] and the riders of two chieftains each refuse to let the other take it in.
+A party usually arrives as a caravan's escort. Escort duty passes from tribe to tribe as a caravan crosses each territory, and a dispute at a handover can strand the cargo between two sheikhs, as it does when a grain train waits at the last well before [[place-gharzadez|Gharzadez]] and the riders of two chieftains each refuse to let the other take it in.
+
+:::secret {title="Scenarios that begin here"}
+The grain train at the last well runs as the scenario [[scenario-trnbtwnshks|The Train Between Two Sheikhs]]{.show}.
+:::
 
 Other troubles are already moving in the desert:
 
-- [[scenario-thrdpetition|The Third Petition]]{.show} brings a clan chieftain and a widow to the [[place-stoneofranaz|Stone of Ranaz]] to ask the Warrior's Circle to hold one of its own members to the Old Promise.
-- [[scenario-irncrwnstrm|What Walks Above the Pale Floor]]{.show} sends a party across the salt to the [[place-twrlghtnmrkd|Tower of the Lightning-Marked]], where [[being-vhrnmrzvn|Vahrun Marzuvan]] is said never to have died and something in the storm is calling Dunhari onto the white.
-- [[scenario-nrctdvzhmvd|The Riders Who Ask Your Name]]{.show} follows the nameless raiders of the southern circuit back to the poet who holds [[place-vzhmvd|Vazhmavad]].
-- [[scenario-kprdrystr|A Stair of Veiled Women]]{.show} opens when the wind bares the vault of [[place-mezhvadez|Mezhvadez]], the Dry Stair.
+- A clan chieftain and a widow come to the [[place-stoneofranaz|Stone of Ranaz]] to ask the Warrior's Circle to hold one of its own members to the Old Promise.
+- A party crosses the salt to the [[place-twrlghtnmrkd|Tower of the Lightning-Marked]], where [[being-vhrnmrzvn|Vahrun Marzuvan]] is said never to have died and something in the storm is calling Dunhari onto the white.
+- The nameless raiders of the southern circuit lead back to the poet who holds [[place-vzhmvd|Vazhmavad]].
+- The wind bares the vault of [[place-mezhvadez|Mezhvadez]], the Dry Stair.
+
+:::secret {title="Scenarios that begin here"}
+The four troubles run as these scenarios, in the order listed:
+
+- [[scenario-thrdpetition|The Third Petition]]{.show}
+- [[scenario-irncrwnstrm|What Walks Above the Pale Floor]]{.show}
+- [[scenario-nrctdvzhmvd|The Riders Who Ask Your Name]]{.show}
+- [[scenario-kprdrystr|A Stair of Veiled Women]]{.show}
+  :::
 - [[affiliation-strmcltsbzhrms|The Storm Cults]] come to the season-turn with the Wind-Readers and the Lightning-Marked at odds, while the northern chieftains want a [[lore-sowidesclt|Sovidur]] storm-shaman who preaches in their camps summoned to the [[place-stoneofranaz|Stone of Ranaz]].
 
-A campaign among the cities and the caravan road of Amradad runs on [[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}, one spring in which a steppe dovaq gathers tribes under his banner. It lands at [[place-valmakhend|Valmakhend]] and [[place-tahrodan|Tahrodan]], and the exile houses, whose courts sit in [[place-shebarakhend|Shebarakhend]], take their part in it. At Tahrodan, [[scenario-undrtmplsl|What Passes Under the Seal]]{.show} puts a caravan under a fire-temple's seal and a scribe of the High Shekhul in the toll-house.
+A campaign among the cities and the caravan road of Amradad covers one spring in which a steppe dovaq gathers tribes under his banner. It lands at [[place-valmakhend|Valmakhend]] and [[place-tahrodan|Tahrodan]], and the exile houses, whose courts sit in [[place-shebarakhend|Shebarakhend]], take their part in it. At Tahrodan, a caravan comes under a fire-temple's seal and a scribe of the High Shekhul sits in the toll-house.
+
+:::secret {title="Scenarios that begin here"}
+The campaign frame is [[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}. The Tahrodan adventure is [[scenario-undrtmplsl|What Passes Under the Seal]]{.show}.
+:::
 
 ## Where to Read Next
 

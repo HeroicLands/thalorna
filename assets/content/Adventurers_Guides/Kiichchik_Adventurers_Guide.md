@@ -175,7 +175,11 @@ Each frame's table says what each side wants and fears when it opens.
 
 The round of fifty-two years is near its turning. When it turns, every fire is put out and drawn again from the sun, and the high priest of every city carries a coal of the new fire to Kul'taq'an to choose the next Q'emul Tq'an. Ish'ilankul's high priests have been chosen at every conclave, and each realm is spending what it holds to change the choice or keep it: K'ankul its day-tables, Ne'ok Ba'ate the one road south, Shelem the feathers every Sun Lord needs for the rites.
 
-A party with no city of its own is useful to everyone: to walk beside the litter of the high priest of [[place-nechakalkul|Ne' Ch'akalkul]], to buy plumes on the rivers, as in [[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}, or to carry Ish'bal Tsa'ku's gifts south by hand.
+A party with no city of its own is useful to everyone: to walk beside the litter of the high priest of [[place-nechakalkul|Ne' Ch'akalkul]], to buy plumes on the rivers, or to carry Ish'bal Tsa'ku's gifts south by hand.
+
+:::secret {title="Scenarios that begin here"}
+The errand to buy plumes on the rivers runs as the scenario [[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}.
+:::
 
 | Party                                          | Wants                                                               | Fears                                            |
 | ---------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------ |
@@ -191,7 +195,11 @@ A party with no city of its own is useful to everyone: to walk beside the litter
 
 ### Beyond the Cords
 
-The quarrel at the edge of the waste is about arithmetic. The Severers' Examiner of Ledgers wants an outsider hired as a porter beside a band of the Blood-Workers on its next march south. The Captain of the Southern Garrison wants a lost field ledger brought back out of the Ash Country. A Blood-Denied woman who went out alone and came back wants a gate-name, and Ts'ultel Ne' has not decided whether she may have one. [[scenario-namesouthgate|A Name at the South Gate]]{.show} opens the frame at the gate.
+The quarrel at the edge of the waste is about arithmetic. The Severers' Examiner of Ledgers wants an outsider hired as a porter beside a band of the Blood-Workers on its next march south. The Captain of the Southern Garrison wants a lost field ledger brought back out of the Ash Country. A Blood-Denied woman who went out alone and came back wants a gate-name, and Ts'ultel Ne' has not decided whether she may have one.
+
+:::secret {title="Scenarios that begin here"}
+The frame opens at the gate with the scenario [[scenario-namesouthgate|A Name at the South Gate]]{.show}.
+:::
 
 | Party                                | Wants                                                         | Fears                                                   |
 | ------------------------------------ | ------------------------------------------------------------- | ------------------------------------------------------- |

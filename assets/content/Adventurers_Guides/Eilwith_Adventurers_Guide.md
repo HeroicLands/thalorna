@@ -49,15 +49,29 @@ The king who asks his barons for an heir, the Prime who presides over a Synod di
 
 ## Ways In
 
-- **A kiln that stays hot.** Border farms need the abandoned works of [[place-blackkilnpriory|Blackkiln Priory]] investigated. [[scenario-blackfireblkkln|Cinders in the Dead Pines]]{.show} begins with the smell of hot iron among dead trees.
-- **Lamps on an empty road.** A free bed beckons from [[place-wenlornestage|Wenlorne Stage]], down the old road from Dùnmir. [[scenario-lampswenlorne|Pale Lamps on the Crown Road]]{.show} asks what a guest owes a host.
-- **A cure with a price.** A war-chief seeks help at [[place-nethermootholw|Nethermuut Hollow]], where the witch names her charges in years. [[scenario-yearsinoaks|Ten Winters in the Bark]]{.show} puts the bargain before the party.
-- **A bell beneath the tide.** The commission wants its chest from [[place-threnhallow|Threnhallow]], and a pilot wants his missing son. [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]]{.show} follows the causeway out at low water.
-- **No signal from the pass.** A relief patrol climbs to [[place-sunderwynd|Sùndòrwiind]]. [[scenario-hangingdead|The Hanging Dead of the Aiòrnfells]]{.show} begins when the road closes behind it.
-- **Three nights in the wood.** [[being-neilwa|Neilwa]] asks for passage to her people’s dead; the Order posts the paths. [[scenario-seilvririte|Three Nights for the Hùshwùd]]{.show} can begin among the Seilvri or with a commission from the Order.
-- **A boat and two cutters.** [[being-elfithwgdn|Elfith Wigden]] wants an account of Koldmir’s missing people and equipment. [[scenario-reedgillnets|Nets from Both Shores]]{.show} takes the party onto disputed reed-beds below [[place-reedgill|Riidgill]].
-- **Horses for a name.** The highland breeders want their mares back, and [[being-kadrum|Kadrum]] wants the names of his brother’s killers. [[scenario-durraskcount|Forty Mares and One Name]]{.show} carries those offers between [[place-stonyford|Stoniford]] and the Thornwold.
-- **Service beyond the island.** The Synod needs staff for a diplomatic mission. [[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show} opens its mainland adventures with a commission at [[place-beravel|Péravel]].
+- **A kiln that stays hot.** Border farms need the abandoned works of [[place-blackkilnpriory|Blackkiln Priory]] investigated. The adventure begins with the smell of hot iron among dead trees.
+- **Lamps on an empty road.** A free bed beckons from [[place-wenlornestage|Wenlorne Stage]], down the old road from Dùnmir. The adventure asks what a guest owes a host.
+- **A cure with a price.** A war-chief seeks help at [[place-nethermootholw|Nethermuut Hollow]], where the witch names her charges in years. The adventure puts the bargain before the party.
+- **A bell beneath the tide.** The commission wants its chest from [[place-threnhallow|Threnhallow]], and a pilot wants his missing son. The adventure follows the causeway out at low water.
+- **No signal from the pass.** A relief patrol climbs to [[place-sunderwynd|Sùndòrwiind]]. The adventure begins when the road closes behind it.
+- **Three nights in the wood.** [[being-neilwa|Neilwa]] asks for passage to her people’s dead; the Order posts the paths. The adventure can begin among the Seilvri or with a commission from the Order.
+- **A boat and two cutters.** [[being-elfithwgdn|Elfith Wigden]] wants an account of Koldmir’s missing people and equipment. The adventure takes the party onto disputed reed-beds below [[place-reedgill|Riidgill]].
+- **Horses for a name.** The highland breeders want their mares back, and [[being-kadrum|Kadrum]] wants the names of his brother’s killers. The adventure carries those offers between [[place-stonyford|Stoniford]] and the Thornwold.
+- **Service beyond the island.** The Synod needs staff for a diplomatic mission. The mission opens the mainland adventures with a commission at [[place-beravel|Péravel]].
+
+:::secret {title="Scenarios that begin here"}
+Each hook above runs as a scenario:
+
+- A kiln that stays hot. [[scenario-blackfireblkkln|Cinders in the Dead Pines]]{.show}
+- Lamps on an empty road. [[scenario-lampswenlorne|Pale Lamps on the Crown Road]]{.show}
+- A cure with a price. [[scenario-yearsinoaks|Ten Winters in the Bark]]{.show}
+- A bell beneath the tide. [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]]{.show}
+- No signal from the pass. [[scenario-hangingdead|The Hanging Dead of the Aiòrnfells]]{.show}
+- Three nights in the wood. [[scenario-seilvririte|Three Nights for the Hùshwùd]]{.show}
+- A boat and two cutters. [[scenario-reedgillnets|Nets from Both Shores]]{.show}
+- Horses for a name. [[scenario-durraskcount|Forty Mares and One Name]]{.show}
+- Service beyond the island. [[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}
+  :::
 
 ## An Eilwìth Campaign {#campaign}
 
