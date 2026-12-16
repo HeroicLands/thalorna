@@ -31,10 +31,12 @@
  * The rules:
  *
  * 1. **`no-year-zero`** — no `when` or `until` is year 0.
- * 2. **`depth-is-closed`** — `depth` is `world` or `region`.
+ * 2. **`depth-is-closed`** — `depth` is one of package-build's `EVENT_DEPTHS`
+ *    (`world`, `region` or `local`).
  * 3. **`stated-calendar-resolves`** — a `stated.calendar` names a calendar note.
  * 4. **`stated-agrees`** — a `stated.text` carrying a year reads, in that
- *    calendar, as the year `when` gives. A text with no digit in it states no
+ *    calendar, as the year `when` gives; `about`, a range, a season and a reign
+ *    length are read as {@link statedReading} describes. A text with no digit in it states no
  *    date and is not read.
  * 5. **`one-date-per-event`** — two entries that give an event the same name
  *    under `names` give it the same `when`.
@@ -98,6 +100,7 @@ import { folderChain } from "./note-index.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { normalizeCurrentDate } from "@heroiclands/package-build/engine/current-date";
+import { EVENT_DEPTHS } from "@heroiclands/package-build/engine/note-event-terms";
 import { calendarEras, parseNoteDate } from "@heroiclands/package-build/engine/note-dates";
 import { reckoningContext } from "@heroiclands/package-build/engine/reckoning-markers";
 import YAML from "yaml";
@@ -109,8 +112,8 @@ export const CONTENT = "assets/content";
 /** The package configuration that declares `currentDate`. */
 export const CONFIG = "package-build.config.yaml";
 
-/** The `depth` values an event may carry. */
-export const DEPTHS = Object.freeze(["world", "region"]);
+/** The `depth` values an event may carry, as package-build's note format defines them. */
+export const DEPTHS = EVENT_DEPTHS;
 
 /** The note that holds the Khelathi king-list. */
 export const KING_LIST = "garauu";
@@ -834,6 +837,64 @@ export function checkMidhalion(history, calendars, prose, relative) {
     return findings;
 }
 
+const NUMBER_WORDS = Object.freeze(
+    Object.fromEntries(
+        [
+            "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen",
+        ]
+            .flatMap((row) => row.split(" "))
+            .map((word, index) => [word, index + 1]),
+    ),
+);
+const TENS_WORDS = Object.freeze({
+    twenty: 20,
+    thirty: 30,
+    forty: 40,
+    fifty: 50,
+    sixty: 60,
+    seventy: 70,
+    eighty: 80,
+    ninety: 90,
+});
+
+/** A count written in digits or as a number word up to ninety-nine, or null. */
+function countOf(text) {
+    const word = text.trim().toLowerCase();
+    if (/^\d+$/u.test(word)) return Number(word);
+    if (word in NUMBER_WORDS) return NUMBER_WORDS[word];
+    const [tens, units, ...rest] = word.split("-");
+    if (rest.length > 0 || !(tens in TENS_WORDS)) return null;
+    if (units === undefined) return TENS_WORDS[tens];
+    return units in NUMBER_WORDS && NUMBER_WORDS[units] < 10 ?
+            TENS_WORDS[tens] + NUMBER_WORDS[units]
+        :   null;
+}
+
+/**
+ * Split a `stated.text` into the date a calendar reads and the years to count
+ * back from it. A text may carry what a bare year cannot: an `about`, a range
+ * (`from 439 to 450 AF`, whose first year is the event's `when`), a season
+ * (`the spring of 235 AF`) or a reign length (`twenty-three years reigned in
+ * 640 AF`, which begins that many years before its last year).
+ *
+ * @param {string} text - The authored `stated.text`.
+ * @returns {{read: string, back: number}} The text to parse and the years to subtract.
+ */
+export function statedReading(text) {
+    let read = String(text).trim();
+    let back = 0;
+    const reign = /^(.+?)\s+years?\s+reigned\s+in\s+(.+)$/iu.exec(read);
+    if (reign && countOf(reign[1]) !== null) {
+        back = countOf(reign[1]);
+        read = reign[2];
+    }
+    read = read.replace(/^(?:(?:from|about)\s+)+/iu, "");
+    read = read.replace(/^the\s+(?:spring|summer|autumn|winter)\s+of\s+/iu, "");
+    const range = /^(\d+)\s+to\s+(?:about\s+)?\d+\s+(\S+)$/iu.exec(read);
+    if (range) read = `${range[1]} ${range[2]}`;
+    return { read, back };
+}
+
 /** The axis year of an authored date, through package-build's parser. */
 function axisYear(value, context) {
     const { date, findings } = parseNoteDate(value, { ...context, allowUnknown: true });
@@ -926,7 +987,12 @@ export function check({ history, calendars, world = [], prose = [], present }) {
                     `stated-calendar-resolves: \`${calendar}\` names no calendar note`,
                 );
             } else if (/\d/u.test(String(row.stated.text ?? "")) && when !== null) {
-                const stated = axisYear(`datefrom ${calendar} ${row.stated.text}`, context);
+                const { read, back } = statedReading(row.stated.text);
+                const stated = axisYear(`datefrom ${calendar} ${read}`, context);
+                if (stated.year != null && back > 0) {
+                    stated.year -= back;
+                    if (stated.year <= 0 && stated.year + back > 0) stated.year -= 1;
+                }
                 const given = axisYear(String(row.when).replace(/^~\s*/u, ""), context);
                 if (stated.error) {
                     report(

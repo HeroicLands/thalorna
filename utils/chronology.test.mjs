@@ -26,6 +26,7 @@ import {
     kingList,
     readTree,
     roman,
+    statedReading,
     yearOf,
 } from "./chronology.mjs";
 
@@ -102,6 +103,17 @@ test("depth-is-closed", () => {
     assert.match(found, /depth-is-closed/u);
 });
 
+test("depth-is-closed accepts every depth package-build defines", () => {
+    for (const depth of ["world", "region", "local"]) {
+        assert.deepEqual(run(note("deep", [{ when: 5, depth }])), []);
+    }
+});
+
+test("depth-is-closed rejects a depth package-build does not define", () => {
+    const [found] = run(note("deep", [{ when: 5, depth: "district" }]));
+    assert.match(found, /depth-is-closed.*district/u);
+});
+
 test("stated-calendar-resolves", () => {
     const [found] = run(note("lost", [{ when: 5, stated: { calendar: "nowhere", text: "5 AC" } }]));
     assert.match(found, /stated-calendar-resolves/u);
@@ -117,6 +129,43 @@ test("stated-agrees: a text the calendar cannot read", () => {
         note("bad", [{ when: -241, stated: { calendar: "madhu", text: "M 240" } }]),
     );
     assert.match(found, /stated-agrees: "M 240" does not read/u);
+});
+
+test("stated-agrees reads a hedge, a range, a season and a reign length", () => {
+    for (const text of [
+        "about 1 AK",
+        "from 1 to 3 AK",
+        "about 1 to about 3 AK",
+        "the spring of 1 AK",
+        "two years reigned in 3 AK",
+        "twenty-one years reigned in 22 AK",
+    ]) {
+        assert.deepEqual(
+            run(note("form", [{ when: -480, stated: { calendar: "madhu", text } }])),
+            [],
+            text,
+        );
+    }
+});
+
+test("stated-agrees: a range or a reign length that reads as another year is found", () => {
+    for (const text of ["from 2 to 3 AK", "one year reigned in 3 AK"]) {
+        const [found] = run(note("form", [{ when: -480, stated: { calendar: "madhu", text } }]));
+        assert.match(found, /stated-agrees/u, text);
+    }
+});
+
+test("statedReading splits the forms it reads", () => {
+    assert.deepEqual(statedReading("from about 529 to 538 AF"), { read: "529 AF", back: 0 });
+    assert.deepEqual(statedReading("the spring of 235 AF"), { read: "235 AF", back: 0 });
+    assert.deepEqual(statedReading("twenty-three years reigned in 640 AF"), {
+        read: "640 AF",
+        back: 23,
+    });
+    assert.deepEqual(statedReading("many years reigned in 640 AF"), {
+        read: "many years reigned in 640 AF",
+        back: 0,
+    });
 });
 
 test("stated-agrees reads no text without a year", () => {

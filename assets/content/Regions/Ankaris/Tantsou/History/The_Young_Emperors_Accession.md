@@ -11,7 +11,7 @@ data:
   events:
     - id: accession
       when: 637
-      stated: {calendar: clndrstrlgy, text: "Year 369 of the Sileng Dynasty"}
+      stated: {calendar: clndrstrlgy, text: "6876 GC"}
       kind: accession
       depth: region
       sources: [place-zhowen, lore-clndrstrlgy]

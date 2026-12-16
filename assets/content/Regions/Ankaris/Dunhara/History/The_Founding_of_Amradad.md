@@ -45,7 +45,7 @@ data:
         - whether the first Shebarader was ever chosen war-leader by any tribe outside his own confederation
     - id: walls
       when: 235
-      stated: {calendar: commoncal, text: "the spring of 235"}
+      stated: {calendar: commoncal, text: "the spring of 235 AF"}
       kind: raising
       depth: region
       sources: [affiliation-kngdmmrdd, place-tahrodan]

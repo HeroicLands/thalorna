@@ -24,9 +24,9 @@ data:
       depth: region
       when: -2270
       until: -1710
-      stated: {calendar: clndrstrlgy, text: "Year 1 of the Rauchai Dynasty"}
+      stated: {calendar: clndrstrlgy, text: "3970 GC"}
       summary: >-
-        The Zhazho houses put the Mandate to the Rauchai Dynasty, the first reassignment the archive records whole. The longest dynasty in the record carries the register to the coasts, unmakes a conspiracy of Wandwo against the throne, and ends when a Prince has its last Emperor killed at the year's audit.
+        The Zhazho houses put the Mandate to the Rauchai Dynasty, the first reassignment the archive records whole. The longest dynasty in the record carries the register to the coasts, unmakes a conspiracy of Wandwo against the throne, and ends when a Prince has its last Emperor killed at the year's audit. The year is Year 1 of the Rauchai Dynasty.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
@@ -35,9 +35,9 @@ data:
       depth: region
       when: -1710
       until: -1697
-      stated: {calendar: clndrstrlgy, text: "Year 1 of the Lazhwo Dynasty"}
+      stated: {calendar: clndrstrlgy, text: "4530 GC"}
       summary: >-
-        A Prince of the court takes the throne by coup after killing the last Rauchai Emperor, and his Lazhwo Dynasty reigns thirteen years while the other Princes refuse its filings. The Princes bring their armies to the capital, and the usurper's son is given Rwising.
+        A Prince of the court takes the throne by coup after killing the last Rauchai Emperor, and his Lazhwo Dynasty reigns thirteen years while the other Princes refuse its filings. The Princes bring their armies to the capital, and the usurper's son is given Rwising. The year is Year 1 of the Lazhwo Dynasty.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
@@ -46,9 +46,9 @@ data:
       depth: region
       when: -1697
       until: -1477
-      stated: {calendar: clndrstrlgy, text: "Year 1 of the Gwoleng Dynasty"}
+      stated: {calendar: clndrstrlgy, text: "4543 GC"}
       summary: >-
-        The Princes put the Mandate to the Gwoleng Dynasty, whose scholars fix the classical tongue in the forms the treatises still use. It ends when the general Kwo Daurauzho is lost in the north.
+        The Princes put the Mandate to the Gwoleng Dynasty, whose scholars fix the classical tongue in the forms the treatises still use. It ends when the general Kwo Daurauzho is lost in the north. The year is Year 1 of the Gwoleng Dynasty.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
@@ -57,9 +57,9 @@ data:
       depth: region
       when: -1477
       until: -1267
-      stated: {calendar: clndrstrlgy, text: "Year 1 of the Kwizhen Dynasty"}
+      stated: {calendar: clndrstrlgy, text: "4763 GC"}
       summary: >-
-        The Mandate passes to the Kwizhen Dynasty. Two Princes march on the capital together in its second century and quarrel at the gate, and both houses are struck from the register. It ends when the Wohou captain of the palace guard seizes the palace and the Emperor's seals.
+        The Mandate passes to the Kwizhen Dynasty. Two Princes march on the capital together in its second century and quarrel at the gate, and both houses are struck from the register. It ends when the Wohou captain of the palace guard seizes the palace and the Emperor's seals. The year is Year 1 of the Kwizhen Dynasty.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
@@ -68,9 +68,9 @@ data:
       depth: region
       when: -1267
       until: -1222
-      stated: {calendar: clndrstrlgy, text: "Year 1 of the Rindou Dynasty"}
+      stated: {calendar: clndrstrlgy, text: "4973 GC"}
       summary: >-
-        The Wohou captain of the palace guard takes the throne by coup, seizing the palace and the Emperor's seals, and his house reigns as the Rindou Dynasty, filed anew by the court's Tanchei because the record has no form for an Emperor of the Wohou. Its second Emperor is killed in his own hall by men no court names, and the Princes move the Mandate.
+        The Wohou captain of the palace guard takes the throne by coup, seizing the palace and the Emperor's seals, and his house reigns as the Rindou Dynasty, filed anew by the court's Tanchei because the record has no form for an Emperor of the Wohou. Its second Emperor is killed in his own hall by men no court names, and the Princes move the Mandate. The year is Year 1 of the Rindou Dynasty.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
@@ -79,9 +79,9 @@ data:
       depth: region
       when: -1222
       until: -992
-      stated: {calendar: clndrstrlgy, text: "Year 1 of the Lwozhi Dynasty"}
+      stated: {calendar: clndrstrlgy, text: "5018 GC"}
       summary: >-
-        The Princes put the Mandate to the Lwozhi Dynasty. In its last years silk is carried west and the first road crosses the Khazrin. It ends when the warrior-sage Lei Weiyanleng is lost in the north.
+        The Princes put the Mandate to the Lwozhi Dynasty. In its last years silk is carried west and the first road crosses the Khazrin. It ends when the warrior-sage Lei Weiyanleng is lost in the north. The year is Year 1 of the Lwozhi Dynasty.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
@@ -90,9 +90,9 @@ data:
       depth: region
       when: -992
       until: -467
-      stated: {calendar: clndrstrlgy, text: "Year 1 of the Chenghen Dynasty"}
+      stated: {calendar: clndrstrlgy, text: "5248 GC"}
       summary: >-
-        The Mandate passes to the Chenghen Dynasty, which holds it five hundred and twenty-five years; the Houweng Emperor reigns under it, and a Prince's plot in the Jade Fan Dance to seize the young Emperor fails. It ends in a war of succession between two claimants of the house that runs for a generation.
+        The Mandate passes to the Chenghen Dynasty, which holds it five hundred and twenty-five years; the Houweng Emperor reigns under it, and a Prince's plot in the Jade Fan Dance to seize the young Emperor fails. It ends in a war of succession between two claimants of the house that runs for a generation. The year is Year 1 of the Chenghen Dynasty.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
@@ -101,9 +101,9 @@ data:
       depth: region
       when: -467
       until: -367
-      stated: {calendar: clndrstrlgy, text: "Year 1 of the Tuimai Dynasty"}
+      stated: {calendar: clndrstrlgy, text: "5773 GC"}
       summary: >-
-        A Prince of the north brings the garrisons of the marches south, ends the war of succession by taking the capital and founds the Tuimai Dynasty, the one dynasty made by conquest. After floods and failed harvests the Princes move the Mandate without a battle.
+        A Prince of the north brings the garrisons of the marches south, ends the war of succession by taking the capital and founds the Tuimai Dynasty, the one dynasty made by conquest. After floods and failed harvests the Princes move the Mandate without a battle. The year is Year 1 of the Tuimai Dynasty.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
@@ -112,9 +112,9 @@ data:
       depth: region
       when: -367
       until: -167
-      stated: {calendar: clndrstrlgy, text: "Year 1 of the Leiyou Dynasty"}
+      stated: {calendar: clndrstrlgy, text: "5873 GC"}
       summary: >-
-        The Princes put the Mandate to the Leiyou Dynasty, in whose reign the island province of Jenchai breaks away. It ends when the seer-champion Shou Zhiwengmei is lost in the north.
+        The Princes put the Mandate to the Leiyou Dynasty, in whose reign the island province of Jenchai breaks away. It ends when the seer-champion Shou Zhiwengmei is lost in the north. The year is Year 1 of the Leiyou Dynasty.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
@@ -123,9 +123,9 @@ data:
       depth: region
       when: -167
       until: 39
-      stated: {calendar: clndrstrlgy, text: "Year 1 of the Chwenzhai Dynasty"}
+      stated: {calendar: clndrstrlgy, text: "6073 GC"}
       summary: >-
-        The Mandate passes to the Chwenzhai Dynasty. A Zhazho house tries to take the palace with its Wandwo in its first century and fails; a second Zhazho house tries the same and succeeds.
+        The Mandate passes to the Chwenzhai Dynasty. A Zhazho house tries to take the palace with its Wandwo in its first century and fails; a second Zhazho house tries the same and succeeds. The year is Year 1 of the Chwenzhai Dynasty.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
@@ -134,9 +134,9 @@ data:
       depth: region
       when: 39
       until: 67
-      stated: {calendar: clndrstrlgy, text: "Year 1 of the Haja Dynasty"}
+      stated: {calendar: clndrstrlgy, text: "6278 GC"}
       summary: >-
-        A Zhazho house takes the throne by coup, its Wandwo holding the bridges to the palace while its lord takes the seals, and reigns as the Haja Dynasty for twenty-eight years, accepted by neither the Princes nor the Celestial Ministers. Its last Emperor is killed in the palace, and the house is struck from the register of the living castes.
+        A Zhazho house takes the throne by coup, its Wandwo holding the bridges to the palace while its lord takes the seals, and reigns as the Haja Dynasty for twenty-eight years, accepted by neither the Princes nor the Celestial Ministers. Its last Emperor is killed in the palace, and the house is struck from the register of the living castes. The year is Year 1 of the Haja Dynasty.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
@@ -145,9 +145,9 @@ data:
       depth: region
       when: 67
       until: 269
-      stated: {calendar: clndrstrlgy, text: "Year 1 of the Jenyan Dynasty"}
+      stated: {calendar: clndrstrlgy, text: "6306 GC"}
       summary: >-
-        The Princes put the Mandate to the Jenyan Dynasty, whose first Emperors restore the registers the Haja broke. It ends when the Emperor's own champion, Dou Tuijingwo, is lost in the north.
+        The Princes put the Mandate to the Jenyan Dynasty, whose first Emperors restore the registers the Haja broke. It ends when the Emperor's own champion, Dou Tuijingwo, is lost in the north. The year is Year 1 of the Jenyan Dynasty.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
@@ -155,9 +155,9 @@ data:
       kind: accession
       depth: region
       when: 269
-      stated: {calendar: clndrstrlgy, text: "Year 1 of the Sileng Dynasty"}
+      stated: {calendar: clndrstrlgy, text: "6508 GC"}
       summary: >-
-        The Princes put the Mandate to the Sileng Dynasty, which holds its court at Zhowen and reigns to the present, past the vigor of its founding centuries. One Prince's coup fails under it.
+        The Princes put the Mandate to the Sileng Dynasty, which holds its court at Zhowen and reigns to the present, past the vigor of its founding centuries. One Prince's coup fails under it. The year is Year 1 of the Sileng Dynasty.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: ruler}]
