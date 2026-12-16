@@ -41,14 +41,14 @@ key in frontmatter, and prose is never parsed for it.
 
 | Rule                                                                                                                          | Where it lives                                                    | What enforces it                                                                                                      |
 | ----------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| One sound, one spelling, no silent letters in the common transcription, Aelwythi included                                     | `assets/content/Lore/Pronouncing_Thalorna.md`                     | The author, and `data.sounds` in each language note                                                                   |
+| One sound, one spelling, no silent letters in the common transcription, Eilwìthi included                                     | `assets/content/Lore/Pronouncing_Thalorna.md`                     | The author, and `data.sounds` in each language note                                                                   |
 | Each tongue has its own flavour: favoured sounds, endings and shapes, and what it leaves out                                  | The language note: `data.sounds` for data, its prose for the rest | The author; the owner's approval of every coinage                                                                     |
 | A word that a tongue's model language writes whole is replaced                                                                | `SOURCES` in `utils/earth-words.mjs`                              | `npm run lint:earth-words`                                                                                            |
 | A word a passage uses is in the language's lexicon first                                                                      | `data.words` in the language note                                 | `package-build lint`, on every mapped run                                                                             |
 | A name a passage uses is in the language's register first                                                                     | `data.register` in the language note                              | `package-build lint`, on every mapped run                                                                             |
 | A note lists its other names under the code of their language, and states or derives its language as `data.lang`              | `name` and `data.lang` in the note                                | `package-build lint`                                                                                                  |
 | A text is marked by what it is: `lang=` its language, `font=` its face, `map=` the rewrite into a script                      | The attribute block of a span, a `:::` block or a fence           | `package-build lint`, the site, the Foundry compile and the book                                                      |
-| A script has a common mapping note; Aelwythi also has its own orthographic mapping                                            | `assets/content/Lore/Scripts/`                                    | `package-build lint`                                                                                                  |
+| A script has a common mapping note; Eilwìthi also has its own orthographic mapping                                            | `assets/content/Lore/Scripts/`                                    | `package-build lint`                                                                                                  |
 | A mark that changes nothing is left out                                                                                       | Every script and mapping                                          | The author                                                                                                            |
 | Mood, questions and quotation are carried by words, not marks, unless a tongue's own note says its scribes use a mark         | The tongue's note                                                 | `package-build lint`: a source character outside the language inventory is an error, even if a mapping row accepts it |
 | Nothing is required to be complete: gender, plurals and verb patterns exist only where a note states them                     | The language note                                                 | No check demands a form                                                                                               |
@@ -57,7 +57,7 @@ key in frontmatter, and prose is never parsed for it.
 
 **A script is not a language.** Several tongues share one script, as many
 Earth languages share the Latin alphabet. A script's common mapping serves
-the shared transcription; Aelwythi also has an orthographic mapping for its
+the shared transcription; Eilwìthi also has an orthographic mapping for its
 own readable word spellings. Other differences
 between the tongues written in a script belong to their dictionaries. A tongue
 that borrows a script may give a glyph a different sound or meaning, and add a
@@ -77,8 +77,8 @@ Every tongue of the setting is written in roman letters by one guide,
 scripts, and the roman spelling is the transcription every reader learns once.
 
 The common rules below have the language-specific departures the guide states.
-Aelwythi follows the guide's spellings and readings, as described in
-[Aelwythi word spelling](#aelwythi-word-spelling).
+Eilwìthi follows the guide's spellings and readings, as described in
+[Eilwìthi word spelling](#eilwìthi-word-spelling).
 
 The common rules of the guide:
 
@@ -91,7 +91,7 @@ The common rules of the guide:
 - **A tongue may use less of the guide, never more.** A tongue uses some of the
   guide's sounds and spellings and leaves others aside. It reads no letter
   differently and writes no vowel pair the guide does not list, so any other
-  run of adjacent vowels is read as separate syllables in every tongue. Aelwythi
+  run of adjacent vowels is read as separate syllables in every tongue. Eilwìthi
   writes a held vowel as _aa_, _ii_ or _uu_. _bh_ is written only by a tongue
   whose own note says so.
 - **Consonants have their usual values in the reader's language**, with the guide's points: _g_
@@ -116,17 +116,17 @@ The common rules of the guide:
   first letter of a held vowel writes a rising or falling tone, and a word
   carries at most one. Nasal vowels are not written.
 
-### Aelwythi word spelling
+### Eilwìthi word spelling
 
-Aelwythi has no section of its own in the guide. Every word, including English-derived
+Eilwìthi has no section of its own in the guide. Every word, including English-derived
 vocabulary, takes its letters, vowel groups, marks and stress from the common
 rules above, so a reader who knows only the guide can say it. The language note supplies
 vocabulary, a register and a naming palette within the guide, and adds no spelling,
 sound or mark the guide lacks.
 
-Aelwythi uses the existing Semaron letters through its own orthographic
+Eilwìthi uses the existing Semaron letters through its own orthographic
 `aelwythi-semaron` map in
-`assets/content/Lore/Scripts/Eilwithi_Semaron_Encoding.md`. The Aelwythi
+`assets/content/Lore/Scripts/Eilwithi_Semaron_Encoding.md`. The Eilwìthi
 language note selects it with `data.writtenIn`, so `[Hwìdhòr goest dhau.]{.nativefont lang=aelw}`
 converts to Semaron. Without `.nativefont`, the same language tag keeps roman
 spelling. All conversion rules are executable frontmatter rows;
@@ -185,7 +185,7 @@ letter's sound changes both.
 
 **Worked example.** The guide's own words: _Kelara_ is said ke-LA-ra, and
 _Kelarán_ carries an acute because the rule would stress the middle syllable
-and the word stresses the last. The Vylari word _kàralzon_ (the kept fire)
+and the word stresses the last. The Vilari word _kàralzon_ (the kept fire)
 carries a catch, and the catch is a letter-sized part of the word, not punctuation.
 
 ### Readable beats correct
@@ -205,12 +205,12 @@ way.
   to a script or a mapping unless the owner rules that a tongue uses it. The
   ruled exception: Pirzath has quotation marks, and the tongues written in it
   use them, and the Pirzath script note describes its sentence end and imperative
-  mark. Vylari asks, commands and exclaims with an opening word, quotes with
+  mark. Vilari asks, commands and exclaims with an opening word, quotes with
   _vethor_ and emphasises with words; its only punctuation is the
   period. Its lexical catch is written with a grave vowel.
 - **Preserve the meaning of punctuation when adapting a passage.** Read each
   pause, question, exclamation and stretch of dialogue against the English and
-  the tongue's own usage. In Vylari, a comma, semicolon, colon, em dash or full
+  the tongue's own usage. In Vilari, a comma, semicolon, colon, em dash or full
   stop indicating a pause is written as a period, including pauses within a
   sentence. Use its opening words for questions and exclamations and _vethor_
   for reported speech. Check that the construction is present before removing
@@ -229,7 +229,7 @@ frontmatter under `data`. The body is for a reader and is never mined for data.
 
 A language is declared to the build in `package-build.config.yaml`, under
 `languages`, by a short name (four letters by this repository's convention, with
-`vyl` for Vylari the exception), a BCP 47 tag `art-x-<name>` and the address of
+`vyl` for Vilari the exception), a BCP 47 tag `art-x-<name>` and the address of
 its note:
 
 ```yaml
@@ -278,7 +278,7 @@ for one native pause. The declarations follow these author conventions:
 | Languages                                                                                                   | Spelling authority                                                    | Roman punctuation and numeral convention                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | ----------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Áelendi                                                                                                     | Its highland palette and phonology; the shared guide                  | No sentence punctuation in Veldikko. A hyphen joins word parts; the map does not turn it into a pause.                                                                                                                                                                                                                                                                                                                                                                                                     |
-| Aelwythi                                                                                                    | English-derived words spelled by their sound under the guide          | Period is the sole pause. A hyphen in a name writes an invisible compound boundary, so its parts' meeting letters never form a group; it is not a pause alias. Direct speech takes no quotation marks.                                                                                                                                                                                                                                                                                                     |
+| Eilwìthi                                                                                                    | English-derived words spelled by their sound under the guide          | Period is the sole pause. A hyphen in a name writes an invisible compound boundary, so its parts' meeting letters never form a group; it is not a pause alias. Direct speech takes no quotation marks.                                                                                                                                                                                                                                                                                                     |
 | Atárzadi, Dunhari, Khelathi                                                                                 | Each note's sounds and registered names; Qalezu Spelling              | Period, comma and middle dot are three distinct signs. The middle dot closes a verse unit. Hyphens join parts; Khelathi also writes its lexical catch with a straight apostrophe.                                                                                                                                                                                                                                                                                                                          |
 | Bethuan                                                                                                     | Its Helonic stock and desert loans; Bethuan Spelling                  | Period is the sentence dot. Commas and joining hyphens are unmarked in the script. `§` retains the language note's rare register-shift role.                                                                                                                                                                                                                                                                                                                                                               |
 | Bizarian, Helonic, Valtari                                                                                  | Each note's phonology and Helónika spelling                           | Period is the sentence dot. Commas and joining hyphens are unmarked; colon and semicolon are not alternative sentence dots.                                                                                                                                                                                                                                                                                                                                                                                |
@@ -289,7 +289,7 @@ for one native pause. The declarations follow these author conventions:
 | Vedyari                                                                                                     | Its two spoken registers and Vedyakshara Spelling                     | Comma is the short one-knot pause; period is the full two-knot stop. A straight apostrophe writes a lexical cut, and a hyphen joins parts. Questions and commands are carried by words.                                                                                                                                                                                                                                                                                                                    |
 | Ekpelu, Hvarn, Jurthati, Kalihari, Ki'i'chek, Nyáluban, Okharik, Osket, Sovidur, Tantsou, Taruzeli, Tellumi | Each note's palette and phonology, and the shared pronunciation guide | Common transcription uses editorial period, comma, colon, semicolon, question and exclamation marks, curly double quotation marks, parentheses, dashes, ellipsis and joining hyphen. These are reader guidance and claim no native signs. A straight apostrophe is also admitted where the language documents a catch. Ki'i'chek additionally keeps its documented curly lexical catch `’` in established names, without giving it a quotation or pause role. Tone is not added to ordinary transcription. |
 | Grukar, Nyáluban Drum-Speech                                                                                | Their notes explicitly describe no independent written words          | An empty inventory declares that lack of writing. Transcribe the drum register's spoken words under Nyáluban.                                                                                                                                                                                                                                                                                                                                                                                              |
-| Vylari                                                                                                      | Its language note and grave-vowel spelling exception                  | Period alone is punctuation. `à` is a lexical catch, not quotation.                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| Vilari                                                                                                      | Its language note and grave-vowel spelling exception                  | Period alone is punctuation. `à` is a lexical catch, not quotation.                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
 Digits `0` through `9` are explicit where a native numeral row or the common
 transcription convention supplies them. The Veldikko inventories do not add a
@@ -314,7 +314,7 @@ prose half is the note's "How the language sounds" section, which also states
 what the language leaves out. The palette follows the tongue's model language,
 its "leaves out" line included.
 
-Vylari's, as its note states it:
+Vilari's, as its note states it:
 
 ```yaml
 sounds:
@@ -326,12 +326,12 @@ sounds:
   syllables: { vowelPairs: [ai, au, oi, aa, ii, uu] }
 ```
 
-Read it as: a Vylari word may open on one of those clusters, may close on _s_,
+Read it as: a Vilari word may open on one of those clusters, may close on _s_,
 _n_, _r_ or _l_, holds at most three consonants together, stresses by the
 spelling guide's rule with an acute for an exception, and keeps the vowel pairs
 listed. The prose of the note then says the rest: "Most words have two or three
 syllables, and a word ends on a vowel or on _s_, _n_ or _r_", and, under "What
-Vylari leaves out", that it has no _kh_, _gh_ or _dh_ and no _ei_ or _eu_.
+Vilari leaves out", that it has no _kh_, _gh_ or _dh_ and no _ei_ or _eu_.
 
 The closed vocabulary of `data.sounds` is: `letters`, `edges` (`openConsonant`,
 `openCluster`, `closeConsonant`, `closeCluster`, `innerCluster`, `vowelPair`,
@@ -347,7 +347,7 @@ with the prose palette, then with a few existing words of the same tongue.
 ### 3.2 `data.words`: the lexicon
 
 Each word is one entry of `data.words`, and the language of a word is the note
-it sits on. Vylari's `ulthas` and `zalvon`:
+it sits on. Vilari's `ulthas` and `zalvon`:
 
 ```yaml
 - form: ulthas
@@ -392,7 +392,7 @@ endings for gender and number, and that its participles attach to the verb
 root. The schema has no cases, declensions, tenses, moods or irregular-verb
 tables, and no sound-change derivation.
 
-Aelwythi has an expressly defined prose register in
+Eilwìthi has an expressly defined prose register in
 `assets/content/Skills/Languages/Eilwithi_Language.md`: strict singular _dhau/dhii_,
 plural _yii/yuu_, singular present endings and finite plural _-en_, with the
 listed exceptional and modal forms. Follow its tables when writing a passage;
@@ -402,7 +402,7 @@ author guidance with usable forms in `data.words` and `variants`; it adds no
 grammar keys or automatic conjugator. It changes neither the pronunciation
 guide nor the Semaron spelling map. Definitions and commentary remain modern.
 
-Vylari states all four:
+Vilari states all four:
 
 ```yaml
 grammar:
@@ -492,14 +492,14 @@ the run's own language. See [Registering a name](#7-registering-a-name).
 
 ```yaml
 tongues:
-  - { tag: vylari, meaning: a Vylari name, language: skill-vylarilng }
+  - { tag: vylari, meaning: a Vilari name, language: skill-vylarilng }
   - { tag: kept, meaning: "a loanword kept in its source tongue's spelling, by ruling" }
   - { tag: translation, meaning: a name given in the language of these pages }
   - { tag: exonym:<tongue>, meaning: "a name another people gives, in the tongue named" }
   - tag: other:<tongue>
     meaning: "a name in another tongue of the setting, as its speakers give it"
   - { tag: other, meaning: a name in no tongue these pages name }
-  - { tag: ancient, meaning: "a letter of ancient Vylari" }
+  - { tag: ancient, meaning: "a letter of ancient Vilari" }
 ```
 
 | Tag                | Meaning                                                                                               | Checked against another register |
@@ -522,9 +522,9 @@ row uses must be declared in `data.tongues`, and a declared family tag
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `data.fields`             | The named fields that `field` on a word chooses from, each `{name, holds}`.                                                                                               |
 | `data.classModifiers`     | The modifiers a word's `class` may carry in this language (`m`, `f`, `n`).                                                                                                |
-| `data.family`             | The parent language note. A daughter reads the parent's words as its own, and the parent's parent's in turn. Grammar is not inherited. Provenzal and Tarveni name Vylari. |
+| `data.family`             | The parent language note. A daughter reads the parent's words as its own, and the parent's parent's in turn. Grammar is not inherited. Provenzal and Tarveni name Vilari. |
 | `data.core`               | `true` where the language must cover the core vocabulary. Not inherited.                                                                                                  |
-| `data.emphasis`           | `rubric`, `overline` or `words`: how the language marks a stressed word. `words` refuses stars in the language's runs. Vylari states `words`.                             |
+| `data.emphasis`           | `rubric`, `overline` or `words`: how the language marks a stressed word. `words` refuses stars in the language's runs. Vilari states `words`.                             |
 | `data.retired`            | Forms the setting does not write, each with `instead` and `why`. `{form: Murkas, instead: Pozerandi, why: a month named with an echo of an Earth god}`.                   |
 | `data.cognates`           | The form one older word takes in each language of a set, on the eldest language.                                                                                          |
 | `data.names`              | Name lists for generating names.                                                                                                                                          |
@@ -583,7 +583,7 @@ Hvarn and Nyaluban state it.
 
 **Syllables are vowel groups.** A vowel is a letter whose base is _a_, _e_, _i_,
 _o_ or _u_, and a pair that the language lists in
-`data.sounds.syllables.vowelPairs` is one syllable. Vylari lists
+`data.sounds.syllables.vowelPairs` is one syllable. Vilari lists
 `[ai, au, oi, aa, ii, uu]`, so _kaira_ has two syllables and is stressed on the
 first.
 
@@ -608,7 +608,7 @@ every coinage**, so the workflow is propose, approve, apply.
    palette, and with real words of the tongue. A word that uses a sound the
    tongue leaves out, or ends in a way the tongue never ends, is refused.
 2. **It is not an Earth collision.** An Earth collision is a **whole word of the
-   culture's own model language**. A Vylari word that is Latin, a Nordmal word
+   culture's own model language**. A Vilari word that is Latin, a Nordmal word
    that is Old Norse, a Vedyari word that is Sanskrit or Hindi is replaced. An
    overlap with any other Earth language is coincidence, and a stem or a root
    never counts, so a stem or affix written with a hyphen at either end is not
@@ -672,7 +672,7 @@ A word that is only a new regular form of an existing word (a plural, a verb
 form, an affixed form whose affix states `replaces`, an agreeing form or a
 participle) is not a coinage and is not added: the word check recognises it.
 `package-build lexicon vyl --map semaron --derived` lists the forms the
-language's rules give. Aelwythi's prose paradigms are an explicit exception:
+language's rules give. Eilwìthi's prose paradigms are an explicit exception:
 declare a needed inflected form in its existing word's `variants` when the
 word check cannot derive it. Keep the same meaning and review it against the
 language note; do not add a second headword for a regular inflection.
@@ -763,7 +763,7 @@ checked form is an `encoding.roman-spelling-invalid` error at that form.
 - **A foreign name used in this language's text** is listed as `other:<tongue>`
   (a name in another tongue as its speakers give it) or `exonym:<tongue>` (a
   name this people gives to another). **It must also be in its own language's
-  register**: the build checks it. `epistémion` is listed in Vylari as
+  register**: the build checks it. `epistémion` is listed in Vilari as
   `other:helonic`, and Helonic's register lists `Epistémion` as `helonic`; the
   check matches the two names whatever their case. The
   tag `helonic` is declared in Helonic's note with `language: skill-helonclng`,
@@ -774,11 +774,11 @@ checked form is an `encoding.roman-spelling-invalid` error at that form.
   > `` `Dunharra` is registered as `other:dunhari`, but the register of Dunhari Language (skill-dunharlng) lists no `dunhari` name `Dunharra`; correct the spelling, or register the name there first ``
 
 - **Which register a name is checked against depends on the run.** A bare name
-  in a `lang=vyl` run is checked against Vylari's register, so a Khelathi name
-  there needs the row `other:khelathi` in Vylari, and the same name in
+  in a `lang=vyl` run is checked against Vilari's register, so a Khelathi name
+  there needs the row `other:khelathi` in Vilari, and the same name in
   Khelathi's register as `khelathi`. A name in a span of its own,
   `[Meqes]{lang=khel}`, is checked against Khelathi's register alone, and
-  Vylari's needs no row for it.
+  Vilari's needs no row for it.
 - **`translation`** rows are renderings in the reader's language and never count as words of the
   tongue.
 - **Bare `other`, `kept`, `ancient` and `translation`** rows are not checked
@@ -907,7 +907,7 @@ A script is a `type: skill`, `subType: script` note under
 `assets/content/Skills/Scripts/`, whose `data.script` lists the faces it is
 drawn in, and how it marks emphasis. A mapping is a `doc` note under
 `assets/content/Lore/Scripts/`. The common mapping serves a script's shared
-transcription; Aelwythi also has an orthographic Semaron mapping.
+transcription; Eilwìthi also has an orthographic Semaron mapping.
 
 | Script         | Script note                                | Faces (`font=`)                  | Mapping (`map=`)              | Direction     |
 | -------------- | ------------------------------------------ | -------------------------------- | ----------------------------- | ------------- |
@@ -940,8 +940,8 @@ error. The chosen face must support the chosen mapping.
 
 | Language          | `writtenIn`                           | Another script a run may name                              |
 | ----------------- | ------------------------------------- | ---------------------------------------------------------- |
-| Aelwythi (`aelw`) | `aelwythi-semaron`, `semaron-kuriale` |                                                            |
-| Vylari (`vyl`)    | `semaron`, `semaron-kuriale`          |                                                            |
+| Eilwìthi (`aelw`) | `aelwythi-semaron`, `semaron-kuriale` |                                                            |
+| Vilari (`vyl`)    | `semaron`, `semaron-kuriale`          |                                                            |
 | Provenzal         | `semaron`, `semaron-kuriale`          |                                                            |
 | Tarveni           | `semaron`, `semaron-kuriale`          |                                                            |
 | Élavendri         | `semaron`, `semaron-kuriale`          |                                                            |
@@ -971,7 +971,7 @@ identified as such and name its map and font explicitly.
 
 Other tongues are written in these scripts by the same mappings: a tongue
 borrowing Semaron for the common transcription uses `map=semaron` with its
-own `lang=` and dictionary. Aelwythi uses `map=aelwythi-semaron`. A tongue
+own `lang=` and dictionary. Eilwìthi uses `map=aelwythi-semaron`. A tongue
 whose note states no `writtenIn` needs explicit native keys, including
 `.nativefont` and `lang=`, whenever it is written in a script.
 
@@ -1089,8 +1089,8 @@ request native script. `font=` and `map=` independently override its defaults.
 | Written                                                                   | What it is                                           |
 | ------------------------------------------------------------------------- | ---------------------------------------------------- |
 | `[Daimela, helthos.]{lang=en}`                                            | The reader's language in the page's font.            |
-| `[Zaron tholmeza]{lang=vyl}`                                              | Roman Vylari, checked against its dictionary.        |
-| `[Zaron tholmeza]{.nativefont lang=vyl}`                                  | Native Vylari using its configured mapping and face. |
+| `[Zaron tholmeza]{lang=vyl}`                                              | Roman Vilari, checked against its dictionary.        |
+| `[Zaron tholmeza]{.nativefont lang=vyl}`                                  | Native Vilari using its configured mapping and face. |
 | `[Zaron tholmeza]{.nativefont lang=vyl font=semaron-kuriale map=semaron}` | The same, with both overrides stated.                |
 | `[ad astra]{lang=la font=serif}`                                          | A real language's tag in the reader's serif.         |
 | `::: {.nativefont lang=… font=… map=…}` … `:::`                           | Native presentation for a passage of paragraphs.     |
@@ -1111,7 +1111,7 @@ request native script. `font=` and `map=` independently override its defaults.
    coverage check applies to the resulting characters. The source stays
    readable and diffable.
 
-**Native presentation examples.** An oath in High Vylari:
+**Native presentation examples.** An oath in High Vilari:
 
 ```markdown
 ::: {.nativefont lang=vyl}
@@ -1320,8 +1320,8 @@ From `Lore/Cultures/Vylarian/The_Walking_of_the_Line.md`:
 ```
 ````
 
-The left cell uses Vylari's configured native script. The right cell holds
-the modern reading and a separately authored roman Vylari repeat. Put
+The left cell uses Vilari's configured native script. The right cell holds
+the modern reading and a separately authored roman Vilari repeat. Put
 `.nativefont`, `lang=`, and any `font=` or `map=` overrides on the actual
 native runs. Keep language-marked links separate from adjacent prose spans,
 including their spaces and punctuation.
@@ -1572,7 +1572,7 @@ from memory produces characters that no face draws or that mean another sound.
 ## 15. The workflow for writing a passage
 
 The steps are the same for an agent and a human. The passage here is verse in
-Vylari; a prose passage skips the fence.
+Vilari; a prose passage skips the fence.
 
 1. **Read the language note.** Its frontmatter holds the lexicon (`data.words`),
    the grammar (`data.grammar`), the affixes, the sounds and the stress rule
@@ -1625,7 +1625,7 @@ U+F0213 U+F023D U+F0246 U+F0230 U+0020 U+F023D U+F023A U+F023B U+F0230 U+F0250 U
 
 `Voza` begins with the capital _V_ of the rows (U+F0213), the comma and full
 stop are the script's one point (U+F0268), and `voza` is spelled by the rows
-because no Vylari word states a native form. The _th_ of `olmathen` is the one
+because no Vilari word states a native form. The _th_ of `olmathen` is the one
 letter U+F0250.
 
 ## 16. The guards an author runs
@@ -1726,7 +1726,7 @@ Each is a real finding or a real trap.
    by the font". Add `map=`.
 4. **Typing a question mark the language does not permit.** Source character
    validation checks the language inventory before mapping, and the language asks in words.
-5. **Putting stars in a Vylari run.** Vylari marks emphasis with a word.
+5. **Putting stars in a Vilari run.** Vilari marks emphasis with a word.
 6. **Naming a face the mapping does not list.** One mismatch reports once for the
    face and again for every character that face cannot draw.
 7. **Misspelling `font=` or `map=`.** The message suggests the nearest name.
