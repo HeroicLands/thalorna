@@ -285,7 +285,7 @@ The lion possesses extraordinary raw strength and uses this to overpower opponen
 
 ### Pack Hunter
 
-Lions fight far more effectively alongside other pride members, and they can execute coordinated attacks with preternatural synchronization, communicating through subtle roars and body language.
+Lions fight far more effectively alongside other pride members, and they can execute coordinated attacks with close synchronization, communicating through subtle roars and body language.
 
 ## Attributes
 

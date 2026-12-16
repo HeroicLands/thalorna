@@ -313,7 +313,7 @@ The pterosaur can rise with warm air currents, sustaining flight for extended pe
 
 ### Predatory Vision
 
-The pterosaur's eyes are positioned laterally and forward-facing, providing monocular vision along each side while allowing binocular focus forward — essential for diving predators. It can spot movement from extraordinary distances and tracks small creatures with uncanny accuracy.
+The pterosaur's eyes are positioned laterally and forward-facing, providing monocular vision along each side while allowing binocular focus forward — essential for diving predators. It can spot movement from extraordinary distances and tracks small creatures with great accuracy.
 
 ### Bone Hollow
 

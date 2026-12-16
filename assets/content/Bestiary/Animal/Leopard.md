@@ -301,7 +301,7 @@ Despite being smaller than lions, leopards possess extraordinary strength relati
 
 ### Nocturnal Hunter
 
-The leopard's eyes are specifically adapted for low-light conditions, with a reflective layer behind the retina that amplifies available light. In the darkness where it does most of its hunting, the leopard sees clearly while its prey — including humans — is effectively blind. This sensory advantage, combined with its natural stealth, makes the leopard an almost supernaturally effective nocturnal predator.
+The leopard's eyes are specifically adapted for low-light conditions, with a reflective layer behind the retina that amplifies available light. In the darkness where it does most of its hunting, the leopard sees clearly while its prey — including humans — is effectively blind. This sensory advantage, combined with its natural stealth, makes the leopard a highly effective nocturnal predator.
 
 ## Attributes
 

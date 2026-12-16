@@ -259,7 +259,7 @@ Several coyotes take turns at a larger animal, each running in to snap and falli
 
 ### Wary Instinct
 
-The coyote notices a trap, a snare, a bait or an ambush with uncanny skill, and avoids it. It tests a strange scent before it trusts it, and does not go where it has been hurt.
+The coyote notices a trap, a snare, a bait or an ambush with great skill, and avoids it. It tests a strange scent before it trusts it, and does not go where it has been hurt.
 
 ### Chorus Voice
 

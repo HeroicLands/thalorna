@@ -482,7 +482,7 @@ Using fists, the chimp delivers powerful blows, typically to the torso, face, or
 
 Chimpanzees are not merely intelligent animals—they are calculating predators capable of complex planning, deception, and coordination. A group of chimpanzees will execute elaborate ambushes, coordinate attacks, and communicate during combat. They remember individual humans and hold grudges, planning attacks that account for known human capabilities. This intelligence makes them far more dangerous than animals relying on instinct alone.
 
-### Preternatural Strength and Climbing Ability
+### Great Strength and Climbing Ability
 
 A chimpanzee’s strength exceeds human capability by a factor of three to five, allowing them to move through forest canopy with effortless grace and inflict damage that seems impossible given their size. They can ascend vertical surfaces, swing from branch to branch with one arm while carrying additional weight, and exert force that humans cannot resist. In the trees this strength tells most—a person fighting a chimpanzee on a branch is badly placed.
 

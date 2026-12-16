@@ -251,13 +251,13 @@ The wolf's bite is designed to puncture and tear—the sharp teeth are meant to 
 
 ### Pack Coordination
 
-Multiple wolves attack simultaneously from different angles, using confusion and overwhelming numbers to isolate individual targets. The pack works with apparent telepathy, each member anticipating the actions of others.
+Multiple wolves attack simultaneously from different angles, using confusion and overwhelming numbers to isolate individual targets. The pack works as one, each member anticipating the actions of the others from long habit and constant sound and posture signals.
 
 ## Special Abilities
 
 ### Pack Tactics
 
-When hunting with other wolves, the pack gains supernatural coordination—they never hesitate or stumble over each other, they read each other's movements perfectly, and they execute tactics that isolate and overwhelm targets. A solitary wolf loses this advantage and becomes noticeably less effective.
+When hunting with other wolves, the pack gains a practiced coordination: they rarely hesitate or stumble over each other, they follow each other's posture and movement closely, and they execute tactics that isolate and overwhelm targets. A solitary wolf loses this advantage and becomes noticeably less effective.
 
 ### Endurance
 

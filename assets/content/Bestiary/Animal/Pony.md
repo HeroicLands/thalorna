@@ -301,7 +301,7 @@ Beneath the stocky frame lies extraordinary muscular development in the legs. Th
 
 ### Practical Determination
 
-The pony possesses an uncanny ability to find its way across difficult terrain, assess the safest route, and move with confidence even on uncertain ground. This contributes to its effectiveness as a pack animal and working animal in wild lands.
+The pony possesses a sure ability to find its way across difficult terrain, assess the safest route, and move with confidence even on uncertain ground. This contributes to its effectiveness as a pack animal and working animal in wild lands.
 
 ### Honest Stubbornness
 

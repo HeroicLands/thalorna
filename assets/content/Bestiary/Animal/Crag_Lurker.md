@@ -3,7 +3,7 @@ shortcode: crglrkr
 name: {full: Crag Lurker}
 type: being
 subType: creature
-description: "A horse-sized ambush spider that scales sheer cliffs in ghostly silence before striking prey in rocky, vertical terrain."
+description: "A horse-sized ambush spider that scales sheer cliffs in near silence before striking prey in rocky, vertical terrain."
 tags: [animal]
 data:
   packFolder: animals

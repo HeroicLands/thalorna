@@ -3,7 +3,7 @@ shortcode: raven
 name: {full: Raven}
 type: being
 subType: creature
-description: "A large, uncannily intelligent black bird thriving everywhere from deep wilderness to crowded cities, hovering between wild scavenger and civilized companion."
+description: "A large, very intelligent black bird thriving everywhere from deep wilderness to crowded cities, hovering between wild scavenger and civilized companion."
 tags: [animal, creature]
 data: {packFolder: animals, icon: sohl-none-icon-raven, category: animal, templatePriority: 0}
 sohl:
@@ -286,7 +286,7 @@ The raven's vision is extraordinary, allowing it to spot movement from great dis
 
 ### Complex Vocalizations
 
-The raven can produce dozens of distinct sounds, some nearly resembling human words. This capability allows sophisticated communication with other ravens and — with training or magical enhancement — potential communication with humanoids.
+The raven can produce dozens of distinct sounds, some nearly resembling human words. This capability allows sophisticated communication with other ravens, and a trained raven can learn a few human words.
 
 ### Adaptable Diet
 

@@ -3,7 +3,7 @@ shortcode: bnscrpn
 name: {full: Bone Scorpion}
 type: being
 subType: creature
-description: "A massive pale desert scorpion up to nine feet long, an ambush predator of supernatural patience that hibernates through weeks of famine."
+description: "A massive pale desert scorpion up to nine feet long, an ambush predator of long patience that hibernates through weeks of famine."
 tags: [animal]
 data:
   packFolder: animals

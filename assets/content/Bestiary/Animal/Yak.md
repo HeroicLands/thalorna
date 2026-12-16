@@ -297,7 +297,7 @@ The yak thrives at elevations that render horses useless and leave humans gaspin
 
 ### Mountain Sure-footedness
 
-Yaks navigate narrow ledge trails, loose scree, and glacial ice with a calm confidence that borders on the supernatural. Their broad, split hooves grip surfaces that defeat most other animals of their size, and their low center of gravity prevents the stumbles that make horses dangerous on mountain trails.
+Yaks navigate narrow ledge trails, loose scree, and glacial ice with a calm confidence that is hard to match. Their broad, split hooves grip surfaces that defeat most other animals of their size, and their low center of gravity prevents the stumbles that make horses dangerous on mountain trails.
 
 ### Cold Weather Fuel
 
