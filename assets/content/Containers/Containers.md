@@ -33,4 +33,4 @@ ORDER BY name.full COLLATE NOACCENT.NOCASE
 - [[doc-miscgear|Miscellaneous Gear]]: lamps, cooking gear, expedition kit and other everyday equipment.
 - [[doc-weapongear|Weapons]]: the arms of the setting.
 - [[doc-armorgear|Armor]]: protective gear and clothing.
-- [[homepage-root|The front page]]: every section of the setting.
+- [[doc-thalorna|The front page]]: every section of the setting.

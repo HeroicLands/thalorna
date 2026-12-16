@@ -76,4 +76,4 @@ ORDER BY _section = 'Other named gear', _section COLLATE NOACCENT.NOCASE,
 - [[doc-concoctiongear|Concoctions]]: simples, potions and elixirs.
 - [[doc-mysticalability|Mystical Abilities]]: magical and supernatural powers.
 - [[doc-affliction|Afflictions]]: diseases, curses, poisons and other ailments.
-- [[homepage-root|The front page]]: every section of the setting.
+- [[doc-thalorna|The front page]]: every section of the setting.

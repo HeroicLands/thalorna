@@ -39,4 +39,4 @@ ORDER BY data.category COLLATE NOCASE, name.full COLLATE NOCASE
 - [[doc-concoctiongear|Concoctions]]: potions, elixirs and simples, among them a gum for dart and arrow tips.
 - [[doc-miscgear|Miscellaneous Gear]]: everyday equipment and sundry goods.
 - [[doc-thlbestiary|Bestiary]]: the creatures of Thalorna.
-- [[homepage-root|The front page]]: every section of the setting.
+- [[doc-thalorna|The front page]]: every section of the setting.

@@ -687,8 +687,8 @@ site:
         sitenoun: world
         links:
             - {
-                  title: The World of Thalorna,
-                  url: /,
+                  title: Welcome to Thalorna,
+                  url: /doc-thalorna/,
                   text: "Every section of the setting, from the top.",
               }
 

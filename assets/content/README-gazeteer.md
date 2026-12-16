@@ -1161,7 +1161,7 @@ Its body eats through leather, cloth and wood in a few breaths.
 
 ### homepage
 
-**Voice:** A clear invitation from the setting as a whole. Orient readers to the world and offer obvious routes into its major areas and guides. Use a vivid detail or two to establish tone, then make navigation effortless. The homepage is a doorway, so its prose should not try to summarize the whole corpus.
+**Voice:** A thin landing that sends readers on. It names the setting in a sentence and links to Welcome to Thalorna, the front door, which orients readers to the world and lays out obvious routes into its major areas and guides. The homepage is a doorway, so its prose should not try to summarize the whole corpus.
 
 ### vehicle
 

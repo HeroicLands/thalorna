@@ -89,4 +89,4 @@ ORDER BY name.full COLLATE NOACCENT.NOCASE
 - [[doc-weapongear|Weapons]] and [[doc-projectilegear|Projectiles]]: the arms of the setting.
 - [[doc-armorgear|Armor]]: protective gear and clothing.
 - [[doc-miscgear|Miscellaneous Gear]]: everyday equipment and sundry goods.
-- [[homepage-root|The front page]]: every section of the setting.
+- [[doc-thalorna|The front page]]: every section of the setting.

@@ -40,4 +40,4 @@ ORDER BY _section, name.full COLLATE NOCASE
 - [[doc-concoctiongear|Concoctions]]: among them a gum for dart and arrow tips.
 - [[doc-armorgear|Armor]]: the protective gear worn against them.
 - [[doc-miscgear|Miscellaneous Gear]]: everyday equipment and sundry goods.
-- [[homepage-root|The front page]]: every section of the setting.
+- [[doc-thalorna|The front page]]: every section of the setting.

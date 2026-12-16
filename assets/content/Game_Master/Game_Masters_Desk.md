@@ -9,7 +9,7 @@ tags: [gm]
 
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-**[[homepage-root|What your players see]]**: the front page of Thalorna, which opens the setting to players.
+**[[doc-thalorna|What your players see]]**: the front page of Thalorna, which opens the setting to players.
 
 This page is for the Game Master. Its first half gathers what is written for you alone: the adventures and campaign frames, the readings of the world's unresolved mysteries, and every other note tagged as Game Master material. Its second half lists the section pages your players read, so you can move between the two.
 
@@ -83,7 +83,7 @@ ORDER BY ord, type, subType NULLS FIRST, nameSort COLLATE NOACCENT.NOCASE
 
 The section pages for players, one line each.
 
-<!-- Mirror of the homepage's Every section list, without its For Game Masters section, which points here: update both. -->
+<!-- Mirror of the Every section list on Welcome to Thalorna, without its For Game Masters section, which points here: update both. -->
 
 ### Guides
 

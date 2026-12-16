@@ -54,4 +54,4 @@ ORDER BY _section COLLATE NOACCENT.NOCASE, name.full COLLATE NOACCENT.NOCASE
 - [[doc-containergear|Containers]]: sacks, packs, chests and other carriers.
 - [[doc-miscgear|Miscellaneous Gear]]: cloth, dyes, jewelry and the rest of what a person carries or wears besides armor.
 - [[doc-concoctiongear|Concoctions]]: potions, elixirs and simples.
-- [[homepage-root|The front page]]: every section of the setting.
+- [[doc-thalorna|The front page]]: every section of the setting.
