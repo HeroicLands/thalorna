@@ -23,7 +23,7 @@ data:
 
 The World of Thalorna has four days in its year that never move. The equinoxes and solstices fall on the same dates in every year that has ever been counted, and every people counts them from a different calendar, so one morning carries several names depending on whose priest or astronomer is speaking. Beyond that shared sky the world spreads from lush subtropical regions through vast deserts to icy wastes, and each continent keeps histories and societies shaped by millennia of human and otherworldly influence.
 
-What the peoples share besides the sky is what they were left, and Thalorna's realms live on inheritances they never chose. The [[affiliation-vylarinmpr|Vilérian Empire]] holds the dragons' dead in sealed jars and has never given them back; the [[lore-khelathiclt|Khelathi]] teach that the dead are judged on the obligations they left unsettled; [[affiliation-kalihara|Kalihara]] lives, in its own account, on works its teachers left behind, and the works are failing. In the year 640 the old accounts are coming due. [[doc-thlrnpllrs|What Makes Thalorna Different]] sets out nine things that make the world strange, each with a hook, and six Adventurer's Guides to start from.
+What the peoples share besides the sky is what they were left, and Thalorna's realms live on inheritances they never chose. The [[affiliation-vylarinmpr|Vilérian Empire]] holds the dragons' dead in sealed jars; the Republic released only a share of those souls at each yearly renewal and never released the rest; the [[lore-khelathiclt|Khelathi]] teach that the dead are judged on the obligations they left unsettled; [[affiliation-kalihara|Kalihara]] lives, in its own account, on works its teachers left behind, and the works are failing. In the year 640 the old accounts are coming due. [[doc-thlrnpllrs|What Makes Thalorna Different]] sets out nine things that make the world strange, each with a hook, and six Adventurer's Guides to start from.
 
 For pantheon-to-region mapping, see [[lore-pnthnrgnlmp|Pantheon Regional Map]].
 
@@ -88,7 +88,7 @@ ORDER BY name.full COLLATE NOCASE
 
 ## Characters
 
-Thalorna is populated by warriors, scholars, rulers, rogues, priests, bards, and everyone in between—the people whose choices shape the world's ongoing history. Browse [[doc-being|Beings]], the full catalog, or discover them in context on the regions, polities, and faiths where they live.
+Thalorna is populated by warriors, scholars, rulers, rogues, priests, bards, and everyone in between: the people whose choices shape the world's ongoing history. Browse [[doc-being|Beings]], the full catalog, or discover them in context on the regions, polities, and faiths where they live.
 
 ## Creatures
 

@@ -69,7 +69,7 @@ A dragon that receives a stranger wants something from him, usually news, and an
 
 ## The Grievance
 
-The jars are the dragons' common cause and the thing they argue about most. Every dragon holds that the return was promised and refused, that the killing which followed was a crime, and that the debt stands. They disagree about what to do: some want a new bargain, some want war, some hold that the bound are lost, and a few deal with whoever pays. A dragon's stance on the return is the first thing another dragon asks of it, and the answer decides whether the two will exchange messengers again. The households carry those messages, and some of them carry their own opinions with them.
+The jars are the dragons' common cause and the thing they argue about most. Every dragon holds that the return was promised, kept only in part and then refused, that the killing which followed was a crime, and that the debt stands. They disagree about what to do: some want a new bargain, some want war, some hold that the bound are lost, and a few deal with whoever pays. A dragon's stance on the return is the first thing another dragon asks of it, and the answer decides whether the two will exchange messengers again. The households carry those messages, and some of them carry their own opinions with them.
 
 ## See Also {#see-also}
 

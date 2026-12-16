@@ -13,7 +13,7 @@ data:
       depth: world
       sources: [place-theradon2]
       summary: >-
-        A Helionite mage-warlord of Theradon kills dragons and, at the transit of death, takes their souls and binds them into sealed jars. The Republic takes Theradon in the war's early years, takes his workshop with it, and carries the jars away. A mage can catch a dragon's soul at death. While the soul remains captive, it cannot join the other dead dragons in the ancestor pool, the gathering of dead dragons in the spirit realm that the dragons call their council and their memory together. The Republic promised to return the captive souls to the pool if the dragons fought for it, and it is still holding them.
+        A Helionite mage-warlord of Theradon kills dragons and, at the transit of death, takes their souls and binds them into sealed jars. The Republic takes Theradon in the war's early years, takes his workshop with it, and carries the jars away. A mage can catch a dragon's soul at death. While the soul remains captive, it cannot join the other dead dragons in the ancestor pool, the gathering of dead dragons in the spirit realm that the dragons call their council and their memory together. The Republic promised to return the captive souls to the pool if the dragons fought for it. At each yearly renewal it released a share of the souls bound in the jars. It still holds the remaining souls in their jars.
       standing: single-source
       where:
         locus: [place-theradon2]
@@ -66,7 +66,7 @@ number and nothing else.
 Theradon is an inland town of terraced marble and old libraries, and it fell early. Nothing about the
 way it fell is remarkable, which is a large part of why nobody has ever looked closely at what left
 it. What the Republic carried out of that workshop is the reason the rest of the war went the way it
-did. The Republic offered to return the bound souls to the pool if the dragons fought its war ([[lore-thebargain|the Bargain]]), and it has never returned them.
+did. The Republic offered to return the bound souls to the pool if the dragons fought its war ([[lore-thebargain|the Bargain]]). At each yearly renewal it released a share of the souls bound in the jars. It still holds the remaining souls in their jars.
 
 ## See Also {#see-also}
 

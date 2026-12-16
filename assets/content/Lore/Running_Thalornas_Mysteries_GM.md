@@ -74,13 +74,15 @@ Keep a witness's knowledge separate from the account available to the GM. A prie
 
 ## Dragons now
 
-**Observable evidence.** Dragons are a mortal people with distinct households. Their presence disrupts human framework magic. The Republic holds jars taken at [[place-theradon2|Theradon]] and has not returned them under the bargain; dragons and their households have their own positions and obligations. The [[lore-flkdragon|Dragon Folk]] account records their belief that a dead dragon returns to an egg, a claim human records cannot confirm or refute.
+**Observable evidence.** Dragons are a mortal people with distinct households. Their presence disrupts human framework magic. The Republic still holds jars of bound dragon souls taken at [[place-theradon2|Theradon]]; dragons and their households have their own positions and obligations. The [[lore-flkdragon|Dragon Folk]] account records their belief that a dead dragon returns to an egg, a claim human records cannot confirm or refute.
 
 **Worked readings.**
 
 - **The dead can return:** an egg may quicken through the return of a dead dragon. The held jars matter to families expecting a return, and a release could change what a household hopes for. This rules out treating every hatching as unrelated to a dragon's death.
 - **The dead continue but do not return:** the jars hold the dead apart from their kind, while hatching follows another course. Returning a jar matters to the dead and their households without promising an egg will quicken. This rules out using a hatching as proof of a particular return.
 - **The journey remains unknowable:** the jars and the broken promise have practical and political weight regardless of what follows death. Different households can disagree about release and hatching without one being proven right. This rules out gaining certain knowledge of the dead solely by opening a jar.
+
+**What the bargain did.** At each yearly renewal the Republic released a share of the souls bound in the jars taken at Theradon. It still holds the remaining souls in their jars. How many, which ones and how the dragons knew are not set.
 
 **Does it drive play?** May stay open indefinitely. Choose what a named household wants and what it risks; do not give every dragon the same answer or agenda.
 

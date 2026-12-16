@@ -19,7 +19,7 @@ data:
         - affiliation-vylarinmpr
         - affiliation-panepistmm
       summary: >-
-        The Vilérian Republic takes the Helionite city-states over twenty-three years, ending with the last of them. The city-states answer the legions with their mages and the worst magical warfare western Ankaris has seen, and the Republic answers with the Dragon Riders, near whom a working turns back on the one who made it. In the year the last city falls the Senate reaches into the Epistémion, extracts its College of Arcane Philosophy, and places it under a magistracy—the Kandral—which holds the Republic's arcanists as state property, teaches nothing, publishes nothing and decides nothing.
+        The Vilérian Republic takes the Helionite city-states over twenty-three years, ending with the last of them. The city-states answer the legions with their mages and the worst magical warfare western Ankaris has seen, and the Republic answers with the Dragon Riders, near whom a working turns back on the one who made it. In the year the last city falls the Senate reaches into the Epistémion, extracts its College of Arcane Philosophy, and places it under a magistracy, the Kandral, which holds the Republic's arcanists as state property, teaches nothing, publishes nothing and decides nothing.
       standing: attested
       names:
         - name: the Kandral
@@ -67,7 +67,7 @@ data:
             In institutional terms it was a vivisection. The remaining colleges were left in place, diminished and shaken, but still functioning.
           agrees: full
       unresolved:
-        - what the Republic promised the dragons for their part in it, which is written nowhere
+        - what the Republic promised the dragons for their part in it, which is written nowhere; the one thing known is that a share of the bound souls was released at each yearly renewal
         - what the standing appropriation was keeping, which the chancery's own word for it does not say
         - who kept what the Republic took at Theradon, which no war ministry roll names
     - id: heavygrove
@@ -110,7 +110,7 @@ The last city fell in 312 BF.
 What the [[affiliation-seldan|Seldan]] (the Senate) made afterward was a _magistracy_. The
 [[affiliation-kandral|The Arcane Magistracy]] (the Kandral) held the conquered Helionite masters and, in time, every arcanist born inside
 the Republic, under an _usos_ (prefect) who changed with the year's magistracies. It had a register and a
-garrison and no doctrine. Its registered mages were state property—all but a few, who were never lent—and the rest were lent out to whoever the Senate
+garrison and no doctrine. Its registered mages were state property (all but a few, who were never lent) and the rest were lent out to whoever the Senate
 owed, and as the Republic's own last century turned violent the register became a weapon: factions
 borrowed mages from each other's _usoi_, and a man's name on the roll was a thing that could be
 sold.

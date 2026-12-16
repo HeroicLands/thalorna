@@ -3,7 +3,7 @@ shortcode: ridersdisb
 name: {full: The Lease Refused, en: [The Disbanding of the Dragon Riders]}
 type: lore
 subType: history
-description: "Around 45 BF the Republic does not renew its yearly agreement with the dragons and refuses to return the bound dragon souls it holds; the killing follows, the Dragon Riders are disbanded and the Eyrie of Arvel is sealed."
+description: "Around 45 BF the Republic does not renew its yearly agreement with the dragons and refuses to release the remaining bound dragon souls it holds; the killing follows, the Dragon Riders are disbanded and the Eyrie of Arvel is sealed."
 tags: [history, spine]
 data:
   packFolder: settinglore
@@ -12,7 +12,7 @@ data:
       kind: dissolution
       depth: world
       summary: >-
-        The Republic does not renew its standing agreement with the dragons, a term of years renewed every year. On the Arcane Order's counsel it tells the dragons the term is ended and refuses to return the jars of bound dragon souls it took at Theradon. The killing follows: many dragons die and some escape. The Dragon Riders are disbanded, the Eyrie of Arvel is sealed, and the yearly appropriation line that shows the debt is suppressed. The terms themselves were never written down. The jars are still held, and the surviving dragons and the dragon ancestor pool, where dead dragons gather, have not forgotten.
+        The Republic does not renew its standing agreement with the dragons, a term of years renewed every year. At each earlier renewal it had released a share of the souls bound in the jars taken at Theradon. On the Arcane Order's counsel it tells the dragons the term is ended and refuses to release the remaining souls and still holds their jars. The killing follows: many dragons die and some escape. The Dragon Riders are disbanded, the Eyrie of Arvel is sealed, and the yearly appropriation line that shows the debt is suppressed. The terms themselves were never written down. The jars are still held, and the surviving dragons and the dragon ancestor pool, where dead dragons gather, have not forgotten.
       standing: single-source
       where:
         locus: [place-vylariargn]
@@ -64,6 +64,7 @@ data:
           agrees: silent
       unresolved:
         - where the mounts were housed, the galleries under Arvel being rooms for men and a chest
+        - how many souls the jars still held when the term was not renewed
         - whether the ancestor pool will still receive what is held, after nearly ten centuries out of it
         - where the one binding went that was missing when the Arcane Magistracy counted its holdings again after the Therona of Alessa, the audit of 75 BF
 ---
@@ -73,13 +74,13 @@ The dragons were real. They have physical bodies. They can think and die. Their 
 A dragon cannot be threatened with its body. It can be threatened with its dead. In the early years of
 [[lore-helionscnq|the Helionite war]] a mage-warlord killed dragons and took their souls at the transit of death, the passage of a soul from the body to the spirit realm. He bound them into sealed jars, and the Republic took his workshop when it took his city and found the jars ([[lore-dragondead|The Dragon Dead at Theradon]]). A dragon's soul belongs in the dragon ancestor pool: the gathering of dead dragons in the spirit realm, which the dragons call their council and their memory together. A bound soul cannot reach it. The Republic offered to return the bound souls to the pool, and in exchange the dragons fought its war.
 
-[[lore-thebargain|The agreement]] ran as a _term of years, renewed every year_, and outlasted the war. That is why the
+[[lore-thebargain|The agreement]] ran as a _term of years, renewed every year_, and outlasted the war. At each renewal the Republic released a share of the souls bound in the jars taken at Theradon. That is why the
 [Dragon Riders]{.name data-type="affiliation"} stayed a standing corps for nearly three centuries. It is also why a
 Republican magistrate renewed a standing appropriation every year for the keeping of a thing his
 docket named only by a number. The chancery put a false description on the line so that nobody would
 query it, and that line is the only written trace of the agreement.
 
-Then the Republic let the term lapse and refused to return the bound souls, and the killing followed. The Republic still owes the dragons their dead, and it still holds the jars. It suppressed the yearly entries, because they are the evidence of that debt.
+Then the Republic let the term lapse and refused to release the remaining souls, and the killing followed. The Republic still holds those souls in their jars, and it still owes the dragons their release. It suppressed the yearly entries, because they are the evidence of that debt.
 
 Others explain the missing records differently. The Helionite academies teach that there were no dragons, and the [[lore-aelendnppl|Áelendan peoples]] say the mounts were drakes that men called dragons.
 
