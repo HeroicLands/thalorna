@@ -39,6 +39,7 @@ data:
   territorial_population: {actual: 17000}
   settlements:
     - settlement: Laidhoban
+      shortcode: laidhoban
       polity: affiliation-lonagar
       location: place-nordmoor
       type: village
@@ -48,7 +49,11 @@ data:
       population: {actual: 600}
       market: local
       notes: "Fog glen. The fold of the largest inlet, below the headland where the shamans keep the midwinter gathering inside the ring of stones."
+      lat: null
+      long: null
+      tributeTo: null
     - settlement: Olban
+      shortcode: olban
       polity: affiliation-lonagar
       location: place-nordmoor
       type: village
@@ -58,7 +63,11 @@ data:
       population: {actual: 400}
       market: local
       notes: "Sun glen. The fold of the easternmost inlet, nearest the Nordfells, where the jarls' ships burned the clan's skin boats on its strand."
+      lat: null
+      long: null
+      tributeTo: null
     - settlement: Sorlek
+      shortcode: sorlek
       polity: affiliation-lonagar
       location: place-nordmoor
       type: village
@@ -68,7 +77,11 @@ data:
       population: {actual: 450}
       market: local
       notes: "Salt fish. A fold on one of the western inlets the jarls' ships have not reached, whose clan still trades with the coasters that come round the western cape."
+      lat: null
+      long: null
+      tributeTo: null
     - settlement: Rosgel
+      shortcode: rosgel
       polity: affiliation-lonagar
       location: place-nordmoor
       type: encampment
@@ -78,6 +91,779 @@ data:
       population: {actual: 60}
       market: subsistence
       notes: "Sheep pasture. The turf shelters on the moor above a fold, where the clan's young keep the sheep and black cattle through the summer."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Sketban
+      shortcode: sketban
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 320}
+      market: local
+      notes: "Sand Glen. The wooded fold of a clan, running down through the moor to an inlet, whose war-chief makes the clan's bargains with the coasters."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Sasoban
+      shortcode: sasoban
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 350}
+      market: local
+      notes: "Shore Glen. A wooded fold on one of the northern inlets, whose clan fishes the inlet and herds the moor above."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Kesoban
+      shortcode: kesoban
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 590}
+      market: local
+      notes: "Boat Glen. A clan's fold running down through the moor to an inlet, where the clan keeps its strand of skin boats."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Shedkel
+      shortcode: shedkel
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 690}
+      market: local
+      notes: "Dry Wood. A wooded fold of a clan above its inlet, whose clan keeps its skin boats on the strand."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Baigros
+      shortcode: baigros
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 570}
+      market: local
+      notes: "Lake Moor. The fold of a clan running down through the moor to an inlet, whose shaman reads the fog for the boats."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Hebkod
+      shortcode: hebkod
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 670}
+      market: local
+      notes: "Wet Stream. A clan's fold on one of the northern inlets, whose trading place above the tide meets the coasters."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Konkod
+      shortcode: konkod
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 560}
+      market: local
+      notes: "Dog Stream. A clan's fold on a rocky inlet of the northern coast, where the clan keeps its strand of skin boats."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Oseros
+      shortcode: oseros
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 690}
+      market: local
+      notes: "Red Moor. A wooded fold on the cliff coast, whose war-chief makes the clan's bargains with the coasters."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Gronkod
+      shortcode: gronkod
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 540}
+      market: local
+      notes: "Herd Stream. A wooded fold above a rocky inlet, whose shaman reads the fog for the boats."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Mendag
+      shortcode: mendag
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 570}
+      market: local
+      notes: "Black Cave. The fold of a clan on one of the northern inlets, whose clan fishes the inlet and herds the moor above."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Ousros
+      shortcode: ousros
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 500}
+      market: local
+      notes: "Sky Moor. The fold of a clan on the cliff coast, whose trading place above the tide meets the coasters."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Borkod
+      shortcode: borkod
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 620}
+      market: local
+      notes: "Sea Stream. A wooded fold running down through the moor to an inlet, whose clan keeps its skin boats on the strand."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Sailkod
+      shortcode: sailkod
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 270}
+      market: local
+      notes: "Grass Stream. A clan's fold above a rocky inlet, whose clan keeps its skin boats on the strand."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Slourad
+      shortcode: slourad
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 580}
+      market: local
+      notes: "Wind Stead. A clan's fold on the cliff coast, whose shaman reads the fog for the boats."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Skarlek
+      shortcode: skarlek
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 130}
+      market: local
+      notes: "Horse Fish. A strand of skin boats below a clan's fold, where the coasters' masters bargain with the war-chief."
+      lat: null
+      long: null
+      tributeTo: kesoban
+    - settlement: Kodsas
+      shortcode: kodsas
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 120}
+      market: local
+      notes: "Stream Shore. A strand of skin boats above the tide, whose boats fish the inlet."
+      lat: null
+      long: null
+      tributeTo: sketban
+    - settlement: Rodlek
+      shortcode: rodlek
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 130}
+      market: local
+      notes: "Blood Fish. The trading strand below a clan's fold, where wool, hides and salted fish are stacked above the tide."
+      lat: null
+      long: null
+      tributeTo: oseros
+    - settlement: Sheglek
+      shortcode: sheglek
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 140}
+      market: local
+      notes: "Bright Fish. The trading strand of an inlet, where the coasters put in with salt, iron and cloth."
+      lat: null
+      long: null
+      tributeTo: konkod
+    - settlement: Grilek
+      shortcode: grilek
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 130}
+      market: local
+      notes: "Yellow Fish. The trading strand above the tide, whose boats are hauled above the tide each night."
+      lat: null
+      long: null
+      tributeTo: shedkel
+    - settlement: Toblek
+      shortcode: toblek
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 130}
+      market: local
+      notes: "Brown Fish. A strand of skin boats of an inlet, where the coasters put in with salt, iron and cloth."
+      lat: null
+      long: null
+      tributeTo: sailkod
+    - settlement: Negsas
+      shortcode: negsas
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 140}
+      market: local
+      notes: "White Shore. The trading strand at the foot of a fold, whose boats fish the inlet."
+      lat: null
+      long: null
+      tributeTo: slourad
+    - settlement: Kroslek
+      shortcode: kroslek
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 150}
+      market: local
+      notes: "Raid Fish. A trading strand above the tide, where the coasters' masters bargain with the war-chief."
+      lat: null
+      long: null
+      tributeTo: sasoban
+    - settlement: Daglek
+      shortcode: daglek
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 100}
+      market: local
+      notes: "Cave Fish. The strand where a clan hauls out its skin boats, where wool, hides and salted fish are stacked above the tide."
+      lat: null
+      long: null
+      tributeTo: ousros
+    - settlement: Brolek
+      shortcode: brolek
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 140}
+      market: local
+      notes: "Rain Fish. A strand of skin boats at the foot of a fold, whose boats are hauled above the tide each night."
+      lat: null
+      long: null
+      tributeTo: borkod
+    - settlement: Grakdag
+      shortcode: grakdag
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 55}
+      market: subsistence
+      notes: "Stone Cave. Turf shelters on the heather above an inlet, whose herders keep the lambs close to the huts."
+      lat: null
+      long: null
+      tributeTo: hebkod
+    - settlement: Dregol
+      shortcode: dregol
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 56}
+      market: subsistence
+      notes: "Green Field. A herders' camp of turf huts on the heather above an inlet, whose young herders watch the black cattle."
+      lat: null
+      long: null
+      tributeTo: baigros
+    - settlement: Greldag
+      shortcode: greldag
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 53}
+      market: subsistence
+      notes: "Moon Cave. Turf huts on the moor above a clan's fold, whose turf walls are rebuilt each summer."
+      lat: null
+      long: null
+      tributeTo: mendag
+    - settlement: Sasmour
+      shortcode: sasmour
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 56}
+      market: subsistence
+      notes: "Shore Mountain. A herders' camp of turf huts on the moor behind a fold, which stands empty through the winter fogs."
+      lat: null
+      long: null
+      tributeTo: gronkod
+    - settlement: Osegrak
+      shortcode: osegrak
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 50}
+      market: subsistence
+      notes: "Red Stone. A summer herding camp of turf huts on the moor, where the sheep are folded at night."
+      lat: null
+      long: null
+      tributeTo: kesoban
+    - settlement: Sailmour
+      shortcode: sailmour
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 29}
+      market: subsistence
+      notes: "Grass Mountain. A herders' camp of turf huts above a clan's fold, whose herders keep the lambs close to the huts."
+      lat: null
+      long: null
+      tributeTo: sketban
+    - settlement: Krosmour
+      shortcode: krosmour
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 30}
+      market: subsistence
+      notes: "Raid Mountain. A moor camp of a fold's young herders, where the sheep are folded at night."
+      lat: null
+      long: null
+      tributeTo: oseros
+    - settlement: Grongrak
+      shortcode: grongrak
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 55}
+      market: subsistence
+      notes: "Herd Stone. Turf shelters on the moor behind a fold, whose young herders watch the black cattle."
+      lat: null
+      long: null
+      tributeTo: konkod
+    - settlement: Grigrak
+      shortcode: grigrak
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 55}
+      market: subsistence
+      notes: "Yellow Stone. Turf shelters above a clan's fold, whose turf walls are rebuilt each summer."
+      lat: null
+      long: null
+      tributeTo: shedkel
+    - settlement: Ousdag
+      shortcode: ousdag
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 50}
+      market: subsistence
+      notes: "Sky Cave. Turf shelters on the heather above an inlet, which stands empty through the winter fogs."
+      lat: null
+      long: null
+      tributeTo: sailkod
+    - settlement: Grakmour
+      shortcode: grakmour
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 27}
+      market: subsistence
+      notes: "Stone Mountain. A herders' camp of turf huts above a clan's fold, which stands empty through the winter fogs."
+      lat: null
+      long: null
+      tributeTo: slourad
+    - settlement: Laidhdag
+      shortcode: laidhdag
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 25}
+      market: subsistence
+      notes: "Fog Cave. A moor camp of a fold's young herders, whose herders keep the lambs close to the huts."
+      lat: null
+      long: null
+      tributeTo: sasoban
+    - settlement: Keksas
+      shortcode: keksas
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 96}
+      market: local
+      notes: "Storm Shore. A cliff-top hamlet of fowlers, whose people fowl the cliffs harder since the coasters stopped coming."
+      lat: null
+      long: null
+      tributeTo: ousros
+    - settlement: Sedsas
+      shortcode: sedsas
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 61}
+      market: local
+      notes: "River Shore. A cliff-top hamlet on the cliffs, whose fowlers work the cliffs on ropes."
+      lat: null
+      long: null
+      tributeTo: borkod
+    - settlement: Moulek
+      shortcode: moulek
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 94}
+      market: local
+      notes: "Mountain Fish. A fowlers' hamlet on the cliffs, whose fowlers dry their catch above the tide."
+      lat: null
+      long: null
+      tributeTo: hebkod
+    - settlement: Lorsas
+      shortcode: lorsas
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 71}
+      market: local
+      notes: "Ring Shore. A fowlers' hamlet above the sea caves, whose fowlers keep clear of the sea caves where the Grukar nest."
+      lat: null
+      long: null
+      tributeTo: baigros
+    - settlement: Gobsas
+      shortcode: gobsas
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 62}
+      market: local
+      notes: "Gray Shore. A cliff-top hamlet above the sea caves, whose people fowl the cliffs harder since the coasters stopped coming."
+      lat: null
+      long: null
+      tributeTo: mendag
+    - settlement: Mented
+      shortcode: mented
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 150}
+      market: local
+      notes: "Black House. A hamlet in the wood of a sheltered fold, whose herders run sheep on the moor above."
+      lat: null
+      long: null
+      tributeTo: gronkod
+    - settlement: Baigkel
+      shortcode: baigkel
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 140}
+      market: local
+      notes: "Lake Wood. A woodcutters' hamlet in the wood of a sheltered fold, whose wood is the fold's only timber."
+      lat: null
+      long: null
+      tributeTo: kesoban
+    - settlement: Negkod
+      shortcode: negkod
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 140}
+      market: local
+      notes: "White Stream. A woodcutters' hamlet where a fold's wood ends, whose people cut wood for the clan's skin boats."
+      lat: null
+      long: null
+      tributeTo: sketban
+    - settlement: Hebrad
+      shortcode: hebrad
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 120}
+      market: local
+      notes: "Wet Stead. A hamlet where a fold's wood ends, which lies a short walk below the moor."
+      lat: null
+      long: null
+      tributeTo: oseros
+    - settlement: Sketkel
+      shortcode: sketkel
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 87}
+      market: local
+      notes: "Sand Wood. A hamlet under the trees of a fold, whose wood is the fold's only timber."
+      lat: null
+      long: null
+      tributeTo: konkod
+    - settlement: Shegkod
+      shortcode: shegkod
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 130}
+      market: local
+      notes: "Bright Stream. A hamlet of a clan's fold under the trees, whose herders run sheep on the moor above."
+      lat: null
+      long: null
+      tributeTo: shedkel
+    - settlement: Rodkod
+      shortcode: rodkod
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 320}
+      market: local
+      notes: "Blood Stream. A western fold on the cape's inlets, which the jarls' ships have not reached."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Grelkod
+      shortcode: grelkod
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 560}
+      market: local
+      notes: "Moon Stream. A western fold on one of the western inlets, whose boats trade with the coasters that still come."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Sasdag
+      shortcode: sasdag
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 360}
+      market: local
+      notes: "Shore Cave. A fold beyond the cliffs of the cape, whose clan keeps out of the war with the jarls."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Grondag
+      shortcode: grondag
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 580}
+      market: local
+      notes: "Herd Cave. A fold of the western cape, where the clan trades with the few coasters that still round the western cape."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Sketgol
+      shortcode: sketgol
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 270}
+      market: local
+      notes: "Sand Field. A western fold beyond the cliffs of the cape, where the clan trades with the few coasters that still round the western cape."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Baigrad
+      shortcode: baigrad
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 550}
+      market: local
+      notes: "Lake Stead. A fold on the cape's inlets, whose boats trade with the coasters that still come."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Sailrad
+      shortcode: sailrad
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 330}
+      market: local
+      notes: "Grass Stead. A western fold where the fog is thickest, whose clan keeps out of the war with the jarls."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Laidhros
+      shortcode: laidhros
+      polity: affiliation-lonagar
+      location: place-nordmoor
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its clan"
+      population: {actual: 310}
+      market: local
+      notes: "Fog Moor. A fold where the fog is thickest, which the jarls' ships have not reached."
+      lat: null
+      long: null
+      tributeTo: null
   economy: []
   lore: [humanflk]
   parents: []

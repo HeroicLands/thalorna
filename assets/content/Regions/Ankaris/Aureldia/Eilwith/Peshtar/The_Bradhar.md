@@ -39,6 +39,7 @@ data:
   territorial_population: {actual: 24000}
   settlements:
     - settlement: Sedloban
+      shortcode: sedloban
       polity: affiliation-bradhar
       location: place-highwood
       type: village
@@ -48,7 +49,11 @@ data:
       population: {actual: 600}
       market: local
       notes: "River glen. The winter glen of a river clan nearest Kaermauth, whose people trade their cattle for salt and iron with the merchant houses' factors at the forest edge."
+      lat: null
+      long: null
+      tributeTo: null
     - settlement: Garloban
+      shortcode: garloban
       polity: affiliation-bradhar
       location: place-highwood
       type: village
@@ -58,7 +63,11 @@ data:
       population: {actual: 450}
       market: local
       notes: "Cattle glen. A river clan's glen where the cattle winter, whose lower end the legion's patrols burned in the summer of 639."
+      lat: null
+      long: null
+      tributeTo: null
     - settlement: Skelros
+      shortcode: skelros
       polity: affiliation-bradhar
       location: place-highwood
       type: hamlet
@@ -68,7 +77,11 @@ data:
       population: {actual: 90}
       market: local
       notes: "Snow moor. A hill clan's steading at the edge of the high moor, whose flocks the Grukar of the Mossglen nest raid."
+      lat: null
+      long: null
+      tributeTo: null
     - settlement: Lourgel
+      shortcode: lourgel
       polity: affiliation-bradhar
       location: place-highwood
       type: encampment
@@ -78,6 +91,1269 @@ data:
       population: {actual: 80}
       market: subsistence
       notes: "Mare pasture. The summer camp of a hill clan on the open heights above the pines, where its mares and foals run in bands."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Hebloban
+      shortcode: hebloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 480}
+      market: local
+      notes: "Wet Glen. The winter glen of a river clan in the lower glens, whose river runs cold from the Haiwùd."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Ousoban
+      shortcode: ousoban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 470}
+      market: local
+      notes: "Sky Glen. A glen village of a river clan above the burned ground, whose people trade cattle for salt and iron with the merchant houses' factors."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Tosloban
+      shortcode: tosloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 530}
+      market: local
+      notes: "Dark Glen. A cattle glen of a river clan on the way down to Kaermauth, whose clan has not sent its fighters to the War-Leader."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Konoban
+      shortcode: konoban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 350}
+      market: local
+      notes: "Dog Glen. A cattle glen of a river clan above the burned ground, whose cattle winter in the shelter of the glen."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Oseloban
+      shortcode: oseloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 340}
+      market: local
+      notes: "Red Glen. A cattle glen of a river clan near the forest edge, whose clan lives by the trade at the forest edge."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Geloban
+      shortcode: geloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 580}
+      market: local
+      notes: "Pasture Glen. A glen village of a river clan in the lower glens, whose clan keeps to its glen when the legion's patrols pass."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Ardoban
+      shortcode: ardoban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 350}
+      market: local
+      notes: "Deer Glen. A glen village of a river clan on the way down to Kaermauth, whose shaman keeps the clan's quarrels and its claims to ground."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Rodloban
+      shortcode: rodloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 400}
+      market: local
+      notes: "Blood Glen. The winter glen of a river clan on the way down to Kaermauth, whose clan sells cattle to the merchant houses' factors."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Sailban
+      shortcode: sailban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 340}
+      market: local
+      notes: "Grass Glen. A glen village of a river clan near the forest edge, whose clan has not sent its fighters to the War-Leader."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Goboban
+      shortcode: goboban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 570}
+      market: local
+      notes: "Gray Glen. A cattle glen of a river clan in the lower glens, whose cattle winter in the shelter of the glen."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Dagloban
+      shortcode: dagloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 720}
+      market: local
+      notes: "Cave Glen. A glen village of a hill clan below the high moor, whose mares and foals run in bands above the pines."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Skaroban
+      shortcode: skaroban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 370}
+      market: local
+      notes: "Horse Glen. The winter quarters of a hill clan under the pines, whose cold river runs through a steep glen."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Dreoban
+      shortcode: dreoban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 330}
+      market: local
+      notes: "Green Glen. A clan village of a hill clan above the river glens, whose hunters and herdsmen go up to the moor each summer."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Rouoban
+      shortcode: rouoban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 470}
+      market: local
+      notes: "Star Glen. The winter quarters of a hill clan above the river glens, whose war-chief answers to the War-Leader in war."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Broloban
+      shortcode: broloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 370}
+      market: local
+      notes: "Rain Glen. A clan village of a hill clan below the high moor, whose clan sends its war-chief to the stone circle."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Negoban
+      shortcode: negoban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 670}
+      market: local
+      notes: "White Glen. A glen village of a hill clan above the river glens, whose households keep sheep and goats behind the horses."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Krosoban
+      shortcode: krosoban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 710}
+      market: local
+      notes: "Raid Glen. The winter quarters of a hill clan in the granite glens, whose shaman holds Vharoth, the hunter of the high moor, first of the gods."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Shegloban
+      shortcode: shegloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 430}
+      market: local
+      notes: "Bright Glen. The winter glen of a hill clan below the high moor, whose shaman keeps the clan's rites at the stone circle."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Kekloban
+      shortcode: kekloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 410}
+      market: local
+      notes: "Storm Glen. The winter glen of a hill clan above the river glens, whose mares run on the heights above."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Shedoban
+      shortcode: shedoban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 340}
+      market: local
+      notes: "Dry Glen. The winter glen of a hill clan under the pines, whose clan reckons its standing in mares."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Dokoban
+      shortcode: dokoban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 380}
+      market: local
+      notes: "Ice Glen. A glen village of a hill clan in the granite glens, whose people hunt deer and boar from the saddle on the moor."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Kouloban
+      shortcode: kouloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 720}
+      market: local
+      notes: "Tree Glen. The winter glen of a hill clan on the sheltered side of a ridge, whose shaman keeps the clan's rites at the stone circle."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Sorloban
+      shortcode: sorloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 550}
+      market: local
+      notes: "Salt Glen. A clan village of a hill clan on the sheltered side of a ridge, whose war-chief answers to the War-Leader in war."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Menloban
+      shortcode: menloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 390}
+      market: local
+      notes: "Black Glen. The winter quarters of a hill clan on the sheltered side of a ridge, whose cold river runs through a steep glen."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Grelban
+      shortcode: grelban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 380}
+      market: local
+      notes: "Moon Glen. A glen village of a hill clan under the pines, whose clan reckons its standing in mares."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Oskoban
+      shortcode: oskoban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 370}
+      market: local
+      notes: "Sheep Glen. The winter glen of a hill clan in the granite glens, whose people hunt deer and boar from the saddle on the moor."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Skoloban
+      shortcode: skoloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 360}
+      market: local
+      notes: "Fruit Glen. The winter quarters of a hill clan below the high moor, whose hunters and herdsmen go up to the moor each summer."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Rosban
+      shortcode: rosban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 380}
+      market: local
+      notes: "Moor Glen. A clan village of a hill clan under the pines, whose mares run on the heights above."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Griloban
+      shortcode: griloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 470}
+      market: local
+      notes: "Yellow Glen. A clan village of a hill clan in the granite glens, whose shaman holds Vharoth, the hunter of the high moor, first of the gods."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Gotloban
+      shortcode: gotloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 550}
+      market: local
+      notes: "Flower Glen. A glen village of a hill clan on the sheltered side of a ridge, whose mares and foals run in bands above the pines."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Gronloban
+      shortcode: gronloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 310}
+      market: local
+      notes: "Herd Glen. A glen village of a hill clan's winter quarters, whose clan sends its war-chief to the stone circle."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Louroban
+      shortcode: louroban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 370}
+      market: local
+      notes: "Mare Glen. The winter glen of a hill clan on the sheltered side of a ridge, whose households keep sheep and goats behind the horses."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Mougel
+      shortcode: mougel
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 310}
+      market: local
+      notes: "Mountain Pasture. The winter glen of a hill clan under the pines, whose shaman holds Vharoth, the hunter of the high moor, first of the gods."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Tobdag
+      shortcode: tobdag
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 440}
+      market: local
+      notes: "Brown Cave. A clan village of a hill clan in the granite glens, whose war-chief answers to the War-Leader in war."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Agkod
+      shortcode: agkod
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 330}
+      market: local
+      notes: "Fire Stream. A glen village of a hill clan in the granite glens, whose cold river runs through a steep glen."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Drokel
+      shortcode: drokel
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 320}
+      market: local
+      notes: "Clan Wood. The winter glen of a hill clan above the river glens, whose shaman keeps the clan's rites at the stone circle."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Loukod
+      shortcode: loukod
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 540}
+      market: local
+      notes: "Bird Stream. The winter quarters of a hill clan above the river glens, whose hunters and herdsmen go up to the moor each summer."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Kodkel
+      shortcode: kodkel
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 340}
+      market: local
+      notes: "Stream Wood. A glen village of a hill clan above the river glens, whose mares run on the heights above."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Nokloban
+      shortcode: nokloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 110}
+      market: local
+      notes: "Night Glen. A river clan's hamlet by the forest edge, where the clan's cattle are held for the traders."
+      lat: null
+      long: null
+      tributeTo: geloban
+    - settlement: Slouoban
+      shortcode: slouoban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 66}
+      market: local
+      notes: "Wind Glen. A river clan's hamlet at the forest edge, whose people cut the glen's winter hay."
+      lat: null
+      long: null
+      tributeTo: rodloban
+    - settlement: Laidhrad
+      shortcode: laidhrad
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 120}
+      market: local
+      notes: "Fog Stead. A cattle hamlet at the mouth of a river glen, which lies a short walk from the burned ground."
+      lat: null
+      long: null
+      tributeTo: oseloban
+    - settlement: Lorted
+      shortcode: lorted
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 63}
+      market: local
+      notes: "Ring House. A cattle hamlet above the burned ground, whose herdsmen drive cattle to the forest edge to trade."
+      lat: null
+      long: null
+      tributeTo: tosloban
+    - settlement: Gronrad
+      shortcode: gronrad
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 77}
+      market: local
+      notes: "Herd Stead. A cattle hamlet where a glen meets the forest, whose people cut the glen's winter hay."
+      lat: null
+      long: null
+      tributeTo: goboban
+    - settlement: Baigban
+      shortcode: baigban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 120}
+      market: local
+      notes: "Lake Glen. A hamlet of a river clan at the forest edge, whose herdsmen drive cattle to the forest edge to trade."
+      lat: null
+      long: null
+      tributeTo: konoban
+    - settlement: Baroban
+      shortcode: baroban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 91}
+      market: local
+      notes: "Pig Glen. A cattle hamlet at the forest edge, where the clan's cattle are held for the traders."
+      lat: null
+      long: null
+      tributeTo: ardoban
+    - settlement: Kelted
+      shortcode: kelted
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 77}
+      market: local
+      notes: "Wood House. A river clan's hamlet where a glen meets the forest, which lies a short walk from the burned ground."
+      lat: null
+      long: null
+      tributeTo: ousoban
+    - settlement: Grakloban
+      shortcode: grakloban
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 120}
+      market: local
+      notes: "Stone Glen. A river clan's hamlet above the burned ground, whose herdsmen drive cattle to the forest edge to trade."
+      lat: null
+      long: null
+      tributeTo: hebloban
+    - settlement: Golted
+      shortcode: golted
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its river clan"
+      population: {actual: 74}
+      market: local
+      notes: "Field House. A river clan's hamlet at the forest edge, where the clan's cattle are held for the traders."
+      lat: null
+      long: null
+      tributeTo: sailban
+    - settlement: Olmour
+      shortcode: olmour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 87}
+      market: local
+      notes: "Sun Mountain. A sheep and goat hamlet at the edge of the high moor, whose mares winter in the shelter of the nearest glen."
+      lat: null
+      long: null
+      tributeTo: grelban
+    - settlement: Sedgol
+      shortcode: sedgol
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 94}
+      market: local
+      notes: "River Field. A sheep and goat hamlet above the pines, whose herdsmen take sheep and goats up to the heather in summer."
+      lat: null
+      long: null
+      tributeTo: rouoban
+    - settlement: Laidhmour
+      shortcode: laidhmour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 100}
+      market: local
+      notes: "Fog Mountain. A high hamlet at the edge of the high moor, whose people keep goats beside the sheep."
+      lat: null
+      long: null
+      tributeTo: drokel
+    - settlement: Baigdag
+      shortcode: baigdag
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 99}
+      market: local
+      notes: "Lake Cave. A steading at the edge of the high moor, whose clan keeps its mares on the heights above."
+      lat: null
+      long: null
+      tributeTo: skoloban
+    - settlement: Skelmour
+      shortcode: skelmour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 100}
+      market: local
+      notes: "Snow Mountain. A hill clan's steading below the snow line, which the winter snow cuts off from the glens below."
+      lat: null
+      long: null
+      tributeTo: negoban
+    - settlement: Osemour
+      shortcode: osemour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 98}
+      market: local
+      notes: "Red Mountain. A hill clan's steading above the pines, whose mares winter in the shelter of the nearest glen."
+      lat: null
+      long: null
+      tributeTo: dagloban
+    - settlement: Dremour
+      shortcode: dremour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 120}
+      market: local
+      notes: "Green Mountain. A high hamlet above the pines, which the winter snow cuts off from the glens below."
+      lat: null
+      long: null
+      tributeTo: gronloban
+    - settlement: Koumour
+      shortcode: koumour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 90}
+      market: local
+      notes: "Tree Mountain. A sheep and goat steading on the moor's edge, whose people keep goats beside the sheep."
+      lat: null
+      long: null
+      tributeTo: kekloban
+    - settlement: Grelmour
+      shortcode: grelmour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 89}
+      market: local
+      notes: "Moon Mountain. A high hamlet below the snow line, whose clan keeps its mares on the heights above."
+      lat: null
+      long: null
+      tributeTo: krosoban
+    - settlement: Krosdag
+      shortcode: krosdag
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 98}
+      market: local
+      notes: "Raid Cave. A sheep and goat hamlet below the snow line, whose herdsmen take sheep and goats up to the heather in summer."
+      lat: null
+      long: null
+      tributeTo: louroban
+    - settlement: Kodted
+      shortcode: kodted
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 95}
+      market: local
+      notes: "Stream House. A high steading of a hill clan, snowbound in winter, whose people keep goats beside the sheep."
+      lat: null
+      long: null
+      tributeTo: tobdag
+    - settlement: Garmour
+      shortcode: garmour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 81}
+      market: local
+      notes: "Cattle Mountain. A high hamlet at the edge of the high moor, which the winter snow cuts off from the glens below."
+      lat: null
+      long: null
+      tributeTo: gotloban
+    - settlement: Negros
+      shortcode: negros
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 92}
+      market: local
+      notes: "White Moor. A sheep and goat hamlet below the snow line, whose clan keeps its mares on the heights above."
+      lat: null
+      long: null
+      tributeTo: skaroban
+    - settlement: Gridag
+      shortcode: gridag
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 130}
+      market: local
+      notes: "Yellow Cave. A sheep and goat steading on the moor's edge, whose herdsmen take sheep and goats up to the heather in summer."
+      lat: null
+      long: null
+      tributeTo: shegloban
+    - settlement: Sloumour
+      shortcode: sloumour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 41}
+      market: subsistence
+      notes: "Wind Mountain. A herders' camp where a clan's mares run in the open, which is struck and left empty at the first snow."
+      lat: null
+      long: null
+      tributeTo: dokoban
+    - settlement: Hebmour
+      shortcode: hebmour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 30}
+      market: subsistence
+      notes: "Wet Mountain. A horse camp of a hill clan above the pines, whose hill clan returns to its steading before the winter."
+      lat: null
+      long: null
+      tributeTo: dreoban
+    - settlement: Brogel
+      shortcode: brogel
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 22}
+      market: subsistence
+      notes: "Rain Pasture. A camp of moor-horse herders above the pines, whose herdsmen watch the bands from the saddle."
+      lat: null
+      long: null
+      tributeTo: menloban
+    - settlement: Tobros
+      shortcode: tobros
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 43}
+      market: subsistence
+      notes: "Brown Moor. A horse camp on the heights where the mares run, where the clan's brood mares graze above the trees."
+      lat: null
+      long: null
+      tributeTo: shedoban
+    - settlement: Tosmour
+      shortcode: tosmour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 25}
+      market: subsistence
+      notes: "Dark Mountain. A summer herding camp on the high moor, where the camp's herders sleep beside the herd."
+      lat: null
+      long: null
+      tributeTo: agkod
+    - settlement: Saildag
+      shortcode: saildag
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 25}
+      market: subsistence
+      notes: "Grass Cave. A summer camp on the heights where the mares run, where the camp's herders sleep beside the herd."
+      lat: null
+      long: null
+      tributeTo: kouloban
+    - settlement: Skomour
+      shortcode: skomour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 24}
+      market: subsistence
+      notes: "Fruit Mountain. A horse camp on the high moor above the pines, whose herdsmen watch the bands from the saddle."
+      lat: null
+      long: null
+      tributeTo: loukod
+    - settlement: Dagmour
+      shortcode: dagmour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 52}
+      market: subsistence
+      notes: "Cave Mountain. A herding camp on the heights where the mares run, which is struck and left empty at the first snow."
+      lat: null
+      long: null
+      tributeTo: kodkel
+    - settlement: Gotmour
+      shortcode: gotmour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 28}
+      market: subsistence
+      notes: "Flower Mountain. A herding camp of a hill clan above the pines, whose hill clan returns to its steading before the winter."
+      lat: null
+      long: null
+      tributeTo: broloban
+    - settlement: Rodros
+      shortcode: rodros
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 25}
+      market: subsistence
+      notes: "Blood Moor. A summer camp of a hill clan above the pines, where the clan's brood mares graze above the trees."
+      lat: null
+      long: null
+      tributeTo: mougel
+    - settlement: Dokgel
+      shortcode: dokgel
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 40}
+      market: subsistence
+      notes: "Ice Pasture. A herding camp on the high moor above the pines, whose herdsmen watch the bands from the saddle."
+      lat: null
+      long: null
+      tributeTo: rosban
+    - settlement: Rougrak
+      shortcode: rougrak
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 48}
+      market: subsistence
+      notes: "Star Stone. A summer camp on the high moor above the pines, where the clan's brood mares graze above the trees."
+      lat: null
+      long: null
+      tributeTo: griloban
+    - settlement: Grakros
+      shortcode: grakros
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 22}
+      market: subsistence
+      notes: "Stone Moor. A herding camp on the high moor above the pines, where the camp's herders sleep beside the herd."
+      lat: null
+      long: null
+      tributeTo: oskoban
+    - settlement: Kekgol
+      shortcode: kekgol
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 20}
+      market: subsistence
+      notes: "Storm Field. A summer camp on the heights where the mares run, which is struck and left empty at the first snow."
+      lat: null
+      long: null
+      tributeTo: sorloban
+    - settlement: Golkod
+      shortcode: golkod
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 26}
+      market: subsistence
+      notes: "Field Stream. A deer camp on the forested ridges, whose hunters keep clear of the dead pines of Blackkiln Priory."
+      lat: null
+      long: null
+      tributeTo: grelban
+    - settlement: Ouskod
+      shortcode: ouskod
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 26}
+      market: subsistence
+      notes: "Sky Stream. A summer camp of hunters on the wooded slopes, whose hunters bring the venison to the clan's glen."
+      lat: null
+      long: null
+      tributeTo: rouoban
+    - settlement: Gelkel
+      shortcode: gelkel
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 28}
+      market: subsistence
+      notes: "Pasture Wood. A hunting camp at the edge of the pines, whose hunters take boar from the saddle on the moor edge."
+      lat: null
+      long: null
+      tributeTo: drokel
+    - settlement: Nokmour
+      shortcode: nokmour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 47}
+      market: subsistence
+      notes: "Night Mountain. A deer camp in the pines, from which the clan's hunters follow deer on foot through the trees."
+      lat: null
+      long: null
+      tributeTo: skoloban
+    - settlement: Shedmour
+      shortcode: shedmour
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 26}
+      market: subsistence
+      notes: "Dry Mountain. A deer and boar camp on the forested ridges, whose hunters keep clear of the dead pines of Blackkiln Priory."
+      lat: null
+      long: null
+      tributeTo: negoban
+    - settlement: Mengrak
+      shortcode: mengrak
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: encampment
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 23}
+      market: subsistence
+      notes: "Black Stone. A hunters' camp on the forested ridges, whose hunters take boar from the saddle on the moor edge."
+      lat: null
+      long: null
+      tributeTo: dagloban
+    - settlement: Shegrad
+      shortcode: shegrad
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 110}
+      market: local
+      notes: "Bright Stead. A shepherds' hamlet at the foot of the high moor, whose sheep and goats run behind the clan's horses."
+      lat: null
+      long: null
+      tributeTo: gronloban
+    - settlement: Skargel
+      shortcode: skargel
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 71}
+      market: local
+      notes: "Horse Pasture. A shepherds' hamlet beside a moor stream, whose herders keep the flocks on the high ground through the summer."
+      lat: null
+      long: null
+      tributeTo: kekloban
+    - settlement: Gobgol
+      shortcode: gobgol
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 90}
+      market: local
+      notes: "Gray Field. A goatherds' hamlet on the high moor, whose flocks the clan counts at the autumn gathering."
+      lat: null
+      long: null
+      tributeTo: krosoban
+    - settlement: Lorgol
+      shortcode: lorgol
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 69}
+      market: local
+      notes: "Ring Field. A shepherds' hamlet at the foot of the heights, whose shepherds drive the flocks to the glens in winter."
+      lat: null
+      long: null
+      tributeTo: louroban
+    - settlement: Droted
+      shortcode: droted
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 76}
+      market: local
+      notes: "Clan House. A goatherds' hamlet beside a moor stream, whose sheep and goats run behind the clan's horses."
+      lat: null
+      long: null
+      tributeTo: tobdag
+    - settlement: Mouted
+      shortcode: mouted
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 110}
+      market: local
+      notes: "Mountain House. A hamlet of shepherds on the moor, whose herders keep the flocks on the high ground through the summer."
+      lat: null
+      long: null
+      tributeTo: gotloban
+    - settlement: Slougel
+      shortcode: slougel
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 83}
+      market: local
+      notes: "Wind Pasture. A shepherds' hamlet on the high moor, whose shepherds drive the flocks to the glens in winter."
+      lat: null
+      long: null
+      tributeTo: skaroban
+    - settlement: Dokted
+      shortcode: dokted
+      polity: affiliation-bradhar
+      location: place-highwood
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: "Its hill clan"
+      population: {actual: 120}
+      market: local
+      notes: "Ice House. A goatherds' hamlet at the foot of the heights, whose flocks the clan counts at the autumn gathering."
+      lat: null
+      long: null
+      tributeTo: shegloban
   economy: []
   lore: [humanflk]
   parents: []

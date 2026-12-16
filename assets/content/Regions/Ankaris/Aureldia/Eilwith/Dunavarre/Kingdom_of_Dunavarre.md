@@ -72,6 +72,7 @@ data:
   territorial_population: {actual: 75000}
   settlements:
     - settlement: Reideil
+      shortcode: reideil
       polity: affiliation-kingdmdnvr
       location: place-dunavarre
       type: village
@@ -81,7 +82,11 @@ data:
       population: {actual: 620}
       market: local
       notes: "Nook Valley. An estate village on the valley road up the Rei, whose steward sends its wool and hides down to Reimauth for the Synod."
+      lat: null
+      long: null
+      tributeTo: null
     - settlement: Brindeil
+      shortcode: brindeil
       polity: affiliation-kingdmdnvr
       location: place-dunavarre
       type: village
@@ -91,7 +96,11 @@ data:
       population: {actual: 700}
       market: local
       notes: "Hill Valley. A grain estate of the coastal plain, administered for the Synod by an appointed steward who answers to the Bursar for its dues."
-    - settlement: Hùshmauth
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Hùshmauth"
+      shortcode: hushmauth
       polity: affiliation-kingdmdnvr
       location: place-dunavarre
       type: village
@@ -101,7 +110,11 @@ data:
       population: {actual: 380}
       market: local
       notes: "Silent Mouth. A fishing village on an anchorage between two moor headlands, which salts its catch for the ships out of Reimauth."
+      lat: null
+      long: null
+      tributeTo: null
     - settlement: Threnbek
+      shortcode: threnbek
       polity: affiliation-kingdmdnvr
       location: place-dunavarre
       type: village
@@ -111,7 +124,11 @@ data:
       population: {actual: 240}
       market: local
       notes: "Lament Stream. An estate in a valley the Order took from the Seilvri, whose steward holds the Seilvri who came out under the Order's terms as unfree tenants."
+      lat: null
+      long: null
+      tributeTo: null
     - settlement: Thornhollow
+      shortcode: thornhollow
       polity: affiliation-kingdmdnvr
       location: place-dunavarre
       type: village
@@ -121,7 +138,11 @@ data:
       population: {actual: 310}
       market: local
       notes: "Thorn Hollow. A western estate at the forest edge, whose charcoal-burners and swineherds trade with the Seilvri and are hanged for it when the Order learns of it."
+      lat: null
+      long: null
+      tributeTo: null
     - settlement: Kaerford
+      shortcode: kaerford
       polity: affiliation-kingdmdnvr
       location: place-dunavarre
       type: village
@@ -131,6 +152,1353 @@ data:
       population: {actual: 260}
       market: local
       notes: "Fort Ford. A western estate along Seirasto's northern edge, which the Durrask have raided since the Order hanged their raiders by the road."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Taalhaa
+      shortcode: taalhaa
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 560}
+      market: local
+      notes: "Tall River-Meadow. A pasture and ploughland estate on the plain inland of the headlands, whose tenants work the demesne for the Synod."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Foròstsleid"
+      shortcode: forostsleid
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 480}
+      market: local
+      notes: "Forest Valley-Floor. A pasture and ploughland estate on the plain behind the harbors, whose mill grinds for the estate's tenants."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Fiildhaa
+      shortcode: fiildhaa
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 640}
+      market: local
+      notes: "Field River-Meadow. A pasture and ploughland estate of the coastal plain, whose steward is appointed by the Synod and not chosen by the tenants."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Sàndlevels"
+      shortcode: sandlevels
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 660}
+      market: local
+      notes: "Sand Levels. An estate village of the coastal plain, which pays its dues to the Synod through its steward."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Rokhaa
+      shortcode: rokhaa
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 540}
+      market: local
+      notes: "Rock River-Meadow. An estate village a short ride from the coast road, whose steward keeps the estate's rolls for the Synod."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Sònford"
+      shortcode: sonford
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 640}
+      market: local
+      notes: "Sun Ford. A grain estate on the plain inland of the headlands, whose tenants keep the estate's hedges and drains."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Aisford
+      shortcode: aisford
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 680}
+      market: local
+      notes: "Ice Ford. A grain estate on the plain behind the harbors, whose fields run to the estate's boundary stones."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Wìndhollow"
+      shortcode: windhollow
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 460}
+      market: local
+      notes: "Wind Hollow. A manorial estate between the coast road and the river, whose tenants take the harvest to the steward's barn."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Dùnford"
+      shortcode: dunford
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 640}
+      market: local
+      notes: "Dun Ford. A mixed estate between the coast road and the river, which lies a short ride from the coast road."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Bùrdbek"
+      shortcode: burdbek
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 560}
+      market: local
+      notes: "Bird Stream. A manorial estate on the plain behind the harbors, whose harvest is counted at the steward's hall."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Dòstwater"
+      shortcode: dostwater
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 800}
+      market: local
+      notes: "Dust Water. A barley and oat estate of the coastal plain, whose tenants pay their rent in coin and in kind."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Iistlevels
+      shortcode: iistlevels
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 650}
+      market: local
+      notes: "East Levels. A manorial estate on the plain inland of the headlands, whose steward answers to the Bursar for its dues."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Peilbek
+      shortcode: peilbek
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 700}
+      market: local
+      notes: "Pale Stream. An estate village between the coast road and the river, whose tenants hold their land of the Synod and of no lord."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Fìshdeil"
+      shortcode: fishdeil
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 500}
+      market: local
+      notes: "Fish Valley. A pasture and ploughland estate between the coast road and the river, which pays its dues to the Synod through its steward."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Waidhaa
+      shortcode: waidhaa
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 790}
+      market: local
+      notes: "Wide River-Meadow. A mixed estate on the plain behind the harbors, which lies a short ride from the coast road."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Mòdplein"
+      shortcode: modplein
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 680}
+      market: local
+      notes: "Mud Plain. An estate village on the plain inland of the headlands, whose tenants work the demesne for the Synod."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Keivdeil
+      shortcode: keivdeil
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 650}
+      market: local
+      notes: "Cave Valley. A mixed estate on the plain inland of the headlands, whose tenants keep the estate's hedges and drains."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Reivònveil"
+      shortcode: reivonveil
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 650}
+      market: local
+      notes: "Raven Vale. An estate village on the plain behind the harbors, whose tenants take the harvest to the steward's barn."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Nordlevels
+      shortcode: nordlevels
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 660}
+      market: local
+      notes: "North Levels. A pasture and ploughland estate a short ride from the coast road, whose steward is appointed by the Synod and not chosen by the tenants."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Yeloveil
+      shortcode: yeloveil
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 680}
+      market: local
+      notes: "Yellow Vale. A barley and oat estate a short ride from the coast road, whose tenants hold their land of the Synod and of no lord."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Ruutlevels
+      shortcode: ruutlevels
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 730}
+      market: local
+      notes: "Root Levels. A barley and oat estate between the coast road and the river, whose steward answers to the Bursar for its dues."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Ashplein
+      shortcode: ashplein
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 740}
+      market: local
+      notes: "Ash Plain. A barley and oat estate of the plain, whose fields run to the estate's boundary stones."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Koldveil
+      shortcode: koldveil
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 660}
+      market: local
+      notes: "Cold Vale. A mixed estate of the coastal plain, whose mill grinds for the estate's tenants."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Rokdeil
+      shortcode: rokdeil
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 690}
+      market: local
+      notes: "Rock Valley. A grain estate a short ride from the coast road, whose tenants pay their rent in coin and in kind."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Dùnbek"
+      shortcode: dunbek
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 650}
+      market: local
+      notes: "Dun Stream. A manorial estate a short ride from the coast road, whose steward keeps the estate's rolls for the Synod."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Iistwater
+      shortcode: iistwater
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 760}
+      market: local
+      notes: "East Water. A barley and oat estate on the plain inland of the headlands, whose harvest is counted at the steward's hall."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Fìshlevels"
+      shortcode: fishlevels
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 690}
+      market: local
+      notes: "Fish Levels. A barley and oat estate on the plain behind the harbors, which lies a short ride from the coast road."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Peilplein
+      shortcode: peilplein
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 790}
+      market: local
+      notes: "Pale Plain. A mixed estate a short ride from the coast road, which pays its dues to the Synod through its steward."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Muungeit
+      shortcode: muungeit
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: hamlet
+      fortification: palisade
+      stronghold: fort
+      holder: affiliation-justbladeordr
+      population: {actual: 64}
+      market: subsistence
+      notes: "Moon Gate. A road-fort of the Order of the Just Blade, where its knights watch the road toward Teilvari."
+      lat: null
+      long: null
+      tributeTo: kelivren
+    - settlement: Koldburi
+      shortcode: koldburi
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: hamlet
+      fortification: palisade
+      stronghold: fort
+      holder: affiliation-justbladeordr
+      population: {actual: 120}
+      market: subsistence
+      notes: "Cold Burg. A fort of the Order of the Just Blade on the western road, from which the Order keeps the western roads."
+      lat: null
+      long: null
+      tributeTo: kelivren
+    - settlement: Keivwater
+      shortcode: keivwater
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 720}
+      market: local
+      notes: "Cave Water. An estate of hides and wool in the valley of the Rei, whose tenants shear for the Synod's clip."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Fiildford
+      shortcode: fiildford
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 710}
+      market: local
+      notes: "Field Ford. An estate village between the river and the western hills, whose steward holds the estate for the Synod."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Yelohaa
+      shortcode: yelohaa
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 770}
+      market: local
+      notes: "Yellow River-Meadow. A wool estate above Reimauth, whose flocks graze the valley's upper slopes."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Mòdwater"
+      shortcode: modwater
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 670}
+      market: local
+      notes: "Mud Water. A mixed estate between the river and the western hills, which sends its hides down the valley by cart."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Hùshford"
+      shortcode: hushford
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 730}
+      market: local
+      notes: "Silent Ford. A wool estate between the river and the western hills, whose flocks graze the valley's upper slopes."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Dòstford"
+      shortcode: dostford
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 640}
+      market: local
+      notes: "Dust Ford. A valley estate of pasture and ploughland, whose tenants shear for the Synod's clip."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Sònhaa"
+      shortcode: sonhaa
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 740}
+      market: local
+      notes: "Sun River-Meadow. A mixed estate in the valley of the Rei, which sends its hides down the valley by cart."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Waidford
+      shortcode: waidford
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 580}
+      market: local
+      notes: "Wide Ford. A wool estate in the valley of the Rei, whose steward holds the estate for the Synod."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Taalsleid
+      shortcode: taalsleid
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 680}
+      market: local
+      notes: "Tall Valley-Floor. A river-valley estate between the river and the western hills, whose tenants keep the estate's hedges and drains."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Muunwater
+      shortcode: muunwater
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 520}
+      market: local
+      notes: "Moon Water. An estate village above Reimauth, whose tenants pay their rent in coin and in kind."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Wìndbek"
+      shortcode: windbek
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 650}
+      market: local
+      notes: "Wind Stream. An estate of hides and wool between the river and the western hills, whose flocks graze the valley's upper slopes."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Reivònford"
+      shortcode: reivonford
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 480}
+      market: local
+      notes: "Raven Ford. An estate of hides and wool on the valley road up the Rei, whose tenants shear for the Synod's clip."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Aisbek
+      shortcode: aisbek
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 670}
+      market: local
+      notes: "Ice Stream. An estate village in the valley of the Rei, whose fields run to the estate's boundary stones."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Reihollow
+      shortcode: reihollow
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 790}
+      market: local
+      notes: "Nook Hollow. A river-valley estate on the valley road up the Rei, whose steward is appointed by the Synod and not chosen by the tenants."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Sàndford"
+      shortcode: sandford
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 510}
+      market: local
+      notes: "Sand Ford. A river-valley estate above Reimauth, whose tenants take the harvest to the steward's barn."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Ashwùd"
+      shortcode: ashwud
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 790}
+      market: local
+      notes: "Ash Wood. A river-valley estate in the valley of the Rei, whose steward holds the estate for the Synod."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Nordwater
+      shortcode: nordwater
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 680}
+      market: local
+      notes: "North Water. A wool estate on the valley road up the Rei, whose mill grinds for the estate's tenants."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Foròstdeil"
+      shortcode: forostdeil
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 400}
+      market: local
+      notes: "Forest Valley. An estate of hides and wool above Reimauth, which sends its hides down the valley by cart."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Ruutdeil
+      shortcode: ruutdeil
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 790}
+      market: local
+      notes: "Root Valley. A mixed estate above Reimauth."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Bùrdford"
+      shortcode: burdford
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 560}
+      market: local
+      notes: "Bird Ford. A mixed estate on the valley road up the Rei."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Thornhaa
+      shortcode: thornhaa
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 720}
+      market: local
+      notes: "Thorn River-Meadow. A wool estate above Reimauth."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Peilwater
+      shortcode: peilwater
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 700}
+      market: local
+      notes: "Pale Water. A river-valley estate between the river and the western hills."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Iistdeil
+      shortcode: iistdeil
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 760}
+      market: local
+      notes: "East Valley. A river-valley estate above Reimauth."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Fìshsleid"
+      shortcode: fishsleid
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 710}
+      market: local
+      notes: "Fish Valley-Floor. An estate village in the valley of the Rei."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Bùrdmauth"
+      shortcode: burdmauth
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 770}
+      market: local
+      notes: "Bird Mouth. An anchorage village at the foot of the headland moors, whose steward sells its salt-fish through Reimauth."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Sàndmuur"
+      shortcode: sandmuur
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 720}
+      market: local
+      notes: "Sand Moor. A harbor village at the foot of the headland moors, whose boats work the water between the headlands."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Reivònmauth"
+      shortcode: reivonmauth
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 320}
+      market: local
+      notes: "Raven Mouth. A harbor village on an anchorage between two moor headlands, whose boats land their catch at Reimauth's quays."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Koldmuur
+      shortcode: koldmuur
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 780}
+      market: local
+      notes: "Cold Moor. A harbor village under the moor headlands, which holds its anchorage for the Synod."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Sònmauth"
+      shortcode: sonmauth
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 650}
+      market: local
+      notes: "Sun Mouth. A harbor village on the open coast between two harbors, which holds its anchorage for the Synod."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Fiildmauth
+      shortcode: fiildmauth
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 500}
+      market: local
+      notes: "Field Mouth. A fishing village on the open coast between two harbors, whose steward sells its salt-fish through Reimauth."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Dùnmuur"
+      shortcode: dunmuur
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 680}
+      market: local
+      notes: "Dun Moor. An anchorage village on the open coast between two harbors, whose boats work the water between the headlands."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Hùshmuur"
+      shortcode: hushmuur
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 670}
+      market: local
+      notes: "Silent Moor. An anchorage village in a sheltered anchorage of the coast, whose boats land their catch at Reimauth's quays."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Keivmauth
+      shortcode: keivmauth
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 500}
+      market: local
+      notes: "Cave Mouth. An anchorage village under the moor headlands, whose boats work the water between the headlands."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Waidmauth
+      shortcode: waidmauth
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 680}
+      market: local
+      notes: "Wide Mouth. A fishing village under the moor headlands, whose steward sells its salt-fish through Reimauth."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Yelowater
+      shortcode: yelowater
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 720}
+      market: local
+      notes: "Yellow Water. A harbor village in a sheltered anchorage of the coast, which holds its anchorage for the Synod."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Taalwater
+      shortcode: taalwater
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 660}
+      market: local
+      notes: "Tall Water. A fishing village in a sheltered anchorage of the coast, whose boats land their catch at Reimauth's quays."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Rokwater
+      shortcode: rokwater
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 560}
+      market: local
+      notes: "Rock Water. An anchorage village on an anchorage between two moor headlands."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Nordbek
+      shortcode: nordbek
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 650}
+      market: local
+      notes: "North Stream. A fishing village at the foot of the headland moors."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Foròstlevels"
+      shortcode: forostlevels
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 520}
+      market: local
+      notes: "Forest Levels. An anchorage village on the open coast between two harbors."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Wìndwater"
+      shortcode: windwater
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 700}
+      market: local
+      notes: "Wind Water. An anchorage village in a sheltered anchorage of the coast."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Dòstwold"
+      shortcode: dostwold
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 290}
+      market: local
+      notes: "Dust Upland. A western estate on the western hills below the forest, whose charcoal-burners and swineherds work the forest edge."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Ruutsleid
+      shortcode: ruutsleid
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 700}
+      market: local
+      notes: "Root Valley-Floor. An estate above the old forest edge, whose tenants trade with the forest against the Order's orders."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Muunveil
+      shortcode: muunveil
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 760}
+      market: local
+      notes: "Moon Vale. A frontier estate at the edge of the forest, which sends carters and hired hands to the Order's road each summer."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Ashmuur
+      shortcode: ashmuur
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 710}
+      market: local
+      notes: "Ash Moor. A valley estate at the edge of the forest, which the Order's patrols watch from the road."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Thornveil
+      shortcode: thornveil
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 360}
+      market: local
+      notes: "Thorn Vale. A valley estate in a valley the Order took from the Seilvri, whose charcoal-burners and swineherds work the forest edge."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Aishollow
+      shortcode: aishollow
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 740}
+      market: local
+      notes: "Ice Hollow. A frontier estate on the road the Order cut toward Teilvari, which sends carters and hired hands to the Order's road each summer."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Reifold
+      shortcode: reifold
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 680}
+      market: local
+      notes: "Nook Pen. An estate on the western hills below the forest, whose tenants trade with the forest against the Order's orders."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Mòdfold"
+      shortcode: modfold
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 530}
+      market: local
+      notes: "Mud Pen. An estate at the edge of the forest, which the Order's patrols watch from the road."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Aiòrnbek"
+      shortcode: aiornbek
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 640}
+      market: local
+      notes: "Iron Stream. A valley estate on the western hills below the forest, which sends carters and hired hands to the Order's road each summer."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Haiburi
+      shortcode: haiburi
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 720}
+      market: local
+      notes: "High Burg. A western estate at the edge of the forest, which the Order's patrols watch from the road."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Aiòrnmarch"
+      shortcode: aiornmarch
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 710}
+      market: local
+      notes: "Iron Border. A valley estate above the old forest edge, whose tenants trade with the forest against the Order's orders."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Haibek
+      shortcode: haibek
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 730}
+      market: local
+      notes: "High Stream. A western estate above the old forest edge, whose charcoal-burners and swineherds work the forest edge."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Aiòrnmuur"
+      shortcode: aiornmuur
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 720}
+      market: local
+      notes: "Iron Moor. An estate on the road the Order cut toward Teilvari."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Haisleid
+      shortcode: haisleid
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 340}
+      market: local
+      notes: "High Valley-Floor. A valley estate on the road the Order cut toward Teilvari."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Sunnermuur
+      shortcode: sunnermuur
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 800}
+      market: local
+      notes: "Sun-Warmed Moor. A hill estate behind the plain, whose tenants burn charcoal and keep swine on the wooded hills."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Sunnerhollow
+      shortcode: sunnerhollow
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 710}
+      market: local
+      notes: "Sun-Warmed Hollow. A hill estate on the wooded hills west of the plain, whose swineherds drive their herds into the wood in autumn."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Sunnerwùd"
+      shortcode: sunnerwud
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 670}
+      market: local
+      notes: "Sun-Warmed Wood. An estate where the wooded ground begins to rise, whose steward answers to the Bursar for its charcoal."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Kaerwùd"
+      shortcode: kaerwud
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 610}
+      market: local
+      notes: "Fort Wood. A woodland estate behind the plain, whose steward counts the charcoal for the Synod's Bursar."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Kaerhollow
+      shortcode: kaerhollow
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 670}
+      market: local
+      notes: "Fort Hollow. An estate on the wooded hills west of the plain, whose tenants burn charcoal and keep swine on the wooded hills."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Aiòrnfold"
+      shortcode: aiornfold
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 290}
+      market: local
+      notes: "Iron Pen. A hill estate where the wooded ground begins to rise, whose steward counts the charcoal for the Synod's Bursar."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Sònwold"
+      shortcode: sonwold
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 620}
+      market: local
+      notes: "Sun Upland. An estate behind the plain, whose swineherds drive their herds into the wood in autumn."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: "Thornwùd"
+      shortcode: thornwud
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: village
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 330}
+      market: local
+      notes: "Thorn Wood. A woodland estate on the wooded hills west of the plain, whose steward answers to the Bursar for its charcoal."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Ruutfold
+      shortcode: ruutfold
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 56}
+      market: subsistence
+      notes: "Root Pen. A hamlet of shepherds on the open moor above the headlands, whose wool goes down to Reimauth with the estates' clip."
+      lat: null
+      long: null
+      tributeTo: forostsleid
+    - settlement: Muunmuur
+      shortcode: muunmuur
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 130}
+      market: subsistence
+      notes: "Moon Moor. A hamlet of the moor country behind the coast, whose shepherds bring the wool down to the estates' stewards."
+      lat: null
+      long: null
+      tributeTo: iistwater
+    - settlement: Taalfold
+      shortcode: taalfold
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 140}
+      market: subsistence
+      notes: "Tall Pen. A shepherds' hamlet on the headland moors, whose flocks supply the estates' wool."
+      lat: null
+      long: null
+      tributeTo: aisford
+    - settlement: "Wìndfold"
+      shortcode: windfold
+      polity: affiliation-kingdmdnvr
+      location: place-dunavarre
+      type: hamlet
+      fortification: none
+      stronghold: null
+      holder: affiliation-dunavarsynod
+      population: {actual: 140}
+      market: subsistence
+      notes: "Wind Pen. A hamlet of the moor country behind the coast, whose shepherds work the moor for a steward's estate."
+      lat: null
+      long: null
+      tributeTo: peilplein
   economy: [affiliation-danvar, affiliation-tevran, lore-vylrncrncy]
   lore: [humanflk]
   parents: []
