@@ -24,7 +24,7 @@ The night before a party leaves, a death-walker sits with each of its members in
 
 ## History {#history}
 
-The gate's k'otsel is the oldest record the fortress keeps. Every party that leaves has its knot, and every member who comes back through the south gate has a second knot beside it. In the southern cities a lord who bears a tq'anil stands ahead of others at every rite, and a returner is commonly raised to high office or kept at the edge of things, and seldom anywhere between. The Ninth Post stood on the shelf before the fortress.
+The oldest record the fortress keeps is the cord at its gate, and the Ninth Post stood on the shelf before the fortress.
 
 ## The Gate
 

@@ -135,7 +135,7 @@ Read or paraphrase this on the gift road, a day short of the Court's valley:
 
 **NPCs and threats.**
 
-- The Leopard King. Once a chieftain, he took the leopard's shape by a rite of his own making, which costs him a name for every change. The Cord-Keeper ties each forgotten name into a cord so that the Court remembers what he cannot. He has taken the shape so often that he now forgets his own children. He is lucid for an hour at a time, and in those hours he knows what he has become. In leopard-shape his tactics are those of the animal, ambush from above, a throat-bite, withdrawal. In man-shape he is a weary and generous host.
+- The Leopard King, whose rite and its cost are set out under What Is Really Happening. In leopard-shape his tactics are those of the animal, ambush from above, a throat-bite, withdrawal. In man-shape he is a weary and generous host.
 - **The Cord-Keeper.** Frail, fierce, and loyal. She would kill to protect him, and she will beg the party to leave.
 - Red-Spear, if turned against the Speaker, who arrives with hunters of the Spotted Guard.
 
@@ -146,9 +146,9 @@ Read or paraphrase this on the gift road, a day short of the Court's valley:
 - _Guile:_ persuade Red-Spear that the King should be set aside, or persuade the King that Red-Spear is a traitor.
 - _Parley:_ listen. In the King's lucid hour, he asks the party to end the rite, or to continue it for the sake of what the Court holds back.
 
-**Clues and rewards.** The King's rite is sorcery: costly, rare and corrupting. It is not [[lore-theshadow|the Shadow]]'s work, but it opens the one who works it to the Shadow's kind. He knows the forest's edge, and he has hunted the [Quiet Dead]{.name data-type="being/creature"} for decades.
+**Clues and rewards.** The party learns what the rite is and what it costs, as What Is Really Happening sets out, and that the King's night hunts are the watch on the Clearing's rim.
 
-**Consequences.** Ending the rite kills the leopard and frees the man, who may die. Continuing it keeps the Court intact for a few more years.
+**Consequences.** Ending the rite or continuing it carries the costs set out under The clock.
 
 **If bypassed.** If the party never reaches the cave, the Speaker shows them the cords and tells the story.
 

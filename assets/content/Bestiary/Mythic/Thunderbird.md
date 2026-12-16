@@ -377,5 +377,4 @@ Creativity
 - **Rock.** A man on the ground has no way to escape it except by getting under rock; the Osket keep the mules hobbled close under overhangs on the high road and light no fires in the open on a storm day. On the ground it is clumsy and heavy, and it does not stay on the ground to fight if it can avoid it.
 - **Storms.** It hunts best in the worst weather, when the wind gives it lift and the cloud gives it cover. It hunts in daylight as well, but the storm is where it is strongest.
 - **The eyrie.** A thunderbird defending its eyrie attacks anything coming up the mountain, over and over, until the climbers are dead or gone.
-- **Arrows.** Missiles anger it more than they hurt it, and a man who has shot at it is the one it comes for. It heals wounds that would kill any other creature, and a bird shot and driven off one season is back on its peak the next.
   :::

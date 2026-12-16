@@ -62,7 +62,7 @@ The council fears the day a war party arrives with a claim to the town. The Mark
 
 ## Current Situation {#present}
 
-The council's fear is a claim. The [[affiliation-osetakona|Maple People]] and the [[affiliation-tokchiaska|One Fire]] each send gifts and envoys and each hopes to be the town's patron, and neither owns it. The Market Warden's watchmen are few and the town has no walls worth the name, so the council fears the day a war party arrives with a claim to the town. It also fears a patron: the nation that pays the Weigher and the watchmen soon gives the orders, and the other burns the town to take it back. When a canoeman of the Maple People and a One Fire factor quarrel over a bargain, three Family Heads whose families have no stake in the goods hear both and award the price, and a trader who ignores the ruling finds every shed in the town closed to him. Both nations accept this because a market that cannot be trusted would empty within a season. The town's people are a mixture of both nations, with plains traders who stayed and people whose villages were burned, and southern merchants trade in the market and sit on no council.
+The war parties of both claimants come down to the valley with the traders on the spawning runs. In the Grove the River People's speakers are asking the great council to stop the copper of [[place-kahnekwaroten|Hammerstone]] going south, and that copper reaches the [[affiliation-tokchiaska|One Fire]] in trade through this market; the Copper People have refused.
 
 ## History {#history}
 

@@ -117,7 +117,7 @@ Melkhur is a sorcerer of the Shadow, and a worse thing, he is honest: he says ex
 
 #### The story of Bazuran
 
-**Clues and rewards.** If the party eats the salt, Melkhur tells them the story of Bazuran: a tribe in the south, swallowed by its neighbors when the Warrior's Circle refused to act against them. Its poets came to Vazhmavad seeking a judgment, the weighing-place weighed in their favor, and nobody enforced it. When the tribe was gone, so were the recitations that proved it had ever been wronged. He keeps them. He is the last place the tribe exists. This is the poets' account of Bazuran; the Circle tells the same event differently, in The Two Refusals of the Circle.
+**Clues and rewards.** If the party eats the salt, Melkhur tells them the story of Bazuran in the poets' account set out under What Is Really Happening, and they learn that the recitations he keeps are all that is left of the tribe.
 
 **Consequences.** The party now knows why Melkhur does what he does. They also know that the Circle, and every member of the [[lore-dunhariclt|Dunhari]] who keeps the [Old Promise]{.name data-type="lore/custom"}, is complicit.
 

@@ -35,7 +35,7 @@ The fighting does not stop the trade. Copper, furs and dried fish come down from
 
 ## Current Situation {#present}
 
-Both nations claim the land and neither holds it. The Maple People's villages push down the valleys from the north, the One Fire's nobles push up them from the south, and each side's war parties burn the other's new villages and take captives. Each accuses the other of raiding under cover of stone kinship, and the council at the quarry hears the complaints every summer. The fighting does not stop the trade: copper, furs and dried fish come down, shell, engraved copper and fine pottery go up, and Grass People traders bring hides and robes from the west.
+[[place-tsiontaha|New Clearing]], the River People's southernmost village, stands rebuilt on the ground where the One Fire's raiders burned it. The One Fire calls the raid a fair act of war against a village built on its land, and the River People call it a raid under cover of the stone, because the raiders had traded at its landing that summer and seen its walls. At [[place-hokpahosa|Hokpa Hosa]], where the eastern river meets the great river, the traders on the landing want the valleys quiet and the young men want war names, which in the north are earned only up the eastern river.
 
 ## See Also {#see-also}
 

@@ -42,7 +42,7 @@ This year's feast carries a quarrel the whole north is talking about. The rain c
 
 ## Current Situation {#present}
 
-Each autumn the carriers of every town walk the roads in, and for the days of the feast the canyon holds some twelve thousand people. This year's feast carries a quarrel the whole north is talking about. The rain chief of the Grandmother House has asked for a Dry Search, the first since the Year of Shut Doors, and the house head of the Door House answers by feeding every hungry family that reaches her. Three short summers have left many towns drawing on the corn they lodged here, and some of them have little left to draw.
+Three short summers have left many towns drawing on the corn they lodged here, and some of them have little left to draw.
 
 ## See Also {#see-also}
 

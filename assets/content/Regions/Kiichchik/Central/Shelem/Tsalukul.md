@@ -42,8 +42,6 @@ The runners of the relay station are paid by the merchant families. A master mer
 
 ## History {#history}
 
-Ts'alukul stands where four tributaries of the Misty River come together, on mounds and banks between the channels, and in the rains the river rises until only the mounds and the treetops show. It is the farthest station of the Speaking Road on this river: a message from Ish'ilankul reaches it in three or four days, by the coastal road through K'ankul and then by river, and beyond Ts'alukul the Road does not go. A merchant family holds its seat on the council by its canoes and its trade, and a family that loses its fleet loses its seat.
-
 The town stands where four tributaries of the Misty River come together, on mounds and banks raised between the channels, and its people go from one quarter to the next by canoe. The people of the town will not harm the river dolphins, and the priests read omens in the way a dolphin turns. A council of merchant families and priests renews the town's trade agreements each year.
 
 ## See Also {#see-also}

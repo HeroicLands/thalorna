@@ -48,7 +48,7 @@ Its seats are held by [[being-tereb|Nightwights]] who serve [[affiliation-nahild
 
 ## The Council Now {#present}
 
-The Council is a cabal of Helspawn lords, and its seats are held by [[being-tereb|Nightwights]] who serve [[affiliation-nahild|Nahild]]. In a season it passes Helspawn servants and intelligence to [[being-hvrnrvdthmg|Hvirnorv the Deathmage]], and the same intelligence, with new targets named, to [[being-hlskmylsvrtrnr|Hlusmil Svartrunar]]. Hvirnorv is recognized by the rest as the most powerful member, and the other lords watch him with suspicion, since they fear he means to usurp Nahild's authority. A lord cast out of the seats and of Nahild's service is sheltered by none of the others.
+[[being-hvrnrvdthmg|Hvirnorv the Deathmage]]'s servants cross the northern lands gathering what his rites require, and agents of [[affiliation-eidgar|Eidgar]] race them to each piece. He has marked the Temple of Frodvin at [[place-frodfjall|Frodfjall]] for destruction; its healers keep a healing that threatens his Helspawn legions. [[being-hlskmylsvrtrnr|Hlusmil Svartrunar]] holds the dead valley of [[place-haulonna|Haulonna]] behind its black runes.
 
 ## How a Party Meets It {#how-a-party-meets-it}
 

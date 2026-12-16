@@ -42,7 +42,7 @@ The danger comes from the north. The Cedar People's war canoes come down the coa
 
 ## Current Situation {#present}
 
-The coast trades with itself first. Beads, fish, seal meat, shell and tar move between the towns by canoe, and beads, dried fish and shell go over the passes to the Oak Valleys for acorns, seeds, deer meat and baskets. The danger comes from the north. The [[affiliation-kelwanuk|Cedar People]]'s war canoes come down the coast in summer, and watchers on the headlands send up smoke when they are sighted. The northern towns pay the Northern Strand every spring, and the war canoes pass them by.
+The [[affiliation-bearhouse|Bear House]] of the Cedar People receives the Northern Strand from [[place-tikoqhipay|Tikoq Hipai]] and gives it away at its feasts in its bid for the first seat of the coast. [[being-sitiqnush|Sitiqnush]] of the [[affiliation-canoekin|Canoe Kin]] buys back the captives the Bear House sells, three voyages a year, with no chief paying toward them, and the island drillers complain that each strand buys a little less than it did a generation ago.
 
 ## See Also {#see-also}
 

@@ -35,7 +35,7 @@ The priesthood claims large portions of the herds and the grain harvests as trib
 
 ## History {#history}
 
-The cities of the plateau are garrison-like. The priesthood claims large portions of the herds and grain harvests as tribute or tithe, and little wealth leaves the realm. The city outfits the expeditions that go on into the southern wastes, and beyond Q'aptel'ul Ne'ok the Ch'um Ish'lan falls silent.
+The priesthood has closed the southern shore of the sacred lake to pilgrims.
 
 ## See Also {#see-also}
 

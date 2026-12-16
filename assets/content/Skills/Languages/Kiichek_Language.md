@@ -4741,7 +4741,7 @@ Sholemash
 Numbers are expressed hierarchically, starting from the highest value and descending to the lowest:
 
 Example
-: 1,325 1,325 = 3 × 400 + 6 × 20 + 5
+: 1,325 = 3 × 400 + 6 × 20 + 5
 
 - Lishe Pel'ush = 3 × 400 (three Pel'ushes)
 - Ts'ishe Ts'ob = 6 × 20 (six Ts'obs)

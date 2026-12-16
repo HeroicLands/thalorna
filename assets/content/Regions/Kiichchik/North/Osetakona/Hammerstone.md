@@ -48,8 +48,6 @@ The River People want the copper trade with the [[affiliation-tokchiaska|One Fir
 
 ## History {#history}
 
-The pits on the island are shallow and old, hundreds of them in rows along the ridges, and some were dug before anyone in the Grove can remember. The Copper People hold that the copper belongs to the Great Sturgeon under the lake, and that the pure lumps are scales it has shed. Hammerstone has sold to the One Fire's traders every summer and has refused three times at the great council to stop.
-
 The copper of the lake comes out of the ground pure, and the smiths of Hammerstone beat it cold with round hammerstones. Each summer, after the Sap Feast and the planting, the men cross to the long island in the big canoes and dig, leaving sugar at each pit before they dig. The village sells to the One Fire's traders every summer, and the River People want the sale stopped.
 
 ## See Also {#see-also}

@@ -10004,7 +10004,7 @@ Names on Eilwìth use the authoritative spellings given in the register. Every n
 
 ## Eilwìthi Lexicon
 
-Eilwìthi is the speech of Eilwìth, plain, direct and quick to take in foreign words, and the setting gives it in the reader's own language, in the older register set out above. Mainlanders call it coarse; Eilwìthans hold that its plainness is honesty. The guide governs every lexical form and its reading. Ordinary English supplies meanings and grammar where neither an entry nor a local rule specifies otherwise. The encoding writes
+Eilwìthi is the speech of Eilwìth, plain, direct and quick to take in foreign words, and the setting gives it in the reader's own language, in the older register set out above. The guide governs every lexical form and its reading. Ordinary English supplies meanings and grammar where neither an entry nor a local rule specifies otherwise. The encoding writes
 those forms directly without stored native spellings. The vocabulary below covers ordinary actions, feelings, relationships, questions and reasoning. The naming tables record the elements of place names, given names and bynames, and the names already in use.
 
 The elements are the island's own, and the pattern they make is what keeps a new name from sounding as if it came from another coast. A new place, person or family on Eilwìth is built from the elements below, or it is a plain exception and is entered in the last table with the reason.

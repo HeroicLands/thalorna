@@ -43,7 +43,7 @@ The coast trades with itself at the Sent-Share Feast: oil, ivory and walrus hide
 
 ## Current Situation {#present}
 
-The coast trades with itself at the Sent-Share Feast: oil, ivory and walrus hide from the capes for dried fish, caribou skins and wood from up the rivers. Whale Point sends whale bone and baleen south, and Napamiq's ivory carving goes everywhere. At midsummer the Cedar People bring cedar boxes, eulachon grease and copper to Trading Shore. North of Whale Point the coast belongs to the East People, kin who have gone east along the ice, and the home coast knows it only from the crews that come back.
+The coast is quiet and its edges are not. Crews still go east from Whale Point every spring, and since the argument over the Taking began, Whale Point has sent no share of its whales to [[place-kavrumiq|Kavrumiq]], whose speaker's word on the Taking is the one Whale Point resents. At the southern end, [[place-simimanik|Simi Manik]] keeps its watch on the headland for the Cedar People's war canoes.
 
 ## See Also {#see-also}
 

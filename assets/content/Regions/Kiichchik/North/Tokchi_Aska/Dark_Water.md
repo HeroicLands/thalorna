@@ -40,7 +40,7 @@ Very little crosses the Dark Water. A few traders go down the black-water rivers
 
 ## Current Situation {#present}
 
-The swamp-edge towns farm a little, hunt and fish a great deal, and trade margrush hides, alligator teeth, cypress wood and carved posts and masks. Very little crosses the Dark Water. A few traders go down the black-water rivers to the eastern ocean shore for shell and salt, and fugitives come in from the ranges and the towns. A household whose fire has been put out, which no town in the nation may give a coal, goes to [[place-ishochi|Ishochi]], and Ishochi takes it in.
+The heartland lets the swamp's one refuge stand. The Fire Holder tolerates [[place-ishochi|Ishochi]] because its scouts hold the swamp edge for him, its hunters send up margrush hides and alligator teeth in tribute, and a put-out household there is one that is not raiding the ranges. The Keepers call the town a sin against the fire and send a Keeper every year to say so. Inside the town, [[being-kelkawa|Kelkawa]], the eldest woman of its largest clan, decides which put-out households stay.
 
 ## See Also {#see-also}
 

@@ -149,7 +149,7 @@ The canyon feast this autumn decides whether the Grandmother House holds its Dry
 
 ## History {#history}
 
-The towns count the Canyon of Houses the oldest country of the north, where the songs say Teyuwesa's road ended and the first storerooms were cut. Generations ago the Year of Shut Doors lasted nine years, until Hepuluma let down the ladders of the Door House, and the oath every house head swears comes from her; the last Dry Search at the canyon feast was held in those years. A generation ago the towns of the Cave Mesas lived on the mesa tops beside their fields, and now most of them live in the alcoves of the cliffs. Three years ago, when a war party was sighted at the desert's edge, the Turquoise People sent Stone Bearers to every nation.
+The towns count the Canyon of Houses the oldest country of the north, where the songs say Teyuwesa's road ended and the first storerooms were cut. Generations ago the Year of Shut Doors lasted nine years, until Hepuluma let down the ladders of the Door House, and the oath every house head swears comes from her; the last Dry Search at the canyon feast was held in those years. A generation ago the towns of the Cave Mesas lived on the mesa tops beside their fields, and now most of them live in the alcoves of the cliffs.
 
 ## See Also {#see-also}
 

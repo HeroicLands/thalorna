@@ -28,7 +28,7 @@ The spring that names the place rises inside the mountain and fills the cisterns
 
 ## The Fortress
 
-The upper city sits on the saddle of the pass and is seen for a day's march in clear weather, which is rare: the pass is cool and wet, and cloud stands in it most mornings. The upper city is the smaller part. Behind it the fortress runs back into the mountain in galleries and chambers cut from the rock, level below level, where the storehouses, the armories and the great cisterns lie. The spring that names the place rises inside the mountain and fills the cisterns, and the fortress can hold out for years on what it keeps underground.
+The upper city sits on the saddle of the pass and is seen for a day's march in clear weather, which is rare: the pass is cool and wet, and cloud stands in it most mornings. The upper city is the smaller part. Behind it the fortress runs back into the mountain in galleries and chambers cut from the rock, level below level, where the storehouses, the armories and the great cisterns lie.
 
 Two walls close the pass, one facing each way, with the city between them. A train enters by one gate, is counted in the court, and leaves by the other.
 

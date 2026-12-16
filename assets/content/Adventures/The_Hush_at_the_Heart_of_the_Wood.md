@@ -163,7 +163,7 @@ Read or paraphrase this as the party nears the rim, late in the day:
 - _Guile:_ plant a false marker for later seekers.
 - _Parley:_ carry the Warden's tally-cord to the Leopard King's Court.
 
-**Clues and rewards.** The treasure is modest: beads, arm-rings and hide-work, and it is stained with the wound. The black stone is a shard of the wound itself, a bit of the Shadow's touch. It confers no power, but a sorcerer would give a great deal for it. The revelation: the Listener says there are other wounds. This is the one the forest tribes know. It is not the first, and it is not the largest.
+**Clues and rewards.** The treasure is modest: beads, arm-rings and hide-work, and it is stained with the wound. The black stone is a shard of the wound itself, a bit of the Shadow's touch. It confers no power, but a sorcerer would give a great deal for it. The revelation: the Listener says there are other wounds, and that this one, which the forest tribes know, is neither the first nor the largest.
 
 **Consequences.** The black stone draws the dead. Whoever carries it is followed.
 

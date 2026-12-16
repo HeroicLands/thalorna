@@ -26,8 +26,6 @@ Everything in the Thirst is hot at noon, and the Cold Spine is cold: as cold as 
 
 The things that walk the plains of the Thirst, the shapes that walk like men and are not men, do not cross the Cold Spine. They come up to it on its north-west side and stand there, and on its south-east side a party can sleep. Every account knotted at the gate that reaches this far tells a party to make its camp against the south-east face of the longest stretch, as close to the gray as it can lie, and the returners' cords count the nights there without saying why.
 
-For a generation that stretch has been growing shorter. The walkers step over the gray now near both its ends, where they never crossed before, and a camp that once lay safely at its southern end has moved twice toward the middle. The ridge itself looks exactly as it did.
-
 ## What the Awakeners Hold
 
 [[affiliation-tzumaqkalanil|The Serpent Awakeners]] hold that the Cold Spine is the back of [[lore-puqilchaqundty|P'uqil Ch'akun]], the storm-serpent, lying asleep under the waste, and that the walkers keep away from it out of fear of what it will be when it wakes. They take its shortening as the serpent stirring. A few of their devoted go south through the gate each year to sleep one night with their backs against the gray, and come home, if they come home, to be honored in their cells.
