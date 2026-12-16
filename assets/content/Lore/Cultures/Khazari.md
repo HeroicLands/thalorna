@@ -1,6 +1,6 @@
 ---
 shortcode: khazariclt
-name: {full: Khazari}
+name: {full: Khazari, demonym: Khazari}
 type: lore
 subType: culture
 description: "The Khazari: their beliefs, their mores, and what they hold a person owes."
@@ -92,7 +92,6 @@ data:
     mouth: {slit: 1}
     gill_slits: 3 # on each side of the neck, six in all
     height: {female: {min: 5' 0", max: 5' 8"}, male: {min: 5' 4", max: 6' 1"}}
-  english: {demonym: "Khazari", reading: "khah-ZAH-ree", plural: "Khazari"}
 
 # terran_analog: "No human people. The governing attitude is the Sakuteiki's (11th-century Japanese garden manual): set each stone as the stone asks. The Khazari extend it to architecture, mining, craft and ethics."
 ---

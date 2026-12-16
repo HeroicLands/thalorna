@@ -1,13 +1,11 @@
 ---
 shortcode: flkdragon
-name: {full: Dragon Folk, en: [Dragons, Dragonkind]}
+name: {full: Dragon Folk, en: [Dragons, Dragonkind], demonym: Dragon}
 type: lore
 subType: folk
 description: "A mortal people of vast souls, near whom magic comes apart, whose one real danger is the hour of their own death; they guard it with households of Wyrmhands, count every egg, and want back the dead the Vilérian Republic holds in jars."
 tags: [lore, lineage]
-data:
-  packFolder: settinglore
-  english: {demonym: "Dragon", reading: "DRAG-un", adjective: "Draconic", plural: "Dragons"}
+data: {packFolder: settinglore}
 ---
 
 Common Names

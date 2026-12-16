@@ -1,6 +1,6 @@
 ---
 shortcode: atrzdclt
-name: {full: Atarzád, en: [The Flame-born]}
+name: {full: Atarzád, en: [The Flame-born], demonym: Atarzád}
 type: lore
 subType: culture
 description: "The Atarzád, the Flame-born of the twelve tribes—their beliefs, their mores, and what they hold a person owes."
@@ -58,7 +58,6 @@ data:
     brow: {arched: 3, bushy: 3, heavy: 2, straight: 1}
     mouth: {full: 4, wide: 2, thin: 2}
     height: {female: {min: 5' 2", max: 6' 0"}, male: {min: 5' 4", max: 6' 3"}}
-  english: {demonym: "Atarzad", reading: "ah-tar-ZAHD", plural: "Atarzad", land: "Atarzad"}
 
 # terran_analog: "The Israelites of the Exodus and the Conquest in outline, seen from inside: a twelve-tribe people out of bondage, a covenant that forbids images and kings, judges raised for one crisis, a promised land taken from an older urban people. Carries over: genealogy as membership, dietary law, first fruits and pilgrimage, prophets the council cannot place. Departs: the bondage is the nine guest years spent in debt for water to the people the tribes later conquered, not a foreign empire; the tribes are twelve lamp-companies from a road, kin by the lamp and not sons of one father, and no genealogy reaches past the road; a monolatrous fire-cult inside a wider pantheon, the household flame as the term of the land-grant, and the dead given to the fire."
 ---

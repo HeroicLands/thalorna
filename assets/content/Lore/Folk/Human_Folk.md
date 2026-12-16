@@ -1,11 +1,11 @@
 ---
 shortcode: humanflk
-name: {full: Human Folk}
+name: {full: Human Folk, demonym: Human}
 type: lore
 subType: folk
 description: "The Human Folk"
 tags: [lore, lineage]
-data: {packFolder: settinglore, english: {demonym: "Human", reading: "HYOO-mun"}}
+data: {packFolder: settinglore}
 ---
 
 Humans live in farming villages, trading towns and great cities, and among

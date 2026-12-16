@@ -1,6 +1,6 @@
 ---
 shortcode: kelwanukclt
-name: {full: Cedar People, kelw: [kelwanuk], kiichek: ["Ish'bal Ki'ahk"]}
+name: {full: Cedar People, kelw: [kelwanuk], kiichek: ["Ish'bal Ki'ahk"], demonym: Kelwanuk}
 type: lore
 subType: culture
 description: "The Cedar People of the western coast—their beliefs, their mores, and what they hold a person owes."
@@ -65,7 +65,6 @@ data:
     brow: {straight: 4, heavy: 2, arched: 2, bushy: 1}
     mouth: {full: 3, wide: 3, thin: 2, small: 1}
     height: {female: {min: 5' 0", max: 5' 6"}, male: {min: 5' 4", max: 5' 10"}}
-  english: {demonym: "Cedar People", reading: "SEE-der PEE-pul", plural: "Cedar People"}
 
 # terran_analog: "Motifs: a rich temperate rainforest coast of fjords, islands and salmon rivers; cedar-plank houses with carved posts; steamed bentwood boxes and woven bark clothing; seagoing dugout canoes; a small oil fish rendered into grease; competitive giving before witnesses; hereditary names held as property, each with a seat in one coast-wide order; nobles, commoners and raid-taken slaves under one roof; keepers of debt in an unwritten society. Departs: the greatest gift is a fishing place or a grease right given for a season, witnesses are paid when a gift is answered, the keepers of the count recite every house's debts aloud on nights set aside for it and rule nothing, houses descend from a founding gift, a house's gifts are kept as notches on a beam over its door, no house rules another, and the killing of slaves at a feast is ended by a ruling of the count."
 ---

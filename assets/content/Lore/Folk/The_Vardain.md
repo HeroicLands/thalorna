@@ -1,11 +1,11 @@
 ---
 shortcode: vardain
-name: {full: The Vardain, en: [The Holdfolk]}
+name: {full: The Vardain, en: [The Holdfolk], demonym: Vardain}
 type: lore
 subType: folk
 description: "The people of Vardanriich—the northern nation that kept the Khazari's friendship for millennia, conquered by Nordmen sixty years ago and now largely thralls, whose only free remnant lives in the mountain valleys."
 tags: []
-data: {packFolder: eilwith, english: {demonym: "Vardain", reading: "VAR-dane", plural: "Vardain"}}
+data: {lang: khaz, packFolder: eilwith}
 ---
 
 **The Vardain** are a people of the north of [[place-eilwith|Eilwìth]], and their history divides sharply into what

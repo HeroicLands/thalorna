@@ -1,6 +1,6 @@
 ---
 shortcode: jenchaiclt
-name: {full: Jenchai}
+name: {full: Jenchai, demonym: Jenchai}
 type: lore
 subType: culture
 description: "The Jenchai—their beliefs, their mores, and what they hold a person owes."
@@ -57,7 +57,6 @@ data:
     brow: {straight: 5, thin: 3, arched: 1}
     mouth: {small: 4, thin: 3, full: 2}
     height: {female: {min: 4' 11", max: 5' 6"}, male: {min: 5' 2", max: 5' 11"}}
-  english: {demonym: "Jenchai", reading: "JEN-chy", plural: "Jenchai"}
 
 # terran_analog: "Feudal Japan (island feudalism under a sacred and powerless court), with the state's rites carried by possessed women on the logic of the Ryukyuan noro and the king's sister at their head, and of the Korean mudang called by sickness. Carries over: the powerless sacred court, domain lords who are kings in all but name, retainers paid in rice stipends, granted names, and ritual death as a statement. Departs: the Mandate claim against a living mainland empire, the caste ladder inherited from Tantsou, a navy that has kept the strait for nine centuries, and the Ninwo, whose rank over the ministers ends at the shrine gate."
 ---

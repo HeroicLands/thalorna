@@ -1,6 +1,6 @@
 ---
 shortcode: kawiskakclt
-name: {full: Spruce People, kwsk: [kawiskak]}
+name: {full: Spruce People, kwsk: [kawiskak], demonym: Kawiskak}
 type: lore
 subType: culture
 description: "The Spruce People of the northern forest—family hunting bands on snowshoe and canoe, who meet at the fishing lakes each summer and answer to nobody beyond them."
@@ -29,7 +29,6 @@ data:
     brow: {straight: 4, heavy: 2, arched: 2, thin: 1}
     mouth: {thin: 3, full: 3, wide: 2, small: 1}
     height: {female: {min: 5' 0", max: 5' 6"}, male: {min: 5' 4", max: 5' 11"}}
-  english: {demonym: "Spruce People", reading: "SPROOSS PEE-pul", plural: "Spruce People"}
 
 # terran_analog: "Motifs: boreal hunting bands of a few related families, each with a customary winter ground; summer gatherings at fishing lakes and sturgeon runs; leadership by the one who breaks the trail and by talk until all agree; bark canoes, snowshoes and toboggans; animals as persons who give themselves to the courteous; famine feared as a change in a person. Departs: each summer lake has a lake keeper, the eldest woman of the weir-builders, who shares the catch in a bad year and remembers every debt between bands; the bands learn what no one can see by reading the water through a night; a person whom hunger carries over to the dead comes back by bringing out what they hid and serving it to the band at a serving night; the whole lake eats the first catch of the weirs together in the names of the year's dead; the dead go north beyond the treeline to a summer lake of their own; and the killing of the strangers at Loon Lake and the argument it leaves are invented."
 ---

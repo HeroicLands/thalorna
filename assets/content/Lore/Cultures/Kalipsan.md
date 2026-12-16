@@ -1,6 +1,6 @@
 ---
 shortcode: kalipsanclt
-name: {full: Kalipsan, en: [The Kalipsi]}
+name: {full: Kalipsan, en: [The Kalipsi], demonym: Kalipsan}
 type: lore
 subType: culture
 description: "The Kalipsi of the free port of Kalipsa—their beliefs, their mores, and what they hold a person owes."
@@ -20,7 +20,6 @@ data:
     brow: {bushy: 3, straight: 3, arched: 2, heavy: 1}
     mouth: {thin: 3, wide: 2, full: 2, small: 1}
     height: {female: {min: 5' 2", max: 5' 11"}, male: {min: 5' 5", max: 6' 4"}}
-  english: {demonym: "Calypsan", reading: "kuh-LIP-sun", land: "Calypsa"}
 
 # terran_analog: "A free port of the northern seas with a Norse old city and a Norman and Mediterranean merchant quarter, governed like a Hanseatic or Venetian merchant republic. Carries over: shipping houses that are families and firms at once, marine insurance and shares in hulls, an oral sea-law kept by a professional caste, guest-right. Departs: seats weighted by tonnage counted each spring, and a Harbormaster of a single term."
 ---

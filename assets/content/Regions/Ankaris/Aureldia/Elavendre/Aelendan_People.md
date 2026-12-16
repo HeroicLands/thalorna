@@ -1,13 +1,10 @@
 ---
 shortcode: aelendnppl
-name: {full: Áelendan People, en: [People of the Pact]}
+name: {full: Áelendan People, en: [People of the Pact], demonym: Áelendan}
 type: lore
 subType: folk
 description: "Mountain dwellers who preserve the ancestral Pelwar ways and hold a sacred pact with the land itself through unwritten tradition, ritual, and kinship with fae beings."
-data:
-  packFolder: elavendre
-  culture: aelendanclt
-  english: {demonym: "Aelendan", reading: "ay-LEN-dun", plural: "Aelendan"}
+data: {packFolder: elavendre, culture: aelendanclt}
 ---
 
 Parent realm

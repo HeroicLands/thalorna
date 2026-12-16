@@ -1,13 +1,11 @@
 ---
 shortcode: grukaraelwyth
-name: {full: The Grukar of Eilwìth, en: [The Eilwìth Grukar]}
+name: {full: The Grukar of Eilwìth, en: [The Eilwìth Grukar], demonym: Grukar}
 type: lore
 subType: folk
 description: "The Grukar of Eilwìth—nests in every forest and mountain country of the island, established for nearly seven hundred years, at war with everyone and endlessly with the Khazari and the Senali, and a pestilence no realm has been able to clear."
 tags: []
-data:
-  packFolder: eilwith
-  english: {demonym: "Grukar", reading: "GROO-kar", plural: "Grukar", land: "Aelwyth"}
+data: {lang: gruk, packFolder: eilwith}
 ---
 
 **The Grukar of Eilwìth** are the [[lore-grukarfolk|Grukar Folk]] established on [[place-eilwith|Eilwìth]], and have been for the better part of seven

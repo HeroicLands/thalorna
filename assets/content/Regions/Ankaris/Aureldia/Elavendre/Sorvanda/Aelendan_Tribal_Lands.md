@@ -1,6 +1,6 @@
 ---
 shortcode: alndntrblnds
-name: {full: Áelendan Tribal Lands, en: [Tribal Lands, The Interior], demonym: Aelendan}
+name: {full: Áelendan Tribal Lands, en: [Tribal Lands, The Interior], demonym: Áelendan}
 type: place
 subType: region
 description: Mountainous interior of Élavendre, sovereign to the Áelendan tribal confederation—Pelwar forest-dwellers who keep the Old Way.

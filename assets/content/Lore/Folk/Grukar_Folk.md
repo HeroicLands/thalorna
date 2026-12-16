@@ -1,14 +1,11 @@
 ---
 shortcode: grukarfolk
-name: {full: Grukar Folk, en: [grukarfolk]}
+name: {full: Grukar Folk, en: [grukarfolk], demonym: Grukar}
 type: lore
 subType: folk
 description: "A people of great six-limbed insects with no words and no names, each of whose colonies is one spawner and everything she has laid: four castes from one egg, a mind that arrives with the body, and a colony that learns by feeding its wisest to the spawner."
 tags: []
-data:
-  packFolder: settinglore
-  culture: grukarclt
-  english: {demonym: "Grukar", reading: "GROO-kar", plural: "Grukar"}
+data: {packFolder: settinglore, culture: grukarclt}
 ---
 
 Common Names

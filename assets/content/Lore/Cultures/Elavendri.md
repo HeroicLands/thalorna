@@ -1,6 +1,6 @@
 ---
 shortcode: elavendriclt
-name: {full: Élavendri}
+name: {full: Élavendri, demonym: Élavendrian}
 type: lore
 subType: culture
 description: "The Élavendri—their beliefs, their mores, and what they hold a person owes."
@@ -55,7 +55,6 @@ data:
     brow: {arched: 4, thin: 3, straight: 2}
     mouth: {thin: 3, full: 3, small: 2, wide: 1}
     height: {female: {min: 5' 3", max: 6' 0"}, male: {min: 5' 6", max: 6' 4"}}
-  english: {demonym: "Elavendrian", reading: "el-uh-VEN-dree-un", land: "Elavendria"}
 
 # terran_analog: "Northern France and Switzerland (the Pelwar courtly sphere with its bardic colleges and an Alpine highland interior). Carries over: courtly aristocratic houses, bards, mountain monasteries and highland kin peoples. Departs: the Élavendri have the longest contact with the Elder Races and still deal with the Senali only through the Áelendan, and the ancestor tribes (Áelendan) hold the ranges as pact-bound keepers of the old ways."
 ---

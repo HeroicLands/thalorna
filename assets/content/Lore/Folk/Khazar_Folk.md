@@ -1,13 +1,11 @@
 ---
 shortcode: flkkhazar
-name: {full: Khazár Folk, en: [The Deep Folk, The Stone-Wrights, The Under-Kin]}
+name: {full: Khazár Folk, en: [The Deep Folk, The Stone-Wrights, The Under-Kin], demonym: Khazari}
 type: lore
 subType: folk
 description: "The Deep Folk: an eyeless elder people who know the world by smell, by the ground and by sound, and sleep two years in three, in cliff cities that wake for a decade on stores their guardians and human wardens lay up while they sleep."
 tags: [lore, lineage]
-data:
-  packFolder: settinglore
-  english: {demonym: "Khazari", reading: "khah-ZAH-ree", plural: "Khazari"}
+data: {lang: khaz, packFolder: settinglore}
 ---
 
 Common Names

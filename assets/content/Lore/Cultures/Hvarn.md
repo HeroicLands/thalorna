@@ -1,6 +1,6 @@
 ---
 shortcode: hvarnclt
-name: {full: Hvarn}
+name: {full: Hvarn, demonym: Hvarn}
 type: lore
 subType: culture
 description: "The Hvarn—their beliefs, their mores, and what they hold a person owes."
@@ -30,7 +30,6 @@ data:
     brow: {straight: 4, heavy: 3, bushy: 2, thin: 1}
     mouth: {thin: 3, wide: 2, full: 2, small: 1}
     height: {female: {min: 5' 0", max: 5' 8"}, male: {min: 5' 4", max: 6' 1"}}
-  english: {demonym: "Hvarn", reading: "HVARN", plural: "Hvarn"}
 
 # terran_analog: "The Himalaya, Karakoram, Pamir and Tian Shan wall (the Grazian Mountains analogue): drover peoples who guide caravans over the cols. Carries over: pack-beast herding, high summer pastures, a winter spent indoors together. Departs: crossings are assigned by yearly rotation among hearth-heads, the whole people shares one turf long-house, and no authority stands above the hearth."
 ---

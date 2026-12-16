@@ -1,6 +1,6 @@
 ---
 shortcode: grukarclt
-name: {full: Grukar}
+name: {full: Grukar, demonym: Grukar}
 type: lore
 subType: culture
 description: "The Grukar—what hatches with them, how a spawner decides, what a colony remembers by eating its wisest, why no two colonies are alike, and how humans live beside one without a word."
@@ -28,7 +28,6 @@ data:
       definition: "The spawner's hormones, which keep her guard from becoming spawners and reach only a chamber or two."
     - name: "the line"
       definition: "The scent-marks at the edge of a colony's ground, refreshed by its Hushk on their rounds; at Mevrobor, the boundary a hamlet and a nest both keep."
-  english: {demonym: "Grukar", reading: "GROO-kar", plural: "Grukar", land: "Grukarholm"}
 ---
 
 The Grukar have a culture, and none of them learned it. A Grukar hatches knowing how to dig a gallery, which fungus is safe, where the colony's water lies and what a Hushk reared to its full height means, and it hatches wanting what its colony's spawner wants. Everything a human would call the Grukar way of life follows from three facts about them: a colony is one fertile [[being-grkrahk|Grukar-ahk]] and everything she has laid; a Grukar's mind arrives with its body and grows, if at all, only in the channel its caste allows; and nothing passes between them in words. Even the Sha, the one caste that can hear and talk, talk only to outsiders; inside the nest every Grukar converses by scent, posture and the thrum it feels through the ground. [[lore-grukarfolk|Grukar Folk]] describes the body, a great six-limbed insect in a jointed shell, and the society. This note describes what that society holds a Grukar to be for, how a colony thinks and remembers, and what the humans who live near one have learned of it. The Grukar give no names, and every term below is a human one, coined by the frontier peoples who watch them.
