@@ -30,7 +30,7 @@ Hnarvdal's fell is the setting of the kingdom's best-known tale of a seer. **Vel
 
 ## The Present {#present}
 
-A claim anywhere in the north dated "so many winters by the Hnarvdal post" is dated by the valley's notches. The Lawspeakers date a judgment by the sitting that gave it and the skalds date by the name a hall gives a year, and the [[affiliation-skaldscrcl|Skalds' Circle]] makes both agree with the valley's winters.
+The elders ask [[being-althyndeldskr|Althinda Eldskari]] to light the reckoning-post through the dark months. Her tallow runs short, and the merchant who supplies it sells her poor stock at a high price.
 
 ## See Also {#see-also}
 

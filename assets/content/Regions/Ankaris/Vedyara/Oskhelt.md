@@ -33,7 +33,7 @@ Anyone who reaches a door in Oskhelt is fed and housed from the common store, an
 
 ## The Present {#present}
 
-The six hundred and forty who winter in Oskhelt live on the common store, which the hearth-wardens hold and the [[place-suryadvar|Suryadvar]] lineages keep filled out of their own fees. Any lowlander who reaches a door is fed from it, and the hearth-warden whose house it is asks no payment.
+A caravan master borrowed at Oskhelt against last season's crossing and has not come back up. The lineage that lent to him wants the debt collected. In the closed months no Osket goes down below the last [[place-pssshrines|Pass-Shrine]], so the lineage cannot go after him.
 
 ## See Also {#see-also}
 
