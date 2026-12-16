@@ -13545,7 +13545,7 @@ Khazari is written in [[skill-drthrkscrpt|Pirzath]], which has **two forms**. Th
 Key features of **carved Pirzath**:
 
 Letter forms
-: Short angled strokes cut across the grain of the stone, never along it, because along the grain the stone splits; each letter is angular, and the same letter is cut differently in slate and in granite
+: Short angled strokes cut across the grain of the stone, never along it, because along the grain the stone splits; the baseline runs with the grain and the strokes cross it, as the craft's mark of skill; each letter is angular, and the same letter is cut differently in slate and in granite
 
 The line of text
 : Follows a seam, a bedding line or a natural edge of the stone, never a ruled baseline, so no inscription runs straight; reading carved Pirzath well means reading the stone
