@@ -1,11 +1,12 @@
 ---
 shortcode: nclvsrnthl
-name: {full: Enclave of Serenthale}
+name: {full: Enclave of Serenthale, demonym: Serenthalenu}
 type: affiliation
 subType: polity
 description: "The withdrawn Senali enclave of Lirve's sea-facing forest, governed by its own lord, in contact with others only at its own initiative, and the enclave every Arcane Order expedition to Lirve is looking for."
 tags: []
 data:
+  lang: sina
   templatePriority: null
   epithet: null
   symbol: null

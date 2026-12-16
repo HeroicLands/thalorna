@@ -1,6 +1,6 @@
 ---
 shortcode: bnchvzhmvd
-name: {full: Bench of Vazhmavad, en: [The Weighing-Bench]}
+name: {full: Bench of Vazhmavad, en: [The Weighing-Bench], demonym: Dunhari}
 type: affiliation
 subType: polity
 description: "The judging poets of the weighing-place, whose benches once weighed the tribes' disputes and whose oasis is now held by the poet Melkhur."

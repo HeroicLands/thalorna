@@ -1,6 +1,6 @@
 ---
 shortcode: drkrncnfd
-name: {full: Darkaran Confederation}
+name: {full: Darkaran Confederation, demonym: Darkaran}
 type: affiliation
 subType: polity
 description: "The camel confederation of the desert below Tahrodan, joined by a tally of blood the Kingdom of Amradad owes, which Dunhari law gives no way to close because the Shebarader will not stand as a sheikh."
@@ -61,7 +61,6 @@ data:
   parents: [dunhartrbs]
   relations: {kngdmmrdd: nemesis, gvndrcnfd: rival}
   packFolder: dunharadesert
-  english: {demonym: "Darkaran", reading: "dar-KAH-ran", plural: "Darkaran"}
 sohl: {system: {commonSkills: [dunharlng]}}
 ---
 

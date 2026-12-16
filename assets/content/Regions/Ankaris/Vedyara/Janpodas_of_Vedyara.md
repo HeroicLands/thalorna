@@ -3,6 +3,7 @@ shortcode: janpdsvdyr
 name:
   full: Janpodas of Vedyara
   en: [Mahva-Sangra of Vedyara, The Temple-Republics of Vedyara, The Vedyari Janpodas]
+  demonym: Vedyari
 type: affiliation
 subType: polity
 description: The loose cultural-political confederation of Vedyara's village-cluster temple-republics—the small janpodas that, together with the kingdoms, Chendrapur and Vyalendra, make up the bulk of Vedyari political life. No central authority; coordination through the great pilgrimage festivals and the shared Varnuka tradition.
@@ -10,7 +11,6 @@ tags: []
 data:
   culture: vedyariclt
   templatePriority: null
-  english: {demonym: "Vedyari", reading: "ved-YAR-ee", plural: "Vedyari"}
   epithet: null
   symbol: null
   governance:

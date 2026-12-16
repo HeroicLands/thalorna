@@ -1,11 +1,12 @@
 ---
 shortcode: nclvnlpst
-name: {full: Enclave of Nelpesto, sina: [nelpesto]}
+name: {full: Enclave of Nelpesto, sina: [nelpesto], demonym: Nelpestonu}
 type: affiliation
 subType: polity
 description: "The Senali of Nelpesto, the largest enclave of Tantsou, whose Nelpenno is classed Zhazho and deals with the throne, and whose forest sends the empire its rare herbs and medicinal plants."
 tags: []
 data:
+  lang: sina
   templatePriority: null
   epithet: null
   symbol: null

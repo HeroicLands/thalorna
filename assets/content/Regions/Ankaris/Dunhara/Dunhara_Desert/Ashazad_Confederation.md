@@ -1,6 +1,6 @@
 ---
 shortcode: shzdcnfd
-name: {full: Ashazad Confederation}
+name: {full: Ashazad Confederation, demonym: Ashazad}
 type: affiliation
 subType: polity
 description: "The western clans that water at the wells of Khuqet-Miglet, joined because the garrison of Au'Khelathu would renew its peace with one recitation only, and kept by a Hearer who sets that recitation against the scribes' written terms."
@@ -57,7 +57,6 @@ data:
   parents: [dunhartrbs]
   relations: {empireakhlth: rival, garmglykhqtm: rival, trbtvrzvd: unaligned}
   packFolder: dunharadesert
-  english: {demonym: "Ashazad", reading: "ah-shah-ZAHD", plural: "Ashazad"}
 sohl: {system: {commonSkills: [dunharlng]}}
 ---
 

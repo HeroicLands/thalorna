@@ -1,12 +1,12 @@
 ---
 shortcode: chendrapur
-name: {full: Chendrapur}
+name: {full: Chendrapur, demonym: Chendrapuri}
 type: affiliation
 subType: polity
 description: "Vedyara's preeminent center of gemcraft and jewelry, standing marble-bright on the Chandramahi River—artisans whose work commands prices across the known realms."
 data:
+  lang: vedy
   templatePriority: null
-  english: {demonym: "Chandrapuri", reading: "chan-druh-POO-ree"}
   epithet: null
   symbol: null
   governance:

@@ -1,11 +1,12 @@
 ---
 shortcode: trbtvrzvd
-name: {full: Tribe of Tevrazavad}
+name: {full: Tribe of Tevrazavad, demonym: Tevrazavad}
 type: affiliation
 subType: polity
 description: "The tribe that holds the Oasis of Tevrazavad by right of usage and governs itself through a council, under the chieftain Torvash Shiradar."
 tags: []
 data:
+  lang: dunh
   templatePriority: null
   epithet: null
   symbol: null
@@ -37,7 +38,6 @@ data:
   parents: [dunhartrbs]
   relations: {}
   packFolder: dunharadesert
-  english: {demonym: "Tevrazavad", reading: "tev-RAZ-uh-vad", plural: "Tevrazavad"}
 sohl: {system: {commonSkills: [dunharlng]}}
 ---
 

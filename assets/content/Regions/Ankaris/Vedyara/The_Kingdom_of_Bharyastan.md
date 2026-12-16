@@ -1,13 +1,13 @@
 ---
 shortcode: bharyastan
-name: {full: The Kingdom of Bharyastan}
+name: {full: The Kingdom of Bharyastan, demonym: Bharyastani}
 type: affiliation
 subType: polity
 description: The small mountain kingdom of the Bharava highlands—eight valleys, a fort above each, and a standing treaty that sends its horse to Suvargeri for an annual weight of gold.
 tags: []
 data:
+  lang: vedy
   templatePriority: null
-  english: {demonym: "Bharyastani", reading: "bar-yuh-STAH-nee"}
   epithet: null
   symbol: null
   governance:

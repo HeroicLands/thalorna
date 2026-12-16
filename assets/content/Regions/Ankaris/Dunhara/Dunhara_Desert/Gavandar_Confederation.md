@@ -1,6 +1,6 @@
 ---
 shortcode: gvndrcnfd
-name: {full: Gavandar Confederation}
+name: {full: Gavandar Confederation, demonym: Gavandar}
 type: affiliation
 subType: polity
 description: "The sheep-herding confederation of the desert's northern margin, which eats Amradi bread every winter, wants the Kingdom's compact sworn, and fears becoming the second confederation to stop walking."
@@ -61,7 +61,6 @@ data:
   parents: [dunhartrbs]
   relations: {kngdmmrdd: aligned, drkrncnfd: rival}
   packFolder: dunharadesert
-  english: {demonym: "Gavandar", reading: "gah-VAHN-dar", plural: "Gavandar"}
 sohl: {system: {commonSkills: [dunharlng]}}
 ---
 

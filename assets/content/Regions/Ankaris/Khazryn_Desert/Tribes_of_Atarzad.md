@@ -4,11 +4,13 @@ name:
   full: Tribes of Atarzád
   en: [The Flame-born, The Twelve Tribes]
   atar: [atárzadegan, atarzád]
+  demonym: Atarzád
 type: affiliation
 subType: polity
 description: A confederation of twelve tribes who came to Tellumel as wanderers, lived nine years as guests on the dry edge of the belt, and about ninety years ago took four of the Tellumi cities by the Promise of Ataros—the Sacred Flame. They recite the guest years as bondage, a debt for water owed to the people whose cities they now hold. Monolatrous, covenantal, militant, and locked in blood-feud with the Tellumi. They hold those cities and the ground around Mount Burqal, and nothing beyond.
 tags: []
 data:
+  lang: atar
   templatePriority: null
   epithet: null
   symbol: null
@@ -127,7 +129,6 @@ data:
         The Council of the Twelve asks the Toqel's reading and acclaims a Zhudek to put down the Tellumi rising in the Shirvan district. He dies in office when the rising is done, and no Zhudek has been acclaimed since.
       standing: attested
       who: [{ref: affiliation-cncltwelve, role: actor}, {ref: being-sighotornozh, role: witness}]
-  english: {demonym: "Atarzad", reading: "ah-tar-ZAHD", plural: "Atarzad"}
 sohl: {system: {commonSkills: [atarzadilng]}}
 
 # terran_analog: "Israelites of the Exodus and Conquest in outline—twelve-tribe nomadic-pastoral confederation, monolatrous fire-cult, covenantal land-claim, a prophet of the Promise, blood-feud with the indigenous urban polytheists whose territory they seized. Departs: the bondage the tribes recite is the nine guest years on the edge of the belt, a debt for water owed to the people they later conquered, not a foreign empire they escaped; the tribes are the companies of twelve lamps carried on a road, not the sons of one patriarch, and no genealogy reaches past the road; the Promise came to a debtor herdsman in sight of the land."

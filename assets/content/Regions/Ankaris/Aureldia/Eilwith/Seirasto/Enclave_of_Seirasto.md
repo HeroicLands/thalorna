@@ -1,11 +1,12 @@
 ---
 shortcode: nclvhllwwd
-name: {full: Enclave of Seirasto}
+name: {full: Enclave of Seirasto, demonym: Seirastonu}
 type: affiliation
 subType: polity
 description: "The Senali of Eilwìth, about four thousand in the hearths of Seirasto, who raise a Keeper of the Wood by every voice, have raised no king since the Three Sisters, and do not answer to Dúnavarre."
 tags: []
 data:
+  lang: sina
   templatePriority: null
   epithet: null
   symbol: null

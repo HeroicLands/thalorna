@@ -1,11 +1,12 @@
 ---
 shortcode: nclvrvkkst
-name: {full: Enclave of Orvakkasto, sina: [orvakkasto]}
+name: {full: Enclave of Orvakkasto, sina: [orvakkasto], demonym: Orvakkastonu}
 type: affiliation
 subType: polity
 description: "The Senali of Orvakkasto, the smallest enclave of Tantsou and the one on the Chaizho front, kept by its Orvakkanno in the half of its forest the Earthshatter left standing."
 tags: []
 data:
+  lang: sina
   templatePriority: null
   epithet: null
   symbol: null

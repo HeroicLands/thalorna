@@ -1,11 +1,12 @@
 ---
 shortcode: tanvdurakhhld
-name: {full: Tanv-durákh Hold, khaz: [tanv-durákh]}
+name: {full: Tanv-durákh Hold, khaz: [tanv-durákh], demonym: Tanv-durakhi}
 type: affiliation
 subType: polity
 description: "The Khazari of Tanv-durákh, the stronghold at the western end of Tantsou's north-western mountain line, governed by the council of its houses' elders, fed by the Nouwen terrace villages below it, and keeping the wall's gates and the north by turns."
 tags: []
 data:
+  lang: khaz
   templatePriority: null
   epithet: null
   symbol: null

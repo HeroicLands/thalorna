@@ -1,11 +1,12 @@
 ---
 shortcode: nalpnugarhld
-name: {full: Nalp-nugár Hold, khaz: [nalp-nugár]}
+name: {full: Nalp-nugár Hold, khaz: [nalp-nugár], demonym: Nalp-nugari}
 type: affiliation
 subType: polity
 description: "The Khazari of Nalp-nugár, the northernmost hold of Tantsou, behind the sigil-carved stretch of the Palewall, governed by the council of its houses' elders and fed by the Nouwen villages of the valleys below it."
 tags: []
 data:
+  lang: khaz
   templatePriority: null
   epithet: null
   symbol: null

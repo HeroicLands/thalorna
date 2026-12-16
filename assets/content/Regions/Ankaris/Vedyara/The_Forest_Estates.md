@@ -1,13 +1,17 @@
 ---
 shortcode: bhrvdvbhon
-name: {full: The Forest Estates, en: [The Devabhona], vedy: [bharava-devabhona, devabhona]}
+name:
+  full: The Forest Estates
+  en: [The Devabhona]
+  vedy: [bharava-devabhona, devabhona]
+  demonym: Bharava-devabhoni
 type: affiliation
 subType: polity
 description: The temple-estates of the lower Bharava—the one Vedyari arrangement with no assembly in it, holding six hundred miles of forest for the gods and paying for the pilgrim road out of resin, lac and hardwood.
 tags: []
 data:
+  lang: vedy
   templatePriority: null
-  english: {demonym: "Bharavan", reading: "buh-RAH-vun"}
   epithet: The God's Portion
   symbol: A felling-axe laid across a resin-bowl
   governance:

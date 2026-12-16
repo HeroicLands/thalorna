@@ -1,11 +1,12 @@
 ---
 shortcode: kherzlkhmcmp
-name: {full: Kherzulakhem Camp}
+name: {full: Kherzulakhem Camp, demonym: Kherzulakhemi}
 type: affiliation
 subType: polity
 description: "The hunters' camp at the oasis of Kherzulakhem, where the Laws of the Well keep the peace between trackers of both deserts however their tribes stand."
 tags: []
 data:
+  lang: dunh
   templatePriority: null
   epithet: null
   symbol: null

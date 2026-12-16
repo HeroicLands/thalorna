@@ -1,13 +1,13 @@
 ---
 shortcode: bhumipal
-name: {full: Bhumipal}
+name: {full: Bhumipal, demonym: Bhumipali}
 type: affiliation
 subType: polity
 description: The march kingdom of Vedyara's northwest—the road round the wall's end, the treaty with Amradad, the companies that keep the frontier, and the arid coast of the sea of evening.
 tags: []
 data:
+  lang: vedy
   templatePriority: null
-  english: {demonym: "Bhumipali", reading: "boo-mih-PAH-lee"}
   epithet: null
   symbol: null
   governance:

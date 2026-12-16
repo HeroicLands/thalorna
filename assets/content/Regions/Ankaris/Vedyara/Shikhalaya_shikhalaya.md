@@ -1,13 +1,13 @@
 ---
 shortcode: shikhalaya
-name: {full: Shikhalaya}
+name: {full: Shikhalaya, demonym: Shikhalayi}
 type: affiliation
 subType: polity
 description: Highland kingdom of the northern Vedyari passes—austere, martial, and jealous of the caravan routes that carry Vedyara over the wall to the steppe and the east.
 tags: []
 data:
+  lang: vedy
   templatePriority: null
-  english: {demonym: "Shikhalayan", reading: "shih-kuh-LAH-yun"}
   epithet: null
   symbol: null
   governance:

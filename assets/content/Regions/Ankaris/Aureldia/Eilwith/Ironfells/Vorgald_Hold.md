@@ -1,11 +1,12 @@
 ---
 shortcode: vrgldhld
-name: {full: Vorgald Hold, khaz: [varíg]}
+name: {full: Vorgald Hold, khaz: [varíg], demonym: Vorgaldi}
 type: affiliation
 subType: polity
 description: "The Khazari hold in the eastern heights of the Aiòrnfells and the Vardain valleys beneath it, governed by the council of its houses' elders, fed by the free Vardain it protects, and belonging to no Eilwìthan realm."
 tags: []
 data:
+  lang: khaz
   templatePriority: null
   epithet: null
   symbol: null

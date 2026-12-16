@@ -1,11 +1,12 @@
 ---
 shortcode: nclvthlss
-name: {full: Enclave of Ethalosse}
+name: {full: Enclave of Ethalosse, demonym: Ethalossenu}
 type: affiliation
 subType: polity
 description: "The Senali of Ethalosse, the threshold enclave at the eastern edge of the Áelendan tribal lands, governed by its own lord and dealing with the human world only through the Áelendan who carry what is said."
 tags: []
 data:
+  lang: sina
   templatePriority: null
   epithet: null
   symbol: null

@@ -1,6 +1,6 @@
 ---
 shortcode: shvndcnfd
-name: {full: Shavend Confederation}
+name: {full: Shavend Confederation, demonym: Shavend}
 type: affiliation
 subType: polity
 description: "The goat-herders of the Pale Floor's edges, who hold no well, water every summer as guests of the tribes that hold the northern wells, tie their sleepers to the tent-pole in the storm season, and lose their own people onto the salt in the storms."
@@ -57,7 +57,6 @@ data:
   parents: [dunhartrbs]
   relations: {strmcltsbzhrms: unaligned, kngdmmrdd: unaligned}
   packFolder: dunharadesert
-  english: {demonym: "Shavend", reading: "shah-VEND", plural: "Shavend"}
 sohl: {system: {commonSkills: [dunharlng]}}
 ---
 

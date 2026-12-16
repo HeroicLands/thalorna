@@ -1,11 +1,12 @@
 ---
 shortcode: nclvlrss
-name: {full: Enclave of Aelirosse}
+name: {full: Enclave of Aelirosse, demonym: Aelirossenu}
 type: affiliation
 subType: polity
 description: "The Senali of Aelirosse in the Silver Forests, governed by their own lord, answering to neither the crown of Élavendre nor the Áelendan Wardens, and closer to their Áelendan neighbors than any Senali community in the world."
 tags: []
 data:
+  lang: sina
   templatePriority: null
   epithet: null
   symbol: null

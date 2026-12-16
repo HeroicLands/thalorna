@@ -1,6 +1,10 @@
 ---
 shortcode: talgnugarhld
-name: {full: Talg-nugár Hold, khaz: [talg-nugár], en: [The Watching of the Snow]}
+name:
+  full: Talg-nugár Hold
+  khaz: [talg-nugár]
+  en: [The Watching of the Snow]
+  demonym: Talg-nugari
 type: affiliation
 subType: polity
 description: "A hold of the Khazár Folk above the tree line, governed by the council of its houses' elders and fed by the farmers of the valley beneath it."

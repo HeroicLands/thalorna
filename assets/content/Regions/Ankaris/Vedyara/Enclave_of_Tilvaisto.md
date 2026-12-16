@@ -1,11 +1,16 @@
 ---
 shortcode: nclvtlvst
-name: {full: Enclave of Tilvaisto, sina: [tilvaisto], en: [The Place of the Seam of Light]}
+name:
+  full: Enclave of Tilvaisto
+  sina: [tilvaisto]
+  en: [The Place of the Seam of Light]
+  demonym: Tilvaistonu
 type: affiliation
 subType: polity
 description: "The Senali enclave on the ridge the gatherers of the upper Bharava call the Standing Lights, kept by its Tilvainno and divided over the gatherers an estate keeper has licensed past the old line."
 tags: [gm]
 data:
+  lang: sina
   templatePriority: null
   epithet: null
   symbol: null

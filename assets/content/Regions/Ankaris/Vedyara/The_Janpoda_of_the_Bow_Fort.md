@@ -1,13 +1,12 @@
 ---
 shortcode: dnrktjnpd
-name: {full: The Janpoda of the Bow-Fort, vedy: [danurkot janpoda]}
+name: {full: The Janpoda of the Bow-Fort, vedy: [danurkot janpoda], demonym: Danurkoti}
 type: affiliation
 subType: polity
 description: The temple-republic of Danurkot—the villages of the upper Sarveda valley federated around the ancient bow-fort and its great temple of Mahajaya, governed by a sabhra with an unusually strong Sentija presence and famed across Vedyara for its archery academies.
 tags: []
 data:
   templatePriority: null
-  english: {demonym: "Danurkot", reading: "dah-NUR-koht"}
   epithet: null
   symbol: null
   governance:

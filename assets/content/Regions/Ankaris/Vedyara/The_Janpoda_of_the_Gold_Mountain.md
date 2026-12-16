@@ -1,13 +1,12 @@
 ---
 shortcode: suvrgrjnpd
-name: {full: The Janpoda of the Gold Mountain, vedy: [suvargeri janpoda]}
+name: {full: The Janpoda of the Gold Mountain, vedy: [suvargeri janpoda], demonym: Suvargeri}
 type: affiliation
 subType: polity
 description: The temple-republic of Suvargeri—the villages of the Bharava highlands federated around the gold-bearing mountain whose alluvial wash has funded their three great Mahajaya temples for fourteen centuries. Wealthy by janpoda standards, philosophically restrained about its wealth, and the seat of the most respected metallurgical-and-jewelers' tradition outside Chendrapur.
 tags: []
 data:
   templatePriority: null
-  english: {demonym: "Suvargeri", reading: "soo-var-GEH-ree"}
   epithet: null
   symbol: null
   governance:

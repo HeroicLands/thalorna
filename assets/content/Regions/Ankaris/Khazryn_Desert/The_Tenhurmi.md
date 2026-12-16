@@ -1,6 +1,6 @@
 ---
 shortcode: tenhurmi
-name: {full: The Tenhurmi, en: [The Peak People]}
+name: {full: The Tenhurmi, en: [The Peak People], demonym: Tenhurmi}
 type: affiliation
 subType: polity
 description: "A small herding people of the high valleys on the Grazian north face above the Western Descent, kin to the Tellumi by the old genealogies, who recite the roll of the seven peaks with the founders' names in it and come down once a year to the salt market at Mernagord."
@@ -8,7 +8,6 @@ tags: []
 data:
   culture: khazrynclt
   templatePriority: null
-  english: {demonym: "Tenhurmi", reading: "ten-HUR-mee"}
   epithet: null
   symbol: null
   governance:
