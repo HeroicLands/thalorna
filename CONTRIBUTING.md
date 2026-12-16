@@ -238,7 +238,9 @@ whose region speaks another tongue.
 _Vilérian_ beside _Viléria_, or _Khelathi_. It is a Rómandon word, spelled by
 Pronouncing Thalorna with its marks, and never an English respelling. A
 demonym follows its language's own pattern: where the language's note states
-the pattern, follow it.
+the pattern, follow it. A place that has no demonym form in its own language
+keeps its declared English word as the demonym, as Hellád Region keeps
+Helladian.
 
 ```yaml
 name: { full: Vilérian, demonym: Vilérian }

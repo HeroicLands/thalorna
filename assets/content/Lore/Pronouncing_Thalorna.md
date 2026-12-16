@@ -86,37 +86,15 @@ data:
 
 This guide shows how to say the names and words of Thalorna's tongues using ordinary letters. Its rules are few, and once they are learned any word in the setting can be read aloud at sight.
 
-Those letters follow a system of their own, **Rómandon**: the way Thalorna's tongues are written in the roman alphabet, with this guide as its rules. The name is built like _romaji_, from roman and the Vilari ending _-andon_, which means "a written thing." It is said _ROH-mahn-dohn_, [/ˈromɑndon/]{.ipa}. Rómandon is not English spelling: each of its letters keeps one sound, and an English word in these pages is only a hint at a Rómandon sound.
+None of Thalorna's peoples write in Roman letters. The spellings here are **Rómandon**, a transcription made for readers, with this guide as its rules. Each letter has one sound wherever it stands, and every letter is sounded, so there are no silent letters. Rómandon is not English spelling. The sound belongs to the letter, and an English word in these pages is only a hint at it. Every language of Thalorna is written in Rómandon and read by these same rules. A language uses some of these sounds and leaves others aside, but no language reads a letter differently.
 
-[[place-worldthlrn|The World of Thalorna]] is home to a great many peoples, and nearly every one of them has its own tongue. Their words reach the table as the names of people and places, as oaths and titles, and as lines of song. This guide gives every one of those words the same simple reading, so that a name never met before can still be said with confidence.
+## Letters, marks and sounds
 
-Saying a name the way its own speakers say it is one of the quiet pleasures of play. It costs nothing at the table, and it brings the world a little closer: the river city sounds unlike the mountain hold, and a stranger's name carries a hint of the land that gave it. This guide is an invitation to try it.
-
-## Plain letters, one sound each
-
-None of Thalorna's peoples write in Roman letters. The spellings in these pages are a transcription made for readers, Rómandon, and they are built to be easy. Each letter has one sound, wherever it stands. Every letter is sounded, so there are no silent letters, and Rómandon follows none of the odd English spellings that trip readers up. A word is said the way it is written.
-
-## Why there are marks at all
-
-Plain letters show which sounds a word has, but they cannot show everything about how it is said. They cannot show which syllable is stressed, where the voice rises or falls, or that a vowel is short. A few small marks carry exactly those things. Each mark has one meaning and only one, so everyone at the table says the word the same way.
-
-Accent marks can look fussy, and plenty of readers find them off-putting at first. They are used sparingly here. Most words carry none, and a mark appears only where it changes how the word is said. Each one is a small, friendly hint about the word's sound, and there are only five to learn.
-
-## The marks can be ignored
-
-A reader who ignores every mark still says each word recognizably, and the game works perfectly well. The marks bring a word closer to its speakers' own sound; they are never a test. The same goes for the few harder sounds below. Each comes with a plainer sound that is always fine to use instead.
-
-## The official sound, and IPA
-
-Every sound in this guide is given two ways: as an everyday comparison from English, and in the International Phonetic Alphabet (IPA), which records the official pronunciation exactly. The sound belongs to the Rómandon letter. The English word is only a hint at it, and the letter keeps that one sound in every word, however English spells the sound elsewhere. IPA is not needed for play, since the comparisons are close enough. For the curious, the [International Phonetic Association's chart](https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html#eng) plays each symbol aloud, and [Wikipedia's IPA key](https://en.wikipedia.org/wiki/Help:IPA) explains the symbols with English examples.
-
-## One guide for every tongue
-
-Every language of Thalorna is written in Rómandon and read by these same rules. A language uses some of these sounds and leaves others aside, which is part of what gives each tongue its own flavor, but no language reads a letter differently. Once the rules below are familiar, every word in the setting is open to you.
+Each sound is given two ways: as a comparison from English, and in the International Phonetic Alphabet (IPA), which records the official pronunciation exactly. IPA is not needed for play. Five small marks show what plain letters cannot: an acute marks the stressed syllable, a grave a short vowel, a diaeresis a vowel group said as two syllables, and a caron or circumflex a rising or falling tone on a held vowel. Each mark has one meaning, most words carry none, and a mark appears only where it changes how the word is said. A reader who ignores every mark still says each word recognizably. Each harder sound comes with a plainer one that is always fine to use instead.
 
 ## Vowels
 
-Each Rómandon vowel letter has one sound, stressed or not, at the start of a word or at its end, where an English vowel letter changes its sound from word to word. A final _e_ is sounded too, never silent as in English spelling: _eda_ is _ED-ah_, [/ˈɛdɑ/]{.ipa}.
+Each Rómandon vowel letter has one sound, stressed or not, at the start of a word or at its end, where an English vowel letter changes its sound from word to word. A final _e_ is sounded too, never silent as in English spelling: _kele_ is _KEH-leh_, [/ˈkɛlɛ/]{.ipa}.
 
 ```sql
 SELECT array_to_string(list_transform(letters, x -> '_' || x || '_'), ', ') AS "Letter",
@@ -146,7 +124,7 @@ Any other two vowels side by side are both said, each its own syllable: _koa_ is
 
 ### Held vowels
 
-A doubled _aa_, _ii_ or _uu_ is the same vowel held a little longer. It is the only way a long vowel is written, and the single vowel is always fine.
+A doubled _aa_, _ii_ or _uu_ is the same vowel held a little longer. It is the only way a long vowel is written.
 
 ```sql
 SELECT array_to_string(list_transform(letters, x -> '_' || x || '_'), ', ') AS "Held vowel",
@@ -170,7 +148,7 @@ So _kàt_ is _cat_, [/kæt/]{.ipa}, _kìdni_ is _KID-nee_, [/ˈkɪdni/]{.ipa}, _
 
 ## Consonants
 
-Most Rómandon consonants have the sound they usually have in English, and the English word beside each one is a hint at that sound. Every one is sounded, _s_ is always the _s_ of _sun_, and _g_ is always the hard _g_ of _go_. A few letters written together make a single sound, and they are in the table with the rest:
+Most Rómandon consonants have the sound they usually have in English. _s_ is always the _s_ of _sun_, and _g_ is always the hard _g_ of _go_. A few letters written together make a single sound, and they are in the table with the rest:
 
 ```sql
 SELECT array_to_string(list_transform(letters, x -> '_' || x || '_'), ', ') AS "Letter",
@@ -184,19 +162,19 @@ Two letters of the roman alphabet stand alone in no Rómandon word. The letter _
 
 ### _h_ beside a consonant
 
-An _h_ that is not part of one of the pairs above (_ch_, _sh_, _th_, _dh_, _kh_, _gh_, _zh_) is a breath. Before a consonant it is a breath leading into it: _hlask_ opens on a breathy _l_, [/hlɑsk/]{.ipa}. After a consonant it is a breath following it: _bharava_ is a _b_ with a puff of air after it, _b-hah-RAH-vah_, [/bʱɑˈrɑvɑ/]{.ipa}. At the end of a word it is a soft breath, as in _sah_, [/sɑh/]{.ipa}. A silent _h_ is always fine.
+An _h_ that is not part of one of the pairs above (_ch_, _sh_, _th_, _dh_, _kh_, _gh_, _zh_) is a breath. Before a consonant it is a breath leading into it: _hlask_ opens on a breathy _l_, [/hlɑsk/]{.ipa}. After a consonant it is a breath following it: _bharava_ is a _b_ with a puff of air after it, _b-hah-RAH-vah_, [/bʱɑˈrɑvɑ/]{.ipa}. At the end of a word it is a soft breath, as in _sah_, [/sɑh/]{.ipa}. A silent _h_ may be said instead.
 
 ### Doubled consonants
 
-A doubled consonant is held a little: _sharru_ is _SHAR-roo_, [/ˈʃɑrːu/]{.ipa}. The consonant said once is always fine.
+A doubled consonant is held a little: _sharru_ is _SHAR-roo_, [/ˈʃɑrːu/]{.ipa}. The consonant may be said once.
 
 ### Two consonants at the start of a word
 
-Where a word opens on two consonants that English never starts a word with, they are said together, running straight into each other. _Dvon_ is one syllable, [/dvon/]{.ipa}, and _mbala_ is _MBAH-lah_, [/ˈmbɑlɑ/]{.ipa}, the hum of the _m_ flowing straight into the _b_. A slight vowel between the two, as in _em-BAH-lah_, is always fine, and so is a silent _k_ or _g_ before _n_, as in _knee_.
+Where a word opens on two consonants that English never starts a word with, they are said together, running straight into each other. _Dvon_ is one syllable, [/dvon/]{.ipa}, and _mbala_ is _MBAH-lah_, [/ˈmbɑlɑ/]{.ipa}, the hum of the _m_ flowing straight into the _b_. A slight vowel may come between the two, as in _em-BAH-lah_, and a _k_ or _g_ before _n_ may be silent, as in _knee_.
 
 ### The catch
 
-An apostrophe is a catch in the throat, the little stop in the middle of _uh-oh_, [/ʔ/]{.ipa}. It adds no syllable. _Ne'_ is _neh_ with a stop at the end, [/nɛʔ/]{.ipa}, and _ish'bal_ is _ISH-bahl_ with a stop after the _sh_, [/ˈiʃʔbɑl/]{.ipa}. After a consonant, as in _k'ayik_, the consonant itself is said with the catch, [/ˈkʼɑjik/]{.ipa}. The consonant said plainly, with a short break after it or none, is always fine.
+An apostrophe is a catch in the throat, the little stop in the middle of _uh-oh_, [/ʔ/]{.ipa}. It adds no syllable. _Ne'_ is _neh_ with a stop at the end, [/nɛʔ/]{.ipa}, and _ish'bal_ is _ISH-bahl_ with a stop after the _sh_, [/ˈiʃʔbɑl/]{.ipa}. After a consonant, as in _k'ayik_, the consonant itself is said with the catch, [/ˈkʼɑjik/]{.ipa}. The consonant may instead be said plainly, with a short break after it or none.
 
 ## The marks
 
@@ -230,7 +208,7 @@ A **diaeresis** starts a new syllable at the vowel it sits on. _Kau_ is one syll
 
 In some tongues the voice rises or falls on a long vowel, and that tone is part of the word. A **caron** (_ǎ_) marks a rising tone, the lift of a surprised _oh?_. A **circumflex** (_â_) marks a falling tone, the drop of a firm _no_. A tone mark sits only on a held vowel, _aa_, _ii_ or _uu_, and always on its first letter: _ǎa_, _âa_. A word carries at most one.
 
-A toned syllable is also the stressed one, unless an acute sits elsewhere in the word. _Kǎalara_ is _KAAH-lah-rah_ with the voice rising on the first syllable, [/ˈkɑ̌ːlɑrɑ/]{.ipa}, and _Kâalara_ is the same with the voice falling, [/ˈkɑ̂ːlɑrɑ/]{.ipa}. In _Kǎalará_ the acute takes the stress to the end and the first syllable still rises, [/kɑ̌ːlɑˈrɑ/]{.ipa}. Tone marks are read the same way everywhere, in prose, in names and in verse. Saying the word on a level voice, with only its stress, is always fine.
+A toned syllable is also the stressed one, unless an acute sits elsewhere in the word. _Kǎalara_ is _KAAH-lah-rah_ with the voice rising on the first syllable, [/ˈkɑ̌ːlɑrɑ/]{.ipa}, and _Kâalara_ is the same with the voice falling, [/ˈkɑ̂ːlɑrɑ/]{.ipa}. In _Kǎalará_ the acute takes the stress to the end and the first syllable still rises, [/kɑ̌ːlɑˈrɑ/]{.ipa}. Tone marks are read the same way everywhere, in prose, in names and in verse. A word may instead be said on a level voice, with only its stress.
 
 ## Counting syllables
 
@@ -240,11 +218,11 @@ A hyphen inside a word keeps two letters from forming a group, without adding a 
 
 ## Names of peoples
 
-The name of a people of the setting, and the word for one of its people, are Rómandon like the name of any in-world subject, and this guide reads them. A people's name is written the way its own language writes it, and the word for one person follows that language's own pattern; where the language's note states the pattern, the word follows it. English text uses the same spelling, marks and all; a people's name has no separate English spelling. So _Vilérian_, the word for one of the [[lore-vylarianclt|Vilérian]] people, is said _vee-LEH-ree-ahn_, [/viˈlɛriɑn/]{.ipa}. Without its acute the word would take the usual stress, _vee-leh-REE-ahn_, so the mark is part of how the word is written.
+The name of a people of the setting, and the word for one of its people, are Rómandon like the name of any in-world subject, and this guide reads them. A people's name is written the way its own language writes it, and the word for one person follows that language's own pattern; where the language's note states the pattern, the word follows it. English text uses the same spelling, marks and all; a people's name has no separate English spelling. So _Vilérian_, the word for one of the [[lore-vylarianclt|Vilérian]] people, is said _vee-LEH-ree-ahn_, [/viˈlɛriɑn/]{.ipa}. Without its acute the word would take the usual stress, _vee-leh-REE-ahn_, so the mark is part of how the word is written. A place that has no demonym form in its own language keeps its declared English word as the demonym, as Hellád Region keeps Helladian.
 
 ## Punctuation
 
-When a line of a Thalorna tongue is written out, such as a quoted line of Elavendri or a verse of a Senali poem, it uses one shared set of punctuation, and each mark says what kind of sentence it closes. English prose around it keeps ordinary English punctuation, and these marks appear only inside the line itself. Most of them look familiar. Three are worth learning, because they carry what a voice would: `‼` closes an order, `«` and `»` open and close a quotation, and `‹` and `›` mark a quotation inside another.
+When a line of a Thalorna tongue is written out, such as a quoted line of Élavendri or a verse of a Senali poem, it uses one shared set of punctuation, and each mark says what kind of sentence it closes. English prose around it keeps ordinary English punctuation, and these marks appear only inside the line itself. Most of them look familiar. Three are worth learning, because they carry what a voice would: `‼` closes an order, `«` and `»` open and close a quotation, and `‹` and `›` mark a quotation inside another.
 
 | Mark    | What it does                                                                      |
 | ------- | --------------------------------------------------------------------------------- |
@@ -261,6 +239,16 @@ When a line of a Thalorna tongue is written out, such as a quoted line of Elaven
 | `//`    | ends a stanza                                                                     |
 
 Such a line has no semicolon or colon: a pause is a comma, and two whole sentences are written as two. In verse, a line that opens with periods is indented one step for each period.
+
+## About this guide
+
+[[place-worldthlrn|The World of Thalorna]] is home to a great many peoples, and nearly every one of them has its own tongue. Their words reach the table as the names of people and places, as oaths and titles, and as lines of song. This guide gives every one of those words the same simple reading, so that a name never met before can still be said with confidence.
+
+Saying a name the way its own speakers say it is one of the quiet pleasures of play. It costs nothing at the table, and it brings the world a little closer: the river city sounds unlike the mountain hold, and a stranger's name carries a hint of the land that gave it. This guide is an invitation to try it.
+
+The marks bring a word closer to its speakers' own sound; they are never a test. For the curious, the [International Phonetic Association's chart](https://www.internationalphoneticassociation.org/IPAcharts/IPA_charts_TI/IPA_charts_TI.html#eng) plays each IPA symbol aloud, and [Wikipedia's IPA key](https://en.wikipedia.org/wiki/Help:IPA) explains the symbols with English examples.
+
+The name Rómandon is built like _romaji_, from roman and the Vilari ending _-andon_, which means "a written thing." It is said _ROH-mahn-dohn_, [/ˈromɑndon/]{.ipa}.
 
 ## Elsewhere in Thalorna {#elsewhere}
 
