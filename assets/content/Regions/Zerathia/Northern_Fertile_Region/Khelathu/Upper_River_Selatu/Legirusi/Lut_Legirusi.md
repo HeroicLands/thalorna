@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Lut-Legirusi** (about 4,800 people) is a mason's estate-town in [[place-legirusiselt|Legirusi Selat]], with its own grain-lands and its own granary. It houses the master masons' families and the apprentices of the temple-workshops.
-
-Masters, apprentices and their wives run its households. A master who dies without an heir breaks up his workshop, and the town loses its best hands to the capital.
+Families of the master masons live at **Lut-Legirusi**, an estate-town of about 4,800 people in [[place-legirusiselt|Legirusi Selat]]. The apprentices of the temple-workshops lodge there too. The town has its own grain-lands and its own granary. This year the estate-towns send their sons to the quarries for the ration. Each household is run by a master, his wife and his apprentices.
 
 ## See Also {#see-also}
 
 [[place-legirusiselt|Legirusi Selat]]
-: The selat country that holds it
+: Stone country of the white cliffs and the temple-workshops
 
 [[affiliation-selatlegirus|The Selat of Legirusi]]
-: The selat that rules it
+: Selat that rules the masons' estate-town
 
 [[place-legirusi|Legirusi]]
-: The selat capital
+: Seat to which the craftsmen go when a workshop breaks up

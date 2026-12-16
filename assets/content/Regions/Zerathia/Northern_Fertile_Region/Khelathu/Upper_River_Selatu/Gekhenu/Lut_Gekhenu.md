@@ -21,17 +21,15 @@ data:
 
 ## Overview {#overview}
 
-**Lut-Gekhenu** (about 6,100 people) is an estate-town of the library-temples in [[place-gekhenuselat|Gekhenu Selat]], two days from [[place-gekhenu|Gekhenu]]. The temples own its fields, and the grain that the tenants render feeds the scholars and the pilgrims who study at [[place-gekhenu|Gekhenu]].
-
-Stewards, tenants and tally-clerks run the town. A tenant who withholds grain from the temple faces a scribe's inquiry, and an inquiry can last longer than a harvest.
+Every field around **Lut-Gekhenu** belongs to the library-temples of [[place-gekhenu|Gekhenu]], two days' journey away in [[place-gekhenuselat|Gekhenu Selat]]. Its 6,100 people are the temples' tenants, and stewards and tally-clerks run the town for them. The tenants render barley to the temples, and that barley feeds the scholars and the pilgrims who study at Gekhenu. By the temples' reckoning the river did not rise at its appointed time this year, and the harvest is smaller.
 
 ## See Also {#see-also}
 
 [[place-gekhenuselat|Gekhenu Selat]]
-: The selat country that holds it
+: Library country, with the temples' estates two days out
 
 [[affiliation-selatgekhenu|The Selat of Gekhenu]]
-: The selat that rules it
+: Taxes and courts of the library country
 
 [[place-gekhenu|Gekhenu]]
-: The selat capital
+: Library-temples of Reth'Sa'ar, whose scribes eat the town's barley

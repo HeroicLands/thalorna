@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Yath-Gekhenu** (about 7,400 people) is a paper-and-ink town in [[place-gekhenuselat|Gekhenu Selat]], downstream of [[place-gekhenu|Gekhenu]]. The library-temples buy its sheets, inks and reed-pens, and the barges that carry the stationery upriver return with grain.
-
-Ink-makers, pen-cutters and binders work for the temples' scribes. A fire in the drying-sheds can destroy a year's stock, and a shortage of oak-gall closes the ink-works. It is larger than the capital because the paper and ink trades need drying-sheds and water, which the crowded capital lacks.
+The paper-makers and ink-makers of **Yath-Gekhenu** supply the library-temples of [[place-gekhenu|Gekhenu]], upstream in [[place-gekhenuselat|Gekhenu Selat]]. Yath-Gekhenu is larger than Gekhenu, with about 7,400 people. The paper and ink trades need drying-sheds and water, and the crowded capital lacks both. Barges carry the sheets, inks and reed-pens upriver and return with grain. The reed-cutters of [Zel-Shenqar]{.name data-type="place/settlement"} send their reeds downstream to the paper-makers. The temple's stipends to the paper-and-ink towns have shrunk with this year's smaller harvest.
 
 ## See Also {#see-also}
 
 [[place-gekhenuselat|Gekhenu Selat]]
-: The selat country that holds it
+: Reed and library country along the river
 
 [[affiliation-selatgekhenu|The Selat of Gekhenu]]
-: The selat that rules it
+: Authority over Zel-Shenqar and its reed beds
 
 [[place-gekhenu|Gekhenu]]
-: The selat capital
+: Upstream seat whose scribes write on the town's paper

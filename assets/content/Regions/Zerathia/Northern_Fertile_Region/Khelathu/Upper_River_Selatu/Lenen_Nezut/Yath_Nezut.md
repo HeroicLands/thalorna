@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Yath-Nezut** (about 5,000 people) is a ram-shrine town in [[place-lenenneztslt|Lenen-Nezut Selat]], upstream of [[place-lenennezut|Lenen-Nezut]]. The shrine's herds graze the hillsides, and the shrine's tenants grow grain on the river terraces.
-
-Herders, shearers and shrine-servants fill its lanes. A year of rams that will not breed is read as a sign, and the shrine's priests demand offerings until the sign is removed.
+The herds of the ram-shrine at **Yath-Nezut** graze the hillsides upstream of [[place-lenennezut|Lenen-Nezut]], in [[place-lenenneztslt|Lenen-Nezut Selat]]. Yath-Nezut's 5,000 people include the herders and shearers who tend the shrine's flocks and the servants who keep the shrine. The shrine's tenants grow grain on the river terraces. The ram-cult of the chief temple of Uqa'a takes a share of every herd.
 
 ## See Also {#see-also}
 
 [[place-lenenneztslt|Lenen-Nezut Selat]]
-: The selat country that holds it
+: Hillside pastures and river terraces of the horse-and-ram country
 
 [[affiliation-selatlennnzt|The Selat of Lenen-Nezut]]
-: The selat that rules it
+: Polity of the ram-shrine and its river terraces
 
 [[place-lenennezut|Lenen-Nezut]]
-: The selat capital
+: Walled seat whose temple of Uqa'a keeps the ram-cult

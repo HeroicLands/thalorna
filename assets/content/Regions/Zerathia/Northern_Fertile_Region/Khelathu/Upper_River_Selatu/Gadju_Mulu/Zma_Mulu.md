@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zma-Mulu** (about 6,500 people) is a flax-and-waterfowl town in the floodbasin of [[place-gadjumuluslt|Gadju-Mulu Selat]], a short punt from [[place-gadjumulu|Gadju-Mulu]]. The flax-fields yield fiber and seed, and the traders who buy them bring grain back from the dry country.
-
-Retters, spinners and bird-catchers live along the channels. A wet year rots the flax in the pits, and a dry one starves the basin of its water-birds. It is larger than the capital because the flax-fields of the floodbasin employ more households than the capital's offices need.
+**Zma-Mulu** is the largest flax town of [[place-gadjumuluslt|Gadju-Mulu Selat]]. With 6,500 or so people, the flax town is bigger than the seat at [[place-gadjumulu|Gadju-Mulu]], a short punt away, because the flax-fields employ more households than the seat's offices do. Along the channels, the households ret the flax, spin it and catch water-birds. The spun fiber goes to the linen that the valley is known for, and the traders who buy it bring grain back from the dry country. This year the flood-basin is half dry, and the flax villages have lost their wet ground and their reed.
 
 ## See Also {#see-also}
 
 [[place-gadjumuluslt|Gadju-Mulu Selat]]
-: The selat country that holds it
+: Floodbasin country of flax and water-birds
 
 [[affiliation-selatgadjuml|The Selat of Gadju-Mulu]]
-: The selat that rules it
+: Government of the linen country
 
 [[place-gadjumulu|Gadju-Mulu]]
-: The selat capital
+: The selat's seat, smaller than Zma-Mulu and a short punt away

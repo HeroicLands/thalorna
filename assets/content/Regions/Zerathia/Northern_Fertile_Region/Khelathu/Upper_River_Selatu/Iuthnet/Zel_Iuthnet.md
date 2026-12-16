@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Iuthnet** (about 6,600 people) is a healing-temple town in [[place-iuthnetselat|Iuthnet Selat]], upstream of [[place-iuthnet|Iuthnet]]. The patients who come to the temple eat the barley and beans of the farms nearby, and the town sells them its bread at temple prices.
-
-Healers, apothecaries and bearers staff the wards. An outbreak inside the wards closes the gates for a month, and the town starves while the sick are held.
+Upstream of [[place-iuthnet|Iuthnet]] lies the healing-temple town of **Zel-Iuthnet**, in [[place-iuthnetselat|Iuthnet Selat]]. Its 6,600 people live by the patients, who eat the barley and beans of the nearby farms and buy bread at temple prices. Healers and apothecaries tend the patients in the wards, and bearers carry them. An outbreak inside the wards closes the gates, and the town goes hungry while the sick are held.
 
 ## See Also {#see-also}
 
 [[place-iuthnetselat|Iuthnet Selat]]
-: The selat country that holds it
+: Pilgrim country where patients come to the healing temple of Zel-Iuthnet
 
 [[affiliation-selatiuthnet|The Selat of Iuthnet]]
-: The selat that rules it
+: Selat that governs the healing-temple town
 
 [[place-iuthnet|Iuthnet]]
-: The selat capital
+: Pilgrim seat downstream, where the wards and birth-shrines pay the wages

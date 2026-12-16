@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Lenen** (about 6,100 people) is a horse-pasture town in [[place-lenenneztslt|Lenen-Nezut Selat]], on the dry plain behind the old capital of [[place-lenennezut|Lenen-Nezut]]. The meadows feed its herds, and the barley that its breeders buy arrives from the river villages.
-
-Breeders, drovers and saddlers live on the plain. A horse sickness takes a stud in a week, and the old capital's proud families sell their mounts last. It is larger than the old capital because the open plain behind it has room for the herds and the breeders' households that the walled seat lacks.
+Horses for the remount trade are bred at **Zel-Lenen**, on the dry plain behind the old capital of [[place-lenennezut|Lenen-Nezut]]. The walled seat is smaller than Zel-Lenen, which has about 6,100 people. The open plain has room for the herds and the breeders' households, and the walled seat does not. Meadows feed the herds, and the breeders buy their barley from the river villages. A horse sickness can take a whole stud in a week. The pasture dries earlier this year, and the herders ask for water-rights on the canals.
 
 ## See Also {#see-also}
 
 [[place-lenenneztslt|Lenen-Nezut Selat]]
-: The selat country that holds it
+: Dry plain and river villages of the horse country
 
 [[affiliation-selatlennnzt|The Selat of Lenen-Nezut]]
-: The selat that rules it
+: Levy and court of the horse country
 
 [[place-lenennezut|Lenen-Nezut]]
-: The selat capital
+: Old walled capital, with less room than the plain

@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Yath-Getha** (about 4,500 people) is a charcoal-and-ore depot of [[place-lutgethazalunome|Lut-Getha-Zalu Selat]], on the mound where the hill-roads meet the river. Barges take its ore down to the smiths, and the barges return with grain.
-
-Carters, ore-weighers and charcoal-burners work its yards. A mine collapse in the hills cuts the ore, and an ore-weigher who cheats is thrown into the river.
+Where the hill-roads of [[place-lutgethazalunome|Lut-Getha-Zalu Selat]] meet the river, the depot town of **Yath-Getha**, home to about 4,500 people, stands on a mound. Carters bring charcoal and ore down from the hills. Barges take the ore down to the smiths and come back with grain. A mine collapse in the hills cuts the ore.
 
 ## See Also {#see-also}
 
 [[place-lutgethazalunome|Lut-Getha-Zalu]]
-: The selat country that holds it
+: Country of the hill-roads that end at the ore depot
 
 [[affiliation-selatltgthzl|The Selat of Lut-Getha-Zalu]]
-: The selat that rules it
+: Ruling selat of the forges and their fuel
 
 [[place-lutgetha|Lut-Getha]]
-: The selat capital
+: Forge seat that takes the ore by barge

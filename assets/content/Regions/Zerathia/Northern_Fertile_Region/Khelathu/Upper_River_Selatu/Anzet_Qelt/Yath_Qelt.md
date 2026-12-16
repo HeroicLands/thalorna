@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Yath-Qelt** (about 4,600 people) is a tomb-guards' town at the edge of the necropolis in [[place-anzetqeltnome|Anzet-Qelt Selat]]. The guards and their families live on a ration of grain from the temple and on the barley that their small plots yield.
-
-The guards patrol the cliff tombs against thieves who tunnel from the desert side. A guard who sells a secret to a robber loses his hands, and a guard who dies on watch is buried in the cliff beside the kings.
+Tomb-guards and their families make up **Yath-Qelt**, a town of about 4,600 people at the edge of the necropolis in [[place-anzetqeltnome|Anzet-Qelt Selat]]. Each guard draws a grain ration from the temple. The chief temple of Hezmu'iri at [[place-anzet|Anzet]] pays that ration out of its embalming fees, and the families add barley from their own small plots. Thieves tunnel toward the cliff tombs from the desert side, and the guards patrol against them. A guard found selling a tomb's secret loses his hands.
 
 ## See Also {#see-also}
 
 [[place-anzetqeltnome|Anzet-Qelt]]
-: The selat country that holds it
+: Necropolis country patrolled by the guards of Yath-Qelt
 
 [[affiliation-selatanztqlt|The Selat of Anzet-Qelt]]
-: The selat that rules it
+: Rulers of Anzet-Qelt, the tombs and the guards' town
 
 [[place-anzet|Anzet]]
-: The selat capital
+: Where the temple of Hezmu'iri pays the guards' ration out of embalming fees

@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Getha** (about 5,500 people) is a gold-and-bronze craft town of [[place-lutgethazalunome|Lut-Getha-Zalu Selat]], on the river road. Its goldsmiths work for the temples, and the bread of the town comes from the estates that the temples hold nearby.
-
-Goldsmiths, casters and engravers share its workshops. A robbery of a goldsmith's strongroom brings the inspectors in, and everyone in the street is a suspect until the gold turns up.
+For the temples, the goldsmiths of **Zel-Getha** work gold and bronze. The craft town stands on the river road in [[place-lutgethazalunome|Lut-Getha-Zalu Selat]], and casters and engravers share its workshops with the goldsmiths. Bread for its 5,500 or so people comes from the estates that the temples hold nearby. Each craft-temple keeps a ledger of every order, and an apprentice is bound to a master for seven years.
 
 ## See Also {#see-also}
 
 [[place-lutgethazalunome|Lut-Getha-Zalu]]
-: The selat country that holds it
+: River-road country of the forge towns
 
 [[affiliation-selatltgthzl|The Selat of Lut-Getha-Zalu]]
-: The selat that rules it
+: Tribute rolls and levy of the goldsmiths' selat
 
 [[place-lutgetha|Lut-Getha]]
-: The selat capital
+: Selat capital, a forge town of ceremonial arms

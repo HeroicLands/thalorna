@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Lut-Khelenet** (about 7,900 people) is a land-survey town in [[place-khelenetzslt|Khelenet-Zu Selat]], where the scribes who remeasure the fields after each flood train and lodge. The farms around it feed the scribes' households, and the surveyors' fees keep the town's granary full.
-
-Cord-stretchers, surveyors and boundary-stone setters make up its population. A boundary dispute that the surveyors cannot settle goes to the assize at [[place-khelenetzu|Khelenet-Zu]], and a bribe that is found out ends a career. It is larger than the capital because the surveyors' schools lodge their pupils and households here, away from the assize.
+After each flood, scribes remeasure the fields of [[place-khelenetzslt|Khelenet-Zu Selat]], and this year the work is slower and the quarrels longer. These scribes train and lodge at **Lut-Khelenet**. The surveyors' schools keep their pupils and households in the town, away from the assize, so its 7,900 people outnumber those of the seat at [[place-khelenetzu|Khelenet-Zu]]. The farms around Lut-Khelenet feed the scribes' households, and the surveyors' fees keep the town granary full. Most townsmen are cord-stretchers, surveyors or setters of boundary stones. Boundary disputes that the surveyors cannot settle go to the assize at Khelenet-Zu.
 
 ## See Also {#see-also}
 
 [[place-khelenetzslt|Khelenet-Zu Selat]]
-: The selat country that holds it
+: Flood-plain whose fields the surveyors remeasure
 
 [[affiliation-selatkhelntz|The Selat of Khelenet-Zu]]
-: The selat that rules it
+: Keeper of the survey, the scribal bureau and the assize
 
 [[place-khelenetzu|Khelenet-Zu]]
-: The selat capital
+: Assize town where unsettled boundary disputes go

@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Gar-Thelqen** (about 5,200 people) is a half-empty temple town in [[place-maguathenslt|Magu-Thelqen Selat]], a short ride from [[place-maguathen|Magu-Thelqen]]. The wide avenues were laid out for a population that never arrived, and the people who live there farm the open lots and eat what the lots yield.
-
-Gardeners, squatters and a few priests fill the empty houses. A squatter who occupies a house that has an owner may find the owner's agent at the door, and the empty quarter is a refuge for fugitives.
+The wide avenues of **Gar-Thelqen** were laid out for more people than ever came. Only about 5,200 people live there, and half the temple town stands empty. Fugitives shelter in the empty quarters, and a squatter in a house that has an owner may find the owner's agent at the door. Gar-Thelqen lies a short ride from [[place-maguathen|Magu-Thelqen]] in [[place-maguathenslt|Magu-Thelqen Selat]]. The townspeople farm the open lots between the empty houses and eat what the lots yield.
 
 ## See Also {#see-also}
 
 [[place-maguathenslt|Magu-Thelqen Selat]]
-: The selat country that holds it
+: Land of the half-filled temple towns
 
 [[affiliation-selatmaguthn|The Selat of Magu-Thelqen]]
-: The selat that rules it
+: Selat that holds Gar-Thelqen's empty avenues
 
 [[place-maguathen|Magu-Thelqen]]
-: The selat capital
+: Planned city with too few people for its plan

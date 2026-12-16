@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Pelgun** (about 6,400 people) is a caravan-yard town in [[place-selatpelgunnome|Selat-Pelgun]], at the end of the eastern desert roads beside [[place-iqu|Iku]]. The caravans buy grain, water and fodder from the farms along the river before they set out, and the town's inns and yards live on the trade.
-
-Caravan masters, camel-sellers and guides fill its yards. A caravan that does not return leaves a hole in the town's credit, and desert raiders know the departure dates.
+The eastern desert roads end at **Zel-Pelgun**, beside [[place-iqu|Iku]] in [[place-selatpelgunnome|Selat-Pelgun]]. The town's 6,400 people live by its caravan-yards, which outfit the caravans. Before a caravan sets out, its masters buy grain, water and fodder from the river farms. In the yards, camel-sellers and guides deal with the caravan masters, and the yards lend against the caravans. Desert raiders know the departure dates, and a caravan that does not return leaves its loans in the town unpaid.
 
 ## See Also {#see-also}
 
 [[place-selatpelgunnome|Selat-Pelgun]]
-: The selat country that holds it
+: Selat at the river end of the eastern roads
 
 [[affiliation-selatsltplgn|The Selat of Selat-Pelgun]]
-: The selat that rules it
+: Selat that receives the eastern caravans
 
 [[place-iqu|Iku]]
-: The selat capital
+: Seat beside the caravan-yards, which sells what the caravans carry

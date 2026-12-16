@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Magu-Iuthnet** (about 8,000 people) is a birth-shrine town in [[place-iuthnetselat|Iuthnet Selat]], in a garden ring around a shrine of the mother-goddess. Midwives and pilgrims from the whole river fill its inns, and the farms of the selat supply their meals.
-
-Midwives, wet-nurses and amulet-sellers live here. A birth that goes wrong in the shrine's precinct brings the temple's inquiry on the midwife, and a mother's death is a public matter.
+**Magu-Iuthnet** is built inside a ring of gardens around a shrine of the mother-goddess. The town is as large as [[place-iuthnet|Iuthnet]], the seat of [[place-iuthnetselat|Iuthnet Selat]]: each has about 8,000 people. Midwives and pilgrims come from the whole river and fill the inns, and the farms of the selat supply their meals. Many townspeople are midwives, wet-nurses or amulet-sellers. A death in the shrine's precinct brings the temple's inquiry on the midwife, and a mother's death there is a public matter.
 
 ## See Also {#see-also}
 
 [[place-iuthnetselat|Iuthnet Selat]]
-: The selat country that holds it
+: Births-and-cures country along the river
 
 [[affiliation-selatiuthnet|The Selat of Iuthnet]]
-: The selat that rules it
+: Government over the shrine of the mother-goddess and its town
 
 [[place-iuthnet|Iuthnet]]
-: The selat capital
+: Equal-sized seat with the chief temple of Uzn'era

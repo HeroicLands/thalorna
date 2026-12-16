@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Anzet** (about 5,700 people) is an embalmers' town at the desert edge in [[place-anzetqeltnome|Anzet-Qelt Selat]], close to [[place-anzet|Anzet]]. Its linen, salt and resin come from other selatu, and its own people buy bread from the farms of the flood-plain with the fees of the embalming-houses.
-
-Embalmers, linen-wrappers and coffin-makers fill its workshops. A plague that fills the houses with bodies pays well, and the town's trade depends on deaths in cities far away.
+Embalming is the trade of **Zel-Anzet**, a town at the desert edge of [[place-anzetqeltnome|Anzet-Qelt Selat]], close to [[place-anzet|Anzet]]. About 5,700 people live in Zel-Anzet, as many as in Anzet itself. Bodies come to its embalming-houses from cities far away, and the linen, salt and resin the houses use come from other selatu. The townspeople buy their bread with the houses' fees, which pass through Anzet's granary.
 
 ## See Also {#see-also}
 
 [[place-anzetqeltnome|Anzet-Qelt]]
-: The selat country that holds it
+: Desert-edge selat country of the embalmers and the cliff tombs
 
 [[affiliation-selatanztqlt|The Selat of Anzet-Qelt]]
-: The selat that rules it
+: Courts, taxes and levies of the embalmers' selat
 
 [[place-anzet|Anzet]]
-: The selat capital
+: Temple town through whose granary the embalmers' fees pass

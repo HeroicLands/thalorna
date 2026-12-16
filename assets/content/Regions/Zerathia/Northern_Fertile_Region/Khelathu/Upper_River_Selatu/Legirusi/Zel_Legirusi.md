@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Legirusi** (about 7,000 people) is a quarry town in [[place-legirusiselt|Legirusi Selat]], below the white cliffs. Its workers eat the barley and beans carted up from the river farms, and the monument-carvers of [[place-legirusi|Legirusi]] buy its blocks.
-
-Quarrymen, haulers and wedge-setters work in crews under a master. A rockfall kills a crew in an instant, and a wrong cut ruins a block worth a year's wages.
+Above **Zel-Legirusi** rise the white cliffs where the quarries of [[place-legirusiselt|Legirusi Selat]] lie. Below the cliffs live about 7,000 people, who eat barley and beans carted up from the river farms. The monument-carvers of [[place-legirusi|Legirusi]] buy the town's blocks. Quarrymen, haulers and wedge-setters work in crews, each under a master. A rockfall in the quarries can kill a whole crew. The gangs that cut and haul stone are larger this year, because the villages' own fields are dry.
 
 ## See Also {#see-also}
 
 [[place-legirusiselt|Legirusi Selat]]
-: The selat country that holds it
+: Selat country whose white cliffs hold the quarries
 
 [[affiliation-selatlegirus|The Selat of Legirusi]]
-: The selat that rules it
+: Stone-working selat whose carving the temples and tombs of the empire buy
 
 [[place-legirusi|Legirusi]]
-: The selat capital
+: Town of the monument-carvers who buy the blocks

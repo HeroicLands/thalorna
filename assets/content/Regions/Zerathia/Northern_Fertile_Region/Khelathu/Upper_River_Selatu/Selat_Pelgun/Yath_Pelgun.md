@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Yath-Pelgun** (about 5,300 people) is a harvest-festival town in [[place-selatpelgunnome|Selat-Pelgun]], on the river a day's ride from [[place-iqu|Iku]]. The festival crowds eat the town's stored grain, and the town's farms produce the beer and bread that the festival uses.
-
-Brewers, bakers and shrine-keepers do their work in the festival weeks. A bad harvest cancels the festival and the town's trade with it, and the shrines' priests ask the farmers to give anyway.
+Harvest festivals bring crowds to **Yath-Pelgun**, a river town of [[place-selatpelgunnome|Selat-Pelgun]] a day's ride from [[place-iqu|Iku]]. The beer and bread for the festival come from the town's own farms, and the brewers, bakers and shrine-keepers among its 5,300 people are busiest in the festival weeks. This year the harvest is thinner, the festivals are shorter and the feasts smaller. The crowds eat the town's stored grain.
 
 ## See Also {#see-also}
 
 [[place-selatpelgunnome|Selat-Pelgun]]
-: The selat country that holds it
+: River and desert country of the festivals and the caravans
 
 [[affiliation-selatsltplgn|The Selat of Selat-Pelgun]]
-: The selat that rules it
+: Selat whose temple estates gather their harvest for the god's festivals
 
 [[place-iqu|Iku]]
-: The selat capital
+: Caravan seat a day's ride away

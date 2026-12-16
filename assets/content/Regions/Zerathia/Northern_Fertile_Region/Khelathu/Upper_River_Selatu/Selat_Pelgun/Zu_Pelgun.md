@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zu-Pelgun** (about 4,300 people) is a well-and-pasture town of [[place-selatpelgunnome|Selat-Pelgun]] on the edge of the desert, where herders bring their flocks to water. The river farms feed it by cart.
-
-Herders, well-keepers and shepherds' wives live here. A well that goes brackish in a dry year forces the herders to move on, and their departure takes the town's trade with them.
+At the wells of **Zu-Pelgun**, on the desert edge of [[place-selatpelgunnome|Selat-Pelgun]], herders water their flocks. Well-keepers and shepherds' wives live in the town alongside the herders, about 4,300 people in all. Food comes by cart from the river farms.
 
 ## See Also {#see-also}
 
 [[place-selatpelgunnome|Selat-Pelgun]]
-: The selat country that holds it
+: Wells and pastures where the river country meets the desert
 
 [[affiliation-selatsltplgn|The Selat of Selat-Pelgun]]
-: The selat that rules it
+: Government of Selat-Pelgun and its well town
 
 [[place-iqu|Iku]]
-: The selat capital
+: Capital that buys its bread from the river farms

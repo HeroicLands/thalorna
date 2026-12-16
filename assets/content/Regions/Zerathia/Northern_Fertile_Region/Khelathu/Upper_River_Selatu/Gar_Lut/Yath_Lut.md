@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Yath-Lut** (about 3,200 people) is a spring-side town in [[place-garlutselat|Gar-Lut Selat]], built on a mound above a mineral spring that the healers prize. Pilgrims pay for baths and lodgings, and the farms behind the mound send grain to the lodging-houses.
-
-Bath-keepers, masseurs and lodgers share the mound. A spring that runs dry or foul would end the town, and the keepers inspect it at every dawn.
+**Yath-Lut** stands on a mound above a mineral spring that the healers of [[place-garlutselat|Gar-Lut Selat]] prize. About 3,200 people share the mound: bath-keepers, masseurs and lodgers. Pilgrims pay for the baths and lodgings, and the farms behind the mound send grain to the lodging-houses.
 
 ## See Also {#see-also}
 
 [[place-garlutselat|Gar-Lut Selat]]
-: The selat country that holds it
+: Where the healers prize the spring below Yath-Lut
 
 [[affiliation-selatgarlut|The Selat of Gar-Lut]]
-: The selat that rules it
+: Halzi'a's government over the spring and its mound
 
 [[place-garlut|Gar-Lut]]
-: The selat capital
+: Healing-shrine town that buys herbs from Yath-Lut and Magu-Lut

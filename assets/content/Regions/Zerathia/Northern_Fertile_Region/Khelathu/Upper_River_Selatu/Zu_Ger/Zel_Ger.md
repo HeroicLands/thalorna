@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Ger** (about 7,400 people) is a mortuary-service town in [[place-zugernome|Zu-Ger Selat]], close to the old royal burial-ground beside [[place-chegu|Chegu]]. The priests, tomb-keepers and offering-bearers who tend the dead buy their bread from the valley farms with the temple's stipend.
-
-Priests, offering-bearers and stone-cleaners keep the tombs. A tomb-robbery at the ancient burial-ground shames the whole selat, and the town's keepers answer for every missing object.
+The 7,400 or so people of **Zel-Ger** serve the old royal burial-ground beside [[place-chegu|Chegu]], in [[place-zugernome|Zu-Ger Selat]]. The temple pays a stipend to the town's priests, tomb-keepers and offering-bearers, who buy their bread from the valley farms with it. A tomb-robbery at the burial-ground shames the whole selat, and the keepers of Zel-Ger answer for every missing object. An offering-bearer who is dismissed has no other trade in the selat.
 
 ## See Also {#see-also}
 
 [[place-zugernome|Zu-Ger]]
-: The selat country that holds it
+: Valley of the ancient royal burial-ground
 
 [[affiliation-selatzuger|The Selat of Zu-Ger]]
-: The selat that rules it
+: Selat shamed by any robbery of its royal tombs
 
 [[place-chegu|Chegu]]
-: The selat capital
+: Home of the chief temple of Hezmu'iri and the tombs' foundations

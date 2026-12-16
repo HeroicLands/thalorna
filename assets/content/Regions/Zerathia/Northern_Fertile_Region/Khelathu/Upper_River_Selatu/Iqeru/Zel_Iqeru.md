@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Iqeru** (about 8,300 people) is a grain-market town in the wheatlands of [[place-iqeruselat|Iqeru Selat]], a day from [[place-iqeru|Iqeru]]. Its farms and the sun-temples' irrigated estates grow more grain than the district eats, and the market exports the rest by barge.
-
-Grain-factors, measurers and barge-captains do their business at its granaries. A rigged measure ends a factor's license, and a rat plague in the granaries ends a season's profit. It is larger than the capital because the granaries stand at the head of the barge route, where the grain trade gathers.
+At the head of the barge route in [[place-iqeruselat|Iqeru Selat]] stand the granaries of **Zel-Iqeru**, a day from [[place-iqeru|Iqeru]]. The selat's wheat is sold in the town's market. Zel-Iqeru's farms and the sun-temples' irrigated estates grow more grain than the district eats, and the surplus leaves by barge. About 8,300 people live in Zel-Iqeru, more than in Iqeru, because the grain trade gathers at the granaries. The largest buyer of the surplus is the temple vaults at Iqeru.
 
 ## See Also {#see-also}
 
 [[place-iqeruselat|Iqeru Selat]]
-: The selat country that holds it
+: Wheatlands that fill the granaries of Zel-Iqeru
 
 [[affiliation-selatiqeru|The Selat of Iqeru]]
-: The selat that rules it
+: Wheat country's selat, with its market town and its canal-head
 
 [[place-iqeru|Iqeru]]
-: The selat capital
+: Temple seat a day away, whose vaults buy the most grain

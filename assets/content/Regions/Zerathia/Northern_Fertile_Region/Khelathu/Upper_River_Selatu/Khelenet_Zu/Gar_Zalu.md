@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Gar-Zalu** (about 6,400 people) is an assize-market town of [[place-khelenetzslt|Khelenet-Zu Selat]] on the road to the capital. Litigants from the villages lodge and eat here while their cases wait, and the farms of the plain supply the inns.
-
-Pleaders, scribes and process-servers fill its inns. A long suit drains a farmer's savings into the innkeepers' hands, and a lost suit leaves the farmer homeless.
+Village litigants lodge at **Gar-Zalu** while they wait on the assize. About 6,400 people live in the town, which stands on the road to [[place-khelenetzu|Khelenet-Zu]] in [[place-khelenetzslt|Khelenet-Zu Selat]]. The litigants eat and sleep at its inns until their cases are heard, and pleaders, scribes and process-servers crowd the same inns. The farms of the plain supply the inns. The longer a suit runs, the more of a farmer's savings pass into the innkeepers' hands.
 
 ## See Also {#see-also}
 
 [[place-khelenetzslt|Khelenet-Zu Selat]]
-: The selat country that holds it
+: Plain whose farmers bring their suits to the assize
 
 [[affiliation-selatkhelntz|The Selat of Khelenet-Zu]]
-: The selat that rules it
+: Holder of the assize-courts the litigants wait on
 
 [[place-khelenetzu|Khelenet-Zu]]
-: The selat capital
+: Assize seat at the end of the road

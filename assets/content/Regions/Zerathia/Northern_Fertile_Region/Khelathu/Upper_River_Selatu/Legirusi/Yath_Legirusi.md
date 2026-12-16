@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Yath-Legirusi** (about 5,800 people) is a stone-carving town of [[place-legirusiselt|Legirusi Selat]] on the river bank, where the rough blocks are dressed and loaded. The workshops buy grain from the farms on the opposite bank by ferry.
-
-Dressers, loaders and barge-builders crowd the wharves. An overloaded barge sinks with a god's statue aboard, and the carvers' guild pays the damages out of the crew's wages.
+Rough blocks from the quarries come down to **Yath-Legirusi** on the river bank, where they are dressed and loaded. Dressers, loaders and barge-builders work the wharves of this town of some 5,800 people in [[place-legirusiselt|Legirusi Selat]]. The workshops buy their grain from the farms on the opposite bank and bring it across by ferry. This year the stone-barges ride lower than usual on the shallow river, and an overloaded barge can sink with a god's statue aboard. Each block carries the mark of its quarry and its yard, so a flaw can be traced to the crew that cut it.
 
 ## See Also {#see-also}
 
 [[place-legirusiselt|Legirusi Selat]]
-: The selat country that holds it
+: White-cliff country whose stone leaves from the bank at Yath-Legirusi
 
 [[affiliation-selatlegirus|The Selat of Legirusi]]
-: The selat that rules it
+: Quarrying selat, where every block bears the marks of its quarry and yard
 
 [[place-legirusi|Legirusi]]
-: The selat capital
+: Temple seat whose workshops take the dressed blocks
