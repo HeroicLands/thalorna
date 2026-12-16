@@ -18,11 +18,15 @@ data:
 
 ## Overview {#overview}
 
-**Frithholt** (290 people) is a Varokh village of [[place-skathwald|Skathwald]] under the [[lore-dovettm|dove]], and the Other Chief holds its leading seat. It is the village nearest the old lost ground, and it shelters displaced kin without claiming them as its own. It has kept that custom since the Waking, when a Grukar colony took three villages in a winter; [[lore-grimakburning|the Burning at Grimak]] tells how.
+**Frithholt** shelters displaced kin without claiming them as its own. The custom dates from the Waking, when a Grukar colony took three villages in a winter ([[lore-grimakburning|The Burning at Grimak]]), and of all the [[place-skathwald|Skathwald]] villages it stands nearest the old lost ground of those three. Frithholt has 290 people and the [[lore-dovettm|dove]] for a totem.
 
 ## The Present {#present}
 
-The village goes on sheltering displaced kin without claiming them as its own, and the Other Chief holds the leading seat. It is the village nearest the old lost ground and one of the villages nearest [[place-thraholt|Thraholt]], the young Grukar nest at the edge of the Grimak thicket, and the Skathwald elders have not decided whether to muster against it.
+The clearings and fields of the three lost villages have grown back to young wood, with the line of a field wall under the moss here and there. A young Grukar nest, [[place-thraholt|Thraholt]], now stands at the edge of [[place-grimak|Grimak]], and Skathwald has not decided what to do about it.
+
+:::secret {title="Whose ground it was"}
+The families of Frithholt know whose those clearings were. They are the best-drained ground in Skathwald's east, and they wait only for the trees to be cut back.
+:::
 
 ## See Also {#see-also}
 
@@ -34,3 +38,6 @@ The village goes on sheltering displaced kin without claiming them as its own, a
 
 [[lore-grimakburning|The Burning at Grimak]]
 : the war behind the custom
+
+[[place-thraholt|Thraholt]]
+: the young Grukar nest at the edge of Grimak

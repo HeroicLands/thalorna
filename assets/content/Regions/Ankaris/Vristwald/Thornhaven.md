@@ -30,7 +30,7 @@ Thornhaven's tension runs along the same frontier that built it: a village this 
 
 ## The Present {#present}
 
-The War Chief answers the Velanthian river-princes' agents directly, because the agents do not wait for a council to convene, and the Other Chief's seat is left arguing custom and kinship debts while the frontier's business is settled around it. The heir of [[place-brvvsh|Brevavesh]] wants the half-burned fort at Theodburg held again with a forest war-band in it, and his agents are asking which village would send one ([[lore-princesfort|The Prince's Fort]]). At Thornhaven they go to the [[being-wrchfthrnhvn|War Chief of Thornhaven]], who is ready to agree for the season's pay and the crossing, and the [[being-thrchfthrnhvn|Other Chief of Thornhaven]] asks who feeds a garrison in a season without silver. Ermina fishes the lake, Thaldrá crews the river-boats that carry the village's goods toward the grain-belt, and the village is useful to the princes as an auxiliary and trusted by them as nothing more. The elders say loudly, and the Other Chief loudest, that Thornhaven belongs among the Vristwald tribes.
+The heir of [[place-brvvsh|Brevavesh]] wants the half-burned fort at Theodburg held again with a forest war-band in it, and his agents are asking which village would send one ([[lore-princesfort|The Prince's Fort]]). At Thornhaven they go to the [[being-wrchfthrnhvn|War Chief of Thornhaven]], who is ready to agree for the season's pay and the crossing. The [[being-thrchfthrnhvn|Other Chief of Thornhaven]] asks who feeds a garrison in a season without silver. She will witness a bargain only if it is spoken before both peoples at the place it binds, and never one with tribute in it.
 
 ## See Also {#see-also}
 

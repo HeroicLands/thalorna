@@ -18,13 +18,13 @@ data:
 
 ## Overview {#overview}
 
-**Sundhaven** (370 people) stands on the western shore of [[place-falkhaven|Falkhaven]] under the [[lore-whalettm|whale]], and its Shaman holds the leading seat. In the worst of [[lore-threewinters|the Three Winters]] a whale came ashore and fed the village until the thaw, and its ribs stand over the village gate.
+A whale's ribs stand over the gate of **Sundhaven**, on the western shore of [[place-falkhaven|Falkhaven]]. In the worst of [[lore-threewinters|the Three Winters]] the whale came ashore and fed the village until the thaw, and the [[lore-whalettm|whale]] is the totem Sundhaven keeps.
 
 Varokh villages name each winter for what happened in it, and Sundhaven's is the winter the whale came ashore ([[lore-wintertally|The Tally of Winters]]). [[lore-hungerraids|The Hunger Raids]] tell the same winter from the other side, as the lean years that sent war-bands over the passes.
 
 ## The Present {#present}
 
-The whale's ribs stand over the village gate, and the Shaman, who holds the leading seat, keeps the story of the winter the whale came ashore. Sundhaven's winter is named for it ([[lore-wintertally|The Tally of Winters]]). The village stands on the shore where [[affiliation-sonsmuspell|the Sons of Eldheim]] have come ashore and burned villages since about 635, and the western elders have not agreed to a common muster against them.
+Sundhaven is led by its Shaman, who keeps the story of the whale winter, and the shore the whale came in on is the shore [[affiliation-sonsmuspell|the Sons of Eldheim]] have come ashore on since about 635. At [[place-arnwern|Arnwern]], the first village they burned and the worst, they burned the Shaman before the eagle stone, and their Blazewarden, [[being-sirethoskhol|Sirethos Kolsamis]], has sworn to sacrifice the forest's Shamans ([[lore-westernshore|The Sons on the Western Shore]]).
 
 ## See Also {#see-also}
 

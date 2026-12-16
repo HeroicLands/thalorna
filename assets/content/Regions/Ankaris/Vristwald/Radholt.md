@@ -18,13 +18,13 @@ data:
 
 ## Overview {#overview}
 
-**Radholt** (320 people) is a Varokh village of [[place-skathwald|Skathwald]] under the [[lore-crowttm|crow]], and its Shaman holds the leading seat. A grove council there chooses when to sound the alarm.
+When anyone goes missing near [[place-grimak|Grimak]], **Radholt** sounds its alarm at once, and the whole village goes out with torches before dark, because a person who has answered the voice from the thicket walks toward the hollow and does not stop. A grove council keeps the choice of when to sound it, and the custom dates from [[lore-grimakburning|the Burning at Grimak]].
 
-The alarm sounds the moment anyone is missing near [[place-grimak|Grimak]]. The whole village goes out with torches before dark, because a person who has answered the voice from the thicket walks toward the hollow and does not stop. The custom dates from [[lore-grimakburning|the Burning at Grimak]].
+Its totem is the [[lore-crowttm|crow]], and it is a [[place-skathwald|Skathwald]] village of 320.
 
 ## The Present {#present}
 
-The grove council keeps the decision to sound the alarm, and it sounds the moment anyone is missing near [[place-grimak|Grimak]]. The whole village goes out with torches before dark. At the thicket's edge the young nest of [[place-thraholt|Thraholt]] grows, and the Skathwald elders have not decided whether to muster against it. The Shaman holds the leading seat under the crow.
+Radholt's young men walk the ring of burned stumps at night, to say they did. From the ring they see what is new at the thicket's edge, where a young Grukar colony has built [[place-thraholt|Thraholt]]: fresh longhouses, fresh trampling, and hunters where none came before. A muster against it needs the elders of the Skathwald villages to agree that the danger is common to all of them, the elders who must agree descend from the villages that argued over the first muster, and they have not decided.
 
 ## See Also {#see-also}
 

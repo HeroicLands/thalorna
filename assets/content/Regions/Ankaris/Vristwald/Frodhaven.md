@@ -18,15 +18,13 @@ data:
 
 ## Overview {#overview}
 
-**Fródhaven** (280 people) is a Varokh village of [[place-vandstein|Vandstein]] under the [[lore-owlttm|owl]], and its Shaman holds the leading seat. The Shaman knows where the owl pair roosts in the village's woods.
+[[lore-legionsroad|The Legions' Road]] went where its engineers wanted except at **Fródhaven**, a [[place-vandstein|Vandstein]] village of 280, where it bends around the shelter the village holds sacred, and the bend is still in the ruts. The village tells it as the one time the legions were made to ask, and the tellings disagree about what the village was paid.
 
-[[lore-legionsroad|The Legions' Road]] went where its engineers wanted except at Fródhaven, where it bends around the village's sacred shelter, and the bend is still in the ruts. The village tells it as the one time the legions were made to ask, and the tellings disagree about what the village was paid.
-
-[[being-vndrcgrwld|Vandarik ira Garwald wur Fródhaven]] of [[affiliation-blckpnwlvs|the Blackpine Wolves]] bears the village's name.
+The [[lore-owlttm|owl]] is Fródhaven's totem, and a pair of owls roosts somewhere in the village's woods.
 
 ## The Present {#present}
 
-The bend in the ruts of [[lore-legionsroad|the Legions' Road]] is still there, and the village tells it as the one time the legions were made to ask. The tellings still disagree about what the village was paid. The Shaman knows where the owl pair roosts, and Vandarik bears the village's name among the Blackpine Wolves.
+Where the owl pair roosts is known to the Shaman, who holds the village's leading seat. The village's name travels further than its people do: [[being-vndrcgrwld|Vandarik ira Garwald wur Fródhaven]] carries it among [[affiliation-blckpnwlvs|the Blackpine Wolves]] as the gang's talker, a Vilérian merchant he cheated at [[place-edrenburg|Edrenburg]] has not forgotten him, and no village shelters him now.
 
 ## See Also {#see-also}
 

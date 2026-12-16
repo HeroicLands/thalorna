@@ -18,13 +18,13 @@ data:
 
 ## Overview {#overview}
 
-**Weskstein** (380 people) is a Varokh village of [[place-skathwald|Skathwald]] under the [[lore-bearttm|bear]], and its Shaman holds the leading seat. It grew up around a standing stone. One of the three villages a Grukar colony took in the Waking had kept its totem in that stone, and the scattered families of the lost village still visit it.
+**Weskstein** grew up around a standing stone in [[place-skathwald|Skathwald]]. One of the three villages a Grukar colony took in the Waking had kept its totem in that stone; [[lore-grimakburning|The Burning at Grimak]] tells how the survivors of the three villages scattered.
 
-[[lore-grimakburning|The Burning at Grimak]] tells how the survivors of the three villages scattered.
+Weskstein's own totem is the [[lore-bearttm|bear]].
 
 ## The Present {#present}
 
-The scattered families of the lost village still visit the standing stone where it kept its totem. The Shaman holds the leading seat under the bear. The young Grukar nest of [[place-thraholt|Thraholt]] grows at the edge of the Grimak thicket, and the Skathwald elders, who must agree before any muster, have not decided whether to raise one against it.
+The scattered families of the lost village still come to visit the stone. A bear may be hunted in Weskstein's woods only with the approval of its Shaman, who also leads the village, and after a rite the Shaman performs to protect the hunter and appease the spirit.
 
 ## See Also {#see-also}
 
@@ -36,3 +36,6 @@ The scattered families of the lost village still visit the standing stone where 
 
 [[lore-grimakburning|The Burning at Grimak]]
 : the war that scattered the families
+
+[[place-thraholt|Thraholt]]
+: the young Grukar nest at the edge of Grimak

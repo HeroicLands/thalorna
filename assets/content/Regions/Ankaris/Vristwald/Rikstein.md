@@ -18,11 +18,11 @@ data:
 
 ## Overview {#overview}
 
-**Rikstein** (450 people) is a Varokh village of [[place-vandstein|Vandstein]] under the [[lore-hawkttm|hawk]], and its War Chief holds the leading seat. A ruined tower stands there among the stone shells [[lore-legionsroad|the Legions' Road]] left in the southern woods, and it tempts outsiders to claim the ground around it.
+A ruined tower stands on **Rikstein**'s ground, one of the stone shells [[lore-legionsroad|the Legions' Road]] left in the southern woods of [[place-vandstein|Vandstein]], picked over by generations of Varokh treasure-hunters. Those who hold that ground, 450 people, are of the [[lore-hawkttm|hawk]] totem.
 
 ## The Present {#present}
 
-The ruined tower still tempts outsiders to claim the ground around it, and the village counts that ground as its own. The War Chief holds the leading seat.
+The tower still tempts outsiders to claim the ground around it, and the village counts that ground as its own. At [[place-thrastein|Thrastein]], where a standing stone watches another post of the road, a Vilérian claimant is trying to buy the ground under it.
 
 ## See Also {#see-also}
 
