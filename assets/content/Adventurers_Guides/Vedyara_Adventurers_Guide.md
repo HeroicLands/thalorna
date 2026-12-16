@@ -8,6 +8,22 @@ tags: []
 data: {packFolder: adventurersguides, culture: vedyariclt}
 ---
 
+> At the last spur of the terrace road, the carter stopped his mules to blow. His passenger, a foreigner off the pass, walked past the bells, and the south opened under him.
+>
+> The hills fell away in green steps. Rice terraces brimmed with snow-water, each one a sheet of sky, and above them goats and small mountain cattle grazed among the pines. Below, the valleys ran out wide between dark ridges, rivers shining in their floors, and beyond them the land went flat and green to the edge of sight. Far to the south, monsoon clouds piled up like a second range. The air smelled of pine.
+>
+> There was no castle down there, and no one great city. A temple roof stood up out of the trees, then another, then a dozen, each ringed by its villages, water channels threading the fields between. From the nearest a conch sounded, long and low.
+>
+> "A child," the carter said. "In eight days they will name it and mark its wrist."
+>
+> A girl in a saffron shawl came up from the terraces with a clay jar. At the roadside spring she glanced at the foreigner's left wrist, then at her own, where two small signs were cut into the skin. His was bare. She filled her jar first, then stepped back and showed him the spout with her chin.
+>
+> "Who rules all that?" he asked.
+>
+> The carter pointed with his goad: the fortress behind them, a side valley where a clan chieftain gave the orders, the temple lands on the plain, a far smudge of smoke he called a city with its own king. "Theirs, and theirs, and theirs. Every one of them will ask who sent you." He clicked his tongue at the mules. "Have a good answer. It's a long way down."
+
+Every caravan off the pass stops first at the fortress in the gorge, and yours does too.
+
 > At first light, the air in the northern pass stings your nose. Pine smoke curls above a shrine built low into the rock: a walled court and a hall where travelers crowd in from the cold. Below, the stone walls of [[place-suryagarha|Suryagarha]] close across the gorge. Beyond them, rice terraces catch the sun one green step at a time.
 >
 > In the caravan yard, yaks kneel beside lowland horses while carters call for rope and smiths strike iron. The air smells of wet wool, charcoal, and hot grain. A dark-skinned trader in indigo cotton counts bales while a porter in a russet wool cloak calls for room. A woman with warm brown skin, a black braid, and a saffron shawl brings you a steaming bowl. "Welcome to Suryagarha. I am [Chandira]{.name data-type="being/npc"} of this city, of the [Antarsena]{.name data-type="affiliation/lineage"} kulpa—my lineage. I keep the guest kitchen. Eat first; tell me what brings you here afterward." Only then do you hear that a customs clerk holds your caravan's pass-token while two merchants dispute the weight of a load. Your employer asks you to find the shrine's crossing register before the clerk sets the date. The road south is opening; will you be on it?

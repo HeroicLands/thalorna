@@ -8,7 +8,23 @@ tags: []
 data: {packFolder: adventurersguides, culture: tantsouclt}
 ---
 
-The Empire of Tantsou holds that the world was sorted once and that the sorting was never finished. What was left unsorted presses on its borders, and along the northern Palewall the dead press against the stones. Everything else in the empire, the castes, the registers and the porcelain, is the sorted world's side of that wall.
+> The Pale had frozen nine days before, and that night the dead walked across it.
+>
+> First a stain on the bare far bank, then shapes on the moonlit ice, then men: hundreds, coming over the river in no order at all. Nothing grew on either bank, not a bush, not a stump. There was nothing to hide behind, and they did not try. The wall stood above them, old stone cut deep with signs, shining pale under the moon.
+>
+> Nobody on the wall shouted. A clerk in a padded blue coat walked behind the soldiers with a brush, checking the wooden tablet at each man's belt and writing him down by his description: Second Son of the Ropemaker of the Clan of Reeds at the Ford, of Jenshou. He came to the foreigner the captain had taken on because the roll was short. No tablet hung at the foreigner's belt. The clerk's brush stopped over the page, then moved on.
+>
+> The dead reached the wall and climbed. They climbed badly, hands slipping on the carved stone, falling onto the ones below and rising again. On the tower the garrison's sorcerer laid both palms on the parapet: a girl of perhaps seventeen in a silk coat too fine for the wall, the seal of the house that owned her stitched at her shoulder. Her lips moved. All along the wall the climbing dead fell away at once, as though the stone had shrugged.
+>
+> The captain watched the east. At his nod a soldier thrust a torch into the signal fire, and it roared up orange against the snow.
+>
+> Five miles east, the next garrison should have answered. Every face turned to look.
+>
+> The dark stayed dark.
+>
+> The clerk wet his brush and wrote that down too.
+
+That was the empire's northern edge. Coming over the southern passes, you meet the empire more quietly.
 
 > The escort met your party at the col, exactly there and not a step sooner, and for two days the soldiers have walked ahead of you in silence down a road of fitted stone. On the third evening the way-station rises out of the pines: a walled court of gray brick with green-glazed tiles on its roofs and red-lacquered gates, the last light catching on a bronze bell hung under the eaves. Inside the gate everything happens in order. Porters in undyed hemp set your bales down in a chalked square and step back from them. A soldier in lacquered scale checks a wooden tablet on a cord at a passing groom's belt, turns it over to the seal, and hands it back without a word. Through an open screen you see a long room of low desks, where clerks in dark blue robes write in columns with fine brushes, and you smell ink, pine smoke and steamed millet. No one raises a voice. Your guides from [[affiliation-hvarnguides|the Hvarn]], who will not come a step farther, are already being fed at a separate table.
 >
