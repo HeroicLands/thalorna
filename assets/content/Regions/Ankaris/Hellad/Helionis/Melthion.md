@@ -13,7 +13,7 @@ data:
   governance:
     model: secret society
     summary: >-
-      A mystery cult that admits its members by three stages of initiation. Each stage is given by the initiates who hold it, who belongs is kept among the initiates, and no officer above the stages is stated.
+      A mystery cult that admits its members by three stages of initiation. Each stage is given by the initiates who hold it, who belongs is kept among the initiates, and no officer above the stages is stated. It meets in private houses, and the accounts it keeps are kept by its members.
     ranks:
       - level: 0
         title: Veil-Denied
