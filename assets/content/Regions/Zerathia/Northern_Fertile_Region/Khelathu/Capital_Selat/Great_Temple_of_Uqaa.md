@@ -25,7 +25,7 @@ The **Great Temple of Uqa'a** is the oldest and grandest sanctuary in the [[affi
 
 ## The Present {#present}
 
-The temple is where the throne's claim is kept up and where it can be undone. The priesthood validates the Gar-Au's divinity and the Gar-Au endows the temple, and each can ruin the other. When the flood fails the strain falls on both: the temple's priests read [[place-themeasure|The Measure]] and proclaim the number, and two low crests in a row put the proclamation, and the fiction behind it, under the eyes of the whole city. The succession is disputed between factions of the bureaucracy and the priesthood, and the failing flood makes the dispute dangerous.
+The temple is where the throne's claim is kept up and where it can be undone. The priesthood validates the Gar-Au's divinity and the Gar-Au endows the temple, and each can ruin the other. When the flood fails the strain falls on both: the temple's priests read [[place-themeasure|The Measure]] and proclaim the number, and two low crests in a row put the proclamation, and the claim of divinity behind it, which the empire's critics call a fiction, under the eyes of the whole city. The succession is disputed between factions of the bureaucracy and the priesthood, and the failing flood makes the dispute dangerous.
 
 A party reaches the temple by the island's gates, which the royal guard watches day and night. Priests, courtiers, scribes of the inner bureaus and those summoned before the throne pass them, and the crowd keeps to the far bank and the water's edge.
 

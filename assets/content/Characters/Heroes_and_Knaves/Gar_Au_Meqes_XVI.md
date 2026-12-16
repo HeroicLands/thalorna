@@ -3,7 +3,7 @@ shortcode: garaumeqesxvi
 name: {full: Meqes XVI, en: [Gar-Au Meqes XVI, The Gar-Au]}
 type: being
 subType: npc
-description: "The reigning Gar-Au in her twelfth year, who keeps the fiction of her divinity while the river comes in low and her nephew stands near the succession."
+description: "The reigning Gar-Au in her twelfth year, who keeps up the claim of her divinity while the river comes in low and her nephew stands near the succession."
 tags: [heroes-and-knaves]
 data:
   icon: icon-person
@@ -59,7 +59,7 @@ Meqes XVI is a 46-year-old woman who stands 5'7" tall with a light build. She ha
 
 # Dossier {#dossier}
 
-Meqes XVI is the reigning Gar-Au of the [[affiliation-empireakhlth|Empire of Au'Khelathu]] and the sixteenth of her house, [[affiliation-zumeku|Zu'Meku]], to reign as Meqes in the line of the [[lore-garauu|Gar-Auu]]. She rules from the sacred island at [[place-galezkara|Galezkara]], and every tax roll and contract in the realm is dated by her years. Nobody believes she is a god, everyone knows nobody believes it, and she keeps the fiction because the river has kept its side of it. Her nephew [[being-anlaghur|Anlaghur]] stands near enough the succession that the court asks the question.
+Meqes XVI is the reigning Gar-Au of the [[affiliation-empireakhlth|Empire of Au'Khelathu]] and the sixteenth of her house, [[affiliation-zumeku|Zu'Meku]], to reign as Meqes in the line of the [[lore-garauu|Gar-Auu]]. She rules from the sacred island at [[place-galezkara|Galezkara]], and every tax roll and contract in the realm is dated by her years. The empire's critics say nobody believes she is a god and everyone knows nobody believes it. In their account she keeps the fiction because the river has kept its side of it. Her nephew [[being-anlaghur|Anlaghur]] stands near enough the succession that the court asks the question.
 
 ## Background
 
@@ -77,7 +77,7 @@ She is practical, exact and patient, and prefers a late answer to a wrong one.
 
 ### Motivation
 
-She wants a good flood and a settled succession, in that order: the river high enough to let the fiction rest, and an heir named before a quarrel over her chair becomes a quarrel over her reign.
+She wants a good flood and a settled succession, in that order: the river high enough that nobody questions her divinity, and an heir named before a quarrel over her chair becomes a quarrel over her reign.
 
 ### Strengths
 

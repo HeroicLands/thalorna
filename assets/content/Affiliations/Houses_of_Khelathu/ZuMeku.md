@@ -55,7 +55,7 @@ The house holds the palace on [[place-yathtelgu|Yath-Telgu]] and, across the wat
 
 ## Quarrels and Debts {#present}
 
-The house reigns while the flood fails. Nobody believes the Gar-Au is a god, everybody knows nobody believes it, and the fiction is kept anyway; two low floods in a row strain its legitimacy. The granaries are thinning and the governors of the selatu quietly hold back tribute. The succession question is asked seriously at court, and the house has two children's reigns in its own list, and the reign it ended to take the throne, to remind it what a succession can cost.
+The house reigns while the flood fails. The empire's critics say nobody believes the Gar-Au is a god, everybody knows nobody believes it, and the fiction is kept anyway. Two low floods in a row strain the throne's legitimacy. The granaries are thinning and the governors of the selatu quietly hold back tribute. The succession question is asked seriously at court, and the house has two children's reigns in its own list, and the reign it ended to take the throne, to remind it what a succession can cost.
 
 ## History as Told {#history}
 

@@ -14,7 +14,7 @@ data:
   governance:
     model: monarchy
     summary: >-
-      Divine kingship over hereditary Halzi'a and a scribal bureaucracy: the Gar-Au is nominal supreme priest of every god, and the polite fiction holds the whole structure up.
+      Divine kingship over hereditary Halzi'a and a scribal bureaucracy. The Gar-Au is nominal supreme priest of every god. The empire's critics call the throne's divinity a polite fiction that holds the whole structure up.
     ranks:
       - level: 0
         title: Outcast
@@ -39,7 +39,7 @@ data:
       - level: 5
         title: Gar-Au
         description: >-
-          The divine sovereign, on whose claim all temple and secular authority rests—a fiction nobody believes and nobody may abandon.
+          The divine sovereign, on whose claim all temple and secular authority rests. The empire's critics call the claim a fiction that nobody believes and nobody may abandon.
     offices:
       Gar-Au:
         description: >-
@@ -104,7 +104,7 @@ The west broadens into open, dry plains that shade at the far frontier into herd
 
 "Begin with the throne, because everyone else does," Akherethu tells the secretary. "Then learn who actually moves a decree from the throne to a field, because that is where your embassy's business will stall."
 
-The [[lore-garauu|Gar-Au]] sits at the apex of the state, a living intermediary between the mortal world and the gods. In practice nobody believes the Gar-Au is a god, everyone knows that nobody believes it, and the fiction is maintained anyway, because the whole structure of Khelathi society rests on it: it gives the throne its authority, the priesthood its relevance and the people a sense of cosmic order. The trappings are elaborate. The Gar-Au is attended by legions of priests, enters and leaves through sacred gates, eats ritually prepared food, and conducts affairs of state as religious ceremony.
+The [[lore-garauu|Gar-Au]] sits at the apex of the state. Khelathi doctrine makes the Gar-Au a living intermediary between the mortal world and the gods. The Halzi'a and the empire's critics call that doctrine a fiction. In their account nobody believes the Gar-Au is a god, everyone knows that nobody believes it, and the fiction is maintained anyway. The whole structure of Khelathi society rests on the claim. It gives the throne its authority, the priesthood its relevance and the people a sense of cosmic order. The trappings are elaborate. The Gar-Au is attended by legions of priests, enters and leaves through sacred gates, eats ritually prepared food, and conducts affairs of state as religious ceremony.
 
 The real work of governing falls to the provinces and the bureaus.
 
@@ -309,7 +309,7 @@ Together the four classes hold the empire's nineteen million people.
 
 The flood has come low two years running. The priests of [[affiliation-uqaa|Uqa'a]] read The Measure short at each of the last two Inundations, and both readings were proclaimed to the city and the empire as the custom requires. The levy follows the harvest, so an honest low reading cuts every selat's render. The court's trouble is with what comes in beyond that cut: a Halzi'a reports a smaller crop than the Measure explains, sends the render late, sends coin where grain was due, or lets a barge sit at his own toll. None has refused the throne in words. The Overseers of Scribes at the capital hold the reckonings, and the gap between what the flood should have rendered and what reaches the treasuries is the figure the central bureaus guard most closely. The state granaries are the stores kept for exactly this, and two short years have drawn them down.
 
-The throne takes the blame. The Khelathi hold that the river answers to the Gar-Au, and a Gar-Au who cannot keep it is a poor intermediary. Nobody believes the Gar-Au is a god, everyone knows nobody believes it, and the fiction is kept because the river has kept its side of it. A failing flood strains the fiction's legitimacy, not anyone's belief: the empire's schoolrooms teach [[lore-akhstruckhs|the Struck House]] and [[lore-failfloods|the Failing Floods]] as the last time a throne and a short river met, and the bureaus cite them in arguments about the present.
+The throne takes the blame. The Khelathi hold that the river answers to the Gar-Au, and a Gar-Au who cannot keep it is a poor intermediary. The empire's critics say nobody believes the Gar-Au is a god and the fiction is kept only because the river has kept its side of it. In their reading a failing flood strains the throne's legitimacy, not anyone's belief. The empire's schoolrooms teach [[lore-akhstruckhs|the Struck House]] and [[lore-failfloods|the Failing Floods]] as the last time a throne and a short river met, and the bureaus cite them in arguments about the present.
 
 [[being-garaumeqesxvi|Gar-Au Meqes XVI]] is 46 and in her twelfth year, and her nephew [[being-anlaghur|Anlaghur]], an Iru'palu at [[place-anlaghzetun|Anlagh-Zetun]], stands near enough the succession that the court asks the question seriously. Factions of the central bureaus and of the priesthood back different answers, and a failing flood turns a quarrel about the future into a quarrel about whether the present throne can hold. The mediators of the [[affiliation-genzetpalu|Genzet'Palu]] trade in what each faction offers, and their influence grows with every unresolved week.
 

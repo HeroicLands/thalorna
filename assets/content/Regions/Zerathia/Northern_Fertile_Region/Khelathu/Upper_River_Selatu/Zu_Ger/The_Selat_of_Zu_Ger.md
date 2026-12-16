@@ -104,7 +104,7 @@ The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Zu-Ger g
 
 ## Current Situation {#present}
 
-Zu-Ger is the Great Land, the ancient royal selat whose ground holds the oldest dead of the empire, and the offerings the throne sends to its tombs are part of the Gar-Au's duty to the first dynasties. This year the offerings are late. The temple of Hezmu'iri at Chegu keeps the tombs and reckons each omission; the Halzi'a, who governs the living around the dead, sends to the capital a respectful note about the unfinished rites. The throne's inability to feed the first kings is not a political matter that anyone can raise, and it is the clearest sign of a fiction in trouble. He sends the tribute the selat owes and holds back nothing. The dead of Zu-Ger do not ask.
+Zu-Ger is the Great Land, the ancient royal selat whose ground holds the oldest dead of the empire, and the offerings the throne sends to its tombs are part of the Gar-Au's duty to the first dynasties. This year the offerings are late. The temple of Hezmu'iri at Chegu keeps the tombs and reckons each omission; the Halzi'a, who governs the living around the dead, sends to the capital a respectful note about the unfinished rites. The throne's inability to feed the first kings is not a political matter that anyone can raise. The Halzi'a reads it as the clearest sign that the throne's claim of divinity is in trouble. He sends the tribute the selat owes and holds back nothing. The dead of Zu-Ger do not ask.
 
 ## Commerce and Currency {#commerce}
 

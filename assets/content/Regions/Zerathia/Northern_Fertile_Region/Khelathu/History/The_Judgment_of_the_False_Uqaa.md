@@ -59,7 +59,7 @@ The road is the Way of the struck house at [[place-zugezer|Zu-Gezer]], and the J
 
 ## The Crime
 
-The charge was two crimes, and the temple sets them down in order. The first was blasphemy: the last Gar-Au of [[affiliation-garzinelrelu|Gar-Zin'el'Relu]] had proclaimed himself [[lore-uqaadty|Uqa'a]] in the flesh, not in rite but in truth, and had silenced the priests who named it. The second was the hidden famine: he had falsified [[place-themeasure|The Measure]] and killed the people who spoke the word _hunger_ ([[lore-failfloods|the Failing Floods]]). The old fiction of the throne says the Gar-Au is divine and every Khelathi knows nobody believes it. His offense was to remove the fiction by taking it at its word.
+The charge was two crimes, and the temple sets them down in order. The first was blasphemy: the last Gar-Au of [[affiliation-garzinelrelu|Gar-Zin'el'Relu]] had proclaimed himself [[lore-uqaadty|Uqa'a]] in the flesh, not in rite but in truth, and had silenced the priests who named it. The second was the hidden famine: he had falsified [[place-themeasure|The Measure]] and killed the people who spoke the word _hunger_ ([[lore-failfloods|the Failing Floods]]). The throne's old claim says the Gar-Au is divine. The empire's critics call it a fiction that every Khelathi knows nobody believes. In their telling his offense was to remove the fiction by taking it at its word.
 
 ## The Judgment
 
