@@ -64,6 +64,9 @@ The Gate is busy, and its takings are down this season, while caravan goods sell
 [[place-zupumun|Zupumun]]
 : the strait the ferries cross
 
+[[scenario-frtymlsmrd|Forty Miles to the Amradi Shore]]{.show}
+: the adventure of an inquirer lying overnight in Kudumel's roads
+
 # The Truth of the Gate {#truth .secret}
 
 **The Gate's takings are down,** and the dues hall knows why without saying so. A part of the caravan goods is coming over the strait by night on open boats and landing on the north beaches of [[place-nishurel|Nishurel]], where it pays no dues at all, and two councilors who take a share of every landing make sure the Gate's officers are never sent north to look.

@@ -40,6 +40,12 @@ Each grove stands ringed around its spring, kept by its small keepers, who are r
 [[place-xelemixbalrgn|Shelem Ish'bal Region]]
 : the distances of the waste
 
+[[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
+: the adventure of a woman who plays the Playing House for a boon
+
+[[scenario-everyhouse|The Far Door of Every House]]{.show}
+: the adventure of a party sworn to pass the Seven Houses in order
+
 # The Truth of the Walking Groves {#truth .secret}
 
 The groves move. A grove stands for a season or two around its spring and then is gone, spring and all, and stands somewhere else in the Thirst. The keepers know the whole of the Thirst and tell the truth about it, though they answer only the question asked.

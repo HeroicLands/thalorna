@@ -23,6 +23,8 @@ The Massif is reached only by water, and the lake is deep around it. The crossin
 
 In the dry season [[being-dpwtrfsh|the Deepwater Fish]] rises from the deep water around the Massif and hangs at the surface for days. It does not attack and takes no notice of a boat, but a boat over it when it rises is lifted and overturned. The lake lineages fish round it and never for it, and a boat that meets one keeps still and lets it pass. The Tenth-Year Walk ends in [[lore-walksreckon|Stillwater]], in the dry season, and the custodians cross to [[place-itharisari|Ithari-sari]] in the same boats.
 
+## The Present {#present}
+
 The Ring has trembled in each of the last two Walks, and every Walk ends on the Massif.
 
 ## See Also {#see-also}

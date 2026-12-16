@@ -51,6 +51,9 @@ The terraces are soft and slide, and an ash-storm can rise in the time it takes 
 [[scenario-everyhouse|The Far Door of Every House]]{.show}
 : a scenario that passes here
 
+[[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
+: the adventure of a woman who plays the Playing House for a boon
+
 # The Truth of the Ash Stair {#truth .secret}
 
 The standing dead are only dead. Nothing on the Stair walks, and the open eyes are ash-glazed and blind. The returners' warning is about a sight that breaks a party's nerve, and it is a good warning: more parties turn back after a long look at the dead than after any storm.

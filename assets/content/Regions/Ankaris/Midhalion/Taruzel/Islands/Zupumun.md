@@ -70,6 +70,9 @@ Every party on the coast wants a hand on the water this year. [[being-dlzrtndn|D
 [[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}
 : a scenario set here
 
+[[scenario-frtymlsmrd|Forty Miles to the Amradi Shore]]{.show}
+: the adventure of an inquirer lying overnight in Kudumel's roads
+
 # The Truth of the Lantern {#truth .secret}
 
 **Who shows it.** A handful of men of the fishing harbor on Qalirel's north cape show the lantern from a rock above the reef on nights when a ship's lights are seen in the channel. Their harbor is in debt to the Besikar house that holds the salvage rights on that shore, and the house takes the best of every wreck by law. The fishermen strip a wreck in the hours before the house's men can ride down from the nearest guild estate, and they sell what they take across the channel on Nishurel, where the Besikar house's rights do not run.

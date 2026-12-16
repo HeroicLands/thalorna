@@ -78,6 +78,9 @@ Nishurel's trade is leaking round its Gate. Herders find the tracks of laden cam
 [[place-qalirel|Qalirel]]
 : the largest island, across the western channel
 
+[[scenario-frtymlsmrd|Forty Miles to the Amradi Shore]]{.show}
+: the adventure of an inquirer lying overnight in Kudumel's roads
+
 # The Truth of the North Beaches {#truth .secret}
 
 **Who lands there.** Caravan masters from the Amradi shore are sending part of their goods over on small open boats, sailed by night across the strait in calm weather and run up onto the north beaches, where camels brought down from the hills meet them. The goods go inland by the hill roads and are sold on the western shore and in Kudumel's own bazaars without ever passing the Caravan Gate, so they pay no Gate dues and sell under the price of goods that did.

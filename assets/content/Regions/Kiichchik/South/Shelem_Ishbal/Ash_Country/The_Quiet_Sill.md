@@ -54,6 +54,9 @@ The returners' accounts tell every party to find the Sill, and every party that 
 [[affiliation-tzuqilixbal|Ts'uqil Ish'bal]]
 : the death-walkers who warn parties to keep silent on it
 
+[[scenario-everyhouse|The Far Door of Every House]]{.show}
+: the adventure of a party sworn to pass the Seven Houses in order
+
 # The Truth of the Quiet Sill {#truth .secret}
 
 Everything the returners say of the Sill is true: ash will not lie on it, the gray is warm, and a footstep on it is silent. It is gray and gives a little under a hand laid flat, so it is not dead.

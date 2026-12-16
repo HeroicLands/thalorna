@@ -36,6 +36,9 @@ The salt is as bright and flat as ever, and the far mountain stays as far. Most 
 [[place-xelemixbalrgn|Shelem Ish'bal Region]]
 : the distances of the waste
 
+[[scenario-everyhouse|The Far Door of Every House]]{.show}
+: the adventure of a party sworn to pass the Seven Houses in order
+
 # The Truth of the Far Flat {#truth .secret}
 
 The Flat is two days across, measured in steps, and it is always two days for a party that keeps to the returners' rules. For a party that walks toward the mountain, watching it, the crossing lasts as long as it keeps watching: every day spent with eyes on the mountain adds a day of salt ahead. Nothing on the Flat marks where this begins or ends.

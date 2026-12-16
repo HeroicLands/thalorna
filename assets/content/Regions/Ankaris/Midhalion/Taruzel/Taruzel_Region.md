@@ -180,3 +180,6 @@ To the veterans' children, who inherited the war's grievance along with its stor
 
 [[concoctiongear-harborsmoke|Harbor Smoke]]
 : the pipe mixture of the quays, lawful at one and contraband at the next
+
+[[scenario-dbtpdqtdsk|A Debt Paid at the Quiet Desk]]{.show}
+: the adventure of a docker's bond in a Guild Quarter strongroom
