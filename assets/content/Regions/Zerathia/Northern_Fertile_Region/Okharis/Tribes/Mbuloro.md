@@ -19,20 +19,26 @@ data:
 
 ## Overview {#overview}
 
-**Mbuloro** (about 2,800 people) is a timber-and-charcoal market town on the forest edge of [[place-okharisrgn|Okharis]], a day from [[place-dongaruvlg|Dóngaru Village]]. The Dóngaru bring hardwood and charcoal to its yards, and the town buys grain, dried fish and beer from the plains villages with what the yards earn.
+A day from [[place-dongaruvlg|Dóngaru Village]], on the forest edge of [[place-okharisrgn|Okharis]], **Mbuloro** is a timber-and-charcoal market town.
 
-Smiths' agents from the temple-cities contract here for the season's charcoal, and carters take it down the forest road. A charcoal stack that escapes its earth cover burns a street, and a dry season keeps the whole town on fire watch.
+The [[affiliation-dongarutrb|Dóngaru]] fell the forest's hardwoods and burn charcoal in earth-covered stacks. Their charcoal goes through Mbuloro to [[place-vuthraka|Vuthraka]]. The King's Smiths are a guild chartered at [[place-zarhanis|Zarhanis]]. They make the tools, weapons and metalwork that the clans cannot make for themselves, and their charcoal comes from the forest edge through Mbuloro.
 
 ## See Also {#see-also}
 
 [[place-okharisrgn|Okharis Region]]
-: The region it lies in
+: Forest follows the watercourses and thickens southward until it meets the wall of the rainforest
 
 [[affiliation-okharis|Okharis]]
-: The realm that holds it
+: Kingdom that uses Au'Khelathu weight-pieces because it has no native coinage
 
 [[affiliation-dongarutrb|Dóngaru tribe]]
-: The tribe whose country it serves
+: Timber and charcoal tribe whose dues are charcoal for the temple smithies
 
 [[place-dongaruvlg|Dóngaru Village]]
-: The tribe's seat
+: Charcoal stacks smolder in the clearings beyond it
+
+[[place-zarhanis|Zarhanis]]
+: Its King's Smiths get their charcoal from the forest edge through Mbuloro
+
+[[place-vuthraka|Vuthraka]]
+: Dóngaru charcoal reaches it through Mbuloro

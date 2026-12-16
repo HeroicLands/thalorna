@@ -19,20 +19,26 @@ data:
 
 ## Overview {#overview}
 
-**Chivel** (about 3,500 people) is a linen-weaving town on the river of [[place-okharisrgn|Okharis]], near [[place-zhikandevlg|Zhíkande Village]]. The Zhíkande flax-pools supply the weavers, and the grain that feeds the looms comes from the farms of the river plain.
+Linen is woven at **Chivel**, a town on the river of [[place-okharisrgn|Okharis]], near [[place-zhikandevlg|Zhíkande Village]].
 
-Weavers sell their cloth to buyers from the temple-cities and the Bethuan coast, and dyers keep the lower town. A flax blight takes a season's thread, and a dye-vat fire can burn a street of workshops.
+The [[affiliation-zhikandetrb|Zhíkande]] grow flax in the river-watered fields and let it steep in pools at the river's edge. The Keeper of the Looms judges linen from the weaving village of Ombelu Ngembeling before it goes to Chivel. Linen woven at Chivel goes to [[place-zarhanis|Zarhanis]]. It is also among the goods sent out through [[place-kaljekor|Kaljekor]].
 
 ## See Also {#see-also}
 
 [[place-okharisrgn|Okharis Region]]
-: The region it lies in
+: The three temple-cities and the crown lands around them hold about 1.6 million people
 
 [[affiliation-okharis|Okharis]]
-: The realm that holds it
+: Rain-fed kingdom where the tribes bring tribute to the temple-cities
 
 [[affiliation-zhikandetrb|Zhíkande tribe]]
-: The tribe whose country it serves
+: Flax and linen tribe of the river fields, whose cloth the Keeper of the Looms judges
 
 [[place-zhikandevlg|Zhíkande Village]]
-: The tribe's seat
+: Flax steeps in pools at the river's edge and the looms are rarely idle after harvest
+
+[[place-zarhanis|Zarhanis]]
+: Eats from the crown lands, and the Zhíkande send it linen woven at Chivel
+
+[[place-kaljekor|Kaljekor]]
+: Its quays carry linen from Chivel out with cattle and hides

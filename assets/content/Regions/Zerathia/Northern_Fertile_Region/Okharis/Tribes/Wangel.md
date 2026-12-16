@@ -19,20 +19,23 @@ data:
 
 ## Overview {#overview}
 
-**Wangel** (about 3,200 people) is a fish-market town on a river of [[place-okharisrgn|Okharis]], below [[place-ngorashavlg|Ngorasha Village]]. The smoke-racks of the Ngorasha supply its stalls, and the grain and millet that it buys come upriver from the farms on the plain.
+**Wangel**, below [[place-ngorashavlg|Ngorasha Village]] on a river of [[place-okharisrgn|Okharis]], is a fish-market town.
 
-Drovers from the herding camps carry the dried fish inland, and the town's traders take cattle and hides in exchange. A poor run of fish thins the market in a month, and a flood that carries off the smoke-racks takes a year's trade.
+The [[affiliation-ngorashatrb|Ngorasha]] net the river shallows from reed boats and smoke their catch over slow fires, trading it inland and down to the markets of the temple-cities. Their smoked fish goes from Wangel to [[place-kaljekor|Kaljekor]], where it adds to the catch of the city's own boats.
 
 ## See Also {#see-also}
 
 [[place-okharisrgn|Okharis Region]]
-: The region it lies in
+: Hot rain-watered forest, river valleys and grassland in the west dry eastward into savanna
 
 [[affiliation-okharis|Okharis]]
-: The realm that holds it
+: Kingdom that trades freely with the Empire of Au'Khelathu and owes it nothing
 
 [[affiliation-ngorashatrb|Ngorasha tribe]]
-: The tribe whose country it serves
+: Fishing tribe whose smoked catch is its trade and its dues
 
 [[place-ngorashavlg|Ngorasha Village]]
-: The tribe's seat
+: Smoke-racks line the bank above the reed beds
+
+[[place-kaljekor|Kaljekor]]
+: Smoked fish from Wangel adds to the catch of its own boats

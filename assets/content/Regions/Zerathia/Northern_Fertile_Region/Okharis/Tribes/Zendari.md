@@ -19,20 +19,23 @@ data:
 
 ## Overview {#overview}
 
-**Zendari** (about 3,000 people) is a horse-fair town on the grassland of [[place-okharisrgn|Okharis]], half a day from [[place-magaravlg|Magara Village]]. The Magara breed the horses, and the town lives on the buyers and grooms who come to choose them and on the grain that the farms to the north send to the paddocks.
+**Zendari** is a horse-fair town of the grassland of [[place-okharisrgn|Okharis]], half a day from [[place-magaravlg|Magara Village]].
 
-Buyers from the temple-cities pay in silver and in iron, and the Magara sell their best stock last. A fair that draws a rival buyer from beyond the border can end in a challenge, and horse-thieves work the roads leaving it.
+The [[affiliation-magaratrb|Magara]] breed horses on the open grassland, and the young horses are broken before they go to the fair at Zendari. Buyers from the temple-cities come to Magara Village each year to choose from them. [[place-kaljekor|Kaljekor]]'s quays send out horses from Zendari along with cattle and bronze.
 
 ## See Also {#see-also}
 
 [[place-okharisrgn|Okharis Region]]
-: The region it lies in
+: The open plains carry cattle and horses
 
 [[affiliation-okharis|Okharis]]
-: The realm that holds it
+: Realm whose horsemen the Khelathi houses ask for
 
 [[affiliation-magaratrb|Magara tribe]]
-: The tribe whose country it serves
+: Most warlike of the village tribes, who breed and break horses on the open grassland
 
 [[place-magaravlg|Magara Village]]
-: The tribe's seat
+: Paddocks run onto the grassland, where buyers choose the young horses each year
+
+[[place-kaljekor|Kaljekor]]
+: Its quays ship out horses from Zendari

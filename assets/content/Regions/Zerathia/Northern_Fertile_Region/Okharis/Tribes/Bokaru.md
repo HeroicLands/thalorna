@@ -19,20 +19,23 @@ data:
 
 ## Overview {#overview}
 
-**Bokaru** (about 2,100 people) is a honey-and-wax market town in the forest country of [[place-okharisrgn|Okharis]], upriver from [[place-shokumavlg|Shókuma Village]]. The Shókuma bring their wax and honey by canoe, and the town buys grain and salt from the plains with the sealed cakes of wax that the temple-cities need for candles.
+Upriver from [[place-shokumavlg|Shókuma Village]], **Bokaru** is a honey-and-wax market town in the forest country of [[place-okharisrgn|Okharis]].
 
-Chandlers from the flame-cities buy here, and shamans come to consult the Shókuma communers. A hive-robber from outside the tribe is judged by the Shókuma elders and not by the town, and the judgment is hard.
+The [[affiliation-shokumatrb|Shókuma]] climb for wild honey in the forest canopy and render the comb into the beeswax that the temples burn at their rites. Honey and wax from Bokaru go on to [[place-vuthraka|Vuthraka]], one of the three temple-cities.
 
 ## See Also {#see-also}
 
 [[place-okharisrgn|Okharis Region]]
-: The region it lies in
+: About four million people live in the region
 
 [[affiliation-okharis|Okharis]]
-: The realm that holds it
+: The kingdom of three temple-cities that the Shókuma owe fealty to
 
 [[affiliation-shokumatrb|Shókuma tribe]]
-: The tribe whose country it serves
+: Honey-gatherers of the forest rivers, whose dues are the beeswax the temples burn
 
 [[place-shokumavlg|Shókuma Village]]
-: The tribe's seat
+: Dugout canoes line its riverbank and hollow-log hives hang in the trees around it
+
+[[place-vuthraka|Vuthraka]]
+: The forest margin brings honey and wax from Bokaru to this temple-city

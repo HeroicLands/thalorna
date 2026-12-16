@@ -19,20 +19,26 @@ data:
 
 ## Overview {#overview}
 
-**Sembari** (about 5,000 people) is the grain-market town of [[place-okharisrgn|Okharis]], among the barley and sorghum fields near [[place-wambuchivlg|Wámbuchi Village]]. The Wámbuchi threshing floors and clay granaries feed it, and the surplus goes by cart to the temple-cities.
+**Sembari** is the grain-market town of [[place-okharisrgn|Okharis]], among the barley and sorghum fields near [[place-wambuchivlg|Wámbuchi Village]].
 
-Measurers, bakers and granary-keepers keep its streets busy after the harvest. A year of locusts or a late rain empties the granaries, and the town buys its own bread back at the temple-cities' price.
+The [[affiliation-wambuchitrb|Wámbuchi]] grow barley and sorghum on the rain-fed plains, and the grain they owe in tribute is a fixed entry in the temple registers. Their grain passes through the market at Sembari to the granaries of [[place-zarhanis|Zarhanis]]. At Yenor Zhabing, a village on the coast road, the grain carts from Sembari pass on their way to the granaries of [[place-kaljekor|Kaljekor]].
 
 ## See Also {#see-also}
 
 [[place-okharisrgn|Okharis Region]]
-: The region it lies in
+: The people are densest in the rain-fed west, on the river valleys and the crown lands
 
 [[affiliation-okharis|Okharis]]
-: The realm that holds it
+: Kingdom whose village of Yenor Zhabing lies on the coast road the grain carts take
 
 [[affiliation-wambuchitrb|Wámbuchi tribe]]
-: The tribe whose country it serves
+: Farming tribe of the rain-fed plains, with a fixed grain entry in the temple registers
 
 [[place-wambuchivlg|Wámbuchi Village]]
-: The tribe's seat
+: Threshing floors and clay granaries stand at its heart
+
+[[place-zarhanis|Zarhanis]]
+: Wámbuchi barley and sorghum come to its granaries through the Sembari market
+
+[[place-kaljekor|Kaljekor]]
+: Grain from the Sembari fields fills its temple granaries

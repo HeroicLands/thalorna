@@ -19,20 +19,23 @@ data:
 
 ## Overview {#overview}
 
-**Lumbari** (about 4,000 people) is a date-and-fig market town on the river banks of [[place-okharisrgn|Okharis]], two days from [[place-kirofavlg|Kirofa Village]]. The Kirofa orchards feed it, and the barley and sorghum it needs come down the river from the plains.
+Dates and figs come to market at **Lumbari**, a town on the river banks of [[place-okharisrgn|Okharis]], two days from [[place-kirofavlg|Kirofa Village]].
 
-Fruit-factors, drying-floor hands and boat-owners fill its landing, and the dried fruit goes on to the temple-cities in sealed baskets. A late river flood spoils the drying, and a fever season on the banks empties the orchards of pickers.
+The [[affiliation-kirofatrb|Kirofa]] grow date palms and fig trees on the watered banks, and their dried fruit keeps through the hottest months and travels well to market. It reaches [[place-zarhanis|Zarhanis]] through Lumbari, among the fruit the tribes owe the city.
 
 ## See Also {#see-also}
 
 [[place-okharisrgn|Okharis Region]]
-: The region it lies in
+: Barley, sorghum, flax, dates and figs grow on rain and river water
 
 [[affiliation-okharis|Okharis]]
-: The realm that holds it
+: Realm that gives a Villager or Townsman protection, markets and the temple-cities' courts
 
 [[affiliation-kirofatrb|Kirofa tribe]]
-: The tribe whose country it serves
+: Orchard tribe whose Keeper of the Groves allots the palms and fig trees
 
 [[place-kirofavlg|Kirofa Village]]
-: The tribe's seat
+: Date palms shade the lanes down to the water, and drying floors fill with fruit
+
+[[place-zarhanis|Zarhanis]]
+: Dried dates and figs from the Kirofa reach it through Lumbari

@@ -19,20 +19,20 @@ data:
 
 ## Overview {#overview}
 
-**Kandoro** (about 2,600 people) is a crossroads market town of [[place-okharisrgn|Okharis]], a short ride from [[place-khamundavlg|Khamunda Village]], where the Khamunda meet the herders of the open plain. The farms around it grow the grain that feeds the traders, and the herders pay for it in cattle and hides.
+**Kandoro** is a crossroads market town of [[place-okharisrgn|Okharis]], where the [[affiliation-khamundatrb|Khamunda]] meet the herders of the open plain. It lies a short ride from [[place-khamundavlg|Khamunda Village]].
 
-Bargaining here runs on custom: a sale is settled by the elders of the two kindreds, and the elders' fee is part of the price. A feud that follows a herder into the market closes it for a day, and the town's elders hold the gates until the kinsmen are parted.
+The Khamunda are potters. They dig clay from the tribe's pits and fire it into the great storage jars in which the temple-cities keep their grain and dried fruit.
 
 ## See Also {#see-also}
 
 [[place-okharisrgn|Okharis Region]]
-: The region it lies in
+: The market towns are where each tribe sells its timber, fruit, fish and cattle, and where the dues are gathered
 
 [[affiliation-okharis|Okharis]]
-: The realm that holds it
+: A hot kingdom of rain-fed forest, river valleys and grassland
 
 [[affiliation-khamundatrb|Khamunda tribe]]
-: The tribe whose country it serves
+: Potters who dig their own clay pits and pay their dues in storage jars
 
 [[place-khamundavlg|Khamunda Village]]
-: The tribe's seat
+: Where the villagers fire clay into the jars that hold the cities' grain

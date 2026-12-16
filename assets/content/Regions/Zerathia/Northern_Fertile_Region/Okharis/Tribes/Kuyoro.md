@@ -19,20 +19,26 @@ data:
 
 ## Overview {#overview}
 
-**Kuyoro** (about 2,300 people) is a tanning-and-leather town on the forest margin of [[place-okharisrgn|Okharis]], a short walk from [[place-yeshirovlg|Yéshiro Village]]. Hides come in from the plains tribes and leave as leather, and the town's grain comes from the same plains in payment.
+On the forest margin of [[place-okharisrgn|Okharis]], a short walk from [[place-yeshirovlg|Yéshiro Village]], **Kuyoro** is a tanning-and-leather town.
 
-Saddlers, sandal-makers and shield-binders work in its yards downwind of everyone. Bark-gatherers who strip too many acacias are fined by the elders, and a bad batch of tanning liquor ruins a season's hides.
+The [[affiliation-yeshirotrb|Yéshiro]] strip acacia bark from the forest margin and tan with it the hides of the herding tribes, returning finished leather for trade. Hides from Kuyoro go out to [[place-vuthraka|Vuthraka]], and they are among the goods that leave [[place-kaljekor|Kaljekor]].
 
 ## See Also {#see-also}
 
 [[place-okharisrgn|Okharis Region]]
-: The region it lies in
+: The forest edge to the south holds a few timber villages and little else
 
 [[affiliation-okharis|Okharis]]
-: The realm that holds it
+: Kingdom where the cities give the clans legitimacy, metal and a market
 
 [[affiliation-yeshirotrb|Yéshiro tribe]]
-: The tribe whose country it serves
+: Tanning tribe of the forest margin, whose Master of the Pits keeps the tanning pits
 
 [[place-yeshirovlg|Yéshiro Village]]
-: The tribe's seat
+: Tanning pits sit downwind of the houses, and hides come in from the plains tribes
+
+[[place-vuthraka|Vuthraka]]
+: The town takes hides from Kuyoro and timber and charcoal from Mbuloro
+
+[[place-kaljekor|Kaljekor]]
+: Hides from Kuyoro leave by its quays
