@@ -35,7 +35,7 @@ The [[affiliation-wambuchitrb|Wámbuchi]] grow barley and sorghum on the rain-fe
 : Farming tribe of the rain-fed plains, with a fixed grain entry in the temple registers
 
 [[place-wambuchivlg|Wámbuchi Village]]
-: Threshing floors and clay granaries stand at its heart
+: The temple registers fix the grain tribute the Wámbuchi owe
 
 [[place-zarhanis|Zarhanis]]
 : Wámbuchi barley and sorghum come to its granaries through the Sembari market

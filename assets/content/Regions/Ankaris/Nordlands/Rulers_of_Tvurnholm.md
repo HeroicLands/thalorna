@@ -21,7 +21,7 @@ data:
       - level: 1
         title: Citizen of Tvurnholm
         description: >-
-          Knows their place in the city's order and answers to its laws.
+          Lives under the city council's strict laws.
     offices:
       Watch-Captain: >-
         Commands the gate watch, which the council posts and pays, and answers to the council.

@@ -35,7 +35,7 @@ The [[affiliation-yeshirotrb|Yéshiro]] strip acacia bark from the forest margin
 : Tanning tribe of the forest margin, whose Master of the Pits keeps the tanning pits
 
 [[place-yeshirovlg|Yéshiro Village]]
-: Tanning pits sit downwind of the houses, and hides come in from the plains tribes
+: The Yéshiro use acacia bark to turn the herding tribes' hides into leather
 
 [[place-vuthraka|Vuthraka]]
 : The town takes hides from Kuyoro and timber and charcoal from Mbuloro

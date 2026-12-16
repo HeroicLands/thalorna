@@ -35,7 +35,7 @@ Cattle are the wealth of the [[affiliation-talumengtrb|Tálumeng]], the largest 
 : The largest of the village tribes, whose wealth is cattle
 
 [[place-talumengvlg|Tálumeng Village]]
-: Thorn-fenced cattle-folds ring it, and the herds measure every household's standing
+: The herds come close to the village in the hottest weather
 
 [[place-zarhanis|Zarhanis]]
 : Herders bring Tálumeng cattle through Gwandoro to feed the city

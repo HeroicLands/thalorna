@@ -18,8 +18,4 @@ data:
 
 ## Overview {#overview}
 
-Wámbuchi Village is the seat of the [[affiliation-wambuchitrb|Wámbuchi tribe]], which owes fealty to
-[[affiliation-okharis|Okharis]]. It is one of the settled villages of
-[[place-okharisrgn|Okharis]].
-
-Its threshing floors and clay granaries stand at the village's heart, and the fields around it run to the horizon in the growing season.
+The [[affiliation-wambuchitrb|Wámbuchi]] grow barley and sorghum on the rain-fed plains and owe a fixed amount of grain in tribute, which the temple registers record. Their seat is **Wámbuchi Village**. The grain-market town of [[place-sembari|Sembari]] stands among the barley and sorghum fields near the village, and the grain passes through its market to the granaries of [[place-zarhanis|Zarhanis]].

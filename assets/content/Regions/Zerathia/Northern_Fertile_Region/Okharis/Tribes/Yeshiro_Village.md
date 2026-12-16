@@ -18,8 +18,4 @@ data:
 
 ## Overview {#overview}
 
-Yéshiro Village is the seat of the [[affiliation-yeshirotrb|Yéshiro tribe]], which owes fealty to
-[[affiliation-okharis|Okharis]]. It is one of the settled villages of
-[[place-okharisrgn|Okharis]].
-
-Tanning pits sit downwind of the houses, and hides arrive from the plains tribes to leave as leather.
+The [[affiliation-yeshirotrb|Yéshiro]] strip acacia bark from the forest margin and tan the hides of the herding tribes with it, returning finished leather for trade. Their seat, **Yéshiro Village**, is a short walk from the tanning-and-leather town of [[place-kuyoro|Kuyoro]]. Kuyoro sends its hides out to [[place-vuthraka|Vuthraka]].

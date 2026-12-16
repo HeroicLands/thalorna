@@ -35,7 +35,7 @@ The [[affiliation-kirofatrb|Kirofa]] grow date palms and fig trees on the watere
 : Orchard tribe whose Keeper of the Groves allots the palms and fig trees
 
 [[place-kirofavlg|Kirofa Village]]
-: Date palms shade the lanes down to the water, and drying floors fill with fruit
+: Date palms and fig trees crowd the watered banks, and the dried fruit keeps through the hottest months
 
 [[place-zarhanis|Zarhanis]]
 : Dried dates and figs from the Kirofa reach it through Lumbari

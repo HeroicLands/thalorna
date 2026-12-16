@@ -35,7 +35,7 @@ The [[affiliation-shokumatrb|Shókuma]] climb for wild honey in the forest canop
 : Honey-gatherers of the forest rivers, whose dues are the beeswax the temples burn
 
 [[place-shokumavlg|Shókuma Village]]
-: Dugout canoes line its riverbank and hollow-log hives hang in the trees around it
+: The Shókuma climb into the forest canopy for wild honey
 
 [[place-vuthraka|Vuthraka]]
 : The forest margin brings honey and wax from Bokaru to this temple-city

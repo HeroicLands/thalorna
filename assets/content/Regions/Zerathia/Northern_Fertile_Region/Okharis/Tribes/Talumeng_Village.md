@@ -18,8 +18,4 @@ data:
 
 ## Overview {#overview}
 
-Tálumeng Village is the seat of the [[affiliation-talumengtrb|Tálumeng tribe]], which owes fealty to
-[[affiliation-okharis|Okharis]]. It is one of the settled villages of
-[[place-okharisrgn|Okharis]].
-
-Thorn-fenced cattle-folds ring the village, and the herds that fill them each night are the measure of every household's standing.
+Cattle are the wealth of the [[affiliation-talumengtrb|Tálumeng]], the largest of the village tribes, and **Tálumeng Village** is their seat. The herds graze across the open grassland in the rains and come close to the village when the heat is hardest. The beasts owed in tribute go on the hoof to [[place-gwandoro|Gwandoro]], the cattle-market town on the open plain near the village.

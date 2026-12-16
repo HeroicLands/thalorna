@@ -35,3 +35,6 @@ Southern boats unload at **Yath-Legulu**, the portage town at the head of [[plac
 
 [[place-firstcataract|The First Cataract]]
 : The rapids the town carries cargo round
+
+[[place-cataractcntry|The Cataract Country]]
+: The tribal country and gorges the southern boats cross, and the fever they sometimes carry to the rapids

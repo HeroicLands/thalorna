@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-**Lekanira** lies in the dry interior of [[place-bethuargn|Bethua Region]], at the foot of a line of tunnel qanats. The notes say every Bethuan child is taught that without the engineer-priestesses of the [[affiliation-orderwaters|Order of the Waters]] the interior would be empty steppe. Legumes and millet grow inside the irrigated strips.
+**Lekanira** lies in the dry interior of [[place-bethuargn|Bethua Region]], at the foot of a line of tunnel qanats. Every Bethuan child is taught that without the engineer-priestesses of the [[affiliation-orderwaters|Order of the Waters]] the interior would be empty steppe. Legumes and millet grow inside the irrigated strips.
 
 ## See Also {#see-also}
 

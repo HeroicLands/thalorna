@@ -18,8 +18,4 @@ data:
 
 ## Overview {#overview}
 
-Khamunda Village is the seat of the [[affiliation-khamundatrb|Khamunda tribe]], which owes fealty to
-[[affiliation-okharis|Okharis]]. It is one of the settled villages of
-[[place-okharisrgn|Okharis]].
-
-The villagers are potters. They dig clay from the tribe's pits and fire it into the great storage jars in which the temple-cities keep their grain and dried fruit, and the jars are the tribe's dues to Okharis.
+The [[affiliation-khamundatrb|Khamunda]] are potters, and their seat is **Khamunda Village**. Clay from the tribe's own pits is fired into the great storage jars that hold the temple-cities' grain and dried fruit. The jars they owe as dues are entered in the temple registers beside the grain the other tribes deliver. The market town of [[place-kandoro|Kandoro]] lies a short ride away, where the Khamunda meet the herders of the open plain.

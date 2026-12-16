@@ -18,8 +18,4 @@ data:
 
 ## Overview {#overview}
 
-Zhíkande Village is the seat of the [[affiliation-zhikandetrb|Zhíkande tribe]], which owes fealty to
-[[affiliation-okharis|Okharis]]. It is one of the settled villages of
-[[place-okharisrgn|Okharis]].
-
-Flax steeps in pools at the river's edge, and the looms in its houses are rarely idle once the harvest is in.
+Linen prized for its fineness in the temple-cities comes from the [[affiliation-zhikandetrb|Zhíkande]], who grow flax in the river-watered fields, soak the stalks in shallow water to loosen the fibers and weave it. **Zhíkande Village** is the tribe's seat, and the linen-weaving town of [[place-chivel|Chivel]] stands near it. The linen Chivel weaves goes on to [[place-zarhanis|Zarhanis]].

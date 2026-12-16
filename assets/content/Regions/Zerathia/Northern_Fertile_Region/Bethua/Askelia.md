@@ -27,6 +27,6 @@ data:
 : The Marches road runs south from Bethura across the irrigated strips.
 
 [[affiliation-mtrrchybth|Matriarchy of Bethua]]
-: The Hégissa of the southern cantons holds the frontier posts.
+: The Hégissa, the provincial governess of a canton, holds the frontier posts of the southern cantons.
 
 [[place-bethura|Bethura]]

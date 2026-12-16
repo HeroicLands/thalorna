@@ -18,8 +18,4 @@ data:
 
 ## Overview {#overview}
 
-Kirofa Village is the seat of the [[affiliation-kirofatrb|Kirofa tribe]], which owes fealty to
-[[affiliation-okharis|Okharis]]. It is one of the settled villages of
-[[place-okharisrgn|Okharis]].
-
-Date palms shade the village lanes down to the water, and its drying floors are covered with fruit through the end of the hot season.
+The date palms and fig trees of the [[affiliation-kirofatrb|Kirofa]] crowd the watered banks, and **Kirofa Village** is their seat. The dried fruit keeps through the hottest months and travels well to market. Through the market town of [[place-lumbari|Lumbari]], two days from the village, the fruit reaches [[place-zarhanis|Zarhanis]] among what the tribes owe the city.

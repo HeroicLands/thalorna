@@ -35,7 +35,7 @@ The [[affiliation-zhikandetrb|Zhíkande]] grow flax in the river-watered fields 
 : Flax and linen tribe of the river fields, whose cloth the Keeper of the Looms judges
 
 [[place-zhikandevlg|Zhíkande Village]]
-: Flax steeps in pools at the river's edge and the looms are rarely idle after harvest
+: The Zhíkande grow flax in the river-watered fields and soak the stalks in shallow water
 
 [[place-zarhanis|Zarhanis]]
 : Eats from the crown lands, and the Zhíkande send it linen woven at Chivel

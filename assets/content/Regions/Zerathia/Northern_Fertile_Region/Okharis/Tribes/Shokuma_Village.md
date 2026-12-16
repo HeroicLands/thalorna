@@ -18,8 +18,4 @@ data:
 
 ## Overview {#overview}
 
-Shókuma Village is the seat of the [[affiliation-shokumatrb|Shókuma tribe]], which owes fealty to
-[[affiliation-okharis|Okharis]]. It is one of the settled villages of
-[[place-okharisrgn|Okharis]].
-
-Dugout canoes line its riverbank and hollow-log hives hang in the trees around its clearing, and its beeswax goes to the temple-cities for candles and sealing.
+The [[affiliation-shokumatrb|Shókuma]] travel the rivers that wind through the forest toward the rainforests and climb for wild honey in the canopy. They render the comb into the beeswax the temples burn at their rites. The tribe's seat is **Shókuma Village**, and the market town of [[place-bokaru|Bokaru]] lies upriver from it and sends honey and wax on to [[place-vuthraka|Vuthraka]].

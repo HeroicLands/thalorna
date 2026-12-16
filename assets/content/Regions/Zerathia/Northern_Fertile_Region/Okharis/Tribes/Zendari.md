@@ -35,7 +35,7 @@ The [[affiliation-magaratrb|Magara]] breed horses on the open grassland, and the
 : Most warlike of the village tribes, who breed and break horses on the open grassland
 
 [[place-magaravlg|Magara Village]]
-: Paddocks run onto the grassland, where buyers choose the young horses each year
+: Buyers from the temple-cities come each year to choose young horses
 
 [[place-kaljekor|Kaljekor]]
 : Its quays ship out horses from Zendari

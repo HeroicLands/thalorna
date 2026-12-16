@@ -35,7 +35,7 @@ The [[affiliation-dongarutrb|Dóngaru]] fell the forest's hardwoods and burn cha
 : Timber and charcoal tribe whose dues are charcoal for the temple smithies
 
 [[place-dongaruvlg|Dóngaru Village]]
-: Charcoal stacks smolder in the clearings beyond it
+: The Dóngaru burn charcoal in earth-covered stacks
 
 [[place-zarhanis|Zarhanis]]
 : Its King's Smiths get their charcoal from the forest edge through Mbuloro

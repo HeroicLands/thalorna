@@ -35,7 +35,7 @@ The [[affiliation-ngorashatrb|Ngorasha]] net the river shallows from reed boats 
 : Fishing tribe whose smoked catch is its trade and its dues
 
 [[place-ngorashavlg|Ngorasha Village]]
-: Smoke-racks line the bank above the reed beds
+: The Ngorasha net the river shallows from reed boats and smoke the catch over slow fires
 
 [[place-kaljekor|Kaljekor]]
 : Smoked fish from Wangel adds to the catch of its own boats
