@@ -1,11 +1,11 @@
 ---
 shortcode: peshtarclans
-name: {full: The Peshtar Clans, en: [The Peshtar, The Three Tribes]}
+name: {full: The Peshtar Clans, en: [The Peshtar, The Three Tribes], demonym: Peshtar}
 type: lore
 subType: folk
 description: "The clans of the Peshtar Wilderness in Eilwìth's north-west, some sixty-three thousand people in three tribes, the Kelgar, the Bradhar and the Lonagar, who share a speech, three gods and the stone circles, and nothing else."
 tags: []
-data: {packFolder: eilwith, english: {demonym: "Peshtar", reading: "PESH-tar", plural: "Peshtar"}}
+data: {lang: pesh, packFolder: eilwith}
 
 # terran_analog: "The Gaelic Irish of the túatha before the Norman settlement: cattle-herding kin groups under war-leaders and learned men, with the speech's sound weighting and none of its words."
 ---

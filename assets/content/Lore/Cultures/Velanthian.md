@@ -1,6 +1,6 @@
 ---
 shortcode: velanthclt
-name: {full: Velanthian}
+name: {full: Velanthian, demonym: Velanthian}
 type: lore
 subType: culture
 description: "The Velanthians: fields ruled by one generation for seven harvests and then the next, a count of the turn kept by Charvad persons, river-princes with sworn retinues, Host atamans on the steppe frontier, monasteries that hold the grain and the letters, and merchant houses on the rivers."
@@ -80,7 +80,6 @@ data:
     brow: {straight: 4, heavy: 2, bushy: 2, arched: 1}
     mouth: {full: 3, thin: 3, wide: 2, small: 1}
     height: {female: {min: 5' 1", max: 5' 9"}, male: {min: 5' 5", max: 6' 2"}}
-  english: {demonym: "Velanthian", reading: "veh-LAN-thee-un", land: "Velanthia"}
 
 # terran_analog: "Two logics recombined. The fields borrow East African generation-grading, chiefly the Oromo order of grades: sets that enter by the father's set and not by age, a fixed term to a grade, a ruling grade that hands over at a set ceremony, two exogamous halves and an elected speaker with his counselors. The rivers keep Kievan Rus and its steppe frontier: river-princes with druzhina retinues, Cossack-style free Hosts under their atamans, a monastic network that holds grain and literacy, and merchant houses on the rivers. Departs: a term of seven harvests and six grades; the land re-allotted at every handover, after the Russian village repartition; women sown with their brothers and holding the seed; an open day in the handover on which no grade rules; the count and the law of the order kept by a people of minds spread over several blind animal bodies, who hold the country the fields border and whose own assemblies must answer every handover; hereditary princes who stand outside the order and recruit the men it excludes; and the Aureldian Pantheon in place of Orthodox Christianity."
 ---

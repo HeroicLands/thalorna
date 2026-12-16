@@ -1,6 +1,6 @@
 ---
 shortcode: seilvriclt
-name: {full: Seilvri, pesh: [seilvri]}
+name: {full: Seilvri, pesh: [seilvri], demonym: Seilvri}
 type: lore
 subType: culture
 description: "The Seilvri of Teilvari: a peaceful forest people of western Dúnavarre, who keep their household clearings, settle every quarrel without blood, and owe their dead a rite they cannot reach to give."
@@ -20,7 +20,6 @@ data:
     brow: {arched: 3, straight: 3, thin: 2}
     mouth: {full: 3, small: 2, thin: 2, wide: 1}
     height: {female: {min: 4' 11", max: 5' 7"}, male: {min: 5' 4", max: 6' 0"}}
-  english: {demonym: "Seilvri", reading: "SAYL-vree", plural: "Seilvri"}
 ---
 
 The **Seilvri** are a forest people of [[place-dunavarre|Dúnavarre]]'s west, and the one people of the island that holds violence itself to be the wrong. They live by household clearings in the old woods along the edge of [[place-hallowwood|Seirasto]], keep no lords, settle every quarrel without blood, and owe their dead a rite of three nights. They descend from Peshtar clans who came south into these woods so long ago that their speech, their gods and their customs have become their own. They are losing a war that the [[affiliation-justbladeordr|Order of the Just Blade]] makes on them, and their culture is the reason it costs them as much as it does.

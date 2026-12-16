@@ -1,6 +1,6 @@
 ---
 shortcode: tantsouclt
-name: {full: Tantsou}
+name: {full: Tantsou, demonym: Tantsou}
 type: lore
 subType: culture
 description: "The Tantsou—their beliefs, their mores, and what they hold a person owes."
@@ -213,7 +213,6 @@ data:
     brow: {straight: 5, thin: 3, arched: 1}
     mouth: {small: 3, thin: 3, full: 3}
     height: {female: {min: 4' 11", max: 5' 7"}, male: {min: 5' 3", max: 6' 0"}}
-  english: {demonym: "Tantsou", reading: "TAHN-tsoh", plural: "Tantsou", land: "Tantsou"}
 
 # terran_analog: "Imperial China (celestial bureaucracy, caste, mandate of heaven) and the mainland eastern sphere of river civilizations and tributary kingdoms. Carries over: formal, indirect manner, omen-reading, a written bureaucratic record of persons. Departs: an eight-caste order in which a name is a privilege attached to classification and states caste, lineage and generation."
 ---

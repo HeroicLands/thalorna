@@ -1,6 +1,6 @@
 ---
 shortcode: varokhiclt
-name: {full: Varokhi}
+name: {full: Varokhi, demonym: Varokh}
 type: lore
 subType: culture
 description: "The Varokh—their beliefs, their mores, and what they hold a person owes."
@@ -73,7 +73,6 @@ data:
     brow: {heavy: 3, bushy: 3, straight: 2, arched: 1}
     mouth: {wide: 3, thin: 3, full: 2, small: 1}
     height: {female: {min: 5' 2", max: 5' 11"}, male: {min: 5' 7", max: 6' 6"}}
-  english: {demonym: "Varokh", reading: "vuh-ROKE", adjective: "Varokhi", plural: "Varokh"}
 
 # terran_analog: "The Visigoths."
 ---

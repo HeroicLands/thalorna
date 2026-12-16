@@ -1,6 +1,6 @@
 ---
 shortcode: wyrmhandclt
-name: {full: Wyrmhands}
+name: {full: Wyrmhands, demonym: Wyrmhand}
 type: lore
 subType: culture
 description: "The Wyrmhands—how a household of the dragons' seneschals lives: its names and offices, its eggs and its dead, what a Wyrmhand owes the house and the dragon, and what the house owes in return."
@@ -17,7 +17,6 @@ data:
     skin_color: {olive: 4, dark_brown: 3, brown: 3}
     complexion: {leathery: 6, rough: 3, scarred: 1}
     height: {female: {min: 5' 0", max: 7' 0"}, male: {min: 5' 0", max: 7' 0"}}
-  english: {demonym: "Wyrmhand", reading: "WURM-hand", plural: "Wyrmhands"}
 
 # The appearance profile is the closest the shared vocabulary comes to the body: a heavy frame on four legs, the upright height when the body rears, the crest of bristles as hair, and the leathery hide as skin and complexion. Height is the reared height; total length runs eight to ten feet.
 # terran_analog: "No human analogue for the people themselves. The household borrows the logic of the great medieval household and its seneschal, the officer who held a lord's lands and affairs with real delegated authority, and of a hereditary service lineage bound to one family across generations."

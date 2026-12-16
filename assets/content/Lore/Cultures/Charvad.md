@@ -1,6 +1,6 @@
 ---
 shortcode: charvadclt
-name: {full: Charvad}
+name: {full: Charvad, demonym: Charvad}
 type: lore
 subType: culture
 description: "The Charvad: persons of four to eight blind gliders in Velanthia's grain country—their names and numbers, the spacing they keep, how they give young and make new persons, how they decide together, and how they work and end."
@@ -24,7 +24,6 @@ data:
     - name: "zvekar"
       definition: "A caller: a person whose body carries a knot of the Velanthian turn, which keeps a field's count of harvests and calls its generations at a crossing"
       common: true
-  english: {demonym: "Charvad", reading: "CHAR-vad", plural: "Charvad"}
 
 # terran_analog: "No human analogue for the people themselves; the premise borrows the idea of a mind spread over several animal bodies from science fiction and builds everything else from Velanthia. The real-world logic of the internal politics is gerontocracy, representative assemblies and the sale of labor: an old elite that buys the young of the poor to stay as it is, and holds the votes those young carry."
 ---

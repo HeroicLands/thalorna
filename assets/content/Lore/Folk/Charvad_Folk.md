@@ -1,14 +1,11 @@
 ---
 shortcode: flkcharvad
-name: {full: Charvad Folk}
+name: {full: Charvad Folk, demonym: Charvad}
 type: lore
 subType: folk
 description: "The native people of Velanthia's forest-steppe, each person four to eight blind six-limbed gliders joined into one mind, who know the world by sound, decide together in still assemblies, hold the oak groves and ravine heads, and deal with the river-princes as a power."
 tags: [lore, lineage]
-data:
-  packFolder: settinglore
-  culture: charvadclt
-  english: {demonym: "Charvad", reading: "CHAR-vad", plural: "Charvad"}
+data: {packFolder: settinglore, culture: charvadclt}
 ---
 
 Common Names

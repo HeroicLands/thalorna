@@ -1,13 +1,11 @@
 ---
 shortcode: tantsouimpclt
-name: {full: Imperial Tantsou}
+name: {full: Imperial Tantsou, demonym: Tantsou}
 type: lore
 subType: culture
 description: "The imperial core of the Tantsou—the river basins and plains where the Empire's court, ministries and registers sit."
 tags: []
-data:
-  parents: [lore-tantsouclt]
-  english: {demonym: "Tantsou", reading: "TAHN-tsoh", plural: "Tantsou"}
+data: {parents: [lore-tantsouclt]}
 
 # terran_analog: "The Han heartland of Imperial China: the river basins and plains of the capital provinces, where the examination-trained bureaucracy, the court and the written register of persons are at their densest."
 ---

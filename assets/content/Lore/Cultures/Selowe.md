@@ -1,6 +1,6 @@
 ---
 shortcode: seloweclt
-name: {full: Selowe, selw: [selowe]}
+name: {full: Selowe, selw: [selowe], demonym: Selowe}
 type: lore
 subType: culture
 description: "The Selowe, the sea-road people of the low islands beyond the Surta-samedra—where rank is the roads a navigator keeps, every canoe belongs to a line of mothers, and the open sea between the islands is shared with the Talimari."
@@ -53,7 +53,6 @@ data:
     brow: {straight: 4, heavy: 3, arched: 2}
     mouth: {full: 4, wide: 3, thin: 2}
     height: {female: {min: 4' 11", max: 5' 7"}, male: {min: 5' 3", max: 6' 0"}}
-  english: {demonym: "Selowe", reading: "seh-LOH-weh", adjective: "Selowe", plural: "Selowe"}
 
 # terran_analog: "The navigators of the central Carolines, with the schools of Satawal, Puluwat and Woleai as the guide. Carries over: the star compass learned as a ring of rising and setting points and taught with stones, the reference island imagined moving along the horizon, swells read by the body, sea marks assigned to each passage, navigation as a high rank kept by schools with secrets, the canoe owned by a matrilineal kin group and kept in a canoe-house, the navigator's restrictions, and the high island owing the atolls aid after a storm. Departs: an island's council is ranked by the roads its navigators keep and by nothing else, a canoe is counted a member of its line and mourned when lost, the dead are believed to sail the line's canoe for a year, the open sea is shared with the Talimari, whose bands some schools are suspected of learning from, and the ceremonies, terms and names are invented."
 ---

@@ -1,18 +1,11 @@
 ---
 shortcode: flktalimari
-name: {full: Talimari Folk, en: [The Sea's Crew]}
+name: {full: Talimari Folk, en: [The Sea's Crew], demonym: Talimari}
 type: lore
 subType: folk
 description: "A many-armed, voiceless people of the seas and the lakes who must all be born where a river meets the sea, who cannot use fire, and who follow their game in small bands through waters they hold against humans and against one another."
 tags: [lore, lineage]
-data:
-  packFolder: settinglore
-  culture: talimariclt
-  english:
-    demonym: "Talimari"
-    reading: "tah-lee-MAH-ree"
-    adjective: "Talimari"
-    plural: "Talimari"
+data: {packFolder: settinglore, culture: talimariclt}
 
 # terran_analog: "Body: squid and cuttlefish (chromatophore skin, ink, hooked arms in some squid, semelparous brooding) made fantastic by freshwater tolerance and hours of air-breathing. Breeding premise: salmon and eels bound to their spawning waters, and the dams that cut them off; treaty fishing rights at river mouths. Social logic: the nomadic herders and hunters of the steppe and the subarctic (seasonal rounds, rights to routes and grounds, guest-right, raiding and feud, the seasonal gathering, the quarrel with the settled who fence the pasture), and the territorial coastal foragers who kept clam gardens and stone fish-traps. Departs: no hands, no voice, no fire and no herds on land; the fence is a harbor mole, a weir or a mill-dam."
 ---

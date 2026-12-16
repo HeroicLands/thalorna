@@ -1,6 +1,6 @@
 ---
 shortcode: erthgvnclt
-name: {full: Earth-given}
+name: {full: Earth-given, demonym: Earth-given}
 type: lore
 subType: culture
 description: "The Earth-given, the gathering peoples of the Bharava forest—who bury their dead at the forest's rim, carry no mark on the wrist, and hold their paths by their graves."
@@ -32,7 +32,6 @@ data:
     brow: {straight: 4, heavy: 3, thin: 2}
     mouth: {full: 5, wide: 3, small: 1}
     height: {female: {min: 4' 10", max: 5' 5"}, male: {min: 5' 1", max: 5' 9"}}
-  english: {demonym: "Earth-given", reading: "URTH-giv-un", plural: "Earth-given"}
 
 # terran_analog: "The forest-dwelling peoples of central and peninsular India (the Munda, Gond and Baiga among them) under forest-department and temple-estate tenure. Carries over: small mobile bands gathering lac, resin, honey and minor forest produce under license for outside buyers; a tongue of their own unrelated to the plains'; burial with memorial markers at the settlement's edge; a place outside the caste order. Departs: the dead are carried to a line of graves at the forest's edge and laid facing the plain, so the grave-line is the band's claim to its ground; a grave is marked by a resin tree whose resin is never sold; a child is named at the graves at its first rains, not at birth; and the bands refuse to count their living."
 ---

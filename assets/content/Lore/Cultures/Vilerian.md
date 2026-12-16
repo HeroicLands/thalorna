@@ -1,6 +1,6 @@
 ---
 shortcode: vylarianclt
-name: {full: Vilérian}
+name: {full: Vilérian, demonym: Vilérian}
 type: lore
 subType: culture
 description: "The Vilérians—their beliefs, their mores, and what they hold a person owes."
@@ -246,7 +246,6 @@ data:
     brow: {heavy: 3, straight: 3, arched: 2, bushy: 2}
     mouth: {thin: 4, full: 3, wide: 1, small: 1}
     height: {female: {min: 5' 3", max: 6' 0"}, male: {min: 5' 5", max: 6' 4"}}
-  english: {demonym: "Vylarian", reading: "vy-LAIR-ee-un", land: "Vylaria"}
 
 # terran_analog: "The Roman empire (Italy, Croatia, Bosnia, Serbia, Hungary and Austria): a Senate, senatorial and equestrian orders, citizens, slaves, patron and client, codified appealable law, aqueducts and forums. Carries over: precedence-worked manners, patronage, legal remedy as the civilized reflex. Departs: the Thordimalon operates as a licensed arm of the administration, the Aureldian pantheon is the imperial cult, and Thalbezara Steel is a guild-guarded alloy."
 ---

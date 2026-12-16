@@ -1,6 +1,6 @@
 ---
 shortcode: tantsoumrchclt
-name: {full: Tantsou Frontier Peoples}
+name: {full: Tantsou Frontier Peoples, demonym: Tantsou}
 type: lore
 subType: culture
 description: "The frontier peoples of the Tantsou—the garrison colonies of the cold northern marches and the mountain villages above the western passes."

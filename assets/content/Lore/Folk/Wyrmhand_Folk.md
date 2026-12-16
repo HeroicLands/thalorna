@@ -1,14 +1,11 @@
 ---
 shortcode: flkwyrmhand
-name: {full: Wyrmhand Folk, en: [Wyrmhands, The Dragons' Seneschals]}
+name: {full: Wyrmhand Folk, en: [Wyrmhands, The Dragons' Seneschals], demonym: Wyrmhand}
 type: lore
 subType: folk
 description: "A winged, four-legged folk with fine hands and two great clawed arms who hold the dragons' households as their seneschals: they keep a dragon's eggs and its dying place, carry its words to other dragons and speak for it to the world, and their own eggs hatch only in a dragon's lair."
 tags: [lore, lineage]
-data:
-  packFolder: settinglore
-  culture: wyrmhandclt
-  english: {demonym: "Wyrmhand", reading: "WURM-hand", plural: "Wyrmhands"}
+data: {packFolder: settinglore, culture: wyrmhandclt}
 ---
 
 Common Names

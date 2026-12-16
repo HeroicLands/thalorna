@@ -1,6 +1,6 @@
 ---
 shortcode: shuqashclt
-name: {full: Shell-Bead People, shuq: [shuqash]}
+name: {full: Shell-Bead People, shuq: [shuqash], demonym: Shuqash}
 type: lore
 subType: culture
 description: "The Shell-Bead People of the golden western coast and its oak valleys—their beliefs, their mores, and what they hold a person owes."
@@ -73,10 +73,6 @@ data:
     brow: {straight: 4, arched: 2, heavy: 2, thin: 1}
     mouth: {full: 4, wide: 2, thin: 2, small: 1}
     height: {female: {min: 4' 10", max: 5' 4"}, male: {min: 5' 3", max: 5' 9"}}
-  english:
-    demonym: "Shell-Bead People"
-    reading: "SHEL-beed PEE-pul"
-    plural: "Shell-Bead People"
 
 # terran_analog: "Motifs: a crowded, rich coast of kelp forests, tar seeps and a sheltered island channel, with an oak-and-acorn hinterland over the mountains; drilled shell-disk money counted in standard strands; sewn-plank seagoing canoes under a guild monopoly; hereditary town chiefs with heralds; marriage alliances between chiefly lineages; acorn granaries, bedrock mortars, leaching and watertight coiled baskets. The setting's own: the bead held to be a fallen star, the passage of the dead paid in beads at each town's own shore, debt bondage as a standing institution, the canoe guild held as plank shares, a priesthood entered by a loan the sky owes the family, a coming of age in which each youth dives for the shell of a first bead, and the paying of northern raiders to raid the valleys instead as the culture's own sin."
 ---

@@ -1,6 +1,6 @@
 ---
 shortcode: tenlayaclt
-name: {full: Grass People, kiichek: ["P'enqal Ch'akal"], tenl: [tenlaya]}
+name: {full: Grass People, kiichek: ["P'enqal Ch'akal"], tenl: [tenlaya], demonym: Tenlaya}
 type: lore
 subType: culture
 description: "The Grass People of the northern plains—their beliefs, their mores, and what they hold a person owes."
@@ -65,7 +65,6 @@ data:
     brow: {straight: 4, heavy: 3, arched: 2, thin: 1}
     mouth: {full: 3, wide: 3, thin: 2, small: 1}
     height: {female: {min: 5' 3", max: 5' 9"}, male: {min: 5' 8", max: 6' 3"}}
-  english: {demonym: "Grass People", reading: "GRASS PEE-pul", plural: "Grass People"}
 
 # terran_analog: "Motifs: on-foot communal drive hunting with dogs and travois; lanes of stone cairns toward cliffs and pounds; one people living two ways, as hunting bands and as farming villages, trading meat for corn each autumn; women-owned earth lodges in ditched and palisaded river villages; seasonal offices that end with the work; fellowships of fighters who police the hunt; painted robes as the record of the years; a famine massacre of one village by its own people. Departs: the great summer work is walking the old drive lanes together and restacking their fallen cairns, and a band that left a lane broken carries its stones together; the dead are buried under low cairns that everyone at the graveside stacks, and their tools are shared among the people who stacked them; honor is told by others at the summer gathering and never by the one honored; the herds come to new grass on the earth's warm breath, and the people tell that they found the lanes already standing; a person's place in the drive, from crouching behind a cairn to calling the herd, is the ladder of growing up; a promise is bound by tearing a strip of meat in two; the peace between bands and villages opens each autumn when the first cache pit is broken open with an old bison-bone hoe; nobody rides, and the raiding ethic is named as the culture's own blind spot."
 ---

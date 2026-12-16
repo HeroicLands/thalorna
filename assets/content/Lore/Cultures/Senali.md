@@ -1,6 +1,6 @@
 ---
 shortcode: senaliclt
-name: {full: Senali}
+name: {full: Senali, demonym: Senali}
 type: lore
 subType: culture
 description: "The Senali—their beliefs, their mores, and what they hold a person owes."
@@ -93,7 +93,6 @@ data:
     brow: {trailing: 5, long: 3}
     mouth: {thin: 4, full: 3, small: 2}
     height: {female: {min: 3' 6", max: 4' 6"}, male: {min: 3' 6", max: 4' 6"}}
-  english: {demonym: "Senali", reading: "seh-NAH-lee", adjective: "Senalian", plural: "Senali"}
 ---
 
 Every Senalo lives inside a forest that is half of the Senalo. The grove, a single web of root and fungus under an old wood, bears the Senali, holds them, and lets them go only so far and for so long; a Senalo away from it too long sickens and dies, and a grove that is felled takes its people with it. Everything else about the Senali follows from that bond: why they keep no cities of their own, why they are born so rarely, why the young are the only ones humans meet, and why no dead thing walks where they live.

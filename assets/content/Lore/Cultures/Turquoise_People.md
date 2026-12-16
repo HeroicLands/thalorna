@@ -1,6 +1,6 @@
 ---
 shortcode: teyumiclt
-name: {full: Turquoise People, kiichek: [Ishtem Tsul], teyu: [teyumi]}
+name: {full: Turquoise People, kiichek: [Ishtem Tsul], teyu: [teyumi], demonym: Teyumi}
 type: lore
 subType: culture
 description: "The Turquoise People of the desert's northern rim—their beliefs, their mores, and what they hold a person owes."
@@ -62,7 +62,6 @@ data:
     brow: {straight: 4, arched: 3, heavy: 1, thin: 1}
     mouth: {full: 3, thin: 3, small: 2, wide: 1}
     height: {female: {min: 4' 9", max: 5' 3"}, male: {min: 5' 1", max: 5' 7"}}
-  english: {demonym: "Turquoise People", reading: "TUR-kwoyz PEE-pul", plural: "Turquoise People"}
 
 # terran_analog: "Carries over: multistory terraced great houses that are granary, government and temple at once; straight roads and mesa-top signal fires; dry farming above and hand-dug canals below; women owning the houses, the fields and the stores; a desert gate controlling a thin long-distance trade in feathers, bells, cacao and turquoise; drought as the shaping fear. Departs: kinship follows the storeroom row a household eats from, and descent runs through the household on either side; the dead hold up the field terraces; stores reckoned in moons; the rain is held to answer open stores; the year turns on opening, sealing and filling the storerooms; runners keep a town's promises in memory and give them back once a year; sickness is held to be a lodged grudge and is cured by settling quarrels; the scapegoating of dry years is named as the culture's own blind spot."
 ---

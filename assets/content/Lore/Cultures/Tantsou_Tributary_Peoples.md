@@ -1,6 +1,6 @@
 ---
 shortcode: tantsoutribclt
-name: {full: Tantsou Tributary Peoples}
+name: {full: Tantsou Tributary Peoples, demonym: Tantsou}
 type: lore
 subType: culture
 description: "The tributary peoples of the Tantsou—the subtropical southern coast and river deltas, where old kingdoms send tribute and keep their own customs under the Empire's seal."

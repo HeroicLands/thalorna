@@ -1,6 +1,6 @@
 ---
 shortcode: tokchiliclt
-name: {full: Fire People, kiichek: ["K'ayik Ch'akal"], tokc: [tokchili]}
+name: {full: Fire People, kiichek: ["K'ayik Ch'akal"], tokc: [tokchili], demonym: Tokchili}
 type: lore
 subType: culture
 description: "The people of the One Fire—their beliefs, their mores, and what they hold a person owes."
@@ -72,7 +72,6 @@ data:
     brow: {straight: 4, heavy: 3, arched: 2, thin: 1}
     mouth: {full: 4, wide: 2, thin: 2, small: 1}
     height: {female: {min: 5' 0", max: 5' 6"}, male: {min: 5' 4", max: 5' 11"}}
-  english: {demonym: "Fire People", reading: "FIRE PEE-pul", plural: "Fire People"}
 
 # terran_analog: "Motifs: farming towns of a great river floodplain, each round a plaza and mounds raised basket by basket; a paramount chiefdom that gathers the towns into a kingdom and scatters again into towns; belonging marked by taking a coal from one central fire; households and clans counted through the mother; a wager game of a stone ball bowled up a ramp as politics; fishing towns of a warm gulf on heaps of their own shell, which never farm. Departs: the hearths go out when the spring flood falls and are relit from the great mound only when a town's year of flood silt has been passed hand to hand up to its summit; rank is a household's earth-account, held while the carrying is kept up and lost when it stops; the Holders hold the great mound because their house feeds every carrier; the dead Holders lie inside the great mound, each raising it a stage; a Holder's following is the earth-debt he cancelled in life, collected at his death; the coast's share of the great mound is shell, and a Holder carries its first basket up while the Shell Promise is said; a council speaker holds a hot coal-pot while he talks; knowers cure with river mud and read silt settling in a bowl; the morning's ash goes to the mound."
 ---

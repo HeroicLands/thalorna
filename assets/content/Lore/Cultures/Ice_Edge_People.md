@@ -1,6 +1,6 @@
 ---
 shortcode: tikupilaritclt
-name: {full: Ice-Edge People, tiku: [tikupilarit]}
+name: {full: Ice-Edge People, tiku: [tikupilarit], demonym: Tikupilarit}
 type: lore
 subType: culture
 description: "The Ice-Edge People of the far northwestern coast—sea hunters of the kayak and the toggling harpoon, who hold that an animal goes home only when its meat has reached every house it was owed to, and what they hold a person owes to the village, the dead and the animals."
@@ -68,7 +68,6 @@ data:
     brow: {straight: 5, thin: 3, arched: 1}
     mouth: {full: 3, small: 3, thin: 2, wide: 1}
     height: {female: {min: 4' 8", max: 5' 2"}, male: {min: 5' 0", max: 5' 6"}}
-  english: {demonym: "Ice-Edge People", reading: "ISE-ej PEE-pul", plural: "Ice-Edge People"}
 
 # terran_analog: "Motifs: sea hunting from kayaks and open skin boats with the toggling harpoon and the sealskin float; animals as persons who come back to the hunter who treats them well; a catch shared out by fixed rule, the households without a provider first; women who cut and allot the catch; a half-buried winter council house; feasts between villages that keep the peace; bone-plate armor from an age of village wars; a rich boat-owning class in the whaling villages; and a seafaring people pressing along an arctic coast at the expense of an older people. Departs: the share itself is what returns an animal, and a midwinter recital of the year's shares sends it home; the winter house is shared by women and men; a boat belongs to the house that sewed its cover; a feast is called by sending food; a child is named by whoever fed its mother, and its first catch goes to the houses without a provider; a killing is settled by feeding the dead man's houses; and the Taking is the culture's own named sin."
 ---

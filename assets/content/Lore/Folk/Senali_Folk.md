@@ -1,14 +1,11 @@
 ---
 shortcode: flksenali
-name: {full: Senali Folk, en: [The Elder Folk]}
+name: {full: Senali Folk, en: [The Elder Folk], demonym: Senali}
 type: lore
 subType: folk
 description: "By their own account the eldest of the speaking peoples: slight, grain-skinned folk each bound to a living grove, born only where it grows new ground, and unable to stay long away from it."
 tags: [lore, lineage]
-data:
-  packFolder: settinglore
-  culture: senaliclt
-  english: {demonym: "Senali", reading: "seh-NAH-lee", adjective: "Senalian", plural: "Senali"}
+data: {packFolder: settinglore, culture: senaliclt}
 ---
 
 Common Names

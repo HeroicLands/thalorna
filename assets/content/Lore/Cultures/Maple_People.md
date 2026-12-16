@@ -1,6 +1,6 @@
 ---
 shortcode: osetakonaclt
-name: {full: Maple People, kiichek: ["Shik'ul Ch'akal"], oset: [osetakona]}
+name: {full: Maple People, kiichek: ["Shik'ul Ch'akal"], oset: [osetakona], demonym: Osetakona}
 type: lore
 subType: culture
 description: "The Maple People of the northeastern lakes—their beliefs, their mores, and what they hold a person owes."
@@ -105,7 +105,6 @@ data:
     brow: {straight: 4, heavy: 3, arched: 2, thin: 1}
     mouth: {full: 3, thin: 3, wide: 2, small: 1}
     height: {female: {min: 5' 2", max: 5' 8"}, male: {min: 5' 6", max: 6' 1"}}
-  english: {demonym: "Maple People", reading: "MAY-pul PEE-pul", plural: "Maple People"}
 
 # terran_analog: "Motifs: palisaded villages of bark longhouses that move when the fields and the firewood give out; three crops in one hill; maple sugaring as the opening work of the year; women who own the houses, the fields and the sugar camps; councils that talk until everyone agrees; a league of nations pictured as a sugar bush. Departs: the world is what was left when an older world was boiled down by a warm power and a cold one; the league began when two enemy camps boiled one short run of sap in one kettle; speakers are chosen each thaw at the sugar camps and hold no lineage title; each nation has its own clans; agreements are carved in sugar molds and renewed by eating from one cake; a death between clans is sweetened by a night of boiling at the mourners' kettle; the dead stay where they lie, and their clearing grows back into a sugar bush tapped for them; the observances of the year all fall in the thaw; a youth comes of age by tending a kettle alone through one run; and the Island People's absorption and the argument over the camps are the culture's own."
 ---

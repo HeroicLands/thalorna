@@ -1,6 +1,6 @@
 ---
 shortcode: talimariclt
-name: {full: Talimari}
+name: {full: Talimari, demonym: Talimari}
 type: lore
 subType: culture
 description: "The Talimari—how a band lives through its year, what it owes its kin and its guests, and how it deals with the land people at the waterline."
@@ -30,11 +30,6 @@ data:
     skin_color: {pale: 2, olive: 3, tawny: 2, brown: 3, dark: 2}
     complexion: {smooth: 6, translucent: 3, oily: 2, scarred: 1}
     height: {female: {min: 6' 6", max: 10' 4"}, male: {min: 6' 6", max: 10' 4"}}
-  english:
-    demonym: "Talimari"
-    reading: "tah-lee-MAH-ree"
-    adjective: "Talimari"
-    plural: "Talimari"
 
 # terran_analog: "The nomadic herders and hunters of the steppe and the subarctic, and the territorial foragers of coasts and lakes: seasonal rounds along known routes, kin-bands that join and split, rights to routes and grounds, guest-right, raiding and blood-feud, the great seasonal gathering, tended shellfish beds and stone fish-traps. Departs: the gathering is also a funeral, because every brood kills its mother; the settled neighbor's fence is a harbor mole, a weir or a mill-dam; and every tool of metal or fired clay comes from the very people who build the fence."
 ---

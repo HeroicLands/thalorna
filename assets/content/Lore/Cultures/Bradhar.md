@@ -1,6 +1,6 @@
 ---
 shortcode: bradharclt
-name: {full: Bradhar, pesh: [bradhar]}
+name: {full: Bradhar, pesh: [bradhar], demonym: Bradhar}
 type: lore
 subType: culture
 description: "The Bradhar of the Haiwùd: horse-people of the high moor above the Peshtar pines, who count wealth in mares and ride with their dead in the winter hunt."
@@ -23,7 +23,6 @@ data:
     brow: {straight: 3, arched: 2, heavy: 1, thin: 1}
     mouth: {thin: 3, wide: 2, full: 2}
     height: {female: {min: 5' 2", max: 5' 11"}, male: {min: 5' 6", max: 6' 2"}}
-  english: {demonym: "Bradhar", reading: "BRAD-har", plural: "Bradhar"}
 ---
 
 The **Bradhar** are the horse-people of [[place-highwood|the Haiwùd]], the largest of [[lore-peshtarclans|the Peshtar's three tribes]]. Their herds of moor horses run on the open heights above the pines, and a Bradhar's worth, a clan's standing and a marriage's terms are all reckoned in mares. They hunt from the saddle, fight from the saddle where the ground allows, and bury their dead with a horse to ride. The pines are where they shelter; the moor is where they live.
