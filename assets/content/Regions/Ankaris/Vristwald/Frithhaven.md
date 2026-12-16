@@ -1,6 +1,6 @@
 ---
 shortcode: frithhaven
-name: {full: Frithhaven}
+name: {full: Frithhaven, demonym: Varokh}
 type: place
 subType: settlement
 description: "A Varokh village in Thornwald."

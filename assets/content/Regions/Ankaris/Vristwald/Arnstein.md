@@ -1,6 +1,6 @@
 ---
 shortcode: arnstein
-name: {full: Arnstein}
+name: {full: Arnstein, demonym: Varokh}
 type: place
 subType: settlement
 description: "A Varokh village in Falkhaven."

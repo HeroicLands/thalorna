@@ -1,6 +1,6 @@
 ---
 shortcode: falkholt
-name: {full: Falkholt}
+name: {full: Falkholt, demonym: Varokh}
 type: place
 subType: settlement
 description: "A Varokh village in Falkhaven."

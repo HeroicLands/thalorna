@@ -1,6 +1,6 @@
 ---
 shortcode: wulfstein
-name: {full: Wulfstein}
+name: {full: Wulfstein, demonym: Varokh}
 type: place
 subType: settlement
 description: "A Varokh village in Skathwald."

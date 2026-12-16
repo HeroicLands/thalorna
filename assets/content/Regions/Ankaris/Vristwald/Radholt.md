@@ -1,6 +1,6 @@
 ---
 shortcode: radholt
-name: {full: Radholt}
+name: {full: Radholt, demonym: Varokh}
 type: place
 subType: settlement
 description: "A Varokh village in Skathwald whose grove council sounds the alarm when anyone goes missing near the Grimak thicket."

@@ -1,6 +1,6 @@
 ---
 shortcode: thrastein
-name: {full: Thrastein}
+name: {full: Thrastein, demonym: Varokh}
 type: place
 subType: settlement
 description: "A Varokh village in Vandstein."

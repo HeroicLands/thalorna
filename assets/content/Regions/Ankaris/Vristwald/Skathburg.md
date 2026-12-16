@@ -1,6 +1,6 @@
 ---
 shortcode: skathburg
-name: {full: Skathburg}
+name: {full: Skathburg, demonym: Varokh}
 type: place
 subType: settlement
 description: "A Varokh village in Skathwald."

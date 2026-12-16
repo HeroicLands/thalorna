@@ -1,6 +1,6 @@
 ---
 shortcode: falkensten
-name: {full: Falkenstein}
+name: {full: Falkenstein, demonym: Varokh}
 type: place
 subType: settlement
 description: "Hill Fort"

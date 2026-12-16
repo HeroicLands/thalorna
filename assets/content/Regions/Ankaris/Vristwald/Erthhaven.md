@@ -1,6 +1,6 @@
 ---
 shortcode: erthhaven
-name: {full: Erthhaven}
+name: {full: Erthhaven, demonym: Varokh}
 type: place
 subType: settlement
 description: "A Varokh village in Vandstein."

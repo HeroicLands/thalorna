@@ -1,6 +1,6 @@
 ---
 shortcode: eichengrnd
-name: {full: Eichengrund}
+name: {full: Eichengrund, demonym: Varokh}
 type: place
 subType: settlement
 description: "Woodland Village"

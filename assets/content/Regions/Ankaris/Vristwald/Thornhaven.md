@@ -1,6 +1,6 @@
 ---
 shortcode: thornhaven
-name: {full: Thornhaven}
+name: {full: Thornhaven, demonym: Varokh}
 type: place
 subType: settlement
 description: "Settlement"

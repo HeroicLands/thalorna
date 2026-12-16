@@ -1,6 +1,6 @@
 ---
 shortcode: waldburg
-name: {full: Waldburg}
+name: {full: Waldburg, demonym: Varokh}
 type: place
 subType: settlement
 description: "Forest Stronghold"

@@ -1,6 +1,6 @@
 ---
 shortcode: vethholt
-name: {full: Vethholt}
+name: {full: Vethholt, demonym: Varokh}
 type: place
 subType: settlement
 description: "A Varokh village in Thornwald."

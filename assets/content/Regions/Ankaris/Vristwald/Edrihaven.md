@@ -1,6 +1,6 @@
 ---
 shortcode: edrihaven
-name: {full: Edrihaven}
+name: {full: Edrihaven, demonym: Varokh}
 type: place
 subType: settlement
 description: "A Varokh village in Edriwald."

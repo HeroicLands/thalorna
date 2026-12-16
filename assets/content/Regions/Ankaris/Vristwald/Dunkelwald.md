@@ -1,6 +1,6 @@
 ---
 shortcode: dunkelwald
-name: {full: Dunkelwald}
+name: {full: Dunkelwald, demonym: Varokh}
 type: place
 subType: settlement
 description: "Deep Forest Settlement"

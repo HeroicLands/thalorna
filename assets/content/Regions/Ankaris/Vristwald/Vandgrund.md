@@ -1,6 +1,6 @@
 ---
 shortcode: vandgrund
-name: {full: Vandgrund}
+name: {full: Vandgrund, demonym: Varokh}
 type: place
 subType: settlement
 description: "A Varokh village in Vandstein."

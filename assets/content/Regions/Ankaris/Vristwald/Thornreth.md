@@ -1,6 +1,6 @@
 ---
 shortcode: thornryth
-name: {full: Thornreth}
+name: {full: Thornreth, demonym: Varokh}
 type: place
 subType: settlement
 description: "A Varokh village in Thornwald."

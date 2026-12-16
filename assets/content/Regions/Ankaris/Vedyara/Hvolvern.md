@@ -1,6 +1,6 @@
 ---
 shortcode: hvolvern
-name: {full: Hvolvern, en: [The Cave Houses]}
+name: {full: Hvolvern, en: [The Cave Houses], demonym: Hvarn}
 type: place
 subType: settlement
 description: "A cliff above the tree line on the Tantsou side of the Eastern Reach, over a high valley farmed by a Hvarn-speaking people who keep apart from the long house and turn every stranger back below the cliff."

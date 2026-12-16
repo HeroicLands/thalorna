@@ -1,6 +1,6 @@
 ---
 shortcode: eichholt
-name: {full: Eichholt}
+name: {full: Eichholt, demonym: Varokh}
 type: place
 subType: settlement
 description: "A Varokh village in Edriwald."

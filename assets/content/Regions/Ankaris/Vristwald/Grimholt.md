@@ -1,6 +1,6 @@
 ---
 shortcode: grimholt
-name: {full: Grimholt}
+name: {full: Grimholt, demonym: Varokh}
 type: place
 subType: settlement
 description: "Fortified Village"

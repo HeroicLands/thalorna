@@ -1,6 +1,6 @@
 ---
 shortcode: hildholt
-name: {full: Hildholt}
+name: {full: Hildholt, demonym: Varokh}
 type: place
 subType: settlement
 description: "A Varokh village in Skathwald."

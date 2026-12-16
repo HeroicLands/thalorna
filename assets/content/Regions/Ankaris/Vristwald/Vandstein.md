@@ -1,6 +1,6 @@
 ---
 shortcode: vandstein
-name: {full: Vandstein, en: [Southern Highland Reach]}
+name: {full: Vandstein, en: [Southern Highland Reach], demonym: Varokh}
 type: place
 subType: region
 description: Vristwald's southern highland edge facing Viléria.
