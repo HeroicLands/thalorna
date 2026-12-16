@@ -4,7 +4,7 @@ name: {full: Forty Miles to the Amradi Shore}
 type: scenario
 subType: adventure
 description: "An inquirer of the Thordimalon lies in Kudumel's roads overnight with the file on a Vilérian letter-writer of the caravan courts, and the bounty hunter who found her two years ago and kept quiet wants her across the strait before he lands."
-tags: [gm, draft]
+tags: [gm]
 data:
   parents: []
   locations: [qudumel2, caravangate, nishurel, zupumun, valmakhend]

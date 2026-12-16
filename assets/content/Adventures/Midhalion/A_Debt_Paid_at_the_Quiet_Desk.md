@@ -4,7 +4,7 @@ name: {full: A Debt Paid at the Quiet Desk}
 type: scenario
 subType: adventure
 description: "A Besikar docker is bound for a debt he says he paid, his bond lies in a counting-house strongroom on the Guild Quarter, and the veterans' halls that keep the Unchained oath are planning the night's work to take it."
-tags: [gm, draft]
+tags: [gm]
 data:
   parents: []
   locations: [besikar2, taruzelrgn]
