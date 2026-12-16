@@ -10,6 +10,8 @@
 # A pull request checks formatting on its changed files only.
 # Each job restores node_modules by Node version and package-lock.json hash;
 # npm ci runs on cache misses. build/ is gitignored, so content builds start cold.
+# A pull request that changes a note's body also prints the prose gate's findings
+# to the job log as warnings; that job never fails the run.
 # The retired-name sweep runs on demand.
 name: Lint
 
@@ -367,6 +369,46 @@ jobs:
               run: |
                   node utils/font-lexicon-inputs.mjs "$RUNNER_TEMP/font-lexicon-inputs.json"
                   "$RUNNER_TEMP/venv/bin/python" utils/font-lexicon-guard.py --fonts "$RUNNER_TEMP/fonts" --input "$RUNNER_TEMP/font-lexicon-inputs.json"
+
+    # The prose gate on a ready pull request: it reads the notes whose body the
+    # pull request changes and prints every finding, hard rules included, to the
+    # job log as a warning. The job always passes, and the `lint` job does not
+    # read it. A push to main, the nightly run and a manual run skip it.
+    # To make the hard rules blocking: drop `continue-on-error`, end the report
+    # step with `exit "$status"` in place of `exit 0`, add `prose` to the `needs`
+    # list of the `lint` job, and in its result check accept `skipped` for
+    # `needs.prose.result` on every run, since the job never runs on a full run.
+    prose:
+        name: Prose gate (warning only)
+        needs: gate
+        if: ${{ github.event_name == 'pull_request' && needs.gate.outputs.ready == 'true' }}
+        runs-on: light
+        continue-on-error: true
+
+        steps:
+            - name: Checkout code
+              uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+              with:
+                  # The script diffs against the merge base with the target branch.
+                  fetch-depth: 0
+
+            - name: Setup Node
+              uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+              with:
+                  node-version: ${{ vars.CI_NODE_VERSION || '24' }}
+
+            # prose-lint.mjs imports only Node built-ins, so no install runs.
+            - name: Report prose findings
+              env:
+                  BASE_REF: ${{ github.base_ref }}
+              run: |
+                  status=0
+                  node utils/prose-lint.mjs --base "origin/$BASE_REF" > "$RUNNER_TEMP/prose.log" 2>&1 || status=$?
+                  cat "$RUNNER_TEMP/prose.log"
+                  if [ "$status" -ne 0 ]; then
+                      echo "prose gate: exit status $status, reported as a warning; the job still passes."
+                  fi
+                  exit 0
 
     lint:
         name: Content, prose, and registry checks
