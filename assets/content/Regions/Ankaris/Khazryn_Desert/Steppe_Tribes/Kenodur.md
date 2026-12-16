@@ -1,6 +1,6 @@
 ---
 shortcode: kndrtrb
-name: {full: Kenodur}
+name: {full: Kenodur, demonym: Kenodur}
 type: affiliation
 subType: polity
 description: "A raiding tribe of the southern steppe that takes captives for ransom and measures its neighbors by what they cannot defend."

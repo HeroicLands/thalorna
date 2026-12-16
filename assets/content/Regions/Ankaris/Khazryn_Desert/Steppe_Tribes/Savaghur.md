@@ -1,6 +1,6 @@
 ---
 shortcode: svghrtrb
-name: {full: Savaghur}
+name: {full: Savaghur, demonym: Savaghur}
 type: affiliation
 subType: polity
 description: "A tribe of the cold northern grass at the forest's edge, broken by a winter of ice over the pasture, whose families go in to the Jobizur in bad years and whose riders raid south."

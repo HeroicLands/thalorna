@@ -1,6 +1,6 @@
 ---
 shortcode: mwonouprv
-name: {full: Mwonou Province}
+name: {full: Mwonou Province, demonym: Mwonoutsou}
 type: affiliation
 subType: polity
 description: "The southwestern province of Tantsou—the terraced uplands below the Grazian Mountains and the passes toward Vedyara—held from Mwonou by a Prince who is the bitter rival of the Prince of Kwozheng, in a country the rain has failed."

@@ -1,6 +1,6 @@
 ---
 shortcode: ksrrtrb
-name: {full: Koserur}
+name: {full: Koserur, demonym: Koserur}
 type: affiliation
 subType: polity
 description: "A middling steppe tribe of three hundred families on three wells, boxed in by stronger neighbors and sustained by caravan tolls."

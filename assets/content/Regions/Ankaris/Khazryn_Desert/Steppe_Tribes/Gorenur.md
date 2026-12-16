@@ -1,6 +1,6 @@
 ---
 shortcode: grnrtrb
-name: {full: Gorenur}
+name: {full: Gorenur, demonym: Gorenur}
 type: affiliation
 subType: polity
 description: "A raiding tribe of five lines on the edge of the Desert of Hek'ar, each line known by the mark woven into its felts, who ride on the March's herds under cover of storms."

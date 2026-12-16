@@ -1,6 +1,6 @@
 ---
 shortcode: hwenhatoucnf
-name: {full: Hwenhatou Confederation}
+name: {full: Hwenhatou Confederation, demonym: Hwenhatoutsou}
 type: affiliation
 subType: polity
 description: "The steppe tribes of the Black Wilds, sworn to Wogen Henzhwo, the Master Tiger of the Steppes, as their single war-leader, whose riders raid the northern districts of the Empire of Tantsou."

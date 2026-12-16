@@ -1,6 +1,6 @@
 ---
 shortcode: grdrtrb
-name: {full: Guredur}
+name: {full: Guredur, demonym: Guredur}
 type: affiliation
 subType: polity
 description: "Camel-herders of the eastern sands between the Qibudur grass and Sovid, who carry caravans across the dunes and take a brother-share from every weaker camp on their sand."

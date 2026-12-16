@@ -1,6 +1,6 @@
 ---
 shortcode: ghtkrtrb
-name: {full: Ghotakur}
+name: {full: Ghotakur, demonym: Ghotakur}
 type: affiliation
 subType: polity
 description: "A tribe of the forest edge north of the steppe whose men go north every winter to mend a failing wall in the forest, and whose families winter in sheltered valleys the Savaghur also claim."

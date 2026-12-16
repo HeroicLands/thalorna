@@ -1,6 +1,6 @@
 ---
 shortcode: sqrtrtrb
-name: {full: Soqritur}
+name: {full: Soqritur, demonym: Soqritur}
 type: affiliation
 subType: polity
 description: "A tribe of the northern margin that holds a river community on the Velanthian frontier under a second law of its own, takes its fish and grain, and opens its year with the first fish of the spring."

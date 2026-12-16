@@ -1,6 +1,6 @@
 ---
 shortcode: tjdrtrb
-name: {full: Tijodur}
+name: {full: Tijodur, demonym: Tijodur}
 type: affiliation
 subType: polity
 description: "A tattooed tribe of the cold high steppe in the north of Idvaqor, who bury each of their unavenged dead with his horse in harness under a mound that freezes, and open it when the blood is paid."

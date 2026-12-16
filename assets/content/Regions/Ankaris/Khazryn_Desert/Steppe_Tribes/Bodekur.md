@@ -1,6 +1,6 @@
 ---
 shortcode: bodekrtrb
-name: {full: Bodekur}
+name: {full: Bodekur, demonym: Bodekur}
 type: affiliation
 subType: polity
 description: "A tribe of the deep eastern sands that rode away rather than swear to the last union, came back when it broke to find its wells marked by others, and lives by a code its clans swore on their return."

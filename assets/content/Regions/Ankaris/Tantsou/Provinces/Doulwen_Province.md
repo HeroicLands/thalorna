@@ -1,6 +1,6 @@
 ---
 shortcode: doulwenprv
-name: {full: Doulwen Province}
+name: {full: Doulwen Province, demonym: Doulwentsou}
 type: affiliation
 subType: polity
 description: "The western province of Tantsou, where the Celestial Road comes down from the Khazrin passes, held from Doulwen by a younger Prince, a reformer rising fast at the young Emperor's ear."

@@ -1,6 +1,6 @@
 ---
 shortcode: kskrtrb
-name: {full: Kesukur}
+name: {full: Kesukur, demonym: Kesukur}
 type: affiliation
 subType: polity
 description: "The tribe of the central sands that took in the survivors of Vomek, whose elders hold the names of the killed, and whose tents and office pass through the women's line."

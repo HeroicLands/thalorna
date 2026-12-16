@@ -1,6 +1,6 @@
 ---
 shortcode: qbdrtrb
-name: {full: Qibudur}
+name: {full: Qibudur, demonym: Qibudur}
 type: affiliation
 subType: polity
 description: "A horse-breeding tribe of the eastern grass whose wells held in a drought year and whose traders sell to every camp."

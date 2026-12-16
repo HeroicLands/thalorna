@@ -1,6 +1,6 @@
 ---
 shortcode: khqdrtrb
-name: {full: Khaaqidur}
+name: {full: Khaaqidur, demonym: Khaaqidur}
 type: affiliation
 subType: polity
 description: "A tribe of the eastern stone desert, away from the road and known to outsiders by rumor, who drink from the skulls of their enemies, lay out their dead in gold, and keep a sky-gold that passes to a dovaq's youngest child."

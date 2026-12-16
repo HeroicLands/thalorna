@@ -1,6 +1,6 @@
 ---
 shortcode: chylrtrb
-name: {full: Chuyelur}
+name: {full: Chuyelur, demonym: Chuyelur}
 type: affiliation
 subType: polity
 description: "A raiding tribe of the southern margin by the Desert of Hek'ar, who take herds and brides by raid and whose old singer names the children and settles every quarrel."

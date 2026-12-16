@@ -1,6 +1,6 @@
 ---
 shortcode: wongsenprv
-name: {full: Wongsen Province}
+name: {full: Wongsen Province, demonym: Wongsentsou}
 type: affiliation
 subType: polity
 description: "The richest province of Tantsou—the delta of the great rivers and the eastern and southern coasts, held from the port city of Wongsen by the strongest of the four Princes, whose water-gifted sorcerers bring rain to his rice."

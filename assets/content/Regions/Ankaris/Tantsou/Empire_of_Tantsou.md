@@ -1,6 +1,6 @@
 ---
 shortcode: tantsouempr
-name: {full: Empire of Tantsou}
+name: {full: Empire of Tantsou, demonym: Tantsou}
 type: affiliation
 subType: polity
 description: The eastern empire of Tantsou—a celestial-bureaucratic, caste-ordered civilization under the Son of Heaven and the Mandate of the Jade Sovereign.
@@ -8,7 +8,6 @@ tags: [region, Ankaris, East, Empire, Caste-System, Celestial-Religion]
 data:
   icon: null
   templatePriority: null
-  english: {demonym: Tantsou, reading: TAHN-tsoh, plural: Tantsou}
   epithet: null
   symbol: null
   governance:

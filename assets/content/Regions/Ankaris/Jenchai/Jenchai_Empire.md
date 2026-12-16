@@ -1,6 +1,10 @@
 ---
 shortcode: jenchaiempr
-name: {full: Jenchai Empire, en: [Nine Mountains, Kingdom of Mountains and Seas], tant: [Chaiwong]}
+name:
+  full: Jenchai Empire
+  en: [Nine Mountains, Kingdom of Mountains and Seas]
+  tant: [Chaiwong]
+  demonym: Jenchai
 type: affiliation
 subType: polity
 description: Island realm east of Tantsou—a feudal, warrior-aristocratic society of eight great lords, an honor-obsessed culture, and a sacred emperor who reigns on Zojai and rules nothing beyond it.
@@ -8,7 +12,6 @@ tags: [region, Ankaris, East, Island-Kingdom, Warrior-Culture]
 data:
   icon: null
   templatePriority: null
-  english: {demonym: "Jenchai", reading: "JEN-chy", plural: "Jenchai"}
   epithet: null
   symbol: null
   governance:

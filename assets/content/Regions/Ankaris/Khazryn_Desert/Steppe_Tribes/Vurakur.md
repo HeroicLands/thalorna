@@ -1,6 +1,6 @@
 ---
 shortcode: vrkrtrb
-name: {full: Vurakur}
+name: {full: Vurakur, demonym: Vurakur}
 type: affiliation
 subType: polity
 description: "A tribe of the northern margin facing Velanthia that takes a yearly silver from the oasis-and-river communities across the frontier, by the threat of a raid, and marries its sons and daughters into their headmen's houses."

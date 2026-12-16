@@ -1,6 +1,6 @@
 ---
 shortcode: khldrtrb
-name: {full: Khilodur}
+name: {full: Khilodur, demonym: Khilodur}
 type: affiliation
 subType: polity
 description: "A small salt-cutting tribe on the rim of the dead lake Evod, fair-haired and pale-eyed, whom the other tribes call the Basin Builders' kin and who deny it."

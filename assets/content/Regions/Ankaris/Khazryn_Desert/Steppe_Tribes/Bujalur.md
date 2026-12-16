@@ -1,6 +1,6 @@
 ---
 shortcode: bjlrtrb
-name: {full: Bujalur}
+name: {full: Bujalur, demonym: Bujalur}
 type: affiliation
 subType: polity
 description: "A tribe of the western margin that winters in the foothills of Bizaria's Eastern March under the League's truce and sells it horses, and whom the March suspects whenever the steppe stirs."

@@ -1,6 +1,6 @@
 ---
 shortcode: dqrkrtrb
-name: {full: Diqrakur}
+name: {full: Diqrakur, demonym: Diqrakur}
 type: affiliation
 subType: polity
 description: "A tribe of the southern Diqraqor at feud with the Atarzád herds, which raises a standing stone for every enemy a man kills and reads a man by his row."

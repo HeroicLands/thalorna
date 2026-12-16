@@ -1,6 +1,6 @@
 ---
 shortcode: qdrrtrb
-name: {full: Qodirur}
+name: {full: Qodirur, demonym: Qodirur}
 type: affiliation
 subType: polity
 description: "A tribe of the Diqraqor mesas that holds its wells inside a ring of stacked stone, keeps its wealth there, and rules the poorer upland families who herd for its water."

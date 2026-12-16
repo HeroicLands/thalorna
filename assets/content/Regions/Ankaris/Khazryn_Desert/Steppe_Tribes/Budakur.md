@@ -1,6 +1,6 @@
 ---
 shortcode: bdkrtrb
-name: {full: Budakur}
+name: {full: Budakur, demonym: Budakur}
 type: affiliation
 subType: polity
 description: "A tribe of the cold high steppe before the Tantsou pass, paid by the Empire to keep the pass clear, whose clans send their sons to the garrison as surety."

@@ -1,6 +1,6 @@
 ---
 shortcode: kwozhengprv
-name: {full: Kwozheng Province}
+name: {full: Kwozheng Province, demonym: Kwozhengtsou}
 type: affiliation
 subType: polity
 description: "The northern province of Tantsou—the cold coast and the fortified marches toward the Grukar nests and the Black Wilds—held from Kwozheng by a Prince who is the bitter rival of the Prince of Mwonou."

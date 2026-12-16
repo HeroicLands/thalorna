@@ -1,6 +1,6 @@
 ---
 shortcode: jbzrtrb
-name: {full: Jobizur}
+name: {full: Jobizur, demonym: Jobizur}
 type: affiliation
 subType: polity
 description: "The largest tribe of the central steppe, holding the northern grass and taking in the families of smaller tribes in bad years."

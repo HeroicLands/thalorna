@@ -1,6 +1,6 @@
 ---
 shortcode: vghlrtrb
-name: {full: Voghalur}
+name: {full: Voghalur, demonym: Voghalur}
 type: affiliation
 subType: polity
 description: "A hard tribe of the eastern stone desert that keeps the words of the three great unions by heart at its standing stones and refuses every gift of Tantsou."

@@ -1,6 +1,6 @@
 ---
 shortcode: nqkhkrtrb
-name: {full: Naqkhakur}
+name: {full: Naqkhakur, demonym: Naqkhakur}
 type: affiliation
 subType: polity
 description: "A half-settled tribe of the western margin that sows barley in the clay pans, winters in houses and carries the Velanthian grain east, despised by the hard tribes as soft."

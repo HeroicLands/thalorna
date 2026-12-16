@@ -1,6 +1,6 @@
 ---
 shortcode: mrjlrtrb
-name: {full: Mirjolur}
+name: {full: Mirjolur, demonym: Mirjolur}
 type: affiliation
 subType: polity
 description: "A large herding tribe of the grass west of the dead lake Evod, split into three hordes from three brothers, whose younger horde cuts salt on the western rim and has found a stair under the crust."
