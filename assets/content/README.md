@@ -146,7 +146,21 @@ A Varokh's `name.full` is the name in full that `Skills/Languages/Varokhi_Langua
 A shortcode is built from a note's `name.full` (or, for a note whose identity
 for addressing purposes is narrower than its display title—a deity's own
 name inside a "Faith of X" affiliation, a kenning that has become an order's
-working name—from that narrower identity instead). The steps:
+working name—from that narrower identity instead).
+
+**A place note that states a native name takes its shortcode from it.**
+The Osetakona places state theirs in `name.oset`, and the steps below run on
+that native name, with the English `name.full` playing no part. Kettle
+(`oset: [ostakaten]`) has the shortcode `ostakaten`, not `kettle`. The Copper
+Lake (`oset: [tsikenha kahnion]`) has `tsknhkhnion`, the compression of
+`tsikenhakahnion`, not `copperlake`. A place with no native name takes its
+shortcode from `name.full`. A shortcode already in use stays as it is, because
+it is the page's address: `warmlodge` (The Warm Lodge, `oset: [tsiotarie
+kahnisa]`) and `kahnionrgn` (Western Lakes, `oset: [kahnionten]`, where the
+tier tag `rgn` replaces `ten`, as in Falls Country and Pine Country) predate
+this rule.
+
+The steps:
 
 1. **Fold diacritics to plain unaccented letters.** `Ódinn` folds to `Odinn`,
    `Þórgeir` to `Thorgeir`, `Ærla` to `Aerla`; `þ`/`Þ` > `th`/`Th`, `ð`/`Ð` >
