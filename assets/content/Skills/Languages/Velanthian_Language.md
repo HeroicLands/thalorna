@@ -7,6 +7,7 @@ description: "The courtly and everyday tongue of Velanthia's river country, with
 tags: []
 data:
   roman: "abcdeghiklmnoprstuvyzABCDEGHIKLMNOPRSTUVYZáéíóúÁÉÍÓÚ0123456789-"
+  core: true
   abbreviation: Vel.
   icon: icon-speaking
   templatePriority: null
@@ -245,6 +246,15 @@ data:
       holds: "The glider of the forest-steppe's oak groves and ravines that a Charvad person is made of."
     - name: "The eastern loans"
       holds: "The words the eastern reach took from Sovidur: the raid, the ransom, the safe-conduct, the guest, the banner and the horse."
+    - {name: "Body and feeling", holds: "The body, the senses, health, needs and the passions."}
+    - name: "Land and weather"
+      holds: "The land, the water and the sky, the weather, the plants and the animals, and the four quarters."
+    - name: "Kin and village"
+      holds: "Kin, the village and its people, and a person's standing: custom, law, trade and peace."
+    - name: "House and goods"
+      holds: "The house, its furniture and tools, cloth, fire and what is worn."
+    - name: "Everyday speech"
+      holds: "The ordinary words: numbers, colours, actions, places, times, pronouns, questions, qualities, greetings and the rest."
   affixes:
     - form: "-ian"
       gloss: "one from it, of a place"
@@ -297,7 +307,7 @@ data:
       class: n
       field: "River and trade"
       gloss: "a boatman, a hand on the river boats"
-    - {form: torgel, class: n, field: "River and trade", gloss: "a merchant"}
+    - {form: torgel, class: n, field: "River and trade", gloss: "a merchant", concept: merchant}
     - form: torgad
       class: n
       field: "River and trade"
@@ -337,7 +347,7 @@ data:
       field: "Greeting"
       gloss: "hello; welcome; good guest, said by the holder of a place to one who arrives and returned by the arriver"
       built: [dobr, gesh]
-      concept: hello
+      concept: [hello, expression-welcome]
       pronunciation: do-BRO-gesh
     - form: skavel
       class: n
@@ -418,6 +428,1952 @@ data:
       field: "The eastern loans"
       gloss: "steppe grass, the open grazing beyond the last field"
       source: {kind: borrowed, language: skill-sowideslng, form: volket}
+    - {form: "stidstach", class: v, field: "Body and feeling", gloss: "to see", concept: see-verb}
+    - form: "vlezva"
+      class: n
+      field: "Body and feeling"
+      gloss: "a sight; what is seen"
+      concept: see-noun
+    - {form: "brushad", class: v, field: "Body and feeling", gloss: "to hear", concept: hear-verb}
+    - {form: "topanosh", class: n, field: "Body and feeling", gloss: "a sound", concept: hear-noun}
+    - form: "lolkakod"
+      class: v
+      field: "Body and feeling"
+      gloss: "to smell"
+      concept: smell-verb
+    - form: "binanach"
+      class: n
+      field: "Body and feeling"
+      gloss: "a smell; a scent"
+      concept: smell-noun
+    - form: "zhigemuk"
+      class: v
+      field: "Body and feeling"
+      gloss: "to taste"
+      concept: taste-verb
+    - form: "oton"
+      class: n
+      field: "Body and feeling"
+      gloss: "a taste; a flavor"
+      concept: taste-noun
+    - form: "virugon"
+      class: v
+      field: "Body and feeling"
+      gloss: "to touch; to feel with the hand"
+      concept: touch-verb
+    - {form: "kezor", class: n, field: "Body and feeling", gloss: "a touch", concept: touch-noun}
+    - {form: "chunova", class: v, field: "Body and feeling", gloss: "to look", concept: look}
+    - form: "doshvolo"
+      class: v
+      field: "Body and feeling"
+      gloss: "to watch; to observe attentively"
+      concept: watch
+    - form: "svutor"
+      class: n
+      field: "Body and feeling"
+      gloss: "appearance"
+      concept: appearance
+    - {form: "nobazhev", class: adj, field: "Body and feeling", gloss: "visible", concept: visible}
+    - form: "kildilo"
+      class: adj
+      field: "Body and feeling"
+      gloss: "invisible"
+      concept: invisible
+    - {form: "dvazobok", class: v, field: "Body and feeling", gloss: "to listen", concept: listen}
+    - {form: "vemu", class: n, field: "Body and feeling", gloss: "noise", concept: noise}
+    - {form: "dopo", class: n, field: "Body and feeling", gloss: "voice", concept: voice}
+    - {form: "vlazhoni", class: n, field: "Body and feeling", gloss: "silence", concept: silence}
+    - {form: "dakvar", class: adj, field: "Body and feeling", gloss: "loud", concept: loud}
+    - {form: "gosute", class: adj, field: "Body and feeling", gloss: "quiet", concept: quiet}
+    - {form: "vedvo", class: adj, field: "Body and feeling", gloss: "fragrant", concept: fragrant}
+    - form: "kivanur"
+      class: adj
+      field: "Body and feeling"
+      gloss: "foul-smelling; having an unpleasant smell"
+      concept: foul
+    - {form: "grisav", class: adj, field: "Body and feeling", gloss: "sweet", concept: sweet}
+    - {form: "gerama", class: adj, field: "Body and feeling", gloss: "sour", concept: sour}
+    - {form: "lachak", class: adj, field: "Body and feeling", gloss: "bitter", concept: bitter}
+    - {form: "sulv", class: adj, field: "Body and feeling", gloss: "salty", concept: salty}
+    - form: "brenti"
+      class: v
+      field: "Body and feeling"
+      gloss: "to feel a sensation"
+      concept: feel-verb
+    - {form: "vadrar", class: n, field: "Body and feeling", gloss: "sensation", concept: sensation}
+    - {form: "nanabral", class: adj, field: "Body and feeling", gloss: "smooth", concept: smooth}
+    - {form: "kreshil", class: adj, field: "Body and feeling", gloss: "rough", concept: rough}
+    - {form: "grado", class: adj, field: "Body and feeling", gloss: "soft", concept: soft}
+    - form: "tvesk"
+      class: adj
+      field: "Body and feeling"
+      gloss: "hard to the touch; firm rather than soft"
+      concept: hard-texture
+    - {form: "tvale", class: v, field: "Body and feeling", gloss: "to notice", concept: notice}
+    - form: "vostesh"
+      class: v
+      field: "Body and feeling"
+      gloss: "to perceive"
+      concept: perceive
+    - form: "biposh"
+      class: v
+      field: "Body and feeling"
+      gloss: "to recognize"
+      concept: recognize
+    - {form: "bragavor", class: v, field: "Body and feeling", gloss: "to seem", concept: seem}
+    - form: "nazhel"
+      class: n
+      field: "Body and feeling"
+      gloss: "wrath; intense anger"
+      concept: wrath
+    - {form: "paton", class: n, field: "Body and feeling", gloss: "envy", concept: envy}
+    - {form: "tobiral", class: n, field: "Body and feeling", gloss: "hope", concept: hope}
+    - {form: "boshi", class: n, field: "Body and feeling", gloss: "greed", concept: greed}
+    - {form: "kodvo", class: n, field: "Body and feeling", gloss: "boasting", concept: boasting}
+    - {form: "svudar", class: n, field: "Body and feeling", gloss: "pride", concept: pride}
+    - {form: "tizurni", class: n, field: "Body and feeling", gloss: "lust", concept: lust}
+    - {form: "stoshakek", class: n, field: "Body and feeling", gloss: "despair", concept: despair}
+    - form: "brazor"
+      class: n
+      field: "Body and feeling"
+      gloss: "disappointment"
+      concept: disappointment
+    - {form: "ninkolav", class: n, field: "Body and feeling", gloss: "faith", concept: faith}
+    - {form: "kutchezhal", class: n, field: "Body and feeling", gloss: "joy", concept: joy}
+    - {form: "torbit", class: n, field: "Body and feeling", gloss: "happiness", concept: happiness}
+    - {form: "vezad", class: n, field: "Body and feeling", gloss: "pleasure", concept: pleasure}
+    - form: "zaske"
+      class: n
+      field: "Body and feeling"
+      gloss: "contentment"
+      concept: contentment
+    - {form: "lozdo", class: n, field: "Body and feeling", gloss: "gratitude", concept: gratitude}
+    - form: "svakten"
+      class: n
+      field: "Body and feeling"
+      gloss: "admiration"
+      concept: admiration
+    - {form: "onosha", class: n, field: "Body and feeling", gloss: "trust", concept: trust}
+    - {form: "vime", class: n, field: "Body and feeling", gloss: "courage", concept: courage}
+    - {form: "sleber", class: n, field: "Body and feeling", gloss: "anger", concept: anger}
+    - {form: "shachzhdu", class: n, field: "Body and feeling", gloss: "hatred", concept: hatred}
+    - {form: "dopura", class: n, field: "Body and feeling", gloss: "jealousy", concept: jealousy}
+    - {form: "doshta", class: n, field: "Body and feeling", gloss: "fear", concept: fear}
+    - {form: "mopavi", class: n, field: "Body and feeling", gloss: "terror", concept: terror}
+    - {form: "penoge", class: n, field: "Body and feeling", gloss: "sadness", concept: sadness}
+    - {form: "dirda", class: n, field: "Body and feeling", gloss: "grief", concept: grief}
+    - {form: "navadrak", class: n, field: "Body and feeling", gloss: "shame", concept: shame}
+    - {form: "svugapik", class: n, field: "Body and feeling", gloss: "guilt", concept: guilt}
+    - {form: "shorzdate", class: n, field: "Body and feeling", gloss: "regret", concept: regret}
+    - {form: "dektime", class: n, field: "Body and feeling", gloss: "humility", concept: humility}
+    - form: "deper"
+      class: n
+      field: "Body and feeling"
+      gloss: "confidence"
+      concept: confidence
+    - form: "dosvash"
+      class: n
+      field: "Body and feeling"
+      gloss: "embarrassment"
+      concept: embarrassment
+    - form: "pachil"
+      class: n
+      field: "Body and feeling"
+      gloss: "compassion"
+      concept: compassion
+    - {form: "krovid", class: n, field: "Body and feeling", gloss: "pity", concept: pity}
+    - {form: "stavoviv", class: n, field: "Body and feeling", gloss: "sympathy", concept: sympathy}
+    - form: "dvatava"
+      class: n
+      field: "Body and feeling"
+      gloss: "resentment"
+      concept: resentment
+    - {form: "bebrez", class: n, field: "Body and feeling", gloss: "contempt", concept: contempt}
+    - form: "rurdi"
+      class: n
+      field: "Body and feeling"
+      gloss: "forgiveness"
+      concept: forgiveness
+    - {form: "pravonda", class: n, field: "Body and feeling", gloss: "desire", concept: desire}
+    - {form: "nevatven", class: n, field: "Body and feeling", gloss: "longing", concept: longing}
+    - form: "zveprol"
+      class: n
+      field: "Body and feeling"
+      gloss: "satisfaction (desire fulfilled)"
+      concept: satisfaction
+    - form: "zherone"
+      class: n
+      field: "Body and feeling"
+      gloss: "frustration"
+      concept: frustration
+    - {form: "bitro", class: n, field: "Body and feeling", gloss: "curiosity", concept: curiosity}
+    - {form: "zovako", class: n, field: "Body and feeling", gloss: "confusion", concept: confusion}
+    - {form: "nazvar", class: n, field: "Body and feeling", gloss: "doubt", concept: doubt}
+    - {form: "balved", class: n, field: "Body and feeling", gloss: "certainty", concept: certainty}
+    - {form: "nortale", class: n, field: "Body and feeling", gloss: "surprise", concept: surprise}
+    - {form: "odvarash", class: n, field: "Body and feeling", gloss: "boredom", concept: boredom}
+    - form: "dovlinor"
+      class: n
+      field: "Body and feeling"
+      gloss: "anticipation"
+      concept: anticipation
+    - {form: "vlarid", class: n, field: "Body and feeling", gloss: "belief", concept: belief}
+    - {form: "darbol", class: n, field: "Body and feeling", gloss: "reverence", concept: reverence}
+    - {form: "vlulke", class: n, field: "Body and feeling", gloss: "awe", concept: awe}
+    - form: "bedvolak"
+      class: n
+      field: "Body and feeling"
+      gloss: "romantic love (eros)"
+      concept: love-eros
+    - form: "pegodru"
+      class: n
+      field: "Body and feeling"
+      gloss: "friendship; affectionate regard between friends (philia)"
+      concept: love-philia
+    - form: "radaslo"
+      class: n
+      field: "Body and feeling"
+      gloss: "the love of family (storge)"
+      concept: love-storge
+    - form: "krapach"
+      class: n
+      field: "Body and feeling"
+      gloss: "selfless, universal love (agape)"
+      concept: love-agape
+    - form: "groganol"
+      class: n
+      field: "Body and feeling"
+      gloss: "affection"
+      concept: affection
+    - form: "vlolo"
+      class: n
+      field: "Body and feeling"
+      gloss: "attraction"
+      concept: attraction
+    - {form: "pogu", class: n, field: "Body and feeling", gloss: "intimacy", concept: intimacy}
+    - {form: "vunepu", class: n, field: "Body and feeling", gloss: "devotion", concept: devotion}
+    - {form: "neprev", class: n, field: "Body and feeling", gloss: "loyalty", concept: loyalty}
+    - form: "guroba"
+      class: n
+      field: "Body and feeling"
+      gloss: "companionship; being together with a companion"
+      concept: companionship
+    - {form: "gabonen", class: n, field: "Body and feeling", gloss: "enmity", concept: enmity}
+    - {form: "praba", class: n, field: "Body and feeling", gloss: "the head", concept: head}
+    - {form: "vaket", class: n, field: "Body and feeling", gloss: "the hair", concept: hair}
+    - {form: "rekev", class: n, field: "Body and feeling", gloss: "the face", concept: face}
+    - {form: "vosva", class: n, field: "Body and feeling", gloss: "the eye", concept: eye}
+    - {form: "zvinsor", class: n, field: "Body and feeling", gloss: "the ear", concept: ear}
+    - {form: "binit", class: n, field: "Body and feeling", gloss: "the nose", concept: nose}
+    - {form: "dovor", class: n, field: "Body and feeling", gloss: "the mouth", concept: mouth}
+    - form: "dovornozhun"
+      class: n
+      field: "Body and feeling"
+      gloss: "the lip"
+      concept: lip
+      built: ["dovor", "nozhun"]
+    - {form: "zeskevan", class: n, field: "Body and feeling", gloss: "the tooth", concept: tooth}
+    - {form: "dvobagev", class: n, field: "Body and feeling", gloss: "the tongue", concept: tongue}
+    - {form: "svabad", class: n, field: "Body and feeling", gloss: "the neck", concept: neck}
+    - form: "banuk"
+      class: n
+      field: "Body and feeling"
+      gloss: "the shoulder"
+      concept: shoulder
+    - {form: "kagon", class: n, field: "Body and feeling", gloss: "the arm", concept: arm}
+    - {form: "voval", class: n, field: "Body and feeling", gloss: "the elbow", concept: elbow}
+    - {form: "nandor", class: n, field: "Body and feeling", gloss: "the hand", concept: hand}
+    - form: "nandorpovo"
+      class: n
+      field: "Body and feeling"
+      gloss: "the finger"
+      concept: finger
+      built: ["nandor", "povo"]
+    - form: "brunkev"
+      class: n
+      field: "Body and feeling"
+      gloss: "the fingernail"
+      concept: nail
+    - {form: "tveluko", class: n, field: "Body and feeling", gloss: "the chest", concept: chest}
+    - {form: "propo", class: n, field: "Body and feeling", gloss: "the breast", concept: breast}
+    - {form: "gakoto", class: n, field: "Body and feeling", gloss: "the heart", concept: heart}
+    - {form: "tvopro", class: n, field: "Body and feeling", gloss: "the belly", concept: belly}
+    - {form: "nata", class: n, field: "Body and feeling", gloss: "the back", concept: back}
+    - {form: "bazto", class: n, field: "Body and feeling", gloss: "the hip", concept: hip}
+    - {form: "digaboz", class: n, field: "Body and feeling", gloss: "the leg", concept: leg}
+    - {form: "nitorgla", class: n, field: "Body and feeling", gloss: "the knee", concept: knee}
+    - {form: "zvutriv", class: n, field: "Body and feeling", gloss: "the foot", concept: foot}
+    - {form: "choskikor", class: n, field: "Body and feeling", gloss: "the toe", concept: toe}
+    - {form: "nozhun", class: n, field: "Body and feeling", gloss: "the skin", concept: skin}
+    - {form: "nozan", class: n, field: "Body and feeling", gloss: "the bone", concept: bone}
+    - {form: "morniral", class: n, field: "Body and feeling", gloss: "blood", concept: blood}
+    - {form: "nadon", class: n, field: "Body and feeling", gloss: "flesh", concept: flesh}
+    - form: "prabarekev"
+      class: n
+      field: "Body and feeling"
+      gloss: "forehead"
+      concept: forehead
+      built: ["praba", "rekev"]
+    - {form: "brakran", class: n, field: "Body and feeling", gloss: "jaw", concept: jaw}
+    - {form: "ogandiv", class: n, field: "Body and feeling", gloss: "chin", concept: chin}
+    - form: "rekevgrado"
+      class: n
+      field: "Body and feeling"
+      gloss: "cheek"
+      concept: cheek
+      built: ["rekev", "grado"]
+    - {form: "kevrelod", class: n, field: "Body and feeling", gloss: "throat", concept: throat}
+    - {form: "galashir", class: n, field: "Body and feeling", gloss: "stomach", concept: stomach}
+    - {form: "zvagla", class: n, field: "Body and feeling", gloss: "waist", concept: waist}
+    - form: "natanozan"
+      class: n
+      field: "Body and feeling"
+      gloss: "spine"
+      concept: spine
+      built: ["nata", "nozan"]
+    - {form: "skuvlik", class: n, field: "Body and feeling", gloss: "buttock", concept: buttock}
+    - {form: "noboz", class: n, field: "Body and feeling", gloss: "wrist", concept: wrist}
+    - {form: "dvazharti", class: n, field: "Body and feeling", gloss: "palm", concept: palm}
+    - form: "nandormodol"
+      class: n
+      field: "Body and feeling"
+      gloss: "thumb"
+      concept: thumb
+      built: ["nandor", "modol"]
+    - {form: "pedeldek", class: n, field: "Body and feeling", gloss: "thigh", concept: thigh}
+    - {form: "borvori", class: n, field: "Body and feeling", gloss: "ankle", concept: ankle}
+    - {form: "nemozhdi", class: n, field: "Body and feeling", gloss: "heel", concept: heel}
+    - {form: "tabuch", class: n, field: "Body and feeling", gloss: "sole", concept: sole}
+    - {form: "viyo", class: n, field: "Body and feeling", gloss: "toenail", concept: toenail}
+    - {form: "pruvliv", class: n, field: "Body and feeling", gloss: "muscle", concept: muscle}
+    - {form: "batriv", class: n, field: "Body and feeling", gloss: "fat", concept: fat}
+    - form: "nozhundvono"
+      class: n
+      field: "Body and feeling"
+      gloss: "sweat (noun)"
+      concept: sweat
+      built: ["nozhun", "dvono"]
+    - form: "vosvadvono"
+      class: n
+      field: "Body and feeling"
+      gloss: "tears"
+      concept: tears
+      built: ["vosva", "dvono"]
+    - form: "dovordvono"
+      class: n
+      field: "Body and feeling"
+      gloss: "saliva"
+      concept: saliva
+      built: ["dovor", "dvono"]
+    - form: "prabagrado"
+      class: n
+      field: "Body and feeling"
+      gloss: "brain"
+      concept: brain
+      built: ["praba", "grado"]
+    - {form: "vlolku", class: n, field: "Body and feeling", gloss: "lung", concept: lung}
+    - {form: "zhorti", class: n, field: "Body and feeling", gloss: "liver", concept: liver}
+    - {form: "lochotak", class: n, field: "Body and feeling", gloss: "kidney", concept: kidney}
+    - {form: "sotiri", class: n, field: "Body and feeling", gloss: "intestine", concept: intestine}
+    - {form: "nortun", class: n, field: "Body and feeling", gloss: "genitals", concept: genitals}
+    - form: "tvoprorirez"
+      class: n
+      field: "Body and feeling"
+      gloss: "womb"
+      concept: womb
+      built: ["tvopro", "rirez"]
+    - {form: "dvadven", class: n, field: "Body and feeling", gloss: "penis", concept: penis}
+    - {form: "lodovo", class: n, field: "Body and feeling", gloss: "vagina", concept: vagina}
+    - {form: "lekez", class: n, field: "Body and feeling", gloss: "food", concept: food}
+    - {form: "prashazhe", class: v, field: "Body and feeling", gloss: "to eat", concept: eat}
+    - {form: "graga", class: n, field: "Body and feeling", gloss: "a drink", concept: drink-noun}
+    - form: "krivomek"
+      class: v
+      field: "Body and feeling"
+      gloss: "to drink"
+      concept: drink-verb
+    - {form: "dvono", class: n, field: "Body and feeling", gloss: "water", concept: water}
+    - {form: "kaslabik", class: n, field: "Body and feeling", gloss: "air", concept: air}
+    - {form: "sviglu", class: n, field: "Body and feeling", gloss: "breath", concept: breath}
+    - {form: "peseki", class: v, field: "Body and feeling", gloss: "to breathe", concept: breathe}
+    - {form: "bevot", class: n, field: "Body and feeling", gloss: "sleep", concept: sleep-noun}
+    - {form: "vavol", class: v, field: "Body and feeling", gloss: "to sleep", concept: sleep-verb}
+    - form: "dvonotvopro"
+      class: n
+      field: "Body and feeling"
+      gloss: "urine"
+      concept: urine
+      built: ["dvono", "tvopro"]
+    - {form: "odasti", class: v, field: "Body and feeling", gloss: "to urinate", concept: urinate}
+    - {form: "zvasozish", class: n, field: "Body and feeling", gloss: "dung", concept: dung}
+    - form: "lolkekal"
+      class: v
+      field: "Body and feeling"
+      gloss: "to defecate"
+      concept: defecate
+    - {form: "grayibi", class: n, field: "Body and feeling", gloss: "warmth", concept: warmth}
+    - {form: "dvube", class: n, field: "Body and feeling", gloss: "shelter", concept: shelter}
+    - {form: "baror", class: n, field: "Body and feeling", gloss: "hunger", concept: hunger}
+    - {form: "stoskar", class: adj, field: "Body and feeling", gloss: "hungry", concept: hungry}
+    - {form: "graroke", class: n, field: "Body and feeling", gloss: "thirst", concept: thirst}
+    - {form: "grupo", class: adj, field: "Body and feeling", gloss: "thirsty", concept: thirsty}
+    - {form: "zhatovon", class: v, field: "Body and feeling", gloss: "to inhale", concept: inhale}
+    - {form: "kovnted", class: v, field: "Body and feeling", gloss: "to exhale", concept: exhale}
+    - form: "zortet"
+      class: v
+      field: "Body and feeling"
+      gloss: "to suffocate"
+      concept: suffocate
+    - {form: "yogodra", class: v, field: "Body and feeling", gloss: "to wake", concept: wake}
+    - {form: "krishibo", class: adj, field: "Body and feeling", gloss: "awake", concept: awake}
+    - {form: "mapenak", class: n, field: "Body and feeling", gloss: "a dream", concept: dream}
+    - {form: "korar", class: n, field: "Body and feeling", gloss: "rest (noun)", concept: rest}
+    - {form: "chontvol", class: adj, field: "Body and feeling", gloss: "tired", concept: tired}
+    - {form: "zvodra", class: v, field: "Body and feeling", gloss: "to sweat", concept: sweat-verb}
+    - {form: "tutodve", class: n, field: "Body and feeling", gloss: "heat", concept: heat}
+    - form: "prirku"
+      class: n
+      field: "Body and feeling"
+      gloss: "cold, the feeling or condition of being cold"
+      concept: cold-noun
+    - {form: "redvan", class: adj, field: "Body and feeling", gloss: "hot", concept: hot}
+    - {form: "dizish", class: adj, field: "Body and feeling", gloss: "warm", concept: warm}
+    - {form: "prozav", class: adj, field: "Body and feeling", gloss: "cool", concept: cool}
+    - {form: "zidpav", class: v, field: "Body and feeling", gloss: "to freeze", concept: freeze}
+    - {form: "buvevo", class: v, field: "Body and feeling", gloss: "to burn", concept: burn}
+    - {form: "sorprad", class: n, field: "Body and feeling", gloss: "safety", concept: safety}
+    - {form: "teshtar", class: n, field: "Body and feeling", gloss: "danger", concept: danger}
+    - form: "shevav"
+      class: n
+      field: "Body and feeling"
+      gloss: "protection"
+      concept: protection
+    - {form: "karoka", class: n, field: "Body and feeling", gloss: "sex", concept: sex}
+    - form: "krulaldo"
+      class: v
+      field: "Body and feeling"
+      gloss: "to conceive"
+      concept: conceive
+    - form: "kepodal"
+      class: n
+      field: "Body and feeling"
+      gloss: "pregnancy"
+      concept: pregnancy
+    - {form: "rirzda", class: adj, field: "Body and feeling", gloss: "pregnant", concept: pregnant}
+    - {form: "tordor", class: n, field: "Body and feeling", gloss: "birth", concept: birth}
+    - form: "zvipre"
+      class: v
+      field: "Body and feeling"
+      gloss: "to give birth"
+      concept: give-birth
+    - form: "zvobri"
+      class: v
+      field: "Body and feeling"
+      gloss: "to nurse a child; to feed a child at the breast"
+      concept: nurse
+    - {form: "rezd", class: v, field: "Body and feeling", gloss: "to grow", concept: grow}
+    - form: "shogogo"
+      class: v
+      field: "Body and feeling"
+      gloss: "to age; to grow older"
+      concept: age-verb
+    - {form: "dulokiz", class: n, field: "Body and feeling", gloss: "death", concept: death}
+    - {form: "goparpek", class: adj, field: "Body and feeling", gloss: "dead", concept: dead}
+    - form: "ribilsiv"
+      class: adj
+      field: "Body and feeling"
+      gloss: "healthy; hale"
+      concept: healthy
+    - {form: "krezal", class: adj, field: "Body and feeling", gloss: "sick; ill", concept: sick}
+    - form: "zvelvoba"
+      class: adj
+      field: "Body and feeling"
+      gloss: "injured; wounded"
+      concept: injured
+    - {form: "krod", class: adj, field: "Body and feeling", gloss: "strong", concept: strong}
+    - {form: "svanvral", class: adj, field: "Body and feeling", gloss: "weak", concept: weak}
+    - form: "lamirna"
+      class: adj
+      field: "Body and feeling"
+      gloss: "exhausted"
+      concept: exhausted
+    - form: "bratoz"
+      class: adj
+      field: "Body and feeling"
+      gloss: "full; satisfied after eating or drinking"
+      concept: sated
+    - form: "gevu"
+      class: adj
+      field: "Body and feeling"
+      gloss: "cold in temperature"
+      concept: cold
+    - {form: "geshot", class: adj, field: "Body and feeling", gloss: "feverish", concept: feverish}
+    - {form: "nubashad", class: n, field: "Body and feeling", gloss: "pain", concept: pain}
+    - form: "rotka"
+      class: v
+      field: "Body and feeling"
+      gloss: "to hurt; to cause pain or injury to someone"
+      concept: hurt-verb
+    - {form: "berala", class: n, field: "Body and feeling", gloss: "ache", concept: ache}
+    - {form: "nele", class: v, field: "Body and feeling", gloss: "to suffer", concept: suffer}
+    - {form: "nivdoro", class: v, field: "Body and feeling", gloss: "to bleed", concept: bleed}
+    - {form: "tasha", class: v, field: "Body and feeling", gloss: "to heal", concept: heal}
+    - {form: "gravar", class: v, field: "Body and feeling", gloss: "to recover", concept: recover}
+    - form: "vosvanozho"
+      class: adj
+      field: "Body and feeling"
+      gloss: "blind"
+      concept: blind
+      built: ["vosva", "nozho"]
+    - {form: "vogak", class: adj, field: "Body and feeling", gloss: "deaf", concept: deaf}
+    - {form: "tvimash", class: adj, field: "Body and feeling", gloss: "lame", concept: lame}
+    - {form: "krolon", class: adj, field: "Body and feeling", gloss: "alive", concept: alive}
+    - form: "slanduv"
+      class: adj
+      field: "Body and feeling"
+      gloss: "conscious"
+      concept: conscious
+    - form: "krantaro"
+      class: adj
+      field: "Body and feeling"
+      gloss: "unconscious"
+      concept: unconscious
+    - {form: "zvaba", class: adj, field: "Body and feeling", gloss: "Young", concept: young}
+    - form: "probad"
+      class: adj
+      field: "Body and feeling"
+      gloss: "old in age (a living being)"
+      concept: old
+    - form: "dakli"
+      class: adj
+      field: "Body and feeling"
+      gloss: "aging; growing older"
+      concept: aging
+    - form: "zvago"
+      class: v
+      field: "Body and feeling"
+      gloss: "to hurt; to experience bodily pain"
+      concept: hurt-pain
+    - {form: "niro", class: n, field: "Body and feeling", gloss: "testicle", concept: testicle}
+    - {form: "gored", class: n, field: "Kin and village", gloss: "mother", concept: mother}
+    - {form: "prira", class: n, field: "Kin and village", gloss: "father", concept: father}
+    - {form: "chirnada", class: n, field: "Kin and village", gloss: "parent", concept: parent}
+    - {form: "rirez", class: n, field: "Kin and village", gloss: "child", concept: child}
+    - form: "rirezstotok"
+      class: n
+      field: "Kin and village"
+      gloss: "son; boy"
+      concept: [son, boy]
+      built: ["rirez", "stotok"]
+    - form: "rirezlivev"
+      class: n
+      field: "Kin and village"
+      gloss: "daughter; girl"
+      concept: [daughter, girl]
+      built: ["rirez", "livev"]
+    - {form: "zhosha", class: n, field: "Kin and village", gloss: "brother", concept: brother}
+    - {form: "grodral", class: n, field: "Kin and village", gloss: "sister", concept: sister}
+    - form: "probadgored"
+      class: n
+      field: "Kin and village"
+      gloss: "grandmother"
+      concept: grandmother
+      built: ["probad", "gored"]
+    - form: "probadprira"
+      class: n
+      field: "Kin and village"
+      gloss: "grandfather"
+      concept: grandfather
+      built: ["probad", "prira"]
+    - form: "povorirez"
+      class: n
+      field: "Kin and village"
+      gloss: "grandchild"
+      concept: grandchild
+      built: ["povo", "rirez"]
+    - form: "prirazhosha"
+      class: n
+      field: "Kin and village"
+      gloss: "uncle"
+      concept: uncle
+      built: ["prira", "zhosha"]
+    - {form: "ovrar", class: n, field: "Kin and village", gloss: "aunt", concept: aunt}
+    - {form: "dvomev", class: n, field: "Kin and village", gloss: "cousin", concept: cousin}
+    - {form: "sliro", class: n, field: "Kin and village", gloss: "husband", concept: husband}
+    - form: "dvodudlivev"
+      class: n
+      field: "Kin and village"
+      gloss: "wife"
+      concept: wife
+      built: ["dvodud", "livev"]
+    - {form: "ratva", class: n, field: "Kin and village", gloss: "ancestor", concept: ancestor}
+    - form: "dalotron"
+      class: n
+      field: "Kin and village"
+      gloss: "descendant"
+      concept: descendant
+    - form: "rireznozho"
+      class: n
+      field: "Kin and village"
+      gloss: "orphan"
+      concept: orphan
+      built: ["rirez", "nozho"]
+    - {form: "dorko", class: n, field: "Kin and village", gloss: "widow", concept: widow}
+    - form: "skeskav"
+      class: n
+      field: "Kin and village"
+      gloss: "grandparent"
+      concept: grandparent
+    - form: "zhosharirez"
+      class: n
+      field: "Kin and village"
+      gloss: "nephew"
+      concept: nephew
+      built: ["zhosha", "rirez"]
+    - {form: "maslego", class: n, field: "Kin and village", gloss: "niece", concept: niece}
+    - {form: "dvodud", class: n, field: "Kin and village", gloss: "spouse", concept: spouse}
+    - {form: "vigad", class: n, field: "Kin and village", gloss: "marriage", concept: marriage}
+    - {form: "todrot", class: v, field: "Kin and village", gloss: "to marry", concept: marry}
+    - {form: "vlendan", class: n, field: "Kin and village", gloss: "family", concept: family}
+    - {form: "gornid", class: n, field: "Kin and village", gloss: "kin", concept: kin}
+    - form: "slironozho"
+      class: n
+      field: "Kin and village"
+      gloss: "widower"
+      concept: widower
+      built: ["sliro", "nozho"]
+    - {form: "proldapi", class: n, field: "Kin and village", gloss: "friend", concept: friend}
+    - {form: "gravo", class: n, field: "Kin and village", gloss: "enemy", concept: enemy}
+    - {form: "tapav", class: n, field: "Kin and village", gloss: "stranger", concept: stranger}
+    - {form: "zvozhdo", class: n, field: "Kin and village", gloss: "neighbor", concept: neighbor}
+    - {form: "dvashor", class: n, field: "Kin and village", gloss: "companion", concept: companion}
+    - {form: "gesh", class: n, field: "Kin and village", gloss: "guest", concept: guest}
+    - {form: "gonbamak", class: n, field: "Kin and village", gloss: "host", concept: host}
+    - {form: "teshtad", class: n, field: "Kin and village", gloss: "leader", concept: leader}
+    - {form: "dvota", class: n, field: "Kin and village", gloss: "follower", concept: follower}
+    - {form: "kidobro", class: n, field: "Kin and village", gloss: "servant", concept: servant}
+    - {form: "tizsko", class: n, field: "Kin and village", gloss: "master", concept: master}
+    - {form: "deskol", class: n, field: "Kin and village", gloss: "teacher", concept: teacher}
+    - {form: "rivez", class: n, field: "Kin and village", gloss: "student", concept: student}
+    - {form: "skulda", class: n, field: "House and goods", gloss: "a chair", concept: chair}
+    - {form: "pastunar", class: n, field: "House and goods", gloss: "a table", concept: table}
+    - {form: "ravdin", class: n, field: "House and goods", gloss: "a bed", concept: bed}
+    - {form: "tardech", class: n, field: "House and goods", gloss: "a floor", concept: floor}
+    - {form: "zvube", class: n, field: "House and goods", gloss: "a wall", concept: wall}
+    - {form: "skarskad", class: n, field: "House and goods", gloss: "a roof", concept: roof}
+    - form: "givtale"
+      class: n
+      field: "House and goods"
+      gloss: "an abode; a house; a home"
+      concept: abode
+    - {form: "donta", class: n, field: "House and goods", gloss: "fire", concept: fire}
+    - {form: "stabari", class: n, field: "House and goods", gloss: "a hearth", concept: hearth}
+    - {form: "chozoz", class: n, field: "House and goods", gloss: "a door", concept: door}
+    - {form: "kodantad", class: n, field: "House and goods", gloss: "a lock", concept: lock}
+    - {form: "nushtosh", class: n, field: "House and goods", gloss: "a key", concept: key}
+    - form: "zvubevosva"
+      class: n
+      field: "House and goods"
+      gloss: "a window"
+      concept: window
+      built: ["zvube", "vosva"]
+    - {form: "siboraz", class: n, field: "House and goods", gloss: "shutters", concept: shutters}
+    - {form: "ligezhak", class: n, field: "House and goods", gloss: "a cup", concept: cup}
+    - {form: "skurga", class: n, field: "House and goods", gloss: "a bowl", concept: bowl}
+    - {form: "galru", class: n, field: "House and goods", gloss: "a knife", concept: knife}
+    - {form: "chogro", class: n, field: "House and goods", gloss: "a spoon", concept: spoon}
+    - {form: "sletkolo", class: n, field: "House and goods", gloss: "a pot", concept: pot}
+    - {form: "chechin", class: n, field: "House and goods", gloss: "a lamp", concept: lamp}
+    - {form: "teldo", class: n, field: "House and goods", gloss: "cloth", concept: cloth}
+    - form: "teldobomod"
+      class: n
+      field: "House and goods"
+      gloss: "clothes"
+      concept: clothes
+      built: ["teldo", "bomod"]
+    - {form: "rovik", class: n, field: "House and goods", gloss: "room", concept: room}
+    - {form: "stivaval", class: n, field: "House and goods", gloss: "ceiling", concept: ceiling}
+    - form: "skuldapovo"
+      class: n
+      field: "House and goods"
+      gloss: "seat"
+      concept: seat
+      built: ["skulda", "povo"]
+    - {form: "dabanto", class: n, field: "House and goods", gloss: "bench", concept: bench}
+    - {form: "dvekta", class: n, field: "House and goods", gloss: "jar", concept: jar}
+    - {form: "zevorta", class: n, field: "House and goods", gloss: "bottle", concept: bottle}
+    - {form: "darzdo", class: n, field: "House and goods", gloss: "basket", concept: basket}
+    - {form: "vochok", class: n, field: "House and goods", gloss: "bag", concept: bag}
+    - form: "nandorlopra"
+      class: n
+      field: "House and goods"
+      gloss: "hammer"
+      concept: hammer
+      built: ["nandor", "lopra"]
+    - {form: "tvevror", class: n, field: "House and goods", gloss: "rope", concept: rope}
+    - {form: "braltor", class: n, field: "House and goods", gloss: "cord", concept: cord}
+    - {form: "vechlvope", class: n, field: "House and goods", gloss: "needle", concept: needle}
+    - {form: "sevchochar", class: n, field: "House and goods", gloss: "flame", concept: flame}
+    - {form: "pondavoz", class: n, field: "House and goods", gloss: "smoke", concept: smoke}
+    - {form: "mancha", class: n, field: "House and goods", gloss: "ash", concept: ash}
+    - {form: "svakezir", class: n, field: "House and goods", gloss: "coal", concept: coal}
+    - form: "dontakoskor"
+      class: n
+      field: "House and goods"
+      gloss: "torch"
+      concept: torch
+      built: ["donta", "koskor"]
+    - form: "chechinpovo"
+      class: n
+      field: "House and goods"
+      gloss: "candle"
+      concept: candle
+      built: ["chechin", "povo"]
+    - {form: "bomod", class: n, field: "House and goods", gloss: "garment", concept: garment}
+    - {form: "boriro", class: n, field: "House and goods", gloss: "shirt", concept: shirt}
+    - {form: "vlidvi", class: n, field: "House and goods", gloss: "cloak", concept: cloak}
+    - {form: "grarnu", class: n, field: "House and goods", gloss: "belt", concept: belt}
+    - {form: "nadgo", class: n, field: "House and goods", gloss: "shoe", concept: shoe}
+    - {form: "nalirol", class: n, field: "House and goods", gloss: "boot", concept: boot}
+    - form: "chozozmodol"
+      class: n
+      field: "House and goods"
+      gloss: "gate"
+      concept: gate
+      built: ["chozoz", "modol"]
+    - {form: "brev", class: n, field: "House and goods", gloss: "barrier", concept: barrier}
+    - {form: "kozalak", class: n, field: "House and goods", gloss: "wood", concept: wood}
+    - {form: "lopra", class: n, field: "House and goods", gloss: "stone", concept: stone}
+    - {form: "movudol", class: n, field: "House and goods", gloss: "metal", concept: metal}
+    - {form: "rushtan", class: n, field: "House and goods", gloss: "clay", concept: clay}
+    - {form: "kashtot", class: n, field: "House and goods", gloss: "leather", concept: leather}
+    - {form: "boglache", class: n, field: "House and goods", gloss: "wool", concept: wool}
+    - {form: "vodrna", class: n, field: "House and goods", gloss: "thread", concept: thread}
+    - {form: "ralurki", class: n, field: "Land and weather", gloss: "earth", concept: earth}
+    - {form: "vlavlok", class: n, field: "Land and weather", gloss: "soil", concept: soil}
+    - {form: "pezhda", class: n, field: "Land and weather", gloss: "rock", concept: rock}
+    - {form: "brerusva", class: n, field: "Land and weather", gloss: "sand", concept: sand}
+    - {form: "chene", class: n, field: "Land and weather", gloss: "mud", concept: mud}
+    - {form: "vagili", class: n, field: "Land and weather", gloss: "dust", concept: dust}
+    - {form: "svabarko", class: n, field: "Land and weather", gloss: "land", concept: land}
+    - {form: "gaknarun", class: n, field: "Land and weather", gloss: "mountain", concept: mountain}
+    - {form: "dekvrad", class: n, field: "Land and weather", gloss: "hill", concept: hill}
+    - {form: "zvedetin", class: n, field: "Land and weather", gloss: "valley", concept: valley}
+    - form: "lervzazhe"
+      class: n
+      field: "Land and weather"
+      gloss: "a plain; flat open land"
+      concept: plain-landform
+      built: ["lerv", "zazhe"]
+    - {form: "bosk", class: n, field: "Land and weather", gloss: "forest", concept: forest}
+    - {form: "lerv", class: n, field: "Land and weather", gloss: "field", concept: field}
+    - {form: "tadapo", class: n, field: "Land and weather", gloss: "cave", concept: cave}
+    - {form: "slakva", class: n, field: "Land and weather", gloss: "river", concept: river}
+    - form: "slakvapovo"
+      class: n
+      field: "Land and weather"
+      gloss: "stream"
+      concept: stream
+      built: ["slakva", "povo"]
+    - form: "vushodpovo"
+      class: n
+      field: "Land and weather"
+      gloss: "lake"
+      concept: lake
+      built: ["vushod", "povo"]
+    - {form: "vushod", class: n, field: "Land and weather", gloss: "sea", concept: sea}
+    - form: "vushodmodol"
+      class: n
+      field: "Land and weather"
+      gloss: "ocean"
+      concept: ocean
+      built: ["vushod", "modol"]
+    - {form: "nadro", class: n, field: "Land and weather", gloss: "shore", concept: shore}
+    - {form: "rechagra", class: n, field: "Land and weather", gloss: "rain", concept: rain}
+    - {form: "lomuv", class: n, field: "Land and weather", gloss: "snow", concept: snow}
+    - form: "dvonotvesk"
+      class: n
+      field: "Land and weather"
+      gloss: "ice"
+      concept: ice
+      built: ["dvono", "tvesk"]
+    - {form: "tonen", class: n, field: "Land and weather", gloss: "sky", concept: sky}
+    - {form: "mozheta", class: n, field: "Land and weather", gloss: "sun", concept: sun}
+    - form: "svezhivon"
+      class: n
+      field: "Land and weather"
+      gloss: "moon; month"
+      concept: [moon, month]
+    - {form: "dovechu", class: n, field: "Land and weather", gloss: "cloud", concept: cloud}
+    - {form: "ogonzdon", class: n, field: "Land and weather", gloss: "wind", concept: wind}
+    - {form: "vlanik", class: n, field: "Land and weather", gloss: "storm", concept: storm}
+    - form: "tonenvemu"
+      class: n
+      field: "Land and weather"
+      gloss: "thunder"
+      concept: thunder
+      built: ["tonen", "vemu"]
+    - form: "tonendonta"
+      class: n
+      field: "Land and weather"
+      gloss: "lightning"
+      concept: lightning
+      built: ["tonen", "donta"]
+    - {form: "mankuv", class: n, field: "Land and weather", gloss: "plant", concept: plant}
+    - {form: "vardidi", class: n, field: "Land and weather", gloss: "tree", concept: tree}
+    - {form: "shedon", class: n, field: "Land and weather", gloss: "leaf", concept: leaf}
+    - {form: "prikzva", class: n, field: "Land and weather", gloss: "root", concept: root}
+    - {form: "koskor", class: n, field: "Land and weather", gloss: "branch", concept: branch}
+    - {form: "garker", class: n, field: "Land and weather", gloss: "flower", concept: flower}
+    - {form: "stapota", class: n, field: "Land and weather", gloss: "fruit", concept: fruit}
+    - {form: "onebran", class: n, field: "Land and weather", gloss: "seed", concept: seed}
+    - {form: "nenor", class: n, field: "Land and weather", gloss: "grass", concept: grass}
+    - {form: "borat", class: n, field: "Land and weather", gloss: "animal", concept: animal}
+    - form: "boratmodol"
+      class: n
+      field: "Land and weather"
+      gloss: "beast"
+      concept: beast
+      built: ["borat", "modol"]
+    - {form: "kakldu", class: n, field: "Land and weather", gloss: "bird", concept: bird}
+    - {form: "tentat", class: n, field: "Land and weather", gloss: "fish", concept: fish}
+    - form: "boratzakrol"
+      class: n
+      field: "Land and weather"
+      gloss: "insect"
+      concept: insect
+      built: ["borat", "zakrol"]
+    - {form: "dalde", class: n, field: "Land and weather", gloss: "worm", concept: worm}
+    - {form: "svishto", class: adj, field: "Land and weather", gloss: "wet", concept: wet}
+    - {form: "slosik", class: adj, field: "Land and weather", gloss: "dry", concept: dry}
+    - {form: "pigaz", class: adj, field: "Land and weather", gloss: "bright", concept: bright}
+    - {form: "rarek", class: adj, field: "Land and weather", gloss: "dark", concept: dark}
+    - form: "tonenpigaz"
+      class: n
+      field: "Land and weather"
+      gloss: "clear weather; without clouds"
+      concept: clear-weather
+      built: ["tonen", "pigaz"]
+    - form: "tonenrarek"
+      class: adj
+      field: "Land and weather"
+      gloss: "cloudy"
+      concept: cloudy
+      built: ["tonen", "rarek"]
+    - {form: "sudipan", class: n, field: "Land and weather", gloss: "north", concept: north}
+    - {form: "belvel", class: n, field: "Land and weather", gloss: "south", concept: south}
+    - {form: "krirak", class: n, field: "Land and weather", gloss: "east", concept: east}
+    - {form: "garod", class: n, field: "Land and weather", gloss: "west", concept: west}
+    - {form: "tvokan", class: num, field: "Everyday speech", gloss: "one", concept: one}
+    - {form: "grolu", class: num, field: "Everyday speech", gloss: "two", concept: two}
+    - {form: "prostad", class: num, field: "Everyday speech", gloss: "three", concept: three}
+    - {form: "posvoz", class: num, field: "Everyday speech", gloss: "four", concept: four}
+    - {form: "ozhdok", class: num, field: "Everyday speech", gloss: "five", concept: five}
+    - {form: "chudosh", class: num, field: "Everyday speech", gloss: "six", concept: six}
+    - {form: "zvozha", class: num, field: "Everyday speech", gloss: "seven", concept: seven}
+    - {form: "vlutvlan", class: num, field: "Everyday speech", gloss: "eight", concept: eight}
+    - {form: "bodok", class: num, field: "Everyday speech", gloss: "nine", concept: nine}
+    - {form: "dvesh", class: num, field: "Everyday speech", gloss: "ten", concept: ten}
+    - form: "grolu dvesh"
+      class: num
+      field: "Everyday speech"
+      gloss: "twenty"
+      concept: twenty
+      built: ["grolu", "dvesh"]
+    - {form: "otok", class: num, field: "Everyday speech", gloss: "a hundred", concept: hundred}
+    - form: "dvesh otok"
+      class: num
+      field: "Everyday speech"
+      gloss: "a thousand"
+      concept: thousand
+      built: ["dvesh", "otok"]
+    - form: "nida"
+      class: adj
+      field: "Everyday speech"
+      gloss: "first in order or time"
+      concept: [first, first-sequence]
+    - {form: "lavel", class: adj, field: "Everyday speech", gloss: "second", concept: second}
+    - {form: "peshin", class: adj, field: "Everyday speech", gloss: "third", concept: third}
+    - {form: "chonogal", class: n, field: "Everyday speech", gloss: "half", concept: half}
+    - {form: "raronol", class: adj, field: "Everyday speech", gloss: "many", concept: many}
+    - {form: "paskara", class: adj, field: "Everyday speech", gloss: "few", concept: few}
+    - form: "nozho"
+      class: num
+      field: "Everyday speech"
+      gloss: "zero, nothing, none"
+      concept: [none, zero]
+    - form: "sladaz"
+      class: part
+      field: "Everyday speech"
+      gloss: "marks a number as fourth, fifth or later in a sequence; it stands before the number: sladaz posvoz, fourth"
+      concept: ordinal-construction
+    - {form: "vival", class: n, field: "Everyday speech", gloss: "quarter", concept: quarter}
+    - {form: "tastur", class: adj, field: "Everyday speech", gloss: "whole", concept: whole}
+    - {form: "tvodalon", class: adj, field: "Everyday speech", gloss: "all", concept: all}
+    - {form: "praklo", class: adj, field: "Everyday speech", gloss: "some", concept: some}
+    - {form: "rateki", class: adj, field: "Everyday speech", gloss: "much", concept: much}
+    - form: "pikshochid"
+      class: adj
+      field: "Everyday speech"
+      gloss: "little"
+      concept: little-quantity
+    - {form: "gaguvav", class: adj, field: "Everyday speech", gloss: "enough", concept: enough}
+    - {form: "romosh", class: adv, field: "Everyday speech", gloss: "more", concept: more}
+    - {form: "gelshtik", class: adv, field: "Everyday speech", gloss: "less", concept: less}
+    - {form: "koken", class: adv, field: "Everyday speech", gloss: "most", concept: most}
+    - {form: "nukluv", class: adv, field: "Everyday speech", gloss: "least", concept: least}
+    - {form: "dovorko", class: adj, field: "Everyday speech", gloss: "equal", concept: equal}
+    - {form: "redirku", class: adj, field: "Everyday speech", gloss: "each", concept: each}
+    - {form: "tvaldore", class: adj, field: "Everyday speech", gloss: "every", concept: every}
+    - form: "krovir"
+      class: adj
+      field: "Everyday speech"
+      gloss: "both; two together"
+      concept: both
+    - form: "chozav"
+      class: conj
+      field: "Everyday speech"
+      gloss: "both … and …; joins two things"
+      concept: both-conjunction
+    - form: "votav"
+      class: adj
+      field: "Everyday speech"
+      gloss: "either; one of two"
+      concept: either
+    - form: "vabe"
+      class: conj
+      field: "Everyday speech"
+      gloss: "either … or …; joins two choices"
+      concept: either-alternative
+    - form: "shenipir"
+      class: adj
+      field: "Everyday speech"
+      gloss: "neither; not one of two"
+      concept: neither
+    - form: "tvakid"
+      class: conj
+      field: "Everyday speech"
+      gloss: "neither … nor …; joins two refusals"
+      concept: neither-alternative
+    - {form: "tanmil", class: adv, field: "Everyday speech", gloss: "about", concept: about}
+    - {form: "premi", class: adv, field: "Everyday speech", gloss: "almost", concept: almost}
+    - {form: "lovba", class: adv, field: "Everyday speech", gloss: "exactly", concept: exactly}
+    - {form: "mezata", class: n, field: "Everyday speech", gloss: "number", concept: number}
+    - {form: "svazir", class: n, field: "Everyday speech", gloss: "amount", concept: amount}
+    - form: "kredosta"
+      class: v
+      field: "Everyday speech"
+      gloss: "to measure"
+      concept: measure-verb
+    - {form: "krago", class: v, field: "Everyday speech", gloss: "to count", concept: count-verb}
+    - {form: "charv", class: adj, field: "Everyday speech", gloss: "black", concept: black}
+    - {form: "losek", class: adj, field: "Everyday speech", gloss: "white", concept: white}
+    - {form: "zvutvo", class: adj, field: "Everyday speech", gloss: "red", concept: red}
+    - {form: "bushal", class: adj, field: "Everyday speech", gloss: "green", concept: green}
+    - {form: "kozhdilut", class: adj, field: "Everyday speech", gloss: "yellow", concept: yellow}
+    - {form: "choprek", class: adj, field: "Everyday speech", gloss: "blue", concept: blue}
+    - {form: "sedr", class: adj, field: "Everyday speech", gloss: "gray", concept: grey}
+    - {form: "chizhdosh", class: adj, field: "Everyday speech", gloss: "brown", concept: brown}
+    - form: "gromash"
+      class: adj
+      field: "Everyday speech"
+      gloss: "light in color"
+      concept: light-colour
+    - {form: "slochorok", class: adj, field: "Everyday speech", gloss: "pale", concept: pale}
+    - form: "gegrar"
+      class: adj
+      field: "Everyday speech"
+      gloss: "clear in appearance"
+      concept: clear-appearance
+    - {form: "vlayot", class: adj, field: "Everyday speech", gloss: "opaque", concept: opaque}
+    - form: "lovra"
+      class: adj
+      field: "Everyday speech"
+      gloss: "transparent"
+      concept: transparent
+    - {form: "basoran", class: adj, field: "Everyday speech", gloss: "shiny", concept: shiny}
+    - form: "slazhish"
+      class: adj
+      field: "Everyday speech"
+      gloss: "dull"
+      concept: dull-appearance
+    - form: "pridor"
+      class: adj
+      field: "Everyday speech"
+      gloss: "plain; without a pattern"
+      concept: plain-pattern
+    - {form: "gamek", class: adj, field: "Everyday speech", gloss: "spotted", concept: spotted}
+    - {form: "bradbaba", class: adj, field: "Everyday speech", gloss: "striped", concept: striped}
+    - {form: "poben", class: v, field: "Everyday speech", gloss: "to be", concept: be}
+    - {form: "vlekron", class: v, field: "Everyday speech", gloss: "to have", concept: have}
+    - {form: "poton", class: v, field: "Everyday speech", gloss: "to go", concept: go}
+    - {form: "daska", class: v, field: "Everyday speech", gloss: "to come", concept: come}
+    - {form: "vudvod", class: v, field: "Everyday speech", gloss: "to give", concept: give}
+    - {form: "kaldechak", class: v, field: "Everyday speech", gloss: "to take", concept: take}
+    - {form: "yerdok", class: v, field: "Everyday speech", gloss: "to make", concept: make}
+    - {form: "pruvati", class: v, field: "Everyday speech", gloss: "to do", concept: do}
+    - {form: "stisha", class: v, field: "Everyday speech", gloss: "to say", concept: say}
+    - {form: "pizkilosh", class: v, field: "Everyday speech", gloss: "to speak", concept: speak}
+    - {form: "sterekpa", class: v, field: "Everyday speech", gloss: "to know", concept: know}
+    - {form: "slerun", class: v, field: "Everyday speech", gloss: "to think", concept: think}
+    - {form: "sibril", class: v, field: "Everyday speech", gloss: "to want", concept: want}
+    - {form: "rirvor", class: v, field: "Everyday speech", gloss: "to live", concept: live}
+    - {form: "yigrotol", class: v, field: "Everyday speech", gloss: "to die", concept: die}
+    - {form: "progik", class: v, field: "Everyday speech", gloss: "to walk", concept: walk}
+    - {form: "rikon", class: v, field: "Everyday speech", gloss: "to run", concept: run}
+    - {form: "banuv", class: v, field: "Everyday speech", gloss: "to sit", concept: sit}
+    - {form: "sidul", class: v, field: "Everyday speech", gloss: "to stand", concept: stand}
+    - {form: "bazvi", class: v, field: "Everyday speech", gloss: "to lie down", concept: lie-down}
+    - {form: "vezvopuk", class: v, field: "Everyday speech", gloss: "to hold", concept: hold}
+    - {form: "vlavel", class: v, field: "Everyday speech", gloss: "to bring", concept: bring}
+    - {form: "britidor", class: v, field: "Everyday speech", gloss: "to put", concept: put}
+    - {form: "lonaro", class: v, field: "Everyday speech", gloss: "to find", concept: find}
+    - {form: "bokabo", class: v, field: "Everyday speech", gloss: "to lose", concept: lose}
+    - {form: "denado", class: v, field: "Everyday speech", gloss: "to open", concept: open}
+    - {form: "orokslush", class: v, field: "Everyday speech", gloss: "to close", concept: close}
+    - {form: "maslav", class: v, field: "Everyday speech", gloss: "to begin", concept: begin}
+    - {form: "dvopru", class: v, field: "Everyday speech", gloss: "to end", concept: end}
+    - {form: "tvukar", class: v, field: "Everyday speech", gloss: "to exist", concept: exist}
+    - {form: "slevun", class: v, field: "Everyday speech", gloss: "to belong", concept: belong}
+    - {form: "tinuva", class: v, field: "Everyday speech", gloss: "to become", concept: become}
+    - {form: "svanu", class: v, field: "Everyday speech", gloss: "to remain", concept: remain}
+    - {form: "nashtel", class: v, field: "Everyday speech", gloss: "to leave", concept: leave}
+    - {form: "chudoka", class: v, field: "Everyday speech", gloss: "to arrive", concept: arrive}
+    - {form: "brudvako", class: v, field: "Everyday speech", gloss: "to crawl", concept: crawl}
+    - {form: "zvopok", class: v, field: "Everyday speech", gloss: "to climb", concept: climb}
+    - {form: "gavek", class: v, field: "Everyday speech", gloss: "to jump", concept: jump}
+    - {form: "ozhi", class: v, field: "Everyday speech", gloss: "to fall", concept: fall}
+    - {form: "lotde", class: v, field: "Everyday speech", gloss: "to rise", concept: rise}
+    - {form: "vlogizlo", class: v, field: "Everyday speech", gloss: "to enter", concept: enter}
+    - {form: "skachak", class: v, field: "Everyday speech", gloss: "to exit", concept: exit}
+    - {form: "kadabo", class: v, field: "Everyday speech", gloss: "to return", concept: return}
+    - {form: "koprok", class: v, field: "Everyday speech", gloss: "to follow", concept: follow}
+    - {form: "svoba", class: v, field: "Everyday speech", gloss: "to lead", concept: lead}
+    - {form: "grogav", class: v, field: "Everyday speech", gloss: "to carry", concept: carry}
+    - {form: "grune", class: v, field: "Everyday speech", gloss: "to move", concept: move}
+    - {form: "sopid", class: v, field: "Everyday speech", gloss: "to push", concept: push}
+    - {form: "pizik", class: v, field: "Everyday speech", gloss: "to pull", concept: pull}
+    - {form: "salva", class: v, field: "Everyday speech", gloss: "to lift", concept: lift}
+    - {form: "prevu", class: v, field: "Everyday speech", gloss: "to drop", concept: drop}
+    - {form: "pogi", class: v, field: "Everyday speech", gloss: "to throw", concept: throw}
+    - {form: "krelsho", class: v, field: "Everyday speech", gloss: "to catch", concept: catch}
+    - {form: "peniklod", class: v, field: "Everyday speech", gloss: "to build", concept: build}
+    - {form: "veldezhe", class: v, field: "Everyday speech", gloss: "to create", concept: create}
+    - {form: "gukadvan", class: v, field: "Everyday speech", gloss: "to break", concept: break}
+    - {form: "progavle", class: v, field: "Everyday speech", gloss: "to destroy", concept: destroy}
+    - {form: "zvodvo", class: v, field: "Everyday speech", gloss: "to repair", concept: repair}
+    - form: "lovaval"
+      class: v
+      field: "Everyday speech"
+      gloss: "to change"
+      concept: change-verb
+    - {form: "ritol", class: v, field: "Everyday speech", gloss: "to tell", concept: tell}
+    - {form: "kredru", class: v, field: "Everyday speech", gloss: "to ask", concept: ask}
+    - {form: "zvistoch", class: v, field: "Everyday speech", gloss: "to answer", concept: answer}
+    - {form: "kosudid", class: v, field: "Everyday speech", gloss: "to call", concept: call}
+    - {form: "zozizhuk", class: v, field: "Everyday speech", gloss: "to shout", concept: shout}
+    - {form: "bapan", class: v, field: "Everyday speech", gloss: "to whisper", concept: whisper}
+    - {form: "gilokra", class: v, field: "Everyday speech", gloss: "to explain", concept: explain}
+    - {form: "nonogla", class: v, field: "Everyday speech", gloss: "to name", concept: name-verb}
+    - {form: "rotil", class: v, field: "Everyday speech", gloss: "to believe", concept: believe}
+    - form: "yomad"
+      class: v
+      field: "Everyday speech"
+      gloss: "to understand"
+      concept: understand
+    - form: "slaretin"
+      class: v
+      field: "Everyday speech"
+      gloss: "to remember"
+      concept: remember
+    - {form: "zvolev", class: v, field: "Everyday speech", gloss: "to forget", concept: forget}
+    - {form: "boklare", class: v, field: "Everyday speech", gloss: "to learn", concept: learn}
+    - {form: "vochizho", class: v, field: "Everyday speech", gloss: "to teach", concept: teach}
+    - {form: "zhava", class: v, field: "Everyday speech", gloss: "to decide", concept: decide}
+    - {form: "skakpa", class: v, field: "Everyday speech", gloss: "to imagine", concept: imagine}
+    - {form: "skiku", class: v, field: "Everyday speech", gloss: "to need", concept: need-verb}
+    - {form: "tvamatod", class: v, field: "Everyday speech", gloss: "to wish", concept: wish-verb}
+    - {form: "tizelir", class: v, field: "Everyday speech", gloss: "to hope", concept: hope-verb}
+    - {form: "grigan", class: v, field: "Everyday speech", gloss: "to intend", concept: intend}
+    - {form: "totozhdi", class: v, field: "Everyday speech", gloss: "to choose", concept: choose}
+    - {form: "bravlav", class: v, field: "Everyday speech", gloss: "to prefer", concept: prefer}
+    - {form: "ruzhda", class: v, field: "Everyday speech", gloss: "to try", concept: try}
+    - {form: "lenedan", class: v, field: "Everyday speech", gloss: "to search", concept: search}
+    - {form: "loklon", class: v, field: "Everyday speech", gloss: "to meet", concept: meet}
+    - {form: "zvedeko", class: v, field: "Everyday speech", gloss: "to help", concept: help}
+    - {form: "stegil", class: v, field: "Everyday speech", gloss: "to share", concept: share}
+    - {form: "choshakro", class: v, field: "Everyday speech", gloss: "to trade", concept: trade}
+    - {form: "vevun", class: v, field: "Everyday speech", gloss: "to buy", concept: buy}
+    - {form: "tvazozde", class: v, field: "Everyday speech", gloss: "to sell", concept: sell}
+    - form: "grirukosh"
+      class: v
+      field: "Everyday speech"
+      gloss: "to promise"
+      concept: promise-verb
+    - {form: "breyul", class: v, field: "Everyday speech", gloss: "to thank", concept: thank-verb}
+    - form: "dvaka"
+      class: v
+      field: "Everyday speech"
+      gloss: "to forgive"
+      concept: forgive-verb
+    - form: "brovuv"
+      class: v
+      field: "Everyday speech"
+      gloss: "to refuse"
+      concept: refuse-verb
+    - {form: "vlorto", class: v, field: "Everyday speech", gloss: "to agree", concept: agree-verb}
+    - {form: "dordo", class: v, field: "Everyday speech", gloss: "to fight", concept: fight}
+    - {form: "skendi", class: v, field: "Everyday speech", gloss: "to hit", concept: hit}
+    - {form: "grover", class: v, field: "Everyday speech", gloss: "to kill", concept: kill}
+    - {form: "vosvashod", class: v, field: "Everyday speech", gloss: "to defend", concept: defend}
+    - {form: "danzal", class: v, field: "Everyday speech", gloss: "to attack", concept: attack}
+    - {form: "chochav", class: v, field: "Everyday speech", gloss: "to flee", concept: flee}
+    - {form: "parkok", class: v, field: "Everyday speech", gloss: "to threaten", concept: threaten}
+    - {form: "tarazdan", class: v, field: "Everyday speech", gloss: "to stop", concept: stop}
+    - {form: "meshe", class: v, field: "Everyday speech", gloss: "to continue", concept: continue}
+    - {form: "stikro", class: v, field: "Everyday speech", gloss: "to wait", concept: wait}
+    - {form: "mekon", class: v, field: "Everyday speech", gloss: "to happen", concept: happen}
+    - {form: "vidpru", class: v, field: "Everyday speech", gloss: "to kneel", concept: kneel}
+    - {form: "nusor", class: v, field: "Everyday speech", gloss: "to bend", concept: bend}
+    - {form: "voral", class: v, field: "Everyday speech", gloss: "to lean", concept: lean}
+    - {form: "tvovosh", class: v, field: "Everyday speech", gloss: "to cover", concept: cover-verb}
+    - {form: "geshaz", class: v, field: "Everyday speech", gloss: "to uncover", concept: uncover}
+    - {form: "chuzhaliz", class: v, field: "Everyday speech", gloss: "to hide", concept: hide}
+    - {form: "boldedod", class: v, field: "Everyday speech", gloss: "to reveal", concept: reveal}
+    - {form: "dvego", class: v, field: "Everyday speech", gloss: "to lock", concept: lock-verb}
+    - {form: "tvutara", class: v, field: "Everyday speech", gloss: "to unlock", concept: unlock}
+    - {form: "krevok", class: adv, field: "Everyday speech", gloss: "here", concept: here}
+    - {form: "dorek", class: adv, field: "Everyday speech", gloss: "there", concept: there}
+    - form: "kodrav"
+      class: adv
+      field: "Everyday speech"
+      gloss: "somewhere"
+      concept: somewhere
+    - {form: "denok", class: adv, field: "Everyday speech", gloss: "nowhere", concept: nowhere}
+    - form: "tvoza"
+      class: adv
+      field: "Everyday speech"
+      gloss: "everywhere"
+      concept: everywhere
+    - {form: "techuk", class: adv, field: "Everyday speech", gloss: "near", concept: near}
+    - {form: "tventol", class: adv, field: "Everyday speech", gloss: "far", concept: far}
+    - {form: "livlid", class: part, field: "Everyday speech", gloss: "beside", concept: beside}
+    - {form: "storkal", class: part, field: "Everyday speech", gloss: "between", concept: between}
+    - {form: "prelak", class: part, field: "Everyday speech", gloss: "among", concept: among}
+    - {form: "ludul", class: part, field: "Everyday speech", gloss: "above", concept: above}
+    - {form: "lundal", class: part, field: "Everyday speech", gloss: "below", concept: below}
+    - {form: "slirok", class: part, field: "Everyday speech", gloss: "under", concept: under}
+    - {form: "pibal", class: part, field: "Everyday speech", gloss: "over", concept: over}
+    - {form: "dinde", class: part, field: "Everyday speech", gloss: "inside", concept: inside}
+    - {form: "decho", class: part, field: "Everyday speech", gloss: "outside", concept: outside}
+    - {form: "darvol", class: part, field: "Everyday speech", gloss: "beyond", concept: beyond}
+    - form: "lero"
+      class: part
+      field: "Everyday speech"
+      gloss: "before; in front of (spatial)"
+      concept: before-spatial
+    - {form: "zveded", class: part, field: "Everyday speech", gloss: "behind", concept: behind}
+    - form: "zinir"
+      class: n
+      field: "Everyday speech"
+      gloss: "left (direction)"
+      concept: left-direction
+    - form: "kobema"
+      class: n
+      field: "Everyday speech"
+      gloss: "right (direction)"
+      concept: right-direction
+    - {form: "miko", class: n, field: "Everyday speech", gloss: "center", concept: center}
+    - {form: "dosav", class: adv, field: "Everyday speech", gloss: "up", concept: up}
+    - {form: "vevi", class: adv, field: "Everyday speech", gloss: "down", concept: down}
+    - {form: "kinaz", class: adv, field: "Everyday speech", gloss: "forward", concept: forward}
+    - {form: "krode", class: adv, field: "Everyday speech", gloss: "backward", concept: backward}
+    - {form: "tvosven", class: part, field: "Everyday speech", gloss: "toward", concept: toward}
+    - {form: "svizez", class: adv, field: "Everyday speech", gloss: "away", concept: away}
+    - {form: "zemuv", class: part, field: "Everyday speech", gloss: "through", concept: through}
+    - {form: "tvuvre", class: part, field: "Everyday speech", gloss: "across", concept: across}
+    - {form: "ozhdar", class: part, field: "Everyday speech", gloss: "around", concept: around}
+    - {form: "tokan", class: part, field: "Everyday speech", gloss: "in", concept: in}
+    - {form: "slinkir", class: part, field: "Everyday speech", gloss: "on", concept: "on"}
+    - {form: "vupo", class: part, field: "Everyday speech", gloss: "at", concept: at}
+    - {form: "krono", class: part, field: "Everyday speech", gloss: "from", concept: from}
+    - {form: "tvekter", class: part, field: "Everyday speech", gloss: "to", concept: to}
+    - form: "lomez"
+      class: n
+      field: "Everyday speech"
+      gloss: "a place; a location"
+      concept: place-noun
+    - {form: "yodache", class: n, field: "Everyday speech", gloss: "position", concept: position}
+    - {form: "goki", class: n, field: "Everyday speech", gloss: "direction", concept: direction}
+    - {form: "sesindor", class: n, field: "Everyday speech", gloss: "distance", concept: distance}
+    - {form: "senko", class: n, field: "Everyday speech", gloss: "time", concept: time}
+    - {form: "lokokla", class: n, field: "Everyday speech", gloss: "moment", concept: moment}
+    - {form: "skopo", class: n, field: "Everyday speech", gloss: "day", concept: day}
+    - {form: "moposh", class: n, field: "Everyday speech", gloss: "night", concept: night}
+    - {form: "grikod", class: n, field: "Everyday speech", gloss: "morning", concept: morning}
+    - form: "skopomiko"
+      class: n
+      field: "Everyday speech"
+      gloss: "noon"
+      concept: noon
+      built: ["skopo", "miko"]
+    - {form: "krivunok", class: n, field: "Everyday speech", gloss: "evening", concept: evening}
+    - form: "moposhmiko"
+      class: n
+      field: "Everyday speech"
+      gloss: "midnight"
+      concept: midnight
+      built: ["moposh", "miko"]
+    - {form: "krimol", class: adv, field: "Everyday speech", gloss: "now", concept: now}
+    - {form: "nizhdek", class: adv, field: "Everyday speech", gloss: "then", concept: then}
+    - form: "skoposelin"
+      class: adv
+      field: "Everyday speech"
+      gloss: "today"
+      concept: today
+      built: ["skopo", "selin"]
+    - form: "skopomutri"
+      class: adv
+      field: "Everyday speech"
+      gloss: "yesterday"
+      concept: yesterday
+      built: ["skopo", "mutri"]
+    - form: "skoposvovo"
+      class: adv
+      field: "Everyday speech"
+      gloss: "tomorrow"
+      concept: tomorrow
+      built: ["skopo", "svovo"]
+    - {form: "mutri", class: n, field: "Everyday speech", gloss: "past", concept: past}
+    - {form: "selin", class: n, field: "Everyday speech", gloss: "present", concept: present}
+    - {form: "svovo", class: n, field: "Everyday speech", gloss: "future", concept: future}
+    - form: "sloro"
+      class: part
+      field: "Everyday speech"
+      gloss: "before (temporal)"
+      concept: before-time
+    - {form: "verkan", class: part, field: "Everyday speech", gloss: "after", concept: after}
+    - {form: "broro", class: part, field: "Everyday speech", gloss: "during", concept: during}
+    - {form: "krenkad", class: conj, field: "Everyday speech", gloss: "while", concept: while}
+    - {form: "rende", class: part, field: "Everyday speech", gloss: "until", concept: until}
+    - form: "mobon"
+      class: part
+      field: "Everyday speech"
+      gloss: "since a time"
+      concept: since-time
+    - {form: "zvacha", class: adv, field: "Everyday speech", gloss: "always", concept: always}
+    - {form: "slukin", class: adv, field: "Everyday speech", gloss: "often", concept: often}
+    - {form: "povi", class: adv, field: "Everyday speech", gloss: "sometimes", concept: sometimes}
+    - {form: "pogrod", class: adv, field: "Everyday speech", gloss: "rarely", concept: rarely}
+    - {form: "rankor", class: adv, field: "Everyday speech", gloss: "never", concept: never}
+    - form: "ozav"
+      class: adj
+      field: "Everyday speech"
+      gloss: "lasting a long time"
+      concept: long-duration
+    - form: "kebe"
+      class: adj
+      field: "Everyday speech"
+      gloss: "lasting a short time"
+      concept: short-duration
+    - form: "chadaz"
+      class: adj
+      field: "Everyday speech"
+      gloss: "brief in duration"
+      concept: brief-duration
+    - form: "tiroba"
+      class: adj
+      field: "Everyday speech"
+      gloss: "lasting; continuing for a sustained time"
+      concept: lasting-duration
+    - {form: "otvor", class: adv, field: "Everyday speech", gloss: "again", concept: again}
+    - {form: "tvabav", class: adv, field: "Everyday speech", gloss: "once", concept: once}
+    - {form: "bredven", class: adv, field: "Everyday speech", gloss: "twice", concept: twice}
+    - form: "vadaz"
+      class: adv
+      field: "Everyday speech"
+      gloss: "repeatedly"
+      concept: repeatedly
+    - {form: "skava", class: adv, field: "Everyday speech", gloss: "already", concept: already}
+    - {form: "lovev", class: adv, field: "Everyday speech", gloss: "still", concept: still}
+    - {form: "lurtok", class: adv, field: "Everyday speech", gloss: "yet", concept: yet}
+    - {form: "broduk", class: adv, field: "Everyday speech", gloss: "soon", concept: soon}
+    - {form: "nobun", class: adv, field: "Everyday speech", gloss: "later", concept: later}
+    - {form: "slavge", class: adv, field: "Everyday speech", gloss: "early", concept: early}
+    - {form: "gavlal", class: adv, field: "Everyday speech", gloss: "late", concept: late}
+    - {form: "rosvo", class: adj, field: "Everyday speech", gloss: "next", concept: next}
+    - {form: "ruzo", class: adj, field: "Everyday speech", gloss: "last", concept: last}
+    - {form: "leran", class: adv, field: "Everyday speech", gloss: "finally", concept: finally}
+    - {form: "vokil", class: n, field: "Everyday speech", gloss: "season", concept: season}
+    - {form: "lizaga", class: n, field: "Everyday speech", gloss: "year", concept: year}
+    - {form: "ropi", class: n, field: "Everyday speech", gloss: "dawn", concept: dawn}
+    - {form: "britok", class: n, field: "Everyday speech", gloss: "dusk", concept: dusk}
+    - form: "mugu"
+      class: pron
+      field: "Everyday speech"
+      gloss: "I; me (the speaker)"
+      concept: i
+    - form: "givrna"
+      class: pron
+      field: "Everyday speech"
+      gloss: "my; mine (possession by the speaker)"
+      concept: my
+    - form: "svidruv"
+      class: pron
+      field: "Everyday speech"
+      gloss: "you; the person spoken to"
+      concept: you-reference
+    - form: "novtrul"
+      class: pron
+      field: "Everyday speech"
+      gloss: "your; yours (possession by the addressee)"
+      concept: your
+    - form: "slano"
+      class: pron
+      field: "Everyday speech"
+      gloss: "he; she; it"
+      concept: [he, she, it]
+    - {form: "pigav", class: pron, field: "Everyday speech", gloss: "they", concept: they}
+    - form: "zozan"
+      class: pron
+      field: "Everyday speech"
+      gloss: "we; us (the speaker and others)"
+      concept: we
+    - form: "dvava"
+      class: pron
+      field: "Everyday speech"
+      gloss: "our; ours (possession by the speaker and others)"
+      concept: our
+    - {form: "preluk", class: dem, field: "Everyday speech", gloss: "this", concept: this}
+    - {form: "tveshtut", class: dem, field: "Everyday speech", gloss: "that", concept: that}
+    - {form: "sestod", class: dem, field: "Everyday speech", gloss: "these", concept: these}
+    - {form: "vlurkev", class: dem, field: "Everyday speech", gloss: "those", concept: those}
+    - {form: "kravlvol", class: pron, field: "Everyday speech", gloss: "someone", concept: someone}
+    - {form: "bosen", class: pron, field: "Everyday speech", gloss: "anyone", concept: anyone}
+    - {form: "skotal", class: pron, field: "Everyday speech", gloss: "everyone", concept: everyone}
+    - {form: "statuz", class: pron, field: "Everyday speech", gloss: "no one", concept: no-one}
+    - form: "deldiv"
+      class: pron
+      field: "Everyday speech"
+      gloss: "something"
+      concept: something
+    - form: "grezhid"
+      class: pron
+      field: "Everyday speech"
+      gloss: "anything"
+      concept: anything
+    - form: "dvutok"
+      class: pron
+      field: "Everyday speech"
+      gloss: "everything"
+      concept: everything
+    - form: "gradvek"
+      class: pron
+      field: "Everyday speech"
+      gloss: "self; oneself"
+      concept: self
+    - {form: "ninovliv", class: adj, field: "Everyday speech", gloss: "other", concept: other}
+    - {form: "kavibo", class: adj, field: "Everyday speech", gloss: "another", concept: another}
+    - {form: "tvazelit", class: adj, field: "Everyday speech", gloss: "same", concept: same}
+    - form: "zolorde"
+      class: adj
+      field: "Everyday speech"
+      gloss: "different"
+      concept: different
+    - form: "zhuro"
+      class: pron
+      field: "Everyday speech"
+      gloss: "who? (asks which person)"
+      concept: question-who
+    - form: "dvero"
+      class: pron
+      field: "Everyday speech"
+      gloss: "what? (asks which thing)"
+      concept: question-what
+    - form: "dvozosh"
+      class: pron
+      field: "Everyday speech"
+      gloss: "which? (asks which one of several)"
+      concept: question-which
+    - form: "dvoglud"
+      class: adv
+      field: "Everyday speech"
+      gloss: "where? (asks the place)"
+      concept: question-where
+    - form: "vlava"
+      class: adv
+      field: "Everyday speech"
+      gloss: "when? (asks the time)"
+      concept: question-when
+    - form: "rortol"
+      class: adv
+      field: "Everyday speech"
+      gloss: "why? (asks the reason)"
+      concept: question-why
+    - form: "pavkol"
+      class: adv
+      field: "Everyday speech"
+      gloss: "how? (asks the manner)"
+      concept: question-how
+    - form: "vlalok"
+      class: pron
+      field: "Everyday speech"
+      gloss: "how many, how much? (asks the number or the amount)"
+      concept: [question-how-many, question-how-much]
+    - form: "kento"
+      class: pron
+      field: "Everyday speech"
+      gloss: "whose? (asks the owner)"
+      concept: question-whose
+    - form: "krodek"
+      class: pron
+      field: "Everyday speech"
+      gloss: "to whom? (asks the receiver)"
+      concept: question-to-whom
+    - form: "lalste"
+      class: adv
+      field: "Everyday speech"
+      gloss: "from where? (asks the source or origin)"
+      concept: question-from-where
+    - form: "gagle"
+      class: adv
+      field: "Everyday speech"
+      gloss: "for what purpose? (asks the aim)"
+      concept: question-for-what-purpose
+    - form: "grilvi"
+      class: part
+      field: "Everyday speech"
+      gloss: "marks a question answered with yes or no"
+      concept: question-polar
+    - form: "vuniv"
+      class: call
+      field: "Everyday speech"
+      gloss: "Could you explain?"
+      concept: question-clarification
+    - {form: "zvusvad", class: call, field: "Everyday speech", gloss: "yes", concept: "yes"}
+    - {form: "zveyav", class: call, field: "Everyday speech", gloss: "no", concept: "no"}
+    - {form: "vligro", class: part, field: "Everyday speech", gloss: "not", concept: not}
+    - {form: "shadovo", class: adj, field: "Everyday speech", gloss: "true", concept: "true"}
+    - {form: "zvuvrir", class: adj, field: "Everyday speech", gloss: "false", concept: "false"}
+    - {form: "vezvabid", class: n, field: "Everyday speech", gloss: "truth", concept: truth}
+    - form: "dayo"
+      class: n
+      field: "Everyday speech"
+      gloss: "a lie; an intentionally deceptive statement"
+      concept: lie-noun
+    - form: "grichid"
+      class: adv
+      field: "Everyday speech"
+      gloss: "really, truly, genuinely"
+      concept: sincerity
+    - {form: "vlonde", class: adv, field: "Everyday speech", gloss: "indeed", concept: indeed}
+    - {form: "osek", class: adv, field: "Everyday speech", gloss: "certainly", concept: certainly}
+    - {form: "lurik", class: adv, field: "Everyday speech", gloss: "perhaps", concept: perhaps}
+    - {form: "vorva", class: adv, field: "Everyday speech", gloss: "probably", concept: probably}
+    - form: "tanir"
+      class: adv
+      field: "Everyday speech"
+      gloss: "probably not"
+      concept: unlikely
+    - {form: "shishad", class: adj, field: "Everyday speech", gloss: "sure", concept: certain}
+    - form: "tveshyir"
+      class: adj
+      field: "Everyday speech"
+      gloss: "uncertain"
+      concept: uncertain
+    - form: "tvolkar"
+      class: adv
+      field: "Everyday speech"
+      gloss: "apparently"
+      concept: apparently
+    - form: "zhazo"
+      class: adv
+      field: "Everyday speech"
+      gloss: "supposedly"
+      concept: supposedly
+    - {form: "skeduk", class: adv, field: "Everyday speech", gloss: "actually", concept: in-fact}
+    - form: "putvasha"
+      class: v
+      field: "Everyday speech"
+      gloss: "to doubt"
+      concept: doubt-verb
+    - {form: "bocherul", class: v, field: "Everyday speech", gloss: "to suspect", concept: suspect}
+    - form: "bradorve"
+      class: v
+      field: "Everyday speech"
+      gloss: "to guess"
+      concept: guess-verb
+    - {form: "dobir", class: v, field: "Everyday speech", gloss: "to assume", concept: assume-verb}
+    - {form: "shizanto", class: adj, field: "Everyday speech", gloss: "correct", concept: correct}
+    - form: "lokmopad"
+      class: adj
+      field: "Everyday speech"
+      gloss: "incorrect"
+      concept: incorrect
+    - form: "gocholkin"
+      class: v
+      field: "Everyday speech"
+      gloss: "to disagree"
+      concept: disagree
+    - form: "pudav"
+      class: n
+      field: "Everyday speech"
+      gloss: "a falsehood; a false claim, whether intentional or mistaken"
+      concept: falsehood
+    - {form: "stusvev", class: conj, field: "Everyday speech", gloss: "and", concept: and}
+    - {form: "koyak", class: conj, field: "Everyday speech", gloss: "or", concept: or}
+    - {form: "svokad", class: conj, field: "Everyday speech", gloss: "but", concept: but}
+    - {form: "rapol", class: conj, field: "Everyday speech", gloss: "nor", concept: nor}
+    - {form: "kroklav", class: conj, field: "Everyday speech", gloss: "because", concept: because}
+    - form: "dvoki"
+      class: conj
+      field: "Everyday speech"
+      gloss: "therefore"
+      concept: therefore
+    - {form: "rorvon", class: conj, field: "Everyday speech", gloss: "if", concept: if}
+    - form: "shapro"
+      class: conj
+      field: "Everyday speech"
+      gloss: "then, in a condition and its consequence"
+      concept: then-conditional
+    - {form: "zvagled", class: conj, field: "Everyday speech", gloss: "unless", concept: unless}
+    - form: "tvenol"
+      class: conj
+      field: "Everyday speech"
+      gloss: "otherwise"
+      concept: otherwise
+    - {form: "rilen", class: conj, field: "Everyday speech", gloss: "although", concept: although}
+    - {form: "shuklak", class: conj, field: "Everyday speech", gloss: "however", concept: however}
+    - form: "stozhash"
+      class: conj
+      field: "Everyday speech"
+      gloss: "nevertheless"
+      concept: nevertheless
+    - {form: "slokosh", class: part, field: "Everyday speech", gloss: "despite", concept: despite}
+    - {form: "brolo", class: part, field: "Everyday speech", gloss: "instead", concept: instead}
+    - form: "zumi"
+      class: part
+      field: "Everyday speech"
+      gloss: "for; in order to; so that (purpose)"
+      concept: for-purpose
+    - {form: "nikon", class: part, field: "Everyday speech", gloss: "like", concept: like}
+    - {form: "dvata", class: part, field: "Everyday speech", gloss: "unlike", concept: unlike}
+    - {form: "ovar", class: part, field: "Everyday speech", gloss: "as", concept: as}
+    - {form: "svachosh", class: part, field: "Everyday speech", gloss: "than", concept: than}
+    - {form: "gakok", class: conj, field: "Everyday speech", gloss: "whether", concept: whether}
+    - {form: "krarin", class: conj, field: "Everyday speech", gloss: "that is", concept: that-is}
+    - {form: "binki", class: conj, field: "Everyday speech", gloss: "namely", concept: namely}
+    - form: "stadvak"
+      class: conj
+      field: "Everyday speech"
+      gloss: "for example"
+      concept: for-example
+    - {form: "grebro", class: part, field: "Everyday speech", gloss: "except", concept: except}
+    - {form: "zvesvit", class: adv, field: "Everyday speech", gloss: "only", concept: only}
+    - {form: "vorko", class: adv, field: "Everyday speech", gloss: "even", concept: even}
+    - {form: "skoshkle", class: adv, field: "Everyday speech", gloss: "also", concept: also}
+    - form: "prepo"
+      class: adv
+      field: "Everyday speech"
+      gloss: "especially"
+      concept: especially
+    - {form: "modol", class: adj, field: "Everyday speech", gloss: "big", concept: big}
+    - {form: "povo", class: adj, field: "Everyday speech", gloss: "small", concept: small}
+    - {form: "zakrol", class: adj, field: "Everyday speech", gloss: "tiny", concept: tiny}
+    - {form: "vlardet", class: adj, field: "Everyday speech", gloss: "huge", concept: huge}
+    - form: "verked"
+      class: adj
+      field: "Everyday speech"
+      gloss: "long in spatial length"
+      concept: long
+    - form: "stopepo"
+      class: adj
+      field: "Everyday speech"
+      gloss: "short in spatial length"
+      concept: short
+    - {form: "kovir", class: adj, field: "Everyday speech", gloss: "low", concept: low}
+    - {form: "prankola", class: adj, field: "Everyday speech", gloss: "tall", concept: tall}
+    - {form: "zazhe", class: adj, field: "Everyday speech", gloss: "wide", concept: wide}
+    - {form: "gosha", class: adj, field: "Everyday speech", gloss: "narrow", concept: narrow}
+    - {form: "remi", class: adj, field: "Everyday speech", gloss: "heavy", concept: heavy}
+    - form: "shulpesh"
+      class: adj
+      field: "Everyday speech"
+      gloss: "light in weight"
+      concept: light-weight
+    - {form: "krulkona", class: adj, field: "Everyday speech", gloss: "new", concept: new}
+    - form: "dvocho"
+      class: adj
+      field: "Everyday speech"
+      gloss: "old; not new"
+      concept: old-object
+    - {form: "svukatin", class: adj, field: "Everyday speech", gloss: "fast", concept: fast}
+    - {form: "dabotol", class: adj, field: "Everyday speech", gloss: "slow", concept: slow}
+    - {form: "praledek", class: adj, field: "Everyday speech", gloss: "easy", concept: easy}
+    - form: "prosha"
+      class: adj
+      field: "Everyday speech"
+      gloss: "difficult"
+      concept: difficult
+    - {form: "voriltek", class: adj, field: "Everyday speech", gloss: "good", concept: good}
+    - {form: "tazan", class: adj, field: "Everyday speech", gloss: "bad", concept: bad}
+    - {form: "vlantal", class: adj, field: "Everyday speech", gloss: "better", concept: better}
+    - {form: "nabakel", class: adj, field: "Everyday speech", gloss: "worse", concept: worse}
+    - {form: "morod", class: adj, field: "Everyday speech", gloss: "best", concept: best}
+    - {form: "dokiv", class: adj, field: "Everyday speech", gloss: "worst", concept: worst}
+    - form: "okinto"
+      class: adj
+      field: "Everyday speech"
+      gloss: "important"
+      concept: important
+    - {form: "gripod", class: adj, field: "Everyday speech", gloss: "trivial", concept: trivial}
+    - {form: "nonik", class: adj, field: "Everyday speech", gloss: "necessary", concept: necessary}
+    - {form: "goshten", class: adj, field: "Everyday speech", gloss: "valuable", concept: valuable}
+    - form: "slelda"
+      class: adj
+      field: "Everyday speech"
+      gloss: "worthless"
+      concept: worthless
+    - {form: "dvirnok", class: adj, field: "Everyday speech", gloss: "useful", concept: useful}
+    - {form: "betatuk", class: adj, field: "Everyday speech", gloss: "useless", concept: useless}
+    - {form: "svarnon", class: adj, field: "Everyday speech", gloss: "broken", concept: broken}
+    - {form: "goniv", class: adj, field: "Everyday speech", gloss: "complete", concept: complete}
+    - form: "mozda"
+      class: adj
+      field: "Everyday speech"
+      gloss: "incomplete"
+      concept: incomplete
+    - {form: "krezhdish", class: adj, field: "Everyday speech", gloss: "honest", concept: honest}
+    - {form: "marad", class: adj, field: "Everyday speech", gloss: "dishonest", concept: dishonest}
+    - {form: "getal", class: adv, field: "Everyday speech", gloss: "very", concept: very}
+    - form: "skishen"
+      class: adv
+      field: "Everyday speech"
+      gloss: "extremely"
+      concept: extremely
+    - {form: "gavron", class: adv, field: "Everyday speech", gloss: "somewhat", concept: somewhat}
+    - form: "zvizbrad"
+      class: adv
+      field: "Everyday speech"
+      gloss: "slightly"
+      concept: slightly
+    - {form: "stenan", class: adv, field: "Everyday speech", gloss: "barely", concept: barely}
+    - {form: "krepro", class: adv, field: "Everyday speech", gloss: "too much", concept: too-much}
+    - form: "suvsik"
+      class: adv
+      field: "Everyday speech"
+      gloss: "too little"
+      concept: too-little
+    - {form: "telvet", class: adj, field: "Everyday speech", gloss: "similar", concept: similar}
+    - {form: "lazhod", class: adj, field: "Everyday speech", gloss: "opposite", concept: opposite}
+    - {form: "svegran", class: v, field: "Everyday speech", gloss: "to be able; can", concept: can}
+    - form: "raden"
+      class: v
+      field: "Everyday speech"
+      gloss: "to be unable; cannot"
+      concept: cannot
+    - form: "bovrariz"
+      class: adj
+      field: "Everyday speech"
+      gloss: "possible"
+      concept: possible
+    - form: "vlodre"
+      class: adj
+      field: "Everyday speech"
+      gloss: "impossible"
+      concept: impossible
+    - form: "orero"
+      class: v
+      field: "Everyday speech"
+      gloss: "to be permitted; may"
+      concept: may-permission
+    - form: "lele"
+      class: v
+      field: "Everyday speech"
+      gloss: "to be possible; might"
+      concept: might-possibility
+    - form: "gramedu"
+      class: v
+      field: "Everyday speech"
+      gloss: "to have to; must"
+      concept: must
+    - form: "brabach"
+      class: v
+      field: "Everyday speech"
+      gloss: "to be forbidden; must not"
+      concept: must-not
+    - form: "ribalod"
+      class: v
+      field: "Everyday speech"
+      gloss: "to be bound; should"
+      concept: ought
+    - {form: "groror", class: adj, field: "Everyday speech", gloss: "required", concept: required}
+    - form: "lovirnol"
+      class: adj
+      field: "Everyday speech"
+      gloss: "optional"
+      concept: optional
+    - {form: "garvivan", class: adj, field: "Everyday speech", gloss: "allowed", concept: allowed}
+    - form: "loronsla"
+      class: adj
+      field: "Everyday speech"
+      gloss: "forbidden"
+      concept: forbidden
+    - {form: "davod", class: v, field: "Everyday speech", gloss: "to permit", concept: permit}
+    - form: "grinkav"
+      class: v
+      field: "Everyday speech"
+      gloss: "to prohibit"
+      concept: prohibit
+    - form: "stuzeniv"
+      class: adj
+      field: "Everyday speech"
+      gloss: "free to act; unconstrained"
+      concept: free
+    - form: "sepi"
+      class: adj
+      field: "Everyday speech"
+      gloss: "constrained in action; not free to act"
+      concept: constrained
+    - {form: "pradvugo", class: adj, field: "Everyday speech", gloss: "willing", concept: willing}
+    - form: "slonda"
+      class: adj
+      field: "Everyday speech"
+      gloss: "unwilling"
+      concept: unwilling
+    - form: "vlolkash"
+      class: adj
+      field: "Everyday speech"
+      gloss: "intended"
+      concept: intended
+    - form: "mizhdor"
+      class: adj
+      field: "Everyday speech"
+      gloss: "accidental"
+      concept: accidental
+    - {form: "kegachol", class: n, field: "Kin and village", gloss: "person", concept: person}
+    - {form: "gelo", class: n, field: "Kin and village", gloss: "people", concept: people}
+    - {form: "tudunsok", class: n, field: "Kin and village", gloss: "human", concept: human}
+    - {form: "stotok", class: n, field: "Kin and village", gloss: "man", concept: man}
+    - {form: "livev", class: n, field: "Kin and village", gloss: "woman", concept: woman}
+    - {form: "vazdin", class: n, field: "Kin and village", gloss: "adult", concept: adult}
+    - {form: "zavovrav", class: n, field: "Kin and village", gloss: "elder", concept: elder}
+    - form: "boshol"
+      class: n
+      field: "Kin and village"
+      gloss: "individual"
+      concept: individual
+    - {form: "retvo", class: n, field: "Kin and village", gloss: "group", concept: group}
+    - {form: "gokzo", class: n, field: "Kin and village", gloss: "crowd", concept: crowd}
+    - {form: "ponatan", class: n, field: "Kin and village", gloss: "clan", concept: clan}
+    - {form: "tvakgron", class: n, field: "Kin and village", gloss: "tribe", concept: tribe}
+    - {form: "pikut", class: n, field: "Kin and village", gloss: "community", concept: community}
+    - {form: "peshtaner", class: n, field: "Kin and village", gloss: "ruler", concept: ruler}
+    - {form: "tuzha", class: n, field: "Kin and village", gloss: "worker", concept: worker}
+    - {form: "gagrobed", class: n, field: "Kin and village", gloss: "artisan", concept: artisan}
+    - {form: "skorve", class: n, field: "Kin and village", gloss: "name", concept: name-noun}
+    - {form: "skuvi", class: n, field: "Kin and village", gloss: "title", concept: title}
+    - {form: "gromol", class: n, field: "Kin and village", gloss: "rank", concept: rank}
+    - {form: "grodro", class: n, field: "Kin and village", gloss: "custom", concept: custom}
+    - {form: "skodoma", class: n, field: "Kin and village", gloss: "tradition", concept: tradition}
+    - {form: "obrol", class: n, field: "Kin and village", gloss: "law", concept: law}
+    - {form: "tvanvok", class: n, field: "Kin and village", gloss: "rule", concept: rule}
+    - {form: "gakla", class: n, field: "Kin and village", gloss: "order", concept: order-noun}
+    - form: "kazhdage"
+      class: n
+      field: "Kin and village"
+      gloss: "command"
+      concept: command-noun
+    - {form: "prozhan", class: n, field: "Kin and village", gloss: "obedience", concept: obedience}
+    - {form: "vlilav", class: n, field: "Kin and village", gloss: "justice", concept: justice}
+    - {form: "natane", class: n, field: "Kin and village", gloss: "injustice", concept: injustice}
+    - form: "odro"
+      class: adj
+      field: "Kin and village"
+      gloss: "right; morally acceptable"
+      concept: right-ethical
+    - form: "vlordo"
+      class: adj
+      field: "Kin and village"
+      gloss: "wrong; morally unacceptable"
+      concept: wrong-ethical
+    - {form: "slubrako", class: n, field: "Kin and village", gloss: "peace", concept: peace}
+    - {form: "vloko", class: n, field: "Kin and village", gloss: "war", concept: war}
+    - {form: "sekre", class: n, field: "Kin and village", gloss: "freedom", concept: freedom}
+    - {form: "repol", class: n, field: "Kin and village", gloss: "captivity", concept: captivity}
+    - {form: "dvuyiko", class: n, field: "Kin and village", gloss: "gift", concept: gift}
+    - form: "kirslo"
+      class: n
+      field: "Kin and village"
+      gloss: "exchange"
+      concept: exchange-noun
+    - {form: "slaksa", class: n, field: "Kin and village", gloss: "debt", concept: debt}
+    - {form: "stavor", class: n, field: "Kin and village", gloss: "wealth", concept: wealth}
+    - {form: "toruza", class: n, field: "Kin and village", gloss: "poverty", concept: poverty}
+    - {form: "vlid", class: n, field: "Kin and village", gloss: "property", concept: property}
+    - {form: "zatrol", class: n, field: "Kin and village", gloss: "ownership", concept: ownership}
+    - {form: "slev", class: n, field: "Kin and village", gloss: "honor", concept: honor}
+    - {form: "slima", class: n, field: "Kin and village", gloss: "secret", concept: secret}
+    - form: "pruzdach"
+      class: n
+      field: "Kin and village"
+      gloss: "knowledge"
+      concept: knowledge
+    - {form: "vlalek", class: n, field: "Everyday speech", gloss: "thing", concept: thing}
+    - {form: "nevev", class: n, field: "Everyday speech", gloss: "being", concept: being}
+    - {form: "givun", class: n, field: "Everyday speech", gloss: "life", concept: life}
+    - {form: "svotrod", class: n, field: "Everyday speech", gloss: "origin", concept: origin}
+    - {form: "kistud", class: n, field: "Everyday speech", gloss: "beginning", concept: beginning}
+    - {form: "kapin", class: n, field: "Everyday speech", gloss: "end", concept: end-noun}
+    - form: "stikik"
+      class: n
+      field: "Everyday speech"
+      gloss: "completion"
+      concept: completion
+    - {form: "gratve", class: n, field: "Everyday speech", gloss: "change", concept: change-noun}
+    - form: "zerovar"
+      class: n
+      field: "Everyday speech"
+      gloss: "transformation"
+      concept: transformation
+    - {form: "bropa", class: n, field: "Everyday speech", gloss: "part", concept: part}
+    - {form: "zvobichiv", class: n, field: "Everyday speech", gloss: "cause", concept: cause}
+    - {form: "dvavrado", class: n, field: "Everyday speech", gloss: "effect", concept: effect}
+    - {form: "golvav", class: n, field: "Everyday speech", gloss: "reason", concept: reason}
+    - {form: "vonti", class: n, field: "Everyday speech", gloss: "purpose", concept: purpose}
+    - {form: "vazhded", class: n, field: "Everyday speech", gloss: "kind", concept: kind}
+    - {form: "svadoz", class: adj, field: "Everyday speech", gloss: "real", concept: real}
+    - {form: "prerso", class: adj, field: "Everyday speech", gloss: "unreal", concept: unreal}
+    - {form: "tviklon", class: adj, field: "Everyday speech", gloss: "natural", concept: natural}
+    - form: "zanzdi"
+      class: adj
+      field: "Everyday speech"
+      gloss: "unnatural"
+      concept: unnatural
+    - form: "lanad"
+      class: call
+      field: "Everyday speech"
+      gloss: "Please"
+      concept: expression-please
+    - form: "brapor"
+      class: call
+      field: "Everyday speech"
+      gloss: "Thank you"
+      concept: expression-thank-you
+    - form: "dizho"
+      class: call
+      field: "Everyday speech"
+      gloss: "You’re welcome"
+      concept: expression-youre-welcome
+    - form: "gopa"
+      class: call
+      field: "Everyday speech"
+      gloss: "Excuse me"
+      concept: expression-excuse-me
+    - form: "gipok"
+      class: call
+      field: "Everyday speech"
+      gloss: "Sorry"
+      concept: expression-sorry
+    - form: "groliz"
+      class: call
+      field: "Everyday speech"
+      gloss: "Forgive me"
+      concept: expression-forgive-me
+    - form: "vlanin"
+      class: call
+      field: "Everyday speech"
+      gloss: "Of course"
+      concept: of-course
+    - form: "nolvo"
+      class: call
+      field: "Everyday speech"
+      gloss: "Listen"
+      concept: expression-listen
+    - form: "tvesle"
+      class: call
+      field: "Everyday speech"
+      gloss: "Look"
+      concept: expression-look
+    - form: "vinkosh"
+      class: call
+      field: "Everyday speech"
+      gloss: "Wait"
+      concept: expression-wait
+    - form: "sibev"
+      class: call
+      field: "Everyday speech"
+      gloss: "Come here"
+      concept: expression-come-here
+    - form: "lovor"
+      class: call
+      field: "Everyday speech"
+      gloss: "Go away"
+      concept: expression-go-away
+    - form: "dipin"
+      class: call
+      field: "Everyday speech"
+      gloss: "Help!"
+      concept: expression-help
+    - form: "svona"
+      class: call
+      field: "Everyday speech"
+      gloss: "Stop!"
+      concept: expression-stop
+    - form: "dvove"
+      class: call
+      field: "Everyday speech"
+      gloss: "What"
+      concept: expression-what
+    - form: "zvazar"
+      class: call
+      field: "Everyday speech"
+      gloss: "Pardon"
+      concept: expression-pardon
+    - form: "kadin"
+      class: call
+      field: "Everyday speech"
+      gloss: "Again"
+      concept: expression-again
+    - form: "skutu"
+      class: call
+      field: "Everyday speech"
+      gloss: "I understand"
+      concept: expression-i-understand
+    - form: "vovo"
+      class: call
+      field: "Everyday speech"
+      gloss: "I do not understand"
+      concept: expression-i-do-not-understand
+    - form: "mogan"
+      class: call
+      field: "Everyday speech"
+      gloss: "What do you mean"
+      concept: expression-what-do-you-mean
+    - form: "mulzhdan"
+      class: call
+      field: "Everyday speech"
+      gloss: "How do you say…"
+      concept: expression-how-do-you-say
+    - form: "kritvi"
+      class: call
+      field: "Everyday speech"
+      gloss: "What is this called"
+      concept: expression-what-is-this-called
+    - form: "vlechav"
+      class: call
+      field: "Everyday speech"
+      gloss: "Really? (conversational surprise or request for confirmation)"
+      concept: expression-really
+    - form: "lolo"
+      class: call
+      field: "Everyday speech"
+      gloss: "not at all (conversational response)"
+      concept: expression-not-at-all
+    - {form: "veneve", class: n, field: "Land and weather", gloss: "star", concept: star}
+    - {form: "nebev", class: adj, field: "Everyday speech", gloss: "high", concept: high}
+    - {form: "skotamod", class: n, field: "Kin and village", gloss: "lineage", concept: lineage}
+    - {form: "skire", class: call, field: "Everyday speech", gloss: "Goodbye", concept: goodbye}
   elements:
     - {form: brel, position: opening, sense: "pale, white", examples: [Brelana, Brelora, Brelina]}
     - form: charv
@@ -885,7 +2841,7 @@ ORDER BY position
 
 ## Velanthian Lexicon {#lexicon}
 
-This page gives the words of the court, the frontier, the monastery, the river and the turn of the fields, the greeting and the glider of the oak groves, with the Sovidur loans of the east. Each entry names its class and its meaning; a loan names the Sovidur word it came from.
+This page gives the words of the court, the frontier, the monastery, the river and the turn of the fields, the greeting and the glider of the oak groves, with the Sovidur loans of the east, and the ordinary words of the body, the land, the village, the house and daily speech. Each entry names its class and its meaning; a loan names the Sovidur word it came from, and a word made of two words names both.
 
 ### Fields
 
@@ -894,6 +2850,32 @@ SELECT name AS "Field", holds AS "What it holds"
 FROM fields
 WHERE language = 'thalorna-note-skill-velanthlng'
 ORDER BY position
+```
+
+## How to read the dictionary {#how-to-read-the-dictionary}
+
+An entry gives the word as it is cited: a noun in its plain form, a verb as it stands. A word made of smaller parts names them, joined by `+`. Most compounds put the two parts side by side. In _dobrogesh_, an _o_ joins _dobr_ and _gesh_. A phrase of two words, such as the numbers twenty and a thousand, is cited as it is said.
+
+## Sounds and spelling {#sounds-and-spelling}
+
+The words of the Velanthian Language are written in the setting's one guide, [[doc-prnncthlrn|Pronouncing Thalorna]].
+
+### Word edges
+
+A word opens on _o_, on one consonant, _zh_, _sh_ and _ch_ counting as one, or on one of the pairs below, and closes on a vowel or on one of the consonants below.
+
+```sql
+SELECT CASE edge WHEN 'openCluster' THEN 'Pairs that may open a word' WHEN 'closeConsonant' THEN 'Consonants that close a word' WHEN 'vowelPair' THEN 'Vowels that run as one' END AS "Edge", coalesce(nullif(array_to_string(list_transform(sounds, x -> '`' || x || '`'), ', '), ''), '—') AS "Sounds"
+FROM edges WHERE language = 'thalorna-note-skill-velanthlng' ORDER BY position
+```
+
+### Clusters
+
+Up to three consonants meet inside a word.
+
+```sql
+SELECT 'Most consonant letters together inside a word' AS "Rule", max AS "Count"
+FROM clusters WHERE language = 'thalorna-note-skill-velanthlng'
 ```
 
 ## Words {#words}
@@ -972,6 +2954,55 @@ The glider of the oak groves and ravines is the [[being-skavel|skavel]], the wor
 SELECT form AS "Form", class AS "Class", gloss AS "Gloss"
 FROM words
 WHERE language = 'thalorna-note-skill-velanthlng' AND field = 'The black earth'
+ORDER BY position
+```
+
+### Body and feeling
+
+```sql
+SELECT form AS "Form", class AS "Class", gloss AS "Gloss", built_text AS "Built from"
+FROM words
+WHERE language = 'thalorna-note-skill-velanthlng' AND field = 'Body and feeling'
+ORDER BY position
+```
+
+### Land and weather
+
+The roots of the given names are words too: _bosk_ is a pine wood, a forest, _lerv_ a meadow and _gesh_ a guest.
+
+```sql
+SELECT form AS "Form", class AS "Class", gloss AS "Gloss", built_text AS "Built from"
+FROM words
+WHERE language = 'thalorna-note-skill-velanthlng' AND field = 'Land and weather'
+ORDER BY position
+```
+
+### Kin and village
+
+```sql
+SELECT form AS "Form", class AS "Class", gloss AS "Gloss", built_text AS "Built from"
+FROM words
+WHERE language = 'thalorna-note-skill-velanthlng' AND field = 'Kin and village'
+ORDER BY position
+```
+
+### House and goods
+
+```sql
+SELECT form AS "Form", class AS "Class", gloss AS "Gloss", built_text AS "Built from"
+FROM words
+WHERE language = 'thalorna-note-skill-velanthlng' AND field = 'House and goods'
+ORDER BY position
+```
+
+### Everyday speech
+
+The colours _charv_, black, and _sedr_, gray, and the word _krod_, strong, are roots that the given names are made of.
+
+```sql
+SELECT form AS "Form", class AS "Class", gloss AS "Gloss", built_text AS "Built from"
+FROM words
+WHERE language = 'thalorna-note-skill-velanthlng' AND field = 'Everyday speech'
 ORDER BY position
 ```
 
