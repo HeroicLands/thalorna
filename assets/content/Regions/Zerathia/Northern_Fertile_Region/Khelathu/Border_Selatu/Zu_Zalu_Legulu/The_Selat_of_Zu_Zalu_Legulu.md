@@ -1,13 +1,13 @@
 ---
 shortcode: selatzuzllgl
-name: {full: The Selat of Zu-Zalu-Legulu}
+name: {full: The Selat of Zu-Zalu-Legulu, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "The great southern march of Au'Khelathu—the cataract frontier where the river breaks into rapids and the empire ends, held by a soldier-Halzi'a who commands the fortress-line, taxes the gold-and-ivory road from beyond the cataract, and watches the tribal lands beyond."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   epithet: null
   symbol: null
   governance:

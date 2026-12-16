@@ -1,10 +1,11 @@
 ---
 shortcode: selatgarqezt
-name: {full: The Selat of Gar-Qeztu}
+name: {full: The Selat of Gar-Qeztu, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "A garrison heartland; the chariot-corps drill-grounds and officer schools—one of the border selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

@@ -1,10 +1,11 @@
 ---
 shortcode: selatseltltr
-name: {full: The Selat of Selat-Leteru}
+name: {full: The Selat of Selat-Leteru, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "The shrine-islands; a quiet pilgrimage selat of marsh-temples and few people—one of the delta selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

@@ -1,10 +1,11 @@
 ---
 shortcode: selatizetge
-name: {full: The Selat of Izet-Ge}
+name: {full: The Selat of Izet-Ge, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "Date-palm plantations and the sweet delta wines—one of the delta selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

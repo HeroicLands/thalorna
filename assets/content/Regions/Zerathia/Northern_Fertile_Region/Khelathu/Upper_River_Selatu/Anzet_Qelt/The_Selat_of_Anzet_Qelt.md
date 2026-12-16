@@ -1,10 +1,11 @@
 ---
 shortcode: selatanztqlt
-name: {full: The Selat of Anzet-Qelt}
+name: {full: The Selat of Anzet-Qelt, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "Jackal-cult and desert-edge tombs; embalmers and tomb-guards—one of the upper-river selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

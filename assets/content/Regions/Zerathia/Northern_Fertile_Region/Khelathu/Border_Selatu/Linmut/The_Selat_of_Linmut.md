@@ -1,10 +1,11 @@
 ---
 shortcode: selatlinmut
-name: {full: The Selat of Linmut}
+name: {full: The Selat of Linmut, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "A river-island fortress-selat at the second cataract; gateway and toll-gate—one of the border selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

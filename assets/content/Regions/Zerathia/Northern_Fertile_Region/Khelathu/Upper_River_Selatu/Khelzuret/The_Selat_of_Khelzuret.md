@@ -1,13 +1,13 @@
 ---
 shortcode: selatkhelzrt
-name: {full: The Selat of Khelzuret}
+name: {full: The Selat of Khelzuret, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "The great mortuary selat of the Au'Khelathu upper river—built around the temple-city of Khelzuret and its western-bank necropolis, the heart of the empire's embalming, tomb-building, and funerary trades, and the destination of its largest pilgrimage to the lords of the dead."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   epithet: null
   symbol: null
   governance:

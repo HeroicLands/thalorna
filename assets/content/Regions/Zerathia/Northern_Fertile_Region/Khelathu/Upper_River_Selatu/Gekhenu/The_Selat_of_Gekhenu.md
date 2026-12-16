@@ -1,10 +1,11 @@
 ---
 shortcode: selatgekhenu
-name: {full: The Selat of Gekhenu}
+name: {full: The Selat of Gekhenu, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "Library-temples and astronomers; the calendar-keepers of the middle river—one of the upper-river selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

@@ -1,10 +1,11 @@
 ---
 shortcode: selatgezazab
-name: {full: The Selat of Gezazabu}
+name: {full: The Selat of Gezazabu, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "Western delta port; salt-fish, curing-houses, and the trade road to Bethua—one of the delta selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

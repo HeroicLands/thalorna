@@ -1,14 +1,14 @@
 ---
 shortcode: empireakhlth
-name: {full: Empire of Au'Khelathu}
+name: {full: Empire of Au'Khelathu, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "Ancient continuous civilization of Zerathia's Northern Fertile Region—river-valley empire whose flood-cycle theology, priestly bureaucracy, and habit of digesting its own conquerors have outlasted every rival power on the continent."
 tags: []
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   epithet: null
   symbol: null
   governance:

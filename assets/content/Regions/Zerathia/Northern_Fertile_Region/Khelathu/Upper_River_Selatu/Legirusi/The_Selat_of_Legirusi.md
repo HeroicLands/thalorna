@@ -1,10 +1,11 @@
 ---
 shortcode: selatlegirus
-name: {full: The Selat of Legirusi}
+name: {full: The Selat of Legirusi, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "Stone-quarries and master masons; the temple-workshops that carve the monuments—one of the upper-river selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

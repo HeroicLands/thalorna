@@ -1,10 +1,11 @@
 ---
 shortcode: selatltchlsr
-name: {full: The Selat of Lut-Chelsur}
+name: {full: The Selat of Lut-Chelsur, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "Eastern marsh; the great crocodile cult and the river-beast hunters—one of the delta selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

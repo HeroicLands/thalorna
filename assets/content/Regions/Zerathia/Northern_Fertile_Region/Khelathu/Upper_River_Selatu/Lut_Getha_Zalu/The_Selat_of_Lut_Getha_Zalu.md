@@ -1,10 +1,11 @@
 ---
 shortcode: selatltgthzl
-name: {full: The Selat of Lut-Getha-Zalu}
+name: {full: The Selat of Lut-Getha-Zalu, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "Smith-towns and craft-temples; bronze, gold, and the ceremonial arms of the nobility—one of the upper-river selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

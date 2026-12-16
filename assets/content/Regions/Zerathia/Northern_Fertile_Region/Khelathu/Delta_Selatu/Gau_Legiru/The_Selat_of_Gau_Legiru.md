@@ -1,13 +1,13 @@
 ---
 shortcode: selatgaulegr
-name: {full: The Selat of Gau-Legiru}
+name: {full: The Selat of Gau-Legiru, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "The garden-coast selat of the Au'Khelathu delta—a wet, mild strip of citrus orchards, olive groves, vineyards, and date plantations along the Vilérian shore, dotted with the country villas of the delta merchant-princes and producing the empire's finest luxury crops."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   epithet: null
   symbol: null
   governance:

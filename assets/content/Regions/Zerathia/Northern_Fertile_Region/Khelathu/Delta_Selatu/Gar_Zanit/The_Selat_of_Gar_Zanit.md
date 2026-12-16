@@ -1,10 +1,11 @@
 ---
 shortcode: selatgarzant
-name: {full: The Selat of Gar-Zanit}
+name: {full: The Selat of Gar-Zanit, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "Flax fields and the linen-weaving towns whose cloth clothes the empire—one of the delta selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

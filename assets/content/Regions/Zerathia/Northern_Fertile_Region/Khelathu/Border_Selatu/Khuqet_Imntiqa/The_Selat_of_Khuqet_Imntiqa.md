@@ -1,10 +1,11 @@
 ---
 shortcode: seltkhqtmntq
-name: {full: The Selat of Khuqet-Imntiqa}
+name: {full: The Selat of Khuqet-Imntiqa, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "The far western desert march; oasis-forts and the watch over the trade-tracks—one of the border selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

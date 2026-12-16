@@ -1,10 +1,11 @@
 ---
 shortcode: selatwagaru
-name: {full: The Selat of Wagaru}
+name: {full: The Selat of Wagaru, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "The southern gold-road; mines, caravan-stations, and tribute-collection—one of the border selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

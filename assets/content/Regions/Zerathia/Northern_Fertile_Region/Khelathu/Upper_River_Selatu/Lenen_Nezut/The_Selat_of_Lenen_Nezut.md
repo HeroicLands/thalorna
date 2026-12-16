@@ -1,10 +1,11 @@
 ---
 shortcode: selatlennnzt
-name: {full: The Selat of Lenen-Nezut}
+name: {full: The Selat of Lenen-Nezut, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "An old capital of a former dynasty, proud and faded; ram-cult and horse-pasture—one of the upper-river selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

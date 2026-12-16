@@ -1,10 +1,11 @@
 ---
 shortcode: selatgrshbzt
-name: {full: The Selat of Gar-Shebazet}
+name: {full: The Selat of Gar-Shebazet, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "Papyrus marshes; fowling, reed-craft, and the empire's paper-cutting—one of the delta selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

@@ -1,10 +1,11 @@
 ---
 shortcode: selatmaguthn
-name: {full: The Selat of Magu-Thelqen}
+name: {full: The Selat of Magu-Thelqen, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "A planned temple-city of one zealous dynasty, half-abandoned, still inhabited—one of the upper-river selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

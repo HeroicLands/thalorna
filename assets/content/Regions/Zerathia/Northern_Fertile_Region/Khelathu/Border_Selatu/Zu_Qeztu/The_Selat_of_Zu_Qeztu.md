@@ -1,10 +1,11 @@
 ---
 shortcode: selatzuqeztu
-name: {full: The Selat of Zu-Qeztu}
+name: {full: The Selat of Zu-Qeztu, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "The western grazing margin; horse-pasture and the watch against raiders—one of the border selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

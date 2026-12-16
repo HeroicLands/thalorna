@@ -1,10 +1,11 @@
 ---
 shortcode: selatkhelaga
-name: {full: The Selat of Khelaga}
+name: {full: The Selat of Khelaga, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "The delta apex, where the river first divides; old shrines and customs-stations—one of the delta selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

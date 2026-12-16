@@ -1,10 +1,11 @@
 ---
 shortcode: seltqltlnlgr
-name: {full: The Selat of Qelt-Len-Legir}
+name: {full: The Selat of Qelt-Len-Legir, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "Forward southern forts beyond the first cataract; the empire's hardest postings—one of the border selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

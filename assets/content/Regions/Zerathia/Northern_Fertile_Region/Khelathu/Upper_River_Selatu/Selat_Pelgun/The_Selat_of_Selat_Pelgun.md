@@ -1,10 +1,11 @@
 ---
 shortcode: selatsltplgn
-name: {full: The Selat of Selat-Pelgun}
+name: {full: The Selat of Selat-Pelgun, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "Caravan-head for the eastern desert roads; harvest-festivals and virility cults—one of the upper-river selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

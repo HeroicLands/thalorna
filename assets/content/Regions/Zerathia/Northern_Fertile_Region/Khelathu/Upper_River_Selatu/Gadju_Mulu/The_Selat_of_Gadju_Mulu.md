@@ -1,10 +1,11 @@
 ---
 shortcode: selatgadjuml
-name: {full: The Selat of Gadju-Mulu}
+name: {full: The Selat of Gadju-Mulu, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "“Green Waters”—marshy floodbasin, flax and waterfowl, the wettest of the upper selatu—one of the upper-river selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

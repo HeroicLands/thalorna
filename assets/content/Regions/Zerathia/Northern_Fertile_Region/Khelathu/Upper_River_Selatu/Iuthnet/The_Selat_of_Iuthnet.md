@@ -1,10 +1,11 @@
 ---
 shortcode: selatiuthnet
-name: {full: The Selat of Iuthnet}
+name: {full: The Selat of Iuthnet, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "Healing-temples and birth-shrines; the great cult of the mother-goddess—one of the upper-river selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

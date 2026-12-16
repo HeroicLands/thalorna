@@ -1,10 +1,11 @@
 ---
 shortcode: selatgarlut
-name: {full: The Selat of Gar-Lut}
+name: {full: The Selat of Gar-Lut, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "A small, devout selat of healing-shrines and herb-gardens—one of the upper-river selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

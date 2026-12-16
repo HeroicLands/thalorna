@@ -1,13 +1,13 @@
 ---
 shortcode: selatnlghztn
-name: {full: The Selat of Anlagh-Zetun}
+name: {full: The Selat of Anlagh-Zetun, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "The great granary selat of the Au'Khelathu upper river—the empire's fullest storehouse, where the broadest flood-silt wheatlands, the deepest granaries, and the river-port of Amqelu-Legez together make this the breadbasket that feeds the capital and the army."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   epithet: null
   symbol: null
   governance:

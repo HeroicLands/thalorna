@@ -1,10 +1,11 @@
 ---
 shortcode: selatchathu
-name: {full: The Selat of Chathu}
+name: {full: The Selat of Chathu, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "The sea-margin; salt-pans, salt flats, and the curing of the lesser villages' catch—one of the delta selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

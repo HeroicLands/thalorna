@@ -1,13 +1,13 @@
 ---
 shortcode: selatgrnlght
-name: {full: The Selat of Gar-Anlaghet}
+name: {full: The Selat of Gar-Anlaghet, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "The chief delta selat of Au'Khelathu—richest and most cosmopolitan province in the empire, built around the great port of Gar-Anlaghet, where the empire's seaborne trade, its Taruzelian factories, and its wealthiest merchant-Halzi'a all meet the water."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
-  english: {demonym: Khelathi, reading: keh-LATH-ee, plural: Khelathi}
   epithet: null
   symbol: null
   governance:

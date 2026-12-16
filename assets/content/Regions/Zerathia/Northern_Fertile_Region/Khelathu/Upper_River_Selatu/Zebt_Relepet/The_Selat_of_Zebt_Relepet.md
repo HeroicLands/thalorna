@@ -1,10 +1,11 @@
 ---
 shortcode: selatzbtrlpt
-name: {full: The Selat of Zebt-Relepet}
+name: {full: The Selat of Zebt-Relepet, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "Cavern-tombs and salt; a workmanlike mortuary selat—one of the upper-river selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

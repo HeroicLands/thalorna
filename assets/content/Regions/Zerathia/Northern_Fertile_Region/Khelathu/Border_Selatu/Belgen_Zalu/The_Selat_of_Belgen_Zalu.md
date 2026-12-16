@@ -1,10 +1,11 @@
 ---
 shortcode: selatbelgnzl
-name: {full: The Selat of Belgen-Zalu}
+name: {full: The Selat of Belgen-Zalu, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "The deepest southern fort; the empire's last writ before the tribal frontier—one of the border selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

@@ -1,10 +1,11 @@
 ---
 shortcode: selatzuger
-name: {full: The Selat of Zu-Ger}
+name: {full: The Selat of Zu-Ger, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "“The Great Land”—an ancient royal selat and old burial-ground of the first dynasties—one of the upper-river selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:

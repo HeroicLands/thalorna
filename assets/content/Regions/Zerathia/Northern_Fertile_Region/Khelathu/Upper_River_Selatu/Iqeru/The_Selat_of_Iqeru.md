@@ -1,10 +1,11 @@
 ---
 shortcode: selatiqeru
-name: {full: The Selat of Iqeru}
+name: {full: The Selat of Iqeru, demonym: Khelathi}
 type: affiliation
 subType: polity
 description: "Sun-temples and wide irrigated wheatland—one of the upper-river selatu of Au'Khelathu."
 data:
+  lang: khel
   banner: khelathubnr
   templatePriority: null
   governance:
