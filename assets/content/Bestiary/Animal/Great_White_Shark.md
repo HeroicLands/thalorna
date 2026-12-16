@@ -247,10 +247,6 @@ The shark's senses are supremely keen—it can detect electrical fields, smell b
 
 In water, the Great White is supremely graceful and fast, capable of striking faster than humanoid reflexes can follow. Out of water, the shark is helpless.
 
-## Additional Information
-
-A Great White Shark's territory should be avoided—the risk is simply too great. Some cultures revere sharks as embodiments of power or hunting prowess. A dead shark's teeth can be worked into weapons or jewelry. The jaw of a great white shark is famed.
-
 ## Attributes
 
 Strength

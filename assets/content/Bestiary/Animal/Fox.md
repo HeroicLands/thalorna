@@ -286,10 +286,6 @@ The fox possesses a great ability to understand and exploit terrain in its favor
 
 Sharp ears that swivel independently to pinpoint sound sources, excellent low-light vision, and a keen sense of smell give the fox advantages in hunting and in noticing approaching threats before other creatures. A fox can detect movement from a considerable distance and can often tell the nature of an intruder (human, animal, known or unknown) by scent alone.
 
-## Additional Information
-
-Foxes in human-occupied territory often become semi-tame, stealing food but avoiding direct contact with humans. Some characters have successfully befriended foxes through offering consistent food and gentle treatment, eventually training a fox as a companion. A fox's pelt is valuable for clothing and trade. Foxes are featured prominently in folklore and old stories as tricksters and wise advisors—some cultures consider them sacred or taboo to hunt.
-
 ## Attributes
 
 Strength

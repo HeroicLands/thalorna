@@ -307,10 +307,6 @@ The snow leopard's hind legs are extraordinarily powerful, allowing it to leap e
 
 The snow leopard's hearing, vision, and smell are all adapted for mountain hunting. The creature can detect movement and scent across significant distances.
 
-### Additional Information
-
-Snow Leopards are most dangerous in their native mountain terrain where nothing can follow them. In open or low-altitude country the cat is far less dangerous. The creatures are solitary and avoiding already-claimed territory prevents encounters. A snow leopard that has successfully hunted humanoids becomes more bold in approaching humans, making it a potential threat to isolated mountain settlements. The creature's pelt is extraordinarily valuable and can be harvested after death to create winter clothing or insulation.
-
 ## Attributes
 
 Strength

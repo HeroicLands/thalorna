@@ -279,10 +279,6 @@ The ratter's diminutive size allows it to access spaces larger creatures cannot 
 
 Despite its small size, the ratter will fiercely defend its handler or territory against much larger threats. This loyalty is absolute and not diminished by rational assessment of the danger involved.
 
-### Additional Information
-
-A ratter can be trained to hunt specific quarry types — some specialize in rats, others in mice, still others in rabbits. Ratters lose drive and become depressed if separated from their handlers for extended periods. A ratter trained to one type of game will hunt other small creatures with less efficiency and reliability. In a settlement with severe vermin problems, ratters become local heroes, treated well by residents who depend on their pest control services.
-
 ## Attributes
 
 Strength

@@ -286,10 +286,6 @@ An eagle's vision is famed among birds—it can detect the movement of a rabbit 
 
 The eagle's massive wings allow it to climb and maneuver at speeds that leave most terrestrial creatures behind. Once aloft, it can dive with punishing acceleration and recover from a dive into a steep climb that no land-bound pursuer can match. This makes it the master of any fight in open air.
 
-## Additional Information
-
-Eagles mate for life and establish nesting territories that they defend with fierce dedication. A prospective character might trade favors for an eagle's aid—or its enmity if they interfere with a nest. Eagle feathers, particularly primary feathers from the wings, are prized for fletching and ceremonial purposes. A truly bold hunter might seek an eagle egg to raise a companion, though this requires either theft from a defended nest or negotiation with a territorial pair.
-
 ## Attributes
 
 Strength

@@ -298,10 +298,6 @@ The wolverine is perfectly adapted to extreme cold and suffers no penalty from f
 
 Despite damage that would incapacitate other creatures, the wolverine continues fighting.
 
-### Additional Information
-
-Wolverines are far more dangerous than their size suggests and should be taken seriously. The creature's aggressive fearlessness makes it nearly impossible to intimidate or frighten away. A wolverine protecting food or defending young becomes even more aggressive than usual. Hunters who have killed wolverines report the creatures pursuing them relentlessly despite mortal wounds. The wolverine's pelt is valuable and can be harvested after death for cold-weather clothing.
-
 ## Attributes
 
 Strength

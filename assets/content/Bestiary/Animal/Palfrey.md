@@ -295,10 +295,6 @@ The palfrey moves with a distinctive, smooth four-beat gait that minimizes rider
 
 Palfreys are bred for emotional stability and will not spook at common sights, sounds, or situations. They remain calm in crowded markets, on uncertain footing, and during weather changes. This reliability makes them trustworthy on difficult terrain where panic would be dangerous.
 
-### Additional Information
-
-Palfreys have little resale value after injury or significant training loss — nobles will abandon an injured palfrey rather than attempt recovery. Their calm nature makes them unsuitable for theft; they will not move willingly with an unfamiliar handler. A palfrey's shoes must be regularly reset and its hooves maintained, making them expensive to own and care for. In wilderness areas without established stables or farrier services, palfrey owners face serious logistical challenges.
-
 ## Attributes
 
 Strength

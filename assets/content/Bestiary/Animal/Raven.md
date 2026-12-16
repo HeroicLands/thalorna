@@ -296,10 +296,6 @@ The raven can survive on nearly any organic material, from carrion to living pre
 
 Despite not being the fastest creature, the raven's reactions are sharp and allow it to dodge incoming attacks with significant probability of success.
 
-### Additional Information
-
-Ravens form strong bonds with humans who treat them well and will remember acts of kindness or cruelty for years. A raven can be trained to carry messages, steal specific objects, or scout locations. Ravens are attracted to sources of magical power and often gather near sorcerers, fey locations, or areas of intense spiritual significance. In some cultures, ravens are considered prophetic or sacred, and harming one brings supernatural consequences.
-
 ## Attributes
 
 Strength

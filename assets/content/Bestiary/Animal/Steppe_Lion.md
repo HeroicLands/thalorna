@@ -303,10 +303,6 @@ A creature of such size and muscle possesses overwhelming strength. The lion can
 
 Within its claimed territory, the lion fights with enhanced confidence and aggression, knowing the terrain and having established superiority in the region.
 
-### Additional Information
-
-Steppe lions are most dangerous in grasslands and open terrain where they maintain complete advantage. In dense vegetation or confined spaces, their dominance is reduced. The creatures are primarily nocturnal and avoid humans except during times of severe hunger or territorial intrusion. A steppe lion that has successfully hunted humanoids becomes more bold and likely to target humans in future encounters. The creature's hide is extraordinarily valuable and can be harvested after death to create armor or other protective items. A lion defending a fresh kill or established territory fights with suicidal determination.
-
 ## Attributes
 
 Strength

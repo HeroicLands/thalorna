@@ -319,10 +319,6 @@ The pterosaur's eyes are positioned laterally and forward-facing, providing mono
 
 The pterosaur's skeleton is hollow and very light, allowing a creature with an enormous wingspan to remain surprisingly maneuverable and light. This contributes to its grace in flight but makes it fragile to heavy impacts when grounded.
 
-### Additional Information
-
-Pterosaurs are most vulnerable when landing, taking off, or grounded by injury or magical effect. If immobilized on the ground for extended periods, they can die of stress or starvation, as they are incapable of efficient terrestrial hunting. Their flying technique becomes labored in high altitudes with thin air, and they are surprisingly slow swimmers despite their aquatic hunting specialization. Young pterosaurs are vulnerable to ground predators and rarely venture far from nesting cliffs until fully fledged.
-
 ## Attributes
 
 Strength

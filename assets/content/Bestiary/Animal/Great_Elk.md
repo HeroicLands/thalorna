@@ -295,10 +295,6 @@ Within a herd, Great Elks are nearly impossible to surprise—one alert individu
 
 The Great Elk can travel for days without tiring, covering vast distances at a steady pace. This endurance allows escape from most pursuers, though it also means a determined elk can follow prey relentlessly.
 
-## Additional Information
-
-A Great Elk's antlers are molted annually and can be collected and crafted into extraordinary weapons or decorative pieces. A single antler can be worth significant coin to craftspeople. The elk's hide is valuable for leather goods. Some cultures venerate the Great Elk as a symbol of wildness and untamed strength.
-
 ## Attributes
 
 Strength

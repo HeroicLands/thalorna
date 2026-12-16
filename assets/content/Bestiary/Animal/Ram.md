@@ -307,10 +307,6 @@ Once the ram commits to a charge or attack, it follows through with complete com
 
 The thick wool coat insulates the ram against cold temperatures and provides minimal armor benefit — most attacks that penetrate the wool easily wound the creature beneath. However, in cold environments, the ram is unaffected by temperature conditions that might slow other creatures.
 
-### Additional Information
-
-Rams are most aggressive during autumn rutting season and less so during other times of year, though they remain inherently territorial. A castrated ram (a wether) loses much of its aggression and becomes a docile pack animal suitable for carrying loads. Rams can be lured or distracted with the presence of ewes in heat during breeding season, making such animals available as bait for hunters or a distraction tactic in combat. Rams remember previous encounters with humans and treat known aggressors with heightened suspicion and aggression on subsequent meetings.
-
 ## Attributes
 
 Strength

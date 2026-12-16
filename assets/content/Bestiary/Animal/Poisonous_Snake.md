@@ -216,10 +216,6 @@ The snake's entire body is built for explosive acceleration. It can strike from 
 
 Many poisonous snakes possess coloration and patterning that blends seamlessly with their chosen environment — rocks, leaf litter, sandy ground, or vegetation. A motionless snake may be nearly impossible to detect until it moves or strikes.
 
-### Additional Information
-
-Most poisonous snakes will not attack unless threatened or defending eggs or a recent kill. Adventurers who move carefully and pay attention to their surroundings can often avoid encounters entirely. Antivenin made from the snake's own venom or from magical sources can neutralize the effects of a bite, making knowledge of local snake species valuable. Snakes are ectothermic and move slowly in cold weather, making them predictable and easy to avoid during winter months or high mountain travel.
-
 ## Attributes
 
 Strength

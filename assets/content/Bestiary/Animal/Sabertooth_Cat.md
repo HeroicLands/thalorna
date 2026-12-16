@@ -299,10 +299,6 @@ Despite its size, the sabertooth cat can move with explosive acceleration, closi
 
 The cat’s familiarity with its own territory makes it dangerous within its established range — the cat knows the terrain and can use it tactically while opponents do not.
 
-### Additional Information
-
-Sabertooth cats avoid areas with dense settlements and significant humanoid presence, preferring wilderness where large prey animals are found. A cat that has successfully hunted humanoids becomes far more likely to target humans in future encounters. The cats’ saber teeth are valuable to hunters and craftspeople and can be harvested after death to create weapons or ornaments. A sabertooth defending a kill or cubs becomes significantly more aggressive and dangerous than a normally hunting cat.
-
 ## Attributes
 
 Strength

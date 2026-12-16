@@ -211,10 +211,6 @@ Highly specialized fangs deliver precise venom doses that incapacitate prey effi
 
 The viper's strike speed is very high, difficult to avoid once prey is within range.
 
-### Additional Information
-
-Vipers are most dangerous to unprepared targets. The creatures avoid conflict with anything that demonstrates active defense. Antivenin neutralizes venom effects if applied quickly. In cold weather or after long fasts, vipers move slowly and are less dangerous.
-
 ## Attributes
 
 Strength

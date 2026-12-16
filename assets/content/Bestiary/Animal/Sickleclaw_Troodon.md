@@ -298,10 +298,6 @@ The troodon's eyes are adapted for maximum light gathering and low-light vision.
 
 The troodon is very quick and quiet, capable of approaching prey without detection. It is hard to hear or see until it strikes, and it can move at speed while remaining relatively silent.
 
-### Additional Information
-
-Troodons are much less dangerous when isolated from pack support or in well-lit areas. The creatures are vulnerable to sustained, organized defense but are superlative at breaking down demoralized or already-wounded prey. Some humanoid cultures view troodons as omens of death and have elaborate rituals for handling or avoiding encounters. A troodon that has successfully hunted humanoids becomes more likely to target humans in future encounters.
-
 ## Attributes
 
 Strength

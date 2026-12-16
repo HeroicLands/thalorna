@@ -307,10 +307,6 @@ The pony possesses an uncanny ability to find its way across difficult terrain, 
 
 The pony will not be driven beyond what it judges reasonable — a pony that refuses to proceed does so because it has identified a real hazard (thin ice, unstable slope, dangerous animal) that its instinct rejects. Wise handlers listen to this obstinacy rather than forcing compliance.
 
-### Additional Information
-
-Ponies can be trained by younger or smaller humanoids without requiring the strength needed to handle full horses. They develop fierce attachment to their handlers and will actively mourn separation or death. A well-treated pony becomes a steady, reliable companion worth its weight in practical assistance. Conversely, a pony subjected to cruelty becomes vindictive and dangerous, finding creative ways to injure or escape abusive handlers.
-
 ## Attributes
 
 Strength

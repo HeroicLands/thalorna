@@ -285,10 +285,6 @@ The Glass Lizard's polished, refractive scales scatter and bend light in ways th
 
 When threatened or cornered, the Glass Lizard can shed portions of its tail—the severed tail continues to wriggle and thrash, distracting predators while the lizard escapes. The tail regrows slowly over weeks or months.
 
-## Additional Information
-
-Glass Lizards are sometimes captured for collections, as their unique appearance makes them valuable as exotic pets. The creatures are not particularly long-lived compared to other reptiles. In some regions, glass lizards are considered harbingers of drought or heat—their appearance signals the driest times of year.
-
 ## Attributes
 
 Strength

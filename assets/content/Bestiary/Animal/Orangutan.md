@@ -490,10 +490,6 @@ The orangutan can assess situations with startling clarity and adjust tactics mi
 
 When threatened, the orangutan performs elaborate threat displays — rocking branches violently, emitting deep resonant calls that seem to shake the forest itself, and creating the visual impression of a far larger, more aggressive creature than it truly is. These displays can unnerve unprepared adventurers.
 
-### Additional Information
-
-Orangutans are generally docile toward humans who do not threaten them, and some forest-dwelling peoples have learned to coexist peacefully. Capturing or injuring an orangutan, however, creates a dangerous and implacable enemy that will stalk and harass the perpetrator for months. The creatures' intelligence means they can be tracked and anticipated — but they also learn and adapt to countermeasures.
-
 ## Attributes
 
 Strength

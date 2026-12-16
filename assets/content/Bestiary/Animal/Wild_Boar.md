@@ -303,10 +303,6 @@ The thick coat and tough skin provide protection against light slashing attacks.
 
 Once engaged, boars fight with commitment despite damage, driven by territorial aggression.
 
-### Additional Information
-
-Wild boars are most dangerous during rutting season when males are aggressive year-round. Mothers defending young are nearly unbeatable and should be avoided. The creatures' tusks can be harvested after death for crafting or decoration. Boar hunting is traditional in many cultures and carries significant danger.
-
 ## Attributes
 
 Strength

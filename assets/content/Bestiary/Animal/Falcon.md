@@ -284,10 +284,6 @@ A falcon can reach speeds in a vertical dive that make its approach nearly imper
 
 The falcon is supremely graceful in the air—it can recover from a dive into a near-vertical climb, pivot instantly, or execute turns that leave terrestrial predators behind. A falcon in open air combat has overwhelming tactical advantage. On the ground, a falcon is clumsy and awkward, moving with visible discomfort.
 
-## Additional Information
-
-Falcons have been trained since ancient times as hunting companions to nobility and elite warriors. A character might recruit a young falcon for hawking, though the bird will always be wild at heart and liable to abandon its handler if presented with an easier hunting opportunity elsewhere. Falcon feathers are prized for fletching and ceremonial dress. The bird's territory is its most valuable asset—a falcon that has established a rich hunting ground will defend it unto death.
-
 ## Attributes
 
 Strength

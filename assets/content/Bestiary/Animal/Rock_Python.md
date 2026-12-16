@@ -240,10 +240,6 @@ The python requires far less food than a comparably sized mammalian predator, al
 
 The python's jaw can expand to great proportions, allowing it to consume prey nearly as large as itself. This capability means that prey items other creatures would consider too large to hunt are fair game for a rock python.
 
-### Additional Information
-
-Rock pythons are dangerous but predictable — they do not hunt opportunistically and will not pursue prey fleeing into open ground. A rock python can be avoided by carefully watching for its presence and maintaining distance. The creature's size makes it identifiable, and locals in areas with rock pythons develop awareness of where pythons are likely to be positioned. A rock python that has successfully hunted humanoids may develop the behavior of targeting humanoids specifically, making it a direct threat to settlements.
-
 ## Attributes
 
 Strength

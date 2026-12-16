@@ -286,10 +286,6 @@ During autumn mating season, stags become significantly more aggressive and dang
 
 The stag's senses of hearing and smell are extraordinarily acute, allowing it to detect threats from significant distances. The creature typically flees before visual contact is established.
 
-### Additional Information
-
-Stags are most dangerous during the rutting season in autumn, when testosterone drives territorial aggression. Outside of mating season, encounters can usually be avoided through careful movement and respect of the creature's space. Stags defending does or young become more aggressive but still prioritize escape when possible. The creature's antlers are valuable and can be harvested after death for decoration, crafting, or magical use. Stag hunting is a significant part of many cultures' survival and traditions.
-
 ## Attributes
 
 Strength

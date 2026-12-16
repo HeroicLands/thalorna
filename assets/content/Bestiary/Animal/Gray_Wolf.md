@@ -263,10 +263,6 @@ When hunting with other wolves, the pack gains supernatural coordination—they 
 
 The wolf can pursue prey across vast distances without tiring, running at a steady pace for days if necessary. This endurance allows wolves to wear down prey that cannot sustain such effort.
 
-## Additional Information
-
-A wolf pack's territory can be traversed safely if one understands their behavior and respects their boundaries. Packs generally avoid humans unless desperate or defending territory. A wolf pack that has learned humanoid prey are available will become increasingly bold, potentially attacking settlements. Some cultures venerate wolves as symbols of wildness, loyalty, or hunting prowess.
-
 ## Attributes
 
 Strength

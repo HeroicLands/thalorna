@@ -482,10 +482,6 @@ The silverback's displays—chest-beating, roaring, and aggressive charging—ar
 
 When the silverback's troop is threatened, the gorilla's combat effectiveness increases—it becomes more aggressive and shows less concern for its own safety. A silverback defending its young will pursue threats indefinitely.
 
-## Additional Information
-
-A silverback gorilla's strength is famed, and some cultures revere them as forest spirits or embodiments of protective power. A gorilla that has not been provoked will rarely attack, though they will enforce boundaries around their territory. Attempting to separate a gorilla from its troop is supremely dangerous. Some indigenous peoples report negotiating peace with gorilla troops through specific gestures and respectful behavior.
-
 ## Attributes
 
 Strength

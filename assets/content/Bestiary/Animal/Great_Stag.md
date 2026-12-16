@@ -295,10 +295,6 @@ When the stag moves with a herd, the group shares alertness and protective behav
 
 The Great Stag can perform displays of intimidation—rearing, bellowing, and thrashing antlers—designed to frighten opponents. A creature witnessing this display must resist fear or risk fleeing.
 
-## Additional Information
-
-A Great Stag's antlers are shed annually and can be collected for weapons, decorations, or trophies. The size and quality of antlers reflects the stag's health and status. A stag's hide is valuable for leather working. Some cultures consider the Great Stag sacred or hunt it as the ultimate test of a warrior's skill.
-
 ## Attributes
 
 Strength

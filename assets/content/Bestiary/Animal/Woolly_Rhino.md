@@ -303,10 +303,6 @@ The thick fur provides real protection against extreme cold and minor insulation
 
 Within claimed territory, the rhino fights with enhanced determination and refuses to retreat.
 
-### Additional Information
-
-Woolly rhinos are most dangerous when defending territory or young. In open terrain, their charging advantage is maximized. The creature’s horn can be harvested after death and is valuable for crafting and decoration.
-
 ## Attributes
 
 Strength
