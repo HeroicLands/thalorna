@@ -106,7 +106,7 @@ export const SOURCES = {
     "skill-helonclng": ["ancient-greek"],
     "skill-jurthatlng": ["japanese"],
     // The word lists hold no kwakwala or nuu-chah-nulth list, so a Kelwanuk coinage is checked by reading.
-    // The word lists hold no cree list, and the Kawiskak note states names only, so its coinages are checked by reading.
+    // The word lists hold no cree list, so a Kawiskak coinage is checked against the Cree dictionary by reading.
     "skill-kawiskaklng": ["cree"],
     "skill-kelwanuklng": ["kwakwala", "nuu-chah-nulth"],
     "skill-khazarlng": ["khuzdul"],
