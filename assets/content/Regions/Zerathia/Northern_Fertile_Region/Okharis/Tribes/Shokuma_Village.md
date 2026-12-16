@@ -1,6 +1,6 @@
 ---
 shortcode: shokumavlg
-name: {full: Shókuma Village}
+name: {full: Shókuma Village, demonym: Shokumé}
 type: place
 subType: settlement
 description: "Forest and river village of the Shókuma tribe, the smallest of the Okharis village seats."

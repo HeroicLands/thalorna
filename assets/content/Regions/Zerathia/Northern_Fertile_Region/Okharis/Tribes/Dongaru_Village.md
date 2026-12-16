@@ -1,6 +1,6 @@
 ---
 shortcode: dongaruvlg
-name: {full: Dóngaru Village}
+name: {full: Dóngaru Village, demonym: Dongaré}
 type: place
 subType: settlement
 description: "Forest village of the Dóngaru tribe, ringed by charcoal pits."

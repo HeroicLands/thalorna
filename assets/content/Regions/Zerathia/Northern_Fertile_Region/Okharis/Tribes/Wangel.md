@@ -1,6 +1,6 @@
 ---
 shortcode: wangel
-name: {full: Wangel}
+name: {full: Wangel, demonym: Wangelé}
 type: place
 subType: settlement
 description: "A fish-market town on a river of Okharis, below Ngorasha Village."

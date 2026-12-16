@@ -1,6 +1,6 @@
 ---
 shortcode: lumbari
-name: {full: Lumbari}
+name: {full: Lumbari, demonym: Lumbaré}
 type: place
 subType: settlement
 description: "A date-and-fig market town on the river banks of Okharis, two days from Kirofa Village."

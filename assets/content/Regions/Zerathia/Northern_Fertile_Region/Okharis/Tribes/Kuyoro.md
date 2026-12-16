@@ -1,6 +1,6 @@
 ---
 shortcode: kuyoro
-name: {full: Kuyoro}
+name: {full: Kuyoro, demonym: Kuyoré}
 type: place
 subType: settlement
 description: "A tanning-and-leather town on the forest margin of Okharis, a short walk from Yéshiro Village."

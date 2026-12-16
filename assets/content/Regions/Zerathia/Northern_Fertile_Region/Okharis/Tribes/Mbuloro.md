@@ -1,6 +1,6 @@
 ---
 shortcode: mbuloro
-name: {full: Mbuloro}
+name: {full: Mbuloro, demonym: Mbuloré}
 type: place
 subType: settlement
 description: "A timber-and-charcoal market town on the forest edge of Okharis, a day from Dóngaru Village."

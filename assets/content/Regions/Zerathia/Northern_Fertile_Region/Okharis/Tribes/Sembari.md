@@ -1,6 +1,6 @@
 ---
 shortcode: sembari
-name: {full: Sembari}
+name: {full: Sembari, demonym: Sembaré}
 type: place
 subType: settlement
 description: "Sembari is the grain-market town of Okharis, among the barley and sorghum fields near Wámbuchi Village."

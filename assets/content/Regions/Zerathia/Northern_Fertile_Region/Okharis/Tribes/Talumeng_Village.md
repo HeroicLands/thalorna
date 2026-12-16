@@ -1,6 +1,6 @@
 ---
 shortcode: talumengvlg
-name: {full: Tálumeng Village}
+name: {full: Tálumeng Village, demonym: Talumengé}
 type: place
 subType: settlement
 description: "Seat of the Tálumeng tribe and its cattle, on the open plains of Okharis."

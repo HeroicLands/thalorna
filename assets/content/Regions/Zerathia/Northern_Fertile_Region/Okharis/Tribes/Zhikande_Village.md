@@ -1,6 +1,6 @@
 ---
 shortcode: zhikandevlg
-name: {full: Zhíkande Village}
+name: {full: Zhíkande Village, demonym: Zhikandé}
 type: place
 subType: settlement
 description: "Weaving village of the Zhíkande tribe among the flax fields of a river of Okharis."

@@ -1,6 +1,6 @@
 ---
 shortcode: zendari
-name: {full: Zendari}
+name: {full: Zendari, demonym: Zendaré}
 type: place
 subType: settlement
 description: "A horse-fair town on the grassland of Okharis, half a day from Magara Village."

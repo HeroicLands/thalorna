@@ -1,6 +1,6 @@
 ---
 shortcode: bokaru
-name: {full: Bokaru}
+name: {full: Bokaru, demonym: Bokaré}
 type: place
 subType: settlement
 description: "A honey-and-wax market town in the forest country of Okharis, upriver from Shókuma Village."

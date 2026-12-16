@@ -1,6 +1,6 @@
 ---
 shortcode: kandoro
-name: {full: Kandoro}
+name: {full: Kandoro, demonym: Kandoré}
 type: place
 subType: settlement
 description: "A crossroads market town of Okharis, a short ride from Khamunda Village, where the Khamunda meet the herders of the open plain."

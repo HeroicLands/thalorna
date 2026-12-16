@@ -1,6 +1,6 @@
 ---
 shortcode: chivel
-name: {full: Chivel}
+name: {full: Chivel, demonym: Chivelé}
 type: place
 subType: settlement
 description: "A linen-weaving town on the river of Okharis, near Zhíkande Village."

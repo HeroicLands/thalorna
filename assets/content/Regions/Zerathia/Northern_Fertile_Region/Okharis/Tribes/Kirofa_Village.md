@@ -1,6 +1,6 @@
 ---
 shortcode: kirofavlg
-name: {full: Kirofa Village}
+name: {full: Kirofa Village, demonym: Kirofé}
 type: place
 subType: settlement
 description: "Orchard village of the Kirofa tribe among date palms on a river of Okharis."

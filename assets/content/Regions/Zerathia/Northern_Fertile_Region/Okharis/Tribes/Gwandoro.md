@@ -1,6 +1,6 @@
 ---
 shortcode: gwandoro
-name: {full: Gwandoro}
+name: {full: Gwandoro, demonym: Gwandoré}
 type: place
 subType: settlement
 description: "Gwandoro is the cattle-market town of Okharis, on the open plain near Tálumeng Village, and the largest of the market towns."
