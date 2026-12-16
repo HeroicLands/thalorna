@@ -87,3 +87,36 @@ ORDER BY name.full COLLATE NOCASE
 
 [[place-mahanodi|The Mahanodi]]
 : the river the villages keep their distance from
+
+[[place-puranagram|Puranagram]]
+: a settlement in the Rajepur Janpoda
+
+[[place-setugram|Setugram]]
+: a settlement in the Rajepur Janpoda
+
+[[place-shitakoshta|The Cold Chamber]]
+: a building in the Rajepur Janpoda
+
+[[place-drownedcptl|The Drowned Capital]]
+: a site in the Rajepur Janpoda
+
+[[place-rushaghat|The Dust Landing]]
+: a settlement in the Rajepur Janpoda
+
+[[place-olurtaran|The Ford of the Restless Dead]]
+: a site in the Rajepur Janpoda
+
+[[place-puranastan|The Old Seat]]
+: a site in the Rajepur Janpoda
+
+[[place-palacecellar|The Palace Cellars]]
+: a site in the Rajepur Janpoda
+
+[[place-rajavalilib|The Rajavali Library]]
+: a building in the Rajepur Janpoda
+
+[[place-sandstonealtr|The Sandstone Altar]]
+: a building in the Rajepur Janpoda
+
+[[place-uttaratir|Uttaratir]]
+: a settlement in the Rajepur Janpoda

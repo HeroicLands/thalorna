@@ -197,3 +197,30 @@ ORDER BY name.full COLLATE NOCASE
 
 [[place-ankrscntnnt|Ankaris Continent]]
 : Parent continent
+
+[[place-bhrvprbhav|Bharavaprabhava]]
+: a site in the Grazian Mountains
+
+[[place-chandrprbh|Chandraprabhava]]
+: a site in the Grazian Mountains
+
+[[place-himashila|Himashila]]
+: a site in the Grazian Mountains
+
+[[place-kalashkhr|Kalashikhar]]
+: a landscape feature in the Grazian Mountains
+
+[[place-mahaprbhva|Mahaprabhava]]
+: a site in the Grazian Mountains
+
+[[place-meghashkhr|Meghashikhar]]
+: a landscape feature in the Grazian Mountains
+
+[[place-sarvaprbhv|Sarvaprabhava]]
+: a site in the Grazian Mountains
+
+[[place-suryashkhr|Suryashikhar]]
+: a landscape feature in the Grazian Mountains
+
+[[place-shunydvar|The Empty Door]]
+: a site in the Grazian Mountains

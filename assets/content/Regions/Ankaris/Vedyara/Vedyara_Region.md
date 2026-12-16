@@ -229,3 +229,54 @@ ORDER BY name.full COLLATE NOCASE
 
 [[lore-bloodfield|Blood-fields]]
 : the _shorukshetras_ of Olurtaran, Gajastal and Lantustal, and what they are
+
+[[place-bharanya|Bharanya]]
+: a settlement in Vedyara
+
+[[place-bharavamukha|Bharavamukha]]
+: a settlement in Vedyara
+
+[[place-bharyastan2|Bharyastan]]
+: a settlement in Vedyara
+
+[[place-bhumipalland|Bhumipal Land]]
+: a region within Vedyara
+
+[[place-chendrapurland|Chendrapur Land]]
+: a region within Vedyara
+
+[[place-danurkotjnpd|Danurkot Janpoda]]
+: a region within Vedyara
+
+[[place-dirmapur|Dirmapur]]
+: a settlement in Vedyara
+
+[[place-naughat|Naughat]]
+: a settlement in Vedyara
+
+[[place-rajepurjnpd|Rajepur Janpoda]]
+: a region within Vedyara
+
+[[place-shikhalayaland|Shikhalaya]]
+: a region within Vedyara
+
+[[place-suvargerijnpd|Suvargeri Janpoda]]
+: a region within Vedyara
+
+[[place-bhrvdvstna|The Bharava-Devastena Hostels]]
+: a site in Vedyara
+
+[[place-dahanaghat|The Burning Landing]]
+: a site in Vedyara
+
+[[place-crownlessfts|The Crownless Forts]]
+: a site in Vedyara
+
+[[place-melkaground|The Melka Ground]]
+: a site in Vedyara
+
+[[place-tirnuhall|The Silenced Hall of Tirnugram]]
+: a site in Vedyara
+
+[[place-vyalendraland|Vyalendra Land]]
+: a region within Vedyara

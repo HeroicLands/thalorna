@@ -90,3 +90,63 @@ ORDER BY name.full COLLATE NOCASE
 
 [[place-suvargeri|Suvargeri]]
 : the temple-seat
+
+[[place-suvhermitage|Aruti's Hermitage]]
+: a building in the Suvargeri Janpoda
+
+[[place-girimarga|Girimarga]]
+: a settlement in the Suvargeri Janpoda
+
+[[place-haritagram|Haritagram]]
+: a settlement in the Suvargeri Janpoda
+
+[[place-hiranyadara|Hiranyadara]]
+: a settlement in the Suvargeri Janpoda
+
+[[place-jalaghat|Jalaghat]]
+: a settlement in the Suvargeri Janpoda
+
+[[place-kanakasetu|Kanakasetu]]
+: a settlement in the Suvargeri Janpoda
+
+[[place-ratnakupa|Ratnakupa]]
+: a settlement in the Suvargeri Janpoda
+
+[[place-sarasapada|Sarasapada]]
+: a settlement in the Suvargeri Janpoda
+
+[[place-sharamukha|Sharamukha]]
+: a site in the Suvargeri Janpoda
+
+[[place-shilamukha|Shilamukha]]
+: a settlement in the Suvargeri Janpoda
+
+[[place-goldmountain|The Gold Mountain]]
+: a landscape feature in the Suvargeri Janpoda
+
+[[place-raiderscairn|The Raiders' Cairn]]
+: a site in the Suvargeri Janpoda
+
+[[place-rasikarastrm|The Rasikara Stream]]
+: a landscape feature in the Suvargeri Janpoda
+
+[[place-lowersuvtmpl|The Temple of Lower Suvargeri]]
+: a building in the Suvargeri Janpoda
+
+[[place-middlesuvtmpl|The Temple of Middle Suvargeri]]
+: a building in the Suvargeri Janpoda
+
+[[place-uppersuvtmpl|The Temple of Upper Suvargeri]]
+: a building in the Suvargeri Janpoda
+
+[[place-weighingstn|The Weighing-Station]]
+: a building in the Suvargeri Janpoda
+
+[[place-vanapada|Vanapada]]
+: a settlement in the Suvargeri Janpoda
+
+[[place-vandyadara|Vandyadara]]
+: a settlement in the Suvargeri Janpoda
+
+[[place-vrishatir|Vrishatir]]
+: a settlement in the Suvargeri Janpoda
