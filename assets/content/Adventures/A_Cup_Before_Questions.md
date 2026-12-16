@@ -107,6 +107,7 @@ Each line follows the note named in brackets.
 3. Every other walker stands at the stair's foot in the cold until dawn. Then each climbs back up still asleep and wakes in bed with cold feet and the stair in memory.
 4. A walker can be woken anywhere from the courtyard to the stair's foot.
 5. Each walker woken or held back moves the next in line to the head of the file. A party that wakes the servants ahead of a sleeping companion puts that companion first.
+6. In a dry season the file walks every night until someone steps onto the ledge. A night in which every walker is woken or held back spares no one, because the file walks again the next night.
 
 **Player choices.**
 
@@ -118,7 +119,7 @@ Each line follows the note named in brackets.
 
 **Clues and rewards.** Olgupal's ledger names the chamber at the bottom of the stair: _the lower room_. A walker woken at the stair's foot tells the party what they saw: a woman made of water, smiling, in a room of sleepers.
 
-**Consequences.** Every walker not woken goes down the stair, and the one at the head of the file is kept on a ledge; the others come back at dawn. The Samonta's confession, if the party earns it, is a plea.
+**Consequences.** Every walker not woken goes down the stair, and the one at the head of the file is kept on a ledge; the others come back at dawn. If no one reached the ledge tonight, the file walks again tomorrow night, and delay spares no one. The Samonta's confession, if the party earns it, is a plea.
 
 **If bypassed.** A party that is away from the courtyard during the hour comes back to find the newest-bonded servant gone to the lower room, any sleeping companion back in bed with cold feet, and the stair still warm.
 
@@ -138,17 +139,17 @@ Each line follows the note named in brackets.
 - _Pay the debt._ The Samonta may descend himself. The oath is satisfied by the line's own blood and not by servants. He has long been willing to, and afraid to.
 - _Ask her name._ She has not heard it in an age. It is Jalkini, written under the oath on the ledger's first page. A party that reads it there and speaks it gives her a reason to listen, and she then hears a bargain, or the Samonta's offer, from someone who has named her.
 
-**Clues and rewards.** The Well-Mother wants to be known. The grandfather swore to her and then never spoke to her again, so his line has kept the oath and never talked with her. While the oath stands as it was sworn, she holds every sleeper on the ledges, the one kept tonight included, and releases none. When it is settled with her, by a new oath or by the Samonta's own descent, she counts the debt in servants paid and lets every sleeper go, the oldest and the newest alike. The purge ends her hold, and the sleepers wake then too. Talking with her is how a party brings her to settle; talk alone frees nobody.
+**Clues and rewards.** The Well-Mother wants to be known. The grandfather swore to her and then never spoke to her again, so his line has kept the oath and never talked with her. While the oath stands as it was sworn, she holds every sleeper on the ledges, the one kept tonight included, and releases none. When it is settled with her, by a new oath or by the Samonta's own descent, she counts the debt in servants paid and lets every sleeper go at that moment, the oldest and the newest alike. They all wake together. The purge ends her hold, and the sleepers wake together then too. Talking with her is how a party brings her to settle; talk alone frees nobody.
 
-**Consequences.** Purge the seam, and her hold ends but the seam's water is lost, so the fort and the three wells that share the seam lose it and the next drought leaves them dry. Bargain, and the fort keeps its water at a price it can afford. Pay the debt, and she lets every sleeper go and the Samonta stays in the lower room. Fight, or leave the oath unsettled, and the sleepers stay on the ledges.
+**Consequences.** Purge the seam, and her hold ends but the seam's water is lost, so the fort and the three wells that share the seam lose it and the next drought leaves them dry. Bargain, and the fort keeps its water at a price it can afford. Pay the debt, and she lets every sleeper go and the Samonta stays in the lower room. Fight, or leave the oath unsettled and the seam intact, and the sleepers stay on the ledges. Each dry season after that, the file walks every night until someone steps onto the ledge, and delay spares no one.
 
-**If bypassed.** A party that stops at the stair's foot and does not enter the room finds the water on the stair rising behind it. The notes do not say what the rising water does; decide before play.
+**If bypassed.** A party that stops at the stair's foot and does not enter the room finds the water on the stair rising behind it. The notes do not say what the rising water does; decide before play. A party that leaves without settling her or purging the seam leaves every sleeper on the ledges, and none wake. When a dry season comes, the file walks every night until someone steps onto the ledge, and delay spares no one.
 
 ## Scene Five: The Sleepers Wake
 
 **Purpose.** The twist and the reward.
 
-**Situation.** When the seam is purged, the sleepers on the ledges wake together. When the oath is settled, the Well-Mother lets them go herself. They are alive. The Well-Mother has kept them alive and unaged. The bonded servants sent down in the grandfather's day, and the strangers without kin, have slept for decades and wake as they were, and their world is decades gone. The servants sent down in recent dry seasons have slept only that long.
+**Situation.** When the seam is purged, the sleepers on the ledges wake together at that moment. When the oath is settled, the Well-Mother lets them all go at that moment and they wake together. If the party leaves without settling her or purging the seam, none wake. They are alive. The Well-Mother has kept them alive and unaged. The bonded servants sent down in the grandfather's day, and the strangers without kin, have slept for decades and wake as they were, and their world is decades gone. The servants sent down in recent dry seasons have slept only that long.
 
 **NPCs and threats.** The sleepers wake confused, frightened and hungry. Among them is the herder woman's son from the hook, who has slept three dry seasons and knows the year. Beside him is a man in the dress of a generation ago, a servant of the grandfather's, who knows the oath's text, says it aloud and asks what year it is. If the Samonta is in the room, he kneels in the water and weeps.
 
@@ -165,9 +166,9 @@ Each line follows the note named in brackets.
 
 **If bypassed.**
 
-- _Settled, and the party leaves before the sleepers wake._ The Well-Mother lets them go herself, a few at a time, over the next season. The fort fills with strangers who do not know the year.
-- _Purged, and the party leaves before the sleepers wake._ The sleepers wake together in the dark and climb out unled.
-- _Unsettled._ The party frees nobody, and the sleepers stay on the ledges.
+- _Settled, and the party leaves at once._ The sleepers wake together at the moment she is settled, in the dark, and climb out unled. The fort fills with strangers who do not know the year.
+- _Purged, and the party leaves at once._ The sleepers wake together at the moment of the purge, in the dark, and climb out unled.
+- _Oath unsettled and seam intact._ If the party leaves the oath unsettled and the seam intact, the sleepers stay on the ledges and none wake. When a dry season comes, the file walks every night until someone steps onto the ledge, and delay spares no one.
 
 ## Aftermath {#aftermath}
 
@@ -175,6 +176,7 @@ Each line follows the note named in brackets.
 - **A new oath.** Madukupa keeps its water. The Samonta sleeps for the first time in a year, and his heir is told the truth.
 - **The Samonta in the lower room.** His son holds the fort, and the household takes a new name and a new rite.
 - **The sleepers freed.** The herder village below fills with returned dead who are not dead. The temple at [[place-ashvapada|Ashvapada]] has to rule on whether they are the same people.
+- **The oath unsettled and the seam intact.** If the party leaves the oath unsettled and the seam intact, the sleepers stay on the ledges. Each dry season the file walks every night until someone steps onto the ledge, and delay spares no one. If no one reached the ledge tonight, the file walks again tomorrow night.
 - **The ledger in the shrena's hands.** The Margapala renews the charter on the stretch of road and says nothing.
 
 ## See Also {#see-also}

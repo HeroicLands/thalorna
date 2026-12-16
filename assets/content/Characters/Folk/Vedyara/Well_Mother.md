@@ -72,7 +72,7 @@ She is attentive, patient and gentle. She asks questions and listens to every an
 
 She wants to be spoken to.
 
-She wants the sleepers kept and the oath renewed. She does not understand that anyone would call the exchange cruel. While the oath stands as it was sworn she releases no sleeper. When it is settled with her, by a new oath or by the Samonta's own descent, she counts the debt in servants paid and lets every sleeper on the ledges go. The purge of the seam ends her hold and wakes them all.
+She wants the sleepers kept and the oath renewed. She does not understand that anyone would call the exchange cruel. While the oath stands as it was sworn she releases no sleeper, and in each dry season she keeps the file walking every night until someone steps onto the ledge. Delay spares no one. When it is settled with her, by a new oath or by the Samonta's own descent, she counts the debt in servants paid and lets every sleeper on the ledges go at that moment, and they wake together. The purge of the seam ends her hold and wakes them all together. If a party leaves the oath unsettled and the seam intact, none wake.
 
 ### Strengths
 
