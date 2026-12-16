@@ -24,29 +24,33 @@ sohl:
         weaponCategory: [sword]
         aspects: [piercing]
         addlTAs: {impact: 1}
-        defense: {counterstrike: {modifier: -10}}
+        attack: {disabled: true}
+        defense: {block: {disabled: true}, counterstrike: {modifier: -10}}
       - shortcode: flowingguard
         name: Flowing Guard
         weaponCategory: [sword]
         aspects: []
         attack: {disabled: true}
-        defense: {block: {modifier: 10}}
+        defense: {block: {modifier: 10}, counterstrike: {disabled: true}}
       - shortcode: precisionstrike
         name: Precision Strike
         weaponCategory: [sword]
         aspects: [edged, piercing]
         attack: {modifier: 5}
         spread: {modifier: -1}
+        defense: {block: {disabled: true}, counterstrike: {disabled: true}}
       - shortcode: bindanddisarm
         name: Bind and Disarm
         weaponCategory: [sword]
         aspects: [edged]
         traits: {bindTake: 10}
+        defense: {block: {disabled: true}, counterstrike: {disabled: true}}
       - shortcode: tempoform
         name: Tempo Form
         weaponCategory: [sword]
         aspects: []
         addlTAs: {action: 1}
+        defense: {block: {disabled: true}, counterstrike: {disabled: true}}
 ---
 
 The **Path of Breath** is a meditative martial discipline of the sword, practiced in the [[affiliation-vylarinmpr|Empire of Viléria]], that unites physical technique with spiritual discipline. It is a specialization of Melee. Its maneuvers do not give the sword a new way to strike; they change how the swordsman uses the strikes the sword already has.
