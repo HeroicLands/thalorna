@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Imntiqa** (about 3,500 people) is an oasis market town in [[place-khuqetimntiqnome|Khuqet-Imntiqa Selat]], a week of dry track west of the river and the nearest large place to [[place-khuqet|Khuqet]]. Date groves and irrigated barley fields feed it, and what they do not grow arrives with the caravans.
-
-Drovers, salt-carriers and track-guides use its market to exchange news and goods. Its wells are its fortune and its weakness: a drought that drops the water table by a hand's breadth turns the oasis from a market into a refugee camp.
+A week of dry track separates **Zel-Imntiqa** from the river. With about 3,500 people, the oasis market town is the nearest large place to [[place-khuqet|Khuqet]], in [[place-khuqetimntiqnome|Khuqet-Imntiqa Selat]]. Drovers, salt-carriers and track-guides trade goods and news in its market. Date groves and irrigated barley fields feed the townspeople, and caravans bring what the fields do not grow. Everything depends on the wells: if a drought drops the water table by a hand's breadth, the trading stops and refugees fill the oasis.
 
 ## See Also {#see-also}
 
 [[place-khuqetimntiqnome|Khuqet-Imntiqa]]
-: The selat country that holds it
+: The far western selat, crossed from fort to fort by caravan
 
 [[affiliation-seltkhqtmntq|The Selat of Khuqet-Imntiqa]]
-: The selat that rules it
+: A Caravan-Warden of this selat takes the tolls at the wells
 
 [[place-khuqet|Khuqet]]
-: The selat capital
+: Seat of the Halzi'a, with the temple of Uqa'a, the sun-god

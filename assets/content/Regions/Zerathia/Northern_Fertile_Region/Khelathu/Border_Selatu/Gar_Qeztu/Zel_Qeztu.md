@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Qeztu** (about 3,900 people) is a remount-and-fodder market town in [[place-garqeztuselt|Gar-Qeztu Selat]], a short ride from the drill-grounds at [[place-garqeztu|Gar-Qeztu]]. Its people live on the corps' purchases: the quartermasters buy grain, straw and barley from the farms around it, and the town's granaries are the corps' reserve.
-
-Horse-dealers, wheelwrights and fodder contractors fill its streets. A short harvest empties its granaries first, because the corps takes its share before the market opens, and a levy for a new chariot wing sends prices up for a season.
+In the granaries of **Zel-Qeztu** the chariot corps keeps its grain reserve. The remount-and-fodder market lies in [[place-garqeztuselt|Gar-Qeztu Selat]], a short ride from the drill-grounds at [[place-garqeztu|Gar-Qeztu]]. Horse-dealers, wheelwrights and fodder contractors are among its roughly 3,900 people. The corps' quartermasters buy grain, straw and barley from the farms around the town before the market opens.
 
 ## See Also {#see-also}
 
 [[place-garqeztuselt|Gar-Qeztu Selat]]
-: The selat country that holds it
+: The land whose farms sell grain, straw and barley to the corps
 
 [[affiliation-selatgarqezt|The Selat of Gar-Qeztu]]
-: The selat that rules it
+: Governed by a soldier Halzi'a, whose authority is the corps and its schools
 
 [[place-garqeztu|Gar-Qeztu]]
-: The selat capital
+: The seat beside the drill-grounds, a short ride from the town

@@ -21,17 +21,17 @@ data:
 
 ## Overview {#overview}
 
-**Gar-Legir** (about 3,900 people) is a walled garrison town in [[place-qeltlenlegirnome|Qelt-Len-Legir Selat]], a day's march south of [[place-qeltlen|Qelt-Len]]. The soldiers' families farm the narrow strip below the walls, and the rest of its bread arrives by the river convoys.
+**Gar-Legir** is the walled garrison town that stops the first southern raid, and the farming villages of [[place-qeltlenlegirnome|Qelt-Len-Legir Selat]] lie behind its walls. It lies a day's march south of [[place-qeltlen|Qelt-Len]], and about 3,900 people live in it.
 
-Armorers, remount stalls and a temple of the soldiers' gods fill its quarters. It is the first place a southern raid reaches, and its walls are the reason the villages behind it sleep.
+Soldiers' families farm the narrow strip of ground below the walls, and river convoys bring the rest of the bread. Armorers, remount stalls and a temple of the soldiers' gods fill the town's quarters.
 
 ## See Also {#see-also}
 
 [[place-qeltlenlegirnome|Qelt-Len-Legir]]
-: The selat country that holds it
+: The country of the forward forts beyond the first cataract
 
 [[affiliation-seltqltlnlgr|The Selat of Qelt-Len-Legir]]
-: The selat that rules it
+: Governed by the first soldier of the cult of Qeztu
 
 [[place-qeltlen|Qelt-Len]]
-: The selat capital
+: The convoy seat a day's march north

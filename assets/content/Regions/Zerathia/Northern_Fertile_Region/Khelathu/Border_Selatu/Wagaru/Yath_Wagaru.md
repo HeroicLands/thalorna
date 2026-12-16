@@ -20,17 +20,17 @@ data:
 
 ## Overview {#overview}
 
-**Yath-Wagaru** (about 4,300 people) is a gold-mining town in the hills of [[place-wagaruselat|Wagaru Selat]], on the road south from [[place-wagaru|Wagaru]]. The workings grow nothing, so the town buys grain, beer and oil from the river and pays in gold dust weighed at the assay-house.
+Three kinds of people make up **Yath-Wagaru**: miners, assayers and the tax-clerks who watch them. About 4,300 of them live in the gold-mining town, in the hills of [[place-wagaruselat|Wagaru Selat]] on the road south from [[place-wagaru|Wagaru]].
 
-Miners, assayers and the tax-clerks who watch them are its three classes. Each convoy that carries grain up and gold down is a target, and a skipped delivery empties the mess-halls before the week is out.
+The mine workings produce no food, so grain, beer and oil come up from the river. The town pays for them in gold dust weighed at the assay-house. Convoys carry the grain up the road and the gold down it, and raiders attack every convoy. When a delivery is missed, the mess-halls soon run empty.
 
 ## See Also {#see-also}
 
 [[place-wagaruselat|Wagaru Selat]]
-: The selat country that holds it
+: The hill and river country of the southern gold-road
 
 [[affiliation-selatwagaru|The Selat of Wagaru]]
-: The selat that rules it
+: The government of the gold-road, whose Overseer of the Mines sends the crown's share to the treasury
 
 [[place-wagaru|Wagaru]]
-: The selat capital
+: The town down the road where the mines' gold is weighed

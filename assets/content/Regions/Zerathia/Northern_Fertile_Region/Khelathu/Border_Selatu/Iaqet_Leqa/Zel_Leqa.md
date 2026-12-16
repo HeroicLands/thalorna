@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Leqa** (about 3,200 people) is a well-station town in [[place-iaqetleqaslt|Iaqet-Leqa Selat]], on the caravan track that leaves [[place-iaqetleqa|Iaqet-Leqa]] eastward into the dry country. Its wells are deep and sweet, and its fields are small irrigated plots that feed the drovers and the garrison; the rest of its grain comes up the track from the river.
-
-Caravan masters pay for water, shade and a safe night, and the town keeps a toll on all three. Raiders from the sand-seas know every well, and the town lives with a standing watch and a standing fear of a poisoned cistern.
+The wells of **Zel-Leqa** are deep and sweet, and caravans leaving [[place-iaqetleqa|Iaqet-Leqa]] eastward into the dry country stop there for water. The well-station, home to about 3,200 people, is in [[place-iaqetleqaslt|Iaqet-Leqa Selat]]. Caravan masters pay one toll for water, another for shade and a third for a safe night. Small irrigated plots feed the drovers and the well-station's garrison, and the rest of the grain comes up the track from the river. Raiders from the sand-seas know every well, so the town keeps a standing watch, and its people fear a poisoned cistern.
 
 ## See Also {#see-also}
 
 [[place-iaqetleqaslt|Iaqet-Leqa Selat]]
-: The selat country that holds it
+: The dry selat whose villages cluster where the water reaches
 
 [[affiliation-selatiaqetlq|The Selat of Iaqet-Leqa]]
-: The selat that rules it
+: Fort-Commanders of this selat hold the well-forts along the roads
 
 [[place-iaqetleqa|Iaqet-Leqa]]
-: The selat capital
+: The seat where the eastward caravan track begins

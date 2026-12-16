@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Lut-Imntiqa** (about 2,800 people) is an estate-town of date and barley land in [[place-khuqetimntiqnome|Khuqet-Imntiqa Selat]], two days from [[place-khuqet|Khuqet]] along the oasis chain. The great temple estates of the selat hold the groves, and the town houses their stewards, tenants and tally-men.
-
-The estates send dates and barley to the forts and buy cloth and iron in return. Sand drifts bury the outer fields each spring, and the town raises a labor levy every year to dig them out.
+**Lut-Imntiqa** lies in date and barley land, two days from [[place-khuqet|Khuqet]] along the oasis chain. Its date groves belong to the great temple estates of [[place-khuqetimntiqnome|Khuqet-Imntiqa Selat]]. About 2,800 people live there, among them the estates' stewards, tenants and tally-men. Dates and barley go from the estates to the selat's oasis-forts, and cloth and iron come back.
 
 ## See Also {#see-also}
 
 [[place-khuqetimntiqnome|Khuqet-Imntiqa]]
-: The selat country that holds it
+: The desert march of oasis-forts and trade-tracks
 
 [[affiliation-seltkhqtmntq|The Selat of Khuqet-Imntiqa]]
-: The selat that rules it
+: The selat whose oasis-forts take the estates' dates and barley
 
 [[place-khuqet|Khuqet]]
-: The selat capital
+: The oasis-capital two days along the chain

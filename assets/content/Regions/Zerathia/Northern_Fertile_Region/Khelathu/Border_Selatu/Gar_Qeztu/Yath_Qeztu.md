@@ -20,17 +20,17 @@ data:
 
 ## Overview {#overview}
 
-**Yath-Qeztu** (about 3,200 people) is a canal-mound town in [[place-garqeztuselt|Gar-Qeztu Selat]], a day downstream of [[place-garqeztu|Gar-Qeztu]]. The canal brings its grain from the estates upstream, and the town sends back the timber, leather and axle-iron that the chariot-works at the capital consume.
+The carters and boat-polers of **Yath-Qeztu** outnumber its farmers. Timber, leather and axle-iron leave the town by canal for the chariot-works at [[place-garqeztu|Gar-Qeztu]], a day upstream. Grain for the town's 3,200 people comes down the same canal from the estates upstream.
 
-Carters and boat-poles outnumber farmers here, and the canal-wardens are its real magistrates. The danger is the canal itself: a breached bank in flood season strands the town's stores for a month, and the corps does not wait for the repair.
+The town stands on a canal mound in [[place-garqeztuselt|Gar-Qeztu Selat]]. In the flood season, a breach in the canal bank can strand its stores for a month. The canal-wardens act as the town's real magistrates.
 
 ## See Also {#see-also}
 
 [[place-garqeztuselt|Gar-Qeztu Selat]]
-: The selat country that holds it
+: The drill-ground country whose upstream estates send the town its grain
 
 [[affiliation-selatgarqezt|The Selat of Gar-Qeztu]]
-: The selat that rules it
+: The selat of the chariot corps and its officer schools
 
 [[place-garqeztu|Gar-Qeztu]]
-: The selat capital
+: The capital a day upstream, where the chariot-works use the town's timber and iron

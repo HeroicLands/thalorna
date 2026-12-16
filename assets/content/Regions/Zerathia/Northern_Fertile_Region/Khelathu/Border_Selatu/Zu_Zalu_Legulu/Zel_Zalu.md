@@ -21,20 +21,20 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Zalu** (about 5,700 people) is a river-terrace town in [[place-zuzalulegulunome|Zu-Zalu-Legulu Selat]], where the valley narrows above [[place-firstcataract|the First Cataract]], a day south of [[place-balehen|Balehen]]. Terraced barley and onion fields on the narrow bank feed it, and the fortress buys its surplus.
+The people of **Zel-Zalu** farm terraces of barley and onions on the narrow river bank, where the valley narrows above [[place-firstcataract|the First Cataract]]. The town, in [[place-zuzalulegulunome|Zu-Zalu-Legulu Selat]], has a regional market and some 5,700 people. [[place-balehen|Balehen]], the fortress a day to the north, buys the surplus of the terraces, and townspeople also work for it as laborers and carriers.
 
-Its people are farmers who also serve the fortress as laborers and carriers. A low flood leaves the terraces half-watered, and a hungry town on the border is a short step from a quarrel with the garrison over requisitions.
+After two low floods the terraces stand half-watered. Balehen's garrison now takes by requisition the barley and onions the town cannot spare, and the town and the garrison are close to a quarrel.
 
 ## See Also {#see-also}
 
 [[place-zuzalulegulunome|Zu-Zalu-Legulu]]
-: The selat country that holds it
+: The narrow valley of fortress-towns and garrison-posts at the cataract
 
 [[affiliation-selatzuzllgl|The Selat of Zu-Zalu-Legulu]]
-: The selat that rules it
+: The selat that holds the southern trade-road and the fortress-line
 
 [[place-balehen|Balehen]]
-: The selat capital
+: The fortress a day north that buys the town's barley and onions
 
 [[place-cataractcntry|The Cataract Country]]
 : The river frontier above the First Cataract

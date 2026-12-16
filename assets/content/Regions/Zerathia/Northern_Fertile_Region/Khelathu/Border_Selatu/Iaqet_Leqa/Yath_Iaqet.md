@@ -20,17 +20,17 @@ data:
 
 ## Overview {#overview}
 
-**Yath-Iaqet** (about 2,700 people) is a quarry-and-turquoise town in the hills of [[place-iaqetleqaslt|Iaqet-Leqa Selat]], north of [[place-iaqetleqa|Iaqet-Leqa]]. The pits grow no food, so the town buys its grain, oil and beer from the river villages and pays for them in cut stone and turquoise for the temples.
+A quarry-master holds authority in **Yath-Iaqet**, which stands among quarry pits in the hills north of [[place-iaqetleqa|Iaqet-Leqa]]. The town lies in [[place-iaqetleqaslt|Iaqet-Leqa Selat]]. Its people, about 2,700 of them, cut stone and turquoise for the temples.
 
-A quarry-master's word governs the town, and the cart-road to the valley is its only tie to bread. A collapsed gallery kills a crew in a day, and a delayed grain convoy starves the workings within the month.
+Grain, oil and beer come from the river villages, and the quarry crews pay for this food with part of the stone and turquoise. All of it comes up the single cart-road that links the town to the valley. When a grain convoy runs late, the crews go without food.
 
 ## See Also {#see-also}
 
 [[place-iaqetleqaslt|Iaqet-Leqa Selat]]
-: The selat country that holds it
+: The selat of wells and quarry-roads, whose river villages sell the town its food
 
 [[affiliation-selatiaqetlq|The Selat of Iaqet-Leqa]]
-: The selat that rules it
+: Ruled by a Halzi'a who holds the wells, the quarry-roads and the garrison
 
 [[place-iaqetleqa|Iaqet-Leqa]]
-: The selat capital
+: The garrison seat south of the quarries

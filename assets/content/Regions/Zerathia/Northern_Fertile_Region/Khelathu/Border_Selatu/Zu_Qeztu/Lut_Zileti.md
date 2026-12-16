@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Lut-Zileti** (about 2,800 people) is a stud-estate town in [[place-zuqeztunome|Zu-Qeztu Selat]], a short ride from [[place-zileti|Zileti]] on the canal that waters the pasture. Hay, barley and the estate's own beans feed it, and the stewards sell surplus to the horse-fair.
-
-The estates breed mounts for the chariot corps, and their riders are the selat's first line against raiders. A foal sickness that runs through a stable burns a year's profit in a month.
+**Lut-Zileti** stands on the canal that waters the pasture, a short ride from [[place-zileti|Zileti]] in [[place-zuqeztunome|Zu-Qeztu Selat]]. Mounts for the chariot corps are bred on its stud estates, and the estates' riders are the selat's first line against raiders. Hay, barley and the estates' own beans feed the estate-town's 2,800 or so people. The stewards sell the surplus at the horse-fair. A foal sickness that runs through a stable can cost a year's profit.
 
 ## See Also {#see-also}
 
 [[place-zuqeztunome|Zu-Qeztu]]
-: The selat country that holds it
+: The western horse-country where the irrigated fields give way to pasture
 
 [[affiliation-selatzuqeztu|The Selat of Zu-Qeztu]]
-: The selat that rules it
+: The selat governed by the house of Tha'Ulgau
 
 [[place-zileti|Zileti]]
-: The selat capital
+: Capital of the horse-country, a short ride along the canal
