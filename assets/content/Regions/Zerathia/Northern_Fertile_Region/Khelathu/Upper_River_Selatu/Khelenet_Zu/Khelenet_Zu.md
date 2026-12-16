@@ -33,7 +33,7 @@ The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Khelenet
 
 ## The Present {#present}
 
-After each flood the scribes walk the villages remeasuring the fields, and this year the work is slower and the quarrels longer. A farmer whose field is dry claims a lower render, and the neighbor whose field is wet disputes it. The village headmen come to the assize in numbers, and the courts sit late. The estate-towns pay their render in the sums the courts allow, which are small. The Halzi'a's reports to the capital rest on those rulings, and every remitted render is tribute the throne does not receive.
+After each flood the scribes walk the villages remeasuring the fields, and this year the work is slower and the quarrels longer. A farmer whose field is dry claims a lower render, and the neighbor whose field is wet disputes it. The village headmen come to the assize in numbers, and the courts sit late. The estate-towns pay their render in the sums the courts allow, which are small. The reports [[being-zelegezu2|Zelegezu]], the Halzi'a, sends to the capital rest on those rulings, and every remitted render is tribute the throne does not receive.
 
 ## See Also {#see-also}
 

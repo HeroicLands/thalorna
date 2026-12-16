@@ -129,7 +129,7 @@ Belgen-Zalu uses the [[lore-aukhlthcrncy|Au'Khelathu currency]]. The [[affiliati
 
 ## History {#history}
 
-**The Selat of Belgen-Zalu** is one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Its seat, [[place-belgen|Belgen]], records the same membership ([[place-belgen#history|Belgen's history]]). The Tha'Ulgau house of the border selatu is told in [[affiliation-selatzuqeztu#history|Zu-Qeztu's history]].
+**The Selat of Belgen-Zalu** is one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Its seat, [[place-belgen|Belgen]], tells its own part ([[place-belgen#history|Belgen's history]]). The Tha'Ulgau house of the border selatu is told in [[affiliation-selatzuqeztu#history|Zu-Qeztu's history]].
 
 ## See Also {#see-also}
 

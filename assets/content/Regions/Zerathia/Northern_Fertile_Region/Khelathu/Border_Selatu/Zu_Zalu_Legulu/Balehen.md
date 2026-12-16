@@ -28,13 +28,13 @@ What passes under it is the gold, ivory, ebony and slaves of the southern trade,
 
 ## History {#history}
 
-Balehen is the fortress-capital of [[affiliation-selatzuzllgl|the Selat of Zu-Zalu-Legulu]], one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and the seat of the selat's warden-[[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]].
+The river decides where Balehen stands. Boats from the delta work up to [[place-firstcataract|the First Cataract]] and no farther, so whoever holds the rapids holds the passage between the valley and [[place-cataractcntry|the Cataract Country]] above. No dated event of the king-lists is set at the fortress. The war-temple inside its walls is the great house of [[lore-qeztudty|Qeztu]], the god held to command the cataract, by which the whole southern march measures itself.
 
 ## Current Situation {#present}
 
 Balehen's stores are the frontier's stores. The fortress eats the barley and onions of [[place-zelzalu|Zel-Zalu]], whose terraces stand half-watered after two low floods, and what the terraces cannot give it requisitions, so the town and the garrison are a short step from a quarrel. The tribal embassies that bring tribute up the river-road are fewer, the cattle-peoples beyond the cataract press harder on the border, and the toll-house collects less than the garrison spends.
 
-The court knows what a Halzi'a with a full fortress and a short throne might decide, and the Halzi'a decides nothing in writing. He says that the border war that never quite ends is quiet, and that the quiet costs more than usual.
+The court knows what a Halzi'a with a full fortress and a short throne might decide, and [[being-ankethetwalen|Ankethet Wal'Enraku]], the warden-Halzi'a, decides nothing in writing. He says that the border war that never quite ends is quiet, and that the quiet costs more than usual.
 
 :::secret
 Whatever the Halzi'a has decided about the throne, he has kept it out of writing. What it is, and who in the garrison knows it, is the Game Master's to decide.

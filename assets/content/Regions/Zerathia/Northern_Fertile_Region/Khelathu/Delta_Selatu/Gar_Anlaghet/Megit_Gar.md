@@ -25,11 +25,11 @@ The population is about 14,000, and Megit-Gar is humbler and saltier than the po
 
 ## Politics {#present}
 
-Megit-Gar lives by what a low river does to the fish. The catch comes in later and from farther out, and fewer grain barges come down from the valley, so the barges that carry the city's fish up to [[place-garanlaghet|Gar-Anlaghet]] return with less bread. The city supplies the port with fish and crews and takes the coasting trade the great harbor does not, and it is busy in a year when everyone wants a cheaper way to move cargo. The port it feeds is crowded with factors who are there to sell wheat.
+A low river has thinned the catch and pushed the fishing grounds out, so Megit-Gar's boats land less fish, and land it late. When a loft fails in a bad year, a factor from Gar-Anlaghet buys it. Legezat, whom the other loft-masters already go to with their quarrels and the fishers with their prices, is set on none of them failing. The wheat factors crowding the port want the city's coasting boats and her victualing for runs to ports they do not name.
 
 ## History {#history}
 
-Megit-Gar belongs to [[affiliation-selatgrnlght|the Selat of Gar-Anlaghet]], one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]].
+Megit-Gar's coasting quays are weigh-quays under the rule laid on the delta when the sea-raiders' house closed in 1990 ST (121 BF) ([[lore-seahouse|the Closing of the Sea House]]), and a coasting boat that unloads anywhere else is treated as a smuggler or a raider. Legezat was born in the net-lofts that mend the seines of the delta fleet, took over her mother's loft at twenty-two and bought the two beside it within ten years, and she added victualing for the ships that load at Gar-Anlaghet to the netting.
 
 ## See Also {#see-also}
 

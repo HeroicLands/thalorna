@@ -146,7 +146,7 @@ Gar-Anlaghet uses the [[lore-aukhlthcrncy|Au'Khelathu Currency]], but its harbor
 
 ## History {#history}
 
-**The Selat of Gar-Anlaghet** is one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Its seat, [[place-garanlaghet|Gar-Anlaghet]], records the same membership ([[place-garanlaghet#history|Gar-Anlaghet's history]]). The delta's recorded events are told in the histories of [[affiliation-selatchathu#history|Chathu]] and [[affiliation-selatkhelaga#history|Khelaga]].
+**The Selat of Gar-Anlaghet** is one of [[affiliation-deltaselatu|the Delta Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. Its seat, [[place-garanlaghet|Gar-Anlaghet]], tells its own part ([[place-garanlaghet#history|Gar-Anlaghet's history]]). The delta's recorded events are told in the histories of [[affiliation-selatchathu#history|Chathu]] and [[affiliation-selatkhelaga#history|Khelaga]].
 
 ## Hooks {#hooks}
 

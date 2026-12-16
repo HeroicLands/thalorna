@@ -29,9 +29,7 @@ The road south thins the empire with every league: the villages are fewer and th
 
 ## Politics {#present}
 
-Two low floods reach Belgen as a thinner supply of grain carried upriver from the valley. The Halzi'a reads the figures from the [[affiliation-garhalzi|Gar-Hálzi]] chapter's granary accounts, which tell him how long his forts can hold, and the answer is a short one. He sends a short render north, and late. His letters to the capital explain that a fort without stores is a fort without a garrison, and that the tribal lands to the south watch the patrols.
-
-Under a weak throne he decides, and a throne that cannot keep the river is a throne at a distance. The selat's levies stay in its own forts and most of its taxes stay in its own treasury. The temple estates of Qeztu around the seat feed the garrison's families first.
+Two low floods reach Belgen as shorter stores for a garrison kept at full muster. [[being-zabmehtgarlo|Zabmeht Gar'Loru]], the Halzi'a, does not thin the muster, and the temple estates of Qeztu around the seat feed the garrison's families first, so the townspeople outside the garrison eat after them. The tribal envoys wait in his outer court.
 
 ## Order and Law {#order-and-law}
 
@@ -43,7 +41,11 @@ Belgen lives by grain and by the garrison. The villages and estate-towns of the 
 
 ## History {#history}
 
-Belgen is the capital of [[affiliation-selatbelgnzl|the Selat of Belgen-Zalu]], one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and the seat of the selat's [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]].
+No record dates Belgen's walls or names the Halzi'a who first held them.
+
+:::secret
+When Belgen's walls were raised, which Halzi'a first held them, and how the office came to Zabmeht Gar'Loru's line are the Game Master's to decide.
+:::
 
 ## See Also {#see-also}
 

@@ -33,7 +33,7 @@ The Halzi'a of the selat holds Zileti as a hereditary military governor, from th
 
 ## The Present {#present}
 
-Walk out to the edge of the irrigated fields and the margin has moved: the green stops nearer the river than it did, and the herders have drawn their flocks in behind it. Thin stock stands at the fairs, and the watch feeds its troopers from the same stores that feed the stables. The remounts and foals owed to the chariot corps are late, and the Halzi'a does not say whether the herds can spare them.
+Walk out to the edge of the irrigated fields and the margin has moved: the green stops nearer the river than it did, and the herders have drawn their flocks in behind it. Thin stock stands at the fairs, and the watch feeds its troopers from the same stores that feed the stables. The remounts and foals owed to the chariot corps are late, and [[being-maqithaulgau|Maqi Tha'Ulgau]], the Halzi'a, does not say whether the herds can spare them.
 
 Okharik traders with better western stock come to the town with offers, and his wells are open to their animals. He takes what is offered, as he takes the court's letters, and answers neither side. One sickness in a stable can cost a breeder a year's profit within the month, and a lost stud herd breaks a house in a season.
 

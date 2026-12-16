@@ -33,7 +33,7 @@ The Halzi'a of the selat is a soldier before he is a noble, and he governs from 
 
 ## The Present {#present}
 
-The schools turn out the men who will command the empire's armies, and this year they train them for a throne whose standing is in doubt. Fodder for the chariot horses is short with the valley's grain, and the Halzi'a trims the drill-grounds' rolls before he trims the schools'. He keeps the selat's tax in the selat to pay the instructors.
+The schools turn out the men who will command the empire's armies, and this year they train them for a throne whose standing is in doubt. Fodder for the chariot horses is short with the valley's grain, and [[being-lersaissaaqt|Lersais Sa'Akutu]], the Halzi'a, trims the drill-grounds' rolls before he trims the schools'. He keeps the selat's tax in the selat to pay the instructors.
 
 Every faction at court wants a young officer's loyalty, and the cadets' families write from there. The Halzi'a sees which letters his graduates receive, and he lets them take the posts without saying whose they are. He has heard that Okharik horsemen are being courted, and the officers of his schools hold that riders bred for the saddle serve better than chariots anyway. A breached canal bank in the flood season strands the stores of Yath-Qeztu for a month, and the corps does not wait for the repair.
 

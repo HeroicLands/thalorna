@@ -40,7 +40,7 @@ The Halzi'a of the selat governs from Qelt-Len as a hereditary military governor
 
 Every convoy that ties up at the dock is counted twice, once by the Steward's clerks and once by the quartermasters of the forts who wait on the quay, and the second count is the shorter each season. The granaries are not empty, but the stacks stand lower than the walls were built for, and the carters hired for the road beyond the cataract go out with lighter loads. The garrisons at the cataract see each flood begin before the empire does, so two short rises surprised nobody there.
 
-The Halzi'a's render goes north a season late, with the shortfall written off as stores issued to the forts. His officers hold that a throne which cannot keep the river should keep the garrisons at the cataract fed, and he sends that sentence north only in a form the capital's clerks can read as a request. A lost convoy on the portage road leaves a fort on half rations, and the dry-season raiders know it.
+[[being-kuzlegirazuq|Kuzlegir Azu'Qehetu]], the Halzi'a, sends his render north a season late, with the shortfall written off as stores issued to the forts. His officers hold that a throne which cannot keep the river should keep the garrisons at the cataract fed, and he sends that sentence north only in a form the capital's clerks can read as a request. A lost convoy on the portage road leaves a fort on half rations, and the dry-season raiders know it.
 
 ## See Also {#see-also}
 

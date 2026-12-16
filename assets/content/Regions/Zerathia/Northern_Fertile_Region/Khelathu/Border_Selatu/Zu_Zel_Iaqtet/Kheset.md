@@ -18,7 +18,7 @@ What sets Kheset apart is who does the work. The other camps are worked by miner
 
 ## History {#history}
 
-Kheset is a camp of [[place-zuzeliaqtetnome|Zu-Zel-Iaqtet]], held by [[affiliation-selatzuzlqtt|the Selat of Zu-Zel-Iaqtet]], one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. The selat's seat, [[place-balqu|Balku]], records the same membership ([[place-balqu#history|Balku's history]]), and the selat's own account is in [[affiliation-selatzuzlqtt#history|its history]].
+Kheset is a camp of [[place-zuzeliaqtetnome|Zu-Zel-Iaqtet]], held by [[affiliation-selatzuzlqtt|the Selat of Zu-Zel-Iaqtet]], one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. The selat's seat, [[place-balqu|Balku]], tells its own part ([[place-balqu#history|Balku's history]]), and the selat's own account is in [[affiliation-selatzuzlqtt#history|its history]].
 
 ## What Is There Now {#present}
 

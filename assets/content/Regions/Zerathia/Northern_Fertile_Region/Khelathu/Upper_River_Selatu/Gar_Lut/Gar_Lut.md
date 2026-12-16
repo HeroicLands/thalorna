@@ -19,7 +19,7 @@ data:
 
 ## Overview {#overview}
 
-Gar-Lut, like its selat, is a small, devout place of healing-shrines and herb-gardens. The town of about 4,900 is the capital of [[affiliation-selatgarlut|the Selat of Gar-Lut]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], and its chief temple is the selat's house of the [[affiliation-uznera|Faith of Uzn'era]]. Uzn'era's priestesses and priests heal the sick, and her faith holds that the body is sacred and its needs the goddess's gift.
+Gar-Lut is a town of healing-shrines and herb-gardens, and the sick who come to them are its trade. The town of about 4,900 is the capital of [[affiliation-selatgarlut|the Selat of Gar-Lut]] and the seat of its [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], and its chief temple is the selat's house of the [[affiliation-uznera|Faith of Uzn'era]]. Uzn'era's priestesses and priests heal the sick, and her faith holds that the body is sacred and its needs the goddess's gift.
 
 "Tell me where it hurts," a healer of Uzn'era says to a traveler who has come to Gar-Lut with a fever, "and then tell me what you are holding on to. The goddess teaches that nothing is mended without something being let go, and the cure goes better when you have settled which."
 
@@ -29,11 +29,11 @@ Gar-Lut lives by healing. The chief temple of Uzn'era keeps the shrines and thei
 
 ## Who Rules and Keeps Order {#who-rules}
 
-The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Gar-Lut governs a small, devout selat and has little to do. The Canal-Warden rations the water by turns, and the temple takes its turn first. The priestesses of Uzn'era practice medicine and hold office to the highest, and the temple's word on a sickbed outweighs the Halzi'a's on most things. The danger is in the gardens: the herbs that heal also kill, and a priestess found to have swapped a dose is judged by her own order and then by the Halzi'a's court.
+The [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]] of Gar-Lut governs a small selat and has little to do. The Canal-Warden rations the water by turns. The priestesses of Uzn'era practice medicine and hold office to the highest, and the temple's word on a sickbed outweighs the Halzi'a's on most things. The danger is in the gardens: the herbs that heal also kill, and a priestess found to have swapped a dose is judged by her own order and then by the Halzi'a's court.
 
 ## The Present {#present}
 
-The herb-gardens depend on the canals, and two low floods have shortened the water the Canal-Warden has to ration. The temple of Uzn'era is served first, then the village plots, and the garden-towns trade herbs for grain on worse terms every month. The healers are called to more sickbeds than the herb-gardens can supply, and the shrines buy what they lack from other selatu at the price of the day. The town is orderly, since the selat is small and its people are devout. The selat pays what it owes, which is little, and the render of the Halzi'a, [[being-thulmosis2|Thulmosis]], reports no dispute with [[place-themeasure|The Measure]].
+The herb-gardens depend on the canals, and two low floods have shortened the water the Canal-Warden has to ration. The temple of Uzn'era is served first and the village plots after, so the plot-holders and the healers want the same short water, and the garden-towns trade herbs for grain on worse terms every month. The healers are called to more sickbeds than the herb-gardens can supply, and the shrines buy what they lack from other selatu at the price of the day. The selat pays what it owes, which is little, and the render of the Halzi'a, [[being-thulmosis2|Thulmosis]], reports no dispute with [[place-themeasure|The Measure]].
 
 ## See Also {#see-also}
 

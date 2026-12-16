@@ -19,23 +19,23 @@ data:
 
 ## Overview {#overview}
 
-**Balku** (about 22,000 people) is the capital of [[affiliation-selatzuzlqtt|the empire's Selat of Zu-Zel-Iaqtet]], a fortified hill-city at the mouth of the chief mining district where the desert roads come down out of the hills. The eastern gold is gathered here, weighed and sealed for the long guarded journey to the capital. The hills grow nothing, so the city buys its bread: grain carts from the river villages climb the eastern road to its granaries, under the same escorts that carry the gold down.
+**Balku** (about 22,000 people) is the capital of [[affiliation-selatzuzlqtt|the empire's Selat of Zu-Zel-Iaqtet]] and the seat of [[affiliation-borderselatu|the Border Selatu]], a fortified hill-city at the mouth of the chief mining district where the desert roads come down out of the hills. The eastern gold is gathered here, weighed and sealed for the long guarded journey to the capital. The hills grow nothing, so the city buys its bread: grain carts from the river villages climb the eastern road to its granaries, under the same escorts that carry the gold down.
 
 "Look at the walls and you know what the city is for," a mine overseer tells a newcomer riding in behind a convoy. "They face outward at the desert and inward at the strongroom, and the second is the harder to get past." The great temple of [[lore-psaqarudty|Saq'aru]] the smith presides over a city of mine-captains, smelters, engineers and hard frontier labor.
 
 ## History {#history}
 
-Balku is the capital of [[affiliation-selatzuzlqtt|the Selat of Zu-Zel-Iaqtet]], one of [[affiliation-borderselatu|the Border Selatu]] of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and the seat of the Border Selatu.
+Four years ago [[being-garaumeqesxvi|Meqes XVI]], the Gar-Au, wanted a march-holder who owed her more than he owed his neighbors, and she named [[being-anlaghergrq|Anlagher Gar'Raku]], Halzi'a of [[affiliation-selatiaqetlq|the Selat of Iaqet-Leqa]], Commander of the Marches from among the frontier Halzi'a, to call the ten marches' garrisons and levies together when a raid or a war runs past one selat, and since then the pay of the ten garrisons has passed through his hands.
 
 ## Current Situation {#present}
 
 Balku eats what the valley sends up the eastern road, and two low floods reach it as lighter carts and later ones. The granaries that feed the city and the camps behind it are drawn down, and the mine-captains have raised rations rather than lose their gangs, which shortens the stores further. The smelters are short of fuel and the quarry-roads are hard to hold, so the crown's share of the gold reaches the assay-house short and explained.
 
-The Halzi'a keeps his court here, and so does the Commander of the Marches, so the one officer who could question the weights lives at the next table and does not. The capital asks for tribute and levies in the same letter, and the city answers that the gold is the tribute and the levies are needed on the walls.
+[[being-genrekuletler|Genreku Let'Lerau]], the selat's Halzi'a, keeps his court here, and so does Anlagher as Commander of the Marches, so the one officer who could question the weights lives at the next table and does not. The capital asks for tribute and levies in the same letter, and the city answers that the gold is the tribute and the levies are needed on the walls.
 
 ## The Holder {#holder}
 
-[[affiliation-empireakhlth#titles-and-forms-of-address|The Halzi'a]] of the selat is a hereditary military governor who holds the mines, the smelter-towns and the quarry-roads, and he sits at Balku with his Steward, who keeps the granaries and the corvée. Whoever holds it is a soldier first. Beside him sit the Commander of the Marches, a Halzi'a of another march whom the Gar-Au names to call the ten garrisons together, and the Overseer of the Mines, a Zelar who weighs what the smelters render.
+[[affiliation-empireakhlth#titles-and-forms-of-address|The Halzi'a]] of the selat is a hereditary military governor who holds the mines, the smelter-towns and the quarry-roads, and he sits at Balku with his Steward, who keeps the granaries and the corvée. Whoever holds it is a soldier first. Beside him sits the Overseer of the Mines, a Zelar who weighs what the smelters render.
 
 ## Garrison {#garrison}
 
