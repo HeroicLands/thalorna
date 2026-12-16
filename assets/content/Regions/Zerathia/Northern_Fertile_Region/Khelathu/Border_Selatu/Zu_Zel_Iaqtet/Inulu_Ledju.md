@@ -22,4 +22,4 @@ Inulu-Ledju is a camp of [[place-zuzeliaqtetnome|Zu-Zel-Iaqtet]], held by [[affi
 ## See Also {#see-also}
 
 [[place-zuzeliaqtetnome|Zu-Zel-Iaqtet]]
-: The selat country that holds it
+: The land of the hard-stone quarries that supply the empire's monuments

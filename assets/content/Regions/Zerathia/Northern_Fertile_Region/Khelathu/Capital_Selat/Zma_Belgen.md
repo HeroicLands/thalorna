@@ -26,7 +26,7 @@ Zma-Belgen farms the hinterland of [[place-galezkaraslt|Galezkara Selat]], and i
 ## See Also {#see-also}
 
 [[place-galezkaraslt|Galezkara Selat]]
-: The selat country that holds it
+: Land of the palace and throne, the central bureaucracy and the great temples
 
 [[place-garanlghtslt|Gar-Anlaghet Selat]]
 : The selat of its namesake village

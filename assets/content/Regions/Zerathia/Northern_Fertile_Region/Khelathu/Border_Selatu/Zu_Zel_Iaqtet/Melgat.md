@@ -22,4 +22,4 @@ Melgat is a camp of [[place-zuzeliaqtetnome|Zu-Zel-Iaqtet]], held by [[affiliati
 ## See Also {#see-also}
 
 [[place-zuzeliaqtetnome|Zu-Zel-Iaqtet]]
-: The selat country that holds it
+: Eastern hills where turquoise and other fine stones come from the desert diggings

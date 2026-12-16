@@ -19,12 +19,12 @@ data:
 
 ## Overview {#overview}
 
-Yath-Mulu works the narrow strip of land the river leaves it between floods, and the pilgrim-road to [[place-khelzuret|Khelzuret]] runs close enough that the field edge doubles as a camping ground for passing funerals. In [[place-khelzuretslt|Khelzuret Selat]] a thin harvest is made up by a heavy season of mourners, and the reverse, so no household in Yath-Mulu counts on either alone.
+Yath-Mulu works the narrow strip of land the river leaves it between floods, and the pilgrim-road to [[place-khelzuret|Khelzuret]] runs close enough that the field edge doubles as a camping ground for passing funerals. In [[place-khelzuretslt|Khelzuret Selat]], in a hungry year, the pilgrims arrive fewer and poorer.
 
 ## See Also {#see-also}
 
 [[place-khelzuretslt|Khelzuret Selat]]
-: The selat country that holds it
+: Temple-city and necropolis draw the empire's largest pilgrimage
 
 [[place-khelzuret|Khelzuret]]
-: The temple city of the selat
+: Where the great temples of Weth'ur and Hezmu'iri stand

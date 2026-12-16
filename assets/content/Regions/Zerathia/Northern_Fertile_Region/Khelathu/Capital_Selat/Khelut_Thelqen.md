@@ -26,7 +26,7 @@ data:
 ## See Also {#see-also}
 
 [[place-galezkaraslt|Galezkara Selat]]
-: The selat country that holds it
+: A dense belt of temple-estates and workshop-towns surrounds the capital
 
 [[place-galezkara|Galezkara]]
-: The imperial city
+: The city of the Great Quay, with its docks and warehouses

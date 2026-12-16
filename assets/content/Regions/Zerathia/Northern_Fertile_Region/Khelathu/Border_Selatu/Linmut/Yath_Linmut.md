@@ -20,17 +20,18 @@ data:
 
 ## Overview {#overview}
 
-**Yath-Linmut** (about 5,500 people) is the mainland landing town opposite the river-island fortress of [[place-linmut|Linmut]], in [[place-linmutselat|Linmut Selat]]. Grain and vegetables from the east-bank farms cross to the fortress by ferry, and the garrison's pay and the toll on every boat that stops feed the town.
-
-Ferrymen, toll-clerks and boat-wrights hold the quays. The cataract's current kills a ferry now and then, and the town's livelihood stops the day the garrison closes the river to travelers. It is larger than the fortress it serves because the fortress has room only for the garrison, so the ferry trade lodges on the mainland bank.
+The ferry trade of the island fortress of [[place-linmut|Linmut]] lodges at **Yath-Linmut**, the landing town on the mainland bank, because the island has room only for the garrison. About 5,500 people live in the town, more than in the fortress it serves. It lies in [[place-linmutselat|Linmut Selat]]. Ferrymen, toll-clerks and boat-wrights hold its quays. Grain and vegetables from the east-bank farms cross to the island by ferry, and the garrison's pay and the toll feed the landing.
 
 ## See Also {#see-also}
 
 [[place-linmutselat|Linmut Selat]]
-: The selat country that holds it
+: The land built around one narrow passage on the river
 
 [[affiliation-selatlinmut|The Selat of Linmut]]
-: The selat that rules it
+: The toll-gate selat, the gateway to the south
 
 [[place-linmut|Linmut]]
-: The selat capital
+: The island fortress, where the toll is collected under its walls
+
+[[place-secondcataract|The Second Cataract]]
+: The rapids whose boatmen report the river's stage at the landing

@@ -26,7 +26,7 @@ The village is one of the farm-and-market villages of [[place-galezkaraslt|Galez
 ## See Also {#see-also}
 
 [[place-galezkaraslt|Galezkara Selat]]
-: The selat country that holds it
+: A selat that consumes more than it produces, and is proud of it
 
 [[place-galezkara|Galezkara]]
-: The imperial city
+: Grain from the surrounding farms and the Upper River feeds the capital

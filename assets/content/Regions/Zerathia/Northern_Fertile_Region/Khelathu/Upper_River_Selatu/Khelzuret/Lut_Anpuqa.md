@@ -20,7 +20,7 @@ Lut-Anpuqa stands on the pilgrim-road of [[place-khelzuretslt|Khelzuret Selat]] 
 ## See Also {#see-also}
 
 [[place-khelzuretslt|Khelzuret Selat]]
-: The selat country that holds it
+: The river divides it into the country of the living and the country of the dead
 
 [[place-khelzuret|Khelzuret]]
-: The temple city of the selat
+: Its embalmers and coffin-makers prepare the dead sent from distant selatu

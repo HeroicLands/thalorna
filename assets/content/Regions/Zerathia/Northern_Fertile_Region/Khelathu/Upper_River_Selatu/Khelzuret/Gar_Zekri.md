@@ -24,7 +24,7 @@ Gar-Zekri lies on the east bank of [[place-khelzuretslt|Khelzuret Selat]], on th
 ## See Also {#see-also}
 
 [[place-khelzuretslt|Khelzuret Selat]]
-: The selat country that holds it
+: The east bank holds the temple-city, the pilgrim-road and the farm villages that feed it
 
 [[place-khelzuret|Khelzuret]]
-: The temple city of the selat
+: The great temple-city of the dead, with some 90,000 people

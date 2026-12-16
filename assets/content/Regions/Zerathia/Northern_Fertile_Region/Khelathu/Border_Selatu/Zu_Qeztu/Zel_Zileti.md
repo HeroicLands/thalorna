@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Zileti** (about 3,500 people) is the horse-fair town of [[place-zuqeztunome|Zu-Qeztu Selat]], a half-day west of [[place-zileti|Zileti]]. The river meadows feed its stock, and the barley that the town's breeders buy comes from the valley farms.
-
-Breeders, grooms and army buyers meet here after the spring foaling. Raiders from the western sand drive off herds from the outer pastures, and a lost stud herd ruins a breeder's house in a season.
+After the spring foaling, breeders, grooms and army buyers meet at **Zel-Zileti**, the horse-fair town of [[place-zuqeztunome|Zu-Qeztu Selat]], a half-day west of [[place-zileti|Zileti]]. About 3,500 people live there. The barley the breeders buy comes from the valley farms. Thin stock stands at the fairs, and one sickness in a stable can cost a breeder a year's profit within the month.
 
 ## See Also {#see-also}
 
 [[place-zuqeztunome|Zu-Qeztu]]
-: The selat country that holds it
+: Western grazing country where the empire's irrigated fields give out
 
 [[affiliation-selatzuqeztu|The Selat of Zu-Qeztu]]
-: The selat that rules it
+: The watch against raiders is this selat's work
 
 [[place-zileti|Zileti]]
-: The selat capital
+: Its granaries take the barley the breeders buy from the valley farms

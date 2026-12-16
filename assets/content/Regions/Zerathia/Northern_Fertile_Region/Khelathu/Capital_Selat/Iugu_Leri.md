@@ -26,7 +26,7 @@ Iugu-Leri is one of the scores of villages ringing [[place-galezkara|Galezkara]]
 ## See Also {#see-also}
 
 [[place-galezkaraslt|Galezkara Selat]]
-: The selat country that holds it
+: Scores of market villages lie within half a day's barge ride of the capital
 
 [[place-galezkara|Galezkara]]
-: The imperial city
+: The grain quay, where barges unload

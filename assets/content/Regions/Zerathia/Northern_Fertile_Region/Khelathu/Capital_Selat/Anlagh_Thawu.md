@@ -21,12 +21,12 @@ data:
 
 "A good flood fills the temple's granary first," a farmer of **Anlagh-Thawu** says, standing at the edge of her barley. "Ours is the second filling."
 
-The village stands in the ring of farmland that feeds [[place-galezkara|Galezkara]], within [[place-galezkaraslt|Galezkara Selat]], and it lives by grain. The temples that hold the capital's great estates claim a measure of every field before the village sees the rest. A bad flood here is a temple's shortfall first and a farmer's only after that.
+The village stands in the ring of farmland that feeds [[place-galezkara|Galezkara]], within [[place-galezkaraslt|Galezkara Selat]], and it lives by grain. The temples that hold the capital's great estates claim a measure of every field before the village sees the rest.
 
 ## See Also {#see-also}
 
 [[place-galezkaraslt|Galezkara Selat]]
-: The selat country that holds it
+: Its great temple-complexes own farmland across the whole selat
 
 [[place-galezkara|Galezkara]]
-: The imperial city
+: Home of the temple complexes that define the empire's official doctrine

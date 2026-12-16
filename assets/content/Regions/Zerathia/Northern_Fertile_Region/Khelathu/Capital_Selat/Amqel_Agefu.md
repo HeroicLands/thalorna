@@ -26,7 +26,7 @@ The village sits in [[place-galezkaraslt|Galezkara Selat]], a morning's passage 
 ## See Also {#see-also}
 
 [[place-galezkaraslt|Galezkara Selat]]
-: The selat country that holds it
+: The ring of towns round the capital lives on the barges at the grain quay
 
 [[place-galezkara|Galezkara]]
-: The imperial city
+: A morning's passage downriver, a city of some 450,000 people

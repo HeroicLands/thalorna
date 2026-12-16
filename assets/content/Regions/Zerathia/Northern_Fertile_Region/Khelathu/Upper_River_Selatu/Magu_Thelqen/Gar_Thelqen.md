@@ -28,7 +28,7 @@ Only about 5,200 people live in **Gar-Thelqen**, and half the temple town stands
 : Land of the half-filled temple towns
 
 [[affiliation-selatmaguthn|The Selat of Magu-Thelqen]]
-: Selat that holds Gar-Thelqen's empty avenues
+: Selat whose estates carry the weight the empty city cannot
 
 [[place-maguathen|Magu-Thelqen]]
 : Planned city with too few people for its plan

@@ -26,7 +26,7 @@ Lut-Regit farms the country around [[place-galezkara|Galezkara]], within [[place
 ## See Also {#see-also}
 
 [[place-galezkaraslt|Galezkara Selat]]
-: The selat country that holds it
+: The most populous selat in the empire, with some two and a half million people
 
 [[place-galezkara|Galezkara]]
-: The imperial city
+: Seat of the Gar-Au, by far the largest city in the empire

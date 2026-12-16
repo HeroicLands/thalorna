@@ -22,4 +22,4 @@ Balia-Zalu is a camp of [[place-zuzeliaqtetnome|Zu-Zel-Iaqtet]], held by [[affil
 ## See Also {#see-also}
 
 [[place-zuzeliaqtetnome|Zu-Zel-Iaqtet]]
-: The selat country that holds it
+: Gold and copper come out of its hill-mines

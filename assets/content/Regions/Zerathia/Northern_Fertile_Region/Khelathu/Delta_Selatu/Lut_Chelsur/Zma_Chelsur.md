@@ -20,7 +20,7 @@ data:
 
 ## Overview {#overview}
 
-Hunters of river-beasts go out into the eastern marsh of [[place-lutchelsrslt|Lut-Chelsur Selat]] from the landing at **Zma-Chelsur**. The landing is a boat journey from the capital, [[place-lutchelsur|Lut-Chelsur]]. About 9,700 people live there, more than in the capital. The hides and beast-products the hunters bring in are the selat's render. A cull of the crocodiles, which the cult of the crocodile-god holds sacred, is a religious act, so the selat's governor licenses it. In this low-water year the governor gives the hunters leave to take more than the temple of the crocodile-god allows.
+Hunters of river-beasts go out into the eastern marsh of [[place-lutchelsrslt|Lut-Chelsur Selat]] from the landing at **Zma-Chelsur**. The landing is a boat journey from the capital, [[place-lutchelsur|Lut-Chelsur]]. About 9,700 people live there, more than in the capital. The hides and beast-products the hunters bring in are the selat's render, its tribute. A cull of the crocodiles, which the cult of the crocodile-god holds sacred, is a religious act, so the selat's governor licenses it. In this low-water year the governor gives the hunters leave to take more than the temple of the crocodile-god allows.
 
 ## See Also {#see-also}
 

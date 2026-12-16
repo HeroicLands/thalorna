@@ -24,7 +24,7 @@ Gar-Irezu stands in the marshes of [[place-garanlghtslt|Gar-Anlaghet Selat]], wh
 ## See Also {#see-also}
 
 [[place-garanlghtslt|Gar-Anlaghet Selat]]
-: The selat country that holds it
+: Marshes that yield fish, fowl, salt and papyrus
 
 [[place-garanlaghet|Gar-Anlaghet]]
-: The port city of the selat
+: A city of about 120,000 people, the empire's first port

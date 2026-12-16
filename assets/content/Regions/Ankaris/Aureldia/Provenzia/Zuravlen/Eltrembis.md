@@ -17,8 +17,8 @@ data:
 ---
 
 **Eltrembis** stands where the Zuravlen valley opens toward the plain, and it exists to sell what the
-valley grows. Some fourteen hundred people live there—more in August, very many more during the
-fair—and almost none of them farm.
+valley grows. Some fourteen hundred people live there, more in August and very many more during the
+fair, and almost none of them farm.
 
 It is the seat of **Baron [[being-selvarezrvl|Selvare Zuravel]]**, who holds [[affiliation-brnyzrvln|Zuravlen]] of the
 Earl of [[place-harivrencity|Hárivren]], and through him of the [[affiliation-kngdmprvnz|Crown of Provénzia]], and whose hall stands above the town rather than in it,
@@ -31,13 +31,13 @@ The town's real institution, and the source of Zuravlen's reputation. Every bask
 for sale outside the barony is brought to the **grading table** under the market hall, where sworn
 graders sort it into three marks. Only the first mark may be sold under the Zuravlen name.
 
-The graders are appointed by the baron, hold office for three years, and are forbidden to own orchards—a rule introduced after a scandal three generations ago and observed with varying rigor since. A
+The graders are appointed by the baron, hold office for three years, and are forbidden to own orchards. A
 grader's decision can make or ruin a small holding's year, and every orchardist in the valley has a
 theory about which graders can be reached and how.
 
 ## The Drying Yards
 
-South of the town, on the open ground above the river, stand the great **drying yards**—racks of
+South of the town, on the open ground above the river, stand the great **drying yards**, racks of
 cane trays under low walls, where the halved fruit is laid out in the sun and turned twice a day.
 The yards belong to the baron. Every holding in the barony that lacks a yard of its own must dry its
 crop here and pay a share of it, which is the single largest item of baronial income and the single
@@ -57,7 +57,7 @@ For those eight days Eltrembis is one of the wealthiest small towns in Provénzi
 
 ## The Present {#present}
 
-The yards are emptier than they should be at harvest, and the town knows why. Every fast boat out of [[place-volsather|Volsater]] carries fruit that never comes to the yards, and the baron's steward has begun to ask whether fresh fruit that leaves the barony should pass the grading table first, and pay a share there instead. The orchardists who sell to the boats call that a new tax, and the graders, who hold office for three years and are forbidden to own orchards, are being courted by both sides. A grader who failed a Palnebris consignment last week has had his door marked in the night.
+The yards are emptier than they should be at harvest, and the town knows why. Every fast boat out of [[place-volsather|Volsater]] carries fruit that never comes to the yards, and the baron's steward has begun to ask whether fresh fruit that leaves the barony should pass the grading table first, and pay a share there instead. The orchardists who sell to the boats call that a new tax, and the graders, who hold office for three years and are forbidden to own orchards, are being courted by both sides. A grader failed a Palnebris consignment last week.
 
 ## Notable Features
 

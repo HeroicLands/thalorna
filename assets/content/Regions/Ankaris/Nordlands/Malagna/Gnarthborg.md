@@ -34,7 +34,7 @@ About 565 a Hrafanvar shipwright killed a Grimvar boy in a Gnarthborg shipyard, 
 
 ## The Present {#present}
 
-In winter the shipwrights keep their yards against the [[being-frstwng|frostwings]], with fire-pots along the sheds, sailcloth over every hull on the slip and a watch on the roofs with arrows wrapped in tarred rag. The birds have come in off the sea earlier each winter for several years and stayed into the spring, and snow has fallen out of a clear sky over the yards weeks before it fell anywhere else on the coast.
+In winter the shipwrights keep their yards against the [[being-frstwng|frostwings]], with fire-pots along the sheds, sailcloth over every hull on the slip and a watch on the roofs with arrows wrapped in tarred rag. The birds come in off the northern sea with the first hard frosts and stay until the spring, and snow falls out of a clear sky where they fly.
 
 ## See Also {#see-also}
 

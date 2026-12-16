@@ -19,12 +19,12 @@ data:
 
 ## Overview {#overview}
 
-Gadju-Zechi sits among the marsh-channels of [[place-garanlghtslt|Gar-Anlaghet Selat]], on the same waterways that lead into the delta port of [[place-garanlaghet|Gar-Anlaghet]]. The village lives by net and by ferry, carrying fish and passengers between channels that the harbor itself has no time for. A household here keeps a boat the way a farm village keeps a plow: nothing moves without one, and a family that loses its boat has lost its trade before it has lost anything else.
+Gadju-Zechi sits among the marsh-channels of [[place-garanlghtslt|Gar-Anlaghet Selat]], on the same waterways that lead into the delta port of [[place-garanlaghet|Gar-Anlaghet]]. The village lives by net and by ferry, carrying fish and passengers between channels that the harbor itself has no time for.
 
 ## See Also {#see-also}
 
 [[place-garanlghtslt|Gar-Anlaghet Selat]]
-: The selat country that holds it
+: Behind the port the water goes on for a day's poling in every direction
 
 [[place-garanlaghet|Gar-Anlaghet]]
-: The port city of the selat
+: The harbor city on the westernmost and deepest of the river's mouths

@@ -24,4 +24,4 @@ Lut-Legiru is a small, prosperous farm-and-press village of [[place-gaulegirunom
 ## See Also {#see-also}
 
 [[place-gaulegirunome|Gau-Legiru]]
-: The selat country that holds it
+: Luxury agriculture is the whole of its economy

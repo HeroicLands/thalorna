@@ -18,4 +18,4 @@ data:
 ## See Also {#see-also}
 
 [[place-zuzalulegulunome|Zu-Zalu-Legulu]]
-: The selat country that holds it
+: Where the river breaks into rapids and the desert closes in on both banks

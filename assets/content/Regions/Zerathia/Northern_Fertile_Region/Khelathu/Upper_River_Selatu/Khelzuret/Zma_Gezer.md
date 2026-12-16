@@ -24,7 +24,7 @@ Zma-Gezer stands where the road that carries the dead toward [[place-khelzuret|K
 ## See Also {#see-also}
 
 [[place-khelzuretslt|Khelzuret Selat]]
-: The selat country that holds it
+: Embalming, tomb-building and the pilgrimage trade employ most of its people
 
 [[place-khelzuret|Khelzuret]]
-: The temple city of the selat
+: A city that grows no grain and buys its bread with embalming fees

@@ -20,7 +20,7 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Megit** is a ferry-and-curing town on the westernmost channel of [[place-gezazabuselt|Gezazabu Selat]], on the road that leads toward Bethua. About 9,900 people live there, the same as in the selat capital, [[place-gezazabu|Gezazabu]]. A few wagons of Bethuan grain already come east along the Bethua road, and each pays the Halzi'a's toll at the capital.
+**Zel-Megit** is a ferry-and-curing town on the westernmost channel of [[place-gezazabuselt|Gezazabu Selat]], on the road that leads toward Bethua. About 9,900 people live there, the same as in the selat capital, [[place-gezazabu|Gezazabu]]. A few wagons of Bethuan grain already come east along the Bethua road, and each pays the toll of the [[affiliation-empireakhlth#titles-and-forms-of-address|Halzi'a]], the selat's hereditary governor, at the capital.
 
 ## See Also {#see-also}
 
