@@ -11,6 +11,7 @@ import { WORD_CLASS_BASES, parseWordClass } from "@heroiclands/package-build/eng
 import {
     americanSpelling,
     baselinePath,
+    withoutRetiredGlossClauses,
     withoutRetiredSounds,
     withNameForms,
     withPlainFluency,
@@ -614,6 +615,7 @@ test("the four expanded languages cover the current core inventory with ordinary
 test("original language entries, metadata and prose are retained", () => {
     for (const file of languageFiles) {
         const before = withGuidePairSpellings({ file, ...read(file, fromBaseline(file)) });
+        before.fm = withoutRetiredGlossClauses(before.fm, file);
         before.body = splitFrontmatter(before.raw).body;
         const after = read(file);
         before.fm = withRomanCase(withCaselessNames(before.fm, after.fm, file), file);

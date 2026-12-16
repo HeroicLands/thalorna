@@ -92,7 +92,11 @@ export function beforeEncodingMigration(file, revision = ENCODING_BASELINE) {
     const key = `${revision}:${baselinePath(file, revision)}`;
     if (!historical.has(key)) {
         const raw = execFileSync("git", ["show", key], { encoding: "utf8", maxBuffer: 16000000 });
-        historical.set(key, { file, raw, fm: YAML.parse(splitFrontmatter(raw).yaml) });
+        historical.set(key, {
+            file,
+            raw,
+            fm: withoutRetiredGlossClauses(YAML.parse(splitFrontmatter(raw).yaml), file),
+        });
     }
     return structuredClone(historical.get(key));
 }
@@ -196,7 +200,10 @@ export function inAmericanSpelling(before) {
     return withGuidePairSpellings({
         ...before,
         raw,
-        fm: fromNote ? YAML.parse(splitFrontmatter(raw).yaml) : before.fm,
+        fm:
+            fromNote ?
+                withoutRetiredGlossClauses(YAML.parse(splitFrontmatter(raw).yaml), before.file)
+            :   before.fm,
     });
 }
 /**
@@ -755,7 +762,7 @@ const wordRenames = new Map([
                     form: "ozhmarod",
                     class: "name",
                     field: "Derived words",
-                    gloss: "a tribe: the sons of right order; the strict tribe of Shirvan; `Mihran` is retired",
+                    gloss: "a tribe: the sons of right order; the strict tribe of Shirvan",
                     built: ["ozhmar", "-od"],
                 },
             },
@@ -765,7 +772,7 @@ const wordRenames = new Map([
                     form: "ghishamekh",
                     class: "name",
                     field: "Derived words",
-                    gloss: "fear-bringer: the warrior society of the Ozhmarod; `Zharván` is retired",
+                    gloss: "fear-bringer: the warrior society of the Ozhmarod",
                     built: ["ghisham", "-ekh"],
                 },
             },
@@ -786,7 +793,7 @@ const wordRenames = new Map([
                     form: "burqalod",
                     class: "name",
                     field: "Derived words",
-                    gloss: "a tribe: the sons of the mountain; the keeper-tribe of Mount Burqal; `Khorshad` is retired",
+                    gloss: "a tribe: the sons of the mountain; the keeper-tribe of Mount Burqal",
                     built: ["burqal", "-od"],
                 },
             },
@@ -797,7 +804,7 @@ const wordRenames = new Map([
                     form: "ebozor",
                     class: "name",
                     field: "Derived words",
-                    gloss: "a man's name: father; `Atarpat` is retired",
+                    gloss: "a man's name: father",
                     built: ["eboz", "-or"],
                 },
             },
@@ -808,7 +815,7 @@ const wordRenames = new Map([
                     form: "yotekhor",
                     class: "name",
                     field: "Derived words",
-                    gloss: "a man's name: covenant; the prophet of the Promise; `Mushara` is retired",
+                    gloss: "a man's name: covenant; the prophet of the Promise",
                     built: ["yotekh", "-or"],
                 },
             },
@@ -934,6 +941,29 @@ export function withEntryRewordings(fm, file) {
         if (entry) Object.assign(entry, set);
     }
     return copy;
+}
+
+/** Language notes whose baseline glosses end in a clause saying another spelling is retired. */
+const retiredClauseNotes = ["skill-atarzadilng", "skill-sowideslng", "skill-tellumilng"].map(
+    (address) => notePath(address),
+);
+
+/** The baseline with each gloss stating its meaning alone, as the note now writes it. */
+export function withoutRetiredGlossClauses(fm, file) {
+    if (!retiredClauseNotes.includes(file)) return fm;
+    const strip = (item) => {
+        if (Array.isArray(item)) return item.map(strip);
+        if (!item || typeof item !== "object") return item;
+        return Object.fromEntries(
+            Object.entries(item).map(([key, value]) => [
+                key,
+                key === "gloss" && typeof value === "string" ?
+                    value.replace(/; `[^`]+` is retired$/u, "")
+                :   strip(value),
+            ]),
+        );
+    };
+    return strip(fm);
 }
 
 /** The baseline with each such word replaced by the entry the ruling wrote. */
@@ -1798,7 +1828,10 @@ export function assertEncodingMigrationPreserved(
                                                             withGuideSounds(
                                                                 withEntryRewordings(
                                                                     withWordRenames(
-                                                                        before.fm,
+                                                                        withoutRetiredGlossClauses(
+                                                                            before.fm,
+                                                                            file,
+                                                                        ),
                                                                         file,
                                                                     ),
                                                                     file,

@@ -7,7 +7,7 @@
             "form": "shekhul",
             "class": "name",
             "field": "Derived words",
-            "gloss": "elder of the flame: the senior priest of a major fire-temple; `Mobad` is retired",
+            "gloss": "elder of the flame: the senior priest of a major fire-temple",
             "built": ["shekhul", "sighot"]
         },
         "sourceIndex": 37,
@@ -87,7 +87,7 @@
             "form": "zhudek",
             "class": "name",
             "field": "Derived words",
-            "gloss": "judge: the leader acclaimed in a crisis; `Dukhen` is retired",
+            "gloss": "judge: the leader acclaimed in a crisis",
             "built": ["zhudek"]
         },
         "sourceIndex": 8,
@@ -103,7 +103,7 @@
             "entry": {
                 "name": "zhudek",
                 "tongue": "atarzadi",
-                "gloss": "judge: the leader acclaimed in a crisis; `Dukhen` is retired",
+                "gloss": "judge: the leader acclaimed in a crisis",
                 "built": ["zhudek"]
             }
         },

@@ -9,6 +9,7 @@ import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics"
 import { dictionaryAndTermRows } from "@heroiclands/package-build/engine/dictionary-rows";
 import { openNotesDatabase } from "@heroiclands/package-build/engine/sql-tables";
 import { pieceGlosses } from "@heroiclands/package-build/engine/word-rows";
+import { withoutRetiredGlossClauses } from "./encoding-preservation.mjs";
 import { withGuidePairSpellings } from "./guide-pair-preservation.mjs";
 import { notePath } from "./note-index.mjs";
 
@@ -90,7 +91,10 @@ for (const address of ["skill-sowideslng", "skill-tellumilng"]) {
     const original = read(execFileSync("git", ["show", source], { encoding: "utf8" }));
     const before = {
         ...original,
-        fm: withGuidePairSpellings({ file, fm: original.fm, raw: "" }).fm,
+        fm: withoutRetiredGlossClauses(
+            withGuidePairSpellings({ file, fm: original.fm, raw: "" }).fm,
+            file,
+        ),
     };
     const after = read(fs.readFileSync(file, "utf8"));
     const oldData = {

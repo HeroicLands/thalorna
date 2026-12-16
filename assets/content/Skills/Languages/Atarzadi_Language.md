@@ -271,7 +271,7 @@ data:
     - form: zhoqarod
       class: name
       field: Derived words
-      gloss: "a tribe: the sons of war; the largest tribe, the war-tribe; `Bahram` is retired"
+      gloss: "a tribe: the sons of war; the largest tribe, the war-tribe"
       built: [zhoqar, -od]
     - form: homzelun
       class: name
@@ -307,7 +307,7 @@ data:
     - form: qemburor
       class: name
       field: Derived words
-      gloss: "a man's name: wall; `Darius` is retired"
+      gloss: "a man's name: wall"
       built: [qembur, -or]
     - form: gholutod
       class: name
@@ -317,117 +317,117 @@ data:
     - form: teghumod
       class: name
       field: Derived words
-      gloss: "a tribe: the sons of trade; the merchant-tribe of Ashkarad; `Ardashír` is retired"
+      gloss: "a tribe: the sons of trade; the merchant-tribe of Ashkarad"
       built: [teghum, -od]
     - form: burqalod
       class: name
       field: Derived words
-      gloss: "a tribe: the sons of the mountain; the keeper-tribe of Mount Burqal; `Khorshad` is retired"
+      gloss: "a tribe: the sons of the mountain; the keeper-tribe of Mount Burqal"
       built: [burqal, -od]
     - form: tozhirod
       class: name
       field: Derived words
-      gloss: "a tribe: the sons of the law; the scholar-tribe of Kethramír; `Zarvan` is retired"
+      gloss: "a tribe: the sons of the law; the scholar-tribe of Kethramír"
       built: [tozhir, -od]
     - form: ozhmarod
       class: name
       field: Derived words
-      gloss: "a tribe: the sons of right order; the strict tribe of Shirvan; `Mihran` is retired"
+      gloss: "a tribe: the sons of right order; the strict tribe of Shirvan"
       built: [ozhmar, -od]
     - form: kelumod
       class: name
       field: Derived words
-      gloss: "a tribe: the sons of the sheep; `Vaspur` is retired"
+      gloss: "a tribe: the sons of the sheep"
       built: [kelum, -od]
     - form: zhimelod
       class: name
       field: Derived words
-      gloss: "a tribe: the sons of the goat; `Savash` is retired"
+      gloss: "a tribe: the sons of the goat"
       built: [zhimel, -od]
     - form: hozhirod
       class: name
       field: Derived words
-      gloss: "a tribe: the sons of the date palm; `Yazdanbar` is retired"
+      gloss: "a tribe: the sons of the date palm"
       built: [hozhir, -od]
     - form: noghezod
       class: name
       field: Derived words
-      gloss: "a tribe: the sons of the herd; `Parmida` is retired"
+      gloss: "a tribe: the sons of the herd"
       built: [noghez, -od]
     - form: bizhunod
       class: name
       field: Derived words
-      gloss: "a tribe: the sons of the spear; `Darvaz` is retired"
+      gloss: "a tribe: the sons of the spear"
       built: [bizhun, -od]
     - form: ghuzolod
       class: name
       field: Derived words
-      gloss: "a tribe: the sons of the dog; `Ardvi` is retired"
+      gloss: "a tribe: the sons of the dog"
       built: [ghuzol, -od]
     - form: ebozor
       class: name
       field: Derived words
-      gloss: "a man's name: father; `Atarpat` is retired"
+      gloss: "a man's name: father"
       built: [eboz, -or]
     - form: yotekhor
       class: name
       field: Derived words
-      gloss: "a man's name: covenant; the prophet of the Promise; `Mushara` is retired"
+      gloss: "a man's name: covenant; the prophet of the Promise"
       built: [yotekh, -or]
     - form: nozhikor
       class: name
       field: Derived words
-      gloss: "a man's name: victory; the Zhudek of the Conquest; `Yáhoshí` is retired"
+      gloss: "a man's name: victory; the Zhudek of the Conquest"
       built: [nozhik, -or]
     - form: sighotor
       class: name
       field: Derived words
-      gloss: "a man's name: elder; the Toqel, son of Nozhikor; `Aspansár` is retired"
+      gloss: "a man's name: elder; the Toqel, son of Nozhikor"
       built: [sighot, -or]
     - form: khemozor
       class: name
       field: Derived words
-      gloss: "a man's name: sword; the Rezhul of the Zhoqarod; `Yázdarmid` is retired"
+      gloss: "a man's name: sword; the Rezhul of the Zhoqarod"
       built: [khemoz, -or]
     - form: tulqenor
       class: name
       field: Derived words
-      gloss: "a man's name: shield; the war-leader exiled for reaching for a crown; `Artáz` is retired"
+      gloss: "a man's name: shield; the war-leader exiled for reaching for a crown"
       built: [tulqen, -or]
     - form: zelumor
       class: name
       field: Derived words
-      gloss: "a man's name: freedom; the renegade merchant-prince in Amradad; `Parviz` is retired"
+      gloss: "a man's name: freedom; the renegade merchant-prince in Amradad"
       built: [zelum, -or]
     - form: aqeshat
       class: name
       field: Derived words
-      gloss: "a woman's name: dawn; the young prophet; `Hana` is retired"
+      gloss: "a woman's name: dawn; the young prophet"
       built: [aqesh, -at]
     - form: khemozekh
       class: name
       field: Derived words
-      gloss: "sword-bearer: the warrior society of the Zhoqarod; `Sardá` is retired"
+      gloss: "sword-bearer: the warrior society of the Zhoqarod"
       built: [khemoz, -ekh]
     - form: tulqenekh
       class: name
       field: Derived words
-      gloss: "shield-bearer: the warrior society of the Burqalod; `Armán` is retired"
+      gloss: "shield-bearer: the warrior society of the Burqalod"
       built: [tulqen, -ekh]
     - form: ghishamekh
       class: name
       field: Derived words
-      gloss: "fear-bringer: the warrior society of the Ozhmarod; `Zharván` is retired"
+      gloss: "fear-bringer: the warrior society of the Ozhmarod"
       built: [ghisham, -ekh]
     - form: roqeshekh
       class: name
       field: Derived words
-      gloss: "ash-keeper: the Fire-Keeper, the first rung of the Ashaian priesthood; `Athravan` is retired"
+      gloss: "ash-keeper: the Fire-Keeper, the first rung of the Ashaian priesthood"
       built: [roqesh, -ekh]
     - form: delkoshekh
       class: name
       field: Derived words
-      gloss: "word-bearer: the teacher-priest, the working Ashaian priesthood; `Herbad` is retired"
+      gloss: "word-bearer: the teacher-priest, the working Ashaian priesthood"
       built: [delkosh, -ekh]
     - form: shekhulukhem
       class: name
@@ -4553,7 +4553,7 @@ data:
     - form: mozhelurbek
       class: name
       field: Derived words
-      gloss: "the bridge of the dead: the bridge every soul crosses after death, wide for the righteous and a razor's edge for the wicked; `Chinvat` is retired"
+      gloss: "the bridge of the dead: the bridge every soul crosses after death, wide for the righteous and a razor's edge for the wicked"
       built: [mozhel, lurbek]
     - {form: lurbek, class: n, field: Everyday speech, gloss: bridge, built: [lurbek]}
     - form: ozhmar
@@ -4590,7 +4590,7 @@ data:
     - {name: Unconsuming Flame, tongue: translation}
     - name: zhudek
       tongue: atarzadi
-      gloss: "judge: the leader acclaimed in a crisis; `Dukhen` is retired"
+      gloss: "judge: the leader acclaimed in a crisis"
       built: [zhudek]
     - name: rezhul
       tongue: atarzadi
@@ -4598,11 +4598,11 @@ data:
       built: [rezhul]
     - name: ozhmar
       tongue: atarzadi
-      gloss: "truth, right order: the principle the Ashaian faith serves; `Asha` is retired"
+      gloss: "truth, right order: the principle the Ashaian faith serves"
       built: [ozhmar]
     - name: ghuzdak
       tongue: atarzadi
-      gloss: "the lie, disorder: the principle the Ashaian faith opposes; `Druj` is retired"
+      gloss: "the lie, disorder: the principle the Ashaian faith opposes"
       built: [ghuzdak]
     - {name: yudeshez, tongue: atarzadi, built: [yudesh, -ez], gloss: "the holding of the toll"}
     - name: hozhirez
@@ -4632,6 +4632,37 @@ data:
     - form: Beit-Shofár
       instead: Toqelez
       why: Earth words; the seat is named for the Keeper it holds
+    - {form: Bahram, instead: Zhoqarod, why: an Earth name}
+    - {form: Darius, instead: Qemburor, why: an Earth name}
+    - {form: Ardashír, instead: Teghumod, why: an Earth name}
+    - {form: Khorshad, instead: Burqalod, why: an Earth name}
+    - {form: Zarvan, instead: Tozhirod, why: an Earth name}
+    - {form: Mihran, instead: Ozhmarod, why: an Earth name}
+    - {form: Vaspur, instead: Kelumod, why: an Earth name}
+    - {form: Savash, instead: Zhimelod, why: an Earth name}
+    - {form: Yazdanbar, instead: Hozhirod, why: an Earth name}
+    - {form: Parmida, instead: Noghezod, why: an Earth name}
+    - {form: Darvaz, instead: Bizhunod, why: an Earth name}
+    - {form: Ardvi, instead: Ghuzolod, why: an Earth name}
+    - {form: Atarpat, instead: Ebozor, why: an Earth name}
+    - {form: Mushara, instead: Yotekhor, why: an Earth name}
+    - {form: Yáhoshí, instead: Nozhikor, why: an Earth name}
+    - {form: Aspansár, instead: Sighotor, why: an Earth name}
+    - {form: Yázdarmid, instead: Khemozor, why: an Earth name}
+    - {form: Artáz, instead: Tulqenor, why: an Earth name}
+    - {form: Parviz, instead: Zelumor, why: an Earth name}
+    - {form: Hana, instead: Aqeshat, why: an Earth name}
+    - {form: Sardá, instead: Khemozekh, why: an Earth word}
+    - {form: Armán, instead: Tulqenekh, why: an Earth word}
+    - {form: Zharván, instead: Ghishamekh, why: an Earth word}
+    - {form: Athravan, instead: Roqeshekh, why: an Earth word}
+    - {form: Herbad, instead: Delkoshekh, why: an Earth word}
+    - {form: Mobad, instead: Shekhul, why: an Earth word}
+    - {form: Mobadate, instead: Shekhulukhem, why: an Earth word}
+    - {form: Chinvat, instead: Mozhelurbek, why: an Earth word}
+    - {form: Dukhen, instead: Zhudek, why: an Earth word}
+    - {form: Asha, instead: Ozhmar, why: an Earth word}
+    - {form: Druj, instead: Ghuzdak, why: an Earth word}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

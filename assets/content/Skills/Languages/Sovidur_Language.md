@@ -469,7 +469,7 @@ data:
     - form: kesukyemok
       class: name
       field: Derived words
-      gloss: "a man's name: eagle-oath; a shaman of the Jobizur; `Darius` is retired"
+      gloss: "a man's name: eagle-oath; a shaman of the Jobizur"
       built: [kesuk, yemok]
     - form: khuvankenod
       class: name
@@ -7449,6 +7449,7 @@ data:
     - {form: zütin, instead: zutin, why: "respelled with plain o and u"}
     - {form: chüris, instead: churis, why: "respelled with plain o and u"}
     - {form: Khazryn, instead: Khazrin, why: respelled to Pronouncing Thalorna}
+    - {form: Darius, instead: Kesukyemok, why: an Earth name}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

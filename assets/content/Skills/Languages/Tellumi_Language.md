@@ -471,7 +471,7 @@ data:
     - form: vurinkarvem
       class: name
       field: Derived words
-      gloss: "holy stone: the cliff over the great spring of Shirvan; `Moravar` is retired"
+      gloss: "holy stone: the cliff over the great spring of Shirvan"
       built: [vurin, karvem]
     - form: nivuntarlim
       class: name
@@ -6614,19 +6614,19 @@ data:
       tongue: tellumi
       kind: place
       built: [vurdish]
-      gloss: "the pass: the passages in the Grazian north face; `Gurdi` is retired"
+      gloss: "the pass: the passages in the Grazian north face"
     - name: The Way Down
       tongue: gloss
       built: [vurdish]
-      gloss: "the pass: the passages in the Grazian north face; `Gurdi` is retired"
+      gloss: "the pass: the passages in the Grazian north face"
     - name: Ruins and Labyrinths of the Grazian Mountains
       tongue: gloss
       built: [vurdish]
-      gloss: "the pass: the passages in the Grazian north face; `Gurdi` is retired"
+      gloss: "the pass: the passages in the Grazian north face"
     - name: The Forgotten Caverns
       tongue: gloss
       built: [vurdish]
-      gloss: "the pass: the passages in the Grazian north face; `Gurdi` is retired"
+      gloss: "the pass: the passages in the Grazian north face"
     - {name: The League of Princely Houses, tongue: gloss}
     - {name: The Desert Mystic, tongue: gloss}
     - {name: The Flame-born, tongue: gloss}
@@ -6811,6 +6811,8 @@ data:
     - {form: Parván, instead: Hemvanai, why: an Earth given name}
     - {form: Vahram, instead: Nartemai, why: an Earth given name}
     - {form: Khazryn, instead: Khazrin, why: respelled to Pronouncing Thalorna}
+    - {form: Moravar, instead: Vurinkarvem, why: an Earth name}
+    - {form: Gurdi, instead: Vurdish, why: an Earth name}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"
