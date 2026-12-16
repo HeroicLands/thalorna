@@ -1,6 +1,6 @@
 ---
 shortcode: knarvik
-name: {full: Knarvík}
+name: {full: Knarvík, demonym: Knarvíkian}
 type: place
 subType: settlement
 description: "Harbor Town"

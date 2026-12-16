@@ -1,6 +1,6 @@
 ---
 shortcode: hnarvdal
-name: {full: Hnarvdal}
+name: {full: Hnarvdal, demonym: Hnarvdalian}
 type: place
 subType: settlement
 description: "Valley Settlement"

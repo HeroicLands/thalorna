@@ -1,6 +1,6 @@
 ---
 shortcode: malstead
-name: {full: Málstead}
+name: {full: Málstead, demonym: Málsteadian}
 type: place
 subType: settlement
 description: "Town"

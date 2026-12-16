@@ -1,6 +1,6 @@
 ---
 shortcode: snarvfjord
-name: {full: Snarvfjord}
+name: {full: Snarvfjord, demonym: Snarvfjordian}
 type: place
 subType: settlement
 description: "A fjord seat of the Nordlands under Jarl Glarvthann Skyreader, who decides nothing of weight without his counselor Nalthorv Firstword, as Jarl Hvurnvir of the songs decided nothing without Hnirmil the Wise."

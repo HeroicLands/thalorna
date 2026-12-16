@@ -1,6 +1,6 @@
 ---
 shortcode: dvalgheim
-name: {full: Dvalgheim}
+name: {full: Dvalgheim, demonym: Dvalgheimian}
 type: place
 subType: settlement
 description: "Settlement"

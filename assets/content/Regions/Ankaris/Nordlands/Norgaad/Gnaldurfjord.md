@@ -1,6 +1,6 @@
 ---
 shortcode: gnaldurfjord
-name: {full: Gnaldurfjord}
+name: {full: Gnaldurfjord, demonym: Gnaldurfjordian}
 type: place
 subType: settlement
 description: "Remote Fjord Village"

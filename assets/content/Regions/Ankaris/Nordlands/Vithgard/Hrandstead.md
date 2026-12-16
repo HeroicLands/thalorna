@@ -1,6 +1,6 @@
 ---
 shortcode: hrandstead
-name: {full: Hrandstead}
+name: {full: Hrandstead, demonym: Hrandsteadian}
 type: place
 subType: settlement
 description: "Fortified Settlement / Regional Capital"

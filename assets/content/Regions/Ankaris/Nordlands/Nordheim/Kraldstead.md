@@ -1,6 +1,6 @@
 ---
 shortcode: kraldstead
-name: {full: Kraldstead}
+name: {full: Kraldstead, demonym: Kraldsteadian}
 type: place
 subType: settlement
 description: "Trading Post"

@@ -1,6 +1,6 @@
 ---
 shortcode: vrathavan
-name: {full: Vrathavan}
+name: {full: Vrathavan, demonym: Vrathavanian}
 type: place
 subType: settlement
 description: "Fortified Harbor Town"

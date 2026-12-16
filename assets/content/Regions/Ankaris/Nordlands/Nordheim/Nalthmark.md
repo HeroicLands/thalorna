@@ -1,6 +1,6 @@
 ---
 shortcode: nalthmark
-name: {full: Nalthmark}
+name: {full: Nalthmark, demonym: Nalthmarkian}
 type: place
 subType: settlement
 description: "Border Settlement"

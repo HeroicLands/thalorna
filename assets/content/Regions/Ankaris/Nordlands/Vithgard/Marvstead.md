@@ -1,6 +1,6 @@
 ---
 shortcode: marvstead
-name: {full: Marvstead}
+name: {full: Marvstead, demonym: Marvsteadian}
 type: place
 subType: settlement
 description: "Town"

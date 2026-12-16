@@ -1,6 +1,6 @@
 ---
 shortcode: hvulgdal
-name: {full: Hvulgdal}
+name: {full: Hvulgdal, demonym: Hvulgdalian}
 type: place
 subType: settlement
 description: "A farming dale of the Nordlands under Jarl Hlaskinda, whose harvests her steward Flirnorv Seedkeeper manages on her authority."

@@ -1,6 +1,6 @@
 ---
 shortcode: kruldheim
-name: {full: Kruldheim}
+name: {full: Kruldheim, demonym: Kruldheimian}
 type: place
 subType: settlement
 description: "The Nordlands settlement where the Nordmen buy thralls."

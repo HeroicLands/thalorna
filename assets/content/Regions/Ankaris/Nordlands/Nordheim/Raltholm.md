@@ -1,6 +1,6 @@
 ---
 shortcode: raltholm
-name: {full: Raltholm}
+name: {full: Raltholm, demonym: Raltholmian}
 type: place
 subType: settlement
 description: "Town"

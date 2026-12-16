@@ -1,6 +1,6 @@
 ---
 shortcode: dvarnvik
-name: {full: Dvarnvík}
+name: {full: Dvarnvík, demonym: Dvarnvíkian}
 type: place
 subType: settlement
 description: "Port Town"

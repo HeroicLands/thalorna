@@ -1,6 +1,6 @@
 ---
 shortcode: hvalgvik
-name: {full: Hvalgvík}
+name: {full: Hvalgvík, demonym: Hvalgvíkian}
 type: place
 subType: settlement
 description: "Coastal Village"

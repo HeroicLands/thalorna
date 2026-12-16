@@ -1,6 +1,6 @@
 ---
 shortcode: ralthvik
-name: {full: Ralthvík}
+name: {full: Ralthvík, demonym: Ralthvíkian}
 type: place
 subType: settlement
 description: "A Nordlands fishing village that Skalforv Thunderstrike saved from sea raiders in the songs, and whose households keep the widow's keel fitted for a just quarrel against them."

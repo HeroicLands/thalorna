@@ -1,6 +1,6 @@
 ---
 shortcode: asgarthul
-name: {full: Asgarthul}
+name: {full: Asgarthul, demonym: Asgarthulian}
 type: place
 subType: settlement
 description: "Market Town / Seat of Local Nobility"

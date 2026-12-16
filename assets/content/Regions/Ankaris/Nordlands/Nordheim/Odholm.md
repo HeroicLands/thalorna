@@ -1,6 +1,6 @@
 ---
 shortcode: odholm
-name: {full: Odholm}
+name: {full: Odholm, demonym: Odholmian}
 type: place
 subType: settlement
 description: "Religious/Strategic Settlement"

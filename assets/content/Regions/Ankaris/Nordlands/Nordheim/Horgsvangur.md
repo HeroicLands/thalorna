@@ -1,6 +1,6 @@
 ---
 shortcode: horgsvangur
-name: {full: Horgsvangur}
+name: {full: Horgsvangur, demonym: Horgsvangurian}
 type: place
 subType: settlement
 description: "Ritual Site / Ancient Settlement"

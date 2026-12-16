@@ -1,6 +1,6 @@
 ---
 shortcode: tvarnmark
-name: {full: Tvarnmark}
+name: {full: Tvarnmark, demonym: Tvarnmarkian}
 type: place
 subType: settlement
 description: "Inland Trade Town"

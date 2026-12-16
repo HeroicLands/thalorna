@@ -1,6 +1,6 @@
 ---
 shortcode: thraldfjord
-name: {full: Thraldfjord}
+name: {full: Thraldfjord, demonym: Thraldfjordian}
 type: place
 subType: settlement
 description: "Fishing Village"

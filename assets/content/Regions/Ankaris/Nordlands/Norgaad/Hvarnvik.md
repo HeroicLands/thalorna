@@ -1,6 +1,6 @@
 ---
 shortcode: hvarnvik
-name: {full: Hvarnvík}
+name: {full: Hvarnvík, demonym: Hvarnvíkian}
 type: place
 subType: settlement
 description: "Coastal Village"

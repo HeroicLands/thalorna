@@ -1,6 +1,6 @@
 ---
 shortcode: knalthstead
-name: {full: Knalthstead}
+name: {full: Knalthstead, demonym: Knalthsteadian}
 type: place
 subType: settlement
 description: "Fortified Town"

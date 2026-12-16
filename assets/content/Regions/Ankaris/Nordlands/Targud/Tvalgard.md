@@ -1,6 +1,6 @@
 ---
 shortcode: tvalgard
-name: {full: Tvalgard}
+name: {full: Tvalgard, demonym: Tvalgardian}
 type: place
 subType: settlement
 description: "Town"

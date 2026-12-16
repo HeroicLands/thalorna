@@ -1,6 +1,6 @@
 ---
 shortcode: gnarthborg
-name: {full: Gnarthborg}
+name: {full: Gnarthborg, demonym: Gnarthborgian}
 type: place
 subType: settlement
 description: "Fortified Town"

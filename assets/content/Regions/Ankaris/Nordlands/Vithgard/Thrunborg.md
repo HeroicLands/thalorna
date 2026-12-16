@@ -1,6 +1,6 @@
 ---
 shortcode: thrunborg
-name: {full: Thrunborg}
+name: {full: Thrunborg, demonym: Thrunborgian}
 type: place
 subType: settlement
 description: "Fortified Town / Capital"

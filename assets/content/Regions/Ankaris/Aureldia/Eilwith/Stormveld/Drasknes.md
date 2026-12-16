@@ -1,6 +1,6 @@
 ---
 shortcode: drasknes
-name: {full: Drasknes}
+name: {full: Drasknes, demonym: Drasknesian}
 type: place
 subType: settlement
 description: "The one harbor of the Nordfells, a jarl's hall on a beacon headland on Stormveld's northern coast, living on the coasters who put in there rather than at Stormveil."

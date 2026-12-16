@@ -1,6 +1,6 @@
 ---
 shortcode: glarvey
-name: {full: Glarvei}
+name: {full: Glarvei, demonym: Glarvein}
 type: place
 subType: settlement
 description: "An island holding of Malagna, seat of the Hersvald of Glarvei, whose halls are thatched by a Hvalgvík thatcher."

@@ -1,6 +1,6 @@
 ---
 shortcode: skraldborg
-name: {full: Skraldborg}
+name: {full: Skraldborg, demonym: Skraldborgian}
 type: place
 subType: settlement
 description: "Hill Fort"

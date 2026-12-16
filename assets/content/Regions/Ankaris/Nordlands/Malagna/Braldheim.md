@@ -1,6 +1,6 @@
 ---
 shortcode: braldheim
-name: {full: Braldheim}
+name: {full: Braldheim, demonym: Braldheimian}
 type: place
 subType: settlement
 description: "Settlement"

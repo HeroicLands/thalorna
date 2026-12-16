@@ -1,6 +1,6 @@
 ---
 shortcode: vuldstead
-name: {full: Vuldstead}
+name: {full: Vuldstead, demonym: Vuldsteadian}
 type: place
 subType: settlement
 description: "A jarl's hall-town on the western edge of the Stormplein, where Stormveld's grain land runs up to the Peshtar forest and the jarldom's steadings stand armed against the tribes."

@@ -1,6 +1,6 @@
 ---
 shortcode: flarnbrekka
-name: {full: Flarnbrekka}
+name: {full: Flarnbrekka, demonym: Flarnbrekkan}
 type: place
 subType: settlement
 description: "Mountain Settlement"
