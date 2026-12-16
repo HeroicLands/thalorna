@@ -873,12 +873,12 @@ function countOf(text) {
 /**
  * Split a `stated.text` into the date a calendar reads and the years to count
  * back from it. A text may carry what a bare year cannot: an `about`, a range
- * (`from 439 to 450 AF`, whose first year is the event's `when`), a season
+ * (`from 439 to 450 AF`, whose first year is the event's `when` and whose last year is its `until`), a season
  * (`the spring of 235 AF`) or a reign length (`twenty-three years reigned in
  * 640 AF`, which begins that many years before its last year).
  *
  * @param {string} text - The authored `stated.text`.
- * @returns {{read: string, back: number}} The text to parse and the years to subtract.
+ * @returns {{read: string, back: number, end: string|null}} The text to parse, the years to subtract, and a range's last year with its era, or null.
  */
 export function statedReading(text) {
     let read = String(text).trim();
@@ -890,9 +890,13 @@ export function statedReading(text) {
     }
     read = read.replace(/^(?:(?:from|about)\s+)+/iu, "");
     read = read.replace(/^the\s+(?:spring|summer|autumn|winter)\s+of\s+/iu, "");
-    const range = /^(\d+)\s+to\s+(?:about\s+)?\d+\s+(\S+)$/iu.exec(read);
-    if (range) read = `${range[1]} ${range[2]}`;
-    return { read, back };
+    let end = null;
+    const range = /^(\d+)\s+to\s+(?:about\s+)?(\d+)\s+(\S+)$/iu.exec(read);
+    if (range) {
+        read = `${range[1]} ${range[3]}`;
+        end = `${range[2]} ${range[3]}`;
+    }
+    return { read, back, end };
 }
 
 /** The axis year of an authored date, through package-build's parser. */
@@ -987,12 +991,9 @@ export function check({ history, calendars, world = [], prose = [], present }) {
                     `stated-calendar-resolves: \`${calendar}\` names no calendar note`,
                 );
             } else if (/\d/u.test(String(row.stated.text ?? "")) && when !== null) {
-                const { read, back } = statedReading(row.stated.text);
+                const { read, back, end } = statedReading(row.stated.text);
                 const stated = axisYear(`datefrom ${calendar} ${read}`, context);
-                if (stated.year != null && back > 0) {
-                    stated.year -= back;
-                    if (stated.year <= 0 && stated.year + back > 0) stated.year -= 1;
-                }
+                if (stated.year != null) stated.year -= back;
                 const given = axisYear(String(row.when).replace(/^~\s*/u, ""), context);
                 if (stated.error) {
                     report(
@@ -1006,6 +1007,29 @@ export function check({ history, calendars, world = [], prose = [], present }) {
                         at("when"),
                         `stated-agrees: "${row.stated.text}" in ${calendar} is not the year \`when: ${row.when}\` gives`,
                     );
+                } else if (end !== null) {
+                    const last = axisYear(`datefrom ${calendar} ${end}`, context);
+                    const closing =
+                        row.until === undefined ?
+                            null
+                        :   axisYear(String(row.until).replace(/^~\s*/u, ""), context);
+                    if (last.error) {
+                        report(
+                            note,
+                            at("stated", "text"),
+                            `stated-agrees: the end of "${row.stated.text}" does not read as a date in ${calendar}: ${last.error}`,
+                        );
+                    } else if (
+                        closing === null ? last.year < stated.year : last.year !== closing.year
+                    ) {
+                        report(
+                            note,
+                            at(closing === null ? "stated" : "until"),
+                            closing === null ?
+                                `stated-agrees: "${row.stated.text}" in ${calendar} ends before it begins`
+                            :   `stated-agrees: "${row.stated.text}" in ${calendar} does not end in the year \`until: ${row.until}\` gives`,
+                        );
+                    }
                 }
             }
         }

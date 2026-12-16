@@ -155,16 +155,73 @@ test("stated-agrees: a range or a reign length that reads as another year is fou
     }
 });
 
+const COMMON = {
+    file: "Common.md",
+    fm: {
+        shortcode: "commontest",
+        type: "lore",
+        subType: "calendar",
+        data: {
+            epoch: "1.1",
+            months: [{ name: "Long", days: 365 }],
+            eras: [
+                { shortcode: "bf", name: "Before the Founding", abbreviation: "BF", start: null },
+                { shortcode: "af", name: "After the Founding", abbreviation: "AF", start: 1 },
+            ],
+            formats: { std: "D MMMM Y GGG" },
+        },
+    },
+};
+
+function runCommon(when, stated, until) {
+    const row = { when, stated: { calendar: "commontest", text: stated } };
+    if (until !== undefined) row.until = until;
+    return check({ history: [note("span", [row])], calendars: [COMMON], world: [WORLD] });
+}
+
+test("stated-agrees: a reign length that crosses the year zero lands on the right year", () => {
+    for (const [text, right, wrong] of [
+        ["one year reigned in 1 AF", -1, -2],
+        ["two years reigned in 2 AF", -1, 1],
+        ["five years reigned in 3 AF", -3, -2],
+    ]) {
+        assert.deepEqual(runCommon(right, text), [], `${text} at ${right}`);
+        const [found] = runCommon(wrong, text);
+        assert.match(found, /stated-agrees/u, `${text} at ${wrong}`);
+    }
+});
+
+test("stated-agrees: a range's end reads as `until`", () => {
+    assert.deepEqual(runCommon(440, "from 440 to 450 AF", 450), [], "agrees");
+    assert.deepEqual(runCommon("~440", "from about 440 to about 450 AF", "~450"), [], "hedged");
+    const [found] = runCommon(440, "from 440 to 450 AF", 445);
+    assert.match(found, /does not end in the year `until: 445`/u);
+});
+
+test("stated-agrees: a range with no `until` does not end before it begins", () => {
+    assert.deepEqual(runCommon(440, "from 440 to 450 AF"), [], "forward");
+    assert.deepEqual(runCommon(-40, "from 40 to 30 BF"), [], "BF counts down");
+    const [found] = runCommon(440, "from 440 to 430 AF");
+    assert.match(found, /ends before it begins/u);
+    assert.equal(runCommon(-30, "from 30 to 40 BF").length, 1);
+});
+
 test("statedReading splits the forms it reads", () => {
-    assert.deepEqual(statedReading("from about 529 to 538 AF"), { read: "529 AF", back: 0 });
-    assert.deepEqual(statedReading("the spring of 235 AF"), { read: "235 AF", back: 0 });
+    assert.deepEqual(statedReading("from about 529 to 538 AF"), {
+        read: "529 AF",
+        back: 0,
+        end: "538 AF",
+    });
+    assert.deepEqual(statedReading("the spring of 235 AF"), { read: "235 AF", back: 0, end: null });
     assert.deepEqual(statedReading("twenty-three years reigned in 640 AF"), {
         read: "640 AF",
         back: 23,
+        end: null,
     });
     assert.deepEqual(statedReading("many years reigned in 640 AF"), {
         read: "many years reigned in 640 AF",
         back: 0,
+        end: null,
     });
 });
 
