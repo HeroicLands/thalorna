@@ -68,8 +68,7 @@ data:
         - where the one binding went that was missing when the Arcane Magistracy counted its holdings again after the Therona of Alessa, the audit of 75 BF
 ---
 
-This account holds that the dragons were real, and asks _what the [Vilérian Republic]{.name data-type="affiliation/polity"} had of theirs_. Dragons are mortal, material and sapient, magic comes apart near them by their own nature, and the Republic and the dragons reached an agreement.
-The _terms_ were never written down.
+The dragons were real. They are mortal, material and sapient, and magic comes apart near them by their own nature. The [Vilérian Republic]{.name data-type="affiliation/polity"} made an agreement with them ([[lore-thebargain|The Bargain]]), and its terms were never written down.
 
 A dragon cannot be threatened with its body. It can be threatened with its dead. In the early years of
 [[lore-helionscnq|the Helionite war]] a mage-warlord killed dragons and took their souls at the transit of death, the passage of a soul from the body to the spirit realm. He bound them into sealed jars, and the Republic took his workshop when it took his city and found the jars ([[lore-dragondead|The Dragon Dead at Theradon]]). A dragon's soul belongs in the dragon ancestor pool: the gathering of dead dragons in the spirit realm, which the dragons call their council and their memory together. A bound soul cannot reach it. The Republic offered to return the bound souls to the pool, and in exchange the dragons fought its war.
@@ -80,8 +79,8 @@ Republican magistrate renewed a standing appropriation every year for the keepin
 docket named only by a number. The chancery put a false description on the line so that nobody would
 query it, and that line is the only written trace of the agreement.
 
-Then the Republic let the term lapse and refused the return, and the killing followed. The records it suppressed are the renewal records, because they are the evidence of a debt still owed and an object still held.
+Then the Republic let the term lapse and refused the return, and the killing followed. The Republic still owes the dragons their dead, and it still holds the jars. It suppressed the renewal records, because they are the evidence of that debt.
 
-Two other readings explain the same missing records, and each is held in earnest: the Helionite academies hold that there were no dragons, and the [[lore-aelendnppl|Áelendan peoples]] hold that the mounts were drakes that men called dragons.
+Others explain the missing records differently. The Helionite academies teach that there were no dragons, and the [[lore-aelendnppl|Áelendan peoples]] say the mounts were drakes that men called dragons.
 
 The dragons who survived went far from the west, and they have remembered the debt ever since ([[lore-flkdragon|Dragon Folk]]). The eldest of those known by name, [[being-chumelshaqal|Ch'umel Sh'aqal]], flew in the war and came south after the refusal.
