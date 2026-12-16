@@ -1784,6 +1784,22 @@ the fact.
 
 The script checks every rule in the two lists above and none of the checklist.
 
+**No riddles.** Never state an effect before its cause, and never use a term
+before explaining it. Three consequences follow:
+
+- Start each section with the plain fact, and put the clever line second.
+- Define every term where it first appears, or cut it. On an introductory page
+  a link does not count as a definition.
+- Name only what the section needs. Cut the rest.
+
+Before: _A dragon is mortal and cannot be threatened with its body, only with
+its dead, which the accounts of the dragons hold belong in the ancestor pool of
+their kind._
+
+After: _Dragons are mortal. A dragon cannot be threatened through its own body, only through its dead. Dragons hold that their dead belong in the ancestor pool, where the dead of their kind gather._
+
+No script checks these rules. The cold-reader prose review checks them.
+
 ## Leave poetry alone
 
 Everything above governs prose. Poetry is composed, not reference writing, and
