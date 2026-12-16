@@ -32,7 +32,7 @@ The name warns of the water: _snarv-_ is the hour before weather arrives, and th
 
 ## The Present {#present}
 
-The court at the head of the fjord decides slowly and on counsel. Jarl Glarvthann takes no major step on war or diplomacy before Nalthorv Firstword, the counselor in Hnirmil's seat, has been heard, so an envoy or petitioner is routed to that seat first and the hall moves only after. Boatmen read the sky before they leave the shore, because squalls come down the fjord fast.
+[[being-glrvthnskyrdr|Glarvthann Skyreader]] means to keep Snarvfjord out of any war it did not choose, holding that a jarl who decides in haste buries his boatmen, and he waits too long when speed is needed. [[being-nlthrvfrstwrd|Nalthorv Firstword]] has sat beside two jarls of Snarvfjord and trusts the old agreements of the fjord's halls over new facts, and he is slow to admit that a case he has delayed should have been heard at once.
 
 ## Hooks {#hooks}
 

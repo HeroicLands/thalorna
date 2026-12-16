@@ -32,9 +32,9 @@ What the village has never had is a season it could fully trust, and that is the
 
 ## The Nets {#present}
 
-The nets are the quarrel. [[being-knlthvrstrmrt|Knulthvir Stormrót]]'s dispute over a drowned kinsman's nets has gone to the district's Lawspeaker twice without a ruling either side accepts, and the households that will not marry into one another keep the fjord's drownings in memory.
+The nets quarrel is Knulthvir Stormrót's, and he is better armed for it than most: he is noble-born and argues contract and property law for the [Litigants' Guild]{.name data-type="affiliation/guild"}. To win it before the Lawspeaker he needs witnesses from the village's fishing households.
 
-The village works through it. The trappers carry their tents into the hinterland, the fishers read the flat water before any child goes out on it, and [[being-knrvrjrnskl|Knarvir Jarnskel]] keeps the small rite for a fair season. When the elders cannot settle a matter, it goes to the hersvald at [[place-raltholm|Raltholm]], a half-day's row away.
+The village's crafts are aging with their keepers. Hvurnvir Stormrót is slower with age but at the docks every day, and some of the younger fishers find him too set in the old ways. Braldthann Veturdomur's seams and fireproofing outlast cheaper work, and he faces a younger generation that prizes speed over both. Svulthira Solvargur, a trapper's daughter who kills only what she needs, has begun to doubt the trade itself.
 
 ## See Also {#see-also}
 

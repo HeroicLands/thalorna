@@ -32,9 +32,9 @@ Asgarthul is a market town and the administrative center for the inland regions,
 
 ## The Present {#present}
 
-Asgarthul runs on the jarl's hall and the fair-ground that stands beside it. The market trades year-round for the inland communities, the craftspeople who made the wedding gown keep the town's name as a place for fine handiwork, and the hall hosts the alliances, settlements and great feasts of the year.
+[[being-lthmltvrndrk|King Ilthmil Tvurnidrok]] keeps his hall at Asgarthul, and he has held the crown since the ting acclaimed him over his elder brother [Ilthorv]{.name data-type="being/npc"} in 604. Four years later Ilthorv rode toward the [[place-shtrdpks|Shattered Peaks]] and did not come back. Ilthmil has sons of his own, and Ilthorv's line still holds that the assembly chose wrongly. [[being-glrvthrhnlthndk|Glarvthira Hnilthendik]], the Lawspeaker whose voice can call the Great Moot, is the one the five kingdoms' envoys consult.
 
-As the seat of the [[affiliation-kingdmnrgd|Kingdom of Norgaad]], it is where Norgaad's Lawspeaker can call the [Great Moot]{.name data-type="lore/gathering"}. A caller of the Moot finds the jarl's hospitality ready, and the market is the one place in the town where the inland farms and the town's patrons meet.
+The heartland itself belongs to [[being-hnrvrvgnldmk|Hnarvorv Gnaldumak]], its jarl by the king's grant, whose commissions keep the fair-ground's workshops busy. Queen [[being-skrldndvrthndk|Skraldinda Vruthendik]] sees the fair-ground's embroiderers and the kingdom's craftspeople at her own table. [[being-hldvrstrthrd|Hildvera Starthread]] is one of the embroiderers whose work follows the wedding gown.
 
 ## See Also {#see-also}
 

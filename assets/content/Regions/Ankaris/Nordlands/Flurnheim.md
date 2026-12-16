@@ -3,7 +3,7 @@ shortcode: flurnheim
 name: {full: Flurnheim, demonym: Flurnheimian}
 type: place
 subType: settlement
-description: "A northern realm once beset by a blight no healer could cure, lifted by Rilthorv Runaskald's rune and Odvar's verses."
+description: "A northern realm once beset by a blight no healer could cure, which its songs say Rilthorv Runaskald's rune and Odvar's verses lifted."
 tags: []
 data:
   lore: []
@@ -13,12 +13,12 @@ data:
   market: local
   government: frmrsflrnhm
   packFolder: nordlands
-  notes: "A northern realm once beset by a blight no healer could cure, lifted by Rilthorv Runaskald's rune and Odvar's verses."
+  notes: "A northern realm once beset by a blight no healer could cure, which its songs say Rilthorv Runaskald's rune and Odvar's verses lifted."
 ---
 
 ## Overview {#overview}
 
-At Flurnheim's harvest feasts the farmers sing the verses attributed to [[lore-odvardty|Odvar]] that [[being-rlthrvrnskld|Rilthorv Runaskald]] sang to lift the blight, and not one of the singers has ever seen him. Flurnheim is farming country in the [[place-nrdlndsrgn|Nordlands]], and its people remember the year their crops failed better than any year they succeeded.
+At Flurnheim's harvest feasts the farmers sing the verses attributed to [[lore-odvardty|Odvar]] that, the songs say, [[being-rlthrvrnskld|Rilthorv Runaskald]] sang to lift the blight. Flurnheim is farming country in the [[place-nrdlndsrgn|Nordlands]], and its people remember the year their crops failed better than any year they succeeded.
 
 ## The Blight and the Rune
 
@@ -32,17 +32,16 @@ The name is a hard country's: _flurn-_ is a flake of stone split off by frost, a
 
 ## The Present {#present}
 
-Flurnheim is farming country, and its year turns on the harvest. The verses of Odvar are part of the harvest feasts, and the farmers sing them. The country remembers the failed crop better than any good year, so a poor season is spoken of here with more weight than elsewhere.
+[[being-thrndvlfrrwhnd|Thrandvil Furrowhand]] leads the harvest singing now, as he has since the old singer's breath failed, and the [[affiliation-frmrsflrnhm|Farmers of Flurnheim]] take his word on when to sow and when to cut. His word leans to caution. He mistrusts a good season until the grain is in the loft, and a neighbor who waits on his advice can lose a week of sowing by it. He sold his plow ox in the bad year to keep the seed, and he lends no one his seed corn now without asking what will be sown with it.
 
 ## Hooks {#hooks}
 
 - **The bark rune.** The saga says Rilthorv pressed his rune into the earth at the heart of Flurnheim. A skald collecting the verses of Odvar asks the party to find where, and the harvest singers cannot say, because none of them has ever asked.
-- **A thin year.** The country remembers its failed crop better than any good year, so a poor harvest sets the farmers singing the blight verses harder than usual. A stranger who treats the song as a quaint custom meets the weight of the memory behind it.
 
 ## See Also {#see-also}
 
 [[being-rlthrvrnskld|Rilthorv Runaskald]]
-: the skald who lifted the blight
+: the skald the songs credit with lifting the blight
 
 [[affiliation-odvar|Faith of Odvar]]
 : the god whose verses he sang

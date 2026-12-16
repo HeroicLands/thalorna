@@ -38,9 +38,9 @@ Vrathavan is the northern harbor and garrison of Norgaad. In 580, with much of t
 
 ## The Present {#present}
 
-Vrathavan is a garrison harbor in every season. The bells sound dawn and dusk from the watchtowers, the garrison of professional warriors drills, and young fighters from across [[place-norgaad|Norgaad]] arrive hoping to earn a seat in a raider's crew. Longships are repaired and provisioned, crews recruit for the summer raids and tribute comes in from the outlying settlements, while the smithies work day and night.
+[[being-knlthrvhvrnmk|Knulthorv Hvarnumak]], the harbor-reeve, takes the haven's tolls and judges the disputes on its wharves. Not every fighter the town raises serves at home: [[being-hlrthsldhrngsdtr|Hlirthselda Hringsdottir]], a Hirvman of the king's household from a clan sworn to guard the coast, travels with [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]].
 
-Honor-bonds between crews are sealed in [[place-shieldhall|the Shield-Hall]], where the shield-maiden's word is law. The coast beyond the headlands belongs to the town's dead, since the crews raise their stones for the drowned on the black cape along the coast.
+The crews raise their stones for the drowned on the black cape along the coast, but not for every one of them. [[being-skilfrnnthrl|Skilfrinna Thraldisdottir]], a shipmaster's daughter of the quay, was lost to the sea in the autumn. No stone was raised for her and no grave-ale was drunk, and her mother has not spoken her name since.
 
 ## See Also {#see-also}
 

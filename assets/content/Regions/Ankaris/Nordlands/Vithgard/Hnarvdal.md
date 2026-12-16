@@ -30,9 +30,7 @@ Hnarvdal's fell is the setting of the kingdom's best-known tale of a seer. **Vel
 
 ## The Present {#present}
 
-Hnarvdal keeps the count. When two jarls disagree how many winters have passed since an oath was sworn, the king's reeve sends to the valley, and the elders read the year off the reckoning-post. The valley holds to the notch against any reeve who wants a year dated differently, because a kingdom that cannot agree what year it is loses more than the valley does by insisting.
-
-Through the polar night [[being-althyndeldskr|Althinda Eldskari]]'s chandlery supplies the tallow lights, and the post's notch is what the valley trusts to say when the dark ends. No hersvald keeps a hall here, and the valley answers to the one at [[place-dvarnvik|Dvarnvík]]. The fell above it carries the tale of Velva [Aldurhildur]{.name data-type="being/npc"}, which [[lore-vthgdhstry|Histories and Legends of Vithgard]] tells.
+A claim anywhere in the north dated "so many winters by the Hnarvdal post" is dated by the valley's notches. The Lawspeakers date a judgment by the sitting that gave it and the skalds date by the name a hall gives a year, and the [[affiliation-skaldscrcl|Skalds' Circle]] makes both agree with the valley's winters.
 
 ## See Also {#see-also}
 

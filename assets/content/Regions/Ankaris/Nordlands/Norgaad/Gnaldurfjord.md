@@ -38,9 +38,9 @@ Gnaldurfjord is the only place in the north whose boats have crossed the western
 
 ## The Present {#present}
 
-Gnaldurfjord lives by its boats while the weather allows: fishing, hunting seal and whale, and trading with the other fjord settlements. In summer, merchant ships that venture in take furs, amber and the seid's carvings.
+Skeldvir Hafthannsen heads what is left of his father's household, and the argument over another crossing has run since his boat came home last summer. "If we stop now," he tells the household, "then the thirty-five went down for nothing." The whalers answer in boats and oars: every boat that goes west is one not on the hunt, and every man lost is one the hunt cannot spare.
 
-At the fjord's head the seid keeps her stead, and pilgrims from across [[place-norgaad|Norgaad]] come to ask her counsel on fate, weather and the will of the gods, paying in services, secrets or trials as she sets the price. The household of Skeldvir Hafthannsen keeps the shelves of artifacts from the crossing he led home. The widows and the whalers argue against another voyage west, and Skeldvir and the younger men argue for one; [[lore-westrnvoyages|The Western Voyages]] tells both sides.
+The fjord country's best-known daughter is away on her own errand. [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]] wanders as a healer and seer and gathers companions to find relics she believes can bind Njorven, the Sea Wraith.
 
 ## See Also {#see-also}
 

@@ -18,7 +18,7 @@ data:
 
 ## Overview {#overview}
 
-"Do not count what the ring weighs," a clerk of the Hringvordur, the keeper of the rings the king gives, tells a newcomer standing at the back of the hall at Knalthstead. "Count who is watching when it is handed over." Knalthstead is the seat of the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], whose king holds the realm only as long as the ting goes on handing back his arm-ring, and the hall here is where that handing-back is watched most closely. A hringberi slighted at this hall is slighted in front of every clan with business here, which makes a king's generosity a public performance and not a private virtue.
+"Do not count what the ring weighs," a clerk of the Hringvordur, the keeper of the rings the king gives, tells a newcomer standing at the back of the hall at Knalthstead. "Count who is watching when it is handed over." Knalthstead is the seat of the [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], whose king holds the realm only as long as the ting goes on handing back his arm-ring, and the hall here is where that handing-back is watched most closely. A hringberi (one given a named seat in the hall) slighted at this hall is slighted in front of every clan with business here, which makes a king's generosity a public performance and not a private virtue.
 
 Fifteen hundred people live inside and hard against the town's timber ramparts, more than in any other settlement of the kingdom. The wall is there because a capital cannot afford to lose what it keeps: the king's hall, the court where a niding is named and a wergild reckoned, and the jail below it, where a man waits on the ting's word. The name is older than the hall. _Knalth-_ is the hard grade of the stem for an oath that needs no scribe to bind it, and a stead built on that word answers for every oath the kingdom swears in its own name.
 
@@ -36,9 +36,9 @@ The first royal hall of the north was raised at Knalthstead when Nordheim acclai
 
 ## Politics {#present}
 
-The hall at Knalthstead is where the king's standing is read. He holds the realm only while the ting hands back his arm-ring, and every clan with business in the hall watches how generously he gives. A hringberi (one given a named seat in the hall) slighted here is slighted before all of them.
+[[being-hvrnrvknlthdrk|King Hvarnorv Knalthidrok]] is the oldest king on the north's benches, and he has outlived his sons. His two grandsons are grown, each has jarls who would sit behind him, and Hvarnorv has named neither; the ting has not been asked to choose while he lives. Each season he waits gives the grandsons' jarls more time to harden into parties, and the jarl who backs the elder and the jarl who backs the younger each count the king's years.
 
-The offices that cluster in the capital keep the town busy through the year. The harbor-reeve tolls the wharves, the landvordur rides the king's dues out through the district, the Lawspeaker recites the law at the ting, and the Hirvstjori masters the muster. [[being-hrndmylsnrvrkh|Hrundmil Snarvaruk]] holds the keys to the jail where a niding waits on the ting's word, and the harbor stays at work on the fleet that is the town's wealth.
+[[being-brlthrgnrthmk|Brilthira Gnarthumak]], the Lawspeaker, forgets nothing she has once heard declared. [[being-skrlthnnhrfrk|Skrilthann Hrafaruk]], the Hirvstjori, is a scarred veteran who trusts a roll more than a promise. On the quays the aging harbor-reeve [[being-hvlgthnhnrvndk|Hvalgthann Hnirvendik]] tolls the wharves and rules on the holds, and leaves the working of the harbor watch to Gnirthann Veturdomur.
 
 ## See Also {#see-also}
 

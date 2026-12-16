@@ -30,13 +30,13 @@ Skraldborg's tension is the one every watch-post meets. A cry raised too often f
 
 ## History {#history}
 
-No account dates the raising of the hill fort; the watch has kept the fires and the horn for longer than any of its two hundred people can date. It is the [[place-nordheim|Nordheim]] coast's standing alarm, and its cry is the one that carries over the water ahead of a sail. [[lore-nrdhmhstry|Histories and Legends of Nordheim]] keeps what is told of the coast.
+No account dates the raising of the hill fort. [[lore-nrdhmhstry|Histories and Legends of Nordheim]] keeps what is told of the coast around it.
 
 ## Politics {#present}
 
-The hersvald's charge is narrow: the watch fires laid and the horn-blower sober, over the height and the cove and nothing else. He holds it jealously, and the office rests on keeping them.
+[[being-vruthvirhrun|Vruthvir Hrundendik]] holds the fort, and he is in his sixties and knows his time is ending. The one person at his court he trusts completely is [[being-gnrthsldhfrngr|Gnurthselda Hafringur]]. She came to the fort at fourteen demanding service as a shield-maiden, he laughed and set her to mucking stalls, and she has served him for twenty-five years since as guard and scout. His will gives her a small pension and a permanent place in the fortress, and he cannot make whoever holds the fort after him honor it.
 
-The watch is the fort's pressure. A cry raised too often for a friendly sail costs the hersvald his hearing the one time it matters, and a cry raised too late is not survived. In the cove below, [[being-glrvyndhrfnsvld|Glirvinda Hrafansvald]] repairs hulls out of sight of the open water, so that no rival hall learns which of its neighbors' fleets is a vessel short.
+In the cove, Glirvinda Hrafansvald keeps trying new methods on her hulls, which wins her the clients who want speed and costs her the ones who want a hull like their father's.
 
 ## See Also {#see-also}
 

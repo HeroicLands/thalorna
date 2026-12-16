@@ -30,7 +30,9 @@ The quarrel the kingdom's two great clans remember differently is called the Má
 
 ## The Present {#present}
 
-Málstead is a town of suitors. Farmers from the western farms wait in the market square by the marked stone for the Lawspeaker's circuit to reach them, bringing bread against a long wait, and the market runs around them. Whether a verdict given here binds as firmly as one at Gnarthborg is asked again whenever a losing party considers an appeal to the king's ting. The wergild between the Grimvar and the Hrafanvar is remembered differently by each clan.
+The marked stone lies in a Hrafanvar jarl's province. [[being-sklthrvvrthdrk|Skalthorv Vruthidrok]], who speaks for the Hrafanvar at the ting, holds the Málstead province by the king's grant and keeps the stone, and [[being-hnlthrvvldndk|Hnilthorv Veldendik]] holds the king's courts beside it without favoring either clan. Farms of both give him bread, and a Grimvar farm's dispute is heard there like any other.
+
+Hnilthorv wants the dues collected without a killing, because every killing in the district becomes a wergild and every wergild reopens the old one. His health is failing and he has no deputy he trusts, and each clan has offered him a nephew.
 
 ## See Also {#see-also}
 

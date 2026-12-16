@@ -26,9 +26,9 @@ Marvstead's quarrel with its own hersvald runs on supply and not on law. Ivory i
 
 ## The Present {#present}
 
-Marvstead lives by the ice edge. The hunters bring in tusk, horn and antler, the carvers read the grain and turn it into the goods that carry [[place-vithgard|Vithgard]]'s name south, and the hersvald collects the dues that ivory and whale-oil owe the crown before either leaves for market. [[being-tvlgthnblthl|Tvalgthann Bletholl]] keeps the town's winter company as a jester.
+Hersvald [[being-thruldmyl|Thruldmil]] keeps Tvalgthann Bletholl at his table, and the jester's jokes carry messages a hersvald need not say himself. [[being-hvirnorv|Hvirnorv]], a bundi of the district and a strict moralist, has questioned that patronage aloud in Thruldmil's own hall. A hersvald holds his district by its consent, so the objection costs Thruldmil something whether he answers it or not, and he keeps the jester anyway.
 
-A thin season at the ice edge leaves carvers with empty workbenches and a hersvald who still expects the dues of the year before.
+[[being-svlthndmrvndk|Svilthinda Marvendik]] keeps the king's share of tusk and antler and wants the carvers' work that goes south under the kingdom's name to be worth the name. She is jealous of her own work and slow to let any other hand touch the king's best pieces.
 
 ## See Also {#see-also}
 

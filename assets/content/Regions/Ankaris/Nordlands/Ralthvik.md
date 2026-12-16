@@ -26,12 +26,12 @@ The village remembers, in the songs of the [[doc-heroessgrd|Heroes of Asguard]],
 
 ## The Present {#present}
 
-The boats of Ralthvík go out in every season the sea allows, and the village lives by what they bring back. The widow's keel is kept fitted: a person who comes to the strand with a just quarrel against sea raiders is given a crew and gear for it.
+[[being-hvrnmndklwrght|Hvarnmund Keelwright]] keeps the widow's keel now, and he is the one who picks its crew. He hears every quarrel before he commits the boat, and he turns away a petitioner whose grievance is real but whose proof is thin. Then the keel lies in its shed while the raiders sail on.
 
 ## Hooks {#hooks}
 
-- **The widow's keel.** A party with a just quarrel against sea raiders asks at the strand for the keel, and the village fits it out with a crew and gear.
-- **A quarrel to be heard.** The keel is fitted for a just quarrel. A party whose cause is murky has to make its case on the strand before the crew is given, and the village remembers how the song says the debt was paid.
+- **A strake gone soft.** Hvarnmund finds rot in a plank of the keel that was replaced in spring. Someone sold him bad timber, and he wants to know who before the keel sails again.
+- **The petitioner who lies.** A man with a fine story and a full purse asks for the keel to settle an old feud with a neighboring village. Hvarnmund suspects the raiders are a pretext and wants the truth before he commits the boat.
 
 ## See Also {#see-also}
 

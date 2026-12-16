@@ -28,12 +28,11 @@ The island's name describes the water around it on a still day: _glarv-_, light 
 
 ## The Present {#present}
 
-Glarvei is held by its hersvald for the king, and its men muster under him. [[being-hvilgthanngl|Hvilgthann Glarvidrok]] stewards what he can afford, and his pride is the roofs of his holdings. [[being-hrndrndrknt|Hrandrinna Drekanótt]] crosses from [[place-hvalgvik|Hvalgvík]] each season to thatch them, and he counts her among his most reliable people. Nothing on the island comes from the mainland quickly, so a roof that holds through a Malagna winter matters more here than ashore.
+This year the thatcher's loyalty is being tested. A relative of the hersvald on the island has offered [[being-hrndrndrknt|Hrandrinna Drekanótt]] a larger contract for a hall, at higher pay, if she leaves Hvilgthann's roofs for a season. The hall is the commission she has wanted, and Hvilgthann has been her patron for a decade.
 
 ## Hooks {#hooks}
 
 - **A seat in the thatcher's boat.** Hrandrinna Drekanótt crosses from Hvalgvík each season to thatch the roofs. A party that wants to reach the island passes with her, and the hersvald asks what it brings.
-- **The muster.** The hersvald leads the island's men to the muster. A party that arrives at the call finds the holdings short of hands and the roofs to keep.
 
 :::secret
 [[being-hvilgthanngl|Hvilgthann Glarvidrok]] keeps [[miscgear-hornnjordur|the Horn of Hafvald]] in his hall's dry store. [[scenario-horncustody|The Horn and the Winter Roofs]] brings a cult offer to exchange food for the Horn into the island's need for roof work, stores and a safe crossing.

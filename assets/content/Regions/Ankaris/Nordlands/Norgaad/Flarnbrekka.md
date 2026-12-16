@@ -28,9 +28,9 @@ Flarnbrekka's real argument is with the calendar, not with any neighbor. The fro
 
 ## The Present {#present}
 
-Flarnbrekka works its mountainside in the order the frost allows: fire, then water, then wait. The camp is a small one beside the great workings that give [[place-norgaad|Norgaad]]'s mines their name, and its season is ruled by the pass. Ore mined in a good season sits at the camp until the road opens enough to carry it down.
+[[being-dvlgrvflrnmk|Dvilgorv Flarnumak]] came up through the silver camps as a tally-man and can tell a short load at a glance, and he calls one an insult to the king and to the estate's tenants alike. He once accused a foreman of skimming, the foreman was cleared, and that foreman has told the camps what he thinks of the steward.
 
-Twice a year the district's officer climbs from the valley to weigh the ore against what the king's smiths at [[place-asgarthul|Asgarthul]] are owed. Between his visits the council of elders settles any claim on a vein, and [[being-dagmrskaald|Ralthvir the Skald]] keeps the winter hearth with the camp's cold hospitality in his verse.
+Ralthvir is court skald of Norgaad and holds the Circle's standing as Hirvskáld, yet he winters at a camp too small for a hersvald's hall. When he is not at Flarnbrekka he is on the road with [[being-grosdrnrgd|Tvarninda the Seid of Norgaad]], composing her saga.
 
 ## See Also {#see-also}
 

@@ -32,9 +32,9 @@ The town council is dominated by the great merchant families and the guild maste
 
 ## The Present {#present}
 
-Tvarnmark's market is a square ringed by warehouses, where coast goods meet the timber, iron and salt that come south from the mining regions. The great merchant families and the guild masters run the town council, and they decide over ale, not in a shield-hall. The militia rides the road from the mountains, and a merchant asks which stretch is quiet before he loads a mule.
+[[being-hlskrvvrthdrk|Hlaskorv Vrathidrok]] is hersvald of the district around the town. He leads its men to the muster and speaks for them at the ting by their consent.
 
-The looms keep the town's name abroad. The master textile craftsperson takes commissions for jarls and merchants, and customers come from as far as the [[place-vylariargn|Viléria Region]] and the [[place-provenzrgn|Provénzia Region]] while apprentices learn the workshop's secrets. The upper road toward the [[place-shtrdpks|Shattered Peaks]] begins at the town, and [[lore-nrgadhstry|Histories and Legends of Norgaad]] tells of the expedition that went up it.
+In the market quarter, the clothier [[being-hnrvthyrdvlgmkh|Hnurvthira Dvalgumak]] has a choice in front of her. A wealthy merchant of [[place-asgarthul|Asgarthul]] has commissioned garments for his wife and hinted at patronage that could lift her among the realm's most prestigious craftspeople. Taking it means leaving Tvarnmark and the customers of modest means who built her trade.
 
 ## See Also {#see-also}
 

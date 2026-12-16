@@ -50,9 +50,9 @@ When King Tvarnthann died in 614 the ting acclaimed Glirvorv, whom the Bjarnaett
 
 ## The Present {#present}
 
-Hrandstead runs on its garrison and its contracts. Stalls trade under terms read aloud before signing and read back by the clerk, the jarl of the [Bjarnaett]{.name data-type="affiliation/lineage"} holds court in the hall and settles the province's disputes, and the garrison enforces what is written without the capricious cruelty of some northern strongholds. The workshops, tanneries and smithies keep the tools of war in repair, and the settlement is the province's mustering point in a defense and its refuge in a harsh winter.
+[[being-glrvrvthlmdrk|Glirvorv Thalmidrok]] is not young, and the truce that made him jarl says nothing of what becomes of Hrandstead when he dies. The Hrandstead ting holds that the truce binds the two brothers, not the district, and the ting has never un-acclaimed him. King [[being-snrvmlthlmdrk|Snirvmil Thalmidrok]] at [[place-thrunborg|Thrunborg]] would rather the question were never asked, and the ting would rather it were.
 
-The ting also keeps a judgment on the living's behalf: on a Sworn Hand's word, the empty farms of [[place-isdal|Isdal]] stay held for their dead until the last owner is laid.
+The jarl's court dresses for its standing. [[being-thrldvrisldr|Thrildvir Iseldur]] keeps an atelier and a training workshop in the town and makes the ceremonial garments for the jarl's hall and the kingdom's nobles.
 
 ## See Also {#see-also}
 

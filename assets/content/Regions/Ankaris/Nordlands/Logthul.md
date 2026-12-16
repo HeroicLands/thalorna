@@ -34,13 +34,11 @@ The name is a plain statement of what the town is for: _log-_ is the law as it i
 
 ## The Present {#present}
 
-The town is built around its court, and its business is the cases the district tings cannot carry. A suitor arrives with a witness and prepares to wait. Itinerant judges who hold the standing of Vraldorv One-Hand ride out from the town to halls many days away, and the rulings they give there carry the court's weight.
+The first voice a suitor hears at Logthul belongs to a law-reciter, not a judge. [[being-vlgthrnlwrctr|Vilgthrun Lawreciter]], who holds the Logskáld's standing in the [[affiliation-skaldscrcl|Skalds' Circle]], recites to each suitor the principles of Eidgar that bear on the case and says whether it belongs before the Court at all. A case she accepts waits its turn, and she spends the wait preparing its witnesses.
 
 ## Hooks {#hooks}
 
-- **A case for the court.** A party with a case too great for a district ting brings its witnesses and its patience to Logthul, and learns that the court weighs the principles of Eidgar before it weighs the testimony.
-- **The riding judge.** A judge who holds the standing of Vraldorv One-Hand rides to a hall many days away, and the ruling given there carries the court's weight. A party escorting or opposing him arrives at that hall with him.
-- **The hidden rune.** The great verdict turned on a rune hidden among the accused's belongings. A party defending or prosecuting a treason charge searches the belongings first.
+- **A precedent mis-recited.** A ting far from Logthul quotes one of the Court's rulings in a form Vilgthrun does not recognize. She wants to know who taught the false version before it spreads to other halls.
 
 ## See Also {#see-also}
 

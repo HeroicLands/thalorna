@@ -28,12 +28,11 @@ A farmer of Hvulgdal with a quarrel over seed-corn or a share of the threshing t
 
 ## The Present {#present}
 
-The farming year at Hvulgdal runs through Flirnorv Seedkeeper. When the fields are sown, what is stored against the winter and what goes to market are settled by him on Jarl Hlaskinda's authority, and a quarrel over seed-corn or a share of the threshing is brought to him before it reaches her. The halls on the slopes watch the fields below, because the dale's wealth is its grain.
+The dale's seed-corn sits in a store under the jarl's hall, and Flirnorv Seedkeeper keeps the key to it; the byname comes from that key. Jarl Hlaskinda governs from the halls on the slopes by leaving the farming year to him and keeping for herself the questions only a jarl answers.
 
 ## Hooks {#hooks}
 
-- **The seed-corn quarrel.** A farmer takes a dispute over seed-corn or a share of the threshing to Flirnorv Seedkeeper before the jarl, and the dale accepts his word. A party asked to witness one learns how far that word carries.
-- **What goes to market.** Flirnorv decides what is stored against the winter and what is sold. A trader who wants more of the dale's surplus has to deal with him, and Jarl Hlaskinda's name does not shorten the bargain.
+- **The empty store.** Some of the dale's seed-corn is gone from beneath the hall, and nobody but Flirnorv has a key.
 
 ## See Also {#see-also}
 

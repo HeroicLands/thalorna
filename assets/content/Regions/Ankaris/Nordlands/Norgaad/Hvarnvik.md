@@ -30,9 +30,9 @@ Fishers here tell two tales of the sea: an island that rises without birds and t
 
 ## The Present {#present}
 
-Hvarnvík is a winter harbor. While ice locks every other bay in [[place-norgaad|Norgaad]], a harbor-reeve posted for the cold months keeps the lane open for the cargoes the inland mines need to move, and [[being-knlthrnhfrngr|Knalthrinna Hafringur]] hauls in winter what the frozen rivers elsewhere cannot carry.
+Knalthrinna Hafringur's winter trade rests on borrowed money. Her teams work under a three-year contract with [Merchant House Hlarthumak]{.name data-type="affiliation/venture"}, and one lost shipment would put the whole enterprise at risk. A rival haulage outfit has begun cutting its prices and sabotaging her contracts.
 
-The village is watched hard in the cold months and left to its own fishing in the rest of the year, and the hersvald's visits thin out when the winter work is heaviest. At [[lore-sumarmal|Somarmál]] its fishers row out to [[place-glurvholm|Glurvholm]] with the year's first catch.
+At [[lore-sumarmal|Somarmál]] the fishers row out to [[place-glurvholm|Glurvholm]] with the year's first catch.
 
 ## See Also {#see-also}
 

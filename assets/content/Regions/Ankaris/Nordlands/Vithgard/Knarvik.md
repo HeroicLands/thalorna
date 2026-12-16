@@ -26,11 +26,9 @@ Knarvík's standing tension is with the ships' owners and not with the crown. A 
 
 ## The Present {#present}
 
-Knarvík is a yard harbor. Skippers bring ribs and strakes to be reinforced before a whaling run or a winter crossing, and a joint cut here is known to hold under ice-pressure. The slipways and timber-yards crowd the frontage, and most of the townsfolk keep some skill at arms beside their craft, since no trade here is safe from the levy.
+The landvordur [[being-hlskthnnknrvrk|Hlaskthann Knarvaruk]] takes the king's dues from the whalers in oil, bone and hide, and he distrusts a captain who has had a good season. A failed hunt leaves the district nothing to pay him with.
 
 The yards are busier than they were, and the work has changed. Hulls come in sprung along their strakes the way ice-pressure springs them, from crossings in seasons when their skippers met no ice, and the yardmasters want to know what the skippers met instead. The skippers say the sea is going wrong and do not say more.
-
-The yardmasters answer to the ships' owners, and a repair that takes longer than a captain wants to wait costs the yard custom. They argue with a hersvald who would rather see every hull patched fast than patched well. [[being-dvrnvrhrfnsvld|Dvarnvir Hrafansvald]] works the yards as a tentmaker and stands ready as a trained hand should the levy call him.
 
 ## Hooks {#hooks}
 

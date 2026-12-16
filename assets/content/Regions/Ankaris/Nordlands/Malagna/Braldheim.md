@@ -30,9 +30,9 @@ The [[affiliation-grimvar|Grimvar]] keep [[miscgear-crwnwyrm|the Crown of the Wy
 
 ## The Present {#present}
 
-Braldheim works charcoal through the autumn cutting. Households cut, bank and burn wood down slow, and the carts take it to the shipyards and to the forges at [[place-gnarthborg|Gnarthborg]], while [[being-glrvrnstrmrt|Glirvrinna Snarvumak]] sews the tents and hide-coverings that keep a charcoal-burner's camp dry. A neighbor who finds a cold hearth asks the house why before asking anything else.
+[[being-mrvthnglrvndk|Marvthann Glurvendik]] holds a named seat in the king's hall at Gnarthborg and no province of the king; the Grimvar follow him as their jarl, not as the crown's officer. With [[being-knghlrthni|King Hlurthann III]] old and no heir acclaimed, the Grimvar mean their candidate to be the one the ting chooses when he dies. The Crown of the Wyrm in the howe beside Marvthann's house feeds that argument.
 
-No hersvald or landvordur keeps a seat here, and the district's officers stop on their circuit from Gnarthborg. The boundary dispute over cutting rights in the forest is what the ting hears most from the settlement. The [[affiliation-grimvar|Grimvar]] keep [[miscgear-crwnwyrm|the Crown of the Wyrm]] in the howe, their jarl [[being-mrvthnglrvndk|Marvthann Glurvendik]] lives at Braldheim and speaks for the clan at the ting, and [[lore-mlgnahstry|Histories and Legends of Malagna]] tells the story of the howe and the wergild.
+The howe stands on the edge of the king's own estate. Its steward, [[being-tvlgmlbrldmk|Tvilgmil Braldumak]], keeps the crown's rights quietly among tenants who are Grimvar by blood, and he does not walk the howe. Glirvrinna Snarvumak's shop has outgrown the charcoal camps: nobles, wealthy merchants and the royal house commission her dyed and embroidered work.
 
 ## Hooks {#hooks}
 

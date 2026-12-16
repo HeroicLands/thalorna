@@ -32,28 +32,18 @@ The order has kept its mother-hall here since its founding about 250, and its wh
 
 Logstead lives at the pace of its courts. When the ting sits, the stead fills with claimants, witnesses and their kin, and every bench in every hall is spoken for. When the Council of Hands meets, the white surcoats of Sworn Hands from all five kingdoms crowd the yard of the mother-hall. Between sittings it is a working stead like any other, where the talk at the hearth still turns on precedent.
 
-## At a Glance
-
-Kind
-: a settlement, the law-stead of Vithgard.
-
-Keeps
-: the kingdom's ting; the hov of Eidgar and its oaths; the Order of the Sworn Hand's mother-hall.
-
-Offices
-: the Hofgudi of Logstead; the Council of Hands; the Voice of Logstead.
-
 ## The Present {#present}
 
-Logstead is the place where the kingdom's ting sits and where an oath is sworn before the hov of the [[affiliation-eidgar|Faith of Eidgar]]. When the [Council of Hands]{.name data-type="affiliation/governmental"} meets each quarter, the white surcoats of Sworn Hands from all five kingdoms crowd the yard of the mother-hall.
+[[being-lgvldhrthtndr|Logvelda Hearthtender]] lays the hov's fire before every sitting of the ting and every quarterly meeting of the Council of Hands, and she tells each claimant that nothing is sworn lightly there.
 
-The Hofgudi of Logstead binds the oaths that rulings rest on, and the knights of [[affiliation-eidhond|the Order of the Sworn Hand]] ride out to enforce those rulings where the ting cannot reach. The Voice of Logstead, [Knilthvir Logstadar]{.name data-type="being/npc"}, carries a wand wrapped in black leather, and a black-wrapped wand at a ting marks the order's highest authority in person. Between sittings the talk at the hearth turns on precedent.
+She has let oaths be sworn there that she thinks should not have been, and said nothing. A claimant she warned has since spread word that the hearth-tender frightens honest people away from the hov.
+
+The order's own strain is the rulings it will not soften. The five crowns keep its halls and pass the white wand through their lands, and the pressure rises whenever a knight's ruling runs against a crown's interest.
 
 ## Hooks {#hooks}
 
-- **An oath before the hov.** An oath sworn before the hov of Eidgar is gravely held, and the north counts its breaking the worst offense of its faith. A party asked to swear something here weighs the words first.
-- **The Council of Hands.** The Council meets each quarter, examines candidates in a final interview and tries a Hand accused of a broken ruling. A party with a grievance against a Sworn Hand brings it to the quarter's sitting.
-- **When the ting sits.** The stead fills with claimants, witnesses and their kin, and every bench is spoken for. A party that arrives in sitting time finds lodging by precedent or not at all.
+- **The oath she let pass.** A claimant swore falsely at Logvelda's hearth at the last sitting, and the lie has since cost someone dearly. She wants the truth known before the next ting.
+- **A Hand's broken ruling.** A Sworn Hand accused of breaking a ruling asks Logvelda to witness his oath of innocence, and she hesitates. What she saw at the last sitting is the reason.
 
 ## See Also {#see-also}
 

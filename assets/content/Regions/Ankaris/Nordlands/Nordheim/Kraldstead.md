@@ -30,9 +30,7 @@ What Kraldstead argues about is the toll the landvordur sets on a season's loads
 
 ## The Present {#present}
 
-The yard works the coast road in both directions. Pack-ponies come down from the inland valleys, are loaded, and are unloaded on the way back, and [[being-flrnvrglrvmkh|Flurnvir Glarvumak]] sets amber and northern silver into pieces a courier can carry to either end.
-
-The argument of the season is the landvordur's toll on the loads. The packers measure it against what their goods fetch at [[place-knalthstead|Knalthstead]], the landvordur against what the king's hall is owed, and the scale settles neither. A dispute too large for the tally-stick waits for the next Lawspeaker on circuit.
+[[being-hnrvsldflrnndk|Hnarvselda Flurnendik]], a bundi's daughter from the odel land beside the royal estate, keeps that estate because the old Buvordur chose her: she measured the harvest faster than he did. A jarl's reeve who crosses the estate's boundary meets her in court. Flurnvir Glarvumak runs his own shop at the post, and commoners and nobles both buy from it.
 
 ## See Also {#see-also}
 
