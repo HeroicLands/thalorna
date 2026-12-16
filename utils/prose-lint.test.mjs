@@ -16,7 +16,8 @@ import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { baseline, inScope, isEntry, lintNote, main, syllables } from "./prose-lint.mjs";
+import { baseline, inScope, lintNote, main, syllables } from "./prose-lint.mjs";
+import { isEntry } from "./is-entry.mjs";
 
 const FM = "---\nshortcode: x\nname: {full: Test Note}\ntype: lore\n---\n\n";
 const lint = (body, fm = FM) => lintNote(fm + body, "t.md").findings;

@@ -49,7 +49,7 @@ import { pipeline } from "node:stream/promises";
 import { createInterface } from "node:readline";
 import { createGunzip } from "node:zlib";
 import { parseArgs } from "node:util";
-import { fileURLToPath } from "node:url";
+import { isEntry } from "./is-entry.mjs";
 
 const OPTIONS = {
     base: {
@@ -498,5 +498,4 @@ async function main() {
     }
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url))
-    await main();
+if (isEntry(process.argv[1], import.meta.url)) await main();

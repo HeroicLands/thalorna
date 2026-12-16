@@ -13,10 +13,9 @@
 
 /** Every configured language owns its literal roman character inventory. */
 import fs from "node:fs";
-import path from "node:path";
-import { fileURLToPath } from "node:url";
 import YAML from "yaml";
 import { noteFilesWhere } from "./note-index.mjs";
+import { isEntry } from "./is-entry.mjs";
 
 const CONFIG = "package-build.config.yaml";
 
@@ -59,5 +58,4 @@ export function main() {
     return findings.length ? 1 : 0;
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1]))
-    process.exitCode = main();
+if (isEntry(process.argv[1], import.meta.url)) process.exitCode = main();

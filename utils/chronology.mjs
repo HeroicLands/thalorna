@@ -97,11 +97,11 @@
 import { folderChain } from "./note-index.mjs";
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import { normalizeCurrentDate } from "@heroiclands/package-build/engine/current-date";
 import { calendarEras, parseNoteDate } from "@heroiclands/package-build/engine/note-dates";
 import { reckoningContext } from "@heroiclands/package-build/engine/reckoning-markers";
 import YAML from "yaml";
+import { isEntry } from "./is-entry.mjs";
 
 /** The content tree read when no other is given. */
 export const CONTENT = "assets/content";
@@ -993,6 +993,6 @@ export function main(content = CONTENT) {
     return findings.length === 0 ? 0 : 1;
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+if (isEntry(process.argv[1], import.meta.url)) {
     process.exitCode = main(process.argv[2] ?? CONTENT);
 }

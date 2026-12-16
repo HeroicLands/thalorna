@@ -86,7 +86,7 @@
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { isEntry } from "./is-entry.mjs";
 
 export const CONTENT_DIR = "assets/content";
 
@@ -754,16 +754,6 @@ export function main(argv = process.argv.slice(2), cwd = process.cwd(), out = co
     return errors > 0 ? 1 : 0;
 }
 
-/** Whether `argv1` names this module, through any symlink in either path. */
-export function isEntry(argv1, moduleUrl = import.meta.url) {
-    if (!argv1) return false;
-    try {
-        return fs.realpathSync(argv1) === fs.realpathSync(fileURLToPath(moduleUrl));
-    } catch {
-        return false;
-    }
-}
-
-if (isEntry(process.argv[1])) {
+if (isEntry(process.argv[1], import.meta.url)) {
     process.exitCode = main();
 }

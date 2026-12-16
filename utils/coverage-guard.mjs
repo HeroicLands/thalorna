@@ -81,7 +81,6 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics";
 import { createExceptionGuard } from "@heroiclands/package-build/engine/exception-run";
 import { matchAllOutsideCode } from "@heroiclands/package-build/engine/code-fences";
@@ -97,6 +96,7 @@ import {
     wordCount,
 } from "./outline-guard.mjs";
 import { canonicalAddress } from "./note-index.mjs";
+import { isEntry } from "./is-entry.mjs";
 
 /** The top-level columns of the notes table a children query may name. */
 const NOTE_COLUMNS = new Set([
@@ -603,6 +603,6 @@ export async function main(root = ".") {
     return result.errors === 0 && audit.length === 0 ? 0 : 1;
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+if (isEntry(process.argv[1], import.meta.url)) {
     process.exitCode = await main(process.argv[2] ?? ".");
 }

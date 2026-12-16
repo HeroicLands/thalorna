@@ -33,8 +33,8 @@
  */
 
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import { fold, kaliharaNotes, readNotes, report, runCli } from "./kalihara-notes.mjs";
+import { isEntry } from "./is-entry.mjs";
 
 /** The command-line usage. */
 export const USAGE = [
@@ -162,6 +162,6 @@ export function main(root = ".") {
     return report("kalihara-names", findings, summary);
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+if (isEntry(process.argv[1], import.meta.url)) {
     process.exitCode = runCli(process.argv.slice(2), USAGE, main);
 }

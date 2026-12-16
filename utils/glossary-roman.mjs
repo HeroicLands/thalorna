@@ -42,7 +42,6 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import {
     glossaries,
     guardConfig,
@@ -51,6 +50,7 @@ import {
     readIndex,
     sourceOf,
 } from "./glossary-index.mjs";
+import { isEntry } from "./is-entry.mjs";
 
 /** An italic span: `_x_` or `*x*`, never the bold `**x**` or a word-internal mark. */
 const ITALIC = /(?<![\w*_\\])([*_])(?![\s*_])([^*_\n]+?)(?<![\s\\])\1(?![\w*_])/gu;
@@ -255,6 +255,6 @@ export function main(args) {
     return strict && result.findings.length ? 1 : 0;
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+if (isEntry(process.argv[1], import.meta.url)) {
     process.exitCode = main(process.argv.slice(2));
 }

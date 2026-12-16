@@ -6,10 +6,10 @@
 /** Borders and routes through the Khazrin have a return at their far end. */
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import YAML from "yaml";
 import { parseAddress, isAddressTuple } from "@heroiclands/package-build/engine/address";
 import { oppositeBearing } from "@heroiclands/package-build/engine/place-relations";
+import { isEntry } from "./is-entry.mjs";
 
 const CONTENT = "assets/content";
 const KHAZRYN = "khzryndsrtrgn";
@@ -104,5 +104,4 @@ export function main(content = CONTENT) {
     return findings.length ? 1 : 0;
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1]))
-    process.exitCode = main(process.argv[2] ?? CONTENT);
+if (isEntry(process.argv[1], import.meta.url)) process.exitCode = main(process.argv[2] ?? CONTENT);

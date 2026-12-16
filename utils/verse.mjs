@@ -20,7 +20,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { isEntry } from "./is-entry.mjs";
 
 const CONTENT_DIR = "assets/content";
 
@@ -70,6 +70,6 @@ export function main() {
     return findings.length ? 1 : 0;
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+if (isEntry(process.argv[1], import.meta.url)) {
     process.exitCode = main();
 }

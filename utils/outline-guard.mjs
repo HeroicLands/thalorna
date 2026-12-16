@@ -54,7 +54,6 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics";
 import { parseAddress } from "@heroiclands/package-build/engine/address";
 import { matchAllOutsideCode } from "@heroiclands/package-build/engine/code-fences";
@@ -62,6 +61,7 @@ import { WIKILINK, parseWikilink } from "@heroiclands/package-build/engine/wikil
 import { scanHeadingAttributes } from "@heroiclands/package-build/engine/heading-attributes";
 import YAML from "yaml";
 import { CONTENT_DIR, noteIndex } from "./note-index.mjs";
+import { isEntry } from "./is-entry.mjs";
 
 export const REGISTRY = new URL("./outline-registry.yaml", import.meta.url);
 
@@ -508,6 +508,6 @@ export function main(root = ".") {
     return result.errors === 0 ? 0 : 1;
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+if (isEntry(process.argv[1], import.meta.url)) {
     process.exitCode = main(process.argv[2] ?? ".");
 }

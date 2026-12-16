@@ -48,7 +48,6 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import {
     culturesByLanguage,
     englishWords,
@@ -60,6 +59,7 @@ import {
     readIndex,
     sourceOf,
 } from "./glossary-index.mjs";
+import { isEntry } from "./is-entry.mjs";
 
 /** A word of prose: letters with inner apostrophes and hyphens. */
 const TOKEN = /[\p{L}\p{M}\p{N}]+(?:['’-][\p{L}\p{M}\p{N}]+)*/gu;
@@ -220,6 +220,6 @@ export function main(args) {
     return strict && result.findings.length ? 1 : 0;
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+if (isEntry(process.argv[1], import.meta.url)) {
     process.exitCode = main(process.argv.slice(2));
 }

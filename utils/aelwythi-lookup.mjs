@@ -11,11 +11,10 @@
 
 /** Query canonical language-note vocabulary and anchored linguistic prose. */
 
-import path from "node:path";
 import { parseArgs } from "node:util";
-import { fileURLToPath } from "node:url";
 import { readLanguageNote, diagnostic } from "./aelwythi-note.mjs";
 import { notePath } from "./note-index.mjs";
+import { isEntry } from "./is-entry.mjs";
 
 const normalize = (text) => text.normalize("NFC").toLowerCase().normalize("NFC");
 const terms = (text) => normalize(text).match(/[\p{L}\p{M}\p{N}]+/gu) ?? [];
@@ -150,4 +149,4 @@ function main() {
     }
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
+if (isEntry(process.argv[1], import.meta.url)) main();

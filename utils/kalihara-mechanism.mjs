@@ -24,8 +24,6 @@
  * the exit status is 1 when there is a finding.
  */
 
-import path from "node:path";
-import { fileURLToPath } from "node:url";
 import {
     ITEM_TYPES,
     SCENARIO,
@@ -36,6 +34,7 @@ import {
     report,
     runCli,
 } from "./kalihara-notes.mjs";
+import { isEntry } from "./is-entry.mjs";
 
 /** The command-line usage. */
 export const USAGE = [
@@ -110,6 +109,6 @@ export function main(root = ".") {
     return report("kalihara-mechanism", findings, summary);
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+if (isEntry(process.argv[1], import.meta.url)) {
     process.exitCode = runCli(process.argv.slice(2), USAGE, main);
 }

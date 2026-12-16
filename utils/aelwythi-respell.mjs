@@ -5,7 +5,6 @@
 /** Review the approved Aelwythi spelling migration without changing English sources. */
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 import { scanRuns } from "@heroiclands/package-build/engine/content-scripts";
 import { scanSpans } from "@heroiclands/package-build/engine/content-spans";
@@ -16,6 +15,7 @@ import { parseExtensionAttributes } from "@heroiclands/package-build/engine/exte
 import { readDocument, readLanguageNote } from "./aelwythi-note.mjs";
 import { CONTENT_DIR, notePath } from "./note-index.mjs";
 import { respellVowelYWords } from "./vowel-y.mjs";
+import { isEntry } from "./is-entry.mjs";
 
 const LETTERS = /['’]?[\p{L}\p{M}]+(?:[-‐‑'’][\p{L}\p{M}]+)*(?:['’])?/gu;
 const fold = (text) => text.normalize("NFC").toLowerCase();
@@ -444,6 +444,6 @@ export function migrationReport(root = process.cwd()) {
     };
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (isEntry(process.argv[1], import.meta.url)) {
     process.stdout.write(JSON.stringify(migrationReport(), null, 2) + "\n");
 }
