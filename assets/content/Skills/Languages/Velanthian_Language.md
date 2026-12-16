@@ -2822,6 +2822,12 @@ Velanthian is a speech of soft stops, crowded consonants and open endings. Its w
 
 Stress follows the rule of [[doc-prnncthlrn|Pronouncing Thalorna]]: a word of two syllables is stressed on the first, a longer word on the second-to-last. Zhuvar is ZHOO-var, zhitnad is ZHIT-nad, _Dobrogor_ is do-BRO-gor and _Brelovodich_ is bre-lo-VO-dich. A mark stands only where the stress falls elsewhere: _Tarvál_ is tar-VAL.
 
+## How a Sentence Goes
+
+A verb has one form, the one the dictionary gives, as in _mugu stidstach slakva_, I see a river, and _zozan stidstach slakva_, we see a river. A Velanthian pronoun is a word of its own: _mugu_, I, _svidruv_, you, _zozan_, we, and _pigav_, they. One word, _slano_, means he, she or it. A possessive is also a word of its own: _givrna_, my, _novtrul_, your, and _dvava_, our. A noun does not change for number: a number word or a plural pronoun says how many, as in _grolu slakva_, two rivers. A sentence puts the subject first, then the verb, then the object: _mugu stidstach slakva_, I see a river.
+
+The word for not is _vligro_, and the word for no is _zveyav_. _vligro_ stands before the verb: _mugu vligro stidstach slakva_, I do not see a river. A question with a yes or no answer opens with _grilvi_: _grilvi svidruv stidstach slakva_, do you see a river? A question word takes the place of the thing asked and stays where that thing stands: _svidruv stidstach dvero_, what do you see? The question words are _zhuro_, who, _dvero_, what, _dvoglud_, where, _vlava_, when, and _rortol_, why. The word _sladaz_ stands before a number and marks it as fourth or later: _sladaz posvoz_, fourth. In a built name the describing word comes first: _Sedrozhit_ is gray grain and _Teshosvel_ is quiet light.
+
 ## Writing
 
 Velanthian is written in a variety of [[skill-helnkscrpt|the Helónika]], with its own encoding, the [[doc-velthelonikaenc|Velanthian Helonika Encoding]]. The Helónika has no letter of its own for _sh_, _ch_ or _y_, so a Velanthian text writes _sh_ with the letters for _s_ and _h_, _ch_ with the letters for _t_, _s_ and _h_, and _y_ with the letter for _i_. It writes _kh_ and _zh_ with the letters the Bizarian recension adds, and every other letter with the Helónika letter of the same sound. The tongue keeps the Helónika's capitals for names and for the first word of a paragraph. The monasteries keep the hand, and their pupils are the scribes of the courts.

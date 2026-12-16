@@ -5750,6 +5750,12 @@ The Selowe Language is light and open, full of _l_, with words that end on a vow
 
 A word of two syllables is stressed on the first, and a longer word on the second-to-last, by the rule of [[doc-prnncthlrn|Pronouncing Thalorna]]: _arel_ is A-rel, _selowe_ is se-LO-we, _owarel_ is o-WA-rel, and _esemo_ is e-SE-mo. No word needs an accent.
 
+## How a Sentence Goes
+
+A verb has one form, the one the dictionary gives, as in _weko yelu eli_, I see a star, and _wesi yelu eli_, we see a star. A Selowe pronoun is a word of its own: _weko_, I, _somi_, you, _wesi_, we, and _kesin_, they. One word, _kesi_, means he, she or it. A possessive is also a word of its own: _pekilo_, my, _tumalo_, your, and _wesipe_, our. A noun does not change for number: a number word or a plural pronoun says how many, as in _kapun yelu_, two stars. A sentence puts the subject first, then the object, then the verb: _weko yelu eli_, I see a star.
+
+The word for not is _nulo_, and the word for no is _kelol_. _nulo_ stands before the verb: _weko yelu nulo eli_, I do not see a star. A question with a yes or no answer opens with _kefa_: _kefa somi yelu eli_, do you see a star? A question word takes the place of the thing asked and stays where that thing stands: _somi unol eli_, what do you see? The question words are _sakel_, who, _unol_, what, _sakal_, where, _sakola_, when, and _sakopa_, why. The word _walal_ stands before a number and marks it as fourth or later: _walal panemo_, fourth. In a built place name the describing word comes first: _owa_, high, and _arel_, an island, make _owarel_, the high island.
+
 ## Script and Literacy
 
 The Selowe Language has no script. A line keeps its counts of fish, mats and debts on knotted cords of coconut fiber, a canoe-house keeps the count of a canoe's voyages in notches cut along a beam, and a school teaches the star ring with a ring of coral stones laid on the floor of its house. None of these writes a word. The schools refuse to let a road be written in any script, and a navigator who lets one be drawn on a colony chart has sold it.

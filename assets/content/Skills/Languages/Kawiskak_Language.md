@@ -5781,6 +5781,12 @@ The Kawiskak Language is soft and full of _w_, with only three vowels. A speaker
 
 A word of two syllables is stressed on the first, and a longer word on the second-to-last, by the rule of [[doc-prnncthlrn|Pronouncing Thalorna]]: _osipa_ is o-SI-pa, _kawiskak_ is ka-WIS-kak, and _kitoskapo_ is ki-tos-KA-po. No name needs an accent.
 
+## How a Sentence Goes
+
+Kawiskak verbs have one form, the one the dictionary gives, and a verb does not change to agree with the speaker. A pronoun is a word of its own: _nasta_, I, _akan_, you, _mowi_, we, and _sanisik_, they. The pronouns for he, she and it are _nasa_, _wikak_ and _iki_. A possessive is also a word of its own: _wonan_, my, _miwa_, your, and _yakowak_, our. A noun does not change for number: a number word or a plural pronoun says how many, as in _nokak kitosk_, two wolves. A sentence puts the subject first, then the object, then the verb: _nasta kitosk isana_, I see a wolf.
+
+The word for not is _tasta_, and the word for no is _wowa_. _tasta_ stands before the verb: _nasta kitosk tasta isana_, I do not see a wolf. A question with a yes or no answer opens with _noski_: _noski akan kitosk isana_, do you see a wolf? A question word takes the place of the thing asked and stays where that thing stands: _akan nokan isana_, what do you see? The question words are _koti_, who, _nokan_, what, _mohka_, where, _yaniyo_, when, and _yitihkawo_, why. In a built word a noun stands before the ending built on it: _ospahk_, the sky, and _-omin_, sings, make _ospahkomin_, thunder.
+
 ## Script and Literacy
 
 The Kawiskak Language has no script. A winter band marks its trail with a blaze cut in a spruce or a bent sapling pointing the way, and leaves a stick in the snow at a fork to say which way it went and how many days ago. A lake keeper may keep a birch-bark sheet scratched with a mark for each debt between the bands at her weirs. Each of these is a mark that one band reads, and none of them writes a word.

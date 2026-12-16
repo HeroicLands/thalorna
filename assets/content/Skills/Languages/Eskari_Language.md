@@ -5758,6 +5758,12 @@ Eskari is a speech of open vowels and hard consonants. Its words run to two and 
 
 A word of two syllables is stressed on the first, and a longer word on the second-to-last, by the rule of [[doc-prnncthlrn|Pronouncing Thalorna]]: _ibots_ is I-bots, _gerdoia_ is ger-DOI-a, and _gaztorai_ is gaz-TO-rai. No Eskari name needs an accent.
 
+## How a Sentence Goes
+
+Eskari verbs have one form, the one the dictionary gives, and a verb does not change to agree with the speaker. A pronoun is a word of its own: _mone_, I, _saron_, you, _eba_, we, and _doike_, they. The pronouns for he, she and it are _iganzun_, _eberez_ and _atda_. A possessive is also a word of its own: _oiko_, my, _sezo_, your, and _etso_, our. A noun does not change for number: a number word or a plural pronoun says how many, as in _osaroz otsan_, a hundred wolves. A sentence puts the subject first, then the object, then the verb: _mone otsan zolzetse_, I see a wolf.
+
+The word for not is _arrin_, and the word for no is _nerroi_. _arrin_ stands before the verb: _mone otsan arrin zolzetse_, I do not see a wolf. A question with a yes or no answer opens with _irro_: _irro saron otsan zolzetse_, do you see a wolf? A question word takes the place of the thing asked and stays where that thing stands: _saron kunbo zolzetse_, what do you see? The question words are _kese_, who, _kunbo_, what, _sotsiz_, where, _oirema_, when, and _esgi_, why. In a built word or name the first part says what the second part belongs to or is made of: _gerdoi_, an oak, and _ibun_, a valley, make _gerdoibun_, the valley of the oaks. Likewise _arrun_, a stone, and _orrai_, a house, make _arrunorrai_, a wall.
+
 ## Naming Traditions {#names}
 
 An Eskárathi carries a given name and the name of a clan.
