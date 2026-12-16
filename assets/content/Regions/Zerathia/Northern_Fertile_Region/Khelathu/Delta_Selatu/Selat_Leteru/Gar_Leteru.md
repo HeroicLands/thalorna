@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Gar-Leteru** (about 3,500 people) is a pilgrims' lodging town on the mainland shore in [[place-selatleterunome|Selat-Leteru]], opposite the shrine-islands that [[place-yathleteru|Yath-Leteru]] serves. Its inns and shrine-gardens depend on the pilgrim traffic, and its bread arrives by ferry from the farms upstream.
-
-Innkeepers, ferrymen and guides are its livelihood. A fever in the marsh keeps pilgrims away for a season, and the town's debts to the grain-ferries mount.
+Pilgrims stay at **Gar-Leteru** when the rooms at [[place-yathleteru|Yath-Leteru]] are full. The small town of about 3,500 people lies on the mainland shore of [[place-selatleterunome|Selat-Leteru]], opposite the shrine-islands. In a failing-flood year more pilgrims come to the marsh-temples to ask for renewal, and the boat-fares and lodgings of the selat are up.
 
 ## See Also {#see-also}
 
 [[place-selatleterunome|Selat-Leteru]]
-: The selat country that holds it
+: The delta's shrine-islands and marsh-temples
 
 [[affiliation-selatseltltr|The Selat of Selat-Leteru]]
-: The selat that rules it
+: The selat with the fewest people of the ten Delta Selatu
 
 [[place-yathleteru|Yath-Leteru]]
-: The selat capital
+: Smallest seat of the ten, which serves the shrine-islands

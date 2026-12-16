@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Yath-Shebazet** (about 9,400 people) is a reed-and-fowling town in the papyrus marshes of [[place-garshebztslt|Gar-Shebazet Selat]], reached by punt from [[place-garshebazet|Gar-Shebazet]]. Fish, fowl and reed-bundles are its produce, and it trades them to the capital for grain.
-
-Fowlers, reed-cutters and boat-builders live on raised mud platforms. A high flood floats the whole town's stores away, and crocodiles take a punter each season. It is larger than the capital because the marshes give a living to far more households than the capital's streets can hold.
+More people live in **Yath-Shebazet** than in the selat capital: about 9,400, against about 8,900 in [[place-garshebazet|Gar-Shebazet]]. The reed-and-fowling town stands in the papyrus marshes of [[place-garshebztslt|Gar-Shebazet Selat]], and the way there from the capital is by punt. The flood is low, the birds crowd into the pools that remain, and the fowlers do well.
 
 ## See Also {#see-also}
 
 [[place-garshebztslt|Gar-Shebazet Selat]]
-: The selat country that holds it
+: Papyrus marsh, reed boats and open water for fowling
 
 [[affiliation-selatgrshbzt|The Selat of Gar-Shebazet]]
-: The selat that rules it
+: Its governor answers to the throne for the empire's paper
 
 [[place-garshebazet|Gar-Shebazet]]
-: The selat capital
+: Some 8,900 people live in this seat, a punt journey away

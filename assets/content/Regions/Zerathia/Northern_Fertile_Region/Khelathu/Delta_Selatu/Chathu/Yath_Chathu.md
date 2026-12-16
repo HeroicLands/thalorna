@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Yath-Chathu** (about 6,500 people) is a salt-works town on the white flats of [[place-chathuselat|Chathu Selat]]. The mortuary temples and the glassmakers of the river buy the salt it digs, and the grain-barges that return up the coast bring its food.
-
-Diggers, dryers and bagmen live in rows of mud-brick sheds. The dust inflames the eyes and lungs, and a death in the pits goes unremarked unless the overseer wants a replacement.
+**Yath-Chathu**, a salt-works town of some 6,500 people, lies on the white flats of [[place-chathuselat|Chathu Selat]]. The salt goes up the delta channels to the embalmers of the upper river, and the carters come back with grain.
 
 ## See Also {#see-also}
 
 [[place-chathuselat|Chathu Selat]]
-: The selat country that holds it
+: The sea-margin of the delta, where the salt flats lie
 
 [[affiliation-selatchathu|The Selat of Chathu]]
-: The selat that rules it
+: The governor at Chathu sells the salt upriver for grain
 
 [[place-chathu|Chathu]]
-: The selat capital
+: Seat of the selat, where the raked salt is weighed

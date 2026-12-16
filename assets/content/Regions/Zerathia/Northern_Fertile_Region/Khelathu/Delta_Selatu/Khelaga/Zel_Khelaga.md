@@ -21,17 +21,15 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Khelaga** (about 5,200 people) is a shrine-and-estate town in [[place-khelagaselat|Khelaga Selat]], upstream of [[place-khelaga|Khelaga]] on the western channel. The temple of the apex holds its fields, and the pilgrims who come to the shrine buy the bread the fields produce.
-
-Priests, pilgrims and field-tenants live in tight order. A year when the flood fails to reach the outer fields shrinks the temple's tithe, and the shrine's grain-doles shrink with it.
+**Zel-Khelaga**, a shrine-and-estate town of some 5,200 people, lies upstream of [[place-khelaga|Khelaga]] on the western channel, in [[place-khelagaselat|Khelaga Selat]]. The [[affiliation-uqaa|Faith of Uqa'a]] holds the town. Its estates grow barley and onions on the silt-islands in the river, and that harvest has been thin for two floods.
 
 ## See Also {#see-also}
 
 [[place-khelagaselat|Khelaga Selat]]
-: The selat country that holds it
+: Old shrines and customs-stations at the river's fork
 
 [[affiliation-selatkhelaga|The Selat of Khelaga]]
-: The selat that rules it
+: Uqa'a the sun is its patron
 
 [[place-khelaga|Khelaga]]
-: The selat capital
+: Downstream, with the temple, the court and the granaries

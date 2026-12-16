@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zel-Megit** (about 9,900 people) is a ferry-and-curing town in [[place-gezazabuselt|Gezazabu Selat]], on the westernmost channel and the road that leads toward Bethua. Salt-fish and flat-bread feed it, and the barges from [[place-gezazabu|Gezazabu]] bring grain for the curing crews.
-
-Ferrymen, curers and carters of salt-fish crowd its landing. A Bethuan grain buyer who arrives with coin sets the price for everyone, and a closed border puts a whole season's fish in the pits.
+**Zel-Megit** has as many people as the selat capital: about 9,900, the same as [[place-gezazabu|Gezazabu]]. It is a ferry-and-curing town on the westernmost channel of [[place-gezazabuselt|Gezazabu Selat]], on the road that leads toward Bethua. Ferrymen and curers work in the town. Along the Bethua road, wagons of Bethuan grain come east in the ordinary way of trade, and each one pays a toll at the capital.
 
 ## See Also {#see-also}
 
 [[place-gezazabuselt|Gezazabu Selat]]
-: The selat country that holds it
+: A delta selat with the trade road to Bethua
 
 [[affiliation-selatgezazab|The Selat of Gezazabu]]
-: The selat that rules it
+: Thuba'i, god of abundance, is the patron of its chief temple
 
 [[place-gezazabu|Gezazabu]]
-: The selat capital
+: As large as Zel-Megit, and the place where Bethuan grain is taxed

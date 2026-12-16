@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Lut-Thawu** (about 7,800 people) is a papyrus-cutting town in [[place-garshebztslt|Gar-Shebazet Selat]], a day downstream of [[place-garshebazet|Gar-Shebazet]]. The temple scriptoria buy its paper, and the barges that deliver the paper's price carry the town's grain back.
-
-Cutters, soakers and pressers work in damp sheds. Mildew ruins a season's sheets, and a scribal order that changes its paper standard strands a warehouse of stock.
+Papyrus is cut at **Lut-Thawu**, a town of about 7,800 people a day downstream of [[place-garshebazet|Gar-Shebazet]] in [[place-garshebztslt|Gar-Shebazet Selat]]. A low flood thins the papyrus beds, and the cutters pole farther into the marsh for less.
 
 ## See Also {#see-also}
 
 [[place-garshebztslt|Gar-Shebazet Selat]]
-: The selat country that holds it
+: The papyrus marsh that supplies the empire's paper
 
 [[affiliation-selatgrshbzt|The Selat of Gar-Shebazet]]
-: The selat that rules it
+: Paper is this selat's trade, and its patron is the cobra-goddess Shebazet
 
 [[place-garshebazet|Gar-Shebazet]]
-: The selat capital
+: The seat a day upstream, where the finished paper is sold upriver

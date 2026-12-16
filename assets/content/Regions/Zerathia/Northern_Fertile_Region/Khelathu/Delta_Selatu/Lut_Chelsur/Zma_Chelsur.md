@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zma-Chelsur** (about 9,700 people) is a hunters' landing in the eastern marsh of [[place-lutchelsrslt|Lut-Chelsur Selat]], reached by boat from [[place-lutchelsur|Lut-Chelsur]]. The marsh gives fish and fowl, and the town buys grain from the capital with the hides and the teeth that the hunters sell to the temple.
-
-River-beast hunters, hide-curers and boat-keepers live here. The crocodiles the hunters kill are sacred to the cult, and a hunter who kills the wrong one pays the temple in coin or in service. It is larger than the capital because the marsh offers more hunters' work than the capital offers anything else.
+Hunters of river-beasts go out into the eastern marsh of [[place-lutchelsrslt|Lut-Chelsur Selat]] from the landing at **Zma-Chelsur**. The landing is a boat journey from the capital, [[place-lutchelsur|Lut-Chelsur]]. About 9,700 people live there, more than in the capital. The hides and beast-products the hunters bring in are the selat's render. A cull of the crocodiles, which the cult of the crocodile-god holds sacred, is a religious act, so the selat's governor licenses it. In this low-water year the governor gives the hunters leave to take more than the temple of the crocodile-god allows.
 
 ## See Also {#see-also}
 
 [[place-lutchelsrslt|Lut-Chelsur Selat]]
-: The selat country that holds it
+: Marsh, with firmer grain ground, in the east of the delta
 
 [[affiliation-selatltchlsr|The Selat of Lut-Chelsur]]
-: The selat that rules it
+: Its governor licenses each crocodile cull
 
 [[place-lutchelsur|Lut-Chelsur]]
-: The selat capital
+: Where the hunters buy their grain, a boat journey away

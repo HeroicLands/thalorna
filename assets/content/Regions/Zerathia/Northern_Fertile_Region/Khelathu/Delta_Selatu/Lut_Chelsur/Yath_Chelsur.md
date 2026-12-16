@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Yath-Chelsur** (about 7,900 people) is a mound-town of the crocodile-keepers in [[place-lutchelsrslt|Lut-Chelsur Selat]], a half-day from [[place-lutchelsur|Lut-Chelsur]]. Fish for the sacred beasts and bread for their keepers arrive by barge from the valley.
-
-Keepers, fish-carriers and temple-guards tend the pools. A keeper who loses a beast to fever is dismissed, and a keeper who is bitten by one is thought blessed. It is larger than the capital because the crocodile pools need keepers by the thousand, and the cult houses them beside the beasts.
+**Yath-Chelsur** is the mound-town of the crocodile-keepers of [[place-lutchelsrslt|Lut-Chelsur Selat]], half a day from the capital, [[place-lutchelsur|Lut-Chelsur]]. Its 7,900 people outnumber the 7,400 of the capital.
 
 ## See Also {#see-also}
 
 [[place-lutchelsrslt|Lut-Chelsur Selat]]
-: The selat country that holds it
+: The eastern marsh of the delta, home of the crocodile cult
 
 [[affiliation-selatltchlsr|The Selat of Lut-Chelsur]]
-: The selat that rules it
+: Hides and beast-products are its render
 
 [[place-lutchelsur|Lut-Chelsur]]
-: The selat capital
+: Half a day away, with about 7,400 people

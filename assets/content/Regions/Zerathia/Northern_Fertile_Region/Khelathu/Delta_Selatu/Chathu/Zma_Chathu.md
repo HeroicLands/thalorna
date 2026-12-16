@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Zma-Chathu** (about 6,100 people) is a fish-curing town on the sea-margin of [[place-chathuselat|Chathu Selat]], where the catch of the lesser coast villages is brought to be salted. The curing sheds buy their salt from the pans nearby, and the barges that carry the cured fish upriver return with the grain that feeds the town.
-
-Curers, coopers and barrel-haulers fill its lanes, and the smell reaches the capital on a west wind. A spoiled batch ruins a curer's name with every buyer on the river, and a storm that keeps the boats in port stops the whole trade in a week.
+At **Zma-Chathu**, a port of about 6,100 people on the sea-margin of [[place-chathuselat|Chathu Selat]], curers salt the catch that the boats of the lesser coast villages bring in. In years of low flood the pans yield more salt, so more of the catch is cured and carried up the delta channels. The people of [[place-chathu|Chathu]], the selat capital, buy their own cured fish here.
 
 ## See Also {#see-also}
 
 [[place-chathuselat|Chathu Selat]]
-: The selat country that holds it
+: A selat whose salt flats supply the empire's embalmers
 
 [[affiliation-selatchathu|The Selat of Chathu]]
-: The selat that rules it
+: Its chief temple belongs to Weth'ur, the god held to guide souls
 
 [[place-chathu|Chathu]]
-: The selat capital
+: The seat whose people buy their cured fish here

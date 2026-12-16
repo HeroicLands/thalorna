@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Lut-Zechi** (about 8,600 people) is an estate-town of the salt-fish merchants in [[place-gezazabuselt|Gezazabu Selat]], inland from the curing-houses. Its fields grow the beans, onions and barley that the curers buy by the sack, and its granary serves the capital in a bad season.
-
-Merchant stewards, field-hands and cart-drivers fill it. A single bad harvest ties it to the capital's merchants for years of debt.
+**Lut-Zechi** is the inland estate-town of the salt-fish merchants of [[place-gezazabuselt|Gezazabu Selat]], with about 8,600 people. Its fields lie at the far end of the river's channels, so in a low flood the inland estate-towns are poorer than the coast. The capital, [[place-gezazabu|Gezazabu]], takes its grain from these inland estates and from what the Bethua road brings.
 
 ## See Also {#see-also}
 
 [[place-gezazabuselt|Gezazabu Selat]]
-: The selat country that holds it
+: The western delta port and its farming hinterland
 
 [[affiliation-selatgezazab|The Selat of Gezazabu]]
-: The selat that rules it
+: Salt-fish is its render to the capital
 
 [[place-gezazabu|Gezazabu]]
-: The selat capital
+: Takes its grain from inland estate-towns such as this one

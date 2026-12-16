@@ -20,17 +20,15 @@ data:
 
 ## Overview {#overview}
 
-**Lut-Khelaga** (about 6,300 people) is a customs town at the delta apex in [[place-khelagaselat|Khelaga Selat]], a short sail from [[place-khelaga|Khelaga]]. Every boat that goes down to the sea pays at its station, and the toll-clerks, their guards and their families eat the grain that the estates around it grow.
-
-Pilots, clerks and river-police share the quays. A clerk who cheats a shipper meets a magistrate who is paid by the shipper's guild, and a pilot who misjudges the channel strands a barge on the bar. It outgrows the capital because every boat bound for the sea must stop at its station, so the customs trade lodges here and not in the seat.
+Every boat bound for the sea stops at the customs station of **Lut-Khelaga** and pays a toll. The town stands at the delta apex in [[place-khelagaselat|Khelaga Selat]], where the river first divides, a short sail from [[place-khelaga|Khelaga]]. Lut-Khelaga is the larger town: about 6,300 people, against about 6,000 in the capital. With the channels low, barges bound for the ports are lightened or held on the quay under the customs-stations' eye.
 
 ## See Also {#see-also}
 
 [[place-khelagaselat|Khelaga Selat]]
-: The selat country that holds it
+: The delta apex, where the river first divides
 
 [[affiliation-selatkhelaga|The Selat of Khelaga]]
-: The selat that rules it
+: Taxes every boat bound for the sea
 
 [[place-khelaga|Khelaga]]
-: The selat capital
+: A short sail away, with about 6,000 people
