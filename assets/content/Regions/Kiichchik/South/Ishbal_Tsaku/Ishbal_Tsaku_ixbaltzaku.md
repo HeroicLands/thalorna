@@ -1,6 +1,6 @@
 ---
 shortcode: ixbaltzaku
-name: {full: Ish'bal Tsa'ku}
+name: {full: Ish'bal Tsa'ku, demonym: Ish'bal Tsa'kualil}
 type: affiliation
 subType: polity
 description: "Jewel of the southern Kì'ìch'chik: volcanic peaks, terraced valleys, and a coast of metals, cacao, and feathered luxury."

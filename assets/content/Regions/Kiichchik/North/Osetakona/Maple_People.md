@@ -1,6 +1,6 @@
 ---
 shortcode: osetakona
-name: {full: Maple People, kiichek: [Shik'ul Ch'akal], oset: [osetakona]}
+name: {full: Maple People, kiichek: [Shik'ul Ch'akal], oset: [osetakona], demonym: Osetakona}
 type: affiliation
 subType: polity
 description: "The Maple People of the northeastern lakes and forests, whom the south calls the Otter People: eight nations of longhouse farmers joined in the Grove, governed by councils whose speakers the longhouses choose each thaw at their sugar camps."
@@ -94,7 +94,6 @@ data:
   parents: []
   relations: {redstncmpct: aligned, tokchiaska: rival, nclvhrsllnk: unaligned}
   packFolder: osetakona
-  english: {demonym: "Maple People", reading: "MAY-pul PEE-pul", plural: "Maple People"}
 sohl: {system: {commonSkills: [osetakonalng]}}
 
 # terran_analog: motifs: a temperate country of great lakes, portages and mixed hardwood forest running to a rocky ocean shore, with pure native copper on the westernmost lake

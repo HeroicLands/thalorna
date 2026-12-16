@@ -1,6 +1,6 @@
 ---
 shortcode: teyumi
-name: {full: Turquoise People, kiichek: [Ishtem Tsul], teyu: [teyumi]}
+name: {full: Turquoise People, kiichek: [Ishtem Tsul], teyu: [teyumi], demonym: Teyumi}
 type: affiliation
 subType: polity
 description: "The Turquoise People of the desert's northern rim, whom the south calls the Bear People: towns of stone great houses ruled from their storerooms, linked by straight roads, keeping the northern gate of the desert trade."
@@ -88,7 +88,6 @@ data:
   parents: []
   relations: {redstncmpct: aligned}
   packFolder: teyumi
-  english: {demonym: "Turquoise People", reading: "TUR-kwoyz PEE-pul", plural: "Turquoise People"}
 sohl: {system: {commonSkills: [teyumilng]}}
 
 # terran_analog: a high desert plateau of mesas and canyons above a hot lowland of rivers

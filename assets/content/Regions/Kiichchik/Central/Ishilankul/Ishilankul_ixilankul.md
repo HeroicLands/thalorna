@@ -1,6 +1,6 @@
 ---
 shortcode: ixilankul
-name: {full: Ish'ilankul}
+name: {full: Ish'ilankul, demonym: Ish'ilankulalil}
 type: affiliation
 subType: polity
 description: Paramount realm and beating heart of Kì'ìch'chik civilization—a plateau of pyramid-temples, mathematics, and blood-priesthood.

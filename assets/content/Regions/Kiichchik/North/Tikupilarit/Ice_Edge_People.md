@@ -1,6 +1,6 @@
 ---
 shortcode: tikupilarit
-name: {full: Ice-Edge People, tiku: [tikupilarit]}
+name: {full: Ice-Edge People, tiku: [tikupilarit], demonym: Tikupilarit}
 type: affiliation
 subType: polity
 description: "The Ice-Edge People of the far northwestern coast: some two hundred villages of sea hunters, each ruled by the talk of its winter house, bound to each other by the shares they send and the Sent-Share Feast, and to no one else."
@@ -69,7 +69,6 @@ data:
   parents: []
   relations: {redstncmpct: unaligned}
   packFolder: tikupilarit
-  english: {demonym: "Ice-Edge People", reading: "ISE-ej PEE-pul", plural: "Ice-Edge People"}
 sohl: {system: {commonSkills: [tikupilaritlng]}}
 
 # terran_analog: a shallow northern sea that freezes from the shore each winter, a low tundra coast of capes and lagoons, a lake-strewn river delta behind it and an arctic coast running east from its northern tip

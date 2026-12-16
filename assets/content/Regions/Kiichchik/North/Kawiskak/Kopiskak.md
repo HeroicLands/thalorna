@@ -1,6 +1,6 @@
 ---
 shortcode: kopiskak
-name: {full: Kopiskak, en: [Beaver band]}
+name: {full: Kopiskak, en: [Beaver band], demonym: Kopiskak}
 type: affiliation
 subType: polity
 description: "The Beaver band of the Spruce People, a winter band of the northern forest whose trail-breaker gave half its ground to starving strangers, and whose beaver have not come back."

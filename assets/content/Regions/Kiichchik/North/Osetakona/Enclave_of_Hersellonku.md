@@ -1,11 +1,12 @@
 ---
 shortcode: nclvhrsllnk
-name: {full: Enclave of Hersellonku}
+name: {full: Enclave of Hersellonku, demonym: Hersellonkunu}
 type: affiliation
 subType: polity
 description: "The Senali of Hersellonku, the northern conclave of Kì'ìch'chik, who hold the far ridges of the Pine Country beyond the Pine People's last village and take no part in the Grove's affairs."
 tags: []
 data:
+  lang: sina
   templatePriority: null
   epithet: null
   symbol: null

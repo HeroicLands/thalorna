@@ -1,10 +1,11 @@
 ---
 shortcode: kulanoa
-name: {full: Kulanoa}
+name: {full: Kulanoa, demonym: Kulanoan}
 type: affiliation
 subType: polity
 description: "A district of Kalihara, an assembly of delegates from its lineage villages and market towns, seated at Koathivai."
 data:
+  lang: kali
   templatePriority: null
   epithet: null
   symbol: null

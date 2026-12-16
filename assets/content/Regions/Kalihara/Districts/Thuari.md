@@ -1,10 +1,11 @@
 ---
 shortcode: thuari
-name: {full: Thuari}
+name: {full: Thuari, demonym: Thuarin}
 type: affiliation
 subType: polity
 description: "A district of Kalihara, an assembly of delegates from its lineage villages and market towns, seated at Siravao."
 data:
+  lang: kali
   templatePriority: null
   epithet: null
   symbol: null

@@ -1,6 +1,6 @@
 ---
 shortcode: qapteltzakl
-name: {full: Q'aptel Tsa'kul}
+name: {full: Q'aptel Tsa'kul, demonym: Q'aptel Tsa'kulalil}
 type: affiliation
 subType: polity
 description: Threshold country at the southern edge of Kì'ìch'chik civilization—the last priestly order before the forsaken wastes.

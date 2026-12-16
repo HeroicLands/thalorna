@@ -1,6 +1,6 @@
 ---
 shortcode: shuqash
-name: {full: Shell-Bead People, shuq: [shuqash]}
+name: {full: Shell-Bead People, shuq: [shuqash], demonym: Shuqash}
 type: affiliation
 subType: polity
 description: "The Shell-Bead People of the golden western coast: some sixty towns under hereditary chiefs, none ruling another, held together by shell-bead money, the Canoe Kin and the astronomer-priests."
@@ -82,10 +82,6 @@ data:
   parents: []
   relations: {redstncmpct: unaligned, kelwanuk: rival}
   packFolder: shuqash
-  english:
-    demonym: "Shell-Bead People"
-    reading: "SHEL-beed PEE-pul"
-    plural: "Shell-Bead People"
 sohl: {system: {commonSkills: [shuqashlng]}}
 
 # terran_analog: "Landscape: a temperate coast of summer fog and winter rain, with a sheltered island channel, kelp forests and tar seeps, behind which a coastal range divides it from an inland valley of oak savanna and reed marsh under snow mountains."

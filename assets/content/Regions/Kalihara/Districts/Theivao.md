@@ -1,10 +1,11 @@
 ---
 shortcode: theivao
-name: {full: Theivao}
+name: {full: Theivao, demonym: Theivaon}
 type: affiliation
 subType: polity
 description: "A district of Kalihara, an assembly of delegates from its lineage villages and market towns, seated at Kalorakaan."
 data:
+  lang: kali
   templatePriority: null
   epithet: null
   symbol: null

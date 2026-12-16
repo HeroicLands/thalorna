@@ -1,6 +1,6 @@
 ---
 shortcode: okiskak
-name: {full: Okiskak, en: [Fish band]}
+name: {full: Okiskak, en: [Fish band], demonym: Okiskak}
 type: affiliation
 subType: polity
 description: "The Fish band of the Spruce People, who winter above the south-eastern shore of the Fish Lake, keep its sturgeon falls by custom and trade the forest's furs and canoes to the Grass People."

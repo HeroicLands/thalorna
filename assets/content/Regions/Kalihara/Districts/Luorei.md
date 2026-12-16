@@ -1,10 +1,11 @@
 ---
 shortcode: luorei
-name: {full: Luorei}
+name: {full: Luorei, demonym: Luorein}
 type: affiliation
 subType: polity
 description: "A district of Kalihara, an assembly of delegates from its lineage villages and market towns, seated at Narukaan."
 data:
+  lang: kali
   templatePriority: null
   epithet: null
   symbol: null

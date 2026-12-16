@@ -1,6 +1,6 @@
 ---
 shortcode: tokchiaska
-name: {full: One Fire, kiichek: [Ts'uma No'tun], tokc: [tokchi aska]}
+name: {full: One Fire, kiichek: [Ts'uma No'tun], tokc: [tokchi aska], demonym: Tokchi Aska}
 type: affiliation
 subType: polity
 description: "The One Fire, whom the south calls the Serpent People: mound towns of the great river and shell towns of the gulf that light their hearths from a Fire Holder's fire, gathering into a kingdom and scattering again."
@@ -8,7 +8,6 @@ tags: [polity]
 data:
   icon: null
   templatePriority: null
-  english: {demonym: "Fire People", reading: "FIRE PEE-pul", plural: "Fire People"}
   epithet: null
   symbol: a falcon in the stoop, wings folded back, embossed in copper
   culture: tokchiliclt

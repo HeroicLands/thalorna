@@ -1,11 +1,12 @@
 ---
 shortcode: nclvlrnst
-name: {full: Enclave of Lirnasto}
+name: {full: Enclave of Lirnasto, demonym: Lirnastonu}
 type: affiliation
 subType: polity
 description: "The Senali of Lirnasto, the central conclave of Kì'ìch'chik, in the uncut high jungle that the realm of K'ankul keeps its people out of by the one understanding the Senali hold with a human realm."
 tags: []
 data:
+  lang: sina
   templatePriority: null
   epithet: null
   symbol: null

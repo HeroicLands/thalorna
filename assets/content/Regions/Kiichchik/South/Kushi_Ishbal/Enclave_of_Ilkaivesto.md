@@ -1,11 +1,12 @@
 ---
 shortcode: nclvlkvst
-name: {full: Enclave of Ilkaivesto}
+name: {full: Enclave of Ilkaivesto, demonym: Ilkaivestonu}
 type: affiliation
 subType: polity
 description: "The Senali of Ilkaivesto, the southern conclave of Kì'ìch'chik, in the deep of the great swamp below K'ushi Ish'bal's plateau, who have never come up to the plateau."
 tags: []
 data:
+  lang: sina
   templatePriority: null
   epithet: null
   symbol: null

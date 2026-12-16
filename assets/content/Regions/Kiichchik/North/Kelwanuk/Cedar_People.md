@@ -1,6 +1,6 @@
 ---
 shortcode: kelwanuk
-name: {full: Cedar People, kelw: [kelwanuk], kiichek: [Ish'bal Ki'ahk]}
+name: {full: Cedar People, kelw: [kelwanuk], kiichek: [Ish'bal Ki'ahk], demonym: Kelwanuk}
 type: affiliation
 subType: polity
 description: "The Cedar People of the western coast, whom the south calls the Eagle People: plank-house villages on the salmon rivers, noble houses ranked by what they give, and no rule above the house."
@@ -72,7 +72,6 @@ data:
   parents: []
   relations: {redstncmpct: aligned, shuqash: rival, canoekin: rival}
   packFolder: kelwanuk
-  english: {demonym: "Cedar People", reading: "SEE-der PEE-pul", plural: "Cedar People"}
 sohl: {system: {commonSkills: [kelwanuklng]}}
 
 # terran_analog: a temperate rainforest coast of fjords, islands and salmon rivers west of a volcanic range

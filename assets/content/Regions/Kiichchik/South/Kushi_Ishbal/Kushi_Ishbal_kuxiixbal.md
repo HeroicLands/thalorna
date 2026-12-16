@@ -1,6 +1,6 @@
 ---
 shortcode: kuxiixbal
-name: {full: K'ushi Ish'bal}
+name: {full: K'ushi Ish'bal, demonym: K'ushi Ish'balalil}
 type: affiliation
 subType: polity
 description: High altiplano of sacred lakes, pastoral priesthood, and mountain passes—the southern frontier of Kì'ìch'chik civilization.

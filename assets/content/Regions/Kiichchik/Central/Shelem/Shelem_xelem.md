@@ -1,6 +1,6 @@
 ---
 shortcode: xelem
-name: {full: Shelem}
+name: {full: Shelem, demonym: Shelemalil}
 type: affiliation
 subType: polity
 description: River-bound jungle realm of mesa-shadowed city-states and priest-navigators—the Land of Birds, source of Kì'ìch'chik's rarest luxuries.

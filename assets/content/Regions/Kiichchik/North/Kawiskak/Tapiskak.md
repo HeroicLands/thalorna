@@ -1,6 +1,6 @@
 ---
 shortcode: tapiskak
-name: {full: Tapiskak, en: [Copper band]}
+name: {full: Tapiskak, en: [Copper band], demonym: Tapiskak}
 type: affiliation
 subType: polity
 description: "The Copper band of the Spruce People, who summer at the Copper Lake in the north-west and meet the Barren-Ground bands at the treeline each late summer to trade for copper, which this year did not come."

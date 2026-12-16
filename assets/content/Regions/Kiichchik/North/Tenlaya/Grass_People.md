@@ -1,6 +1,6 @@
 ---
 shortcode: tenlaya
-name: {full: Grass People, kiichek: [P'enqal Ch'akal], tenl: [tenlaya]}
+name: {full: Grass People, kiichek: [P'enqal Ch'akal], tenl: [tenlaya], demonym: Tenlaya}
 type: affiliation
 subType: polity
 description: "The Grass People of the central plains, whom the south calls the Coyote People: bison hunters on foot and earth-lodge farmers, led by whoever leads this season."
@@ -80,7 +80,6 @@ data:
   parents: []
   relations: {redstncmpct: aligned, tokchiaska: rival}
   packFolder: tenlaya
-  english: {demonym: "Grass People", reading: "GRASS PEE-pul", plural: "Grass People"}
 sohl: {system: {commonSkills: [tenlayalng]}}
 
 # terran_analog: "a great temperate grassland at the center of a continent, with dry plateaus and salt basins beyond its western mountains"

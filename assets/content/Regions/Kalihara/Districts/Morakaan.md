@@ -1,10 +1,11 @@
 ---
 shortcode: morakaan
-name: {full: Morakaan}
+name: {full: Morakaan, demonym: Morakaanei}
 type: affiliation
 subType: polity
 description: "A district of Kalihara, an assembly of delegates from its lineage villages and market towns, seated at Ithorinu."
 data:
+  lang: kali
   templatePriority: null
   epithet: null
   symbol: null

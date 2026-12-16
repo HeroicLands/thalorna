@@ -1,6 +1,6 @@
 ---
 shortcode: neokbaate
-name: {full: Ne'ok Ba'ate}
+name: {full: Ne'ok Ba'ate, demonym: Ne'ok Ba'atealil}
 type: affiliation
 subType: polity
 description: Isthmus of volcanic gateways and coastal city-states—the liminal trade corridor binding the Kì'ìch'chik north to the south.

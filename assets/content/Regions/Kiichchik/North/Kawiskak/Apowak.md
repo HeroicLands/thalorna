@@ -1,6 +1,6 @@
 ---
 shortcode: apowak
-name: {full: Apowak, en: [Loon band]}
+name: {full: Apowak, en: [Loon band], demonym: Apowak}
 type: affiliation
 subType: polity
 description: "The Loon band of the Spruce People, who winter around the Loon Lake below the treeline, and whose families are splitting over the starving strangers that the lake keeper fed."

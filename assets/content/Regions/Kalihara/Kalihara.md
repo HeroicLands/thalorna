@@ -1,12 +1,12 @@
 ---
 shortcode: kalihara
-name: {full: Kalihara}
+name: {full: Kalihara, demonym: Kaliharan}
 type: affiliation
 subType: polity
 description: "The island polity of Kalihara in the western ocean—one civilization whose custodians count some eighty centuries of keeping what they inherited, closed to the world except through four ports on its eastern coast."
 data:
+  lang: kali
   templatePriority: null
-  english: {demonym: "Kaliharan", reading: "kal-ih-HAR-un"}
   epithet: null
   symbol: null
   governance:

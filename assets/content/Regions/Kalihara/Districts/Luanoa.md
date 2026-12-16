@@ -1,10 +1,11 @@
 ---
 shortcode: luanoa
-name: {full: Luanoa}
+name: {full: Luanoa, demonym: Luanoan}
 type: affiliation
 subType: polity
 description: "A district of Kalihara, an assembly of delegates from its lineage villages and market towns, seated at Manoroa."
 data:
+  lang: kali
   templatePriority: null
   epithet: null
   symbol: null
