@@ -86,15 +86,31 @@ data:
 
 This guide shows how to say the names and words of Thalorna's tongues using ordinary letters. Its rules are few, and once they are learned any word in the setting can be read aloud at sight.
 
-None of Thalorna's peoples write in Roman letters. The spellings here are **Rómandon**, a transcription made for readers, with this guide as its rules. Each letter has one sound wherever it stands, and every letter is sounded, so there are no silent letters. Rómandon is not English spelling. The sound belongs to the letter, and an English word in these pages is only a hint at it. Every language of Thalorna is written in Rómandon and read by these same rules. A language uses some of these sounds and leaves others aside, but no language reads a letter differently.
+None of Thalorna's peoples write in Roman letters. The spellings here are **Rómandon**, a transcription made for readers, with this guide as its rules. Most letters have one sound wherever they stand, and a few combinations, such as _ch_, _kh_ and vowel pairs, are explained below. Rómandon is not English spelling. The sound belongs to the letter, and an English word in these pages is only a hint at it. Every language of Thalorna is written in Rómandon and read by these same rules. A language uses some of these sounds and leaves others aside, but no language reads a letter differently.
 
 ## Letters, marks and sounds
 
-Each sound is given two ways: as a comparison from English, and in the International Phonetic Alphabet (IPA), which records the official pronunciation exactly. IPA is not needed for play. Five small marks show what plain letters cannot: an acute marks the stressed syllable, a grave a short vowel, a diaeresis a vowel group said as two syllables, and a caron or circumflex a rising or falling tone on a held vowel. Each mark has one meaning, most words carry none, and a mark appears only where it changes how the word is said. A reader who ignores every mark still says each word recognizably. Each harder sound comes with a plainer one that is always fine to use instead.
+Each sound is given two ways: as a comparison from English, and in the International Phonetic Alphabet (IPA), which records the official pronunciation exactly. IPA is not needed for play. Five small marks show what plain letters cannot: an acute marks the stressed syllable, a grave a short vowel, and a diaeresis a vowel group said as two syllables. On a held vowel, a caron marks a rising tone and a circumflex marks a falling tone. Most words carry no mark, and a mark appears only where it changes how the word is said. A reader who ignores every mark still says each word recognizably. Each harder sound comes with a plainer one that is always fine to use instead.
+
+## Seven names, said
+
+In the "Say it" column, hyphens separate syllables and capital letters show which syllable to stress.
+
+Each name below is read with the rules in this guide: _a_ as in _father_, _kh_ as in _loch_, each vowel or vowel group a syllable, and the stress on the second-to-last syllable of a longer word unless an acute moves it.
+
+| Name      | Say it             | IPA                  | Rules used                                                   |
+| --------- | ------------------ | -------------------- | ------------------------------------------------------------ |
+| Thalorna  | _thah-LOHR-nah_    | [/θɑˈlornɑ/]{.ipa}   | _th_ is one sound; three vowels, stress on the second        |
+| Khazari   | _khah-ZAH-ree_     | [/xɑˈzɑri/]{.ipa}    | _kh_ is one sound; three vowels, stress on the second        |
+| Senali    | _seh-NAH-lee_      | [/sɛˈnɑli/]{.ipa}    | three vowels, stress on the second                           |
+| Viléria   | _vee-LEH-ree-ah_   | [/viˈlɛriɑ/]{.ipa}   | the acute marks the stress; _i_ and _a_ are said apart       |
+| Kalihara  | _kah-lee-HAH-rah_  | [/kɑliˈhɑrɑ/]{.ipa}  | _h_ is sounded; four vowels, stress on the third             |
+| Élavendri | _EH-lah-vehn-dree_ | [/ˈɛlɑvɛndri/]{.ipa} | the acute marks the stress and does not change the _e_       |
+| Tantsou   | _TAHN-tsoh_        | [/ˈtɑntsoʊ/]{.ipa}   | _ts_ is one sound; _ou_ is one syllable; stress on the first |
 
 ## Vowels
 
-Each Rómandon vowel letter has one sound, stressed or not, at the start of a word or at its end, where an English vowel letter changes its sound from word to word. A final _e_ is sounded too, never silent as in English spelling: _kele_ is _KEH-leh_, [/ˈkɛlɛ/]{.ipa}.
+Each Rómandon vowel keeps its sound in every position, stressed or unstressed, where an English vowel letter changes its sound from word to word. Always pronounce a final _e_, as in _kele_, _KEH-leh_, [/ˈkɛlɛ/]{.ipa}.
 
 ```sql
 SELECT array_to_string(list_transform(letters, x -> '_' || x || '_'), ', ') AS "Letter",
@@ -120,7 +136,7 @@ _iy_ is an _ee_ that closes on a slight _y_, as in _siy_, [/sij/]{.ipa}, and _uy
 
 A _y_ joins the vowel before it only in _iy_ and _uy_, and only where no vowel follows it. Everywhere else _y_ is the consonant of _yes_, and before a vowel it starts the next syllable: _kaya_ is _KAH-yah_, [/ˈkɑjɑ/]{.ipa}, and _koyo_ is _KOH-yoh_, [/ˈkojo/]{.ipa}.
 
-Any other two vowels side by side are both said, each its own syllable: _koa_ is _KOH-ah_, [/ˈkoɑ/]{.ipa}, and _kao_ is _KAH-oh_, [/ˈkɑo/]{.ipa}.
+The pairs _aa_, _ii_ and _uu_ each make one held vowel. When two vowels form neither a glide nor a held vowel, say them in separate syllables: _koa_ is _KOH-ah_, [/ˈkoɑ/]{.ipa}, and _kao_ is _KAH-oh_, [/ˈkɑo/]{.ipa}.
 
 ### Held vowels
 
@@ -158,11 +174,11 @@ FROM letters WHERE language = 'thalorna-note-doc-prnncthlrn' AND kind = 'consona
 
 ### Letters not used
 
-Two letters of the roman alphabet stand alone in no Rómandon word. The letter _c_ appears only inside _ch_, so a hard _c_ is written _k_. The letter _x_ is never used.
+Rómandon uses _c_ only in _ch_ and never uses _x_. Write a hard _c_ as _k_. These rules cover Rómandon names. A name given as a translation, such as Celestial Order or The Great Convergence, is ordinary English.
 
 ### _h_ beside a consonant
 
-An _h_ that is not part of one of the pairs above (_ch_, _sh_, _th_, _dh_, _kh_, _gh_, _zh_) is a breath. Before a consonant it is a breath leading into it: _hlask_ opens on a breathy _l_, [/hlɑsk/]{.ipa}. After a consonant it is a breath following it: _bharava_ is a _b_ with a puff of air after it, _b-hah-RAH-vah_, [/bʱɑˈrɑvɑ/]{.ipa}. At the end of a word it is a soft breath, as in _sah_, [/sɑh/]{.ipa}. A silent _h_ may be said instead.
+An _h_ that is not part of one of the pairs above (_ch_, _sh_, _th_, _dh_, _kh_, _gh_, _zh_) is a breath. Before a consonant it is a breath leading into it: _hlask_ opens on a breathy _l_, [/hlɑsk/]{.ipa}. After a consonant it is a breath following it: _bharava_ is a _b_ with a puff of air after it, _b-hah-RAH-vah_, [/bʱɑˈrɑvɑ/]{.ipa}. At the end of a word it is a soft breath, as in _sah_, [/sɑh/]{.ipa}. You may also leave the _h_ silent in these examples.
 
 ### Doubled consonants
 
@@ -178,7 +194,7 @@ An apostrophe is a catch in the throat, the little stop in the middle of _uh-oh_
 
 ## The marks
 
-Five marks appear on vowels, each with one meaning:
+Five marks appear on vowels:
 
 | Mark       | Written                 | What it shows                       |
 | ---------- | ----------------------- | ----------------------------------- |
@@ -196,7 +212,7 @@ Most words need no mark for stress, because it follows one easy rule. A word of 
 
 An **acute** marks a stressed syllable that the rule would not choose. It changes the stress, not the vowel's sound. _Kélara_ is _KEH-lah-rah_, [/ˈkɛlɑrɑ/]{.ipa}, and _Kelará_ is _keh-lah-RAH_, [/kɛlɑˈrɑ/]{.ipa}. The name _Rómandon_ carries one too: the rule alone gives _roh-MAHN-dohn_, and the acute moves the stress to the first syllable, _ROH-mahn-dohn_, [/ˈromɑndon/]{.ipa}. A word carries at most one acute. On a vowel group it sits on the first letter: _Kairela_ is _ky-REH-lah_, [/kaɪˈrɛlɑ/]{.ipa}, and _Káirela_ is _KY-reh-lah_, [/ˈkaɪrɛlɑ/]{.ipa}.
 
-A **tone** mark also shows the stressed syllable, so the full rule is short: the syllable with an acute is stressed; failing that, the syllable with a tone; failing that, the rule above.
+A **tone** mark also shows the stressed syllable. Stress the syllable with the acute. If there is no acute, stress the syllable with the tone mark. If neither mark appears, use the usual stress rule.
 
 Where an acute falls on a short vowel, both marks are written, the acute above the grave: _bòtòn_ is _BUT-un_, [/ˈbʌtʌn/]{.ipa}, and _bòtò́n_ is _but-UN_, [/bʌˈtʌn/]{.ipa}.
 
@@ -212,17 +228,17 @@ A toned syllable is also the stressed one, unless an acute sits elsewhere in the
 
 ## Counting syllables
 
-Every vowel or vowel group makes one syllable, and _y_ is never a vowel: it is the consonant of _yes_, or it closes a glide after a vowel. Read a word from left to right, taking the longest group of letters this guide lists first: each letter belongs to only one group. The one exception is a glide that ends in _y_, which is not taken when a vowel follows, because that _y_ starts the next syllable. Capital letters sound the same as small ones.
+Every vowel or vowel group makes one syllable, and _y_ is never a vowel: it is the consonant of _yes_, or it closes a glide after a vowel. Read from left to right. At each step, take the longest group of letters you can match in this guide. Use each letter only once. The one exception is a glide that ends in _y_, which is not taken when a vowel follows, because that _y_ starts the next syllable. Capital letters sound the same as small ones.
 
 A hyphen inside a word keeps two letters from forming a group, without adding a sound or a second stress: _as-ha_ has an _s_ and then an _h_, [/ˈɑshɑ/]{.ipa}, while _asha_ has the _sh_ of _ship_, [/ˈɑʃɑ/]{.ipa}. A compound is read as one word, with one stress. A stem written with a hyphen at its end, such as _zevr-_, is never said alone; it is always joined to an ending that opens on a vowel.
 
 ## Names of peoples
 
-The name of a people of the setting, and the word for one of its people, are Rómandon like the name of any in-world subject, and this guide reads them. A people's name is written the way its own language writes it, and the word for one person follows that language's own pattern; where the language's note states the pattern, the word follows it. English text uses the same spelling, marks and all; a people's name has no separate English spelling. So _Vilérian_, the word for one of the [[lore-vylarianclt|Vilérian]] people, is said _vee-LEH-ree-ahn_, [/viˈlɛriɑn/]{.ipa}. Without its acute the word would take the usual stress, _vee-leh-REE-ahn_, so the mark is part of how the word is written. A place that has no demonym form in its own language keeps its declared English word as the demonym, as Hellád Region keeps Helladian.
+Use Rómandon for the name of a people and the word for one member. Keep the spelling and marks in English, too. A people's name is written the way its own language writes it, and the word for one person follows that language's own pattern; where the language's note states the pattern, the word follows it. So _Vilérian_, the word for one of the [[lore-vylarianclt|Vilérian]] people, is said _vee-LEH-ree-ahn_, [/viˈlɛriɑn/]{.ipa}. Without its acute the word would take the usual stress, _vee-leh-REE-ahn_, so the mark is part of how the word is written. A demonym names someone from a place. If the local language has no such word, keep the established English one. Hellád Region keeps Helladian.
 
 ## Punctuation
 
-When a line of a Thalorna tongue is written out, such as a quoted line of Élavendri or a verse of a Senali poem, it uses one shared set of punctuation, and each mark says what kind of sentence it closes. English prose around it keeps ordinary English punctuation, and these marks appear only inside the line itself. Most of them look familiar. Three are worth learning, because they carry what a voice would: `‼` closes an order, `«` and `»` open and close a quotation, and `‹` and `›` mark a quotation inside another.
+When a line of a Thalorna tongue is written out, such as a quoted line of Élavendri or a verse of a Senali poem, it uses one shared set of punctuation. All Thalorna languages use the same punctuation in Rómandon. Some marks show how a sentence ends. Others mark pauses, quotations or breaks in verse. English prose around it keeps ordinary English punctuation, and these marks appear only inside the line itself. Most of them look familiar. Three are worth learning, because they carry what a voice would: `‼` closes an order, `«` and `»` open and close a quotation, and `‹` and `›` mark a quotation inside another.
 
 | Mark    | What it does                                                                      |
 | ------- | --------------------------------------------------------------------------------- |
