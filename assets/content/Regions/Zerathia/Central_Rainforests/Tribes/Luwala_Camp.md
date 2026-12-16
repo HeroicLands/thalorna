@@ -1,6 +1,6 @@
 ---
 shortcode: luwalacamp
-name: {full: Luwala Camp}
+name: {full: Luwala Camp, demonym: Luwala}
 type: place
 subType: settlement
 description: "The last river camp on the Dark River below the drowned plain, where the bark boats of the dead are launched and every boat bound upriver is stopped."

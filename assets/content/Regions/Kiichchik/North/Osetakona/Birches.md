@@ -1,6 +1,6 @@
 ---
 shortcode: kaniestraten
-name: {full: Birches, oset: [kaniestraten]}
+name: {full: Birches, oset: [kaniestraten], demonym: Kaniestratenkona}
 type: place
 subType: settlement
 description: "Birches, a Birch People village on the last edge of the forest, which trades with the Grass People every summer, is raided by them some springs, and sends the Grove's best speaker to the Red Quarry."

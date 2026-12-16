@@ -1,6 +1,6 @@
 ---
 shortcode: sazumun2
-name: {full: Sazumun}
+name: {full: Sazumun, demonym: Sazumunian}
 type: place
 subType: settlement
 description: "A white-walled port at the mouth of the Alz River, where the tide lifts every hull twice a day, every cargo waits under seal in a bonded warehouse, and the merchant guilds of the House of Factors decide who may land at all."

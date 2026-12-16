@@ -1,6 +1,6 @@
 ---
 shortcode: milazun
-name: {full: Milazun}
+name: {full: Milazun, demonym: Milazunian}
 type: place
 subType: region
 description: "The small rose island south of the Taruzelian narrows: sheltered valleys of roses, orchards and thyme, still-houses that distill attar, the merchant town of Shamular, and the summer houses of guild families."

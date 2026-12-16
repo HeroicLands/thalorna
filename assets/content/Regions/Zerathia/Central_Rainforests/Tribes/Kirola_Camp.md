@@ -1,6 +1,6 @@
 ---
 shortcode: kirolacamp
-name: {full: Kirola Camp}
+name: {full: Kirola Camp, demonym: Kirola}
 type: place
 subType: settlement
 description: "The long-held camp on the northern forest edge where the Kirola keep their line of grave-posts and meet the Okharik herders at the dry-season pasture."

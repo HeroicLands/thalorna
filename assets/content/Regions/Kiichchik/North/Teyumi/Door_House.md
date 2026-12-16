@@ -1,6 +1,6 @@
 ---
 shortcode: hepuhosa
-name: {full: Door House, teyu: [hepuhosa]}
+name: {full: Door House, teyu: [hepuhosa], demonym: Hepuhosami}
 type: place
 subType: settlement
 description: "The Door House: the great house of the Canyon of Houses with a door cut through its outer wall, where the house heads swear their oath and the hungry of the north are coming to be fed."

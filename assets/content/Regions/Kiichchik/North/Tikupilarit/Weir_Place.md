@@ -1,6 +1,6 @@
 ---
 shortcode: taqvamiq
-name: {full: Weir Place, tiku: [taqvamiq]}
+name: {full: Weir Place, tiku: [taqvamiq], demonym: Taqvamiqrit}
 type: place
 subType: settlement
 description: "Weir Place: a river village of the Lake Tundra, behind its salmon weirs, where the forest hunters come down in spring to trade."

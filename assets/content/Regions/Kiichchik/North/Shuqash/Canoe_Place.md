@@ -1,6 +1,6 @@
 ---
 shortcode: kulaywil
-name: {full: Canoe Place, shuq: [kulaiwil]}
+name: {full: Canoe Place, shuq: [kulaiwil], demonym: Kulaiwilash}
 type: place
 subType: settlement
 description: "Canoe Place: the greatest harbor of the Bead Coast, where the Canoe Kin keep their house and their yard, the Sky Elder keeps the Measure, and the chiefs gather for the Reckoning."

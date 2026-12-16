@@ -1,6 +1,6 @@
 ---
 shortcode: khamisar
-name: {full: Khamisar}
+name: {full: Khamisar, demonym: Khamisarian}
 type: place
 subType: region
 description: "The fortress island at the heart of the Taruzelian archipelago, high and cliff-bound over the narrows: Yamuzel, its Strait Fortress and its yards, signal towers on every height, and veterans' plots on the southern slopes."

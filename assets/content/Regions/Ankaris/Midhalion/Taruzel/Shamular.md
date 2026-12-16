@@ -1,6 +1,6 @@
 ---
 shortcode: shamular
-name: {full: Shamular}
+name: {full: Shamular, demonym: Shamularian}
 type: place
 subType: settlement
 description: "The merchant city of Milazun, on the island's one good harbor: a market square that smells of attar of rose and resin, perfumers who make a scent for one wearer, and a Warden of the Seals who keeps the mark of every still-house on the island."

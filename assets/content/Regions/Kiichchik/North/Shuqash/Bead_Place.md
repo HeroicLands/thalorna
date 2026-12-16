@@ -1,6 +1,6 @@
 ---
 shortcode: shuqwil
-name: {full: Bead Place, shuq: [shuqwil]}
+name: {full: Bead Place, shuq: [shuqwil], demonym: Shuqwilash}
 type: place
 subType: settlement
 description: "Bead Place: the drilling town of Bead Island, where nearly every household makes shell beads and the counter's strands are the ones the coast measures against."

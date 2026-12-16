@@ -1,6 +1,6 @@
 ---
 shortcode: gwemlasis
-name: {full: Adze Beach, kelw: [gwemlasis]}
+name: {full: Adze Beach, kelw: [gwemlasis], demonym: Gwemlasisanuk}
 type: place
 subType: settlement
 description: "Adze Beach: the island village of the Adze House, where the coast's war canoes are cut from the oldest cedars, and whose chief sells them to whichever house he wants to see sit first."

@@ -1,6 +1,6 @@
 ---
 shortcode: hitusel
-name: {full: Hitusel}
+name: {full: Hitusel, demonym: Hituselian}
 type: place
 subType: settlement
 description: "A fishing town on a low headland of Visizel's western coast, north of Sazumun: boats drawn up on two sandy coves, a reef offshore that gives the town its name, and below it the tanning pits whose leather the city buyers ride out for."

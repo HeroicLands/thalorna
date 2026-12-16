@@ -1,6 +1,6 @@
 ---
 shortcode: lamekis
-name: {full: Bear Beach, kelw: [lamekis]}
+name: {full: Bear Beach, kelw: [lamekis], demonym: Lamekisanuk}
 type: place
 subType: settlement
 description: "Bear Beach: the Bear House's village at the mouth of the South River, the southernmost of the coast, which receives the Northern Strand of beads, sells captives to every house, and means to take the first seat."

@@ -1,6 +1,6 @@
 ---
 shortcode: kavrumiq
-name: {full: Walrus Place, tiku: [kavrumiq]}
+name: {full: Walrus Place, tiku: [kavrumiq], demonym: Kavrumiqrit}
 type: place
 subType: settlement
 description: "Walrus Place: the largest village of the Ice Coast, on a cape above a walrus beach, whose winter house is the greatest on the coast and the birthplace of the Sent-Share Feast."

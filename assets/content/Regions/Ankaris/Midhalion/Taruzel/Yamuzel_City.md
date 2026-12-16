@@ -1,6 +1,6 @@
 ---
 shortcode: yamuzel2
-name: {full: Yamuzel}
+name: {full: Yamuzel, demonym: Yamuzelian}
 type: place
 subType: settlement
 description: "The Confederation's naval stronghold on the narrows between the islands of Taruzel: a fortress over the strait, the yards that build the fleet, admirals' houses on the height, and a Veterans' Quarter where the war's children have come of age."

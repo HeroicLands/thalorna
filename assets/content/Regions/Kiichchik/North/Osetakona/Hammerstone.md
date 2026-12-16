@@ -1,6 +1,6 @@
 ---
 shortcode: kahnekwaroten
-name: {full: Hammerstone, oset: [kahnekwaroten]}
+name: {full: Hammerstone, oset: [kahnekwaroten], demonym: Kahnekwarotenkona}
 type: place
 subType: settlement
 description: "Hammerstone, the Copper People's chief village on the Copper Lake, where smiths beat pure copper cold for the whole north and the Grove argues about who may buy it."

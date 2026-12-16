@@ -1,6 +1,6 @@
 ---
 shortcode: tashilar
-name: {full: Tashilar}
+name: {full: Tashilar, demonym: Tashilarian}
 type: place
 subType: region
 description: "The southernmost Taruzelian island, low and fair-skied in the lee of the larger islands: Bazunel and its Painted Harbor on the southern shore, terraced farms to the hilltops, and the clearest night skies in the archipelago."

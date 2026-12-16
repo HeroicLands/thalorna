@@ -1,6 +1,6 @@
 ---
 shortcode: ngotolacamp
-name: {full: Ngotola Camp}
+name: {full: Ngotola Camp, demonym: Ngotola}
 type: place
 subType: settlement
 description: "The clearing by the honey trees where the bands of the Ngotola gather each flowering and camp beside the leader's fire."

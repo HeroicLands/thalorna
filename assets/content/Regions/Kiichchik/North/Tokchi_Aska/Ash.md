@@ -1,6 +1,6 @@
 ---
 shortcode: ishochi
-name: {full: Ash, tokc: [ishochi]}
+name: {full: Ash, tokc: [ishochi], demonym: Ishochili}
 type: place
 subType: settlement
 description: "Ash, the largest swamp-edge town of the Dark Water, which takes in the households whose fires have been put out and says it was founded by the coast women Pakalo saved."

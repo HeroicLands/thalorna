@@ -1,6 +1,6 @@
 ---
 shortcode: taruzelrgn
-name: {full: Taruzel Region}
+name: {full: Taruzel Region, demonym: Taruzelian}
 type: place
 subType: region
 description: "A revolution won at sea and sold by its financiers: the Taruzelian archipelago in the eastern Vilérian Sea, off the coast of the Kingdom of Amradad—five merchant city-states of the Confederation of Taruzelian States, their islands of harbors, hills and scrub, and the channels between them."

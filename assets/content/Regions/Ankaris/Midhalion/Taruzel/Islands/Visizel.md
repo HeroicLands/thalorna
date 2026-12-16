@@ -1,6 +1,6 @@
 ---
 shortcode: visizel
-name: {full: Visizel}
+name: {full: Visizel, demonym: Visizelian}
 type: place
 subType: region
 description: "The westernmost and greenest of the Taruzelian islands: the Alz River and its timber woods, Sazumun on the tidal harbor at the river's mouth, the tanning pits of Hitusel up the coast, and hill country in the interior."

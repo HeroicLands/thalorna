@@ -1,6 +1,6 @@
 ---
 shortcode: tsiorhenten
-name: {full: Dawn Place, oset: [tsiorhenten]}
+name: {full: Dawn Place, oset: [tsiorhenten], demonym: Tsiorhentenkona}
 type: place
 subType: settlement
 description: "The Dawn Place: the Dawn People's village that the men from the water burned, moved a day inland out of sight of the sea, with four places at the kettle neither closed nor given up."

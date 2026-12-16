@@ -1,6 +1,6 @@
 ---
 shortcode: yaluhepu
-name: {full: Moon Door, teyu: [yaluhepu]}
+name: {full: Moon Door, teyu: [yaluhepu], demonym: Yaluhepumi}
 type: place
 subType: settlement
 description: "The Moon Door: a small great house in a narrow canyon of the Cave Mesas, facing a cleft in the western wall into which the autumn full moon sets, where the stores of the north are counted in moons, with a signal fire on the rim that can be seen from the Canyon of Houses."

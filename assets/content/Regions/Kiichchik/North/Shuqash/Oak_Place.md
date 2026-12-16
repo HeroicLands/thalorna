@@ -1,6 +1,6 @@
 ---
 shortcode: tulishwil
-name: {full: Oak Place, shuq: [tulishwil]}
+name: {full: Oak Place, shuq: [tulishwil], demonym: Tulishwilash}
 type: place
 subType: settlement
 description: "Oak Place: the largest town of the Oak Valleys, where the coast comes over the pass for the Acorn Gathering and the first watch fire stands on the ridge above."

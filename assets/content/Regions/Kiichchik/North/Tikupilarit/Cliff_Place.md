@@ -1,6 +1,6 @@
 ---
 shortcode: napamiq
-name: {full: Cliff Place, tiku: [napamiq]}
+name: {full: Cliff Place, tiku: [napamiq], demonym: Napamiqrit}
 type: place
 subType: settlement
 description: "Cliff Place: a village of houses on stilts up the face of a rock island off the Ice Coast, home of the coast's best walrus hunters and ivory carvers, and of its strongest shaman."
