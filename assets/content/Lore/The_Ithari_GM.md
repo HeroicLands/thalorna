@@ -8,7 +8,9 @@ tags: [gm, history, mystery]
 data: {packFolder: settinglore}
 ---
 
-For evidence and optional campaign readings, see [[doc-mysteriesgm|Running Thalorna's Mysteries (GM)]].
+:::secret
+For evidence and optional campaign readings, the [[doc-thlgmdesk|Thalorna Game Master Portal]] leads to the Mysteries toolkit.
+:::
 
 > **GM-only document.** This note puts accounts and sites beside one another for the GM. One point is settled: the people the Senali call the Earlier Strangers were the island's teachers. Everything else here is conjecture, not canon. None is the answer, every other question stays open, and a campaign may use any of them or none.
 

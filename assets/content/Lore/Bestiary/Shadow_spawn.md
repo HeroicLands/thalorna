@@ -22,7 +22,7 @@ Beyond those three the creatures are as various as their places. Some are the de
 
 ## The Marks {#marks}
 
-A mark is something a traveler sees or hears. The account's holders read each as the Shadow's sign. Other people read the same thing as the cold of the place, the field's dread or the mark of a bad death, and each reading stands as the people who hold it tell it.
+A mark is something a traveler sees or hears. The account's holders read each as the Shadow's sign. Other people read the same thing as the cold of the place, the field's dread or the mark of a bad death, and each reading stands for the people who hold it.
 
 | Mark                      | What a traveler sees                                                                                           | Where the notes show it                                                                                                        |
 | ------------------------- | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
@@ -45,7 +45,7 @@ The notes show a person marked in three steps, and they do not say how fast any 
 
 :::secret
 
-**Three readings of the marks.** The Game Master can hold the marks to any of these; none is the setting's answer, and the toolkit [[doc-mysteriesgm|Running Thalorna's Mysteries]] sets out the same three for the Shadow as a whole.
+**Three readings of the marks.** The Game Master can hold the marks to any of these; none is the setting's answer, and the readings the [[doc-thlgmdesk|Thalorna Game Master Portal]] leads to set out the same three for the Shadow as a whole.
 
 - **One force.** The marks are one corruption showing itself in different places. A party that learns to spot the marks can link cases in distant lands. This rules out a campaign in which two marked places have nothing to do with each other.
 - **Several causes.** Each place's marks have their own cause: a bad death, a field's dread, a rite gone wrong. A remedy that works at one will not work at the next. This rules out reading one place's cure into another.

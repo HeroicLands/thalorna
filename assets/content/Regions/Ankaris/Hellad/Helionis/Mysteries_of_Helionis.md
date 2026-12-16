@@ -54,7 +54,7 @@ The singers of Helionis invoke her for that reason: a song comes to a singer as 
 The mystery cults teach by revelation in stages, and each stage promises knowledge beyond the last. What a stage reveals belongs to those who have reached it.
 
 :::secret
-**What a stage reveals is the campaign's to choose.** The cults teach by stages and keep each stage from those who have not reached it, and Thalorna fixes nothing more about the content. No stage confirms a metaphysical truth, and the readings below are tools for a campaign, in the manner of [[doc-mysteriesgm|Running Thalorna's Mysteries (GM)]].
+**What a stage reveals is the campaign's to choose.** The cults teach by stages and keep each stage from those who have not reached it, and Thalorna fixes nothing more about the content. No stage confirms a metaphysical truth, and the readings below are tools for a campaign, in the manner of the readings the [[doc-thlgmdesk|Thalorna Game Master Portal]] leads to.
 
 **Observable evidence.**
 

@@ -40,7 +40,9 @@ ORDER BY CASE subType WHEN 'birthsign' THEN 1 ELSE 2 END,
 
 ## Running mysteries at the table {#for-the-gm}
 
-[[doc-mysteriesgm|Running Thalorna's Mysteries (GM)]] is the Game Master's page: evidence and optional campaign readings for the world's unresolved mysteries.
+:::secret
+The [[doc-thlgmdesk|Thalorna Game Master Portal]] is the Game Master's page. It leads to evidence and optional campaign readings for the world's unresolved mysteries.
+:::
 
 ## Elsewhere in Thalorna {#elsewhere}
 

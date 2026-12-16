@@ -7,7 +7,9 @@ tags: [souls, spirits, metaphysics, gm]
 data: {packFolder: settinglore}
 ---
 
-For evidence and optional campaign readings, see [[doc-mysteriesgm|Running Thalorna's Mysteries (GM)]].
+:::secret
+For evidence and optional campaign readings, the [[doc-thlgmdesk|Thalorna Game Master Portal]] leads to the Mysteries toolkit.
+:::
 
 The cosmology of [[place-worldthlrn|the World of Thalorna]] holds that the **soul** is the locus of identity and the connection between a being and the non-physical layer of reality. **Aura**, in game terms, is the measure of the soul's strength: its depth, coherence, and capacity to engage with the formless arcane potential.
 
