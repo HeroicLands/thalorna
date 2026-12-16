@@ -28,7 +28,7 @@ History
 : origins, turning points, recent events, timelines, and the myths people tell about them. History explains present customs and conflicts; recent events give people something to argue about and adventurers something to do.
 
 Place
-: landforms, climate, seasons, ecology, resources, waterways, routes, settlements, and where each lies. Geography should shape where people live, trade, travel, and build defenses. If magic changes the expected pattern, show its consequences. Where a feature defies the land around it—a desert between forest and sea—give the reason, even in a sentence.
+: landforms, climate, seasons, ecology, resources, waterways, routes, settlements, and where each lies. Geography should shape where people live, trade, travel, and build defenses. If magic changes the expected pattern, show its consequences. Where a feature defies the land around it (a desert between forest and sea), give the reason, even in a sentence.
 
 Livelihood
 : population, rural and urban life, resources, production, trade, wealth, currency, and the practical effects of technology or magic.
@@ -51,11 +51,11 @@ The authors stress cause and effect. A resource changes trade; trade changes roa
 
 There are two ways to find what is distinctive about a setting. A **hook-first** approach chooses a compelling idea and develops a world that supports it. A **history-first** approach lets the setting's geography, institutions, and events develop, then identifies what has become most interesting. For an established corpus, the useful question is what is already distinctive about this place, and how its history, geography, and institutions explain that distinction. Do not force every note toward a single dramatic hook.
 
-One test serves every region and polity overview: it says in a sentence what this place is about. Pair that sentence with the specialty an outsider remembers the place for—its swords, its wine, its archives, its flood—and the overview has its hook.
+One test serves every region and polity overview: it says in a sentence what this place is about. Pair that sentence with the specialty an outsider remembers the place for (its swords, its wine, its archives, its flood), and the overview has its hook.
 
 ## Choose a voice that suits the subject
 
-**The natural voice is someone who knows the subject teaching it to someone new.** A god and that god's festival are best explained by one of the god's priests—a high priest, or a low priest with the patience for a newcomer—speaking to a person who has just arrived at the temple. A region is described by someone who has lived and worked in it, talking to a traveler who has not. A guild is explained by a member bringing on an apprentice, a law by the person who enforces it, a road by the carter who drives it. The speaker knows what a newcomer needs first, what a newcomer gets wrong, and which story makes the point stick. That teaching stance is what makes a note approachable. The speaker addresses the newcomer directly, so second person is the ordinary form of these passages.
+**The natural voice is someone who knows the subject teaching it to someone new.** A god and that god's festival are best explained by one of the god's priests (a high priest, or a low priest with the patience for a newcomer) speaking to a person who has just arrived at the temple. A region is described by someone who has lived and worked in it, talking to a traveler who has not. A guild is explained by a member bringing on an apprentice, a law by the person who enforces it, a road by the carter who drives it. The speaker knows what a newcomer needs first, what a newcomer gets wrong, and which story makes the point stick. That teaching stance is what makes a note approachable. The speaker addresses the newcomer directly, so second person is the ordinary form of these passages.
 
 **A note takes two voices, and its sections decide which.**
 
@@ -64,7 +64,7 @@ One test serves every region and polity overview: it says in a sentence what thi
 
 A region note opens in the teaching voice and turns to the gazetteer voice at its realms and its present; a city's _Arriving_ is taught, and its politics are stated.
 
-A teacher orders the lesson. Begin with **common knowledge**—what a local grows up knowing and a newcomer has to be told—and move from what any child knows to what an informed adult knows: who rules, then on what terms, then who opposes them this year. A warning is one of the strongest teaching devices: what gets a newcomer into trouble carries a rule and the attitude behind it in one sentence, and it is often the first thing a priest or a local says.
+A teacher orders the lesson. Begin with **common knowledge**, what a local grows up knowing and a newcomer has to be told, and move from what any child knows to what an informed adult knows: who rules, then on what terms, then who opposes them this year. A warning is one of the strongest teaching devices: what gets a newcomer into trouble carries a rule and the attitude behind it in one sentence, and it is often the first thing a priest or a local says.
 
 Describe society **from within** through the voices of people who occupy different places in it: a farmer, noble, soldier, ruler, or person outside the law. Add **outside views** from travelers, merchants, pilgrims, diplomats, and others. These perspectives reveal living conditions, motives, assumptions, and conflicts that a neutral description can miss. They should not all sound alike or claim to speak for an entire culture.
 
@@ -113,10 +113,10 @@ For an organization, name what a group does, what it wants, why it wants it, who
 
 ## Write sentences a reader understands on the first pass
 
-The prose of these notes is adult reference writing. Sentences run long—twenty to
-forty words is normal—and they use the whole of the punctuation: colons that
-introduce a list, semicolons that join parallel statements, em-dash pairs that
-gloss a term in place. What they never do is leave the reader holding something
+The prose of these notes is adult reference writing. A note's sentences average
+20 words or fewer, and a sentence over 40 words is rare. They use colons that
+introduce a list and semicolons that join parallel statements; an em dash appears
+only on an attribution line. What they never do is leave the reader holding something
 unresolved. Every pronoun has a named referent, every abstraction is cashed out in
 the sentence that raises it, and the shape of a long sentence comes from
 parallelism rather than from stacked clauses.
@@ -140,22 +140,22 @@ Aim between them:
 
 | Test                                           | Target       | The primer failure | The opacity failure |
 | ---------------------------------------------- | ------------ | ------------------ | ------------------- |
-| Words per sentence, mean                       | 22 to 27     | under 12           | over 27             |
-| Longest sentence in a section                  | 35 to 45     | under 20           | over 45             |
+| Words per sentence, mean                       | 14 to 20     | under 12           | over 20             |
+| Longest sentence in a section                  | 25 to 40     | under 15           | over 40             |
 | Flesch reading ease                            | 50 to 72     | over 80            | under 45            |
 | Syllables per word                             | 1.45 to 1.60 | under 1.30         | over 1.65           |
 | Sentences with two or more subordinate clauses | few          | none               | many                |
 
 A low score is not by itself a defect, and neither is a long sentence. A sentence
-carried on a parallel list may run past the cap and still be right, because a colon
+carried on a parallel list may run past 40 words and still be right, because a colon
 introducing three members reads at speed however long it is. What decides clarity
 is the three rules below.
 
 ### Name the referent
 
 A pronoun may not carry an idea the reader has to reconstruct. Where _this_, _it_
-or _that_ points at a whole preceding argument, gloss it in place with an em-dash
-pair, so the reader never has to look back.
+or _that_ points at a whole preceding argument, restate the argument in a few
+words in its place, so the reader never has to look back.
 
 ### Cash out the abstraction in the sentence that raises it
 
@@ -187,8 +187,8 @@ _reflects_ adds no fact.
 
 - **Arguing with an unstated alternative.** _Rather than_, _not merely_, _not
   simply_, _not just_, _not X but Y_, _which is why_ and _what makes X Y_ argue
-  with a position the reader never took. The summarizing verbs—_reflects_,
-  _embodies_, _represents_, _underpins_, _exemplifies_—add no fact; they restate
+  with a position the reader never took. The summarizing verbs (_reflects_,
+  _embodies_, _represents_, _underpins_, _exemplifies_) add no fact; they restate
   the sentence before at a higher altitude.
 - **The abstraction with no people in it.** _The construction and maintenance of
   mounds represents significant labor investment_ holds five abstract nouns and
@@ -201,14 +201,14 @@ _reflects_ adds no fact.
   is comfortable when they are parallel. Three means the sentence carries an
   argument it should split.
 - **The invented observer.** A fact followed by a hypothetical person who notices,
-  judges or corrects it—_…, and a Nordman will tell you…_, _…, and anyone who…_,
-  _…, and you will find…_—is filler. Stop at the fact, or make the consequence the
+  judges or corrects it (_…, and a Nordman will tell you…_, _…, and anyone who…_,
+  _…, and you will find…_) is filler. Stop at the fact, or make the consequence the
   subject. A named or specified speaker whose account the note attributes is a
   different thing, and is welcome.
 - **Talking at the reader instead of to them.** Second person is natural and
-  welcome in a teaching passage, where the teacher addresses the newcomer—the priest telling you
+  welcome in a teaching passage, where the teacher addresses the newcomer (the priest telling you
   what the festival asks of you, the local telling you which ford floods in
-  spring—and in a creature's first-encounter Appearance or a scenario's
+  spring), and in a creature's first-encounter Appearance or a scenario's
   read-aloud text. Keep the address steady through a passage rather than
   slipping in and out of it. What fails is the hectoring form: a rhetorical
   question the passage never answers, or exclamation in place of a fact worth
@@ -224,9 +224,9 @@ _reflects_ adds no fact.
    the rest of the sentence stand.
 3. **Qualify a kind of thing; assert a named thing.** _Most manors have a mill_,
    against _the temple at the ford is closed_.
-4. **Name the person who does the thing.** Not _agricultural labor_ but _the
-   tenant who owes two days' work_; not _the fiscal apparatus_ but _the
-   customs-house_.
+4. **Name the person who does the thing.** Write _the tenant who owes two days'
+   work_ for _agricultural labor_, and _the customs-house_ for _the fiscal
+   apparatus_.
 5. **Put the number in the sentence.** _Twenty-four counties._ _A fleet of
    thirty-seven vessels._ Do not defer to a table what fits in a clause.
 6. **Open a paragraph on its subject or on a concrete moment that leads straight
@@ -248,17 +248,17 @@ One voice works at five settings. The note's job decides which.
 
 | Mode                           | Mean words | Paragraph              | Qualification                   | Used for                                                                                            |
 | ------------------------------ | ---------: | ---------------------- | ------------------------------- | --------------------------------------------------------------------------------------------------- |
-| **A** Thematic essay           |   22 to 26 | about 60 words         | heavy: _most_, _in some places_ | culture, custom, and lore across a region                                                           |
-| **B** Gazetteer entry          |   20 to 25 | about 50 words         | light; asserts                  | the lookup sections of place and affiliation notes: rulers, law, holdings, the present, keyed lists |
+| **A** Thematic essay           |   up to 20 | about 60 words         | heavy: _most_, _in some places_ | culture, custom, and lore across a region                                                           |
+| **B** Gazetteer entry          | 20 or less | about 50 words         | light; asserts                  | the lookup sections of place and affiliation notes: rulers, law, holdings, the present, keyed lists |
 | **C** Register line            |   11 to 14 | about 25 words         | almost none                     | rosters, name lists, See Also glosses                                                               |
-| **D** Narrative history        |   22 to 26 | about 110 words        | moderate                        | history notes and accounts of events                                                                |
+| **D** Narrative history        |   up to 20 | about 110 words        | moderate                        | history notes and accounts of events                                                                |
 | **E** Apparatus and tool prose |   12 to 16 | two to three sentences | scope, caveat, unit             | rules, items, macros, documentation                                                                 |
 
 A culture note describes a kind of institution across many places, so it says
 _most_ and _nearly all_. A settlement note describes this place, so it asserts. A
 history may use a first person plural and allow itself one dry observation in a
 stretch, aimed at a pretension and never at a people. One folklore passage in a
-note—what neighbors say about each other, repeated with visible amusement—is the
+note (what neighbors say about each other, repeated with visible amusement) is the
 place the compiler's voice relaxes; use it once in a note, or not at all.
 
 ## The adventure-ready standard
@@ -798,7 +798,7 @@ TBD.
 
 <invent 3-5 plot hooks based on the information above, for instance:>
 
-1. **The Caravan Master's Commission**: A caravan master arrives in Kethramír with an extraordinary offer. He has been hired by a distant noble to assemble a company of capable warriors and craftspeople for a dangerous expedition into the distant mountains, where orelene deposits are rumored to exist. He seeks Afzandah specifically, having heard that she can work with exotic materials under harsh conditions. The commission is substantial—enough to fund a year of experimental work—but it requires her personal involvement in the expedition's field operations. The caravan master is vague about the precise dangers, mentioning only "environmental hazards" and "territorial complications." Afzandah's knowledge of mineralogy and material sourcing is what he needs, but she would be away from her workshop for months. The real danger is that the caravan master's patron is actually an evil sorcerer, who seeks orelene not for legitimate commerce but for a dark ritual. Afzandah and her party would discover this truth only after accepting the contract.
+1. **The Caravan Master's Commission**: A caravan master arrives in Kethramír with an extraordinary offer. He has been hired by a distant noble to assemble a company of capable warriors and craftspeople for a dangerous expedition into the distant mountains, where orelene deposits are rumored to exist. He seeks Afzandah specifically, having heard that she can work with exotic materials under harsh conditions. The commission is substantial, enough to fund a year of experimental work, but it requires her personal involvement in the expedition's field operations. The caravan master is vague about the precise dangers, mentioning only "environmental hazards" and "territorial complications." Afzandah's knowledge of mineralogy and material sourcing is what he needs, but she would be away from her workshop for months. The real danger is that the caravan master's patron is actually an evil sorcerer, who wants the orelene for a dark ritual. Afzandah and her party would discover this truth only after accepting the contract.
 ```
 
 **Archetypes** describe characters in broad terms and help match them to an adventure. The list is:
@@ -807,10 +807,10 @@ warrior
 : Can hold a line and win a fight.
 
 skirmisher
-: Fights light—ambush, missile, mobility.
+: Fights light: ambush, missile, mobility.
 
 infiltrator
-: Gets in unseen—locks, stealth, disguise.
+: Gets in unseen: locks, stealth, disguise.
 
 mage
 : Commands arcane practice.
@@ -1003,11 +1003,11 @@ data:
 | `weathered`   | Weathered   | Worn and lined by sun and wind; the skin of outdoor work.                                                                                          |
 | `wrinkled`    | Wrinkled    | Deeply lined by age.                                                                                                                               |
 
-**`gender` is required**, and `npm run lint` fails on a `character` or `npc` that states none. Every other field may be left unset—absent, `null` or `""`—which says the detail is unrecorded: a being whose hair nobody wrote down leaves `hair_color` null rather than guessing at it.
+**`gender` is required**, and `npm run lint` fails on a `character` or `npc` that states none. Every other field may be left unset (absent, `null` or `""`), which says the detail is unrecorded: a being whose hair nobody wrote down leaves `hair_color` null rather than guessing at it.
 
-`skin_color` is the tone the being was born with, or acquired from the sun in the case of `tanned`. **`complexion` is the skin's condition and never its color**—what health, weather, work and age have made of it. That division is what makes the two readable separately: a question about color is answered by `skin_color` alone.
+`skin_color` is the tone the being was born with, or acquired from the sun in the case of `tanned`. **`complexion` is the skin's condition and never its color**: what health, weather, work and age have made of it. That division is what makes the two readable separately: a question about color is answered by `skin_color` alone.
 
-**A complexion may hold several values.** A face carries more than one condition at once—weathered and ruddy, pockmarked and leathery—so `complexion` takes either one value or a list of them, and one value means a list of one. Every entry comes from the table, and no entry is repeated. `clear` says the skin carries no mark, so it does not stand beside `blotchy`, `freckled`, `pimpled`, `pockmarked`, `scabrous` or `scarred`.
+**A complexion may hold several values.** A face carries more than one condition at once (weathered and ruddy, pockmarked and leathery), so `complexion` takes either one value or a list of them, and one value means a list of one. Every entry comes from the table, and no entry is repeated. `clear` says the skin carries no mark, so it does not stand beside `blotchy`, `freckled`, `pimpled`, `pockmarked`, `scabrous` or `scarred`.
 
 ```yaml
 complexion: weathered
@@ -1034,9 +1034,9 @@ The anchors are part of the content format: the build sends `Appearance` to the 
 
 **The Dossier is published with the note, so the [secrets rule](#secrets) holds inside it.** What a being knows that others do not, what it really wants where that differs from what it shows, and what its notes' sources keep secret go in a `:::secret` block, untitled or under a generic title that reveals nothing. No open line, the `description` and the plot hooks included, discloses or plainly implies such a secret; a plot hook that turns on one goes inside the block. A being's plot hooks arise from the tensions of its home, as that place's present states them.
 
-**`character`—a playable individual.** [Alikos Bridutis](Characters/Heroes_and_Knaves/Alikos_Bridutis.md) illustrates the depth. Let `Appearance` give a visitor's first impression; use `Dossier` for the life that brought this singular person to their present position and the information needed to play them. Within `Dossier`, use `Psyche` with `Personality`, `Motivation`, `Strengths`, and `Weaknesses`; use `Social` with `Patrons`, `Enemies`, and `Affiliations`; close with `Plot Hooks`. Include **1–3 patrons and 1–3 enemies**, each with a reason for the relationship, and **3–5 plot hooks** involving the character. Develop enough history, habits, relationships, and conflicting commitments to support decisions beyond one encounter. Describe strengths and weaknesses through choices and consequences, rather than adding another set of statistics in prose. Each hook should arise from the character's established aims and relationships.
+**`character`: a playable individual.** [Alikos Bridutis](Characters/Heroes_and_Knaves/Alikos_Bridutis.md) illustrates the depth. Let `Appearance` give a visitor's first impression; use `Dossier` for the life that brought this singular person to their present position and the information needed to play them. Within `Dossier`, use `Psyche` with `Personality`, `Motivation`, `Strengths`, and `Weaknesses`; use `Social` with `Patrons`, `Enemies`, and `Affiliations`; close with `Plot Hooks`. Include **1–3 patrons and 1–3 enemies**, each with a reason for the relationship, and **3–5 plot hooks** involving the character. Develop enough history, habits, relationships, and conflicting commitments to support decisions beyond one encounter. Describe strengths and weaknesses through choices and consequences, rather than adding another set of statistics in prose. Each hook should arise from the character's established aims and relationships.
 
-**`npc`—an individual or encounter template.** [Árevin Lidren](Characters/Heroes_and_Knaves/Arevin_Lidren.md) illustrates an individual NPC. Keep `Appearance` and `Dossier`, and give the dossier an explicit `Background` before `Psyche`, `Social`, and `Plot Hooks`. Under `Background`, use meaningful stages of the person's life to explain their current role; Árevin's account moves through his early years, mastery, and present circumstances. Use `Personality`, `Motivation`, `Strengths`, and `Weaknesses` to guide portrayal. Under `Social`, include affiliations and any patrons or enemies that actually matter to this NPC; patrons and enemies are **optional**. Give an individual NPC **3–5 plot hooks** grounded in their circumstances. Scale the other detail to the NPC's role, but let the GM see how to portray them, what they want, and how they can enter a story.
+**`npc`: an individual or encounter template.** [Árevin Lidren](Characters/Heroes_and_Knaves/Arevin_Lidren.md) illustrates an individual NPC. Keep `Appearance` and `Dossier`, and give the dossier an explicit `Background` before `Psyche`, `Social`, and `Plot Hooks`. Under `Background`, use meaningful stages of the person's life to explain their current role; Árevin's account moves through his early years, mastery, and present circumstances. Use `Personality`, `Motivation`, `Strengths`, and `Weaknesses` to guide portrayal. Under `Social`, include affiliations and any patrons or enemies that actually matter to this NPC; patrons and enemies are **optional**. Give an individual NPC **3–5 plot hooks** grounded in their circumstances. Scale the other detail to the NPC's role, but let the GM see how to portray them, what they want, and how they can enter a story.
 
 For a reusable NPC template, describe the role rather than inventing one person's biography. `Appearance` gives what a party commonly encounters, with room for variation. In `Dossier`, `Background` explains the role's training and place in society; `Psyche` gives typical priorities and possible variation; `Social` identifies the authorities and communities connected to the role; `Plot Hooks` gives **3–5 encounter situations** in which such an NPC matters. Individual patrons, enemies, or life events belong in a specific person's note when relevant. Keep the main section headings so the template is navigable, and omit personal relationship subsections that do not apply.
 
@@ -1055,7 +1055,7 @@ where that is how the person is named. Use a full-name wikilink instead where
 the person has a surviving indexed note, as _Mark every name_ sets out, and
 put the colon after the link.
 
-**`creature`—a being outside the other two roles.** [Abyssal Silt](Bestiary/Dreadspawn/Abyssal_Silt.md) illustrates a predatory creature. Use `Appearance` to make the first encounter sensory and recognizable without revealing what the creature intends or can secretly do. Use `Dossier` for the runner's account, which opens with a short passage on what the creature is and where it is found, then runs through `Presentation`, `In the Land`, `Key Behaviors`, `What the … Do`, `Signs`, `Combat Strategy`, `Attack Methods`, `Special Abilities`, and `Attributes`, in that order.
+**`creature`: a being outside the other two roles.** [Abyssal Silt](Bestiary/Dreadspawn/Abyssal_Silt.md) illustrates a predatory creature. Use `Appearance` to make the first encounter sensory and recognizable without revealing what the creature intends or can secretly do. Use `Dossier` for the runner's account, which opens with a short passage on what the creature is and where it is found, then runs through `Presentation`, `In the Land`, `Key Behaviors`, `What the … Do`, `Signs`, `Combat Strategy`, `Attack Methods`, `Special Abilities`, and `Attributes`, in that order.
 
 A khezmel, a made creature, ends that opening passage with a **Maker and purpose (as told).** line: who tells of its making and purpose, a link to the making tradition in [Khezmelu](Lore/Bestiary/Dreadspawn.md) where one claims it, and the scholars' class of single, pattern or company. Prose calls the class _khezmel_ (plural _khezmelu_); _dreadspawn_ is the northern folk word, used in Nordlands and Asguardian notes and by northern speakers.
 
@@ -1109,13 +1109,13 @@ data:
 
 <Second-person first-encounter appearance of creature to characters, for instance:>
 
-Light fractures and scatters as something moves through the shadows—a shape of impossible geometry, faceted and radiant. Every color of the spectrum glints from its surfaces as it turns, and the air shimmers with refracted light that makes your eyes water. You hear it before you fully see it: a crystalline chiming, like bells or wind-chimes, with each movement. Then those eyes—bright, burning sapphire—find you, and you understand it has always been watching.
+Light fractures and scatters as something moves through the shadows: a shape of impossible geometry, faceted and radiant. Every color of the spectrum glints from its surfaces as it turns, and the air shimmers with refracted light that makes your eyes water. You hear it before you fully see it: a crystalline chiming, like bells or wind-chimes, with each movement. Then those eyes, bright and burning sapphire, find you, and you understand it has always been watching.
 
 # Dossier {#dossier}
 
 <describe the creature:>
 
-The Abyssal Silt is a predatory ooze born from deep caverns and toxic marshlands, a creature fundamentally wrong—a thing that hungers and calculates. It dwells in darkness, camouflaged by its murky coloration, waiting with patient malice for prey to draw near. Adventurers encounter it lurking in caves, abandoned ruins, or stagnant pools where nothing else dares venture.
+The Abyssal Silt is a predatory ooze born from deep caverns and toxic marshlands, a creature fundamentally wrong: a thing that hungers and calculates. It dwells in darkness, camouflaged by its murky coloration, waiting with patient malice for prey to draw near. Adventurers encounter it lurking in caves, abandoned ruins, or stagnant pools where nothing else dares venture.
 
 ## Presentation
 
@@ -1180,8 +1180,8 @@ The title and description come from the body's own membership practices.
 **A rung states `level`, `title` and `description`, and that is a complete
 statement.** `lore` is the one optional key: it addresses a `subType: law` note
 under `Lore/Ranks/` for a standing that needs more said about it than a rung's
-`description` can hold—a long account of obligations, privileges and how the
-standing is gained and lost. Omit it otherwise. Most standings need no note, and
+`description` can hold, such as a long account of obligations, privileges and how
+the standing is gained and lost. Omit it otherwise. Most standings need no note, and
 a note whose only content restates its rung or lists the bodies that confer it
 should not exist.
 
@@ -1343,8 +1343,8 @@ A handout of [[adventure-shortcode|Adventure Title]].
 #### Lore template
 
 A lore note carries almost no data: what it is lives in its prose. The sections differ
-by subtype—a rank states what the standing is and what it asks, a bestiary note
-states habitat and use, a culture note states how its people live—so take the
+by subtype (a rank states what the standing is and what it asks, a bestiary note
+states habitat and use, a culture note states how its people live), so take the
 sections the subject needs rather than a fixed list, and close on `## See Also`.
 
 ```
@@ -1389,7 +1389,7 @@ Settlement
 Site, structure, and feature
 : Give a clear location and physical description, purpose or origin, present use, access, and relevant dangers or beliefs. A local custodian or traveler may supply a revealing account.
 
-**A place note is about appearance; its secrets carry the truth.** Players read the setting's places, so a place's open text is what anyone there can see—the tangible facts apparent to a visitor or a passer-by—and what the locals say of it: their tellings, rumors, local names and explanations, whether true or false. A telling is reported as said ("the pass guides say…") and the note never suggests whether it holds. The place exists before and after any particular person is there, so the open text does not depend on one adventure's cast. The truth goes in secret sections: what is really there, which tellings are false leads or half-truths and why, the dangers, the hidden passages and mechanisms, and the hidden meaning of what the open text describes. Put the main body of it in a top-level `.secret` section, which in Foundry is a page the GM alone sees, and a single truth in an untitled `:::secret` block beside the appearance it explains. An alert inside a secret can tell the GM how to present the hidden fact. [Secrets](#secrets) gives the rule every note follows.
+**A place note is about appearance; its secrets carry the truth.** Players read the setting's places, so a place's open text is what anyone there can see (the tangible facts apparent to a visitor or a passer-by) and what the locals say of it: their tellings, rumors, local names and explanations, whether true or false. A telling is reported as said ("the pass guides say…") and the note never suggests whether it holds. The place exists before and after any particular person is there, so the open text does not depend on one adventure's cast. The truth goes in secret sections: what is really there, which tellings are false leads or half-truths and why, the dangers, the hidden passages and mechanisms, and the hidden meaning of what the open text describes. Put the main body of it in a top-level `.secret` section, which in Foundry is a page the GM alone sees, and a single truth in an untitled `:::secret` block beside the appearance it explains. An alert inside a secret can tell the GM how to present the hidden fact. [Secrets](#secrets) gives the rule every note follows.
 
 `data.government` names the governing affiliation by shortcode. Every settlement
 names one, as [Governance and holding](#governance-and-holding) sets out, and so
@@ -1638,7 +1638,7 @@ its short names its own way; the rules for a culture are with its other naming
 rules, in its lexicon or language note.
 
 A naming phrase counts, not only a bare name. A named rite, ordeal, festival,
-relic, hall, ship, road, feud, vow or principle is a name—`Eye of the Void`,
+relic, hall, ship, road, feud, vow or principle is a name: `Eye of the Void`,
 `Oathkeeper's Challenge`, `Rite of Minnir's Well`, `Walk to Holafell`. So is an
 epithet that stands for a person or a god, such as `The All-Father` or
 `Ralthvir the Skald`, and so is a name carrying a possessive or a regnal
@@ -1647,8 +1647,8 @@ number.
 Three things are not names:
 
 - **A common noun**, however important the thing is.
-- **A rank, office or title used as the common word for it**—the gudi who
-  keeps a hall, the hersvald who comes up from the valley. Such a word is a
+- **A rank, office or title used as the common word for it**, such as the gudi
+  who keeps a hall, the hersvald who comes up from the valley. Such a word is a
   name only where the phrase names one specific post, the way
   `the Hersvald of the coastal district` names a seat.
 - **Emphasis on a word, a sentence or a clause.** Bold and italics carry
@@ -1656,8 +1656,8 @@ Three things are not names:
 
 Italics have two uses and no others: an in-world word that is not a name, and
 stress a speaker would actually give, which is rare in prose. An ordinary word
-set in italics because it seemed important—_the mountains_, _the coast_, _eight
-million_—is as distracting as a stray bold, and it is the commonest mark of
+set in italics because it seemed important (_the mountains_, _the coast_, _eight
+million_) is as distracting as a stray bold, and it is the commonest mark of
 careless prose.
 
 **An in-world word that is not a name is italic every time:** _tob_, _habad_,
@@ -1699,26 +1699,97 @@ attached to a name (_the king_, against _King Hlurthann III_).
 
 Dashes and hyphens follow these rules. Three marks do three jobs:
 
-| Mark          | Job                                                                                   | Written                                                               |
-| ------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| **Em-dash**—  | An abrupt break, an amplifying element, or an appositive that already contains commas | **Closed**, `word—word`, never spaced; at most one pair in a sentence |
-| **En-dash** – | A range of numbers or dates, and a compound where one element is itself open          | `1400–1100 BF`, `pages 12–18`, `post–First Occasion`                  |
-| **Hyphen** -  | A compound modifier before its noun, and a prefix that needs it for reading           | `temple-treasury network`, `river-beast hunters`, `re-measure`        |
+| Mark          | Job                                                                          | Written                                                        |
+| ------------- | ---------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| **Em-dash** — | An attribution line that credits a quotation, and nothing else               | **Spaced**, `— Name`, at the start of the line                 |
+| **En-dash** – | A range of numbers or dates, and a compound where one element is itself open | `1400–1100 BF`, `pages 12–18`, `post–First Occasion`           |
+| **Hyphen** -  | A compound modifier before its noun, and a prefix that needs it for reading  | `temple-treasury network`, `river-beast hunters`, `re-measure` |
 
-- **A spaced em-dash is always wrong,** whether spaced with the em (`—`) or with an
-  en-dash standing in for it (`–`). Close it, or split the sentence.
+- **An em dash is never a break, an aside or a gloss.** A comma, a colon,
+  parentheses or a new sentence does that work. The one em dash in a note is the
+  spaced `— ` that opens an attribution line.
 - **An en-dash never stands in for an em-dash** and never joins clauses. If the mark
   is not between two numbers or inside an open compound, it is the wrong mark.
 - **A hyphen is not a dash.** The compound modifier is `temple-treasury`, never
   `temple - treasury` or `temple—treasury`.
-- **A See Also gloss uses a closed em-dash:** `[[place-x|Name]]—what it is`.
+- **A See Also gloss follows a colon on its own line:** the link `[[place-x|Name]]`
+  on one line, then `: what it is` on the next.
+
+## The prose gate
+
+A script, `npm run lint:prose`, reads the prose of a note and reports what breaks
+the rules below. The reader is an adult who plays or runs the game and is not a
+specialist: write for a reading grade of 10.
+
+**When a note is read.** The gate reads a note whenever a line below its
+frontmatter changes, and then it reads all the prose of that note, not only the
+changed line. A change confined to the frontmatter, or a changeset, does not bring
+a note in. The prose is the paragraphs, list items, blockquotes and definition
+lines, the glosses of a See Also list among them. The gate skips headings, tables,
+code, comments, verse, wikilink targets and `literature` notes.
+
+**Rules that fail the check:**
+
+- **The em dash marks attribution only.** A line that opens with `— ` credits a
+  quotation; nowhere else does a dash stand in for a comma, a colon or
+  parentheses.
+- **These phrases never appear:** `a testament to`, `woven into`, `echoes of`,
+  `whispers of`, `steeped in`, and `stands as` before a noun
+  (`stands as a reminder`).
+- **Archaic words belong to Aelwythi text.** `ere`, `whence`, `wherein`,
+  `betwixt`, `nigh` and `thus` appear only inside double quotation marks or in
+  Aelwythi language text.
+- **A statement is never framed as a contrast.** `Not X, but Y`,
+  `not just X but Y`, `X is not a Y but a Z` and `less of X than of Y` say the
+  plain fact less clearly than stating it. A plain comparative (_less dangerous than_) and two
+  clauses joined by _but_ (_she could not swim, but she crossed_) are fine.
+- **A sentence does not open inverted:** `Long have`, `Rare is`, `Rare are`,
+  `Never has`, `Seldom`, `Gone are`, `Little did`, `Not since`.
+
+**Rules that warn:**
+
+- A sentence above 40 words carries a list or a clear parallel order, and a
+  note's sentences average 20 words or fewer.
+- The Flesch-Kincaid grade of a note of 120 words or more stays at 10 or under,
+  with names not counted as hard words.
+- A sentence that opens with _Beneath_, _Amid_, _Amidst_, _Where_, _Although_,
+  _Though_, _While_, _Whereas_, _Despite_, _Within_ or _Throughout_ reaches its
+  first comma by the eighth word.
+- A sentence introduces one new name at most, and a paragraph two. Rosters,
+  lists, definition lines, tables and See Also are exempt.
+- A comma-free stretch of 12 words holds two _of_ at most.
+- _Yet_ does not open a clause; _but_ or _still_ says what is meant.
+
+**Length is a signal, not the test.** Whether a sentence is hard to follow is a
+judgment for the cold-reader prose review, not a word count. A long list, or a
+repeated pattern in a clear order, is fine. A sentence fails when the reader
+cannot place a noun or pronoun, when a figure of speech or personification
+stands in for a fact, when a claim of cause or connection makes no sense, or
+when it holds too many parts to keep in mind.
+
+**State the plain fact first.** Put the subject and the verb within the first
+eight words, then add the color. A reader who stops after the first clause has
+the fact.
+
+**The reviewer's checklist** covers what a script cannot judge:
+
+- One idea to a sentence.
+- A verb where the draft has a nominalization (_the closing of the gate_ becomes
+  _the gate closes_).
+- No list of three adjectives or nouns kept for rhythm.
+- One name for each thing, used every time.
+- A new term is explained where it first appears.
+- The fact comes before the color.
+- A paragraph does not end on a flourish.
+
+The script checks every rule in the two lists above and none of the checklist.
 
 ## Leave poetry alone
 
 Everything above governs prose. Poetry is composed, not reference writing, and
 none of these rules apply to it: a poem, song, epic excerpt or verse passage is
-never reworded, trimmed, reflowed, re-punctuated or respelled to meet them—not
-its dashes, not its spelling, not its sentence length. That holds for verse in a
+never reworded, trimmed, reflowed, re-punctuated or respelled to meet them: its
+dashes, its spelling and its sentence length stay as written. That holds for verse in a
 verse fence, verse quoted in a blockquote, and every `literature` note, verse or
 prose. A pass over a note rewrites the prose around the verse and keeps the
 verse and its caption exactly as they stand.
