@@ -1,6 +1,6 @@
 ---
 shortcode: bradhar
-name: {full: The Bradhar, en: [Bradhar]}
+name: {full: The Bradhar, en: [Bradhar], demonym: Bradhar}
 type: affiliation
 subType: polity
 description: "The horse-breeding tribe of the Haiwùd, the pine highlands of the southern Peshtar Wilderness, which has raided Ondareth's northern frontier for as long as the republic has stood and burned two of the legion's watch-burgs north of Kaermauth in the autumn of 639."
@@ -83,7 +83,6 @@ data:
   parents: []
   relations: {repblcndrth: nemesis, kelgar: rival, lonagar: unaligned}
   packFolder: eilwith
-  english: {demonym: "Bradhar", reading: "BRAD-har", plural: "Bradhar"}
 sohl: {system: {commonSkills: [peshtarilng]}}
 ---
 

@@ -1,6 +1,6 @@
 ---
 shortcode: morthalwtch
-name: {full: The Morthal Watch}
+name: {full: The Morthal Watch, demonym: Morthalian}
 type: affiliation
 subType: polity
 description: "The crown's company of riders and road-watchmen who hold the bay road through the Morthal March under the Warden of Morthal, count what crosses and stop at the tree line."

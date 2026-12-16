@@ -1,6 +1,6 @@
 ---
 shortcode: thrglnklps
-name: {full: Thárgalon of Kélpasi, en: [The Elders of Kélpasi]}
+name: {full: Thárgalon of Kélpasi, en: [The Elders of Kélpasi], demonym: Kélpasian}
 type: affiliation
 subType: polity
 description: "The council of hearth-heads that governs the hill village of Kélpasi, sitting at the cold spring and deciding by accord."

@@ -1,12 +1,12 @@
 ---
 shortcode: provnchyln
-name: {full: Province of Hilen}
+name: {full: Province of Hilen, demonym: Hilenen}
 type: affiliation
 subType: polity
 description: "The breadbasket province of the Vilérian Empire—fertile lowlands and terraced hill-country of vast aristocratic estates producing the grain, wine, and oil that feed the empire, and the most conservative, tradition-bound region of Vilérian politics."
 data:
+  lang: vyl
   templatePriority: null
-  english: {demonym: Vylarian, reading: vy-LAIR-ee-un}
   epithet: null
   symbol: null
   governance:

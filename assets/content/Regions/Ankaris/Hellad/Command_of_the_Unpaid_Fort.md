@@ -1,6 +1,6 @@
 ---
 shortcode: cmmndnpdfrt
-name: {full: Command of the Unpaid Fort, en: [The Fort's Commission]}
+name: {full: Command of the Unpaid Fort, en: [The Fort's Commission], demonym: Vilérian}
 type: affiliation
 subType: polity
 description: "The hereditary garrison command that holds the Unpaid Fort and its pass, keeping an imperial commission nobody has paid since 539 AF."

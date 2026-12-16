@@ -1,6 +1,6 @@
 ---
 shortcode: durrask
-name: {full: The Durrask, en: [Durrask]}
+name: {full: The Durrask, en: [Durrask], demonym: Durrask}
 type: affiliation
 subType: polity
 description: "The warlike forest people of the Thornwold, between Lake Eilìssa's south-western shore and Seirasto, who keep a count of every death the lowlands owe them and raid Aldorath, Dúnavarre and Ondareth without end to settle it."
@@ -143,7 +143,6 @@ data:
   parents: []
   relations: {kngdmldrth: nemesis, kingdmdnvr: nemesis, repblcndrth: nemesis}
   packFolder: eilwith
-  english: {demonym: "Durrask", reading: "DUR-ask", plural: "Durrask"}
 sohl: {system: {commonSkills: [peshtarilng]}}
 ---
 

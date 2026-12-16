@@ -1,6 +1,6 @@
 ---
 shortcode: saelvri
-name: {full: Seilvri, en: [The Seilvri]}
+name: {full: Seilvri, en: [The Seilvri], demonym: Seilvri}
 type: affiliation
 subType: polity
 description: "A peaceful forest people of western Dúnavarre, perhaps two thousand strong, who keep the old woods of Teilvari on the edge of Seirasto and are losing a war the Order of the Just Blade has waged on them since about 614 AF."
@@ -417,7 +417,6 @@ data:
   parents: []
   relations: {kingdmdnvr: nemesis, justbladeordr: nemesis}
   packFolder: eilwith
-  english: {demonym: "Seilvri", reading: "SAYL-vree", plural: "Seilvri"}
 sohl: {system: {commonSkills: [peshtarilng]}}
 
 # terran_analog: "The Britons of the woods and hills under the Saxon settlement, a people pushed back from their valleys by a stronger neighbor; names take a soft Welsh-like shape without copying Welsh words."

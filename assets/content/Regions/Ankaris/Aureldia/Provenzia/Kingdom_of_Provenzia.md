@@ -1,12 +1,12 @@
 ---
 shortcode: kngdmprvnz
-name: {full: Kingdom of Provénzia}
+name: {full: Kingdom of Provénzia, demonym: Provénzian}
 type: affiliation
 subType: polity
 description: "The chartered kingdom of Aureldia's southwest, whose king reigns under the Charter of Rights with a Council of Peers and chartered cities, and whose magnates leave the Council without a majority."
 data:
+  lang: prov
   templatePriority: null
-  english: {demonym: Provenzian, reading: proh-VEN-zee-un}
   epithet: null
   symbol: null
   governance:

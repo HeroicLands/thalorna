@@ -1,6 +1,6 @@
 ---
 shortcode: sarmelisconcl
-name: {full: Quay Council of Sarmelis}
+name: {full: Quay Council of Sarmelis, demonym: Sarmelisian}
 type: affiliation
 subType: polity
 description: "The council of boat-masters and quay-freemen that governs the harbor, the market and the boom of Sarmelis under a Reeve of the Harbor, and leaves the crown's pleas to the sheriff."

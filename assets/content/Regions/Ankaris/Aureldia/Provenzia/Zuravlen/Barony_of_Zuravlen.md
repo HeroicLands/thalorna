@@ -1,12 +1,12 @@
 ---
 shortcode: brnyzrvln
-name: {full: Barony of Zuravlen}
+name: {full: Barony of Zuravlen, demonym: Zuravlenian}
 type: affiliation
 subType: polity
 description: "The barony of the Zuravlen valley, held for the Crown of Provénzia through the Earl of Hárivren by Baron Selvare Zuravel from his seat at Eltrembis."
 data:
+  lang: prov
   templatePriority: null
-  english: {demonym: "Zuravlen", reading: "zoo-RAV-len"}
   epithet: null
   symbol: null
   governance:

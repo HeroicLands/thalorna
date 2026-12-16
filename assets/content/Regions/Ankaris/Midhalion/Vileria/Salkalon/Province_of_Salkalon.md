@@ -1,12 +1,12 @@
 ---
 shortcode: provincvld
-name: {full: Province of Salkalon}
+name: {full: Province of Salkalon, demonym: Salkalonen}
 type: affiliation
 subType: polity
 description: "The maritime province of the Vilérian Empire—its coast lined with shipyards, naval bases, fishing towns, and cosmopolitan trade harbors, its interior given to agrarian estates; Viléria's face to the sea and its most commercially minded region."
 data:
+  lang: vyl
   templatePriority: null
-  english: {demonym: Vylarian, reading: vy-LAIR-ee-un}
   epithet: null
   symbol: null
   governance:

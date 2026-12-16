@@ -1,6 +1,6 @@
 ---
 shortcode: beaconfamlys
-name: {full: The Beacon Families}
+name: {full: The Beacon Families, demonym: Líserian}
 type: affiliation
 subType: polity
 description: "The lines of the Lísere shore who keep the beacon chain, each from its headland station, and govern their villages by a council of line-heads that answers the Great Fire at Durmelen."

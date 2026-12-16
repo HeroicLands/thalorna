@@ -1,12 +1,12 @@
 ---
 shortcode: vylarinmpr
-name: {full: Vilérian Empire}
+name: {full: Vilérian Empire, demonym: Vilérian}
 type: affiliation
 subType: polity
 description: "The declining empire of the Vilérian peninsula—four provinces under an Orzas, a Senate and the Thordimalon, still spanning half of Ankaris on its own maps and the eternal pretender to universal rule."
 data:
+  lang: vyl
   templatePriority: null
-  english: {demonym: Vylarian, reading: vy-LAIR-ee-un}
   epithet: null
   symbol: null
   governance:

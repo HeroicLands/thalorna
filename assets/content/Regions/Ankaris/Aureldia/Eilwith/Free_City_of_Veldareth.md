@@ -1,6 +1,6 @@
 ---
 shortcode: freeveldareth
-name: {full: Free City of Veldareth, en: [The Table]}
+name: {full: Free City of Veldareth, en: [The Table], demonym: Veldarethan}
 type: affiliation
 subType: polity
 description: "The chartered free city of Veldareth on Eilwìth's southern coast, governed by the Table, a council of its burgesses whose Speaker is by charter the master of the city's Epistémion chapterhouse."

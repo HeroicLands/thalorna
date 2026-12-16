@@ -1,6 +1,6 @@
 ---
 shortcode: kelgar
-name: {full: The Kelgar, en: [Kelgar]}
+name: {full: The Kelgar, en: [Kelgar], demonym: Kelgar}
 type: affiliation
 subType: polity
 description: "The mounted raiding tribe of the Stormwùd, the eastern forest of the Peshtar Wilderness, raided by two of Stormveld's jarls under their pact of 638 and at war with the Jarldom since they burned the High Jarl's steadings in 639."
@@ -73,7 +73,6 @@ data:
   parents: []
   relations: {jrldmstrmvld: nemesis, bradhar: rival, lonagar: unaligned}
   packFolder: eilwith
-  english: {demonym: "Kelgar", reading: "KEL-gar", plural: "Kelgar"}
 sohl: {system: {commonSkills: [peshtarilng]}}
 ---
 

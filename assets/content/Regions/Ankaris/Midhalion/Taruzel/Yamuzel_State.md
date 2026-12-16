@@ -1,12 +1,12 @@
 ---
 shortcode: yamuzel
-name: {full: Yamuzel}
+name: {full: Yamuzel, demonym: Yamuzelian}
 type: affiliation
 subType: polity
 description: "Naval stronghold of the Confederation of Taruzelian States on the narrows between the Taruzelian islands—fortress-city whose admirals command the confederation's most powerful warships."
 data:
+  lang: taru
   templatePriority: null
-  english: {demonym: "Taruzelian", reading: "tar-oo-ZEL-ee-un"}
   epithet: null
   symbol: null
   governance:

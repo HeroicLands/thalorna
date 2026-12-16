@@ -1,10 +1,11 @@
 ---
 shortcode: cnclhtsl
-name: {full: Council of Hitusel}
+name: {full: Council of Hitusel, demonym: Hituselian}
 type: affiliation
 subType: polity
 description: "The council of boat- and pit-owning households that governs the fishing town of Hitusel on the western coast of Visizel, meeting on the beach of its southern cove in fair weather."
 data:
+  lang: taru
   templatePriority: null
   epithet: null
   symbol: null

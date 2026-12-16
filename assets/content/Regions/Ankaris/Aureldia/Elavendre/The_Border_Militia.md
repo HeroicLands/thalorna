@@ -1,6 +1,6 @@
 ---
 shortcode: brdrmltia
-name: {full: The Border Militia}
+name: {full: The Border Militia, demonym: Élavendrian}
 type: affiliation
 subType: polity
 description: "The crown's standing soldiers at the kingdom's border posts and in its forest patrols, and the muster of tenants and knights that stands beside them, called by turns and by the horn and the beacon."

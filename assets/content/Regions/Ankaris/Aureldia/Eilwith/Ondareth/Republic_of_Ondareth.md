@@ -1,12 +1,12 @@
 ---
 shortcode: repblcndrth
-name: {full: Republic of Ondareth}
+name: {full: Republic of Ondareth, demonym: Ondarethan}
 type: affiliation
 subType: polity
 description: "Senatorial republic of Eilwìth's west and south-west, from the fog coast to the edge of the Central Highlands—pragmatic and martial polity that fields the island's most disciplined military force under civic governance."
 data:
+  lang: aelw
   templatePriority: null
-  english: {demonym: "Ondarethan", reading: "on-DAR-eth-un"}
   epithet: null
   symbol: null
   governance:

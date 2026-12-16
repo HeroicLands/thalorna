@@ -1,6 +1,6 @@
 ---
 shortcode: aelndntrbs
-name: {full: Áelendan Tribes}
+name: {full: Áelendan Tribes, demonym: Áelendan}
 type: affiliation
 subType: polity
 description: ""
@@ -159,7 +159,6 @@ data:
   parents: []
   relations: {firstgods: aligned, kngdmlvndr: aligned, alndnwrdns: aligned, ordoarcanis: nemesis}
   packFolder: elavendre
-  english: {demonym: "Aelendan", reading: "ay-LEN-dun", plural: "Aelendan"}
 sohl: {system: {commonSkills: [aelendlng]}}
 ---
 

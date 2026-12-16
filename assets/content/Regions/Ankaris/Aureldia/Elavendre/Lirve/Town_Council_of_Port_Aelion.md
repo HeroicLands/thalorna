@@ -1,11 +1,12 @@
 ---
 shortcode: twncnclprtaln
-name: {full: Town Council of Port Aelion}
+name: {full: Town Council of Port Aelion, demonym: Aelionian}
 type: affiliation
 subType: polity
 description: "The town council of Port Aelion, Élavendre's chief harbor, where the town's freemen and the heads of its older families sit together under a Speaker and govern by principles written in no law code."
 tags: []
 data:
+  lang: elav
   templatePriority: null
   epithet: null
   symbol: null

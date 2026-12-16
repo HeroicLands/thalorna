@@ -1,12 +1,12 @@
 ---
 shortcode: besikar
-name: {full: Besikar}
+name: {full: Besikar, demonym: Besikarian}
 type: affiliation
 subType: polity
 description: "Largest and wealthiest city-state of the Confederation of Taruzelian States—de facto capital where the Grand Council meets and the most powerful merchant guilds command the harbor."
 data:
+  lang: taru
   templatePriority: null
-  english: {demonym: "Besikarian", reading: "beh-sih-KAIR-ee-un"}
   epithet: null
   symbol: null
   governance:

@@ -1,6 +1,6 @@
 ---
 shortcode: durmelengrsn
-name: {full: Garrison of Durmelen}
+name: {full: Garrison of Durmelen, demonym: Durmelenian}
 type: affiliation
 subType: polity
 description: "The sworn men and the shore's levy who hold the crown's fort at the head of Lísere Bay under a Castellan, keep the Great Fire and muster the coast."

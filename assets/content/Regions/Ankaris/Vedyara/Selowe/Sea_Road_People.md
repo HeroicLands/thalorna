@@ -1,6 +1,6 @@
 ---
 shortcode: selowe
-name: {full: Sea-Road People}
+name: {full: Sea-Road People, demonym: Selowe}
 type: affiliation
 subType: polity
 description: "The Sea-Road People of the Selowe Islands: some twenty low islands and one high one, each ruled by a council of its navigators seated by the roads they keep, beside the line-mothers who hold its land and canoes."
@@ -72,7 +72,6 @@ data:
   lore: [seloweclt]
   parents: []
   packFolder: selowe
-  english: {demonym: "Sea-Road People", reading: "SEE-rohd PEE-pul", plural: "Sea-Road People"}
 sohl: {system: {commonSkills: [selowelng]}}
 ---
 

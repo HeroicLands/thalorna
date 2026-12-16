@@ -1,10 +1,11 @@
 ---
 shortcode: gldbrdpshnr
-name: {full: Guild Board of Pashinar}
+name: {full: Guild Board of Pashinar, demonym: Pashinarian}
 type: affiliation
 subType: polity
 description: "The guild officials who govern the trading town of Pashinar from the toll-house above its ferry quay, take the landing dues of the caravan ferries, and keep the Forgetting, the roll of names the caravan trade will not deal with."
 data:
+  lang: taru
   templatePriority: null
   epithet: null
   symbol: null

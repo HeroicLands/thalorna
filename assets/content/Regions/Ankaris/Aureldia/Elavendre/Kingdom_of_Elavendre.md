@@ -1,12 +1,12 @@
 ---
 shortcode: kngdmlvndr
-name: {full: Kingdom of Élavendre}
+name: {full: Kingdom of Élavendre, demonym: Élavendrian}
 type: affiliation
 subType: polity
 description: "Woodland kingdom of forests, music, and ancient magic—center of Elavendri culture, and the human realm with the longest contact with the Senali, who deal with it only through the Áelendan who carry."
 data:
+  lang: elav
   templatePriority: null
-  english: {demonym: "Elavendrian", reading: "el-uh-VEN-dree-un"}
   epithet: null
   symbol: null
   governance:

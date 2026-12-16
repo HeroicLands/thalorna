@@ -1,10 +1,11 @@
 ---
 shortcode: erldmhrvrn
-name: {full: Earldom of Hárivren}
+name: {full: Earldom of Hárivren, demonym: Hárivrenian}
 type: affiliation
 subType: polity
 description: "The western march of Provénzia, held for the Crown by Avaarl Zilavren, Earl of Hárivren, from the city of Hárivren, with the Barony of Zuravlen held of the Earl."
 data:
+  lang: prov
   templatePriority: null
   epithet: null
   symbol: null

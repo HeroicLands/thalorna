@@ -1,11 +1,12 @@
 ---
 shortcode: koldmermoot
-name: {full: Koldmir Moot, en: [The Moot, Koldmir's Moot]}
+name: {full: Koldmir Moot, en: [The Moot, Koldmir's Moot], demonym: Koldmiran}
 type: affiliation
 subType: polity
 description: "The village moot of Koldmir, which governs the free reed-cutting village on Lake Eilìssa without a lord and chooses a reed-reeve each spring to speak for it."
 tags: []
 data:
+  lang: aelw
   templatePriority: null
   epithet: null
   symbol: null

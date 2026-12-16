@@ -1,6 +1,6 @@
 ---
 shortcode: lonagar
-name: {full: The Lonagar, en: [Lonagar]}
+name: {full: The Lonagar, en: [Lonagar], demonym: Lonagar}
 type: affiliation
 subType: polity
 description: "The forest tribe of the wooded folds of the Nordmuur, the moor and cliff coast of the Peshtar Wilderness's north and north-west, which lives by the coasters that put in at its inlets and has gone to war since Stormveld's ships closed the northern water to them."
@@ -83,7 +83,6 @@ data:
   parents: []
   relations: {jrldmstrmvld: nemesis, repblcndrth: unaligned, kelgar: unaligned, bradhar: unaligned}
   packFolder: eilwith
-  english: {demonym: "Lonagar", reading: "LON-uh-gar", plural: "Lonagar"}
 sohl: {system: {commonSkills: [peshtarilng]}}
 ---
 

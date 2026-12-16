@@ -1,12 +1,15 @@
 ---
 shortcode: cnfdrtntrzlnstts
-name: {full: Confederation of Taruzelian States, en: [Taruzelian Confederation]}
+name:
+  full: Confederation of Taruzelian States
+  en: [Taruzelian Confederation]
+  demonym: Taruzelian
 type: affiliation
 subType: polity
 description: "Twelve-year-old maritime confederation on an archipelago in the eastern Vilérian Sea—won independence from the Vilérian Empire by force of arms, then watched merchant oligarchs seize the freedoms its veterans bled for. Naval supremacy, complex political intrigue, and islands of trade and smuggling havens."
 data:
+  lang: taru
   templatePriority: null
-  english: {demonym: "Taruzelian", reading: "tar-oo-ZEL-ee-un"}
   epithet: null
   symbol: null
   governance:

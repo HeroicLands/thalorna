@@ -1,10 +1,11 @@
 ---
 shortcode: sazumun
-name: {full: Sazumun}
+name: {full: Sazumun, demonym: Sazumunian}
 type: affiliation
 subType: polity
 description: "The river-mouth city-state of Taruzel whose merchant guilds, meeting in the House of Factors, govern the flow of goods between the Dunhari desert and the sea."
 data:
+  lang: taru
   templatePriority: null
   epithet: null
   symbol: null

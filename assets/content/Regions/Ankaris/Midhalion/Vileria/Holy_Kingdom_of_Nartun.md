@@ -1,12 +1,12 @@
 ---
 shortcode: hlykngdmnrtm
-name: {full: Holy Kingdom of Nartun}
+name: {full: Holy Kingdom of Nartun, demonym: Nartuni}
 type: affiliation
 subType: polity
 description: "Independent theocratic kingdom in the forested north-east of Viléria, whose king takes his crown from the Holy Mother's hand and can be unmade by the high priesthood, and whose knights are the Order of the Sacred Flame."
 data:
+  lang: vyl
   templatePriority: null
-  english: {demonym: "Nartuni", reading: "nar-TOO-nee"}
   epithet: null
   symbol: null
   governance:

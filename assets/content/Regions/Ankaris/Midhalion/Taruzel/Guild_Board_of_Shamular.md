@@ -1,10 +1,11 @@
 ---
 shortcode: gldbrdshmlr
-name: {full: Guild Board of Shamular}
+name: {full: Guild Board of Shamular, demonym: Shamularian}
 type: affiliation
 subType: polity
 description: "The heads of the guild families who govern the merchant town of Shamular on Milazun from the guild hall on its market square, and keep the seals of the island's still-houses through their Warden of the Seals."
 data:
+  lang: taru
   templatePriority: null
   epithet: null
   symbol: null

@@ -1,12 +1,12 @@
 ---
 shortcode: kngdmldrth
-name: {full: Kingdom of Aldorath}
+name: {full: Kingdom of Aldorath, demonym: Aldorathi}
 type: affiliation
 subType: polity
 description: "Chivalric kingdom east of Eilwìth's great central lake—feudal, mystical, and deeply intertwined with prophecy and the legends of the lake's ancient power."
 data:
+  lang: aelw
   templatePriority: null
-  english: {demonym: "Aldorathi", reading: "al-doh-RATH-ee"}
   epithet: null
   symbol: null
   governance:
