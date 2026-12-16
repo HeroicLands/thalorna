@@ -25,6 +25,10 @@ data:
 
 Soldiers' families farm the narrow strip of ground below the walls, and river convoys bring the rest of the bread. Armorers, remount stalls and a temple of the soldiers' gods fill the town's quarters.
 
+## History {#history}
+
+No record dates the walls of Gar-Legir or names the garrison that first held them. The town belongs to [[affiliation-seltqltlnlgr|the Selat of Qelt-Len-Legir]], a selat of the [[affiliation-borderselatu|Border Selatu]] in the [[affiliation-empireakhlth|Empire of Au'Khelathu]].
+
 ## See Also {#see-also}
 
 [[place-qeltlenlegirnome|Qelt-Len-Legir]]

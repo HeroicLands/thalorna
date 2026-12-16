@@ -711,7 +711,7 @@ Every being uses this format:
 shortcode: ""
 name:
   full: ""
-  en: [] # English alternates; the English title is full
+  en: [] # alternate titles in the prose language; the main title is full
   # <code>: {full: "", aliases: []} # the name in a setting language, under that language's code, in Rómandon
   given: "" # character only
   clan: "" # character only
@@ -1191,7 +1191,7 @@ should not exist.
 ---
 shortcode: ""
 name:
-  full: "" # the title English text uses: the Rómandon name of an in-world body
+  full: "" # the title the prose uses: the Rómandon name of an in-world body
   demonym: "" # polity only, and always stated: a Rómandon word for one of its people, e.g. Vilérian; omit for every other subType
   # <code>: {full: "", demonym: "", aliases: []} # the name in a setting language, under that language's code, in Rómandon
 type: affiliation
@@ -1615,7 +1615,7 @@ fraud.
 4. **The note's own proper-name subject first appears in full as a name span,**
    without a self-link. Use `ref=` with the note's address, for example
    `[Azlet'kutu]{.name ref=affiliation-azletkutu lang="khel"}`. Add the language
-   when it is not English. Common-noun subjects stay ordinary nouns.
+   when it is not the prose language. Common-noun subjects stay ordinary nouns.
 5. **Later name mentions use plain text or language marks, with natural aliases allowed.**
    Remove repeated semantic name marks or links, while judging useful structural,
    topic and navigation links by their role. Keep the language mark on every

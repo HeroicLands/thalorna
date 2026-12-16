@@ -23,7 +23,11 @@ import {
 } from "@heroiclands/package-build/engine/note-vocabulary";
 import { createHash } from "node:crypto";
 import { REGISTER_KINDS } from "@heroiclands/package-build/engine/language-terms";
-import { beforeEncodingMigration, withSkillParent } from "./encoding-preservation.mjs";
+import {
+    beforeEncodingMigration,
+    withEntryRewordings,
+    withSkillParent,
+} from "./encoding-preservation.mjs";
 import { notePath } from "./note-index.mjs";
 import { withNoteLinkedNameTables } from "./name-table-query.mjs";
 function note(file) {
@@ -687,11 +691,13 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
             );
         return { ...fm, data };
     };
-    const baseline = withoutWords(beforeEncodingMigration(daughter.file, "acf0fbf7d").fm);
+    const original = withoutWords(beforeEncodingMigration(daughter.file, "acf0fbf7d").fm);
     assert.equal(
-        digest(baseline),
+        digest(original),
         "5e20b9fae923817df1eff974a62c8f734542fd948f2a2b4767bedc1c4a4bcf07",
     );
+    // The compound ending later also names one from a place.
+    const baseline = withEntryRewordings(original, daughter.file);
     // The islands' separation is dated by the Tantsou chronology.
     baseline.description = baseline.description.replace(
         "hardened by a thousand years of separation",
@@ -759,8 +765,8 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
     assert.equal(currentNames.pattern, baseNames.pattern);
     assert.equal(
         digest(
-            // The Names table reads in its baseline form, and the islands'
-            // separation is dated by the Tantsou chronology.
+            // The Names table and the Fluency sentence read in their baseline form,
+            // and the islands' separation is dated by the Tantsou chronology.
             withNoteLinkedNameTables(splitFrontmatter(daughter.raw).body)
                 .replace(
                     "and nine centuries of separation, mutual non-recognition",
@@ -769,6 +775,10 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
                 .replace(
                     "Nine centuries of separation have made Jurthati",
                     "A thousand years of separation have made Jurthati",
+                )
+                .replace(
+                    "Fluency measures how much of Jurthati a speaker commands, from a traveler's few words to the full speech of a native speaker.",
+                    "Fluency measures the sophistication of expression in Jurthati, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker.",
                 )
                 .replace("level voice: lei, spirit", "level voice: _lei_, spirit")
                 .replace(

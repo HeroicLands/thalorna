@@ -203,6 +203,33 @@ function withoutApprovedKinds(register) {
     }
     return rows;
 }
+/**
+ * Body lines that later rulings reword, as the line the fingerprint was taken
+ * from and the line that stands now: the plain Fluency sentence, the
+ * apparatus-free lineage, person and byname sentences.
+ */
+const REVISED_BODY_LINES = [
+    [
+        "Kalihari is a tongue of the Kalihari (ancient isolate) family. Fluency measures the sophistication of expression in Kalihari, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.",
+        "Kalihari is a tongue of the Kalihari (ancient isolate) family. Fluency measures how much of Kalihari a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.",
+    ],
+    [
+        "Lineage names are compounds of these stems, and so are the ports of Ilovanu and [[place-nalurithan|Nalurithan]]. Most lineage names in the language note are older than this page and are not taken apart here; the compounds below are the ones whose parts the setting states.",
+        "Lineage names are compounds of these stems, and so are the ports of Ilovanu and [[place-nalurithan|Nalurithan]]. The compounds below have attested parts.",
+    ],
+    [
+        "**A Kaliharan person** carries a given name and a lineage name, the given name first. A given name is often a stem with _-nei_, the one who does a thing: [[being-tvnrthr|Thavonei Reithuri]] is _thavo-_ with _-nei_, one who walks beside, a fitting name for a caravan guard. A lineage name is a compound of two stems of the island's ground and weather: _Reithuri_ is _rei-_ old and _thuri-_ wind. A given name of four syllables or more also has the short household name the language note describes, which is said and never written.",
+        "**A Kaliharan person** carries a given name and a lineage name, the given name first. A given name is often a stem with _-nei_, the one who does a thing: [[being-tvnrthr|Thavonei Reithuri]] is _thavo-_ with _-nei_, one who walks beside, a fitting name for a caravan guard. A lineage name is a compound of two stems of the island's ground and weather: _Reithuri_ is _rei-_ old and _thuri-_ wind. A given name of four syllables or more also has a short household name, which is said and never written.",
+    ],
+    [
+        '**A byname** is a word of this page given to a stranger the port has no other name for. The old scholar of the pilots\' observatory on [[place-telvari|Thilvari]] is _[Olithinei]{.name data-type="being/npc"}_, the star-reckoner.',
+        '**A byname** is a word of the language given to a stranger the port has no other name for. The old scholar of the pilots\' observatory on [[place-telvari|Thilvari]] is _[Olithinei]{.name data-type="being/npc"}_, the star-reckoner.',
+    ],
+];
+
+/** The two affixes that name one of a place's people, added after the fingerprint was taken. */
+const PLACE_ENDINGS = ["-n", "-ei"];
+
 test("Kalihari keeps the complete original stock, body and reserved interpretations", async () => {
     const hash = (x) =>
         crypto
@@ -227,17 +254,19 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
     // The new repertoire is checked independently by roman-inventories.test.mjs.
     delete meta.data.roman;
     meta.data.fields = meta.data.fields.slice(0, 3);
+    meta.data.affixes = meta.data.affixes.filter((affix) => !PLACE_ENDINGS.includes(affix.form));
     meta.data.register = withoutApprovedKinds(meta.data.register);
     assert.equal(hash(meta), "981c88da5dd11d7ef158fe0592a8f0bf6b7eaa6335c65f7f8ea4f43c38210d98");
-    const body = withNoteLinkedNameTables(splitFrontmatter(language.raw).body).replace(
-        /## Everyday speech\n[\s\S]*?(?=## Script and Literacy\n)/u,
-        "",
-    );
+    const body = REVISED_BODY_LINES.reduce(
+        (text, [original, revised]) => text.replace(revised, original),
+        withNoteLinkedNameTables(splitFrontmatter(language.raw).body),
+    ).replace(/## Everyday speech\n[\s\S]*?(?=## Script and Literacy\n)/u, "");
     assert.equal(hash(body), "df1c3711aa0a81f52e51396cd85561db3bbd8130e56b4b6a1d819106a1df6c5c");
     const oldData = {
         ...language.fm.data,
         words: originalWords,
         fields: language.fm.data.fields.slice(0, 3),
+        affixes: language.fm.data.affixes.filter((affix) => !PLACE_ENDINGS.includes(affix.form)),
     };
     const { pieceGlosses } = await import("@heroiclands/package-build/engine/word-rows");
     const before = pieceGlosses(oldData),

@@ -221,7 +221,7 @@ for (const address of ["skill-sowideslng", "skill-tellumilng"]) {
     test(`${address}: the published register table displays every migrated sense`, async () => {
         const query = [...after.body.matchAll(/```sql\n([\s\S]*?)```/gu)]
             .map((match) => match[1])
-            .find((sql) => sql.includes("FROM register WHERE"));
+            .find((sql) => /FROM register\b/u.test(sql));
         assert(query, "the language's actual register query");
         // Use both real languages so optional relation columns have their
         // corpus types. Index records carry canonical scope Addresses.
@@ -229,6 +229,9 @@ for (const address of ["skill-sowideslng", "skill-tellumilng"]) {
             const record = {
                 ...read(fs.readFileSync(notePath(item), "utf8")).fm,
                 package: "thalorna",
+                address: { canonical: `thalorna-note-${item}` },
+                // The query reads the Game Master tag, so the corpus has a string tag.
+                tags: ["language"],
             };
             record.data.scope.addresses = record.data.scope.addresses.map(
                 (ref) => `thalorna-note-${ref}`,

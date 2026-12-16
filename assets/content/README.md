@@ -150,7 +150,7 @@ working name—from that narrower identity instead).
 
 **A place note that states a native name takes its shortcode from it.**
 The Osetakona places state theirs in `name.oset`, and the steps below run on
-that native name, with the English `name.full` playing no part. Kettle
+that native name, with the `name.full` playing no part. Kettle
 (`oset: [ostakaten]`) has the shortcode `ostakaten`, not `kettle`. The Copper
 Lake (`oset: [tsikenha kahnion]`) has `tsknhkhnion`, the compression of
 `tsikenhakahnion`, not `copperlake`. A place with no native name takes its

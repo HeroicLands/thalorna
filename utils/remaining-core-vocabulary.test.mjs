@@ -13,6 +13,7 @@ import {
     baselinePath,
     withoutRetiredSounds,
     withNameForms,
+    withPlainFluency,
     withSkillParent,
     withStressProse,
 } from "./encoding-preservation.mjs";
@@ -425,7 +426,7 @@ const withReplacedProse = (file, text) =>
         withStressProse(
             (replacedProse.get(file) ?? []).reduce(
                 (out, [from, to]) => out.replace(from, to),
-                text,
+                withPlainFluency(text),
             ),
             file,
         ),

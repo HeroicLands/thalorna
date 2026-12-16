@@ -16,8 +16,9 @@ import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { baseline, inScope, lintNote, main, syllables } from "./prose-lint.mjs";
 import { isEntry } from "./is-entry.mjs";
+import { CONTENT_DIR } from "./note-index.mjs";
+import { baseline, inScope, lintNote, main, syllables } from "./prose-lint.mjs";
 
 const FM = "---\nshortcode: x\nname: {full: Test Note}\ntype: lore\n---\n\n";
 const lint = (body, fm = FM) => lintNote(fm + body, "t.md").findings;
@@ -39,13 +40,13 @@ test("long-sentence warns above 40 words and never fails the run", (t) => {
     const dir = tempDir(t, "prose-long-");
     fs.mkdirSync(path.join(dir, "assets/content"), { recursive: true });
     fs.writeFileSync(
-        path.join(dir, "assets/content/n.md"),
+        path.join(dir, `${CONTENT_DIR}/n.md`),
         `${FM}${filler(45)}.
 `,
     );
     execFileSync("git", ["init", "-q"], { cwd: dir });
     assert.equal(
-        main(["--files", "assets/content/n.md"], dir, () => {}),
+        main(["--files", `${CONTENT_DIR}/n.md`], dir, () => {}),
         0,
     );
 });
@@ -277,14 +278,14 @@ test("scope: any change below the frontmatter brings a note in; a frontmatter ch
     const dir = repo(t);
     const scope = inScope("main", dir);
     assert.deepEqual([...scope.keys()].sort(), [
-        "assets/content/body.md",
-        "assets/content/definition.md",
-        "assets/content/deleted.md",
-        "assets/content/table.md",
+        `${CONTENT_DIR}/body.md`,
+        `${CONTENT_DIR}/definition.md`,
+        `${CONTENT_DIR}/deleted.md`,
+        `${CONTENT_DIR}/table.md`,
     ]);
-    assert.equal(scope.get("assets/content/body.md").line, 8);
-    assert.equal(scope.get("assets/content/table.md").line, 11);
-    assert.equal(scope.get("assets/content/definition.md").line, 14);
+    assert.equal(scope.get(`${CONTENT_DIR}/body.md`).line, 8);
+    assert.equal(scope.get(`${CONTENT_DIR}/table.md`).line, 11);
+    assert.equal(scope.get(`${CONTENT_DIR}/definition.md`).line, 14);
 });
 
 test("main reports the in-scope notes, fails on a hard rule, and honors --files", (t) => {
@@ -292,12 +293,12 @@ test("main reports the in-scope notes, fails on a hard rule, and honors --files"
     const lines = [];
     const status = main(["--base", "main"], dir, (l) => lines.push(l));
     assert.equal(status, 1);
-    assert.ok(lines.some((l) => l.startsWith("info scope assets/content/body.md body line 8")));
-    assert.ok(lines.some((l) => l.startsWith("error archaic assets/content/body.md:8 ")));
+    assert.ok(lines.some((l) => l.startsWith(`info scope ${CONTENT_DIR}/body.md body line 8`)));
+    assert.ok(lines.some((l) => l.startsWith(`error archaic ${CONTENT_DIR}/body.md:8 `)));
     assert.ok(lines.at(-1).includes("4 notes in scope, 1 errors"));
     const clean = [];
     assert.equal(
-        main(["--files", "assets/content/front.md"], dir, (l) => clean.push(l)),
+        main(["--files", `${CONTENT_DIR}/front.md`], dir, (l) => clean.push(l)),
         0,
     );
     assert.ok(clean.at(-1).includes("1 notes in scope, 0 errors"));

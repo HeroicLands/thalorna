@@ -1280,6 +1280,12 @@ exceptions:
     - rule: earth-names.reader-language
       address: doc-aelwsemaronenc
       reason: The encoding explains its spelling conventions by the reader's languages.
+    - rule: earth-names.proper-name
+      address: lore-moorpeattar
+      reason: The word is the high moor of the Peshtar Wilderness, which gives the tar its name, and it is capitalised only because it opens the title.
+    - rule: earth-names.proper-name
+      address: concoctiongear-fleecetar
+      reason: The note links the moor peat-tar by that note's title, which opens with the word for the high moor, and its description opens with the same words.
     - rule: content.metre-beats
       address: lore-twodispersals
       reason: The song's three-beat line is received verse, which is kept as received and not rewritten to fill the metre.

@@ -245,10 +245,16 @@ test("Okharik preserves original words, meanings, names, metadata and prose", ()
                         withNoteLinkedNameTables(splitFrontmatter(note.raw).body),
                         encodingSentence,
                         "",
-                    ).replace(
-                        "Sacred liturgical texts were fixed at this time, and oral tradition and written inscription have kept them with little change.",
-                        "Sacred liturgical texts were fixed at this time and have been preserved with remarkable fidelity through oral tradition and written inscription.",
-                    ),
+                    )
+                        .replace(
+                            "Sacred liturgical texts were fixed at this time, and oral tradition and written inscription have kept them with little change.",
+                            "Sacred liturgical texts were fixed at this time and have been preserved with remarkable fidelity through oral tradition and written inscription.",
+                        )
+                        // The plain Fluency sentence stands where the original one did.
+                        .replace(
+                            "Fluency measures how much of Okharik a speaker commands, from a traveler's few words to the full speech of a native speaker.",
+                            "Fluency measures the sophistication of expression in Okharik, from the halting phrases of a traveler to the nuanced and learned discourse of a native speaker.",
+                        ),
                 ),
             )
                 .replace(romanNote + "\n\n", "")

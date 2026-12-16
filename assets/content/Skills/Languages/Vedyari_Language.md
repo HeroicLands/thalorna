@@ -8478,9 +8478,11 @@ data:
     - {form: Yajna, instead: Votran, why: a whole word of the culture's model language}
     - form: sampradeya
       instead: gorvasutka
-      why: "Sanskrit sampradāya, a tradition, with one vowel shifted"
-    - {form: montra, instead: tulda, why: "Sanskrit mantra, counsel, with one vowel shifted"}
-    - {form: montrin, instead: tuldin, why: "Sanskrit mantrin, a minister, with one vowel shifted"}
+      why: "an Earth word, sampradāya, a tradition, with one vowel shifted"
+    - {form: montra, instead: tulda, why: "an Earth word, mantra, counsel, with one vowel shifted"}
+    - form: montrin
+      instead: tuldin
+      why: "an Earth word, mantrin, a minister, with one vowel shifted"
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

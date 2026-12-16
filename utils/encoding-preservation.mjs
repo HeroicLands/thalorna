@@ -814,7 +814,127 @@ const wordRenames = new Map([
             },
         ],
     ],
+    [
+        notePath("skill-khelathlng"),
+        [
+            // The Earth mineral name gives way to plain salt.
+            {
+                from: "nezqet",
+                to: {
+                    form: "nezqet",
+                    class: "n",
+                    field: "Everyday speech",
+                    gloss: "salt",
+                    source: { kind: "coined" },
+                },
+            },
+        ],
+    ],
 ]);
+
+/**
+ * Entries of a language note's data sections that a later ruling rewords, by
+ * file: the section, the key that names the entry, the entry's key in the
+ * baseline, and the values the entry now carries.
+ */
+const entryRewordings = new Map([
+    [
+        notePath("skill-dunharlng"),
+        [
+            {
+                section: "fields",
+                key: "name",
+                id: "Sayings",
+                set: { holds: "Words met in the language's proverbs and blessings." },
+            },
+            {
+                // The clan ending also marks one from a place, with three place examples.
+                section: "affixes",
+                key: "form",
+                id: "-i",
+                set: {
+                    gloss: "of it, marked by it; a clan of secondary descent; one from it, of a place",
+                    examples: [
+                        "qeshv- > qeshvi, lightning-marked",
+                        "Golmakhend > Golmakhendi",
+                        "Nozhavad > Nozhavadi",
+                        "Tahrodan > Tahrodani",
+                    ],
+                },
+            },
+        ],
+    ],
+    [
+        notePath("skill-nyalbnlng"),
+        [
+            {
+                // The clan ending also marks one from a place, with three place examples.
+                section: "affixes",
+                key: "form",
+                id: "-zi",
+                set: {
+                    gloss: "the people of it: a clan, named for its totem; one from it, of a place",
+                    examples: [
+                        "ruwo > ruwozi, the lion-clan",
+                        "Lombesa > Lombesazi",
+                        "Ndelushi > Ndelushizi",
+                        "Nyangulo > Nyangulozi",
+                    ],
+                },
+            },
+        ],
+    ],
+    [
+        notePath("skill-jurthatlng"),
+        [
+            {
+                // The compound ending also marks one from a place, with three place examples.
+                section: "affixes",
+                key: "form",
+                id: "-zu",
+                set: {
+                    gloss: "a tribe, a people or a caste; one from it, of a place; the compound form of _tsu_",
+                    examples: [
+                        "nu > nuzu, the bound folk",
+                        "Rinjai > Rinjaizu",
+                        "Yanwu > Yanwuzu",
+                        "Lengwou > Lengwouzu",
+                    ],
+                },
+            },
+        ],
+    ],
+]);
+
+/**
+ * The text of a baseline Khelathi value written as the note now writes it: a
+ * letter after the catch takes no capital, so `Wal'Enraku` reads `Wal'enraku`.
+ * A string, or every string of an object or list, is read this way.
+ */
+function withoutCapitalAfterCatch(value, file) {
+    if (!isNote(file, "skill-khelathlng")) return value;
+    const lowered = (item) => {
+        if (typeof item === "string")
+            return item.replace(/(?<=\p{L}')\p{Lu}/gu, (letter) => letter.toLowerCase());
+        if (Array.isArray(item)) return item.map(lowered);
+        if (item && typeof item === "object")
+            return Object.fromEntries(Object.entries(item).map(([k, v]) => [k, lowered(v)]));
+        return item;
+    };
+    return lowered(value);
+}
+
+/** The baseline with each reworded entry carrying its current values. */
+export function withEntryRewordings(fm, file) {
+    const rewordings = entryRewordings.get(file);
+    if (!rewordings) return fm;
+    const copy = structuredClone(fm);
+    for (const { section, key, id, set } of rewordings) {
+        const entry = copy.data?.[section]?.find((item) => item[key] === id);
+        if (entry) Object.assign(entry, set);
+    }
+    return copy;
+}
 
 /** The baseline with each such word replaced by the entry the ruling wrote. */
 function withWordRenames(fm, file) {
@@ -1378,6 +1498,19 @@ export function withNordmalGeography(text, file) {
     return out;
 }
 
+/**
+ * The baseline's Fluency sentence in the plain wording every language note now
+ * carries: how much of the language a speaker commands, from a traveler's few
+ * words to the full speech of a native speaker.
+ */
+export function withPlainFluency(text) {
+    return text.replace(
+        /Fluency measures the sophistication of expression in (the language|[^,.]+), from the halting phrases of a traveler to the nuanced(?: and learned)? discourse of a native speaker\./gu,
+        (_, subject) =>
+            `Fluency measures how much of ${subject} a speaker commands, from a traveler's few words to the full speech of a native speaker.`,
+    );
+}
+
 /** A baseline body with its approved respellings and stress sentences. */
 export function baselineProse(before, file) {
     return withGuidePairProse(
@@ -1542,15 +1675,103 @@ const REVISED_PROSE = new Map([
     ],
 ]);
 
-/** `text` with every line {@link REVISED_PROSE} names for the note rewritten. */
+/**
+ * Baseline lines that the plain-prose rewrites of the language notes reword, by
+ * address: each pair is a whole line of the compared baseline and the line that
+ * now stands for it, with every fact the baseline line carries.
+ */
+const PLAIN_PROSE = new Map([
+    [
+        "skill-nyalbnlng",
+        [
+            [
+                "Nouns fall into classes marked by prefixes, and a nasal prefix before a stop is how many words come to open on _mb_, _nd_ or _nk_; this note sets the classes out. Two moves make every built word on this page. **An ending on a stem:** each ending says what the stem has become. **A head and what it stands for:** a name of rank or of a place sets the head word first and the word it stands for after it, with no ending between them, and _nu_ joins a person to a clan.",
+                "Nouns fall into classes marked by prefixes, and a nasal prefix before a stop is how many words come to open on _mb_, _nd_ or _nk_. Two moves make every built word on this page. **An ending on a stem:** each ending says what the stem has become. **A head and what it stands for:** a name of rank or of a place sets the head word first and the word it stands for after it, with no ending between them, and _nu_ joins a person to a clan.",
+            ],
+        ],
+    ],
+    [
+        "skill-dunharlng",
+        [
+            [
+                "One move makes every built word on this page: **an ending on a stem.** The stem is bound, and each ending says what part the stem's act or thing plays. The clan endings _-an_, _-i_ and _-id_ are the ones the language note gives for tribal names; the others make offices, callings and places.",
+                "One move makes every built word on this page: **an ending on a stem.** The stem is bound, and each ending says what part the stem's act or thing plays. The clan endings _-an_, _-i_ and _-id_ form tribal names; the others make offices, callings and places.",
+            ],
+            [
+                '**A Dunhari person** carries a given name and a clan name, the given name first: [[being-trvshshrdr|Torvash Shiradar]] is Torvash of the [Shiradar]{.name data-type="affiliation/lineage"}. The clan name carries the endings the language note gives, _-an_ for primary descent, _-i_ for a sub-clan and _-id_ for the descendants of a founder. Most given and clan names are older than the stems on this page, and the register shows `—` for them.',
+                '**A Dunhari person** carries a given name and a clan name, the given name first: [[being-trvshshrdr|Torvash Shiradar]] is Torvash of the [Shiradar]{.name data-type="affiliation/lineage"}. The clan name carries _-an_ for primary descent, _-i_ for a sub-clan and _-id_ for the descendants of a founder. Most given and clan names are older than the stems on this page, and the register shows `—` for them.',
+            ],
+        ],
+    ],
+    [
+        "skill-khelathlng",
+        [
+            [
+                "Khelathi is the ancient and sacred tongue of the [[affiliation-empireakhlth|Empire of Au'khelathu]], the monumental empire spanning the southern reaches of the [[place-xerathia|Zerathia]] continent. For over three millennia, Khelathi has been the language of state, ritual, and sacred knowledge, bound up with the religious and magical traditions on which Khelathi civilization rests. Even as vernacular speech has evolved, the written and ritual languages remain largely frozen in their classical forms, creating a diglossia between the formal religious register and the spoken dialects of common life.",
+                "Khelathi is the ancient and sacred tongue of the [[affiliation-empireakhlth|Empire of Au'Khelathu]], the empire of monuments that spans the southern reaches of the [[place-xerathia|Zerathia]] continent. For over three millennia it has been the language of the state, of ritual and of sacred knowledge, bound up with the religious and magical traditions on which the empire rests. The spoken language has moved on while the written and ritual language has stayed close to its classical form, so a Khelathi uses one register in daily speech and another in the temple, the court and the written word.",
+            ],
+            [
+                "Khelathi is spoken by an estimated 8-12 million people across the Khelathi Empire and its trading colonies. It is also the liturgical tongue of several mystery cults and esoteric orders, giving it prestige and mystical authority far beyond its geographic boundaries.",
+                "Khelathi is spoken by an estimated 8-12 million people across the Khelathi Empire and its trading colonies. Several mystery cults and esoteric orders use it as their liturgical tongue, and through them it carries prestige and mystical authority well beyond the lands where it is spoken.",
+            ],
+            [
+                "Khelathi possesses a distinctive consonantal inventory with several features that create its characteristic timbre:",
+                "These are the consonants of Khelathi:",
+            ],
+            [
+                "**Literacy:** Formal training in sacred Khelathi script is restricted to the priesthood, royal scribes, and members of the esoteric orders. Among the nobility, perhaps one in five can read the Qalezu script, and a smaller number the sacred form. Professional scribes handle all written communication for the rest of the population; even guildsmen and merchants rely entirely on scribes for contracts and records. The gulf between the literate few and the non-literate majority is steep and has become a marker of social prestige and magical authority.",
+                "**Literacy:** Formal training in sacred Khelathi script is restricted to the priesthood, royal scribes, and members of the esoteric orders. Among the nobility, perhaps one in five can read the Qalezu script, and a smaller number the sacred form. Professional scribes handle all written communication for the rest of the population; even guildsmen and merchants rely entirely on scribes for contracts and records. Reading marks the few who can do it as people of standing, and as people with a claim to magical authority.",
+            ],
+            [
+                "Khelathi is an isolate language with no widely-accepted external relatives. Its ancient origins are lost in myth and speculation. Some scholars propose that it represents a linguistic refuge—a language family that once spread widely but was supplanted by the expansion of other tongues, leaving Khelathi as its sole surviving member. Certain lexical and structural features show vague similarities to northern [[skill-okharclng|Okharik]], but these connections are tenuous and disputed.",
+                "Khelathi is an isolate with no widely accepted external relatives, and its origins are lost in myth and guesswork. It may be the last survivor of a family that once spread widely and gave way as other tongues expanded. A few words and structures resemble northern [[skill-okharclng|Okharik]], but the resemblance is slight and disputed.",
+            ],
+            [
+                'The standardization of Classical Khelathi occurred during the early dynasties of the Khelathi Empire, roughly 2,300 years before present, under [Zab\'uzner]{.name data-type="being/npc"}, the fifth Gar-Au of the First House ([[lore-sacredhand|the Fixing of the Sacred Hand]]). This period saw the composition of the great temple inscriptions, the codification of ritual languages, and the establishment of scribal schools that have persisted to the present day. The language of this period—frozen in written form—remains the prestige register.',
+                'The standardization of Classical Khelathi occurred during the early dynasties of the Khelathi Empire, roughly 2,300 years before present, under [Zab\'Uzner]{.name data-type="being/npc"}, the fifth Gar-Au of the First House ([[lore-sacredhand|the Fixing of the Sacred Hand]]). The great temple inscriptions were composed then, the ritual languages were fixed in writing, and the scribal schools that still train scribes today were founded. The language of this period—frozen in written form—remains the prestige register.',
+            ],
+            [
+                'Around 800 years ago, the widening gap between the laborious sacred script and the practical needs of administration led to the development of Qalezu Khelathi, sanctioned by the queen [Gith\'el\'retha I]{.name data-type="being/npc"} of [Amqelu\'gatau]{.name data-type="affiliation/lineage"} ([[lore-qalezusanction|the Sanction of Qalezu]]). While structurally identical to Classical Khelathi, Qalezu represents an orthographic reform rather than a linguistic one. However, its rapid adoption by the merchant class and administrative bureaucracies has gradually introduced vernacular features into what is written, accelerating the divergence between formal and colloquial speech.',
+                'Around 800 years ago, the widening gap between the laborious sacred script and the practical needs of administration led to the development of Qalezu Khelathi, sanctioned by the queen [Gith\'el\'Retha I]{.name data-type="being/npc"} of [Amqelu\'Gatau]{.name data-type="affiliation/lineage"} ([[lore-qalezusanction|the Sanction of Qalezu]]). Qalezu changed how the language was written and not the language itself, which is the same as Classical Khelathi. The merchants and the administration took it up quickly, and through them features of the spoken language keep creeping into what is written, widening the gap between formal and colloquial speech.',
+            ],
+            [
+                "The spoken vernaculars of contemporary Khelathi show considerable divergence from Classical Khelathi:",
+                "Spoken Khelathi today differs from Classical Khelathi:",
+            ],
+            [
+                "Yet religious conservatism has resulted in Classical Khelathi being actively reinforced through education and ritual. The priesthood has successfully resisted reforms that would modernize the written system, maintaining the sanctity and untranslatability of the sacred texts.",
+                "The temples hold the other way. Classical Khelathi is kept alive through education and ritual, and the priesthood has blocked the reforms that would modernize the written system, holding that the sacred texts are holy and cannot be translated.",
+            ],
+            [
+                "In Khelathi tradition, names are sacred utterances that encapsulate divine principles, royal genealogy, and magical potency. The bestowing of a name is a ritualistic act, often overseen by priests. Personal names are believed to carry the essence of the person and to establish sympathetic connections to the divine realm. Secret names, known only to the individual and the priesthood, are thought to confer protection and magical authority.",
+                "Every Khelathi name is held to be a sacred utterance that carries a divine principle, a royal descent and a magical power, and priests often oversee the rite of naming. Personal names are believed to carry the essence of the person and to establish sympathetic connections to the divine realm. Secret names, known only to the individual and the priesthood, are thought to confer protection and magical authority.",
+            ],
+            [
+                "- Typically elaborate compounds referencing mythological ancestors, founders, or place names, the seam between elements marked by the glottal and the following element capitalized",
+                "- Typically elaborate compounds referencing mythological ancestors, founders, or place names, the seam between elements marked by the glottal and the following element written in lowercase",
+            ],
+            [
+                "Formal address involves extensive titulature; individuals of rank may have five to ten titles reflecting their position, accomplishments, and piety. These are often written before the personal name and may be abbreviated in daily speech but elaborated in formal or religious contexts.",
+                "Formal address involves extensive titulature; individuals of rank may have five to ten titles for their position, deeds and piety. These are often written before the personal name and may be abbreviated in daily speech but elaborated in formal or religious contexts.",
+            ],
+        ],
+    ],
+]);
+
+/** `text` with every line {@link REVISED_PROSE} and then {@link PLAIN_PROSE} name for the note rewritten. */
 function withRevisedProse(text, file) {
-    const pairs = [...REVISED_PROSE].find(([address]) => notePath(address) === file)?.[1];
-    if (!pairs) return text;
-    const revised = new Map(pairs);
-    return text
-        .split("\n")
-        .map((line) => revised.get(line) ?? line)
-        .join("\n");
+    return [REVISED_PROSE, PLAIN_PROSE].reduce((current, table) => {
+        const pairs = [...table].find(([address]) => notePath(address) === file)?.[1];
+        if (!pairs) return current;
+        // A line is read without a capital after a catch, as the note now writes it.
+        const revised = new Map(
+            pairs.map(([from, to]) => [withoutCapitalAfterCatch(from, file), to]),
+        );
+        return current
+            .split("\n")
+            .map((line) => revised.get(withoutCapitalAfterCatch(line, file)) ?? line)
+            .join("\n");
+    }, text);
 }
 
 export function assertEncodingMigrationPreserved(
@@ -1560,25 +1781,34 @@ export function assertEncodingMigrationPreserved(
     const before = inAmericanSpelling(baseline);
     assert.equal(current.file, before.file);
     const file = current.file;
-    const actual = canonical(current.fm, file),
-        expected = canonical(
-            withRegisterConstructions(
-                withRegisterKinds(
-                    withRegisterRemovals(
-                        withRegisterRenames(
-                            withRegisterSplits(
-                                withEnglishNameLists(
-                                    withDroppedExamples(
-                                        withRespellings(
-                                            withTranslationRetags(
-                                                withNameForms(
-                                                    withoutRetiredSounds(
-                                                        withGuideSounds(
-                                                            withWordRenames(before.fm, file),
-                                                            file,
+    const actual = withoutCapitalAfterCatch(canonical(current.fm, file), file),
+        expected = withoutCapitalAfterCatch(
+            canonical(
+                withRegisterConstructions(
+                    withRegisterKinds(
+                        withRegisterRemovals(
+                            withRegisterRenames(
+                                withRegisterSplits(
+                                    withEnglishNameLists(
+                                        withDroppedExamples(
+                                            withRespellings(
+                                                withTranslationRetags(
+                                                    withNameForms(
+                                                        withoutRetiredSounds(
+                                                            withGuideSounds(
+                                                                withEntryRewordings(
+                                                                    withWordRenames(
+                                                                        before.fm,
+                                                                        file,
+                                                                    ),
+                                                                    file,
+                                                                ),
+                                                                file,
+                                                            ),
                                                         ),
+                                                        current.fm,
                                                     ),
-                                                    current.fm,
+                                                    file,
                                                 ),
                                                 file,
                                             ),
@@ -1592,11 +1822,11 @@ export function assertEncodingMigrationPreserved(
                             ),
                             file,
                         ),
-                        file,
+                        current.fm,
                     ),
                     current.fm,
                 ),
-                current.fm,
+                file,
             ),
             file,
         );
@@ -1625,8 +1855,11 @@ export function assertEncodingMigrationPreserved(
             assert([transfer.ordinaryAfter.gloss].flat().includes(gloss), transfer.form);
     }
     contains(actual, withSkillParent(expected), file);
-    let body = withNoteLinkedNameTables(splitFrontmatter(current.raw).body);
-    let originalBody = withGuideProse(baselineProse(before, file), file);
+    let body = withoutCapitalAfterCatch(
+        withNoteLinkedNameTables(splitFrontmatter(current.raw).body),
+        file,
+    );
+    let originalBody = withPlainFluency(withGuideProse(baselineProse(before, file), file));
     // The one baseline sentence whose writing direction follows the shared Qalezu script.
     if (isNote(file, "skill-dunharlng"))
         originalBody = originalBody.replace(
@@ -1659,7 +1892,7 @@ export function assertEncodingMigrationPreserved(
     if (isNote(file, "skill-nyalbnlng"))
         for (const [span, link] of nyalubanLinkPromotions)
             originalBody = originalBody.replace(span, link);
-    originalBody = withRevisedProse(originalBody, file);
+    originalBody = withoutCapitalAfterCatch(withRevisedProse(originalBody, file), file);
     // Existing English and sample lines retain their bytes and order. New
     // explanatory prose may be added; an old reading cannot disappear.
     const lines = body.split("\n");
@@ -1747,7 +1980,8 @@ function projectionData(before, prefix, moveRoles = true) {
 
 /** Restore the public piece-meaning and dictionary projection preservation proofs. */
 export function assertPublicLanguageProjections(current, baseline, prefix) {
-    const before = inAmericanSpelling(baseline);
+    const spelled = inAmericanSpelling(baseline);
+    const before = { ...spelled, fm: withEntryRewordings(spelled.fm, current.file) };
     const priorData = projectionData(before, prefix);
     const oldMeaning = pieceGlosses(priorData),
         completeMeaning = pieceGlosses(projectionData(before)),
