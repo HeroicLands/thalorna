@@ -80,7 +80,7 @@ Her hands are failing and her knees with them, and in a hard winter she rides th
 ### Companions
 
 - [[being-kitoskapo|Kitoskapo]]: the trail-breaker, whom she has known since she carried him on her back, and who trusts her readings.
-- [[being-tomaskasin|Tomaskasin]]: the moose hunter who means to leave, whose children she named.
+- [[being-tomaskasin|Tomaskonik]]: the moose hunter who means to leave, whose children she named.
 
 ### Patrons
 

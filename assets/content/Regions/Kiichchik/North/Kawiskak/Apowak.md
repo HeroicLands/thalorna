@@ -60,11 +60,11 @@ sohl: {system: {commonSkills: [kawiskaklng]}}
 
 ## Overview {#overview}
 
-The Apowak, the Loon band, are a winter band of the [[lore-kawiskakclt|Spruce People]] in the far north of the [[place-kawiskakrgn|Kawiskak Region]]. They are named for the loons of the [[place-apowosipa|Apowosipa]], the Loon Lake, the northernmost summer lake of the forest, and unlike most bands they winter close to their summer lake, on the bogs and rivers around it. The lake keeper, [[being-osipisa|Osipisa]], is one of their old people, and their water-reader is [[being-yahkinisa|Yahkinisa]]. This winter the two women stand on opposite sides of the lake's question, and the band is standing with one or the other.
+The Apowak, the Loon band, are a winter band of the [[lore-kawiskakclt|Spruce People]] in the far north of the [[place-kawiskakrgn|Kawiskak Region]]. They are named for the loons of the [[place-apowosipa|Apowosipa]], the Loon Lake, the northernmost summer lake of the forest, and unlike most bands they winter close to their summer lake, on the bogs and rivers around it. The lake keeper, [[being-osipisa|Osipisa]], is one of their old people, and their water-reader is [[being-yahkinisa|Pawatinisa]]. This winter the two women stand on opposite sides of the lake's question, and the band is standing with one or the other.
 
 ## How It Is Led {#how-it-is-led}
 
-The trail-breaker is [[being-ahpikapo|Ahpikapo]], Caribou Runs, who has led the band since the old trail-breaker's knees failed him. The band follows him because he finds the caribou: when the herds come south into the trees in winter he takes the band to a narrows on the river above the lake, where the herds cross, and the band kills enough there in a week to eat through the cold months. Yahkinisa reads the water when the band asks her, and Osipisa's word carries further at the fire than anyone's.
+The trail-breaker is [[being-ahpikapo|Ahpikapo]], Caribou Runs, who has led the band since the old trail-breaker's knees failed him. The band follows him because he finds the caribou: when the herds come south into the trees in winter he takes the band to a narrows on the river above the lake, where the herds cross, and the band kills enough there in a week to eat through the cold months. Pawatinisa reads the water when the band asks her, and Osipisa's word carries further at the fire than anyone's.
 
 ## Range, Wells and Grounds {#range}
 
@@ -80,7 +80,7 @@ The band's old people tell that two Spruce bands were wintering at the Loon Lake
 
 ## The Present Pressure {#present}
 
-A family of Barren-Ground People came starving to the frozen lake last winter. A water-reader of another band named them _mohkisk_, some of the young men wanted to drive them back onto the barrens, and Osipisa fed them from her own stores. They are still in a lodge at the edge of the Apowak camp. Yahkinisa wants the whole lake to hold a serving night for them at the summer gathering, so that everyone can see whether they have gone over, and Osipisa refuses. The young hunter [[being-pastokitak|Pastokitak]] wants the family taken back to the barrens before the gathering. Ahpikapo has said nothing that either woman can use, and families on both sides have told him that they will winter with another band if he does not choose.
+A family of Barren-Ground People came starving to the frozen lake last winter. A water-reader of another band named them _mohkisk_, some of the young men wanted to drive them back onto the barrens, and Osipisa fed them from her own stores. They are still in a lodge at the edge of the Apowak camp. Pawatinisa wants the whole lake to hold a serving night for them at the summer gathering, so that everyone can see whether they have gone over, and Osipisa refuses. The young hunter [[being-pastokitak|Pastokitak]] wants the family taken back to the barrens before the gathering. Ahpikapo has said nothing that either woman can use, and families on both sides have told him that they will winter with another band if he does not choose.
 
 ## The Gathering Place {#gathering-place}
 

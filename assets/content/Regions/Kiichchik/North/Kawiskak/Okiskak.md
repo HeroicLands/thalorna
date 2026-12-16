@@ -51,7 +51,7 @@ The Okiskak, the Fish band, are a winter band of the [[lore-kawiskakclt|Spruce P
 
 ## How It Is Led {#how-it-is-led}
 
-The trail-breaker is [[being-kawiskasin|Kawiskasin]], Spruce Stands, a careful man who has led the band for many winters by never moving it twice when once would do. The band's trade at the lake is in the hands of [[being-sinapitak|Sinapitak]], Canoe Goes Far, who builds canoes and has traded them and the band's furs to one Grass band for years. Neither commands the other, and the fire decides what the band owes.
+The trail-breaker is [[being-kawiskasin|Kawiskonik]], Spruce Stands, a careful man who has led the band for many winters by never moving it twice when once would do. The band's trade at the lake is in the hands of [[being-sinapitak|Sinapitak]], Canoe Goes Far, who builds canoes and has traded them and the band's furs to one Grass band for years. Neither commands the other, and the fire decides what the band owes.
 
 ## Range, Wells and Grounds {#range}
 
@@ -67,7 +67,7 @@ The band's old people say the Okiskak have kept the falls since before the Grass
 
 ## The Present Pressure {#present}
 
-This winter families of the northern bands, who gave up their ground to the [Barren-Ground People]{.name data-type="lore/culture"} coming south, are camped on the lake's southern shore, and they mean to fish the falls in spring. A hungry family that asks may fish beside the band by every custom of the forest; a band that means to stay is another matter, and the band waits for Kawiskasin to say which these are before the run. The northern furs are not coming south, and the Grass bands want more beaver and canoes than the Okiskak can give them this summer. Sinapitak has promised her Grass band canoes she has not built.
+This winter families of the northern bands, who gave up their ground to the [Barren-Ground People]{.name data-type="lore/culture"} coming south, are camped on the lake's southern shore, and they mean to fish the falls in spring. A hungry family that asks may fish beside the band by every custom of the forest; a band that means to stay is another matter, and the band waits for Kawiskonik to say which these are before the run. The northern furs are not coming south, and the Grass bands want more beaver and canoes than the Okiskak can give them this summer. Sinapitak has promised her Grass band canoes she has not built.
 
 ## The Gathering Place {#gathering-place}
 
@@ -75,7 +75,7 @@ The Okiskak summer on the southern beaches of the Fish Lake, in the camp where t
 
 ## Hooks {#hooks}
 
-- **The falls.** Kawiskasin wants someone with no stake in the forest to talk with the northern families before the run and learn whether they mean to go home.
+- **The falls.** Kawiskonik wants someone with no stake in the forest to talk with the northern families before the run and learn whether they mean to go home.
 - **Bark and root.** Sinapitak needs birch bark, spruce root and willing hands before midsummer to build the canoes she has promised.
 
 ## See Also {#see-also}

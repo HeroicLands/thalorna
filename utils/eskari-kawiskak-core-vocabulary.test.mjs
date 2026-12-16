@@ -25,7 +25,7 @@ const digestOf = (words) =>
         .digest("hex");
 const digests = {
     "skill-eskarilng": "9ba276c8da9b97ebd820ca9fea1bd2c01618870356b998da4c91bdc5f4d7e6d8",
-    "skill-kawiskaklng": "0a1f0ef9bfe8b5407ca429c2f60fb57883d7159c0a4fa17dab9c2b0e38b94db5",
+    "skill-kawiskaklng": "d0545d7bc220b2ac0cd30a14570682702cff74e30ddbacefb4203ac9a4428b54",
 };
 
 // What each tongue's note says of its words, as a pattern a bare form must fit.

@@ -67,7 +67,7 @@ The band's old people say that the Kopiskak have wintered on the same streams fo
 
 ## The Present Pressure {#present}
 
-The beaver have not come back. The lodges on the half of the ground the strangers hunted stand empty, and the streams of the bands on either side are thin too. Those bands mean to bring it to the Beaver Lake this summer and ask the Kopiskak to pay. Wipikwomin wants the band's streams left untrapped until the beaver return, which leaves the band nothing to pay with. Its best moose hunter, [[being-tomaskasin|Tomaskasin]], has said at the fire that he will take his family to winter with another band at break-up, and other families listen when he talks. Kitoskapo says nothing either way.
+The beaver have not come back. The lodges on the half of the ground the strangers hunted stand empty, and the streams of the bands on either side are thin too. Those bands mean to bring it to the Beaver Lake this summer and ask the Kopiskak to pay. Wipikwomin wants the band's streams left untrapped until the beaver return, which leaves the band nothing to pay with. Its best moose hunter, [[being-tomaskasin|Tomaskonik]], has said at the fire that he will take his family to winter with another band at break-up, and other families listen when he talks. Kitoskapo says nothing either way.
 
 ## The Gathering Place {#gathering-place}
 
@@ -75,7 +75,7 @@ The Kopiskak summer at the Beaver Lake with the bands around them, and camp on t
 
 ## Hooks {#hooks}
 
-- **The empty lodges.** Tomaskasin wants companions to walk the beaver streams with him at the thaw and count the lodges, so that the band knows what it has before the lake asks.
+- **The empty lodges.** Tomaskonik wants companions to walk the beaver streams with him at the thaw and count the lodges, so that the band knows what it has before the lake asks.
 - **The strangers' word.** Kitoskapo wants the Barren-Ground band he sheltered found at the edge of the barrens and asked, in front of witnesses, which streams its hunters trapped.
 - **The keeper's due.** Wipikwomin wants every trap the strangers left found and pulled from the band's streams before the thaw, so that the keeper of the Beaver Lake hears that the band is sorry.
 

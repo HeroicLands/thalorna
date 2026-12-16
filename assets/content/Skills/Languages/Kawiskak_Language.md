@@ -2503,12 +2503,12 @@ data:
       gloss: "ocean"
       concept: ocean
       source: {kind: coined}
-    - form: "osipasin"
+    - form: "osiponik"
       class: n
       field: "Forest, water and sky"
       gloss: "shore"
       concept: shore
-      built: ["osipa", "-asin"]
+      built: ["osipa", "-onik"]
       source: {kind: coined}
     - form: "yahtinak"
       class: n
@@ -2564,12 +2564,12 @@ data:
       gloss: "wind"
       concept: wind
       source: {kind: coined}
-    - form: "yahkinomin"
+    - form: "pawatinomin"
       class: n
       field: "Forest, water and sky"
       gloss: "storm"
       concept: storm
-      built: ["yahkin", "-omin"]
+      built: ["pawatin", "-omin"]
       source: {kind: coined}
     - form: "ospahkomin"
       class: n
@@ -2710,7 +2710,7 @@ data:
       gloss: "cloudy"
       concept: cloudy
       source: {kind: coined}
-    - form: "yahkin"
+    - form: "pawatin"
       class: n
       field: "Forest, water and sky"
       gloss: "north; the north wind"
@@ -3222,7 +3222,7 @@ data:
       gloss: "to sit"
       concept: sit
       source: {kind: coined}
-    - form: "asin"
+    - form: "onik"
       class: v
       field: "Acts"
       gloss: "to stand"
@@ -4069,12 +4069,12 @@ data:
       gloss: "morning"
       concept: morning
       source: {kind: coined}
-    - form: "wasonasin"
+    - form: "wasononik"
       class: n
       field: "Place and time"
       gloss: "noon"
       concept: noon
-      built: ["wasona", "-asin"]
+      built: ["wasona", "-onik"]
       source: {kind: coined}
     - form: "wasonikwa"
       class: n
@@ -5628,23 +5628,23 @@ data:
         - "apowisa"
         - "wipikwomin"
         - "okiskikwa"
-        - "yahkinisa"
+        - "pawatinisa"
         - "ospinosi"
         - "sinapitak"
       male:
         - "kitoskapo"
         - "ahpikapo"
-        - "tomaskasin"
+        - "tomaskonik"
         - "pastokitak"
-        - "yahkinapo"
-        - "kawiskasin"
+        - "pawatinapo"
+        - "kawiskonik"
         - "tapiskostin"
         - "wanoskomin"
     band: ["kopiskak", "okiskak", "apowak", "wipikwak", "ahpikak", "kitoskak", "tapiskak"]
   elements:
-    - {form: kawisk, position: opening, sense: a spruce, examples: [kawiskak, kawiskasin]}
+    - {form: kawisk, position: opening, sense: a spruce, examples: [kawiskak, kawiskonik]}
     - {form: ahpik, position: opening, sense: a caribou, examples: [ahpikapo, ahpikak]}
-    - {form: tomask, position: opening, sense: a moose, examples: [tomaskasin]}
+    - {form: tomask, position: opening, sense: a moose, examples: [tomaskonik]}
     - {form: kopisk, position: opening, sense: a beaver, examples: [kopiskak, kopiskosipa]}
     - {form: okisk, position: opening, sense: a fish, examples: [okiskikwa, okiskak, okiskosipa]}
     - form: osipa
@@ -5665,14 +5665,14 @@ data:
     - {form: sinapa, position: opening, sense: a canoe, examples: [sinapitak]}
     - {form: pastok, position: opening, sense: a snowshoe, examples: [pastokitak]}
     - {form: ospahk, position: opening, sense: the sky}
-    - {form: yahkin, position: opening, sense: the north wind, examples: [yahkinisa, yahkinapo]}
-    - {form: -apo, position: closing, sense: runs, examples: [kitoskapo, ahpikapo, yahkinapo]}
-    - {form: -isa, position: closing, sense: watches, examples: [osipisa, apowisa, yahkinisa]}
+    - {form: pawatin, position: opening, sense: the north wind, examples: [pawatinisa, pawatinapo]}
+    - {form: -apo, position: closing, sense: runs, examples: [kitoskapo, ahpikapo, pawatinapo]}
+    - {form: -isa, position: closing, sense: watches, examples: [osipisa, apowisa, pawatinisa]}
     - {form: -osi, position: closing, sense: carries, examples: [ospinosi]}
     - {form: -itak, position: closing, sense: goes far, examples: [sinapitak, pastokitak]}
     - {form: -ikwa, position: closing, sense: brings home, examples: [okiskikwa]}
     - {form: -omin, position: closing, sense: sings, examples: [wasonomin, wipikwomin, wanoskomin]}
-    - {form: -asin, position: closing, sense: stands, examples: [tomaskasin, kawiskasin]}
+    - {form: -onik, position: closing, sense: stands, examples: [tomaskonik, kawiskonik]}
     - {form: -ostin, position: closing, sense: gives, examples: [tapiskostin]}
     - form: -ak
       position: closing
@@ -5723,15 +5723,15 @@ data:
     - {name: apowisa, tongue: kawiskak}
     - {name: wipikwomin, tongue: kawiskak, kind: given}
     - {name: okiskikwa, tongue: kawiskak}
-    - {name: yahkinisa, tongue: kawiskak, kind: given}
+    - {name: pawatinisa, tongue: kawiskak, kind: given}
     - {name: ospinosi, tongue: kawiskak, kind: given}
     - {name: sinapitak, tongue: kawiskak, kind: given}
     - {name: kitoskapo, tongue: kawiskak, kind: given}
     - {name: ahpikapo, tongue: kawiskak, kind: given}
-    - {name: tomaskasin, tongue: kawiskak, kind: given}
+    - {name: tomaskonik, tongue: kawiskak, kind: given}
     - {name: pastokitak, tongue: kawiskak, kind: given}
-    - {name: yahkinapo, tongue: kawiskak, kind: given}
-    - {name: kawiskasin, tongue: kawiskak, kind: given}
+    - {name: pawatinapo, tongue: kawiskak, kind: given}
+    - {name: kawiskonik, tongue: kawiskak, kind: given}
     - {name: tapiskostin, tongue: kawiskak, kind: given}
     - {name: wanoskomin, tongue: kawiskak, kind: given}
     - {name: kopiskak, tongue: kawiskak, kind: body}
@@ -5773,7 +5773,7 @@ The Kawiskak Language is soft and full of _w_, with only three vowels. A speaker
 
 **Clusters.** Two consonants meet only inside a word or at its end, and only in a few pairs: a breath before a stop, _hk_, _ht_ and _hp_, as in _ahpik_, a caribou; _s_ before a stop, _sk_, _st_ and _sp_, as in _ospin_, fire; and _kw_. Three consonants never stand together.
 
-**Shapes and endings.** A word opens on a vowel or on one consonant, never on two. Short words have two syllables and names run to four or five. About half of all words end on a vowel, most often _a_ or _o_, and the rest close on _k_, _n_, _sk_ or _hk_: _kawisk_, a spruce, _yahkin_, the north wind, _ospahk_, the sky.
+**Shapes and endings.** A word opens on a vowel or on one consonant, never on two. Short words have two syllables and names run to four or five. About half of all words end on a vowel, most often _a_ or _o_, and the rest close on _k_, _n_, _sk_ or _hk_: _kawisk_, a spruce, _pawatin_, the north wind, _ospahk_, the sky.
 
 **What the Kawiskak Language leaves out.** It has no _e_ and no _u_. It has no _l_, _r_, _b_, _d_, _g_, _f_, _v_, _z_ or _j_, no _sh_, _ch_ or _th_, and none of the catches of the southern tongue. Its neighbors sound nothing like it: the Grass People's tongue opens words on _sk_ and _st_ and is full of _sh_ and _l_, and the Maple People's has no _p_, _m_ or _w_ at all.
 
@@ -5801,15 +5801,15 @@ A place is named by what it is and what is there: _Okiskosipa_ is _okisk_, a fis
 
 ### Name elements
 
-**Openings:** _kawisk_ (spruce), _ahpik_ (caribou), _tomask_ (moose), _kopisk_ (beaver), _okisk_ (fish), _osipa_ (lake), _wanosk_ (snow), _kitosk_ (wolf), _apowa_ (loon), _wipikwa_ (birch), _kipota_ (river), _ospin_ (fire), _wasona_ (sun), _tapisk_ (copper), _sinapa_ (canoe), _pastok_ (snowshoe), _ospahk_ (sky), _yahkin_ (north wind)
+**Openings:** _kawisk_ (spruce), _ahpik_ (caribou), _tomask_ (moose), _kopisk_ (beaver), _okisk_ (fish), _osipa_ (lake), _wanosk_ (snow), _kitosk_ (wolf), _apowa_ (loon), _wipikwa_ (birch), _kipota_ (river), _ospin_ (fire), _wasona_ (sun), _tapisk_ (copper), _sinapa_ (canoe), _pastok_ (snowshoe), _ospahk_ (sky), _pawatin_ (north wind)
 
-**Closings:** _-apo_ (runs), _-isa_ (watches), _-osi_ (carries), _-itak_ (goes far), _-ikwa_ (brings home), _-omin_ (sings), _-asin_ (stands), _-ostin_ (gives), and _-ak_ (the people of it) for a band
+**Closings:** _-apo_ (runs), _-isa_ (watches), _-osi_ (carries), _-itak_ (goes far), _-ikwa_ (brings home), _-omin_ (sings), _-onik_ (stands), _-ostin_ (gives), and _-ak_ (the people of it) for a band
 
 ### Name Lists
 
-**Women's names:** Osipisa, Wasonomin, Apowisa, Wipikwomin, Okiskikwa, Yahkinisa, Ospinosi, Sinapitak
+**Women's names:** Osipisa, Wasonomin, Apowisa, Wipikwomin, Okiskikwa, Pawatinisa, Ospinosi, Sinapitak
 
-**Men's names:** Kitoskapo, Ahpikapo, Tomaskasin, Pastokitak, Yahkinapo, Kawiskasin, Tapiskostin, Wanoskomin
+**Men's names:** Kitoskapo, Ahpikapo, Tomaskonik, Pastokitak, Pawatinapo, Kawiskonik, Tapiskostin, Wanoskomin
 
 **Bands:** Kopiskak (Beaver), Okiskak (Fish), Apowak (Loon), Wipikwak (Birch), Ahpikak (Caribou), Kitoskak (Wolf), Tapiskak (Copper)
 
@@ -5858,7 +5858,7 @@ FROM clusters WHERE language = 'thalorna-note-skill-kawiskaklng'
 
 ## Building words {#building-words}
 
-Two moves build the words that are not roots. **A thing set together with what it does** makes a compound, as it makes a name: _osipa_, a lake, and _-asin_, stands, give _osipasin_, a shore, and _yahkin_, the north wind, and _-omin_, sings, give _yahkinomin_, a storm. **An ending on a word** makes the people of it: _ostin_, gives, and _-ak_ give _ostinak_, the Givers. The verbs do not change: a verb stands in the one form the dictionary gives.
+Two moves build the words that are not roots. **A thing set together with what it does** makes a compound, as it makes a name: _osipa_, a lake, and _-onik_, stands, give _osiponik_, a shore, and _pawatin_, the north wind, and _-omin_, sings, give _pawatinomin_, a storm. **An ending on a word** makes the people of it: _ostin_, gives, and _-ak_ give _ostinak_, the Givers. The verbs do not change: a verb stands in the one form the dictionary gives.
 
 ### Suffixes
 

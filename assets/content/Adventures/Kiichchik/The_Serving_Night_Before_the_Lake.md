@@ -29,7 +29,7 @@ Now the whole lake is gathering, and the water-reader of the Loon band has a pro
 
 **The lake keeper.** [[being-osipisa|Osipisa]] opens the weirs each spring, settles the quarrels of the bands that meet at the lake, and holds more of the Spruce People's stories than anyone alive. On the ice last winter she stood in front of the strangers and told the story of the killing from beginning to end, and then fed them. Half the bands at the lake have not forgiven her. She says the serving night is for one of the people whose hunger is carrying them over, and that holding it for the strangers says they are _mohkisk_ without a hearing, which is the thing the rule forbids. The strangers have no shares at the lake to be named back to, and nothing to serve but what she gave them.
 
-**The water-reader.** [[being-yahkinisa|Yahkinisa]] reads the water for the Loon band, sitting the night beside it and telling at dawn what it said. She is asked often. She says a serving night never harmed anyone, since it is only a meal shared, and that a lake that will not look is a lake afraid of what it might see. She wants the strangers tested so that nobody need be afraid of them, or of the lake's old shame.
+**The water-reader.** [[being-yahkinisa|Pawatinisa]] reads the water for the Loon band, sitting the night beside it and telling at dawn what it said. She is asked often. She says a serving night never harmed anyone, since it is only a meal shared, and that a lake that will not look is a lake afraid of what it might see. She wants the strangers tested so that nobody need be afraid of them, or of the lake's old shame.
 
 **The bands.** Nobody gives orders in a band. Each trail-breaker leads for as long as his choices feed his people, and each band that meets the Barren-Ground People, as the forest bands call anyone from beyond the treeline, decides alone what they are. The older people of the barrens are coming south again, pushed off their land by the Ice-Edge kin, and Ice-Edge families follow them into the trees when the herds fail. [[being-kitoskapo|Kitoskapo]], trail-breaker of the Beaver band, gave half his ground for a winter to a starving band of them two winters ago, and says nothing either way.
 
@@ -38,12 +38,12 @@ Now the whole lake is gathering, and the water-reader of the Loon band has a pro
 **The hunter.** The family's man, [[being-aqtukuvla|Aqtukuvla]], hunts with [[being-ahpikapo|Ahpikapo]], trail-breaker of the Loon band, in whose camp the strangers' lodge stands. Early in the winter, when the herds did not come, the stranger showed him how his people take the forest caribou in the bogs, by walking them into deep snow on the lee of a ridge, and the two go out together before dawn every few days. Ahpikapo brings the meat back and lets the band believe he found it alone. He has decided for himself that the stranger has not gone over and does not say so, because his band would split on the day he did, and because a man who takes meat from a stranger and then speaks for him at the lake is a man bought.
 
 > [!IMPORTANT]
-> Osipisa and Yahkinisa both want the lake free of the old shame, by opposite roads. The scenario does not decide what the strangers are. It decides whether the lake gives them a hearing, a test, or neither.
+> Osipisa and Pawatinisa both want the lake free of the old shame, by opposite roads. The scenario does not decide what the strangers are. It decides whether the lake gives them a hearing, a test, or neither.
 
 ## Hooks {#hooks}
 
 - **The lost.** The party is lost in the forest in winter and found by Kitoskapo's band, which takes it to the lake for the summer gathering.
-- **The witness.** Yahkinisa asks the party, as strangers to the lake, to stand witness at the serving night.
+- **The witness.** Pawatinisa asks the party, as strangers to the lake, to stand witness at the serving night.
 - **The escort.** Osipisa asks the party to take the strangers away from the lake before the gathering, somewhere they can winter safely.
 - **The tongue.** A party that speaks any tongue of the far north, or can make signs with the barrens' people, is the only company at the lake that can ask the strangers anything at length. A party with neither has the family's elder child, who has a few words of the lake's tongue.
 
@@ -78,17 +78,17 @@ The Loon Lake at the first of the summer gathering, with birch-bark canoes comin
 
 **Purpose.** The water-reader and her nights.
 
-**Situation.** The weirs at the lake's outlet at dusk, where Yahkinisa sits down beside the moving water to read it through the night.
+**Situation.** The weirs at the lake's outlet at dusk, where Pawatinisa sits down beside the moving water to read it through the night.
 
-**NPCs.** Yahkinisa, thin, with a carrying voice. The Loon band.
+**NPCs.** Pawatinisa, thin, with a carrying voice. The Loon band.
 
 **Player choices.** Ask her to read the water for the party's own question, ask what the water says of the strangers, or argue against the serving night.
 
-**Clues and rewards.** Yahkinisa sits the night by the water for a question the party asks, walks the weir at dawn and tells the party what the water said. She does not ask the water about the strangers, because no water-reader's word can name a person _mohkisk_ on its own, and she says so. She asks the party whether its own people test a stranger they fear.
+**Clues and rewards.** Pawatinisa sits the night by the water for a question the party asks, walks the weir at dawn and tells the party what the water said. She does not ask the water about the strangers, because no water-reader's word can name a person _mohkisk_ on its own, and she says so. She asks the party whether its own people test a stranger they fear.
 
-**Consequences.** A party that persuades Yahkinisa that a hearing is the test she wants has turned the lake's quarrel into one question instead of two.
+**Consequences.** A party that persuades Pawatinisa that a hearing is the test she wants has turned the lake's quarrel into one question instead of two.
 
-**If bypassed.** Yahkinisa makes her proposal before the gathering.
+**If bypassed.** Pawatinisa makes her proposal before the gathering.
 
 ### Scene Three: The Strangers' Lodge
 
@@ -102,7 +102,7 @@ The Loon Lake at the first of the summer gathering, with birch-bark canoes comin
 
 **Clues and rewards.** With any shared tongue or patient signs, the family can say where they came from, what drove them south, and that they know they are feared. Asked, through the same tongue or signs, whether they are of the people killed on the lake, Aqtukuvla says they are not: those are an older people of the barrens, whom his own people are crowding off the coasts. Aqtukuvla, asked how the family has eaten since the winter, points to Ahpikapo's lodge.
 
-A party with no shared tongue and no patience for signs has Pinaqkali. Nalikivi lets him speak for the family only once her children have eaten, and a party that feeds them first has her leave. His few dozen words carry a plain question and a plain answer: enough to ask the family to a meal, to say who the party is, and to bring Aqtukuvla out to meet it. Asked who his people are, the boy answers with the camp children's word, which is the lake's word for the people killed on the ice; his father, asked properly through any tongue or signs, says they are not those people. A party that takes the boy's half-answer straight to the gathering gives the Loon band its proof in a stranger's own mouth, and Yahkinisa uses it. A party that waits for the father's answer brings a harder truth: the family is not the dead come back, but its people are crowding the dead's kin off the coasts. A party that wins the boy's trust can also hear that he once followed his father out before dawn and saw him meet a man of the Loon band at the edge of the bogs.
+A party with no shared tongue and no patience for signs has Pinaqkali. Nalikivi lets him speak for the family only once her children have eaten, and a party that feeds them first has her leave. His few dozen words carry a plain question and a plain answer: enough to ask the family to a meal, to say who the party is, and to bring Aqtukuvla out to meet it. Asked who his people are, the boy answers with the camp children's word, which is the lake's word for the people killed on the ice; his father, asked properly through any tongue or signs, says they are not those people. A party that takes the boy's half-answer straight to the gathering gives the Loon band its proof in a stranger's own mouth, and Pawatinisa uses it. A party that waits for the father's answer brings a harder truth. These strangers are alive, and their people are crowding the dead's kin off the coasts. A party that wins the boy's trust can also hear that he once followed his father out before dawn and saw him meet a man of the Loon band at the edge of the bogs.
 
 **Consequences.** A party that brings the strangers' own words to the gathering has made a hearing possible. A party that knows where Aqtukuvla goes before dawn, by following him or from the boy, knows where Ahpikapo's meat comes from.
 
@@ -114,7 +114,7 @@ A party with no shared tongue and no patience for signs has Pinaqkali. Nalikivi 
 
 **Situation.** The whole lake gathered on the shore at evening, the bands seated by their trail-breakers along the water, the strangers brought to the center.
 
-**NPCs.** Osipisa, Yahkinisa, Kitoskapo, Ahpikapo, the trail-breakers of the other bands.
+**NPCs.** Osipisa, Pawatinisa, Kitoskapo, Ahpikapo, the trail-breakers of the other bands.
 
 **Player choices.** Speak for the strangers, stand witness at the serving night, carry the strangers' words, or take them away before dusk.
 

@@ -46,7 +46,7 @@ Osipisa, Watches the Lake, is the lake keeper at the [[place-apowosipa|Apowosipa
 
 Last winter a family from beyond the treeline, the hunter [[being-aqtukuvla|Aqtukuvla]], his wife [[being-nalikivi|Nalikivi]] and their two children, came to the frozen lake starving. The bands call them [Barren-Ground People]{.name data-type="lore/culture"}, as they call anyone who comes out of the barrens. A water-reader of another band said they were _mohkisk_, and some of the young men wanted to drive them back onto the barrens. Osipisa stood on the ice in front of them and told the story of the [Loon Lake Killing]{.name data-type="lore/history"} from beginning to end. Then she fed the strangers from her own stores. They are still at the lake, and half the bands that meet there have not forgiven her.
 
-The water-reader of the [[affiliation-apowak|Apowak]], the Loon band, [[being-yahkinisa|Yahkinisa]], has proposed that the whole lake hold a serving night for the strangers at the summer gathering, the strangers serving every band from whatever they have kept, so that everyone can see whether they have gone over. Osipisa has refused. The serving night is for one of the people whose hunger is carrying them over, she says, and holding it for the strangers says that they are _mohkisk_ without a hearing, which is the thing the rule forbids. The strangers have been asked nothing.
+The water-reader of the [[affiliation-apowak|Apowak]], the Loon band, [[being-yahkinisa|Pawatinisa]], has proposed that the whole lake hold a serving night for the strangers at the summer gathering, the strangers serving every band from whatever they have kept, so that everyone can see whether they have gone over. Osipisa has refused. The serving night is for one of the people whose hunger is carrying them over, she says, and holding it for the strangers says that they are _mohkisk_ without a hearing, which is the thing the rule forbids. The strangers have been asked nothing.
 
 What she wants is a hearing for the strangers before anyone at the lake judges them.
 
@@ -83,7 +83,7 @@ Half the lake has not forgiven her
 : She fed the strangers from her own stores, and the bands that wanted them driven off remember it.
 
 Unbending on the rule
-: She refuses a compromise that looks like a test, and that makes a quarrel of every proposal Yahkinisa brings.
+: She refuses a compromise that looks like a test, and that makes a quarrel of every proposal Pawatinisa brings.
 
 A stranger's guardian
 : The strangers have been asked nothing, and Osipisa cannot speak for them or find someone who can without leaving the lake. Aqtukuvla answers a plain question put to him in patient signs, and nobody at the lake has sat with him long enough to put one.
@@ -97,7 +97,7 @@ A stranger's guardian
 
 ### Enemies
 
-- [[being-yahkinisa|Yahkinisa]]: The water-reader of the Loon band proposes that the whole lake hold a serving night for the strangers to see whether they have gone over. Osipisa holds that the serving night is for one of the people and that holding it for strangers names them mohkisk without a hearing, and the two are rivals in a quarrel the lake watches.
+- [[being-yahkinisa|Pawatinisa]]: The water-reader of the Loon band proposes that the whole lake hold a serving night for the strangers to see whether they have gone over. Osipisa holds that the serving night is for one of the people and that holding it for strangers names them mohkisk without a hearing, and the two are rivals in a quarrel the lake watches.
 
 ### Affiliations
 
@@ -108,5 +108,5 @@ A stranger's guardian
 1. **A hearing.** Osipisa asks the party to find someone who can speak with the Barren-Ground family at the lake, so that the lake can hear them before it judges them.
 2. **The weirs.** Osipisa opens the weirs each spring, and one of them has been broken in the night. She asks the party to learn by whom.
 3. **A debt between bands.** Two bands at the lake dispute an old debt, and Osipisa remembers it. She asks the party to carry her ruling to the band that will not like it.
-4. **The hearing Yahkinisa wants.** Yahkinisa asks the party to stand witness at the serving night, and Osipisa asks it to stand with her at the summer gathering and say that a hearing comes first.
-5. **A test that is not a test.** A party that persuades Yahkinisa a hearing is the test she wants may end the quarrel as one question, and Osipisa asks the party to carry that proposal to the water-reader in her own words.
+4. **The hearing Pawatinisa wants.** Pawatinisa asks the party to stand witness at the serving night, and Osipisa asks it to stand with her at the summer gathering and say that a hearing comes first.
+5. **A test that is not a test.** A party that persuades Pawatinisa a hearing is the test she wants may end the quarrel as one question, and Osipisa asks the party to carry that proposal to the water-reader in her own words.

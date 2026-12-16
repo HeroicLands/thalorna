@@ -50,9 +50,9 @@ Ahpikapo, Caribou Runs, is the trail-breaker of the [[affiliation-apowak|Apowak]
 
 ## Background
 
-He took the band's trail when the old trail-breaker's knees failed him, and the old man walked behind him for a winter and said nothing, which the band took as approval. Ahpikapo learned the lake's stories from the lake keeper, [[being-osipisa|Osipisa]], as every Apowak child does, and he has known the band's water-reader, [[being-yahkinisa|Yahkinisa]], all his life.
+He took the band's trail when the old trail-breaker's knees failed him, and the old man walked behind him for a winter and said nothing, which the band took as approval. Ahpikapo learned the lake's stories from the lake keeper, [[being-osipisa|Osipisa]], as every Apowak child does, and he has known the band's water-reader, [[being-yahkinisa|Pawatinisa]], all his life.
 
-The family of [Barren-Ground People]{.name data-type="lore/culture"} that came starving to the lake last winter is still in its lodge at the edge of his camp. Osipisa fed them and will not have a serving night held for them without a hearing. Yahkinisa wants the whole lake to hold a serving night for them at the summer gathering. Every family of the band has chosen one woman or the other, and Ahpikapo has said nothing that either can use. Families on both sides have told him that they will winter with another band if he does not choose.
+The family of [Barren-Ground People]{.name data-type="lore/culture"} that came starving to the lake last winter is still in its lodge at the edge of his camp. Osipisa fed them and will not have a serving night held for them without a hearing. Pawatinisa wants the whole lake to hold a serving night for them at the summer gathering. Every family of the band has chosen one woman or the other, and Ahpikapo has said nothing that either can use. Families on both sides have told him that they will winter with another band if he does not choose.
 
 This winter the herds are late, and the band is eating its fish.
 
@@ -83,7 +83,7 @@ He waits too long. A choice he puts off is a choice someone else makes for him, 
 ### Companions
 
 - [[being-osipisa|Osipisa]]: the lake keeper, who taught him the lake's stories and whose side half his band has taken.
-- [[being-yahkinisa|Yahkinisa]]: the band's water-reader, whose side the other half has taken.
+- [[being-yahkinisa|Pawatinisa]]: the band's water-reader, whose side the other half has taken.
 
 ### Patrons
 

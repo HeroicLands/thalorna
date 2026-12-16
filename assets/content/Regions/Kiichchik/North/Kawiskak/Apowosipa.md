@@ -39,12 +39,12 @@ Every Spruce band knows the story of the [Loon Lake Killing]{.name data-type="lo
 
 ## Converging Interests {#present}
 
-The strangers are the lake's question this winter. The water-reader of the Loon band, [[being-yahkinisa|Yahkinisa]], wants the whole lake to hold a serving night for them at the summer gathering, the strangers serving every band from whatever they have kept, so that everyone can see whether they have gone over. Osipisa refuses, because holding a serving night for them names them _mohkisk_ without a hearing. Half the bands that meet at the lake have not forgiven her for feeding them, and some of the young men, [[being-pastokitak|Pastokitak]] among them, want the family sent back onto the barrens before the gathering decides anything. The Apowak's trail-breaker, [[being-ahpikapo|Ahpikapo]], has taken no side, and his band is splitting along the line between the two women. The strangers have been asked nothing.
+The strangers are the lake's question this winter. The water-reader of the Loon band, [[being-yahkinisa|Pawatinisa]], wants the whole lake to hold a serving night for them at the summer gathering, the strangers serving every band from whatever they have kept, so that everyone can see whether they have gone over. Osipisa refuses, because holding a serving night for them names them _mohkisk_ without a hearing. Half the bands that meet at the lake have not forgiven her for feeding them, and some of the young men, [[being-pastokitak|Pastokitak]] among them, want the family sent back onto the barrens before the gathering decides anything. The Apowak's trail-breaker, [[being-ahpikapo|Ahpikapo]], has taken no side, and his band is splitting along the line between the two women. The strangers have been asked nothing.
 
 ## Hooks {#hooks}
 
 - **The hearing.** Osipisa wants witnesses from outside the bands at the summer gathering, people with no ground to lose, to hear the strangers' case before anyone at the lake judges them.
-- **The serving night.** Yahkinisa wants the serving night held in front of the whole lake and a party to stand witness through it, so that nobody can say afterward what was or was not seen.
+- **The serving night.** Pawatinisa wants the serving night held in front of the whole lake and a party to stand witness through it, so that nobody can say afterward what was or was not seen.
 - **The way north.** Pastokitak wants companions to take the family back to the edge of the barrens before the ice goes out, and wants it done without a hand raised against them.
 
 ## See Also {#see-also}

@@ -76,7 +76,7 @@ She promises more than she has and trusts herself to find it in time.
 
 ### Companions
 
-- [[being-kawiskasin|Kawiskasin]]: the band's trail-breaker, who leaves the trade at the lake in her hands.
+- [[being-kawiskasin|Kawiskonik]]: the band's trail-breaker, who leaves the trade at the lake in her hands.
 
 ### Patrons
 

@@ -39,11 +39,11 @@ The bands say that the keeper of each summer lake lives in its deepest water and
 
 ## Converging Interests {#present}
 
-This winter families of the northern bands, who gave up their ground to the [Barren-Ground People]{.name data-type="lore/culture"} coming south through the trees, are camped on the lake's southern shore, and they mean to fish the sturgeon falls in spring. The Okiskak wait for their trail-breaker, [[being-kawiskasin|Kawiskasin]], to say whether the falls feed them as hungry families who ask, which the custom allows, or as bands that mean to stay, which it does not. The Grass bands want more beaver and more canoes than the forest can give them this year, because the northern furs are not coming south. The Okiskak's trader, [[being-sinapitak|Sinapitak]], has promised a Grass band canoes she has not built.
+This winter families of the northern bands, who gave up their ground to the [Barren-Ground People]{.name data-type="lore/culture"} coming south through the trees, are camped on the lake's southern shore, and they mean to fish the sturgeon falls in spring. The Okiskak wait for their trail-breaker, [[being-kawiskasin|Kawiskonik]], to say whether the falls feed them as hungry families who ask, which the custom allows, or as bands that mean to stay, which it does not. The Grass bands want more beaver and more canoes than the forest can give them this year, because the northern furs are not coming south. The Okiskak's trader, [[being-sinapitak|Sinapitak]], has promised a Grass band canoes she has not built.
 
 ## Hooks {#hooks}
 
-- **The sturgeon falls.** Kawiskasin wants someone with no stake in the forest to talk to the northern families before the run and learn whether they mean to go home.
+- **The sturgeon falls.** Kawiskonik wants someone with no stake in the forest to talk to the northern families before the run and learn whether they mean to go home.
 - **The canoes.** Sinapitak needs birch bark, spruce root and hands to build canoes before the Grass bands come up the rivers in midsummer.
 
 ## See Also {#see-also}

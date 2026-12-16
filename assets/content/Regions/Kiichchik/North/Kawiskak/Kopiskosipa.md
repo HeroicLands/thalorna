@@ -35,11 +35,11 @@ The Spruce People say that the keeper of a lake lives at the bottom of its deepe
 
 ## Converging Interests {#present}
 
-Two winters ago the Kopiskak's trail-breaker, [[being-kitoskapo|Kitoskapo]], gave half his band's ground for a winter to a band of [Barren-Ground People]{.name data-type="lore/culture"} and showed their hunters where his beaver lodges were. The beaver have not come back. The bands on either side of the Kopiskak say he taught strangers the way into everyone's forest, and they mean to bring it to the lake this summer and ask the Kopiskak to pay for streams that are empty on their side too. The Kopiskak's eldest woman, [[being-wipikwomin|Wipikwomin]], wants the band's own streams left untrapped until the beaver return, and its best moose hunter, [[being-tomaskasin|Tomaskasin]], has said at the fire that he will take his family to winter with another band at break-up.
+Two winters ago the Kopiskak's trail-breaker, [[being-kitoskapo|Kitoskapo]], gave half his band's ground for a winter to a band of [Barren-Ground People]{.name data-type="lore/culture"} and showed their hunters where his beaver lodges were. The beaver have not come back. The bands on either side of the Kopiskak say he taught strangers the way into everyone's forest, and they mean to bring it to the lake this summer and ask the Kopiskak to pay for streams that are empty on their side too. The Kopiskak's eldest woman, [[being-wipikwomin|Wipikwomin]], wants the band's own streams left untrapped until the beaver return, and its best moose hunter, [[being-tomaskasin|Tomaskonik]], has said at the fire that he will take his family to winter with another band at break-up.
 
 ## Hooks {#hooks}
 
-- **The count.** Tomaskasin wants companions at the thaw to walk the Kopiskak's beaver streams with him and count the lodges before the band reaches the lake.
+- **The count.** Tomaskonik wants companions at the thaw to walk the Kopiskak's beaver streams with him and count the lodges before the band reaches the lake.
 - **The quarrel.** Kitoskapo wants the Barren-Ground band he sheltered found at the edge of the barrens and asked, in front of witnesses, which streams its hunters trapped and which they left alone.
 
 ## See Also {#see-also}
