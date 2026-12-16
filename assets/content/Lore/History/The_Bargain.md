@@ -53,7 +53,7 @@ data:
         - whether the dragons hold the Republic's successors to an agreement the Republic never recorded
 ---
 
-**The Bargain** is the agreement the [Vilérian Republic]{.name data-type="affiliation/polity"} made with the dragons in 330 BF, during [[lore-helionscnq|the Conquest of Helionis]]. It turned on a set of sealed jars holding the souls of dead dragons. A mage-warlord of [[place-theradon2|Theradon]] had killed dragons, taken their souls at the transit of death, the passage of a soul from the body to the spirit realm, and bound them into the jars, and the Republic took the jars when it took his workshop ([[lore-dragondead|The Dragon Dead at Theradon]]).
+**The Bargain** is the agreement the [Vilérian Republic]{.name data-type="affiliation/polity"} made with the dragons in 330 BF, during [[lore-helionscnq|the Conquest of Helionis]]. It turned on a set of sealed jars holding the souls of dead dragons. A mage-warlord of [[place-theradon2|Theradon]] killed dragons. As their souls passed from their bodies to the spirit realm (the transit of death), he trapped them in the jars. The Republic seized the jars when it took his workshop ([[lore-dragondead|The Dragon Dead at Theradon]]).
 
 The jars mattered because a dragon cannot be threatened with its body, only with its dead. A dead dragon's soul belongs in the dragon ancestor pool: the gathering of dead dragons in the spirit realm, which the dragons call their council and their memory together ([[lore-flkdragon|Dragon Folk]]). A soul bound in a jar cannot reach it. The jars were the one thing the Republic held that the dragons wanted, and the Republic offered to return the bound souls to the pool. In exchange the dragons fought the Republic's war against the Helionite mage-warlords.
 
