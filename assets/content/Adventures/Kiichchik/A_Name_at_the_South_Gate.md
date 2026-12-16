@@ -6,7 +6,7 @@ subType: adventure
 description: "At Shelem Ch'alish, the last gate before the waste, a party waiting for an opened day is caught among the bodies that send people south: the Severers who read every band's ledger, the Blood-Workers who work on the days they can, the returners who sell what the gate keeps, and a woman of the Blood-Denied camp who came back and has no gate-name."
 tags: [gm]
 data:
-  parents: []
+  parents: [thscndknt]
   locations:
     - xelemchalix
     - xelemixbalrgn
@@ -43,7 +43,7 @@ data:
 
 ## Overview {#overview}
 
-Every party bound for the waste of [[place-xelemixbalrgn|Shelem Ish'bal Region]] goes out through the south gate of [[place-xelemchalix|Shelem Ch'alish]], and it may leave only on a day the gate's priests call opened. Such a day can be weeks away. So parties wait, and pay, and listen, and the court of the fortress is full of the bodies that send people south and quarrel over them in the waste's place: the Blood-Workers, the Severers, the Wall-Sworn and the returners.
+Every party bound for the waste of [[place-xelemixbalrgn|Shelem Ish'bal Region]] goes out through the south gate of [[place-xelemchalix|Shelem Ch'alish]]. The gate's priests bless a party's departure only on a day they call opened, and such a day can be weeks away. A traveler who goes without the gate's rites, as the Blood-Denied do, may leave on any morning. So parties wait, and pay, and listen, and the court of the fortress is full of the bodies that send people south and quarrel over them in the waste's place: the Blood-Workers, the Severers, the Wall-Sworn and the returners.
 
 The party is one of the bands waiting in the court. Before its day comes it is asked, by nearly everyone, to take a side in a quarrel that is not its own.
 
@@ -51,7 +51,7 @@ The party is one of the bands waiting in the court. Before its day comes it is a
 
 **The gate.** The fortress belongs to [[affiliation-qapteltzakl|Q'aptel Tsa'kul]], whose Q'aptelmah sets the fee for every party that passes south. Its high priest, [[being-tsultelne|Ts'ultel Ne']], rules the court in his name. He has never been through the south gate himself and says so to every captain who asks. Every party has its knot on the gate's cord when it leaves, and every member who comes back has a second knot tied beside the first and is given a _tq'anil_, a gate-name. In the southern cities a lord who bears a tq'anil stands ahead of others at every rite.
 
-**The closed days.** Beyond the cords [[affiliation-tsumulob|The Blood-Workers]]' Bearer of the Tables reads days [[affiliation-ishilanshulum|The Star House]] will not vouch for, and a band speaks its workings on them at its own risk. [[affiliation-shaqalob|The Severers]] wait at the gate for every band's field ledger, and hold that a working spoken on a closed day is a closed-day working however far from home it was spoken. The Blood-Workers answer that a band in the waste works on its best reckoning or dies. A band of the Blood-Workers under [[being-ishbtslqptlx|Ish'bal Tsul Q'aptel]], captain of the southern garrison, has come back through the south gate this season with [[being-nlshqptlishx|Nelush Q'aptel Ishtem]] as its Bearer of the Tables, and the Severers' Examiner of Ledgers, [[being-hnltslchkl|Ha'nal Ts'ul Chakul]], has its ledger.
+**The closed days.** Beyond the cords [[affiliation-tsumulob|The Blood-Workers]]' Bearer of the Tables reads days [[affiliation-ishilanshulum|The Star House]] will not vouch for, and a band speaks its workings, magical rites paid for in blood, on them at its own risk. [[affiliation-shaqalob|The Severers]] wait at the gate for every band's field ledger, and hold that a working spoken on a closed day is a closed-day working however far from home it was spoken. The Blood-Workers answer that a band in the waste works on its best reckoning or dies. A band of the Blood-Workers under [[being-ishbtslqptlx|Ish'bal Tsul Q'aptel]], captain of the southern garrison, has come back through the south gate this season with [[being-nlshqptlishx|Nelush Q'aptel Ishtem]] as its Bearer of the Tables, and the Severers' Examiner of Ledgers, [[being-hnltslchkl|Ha'nal Ts'ul Chakul]], has its ledger.
 
 **The woman with no name.** Outside the north wall is the camp of the Blood-Denied, whom the Severers have barred from offering blood, from the calendar and from the funerary rites. They go out through the south gate on any morning they choose, with no priest to name the gods. A woman of that camp, [[being-ulmishtm|Ulom Ishtem]], went out alone and came back a season later. The Severers hold that her sentence still stands. Whether the gate gives her a gate-name is for Ts'ultel Ne' to decide, and he has not decided.
 
@@ -167,3 +167,6 @@ Whatever was ruled this season, the next band through the gate meets the same qu
 
 [[affiliation-shaqalob|The Severers]]
 : the body that holds the law of the closed day
+
+[[scenario-thscndknt|The Second Knot]]
+: the campaign frame for the season at the gate

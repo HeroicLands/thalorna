@@ -140,7 +140,7 @@ The setting fixes no answer. [[doc-magictruth|The Truth of Magic]] holds that ev
 
 The sky goes green at noon, and a mountain a day away stays a day away for a week, so returners steer by the sun and by counting their steps. Most of the water is poison. The beasts include [[being-ashcairn|Kulikok]], the Ash Cairn, which stings whoever rests against it at dusk; [[being-onemore|Shush'ikul]], hairless pack-hunters always one more in number than the party they follow; and [[being-jarkeeper|Ne'lumal]], which comes at night for the water you carry.
 
-**You leave on an opened day, and the day is the gate's to give.** The road south ends at [[place-qptlulneok|Q'aptel'ul Ne'ok]], where [[being-tsulishkul|Tsul Ishkul]] holds the walls and the stores and an expedition buys cloaks, food that keeps, water jars and llamas. Below it the fortress-temple of [[place-xelemchalix|Shelem Ch'alish]] lets a party out only on a day its priests call opened to the death god or the storm god. That day can be weeks away, and the gate charges for every cell and jar while you wait. Its high priest, [[being-tsultelne|Ts'ultel Ne']], has never been through the south gate himself.
+**The gate blesses departures on an opened day, and the day is the gate's to give.** The road south ends at [[place-qptlulneok|Q'aptel'ul Ne'ok]], where [[being-tsulishkul|Tsul Ishkul]] holds the walls and the stores and an expedition buys cloaks, food that keeps, water jars and llamas. Below it the fortress-temple of [[place-xelemchalix|Shelem Ch'alish]] blesses a party's departure only on a day its priests call opened to the death god or the storm god. That day can be weeks away, and the gate charges for every cell and jar while you wait. A traveler who goes without the gate's rites may leave on any morning, as the Blood-Denied do. Its high priest, [[being-tsultelne|Ts'ultel Ne']], has never been through the south gate himself.
 
 Warriors go south under oath to reach a place, ranked by distance: the foot of [[place-ashstair|the Ash Stair]], a house of [[place-sevenhouses|the Seven Houses]], [[place-mirrormountain|Mirror Mountain]] where warriors go to see their deaths, [[place-playinghouse|the Playing House]], and [[place-xelemixbal2|the Dead Jaguar]] itself. The Blood-Denied, who camp outside the gate's north wall, go out on any morning they choose with no priest to name the gods, and many of them hold that a death in the waste reaches the creator's Eternal Garden without a priest's help. A returner is questioned before he is fed and given a fourth name, his _tq'anil_, the gate-name, and in the southern cities he is raised high or kept at the edges.
 
@@ -200,6 +200,10 @@ The quarrel at the edge of the waste is about arithmetic. The Severers' Examiner
 | A band of the Blood-Workers          | to work on its best reckoning beyond the cords                | dying for want of a working, and the Examiner's reading |
 | The Star House                       | never to vouch for a day it cannot compute                    | a day opened to suit a war-leader                       |
 | The woman who came back              | a _tq'anil_, and a party that saw her return to speak for her | the sentence the Severers say still stands on her       |
+
+:::secret {title="The campaign frame at the gate"}
+[[scenario-thscndknt|The Second Knot]] runs one season at the gate as one campaign, from the waiting in the court to the return of the travelers who go south to the Seven Houses and the Playing House.
+:::
 
 ### Any Road but the Fast Net
 

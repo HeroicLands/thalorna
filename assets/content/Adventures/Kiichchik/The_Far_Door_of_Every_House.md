@@ -6,7 +6,7 @@ subType: adventure
 description: "A party sworn to pass the Seven Houses in order goes south from Shelem Ch'alish with a band of the Blood-Workers, whose captain hides the day-tables from his own Bearer, while the Severers at the gate want an outsider's word on every dawn the band read and every working it spoke."
 tags: [gm, draft]
 data:
-  parents: []
+  parents: [thscndknt]
   locations:
     - xelemchalix
     - xelemixbalrgn
@@ -39,7 +39,7 @@ data:
 
 ## Overview {#overview}
 
-A warrior of the southern cities who swears to pass all [[place-sevenhouses|the Seven Houses]] in order has sworn the boldest oath [[place-xelemixbalrgn|Shelem Ish'bal Region]] allows. Each house is a long hall of fitted gray stone with a door at its northern end and a door at its southern end. Inside each, a party keeps one rule, and it pays one price to come out of the far door. The houses stand a few days apart along a line that runs south from [[place-ashcountry|the Ash Country]] into [[place-thethirst|the Thirst]], with no road between them.
+A warrior of the southern cities who swears to pass all [[place-sevenhouses|the Seven Houses]] in order has sworn the boldest oath [[place-xelemixbalrgn|Shelem Ish'bal Region]] allows. Each house is a long hall of fitted gray stone with a door at its northern end and a door at its southern end. Inside each, a party keeps one rule. The first six houses each charge a price to come out of the far door. A traveler who walks straight through the House of Stillness pays nothing. The houses stand a few days apart along a line that runs south from [[place-ashcountry|the Ash Country]] into [[place-thethirst|the Thirst]], with no road between them.
 
 The party carries that oath. It goes out through the south gate of [[place-xelemchalix|Shelem Ch'alish]] with a band of [[affiliation-tsumulob|the Blood-Workers]] marching beside it, as the order's southern garrison sends its bands south with the expeditions. The band's captain and its Bearer of the Tables are already at odds over which days the band may speak its workings, and [[affiliation-shaqalob|the Severers]] at the gate want someone outside the order to watch.
 
@@ -47,13 +47,13 @@ This is a long journey in six stages, each a house or a pair of houses, with the
 
 ## What Is Really Happening {#what-is-really-happening}
 
-**The band.** [[being-ishbtslqptlx|Ish'bal Tsul Q'aptel]], Captain of the Southern Garrison, leads the garrison's own band south with the party. He wants his bands to come back from the south, and he speaks of the south as a place that keeps what it is given. His Bearer of the Tables is [[being-nlshqptlishx|Nelush Q'aptel Ishtem]]. Each dawn she reads the day from [[affiliation-ishilanshulum|the Star House]]'s copied tables, and she is the first the band asks whether a day is open. Beyond the reach of the cords the Star House marks every day as an answer it cannot vouch for, and she records every working the band speaks on such a day so that the Keeper of the Field Ledger and the Severers can read it.
+**The band.** [[being-ishbtslqptlx|Ish'bal Tsul Q'aptel]], Captain of the Southern Garrison, leads the garrison's own band south with the party. He wants his bands to come back from the south, and he speaks of the south as a place that keeps what it is given. His Bearer of the Tables is [[being-nlshqptlishx|Nelush Q'aptel Ishtem]]. Each dawn she reads the day from [[affiliation-ishilanshulum|the Star House]]'s copied tables, and she is the first the band asks whether a day is open. Beyond the reach of the cords the copied tables still name each day open or closed, but the Star House marks every day as an answer it cannot vouch for. Nelush reads each day as the table names it, and she records every working the band speaks on such a day so that the Keeper of the Field Ledger and the Severers can read it.
 
 **The quarrel inside the band.** Nelush wants the band to speak only on days the tables open. She has twice told a captain that the day was closed and twice been overruled, and she records what she is overruled on. Ish'bal has begun to hide the tables from her. On this march he keeps them in his own pack and lets her read them only at dawn, with him standing beside her. A band's small workings are paid from its members' own blood: a traveler's blessing on the march, the binding of a vow before a fight. Ish'bal speaks them when the band needs them, and the band holds that beyond the cords it works on its best reckoning or dies. Like every band of the order, it marches with a death-walker of the faith lent from the city, because soldiers who know they will be recited for climb a stair they would not otherwise climb. He recites for the band's own men if they die, and he keeps out of the quarrel over the tables.
 
 **The Severer.** [[being-hnltslchkl|Ha'nal Ts'ul Chakul]], the Severers' Examiner of Ledgers, is at the gate this season. He checks every working in a returned ledger against the table and flags each one that does not agree, because a mismatch means someone worked outside the law. He holds that a working spoken on a closed day is a closed-day working however far from home it was spoken. He wants an outsider beside the band on its march, to see what its Bearer reads each dawn and what the band speaks. The Star House, the Blood-Workers and the Severers are the three bodies of [[affiliation-itsanihierarchy|The Itsani Hierarchy]] that open, carry and forbid its workings, and both orders in this quarrel answer to the Hierarchy's Q'emul Tq'an: the Blood-Workers for their ledger, the Severers through the First Severer.
 
-**The houses.** The returners' accounts knotted at the gate agree on the houses' rules and prices more closely than on anything else in the waste. They are exact, and they hold for every party. A party that keeps a house's rule pays its price and walks out of the southern door. A party that breaks the rule pays the price twice over before the far door lets it out. The death-walkers of the [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]] hold that the houses are chambers of [[place-chaltzumaq|Ch'al Ts'umaq]], the passage below, standing in the open air. They hold that a soul which passes all seven living knows the way through the underworld before it dies, and at the gate [[being-tslmtshlish|Ts'alam Toshel Ish]], the Speaker of the Trials, recites the houses' rules to any party that tells him it means to try them. The priests of the cities teach nothing about the houses at all.
+**The houses.** The returners' accounts knotted at the gate agree on the houses' rules and prices more closely than on anything else in the waste. They are exact, and they hold for every party. A party that keeps a house's rule pays its price, where the house charges one, and walks out of the southern door. A party that breaks the rule pays the price twice over before the far door lets it out. The death-walkers of the [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]] hold that the houses are chambers of [[place-chaltzumaq|Ch'al Ts'umaq]], the passage below, standing in the open air. They hold that a soul which passes all seven living knows the way through the underworld before it dies, and at the gate [[being-tslmtshlish|Ts'alam Toshel Ish]], the Speaker of the Trials, recites the houses' rules to any party that tells him it means to try them. The priests of the cities teach nothing about the houses at all.
 
 **The house that asks for blood.** In the House of Frost, a week below [[place-ashstair|the Ash Stair]], the cold freezes breath, and a fire lit inside burns only on blood poured into it. Its price is a cup of blood from each traveler, and the warmth is what the blood buys. The band will come to that fire on whatever day the march brings it there. Ish'bal holds that a cup poured into the fire is a price paid to a house, the same as a cut taken in the House of Glass, and no working. Nelush holds that blood the band gives for a purpose is a working, and that her record must say what day it was given on. Ha'nal will read whatever she writes. The band's death-walker pours his cup with the rest and gives no ruling on what it is: the ledger is not his office.
 
@@ -74,7 +74,7 @@ This is a long journey in six stages, each a house or a pair of houses, with the
 
 - **The oath.** A member of the party swears at the gate to pass all seven houses in order, for the honor the southern cities give the oath, for a vow made before the gods, or for the _tq'anil_ the gate gives every member who comes back.
 - **The witness.** Ha'nal Ts'ul Chakul learns that a band of the Blood-Workers will march with the party, and asks it to keep its own account of each dawn, what the Bearer reads and what the band speaks, and to bring that account to him at the gate.
-- **The Bearer's copy.** Nelush Q'aptel Ishtem asks a member of the party, quietly, to carry a copy of her record in his own pack, so that it reaches [[being-tslchklisht|Tsul Ch'akul Ishtem]], the First of the Blood-Workers, if the captain's pack is the only one that comes home.
+- **The Bearer's copy.** Nelush Q'aptel Ishtem asks a member of the party, quietly, to carry a second copy of her record in his own pack, so that the captain cannot suppress the only record and the copy reaches [[being-tslchklisht|Tsul Ch'akul Ishtem]], the First of the Blood-Workers.
 - **The recital.** Ts'alam Toshel Ish, the death-walker of the gate, recites the rules of the seven houses to any party that tells him it means to try them, and sits with it the night before it leaves.
 
 ## The Opening {#opening}
@@ -133,7 +133,7 @@ Through the wall the party can hear the band's men in the next cell, and a woman
 
 **NPCs.** Ish'bal, who orders the band to pour. Nelush, who reads the day at the dawn before the band reaches the door.
 
-**Player choices.** Go in on the day the march brings the party to the door, or wait outside the house for a day Nelush calls open, at the cost of water. Speak for Nelush's record, for the captain's word, or for neither. Keep the party's own account of the day.
+**Player choices.** Go in on the day the march brings the party to the door, or wait outside the house for a day Nelush calls open, at the cost of water. The copied tables name which coming day is open; the Game Master sets how many days away it is, and waiting changes Nelush's reading only when that day comes. Speak for Nelush's record, for the captain's word, or for neither. Keep the party's own account of the day.
 
 **Clues and rewards.** On the day the march reaches the house, Nelush calls the day closed. Ish'bal says that a cup poured into a fire is a price, the same as a cut taken in the House of Glass, and orders her to write nothing. She writes it. The band's men come out of the far door with bound arms; so does the party.
 
@@ -148,13 +148,13 @@ Through the wall the party can hear the band's men in the next cell, and a woman
 
 **Purpose.** The northern Thirst, its two houses, and a captain short of patience.
 
-**Situation.** The Ash Country gives way to gravel plains and dry lakes, the sky clears, and the springs lie a week apart. The House of Teeth and the House of Flame stand in the northern Thirst. A week into the Thirst, below the first of the stony ranges, runs [[place-coldspine|the Cold Spine]], where the returners' accounts tell every party to camp against the south-east face of the longest stretch. Things that walk like men and are not men stand far off on the plains, and come nearer when a party stops.
+**Situation.** The Ash Country gives way to gravel plains and dry lakes, the sky clears, and the springs lie a week apart. The House of Teeth and the House of Flame stand in the northern Thirst. A week into the Thirst, below the first of the stony ranges, runs [[place-coldspine|the Cold Spine]], a low ridge of long gray ribs in the gravel, no higher than a man's knee in most places. The returners' accounts tell every party to camp against the south-east face of the longest stretch. Things that walk like men and are not men stand far off on the plains, and come nearer when a party stops.
 
 **NPCs.** Ish'bal. Nelush. The band's men, tired and cut.
 
 **Player choices.** Cross the House of Teeth at a walk while something hunts in it unseen, choose how to meet the marking, cross the House of Flame at a slow walk through fire that burns only what moves fast, and choose where to camp at the Cold Spine.
 
-**Clues and rewards.** In the House of Teeth one traveler is marked, and the marks never fully heal. In the House of Flame every traveler comes out scarred by heat. After the House of Frost, Ish'bal stops letting Nelush read the tables at all; he reads them himself at dawn and tells the band what he reads. Nelush tells the party so, if she trusts it.
+**Clues and rewards.** In the House of Teeth one traveler is marked, and the marks never fully heal. In the House of Flame the fire does not burn a traveler who walks slowly, but the heat of the hall scars every traveler who crosses it. After the House of Frost, Ish'bal stops letting Nelush read the tables at all; he reads them himself at dawn and tells the band what he reads. Nelush tells the party so, if she trusts it.
 
 **Consequences.** A party that runs in the House of Teeth pays the marking twice over. A party that takes the tables from the captain, or reads them for Nelush, has made the captain an enemy and given the Severers a second quarrel. One that does nothing leaves a band whose only reader of the day is its captain.
 
@@ -165,7 +165,7 @@ Through the wall the party can hear the band's men in the next cell, and a woman
 
 ### Scene Five: The House of Wings
 
-**Purpose.** A house where no working can be spoken.
+**Purpose.** A month of whispering leaves the band unsure whether its whispered rites count as workings.
 
 **Situation.** The House of Wings stands in the Thirst, east of [[place-farflat|the Far Flat]]. Its roof is alive with bats that come down at any sound. A party crosses it in silence, and for a month after, none of its people can speak above a whisper.
 
@@ -235,7 +235,7 @@ The band goes south without the party, or with it as nothing more than company. 
 
 The gate questions each returner before he is fed, knots his account into a cord of its own and gives him a _tq'anil_, a gate-name. The priests ask each one whether he reached what he swore to, and a party that passed all seven carries the prices of six where the court can see them: the cuts of the House of Glass, the heat-scars of the House of Flame, a marked traveler, a whisper. In the southern cities a lord who bears a tq'anil stands ahead of others at every rite, and the oath of all seven in order is the boldest the waste allows.
 
-Ha'nal asks the party for its account of the march. If it gives one, it sets an outsider's word beside Nelush's record and the captain's, and Ha'nal writes down every word of it. If it carried Nelush's copy home, she owes it; if it took the captain's part, the order's bands on the road south remember its name. Whatever the Severers rule, the next band south marches with the same tables and the same captain, and the houses keep their rules.
+Ha'nal asks the party for its account of the march. If it gives one, it sets an outsider's word beside Nelush's record and the captain's, and Ha'nal writes down every word of it. If it carried Nelush's copy home, she owes it; if it took the captain's part, the order's bands on the road south remember its name. If the Severers sentence Ish'bal, the next band south marches under another captain. If they do not, it marches with the same tables and the same captain. The houses keep their rules either way.
 
 ## See Also {#see-also}
 
@@ -253,3 +253,6 @@ Ha'nal asks the party for its account of the march. If it gives one, it sets an 
 
 [[scenario-namesouthgate|A Name at the South Gate]]
 : the court of the gate, before the party's opened day
+
+[[scenario-thscndknt|The Second Knot]]
+: the campaign frame for the season at the gate

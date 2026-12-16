@@ -6,7 +6,7 @@ subType: adventure
 description: "A Blood-Denied woman who came back from the waste with no knot to show for it goes south again to play the tall players of the Playing House for a boon, and she will take one companion who carries no priest's blessing, while the gate and the Severers each want an account of what she staked and what she won."
 tags: [gm, draft]
 data:
-  parents: []
+  parents: [thscndknt]
   locations:
     - xelemchalix
     - xelemixbalrgn
@@ -91,7 +91,7 @@ The camp outside the north wall at dusk, where nobody reads rank and nobody reci
 
 **Clues and rewards.** Ulom says what she wants in one sentence: her knot on the cord beside her first. She says she will play the tall players for it. She says she needs a second on the court, and that her companion must take no blessing at the gate: no amulet consecrated on the pyramid, no share in the dawn offering for the parties in the court, and no recital the night before.
 
-**Consequences.** A party member who goes with her gives up the death-walkers' recital and every rite of the gate for the journey. A party that follows as its own party is a second party in the waste, and the waste counts it so.
+**Consequences.** A party member who goes with her gives up the death-walkers' recital and every rite of the gate for the journey. A party that follows as its own party is a second party in the waste. A separate pack follows each party that travels apart.
 
 **If bypassed.** Ulom goes out on a morning of her own choosing. The party hears of it from the camp and from the Severers, and may follow her track on its own opened day.
 
@@ -137,7 +137,7 @@ The camp outside the north wall at dusk, where nobody reads rank and nobody reci
 
 **Purpose.** Water, distance and the search for the court.
 
-**Situation.** Gravel plains, dry lakes and stony ranges under a clear white sky that goes green for an hour at dusk. The springs lie a week apart, and some are not where the last party found them. Distances lie. Things walk on the plains that walk like men and are not men, and come nearer to a party that stops. A week into the Thirst, below the first of the stony ranges, runs [[place-coldspine|the Cold Spine]], where the returners' accounts tell every party to camp against the south-east face of the longest stretch.
+**Situation.** Gravel plains, dry lakes and stony ranges under a clear white sky that goes green for an hour at dusk. The springs lie a week apart, and some are not where the last party found them. Distances lie. Things walk on the plains that walk like men and are not men, and come nearer to a party that stops. A week into the Thirst, below the first of the stony ranges, runs [[place-coldspine|the Cold Spine]], a low ridge of long gray ribs in the gravel, no higher than a man's knee in most places. The returners' accounts tell every party to camp against the south-east face of the longest stretch.
 
 **NPCs.** Ulom, who knows the Ash Country and not the Thirst, and says so.
 
@@ -206,11 +206,11 @@ Ulom goes out on a morning of her choosing a few days after she starts asking, a
 | --------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
 | The gate              | Ulom finds no second and goes out alone on her morning                                                                             | Go with her, send one with her, or wait for its own opened day and follow |
 | The Stair and the ash | She goes down the Stair and through the Ash Country by the line she knows                                                          | Follow her track; keep its own fire against the pack that follows it      |
-| The Thirst            | She walks spring to spring with no account of the springs                                                                          | Bring the accounts she lacks; find a grove; catch up at the Cold Spine    |
+| The Thirst            | She walks spring to spring without knowing where the next one lies                                                                 | Bring the accounts she lacks; find a grove; catch up at the Cold Spine    |
 | The court             | If she reaches the court, she plays alone; nobody at the gate learns whether she reached it                                        | Step down as her second at any dusk; stake a life if someone is dying     |
 | The gate again        | If she comes back, P'enqal Ch'upul reads her cord with no witness to what she staked; if she does not, her first knot stands alone | Bring the account both bodies want, or keep silent                        |
 
-The clock does not end the journey at any step. A party weeks behind Ulom finds her at the court if it arrives on a night she plays, or on the road home if it does not.
+The clock does not end the journey at any step. Ulom plays at the first dusk she reaches the court, and at dawn she starts north by the way she came. A party that reaches the court before that dusk can step down beside her. A party that arrives after her match finds the alley empty. If it is on her track while she walks north, it meets her on the road north. If it has left her track, or leaves the gate only after she has come back, it does not meet her, and learns how she fared when P'enqal Ch'upul reads the cord at the gate.
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
@@ -237,3 +237,6 @@ A companion who went out unrecited and came back is a returner like any other. H
 
 [[scenario-namesouthgate|A Name at the South Gate]]
 : the court of the gate, where her gate-name first waits on a ruling
+
+[[scenario-thscndknt|The Second Knot]]
+: the campaign frame for the season at the gate
