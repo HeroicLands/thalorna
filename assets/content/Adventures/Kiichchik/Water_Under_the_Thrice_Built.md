@@ -4,7 +4,7 @@ name: {full: Water Under the Thrice-Built}
 type: scenario
 subType: adventure
 description: "A rescue beneath Lishep'ikum's sweating platform, where the party chooses between opening a buried drain, bracing a trapped mason's refuge and clearing the eastern plazas."
-tags: [gm, draft]
+tags: [gm]
 data:
   parents: []
   locations: [lishepikum]
