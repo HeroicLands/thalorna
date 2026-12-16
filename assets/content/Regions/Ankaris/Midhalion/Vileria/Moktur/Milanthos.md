@@ -32,11 +32,11 @@ Milanthos lives by barley, oats, sheep and a few cows. The fields are thin and t
 
 The village's voice is **Elder [[being-pirkelosholi|Pirkelos]] of Milanthos**, a former militia commander now in his seventies. Asked by a visitor why a village that counts every sheaf gives any of it to a priest, Pirkelos points at the barn and says that the priest's blessing fills it, and that he has watched it do so.
 
-It was Pirkelos who first encouraged Azendas to take up healing, and when the Temple hierarchy in the capital questions the priest's methods, Milanthos is where Azendas finds shelter and Pirkelos is the one who provides the local political cover.
+It was Pirkelos who trained Azendas in healing, after an old priestess had first urged him to it, and when the Temple hierarchy in the capital questions the priest's methods, Milanthos is where Azendas finds shelter and Pirkelos is the one who provides the local political cover.
 
 ## Who Rules and Keeps Order
 
-Milanthos is a village of the province with no charter of its own. Its taxes are collected by the revenue's men from Tirellan at the end of the harvest, its roads are the _pozerus_'s, and its quarrels go to Pirkelos and the heads of the oldest families, who sit on the bench under the lime tree. The village's militia is a list of every man who can carry a spear, kept by Pirkelos, and it musters at the Blockhouse when the smoke from the ridge says a war-band is out.
+Milanthos is a village of the province with no charter of its own. Its taxes are collected by the revenue's men from Tirellan at the end of the harvest, its roads are the _pozerus_'s (warden of the roads), and its quarrels go to Pirkelos and the heads of the oldest families, who sit on the bench under the lime tree. The village's militia is a list of every man who can carry a spear, kept by Pirkelos, and it musters at the Blockhouse when the smoke from the ridge says a war-band is out.
 
 ## The Smallest Harvest {#present}
 

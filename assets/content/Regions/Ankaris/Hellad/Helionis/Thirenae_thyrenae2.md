@@ -17,11 +17,11 @@ data:
 
 ## Overview {#overview}
 
-A scholar's first lesson in **Thirenae** is where the credential comes from: a Thirenean education is the most prestigious a scholar can claim. The town is the oldest of the three that lead the seven, home to 7,500 people and the birthplace of the [[affiliation-panepistmm|Epistémion]], the scholarly federation that gave rise to the [[affiliation-ordoarcanis|Thordimalon]]. Its academies remain the most respected centers of learning in the western part of the [[place-ankrscntnnt|Ankaris Continent]], and students travel from across [[place-midhalnrgn|Midhalión]] to attend them. Its patron is [[lore-marendasdty|Marendas]], goddess of knowledge and wisdom.
+A scholar's first lesson in **Thirenae** is where the credential comes from: a Thirenean education is the most prestigious a scholar can claim. The town is the oldest of the three city-states that lead the seven of [[place-helionis|Helionis]], home to 7,500 people and the birthplace of the [[affiliation-panepistmm|Epistémion]], the scholarly federation that gave rise to the [[affiliation-ordoarcanis|Thordimalon]]. Its academies remain the most respected centers of learning in the western part of the [[place-ankrscntnnt|Ankaris Continent]], and students travel from across [[place-midhalnrgn|Midhalión]] to attend them. Its patron is [[lore-marendasdty|Marendas]], goddess of knowledge and wisdom.
 
 ## Character
 
-The town is built to suit its students. Its architecture is graceful and restrained—white marble colonnades, shaded courtyards, and terraced gardens designed for contemplation and debate. The great [[place-thyrnelbrry|Library of Thirenae]] is said to hold more manuscripts than any collection outside the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and scholars travel across continents for the privilege of consulting its archives.
+The town is built to suit its students. Its architecture is graceful and restrained: white marble colonnades, shaded courtyards, and terraced gardens designed for contemplation and debate. The great [[place-thyrnelbrry|Library of Thirenae]] is said to hold more manuscripts than any collection outside the [[affiliation-empireakhlth|Empire of Au'Khelathu]], and scholars travel across continents for the privilege of consulting its archives.
 
 The valley farms and olive terraces around the town feed its students and scholars. Iron reaches it from [[place-khasidon|Khasidon]], copper from [[place-ghalirea|Ghalirea]] and caravan tolls from [[place-ussarea|Ussarea]], and the grain those three towns buy is paid for with the same metal.
 
