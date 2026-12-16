@@ -18,7 +18,7 @@ data:
 
 "Ask the shipper what is in the crate," a Krisamar captain tells a new mate. "Ask me where it is going and when." The harborfront behind him is a wall of warehouses, and most of them belong to merchant consortiums that operate independently of the strict governance of the [[affiliation-byzarianlg|League's larger seats]].
 
-Krisamar is a secondary port town of the League, about 4,500 people strong, placed on the coast to rival the supremacy of [[affiliation-nesthiros|Nesthiros]]. Its name carries poetic weight in [[skill-byzarnlng|Bizarian]]—_chrysos_ (gold) and _mar_ (sea)—and its merchants have done much to live up to it, amassing considerable wealth through maritime trade that competitors claim rivals that of the League's premier harbor.
+Krisamar is a secondary port town of the League, about 4,500 people strong, placed on the coast to rival the supremacy of [[affiliation-nesthiros|Nesthiros]]. Its merchants have amassed considerable wealth through maritime trade that competitors claim rivals that of the League's premier harbor.
 
 ## What Passes Through
 

@@ -18,7 +18,7 @@ data:
 
 ## Overview {#overview}
 
-Milanthos is a farming village on the rural circuit of [[place-tyrellan|Tirellan]] in [[place-moktur|Moktur]], and one of the places [[being-azendsdmtr|Azendas Damator]], Senior Priest of [[affiliation-lizelas|Lizelas]] in the Tirellan region, visits on his rounds. Its farmers leave part of their harvest at the temple, and they do it because they have seen the priest's blessing turn into a harvest that keeps them alive.
+Milanthos is a farming village on the rural circuit of [[place-tyrellan|Tirellan]] in [[place-moktur|Moktur]], and one of the places [[being-azendsdmtr|Azendas Damator]], Senior Priest of [[affiliation-lizelas|Lizelas]] in the Tirellan region, visits on his rounds. Its farmers leave part of their harvest at the temple, and they do it because they believe the priest's blessing turns into a harvest that keeps them alive.
 
 ## Arriving
 
