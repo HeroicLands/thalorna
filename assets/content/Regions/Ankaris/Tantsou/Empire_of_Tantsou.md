@@ -8,7 +8,7 @@ tags: [region, Ankaris, East, Empire, Caste-System, Celestial-Religion]
 data:
   icon: null
   templatePriority: null
-  english: {demonym: Tantsou, reading: TANT-soo, plural: Tantsou}
+  english: {demonym: Tantsou, reading: TAHN-tsoh, plural: Tantsou}
   epithet: null
   symbol: null
   governance:
@@ -192,7 +192,7 @@ sohl: {system: {commonSkills: [tantsoulng]}}
 # terran_analog: Imperial China (celestial bureaucracy, caste, mandate of heaven)
 ---
 
-The Empire of Tantsou is the oldest continuously governed state in the world. It has held the eastern mainland of [[place-ankrscntnnt|Ankaris Continent]] for more than three millennia, and it has watched every other great power on the continent rise, flourish and decline from the cold vantage of an institution that counts its own history in dynasties. The [[affiliation-vylarinmpr|Vilérian Empire]] was a republic, became an empire and began its long decline inside fourteen centuries; Tantsou's archive is older than the Vilérian republic by more than eighteen hundred years, and Tantsou takes seven hundred years over one serious succession crisis. It governs the [[place-tantsouregin|Tantsou Region]], some 120 million people, and it holds that it is not a state at all but the mortal face of a cosmic order.
+The Empire of Tantsou is the oldest continuously governed state in the world. It has held the eastern mainland of [[place-ankrscntnnt|Ankaris Continent]] for more than three millennia, and it has watched every other great power on the continent rise, flourish and decline from the cold vantage of an institution that counts its own history in dynasties. The [[affiliation-vylarinmpr|Vilérian Empire]] was a republic, became an empire and began its long decline inside fourteen centuries; Tantsou's archive is older than the Vilérian republic by more than eighteen hundred years, and Tantsou takes seven hundred years over one serious succession crisis. It governs the [[place-tantsouregin|Tantsou Region]], some 120 million people, and it holds that it is the mortal face of a cosmic order.
 
 That claim is the key to everything else. The celestial bureaucracy of the [[affiliation-tengwouronglei|Celestial Order]] administers the heavens by the same principles, and through the same offices, that the imperial bureaucracy uses to administer the earth, and the Tantsou hold that these are two faces of one reality and not two systems that happen to resemble each other. Outsiders, missionaries and foreign theologians have argued with the claim for centuries. The Tantsou consider the argument beneath attention.
 

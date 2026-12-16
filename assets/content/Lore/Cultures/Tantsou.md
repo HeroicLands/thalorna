@@ -213,16 +213,16 @@ data:
     brow: {straight: 5, thin: 3, arched: 1}
     mouth: {small: 3, thin: 3, full: 3}
     height: {female: {min: 4' 11", max: 5' 7"}, male: {min: 5' 3", max: 6' 0"}}
-  english: {demonym: "Tantsou", reading: "TANT-soo", plural: "Tantsou", land: "Tantsou"}
+  english: {demonym: "Tantsou", reading: "TAHN-tsoh", plural: "Tantsou", land: "Tantsou"}
 
 # terran_analog: "Imperial China (celestial bureaucracy, caste, mandate of heaven) and the mainland eastern sphere of river civilizations and tributary kingdoms. Carries over: formal, indirect manner, omen-reading, a written bureaucratic record of persons. Departs: an eight-caste order in which a name is a privilege attached to classification and states caste, lineage and generation."
 ---
 
-Tantsou holds that the cosmos was made by sorting, that the sorting is incomplete, and that the work of holding the sorted world apart from the unsorted one is the business of every living person. Everything else about the Tantsou follows from that sentence, including the parts a foreigner finds cruel. A Tantsou does not experience his caste as an injustice or as a blessing—he experiences it as his classification, in the same way a comet has one, and the ministry that records his is a branch of the ministry that records the comet's.
+Tantsou holds that the cosmos was made by sorting, that the sorting is incomplete, and that the work of holding the sorted world apart from the unsorted one is the business of every living person. Everything else about the Tantsou follows from that sentence, including the parts a foreigner finds cruel. A Tantsou does not experience his caste as an injustice or as a blessing; he experiences it as his classification, in the same way a comet has one, and the ministry that records his is a branch of the ministry that records the comet's.
 
 ## The Eight
 
-Society runs in eight castes, which dictate profession, legal standing, dress, marriage, and the name—if any—by which a person may be known.
+Society runs in eight castes, which dictate profession, legal standing, dress, marriage, and the name (if any) by which a person may be known.
 
 |     | Caste                       | Who they are                                                     |
 | --- | --------------------------- | ---------------------------------------------------------------- |
@@ -243,11 +243,11 @@ The merchants rank seventh, below the peasants. A farmer feeds the empire and a 
 
 ## Classification Is a Sacred Act
 
-The state religion is [[affiliation-tengwouronglei|Tengwou Rong Lei]], a Celestial Bureaucracy, and the earthly government is modeled on it and not the other way round. The Celestial Dragon, [[lore-tanzhodty|Tanzho]], is the First Classifier—the principle of order itself—and beneath it the Jade Sovereign ([[lore-weizhuodty|Weizhwo]]), the Minister of Storms ([[lore-raoguidty|Raugwi]]), the Keeper of the Jade Seal ([[lore-youweidty|Youbwi]]) and the [[lore-fvlmntlrds|Five Elemental Lords]] administer their domains as ministries administer provinces.
+The state religion is [[affiliation-tengwouronglei|Tengwou Rong Lei]], a Celestial Bureaucracy, and the earthly government is modeled on it and not the other way round. The Celestial Dragon, [[lore-tanzhodty|Tanzho]], is the First Classifier, the principle of order itself, and beneath it the Jade Sovereign ([[lore-weizhuodty|Weizhwo]]), the Minister of Storms ([[lore-raoguidty|Raugwi]]), the Keeper of the Jade Seal ([[lore-youweidty|Youbwi]]) and the [[lore-fvlmntlrds|Five Elemental Lords]] administer their domains as ministries administer provinces.
 
 A Tantsou clerk filing a return is therefore performing a small act of the same kind the Dragon performs, and doing it badly is impiety before it is inefficiency. The ministries that track the movements of comets also track the ritual purity of provincial officials, and no Tantsou sees the two tasks as different tasks.
 
-Against all of it stand the [[lore-infrnlrlms|Infernal Realms]]—the zones where the [Great Sorting]{.name data-type="lore/cosmology"} was never finished, and where [Hwenlei]{.name data-type="lore/cosmology"}, the Unclassified, presses on the borders of the sorted world. Imperial ritual, the labor of the bound sorcerers, and the moral discipline of the entire population are understood as one continuous custodianship of that border. Let it go and the cosmos does not fall or burn; it dissolves, back into the undifferentiated thing it was sorted out of. That is the Tantsou nightmare, and in their own estimation a people this rigid are holding a line.
+Against all of it stand the [[lore-infrnlrlms|Infernal Realms]], the zones where the [Great Sorting]{.name data-type="lore/cosmology"} was never finished, and where [Hwenlei]{.name data-type="lore/cosmology"}, the Unclassified, presses on the borders of the sorted world. Imperial ritual, the labor of the bound sorcerers, and the moral discipline of the entire population are understood as one continuous custodianship of that border. Let it go and the cosmos does not fall or burn; it dissolves, back into the undifferentiated thing it was sorted out of. That is the Tantsou nightmare, and in their own estimation a people this rigid are holding a line.
 
 ## What Is Good, and What Succeeds
 
@@ -343,7 +343,7 @@ The [[lore-flksenali|Senali Folk]] and [[lore-flkkhazar|Khazár Folk]] within th
 
 ## Names, and Who May Have One
 
-A name in Tantsou is a privilege attached to classification, never a possession. Most people carry none. A person is identified by clan, position within the clan and place—"Fourth Son of the Battle Warden of the Clan of Moon Rises Over Still Water, near Weichai"—and the Nouwen, the Tsaihwo and the Shwonong live and die that way, as do the Wandwo, who are recorded as the property of a house, and the Nwitsou, whose tablets name the owner and not the bearer. Only the Zhazho, the Wohou and the Tanchei may be granted a personal name, and only for outstanding service, conferred before witnesses and entered beside the old description, which is never struck out.
+A name in Tantsou is a privilege attached to classification, never a possession. Most people carry none. A person is identified by clan, position within the clan and place: "Fourth Son of the Battle Warden of the Clan of Moon Rises Over Still Water, near Weichai", and the Nouwen, the Tsaihwo and the Shwonong live and die that way, as do the Wandwo, who are recorded as the property of a house, and the Nwitsou, whose tablets name the owner and not the bearer. Only the Zhazho, the Wohou and the Tanchei may be granted a personal name, and only for outstanding service, conferred before witnesses and entered beside the old description, which is never struck out.
 
 The practical effect is that a Tantsou's name is a piece of public documentation. A foreigner who asks a Tantsou his name and receives a long formal answer has been handed a record, not a courtesy.
 
@@ -351,7 +351,7 @@ The practical effect is that a Tantsou's name is a piece of public documentation
 
 The Tantsou manner is formal, indirect and exact. Precedence is worked out before a conversation begins and governs everything in it, and a foreigner who cannot be placed in the eight castes is placed provisionally somewhere low and treated with a courtesy that is real and entirely without deference.
 
-Frankness is not valued. A direct refusal embarrasses both parties by forcing a classification into the open before it has been agreed, and a Tantsou goes to considerable lengths to decline without saying no. A visitor from western [[place-ankrscntnnt|Ankaris]] reads this as evasiveness; it is closer to the opposite—an unwillingness to assert a thing until it has been properly established.
+Frankness is not valued. A direct refusal embarrasses both parties by forcing a classification into the open before it has been agreed, and a Tantsou goes to considerable lengths to decline without saying no. A visitor from western [[place-ankrscntnnt|Ankaris]] reads this as evasiveness; it is closer to the opposite: an unwillingness to assert a thing until it has been properly established.
 
 Omens are read professionally and taken seriously in practice. A Tanchei's reading can postpone a campaign, and nobody involved regards this as superstition: the omen is a datum about the state of the classification, and acting against it is acting on bad information.
 
@@ -359,7 +359,7 @@ Omens are read professionally and taken seriously in practice. A Tanchei's readi
 
 A Tantsou owes in the order the ledger falls due: the ancestors first, then the lineage, then the caste whose duties define what he may and must do, then the Emperor whose Mandate holds the classification together.
 
-Beneath all four he owes the sorting itself—the small daily correctness of doing what his classification requires, in the form it requires, at the time it requires. Nobody asks him to find this pleasant. He is asked to understand that the alternative is dissolution, and on that point the Tantsou are entirely serious.
+Beneath all four he owes the sorting itself, the small daily correctness of doing what his classification requires, in the form it requires, at the time it requires. Nobody asks him to find this pleasant. He is asked to understand that the alternative is dissolution, and on that point the Tantsou are entirely serious.
 
 In return he is owed what the classification gives. The household is owed its place in the register, a shrine whose ancestors argue for it, a magistrate who must hear a paying household's grievance and a lord who may not evict a tenant who pays his tribute. A Nouwen is owed the right to his land, his ancestors and his petition. The craftsman is owed the right to trade and train others under his guild. The Emperor is owed obedience and owes heaven an empire in order, and when the account is wrong the Mandate is what is reviewed.
 
@@ -373,7 +373,7 @@ Below the ladder are the Nwitsou, who are fed as property and are valued below a
 
 ## Those Who Cannot Work
 
-Sickness is a fault in the classification, and a fault in the classification is a debit that can be answered. The Yaiwo treat the body and the spirit together, in four ranks from apprentice to grand healer, and a Prince rises when a Grand Healer enters his hall. Where the sickness comes from the spirit side—an ancestor who has withdrawn, a debit falling due, the touch of the unsorted—a Tanchei or a village Leigen treats it with the healer. The province swept by plague is a province whose classification is failing, and the healers who contain it are doing the empire's spiritual work.
+Sickness is a fault in the classification, and a fault in the classification is a debit that can be answered. The Yaiwo treat the body and the spirit together, in four ranks from apprentice to grand healer, and a Prince rises when a Grand Healer enters his hall. Where the sickness comes from the spirit side (an ancestor who has withdrawn, a debit falling due, the touch of the unsorted), a Tanchei or a village Leigen treats it with the healer. The province swept by plague is a province whose classification is failing, and the healers who contain it are doing the empire's spiritual work.
 
 A person who cannot meet his obligations stays on his household's ledger. An injured soldier, a blind weaver and a feeble elder remain members of the line they were registered in, are fed from its stores and are provisioned with its shrine's care, and the heir's duty to the household includes them. The old hold a special place, because the dead's word grows more binding with age and the household treats the oldest living member as the nearest thing to that voice. The registry strikes a person off for a crime and not for being unable to work.
 
