@@ -1,6 +1,6 @@
 ---
 shortcode: hasembetribe
-name: {full: Hasembe Tribe, en: [The Hasembe]}
+name: {full: Hasembe Tribe, en: [The Hasembe], demonym: Hasembe}
 type: affiliation
 subType: polity
 description: The eastern herding tribe of the South Marches, which holds the wells along the road toward the Khelathi frontier and sells the riders and the water that caravans need.
@@ -99,7 +99,6 @@ data:
     empireakhlth: unaligned
     jcklsthmrchs: unaligned
   packFolder: xerathia
-  english: {demonym: "Hasembe", reading: "hah-SEM-bay", plural: "Hasembe"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

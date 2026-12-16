@@ -1,11 +1,12 @@
 ---
 shortcode: shokumatrb
-name: {full: Shókuma Tribe}
+name: {full: Shókuma Tribe, demonym: Shókuma}
 type: affiliation
 subType: polity
 description: A forest and river tribe of the Okharis that gathers wild honey and beeswax and keeps a tradition of spirit communion.
 tags: []
 data:
+  lang: okha
   templatePriority: null
   epithet: null
   symbol: null
@@ -82,7 +83,6 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
-  english: {demonym: "Shokuma", reading: "SHOH-koo-muh", plural: "Shokuma"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

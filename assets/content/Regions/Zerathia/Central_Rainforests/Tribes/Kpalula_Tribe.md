@@ -1,6 +1,6 @@
 ---
 shortcode: kpalulatribe
-name: {full: Kpalula Tribe, en: [The Kpalula]}
+name: {full: Kpalula Tribe, en: [The Kpalula], demonym: Kpalula}
 type: affiliation
 subType: polity
 description: "The tribe of the Leopard King's Court, a large tribe by the forest's measure, whose leader is recognized by fear for as long as its neighbors' gifts keep coming."
@@ -48,7 +48,6 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
-  english: {demonym: "Kpalula", reading: "pah-LOO-luh", plural: "Kpalula"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

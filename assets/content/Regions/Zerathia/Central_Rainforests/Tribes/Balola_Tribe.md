@@ -1,6 +1,6 @@
 ---
 shortcode: balolatribe
-name: {full: Balola Tribe, en: [The Balola]}
+name: {full: Balola Tribe, en: [The Balola], demonym: Balola}
 type: affiliation
 subType: polity
 description: "An edge-people tribe of the forest's southern margin, whose stretch of edge is the Sengala's door into the forest and whose iron comes up the trail from the savannah."
@@ -67,7 +67,6 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
-  english: {demonym: "Balola", reading: "buh-LOH-luh", plural: "Balola"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

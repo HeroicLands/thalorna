@@ -1,11 +1,12 @@
 ---
 shortcode: yeshirotrb
-name: {full: Yéshiro Tribe}
+name: {full: Yéshiro Tribe, demonym: Yéshiro}
 type: affiliation
 subType: polity
 description: A forest tribe of the Okharis that tans hides with acacia bark.
 tags: []
 data:
+  lang: okha
   templatePriority: null
   epithet: null
   symbol: null
@@ -82,7 +83,6 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
-  english: {demonym: "Yeshiro", reading: "YEH-shih-roh", plural: "Yeshiro"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

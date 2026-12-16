@@ -1,11 +1,12 @@
 ---
 shortcode: magaratrb
-name: {full: Magara Tribe}
+name: {full: Magara Tribe, demonym: Magara}
 type: affiliation
 subType: polity
 description: A warlike horse-breeding tribe of the Okharis plains, keepers of the Spirit Blades.
 tags: []
 data:
+  lang: okha
   templatePriority: null
   epithet: null
   symbol: null
@@ -82,7 +83,6 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
-  english: {demonym: "Magara", reading: "muh-GAR-uh", plural: "Magara"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

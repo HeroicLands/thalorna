@@ -1,6 +1,6 @@
 ---
 shortcode: luwalatribe
-name: {full: Luwala Tribe, en: [The Luwala]}
+name: {full: Luwala Tribe, en: [The Luwala], demonym: Luwala}
 type: affiliation
 subType: polity
 description: "A river-keeper tribe of the Dark River, the last camp below the drowned plain, whose elders hold the water above them forbidden."
@@ -65,7 +65,6 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
-  english: {demonym: "Luwala", reading: "loo-WAH-luh", plural: "Luwala"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

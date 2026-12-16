@@ -1,6 +1,6 @@
 ---
 shortcode: fenjara
-name: {full: Fénjara Tribe, en: [The Trackers], nyal: [fénjara]}
+name: {full: Fénjara Tribe, en: [The Trackers], nyal: [fénjara], demonym: Fénjara}
 type: affiliation
 subType: polity
 description: A small deep-bush tribe of the Nyáluba, leopard-totem and reckoned with the Sengala; hunters and trackers whose lineages are said to follow a trail across the spirit world as readily as across the ground.
@@ -71,7 +71,6 @@ data:
   parents: [nylbtrblntn]
   relations: {nylbtrblntn: aligned, nyalbleop: aligned}
   packFolder: politiesnyaluba
-  english: {demonym: "Fenjara", reading: "FEN-jah-ruh", adjective: "Fenjaran", plural: "Fenjara"}
 sohl: {system: {commonSkills: [nyalbnlng, sohl-sohl-skill-trak]}}
 ---
 

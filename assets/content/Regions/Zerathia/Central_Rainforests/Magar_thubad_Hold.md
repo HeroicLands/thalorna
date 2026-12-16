@@ -1,11 +1,12 @@
 ---
 shortcode: mgrthbdhld
-name: {full: Magar-thubád Hold, khaz: [magar-thubád]}
+name: {full: Magar-thubád Hold, khaz: [magar-thubád], demonym: Magar-thubadi}
 type: affiliation
 subType: polity
 description: "The Khazari hold of Magar-thubád, governed by the council of its houses' elders and fed by the farming community at its gate."
 tags: []
 data:
+  lang: khaz
   templatePriority: null
   epithet: null
   symbol: null

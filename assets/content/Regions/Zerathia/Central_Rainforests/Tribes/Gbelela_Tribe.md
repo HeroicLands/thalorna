@@ -1,6 +1,6 @@
 ---
 shortcode: gbelelatribe
-name: {full: Gbelela Tribe, en: [The Gbelela]}
+name: {full: Gbelela Tribe, en: [The Gbelela], demonym: Gbelela}
 type: affiliation
 subType: polity
 description: "A court-keeper tribe whose spirit-court is one great tree, with hardwood stands around it that buyers at the river landings want."
@@ -67,7 +67,6 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
-  english: {demonym: "Gbelela", reading: "buh-LEH-luh", plural: "Gbelela"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

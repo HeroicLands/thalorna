@@ -1,6 +1,10 @@
 ---
 shortcode: nclvslmrst
-name: {full: Enclave of Solmeristo, sina: [solmeristo], en: [The Place of the Smell of Rain]}
+name:
+  full: Enclave of Solmeristo
+  sina: [solmeristo]
+  en: [The Place of the Smell of Rain]
+  demonym: Solmeristonu
 type: affiliation
 subType: polity
 description: "The largest Senali enclave of Zerathia, deep in the rainforest between the great rivers, whose hearths hear a hungry tribe singing at their eastern edge every night and have not agreed on an answer."

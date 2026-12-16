@@ -1,6 +1,6 @@
 ---
 shortcode: dorumbetribe
-name: {full: Dorumbe Tribe, en: [The Dorumbe]}
+name: {full: Dorumbe Tribe, en: [The Dorumbe], demonym: Dorumbe}
 type: affiliation
 subType: polity
 description: The western herding tribe of the South Marches, whose wells lie nearest Bethua and whose headman carries the tribute to the frontier posts.
@@ -85,7 +85,6 @@ data:
   parents: []
   relations: {mtrrchybth: rival, okharis: aligned, jcklsthmrchs: unaligned}
   packFolder: xerathia
-  english: {demonym: "Dorumbe", reading: "doh-ROOM-bay", plural: "Dorumbe"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

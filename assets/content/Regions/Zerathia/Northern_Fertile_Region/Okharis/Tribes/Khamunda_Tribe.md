@@ -1,11 +1,12 @@
 ---
 shortcode: khamundatrb
-name: {full: Khamunda Tribe}
+name: {full: Khamunda Tribe, demonym: Khamunda}
 type: affiliation
 subType: polity
 description: A tribe of the Okharis that digs clay and fires the storage jars of the temple granaries.
 tags: []
 data:
+  lang: okha
   templatePriority: null
   epithet: null
   symbol: null
@@ -82,7 +83,6 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
-  english: {demonym: "Khamunda", reading: "kah-MOON-duh", plural: "Khamunda"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

@@ -2,6 +2,7 @@
 shortcode: mtrrchybth
 name:
   full: Matriarchy of Bethua
+  demonym: Bethuan
   en:
     - Government of Bethua
     - The Two Pillars
@@ -14,8 +15,8 @@ type: affiliation
 subType: polity
 description: "Matriarchal realm of Zerathia where women hold all positions of power and authority—a society shaped by female leadership and the traditions of the elder races."
 data:
+  lang: beth
   templatePriority: null
-  english: {demonym: "Bethuan", reading: "BETH-oo-un"}
   epithet: null
   symbol: null
   governance:

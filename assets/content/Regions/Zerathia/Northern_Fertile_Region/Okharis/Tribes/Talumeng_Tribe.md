@@ -1,11 +1,12 @@
 ---
 shortcode: talumengtrb
-name: {full: Tálumeng Tribe}
+name: {full: Tálumeng Tribe, demonym: Tálumeng}
 type: affiliation
 subType: polity
 description: A cattle-herding tribe of the open Okharis plains, the largest of the village tribes.
 tags: []
 data:
+  lang: okha
   templatePriority: null
   epithet: null
   symbol: null
@@ -91,7 +92,6 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
-  english: {demonym: "Talumeng", reading: "TAH-loo-meng", plural: "Talumeng"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

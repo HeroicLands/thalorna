@@ -1,11 +1,12 @@
 ---
 shortcode: wambuchitrb
-name: {full: Wámbuchi Tribe}
+name: {full: Wámbuchi Tribe, demonym: Wámbuchi}
 type: affiliation
 subType: polity
 description: A farming tribe of the Okharis plains that grows barley and sorghum.
 tags: []
 data:
+  lang: okha
   templatePriority: null
   epithet: null
   symbol: null
@@ -82,7 +83,6 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
-  english: {demonym: "Wambuchi", reading: "WAHM-boo-chee", plural: "Wambuchi"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

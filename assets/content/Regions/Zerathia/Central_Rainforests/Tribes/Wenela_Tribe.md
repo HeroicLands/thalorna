@@ -1,6 +1,6 @@
 ---
 shortcode: wenelatribe
-name: {full: Wenela Tribe, en: [The Wenela]}
+name: {full: Wenela Tribe, en: [The Wenela], demonym: Wenela}
 type: affiliation
 subType: polity
 description: "A canopy-forager tribe of the misty eastern interior whose song band has sung the forest awake every night for a moon."
@@ -77,7 +77,6 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
-  english: {demonym: "Wenela", reading: "weh-NEH-luh", plural: "Wenela"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

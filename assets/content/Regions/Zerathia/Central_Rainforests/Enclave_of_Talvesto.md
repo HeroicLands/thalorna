@@ -1,6 +1,10 @@
 ---
 shortcode: nclvtalvst
-name: {full: Enclave of Talvesto, sina: [talvesto], en: [The Place of the Low Fog]}
+name:
+  full: Enclave of Talvesto
+  sina: [talvesto]
+  en: [The Place of the Low Fog]
+  demonym: Talvestonu
 type: affiliation
 subType: polity
 description: "The more withdrawn of the two Senali enclaves of Zerathia, in a fog-filled valley of the eastern forest above which the salt-walking bands pass in the dry season."

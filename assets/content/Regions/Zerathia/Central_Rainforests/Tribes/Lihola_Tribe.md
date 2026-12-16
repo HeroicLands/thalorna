@@ -1,6 +1,6 @@
 ---
 shortcode: liholatribe
-name: {full: Lihola Tribe, en: [The Lihola]}
+name: {full: Lihola Tribe, en: [The Lihola], demonym: Lihola}
 type: affiliation
 subType: polity
 description: "A river-keeper tribe of the upper Old River, whose trade-keepers carry the forest's honey, ivory and hides down to the gorge landings and bring metal and cloth back up."
@@ -76,7 +76,6 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
-  english: {demonym: "Lihola", reading: "lih-HOH-luh", plural: "Lihola"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

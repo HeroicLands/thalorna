@@ -1,6 +1,6 @@
 ---
 shortcode: kirolatribe
-name: {full: Kirola Tribe, en: [The Kirola]}
+name: {full: Kirola Tribe, en: [The Kirola], demonym: Kirola}
 type: affiliation
 subType: polity
 description: "An edge-people tribe of the forest's northern margin, which holds the trails across the line where Okharik herders bring cattle in the dry season."
@@ -67,7 +67,6 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
-  english: {demonym: "Kirola", reading: "kih-ROH-luh", plural: "Kirola"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

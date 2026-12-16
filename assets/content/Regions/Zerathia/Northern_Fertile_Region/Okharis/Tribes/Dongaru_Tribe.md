@@ -1,11 +1,12 @@
 ---
 shortcode: dongarutrb
-name: {full: Dóngaru Tribe}
+name: {full: Dóngaru Tribe, demonym: Dóngaru}
 type: affiliation
 subType: polity
 description: A forest tribe of the Okharis that fells timber and burns charcoal.
 tags: []
 data:
+  lang: okha
   templatePriority: null
   epithet: null
   symbol: null
@@ -82,7 +83,6 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
-  english: {demonym: "Dongaru", reading: "DONG-gah-roo", plural: "Dongaru"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

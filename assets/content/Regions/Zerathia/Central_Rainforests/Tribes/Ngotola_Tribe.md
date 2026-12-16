@@ -1,6 +1,6 @@
 ---
 shortcode: ngotolatribe
-name: {full: Ngotola Tribe, en: [The Ngotola]}
+name: {full: Ngotola Tribe, en: [The Ngotola], demonym: Ngotola}
 type: affiliation
 subType: polity
 description: "A canopy-forager tribe of the deep interior whose bands follow the elephant trails and gather each honey season at one fire."
@@ -97,7 +97,6 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
-  english: {demonym: "Ngotola", reading: "ng-goh-TOH-luh", plural: "Ngotola"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

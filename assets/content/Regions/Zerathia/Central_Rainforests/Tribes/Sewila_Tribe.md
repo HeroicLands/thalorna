@@ -1,6 +1,6 @@
 ---
 shortcode: sewilatribe
-name: {full: Sewila Tribe, en: [The Sewila]}
+name: {full: Sewila Tribe, en: [The Sewila], demonym: Sewila}
 type: affiliation
 subType: polity
 description: "A court-keeper tribe whose spirit-court is a pool held by a serpent, a few days from the Dark River and the story every Kubindo child learns."
@@ -67,7 +67,6 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
-  english: {demonym: "Sewila", reading: "seh-WEE-luh", plural: "Sewila"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

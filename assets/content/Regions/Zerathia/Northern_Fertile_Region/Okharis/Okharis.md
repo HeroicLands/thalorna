@@ -1,13 +1,13 @@
 ---
 shortcode: okharis
-name: {full: Okharis}
+name: {full: Okharis, demonym: Okharisé}
 type: affiliation
 subType: polity
 description: "An independent hereditary kingdom of three temple-cities and the village tribes that owe tribute to its King."
 tags: []
 data:
+  lang: okha
   templatePriority: null
-  english: {demonym: "Okharyn", reading: "oh-KAR-in", plural: "Okharyn"}
   epithet: null
   symbol: null
   governance:

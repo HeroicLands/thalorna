@@ -1,11 +1,12 @@
 ---
 shortcode: kirofatrb
-name: {full: Kirofa Tribe}
+name: {full: Kirofa Tribe, demonym: Kirofa}
 type: affiliation
 subType: polity
 description: A river tribe of the Okharis that tends date palms and fig orchards along the banks.
 tags: []
 data:
+  lang: okha
   templatePriority: null
   epithet: null
   symbol: null
@@ -82,7 +83,6 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
-  english: {demonym: "Kirofa", reading: "kih-ROH-fuh", plural: "Kirofa"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

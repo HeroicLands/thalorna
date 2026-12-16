@@ -1,11 +1,12 @@
 ---
 shortcode: ngorashatrb
-name: {full: Ngorasha Tribe}
+name: {full: Ngorasha Tribe, demonym: Ngorasha}
 type: affiliation
 subType: polity
 description: A river tribe of the Okharis that lives by netting and smoking fish.
 tags: []
 data:
+  lang: okha
   templatePriority: null
   epithet: null
   symbol: null
@@ -82,7 +83,6 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
-  english: {demonym: "Ngorasha", reading: "ng-goh-RAH-shuh", plural: "Ngorasha"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 

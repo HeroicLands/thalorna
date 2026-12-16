@@ -1,6 +1,9 @@
 ---
 shortcode: nylbtrblntn
-name: {full: Nyáluba Tribal Nation, en: [The Five Who Walk Together, The Long Pact]}
+name:
+  full: Nyáluba Tribal Nation
+  en: [The Five Who Walk Together, The Long Pact]
+  demonym: Nyáluba
 type: affiliation
 subType: polity
 description: A confederation of five culturally distinct clan-nations of the southeastern Southern Savannahs, bound by the ancient Long Pact, the totemic faith, and the drum-language—politically loose, ritually intricate, and inheritors of the lost stone-builders.
@@ -135,7 +138,6 @@ data:
   parents: []
   relations: {nyalbpnthn: aligned}
   packFolder: politiesnyaluba
-  english: {demonym: "Nyaluba", reading: "nyah-LOO-buh", adjective: "Nyaluban", plural: "Nyaluba"}
 sohl: {system: {commonSkills: [nyalbnlng]}}
 
 # terran_analog: "Iroquois Confederacy / Haudenosaunee + Sotho-Tswana morafe + Shona heirs of Great Zimbabwe—five distinct clan-nations bound by ancient pact, cattle-pastoral with stone-ruin heritage, drum-language as nervous system"

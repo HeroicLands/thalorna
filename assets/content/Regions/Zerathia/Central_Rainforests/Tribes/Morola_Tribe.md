@@ -1,6 +1,6 @@
 ---
 shortcode: morolatribe
-name: {full: Morola Tribe, en: [The Morola]}
+name: {full: Morola Tribe, en: [The Morola], demonym: Morola}
 type: affiliation
 subType: polity
 description: "A gorge-folk tribe that holds the landings where the Old River cuts through the highland spurs, and carries canoes and cargo around the rapids for a share."
@@ -65,7 +65,6 @@ data:
   parents: []
   relations: {}
   packFolder: centralrainforests
-  english: {demonym: "Morola", reading: "moh-ROH-luh", plural: "Morola"}
 sohl: {system: {commonSkills: [ekpelulng]}}
 ---
 

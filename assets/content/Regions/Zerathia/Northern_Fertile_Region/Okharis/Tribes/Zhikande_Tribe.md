@@ -1,11 +1,12 @@
 ---
 shortcode: zhikandetrb
-name: {full: Zhíkande Tribe}
+name: {full: Zhíkande Tribe, demonym: Zhíkande}
 type: affiliation
 subType: polity
 description: A river tribe of the Okharis that grows flax and weaves linen.
 tags: []
 data:
+  lang: okha
   templatePriority: null
   epithet: null
   symbol: null
@@ -82,7 +83,6 @@ data:
   parents: [okharis]
   relations: {}
   packFolder: tribes
-  english: {demonym: "Zhikande", reading: "ZHEE-kahn-day", plural: "Zhikande"}
 sohl: {system: {commonSkills: [okharclng]}}
 ---
 
