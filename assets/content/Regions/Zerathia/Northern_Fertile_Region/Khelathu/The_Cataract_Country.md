@@ -189,7 +189,8 @@ At Linmut the patron is [[affiliation-wethur|the Faith of Weth'ur]], whose god k
 :::secret {title="Hooks"}
 
 - **The kept gold.** The gold Ankethet Wal'Enraku keeps in Balehen is entered nowhere, and the court wants someone to weigh what passes the toll-house against what the letters report.
-  :::
+
+:::
 
 :::secret
 Why the forest river runs low, and how each reading of the failing flood shows at the cataract, is set out for the GM in [[doc-zumeleshgm|Where the Zumelesh Rises (GM)]].
