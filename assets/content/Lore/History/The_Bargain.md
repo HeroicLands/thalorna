@@ -55,7 +55,7 @@ data:
 
 **The Bargain** is the agreement the [Vilérian Republic]{.name data-type="affiliation/polity"} made with the dragons in 330 BF, during [[lore-helionscnq|the Conquest of Helionis]]. It turned on a set of sealed jars holding the souls of dead dragons. A mage-warlord of [[place-theradon2|Theradon]] killed dragons. As their souls passed from their bodies to the spirit realm (the transit of death), he trapped them in the jars. The Republic seized the jars when it took his workshop ([[lore-dragondead|The Dragon Dead at Theradon]]).
 
-The jars mattered because a dragon cannot be threatened with its body, only with its dead. A dead dragon's soul belongs in the dragon ancestor pool: the gathering of dead dragons in the spirit realm, which the dragons call their council and their memory together ([[lore-flkdragon|Dragon Folk]]). A soul bound in a jar cannot reach it. The jars were the one thing the Republic held that the dragons wanted, and the Republic offered to return the bound souls to the pool. In exchange the dragons fought the Republic's war against the Helionite mage-warlords.
+The jars mattered because a dragon can be killed, and the one real danger to it is the transit of death, when its soul can be taken. A dead dragon's soul belongs in the dragon ancestor pool: the gathering of dead dragons in the spirit realm, which the dragons call their council and their memory together ([[lore-flkdragon|Dragon Folk]]). A soul bound in a jar cannot reach it. The jars were the one thing the Republic held that the dragons wanted, and the Republic offered to return the bound souls to the pool. In exchange the dragons fought the Republic's war against the Helionite mage-warlords.
 
 The agreement ran as a term of years, renewed every year. That is why the [Dragon Riders]{.name data-type="affiliation"} stayed a standing corps for more than two and a half centuries after the last Helionite city-state fell, instead of disbanding with the legions that raised them. It is also why a Republican magistrate renewed a standing appropriation every year for the keeping of a thing his docket named only by a number. The chancery put a false description on the line so that nobody would query it.
 
@@ -69,7 +69,7 @@ About 45 BF the Republic did not renew the term and refused to return the bound 
 : how the Republic came to hold the jars
 
 [[lore-helionscnq|The Conquest of Helionis]]
-: the war the dragons were the price of
+: the war the dragons fought for the return of their dead
 
 [[lore-ridersdisb|The Lease Refused]]
 : the year the term was not renewed

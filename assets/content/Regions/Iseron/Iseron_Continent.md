@@ -3,7 +3,7 @@ shortcode: isrncntnnt
 name: {full: Iseron Continent, demonym: Iseronian}
 type: place
 subType: region
-description: The frozen southernmost continent—all but uninhabited, too cold in winter for anyone to live there, crossed only by summer hunters from the south, and holding ruins in its interior.
+description: The frozen southernmost continent—all but uninhabited, too cold in winter for anyone to live there, crossed only by summer hunters from the far south of Zerathia and the islands south of it, and holding ruins in its interior.
 tags: [continent, iseron]
 data: {lore: [humanflk], parents: [worldthlrn], population: {actual: null}, packFolder: iseron}
 

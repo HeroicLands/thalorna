@@ -4,7 +4,7 @@ name: {full: The Minister of Roads, en: [The Bureau of Passage], tant: [Wodou, D
 type: affiliation
 subType: faithtradition
 description: "The Bureau of Passage in the Celestial Order, which governs every road, river and crossing, and the boundaries between classified places."
-tags: [pantheon]
+tags: [celestial-pantheon]
 data:
   banner: faithbnr
   templatePriority: null

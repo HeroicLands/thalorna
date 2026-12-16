@@ -18,7 +18,7 @@ Humans learned to farm from the [[lore-flkkhazar|Khazari]], an elder people who 
 
 ## The Dragons' Dead
 
-[[lore-flkdragon|Dragons]] are mortal, and a dragon cannot be pressured by threats to its body. It can be pressured only through its soul, which a mage can catch at the moment of death and seal away. Dragons believe that a caught soul cannot join the dead of its kind, a gathering that scholars call the ancestor pool.
+[[lore-flkdragon|Dragons]] are mortal and can be killed. A dragon's one real danger is the moment of death, when a mage can catch its soul and seal it away. Dragons believe that a caught soul cannot join the dead of its kind, a gathering that scholars call the ancestor pool.
 
 The Vilérian Empire grew out of the [Vilérian Republic]{.name data-type="affiliation/polity"}. The Republic fought a war against Helionis, a land of city-states whose mages were beating its legions. Early in that war, a mage-warlord of [[place-theradon2|Theradon]], a town of Helionis, caught the souls of dying dragons and sealed them in bronze jars. In 330 BF the Republic took Theradon and found the jars.
 
@@ -62,7 +62,7 @@ Peoples also count their years from different starting points. The Vilérians co
 
 Humans share Thalorna with peoples older than human records. The [[lore-grukarfolk|Grukar]] are a people of great six-limbed insects who live in [[lore-grukarclt|colonies]]. Two colonies cannot combine, so the Grukar have never formed an army. [[miscgear-secondvoice|The Second Voice]] is a relic that commands Grukar of many colonies at once, as one army.
 
-In 2427 BF a Senali outlaw used the Second Voice to send a Grukar army into [[place-khazarturn|Khazartúrn]], the greatest city of the Khazari, while its people slept. Everyone in the city died. The Senali had known that the relic existed and had said nothing. The Khazari have never forgiven them, and since then the two peoples have agreed on only one thing: to keep the Second Voice together on Eilwìth, an island where both still live.
+In 2427 BF a Senali outlaw used the Second Voice to send a Grukar army into [[place-khazarturn|Khazartúrn]], the greatest city of the Khazari, while its people slept. Everyone in the city died. The Senali had known that the relic existed and had said nothing. The Khazari have never forgiven them. Since then the two peoples have kept apart, except in Tantsou, where they are close neighbors, and on Eilwìth, an island where both still live. In 1919 BF they agreed to keep the Second Voice there together, and a joint kingdom of the two stood there until 984 BF.
 
 **Hook.** Six ships set out to carry the Second Voice to [[place-eilwith|Eilwìth]], and none arrived. No wreckage from them has ever come ashore. Find where they went.
 

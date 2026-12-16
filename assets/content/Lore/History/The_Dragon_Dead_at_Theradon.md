@@ -13,7 +13,7 @@ data:
       depth: world
       sources: [place-theradon2]
       summary: >-
-        A Helionite mage-warlord of Theradon kills dragons and, at the transit of death, takes their souls and binds them into sealed jars. The Republic takes Theradon in the war's early years, takes his workshop with it, and carries the jars away. A dragon cannot be threatened with its body: it is a mortal creature of vast Aura, and its dead belong in the dragon ancestor pool, the gathering of dead dragons in the spirit realm that the dragons call their council and their memory together. What the Republic now holds is the one thing in the world that can be held over a dragon, and it is still holding it.
+        A Helionite mage-warlord of Theradon kills dragons and, at the transit of death, takes their souls and binds them into sealed jars. The Republic takes Theradon in the war's early years, takes his workshop with it, and carries the jars away. A mage can catch a dragon's soul at death. While the soul remains captive, it cannot join the other dead dragons in the ancestor pool, the gathering of dead dragons in the spirit realm that the dragons call their council and their memory together. The Republic promised to return the captive souls to the pool if the dragons fought for it, and it is still holding them.
       standing: single-source
       where:
         locus: [place-theradon2]
@@ -56,7 +56,7 @@ Dragons are mortal. They are not gods and not spirits: they are creatures of the
 real bodies, long lives and souls of vast scale, and when they die their souls transit to the spirit
 realm like anybody else's. There a dead dragon's soul joins the dragon ancestor pool: the gathering of dead dragons in the spirit realm, which the dragons call their council and their memory together ([[lore-flkdragon|Dragon Folk]]). The passage from the body to the spirit realm, the transit of death, is the most dangerous moment in a soul's existence. A soul pulled back out of it and bound to an object cannot reach the pool.
 
-A dragon cannot be threatened with its body. It can be threatened with its dead.
+A mage can catch a dragon's soul at the transit of death. While the soul remains captive, it cannot join the other dead dragons. The Republic promised to return the captive souls to the pool if the dragons fought for it.
 
 During the early years of [[lore-helionscnq|the Conquest of Helionis]], a mage-warlord of
 [[place-theradon2|Theradon]] killed dragons, took their souls at the transit of death and bound them into jars. The [Vilérian Republic]{.name data-type="affiliation/polity"} took his city in 330 BF, took his
@@ -71,7 +71,7 @@ did. The Republic offered to return the bound souls to the pool if the dragons f
 ## See Also {#see-also}
 
 [[lore-thebargain|The Bargain]]
-: what the Republic offered for the jars
+: what the Republic offered for the dragons' help in the war
 
 [[lore-ridersdisb|The Lease Refused]]
 : the refusal of the return

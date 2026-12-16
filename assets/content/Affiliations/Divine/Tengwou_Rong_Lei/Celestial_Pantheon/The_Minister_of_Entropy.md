@@ -4,7 +4,7 @@ name: {full: The Minister of Entropy, en: [The Bureau of Unraveling], tant: [Gen
 type: affiliation
 subType: faithtradition
 description: "The Bureau of Unraveling in the Celestial Order, which conducts licensed endings and is the most closely watched office in the hierarchy."
-tags: [pantheon]
+tags: [celestial-pantheon]
 data:
   banner: faithbnr
   templatePriority: null

@@ -11,9 +11,11 @@ data:
     - kind: catastrophe
       depth: region
       when: 639
-      stated: {calendar: clndrstrlgy, text: "the third year of the young Emperor's reign"}
+      stated:
+        calendar: clndrstrlgy
+        text: "the third year of the young Emperor of Tantsou's reign"
       summary: >-
-        In the third year of the young Emperor's reign a river bursts its dikes, and the court's first question is not how many have drowned but whose filing has lapsed.
+        In the third year of the reign of Tengrau, the young Emperor of Tantsou, a river bursts its dikes, and the court's first question is not how many have drowned but whose filing has lapsed.
       standing: single-source
       where: {locus: [place-tantsouregin]}
       who: [{ref: affiliation-tantsouempr, role: victim}]

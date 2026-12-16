@@ -7,7 +7,7 @@ name:
 type: affiliation
 subType: faithtradition
 description: "The Bureau of Allocation in the Celestial Order, which distributes harvest and commercial fortune by each household's moral ledger."
-tags: [pantheon]
+tags: [celestial-pantheon]
 data:
   banner: faithbnr
   templatePriority: null

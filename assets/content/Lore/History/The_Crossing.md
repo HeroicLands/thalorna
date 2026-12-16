@@ -13,14 +13,14 @@ data:
       depth: world
       sources: [miscgear-secondvoice, place-eilwith, place-ironfells]
       summary: >-
-        Five centuries after Khazartúrn, the Senali have recovered the Second Voice and the two Elder Races have agreed the only thing they agree on: that it is to be held on Eilwìth by both peoples together, the one country where they still share ground. Six ships sail from Élavendre carrying it, with crews and an escort chosen for being above reproach. They do not arrive. There is no storm of any note, and no wreckage, spar, cargo or body comes ashore on any coast in any year since. The relic has not been found.
+        Five centuries after Khazartúrn, the Senali have recovered the Second Voice and the two Elder Races have agreed that it is to be held on Eilwìth by both peoples together, an island where they still share ground. Six ships sail from Élavendre carrying it, with crews and an escort chosen for being above reproach. They do not arrive. There is no storm of any note, and no wreckage, spar, cargo or body comes ashore on any coast in any year since. The relic has not been found.
       standing: attested
       where:
         locus: [place-elavendre]
         reach:
           - place: place-eilwith
             how: >-
-              the one undertaking the two Elder Races ever attempted together after the breach fails before it reaches the island it was addressed to
+              the undertaking of the two Elder Races to hold the Second Voice together on Eilwìth fails before it reaches the island it was addressed to
             knowledge: named
           - place: place-ironfells
             how: >-
@@ -73,11 +73,12 @@ on any coast, in any year. Six hulls and every soul aboard them went off the wat
 and Eilwìth and left nothing whatever behind. The passage is not a long one, and it had been made
 before.
 
+The [[lore-grukarfolk|Grukar]] are the great six-limbed insect people who live in colonies. The Second Voice speaks over them, so whoever holds it commands the Grukar of many colonies as one army, as the outlaw did at Khazartúrn.
+
 The crews and the escort were above reproach, chosen for exactly that by people who understood
-precisely what they were entrusting and to whom. Their choosing rules out the comfortable explanation and offers no other. Both
-peoples have been looking ever since, and the [[lore-flkkhazar|Khazari]] doctrine that follows from
-the search failing—that [[lore-grukarfolk|Grukar]] are ammunition, and are to be killed wherever
-they are found—is the one consequence of this crossing that anybody outside the Elder Races ever
+precisely what they were entrusting and to whom. The easy explanation would be that the crews or the escort failed the trust. Their choosing rules that out and offers no other. Both peoples have been looking ever since. The [[lore-flkkhazar|Khazari]] doctrine that follows from
+the search failing is that Grukar are ammunition and are to be killed wherever
+they are found. It is the one consequence of this crossing that anybody outside the Elder Races ever
 meets.
 
 ## See Also {#see-also}

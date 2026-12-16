@@ -7,7 +7,7 @@ name:
 type: affiliation
 subType: faithtradition
 description: "The Ministry of Final Account in the Celestial Order, whose Chief Auditor reviews every soul's moral ledger at death and passes its sentence."
-tags: [pantheon]
+tags: [celestial-pantheon]
 data:
   banner: faithbnr
   templatePriority: null

@@ -4,7 +4,7 @@ name: {full: The Minister of Fire, en: [The Bureau of Transformation], tant: [Zh
 type: affiliation
 subType: faithtradition
 description: "The Bureau of Transformation in the Celestial Order, which governs fire and so carries every petition burned to every bureau."
-tags: [pantheon]
+tags: [celestial-pantheon]
 data:
   banner: faithbnr
   templatePriority: null

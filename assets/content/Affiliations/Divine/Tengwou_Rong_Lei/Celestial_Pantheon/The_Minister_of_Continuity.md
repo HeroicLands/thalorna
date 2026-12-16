@@ -4,7 +4,7 @@ name: {full: The Minister of Continuity, en: [The Bureau of Creation], tant: [Ne
 type: affiliation
 subType: faithtradition
 description: "The Bureau of Creation in the Celestial Order, which keeps every classified thing true to its kind: a lineage, a crop, a craft, a healed bone."
-tags: [pantheon]
+tags: [celestial-pantheon]
 data:
   banner: faithbnr
   templatePriority: null

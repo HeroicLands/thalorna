@@ -7,7 +7,7 @@ name:
 type: affiliation
 subType: faithtradition
 description: "The Archive of All Records in the Celestial Order, which keeps the master record of the Great Sorting and every amendment since."
-tags: [pantheon]
+tags: [celestial-pantheon]
 data:
   banner: faithbnr
   templatePriority: null
@@ -98,7 +98,7 @@ Domain
 Parent
 : [[affiliation-tengwouronglei|Tengwou Rong Lei]]
 
-If a record in Chou Sei is lost, the thing it describes becomes unclassified and begins to slide back toward the [Hwenlei]{.name data-type="lore/cosmology"}. The archive keeps the master copy of every classification, distinction and rule set down in [Dau Zhaulei]{.name data-type="lore/cosmology"}, the Great Sorting, and every amendment since, and the Tantsou count it the most sacred institution in the celestial hierarchy. It decides nothing. It establishes what is true, which in an administration of precedent carries more weight than deciding.
+If a record in Chou Sei is lost, the thing it describes becomes unclassified and begins to slide back toward the primordial chaos of the Unclassified, the [Hwenlei]{.name data-type="lore/cosmology"}. The archive keeps the master copy of every classification, distinction and rule set down in [Dau Zhaulei]{.name data-type="lore/cosmology"}, the Great Sorting, and every amendment since, and the Tantsou count it the most sacred institution in the celestial hierarchy. It decides nothing. It establishes what is true, which in an administration of precedent carries more weight than deciding.
 
 Scholars and the [[lore-tanchei|Tanchei]] petition the archive for insight and for citations, and clerks preparing a difficult filing hire scholars to do it for them. The bureau's authority rests on the accuracy of its records. [[lore-watsaidty|Watsai]] is said to have falsified them from the inside while employed here as a Chougen, and the archive has been quietly re-verifying them ever since without admitting the scale of the problem.
 
