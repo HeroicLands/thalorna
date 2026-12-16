@@ -18,6 +18,35 @@ sohl:
     combatCategory: melee
     initSkillMult: 0
     impairedByRoles: [core, vital, manipulator, locomotor]
+    combatManeuvers:
+      - shortcode: heroncounterstrike
+        name: Heron Counterstrike
+        weaponCategory: [sword]
+        aspects: [piercing]
+        addlTAs: {impact: 1}
+        defense: {counterstrike: {modifier: -10}}
+      - shortcode: flowingguard
+        name: Flowing Guard
+        weaponCategory: [sword]
+        aspects: []
+        attack: {disabled: true}
+        defense: {block: {modifier: 10}}
+      - shortcode: precisionstrike
+        name: Precision Strike
+        weaponCategory: [sword]
+        aspects: [edged, piercing]
+        attack: {modifier: 5}
+        spread: {modifier: -1}
+      - shortcode: bindanddisarm
+        name: Bind and Disarm
+        weaponCategory: [sword]
+        aspects: [edged]
+        traits: {bindTake: 10}
+      - shortcode: tempoform
+        name: Tempo Form
+        weaponCategory: [sword]
+        aspects: []
+        addlTAs: {action: 1}
 ---
 
 The **Path of Breath** is a meditative martial discipline of the sword, practiced in the [[affiliation-vylarinmpr|Empire of Viléria]], that unites physical technique with spiritual discipline. It is a specialization of Melee. Its maneuvers do not give the sword a new way to strike; they change how the swordsman uses the strikes the sword already has.

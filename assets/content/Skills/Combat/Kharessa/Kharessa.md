@@ -18,6 +18,32 @@ sohl:
     combatCategory: melee
     initSkillMult: 0
     impairedByRoles: [core, vital, manipulator, locomotor]
+    combatManeuvers:
+      - shortcode: sweep
+        name: Kharessa Sweep
+        weaponCategory: [trip]
+        aspects: [null]
+        traits: {leverage: true}
+      - shortcode: deflection
+        name: Kharessa Deflection
+        weaponCategory: [limbblock]
+        aspects: [null]
+        defense: {block: {modifier: 10}}
+      - shortcode: pointstrike
+        name: Kharessa Point Strike
+        weaponCategory: [punch, kick]
+        aspects: [blunt]
+        spread: {modifier: -1}
+      - shortcode: lock
+        name: Kharessa Lock
+        weaponCategory: [hold]
+        aspects: [null]
+        traits: {leverage: true}
+      - shortcode: choke
+        name: Kharessa Choke
+        weaponCategory: [hold]
+        aspects: [null]
+        traits: {leverage: true}
 ---
 
 The **Kharessa** ("the Grace") is the unarmed fighting art of the [[affiliation-mtrrchybth|Matriarchy of Bethua]]: an austere open-hand and kicking style built on speed, which turns the agility Bethuan women are prized for into a weapon in its own right. It is a specialization of Melee. Its masters, the _Kharessai_, are figures of real prestige in the realm.
