@@ -26,17 +26,17 @@ data: {packFolder: adventurersguides, culture: varokhiclt}
 >
 > Above them a wooden dove spread its wings over the market. Her brother's killer was walking down to the boats.
 
-_From [[place-waldburg|Waldburg's market peace]] and [[lore-feudcord|The Lay of the Feud-Cord]]._
+From [[place-waldburg|Waldburg]]{lang="varo"}'s market peace and [[lore-feudcord|The Lay of the Feud-Cord]].
 
-The traders swear peace on a ringed stone. A killing at this market brings every tribe present down on the killer. A day downstream, **ask again who promises your safety**. Waldburg has no authority over another village.
+The traders swear peace on a ringed stone. A killing at this market brings every tribe present down on the killer. A day downstream, **ask again who promises your safety**. [Waldburg]{lang="varo"} has no authority over another village.
 
-[[place-vrystwald|Vristwald]] is a forest of spruce, birch and slow brown rivers. About half a million [[lore-varokhiclt|Varokh]] live in villages behind timber palisades. Most villages have 200 to 500 people. Waldburg has 800 residents even before the traders arrive.
+[[place-vrystwald|Vristwald]]{lang="varo"} is a forest of spruce, birch and slow brown rivers. About half a million [[lore-varokhiclt|Varokh]]{lang="varo"} live in villages behind timber palisades. Most villages have 200 to 500 people. [Waldburg]{lang="varo"} has 800 residents even before the traders arrive.
 
 ## A Character from Here {#a-character-from-here}
 
 **At the landing.** Your mother taught you to judge a pelt by blowing into the fur to see the roots. Your sister wants to take the bales downriver. How much grain must she bring back to see the house through winter?
 
-**From [[place-velanthrgn|Velanthia]].** You steer a grain boat for a merchant. A woman at [[place-grimholt|Grimholt]] offers you her roof. What can you promise her about the conduct of your crew?
+**From [[place-velanthrgn|Velanthia]].** You steer a grain boat for a merchant. A woman at [[place-grimholt|Grimholt]]{lang="varo"} offers you her roof. What can you promise her about the conduct of your crew?
 
 Choose your place among [[affiliation-vrystwldtrbs|the village households and offices]]. Jump to [travel and manners](#before-you-go) or [the directory](#everything-in-vrystwald).
 
@@ -49,91 +49,95 @@ Who decides
 : Three elders share power in each village. Take a debt to the Other Chief, a threat to the War Chief and a question about sacred ground to the Shaman.
 
 Where to start
-: Grimholt for the fur trade, Waldburg for its seasonal market and [[place-frithhaven|Frithhaven]] for a truce along the Velanthian shore.
+: [Grimholt]{lang="varo"} for the fur trade, [Waldburg]{lang="varo"} for its seasonal market and [[place-frithhaven|Frithhaven]]{lang="varo"} for a truce along the Velanthian shore.
 
 The year
 : In summer take a boat. In deep winter the frozen [[place-vrystwldrvrs|rivers]] carry sleds and war bands. The spring thaw stops travel on foot and by boat.
 
 ## Before You Go {#before-you-go}
 
-**Greetings.** Say _Frithra ter thri_ for hello. A host says _Komwe inwe_ to welcome you. Give thanks with _Wi thregra thri_. The reply is _Mi hemla_.
+**Greetings.** Say [Frithra ter thri]{lang="varo"} for hello. A host says [Komwe inwe]{lang="varo"} to welcome you. Give thanks with [Wi thregra thri]{lang="varo"}. The reply is [Mi hemla]{lang="varo"}.
 
-**Names.** At market give your full name. In [[being-athlwvthrnd|Athalwa ira Vithrúnd wur Eichengrund]], _ira_ introduces the kindred and _wur_ the village. Say Varokh _VAH-rohk_. See [[skill-varokhlng|the language guide]], [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
+**Names.** At market give your full name. In [[being-athlwvthrnd|Athalwa ira Vithrúnd wur Eichengrund]]{lang="varo"}, [ira]{lang="varo"} introduces the kindred and [wur]{lang="varo"} the village. Say [Varokh]{lang="varo"} (VAH-rohk). See [[skill-varokhlng|the language guide]], [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
 
-**Food and shelter.** A host answers for you under that roof. At Waldburg ask for the hall of [[being-vthrblthlm|Vethar ira Balthhelm wur Waldburg]]. Grimholt has lodging houses and taverns on the wharves. Agree on goods or credit before you unload. Leave Vilérian paper at home.
+**Food and shelter.** A host answers for you under that roof. At [Waldburg]{lang="varo"} ask for the hall of [[being-vthrblthlm|Vethar ira Balthhelm wur Waldburg]]{lang="varo"}. [Grimholt]{lang="varo"} has lodging houses and taverns on the wharves. Agree on goods or credit before you unload. Leave Vilérian paper at home.
 
-**A debt before witnesses.** Each knot in a family's feud-cord stands for blood owed. Bring the agreed payment before witnesses and the family can untie the knot. The Skathár keeps the count in memory. There is no written deed to take home.
+**A debt before witnesses.** Each knot in a family's feud-cord stands for blood owed. Bring the agreed payment before witnesses and the family can untie the knot. The [Skathár]{lang="varo"} keeps the count in memory. There is no written deed to take home.
+
+At the start of [grema]{lang="varo"}, deep winter, the villagers of [Mahnreth]{lang="varo"} sing over [[place-mahnhrom|Mahnhrum]]{lang="varo"}, a mound that holds grave goods but no bodies. In The [[lore-varokhiclt|Mahnreth]]{lang="varo"} Lament they ask the people the [Grukar]{lang="varo"} took,
+
+> Where will you go, with no ground on you?
 
 ## Choose a River
 
-Vristwald falls into five reaches, each named for the country it faces. None of them is a government.
+[Vristwald]{lang="varo"} falls into five reaches, each named for the country it faces. None of them is a government.
 
-- [[place-falkhaven|Falkhaven]] faces the western shore and the Nordmal frontier. At [[place-falkensten|Falkenstein]], a hill fort that commands the easiest crossing for leagues, Nordmal expeditions and Varokh counter-raids have met more than once.
-- [[place-edriwald|Edriwald]] turns around the bay toward [[place-elavendre|Élavendre]], where fishing villages share their landings season by season.
-- [[place-thornwald|Thornwald]] meets Velanthia, the most permeable border in the region. At [[place-thornhaven|Thornhaven]] the villagers look as much like Velanthian river-folk as their own kin, and at [[place-frithhaven|Frithhaven]] the Other Chief keeps a truce at the water with children of both sides in her household as surety.
-- [[place-skathwald|Skathwald]] lies where [[lore-grukarfolk|Grukar]] nests grow thicker toward [[place-grkrhlmrgn|Grukarholm]]. Its villages watch their paths through every season and are the poorest and most embattled in the forest.
-- [[place-vandstein|Vandstein]] faces the southern highlands toward Viléria, where overgrown imperial forts tempt treasure-hunters and the pass scouts serve no foreign claimant.
+- [[place-falkhaven|Falkhaven]]{lang="varo"} faces the western shore and the Nordmal frontier. At [[place-falkensten|Falkenstein]]{lang="varo"}, a hill fort that commands the easiest crossing for leagues, Nordmal expeditions and [Varokh]{lang="varo"} counter-raids have met more than once.
+- [[place-edriwald|Edriwald]]{lang="varo"} turns around the bay toward [[place-elavendre|Élavendre]]{lang="elav"}, where fishing villages share their landings season by season.
+- [[place-thornwald|Thornwald]]{lang="varo"} meets Velanthia, the most permeable border in the region. At [[place-thornhaven|Thornhaven]]{lang="varo"} the villagers look as much like Velanthian river-folk as their own kin, and at [[place-frithhaven|Frithhaven]]{lang="varo"} the Other Chief keeps a truce at the water with children of both sides in her household as surety.
+- [[place-skathwald|Skathwald]]{lang="varo"} lies where [[lore-grukarfolk|Grukar]]{lang="varo"} nests grow thicker toward [[place-grkrhlmrgn|Grukarholm]]. Its villages watch their paths through every season and are the poorest and most embattled in the forest.
+- [[place-vandstein|Vandstein]]{lang="varo"} faces the southern highlands toward Viléria, where overgrown imperial forts tempt treasure-hunters and the pass scouts serve no foreign claimant.
 
-At the center of the forest stands [[place-vethwald|Vethwald]], the Deepwood, where the canopy lets in little light even at midsummer. [[place-dunkelwald|Dunkelwald]] keeps the oldest rites there under its Shaman, and [[place-eichengrnd|Eichengrund]] follows a woman War Chief whose visions some call blessed and some call demonic. Along the rivers, [[place-grimholt|Grimholt]] trades furs down and grain up, and [[place-waldburg|Waldburg]], at 800 people the largest gathering in the forest, holds a seasonal market at its crossing. Its market peace, kept by the _Frithmund_, rests on one plain rule: a killing at the market is answered at once by every tribe present.
+At the center of the forest stands [[place-vethwald|Vethwald]]{lang="varo"}, the Deepwood, where the canopy lets in little light even at midsummer. [[place-dunkelwald|Dunkelwald]]{lang="varo"} keeps the oldest rites there under its Shaman, and [[place-eichengrnd|Eichengrund]]{lang="varo"} follows a woman War Chief whose visions some call blessed and some call demonic. Along the rivers, [[place-grimholt|Grimholt]]{lang="varo"} trades furs down and grain up, and [[place-waldburg|Waldburg]]{lang="varo"}, at 800 people the largest gathering in the forest, holds a seasonal market at its crossing. Its market peace, kept by the [Frithmund]{lang="varo"}, rests on one plain rule: a killing at the market is answered at once by every tribe present.
 
 ## Three Seats, No Throne
 
-Each of the three village elders is a [[lore-frodradrnk|Frodrád]]. Together they form the council, with one vote apiece. Which seat holds the most influence varies from village to village. At Grimholt the Other Chief has the strongest voice because the landing depends on honest accounts. In [[place-dunkelwald|Dunkelwald]] the Shaman keeps the oldest rites.
+Each of the three village elders is a [[lore-frodradrnk|Frodrád]]{lang="varo"}. Together they form the council, with one vote apiece. Which seat holds the most influence varies from village to village. At [Grimholt]{lang="varo"} the Other Chief has the strongest voice because the landing depends on honest accounts. In [[place-dunkelwald|Dunkelwald]]{lang="varo"} the Shaman keeps the oldest rites.
 
-The Weskár (Shaman) chooses and trains an apprentice. Band leaders compete for the War Chief's seat by their deeds. The village chooses an Other Chief from the assistants who have proved themselves hearing matters of trade, custom and inheritance. A village can withdraw support from any elder.
+The [Weskár]{lang="varo"} (Shaman) chooses and trains an apprentice. Band leaders compete for the War Chief's seat by their deeds. The village chooses an Other Chief from the assistants who have proved themselves hearing matters of trade, custom and inheritance. A village can withdraw support from any elder.
 
-Below the seats runs a ladder of standing. A Druthmund is a full member of a kindred, holding a true name earned at eth-kethrun, the rite of adulthood, through a deed of significance. A Hrodthúl has earned a position of responsibility, such as a Shaman's apprentice or a hunting-band leader. An Edrimund is free and sheltered by a household not of their blood, without a voice at the moot. An Othmund is enslaved and answers to the _othris_, the mistress of the house. At the bottom stands the Vristrith, cast out by their own kin and claimed by nobody, owed neither shelter nor vengeance.
+Below the seats runs a ladder of standing. A [Druthmund]{lang="varo"} is a full member of a kindred, holding a true name earned at [eth-kethrun]{lang="varo"}, the rite of adulthood, through a deed of significance. A [Hrodthúl]{lang="varo"} has earned a position of responsibility, such as a Shaman's apprentice or a hunting-band leader. An [Edrimund]{lang="varo"} is free and sheltered by a household not of their blood, without a voice at the moot. An [Othmund]{lang="varo"} is enslaved and answers to the mistress of the house. At the bottom stands the [Vristrith]{lang="varo"}, cast out by their own kin and claimed by nobody, owed neither shelter nor vengeance.
 
 Only imminent danger lets several villages' elders meet, acclaim a common War Chief and call a muster, and that command ends with the response. The brief unity has broken more than one Vilérian legion without leaving a government behind it.
 
 ## Who Trades, Who Fights
 
-The work divides three ways, and a stranger meets all three on the first day. Slaves do the labor: they tend stock, haul wood and water and work the fields. Men train for war as their whole occupation, from boyhood. Women run everything else: the traplines and the fur trade from end to end, the boats and the _morth_, the landings where they put in, the stores and the household, the prices and the languages of trade.
+The work divides three ways, and a stranger meets all three on the first day. Slaves do the labor: they tend stock, haul wood and water and work the fields. Men train for war as their whole occupation, from boyhood. Women run everything else: the traplines and the fur trade from end to end, the boats and the landings where they put in, the stores and the household, the prices and the languages of trade.
 
-So a foreigner who comes to trade deals only with women. They have been down the rivers, know what a _skurn_, a pelt prepared for market, fetches in three markets, and speak enough of two or three tongues to know when they are lied to. A foreigner who comes to fight meets men who have mostly never left the forest. No chief bargains at a landing.
+So a foreigner who comes to trade deals only with women. They have been down the rivers, know what a prepared pelt fetches at three different landings, and speak enough of two or three tongues to know when they are lied to. A foreigner who comes to fight meets men who have mostly never left the forest. No chief bargains at a landing.
 
-Furs are the great export, with amber, wax, honey, hides, tallow, timber and river fish behind them, and slaves. People taken on the Velanthian frontier or off raided coasts go down the rivers to Nordmal buyers and eastern traders, and Vristwald is a conduit for them more than a destination. A tribe pays _hova_, ransom, for its own captives as a matter of course, and Nordlanders are usually ransomed too; a captive from a southern coast seldom has kin within reach to pay, and stays as household labor. [[lore-vylrncrncy|Vilérian coin]] is the money where money is used at all, though no Vilérian paper is honored; most dealing runs through [[lore-bartercnmy|the Barter Economy]] and [[lore-kinhalcrdt|Kin and Hall Credit]].
+Furs are the great export, with amber, wax, honey, hides, tallow, timber and river fish behind them, and slaves. People taken on the Velanthian frontier or off raided coasts go down the rivers to Nordmal buyers and eastern traders, and [Vristwald]{lang="varo"} is a conduit for them more than a destination. A tribe pays [hova]{lang="varo"}, ransom, for its own captives as a matter of course, and Nordlanders are usually ransomed too; a captive from a southern coast seldom has kin within reach to pay, and stays as household labor. [[lore-vylrncrncy|Vilérian coin]] is the money where money is used at all, though no Vilérian paper is honored; most dealing runs through [[lore-bartercnmy|the Barter Economy]] and [[lore-kinhalcrdt|Kin and Hall Credit]].
 
 ## Keeping Faith
 
 A warrior brings companions home. A household mistress keeps the winter stores. A Shaman refuses a dangerous question. A retreat brings no disgrace unless you abandon someone you promised to protect.
 
-- **An oath before a war-band is the strongest bond the Varokh know.** Nothing written replaces it, because nothing is written; Varokhi has no script. Breaking such an oath is the commonest road to Vristrith standing.
+- **An oath before a war-band is the strongest bond the [Varokh]{lang="varo"} know.** Nothing written replaces it, because nothing is written; [Varokhi]{lang="varo"} has no script. Breaking such an oath is the commonest road to [Vristrith]{lang="varo"} standing.
 - **Do not take from a protected grove** without the Shaman's consent, and never disturb a clan mound or its grave goods.
 - **Do not hunt the village's totem animal** without the Shaman's approval and the rite that protects the hunter.
 
 ## The Forest Is the Temple
 
-The Varokh have no gods, no temples and no priesthood. Each village keeps one wesk, its totem spirit, and its Weskár tends the rites at the sacred grove and the oldest trees. The _wesketh_ binds a person or a village to that spirit; an _eldwesk_ is an ancestor addressed through it. Some people also carry a personal totem suited to their temper, beside the village's and never in its place. The [[lore-sturgeonttm|sturgeon]], the [[lore-boarttm|boar]] and dozens of other animals each mean something particular about the people who follow them. A foreign god may come home with a captive, a spouse or a returning traveler, but it gets no place beside the totem.
+The [Varokh]{lang="varo"} have no gods, no temples and no priesthood. Each village keeps one [wesk]{lang="varo"}, its totem spirit, and its [Weskár]{lang="varo"} tends the rites at the sacred grove and the oldest trees. The [wesketh]{lang="varo"} binds a person or a village to that spirit; an [eldwesk]{lang="varo"} is an ancestor addressed through it. Some people also carry a personal totem suited to their temper, beside the village's and never in its place. The [[lore-sturgeonttm|sturgeon]], the [[lore-boarttm|boar]] and dozens of other animals each mean something particular about the people who follow them. A foreign god may come home with a captive, a spouse or a returning traveler, but it gets no place beside the totem.
 
-The Varokh believe the dead go into the spirit world to be with their clan's wesk, and over generations they merge into the land itself. The ancestors judge there, and those they banish wander among hungry things that hunt the weak; the living do not know the grounds of that judgment. Most of the dead go into sacred ground with useful goods, warriors are often burned with their weapons, and the most revered lie in a _hrum_, a mound holding generations of a kindred's dead.
+The [Varokh]{lang="varo"} believe the dead go into the spirit world to be with their clan's [wesk]{lang="varo"}, and over generations they merge into the land itself. The ancestors judge there, and those they banish wander among hungry things that hunt the weak; the living do not know the grounds of that judgment. Most of the dead go into sacred ground with useful goods, warriors are often burned with their weapons, and the most revered lie in a [hrum]{lang="varo"}, a mound holding generations of a kindred's dead.
 
-In trance the Shaman travels among the spirits and may speak with the dead, within strict limits. A Shaman may **never** ask the dead about the future, about the spirit world beyond generalities, about combat or revenge, or about anyone banished. A warrior who wants an ancestor's counsel for a vendetta, or a merchant who wants a dead father's forecast, will not get it from a Shaman who keeps faith. Herbalism, reading signs in the forest and communion with forest spirits are the rest of Varokh magic. The [[affiliation-ordoarcanis|Thordimalon]] has tried to extend its reach here and been rebuffed every time.
+In trance the Shaman travels among the spirits and may speak with the dead, within strict limits. A Shaman may **never** ask the dead about the future, about the spirit world beyond generalities, about combat or revenge, or about anyone banished. A warrior who wants an ancestor's counsel for a vendetta, or a merchant who wants a dead father's forecast, will not get it from a Shaman who keeps faith. Herbalism, reading signs in the forest and communion with forest spirits are the rest of [Varokh]{lang="varo"} magic. The [[affiliation-ordoarcanis|Thordimalon]]{lang="vyl"} has tried to extend its reach here and been rebuffed every time.
 
-The year turns at the seasons with rites of its own. [Weskskald]{.name data-type="lore/gathering"}, the Totem Reciter, is a deep-winter evening when each household recites its _eldskorn_, the tally of its dead, name by name. [Weskmund]{.name data-type="lore/gathering"}, the Totem Protection, is a late-summer day spent tending sacred ground. A child is named and introduced to the clan at three months, earns a true name at eth-kethrun, and goes to the grave with the Shaman guiding the rite.
+The year turns at the seasons with rites of its own. [Weskskald]{.name data-type="lore/gathering" lang="varo"}, the Totem Reciter, is a deep-winter evening when each household recites its [eldskorn]{lang="varo"}, the tally of its dead, name by name. [Weskmund]{.name data-type="lore/gathering" lang="varo"}, the Totem Protection, is a late-summer day spent tending sacred ground. A child is named and introduced to the clan at three months, earns a true name at [eth-kethrun]{lang="varo"}, and goes to the grave with the Shaman guiding the rite.
 
 ## What the Reciters Keep
 
 Nothing in the forest is written, so its learning is what its reciters hold word for word. These works are heard most often, and their lines turn up in ordinary talk:
 
-- [[lore-giantslayers|The Lay of the Giant Slayers]] tells how the people came out of the east to a wood the giants held. At Waldburg under the market peace, a Deepwood reciter answers the lay with another account. The people came out of the oaks.
+- [[lore-giantslayers|The Lay of the Giant Slayers]] tells how the people came out of the east to a wood the giants held. At [Waldburg]{lang="varo"} under the market peace, a Deepwood reciter answers the lay with another account. The people came out of the oaks.
 - [[lore-feudcord|The Lay of the Feud-Cord]] is recited before the three seats when a kindred means to refuse a settlement, and its three winters of killing over one refused price are the case for restitution over feud.
-- [[lore-oakwardens|The Tally of the Oak Wardens]] is the roll the Eichthúl clan recites at the deep-winter gathering called Weskskald. It includes the dead beneath the Nordheim posts at [[place-hrindstead|Hrindstead]].
-- At the start of _grema_, deep winter, the village of Mahnreth raises The Mahnreth Lament for the people the Grukar took. The villagers sing over [[place-mahnhrom|Mahnhrum]], a mound that holds grave goods but no bodies. It is the only lament they repeat word for word each year.
-- [[lore-dunkelcharms|The Dunkelwald Charms]] are the household charms a Deepwood mistress teaches her daughter in deep winter, from a broken bone to the price of taking from the wood.
-- [[lore-youngestson|The Youngest Son's Telling]] is a Skathwald hearth tale of a feud-payment carried over the river ice, and it teaches what a witnessed count is worth.
+- [[lore-oakwardens|The Tally of the Oak Wardens]] is the roll the [Eichthúl]{lang="varo"} clan recites at the deep-winter gathering called [Weskskald]{lang="varo"}. It includes the dead beneath the [nordheim]{lang="nord"} posts at [[place-hrindstead|Hrindstead]].
+- The [Mahnreth]{lang="varo"} Lament is the only lament the villagers repeat word for word each year.
+- The [[lore-dunkelcharms|Dunkelwald]]{lang="varo"} Charms are the household charms a Deepwood mistress teaches her daughter in deep winter, from a broken bone to the price of taking from the wood.
+- [[lore-youngestson|The Youngest Son's Telling]] is a [Skathwald]{lang="varo"} hearth tale of a feud-payment carried over the river ice, and it teaches what a witnessed count is worth.
 
 ## Neighbors and Dangers
 
-The Grukar are the enemy no oath, hospitality or ransom reaches. A nest makes terms only through its Sha and keeps them only while they pay it. The Varokh kill a Sha on sight. There is no ransom between them. The Grukar eat the Varokh they take. In [[lore-varokhiclt|Varokhi tradition]], the refrain of The Mahnreth Lament asks the taken, [Where will you go, with no ground on you?]{.verse} Every Grukar colony answers to its own spawner, so what comes out of their country is an endless scatter of small raids, and a colony that outgrows its ground can wake deep in Vristwald's own forest.
+The [Grukar]{lang="varo"} are the enemy no oath, hospitality or ransom reaches. A nest makes terms only through its Sha and keeps them only while they pay it. The [Varokh]{lang="varo"} kill a Sha on sight. There is no ransom between them. The [Grukar]{lang="varo"} eat the [Varokh]{lang="varo"} they take. Every [Grukar]{lang="varo"} colony answers to its own spawner, so what comes out of their country is an endless scatter of small raids, and a colony that outgrows its ground can wake deep in [Vristwald]{lang="varo"}'s own forest.
 
-The people of the [[place-nrdlndsrgn|Nordlands Region]] to the north and west share Pelwar ancestry, martial values and a good deal of custom with the Varokh, and the two peoples trade, intermarry and raid each other in turn. Twelve years ago Nordmal settlers planted hall-posts at [[place-hrindstead|Hrindstead]] in a grove the [Eichthúl]{.name data-type="affiliation/lineage"} clan claims, and the Eichthúl burned the first stockade. The oaks remain a claim neither people can give up; the [[lore-nrdhmhstry|Nordheim histories]] tell the Nordmal side.
+The people of the [[place-nrdlndsrgn|Nordlands Region]] to the north and west share Pelwar ancestry, martial values and a good deal of custom with the [Varokh]{lang="varo"}, and the two peoples trade, intermarry and raid each other in turn. Twelve years ago Nordmal settlers planted hall-posts at [[place-hrindstead|Hrindstead]] in a grove the [Eichthúl]{.name data-type="affiliation/lineage" lang="varo"} clan claims, and the [Eichthúl]{lang="varo"} burned the first stockade. The oaks remain a claim neither people can give up; the [[lore-nrdhmhstry|nordheim]]{lang="nord"} histories tell the Nordmal side.
 
-To the south, the Vilérian [[affiliation-provncmktr|province of Moktur]] counts Vristwald its most persistent military problem. Varokh raid south for cattle, weapons and slaves, and the ruins of old Vilérian forward posts stand in the southern woods, picked over by generations of treasure-hunters. To the east, Velanthian river-princes find the frontier villages useful auxiliaries and unreliable subjects in about equal measure, and Varokh war-bands hire out to them.
+To the south, the Vilérian province of [[affiliation-provncmktr|Moktur]]{lang="vyl"} counts [Vristwald]{lang="varo"} its most persistent military problem. [Varokh]{lang="varo"} raid south for cattle, weapons and slaves, and the ruins of old Vilérian forward posts stand in the southern woods, picked over by generations of treasure-hunters. To the east, Velanthian river-princes find the frontier villages useful auxiliaries and unreliable subjects in about equal measure, and [Varokh]{lang="varo"} war-bands hire out to them.
 
 ## People to Meet
 
-At Eichengrund meet [[being-thrnkbldtscbr|Thornak Bludtusk Barsk]], a hunter bonded to the boar, and Athalwa, acclaimed War Chief by her band. At Frithhaven people admire [[being-sndwrhldvth|Sundwira ira Hildvith wur Frithhaven]] for the care she gives the horses their livelihoods depend on.
+At [Eichengrund]{lang="varo"} meet [[being-thrnkbldtscbr|Thornak Bludtusk Barsk]]{lang="varo"}, a hunter bonded to the boar, and [Athalwa]{lang="varo"}, acclaimed War Chief by her band. At [Frithhaven]{lang="varo"} people admire [[being-sndwrhldvth|Sundwira ira Hildvith wur Frithhaven]]{lang="varo"} for the care she gives the horses their livelihoods depend on.
 
 ## Glossary {#glossary}
 
@@ -149,19 +153,19 @@ See the [[lore-varokhiclt#glossary|cultural glossary]] and the [[skill-varokhlng
 
 - [[place-vrystwald|The region]] for the forest, its villages, its trade and its neighbors
 - [[lore-varokhiclt|The culture]] for keeping faith, the dead, the household and what a person owes
-- [[affiliation-vrystwldtrbs|The Vristwald Tribes]] for the three seats, the ladder of standing and the offices
+- The [[affiliation-vrystwldtrbs|Vristwald]]{lang="varo"} Tribes for the three seats, the ladder of standing and the offices
 - [[skill-varokhlng|The language]] for names, true names and the words the reciters keep
-- [[place-vrystwldrvrs|The rivers]], [[place-waldburg|Waldburg]] and [[place-grimholt|Grimholt]] for the trade
+- [[place-vrystwldrvrs|The rivers]], [[place-waldburg|Waldburg]]{lang="varo"} and [[place-grimholt|Grimholt]]{lang="varo"} for the trade
 
-**For the Game Master** · [[doc-vrystwaldgm|Vristwald (GM)]]
+**For the Game Master** · [[doc-vrystwaldgm|Vristwald]]{lang="varo"} (GM)
 
-## Everything in Vristwald {#everything-in-vrystwald}
+## Everything in [Vristwald]{lang="varo"} {#everything-in-vrystwald}
 
 [Polities](#vrystwald-polities) · [Cultures and peoples](#vrystwald-cultures) · [Regions](#vrystwald-regions) · [Villages](#vrystwald-villages) · [Sites and features](#vrystwald-sites) · [Organizations and lineages](#vrystwald-groups) · [People](#vrystwald-people)
 
 ### Polities {#vrystwald-polities}
 
-The Varokh villages are bound to no common seat. Each one is governed by its own three-seat council.
+The [Varokh]{lang="varo"} villages are bound to no common seat. Each one is governed by its own three-seat council.
 
 ```sql
 WITH RECURSIVE edges(parent, addr) AS (

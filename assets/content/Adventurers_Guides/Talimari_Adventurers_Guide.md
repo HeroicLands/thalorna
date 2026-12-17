@@ -108,7 +108,7 @@ Fathers and elders tend the hatchlings in the shallows for a year. At the next g
 
 **Sending goods or news?** River bands carry goods between the lake and sea for a toll. For a short message tie a count, a mark and a direction into a cord. A [[being-crddrtr|Cord Darter]] takes it home to the band that raised it. For a reply you need a second animal raised by your own family.
 
-**Heading offshore?** Ocean bands follow the shoals. Around [[place-klhrcntnnt|Kalihara]]{lang="kali"} ask a pilot where the reef channels run this year. Far out at sea look for the canoes of the [[lore-seloweclt|Selowe]]{lang="selw"}. For a great gathering on the southern shore of the Vilérian Sea, visit the Delta [[affiliation-deltaselatu|Selatu]]{lang="khel"} in spring.
+**Heading offshore?** Ocean bands follow the shoals. Around [[place-klhrcntnnt|kalihara]]{lang="kali"} ask a pilot where the reef channels run this year. Far out at sea look for the canoes of the [[lore-seloweclt|selowe]]{lang="selw"}. For a great gathering on the southern shore of the Vilérian Sea, visit the Delta [[affiliation-deltaselatu|selatu]]{lang="khel"} in spring.
 
 ## Before You Go {#before-you-go}
 
@@ -167,7 +167,7 @@ Families and pilots
 : See [[lore-talimariclt|life in a band]], [[lore-flktalimari|the people of the water]], the [[being-talimari|Talimari]]{lang="valt"} and the [[being-talimariwar|warrior]]. For the pilots' home see [[place-vylarismths|the Mouths]] and [[place-aelissium|Elissara]]{lang="vyl"}.
 
 Fresh water and salt
-: Find Lake [[place-eilissa|Eilìssa]]{lang="aelw"}, the [[place-vylarisrvr|River Vilaris]], the Delta [[affiliation-deltaselatu|Selatu]]{lang="khel"}, [[place-klhrcntnnt|Kalihara]]{lang="kali"} and the [[lore-seloweclt|Selowe]]{lang="selw"}.
+: Find Lake [[place-eilissa|Eilìssa]]{lang="aelw"}, the [[place-vylarisrvr|River Vilaris]], the Delta [[affiliation-deltaselatu|selatu]]{lang="khel"}, [[place-klhrcntnnt|kalihara]]{lang="kali"} and the [[lore-seloweclt|selowe]]{lang="selw"}.
 
 Animals on the move
 : The guide to [[lore-tlmrrounds|rounds and transport]] covers the [[being-hlray|Haul Ray]], [[being-rvrhlr|River Hauler]], [[being-prtgcrb|Portage Crab]], [[being-searnr|Sea Runner]] and [[being-crddrtr|Cord Darter]].

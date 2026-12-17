@@ -28,19 +28,46 @@ data: {packFolder: adventurersguides, culture: tarvenanclt}
 >
 > The captain had come to the boys joining the company that morning. His father took his hand away.
 
-_From [[lore-thresholdroll|The Roll at the Thresholds]] and [[lore-tarvenanclt|the customs of the companies]]._
+From [[lore-tarvenanclt|the customs of the companies]].
 
 The company struck a man's name from its roll. As long as anyone who marched with him lives, the captain leaves a silence where the name belongs. The dead get an answer. A man who loses his place in the company can live to hear the silence himself.
 
-In [[place-tarvenirgn|Tarvénia]] a captain who breaks a contract can cost everyone in the company their next job. **You owe exactly what you swore at the stone.** A lord who asks for more has no claim on you.
+In [[place-tarvenirgn|Tarvénia]]{lang="tarv"} a captain who breaks a contract can cost everyone in the company their next job. **You owe exactly what you swore at the stone.** A lord who asks for more has no claim on you.
+
+At the oath stone the captain calls the company to answer in [[lore-thresholdroll#roll|The Roll at the Thresholds]].
+
+: Before the first name
+
+::: {.verse form=litany lang=en work=company}
+THE CAPTAIN/
+This is the roll. I carry it./
+Who marched with me this year, and is here, say here./
+Who marched with me this year, and is not here, his companion says it./
+Who was struck, nobody says./
+THE COMPANY/
+Call it.
+:::
+
+::: {.verse form=litany lang=tarv enc=tarvsemaronenc work=company}
+[Thrumar]{.speaker}/
+Denon ared therna./
+En lozed zed ir thalve./
+Kedis tarnela valmad dun en/
+ek denos, dokad denos‼/
+Kedis tarnela valmad dun en/
+ek ar denos, holvo dokad./
+Zured, ar urkis dokad./
+[Thramo]{.speaker}/
+Ko kramed therna, thrumar‼
+:::
 
 ## A Character from Here {#a-character-from-here}
 
 **In the valley.** You keep the family accounts while your brother serves abroad. A wounded man who marched beside him for four seasons has come home. He's kin now. Where can you make a place for him?
 
-**At the port.** You came from [[affiliation-cnfdrtntrzlnstts|Taruzel]] to hire crossbowmen for your captain. You can read contracts in two languages. Which promise are you prepared to make in your own name?
+**At the port.** You came from [[affiliation-cnfdrtntrzlnstts|taruzel]]{lang="taru"} to hire crossbowmen for your captain. You can read contracts in two languages. Which promise are you prepared to make in your own name?
 
-For other beginnings see [[lore-tarvenanclt|the households and companies of Tarvénia]]. Jump to [travel and manners](#before-you-go) or [the directory](#everything-in-tarvenirgn).
+For other beginnings see the households and companies of [[lore-tarvenanclt|Tarvénia]]{lang="tarv"}. Jump to [travel and manners](#before-you-go) or [the directory](#everything-in-tarvenirgn).
 
 ## At a Glance {#at-a-glance}
 
@@ -48,13 +75,13 @@ Where and who
 : About three and a half million people live on the southern mainland of [[place-aureldirgn|Aureldia]], between fishing ports, fertile lowlands and mountain valleys.
 
 Who rules
-: The great lords elect a High King at [[place-lezkora|Lezkora]] in [[place-asturath|Asturath]]. Three kingdoms, a free city, a free territory and smaller lordships keep their own customs.
+: The great lords elect a High King at [[place-lezkora|Lezkora]]{lang="tarv"} in [[place-asturath|Asturath]]{lang="tarv"}. Three kingdoms, a free city, a free territory and smaller lordships keep their own customs.
 
 Where to start
-: [[place-valthari|Valthari]] for shipping and hire, [[place-olvestria|Ólvestra]] for disputed oaths, [[place-polthamis|Polthamis]] to study law and the sword.
+: [[place-valthari|Valthari]]{lang="tarv"} for shipping and hire, [[place-olvestria|Ólvestra]]{lang="tarv"} for disputed oaths, [[place-polthamis|Polthamis]]{lang="tarv"} to study law and the sword.
 
 Speech and worship
-: People speak [[skill-tarvenlng|Tarveni]]. The [[affiliation-ardavon|Faith of Árdavon]] guards gates and oaths. Each village keeps its own festival dates.
+: People speak [[skill-tarvenlng|Tarveni]]{lang="tarv"}. The [[affiliation-ardavon|Faith of Árdavon]] guards gates and oaths. Each village keeps its own festival dates.
 
 ## What You Meet First
 
@@ -62,42 +89,42 @@ A boy guarding a flock learns the sling. A second son can earn a good living abr
 
 Back home a woman can manage the holdings, keep the accounts and hold the contracts for years. In the free city and the free territory she can hold office. A household makes room for cousins, foster children and veterans. If a man comes home wounded, the company's surgeon closes the wound. His comrades' families can give him a place to live.
 
-Consider [[being-atsekavolke|Átseka Volkemis]] of [[place-enthara|Enthara]]. She has run the town for six years while her husband serves abroad. Imagine agreeing how long the next contract should run when one of you wants another season and the other wants help at home.
+Consider [[being-atsekavolke|Átseka Volkemis]]{lang="tarv"} of [[place-enthara|Enthara]]{lang="tarv"}. She has run the town for six years while her husband serves abroad. Imagine agreeing how long the next contract should run when one of you wants another season and the other wants help at home.
 
 At the turning of the year married couples renew their vows and merchants renew their contracts. At the company's stone the village priest hears the roll in silence. Only after the company repeats the contract does the priest speak the god's name over it.
 
 ## Before You Go {#before-you-go}
 
-**Greetings.** Say _Dadro nardelon_ for hello. A host says _Dadro lokandon_ to welcome you. Give thanks with _En membrad orhena_. The reply is _Denon ared ar nezora_.
+**Greetings.** Say [Dadro nardelon]{lang="tarv"} for hello. A host says [Dadro lokandon]{lang="tarv"} to welcome you. Give thanks with [En membrad orhena]{lang="tarv"}. The reply is [Denon ared ar nezora]{lang="tarv"}.
 
-**Names.** Give your name and home valley. A company can give you a name you earn in service. Women often keep their birth names after marriage. Say Valthari _vahl-THAH-ree_. See [[skill-tarvenlng|the language guide]], [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
+**Names.** Give your name and home valley. A company can give you a name you earn in service. Women often keep their birth names after marriage. Say [Valthari]{lang="tarv"} (vahl-THAH-ree). See [[skill-tarvenlng|the language guide]], [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
 
 **An insult in public.** Answer before the same witnesses. Match your response to the insult and stop short of killing. A claim over a broken oath can go to the [[affiliation-ordrsldwrd|Order of the Sealed Word]] if the civil court can't reach the offender.
 
 **Illness and magic.** Ask the village wise-woman about herbs or go to the priest. Both answer to their neighbors. A stranger claiming the authority of the [[affiliation-ordoarcanis|Arcane Order]] meets much more suspicion.
 
-**Pay and lodging.** Tarvénia uses [[lore-vylrncrncy|Vilérian money]]. Eight Bits make one Ardin and 160 Ardin make a Solden. As a guide, a common inn meal costs 4–8 Bits at Vilérian rates. Common labor pays 4–8 Bits a day. A night's lodging at the same inn costs 8–16 Bits. Ask about a place in camp if you serve with a company.
+**Pay and lodging.** [Tarvénia]{lang="tarv"} uses [[lore-vylrncrncy|Vilérian money]]. Eight Bits make one [Ardin]{lang="vyl"} and 160 [Ardin]{lang="vyl"} make a [Solden]{lang="vyl"}. As a guide, a common inn meal costs 4–8 Bits at Vilérian rates. Common labor pays 4–8 Bits a day. A night's lodging at the same inn costs 8–16 Bits. Ask about a place in camp if you serve with a company.
 
 ## Where to Go
 
-**For a berth.** Valthari bought a charter from the High King. Its [[affiliation-consejarath|Konsezarath]], a council of merchant houses, governs the port. For fishing, head for the foggy west coast of [[affiliation-kngdmglvrn|Galvaren]]. The curing houses of [[place-durvolka|Durvolka]] need salt from [[place-threskon|Threskon]].
+**For a berth.** [Valthari]{lang="tarv"} bought a charter from the High King. Its [[affiliation-consejarath|Konsezarath]]{lang="tarv"}, a council of merchant houses, governs the port. For fishing, head for the foggy west coast of [[affiliation-kngdmglvrn|Galvaren]]{lang="tarv"}. The curing houses of [[place-durvolka|Durvolka]]{lang="tarv"} need salt from [[place-threskon|Threskon]]{lang="tarv"}.
 
-**For a hearing.** The [[affiliation-twinbldrdr|Twinblade Order]] guards the [[place-twingate|Twin Gate]] of Ólvestra, a city of moneylenders. Inside, the Order of the Sealed Word records disputed oaths. The [[affiliation-ordershnvw|Order of the Ashen Vow]] has its largest cell here. At Polthamis the [[place-grttmplrdvn|Great Temple of Árdavon]] trains priests in both law and swordsmanship.
+**For a hearing.** The [[affiliation-twinbldrdr|Twinblade Order]] guards the [[place-twingate|Twin Gate]] of [Ólvestra]{lang="tarv"}, a city of moneylenders. Inside, the Order of the Sealed Word records disputed oaths. The [[affiliation-ordershnvw|Order of the Ashen Vow]] has its largest cell here. At [Polthamis]{lang="tarv"} the [[place-grttmplrdvn|Great Temple of Árdavon]] trains priests in both law and swordsmanship.
 
-**For the high country.** The farms of [[affiliation-kingdmlnrk|Lyenrik]] lie below the passes. In the [[affiliation-frtrtryskrth|Free Territory of Eskarath]] ask about local law at [[place-ibotsain|Ibotsain]] before crossing [[place-leparrun|Leparrun]].
+**For the high country.** The farms of [[affiliation-kingdmlnrk|Lyenrik]]{lang="tarv"} lie below the passes. In the Free Territory of [[affiliation-frtrtryskrth|Eskarath]]{lang="tarv"} ask about local law at [[place-ibotsain|Ibotsain]] before crossing [[place-leparrun|Leparrun]].
 
-The western border with [[place-provenzrgn|Provénzia]] is fought over every summer in raid and counter-raid that neither crown calls a war, and the passes close in winter. In the north, the [[place-toravarrange|Toravar Range]] is [[lore-aelendnppl|Áelendan high country]], and a baron who pushes his herds or his loggers up into it can start a small mountain war.
+The western border with [[place-provenzrgn|Provénzia]] is fought over every summer in raid and counter-raid that neither crown calls a war, and the passes close in winter. In the north, the [[place-toravarrange|Toravar Range]] is [[lore-aelendnppl|áelendan]]{lang="aele"} high country, and a baron who pushes his herds or his loggers up into it can start a small mountain war.
 
 ## What the Valleys Sing
 
 A newcomer hears lines from these at the oath stone, at the fire and at the horse fair:
 
-- [[lore-lowerendsong|The Song of the Lower End]] is the long poem Asturath sings after supper of the twelve masterless men who held the Horn Gorge, sung in the voice of the herd boy who carried stone there.
+- [[lore-lowerendsong|The Song of the Lower End]] is the long poem [Asturath]{lang="tarv"} sings after supper of the twelve masterless men who held the Horn Gorge, sung in the voice of the herd boy who carried stone there.
 - [[lore-thresholdroll|The Roll at the Thresholds]] is the muster a crossbow company recites at its oath stone at the turn of the year. Each man answers for himself and for the dead who marched beside him. [Here, and kept.]{.verse}
-- [[lore-motheryesno|The Mother's Yes and No]] is the wise-women's winter tale of the Mother in the caves, and the reason a Tarvenan swears on a stone and not on a book.
+- [[lore-motheryesno|The Mother's Yes and No]] is the wise-women's winter tale of the Mother in the caves, and the reason a [Tarvenan]{lang="tarv"} swears on a stone and not on a book.
 - [[lore-lightatfront|The Light at the Front]] is told only on the night the lanterns are set on the thresholds, of the crossbowman who carried eleven dead men's pay home.
 - [[lore-adepthail|The Adept and the Hail]] is the hill farms' comic tale of the mage who sold a valley a contract against the hail, and was paid exactly what it said.
-- [[lore-fairverses|The Verses of the Thórgila Fair]] are the verse-duel a horse fair sang and its town sings back, from which the fairs of the Thórgila valleys take their measure.
+- The Verses of the [[lore-fairverses|Thórgila]]{lang="tarv"} Fair are the verse-duel a horse fair sang and its town sings back, from which the fairs of the [Thórgila]{lang="tarv"} valleys take their measure.
 
 ## Glossary {#glossary}
 
@@ -111,21 +138,21 @@ See the [[lore-tarvenanclt#glossary|cultural glossary]] and the [[skill-tarvenln
 
 ## Read On {#read-on}
 
-- [[place-tarvenirgn|Tarvénia Region]] and [[affiliation-kingdmtrvn|the Kingdom of Tarvénia]] for the five regions and the High King
+- [[place-tarvenirgn|Tarvénia]]{lang="tarv"} Region and the Kingdom of [[affiliation-kingdmtrvn|Tarvénia]]{lang="tarv"} for the five regions and the High King
 - [[lore-tarvenanclt|The Tarvenans]] for courage as a trade, honor and what a person owes
 - [[affiliation-ordrsldwrd|The Order of the Sealed Word]] and [[affiliation-ardavon|the Faith of Árdavon]] for oaths and their keepers
-- [[affiliation-frctyvlthr|The Free City of Valthari]] and [[affiliation-kngdmstrth|Asturath]] for the coast and the mountains
-- [[skill-tarvenlng|Tarveni]] for the tongue and its names
+- The Free City of [[affiliation-frctyvlthr|Valthari]]{lang="tarv"} and [[affiliation-kngdmstrth|Asturath]]{lang="tarv"} for the coast and the mountains
+- [[skill-tarvenlng|Tarveni]]{lang="tarv"} for the tongue and its names
 
-**For the Game Master** · [[doc-tarveniagm|Tarvénia (GM)]]
+**For the Game Master** · [[doc-tarveniagm|Tarvénia]]{lang="tarv"} (GM)
 
-## Everything in Tarvénia {#everything-in-tarvenirgn}
+## Everything in [Tarvénia]{lang="tarv"} {#everything-in-tarvenirgn}
 
 [Polities](#tarvenirgn-polities) · [Cultures and peoples](#tarvenirgn-cultures) · [Regions](#tarvenirgn-regions) · [Cities and towns](#tarvenirgn-towns) · [Villages](#tarvenirgn-villages) · [Sites, features and routes](#tarvenirgn-sites) · [People](#tarvenirgn-people) · [Orders](#tarvenirgn-orders)
 
 ### Polities {#tarvenirgn-polities}
 
-The Kingdom of Tarvénia, a loose confederation, comes first. The kingdoms, free cities, free territories, temple cities and town councils within it follow.
+The Kingdom of [Tarvénia]{lang="tarv"}, a loose confederation, comes first. The kingdoms, free cities, free territories, temple cities and town councils within it follow.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (

@@ -14,16 +14,16 @@ data: {packFolder: adventurersguides, culture: khazrynclt}
 
 ## Ways In
 
-A party can come down the spur with a caravan to Kethramír, over the Descent to Mernagord, or up from Amradad in an exile house's service. A Tellumi character might be a water-engineer's apprentice in Zargandur's quarter or a Delkoshekh's clerk who reads the old hand. The party might also include a younger child of an exile court who has never seen the city the house claims, or a settler's child from Vahurdash who knows every stretch of the channel.
+A party can come down the spur with a caravan to [kethramír]{lang="telu"}, over the Descent to [mernagord]{lang="telu"}, or up from [amradad]{lang="dunh"} in an exile house's service. A [tellumi]{lang="telu"} character might be a water-engineer's apprentice in [zargandur]{lang="telu"}'s quarter or a [delkoshekh]{lang="telu"}'s clerk who reads the old hand. The party might also include a younger child of an exile court who has never seen the city the house claims, or a settler's child from [vahurdash]{lang="telu"} who knows every stretch of the channel.
 
 At the first gate ask about the party's ties. **Which house did your family serve? Where are its tablets? What do you owe the magistrate, and what do you keep from him?**
 
-Campaigns start well from the record. Hemvanai wants an envoy to carry an offer to Amradad, and the exile houses want to be sure it never arrives. The house of Vahurdash needs the old archive found, and a rival needs it lost. A Tozhirod scholar wants a copy of the banned commentary so he can answer it, and a Delkoshekh in the quarter wants the scholar's answer so she can answer back.
+Campaigns start well from the record. [hemvanai]{lang="telu"} wants an envoy to carry an offer to [amradad]{lang="dunh"}, and the exile houses want to be sure it never arrives. The house of [vahurdash]{lang="telu"} needs the old archive found, and a rival needs it lost. A [tozhirod]{lang="atar"} scholar wants a copy of the banned commentary so he can answer it, and a [delkoshekh]{lang="telu"} in the quarter wants the scholar's answer so she can answer back.
 
 ## Behind the records
 
-The four held cities run on Tellumi hands, and both peoples know it. A party that learns which water-master keeps which unrecorded deed in Shirvan holds the quarter's real wealth; a party that learns who in the quarter reports to the Ozhmarod holds its life. The Hidden Shekhul may be a person or a useful story, and the quarter's faith in him works either way.
+The four held cities run on [tellumi]{lang="telu"} hands, and both peoples know it. A party that learns which water-master keeps which unrecorded deed in [shirvan]{lang="telu"} holds the quarter's real wealth; a party that learns who in the quarter reports to the [ozhmarod]{lang="atar"} holds its life. The Hidden [shekhul]{lang="atar"} may be a person or a useful story, and the quarter's faith in him works either way.
 
 ## The two descents
 
-A house disputing precedence pays climbers to prove its ancestral peak. An exile house wants a passage found in [[place-vurdil|Vurdish]] and a rival wants the search stopped. In the first mile crag lurkers drop on whoever carries the lamp.
+A house disputing precedence pays climbers to prove its ancestral peak. An exile house wants a passage found in [[place-vurdil|vurdish]]{lang="telu"} and a rival wants the search stopped. In the first mile crag lurkers drop on whoever carries the lamp.

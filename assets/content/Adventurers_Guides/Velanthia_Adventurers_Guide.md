@@ -24,33 +24,33 @@ data: {packFolder: adventurersguides, culture: velanthclt}
 >
 > "We get ground," she said. "I hope we get ours."
 
-_From [[lore-velanthclt#the-turn|the turn of the fields]] and [[lore-flkcharvad|Charvad Folk]]._
+From [[lore-velanthclt#the-turn|the turn of the fields]] and [[lore-flkcharvad|Charvad]]{lang="velt"} Folk.
 
 She has a right to land even after her husband's death. **She has no claim to the same strips.** Every seven harvests the villages measure the land again and divide it by the number of mouths each household feeds.
 
-The four blind gliders in the tree are one Charvad person. The caller keeps the count of the harvests and recites the names of the living and the dead. If the monks' books give a different count, the villages follow the caller.
+The four blind gliders in the tree are one [Charvad]{lang="velt"} person. The caller keeps the count of the harvests and recites the names of the living and the dead. If the monks' books give a different count, the villages follow the caller.
 
 ## A Character from Here {#a-character-from-here}
 
 **In a grain village.** You keep seed with the other women of your generation. You know what each strip yielded. Your sister wants you to speak for her family at the next division. What can you show the men holding the cord?
 
-**From the forest.** You pole a fur boat for your aunt in [[place-vrystwald|Vristwald]]. You can grade pelts. Do you take the lower toll at [[place-rdvsh|Radavesh]] or seek more buyers at [[place-brlvsh|Brelavesh]]?
+**From the forest.** You pole a fur boat for your aunt in [[place-vrystwald|Vristwald]]{lang="varo"}. You can grade pelts. Do you take the lower toll at [[place-rdvsh|Radavesh]]{lang="velt"} or seek more buyers at [[place-brlvsh|Brelavesh]]{lang="velt"}?
 
-Choose a generation in [[lore-velanthclt|Velanthian life]] or try [[doc-charvadadvguide|a Charvad character]]. Jump to [travel and manners](#before-you-go) or [the directory](#everything-in-velanthrgn).
+Choose a generation in [[lore-velanthclt|Velanthian life]] or try a [[doc-charvadadvguide|Charvad]]{lang="velt"} character. Jump to [travel and manners](#before-you-go) or [the directory](#everything-in-velanthrgn).
 
 ## At a Glance {#at-a-glance}
 
 Where
-: [[place-velanthrgn|Velanthia]] stretches about a thousand miles from the forests of the [[place-nrdlndsrgn|Nordlands]] and Vristwald to the steppe of the [[place-khzryndsrtrgn|Khazrin]]. About four million people live here.
+: [[place-velanthrgn|Velanthia]] stretches about a thousand miles from the forests of the [[place-nrdlndsrgn|Nordlands]] and [Vristwald]{lang="varo"} to the steppe of the [[place-khzryndsrtrgn|Khazrin]]. About four million people live here.
 
 Authority
 : Princely houses inherit the rivers. In the grain belt a group of twelve to twenty villages forms a **field**. Each field changes rulers every seven harvests.
 
 Where to go
-: [[place-zhtvsh|Zhitavesh]] for grain, Brelavesh for silver, [[place-brvvsh|Brevavesh]] for the frontier forts. The forts need deliveries from both the other rivers.
+: [[place-zhtvsh|Zhitavesh]]{lang="velt"} for grain, [Brelavesh]{lang="velt"} for silver, [[place-brvvsh|Brevavesh]]{lang="velt"} for the frontier forts. The forts need deliveries from both the other rivers.
 
 Work and faith
-: Grain, flax, horses and furs travel by barge. Monks of the [[affiliation-lizelas|Faith of Lizelas]] keep granaries and teach writing.
+: Grain, flax, horses and furs travel by barge. Monks of the Faith of [[affiliation-lizelas|Lizelas]]{lang="vyl"} keep granaries and teach writing.
 
 ## The Turn of the Fields
 
@@ -67,33 +67,39 @@ Your father gives you a place in a **sowing**, the sons and daughters who go thr
 
 **When your sowing leaves the Seated**, your household gets one more term of seven harvests. By the end of that term your sons' sowing reaches the Sowers. Their households take strips and you live on them. If you have no son in the turn, you give up the strips at the end of the grace period. The seed barn feeds the elders of your household. A widow keeps her husband's rights on the same terms.
 
-All six grades advance at the **crossing**. On the first day the callers recite the count and the Holders lay down the measuring cord. On the second, the open day, nobody can judge a dispute or call the Muster. Stay off the meadow. On the third day the Charvad bring their assembly's answer about hunting, cutting wood and using the ravine roads. The Seated tie a new knot and hand the cord to the incoming Holders.
+All six grades advance at the **crossing**. On the first day the callers recite the count and the Holders lay down the measuring cord. On the second, the open day, nobody can judge a dispute or call the Muster. Stay off the meadow. On the third day the [Charvad]{lang="velt"} bring their assembly's answer about hunting, cutting wood and using the ravine roads. The Seated tie a new knot and hand the cord to the incoming Holders.
 
 If your father gave you no place in the turn, you're **unsown**. You might learn letters at a monastery, ride for a prince or join a Host, a community of mounted farmers. The men of one sowing plow a sick brother's strips. If you fall ill away from home, who can do the same for you?
 
 ## Three Rivers
 
-**For the grain market** go to [[affiliation-prncdmzhtvsh|the Princedom of Zhitavesh]]. [[being-zhtvddbrvdch|Zhitovod Dobrovodich]] takes a share of the harvest. His hall faces the monastery across the market square. Both keep granaries. At [[place-dbrvsh|Dobravesh]] the same two kinds of barn face one another.
+**For the grain market** go to the Princedom of [[affiliation-prncdmzhtvsh|Zhitavesh]]{lang="velt"}. [[being-zhtvddbrvdch|Zhitovod Dobrovodich]]{lang="velt"} takes a share of the harvest. His hall faces the monastery across the market square. Both keep granaries. At [[place-dbrvsh|Dobravesh]]{lang="velt"} the same two kinds of barn face one another.
 
-**For a buyer** follow the barges to [[affiliation-prncdmbrlvsh|the Princedom of Brelavesh]]. [[being-mlgryrgrch|Milogor Yarogorich]] earns silver from tolls and the mint. At the quays [[being-trvkmvrnch|Torvik Mevranich]], the port warden, registers each boat. In the inns [[being-yrnbrlvdch|Yarana Brelovodich]] sings the news to her harp.
+**For a buyer** follow the barges to the Princedom of [[affiliation-prncdmbrlvsh|Brelavesh]]{lang="velt"}. [[being-mlgryrgrch|Milogor Yarogorich]]{lang="velt"} earns silver from tolls and the mint. At the quays [[being-trvkmvrnch|Torvik Mevranich]]{lang="velt"}, the port warden, registers each boat. In the inns [[being-yrnbrlvdch|Yarana Brelovodich]]{lang="velt"} sings the news to her harp.
 
-**For a ransom** ask the brokers in [[affiliation-prncdmbrvvsh|the Princedom of Brevavesh]] about the ford at [Yaravesh]{.name data-type="place/settlement"}. Prince [[being-krdgrbrvgrch|Krodogor Brevogorich]] spends more on soldiers than the other two put together. [[being-vrklrvgrch|Ovrik Lervogorich]] keeps his garrison rolls.
+**For a ransom** ask the brokers in the Princedom of [[affiliation-prncdmbrvvsh|Brevavesh]]{lang="velt"} about the ford at [Yaravesh]{.name data-type="place/settlement" lang="velt"}. Prince [[being-krdgrbrvgrch|Krodogor Brevogorich]]{lang="velt"} spends more on soldiers than the other two put together. [[being-vrklrvgrch|Ovrik Lervogorich]]{lang="velt"} keeps his garrison rolls.
 
 ## The Grain and the Count
 
-The [[affiliation-grnrymnstrs|Granary Monasteries of Lizelas]] elect their own heads. Princes and Hosts go first to [[being-rdrbskvnch|Radora Boskvanich]] of Zhitavesh when they need a mediator. In [[lore-leanyear|the year the rains failed]] the houses fed whole villages from stores the princes couldn't count.
+The Granary Monasteries of [[affiliation-grnrymnstrs|Lizelas]]{lang="vyl"} elect their own heads. Princes and Hosts go first to [[being-rdrbskvnch|Radora Boskvanich]]{lang="velt"} of [Zhitavesh]{lang="velt"} when they need a mediator. In [[lore-leanyear|the year the rains failed]] the houses fed whole villages from stores the princes couldn't count.
 
-This year the rain came late. [[being-dvkrdvdch|Duvek Radovodich]] keeps the lowland prince's granary and wants to count the monks' grain too. The monks fear that once a prince knows how much they hold he can put a price on it. At the [[place-frrygrnry|Ferry Granary]], [[being-svdnvlktch|Sovidan Volketich]] wants grain in advance of his riders' pay.
+This year the rain came late. [[being-dvkrdvdch|Duvek Radovodich]]{lang="velt"} keeps the lowland prince's granary and wants to count the monks' grain too. The monks fear that once a prince knows how much they hold he can put a price on it. At the [[place-frrygrnry|Ferry Granary]], [[being-svdnvlktch|Sovidan Volketich]]{lang="velt"} wants grain in advance of his riders' pay.
 
-The [[affiliation-mrchnthsrvr|Merchant Houses of the Rivers]] buy crops before harvest. In a crossing year, what security can you offer a lender when your strips are about to change hands? Loans get shorter and dearer. [[being-tshdrslvnch|Teshodar Sulvanich]] presides over the merchants' assembly in Brelavesh.
+The [[affiliation-mrchnthsrvr|Merchant Houses of the Rivers]] buy crops before harvest. In a crossing year, what security can you offer a lender when your strips are about to change hands? Loans get shorter and dearer. [[being-tshdrslvnch|Teshodar Sulvanich]]{lang="velt"} presides over the merchants' assembly in [Brelavesh]{lang="velt"}.
+
+In [[lore-wordatford|The Word at the Ford]], a granary keeper brings his prince the reckoning.
+
+> "Lord, we can pay the Host or we can feed the hall. We cannot do both."
+
+The prince leads his own horse to the ford to help make up the riders' pay. In the hall the story ends with the riders who walked beside him staying all winter at his empty table. At the Host's fires the riders tell how the frontier captain gave the horses back. Who could defend the river on foot?
 
 ## Before You Go {#before-you-go}
 
-**At the door.** Answer dobrogesh, "good guest," with the same word and a hand flat on your chest. Say _doh-BROH-gehsh_. A monk bows. Give your own name and then your house name. See [[skill-velanthlng|Velanthian]], [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
+**At the door.** Answer [dobrogesh]{lang="velt"}, "good guest," with the same word and a hand flat on your chest. Say (doh-BROH-gehsh). A monk bows. Give your own name and then your house name. See [[skill-velanthlng|Velanthian]], [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
 
 **A meal and a bed.** Offer an hour's work in the yard of a granary monastery for bread, porridge and straw in the guest barn. Stay out of the grain store.
 
-**At the quay.** Leave your sword with the guard at Brelavesh. Give the clerk the cargo, master and owner before unloading. Pay the toll in money. At Zhitavesh a Charvad person counts wagons by ear. A red thread marks a glider as part of a person. Leave it unharmed. The gate counters lodge at [[place-hundredpaces|the Hundred Paces]], where the yards are far enough apart to keep the guests from making each other dizzy.
+**At the quay.** Leave your sword with the guard at [Brelavesh]{lang="velt"}. Give the clerk the cargo, master and owner before unloading. Pay the toll in money. At [Zhitavesh]{lang="velt"} a [Charvad]{lang="velt"} person counts wagons by ear. A red thread marks a glider as part of a person. Leave it unharmed. The gate counters lodge at [[place-hundredpaces|the Hundred Paces]], where the yards are far enough apart to keep the guests from making each other dizzy.
 
 **On the grass.** Show an open palm well before a Host's riders can hear you. If you approach with your hand on your sword they treat you as a raider.
 
@@ -101,31 +107,31 @@ The [[affiliation-mrchnthsrvr|Merchant Houses of the Rivers]] buy crops before h
 
 A Host serves for grain and silver. Its ataman, the hereditary leader, can change employers. At [[place-bnnrfld|Banner Field]] the three atamans name their prices each year. Guests stay outside the ring of stones.
 
-- The [[affiliation-hsttrvl|Tarvál Host]] at [[place-vlkvsh|Volkavesh]] takes a toll on the eastern caravan roads. Steppe tribes have offered its ataman [[being-vlkrkdgrch|Volkar Kodogorich]] more. He makes sure the port prince hears about it.
-- The [[affiliation-hstsvrt|Sevret Host]] at [[place-tvsknv|Tveskanov]] escorts drovers to the southern passes. When pay is late the riders collect tolls themselves.
-- The [[affiliation-hstkhrd|Khorad Host]] at [[place-krdshv|Krodashov]] breeds horses. At [[place-smkrv|Semukarov]] its leader [[being-blknkldv|Belukan Kelodov]] disputes the [[affiliation-sqrtrtrb|Soqritur]] claim to payment for safe passage.
+- The [[affiliation-hsttrvl|Tarvál]]{lang="velt"} Host at [[place-vlkvsh|Volkavesh]]{lang="velt"} takes a toll on the eastern caravan roads. Steppe tribes have offered its ataman [[being-vlkrkdgrch|Volkar Kodogorich]]{lang="velt"} more. He makes sure the port prince hears about it.
+- The [[affiliation-hstsvrt|Sevret]]{lang="velt"} Host at [[place-tvsknv|Tveskanov]]{lang="velt"} escorts drovers to the southern passes. When pay is late the riders collect tolls themselves.
+- The [[affiliation-hstkhrd|Khorad]]{lang="velt"} Host at [[place-krdshv|Krodashov]]{lang="velt"} breeds horses. At [[place-smkrv|Semukarov]]{lang="velt"} its leader [[being-blknkldv|Belukan Kelodov]]{lang="velt"} disputes the [[affiliation-sqrtrtrb|soqritur]]{lang="sovi"} claim to payment for safe passage.
 
 ## The Range and the Pass Market
 
-Cross [[place-krvgr|Karvogora]] from late summer until snow closes the passes. Take grain south to [[place-helionis|Helionis]] or the [[place-northrnmrch|Northern March]] of [[place-byzariargn|Bizaria]]. Iron and ore come north. At [[place-tvskvsh|Tveskavesh]] trade your lowland team for heavy horses or oxen by the trip. A bargain struck in the square binds until the wagon crosses the south gate.
+Cross [[place-krvgr|Karvogora]] from late summer until snow closes the passes. Take grain south to [[place-helionis|Helionis]]{lang="helo"} or the [[place-northrnmrch|Northern March]] of [[place-byzariargn|Bizaria]]{lang="helo"}. Iron and ore come north. At [[place-tvskvsh|Tveskavesh]]{lang="velt"} trade your lowland team for heavy horses or oxen by the trip. A bargain struck in the square binds until the wagon crosses the south gate.
 
 ## Faith, Law and Letters
 
 The villages at the [[place-hrsoks|Horse Oaks]] lay the first sheaf at the roots of the largest tree. Buy fallen timber here. The villages refuse to sell standing oak even to the mill builders of the port. The Hosts carry their battle shrines with them and swear oaths under the sky.
 
-In a village take disputes about boundaries to the Holders. On the river ask for the prince's judge. All the princely houses recognize the same customary law. Monks copy it in the [[skill-helnkscrpt|Helónika Script]].
+In a village take disputes about boundaries to the Holders. On the river ask for the prince's judge. All the princely houses recognize the same customary law. Monks copy it in the [[skill-helnkscrpt|Helónika]]{lang="helo"} Script.
 
 ## Grukarholm and the frontier forts
 
-[[place-grkrhlmrgn|Grukarholm]] overlaps western Velanthia and eastern Vristwald. Each [[lore-grukarfolk|Grukar]] colony acts for itself. **Look for a [[being-grkrsh|Sha]], the thin pale figure hanging back.** Only a Sha can negotiate. Uk workers cannot. A Hushk war party holds back only if a Sha with it brings terms. A bargain binds one nest for as long as the bargain serves it.
+[[place-grkrhlmrgn|Grukarholm]] overlaps western Velanthia and eastern [Vristwald]{lang="varo"}. Each [[lore-grukarfolk|Grukar]]{lang="varo"} colony acts for itself. **Look for a [[being-grkrsh|Sha]], the thin pale figure hanging back.** Only a Sha can negotiate. Uk workers cannot. A Hushk war party holds back only if a Sha with it brings terms. A bargain binds one nest for as long as the bargain serves it.
 
-[[place-trvgrfrt|Torvogor Fort]] watches the landing at [[place-zvekbregad|Zvek Bregad]]. In summer raiders arrive by canoe. The bell and signal fire are on the hill, hours from the landing. Farther along the forest road [[place-sdrvdfrt|Sedrovod Fort]] stands with only its village below it.
+[[place-trvgrfrt|Torvogor]]{lang="velt"} Fort watches the landing at [[place-zvekbregad|the Raid Landing]]. In summer raiders arrive by canoe. The bell and signal fire are on the hill, hours from the landing. Farther along the forest road [[place-sdrvdfrt|Sedrovod]]{lang="velt"} Fort stands with only its village below it.
 
-Travel on foot across [[place-skathengrund|Skathengrund]] depends on winter ice or a few dry weeks of summer. [[place-grimhreth|Grimhreth]] is a log path into the marsh from [[place-skathwald|Skathwald]]. At [[place-grimak|Grimak]] the shamans forbid answering a call from the thorns. At [[place-mevrobor|Mevrobor]] stay off the strip between the ditch and the marked trees.
+Travel on foot across [[place-skathengrund|Skathengrund]]{lang="varo"} depends on winter ice or a few dry weeks of summer. [[place-grimhreth|Grimhreth]]{lang="varo"} is a log path into the marsh from [[place-skathwald|Skathwald]]{lang="varo"}. At [[place-grimak|Grimak]] the shamans forbid answering a call from the thorns. At [[place-mevrobor|Mevrobor]]{lang="velt"} stay off the strip between the ditch and the marked trees.
 
 ## Glossary {#glossary}
 
-A **field** is a group of villages. A **sowing** is a generation within it. Koser, lushik, semuk and yadak come from [[lore-sowidesclt#glossary|Sovidur]].
+A **field** is a group of villages. A **sowing** is a generation within it. [koser]{lang="sovi"}, [lushik]{lang="velt"}, [semuk]{lang="velt"} and [yadak]{lang="velt"} come from [[lore-sowidesclt#glossary|sovidur]]{lang="sovi"}.
 
 ```sql {layout=glossary section-level=3}
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-velanthclt' AND common LIMIT 12
@@ -139,7 +145,7 @@ See the [[lore-velanthclt#glossary|cultural glossary]] and the [[skill-velanthln
 : the land, its belts, its trade and its neighbors
 
 [[place-grkrhlmrgn|Grukarholm Region]]
-: the country the Grukar nests hold and the forts that face it
+: the country the [Grukar]{lang="varo"} nests hold and the forts that face it
 
 [[lore-velanthclt|Velanthian]]
 : the turn of the fields and the crossing, the river and the prince, the hall and the retinue, the Hosts, the monasteries and the merchant houses
@@ -147,29 +153,29 @@ See the [[lore-velanthclt#glossary|cultural glossary]] and the [[skill-velanthln
 [[skill-velanthlng|Velanthian Language]]
 : the courtly tongue, its names and the loans of the eastern reach
 
-[[affiliation-prncdmzhtvsh|Princedom of Zhitavesh]], [[affiliation-prncdmbrlvsh|Princedom of Brelavesh]] and [[affiliation-prncdmbrvvsh|Princedom of Brevavesh]]
+Princedom of [[affiliation-prncdmzhtvsh|Zhitavesh]]{lang="velt"}, Princedom of [[affiliation-prncdmbrlvsh|Brelavesh]]{lang="velt"} and Princedom of [[affiliation-prncdmbrvvsh|Brevavesh]]{lang="velt"}
 : the three river-princes told in full
 
-[[affiliation-hsttrvl|Tarvál Host]], [[affiliation-hstsvrt|Sevret Host]] and [[affiliation-hstkhrd|Khorad Host]]
+[[affiliation-hsttrvl|Tarvál]]{lang="velt"} Host, [[affiliation-hstsvrt|Sevret]]{lang="velt"} Host and [[affiliation-hstkhrd|Khorad]]{lang="velt"} Host
 : the three Hosts and their atamans
 
 [[lore-hostsforpay|The Hosts Take Pay]], [[lore-northernwar|The Border War with the Jarls]] and [[lore-leanyear|The Year of the Barns]]
 : the history of the Hosts, the frontier and the granaries
 
-[[lore-grukarfolk|Grukar Folk]]
+[[lore-grukarfolk|Grukar]]{lang="varo"} Folk
 : the castes, the inheritance rite, the appetite and the quarrels between colonies
 
-[[lore-grukarclt|Grukar]]
+[[lore-grukarclt|Grukar]]{lang="varo"}
 : how a spawner decides, what a colony remembers, and how humans live beside one
 
-[[place-mevrobor|Mevrobor]]
+[[place-mevrobor|Mevrobor]]{lang="velt"}
 : the hamlet of runaways below a nest's ridge
 
-[[lore-flkcharvad|Charvad Folk]] and the [[doc-charvadadvguide|Charvad Adventurer's Guide]]
+[[lore-flkcharvad|Charvad]]{lang="velt"} Folk and the [[doc-charvadadvguide|Charvad]]{lang="velt"} Adventurer's Guide
 : the persons of four to eight blind gliders who hold the oak groves and ravines of the grain country, and hunt and herd there
 
-[[place-vrystwald|Vristwald]]
-: the forest country west of Velanthia, where Skathwald lies
+[[place-vrystwald|Vristwald]]{lang="varo"}
+: the forest country west of Velanthia, where [Skathwald]{lang="varo"} lies
 
 **For the Game Master** · [[doc-velanthiagm|Velanthia (GM)]]
 
@@ -440,4 +446,4 @@ ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
 
 ### People on the marsh
 
-The people of the margin are humans with their own reasons. [[being-krvgrlrvkv|Karvogor Lervikov]] is the warden of Torvogor Fort, who keeps the bell and the roll for the landing. [[being-brvnbrvkv|Brevana Brevekov]] sets the village's wounds and goes down to the landing with a cart after a raid. [[being-brlndvshv|Brelana Duvashov]] poles a flat boat up the slow rivers with salt, iron and needles, asking at each landing where the marsh has moved, and [[being-skgrdbrshv|Sokogor Dobrashov]] is a Tarvál Host rider lent to Sedrovod Fort as a tracker. From the Skathwald villages, [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]] is a Varokh fur hunter who works the margins of the Drowned Country. [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]] is a young woman of [[place-hildholt|Hildholt]] who walked out of a village that a raiding party took.
+The people of the margin are humans with their own reasons. [[being-krvgrlrvkv|Karvogor Lervikov]]{lang="velt"} is the warden of [Torvogor]{lang="velt"} Fort, who keeps the bell and the roll for the landing. [[being-brvnbrvkv|Brevana Brevekov]]{lang="velt"} sets the village's wounds and goes down to the landing with a cart after a raid. [[being-brlndvshv|Brelana Duvashov]]{lang="velt"} poles a flat boat up the slow rivers with salt, iron and needles, asking at each landing where the marsh has moved, and [[being-skgrdbrshv|Sokogor Dobrashov]]{lang="velt"} is a [Tarvál]{lang="velt"} Host rider lent to [Sedrovod]{lang="velt"} Fort as a tracker. From the [Skathwald]{lang="varo"} villages, [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]]{lang="varo"} is a [Varokh]{lang="varo"} fur hunter who works the margins of the Drowned Country. [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]]{lang="varo"} is a young woman of [[place-hildholt|Hildholt]]{lang="varo"} who walked out of a village that a raiding party took.

@@ -12,7 +12,7 @@ data: {packFolder: adventurersguides, culture: tantsouclt, banner: tantsoubnr}
 >
 > First a stain on the bare far bank, then shapes on the moonlit ice, then hundreds of men coming over the river in no order at all. Nothing grew on either bank, not a bush, not a stump. There was nothing to hide behind, and they did not try. The wall stood above them, old stone cut deep with signs, shining pale under the moon.
 >
-> Nobody on the wall shouted. A clerk in a padded blue coat walked behind the soldiers with a brush. He checked the wooden tablet at each man's belt and wrote down what it said. "Second Son of the Ropemaker of the Clan of Reeds at the Ford, of [Jenshou]{lang="tant"}." He came to the foreigner the captain had taken on because the roll was short. No tablet hung at the foreigner's belt. The clerk's brush stopped over the page, then moved on.
+> Nobody on the wall shouted. A clerk in a padded blue coat walked behind the soldiers with a brush. He checked the wooden tablet at each man's belt and wrote down what it said. "Second Son of the Ropemaker of the Clan of Reeds at the Ford, of [jenshou]{lang="tant"}." He came to the foreigner the captain had taken on because the roll was short. No tablet hung at the foreigner's belt. The clerk's brush stopped over the page, then moved on.
 >
 > The dead reached the wall and climbed. They climbed badly, hands slipping on the carved stone, falling onto the ones below and rising again. On the tower the garrison's sorcerer laid both palms on the parapet. She was a girl of perhaps seventeen in a silk coat too fine for the wall, the seal of the house that owned her stitched at her shoulder. Her lips moved. All along the wall the climbing dead fell away at once, as though the stone had shrugged.
 >
@@ -24,11 +24,11 @@ data: {packFolder: adventurersguides, culture: tantsouclt, banner: tantsoubnr}
 >
 > The clerk wet his brush and wrote that down too.
 
-_From [[place-tantsouwall|the Palewall]] and [[lore-tantsoumrchclt|the frontier families]]._
+From [[place-tantsouwall|the Palewall]] and [[lore-tantsoumrchclt|the frontier families]].
 
 The fire calls for sorcerers. The next garrison is close enough to send help. The clerk records the silence for the same reason he checks every soldier's tablet. His account has to show who stood on the wall and who answered the call.
 
-What about the foreigner he passed over? In the [[affiliation-tantsouempr|Empire of Tantsou]], **until a bureau gives you standing, the law offers you no protection**. You can't own property or sign a contract. The empire can punish you for an offense and take no action against someone who robs you.
+What about the foreigner he passed over? In the Empire of [[affiliation-tantsouempr|tantsou]]{lang="tant"}, **until a bureau gives you standing, the law offers you no protection**. You can't own property or sign a contract. The empire can punish you for an offense and take no action against someone who robs you.
 
 Most people here grow up knowing exactly where they belong. Your caste decides what work you can learn, whom you can marry and even whether you can have a name of your own.
 
@@ -57,7 +57,7 @@ Choose a beginning or roll a d4.
 | 3   | You keep accounts for your uncle, a grain merchant.                             | Do you buy rice now or wait for his barges to clear the locks?                |
 | 4   | You came over the pass as an interpreter for a foreign trader.                  | Your employer mistakes a polite refusal for a promise. When do you interrupt? |
 
-Choose a family and training in [[lore-tantsouclt|Tantsou life]]. Find [papers and greetings](#before-you-go) or [a district or person](#everything-in-tantsouregin).
+Choose a family and training in [[lore-tantsouclt|tantsou]]{lang="tant"} life. Find [papers and greetings](#before-you-go) or [a district or person](#everything-in-tantsouregin).
 
 ## At a Glance {#at-a-glance}
 
@@ -65,69 +65,69 @@ Where and who
 : About 120 million people appear on the empire's rolls in eastern [[place-ankrscntnnt|Ankaris]]. Most journeys take you through crowded river basins or hills cut into rice terraces.
 
 Power
-: Emperor [[being-tengrauemp|Tengrau]] reigns at [[place-zhowen|Zhowen]]. Four Princes command the provinces and their armies. Take a local complaint to a magistrate.
+: Emperor [[being-tengrauemp|tengrau]]{lang="tant"} reigns at [[place-zhowen|zhowen]]{lang="tant"}. Four Princes command the provinces and their armies. Take a local complaint to a magistrate.
 
 Where to start
-: [[place-kwisen|Kwisen]] for the southern pass, [[place-jenshou|Jenshou]] for village records and [[place-wongsenfrgnqrtr|the Foreign Quarter of Wongsen]] for seaborne trade.
+: [[place-kwisen|kwisen]]{lang="tant"} for the southern pass, [[place-jenshou|jenshou]]{lang="tant"} for village records and the Foreign Quarter of [[place-wongsenfrgnqrtr|wongsen]]{lang="tant"} for seaborne trade.
 
 Work and worship
 : Farmers pay tribute in produce and labor. Merchants trade on registered credit. Families keep accounts with their ancestors as carefully as merchants do with one another.
 
 The year
-: [[lore-clndrstrlgy|Year 372 of the Sileng Dynasty]], or 640 AF.
+: Year 372 of the [[lore-clndrstrlgy|sileng]]{lang="tant"} Dynasty, or 640 AF.
 
 ## The Eight and the Ledger
 
-The Tantsou believe the gods sorted the world into its proper order. Filing you under the right heading keeps that work going. Here are the eight castes from highest to lowest.
+The [tantsou]{lang="tant"} believe the gods sorted the world into its proper order. Filing you under the right heading keeps that work going. Here are the eight castes from highest to lowest.
 
-1. [[lore-zhazho|Zhazho]]. The imperial family and the Princes.
-2. [[lore-wanduo|Wandwo]]. Sorcerers. Despite their rank, they are property.
-3. [[lore-wohou|Wohou]]. The warrior nobility.
-4. [[lore-tanchei|Tanchei]]. Scholars who keep the sacred texts, read omens and run the administration.
-5. [[lore-tsaihuo|Tsaihwo]]. Artisans and common soldiers.
-6. [[lore-nouwen|Nouwen]]. Farmers.
-7. [[lore-shuonong|Shwonong]]. Merchants, however rich.
-8. [[lore-noutsou|Nwitsou]]. Slaves and outcasts.
+1. [[lore-zhazho|zhazho]]{lang="tant"}. The imperial family and the Princes.
+2. [[lore-wanduo|wandwo]]{lang="tant"}. Sorcerers. Despite their rank, they are property.
+3. [[lore-wohou|wohou]]{lang="tant"}. The warrior nobility.
+4. [[lore-tanchei|tanchei]]{lang="tant"}. Scholars who keep the sacred texts, read omens and run the administration.
+5. [[lore-tsaihuo|tsaihwo]]{lang="tant"}. Artisans and common soldiers.
+6. [[lore-nouwen|nouwen]]{lang="tant"}. Farmers.
+7. [[lore-shuonong|shwonong]]{lang="tant"}. Merchants, however rich.
+8. [[lore-noutsou|nwitsou]]{lang="tant"}. Slaves and outcasts.
 
-At ten every human child faces a test for sorcery. A child with the gift enters a Wandwo compound that season. The family may never seek the child out. Even a household that needs a sorcerer to turn a storm from its fields has reason to fear the test. The [[lore-flksenali|Senali]] and [[lore-flkkhazar|Khazari]] are exempt. Under the [[lore-castelaws|caste laws]] they can never be Wandwo.
+At ten every human child faces a test for sorcery. A child with the gift enters a [wandwo]{lang="tant"} compound that season. The family may never seek the child out. Even a household that needs a sorcerer to turn a storm from its fields has reason to fear the test. The [[lore-flksenali|senali]]{lang="sina"} and [[lore-flkkhazar|khazari]]{lang="khaz"} are exempt. Under the [[lore-castelaws|caste laws]] they can never be [wandwo]{lang="tant"}.
 
 ### Rice for whom?
 
 At dawn you sweep the shrine, light the brazier and put food before the tablets of your ancestors. In return you expect them to speak for you in heaven. A family can take down the tablet of an ancestor who ignores its pleas.
 
-At midwinter you have to give an account of what you owe the dead. If the harvest failed, do you set aside the rice for the offerings or feed the children first? At [[place-weichai|Weichai]] the **Leigen**, village spirit masters, teach heirs to read [[lore-hearthaccount|The Hearth Account of the Third Terrace]]. One grandmother fed the children. Three generations share her debt.
+At midwinter you have to give an account of what you owe the dead. If the harvest failed, do you set aside the rice for the offerings or feed the children first? At [[place-weichai|weichai]]{lang="tant"} the [leigen]{lang="tant"}, village spirit masters, teach heirs to read [[lore-hearthaccount|The Hearth Account of the Third Terrace]]. One grandmother fed the children. Three generations share her debt.
 
 ## Before You Go {#before-you-go}
 
 **At the gate.** Show your papers and approvals in either direction. A bureau can give a visitor trading rights for the duration of a transaction. Check the date. Your goods can stay in the warehouse after your rights expire. In rare cases an imperial decree gives a visitor a caste and safe passage for as long as the Emperor allows.
 
-**At the inn.** Show your _Zhau Mou_, a hardwood tablet bearing caste, clan, district and seal. Without one a stranger risks arrest and may get no bed. Forgery means public execution. At Kwisen the way station feeds and houses travelers as long as the weather requires.
+**At the inn.** Show your [zhau mou]{lang="tant"}, a hardwood tablet bearing caste, clan, district and seal. Without one a stranger risks arrest and may get no bed. Forgery means public execution. At [kwisen]{lang="tant"} the way station feeds and houses travelers as long as the weather requires.
 
-**At the desk.** Give lineage first and caste second. Most people in the lower castes use a description in place of a personal name. At Kwisen you can meet [[being-kwisenregdtr|Second Daughter of the Registrar of the Clan of Moon Rises Over Still Water]]. Use the description she gives you. See the [[doc-titlelexcn|Title Lexicon]].
+**At the desk.** Give lineage first and caste second. Most people in the lower castes use a description in place of a personal name. At [kwisen]{lang="tant"} you can meet [[being-kwisenregdtr|Second Daughter of the Registrar of the Clan of Moon Rises Over Still Water]]. Use the description she gives you. See the [[doc-titlelexcn|Title Lexicon]].
 
-**In conversation.** Say _lai yen_ for hello. A host says _lai nau_ to welcome you. Give thanks with _zhan chou tsen kai_. The modest reply is _shwi zhye_, a small task. Listen for a polite excuse when you ask a favor. A direct refusal embarrasses both parties. Say Tantsou _TAHN-tsoh_ and see [[doc-prnncthlrn|Pronouncing Thalorna]].
+**In conversation.** Say [lai yen]{lang="tant"} for hello. A host says [lai nau]{lang="tant"} to welcome you. Give thanks with [zhan chou tsen kai]{lang="tant"}. The modest reply is [shwi zhye]{lang="tant"}, a small task. Listen for a polite excuse when you ask a favor. A direct refusal embarrasses both parties. Say [tantsou]{lang="tant"} (TAHN-tsoh) and see [[doc-prnncthlrn|Pronouncing Thalorna]].
 
-**At market.** The [[lore-tantsoucrncy|unit of account]] is the _ta_, literally a meal. A thousand make one _dau ta_, the value the bureaus set on a year's rice for six. The name guarantees you no rice. Ask what a bowl costs here today.
+**At market.** The [[lore-tantsoucrncy|unit of account]] is the [ta]{lang="tant"}, literally a meal. A thousand make one [dau ta]{lang="tant"}, the value the bureaus set on a year's rice for six. The name guarantees you no rice. Ask what a bowl costs here today.
 
 ## The Throne and the Four Princes
 
-Zhowen has a city on each bank and the imperial enclave on an island between them. **Stay off both bridges without written permission.** The archers shoot on sight. Only the imperial caste and personal attendants enter the enclave.
+[zhowen]{lang="tant"} has a city on each bank and the imperial enclave on an island between them. **Stay off both bridges without written permission.** The archers shoot on sight. Only the imperial caste and personal attendants enter the enclave.
 
-Tengrau is in the fourth year of his reign. The retired Emperor, [[being-yanzhortrd|Yanzho]], lives at court. Only Tengrau's attendants and the Princes speak directly to Tengrau. Everyone else goes to the Speaker in the court outside the gate. The Speaker whispers your question to the Emperor and gives you the answer aloud.
+[tengrau]{lang="tant"} is in the fourth year of his reign. The retired Emperor, [[being-yanzhortrd|yanzho]]{lang="tant"}, lives at court. Only [tengrau]{lang="tant"}'s attendants and the Princes speak directly to [tengrau]{lang="tant"}. Everyone else goes to the Speaker in the court outside the gate. The Speaker whispers your question to the Emperor and gives you the answer aloud.
 
-The four Princes (_Zho Zhei_) hold the provinces and their armies, and each means to be the one who shapes the young Emperor. You know a Prince when you see one: nails grown almost impossibly long and lacquered in brilliant colors, a painted face and painted teeth. Their contest is [[lore-weizhairui|The Jade Fan Dance]] (_Wei Zhai Rwi_), the court's game of intrigue, and in it a rumor, a shaming or a misfiled petition does as much harm as an army. No Prince holds the lead for long. A reading of the stars by the right Tanchei can raise a family or destroy it, and the rise of one gifted Wandwo can tip the balance in a season.
+The four Princes ([zho zhei]{lang="tant"}) hold the provinces and their armies, and each means to be the one who shapes the young Emperor. You know a Prince when you see one: nails grown almost impossibly long and lacquered in brilliant colors, a painted face and painted teeth. Their contest is [[lore-weizhairui|The Jade Fan Dance]] ([wei zhai rwi]{lang="tant"}), the court's game of intrigue, and in it a rumor, a shaming or a misfiled petition does as much harm as an army. No Prince holds the lead for long. A reading of the stars by the right [tanchei]{lang="tant"} can raise a family or destroy it, and the rise of one gifted [wandwo]{lang="tant"} can tip the balance in a season.
 
-- [[being-rinzhowngsn|Rinzho]], the Prince of [[affiliation-wongsenprv|Wongsen Province]], is the strongest and the most feared. His water-gifted Wandwo bring rain to the delta while the rain fails elsewhere, and his granaries sell rice to the Princes whose provinces have gone dry, at the price he names. Some at court say his sorcerers are behind the drought. Nobody has proven it.
-- [[being-chengzhodlwn|Chengzho]], the Prince of [[affiliation-doulwenprv|Doulwen Province]], is younger and rising fast, a reformer with the young Emperor's ear.
-- [[being-hozhomwnou|Hozho]], the Prince of [[affiliation-mwonouprv|Mwonou Province]], and [[being-tuizhokwzng|Tuizho]], the Prince of [[affiliation-kwozhengprv|Kwozheng Province]], are bitter rivals over an old marriage between their houses and an heir who died, and each takes the other's loss as his own gain.
+- [[being-rinzhowngsn|rinzho]]{lang="tant"}, the Prince of [[affiliation-wongsenprv|wongsen]]{lang="tant"} Province, is the strongest and the most feared. His water-gifted [wandwo]{lang="tant"} bring rain to the delta while the rain fails elsewhere, and his granaries sell rice to the Princes whose provinces have gone dry, at the price he names. Some at court say his sorcerers are behind the drought. Nobody has proven it.
+- [[being-chengzhodlwn|chengzho]]{lang="tant"}, the Prince of [[affiliation-doulwenprv|doulwen]]{lang="tant"} Province, is younger and rising fast, a reformer with the young Emperor's ear.
+- [[being-hozhomwnou|hozho]]{lang="tant"}, the Prince of [[affiliation-mwonouprv|mwonou]]{lang="tant"} Province, and [[being-tuizhokwzng|tuizho]]{lang="tant"}, the Prince of [[affiliation-kwozhengprv|kwozheng]]{lang="tant"} Province, are bitter rivals over an old marriage between their houses and an heir who died, and each takes the other's loss as his own gain.
 
-The [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]] seeks direct relations with the empire. To the court the embassy is asking to bypass the Speaker. Chengzho backs the request. The other three Princes oppose him.
+The Kingdom of [[affiliation-kingdmdnvr|Dúnavarre]]{lang="aelw"} seeks direct relations with the empire. To the court the embassy is asking to bypass the Speaker. [chengzho]{lang="tant"} backs the request. The other three Princes oppose him.
 
 ## A Hungry South and Pressed Frontiers
 
-Several rice harvests have failed in the south. At [[place-jaunou|Jaunou]] the granaries stand open and empty. Some farmers have risen against the officials collecting tribute. Some scholars blame a fault in the way officials classify earth and water. Others wonder whether the Emperor is losing the [[lore-mandatehvn|Mandate of Heaven]], his authority to rule.
+Several rice harvests have failed in the south. At [[place-jaunou|jaunou]]{lang="tant"} the granaries stand open and empty. Some farmers have risen against the officials collecting tribute. Some scholars blame a fault in the way officials classify earth and water. Others wonder whether the Emperor is losing the [[lore-mandatehvn|Mandate of Heaven]], his authority to rule.
 
-In the north [[being-wogenhenzhuo|Wogen Henzhwo]] leads riders from [[place-blackwilds|the Black Wilds]]. The exiled general [[being-tuijawengyan|Tuija Wengyan]] holds ground in the border provinces. The coast faces raids across [[place-easternstrt|the Eastern Strait]] from [[affiliation-jenchaiempr|Jenchai]].
+In the north [[being-wogenhenzhuo|wogen henzhwo]]{lang="tant"} leads riders from [[place-blackwilds|the Black Wilds]]. The exiled general [[being-tuijawengyan|tuija wengyan]]{lang="tant"} holds ground in the border provinces. The coast faces raids across [[place-easternstrt|the Eastern Strait]] from [[affiliation-jenchaiempr|jenchai]]{lang="jurt"}.
 
 ## What the Registers Keep
 
@@ -159,17 +159,17 @@ mong yei ya nong mong dei. zhau kin ra mong lwen.
 
 ## Places and Dangers
 
-From [[place-jnanadvar|the Scholars' Door]] take the road through Kwisen into [[place-mwonouplnd|the Mwonou Uplands]]. At [[place-jenshouhall|the District Hall of Jenshou]] ask for the local register. [[place-tabletbank|The Tablet Bank]] holds the river back from the upper town.
+From [[place-jnanadvar|the Scholars' Door]] take the road through [kwisen]{lang="tant"} into the [[place-mwonouplnd|mwonou]]{lang="tant"} Uplands. At the District Hall of [[place-jenshouhall|jenshou]]{lang="tant"} ask for the local register. [[place-tabletbank|The Tablet Bank]] holds the river back from the upper town.
 
-Coming from the [[place-khzryndsrtrgn|Khazrin]]? The [[lore-celestialroad|Celestial Road]] ends at a western gate of the wall. By sea, plan on staying in a guarded merchants' quarter at Wongsen.
+Coming from the [[place-khzryndsrtrgn|Khazrin]]? The [[lore-celestialroad|Celestial Road]] ends at a western gate of the wall. By sea, plan on staying in a guarded merchants' quarter at [wongsen]{lang="tant"}.
 
-If you find terrace banks broken and rice trampled, report the damage to the district office. A herd of wild [[being-tantsouelp|elephants]] can come back for another night's feeding. The district sends people with drums and fire. In the northwest [[lore-chaizho|Chaizho]] hunt in packs. Ordinary steel glances off them.
+If you find terrace banks broken and rice trampled, report the damage to the district office. A herd of wild [[being-tantsouelp|elephants]] can come back for another night's feeding. The district sends people with drums and fire. In the northwest [[lore-chaizho|chaizho]]{lang="tant"} hunt in packs. Ordinary steel glances off them.
 
 ## People to Meet
 
-At court the Caste-Registrar, [[being-cstrgstrtnts|Third Son of the Archivist of the Clan of Lanterns Along the Bank]], advises Tengrau. The Governor of Zhowen is [[being-gvrnrzhowen|Eldest Son of the Gate Captain of the Clan of the Heron on the Wall]]. The governor's officers hold the rice barges at the canal locks while they check the seals.
+At court the Caste-Registrar, [[being-cstrgstrtnts|Third Son of the Archivist of the Clan of Lanterns Along the Bank]], advises [tengrau]{lang="tant"}. The Governor of [zhowen]{lang="tant"} is [[being-gvrnrzhowen|Eldest Son of the Gate Captain of the Clan of the Heron on the Wall]]. The governor's officers hold the rice barges at the canal locks while they check the seals.
 
-At Jenshou [[being-jnshoregstr|Second Daughter of the Seal-Cutter of the Clan of Cold Spring Under Pines]] keeps the rolls. In Jaunou [[being-jaunoumgstrt|Eldest Son of the Commandant of the Clan of Red Gate in Autumn]] reads the law.
+At [jenshou]{lang="tant"} [[being-jnshoregstr|Second Daughter of the Seal-Cutter of the Clan of Cold Spring Under Pines]] keeps the rolls. In [jaunou]{lang="tant"} [[being-jaunoumgstrt|Eldest Son of the Commandant of the Clan of Red Gate in Autumn]] reads the law.
 
 ## Glossary {#glossary}
 
@@ -184,17 +184,17 @@ See the [[lore-tantsouclt#glossary|cultural glossary]] and the [[skill-tantsouln
 ## Read On {#read-on}
 
 What does my rank allow?
-: See [[lore-castelaws|the caste laws]] and [[skill-tantsoulng|Tantsou speech and names]].
+: See [[lore-castelaws|the caste laws]] and [[skill-tantsoulng|tantsou]]{lang="tant"} speech and names.
 
 Why keep accounts with the dead?
 : Follow [[lore-ancstrwrshp|ancestor worship]], [[lore-celestlrdr|the celestial offices]] and [[lore-readingsorting|the New Year reading]].
 
 How does a district remember a flood?
-: Read [[lore-annaljenshou|The Annal of Jenshou]]. Compare [[lore-lastrecordiron|an officer's last record]] and [[place-tantsouregin|the geography of the empire]].
+: Read The Annal of [[lore-annaljenshou|jenshou]]{lang="tant"}. Compare [[lore-lastrecordiron|an officer's last record]] and [[place-tantsouregin|the geography of the empire]].
 
-**For the Game Master** · [[doc-tantsougm|Tantsou (GM)]]
+**For the Game Master** · [[doc-tantsougm|tantsou]]{lang="tant"} (GM)
 
-## Everything in Tantsou {#everything-in-tantsouregin}
+## Everything in [tantsou]{lang="tant"} {#everything-in-tantsouregin}
 
 [Polities](#tantsouregin-polities) · [Cultures and peoples](#tantsouregin-cultures) · [Regions](#tantsouregin-regions) · [Cities, towns and districts](#tantsouregin-towns) · [Villages](#tantsouregin-villages) · [Sites and features](#tantsouregin-sites) · [Organizations and lineages](#tantsouregin-groups) · [People](#tantsouregin-people)
 

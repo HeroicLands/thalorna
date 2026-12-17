@@ -24,7 +24,7 @@ data: {packFolder: adventurersguides, culture: wyrmhandclt}
 >
 > "I know you do. Let's hear if he does."
 
-_From [[lore-wyrmhandclt#festivals|the Messengers' Return]] and [[lore-flkwyrmhand#speech|the answering voice]]._
+From [[lore-wyrmhandclt#festivals|the Messengers' Return]] and [[lore-flkwyrmhand#speech|the answering voice]].
 
 The messenger has to give back every word exactly. A mistake can cost him his office. If you meet him on the road, he can carry a dragon's message across a continent without showing you a scrap of paper.
 
@@ -54,26 +54,28 @@ Work and food
 : The household hunts, shares the dragon's kills and buys grain from human clients. On the road allow more food for a Wyrmhand than for a human. Fish, meat, grain and fruit all serve.
 
 Speech
-: The household speaks [[skill-taqralng|Taqra]] among its members. It answers the low voice of [[skill-dragonlng|Dragon Speech]] with its own voice and movements of the crest, wings and arms.
+: The household speaks [[skill-taqralng|taqra]]{lang="taqr"} among its members. It answers the low voice of [[skill-dragonlng|Dragon Speech]] with its own voice and movements of the crest, wings and arms.
 
 The year
 : The house feasts at the Hatching, reads the stones of its dead at midwinter and welcomes its messengers home in spring. A year without a hatching is a year of mourning.
 
 ## What You Meet First
 
-On the glaciers of [[place-estrnreach|the Eastern Reach]], [Chilwankuy]{.name data-type="affiliation"}, the Cold House, serves [[being-listener|the Listener]]. In the south [Qintarumqa]{.name data-type="affiliation"}, the Long Road, serves [[being-chumelshaqal|Ch'umel Sh'aqal]] beneath the Dead Mountain. In either country you may deal with the house for years without meeting the dragon.
+On the glaciers of [[place-estrnreach|the Eastern Reach]], [chilwankuy]{.name data-type="affiliation" lang="taqr"}, the Cold House, serves [[being-listener|the Listener]]. In the south [qintarumqa]{.name data-type="affiliation" lang="taqr"}, the Long Road, serves [[being-chumelshaqal|ch'umel sh'aqal]]{lang="kiichek"} beneath the Dead Mountain. In either country you may deal with the house for years without meeting the dragon.
+
+You can hear the two halves of a [[skill-taqralng#names|house name]] in everyday speech. Say [qinta]{lang="taqr"}, a road, and [rumqa]{lang="taqr"}, long, together and you have [qintarumqa]{lang="taqr"}. In [chilwankuy]{lang="taqr"} the first vowel of [ankuy]{lang="taqr"}, a house, takes the place of the last vowel of [chilwa]{lang="taqr"}, cold.
 
 At dawn the household falls quiet to listen for its dragon. Then the seneschal assigns the day's work. Someone turns the eggs. Someone walks the boundary. A scribe keeps two copies of an account with a human client, one in claw-script and one in the client's writing.
 
-The egg-keepers and elders raise the hatchlings together. A youngster learns to climb before it walks and to answer the dragon before it speaks Taqra. When it grows up it cuts its two names into its own stone. Every office and remembered deed earns another cut. At death the stone-cutter finishes the work. The house keeps the stone among its dead.
+The egg-keepers and elders raise the hatchlings together. A youngster learns to climb before it walks and to answer the dragon before it speaks [taqra]{lang="taqr"}. When it grows up it cuts its two names into its own stone. Every office and remembered deed earns another cut. At death the stone-cutter finishes the work. The house keeps the stone among its dead.
 
 ## Before You Go {#before-you-go}
 
 **At the boundary.** Stop at the stone cut in claw-script. Say who sent you. The interpreter can ask whether you work magic or carry anything belonging to the [[affiliation-vylarinmpr|Vilérian Empire]]. Wait for permission to go farther.
 
-**The welcome.** _Kuyta. Ankuy ilwa._ means "Welcome. The house is warm." Answer _Ankuy ilwa_ and give your name. The dragon protects you while you keep the house's terms. _Mailni_ gives thanks. _Tachu_ answers thanks. See [[skill-taqralng#greetings|the greeting at the boundary]].
+**The welcome.** [kuyta. ankuy ilwa.]{lang="taqr"} means "Welcome. The house is warm." Answer [ankuy ilwa]{lang="taqr"} and give your name. The dragon protects you while you keep the house's terms. [mailni]{lang="taqr"} gives thanks. [tachu]{lang="taqr"} answers thanks. See [[skill-taqralng#greetings|the greeting at the boundary]].
 
-**Address.** Say "seneschal" or use the house name. Calling someone a Wyrmhand reduces them to the work of their hands. Use the Taqra name the household gives you. Say Taqra _TAHK-rah_. See [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
+**Address.** Say "seneschal" or use the house name. Calling someone a Wyrmhand reduces them to the work of their hands. Use the [taqra]{lang="taqr"} name the household gives you. Say [taqra]{lang="taqr"} (TAHK-rah). See [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
 
 ### What Gets a Stranger into Trouble
 
@@ -105,17 +107,17 @@ A Wyrmhand is one character with one body: an ordinary SoHL being, made and roll
 - A glide rolls Acrobatics, for distance, landing and steering in wind, at about one foot down for every six forward.
 - A blow with the scythe-claw rolls the Scythe-Claw technique on the note, an edged blow of 2d6 at the reach of a short spear, and a great arm holding a weapon rolls the weapon's own skill. Each great arm holds a spear, an axe, a polearm or a heavy blade, and a two-handed weapon takes both; the fine hands hold a knife and nothing heavier.
 - Hearing rolls Awareness, and a Wyrmhand hears the low voice of a dragon that a human cannot.
-- Its native tongues are [[skill-taqralng|Taqra]] and [[skill-dragonlng|Dragon Speech]], in the answering voice a Wyrmhand can make, with the display and the claw-script. A grown Wyrmhand also speaks one human tongue, and an interpreter two or three.
+- Its native tongues are [[skill-taqralng|taqra]]{lang="taqr"} and [[skill-dragonlng|Dragon Speech]], in the answering voice a Wyrmhand can make, with the display and the claw-script. A grown Wyrmhand also speaks one human tongue, and an interpreter two or three.
 
 **What it cannot do.** It cannot ride a horse, sit a human chair, wear human armor or boots, or climb into the air. It swims badly, because the wings drag. It works no framework magic, and a Wyrmhand who learns it is cast out by every house. Its armor is made in its household: coats of hide and plate cut for four legs, two kinds of arm and folded wings, and nothing else fits it.
 
 **The household's claim.** If you still serve, come home when called and carry the words exactly. Never name the dying place or bring a mage within a day of the ground. In return the house hatches your eggs, keeps your stone and takes you back in old age.
 
-**Away from home.** Near a dragon's ground you have the standing of a lord's officer. Farther away you can be mistaken for a monster or a spy. Arrange lodging with a human client before you set out. The [[affiliation-ordoarcanis|Thordimalon]] watches the messengers.
+**Away from home.** Near a dragon's ground you have the standing of a lord's officer. Farther away you can be mistaken for a monster or a spy. Arrange lodging with a human client before you set out. The [[affiliation-ordoarcanis|Thordimalon]]{lang="vyl"} watches the messengers.
 
 ### Creating a Wyrmhand
 
-1. Choose a house and a Taqra name of two or three syllables ending in a vowel or _n_. The dragon also gives you a name in the low voice. Humans cannot pronounce it.
+1. Choose a house and a [taqra]{lang="taqr"} name of two or three syllables ending in a vowel or the letter n. The dragon also gives you a name in the low voice. Humans cannot pronounce it.
 2. Choose the dragon your house serves or explain what happened when the house lost its dragon.
 3. Choose your age. The young carry messages until about thirty. Grown members hold offices. Elders enter the council at about a hundred and fifty.
 4. Choose a grown character's office or an elder's earlier work. Try interpreter, scribe, egg-keeper, death-guard, smith, builder or trader. If you left, what did you learn before you went?
@@ -129,7 +131,7 @@ A Wyrmhand is one character with one body: an ordinary SoHL being, made and roll
 
 **Seneschal** is a courteous title for a member of the house and the office of the elder who runs it. The **house-stone** lists the dragons the house has served. A **name-stone** records one life. The **low voice** is the part of Dragon Speech most humans cannot hear.
 
-See [[lore-wyrmhandclt#artifacts|the household's stones and accounts]] and the [[skill-taqralng#dictionary|Taqra dictionary]].
+See [[lore-wyrmhandclt#artifacts|the household's stones and accounts]] and the [[skill-taqralng#dictionary|taqra]]{lang="taqr"} dictionary.
 
 ## Read On {#read-on}
 
@@ -148,8 +150,8 @@ How far can I travel?
 - [[lore-wyrmhandclt|Wyrmhands]] for the house: names, a life, the offices, the stones, the year and what a Wyrmhand owes
 - [[lore-dragonhshld|The Dragon Household]] for the seneschal's office and how a stranger is received
 - [[lore-flkdragon|Dragon Folk]] for the dragons the households serve
-- [[skill-taqralng|Taqra Language]] and [[skill-dragonlng|Dragon Speech]] for the two tongues
-- [[being-listener|The Listener]] and [[being-chumelshaqal|Ch'umel Sh'aqal]] for the two named houses' dragons
+- [[skill-taqralng|taqra]]{lang="taqr"} Language and [[skill-dragonlng|Dragon Speech]] for the two tongues
+- [[being-listener|The Listener]] and [[being-chumelshaqal|ch'umel sh'aqal]]{lang="kiichek"} for the two named houses' dragons
 
 - [[lore-flkwyrmhand#households|The two known households]] for the Cold House and the Long Road
-- [[place-estrnreach|The Eastern Reach]] for the northern glaciers and [[place-xelemchalix|Shelem Ch'alish]] for the southern approach
+- [[place-estrnreach|The Eastern Reach]] for the northern glaciers and [[place-xelemchalix|shelem ch'alish]]{lang="kiichek"} for the southern approach

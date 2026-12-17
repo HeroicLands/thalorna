@@ -32,7 +32,7 @@ data: {packFolder: adventurersguides, culture: vylarianclt, banner: vylariabnr}
 >
 > "Who do you think does the turning out?"
 
-_From [[doc-vylrnctznshp|Vilérian Citizenship]] and [[place-orzara|the boundary of Orzara]]._
+From [[doc-vylrnctznshp|Vilérian Citizenship]] and the boundary of [[place-orzara|Orzara]]{lang="vyl"}.
 
 His wife keeps citizenship for life. His daughter has it only while she depends on him. Once she's on her own, she needs a right to stay in the capital in her own name.
 
@@ -64,19 +64,19 @@ Where
 : Four provinces on a warm peninsula of [[place-midhalnrgn|Midhalión]] overlook the [[place-vylarianse|Vilérian Sea]]. Some 21 million people live in the empire.
 
 Authority
-: The Orzas (emperor), [[being-zrmlshlrkls|Zarmelas Helarkales]], rules from Orzara. The [[affiliation-seldan|Seldan]] is the Senate. The [[affiliation-verdanorzara|city courts]] register waivers.
+: The [Orzas]{lang="vyl"} (emperor), [[being-zrmlshlrkls|Zarmelas Helarkales]]{lang="vyl"}, rules from [Orzara]{lang="vyl"}. The [[affiliation-seldan|Seldan]]{lang="vyl"} is the Senate. The [[affiliation-verdanorzara|city courts]] register waivers.
 
 Where to start
 : [[place-wharvesorz|The Wharves]] for cargo, [[place-heightsorz|the Heights]] for wealthy patrons and [[place-warrensorz|the Warrens]] for veterans' households.
 
 Speech and year
-: The courts conduct business in [[skill-vylarilng|Vilari]]. The [[lore-commoncal|Vilérian Calendar]] counts 640 AF from the founding of the empire.
+: The courts conduct business in [[skill-vylarilng|Vilari]]{lang="vyl"}. The [[lore-commoncal|Vilérian Calendar]] counts 640 AF from the founding of the empire.
 
 ## Before You Go {#before-you-go}
 
-**Greetings.** Say _Dayon nardelon_ for hello. A host says _Dayon lokandon_ to welcome you. Give thanks with _Orfenon memramen_. The reply is _Ar nezora yarezor_.
+**Greetings.** Say [Dayon nardelon]{lang="vyl"} for hello. A host says [Dayon lokandon]{lang="vyl"} to welcome you. Give thanks with [Orfenon memramen]{lang="vyl"}. The reply is [Ar nezora yarezor]{lang="vyl"}.
 
-**Names.** Give your name, whom you serve and whose guest you are. Say Orzara _ohr-ZAH-rah_. See [[skill-vylarilng|the language guide]], [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
+**Names.** Give your name, whom you serve and whose guest you are. Say [Orzara]{lang="vyl"} (ohr-ZAH-rah). See [[skill-vylarilng|the language guide]], [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
 
 **At the boundary.** Use a gate-road across the [Clearance]{.name data-type="place/feature"}, the hundred feet of swept ground around the city. Cross elsewhere and the Watch can take you for a thief. Your employer can sponsor a waiver through the courts. It expires the moment your service ends.
 
@@ -84,7 +84,7 @@ Speech and year
 
 ### What a day's pay buys {#prices}
 
-Eight silver Bits make one Ardin. Each Bit, also called an Ogdel, is a wedge cut from an Ardin. A gold Solden is worth 160 Ardin. Carry small silver to market.
+Eight silver Bits make one [Ardin]{lang="vyl"}. Each Bit, also called an [Ogdel]{lang="vyl"}, is a wedge cut from an [Ardin]{lang="vyl"}. A gold [Solden]{lang="vyl"} is worth 160 [Ardin]{lang="vyl"}. Carry small silver to market.
 
 | Goods or work            | Bits |
 | ------------------------ | ---: |
@@ -106,55 +106,55 @@ Citizens can appeal to the imperial tribunals. They have a right to trial and pr
 
 ## A Republic, an Empire, and a Long Afternoon
 
-Patrician families founded the [[lore-vylarirpbl|Vilérian Republic]] around 650 BF. During [[lore-helionscnq|the conquest of Helionis]] its armies rode to war with the [Dragon Riders]{.name data-type="affiliation"}. The [[affiliation-ordoarcanis|Thordimalon]], the Arcane Order, received its charter in 73 BF. In [[lore-thefounding|the founding year]] a senator seized power with the support of the legions and the Order.
+Patrician families founded the [[lore-vylarirpbl|Vilérian Republic]] around 650 BF. During the conquest of [[lore-helionscnq|Helionis]]{lang="helo"} its armies rode to war with the [Dragon Riders]{.name data-type="affiliation"}. The [[affiliation-ordoarcanis|Thordimalon]]{lang="vyl"}, the Arcane Order, received its charter in 73 BF. In [[lore-thefounding|the founding year]] a senator seized power with the support of the legions and the Order.
 
-The Senate still lists lost territories among the provinces. Twelve years ago [[affiliation-cnfdrtntrzlnstts|Taruzel]] won independence after the defeat of an imperial squadron at [[place-tamzirshoals|the Tamzir Shoals]]. The merchants of [[place-helionis|Helionis]] have good reason to know which ports honor whose paper.
+The Senate still lists lost territories among the provinces. Twelve years ago [[affiliation-cnfdrtntrzlnstts|taruzel]]{lang="taru"} won independence after the defeat of an imperial squadron at the [[place-tamzirshoals|tamzir]]{lang="taru"} Shoals. The merchants of [[place-helionis|Helionis]]{lang="helo"} have good reason to know which ports honor whose paper.
 
 ## Who Holds Power
 
-The Orzas rules in name, and four parties contest the power in practice. The Orzas and his court hold tradition and the loyalty of the armies. The Senate holds the great families, debating in a bronze-doored chamber whose procedure is immaculate and whose authority erodes a little every decade. The military holds the swords, above all [[affiliation-sorvan|the Sorvan]], the imperial guard in [[place-arvon|Arvon]], the Inner City, who are best placed to guard an Orzas and best placed to unmake one. The Thordimalon holds magic, and is woven deeper into the state every reign. Weak Orzoi become puppets of the Senate or the Order; strong ones face conspiracies from both.
+The [Orzas]{lang="vyl"} rules in name, and four parties contest the power in practice. The [Orzas]{lang="vyl"} and his court hold tradition and the loyalty of the armies. The Senate holds the great families, debating in a bronze-doored chamber whose procedure is immaculate and whose authority erodes a little every decade. The military holds the swords, above all the [[affiliation-sorvan|Sorvan]]{lang="vyl"}, the imperial guard in [[place-arvon|Arvon]]{lang="vyl"}, the Inner City, who are best placed to guard an [Orzas]{lang="vyl"} and best placed to unmake one. The [Thordimalon]{lang="vyl"} holds magic, and is woven deeper into the state every reign. Weak [Orzoi]{lang="vyl"} become puppets of the Senate or the Order; strong ones face conspiracies from both.
 
-The old offices are still filled. A _tavos_ (consul) presides over the year. A _vornos_ declares the law. A _tarkelos_ answers for the treasury's revenue. A _theronos_ (censor) keeps the citizen roll. The Orzas is himself Sarnaks Maldor, chief priest of the state cult.
+The old offices are still filled. A [tavos]{lang="vyl"} (consul) presides over the year. A [vornos]{lang="vyl"} declares the law. A [tarkelos]{lang="vyl"} answers for the treasury's revenue. A [theronos]{lang="vyl"} (censor) keeps the citizen roll. The [Orzas]{lang="vyl"} is himself [Sarnaks]{lang="vyl"} [Maldor]{lang="vyl"}, chief priest of the state cult.
 
-In the capital, the inspectors of the [[affiliation-aediles|Pelthralon]] can shutter a shop, fine its keeper, or order a building pulled down, and bribing them is one of the city's oldest industries. Below the Senate the daily state runs through the [[affiliation-imprlscrblgld|Imperial Scribal Guild]], the tax courts of [[affiliation-tolvan|the Tolvan]] and the treasury of [[affiliation-tarmex|the Tarmeks Orzan]]. The capital beyond the Inner Wall answers to the five _veramusoi_ (curators of the city) of the [[affiliation-verdanorzara|Verdan Orzara]]. The guilds answer to [[affiliation-tevran|the Tevran Maldor]].
+In the capital, the inspectors of the [[affiliation-aediles|Pelthralon]]{lang="vyl"} can shutter a shop, fine its keeper, or order a building pulled down, and bribing them is one of the city's oldest industries. Below the Senate the daily state runs through the [[affiliation-imprlscrblgld|Imperial Scribal Guild]], the tax courts of the [[affiliation-tolvan|Tolvan]]{lang="vyl"} and the treasury of the [[affiliation-tarmex|Tarmeks Orzan]]{lang="vyl"}. The capital beyond the Inner Wall answers to the five [veramusoi]{lang="vyl"} (curators of the city) of the [[affiliation-verdanorzara|Verdan Orzara]]{lang="vyl"}. The guilds answer to the [[affiliation-tevran|Tevran Maldor]]{lang="vyl"}.
 
 ## The Legions
 
-Each legion carries an orkaima, a gilded eagle on a pole. A legion that loses its eagle faces disbandment. Two routes lead to promotion. Nobles buy commissions. Commoners earn rank through service. The two routes meet at the _Vallar_, a commoner promoted to officer for distinguished service.
+Each legion carries an [orkaima]{lang="vyl"}, a gilded eagle on a pole. A legion that loses its eagle faces disbandment. Two routes lead to promotion. Nobles buy commissions. Commoners earn rank through service. The two routes meet at the [Vallar]{lang="vyl"}, a commoner promoted to officer for distinguished service.
 
-An eighteen-year-old noble officer outranks a fifty-year-old senior centurion. The young officer is still expected to take the centurion's advice. Since the Taruzelian war only commoners face an extra examination on the way to a commission. The senior centurions regard it as an insult.
+An eighteen-year-old noble officer outranks a fifty-year-old senior centurion. The young officer is still expected to take the centurion's advice. Since the [taruzelian]{lang="taru"} war only commoners face an extra examination on the way to a commission. The senior centurions regard it as an insult.
 
-## The Thordimalon
+## The [Thordimalon]{lang="vyl"} {#the-thordimalon}
 
-Under [[lore-kandrol|the Kandrol]], the Order's charter, only members may practice, research or teach arcane lore. A child with talent must be reported and enrolled. A student may never teach even a sister a single trick. The [[affiliation-sekran|Arcane Inquisition]], the Sekran, pursues unlicensed practitioners and tries recruitment first.
+Under the [[lore-kandrol|Kandrol]]{lang="vyl"}, the Order's charter, only members may practice, research or teach arcane lore. A child with talent must be reported and enrolled. A student may never teach even a sister a single trick. The [[affiliation-sekran|Arcane Inquisition]], the [Sekran]{lang="vyl"}, pursues unlicensed practitioners and tries recruitment first.
 
-The chapter houses teach law and mathematics under the seal of the [[affiliation-panepistmm|Epistémion]]. In Orzara look for glow-lamps along the avenues. At [[place-palvar|the Grand Palace]] the [[place-magngndorery|Grand Orrery]] parades clockwork legionaries past the throne.
+The chapter houses teach law and mathematics under the seal of the [[affiliation-panepistmm|Epistémion]]{lang="vyl"}. In [Orzara]{lang="vyl"} look for glow-lamps along the avenues. At [[place-palvar|the Grand Palace]] the [[place-magngndorery|Grand Orrery]] parades clockwork legionaries past the throne.
 
-Two silences sit at the root of the Order, and scholars who pursue either are discouraged. In 75 BF an unchanneled release killed most of the Republic's arcanists, gathered with their books in the Alessan country to be registered ([[lore-recensio|the Therona of Alessa]]). The land is fenced at the Order's charge to this day. Around 45 BF the Dragon Riders were disbanded and the [[place-eyriearvel|Eyrie of the Dragon Riders]], under the palace hill, was sealed. The reason given is that the dragons made the Order's work impossible. The Helionite academies hold that there were never any dragons, and the [[lore-aelendnppl|Áelendan peoples]] hold that the mounts were drakes.
+Two silences sit at the root of the Order, and scholars who pursue either are discouraged. In 75 BF an unchanneled release killed most of the Republic's arcanists, gathered with their books in the Alessan country to be registered (the [[lore-recensio|Therona]]{lang="vyl"} of [Alessa]{lang="vyl"}). The land is fenced at the Order's charge to this day. Around 45 BF the Dragon Riders were disbanded and the [[place-eyriearvel|Eyrie of the Dragon Riders]], under the palace hill, was sealed. The reason given is that the dragons made the Order's work impossible. The [Helionite]{lang="helo"} academies hold that there were never any dragons, and the [[lore-aelendnppl|Áelendan peoples]] hold that the mounts were drakes.
 
-The account in [[lore-thebargain|The Bargain]] says the Republic offered to free the souls of dead dragons bound in jars at [[lore-dragondead|Theradon]]. In exchange the dragons fought its war. Each year the Republic freed a share of the souls until it [[lore-ridersdisb|refused to renew the agreement]]. The remaining souls are still sealed in the jars. In Orzara people say the jars lie beneath the palace.
+The account in [[lore-thebargain|The Bargain]] says the Republic offered to free the souls of dead dragons bound in jars at [[lore-dragondead|Theradon]]{lang="helo"}. In exchange the dragons fought its war. Each year the Republic freed a share of the souls until it [[lore-ridersdisb|refused to renew the agreement]]. The remaining souls are still sealed in the jars. In [Orzara]{lang="vyl"} people say the jars lie beneath the palace.
 
 ## The Gods and the Cult
 
-The [[affiliation-arldnpnthn|Aureldian Pantheon]] comprises the state faiths, and its Twelve give Orzara the number of its great public squares. [[lore-ardavondty|Árdavon]], keeper of the gates, lord of order and justice, is patron of the empire in name. On top of the pantheon sits the [[affiliation-imperialcult|Imperial Cult]], the veneration of dead Orzoi as divine or half-divine. Its temples stand in every city, and taking part is a religious act and a declaration of loyalty in one gesture, and it binds subjects of every faith to one ritual of allegiance.
+The [[affiliation-arldnpnthn|Aureldian Pantheon]] comprises the state faiths, and its Twelve give [Orzara]{lang="vyl"} the number of its great public squares. [[lore-ardavondty|Árdavon]], keeper of the gates, lord of order and justice, is patron of the empire in name. On top of the pantheon sits the [[affiliation-imperialcult|Imperial Cult]], the veneration of dead [Orzoi]{lang="vyl"} as divine or half-divine. Its temples stand in every city, and taking part is a religious act and a declaration of loyalty in one gesture, and it binds subjects of every faith to one ritual of allegiance.
 
-Beneath that order, Vilérian religion is busy and fickle. The capital is a bazaar of cults: [[affiliation-ashanpnthn|Ashaian fire-shrines]] draw fashionable devotees, [[affiliation-asguardian|Asguardian warrior-cults]] draw officers, and Helionite mysteries draw curious aristocrats. The dead of the capital lie outside the _thrima_ in the [[place-necropolisorzara|Necropolis]]. The clergy of the [[affiliation-selmoros|Faith of Sélmoros]], which venerates the Silent Judge, tend the graves with the Asguardian priests of [[affiliation-nahild|Nahild]]. People speak of the deeper vaults in lowered voices. The schismatic faith of [[affiliation-blackflame|the Black Flame]], which holds that fire purifies and the strong should rule, works through hidden shrines.
+Beneath that order, Vilérian religion is busy and fickle. The capital is a bazaar of cults: [[affiliation-ashanpnthn|Ashaian fire-shrines]] draw fashionable devotees, [[affiliation-asguardian|Asguardian warrior-cults]] draw officers, and [Helionite]{lang="helo"} mysteries draw curious aristocrats. The dead of the capital lie outside the [thrima]{lang="vyl"} in the [[place-necropolisorzara|Necropolis]]. The clergy of the Faith of [[affiliation-selmoros|Sélmoros]]{lang="elav"}, which venerates the Silent Judge, tend the graves with the Asguardian priests of [[affiliation-nahild|nahild]]{lang="nord"}. People speak of the deeper vaults in lowered voices. The schismatic faith of [[affiliation-blackflame|the Black Flame]], which holds that fire purifies and the strong should rule, works through hidden shrines.
 
-## Orzara
+## [Orzara]{lang="vyl"} {#orzara}
 
-Orzara, the Great City, holds something under a million people on the [[place-sixhillsvyl|Six Hills]] above the [[place-vylarisrvr|River Vilaris]]. The walled Inner City on [[place-arvel|Arvel]], closed to the common crowd, holds the palace, the Senate, and the bureaucracy. Below it the [Paldor]{.name data-type="place/feature"} runs dead straight from the great gate, wide enough for a cohort to march twenty abreast, lined with columns set with the bronze beaks of captured warships. The [Twelve Circles]{.name data-type="place/site"}, each three hundred yards of level pavement where building is forbidden, hold markets, games, festivals, and the occasional riot. Four streets in five are stairs, so draft animals stay outside the Clearance and the city moves on foot, on porters' backs, and in pedicabs drawn by trotting runners.
+[Orzara]{lang="vyl"}, the Great City, holds something under a million people on the [[place-sixhillsvyl|Six Hills]] above the [[place-vylarisrvr|River Vilaris]]. The walled Inner City on [[place-arvel|Arvel]]{lang="vyl"}, closed to the common crowd, holds the palace, the Senate, and the bureaucracy. Below it the [Paldor]{.name data-type="place/feature" lang="vyl"} runs dead straight from the great gate, wide enough for a cohort to march twenty abreast, lined with columns set with the bronze beaks of captured warships. The [Twelve Circles]{.name data-type="place/site"}, each three hundred yards of level pavement where building is forbidden, hold markets, games, festivals, and the occasional riot. Four streets in five are stairs, so draft animals stay outside the Clearance and the city moves on foot, on porters' backs, and in pedicabs drawn by trotting runners.
 
-Go to [[place-rathaunamelvar|The Racecourse]] for the chariot factions, whose rivalries spill from the track into brawls in the street. Go to the [[place-magntheatredstr|Theater District]] for masked players, late suppers, and intrigue, and to the [Grand Market Circle]{.name data-type="place/site"} for the banking houses of [[affiliation-danvar|The Bankers' Guild]]. The [[place-warrensorz|Warrens]] pack veteran-citizens into tenement _tengali_ of brick and timber above the Wharves. Beyond the Clearance the outskirts hold the smithies, tanneries, and gate-yards the city will not house, and most of the people who keep it running.
+Go to [[place-rathaunamelvar|The Racecourse]] for the chariot factions, whose rivalries spill from the track into brawls in the street. Go to the [[place-magntheatredstr|Theater District]] for masked players, late suppers, and intrigue, and to the [Grand Market Circle]{.name data-type="place/site"} for the banking houses of [[affiliation-danvar|The Bankers' Guild]]. The [[place-warrensorz|Warrens]] pack veteran-citizens into brick and timber tenements above the Wharves. Beyond the Clearance the outskirts hold the smithies, tanneries, and gate-yards the city will not house, and most of the people who keep it running.
 
 The gilt is wearing thin. The processional routes are immaculate; a street off them, the paving is patched in mismatched stone, fountains stand dry, and empty plinths mark where bronze was melted in a lean year. In confident years the Clearance is swept gravel; in lean ones shanties creep onto it, and Orzarans read the empire's fortunes by how far they have crept.
 
 ## The Four Provinces
 
-Choose [[affiliation-provinclys|Alessa]] for intrigue. Almost nothing there is more than a day's ride from a temple, a magistrate, and a tax-collector, and its towns and senatorial villas form an unbroken quilt around the capital on the best-kept roads in the empire. Its provincial capital is [[place-alyssar|Alessar]], and its forges make [[miscgear-vylsteel|Thalbezara Steel]], the alloy whose forging is a guarded secret and whose weapons command extraordinary prices across Ankaris.
+Choose [[affiliation-provinclys|Alessa]]{lang="vyl"} for intrigue. Almost nothing there is more than a day's ride from a temple, a magistrate, and a tax-collector, and its towns and senatorial villas form an unbroken quilt around the capital on the best-kept roads in the empire. Its provincial capital is [[place-alyssar|Alessar]]{lang="vyl"}, and its forges make [[miscgear-vylsteel|Thalbezara]]{lang="vyl"} Steel, the alloy whose forging is a guarded secret and whose weapons command extraordinary prices across Ankaris.
 
-Choose [[affiliation-provnchyln|Hilen]] for land and the people who own it. Its great families hold estates as large as valleys and send the capital its bread, wine, and oil through the market at [[place-aravantia|Aravantara]]; crossing a boundary stone there means passing from one lord's small world into the next. Choose [[affiliation-provincvld|Salkalon]] for the sea. [[place-mercavia|Delalara]] is the busiest commercial harbor in the empire, with foreign merchant quarters, and [[place-castamar|Kastamar]] builds the warships and holds the fleet command. Choose [[affiliation-provncmktr|Moktur]] for the frontier. Its military _therkoi_ (governors) at [[place-tyrellan|Tirellan]] rule like semi-independent warlords, even its market towns have walls, and some of its [[lore-varokhiclt|Varokh]] neighbors live inside the border while their cousins raid across it.
+Choose [[affiliation-provnchyln|Hilen]]{lang="vyl"} for land and the people who own it. Its great families hold estates as large as valleys and send the capital its bread, wine, and oil through the market at [[place-aravantia|Aravantara]]{lang="vyl"}; crossing a boundary stone there means passing from one lord's small world into the next. Choose [[affiliation-provincvld|Salkalon]]{lang="vyl"} for the sea. [[place-mercavia|Delalara]]{lang="vyl"} is the busiest commercial harbor in the empire, with foreign merchant quarters, and [[place-castamar|Kastamar]]{lang="vyl"} builds the warships and holds the fleet command. Choose [[affiliation-provncmktr|Moktur]]{lang="vyl"} for the frontier. Its military [therkoi]{lang="vyl"} (governors) at [[place-tyrellan|Tirellan]]{lang="vyl"} rule like semi-independent warlords, even its market towns have walls, and some of its [[lore-varokhiclt|Varokh]]{lang="varo"} neighbors live inside the border while their cousins raid across it.
 
-West of the provinces the [[place-kervaron|Kervaron Spine]] rises, which the Senate lists as imperial territory and the Áelendan hold as the sacred dwelling of [[affiliation-firstgods|the First Gods]]. Merchants crossing its passes pay the clans an informal passage-gift, and nobody calls it a toll. To the north lies the [[affiliation-hlykngdmnrtm|Holy Kingdom of Nartun]], Vilari-speaking and independent, whose people practice the Aureldian faiths with an intensity that makes Vilérian priests uncomfortable.
+West of the provinces the [[place-kervaron|Kervaron]]{lang="vyl"} Spine rises, which the Senate lists as imperial territory and the Áelendan hold as the sacred dwelling of [[affiliation-firstgods|the First Gods]]. Merchants crossing its passes pay the clans an informal passage-gift, and nobody calls it a toll. To the north lies the Holy Kingdom of [[affiliation-hlykngdmnrtm|Nartun]]{lang="vyl"}, Vilari-speaking and independent, whose people practice the Aureldian faiths with an intensity that makes Vilérian priests uncomfortable.
 
 ## What the City Recites
 
@@ -165,18 +165,18 @@ A newcomer hears lines from these at the patron's door, in court and on the marc
 - [[lore-morningcall|The Morning Call]] is a client-poet's satire on the patron's door, read after dinner on the Heights by the very houses it mocks.
 - [[lore-goldbandsng|The Song of the Gold Band]] is a legion's road-song of the eagle taken out of the reeds, learned by its recruits before the oath.
 - [[lore-eveningsongs|The Evening Songs]] are a frontier watch officer's elegies to a veteran's daughter, and soldiers' wives sing them in the Warrens.
-- [[lore-maskspraise|The Praise of the Masks]] is the funeral oration Hilen's rhetoric masters teach as the model of praising a house's masks.
+- [[lore-maskspraise|The Praise of the Masks]] is the funeral oration [Hilen]{lang="vyl"}'s rhetoric masters teach as the model of praising a house's masks.
 - [[lore-secondread|The Second Reading]] is the tale every legion chaplain hears on the night of his licensing, about the one small word that marks a reading he does not vouch for.
 
 ## People to Meet
 
 In the capital a party meets the reign's creditors and its heirs.
 
-The Orzas is [[being-zrmlshlrkls|Zarmelas Helarkales]]. The court names three possible successors. They are [[being-klvnsmrdvns|Kolvenas Mardovanes]], [[being-hlzrsvndrn|Halzoras Vendaren]] and [[being-dlmrsvrklns|Dalmeras Varkalenis]].
+The [Orzas]{lang="vyl"} is [[being-zrmlshlrkls|Zarmelas Helarkales]]{lang="vyl"}. The court names three possible successors. They are [[being-klvnsmrdvns|Kolvenas Mardovanes]]{lang="vyl"}, [[being-hlzrsvndrn|Halzoras Vendaren]]{lang="vyl"} and [[being-dlmrsvrklns|Dalmeras Varkalenis]]{lang="vyl"}.
 
-The banker is [[being-amrzvlds|Amarza Veldis]], whose house holds more of the throne's paper than any other. The veterans' stairs call [[being-sthmrrdln|Sathemar Ardelen]] their tribune. The High Flame-Warden is [[being-trzmsbrkrts|Torzemos Brakarates]].
+The banker is [[being-amrzvlds|Amarza Veldis]]{lang="vyl"}, whose house holds more of the throne's paper than any other. The veterans' stairs call [[being-sthmrrdln|Sathemar Ardelen]]{lang="vyl"} their tribune. The High Flame-Warden is [[being-trzmsbrkrts|Torzemos Brakarates]]{lang="vyl"}.
 
-On the road a party meets [[being-phltsklfts|Filezos Klethes]], who buys strangers' suppers at the Two Seals in Alessar. In Nartun the king is [[being-klvrsdrns|Kelvaras Daronis]]. The Holy Mother who anointed him is [[being-ilvnssrkls|Ilvenas Sarkelis]].
+On the road a party meets [[being-phltsklfts|Filezos Klethes]]{lang="vyl"}, who buys strangers' suppers at the Two Seals in [Alessar]{lang="vyl"}. In [Nartun]{lang="vyl"} the king is [[being-klvrsdrns|Kelvaras Daronis]]{lang="vyl"}. The Holy Mother who anointed him is [[being-ilvnssrkls|Ilvenas Sarkelis]]{lang="vyl"}.
 
 ## Glossary {#glossary}
 
@@ -195,11 +195,11 @@ Which office can answer your question?
 - [[affiliation-vylarinmpr|The Vilérian Empire]] for the state, its history, its provinces, and its relations
 - [[lore-hstrymdhln|The History of Viléria and Midhalión]] for the ages from the kings to the Shoals, and what each left owing
 - [[lore-vylarianclt|The Vilérian people]] for manners, patronage, and what a person owes
-- [[place-orzara|Orzara]] for the capital district by district, with [[place-arvon|the Inner City]] and [[affiliation-verdanorzara|the city's courts]]
+- [[place-orzara|Orzara]]{lang="vyl"} for the capital district by district, with [[place-arvon|the Inner City]] and [[affiliation-verdanorzara|the city's courts]]
 - [[doc-vylrnctznshp|Vilérian Citizenship]] and [[affiliation-vylrnmltry|the Vilérian Military]] for the citizen's bargain and the two tracks
-- [[affiliation-ordoarcanis|The Thordimalon]] for the monopoly, its ranks and the [[affiliation-sekran|Sekran (Arcane Inquisition)]]
-- [[place-vylariargn|The Viléria Region]] for the land, the roads, and the Kervaron Spine
-- [[skill-vylarilng|Vilari]], [[lore-vylrncrncy|the currency]], and [[affiliation-arldnpnthn|the Aureldian Pantheon]] for the systems a campaign touches most
+- The [[affiliation-ordoarcanis|Thordimalon]]{lang="vyl"} for the monopoly, its ranks and the [[affiliation-sekran|Sekran]]{lang="vyl"} (Arcane Inquisition)
+- [[place-vylariargn|The Viléria Region]] for the land, the roads, and the [Kervaron]{lang="vyl"} Spine
+- [[skill-vylarilng|Vilari]]{lang="vyl"}, [[lore-vylrncrncy|the currency]], and [[affiliation-arldnpnthn|the Aureldian Pantheon]] for the systems a campaign touches most
 
 **For the Game Master** · [[doc-vylariagm|Viléria (GM)]]
 
@@ -209,7 +209,7 @@ Which office can answer your question?
 
 ### Polities {#vylariargn-polities}
 
-The empire comes first, then its provinces. The Tevran of Elissara is the guild council of a free city outside the provinces. The holy kingdom of the north-east comes last.
+The empire comes first, then its provinces. The [Tevran]{lang="vyl"} of [Elissara]{lang="vyl"} is the guild council of a free city outside the provinces. The holy kingdom of the north-east comes last.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (

@@ -25,9 +25,9 @@ Four kinds of party find work on the islands, and each carries a grievance the c
 | A Free Captain's freemen  | Prize money the war never paid                         |
 | Strait watchers           | The empire's war-port across the narrows               |
 
-A party can arrive on a merchant ship at Besikar, cross the strait from Amradad with a caravan, or come aboard a Khelathi trader bound for the islands. A Taruzelian character might be a captain's mate whose captain owes the Compact, or a scribe of the Academy of the Tides with charts a guild wants. On shore you might meet a veteran's daughter who keeps her father's broadsheet, or a tribesman come down from the hills to collect what the cities promised. At the first quay, ask three questions: **Whose credit are you trading on? Which guild's flag do you sail under? Which side were you on at the Shoals?**
+A party can arrive on a merchant ship at [besikar]{lang="taru"}, cross the strait from [amradad]{lang="dunh"} with a caravan, or come aboard a [khelathi]{lang="khel"} trader bound for the islands. A [taruzelian]{lang="taru"} character might be a captain's mate whose captain owes the Compact, or a scribe of the Academy of the Tides with charts a guild wants. On shore you might meet a veteran's daughter who keeps her father's broadsheet, or a tribesman come down from the hills to collect what the cities promised. At the first quay, ask three questions: **Whose credit are you trading on? Which guild's flag do you sail under? Which side were you on at the Shoals?**
 
-Campaigns start well from a debt. A house calls in a loan from a captain who cannot pay, and the party is hired to collect, to hide him, or to sail his last cargo. A guild needs a witness moved quietly between two cities whose laws disagree about what she saw. A Free Captain offers a fair price for a manifest the Corsair League would kill to keep. A Vilérian agent wants something from the [[place-grandcnclhall|Grand Council Hall]] and will pay in coin no Taruzelian changer will touch.
+Campaigns start well from a debt. A house calls in a loan from a captain who cannot pay, and the party is hired to collect, to hide him, or to sail his last cargo. A guild needs a witness moved quietly between two cities whose laws disagree about what she saw. A Free Captain offers a fair price for a manifest the Corsair League would kill to keep. A Vilérian agent wants something from the [[place-grandcnclhall|Grand Council Hall]] and will pay in coin no [taruzelian]{lang="taru"} changer will touch.
 
 ## Three guilds and the veterans
 
@@ -35,7 +35,7 @@ The three guilds need each other and trust nothing about each other. The Compact
 
 Every faction here has a legitimate grievance and a ledger of its own wrongs. The guilds kept the islands solvent and out of Vilérian hands; the veterans were cheated; the Free Captains are heroes to the waterfront and murderers to the families whose cargoes they burn. A party that takes a job for one side is quickly offered a better one by another. Let the players choose whom to believe.
 
-Taruzel's debts are the engine of play. The Confederation owes the Compact; the merchant princes owe Au'Khelathu and the veterans; the veterans owe nobody and know it. A party that learns who holds which debt can bring down a house, free a prisoner or start the second revolution the waterfront has been waiting for. Decide early how far the guilds will go to keep that ledger closed.
+[taruzel]{lang="taru"}'s debts are the engine of play. The Confederation owes the Compact; the merchant princes owe [au'khelathu]{lang="khel"} and the veterans; the veterans owe nobody and know it. A party that learns who holds which debt can bring down a house, free a prisoner or start the second revolution the waterfront has been waiting for. Decide early how far the guilds will go to keep that ledger closed.
 
 ## Adventures
 
@@ -43,10 +43,10 @@ Taruzel's debts are the engine of play. The Confederation owes the Compact; the 
 
 - [[scenario-lstbtnrrws|The Last Boat Through the Narrows]] for the Review and the rising
 - [[scenario-frmnspttn|The Freeman's Petition]] for a Free Captain's claim carried into the Grand Council Hall
-- [[scenario-clsdroll|The Closed Roll]] for the Qizikuni's letters and the treasury's audit
+- [[scenario-clsdroll|The Closed Roll]] for the [qizikuni]{lang="taru"}'s letters and the treasury's audit
 - [[scenario-hllsndrfrtrs|The Hulls Under the Fortress]] for the strait seen from the Vilérian side
 
-Across the strait, [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]] is the frame in the capital of the empire Taruzel left.
+Across the strait, [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]] is the frame in the capital of the empire [taruzel]{lang="taru"} left.
 
 | Party concept             | Where it starts                                            |
 | ------------------------- | ---------------------------------------------------------- |
