@@ -255,7 +255,7 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
     delete meta.data.roman;
     meta.data.fields = meta.data.fields.slice(0, 3);
     meta.data.affixes = meta.data.affixes.filter((affix) => !PLACE_ENDINGS.includes(affix.form));
-    // The name tables also give these six personal names and the house name Kuomanei.
+    // The name tables also give these six personal names and the lineage name Kuomanei.
     assert.deepEqual(meta.data.register.splice(-7), [
         ...["koaluithei", "luithei", "korivani", "luathin", "ithovali", "theimanu"].map((name) => ({
             name,
