@@ -85,7 +85,9 @@ What if you never sail again? A sailor badly hurt at sea can count on work for l
 
 ### Two visits to the altar
 
-Before a voyage, the master and crew make an offering at the Wayfarer's altar. They give again on their return. Your family goes on the day you sail and the day you're due. In autumn the grain ships come in through fog. For a family waiting on [[place-oldmole|the Old Mole]], the harbor breakwater, your family may give its offering days before you can give yours.
+Before a voyage, the master and crew make an offering at the Wayfarer's altar. They give again on their return. Your family makes its offerings on the day you sail and the day you're due back.
+
+Autumn fog can delay the grain ships. Your family may spend days waiting on [[place-oldmole|the Old Mole]], the harbor breakwater, between their second offering and yours.
 
 Some old families also honor the gods of the north. At sea a crew can keep the [[affiliation-thrunvald|Faith of Thrunvald]] very quietly. At a winter wedding you can sing a hymn with one side of the family and a northern drinking song with the other. Try the smoked fish with olive oil and southern spices.
 

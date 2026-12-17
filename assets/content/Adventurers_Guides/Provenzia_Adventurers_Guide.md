@@ -30,7 +30,7 @@ _From [[lore-provenzianclt|Provénzian patronage]] and [[lore-courtlylove|the co
 
 The girl has a patron now. Every morning she can stand at his door among the people who depend on him. He can put work, money and introductions her way. When he crosses the square, her presence beside him shows the city how much support he commands.
 
-Here in [[place-provenzrgn|Provénzia]], on the warm southern shore of Aureldia, you can be a client and a patron at the same time. **When their interests clash, your household comes first, then your patron, your city and your own clients.** Ask the painter what he owes the girl.
+Here in [[place-provenzrgn|Provénzia]], on the warm southern shore of Aureldia, you can be a client and a patron at the same time. **Your family's good name comes first.** Next come your patron, your city and your own clients, in that order. Ask the painter what he owes the girl.
 
 ## A Character from Here {#a-character-from-here}
 

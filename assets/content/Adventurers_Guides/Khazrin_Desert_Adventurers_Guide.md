@@ -69,7 +69,7 @@ Year
 
 ## Whose turn is it to move?
 
-Your winter well lies in the shelter of the rocks. When the short rains bring up the spring grass you move the family and animals out to pasture. In summer you go higher for the last green patches. An empty spring may be the only water you can count on if the rains fail.
+Your winter well lies in the shelter of the rocks. When the short rains bring up the spring grass you move the family and animals out to pasture. In summer you go higher for the last green patches. An unattended spring may be the only water you can count on if the rains fail.
 
 The elders choose a chief from a strong family. In the gathering called a _juchon_ the chief speaks last. Even a chief needs the elders' assent to move camp or send out a raiding band.
 
@@ -91,7 +91,7 @@ On the first night of the grass the [[affiliation-rqdrtrb|Oroqidur]] teach their
 
 ## Before You Go {#before-you-go}
 
-### At an empty spring
+### At an unattended spring
 
 Look for a horse skull on a pole and a mark cut into stone or the oldest palm. **Tie a cloth to the pole and wait.** Keep your hands in sight. Leave the loads on the camels. Draw no water and light no fire. The owners may come at once or in the morning. They can refuse you.
 

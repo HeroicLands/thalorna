@@ -139,13 +139,19 @@ On a white road, ask at a shrine for food and a bed. The priest records your pas
 
 **Step aside for runners.** Even a lord may neither stop a runner nor inspect the cords. Harm a runner and you lose the right to the recitation at death.
 
-**Keep off marked fields under arms in the war month.** The [[affiliation-takingsocs|Taking Societies]] oversee hunts for captives. An armed man on the field can be taken. Kill on a treaty field and the other side takes you in the dead man's place. Captives die on the pyramid at the summer solstice.
+**Keep off marked fields under arms in the war month.** The [[affiliation-takingsocs#the-law-of-the-captive-hunt|Taking Societies]] oversee hunts for captives. An armed man on the field can be taken. Kill on a treaty field and the other side takes you in the dead man's place.
+
+**If someone is taken in a [[affiliation-takingsocs#the-treaty-hunt|treaty hunt]]**, ask the Marshal how many captives each side agreed to take. Anyone taken above that count must go home unharmed the same day.
+
+For a captive within the count, reach the taker quickly. The captive's family can negotiate a ransom with him only until the Dedicator of Captives assigns the prisoner to a rite.
 
 **A visiting mage should cast no spell where the count is kept.** [[affiliation-shaqalob|The Severers]] judge accusations of magic on a closed day. They leave a priest's rite alone on an open day, even if it fails. They treat foreign magic as speech outside the calendar. Their Examiner questions foreigners known to use magic and decides whether an act was magical. Buying a list of open days offers no defense.
 
 A sentence of **Blood-Denied** bars you from offering blood, the calendar and funeral rites. Death can follow. The order's law ends where the count ends. At sea out of sight of the shrines, the tables give no answer.
 
-Beware an offer to bring back the dead. [[affiliation-tzumaqkalanil|The Serpent Awakeners]] draw souls back from the labyrinth. The soul returns permanently damaged. Over weeks and months the person begins to decay.
+**Beware an offer to bring back the dead.** The [[affiliation-tzumaqkalanil#recruitment|Serpent Awakeners]] say they can draw a soul back from the labyrinth. The recently dead do rise. Over weeks and months their speech fails, their memories break apart and they hunger for living flesh.
+
+The orthodox priests teach that the soul returns permanently damaged and can never enter the labyrinth again. Their [[lore-chumtsena#the-blank-in-every-table|tables open no day for the rite]]. They have no way to check where a soul has gone.
 
 ## Which coast and which road?
 

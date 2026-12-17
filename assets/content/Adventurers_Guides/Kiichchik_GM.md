@@ -33,7 +33,7 @@ Neither account settles the question beyond the last shrine. Compare [[lore-chum
 
 ### The Round Turns
 
-The fifty-two-year round is about to turn. Every fire goes out and is drawn again from the sun. Each city's high priest carries a coal of the new fire to Kul'taq'an to choose the next Q'emul Tq'an.
+The fifty-two-year round is about to turn. Every fire goes out and is drawn again from the sun. Each city's high priest carries a coal of the new fire to Kul'taq'an. There the high priests choose the next Q'emul Tq'an, head of the [[affiliation-itsanihierarchy|Itsani Hierarchy]].
 
 Every conclave so far has chosen a high priest of Ish'ilankul. Each realm has something to spend on keeping or changing that outcome. K'ankul has the day-tables. Ne'ok Ba'ate holds the one road south. Shelem has the feathers every Sun Lord needs for the rites.
 

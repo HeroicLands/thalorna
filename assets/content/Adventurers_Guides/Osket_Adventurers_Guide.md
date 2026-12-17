@@ -76,7 +76,7 @@ At Oskhelt the animals live downstairs. Above them, houses share walls under roo
 
 In winter the market goes away and 640 people stay. The Suryadvar families put part of their fees into the common store. [[being-lhamotashor|Lhamo Tashoren]], a hearth-warden, has to make the food last and feed whoever comes through the door. The more often a guest comes back to spend a winter free, the harder that duty gets.
 
-One of the pleasures of a long evening indoors is hearing how somebody else managed it. [[lore-thirddoor|The Third at the Door]] puts a familiar drover and the warden's own kin outside a house in a lean winter. Only one can come in.
+One of the pleasures of a long evening indoors is hearing how somebody else managed it. In [[lore-thirddoor|The Third at the Door]] a warden feeds a drover who comes back every winter. When a Roadless man of her own blood knocks, she keeps the door shut.
 
 ### How a daughter learns
 

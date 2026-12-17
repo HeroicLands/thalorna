@@ -20,7 +20,7 @@ Run [[scenario-lampswenlorne|Pale Lamps on the Crown Road]] for a party from the
 
 At dusk the lamps burn without heat. Offer the shelter of the house and give the party time to examine the road. The woods hold a real danger. The dead reeve believes his oath requires him to keep every guest inside until the road is safe.
 
-If the party turns back, the lamps draw in other travelers. Killing the reeve while his board still stands leaves the danger in place. For the fate of the ledger see [[scenario-lampswenlorne#aftermath|the aftermath]].
+If the party turns back, the lamps draw in other travelers. A slate in the courtyard holds the guests' names. If the party destroys the reeve but leaves the slate standing, the lamps stay lit and the porters keep their posts. For the fate of the ledger see [[scenario-lampswenlorne#aftermath|the aftermath]].
 
 ## Is the hold awake? {#the-slumber}
 
