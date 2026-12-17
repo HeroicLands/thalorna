@@ -34,7 +34,7 @@ permissions:
 
 jobs:
     publish:
-        uses: HeroicLands/.github/.gitea/workflows/publish-package-cdn.yml@0d732a7d56cd67262c53908be9d19b08d7a092e7 # main
+        uses: HeroicLands/.github/.gitea/workflows/publish-package-cdn.yml@8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
         with:
             dest: ${{ inputs.dest }}
             set: ${{ inputs.set }}

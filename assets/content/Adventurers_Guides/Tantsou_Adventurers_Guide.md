@@ -5,14 +5,14 @@ type: doc
 subType: settingguide
 description: A signal fire burns unanswered on the northern wall. Find a place among the eight castes of Tantsou or learn how a visitor gets legal protection.
 tags: []
-data: {packFolder: adventurersguides, culture: tantsouclt}
+data: {packFolder: adventurersguides, culture: tantsouclt, banner: tantsoubnr}
 ---
 
 > The Pale had frozen nine days before, and that night the dead walked across it.
 >
 > First a stain on the bare far bank, then shapes on the moonlit ice, then hundreds of men coming over the river in no order at all. Nothing grew on either bank, not a bush, not a stump. There was nothing to hide behind, and they did not try. The wall stood above them, old stone cut deep with signs, shining pale under the moon.
 >
-> Nobody on the wall shouted. A clerk in a padded blue coat walked behind the soldiers with a brush. He checked the wooden tablet at each man's belt and wrote down what it said. _Second Son of the Ropemaker of the Clan of Reeds at the Ford, of Jenshou._ He came to the foreigner the captain had taken on because the roll was short. No tablet hung at the foreigner's belt. The clerk's brush stopped over the page, then moved on.
+> Nobody on the wall shouted. A clerk in a padded blue coat walked behind the soldiers with a brush. He checked the wooden tablet at each man's belt and wrote down what it said. "Second Son of the Ropemaker of the Clan of Reeds at the Ford, of [Jenshou]{lang="tant"}." He came to the foreigner the captain had taken on because the roll was short. No tablet hung at the foreigner's belt. The clerk's brush stopped over the page, then moved on.
 >
 > The dead reached the wall and climbed. They climbed badly, hands slipping on the carved stone, falling onto the ones below and rising again. On the tower the garrison's sorcerer laid both palms on the parapet. She was a girl of perhaps seventeen in a silk coat too fine for the wall, the seal of the house that owned her stitched at her shoulder. Her lips moved. All along the wall the climbing dead fell away at once, as though the stone had shrugged.
 >
@@ -31,6 +31,20 @@ The fire calls for sorcerers. The next garrison is close enough to send help. Th
 What about the foreigner he passed over? In the [[affiliation-tantsouempr|Empire of Tantsou]], **until a bureau gives you standing, the law offers you no protection**. You can't own property or sign a contract. The empire can punish you for an offense and take no action against someone who robs you.
 
 Most people here grow up knowing exactly where they belong. Your caste decides what work you can learn, whom you can marry and even whether you can have a name of your own.
+
+The two columns brushed across the sky in the banner above give the refrain of [[lore-unnumberedtwr|The Song of the Unnumbered Tower]].
+
+: The refrain of The Song of the Unnumbered Tower
+
+::: {.verse form=song lang=en work=refrain}
+No one counts the tower that has no number./
+The ice counts it, the ice counts nine.
+:::
+
+::: {.verse form=song lang=tant enc=tanttengchouenc work=refrain}
+mong chwo cheng wou, mong nong wan tsyau./
+chyau shou wan tsyau, jen wan tsyau.
+:::
 
 ## A Character from Here {#a-character-from-here}
 
@@ -117,7 +131,7 @@ In the north [[being-wogenhenzhuo|Wogen Henzhwo]] leads riders from [[place-blac
 
 ## What the Registers Keep
 
-At the Moon Festival tell [[lore-petitionseals|The Petition with Every Seal]]. A petition passes through every office in heaven and comes back with one seal too many. Soldiers sing [[lore-unnumberedtwr|The Song of the Unnumbered Tower]] about three men whose records are right even when their tower has no number.
+At the Moon Festival tell [[lore-petitionseals|The Petition with Every Seal]]. A petition passes through every office in heaven and comes back with one seal too many. In The Song of the Unnumbered Tower, an official gets the records of three dead soldiers right even though their tower has no number.
 
 ::: {.verse form=recitation lang=en work=tantsou-guide}
 The world was sorted once, and the sorting is not done./

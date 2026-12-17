@@ -151,7 +151,7 @@ jobs:
                   fetch-depth: 0
 
             - name: Check canonical git hooks
-              uses: HeroicLands/.github/actions/githooks@0d732a7d56cd67262c53908be9d19b08d7a092e7 # main
+              uses: HeroicLands/.github/actions/githooks@8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
 
             - name: Setup Node
               uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
@@ -260,16 +260,6 @@ jobs:
             # English register labels included.
             - name: Check vowel pairs
               run: npm run lint:vowel-pairs
-
-            - name: Checkout pinned preview contracts
-              if: ${{ !cancelled() }}
-              uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-              with:
-                  repository: HeroicLands/.github
-                  github-server-url: https://git.pupluppy.org
-                  ref: 37b1fa7cb6eb63fe6e54531e66a4d0ca61094442 # main
-                  path: trusted-preview-contracts
-                  persist-credentials: false
 
             # Heading outlines and land definitions of done, read from the notes.
             - name: Check note outlines

@@ -44,6 +44,26 @@ At the Reading, a priest reads the dead person's account aloud before the househ
 
 This is [[place-aukhelathrgq|Au'Khelathu]], on the north coast of Zerathia. The [[place-zumeleshrvr|Zumelesh]] runs north through desert to the sea. Every year it spills over its banks and leaves fresh black soil on the fields. For two years the water has fallen short. At the edges of the valley, families are deciding which fields they can afford to plant. If your neighbors fed you through the last bad year, **what do you owe them this time?**
 
+: The memorial of Meqes VI, carved in the sacred signs
+
+![[image-khelathubnr|The memorial of Meqes VI, carved in Khelathi-zethu]]{size=full-width}
+
+A sovereign's account is read too. His name, [⟦HOUSE_OF VERTICAL_JOINER THRONE BEGIN_ENCLOSURE WEIGH HORIZONTAL_JOINER SURVEY SAIL VERTICAL_JOINER SIX END_ENCLOSURE⟧]{enc=zxxzethuenc} ([Gar-Au Meqes VI]{.name data-type="being/npc" lang="khel"}), stands in the gold ovals. The wall, given whole in [[lore-khelathiclt|the Khelathi culture note]], ends with his weighing:
+
+::: {.verse form=memorial work=memorial lang=en}
+Before the gods the tablets lay level on the beam:/
+what he owed was closed, and nothing remained;/
+what was owed to him stood open./
+He went down owed.
+:::
+
+::: {.verse form=memorial work=memorial lang=khel}
+wanel zethqen qemlun az halzathal zamar nelgiru/
+galet zeqat elu saru ta khez thalel temun/
+galut zeqat ez saru/
+yarul saru nizar zeqatar
+:::
+
 ## A Character from Here {#a-character-from-here}
 
 Choose a beginning or roll a d4. The first three give you a home on the river. The fourth brings you here from abroad.

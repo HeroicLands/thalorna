@@ -5,7 +5,7 @@ type: doc
 subType: settingguide
 description: A veteran comes home to Orzara and his daughter packs to leave. Learn who can stay in the capital, what a pension buys and how to find a patron.
 tags: []
-data: {packFolder: adventurersguides, culture: vylarianclt}
+data: {packFolder: adventurersguides, culture: vylarianclt, banner: vylariabnr}
 ---
 
 > His daughter had left him the good bed. The mattress smelled of the lavender she had packed between the blankets. In twenty years of sleeping beside other men's boots he had forgotten how much room a man could take up.
@@ -36,7 +36,19 @@ _From [[doc-vylrnctznshp|Vilérian Citizenship]] and [[place-orzara|the boundary
 
 His wife keeps citizenship for life. His daughter has it only while she depends on him. Once she's on her own, she needs a right to stay in the capital in her own name.
 
-In the [[affiliation-vylarinmpr|Vilérian Empire]] most people are residents. You can be born here, pay taxes here and spend every working day inside Orzara. **Without citizenship or a court waiver, you sleep outside the boundary.** The [[affiliation-citywatchorz|City Watch]] recruits the veterans who enforce that rule.
+In the [[affiliation-vylarinmpr|Vilérian Empire]] most people are residents. You can be born here, pay taxes here and spend every working day inside [Orzara]{lang="vyl"}. **Without citizenship or a court waiver, you sleep outside the boundary.** The [[affiliation-citywatchorz|City Watch]] recruits the veterans who enforce that rule.
+
+The banner above shows the words cut along the frieze of the [Seldan]{lang="vyl"}, where [[affiliation-seldan|the Senate]] sits.
+
+: The inscription of the [Seldan]{lang="vyl"}
+
+::: {.verse form=inscription lang=en work=inscription}
+The Senate and the Citizens of Orzara
+:::
+
+::: {.verse form=inscription lang=vyl enc=vylsemaronenc work=inscription}
+Seldan ul verosai ol Orzara
+:::
 
 ## A Character from Here {#a-character-from-here}
 
