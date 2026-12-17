@@ -3,61 +3,135 @@ shortcode: sthmrchsadvguide
 name: {full: South Marches Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to the South Marches, the marcher clans, free companies, wells and road south of Bethua, and the ways a campaign begins there.
+description: A drover has leave to water his herd. The riders have shut the gate. Choose a clan or a caravan and follow the wells across the South Marches.
 tags: []
 data: {packFolder: adventurersguides, culture: okharinclt}
 ---
 
-> The caravan reaches the eastern wells at dusk, and the first thing you hear is the horses. Two hundred of them stand in long lines at the picket ropes beside a walled well, small and rough-coated and shifting their weight, and beyond them black goat-hair tents run out into the thorn with a cookfire in front of each. The light is low and brown. The air smells of dung smoke, hot stone and wet leather; a boy is hauling a bucket up from the well hand over hand, and the water that slops out of it is gone into the dust before it lands. Men stand by the tents with spears and short bows, and none of them points a weapon at you, and none of them puts one down. A child leads a goat through the caravan, slapping the pack-animals out of its way.
+> The boy was halfway up the slope when the gate of the old fort swung shut. He heard the bar fall into place.
 >
-> A broad man in a felted cloak, his beard braided with a strip of red wool, comes up the line of horses and stops at your lead camel without looking at the drover. "_okharé, ne thalé_," he says, a greeting that hails you as one of the people: Okharik one, greetings. "[Ukhedo]{.name data-type="being/npc"}, a Hasembe, tent-father of this well." He says it as if it settled something. He holds out a wooden bowl of soured milk, and he watches your hand take it before he says what an escort to the next stage costs.
+> "They haven't seen us," he said.
+>
+> His father pointed to a pair of heads above the broken brickwork. Below them the goats had begun to bunch against the gate.
+>
+> "Whose well is it?" his father asked.
+>
+> The boy knew. He could name the well and the clan that watered there. He could name the old man who had given them leave to bring the herd in before dark.
+>
+> "Good," said his father. "Now tell me whose horses those are."
+>
+> A dozen little horses grazed in the thorn beneath the wall. A gray mare lifted her head. The boy put two fingers in his mouth and whistled. She came straight to him.
+>
+> "That's my brother's."
+>
+> "Then go up and ask your brother what he wants for a drink."
 
-The [[place-sthmrchsrgn|South Marches]] are the dry country south of [[affiliation-mtrrchybth|Matriarchy of Bethua]], between the last of its irrigated strips and the edge of the [[place-cntrlrnfrsts|Central Rainforests]]. There is no river. Seasonal streambeds come off the highland spurs and run north, full for a season, and a line of wells across the scrub holds the country together. Marcher clans move sheep, goats and small horses between the forage belts, free companies hold the old forts, and one road crosses it all. Bethua claims it on its maps and takes tribute from it, and holds none of it.
+_From [[place-longwells|the Long Wells]] and [[affiliation-frcmpnssthmrchs|the Free Companies of the South Marches]]._
 
-**The one thing to understand first: whoever holds the well holds the road.** The Marches have no wall, no toll-house and no customs, only water, and so the well is the law. Every well has a clan that holds it now, and the clans' right to it is the one the Marches recognize, whoever dug it; a company's hold on a fort lasts as long as its riders do. A caravan that wants to cross pays the one who holds the next well, and the question of who that is this season is the first thing a guide is asked.
+The boy knows who owns the water. He has just found out who can keep him from it. **A clan claims the well. A company of riders can hold the fort around it.** Some of the young men who hire out to those companies come from the very tents that need the water.
+
+The [[place-sthmrchsrgn|South Marches]] lie south of the last irrigation canals of [[affiliation-mtrrchybth|the Matriarchy of Bethua]]. There is no river. The wells along the caravan road stand about a day apart. If the riders turn you away at dusk, how much water do you have left for tomorrow?
+
+## A Character from Here {#a-character-from-here}
+
+Choose a beginning or roll a d4.
+
+| d4  | Your place on the road                                                                             | Your choice                                                                                |
+| --- | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| 1   | You tend goats at [[place-thumbelcamp\|Thumbel Camp]]. You know which animals your aunt can spare. | She wants to keep a good doe out of the tribute herd. Which one do you offer in its place? |
+| 2   | You ride escort for hire. Your father puts your pay into the family herd.                          | Your cousin offers you a season with a free company. What would make you go?               |
+| 3   | You keep the milk for your household. Your sister taught you how much a flock needs to drink.      | Do you move the tents with her or stay by the well with the older folk?                    |
+| 4   | You came south with a Bethuan grain caravan. Your employer trusts you to bargain for water.        | How much grain would you give up for an escort as well?                                    |
+
+For family and work, compare [[affiliation-dorumbetribe|the Dorumbe Tribe]] and [[affiliation-hasembetribe|the Hasembe Tribe]]. Jump to [the words for water](#before-you-go) or [the camps and people](#everything-in-sthmrchsrgn).
+
+## At a Glance {#at-a-glance}
+
+Where
+: In [[place-xerathia|Zerathia]], between Bethua and the [[place-cntrlrnfrsts|Central Rainforests]]. Scrub and thorn cover the dry ground. Look for grass along the seasonal streams.
+
+People
+: About 60,000 people live in the Marches. The Dorumbe graze the west beneath the highland spurs. The Hasembe graze the east toward [[place-aukhelathrgq|Au'Khelathu]].
+
+Authority
+: A headman and clan elders lead each tribe. At [[place-dorumbecamp|Dorumbe Camp]] ask the [[being-wellselder|Elder of the Wells]] which clan waters first. At [[place-hasembecamp|Hasembe Camp]] ask the Hirer of Riders for an escort.
+
+Livelihood
+: Families keep sheep, goats and small horses. The eastbound caravans carry grain and cloth. Gold, turquoise and copper come west.
+
+Speech
+: The clans speak a local form of [[skill-okharclng|Okharik]]. Their kin live across the dry country in [[place-okharisrgn|Okharis]].
 
 ## What You Meet First
 
-The marcher clans are of the same stock as the frontier clans of [[place-okharisrgn|Okharis Region]] and speak a Marcher form of [[skill-okharclng|Okharik Language]]. Two tribes hold the country. The [[affiliation-dorumbetribe|Dorumbe Tribe]] graze the west, at the foot of the spurs, and carry the tribute to Bethua's frontier posts; the [[affiliation-hasembetribe|Hasembe Tribe]] graze the east along the road and sell riders and water to caravans. Each is led by a headman by descent and consent together, with the elders of its clans. Stock, wells and grazing pass from father to son, a clan's head is always a man, and a man bears arms as a matter of course.
+A herder can introduce himself by naming his well before he gives his own name. You might ride to the same water twice in a year and hardly recognize the camp. At Dorumbe Camp the well and rock cistern are there in every season. In the dry months about fifteen hundred people live around them. After the rains only a few hundred stay. The other families pack their black goat-hair tents and follow the grass south.
 
-The Marchers' ways are the reverse of Bethua's, and they know it. The matriarchy's ordering of the sexes is to a Marcher a standing offense, and a woman of Bethuan manner crossing the Marches meets a courteous coolness at every well.
+What if you own no goats? You can keep another household's animals for a share of the milk and the young. The head of the household speaks for you. If you have a herd of your own, the right to water it at your clan's wells goes with the job of speaking for everyone in your tents.
 
-Marchers do not own much that cannot be driven away, so hospitality is also accounting. You wait for leave before your beast drinks. A clan that has watered you owes you the water and no more, and a host's gift of soured milk is a challenge to be drunk, not a courtesy to be declined. Young men ride as light horse from boyhood and hire out to caravans and free companies, or raid the frontier when the grass is gone, and what they earn goes into the household's herd.
+The men lead the clans. A son inherits stock, grazing and rights to water from his father. Women manage the household and its milk. Imagine keeping the whole family fed through a dry season while your brother rides east for pay. He can come home with enough to buy more goats. You're the one who knows how little milk the last ones gave.
+
+### What the tribute buys
+
+The clans drive stock north to Bethua's frontier posts. In exchange they can graze their herds along the edge of the irrigated fields in the dry season. The **Hégissa**, the Bethuan official in charge of the southern cantons, takes delivery. Her authority stops at the last canal.
+
+[[being-mbareloddrmb|Mbarelo of the Dorumbe]] speaks for the western clans at the posts. His people also take the Hasembe share north. This year the rains fell short and the tribute is late. To a herder in the west, getting those animals safely to the posts matters more than a season's pay.
+
+At the eastern wells, [[being-khandoruhsmb|Khandoru of the Hasembe]] needs riders. The hiring tent finds work for men of both tribes. Now the Dorumbe need their horsemen home for the autumn drive. A caravan that can't hire an escort here has to bargain with the company at the next fort.
+
+## Before You Go {#before-you-go}
+
+**At the well.** Greet the people first. Ask leave before you let a beast drink. If you receive a bowl of cold soured milk, drink it. Getting water for your animals gives you no claim to supper or shelter. Ask your host about both before you unpack.
+
+| Occasion                | Say                              | Meaning                       |
+| ----------------------- | -------------------------------- | ----------------------------- |
+| Greeting                | _Okharé, ne thalé_               | Greetings, one of our people. |
+| The host invites you in | _Mbekom mbo_                     | Come inside.                  |
+| Asking for water        | _Ngem zhepimom, zharurom uzhoru_ | Please give water.            |
+| Giving thanks           | _Ngem zharom ndem_               | Thank you.                    |
+| Answering thanks        | _Mbenem beloru_                  | Gladly.                       |
+
+**Names.** Use Headman Khandoru when you meet him. Say Dorumbe _doh-ROOM-beh_ and Hasembe _hah-SEHM-beh_. See [[doc-titlelexcn|the Title Lexicon]] and [[doc-prnncthlrn|Pronouncing Thalorna]].
+
+**Paying your way.** A toll can take coin, stock or even water. Ask what the price covers. At Hasembe Camp you can water your beasts, buy a skin for the next stage and hire riders. Settle the escort price over milk in the largest tent beside the horse lines.
 
 ## Where to Go
 
-The Hasembe's well-camp, [[place-hasembecamp|Hasembe Camp]], is where a caravan hires its riders; [[place-dorumbecamp|Dorumbe Camp]] lies at the foot of the spurs, where the elders sit and the tribute stock is gathered. Between them runs [[place-marchesroad|the Marches Road]], a track and not a built road, that crosses the drylands from the Bethuan frontier toward the grazing selatu of [[place-aukhelathrgq|Au'Khelathu Region]]. A caravan with a good guide takes about twenty days.
+**Crossing from Bethua?** Follow [[place-marchesroad|the Marches Road]] east. Allow about twenty days with a good guide. The track follows the grass. Carry grain for the beasts and enough water for a dry stretch. Ask which well gave water this season before you set out.
 
-The wells are [[place-longwells|the Long Wells]], and the best of them are the Khelathi forts of [[place-khuqetzalu|Khuqet-Zalu]], a chain of broken mud-brick towers a day apart, each on a well and a standing cistern. The companies use them as lairs.
+**Looking for a family?** Turn off the road near the western spurs for Dorumbe Camp. The elders sit beside the well. For a smaller camp try Thumbel, where the clan pens its animals beside a cistern before the drive. There is no market there. Stay on the road for the hiring tents of Hasembe Camp.
+
+**Following the old tribute road?** The [[place-khuqetzalu|Khuqet-Zalu]] forts continue west toward the temple cities of Okharis. At each stop the Khelathi builders enclosed a well and a cistern with mud-brick walls. You can still see the inscriptions at the stops. Ask who occupies the fort before you approach to copy one.
 
 ## Who to Fear
 
-[[affiliation-frcmpnssthmrchs|The Free Companies of the South Marches]] are the Marches' marauders: bands of ten riders to a hundred, tolerated by the clans because they are useful against the north and because too many of the clans' own sons ride in them. The most feared are [[affiliation-jcklsthmrchs|the Jackals of the South Marches]], a company of the Houseless, women cast out of Bethua and eunuch-warriors cast out of its service, under [[being-argyrirjckl|Argirira the Jackal]]. They winter in the western stages and hit Bethuan targets by preference. The [[affiliation-spearsisterhood|Spear-Sisterhood]] looks at the forts from a distance and keeps a list of which are held.
+[[affiliation-jcklsthmrchs|The Jackals of the South Marches]] hold the western stages. [[being-argyrirjckl|Argirira the Jackal]] leads women cast out of Bethuan houses and eunuch warriors driven out of service. They favor Bethuan targets. The [[affiliation-spearsisterhood|Spear-Sisterhood]] watches the forts from a distance. Its patrols guard the frontier posts.
 
-The other dangers are the ordinary ones of dry country. The summers are long and fierce and the rains short; a streambed that was dry at noon can run at midnight, and a well that gave water last year may not give it this one.
+Smaller companies occupy the forts between the tribes' camps. The same riders who offer to escort one caravan can rob the next. Ask your guide how far the escort goes.
 
-## Ways In
+**Keep the beasts out of dry streambeds at night.** Rain in the highlands can flood the bed beneath you even if you haven't seen a cloud. Look for a lid on a cistern. An open one can make you sick.
 
-A caravan master wants an escort past the eastern stages and does not want the Jackals to be the company that gives it. [[being-khandoruhsmb|Khandoru of the Hasembe]] is determined that they not be, and the Hirer of Riders at Hasembe Camp will name his price for a party that takes the contract. The Dorumbe tribute is late: the winter rains came short, [[being-mbareloddrmb|Mbarelo of the Dorumbe]] has to tell the frontier posts so, and the Tribute-Bearer needs someone to drive the stock there before the Hégissa of the southern cantons decides that the clans mean to pay nothing. An adventure starts at a Bethuan frontier post south of [[place-sehela|Sehela]], where a Dorumbe rider calls across the wall at dusk. Two clans of the Dorumbe claim the same cistern at Dorumbe Camp, and the Elder of the Wells wants a witness who has no clan to favor.
+## Glossary {#glossary}
 
-:::secret {title="Scenarios that begin here"}
-The caravan escort east runs as the scenario [[scenario-nxtwllst|The Next Well East]]{.show}. The tribute drive runs as the scenario [[scenario-trbtftrdrv|The Tribute After the Drive]]{.show}.
-:::
+A **stage** is the stretch from one watering place to the next. A **tent-father** heads a household and speaks for it among the elders. The **tribute** is the stock the clans give Bethua for dry-season grazing.
 
-A scholar of [[place-khelunu|Khelunu]] wants squeezes of the stage-inscriptions at Khuqet-Zalu, and the company that holds the best-preserved fort wants to be paid for the visit. A merchant whose cargo cannot pass the Bethuan customs wants a guide for the whole length of the Marches Road. A young Hasembe horseman has come home from the Jackals' pay with more coin than a season of riding should earn, and his tent-father wants to know where it came from.
+For the wider customs of their kin, see the [[lore-okharinclt#glossary|Okharik glossary]] and [[skill-okharclng#dictionary|Okharik dictionary]].
 
-## Where to Read Next
+## Read On {#read-on}
 
-- [[place-sthmrchsrgn|The South Marches]] for the country, the tribute and Bethua's view of it
-- [[affiliation-dorumbetribe|The Dorumbe]] and [[affiliation-hasembetribe|the Hasembe]] for the two tribes, their offices and what each wants this year
-- [[place-marchesroad|The Marches Road]] and [[place-longwells|the Long Wells]] for the way across and the water along it
-- [[affiliation-frcmpnssthmrchs|The Free Companies]] and [[affiliation-jcklsthmrchs|the Jackals]] for the riders who hold the wells
-- [[place-khuqetzalu|Khuqet-Zalu]] for the forts and [[lore-templetrib|the Tribute of the Temple-Cities]] for who built them
-- [[lore-okharinclt|The Okhariks]] for wealth that walks and what a person owes
+What matters to a herding family?
+: Compare [[lore-okharinclt|Okharik households]] and [[lore-guestprice|the story told when children first carry milk to a guest]].
+
+Why do the forts run west?
+: [[lore-templetrib|The Tribute of the Temple-Cities]] tells why an empire dug wells across the dry country.
+
+Who can stop a caravan?
+: Look up [[place-longwells#who-uses-it|the clans' claims to water]], [[affiliation-frcmpnssthmrchs|the riders who occupy the forts]] and [[place-marchesroad#present|the tolls along the road]].
+
+**For the Game Master** · [[doc-thlgmdesk|Game Master Portal]]
 
 ## Everything in the South Marches {#everything-in-sthmrchsrgn}
 
-The lists below are built from the notes themselves. Together they name every polity, encampment and site of the South Marches that has a note, and a note of one of these kinds written later joins them without an edit to this guide.
+Find [a tribe](#sthmrchsrgn-polities), [a camp](#sthmrchsrgn-villages), [a road or fort](#sthmrchsrgn-sites) or [a person or company](#sthmrchsrgn-people).
 
 ### Polities {#sthmrchsrgn-polities}
 
@@ -67,12 +141,12 @@ Herding tribes keep the wells of the South Marches. Bethua claims the land and t
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'sthmrchsrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'sthmrchsrgn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -81,26 +155,27 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 held(addr) AS (
   SELECT p.address.canonical
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
     AND EXISTS (
       SELECT 1
       FROM notes l
       JOIN lands ON l.address.canonical = lands.addr
       WHERE (l.data.government IN (p.address.canonical, p.documentation)
              OR list_contains(p.data.range, l.address.canonical))
-        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+        AND l.state = 'full' AND l.documents IS NULL AND NOT list_contains(coalesce(l.tags, []), 'gm')
     )
     AND NOT EXISTS (
       SELECT 1
       FROM notes o
-      WHERE list_contains(p.data.range, o.address.canonical)
+      WHERE o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
+        AND list_contains(p.data.range, o.address.canonical)
         AND o.address.canonical NOT IN (SELECT addr FROM lands)
     )
 ),
@@ -116,13 +191,13 @@ tiered AS (
          coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
-          WHERE list_contains(p.data.parents, q.address.canonical) AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
+          WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
          1 AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT slug AS _ref,
        pname AS "Polity",
@@ -141,12 +216,12 @@ Encampments are counted under their tribe, and each one is named in the last col
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'sthmrchsrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'sthmrchsrgn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -161,11 +236,11 @@ JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
   AND g.type = 'affiliation'
   AND g.subType = 'polity'
-  AND NOT list_contains(coalesce(g.tags, []), 'gm')
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 WHERE r.type = 'place'
   AND r.subType = 'settlement'
   AND (r.data.type IS NULL OR r.data.type NOT IN ('metropolis', 'city', 'town'))
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 GROUP BY g.address.slug, g.name.full, g.nameSort
 ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -178,12 +253,12 @@ Ruins, landmarks, natural features, buildings and routes of the land, by kind.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'sthmrchsrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'sthmrchsrgn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -194,12 +269,18 @@ SELECT r.address.slug AS _ref,
        r.subType AS "Kind",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 WHERE r.type = 'place'
   AND r.subType IN ('site', 'feature', 'structure', 'route')
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
 ```
+
+### People and companies {#sthmrchsrgn-people}
+
+At the western wells find [[being-mbareloddrmb|Mbarelo]], the [[being-wellselder|Elder of the Wells]], the [[being-tributebrer|Tribute-Bearer]] and a [[being-dorumbrider|Dorumbe Rider]]. At Thumbel meet the [[being-thumbelhead|Clan Head]] and [[being-thumbelboy|Herder Boy]]. In the east find [[being-khandoruhsmb|Khandoru]] and a [[being-hiredmarchr|Hired Marcher Rider]].
+
+Among the [[affiliation-frcmpnssthmrchs|Free Companies]], see [[affiliation-jcklsthmrchs|the Jackals]], [[being-argyrirjckl|Argirira]], the [[being-jcklieutent|Lieutenant of the Jackals]] and a [[being-houslessftr|Houseless Fighter]].
