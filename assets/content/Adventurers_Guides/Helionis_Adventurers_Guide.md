@@ -30,7 +30,7 @@ _From [[lore-helioniteclt|the Helionites]] and [[affiliation-pelagora|Pelagora]]
 
 The people judging the magistrate may have to put to sea in those galleys. In [[affiliation-pelagora|Pelagora]] the citizens who vote for a voyage also pull the oars. The magistrate has offered to share their risk.
 
-Every magistrate begins a term with [[affiliation-ctysttshlns|an oath at an altar]] to take charge of something specific, perhaps the defenses of a town. At the end an auditor checks the accounts against that promise. Until the auditor clears the magistrate and the priest accepts the oath back, the [[lore-helioniteclt#what-deeds-earn-and-wrongs-cost|auditor's hold]] keeps the magistrate in town. A ship can sail without him.
+Even if the vote goes his way, the magistrate still needs the priest's leave to sail. At the start of his term he swore [[affiliation-ctysttshlns|an oath at Árdavon's altar]] to take charge of a public duty. At the end the auditor checks his accounts against that promise. The [[lore-helioniteclt#what-deeds-earn-and-wrongs-cost|auditor's hold]] keeps him in town until the auditor clears him and the priest takes back the oath. The ship can sail without him.
 
 In [[place-helionis|Helionis]] you defend your work where other people can question you. The **agorin**, the public market square, is a place to argue about the price of timber and the duties of a magistrate. If you grew up here, you learned early who gets to join the argument. If you came from abroad to settle here, you may have to find a citizen to speak for you.
 

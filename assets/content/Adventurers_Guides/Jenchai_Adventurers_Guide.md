@@ -3,7 +3,7 @@ shortcode: jenchaiadvguide
 name: {full: Jenchai Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "A retainer waits three days in the snow for his lord to release him from an order. Find your place in a village, a great hall or a summit shrine."
+description: "On the third morning a retainer still kneels in the snow, waiting for his lord to release him from an order. Find your place in a village, a great hall or a summit shrine."
 tags: []
 data: {packFolder: adventurersguides, culture: jenchaiclt}
 ---
@@ -32,7 +32,7 @@ data: {packFolder: adventurersguides, culture: jenchaiclt}
 
 _From [[lore-jenchaiclt|The Jenchai]] and [[place-jenchairgn|the Jenchai Region]]._
 
-The retainer has kept his lord's word better than the lord remembered it. In [[place-jenchairgn|Jenchai]], a lord can give a retainer a name, a seat in the hall and enough rice to feed a family. In return the retainer owes him a lifetime of service. What would you do if the order you had to obey put someone else in danger?
+The retainer has kept his lord's word better than the lord remembered it. In [[place-jenchairgn|Jenchai]], a lord can give a retainer a name, a seat in the hall and enough rice to feed a family. In return the retainer owes him a lifetime of service. Suppose you're the steward. Do you interrupt your lord at his meal or leave the man kneeling in the snow?
 
 Visitors have reason to learn whose word counts too. The Emperor can grant a lord the right to rule a mountain. Getting a cart of the [[affiliation-jenchaiempr|Emperor's own rice]] across that mountain takes the lord's help.
 
@@ -109,9 +109,9 @@ The [[lore-tanchei|Tanchei]] look after the shrine's lands and record what the v
 
 ## A Throne Short of Rice
 
-The people of Jenchai say heaven took the right to rule from mainland Tantsou and gave it to their Emperor. They call that right the [[lore-mandatehvn|Celestial Mandate]]. The islanders point to their unbroken imperial line. They point to the wars and conquests that broke the dynasties of Tantsou. The mainland still counts the islands as a rebel province, nine centuries after they broke away.
+The people of Jenchai say heaven took the right to rule from mainland Tantsou and gave it to their Emperor. They call that right the [[lore-mandatehvn|Celestial Mandate]]. The islanders trace an unbroken imperial line back to the governor who led the [[lore-jenchaiscs|secession]]. They point to the wars and conquests that broke the dynasties of Tantsou. The mainland still counts the islands as a rebel province. For nine centuries the two shores have traded raids as well as goods.
 
-That line came close to breaking in the [[lore-empseatwar|War of the Empty Seat]]. [[being-fuzoretired|Fuzo]] gave up the throne to secure the peace. His son [[being-weilengjnch|Weileng]] was eleven. Now twenty, he must support his father's household as well as his own. Each great lord collects the income from one village for the court and forwards as much as he chooses. In 639 AF the court received 4,100 bales against expenses of 9,000.
+Jenchai's own line came close to breaking in the [[lore-empseatwar|War of the Empty Seat]]. [[being-fuzoretired|Fuzo]] gave up the throne to secure the peace. His son [[being-weilengjnch|Weileng]] was eleven. Now twenty, he must support his father's household as well as his own. Each great lord collects the income from one village for the court and forwards as much as he chooses. In 639 AF the court received 4,100 bales against expenses of 9,000.
 
 Whenever a mountain changes hands, the Emperor issues the document that recognizes its new lord. He also sets the order of the envoys at the Dawn Rite. One step nearer the front can be worth a winter's bargaining.
 
@@ -150,7 +150,9 @@ At the shrine
 
 ### From the strait to court
 
-Allow a day or two to cross the [[place-easternstrt|Eastern Strait]]. Mainland traders bring tea, silver, jade and bronze and take home blades, lacquer, silk, dried fish and salt. Your ship needs permission from the house that controls each stretch of water. Rinjai's raiders watch the mouth. Shuiwojai's fleet holds the water off [[place-rojai|Rojai]].
+Allow a day or two to cross the [[place-easternstrt|Eastern Strait]]. Island raiders lie in wait off mainland harbors when the rice ships sail. Tantsou sends patrols and, from time to time, an invasion fleet. Storms and currents have [[place-easternstrt#the-wrecked-fleets|wrecked every one of those fleets]].
+
+Mainland traders bring tea, silver, jade and bronze and take home blades, lacquer, silk, dried fish and salt. Your ship needs permission from the house that controls each stretch of water. Rinjai's raiders watch the mouth. Shuiwojai's fleet holds the water off [[place-rojai|Rojai]].
 
 Give your port of departure at the quay. In the storm months leave the drowned soldiers' gear where it lies. Pilots refuse to carry a mainland soldier's sword or a company seal. A crew that finds one aboard throws it over at the first headland.
 

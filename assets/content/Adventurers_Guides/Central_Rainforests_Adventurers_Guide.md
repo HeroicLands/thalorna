@@ -32,7 +32,9 @@ _From [[lore-bikoclt|the Biko]], [[affiliation-liholatribe|the Lihola Tribe]] an
 
 The bowl lets both crews get on with the journey. Neither has to take orders from the other. On the [[place-luwabolu|Old River]] the Lihola send honey and ivory downstream. The Morola carry boats and cargo past the falls. At the landing they agree on a share of the load before anyone lifts a boat.
 
-If you're a guest of the Lihola, you can eat for three nights before anyone asks your business. If you grew up among these river-keepers, you know the [[lore-luwandoclt#what-the-forest-is|first fish of every catch]] goes back, even on a day when you have three extra mouths to feed. A child earns [[lore-luwandoclt#the-four-standings-and-the-leader|a voice in the band]] by catching a fish alone and returning it to the river.
+At a Lihola landing you're already a guest. The Lihola believe [[lore-luwandoclt#what-the-forest-is|the river brought you]] and expects its guests to eat. You get food and shelter for three nights before anyone asks your business.
+
+If you grew up among these river-keepers, you know the first fish of every catch goes back. A child earns [[lore-luwandoclt#the-four-standings-and-the-leader|a voice in the band]] by catching a fish alone and returning it to the river.
 
 The [[place-cntrlrnfrsts|Central Rainforests]] stretch across the middle of [[place-xerathia|Zerathia]]. You can travel from one end to the other speaking the same language. The next landing can have entirely different ideas about what you owe for supper.
 

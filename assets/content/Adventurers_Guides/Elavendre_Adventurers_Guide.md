@@ -28,7 +28,7 @@ _From [[affiliation-kngdmlvndr|Élavendre]], [[affiliation-alndnwrdns|the Áelen
 
 The Warden praised the song. **He never invited the bard across.** In the [[affiliation-kngdmlvndr|Kingdom of Élavendre]], the queen's authority ends at the tree line. Even a house that traces its descent to the [[lore-aelendnppl|Áelendan]], the peoples of the high country, needs their leave to enter.
 
-A debt of honor can outlive the person who made the promise. The [[affiliation-hsehalvireth|House of Hálvireth]] owes [[affiliation-hsehalvireth#present|a foster child]] to a family whose line has ended. Its bard sings the debt whenever she recites the line. If you belong to the house, that's part of your inheritance.
+Listen for Lothel's name in the song. The house of Orethan raised him. He owed the family [[affiliation-hsehalvireth#present|a foster child in return]]. The song says Orethan's line ran out before he paid. A debt of honor can outlive the person who made the promise. If you belong to the [[affiliation-hsehalvireth|House of Hálvireth]], that debt is part of your inheritance.
 
 At the autumn fair a song can count as evidence. A bard can sing the line within hearing of families who remember the same ancestors differently. As a guest, listen for the moment the song changes languages.
 

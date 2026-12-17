@@ -28,7 +28,7 @@ data: {packFolder: adventurersguides, culture: byzarianclt}
 
 _From [[lore-byzarianclt|the Bizarians]] and [[affiliation-byzarianlg|the Bizarian League]]._
 
-**The merchants still had a day.** A broken bridge gives neither of them an excuse. While there's time left on the contract, they can go together to an arbitrator they both trust and agree to new dates. Once the deadline passes, the debt stands.
+**The merchants still had a day.** That's why they could ask an arbitrator to reset the delivery date. The buyer has one more stop to make before sunset. He promised the silk to a third house, and he needs that house to agree to a new date too. Once the deadline passes, the debt stands.
 
 Would you hire the same seller again? In the [[affiliation-byzarianlg|Bizarian League]], you know something valuable about him now. He came to the hearing in time for you both to act. A counting-house apprentice learns from [[lore-wardensayings|The Sayings of the First Warden]] to declare a fault just as promptly. If the wool is damp, tell the buyer before the sale, even if it costs your master money.
 

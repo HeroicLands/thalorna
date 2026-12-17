@@ -14,7 +14,7 @@ data: {packFolder: adventurersguides, culture: aelwythanclt}
 >
 > The officer in her was a woman in a long charcoal coat with a brass chain of office at her throat. She did not raise her voice. "Reivònmuur is the other way, captain."
 >
-> The master looked at the chain, and at the second man in the boat, who held a tray lined with gray felt. He gave the order to come about.
+> Beside the officer a man held a tray lined with gray felt. The master looked at the chain, then at the tray. He gave the order to come about.
 >
 > Off the east beam, on a shore nobody on board could see, small lights were moving in the heather. They moved in a line at a walking pace. There was no road there.
 >
@@ -24,7 +24,7 @@ data: {packFolder: adventurersguides, culture: aelwythanclt}
 
 _From [[place-eilwith|Eilwìth]], [[affiliation-dunavarsynod|the Synod]] and [[lore-reevesthrees|the Reeve's Threes]]._
 
-The captain knew what skipping that harbor could cost his ruler. The [[affiliation-dunavarsynod|Dúnavarre Synod]] requires ships crossing between [[place-eilwith|Eilwìth]] and the mainland to call at [[place-ravenmoor|Reivònmuur]] in both directions. The Synod can withdraw a realm's court mages if its ships skip the harbor.
+The officer reminded the captain where the harbor lay. **The order to turn came from the captain.** The [[affiliation-dunavarsynod|Dúnavarre Synod]] requires ships crossing between [[place-eilwith|Eilwìth]] and the mainland to call at [[place-ravenmoor|Reivònmuur]] in both directions. If a realm lets its ships skip the harbor, the Synod can call its court mages home. The ruler who loses those advisers can't hire replacements.
 
 At the [[place-ravenmoor#the-compulsory-call|inspection quay]], officers examine anything that might be magical, including things a sailor can't explain. They often keep the object and offer compensation. You can refuse in principle.
 

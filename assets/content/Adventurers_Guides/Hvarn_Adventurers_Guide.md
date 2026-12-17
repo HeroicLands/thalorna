@@ -10,7 +10,7 @@ data: {packFolder: adventurersguides, culture: hvarnclt}
 
 > Forty people stood on one rope in the snow at the lip of the gorge, each with both hands on it.
 >
-> The bone-bringer went down on the end. The people at the rim could hear him in the cold shaded air: boots on rock, the creak of the line, then a long silence. Nobody spoke. A girl of about ten held the rope between her mother and a man old enough to be her grandfather, her lips moving. She was saying the saying at the rope, to herself, for something to say.
+> The bone-bringer went down on the end. The people at the rim could hear him in the cold shaded air: boots on rock, the creak of the line, then a long silence. Nobody spoke. A girl of about ten held the rope between her mother and a man old enough to be her grandfather, her lips moving. She was repeating the words she had learned while greasing the rope at home.
 >
 > At the bottom of the gorge the man they had come for lay under the lip of a ledge with snow in his beard. He had gone down in the autumn with a party. The hearth that had lost him had had no road since.
 >
@@ -26,9 +26,9 @@ data: {packFolder: adventurersguides, culture: hvarnclt}
 
 _From [[lore-hvarnclt|the Hvarn]], [[lore-rollupshelf|The Roll of the Upper Shelf]] and [[lore-ropesayings|The Sayings at the Rope]]._
 
-Forty people can now tell the widow exactly where they found her husband. Among the [[affiliation-hvarnguides|Hvarn]], the roll of the dead records where each body lay. A child who takes the dead man's name learns that place. A guide leading you across the mountains learns where the ground gives way.
+**The girl on the rope helped find him.** That's why the Bone-bringer said "we." Among the [[affiliation-hvarnguides|Hvarn]], you say "I" for what you did yourself and "we" for what you did on the rope together. Only one man went down into the gorge. All forty can tell the widow exactly where her husband lay.
 
-The Bone-bringer says "we" because it took everyone on the rope to bring the man up. The **hearth**, or household, responsible for the crossing has lost its turn to guide travelers for pay. Bringing him home can help the household make its case when the winter council shares out the crossings again.
+The roll of the dead records where each body lay. A child who takes the dead man's name learns that place. A guide leading you across the mountains learns where the ground gives way. The **hearth**, or household, responsible for the crossing has lost its turn to guide travelers for pay. Bringing him home can help the household make its case when the winter council shares out the crossings again.
 
 ## A Character from Here {#a-character-from-here}
 

@@ -24,13 +24,15 @@ data: {packFolder: adventurersguides, culture: bethuanclt}
 >
 > A woman in a blue mantle was already walking toward them with a clerk at each shoulder. She did not hurry. "House Khalath-Mara," she said to the Spear-Sisters. "He is ours while his ship lies here." She held out her hand, palm up. It took him a moment to understand that she meant the sword.
 >
-> He gave it to her. A clerk wrapped it in cloth and sealed the case. The spears went back to the ground.
+> He gave it to her. A clerk wrapped the sword in cloth, slid it into a case and sealed it. The spears went back to the ground.
 >
 > He walked up the quay a step behind the woman in the blue mantle, and nobody looked at him at all.
 
 _From [[lore-bethuanclt|the Bethuans]], [[affiliation-spearsisterhood|the Spear-Sisterhood]] and [[place-bethura|Bethura]]._
 
-The woman in blue has taken responsibility for a stranger carrying a sword. In the [[affiliation-mtrrchybth|Matriarchy of Bethua]], a Bethuan man outside the warrior order called the Spadai faces the death penalty for possessing one. A foreign man can trade in his own name here. How far the [[lore-bethuanclt#the-place-of-men|law on men]] applies to his weapons is a question for the guards. **Leave your sword aboard.**
+House Khalath-Mara now holds the sword and answers for the young man until his ship leaves. If you're the captain's son, what will you owe the woman in blue when you come back for your father's sword?
+
+In the [[affiliation-mtrrchybth|Matriarchy of Bethua]], a Bethuan man outside the warrior order called the Spadai faces the death penalty for possessing a weapon. A foreign man can trade in his own name here. How far the [[lore-bethuanclt#the-place-of-men|law on men]] applies to his weapons is a question for the guards. **Leave your sword aboard.**
 
 If you grew up here, "Whose man are you?" has an ordinary answer. A man works for the woman who holds him. A shipwright can put a price on every plank, but only his mistress can promise you his labor. A House owns its workshops, orchards and ships. Its head, the Dómissa or House-Mother, chooses a daughter to inherit her authority.
 

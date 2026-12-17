@@ -10,23 +10,25 @@ data: {packFolder: adventurersguides, culture: charvadclt}
 
 > The guard at the mouth of the hollow had sworn the persons' oath, so she stood without a lamp. The persons had no use for one.
 >
-> They came in over the ridge at dusk, in knots of four and six and eight, gliding between the oaks with no more noise than falling leaves. Each knot settled on a lone tree and hung there, a field's width from the next. The calling began. It was not speech so much as a chord, voices in four places at once, rising and answering.
+> They came over the ridge at dusk in little knots, gliding between the oaks with no more noise than falling leaves. Each knot settled on a lone tree and hung there, a field's width from the next. The calling began. From the first tree came a chord of voices, all saying the same name.
 >
 > Each person gave its name and its number. "At eight." "At six." "At seven." The guard knew the roll by now. When the person on the last oak spoke, she heard it before she understood it.
 >
 > "At four."
 >
-> Last night it had said five. A hawk had taken a body at sundown. The calling stopped. Then every person on the ridge shifted on its branch at once, with a long rustle. Nobody had spoken a word against anything.
+> Last night it had said five. A hawk had taken a body at sundown. The calling stopped. Then every person on the ridge shifted on its branch at once, with a long rustle.
 >
-> One by one the bodies dropped from the trees into the hollow behind her, each person giving one. They lay in a heap and did not move. A person at four hung in its tree and gave nothing.
+> When the talk began again, the guard heard the four voices from the last oak take their turn. They spoke for a long time.
 >
-> For a time there was only the wind in the oak leaves. Then, from the hollow, one voice began to speak out of many mouths, slowly, as if it had only just woken.
+> From the first oak a single body dropped and glided into the hollow. Others followed, one from each person joining the assembly. They settled together in a heap and lay perfectly still.
 >
-> She kept her back to it and watched the dark road.
+> The guard looked up at the last oak. All four were still there.
+>
+> She turned her back to the hollow and watched the dark road.
 
 _From [[lore-charvadclt|the Charvad]] and [[place-zhtvsh|Zhitavesh]]._
 
-**The hawk cost that person its vote.** A [[lore-flkcharvad|Charvad person]] is one mind shared by four to eight blind gliders. Each glider is a [[being-skavel|Skavel]]. A person needs four bodies together to keep thinking. With five it can spare one for the assembly. There the bodies from many persons form a single mind to decide a question.
+**The hawk cost that person its vote.** A [[lore-flkcharvad|Charvad person]] is one mind shared by four to eight blind gliders. Each glider is a [[being-skavel|Skavel]]. A person needs four bodies together to keep thinking. With five it can spare one for the assembly. The bodies in the hollow share one mind until they reach a decision. They can't move or speak until they part.
 
 At four you can still call the debate. Let one body stray beyond reach, though, and you [[lore-charvadclt#ending|cease to exist]]. That's why a ferryman on the edge of the groves has to count passengers carefully. A river between the bodies can break their connection. If three are aboard and the fourth still hangs from the bank, wait.
 
