@@ -115,7 +115,7 @@ Use dovaq when asking for the chief. Give your own name and say whose salt you'v
 
 ### On the road
 
-**As caravan master**, you buy water at the agreed wells, a _sovid_ (rider) and the tribe's protection. Keep armed people on the track. No hunting. If the tribe's own people rob you, the tribe owes restitution. If outsiders rob you in its territory, the tribe takes up the feud.
+**As caravan master**, you buy water at the agreed wells, a sovid (rider) and the tribe's protection. Keep armed people on the track. No hunting. If the tribe's own people rob you, the tribe owes restitution. If outsiders rob you in its territory, the tribe takes up the feud.
 
 At [[place-yemokwell|Yemok]], show your string of tokens to the riders waiting at the trough. The outgoing rider carries a _qibud_, a tally of cord or clay cut with the tribe's sign. Until the next tribe sees the token, it owes you nothing.
 
