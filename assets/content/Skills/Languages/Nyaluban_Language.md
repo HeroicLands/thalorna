@@ -6349,10 +6349,6 @@ data:
       gloss: "I stay; to abide, to stay near"
       source: {kind: coined}
       built: [mi-, zhone]
-    - form: nkulu enyi-ki
-      class: call
-      field: Everyday speech
-      gloss: "elder, a respectful form of address with the middle tone of deference"
   icon: icon-speaking
   templatePriority: null
   parent: sohl-note-skill-lang
