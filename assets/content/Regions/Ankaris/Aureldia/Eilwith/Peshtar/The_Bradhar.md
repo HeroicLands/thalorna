@@ -482,7 +482,7 @@ data:
       holder: "Its hill clan"
       population: {actual: 380}
       market: local
-      notes: "Moor Glen. A clan village of a hill clan under the pines, whose mares run on the heights above."
+      notes: "Heath Glen. A clan village of a hill clan under the pines, whose mares run on the heights above."
       lat: null
       long: null
       tributeTo: null
@@ -944,7 +944,7 @@ data:
       holder: "Its hill clan"
       population: {actual: 92}
       market: local
-      notes: "White Moor. A sheep and goat hamlet below the snow line, whose clan keeps its mares on the heights above."
+      notes: "White Heath. A sheep and goat hamlet below the snow line, whose clan keeps its mares on the heights above."
       lat: null
       long: null
       tributeTo: skaroban
@@ -1014,7 +1014,7 @@ data:
       holder: "Its hill clan"
       population: {actual: 43}
       market: subsistence
-      notes: "Brown Moor. A horse camp on the heights where the mares run, where the clan's brood mares graze above the trees."
+      notes: "Brown Heath. A horse camp on the heights where the mares run, where the clan's brood mares graze above the trees."
       lat: null
       long: null
       tributeTo: shedoban
@@ -1098,7 +1098,7 @@ data:
       holder: "Its hill clan"
       population: {actual: 25}
       market: subsistence
-      notes: "Blood Moor. A summer camp of a hill clan above the pines, where the clan's brood mares graze above the trees."
+      notes: "Blood Heath. A summer camp of a hill clan above the pines, where the clan's brood mares graze above the trees."
       lat: null
       long: null
       tributeTo: mougel
@@ -1140,7 +1140,7 @@ data:
       holder: "Its hill clan"
       population: {actual: 22}
       market: subsistence
-      notes: "Stone Moor. A herding camp on the high moor above the pines, where the camp's herders sleep beside the herd."
+      notes: "Stone Heath. A herding camp on the high moor above the pines, where the camp's herders sleep beside the herd."
       lat: null
       long: null
       tributeTo: oskoban

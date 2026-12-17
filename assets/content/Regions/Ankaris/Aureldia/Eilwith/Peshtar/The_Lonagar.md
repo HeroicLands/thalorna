@@ -160,7 +160,7 @@ data:
       holder: "Its clan"
       population: {actual: 570}
       market: local
-      notes: "Lake Moor. The fold of a clan running down through the moor to an inlet, whose shaman reads the fog for the boats."
+      notes: "Lake Heath. The fold of a clan running down through the moor to an inlet, whose shaman reads the fog for the boats."
       lat: null
       long: null
       tributeTo: null
@@ -202,7 +202,7 @@ data:
       holder: "Its clan"
       population: {actual: 690}
       market: local
-      notes: "Red Moor. A wooded fold on the cliff coast, whose war-chief makes the clan's bargains with the coasters."
+      notes: "Red Heath. A wooded fold on the cliff coast, whose war-chief makes the clan's bargains with the coasters."
       lat: null
       long: null
       tributeTo: null
@@ -244,7 +244,7 @@ data:
       holder: "Its clan"
       population: {actual: 500}
       market: local
-      notes: "Sky Moor. The fold of a clan on the cliff coast, whose trading place above the tide meets the coasters."
+      notes: "Sky Heath. The fold of a clan on the cliff coast, whose trading place above the tide meets the coasters."
       lat: null
       long: null
       tributeTo: null
@@ -860,7 +860,7 @@ data:
       holder: "Its clan"
       population: {actual: 310}
       market: local
-      notes: "Fog Moor. A fold where the fog is thickest, which the jarls' ships have not reached."
+      notes: "Fog Heath. A fold where the fog is thickest, which the jarls' ships have not reached."
       lat: null
       long: null
       tributeTo: null

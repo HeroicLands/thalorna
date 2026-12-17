@@ -3,7 +3,7 @@ shortcode: kingdmdnvr
 name: {full: Kingdom of Dúnavarre, demonym: Dúnavarran}
 type: affiliation
 subType: polity
-description: "Island kingdom of Eilwìth ruled directly by a synod of Thordimalon mages—unique on Ankaris as the only polity where the Arcane Order holds direct political power."
+description: "Island kingdom of Eilwìth ruled directly by a synod of Thordimalon mages. It is unique on Ankaris as the only polity where the Arcane Order holds direct political power."
 data:
   lang: aelw
   templatePriority: null
@@ -25,7 +25,7 @@ data:
       - level: 2
         title: Subject
         description: >-
-          Free at law, taxed, protected and governed—and with no voice whatever in how.
+          Free at law, taxed, protected and governed, and with no voice whatever in how.
       - level: 3
         title: Freeman of a Chartered Town
         description: >-
@@ -33,7 +33,7 @@ data:
       - level: 4
         title: "Noble"
         description: >-
-          Permitted to practice an art the Synod regulates—physic, letters, minor sorcery—under its inspection.
+          Permitted to practice an art the Synod regulates (physic, letters, minor sorcery) under its inspection.
       - level: 5
         title: Synod Member
         description: >-
@@ -61,7 +61,7 @@ data:
         heldBy: 3
       Archivist:
         description: >-
-          Keeper of the Synod's records—and, it is widely believed, of a great deal that is not written down. Held by a Synod Member.
+          Keeper of the Synod's records and, it is widely believed, of a great deal that is not written down. Held by a Synod Member.
         heldBy: 5
       Ambassador:
         description: >-
@@ -935,7 +935,7 @@ data:
       holder: affiliation-dunavarsynod
       population: {actual: 720}
       market: local
-      notes: "Sand Moor. A harbor village at the foot of the headland moors, whose boats work the water between the headlands."
+      notes: "Sand Heath. A harbor village at the foot of the headland moors, whose boats work the water between the headlands."
       lat: null
       long: null
       tributeTo: null
@@ -963,7 +963,7 @@ data:
       holder: affiliation-dunavarsynod
       population: {actual: 780}
       market: local
-      notes: "Cold Moor. A harbor village under the moor headlands, which holds its anchorage for the Synod."
+      notes: "Cold Heath. A harbor village under the moor headlands, which holds its anchorage for the Synod."
       lat: null
       long: null
       tributeTo: null
@@ -1005,7 +1005,7 @@ data:
       holder: affiliation-dunavarsynod
       population: {actual: 680}
       market: local
-      notes: "Dun Moor. An anchorage village on the open coast between two harbors, whose boats work the water between the headlands."
+      notes: "Dun Heath. An anchorage village on the open coast between two harbors, whose boats work the water between the headlands."
       lat: null
       long: null
       tributeTo: null
@@ -1019,7 +1019,7 @@ data:
       holder: affiliation-dunavarsynod
       population: {actual: 670}
       market: local
-      notes: "Silent Moor. An anchorage village in a sheltered anchorage of the coast, whose boats land their catch at Reimauth's quays."
+      notes: "Silent Heath. An anchorage village in a sheltered anchorage of the coast, whose boats land their catch at Reimauth's quays."
       lat: null
       long: null
       tributeTo: null
@@ -1187,7 +1187,7 @@ data:
       holder: affiliation-dunavarsynod
       population: {actual: 710}
       market: local
-      notes: "Ash Moor. A valley estate at the edge of the forest, which the Order's patrols watch from the road."
+      notes: "Ash Heath. A valley estate at the edge of the forest, which the Order's patrols watch from the road."
       lat: null
       long: null
       tributeTo: null
@@ -1313,7 +1313,7 @@ data:
       holder: affiliation-dunavarsynod
       population: {actual: 720}
       market: local
-      notes: "Iron Moor. An estate on the road the Order cut toward Teilvari."
+      notes: "Iron Heath. An estate on the road the Order cut toward Teilvari."
       lat: null
       long: null
       tributeTo: null
@@ -1341,7 +1341,7 @@ data:
       holder: affiliation-dunavarsynod
       population: {actual: 800}
       market: local
-      notes: "Sun-Warmed Moor. A hill estate behind the plain, whose tenants burn charcoal and keep swine on the wooded hills."
+      notes: "Sun-Warmed Heath. A hill estate behind the plain, whose tenants burn charcoal and keep swine on the wooded hills."
       lat: null
       long: null
       tributeTo: null
@@ -1467,7 +1467,7 @@ data:
       holder: affiliation-dunavarsynod
       population: {actual: 130}
       market: subsistence
-      notes: "Moon Moor. A hamlet of the moor country behind the coast, whose shepherds bring the wool down to the estates' stewards."
+      notes: "Moon Heath. A hamlet of the moor country behind the coast, whose shepherds bring the wool down to the estates' stewards."
       lat: null
       long: null
       tributeTo: iistwater
@@ -1518,15 +1518,15 @@ sohl: {system: {commonSkills: [aelwthlng, elvndrlng]}}
 
 ## Overview
 
-Dúnavarre is the most powerful and diplomatically active kingdom on [[place-eilwith|Eilwìth]], occupying the southeastern coast of the island where the best natural harbors face the open sea toward [[place-elavendre|Élavendre]] and the mainland beyond. Where other Eilwìthan polities look inward—to the mysteries of the great central lake or the feudal quarrels of the lowlands—Dúnavarre looks outward, maintaining trade and diplomatic ties with the [[affiliation-kngdmlvndr|Kingdom of Élavendre]], the [[affiliation-kngdmprvnz|Kingdom of Provénzia]], and even the courts of the [[affiliation-vylarinmpr|Vilérian Empire]]. The kingdom holds the land of [[place-dunavarre|Dúnavarre]].
+Dúnavarre is the most powerful and diplomatically active kingdom on [[place-eilwith|Eilwìth]], occupying the southeastern coast of the island where the best natural harbors face the open sea toward [[place-elavendre|Élavendre]] and the mainland beyond. Where other Eilwìthan polities look inward, to the mysteries of the great central lake or the feudal quarrels of the lowlands, Dúnavarre looks outward, maintaining trade and diplomatic ties with the [[affiliation-kngdmlvndr|Kingdom of Élavendre]], the [[affiliation-kngdmprvnz|Kingdom of Provénzia]], and even the courts of the [[affiliation-vylarinmpr|Vilérian Empire]]. The kingdom holds the land of [[place-dunavarre|Dúnavarre]].
 
 ## Government
 
-Dúnavarre is unique in the [[place-ankrscntnnt|Ankaris Continent]]—and possibly in the known world—as a kingdom ruled directly by a synod of mages belonging to the [[affiliation-ordoarcanis|Thordimalon]]. Where elsewhere the Arcane Order operates through influence, court intrigue, and institutional leverage, in Dúnavarre the mages simply govern. The [[affiliation-dunavarsynod|Synod]] sets policy, administers justice, directs diplomacy, and commands the kingdom's military forces through appointed officers.
+Dúnavarre is unique in the [[place-ankrscntnnt|Ankaris Continent]] (and possibly in the known world) as a kingdom ruled directly by a synod of mages belonging to the [[affiliation-ordoarcanis|Thordimalon]]. Where elsewhere the Arcane Order operates through influence, court intrigue, and institutional leverage, in Dúnavarre the mages simply govern. The [[affiliation-dunavarsynod|Synod]] sets policy, administers justice, directs diplomacy, and commands the kingdom's military forces through appointed officers.
 
-How the Arcane Order came to rule Dúnavarre outright is a matter of historical debate. The kingdom's own chronicles present it as a natural evolution—over three reigns, mage-advisors gradually assuming the responsibilities that incompetent kings could not handle, until the crown became ceremonial and was eventually set aside altogether. The last king, [Yenral]{.name data-type="being/npc"}, was set aside about 410 AF ([[lore-dunavarresynod|the Mages Take Dúnavarre]]). Critics (particularly in the [[affiliation-kngdmldrth|Kingdom of Aldorath]] and the [[affiliation-repblcndrth|Republic of Ondareth]]) tell a darker story of magical coercion and political manipulation.
+How the Arcane Order came to rule Dúnavarre outright is a matter of historical debate. The kingdom's own chronicles present it as a natural evolution: over three reigns, mage-advisors gradually assuming the responsibilities that incompetent kings could not handle, until the crown became ceremonial and was eventually set aside altogether. The last king, [Yenral]{.name data-type="being/npc"}, was set aside about 410 AF ([[lore-dunavarresynod|the Mages Take Dúnavarre]]). Critics (particularly in the [[affiliation-kngdmldrth|Kingdom of Aldorath]] and the [[affiliation-repblcndrth|Republic of Ondareth]]) tell a darker story of magical coercion and political manipulation.
 
-The Synod's rule gives Dúnavarre a character unlike any other Eilwìthan polity: orderly, learned, and efficient, but also secretive, paternalistic, and intolerant of dissent. The mages govern well by most material measures—Dúnavarre's roads are maintained, its laws enforced, its commerce thriving—but the Synod's decisions are made behind closed doors, and ordinary citizens have no voice in them.
+The Synod's rule gives Dúnavarre a character unlike any other Eilwìthan polity: orderly, learned, and efficient, but also secretive, paternalistic, and intolerant of dissent. The mages govern well by most material measures: Dúnavarre's roads are maintained, its laws enforced, its commerce thriving. But the Synod's decisions are made behind closed doors, and ordinary citizens have no voice in them.
 
 ## Officers of the Realm
 
@@ -1565,15 +1565,15 @@ Ambassador
 
 ## Character
 
-Dúnavarre's culture is a blend of Eilwìthan mysticism and Élavendren refinement, filtered through the Arcane Order's scholarly discipline. The kingdom has absorbed considerable cultural influence from [[place-elavendre|Élavendre]] through centuries of close contact, giving its aristocracy a polish that contrasts with the rougher manners of Aldorath's feudal lords or the Peshtar barbarians. Education and literacy are prized—the Synod encourages learning as a matter of policy, and Dúnavarre's schools and libraries are among the finest on the island.
+Dúnavarre's culture is a blend of Eilwìthan mysticism and Élavendren refinement, filtered through the Arcane Order's scholarly discipline. The kingdom has absorbed considerable cultural influence from [[place-elavendre|Élavendre]] through centuries of close contact, giving its aristocracy a polish that contrasts with the rougher manners of Aldorath's feudal lords or the Peshtar barbarians. Education and literacy are prized. The Synod encourages learning as a matter of policy, and Dúnavarre's schools and libraries are among the finest on the island.
 
-The kingdom is devout in its worship of the [[affiliation-arldnpnthn|Aureldian Pantheon]], with the [[affiliation-ardavon|Faith of Árdavon]] (whose god represents order, justice, and honorable struggle) holding particular prominence—a natural fit for a realm that values structure and discipline above all. The militant [[affiliation-justbladeordr|Order of the Just Blade]], an Árdavonian knightly order, is the kingdom's army and its moral authority. Its Knight-Captains answer to the Synod, and the realm respects them for their own sake. Since about 614 AF the Synod has sent the Order against the [[affiliation-saelvri|Seilvri]] of the western woods ([[lore-saelvricrusade|the Seilvri Crusade]]).
+The kingdom is devout in its worship of the [[affiliation-arldnpnthn|Aureldian Pantheon]], with the [[affiliation-ardavon|Faith of Árdavon]] (whose god represents order, justice, and honorable struggle) holding particular prominence, a natural fit for a realm that values structure and discipline above all. The militant [[affiliation-justbladeordr|Order of the Just Blade]], an Árdavonian knightly order, is the kingdom's army and its moral authority. Its Knight-Captains answer to the Synod, and the realm respects them for their own sake. Since about 614 AF the Synod has sent the Order against the [[affiliation-saelvri|Seilvri]] of the western woods ([[lore-saelvricrusade|the Seilvri Crusade]]).
 
 ## Relations
 
-Dúnavarre enjoys **very cordial** relations with [[place-elavendre|Élavendre]], with whom it shares cultural roots and active trade. Its traveled and educated people commonly speak [[skill-elvndrlng|Élavendri]] as well as [[skill-aelwthlng|Eilwìthi]], and Élavendri above all at court. Dúnavarre sits on Eilwìth's southeastern coast, whose harbors face Élavendre across some two hundred and fifty sea-miles, and the two are each other's nearest civilized neighbor across that water. The tie is personal as well as commercial: the **Synod** maintains close relations with the Élavendren royal house, and has done for generations, though Élavendre holds the Thordimalon at arm's length. Élavendre **permits** the Arcane Order and **limits its access**: it may keep its houses and teach in the cities—the [[affiliation-univperavel|University of Péravel]] is its largest campus outside the Empire—and it may not reach past them into the tribal lands, the sacred sites or the deep forest, where the [[affiliation-alndnwrdns|Áelendan Wardens]] enforce a boundary the crown declines to move. An Arcane Order-governed kingdom is welcome at [[place-beravel|Péravel]] all the same, because both courts are pragmatic, and perhaps because the Dúnavarren Synod is more flexible and less doctrinaire than the Arcane Order's mainland hierarchy.
+Dúnavarre enjoys **very cordial** relations with [[place-elavendre|Élavendre]], with whom it shares cultural roots and active trade. Its traveled and educated people commonly speak [[skill-elvndrlng|Élavendri]] as well as [[skill-aelwthlng|Eilwìthi]], and Élavendri above all at court. Dúnavarre sits on Eilwìth's southeastern coast, whose harbors face Élavendre across some two hundred and fifty sea-miles, and the two are each other's nearest civilized neighbor across that water. The tie is personal as well as commercial: the **Synod** maintains close relations with the Élavendren royal house, and has done for generations, though Élavendre holds the Thordimalon at arm's length. Élavendre **permits** the Arcane Order and **limits its access**: it may keep its houses and teach in the cities (the [[affiliation-univperavel|University of Péravel]] is its largest campus outside the Empire) and it may not reach past them into the tribal lands, the sacred sites or the deep forest, where the [[affiliation-alndnwrdns|Áelendan Wardens]] enforce a boundary the crown declines to move. An Arcane Order-governed kingdom is welcome at [[place-beravel|Péravel]] all the same, because both courts are pragmatic, and perhaps because the Dúnavarren Synod is more flexible and less doctrinaire than the Arcane Order's mainland hierarchy.
 
-Relations with [[affiliation-kngdmldrth|Aldorath]] are competitive—the two realms have long vied for influence over the island's interior, and Aldorath's feudal aristocracy views Dúnavarre's mage-rule with a mix of envy and contempt. The kingdom maintains connections to the [[affiliation-repblcndrth|Republic of Ondareth]] through coastal trade routes.
+Relations with [[affiliation-kngdmldrth|Aldorath]] are competitive: the two realms have long vied for influence over the island's interior, and Aldorath's feudal aristocracy views Dúnavarre's mage-rule with a mix of envy and contempt. The kingdom maintains connections to the [[affiliation-repblcndrth|Republic of Ondareth]] through coastal trade routes.
 
 Dúnavarre has sent an embassy to the [[affiliation-tantsouempr|Empire of Tantsou]] to open relations of its own, bypassing the Vilérian Empire's long-standing monopoly as intermediary for east-west diplomacy. The Synod commissioned the embassy, and Sir [[being-arancelavren|Aran Kélavren]] leads it.
 
@@ -1590,12 +1590,12 @@ The Umbral Court
 
 ## Why the Arcane Order Is Here
 
-The Arcane Order governs no other place on earth, and the usual explanations are Dúnavarren—competent
+The Arcane Order governs no other place on earth, and the usual explanations are Dúnavarren: competent
 mage-advisors, incompetent kings, a crown set aside. Those explain the _form_. They do not explain why
 the Arcane Order wanted it.
 
 The answer is the rest of Eilwìth. **This is where the Arcane Order can study the fae without constraint.**
-In [[place-elavendre|Élavendre]]—richer fae country by far—it is permitted and limited, held out of
+In [[place-elavendre|Élavendre]], richer fae country by far, it is permitted and limited, held out of
 the sacred sites by Wardens the crown will not overrule. Eilwìth has real fae
 sites and nothing of the kind guarding them: the country belongs to scattered tribes with no common
 council and no way to compel anyone.
@@ -1606,27 +1606,27 @@ Synod governs a kingdom chiefly because governing one is the price of unrestrict
 The Synod holds that access by an instrument nobody argues with: **every ship crossing between the
 mainland and Eilwìth must call first at [[place-ravenmoor|Reivònmuur]]**, inbound and outbound alike, to be inspected. Prohibited cargo is the stated purpose; anything magical is the real one, and is recorded, examined and often detained. No relic has left the island in living memory without the Arcane Order seeing it first.
 
-The Synod also knows exactly how small and provincial Eilwìth is—being the only people on it who
-correspond with the mainland as equals—and has never corrected a single neighbor's illusions on the
+The Synod also knows exactly how small and provincial Eilwìth is, being the only people on it who
+correspond with the mainland as equals, and has never corrected a single neighbor's illusions on the
 subject. An incurious island with a frightening reputation is a well-fenced research ground.
 
 ## Population and Settlement
 
-Dúnavarre holds about **75,000** people—the smallest of Eilwìth's four settled realms, and the one the
+Dúnavarre holds about **75,000** people. It is the smallest of Eilwìth's four settled realms, and the one the
 other three are careful with. [[affiliation-kngdmldrth|Aldorath]] has nearly three times as many
 subjects and still minds Dúnavarren opinion a great deal, because the Synod is the Arcane Order's
 **central chantry for the island**, and therefore the body that decides whether a
 neighboring court keeps the advisors it cannot govern without.
 
 Sixty-nine thousand of its people live on
-**manorial estates** through the coastal plains and the river valleys—demesne
+**manorial estates** through the coastal plains and the river valleys: demesne
 and tenantry in the ordinary way, but administered for the Synod by appointed stewards rather than held
 by a landed aristocracy with claims of its own. That is one of the quieter ways mage-rule differs from
 the feudal kingdoms across the water, and one of the reasons the Synod's writ runs as evenly as it does.
 
 ## Commerce and Currency
 
-Kingdom of Dúnavarre uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-scrip system through moneylenders belonging to [[affiliation-danvar|the Danvar]] and chartered under [[affiliation-tevran|the Tevran Maldor]]. Kingdom of Dúnavarre is a post-imperial commonwealth member—it participates fully in the trade and banking infrastructure of the Vilérian system but is not subject to imperial governance or imperial taxation. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
+Kingdom of Dúnavarre uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel) as its standard currency, with full access to the paper-scrip system through moneylenders belonging to [[affiliation-danvar|the Danvar]] and chartered under [[affiliation-tevran|the Tevran Maldor]]. Kingdom of Dúnavarre is a post-imperial commonwealth member: it participates fully in the trade and banking infrastructure of the Vilérian system but is not subject to imperial governance or imperial taxation. See [[lore-vylrncrncy|Vilérian Currency]] for the full system.
 
 ## History {#history}
 

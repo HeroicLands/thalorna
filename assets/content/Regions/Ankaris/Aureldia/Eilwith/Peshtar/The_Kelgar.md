@@ -160,7 +160,7 @@ data:
       holder: "Its clan"
       population: {actual: 340}
       market: local
-      notes: "Dog Moor. A clan's winter quarters below the high pastures, whose clan counts its standing in cattle."
+      notes: "Dog Heath. A clan's winter quarters below the high pastures, whose clan counts its standing in cattle."
       lat: null
       long: null
       tributeTo: null
@@ -272,7 +272,7 @@ data:
       holder: "Its clan"
       population: {actual: 390}
       market: local
-      notes: "Field Moor. A winter valley in the western forest, where oak and hazel shelter the cattle."
+      notes: "Field Heath. A winter valley in the western forest, where oak and hazel shelter the cattle."
       lat: null
       long: null
       tributeTo: null
@@ -342,7 +342,7 @@ data:
       holder: "Its clan"
       population: {actual: 390}
       market: local
-      notes: "Dry Moor. A clan's winter quarters in a fold of the forest, whose war-chief follows the War-Leader in war."
+      notes: "Dry Heath. A clan's winter quarters in a fold of the forest, whose war-chief follows the War-Leader in war."
       lat: null
       long: null
       tributeTo: null
@@ -594,7 +594,7 @@ data:
       holder: "Its clan"
       population: {actual: 300}
       market: local
-      notes: "Grass Moor. A clan's village held by a clan driven west."
+      notes: "Grass Heath. A clan's village held by a clan driven west."
       lat: null
       long: null
       tributeTo: null
@@ -804,7 +804,7 @@ data:
       holder: "Its clan"
       population: {actual: 52}
       market: subsistence
-      notes: "Mountain Moor. A herders' camp where the glen opens to the high pasture, which stands empty from the first snow."
+      notes: "Mountain Heath. A herders' camp where the glen opens to the high pasture, which stands empty from the first snow."
       lat: null
       long: null
       tributeTo: grakban
@@ -1042,7 +1042,7 @@ data:
       holder: "Its clan"
       population: {actual: 36}
       market: subsistence
-      notes: "Wind Moor. A pasture camp on the high pastures shared with the Bradhar, whose herdsmen watch the pasture's edge by day and night."
+      notes: "Wind Heath. A pasture camp on the high pastures shared with the Bradhar, whose herdsmen watch the pasture's edge by day and night."
       lat: null
       long: null
       tributeTo: golros
