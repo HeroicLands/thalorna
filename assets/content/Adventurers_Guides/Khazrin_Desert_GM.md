@@ -16,9 +16,9 @@ data: {packFolder: adventurersguides, culture: sowidesclt}
 
 Start with [[scenario-vllysfrstfrst|The Valleys at First Frost]]. A camp needs shelter before the snow. A feud prevents its people from taking salt with the owners of the valley. Ask who in the party has kin among the herders and who can speak to both camps.
 
-Read [[scenario-vllysfrstfrst#opening|the opening]] and [[scenario-vllysfrstfrst#what-is-really-happening|what the camp has lost]]. [[being-savaghjilaq|Savaghjilaq Savaghur]] lacks the horses to pay the blood debt. His young riders can replace the herds by swearing to the man gathering the tribes. They want to offer him the valley.
+Read [[scenario-vllysfrstfrst#opening|the opening]] and [[scenario-vllysfrstfrst#what-is-really-happening|what the camp has lost]]. [[being-savaghjilaq|savaghjilaq savaghur]]{lang="sovi"} lacks the horses to pay the blood debt. His young riders can replace the herds by swearing to the man gathering the tribes. They want to offer him the valley.
 
-Let the party try to arrange a marriage, find horses or ask the Jobizur to take the camp in. Show the cost of delay in dead animals. At the first snow, the young riders attack if nobody intervenes. See [[scenario-vllysfrstfrst#aftermath|what each settlement costs at the thaw]].
+Let the party try to arrange a marriage, find horses or ask the [jobizur]{lang="sovi"} to take the camp in. Show the cost of delay in dead animals. At the first snow, the young riders attack if nobody intervenes. See [[scenario-vllysfrstfrst#aftermath|what each settlement costs at the thaw]].
 
 ## At an owned spring {#encounters}
 
@@ -32,8 +32,8 @@ At a change of riders, ask who has the token. If a caravan master dies on the ro
 
 ## The gathering tribes {#campaign}
 
-In [[scenario-sprngbfrbnnr|The Spring Before the Banner]], follow the caravans for a season. Choose who the would-be orghun is, where the camp stands and whether the tribes unite. A chief must swear under open sky or risk losing the wells. A cousin willing to swear can replace a chief who refuses. Use [[lore-sowidesclt|the custom of the unions]] and [[scenario-sprngbfrbnnr#the-secret|the offers already made]].
+In [[scenario-sprngbfrbnnr|The Spring Before the Banner]], follow the caravans for a season. Choose who the would-be [orghun]{lang="sovi"} is, where the camp stands and whether the tribes unite. A chief must swear under open sky or risk losing the wells. A cousin willing to swear can replace a chief who refuses. Use [[lore-sowidesclt|the custom of the unions]] and [[scenario-sprngbfrbnnr#the-secret|the offers already made]].
 
-For a single investigation at the dead lake use [[scenario-sltnthmth|Salt in the Mouth]]. For a storm that drives travelers into a counting-house try [[scenario-wludwtchmn|The Watchman beneath Vulud]].
+For a single investigation at the dead lake use [[scenario-sltnthmth|Salt in the Mouth]]. For a storm that drives travelers into a counting-house try The Watchman beneath [[scenario-wludwtchmn|vulud]]{lang="sovi"}.
 
 For other adventures see the [[doc-thlgmdesk|Game Master Portal]].

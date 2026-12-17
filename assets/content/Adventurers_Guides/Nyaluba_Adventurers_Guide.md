@@ -10,7 +10,7 @@ data: {packFolder: adventurersguides, culture: nyalubaclt}
 
 > The drums at the baobab had been talking since sunrise, and by noon nobody in the market was buying anything.
 >
-> The Sengala trader sat on his bales in northern blue with a cup in his hand and laughed with everyone else, though the laugh had begun to crack at the edges. The griot stood in the middle of the ring, a gray-haired woman with a staff and a boy at her feet holding a drum. The crowd had cleared a space for her without being asked.
+> The [sengala]{lang="nyal"} trader sat on his bales in northern blue with a cup in his hand and laughed with everyone else, though the laugh had begun to crack at the edges. The griot stood in the middle of the ring, a gray-haired woman with a staff and a boy at her feet holding a drum. The crowd had cleared a space for her without being asked.
 >
 > "Yesterday," she said, "in the second hour after noon, at the fish-seller's mat, you said this."
 >
@@ -18,17 +18,17 @@ data: {packFolder: adventurersguides, culture: nyalubaclt}
 >
 > The market came apart. Women ululated. The boy struck the drum on the last word of the promise, and from far across the grass another drum took it up and sent it on to the next village.
 >
-> The Kolembozi fisherman stood up from his mat. He had been very quiet all morning. He set down two baskets of smoked fish in front of the trader, then two more, then another two.
+> The [kolembozi]{lang="nyal"} fisherman stood up from his mat. He had been very quiet all morning. He set down two baskets of smoked fish in front of the trader, then two more, then another two.
 >
 > The trader looked at the baskets. He looked at the griot, who did not smile. Then he spat into his palm and held it out, and the fisherman struck it, and the dancers took the ring and began to move.
 
-_From [[affiliation-nylbtrblntn|The Nyáluba Tribal Nation]] and [[lore-nyalubaclt|The Nyáluba]]._
+From The [[affiliation-nylbtrblntn|nyáluba]]{lang="nyal"} Tribal Nation and The [[lore-nyalubaclt|nyáluba]]{lang="nyal"}.
 
 The trader said he would carry the whole catch. He never put a limit on the number of baskets. In the Southern Savannahs, the **griot** keeps the exact words of a bargain. The drums have already carried this one farther than the fish.
 
 A griot trains for decades to keep a spoken record. Ask one about the boundaries of a pasture, what your grandparents promised or the names of the people who gave them a home. A test of skill is to recite before people who already know every word.
 
-The [[affiliation-lobwezi|Lobwezi]] keep the record for five clans. Their [Long Pact]{.name data-type="lore/law"} forbids fighting among them. **Two of the five are at war for the first time since they swore it.** The chief who must call the council to hear the dispute leads one of those clans.
+The [[affiliation-lobwezi|lobwezi]]{lang="nyal"} keep the record for five clans. Their [Long Pact]{.name data-type="lore/law"} forbids fighting among them. **Two of the five are at war for the first time since they swore it.** The chief who must call the council to hear the dispute leads one of those clans.
 
 ## A Character from Here {#a-character-from-here}
 
@@ -46,19 +46,19 @@ Choose [[lore-nyalubaclt|a household, a clan and a totem]]. Go straight to [gree
 ## At a Glance {#at-a-glance}
 
 Where
-: The [[place-sthrnsvnhs|Southern Savannahs]] lie south of the [[place-cntrlrnfrsts|Central Rainforests]] on [[place-xerathia|Zerathia]]. The five clans live in the southeastern third of the grasslands.
+: The [[place-sthrnsvnhs|Southern Savannahs]] lie south of the [[place-cntrlrnfrsts|Central Rainforests]] on [[place-xerathia|zerathia]]{lang="khaz"}. The five clans live in the southeastern third of the grasslands.
 
 Authority
-: Each clan has elders and a chief called a paramount. The [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]] has no king. The five paramounts meet in the [[affiliation-greatlubemo|Great Lubemo]], their common council.
+: Each clan has elders and a chief called a paramount. The [[affiliation-nylbtrblntn|nyáluba]]{lang="nyal"} Tribal Nation has no king. The five paramounts meet in the Great [[affiliation-greatlubemo|lubemo]]{lang="nyal"}, their common council.
 
 Places
-: [[place-nkabewivlg|Nkabewi]] for northern trade, [[place-lombesavlg|Lombesa]] for family histories and [[place-hetolubemo|Heto Lubemo]] for the council.
+: [[place-nkabewivlg|nkabewi]]{lang="nyal"} for northern trade, [[place-lombesavlg|lombesa]]{lang="nyal"} for family histories and [[place-hetolubemo|heto lubemo]]{lang="nyal"} for the council.
 
 Livelihood
 : Herd cattle, farm grain, work highland gold or trade salt and fish along the rivers. Cattle pay marriage gifts and pass between herds on loan.
 
 Speech and faith
-: Speak [[skill-nyalbnlng|Nyáluban]]. A drum message can cross all five territories in about two days. In [[affiliation-nyalbpnthn|the Nyáluba Way]] each clan counts its totem as kin.
+: Speak [[skill-nyalbnlng|Nyáluban]]. A drum message can cross all five territories in about two days. In the [[affiliation-nyalbpnthn|nyáluba]]{lang="nyal"} Way each clan counts its totem as kin.
 
 Year
 : The council gathers in [[lore-commoncal|640 AF]]. The clans mark the year by the weather and the herds. The council meets every fourth dry season for about six weeks.
@@ -67,75 +67,93 @@ Year
 
 Nine generations ago the five clans swore to defend one another and share pasture, rivers and rain. Children learn the terms by answering the singer in [[lore-swearbaobab|The Swearing Under the Baobab]]. Count them on one hand.
 
-This dry season a channel changed course. The [[affiliation-ruwozi|Ruwozi]] herds lost water. The river runs through the country of the [[affiliation-kolembozi|Kolembozi]]. Each side disputes the other's account of who diverted it. A quarrel between households grew into war when both paramounts called out their fighters.
+This dry season a channel changed course. The [[affiliation-ruwozi|ruwozi]]{lang="nyal"} herds lost water. The river runs through the country of the [[affiliation-kolembozi|kolembozi]]{lang="nyal"}. Each side disputes the other's account of who diverted it. A quarrel between households grew into war when both paramounts called out their fighters.
 
-At [[place-dryreach|the Dry Reach]], both clans have asked the [[affiliation-fenjara|Fénjara]] to examine the channel. At [[place-ekundavlg|Ékunda]], each asked the elders to shut the other out of the spring. The elders refused both requests.
+At [[place-dryreach|the Dry Reach]], both clans have asked the [[affiliation-fenjara|fénjara]]{lang="nyal"} to examine the channel. At [[place-ekundavlg|ékunda]]{lang="nyal"}, each asked the elders to shut the other out of the spring. The elders refused both requests.
 
 ### Who speaks last?
 
 The council talks until the objections stop. An objection that stands can leave a question open for four years. War comes first on the agenda. Renewal of the Pact comes last.
 
-| At the council                              | Responsibility                                                                  |
-| ------------------------------------------- | ------------------------------------------------------------------------------- |
-| [[being-nzoburwz\|Nzobu Ruwozi]]            | As Convener, she calls the council and speaks last. Her herders need the river. |
-| [[being-nyabesnklm\|Nyabesa nu Kolembozi]]  | She speaks for the river people and wants the other three clans to choose.      |
-| [[being-ndamesongnz\|Ndameso nu Ngonzi]]    | He must house both delegations safely.                                          |
-| [[being-nkesheyasngl\|Nkesheya nu Sengala]] | She keeps her clan's choice private.                                            |
-| [[being-mbudelolbwz\|Mbudelo nu Lobwezi]]   | He keeps the record of each claim.                                              |
+| At the council                                           | Responsibility                                                                  |
+| -------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| [[being-nzoburwz\|nzobu ruwozi]]{lang="nyal"}            | As Convener, she calls the council and speaks last. Her herders need the river. |
+| [[being-nyabesnklm\|nyabesa nu kolembozi]]{lang="nyal"}  | She speaks for the river people and wants the other three clans to choose.      |
+| [[being-ndamesongnz\|ndameso nu ngonzi]]{lang="nyal"}    | He must house both delegations safely.                                          |
+| [[being-nkesheyasngl\|nkesheya nu sengala]]{lang="nyal"} | She keeps her clan's choice private.                                            |
+| [[being-mbudelolbwz\|mbudelo nu lobwezi]]{lang="nyal"}   | He keeps the record of each claim.                                              |
 
-For the terms themselves ask [[being-bonzimbelbwz|Bonzimbe of the Lobwezi]], the senior griot. He remembers the judgments. The paramounts decide.
+For the terms themselves ask [[being-bonzimbelbwz|bonzimbe]]{lang="nyal"} of the [lobwezi]{lang="nyal"}, the senior griot. He remembers the judgments. The paramounts decide.
 
 ## What you share and what you keep
 
-The Lobwezi believe a spirit guides a village through its baobab. When the tree dies the families move away. At Lombesa [[lore-twodispersals|The Song of the Two Dispersals]] keeps the memory of two villages alive. If your family came from either one, the song belongs at your child's naming too.
+The [lobwezi]{lang="nyal"} believe a spirit guides a village through its baobab. When the tree dies, the families move away. At [lombesa]{lang="nyal"} the griots remember every household of two villages whose trees died, and where each family went.
 
-A young herder learns which ground belongs to the lion and what to offer before crossing. A beast taken by lions there counts as an offering. On the river, the crocodile is kin to the Kolembozi. A family that loses someone to a crocodile can name the animal and its lineage. Hear how a brother answers in [[lore-settlingfigs|The Settling at the Two Figs]].
+: A child at the root of the tree
+
+If your family came from either village, the griot sings [[lore-twodispersals#song|The Song of the Two Dispersals]] at your child's naming and the people gathered at the tree answer.
+
+::: {.verse form=memory-song lang=en work=tree}
+And what does a town do when its tree is dead?/
+._It does not replant. It does not stay._/
+Say it again, for the child./
+._It does not replant. It does not stay._
+:::
+
+::: {.verse form=memory-song lang=nyal work=tree}
+ngwi lobwe nyendele, nyemolo nyewabe?/
+.shewe nduwela, shewe zhone./
+nyenda ndayelya, liye nyebali‼/
+.shewe nduwela, shewe zhone.
+:::
+
+A young herder learns which ground belongs to the lion and what to offer before crossing. A beast taken by lions there counts as an offering. On the river, the crocodile is kin to the [kolembozi]{lang="nyal"}. A family that loses someone to a crocodile can name the animal and its lineage. Hear how a brother answers in [[lore-settlingfigs|The Settling at the Two Figs]].
 
 A totem also shapes whom you can marry. Two people of the same totem may not marry, and some allied totems carry the same prohibition. Ask the elders first. At marriage the groom's family gives cattle to the bride's.
 
-Your companions at initiation take a name together and form a regiment. The bond lasts for life. Among the Ruwozi and Kolembozi young women enter the regiments too. A Ruwozi man takes a lion's tooth at adulthood. A woman braids her family history into her hair.
+Your companions at initiation take a name together and form a regiment. The bond lasts for life. Among the [ruwozi]{lang="nyal"} and [kolembozi]{lang="nyal"} young women enter the regiments too. A [ruwozi]{lang="nyal"} man takes a lion's tooth at adulthood. A woman braids her family history into her hair.
 
 ### A cow on loan
 
 At a seasonal market a chief can honor a guest with a cow. The guest can return the gift on a later visit. In a lean year a whole clan can lend cattle to people who have lost their herds. Even a child without parents has a claim on the lineage of the child's totem.
 
-Now suppose your cousins live beyond the five clans. Can they count on your pasture in a drought? The Pact makes no promise to them. The [[affiliation-sengala|Sengala]] trade and marry across the forest margin. Some question whether their kin across it should go hungry when the five have grass to spare.
+Now suppose your cousins live beyond the five clans. Can they count on your pasture in a drought? The Pact makes no promise to them. The [[affiliation-sengala|sengala]]{lang="nyal"} trade and marry across the forest margin. Some question whether their kin across it should go hungry when the five have grass to spare.
 
 ### Whom to ask about a spirit
 
 At home tend the hearth fire. At the village tree ask the griot about the offerings at its roots. At a ford ask before crossing. A bargain with one river spirit may mean nothing at the next ford.
 
-For a difficult negotiation seek a trained spirit-speaker. The Kolembozi are renowned for healing and judgment. In Nyáluban teaching [[lore-shorinyadty|Shorinya Ndafo]], the Great Brightness, stands above the spirits and receives no offering.
+For a difficult negotiation seek a trained spirit-speaker. The [kolembozi]{lang="nyal"} are renowned for healing and judgment. In Nyáluban teaching [[lore-shorinyadty|shorinya ndafo]]{lang="nyal"}, the Great Brightness, stands above the spirits and receives no offering.
 
 ## Before You Go {#before-you-go}
 
-| Occasion          | Say                | Meaning                 |
-| ----------------- | ------------------ | ----------------------- |
-| Peaceful greeting | _Zherami le zhone_ | May good spirits abide. |
-| Host's welcome    | _Mindeshawo enyi_  | I welcome you.          |
-| Thanks            | _Mimbesheya enyi_  | Thank you.              |
-| Reply             | _Nyeme mbeyalwi_   | No debt.                |
-| Parting           | _Enyi lome nzame_  | Be safe.                |
+| Occasion          | Say                             | Meaning                 |
+| ----------------- | ------------------------------- | ----------------------- |
+| Peaceful greeting | [zherami le zhone]{lang="nyal"} | May good spirits abide. |
+| Host's welcome    | [mindeshawo enyi]{lang="nyal"}  | I welcome you.          |
+| Thanks            | [mimbesheya enyi]{lang="nyal"}  | Thank you.              |
+| Reply             | [nyeme mbeyalwi]{lang="nyal"}   | No debt.                |
+| Parting           | [enyi lome nzame]{lang="nyal"}  | Be safe.                |
 
-**Names.** Use your public name. Reserve a secret name for close family and spiritual advisers. In [[being-tabesnfnjr|Tabeso nu Fénjara]], _nu_ means "of." To honor an elder try _Nkulu enyi-ki_. See [[skill-nyalbnlng#naming-traditions|naming customs]] and the [[doc-titlelexcn|Title Lexicon]]. Say Nyáluba _NYAH-loo-bah_ and Lubemo _loo-BEH-moh_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+**Names.** Use your public name. Reserve a secret name for close family and spiritual advisers. In [[being-tabesnfnjr|tabeso nu fénjara]]{lang="nyal"}, [nu]{lang="nyal"} means "of." To honor an elder try Nkulu enyi-ki. See [[skill-nyalbnlng#naming-traditions|naming customs]] and the [[doc-titlelexcn|Title Lexicon]]. Say [nyáluba]{lang="nyal"} _NYAH-loo-bah_ and [lubemo]{lang="nyal"} _loo-BEH-moh_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 **At the market**, ask a trading household for an introduction and agree on goods in return. The household is the first place to seek shelter. A chief's gift can call for a return gift. At a major ceremony everyone present shares the meat.
 
-**At a crossing**, ask which animal the household regards as kin. Never hunt or offer its totem as food. For a wrong, _Enyi nalebeya mewi nyewemya_ asks forgiveness. Ask the elder what the local agreement requires.
+**At a crossing**, ask which animal the household regards as kin. Never hunt or offer its totem as food. For a wrong, [enyi nalebeya mewi nyewemya]{lang="nyal"} asks forgiveness. Ask the elder what the local agreement requires.
 
 ## Which route?
 
-**From the north**, most outsiders travel south through the rainforest to Nkabewi. Sengala traders bring iron tools and cloth. Gold worked by [[affiliation-ngonzi|Ngonzi]] families in the highlands goes north. Find their paramount at [[place-ndelushivlg|Ndelushi]].
+**From the north**, most outsiders travel south through the rainforest to [nkabewi]{lang="nyal"}. [sengala]{lang="nyal"} traders bring iron tools and cloth. Gold worked by [[affiliation-ngonzi|ngonzi]]{lang="nyal"} families in the highlands goes north. Find their paramount at [[place-ndelushivlg|ndelushi]]{lang="nyal"}.
 
-**Following the herds**, expect flooded hollows in the wet season and cracked clay in the dry. The great wild herds move south in the dry season. Find the Ruwozi paramount's household at [[place-mbolewevlg|Mbolewe]].
+**Following the herds**, expect flooded hollows in the wet season and cracked clay in the dry. The great wild herds move south in the dry season. Find the [ruwozi]{lang="nyal"} paramount's household at [[place-mbolewevlg|mbolewe]]{lang="nyal"}.
 
-**For the wetlands**, seek a canoe at [[place-nyangulovlg|Nyangulo]]. Papyrus hides the channels. Watch for crocodiles and hippopotamuses in the pools. For help with an unfamiliar trail ask at [[place-fenjaravlg|Fénjara Village]] under the gallery forest.
+**For the wetlands**, seek a canoe at [[place-nyangulovlg|nyangulo]]{lang="nyal"}. Papyrus hides the channels. Watch for crocodiles and hippopotamuses in the pools. For help with an unfamiliar trail ask at [[place-fenjaravlg|fénjara]]{lang="nyal"} Village under the gallery forest.
 
-**At the stone enclosures**, turn back unless you're entitled to enter. The Ngonzi keep the [[place-oldhetos|Old Hetos]] closed even to the other four clans. Heto Lubemo is the exception for the council. Come as a delegation's guest, a griot's witness or a trader's foreign guest. At the wall say who invited you.
+**At the stone enclosures**, turn back unless you're entitled to enter. The [ngonzi]{lang="nyal"} keep the [[place-oldhetos|Old Hetos]] closed even to the other four clans. [heto lubemo]{lang="nyal"} is the exception for the council. Come as a delegation's guest, a griot's witness or a trader's foreign guest. At the wall say who invited you.
 
 ## Glossary {#glossary}
 
-A **paramount** leads a clan. A **griot** keeps the spoken record. A **Lubemo** is a council sitting.
+A **paramount** leads a clan. A **griot** keeps the spoken record. A **[lubemo]{lang="nyal"}** is a council sitting.
 
 ```sql {layout=glossary section-level=3}
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-nyalubaclt' AND common
@@ -161,7 +179,7 @@ See [[place-wstrnsvnh|the Western Savannah]] for the country outside the Pact.
 
 ### Polities {#sthrnsvnhs-polities}
 
-The Nyáluba are one tribal nation of five clan-nations. The nation comes first, then the tribes that have a note of their own.
+The [nyáluba]{lang="nyal"} are one tribal nation of five clan-nations. The nation comes first, then the tribes that have a note of their own.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (

@@ -22,13 +22,13 @@ data: {packFolder: adventurersguides, culture: sowidesclt}
 >
 > The caravan left by the east track. The boy sat by the skull-pole with his hands on his knees. The camel with the muddy lips stood beside him.
 
-_From [[lore-ownedoasis|The Owned Oasis]] and [[lore-sowidesclt|The Sovidur]]._
+From [[lore-ownedoasis|The Owned Oasis]] and The [[lore-sowidesclt|sovidur]]{lang="sovi"}.
 
 The boy could have tied a strip of cloth to the skull-pole and waited. That's how you ask for water at an unattended spring. **Once you draw water, it's too late to ask.** You owe the owners for every skin, and one of your party stays until you pay.
 
 The master had a whole string of tokens. Each bore the mark of a tribe that had sold him passage. His agreement with each tribe named the wells where he could draw water. This spring belonged to someone else.
 
-The [[lore-sowidesclt|Sovidur]] herd sheep and goats in the [[place-khzryndsrtrgn|Khazrin Desert Region]]. Each tribe owns the wells on its stretch of road. After a few days' ride you reach another tribe and buy passage again. A full crossing involves about thirty-five such bargains.
+The [[lore-sowidesclt|sovidur]]{lang="sovi"} herd sheep and goats in the [[place-khzryndsrtrgn|khazrin]]{lang="telu"} Desert Region. Each tribe owns the wells on its stretch of road. After a few days' ride you reach another tribe and buy passage again. A full crossing involves about thirty-five such bargains.
 
 ## A Character from Here {#a-character-from-here}
 
@@ -46,19 +46,19 @@ Choose [[lore-sowidesclt|a tribe and the people you owe]]. For [help at a well](
 ## At a Glance {#at-a-glance}
 
 Where
-: Cross [[place-ankrscntnnt|Ankaris]] from the forests of [[place-velanthrgn|Velanthia]] toward the passes of [[place-tantsouregin|Tantsou]]. The desert and dry grassland span about 2,350 miles from west to east.
+: Cross [[place-ankrscntnnt|ankaris]]{lang="sina"} from the forests of [[place-velanthrgn|Velanthia]] toward the passes of [[place-tantsouregin|tantsou]]{lang="tant"}. The desert and dry grassland span about 2,350 miles from west to east.
 
 People
-: About three million people live in the region. Most live along the southern mountains in [[place-swoasisbelt|Tellumel]], the irrigated country of the [[doc-tellumiadvguide|Tellumi]].
+: About three million people live in the region. Most live along the southern mountains in [[place-swoasisbelt|tellumel]]{lang="telu"}, the irrigated country of the [[doc-tellumiadvguide|tellumi]]{lang="telu"}.
 
 Authority
-: The dovaq (chief) speaks for one tribe. Its elders meet at the central well and must agree to a sale of passage. At [[place-qisomrktcmp|Qiiso]], the great market, the tribes hear disputes together.
+: The [dovaq]{lang="sovi"} (chief) speaks for one tribe. Its elders meet at the central well and must agree to a sale of passage. At [[place-qisomrktcmp|qiiso]]{lang="sovi"}, the great market, the tribes hear disputes together.
 
 Trade
 : Silver, amber and horses travel east. Silk, tea and porcelain come west. Pay in goods or on the credit of a [[lore-kinhalcrdt|backing house]].
 
 Speech and faith
-: Bargain in [[skill-sowideslng|Sovidur]]. Shamans serve the [[affiliation-sowidesfth|Open Sky]]. Many families also honor the gods of the [[affiliation-ashanpnthn|Ashaian Pantheon]].
+: Bargain in [[skill-sowideslng|sovidur]]{lang="sovi"}. Shamans serve the [[affiliation-sowidesfth|Open Sky]]. Many families also honor the gods of the [[affiliation-ashanpnthn|ashaian]]{lang="dunh"} Pantheon.
 
 Year
 : [[lore-swdsclndr|Year 173 of the Silent Market]], or 640 AF.
@@ -67,23 +67,39 @@ Year
 
 Your winter well lies in the shelter of the rocks. When the short rains bring up the spring grass you move the family and animals out to pasture. In summer you go higher for the last green patches. An unattended spring may be the only water you can count on if the rains fail.
 
-The elders choose a chief from a strong family. In the gathering called a _juchon_ the chief speaks last. Even a chief needs the elders' assent to move camp or send out a raiding band.
+The elders choose a chief from a strong family. In the gathering called a [juchon]{lang="sovi"} the chief speaks last. Even a chief needs the elders' assent to move camp or send out a raiding band.
 
 A drought can make one family rich in horses while a neighbor has to pay for grass. Imagine a choice between taking your animals to a stronger tribe and asking your kin to raid its herds. A captive costs a ransom. A killing can start a feud your grandchildren inherit. A payment in horses or a marriage can end it.
 
 ### Choosing neighbors
 
-**For a small tribe**, try the [[affiliation-ksrrtrb|Koserur]]. They hold three wells. Their [[affiliation-tghsvrnksrr|war band]] wants captives back from the [[affiliation-kndrtrb|Kenodur]]. Joining the [[affiliation-jbzrtrb|Jobizur]] could bring protection at the cost of independence.
+**For a small tribe**, try the [[affiliation-ksrrtrb|koserur]]{lang="sovi"}. They hold three wells. Their [[affiliation-tghsvrnksrr|war band]] wants captives back from the [[affiliation-kndrtrb|kenodur]]{lang="sovi"}. Joining the [[affiliation-jbzrtrb|jobizur]]{lang="sovi"} could bring protection at the cost of independence.
 
-**For a life on horseback**, the [[affiliation-qbdrtrb|Qibudur]] trade horses across the steppe. The [[affiliation-rwlstrb|Uruvolur]] guide caravans through the deep sands. At the forest edge the [[affiliation-sqrtrtrb|Soqritur]] hold a village on the river.
+**For a life on horseback**, the [[affiliation-qbdrtrb|qibudur]]{lang="sovi"} trade horses across the steppe. The [[affiliation-rwlstrb|uruvolur]]{lang="sovi"} guide caravans through the deep sands. At the forest edge the [[affiliation-sqrtrtrb|soqritur]]{lang="sovi"} hold a village on the river.
 
-A leader strong enough to force tribes to unite is an orghun. Most tribes remember such a union as a calamity. The [[affiliation-vghlrtrb|Voghalur]] keep the words of the great unions on standing stones. A chief who swears to an orghun loses the right to refuse a call to war. When the leader dies the old feuds resume.
+A leader strong enough to force tribes to unite is an [orghun]{lang="sovi"}. Most tribes remember such a union as a calamity. The [[affiliation-vghlrtrb|voghalur]]{lang="sovi"} keep the words of the great unions on standing stones. A chief who swears to an [orghun]{lang="sovi"} loses the right to refuse a call to war. When the leader dies the old feuds resume.
 
 ### What the children sing
 
-The dead are laid out and their names spoken to the four winds. In camp the elders of one tribe teach the children another tribe's refusal to surrender. In [[lore-wemaqcalling|The Calling at Vomek]] the children give the dead chief's answer.
+The dead are laid out and their names spoken to the four winds. In camp the elders of one tribe teach the children another tribe's refusal to surrender. In The Calling at [[lore-wemaqcalling|vomek]]{lang="sovi"} the children give the dead chief's answer.
 
-On the first night of the grass the [[affiliation-rqdrtrb|Oroqidur]] teach their children the stars by singing [[lore-waterunder|The Buried Water]]. A _bodek_ is a spring too small for a settlement. The song teaches what the pole above the spring means. [It says what every skull-pole says: this water has a name.]{.verse}
+A [bodek]{lang="sovi"} is a spring too small for a settlement. A skull on a pole above it tells you someone claims the water.
+
+: The star called the Skull-pole
+
+On the first night of the grass the [[affiliation-rqdrtrb|oroqidur]]{lang="sovi"} teach their children the stars by singing [[lore-waterunder#song|The Buried Water]].
+
+::: {.verse form=koyoz lang=en work=water}
+It says what every skull-pole says: this water has a name./
+The water is under. We ride on its roof.
+:::
+
+::: {.verse form=koyoz lang=sovi work=water}
+khamaqjivoq zokhir chubish javal,/
+«uruvol khizin jilin qonir.»/
+uruvol zilich qozabum jochun./
+zilich khacham khodir sovoz.
+:::
 
 ## Before You Go {#before-you-go}
 
@@ -91,7 +107,7 @@ On the first night of the grass the [[affiliation-rqdrtrb|Oroqidur]] teach their
 
 Look for a horse skull on a pole and a mark cut into stone or the oldest palm. **Tie a cloth to the pole and wait.** Keep your hands in sight. Leave the loads on the camels. Draw no water and light no fire. The owners may come at once or in the morning. They can refuse you.
 
-If the owners give you salt and you eat it, you are a semok (guest). They must protect you even against their own kin until you leave their range.
+If the owners give you salt and you eat it, you are a [semok]{lang="sovi"} (guest). They must protect you even against their own kin until you leave their range.
 
 | If you took something without leave | What you owe                                                                   |
 | ----------------------------------- | ------------------------------------------------------------------------------ |
@@ -103,21 +119,21 @@ Show any passage token you carry. The owners can send you to the named well with
 
 ### At the fire
 
-| Occasion        | Say                    | Meaning                  |
-| --------------- | ---------------------- | ------------------------ |
-| Greeting        | _Zuvid_                | Hello.                   |
-| Host's welcome  | _Khilin semok jochun_  | You are a guest here.    |
-| Thanks          | _Zilir qakhuch qonir_  | Thank you.               |
-| Reply to thanks | _Beyuk zevik jibun_    | A gift. You owe nothing. |
-| Parting         | _Khilin khaqich qonir_ | Go safely.               |
+| Occasion        | Say                                 | Meaning                  |
+| --------------- | ----------------------------------- | ------------------------ |
+| Greeting        | [zuvid]{lang="sovi"}                | Hello.                   |
+| Host's welcome  | [khilin semok jochun]{lang="sovi"}  | You are a guest here.    |
+| Thanks          | [zilir qakhuch qonir]{lang="sovi"}  | Thank you.               |
+| Reply to thanks | [beyuk zevik jibun]{lang="sovi"}    | A gift. You owe nothing. |
+| Parting         | [khilin khaqich qonir]{lang="sovi"} | Go safely.               |
 
-Use dovaq when asking for the chief. Give your own name and say whose salt you've eaten. For a full name see [[being-ghotazkharu|Ghotazkharu Koserur]], chief of the Koserur. See the [[doc-titlelexcn|Title Lexicon]] for offices. Say Sovidur _soh-VEE-door_ and dovaq _DOH-vahk_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+Use [dovaq]{lang="sovi"} when asking for the chief. Give your own name and say whose salt you've eaten. For a full name see [[being-ghotazkharu|ghotazkharu koserur]]{lang="sovi"}, chief of the [koserur]{lang="sovi"}. See the [[doc-titlelexcn|Title Lexicon]] for offices. Say [sovidur]{lang="sovi"} _soh-VEE-door_ and [dovaq]{lang="sovi"} _DOH-vahk_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 ### On the road
 
-**As caravan master**, you buy water at the agreed wells, a sovid (rider) and the tribe's protection. Keep armed people on the track. No hunting. If the tribe's own people rob you, the tribe owes restitution. If outsiders rob you in its territory, the tribe takes up the feud.
+**As caravan master**, you buy water at the agreed wells, a [sovid]{lang="sovi"} (rider) and the tribe's protection. Keep armed people on the track. No hunting. If the tribe's own people rob you, the tribe owes restitution. If outsiders rob you in its territory, the tribe takes up the feud.
 
-At [[place-yemokwell|Yemok]], show your string of tokens to the riders waiting at the trough. The outgoing rider carries a _qibud_, a tally of cord or clay cut with the tribe's sign. Until the next tribe sees the token, it owes you nothing.
+At [[place-yemokwell|yemok]]{lang="sovi"}, show your string of tokens to the riders waiting at the trough. The outgoing rider carries a [qibud]{lang="sovi"}, a tally of cord or clay cut with the tribe's sign. Until the next tribe sees the token, it owes you nothing.
 
 **As a rider**, you answer for the route, the wells and every traveler with your life. At the well, riders from both tribes swear before witnesses that the caravan changed hands whole. Lose the caravan and your tribe won't take you back.
 
@@ -127,22 +143,22 @@ Keep watch even when you've paid. As a caravan master puts it in [[lore-roadnigh
 
 Leave the [[place-eastrnmrch|Eastern March]] at the spring equinox or at summer's end. Allow 125 to 135 days for the 2,500-mile road. Walk before dawn and stop in the heat. Oxen need water every day. A loaded two-humped camel can go five to seven days between wells.
 
-**West of the market**, [[place-wlqtrrgn|Volketor]] has springs every day or two. At Yemok the grass gives way to the sands of [[place-hskrrgn|Ghoshiqor]]. Carry water for the horses across the next five dry days. For a guide try [[being-gorenghakhiq|Gorenghakhiq]].
+**West of the market**, [[place-wlqtrrgn|volketor]]{lang="sovi"} has springs every day or two. At [yemok]{lang="sovi"} the grass gives way to the sands of [[place-hskrrgn|ghoshiqor]]{lang="sovi"}. Carry water for the horses across the next five dry days. For a guide try [[being-gorenghakhiq|gorenghakhiq]]{lang="sovi"}.
 
-**At Qiiso**, about day 65, a ring of stones becomes a city of 15,000 people for ten days. Western traders camp on the west side. Find the southern houses on the south. Leave a dispute to the elders. Drawing a blade here or at a change of riders breaks the truce.
+**At [qiiso]{lang="sovi"}**, about day 65, a ring of stones becomes a city of 15,000 people for ten days. Western traders camp on the west side. Find the southern houses on the south. Leave a dispute to the elders. Drawing a blade here or at a change of riders breaks the truce.
 
-**Eastward**, change riders again at [[place-sowidwell|Sovid]]. Stages in [[place-idwkrrgn|Idvaqor]] can take seven days. Winter snow shuts the high road. Have your papers ready for [[place-tantsouwall|the Palewall]], where imperial law begins.
+**Eastward**, change riders again at [[place-sowidwell|sovid]]{lang="sovi"}. Stages in [[place-idwkrrgn|idvaqor]]{lang="sovi"} can take seven days. Winter snow shuts the high road. Have your papers ready for [[place-tantsouwall|the Palewall]], where imperial law begins.
 
-**Southward**, allow about twenty days across [[place-dkrqrrgn|Diqraqor]] to the canals and dates of Tellumel. City clerks record your name on clay. Compare the [[affiliation-khzrncnfdrtn|Tellumi Confederation]] with the cities under the [[affiliation-tribestrzd|Tribes of Atarzád]].
+**Southward**, allow about twenty days across [[place-dkrqrrgn|diqraqor]]{lang="sovi"} to the canals and dates of [tellumel]{lang="telu"}. City clerks record your name on clay. Compare the [[affiliation-khzrncnfdrtn|tellumi]]{lang="telu"} Confederation with the cities under the Tribes of [[affiliation-tribestrzd|atarzád]]{lang="atar"}.
 
 ### Where to keep moving
 
-A kedok (blood-field) is ground where many died without their rites. In two of the four fields the tribes report hunters called [[being-yiqnotud|Yiqnotud]] that can take bodily form and kill. Both are vesuk, thin fields.
+A [kedok]{lang="sovi"} (blood-field) is ground where many died without their rites. In two of the four fields the tribes report hunters called [[being-yiqnotud|yiqnotud]]{lang="sovi"} that can take bodily form and kill. Both are [vesuk]{lang="sovi"}, thin fields.
 
-- [[place-jilaq|Jilaq]] was the foremost of the Tower Cities. The first orghun destroyed it around 190 BF. Give this thin field the usual three-day detour south.
-- [[place-qimod|Qiimod]] on the southern spur is the other thin field. A dropped coin makes no sound and fires go out. Camp out of sight of its walls.
-- [[place-wemaq|Vomek]], the best water on the road, is a moderate field. Sleep within sight of the palms and you dream of a massacre. [[lore-wemaqcalling|The Calling at Vomek]] ends with a warning. [The pool is a day's ride. The dates are on the palm. Do not eat them./Do not sleep in sight of the trees. Fill your skins by day and go.]{.verse}
-- At [[place-henhulpedin|Henhutpedin]], outside [[place-zargandur|Zargandur]], the night watch hears galloping hooves beyond the last fields.
+- [[place-jilaq|jilaq]]{lang="sovi"} was the foremost of the Tower Cities. The first [orghun]{lang="sovi"} destroyed it around 190 BF. Give this thin field the usual three-day detour south.
+- [[place-qimod|qiimod]]{lang="sovi"} on the southern spur is the other thin field. A dropped coin makes no sound and fires go out. Camp out of sight of its walls.
+- [[place-wemaq|vomek]]{lang="sovi"}, the best water on the road, is a moderate field. Sleep within sight of the palms and you dream of a massacre. The Calling at [[lore-wemaqcalling|vomek]]{lang="sovi"} ends with a warning. [The pool is a day's ride. The dates are on the palm. Do not eat them./Do not sleep in sight of the trees. Fill your skins by day and go.]{.verse}
+- At [[place-henhulpedin|henhutpedin]]{lang="telu"}, outside [[place-zargandur|zargandur]]{lang="telu"}, the night watch hears galloping hooves beyond the last fields.
 
 ## Glossary {#glossary}
 
@@ -150,12 +166,12 @@ A kedok (blood-field) is ground where many died without their rites. In two of t
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-sowidesclt' AND common
 ```
 
-See the [[lore-sowidesclt#glossary|full cultural glossary]], the [[skill-sowideslng#lexicon|Sovidur Lexicon]] and the [[skill-tellumilng#lexicon|shared Khazrin roots]].
+See the [[lore-sowidesclt#glossary|full cultural glossary]], the [[skill-sowideslng#lexicon|sovidur]]{lang="sovi"} Lexicon and the shared [[skill-tellumilng#lexicon|khazrin]]{lang="telu"} roots.
 
 ## Read On {#read-on}
 
 Where can I draw water?
-: Compare [[lore-ownedoasis|an unoccupied spring]] with [[lore-celestialroad|the wells on the caravan route]]. For northern travel see [[place-gwtkrrgn|the forest range]]. For the high passes see [[place-graznmntns|the Grazian Mountains]].
+: Compare [[lore-ownedoasis|an unoccupied spring]] with [[lore-celestialroad|the wells on the caravan route]]. For northern travel see [[place-gwtkrrgn|the forest range]]. For the high passes see the [[place-graznmntns|grazian]]{lang="telu"} Mountains.
 
 Who cut the old wells?
 : Read about [[lore-basinbldrs|the people of the vanished lake]], [[lore-towercities|the Tower Cities]] and [[lore-bloodfield|the places where the dead received no rites]].
@@ -163,13 +179,13 @@ Who cut the old wells?
 Why do the tribes resist a single ruler?
 : Follow [[lore-frstorqwnq|the first union]], [[lore-hndrdbnnrs|the Storm of the Hundred Banners]] and [[lore-thrdorqwnq|the last union]].
 
-**For the Game Master** · [[doc-khazryngm|Khazrin Desert (GM)]]
+**For the Game Master** · [[doc-khazryngm|khazrin]]{lang="telu"} Desert (GM)
 
-## Everything in the Khazrin Desert {#everything-in-khazrin-desert}
+## Everything in the [khazrin]{lang="telu"} Desert {#everything-in-khazrin-desert}
 
 [polities](#khazrin-desert-polities) · [cultures and peoples](#khazrin-desert-cultures) · [regions](#khazrin-desert-regions) · [settlements](#khazrin-desert-towns) · [sites and features](#khazrin-desert-sites) · [houses and associations](#khazrin-desert-associations) · [people](#khazrin-desert-people)
 
-For the southern cities, see the [[doc-tellumiadvguide|Tellumi guide and directory]].
+For the southern cities, see the [[doc-tellumiadvguide|tellumi]]{lang="telu"} guide and directory.
 
 ### Polities {#khazrin-desert-polities}
 

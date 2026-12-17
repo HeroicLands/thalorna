@@ -26,11 +26,11 @@ data: {packFolder: adventurersguides, culture: kiichchikclt}
 >
 > The crew were still counting. At the foot of the stair the priest waited for the number.
 
-_From [[place-tzokilkul|Ts'okilkul]], [[lore-itsaniclndr|The Itsani Calendar]] and [[affiliation-chumishlan|The Speaking Road]]._
+From [[place-tzokilkul|ts'okilkul]]{lang="kiichek"}, [[lore-itsaniclndr|The Itsani Calendar]] and [[affiliation-chumishlan|The Speaking Road]].
 
 The lamps tell the master where to steer. The priest can read today's date ashore from his knotted cords. For the day the ship sailed, he has to ask the crew. Out of sight of the last shrine, even the priests' tables give no answer.
 
-In the cities of [[place-centralkiichchik|Central Kì'ìch'chik]], you pay a priest to find an open day to set out. A good day to sow can be closed to a wedding. **What can you begin today?** Ask a priest of the sun. If there's a child on the way, ask the midwife too.
+In the cities of Central [[place-centralkiichchik|Kì'ìch'chik]], you pay a priest to find an open day to set out. A good day to sow can be closed to a wedding. **What can you begin today?** Ask a priest of the sun. If there's a child on the way, ask the midwife too.
 
 ## A Character from Here {#a-character-from-here}
 
@@ -48,13 +48,13 @@ Choose [[lore-kiichchikclt|a household and its obligations]] and [[skill-kiichek
 ## At a Glance {#at-a-glance}
 
 Where
-: The [[place-kiichchik|Kì'ìch'chik Continent]] lies west across the ocean. The [[place-northkiichchik|northern nations]] across the desert keep their own customs. The white roads link the cities to its south.
+: The [[place-kiichchik|Kì'ìch'chik]] Continent lies west across the ocean. The [[place-northkiichchik|northern nations]] across the desert keep their own customs. The white roads link the cities to its south.
 
 Authority
 : A Sun Lord governs most cities. Take an ordinary suit to the lord's judges and a trade case to the guild court. The [[affiliation-itsanihierarchy|Itsani Hierarchy]] serves ten gods across city borders.
 
 Where to ask
-: [[place-kankul2|K'ankul]] calculates the days. [[place-kultaqan|Kul'taq'an]] handles official messages. [[place-xelemchalix|Shelem Ch'alish]] guards the gate to the southern waste.
+: [[place-kankul2|k'ankul]]{lang="kiichek"} calculates the days. [[place-kultaqan|kul'taq'an]]{lang="kiichek"} handles official messages. [[place-xelemchalix|shelem ch'alish]]{lang="kiichek"} guards the gate to the southern waste.
 
 Work and money
 : Porters carry loads along the roads. Pay small sums in cacao beans, take cotton by the piece and weigh jade. There are no coins.
@@ -75,15 +75,37 @@ If you're free, your ward lists you on its roll. Your household works a field on
 
 When you marry, the bride's family gives the couple a stone from its own hearth. You light your new fire from the old one.
 
-A family can save for years to send someone on pilgrimage to [[place-tzomalchalix|Ts'omal Ch'alish]], the Sacred Foundation. Most wards also have burial societies. Members pool what they can so a household can pay a death-walker to recite the chambers of [[place-chaltzumaq|the labyrinth below]]. The family believes the dead need those words to pass through.
+A family can save for years to send someone on pilgrimage to [[place-tzomalchalix|ts'omal ch'alish]]{lang="kiichek"}, the Sacred Foundation. Most wards also have burial societies. Members pool what they can so a household can pay a death-walker to recite the chambers of [[place-chaltzumaq|the labyrinth below]]. The family believes the dead need those words to pass through.
+
+If a traveler dies on the white road, whoever happens to be at the shrine sits in for the family. You owe the dead your silence.
+
+: A runner's last relay
+
+When a runner died on the step just after handing over his message, the shrine keeper began [[lore-roadrecitation#ch-umel-kil-ish-lan|The Road Recitation]] in words a runner would know.
+
+::: {.verse form=recitation lang=en work=runner}
+You have put the cord down./
+The relief has it. It is on the road./
+You are on the road too./
+Listen to me./
+You know how to listen on the road.
+:::
+
+::: {.verse form=recitation lang=kiichek work=runner}
+ti k'otsel p'ishpu'kan./
+ch'umbal shaq'ulik sha ha'kan. sha ka ish'lan k'alish./
+ti keash ka ish'lan k'alish./
+ni k'ai'an‼/
+ti ka ish'lan k'ai'an ishkal.
+:::
 
 ### Who can give you a day?
 
-At K'ankul [[affiliation-ishilanshulum|the Star House]] calculates the tables. A farmer pays to learn when to sow. A ruler needs a day for war. The last five days of the year are called [[lore-itsaniclndr#doors|the doors]]. Begin nothing then.
+At [k'ankul]{lang="kiichek"} [[affiliation-ishilanshulum|the Star House]] calculates the tables. A farmer pays to learn when to sow. A ruler needs a day for war. The last five days of the year are called [[lore-itsaniclndr#doors|the doors]]. Begin nothing then.
 
 The sun's priests have long argued that the water-marking of a newborn should wait for an open day. The [[affiliation-xaqikhanal|water priestesses]] say a birth opens its own day. At the hour of birth the midwife touches water to the baby's lips. The temple cord-keepers record the hour she witnessed.
 
-The priests call their magic [[lore-chumtsena|Ch'um Ts'ena]], the Speaking of the Day. A priest learns a rite in full and pays for a small one with blood from tongue or ear. Great rites draw on the whole city's offerings. At the end of a twenty-day month the Warden of the Debt announces the balance. A city in deficit must wait.
+The priests call their magic [[lore-chumtsena|ch'um ts'ena]]{lang="kiichek"}, the Speaking of the Day. A priest learns a rite in full and pays for a small one with blood from tongue or ear. Great rites draw on the whole city's offerings. At the end of a twenty-day month the Warden of the Debt announces the balance. A city in deficit must wait.
 
 The [[affiliation-tsumulob|Blood-Workers]] take magic into battle. They want tables for long campaigns. The Star House refuses to promise that a day is open beyond the last shrine. Imagine taking your band into the waste with orders to use a rite and no table to defend the choice.
 
@@ -91,21 +113,23 @@ The [[affiliation-tsumulob|Blood-Workers]] take magic into battle. They want tab
 
 > A drum sounds from the next rise. A young man runs out of the stone hut beside the road. You step off the paving to let him by. He does not look at you. A little later the runner he relieved comes in at a walk, sits down in the doorway, and asks for water.
 
-Two message services share the [[affiliation-chumishlan|Speaking Road]]. Ordained runners carry the priests' cords in relays day and night. Even a Sun Lord must send a letter through his high priest. The dispatch hall at Kul'taq'an reads every cord.
+The [[skill-chlxplmscrpt|glyphs in a codex]] record what a speaker meant. To have someone repeat the very words, you need a person who remembers them.
 
-Anyone can use the slower Carried Road. Pay the keeper a few cacao beans for each shrine on the way. The next traveler going that way carries your message. Every priest who handles it reads it. Allow a month from Kul'taq'an to K'ankul. The fast relay takes two days.
+Two message services share the [[affiliation-chumishlan|Speaking Road]]. Ordained runners carry the priests' cords in relays day and night. Even a Sun Lord must send a letter through his high priest. The dispatch hall at [kul'taq'an]{lang="kiichek"} reads every cord.
 
-**Official relay times from Kul'taq'an**
+Anyone can use the slower Carried Road. Pay the keeper a few cacao beans for each shrine on the way. The next traveler going that way carries your message. Every priest who handles it reads it. Allow a month from [kul'taq'an]{lang="kiichek"} to [k'ankul]{lang="kiichek"}. The fast relay takes two days.
 
-| To                                               | Days     |
-| ------------------------------------------------ | -------- |
-| Within Ish'ilankul                               | same day |
-| [[affiliation-kankul\|K'ankul]]                  | 2        |
-| [[affiliation-neokbaate\|Ne'ok Ba'ate]]          | 2–3      |
-| [[affiliation-xelem\|Shelem]]                    | 3–4      |
-| [[affiliation-ixbaltzaku\|Ish'bal Tsa'ku]]       | 3–4      |
-| [[affiliation-kuxiixbal\|K'ushi Ish'bal]]        | 5–6      |
-| [[place-qptlulneok\|Q'aptel'ul Ne'ok]], the last | 7–8      |
+**Official relay times from [kul'taq'an]{lang="kiichek"}**
+
+| To                                                               | Days     |
+| ---------------------------------------------------------------- | -------- |
+| Within [ish'ilankul]{lang="kiichek"}                             | same day |
+| [[affiliation-kankul\|k'ankul]]{lang="kiichek"}                  | 2        |
+| [[affiliation-neokbaate\|ne'ok ba'ate]]{lang="kiichek"}          | 2–3      |
+| [[affiliation-xelem\|shelem]]{lang="kiichek"}                    | 3–4      |
+| [[affiliation-ixbaltzaku\|ish'bal tsa'ku]]{lang="kiichek"}       | 3–4      |
+| [[affiliation-kuxiixbal\|k'ushi ish'bal]]{lang="kiichek"}        | 5–6      |
+| [[place-qptlulneok\|q'aptel'ul ne'ok]]{lang="kiichek"}, the last | 7–8      |
 
 Beyond the last stop you must find your own messenger.
 
@@ -113,23 +137,23 @@ Beyond the last stop you must find your own messenger.
 
 ### At a host's hearth
 
-| Occasion        | Say                | Meaning         |
-| --------------- | ------------------ | --------------- |
-| Greeting        | _Ch'ish nal'esh_   | Hello.          |
-| Host's welcome  | _Ch'ulun nal'esh_  | Welcome.        |
-| Thanks          | _Ch'imal ti_       | Thank you.      |
-| Reply to thanks | _Ch'imal ni ke ti_ | You're welcome. |
-| Parting         | _Ish'lan nal'esh_  | Goodbye.        |
+| Occasion        | Say                                | Meaning         |
+| --------------- | ---------------------------------- | --------------- |
+| Greeting        | [ch'ish nal'esh]{lang="kiichek"}   | Hello.          |
+| Host's welcome  | [ch'ulun nal'esh]{lang="kiichek"}  | Welcome.        |
+| Thanks          | [ch'imal ti]{lang="kiichek"}       | Thank you.      |
+| Reply to thanks | [ch'imal ni ke ti]{lang="kiichek"} | You're welcome. |
+| Parting         | [ish'lan nal'esh]{lang="kiichek"}  | Goodbye.        |
 
-For a noble or priest, say the whole name and **put the title last**. At the harbor try "[[being-tslqptlshlm|Tsul Q'aptel Shelem]], Ilkanmah." He holds the shore for the Sun Lord. Kin, equals and superiors may use just the first part. From a stranger that insults the rank. Return to the full name. See the [[doc-titlelexcn|Title Lexicon]].
+For a noble or priest, say the whole name and **put the title last**. At the harbor try "[[being-tslqptlshlm|tsul q'aptel shelem]]{lang="kiichek"}, Ilkanmah." He holds the shore for the Sun Lord. Kin, equals and superiors may use just the first part. From a stranger that insults the rank. Return to the full name. See the [[doc-titlelexcn|Title Lexicon]].
 
-Say the short _ì_ as in _sit_. Catch your breath at each apostrophe. Try Kì'ìch'chik _kih-ICH-cheek_ and Shelem _SHEH-lehm_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+Say the short _ì_ as in _sit_. Catch your breath at each apostrophe. Try Kì'ìch'chik _kih-ICH-cheek_ and [shelem]{lang="kiichek"} _SHEH-lehm_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 ### What a porter can afford
 
 A porter earns 20–40 beans a day, the price of a meal at a market stall. A day's maize cakes cost ten. A cup of bitter cacao costs 10–20. See [[lore-cacaojadecrncy|Cacao and Jade]].
 
-On a white road, ask at a shrine for food and a bed. The priest records your passage and asks no payment. If a traveler dies on the road, the keeper says [[lore-roadrecitation|the words for the dead]] for free.
+On a white road, ask at a shrine for food and a bed. The priest records your passage and asks no payment. If a traveler dies on the road, the keeper takes no fee for the night watch or the recitation.
 
 ### The runner, the field and the spell
 
@@ -151,27 +175,27 @@ The orthodox priests teach that the soul returns permanently damaged and can nev
 
 ## Which coast and which road?
 
-**From the eastern ocean**, line up two temple lamps for the gap in the reef at [[place-tzokilkul|The Walled City]]. Road priests take a share of the cargo and the governor takes the lord's share. The rival port of [[place-tzililnetzik|The Island of Swallows]] lies a morning's paddle off the coast of Ne'ok Ba'ate. Its ruler [[being-ishblnkkush|Ish'bal Ne'ok K'ushi]] commands her own war canoes.
+**From the eastern ocean**, line up two temple lamps for the gap in the reef at [[place-tzokilkul|The Walled City]]. Road priests take a share of the cargo and the governor takes the lord's share. The rival port of [[place-tzililnetzik|The Island of Swallows]] lies a morning's paddle off the coast of [ne'ok ba'ate]{lang="kiichek"}. Its ruler [[being-ishblnkkush|ish'bal ne'ok k'ushi]]{lang="kiichek"} commands her own war canoes.
 
-**For river trade**, try [[affiliation-xelem|Shelem]]. Councils of merchants and priests govern most towns there. [[affiliation-riverhouses|The River Houses]] keep plateau merchants off their rivers. On the plateau itself, [[affiliation-ixilankul|Ish'ilankul]] holds the chief temple and the dispatch hall.
+**For river trade**, try [[affiliation-xelem|shelem]]{lang="kiichek"}. Councils of merchants and priests govern most towns there. [[affiliation-riverhouses|The River Houses]] keep plateau merchants off their rivers. On the plateau itself, [[affiliation-ixilankul|ish'ilankul]]{lang="kiichek"} holds the chief temple and the dispatch hall.
 
-**For the southern roads**, take the isthmus of [[affiliation-neokbaate|Ne'ok Ba'ate]].
+**For the southern roads**, take the isthmus of [[affiliation-neokbaate|ne'ok ba'ate]]{lang="kiichek"}.
 
-- [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]] supplies steel from [[place-nekiahkul|the forges at Ne' Ki'ahkul]]. On the western shore the [[affiliation-stormfleet|Storm Fleet]] counts cargo for the temple levy.
-- On the cold plateau of [[affiliation-kuxiixbal|K'ushi Ish'bal]], priests outrank the Sun Lord.
-- [[affiliation-qapteltzakl|Q'aptel Tsa'kul]] has fortress-temples and no Sun Lord. Buy cloaks and water jars at [[place-qptlulneok|the last town]].
+- [[affiliation-ixbaltzaku|ish'bal tsa'ku]]{lang="kiichek"} supplies steel from the forges at [[place-nekiahkul|ne' ki'ahkul]]{lang="kiichek"}. On the western shore the [[affiliation-stormfleet|Storm Fleet]] counts cargo for the temple levy.
+- On the cold plateau of [[affiliation-kuxiixbal|k'ushi ish'bal]]{lang="kiichek"}, priests outrank the Sun Lord.
+- [[affiliation-qapteltzakl|q'aptel tsa'kul]]{lang="kiichek"} has fortress-temples and no Sun Lord. Buy cloaks and water jars at [[place-qptlulneok|the last town]].
 
 ### Beyond the last shrine
 
-At Shelem Ch'alish a blessing may mean waiting weeks for an open day. You pay for cells and water while you wait. Without the rites you may leave any morning.
+At [shelem ch'alish]{lang="kiichek"} a blessing may mean waiting weeks for an open day. You pay for cells and water while you wait. Without the rites you may leave any morning.
 
-No road crosses [[place-xelemixbalrgn|Shelem Ish'bal]], the southern waste. Travelers report a mountain that stays a day away for a week. Count your steps and steer by the sun. Most water is poisonous. At [[place-playinghouse|the Playing House]], stay off the court at dusk unless you mean to play for a stake that can include your name.
+No road crosses [[place-xelemixbalrgn|shelem ish'bal]]{lang="kiichek"}, the southern waste. Travelers report a mountain that stays a day away for a week. Count your steps and steer by the sun. Most water is poisonous. At [[place-playinghouse|the Playing House]], stay off the court at dusk unless you mean to play for a stake that can include your name.
 
-Gate priests question returners before feeding them. They usually give a fourth name, the gate-name or _tq'anil_. Whether a Blood-Denied traveler can claim one is in dispute.
+Gate priests question returners before feeding them. They usually give a fourth name, the gate-name or [tq'anil]{lang="kiichek"}. Whether a Blood-Denied traveler can claim one is in dispute.
 
 ## Glossary {#glossary}
 
-A _k'otsel_ is a knotted cord carrying a record. _Ch'imuk_ is a debt you acknowledge aloud. The _Ts'enmah_ is the city's Sun Lord. The _doors_ are the five days at year's end.
+A [[skill-ktzlcrdscrpt|k'otsel]]{lang="kiichek"} is a knotted cord carrying a record. [ch'imuk]{lang="kiichek"} is a debt you acknowledge aloud. The [ts'enmah]{lang="kiichek"} is the city's Sun Lord. The _doors_ are the five days at year's end.
 
 See the [[lore-kiichchikclt#glossary|full cultural glossary]] and [[skill-kiichek#lexicon-and-naming-reference|the language lexicon]].
 
@@ -186,7 +210,7 @@ Who can carry my news?
 How far can I go south?
 : Compare [[place-southkiichchik|the southern realms]] with returners' accounts of [[place-ashcountry|the Ash Country]], [[place-thethirst|the Thirst]], [[place-sickforest|the Sick Forest]], [[place-deadwater|the Dead Water]] and [[place-longwinter|the Long Winter]].
 
-**For the Game Master** · [[doc-kiichchikgm|Kì'ìch'chik (GM)]]
+**For the Game Master** · [[doc-kiichchikgm|Kì'ìch'chik]] (GM)
 
 ## Everything in Kì'ìch'chik {#everything-in-kiichchik}
 

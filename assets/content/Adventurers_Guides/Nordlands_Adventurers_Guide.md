@@ -10,11 +10,11 @@ data: {packFolder: adventurersguides, culture: nordheimnclt}
 
 > By the fourth horn the benches were loud, and the young man at the end of the near bench was loudest.
 >
-> He stood on the bench with his cup in the air. The hall had come to hear a skald, but it was listening to him. "Before the ice is out of the fjord," he said, "I will bring back a whale's tooth for every cup in this hall!"
+> He stood on the bench with his cup in the air. The hall had come to hear a [skald]{lang="nord"}, but it was listening to him. "Before the ice is out of the fjord," he said, "I will bring back a whale's tooth for every cup in this hall!"
 >
 > The hall roared. Somebody shouted that there were forty cups at least, and the young man shouted back that he could count.
 >
-> Then the skald set down his own cup. He was a lean man who had been sitting so still that half the hall had forgotten him. He stood and said the sentence back in a flat voice, the same words in the same order, and ended it with "for every cup in this hall." Nobody had asked him to.
+> Then the [skald]{lang="nord"} set down his own cup. He was a lean man who had been sitting so still that half the hall had forgotten him. He stood and said the sentence back in a flat voice, the same words in the same order, and ended it with "for every cup in this hall." Nobody had asked him to.
 >
 > The laughter went out bench by bench, starting at the far end. The young man's mother looked into the flames.
 >
@@ -24,11 +24,11 @@ data: {packFolder: adventurersguides, culture: nordheimnclt}
 >
 > He looked down at his cup. His sister took it from him, filled it and gave it back, and he drank it standing.
 >
-> At the high seat the host said nothing. He took a knife from his belt and cut a notch in the edge of the table, among the older ones. Then the skald sat, and the hall began, quietly, to eat again.
+> At the high seat the host said nothing. He took a knife from his belt and cut a notch in the edge of the table, among the older ones. Then the [skald]{lang="nord"} sat, and the hall began, quietly, to eat again.
 
-_From [[lore-nordheimnclt|The Nordheimn]], [[lore-kinhalcrdt|Kin and Hall Credit]] and [[affiliation-skaldscrcl|The Skalds' Circle]]._
+From The [[lore-nordheimnclt|nordheimn]]{lang="nord"}, [[lore-kinhalcrdt|Kin and Hall Credit]] and [[affiliation-skaldscrcl|The Skalds' Circle]].
 
-By morning the young man may have forgotten how many cups he counted. **The skald remembers what he promised.** A skald is a sworn singer who keeps the hall's record, down to the words “before the ice is out of the fjord.” Break your word in front of those witnesses and your family and your hall lose standing too.
+By morning the young man may have forgotten how many cups he counted. **The [skald]{lang="nord"} remembers what he promised.** A [skald]{lang="nord"} is a sworn singer who keeps the hall's record, down to the words “before the ice is out of the fjord.” Break your word in front of those witnesses and your family and your hall lose standing too.
 
 Most of the two million people of the [[place-nrdlndsrgn|Nordlands Region]] live along the water. A narrow strip of barley and oats at the head of a fjord can feed only so many. A promise to deliver grain next winter can keep a hall trading all summer.
 
@@ -39,7 +39,7 @@ Choose a beginning or roll a d4.
 | d4  | Your standing                                                                                | Your decision                                                                          |
 | --- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
 | 1   | You keep the stores while your sister sails. You know exactly how long the barley will last. | How much can you lend her crew before they go?                                         |
-| 2   | Your teacher is a skald. You can give a judgment back word for word.                         | Which guest would you ask to stand beside you when the verse goes against your patron? |
+| 2   | Your teacher is a [skald]{lang="nord"}. You can give a judgment back word for word.          | Which guest would you ask to stand beside you when the verse goes against your patron? |
 | 3   | You farm beside a family at feud with yours. You know every stone on the boundary.           | Who should witness the spring walk between your fields?                                |
 | 4   | You came north with a cargo of wine. Your shipmate taught you to reckon the price in furs.   | Which hall would you trust to pay at harvest?                                          |
 
@@ -48,13 +48,13 @@ Choose [[lore-nordheimnclt|your kin and obligations]]. For a quick answer see [g
 ## At a Glance {#at-a-glance}
 
 Where
-: Northwestern [[place-ankrscntnnt|Ankaris]], above [[place-aureldirgn|Aureldia]] and the forests of [[place-vrystwald|Vristwald]]. Follow the fjords inland by boat.
+: Northwestern [[place-ankrscntnnt|ankaris]]{lang="sina"}, above [[place-aureldirgn|aureldia]]{lang="sina"} and the forests of [[place-vrystwald|Vristwald]]{lang="varo"}. Follow the fjords inland by boat.
 
 Government
-: Five kingdoms share a language. Take disputes to the ting, the lawful assembly. Each kingdom has its own.
+: Five kingdoms share a language. Take disputes to the [ting]{lang="nord"}, the lawful assembly. Each kingdom has its own.
 
 Chief places
-: [[place-knalthstead|Knalthstead]] for the royal hall, [[place-gnarthborg|Gnarthborg]] for ships and [[place-hringstead|Hringstead]] for a company hiring warriors.
+: [[place-knalthstead|Knalthstead]] for the royal hall, [[place-gnarthborg|gnarthborg]]{lang="nord"} for ships and [[place-hringstead|Hringstead]] for a company hiring warriors.
 
 Work and pay
 : Exchange furs, oil and fish for grain, wine and silver. Use [[lore-bartercnmy|barter]], hall credit or [[lore-vylrncrncy|Vilérian coin]].
@@ -63,7 +63,7 @@ Speech and faith
 : Speak [[skill-nordmalng|Nordmal]]. The Ten are the gods of the [[affiliation-asguardian|Asguardian Pantheon]].
 
 Year
-: [[lore-domseycount|434 PR by the Domsei count]], or 640 AF. The next assembly of all five kingdoms is the sixty-third.
+: 434 PR by the [[lore-domseycount|domsei]]{lang="nord"} count, or 640 AF. The next assembly of all five kingdoms is the sixty-third.
 
 ## Who stands behind you?
 
@@ -73,65 +73,77 @@ A woman may own property, divorce and manage the holdings while the ships are aw
 
 Imagine you bring a winter's catch of furs to a hall. You want grain at the next harvest and a tool today. Announce the bargain at the evening feast. The [[affiliation-skaldscrcl|Skalds' Circle]] trains its members to recite it accurately even against the person who feeds them. Announce the settlement at a feast too.
 
-A debt announced at a feast belongs to the hall. A skald keeps it in verse and recites the payments too. **When you inherit a hall, you take on what it still owes.** The witnesses may include a crew of sailors, a guest who stayed one night and every child who learned the song.
+A debt announced at a feast belongs to the hall. A [skald]{lang="nord"} keeps it in verse and recites the payments too. **When you inherit a hall, you take on what it still owes.** The witnesses may include a crew of sailors, a guest who stayed one night and every child who learned the song.
 
-The poem [[lore-vyldgyldra|Vuldgeldra]] praises a lord who shared a stranded whale in a hungry winter. It compares a witnessed debt to a burial mound, a howe. Both are protected.
+A howe is a burial mound. In [[skill-thuravarkscript|runes]] the word is [hrum]{enc=nordthuravarkenc} ([hrum]{lang="nord"}).
 
-[A debt said is a howe:/nobody digs in it.]{.verse}
+: A promise at the winter feast
 
-### At the ting
+In [[lore-vyldgyldra#notches-third|The Grain-Praise]] a singer promises to recite a debt every midwinter until the shore folk say it's paid.
 
-A [[lore-bondirnk|bundi]] is a free farmer who belongs to a clan and speaks at the ting. A newcomer settling here is usually a _[[lore-lidmadurrnk|lidmadur]]_, free but without a clan. Find a following to vouch for you. A [[lore-thrallrnk|thrall]] is enslaved and has no voice there.
+::: {.verse form=geldra lang=en work=howe}
+A debt said is a howe:/
+nobody digs in it.
+:::
 
-The assembly can remove a [[lore-konungrnk|king]]. A [[lore-jarlrnk|jarl]] holds a province by royal grant. A district chooses a [[lore-hersvaldrnk|hersvald]] to lead its people at the muster and can replace the leader. The Lawspeaker recites the law. Ask a skald for the last judgment on a similar case.
+::: {.verse form=geldra lang=nord work=howe}
+skuldma marli es hrum, hulda,/
+noll mannva grufna inn it, gronma.
+:::
 
-If a boundary stone has moved, bring the matter to the ting. At the spring walk both householders read the marks and strike each stone before a witness. Take no goods from a howe. The living family can use its graves to prove its claim to inherited land.
+### At the [ting]{lang="nord"} {#at-the-ting}
+
+A [[lore-bondirnk|bundi]]{lang="nord"} is a free farmer who belongs to a clan and speaks at the [ting]{lang="nord"}. If you settle here from abroad, you're usually [[lore-lidmadurrnk|free but without a clan]]. Find a following to vouch for you. A [[lore-thrallrnk|thrall]] is enslaved and has no voice there.
+
+The assembly can remove a [[lore-konungrnk|king]]. A [[lore-jarlrnk|jarl]]{lang="nord"} holds a province by royal grant. A district chooses a [[lore-hersvaldrnk|hersvald]]{lang="nord"} to lead its people at the muster and can replace the leader. The Lawspeaker recites the law. Ask a [skald]{lang="nord"} for the last judgment on a similar case.
+
+If a boundary stone has moved, bring the matter to the [ting]{lang="nord"}. At the spring walk both householders read the marks and strike each stone before a witness. Leave everything in a howe, [hrum]{enc=nordthuravarkenc} ([hrum]{lang="nord"}), where it lies. The living family can use its graves to prove its claim to inherited land.
 
 A wrong may be settled by compensation, called wergild. For a crime beyond settlement the assembly can declare a person an [[lore-nidingrnk|outlaw]]. Anyone can kill an outlaw without penalty. Even a hall that offers food must answer for it.
 
 ### Twenty-seven stone seats
 
-Every seventh year at [[lore-sumarmal|Somarmál]], the spring gathering, the five kings and their leading jarls meet on [[place-domsey|Domsei]]. The assembly is called the [King of All Clans]{.name data-type="affiliation/governmental"}. The kings sit facing the law-rock. Their jarls sit behind them.
+Every seventh year at [[lore-sumarmal|somarmál]]{lang="nord"}, the spring gathering, the five kings and their leading jarls meet on [[place-domsey|domsei]]{lang="nord"}. The assembly is called the [King of All Clans]{.name data-type="affiliation/governmental"}. The kings sit facing the law-rock. Their jarls sit behind them.
 
 Leave your sword in the boat. Once the priest has walked the bounds and struck the stones, a blow inside them is beyond compensation.
 
 ## A year at the hearth
 
-Your household can pour the first mead of the day over a stone altar. At the hov, the shrine-hall, the priest or priestess witnesses oaths and keeps the rites. A blet is an offering shared as a meal by gods, living people and the dead.
+Your household can pour the first mead of the day over a stone altar. At the [hov]{lang="nord"}, the shrine-hall, the priest or priestess witnesses oaths and keeps the rites. A [blet]{lang="nord"} is an offering shared as a meal by gods, living people and the dead.
 
-At Somarmál ships go back on the water. At [[lore-midsumar|Midsomar]] the coast lights bonfires for [[lore-bjarturdty|Bjart]]. Try leaping the low flames for luck. The [[lore-flksenali|Senali]] and [[lore-flkkhazar|Khazari]] honored him before the Nordmen did. His priests teach that he survives the last fire at the end of the age.
+At [somarmál]{lang="nord"} ships go back on the water. At [[lore-midsumar|Midsomar]] the coast lights bonfires for [[lore-bjarturdty|bjart]]{lang="nord"}. Try leaping the low flames for luck. The [[lore-flksenali|senali]]{lang="sina"} and [[lore-flkkhazar|khazari]]{lang="khaz"} honored him before the Nordmen did. His priests teach that he survives the last fire at the end of the age.
 
-At [[lore-veturnetur|Veturnetur]] decide how many animals you can feed through winter. Salt the meat of the others. The honored old sit by the door and eat first.
+At [[lore-veturnetur|veturnetur]]{lang="nord"} decide how many animals you can feed through winter. Salt the meat of the others. The honored old sit by the door and eat first.
 
 ### When the benches sing
 
-> On the third night of Jel the skald at your host's hall sets down his cup, and before he has said a word the near bench starts drumming on the boards with the flats of their hands. The far bench takes it up, then the children by the fire, and the whole hall is beating wood when he opens his mouth to tell them to.
+> On the third night of [jel]{lang="nord"} the [skald]{lang="nord"} at your host's hall sets down his cup, and before he has said a word the near bench starts drumming on the boards with the flats of their hands. The far bench takes it up, then the children by the fire, and the whole hall is beating wood when he opens his mouth to tell them to.
 
-[[lore-jol|Jel]] lasts twelve nights in midwinter. Keep a lamp burning in the doorway and tie a sheaf of barley to the roof peak. Speak the names of the dead at supper. Northern households say the dead who never received their funeral feast ride in the wind on the [[lore-jelride|Jel-Ride]]. Travel in company. If a voice outside calls your name, leave it unanswered.
+[[lore-jol|jel]]{lang="nord"} lasts twelve nights in midwinter. Keep a lamp burning in the doorway and tie a sheaf of barley to the roof peak. Speak the names of the dead at supper. Northern households say the dead who never received their funeral feast ride in the wind on the [[lore-jelride|Jel-Ride]]. Travel in company. If a voice outside calls your name, leave it unanswered.
 
-On the last night the hall hears [[lore-aldarlok|Aldarlok]]. The gods know they face defeat in the last fire and go out to meet it. The faiths teach that an honorable death earns a place among the defenders.
+On the last night the hall hears [[lore-aldarlok|aldarlok]]{lang="nord"}. The gods know they face defeat in the last fire and go out to meet it. The faiths teach that an honorable death earns a place among the defenders.
 
 In the shipyards people argue about a death by sickness. Can a daughter who died of fever earn honor for her work? Listen to the yard women sing [[lore-folmhnura|a shipwright's claim for her daughter]]. A plank the girl cut is at sea.
 
 ### The seventh night
 
-When the sea keeps a body, the family raises a stone on the headland and cuts the name in runes. At [[lore-nrdlndsfnrl|the funeral feast]], the grave-ale, a skald or the eldest of the kin praises the dead. The family reckons debts both ways. Only then does the heir drink standing, swear an oath before the guests and take the high seat.
+When the sea keeps a body, the family raises a stone on the headland and cuts the name in runes. At [[lore-nrdlndsfnrl|the funeral feast]], the grave-ale, a [skald]{lang="nord"} or the eldest of the kin praises the dead. The family reckons debts both ways. Only then does the heir drink standing, swear an oath before the guests and take the high seat.
 
 ## Before You Go {#before-you-go}
 
-| Occasion          | Nordmal              | Meaning          |
-| ----------------- | -------------------- | ---------------- |
-| At the door       | _Fridma tiv thuv_    | Peace to you     |
-| A formal arrival  | _Ver gangum í fridi_ | We come in peace |
-| Receiving a guest | _Komri inn_          | Come inside      |
-| Giving thanks     | _Ir threg thuv_      | Thank you        |
-| Answering thanks  | _Miv hleva_          | With joy         |
+| Occasion          | Nordmal                        | Meaning          |
+| ----------------- | ------------------------------ | ---------------- |
+| At the door       | [fridma tiv thuv]{lang="nord"} | Peace to you     |
+| A formal arrival  | Ver gangum í fridi             | We come in peace |
+| Receiving a guest | [komri inn]{lang="nord"}       | Come inside      |
+| Giving thanks     | [ir threg thuv]{lang="nord"}   | Thank you        |
+| Answering thanks  | [miv hleva]{lang="nord"}       | With joy         |
 
-Give your own name and clan, or say who vouches for you. Use the title first, as in [[being-knghlrthni|King Hlurthann III]]. See [[skill-nordmalng#naming-traditions|Nordmal names]] and the [[doc-titlelexcn|Title Lexicon]]. Say Nordheim _NOHRD-haym_ and Malagna _mah-LAHG-nah_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+Give your own name and clan, or say who vouches for you. Use the title first, as in [[being-knghlrthni|King Hlurthann III]]. See [[skill-nordmalng#naming-traditions|Nordmal names]] and the [[doc-titlelexcn|Title Lexicon]]. Say [nordheim]{lang="nord"} _NOHRD-haym_ and [malagna]{lang="nord"} _mah-LAHG-nah_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 **Wait for a seat.** A named bench place belongs to somebody. Once the household accepts you at its fire it owes you protection. Ask who witnessed an agreement before relying on it.
 
-**Change paper before sailing.** None of the kingdoms honors Vilérian notes. In places that take coin, compare these [[lore-vylrncrncy|Vilérian prices]] in silver Bits. Eight Bits make an Ardin.
+**Change paper before sailing.** None of the kingdoms honors Vilérian notes. In places that take coin, compare these [[lore-vylrncrncy|Vilérian prices]] in silver Bits. Eight Bits make an [Ardin]{lang="vyl"}.
 
 | Work or purchase      | Bits |
 | --------------------- | ---: |
@@ -139,25 +151,25 @@ Give your own name and clan, or say who vouches for you. Use the title first, as
 | Common inn meal       |  4–8 |
 | Night at a common inn | 8–16 |
 
-**For a dream**, ask a velva, a traveling seer. She takes the high seat to answer questions. A household can also consult rune-staves. For a deeper reading ask a trained rune-priest.
+**For a dream**, ask a [velva]{lang="nord"}, a traveling seer. She takes the high seat to answer questions. A household can also consult rune-staves. For a deeper reading ask a trained rune-priest.
 
 ## Which coast?
 
-[[affiliation-kngdmnrdhm|Nordheim]] is the largest and first-ranked. About 650,000 people live there. Its king rules from Knalthstead and usually convenes the assembly of all five kingdoms on [[place-domsey|Domsei]]. Come here for the court, the fleets and the sharpest politics.
+[[affiliation-kngdmnrdhm|nordheim]]{lang="nord"} is the largest and first-ranked. About 650,000 people live there. Its king rules from Knalthstead and usually convenes the assembly of all five kingdoms on [[place-domsey|domsei]]{lang="nord"}. Come here for the court, the fleets and the sharpest politics.
 
-[[affiliation-kingdmnrgd|Norgaad]] has rich mines and renowned traveling seers, the velvur. At [[place-asgarthul|Asgarthul]] its Lawspeaker can call the kingdoms together between sittings on Domsei.
+[[affiliation-kingdmnrgd|norgaad]]{lang="nord"} has rich mines and renowned traveling seers, the [velvur]{lang="nord"}. At [[place-asgarthul|Asgarthul]] its Lawspeaker can call the kingdoms together between sittings on [domsei]{lang="nord"}.
 
-[[affiliation-kingdomlgn|Malagna]] trades across the open sea. Visit Gnarthborg for its shipyards. Rival clans [[affiliation-grimvar|Grimvar]] and [[affiliation-hrafanvar|Hrafanvar]] still dispute a killing in a yard three generations ago.
+[[affiliation-kingdomlgn|malagna]]{lang="nord"} trades across the open sea. Visit [gnarthborg]{lang="nord"} for its shipyards. Rival clans [[affiliation-grimvar|grimvar]]{lang="nord"} and [[affiliation-hrafanvar|hrafanvar]]{lang="nord"} still dispute a killing in a yard three generations ago.
 
-In [[affiliation-kingdmtrgd|Targud]] free farmers take turns on the frontier walls. A [[lore-grukarfolk|Grukar]] nest may offer a season of peace or the return of a captive for a price. The kingdom refuses both offers. Its people believe the bargain lasts only while the nest profits.
+In [[affiliation-kingdmtrgd|targud]]{lang="nord"} free farmers take turns on the frontier walls. A [[lore-grukarfolk|Grukar]]{lang="aelw"} nest may offer a season of peace or the return of a captive for a price. The kingdom refuses both offers. Its people believe the bargain lasts only while the nest profits.
 
-[[affiliation-kngdmvthgrd|Vithgard]] on the west coast hunts whales and seals for lamp oil. Between Vithgard and Nordheim, Hringstead offers neutral ground. The [[affiliation-malldbndlg|mercenary compact]] keeps its hall here. Keep your hands on the table even across from an enemy. No payment can settle a killing here.
+[[affiliation-kngdmvthgrd|vithgard]]{lang="nord"} on the west coast hunts whales and seals for lamp oil. Between [vithgard]{lang="nord"} and [nordheim]{lang="nord"}, Hringstead offers neutral ground. The [[affiliation-malldbndlg|mercenary compact]] keeps its hall here. Keep your hands on the table even across from an enemy. No payment can settle a killing here.
 
 ### Across the water
 
-On [[place-eilwith|Eilwìth]], the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] has an elected High Jarl. About 30,000 Nordmen rule the plain and hold about 120,000 [[lore-vardain|Vardain]] in slavery. The Vardain call the land [[place-vardanreach|Vardanriich]]. They have risen twice.
+On [[place-eilwith|Eilwìth]]{lang="aelw"}, the Jarldom of [[affiliation-jrldmstrmvld|Stormveld]]{lang="aelw"} has an elected High [jarl]{lang="nord"}. About 30,000 Nordmen rule the plain and hold about 120,000 [[lore-vardain|Holdfolk]] in slavery. The Holdfolk call the land [[place-vardanreach|Vardanriich]]{lang="aelw"}. They have risen twice.
 
-At [[place-stormveil|Stormveil]] the enslaved households live downhill from the hall. Some Nordmen question an honor that protects a stranger at the hearth and permits the enslavement of a stranger on the plain.
+At [[place-stormveil|Stormveil]]{lang="aelw"} the enslaved households live downhill from the hall. Some Nordmen question an honor that protects a stranger at the hearth and permits the enslavement of a stranger on the plain.
 
 ## Glossary {#glossary}
 
@@ -178,7 +190,7 @@ What does a season at sea involve?
 : Compare [[lore-nrdlndsraid|a raid]], [[lore-nrdlndswhal|a whale on the strand]] and [[lore-nrdlndsseal|the seal hunt]].
 
 Whose account of the past do I believe?
-: Compare [[lore-nrdhmhstry|Nordheim]], [[lore-nrgadhstry|Norgaad]], [[lore-mlgnahstry|Malagna]], [[lore-trgdahstry|Targud]] and [[lore-vthgdhstry|Vithgard]].
+: Compare [[lore-nrdhmhstry|nordheim]]{lang="nord"}, [[lore-nrgadhstry|norgaad]]{lang="nord"}, [[lore-mlgnahstry|malagna]]{lang="nord"}, [[lore-trgdahstry|targud]]{lang="nord"} and [[lore-vthgdhstry|vithgard]]{lang="nord"}.
 
 **For the Game Master** · [[doc-nordlandsgm|Nordlands (GM)]]
 
@@ -186,7 +198,7 @@ Whose account of the past do I believe?
 
 [polities](#nordlands-polities) · [cultures and peoples](#nordlands-cultures) · [regions](#nordlands-regions) · [cities and towns](#nordlands-towns) · [villages and hamlets](#nordlands-villages) · [sites and features](#nordlands-sites) · [houses and associations](#nordlands-associations) · [people](#nordlands-people)
 
-For Nordmen overseas see [[affiliation-jrldmstrmvld#holdings|Stormveld holdings]] and [[place-vrystwald|the Vristwald forests]].
+For Nordmen overseas see [[affiliation-jrldmstrmvld#holdings|Stormveld]]{lang="aelw"} holdings and the [[place-vrystwald|Vristwald]]{lang="varo"} forests.
 
 ### Polities {#nordlands-polities}
 

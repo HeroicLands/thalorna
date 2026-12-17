@@ -22,122 +22,140 @@ data: {packFolder: adventurersguides, culture: provenzianclt}
 >
 > She took a ribbon from her sleeve and tied it on his arm without asking his name. Two men who had stepped around him a moment before stepped aside to let him through.
 
-_From [[lore-provenzianclt|The Provénzians]] and [[place-provenzrgn|Provénzia]]._
+From [[lore-provenzianclt|The Provénzians]] and [[place-provenzrgn|Provénzia]].
 
 The letter in his sleeve can no longer tell anyone who stands behind him. The ribbon can. A patron gives you introductions, protection and the use of a name worth hearing. When you walk behind your patron in the street, you're showing the whole city how much support that name commands.
 
-Here in [[place-provenzrgn|Provénzia]], on the warm southern shore of Aureldia, you can be a client and a patron at the same time. **Your family's good name comes first.** Next come your patron, your city and your own clients, in that order. What does the young man owe the woman at the door?
+Here in [[place-provenzrgn|Provénzia]], on the warm southern shore of [aureldia]{lang="sina"}, you can be a client and a patron at the same time. **Your family's good name comes first.** Next come your patron, your city and your own clients, in that order. What does the young man owe the woman at the door?
 
 ## A Character from Here {#a-character-from-here}
 
 Choose a beginning or roll a d4. See [[lore-provenzianclt|life in a chartered city]] and [[skill-provnzlng#naming-traditions|the names you can use]].
 
-| d4  | Your connections                                                                                    | What do you risk?                                                                    |
-| --- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| 1   | You paint portraits in Válaren. Your patron wants the family dressed in the house colors.           | Your patron's daughter sits for you in a rival's ribbon. What color do you paint it? |
-| 2   | Your cousins rake salt near Lizela. You keep the accounts of a house the crown has asked for money. | Argue for the loan or tell the house to wait for the courts?                         |
-| 3   | You know the passes above your family's pasture. The warden needs guides for the spring levy.       | Go with the levy or stay to watch the herd?                                          |
-| 4   | You're a visiting singer. The merchant who introduced you wants a satire on your host.              | Sing it, change the target or risk losing the introduction?                          |
+| d4  | Your connections                                                                                                   | What do you risk?                                                                    |
+| --- | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
+| 1   | You paint portraits in [Válaren]{lang="prov"}. Your patron wants the family dressed in the house colors.           | Your patron's daughter sits for you in a rival's ribbon. What color do you paint it? |
+| 2   | Your cousins rake salt near [Lizela]{lang="prov"}. You keep the accounts of a house the crown has asked for money. | Argue for the loan or tell the house to wait for the courts?                         |
+| 3   | You know the passes above your family's pasture. The warden needs guides for the spring levy.                      | Go with the levy or stay to watch the herd?                                          |
+| 4   | You're a visiting singer. The merchant who introduced you wants a satire on your host.                             | Sing it, change the target or risk losing the introduction?                          |
 
 Find [a greeting and prices](#before-you-go), [a dangerous field](#the-blood-fields), [common terms](#glossary) or [a person or village](#everything-in-provenzrgn).
 
 ## At a Glance {#at-a-glance}
 
 **Where and who**
-: Five million people in the [[affiliation-kngdmprvnz|kingdom]] in southwest [[place-aureldirgn|Aureldia]]. The [[place-vylarianse|Vilérian Sea]] lies south, the cold ocean west, [[place-elavendre|Élavendre]] north and [[place-tarvenirgn|Tarvénia]] east.
+: Five million people in the [[affiliation-kngdmprvnz|kingdom]] in southwest [[place-aureldirgn|aureldia]]{lang="sina"}. The [[place-vylarianse|Vilérian Sea]] lies south, the cold ocean west, [[place-elavendre|Élavendre]]{lang="elav"} north and [[place-tarvenirgn|Tarvénia]]{lang="tarv"} east.
 
 **Authority**
-: Begin with the city council in the public square. The [[lore-chrtrrghts|Charter of Rights]] divides power among crown, [[affiliation-councilpeers|Council of Peers]] and cities. The high courts sit at [[place-aureliane|Aurelane]].
+: Begin with the city council in the public square. The [[lore-chrtrrghts|Charter of Rights]] divides power among crown, [[affiliation-councilpeers|Council of Peers]] and cities. The high courts sit at [[place-aureliane|Aurelane]]{lang="prov"}.
 
 **Ports**
-: The court at [[place-jalnazdal|Jalnasdal]], overseas trade at [[place-valarencity|Válaren]] and the northern borderlands at [[place-batarencity|Bataren]].
+: The court at [[place-jalnazdal|Jalnasdal]]{lang="prov"}, overseas trade at [[place-valarencity|Válaren]]{lang="prov"} and the northern borderlands at [[place-batarencity|Bataren]]{lang="prov"}.
 
 **Living and earning**
 : Vineyards, orchards, salt pans, shipping, craft and the arts. Count in [[lore-vylrncrncy|Vilérian silver]].
 
 **Speech and worship**
-: [[skill-provnzlng|Provenzal]]. The temples of [[affiliation-marendas|Marendas]] and [[affiliation-olvenia|Ólvenia]] host concerts and show paintings.
+: [[skill-provnzlng|Provenzal]]{lang="prov"}. The temples of [[affiliation-marendas|Marendas]]{lang="vyl"} and [[affiliation-olvenia|Ólvenia]]{lang="vyl"} host concerts and show paintings.
 
 **Year**
 : [[lore-commoncal|640 AF]]. Snow closes the passes in winter. On the frontier that means the courts can sit.
 
 ## At the door and at the table
 
-The morning call is the _pramolza_. If your patron, your _daimela_, has business in the square, appear with the other clients. Where you have a vote, your patron expects it. In return you can ask for protection and the use of a name worth hearing. A newcomer with a letter of introduction already has someone to vouch for them.
+The morning call is the [pramolza]{lang="prov"}. If your patron, your [daimela]{lang="prov"}, has business in the square, appear with the other clients. Where you have a vote, your patron expects it. In return you can ask for protection and the use of a name worth hearing. A newcomer with a letter of introduction already has someone to vouch for them.
 
-An unattached person is _anzirote_. It takes only one death to put a whole company of people in that position. On the frontier [[lore-karalzelmnt|The Lament for Karalze]] begins with a morning call at a door that stays shut.
+An unattached person is [anzirote]{lang="prov"}. It takes only one death to put a whole company of people in that position. On the frontier The Lament for [[lore-karalzelmnt|Karalze]]{lang="prov"} begins with a morning call at a door that stays shut.
 
-At dinner, even a merchant with no intention of changing his mind can enjoy an excellent argument. A _sílador_, a courtly poet and singer, can make a whole evening of one. In [[place-kalveza|Kalveza]] two singers took up the four duties everyone learns as a child. [[lore-orderqstn|The Divided Question of the Order]] asks where your beloved belongs among them.
+At dinner, even a merchant with no intention of changing his mind can enjoy an excellent argument. A [sourime]{lang="prov"}, a singer who makes his own songs, can make a whole evening of one. In [[place-kalveza|Kalveza]]{lang="prov"} two singers took up the four duties everyone learns as a child. [[lore-orderqstn|The Divided Question of the Order]] asks where your beloved belongs among them.
 
 The code of [[lore-courtlylove|courtly love]] gives a young artist a way to ask for support without naming a price. It also makes it difficult to ridicule a rich fool who might buy your next painting. A good playwright has to judge how much of the joke the patron can afford to recognize.
 
-In a great house even silence can be an answer. Women raking salt by the cold ocean know that courtesy well enough to sing it back to the water. In [[lore-saltpansongs|The Songs of the Salt Pans]] they sing [You do not answer, sea, which is how a great one refuses.]{.verse}
+In a great house even silence can be an answer. Women raking salt by the cold ocean know that courtesy well enough to sing it back to the water.
+
+: The sea owes a debt
+
+A woman asks for the man she lent the sea in [[lore-saltpansongs#songs|The Songs of the Salt Pans]].
+
+::: {.verse form=waiting-song lang=en work=salt}
+You do not answer, sea, which is how a great one refuses./
+You do not answer, sea, which is how the rich say no./
+..Give back what is lent, as the honest give back.
+:::
+
+::: {.verse form=waiting-song lang=prov work=salt}
+cho ar petrete, ornete, sa melvar vereze zarnate./
+cho ar petrete, ornete, sa frenche dokate «ar ez.»/
+..cho demate lenteme antigai, sa varelte demate antigai‼
+:::
 
 ## Who can help?
 
 ### The crown and council
 
-At [[place-jalnazdal|Jalnasdal]] [[being-kralenldrvn|King Kralen Lédravren]] has a navy, a court and a frontier to pay for. His Treasurer has asked the coastal houses to lend against future salt revenues from [[place-lizela|Lizela]]. That would spare the king a request for a levy.
+At [[place-jalnazdal|Jalnasdal]]{lang="prov"} King [[being-kralenldrvn|Kralen Lédravren]]{lang="prov"} has a navy, a court and a frontier to pay for. His Treasurer has asked the coastal houses to lend against future salt revenues from [[place-lizela|Lizela]]{lang="prov"}. That would spare the king a request for a levy.
 
-The [[affiliation-councilpeers|peers]] never approved such a levy. Is the loan a way of collecting one under another name? The high courts have the question. For the Council's position seek [[being-rutalplnvr|Rutal Pélanvri]], Earl of Degavel and First Peer. The king's great seal rests with his Chancellor, [[being-velzoreaitv|Velzore Aitevis]], Count of Atavel.
+The [[affiliation-councilpeers|peers]] never approved such a levy. Is the loan a way of collecting one under another name? The high courts have the question. For the Council's position seek [[being-rutalplnvr|Rutal Pélanvri]]{lang="prov"}, Earl of [Degavel]{lang="prov"} and First Peer. The king's great seal rests with his Chancellor, [[being-velzoreaitv|Velzore Aitevis]]{lang="prov"}, Count of [Atavel]{lang="prov"}.
 
 ### The frontier
 
-Two men answer to the crown on the eastern border with [[affiliation-kingdmtrvn|Tarvénia]]. Their duties overlap. In a raid, even a captain can have trouble deciding whose order to obey.
+Two men answer to the crown on the eastern border with [[affiliation-kingdmtrvn|Tarvénia]]{lang="tarv"}. Their duties overlap. In a raid, even a captain can have trouble deciding whose order to obey.
 
-- **Standing army.** [[being-jarvelplnvr|Jarvel al Pélanvri na Torvila Keravel]], Marshal of the Western Army, commands from [[place-caerceravel|Torvila Keravel]]. The army takes its name from the old province of the West. The lesser lords of [[place-ceravelvale|Keravel Vale]] owe him service.
-- **Local levy.** [[being-talvenekmrl|Talvene Komrelis]], Warden of the [[place-talothe|Talote]], keeps the garrison at [[place-durvalis|Durvalis]]. He calls up the levy each spring and keeps order while the winter courts sit.
+- **Standing army.** [[being-jarvelplnvr|Jarvel al Pélanvri na Torvila Keravel]]{lang="prov"}, Marshal of the Western Army, commands from [[place-caerceravel|Torvila Keravel]]{lang="prov"}. The army takes its name from the old province of the West. The lesser lords of [[place-ceravelvale|Keravel]]{lang="prov"} Vale owe him service.
+- **Local levy.** [[being-talvenekmrl|Talvene Komrelis]]{lang="prov"}, Warden of the [[place-talothe|Talote]]{lang="prov"}, keeps the garrison at [[place-durvalis|Durvalis]]{lang="prov"}. He calls up the levy each spring and keeps order while the winter courts sit.
 
-For the western march seek [[being-avaarlzlvrn|Avaarl Zilavren]], Earl of Hárivren. He openly belongs to [[affiliation-blackflame|the Black Flame]].
+For the western march seek [[being-avaarlzlvrn|Avaarl Zilavren]]{lang="prov"}, Earl of [Hárivren]{lang="prov"}. He openly belongs to [[affiliation-blackflame|the Black Flame]].
 
 ### Academies and theater
 
-At [[place-aureliane|Aurelane]] the [[affiliation-acadlaw|Academy of Law]] advises on the Charter. [[being-nelamzsatr|Rector Nelameza Sateris]] lets her teachers at the [[affiliation-acadrhetrc|Academy of Philosophy and Rhetoric]] write speeches for both sides of the salt case. She keeps her own view private.
+At [[place-aureliane|Aurelane]]{lang="prov"} the [[affiliation-acadlaw|Academy of Law]] advises on the Charter. Rector [[being-nelamzsatr|Nelameza Sateris]]{lang="prov"} lets her teachers at the [[affiliation-acadrhetrc|Academy of Philosophy and Rhetoric]] write speeches for both sides of the salt case. She keeps her own view private.
 
-For a healer or a copyist try the [[affiliation-acadmedcn|Academy of Medicine and Manuscripts]]. For instruction in magic, approach a chapterhouse of the [[affiliation-ordoarcanis|Thordimalon]]. Its teachers work openly under royal oversight.
+For a healer or a copyist try the [[affiliation-acadmedcn|Academy of Medicine and Manuscripts]]. For instruction in magic, approach a chapterhouse of the [[affiliation-ordoarcanis|Thordimalon]]{lang="vyl"}. Its teachers work openly under royal oversight.
 
-For an evening in the capital, look for a comedy by [[being-chzltolmrs|Chezile Tolmaris]], First Speaker of the Provénzia Theater Collective. A fellow founder, [[being-kelnstylgn|Kelena Estilgon]], is a courtesan known for her counsel and discretion.
+For an evening in the capital, look for a comedy by [[being-chzltolmrs|Chezile Tolmaris]]{lang="prov"}, First Speaker of the Provénzia Theater Collective. A fellow founder, [[being-kelnstylgn|Kelena Estilgon]]{lang="prov"}, is a courtesan known for her counsel and discretion.
 
 ## Before You Go {#before-you-go}
 
-Try _proh-VEHN-zee-ah_ for Provénzia and _VAH-lah-rehn_ for Válaren. See [[doc-prnncthlrn|Pronouncing Thalorna]] and [[skill-provnzlng|Provenzal]].
+Try _proh-VEHN-zee-ah_ for Provénzia and _VAH-lah-rehn_ for [Válaren]{lang="prov"}. See [[doc-prnncthlrn|Pronouncing Thalorna]] and [[skill-provnzlng|Provenzal]]{lang="prov"}.
 
-**At the door**, say _Brave jhorne genthe korthe. que la preja soie talv vei._ The whole greeting means “Good day, noble companion. May peace be with you.”
+In [[skill-semrnscrpt|the everyday hand]], [cho]{enc=provsemaronenc} ([cho]{lang="prov"}) means you, one person.
 
-| Occasion               | Provenzal                   | Meaning                                |
-| ---------------------- | --------------------------- | -------------------------------------- |
-| Your host welcomes you | _Cho ez dumvar_             | You are a guest under this roof        |
-| You give thanks        | _Jo memrate orfenon ol cho_ | I gratefully acknowledge your kindness |
-| Your host answers      | _Cho ar orfeate_            | You owe no favor                       |
-| Parting                | _Preja talv cho_            | Peace with you                         |
+**At the door**, say [Brave jhorne genthe korthe. que la preja soie talv vei.]{lang="prov"} The whole greeting means “Good day, noble companion. May peace be with you.”
 
-Give your city before your family. At a first meeting use the office and public name, as in Rector Nelameza Sateris. Keep a love name between the two people who share it. [[lore-morningname|The Dawn Song of the Morning Name]] turns on that intimacy. See the [[doc-titlelexcn|Title Lexicon]].
+| Occasion               | [Provenzal]{lang="prov"}                                             | Meaning                                |
+| ---------------------- | -------------------------------------------------------------------- | -------------------------------------- |
+| Your host welcomes you | [Cho ez dumvar]{enc=provsemaronenc} · [Cho ez dumvar]{lang="prov"}   | You are a guest under this roof        |
+| You give thanks        | [Jo memrate orfenon ol cho]{lang="prov"}                             | I gratefully acknowledge your kindness |
+| Your host answers      | [Cho ar orfeate]{lang="prov"}                                        | You owe no favor                       |
+| Parting                | [Preja talv cho]{enc=provsemaronenc} · [Preja talv cho]{lang="prov"} | Peace with you                         |
+
+Give your city before your family. At a first meeting use the office and public name, as in Rector [Nelameza Sateris]{lang="prov"}. Keep a love name between the two people who share it. [[lore-morningname|The Dawn Song of the Morning Name]] turns on that intimacy. See the [[doc-titlelexcn|Title Lexicon]].
 
 A compliment can carry a sharp insult. If a house leaves your request unanswered, let it rest. Inside the city boundary keep your blade sheathed even in a quarrel.
 
-**Food, lodging and hire.** Eight silver Bits make a silver Ardin. A gold Solden is worth 160 Ardin. A common inn meal costs four to eight Bits, about a day's pay for a common laborer. A bed there costs eight to sixteen Bits.
+**Food, lodging and hire.** Eight silver Bits make a silver [Ardin]{lang="vyl"}. A gold [Solden]{lang="vyl"} is worth 160 [Ardin]{lang="vyl"}. A common inn meal costs four to eight Bits, about a day's pay for a common laborer. A bed there costs eight to sixteen Bits.
 
 ## Which coast?
 
-For cargoes from the warm sea, take ship to [[place-valarencity|Válaren]]. Its walls have held against every assault. Its merchants fear a blockade that keeps credit and cargo from moving.
+For cargoes from the warm sea, take ship to [[place-valarencity|Válaren]]{lang="prov"}. Its walls have held against every assault. Its merchants fear a blockade that keeps credit and cargo from moving.
 
-For the peach boats go west to [[place-zuravlenrgn|Zuravlen]]. At [[place-volsather|Volsater]] the town lines the cut with lamps when a boat leaves on the evening wind. Keep your hand still. [[lore-lastshrine|The Song of the Last Shrine]] gives the reason. [A wave lets go. A lamp is what you have.]{.verse}
+For the peach boats go west to [[place-zuravlenrgn|Zuravlen]]{lang="prov"}. At [[place-volsather|Volsater]]{lang="prov"} the town lines the cut with lamps when a boat leaves on the evening wind. Keep your hand still. [[lore-lastshrine|The Song of the Last Shrine]] gives the reason. [A wave lets go. A lamp is what you have.]{.verse}
 
-For the north, follow the cold coast into [[place-sathvothe|Satvote]]. In [[place-batarencity|Bataren]] the [[lore-elavendrnppl|Élavendren]] and the crown's officers dispute rights to the land. Inland rise the mountains of the [[lore-aelendnppl|Áelendan]]. East in the Talote, raiding begins with the thaw and lasts until snow closes the passes again.
+For the north, follow the cold coast into [[place-sathvothe|Satvote]]{lang="prov"}. In [[place-batarencity|Bataren]]{lang="prov"} the [[lore-elavendrnppl|Élavendren]]{lang="elav"} and the crown's officers dispute rights to the land. Inland rise the mountains of the [[lore-aelendnppl|áelendan]]{lang="aele"}. East in the [Talote]{lang="prov"}, raiding begins with the thaw and lasts until snow closes the passes again.
 
 ## The Blood-fields {#the-blood-fields}
 
 Provénzians say that many deaths at once can tear the boundary with the spirit world. A [[lore-bloodfields|blood-field]] is ground where the wound stays open.
 
-| Kind       | What to look for                                                                                                                       |
-| ---------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| Recurrence | Battle sounds and distant ranks at night. At [[place-bldfldtiravlen\|Tiravlen]] stay indoors on the anniversary.                       |
-| Quickening | Early grass and enormous fruit. The fields at [[place-bldfldkyvarel\|Kivarel]] feed families who seldom discuss the harvest at dinner. |
-| Silence    | No birds or summer insects. Only the weather makes a sound.                                                                            |
-| Dread      | Panic or fury that feels entirely your own. Beware the [[place-bloodhills\|Blood Hills]] east of Keravel.                              |
-| Withering  | Beasts sicken and crops fail. At [[place-bldfldyharvalen\|Yarvalen]] the sickness is spreading into neighboring farms.                 |
+| Kind       | What to look for                                                                                                                                    |
+| ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Recurrence | Battle sounds and distant ranks at night. At [[place-bldfldtiravlen\|Tiravlen]]{lang="prov"} stay indoors on the anniversary.                       |
+| Quickening | Early grass and enormous fruit. The fields at [[place-bldfldkyvarel\|Kivarel]]{lang="prov"} feed families who seldom discuss the harvest at dinner. |
+| Silence    | No birds or summer insects. Only the weather makes a sound.                                                                                         |
+| Dread      | Panic or fury that feels entirely your own. Beware the [[place-bloodhills\|Blood Hills]] east of [Keravel]{lang="prov"}.                            |
+| Withering  | Beasts sicken and crops fail. At [[place-bldfldyharvalen\|Yarvalen]] the sickness is spreading into neighboring farms.                              |
 
-Priests of Sélmoros can try to settle a field. The work costs dearly and succeeds about half the time.
+Priests of [Sélmoros]{lang="prov"} can try to settle a field. The work costs dearly and succeeds about half the time.
 
 ## Glossary {#glossary}
 
@@ -145,14 +163,14 @@ Priests of Sélmoros can try to settle a field. The work costs dearly and succee
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-provenzianclt' AND common
 ```
 
-See the [[lore-provenzianclt#glossary|full cultural glossary]], the [[skill-provnzlng#lexicon|Provenzal dictionary]] and [[lore-vylarianclt#glossary|Vilérian terms]] for the names of the coins.
+See the [[lore-provenzianclt#glossary|full cultural glossary]], the [[skill-provnzlng#lexicon|Provenzal]]{lang="prov"} dictionary and [[lore-vylarianclt#glossary|Vilérian terms]] for the names of the coins.
 
 ## Read On {#read-on}
 
 - **Whose law applies?** Compare [[lore-chrtrrghts|the Charter of Rights]] with [[affiliation-kngdmprvnz|the crown's offices]].
 - **What do people sing at harvest?** Hear [[lore-namelessjar|The Song of the Nameless Jar]] in the temple squares at the [[lore-goldenharvest|Golden Harvest]].
 - **What does the family tell at the hearth?** [[lore-boughtlonging|How the South Bought Longing]] follows a borrowed word south.
-- **Where can you travel safely?** Compare the [[place-provenzrgn|regional routes]] with the [[lore-bloodfields|known blood-fields]] and the raiding season of [[place-talothe|the Talote]].
+- **Where can you travel safely?** Compare the [[place-provenzrgn|regional routes]] with the [[lore-bloodfields|known blood-fields]] and the raiding season of the [[place-talothe|Talote]]{lang="prov"}.
 
 **For the Game Master** · [[doc-provenziagm|Provénzia (GM)]]
 

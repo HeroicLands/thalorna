@@ -81,17 +81,17 @@ At dusk your house takes the roll out to the Mole. Someone calls the names in th
 
 : The calling from the Mole
 
-On the day your name goes on the roll, the master tells you [[lore-pozerascrew#tale|how a woman on the rocks called the Wayfarer’s drowned crew home]].
+On the day your name goes on the roll, the master tells you [[lore-pozerascrew#tale|how a woman on the rocks called the Wayfarer's drowned crew home]].
 
 > She called eleven. The twelfth was the steersman, and he was her son, and she could not say it. To say it on the rocks was to say he was drowned. So she stopped. And the ship stopped where it was, in the fog, a stone's throw out, and the steersman stood at the rail beside the god, and neither of them could come in.
 
-Some old families also honor the gods of the north. At sea a crew can keep the Faith of [[affiliation-thrunvald|Thrunvald]]{lang="nord"} very quietly. At a winter wedding you can sing a hymn with one side of the family and a northern drinking song with the other. Try the smoked fish with olive oil and southern spices.
+Some old families also honor the gods of the north. At sea a crew can keep the Faith of [[affiliation-thrunvald|thrunvald]]{lang="nord"} very quietly. At a winter wedding you can sing a hymn with one side of the family and a northern drinking song with the other. Try the smoked fish with olive oil and southern spices.
 
 ### Water for the dye vats
 
 No river runs on the island. City roofs drain into cisterns. When the cisterns run low, city carters go over the ridge to buy water by the cask.
 
-At [Dvonvík]{.name data-type="place/settlement" lang="nord"} the villagers sold water this dry summer. At [Vrellnes]{.name data-type="place/settlement" lang="nord"} the dyers need the spring for their vats. Their elder, [[being-hvurnvrthm|Hvurnrinna Vrathumak]]{lang="nord"}, locked the spring-house. The carters came home empty.
+At [dvonvík]{.name data-type="place/settlement" lang="nord"} the villagers sold water this dry summer. At [vrellnes]{.name data-type="place/settlement" lang="nord"} the dyers need the spring for their vats. Their elder, [[being-hvurnvrthm|hvurnrinna vrathumak]]{lang="nord"}, locked the spring-house. The carters came home empty.
 
 The city claims the springs for the whole island. The villagers claim them by the same custom that gives them their coves. They supply crews to the navy in wartime. Their fishing boats earn them no votes on the Council.
 
@@ -109,9 +109,9 @@ A verdict has no legal force abroad. Defy one and no company in Kalipsa offers y
 
 Three ships belonging to [[affiliation-hsenorodari|Norodari]]{lang="valt"} went down in the autumn fog. [[affiliation-bondsyndcts|The Bond Syndicates]] have refused payment. A master who refuses a required pilot can cost the owners their claim. The hearing concerns what happened off the headland.
 
-Both sides want [[being-thilmrlthm|Thilminda Ralthumak]]{lang="nord"}, a master arbitrator, in the third chair. A payment could help [Norodari]{lang="valt"} replace ships before the census. On census day the houses dress the ships with flags and the whole city walks the quays to see the count.
+Both sides want [[being-thilmrlthm|thilminda ralthumak]]{lang="nord"}, a master arbitrator, in the third chair. A payment could help [Norodari]{lang="valt"} replace ships before the census. On census day the houses dress the ships with flags and the whole city walks the quays to see the count.
 
-Harbormaster [[being-hrundthrsk|Hrundselda Thraskumak]]{lang="nord"} must certify the count. Her three years are up and she can't serve the next term. [[being-knilthtvrn|Knilthorv Tvarnidrok]]{lang="nord"} wants the office for the old houses. [[being-kubasornrd|Kubasor Norodari]]{lang="valt"} needs votes to stop him.
+Harbormaster [[being-hrundthrsk|hrundselda thraskumak]]{lang="nord"} must certify the count. Her three years are up and she can't serve the next term. [[being-knilthtvrn|knilthorv tvarnidrok]]{lang="nord"} wants the office for the old houses. [[being-kubasornrd|Kubasor Norodari]]{lang="valt"} needs votes to stop him.
 
 ## Before You Go {#before-you-go}
 
@@ -125,7 +125,7 @@ Harbormaster [[being-hrundthrsk|Hrundselda Thraskumak]]{lang="nord"} must certif
 | Reply to thanks | [miv hleva]{lang="nord"}       | With joy.     |
 | Parting         | [gang miv fridma]{lang="nord"} | Go in peace.  |
 
-**Address.** Give your name and the house you represent. Try "Harbormaster [Hrundselda Thraskumak]{lang="nord"}" for a formal introduction. See [[skill-nordmalng#naming-traditions|Nordmal names]] and the [[doc-titlelexcn|Title Lexicon]]. Say Kalipsa _kah-LEEP-sah_ and Nordmal _NOHRD-mahl_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+**Address.** Give your name and the house you represent. Try "Harbormaster [hrundselda thraskumak]{lang="nord"}" for a formal introduction. See [[skill-nordmalng#naming-traditions|Nordmal names]] and the [[doc-titlelexcn|Title Lexicon]]. Say Kalipsa _kah-LEEP-sah_ and Nordmal _NOHRD-mahl_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 **Bargain as hard as you like.** A bad price is your loss. Breaking a guest's trust can cost a foreigner entry to the harbor for life.
 
@@ -149,9 +149,9 @@ A day's wages may cover supper alone. Ask your house about a bed. On the quay th
 
 **Off the headland**, wait for the pilot before you pass [The Hounds]{.name data-type="place/feature"}, the rocks off the harbor mouth. On a clear night wait under [[place-lantrnklps|The Lantern of Kalipsa]] until morning. In fog listen for the pilots' horn even at night. The Council sets a pilot's fee and a separate fine for entering without one. Refusing a pilot can also void a bond.
 
-**At the quay**, customs officers check your cargo list and set your dues. Moving goods to another ship costs more than landing them here. Sell or move stored goods within a season to avoid a steep tariff. For shipbuilding work try the yards of [[affiliation-hsethraskumak|Thraskumak]]{lang="nord"} below the northern headland.
+**At the quay**, customs officers check your cargo list and set your dues. Moving goods to another ship costs more than landing them here. Sell or move stored goods within a season to avoid a steep tariff. For shipbuilding work try the yards of [[affiliation-hsethraskumak|thraskumak]]{lang="nord"} below the northern headland.
 
-**For the villages**, take the cart road over the ridge. Allow half a day to [Dvonvík]{lang="nord"}. Continue by pony or on foot along the cliff paths. Rain makes them treacherous. You can row around the headlands in a day if the wind allows. A westerly gale stops the boats.
+**For the villages**, take the cart road over the ridge. Allow half a day to [dvonvík]{lang="nord"}. Continue by pony or on foot along the cliff paths. Rain makes them treacherous. You can row around the headlands in a day if the wind allows. A westerly gale stops the boats.
 
 ## Glossary {#glossary}
 
@@ -162,7 +162,7 @@ For coins see the [[lore-vylarianclt#glossary|Vilérian glossary]]. For everyday
 ## Read On {#read-on}
 
 Why can the Harbormaster serve only one term?
-: Read [[lore-calypsacivilwar|The Civil War of Kalipsa]] and compare the fortunes of [[affiliation-hsetvarnidrok|Tvarnidrok]]{lang="nord"} and [[affiliation-hsenorodari|Norodari]]{lang="valt"}.
+: Read [[lore-calypsacivilwar|The Civil War of Kalipsa]] and compare the fortunes of [[affiliation-hsetvarnidrok|tvarnidrok]]{lang="nord"} and [[affiliation-hsenorodari|Norodari]]{lang="valt"}.
 
 Who works the approaches?
 : Meet [[being-glurvmilhvr|the pilot who boards your ship]] and [[being-snurvdrskr|the keeper who tends the light]]. See [[place-oldmole|the stonework that shelters the harbor]].
