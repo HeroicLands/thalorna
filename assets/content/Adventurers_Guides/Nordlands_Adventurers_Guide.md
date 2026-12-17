@@ -28,7 +28,7 @@ data: {packFolder: adventurersguides, culture: nordheimnclt}
 
 _From [[lore-nordheimnclt|The Nordheimn]], [[lore-kinhalcrdt|Kin and Hall Credit]] and [[affiliation-skaldscrcl|The Skalds' Circle]]._
 
-The young man has promised a whale's tooth for every cup in front of a hall full of witnesses. A **skald** is a sworn singer trained to repeat those words exactly. Break a promise like that and your family and your hall lose standing too.
+By morning the young man may have forgotten how many cups he counted. **The skald remembers what he promised.** A skald is a sworn singer who keeps the hall's record, down to the words “before the ice is out of the fjord.” Break your word in front of those witnesses and your family and your hall lose standing too.
 
 Most of the two million people of the [[place-nrdlndsrgn|Nordlands Region]] live along the water. A narrow strip of barley and oats at the head of a fjord can feed only so many. A promise to deliver grain next winter can keep a hall trading all summer.
 

@@ -22,9 +22,9 @@ data: {packFolder: adventurersguides, culture: okharinclt}
 >
 > The trail ran straight into the morning, wide as a road and trampled flat, with the dung steaming in it. A child could have followed it. Three men were already saddling, and the boy who had held the heifer's neck was running to take the fourth horse.
 
-_From [[lore-okharinclt|The Okharin]] and [[affiliation-okharis|Okharis]]._
+_From [[lore-okharinclt|Okharik customs]] and [[affiliation-okharis|Okharis]]._
 
-The old woman knows what her family has lost down to the last cow. In the grazing country of [[affiliation-okharis|Okharis]], wealth walks. **You count a family's fortune in animals, and you settle a feud in cattle too.** The people who ride after a stolen herd need to know what to bring home.
+The old woman counted 311 cattle through the gate. Bring back 310 and you're still one short. In the grazing country of [[affiliation-okharis|Okharis]], **a family's wealth walks**. You count it at the pasture gate. If a raid starts a feud, you count out the settlement in cattle too.
 
 In the east, cattle move between seasonal pastures. In the rainy west your family might have fished and grown barley beside the same village for generations. At festival time the roads fill with people from both ends of the kingdom.
 

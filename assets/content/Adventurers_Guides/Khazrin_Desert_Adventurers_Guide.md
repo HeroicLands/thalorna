@@ -24,7 +24,9 @@ data: {packFolder: adventurersguides, culture: sowidesclt}
 
 _From [[lore-ownedoasis|The Owned Oasis]] and [[lore-sowidesclt|The Sovidur]]._
 
-The horse skull marks a tribe's water. Once you fill even one skin without leave, the owners can hold one of your party until you pay. **A passage token buys water only at the wells it names.** If you need a drink anywhere else, ask first.
+The boy could have tied a strip of cloth to the skull-pole and waited. That's how you ask for water at an unattended spring. **Once you draw water, it's too late to ask.** You owe the owners for every skin, and one of your party stays until you pay.
+
+The master had a whole string of tokens. Each bore the mark of a tribe that had sold him passage. His agreement with each tribe named the wells where he could draw water. This spring belonged to someone else.
 
 The [[lore-sowidesclt|Sovidur]] herd sheep and goats in the [[place-khzryndsrtrgn|Khazrin Desert Region]]. Each tribe owns the wells on its stretch of road. After a few days' ride you reach another tribe and buy passage again. A full crossing involves about thirty-five such bargains.
 
@@ -113,9 +115,11 @@ Use dovaq when asking for the chief. Give your own name and say whose salt you'v
 
 ### On the road
 
-A passage buys water at named wells, a sovid (rider) and the tribe's protection. Stay on the track. Keep armed people on it too. No hunting or drawing water elsewhere. At a change of riders the outgoing rider must show a _qibud_, a cord or clay token with the tribe's sign. The next tribe owes you nothing until then.
+**As caravan master**, you buy water at the agreed wells, a _sovid_ (rider) and the tribe's protection. Keep armed people on the track. No hunting. If the tribe's own people rob you, the tribe owes restitution. If outsiders rob you in its territory, the tribe takes up the feud.
 
-At [[place-yemokwell|Yemok]] the riders change in front of witnesses. As a rider you answer for your travelers with your life until you hand them over. If your own people rob them, your tribe owes restitution. If outsiders do it in your territory, your tribe takes up the feud.
+At [[place-yemokwell|Yemok]], show your string of tokens to the riders waiting at the trough. The outgoing rider carries a _qibud_, a tally of cord or clay cut with the tribe's sign. Until the next tribe sees the token, it owes you nothing.
+
+**As a rider**, you answer for the route, the wells and every traveler with your life. At the well, riders from both tribes swear before witnesses that the caravan changed hands whole. Lose the caravan and your tribe won't take you back.
 
 Keep watch even when you've paid. As a caravan master puts it in [[lore-roadnights|The Nights of the Road]], "It did not buy safety. Passage buys vengeance."
 

@@ -32,12 +32,12 @@ Here in [[place-provenzrgn|Provénzia]], on the warm southern shore of Aureldia,
 
 Choose a beginning or roll a d4. See [[lore-provenzianclt|life in a chartered city]] and [[skill-provnzlng#naming-traditions|the names you can use]].
 
-| d4  | Your connections                                                                                    | What do you risk?                                                       |
-| --- | --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| 1   | You paint for a house in Válaren. An apprentice you trained has won a commission there.             | Lend her your best materials or keep them for your own unfinished work? |
-| 2   | Your cousins rake salt near Lizela. You keep the accounts of a house the crown has asked for money. | Argue for the loan or tell the house to wait for the courts?            |
-| 3   | You know the passes above your family's pasture. The warden needs guides for the spring levy.       | Go with the levy or stay to watch the herd?                             |
-| 4   | You're a visiting singer. The merchant who introduced you wants a satire on your host.              | Sing it, change the target or risk losing the introduction?             |
+| d4  | Your connections                                                                                    | What do you risk?                                                                    |
+| --- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| 1   | You paint portraits in Válaren. Your patron wants the family dressed in the house colors.           | Your patron's daughter sits for you in a rival's ribbon. What color do you paint it? |
+| 2   | Your cousins rake salt near Lizela. You keep the accounts of a house the crown has asked for money. | Argue for the loan or tell the house to wait for the courts?                         |
+| 3   | You know the passes above your family's pasture. The warden needs guides for the spring levy.       | Go with the levy or stay to watch the herd?                                          |
+| 4   | You're a visiting singer. The merchant who introduced you wants a satire on your host.              | Sing it, change the target or risk losing the introduction?                          |
 
 Find [a greeting and prices](#before-you-go), [a dangerous field](#the-blood-fields), [common terms](#glossary) or [a person or village](#everything-in-provenzrgn).
 

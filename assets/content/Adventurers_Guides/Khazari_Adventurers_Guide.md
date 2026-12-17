@@ -22,9 +22,9 @@ data: {packFolder: adventurersguides, culture: khazariclt}
 
 _From [[lore-flkkhazar|The Khazari]]._
 
-The guardian lived through every one of those winters. The woman who stepped out of the cliff slept through them all. In a Khazari **hold**, a city inside a mountain, most people sleep for about twenty years at a stretch. They eat nothing and don't age. If you take a guardian's watch through a whole slumber, you spend twenty years of your life on it.
+The voice inside the cliff is counting how long the city can stay awake. A Khazari **hold** stands high in the mountains where the stone and ore are good and the soil is poor. Human farmers in the valleys fill its storehouses. A full store buys the city about ten waking years.
 
-The Khazari live high in the mountains where they find the stone and ore they want. The land can't feed a city. Human families in the valleys help fill its storehouses while it sleeps. **The barley tells the guardians when they can wake the hold.** A full store can feed the city for about ten years.
+Most of the Khazari sleep for about twenty years at a stretch. They eat nothing and don't age. The woman on the sill slept through all nineteen winters. The guardian lived through every one. If the hold chooses you for a full watch, **the friends you grew up with wake up twenty years younger than you are**.
 
 ## A Character from Here {#a-character-from-here}
 

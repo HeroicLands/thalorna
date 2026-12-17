@@ -26,7 +26,9 @@ data: {packFolder: adventurersguides, culture: osketclt}
 
 _From [[affiliation-osketguides|The Osket]] and [[lore-morningwords|The Morning Words]]._
 
-On a mountain crossing the guide tells you what to do. The reason can wait. The trade speech lowlanders learn leaves out a distinction every Osket speaker makes. Even if the woman had warned of a slide, the master couldn't have told whether she'd seen it, heard a report or read the signs.
+Did she see the snow start to move? Did somebody warn her? Did she read the signs on the slope?
+
+In Osket, the very way you say “the snow is moving” tells your listener how you know. The trade speech lowlanders learn makes no such distinction. At the fork the guide gave the master the one word he needed.
 
 **Only the guide-mother can open her family's road.** She knows how much a shelf of ice has shifted, what a yak can carry across it and where the last party lost a man. You can negotiate the fee all morning. You still need her word to leave.
 

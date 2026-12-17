@@ -3,7 +3,7 @@ shortcode: nyalubaadvguide
 name: {full: Nyáluba Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "A trader hears his promise repeated in his own voice. Join the five clans of the Southern Savannahs as they gather to hear a dispute between two of their own."
+description: "A trader hears his promise repeated in his own voice. The five clans of the Southern Savannahs face their first war with one another since they swore to keep the peace."
 tags: []
 data: {packFolder: adventurersguides, culture: nyalubaclt}
 ---

@@ -32,12 +32,12 @@ A house in [[affiliation-calypsa|Kalipsa]] is a family in the shipping business.
 
 Choose a beginning or roll a d4.
 
-| d4  | Your work                                                                                      | Your choice                                                                  |
-| --- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| 1   | You check crews against the roll for your mother's house.                                      | Your brother wants to sail for a rival. Do you make the introduction?        |
-| 2   | Your aunt taught you to extract dye from shellfish on the south coast.                         | How much of the village spring water can you spare for the city this summer? |
-| 3   | You mend nets now. You know how to bring a ship home in fog.                                   | Which of your old crew would you trust to teach your daughter?               |
-| 4   | You came from the mainland to buy grain for a friend. You can reckon freight in two languages. | A local house offers you a contract. What would it take to make you stay?    |
+| d4  | Your work                                                                                     | Your choice                                                                    |
+| --- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| 1   | You check crews against the roll for your mother's house.                                     | Your brother wants to sail for a rival. Do you make the introduction?          |
+| 2   | Your aunt taught you to extract dye from shellfish on the south coast.                        | How much of the village spring water can you spare for the city this summer?   |
+| 3   | You mend nets now. You know how to bring a ship home in fog.                                  | Which of your old crew would you trust to teach your daughter?                 |
+| 4   | You came from the mainland to sell a friend's grain. You can reckon freight in two languages. | A house offers you a berth if you cut the price. What do you tell your friend? |
 
 Choose [[lore-kalipsanclt|a house and the obligations that go with it]]. For a quick answer see [manners and prices](#before-you-go), [terms](#glossary) or [the island directory](#everything-in-kalipsa).
 
