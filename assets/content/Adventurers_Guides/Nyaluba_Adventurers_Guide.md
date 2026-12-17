@@ -3,95 +3,167 @@ shortcode: nyalubaadvguide
 name: {full: Nyáluba Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to the Nyáluba, five clan-nations of the Southern Savannahs bound by the Long Pact, the drums, the griots and the spirits.
+description: "A child learns the names of two villages that have lost their trees. Join the five clans of the Southern Savannahs as they gather to hear a war between their own people."
 tags: []
 data: {packFolder: adventurersguides, culture: nyalubaclt}
 ---
 
-> The baobab comes into sight long before the village does: a gray trunk as wide as a house, its bare branches spread against a white dry-season sky like roots turned upward. By the time you reach its shade the heat has pressed the color out of everything but the red dust on your legs. Round the tree spreads a market. A tall [[affiliation-ruwozi|Ruwozi]] herder with a single lion's tooth on a thong at his throat leans on his staff beside a knot of cattle, debating the price of a heifer in long, unhurried sentences. A woman whose hair is braided close in a pattern of lines and knots sets out baskets of sorghum. [[affiliation-kolembozi|Kolembozi]] fishermen from the eastern wetlands have spread papyrus mats with smoked fish and gray cakes of salt; a [[affiliation-sengala|Sengala]] trader in a cloth of northern blue lays out iron hoe-blades and glass beads, and a quiet [[affiliation-ngonzi|Ngonzi]] smith keeps his small gold ornaments wrapped until a buyer asks. From somewhere beyond the grass comes the sound of a drum, rising and falling in phrases like speech, and from nearer a second drum answers it.
+> "Which village was I born in?"
 >
-> Under the baobab sits a young woman in an ochre wrap, an old man asleep beside her with his chin on his chest. She rises when she sees you, puts her right hand flat to her breastbone, and says, "_Nyalu mi-bóo_," the Nyáluban greeting: the Nyáluba greet you. Then, slowly, so that you can follow, "I am [Zenda]{.name data-type="being/npc"}, of the [Ndánga-Sólembe]{.name data-type="affiliation/lineage"}, of the [[affiliation-lobwezi|Lobwezi]], under the Pact." She asks your name, and your father's, and where you slept last night. She repeats all three back to you exactly, twice, her lips moving a third time after she has finished.
+> "This one," said his father.
+>
+> "Then why did you sing about the other two when I was born?"
+>
+> They were sitting on a root, waiting for the baby to get a name. Across the clearing a singer was making his way through a list of households. The boy knew when to join in. His father had to nudge him twice to get him to stop.
+>
+> "Your grandmother came from one of those villages. The tree died."
+>
+> The boy looked up. Even from the ground he could see a branch without a leaf on it. He asked what happened to a village when its tree died.
+>
+> "You go and live under somebody else's tree."
+>
+> "Which one?"
+>
+> His father put a hand on the root between them.
+>
+> "She chose this one."
+>
+> The singer was getting to the names of the people who had made room. The boy stood up to hear them better.
 
-The [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]] brings together more than one people. They are five clan-nations of [[place-sthrnsvnhs|the Southern Savannahs]] of [[place-xerathia|Zerathia]]: Ruwozi cattle-herders of the central plains, Kolembozi river-people of the eastern wetlands, Ngonzi highlanders and goldsmiths, Sengala traders of the northern margin, and Lobwezi cultivators around their ancient trees. They differ in dress, dialect, ritual and marriage custom. Nine generations ago, under a baobab in Ruwozi country, their ancestors swore the [Long Pact]{.name data-type="lore/law"}: no arms raised between the five, a spear against one a spear against all, the pastures, rivers and rains shared, and the Pact renewed in person every fourth dry season. There is no king, no capital, no army and no priesthood. There is the Pact, and the people who keep it remembered.
+_From [[lore-twodispersals|The Song of the Two Dispersals]] and the families of [[place-lombesavlg|Lombesa]]._
 
-**The one thing to understand first: what you say in front of a griot is entered in the record.** The Nyáluba write nothing down. Griots carry the genealogies, the boundaries, the terms of the Pact and who owes whom what, and a griot's whole standing rests on remembering exactly. Zenda repeated your name because she was entering it. A careless boast or a promise made in her hearing will be recited back to you, word for word, years later.
+The [[affiliation-lobwezi|Lobwezi]] believe a spirit guides a village through its baobab. When the tree dies the families move away. At Lombesa a naming song keeps the memory of two villages alive. If your family came from either one, the song belongs at your child's naming too.
 
-## Councils, Drums and Spirits
+A **griot** trains for decades to keep a spoken record. Ask one about the boundaries of a pasture, what your grandparents promised or the names of the people who gave them a home. A test of skill is to recite before people who already know every word.
 
-Each clan governs itself under its paramount and its elders, and every fourth dry season the [[affiliation-greatlubemo|Great Lubemo]] meets at [[place-hetolubemo|Heto Lubemo]] to settle what touches all five. Councils do not vote. They talk until the objections stop, in an order fixed by custom, with the senior speaker last; the slowness is the method, and a decision reached that way holds. Between Lubemos the paramounts consult by drum: drum-speakers relay messages in a tonal register of the language across all five territories in about two days.
+The Lobwezi keep the record for five clans. Their [Long Pact]{.name data-type="lore/law"} forbids fighting among them. **Two of the five are at war for the first time since they swore it.** The chief who must call the council to hear the dispute leads one of those clans.
 
-Faith runs through totems and spirit guides. Each clan is kin to its totem (lion, crocodile, eagle, leopard or baobab) and does not hunt or eat it, and totem law shapes marriage, diet and the greeting of strangers. Every spirit is venerated, appeased or warded against according to its nature, and spirit-speakers negotiate with them on a clan's behalf. Nyáluba teaching places [[lore-shorinyadty|Shorinya Ndafo]] above all of them, the Great Brightness, which receives no offering.
+## A Character from Here {#a-character-from-here}
 
-## The Song and the Telling
+Choose a beginning or roll a d4.
 
-Two works show what the griots keep and how they keep it. [[lore-swearbaobab|The Swearing Under the Baobab]] is the memory-song of the Long Pact's swearing, sung by a griot and answered by everyone present; it counts the five terms on one hand, and its call and answer are lines every Nyáluban child knows. [[lore-stonetongue|The Stone Tongue]] gives one account twice, as the griots recite the record and as it is told at the fire, and it is the plainest lesson in why a griot never adds to what he was given.
+| d4  | Your people                                                                                                | Your choice                                                                |
+| --- | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| 1   | Your grandmother trains you as a griot. You can recite two villages' worth of kin.                         | Who taught you a different version at the fire?                            |
+| 2   | You carry fish by reed canoe with your brother. You know where the channels run shallow.                   | Which landing can you still promise to reach before dark?                  |
+| 3   | You and your closest friend trained in the same regiment. You know how to move cattle across lion country. | Your friend asks to borrow a cow. Whose herd can spare one?                |
+| 4   | You came from the rainforest with a trader who trusts you to interpret.                                    | A chief asks for the exact words of a private bargain. What do you repeat? |
 
-## Places and Dangers
+Choose [[lore-nyalubaclt|a household, a clan and a totem]]. Go straight to [greetings and travel](#before-you-go), [the glossary](#glossary) or [the directory](#everything-in-sthrnsvnhs).
 
-- [[place-hetolubemo|Heto Lubemo]], an ancient stone enclosure in the southeastern highlands, holds the Great Lubemo for six weeks every fourth dry season.
-- The [[place-oldhetos|Old Hetos]] of the highlands (curving walls of fitted stone and raised platforms left by a people who built before the Nyáluba) belong to the Ngonzi, and their guardians admit no one else.
-- The Kolembozi wetlands are a maze of papyrus channels and crocodile pools whose river-spirits are numerous and unforgiving.
-- [[place-fenjaravlg|Fénjara Village]], under the gallery forest, is home to trail-readers who follow tracks across the spirit world.
-- The Sengala, on the Nyáluba's northern margin at the rainforest's southern edge, are the only door most outsiders ever use, through the rainforest peoples to the north.
+## At a Glance {#at-a-glance}
 
-## People to Meet
+Where
+: The [[place-sthrnsvnhs|Southern Savannahs]] lie south of the [[place-cntrlrnfrsts|Central Rainforests]] on [[place-xerathia|Zerathia]]. The five clans live in the southeastern third of the grasslands.
 
-A Lubemo is coming, and the paramounts who will sit at it are people a party can reach before it opens. [[being-nzoburwz|Nzobu Ruwozi]], Paramount of the Ruwozi, must convene a council that is to hear a war in which her own clan is a party. [[being-nyabesnklm|Nyabesa nu Kolembozi]], Paramount of the Kolembozi, answers for the river's flow and asks the other clans to choose between her people and the Convener. [[being-ndamesongnz|Ndameso nu Ngonzi]] keeps the enclosure where the Lubemo sits and must see both parties housed without an incident, [[being-nkesheyasngl|Nkesheya nu Sengala]] has told no one which way the leopard-clan will go, and [[being-mbudelolbwz|Mbudelo nu Lobwezi]] keeps the order of precedence and the Lubemo's record.
+Authority
+: Each clan has elders and a chief called a paramount. The [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]] has no king. The five paramounts meet in the [[affiliation-greatlubemo|Great Lubemo]], their common council.
 
-[[being-bonzimbelbwz|Bonzimbe of the Lobwezi]], the blind senior griot, carries the Pact's terms and rules nothing, and every clan asks him. [[being-ndowelaeknd|Ndowela nu Ékunda]] holds the spring every clan waters at in a bad year and keeps it neutral, and [[being-mbadekofnjr|Mbadeko nu Fénjara]] keeps the trail-readers useful to every clan and dependent on none. The rest of the Nyáluba a party is likely to meet:
+Places
+: [[place-nkabewivlg|Nkabewi]] for northern trade, Lombesa for family histories and [[place-hetolubemo|Heto Lubemo]] for the council.
 
-```sql
-SELECT address.slug AS _ref,
-       name.full AS "Person",
-       data.occupation AS "Occupation"
-FROM notes
-WHERE type = 'being'
-  AND data.culture = 'thalorna-note-lore-nyalubaclt'
-  AND subType IN ('npc', 'character')
-  AND state = 'full'
-  AND NOT list_contains(coalesce(tags, []), 'gm')
-ORDER BY name.full COLLATE NOCASE
+Livelihood
+: Herd cattle, farm grain, work highland gold or trade salt and fish along the rivers. Cattle pay marriage gifts and pass between herds on loan.
+
+Speech and faith
+: Speak [[skill-nyalbnlng|Nyáluban]]. A drum message can cross all five territories in about two days. In [[affiliation-nyalbpnthn|the Nyáluba Way]] each clan counts its totem as kin.
+
+Year
+: The council gathers in [[lore-commoncal|640 AF]]. The clans mark the year by the weather and the herds. The council meets every fourth dry season for about six weeks.
+
+## Whose water is it?
+
+Nine generations ago the five clans swore to defend one another and share pasture, rivers and rain. Children learn the terms by answering the singer in [[lore-swearbaobab|The Swearing Under the Baobab]]. Count them on one hand.
+
+This dry season a channel changed course. The [[affiliation-ruwozi|Ruwozi]] herds lost water. The river runs through the country of the [[affiliation-kolembozi|Kolembozi]]. Each side disputes the other's account of who diverted it. A quarrel between households grew into war when both paramounts called out their fighters.
+
+At [[place-dryreach|the Dry Reach]], both clans have asked the [[affiliation-fenjara|Fénjara]] to examine the channel. At [[place-ekundavlg|Ékunda]], each asked the elders to shut the other out of the spring. The elders refused both requests.
+
+### Who speaks last?
+
+The council talks until the objections stop. An objection that stands can leave a question open for four years. War comes first on the agenda. Renewal of the Pact comes last.
+
+| At the council                              | Responsibility                                                                  |
+| ------------------------------------------- | ------------------------------------------------------------------------------- |
+| [[being-nzoburwz\|Nzobu Ruwozi]]            | As Convener, she calls the council and speaks last. Her herders need the river. |
+| [[being-nyabesnklm\|Nyabesa nu Kolembozi]]  | She speaks for the river people and wants the other three clans to choose.      |
+| [[being-ndamesongnz\|Ndameso nu Ngonzi]]    | He must house both delegations safely.                                          |
+| [[being-nkesheyasngl\|Nkesheya nu Sengala]] | She keeps her clan's choice private.                                            |
+| [[being-mbudelolbwz\|Mbudelo nu Lobwezi]]   | He keeps the record of each claim.                                              |
+
+For the terms themselves ask [[being-bonzimbelbwz|Bonzimbe of the Lobwezi]], the senior griot. He remembers the judgments. The paramounts decide.
+
+## What you share and what you keep
+
+A young herder learns which ground belongs to the lion and what to offer before crossing. A beast taken by lions there counts as an offering. On the river, the crocodile is kin to the Kolembozi. A family that loses someone to a crocodile can name the animal and its lineage. Hear how a brother answers in [[lore-settlingfigs|The Settling at the Two Figs]].
+
+A totem also shapes whom you can marry. Two people of the same totem may not marry, and some allied totems carry the same prohibition. Ask the elders first. At marriage the groom's family gives cattle to the bride's.
+
+Your companions at initiation take a name together and form a regiment. The bond lasts for life. Among the Ruwozi and Kolembozi young women enter the regiments too. A Ruwozi man takes a lion's tooth at adulthood. A woman braids her family history into her hair.
+
+### A cow on loan
+
+At a seasonal market a chief can honor a guest with a cow. The guest can return the gift on a later visit. In a lean year a whole clan can lend cattle to people who have lost their herds. Even a child without parents has a claim on the lineage of the child's totem.
+
+Now suppose your cousins live beyond the five clans. Can they count on your pasture in a drought? The Pact makes no promise to them. The [[affiliation-sengala|Sengala]] trade and marry across the forest margin. Some question whether their kin across it should go hungry when the five have grass to spare.
+
+### Whom to ask about a spirit
+
+At home tend the hearth fire. At the village tree ask the griot about the offerings at its roots. At a ford ask before crossing. A bargain with one river spirit may mean nothing at the next ford.
+
+For a difficult negotiation seek a trained spirit-speaker. The Kolembozi are renowned for healing and judgment. In Nyáluban teaching [[lore-shorinyadty|Shorinya Ndafo]], the Great Brightness, stands above the spirits and receives no offering.
+
+## Before You Go {#before-you-go}
+
+| Occasion          | Say                | Meaning                 |
+| ----------------- | ------------------ | ----------------------- |
+| Peaceful greeting | _Zherami le zhone_ | May good spirits abide. |
+| Host's welcome    | _Mindeshawo enyi_  | I welcome you.          |
+| Thanks            | _Mimbesheya enyi_  | Thank you.              |
+| Reply             | _Nyeme mbeyalwi_   | No debt.                |
+| Parting           | _Enyi lome nzame_  | Be safe.                |
+
+**Names.** Use your public name. Reserve a secret name for close family and spiritual advisers. In [[being-tabesnfnjr|Tabeso nu Fénjara]], _nu_ means "of." To honor an elder try _Nkulu enyi-ki_. See [[skill-nyalbnlng#naming-traditions|naming customs]] and the [[doc-titlelexcn|Title Lexicon]]. Say Nyáluba _NYAH-loo-bah_ and Lubemo _loo-BEH-moh_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+
+**At the market**, ask a trading household for an introduction and agree on goods in return. The household is the first place to seek shelter. A chief's gift can call for a return gift. At a major ceremony everyone present shares the meat.
+
+**At a crossing**, ask which animal the household regards as kin. Never hunt or offer its totem as food. For a wrong, _Enyi nalebeya mewi nyewemya_ asks forgiveness. Ask the elder what the local agreement requires.
+
+## Which route?
+
+**From the north**, most outsiders travel south through the rainforest to Nkabewi. Sengala traders bring iron tools and cloth. Gold worked by [[affiliation-ngonzi|Ngonzi]] families in the highlands goes north. Find their paramount at [[place-ndelushivlg|Ndelushi]].
+
+**Following the herds**, expect flooded hollows in the wet season and cracked clay in the dry. The great wild herds move south in the dry season. Find the Ruwozi paramount's household at [[place-mbolewevlg|Mbolewe]].
+
+**For the wetlands**, seek a canoe at [[place-nyangulovlg|Nyangulo]]. Papyrus hides the channels. Watch for crocodiles and hippopotamuses in the pools. For help with an unfamiliar trail ask at [[place-fenjaravlg|Fénjara Village]] under the gallery forest.
+
+**At the stone enclosures**, turn back unless you're entitled to enter. The Ngonzi keep the [[place-oldhetos|Old Hetos]] closed even to the other four clans. Heto Lubemo is the exception for the council. Come as a delegation's guest, a griot's witness or a trader's foreign guest. At the wall say who invited you.
+
+## Glossary {#glossary}
+
+A **paramount** leads a clan. A **griot** keeps the spoken record. A **Lubemo** is a council sitting.
+
+```sql {layout=glossary section-level=3}
+SELECT * FROM terms WHERE owner = 'thalorna-note-lore-nyalubaclt' AND common
 ```
 
-## Ways In
+See the [[lore-nyalubaclt#glossary|full cultural glossary]] and [[skill-nyalbnlng#lexicon|Nyáluban Lexicon]].
 
-Most outsiders arrive with Sengala traders, and a party that carries goods south may find itself asked to carry word north. Nkesheya wants to know what the other clans say before she says anything herself, and a trader's guest hears a great deal. The Ruwozi and the Kolembozi are at war, the first between clans since the Pact, and each paramount needs someone who is not of the five: a witness to a herd crossing, a ferryman's account of a ford, a spear for the road to the enclosure at [[place-hetolubemo|Heto Lubemo]]. Ndameso wants the guest-houses watched so that the Convener and the Kolembozi paramount never meet on a path.
+## Read On {#read-on}
 
-:::secret {title="Scenarios that begin here"}
-The paramounts' errands run as the scenario [[scenario-cnvnrspkslst|The Convener Speaks Last]]{.show}.
-:::
+How do the clans remember?
+: Read [[lore-nyalubahist|their history]] and [[lore-braiddaughters|the recital for the Convener]]. A spirit-speaker came out of a stone enclosure speaking a language nobody living understands. [[lore-stonetongue|The Stone Tongue]] gives the record and the fireside version. Neither explains the language's purpose.
 
-A Fénjara trail-reader may need hired spears for a hunt whose quarry does not leave footprints; the trail-readers of [[place-fenjaravlg|Fénjara Village]], Mbadeko's people, have seen the herds and a turned channel. At [[place-lombesavlg|Lombesa]], the Lobwezi paramount's seat, Bonzimbe wants walkers to bring him and two apprentices to the spring of the [[affiliation-ekunda|Ékunda Tribe]], where the warring clans water on separate days, and on to the enclosure. A spirit pact broken in one village wants a spirit-speaker, a witness and someone willing to go where the spirit lives.
+Who can speak for a village?
+: Compare [[affiliation-greatlubemo#who-sits|delegates and chiefs]] and [[lore-nyalbsprts|the spirits they consult]].
 
-:::secret {title="Scenarios that begin here"}
-The walk to the spring runs as the scenario [[scenario-trnsatsprng|The Turns at the Spring]]{.show}.
-:::
-
-And the griots have entered in the record that a Kolembozi spirit-speaker walked into an Old Heto at her initiation and came out speaking [The Stone Tongue]{.name data-type="skill/language"}, which no living person understands. What the tongue is for, nobody will say, and the fireside telling in [[lore-stonetongue|The Stone Tongue]] is careful on the point: "Mind, I don't say nobody knows. I say nobody will say."
-
-## Where to Read Next
-
-[[lore-nyalubaclt|The Nyáluba]]
-: the Pact, the five nations, memory and the drums
-
-[[affiliation-nylbtrblntn|The Nyáluba Tribal Nation]]
-: the clans, the Great Lubemo and famous figures
-
-[[affiliation-nyalbpnthn|The Nyáluba Way]]
-: totems, guides and the specialists who serve them
-
-[[lore-nyalbsprts|Nyáluba Spirits]]
-: the guides themselves and how each is handled
-
-[[lore-stonetongue|The Stone Tongue]]
-: the record and a fireside telling
-
-[[skill-nyalbnlng|Nyáluban]]
-: the language, its tones and sample phrases
+**For the Game Master** · [[doc-thlgmdesk|Game Master Portal]]
 
 ## Everything in the Southern Savannahs {#everything-in-sthrnsvnhs}
 
-The lists below are built from the notes themselves. Together they name every polity, culture, region, village and site of the Southern Savannahs that has a note, and a note of one of these kinds written later joins them without an edit to this guide.
+[polities](#sthrnsvnhs-polities) · [cultures and peoples](#sthrnsvnhs-cultures) · [regions](#sthrnsvnhs-regions) · [villages](#sthrnsvnhs-villages) · [sites and features](#sthrnsvnhs-sites) · [houses and associations](#sthrnsvnhs-associations) · [people](#sthrnsvnhs-people)
+
+See [[place-wstrnsvnh|the Western Savannah]] for the country outside the Pact.
 
 ### Polities {#sthrnsvnhs-polities}
 
@@ -101,12 +173,14 @@ The Nyáluba are one tribal nation of five clan-nations. The nation comes first,
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'sthrnsvnhs' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'sthrnsvnhs' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -115,26 +189,31 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 held(addr) AS (
   SELECT p.address.canonical
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
     AND EXISTS (
       SELECT 1
       FROM notes l
       JOIN lands ON l.address.canonical = lands.addr
       WHERE (l.data.government IN (p.address.canonical, p.documentation)
              OR list_contains(p.data.range, l.address.canonical))
-        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+        AND l.state = 'full' AND l.documents IS NULL
+  AND NOT list_contains(coalesce(l.tags, []), 'gm')
     )
     AND NOT EXISTS (
       SELECT 1
       FROM notes o
       WHERE list_contains(p.data.range, o.address.canonical)
+      AND o.state = 'full' AND o.documents IS NULL
+  AND NOT list_contains(coalesce(o.tags, []), 'gm')
         AND o.address.canonical NOT IN (SELECT addr FROM lands)
     )
 ),
@@ -150,13 +229,15 @@ tiered AS (
          coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
-          WHERE list_contains(p.data.parents, q.address.canonical) AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
+          WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL
+  AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
          CASE WHEN coalesce(len(p.data.parents), 0) = 0 THEN 1 ELSE 2 END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT CASE tier WHEN 1 THEN 'The tribal nation' WHEN 2 THEN 'The tribes' ELSE 'The tribes' END AS _section,
        slug AS _ref,
@@ -177,12 +258,14 @@ Each culture below has its own note, with its customs.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'sthrnsvnhs' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'sthrnsvnhs' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -194,12 +277,15 @@ SELECT c.address.slug AS _ref,
 FROM notes c
 WHERE c.type = 'lore'
   AND c.subType = 'culture'
+  AND c.state = 'full' AND c.documents IS NULL
   AND NOT list_contains(coalesce(c.tags, []), 'gm')
   AND c.address.canonical IN (
     SELECT x.data.culture
     FROM notes x
     JOIN lands ON x.address.canonical = lands.addr
     WHERE x.data.culture IS NOT NULL
+      AND x.state = 'full' AND x.documents IS NULL
+  AND NOT list_contains(coalesce(x.tags, []), 'gm')
   )
 ORDER BY c.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -212,12 +298,14 @@ Each region is listed under the polity that governs it.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'sthrnsvnhs' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'sthrnsvnhs' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -227,9 +315,12 @@ grp(addr, label) AS (
   SELECT p.address.canonical,
          coalesce((SELECT q.name.full FROM notes q
                    WHERE q.address.canonical = p.data.parents[1]
+      AND q.state = 'full' AND q.documents IS NULL
+  AND NOT list_contains(coalesce(q.tags, []), 'gm')
                      AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -238,8 +329,11 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL
+  AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'sthrnsvnhs'
+  AND r.state = 'full' AND r.documents IS NULL
   AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -252,12 +346,14 @@ Villages and hamlets are counted under their polity, and each one is named in th
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'sthrnsvnhs' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'sthrnsvnhs' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -272,10 +368,12 @@ JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
   AND g.type = 'affiliation'
   AND g.subType = 'polity'
+  AND g.state = 'full' AND g.documents IS NULL
   AND NOT list_contains(coalesce(g.tags, []), 'gm')
 WHERE r.type = 'place'
   AND r.subType = 'settlement'
   AND (r.data.type IS NULL OR r.data.type NOT IN ('metropolis', 'city', 'town'))
+  AND r.state = 'full' AND r.documents IS NULL
   AND NOT list_contains(coalesce(r.tags, []), 'gm')
 GROUP BY g.address.slug, g.name.full, g.nameSort
 ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
@@ -283,18 +381,20 @@ ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
 
 ### Sites and features {#sthrnsvnhs-sites}
 
-Ruins, landmarks, natural features and buildings of the land, by kind.
+Find a ruin, natural landmark, building or route.
 
 ```sql
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'sthrnsvnhs' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'sthrnsvnhs' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -305,12 +405,40 @@ SELECT r.address.slug AS _ref,
        r.subType AS "Kind",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL
+  AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 WHERE r.type = 'place'
   AND r.subType IN ('site', 'feature', 'structure', 'route')
+  AND r.state = 'full' AND r.documents IS NULL
   AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Houses and associations {#sthrnsvnhs-associations}
+
+```sql
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Group", n.subType AS "Kind"
+FROM notes n
+WHERE n.type = 'affiliation' AND n.subType <> 'polity'
+  AND n.data.culture = 'thalorna-note-lore-nyalubaclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.subType, n.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### People {#sthrnsvnhs-people}
+
+```sql
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Person", n.data.occupation AS "Occupation"
+FROM notes n
+WHERE n.type = 'being' AND n.subType IN ('npc', 'character')
+  AND n.data.culture = 'thalorna-note-lore-nyalubaclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
 ```
