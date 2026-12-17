@@ -67,7 +67,7 @@ The morning call is the [pramolza]{lang="prov"}. If your patron, your [daimela]{
 
 An unattached person is [anzirote]{lang="prov"}. It takes only one death to put a whole company of people in that position. On the frontier The Lament for [[lore-karalzelmnt|Karalze]]{lang="prov"} begins with a morning call at a door that stays shut.
 
-At dinner, even a merchant with no intention of changing his mind can enjoy an excellent argument. A [sourime]{lang="prov"}, a singer who makes his own songs, can make a whole evening of one. In [[place-kalveza|Kalveza]]{lang="prov"} two singers took up the four duties everyone learns as a child. [[lore-orderqstn|The Divided Question of the Order]] asks where your beloved belongs among them.
+At dinner, even a merchant with no intention of changing his mind can enjoy an excellent argument. A [sílador]{lang="prov"}, a courtly poet and singer, can make a whole evening of one. In [[place-kalveza|Kalveza]]{lang="prov"} two singers took up the four duties everyone learns as a child. [[lore-orderqstn|The Divided Question of the Order]] asks where your beloved belongs among them.
 
 The code of [[lore-courtlylove|courtly love]] gives a young artist a way to ask for support without naming a price. It also makes it difficult to ridicule a rich fool who might buy your next painting. A good playwright has to judge how much of the joke the patron can afford to recognize.
 
@@ -153,7 +153,7 @@ Provénzians say that many deaths at once can tear the boundary with the spirit 
 | Quickening | Early grass and enormous fruit. The fields at [[place-bldfldkyvarel\|Kivarel]]{lang="prov"} feed families who seldom discuss the harvest at dinner. |
 | Silence    | No birds or summer insects. Only the weather makes a sound.                                                                                         |
 | Dread      | Panic or fury that feels entirely your own. Beware the [[place-bloodhills\|Blood Hills]] east of [Keravel]{lang="prov"}.                            |
-| Withering  | Beasts sicken and crops fail. At [[place-bldfldyharvalen\|Yarvalen]] the sickness is spreading into neighboring farms.                              |
+| Withering  | Beasts sicken and crops fail. At [[place-bldfldyharvalen\|Yarvalen]]{lang="prov"} the sickness is spreading into neighboring farms.                 |
 
 Priests of [Sélmoros]{lang="prov"} can try to settle a field. The work costs dearly and succeeds about half the time.
 

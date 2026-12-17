@@ -135,7 +135,7 @@ For a difficult negotiation seek a trained spirit-speaker. The [kolembozi]{lang=
 | Reply             | [nyeme mbeyalwi]{lang="nyal"}   | No debt.                |
 | Parting           | [enyi lome nzame]{lang="nyal"}  | Be safe.                |
 
-**Names.** Use your public name. Reserve a secret name for close family and spiritual advisers. In [[being-tabesnfnjr|tabeso nu fénjara]]{lang="nyal"}, [nu]{lang="nyal"} means "of." To honor an elder try Nkulu enyi-ki. See [[skill-nyalbnlng#naming-traditions|naming customs]] and the [[doc-titlelexcn|Title Lexicon]]. Say [nyáluba]{lang="nyal"} _NYAH-loo-bah_ and [lubemo]{lang="nyal"} _loo-BEH-moh_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+**Names.** Use your public name. Reserve a secret name for close family and spiritual advisers. In [[being-tabesnfnjr|tabeso nu fénjara]]{lang="nyal"}, [nu]{lang="nyal"} means "of." To honor an elder try [nkulu enyi-ki]{lang="nyal"}. See [[skill-nyalbnlng#naming-traditions|naming customs]] and the [[doc-titlelexcn|Title Lexicon]]. Say [nyáluba]{lang="nyal"} _NYAH-loo-bah_ and [lubemo]{lang="nyal"} _loo-BEH-moh_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 **At the market**, ask a trading household for an introduction and agree on goods in return. The household is the first place to seek shelter. A chief's gift can call for a return gift. At a major ceremony everyone present shares the meat.
 

@@ -110,7 +110,7 @@ A young envoy who has found good soil may want to trust the farmers there to pro
 
 In [Élavendre]{lang="elav"} the royal house keeps the formal relationship. In practice an [áelendan]{lang="aele"} who has been asked to carry a message repeats the speaker's words exactly. A carrier has no authority to change a refusal or promise a different answer.
 
-At [ethalosse]{lang="sina"} a [senalo]{lang="sina"} may greet you with [luuro nuuva]{lang="sina"} liseriho. Your escort can repeat the greeting and translate it as “Starlight sings on still water.” Then the escort gives **their own** name and people. Listen for the change of speaker before you address either one.
+At [ethalosse]{lang="sina"} a [senalo]{lang="sina"} may greet you with [luuro nuuva liseriho]{lang="sina"}. Your escort can repeat the greeting and translate it as “Starlight sings on still water.” Then the escort gives **their own** name and people. Listen for the change of speaker before you address either one.
 
 In the [[skill-clthndscrpt|written hand]], [nuuva]{enc=senaveldikkoenc} ([nuuva]{lang="sina"}) means starlight. Look for it when you meet and when you part.
 
@@ -185,7 +185,7 @@ See the [[lore-senaliclt#glossary|full cultural glossary]] and the [[skill-senal
 
 - [[place-elavendre|Élavendre]]{lang="elav"} and [[place-eilwith|Eilwìth]]{lang="aelw"} have [several approaches](#where-to-go). Enclaves are also known in [[place-vrystwald|Vristwald]]{lang="varo"}.
 - In [[affiliation-tantsouempr|tantsou]]{lang="tant"} the mountain woods inside the [[place-tantsouwall|Palewall]] include [[place-eikkasto|eikkasto]]{lang="sina"}, [[place-nelpesto|nelpesto]]{lang="sina"}, [[place-orvakkasto|orvakkasto]]{lang="sina"} and the ruined [[place-kalpisto|kalpisto]]{lang="sina"}.
-- Across [[place-kiichchik|Kì'ìch'chik]], find [[place-hersellonku|hersellonku]]{lang="sina"} in northern pine, [[place-lirnasto|lirnasto]]{lang="sina"} in the central jungle and [[place-ilkaivesto|ilkaivesto]]{lang="sina"} in the southern swamp.
+- Across [[place-kiichchik|kì'ìch'chik]]{lang="kiichek"}, find [[place-hersellonku|hersellonku]]{lang="sina"} in northern pine, [[place-lirnasto|lirnasto]]{lang="sina"} in the central jungle and [[place-ilkaivesto|ilkaivesto]]{lang="sina"} in the southern swamp.
 - In [[place-cntrlrnfrsts|zerathia]]{lang="khaz"}'s Central Rainforests the [[place-benttrails|Bent Trails]] surround [[affiliation-nclvslmrst|solmeristo]]{lang="sina"}. The [[place-foglake|Fog Lake]] lies in [[affiliation-nclvtalvst|talvesto]]{lang="sina"}. Neither enclave has a standing arrangement with a human power.
 
 ### Places {#senali-places}

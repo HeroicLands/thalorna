@@ -30,7 +30,7 @@ From [[place-tzokilkul|ts'okilkul]]{lang="kiichek"}, [[lore-itsaniclndr|The Itsa
 
 The lamps tell the master where to steer. The priest can read today's date ashore from his knotted cords. For the day the ship sailed, he has to ask the crew. Out of sight of the last shrine, even the priests' tables give no answer.
 
-In the cities of Central [[place-centralkiichchik|Kì'ìch'chik]], you pay a priest to find an open day to set out. A good day to sow can be closed to a wedding. **What can you begin today?** Ask a priest of the sun. If there's a child on the way, ask the midwife too.
+In the cities of Central [[place-centralkiichchik|kì'ìch'chik]]{lang="kiichek"}, you pay a priest to find an open day to set out. A good day to sow can be closed to a wedding. **What can you begin today?** Ask a priest of the sun. If there's a child on the way, ask the midwife too.
 
 ## A Character from Here {#a-character-from-here}
 
@@ -48,7 +48,7 @@ Choose [[lore-kiichchikclt|a household and its obligations]] and [[skill-kiichek
 ## At a Glance {#at-a-glance}
 
 Where
-: The [[place-kiichchik|Kì'ìch'chik]] Continent lies west across the ocean. The [[place-northkiichchik|northern nations]] across the desert keep their own customs. The white roads link the cities to its south.
+: The [[place-kiichchik|kì'ìch'chik]]{lang="kiichek"} Continent lies west across the ocean. The [[place-northkiichchik|northern nations]] across the desert keep their own customs. The white roads link the cities to its south.
 
 Authority
 : A Sun Lord governs most cities. Take an ordinary suit to the lord's judges and a trade case to the guild court. The [[affiliation-itsanihierarchy|Itsani Hierarchy]] serves ten gods across city borders.
@@ -60,7 +60,7 @@ Work and money
 : Porters carry loads along the roads. Pay small sums in cacao beans, take cotton by the piece and weigh jade. There are no coins.
 
 Speech and worship
-: [[skill-kiichek|Kì'ì'chek]] is the common language. People turn to different gods of the [[affiliation-itsanpnthn|Itsani Pantheon]] for rain, a birth or a death.
+: [[skill-kiichek|kì'ì'chek]]{lang="kiichek"} is the common language. People turn to different gods of the [[affiliation-itsanpnthn|Itsani Pantheon]] for rain, a birth or a death.
 
 Year
 : [[lore-itsaniclndr#round|Eleven Death]], year 4158 of the Fifth Age, overlaps 640 AF. The counts meet every 52 years.
@@ -145,9 +145,9 @@ Beyond the last stop you must find your own messenger.
 | Reply to thanks | [ch'imal ni ke ti]{lang="kiichek"} | You're welcome. |
 | Parting         | [ish'lan nal'esh]{lang="kiichek"}  | Goodbye.        |
 
-For a noble or priest, say the whole name and **put the title last**. At the harbor try "[[being-tslqptlshlm|tsul q'aptel shelem]]{lang="kiichek"}, Ilkanmah." He holds the shore for the Sun Lord. Kin, equals and superiors may use just the first part. From a stranger that insults the rank. Return to the full name. See the [[doc-titlelexcn|Title Lexicon]].
+For a noble or priest, say the whole name and **put the title last**. At the harbor try "[[being-tslqptlshlm|tsul q'aptel shelem]]{lang="kiichek"}, [ilkanmah]{lang="kiichek"}." He holds the shore for the Sun Lord. Kin, equals and superiors may use just the first part. From a stranger that insults the rank. Return to the full name. See the [[doc-titlelexcn|Title Lexicon]].
 
-Say the short _ì_ as in _sit_. Catch your breath at each apostrophe. Try Kì'ìch'chik _kih-ICH-cheek_ and [shelem]{lang="kiichek"} _SHEH-lehm_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+Say the short _ì_ as in _sit_. Catch your breath at each apostrophe. Try [kì'ìch'chik]{lang="kiichek"} _kih-ICH-cheek_ and [shelem]{lang="kiichek"} _SHEH-lehm_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 ### What a porter can afford
 
@@ -210,9 +210,9 @@ Who can carry my news?
 How far can I go south?
 : Compare [[place-southkiichchik|the southern realms]] with returners' accounts of [[place-ashcountry|the Ash Country]], [[place-thethirst|the Thirst]], [[place-sickforest|the Sick Forest]], [[place-deadwater|the Dead Water]] and [[place-longwinter|the Long Winter]].
 
-**For the Game Master** · [[doc-kiichchikgm|Kì'ìch'chik]] (GM)
+**For the Game Master** · [[doc-kiichchikgm|kì'ìch'chik]]{lang="kiichek"} (GM)
 
-## Everything in Kì'ìch'chik {#everything-in-kiichchik}
+## Everything in [kì'ìch'chik]{lang="kiichek"} {#everything-in-kiichchik}
 
 [polities](#kiichchik-polities) · [cultures and peoples](#kiichchik-cultures) · [regions](#kiichchik-regions) · [cities and towns](#kiichchik-towns) · [villages](#kiichchik-villages) · [sites and features](#kiichchik-sites) · [houses and associations](#kiichchik-associations) · [people](#kiichchik-people)
 

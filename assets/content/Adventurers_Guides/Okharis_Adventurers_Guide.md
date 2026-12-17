@@ -44,7 +44,7 @@ Find [a greeting and a bed](#before-you-go), [common words](#glossary) or [a par
 ## At a Glance {#at-a-glance}
 
 **Where**
-: The western end of [[place-xerathia|zerathia]]{lang="khaz"}'s fertile belt, south of the [[place-vylarianse|Vilérian Sea]]. [[place-bethuargn|Bethua]] lies east and the [[place-cntrlrnfrsts|Central Rainforests]] south.
+: The western end of [[place-xerathia|zerathia]]{lang="khaz"}'s fertile belt, south of the [[place-vylarianse|Vilérian Sea]]. [[place-bethuargn|Bethua]]{lang="beth"} lies east and the [[place-cntrlrnfrsts|Central Rainforests]] south.
 
 **Who**
 : About four million people in the [[place-okharisrgn|region]]. The temple-cities and crown lands account for 1.6 million and the tribes for 2.4 million.
@@ -73,7 +73,7 @@ The festival gives you a chance to admire someone else's horses, find a marriage
 
 A herder may resent riding all that way to buy iron from people who think anyone in a wool cloak a fool. The same herder can care fiercely about arriving in time to carry the temple fire home. On an estate the family working the fields owes labor to the temple granaries. An extra jar in the assessment means more grain due.
 
-[[being-kithmarembi|Kithma Rembi]] wants her own count of jars entered at [zarhanis]{lang="okha"}. [[being-mbikapanawe|Mbika Pánawe]] disputes the higher grain figure in this year's register. A witness unrelated to either side has a reason to go to the granaries.
+[[being-kithmarembi|kithma rembi]]{lang="okha"} wants her own count of jars entered at [zarhanis]{lang="okha"}. [[being-mbikapanawe|mbika pánawe]]{lang="okha"} disputes the higher grain figure in this year's register. A witness unrelated to either side has a reason to go to the granaries.
 
 ## One fire, many spirits
 
@@ -115,27 +115,27 @@ Try _oh-KHAH-rees_ for [okharis]{lang="okha"} and _kahl-JEH-kohr_ for [kaljekor]
 | Answering thanks  | [mbenem beloru]{lang="okha"}         | You're welcome            |
 | Leaving           | [ngenom mbenem tharelu]{lang="okha"} | Farewell                  |
 
-Give your name, then your lineage, clan and city in that order. A visitor can give a home and the name of a host. Use an office and the full name on first meeting, such as Master of the Market Fúmbari Mákora. Follow your host's lead on shorter names. See the [[doc-titlelexcn|Title Lexicon]].
+Give your name, then your lineage, clan and city in that order. A visitor can give a home and the name of a host. Use an office and the full name on first meeting, such as Master of the Market [fúmbari mákora]{lang="okha"}. Follow your host's lead on shorter names. See the [[doc-titlelexcn|Title Lexicon]].
 
 **Food, beds and hire.** [okharis]{lang="okha"} mints no coin. Ask which metal a price in [qelu]{lang="khel"} or [gezan]{lang="khel"} means. Ten copper [qelu]{lang="khel"} weigh out to one copper [gezan]{lang="khel"}, worth one silver [qelu]{lang="khel"}. As a [[lore-aukhlthcrncy|khelathi]]{lang="khel"} comparison, allow two to four copper [qelu]{lang="khel"} for a common meal or a day's unskilled labor and ten for an ordinary bed. Agree on a local price before you hire. At [zarhanis]{lang="okha"} a clan introduction can open the temple guest houses.
 
-**Moving a herd.** Ask which clan holds the valley this season before you turn cattle loose. East toward Bethua some clans now pay tribute for grass their grandparents used freely. A raid or trespass can start a feud. The Keeper of the Feud records the debt between kindreds and the cattle paid to settle it.
+**Moving a herd.** Ask which clan holds the valley this season before you turn cattle loose. East toward [Bethua]{lang="beth"} some clans now pay tribute for grass their grandparents used freely. A raid or trespass can start a feud. The Keeper of the Feud records the debt between kindreds and the cattle paid to settle it.
 
 ## Which road?
 
 ### [zarhanis]{lang="okha"}, the First Flame {#zarhanis-the-first-flame}
 
-The name of the god begins with the same signs for fire as the hymn, [nkaru'thar]{enc=okhaokhathazethuenc} ([nkaru'thar]{lang="okha"}).
+The god's name, [nkaru'thar]{enc=okhaokhathazethuenc} ([[lore-nkaruthardty|nkaru'thar]]{lang="okha"}), begins with the word for fire. You can hear that word in every line of the hymn.
 
-For a petition or pilgrimage go to [[place-zarhanis|zarhanis]]{lang="okha"}. The temple keeps [[miscgear-emberfirst|the First Ember]] alive. Pilgrims and embassies lodge in the outer court. The Oracle, [[being-ewuratebara|Éwura Tébara]], has fallen silent. Until she speaks, the king will neither summon his army nor answer an embassy nor set the tribute.
+For a petition or pilgrimage go to [[place-zarhanis|zarhanis]]{lang="okha"}. The temple keeps [[miscgear-emberfirst|the First Ember]] alive. Pilgrims and embassies lodge in the outer court. The Oracle, [[being-ewuratebara|éwura tébara]]{lang="okha"}, has fallen silent. Until she speaks, the king will neither summon his army nor answer an embassy nor set the tribute.
 
 ### [kaljekor]{lang="okha"}, the Golden Flame {#kaljekor-the-golden-flame}
 
-By sea [[place-kaljekor|kaljekor]]{lang="okha"} lies two days from Provénzia and five from [Tarvénia]{lang="tarv"}. The markets climb the terraces of the pyramid. [[being-fumbarimakora|Fúmbari Mákora]] keeps the Scales of [[miscgear-sclskaljekr|kaljekor]]{lang="okha"}, the gilded beam on which traders swear. Before a weighing the saying goes [Dry salt. Thirsty cow.]{.verse} [[lore-scalesoath|The Oath at the Scales]] explains the warning.
+By sea [[place-kaljekor|kaljekor]]{lang="okha"} lies two days from Provénzia and five from [Tarvénia]{lang="tarv"}. The markets climb the terraces of the pyramid. [[being-fumbarimakora|fúmbari mákora]]{lang="okha"} keeps the Scales of [[miscgear-sclskaljekr|kaljekor]]{lang="okha"}, the gilded beam on which traders swear. Before a weighing the saying goes [Dry salt. Thirsty cow.]{.verse} [[lore-scalesoath|The Oath at the Scales]] explains the warning.
 
 ### [vuthraka]{lang="okha"}, the Wild Flame {#vuthraka-the-wild-flame}
 
-Join the southern guard at [[place-vuthraka|vuthraka]]{lang="okha"}. The Ashborn answer [[lore-ashbornsong|The Song of the Burnt Ground]] with [We stand on ash.]{.verse} The Warden, [[being-omaresonkara|Omare Sónkara]], is arming the frontier. The Captain, [[being-ngaluromara|Ngalu Rómara]], has to reckon how many riders the clans can spare. In the forest beyond, the rivers offer the only roads.
+Join the southern guard at [[place-vuthraka|vuthraka]]{lang="okha"}. The Ashborn answer [[lore-ashbornsong|The Song of the Burnt Ground]] with [We stand on ash.]{.verse} The Warden, [[being-omaresonkara|omare sónkara]]{lang="okha"}, is arming the frontier. The Captain, [[being-ngaluromara|ngalu rómara]]{lang="okha"}, has to reckon how many riders the clans can spare. In the forest beyond, the rivers offer the only roads.
 
 ### Mountains of the Spirits
 
@@ -164,18 +164,18 @@ See the [[lore-okharinclt#glossary|full cultural glossary]], the [[skill-okharcl
 
 ### Chiefs at the festival {#okharisrgn-chiefs}
 
-| Chief                                              | Tribe                                                    |
-| -------------------------------------------------- | -------------------------------------------------------- |
-| [[being-kithmarembi\|Kithma Rembi]]                | [[affiliation-khamundatrb\|khamunda]]{lang="okha"} Tribe |
-| [[being-mbikapanawe\|Mbika Pánawe]]                | [[affiliation-wambuchitrb\|wámbuchi]]{lang="okha"} Tribe |
-| [[being-berathikarambi\|Bérathi Kárambi]]          | [[affiliation-zhikandetrb\|zhíkande]]{lang="okha"} Tribe |
-| [[being-ezorojandaka\|Ezoro Jándaka]]              | [[affiliation-yeshirotrb\|yéshiro]]{lang="okha"} Tribe   |
-| [[being-kwathormbasu\|Kwathor Mbasu]]              | [[affiliation-dongarutrb\|dóngaru]]{lang="okha"} Tribe   |
-| [[being-mbelethorungi\|Mbeleth Órungi]]            | [[affiliation-talumengtrb\|tálumeng]]{lang="okha"} Tribe |
-| [[being-ngorombulawe\|Ngoro Mbúlawe]]              | [[affiliation-ngorashatrb\|ngorasha]]{lang="okha"} Tribe |
-| [[being-ntembakasara\|ntemba kásara]]{lang="okha"} | [[affiliation-shokumatrb\|shókuma]]{lang="okha"} Tribe   |
-| [[being-nyoralemberi\|Nyora Lémberi]]              | [[affiliation-kirofatrb\|kirofa]]{lang="okha"} Tribe     |
-| [[being-omilotarombu\|Omilo Tárombu]]              | [[affiliation-magaratrb\|magara]]{lang="okha"} Tribe     |
+| Chief                                                  | Tribe                                                    |
+| ------------------------------------------------------ | -------------------------------------------------------- |
+| [[being-kithmarembi\|kithma rembi]]{lang="okha"}       | [[affiliation-khamundatrb\|khamunda]]{lang="okha"} Tribe |
+| [[being-mbikapanawe\|mbika pánawe]]{lang="okha"}       | [[affiliation-wambuchitrb\|wámbuchi]]{lang="okha"} Tribe |
+| [[being-berathikarambi\|bérathi kárambi]]{lang="okha"} | [[affiliation-zhikandetrb\|zhíkande]]{lang="okha"} Tribe |
+| [[being-ezorojandaka\|ezoro jándaka]]{lang="okha"}     | [[affiliation-yeshirotrb\|yéshiro]]{lang="okha"} Tribe   |
+| [[being-kwathormbasu\|kwathor mbasu]]{lang="okha"}     | [[affiliation-dongarutrb\|dóngaru]]{lang="okha"} Tribe   |
+| [[being-mbelethorungi\|mbeleth órungi]]{lang="okha"}   | [[affiliation-talumengtrb\|tálumeng]]{lang="okha"} Tribe |
+| [[being-ngorombulawe\|ngoro mbúlawe]]{lang="okha"}     | [[affiliation-ngorashatrb\|ngorasha]]{lang="okha"} Tribe |
+| [[being-ntembakasara\|ntemba kásara]]{lang="okha"}     | [[affiliation-shokumatrb\|shókuma]]{lang="okha"} Tribe   |
+| [[being-nyoralemberi\|nyora lémberi]]{lang="okha"}     | [[affiliation-kirofatrb\|kirofa]]{lang="okha"} Tribe     |
+| [[being-omilotarombu\|omilo tárombu]]{lang="okha"}     | [[affiliation-magaratrb\|magara]]{lang="okha"} Tribe     |
 
 ### Polities {#okharisrgn-polities}
 

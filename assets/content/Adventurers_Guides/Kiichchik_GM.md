@@ -71,16 +71,16 @@ The frame opens at the gate with the scenario [[scenario-namesouthgate|A Name at
 
 [[being-tsltlishkksh|ts'ultel ishkul k'ushi]]{lang="kiichek"}, Sun Lord of [k'ankul]{lang="kiichek"}, believes the dispatch at [kul'taq'an]{lang="kiichek"} reads more than it carries. He wants a letter taken to [[being-ishkulnktsl|ishkul ne'ok ts'ultel]]{lang="kiichek"}, Sun Lord of [ne'ok ba'ate]{lang="kiichek"}, by any road but the fast net. He pays the party to keep its destination quiet. Someone watches every alternative, including the Carried Road, the island's canoes and the River Houses' canoe-men. On the rivers they can beat any runner.
 
-| Party                                                                           | Wants                                                             | Fears                                                             |
-| ------------------------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- |
-| [ts'ultel ishkul k'ushi]{lang="kiichek"}, Sun Lord of [k'ankul]{lang="kiichek"} | his letter in [ne'ok ba'ate]{lang="kiichek"} unread by any priest | the dispatch reading it first                                     |
-| The sun's Readers of the Cords                                                  | every letter touching a war or a succession on the fast net       | lords who send around them by the slow road                       |
-| The road priests of [shilan ish'lan]{lang="kiichek"}                            | whatever a sender pays a shrine to carry left to the road         | the sun's Readers lifting letters off the Carried Road            |
-| [tsul q'aptel shelem]{lang="kiichek"}, Ilkanmah of [ts'okilkul]{lang="kiichek"} | every [k'ankul]{lang="kiichek"} cargo landed on his beach         | the island taking the cargo                                       |
-| [ish'bal ne'ok k'ushi]{lang="kiichek"}, ruler of the island                     | her canoes answering to her alone                                 | another canoe broken on the reef off [ts'okilkul]{lang="kiichek"} |
+| Party                                                                                             | Wants                                                             | Fears                                                             |
+| ------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- |
+| [ts'ultel ishkul k'ushi]{lang="kiichek"}, Sun Lord of [k'ankul]{lang="kiichek"}                   | his letter in [ne'ok ba'ate]{lang="kiichek"} unread by any priest | the dispatch reading it first                                     |
+| The sun's Readers of the Cords                                                                    | every letter touching a war or a succession on the fast net       | lords who send around them by the slow road                       |
+| The road priests of [shilan ish'lan]{lang="kiichek"}                                              | whatever a sender pays a shrine to carry left to the road         | the sun's Readers lifting letters off the Carried Road            |
+| [tsul q'aptel shelem]{lang="kiichek"}, [ilkanmah]{lang="kiichek"} of [ts'okilkul]{lang="kiichek"} | every [k'ankul]{lang="kiichek"} cargo landed on his beach         | the island taking the cargo                                       |
+| [ish'bal ne'ok k'ushi]{lang="kiichek"}, ruler of the island                                       | her canoes answering to her alone                                 | another canoe broken on the reef off [ts'okilkul]{lang="kiichek"} |
 
 The Island of Swallows already carries letters around the Speaking Road. Sealed gourds come out to the island from the Sun Lord of [ne'ok ba'ate]{lang="kiichek"} by his own messengers. The island ruler's war canoes carry them on, unopened, to his envoys and allies along the coast. She knows what they are and leaves them sealed. He promises to ask nothing of her fleet beyond what she offers.
 
-The reef off [ts'okilkul]{lang="kiichek"} has not moved. The Ilkanmah has twice had the true lamps covered and a false third window lit when an island canoe was expected. The cargo that washed ashore is in his storehouses.
+The reef off [ts'okilkul]{lang="kiichek"} has not moved. The [ilkanmah]{lang="kiichek"} has twice had the true lamps covered and a false third window lit when an island canoe was expected. The cargo that washed ashore is in his storehouses.
 
 For other adventures see the [[doc-thlgmdesk|Game Master Portal]].

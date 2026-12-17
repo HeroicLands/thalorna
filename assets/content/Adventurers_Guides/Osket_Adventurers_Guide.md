@@ -96,7 +96,7 @@ qesh qesh qesh um. qosh qosh qesh um. qush qush qesh um.
 
 At [tsokhar]{lang="oske"} [[being-nshng|nushang]]{lang="oske"} can tell you whether her road will take a party today. She owes a traveler no explanation.
 
-A son learns the ground by walking it under someone else's orders. [[being-ubrn|Ubren]] carries loads and guides on [suryadvar]{lang="vedy"}. A road-holder like [[being-dolkarharanc|Dolkar Haranchu]] answers for every person he takes across. An untimely start can cost a merchant a year's trade and a road-holder a life.
+A son learns the ground by walking it under someone else's orders. [[being-ubrn|ubren]]{lang="oske"} carries loads and guides on [suryadvar]{lang="vedy"}. A road-holder like [[being-dolkarharanc|Dolkar Haranchu]] answers for every person he takes across. An untimely start can cost a merchant a year's trade and a road-holder a life.
 
 The cord-keeper learns a different skill. One person in a generation keeps the record of each stage, load, day and death. Only kin learn the knots. If the keeper dies before passing on the reading, even the family can lose it. Someone has to walk the road again.
 
@@ -151,7 +151,7 @@ See the [[lore-osketclt#glossary|full cultural glossary]] and the [[skill-osketl
 ## Read On {#read-on}
 
 - **Who first opened a road?** Listen to [[lore-firstwalking|The First Walking]]. A guest hears the story as far as the col.
-- **What does a guide-mother remember?** Compare [[lore-morningwords|The Morning Words]] with The Count of [[lore-ghelmuncount|ghelmun]]{lang="oske"}, the dead of [meghadvar]{lang="vedy"} recited at the close of the season.
+- **What does a guide-mother remember?** Compare _The Morning Words_ with The Count of [[lore-ghelmuncount|ghelmun]]{lang="oske"}, the dead of [meghadvar]{lang="vedy"} recited at the close of the season.
 - **How do I choose a name?** Try making [[skill-osketlng#making-names|osket]]{lang="oske"} names and hear how [[skill-osketlng|osket]]{lang="oske"} speakers distinguish a report from a sighting.
 - **Where does the range run?** Follow [[place-sthrnwall|the Southern Wall]] and compare its crossings with the roads of the [[lore-hvarnclt|hvarn]]{lang="hvar"}.
 

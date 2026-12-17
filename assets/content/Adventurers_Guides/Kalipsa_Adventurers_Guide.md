@@ -56,7 +56,7 @@ Trade
 : Ships bring the grain the island needs. Villages send fish and dye to the city. Carry [[lore-vylrncrncy|Vilérian silver]] for small purchases.
 
 Speech and faith
-: Speak [[skill-nordmalng|Nordmal]] in the old city and [[skill-valtarlng|Valtari]]{lang="valt"} in the market. The sailors' temple on the quay belongs to the Faith of [[affiliation-pozeras|Pozeras]]{lang="vyl"}.
+: Speak [[skill-nordmalng|nordmal]]{lang="nord"} in the old city and [[skill-valtarlng|Valtari]]{lang="valt"} in the market. The sailors' temple on the quay belongs to the Faith of [[affiliation-pozeras|Pozeras]]{lang="vyl"}.
 
 Year
 : [[lore-commoncal|640 AF]]. A spring census opens the sailing year. The houses elect a Harbormaster this spring.
@@ -117,7 +117,7 @@ Harbormaster [[being-hrundthrsk|hrundselda thraskumak]]{lang="nord"} must certif
 
 ### At the door
 
-| Occasion        | Nordmal                        | Meaning       |
+| Occasion        | [nordmal]{lang="nord"}         | Meaning       |
 | --------------- | ------------------------------ | ------------- |
 | Greeting        | [fridma tiv thuv]{lang="nord"} | Peace to you. |
 | Host's welcome  | [komri inn]{lang="nord"}       | Come inside.  |
@@ -125,7 +125,7 @@ Harbormaster [[being-hrundthrsk|hrundselda thraskumak]]{lang="nord"} must certif
 | Reply to thanks | [miv hleva]{lang="nord"}       | With joy.     |
 | Parting         | [gang miv fridma]{lang="nord"} | Go in peace.  |
 
-**Address.** Give your name and the house you represent. Try "Harbormaster [hrundselda thraskumak]{lang="nord"}" for a formal introduction. See [[skill-nordmalng#naming-traditions|Nordmal names]] and the [[doc-titlelexcn|Title Lexicon]]. Say Kalipsa _kah-LEEP-sah_ and Nordmal _NOHRD-mahl_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+**Address.** Give your name and the house you represent. Try "Harbormaster [hrundselda thraskumak]{lang="nord"}" for a formal introduction. See [[skill-nordmalng#naming-traditions|nordmal]]{lang="nord"} names and the [[doc-titlelexcn|Title Lexicon]]. Say Kalipsa _kah-LEEP-sah_ and [nordmal]{lang="nord"} _NOHRD-mahl_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 **Bargain as hard as you like.** A bad price is your loss. Breaking a guest's trust can cost a foreigner entry to the harbor for life.
 
@@ -157,7 +157,7 @@ A day's wages may cover supper alone. Ask your house about a bed. On the quay th
 
 A **house** takes kin and contracted members into a single business. A **factor** buys or sells on its behalf. A **bond** covers a ship or cargo against loss under agreed conditions. The **census** counts shipping tonnage for the vote.
 
-For coins see the [[lore-vylarianclt#glossary|Vilérian glossary]]. For everyday words see [[skill-nordmalng#vocabulary|Nordmal vocabulary]].
+For coins see the [[lore-vylarianclt#glossary|Vilérian glossary]]. For everyday words see [[skill-nordmalng#vocabulary|nordmal]]{lang="nord"} vocabulary.
 
 ## Read On {#read-on}
 

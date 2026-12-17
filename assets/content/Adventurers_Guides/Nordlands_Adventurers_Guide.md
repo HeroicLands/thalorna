@@ -30,7 +30,7 @@ From The [[lore-nordheimnclt|nordheimn]]{lang="nord"}, [[lore-kinhalcrdt|Kin and
 
 By morning the young man may have forgotten how many cups he counted. **The [skald]{lang="nord"} remembers what he promised.** A [skald]{lang="nord"} is a sworn singer who keeps the hall's record, down to the words “before the ice is out of the fjord.” Break your word in front of those witnesses and your family and your hall lose standing too.
 
-Most of the two million people of the [[place-nrdlndsrgn|Nordlands Region]] live along the water. A narrow strip of barley and oats at the head of a fjord can feed only so many. A promise to deliver grain next winter can keep a hall trading all summer.
+Most of the two million people of the [[place-nrdlndsrgn|nordlands]]{lang="nord"} live along the water. A narrow strip of barley and oats at the head of a fjord can feed only so many. A promise to deliver grain next winter can keep a hall trading all summer.
 
 ## A Character from Here {#a-character-from-here}
 
@@ -54,13 +54,13 @@ Government
 : Five kingdoms share a language. Take disputes to the [ting]{lang="nord"}, the lawful assembly. Each kingdom has its own.
 
 Chief places
-: [[place-knalthstead|Knalthstead]] for the royal hall, [[place-gnarthborg|gnarthborg]]{lang="nord"} for ships and [[place-hringstead|Hringstead]] for a company hiring warriors.
+: [[place-knalthstead|knalthstead]]{lang="nord"} for the royal hall, [[place-gnarthborg|gnarthborg]]{lang="nord"} for ships and [[place-hringstead|hringstead]]{lang="nord"} for a company hiring warriors.
 
 Work and pay
 : Exchange furs, oil and fish for grain, wine and silver. Use [[lore-bartercnmy|barter]], hall credit or [[lore-vylrncrncy|Vilérian coin]].
 
 Speech and faith
-: Speak [[skill-nordmalng|Nordmal]]. The Ten are the gods of the [[affiliation-asguardian|Asguardian Pantheon]].
+: Speak [[skill-nordmalng|nordmal]]{lang="nord"}. The Ten are the gods of the [[affiliation-asguardian|Asguardian Pantheon]].
 
 Year
 : 434 PR by the [[lore-domseycount|domsei]]{lang="nord"} count, or 640 AF. The next assembly of all five kingdoms is the sixty-third.
@@ -111,7 +111,7 @@ Leave your sword in the boat. Once the priest has walked the bounds and struck t
 
 Your household can pour the first mead of the day over a stone altar. At the [hov]{lang="nord"}, the shrine-hall, the priest or priestess witnesses oaths and keeps the rites. A [blet]{lang="nord"} is an offering shared as a meal by gods, living people and the dead.
 
-At [somarmál]{lang="nord"} ships go back on the water. At [[lore-midsumar|Midsomar]] the coast lights bonfires for [[lore-bjarturdty|bjart]]{lang="nord"}. Try leaping the low flames for luck. The [[lore-flksenali|senali]]{lang="sina"} and [[lore-flkkhazar|khazari]]{lang="khaz"} honored him before the Nordmen did. His priests teach that he survives the last fire at the end of the age.
+At [somarmál]{lang="nord"} ships go back on the water. At [[lore-midsumar|midsomar]]{lang="nord"} the coast lights bonfires for [[lore-bjarturdty|bjart]]{lang="nord"}. Try leaping the low flames for luck. The [[lore-flksenali|senali]]{lang="sina"} and [[lore-flkkhazar|khazari]]{lang="khaz"} honored him before the Nordmen did. His priests teach that he survives the last fire at the end of the age.
 
 At [[lore-veturnetur|veturnetur]]{lang="nord"} decide how many animals you can feed through winter. Salt the meat of the others. The honored old sit by the door and eat first.
 
@@ -131,15 +131,15 @@ When the sea keeps a body, the family raises a stone on the headland and cuts th
 
 ## Before You Go {#before-you-go}
 
-| Occasion          | Nordmal                        | Meaning          |
-| ----------------- | ------------------------------ | ---------------- |
-| At the door       | [fridma tiv thuv]{lang="nord"} | Peace to you     |
-| A formal arrival  | Ver gangum í fridi             | We come in peace |
-| Receiving a guest | [komri inn]{lang="nord"}       | Come inside      |
-| Giving thanks     | [ir threg thuv]{lang="nord"}   | Thank you        |
-| Answering thanks  | [miv hleva]{lang="nord"}       | With joy         |
+| Occasion          | [nordmal]{lang="nord"}            | Meaning          |
+| ----------------- | --------------------------------- | ---------------- |
+| At the door       | [fridma tiv thuv]{lang="nord"}    | Peace to you     |
+| A formal arrival  | [ver gangum í fridi]{lang="nord"} | We come in peace |
+| Receiving a guest | [komri inn]{lang="nord"}          | Come inside      |
+| Giving thanks     | [ir threg thuv]{lang="nord"}      | Thank you        |
+| Answering thanks  | [miv hleva]{lang="nord"}          | With joy         |
 
-Give your own name and clan, or say who vouches for you. Use the title first, as in [[being-knghlrthni|King Hlurthann III]]. See [[skill-nordmalng#naming-traditions|Nordmal names]] and the [[doc-titlelexcn|Title Lexicon]]. Say [nordheim]{lang="nord"} _NOHRD-haym_ and [malagna]{lang="nord"} _mah-LAHG-nah_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+Give your own name and clan, or say who vouches for you. Use the title first, as in King [[being-knghlrthni|hlurthann]]{lang="nord"} III. See [[skill-nordmalng#naming-traditions|nordmal]]{lang="nord"} names and the [[doc-titlelexcn|Title Lexicon]]. Say [nordheim]{lang="nord"} _NOHRD-haym_ and [malagna]{lang="nord"} _mah-LAHG-nah_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 **Wait for a seat.** A named bench place belongs to somebody. Once the household accepts you at its fire it owes you protection. Ask who witnessed an agreement before relying on it.
 
@@ -155,15 +155,15 @@ Give your own name and clan, or say who vouches for you. Use the title first, as
 
 ## Which coast?
 
-[[affiliation-kngdmnrdhm|nordheim]]{lang="nord"} is the largest and first-ranked. About 650,000 people live there. Its king rules from Knalthstead and usually convenes the assembly of all five kingdoms on [[place-domsey|domsei]]{lang="nord"}. Come here for the court, the fleets and the sharpest politics.
+[[affiliation-kngdmnrdhm|nordheim]]{lang="nord"} is the largest and first-ranked. About 650,000 people live there. Its king rules from [knalthstead]{lang="nord"} and usually convenes the assembly of all five kingdoms on [[place-domsey|domsei]]{lang="nord"}. Come here for the court, the fleets and the sharpest politics.
 
-[[affiliation-kingdmnrgd|norgaad]]{lang="nord"} has rich mines and renowned traveling seers, the [velvur]{lang="nord"}. At [[place-asgarthul|Asgarthul]] its Lawspeaker can call the kingdoms together between sittings on [domsei]{lang="nord"}.
+[[affiliation-kingdmnrgd|norgaad]]{lang="nord"} has rich mines and renowned traveling seers, the [velvur]{lang="nord"}. At [[place-asgarthul|asgarthul]]{lang="nord"} its Lawspeaker can call the kingdoms together between sittings on [domsei]{lang="nord"}.
 
 [[affiliation-kingdomlgn|malagna]]{lang="nord"} trades across the open sea. Visit [gnarthborg]{lang="nord"} for its shipyards. Rival clans [[affiliation-grimvar|grimvar]]{lang="nord"} and [[affiliation-hrafanvar|hrafanvar]]{lang="nord"} still dispute a killing in a yard three generations ago.
 
 In [[affiliation-kingdmtrgd|targud]]{lang="nord"} free farmers take turns on the frontier walls. A [[lore-grukarfolk|Grukar]]{lang="aelw"} nest may offer a season of peace or the return of a captive for a price. The kingdom refuses both offers. Its people believe the bargain lasts only while the nest profits.
 
-[[affiliation-kngdmvthgrd|vithgard]]{lang="nord"} on the west coast hunts whales and seals for lamp oil. Between [vithgard]{lang="nord"} and [nordheim]{lang="nord"}, Hringstead offers neutral ground. The [[affiliation-malldbndlg|mercenary compact]] keeps its hall here. Keep your hands on the table even across from an enemy. No payment can settle a killing here.
+[[affiliation-kngdmvthgrd|vithgard]]{lang="nord"} on the west coast hunts whales and seals for lamp oil. Between [vithgard]{lang="nord"} and [nordheim]{lang="nord"}, [hringstead]{lang="nord"} offers neutral ground. The [[affiliation-malldbndlg|mercenary compact]] keeps its hall here. Keep your hands on the table even across from an enemy. No payment can settle a killing here.
 
 ### Across the water
 
@@ -179,7 +179,7 @@ A **grave-ale** settles a dead person's affairs. A **howe** is a burial mound.
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-nordheimnclt' AND common AND name <> 'huscarl'
 ```
 
-See the [[lore-nordheimnclt#glossary|cultural glossary]] and [[skill-nordmalng#vocabulary|Nordmal vocabulary]].
+See the [[lore-nordheimnclt#glossary|cultural glossary]] and [[skill-nordmalng#vocabulary|nordmal]]{lang="nord"} vocabulary.
 
 ## Read On {#read-on}
 
@@ -192,9 +192,9 @@ What does a season at sea involve?
 Whose account of the past do I believe?
 : Compare [[lore-nrdhmhstry|nordheim]]{lang="nord"}, [[lore-nrgadhstry|norgaad]]{lang="nord"}, [[lore-mlgnahstry|malagna]]{lang="nord"}, [[lore-trgdahstry|targud]]{lang="nord"} and [[lore-vthgdhstry|vithgard]]{lang="nord"}.
 
-**For the Game Master** · [[doc-nordlandsgm|Nordlands (GM)]]
+**For the Game Master** · [[doc-nordlandsgm|nordlands]]{lang="nord"} (GM)
 
-## Everything in the Nordlands {#everything-in-nordlands}
+## Everything in the [nordlands]{lang="nord"} {#everything-in-nordlands}
 
 [polities](#nordlands-polities) · [cultures and peoples](#nordlands-cultures) · [regions](#nordlands-regions) · [cities and towns](#nordlands-towns) · [villages and hamlets](#nordlands-villages) · [sites and features](#nordlands-sites) · [houses and associations](#nordlands-associations) · [people](#nordlands-people)
 
@@ -202,7 +202,7 @@ For Nordmen overseas see [[affiliation-jrldmstrmvld#holdings|Stormveld]]{lang="a
 
 ### Polities {#nordlands-polities}
 
-The Nordlands hold kingdoms and jarldoms. A clan sits under its kingdom. The local governments of towns and villages are listed last.
+The [nordlands]{lang="nord"} hold kingdoms and jarldoms. A clan sits under its kingdom. The local governments of towns and villages are listed last.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (
