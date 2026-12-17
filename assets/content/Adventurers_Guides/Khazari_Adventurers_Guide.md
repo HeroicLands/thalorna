@@ -171,7 +171,7 @@ Can an elder be wrong?
 How did the holds shape human lives?
 : Follow [[lore-longnhrtnc|the history of human service]] and [[lore-elderraces|the place of the elder peoples in Tantsou]]. For the grief the holds still share, read [[lore-sealingcity|The Sealing of the City]].
 
-**For the Game Master** · [[doc-thlgmdesk|Game Master Portal]]
+**For the Game Master** · [[doc-khazarigm|Khazari (GM)]]
 
 ## Everything about the Khazari {#everything-in-khazari}
 
