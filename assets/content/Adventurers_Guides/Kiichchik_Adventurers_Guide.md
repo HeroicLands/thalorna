@@ -20,7 +20,7 @@ You did not sail from any day. Nobody on your ship kept the count, and in [[plac
 
 Nearly every city keeps its own Sun Lord, the Ts'enmah, and its own quarrels, and every one keeps the same count, speaks [[skill-kiichek|Kì'ì'chek]] and holds that the world is in debt: that the sun rises because people pay for it in blood, that a household stands because its neighbors lent it fire, and that a soul reaches the far side of death because its family paid for the words. A [[lore-kiichchikclt|Kì'ìch'chik]] life is the work of paying what is owed on time.
 
-North of the great desert of Ch'akul Tsa'kul live other nations, who stand outside the cities' culture and their count. This guide stays south of the desert.
+North of the great desert of Ch'akul Tsa'kul live other nations, who stand outside the cities' culture and their count. The following account covers the lands south of the desert. The index at the end also includes the northern nations.
 
 ## The Count
 
@@ -267,3 +267,274 @@ A Kì'ìch'chik character might be a Trial Runner carrying the Carried Road for 
 
 [[skill-kiichek|Kì'ì'chek Language]]
 : pronunciation, vocabulary and house names
+
+## Everything in Kì'ìch'chik {#everything-in-kiichchik}
+
+The lists below are built from the notes themselves. Together they name every polity, culture, region, settlement and site of Kì'ìch'chik, and a note written later joins them without an edit to this guide.
+
+### Polities {#kiichchik-polities}
+
+The four realms of the heartland come first, then the enclaves, the peoples and the bands.
+
+```sql {section-level=4}
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'kiichchik' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+pedges(child, parent) AS (
+  SELECT p.address.canonical, unnest(p.data.parents)
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+),
+held(addr) AS (
+  SELECT p.address.canonical
+  FROM notes p
+  WHERE p.type = 'affiliation'
+    AND p.subType = 'polity'
+    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND EXISTS (
+      SELECT 1
+      FROM notes l
+      JOIN lands ON l.address.canonical = lands.addr
+      WHERE (l.data.government IN (p.address.canonical, p.documentation)
+             OR list_contains(p.data.range, l.address.canonical))
+        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+    )
+    AND NOT EXISTS (
+      SELECT 1
+      FROM notes o
+      WHERE list_contains(p.data.range, o.address.canonical)
+        AND o.address.canonical NOT IN (SELECT addr FROM lands)
+    )
+),
+inland(addr) AS (
+  SELECT addr FROM held
+  UNION
+  SELECT pedges.parent
+  FROM pedges
+  JOIN inland ON pedges.child = inland.addr
+),
+tiered AS (
+  SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
+         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
+          FROM notes q
+          WHERE list_contains(p.data.parents, q.address.canonical) AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
+         CASE WHEN p.name.full LIKE 'Enclave of %' THEN 2 WHEN list_contains(coalesce(p.tags, []), 'tribe') THEN 4 WHEN p.name.full LIKE '% People' OR p.name.full = 'One Fire' THEN 3 ELSE 1 END AS tier
+  FROM notes p
+  JOIN inland ON p.address.canonical = inland.addr
+  WHERE p.type = 'affiliation'
+    AND p.subType = 'polity'
+    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+)
+SELECT CASE tier WHEN 1 THEN 'Realms, city-states and councils' WHEN 2 THEN 'Enclaves' WHEN 3 THEN 'Peoples' ELSE 'Bands' END AS _section,
+       slug AS _ref,
+       pname AS "Polity",
+
+       CASE WHEN people IS NULL THEN NULL ELSE format('{:,}', people::BIGINT) END AS "People",
+       overview AS "Overview"
+FROM tiered
+ORDER BY tier, psort COLLATE NOACCENT.NOCASE
+```
+
+### Cultures and peoples {#kiichchik-cultures}
+
+Each people below has its own note, with its customs, names and year.
+
+```sql
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'kiichchik' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+)
+SELECT c.address.slug AS _ref,
+       c.name.full AS "Culture",
+       c.description AS "Overview"
+FROM notes c
+WHERE c.type = 'lore'
+  AND c.subType = 'culture'
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  AND c.address.canonical IN (
+    SELECT x.data.culture
+    FROM notes x
+    JOIN lands ON x.address.canonical = lands.addr
+    WHERE x.data.culture IS NOT NULL
+  )
+ORDER BY c.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Regions {#kiichchik-regions}
+
+Each region is listed under the polity that governs it.
+
+```sql {section-level=4}
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'kiichchik' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+grp(addr, label) AS (
+  SELECT p.address.canonical,
+         coalesce((SELECT q.name.full FROM notes q
+                   WHERE q.address.canonical = p.data.parents[1]
+                     AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+)
+SELECT coalesce(grp.label, 'Under no single polity') AS _section,
+       r.address.slug AS _ref,
+       r.name.full AS "Region",
+       r.description AS "Overview"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+LEFT JOIN grp ON grp.addr = g.address.canonical
+WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'kiichchik'
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Cities and towns {#kiichchik-towns}
+
+Each settlement is listed under the polity that governs it, largest first. The Within column names the region it lies in.
+
+```sql {section-level=4}
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'kiichchik' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+grp(addr, label) AS (
+  SELECT p.address.canonical,
+         coalesce((SELECT q.name.full FROM notes q
+                   WHERE q.address.canonical = p.data.parents[1]
+                     AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+)
+SELECT coalesce(grp.label, 'Under no single polity') AS _section,
+       r.address.slug AS _ref,
+       r.name.full AS "Settlement",
+       coalesce(r.data.type, r.subType) AS "Kind",
+       CASE WHEN r.data.population.apparent IS NULL THEN NULL
+            ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
+       (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
+        FROM notes w
+        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+       r.description AS "Overview"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+LEFT JOIN grp ON grp.addr = g.address.canonical
+WHERE r.type = 'place' AND (r.subType = 'district' OR (r.subType = 'settlement' AND r.data.type IN ('metropolis', 'city', 'town')))
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Villages {#kiichchik-villages}
+
+Villages and hamlets are counted under their polity, and each one is named in the last column. Villages with no public polity are counted in one row of their own.
+
+```sql
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'kiichchik' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+)
+SELECT g.address.slug AS _ref,
+       coalesce(g.name.full, 'Villages with no public polity') AS "Polity",
+       count(*) AS "Villages",
+       string_agg('[[' || r.address.slug || '|' || r.name.full || ']]', ', ' ORDER BY r.nameSort) AS "Names"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.type = 'affiliation'
+  AND g.subType = 'polity'
+  AND NOT list_contains(coalesce(g.tags, []), 'gm')
+WHERE r.type = 'place'
+  AND r.subType = 'settlement'
+  AND (r.data.type IS NULL OR r.data.type NOT IN ('metropolis', 'city', 'town'))
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+GROUP BY g.address.slug, g.name.full, g.nameSort
+ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Sites and features {#kiichchik-sites}
+
+Ruins, landmarks, natural features and buildings of the land, by kind.
+
+```sql
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'kiichchik' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+)
+SELECT r.address.slug AS _ref,
+       r.name.full AS "Place",
+       r.subType AS "Kind",
+       (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
+        FROM notes w
+        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+       r.description AS "Overview"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+WHERE r.type = 'place'
+  AND r.subType IN ('site', 'feature', 'structure')
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
+```
