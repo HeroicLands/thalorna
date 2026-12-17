@@ -40,7 +40,7 @@ Moltoliz Tijodur holds the office of Mound-Keeper among the [[affiliation-tjdrtr
 
 ## Background
 
-He knows every mound in the field at [Kuyad]{.name data-type="place/site"}, the man in it and the debt owed for him, and no feud of the tribe is closed while its mound stands. He holds the count and says when a mound is paid. He opens a mound only when the blood is paid, carries the dead man up to the laying-out ground and leaves him to the four winds, his horse with him.
+The field is at [Kuyad]{.name data-type="place/site"}. He holds the count and says when a mound is paid. When it is, he carries the dead man up to the laying-out ground and leaves him to the four winds, his horse with him.
 
 ## Psyche
 

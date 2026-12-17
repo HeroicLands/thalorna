@@ -40,7 +40,7 @@ Shardovaq Ghotakur holds the office of Shaman among the [[affiliation-ghtkrtrb|G
 
 ## Background
 
-He swears the new men to the wall under the first frost at [Jiboq]{.name data-type="place/site"}, and he reads the north for the day the bogs will freeze hard enough to carry a sled. He keeps the storm rites and the wall-oath.
+The wall is at [Jiboq]{.name data-type="place/site"}. He keeps the storm rites and the wall-oath.
 
 ## Psyche
 

@@ -40,13 +40,13 @@ Dunkharu Soqritur holds the office of War Captain among the [[affiliation-sqrtrt
 
 ## Background
 
-Dunkharu is the War Captain of the [[affiliation-sqrtrtrb|Soqritur]], who leads the riders that hold the river village at [[place-smkrv|Semukarov]] on the Velanthian frontier. He holds the frontier road and keeps the village's grain and fish moving to the tribe's camps. He wears a Velanthian cloak pinned with a steppe brooch, and he is polite to the headmen and does not forget which side the riders sit on.
+Dunkharu is the War Captain of the [[affiliation-sqrtrtrb|Soqritur]], who leads the riders that hold the river village at [[place-smkrv|Semukarov]] on the Velanthian frontier.
 
 ## Psyche
 
 ### Personality
 
-Dunkharu is lean, clean-shaven and careful. He treats the village with courtesy and the Hosts' atamans with the same courtesy and less warmth.
+Dunkharu is careful. He treats the village with courtesy and the Hosts' atamans with the same courtesy and less warmth.
 
 ### Motivation
 

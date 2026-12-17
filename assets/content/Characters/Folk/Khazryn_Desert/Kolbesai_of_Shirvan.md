@@ -44,7 +44,7 @@ Kolbesai of Shirvan holds the office of Keeper of the First Tablet of the [[affi
 
 ### The First Tablet
 
-Kolbesai is the Keeper of the First Tablet of the [[affiliation-hseshirvan|House of Shirvan]], an Elder who lives at the exile court in [[place-shebarakhend|Shebarakhend]]. He holds the clay tablet of one word, _here_, that the first lineage pressed at the spring when it came down from the snow peak, and he shows it to nobody outside the house. He carries it in a locked box of cedar on a strap across his chest and sleeps with the box beside him.
+Kolbesai is an Elder. The clay tablet of one word, _here_, that he keeps was pressed by the first lineage at the spring when it came down from the snow peak.
 
 ### The House's Proof
 
@@ -54,7 +54,7 @@ The tablet is the house's oldest proof, and the court's library of argument is b
 
 ### Personality
 
-Kolbesai is frail, very upright, with a long white beard. He is kind to the young and immovable on the tablet.
+Kolbesai is kind to the young and immovable on the tablet.
 
 ### Motivation
 

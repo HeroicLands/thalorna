@@ -58,7 +58,7 @@ She is quiet, wry and unshocked, and she answers a rude question with a longer s
 
 ### Motivation
 
-She wants the order's argument heard without the order being forbidden, because the argument is the only comfort she has found.
+The order's argument is the only comfort she has found.
 
 ### Strengths
 

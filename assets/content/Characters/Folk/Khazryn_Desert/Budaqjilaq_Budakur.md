@@ -46,7 +46,7 @@ Budaqjilaq is the dovaq of the [[affiliation-bdkrtrb|Budakur]], who spent four y
 
 ### The Pay
 
-He speaks for the four clans to the garrison and to the road and collects the Empire's pay once a year in silk, silver and grain, which the clan heads share out by a count older than any of them. The tribes of the eastern road call the Budakur the garrison's dogs, and he calls that a description of being paid.
+The Empire's pay comes in silk, silver and grain, and the clan heads share it out by a count older than any of them. The tribes of the eastern road call the Budakur the garrison's dogs, and he calls that a description of being paid.
 
 ## Psyche
 

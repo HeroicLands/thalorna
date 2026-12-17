@@ -66,7 +66,7 @@ Tapiskostin is dry, watchful and very patient, a man who can sit at the treeline
 
 ### Motivation
 
-He wants to stand at the treeline next late summer and cook the meal that opens the trade with the Barren-Ground band, as he has every year of his life, with the trade going on as it always has.
+He has cooked that meal every year of his life, and he wants the trade to go on as it always has.
 
 ### Strengths
 

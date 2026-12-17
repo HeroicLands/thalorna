@@ -40,7 +40,7 @@ Rukjilaq Diqrakur holds the office of War Captain among the [[affiliation-dqrkrt
 
 ## Background
 
-He leads the riders against the [[affiliation-tribestrzd|Atarzád]] herds that come up from [[place-mountburqal|Mount Burqal]], and he sends the kills to the stone-setter to be witnessed. He has set seven stones, one for each kill the moot has heard witnessed, at the end of his row. He wants the dovaq's row overtaken in his own lifetime.
+He leads the riders against the [[affiliation-tribestrzd|Atarzád]] herds that come up from [[place-mountburqal|Mount Burqal]], and he sends the kills to the stone-setter to be witnessed. The seven stones are one for each kill the moot has heard witnessed, at the end of his row.
 
 ## Psyche
 

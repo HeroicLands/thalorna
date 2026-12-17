@@ -60,7 +60,7 @@ She has learned the Ice-Edge People's speech the way the traders learn a new roa
 
 ### Personality
 
-Kwayukapala is thirty-five, weather-burned and impatient with her chief's feasts. She is plainspoken and practical, and she likes a bargain that is settled in three days over one that takes a season of courtesy. She trusts what she can count in a canoe.
+She is plainspoken and practical, and she likes a bargain that is settled in three days over one that takes a season of courtesy. She trusts what she can count in a canoe.
 
 ### Motivation
 

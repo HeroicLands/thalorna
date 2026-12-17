@@ -58,7 +58,7 @@ He is calm, firm and slow to anger, and he never threatens.
 
 ### Motivation
 
-He wants the council ground kept bloodless without drawing blood himself, since a warden who spills it is Barred.
+A warden who spills blood is Barred.
 
 ### Strengths
 

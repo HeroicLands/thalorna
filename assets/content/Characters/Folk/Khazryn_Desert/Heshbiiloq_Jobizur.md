@@ -40,7 +40,7 @@ Heshbiiloq Jobizur holds the office of War Captain among the [[affiliation-jbzrt
 
 ## Background
 
-Heshbiiloq is the War Captain of the [[affiliation-jbzrtrb|Jobizur]], who seldom raid. He keeps the warband for the borders of the northern grass and for the families that come in. The riders follow him because the herds have been fat under his watch and because he does not spend them. He wears a bronze arm-ring from the dovaq.
+Heshbiiloq is the War Captain of the [[affiliation-jbzrtrb|Jobizur]], who seldom raid. The riders follow him because the herds have been fat under his watch and because he does not spend them. He wears a bronze arm-ring from the dovaq.
 
 ## Psyche
 

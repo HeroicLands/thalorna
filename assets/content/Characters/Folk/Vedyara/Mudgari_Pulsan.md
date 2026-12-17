@@ -42,7 +42,7 @@ Mudgari lives at [[place-mashakshetra|Mashakshetra]], in the [[place-rajepurjnpd
 
 ## Background
 
-Mudgari has grown pulse on the upland of [[place-mashakshetra|Mashakshetra]] since she was a girl and keeps the village seed-store. She was named headwoman when her mother died.
+She was named headwoman of [[place-mashakshetra|Mashakshetra]] when her mother died.
 
 The village carries the janpoda through a failed rice year, and she keeps the account.
 

@@ -46,7 +46,7 @@ Barushai is a Delkoshekh and the Keeper of the Feud of the [[affiliation-khzrncn
 
 ### Personality
 
-Barushai is dry and exact, in a gray robe, with a tally-board of clay slabs always beside him. He answers a grievance by asking for the date.
+He answers a grievance by asking for the date.
 
 ### Motivation
 

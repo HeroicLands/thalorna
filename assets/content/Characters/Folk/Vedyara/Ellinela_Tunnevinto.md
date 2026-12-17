@@ -56,7 +56,7 @@ Ellinela is proud, quick and protective, generous to the hearths and impatient w
 
 ### Motivation
 
-She wants the hollow closed to everyone, the solitary renunciants at the stone included, until the crowd at the hostel has given up and gone home.
+The closing covers everyone, the solitary renunciants at the stone included.
 
 ### Strengths
 
