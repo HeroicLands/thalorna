@@ -139,6 +139,30 @@ verified by deployment CI, beyond these local fixtures.
 
 ## Preview a pull request
 
+### Request a preview
+
+1. Make sure the pull request is ready: not a draft, no `WIP:` title, and its
+   branch lives in this repository rather than a fork.
+2. Add the label `ci/preview`. Use the Labels control in the pull request's
+   sidebar on the forge, or run `earl issue label <number> --add ci/preview`.
+3. Wait for the commit status `preview/thalorna/pr-<number>` on the PR head. When
+   it succeeds, its link opens the preview.
+4. Open the preview at
+   `https://www.internal.heroiclands.org/pr/thalorna/<number>/thalorna/`.
+
+While the label stays, each push to the branch refreshes the preview. Removing
+the label stops refreshes. Closing or merging the pull request removes the
+preview.
+
+Only one preview builds at a time, so previews queue behind each other, and a
+full build takes about 35 minutes. Label only pull requests that someone will
+read.
+
+If the build job fails, read the end of its log with `earl ci log <number>`.
+Exit code 137 means the build ran out of memory.
+
+### How previews are built
+
 Add `ci/preview` to a ready pull request in this repository to request an internal
 preview. A labeled PR refreshes when its head changes or it reopens. A `WIP:`
 title or draft state prevents the build. Removing the label stops refreshes and
@@ -155,11 +179,12 @@ The manually dispatched `publish` operation accepts a PR number and full head
 SHA and applies the same current-state, label, draft and head checks.
 
 The shared build workflow receives no forwarded secrets. It checks out and
-verifies the exact PR head in a 4 GiB container, installs the normal
-lockfile dependencies and builds with `--root internal.heroiclands.org` and
+verifies the exact PR head in a 16 GiB container with no swap, installs the
+normal lockfile dependencies and builds with `--root internal.heroiclands.org` and
 `--base-url https://www.internal.heroiclands.org/pr/thalorna/<number>/thalorna/`.
-Its Node heap limit is 3072 MiB and its timeout is 30 minutes. The shared helper
-validates the nested tree and stages its package files into a normalized pages
+The job runs on the dedicated `preview` runner, which builds one preview at a
+time. Its Node heap limit is 12288 MiB and its timeout is 90 minutes. The shared
+helper validates the nested tree and stages its package files into a normalized pages
 artifact. The main/public selector and payload validator serve their ordinary
 package paths; preview staging uses the shared nested-path validator.
 
@@ -198,11 +223,13 @@ decision fields to its log and step summary to explain why a build or lifecycle 
 The workflow pins both shared reusable interfaces and helper code to one
 accepted shared `main` commit. CI checks out that same revision as
 `trusted-preview-contracts` for the utility tests. The focused fixtures import its real request and
-eligibility functions; they require that checkout when run directly:
+eligibility functions; they require that checkout when run directly. Check out
+the commit pinned in `pr-preview.yml`:
 
 ```sh
 git clone https://git.pupluppy.org/HeroicLands/.github.git trusted-preview-contracts
-git -C trusted-preview-contracts checkout --detach 37b1fa7cb6eb63fe6e54531e66a4d0ca61094442
+git -C trusted-preview-contracts checkout --detach \
+  "$(grep -m1 'trusted-ref:' .gitea/workflows/pr-preview.yml | awk '{print $2}')"
 node --test utils/pr-preview.test.mjs
 ```
 
