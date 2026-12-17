@@ -16,7 +16,7 @@ data: {packFolder: adventurersguides, culture: khazrynclt}
 
 A party can come down the spur with a caravan to Kethramír, over the Descent to Mernagord, or up from Amradad in an exile house's service. A Tellumi character might be a water-engineer's apprentice in Zargandur's quarter or a Delkoshekh's clerk who reads the old hand. The party might also include a younger child of an exile court who has never seen the city the house claims, or a settler's child from Vahurdash who knows every stretch of the channel.
 
-At the first gate ask about the party's ties. **Which house did your family stand to? Where are its tablets? What do you owe the magistrate, and what do you keep from him?**
+At the first gate ask about the party's ties. **Which house did your family serve? Where are its tablets? What do you owe the magistrate, and what do you keep from him?**
 
 Campaigns start well from the record. Hemvanai wants an envoy to carry an offer to Amradad, and the exile houses want to be sure it never arrives. The house of Vahurdash needs the old archive found, and a rival needs it lost. A Tozhirod scholar wants a copy of the banned commentary so he can answer it, and a Delkoshekh in the quarter wants the scholar's answer so she can answer back.
 

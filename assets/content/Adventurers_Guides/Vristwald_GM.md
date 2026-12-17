@@ -14,9 +14,12 @@ data: {packFolder: adventurersguides, culture: varokhiclt}
 
 ## One winter
 
-[[scenario-ncntdfrgmnt|The Uncounted Fragments]] runs one winter of these troubles as a campaign, from the autumn freeze to the thaw muster at Harholt, while the elders decide whether to lay the fragments of the broken talisman together.
+In [[scenario-ncntdfrgmnt|The Uncounted Fragments]], the [[affiliation-sonsmuspell|Sons of Eldheim]] raid and burn the villages of the western shore. In the east, a young Grukar nest grows at [[place-thraholt|Thraholt]]. At the thaw the elders gather at Harholt. Will they lay the fragments of the broken talisman together and send their war-bands against one of those dangers?
 
-Start with a witnessed settlement at a landing. Ask who offered the party shelter, who heard the price and who must carry it upriver before the thaw.
+- **First session, at the autumn freeze.** Open with [[scenario-gthsthdbrg|The Gatehouse at Theodburg]]. The heir of Brevavesh wants a forest war-band for his fort. Both the heir and the Other Chief of Thornhaven want witnesses who owe nothing to either side. Ask the party what terms would make it worth sending fighters away from home.
+- **While the river is open.** Run [[scenario-threewatchthd|The Three Watches at Theodburg]] only if the party secured a witnessed bargain to share the garrison. The siege tests the terms they agreed on.
+- **Before the passes close.** In [[scenario-guesthouseblkpn|The Guesthouse in the Black Pines]], the guides of Vandgrund send the party to a house where travelers disappear.
+- **Before the thaw.** In [[scenario-lstcgrmhrth|The Last Ice at Grimhreth]], the party carries Skathrik's furs across the marsh. The hunters on the ice belong to the older nest. After the crossing Skathrik can count the young nest for the elders.
 
 ## Ways In
 
@@ -26,7 +29,9 @@ Campaigns start well from a claim on a village. A captive taken in a failed raid
 
 ## Questions for a Shaman
 
-The Shaman's prohibitions are the culture's sharpest tool. Any character, Varokh or foreign, can be tempted by a voice in the spirit world that offers what may not be asked: the future, revenge, the fate of the banished. Refusal keeps faith. Acceptance lets hungry things through. Decide what the character must do in public to make amends and close the breach.
+A voice might offer a character, Varokh or foreign, an answer to a forbidden question about the future, revenge or the fate of the banished. What would tempt the character to listen?
+
+At [[place-grimak|Grimak]] a grandmother's voice calls a Varokh name from the thorn and asks for help. The Shamans forbid an answer. Anyone who answers walks toward the flooded hollow and cannot stop. When somebody goes missing near the thicket, the villagers of [[place-radholt|Radholt]] turn out with torches before dark.
 
 ## The meeting at Waldburg
 

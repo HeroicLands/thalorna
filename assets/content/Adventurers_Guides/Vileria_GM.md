@@ -29,11 +29,13 @@ Six kinds of party find work in the empire, and each carries a grievance the cap
 | Hired escorts of a claimant         | Every claimant needs silver for a gift to the imperial guard |
 | Agents of a Salkalon shipping house | Trade across the strait with the empire's old province       |
 
-A party can arrive by sea at Delalara, by grain ship up the Vilaris, over the Kervaron passes, or down the old paved roads from provinces the empire no longer holds. A Vilérian character might be a veteran newly discharged a citizen, a _Lusel_ whose family bought a commission he never wanted or a _therman_ of the Order sent to a provincial chapter. Consider a scribe whose fine hand has drawn the wrong patron, or a resident whose waiver ends with a master's death. At the first gate, court, or dinner, three questions place a character in the empire: **Are you a citizen? Whom do you serve? Whose guest are you?**
+A party can arrive by sea at Delalara, by grain ship up the Vilaris, over the Kervaron passes, or down the old paved roads from provinces the empire no longer holds. For a Vilérian character, consider a veteran newly discharged a citizen or a _Lusel_, a junior tribune whose family bought a commission he never wanted. A _therman_ is an adept licensed to practice independently by the [[affiliation-ordoarcanis|Arcane Order]]. A provincial chapter might need one. A scribe's fine hand might draw the wrong patron. A resident's waiver might end with a master's death.
 
-Campaigns start well from the forms. A patron needs a client to stand beside him in court. A household's waiver is about to lapse, and its servants must find a new master or leave the city. A child in a market town has shown talent nobody reported. A _Hundar Maldor_ wants proof that his examination was rigged. A grain convoy is late and the Circles are turning ugly.
+At the first gate, court or dinner, ask the party three questions. **Are you a citizen? Whom do you serve? Whose guest are you?**
 
-A forged waiver, a commission bought with worthless scrip, a pension paid short, or an unregistered mage in a _kurthos_'s household can test whether the forms still hold. Which of the Watch, the Sekran or the Senate's lobbies gets involved?
+A patron needs a client to stand beside him in court. A household's waiver is about to lapse, and its servants must find a new master or leave the city. A child in a market town has shown talent nobody reported. A _Hundar Maldor_, the legion's senior centurion, wants proof that his examination for promotion was rigged. A grain convoy is late and the Circles are turning ugly.
+
+A forged waiver, a commission bought with worthless scrip, a pension paid short, or an unregistered mage in the household of a _kurthos_ (senator) can bring the party before the authorities. Who takes up the case? The Watch, the [[affiliation-sekran|Arcane Inquisition]] (the Sekran) or a faction in the Senate?
 
 [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]] brings three scenarios together in a season in Orzara.
 
@@ -60,8 +62,10 @@ Each province and the holy kingdom has a scenario of its own.
 
 ## Inside the legions
 
-The gap between the tracks is the best tension in the empire: a noble who needs a centurion's counsel and cannot be seen to take it, or a _Hundar Maldor_ failed by an examination rigged against him. Hooks built on it, among them a rigged examination, a bought commission and a lost orkaima that may have been found, are set out in [[affiliation-vylrnmltry|The Vilérian Military]].
+A young noble serving as _Lusel_ outranks the legion's senior centurion. Army custom expects him to follow the centurion's advice. Give the noble a reason to doubt it. Does he overrule the man who has spent thirty years learning how the legion fights? If he does and the unit takes heavy losses, the army dismisses him. Even his family cannot save his career.
+
+See [[affiliation-vylrnmltry|The Vilérian Military]] for the two paths to command, a rigged examination, a bought commission and news that a legion's lost eagle standard may have turned up.
 
 ## The inquiry at Alessa
 
-After the release at Alessa, [[affiliation-kandral|the Arcane Magistracy]] (the Kandral) counted its holdings again. Some were missing. The Sekran's first assignment remains open. It must find out what happened at Alessa and who was responsible.
+After the release at Alessa, [[affiliation-kandral|the Arcane Magistracy]] (the Kandral) counted its holdings again. Some were missing. The [[affiliation-sekran|Sekran, the Arcane Inquisition]], still has its first assignment. What happened at Alessa, and who was responsible?

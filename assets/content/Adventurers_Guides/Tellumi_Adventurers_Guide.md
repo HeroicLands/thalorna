@@ -26,7 +26,7 @@ _From [[place-oasishirvn|Shirvan's channels]] and [[lore-khazrynclt|Tellumi hous
 
 In Shirvan you can own the right to a few hours of water in a particular channel on a particular day. You can pass those hours on by deed. The garden and the right to water it are two different things to look up in the family records.
 
-The Tellumi built seven cities on the springs below [[place-graznmntns|the Grazian Mountains]]. Ninety years ago twelve tribes of the [[affiliation-tribestrzd|Atarzád]] took the four largest. Their hosts call the war [Turem]{.name data-type="lore/history"}, the Breaking. A family that fled with its tablets can still show what it owned.
+The Tellumi built seven cities on the springs below [[place-graznmntns|the Grazian Mountains]]. Ninety years ago twelve tribes of the [[affiliation-tribestrzd|Atarzád]] took the four largest. The Tellumi call the war [Turem]{.name data-type="lore/history"}, the Breaking. A family that fled with its tablets can still show what it owned.
 
 ## A Character from Here {#a-character-from-here}
 
@@ -144,7 +144,7 @@ See the [[lore-khazrynclt#glossary|cultural glossary]] and the [[skill-tellumiln
 - [[lore-khzrnclndr|The Tellumi Calendar]] for the twelve months and the closing festival
 - [[place-vurdil|Vurdish]] and the [[place-grazruins|ruins and labyrinths of the Grazian Mountains]] for the road the old houses claim
 - [[affiliation-ahurdaen|Ahurdaen]] and [[affiliation-zurathra|Zúrathra]] for the faith at the water
-- [[skill-tellumilng|The Tellumi language]] and the [[skill-tellumilng#lexicon|Khazrin Lexicon]] for the tongue of the tablets
+- [[skill-tellumilng|The Tellumi language]] and the [[skill-tellumilng#lexicon|Tellumi Lexicon]] for the tongue of the tablets
 - [[doc-khazrynadvguide|The Khazrin Desert Adventurer's Guide]] for the waste beyond the belt and the road to Tantsou
 
 **For the Game Master** · [[doc-tellumigm|Tellumi (GM)]]

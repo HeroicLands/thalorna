@@ -75,7 +75,7 @@ The Tantsou believe the gods sorted the world into its proper order. Filing you 
 7. [[lore-shuonong|Shwonong]]. Merchants, however rich.
 8. [[lore-noutsou|Nwitsou]]. Slaves and outcasts.
 
-At ten every child faces a test for sorcery. A child with the gift enters a Wandwo compound that season. The family may never seek the child out. Even a household that needs a sorcerer to turn a storm from its fields has reason to fear the test.
+At ten every human child faces a test for sorcery. A child with the gift enters a Wandwo compound that season. The family may never seek the child out. Even a household that needs a sorcerer to turn a storm from its fields has reason to fear the test. The [[lore-flksenali|Senali]] and [[lore-flkkhazar|Khazari]] are exempt. Under the [[lore-castelaws|caste laws]] they can never be Wandwo.
 
 ### Rice for whom?
 
@@ -99,7 +99,7 @@ At midwinter you have to give an account of what you owe the dead. If the harves
 
 Zhowen has a city on each bank and the imperial enclave on an island between them. **Stay off both bridges without written permission.** The archers shoot on sight. Only the imperial caste and personal attendants enter the enclave.
 
-Tengrau has just taken the throne. The retired Emperor, [[being-yanzhortrd|Yanzho]], lives at court. Only Tengrau's attendants and the Princes speak directly to Tengrau. Everyone else goes to the Speaker in the court outside the gate. The Speaker whispers your question to the Emperor and gives you the answer aloud.
+Tengrau is in the fourth year of his reign. The retired Emperor, [[being-yanzhortrd|Yanzho]], lives at court. Only Tengrau's attendants and the Princes speak directly to Tengrau. Everyone else goes to the Speaker in the court outside the gate. The Speaker whispers your question to the Emperor and gives you the answer aloud.
 
 The four Princes (_Zho Zhei_) hold the provinces and their armies, and each means to be the one who shapes the young Emperor. You know a Prince when you see one: nails grown almost impossibly long and lacquered in brilliant colors, a painted face and painted teeth. Their contest is [[lore-weizhairui|The Jade Fan Dance]] (_Wei Zhai Rwi_), the court's game of intrigue, and in it a rumor, a shaming or a misfiled petition does as much harm as an army. No Prince holds the lead for long. A reading of the stars by the right Tanchei can raise a family or destroy it, and the rise of one gifted Wandwo can tip the balance in a season.
 
@@ -239,7 +239,7 @@ inland(addr) AS (
 ),
 tiered AS (
   SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
-         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         p.data.territorial_population.apparent AS people,
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
           WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,

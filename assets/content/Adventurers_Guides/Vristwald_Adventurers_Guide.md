@@ -78,7 +78,7 @@ At the center of the forest stands [[place-vethwald|Vethwald]], the Deepwood, wh
 
 ## Three Seats, No Throne
 
-The village's three elders form the Frodrád. Each has one vote. Which seat holds the most influence varies from village to village. At Grimholt the Other Chief has the strongest voice because the landing depends on honest accounts. In [[place-dunkelwald|Dunkelwald]] the Shaman keeps the oldest rites.
+Each of the three village elders is a [[lore-frodradrnk|Frodrád]]. Together they form the council, with one vote apiece. Which seat holds the most influence varies from village to village. At Grimholt the Other Chief has the strongest voice because the landing depends on honest accounts. In [[place-dunkelwald|Dunkelwald]] the Shaman keeps the oldest rites.
 
 The Weskár (Shaman) chooses and trains an apprentice. Band leaders compete for the War Chief's seat by their deeds. The village chooses an Other Chief from the assistants who have proved themselves hearing matters of trade, custom and inheritance. A village can withdraw support from any elder.
 
@@ -119,7 +119,7 @@ Nothing in the forest is written, so its learning is what its reciters hold word
 - [[lore-giantslayers|The Lay of the Giant Slayers]] tells how the people came out of the east to a wood the giants held. At Waldburg under the market peace, a Deepwood reciter answers the lay with another account. The people came out of the oaks.
 - [[lore-feudcord|The Lay of the Feud-Cord]] is recited before the three seats when a kindred means to refuse a settlement, and its three winters of killing over one refused price are the case for restitution over feud.
 - [[lore-oakwardens|The Tally of the Oak Wardens]] is the roll the Eichthúl clan recites at the deep-winter gathering called Weskskald. It includes the dead beneath the Nordheim posts at [[place-hrindstead|Hrindstead]].
-- [[lore-mahnrythlament|The Mahnreth Lament]] is raised every year at the turning into _grema_ over a mound that holds nobody, for the people the Grukar took, and it is the one lament held word for word.
+- At the first dry snow of _grema_, deep winter, the women of Mahnreth raise [[lore-mahnrythlament|The Mahnreth Lament]] over an empty mound for the people the Grukar took. It is the only lament they repeat word for word each year.
 - [[lore-dunkelcharms|The Dunkelwald Charms]] are the household charms a Deepwood mistress teaches her daughter in deep winter, from a broken bone to the price of taking from the wood.
 - [[lore-youngestson|The Youngest Son's Telling]] is a Skathwald hearth tale of a feud-payment carried over the river ice, and it teaches what a witnessed count is worth.
 
@@ -214,7 +214,7 @@ inland(addr) AS (
 ),
 tiered AS (
   SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
-         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         p.data.territorial_population.apparent AS people,
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
           WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,

@@ -151,7 +151,7 @@ What do the villages remember?
 
 ## Everything in Vedyara {#everything-in-vedyarargn}
 
-Use these lists to find places, peoples and governments linked to Vedyara. Follow a name to open its entry.
+[Polities](#vedyarargn-polities) · [Cultures and peoples](#vedyarargn-cultures) · [Regions](#vedyarargn-regions) · [Cities and towns](#vedyarargn-towns) · [Villages](#vedyarargn-villages) · [Sites and features](#vedyarargn-sites) · [Organizations and lineages](#vedyarargn-groups) · [People](#vedyarargn-people)
 
 ### Polities {#vedyarargn-polities}
 
@@ -208,7 +208,7 @@ inland(addr) AS (
 ),
 tiered AS (
   SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
-         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         p.data.territorial_population.apparent AS people,
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
           WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,

@@ -34,7 +34,7 @@ Choose a local connection for each errand.
 - A rider waits for the Host's late pay. An unsown son has ridden out of his father's field. A man of the Muster has the Holders' leave to hire out for a season.
 - A monk's pupil copies the customary law. A lowland hall sends a younger child to a monastery to learn to read.
 
-A Charvad person stands outside the grades, as the unsown do. At a crossing it may call or recite if one of its bodies carries a knot of the turn. If it has a body to spare it can send one to the persons' assembly that answers the fields.
+A Charvad person stands outside the grades, as the unsown do. A body knotted at the last crossing lets the person recite the term's law. To [[lore-velanthclt#callers|call the count]] it needs one body with knots from both of the last two crossings. To speak in the persons' assembly that answers the fields it needs a spare body.
 
 ### Claims on the party
 
@@ -43,7 +43,7 @@ A Charvad person stands outside the grades, as the unsown do. At a crossing it m
 - The pay for the Khorad Host and the harvest pay for the Sevret Host need an escort across the grass to Banner Field, and the community the Soqritur hold wants someone to carry its protest to the gathering.
 - The villages of the bluff want the mill-wrights kept away from the Horse Oaks until the first sheaf is laid.
 - A Charvad person with four glider bodies counts wagons at the river gate of Zhitavesh. It hears its own voice from a caged skavel in a factor's window. It wants someone who can knock at a door.
-- The fields east of Zhitavesh cross at the stubble, and the only person that can call their count is Teshosvel, a person with four glider bodies whose oldest body carries the two knots of the last two crossings. The incoming Holders want the body kept alive until the stubble; the outgoing Holders would keep the land a year if it died.
+- The fields east of Zhitavesh cross at the stubble. Of all their callers, only [[being-teshosvel|Teshosvel]] carries a body knotted at both of the last two crossings. It is the oldest of four glider bodies. The incoming Holders want it kept alive until the stubble. If it dies, the Seated must agree on a count before the fields can cross. The outgoing Holders hope to keep the land another year.
 - A field on the eastern edge of the grain belt crosses this autumn, and on its open day no grade may call its Muster. On the same night the district's assembly of persons lies in its hollow to answer the new Holders, and the Seated stand surety for the field's men until the answer comes. They may not bear arms. [Sokena Svelovodich]{.name data-type="being/npc"} and the rest of the field's Seated want riders who belong to no sowing to keep the field's own boys off the ravine roads that night.
 - A river-prince's heir wants the half-burned fort at [Theodburg]{.name data-type="place/structure"} back with Varokh war-bands in it, and has begun to ask which village would send them.
 
@@ -72,6 +72,8 @@ The eight adventures run as these scenarios, in the order listed:
 A campaign among all of it covers the season from the late rain to the snow on the passes, when every prince must find his Hosts' pay and every Host weighs what its prince's promise is worth.
 
 The campaign frame is [[scenario-hrvstpy|The Harvest Pay]].
+
+**After the Gatehouse.** Run [[scenario-threewatchthd|The Three Watches at Theodburg]] only if the party secured a witnessed bargain to share the garrison. Use the food and command terms the party won. When the Grukar attack, can the two peoples hold the crossing until help arrives, or should they get the garrison and nearby families out?
 
 ### On the marsh
 

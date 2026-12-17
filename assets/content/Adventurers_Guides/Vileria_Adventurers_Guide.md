@@ -114,7 +114,7 @@ An eighteen-year-old noble officer outranks a fifty-year-old senior centurion. T
 
 ## The Thordimalon
 
-Under [[lore-kandrol|the Kandrol]], the Order's charter, only members may practice, research or teach arcane lore. A child with talent must be reported and enrolled. A student may never teach even a sister a single trick. [[affiliation-sekran|The Arcane Inquisition]] pursues unlicensed practitioners and tries recruitment first.
+Under [[lore-kandrol|the Kandrol]], the Order's charter, only members may practice, research or teach arcane lore. A child with talent must be reported and enrolled. A student may never teach even a sister a single trick. The [[affiliation-sekran|Arcane Inquisition]], the Sekran, pursues unlicensed practitioners and tries recruitment first.
 
 The chapter houses teach law and mathematics under the seal of the [[affiliation-panepistmm|Epistémion]]. In Orzara look for glow-lamps along the avenues. At [[place-palvar|the Grand Palace]] the [[place-magngndorery|Grand Orrery]] parades clockwork legionaries past the throne.
 
@@ -185,7 +185,7 @@ Which office can answer your question?
 - [[lore-vylarianclt|The Vilérian people]] for manners, patronage, and what a person owes
 - [[place-orzara|Orzara]] for the capital district by district, with [[place-arvon|the Inner City]] and [[affiliation-verdanorzara|the city's courts]]
 - [[doc-vylrnctznshp|Vilérian Citizenship]] and [[affiliation-vylrnmltry|the Vilérian Military]] for the citizen's bargain and the two tracks
-- [[affiliation-ordoarcanis|The Thordimalon]] for the monopoly, its ranks, and the Sekran
+- [[affiliation-ordoarcanis|The Thordimalon]] for the monopoly, its ranks and the [[affiliation-sekran|Sekran (Arcane Inquisition)]]
 - [[place-vylariargn|The Viléria Region]] for the land, the roads, and the Kervaron Spine
 - [[skill-vylarilng|Vilari]], [[lore-vylrncrncy|the currency]], and [[affiliation-arldnpnthn|the Aureldian Pantheon]] for the systems a campaign touches most
 
@@ -250,7 +250,7 @@ inland(addr) AS (
 ),
 tiered AS (
   SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
-         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         p.data.territorial_population.apparent AS people,
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
           WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
