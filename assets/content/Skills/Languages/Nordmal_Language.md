@@ -6287,6 +6287,7 @@ data:
     - {name: rilthheim, tongue: nordmal, kind: place}
     - {name: thrulvira, tongue: nordmal, kind: given}
     - {name: tvarnmark, tongue: nordmal, kind: place}
+    - {name: nordlands, tongue: nordmal, kind: place}
   retired:
     - {form: domsey, instead: domsei, why: closing y is not a spelling}
     - {form: nulthey, instead: nulthei, why: closing y is not a spelling}

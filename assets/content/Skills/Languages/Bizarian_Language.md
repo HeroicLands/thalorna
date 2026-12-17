@@ -3447,6 +3447,21 @@ data:
     - {name: Trianthion, tongue: byzarian, kind: place}
     - {name: Ghimaráhr, tongue: byzarian, kind: given}
     - {name: Bizarian, tongue: byzarian, kind: people}
+    - {name: Alikos, tongue: byzarian, kind: given}
+    - {name: Bazia, tongue: byzarian, kind: given}
+    - {name: Samarina, tongue: byzarian, kind: given, built: [samar-, -ína]}
+    - {name: Kitvarion, tongue: byzarian, kind: given, built: [kitvar, -ion]}
+    - {name: Vaskan, tongue: byzarian, kind: given}
+    - {name: Bridutis, tongue: byzarian, kind: byname}
+    - {name: Lokios, tongue: byzarian, kind: byname}
+    - {name: Oreinikot, tongue: byzarian, kind: byname, built: [orein-, -íkot]}
+    - {name: Rores, tongue: byzarian, kind: byname}
+    - {name: Bizaris, tongue: byzarian, kind: place}
+    - {name: Krisamar, tongue: byzarian, kind: place}
+    - {name: Kostaros, tongue: byzarian, kind: place}
+    - {name: Nikhtion, tongue: byzarian, kind: place, built: [nikht-, -ion]}
+    - {name: Selímara, tongue: byzarian, kind: place}
+    - {name: Veridon, tongue: byzarian, kind: place}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

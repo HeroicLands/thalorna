@@ -964,6 +964,11 @@ data:
     - {name: Tázitha, tongue: bethuan, kind: given}
     - {name: Bethuan, tongue: bethuan, kind: people}
     - {name: Argirira, tongue: bethuan, kind: given}
+    - {name: Amithena, tongue: bethuan, kind: given}
+    - {name: Ibinetha, tongue: bethuan, kind: given}
+    - {name: Júbenos, tongue: bethuan, kind: given}
+    - {name: Rísakos, tongue: bethuan, kind: given}
+    - {name: Aselia, tongue: bethuan, kind: given}
   retired:
     - {form: Lonkhai, instead: Lorkhai, why: an Earth word}
     - {form: Lonkhissa, instead: Lorkhissa, why: the officer of a retired name}

@@ -7310,6 +7310,7 @@ data:
     - {name: Muwojai, tongue: jurthati, kind: byname}
     - {name: Shuiwojai, tongue: jurthati, kind: byname}
     - {name: Wojai, tongue: jurthati, kind: byname}
+    - {name: Weileng, tongue: kept, kind: given, built: [wei, leng]}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

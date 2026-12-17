@@ -10549,6 +10549,7 @@ data:
     - {name: varkalenis, tongue: vylari, kind: byname}
     - {name: vendaren, tongue: vylari, kind: byname}
     - {name: zarmelas, tongue: vylari, kind: given}
+    - {name: viléria, tongue: vylari, kind: place}
   retired:
     - {form: Campus Vylaris, instead: Vilarpolthamis, why: an Earth phrase for the city commons}
     - {form: Viridarium, instead: Velmiros, why: an Earth word for the city green}
