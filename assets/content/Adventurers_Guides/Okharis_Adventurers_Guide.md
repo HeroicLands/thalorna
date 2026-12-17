@@ -3,32 +3,30 @@ shortcode: okharisadvguide
 name: {full: Okharis Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "A stranger at the cattle fold, the clans’ rights to seasonal grass and the festivals of the three temple-cities of Okharis."
+description: "A herder counts the cattle lost in a raid. Meet the farming and herding clans at the festivals of the three temple-cities of Okharis."
 tags: []
 data: {packFolder: adventurersguides, culture: okharinclt}
 ---
 
-> The girl held the bowl out a second time. The stranger shook his head. He had a skin of his own, he said, and he had filled it at the ford.
+> The raid came out of the hills an hour before dawn, while the cattle were still lying down.
 >
-> She wished her mother would come and help. All the way down to the gate she had been telling herself to walk slowly. She could carry a bowl full to the lip without spilling a drop. Nobody had told her what to do if he wouldn't drink.
+> Nobody saw the riders until the herd moved. A bellow rose from the far end of the pasture. Then the whole dark mass of the herd got to its feet together, and the ground began to shake. A score of small horses came out of the gully with torches and hide shields and drove the animals east at a gallop.
 >
-> “Have you come to see my father?”
+> The herders ran out of their reed huts with spears and ox-goads, their foreheads still gray with ash from the night fire. A boy of twelve threw himself across the lead heifer's neck and was dragged forty yards before he let go.
 >
-> He had. His people were bringing their cattle up from the east. The grass was gone along the river. He wanted to ask for a little of theirs.
+> An old woman in a calfskin cloak stood at the pasture gate and did not move. The animals poured past her on both sides. Her lips moved. Her son shouted at her to get clear, and she counted on, past a hundred, past two hundred, past the red bull with the broken horn, until the last of them went by at a trot, a lame cow, trying to keep up.
 >
-> “Well,” she said, “would you like to ask him as a stranger or a guest?”
+> Then there was only dust. It hung red-gold in the new light and drifted east.
 >
-> He took the bowl in both hands. He drank the cold sour milk down to the last of the thick cream.
+> "Three hundred and eleven," the old woman said, once, aloud.
 >
-> “As a guest,” he said.
->
-> Now she could take him to her father. She knew what her father would say about the grass.
+> The trail ran straight into the morning, wide as a road and trampled flat, with the dung steaming in it. A child could have followed it. Three men were already saddling, and the boy who had held the heifer's neck was running to take the fourth horse.
 
-_From [[lore-guestprice|The Guest-Price]] and [[lore-okharinclt|the customs of the Okhariks]]._
+_From [[lore-okharinclt|The Okharin]] and [[affiliation-okharis|Okharis]]._
 
-Drink at the fold gate and the household owes you hospitality. Rights to the grass rest with a much wider circle of kin. **A clan that gives up a valley for one season has surrendered its right to that season for good.** You can be generous to a hungry guest and have good reason to keep his herd out.
+The old woman knows what her family has lost down to the last cow. In the grazing country of [[affiliation-okharis|Okharis]], wealth walks. **You count a family's fortune in animals, and you settle a feud in cattle too.** The people who ride after a stolen herd need to know what to bring home.
 
-In eastern [[affiliation-okharis|Okharis]], cattle move between seasonal pastures. In the rainy west your family might have fished and grown barley beside the same village for generations. At festival time the roads fill with people from both ends of the kingdom.
+In the east, cattle move between seasonal pastures. In the rainy west your family might have fished and grown barley beside the same village for generations. At festival time the roads fill with people from both ends of the kingdom.
 
 ## A Character from Here {#a-character-from-here}
 
@@ -68,6 +66,8 @@ Find [a greeting and a bed](#before-you-go), [common words](#glossary) or [a par
 Count the cows in plain sight. Everyone who passes knows roughly how rich you are and exactly what it cost you to feed so many guests. Keep quiet about the calves you expect. Counting an unborn child or an unripe harvest in public insults the spirit of fertility.
 
 Much of a herder's day goes on the count, the milking, the move and a patch of sorghum. There are family stories to hear while you work. Among the Tálumeng, carrying milk to a stranger earns you a particular one. [[lore-guestprice|The Guest-Price]] tells how much a misunderstanding at the gate cost a whole lineage.
+
+Drink the soured milk at the fold gate and the household owes you hospitality. Rights to the grass rest with a much wider circle of kin. A clan that gives up a valley for one season has surrendered its right to that season for good. You can feed a hungry guest and have good reason to keep his herd out.
 
 The festival gives you a chance to admire someone else's horses, find a marriage partner or complain about the cities. There's plenty to argue over. Under the Three-Flame Settlement the clans supply cattle, wool, leather and fighting men. The cities keep the temples, make the metalwork and handle foreign trade.
 

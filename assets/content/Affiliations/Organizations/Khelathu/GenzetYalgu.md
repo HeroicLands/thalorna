@@ -55,7 +55,7 @@ A newcomer who wants to know whether the court has taken an interest should watc
 
 ## The Order Now {#present}
 
-The Court of the Nine Moons is a body within the imperial court at [[place-galezkara|Galezkara]], and it keeps its business out of the [[lore-garauu|Gar-Au]]'s hearing. Its members trade influence, information and favor among themselves, and nothing else changes hands. Its intrigues reach the provinces and the temples, so an outcome in a governor's seat or a high priest's renewal can owe something to a decision that was never announced. The body claims no credit and answers no questions about itself, and what is said of it is told in low voices.
+The Court of the Nine Moons is a body within the imperial court at [[place-galezkara|Galezkara]], and it keeps its business out of the [[lore-garauu|Gar-Au]]'s hearing. What is said of it is told in low voices.
 
 ## See Also {#see-also}
 

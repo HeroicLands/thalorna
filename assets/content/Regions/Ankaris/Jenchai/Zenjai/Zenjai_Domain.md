@@ -3,7 +3,7 @@ shortcode: zenjaidmn
 name: {full: Zenjai Domain, en: [House Zenjai], demonym: Zenjaizu}
 type: affiliation
 subType: polity
-description: "The domain of House Zenjai—Zenjai in the cold north, with one harvest a year, horse pastures and a northern levy, held from Buiwu by an independent lord whom both blocs are trying to feed into alliance."
+description: "The domain of House Zenjai: Zenjai in the cold north, with one harvest a year, horse pastures and a northern levy, held from Buiwu by an independent lord whom both blocs are trying to feed into alliance."
 tags: [polity, Jenchai, domain]
 data:
   icon: null
@@ -55,8 +55,75 @@ data:
   seat: buiwu
   population: {actual: 52000}
   territorial_population: {actual: 52000}
+  settlementMode: full
+  unit: mountain
   settlements:
+    - settlement: Gouwu
+      shortcode: gouwu
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: palisade
+      stronghold: keep
+      holder: "Jaju Hozo, who has no heir"
+      population: {actual: 620}
+      market: local
+      notes: "Stone Hall. Keep of a Shwizhwo above the terraces. Barley and late rice. Head of a district assessed at 5,500 bales."
+      lat: null
+      long: null
+      tributeTo: buiwu
+      estates: 9
+      ruralPop: 6400
+    - settlement: Henwu
+      shortcode: henwu
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: palisade
+      stronghold: keep
+      holder: "Maiju Zija, who is lame"
+      population: {actual: 540}
+      market: local
+      notes: "Tiger Hall. Keep of a Shwizhwo on the shoulder road south, where the carts are counted. Charcoal and carting. Head of a district assessed at 4,810 bales."
+      lat: null
+      long: null
+      tributeTo: buiwu
+      estates: 8
+      ruralPop: 5600
+    - settlement: Kanwu
+      shortcode: kanwu
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: palisade
+      stronghold: keep
+      holder: "Weiju Doja, who is quick to anger"
+      population: {actual: 700}
+      market: local
+      notes: "Wide Hall. Keep of a Shwizhwo over the broad upland. Barley and horses. Head of a district assessed at 6,340 bales."
+      lat: null
+      long: null
+      tributeTo: buiwu
+      estates: 11
+      ruralPop: 7400
+    - settlement: Jouwu
+      shortcode: jouwu
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: palisade
+      stronghold: keep
+      holder: "Besheju Henzo, who has a failing chest"
+      population: {actual: 450}
+      market: local
+      notes: "Yellow Hall. Keep of a Shwizhwo on the north shore, nearest the levy's winter watch. Fishing and salt fish. Head of a district assessed at 4,420 bales."
+      lat: null
+      long: null
+      tributeTo: buiwu
+      estates: 7
+      ruralPop: 5200
     - settlement: Chonu
+      shortcode: chonu
       polity: affiliation-zenjaidmn
       location: place-zenjai
       type: village
@@ -66,7 +133,13 @@ data:
       population: {actual: 240}
       market: local
       notes: "Winter Terraces. Court estate. Barley and late rice. Head village of a district assessed at 900 bales."
+      lat: null
+      long: null
+      tributeTo: buiwu
+      estates: 4
+      ruralPop: 960
     - settlement: Buimu
+      shortcode: buimu
       polity: affiliation-zenjaidmn
       location: place-zenjai
       type: village
@@ -76,7 +149,13 @@ data:
       population: {actual: 160}
       market: local
       notes: "White Wood. Demesne. Timber and charcoal. Head village of a district assessed at 600 bales."
+      lat: null
+      long: null
+      tributeTo: buiwu
+      estates: 3
+      ruralPop: 620
     - settlement: Maidu
+      shortcode: maidu
       polity: affiliation-zenjaidmn
       location: place-zenjai
       type: village
@@ -86,6 +165,203 @@ data:
       population: {actual: 190}
       market: local
       notes: "Horse Road. Fief. Horse pastures. Head village of a district assessed at 700 bales."
+      lat: null
+      long: null
+      tributeTo: buiwu
+      estates: 3
+      ruralPop: 720
+    - settlement: Hodu
+      shortcode: hodu
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: none
+      stronghold: fortified manor
+      holder: "Jaju Weja, who is young and untried"
+      population: {actual: 380}
+      market: local
+      notes: "Fire Road. Fief of a retainer, a fortified manor on the road under the mountain. Barley and charcoal. Head of a district assessed at 2,570 bales."
+      lat: null
+      long: null
+      tributeTo: gouwu
+      estates: 4
+      ruralPop: 2900
+    - settlement: Zenmu
+      shortcode: zenmu
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Woju Roja, who hoards his share"
+      population: {actual: 290}
+      market: subsistence
+      notes: "Snow Wood. Fief of a retainer. Timber and charcoal. Head of a district assessed at 1,870 bales."
+      lat: null
+      long: null
+      tributeTo: gouwu
+      estates: 3
+      ruralPop: 2100
+    - settlement: Gunu
+      shortcode: gunu
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: none
+      stronghold: fortified manor
+      holder: "Weiju Buija, who is behind on his share"
+      population: {actual: 450}
+      market: local
+      notes: "Hundred Terraces. Fief of a retainer, a fortified manor. Barley and late rice. Head of a district assessed at 3,010 bales."
+      lat: null
+      long: null
+      tributeTo: henwu
+      estates: 5
+      ruralPop: 3400
+    - settlement: Tsuidu
+      shortcode: tsuidu
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Besheju Fuzo, who is devout"
+      population: {actual: 330}
+      market: subsistence
+      notes: "Iron Road. Fief of a retainer. Charcoal and carting. Head of a district assessed at 2,140 bales."
+      lat: null
+      long: null
+      tributeTo: kanwu
+      estates: 3
+      ruralPop: 2400
+    - settlement: Jannu
+      shortcode: jannu
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Maiju Hoja, who keeps more horses than his fief feeds"
+      population: {actual: 260}
+      market: subsistence
+      notes: "Brown Terraces. Fief of a retainer. Horses and barley. Head of a district assessed at 1,690 bales."
+      lat: null
+      long: null
+      tributeTo: kanwu
+      estates: 3
+      ruralPop: 1900
+    - settlement: Fouju
+      shortcode: fouju
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "Weja, a Tanchei of the summit shrine, who is nearly blind"
+      population: {actual: 780}
+      market: local
+      notes: "Hot Spring. Shrine estate. Barley and the spring's pilgrims. Assessed at 610 bales."
+      lat: null
+      long: null
+      tributeTo: null
+    - settlement: Zendu
+      shortcode: zendu
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The holder of Zenmu"
+      population: {actual: 410}
+      market: subsistence
+      notes: "Snow Road. Village of Zenmu. Timber and charcoal. Assessed at 320 bales."
+      lat: null
+      long: null
+      tributeTo: zenmu
+    - settlement: Kinodu
+      shortcode: kinodu
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The holder of Gunu"
+      population: {actual: 270}
+      market: subsistence
+      notes: "Narrow Road. Village of Gunu. Barley. Assessed at 210 bales."
+      lat: null
+      long: null
+      tributeTo: gunu
+    - settlement: Nimu
+      shortcode: nimu
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The holder of Gunu"
+      population: {actual: 560}
+      market: subsistence
+      notes: "Willow Wood. Village of Gunu. Barley and withies. Assessed at 440 bales."
+      lat: null
+      long: null
+      tributeTo: gunu
+    - settlement: Yunu
+      shortcode: yunu
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The holder of Jannu"
+      population: {actual: 880}
+      market: local
+      notes: "Moon Terraces. Village of Jannu. Barley and late rice. Assessed at 690 bales."
+      lat: null
+      long: null
+      tributeTo: jannu
+    - settlement: Fiwo
+      shortcode: fiwo
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The holder of Jouwu"
+      population: {actual: 520}
+      market: subsistence
+      notes: "Cold Sea. Village of Jouwu. Fishing. Assessed at 410 bales."
+      lat: null
+      long: null
+      tributeTo: jouwu
+    - settlement: Kuiwo
+      shortcode: kuiwo
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The holder of Jouwu"
+      population: {actual: 640}
+      market: subsistence
+      notes: "Gray Sea. Village of Jouwu. Fishing and salt fish. Assessed at 500 bales."
+      lat: null
+      long: null
+      tributeTo: jouwu
+    - settlement: Zaiwo
+      shortcode: zaiwo
+      polity: affiliation-zenjaidmn
+      location: place-zenjai
+      type: village
+      fortification: none
+      stronghold: null
+      holder: "The holder of Jouwu"
+      population: {actual: 340}
+      market: subsistence
+      notes: "Crane Sea. Village of Jouwu. Fishing. Assessed at 270 bales."
+      lat: null
+      long: null
+      tributeTo: jouwu
   economy: []
   lore: [humanflk]
   parents: [jenchaiempr]

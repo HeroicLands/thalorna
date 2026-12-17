@@ -60,7 +60,7 @@ So when you commission a piece, say plainly whether you want the certificate or 
 
 ## The Order Now {#present}
 
-Members of the line work inside their own guilds across [[place-aukhelathrgq|Au'Khelathu]] and carry the family name into every guild hall they enter. The master keeps the line's techniques and answers for the work done under the name. In a season of commissions a member holds each piece to a standard above the guild's minimum, and a buyer who asks for Let'Gerau work pays for that difference. The line is a family, and it stays within the guilds its members belong to.
+In a season of commissions a member holds each piece to a standard above the guild's minimum, and a buyer who asks for Let'Gerau work pays for that difference. The line is a family, and it stays within the guilds its members belong to.
 
 ## See Also {#see-also}
 

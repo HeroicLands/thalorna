@@ -58,7 +58,7 @@ The party reaches the last burned farm at dusk. Read or paraphrase:
 
 **Purpose.** Show the lake's danger, and the safe way across.
 
-**Situation.** The gray ice at the shore is safe. Past a ring of bone-cairns it turns black, and the black is cold in a way the weather does not explain. Stars are few in the sky over it. A track of pale ice leads toward the center, marked by cairns of knucklebones.
+**Situation.** The gray ice at the shore is safe. Past a ring of bone-cairns it turns black, and the black is cold in a way the weather does not explain.
 
 **NPCs and threats.** The ice is the guardian. It takes the heat out of a person who walks on the black, a little at a time, so that the cold arrives as a kind of peace. The **Ginnborn**, [[being-damut|Damut]] of the black ice, stand on the ice at intervals, their limbs ice, their faces still those of the people they were. They do not hunt. They stand until a living thing comes within reach and then they move, fast.
 

@@ -3,36 +3,30 @@ shortcode: khazrynadvguide
 name: {full: Khazrin Desert Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "One last camel delays a caravan at a change of riders. Find the right well, make a home on the steppe or take the long road to Tantsou."
+description: "One skin of water leaves a caravan in debt. Find the right well, make a home on the steppe or take the long road to Tantsou."
 tags: []
 data: {packFolder: adventurersguides, culture: sowidesclt}
 ---
 
-> At the well the two riders counted the camels together. Each time they came to ninety, the man who had brought them across the grass shook his head.
+> The boy had filled one skin.
 >
-> "I took ninety-one."
+> The caravan had reached the spring at dusk with the camels groaning and the water-skins flat. The master had looked at the pole by the pool, a horse skull lashed to its top, and said they would go on at dawn. The boy was fourteen and thirsty. He went down while the master's back was turned and filled a skin at the stone. A camel grazed the edge of the pool, and the water lay flat and clear under the pole.
 >
-> The new rider held out a hand for the clay token. The first rider closed his fist around it.
+> The riders came over the ridge at dawn, while the string knelt to be loaded, a dozen of them, from three sides at once. They did not shout. They walked their horses down and sat in a ring around the camp until the master came out of his tent with his tokens in his hand. None was cut with the sign of this tribe.
 >
-> "Keep the price of the beast," said the caravan master. "Keep twice the price. I want my people on the road before it gets hot."
+> A gray-haired rider on a dun mare did the counting. She counted one full skin. She counted the camels, and looked a long time at the one with mud on its lips. Then she named a price in silver. The master named another. They went back and forth three times in flat voices.
 >
-> "You can go home short a camel," the rider said. "I can't."
+> "And one to stay," the rider said, "until the rest is paid."
 >
-> Far back along the track a boy stood on his saddle and waved both arms. A camel came over the rise behind him, trailing its leading rope. No load. No pack saddle.
+> The master looked along his men. He looked at the boy.
 >
-> The first rider dropped the token into the waiting palm.
->
-> "Ninety-one."
->
-> The master stood on the rim of the trough to see farther down the track.
->
-> "Where's the silver?"
+> The caravan left by the east track. The boy sat by the skull-pole with his hands on his knees. The camel with the muddy lips stood beside him.
 
-_From [[lore-celestialroad|The Celestial Road]] and the exchange of riders at [[place-yemokwell|Yemok]]._
+_From [[lore-ownedoasis|The Owned Oasis]] and [[lore-sowidesclt|The Sovidur]]._
 
-A rider who loses a caravan can't go home. You answer for the travelers with your life until you hand them to the next tribe in front of witnesses. If people of your own tribe rob them, your tribe owes them restitution. If outsiders do it in your territory, your tribe takes up the feud.
+The horse skull marks a tribe's water. Once you fill even one skin without leave, the owners can hold one of your party until you pay. **A passage token buys water only at the wells it names.** If you need a drink anywhere else, ask first.
 
-The [[lore-sowidesclt|Sovidur]] herd sheep and goats in the [[place-khzryndsrtrgn|Khazrin Desert Region]]. Each tribe owns the wells on its stretch of road. **After a few days' ride you reach another tribe and buy passage again.** A full crossing involves about thirty-five such bargains.
+The [[lore-sowidesclt|Sovidur]] herd sheep and goats in the [[place-khzryndsrtrgn|Khazrin Desert Region]]. Each tribe owns the wells on its stretch of road. After a few days' ride you reach another tribe and buy passage again. A full crossing involves about thirty-five such bargains.
 
 ## A Character from Here {#a-character-from-here}
 
@@ -120,6 +114,8 @@ Use dovaq when asking for the chief. Give your own name and say whose salt you'v
 ### On the road
 
 A passage buys water at named wells, a sovid (rider) and the tribe's protection. Stay on the track. Keep armed people on it too. No hunting or drawing water elsewhere. At a change of riders the outgoing rider must show a _qibud_, a cord or clay token with the tribe's sign. The next tribe owes you nothing until then.
+
+At [[place-yemokwell|Yemok]] the riders change in front of witnesses. As a rider you answer for your travelers with your life until you hand them over. If your own people rob them, your tribe owes restitution. If outsiders do it in your territory, your tribe takes up the feud.
 
 Keep watch even when you've paid. As a caravan master puts it in [[lore-roadnights|The Nights of the Road]], "It did not buy safety. Passage buys vengeance."
 

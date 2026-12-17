@@ -48,8 +48,6 @@ The village trades on to the east and the southwest: robes and hides to the Mapl
 
 ## History {#history}
 
-The Corn Hoe came to the village after the Winter of the Ditch, when the bands burned a village of their own people downstream. The ruins of the Burned Village lie half a day's walk below the ford, its ditch still visible in the grass, and Tanshe Yawa deepened its own ditch and doubled its palisade the spring after. The hoe's keeping is the reason the village is first among the villages, and the village keeps its palisade in repair.
-
 The bundle lodge at the center of the village keeps the oldest bundle on the river, and its keeper, Kohanipo, has kept the bundle and the Corn Hoe for thirty winters. The lodges belong to the women who raised them. Each autumn the hunting bands come in off the grass to wait for the Corn Hoe and trade meat and robes for corn, and the bargaining is the same every year.
 
 ## See Also {#see-also}

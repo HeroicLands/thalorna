@@ -386,7 +386,7 @@ Creativity
 
 :::secret
 
-- **Under the overhang.** A braced spear-line under an overhang, where it cannot stoop, is the one thing that turns it. Nobody stands and fights it in the open.
+- **Under the overhang.** Nobody stands and fights it in the open.
 - **Before the thermals.** It hunts by day, when the thermals are strongest. The guides cross an open saddle at dawn, close together and fast, with the mules' loads lashed to be cut free.
 - **The sting.** Once a man is stung it follows him, because the venom kills in minutes and it knows that. It makes pass after pass meant to wound and not to close.
 - **Smoke.** A roost is smoked out by fires lit under the cliff at night, when the wind is right. On the ground it fights only when starving or defending its young, and then it has nothing to lose.

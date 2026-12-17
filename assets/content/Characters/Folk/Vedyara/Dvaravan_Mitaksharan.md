@@ -425,7 +425,7 @@ Dvaravan holds the office of **Doorkeeper** in [[affiliation-twilighths|The Twil
 
 ## Background
 
-Dvaravan came to the Twilight House at [[place-sandyagrha|Sandyagrha]] as a gate-boy and has kept its door since he was a young man. He knows every client's face and admits no servant behind him.
+Dvaravan came to the Twilight House at [[place-sandyagrha|Sandyagrha]] as a gate-boy and has kept its door since he was a young man.
 
 The House sells what it hears, and the door is the only place a visitor is seen before the House has chosen what to say. He has watched a client withdraw and a stranger linger.
 

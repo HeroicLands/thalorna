@@ -46,7 +46,7 @@ Kodujibun is the Keeper of the Feud of the [[affiliation-qbdrtrb|Qibudur]] and a
 
 ### Personality
 
-Kodujibun is easy-mannered and well-dressed for a rider, with a silver ring on each hand and a tally-stick in his sleeve. He prefers a debt repaid in news.
+He prefers a debt repaid in news.
 
 ### Motivation
 

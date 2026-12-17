@@ -7028,7 +7028,7 @@ Nyáluban is a tongue of the Nyáluban (isolate) family. Fluency measures how mu
 
 ## Overview
 
-Nyáluban is the principal language of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]], a confederation of communities occupying the southern reaches of the [[place-xerathia|Zerathia]] continent. Spoken by an estimated 2-3 million people across dispersed communities, Nyáluban is an oral language with no writing tradition of its own, transmitted through memory, song, and ceremonial recitation rather than through written texts. This linguistic orientation reflects a cultural emphasis on the spoken word, memory, and communal participation in the creation and preservation of knowledge.
+Nyáluban is the principal language of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]], a confederation of communities occupying the southern reaches of the [[place-xerathia|Zerathia]] continent. Spoken by an estimated 2-3 million people across dispersed communities, Nyáluban is an oral language with no writing tradition of its own, transmitted through memory, song, and ceremonial recitation rather than through written texts. The Nyáluban keep their knowledge in speech, memory and communal recitation.
 
 Nyáluban can be drummed as well as spoken: its drum and tone signals carry complex messages over long distances across the savanna and through forested regions. The drum speech, the tonal phonology and a rich metaphorical vocabulary together set Nyáluban apart among the world's languages.
 
@@ -7098,7 +7098,7 @@ Nyáluban distinguishes five vowels:
 
 Nyáluban speakers distinguish pitch levels and rising and falling contours in speech. This is part of the language within the world, including its drum register. The common spelling gives an accessible spoken approximation for readers; the descriptions below do not add pronunciation marks to words.
 
-Pitch is numbered on a five-step scale, 1 the lowest register and 5 the highest—the notation Thaloran scribes use when transcribing drum-speech.
+Pitch is numbered on a five-step scale, 1 the lowest register and 5 the highest; this is the notation Thaloran scribes use when transcribing drum-speech.
 
 High Tone (5)
 : A high, level pitch
@@ -7424,7 +7424,7 @@ Trade Pidgins
 : Nyáluban has been a substrate language in the development of maritime pidgins; some influence is visible in coastal dialects
 
 Distant Relationships
-: Some scholars propose ancient connections to languages of the far south or east, but evidence is minimal
+: Nyáluban may have ancient connections to languages of the far south or east, but the evidence is minimal
 
 ## Naming Traditions
 

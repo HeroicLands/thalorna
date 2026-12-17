@@ -3,10 +3,30 @@ shortcode: hvarnadvguide
 name: {full: Hvarn Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to the Hvarn—the drovers who keep the two eastern crossings of the Grazian wall, winter under one roof, and go down for their dead.
+description: A short player and GM introduction to the Hvarn, the drovers who keep the two eastern crossings of the Grazian wall, winter under one roof, and go down for their dead.
 tags: [draft]
 data: {packFolder: adventurersguides, culture: hvarnclt}
 ---
+
+> Forty people stood on one rope in the snow at the lip of the gorge, each with both hands on it.
+>
+> The bone-bringer went down on the end. The people at the rim could hear him in the cold shaded air: boots on rock, the creak of the line, then a long silence. Nobody spoke. A girl of about ten held the rope between her mother and a man old enough to be her grandfather, her lips moving. She was saying the saying at the rope, to herself, for something to say.
+>
+> At the bottom of the gorge the man they had come for lay under the lip of a ledge with snow in his beard. He had gone down in the autumn with a party. The hearth that had lost him had had no road since.
+>
+> The bone-bringer did not touch him. He stood up in the blue shadow and called the place aloud, up the wall, before he did anything else. He named the shelf, the bend, the wide place and the drop beneath the second ledge. The rim called it back. Then every voice on the rope said it again, one after another down the line, until the place was held in forty mouths.
+>
+> Only then did he tie the body to the rope.
+>
+> "Who found him?" a woman called down. It was the widow's voice.
+>
+> "We," the bone-bringer said.
+>
+> They hauled together, hand over hand, and did not stop until he lay in the snow at the rim.
+
+_From [[lore-hvarnclt|the Hvarn]], [[lore-rollupshelf|The Roll of the Upper Shelf]] and [[lore-ropesayings|The Sayings at the Rope]]._
+
+The roll of the dead is recited in the long house at Nurvharn, and you climb to it in the blue hour after sunset, in the first hard frost.
 
 > You climb the last of the head-valley into [[place-nurvhrn|Nurvharn]] in the blue hour after sunset, with the first hard frost squeaking under your boots and your breath freezing in your scarf. There is no village to see, only a long low hump of turf, white with old snow, running across the valley floor like a sleeping animal. Smoke leaks from a dozen holes along its back. A door of bound planks opens and lets out heat, the smell of yak butter and wet wool, and a roar of voices. Inside, the long house runs away from you into firelit dimness: hearth after hearth along a packed-earth floor swept clean as a table, children asleep in heaps of hides, a girl working grease into a coil of rope, two old men bent over a broken pack-saddle, a woman stirring a pot and arguing with three people at once without looking up from it. Nobody here has a room of their own, and nobody seems to want one.
 >

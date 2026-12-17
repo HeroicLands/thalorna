@@ -46,7 +46,7 @@ Dunlun is the Guide and Water-Warden of the [[affiliation-kndrtrb|Kenodur]]. She
 
 ### Personality
 
-Dunlun is short, quick and carries a measuring-cord of knotted hide over one shoulder. She is short with hurry and patient with thirst.
+She is short with hurry and patient with thirst.
 
 ### Motivation
 

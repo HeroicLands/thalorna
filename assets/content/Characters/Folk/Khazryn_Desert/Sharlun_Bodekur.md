@@ -40,7 +40,7 @@ Sharlun Bodekur holds the office of Well-Cutter among the [[affiliation-bodekrtr
 
 ## Background
 
-She is a young rider who rides her clan's water once a year and recuts the clan's mark wherever another tribe has cut over it. She has been to Jibun twice, and both times the Guredur well-cutter had been there before her. She counts the strange riders she has seen at the well with him.
+She is a young rider. She counts the strange riders she has seen at the well with the Guredur well-cutter.
 
 ## Psyche
 

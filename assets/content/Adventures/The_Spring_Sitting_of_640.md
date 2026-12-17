@@ -90,7 +90,7 @@ The bodies
 | [[being-mirvirnlth\|Mirvir Nulthumak]]      | The census roll beyond question, because it is his                                                 | Totals that do not agree with the Customs Officer's, which he checks with him each spring             |
 | [[being-tvilgrlthr\|Tvilgorv Rultharuk]]    | Totals he can check with the Clerk each spring                                                     | Counting with tally-men whom both parties have bought                                                 |
 
-Both parties promise to lower the tonnage levy, and the houses that pay most of it want it lowest. The Harbormaster holds that it cannot fall while the squadrons sail.
+The Harbormaster holds that the tonnage levy cannot fall while the squadrons sail.
 
 ## The Arcs {#arcs}
 
@@ -123,7 +123,7 @@ Each stage fixes what the next stage can use. A hull counted at the census is th
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-- The hearing at the Sea-Law Hall goes on with the third chair unfilled until the two chosen arbitrators agree. If the syndicates pay, the Norodari buy hulls before the census. If the arbitrators find that the masters refused a pilot, the syndicates pay nothing and the Norodari come to the census three hulls short.
+- The hearing at the Sea-Law Hall goes on with the third chair unfilled until the two chosen arbitrators agree.
 - The tally-men count for both parties, and the Clerk enters the totals on the census roll the Harbormaster certifies at the spring sitting.
 - The Harbormaster has not said how she will count the winter hulls, and the census rule stays unwritten until the roll she certifies shows it.
 - At the spring sitting the Council elects a Harbormaster, and Hrundselda, who may not stand, leaves the office. The tonnage levy stays where the Council puts it, and she holds that it cannot be lowered while the squadrons sail.

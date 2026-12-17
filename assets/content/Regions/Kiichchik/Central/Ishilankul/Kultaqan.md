@@ -54,9 +54,7 @@ The present year is 4158 of the Fifth Age, Eleven Death, and the next [[lore-its
 
 ## History {#history}
 
-Kul'taq'an holds the place where the Itsani Pantheon teaches that the creator first breathed the world into being, and the Ts'ultel Ch'alish rises over it in nine tiers with a thread of warm vapor from a volcanic vent standing over its summit. The estates of the Sacred Foundation owe nothing to the city's lords. At every Living Flame the Presiding Ch'alish Tq'an of every city come to the city, each carrying a coal of his own city's new fire, and choose the Q'emul Tq'an for the next fifty-two years.
-
-The city grew around the vent at the [[place-tzomalchalix|Sacred Foundation]], where the faith teaches that the creator first breathed the world into being at the dawn of the First Age. Each Living Flame brings the Presiding Ch'alish Tq'an of every city here with a coal of their own city's new fire. The Q'emul Tq'an who sits now was chosen here at the flame of 590 AF for the fifty-two years of the round, and the choice comes again at the next flame ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
+The city grew around the vent at the [[place-tzomalchalix|Sacred Foundation]], where the faith teaches that the creator first breathed the world into being at the dawn of the First Age. The Q'emul Tq'an who sits now was chosen here at the flame of 590 AF for the fifty-two years of the round, and the choice comes again at the next flame ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
 
 ## See Also {#see-also}
 

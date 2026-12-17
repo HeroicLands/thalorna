@@ -67,11 +67,11 @@ sohl: {system: {commonSkills: []}}
 
 ## Douyo—The Lost Road
 
-In the Douyo cultus, [[lore-douyodty|Douyo]] is described as a corrupted spirit of [[affiliation-wodou|Wodou]]'s Bureau of Passage (Dou Sei), once a Waymark Spirit (Douzhi) tasked with maintaining the boundaries between classified regions. Its office was to see that travelers moving between places arrived at their intended destination—that the road from one classified space led to another classified space, and not into the gaps between.
+In the Douyo cultus, [[lore-douyodty|Douyo]] is described as a corrupted spirit of [[affiliation-wodou|Wodou]]'s Bureau of Passage (Dou Sei), once a Waymark Spirit (Douzhi) tasked with maintaining the boundaries between classified regions. Its office was to see that travelers moving between places arrived at their intended destination: that the road from one classified space led to another classified space, and not into the gaps between.
 
 At some point, Douyo is said to have begun _redirecting_. Travelers who should have arrived at a neighboring village found themselves in places that appeared on no map. Trade caravans vanished from well-traveled routes and reappeared weeks later in locations hundreds of leagues away, their members confused and unable to account for the days between. Pilgrims bound for holy sites arrived instead at the edges of the [[lore-infrnlrlms|Infernal Realms]], where things without proper classification whispered offers of assistance.
 
-The Bureau of Passage has never explained how one of its waymark spirits became corrupted. Most of the [[lore-tanchei|Tanchei]] hold that Douyo encountered something in the spaces between classified regions—something from the [Hwenlei]{.name data-type="lore/cosmology"} that offered it another map, whose roads connect _states of being_ and not places. Douyo is said to keep a network of passages entirely outside the celestial administration's jurisdiction: roads that lead from despair to madness, from grief to oblivion, from ambition to ruin, and that bring a traveler to the place he feared instead of the one he meant to reach.
+The Bureau of Passage has never explained how one of its waymark spirits became corrupted. Most of the [[lore-tanchei|Tanchei]] hold that Douyo encountered something in the spaces between classified regions: something from the [Hwenlei]{.name data-type="lore/cosmology"} that offered it another map, whose roads connect _states of being_ and not places. Douyo is said to keep a network of passages entirely outside the celestial administration's jurisdiction: roads that lead from despair to madness, from grief to oblivion, from ambition to ruin.
 
 ### Mortal Cultus: The Nwotsou Rwi
 

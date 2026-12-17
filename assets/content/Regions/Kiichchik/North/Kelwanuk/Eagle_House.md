@@ -89,7 +89,7 @@ The chief of the house that sits first holds the first seat (_kenwatukwa_): he s
 
 ## Quarrels and Debts {#present}
 
-The Eagle House is the house that must answer. The [[affiliation-bearhouse|Bear House]] of [[place-lamekis|Bear Beach]] has given two feasts in four years that the Eagle House has not matched and gives a third this winter. Its chief has already given away the season of one of its weirs, and his commoners have worked two summers at the weir and the rendering pits for the feast he gives this winter, and if he cannot answer, the next feast of the coast seats the Bear House first. The house of [[place-gwemlasis|Adze Beach]] sat first before the Eagle House climbed past it and sells the war canoes it once sold to the Eagle House to the Bear House now. The chief of [[place-malkisis|Orca Beach]] frees slaves at his feasts and calls each one a gift, and the Eagle House's guests have twice walked out before the blankets rather than accept one. The house keeps the coast's seat at the compact while it sits first, and its canoes go north each midsummer to the Ice-Edge People's Trading Shore for the ivory and furs that go into its feasts.
+The Eagle House is the house that must answer, and its Rivals are named above. The house keeps the coast's seat at the compact while it sits first, and its canoes go north each midsummer to the Ice-Edge People's Trading Shore for the ivory and furs that go into its feasts.
 
 ## See Also {#see-also}
 

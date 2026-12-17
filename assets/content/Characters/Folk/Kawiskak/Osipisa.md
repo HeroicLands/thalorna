@@ -97,7 +97,7 @@ A stranger's guardian
 
 ### Enemies
 
-- [[being-yahkinisa|Pawatinisa]]: The water-reader of the Loon band proposes that the whole lake hold a serving night for the strangers to see whether they have gone over. Osipisa holds that the serving night is for one of the people and that holding it for strangers names them mohkisk without a hearing, and the two are rivals in a quarrel the lake watches.
+- [[being-yahkinisa|Pawatinisa]]: The water-reader of the Loon band, and Osipisa's rival in the quarrel over the strangers' serving night, which the lake watches.
 
 ### Affiliations
 

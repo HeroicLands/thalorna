@@ -31,7 +31,7 @@ The [[affiliation-nalok|Nalok]] work in secret to widen the reach of [[lore-ginn
 
 ## Layers {#history}
 
-The howe is older than the kingdoms. Unthmil held the pass in [The Age of Halls]{.name data-type="lore/calendar"}, before there were kings, and fell holding it with his heir at his side. The dead were carried up the fell, the ship was dragged to the crown and the turf was raised over it with the war-band laid around the keel, and no one was left to drink the grave-ale. The cairns along the pass road mark the hall-lord's drott who fell in the pass, and the herders' share at [[lore-veturnetur|Veturnetur]] is the courtesy the people of the upper steads have kept to him since.
+The howe is older than the kingdoms. The cairns along the pass road mark the hall-lord's drott who fell in the pass, and the herders' share at [[lore-veturnetur|Veturnetur]] is the courtesy the people of the upper steads have kept to him since.
 
 ## What Is There Now {#present}
 
@@ -57,21 +57,19 @@ The mound is long rather than round, the shape of the ship under it. Three thing
 
 ## Reaching It
 
-From the farms below Horgsvangur the pass road climbs for two days. In summer the way is merely steep. In winter the road is ice, and the cairns are the only marks of it. The fell is visible from the second day and is a bare brown hump with a black post at one end. The toll-stones begin half a day below it.
+The climb on the pass road takes two days. In summer the way is merely steep. In winter the road is ice, and the cairns are the only marks of it. The fell is visible from the second day and is a bare brown hump with a black post at one end. The toll-stones begin half a day below it.
 
 ## Who Knows of It
 
-- **The herders of the upper steads** keep the door-seat share and will not climb the fell after dark. They do not call the hall-lord a danger. They call him a guest who has not left.
-- **The velvur of Horgsvangur** know the howe is wrong and have not moved against it. A wake on the fell is possible at Veturnetur and the leave for one is seldom given. A seeress who knows the fell is [[being-hrmrnhrnsdtr|Hrumrún Hrandisdottir]], who sits in the high seat of the altar-field's women and gives leave for a wake to the few she judges can bear what the dead ask.
-- **The [[affiliation-ravenguard|Raven Guard]]** of [[place-odholm|Odholm]] count the howe among the holy places the north must defend, and they cannot spare the warriors to do it.
-- **Traders on the pass road** pay a silver ring to the herders for guides who know which cairns to pass at noon.
+- **The herders of the upper steads** do not call the hall-lord a danger. They call him a guest who has not left.
+- **The velvur of Horgsvangur** include a seeress who knows the fell, [[being-hrmrnhrnsdtr|Hrumrún Hrandisdottir]]. She sits in the high seat of the altar-field's women and gives the leave for a wake, which is held on the fell at Veturnetur.
 
 ## Hooks {#hooks}
 
-- **The door-seat share.** At Veturnetur the herders set a share of the slaughter-meat in the nearest hall's door-seat and find it gone by morning. A party that spends the night in that hall watches the seat.
-- **Leave for a wake.** Hrumrún gives leave for a wake on the fell to the few she judges can bear what the dead ask. A party that wants to ask the hall-lord his question has to win her leave first.
+- **The door-seat share.** A party that spends the night in the nearest hall at Veturnetur watches the seat.
+- **Leave for a wake.** A party that wants to ask the hall-lord his question has to win Hrumrún's leave first.
 - **The black glass.** The glass in the prow-post is the gray-black of the ice at Dvilgvatan. A party sent to learn who climbed the fell follows the glass north.
-- **The noon guides.** Traders pay the herders a silver ring for guides who know which cairns to pass at noon. A party that cannot pay finds its own way up the toll-stones.
+- **The noon guides.** A party that cannot pay the herders for a guide finds its own way up the toll-stones.
 
 ## See Also {#see-also}
 

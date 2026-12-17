@@ -14,7 +14,7 @@ The Drowned Pyramid, Ch'al Ne', stands in the reed beds of [[place-deadwater|the
 
 ## History {#history}
 
-Each ring is a step as tall as a man, built of blocks bigger than any raft in the Dead Water could carry, and the face of every ring is carved with faces. The lower rings stand under the brown water and the top ring is dry. Nobody names who raised it. The temple on the top is a single round room whose floor is a disc of polished dark stone.
+Nobody names who raised it.
 
 ## The Rings
 
@@ -36,7 +36,7 @@ The temple holds nothing a party can carry. The flooded rings hold doorways, see
 
 ## Current Situation {#present}
 
-The beasts of the Dead Water bask on the sunny rings by day and slide into the water at dusk, so the rings and the temple are empty until the sun is well up. A party comes at dusk, poles in after the last beast is in the water, and climbs to the temple and leaves before the sun is on the rings. The temple holds nothing a party can carry, and the swarms that rise off the water at dusk do not enter it. Returners who have dived to the flooded doorways speak of black water and something that glints on the floor of the first room.
+The swarms that rise off the water at dusk do not enter the temple.
 
 ## See Also {#see-also}
 

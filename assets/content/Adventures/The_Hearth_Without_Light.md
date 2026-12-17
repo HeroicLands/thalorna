@@ -51,7 +51,7 @@ Read or paraphrase this as the party tops the rise at noon:
 
 **Purpose.** To show the wrongness of the place, to teach its daily rhythm and to put the cairn in the party's hands.
 
-**Situation.** A wall of dry-laid stone runs across the rise. The gate cairn has its flame-mark chiseled out and the stone beneath is black. Beyond lies the cattle-ground, a field of trodden ash with the pens in a ring at the far side, and in it stand cattle the color of banked hearth-ash. In the morning they stand in the herders' way. By afternoon they drift back toward the granary. At night they face it in rows, and nothing in the field moves.
+**Situation.** In the morning the cattle stand in the herders' way. By afternoon they drift back toward the granary. At night they face it in rows, and nothing in the field moves.
 
 **NPCs and threats.**
 

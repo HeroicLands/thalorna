@@ -274,7 +274,7 @@ data:
     - form: ez
       class: part
       field: Particles
-      gloss: of, toward—the linking particle, and the one a commoner's byname hangs on
+      gloss: of, toward; the linking particle, and the one a commoner's byname hangs on
       native: [{text: 𞭗, enc: khelzethuenc}]
       concept: [toward, to]
     - form: elu
@@ -292,7 +292,7 @@ data:
     - form: agu
       class: part
       field: Particles
-      gloss: shall—marking what is undertaken rather than what is done
+      gloss: shall, marking what is undertaken rather than what is done
       native: [{text: 𞯜𞮒, enc: khelzethuenc}]
     - form: gar-
       class: stem
@@ -342,7 +342,7 @@ data:
     - form: thaz
       class: stem
       field: Rank morphemes
-      gloss: of rank and extent—the ordinary word for great, and so the unpaused one
+      gloss: of rank and extent, the ordinary word for great, and so the unpaused one
       native: [{text: 𞰇, enc: khelzethuenc}]
     - form: lem'
       class: stem
@@ -8541,7 +8541,7 @@ particularly in nominal and verbal inflections.
 vowel.** It stands between a consonant and a vowel (`Weth'ur`, `Zu'gezaru`),
 between the parts of a compound (`Gar'loru`) and between two vowels (`Qe'aret`),
 and it gives a word a pause where a reader expects a consonant. That pause is what
-a sacred or lineage name has and an ordinary one lacks—`Qe'aret` and `Saq'aru`
+a sacred or lineage name has and an ordinary one lacks. `Qe'aret` and `Saq'aru`
 pause; `Mani` and `Dari` do not. A word that begins with a vowel carries no
 apostrophe.
 
@@ -8784,7 +8784,7 @@ Khelathi is an isolate with no widely accepted external relatives, and its origi
 
 ### Classical Period (Age of Monuments)
 
-The standardization of Classical Khelathi occurred during the early dynasties of the Khelathi Empire, roughly 2,300 years before present, under [Zab'Uzner]{.name data-type="being/npc"}, the fifth Gar-Au of the First House ([[lore-sacredhand|the Fixing of the Sacred Hand]]). The great temple inscriptions were composed then, the ritual languages were fixed in writing, and the scribal schools that still train scribes today were founded. The language of this period—frozen in written form—remains the prestige register.
+The standardization of Classical Khelathi occurred during the early dynasties of the Khelathi Empire, roughly 2,300 years before present, under [Zab'Uzner]{.name data-type="being/npc"}, the fifth Gar-Au of the First House ([[lore-sacredhand|the Fixing of the Sacred Hand]]). The great temple inscriptions were composed then, the ritual languages were fixed in writing, and the scribal schools that still train scribes today were founded. The language of this period, frozen in written form, remains the prestige register.
 
 ### Development of Qalezu
 
@@ -8889,13 +8889,13 @@ builds is what a reader meets. Seven carry a longer form beside the short one, a
 **the longer form is the one a house name takes**, since a house name ends in `-u`.
 
 ```sql
-SELECT '`' || form || '`' AS "Element", coalesce(array_to_string(list_transform(variants, x -> '`' || x || '`'), ', '), '—') AS "Longer form", sense AS "Sense"
+SELECT '`' || form || '`' AS "Element", coalesce(array_to_string(list_transform(variants, x -> '`' || x || '`'), ', '), '-') AS "Longer form", sense AS "Sense"
 FROM elements WHERE language = 'thalorna-note-skill-khelathlng' ORDER BY position
 ```
 
 The openings `An-`, `Am-`, `Re-`, `Wa-` and `Kh-` carry much of the language's
 character. They are phonology rather than lexicon, and they arrive through the
-high-frequency elements—`anlagh`, `amqel`, `reth`, `waz`, `wal`, `anleth`—
+high-frequency elements (`anlagh`, `amqel`, `reth`, `waz`, `wal`, `anleth`),
 rather than being chosen name by name.
 
 **`Re-` and `Re-` carry `reth`, the name.** The sun-lord's house-form is `Uqa`, so
@@ -9023,12 +9023,12 @@ keeps its own, so a retired form may stand in either.
 
 ```sql
 SELECT '`' || form || '`' AS "Retired",
-       coalesce(array_to_string(list_transform(instead, x -> '`' || x || '`'), ', '), '—') AS "Written instead",
+       coalesce(array_to_string(list_transform(instead, x -> '`' || x || '`'), ', '), '-') AS "Written instead",
        why AS "Why"
 FROM retired WHERE language = 'thalorna-note-skill-khelathlng' ORDER BY position
 ```
 
-## Naming Traditions
+## Naming Traditions {#naming-traditions}
 
 ### Cultural Significance
 
@@ -9084,7 +9084,7 @@ enters the given name, the temple account is kept under it, and
 [[lore-readingweigh|the Reading at the Weighing]] reads it out. A contract made out
 to a near name names nobody the archive holds.
 
-**It belongs to the people a tie binds**—kin, the household, neighbors, a master
+**It belongs to the people a tie binds**: kin, the household, neighbors, a master
 and the apprentice who lives under his roof. They are the people whose promises go
 unentered, and the near name goes unentered for the same reason. Between strangers
 it claims a tie that does not exist. A title always takes the given name:
@@ -9171,7 +9171,7 @@ whether the body is a trade, a household, a priesthood or a court.
 | _Zeghet'_ | a company that goes out                 | _Zeghet'nelgu_, the sacred hunt |
 
 **The linking word is elu.** It is the same element that links the halves of a
-clan name—_Uqa'el'leru_, the Uqa of Leru—standing free between a body and
+clan name (_Uqa'el'leru_, the Uqa of Leru), standing free between a body and
 whatever holds it. What follows elu is a realm, a city, a god or a house:
 _elu Au'khelathu_ for a body chartered across the Empire, _elu Galezkara_ for
 one that answers to a single city, _elu Reth'sa'ar_ for one attached to a
@@ -9235,7 +9235,7 @@ in reverse, which is how the trade tongues along the coast came by the words.
 
 ---
 
-## Name Lists
+## Name Lists {#name-lists}
 
 ### Male Given Names
 

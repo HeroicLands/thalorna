@@ -16,7 +16,7 @@ The gray is one body without a seam or a crack, swelling and hollowing in long, 
 
 ## History {#history}
 
-Nobody names who laid the Sill. The returners' accounts tell every party to find it, and every party that can find it walks on it, because it is the only sure footing in the ash. The death-walkers of Ts'uqil Ish'bal add a warning about it to their recitation the night before a party leaves the gate.
+Nobody names who laid the Sill.
 
 ## Walking It
 
@@ -32,7 +32,7 @@ The death-walkers of [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]], who r
 
 ## What Is There Now {#present}
 
-The returners' accounts tell every party to find the Sill, and every party that can find it walks on it, for ash will not lie on it and it is faintly warm through a boot. Footsteps make no sound on it, and its gray shows no scratch from axe, obsidian or fire. A factor of [[place-nepaxel|Ne' P'ashel]] holds a grant from the Q'aptelmah to whatever comes off it and pays by weight. The death-walkers of the gate warn each party to say nothing on the Sill that it would not want carried.
+Ash will not lie on the Sill, and footsteps make no sound on it. Its gray shows no scratch from axe, obsidian or fire.
 
 ## Hooks {#hooks}
 

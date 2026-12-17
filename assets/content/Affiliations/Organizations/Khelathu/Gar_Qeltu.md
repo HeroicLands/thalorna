@@ -3,7 +3,7 @@ shortcode: garqeltu
 name: {full: Gar-Qeltu}
 type: affiliation
 subType: lineage
-description: The pearl-divers' house, dissolved by the Gar-Au's word when its charter lapsed—the last major dissolution anyone can name, and the example every guild master is reminded of
+description: The pearl-divers' house, dissolved by the Gar-Au's word when its charter lapsed. It is the last major dissolution anyone can name, and the example every guild master is reminded of
 tags: [generated]
 data:
   culture: khelathiclt
@@ -60,7 +60,7 @@ A prudent master renews a charter well before its term runs out, and has the ren
 
 ## The Order Now {#present}
 
-The house holds no trade now. The [[lore-garauu|Gar-Au]]'s word dissolved it when its charter lapsed, and the pearl trade of [[place-aukhelathrgq|Au'Khelathu]] left its hands. What remains is the account of its end, which guild masters and clerks pass on: a charter is granted by one person and ends the same way. In every season of renewals the account is the reason a prudent master renews well before the term runs out.
+The house holds no trade now. What remains is the account of its end, which guild masters and clerks pass on: a charter is granted by one person and ends the same way. In every season of renewals the account is the reason a prudent master renews well before the term runs out.
 
 ## See Also {#see-also}
 

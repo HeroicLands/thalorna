@@ -445,8 +445,6 @@ sohl:
 
 Hrandrinna stands 5'7" tall with a light build. She has light fair skin, blonde hair, and brown eyes. She has an oval face, a small nose, a rounded chin, a wide mouth, light brows and rosy cheeks. She has a scar running down her right leg.
 
-Hrandrinna carries herself with an easy grace and the confidence of a craftswoman sure of her work.
-
 # Dossier {#dossier}
 
 ## Background
@@ -469,7 +467,7 @@ From her early twenties Hrandrinna was counted among the best thatchers in the K
 
 She never married, though she had several offers and at least two courtships that might have led to marriage. She kept to her work instead, and in time took on a few apprentices and assistants who work under her direction, so that she can take larger contracts and still hold them to her own standards.
 
-Her yard stands at [[place-hvalgvik|Hvalgvík]], where the bay lies calm behind its headland and the houses that shelter there are roofed with reed cut at the marsh's inner end. The scar on her leg never fully healed, and she walks with a slight limp that most people hardly notice and that she never forgets.
+Her yard stands at [[place-hvalgvik|Hvalgvík]], where the bay lies calm behind its headland and the houses that shelter there are roofed with reed cut at the marsh's inner end. The scar on her leg never fully healed, and she walks with a slight limp.
 
 ## Psyche
 
@@ -506,20 +504,20 @@ Independent Judgment
 
 ### Weaknesses
 
-Overcommitment
+Taking On Too Much
 : Hrandrinna's ambition and her difficulty refusing clients mean that she regularly takes on too much work, which brings exhaustion, mistakes and strain on her working partnerships. She sometimes accepts a job without time enough to plan or carry it out.
 
-Perfectionist Paralysis on Major Projects
+Fussing Over Large Commissions
 : On larger or more prestigious commissions Hrandrinna sometimes fixes on details and spends more time on refinements than they are worth.
 
-Physical Vulnerability
+Her Injured Leg
 : The injury to her right leg is stable, and a constant concern. Repeated strain, weight-bearing work and age all threaten the leg, and a serious new injury could end her work in the trade.
 
-Difficulty with Delegation and Team Management
+Trouble Trusting Her Workers
 : Though she has apprentices and assistants, Hrandrinna does not fully trust their work and often redoes parts of a job herself, which wastes the help she pays for. The waste frustrates her and her workers alike.
 
-Relationship Avoidance
-: Hrandrinna's independence has left her without close friends or family ties. It keeps her free in her work, and alone.
+Few Close Ties
+: Hrandrinna's independence has left her without close friends or family ties.
 
 ## Social
 
@@ -552,7 +550,7 @@ The Season Across the Water
 Dvilgthann's Roof
 : Dvilgthann the Conventional is badly hurt, and his family asks Hrandrinna to finish his contracts. Taking them means thatching in his old way over his own work, and possibly proving her methods in his name. His family wants the roofs done before they rot, and Dvilgthann wants no help from her.
 
-The Leg
+Her Injured Leg
 : The scar on her leg begins to hurt, and a healer tells her that her working life may be at risk if she keeps climbing. The season's contracts depend on her. She can hide the pain and keep working; handing the high roofs to her apprentices means telling them; stopping means letting her reputation rest on what she has built.
 
 The Apprentice Takes a Hall

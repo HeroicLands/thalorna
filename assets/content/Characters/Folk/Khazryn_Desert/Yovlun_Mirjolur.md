@@ -40,7 +40,7 @@ Yovlun Mirjolur holds the office of Salt-Master among the [[affiliation-mrjlrtrb
 
 ## Background
 
-She weighs every cutting of salt before it leaves the rim and tallies it against the horde's share. The younger horde has told no one else, and she keeps the tally of what it cuts.
+The younger horde has told no one else, and she keeps the tally of what it cuts.
 
 ## Psyche
 

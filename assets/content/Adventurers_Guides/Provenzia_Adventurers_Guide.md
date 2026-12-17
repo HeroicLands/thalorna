@@ -3,34 +3,30 @@ shortcode: provenziaadvguide
 name: {full: Provénzia Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "Making a morning call in Provénzia, finding a patron, crossing the Tarvénian frontier and recognizing the five kinds of blood-field."
+description: "A ribbon opens a path through a festival crowd. Find a patron, travel the Tarvénian frontier and recognize the five kinds of blood-field."
 tags: []
 data: {packFolder: adventurersguides, culture: provenzianclt}
 ---
 
-> The painter had finished the portrait in time for the morning call. He brought it down the steps himself, wrapped in the best of his two shirts.
+> By the second bell of the festival everybody on the street wore a ribbon: green for the glassmakers' house, blue for the shippers, saffron for the notaries. They walked in knots of ten and twenty behind a patron, and the ribbons said whose.
 >
-> At the door he found a queue halfway across the square. He knew the front of it well enough. There were the two advocates and the man who had built the fountain and a great many people who had done nothing that he knew of.
+> The young man had none. He had a good coat, a good smile and a letter in his sleeve addressed to a man who had died in the spring.
 >
-> At the back stood his apprentice.
+> At the first door, a wine-merchant's, the porter admired his coat so graciously that the young man was still being admired as the door closed. At the second, a steward said the household was honored, and the door shut on the last word. At the third the doorkeeper said nothing at all. He looked over the young man's shoulder at the street, and the young man spoke to his profile for a while before he stopped.
 >
-> “I sent you for the blue.”
+> A fourth door opened and a train of twenty came out in saffron. The press carried the young man back against a wall, where somebody's elbow caught him, and nobody looked down. They flowed around him.
 >
-> “I know,” she said. “He sent for me.”
+> At the end of the street, under a low arch, an old woman in a plain gray gown sat on a stool outside a plain door. She wore one ribbon, in a color the young man did not know.
 >
-> A boy came out of the house with a little paper twist in his hand. He gave it to the girl. She opened one corner. In the morning sun the blue looked almost black.
+> "You are cold," she said.
 >
-> “He wants me to do his daughters.”
->
-> The painter took the parcel to judge the weight. Enough for three dresses at least, and the youngest had always wanted a horse.
->
-> He went to take his usual place by the fountain. Then he thought better of it. He came back and stood behind her.
+> She took a ribbon from her sleeve and tied it on his arm without asking his name. Two men who had stepped around him a moment before stepped aside to let him through.
 
-_From [[lore-provenzianclt|Provénzian patronage]] and [[lore-courtlylove|the courtly code]]._
+_From [[lore-provenzianclt|The Provénzians]] and [[place-provenzrgn|Provénzia]]._
 
-The girl has a patron now. Every morning she can stand at his door among the people who depend on him. He can put work, money and introductions her way. When he crosses the square, her presence beside him shows the city how much support he commands.
+The letter in his sleeve can no longer tell anyone who stands behind him. The ribbon can. A patron gives you introductions, protection and the use of a name worth hearing. When you walk behind your patron in the street, you're showing the whole city how much support that name commands.
 
-Here in [[place-provenzrgn|Provénzia]], on the warm southern shore of Aureldia, you can be a client and a patron at the same time. **Your family's good name comes first.** Next come your patron, your city and your own clients, in that order. Ask the painter what he owes the girl.
+Here in [[place-provenzrgn|Provénzia]], on the warm southern shore of Aureldia, you can be a client and a patron at the same time. **Your family's good name comes first.** Next come your patron, your city and your own clients, in that order. What does the young man owe the woman at the door?
 
 ## A Character from Here {#a-character-from-here}
 

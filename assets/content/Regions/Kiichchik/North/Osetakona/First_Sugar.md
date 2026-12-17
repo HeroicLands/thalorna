@@ -44,9 +44,7 @@ The Rapids People are the Grove's second nation, and they are tired of being sec
 
 ## History {#history}
 
-First Sugar has moved six times in eleven generations and has never moved out of sight of one stand of maples. The rememberers say that the Falls People and the Rapids People, at war, boiled one kettle of their two camps' sap in the First Grove in the short run, while Siwenkatiro, Sweet Words, counted every bucket, and that the oldest trees there were tapped that spring. The great council has sat in the Falls People's villages for most of eleven generations.
-
-First Sugar has moved six times in eleven generations, and it has never moved out of sight of the stand of maples where, the rememberers say, two enemy nations boiled one kettle in the short run while [Siwenkatiro]{.name data-type="being/npc"}, Sweet Words, counted their buckets, and the oldest trees were tapped that spring. The great council has sat in the Falls People's villages for most of eleven generations, and the Rapids People want the next Kettle.
+The rememberers say that the Falls People and the Rapids People, at war, boiled one kettle of their two camps' sap in the First Grove in the short run, while [Siwenkatiro]{.name data-type="being/npc"}, Sweet Words, counted every bucket, and that the oldest trees there were tapped that spring.
 
 ## See Also {#see-also}
 

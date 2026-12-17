@@ -29,9 +29,9 @@ The Tantsou do not believe the Emperor rules because a god loves him, because he
 
 The Emperor's title, **Tengzhei** (Son of Heaven), is a designation of office, not a claim to divine parentage. It names him heaven's appointed agent on the mortal plane, answerable for keeping the classification in order within his jurisdiction. His health and his spiritual balance matter to the whole empire because his own Lei is joined to the empire's, and when the administrator falters, what he administers falters with him.
 
-The Mandate is conditional. A dynasty that fails badly enough—through corruption, incompetence or the slow accumulation of disorder—builds up enough debit on its institutional ledger to bring on a review. Heaven conducts its reviews slowly, and its verdict, when it comes, is final. The signs of a failing Mandate are disaster, famine, defeat in war and unrest in the provinces, and the Tantsou read them as symptoms of an administration breaking down, not as punishment sent by angry gods.
+The Mandate is conditional. A dynasty that fails badly enough (through corruption, incompetence or the slow accumulation of disorder) stores up enough failures to bring on a review. Heaven conducts its reviews slowly, and its verdict, when it comes, is final. The signs of a failing Mandate are disaster, famine, defeat in war and unrest in the provinces, and the Tantsou read them as symptoms of an administration breaking down, not as punishment sent by angry gods.
 
-The present imperial line has held the Mandate for centuries. The empire's mounting troubles—a steppe warlord in the north, a general in revolt, famine in the south—have started quiet talk in some corners of the court, and the question being asked is whether the Emperor's filing is still in order, never whether he is a good man.
+The present imperial line has held the Mandate for centuries. The empire's mounting troubles (a steppe warlord in the north, a general in revolt, famine in the south) have started quiet talk in some corners of the court, and the question being asked is whether the Emperor's filing is still in order, never whether he is a good man.
 
 ## History Turns
 
@@ -39,7 +39,7 @@ The Aureldian west tells its history as a road toward a final reckoning. In the 
 
 The Great Sorting laid down patterns that repeat with variation through time. A dynasty rises, administers well for a time, gathers disorder, and is replaced, and none of that is tragedy or triumph: it is the ordinary cycle of an office, as regular as the seasons. The present dynasty plays a part that has been played before and will be played again, and when the Mandate passes to a new line, the Tantsou call it succession, never revolution.
 
-This shapes what the Tantsou admire. The highest virtue is to keep the pattern correctly. The ideal Emperor is no visionary and no reformer but a flawless administrator, who keeps the classification running so smoothly that the [Hwenlei]{.name data-type="lore/cosmology"} never finds a gap. Innovation is suspect and change is dangerous, and the best thing a man can do is keep things as the Great Sorting set them. In Tantsou the hero of the story is seldom the rebel who throws down a tyrant. It is the official who files the right form at the right time and keeps heaven's paperwork from falling behind.
+This shapes what the Tantsou admire. The highest virtue is to keep the pattern correctly. The ideal Emperor is a flawless administrator, who keeps the classification running so smoothly that the [Hwenlei]{.name data-type="lore/cosmology"} never finds a gap. Innovation is suspect and change is dangerous, and the best thing a man can do is keep things as the Great Sorting set them. In Tantsou the hero of the story is the official who files the right form at the right time and keeps heaven's records from falling behind.
 
 ## The Mandate at Work
 

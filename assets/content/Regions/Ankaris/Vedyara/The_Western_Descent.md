@@ -3,7 +3,7 @@ shortcode: wstrndscnt
 name: {full: The Western Descent, telu: [Dranavár]}
 type: place
 subType: feature
-description: "The last three hundred miles of the Grazian range, where the wall comes apart into dry foothills above the Dunhari desert-margin—the one stretch a caravan crosses without a guide."
+description: "The last three hundred miles of the Grazian range, where the wall comes apart into dry foothills above the Dunhari desert-margin: the one stretch a caravan crosses without a guide."
 tags: [mountain, frontier, inland]
 data: {lore: [], parents: [graznmntns], population: {actual: null}, packFolder: vedyara}
 ---
@@ -16,7 +16,7 @@ There is no pass here, because none is needed. [[place-marchroad|The march road]
 
 The road is the whole significance of the Descent. West it runs to the Dunhari oases and the desert emporia; east it drops into the Vedyari marches and the river country beyond. Salt, horses and hides come east; cotton, worked metal and grain go west. In a lean season on the sand the [[affiliation-dunhartrbs|Dunhara tribes]] come east too, in numbers, and that is why a kingdom holds the march and no janpoda does.
 
-Four centuries ago the whole of a steppe host, [[lore-hndrdbnnrs|the Storm of the Hundred Banners]], came down this way—round the range's end, not over it—swept the north-western marches, and went on west across the desert until it reached the [[affiliation-kngdmmrdd|Kingdom of Amradad]]'s walls from the wrong side. The road has not moved since. Where the foothills open onto the road lies [[place-lantustal|Lantustal]], the field where the march kingdom died that spring.
+Four centuries ago the whole of a steppe host, [[lore-hndrdbnnrs|the Storm of the Hundred Banners]], came down this way, going round the range's end and not over it, swept the north-western marches, and went on west across the desert until it reached the [[affiliation-kngdmmrdd|Kingdom of Amradad]]'s walls from the wrong side. The road has not moved since. Where the foothills open onto the road lies [[place-lantustal|Lantustal]], the field where the march kingdom died that spring.
 
 ## Uplands and Edge-Towns
 
@@ -26,7 +26,7 @@ The [[affiliation-khzrncnfdrtn|Tellumi]] houses of the west hold the Descent to 
 
 ## Converging Interests {#present}
 
-No pass is needed here, and a caravan crosses with a drover who has been that way before and no guide. Salt, horses and hides come east on [[place-marchroad|the march road]], and cotton, worked metal and grain go west. In a lean season the [[affiliation-dunhartrbs|Dunhara tribes]] come east too, in numbers, which is why a kingdom holds the march and no janpoda does. The [[affiliation-svapnasarisameja|Svapnasari-sameja]] keeps its monasteries at a handful of edge-towns along the road, high enough for the cold and dry enough for the quiet, and contests nobody's authority over public religion on a frontier where the public religion changes every fifty miles. The Tellumi houses of the west hold the Descent to be the road their ancestors walked down, and the [[affiliation-tenhurmi|Tenhurmi]] herders in the high valleys above it come down to Mernagord for salt and name the same seven peaks the Tellumi houses root themselves in.
+No pass is needed here, and a caravan crosses with a drover who has been that way before and no guide. The Tellumi houses of the west hold the Descent to be the road their ancestors walked down, and the [[affiliation-tenhurmi|Tenhurmi]] herders in the high valleys above it come down to Mernagord for salt and name the same seven peaks the Tellumi houses root themselves in.
 
 ## See Also {#see-also}
 

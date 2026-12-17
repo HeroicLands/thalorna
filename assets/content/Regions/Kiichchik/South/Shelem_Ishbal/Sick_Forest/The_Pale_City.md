@@ -14,7 +14,7 @@ The Pale City, Kulal Ch'upul, lies deep in [[place-sickforest|the Sick Forest]] 
 
 ## History {#history}
 
-The city is plazas, raised causeways and terraced platforms of carved stone, with a stepped pyramid of six tiers at its center. Where the fungus has torn, the walls show rows of figures with tall feathered backs, coiled shapes and blocks of inscription. Nobody names who raised it. The temple on the top of the pyramid is the one room with no felt in it, and the felt stops at its doorway.
+Nobody names who raised it.
 
 ## The City
 
@@ -36,7 +36,7 @@ The returners say the temple is the only place in the Sick Forest where a party 
 
 ## Current Situation {#present}
 
-The felt grows fast enough that a party's tracks across a plaza are gone by morning, and the four causeways look alike under it. The felt releases its spores when cut or trodden hard. The temple at the top of the pyramid is the one room with no felt in it, and its plates of pale green stone and cups of untarnished gray metal are what returners carry out. The returners say it is the only safe place to sleep in the Sick Forest, and that a party should mark its causeway before it climbs.
+The felt grows fast enough that a party's tracks across a plaza are gone by morning, and the four causeways look alike under it. The felt releases its spores when cut or trodden hard. The temple at the top of the pyramid is the one room with no felt in it, and its plates of pale green stone and cups of untarnished gray metal are what returners carry out.
 
 ## See Also {#see-also}
 

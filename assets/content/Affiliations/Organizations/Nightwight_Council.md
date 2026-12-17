@@ -67,7 +67,7 @@ Hvirnorv's ambition has drawn the suspicion of the other Nightwight lords, who f
 ## Hooks {#hooks}
 
 - **A struggle among the lords.** The other lords fear Hvirnorv means to usurp Nahild's authority. A party that offers one lord the proof, or the means to be rid of him, enters a power struggle that could be exploited or could make matters far worse.
-- **The cast-out lord.** A lord put out of the seats and of Nahild's service is sheltered by none of the others. A party that finds one is offered a great deal to hide him.
+- **The cast-out lord.** A party that finds a lord put out of the seats is offered a great deal to hide him.
 
 :::secret {title="Further hooks"}
 

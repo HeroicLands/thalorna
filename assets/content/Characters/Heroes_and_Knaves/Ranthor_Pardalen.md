@@ -502,7 +502,7 @@ Political Understanding
 : His years in royal service and his shamanic training have shown him how power works in both court and tribe, and he handles political tangles with skill.
 
 Moral Authority
-: Ranthor is known for his integrity, and his words and judgments carry weight for it; even those who dislike him respect his honesty and consistency.
+: His words and judgments carry weight, and even those who dislike him respect his honesty and consistency.
 
 Mixed Heritage Insight
 : He knows the settled lands and the tribes, the soldier's training and the spirit-worker's, from the inside, and he can explain each to the other.
@@ -518,8 +518,8 @@ Limitations in Work
 Isolation Among Peers
 : His plainness and skepticism leave him isolated among the spirit-workers of the tribes, and he lacks the support among them that a born Áelendan would have.
 
-Vulnerability to Emotional Isolation
-: He keeps his distance and lets few people close enough to know him, and he is lonely for it.
+Few Close Ties
+: He keeps his distance and lets few people close enough to know him.
 
 Past Conflicts Unresolved
 : His service to both kingdom and tribe, and the unexplained crown on his chest, point to old quarrels or secrets that could hurt him if they came out.
@@ -535,7 +535,7 @@ Underestimation of Subtle Threats
 : The chieftain who relies on Ranthor for counsel on matters both spiritual and martial. They have worked together for two decades and trust each other deeply despite their different tempers.
 
 [[being-chenirahares|Captain Chénira Háresende]]
-: The crown's Liaison to the Tribes, a decorated officer who carries the crown's word to the Áelendan from the gate-house at Gandelis. She and Ranthor keep a formal relationship with hints of deeper respect, and perhaps of an unresolved history.
+: The crown's Liaison to the Tribes, a decorated officer who carries the crown's word to the Áelendan from the gate-house at Gandelis. She and Ranthor keep a formal relationship.
 
 [[being-serdaleliser|Elder Healer Sérdale Lísernde]]
 : The oldest and most respected healer of Úlmera's tribe, who nursed him through his winter beyond the tree line. She refers patients to him for practical healing when her own work is not enough, and he is the one lowland healer she trusts.

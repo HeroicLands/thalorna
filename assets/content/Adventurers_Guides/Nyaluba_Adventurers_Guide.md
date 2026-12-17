@@ -3,40 +3,32 @@ shortcode: nyalubaadvguide
 name: {full: Nyáluba Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "A child learns the names of two villages that have lost their trees. Join the five clans of the Southern Savannahs as they gather to hear a war between their own people."
+description: "A trader hears his promise repeated in his own voice. Join the five clans of the Southern Savannahs as they gather to hear a dispute between two of their own."
 tags: []
 data: {packFolder: adventurersguides, culture: nyalubaclt}
 ---
 
-> "Which village was I born in?"
+> The drums at the baobab had been talking since sunrise, and by noon nobody in the market was buying anything.
 >
-> "This one," said his father.
+> The Sengala trader sat on his bales in northern blue with a cup in his hand and laughed with everyone else, though the laugh had begun to crack at the edges. The griot stood in the middle of the ring, a gray-haired woman with a staff and a boy at her feet holding a drum. The crowd had cleared a space for her without being asked.
 >
-> "Then why did you sing about the other two when I was born?"
+> "Yesterday," she said, "in the second hour after noon, at the fish-seller's mat, you said this."
 >
-> They were sitting on a root, waiting for the baby to get a name. Across the clearing a singer was making his way through a list of households. The boy knew when to join in. His father had to nudge him twice to get him to stop.
+> She said it in his own voice. She gave the same lift on the second word and the same small cough before the last. "For the price of a cow I will carry your whole catch to the northern towns myself, and I will not ask a bead for the road."
 >
-> "Your grandmother came from one of those villages. The tree died."
+> The market came apart. Women ululated. The boy struck the drum on the last word of the promise, and from far across the grass another drum took it up and sent it on to the next village.
 >
-> The boy looked up. Even from the ground he could see a branch without a leaf on it. He asked what happened to a village when its tree died.
+> The Kolembozi fisherman stood up from his mat. He had been very quiet all morning. He set down two baskets of smoked fish in front of the trader, then two more, then another two.
 >
-> "You go and live under somebody else's tree."
->
-> "Which one?"
->
-> His father put a hand on the root between them.
->
-> "She chose this one."
->
-> The singer was getting to the names of the people who had made room. The boy stood up to hear them better.
+> The trader looked at the baskets. He looked at the griot, who did not smile. Then he spat into his palm and held it out, and the fisherman struck it, and the dancers took the ring and began to move.
 
-_From [[lore-twodispersals|The Song of the Two Dispersals]] and the families of [[place-lombesavlg|Lombesa]]._
+_From [[affiliation-nylbtrblntn|The Nyáluba Tribal Nation]] and [[lore-nyalubaclt|The Nyáluba]]._
 
-The [[affiliation-lobwezi|Lobwezi]] believe a spirit guides a village through its baobab. When the tree dies the families move away. At Lombesa a naming song keeps the memory of two villages alive. If your family came from either one, the song belongs at your child's naming too.
+The trader said he would carry the whole catch. He never put a limit on the number of baskets. In the Southern Savannahs, the **griot** keeps the exact words of a bargain. The drums have already carried this one farther than the fish.
 
-A **griot** trains for decades to keep a spoken record. Ask one about the boundaries of a pasture, what your grandparents promised or the names of the people who gave them a home. A test of skill is to recite before people who already know every word.
+A griot trains for decades to keep a spoken record. Ask one about the boundaries of a pasture, what your grandparents promised or the names of the people who gave them a home. A test of skill is to recite before people who already know every word.
 
-The Lobwezi keep the record for five clans. Their [Long Pact]{.name data-type="lore/law"} forbids fighting among them. **Two of the five are at war for the first time since they swore it.** The chief who must call the council to hear the dispute leads one of those clans.
+The [[affiliation-lobwezi|Lobwezi]] keep the record for five clans. Their [Long Pact]{.name data-type="lore/law"} forbids fighting among them. **Two of the five are at war for the first time since they swore it.** The chief who must call the council to hear the dispute leads one of those clans.
 
 ## A Character from Here {#a-character-from-here}
 
@@ -60,7 +52,7 @@ Authority
 : Each clan has elders and a chief called a paramount. The [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]] has no king. The five paramounts meet in the [[affiliation-greatlubemo|Great Lubemo]], their common council.
 
 Places
-: [[place-nkabewivlg|Nkabewi]] for northern trade, Lombesa for family histories and [[place-hetolubemo|Heto Lubemo]] for the council.
+: [[place-nkabewivlg|Nkabewi]] for northern trade, [[place-lombesavlg|Lombesa]] for family histories and [[place-hetolubemo|Heto Lubemo]] for the council.
 
 Livelihood
 : Herd cattle, farm grain, work highland gold or trade salt and fish along the rivers. Cattle pay marriage gifts and pass between herds on loan.
@@ -94,6 +86,8 @@ The council talks until the objections stop. An objection that stands can leave 
 For the terms themselves ask [[being-bonzimbelbwz|Bonzimbe of the Lobwezi]], the senior griot. He remembers the judgments. The paramounts decide.
 
 ## What you share and what you keep
+
+The Lobwezi believe a spirit guides a village through its baobab. When the tree dies the families move away. At Lombesa [[lore-twodispersals|The Song of the Two Dispersals]] keeps the memory of two villages alive. If your family came from either one, the song belongs at your child's naming too.
 
 A young herder learns which ground belongs to the lion and what to offer before crossing. A beast taken by lions there counts as an offering. On the river, the crocodile is kin to the Kolembozi. A family that loses someone to a crocodile can name the animal and its lineage. Hear how a brother answers in [[lore-settlingfigs|The Settling at the Two Figs]].
 

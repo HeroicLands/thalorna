@@ -35,7 +35,7 @@ data:
 
 ## Overview {#overview}
 
-The **Raven Guard** is the garrison of elite warriors kept by the temple of [[affiliation-odvar|Odvar]] at [[place-odholm|Odholm]]. Its warriors are sworn to the temple and to the defense of the north's holy places.
+The **Raven Guard** is the garrison of elite warriors kept by the temple of [[affiliation-odvar|Odvar]] at [[place-odholm|Odholm]], a settlement on the northern coast of [[place-nordheim|Nordheim]]. Its warriors are sworn to the temple and to the defense of the north's holy places.
 
 ## Membership {#membership}
 
@@ -47,7 +47,7 @@ Mystical authority and martial strength together give Odholm real influence for 
 
 ## The Guard Now {#present}
 
-The Guard is the garrison of elite warriors kept by the temple of [[affiliation-odvar|Odvar]] at [[place-odholm|Odholm]], a settlement on the northern coast of [[place-nordheim|Nordheim]]. Its Sworn Warriors hold the oath to the temple and the defense of the north's holy places. They stand beside the hierarchy of priests and priestesses who keep the rites, read the ravens and advise the hersvaldar of the surrounding districts. Pilgrims come up to Odholm in every season, among them warriors before a great battle and explorers before an expedition, and merchants arrive as pilgrims to offer tribute and ask a blessing on their ventures. The Guard is the martial half of the authority that makes [[affiliation-kngdmnrdhm|Nordheim]] count the settlement as strategic as well as holy. A warrior put out of the Guard loses the oath and the holy places it defended.
+The Guard is stretched thin. It counts the howe on the fell above the Horgsvangur pass among the holy places the north must defend, and it cannot spare the warriors to do it.
 
 ## How a Party Meets It {#how-a-party-meets-it}
 
@@ -56,8 +56,8 @@ A party meets the Guard at [[place-odholm|Odholm]], where pilgrims come up in ev
 ## Hooks {#hooks}
 
 - **The blessing.** A merchant who wants the temple's blessing on a venture needs an escort to Odholm and a patron among the Guard. A party hired for the road finds that the Guard decides who is a pilgrim and who is only passing.
-- **Stretched thin.** The Guard counts the howe on the fell above the Horgsvangur pass among the holy places the north must defend and cannot spare the warriors to do it. A party that offers the Guard a service on the pass is heard with interest.
-- **Cast Out.** A warrior put out of the Guard has lost the oath and the holy places it defended. A party that meets one on the road decides whether he is a grievance or a hire.
+- **Stretched thin.** A party that offers the Guard a service on the pass is heard with interest.
+- **Cast Out.** A party that meets a Cast Out warrior on the road decides whether he is a grievance or a hire.
 
 ## See Also {#see-also}
 

@@ -8,25 +8,25 @@ tags: [draft]
 data: {packFolder: adventurersguides, culture: osketclt}
 ---
 
-> Three times the caravan master had walked down to the storehouse. Three times he had come back with a better offer.
+> The snow came sideways at the fork, and the caravan stopped because the yak in front would not go on.
 >
-> On the fourth trip the girl went with him. Her mother had kept her up on the slope since before dawn, watching a rag of snow blow off the peak. She wanted to see what else he had in those bales.
+> Eleven lowlanders had come up behind forty yaks, and one old woman had walked in front since dawn with a knotted hide cord looped twice around her wrist. At the fork she looked at the left track, which was broad and well trodden and led down, and at the right, which was narrow, half buried and led up.
 >
-> He showed her a piece of blue cloth so fine she could count the fingers of her hand through it. Would her mother like that?
+> She raised her cord arm toward the right. "Go," she said, in the road-pidgin.
 >
-> The girl thought she would. She held it up to the light. Through the blue she could see the houses and the line of the ridge above them.
+> The caravan-master, a lowlander with ice in his beard, shouted that the left track had been trodden that morning. He shouted that his cargo was promised in the Khazrin by a set day. He asked her how she knew. He asked it twice, and then with his hands.
 >
-> “Is she still up there?” he asked.
+> She looked at his boots, his hands, the sky behind him. "Go," she said again.
 >
-> “Yes.”
+> He told her the drifts on the right would take his cargo. She did not argue. She started up the right-hand track with her back to him. The Osket men who walked beside the yaks lifted their loads without being told and fell in behind her, until the master stood alone at the fork.
 >
-> “What does she want?”
+> Then a sound came out of the white on the left: a long tearing, a pause, and a great soft thump that the ground carried up through his boots. The left track filled slowly with powder.
 >
-> The girl gave him back his cloth. The long white thread streaming off the summit had doubled in width since they came indoors.
->
-> “For that to stop.”
+> He did not ask again. He took up his own load.
 
-_From [[lore-osketclt|the guide-mother's duties]] and [[place-oskhelt|the market at Oskhelt]]._
+_From [[affiliation-osketguides|The Osket]] and [[lore-morningwords|The Morning Words]]._
+
+On a mountain crossing the guide tells you what to do. The reason can wait. The trade speech lowlanders learn leaves out a distinction every Osket speaker makes. Even if the woman had warned of a slide, the master couldn't have told whether she'd seen it, heard a report or read the signs.
 
 **Only the guide-mother can open her family's road.** She knows how much a shelf of ice has shifted, what a yak can carry across it and where the last party lost a man. You can negotiate the fee all morning. You still need her word to leave.
 

@@ -65,7 +65,7 @@ The ladder above and below them is the shared one: lay faithful who keep the obs
 
 ## Politics {#present}
 
-The reed-beds are the first thing the low floods take from the delta: the marshes shrink around the ports and papyrus beds. The Warden of the Papyrus Harvest blesses a cutting that has less water under it, and the Priest of the Fowling-Grounds keeps rites for grounds that are drier than the rites expect. Every tax roll in the empire started in a bed like these, and the reckonings that the central bureaus guard most closely this year are written on paper the delta grows. The cult of the cobra-goddess has no seat at court, and its quiet reach into the records is the reason nobody at court forgets it.
+The reed-beds are the first thing the low floods take from the delta: the marshes shrink around the ports and papyrus beds. The Warden of the Papyrus Harvest blesses a cutting that has less water under it, and the Priest of the Fowling-Grounds keeps rites for grounds that are drier than the rites expect. Every tax roll in the empire started in a bed like these, and the reckonings that the central bureaus guard most closely this year are written on paper the delta grows. The cult of the cobra-goddess has no seat at court.
 
 ## See Also {#see-also}
 

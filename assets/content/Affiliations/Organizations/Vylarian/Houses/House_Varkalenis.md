@@ -76,7 +76,6 @@ House Varkalenis has a claimant and no money. [[being-dlmrsvrklns|Dalmeras Varka
 
 - **[[affiliation-mardovanes|House Mardovanes]]**, the house that gave the Empire the Orzas who settled the provinces away ([[lore-crownssettle|The Settlement of the Crowns]]). The Varkalenis vote has kept that Orzas half-divine for a century, and the old Orzas's death brings the Mardovanes's request for his temple before the Seldan again.
 - **[[affiliation-thalurates|House Thalurates]]**, raised from the clerks of the [[affiliation-imperialoffices|Imperial Offices]] within living memory. Ankelas will not dine with them, and calls them the Offices' children.
-- **The cult's treasurer**, who means to let the porch of a Varkalenis Orzas's temple to a ropemaker unless the house can show the endowment that keeps it.
 
 ## Hooks {#hooks}
 

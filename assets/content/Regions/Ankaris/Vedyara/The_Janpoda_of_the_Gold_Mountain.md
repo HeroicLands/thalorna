@@ -3,7 +3,7 @@ shortcode: suvrgrjnpd
 name: {full: The Janpoda of the Gold Mountain, vedy: [suvargeri janpoda], demonym: Suvargeri}
 type: affiliation
 subType: polity
-description: The temple-republic of Suvargeri—the villages of the Bharava highlands federated around the gold-bearing mountain whose alluvial wash has funded their three great Mahajaya temples for fourteen centuries. Wealthy by janpoda standards, philosophically restrained about its wealth, and the seat of the most respected metallurgical-and-jewelers' tradition outside Chendrapur.
+description: The temple-republic of Suvargeri, the villages of the Bharava highlands federated around the gold-bearing mountain whose alluvial wash has funded their three great Mahajaya temples for fourteen centuries. Wealthy by janpoda standards, philosophically restrained about its wealth, and the seat of the most respected metallurgical-and-jewelers' tradition outside Chendrapur.
 tags: []
 data:
   templatePriority: null
@@ -12,12 +12,12 @@ data:
   governance:
     model: council
     summary: >-
-      Sabhra of forty-eight members convened jointly (and rotationally, year by year) by the senior priests of the three great Mahajaya temples of Upper, Middle, and Lower Suvargeri. Each constituent village sends two representatives; the artisan-and-merchant shrenis collectively send twelve; the three temples send two each. Decisions on gold-related questions—extraction, taxation, allocation of the temple-share—require a three-quarters majority, a deliberate constitutional brake against the concentration of mineral wealth.
+      Sabhra of forty-eight members convened jointly (and rotationally, year by year) by the senior priests of the three great Mahajaya temples of Upper, Middle, and Lower Suvargeri. Each constituent village sends two representatives; the artisan-and-merchant shrenis collectively send twelve; the three temples send two each. Decisions on gold-related questions (extraction, taxation, allocation of the temple-share) require a three-quarters majority, a deliberate constitutional brake against the concentration of mineral wealth.
     ranks:
       - level: 0
         title: Bihra
         description: >-
-          A Bihra—an outcaste, one outside the order—is put out of the janpoda's order by the sabhra, barred from the temples and the village and owed no protection.
+          A Bihra (an outcaste, one outside the order) is put out of the janpoda's order by the sabhra, barred from the temples and the village and owed no protection.
       - level: 1
         title: Bonded Servant
         description: >-
@@ -25,11 +25,11 @@ data:
       - level: 2
         title: Karmija
         description: >-
-          Born to the serving tarona—cultivators, artisans and laborers who hold their place by work rather than by rite.
+          Born to the serving tarona: cultivators, artisans and laborers who hold their place by work rather than by rite.
       - level: 3
         title: Danhija
         description: >-
-          Born to the productive tarona—merchants, herders and landholders, whose tithes in coin and goods sustain the temple and its granary.
+          Born to the productive tarona: merchants, herders and landholders, whose tithes in coin and goods sustain the temple and its granary.
       - level: 4
         title: Sentija
         description: >-
@@ -81,7 +81,7 @@ data:
   packFolder: vedyara
 sohl: {system: {commonSkills: [vedyarlng]}}
 
-# terran_analog: "Medieval South Indian temple-republic with mineral-resource wealth—Chola-era brahmadeya village federation centered on a gold-bearing mountain, governed by an unusually elaborate constitutional structure designed to prevent the concentration of mineral wealth in any one lineage or temple"
+# terran_analog: "Medieval South Indian temple-republic with mineral-resource wealth: Chola-era brahmadeya village federation centered on a gold-bearing mountain, governed by an unusually elaborate constitutional structure designed to prevent the concentration of mineral wealth in any one lineage or temple"
 ---
 
 The [suvargeri janpoda]{.name ref=affiliation-suvrgrjnpd lang="vedy"} sits on a mountain of gold and has made nobody rich from it in fourteen centuries. It is the federation of the villages of the [[place-bharavarivr|Bharava highlands]], thirty-five thousand people governed jointly through three great temples of [[affiliation-mahajaya|Mahajaya]] that ring the slopes of the gold-bearing mountain the janpoda is named for: _suvorna_ (gold), _girka_ (mountain). It is one of the wealthier and more elaborately governed janpodas of the [[affiliation-janpdsvdyr|Mahva-Sangra]], and every Vedyari treatise on political economy takes it as the case-study in how a temple-republic holds mineral wealth without failing and without turning itself into a kingdom. The janpoda holds the land of [[place-suvargerijnpd|Suvargeri Janpoda]], and it is known beyond its borders for its gold, its jewelers and its constitution, in that order.
@@ -124,7 +124,7 @@ Suvargeri keeps the ordinary Vedyari order of stations with one Suvargeri specia
 - **The distribution share** is the last quarter, paid out yearly to every Suvargeri household. The payment is by household and not by head, so a household of two takes what a household of ten takes, and the gold does not gather again in the larger families.
 - **Personal accumulation** is capped. No household may hold more than a set weight of gold in any form, at present about twelve ounces. A household's excess is deposited in the common treasury, where it earns a small yearly return and remains the household's to draw on request.
 
-The provisions came in one at a time across fourteen centuries, each sabhra amendment following some near-failure of the arrangement before it. The cap on personal holdings is six centuries old (see _History_ below).
+_History_ below tells how the provisions and the cap on personal holdings came in.
 
 A foreign buyer should understand what the cap means for him. No household holds more than twelve ounces, so there is no private hoard inside the territory to buy, and a man who goes looking for one is looking for a household that is breaking the law.
 
@@ -138,7 +138,7 @@ The [Weighing]{.name data-type="lore/custom"} is Suvargeri's own rite. At each n
 
 ## Current Situation {#present}
 
-The gold is read aloud at the rail every new moon, and this season the figure is in question. Last moon's gold reads lighter than the panning families' own count when checked against the Reckoners' College's assay constants, and the convening priest, Podmashri Kaneka-Hasta of Middle Suvargeri, has to see an examiner up from Chendrapur before the next weighing. A buyer at the edge of the territory is also selling more gold to the coast than the distribution share explains, which points to a household holding more than the cap allows.
+The gold is read aloud at the rail every new moon, and this season the figure is in question. Last moon's gold reads lighter than the panning families' own count when checked against the [[affiliation-ganokashalda|Reckoners' College]]'s assay constants, and the convening priest, Podmashri Kaneka-Hasta of Middle Suvargeri, has to see an examiner up from Chendrapur before the next weighing. A buyer at the edge of the territory is also selling more gold to the coast than the distribution share explains, which points to a household holding more than the cap allows.
 
 Among **The Twenty-Eight**, a family head means to name his daughter to the family's seat while he lives to defend it, and no woman has sat at that table. The quarterly meeting decides it, and each of the other twenty-seven has been promised something by one side or the other.
 
@@ -190,9 +190,9 @@ The slope's people are **Outcastes**, about nine hundred of them in some two hun
 
 ## Hooks {#hooks}
 
-- **The Padmadiksha seat.** [[being-jayarshapadm|Jayarsha Padmadiksha]] means to name his daughter to the family's seat among the Twenty-Eight while he is alive to defend it, and no woman has sat at that table. He asks the party to learn what his nephew Rajabar has promised to which of the other twenty-seven before the quarterly meeting.
-- **More than twelve ounces.** A buyer at the edge of the territory is selling more gold to the coast than the distribution share explains. The sabhra's representatives at [[place-weighingstn|the weighing-station]] ask the party to trace it back, since a buyer so well supplied is buying from a household that holds more than the cap allows.
-- **A light moon.** Checked against the [[affiliation-ganokashalda|Reckoners' College]]'s assay constants, last moon's gold reads lighter than the panning families' own count. Podmashri Kaneka-Hasta asks the party to bring an examiner up from Chendrapur before the new moon, when the figure must be read aloud at the rail.
+- **The Padmadiksha seat.** [[being-jayarshapadm|Jayarsha Padmadiksha]], a family head among the Twenty-Eight, asks the party to learn what his nephew Rajabar has promised to which of the other twenty-seven before the quarterly meeting.
+- **More than twelve ounces.** The sabhra's representatives at [[place-weighingstn|the weighing-station]] ask the party to trace the buyer at the edge of the territory back, since a buyer so well supplied is buying from a household that holds more than the cap allows.
+- **A light moon.** Podmashri Kaneka-Hasta asks the party to bring an examiner up from Chendrapur before the new moon, when the figure must be read aloud at the rail.
 
 ## See Also {#see-also}
 

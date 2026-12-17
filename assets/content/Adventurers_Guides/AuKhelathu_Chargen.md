@@ -1,11 +1,11 @@
 ---
 shortcode: khelathichargen
-name: { full: Creating a Khelathi Character }
+name: {full: Creating a Khelathi Character}
 type: doc
 subType: reference
 description: Choose or roll a home on the Zumelesh, the household that raised you, a trade, a name and a promise that takes you away.
 tags: []
-data: { packFolder: adventurersguides }
+data: {packFolder: adventurersguides}
 ---
 
 "I make toys. The last one I made was a little man with a hoe. My mother took him across the river yesterday to work for my father."
@@ -23,7 +23,7 @@ Pick a place or roll a d8. You can live in the named settlement or in a househol
 | d8  | Home                                                                   | What you know                                                                                                     |
 | --- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
 | 1   | [[place-chauthamegit\|Chautha-Megit]], a fishing village in the delta  | The fish have moved farther out. You know which crews come home late enough to meet a traveler after dark.        |
-| 2   | [[place-garanlaghet\|Gar-Anlaghet]], the seaport                      | The harbor-master finds ships a berth. The customs scribes record the cargo. You know which desk to try first.    |
+| 2   | [[place-garanlaghet\|Gar-Anlaghet]], the seaport                       | The harbor-master finds ships a berth. The customs scribes record the cargo. You know which desk to try first.    |
 | 3   | [[place-anlaghthawu\|Anlagh-Thawu]], a barley village near the capital | You know whose fields belong to the temple and how much grain has to leave before a family can fill its own bins. |
 | 4   | [[place-galezkara\|Galezkara]], the imperial city                      | You can find a licensed advocate and the quay where grain comes in from upriver.                                  |
 | 5   | [[place-anlaghzetun\|Anlagh-Zetun]], a city of granaries               | You know the smell of wet grain long before anyone opens the sack.                                                |
@@ -41,7 +41,7 @@ Choose a household or roll a d6. Begin as a free commoner, a _Zelar_, unless you
 | --- | ------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | 1   | Growing grain or tending an estate's fields             | The cousin who did your share of the work while you learned another trade.                |
 | 2   | Fishing, ferrying or carrying cargo                     | The aunt who taught you to swim and still has a place for you on her boat.                |
-| 3   | Making or mending things in a workshop                  | The older apprentice who covered for you when you spoiled a piece.                            |
+| 3   | Making or mending things in a workshop                  | The older apprentice who covered for you when you spoiled a piece.                        |
 | 4   | Lodging travelers or selling food                       | The grandmother who fed you and three other people's children through the last lean year. |
 | 5   | Keeping accounts for a temple, merchant or estate       | The parent who let you listen while petitioners had their accounts read aloud.            |
 | 6   | Guarding a post or supplying the people stationed there | The neighbor who took you in when the household moved on.                                 |

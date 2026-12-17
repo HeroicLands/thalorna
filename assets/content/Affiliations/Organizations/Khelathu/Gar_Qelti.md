@@ -55,7 +55,7 @@ Generations of patronage have made House Qelti the house a timber-merchant or cr
 
 ## Commerce and Currency
 
-The house is wealthy from trade across the empire and from the capital it extends to the people it patronizes. When a venture is backed, the house's own profit is written into the terms before anyone else's.
+When a venture is backed, the house's own profit is written into the terms before anyone else's.
 
 A careful partner has a scribe read the entry back line by line before signing and asks which line is Qelti's. The house expects the question.
 

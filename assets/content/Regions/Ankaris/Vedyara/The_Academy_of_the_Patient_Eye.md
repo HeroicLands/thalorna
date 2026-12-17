@@ -24,7 +24,7 @@ A Patient Eye student spends more time still than drawing. The academy holds tha
 
 ## The Present {#present}
 
-A student stands at a distance the master names, shoots one arrow, and is passed or is not; one who is not may stand the examination again in a year. Aspirants are tested on lying still in wet grass from dark to noon before they are tested on a bow. The graduates are slow by any battlefield standard and are hired anyway, as scouts, hunters, fortress sharpshooters and the personal bowmen of Vedyari nobility. Its lane along the [[place-sarvedarivr|Sarveda bank]] runs six hundred paces, the longest range of the four halls.
+The graduates are slow by any battlefield standard and are hired anyway, as scouts, hunters, fortress sharpshooters and the personal bowmen of Vedyari nobility.
 
 ## See Also {#see-also}
 

@@ -3,10 +3,30 @@ shortcode: elavendreadvguide
 name: {full: Élavendre Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to Élavendre—its houses and bards, the tree line the crown does not cross, and the ways a campaign begins there.
+description: A short player and GM introduction to Élavendre, its houses and bards, the tree line the crown does not cross, and the ways a campaign begins there.
 tags: []
 data: {packFolder: adventurersguides, culture: elavendriclt}
 ---
+
+> At dusk the crown's riders drew rein where the pasture ended.
+>
+> The grass there was cropped short by sheep. Ahead of them the beeches began, old and close together, and the light under them was already blue. There was no wall, no ditch and no stone.
+>
+> The captain sat his horse with both hands on the pommel. "This is as far as we go," he said, not to anyone.
+>
+> The bard rode up beside him, a tall woman in a moss-green cloak with a strip of birch bark knotted at her collar. She got down, lifted her harp from her back and walked forward alone.
+>
+> A man stepped out from behind the first trunk, a Warden in lichen-brown with a staff held across his body. He did not speak. The staff was answer enough.
+>
+> She stopped an arm's length from it. She put her fingers to the strings and sang the line of the House of Hálvireth, name by name, back to the old blood. Her voice was low, and it carried across the grass to the riders. It took a long time. The captain's horse shifted and was quieted. Wind moved in the beech leaves in time with the harp.
+>
+> When she reached the last name the Warden lowered the staff a hand's breadth. "Sung well," he said.
+>
+> She bowed. She turned and walked back across the cropped grass, and the riders made room for her. Behind her the Warden stayed at the edge of the trees until the last of the light was gone.
+
+_From [[affiliation-kngdmlvndr|Élavendre]], [[affiliation-alndnwrdns|the Áelendan Wardens]], [[lore-treelinelay|The Lay of the Tree Line]] and [[lore-hlvrthline|The Line of the House of Hálvireth]]._
+
+The tree line runs the length of the kingdom. You come to Élavendre by barge at dawn, up the Berav to Péravel.
 
 > Morning comes up the [[place-beravriver|Berav]] as a white mist, and your barge slides out of it under the first of the bridges. The arch is pale stone furred with a trained vine, its leaves still beaded with the night's rain, and the drip from them runs cold down your collar. On the quays of [[place-beravel|Péravel]] the bargemen in oiled gray wool walk their poles back along the gunwales without a word, and a crane creaks as it swings a bale of hill fleece onto the stones. The air smells of river weed, wet slate, and the woodsmoke of a glasshouse furnace somewhere upstream. Above the warehouses, towers of the same pale stone climb out of the mist with gardens on their terraces, and the gardens run into the wood behind the city without a wall to say where one stops.
 >

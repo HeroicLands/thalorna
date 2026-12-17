@@ -51,7 +51,7 @@ He knows every field in the dale, what it yields in a good year and a bad one, a
 
 ### Weaknesses
 
-He trusts the dale's ways more than any stranger's, and a trader who wants more of the surplus finds him slow to bargain and quick to refuse.
+He trusts the dale's ways more than any stranger's, and he is slow to bargain with outsiders and quick to refuse them.
 
 ## Social
 

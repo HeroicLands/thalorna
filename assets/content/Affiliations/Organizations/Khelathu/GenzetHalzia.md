@@ -57,7 +57,7 @@ A governor who arrives with allies already secured leaves with what he came for.
 
 ## The Order Now {#present}
 
-The Halzi'a of the selats of [[affiliation-empireakhlth|Au'Khelathu]] meet in session, each speaking for his own province. In a season they bargain taxation and levies with the imperial center, and water, roads and boundary disputes with one another. The flood takes the boundary stones every year, so surveyors re-walk the fields each spring and a boundary dispute is a regular item on the table. A Halzi'a commands his selat's levies, collects its taxes and dispenses its justice, so what he agrees in session is what his province then does. Governors who bring allies secured before the session opens come home with what they sought; those who come alone pay for each vote.
+Boundary disputes are a frequent item before the council.
 
 ## See Also {#see-also}
 

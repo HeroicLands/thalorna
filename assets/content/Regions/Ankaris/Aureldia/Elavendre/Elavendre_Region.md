@@ -57,7 +57,7 @@ At the heart of it lie the [[lore-aralwen|Araelwen]], the land's core mystery: t
 
 ### The Élavendri
 
-The Élavendri are the settled, urbanized majority—the people of the kingdom, its cities, farms, and coastal towns. Descendants of the Pelwar nomads who migrated from the east, they became over centuries a courtly people whose worship still keeps the old rites of grove, stone and well. Their cities are built of pale stone, with tall towers, bridges woven with living vines, and gardens that run on into the wild.
+The Élavendri are the settled, urbanized majority, the people of the kingdom, its cities, farms, and coastal towns. Descendants of the Pelwar nomads who migrated from the east, they became over centuries a courtly people whose worship still keeps the old rites of grove, stone and well. Their cities are built of pale stone, with tall towers, bridges woven with living vines, and gardens that run on into the wild.
 
 Élavendri society is aristocratic, organized around ancient noble houses. The nobility are expected to be patrons of the arts, stewards of the land, and practitioners (or at least appreciators) of magic. Commoners are farmers, craftspeople, and merchants, and their standard of living is relatively high beside that of many other Ankarian cultures. Across the [[place-midhalnrgn|Midhalión Region]] the Élavendri are known as artists, poets, musicians, and scholars of the arcane. Their bards are the best known of them: the Bardic Colleges train them in oral poetry, history and magic, and the kingdom sends them abroad as envoys.
 
@@ -65,15 +65,15 @@ Noble houses take pains to trace their ancestry back to the Áelendan, and a con
 
 ### The Áelendan
 
-The **Áelendan**—also known as the **People of the Pact**—are the ancestor people of the Élavendri: tribes who never settled into the kingdom's cities and who have maintained the old ways since before the founding of the monarchy. They live in the mountainous interior of Élavendre, organized in tribal communities that follow traditions stretching back to the earliest Pelwar settlement of the region. They eschew the modern cities and the ways of the kingdom, living close to the land as their forebears did.
+The **Áelendan**, also known as the **People of the Pact**, are the ancestor people of the Élavendri: tribes who never settled into the kingdom's cities and who have maintained the old ways since before the founding of the monarchy. They live in the mountainous interior of Élavendre, organized in tribal communities that follow traditions stretching back to the earliest Pelwar settlement of the region. They eschew the modern cities and the ways of the kingdom, living close to the land as their forebears did.
 
-The Áelendan speak [[skill-aelendlng|Áelendi]], an older tongue from which modern [[skill-elvndrlng|Élavendri]] descends, and it has not changed in hundreds of years. The two languages are related but distinct—an Élavendri speaker can catch fragments and occasional phrases of Áelendi, but cannot hold a conversation in it without study.
+The Áelendan speak [[skill-aelendlng|Áelendi]], an older tongue from which modern [[skill-elvndrlng|Élavendri]] descends, and it has not changed in hundreds of years. The two languages are related but distinct: an Élavendri speaker can catch fragments and occasional phrases of Áelendi, but cannot hold a conversation in it without study.
 
-The relationship between the two peoples is one of mutual respect. The Élavendri recognize the Áelendan as their ancestor people and the crown of the [[affiliation-kngdmlvndr|Kingdom of Élavendre]] protects the Áelendan tribal areas by law. Áelendan ways and sacred sites are respected, and the kingdom's courts will act against anyone who encroaches on tribal lands. The Áelendan, for their part, acknowledge the kingdom without submitting to it—they govern themselves by their own customs and answer to their own elders.
+The relationship between the two peoples is one of mutual respect. The Élavendri recognize the Áelendan as their ancestor people and the crown of the [[affiliation-kngdmlvndr|Kingdom of Élavendre]] protects the Áelendan tribal areas by law. Áelendan ways and sacred sites are respected, and the kingdom's courts will act against anyone who encroaches on tribal lands. The Áelendan, for their part, acknowledge the kingdom without submitting to it: they govern themselves by their own customs and answer to their own elders.
 
 #### The Áelendan Wardens
 
-The most widely known Áelendan institution is the [[affiliation-alndnwrdns|Áelendan Wardens]]—an ancient order tasked with protecting the sacred sites of the mountains and deep forests, and above all the Araelwen, the sacred thin places connected to the fae. The Wardens patrol the boundary between the settled lowlands and the wild interior. Trespassers who stumble into sacred territory are warned once and escorted out; those who persist or who desecrate a site are dealt with harshly. The Wardens are skilled trackers, archers, and survivalists, and they know the mountain passes and forest paths better than any outsider can.
+The most widely known Áelendan institution is the [[affiliation-alndnwrdns|Áelendan Wardens]], an ancient order tasked with protecting the sacred sites of the mountains and deep forests, and above all the Araelwen, the sacred thin places connected to the fae. The Wardens patrol the boundary between the settled lowlands and the wild interior. Trespassers who stumble into sacred territory are warned once and escorted out; those who persist or who desecrate a site are dealt with harshly. The Wardens are skilled trackers, archers, and survivalists, and they know the mountain passes and forest paths better than any outsider can.
 
 The kingdom's authorities accept the Wardens' jurisdiction over sacred sites without question. No Élavendri noble, however ambitious, challenges a Warden on the Warden's own ground.
 
@@ -85,7 +85,7 @@ Sacred groves, standing stones, and holy wells are places of worship alongside m
 
 ## Magic {#magic}
 
-The [[affiliation-ordoarcanis|Thordimalon]] maintains a substantial presence in the kingdom's cities—the [[affiliation-univperavel|University of Péravel]] is the largest [[affiliation-panepistmm|Epistémion]] campus outside of the [[affiliation-vylarinmpr|Vilérian Empire]], with multiple Zulen (fellowship) chapterhouses—but its authority is contested by the kingdom's own traditions. [[affiliation-bardicolgs|The Bardic Colleges]] (the Bardic Circle), [[affiliation-groveconcl|the Grove Council]], and the Áelendan guard magical practices that predate the Order by centuries, and the struggle between these institutions and the Order for influence over the kingdom's supernatural life is the main quarrel of Élavendren politics. The crown's settled position is that the Order is **permitted and limited**: it may hold its houses, teach, and practice within the cities, and it may not extend that reach into the tribal lands, the sacred sites or the deep forest. Where the limit runs is not the Order's to argue—the [[affiliation-alndnwrdns|Wardens]] enforce it, and the courts back them. In the cities the contest is accordingly conducted through civilized rivalry; beyond the walls it turns deadly (see [[affiliation-kngdmlvndr|the Thordimalon in Élavendre]]).
+The [[affiliation-ordoarcanis|Thordimalon]] maintains a substantial presence in the kingdom's cities: the [[affiliation-univperavel|University of Péravel]] is the largest [[affiliation-panepistmm|Epistémion]] campus outside of the [[affiliation-vylarinmpr|Vilérian Empire]], with multiple Zulen (fellowship) chapterhouses, but its authority is contested by the kingdom's own traditions. [[affiliation-bardicolgs|The Bardic Colleges]] (the Bardic Circle), [[affiliation-groveconcl|the Grove Council]], and the Áelendan guard magical practices that predate the Order by centuries, and the struggle between these institutions and the Order for influence over the kingdom's supernatural life is the main quarrel of Élavendren politics. The crown's settled position is that the Order is **permitted and limited**: it may hold its houses, teach, and practice within the cities, and it may not extend that reach into the tribal lands, the sacred sites or the deep forest. Where the limit runs is not the Order's to argue; the [[affiliation-alndnwrdns|Wardens]] enforce it, and the courts back them. In the cities the contest is accordingly conducted through civilized rivalry; beyond the walls it turns deadly (see [[affiliation-kngdmlvndr|the Thordimalon in Élavendre]]).
 
 The fae influence that makes Élavendre rich in magic shows in strange lights in the forest, paths that shift between visits, and encounters with beings that are neither fully mortal nor fully divine. This richness draws the Order's interest, and the traditional institutions mean to keep it beyond the Order's grasp.
 
@@ -96,7 +96,7 @@ simply have their way.
 
 **The Order wants a great deal from Élavendre**, and makes no secret of it. The Order holds that nowhere else in the
 known world is the veil this thin over this much ground. Here are Araelwen by the score, seated spirits,
-living fae sites, a documented relationship with the [[lore-flksenali|Senali]], and arcane materials—the gemstone of [[place-sorvanda|Sórvanda]] above all—in quantities that exist nowhere the Order can
+living fae sites, a documented relationship with the [[lore-flksenali|Senali]], and arcane materials, the gemstone of [[place-sorvanda|Sórvanda]] above all, in quantities that exist nowhere the Order can
 reach. Everything the Order most wishes to study is here, and most of it is behind a line it is not
 allowed to cross.
 
@@ -113,7 +113,7 @@ The crown is therefore in the position of profiting from an institution that is 
 its own ancestor-people, and of holding a line it did not draw and cannot afford to abandon.
 
 And its cordiality has a hard ceiling. The royal house **must** keep the Áelendan content, and cannot
-be seen as too close to the Order—still less as allied with it. Élavendren legitimacy runs through the
+be seen as too close to the Order, still less as allied with it. Élavendren legitimacy runs through the
 old blood: the noble houses compete to trace their descent to the Áelendan, the monarchy's own claim
 rests on that descent, and the crown cannot govern the interior at all except through Wardens who
 answer to the tribes. A king who was believed to have taken the Order's side would face no rebellion, but something worse
@@ -132,7 +132,7 @@ scholars are received at court, and the University is left to teach. Nothing abo
 the royal house is warm toward the Order, and means it.
 
 Movement **inward** is where the welcome quietly stops. It is never refused outright. It is deferred,
-complicated, and above all _discouraged on grounds of safety_—the interior is dangerous, the
+complicated, and above all _discouraged on grounds of safety_: the interior is dangerous, the
 Áelendan are proud and unpredictable, the crown could not answer for what might
 happen to a distinguished visitor beyond the tree line. And since the crown would not dream of leaving
 its guests to chance, it provides **guides** to mediate any contact with the tribes.
@@ -142,7 +142,7 @@ the Order anywhere that matters. An expedition guided out of [[place-liranel|Lir
 country, meet real tribesfolk, and come back with real notes about nothing of consequence.
 
 **The Order knows.** It has known for generations, and maintains the fiction anyway, because the fiction
-is what keeps its foot in the door—and because an institution that cannot get in by the front will
+is what keeps its foot in the door, and because an institution that cannot get in by the front will
 try the back. Order agents work the countryside on their own account, looking for the sites, and this is
 where the polite arrangement stops being polite: a scholar taking guided tea with an elder is diplomacy,
 and the man three valleys away with a sketchbook is not.
@@ -160,15 +160,15 @@ The Order's scholars cannot reach them with the crown's guides, and the Wardens 
 
 ### The Senali
 
-Élavendre's magical character is cultural, and it also comes from the kingdom's nearness to the [[lore-flksenali|Senali]], the elder race whose enclaves in the deep forests of the western coast predate human settlement by thousands of years. Both the Áelendan and the Élavendren royal family have maintained a relationship with the local Senalian communities for centuries. The tie is no political alliance, but a neighborly understanding. The Senali have kings, queens and lords of their own, who do not work as human ones do, and the royal family's formal relation is carried day to day by Áelendan intermediaries. Humans and Senali share the same forests and have, over many generations, learned to respect each other's presence.
+Élavendre's magical character is cultural, and it also comes from the kingdom's nearness to the [[lore-flksenali|Senali]], the elder race whose enclaves in the deep forests of the western coast predate human settlement by thousands of years. Both the Áelendan and the Élavendren royal family have maintained a relationship with the local Senalian communities for centuries. The tie is no political alliance, but a neighborly understanding. The Senali have kings, queens and lords of their own, who do not work as human ones do, and the royal family's formal relation is carried day to day by Áelendan intermediaries. Humans and Senali share the same forests.
 
-The Áelendan grove traditions—the sacred groves, the nature spirits, the bardic magic—draw on real contact with the Senali, and on what the Áelendan take the forests' other inhabitants, the fae among them, to be. The Senali are not of the fae. The bardic colleges preserve songs and stories that the Senali have shared with them, and Áelendan grovekeepers practice forms of magic that bear a distant, diluted resemblance to Senalian arts. The Senali tolerate this—perhaps even encourage it—in a way they do not elsewhere.
+The Áelendan grove traditions (the sacred groves, the nature spirits, the bardic magic) draw on real contact with the Senali, and on what the Áelendan take the forests' other inhabitants, the fae among them, to be. The Senali are not of the fae. The bardic colleges preserve songs and stories that the Senali have shared with them, and Áelendan grovekeepers practice forms of magic that bear a distant, diluted resemblance to Senalian arts. The Senali tolerate this, perhaps even encourage it, in a way they do not elsewhere.
 
-For centuries scholars, diplomats and envious monarchs have asked why the Senali have opened themselves to the Áelendan. The Senali have never explained, and the Áelendan do not discuss it. Élavendre keeps a living connection to the eldest age of the world, as few other human realms do.
+Foreign scholars and courts have asked why the Senali have opened themselves to the Áelendan. The Senali have never explained, and the Áelendan do not discuss it.
 
 ## Relations
 
-Élavendre has close cultural ties with the [[place-provenzrgn|Provénzia Region]] to the south, sharing the Pelwar heritage and a love of the arts. Its relationship with the [[affiliation-vylarinmpr|Vilérian Empire]] is more complicated—while never fully conquered by the Vilérian Empire, Élavendre was long a vassal state ([[lore-elvtribute|The Tribute of Élavendre]]) and retains some Vilérian cultural influence. The island of [[place-eilwith|Eilwìth]] lies to the **north-west**, some two hundred and thirty sea-miles off the Élavendren coast—almost due west of [[place-vrystwald|Vristwald]] and south-west of the [[place-nrdlndsrgn|Nordlands]]—and the two have deep historical and cultural connections. [[affiliation-kingdmdnvr|Dúnavarre]] occupies the island's south-eastern shore, the side that faces Élavendre, and relations are **very cordial**: the mage **[[affiliation-dunavarsynod|Synod]]** that governs Dúnavarre has kept close relations with the Élavendren royal house for generations, although the kingdom permits the Order only on a short leash.
+Élavendre has close cultural ties with the [[place-provenzrgn|Provénzia Region]] to the south, sharing the Pelwar heritage and a love of the arts. Its relationship with the [[affiliation-vylarinmpr|Vilérian Empire]] is more complicated: never fully conquered by the Vilérian Empire, Élavendre was long a vassal state ([[lore-elvtribute|The Tribute of Élavendre]]) and retains some Vilérian cultural influence. The island of [[place-eilwith|Eilwìth]] lies to the **north-west**, some two hundred and thirty sea-miles off the Élavendren coast (almost due west of [[place-vrystwald|Vristwald]] and south-west of the [[place-nrdlndsrgn|Nordlands]]), and the two have deep historical and cultural connections. [[affiliation-kingdmdnvr|Dúnavarre]] occupies the island's south-eastern shore, the side that faces Élavendre, and relations are **very cordial**: the mage **[[affiliation-dunavarsynod|Synod]]** that governs Dúnavarre has kept close relations with the Élavendren royal house for generations, although the kingdom permits the Order only on a short leash.
 
 Relations with the [[place-nrdlndsrgn|Nordlands]] are the exception to Élavendre's general diplomacy, and a long-standing one. **Nordmen** raiders have struck the northern coast for centuries, and the kingdom's memory of them is unforgiving ([[lore-northshorefire|The Burning of the North Shore]]). King [Thélmoren]{.name data-type="being/npc"} swore, when [[lore-southrnfleets|the Southern Fleets]] burned the north shore, that the crown would make no treaty with the Nordmen, and there has been no treaty, no embassy and no appetite for either since. To the north across [[place-liserebay|Lísere Bay]] lie the Varokh tribes of [[place-vrystwald|Vristwald]] and the [[lore-grukarfolk|Grukar]] bands ranging out of [[place-grkrhlmrgn|Grukarholm]], whose raiding on the northern shore and the eastern hills comes in every generation.
 
@@ -230,7 +230,7 @@ The kingdom's economy runs inward and then out again: raw material from the four
 : The sacred thin places of the mountains and deep forests, kept by the Wardens, forbidden to outsiders, and wanted by the Order above everything else in the land.
 
 [[lore-faecourts|The Fae Courts]]
-: Courts of the fae rumored to lie in the deepest forests. The tales give them rulers of great power, and say those rulers now and then meddle in mortal affairs.
+: Courts of the fae rumored to lie in the deepest forests. The tales give them rulers, and say those rulers sometimes meddle in mortal affairs.
 
 [[affiliation-bardicolgs|The Bardic Colleges]]
 : Institutions of learning that combine musical training, oral history, magical study, and diplomacy. Élavendren bards go out across Midhalión as ambassadors, historians, and spies.
@@ -240,7 +240,7 @@ The kingdom's economy runs inward and then out again: raw material from the four
 
 ## Character
 
-The forests are old—older than any wood left in the cleared, farmed landscapes of the [[place-vylariargn|Viléria Region]] and the Provénzia Region—and the Élavendren believe the boundary between the mortal world and the fae realm is thin.
+The forests are old (older than any wood left in the cleared, farmed landscapes of the [[place-vylariargn|Viléria Region]] and the Provénzia Region) and the Élavendren believe the boundary between the mortal world and the fae realm is thin.
 
 ## Current Situation {#present}
 

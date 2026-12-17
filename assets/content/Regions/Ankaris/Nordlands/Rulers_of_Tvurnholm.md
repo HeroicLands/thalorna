@@ -43,7 +43,7 @@ The Rulers of Tvurnholm are the governing council of [[place-tvurnholm|Tvurnholm
 
 ## How It Governs {#how-it-governs}
 
-The council posts the gate watch and pays it. It also keeps the bounty, the largest in northern history, dead or alive, that by the songs it set on [[being-sklfmylfrtng|Skulfmil Fire-Tongue]] in [The Age of Halls]{.name data-type="lore/calendar"}.
+The council posts the gate watch and pays it.
 
 ## Current Situation {#present}
 
@@ -51,7 +51,7 @@ At every new year the council reads the bounty on Skulfmil Fire-Tongue into its 
 
 ## History {#history}
 
-The saga of [[being-sklfmylfrtng|Skulfmil Fire-Tongue]] tells how he came into Tvurnholm in [The Age of Halls]{.name data-type="lore/calendar"} disguised as a traveling bard. His stories questioned the city's laws, mocked its rulers and urged its people to think for themselves. His following grew until the people rose and riots took the city, and by the time the rulers understood what had happened he had moved on and left the city in ruins. The rulers outlasted the riots and set that bounty on his head. They have not forgiven the riots.
+The saga of [[being-sklfmylfrtng|Skulfmil Fire-Tongue]] tells how he came into Tvurnholm in [The Age of Halls]{.name data-type="lore/calendar"} disguised as a traveling bard. His stories questioned the city's laws and mocked its rulers. His following grew until the people rose in riots, and by the time the rulers understood what had happened he had moved on and left the city in ruins. The rulers outlasted the riots and set a bounty on his head, dead or alive, the largest in northern history. They have not forgiven the riots.
 
 ## See Also {#see-also}
 

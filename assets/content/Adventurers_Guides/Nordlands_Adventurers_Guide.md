@@ -3,38 +3,32 @@ shortcode: nordlandsadvguide
 name: {full: Nordlands Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "A widow asks a singer to stop before the last verse. Choose a place in a northern hall and learn who can speak for you at the assembly."
+description: "A skald repeats a young man's boast. Choose a place in a northern hall and learn who can speak for you at the assembly."
 tags: []
 data: {packFolder: adventurersguides, culture: nordheimnclt}
 ---
 
-> She knew the song as well as he did. Her husband had paid for it, and the children liked the part about the whale.
+> By the fourth horn the benches were loud, and the young man at the end of the near bench was loudest.
 >
-> When the singer came to the last verse she put her cup on the table.
+> He stood on the bench with his cup in the air. The hall had come to hear a skald, but it was listening to him. "Before the ice is out of the fjord," he said, "I will bring back a whale's tooth for every cup in this hall!"
 >
-> "Wait."
+> The hall roared. Somebody shouted that there were forty cups at least, and the young man shouted back that he could count.
 >
-> On the seventh night after a death, the family settled the dead man's affairs. Her son was waiting to drink to his inheritance. Now he sat down again.
+> Then the skald set down his own cup. He was a lean man who had been sitting so still that half the hall had forgotten him. He stood and said the sentence back in a flat voice, the same words in the same order, and ended it with "for every cup in this hall." Nobody had asked him to.
 >
-> "My husband paid for those skins," she said. "I helped load the grain myself."
+> The laughter went out bench by bench, starting at the far end. The young man's mother looked into the flames.
 >
-> "I sang the payment last winter."
+> "I was drunk," the young man said.
 >
-> "Then why are we still singing about skins?"
+> "You were," said an old woman by the lamp. She did not say it unkindly.
 >
-> The singer turned to the children on the bench behind him.
+> He looked down at his cup. His sister took it from him, filled it and gave it back, and he drank it standing.
 >
-> "How does it go?"
->
-> The smallest boy stood up. He sang the verse about his father's ship, the grain, the skins and the safe return. He took a great breath.
->
-> "And three more winters, grain for grain."
->
-> His mother looked down the bench at the other children. Every one of them had drawn breath in the same place.
+> At the high seat the host said nothing. He took a knife from his belt and cut a notch in the edge of the table, among the older ones. Then the skald sat, and the hall began, quietly, to eat again.
 
-_From [[lore-kinhalcrdt|Kin and Hall Credit]] and [[lore-nrdlndsfnrl|The Pyre, the Ship and the Howe]]._
+_From [[lore-nordheimnclt|The Nordheimn]], [[lore-kinhalcrdt|Kin and Hall Credit]] and [[affiliation-skaldscrcl|The Skalds' Circle]]._
 
-A debt announced at a feast belongs to the hall. A skald, a sworn singer, keeps it in verse. The skald recites the payments too. **When you inherit a hall, you take on what it still owes.** The witnesses may include a crew of sailors, a guest who stayed one night and every child who learned the song.
+The young man has promised a whale's tooth for every cup in front of a hall full of witnesses. A **skald** is a sworn singer trained to repeat those words exactly. Break a promise like that and your family and your hall lose standing too.
 
 Most of the two million people of the [[place-nrdlndsrgn|Nordlands Region]] live along the water. A narrow strip of barley and oats at the head of a fjord can feed only so many. A promise to deliver grain next winter can keep a hall trading all summer.
 
@@ -79,6 +73,8 @@ A woman may own property, divorce and manage the holdings while the ships are aw
 
 Imagine you bring a winter's catch of furs to a hall. You want grain at the next harvest and a tool today. Announce the bargain at the evening feast. The [[affiliation-skaldscrcl|Skalds' Circle]] trains its members to recite it accurately even against the person who feeds them. Announce the settlement at a feast too.
 
+A debt announced at a feast belongs to the hall. A skald keeps it in verse and recites the payments too. **When you inherit a hall, you take on what it still owes.** The witnesses may include a crew of sailors, a guest who stayed one night and every child who learned the song.
+
 The poem [[lore-vyldgyldra|Vuldgeldra]] praises a lord who shared a stranded whale in a hungry winter. It compares a witnessed debt to a burial mound, a howe. Both are protected.
 
 [A debt said is a howe:/nobody digs in it.]{.verse}
@@ -119,7 +115,7 @@ In the shipyards people argue about a death by sickness. Can a daughter who died
 
 ### The seventh night
 
-When the sea keeps a body, the family raises a stone on the headland and cuts the name in runes. At the funeral feast, the grave-ale, a skald or the eldest of the kin praises the dead. The family reckons debts both ways. Only then does the heir drink standing, swear an oath before the guests and take the high seat.
+When the sea keeps a body, the family raises a stone on the headland and cuts the name in runes. At [[lore-nrdlndsfnrl|the funeral feast]], the grave-ale, a skald or the eldest of the kin praises the dead. The family reckons debts both ways. Only then does the heir drink standing, swear an oath before the guests and take the high seat.
 
 ## Before You Go {#before-you-go}
 

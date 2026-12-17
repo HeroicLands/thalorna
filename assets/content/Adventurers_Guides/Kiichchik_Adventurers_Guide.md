@@ -3,40 +3,34 @@ shortcode: kiichchikadvguide
 name: {full: Kì'ìch'chik Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "A midwife and a priest disagree about when a child may be marked. Ask for an open day, send a letter or follow the white roads to the last gate."
+description: "A ship reaches the reef after losing count of the days. Ask for an open day, send a letter or follow the white roads to the last gate."
 tags: []
 data: {packFolder: adventurersguides, culture: kiichchikclt}
 ---
 
-> "Wait," the priest said. "It opens at dawn."
+> The ship had been three weeks out of sight of any shrine, and the master had lost count of the days somewhere in the second.
 >
-> The midwife got a wet finger between the baby's fists and touched the little forehead.
+> At dusk the cliff came up gray out of the haze, with the white wall along its top and the temple at its edge, and the master took the helm himself. He looked for the two lamps, one above the other, that marked the gap in the reef. The windows were dark.
 >
-> "There," she said to the mother. "Now you can both sleep."
+> He stood the ship off outside the surf, and the crew sat along the rail and watched the shore.
 >
-> The young priest had come in to see his sister and the child. He still had the bundle of knotted cords under his arm. He put it down beside the bed and felt for the right one in the dark.
+> Nothing moved on the beach. The stair up the cliff was empty, and no smoke rose from the temple.
 >
-> "It opens at dawn," he said again. "Look. I've brought you the day."
+> Then a voice carried thinly down the stair and across the water. A young priest stood at its foot with a basket of cords on his hip and one hand cupped at his mouth.
 >
-> "Lovely," said his sister. "Can you bring me a dry cloth?"
+> "What day did you sail?"
 >
-> He found one. At the door he caught up with the midwife.
+> The master did not answer. He looked at the mate, and the mate looked at the cook. The cook began to count on his fingers, his lips moving. The boy beside him folded down his thumbs one at a time. They disagreed at the second week and started again.
 >
-> "What hour shall I say you marked him?"
+> On the cliff, two men in plain mantles climbed to the temple's seaward windows with tapers. Behind the upper window a lamp took, and then a second behind the window below it. The two yellow lights stood in line above the crew's heads.
 >
-> "What hour was he born?"
->
-> "A little before midnight."
->
-> She gave him his lamp.
->
-> "Then you know what hour."
+> The crew were still counting. At the foot of the stair the priest waited for the number.
 
-_From [[lore-kiichchikclt|the customs of the heartland]] and [[lore-chumtsena|the water priestesses' practice at birth]]._
+_From [[place-tzokilkul|Ts'okilkul]], [[lore-itsaniclndr|The Itsani Calendar]] and [[affiliation-chumishlan|The Speaking Road]]._
 
-The water priestesses mark a child at the hour of birth. The sun's priests say the rite should wait for an open day. The women keep marking the children.
+Line up the two lamps and you can find the gap in the reef. Finding your place in the calendar is harder. The priest has the count on his cords. The crew lost theirs out at sea, beyond the last shrine, where even the priests' tables give no answer.
 
-In the cities of [[place-centralkiichchik|Central Kì'ìch'chik]], ask a priest **when you can begin**. The answer depends on what you want to do. A good day to sow can be closed to a wedding. The priests carry the calendar along white roads on knotted cords. Beyond the last shrine even the people who calculate the days decline to give an answer.
+In the cities of [[place-centralkiichchik|Central Kì'ìch'chik]], ask a priest **when you can begin**. The answer depends on what you want to do. A good day to sow can be closed to a wedding. The priests carry the calendar along white roads on knotted cords.
 
 ## A Character from Here {#a-character-from-here}
 
@@ -86,6 +80,8 @@ A family can save for years to send someone on pilgrimage to [[place-tzomalchali
 ### Who can give you a day?
 
 At K'ankul [[affiliation-ishilanshulum|the Star House]] calculates the tables. A farmer pays to learn when to sow. A ruler needs a day for war. The last five days of the year are called [[lore-itsaniclndr#doors|the doors]]. Begin nothing then.
+
+Even the priests disagree about some days. The water priestesses mark a child at the hour of birth. The sun's priests say the rite should wait for an open day. The women keep marking the children.
 
 The priests call their magic [[lore-chumtsena|Ch'um Ts'ena]], the Speaking of the Day. A priest learns a rite in full and pays for a small one with blood from tongue or ear. Great rites draw on the whole city's offerings. At the end of a twenty-day month the Warden of the Debt announces the balance. A city in deficit must wait.
 

@@ -44,11 +44,11 @@ For a Grimvar, the account of who owes whom in [[place-malagna|Malagna]] starts 
 
 ## How It Is Ruled {#how-it-is-ruled}
 
-The Grimvar are one of the two great clans of [[place-malagna|Malagna]] and stand under the crown at [[place-gnarthborg|Gnarthborg]] like every other. A jarl speaks for the clan, and the Grimvar jarl is [[being-mrvthnglrvndk|Marvthann Glurvendik]], who lives at [[place-braldheim|Braldheim]] beside the howe. In the quarrel's first generation it was the Grimvar jarl's brother who burned the clan's half of the oath-stave before the priest of [[affiliation-frodvin|Frodvin]].
+The Grimvar are one of the two great clans of [[place-malagna|Malagna]] and stand under the crown at [[place-gnarthborg|Gnarthborg]] like every other. A jarl speaks for the clan, and the Grimvar jarl is [[being-mrvthnglrvndk|Marvthann Glurvendik]], who lives at [[place-braldheim|Braldheim]] beside the howe. In the quarrel's first generation a priest of [[affiliation-frodvin|Frodvin]] walked between [[place-braldheim|Braldheim]] and [[place-malstead|Málstead]] to seek peace.
 
 ## The Present Quarrel {#present}
 
-The Grimvar hold that the Málstead wergild is unsettled, because a burned half of a stave binds no one. The clan keeps [[miscgear-crwnwyrm|the Crown of the Wyrm]] in its howe at [[place-braldheim|Braldheim]], and the clan's tellers use the guardian beneath it as proof that the Crown is more than a king's ornament. The [[affiliation-hrafanvar|Hrafanvar]] answer that fear keeps the Crown off Grimvar heads, and the two clans each mean to see their own candidate chosen when the ting next names a king of [[place-malagna|Malagna]].
+The Grimvar hold that the Málstead wergild is unsettled, because a burned half of a stave binds no one. The clan keeps [[miscgear-crwnwyrm|the Crown of the Wyrm]] in its howe at [[place-braldheim|Braldheim]], and the clan's tellers use the guardian beneath it as proof that the Crown is more than a king's ornament. The [[affiliation-hrafanvar|Hrafanvar]] answer that fear keeps the Crown off Grimvar heads.
 
 ## Holdings {#holdings}
 
@@ -60,7 +60,7 @@ Malagna's crown passed to the line of Hlurthann I after the ice at [[place-skalf
 
 ## Relations {#relations}
 
-A [[affiliation-hrafanvar|Hrafanvar]] shipwright killed the boy. The Hrafanvar offered wergild, and the Grimvar refused it and took a life; the Hrafanvar answered with two. A priest of [[affiliation-frodvin|Frodvin]] walked between [[place-braldheim|Braldheim]] and [[place-malstead|Málstead]] to seek peace, and both jarls marked a split oath-stave. Then the Grimvar jarl's brother burned his clan's half before the priest. The Grimvar say that a burned half leaves no binding bargain, and that the dead are counted differently in their halls than in the Hrafanvar's.
+The quarrel with the [[affiliation-hrafanvar|Hrafanvar]] began with a Grimvar boy killed in a shipyard. The Grimvar say that a burned half leaves no binding bargain, and that the dead are counted differently in their halls than in the Hrafanvar's.
 
 ## The Crown in the Howe
 
@@ -79,7 +79,7 @@ Keeps
 
 ## Hooks {#hooks}
 
-- **The guardian.** The Grimvar tellers say one man who went down into the howe thought the Crown looked back at him. A party hired to see the Crown asks the Grimvar for leave and for a guide, and is told what the guardian is.
+- **The guardian.** A party hired to see the Crown asks the Grimvar for leave and for a guide, and is told what the guardian is.
 - **The burned half.** The Grimvar hold that a burned half binds no one. A party hired to settle the wergild argues the point against the Hrafanvar, who still hold their half.
 - **The king's candidate.** Each clan means to see its candidate chosen when the ting next names a king of Malagna. A party that serves the Grimvar in that contest is serving against the Hrafanvar.
 

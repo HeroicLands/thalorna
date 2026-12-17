@@ -3,36 +3,28 @@ shortcode: khazariadvguide
 name: {full: Khazari Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "Two sisters wake twenty years apart in age. Play a Khazár, bring a cart of grain to a cliff city or trade for its work in a mountain market."
+description: "A city wakes inside a cliff. Play a Khazár, bring grain to the gate or trade for the city's work in a mountain market."
 tags: []
 data: {packFolder: adventurersguides, culture: khazariclt}
 ---
 
-> Her sister had promised to wake her with a song. She woke to the sound of somebody trying very hard to carry a tune in a register too high for her.
+> For nineteen winters the farmers of the valley had carried sacks up the terraces to a cliff that never answered.
 >
-> She joined in. The other singer gave up halfway through the verse and laughed.
+> On the morning the last of the barley went in, the guardian at the door did not tally it. She was stooped now, her pads worn smooth, though she had stood at that door when the men hauling the sacks were boys. She laid her broad four-digited hand flat on the stone beside the door and held it there. The farmers set their loads down in the court. Nobody spoke.
 >
-> "You sound like our mother."
+> Far inside the cliff, something tapped. It was a single knuckle on rock, once. Another answered from deeper in, then a third, then a hundred, rising through the face like rain starting on a roof. The farmers felt it in their boots.
 >
-> "I've had time to practice."
+> The guardian pressed the seam of the door with the heel of her hand. She did not strike it. The slab, which every child in the valley had taken for a shadow, moved inward on its own weight.
 >
-> They lay side by side on the stone until the rumble of the other voices in the chamber grew loud enough to shake the floor. Then her sister took her hand. The old burn across the palm was still there. She ran a digit along a deep new scar that began at the wrist.
+> The first Khazár to come out stopped on the sill with her head tilted. She breathed in through the slits at her neck: barley, oxen, and a crowd of people standing very still. The farmers lowered their eyes, though she had none to meet. Then she turned her smooth face toward the guardian and made a sound too high for most of them to hear, and the guardian answered it.
 >
-> "Did you do that on watch?"
->
-> "I did it teaching an apprentice."
->
-> "They let you teach?"
->
-> "She teaches now, too."
->
-> Outside the chamber somebody called for the master. Her sister squeezed her hand and went to answer.
+> Inside the rock a voice began to read out numbers. It was the tally of the sacks, read to a city that had not finished waking.
 
-_From [[lore-flkkhazar|Khazár Folk]] on the guardians and [[lore-khazariclt|Khazari life in a waking hold]]._
+_From [[lore-flkkhazar|The Khazari]]._
 
-The sisters could have been the same age at their last supper together. A **hold** is a city in a cliff. Most of its people sleep for about twenty years at a stretch. They eat nothing and don't age. A few stay awake as **guardians**. If you take a watch that lasts a whole slumber, you spend twenty years of your life on it.
+The guardian lived through every one of those winters. The woman who stepped out of the cliff slept through them all. In a Khazari **hold**, a city inside a mountain, most people sleep for about twenty years at a stretch. They eat nothing and don't age. If you take a guardian's watch through a whole slumber, you spend twenty years of your life on it.
 
-The Khazari live high in the mountains where they find the stone and ore they want. The land can't feed a city. Human families in the valleys help fill its storehouses while it sleeps. When there's enough food, the guardians wake the city for about ten years.
+The Khazari live high in the mountains where they find the stone and ore they want. The land can't feed a city. Human families in the valleys help fill its storehouses while it sleeps. **The barley tells the guardians when they can wake the hold.** A full store can feed the city for about ten years.
 
 ## A Character from Here {#a-character-from-here}
 
@@ -47,7 +39,7 @@ Choose a beginning or roll a d4. The first three are Khazari. The last brings a 
 | 3   | You build defenses for the empire. Your oldest friend commands a gate.                                          | A shorter cut would save your friend a month of work. How do you show her what it would cost the stone? |
 | 4   | You buy fine tools for your sister's shop. You can tell a good spring by touch.                                 | Your sister wants to meet the maker. How do you explain where the road ends?                            |
 
-Choose your [[skill-khazarlng#naming-traditions|name and family craft]]. For your senses and equipment see [Playing a Khazár](#playing-a-khazar). Jump to [gate customs](#before-you-go), [words](#glossary) or [the directory](#everything-in-khazari).
+Choose your [[skill-khazarlng#naming-traditions|name and family craft]] and explore [[lore-khazariclt|life in a waking hold]]. For your senses and equipment see [Playing a Khazár](#playing-a-khazar). Jump to [gate customs](#before-you-go), [words](#glossary) or [the directory](#everything-in-khazari).
 
 ## At a Glance {#at-a-glance}
 
@@ -116,7 +108,7 @@ The Khazari remember [Puthakun]{.name data-type="being/npc"} as the servant of [
 
 [He brought them out alive, and the count is the whole of what we say to him./No song is sung to him. The count is sung. Hear it: seven.]{.verse}
 
-At a funeral the hold keeps mullán, silence over the dead. Leave the tools kept in memory of a dead worker untouched. No outsider may handle them.
+At a funeral the hold keeps mullán, silence over the dead. Leave the tools and weapons kept in memory of the dead untouched. No outsider may handle them, in Tantsou or anywhere else.
 
 ## Before You Go {#before-you-go}
 

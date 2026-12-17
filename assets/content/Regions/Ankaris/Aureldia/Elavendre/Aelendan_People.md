@@ -22,7 +22,7 @@ Language
 Pantheon
 : [[affiliation-firstgods|The First Gods]] (via [[affiliation-theoldway|the Old Way]]; with strong fae and nature-spirit traditions)
 
-The **Áelendan People**—also known as the **People of the Pact**—are a sub-people of [[place-elavendre|Élavendre]], the ancestor tribes of the [[lore-elavendrnppl|Élavendri]] who never settled into the kingdom's cities and who have maintained the old ways since before the founding of the monarchy. They live in the mountainous interior of Élavendre, organized in tribal communities that follow traditions stretching back to the earliest [[lore-pelwarpepl|Pelwar People]] settlement of the region. They eschew the modern cities and the ways of the kingdom, living close to the land as their forebears did.
+The **Áelendan People**, also known as the **People of the Pact**, are a sub-people of [[place-elavendre|Élavendre]], the ancestor tribes of the [[lore-elavendrnppl|Élavendri]] who never settled into the kingdom's cities and who have maintained the old ways since before the founding of the monarchy. They live in the mountainous interior of Élavendre, organized in tribal communities that follow traditions stretching back to the earliest [[lore-pelwarpepl|Pelwar People]] settlement of the region. They eschew the modern cities and the ways of the kingdom, living close to the land as their forebears did.
 
 ## The Kindred Pact
 
@@ -36,7 +36,7 @@ The Áelendan speak [[skill-aelendlng|Áelendi]], a Proto-Pelwar tongue heavily 
 
 ## Relationship with the Élavendri
 
-The relationship between the Áelendan and the settled [[lore-elavendrnppl|Élavendri]] is one of mutual respect, and the crown of [[affiliation-kngdmlvndr|Élavendre]] protects Áelendan sacred ground by law ([[lore-aelendanclt#the-elavendri|the Élavendri]]).
+The relationship between the Áelendan and the settled [[lore-elavendrnppl|Élavendri]] is respectful on both sides, and the crown of [[affiliation-kngdmlvndr|Élavendre]] protects Áelendan sacred ground by law ([[lore-aelendanclt#the-elavendri|the Élavendri]]).
 
 ## Relationship with the Senali
 
@@ -69,7 +69,7 @@ At the center of the country sacred to the Kindred Pact stand the [[lore-aralwen
 
 ## The Order
 
-The Áelendan do not trust the [[affiliation-ordoarcanis|Thordimalon]] at all, and do not pretend to. Where the Élavendri court treats the Order as a rival institution to be balanced, licensed and argued with, the Áelendan regard it as a body of meddlesome intruders—outsiders who arrive to _study_ what the tribes exist to _keep_, who mistake a sacred site for a subject, and who have never once asked permission in a form the tribes recognize.
+The Áelendan do not trust the [[affiliation-ordoarcanis|Thordimalon]] at all, and do not pretend to. Where the Élavendri court treats the Order as a rival institution to be balanced, licensed and argued with, the Áelendan regard it as a body of meddlesome intruders: outsiders who arrive to _study_ what the tribes exist to _keep_, who mistake a sacred site for a subject, and who have never once asked permission in a form the tribes recognize.
 
 The kingdom permits the Order and limits its access. The Áelendan did not agree to the first half and enforce the second: the boundary the crown declines to move is the boundary the [[affiliation-alndnwrdns|Wardens]] hold. The Order steals from the sacred sites, and has done so for as long as it has been in the kingdom. Expeditions arrive with licenses to survey and leave with what was seated there; scholars admitted to the margins are found past them; and objects that belonged to a grove or a spring reappear in a chapterhouse collection at [[place-beravel|Péravel]], cataloged, provenance unrecorded. The Order calls this recovery and study. The Áelendan call it theft, and have never accepted a single explanation offered.
 

@@ -32,7 +32,7 @@ data:
 
 # Appearance {#appearance}
 
-Mezhuma Keldamun is a 43-year-old woman who stands 5'3" tall and is of medium build, with black hair and brown eyes. She is ordinary in every way that matters, with an Atarzád-style head-cloth, a water-master's brass measure and a face people forget.
+Mezhuma Keldamun is a 43-year-old woman who stands 5'3" tall and is of medium build, with black hair and brown eyes. She is ordinary in every way that matters, with an Atarzád-style head-cloth and a water-master's brass measure.
 
 # Dossier {#dossier}
 
@@ -46,7 +46,7 @@ Mezhuma is the Agent in the Lost Cities of the [[affiliation-khzrncnfdrtn|Tellum
 
 ### Personality
 
-Mezhuma is ordinary in every way that matters, with an Atarzád-style head-cloth, a water-master's brass measure and a face people forget.
+Her face is one people forget, and she wants it that way.
 
 ### Motivation
 

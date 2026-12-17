@@ -40,7 +40,7 @@ Moltoliz Guredur holds the office of Guide among the [[affiliation-grdrtrb|Gured
 
 ## Background
 
-He holds the routes between the [[affiliation-qbdrtrb|Qibudur]] grass and the well at [[place-sowidwell|Sovid]], and he goes with each caravan that has bought passage. He names the price of a crossing by the number of dunes between water.
+The routes run between the [[affiliation-qbdrtrb|Qibudur]] grass and the well at [[place-sowidwell|Sovid]], and he goes with each caravan that has bought passage.
 
 ## Psyche
 

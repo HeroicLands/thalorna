@@ -7,7 +7,7 @@ name:
   demonym: Vandyabhumi
 type: place
 subType: region
-description: "The arid central plateau of Vedyara—high dry grazing between the river valleys, where the wells are property and the ground is not, and the ruined capital the civilization dates its years from stands on open pasture."
+description: "The arid central plateau of Vedyara: high dry grazing between the river valleys, where the wells are property and the ground is not, and the ruined capital the civilization dates its years from stands on open pasture."
 tags: [region, held]
 data:
   lore: [vedyariclt]
@@ -16,7 +16,7 @@ data:
   packFolder: vedyara
   government: gomarga
 
-# terran_analog: "Semi-arid interior plateau of peninsular India—basalt tableland in the rain-shadow of the coastal ranges, held by transhumant cattle-herding lineages whose wealth is stock and water rights rather than cultivated land"
+# terran_analog: "Semi-arid interior plateau of peninsular India: basalt tableland in the rain-shadow of the coastal ranges, held by transhumant cattle-herding lineages whose wealth is stock and water rights rather than cultivated land"
 ---
 
 [vandyabhumi]{.name ref=place-vandyabhumi lang="vedy"} is the high dry interior of [[place-vedyarargn|Vedyara]], the block of tableland the four great rivers run past and do not water. It stands a thousand feet or so above the plains that surround it, it is bounded on the east by [[place-mahanodi|the Mahanodi]]'s western tributaries and on the west by the escarpment that falls to the arid western coast, and it is the one large country of the subcontinent that no river valley organizes.
@@ -55,7 +55,7 @@ Janpodas sit where the tanks are largest, in the north and east where the soil d
 
 ## Current Situation {#present}
 
-The plateau is a country of held water. Tanks and wells are cut and kept by named lineages that take from those who use them, a well is heritable, divisible and pledgeable and grazing is none of those, and the quarrels that reach a court are never about grass. The herds move three times a year on droveways whose width and watering rights are older than any charter, and a drove is a month of work. [[affiliation-gomarga|Gomarga]] holds the wells and the droveways and makes no claim on the ground between them, a distinction that costs the crown nothing and is defended because the lineages insist on it. A few small janpodas sit where the tanks are largest in the north and east, and their sabhras meet in the dry season when the herds are furthest away. The plateau sells bullocks, hides, horn, ghee, coarse wool and draft animals to the river kingdoms and buys grain, cloth and iron, and in a bad year it sells breeding stock. Its temples follow [[lore-mdstncnt|the Madustan count]] as the [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]] sights it and hold the computed year an impertinence, more loudly than temples with more at stake, because the epoch is theirs. The lowlands' name for it, barren, is used by the people on the plateau, who do not accept the judgment in it.
+The plateau is a country of held water. Tanks and wells are cut and kept by named lineages that take from those who use them, a well is heritable, divisible and pledgeable and grazing is none of those, and the quarrels that reach a court are never about grass. The herds move three times a year on droveways whose width and watering rights are older than any charter, and a drove is a month of work. [[affiliation-gomarga|Gomarga]] holds the wells and the droveways and makes no claim on the ground between them, a distinction that costs the crown nothing and is defended because the lineages insist on it. The lowlands' name for it, barren, is used by the people on the plateau, who do not accept the judgment in it.
 
 ## Settlements {#settlements}
 

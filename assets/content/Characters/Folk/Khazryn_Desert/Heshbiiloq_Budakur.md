@@ -40,13 +40,13 @@ Heshbiiloq Budakur holds the office of War Captain among the [[affiliation-bdkrt
 
 ## Background
 
-Heshbiiloq is the War Captain of the [[affiliation-bdkrtrb|Budakur]], who leads the warband that keeps the western pass of Tantsou clear of raiders, and the garrison pays for it. The riders follow him because he has never lost a rider on the pass. He wears an Imperial patrol's brass buckle on his belt that he got by trade and not by service, and when the other tribes of the road call him the garrison's hound to his face, he answers that the garrison pays well.
+The riders of the [[affiliation-bdkrtrb|Budakur]] follow him because he has never lost a rider on the pass.
 
 ## Psyche
 
 ### Personality
 
-Heshbiiloq is lean, sunburnt and dry. He is not offended by what he is called.
+Heshbiiloq is dry.
 
 ### Motivation
 

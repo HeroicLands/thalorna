@@ -3,44 +3,30 @@ shortcode: kalipsaadvguide
 name: {full: Kalipsa Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "A girl counts the names of the drowned. Come ashore at Kalipsa, join a shipping house or bring a cargo through the fog."
+description: "A ship goes onto the rocks beneath the Lantern. Come ashore at Kalipsa, join a shipping house or bring a cargo through the fog."
 tags: []
 data: {packFolder: adventurersguides, culture: kalipsanclt}
 ---
 
-> The clerk came down to the quay to read the names of the drowned. A girl followed him all the way from the counting room, singing them.
+> The gale came out of the north after dark, and by midnight the Lantern on the headland was the only thing on the sea that stayed where it was.
 >
-> He tried walking faster. She kept up.
+> The grain ship came in under it without a pilot. At the second hour of the night she struck.
 >
-> "Can't you find something else to sing?"
+> The bell on the lower quay began before the crash had reached the town. One man worked the rope, and then another took it from him. Coaster crews came out of the cook-shops and ran down the steps. A woman who owned three hulls sent her own boat out first, loaded for the morning tide, and tipped the dried fish out of it onto the stones.
 >
-> "You left one out."
+> They took thirty-one people off the Hounds in boats built for coves, rowing across black water under the Lantern. They carried them up the steps in blankets. The cook-shops filled with strangers, and the stew pots went back on.
 >
-> At the temple steps he spread the roll across his knee. She put a finger on the first name and sang again. The tune was a dance the sailors liked. She had to fit three men into the last bar.
+> The grain ship's master sat on a bench in the nearest shop, his hands shaking too hard to hold a cup. A tally-man from the Customs House came to the door with his slate and began to write the ship's name. The cook, a thick woman with flour to her elbows, put a bowl of smoked fish in spiced oil into the master's hands, and a spoon in the bowl.
 >
-> "There," he said. "All of them."
->
-> "My brother went too."
->
-> "Your brother came home. I saw him on the quay."
->
-> "He came home on the first ship. They wanted another hand on the second."
->
-> Behind them on the steps the families were getting to their feet. The clerk looked up at the open door of the temple.
->
-> "Did you see him go aboard?"
->
-> She took the roll out of his hands.
->
-> "Show me where to put him."
+> The tally-man looked at the spoon. He set the slate down on the sill and waited in the doorway, rain running off his hat, until the bowl was empty. Then he picked up the slate again.
 
-_From [[lore-kalipsanclt|Kalipsan customs for the drowned]] and [[lore-pozerascrew|Pozeras Calls the Crew Home]]._
+_From [[place-lantrnklps|The Lantern of Kalipsa]], [[lore-sealaw|The Sea-Law]] and [[affiliation-calypsa|Kalipsa]]._
 
-The Kalipsi believe a drowned sailor wanders in the fog until the house that sent him to sea reads his name aloud at the temple on the quay. Before you sail, the master checks your name against the crew roll at the gangway. You name someone there to take your share of the voyage if you die.
+The cook has put the master under the city's protection. Eat at a Kalipsan table or take a berth in the harbor and you're a guest. The courts punish a crime against you twice as heavily as the same crime against a citizen.
 
-A house in [[affiliation-calypsa|Kalipsa]] is a family in the shipping business. It can take you in by birth, marriage or contract. **Put your name on the house roll and you share in its voyages. You also answer for its debts.**
+The tally-man still has a question to ask. **Did the master refuse a pilot?** If he did, the owners could lose their claim for the ship and cargo. On an island that depends on imported grain, the answer matters well beyond the quay.
 
-If you're here for a night, a place at supper matters almost as much. Eat at a Kalipsan table or take a berth in the harbor and you're a guest under the city's protection. The courts punish a crime against you twice as heavily as the same crime against a citizen.
+A house in [[affiliation-calypsa|Kalipsa]] is a family in the shipping business. It can take you in by birth, marriage or contract. Put your name on the house roll and you share in its voyages. You also answer for its debts.
 
 ## A Character from Here {#a-character-from-here}
 
@@ -81,6 +67,8 @@ If you grow up in a shipping house, its clerks teach you letters and arithmetic.
 
 Imagine you've made enough on the summer voyage to buy a share in a coaster. You get a share of the profit and pay part of the costs. In spring your house gets to count its share of the ship's tonnage in the census. The greater the tonnage, the more votes the house has on the Council.
 
+Before you sail, the master checks your name against the crew roll at the gangway. You name someone there to take your share of the voyage if you die.
+
 What if you never sail again? A sailor badly hurt at sea can count on work for life watching the quay, mending nets or counting cargo. A guild keeps money aside for its members. With neither house nor guild you can still get one meal a day at the Wayfarer's temple.
 
 ### Two visits to the altar
@@ -88,6 +76,8 @@ What if you never sail again? A sailor badly hurt at sea can count on work for l
 Before a voyage, the master and crew make an offering at the Wayfarer's altar. They give again on their return. Your family makes its offerings on the day you sail and the day you're due back.
 
 Autumn fog can delay the grain ships. Your family may spend days waiting on [[place-oldmole|the Old Mole]], the harbor breakwater, between their second offering and yours.
+
+The Kalipsi believe a drowned sailor wanders in the fog until the house that sent him to sea reads his name aloud at the temple on the quay. Hear the roll in [[lore-pozerascrew|Pozeras Calls the Crew Home]].
 
 Some old families also honor the gods of the north. At sea a crew can keep the [[affiliation-thrunvald|Faith of Thrunvald]] very quietly. At a winter wedding you can sing a hymn with one side of the family and a northern drinking song with the other. Try the smoked fish with olive oil and southern spices.
 

@@ -424,7 +424,7 @@ Dhanesar wants the crown's revenue read out against its charges without a figure
 ### Strengths
 
 The Season's Reading
-: His accounts have never once been proved wrong, which is why nobody likes to hear them.
+: He reads the revenue against the charge at the end of each season, figure by figure.
 
 ### Weaknesses
 

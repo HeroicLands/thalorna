@@ -141,9 +141,9 @@ Within a village the clan enforces. A thief is talked about, a killer is answere
 
 ## How Speakers Are Chosen
 
-A speaker is chosen where the sugar is made. On the last night of every run the longhouses that boil at one camp, women and men, sit up around its great kettle and talk until they agree on who will carry the copper for the year, and at dawn the kettle holder hangs it on him as the last sugar is poured. When a speaker dies, or his longhouses lose faith in him, the kettle holder calls them back to her camp, lights a fire under the great kettle with water in it whatever the season, and they talk until they choose again. Nobody from outside the camp has a say, and no other nation's speakers come.
+A speaker is chosen where the sugar is made, by the women and men of the longhouses that boil at one camp. Nobody from outside the camp has a say, and no other nation's speakers come. When a speaker dies or is called back, the kettle holder lights a fire under the great kettle with water in it whatever the season, and the longhouses talk until they choose again.
 
-A camp passes at its holder's death to the woman of its longhouses who has tended its fire through the most runs, by the rememberers' count. The Keeper of the Kettle changes when the Kettle moves, and is always a speaker of the host nation.
+The rememberers keep the count of runs by which a camp passes to its next holder. The Keeper of the Kettle changes when the Kettle moves, and is always a speaker of the host nation.
 
 The great council can also make a sapling (_tsiotsi okwaria_): a man, or more rarely a woman, who has done something the Grove wants to keep hearing from, given a seat and a voice in council without being chosen at any camp. No longhouse can choose a sapling out, and the seat dies with its holder. There are three saplings at the Kettle today, against some sixty speakers. One of them, [[being-taroskwakerens|Taroskwakerens]], Crane Hears, is a Crane man of the Falls People with Island blood, raised for carrying the compact's summons through the Grass People's country in a war year. His defenders point to him as proof that the council is open. His kettle holders point out that it took a deed of that size to seat one Crane man, that no Crane camp of Island blood has ever sent a speaker, and that he can leave his seat to no one.
 

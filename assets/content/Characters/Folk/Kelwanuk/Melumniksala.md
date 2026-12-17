@@ -66,7 +66,7 @@ Melumniksala is sun-dark, sure-footed and plain about what she thinks. She has w
 
 ### Motivation
 
-She wants the Grease Trail kept a road for grease and never a road for slaves. The captive girl at Falling Water is the first slave over the trail, and she means there to be no second.
+The captive girl at Falling Water is the first slave over the trail, and she means there to be no second.
 
 ### Strengths
 

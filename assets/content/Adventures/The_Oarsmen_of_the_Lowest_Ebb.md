@@ -58,7 +58,7 @@ The party stands on the cape at the lowest ebb. Read or paraphrase:
 
 **Purpose.** Get the party into the cave, and show them what the sea gives back.
 
-**Situation.** The cape is a ridge of black rock crowned with a hundred carved stones. At the lowest ebb a mouth clears the water below the cliff, and a skiff pulls out from it with two rowers. On the cape the stones stand in rows with a name at each foot, and a few have been defaced by kin. The mouth stays open for an hour.
+**Situation.** A hundred carved stones crown the cape, standing in rows with a name at each foot, and a few have been defaced by kin. The mouth stays open for an hour.
 
 **NPCs and threats.** The two rowers are **hafnár**, the drowned dead, [[being-damut|Damut]] of the sea, with their eyes open and the water running out of them when they turn their heads. They row and do not speak. The ebb is the other guardian: after the hour the sea closes the mouth and floods the floor of the vault to the oar-benches, and the sea does not care for anyone caught on it.
 
@@ -74,7 +74,7 @@ The party stands on the cape at the lowest ebb. Read or paraphrase:
 
 **Purpose.** Let the party speak to the dead, and learn what the cave is for.
 
-**Situation.** The great vault is lined with lamps. The ship on its whale-rib cradle stands in the middle, with its oars manned by the drowned, who sit stiff and wet with their eyes open. There are more than thirty. A woman at the third oar turns her head as the party passes. Her name is [[being-skilfrnnthrl|Skilfrinna Thraldisdottir]], and she is a Vrathavan shipmaster's daughter, drowned in the autumn. She has kept more of herself than the others, because her stone was never raised.
+**Situation.** The great vault is lined with lamps. The ship on its whale-rib cradle stands in the middle, with its oars manned by the drowned, who sit stiff and wet with their eyes open. There are more than thirty. A woman at the third oar turns her head as the party passes. She is [[being-skilfrnnthrl|Skilfrinna Thraldisdottir]], and she has kept more of herself than the others because her stone was never raised.
 
 **NPCs and threats.** The hafnár do not move against the party while the jarl is at his table. [[being-skilfrnnthrl|Skilfrinna]] speaks in the voice of a person underwater. She tells the party that the jarl calls them by their stones and that the ones with no stones, the stoneless, are the ones he cannot call, so they are the ones who can still speak. She wants someone to speak her name at her mother's hearth. The jarl's living servants, six [[being-headlandthrall|thralls]]{.show} from a failed stead, bring the lamp-oil and keep their eyes down.
 

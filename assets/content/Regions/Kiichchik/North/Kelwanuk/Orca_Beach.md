@@ -49,9 +49,7 @@ The houses face the surf behind a bank of driftwood logs that breaks the winter 
 
 ## History {#history}
 
-Malkisis says its first chief gave the first whale taken on the outer coast to every family that helped haul it ashore, and that the Orca House's count begins with that whale. The chief who held the name Kwemulkita at the Killing Feast killed twenty on the beach, at the stretch of sand between the two black rocks, and the first Kalunukwas refused to count them as a gift: a dead man is given to nobody. Her ruling is the law of every feast on the coast, and the Orca House has kept the count since. The fifth Kwemulkita holds the name of the chief who killed the twenty.
-
-Between two black rocks at the north end of the beach, nobody draws up a canoe and children are told not to play. That is where the twenty died at the [Killing Feast]{.name data-type="lore/history"}, in the time of the chief whose name the fifth Kwemulkita holds. The first Kalunukwas, Keeper of the Count of the Orca House, refused to count the twenty, and her ruling that a dead man is given to nobody is the law of every feast on the coast. The seventh Kalunukwas holds forty years of the coast's gifts and debts. The fifth Kwemulkita has freed a slave before the guests at each of his last three feasts.
+The Orca House's count begins with the first whale taken on the outer coast. The chief who held the name Kwemulkita at the [Killing Feast]{.name data-type="lore/history"} killed twenty on the beach, at the stretch of sand between the two black rocks, and the first Kalunukwas refused to count them as a gift: a dead man is given to nobody. Her ruling is the law of every feast on the coast, and the Orca House has kept the count since.
 
 ## See Also {#see-also}
 
