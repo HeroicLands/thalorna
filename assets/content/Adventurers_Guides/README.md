@@ -86,6 +86,19 @@ For example, choose a Khelathi beginning or roll 1d4. These are equally availabl
 
 Use local questions where they apply. What is entered against your name? If you can read, which script were you taught? Who speaks for you if you have no house? Give choices to the player. Leave the party's first commission to the GM.
 
+### A work of their own
+
+Show the reader one thing these people made: a few lines of a song, an epic, an oath, a prayer, a proverb, an inscription or a ledger entry, taken from a work the corpus records. It works the way the hook does. The reader meets the culture in its own words before anyone explains them, and the strangeness is the point. Choose a work that echoes the guide's central idea or its hook. Leave it unexplained when the guide explains it further down.
+
+- **Show the writing where the people write.** For a culture whose script has a face, show the work as a picture of the thing that carries it: a carved wall, a tablet, a scroll or a page. Draw the picture in code from the script's face, as `utils/banner-meqes` draws the memorial of Meqes VI from the Khelathi-zethu glyphs. A generated picture cannot write an invented script, so the provenance of the picture is `ai: false`. Use a picture the corpus already has before making one. A new picture is a separate, reviewed task.
+- **Give the words beneath the picture.** Set the lines in Rómandon, marked with their language, and in the reader's language, so a reader can say them aloud, search for them and read them without the picture. A verse keeps its lines. Copy the words from the note that holds the work, never retranslate them, and link to that note for the whole work.
+- **A people without writing** gives its work as words alone, in Rómandon beside its translation. Never draw writing a people does not have.
+- **Keep it small.** One work, a few lines and at most one picture, in the first half of the guide beside the passage it echoes. Present it with a caption, the picture, one sentence of lead-in and the versions of the text, grouped with `work=`. Leave out reading instructions and a second pointer to the source; the lead-in carries the link. A work never reveals a secret.
+
+For example, the [Au'Khelathu guide](AuKhelathu_Adventurers_Guide.md) follows its opening explanation with the memorial of Meqes VI, whose last line is _He went down owed_. The guide explains the phrase in a later section.
+
+**Native script earns its place by use.** Show native writing only where a reader can do something with it: match it to the picture beside it, or meet it again on the same page and recognize it. A name in its own writing beside the picture that shows it passes; the same name in a lookup row, or a god's name with nothing to match it to, is decoration and stays out. When a name passes, put the native writing first and the Rómandon name, with its link, in parentheses after it. Copy the writing the corpus records, such as a cartouche in an inscription or an encoding note's example. Never put native writing inside a link label.
+
 ### At a Glance
 
 Use a short, linked definition list. Include a locator map when available and a plain description of how to find the place without one. Check scale and scope. A region's population can include several peoples. Select the places most useful or distinctive for play, including small settlements, sacred sites, crossings and ports.
@@ -233,7 +246,7 @@ Keep the authoritative `data.glossary` entries on the culture or affiliation tha
 
 Show the culture's `common: true` terms, up to a dozen, using the resolved `terms` relation where available. Select by culture membership and common status, check the owning notes and present the relevant senses once. Ranks and offices keep their descriptions on their affiliations. A common title can be marked for inclusion without duplicating the office description. For a loanword, link to its owner. If a surface cannot generate the subset, supply a concise, source-checked reading aid in the guide and report the limitation. Never create a second glossary dataset on the guide.
 
-Follow the gazetteer's spelling rules across the corpus. Set common words in roman type. Italicize other in-world words that are not names. Names and plain English terms stay in roman. Explain ordinary words such as _entry_ locally without registering them as global terms.
+Follow the gazetteer's spelling rules across the corpus. Mark every in-world word and name with its language, `[gezan]{lang="khel"}`, so the build sets it in the Rómandon face, and never italicize it: common words are marked like any other. Words of the reader's language take no mark. Explain ordinary words such as _entry_ locally without registering them as global terms.
 
 ### Queries and directories
 
@@ -259,6 +272,7 @@ Use place ancestry for geographic coverage and culture membership for people and
 
 - [ ] Read the hook alone. Identify what happens, what is distinctive and why the next paragraph matters. Check its public sources and the transition.
 - [ ] Stop after the introduction. Suggest both a local character and a visitor, with a useful ability, a relationship and a decision. Check for ordinary life and genuine disagreement.
+- [ ] Find the work of their own. Check that its words match the note that holds the work, that it has Rómandon and a translation beneath any picture, that the picture was drawn from a face, not generated, and that every piece of native writing on the page passes the test of use.
 - [ ] Play one exchange. Find a greeting, a name, a potential mistake, a way to recover where known and the cost of a meal compared with a day's work.
 - [ ] Build a character by choice and another by rolling. Follow prerequisites, test table boundaries and confirm every path leads to a playable result. Distinguish sample odds from population estimates.
 - [ ] Verify claims, prices, names, dates, important exceptions and attributions against their sources. Report unresolved discrepancies separately.

@@ -1654,23 +1654,29 @@ Three things are not names:
 - **Emphasis on a word, a sentence or a clause.** Bold and italics carry
   emphasis independently of name marking.
 
-Italics have two uses and no others: an in-world word that is not a name, and
-stress a speaker would actually give, which is rare in prose. An ordinary word
-set in italics because it seemed important (_the mountains_, _the coast_, _eight
-million_) is as distracting as a stray bold, and it is the commonest mark of
-careless prose.
+Italics have one use: stress a speaker would actually give, which is rare in
+prose. An ordinary word set in italics because it seemed important (_the
+mountains_, _the coast_, _eight million_) is as distracting as a stray bold, and
+it is the commonest mark of careless prose.
 
-**An in-world word that is not a name is italic every time:** _tob_, _habad_,
-_filnath_.
+**An in-world word is never italic; it is marked with its language every time:**
+`[habad]{lang="khaz"}`, `[filnath]{lang="khaz"}`, `[gezan]{lang="khel"}`.
+Rómandon has its own face on the site, in Foundry and in the book, and that face
+is what tells a reader a word is read by
+[Pronouncing Thalorna](Lore/Pronouncing_Thalorna.md), not in the reader's
+language. The build sets a word in that face only when the word is marked, and
+an unmarked in-world word looks like a word of the reader's language. The mark is checked against the language's dictionary, so a word is in
+the dictionary before a note uses it. Italic citations of in-world words in
+older notes are converted to marks when the note is next edited.
 
-**A culture's common words are set in roman.** The in-world terms, a dozen at most, that
-players and GMs are expected to know are listed in the **Glossary** of that
-culture's Adventurer's Guide, and a listed word is never italic, in any note. The
-**full glossary** at the end of the culture note lists every term the culture's
-notes use. Every other word of a culture's own tongue that is not a name stays
-italic; a coined compound written in plain words never is, and an ordinary word is
-never a glossary entry, however particular its use. A culture with no
-Adventurer's Guide has no common words, so all its terms stay italic.
+**A culture's common words** are the in-world terms, a dozen at most, that
+players and GMs are expected to know. They are listed in the **Glossary** of the
+culture's Adventurer's Guide, and the **full glossary** at the end of the culture
+note lists every term the culture's notes use. Being common decides which
+glossary lists a word, not how it is set: a common word is marked like any
+other. A coined compound written in the reader's words, such as grain-credit,
+is the reader's language and takes no mark, and an ordinary word is never a
+glossary entry, however particular its use.
 
 ## Spelling and punctuation
 

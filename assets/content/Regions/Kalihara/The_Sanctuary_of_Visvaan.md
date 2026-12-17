@@ -61,5 +61,5 @@ The failing comes to Visvaan as questions for its archive. The silkan convene he
 : a kaan-thari sent to take rubbings of the first records finds a slab that calls up no recitation in any keeper living
 
 [[scenario-walksend|The Walk's End]]
-: its senior custodians walk the whole circuit of their region's works once in ten years
+: its senior custodians walk a loop through every work in their region once in ten years
 :::

@@ -5,7 +5,7 @@ type: doc
 subType: settingguide
 description: A player and GM introduction to the Empire of Tantsou, with its eight castes, its celestial bureaucracy, the foreigner's place outside the sorted world, the young Emperor and the four Princes who play their game around him, the hungry south, and the ways a campaign begins there.
 tags: []
-data: {packFolder: adventurersguides, culture: tantsouclt}
+data: {packFolder: adventurersguides, culture: tantsouclt, banner: tantsoubnr}
 ---
 
 > The Pale had frozen nine days before, and that night the dead walked across it.
@@ -23,6 +23,20 @@ data: {packFolder: adventurersguides, culture: tantsouclt}
 > The dark stayed dark.
 >
 > The clerk wet his brush and wrote that down too.
+
+The two columns brushed in the sky of the banner above are the refrain of [[lore-unnumberedtwr|The Song of the Unnumbered Tower]], the soldiers' song of a wall tower that no register numbers:
+
+: The refrain of The Song of the Unnumbered Tower
+
+::: {.verse form=song lang=en work=refrain}
+No one counts the tower that has no number./
+The ice counts it, the ice counts nine.
+:::
+
+::: {.verse form=song lang=tant enc=tanttengchouenc work=refrain}
+mong chwo cheng wou, mong nong wan tsyau./
+chyau shou wan tsyau, jen wan tsyau.
+:::
 
 That was the empire's northern edge. Coming over the southern passes, you meet the empire more quietly.
 

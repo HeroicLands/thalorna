@@ -5,7 +5,7 @@ type: doc
 subType: settingguide
 description: A player and GM introduction to the Vilérian Empire, with Orzara, the four provinces, the legions, the Thordimalon, the citizenship, and the ways a campaign begins there.
 tags: []
-data: {packFolder: adventurersguides, culture: vylarianclt}
+data: {packFolder: adventurersguides, culture: vylarianclt, banner: vylariabnr}
 ---
 
 > The grain ship noses in to the [[place-wharvesorz|Wharves]] an hour after dawn, and [[place-orzara|Orzara City]] rises over you in tiers. Six hills of white marble, red tile and gilded bronze climb from the river, and the low sun sets the domes on the highest of them burning gold. Along the great avenue on the far slope the night's lamps still glow, cold and blue against the daylight, though no flame burns in them. The air is mild and already warm on your face. It smells of river mud and tar, of brine and gutted fish from the market sheds, of hot bread, and of the woodsmoke of a hundred thousand hearths.
@@ -17,6 +17,18 @@ data: {packFolder: adventurersguides, culture: vylarianclt}
 The [[affiliation-vylarinmpr|Vilérian Empire]] once ruled most of [[place-midhalnrgn|Midhalión]] and now holds four provinces on a warm peninsula above the [[place-vylarianse|Vilérian Sea]]: [[affiliation-provinclys|Alessa]] around the capital, [[affiliation-provnchyln|Hilen]] that feeds it, [[affiliation-provincvld|Salkalon]] that sails for it, and [[affiliation-provncmktr|Moktur]] that guards it from the northern forests. Some 21 million people live under the Orzas, the emperor, and nearly all of them live under laws written in [[skill-vylarilng|Vilari]], judged in courts that allow appeal, and dated by a calendar that begins with the empire itself. The empire is smaller than its maps and poorer than its monuments, and it governs as though neither were true.
 
 **The one thing to understand before anything else: in Viléria, the forms are the government.** A magistrate whose writ nobody fears can still convene a court that everybody attends, because attending is what is done, and a surprising amount of the empire runs on exactly that. A Vilérian settles precedence early in any encounter and is easy once it is settled. Say who you are, whom you serve, and whose guest you are before anyone has to ask, and every door in the city opens a little wider. The forms also keep the dragons off the page. The capital's commonest story puts something of theirs sealed beneath the palace, and by the one account that survives, the only trace the chancery of the [Vilérian Republic]{.name data-type="affiliation/polity"} kept of the matter was a yearly line for a thing its docket named by a number ([[lore-thebargain|The Bargain]]).
+
+The banner above is the front of the Seldan, where [[affiliation-seldan|the Senate]] sits, with the words cut along its frieze:
+
+: The inscription of the Seldan
+
+::: {.verse form=inscription lang=en work=inscription}
+The Senate and the Citizens of Orzara
+:::
+
+::: {.verse form=inscription lang=vyl enc=vylsemaronenc work=inscription}
+Seldan ul verosai ol Orzara
+:::
 
 ## A Republic, an Empire, and a Long Afternoon
 
