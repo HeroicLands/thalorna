@@ -60,36 +60,13 @@ jobs:
               env:
                   GITEA_TOKEN: ${{ github.token }}
               run: node utils/pr-preview.mjs
-    unsupported:
-        name: Fork previews are unsupported
-        needs: controller
-        if: ${{ needs.controller.outputs.unsupported == 'true' }}
-        runs-on: light
-        permissions:
-            contents: read
-        steps:
-            - run: |
-                  echo "Previews are not built for fork pull requests."
-    reopen:
-        needs: controller
-        if: ${{ needs.controller.outputs.reopen == 'true' }}
-        permissions:
-            contents: write
-            actions: read
-        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-preview.yml@8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
-        with:
-            trusted-ref: 8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
-            operation: reopen
-            pr-number: ${{ needs.controller.outputs.pr-number }}
-            source-sha: ${{ needs.controller.outputs.source-sha }}
-            package: thalorna
     build:
-        needs: [controller, reopen]
+        needs: controller
         if: >-
             ${{ !cancelled() && needs.controller.result == 'success'
             && needs.controller.outputs.build == 'true'
-            && (needs.controller.outputs.reopen == 'false'
-            || (needs.controller.outputs.reopen == 'true' && needs.reopen.result == 'success')) }}
+            && needs.controller.outputs.reopen != 'true'
+            && needs.controller.outputs.unsupported != 'true' }}
         # Only eligible builds compete; lifecycle and no-op events keep their jobs.
         concurrency:
             group: ${{ github.repository }}-pr-preview-build-${{ needs.controller.outputs.pr-number }}

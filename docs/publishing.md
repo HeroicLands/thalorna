@@ -164,10 +164,11 @@ Exit code 137 means the build ran out of memory.
 ### How previews are built
 
 Add `ci/preview` to a ready pull request in this repository to request an internal
-preview. A labeled PR refreshes when its head changes or it reopens. A `WIP:`
+preview. A labeled PR refreshes when its head changes. A `WIP:`
 title or draft state prevents the build. Removing the label stops refreshes and
-keeps the published pages until the PR closes. Fork previews have an explicit
-unsupported status without failing an unrequested preview.
+keeps the published pages until the PR closes. This repository neither takes
+fork PRs nor reopens PRs: a reopened or fork PR builds no preview, so open a new
+PR instead. The workflow has no `unsupported` or `reopen` job.
 
 The trusted `pr-preview.yml` controller reads current PR identity from Gitea.
 Its target-event workflow and script come from the base revision; the event's
@@ -196,9 +197,8 @@ statuses and `actions: read` for artifact access; build calls grant only
 
 Eligible builds share a concurrency group for their PR. A newer eligible build
 cancels the superseded build. Label removal, unrelated label edits and requests
-that fail eligibility do not enter that group. Cleanup and reopen invalidation
-remain independent of build cancellation: a delayed build cannot cancel either
-operation. Close cleanup proceeds while an active build finishes; the publisher
+that fail eligibility do not enter that group. Cleanup
+remains independent of build cancellation: a delayed build cannot cancel it. Close cleanup proceeds while an active build finishes; the publisher
 checks current closed state before any transfer.
 
 The separate trusted publisher receives only `PREVIEW_SSH_PRIVATE_KEY` and the
@@ -213,8 +213,7 @@ PR's target branch carries the controller fix for retargeted closures. If the
 target branch lacks that fix, dispatch `cleanup` from `main` with the closed
 PR's number and full head SHA. Cleanup rechecks closed state under the same lock, invalidates current-head preview
 statuses before deleting the numbered subtree, and leaves a reopened PR alone.
-A reopen event invalidates current-head evidence before any requested build,
-including when the label is absent. The manual `cleanup` operation uses the
+The manual `cleanup` operation uses the
 same closed-state check. A suppressed close event has no scheduled recovery.
 Publication and cleanup failures remain failed jobs and can be retried with
 the eligible identity. The controller writes boolean request, eligibility and
@@ -232,7 +231,7 @@ git -C trusted-preview-contracts checkout --detach 8c5ce296839f6befde1ad763a93a4
 node --test utils/pr-preview.test.mjs
 ```
 
-Publication, cleanup and reopen invalidation require `HL_DEPLOY_ENABLED=true`.
+Publication and cleanup require `HL_DEPLOY_ENABLED=true`.
 With that gate disabled, skipped jobs do not prove publication or cleanup.
 Publication and cleanup use the existing `PREVIEW_SSH_PRIVATE_KEY`, pinned host
 key and forced receiver. Build and publication use the existing shared runner

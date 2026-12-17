@@ -252,10 +252,9 @@ test("only eligible builds share PR cancellation; no-op and lifecycle jobs canno
     const workflow = parse(
         await fs.readFile(new URL("../.gitea/workflows/pr-preview.yml", import.meta.url), "utf8"),
     );
-    const { build, controller, publish, cleanup, reopen } = workflow.jobs;
+    const { build, controller, publish, cleanup } = workflow.jobs;
     assert.equal(workflow.concurrency, undefined);
-    for (const job of [controller, publish, cleanup, reopen])
-        assert.equal(job.concurrency, undefined);
+    for (const job of [controller, publish, cleanup]) assert.equal(job.concurrency, undefined);
     assert.equal(build.concurrency["cancel-in-progress"], true);
     assert.equal(
         build.concurrency.group,
@@ -274,9 +273,9 @@ test("only eligible builds share PR cancellation; no-op and lifecycle jobs canno
     };
     assert.match(build.if, /\bcancelled\(\)/);
     assert.match(publish.if, /\bcancelled\(\)/);
-    assert.deepEqual(build.needs, ["controller", "reopen"]);
+    assert.equal(build.needs, "controller");
     assert.deepEqual(publish.needs, ["controller", "build"]);
-    const enabled = (decision, reopenResult = "skipped", overrides = {}) =>
+    const enabled = (decision, overrides = {}) =>
         evaluate(
             build,
             {
@@ -285,9 +284,9 @@ test("only eligible builds share PR cancellation; no-op and lifecycle jobs canno
                     outputs: {
                         build: overrides.build ?? String(decision.build),
                         reopen: overrides.reopen ?? String(decision.reopen),
+                        unsupported: overrides.unsupported ?? String(decision.unsupported),
                     },
                 },
-                reopen: { result: reopenResult },
             },
             overrides.cancelled ?? false,
         );
@@ -302,38 +301,37 @@ test("only eligible builds share PR cancellation; no-op and lifecycle jobs canno
             false,
         );
     const normal = previewDecision(request("synchronized"), currentPR(), helpers);
-    for (const decision of [
-        normal,
-        previewDecision(
-            request("label_updated", { added_labels: [{ name: "ci/preview" }] }),
-            currentPR(),
-            helpers,
+    assert.equal(
+        enabled(
+            previewDecision(
+                request("label_updated", { added_labels: [{ name: "ci/preview" }] }),
+                currentPR(),
+                helpers,
+            ),
         ),
-    ])
-        for (const result of ["skipped", "", "blocked"])
-            assert.equal(enabled(decision, result), true);
-    for (const intent of ["", "unknown"])
-        assert.equal(enabled(normal, "success", { reopen: intent }), false);
+        true,
+    );
+    assert.equal(enabled(normal), true);
     for (const status of ["failure", "skipped", "cancelled", ""])
-        assert.equal(enabled(normal, "skipped", { controller: status }), false);
-    for (const intent of ["false", ""])
-        assert.equal(enabled(normal, "skipped", { build: intent }), false);
-    assert.equal(enabled(normal, "skipped", { cancelled: true }), false);
+        assert.equal(enabled(normal, { controller: status }), false);
+    for (const intent of ["false", ""]) assert.equal(enabled(normal, { build: intent }), false);
+    assert.equal(enabled(normal, { cancelled: true }), false);
+    // A reopened or fork PR builds nothing, whatever else the controller reports.
+    assert.equal(enabled(normal, { reopen: "true" }), false);
+    assert.equal(enabled(normal, { unsupported: "true" }), false);
     const closed = previewDecision(request("closed"), currentPR({ state: "closed" }), helpers);
     assert.equal(closed.cleanup, true);
     assert.equal(enabled(closed), false);
     const reopened = previewDecision(request("reopened"), currentPR(), helpers);
     assert.equal(reopened.reopen, true);
-    for (const result of ["skipped", "", "blocked", "failure", "cancelled"])
-        assert.equal(enabled(reopened, result), false);
-    assert.equal(enabled(reopened, "success"), true);
+    assert.equal(enabled(reopened), false);
     assert.equal(
-        enabled(
-            previewDecision(request("reopened"), currentPR({ labels: [] }), helpers),
-            "success",
-        ),
+        enabled(previewDecision(request("reopened"), currentPR({ labels: [] }), helpers)),
         false,
     );
+    const fork = previewDecision({ unsupported: true }, null, {});
+    assert.equal(fork.unsupported, true);
+    assert.equal(enabled(fork), false);
     // Explicit publication checks provide defense in depth.
     const publication = (controllerResult, buildIntent, buildResult, cancelled = false) =>
         evaluate(
@@ -429,13 +427,8 @@ test("the actual workflow pins trusted code, isolates build secrets and handles 
     ]);
     assert.equal(workflow.permissions.contents, "read");
     assert.equal(workflow.on.schedule, undefined);
-    const { controller, reopen, build, publish, cleanup } = workflow.jobs;
-    assert.equal(workflow.jobs.unsupported.name, "Fork previews are unsupported");
-    assert.equal(
-        workflow.jobs.unsupported.if,
-        "${{ needs.controller.outputs.unsupported == 'true' }}",
-    );
-    assert.doesNotMatch(workflow.jobs.unsupported.steps[0].run, /exit 1/);
+    const { controller, build, publish, cleanup } = workflow.jobs;
+    assert.deepEqual(Object.keys(workflow.jobs), ["controller", "build", "publish", "cleanup"]);
     assert.equal(controller.permissions.contents, "read");
     const lint = parse(
         await fs.readFile(new URL("../.gitea/workflows/lint.yml", import.meta.url), "utf8"),
@@ -464,7 +457,7 @@ test("the actual workflow pins trusted code, isolates build secrets and handles 
     for (const checkout of checkouts) assert.equal(checkout.with["persist-credentials"], false);
     assert.ok(!JSON.stringify(controller).includes("secrets."));
     assert.ok(controller.steps.every((step) => !/npm (ci|install|run)/.test(step.run ?? "")));
-    for (const [name, job] of Object.entries({ reopen, build, publish, cleanup })) {
+    for (const [name, job] of Object.entries({ build, publish, cleanup })) {
         const file = name === "build" ? "build" : "deploy";
         assert.equal(
             job.uses,
@@ -481,11 +474,11 @@ test("the actual workflow pins trusted code, isolates build secrets and handles 
     }
     assert.deepEqual(build.permissions, { contents: "read" });
     assert.equal(build.secrets, undefined);
-    assert.equal(reopen.secrets, undefined);
-    assert.deepEqual(build.needs, ["controller", "reopen"]);
+    assert.equal(build.needs, "controller");
     assert.match(build.if, /needs\.controller\.outputs\.build == 'true'/);
-    assert.match(build.if, /needs\.controller\.outputs\.reopen == 'false'/);
-    assert.match(build.if, /needs\.reopen\.result == 'success'/);
+    assert.match(build.if, /needs\.controller\.outputs\.reopen != 'true'/);
+    assert.match(build.if, /needs\.controller\.outputs\.unsupported != 'true'/);
+    assert.doesNotMatch(build.if, /needs\.reopen/);
     assert.deepEqual(publish.needs, ["controller", "build"]);
     assert.equal(cleanup.needs, "controller");
     assert.equal(cleanup.if, "${{ needs.controller.outputs.cleanup == 'true' }}");
@@ -495,7 +488,7 @@ test("the actual workflow pins trusted code, isolates build secrets and handles 
         });
     assert.equal(build.with["artifact-name"], publish.with["artifact-name"]);
     assert.equal(publish.with["artifact-id"], "${{ needs.build.outputs.artifact-id }}");
-    for (const job of [build, cleanup, reopen]) assert.equal(job.with["artifact-id"], undefined);
+    for (const job of [build, cleanup]) assert.equal(job.with["artifact-id"], undefined);
     assert.equal(build.with["min-pages"], 1001);
     assert.equal(publish.with["min-pages"], 1001);
 });
