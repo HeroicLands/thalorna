@@ -7106,6 +7106,10 @@ data:
       gloss: "a woman friend; a woman one stands by as a friend, without the patronage"
       source: {kind: coined}
       built: [anseve]
+    - form: sílador
+      class: n
+      field: Song and the síladors
+      gloss: "a poet and singer of the courtly tradition, or the high poetic register itself"
   icon: icon-speaking
   templatePriority: null
   parent: sohl-note-skill-lang
@@ -7679,6 +7683,7 @@ data:
     - {name: Perzela, tongue: provenzal, built: [perzima, lizela], gloss: the peach flower}
     - {name: Poltulmera, tongue: provenzal, built: [poltara, ulmera], gloss: the terrace water}
     - {name: Melvorela, tongue: provenzal, built: [melvora, lizela], gloss: the honey flower}
+    - {name: Yarvalen, tongue: provenzal, kind: place}
   retired:
     - form: Provenzia
       instead: Provénzia
