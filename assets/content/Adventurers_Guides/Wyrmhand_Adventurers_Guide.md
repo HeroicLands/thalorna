@@ -3,50 +3,89 @@ shortcode: wyrmhandadvguide
 name: {full: Wyrmhand Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A player and GM introduction to the Wyrmhands, the dragons' seneschals, who hold a dragon's household, keep its eggs and its dying place and speak for it to the world, with the ways a campaign reaches a household and how to play one.
+description: A messenger comes home with a dragon's words. Choose a household, learn how to answer its welcome and make a Wyrmhand character.
 tags: []
 data: {packFolder: adventurersguides, culture: wyrmhandclt}
 ---
 
-> The Hvarn guide stops at a flat place on the road below the col, turns to the empty mountainside, and says aloud who you are and why you are crossing. Then he sits down on his pack and waits. The wind off the glacier smells of snow and stone, the light on the ice is hard and blue, and the only sound is meltwater running somewhere under your feet. Above you a slab of gray rock stands at the edge of the snow, cut with deep strokes and hooks that are not letters of any hand you know.
+> The messenger had come home in spring, three years after he left. One wing still hung wet from the pass. He stood up on his hind legs and tail and folded his two small hands against his chest.
 >
-> Something comes down the cliff beside the slab head first, on four clawed legs, as easily as you would come down a stair: a long, dark-hided body the length of a cart, with folded wings along its flanks and a crest of black bristles down its neck. At the foot of the cliff it rears up on its hind legs and its heavy tail until its head is above yours. Two great arms hang from its shoulders, thick as a man's thigh and ending in curved claws as long as your forearm, and two small hands rest folded on its chest, one of them holding a slate. Its throat swells under the jaw as it looks at you, and you feel more than hear a low sound pass through the rock. Then it speaks in your own tongue, clearly, in a dry, light voice. "_kuyta_," it says. "_ankuy ilwa_." It touches the slate with a fine claw. "Welcome. The house is warm. I am [Yuntali]{.name data-type="being/npc"} of [Chilwankuy]{.name data-type="affiliation"}, the interpreter of this ground. The Hvarn say you carry letters. Show me the seals before you take another step."
+> The little ones came close to feel the floor shake.
+>
+> First he gave his dragon the answer he had carried home. The sound came from the swelling under his jaw. A crest of black bristles rose along his neck. Both great arms swept out and the little ones ducked.
+>
+> Then he repeated the words his dragon had sent him out with three years before.
+>
+> Halfway through, one of the hatchlings began to make the same low sound.
+>
+> An old egg-keeper put a hand on her back. "Let him finish."
+>
+> "I know the rest," she said.
+>
+> "I know you do. Let's hear if he does."
 
-The [[lore-flkwyrmhand|Wyrmhands]] hold the dragons' households. A dragon has no hands for fine work, cannot speak a human tongue without pain, cannot meet another of its kind without straining against it and cannot guard its own death, and its household does all of that for it. The dragons and the houses call the Wyrmhands the dragon's seneschals, and the humans who deal with a house use the title too; the street calls them Wyrmhands, which they dislike. They are a folk of their own: winged, four-legged, with two fine hands for writing and two great clawed arms for carrying and fighting, living about two centuries in the galleries of a dragon's lair.
+_From [[lore-wyrmhandclt#festivals|the Messengers' Return]] and [[lore-flkwyrmhand#speech|the answering voice]]._
 
-**The one thing to understand first: a Wyrmhand egg hatches only in a dragon's lair.** Nearly every egg kept anywhere else dies. The households know that an egg needs a lair's steady heat or cold, and why no other place serves is not known; a house without a dragon has no young. That is why the households serve, and why they hold a dragon's affairs with such care; it is also why some of them resent it. The bond runs both ways: the house gives the dragon hands, a voice and a guarded death, and the dragon gives the house its children, its shelter and its standing. When the dragon dies, the house moves to the households of its young and keeps its name.
+The messenger has to give back every word exactly. A mistake can cost him his office. If you meet him on the road, he can carry a dragon's message across a continent without showing you a scrap of paper.
+
+The [[lore-flkwyrmhand|Wyrmhands]] run the households of dragons. They write with two fine hands, carry loads in two great clawed arms and speak to humans in the languages of the surrounding country. A dragon finds human speech painful. Its household gives it a voice at your court.
+
+**A Wyrmhand needs a dragon's lair to hatch its young.** The eggs need steady heat or cold. An egg from a fire dragon's house can hatch in an ice dragon's lair. Even a cave just as cold won't do. Nobody knows why.
+
+## A Character from Here {#a-character-from-here}
+
+**Of the house.** An elder taught you to carry a dragon's words. You're young enough to spend years on the road. Which human friend do you trust to find you shelter when the inn turns you away?
+
+**Away by choice.** You're a grown interpreter working for a human merchant. You can read the marks on a boundary-stone. How much of your old house's business do you tell your employer?
+
+**A visitor.** Your sister trades grain to the house. You can mend a pack frame and read a seal. She wants you to speak for her at the boundary. What can you agree to without going home to ask?
+
+Go straight to [the character rules and checklist](#playing-a-wyrmhand), [[skill-taqralng#names|a name]] or [the greeting](#before-you-go).
+
+## At a Glance {#at-a-glance}
+
+Home
+: Look for a dragon's ground. A house keeps its name when it moves to the households of its dragon's young. A dragon that leaves no young can leave a household without a home.
+
+Authority
+: The elders choose a seneschal to run the house. An interpreter receives visitors. The seneschal decides whether your business reaches the dragon.
+
+Work and food
+: The household hunts, shares the dragon's kills and buys grain from human clients. On the road allow more food for a Wyrmhand than for a human. Fish, meat, grain and fruit all serve.
+
+Speech
+: The household speaks [[skill-taqralng|Taqra]] among its members. It answers the low voice of [[skill-dragonlng|Dragon Speech]] with its own voice and movements of the crest, wings and arms.
+
+The year
+: The house feasts at the Hatching, reads the stones of its dead at midwinter and welcomes its messengers home in spring. A year without a hatching is a year of mourning.
 
 ## What You Meet First
 
-On a dragon's ground you meet the household before you meet the dragon, and usually instead of it. The boundary-stones come first, cut in the claw-script of [[skill-dragonlng|Dragon Speech]]; then an interpreter, who asks who sent you, whether you work magic and whether you carry anything of the [[affiliation-vylarinmpr|Vilérian Empire]]'s; then, if your business is large enough, the seneschal, who holds the dragon's lands and affairs in its name and decides whether the dragon hears of you at all.
+On the glaciers of [[place-estrnreach|the Eastern Reach]], [Chilwankuy]{.name data-type="affiliation"}, the Cold House, serves [[being-listener|the Listener]]. In the south [Qintarumqa]{.name data-type="affiliation"}, the Long Road, serves [[being-chumelshaqal|Ch'umel Sh'aqal]] beneath the Dead Mountain. In either country you may deal with the house for years without meeting the dragon.
 
-Off the ground you meet the young. A house sends its young as messengers between dragons, carrying a dragon's words by heart across continents, and a Wyrmhand on a road far from any dragon is most often one of them: alone, carrying nothing it will show you, and in a hurry. Some Wyrmhands live among humans by choice, as traders, guides and interpreters for hire, and their houses count them as lost.
+At dawn the household falls quiet to listen for its dragon. Then the seneschal assigns the day's work. Someone turns the eggs. Someone walks the boundary. A scribe keeps two copies of an account with a human client, one in claw-script and one in the client's writing.
 
-A household speaks [[skill-taqralng|Taqra]] among itself, a tongue of short open words, and the tongue of the country round its dragon's ground to you. It speaks to its dragon in a thin form of the dragon's own low voice, most of which you cannot hear.
+The egg-keepers and elders raise the hatchlings together. A youngster learns to climb before it walks and to answer the dragon before it speaks Taqra. When it grows up it cuts its two names into its own stone. Every office and remembered deed earns another cut. At death the stone-cutter finishes the work. The house keeps the stone among its dead.
 
-Two households of the known dragons are named among humans: Chilwankuy, the Cold House, which holds the high glaciers of [[place-estrnreach|the Eastern Reach]] for [[being-listener|the Listener]], and [Qintarumqa]{.name data-type="affiliation"}, the Long Road, the house of [[being-chumelshaqal|Ch'umel Sh'aqal]] under the Dead Mountain of the Ash Country.
+## Before You Go {#before-you-go}
 
-## What Gets a Stranger into Trouble
+**At the boundary.** Stop at the stone cut in claw-script. Say who sent you. The interpreter can ask whether you work magic or carry anything belonging to the [[affiliation-vylarinmpr|Vilérian Empire]]. Wait for permission to go farther.
 
-- **Do not go to the dragon.** A stranger who walks past the household to the dragon has insulted the house and is in danger from the dragon. Wait at the boundary-stone.
-- **Do not work magic on the ground.** No working holds near a dragon, and the house treats a mage as the worst thing that can come near it. "We turn mages back once," Yuntali says. "We do not turn them back twice."
-- **Do not ask where the dragon will die.** The dying place is the house's deepest secret, and a stranger who asks about it is taken for a mage's agent.
-- **Do not touch an egg, or a stone.** The eggs in the lair and the name-stones in the outer galleries are the house's future and its dead.
-- **Do not call them Wyrmhands to their faces.** Seneschals, or the house's name, will do. "Your carters call us hands," Yuntali says. "Your lords call us seneschals when they want something. We remember which."
+**The welcome.** _Kuyta. Ankuy ilwa._ means "Welcome. The house is warm." Answer _Ankuy ilwa_ and give your name. The dragon protects you while you keep the house's terms. _Mailni_ gives thanks. _Tachu_ answers thanks. See [[skill-taqralng#greetings|the greeting at the boundary]].
+
+**Address.** Say "seneschal" or use the house name. Calling someone a Wyrmhand reduces them to the work of their hands. Use the Taqra name the household gives you. Say Taqra _TAHK-rah_. See [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
+
+**What Gets a Stranger into Trouble**
+
+- Leave the eggs in the lair and the name-stones in the outer galleries untouched.
+- Never ask where the dragon means to die. That question alone can mark you as a mage's agent.
+- Keep magic off the ground. The household turns mages away. A working cannot hold near a dragon.
 
 ## What They Quarrel Over
 
-The houses are not of one mind. The devoted hold that a house is its dragon. The resentful hate the service and the name and stay for their eggs' sake. The ambitious want a dragon of their own, and found new houses round eggs and young dragons that have none. Some old houses have grown rich on a dragon's store and decide what their dragon hears and what the humans round the ground hear it say. And every house carries its dragon's stance on the jars the Empire holds, and an opinion of its own.
+Some members see no difference between the good of the dragon and the good of the house. Others stay only for their eggs. An ambitious elder can gather followers around a young dragon that lacks a house. A trader can go to live among humans and earn a living as a guide.
 
-## Ways In
-
-A campaign reaches a household through its ground, its messengers or its trade. A party carrying letters east over the Eastern Reach meets the Cold House at the col, and the house wants to know what is in the letters. A merchant who sells grain to a household's traders finds the seneschal's terms changed and wants to know who changed them. A young messenger on the road needs an escort through country where a Wyrmhand is taken for a monster. A household whose dragon has died with no young is looking for somewhere to go.
-
-:::secret {title="For the GM"}
-
-The households are the dragons' weak point and their strength at once. A dragon's death can only be reached through its house, and a house can be bought, frightened, split or simply outlived. Qintarumqa has dwindled to two, and its dragon is dying under the most visited mountain in the south. The Listener's interpreter carries the Kwisen register's news to the col, and the registrar sends copies of everything to the capital. A seneschal who holds a dragon's wishes against it is the most dangerous patron a party can have, because the party only ever hears the seneschal.
-
-:::
+A wealthy house can decide which petitions the dragon hears and which answers the villages receive. Every house speaks for its dragon in dealings with the Vilérian Empire. Its members can hold their own opinions about those dealings.
 
 ## Playing a Wyrmhand {#playing-a-wyrmhand}
 
@@ -58,9 +97,9 @@ A Wyrmhand is one character with one body: an ordinary SoHL being, made and roll
 
 **Climbing and gliding.** It climbs any rock with a crack in it, carrying a load, faster than it walks on the flat. From a height it glides: a mile and more from a high cliff in still air, with a light load. It cannot rise into the air on its wings beyond a few yards, and a heavy load, a wet wing or a strong wind brings it down short.
 
-**Who rolls what.**
+### Rolls at the table
 
-- The body, its attributes and its techniques are on the [[being-wyrmhand|Wyrmhand]] note: make the character from it. Its body structure has a head, two great arms, two fine hands, wings, a body, forelegs, hind legs and a tail, and each great arm and each fine hand can hold an item, so a Wyrmhand holds four things at once.
+- The body, its attributes and its techniques are on the [[being-wyrmhand|Wyrmhand]] note. Make your character from it. Its body structure has a head, two great arms, two fine hands, wings, a body, forelegs, hind legs and a tail, and each great arm and each fine hand can hold an item, so a Wyrmhand holds four things at once.
 - Roll the attributes as the note gives them: as for a human, with Strength 3d6+4 for the great arms, Endurance 3d6+1 and Agility 3d6+2 for the four legs and the climb. Size and weight follow the body above.
 - A climb rolls Climbing at +20 on rock, and a sheer face with no crack still needs a rope.
 - A glide rolls Acrobatics, for distance, landing and steering in wind, at about one foot down for every six forward.
@@ -70,27 +109,39 @@ A Wyrmhand is one character with one body: an ordinary SoHL being, made and roll
 
 **What it cannot do.** It cannot ride a horse, sit a human chair, wear human armor or boots, or climb into the air. It swims badly, because the wings drag. It works no framework magic, and a Wyrmhand who learns it is cast out by every house. Its armor is made in its household: coats of hide and plate cut for four legs, two kinds of arm and folded wings, and nothing else fits it.
 
-**Why a Wyrmhand adventures.** A house sends its young to carry a dragon's words, and a messenger's road goes everywhere. A house sends a grown Wyrmhand to find a mage who has asked about the dying place, an egg that was stolen, a member who left, or a debt a human client will not pay. An ambitious Wyrmhand goes looking for a dragon of its own. A resentful one goes to see what a life outside the service is like. A cast-out one goes because it has nowhere else.
+**The household's claim.** If you still serve, come home when called and carry the words exactly. Never name the dying place or bring a mage within a day of the ground. In return the house hatches your eggs, keeps your stone and takes you back in old age.
 
-**The household's claim.** A Wyrmhand on the road still belongs to its house. It comes home when the seneschal calls it, it carries the house's words exactly, it never names the dying place, and it does not bring a mage within a day of the ground. In return the house hatches its eggs, keeps its stone and takes it back when it is old.
+**Away from home.** Near a dragon's ground you have the standing of a lord's officer. Farther away you can be mistaken for a monster or a spy. Arrange lodging with a human client before you set out. The [[affiliation-ordoarcanis|Thordimalon]] watches the messengers.
 
-**How humans treat one.** Near a dragon's ground, as a lord's officer: with respect and a little fear. Elsewhere, as a monster, a made thing or a dragon's spy. Inns turn it away, guards stop it at gates, and children run from it. The [[affiliation-ordoarcanis|Thordimalon]] knows what the households are and watches their messengers. A Wyrmhand climbs where the road cannot go, carries what the mules cannot, reads a stone nobody else can read, and opens a door at a dragon's ground that no human can.
+### Creating a Wyrmhand
 
-**Creating a Wyrmhand.**
+1. Choose a house and a Taqra name of two or three syllables ending in a vowel or _n_. The dragon also gives you a name in the low voice. Humans cannot pronounce it.
+2. Choose the dragon your house serves or explain what happened when the house lost its dragon.
+3. Choose your age. The young carry messages until about thirty. Grown members hold offices. Elders enter the council at about a hundred and fifty.
+4. Choose a grown character's office or an elder's earlier work. Try interpreter, scribe, egg-keeper, death-guard, smith, builder or trader. If you left, what did you learn before you went?
+5. Use the [[being-wyrmhand|Wyrmhand]] attributes and techniques above.
+6. Decide what you owe the house. Do you serve willingly, resent the work, hope to found a house, live apart or bear the loss of being cast out?
+7. Choose the human language you speak. For a grown interpreter choose a second human language and decide whether to add a third.
+8. Choose a weapon for each great arm, a single two-handed weapon for both or the claws alone. Add a household coat if the house made you one.
+9. If the house sent you, name the task it gave you. If you left or were cast out, name your own reason for taking this road.
 
-1. Choose a Taqra name of two or three syllables, closing on a vowel or on _n_, and a house.
-2. Choose the house's dragon, or decide that the house has lost its dragon or that the character has left it.
-3. Choose an age: young (a messenger), grown (an office) or old (an elder away from home for a reason).
-4. Choose an office: messenger, interpreter, scribe, egg-keeper, death-guard, smith, builder or trader.
-5. Make it from the [[being-wyrmhand|Wyrmhand]] note: roll the attributes as for a human, with Strength 3d6+4, Endurance 3d6+1 and Agility 3d6+2.
-6. Choose its stance: devoted, resentful, ambitious, or one who left.
-7. Choose the human tongue it speaks, and whether it has the second or third of an interpreter.
-8. Choose its weapons: one for each great arm, or the claws alone, and a household coat if its house made one.
-9. Name the one thing the house has asked of it on this road.
+## Glossary {#glossary}
 
-**Hooks for a Wyrmhand character.** Its house has sent it with a human party to carry a dragon's answer to a human court, word for word, and to hear whether the court lies when it replies. A messenger of another house has gone missing on the road it is traveling. Its seneschal has told the human villages something its dragon never said, and the character heard the dragon say otherwise. An egg with no keepers lies somewhere on its road, and it is not the only Wyrmhand who knows.
+**Seneschal** is a courteous title for a member of the house and the office of the elder who runs it. The **house-stone** lists the dragons the house has served. A **name-stone** records one life. The **low voice** is the part of Dragon Speech most humans cannot hear.
 
-## Where to Read Next
+See [[lore-wyrmhandclt#artifacts|the household's stones and accounts]] and the [[skill-taqralng#dictionary|Taqra dictionary]].
+
+## Read On {#read-on}
+
+How does a house care for its people?
+: See [[lore-wyrmhandclt#family|family life]], [[lore-wyrmhandclt#the-injured|care for injuries]] and [[lore-wyrmhandclt#rewards|rewards and punishments]].
+
+How far can I travel?
+: Check [[lore-flkwyrmhand#climbing|climbing and gliding]] and [[lore-flkwyrmhand#food|provisions for the road]].
+
+**For the Game Master** · [[doc-wyrmhandgm|Wyrmhand (GM)]]
+
+## Wyrmhands and Their Houses {#everything-in-wyrmhandclt}
 
 - [[being-wyrmhand|Wyrmhand]] for the body, the attributes, the Scythe-Claw and the climbing and gliding rules
 - [[lore-flkwyrmhand|Wyrmhand Folk]] for the body, the senses, the ages, the bond with the dragons and where the households disagree
@@ -99,3 +150,6 @@ A Wyrmhand is one character with one body: an ordinary SoHL being, made and roll
 - [[lore-flkdragon|Dragon Folk]] for the dragons the households serve
 - [[skill-taqralng|Taqra Language]] and [[skill-dragonlng|Dragon Speech]] for the two tongues
 - [[being-listener|The Listener]] and [[being-chumelshaqal|Ch'umel Sh'aqal]] for the two named houses' dragons
+
+- [[lore-flkwyrmhand#households|The two known households]] for the Cold House and the Long Road
+- [[place-estrnreach|The Eastern Reach]] for the northern glaciers and [[place-xelemchalix|Shelem Ch'alish]] for the southern approach
