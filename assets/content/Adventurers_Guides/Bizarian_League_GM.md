@@ -24,8 +24,8 @@ For a campaign about the road, give both sides a reason to keep the League counc
 
 ## Other adventures {#adventures}
 
-**Frontier diplomacy.** In [[scenario-trcecmpsmrch|The Truce Camps of the March]], the League has given steppe riders a winter truce. The first spring storm drives the March's herd through their camps. Before the thaw the League needs to know whether the riders have joined a new alliance.
+**Frontier diplomacy.** In [[scenario-trcecmpsmrch|The Truce Camps of the March]], the League has given steppe riders a winter truce. During the first spring storm, [[affiliation-grnrtrb|Gorenur]] raiders drive the March's herd through the [[affiliation-bjlrtrb|Bujalur]] camps. Before the thaw the League needs to know whether the Bujalur have joined a new alliance.
 
 **A hearing under guard.** In [[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]], a herdswoman names the people of [[place-trianthion|Trianthion]] outside the company compound at [[place-veridon|Veridon]]. A League official has eight days to hear her.
 
-A lord hired the [[affiliation-irnwlvscmpny|Iron Wolves Company]] to take Trianthion. Every adult in the village died that day. The lord paid the agreed rate. The company still hunts [[being-ghymrhrptrks|Ghimaráhr Rores]], who deserted. A survivor speaking publicly could force the League to act. Keep what the company did separate from what the villagers can prove.
+A lord hired the [[affiliation-irnwlvscmpny|Iron Wolves Company]] to take Trianthion. Every adult in the village died that day. The lord paid the agreed rate. The company still hunts [[being-ghymrhrptrks|Ghimaráhr Rores]], who deserted. One of the children who survived now serves as a company archer. The League must act if the survivor seals an eyewitness account before the official. Ghimaráhr's sealed testimony needs a second account or the company papers to support it.

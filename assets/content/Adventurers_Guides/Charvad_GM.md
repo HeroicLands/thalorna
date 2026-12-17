@@ -20,9 +20,9 @@ If the party opens the cage within reach and the body rejoins, Teshosvel can sen
 
 Two men with a smoke pot took the litter Teshosvel raised in the eastern ravines. It has called a debate in [[place-longbalks|The Long Balks]]. A human can enter a rearer's pens to hear whose young are inside. A person needs an invitation.
 
-[[being-sedrozhit|Sedrozhit]] wants a human witness to say the young it bought were bought. A port house of the [[affiliation-mrchnthsrvr|Merchant Houses of the Rivers]] wants the envoy to hear nothing for one harvest morning. Ask who owes a favor to either side.
+[[being-sedrozhit|Sedrozhit]] knows the rearer's pens hold Teshosvel's stolen young. It wants a human who read the ledger to testify to the sale. A port house of the [[affiliation-mrchnthsrvr|Merchant Houses of the Rivers]] wants the envoy to hear nothing for one harvest morning. Ask who owes a favor to either side.
 
-The grove persons want a guard outside Sedrozhit's giving-line. The hosts guard the assembly themselves. A human guarding the hollow must be a sworn ally of long standing. Strangers can watch the roads to the ridge. See [[lore-charvadclt#assemblies|the guards and sureties]].
+Sedrozhit's kin guard the hollow. The grove persons want a guard unrelated to it. A human guarding the hollow must be a sworn ally of long standing. Strangers can watch the roads to the ridge. See [[lore-charvadclt#assemblies|the guards and sureties]].
 
 ## The handover after harvest
 

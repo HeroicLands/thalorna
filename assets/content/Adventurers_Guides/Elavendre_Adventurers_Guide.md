@@ -28,7 +28,7 @@ data: {packFolder: adventurersguides, culture: elavendriclt}
 
 _From [[lore-hlvrthline|The Line of the House of Hálvireth]] and [[affiliation-hsehalvireth#present|the debt to a foster family]]._
 
-A debt of honor can outlive both houses that made the bargain. The [[affiliation-hsehalvireth|House of Hálvireth]] owes a foster child to a family whose line has ended. Its bard sings the debt whenever she recites the line. If you belong to the house, that's part of your inheritance.
+A debt of honor can outlive the person who made the promise. The [[affiliation-hsehalvireth|House of Hálvireth]] owes a foster child to a family whose line has ended. Its bard sings the debt whenever she recites the line. If you belong to the house, that's part of your inheritance.
 
 In the [[affiliation-kngdmlvndr|Kingdom of Élavendre]], a song at a feast can be evidence. A noble house wants to prove it descends from the [[lore-aelendnppl|Áelendan]], the peoples of the high country. At the autumn fair its bard can sing the line within hearing of families who remember the same ancestors differently. As a guest, listen for the moment the song changes languages.
 

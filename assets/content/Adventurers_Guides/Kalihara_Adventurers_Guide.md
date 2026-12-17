@@ -119,7 +119,7 @@ Food and shelter
 ## Four Ports and the Voyage Home
 
 [[place-telvari|Thilvari]], the pilots' islet
-: Stop offshore with the islet between you and its far shore. Wait for the pilot's boat. The current can run across the wind. There is no foreign quarter here and you sleep aboard. A visitor who lands goes only as far as the boat harbor.
+: Wait offshore on the town side of the islet. The pilot comes out by boat. The current can run across the wind. There is no foreign quarter here and you sleep aboard. A visitor who lands goes only as far as the boat harbor.
 
 [[place-ilovanu|Ilovanu]], the usual landfall
 : Eighteen thousand people live behind the natural breakwaters. Look for cloves, cardamom and colored stones in the foreign quarter. Three merchant families hold the warehouses. Their councils meet above the quay at the [[affiliation-housefactors|House of Factors]]. A factor is a merchant's agent.

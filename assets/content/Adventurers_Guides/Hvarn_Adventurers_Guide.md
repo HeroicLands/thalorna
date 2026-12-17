@@ -58,7 +58,7 @@ Choose a name from the [[skill-hvarnlng#making-names|Hvarn tongue]] and a place 
 Where?
 : The [[place-estrnreach|Eastern Reach]] of the [[place-graznmntns|Grazian Mountains]], between [[place-vedyarargn|Vedyara]] and [[place-tantsouregin|Tantsou]]. About 9,000 Hvarn share the work of two crossings.
 
-Who can hire a guide?
+Where do I hire a guide?
 : Ask which hearth drew your road at [[place-nurvhrn|Nurvharn]], the winter village. The hearth-heads assign the work after midwinter. An offer out of turn goes before them.
 
 Who can stop a journey?

@@ -118,7 +118,7 @@ Clerks weigh, count and seal the loads at the gate. Goods under a fire-temple's 
 
 **Taking ship?** Go down to Valmakhend. [[being-venradzrdn|Venrad Azardan]] pilots difficult passages. The ferries of the [[affiliation-balinuni|Balinuni]] cross the strait in a day to [[place-qudumel2|Kudumel]] and [[place-pashinar|Pashinar]].
 
-**Looking for a teacher?** In Shebarakhend, follow the garden walls to the [[place-shbracadmies|Academies of Shebarakhend]] and the [[place-grtfiretmpl|Great Fire-Temple of Amradad]]. The great houses consult astrologers before marriages and journeys. Four princely houses of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]] keep courts in exile here and compete for the best teachers. The kingdom forbids the exiles military activity.
+**Looking for a teacher?** In Shebarakhend, follow the garden walls to the [[place-shbracadmies|Academies of Shebarakhend]] and the [[place-grtfiretmpl|Great Fire-Temple of Amradad]]. The great houses consult astrologers before marriages and journeys. Four princely houses of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]] keep courts in exile here and compete for the best teachers. The kingdom bars the exiles from military action.
 
 **Selling a herd?** Try [[place-qarvelakhend|Qarvelakhend]], where the kingdom buys livestock from the tribes. Farther east the walled towns of [[place-threeseas|the Three Seas]] guard the shores of the salt lakes against raiders.
 

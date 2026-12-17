@@ -47,7 +47,7 @@ Roll a d10 for each stage in either direction. Roll again for each night ashore.
 | 7   | A [[being-xrthnfrs\|forest elephant]] herd moving through the cane, with a calf.                                                               |
 | 8   | A [[being-leopard\|leopard]] that follows the party for a day and a night and takes nothing.                                                   |
 | 9   | A tribe's gift sign (a knotted cord, a split bowl, a feather in the path) that the guide reads aloud.                                          |
-| 10  | A stranger on the river, who asks the party's business and whose answer to the same question is not the same twice.                            |
+| 10  | A stranger hails the party on the river. "What brings you here?" Ask the stranger that twice and get two different answers.                    |
 
 ## Adventures {#adventures}
 

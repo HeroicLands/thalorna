@@ -96,7 +96,7 @@ One knot lets the caller recite the last term's law. Two on the same body let it
 
 **On a trail.** Town persons tie red wool around a limb. Grove persons may wear no thread. Never trap a glider that answers you. Killing a body can bring a fine in town and a claim for the body-price. A household can settle the claim in silver for young of equal worth. Killing a caller's knotted body also costs the household its strips of land for the term and a young body.
 
-**After dark.** A familiar voice outside can belong to someone else. In the villages people look for a hand they know through the door hatch. During a thunderstorm, stop. Persons shelter together in hollow trees or under overhangs. Lightning can scatter their bodies.
+**After dark.** A familiar voice outside can belong to someone else. Villagers near the ravines lift the bar only when someone puts a hand through the door hatch and they recognize it by touch. During a thunderstorm, stop. Persons shelter together in hollow trees or under overhangs. Lightning can scatter their bodies.
 
 ## Where to Go
 
@@ -125,7 +125,7 @@ Use a cohort, a roster of actors that belong together. The cohort sheet is exper
 
 **Counting.** Count living, joined bodies on the Members tab. The sheet total includes the mind, subordinates and dead bodies. Mark young and temporarily separated bodies as subordinates. Young take weeks to join and the number never exceeds eight. If at least four stayed together, count a separated body again when it rejoins them. If fewer than four remained, the character ended.
 
-**On the map.** Travel as a single token. When position matters, place the individual tokens and remove the mind's token and those of absent subordinates. Keep bodies within about forty paces of one another. Spread out to locate a sound. Draw close to think clearly. Expect walking pace overall, faster through trees and slower over open ground.
+**On the map.** Travel as a single token. When position matters, place the cohort as individual tokens. The system puts a token for every member around the drop point. The GM removes the mind's token and those of any absent subordinates. Keep bodies within about forty paces of one another. Spread out to locate a sound. Draw close to think clearly. Expect walking pace overall, faster through trees and slower over open ground.
 
 **Gear.** Share each carried item with the cohort and list a shared load on one bearer. A body can climb with a sling and stones, a blade, a blowtube and darts, cord, a lure-pipe or an ear-cap. Two bodies handle a bow or spear and a third aims. Four carry a net. An eight-body person weighs sixty to a hundred pounds and can glide with about a fifth of that in gear. Leave armor and shields behind.
 
