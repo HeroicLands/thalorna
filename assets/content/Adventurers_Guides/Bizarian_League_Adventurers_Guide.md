@@ -185,7 +185,7 @@ Who holds the seal?
 What do they sing at the forts?
 : Try [[lore-twosealed|The Song of the Two-Sealed]] or read the monks' account of [[lore-lifekitvarn|Kitvarion of the Gate]].
 
-**For the Game Master** · [[doc-thlgmdesk|Game Master Portal]]
+**For the Game Master** · [[doc-byzariagm|Bizarian League (GM)]]
 
 ## Everything in the Bizarian League {#everything-in-bizarian-league}
 
