@@ -56,7 +56,7 @@ Speech and writing
 : Speak [[skill-khazarlng|khazari]]{lang="khaz"} and read [[skill-drthrkscrpt|pirzath]]{lang="khaz"} by touch. Carve a lasting record or press letters into wax for an everyday account.
 
 Years
-: The common calendar gives [[lore-commoncal|640 AF]]. Give your age in years awake. A life of 90 to 110 waking years can span 270 to 330 calendar years.
+: The [[lore-commoncal|Vilérian Calendar]] gives 640 AF. Give your age in years awake. A life of 90 to 110 waking years can span 270 to 330 calendar years.
 
 ## Playing a [khazár]{lang="khaz"} {#playing-a-khazar}
 

@@ -139,7 +139,7 @@ When the sea keeps a body, the family raises a stone on the headland and cuts th
 | Giving thanks     | [ir threg thuv]{lang="nord"}      | Thank you        |
 | Answering thanks  | [miv hleva]{lang="nord"}          | With joy         |
 
-Give your own name and clan, or say who vouches for you. Use the title first, as in King [[being-knghlrthni|hlurthann]]{lang="nord"} III. See [[skill-nordmalng#naming-traditions|nordmal]]{lang="nord"} names and the [[doc-titlelexcn|Title Lexicon]]. Say [nordheim]{lang="nord"} _NOHRD-haym_ and [malagna]{lang="nord"} _mah-LAHG-nah_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+Give your own name and clan, or say who vouches for you. Use the title first, as in King [[being-knghlrthni|hlurthann]]{lang="nord"} III. See [[skill-nordmalng#naming-traditions|nordmal]]{lang="nord"} names and the [[doc-titlelexcn|Title Lexicon]]. Say [nordheim]{lang="nord"} _NOHRD-heim_ and [malagna]{lang="nord"} _mah-LAHG-nah_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 **Wait for a seat.** A named bench place belongs to somebody. Once the household accepts you at its fire it owes you protection. Ask who witnessed an agreement before relying on it.
 

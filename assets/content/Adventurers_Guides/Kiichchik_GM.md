@@ -33,7 +33,7 @@ Neither account settles the question beyond the last shrine. Compare [[lore-chum
 
 ### The Round Turns
 
-The fifty-two-year round is about to turn. Every fire goes out and is drawn again from the sun. Each city's high priest carries a coal of the new fire to [kul'taq'an]{lang="kiichek"}. There the high priests choose the next [q'emul tq'an]{lang="kiichek"}, head of the [[affiliation-itsanihierarchy|Itsani Hierarchy]].
+The fifty-two-year round is about to turn. Every fire goes out and is drawn again from the sun. Each city's high priest carries a coal of the new fire to [[place-kultaqan|kul'taq'an]]{lang="kiichek"}. There the high priests choose the next [q'emul tq'an]{lang="kiichek"}, head of the [[affiliation-itsanihierarchy|Itsani Hierarchy]].
 
 Every conclave so far has chosen a high priest of [ish'ilankul]{lang="kiichek"}. Each realm has something to spend on keeping or changing that outcome. [k'ankul]{lang="kiichek"} has the day-tables. [ne'ok ba'ate]{lang="kiichek"} holds the one road south. [shelem]{lang="kiichek"} has the feathers every Sun Lord needs for the rites.
 
@@ -41,13 +41,13 @@ Parties without a city of their own have a choice of employers. They can escort 
 
 The errand to buy plumes on the rivers runs as the scenario [[scenario-plumesnewfire|Plumes Before the New Fire]].
 
-| Party                                                                              | Wants                                                                                 | Fears                                            |
-| ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------ |
-| [toshel ishtem ts'ultel]{lang="kiichek"}, Sun Lord of [kul'taq'an]{lang="kiichek"} | new feather regalia for his warriors before the round turns                           | the price of plumes, already climbing            |
-| The high priest of [ne' ch'akalkul]{lang="kiichek"}                                | to reach the conclave with his city's coal                                            | the cities that would rather he arrived late     |
-| The Sun Lord of [ish'bal tsa'ku]{lang="kiichek"}                                   | the southern high priests with his own, and a southern [q'emul tq'an]{lang="kiichek"} | the heartland choosing one of its own again      |
-| The River Houses of [shelem]{lang="kiichek"}                                       | the landing price for every plume                                                     | a plateau caravan buying upriver of the landings |
-| The Marshals of the treaty-hunts                                                   | every field kept to its stones and its count                                          | the two societies crowding onto one captive      |
+| Party                                                                                                | Wants                                                                                 | Fears                                            |
+| ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------ |
+| [toshel ishtem ts'ultel]{lang="kiichek"}, Sun Lord of [[place-kultaqan\|kul'taq'an]]{lang="kiichek"} | new feather regalia for his warriors before the round turns                           | the price of plumes, already climbing            |
+| The high priest of [ne' ch'akalkul]{lang="kiichek"}                                                  | to reach the conclave with his city's coal                                            | the cities that would rather he arrived late     |
+| The Sun Lord of [ish'bal tsa'ku]{lang="kiichek"}                                                     | the southern high priests with his own, and a southern [q'emul tq'an]{lang="kiichek"} | the heartland choosing one of its own again      |
+| The River Houses of [shelem]{lang="kiichek"}                                                         | the landing price for every plume                                                     | a plateau caravan buying upriver of the landings |
+| The Marshals of the treaty-hunts                                                                     | every field kept to its stones and its count                                          | the two societies crowding onto one captive      |
 
 [[scenario-clsghtthrnd|The Close of the Eightieth Round]] runs the round's last year as one campaign, from the winter solstice that opens it to the conclave after the Living Flame.
 
@@ -69,7 +69,7 @@ The frame opens at the gate with the scenario [[scenario-namesouthgate|A Name at
 
 ### Any Road but the Fast Net
 
-[[being-tsltlishkksh|ts'ultel ishkul k'ushi]]{lang="kiichek"}, Sun Lord of [k'ankul]{lang="kiichek"}, believes the dispatch at [kul'taq'an]{lang="kiichek"} reads more than it carries. He wants a letter taken to [[being-ishkulnktsl|ishkul ne'ok ts'ultel]]{lang="kiichek"}, Sun Lord of [ne'ok ba'ate]{lang="kiichek"}, by any road but the fast net. He pays the party to keep its destination quiet. Someone watches every alternative, including the Carried Road, the island's canoes and the River Houses' canoe-men. On the rivers they can beat any runner.
+[[being-tsltlishkksh|ts'ultel ishkul k'ushi]]{lang="kiichek"}, Sun Lord of [k'ankul]{lang="kiichek"}, believes the dispatch at [[place-kultaqan|kul'taq'an]]{lang="kiichek"} reads more than it carries. He wants a letter taken to [[being-ishkulnktsl|ishkul ne'ok ts'ultel]]{lang="kiichek"}, Sun Lord of [ne'ok ba'ate]{lang="kiichek"}, by any road but the fast net. He pays the party to keep its destination quiet. Someone watches every alternative, including the Carried Road, the island's canoes and the River Houses' canoe-men. On the rivers they can beat any runner.
 
 | Party                                                                                             | Wants                                                             | Fears                                                             |
 | ------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- |

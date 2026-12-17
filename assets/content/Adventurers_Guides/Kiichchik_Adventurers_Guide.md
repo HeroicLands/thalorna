@@ -115,11 +115,11 @@ The [[affiliation-tsumulob|Blood-Workers]] take magic into battle. They want tab
 
 The [[skill-chlxplmscrpt|glyphs in a codex]] record what a speaker meant. To have someone repeat the very words, you need a person who remembers them.
 
-Two message services share the [[affiliation-chumishlan|Speaking Road]]. Ordained runners carry the priests' cords in relays day and night. Even a Sun Lord must send a letter through his high priest. The dispatch hall at [kul'taq'an]{lang="kiichek"} reads every cord.
+Two message services share the [[affiliation-chumishlan|Speaking Road]]. Ordained runners carry the priests' cords in relays day and night. Even a Sun Lord must send a letter through his high priest. The dispatch hall at [[place-kultaqan|kul'taq'an]]{lang="kiichek"} reads every cord.
 
-Anyone can use the slower Carried Road. Pay the keeper a few cacao beans for each shrine on the way. The next traveler going that way carries your message. Every priest who handles it reads it. Allow a month from [kul'taq'an]{lang="kiichek"} to [k'ankul]{lang="kiichek"}. The fast relay takes two days.
+Anyone can use the slower Carried Road. Pay the keeper a few cacao beans for each shrine on the way. The next traveler going that way carries your message. Every priest who handles it reads it. Allow a month from [[place-kultaqan|kul'taq'an]]{lang="kiichek"} to [k'ankul]{lang="kiichek"}. The fast relay takes two days.
 
-**Official relay times from [kul'taq'an]{lang="kiichek"}**
+**Official relay times from [[place-kultaqan|kul'taq'an]]{lang="kiichek"}**
 
 | To                                                               | Days     |
 | ---------------------------------------------------------------- | -------- |
