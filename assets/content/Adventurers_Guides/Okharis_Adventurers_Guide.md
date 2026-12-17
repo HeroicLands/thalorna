@@ -3,92 +3,159 @@ shortcode: okharisadvguide
 name: {full: Okharis Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to Okharis, with the three temple-cities, the herding clans, the eternal flame and the ways a campaign begins there.
+description: "A stranger at the cattle fold, the clans’ rights to seasonal grass and the festivals of the three temple-cities of Okharis."
 tags: []
 data: {packFolder: adventurersguides, culture: okharinclt}
 ---
 
-> You come into [[place-kaljekor|The Golden Flame]], which everyone there calls Kaljekor, in the last heat of the afternoon, walking behind a herd. The dust the cattle raise hangs red-gold in the low sun, it is in your teeth and the creases of your hands, and the lowing of a thousand animals rolls ahead of you into the town. Then the pyramid stands up out of the haze, terrace on terrace of red sandstone, and every terrace is a market: awnings of striped cloth, copper pans flashing, bolts of linen and stacked hides, and at the top a thin column of smoke going straight up into the still air. The festival has filled the place. Herdsmen with spears and wool cloaks crowd the lower steps, foreheads smeared gray with ashmark; a priest-noble in a collar of beaten gold is carried through them in a chair, and nobody makes room until he is nearly on top of them. Merchants up from Au'Khelathu weigh silver on hand scales. Children run between the legs of the cattle, and somewhere a drum is keeping time for dancers you cannot see.
+> The girl held the bowl out a second time. The stranger shook his head. He had a skin of his own, he said, and he had filled it at the ford.
 >
-> A tall woman with close-cropped hair and a cloak of brown and white calfskin pushes out of the crowd, an ox-goad over one shoulder and a gourd in her hand. She counts the herd as it passes her, lips moving, before she looks at you. "_okharé, ne thalé_," she says, loud and cheerful, a greeting that hails you as one of the people: Okharik one, greetings. "[Ádhora]{.name data-type="being/npc"}, of the line of [Kithma]{.name data-type="affiliation/lineage"}, of the [Tálumeng]{.name data-type="affiliation/lineage"}, of Kaljekor." She pulls the stopper from the gourd with her teeth and hands it to you, and it is soured milk, cold from the shade, while her herders stand by watching to see you drink.
+> She wished her mother would come and help. All the way down to the gate she had been telling herself to walk slowly. She could carry a bowl full to the lip without spilling a drop. Nobody had told her what to do if he wouldn't drink.
+>
+> “Have you come to see my father?”
+>
+> He had. His people were bringing their cattle up from the east. The grass was gone along the river. He wanted to ask for a little of theirs.
+>
+> “Well,” she said, “would you like to ask him as a stranger or a guest?”
+>
+> He took the bowl in both hands. He drank the cold sour milk down to the last of the thick cream.
+>
+> “As a guest,” he said.
+>
+> Now she could take him to her father. She knew what her father would say about the grass.
 
-[[affiliation-okharis|Okharis]] is a hot kingdom at the western end of [[place-xerathia|Zerathia]]'s fertile belt, with a long north coast on the [[place-vylarianse|Vilérian Sea]] and its harbor at Kaljekor, [[place-bethuargn|Bethua Region]] to the east, and the [[place-cntrlrnfrsts|Central Rainforests]], trackless except by its rivers, to the south. In the west the rain does the work that canals do elsewhere: barley, sorghum, flax, dates and figs grow on it, and the village tribes farm, fish and fell timber from fixed seats. Eastward the land dries to savanna, and the people follow cattle, sheep, goats and small sturdy horses between seasonal grazings on cycles so old they are a religious duty. Three temple-cities stand above it all, and the herds and the cities need each other.
+_From [[lore-guestprice|The Guest-Price]] and [[lore-okharinclt|the customs of the Okhariks]]._
 
-**The one thing to understand first: wealth walks.** A rich Okharik's wealth is livestock that can be counted at a glance, raided, and never hidden, so a display of hospitality is also a display of accounts. Land is not owned; grazing is held by customary right, this clan in that valley in that season, and a clan that yields a right once has yielded it for good. Grazing rights are the commonest cause of bloodshed in the realm, and feuds are long and settled in cattle.
+Drink at the fold gate and the household owes you hospitality. Rights to the grass rest with a much wider circle of kin. **A clan that gives up a valley for one season has surrendered its right to that season for good.** You can be generous to a hungry guest and have good reason to keep his herd out.
 
-## What You Meet First
+In eastern [[affiliation-okharis|Okharis]], cattle move between seasonal pastures. In the rainy west your family might have fished and grown barley beside the same village for generations. At festival time the roads fill with people from both ends of the kingdom.
 
-An Okharik names his lineage, then his clan, then his city, and places you by the same three. He belongs to a clan, which moves, and to a city, which does not and which keeps his festivals, his ironwork and his god. The compact between the two halves is the [Three-Flame Settlement]{.name data-type="lore/law"}: the cities give religious legitimacy, metal and trade, and the clans give the herds, the wool and leather, and the warriors. The rural clans often feel neglected, and the cities rarely notice.
+## A Character from Here {#a-character-from-here}
 
-The faith recognizes one god, [[lore-nkaruthardty|Nkaru'thar]], the eternal flame of creation, destruction and renewal, read through three cities and never as three gods. On an ordinary day a herdsman with a sick calf prays to the [[lore-zohira|zohira]], the spirits of fertility, storm, river and death whose shrines dot the grazing country. The festivals hold the realm together: clan leaders gather, disputes are heard, marriages are made, and herds change hands. Okharis strikes no coin; the [[lore-aukhlthcrncy|Khelathi weight-pieces]] of gezan and qelu pass everywhere.
+Choose a beginning or roll a d4. See [[lore-okharinclt|Okharik life]] for the obligations of your household and [[skill-okharclng#naming-traditions|Okharik names]] for an introduction.
 
-## Where to Go
+| d4  | Who needs you?                                                                          | What do you do?                                                           |
+| --- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| 1   | Your aunt leads a herd to the festival. You know the last three years' grazing.         | Take the long road or stake the clan's claim to a disputed valley?        |
+| 2   | Your brother works a temple estate. You reckon grain by the jar.                        | Speak against his overseer's count in public or seek another count first? |
+| 3   | Your mother wants a charter in Kaljekor. You judge hides for her.                       | Sell to her best customer or keep the good leather for kin?               |
+| 4   | You're a visiting interpreter. The drover who hired you calls a gift of cattle tribute. | Challenge his choice of words before the hosts or ask him privately?      |
 
-[[place-zarhanis|The First Flame]], Zarhanis in the old tongue, keeps the largest temple and [[miscgear-emberfirst|The First Ember]], which has never gone out; the King lives there beside the High Pyremant, and the Oracle keeps the temple's dreams. Kaljekor sits on the trade roads and is ruled by a council of priest-nobles; merchants swear oaths on [[miscgear-sclskaljekr|The Scales of Kaljekor]], its gilded beam. [[place-vuthraka|The Wild Flame]], Vuthraka, guards the southern frontier under the Warden of the Flame, who brands proven warriors in the [Trial of Flames]{.name data-type="lore/custom"}; the Captain of the Host keeps his quarters there, where the garrison and the clans' riders assemble. Beyond the settled country rise [[place-yandazhrng|The Mountains of the Spirits]], Yanda Zohiring, held to be the dwelling of the gods and the seat of the shamans' own oracle, [[lore-orclbonesspr|The Oracle of Bones]], and the shamans who claim to have reached it do not agree on where it is.
+Find [a greeting and a bed](#before-you-go), [common words](#glossary) or [a particular chief](#everything-in-okharisrgn).
 
-The dangers are the herds' dangers. Raiders take cattle, a clan pushes into a valley that is not its season, and the eastern clans pay tribute to Bethua for grazing that their grandfathers held free. Trade wealth feeds Kaljekor's ambitions while Vuthraka demands more for defense, and the King holds the balance by ceremony. South lies the rainforest, trackless except by its rivers, which nobody has charted.
+## At a Glance {#at-a-glance}
 
-## People to Meet
+**Where**
+: The western end of [[place-xerathia|Zerathia]]'s fertile belt, south of the [[place-vylarianse|Vilérian Sea]]. [[place-bethuargn|Bethua]] lies east and the [[place-cntrlrnfrsts|Central Rainforests]] south.
 
-A few people stand at the center of the year. [[being-ewuratebara|Éwura Tébara]], the Oracle, answers the questions the realm puts to the flame, and the King, [[being-takorozanethar|Tákoro Zanethar]], will not call the Host, answer an embassy or set the tribute until she has spoken; this year she has given no answer. [[being-ngaluromara|Ngalu Rómara]], the Captain of the Host, counts the riders the clans have held back, and [[being-omaresonkara|Omare Sónkara]], the Warden of the Flame, answers the Oracle's silence by arming the frontier. At Kaljekor [[being-fumbarimakora|Fúmbari Mákora]], the Master of the Market, keeps the scales and weighs every promise sworn on them.
+**Who**
+: About four million people in the [[place-okharisrgn|region]]. The temple-cities and crown lands account for 1.6 million and the tribes for 2.4 million.
 
-The festival moot seats the ten chieftains: [[being-kithmarembi|Kithma Rembi]] of the [[affiliation-khamundatrb|Khamunda Tribe]], [[being-mbikapanawe|Mbika Pánawe]] of the [[affiliation-wambuchitrb|Wámbuchi Tribe]], [[being-berathikarambi|Bérathi Kárambi]] of the [[affiliation-zhikandetrb|Zhíkande Tribe]], [[being-ezorojandaka|Ezoro Jándaka]] of the [[affiliation-yeshirotrb|Yéshiro Tribe]], [[being-kwathormbasu|Kwathor Mbasu]] of the [[affiliation-dongarutrb|Dóngaru Tribe]], [[being-mbelethorungi|Mbeleth Órungi]] of the Tálumeng, [[being-ngorombulawe|Ngoro Mbúlawe]] of the [[affiliation-ngorashatrb|Ngorasha Tribe]], [[being-ntembakasara|Ntemba Kásara]] of the [[affiliation-shokumatrb|Shókuma Tribe]], [[being-nyoralemberi|Nyora Lémberi]] of the [[affiliation-kirofatrb|Kirofa Tribe]] and [[being-omilotarombu|Omilo Tárombu]] of the [[affiliation-magaratrb|Magara Tribe]]. Each carries a village's dues, a grievance against the registers and a want a stranger can serve. The rest of the Okhariks a party is likely to meet:
+**Authority**
+: Take a clan grievance to your chief for the festival gathering. [[being-takorozanethar|King Tákoro Zanethar]] holds court at [[place-zarhanis|Zarhanis]]. [[place-kaljekor|Kaljekor]] governs trade and [[place-vuthraka|Vuthraka]] guards the frontier.
 
-```sql
-SELECT address.slug AS _ref,
-       name.full AS "Person",
-       data.occupation AS "Occupation"
-FROM notes
-WHERE type = 'being'
-  AND data.culture = 'thalorna-note-lore-okharinclt'
-  AND subType IN ('npc', 'character')
-  AND state = 'full'
-  AND NOT list_contains(coalesce(tags, []), 'gm')
-ORDER BY name.full COLLATE NOCASE
+**Livelihood**
+: Grain, dates, flax, fish and timber in the west. Herds, hides and wool in the east. The cities supply ironwork and merchants weigh [[lore-aukhlthcrncy|Khelathi money]].
+
+**Speech and worship**
+: [[skill-okharclng|Okharik]]. Three temples honor one god, [[lore-nkaruthardty|Nkaru'thar]], the eternal flame of creation, destruction and renewal.
+
+**Year**
+: [[lore-commoncal|640 AF]]. In the countryside you can make an appointment by naming the next temple festival.
+
+## What you can count
+
+Count the cows in plain sight. Everyone who passes knows roughly how rich you are and exactly what it cost you to feed so many guests. Keep quiet about the calves you expect. Counting an unborn child or an unripe harvest in public insults the spirit of fertility.
+
+Much of a herder's day goes on the count, the milking, the move and a patch of sorghum. There are family stories to hear while you work. Among the Tálumeng, carrying milk to a stranger earns you a particular one. [[lore-guestprice|The Guest-Price]] tells how much a misunderstanding at the gate cost a whole lineage.
+
+The festival gives you a chance to admire someone else's horses, find a marriage partner or complain about the cities. There's plenty to argue over. Under the Three-Flame Settlement the clans supply cattle, wool, leather and fighting men. The cities keep the temples, make the metalwork and handle foreign trade.
+
+A herder may resent riding all that way to buy iron from people who think anyone in a wool cloak a fool. The same herder can care fiercely about arriving in time to carry the temple fire home. On an estate the family working the fields owes labor to the temple granaries. An extra jar in the assessment means more grain due.
+
+[[being-kithmarembi|Kithma Rembi]] wants her own count of jars entered at Zarhanis. [[being-mbikapanawe|Mbika Pánawe]] disputes the higher grain figure in this year's register. A witness unrelated to either side has a reason to go to the granaries.
+
+## One fire, many spirits
+
+At home you light a three-wick lamp. Your hearth descends from the temple fire, carried home live. [[lore-emberroad|The Ember on the Road]] tells what a family paid to get a single coal back to its valley.
+
+At the pyramid the priests address the Flame. The answer to [[lore-hymnthrfires|The Hymn of the Three Fires]] goes [One fire. Not three.]{.verse} Each temple celebrates a different power of that fire.
+
+For an ailing calf you go to a cairn. The [[lore-zohira|zohira]] are the spirits who deal with the immediate concerns of a household. Tell the storm spirit what you mean to plant and where you mean to travel before the season begins. During a storm he gives no answer.
+
+A shaman like [[being-kirobashkm|Kiroba of the Shókuma]] can advise on herbs and consult the spirits. To win that bond a candidate hunts a guardian predator in the spirit world. In the Magara a guardian can carry a blade that cuts spirits. At [[being-ashendamgr|Ashenda]]'s initiation the blade glowed under her hand. A refusal carries no disgrace.
+
+## Before You Go {#before-you-go}
+
+Try _oh-KHAH-rees_ for Okharis and _kahl-JEH-kohr_ for Kaljekor. See [[doc-prnncthlrn|Pronouncing Thalorna]] and [[skill-okharclng|spoken Okharik]].
+
+| Occasion          | Say                     | Meaning                   |
+| ----------------- | ----------------------- | ------------------------- |
+| Greeting          | _Okharé ne thalé_       | Greetings, fellow Okharik |
+| Welcoming a guest | _Mbekom mbo_            | Welcome                   |
+| Receiving help    | _Ngem zharom ndem_      | Thank you                 |
+| Answering thanks  | _Mbenem beloru_         | You're welcome            |
+| Leaving           | _Ngenom mbenem tharelu_ | Farewell                  |
+
+Give your name, then your lineage, clan and city in that order. A visitor can give a home and the name of a host. Use an office and the full name on first meeting, such as Master of the Market Fúmbari Mákora. Follow your host's lead on shorter names. See the [[doc-titlelexcn|Title Lexicon]].
+
+**Food, beds and hire.** Okharis mints no coin. Ask which metal a price in _qelu_ or _gezan_ means. Ten copper qelu weigh out to one copper gezan, worth one silver qelu. As a [[lore-aukhlthcrncy|Khelathi comparison]], allow two to four copper qelu for a common meal or a day's unskilled labor and ten for an ordinary bed. Agree on a local price before you hire. At Zarhanis a clan introduction can open the temple guest houses.
+
+**Moving a herd.** Ask which clan holds the valley this season before you turn cattle loose. East toward Bethua some clans now pay tribute for grass their grandparents used freely. A raid or trespass can start a feud. The Keeper of the Feud records the debt between kindreds and the cattle paid to settle it.
+
+## Which road?
+
+### Zarhanis, the First Flame
+
+For a petition or pilgrimage go to [[place-zarhanis|Zarhanis]]. The temple keeps [[miscgear-emberfirst|the First Ember]] alive. Pilgrims and embassies lodge in the outer court. The Oracle, [[being-ewuratebara|Éwura Tébara]], has fallen silent. Until she speaks, the king will neither summon his army nor answer an embassy nor set the tribute.
+
+### Kaljekor, the Golden Flame
+
+By sea [[place-kaljekor|Kaljekor]] lies two days from Provenzia and five from Tarvenia. The markets climb the terraces of the pyramid. [[being-fumbarimakora|Fúmbari Mákora]] keeps [[miscgear-sclskaljekr|the Scales of Kaljekor]], the gilded beam on which traders swear. Before a weighing the saying goes [Dry salt. Thirsty cow.]{.verse} [[lore-scalesoath|The Oath at the Scales]] explains the warning.
+
+### Vuthraka, the Wild Flame
+
+Join the southern guard at [[place-vuthraka|Vuthraka]]. The Ashborn answer [[lore-ashbornsong|The Song of the Burnt Ground]] with [We stand on ash.]{.verse} The Warden, [[being-omaresonkara|Omare Sónkara]], is arming the frontier. The Captain, [[being-ngaluromara|Ngalu Rómara]], has to reckon how many riders the clans can spare. In the forest beyond, the rivers offer the only roads.
+
+### Mountains of the Spirits
+
+Ask the shamans about [[place-yandazhrng|Yanda Zohiring]]. Those who say they have reached [[lore-orclbonesspr|the Oracle of Bones]] disagree about where it lies. This is the shamans' oracle. The king waits for the one at Zarhanis.
+
+## Glossary {#glossary}
+
+```sql {layout=glossary section-level=3}
+SELECT * FROM terms WHERE owner = 'thalorna-note-lore-okharinclt' AND common
 ```
 
-## Ways In
+See the [[lore-okharinclt#glossary|full cultural glossary]], the [[skill-okharclng#lexicon|Okharik dictionary]] and [[lore-khelathiclt#glossary|Khelathi words]] for the borrowed names of weights.
 
-The Oracle's silence has set the realm on edge, and parties enter by whichever door is nearest. Ngalu Rómara wants someone to ride the grazing country and learn which clans are keeping their horsemen at home, and the clans will not answer a Captain's question as they answer a stranger's. Omare Sónkara pays for scouts on the southern frontier, where the rainforest begins and nobody has charted it. In a ruined temple estate the clans will not graze, a fire gives no light and the cattle that stray near it come out as ash.
+## Read On {#read-on}
 
-:::secret {title="Scenarios that begin here"}
-The ruined temple estate runs as the scenario [[scenario-shuremisadv|The Hearth Without Light]]{.show}.
-:::
+- **Who can grant a charter?** Follow [[affiliation-crwntrdskhrs|the Crown Trades]] into the city's commerce and credit.
+- **Who tends the flame?** Meet the priests of [[affiliation-nkaruthar|Nkaru'thar]] and compare their duties with [[lore-zohira|the household's dealings with spirits]].
+- **What do families tell on the Night of Ashes?** Hear the shaman's question in [[lore-bonesanswer|The Answer from the Bones]].
+- **Where do the herds go?** Find the tribes of [[affiliation-okharis|the kingdom]] in the [[place-okharisrgn|regional gazetteer]].
 
-A clan of the [[affiliation-talumengtrb|Tálumeng Tribe]] hires you to drive its herd to the festival through country where a rival clan claims the grazing. The Khamunda and the Wámbuchi each carry a count to the temple granaries at Zarhanis: Kithma Rembi wants every jar entered at her own count, and Mbika Pánawe will not let this year's raised entry for grain stand. Either will take a witness who is nobody's kin. A merchant swore falsely on the Scales of Kaljekor, the year and a day is nearly out, and his family wants someone to find out what is coming for him; Fúmbari Mákora can say on which day he swore.
-
-A Khelathi envoy waits in the outer court of the temple at Zarhanis to ride on to the Magara folds and name a price for their horsemen, and the King, the Captain of the Host and the Magara chieftain each want someone at the fire when he names it. The Magara have lost a [Spirit Blade]{.name data-type="weapongear"} to raiders, and Omilo Tárombu, whose horsemen the Khelathi court, wants it found. A shaman of the Shókuma wants an escort into Yanda Zohiring and will not say what she means to ask.
-
-:::secret {title="Scenarios that begin here"}
-The Khelathi envoy at Zarhanis runs as the scenario [[scenario-gftmgrflds|A Gift for the Magara Folds]]{.show}.
-:::
-
-## What Is Chanted and Told
-
-The temple's chants are held by heart in the old register, and the clans' tellings are told at the fold gate, the cairn and the ford. These are heard most often:
-
-- [[lore-hymnthrfires|The Hymn of the Three Fires]] is the creation hymn chanted at the Rite of Three Fires, and its refrain is known by everyone who has stood outside a temple court at the Rekindling: [One fire. Not three.]{.verse}
-- [[lore-ashbornsong|The Song of the Burnt Ground]] is the Ashborn war-hymn, answered by the whole line: [We stand on ash.]{.verse}
-- [[lore-guestprice|The Guest-Price]] tells why a stranger is handed soured milk at the fold gate, and what the Khelathi wrote down when they drank it.
-- [[lore-scalesoath|The Oath at the Scales]] is the market tale behind the saying every trader at Kaljekor says before a weighing: [Dry salt. Thirsty cow.]{.verse}
-- [[lore-bonesanswer|The Answer from the Bones]] is the Night of Ashes telling of a shaman's one question to the Oracle of Bones and the one word it answered.
-- [[lore-emberroad|The Ember on the Road]] is the telling of a new fire carried home from Zarhanis, and of a valley paid for one coal.
-
-## Where to Read Next
-
-- [[affiliation-okharis|Okharis]] and [[place-okharisrgn|the Okharis Region]] for the realm, its cities and its tribes
-- [[lore-okharinclt|The Okhariks]] for the Three-Flame Settlement, wealth that walks and what a person owes
-- [[affiliation-nkaruthar|Nkaru'thar]] and [[lore-zohira|the zohira]] for the flame and its intermediaries
-- [[affiliation-crwntrdskhrs|The Crown Trades of Okharis]] for credit and the cities' commerce
-- [[skill-okharclng|Okharik]] for the tongue and its names
-
-## Glossary
-
-Gezan and qelu are loanwords from [[lore-khelathiclt#glossary|Au'Khelathu]].
+**For the Game Master** · [[doc-thlgmdesk|Game Master Portal]]
 
 ## Everything in Okharis {#everything-in-okharisrgn}
 
-The lists below are built from the notes themselves. Together they name every polity, culture, region, settlement and site of Okharis that has a note, and a note written later joins them without an edit to this guide.
+[chiefs at the festival](#okharisrgn-chiefs) · [polities](#okharisrgn-polities) · [cultures and peoples](#okharisrgn-cultures) · [regions](#okharisrgn-regions) · [cities and towns](#okharisrgn-towns) · [villages](#okharisrgn-villages) · [sites and features](#okharisrgn-sites) · [houses and associations](#okharisrgn-associations) · [people](#okharisrgn-people)
+
+### Chiefs at the festival {#okharisrgn-chiefs}
+
+| Chief                                     | Tribe                                       |
+| ----------------------------------------- | ------------------------------------------- |
+| [[being-kithmarembi\|Kithma Rembi]]       | [[affiliation-khamundatrb\|Khamunda Tribe]] |
+| [[being-mbikapanawe\|Mbika Pánawe]]       | [[affiliation-wambuchitrb\|Wámbuchi Tribe]] |
+| [[being-berathikarambi\|Bérathi Kárambi]] | [[affiliation-zhikandetrb\|Zhíkande Tribe]] |
+| [[being-ezorojandaka\|Ezoro Jándaka]]     | [[affiliation-yeshirotrb\|Yéshiro Tribe]]   |
+| [[being-kwathormbasu\|Kwathor Mbasu]]     | [[affiliation-dongarutrb\|Dóngaru Tribe]]   |
+| [[being-mbelethorungi\|Mbeleth Órungi]]   | [[affiliation-talumengtrb\|Tálumeng Tribe]] |
+| [[being-ngorombulawe\|Ngoro Mbúlawe]]     | [[affiliation-ngorashatrb\|Ngorasha Tribe]] |
+| [[being-ntembakasara\|Ntemba Kásara]]     | [[affiliation-shokumatrb\|Shókuma Tribe]]   |
+| [[being-nyoralemberi\|Nyora Lémberi]]     | [[affiliation-kirofatrb\|Kirofa Tribe]]     |
+| [[being-omilotarombu\|Omilo Tárombu]]     | [[affiliation-magaratrb\|Magara Tribe]]     |
 
 ### Polities {#okharisrgn-polities}
 
@@ -98,12 +165,14 @@ The kingdom comes first, then the village tribes that owe it tribute.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'okharisrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'okharisrgn' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -112,26 +181,31 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 held(addr) AS (
   SELECT p.address.canonical
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
     AND EXISTS (
       SELECT 1
       FROM notes l
       JOIN lands ON l.address.canonical = lands.addr
       WHERE (l.data.government IN (p.address.canonical, p.documentation)
              OR list_contains(p.data.range, l.address.canonical))
-        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+        AND l.state = 'full' AND l.documents IS NULL
+  AND NOT list_contains(coalesce(l.tags, []), 'gm')
     )
     AND NOT EXISTS (
       SELECT 1
       FROM notes o
       WHERE list_contains(p.data.range, o.address.canonical)
+      AND o.state = 'full' AND o.documents IS NULL
+  AND NOT list_contains(coalesce(o.tags, []), 'gm')
         AND o.address.canonical NOT IN (SELECT addr FROM lands)
     )
 ),
@@ -147,13 +221,15 @@ tiered AS (
          coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
-          WHERE list_contains(p.data.parents, q.address.canonical) AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
+          WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL
+  AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
          CASE WHEN coalesce(len(p.data.parents), 0) = 0 THEN 1 ELSE 2 END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT CASE tier WHEN 1 THEN 'The kingdom' WHEN 2 THEN 'The tribes' ELSE 'The tribes' END AS _section,
        slug AS _ref,
@@ -174,12 +250,14 @@ Each culture below has its own note, with its customs.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'okharisrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'okharisrgn' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -191,12 +269,15 @@ SELECT c.address.slug AS _ref,
 FROM notes c
 WHERE c.type = 'lore'
   AND c.subType = 'culture'
+  AND c.state = 'full' AND c.documents IS NULL
   AND NOT list_contains(coalesce(c.tags, []), 'gm')
   AND c.address.canonical IN (
     SELECT x.data.culture
     FROM notes x
     JOIN lands ON x.address.canonical = lands.addr
     WHERE x.data.culture IS NOT NULL
+      AND x.state = 'full' AND x.documents IS NULL
+  AND NOT list_contains(coalesce(x.tags, []), 'gm')
   )
 ORDER BY c.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -209,12 +290,14 @@ Each region is listed under the polity that governs it.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'okharisrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'okharisrgn' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -224,9 +307,12 @@ grp(addr, label) AS (
   SELECT p.address.canonical,
          coalesce((SELECT q.name.full FROM notes q
                    WHERE q.address.canonical = p.data.parents[1]
+      AND q.state = 'full' AND q.documents IS NULL
+  AND NOT list_contains(coalesce(q.tags, []), 'gm')
                      AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -235,8 +321,11 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL
+  AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'okharisrgn'
+  AND r.state = 'full' AND r.documents IS NULL
   AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -249,12 +338,14 @@ Each settlement is listed under the polity that governs it, largest first. The W
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'okharisrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'okharisrgn' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -264,9 +355,12 @@ grp(addr, label) AS (
   SELECT p.address.canonical,
          coalesce((SELECT q.name.full FROM notes q
                    WHERE q.address.canonical = p.data.parents[1]
+      AND q.state = 'full' AND q.documents IS NULL
+  AND NOT list_contains(coalesce(q.tags, []), 'gm')
                      AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -276,13 +370,17 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
             ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL
+  AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL
+  AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND (r.subType = 'district' OR (r.subType = 'settlement' AND r.data.type IN ('metropolis', 'city', 'town')))
+  AND r.state = 'full' AND r.documents IS NULL
   AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -295,12 +393,14 @@ Villages and hamlets are counted under their polity, and each one is named in th
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'okharisrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'okharisrgn' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -315,10 +415,12 @@ JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
   AND g.type = 'affiliation'
   AND g.subType = 'polity'
+  AND g.state = 'full' AND g.documents IS NULL
   AND NOT list_contains(coalesce(g.tags, []), 'gm')
 WHERE r.type = 'place'
   AND r.subType = 'settlement'
   AND (r.data.type IS NULL OR r.data.type NOT IN ('metropolis', 'city', 'town'))
+  AND r.state = 'full' AND r.documents IS NULL
   AND NOT list_contains(coalesce(r.tags, []), 'gm')
 GROUP BY g.address.slug, g.name.full, g.nameSort
 ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
@@ -326,18 +428,20 @@ ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
 
 ### Sites and features {#okharisrgn-sites}
 
-Ruins, landmarks, natural features and buildings of the land, by kind.
+Find a ruin, natural landmark, building or route.
 
 ```sql
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'okharisrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'okharisrgn' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -348,12 +452,40 @@ SELECT r.address.slug AS _ref,
        r.subType AS "Kind",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL
+  AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 WHERE r.type = 'place'
   AND r.subType IN ('site', 'feature', 'structure', 'route')
+  AND r.state = 'full' AND r.documents IS NULL
   AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Houses and associations {#okharisrgn-associations}
+
+```sql
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Group", n.subType AS "Kind"
+FROM notes n
+WHERE n.type = 'affiliation' AND n.subType <> 'polity'
+  AND n.data.culture = 'thalorna-note-lore-okharinclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.subType, n.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### People {#okharisrgn-people}
+
+```sql
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Person", n.data.occupation AS "Occupation"
+FROM notes n
+WHERE n.type = 'being' AND n.subType IN ('npc', 'character')
+  AND n.data.culture = 'thalorna-note-lore-okharinclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
 ```
