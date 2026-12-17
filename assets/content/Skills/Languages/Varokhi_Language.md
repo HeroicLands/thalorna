@@ -5016,14 +5016,6 @@ data:
       class: n
       field: Standing words
       gloss: "a free person without kin, sheltered by a household"
-    - form: frodrád
-      class: n
-      field: Standing words
-      gloss: a holder of one of the three seats that govern a village
-    - form: hrodthúl
-      class: n
-      field: Standing words
-      gloss: one who assists the elders on the strength of a deed that earned renown
     - form: frithmund
       class: n
       field: Standing words
