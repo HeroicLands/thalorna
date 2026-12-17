@@ -48,7 +48,7 @@ jobs:
               with:
                   repository: HeroicLands/.github
                   github-server-url: https://git.pupluppy.org
-                  ref: 37b1fa7cb6eb63fe6e54531e66a4d0ca61094442 # main
+                  ref: 8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
                   path: trusted-deploy
                   persist-credentials: false
             - name: Setup Node
@@ -76,9 +76,9 @@ jobs:
         permissions:
             contents: write
             actions: read
-        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-preview.yml@0d732a7d56cd67262c53908be9d19b08d7a092e7 # main
+        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-preview.yml@8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
         with:
-            trusted-ref: 37b1fa7cb6eb63fe6e54531e66a4d0ca61094442 # main
+            trusted-ref: 8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
             operation: reopen
             pr-number: ${{ needs.controller.outputs.pr-number }}
             source-sha: ${{ needs.controller.outputs.source-sha }}
@@ -94,11 +94,11 @@ jobs:
         concurrency:
             group: ${{ github.repository }}-pr-preview-build-${{ needs.controller.outputs.pr-number }}
             cancel-in-progress: true
-        uses: HeroicLands/.github/.gitea/workflows/build-internal-preview.yml@0d732a7d56cd67262c53908be9d19b08d7a092e7 # main
+        uses: HeroicLands/.github/.gitea/workflows/build-internal-preview.yml@8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
         permissions:
             contents: read
         with:
-            trusted-ref: 37b1fa7cb6eb63fe6e54531e66a4d0ca61094442 # main
+            trusted-ref: 8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
             pr-number: ${{ needs.controller.outputs.pr-number }}
             source-sha: ${{ needs.controller.outputs.source-sha }}
             package: thalorna
@@ -113,9 +113,9 @@ jobs:
         permissions:
             contents: write
             actions: read
-        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-preview.yml@0d732a7d56cd67262c53908be9d19b08d7a092e7 # main
+        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-preview.yml@8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
         with:
-            trusted-ref: 37b1fa7cb6eb63fe6e54531e66a4d0ca61094442 # main
+            trusted-ref: 8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
             operation: publish
             pr-number: ${{ needs.controller.outputs.pr-number }}
             source-sha: ${{ needs.controller.outputs.source-sha }}
@@ -132,9 +132,9 @@ jobs:
         permissions:
             contents: write
             actions: read
-        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-preview.yml@0d732a7d56cd67262c53908be9d19b08d7a092e7 # main
+        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-preview.yml@8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
         with:
-            trusted-ref: 37b1fa7cb6eb63fe6e54531e66a4d0ca61094442 # main
+            trusted-ref: 8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
             operation: cleanup
             pr-number: ${{ needs.controller.outputs.pr-number }}
             source-sha: ${{ needs.controller.outputs.source-sha }}
