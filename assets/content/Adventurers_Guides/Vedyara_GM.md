@@ -57,7 +57,7 @@ Down in the city, the customs clerk sets the date on the pass-token for the retu
 - One merchant declared fewer beasts at customs than the keeper counted. The drover says the extra beasts carried nothing. Who pays for them?
 - Two parties crossed on different days for the same employer. Which trip does the bill cover? Can the party find the second drover before the clerk sets the date?
 
-**A court dispute over gold.** A patron sends the party to witness a weighing at [[place-suvargeri|Suvargeri]]. [[affiliation-ganokashalda|The Reckoners' College]] calculates the calendar. Priests set it by observation. Put their dates a day apart and ask which day the party attends. The first delegation can finish before the second arrives. The town keeps its own treasury outside the merchants' agreement. See [[lore-mdstncnt|The Madustan Count]] and [[lore-vdyrnbnkng|Vedyaran Banking]].
+**A court dispute over gold.** A patron sends the party to witness a weighing at [[place-suvargeri|Suvargeri]]. [[affiliation-ganokashalda|The Reckoners' College]] calculates the calendar. Priests set it by observation. Put their dates a day apart and ask which day the party attends. The first delegation can finish before the second arrives. Suvargeri is the capital of a [janpoda]{lang="vedy"}, a republic of villages. The janpoda keeps its own treasury outside the merchants' agreement. See [[lore-mdstncnt|The Madustan Count]] and [[lore-vdyrnbnkng|Vedyaran Banking]].
 
 ## Adventures and campaigns {#adventures}
 

@@ -150,7 +150,7 @@ He's also the ferryman. Run a hand along the great rope and feel the loose ends.
 
 Upstream, children know [[lore-ferrymanford|The Ferryman at the Ford]] by its oath. In the year the water rose three weeks early, [Taranpal]{.name data-type="being/npc"} brought a village to safety in nine crossings. Before the last crossing the rope tore loose. Four people remained on the hill. He went back without the rope.
 
-Twice he turned down a living from the villages. A man fed whether anyone crossed or not might stop caring if they crossed. The third time he agreed. The villages swore to feed him while he kept the ford for everyone. They still say the second half of the oath louder.
+Twice he turned down a living from the villages. A man fed whether anyone crossed or not might stop caring if they crossed. The third time he agreed. The villages swore to feed him while he kept the ford for everyone. The villages said the second half louder when they laid his stone face-down.
 
 > [The day he holds the ford for himself,/.the ford is ours again.]{.verse}
 
