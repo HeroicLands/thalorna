@@ -734,9 +734,17 @@ test("Jurthati name-preservation repair retains old rows and native provenance",
         }
         assert.equal(kept, before.length, `${label}: ${before[kept]} is missing or changed`);
     };
+    // The court keeps the learned reading of the Emperor's name. Verify the
+    // whole row, including its kind, before comparing the older register.
+    assert.deepEqual(daughter.fm.data.register.at(-1), {
+        name: "Weileng",
+        tongue: "kept",
+        kind: "given",
+        built: ["wei", "leng"],
+    });
     keepsBaseline(
         baseline.data.register ?? [],
-        current.data.register ?? [],
+        current.data.register.slice(0, -1),
         (entry) => (entry.tongue === "translation" ? undefined : registerFinding(entry)),
         "register",
     );

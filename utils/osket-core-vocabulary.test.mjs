@@ -79,6 +79,8 @@ test("Osket preserves all original meanings, optional writings and name interpre
     delete fm.data.words;
     // The new repertoire is checked independently by roman-inventories.test.mjs.
     delete fm.data.roman;
+    // Verify the later entry for Ubren before comparing the earlier register.
+    assert.deepEqual(fm.data.register.pop(), { name: "ubren", tongue: "osket", kind: "given" });
     for (const row of fm.data.register) if (REGISTER_KINDS.includes(row.kind)) delete row.kind;
     assert.equal(fm.data.fields.pop().name, "Everyday speech");
     assert.equal(hash(fm), "68e88157a728537666e732bbf9b24f4e5921bf076d1496ed63e4948318a9f196");

@@ -6726,6 +6726,7 @@ data:
     - {name: Keeper of the Gone, tongue: translation}
     - {name: Hearer of the Terms, tongue: translation}
     - {name: Guide-Master, tongue: translation}
+    - {name: dervun, tongue: dunhari, kind: given}
   retired:
     - {form: Qadi, instead: Vazhmader, why: "an Earth word, the judge of a city"}
     - {form: qadi, instead: vazhmader, why: "an Earth word, the judge of a city"}

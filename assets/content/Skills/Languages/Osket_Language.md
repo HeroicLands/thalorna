@@ -6841,6 +6841,7 @@ data:
     - {name: The Osket, tongue: translation}
     - {name: Tsokhar, tongue: osket, kind: place}
     - {name: Tsolang, tongue: osket, kind: body}
+    - {name: ubren, tongue: osket, kind: given}
   retired:
     - {form: Tsök, instead: Tsum, why: "an Earth word, in the name lists"}
     - {form: Kelbü, instead: Nushang, why: "an Earth word, in the name lists"}

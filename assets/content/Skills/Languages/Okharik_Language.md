@@ -4962,6 +4962,19 @@ data:
     - {name: ombe mboloring, tongue: okharik, built: [ombe, mboloru, -ing]}
     - {name: ngoru ngemboring, tongue: okharik, built: [ngoru, ngemboru, -ing]}
     - {name: ombelu ngembeling, tongue: okharik, built: [ombelu, ngembelu, -ing]}
+    - {name: kithma rembi, tongue: okharik, kind: given}
+    - {name: mbika pánawe, tongue: okharik, kind: given}
+    - {name: bérathi kárambi, tongue: okharik, kind: given}
+    - {name: ezoro jándaka, tongue: okharik, kind: given}
+    - {name: kwathor mbasu, tongue: okharik, kind: given}
+    - {name: mbeleth órungi, tongue: okharik, kind: given}
+    - {name: ngoro mbúlawe, tongue: okharik, kind: given}
+    - {name: nyora lémberi, tongue: okharik, kind: given}
+    - {name: omilo tárombu, tongue: okharik, kind: given}
+    - {name: éwura tébara, tongue: okharik, kind: given}
+    - {name: fúmbari mákora, tongue: okharik, kind: given}
+    - {name: omare sónkara, tongue: okharik, kind: given}
+    - {name: ngalu rómara, tongue: okharik, kind: given}
   retired:
     - form: Táluméng
       instead: Tálumeng
