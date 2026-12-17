@@ -1,0 +1,80 @@
+---
+shortcode: velanthiagm
+name: {full: Velanthia (GM), en: [Velanthia Game Master's Companion]}
+type: doc
+subType: settingguide
+description: Run the season of late pay from the grain towns to the marsh and choose among the adventures at the frontier.
+tags: [gm]
+data: {packFolder: adventurersguides, culture: velanthclt}
+---
+
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
+
+**[[doc-velanthiaadvguide|What your players see]]** · [[doc-velanthiaadvguide#a-character-from-here|Character choices]]
+
+## First session
+
+Start with [[scenario-cntdbrvsh|The Count at Dobravesh]]. Ask which characters have eaten at a monastery and which have counted a prince's grain. A hungry village and an official asking for a count give the party two reasons to approach the same barn.
+
+## The barns
+
+The Ferry Granary's barn is nearly empty. The house lent most of its reserve to the merchant houses against the next harvest, so the grain it is owed stands in the merchants' warehouses, and it advanced grain to the Sevret Host on the same terms. A count would show the heads and the Host that the reserve is gone. The great house at Zhitavesh holds more than it admits, enough for two bad years, and Radora Boskvanich keeps that figure from the prince and from the heads' meeting. Zhitovod Dobrovodich has pledged a third of the autumn tithe to a grain-town house against the silver for the Hosts' pay, and a short harvest leaves him owing grain he does not hold.
+
+## The frontier rolls
+
+The captain of the forts keeps two sets of rolls: the one he shows the prince each quarter, and the one that says who is actually in the barracks. A third of the wardens the prince pays are not there. Ovrik Lervogorich pays their wages to the bell-ringers, cooks and village watches beneath the forts, because the silver comes late and the grain later, and the prince would call it theft. On most dusks the one man the village sends to the landing at Torvogor is a boy of twelve, whom the warden writes on the roll as a man.
+
+## Ways In
+
+Most parties arrive by river with someone else's errand. A merchant house wants a witness to the port-warden's audit, since the prince has raised the toll in a thin year. The quarter's silver for the wardens of the frontier forts waits at the mint for an escort up the river road. A lowland wagon master loading for the passes needs a go-between with the March's customs officers and the Sevret riders. A fur boat from Vristwald brings a boatwoman who wants a second opinion on the grade her bales were given. If you come from Velanthia, you might be a barge-hand who knows every toll-house, a rider of a Host whose pay is late, an unsown son who rode out of his father's field, a man of the Muster hired out for a season, a monk's pupil who copies the customary law, a factor's clerk who counts wagons at a gate, a ransom runner between a fort and the ford, or a younger child of a lowland hall sent to a monastery to learn to read. A Charvad person stands outside the grades, as the unsown do; at a crossing it may call or recite if one of its bodies carries a knot of the turn, and give a body to the persons' assembly that answers the fields if it has one to spare.
+
+### Claims on the party
+
+- The keeper of the lowland prince's granary wants an outsider to count the monastery's barn, and no one the monks know may enter it.
+- A family has the price of a captive's ransom and needs someone to carry it to the ford at Yaravesh. The ransom brokers take a fee that both sides know and neither likes.
+- The pay for the Khorad Host and the harvest pay for the Sevret Host need an escort across the grass to Banner Field, and the community the Soqritur hold wants someone to carry its protest to the gathering.
+- The villages of the bluff want the mill-wrights kept away from the Horse Oaks until the first sheaf is laid.
+- A Charvad person with four glider bodies counts wagons at the river gate of Zhitavesh. It hears its own voice from a caged skavel in a factor's window. It wants someone who can knock at a door.
+- The fields east of Zhitavesh cross at the stubble, and the only person that can call their count is Teshosvel, a person with four glider bodies whose oldest body carries the two knots of the last two crossings. The incoming Holders want the body kept alive until the stubble; the outgoing Holders would keep the land a year if it died.
+- A field on the eastern edge of the grain belt crosses this autumn, and on its open day no grade may call its Muster. On the same night the district's assembly of persons lies in its hollow to answer the new Holders, and the Seated stand surety for the field's men until the answer comes. They may not bear arms. [Sokena Svelovodich]{.name data-type="being/npc"} and the rest of the field's Seated want riders who belong to no sowing to keep the field's own boys off the ravine roads that night.
+- A river-prince's heir wants the half-burned fort at [Theodburg]{.name data-type="place/structure"} back with Varokh war-bands in it, and has begun to ask which village would send them.
+
+### Adventures in the late rain
+
+- A village under a paid fort has raised the ransom for the man a war-band took from its watch, and the broker who carries it to the ford at Yaravesh is asked a price the village did not expect.
+- The heir of Brevavesh wants the shared fort held again by his men and a forest war-band together, and asks at Thornhaven, whose Other Chief no prince's agent has asked to witness a bargain in a century.
+- The last wagon trains of a short harvest load for the passes, and the riders who patrol them are owed their harvest pay.
+- The port's mill-wrights want the oldest oaks of a sacred grove, and the villages of the bluff sell only what has fallen.
+- A rider of the Khorad Host and the Soqritur's river-warden reach a river village on the same day, each to collect.
+- The lowland prince's keeper wants the monastic barn counted, and a hungry village reaches the guest barn the same week.
+- A Vristwald boatwoman wants to know why the port paid her partner more for the same pelts than the buyer at the fur sheds paid her.
+- A caravan reaches the Tarvál Host's toll gate with a letter under the prince's seal excusing its toll.
+
+The eight adventures run as these scenarios, in the order listed:
+
+- [[scenario-cnfrfrd|Coin for the Ford]]
+- [[scenario-gthsthdbrg|The Gatehouse at Theodburg]]
+- [[scenario-lsttrnkrvgr|The Last Train over Karvogora]]
+- [[scenario-frstshfhrsks|The First Sheaf at Horse Oaks]]
+- [[scenario-twcllctrssmkrv|Two Collectors at Semukarov]]
+- [[scenario-cntdbrvsh|The Count at Dobravesh]]
+- [[scenario-shrtblrdvsh|A Short Bale at Radavesh]]
+- [[scenario-lttrvlkvsh|The Letter at the Gate of Volkavesh]]
+
+A campaign among all of it covers the season from the late rain to the snow on the passes, when every prince must find his Hosts' pay and every Host weighs what its prince's promise is worth.
+
+The campaign frame is [[scenario-hrvstpy|The Harvest Pay]].
+
+### On the marsh
+
+On the Grukarholm side a party is hired by the margin, never by the nests. A fur hunter must be across the cause-walk before the thaw closes it and has no village to stop in. A Varokh war-band offers its service for the season, and a warden has no silver to pay it. A river-trader asks at a landing where the Necrotic Mire was last seen, and the answer decides whether the boat goes in. At Zvek Bregad the canoes lie on the bank at dusk and the one man on the watch is hours from the hill. At Mevrobor, small Grukar crossed the hamlet's ditch last summer for the first time in a generation, and their tracks ran downstream, away from the nest on the ridge; the hamlet wants to know what crossed before its young people go down to the forts with the paths to the nest.
+
+Two adventures begin on the margin:
+
+- At the end of winter a Varokh fur hunter needs carriers to bring a season's furs out across the cause-walk before the thaw closes it, and the night watcher at Hildholt has heard a step on the logs.
+- The quarter's silver comes up late to Torvogor Fort in the season of the raiding canoes, and a Host scout has found a track that stops at a bank with no crossing.
+
+The two adventures run as these scenarios, in the order listed:
+
+- [[scenario-lstcgrmhrth|The Last Ice at Grimhreth]]
+- [[scenario-rlftrvgr|The Relief of Torvogor]]
