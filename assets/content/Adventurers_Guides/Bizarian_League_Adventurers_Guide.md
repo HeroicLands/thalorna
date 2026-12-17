@@ -3,10 +3,32 @@ shortcode: byzariaadvguide
 name: {full: Bizarian League Adventurer's Guide, en: [Bizaria Adventurer's Guide]}
 type: doc
 subType: settingguide
-description: A player and GM introduction to the Bizarian League—its caravan towns, guilds and arbitrators, its marches and monasteries, and the ways a campaign begins there.
+description: A player and GM introduction to the Bizarian League, its caravan towns, guilds and arbitrators, its marches and monasteries, and the ways a campaign begins there.
 tags: []
 data: {packFolder: adventurersguides, culture: byzarianclt}
 ---
+
+> The arbitrator's scribe read both sets of terms aloud, as the custom was, in a voice with no hurry in it. Two men sat on the near bench, one with a green sash and one with a brass seal on a cord, and neither looked at the other.
+>
+> Ten weeks before, the man with the seal had promised to deliver forty bales of eastern silk by the last day of the month. The contract said that weather, flood and the fall of a bridge were no excuse. A bridge on the plateau road fell. A runner brought word that the silk would arrive two days late. The month had one day left.
+>
+> The scribe read what the seller would owe for lateness. It was more than his warehouse and his house together. The scribe read what the buyer would owe. He had sold the silk on to a third house before it came, and had promised that house the same day. It was more than his counting room.
+>
+> The scribe added both figures on a wax tablet and read the sum aloud. Then he put down the stylus.
+>
+> The man with the seal looked at his own seal on the page. The man with the sash looked at his. Each of them nodded.
+>
+> "The clause is clear," the seller said.
+>
+> "I read it three times before I sealed it," the buyer said.
+>
+> The arbitrator named a new schedule. Both men asked to have it sealed before sunset.
+>
+> At the door the buyer asked whether the seller would carry his spring silk. The seller said he would, on the same terms.
+
+_From [[lore-byzarianclt|the Bizarians]] and [[affiliation-byzarianlg|the Bizarian League]]._
+
+A hearing like that one begins at a gate like Karvashion's, and you reach the town late in the afternoon, after six days of dust.
 
 > The road has been dust for six days: pale limestone, red earth, thorn and juniper, and gorges where last winter's streams have shrunk to green pools. Late in the afternoon it tips over a ridge, and the valley below is green. Poplars and planes line the river. Gardens step down to the water in rows of melons and vines. And across the valley floor, wall after wall, stand the caravanserais of [[place-karvashion2|Karvashion]]: square fortified inns the size of villages, their gates wide enough for a loaded camel, the domes and arcades of the town rising behind them in the low gold light. The heat goes out of the air as you come down among the trees. You smell water before you see it, then dung, woodsmoke, cumin and something sweeter that turns out to be a cart of incense resin ahead of you in the line.
 >

@@ -3,10 +3,32 @@ shortcode: helionisadvguide
 name: {full: Helionis Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A player and GM introduction to the seven city-states of Helionis—their assemblies, academies, games and gods, and the ways a campaign begins there.
+description: A player and GM introduction to the seven city-states of Helionis, their assemblies, academies, games and gods, and the ways a campaign begins there.
 tags: []
 data: {packFolder: adventurersguides, culture: helioniteclt}
 ---
+
+> The jeering began before the herald had finished reading the charge.
+>
+> The hillside above the harbor was packed with citizens, shoulder to shoulder, and every one of them could pull an oar. The man on the speaker's stone was a former arsir of Pelagora, the magistrate who had given his name to a year. He was charged with letting green timber into the keels of two galleys he had paid for. The accuser had spoken. The auditor had read the year aloud against the oath on Árdavon's altar. Olive stones began to land on the arsir's cloak.
+>
+> He did not wipe them off. He stood with his forearms bare and his palms out, and the callus on them showed from the back of the crowd.
+>
+> "Rotten timber!" someone shouted, and the hill answered. "Sold the fleet!" "Sit down!" A fishmonger with a basket on her hip was stamping in time. Two old men near the front were laughing.
+>
+> The herald banged his staff. The arsir waited until the noise ran down to a mutter, and then he waited a little longer.
+>
+> "Then I will take the first oar in the first of them," he said, "and any man who thinks the keel will fail may take the second."
+>
+> For a breath there was no sound at all.
+>
+> Then a boy at the back began to laugh. A rower from the third bench stood and called, "I will take it!" Another man shouted that he would take the third. The herald raised his staff for the count of hands, and the whole hill went up.
+>
+> The arsir picked an olive stone off his sleeve and set it on the speaker's stone.
+
+_From [[lore-helioniteclt|the Helionites]] and [[affiliation-pelagora|Pelagora]]._
+
+That hill stands above Pelagora, and your galley rounds its headland at first light.
 
 > The galley rounds the headland at first light, and the oars come in together on a shout from the stern. The bay opens all at once: a great natural harbor between two arms of gray rock, its water so clear in the early sun that you can count the stones on the bottom beside the hull. Masts crowd the waterfront: war-galleys drawn up in their sheds, fat merchantmen, fishing boats nosing in with the night's catch. Above them [[place-pelagora2|Pelagora]] climbs its hill in white walls and red tile, terrace over terrace, with the olive-gray hills behind it and a colonnade along the crest catching the light like a row of teeth. The air is already warm. It smells of pitch, fish, wet rope and woodsmoke from the shipyards, where the adzes have started.
 >

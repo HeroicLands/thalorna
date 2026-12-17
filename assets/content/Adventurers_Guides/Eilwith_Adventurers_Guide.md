@@ -3,10 +3,28 @@ shortcode: aelwythadvguide
 name: {full: Eilwìth Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to Eilwìth—the island's four realms, the Synod's harbor, the fae country and the ways a campaign begins there.
+description: A short player and GM introduction to Eilwìth, the island's four realms, the Synod's harbor, the fae country and the ways a campaign begins there.
 tags: []
 data: {packFolder: adventurersguides, culture: aelwythanclt}
 ---
+
+> The master of the cog had a chest below that he would not name, and he did not mean to stop at Reivònmuur. He ordered the lantern doused and the ship put about toward the open coast.
+>
+> Fog lay on the water so thick that the crew could not see the bowsprit. The sound of the sea against the hull was close and flat. They had run an hour in the dark when a bell began to ring on the starboard bow, small and patient. A boat came out of the mist with a gray lantern in her stern.
+>
+> The officer in her was a woman in a long charcoal coat with a brass chain of office at her throat. She did not raise her voice. "Reivònmuur is the other way, captain."
+>
+> The master looked at the chain, and at the second man in the boat, who held a tray lined with gray felt. He gave the order to come about.
+>
+> Off the east beam, on a shore nobody on board could see, small lights were moving in the heather. They moved in a line at a walking pace. There was no road there.
+>
+> Nobody on the cog looked. The mate stood with his face turned to the boat's lantern. A cabin boy at the rail began to turn his head, and the mate put a hand on his hair and turned it back.
+>
+> The officer did not look either. She watched the cog come round, and when it was steady on its heading she let her boat fall astern. The lights on the moor stopped.
+
+_From [[place-eilwith|Eilwìth]], [[affiliation-dunavarsynod|the Synod]] and [[lore-reevesthrees|the Reeve's Threes]]._
+
+Every ship that crosses calls at Reivònmuur, and yours does too. Your crossing is gray, and the fog has not lifted.
 
 > Dawn on the crossing is gray, and it stays gray. Fog lies on the water so thick that the ship's lantern makes a yellow room around the bow and nothing more; the deck is slick, the rigging drips, and the cold works through your cloak to the skin. Then the fog thins, and a brown moor rises out of it, heather and black peat cut in steps, and below it the sheltered anchorage of [[place-ravenmoor|Reivònmuur]]. Stone houses roofed in gray slate crowd the slope, peat smoke lies flat over the chimneys, and gulls scream over a fishing boat unloading herring in silver baskets. Nobody on the quay is in a hurry. A cooper hoops a barrel with slow taps of his mallet, two women in dun shawls mend a net between them, and a line of ships rides at anchor waiting its turn: Aldorathi cogs riding low under bales of fleece, and an Ondarethan trader with a red mantle painted on her stern.
 >

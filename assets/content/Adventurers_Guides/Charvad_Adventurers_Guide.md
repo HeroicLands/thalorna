@@ -8,6 +8,26 @@ tags: []
 data: {packFolder: adventurersguides, culture: charvadclt}
 ---
 
+> The guard at the mouth of the hollow had sworn the persons' oath, so she stood without a lamp. The persons had no use for one.
+>
+> They came in over the ridge at dusk, in knots of four and six and eight, gliding between the oaks with no more noise than falling leaves. Each knot settled on a lone tree and hung there, a field's width from the next. The calling began. It was not speech so much as a chord, voices in four places at once, rising and answering.
+>
+> Each person gave its name and its number. "At eight." "At six." "At seven." The guard knew the roll by now. When the person on the last oak spoke, she heard it before she understood it.
+>
+> "At four."
+>
+> Last night it had said five. A hawk had taken a body at sundown. The calling stopped. Then every person on the ridge shifted on its branch at once, with a long rustle. Nobody had spoken a word against anything.
+>
+> One by one the bodies dropped from the trees into the hollow behind her, each person giving one. They lay in a heap and did not move. A person at four hung in its tree and gave nothing.
+>
+> For a time there was only the wind in the oak leaves. Then, from the hollow, one voice began to speak out of many mouths, slowly, as if it had only just woken.
+>
+> She kept her back to it and watched the dark road.
+
+_From [[lore-charvadclt|the Charvad]] and [[place-zhtvsh|Zhitavesh]]._
+
+Few strangers ever see an assembly. Most meet the Charvad at the river gate of Zhitavesh, and you come to it on foot at first light.
+
 > You reach the river gate of Zhitavesh at first light, on foot behind a grain wagon, and the town is still shut. Mist lies on the river meadow below the wall, and out of it, low and without a sound, come shapes you take at first for blown sacking: each a round, furred body the size of a cat with six thin limbs flung out around it and a sail of gray-brown skin stretched between them. They come in knots, four together, then six, then eight, each knot well apart from the next, and each settles on its own stretch of the wall on all six feet at once. The carter beside you does not look up. A bell rings, the gate opens, and four of the shapes drop from the wall to the gate: one onto the cart-rail, one onto the gatepost where a board of wooden counters is nailed, two onto the planks of the gate itself. They have no faces. Each carries, on a neck that turns half round, a great pale ear like the bell of a horn, and each has a red wool thread tied round one limb. One ear turns to the carter, one to the axle as it groans under the load, one to the horses' feet, and on the gatepost a six-toed foot shifts a counter by touch. Nobody has said a word.
 >
 > Then all four ears turn to you at once. "Dobrogesh," says the one on the gatepost, in a quiet voice, and the one on the rail finishes in the same voice, and then all four say the rest together, a chord of one voice in four places: "Teshosvel, at four." The words are the greeting of the river country, good guest, and the name, and a number you do not yet understand. When you answer, the one on the gatepost moves another counter. "One walker, no load, a quick heart," the voice says from the planks. "Go in. Keep to the left of the wagon; the second horse is going to kick."

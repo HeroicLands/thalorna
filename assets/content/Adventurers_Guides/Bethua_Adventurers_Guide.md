@@ -3,10 +3,34 @@ shortcode: bethuaadvguide
 name: {full: Bethua Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to Bethua—the matriarchy, its Houses and its law on men, its water and its fleet, and the ways a campaign begins there.
+description: A short player and GM introduction to Bethua, the matriarchy, its Houses and its law on men, its water and its fleet, and the ways a campaign begins there.
 tags: []
 data: {packFolder: adventurersguides, culture: bethuanclt}
 ---
+
+> The captain's son had been told to wait for his father. He did not wait. He was twenty-two, he had sailed since he was nine, and he swung down the gangplank at Bethura alone, with his father's sword at his hip.
+>
+> The quay did not stop for him. Porters rolled oil jars down the planks, and a woman in gray with a wax tablet marked each jar as it passed. But the two women at the head of the quay, in bronze and white linen, turned their spears a hand's breadth. Not toward the ship. Toward him.
+>
+> He slowed. A bare-chested man with a jar on his shoulder stepped around him without raising his eyes. The young man looked along the quay and saw that no one else on it carried steel.
+>
+> The taller Spear-Sister reached him first. Her voice was polite. "Whose man are you?"
+>
+> "I am no one's. I am the master's son."
+>
+> "Then who answers for the sword?"
+>
+> He opened his mouth and had nothing to put in it.
+>
+> A woman in a blue mantle was already walking toward them with a clerk at each shoulder. She did not hurry. "House Khalath-Mara," she said to the Spear-Sisters. "He is ours while his ship lies here." She held out her hand, palm up. It took him a moment to understand that she meant the sword.
+>
+> He gave it to her. A clerk wrapped it in cloth and sealed the case. The spears went back to the ground.
+>
+> He walked up the quay a step behind the woman in the blue mantle, and nobody looked at him at all.
+
+_From [[lore-bethuanclt|the Bethuans]], [[affiliation-spearsisterhood|the Spear-Sisterhood]] and [[place-bethura|Bethura]]._
+
+The quay in the story is Bethura's, and your ship comes to it on a cool morning, with the bay lying flat inside the headlands.
 
 > The ship comes into the bay of [[place-bethura|Bethura]] in the cool of the morning, oars dipping slow, and the water inside the headlands lies flat and green as glass. The whole city faces you as it rises: the quays and the long stone warehouses along the harbor-front, then roofs of red tile climbing the slope among orchards, then the temple roofs at the top, white columns catching the early sun. A breeze off the land brings orange blossom, wet stone and the brine smell of the murex vats, where the dyers' cloth hangs drying in sheets of deep purple. The quay is busy and orderly. Bare-chested men in linen kilts roll oil jars down the gangplanks and stack them without a word wasted, and a woman in a gray mantle walks the line of them with a wax tablet, marking each jar as it passes. Two women of the [[affiliation-spearsisterhood|Spear-Sisterhood]] stand at the head of the quay in bronze and white linen, spears grounded, watching the porters, not the ships.
 >

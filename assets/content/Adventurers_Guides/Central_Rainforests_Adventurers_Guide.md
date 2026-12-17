@@ -8,6 +8,30 @@ tags: []
 data: {packFolder: adventurersguides, culture: bikoclt}
 ---
 
+> The two dugouts met at the bend after dark, nose to nose in a channel too narrow for both.
+>
+> Mist lay on the Old River. The canoe coming down held six paddlers and a load of honey and ivory under leaf covers. A woman sat in the bow with a northern glass bead in her ear. The canoe coming up held five paddlers and a man standing, one hand on the gunwale, who was a Morola. A foreigner rode in the downstream boat. He heard the two bows touch with a dull knock.
+>
+> Nobody spoke. The frogs along both banks had stopped. Somewhere under the black water between the boats, something large turned over and did not come up.
+>
+> "Who goes back?" the foreigner whispered.
+>
+> "Not me," the woman said, without heat. She rested a hand on the leaf covers. "This is Lihola honey. I do not tell the Morola what to do."
+>
+> "And he?"
+>
+> "He does not tell the Lihola."
+>
+> Both crews sat with their paddles across their knees. Eyes shone in the branches overhead and went out.
+>
+> Then the woman took a bowl of smoked fish from the bottom of the boat and held it out across the water. The man looked at the bowl for a long time. He took it.
+>
+> His canoe slid back and aside, not one hand's breadth farther than it needed to. The honey passed. Nobody had said who gave way, and the mist closed over the place.
+
+_From [[lore-bikoclt|the Biko]], [[affiliation-liholatribe|the Lihola Tribe]] and [[affiliation-morolatribe|the Morola Tribe]]._
+
+The bend in the story is on the Old River, the same river you come down by dugout before sunrise.
+
 > The dugout comes around a bend in the gray before sunrise, and the river bank rises on your left like a wall of wet green. Mist lies on the water in rags. Pole-and-thatch houses stand raised a little off the ground along the top of the bank, and below them a man is lifting a basket-trap out of a weir with both arms, the water running off his wrists. A woman beside him is slitting fish with a shell and dropping the first one of the catch back into the current without looking at it. Smoke rises from three fires. Somewhere behind the houses a child laughs and is hushed, and a hornbill goes over with a sound like a rusty gate.
 >
 > The man sets the trap down on the bank and comes to the water's edge with his hands open and empty. He is slender, with a northern glass bead in one ear and the dark callus of a paddle across both palms. "_Melibo nudi_," he says, which welcomes an arrival, and then, in the same breath, "_Nimo Kobolu Lihola kedi_": I am Kobolu of the Lihola. He is [[being-kobolulihola|Kobolu Lihola]], the trade-keeper of this camp, and he does not ask what you want. He sets a bowl of smoked fish and a gourd of river water on the bank beside your boat, and waits until you have taken both.
