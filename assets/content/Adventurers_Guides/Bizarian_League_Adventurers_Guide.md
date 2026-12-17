@@ -3,198 +3,193 @@ shortcode: byzariaadvguide
 name: {full: Bizarian League Adventurer's Guide, en: [Bizaria Adventurer's Guide]}
 type: doc
 subType: settingguide
-description: A player and GM introduction to the Bizarian League—its caravan towns, guilds and arbitrators, its marches and monasteries, and the ways a campaign begins there.
+description: "A wool buyer asks an apprentice to ruin a sale. Find your trade, settle a quarrel and choose a road through the five cities of the Bizarian League."
 tags: []
 data: {packFolder: adventurersguides, culture: byzarianclt}
 ---
 
-> The road has been dust for six days: pale limestone, red earth, thorn and juniper, and gorges where last winter's streams have shrunk to green pools. Late in the afternoon it tips over a ridge, and the valley below is green. Poplars and planes line the river. Gardens step down to the water in rows of melons and vines. And across the valley floor, wall after wall, stand the caravanserais of [[place-karvashion2|Karvashion]]: square fortified inns the size of villages, their gates wide enough for a loaded camel, the domes and arcades of the town rising behind them in the low gold light. The heat goes out of the air as you come down among the trees. You smell water before you see it, then dung, woodsmoke, cumin and something sweeter that turns out to be a cart of incense resin ahead of you in the line.
+> The buyer put her nose to the wool and drew a long breath.
 >
-> Inside the gate, the yard is a market in its own right. Dunhari drivers in dust-colored headcloths couch their camels and argue over stalls; an Amradi drover in a striped coat counts sheep through a side gate while a boy chalks the tally on the wall; a clerk with ink-stained fingers reads a bill of lading aloud to two men who each hold a copy and follow it line by line. Bales are weighed on a beam scale under an arch, and a man in a plain gray robe writes down each weight before anyone touches the bale again. Nobody shouts; the bargaining goes on in low voices, with a great deal of smiling and nobody conceding anything. The master of the house comes out of the arcade wiping his hands on a cloth: a broad man with a trimmed black beard, a green sash, and a brass seal on a cord at his neck. "_Shyn émfarin, lefir kérdanir_," he says: with the merchant, profit is clear. "[Theodarash Karvashzát]{.name data-type="being/npc"}, master of this caravanserai, under the charter of Karvashion's caravansary masters; my father's brother taught me the trade. And you? Of what trade, and whose?" While you answer, he raises two fingers to a boy at the kitchen door. By the time you sit, there is flat bread hot from the oven on the cushion beside you, a bowl of yogurt with mint, and lamb with cumin still hissing from the grill, and the boy has set down a wax tablet beside the bowl with each dish and the stabling scratched on it, item by item, with a price. Theodarash reads the tablet to you aloud, twice, and waits until you nod. Only when you have eaten does he mention the house in [[place-khryshteikhos2|Krusteikhos]] that needs hands for the plateau road, and the terms it wants sealed before dawn.
+> "It's wet," she said.
+>
+> The apprentice looked over at his master. The old man was helping a driver get a camel to its feet.
+>
+> "Where?"
+>
+> She handed him her knife. He slit the binding, pushed his hand in up to the elbow and brought out a fistful of damp gray fleece.
+>
+> "Now," she said, "sell me the wool."
+>
+> He looked down the yard. The same camel was on its knees again.
+>
+> "It's wet in the middle," he began.
+>
+> "How many bales?"
+>
+> He could feel the heat coming up his neck. They had been at it since breakfast. The scribe had already read the agreement aloud and the wax was softening in a little pot.
+>
+> "I can tell you by supper."
+>
+> The buyer smiled. She pushed her knife across the table.
+>
+> "Start with the ones I picked out myself."
 
-The [[affiliation-byzarianlg|Bizarian League]] has no great river and no divine mandate. It has a road. Every silk, spice, incense and porcelain that crosses from the far east to the western sea comes over the eastern passes or up the road from [[place-dunharargn|Dunhara]], crosses the Bizarian plateau, and goes down to the coast to be shipped, and five merchant city-states take their cut at every step. About 1,200,000 people live in [[place-byzariargn|Bizaria]], the inland band of upland and mountain in the east of [[place-heladrgn|Hellád]], which reaches the [[place-vylarianse|Vilérian Sea]] only at its western end. Their wealth rests on one thing, and they say so without embarrassment: a reputation for keeping terms.
+_From [[lore-wardensayings|The Sayings of the First Warden]] and [[place-karvashion2|the caravan yards of Karvashion]]._
 
-This guide is the letter that [House Krisakit]{.name data-type="affiliation/venture"}, a banking house of Krusteikhos, gives the guards, drivers and correspondents it hires for the first time. Its factors write it the way they write everything, courteously, patiently and to the letter, and they leave out what a house would rather a new hire did not know.
+The buyer might gladly pay for damp wool. She needs to know how much of the weight is water. **The apprentice has to declare the fault before the sale.** If the price drops, his master loses money. Hide the fault and the master risks the good name of every trader who uses the same guild seal.
 
-**The one thing to understand before anything else: in Bizaria, the terms come first.** What was agreed is kept exactly as agreed, whether or not it has turned out well. Bizarians write everything down: contracts, weights, inspections, judgments and the terms on which a quarrel was settled. A dispute opens with both sides producing paper. A Bizarian will not agree to anything in general terms and settle the details later, because that is how swindles begin. Negotiation is slow, exhaustive and conducted with real warmth, and at the end of it both parties know what was agreed, because it is on a page with two seals.
+In the [[affiliation-byzarianlg|Bizarian League]], caravans cross a high plateau between the eastern passes and the western sea. The wool you buy here can change hands several times before anyone spins it. As a local trader you stake your livelihood on the words your scribe reads out. As a visitor you get to hear them, ask questions and change the bargain before the seals go on.
+
+## A Character from Here {#a-character-from-here}
+
+Choose a beginning or roll a d4. Three start in the League. The last brings you across the border.
+
+| d4  | Your trade and your ties                                                                 | Your choice                                                                            |
+| --- | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| 1   | You sort wool for your mother's flock. Your brother wants an advance for the winter.     | How much of next year's clip are you willing to promise?                               |
+| 2   | You learned to draw maps from a guild master. Your oldest friend is going over the pass. | Which of your own journeys would you trust enough to mark a safe route?                |
+| 3   | You read agreements aloud for a living. Your first teacher needs help with a debt.       | Do you read for both sides or help your teacher find someone else?                     |
+| 4   | You're a foreign drover. Your cousin in the caravan yard can introduce you to buyers.    | You know which beasts can stand another crossing. Which do you keep for the road home? |
+
+See [[lore-byzarianclt#house-guild-and-name|your household, apprenticeship and guild]]. During play, jump to [greetings and prices](#before-you-go), [the glossary](#glossary) or the [directory](#everything-in-bizarian-league).
+
+## At a Glance {#at-a-glance}
+
+Where
+: About 1,200,000 people live in the [[place-byzariargn|Bizaria Region]], in eastern [[place-heladrgn|Hellád]]. Follow the coast of the [[place-vylarianse|Vilérian Sea]] to the straits and climb inland from the ports.
+
+Where to begin
+: [[place-nesthiros2|Nesthiros]] for ships, [[place-khryshteikhos2|Krusteikhos]] for banking, Karvashion for a caravan east or south. [[place-orashion2|Órashion]] has the forges and [[place-argyrteikhos2|Argirteikhos]] guards the main eastern pass.
+
+Who decides
+: Each city-state keeps its courts, guard and council. Both parties to a contract choose an arbitrator. The guilds enforce the decision. Imperial officers control the passes, tariffs and military muster.
+
+Work and pay
+: Herders supply wool and hides. Mining towns sell iron, copper and silver. Caravans bring silk, spices and incense. The five cities strike their own coins and keep accounts in [[lore-vylrncrncy|Vilérian Currency]].
+
+Speech and worship
+: Traders write the [[skill-byzarnlng|Bizarian Language]] in [[skill-helnkscrpt|Helónika]]. Monks of the [[affiliation-eastrnrite|Eastern Rite]] keep the civic festivals. Temples of the [[affiliation-ashanpnthn|Ashaian Pantheon]] serve many families on the caravan roads.
+
+The year
+: [[lore-helladcal|101 of the Free Cities]], or 640 AF.
+
+## What your master owes you
+
+Start an introduction with your craft and the name of the person who taught you. A guild apprentice takes an examination in the early teens. A master takes the successful pupil into the household, provides a living and teaches the trade. In return the apprentice owes obedience and a lifetime of loyalty to the guild's charter.
+
+A second examination admits you as a journeyman. To take pupils of your own, present an original piece of work to the masters and win their vote. In the [[affiliation-crtgrphrsgldbyzrnlg|Cartographers' Guild]], the person chairing that council is a woman. A master seals civil maps in red wax and military ones in black. The [[place-crtgrphcarch|Cartographic Archive]] keeps the charts.
+
+Suppose your father has saved a place for you in the family counting house. Do you take it? [[being-alykosmpsn|Alikos Bridutis]], the son of a silk trader, went against his father's wishes and apprenticed himself to a healer. At [[place-selimara|Selímara]] he teaches young physicians. He gives the patient his diagnosis before he tells anyone else in the family.
+
+### Who feeds the cities?
+
+On the plateau the seasons decide when a family moves its sheep. [[being-smrnorenkt|Samarina Oreinikot]] raises fine wool there under her own name. A winter loss can leave a herder short of the weight promised to a buyer. A buyer on the coast may already have sold that wool to a shipper.
+
+Upland families resent being talked down to by the towns that buy their wool. The ports depend on the uplands for clothes and food. On the coast, families of several peoples have married into one another for generations. In the caravan towns, [[lore-dunhariclt|Dunhari]] and Khazrini merchants keep their own speech, faiths and laws in their quarters.
+
+That difference matters when a sale goes wrong. In Karvashion a Dunhari merchant and a local house dispute a sale. The merchant's quarter claims the right to hear the case. The house wants the city's court.
+
+## How to settle a quarrel
+
+A scribe reads the terms aloud before you seal them. Most people learn just enough letters for their own trade. Keep a copy of the paper. When a dispute reaches an arbitrator, the arbitrator's scribe reads both copies aloud before anyone argues.
+
+If you break a leg and can't deliver on time, **go together before the payment or delivery falls due**. An arbitrator can reset the schedule under the terms of the agreement. A bad harvest alone cancels nothing. An unpaid debt can end in bondage.
+
+Your standing in town matters too. A freeman appears on the city's register and can trade in its markets and plead in its courts. A resident has the city's protection without those rights. Someone struck from the register loses protection and every contract becomes void. A monastery can still offer shelter.
+
+A ruling can settle the money and leave two sisters unable to speak. In Órashion, [[being-helnmystks|Bazia Lokios]] of [[affiliation-sacredforge|the Sacred Forge]] helps families make peace after a betrayal. She shows her own scars to people ashamed of theirs.
+
+## A year on the road
+
+At the [Feast of Thresholds]{.name data-type="lore/gathering"}, spouses renew their vows and merchants renew agreements before witnesses. Stay up the night before at a monastery. After each verse of [[lore-firstterms|The Hymn of the First Terms]], the whole congregation answers with the words of a guarantor.
+
+In spring the priests of [[affiliation-pozeras|Pozeras]] anoint travelers before they leave. Come home at the autumn equinox and you can contribute to the next set of guides and maps. People gather the stories of journeys completed safely. What would you tell them about the well where you stopped last?
+
+In late autumn families light black candles in the windows and speak the names of the dead. If your house has a tomb at [[place-nykhtion|Nikhtion]], someone has to keep up the payments for its care. Listen to the widow in [[lore-silkkeeping|The Keeping of the Silk House]] for what that duty costs a family.
+
+## Before You Go {#before-you-go}
+
+### At the inn
+
+A caravanserai is a fortified inn with room for merchants, drivers and animals. The master feeds a guest before naming a price. Enjoy the food. There's still a bill to agree on.
+
+| Occasion          | Say                 | Meaning         |
+| ----------------- | ------------------- | --------------- |
+| Meeting           | _Kairet_            | Hello.          |
+| Receiving a guest | _Kelir hikatin_     | Welcome.        |
+| Giving thanks     | _Dorasirarin toum_  | Thank you.      |
+| Answering thanks  | _Aneghir dorashin_  | You're welcome. |
+| Parting           | _Érkharin in sotin_ | Go safely.      |
+
+**Introductions.** Give your trade, then your master or guild. If you're traveling without a guild, name the captain, company or house you answer to. A given name comes before a house name. Use the office if you're unsure how to address an official. See the [[doc-titlelexcn|Title Lexicon]].
+
+A house name ends in a sharp consonant. The ending names a trade (_-ákit_), a place (_-íkot_), a forebear (_-ídek_) or an eastern founder (_-zát_). Say Karvashion _kahr-vah-SHEE-ohn_ and Órashion _OH-rah-shee-ohn_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+
+### What a day's pay buys {#prices}
+
+Eight silver Bits make an Ardin. A common meal can take a day's pay. A night's lodging costs at least as much again.
+
+| Goods or work         | Bits |
+| --------------------- | ---: |
+| Common inn meal       |  4–8 |
+| Day of common labor   |  4–8 |
+| Night at a common inn | 8–16 |
+
+**Before you sign.** Replace "the usual rate" with the sum, weight and date. If you're taking a job, which arbitrator would you and your employer both accept? Private revenge gets your charter suspended and voids your contracts. Take the written terms to your arbitrator.
+
+**At the border.** Allow for the League's toll and the imperial tariff. Keep the load and its paperwork together. For a disputed measure, coin or quality, ask for the Warden of the Weights. Drawing a map of a League fortification without guild oversight is treason.
 
 ## The Road Through Bizaria
 
-Bizaria rises in three steps from the sea, and the trade climbs them in reverse.
+From the sea the land rises to a plateau and then to mountains. Goods from the east travel the other way.
 
-The coast is short, warm and dry, with olive groves and vineyards terraced on the hills behind the harbors. [[place-nesthiros2|Nesthiros]], the League's great seaport, sits on a fortress isle in the straits that carry its name; a dozen languages are heard on its docks, and Taruzelian merchantmen lie beside Vilérian galleys. [[place-chrysamar|Krisamar]] rivals it with quick turnarounds, consortium warehouses and fewer questions. [[place-thalassos|Thálassos]] keeps so little customs authority that ships wanting privacy put in there, and [[place-kostaros|Kostaros]] is another of the small harbors along the shore.
+**For a ship**, start on the fortress island of Nesthiros. Its admiralty shares power with the council. Try [[place-chrysamar|Krisamar]] for a quick turnaround and warehouses or [[place-kostaros|Kostaros]] for a smaller harbor. The road inland from Nesthiros climbs to Krusteikhos. The [[place-merchanthall|Merchant Hall of Krusteikhos]] houses both the exchange and the League council.
 
-The plateau behind the coast is the country most outsiders never see: a broad, treeless upland of grass and scrub, cold in winter and baked in summer, where herds move between seasonal pastures. Krusteikhos, the Golden Fortress, stands at the top of the last escarpment where the lowland road from Nesthiros reaches the plateau. Its counting houses wear gilded domes, and eastern goods are banked there before they go down to the sea. Inland from Nesthiros, on the arid highland, sprawls [[place-nykhtion|Nikhtion]], the city of the dead, where every great house keeps its tombs. [[place-byzaris|Bizaris]] is the artisan town of the guilds, governed by the heads of its twelve greatest guilds; [[place-selimara|Selímara]] is a market town on the inland roads.
+**For a craft**, visit [[place-byzaris|Bizaris]]. The heads of twelve guilds govern the town. Hideworkers buy leather from the southern uplands. For metalwork take the road toward Órashion, where the guild masters sit as equals with the merchant princes. Beyond the forges lie the independent clans of the [[place-vezhnrholds|Vezhnur Holds]].
 
-The mountains close the country to the east and north. [[place-orashion2|Órashion]], Blackstone, quarries black basalt and mines iron and copper in the interior, and its forges burn day and night. [[place-argyrteikhos2|Argirteikhos]], the Silver Citadel, sits astride the principal eastern pass behind some of the most formidable walls in the region, and the silver of its mines pays for the League's defense. Karvashion, the Green Caravanserai, lies in its river valley where the roads east and south divide, and it is where eastern goods first pass into League hands.
+**For a guide**, ask a master of one of Karvashion's caravanserais. The masters sit on the city council. They can make an introduction, find lodging or arrange help for the road.
 
-```sql
-SELECT address.slug AS _ref,
-       name.full AS "Settlement",
-       data.population.apparent AS "People"
-FROM notes
-WHERE type = 'place'
-  AND subType = 'settlement'
-  AND list_contains(data.parents, 'thalorna-note-place-byzariargn')
-  AND data.population.apparent >= 4000
-  AND NOT list_contains(coalesce(tags, []), 'gm')
-ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
+### The Marches
+
+The five cities pay together to guard three frontier districts called marches. Each city sends conscripts. The League council appoints the lords of the northern and eastern frontiers.
+
+**East.** The [[place-eastrnmrch|Eastern March]] descends from Argirteikhos toward the [[place-khzryndsrtrgn|Khazrin Desert]]. Snow closes the passes from late autumn to spring. Raiders threaten supply wagons. Keep to the paved pass road with forts a day's march apart. Refill at the foothill springs before leaving for the oases. The monks of the [[place-eastgatehse|House of the East Gate]] keep the crossing records and speak with the peoples beyond.
+
+**North.** From Krusteikhos follow the grain wagons through the [[place-northrnmrch|Northern March]] toward [[place-velanthrgn|Velanthia]]. Wagons come south from late summer until snow closes the pass. For horses, take the drove road farther east.
+
+**South.** Village councils hold the [[place-southrnmrch|Southern March]] in common. From Karvashion follow the wells and customs posts toward [[place-dunharargn|Dunhara]]. Beyond the border of the [[affiliation-kngdmmrdd|Kingdom of Amradad]], drovers reach [[place-shorvakhend|Shorvakhend]] in an hour on horseback.
+
+## Glossary {#glossary}
+
+A **charter** sets out a trade's rights and duties. A **seal** is a master's personal mark. The **register** records who holds the freedom of a city.
+
+The **Ardin** is silver, the **Bit** cut silver and the **Solden** gold. For large sums the [[affiliation-danvar|Danvar]] issue paper money called **scrip**.
+
+```sql {layout=glossary section-level=3}
+SELECT * FROM terms WHERE owner = 'thalorna-note-lore-byzarianclt' AND common
 ```
 
-> On the plateau road out of Karvashion the wind never stops; it hisses through the dry grass and fills your teeth with grit, and the only shade for a day at a time is the tarred canvas of the wagon. At the first toll post, a stone hut with a striped pole across the road, the collector unfolds your wagon master's paper, reads every line with his lips moving, walks the length of the load counting bales against it, and presses a disk of red wax onto the foot of the page with a brass seal. At the second post, two days on, the collector takes the same paper, turns it over to the red wax, rubs it once with his thumb, and lifts the pole. At the third, he does not get up from his stool.
+Look up [[lore-byzarianclt#glossary|Bizarian offices]], [[lore-vylarianclt#glossary|Vilérian money words]] or the [[skill-byzarnlng#dictionary|Bizarian dictionary]].
 
-Season decides the journey. The eastern passes are snowbound from late autumn to spring. The grain road north to [[place-velanthrgn|Velanthia]] carries wagon trains from late summer until the snow closes its pass, and a bad Velanthian harvest is felt in Nesthiros's bread prices within the season. The coastal towns and cities cannot feed themselves from their own terraces.
+## Read On {#read-on}
 
-## The Marches
+Choosing a name?
+: Try [[skill-byzarnlng#naming-traditions|given names and house endings]] or [[lore-byzarianclt|the customs of the guilds]].
 
-The League governs only three districts directly, and they are the ones nobody else wants: the border country. Each march lies outside every city-state's charter. The Eastern and Northern marches are under lords the League council commissions and can dismiss, and the Southern is held in common by its village councils; all three are garrisoned by conscripts all five city-states raise, and paid from the common treasury and the silver of Argirteikhos. The marches exist because the city-states distrust one another: a frontier held by any one city-state would make it master of the rest.
+Why are there imperial officers on a League road?
+: Follow [[lore-heladcompact|the pact of the five cities]] through [[lore-heladeastwar|the Eastern War]] and the claims of the [[affiliation-vylarinmpr|Vilérian Empire]]. Compare [[lore-fivedefects|The Five Defects]], the story told to apprentices.
 
-The [[place-eastrnmrch|Eastern March]] runs downhill from Argirteikhos's eastern gate into the steppe margin of the [[place-khzryndsrtrgn|Khazrin]]. Way-forts stand a day's march apart on the paved pass road, and every spring in the foothills has a fort, a shrine or a caravanserai built on it. Lord Commander [[being-mazitosrekha|Mazitos]] has held the March for two decades and is the League's senior soldier. Steppe raiders are the constant trouble, and a great khanate rising in the desert is the reason the walls are so thick. In the high passes above Órashion lie the [[place-vezhnrholds|Vezhnur Holds]], whose warrior clans live outside any charter and whom the League tolerates as its eastern shield.
+Who holds the seal?
+: Compare the governments of [[affiliation-khryshteikhos|Krusteikhos]], [[affiliation-nesthiros|Nesthiros]], [[affiliation-karvashion|Karvashion]], [[affiliation-argyrteikhos|Argirteikhos]] and [[affiliation-orashion|Órashion]]. For a licensed magical trade see [[affiliation-ordoarcanis|Thordimalon]].
 
-The [[place-southrnmrch|Southern March]] is dry pastoral upland on the road from Karvashion toward Dunhara, and its southern edge is the border of the [[affiliation-kngdmmrdd|Kingdom of Amradad]], which runs the whole length of the League's south: a line of hills and customs posts crossed daily by drovers and smugglers both ways. Its village councils hold it in common, and Lord [[being-vaskan|Vaskan]], a landed lord with an upland estate there, hosts the hunts that are its political season: merchant-princes and envoys ride after boar and gazelle with his hounds, hawks and coursing cats, and settle more League business around his fires than the council does in half its sessions.
+What do they sing at the forts?
+: Try [[lore-twosealed|The Song of the Two-Sealed]] or read the monks' account of [[lore-lifekitvarn|Kitvarion of the Gate]].
 
-The [[place-northrnmrch|Northern March]] is the quietest. It guards the grain road toward Velanthia, whose Velanthian Hosts keep the far side of a cordial border, and its lord is by custom a younger son of a Krustéikhian house.
-
-## Who Holds Power
-
-Each city-state keeps its own council, its own coin standard, its own courts and its own guard, and the merchant-princes on its council sit by the weight of the houses behind them. The council elects a First of the Council for a fixed term, and he holds the city-state's seal while he presides. Within that pattern each city-state weighs power its own way. [[affiliation-khryshteikhos|Krusteikhos]] is ruled by merchant-princes whose families have held their seats for generations. [[affiliation-nesthiros|Nesthiros]] shares government with its admiralty. [[affiliation-karvashion|Karvashion's]] caravansary masters sit beside its merchant-princes, and [[affiliation-orashion|Órashion's]] guild masters sit with equal authority. [[affiliation-argyrteikhos|Argirteikhos]] is governed by a military governor alongside its council.
-
-The League council meets in the [[place-merchanthall|Merchant Hall of Krusteikhos]], a vast, ornate building that is parliament and exchange at once, and its business is narrow: the pay of the forts, the common tolls, the joint fleet and army, the three marches, and quarrels between city-states. The passes, the tariffs and the muster stay with imperial officers. Krusteikhos dominates it by money, Nesthiros by ships, and Argirteikhos's military governor by the plain fact that the League's prosperity rests on his garrison. Krusteikhos has the gold, a Nesthirian says, but Nesthiros has the ships.
-
-```sql
-SELECT address.slug AS _ref,
-       name.full AS "City-state",
-       data.population.apparent AS "People"
-FROM notes
-WHERE type = 'affiliation'
-  AND subType = 'polity'
-  AND list_contains(data.parents, 'thalorna-note-affiliation-byzarianlg')
-  AND address.slug IN ('affiliation-khryshteikhos', 'affiliation-nesthiros', 'affiliation-orashion',
-                      'affiliation-argyrteikhos', 'affiliation-karvashion')
-  AND NOT list_contains(coalesce(tags, []), 'gm')
-ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
-```
-
-A hired hand meets a city through its Harbormaster, who keeps the port and the dues on every hull, and its Warden of the Weights, who inspects measures, coin and quality in the markets. The Warden's inspections make the city's word good, and to be named to the office is the highest civic honor in any League city-state.
-
-Standing runs from the register outward. A freeman is enrolled in it and may trade in the city's markets and plead in its courts; a resident lives under the city's protection without either. Above the freeman stand the guild master, the house factor who runs a great house's trade abroad, the house head and the councilor. Below everyone is the man struck from the roll, whose contracts are void and whom no court will hear.
-
-The League's foreign policy is neutrality. The [[affiliation-vylarinmpr|Vilérian Empire]] holds it in law and keeps the passes, the tariffs and the muster through its own officers, the guilds of [[affiliation-cnfdrtntrzlnstts|Taruzel]] (the islands off the League's coast, and its great rival at sea) would dominate its trade, and the powers east of the desert find it useful and unreliable. It survives by being indispensable to all of them, and its merchants chafe at the imperial claim. Its wars are border wars, fought by conscripts under the lords of the Eastern and Northern marches and by mercenary companies hired when the frontier turns dangerous.
-
-## Guild, Seal and Name
-
-A Bizarian is placed by his trade before his family and long before his city. He introduces himself by craft, names his master, and expects the same of you; a person who cannot name a guild is a person nobody knows how to deal with. Every trade is chartered, and every charter carries privileges and obligations in that order and in writing. A master's seal from Bizaris or Órashion opens doors from Taruzel to [[affiliation-jenchaiempr|Jenchai]], because the guild behind it will ruin a member who discredits it faster than any magistrate could.
-
-Apprenticeship is long and is understood as a kind of adoption. The master owes the apprentice training, maintenance and a character; the apprentice owes obedience and, afterward, a lifetime's loyalty to the charter. Breaking that bond is the one social offense with no recovery.
-
-A Bizarian name says which part is which by its last sound. A given name closes on a vowel or a soft consonant. A house name closes on a hard stop, and its ending says what the house answers for: _-ákit_ for a house of a trade, _-íkot_ for a house of a place, _-ídek_ for a house of a forebear, and _-zát_ for a house that reckons itself from an eastern founder. An eastern root always takes a Bizarian ending, so a name that arrives unadapted marks a visitor.
-
-## Paper and Arbitration
-
-A quarrel between two houses opens at an arbitrator's table, and the arbitrator's scribe reads both sets of terms aloud before anyone argues. The arbitrator is a professional named by both sides, his ruling is enforced by the guilds, and his standing depends entirely on being thought fair. A quarrel taken to the council instead goes nowhere: the council has never heard of a stranger, and the arbitrator asks for the terms before he asks a name.
-
-Bizaria therefore has very little feud. A Bizarian who took private revenge would find his charter suspended and his contracts void, which ruins a man more thoroughly than any blood-feud could.
-
-A Bizarian owes the terms first, then the guild behind his seal, then his master or his apprentices, then the city whose weights he trades under. Pressed, he adds that a man owes the truth about a defect in his own goods, and quotes [[lore-wardensayings|the Sayings of the First Warden]], which every apprentice copies: [Declare the defect before the sale./.A fault declared is no fault in the bargain. A fault hidden is the whole bargain.]{.verse}
-
-## Faith
-
-The [[affiliation-arldnpnthn|Aureldian Pantheon]] comprises the civic faiths, kept in the [[affiliation-eastrnrite|Eastern Rite]], which is mystical, contemplative and elaborate, and served by monks. Their monasteries are the country's chroniclers, healers and manuscript houses. At Argirteikhos the monks of the [[place-eastgatehse|House of the East Gate]] keep the record of what crosses the pass, and they are the go-betweens with the peoples beyond it. Nikhtion is the rite's greatest sanctuary; its council of senior priests and hereditary tomb-keepers holds a soft power in League politics, because no merchant prince wishes to offend the people who guard his ancestors' rest.
-
-The [[affiliation-ashanpnthn|Ashaian Pantheon]] has a substantial following among the eastern merchant communities and along the caravan roads, and small temples of it stand openly in every League city and in the larger League towns. In the Eastern March the two traditions are kept in roughly equal numbers. Bizarian tolerance began as arithmetic: a faith forbidden costs more in lost trade than orthodoxy could recover. It has been held long enough to become a habit Bizarians are proud of. The [[affiliation-ordoarcanis|Thordimalon]] keeps a chapter-hall in each League city-state.
-
-## Coin
-
-Each city-state strikes its own coin, and the League keeps its accounts in [[lore-vylrncrncy|Vilérian money]]: the silver Ardin, the cut-silver Bit, and the gold Solden most people never hold. Large sums travel as the paper-scrip of [[affiliation-danvar|the Danvar]], and the League, a province of the empire in law, takes full part in that banking system.
-
-## Songs, Sayings and Lives
-
-A hired hand hears these quoted at the balance, the table and the fort fire long before anyone explains them:
-
-- [[lore-wardensayings|The Sayings of the First Warden]] is the instruction every counting-house apprentice copies out in his first month, and its clauses on weights, terms, the defect and the guest are the rules your counterpart quotes across the table.
-- [[lore-fivedefects|The Five Defects]] is the Merchant Hall's telling of the Compact of the Five, given to Krusteikhos's apprentices each year, and its Declaration teaches why a defect is declared before the seal goes down.
-- [[lore-firstterms|The Hymn of the First Terms]] is sung through the night before the Feast of Thresholds, when every bond in the five city-states is renewed, and its refrain is a guarantor's words over another man's bond.
-- [[lore-silkkeeping|The Keeping of the Silk House]] is a widow's lament over her house's chamber at Nikhtion, and the women of the merchant houses sing it because it answers the dread of a keeping nobody pays.
-- [[lore-twosealed|The Song of the Two-Sealed]] is the song the way-forts of the Eastern March sing on a night the pass is shut, of the borderer sealed by fort and camp who wrestled the Collector.
-- [[lore-lifekitvarn|The Life of Kitvarion of the Gate]] is the Argirteikhos monks' Life of the gate-stander who wrote the true count of the grain through the Two Winters.
-
-## What Gets a Newcomer into Trouble
-
-**Agreeing in general terms.** A handshake on "the usual rate" is an invitation to be swindled, and a Bizarian counterpart takes it as a sign that the newcomer means to swindle. Name the sum, the date and the weight. [[lore-wardensayings|The Warden's sayings]] put it in two lines: [Agree nothing in general. The general term is where the swindle begins./."The usual rate" is the beginning of a quarrel you have already lost.]{.verse}
-
-**Taking revenge.** Private revenge voids a charter. Take the grievance to an arbitrator, with the paper.
-
-**Arriving without a guild or a master.** Name whoever you answer to, whether a house, a company or a captain, before anyone has to ask.
-
-**Avoiding the tariff.** The collectors on the passes and at the march caravanserais take the League's toll and the imperial tariff, at the rate imperial officers set; the League staffs the posts and pays the collectors. A smuggled load is cheaper only until a seal on it is checked.
-
-## People to Meet
-
-The caravansary master who prices your supper, the arbitrator's scribe who reads your clause aloud, the monk who writes down what crossed the pass: these Bizarians have trades, masters and terms of their own.
-
-```sql
-SELECT address.slug AS _ref,
-       name.full AS "Person",
-       data.occupation AS "Occupation"
-FROM notes
-WHERE type = 'being'
-  AND data.culture = 'thalorna-note-lore-byzarianclt'
-  AND subType IN ('npc', 'character')
-  AND state = 'full'
-  AND NOT list_contains(coalesce(tags, []), 'gm')
-ORDER BY name.full COLLATE NOCASE
-```
-
-In the Eastern March, [[being-arshzrktkls|Árshazur Gavios]] has held a garrison captaincy for a decade, and the mercenary [[being-lofrflmds|Lofáhr Vuzaghios]] has taken the League's silver for twenty years. [[being-orshkrnlkt|Órashkar Naulakit]], a teamster of Krisamar, refused to pay the [[affiliation-rvnswdbrgnds|Ravenswood Brigands]] their tribute on the eastern routes and has been paying for it since.
-
-## Ways In
-
-A party can come up the Dunhara road through Amradad, down the eastern passes, south over the grain road, or by sea into Nesthiros. A Bizarian character has a trade and a master before anything else: a journeyman with a letter of introduction, a house factor's clerk, a march conscript, a monk-chronicler, a plateau herder who thinks the coast is soft. A foreigner is most easily a hired hand, a correspondent, or a mercenary under contract.
-
-At the first toll post, ask three questions: **Whose seal is on your load? Who is your master, and what is your guild? Which arbitrator would you both accept?** The answers give a party its employer, its obligations and the person who will settle its first quarrel.
-
-Campaigns here start well from a contract. A house hires the party to escort a caravan whose terms specify the arrival date to the day. An arbitrator needs a witness found before the hearing. A guild master's seal has turned up on goods his guild never made. A shipment of [Merchant House Valdris]{.name data-type="affiliation/venture"} has vanished on the eastern routes with no wreckage, no bodies and no sign of a struggle, and the Ravenswood Brigands are blamed for it.
-
-Three adventures begin here, one at the end of winter on the frontier, one on the eastern road, and one in a company village of the hinterland:
-
-- The Lord Commander of the Eastern March counts the steppe camps wintering under the League's truce, the first storm of spring takes the March's herd through their ground, and the League must decide before the thaw whether its winter guests ride with a rising union.
-- Three weeks after a shipment of House Valdris vanished in Ravenswood, the old teamster whose route it was rides the road again, and the house must say what took its load before an arbitrator in ten days.
-- An old herdswoman sits at the gate of the Iron Wolves' compound outside Veridon naming the people of Trianthion, a League official from Krusteikhos sits eight days in the company village to hear her, and the company decides what he is allowed to hear.
-
-:::secret {title="Scenarios that begin here"}
-The three adventures run as these scenarios, in the order listed:
-
-- [[scenario-trcecmpsmrch|The Truce Camps of the March]]{.show}
-- [[scenario-vldrscrvn|The Valdris Caravan]]{.show}
-- [[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]]{.show}
-  :::
-
-:::secret {title="What the letter leaves out"}
-**For the GM:** What House Krisakit's letter does not mention: twenty-six years ago a local lord hired [[affiliation-irnwlvscmpny|the Iron Wolves Company]] to take the village of [[place-trianthion|Trianthion]], and by nightfall every adult there was dead. The company collected its rate and the lord paid without comment. The Iron Wolves keep their compound outside [[place-veridon|Veridon]], they are the work the League prefers not to admit buying, and a survivor who testified in public would force the League to act. The company's most famous deserter, [[being-ghymrhrptrks|Ghimaráhr Rores]], is still being hunted.
-:::
-
-:::secret {title="The road's revenue"}
-**For the GM:** Karvashion's caravansary masters pay the Southern March's village councils for its road in tolls and the landed lord Vaskan in gifts; Vaskan depends on Karvashion for grain, coin and a market for the March's wool, and both sides would rather the League council did not look closely at how the road's revenue is divided. A party hired to audit the road, or to carry its gifts, stands between the richest caravan town and the landed lord whose household dominates its only southern road.
-:::
-
-## Where to Read Next
-
-- [[affiliation-byzarianlg|The Bizarian League]] for the confederation, its council, its officers and its ladder of standing
-- [[place-byzariargn|Bizaria]] for the coast, the plateau, the passes and the neighbors
-- [[lore-byzarianclt|Bizarian]] for the culture of the bargain and what a Bizarian holds a person owes
-- [[affiliation-khryshteikhos|Krusteikhos]], [[affiliation-nesthiros|Nesthiros]], [[affiliation-karvashion|Karvashion]], [[affiliation-argyrteikhos|Argirteikhos]] and [[affiliation-orashion|Órashion]] for the five city-states
-- [[place-eastrnmrch|The Eastern March]], [[place-southrnmrch|the Southern March]] and [[place-northrnmrch|the Northern March]] for the frontiers
-- [[skill-byzarnlng|The Bizarian tongue]] for its words for agreement and its rules for names
-- [[lore-vylrncrncy|Vilérian money]] for the coins and the paper-scrip
-- [[place-helionis|Helionis]] for the cousins to the west, and [[affiliation-kngdmmrdd|the Kingdom of Amradad]] for the neighbor along the whole southern border
-
-## Glossary
-
-Ardin, Solden, Bit and paper-scrip are loanwords from [[lore-vylarianclt#glossary|Viléria]].
+**For the Game Master** · [[doc-thlgmdesk|Game Master Portal]]
 
 ## Everything in the Bizarian League {#everything-in-bizarian-league}
 
-The lists below are built from the notes themselves. Together they name every polity, culture, region, settlement and site of the Bizarian League, and a note written later joins them without an edit to this guide.
+Go to [polities](#bizarian-league-polities) · [cultures and peoples](#bizarian-league-cultures) · [regions](#bizarian-league-regions) · [cities and towns](#bizarian-league-towns) · [villages and hamlets](#bizarian-league-villages) · [sites and features](#bizarian-league-sites) · [associations and houses](#bizarian-league-associations) · [people](#bizarian-league-people).
 
 ### Polities {#bizarian-league-polities}
 
@@ -204,12 +199,12 @@ The Bizarian League is a league of city-states. Each city-state has its own gove
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'byzariargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'byzariargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -218,26 +213,27 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 held(addr) AS (
   SELECT p.address.canonical
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
     AND EXISTS (
       SELECT 1
       FROM notes l
       JOIN lands ON l.address.canonical = lands.addr
       WHERE (l.data.government IN (p.address.canonical, p.documentation)
              OR list_contains(p.data.range, l.address.canonical))
-        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+        AND l.state = 'full' AND l.documents IS NULL AND NOT list_contains(coalesce(l.tags, []), 'gm')
     )
     AND NOT EXISTS (
       SELECT 1
       FROM notes o
       WHERE list_contains(p.data.range, o.address.canonical)
+        AND o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
         AND o.address.canonical NOT IN (SELECT addr FROM lands)
     )
 ),
@@ -247,12 +243,12 @@ inland(addr) AS (
 tiered AS (
   SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
          coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
-         CASE WHEN p.address.slug = 'affiliation-byzarianlg' THEN 1 WHEN p.name.full LIKE 'Village Council of %' THEN 4 WHEN p.name.full LIKE 'Council of %' OR p.name.full LIKE 'Harbor Board of %' OR p.name.full LIKE 'Magistracy of %' OR p.name.full LIKE 'Merchant Consortia of %' THEN 3 ELSE 2 END AS tier
+         CASE WHEN p.shortcode = 'byzarianlg' THEN 1 WHEN p.shortcode IN ('khryshteikhos','nesthiros','orashion','argyrteikhos','karvashion') THEN 2 WHEN p.shortcode IN ('vllgcnclvrdn','vllgcnclmrshfld') THEN 4 ELSE 3 END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT CASE tier WHEN 1 THEN 'The league' WHEN 2 THEN 'City-states' WHEN 3 THEN 'Governing bodies of towns and harbors' ELSE 'Village councils' END AS _section,
        slug AS _ref,
@@ -265,18 +261,16 @@ ORDER BY tier, psort COLLATE NOACCENT.NOCASE
 
 ### Cultures and peoples {#bizarian-league-cultures}
 
-Each culture listed here has its own note, with its customs and names.
-
 ```sql
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'byzariargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'byzariargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -285,26 +279,27 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 held(addr) AS (
   SELECT p.address.canonical
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
     AND EXISTS (
       SELECT 1
       FROM notes l
       JOIN lands ON l.address.canonical = lands.addr
       WHERE (l.data.government IN (p.address.canonical, p.documentation)
              OR list_contains(p.data.range, l.address.canonical))
-        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+        AND l.state = 'full' AND l.documents IS NULL AND NOT list_contains(coalesce(l.tags, []), 'gm')
     )
     AND NOT EXISTS (
       SELECT 1
       FROM notes o
       WHERE list_contains(p.data.range, o.address.canonical)
+        AND o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
         AND o.address.canonical NOT IN (SELECT addr FROM lands)
     )
 ),
@@ -317,17 +312,19 @@ SELECT k.address.slug AS _ref,
 FROM notes k
 WHERE k.type = 'lore'
   AND k.subType = 'culture'
-  AND NOT list_contains(coalesce(k.tags, []), 'gm')
+  AND k.state = 'full' AND k.documents IS NULL AND NOT list_contains(coalesce(k.tags, []), 'gm')
   AND k.address.canonical IN (
     SELECT x.data.culture
     FROM notes x
     JOIN lands ON x.address.canonical = lands.addr
     WHERE x.data.culture IS NOT NULL
+      AND x.state = 'full' AND x.documents IS NULL AND NOT list_contains(coalesce(x.tags, []), 'gm')
     UNION
     SELECT y.data.culture
     FROM notes y
     JOIN inland ON y.address.canonical = inland.addr
     WHERE y.data.culture IS NOT NULL
+      AND y.state = 'full' AND y.documents IS NULL AND NOT list_contains(coalesce(y.tags, []), 'gm')
   )
 ORDER BY k.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -340,12 +337,12 @@ Each region is listed under the polity that governs it.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'byzariargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'byzariargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -354,7 +351,7 @@ lands(addr) AS (
 grp(addr, label) AS (
   SELECT p.address.canonical, p.name.full
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -363,9 +360,10 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'byzariargn'
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -377,12 +375,12 @@ Each settlement is listed under the polity that governs it, largest first. The W
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'byzariargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'byzariargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -391,7 +389,7 @@ lands(addr) AS (
 grp(addr, label) AS (
   SELECT p.address.canonical, p.name.full
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -401,14 +399,15 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
             ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND (r.subType = 'district' OR (r.subType = 'settlement' AND r.data.type IN ('metropolis', 'city', 'town')))
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -420,12 +419,12 @@ Villages and hamlets are counted under their polity, and each one is named in th
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'byzariargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'byzariargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -440,11 +439,11 @@ JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
   AND g.type = 'affiliation'
   AND g.subType = 'polity'
-  AND NOT list_contains(coalesce(g.tags, []), 'gm')
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 WHERE r.type = 'place'
   AND r.subType = 'settlement'
   AND (r.data.type IS NULL OR r.data.type NOT IN ('metropolis', 'city', 'town'))
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 GROUP BY g.address.slug, g.name.full, g.nameSort
 ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -457,12 +456,12 @@ Ruins, landmarks, natural features and buildings of the land, by kind.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'byzariargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'byzariargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -473,12 +472,34 @@ SELECT r.address.slug AS _ref,
        r.subType AS "Kind",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 WHERE r.type = 'place'
   AND r.subType IN ('site', 'feature', 'structure', 'route')
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Associations and houses {#bizarian-league-associations}
+
+```sql
+SELECT n.address.slug AS _ref, n.name.full AS "Association or house", n.subType AS "Kind"
+FROM notes n
+WHERE n.type = 'affiliation' AND n.subType <> 'polity'
+  AND n.data.culture = 'thalorna-note-lore-byzarianclt'
+  AND n.state = 'full' AND n.documents IS NULL AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.subType, n.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### People {#bizarian-league-people}
+
+```sql
+SELECT n.address.slug AS _ref, n.name.full AS "Person", n.data.occupation AS "Occupation"
+FROM notes n
+WHERE n.type = 'being' AND n.subType IN ('npc', 'character')
+  AND n.data.culture = 'thalorna-note-lore-byzarianclt'
+  AND n.state = 'full' AND n.documents IS NULL AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
 ```
