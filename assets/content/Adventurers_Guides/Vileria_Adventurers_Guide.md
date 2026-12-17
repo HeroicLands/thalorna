@@ -180,7 +180,7 @@ On the road a party meets [[being-phltsklfts|Filezos Klethes]]{lang="vyl"}, who 
 
 ## Glossary {#glossary}
 
-The **thrima** is the sacred boundary of the capital. A **waiver** is permission to live inside it while you serve a sponsor.
+The [thrima]{lang="vyl"} is the sacred boundary of the capital. A **waiver** is permission to live inside it while you serve a sponsor.
 
 ```sql {layout=glossary section-level=3}
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-vylarianclt' AND common

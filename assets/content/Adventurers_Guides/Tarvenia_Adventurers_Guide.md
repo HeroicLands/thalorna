@@ -111,7 +111,7 @@ At the turning of the year married couples renew their vows and merchants renew 
 
 **For a hearing.** The [[affiliation-twinbldrdr|Twinblade Order]] guards the [[place-twingate|Twin Gate]] of [Ólvestra]{lang="tarv"}, a city of moneylenders. Inside, the Order of the Sealed Word records disputed oaths. The [[affiliation-ordershnvw|Order of the Ashen Vow]] has its largest cell here. At [Polthamis]{lang="tarv"} the [[place-grttmplrdvn|Great Temple of Árdavon]] trains priests in both law and swordsmanship.
 
-**For the high country.** The farms of [[affiliation-kingdmlnrk|Lyenrik]]{lang="tarv"} lie below the passes. In the Free Territory of [[affiliation-frtrtryskrth|Eskarath]]{lang="tarv"} ask about local law at [[place-ibotsain|Ibotsain]] before crossing [[place-leparrun|Leparrun]].
+**For the high country.** The farms of [[affiliation-kingdmlnrk|Lyenrik]]{lang="tarv"} lie below the passes. In the Free Territory of [[affiliation-frtrtryskrth|Eskarath]]{lang="tarv"} ask about local law at [[place-ibotsain|ibotsain]]{lang="eska"} before crossing [[place-leparrun|leparrun]]{lang="eska"}.
 
 The western border with [[place-provenzrgn|Provénzia]] is fought over every summer in raid and counter-raid that neither crown calls a war, and the passes close in winter. In the north, the [[place-toravarrange|Toravar Range]] is [[lore-aelendnppl|áelendan]]{lang="aele"} high country, and a baron who pushes his herds or his loggers up into it can start a small mountain war.
 

@@ -133,29 +133,7 @@ In the north [[being-wogenhenzhuo|wogen henzhwo]]{lang="tant"} leads riders from
 
 At the Moon Festival tell [[lore-petitionseals|The Petition with Every Seal]]. A petition passes through every office in heaven and comes back with one seal too many. In The Song of the Unnumbered Tower, an official gets the records of three dead soldiers right even though their tower has no number.
 
-::: {.verse form=recitation lang=en work=tantsou-guide}
-The world was sorted once, and the sorting is not done./
-Each caste has its column, and each column has its seal./
-A clerk lays down his brush, and the next clerk takes it up;/
-the way-station's register has no gap in four hundred years./
-The wall runs out to the mountains under ten thousand fires./
-At every gate the papers, and at every desk the ledger,/
-and the dead are kept in it, owed and owing, carried forward./
-What comes without a number is not yet in the world./
-Here nobody says no. A thing is only not yet sealed.
-:::
-
-::: {.verse form=recitation lang=tant enc=tanttengchouenc work=tantsou-guide}
-teng tou kwo chwo shau, chwo shau mong lwen./
-tsi tsi tsou tsei chwo kai, tsi tsi chwo tsei zhau kin kai./
-kwo gwi tei ra, shwi gwi tei dwi,/
-fei gou nye, dou zhong chou tsi nye mong shin./
-rong ho zheng chai rwen./
-tsi tsi sen zhau mou, tsi tsi gan wan,/
-wan kwolei gwin, zhan dwi shwi nye hai./
-wan mong kai nau, teng tou nau mong lwen./
-mong yei ya nong mong dei. zhau kin ra mong lwen.
-:::
+In [[lore-tantsouclt#sorting-register|The Sorting and the Register]], one clerk lays down his brush and another takes it up. Four hundred years pass without a gap in the way station's register.
 
 ## Places and Dangers
 
