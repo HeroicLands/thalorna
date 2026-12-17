@@ -261,16 +261,6 @@ jobs:
             - name: Check vowel pairs
               run: npm run lint:vowel-pairs
 
-            - name: Checkout pinned preview contracts
-              if: ${{ !cancelled() }}
-              uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-              with:
-                  repository: HeroicLands/.github
-                  github-server-url: https://git.pupluppy.org
-                  ref: 8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
-                  path: trusted-preview-contracts
-                  persist-credentials: false
-
             # Heading outlines and land definitions of done, read from the notes.
             - name: Check note outlines
               if: ${{ !cancelled() }}
