@@ -77,7 +77,7 @@ At dawn, sweep the shrine, light the brazier and set out food for the ancestors.
 
 : First frost on the strait
 
-In your lord's hall you learn sword work, formal writing and how to fit a thought into a counted verse.
+In your lord's hall you learn sword work, formal writing and how to fit a thought into a [[lore-jenchaiclt#speech-the-blade-and-the-verse|counted verse]].
 
 ::: {.verse form=counted-verse lang=en work=jenchai-guide}
 First frost on the strait./
@@ -101,7 +101,7 @@ A commoner ordinarily has no granted name. War service can win one. At ten, ever
 
 For every ten parts of the village assessment, four go to whoever holds the village and six stay at home. The village also owes thirty days of labor each year on the castle, roads and fields. When a neighbor can no longer work, other households cover those days. If the harvest comes up short, the headman answers for everyone and the village carries the debt together.
 
-Most disputes stay with the headman and elders. A quarrel between villages, a case involving a retainer or a crime of blood goes to the lord's judge. A village that pays in full has the right to stay on its land. Outside these bonds live the [[lore-noutsou|nwitsou]]{lang="jurt"}, slaves and outcasts who have no such claim on a lord.
+Most disputes stay with the headman and elders. A quarrel between villages, a case involving a retainer or a crime of blood goes to the lord's judge. A village that pays in full has the right to stay on its land. Slaves and outcasts have no such claim on a lord. The island word for them is [nuzu]{lang="jurt"}. In the speech of the court you hear [[lore-noutsou|nwitsou]]{lang="tant"}.
 
 ### On either side of the shrine gate
 

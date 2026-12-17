@@ -48,7 +48,7 @@ For a full character, [make your person](#playing-a-charvad). For a quick answer
 ## At a Glance {#at-a-glance}
 
 Where
-: In the oak groves and wooded ravines of [[place-velanthrgn|Velanthia]]{lang="velt"}'s forest-steppe. Start at [[place-zhtvsh|Zhitavesh]]{lang="velt"} in the grain country or travel east to [[place-longbalks|The Long Balks]].
+: In the oak groves and wooded ravines of [[place-velanthrgn|Velanthia]]'s forest-steppe. Start at [[place-zhtvsh|Zhitavesh]]{lang="velt"} in the grain country or travel east to [[place-longbalks|The Long Balks]].
 
 Who decides
 : A calling is a debate. Each person speaks in turn from a separate tree. For a decision each person with at least five bodies can send one to an assembly. A person at four has no vote.
@@ -172,7 +172,7 @@ Where do new bodies come from?
 : Read about [[lore-charvadclt#rearing|rearing young]] and [[lore-charvadclt#the-weak|care for a person in need]].
 
 Who else lives here?
-: The [[doc-velanthiaadvguide|Velanthia]]{lang="velt"} Adventurer's Guide introduces the farmers, princes and monasteries.
+: The [[doc-velanthiaadvguide|Velanthia Adventurer's Guide]] introduces the farmers, princes and monasteries.
 
 **For the Game Master** · [[doc-charvadgm|Charvad]]{lang="velt"} (GM)
 

@@ -78,7 +78,7 @@ Work and pay
 : Grain and wool come from the eastern estates. Fishing, shipping and trade support the ports. Take [[lore-vylrncrncy|Vilérian Currency]].
 
 Speech and worship
-: Use [[skill-aelwthlng|Eilwìthi]] at home. Educated travelers may know [[skill-elvndrlng|Élavendri]]{lang="elav"} and use [[skill-vylarilng|Vilari]]{lang="vyl"} for lasting records. Temple worship and gifts at local stones can be part of the same day's duties.
+: Use [[skill-aelwthlng|Eilwìthi]]{lang="aelw"} at home. Educated travelers may know [[skill-elvndrlng|Élavendri]]{lang="elav"} and use [[skill-vylarilng|Vilari]]{lang="vyl"} for lasting records. Temple worship and gifts at local stones can be part of the same day's duties.
 
 ## Whose land do you work?
 
@@ -116,7 +116,7 @@ At dusk, if you have something to ask of the lake, leave bread at the four stone
 
 **Names.** Give the personal name first. A byname often tells you where a family comes from. The last three letters of [Drething]{lang="aelw"} mark kinship. Use a title before the name, as in "King [Aldrik]{lang="aelw"}," or address a stranger by office. See [[skill-aelwthlng#names|island names]] and the [[doc-titlelexcn|Title Lexicon]].
 
-**Saying it aloud.** Say [Eilwìth]{lang="aelw"} as AYL-with, with the vowel of sit and the last sound of both. See [[skill-aelwthlng#pronunciation|Eilwìthi sounds]] and [[doc-prnncthlrn|Pronouncing Thalorna]].
+**Saying it aloud.** Say [Eilwìth]{lang="aelw"} as AYL-with, with the vowel of sit and the last sound of both. See [[skill-aelwthlng#pronunciation|island sounds]] and [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 **At a common inn.** A meal costs 4–8 silver Bits, about a day's common wages. A bed costs 8–16 Bits. Eight Bits make one silver [Ardin]{lang="vyl"}. A gold [Solden]{lang="vyl"} buys 160 [Ardin]{lang="vyl"}.
 
@@ -126,7 +126,7 @@ At dusk, if you have something to ask of the lake, leave bread at the four stone
 
 **For a court hearing**, stay at [Reivònmuur]{lang="aelw"}. The Synod makes the laws and hears cases. [[being-velisndorrvl|Velisande Orravel]]{lang="aelw"} presides. In the west and southwest, the Republic of [[affiliation-repblcndrth|Ondareth]]{lang="aelw"} has a senate and sells public offices. Its first senator, [[being-harwingrymr|Harwin Greimor]]{lang="aelw"}, wants another term. For a meeting between the two realms, try [[place-veldareth|Veldareth]]{lang="aelw"}.
 
-**For the high valleys**, start at [[place-sunnerslade|Sunnersleid]]{lang="aelw"}, where the shelter of the [[place-ironfells|Aiòrnfells]]{lang="aelw"} lets grapes ripen for wine. [[place-caerwynd|Kaerwiind]]{lang="aelw"} watches the mountain approaches. In the [[place-vardainvalleys|Vardain]]{lang="aelw"} Valleys, the [[lore-vardain|Vardain]]{lang="aelw"} live under the protection of the [[lore-flkkhazar|khazár]]{lang="khaz"} Folk of [[place-vorgald|Vorgald]]{lang="aelw"}. [[being-davrimhssk|Davrim Hessek]]{lang="aelw"} speaks for the valleys at the weighing yard below the gate.
+**For the high valleys**, start at [[place-sunnerslade|Sunnersleid]]{lang="aelw"}, where the shelter of the [[place-ironfells|Aiòrnfells]]{lang="aelw"} lets grapes ripen for wine. [[place-caerwynd|Kaerwiind]]{lang="aelw"} watches the mountain approaches. In the [[place-vardainvalleys|mountain valleys]], the [[lore-vardain|Holdfolk]] live under the protection of the [[lore-flkkhazar|khazár]]{lang="khaz"} Folk of [[place-vorgald|Vorgald]]{lang="aelw"}. [[being-davrimhssk|Davrim Hessek]]{lang="aelw"} speaks for the valleys at the weighing yard below the gate.
 
 On the northern plain, the Jarldom of [[affiliation-jrldmstrmvld|Stormveld]]{lang="aelw"} relies on the labor of thralls, people held as property. The [Nordmen]{lang="varo"} took the plain sixty years ago. See the taking of [[lore-stormveldtkn|Stormveld]]{lang="aelw"} for the war that prompted the harbor inspections.
 
@@ -144,7 +144,7 @@ The **compulsory call** is the stop at [Reivònmuur]{lang="aelw"} on a mainland 
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-aelwythanclt' AND common
 ```
 
-See the [[lore-aelwythanclt#glossary|island glossary]], [[lore-vylarianclt#glossary|Vilérian coin names]], [[lore-nordheimnclt#glossary|northern titles]] and [[skill-aelwthlng#lexicon|Eilwìthi words and phrases]].
+See the [[lore-aelwythanclt#glossary|island glossary]], [[lore-vylarianclt#glossary|Vilérian coin names]], [[lore-nordheimnclt#glossary|northern titles]] and [[skill-aelwthlng#lexicon|the dictionary]].
 
 ## Read On {#read-on}
 

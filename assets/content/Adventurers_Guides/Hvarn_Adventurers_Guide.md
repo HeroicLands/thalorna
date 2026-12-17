@@ -32,7 +32,7 @@ The roll of the dead records where each body lay. A child who takes the dead man
 
 : One saying to an arm's length
 
-In the winter long house, children learn [[lore-ropesayings|The Sayings at the Rope]] as the adults grease it.
+In the winter long house a child learns [[lore-ropesayings|The Sayings at the Rope]] by greasing the rope hand over hand beside an adult.
 
 ::: {.verse form=sayings work=rope lang=en}
 What you did, say _I_./

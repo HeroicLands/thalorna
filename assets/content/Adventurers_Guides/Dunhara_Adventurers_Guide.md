@@ -94,7 +94,7 @@ A caravan brings a market. Exchange dates for iron and wool for salt. A guide ea
 
 Before moving a herd, a chieftain asks a wind-reader of the Storm Cults of [[affiliation-strmcltsbzhrms|bazhrámish]]{lang="dunh"} to read the sky. An apprentice learns from a lineage of practitioners. At [ghavulavad]{lang="dunh"}, [[being-firavdprsk|firavad paresak]]{lang="dunh"} knows the herbs and the rites his tribe relies on.
 
-At the height of storm season young warriors compete at wrestling, horsemanship and spear throwing. At the turns of the seasons the elders gather at the Stone of [[place-stoneofranaz|ranaz]]{lang="dunh"} to recognize people through whom they believe the storm god speaks. A recognized speaker can overrule a chieftain on a religious matter.
+At the height of storm season young warriors compete at wrestling, horsemanship and spear throwing. At the turns of the seasons the elders gather at the [[place-stoneofranaz|Stone of Ranaz]] to recognize people through whom they believe the storm god speaks. A recognized speaker can overrule a chieftain on a religious matter.
 
 The same hill shrine draws [[affiliation-wrrscrcldnhrtrbs|The Warrior's Circle]], acclaimed fighters from across the tribes. They renew the indigo of their armbands there. The Circle can ride against an outside enemy. It refuses to judge quarrels between tribes. For the reasons, read [[lore-circlrefusl|the two refusals]].
 

@@ -36,7 +36,7 @@ That habit matters on the quay too. A pilot knows how the water usually runs acr
 
 : The first account
 
-At Dry-Turn, before a child of the interior gets an account to keep, the eldest recites [[lore-whatwasgiven|The Account of What Was Given]].
+At Dry-Turn, before a child of the interior gets an account to keep, the eldest woman of the household recites [[lore-whatwasgiven|The Account of What Was Given]].
 
 ::: {.verse form=account work=first lang=en}
 This is not my account./

@@ -55,6 +55,6 @@ Roll a d10 for each stage in either direction. Roll again for each night ashore.
 
 **Flooded temple.** A salvage crew sends a woman ashore with iron to buy a guide. [[being-siniluwala|sini luwala]]{lang="ekpe"} wants her turned away without a fight. In [[scenario-whlsdrwnzgrt|Hands That Never Stop Turning]], withered hands turn bronze prayer wheels as the water rises.
 
-**Interior.** Begin [[scenario-hshcrclslnt|The Hush at the Heart of the Wood]] at the rim of [[place-slntclrng|The Silent Clearing]]. For the wider consequences of changing river levels see Where the [[doc-zumeleshgm|zumelesh]]{lang="khel"} Rises (GM).
+**Interior.** Begin [[scenario-hshcrclslnt|The Hush at the Heart of the Wood]] at the rim of [[place-slntclrng|The Silent Clearing]]. Follow [[doc-zumeleshgm|the Old River from the forest to the delta]] to see how a change in the water level affects the farms downstream.
 
 **At the edges.** [[being-danokirola|dano kirola]]{lang="ekpe"} needs a messenger for a headman whose cattle are on the forest edge. [[being-sepobalola|sepo balola]]{lang="ekpe"} needs a rider to learn why iron from the [sengala]{lang="nyal"} post is late.

@@ -12,7 +12,7 @@ data: {packFolder: adventurersguides, culture: byzarianclt}
 
 ## A first session on the road {#first-session}
 
-Start with The [[scenario-vldrscrvn|Valdris]]{lang="biza"} Caravan. An old teamster returns to the road where a house lost a shipment three weeks ago. The house must give an arbitrator an account in ten days. Ask which character knows the driver and who has worked for the house. Do they go first to the road or to the people who sealed the papers?
+Start with [[scenario-vldrscrvn|the eight missing wagons]]. An old teamster returns to the road where a merchant house lost its caravan three weeks ago. The house must give an arbitrator an account in ten days. Ask which character knows the driver and who has worked for the house. Do they go first to the road or to the people who sealed the papers?
 
 Use [[lore-byzarianclt#arbitration-instead-of-feud|the rules of arbitration]]. Let the scribe read both copies aloud and ask each side to name the clause it relies on. The guilds enforce the award. A party considering private revenge risks suspended charters and void contracts.
 

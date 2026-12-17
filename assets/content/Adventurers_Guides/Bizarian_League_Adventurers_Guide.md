@@ -164,7 +164,7 @@ The five cities pay together to guard three frontier districts called marches. E
 
 **East.** The [[place-eastrnmrch|Eastern March]] descends from [Argirteikhos]{lang="biza"} toward the [[place-khzryndsrtrgn|Khazrin Desert]]. Snow closes the passes from late autumn to spring. Raiders threaten supply wagons. Keep to the paved pass road with forts a day's march apart. Refill at the foothill springs before leaving for the oases. The monks of the [[place-eastgatehse|House of the East Gate]] keep the crossing records and speak with the peoples beyond.
 
-**North.** From [Krusteikhos]{lang="biza"} follow the grain wagons through the [[place-northrnmrch|Northern March]] toward [[place-velanthrgn|Velanthia]]{lang="velt"}. Wagons come south from late summer until snow closes the pass. For horses, take the drove road farther east.
+**North.** From [Krusteikhos]{lang="biza"} follow the grain wagons through the [[place-northrnmrch|Northern March]] toward [[place-velanthrgn|Velanthia]]. Wagons come south from late summer until snow closes the pass. For horses, take the drove road farther east.
 
 **South.** Village councils hold the [[place-southrnmrch|Southern March]] in common. From [Karvashion]{lang="biza"} follow the wells and customs posts toward [[place-dunharargn|dunhara]]{lang="dunh"}. Beyond the border of the Kingdom of [[affiliation-kngdmmrdd|amradad]]{lang="dunh"}, drovers reach [[place-shorvakhend|shorvakhend]]{lang="dunh"} in an hour on horseback.
 
