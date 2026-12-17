@@ -32,18 +32,30 @@ The boy knows who owns the water. He has just found out who can keep him from it
 
 The [[place-sthmrchsrgn|South Marches]] lie south of the last irrigation canals of [[affiliation-mtrrchybth|the Matriarchy of Bethua]]. There is no river. The wells along the caravan road stand about a day apart. If the riders turn you away at dusk, how much water do you have left for tomorrow?
 
+In [[lore-guestprice|The Guest-Price]], herders of the [[affiliation-talumengtrb|Tálumeng]]{lang="okha"} in neighboring [Okharis]{lang="okha"} tell their children how a woman met an army at the gate with a bowl of soured milk.
+
+: The words at the fold gate
+
+::: {.verse form=telling lang=en work=fold-gate}
+Drink. You are inside the giving.
+:::
+
+::: {.verse form=telling lang=okha work=fold-gate}
+uzhelom‼ ndem thumom mbo zharu.
+:::
+
 ## A Character from Here {#a-character-from-here}
 
 Choose a beginning or roll a d4.
 
-| d4  | Your place on the road                                                                             | Your choice                                                                                |
-| --- | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| 1   | You tend goats at [[place-thumbelcamp\|Thumbel Camp]]. You know which animals your aunt can spare. | She wants to keep a good doe out of the tribute herd. Which one do you offer in its place? |
-| 2   | You ride escort for hire. Your father puts your pay into the family herd.                          | Your cousin offers you a season with a free company. What would make you go?               |
-| 3   | You keep the milk for your household. Your sister taught you how much a flock needs to drink.      | Do you move the tents with her or stay by the well with the older folk?                    |
-| 4   | You came south with a Bethuan grain caravan. Your employer trusts you to bargain for water.        | How much grain would you give up for an escort as well?                                    |
+| d4  | Your place on the road                                                                                          | Your choice                                                                                |
+| --- | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| 1   | You tend goats at [[place-thumbelcamp\|Thumbel]]{lang="okha"} Camp. You know which animals your aunt can spare. | She wants to keep a good doe out of the tribute herd. Which one do you offer in its place? |
+| 2   | You ride escort for hire. Your father puts your pay into the family herd.                                       | Your cousin offers you a season with a free company. What would make you go?               |
+| 3   | You keep the milk for your household. Your sister taught you how much a flock needs to drink.                   | Do you move the tents with her or stay by the well with the older folk?                    |
+| 4   | You came south with a Bethuan grain caravan. Your employer trusts you to bargain for water.                     | How much grain would you give up for an escort as well?                                    |
 
-For family and work, compare [[affiliation-dorumbetribe|the Dorumbe Tribe]] and [[affiliation-hasembetribe|the Hasembe Tribe]]. Jump to [the words for water](#before-you-go) or [the camps and people](#everything-in-sthmrchsrgn).
+For family and work, compare the [[affiliation-dorumbetribe|Dorumbe]]{lang="okha"} and [[affiliation-hasembetribe|Hasembe]]{lang="okha"} tribes. Jump to [the words for water](#before-you-go) or [the camps and people](#everything-in-sthmrchsrgn).
 
 ## At a Glance {#at-a-glance}
 
@@ -51,20 +63,20 @@ Where
 : In [[place-xerathia|Zerathia]], between Bethua and the [[place-cntrlrnfrsts|Central Rainforests]]. Scrub and thorn cover the dry ground. Look for grass along the seasonal streams.
 
 People
-: About 60,000 people live in the Marches. The Dorumbe graze the west beneath the highland spurs. The Hasembe graze the east toward [[place-aukhelathrgq|Au'Khelathu]].
+: About 60,000 people live in the Marches. The [Dorumbe]{lang="okha"} graze the west beneath the highland spurs. The [Hasembe]{lang="okha"} graze the east toward [[place-aukhelathrgq|Au'Khelathu]]{lang="khel"}.
 
 Authority
-: A headman and clan elders lead each tribe. At [[place-dorumbecamp|Dorumbe Camp]] ask the [[being-wellselder|Elder of the Wells]] which clan waters first. At [[place-hasembecamp|Hasembe Camp]] ask the Hirer of Riders for an escort.
+: A headman and clan elders lead each tribe. At [[place-dorumbecamp|Dorumbe]]{lang="okha"} Camp ask the [[being-wellselder|Elder of the Wells]] which clan waters first. At [[place-hasembecamp|Hasembe]]{lang="okha"} Camp ask the Hirer of Riders for an escort.
 
 Livelihood
 : Families keep sheep, goats and small horses. The eastbound caravans carry grain and cloth. Gold, turquoise and copper come west.
 
 Speech
-: The clans speak a local form of [[skill-okharclng|Okharik]]. Their kin live across the dry country in [[place-okharisrgn|Okharis]].
+: The clans speak a local form of [[skill-okharclng|Okharik]]. Their kin live across the dry country in [[place-okharisrgn|Okharis]]{lang="okha"}.
 
 ## What You Meet First
 
-A herder can introduce himself by naming his well before he gives his own name. You might ride to the same water twice in a year and hardly recognize the camp. At Dorumbe Camp the well and rock cistern are there in every season. In the dry months about fifteen hundred people live around them. After the rains only a few hundred stay. The other families pack their black goat-hair tents and follow the grass south.
+A herder can introduce himself by naming his well before he gives his own name. You might ride to the same water twice in a year and hardly recognize the camp. At [Dorumbe]{lang="okha"} Camp the well and rock cistern are there in every season. In the dry months about fifteen hundred people live around them. After the rains only a few hundred stay. The other families pack their black goat-hair tents and follow the grass south.
 
 What if you own no goats? You can keep another household's animals for a share of the milk and the young. The head of the household speaks for you. If you have a herd of your own, the right to water it at your clan's wells goes with the job of speaking for everyone in your tents.
 
@@ -72,35 +84,35 @@ The men lead the clans. A son inherits stock, grazing and rights to water from h
 
 ### What the tribute buys
 
-The clans drive stock north to Bethua's frontier posts. In exchange they can graze their herds along the edge of the irrigated fields in the dry season. The **Hégissa**, the Bethuan official in charge of the southern cantons, takes delivery. Her authority stops at the last canal.
+The clans drive stock north to Bethua's frontier posts. In exchange they can graze their herds along the edge of the irrigated fields in the dry season. The Hégissa, the Bethuan official in charge of the southern cantons, takes delivery. Her authority stops at the last canal.
 
-[[being-mbareloddrmb|Mbarelo of the Dorumbe]] speaks for the western clans at the posts. His people also take the Hasembe share north. This year the rains fell short and the tribute is late. To a herder in the west, getting those animals safely to the posts matters more than a season's pay.
+[[being-mbareloddrmb|Mbarelo]]{lang="okha"} of the [Dorumbe]{lang="okha"} speaks for the western clans at the posts. His people also take the [Hasembe]{lang="okha"} share north. This year the rains fell short and the tribute is late. To a herder in the west, getting those animals safely to the posts matters more than a season's pay.
 
-At the eastern wells, [[being-khandoruhsmb|Khandoru of the Hasembe]] needs riders. The hiring tent finds work for men of both tribes. Now the Dorumbe need their horsemen home for the autumn drive. A caravan that can't hire an escort here has to bargain with the company at the next fort.
+At the eastern wells, [[being-khandoruhsmb|Khandoru]]{lang="okha"} of the [Hasembe]{lang="okha"} needs riders. The hiring tent finds work for men of both tribes. Now the [Dorumbe]{lang="okha"} need their horsemen home for the autumn drive. A caravan that can't hire an escort here has to bargain with the company at the next fort.
 
 ## Before You Go {#before-you-go}
 
 **At the well.** Greet the people first. Ask leave before you let a beast drink. If you receive a bowl of cold soured milk, drink it. Getting water for your animals gives you no claim to supper or shelter. Ask your host about both before you unpack.
 
-| Occasion                | Say                              | Meaning                       |
-| ----------------------- | -------------------------------- | ----------------------------- |
-| Greeting                | _Okharé, ne thalé_               | Greetings, one of our people. |
-| The host invites you in | _Mbekom mbo_                     | Come inside.                  |
-| Asking for water        | _Ngem zhepimom, zharurom uzhoru_ | Please give water.            |
-| Giving thanks           | _Ngem zharom ndem_               | Thank you.                    |
-| Answering thanks        | _Mbenem beloru_                  | Gladly.                       |
+| Occasion                | Say                                           | Meaning                       |
+| ----------------------- | --------------------------------------------- | ----------------------------- |
+| Greeting                | [Okharé, ne thalé]{lang="okha"}               | Greetings, one of our people. |
+| The host invites you in | [Mbekom mbo]{lang="okha"}                     | Come inside.                  |
+| Asking for water        | [Ngem zhepimom, zharurom uzhoru]{lang="okha"} | Please give water.            |
+| Giving thanks           | [Ngem zharom ndem]{lang="okha"}               | Thank you.                    |
+| Answering thanks        | [Mbenem beloru]{lang="okha"}                  | Gladly.                       |
 
-**Names.** Use Headman Khandoru when you meet him. Say Dorumbe _doh-ROOM-beh_ and Hasembe _hah-SEHM-beh_. See [[doc-titlelexcn|the Title Lexicon]] and [[doc-prnncthlrn|Pronouncing Thalorna]].
+**Names.** Use Headman [Khandoru]{lang="okha"} when you meet him. Say [Dorumbe]{lang="okha"} (doh-ROOM-beh) and [Hasembe]{lang="okha"} (hah-SEHM-beh). See [[doc-titlelexcn|the Title Lexicon]] and [[doc-prnncthlrn|Pronouncing Thalorna]].
 
-**Paying your way.** A toll can take coin, stock or even water. Ask what the price covers. At Hasembe Camp you can water your beasts, buy a skin for the next stage and hire riders. Settle the escort price over milk in the largest tent beside the horse lines.
+**Paying your way.** A toll can take coin, stock or even water. Ask what the price covers. At [Hasembe]{lang="okha"} Camp you can water your beasts, buy a skin for the next stage and hire riders. Settle the escort price over milk in the largest tent beside the horse lines.
 
 ## Where to Go
 
 **Crossing from Bethua?** Follow [[place-marchesroad|the Marches Road]] east. Allow about twenty days with a good guide. The track follows the grass. Carry grain for the beasts and enough water for a dry stretch. Ask which well gave water this season before you set out.
 
-**Looking for a family?** Turn off the road near the western spurs for Dorumbe Camp. The elders sit beside the well. For a smaller camp try Thumbel, where the clan pens its animals beside a cistern before the drive. There is no market there. Stay on the road for the hiring tents of Hasembe Camp.
+**Looking for a family?** Turn off the road near the western spurs for [Dorumbe]{lang="okha"} Camp. The elders sit beside the well. For a smaller camp try [Thumbel]{lang="okha"}, where the clan pens its animals beside a cistern before the drive. There is no market there. Stay on the road for the hiring tents of [Hasembe]{lang="okha"} Camp.
 
-**Following the old tribute road?** The [[place-khuqetzalu|Khuqet-Zalu]] forts continue west toward the temple cities of Okharis. At each stop the Khelathi builders enclosed a well and a cistern with mud-brick walls. You can still see the inscriptions at the stops. Ask who occupies the fort before you approach to copy one.
+**Following the old tribute road?** The [[place-khuqetzalu|Khuqet-Zalu]]{lang="khel"} forts continue west toward the temple cities of [Okharis]{lang="okha"}. At each stop the [Khelathi]{lang="khel"} builders enclosed a well and a cistern with mud-brick walls. You can still see the inscriptions at the stops. Ask who occupies the fort before you approach to copy one.
 
 ## Who to Fear
 
@@ -119,7 +131,7 @@ For the wider customs of their kin, see the [[lore-okharinclt#glossary|Okharik g
 ## Read On {#read-on}
 
 What matters to a herding family?
-: Compare [[lore-okharinclt|Okharik households]] and [[lore-guestprice|the story told when children first carry milk to a guest]].
+: See [[lore-okharinclt|Okharik households]] for the obligations a family takes on when it offers milk to a guest.
 
 Why do the forts run west?
 : [[lore-templetrib|The Tribute of the Temple-Cities]] tells why an empire dug wells across the dry country.
@@ -281,6 +293,6 @@ ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
 
 ### People and companies {#sthmrchsrgn-people}
 
-At the western wells find [[being-mbareloddrmb|Mbarelo]], the [[being-wellselder|Elder of the Wells]], the [[being-tributebrer|Tribute-Bearer]] and a [[being-dorumbrider|Dorumbe Rider]]. At Thumbel meet the [[being-thumbelhead|Clan Head]] and [[being-thumbelboy|Herder Boy]]. In the east find [[being-khandoruhsmb|Khandoru]] and a [[being-hiredmarchr|Hired Marcher Rider]].
+At the western wells find [[being-mbareloddrmb|Mbarelo]]{lang="okha"}, the [[being-wellselder|Elder of the Wells]], the [[being-tributebrer|Tribute-Bearer]] and a [[being-dorumbrider|Dorumbe Rider]]. At [Thumbel]{lang="okha"} meet the [[being-thumbelhead|Clan Head]] and [[being-thumbelboy|Herder Boy]]. In the east find [[being-khandoruhsmb|Khandoru]]{lang="okha"} and a [[being-hiredmarchr|Hired Marcher Rider]].
 
 Among the [[affiliation-frcmpnssthmrchs|Free Companies]], see [[affiliation-jcklsthmrchs|the Jackals]], [[being-argyrirjckl|Argirira]], the [[being-jcklieutent|Lieutenant of the Jackals]] and a [[being-houslessftr|Houseless Fighter]].

@@ -34,15 +34,21 @@ data: {packFolder: adventurersguides, culture: talimariclt}
 
 _From [[place-vylarismths|the Mouths]] and [[skill-talimarilng#greetings|the welcome of the water]]._
 
-The pilot has to be in sight. She swims ahead of the boat or rides its bow wave. You have to recognize her warning and turn the rudder in time. Shout as loud as you like. **A Talimari has no voice.**
+The pilot has to be in sight. She swims ahead of the boat or rides its bow wave. You have to recognize her warning and turn the rudder in time. Shout as loud as you like. **A [Talimari]{lang="valt"} has no voice.**
 
-Underwater, [[lore-flktalimari|Talimari]] talk with color and pattern on their skin as well as movements of the arms and body. In dark water the skin gives off a faint light. When a pilot matches the stone behind her to hide, she gives up half her language. She can still say "stop" with her arms. You can learn to say it back.
+Underwater, [[lore-flktalimari|Talimari]]{lang="valt"} talk with color and pattern on their skin as well as movements of the arms and body. In dark water the skin gives off a faint light. When a pilot matches the stone behind her to hide, she gives up half her language. She can still say "stop" with her arms. You can learn to say it back.
 
-You can meet her at [[place-aelissium|Elissara]], where the [[place-vylarisrvr|River Vilaris]] meets the [[place-vylarianse|Vilérian Sea]]. The mix of salt water and fresh makes the harbor an ideal nursery. Every Talimari hatches in water like this, even one who spends the rest of life in a mountain lake.
+You can meet her at [[place-aelissium|Elissara]]{lang="vyl"}, where the [[place-vylarisrvr|River Vilaris]] meets the [[place-vylarianse|Vilérian Sea]]. The mix of salt water and fresh makes the harbor an ideal nursery. Every [Talimari]{lang="valt"} hatches in water like this, even one who spends the rest of life in a mountain lake.
+
+### A name like the ebb tide
+
+On the quay one pilot answers to [Fureleni]{.name data-type="being/npc" lang="valt"}, from [furelu]{lang="valt"}, the shore. To her band [[lore-talimariclt#names|her name]] looks like the tide running out. The pattern of her own name moves inside the pattern of her band.
+
+Even the word [Talimari]{lang="valt"} comes from the people on the quay. In [[skill-valtarlng|Valtari]]{lang="valt"}, [talimu]{lang="valt"} means the sea. [Talimari]{lang="valt"} means the sea's crew.
 
 ## A Character from Here {#a-character-from-here}
 
-Choose a beginning or roll a d4. The first two are Talimari. The others meet them from shore or ship.
+Choose a beginning or roll a d4. The first two are [Talimari]{lang="valt"}. The others meet them from shore or ship.
 
 | d4  | Who are you?                                                                                                              | What do you choose?                                                             |
 | --- | ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
@@ -62,17 +68,17 @@ Family and authority
 : A band of twelve to forty people travels together. The adults decide matters in council. The elder who knows the route best usually has the most influence. No band speaks for another.
 
 Where to meet
-: Hire a pilot on the wet steps below Elissara's [Sea Gate]{.name data-type="place/structure"}. In a fishing village look for a slate at the water's edge.
+: Hire a pilot on the wet steps below [Elissara]{lang="vyl"}'s [Sea Gate]{.name data-type="place/structure"}. In a fishing village look for a slate at the water's edge.
 
 Work and trade
 : Bands tend shellfish beds, set traps, salvage wrecks and guide ships. They trade pearls, sponges, fish and their services for the work of human forges and kilns.
 
 Speech
-: [[skill-talimarilng|Talimari Pattern-Speech]] varies from band to band. The simpler movement-speech works for directions, warnings and a bargain over eels.
+: [[skill-talimarilng|Pattern-Speech]] varies from band to band. The simpler movement-speech works for directions, warnings and a bargain over eels.
 
 ## Meeting Them at the Waterline
 
-If you play a Talimari, hold out three arm tips to thread a needle. You have eight working arms and two long ones for reaching. Your two eyes are at the base of a soft body called a mantle. From its tip to the ends of the long arms you measure about seven feet.
+If you play a [Talimari]{lang="valt"}, hold out three arm tips to thread a needle. You have eight working arms and two long ones for reaching. Your two eyes are at the base of a soft body called a mantle. From its tip to the ends of the long arms you measure about seven feet.
 
 You breathe through gills underwater. With wet skin you can breathe air for hours. You can outrun a human across a beach, but an afternoon on hot dry stone can make you sick. On a long crossing between waters you travel at dusk in a wet sling between two [[being-prtgcrb|Portage Crabs]].
 
@@ -92,25 +98,25 @@ Spring brings the lake families downstream. For the first time in a year you can
 
 At the gathering the adults decide who bears a brood. Sometimes a woman asks. Sometimes her band asks her. **She can refuse. If she does, nobody asks her again.** A mother guards the eggs with her body and dies when they hatch. The band honors her as one of its dead while she is still alive.
 
-Each family can visit the bearing-stone where the band cuts a mark for every mother it loses here. What the marks mean to the dead is a matter the bands keep to themselves.
+A band keeps its [[lore-talimariclt#gathering|bearing-stone]] in the shallows. Each mark cut into the rock stands for a mother who died here. A band's oldest stone is its oldest record. The band returns to it each spring.
 
 Fathers and elders tend the hatchlings in the shallows for a year. At the next gathering the families take the yearlings with them. Where you grow up matters. A lake child can swim in the open sea but tires quickly there. An ocean child has the same trouble upriver.
 
 ## Lake, River and Sea
 
-**Going home to a lake?** In summer the lake families take last spring's young upriver past the weirs and mill dams. A [[being-rvrhlr|River Hauler]] can tow a reed raft against the current. On [[place-eilwith|Eilwìth]], follow the char and eels around [[place-eilissa|Lake Eilìssa]]. Look for traps where the streams run in.
+**Going home to a lake?** In summer the lake families take last spring's young upriver past the weirs and mill dams. A [[being-rvrhlr|River Hauler]] can tow a reed raft against the current. On [[place-eilwith|Eilwìth]]{lang="aelw"}, follow the char and eels around Lake [[place-eilissa|Eilìssa]]{lang="aelw"}. Look for traps where the streams run in.
 
 **Sending goods or news?** River bands carry goods between the lake and sea for a toll. For a short message tie a count, a mark and a direction into a cord. A [[being-crddrtr|Cord Darter]] takes it home to the band that raised it. For a reply you need a second animal raised by your own family.
 
-**Heading offshore?** Ocean bands follow the shoals. Around [[place-klhrcntnnt|Kalihara]] ask a pilot where the reef channels run this year. Far out at sea look for the canoes of the [[lore-seloweclt|Selowe]]. For a great gathering on the southern shore of the Vilérian Sea, visit the [[affiliation-deltaselatu|Delta Selatu]] in spring.
+**Heading offshore?** Ocean bands follow the shoals. Around [[place-klhrcntnnt|Kalihara]]{lang="kali"} ask a pilot where the reef channels run this year. Far out at sea look for the canoes of the [[lore-seloweclt|Selowe]]{lang="selw"}. For a great gathering on the southern shore of the Vilérian Sea, visit the Delta [[affiliation-deltaselatu|Selatu]]{lang="khel"} in spring.
 
 ## Before You Go {#before-you-go}
 
 **Answering a welcome.** Most bands on the Vilérian Sea send a wash of color down all ten arms. The color varies. Lay a hand flat on the water until the two white flickers at the tips of the long arms finish. Your hosts share the water with you while you're in it.
 
-**Names.** A **reader** interprets for one band or a few. Wait for the reader to introduce you. A personal name is a pattern within the band's own pattern. Ask for the trade name you can say aloud. The quay calls one pilot [Fureleni]{.name data-type="being/npc"}, from _furelu_, the shore. Her band knows her by a pattern like the ebb tide.
+**Names.** A **reader** interprets for one band or a few. Wait for the reader to introduce you. A personal name is a pattern within the band's own pattern. Ask for the trade name you can say aloud. If you hear the name [Fureleni]{lang="valt"} on the quay, you still need someone to show you the pattern to look for.
 
-Say Talimari _tah-lee-MAH-ree_ and Fureleni _foo-reh-LEH-nee_. See [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]] for the people you meet ashore.
+Say [Talimari]{lang="valt"} (tah-lee-MAH-ree) and [Fureleni]{lang="valt"} (foo-reh-LEH-nee). See [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]] for the people you meet ashore.
 
 **Trading.** In a village, scratch your offer on the shared slate. Its marks cover goods, numbers, days and common warnings. For a difficult bargain hire a reader who knows this band. Even good readers miss fine distinctions. Avoid carrying messages about one band to another.
 
@@ -124,13 +130,13 @@ Say Talimari _tah-lee-MAH-ree_ and Fureleni _foo-reh-LEH-nee_. See [[doc-prnncth
 
 Some children grow to ten feet and develop hooked claws along their arms. These [[being-talimariwar|warriors]] choose how their band fights. Some leave to form war bands or hire out as harbor guards.
 
-In open water, sailors tell of arms as thick as a mast. The [[being-talimarignt|Talimari Giant]] is a ten-armed animal without speech. The eight-armed [[being-gntoctps|Giant Octopus]] keeps to a den in a deep channel. Sailors sometimes blame a band for a ship lost to a giant. Whether any band can direct one remains an open question.
+In open water, sailors tell of arms as thick as a mast. The [[being-talimarignt|Talimari]]{lang="valt"} Giant is a ten-armed animal without speech. The eight-armed [[being-gntoctps|Giant Octopus]] keeps to a den in a deep channel. Sailors sometimes blame a band for a ship lost to a giant. Whether any band can direct one remains an open question.
 
 ## Not of One Mind
 
 A pilot family can earn some of the best steel in the water. Some bands refuse human metal altogether. Think of the quarrel when a family comes home with good knives in exchange for its rights at a river mouth. Where can the children of that family go to bear their own young?
 
-At Elissara the dredge lies idle forty days each spring. The charter calls it the eel close season. Merchants pay by the day for berths the dredge could deepen. The band has sent word through its reader that it is watching the dredge.
+At [Elissara]{lang="vyl"} the dredge lies idle forty days each spring. The charter calls it the eel close season. Merchants pay by the day for berths the dredge could deepen. The band has sent word through its reader that it is watching the dredge.
 
 ## Glossary {#glossary}
 
@@ -140,12 +146,12 @@ A **slate** is a shared board or stone for trading. A **bearing-stone** records 
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-talimariclt' AND common
 ```
 
-See the [[lore-talimariclt#glossary|cultural glossary]] and [[skill-talimarilng#movement-speech|the guide to arm signals]]. For spoken harbor words use the [[skill-valtarlng#dictionary|Valtari dictionary]].
+See the [[lore-talimariclt#glossary|cultural glossary]] and [[skill-talimarilng#movement-speech|the guide to arm signals]]. For spoken harbor words use the [[skill-valtarlng#dictionary|Valtari]]{lang="valt"} dictionary.
 
 ## Read On {#read-on}
 
 What can I say without a reader?
-: Try [[skill-talimarilng#greetings|the greeting]] and [[skill-talimarilng#names|the pattern of a name]]. [[skill-valtarlng|Valtari]] gives you the dock language behind the trade names.
+: Try [[skill-talimarilng#greetings|the greeting]] and [[skill-talimarilng#names|the pattern of a name]]. [[skill-valtarlng|Valtari]]{lang="valt"} gives you the dock language behind the trade names.
 
 What changes between spring and summer?
 : Follow [[lore-talimariclt#gathering|a family through the gathering]] and [[lore-talimariclt#law|the customs that protect guests]].
@@ -155,16 +161,16 @@ What can I do ashore?
 
 **For the Game Master** · [[doc-thlgmdesk|Game Master Portal]]
 
-## The Talimari and Their Waters {#everything-talimari}
+## The [Talimari]{lang="valt"} and Their Waters {#everything-talimari}
 
 Families and pilots
-: [[lore-talimariclt|Talimari bands]], [[lore-flktalimari|Talimari Folk]], [[being-talimari|Talimari]] and [[being-talimariwar|Talimari Warrior]]. For the pilots' home see [[place-vylarismths|the Mouths]] and [[place-aelissium|Elissara]].
+: See [[lore-talimariclt|life in a band]], [[lore-flktalimari|the people of the water]], the [[being-talimari|Talimari]]{lang="valt"} and the [[being-talimariwar|warrior]]. For the pilots' home see [[place-vylarismths|the Mouths]] and [[place-aelissium|Elissara]]{lang="vyl"}.
 
 Fresh water and salt
-: Find [[place-eilissa|Lake Eilìssa]], the [[place-vylarisrvr|River Vilaris]], the [[affiliation-deltaselatu|Delta Selatu]], [[place-klhrcntnnt|Kalihara]] and the [[lore-seloweclt|Selowe]].
+: Find Lake [[place-eilissa|Eilìssa]]{lang="aelw"}, the [[place-vylarisrvr|River Vilaris]], the Delta [[affiliation-deltaselatu|Selatu]]{lang="khel"}, [[place-klhrcntnnt|Kalihara]]{lang="kali"} and the [[lore-seloweclt|Selowe]]{lang="selw"}.
 
 Animals on the move
-: [[lore-tlmrrounds|Talimari Rounds and Transport]] covers the [[being-hlray|Haul Ray]], [[being-rvrhlr|River Hauler]], [[being-prtgcrb|Portage Crab]], [[being-searnr|Sea Runner]] and [[being-crddrtr|Cord Darter]].
+: The guide to [[lore-tlmrrounds|rounds and transport]] covers the [[being-hlray|Haul Ray]], [[being-rvrhlr|River Hauler]], [[being-prtgcrb|Portage Crab]], [[being-searnr|Sea Runner]] and [[being-crddrtr|Cord Darter]].
 
 Animals on the grounds
-: [[lore-tlmrgrnds|Talimari Tended Grounds]] covers the [[being-wrdeel|Ward Eel]], [[being-shldrvr|Shoal Driver]], [[being-bdbrr|Bed Borer]] and [[being-sknlmpry|Skin Lamprey]]. Offshore see the [[being-talimarignt|Talimari Giant]].
+: The guide to [[lore-tlmrgrnds|tended grounds]] covers the [[being-wrdeel|Ward Eel]], [[being-shldrvr|Shoal Driver]], [[being-bdbrr|Bed Borer]] and [[being-sknlmpry|Skin Lamprey]]. Offshore see the [[being-talimarignt|Talimari]]{lang="valt"} Giant.
