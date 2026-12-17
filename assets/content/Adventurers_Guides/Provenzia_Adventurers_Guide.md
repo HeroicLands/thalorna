@@ -3,93 +3,166 @@ shortcode: provenziaadvguide
 name: {full: Provénzia Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to Provénzia, with its cities and patrons, its blood-fields and its frontier, and the ways a campaign begins there.
+description: "Making a morning call in Provénzia, finding a patron, crossing the Tarvénian frontier and recognizing the five kinds of blood-field."
 tags: []
 data: {packFolder: adventurersguides, culture: provenzianclt}
 ---
 
-Provénzia Adventurer's Guide opens at the harbor:
-
-> The ship comes into [[place-valarencity|Válaren]] in the full heat of the afternoon, and the light off the harbor is so white that you squint at the city through your fingers. White stone rises from the water in tiers, every gallery shuttered in green or blue against the sun, and the breeze off the [[place-vylarianse|Vilérian Sea]] carries tar, hot dust and the sweetness of fruit going soft in the sun. The quay is loud. Porters argue the weight of a crate in quick, rising voices that sound like a quarrel and end in laughter; a boy runs past with a basket of peaches packed in straw, each one wrapped in its own leaf; a glassblower's runner carries a rack of green goblets on his head and calls a running string of compliments to anyone who steps out of his way. A merchant in a doublet slashed with saffron silk reads a letter under an awning while a clerk at his elbow fans him with a ledger.
+> The painter had finished the portrait in time for the morning call. He brought it down the steps himself, wrapped in the best of his two shirts.
 >
-> A young woman in sea-blue linen threads the crowd toward you, a fan of carved bone in one hand and a folded paper sealed in red wax in the other. She looks you over from boots to hat, takes in the salt stains, and smiles as if you had arrived in velvet. "_Brave jhorne genthe korthe. que la preja soie talv vei_," she says, quick and musical: good day, noble companion, may peace be with you. "I am Nálira, of Válaren, in the service of the [[affiliation-hsekorisvar|Kórisvars]] of [[place-lizela|Lizela]]." She lays the sealed paper in your hand with a little bow and waits, fan still, to see whether you will open it in front of her.
+> At the door he found a queue halfway across the square. He knew the front of it well enough. There were the two advocates and the man who had built the fountain and a great many people who had done nothing that he knew of.
+>
+> At the back stood his apprentice.
+>
+> “I sent you for the blue.”
+>
+> “I know,” she said. “He sent for me.”
+>
+> A boy came out of the house with a little paper twist in his hand. He gave it to the girl. She opened one corner. In the morning sun the blue looked almost black.
+>
+> “He wants me to do his daughters.”
+>
+> The painter took the parcel to judge the weight. Enough for three dresses at least, and the youngest had always wanted a horse.
+>
+> He went to take his usual place by the fountain. Then he thought better of it. He came back and stood behind her.
 
-[[place-provenzrgn|Provénzia]] is the rich, clever southwest of [[place-aureldirgn|Aureldia]], a country of marble cities, vineyards and learning between the warm Vilérian Sea and the cold ocean. Half of its stone was inherited from the [[affiliation-vylarinmpr|Vilérian Empire]] and half was built since out of trade money. The [[affiliation-kngdmprvnz|Kingdom of Provénzia]] has a king, a [[affiliation-councilpeers|Council of Peers]] and chartered cities, and the cities matter most: a Provénzian names his city before his family and treats the man forty miles up the coast as a foreigner with a funny accent.
+_From [[lore-provenzianclt|Provénzian patronage]] and [[lore-courtlylove|the courtly code]]._
 
-**The one thing to understand first: in Provénzia, nobody stands alone.** A patron gives money, protection, introductions and the use of his name; a client gives attendance, loyalty, votes and the visible fact of one more person in the patron's train. A person with no patron is unattached, and that word describes a danger. Arrive with a patron's letter and doors open. Arrive without one and you are charming for an evening.
+The girl has a patron now. Every morning she can stand at his door among the people who depend on him. He can put work, money and introductions her way. When he crosses the square, her presence beside him shows the city how much support he commands.
 
-## What You Meet First
+Here in [[place-provenzrgn|Provénzia]], on the warm southern shore of Aureldia, you can be a client and a patron at the same time. **When their interests clash, your household comes first, then your patron, your city and your own clients.** Ask the painter what he owes the girl.
 
-Manners here are ornate, indirect and fast. A compliment is a coin of exchange, a direct refusal is a discourtesy, and an exact and cutting thing can be said inside the ornament where another Provénzian hears it perfectly. A great house says no by not answering, and the women of the salt pans put that to the sea in [[lore-saltpansongs|The Songs of the Salt Pans]]: [You do not answer, sea, which is how a great one refuses.]{.verse} The code of [[lore-courtlylove|courtly love]] governs far more than romance: it is how patronage is negotiated without either side saying the ugly part aloud. Dress, table and house are the public record of a family's standing, and a family that lets them slip is known to be in trouble before anyone has seen its books.
+## A Character from Here {#a-character-from-here}
 
-Learning is prized, and rhetoric above all. The three academies of [[place-aureliane|Aurelane]] teach the kingdom's learning: the [[affiliation-acadrhetrc|Academy of Philosophy and Rhetoric]], the [[affiliation-acadlaw|Academy of Law]] beside the high courts, and the [[affiliation-acadmedcn|Academy of Medicine and Manuscripts]]. The [[affiliation-ordoarcanis|Thordimalon]] teaches the magical arts openly here under royal oversight. Temples of the [[affiliation-marendas|Faith of Marendas]] and the [[affiliation-olvenia|Faith of Ólvenia]] double as galleries and concert halls. The currency is [[lore-vylrncrncy|Vilérian Currency]]: the Solden, the Ardin and the Bit.
+Choose a beginning or roll a d4. See [[lore-provenzianclt|life in a chartered city]] and [[skill-provnzlng#naming-traditions|the names you can use]].
 
-## Where to Go
+| d4  | Your connections                                                                                    | What do you risk?                                                       |
+| --- | --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| 1   | You paint for a house in Válaren. An apprentice you trained has won a commission there.             | Lend her your best materials or keep them for your own unfinished work? |
+| 2   | Your cousins rake salt near Lizela. You keep the accounts of a house the crown has asked for money. | Argue for the loan or tell the house to wait for the courts?            |
+| 3   | You know the passes above your family's pasture. The warden needs guides for the spring levy.       | Go with the levy or stay to watch the herd?                             |
+| 4   | You're a visiting singer. The merchant who introduced you wants a satire on your host.              | Sing it, change the target or risk losing the introduction?             |
 
-[[place-jalnazdal|Jalnasdal]], the capital, is a port as well as a court, and the crown and the Council of Peers conduct their long contest in its anterooms. [[place-valarencity|Válaren]] lives wholly on its harbor; nobody has ever taken it by assault, and a blockade is the one thing it fears. On the cold western coast of [[place-zuravlenrgn|Zuravlen]], peach orchards and fast boats race fruit to the southern tables. When a boat leaves [[place-volsather|Volsater]] on the evening wind, the town stands along the cut with lamps and does not wave, and the line for it is in [[lore-lastshrine|The Song of the Last Shrine]]: [A wave lets go. A lamp is what you have.]{.verse} In the north, [[place-sathvothe|Satvote]] holds the Élavendren borderland, the [[lore-aelendnppl|Áelendan]] mountains that no crown truly holds, and the port of [[place-batarencity|Bataren]], where an old quarrel over land and rights is still unsettled.
+Find [a greeting and prices](#before-you-go), [a dangerous field](#the-blood-fields), [common terms](#glossary) or [a person or village](#everything-in-provenzrgn).
 
-The east is the [[place-talothe|Talote]], the mountain march against [[affiliation-kingdmtrvn|Tarvénia]]. Raiding begins when the snow clears from the passes and ends when it returns, the levy musters at [[place-durvalis|Durvalis]] every spring, and the courts sit in winter because nothing else can be done then.
+## At a Glance {#at-a-glance}
 
-## The Blood-fields
+**Where and who**
+: Five million people in the [[affiliation-kngdmprvnz|kingdom]] in southwest [[place-aureldirgn|Aureldia]]. The [[place-vylarianse|Vilérian Sea]] lies south, the cold ocean west, [[place-elavendre|Élavendre]] north and [[place-tarvenirgn|Tarvénia]] east.
 
-Provénzia names the ground rather than the battle. Scattered across the kingdom are the [[lore-bloodfields|blood-fields]], where so many died at once that, Provénzians hold, the boundary with the spirit world tore and never closed. The commonest kind, a recurrence, only repeats the battle on its night. A quickening makes the land grow too well, and the farmers there do not talk about it. A silence keeps every bird away, and a dread returns the panic or rage once felt on it. The worst is a withering, and the one at [[place-bldfldyharvalen|Yarvalen]] is killing the country around it. [[affiliation-sacredforge|The Sacred Forge]] says [[affiliation-blackflame|the Black Flame]] is rousing it on purpose, and nobody at court believes the Forge.
+**Authority**
+: Begin with the city council in the public square. The [[lore-chrtrrghts|Charter of Rights]] divides power among crown, [[affiliation-councilpeers|Council of Peers]] and cities. The high courts sit at [[place-aureliane|Aurelane]].
 
-## People to Meet
+**Ports**
+: The court at [[place-jalnazdal|Jalnasdal]], overseas trade at [[place-valarencity|Válaren]] and the northern borderlands at [[place-batarencity|Bataren]].
 
-The king who rules by bargaining, the peers who hold him to it and the officers who keep the marches: these are the people a party meets first in Provénzia, and most of them want something.
+**Living and earning**
+: Vineyards, orchards, salt pans, shipping, craft and the arts. Count in [[lore-vylrncrncy|Vilérian silver]].
 
-- [[being-kralenldrvn|King Kralen Lédravren]] reigns from Jalnasdal and holds the crown by bargaining with the Council of Peers, the great houses and the chartered cities.
-- [[being-rutalplnvr|Rutal Pélanvri]], the Earl of Degavel and First Peer, holds the Council against the crown's prerogative and the Count of Atavel.
-- [[being-velzoreaitv|Velzore Aitevis]], the Count of Atavel, is Chancellor of Provénzia and keeps the great seal for the crown.
-- [[being-avaarlzlvrn|Avaarl Zilavren]], the Earl of Hárivren, holds the western march for the crown from Hárivren City and is the kingdom's most senior noble of the Black Flame, openly.
-- [[being-jarvelplnvr|Jarvel al Pélanvri na Torvila Keravel]], Marshal of the Western Army, holds the Tarvénian frontier from Torvila Keravel and is liege of the lesser lords of Keravel Vale.
-- [[being-talvenekmrl|Talvene Komrelis]], the Warden of the Talote, holds the eastern march from Durvalis, musters the levy every spring and keeps the peace of the Winter Assize.
-- [[being-nelamzsatr|Nelameza Sateris]], Rector of the Academy of Philosophy and Rhetoric at Aurelane, lets her masters write for both sides of the salt loan and keeps her own opinion to herself.
-- [[being-chzltolmrs|Chezile Tolmaris]], First Speaker of the Provénzia Theater Collective, is a Jalnasdal playwright celebrated for his political comedies and feared for the precision of his satire.
-- [[being-kelnstylgn|Kelena Estilgon]], a courtesan of Pirnebris and the capital and a founder of the Theater Collective, is valued as much for her counsel and her silence as for her company.
+**Speech and worship**
+: [[skill-provnzlng|Provenzal]]. The temples of [[affiliation-marendas|Marendas]] and [[affiliation-olvenia|Ólvenia]] host concerts and show paintings.
 
-## Ways In
+**Year**
+: [[lore-commoncal|640 AF]]. Snow closes the passes in winter. On the frontier that means the courts can sit.
 
-A patron sends you north with a letter for an Élavendren house in [[place-batarencity|Bataren]], and two other patrons pay to know what it says. A merchant house in [[place-valarencity|Válaren]] hires you to break a blockade's grip on its credit before its partners desert it. In [[place-kyvarel|Kivarel]], a barony of the western valleys held with Zuravlen by the same baron, the tenants of a quickened field want it farmed through one more harvest without anyone asking why the fruit is so large. A frontier family in the [[place-talothe|Talote]] needs hands for the raiding season, and the far side of the pass belongs to another family that has fought this one for longer than anyone remembers. In [[place-aureliane|Aurelane]] a sworn skald is to recite an old house's record before the high courts, and someone is paying men to follow him home.
+## At the door and at the table
 
-:::secret {title="Scenarios that begin here"}
-The five commissions run as the scenarios [[scenario-slntwrbtrn|The Silent War in Bataren]]{.show}, [[scenario-siegevalrn|The Siege of Válaren]]{.show}, [[scenario-kvrlfld|The Field at Kivarel]]{.show}, [[scenario-hndsrdngssn|Hands for the Raiding Season]]{.show}, [[scenario-wrdsspknhll|The Words Spoken in Hall]]{.show}, in that order.
-:::
+The morning call is the _pramolza_. If your patron, your _daimela_, has business in the square, appear with the other clients. Where you have a vote, your patron expects it. In return you can ask for protection and the use of a name worth hearing. A newcomer with a letter of introduction already has someone to vouch for them.
 
-A whole season of it runs from the first caravan of the spring to the battle-night vigil in the Blood Hills, when the new lord of Belsaren hires strangers to break the outlaws on his roads.
+An unattached person is _anzirote_. It takes only one death to put a whole company of people in that position. On the frontier [[lore-karalzelmnt|The Lament for Karalze]] begins with a morning call at a door that stays shut.
 
-:::secret {title="The campaign frame"}
-The season is the campaign frame [[scenario-bldshscrvlvl|Blood and Ashes in Keravel Vale]]{.show}.
-:::
+At dinner, even a merchant with no intention of changing his mind can enjoy an excellent argument. A _sílador_, a courtly poet and singer, can make a whole evening of one. In [[place-kalveza|Kalveza]] two singers took up the four duties everyone learns as a child. [[lore-orderqstn|The Divided Question of the Order]] asks where your beloved belongs among them.
 
-## Songs at the Table
+The code of [[lore-courtlylove|courtly love]] gives a young artist a way to ask for support without naming a price. It also makes it difficult to ridicule a rich fool who might buy your next painting. A good playwright has to judge how much of the joke the patron can afford to recognize.
 
-Provénzia's songs are sung at patrons' tables, in the temple squares and on the quays, and their lines run through ordinary talk. Knowing them tells you what the cities admire and what they will not say:
+In a great house even silence can be an answer. Women raking salt by the cold ocean know that courtesy well enough to sing it back to the water. In [[lore-saltpansongs|The Songs of the Salt Pans]] they sing [You do not answer, sea, which is how a great one refuses.]{.verse}
 
-- [[lore-orderqstn|The Divided Question of the Order]], a debate sung at a patron's table in Kalveza, sets the beloved against the order of duty and recites that order as every child learns it.
-- [[lore-karalzelmnt|The Lament for Karalze]] is what the Talote sings when a patron dies, and it shows what a train is and what it becomes without its patron.
-- [[lore-morningname|The Dawn Song of the Morning Name]] is the capital's dawn song, sung late at table, and it turns on a love name that is never said in public.
-- [[lore-namelessjar|The Song of the Nameless Jar]] is sung in the temple squares at the [[lore-goldenharvest|Golden Harvest]], never at a table, and its refrain is the question a guest does not ask.
-- [[lore-lastshrine|The Song of the Last Shrine]], sung at the autumn Arrivals, follows a Volsater master past the Wayfarer's last shrine and back, and out again.
-- [[lore-saltpansongs|The Songs of the Salt Pans]] are the women's raking songs on Volsater's terraces while the boats are out.
-- [[lore-boughtlonging|How the South Bought Longing]] is told by the eldest of every house at the Festival of the Hearth, and it explains the one word of longing the south had to buy from the north.
+## Who can help?
 
-## Where to Read Next
+### The crown and council
 
-- [[place-provenzrgn|Provénzia Region]] and [[affiliation-kngdmprvnz|the kingdom]] for the coasts, the crown and the neighbors
-- [[lore-provenzianclt|The Provénzians]] for the city, patronage, courtly love and what a person owes
-- [[lore-bloodfields|The blood-fields]] for the torn ground and its kinds
-- [[place-talothe|The Talote]] for the frontier and its season
-- [[skill-provnzlng|Provenzal]] for the speech of the cities and their names
-- The adventures under Ways In, for a campaign that begins in the north, the harbor, the west, the march or the courts of Aurelane, and the Keravel Vale campaign for a whole season
+At [[place-jalnazdal|Jalnasdal]] [[being-kralenldrvn|King Kralen Lédravren]] has a navy, a court and a frontier to pay for. His Treasurer has asked the coastal houses to lend against future salt revenues from [[place-lizela|Lizela]]. That would spare the king a request for a levy.
 
-## Glossary
+The [[affiliation-councilpeers|peers]] never approved such a levy. Is the loan a way of collecting one under another name? The high courts have the question. For the Council's position seek [[being-rutalplnvr|Rutal Pélanvri]], Earl of Degavel and First Peer. The king's great seal rests with his Chancellor, [[being-velzoreaitv|Velzore Aitevis]], Count of Atavel.
 
-Ardin, Solden and Bit are loanwords from [[lore-vylarianclt#glossary|Viléria]]. Araelwen is a loanword from [[lore-elavendriclt#glossary|Élavendre]].
+### The frontier
+
+Two men answer to the crown on the eastern border with [[affiliation-kingdmtrvn|Tarvénia]]. Their duties overlap. In a raid, even a captain can have trouble deciding whose order to obey.
+
+- **Standing army.** [[being-jarvelplnvr|Jarvel al Pélanvri na Torvila Keravel]], Marshal of the Western Army, commands from [[place-caerceravel|Torvila Keravel]]. The army takes its name from the old province of the West. The lesser lords of [[place-ceravelvale|Keravel Vale]] owe him service.
+- **Local levy.** [[being-talvenekmrl|Talvene Komrelis]], Warden of the [[place-talothe|Talote]], keeps the garrison at [[place-durvalis|Durvalis]]. He calls up the levy each spring and keeps order while the winter courts sit.
+
+For the western march seek [[being-avaarlzlvrn|Avaarl Zilavren]], Earl of Hárivren. He openly belongs to [[affiliation-blackflame|the Black Flame]].
+
+### Academies and theater
+
+At [[place-aureliane|Aurelane]] the [[affiliation-acadlaw|Academy of Law]] advises on the Charter. [[being-nelamzsatr|Rector Nelameza Sateris]] lets her teachers at the [[affiliation-acadrhetrc|Academy of Philosophy and Rhetoric]] write speeches for both sides of the salt case. She keeps her own view private.
+
+For a healer or a copyist try the [[affiliation-acadmedcn|Academy of Medicine and Manuscripts]]. For instruction in magic, approach a chapterhouse of the [[affiliation-ordoarcanis|Thordimalon]]. Its teachers work openly under royal oversight.
+
+For an evening in the capital, look for a comedy by [[being-chzltolmrs|Chezile Tolmaris]], First Speaker of the Provénzia Theater Collective. A fellow founder, [[being-kelnstylgn|Kelena Estilgon]], is a courtesan known for her counsel and discretion.
+
+## Before You Go {#before-you-go}
+
+Try _proh-VEHN-zee-ah_ for Provénzia and _VAH-lah-rehn_ for Válaren. See [[doc-prnncthlrn|Pronouncing Thalorna]] and [[skill-provnzlng|Provenzal]].
+
+**At the door**, say _Brave jhorne genthe korthe. que la preja soie talv vei._ The whole greeting means “Good day, noble companion. May peace be with you.”
+
+| Occasion               | Provenzal                   | Meaning                                |
+| ---------------------- | --------------------------- | -------------------------------------- |
+| Your host welcomes you | _Cho ez dumvar_             | You are a guest under this roof        |
+| You give thanks        | _Jo memrate orfenon ol cho_ | I gratefully acknowledge your kindness |
+| Your host answers      | _Cho ar orfeate_            | You owe no favor                       |
+| Parting                | _Preja talv cho_            | Peace with you                         |
+
+Give your city before your family. At a first meeting use the office and public name, as in Rector Nelameza Sateris. Keep a love name between the two people who share it. [[lore-morningname|The Dawn Song of the Morning Name]] turns on that intimacy. See the [[doc-titlelexcn|Title Lexicon]].
+
+A compliment can carry a sharp insult. If a house leaves your request unanswered, let it rest. Inside the city boundary keep your blade sheathed even in a quarrel.
+
+**Food, lodging and hire.** Eight silver Bits make a silver Ardin. A gold Solden is worth 160 Ardin. A common inn meal costs four to eight Bits, about a day's pay for a common laborer. A bed there costs eight to sixteen Bits.
+
+## Which coast?
+
+For cargoes from the warm sea, take ship to [[place-valarencity|Válaren]]. Its walls have held against every assault. Its merchants fear a blockade that keeps credit and cargo from moving.
+
+For the peach boats go west to [[place-zuravlenrgn|Zuravlen]]. At [[place-volsather|Volsater]] the town lines the cut with lamps when a boat leaves on the evening wind. Keep your hand still. [[lore-lastshrine|The Song of the Last Shrine]] gives the reason. [A wave lets go. A lamp is what you have.]{.verse}
+
+For the north, follow the cold coast into [[place-sathvothe|Satvote]]. In [[place-batarencity|Bataren]] the [[lore-elavendrnppl|Élavendren]] and the crown's officers dispute rights to the land. Inland rise the mountains of the [[lore-aelendnppl|Áelendan]]. East in the Talote, raiding begins with the thaw and lasts until snow closes the passes again.
+
+## The Blood-fields {#the-blood-fields}
+
+Provénzians say that many deaths at once can tear the boundary with the spirit world. A [[lore-bloodfields|blood-field]] is ground where the wound stays open.
+
+| Kind       | What to look for                                                                                                                       |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Recurrence | Battle sounds and distant ranks at night. At [[place-bldfldtiravlen\|Tiravlen]] stay indoors on the anniversary.                       |
+| Quickening | Early grass and enormous fruit. The fields at [[place-bldfldkyvarel\|Kivarel]] feed families who seldom discuss the harvest at dinner. |
+| Silence    | No birds or summer insects. Only the weather makes a sound.                                                                            |
+| Dread      | Panic or fury that feels entirely your own. Beware the [[place-bloodhills\|Blood Hills]] east of Keravel.                              |
+| Withering  | Beasts sicken and crops fail. At [[place-bldfldyharvalen\|Yarvalen]] the sickness is spreading into neighboring farms.                 |
+
+Priests of Sélmoros can try to settle a field. The work costs dearly and succeeds about half the time.
+
+## Glossary {#glossary}
+
+```sql {layout=glossary section-level=3}
+SELECT * FROM terms WHERE owner = 'thalorna-note-lore-provenzianclt' AND common
+```
+
+See the [[lore-provenzianclt#glossary|full cultural glossary]], the [[skill-provnzlng#lexicon|Provenzal dictionary]] and [[lore-vylarianclt#glossary|Vilérian terms]] for the names of the coins.
+
+## Read On {#read-on}
+
+- **Whose law applies?** Compare [[lore-chrtrrghts|the Charter of Rights]] with [[affiliation-kngdmprvnz|the crown's offices]].
+- **What do people sing at harvest?** Hear [[lore-namelessjar|The Song of the Nameless Jar]] in the temple squares at the [[lore-goldenharvest|Golden Harvest]].
+- **What does the family tell at the hearth?** [[lore-boughtlonging|How the South Bought Longing]] follows a borrowed word south.
+- **Where can you travel safely?** Compare the [[place-provenzrgn|regional routes]] with the [[lore-bloodfields|known blood-fields]] and the raiding season of [[place-talothe|the Talote]].
+
+**For the Game Master** · [[doc-provenziagm|Provénzia (GM)]]
 
 ## Everything in Provénzia {#everything-in-provenzrgn}
 
-The lists below are built from the notes themselves. Together they name every polity, culture, region, settlement and site of Provénzia that has a note, and a note written later joins them without an edit to this guide.
+[polities](#provenzrgn-polities) · [cultures and peoples](#provenzrgn-cultures) · [regions](#provenzrgn-regions) · [cities and towns](#provenzrgn-towns) · [villages](#provenzrgn-villages) · [sites, features and routes](#provenzrgn-sites) · [houses and associations](#provenzrgn-associations) · [people](#provenzrgn-people)
 
 ### Polities {#provenzrgn-polities}
 
@@ -99,12 +172,14 @@ The kingdom comes first, then the earldoms held for the Crown, then the baronies
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'provenzrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'provenzrgn' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -113,26 +188,31 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 held(addr) AS (
   SELECT p.address.canonical
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
     AND EXISTS (
       SELECT 1
       FROM notes l
       JOIN lands ON l.address.canonical = lands.addr
       WHERE (l.data.government IN (p.address.canonical, p.documentation)
              OR list_contains(p.data.range, l.address.canonical))
-        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+        AND l.state = 'full' AND l.documents IS NULL
+  AND NOT list_contains(coalesce(l.tags, []), 'gm')
     )
     AND NOT EXISTS (
       SELECT 1
       FROM notes o
       WHERE list_contains(p.data.range, o.address.canonical)
+      AND o.state = 'full' AND o.documents IS NULL
+  AND NOT list_contains(coalesce(o.tags, []), 'gm')
         AND o.address.canonical NOT IN (SELECT addr FROM lands)
     )
 ),
@@ -148,13 +228,15 @@ tiered AS (
          coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
-          WHERE list_contains(p.data.parents, q.address.canonical) AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
-         CASE WHEN p.name.full LIKE 'Kingdom of %' THEN 1 WHEN p.name.full LIKE 'Earldom of %' THEN 2 WHEN p.name.full LIKE 'Barony of %' THEN 3 ELSE 4 END AS tier
+          WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL
+  AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
+         CASE WHEN p.shortcode = 'kngdmprvnz' THEN 1 WHEN p.shortcode = 'erldmhrvrn' THEN 2 WHEN p.shortcode = 'brnyzrvln' THEN 3 ELSE 4 END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT CASE tier WHEN 1 THEN 'The kingdom' WHEN 2 THEN 'Earldoms' WHEN 3 THEN 'Baronies' WHEN 4 THEN 'Other polities' ELSE 'Other polities' END AS _section,
        slug AS _ref,
@@ -175,12 +257,14 @@ Each culture below has its own note, with its customs.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'provenzrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'provenzrgn' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -192,12 +276,15 @@ SELECT c.address.slug AS _ref,
 FROM notes c
 WHERE c.type = 'lore'
   AND c.subType = 'culture'
+  AND c.state = 'full' AND c.documents IS NULL
   AND NOT list_contains(coalesce(c.tags, []), 'gm')
   AND c.address.canonical IN (
     SELECT x.data.culture
     FROM notes x
     JOIN lands ON x.address.canonical = lands.addr
     WHERE x.data.culture IS NOT NULL
+      AND x.state = 'full' AND x.documents IS NULL
+  AND NOT list_contains(coalesce(x.tags, []), 'gm')
   )
 ORDER BY c.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -210,12 +297,14 @@ Each region is listed under the polity that governs it.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'provenzrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'provenzrgn' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -225,9 +314,12 @@ grp(addr, label) AS (
   SELECT p.address.canonical,
          coalesce((SELECT q.name.full FROM notes q
                    WHERE q.address.canonical = p.data.parents[1]
+      AND q.state = 'full' AND q.documents IS NULL
+  AND NOT list_contains(coalesce(q.tags, []), 'gm')
                      AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -236,8 +328,11 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL
+  AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'provenzrgn'
+  AND r.state = 'full' AND r.documents IS NULL
   AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -250,12 +345,14 @@ Each settlement is listed under the polity that governs it, largest first. The W
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'provenzrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'provenzrgn' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -265,9 +362,12 @@ grp(addr, label) AS (
   SELECT p.address.canonical,
          coalesce((SELECT q.name.full FROM notes q
                    WHERE q.address.canonical = p.data.parents[1]
+      AND q.state = 'full' AND q.documents IS NULL
+  AND NOT list_contains(coalesce(q.tags, []), 'gm')
                      AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -277,13 +377,17 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
             ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL
+  AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL
+  AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND (r.subType = 'district' OR (r.subType = 'settlement' AND r.data.type IN ('metropolis', 'city', 'town')))
+  AND r.state = 'full' AND r.documents IS NULL
   AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -296,12 +400,14 @@ Villages and hamlets are counted under their polity, and each one is named in th
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'provenzrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'provenzrgn' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -316,10 +422,12 @@ JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
   AND g.type = 'affiliation'
   AND g.subType = 'polity'
+  AND g.state = 'full' AND g.documents IS NULL
   AND NOT list_contains(coalesce(g.tags, []), 'gm')
 WHERE r.type = 'place'
   AND r.subType = 'settlement'
   AND (r.data.type IS NULL OR r.data.type NOT IN ('metropolis', 'city', 'town'))
+  AND r.state = 'full' AND r.documents IS NULL
   AND NOT list_contains(coalesce(r.tags, []), 'gm')
 GROUP BY g.address.slug, g.name.full, g.nameSort
 ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
@@ -333,12 +441,14 @@ Ruins, landmarks, natural features, buildings and routes of the land, by kind.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'provenzrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'provenzrgn' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -349,12 +459,40 @@ SELECT r.address.slug AS _ref,
        r.subType AS "Kind",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL
+  AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 WHERE r.type = 'place'
   AND r.subType IN ('site', 'feature', 'structure', 'route')
+  AND r.state = 'full' AND r.documents IS NULL
   AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Houses and associations {#provenzrgn-associations}
+
+```sql
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Group", n.subType AS "Kind"
+FROM notes n
+WHERE n.type = 'affiliation' AND n.subType <> 'polity'
+  AND n.data.culture = 'thalorna-note-lore-provenzianclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.subType, n.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### People {#provenzrgn-people}
+
+```sql
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Person", n.data.occupation AS "Occupation"
+FROM notes n
+WHERE n.type = 'being' AND n.subType IN ('npc', 'character')
+  AND n.data.culture = 'thalorna-note-lore-provenzianclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
 ```
