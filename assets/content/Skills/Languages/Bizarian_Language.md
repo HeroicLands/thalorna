@@ -3443,6 +3443,10 @@ data:
     - {name: Ánevkar, tongue: byzarian, kind: given}
     - {name: Órashazur, tongue: byzarian, kind: given}
     - {name: Órashion, tongue: byzarian, kind: place}
+    - {name: Bizaria, tongue: byzarian, kind: place}
+    - {name: Trianthion, tongue: byzarian, kind: place}
+    - {name: Ghimaráhr, tongue: byzarian, kind: given}
+    - {name: Bizarian, tongue: byzarian, kind: people}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

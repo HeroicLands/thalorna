@@ -6,7 +6,7 @@ subType: language
 description: "The glottal, glyph-written tongue of the Kì'ìch'chik city-states, with short everyday words and richly compounded titles."
 tags: []
 data:
-  roman: "abcehiklmnopqstuyáéíóúë0123456789()–-'"
+  roman: "abcehiklmnopqstuyáéíóúëì0123456789()–-'"
   core: true
   abbreviation: Kiichk.
   icon: icon-speaking
@@ -3425,6 +3425,10 @@ data:
       field: Everyday speech
       gloss: freedom; liberty to act without constraint
       concept: freedom
+    - form: ilkanmah
+      class: n
+      field: "Rank, temple and court"
+      gloss: "lord of the shore, who holds a harbor for the Sun Lord"
   sounds:
     edges:
       - {edge: openCluster, sounds: [tq', sh', h']}

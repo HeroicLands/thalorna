@@ -2784,6 +2784,7 @@ data:
     - name: Skavel
       tongue: velanthian
       why: "the name of an animal and not a person or place: the Velanthian word skavel, given as the name of its bestiary note"
+    - {name: Svelovodich, tongue: velanthian, kind: byname}
 sohl:
   system:
     skillBaseFormula: "@elo, @rea"

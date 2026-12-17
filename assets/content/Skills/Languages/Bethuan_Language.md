@@ -731,6 +731,11 @@ data:
       class: n
       field: Everyday expression
       gloss: A nail; a metal pin driven into wood to hang or fix things.
+    - form: hégissa
+      class: n
+      field: "Kin, the person and the body"
+      gloss: a provincial governess appointed to administer a canton
+      plural: hégissai
   icon: icon-speaking
   templatePriority: null
   parent: sohl-note-skill-lang
@@ -951,6 +956,14 @@ data:
     - {name: Helionite, tongue: helonic}
     - {name: Pelagora, tongue: helonic}
     - {name: Féranos Rhéshides, tongue: helonic}
+    - {name: Bethua, tongue: bethuan, kind: place}
+    - {name: Sehela, tongue: bethuan, kind: place}
+    - {name: Kervanion, tongue: bethuan, kind: byname}
+    - {name: Khalithon, tongue: bethuan, kind: byname}
+    - {name: Sufiris, tongue: bethuan, kind: byname}
+    - {name: Tázitha, tongue: bethuan, kind: given}
+    - {name: Bethuan, tongue: bethuan, kind: people}
+    - {name: Argirira, tongue: bethuan, kind: given}
   retired:
     - {form: Lonkhai, instead: Lorkhai, why: an Earth word}
     - {form: Lonkhissa, instead: Lorkhissa, why: the officer of a retired name}

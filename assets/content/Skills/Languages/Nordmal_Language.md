@@ -5957,6 +5957,10 @@ data:
       field: "The boat and the beacon"
       gloss: "a serpent keel; the longship"
       built: ["ormla", "thresk"]
+    - form: ver gangum í fridi
+      class: call
+      field: Everyday speech
+      gloss: "we come in peace, a formal greeting between envoys"
   naming:
     edges:
       - edge: openConsonant
@@ -6270,6 +6274,19 @@ data:
     - {name: hvilgvík, tongue: nordmal, built: [hvilg-, -vík], gloss: the sheltering-bay inlet}
     - {name: flarndal, tongue: nordmal, built: [flarn-, -dal], gloss: the frost-flake dale}
     - {name: anthmark, tongue: nordmal, built: [anth-, -mark], gloss: the far-side march}
+    - {name: asgarthul, tongue: nordmal, kind: place}
+    - {name: hlurthann, tongue: nordmal, kind: given}
+    - {name: hringstead, tongue: nordmal, kind: place}
+    - {name: knalthstead, tongue: nordmal, kind: place}
+    - {name: midsomar, tongue: nordmal}
+    - {name: nordmal, tongue: nordmal}
+    - {name: askholm, tongue: nordmal, kind: place}
+    - {name: braldheim, tongue: nordmal, kind: place}
+    - {name: thulmselda hrafandottir, tongue: nordmal, kind: given}
+    - {name: knilthann skraldumak, tongue: nordmal, kind: given}
+    - {name: rilthheim, tongue: nordmal, kind: place}
+    - {name: thrulvira, tongue: nordmal, kind: given}
+    - {name: tvarnmark, tongue: nordmal, kind: place}
   retired:
     - {form: domsey, instead: domsei, why: closing y is not a spelling}
     - {form: nulthey, instead: nulthei, why: closing y is not a spelling}
