@@ -3,54 +3,90 @@ shortcode: tarveniaadvguide
 name: {full: Tarvénia Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to Tarvénia, with its kingdoms and free city, its mercenary companies and the public word, and the ways a campaign begins there.
+description: At a company's oath stone the living answer for the dead. Join a company, keep a household or bring a disputed promise to the courts of Tarvénia.
 tags: []
 data: {packFolder: adventurersguides, culture: tarvenanclt}
 ---
 
-> It is barely past dawn in [[place-valthari|Valthari]] and already hot. The sun comes off the sea in a hard gold bar and lies along the harbor wall, and the stones of the quay are warm through the soles of your boots. Wine casks stand in ranks waiting for the lighters, oil jars sweat in the shade of a warehouse built of gray stone bound with black iron, and the whole waterfront smells of tar, olive pressings and fish frying in a cookshop doorway. Somewhere behind the customs house a crossbow string slaps, then another, and a man counts the hits aloud. Valthari talks loudly and all at once: a Taruzeli factor bargains in two tongues, a woman in a black headscarf calls numbers to a clerk from a ledger she will not let him hold, and three young men in patched brigandines sit on an upturned boat oiling their swords and arguing about a contract they have not yet signed.
+> The boy had spent the winter learning the names. He knew every man who had come over the pass with his father and every man they had buried on the other side.
 >
-> The man they are waiting for comes down the steps from the hiring yard, gray at the temples, one ear notched, a buff coat open over a shirt the color of old wine. He stops in front of you, takes your right hand, turns it over and runs his thumb across the calluses before he lets it go. Then he grips your forearm, hard. "_Kothren meru, ath predhen est enthráth nos_," he says, loud enough for the young men to hear: my brother, peace is between us. "[Taviro]{.name data-type="being/npc"}, son of [Gerdan]{.name data-type="being/npc"}, of the [[place-grayhghlnds|Gray Highlands]]. I captain the company you came to join." He nods at the upturned boat. "Show me what you can do with a crossbow before the sun gets up."
+> On the first morning of the year he stood beside the stone and listened to the captain call the roll from memory.
+>
+> For a dead man the soldier who had marched beside him spoke up. There were two such answers in a row. Then the captain went quiet.
+>
+> The boy knew the next name. He drew breath. His father put a hand on his shoulder.
+>
+> Nobody spoke. After a little the captain went on.
+>
+> "You taught me his name," the boy whispered.
+>
+> "Yes."
+>
+> "Then why didn't you say it?"
+>
+> "Because I knew him."
+>
+> The captain had come to the boys joining the company that morning. His father took his hand away.
 
-[[place-tarvenirgn|Tarvénia]] is a standing argument that nobody intends to settle: three kingdoms, a free city, a free territory and a patchwork of fiefdoms in the southern mainland of [[place-aureldirgn|Aureldia]], bound by the [[skill-tarvenlng|Tarveni tongue]], the Aureldian faiths and a shared conviction that nobody tells a Tarvenan what to do. A High King reigns at [[place-lezkora|Lezkora]] in the mountains of [[place-asturath|Asturath]], elected by the great lords and kept weak enough to argue with. [[affiliation-vylarinmpr|Viléria]] never held the mountains, and the people remember it.
+_From [[lore-thresholdroll|The Roll at the Thresholds]] and [[lore-tarvenanclt|the customs of the companies]]._
 
-**The one thing to understand first: a Tarvenan is his word.** The mercenary trade that sends Tarvenan swordsmen and crossbowmen from Viléria to [[affiliation-cnfdrtntrzlnstts|Taruzel]] runs on the contract, and a company whose captain broke one does not get another. Contract-breaking is the worst thing a person here can be known for, worse than cowardice, because it shames everyone who marched under that captain. In [[lore-lightatfront|the Light at the Front]], a captain leaves eleven of his dead on a riverbank across the sea because the contract says march, and the tale gives his reason in a breath: "He kept the contract. The word first. That's what we are." A lord is owed what was agreed and nothing more.
+The company struck a man's name from its roll. As long as anyone who marched with him lives, the captain leaves a silence where the name belongs. The dead get an answer. A man who loses his place in the company can live to hear the silence himself.
+
+In [[place-tarvenirgn|Tarvénia]] a captain who breaks a contract can cost everyone in the company their next job. **You owe exactly what you swore at the stone.** A lord who asks for more has no claim on you.
+
+## A Character from Here {#a-character-from-here}
+
+**In the valley.** You keep the family accounts while your brother serves abroad. A wounded man who marched beside him for four seasons has come home. He's kin now. Where can you make a place for him?
+
+**At the port.** You came from [[affiliation-cnfdrtntrzlnstts|Taruzel]] to hire crossbowmen for your captain. You can read contracts in two languages. Which promise are you prepared to make in your own name?
+
+For other beginnings see [[lore-tarvenanclt|the households and companies of Tarvénia]]. Jump to [travel and manners](#before-you-go) or [the directory](#everything-in-tarvenirgn).
+
+## At a Glance {#at-a-glance}
+
+Where and who
+: About three and a half million people live on the southern mainland of [[place-aureldirgn|Aureldia]], between fishing ports, fertile lowlands and mountain valleys.
+
+Who rules
+: The great lords elect a High King at [[place-lezkora|Lezkora]] in [[place-asturath|Asturath]]. Three kingdoms, a free city, a free territory and smaller lordships keep their own customs.
+
+Where to start
+: [[place-valthari|Valthari]] for shipping and hire, [[place-olvestria|Ólvestra]] for disputed oaths, [[place-polthamis|Polthamis]] to study law and the sword.
+
+Speech and worship
+: People speak [[skill-tarvenlng|Tarveni]]. The [[affiliation-ardavon|Faith of Árdavon]] guards gates and oaths. Each village keeps its own festival dates.
 
 ## What You Meet First
 
-Selling a sword is an honorable career, the respectable road for a second son, and a village of no importance may be surprisingly well armed. Men go abroad under contract for years, and women run the holdings, the accounts and the contracts while they are away; in the free city and the free territory women hold office outright. A household takes in cousins, fosterlings and veterans of a dead brother's company, and a man who has fought four seasons beside another is kin.
+A boy guarding a flock learns the sling. A second son can earn a good living abroad with a sword or a crossbow. Getting hired for a second season is a mark of success. Better still is to hear your name in the long poem after supper. Someone who was there sings the company's history.
 
-Honor is transacted in public. An insult given before witnesses is answered before the same witnesses, in proportion and not to the death, and a stranger who escalates too fast has misread the grammar. Magic is distrusted. A village wise-woman is a neighbor and answerable, and she is respected; an [[affiliation-ordoarcanis|Arcane Order]] mage who throws his weight about tends to end up with a knife between his ribs, and the investigation is slow. The faith keeps its village shrines and its own priests, and favors [[lore-ardavondty|Árdavon]] of gates and oaths. The coin is [[lore-vylrncrncy|Vilérian]]: the Solden, the Ardin and the Bit.
+Back home a woman can manage the holdings, keep the accounts and hold the contracts for years. In the free city and the free territory she can hold office. A household makes room for cousins, foster children and veterans. If a man comes home wounded, the company's surgeon closes the wound. His comrades' families can give him a place to live.
+
+Consider [[being-atsekavolke|Átseka Volkemis]] of [[place-enthara|Enthara]]. She has run the town for six years while her husband serves abroad. Imagine agreeing how long the next contract should run when one of you wants another season and the other wants help at home.
+
+At the turning of the year married couples renew their vows and merchants renew their contracts. At the company's stone the village priest hears the roll in silence. Only after the company repeats the contract does the priest speak the god's name over it.
+
+## Before You Go {#before-you-go}
+
+**Greetings.** Say _Dadro nardelon_ for hello. A host says _Dadro lokandon_ to welcome you. Give thanks with _En membrad orhena_. The reply is _Denon ared ar nezora_.
+
+**Names.** Give your name and home valley. A company can give you a name you earn in service. Women often keep their birth names after marriage. Say Valthari _vahl-THAH-ree_. See [[skill-tarvenlng|the language guide]], [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
+
+**An insult in public.** Answer before the same witnesses. Match your response to the insult and stop short of killing. A claim over a broken oath can go to the [[affiliation-ordrsldwrd|Order of the Sealed Word]] if the civil court can't reach the offender.
+
+**Illness and magic.** Ask the village wise-woman about herbs or go to the priest. Both answer to their neighbors. A stranger claiming the authority of the [[affiliation-ordoarcanis|Arcane Order]] meets much more suspicion.
+
+**Pay and lodging.** Tarvénia uses [[lore-vylrncrncy|Vilérian money]]. Eight Bits make one Ardin and 160 Ardin make a Solden. As a guide, a common inn meal costs 4–8 Bits at Vilérian rates. Common labor pays 4–8 Bits a day. A night's lodging at the same inn costs 8–16 Bits. Ask about a place in camp if you serve with a company.
 
 ## Where to Go
 
-Valthari, the richest port, governs itself through the [[affiliation-consejarath|Konsezarath]], a council of merchant houses under a charter bought from the High King, and the mountain lords call it soft. [[place-olvestria|Ólvestra]] is a moneylenders' city behind the [[place-twingate|Twin Gate]], where the [[affiliation-ordrsldwrd|Order of the Sealed Word]] keeps the register of every contested oath and the [[affiliation-twinbldrdr|Twinblade Order]] keeps the gate; it is also where the [[affiliation-ordershnvw|Order of the Ashen Vow]] keeps its largest cell. At [[place-polthamis|Polthamis]] the [[place-grttmplrdvn|Great Temple of Árdavon]] trains priests who are taught law and the sword together. [[affiliation-kngdmglvrn|Galvaren]] on the foggy west coast sends out the largest fishing fleets in the west, [[affiliation-kingdmlnrk|Lyenrik]] holds the richest farmland and the most ambitious lords, and the [[affiliation-frtrtryskrth|Free Territory of Eskarath]] keeps a people older than the Tarveni and their own law.
+**For a berth.** Valthari bought a charter from the High King. Its [[affiliation-consejarath|Konsezarath]], a council of merchant houses, governs the port. For fishing, head for the foggy west coast of [[affiliation-kngdmglvrn|Galvaren]]. The curing houses of [[place-durvolka|Durvolka]] need salt from [[place-threskon|Threskon]].
+
+**For a hearing.** The [[affiliation-twinbldrdr|Twinblade Order]] guards the [[place-twingate|Twin Gate]] of Ólvestra, a city of moneylenders. Inside, the Order of the Sealed Word records disputed oaths. The [[affiliation-ordershnvw|Order of the Ashen Vow]] has its largest cell here. At Polthamis the [[place-grttmplrdvn|Great Temple of Árdavon]] trains priests in both law and swordsmanship.
+
+**For the high country.** The farms of [[affiliation-kingdmlnrk|Lyenrik]] lie below the passes. In the [[affiliation-frtrtryskrth|Free Territory of Eskarath]] ask about local law at [[place-ibotsain|Ibotsain]] before crossing [[place-leparrun|Leparrun]].
 
 The western border with [[place-provenzrgn|Provénzia]] is fought over every summer in raid and counter-raid that neither crown calls a war, and the passes close in winter. In the north, the [[place-toravarrange|Toravar Range]] is [[lore-aelendnppl|Áelendan high country]], and a baron who pushes his herds or his loggers up into it can start a small mountain war.
-
-## Ways In
-
-- **A company on an idle quay.** A crossbow company from the High King's own valley has sworn you on at its stone, and it waits on Valthari's quay for a ship the striking seamen will not sail, while a day named in its contract passes.
-- **Salt at night.** On the [[place-galvaren|Galvaren]] coast a ship sells salt outside [[place-durvolka|Durvolka]]'s bay after dark, and the king, the curing-house mistresses and the Reeve of [[place-threskon|Threskon]] each want it named.
-- **The terms in writing.** Lowland lords are climbing to Lezkora with the terms of the crown copied fair, and a clerk who copied them needs to reach an old king who has not left his rooms in a month.
-- **A gift for the elders.** A factor of Lyenrik brings the elders of [[place-ibotsain|Ibotsain]] a gift and asks them for a toll-road over [[place-leparrun|Leparrun]]'s pass.
-
-:::secret {title="Scenarios that begin here"}
-Each hook above runs as a scenario:
-
-- A company on an idle quay. [[scenario-crssbwsndlqy|Crossbows on an Idle Quay]]{.show}
-- Salt at night. [[scenario-nghtshp|The Night Ship]]{.show}
-- The terms in writing. [[scenario-trmsnwrtng|The Terms in Writing]]{.show}
-- A gift for the elders. [[scenario-gftfrldrs|A Gift for the Elders]]{.show}
-  :::
-- **A hearing.** A brother of the Sealed Word needs riders to bring an oath-breaker to a hearing, and the oath-breaker is a baron with friends in the hills around [[place-olvestria|Ólvestra]].
-- **A letter east.** The lady of [[place-enthara|Enthara]], [[being-atsekavolke|Átseka Volkemis]], has run her husband's town for the six years he has served abroad, and she wants a letter carried to him and his answer brought home.
-
-All of these meet in the season before the next High King is elected.
-
-:::secret {title="The campaign frame"}
-The season is the campaign frame [[scenario-whlhrthbrns|While the Hearth Burns]]{.show}.
-:::
 
 ## What the Valleys Sing
 
@@ -63,7 +99,17 @@ A newcomer hears lines from these at the oath stone, at the fire and at the hors
 - [[lore-adepthail|The Adept and the Hail]] is the hill farms' comic tale of the mage who sold a valley a contract against the hail, and was paid exactly what it said.
 - [[lore-fairverses|The Verses of the Thórgila Fair]] are the verse-duel a horse fair sang and its town sings back, from which the fairs of the Thórgila valleys take their measure.
 
-## Where to Read Next
+## Glossary {#glossary}
+
+The **oath stone** is where a company swears its contract. The **roll** is the list of those who marched. The **unnaming** strikes someone from that list.
+
+```sql {layout=glossary section-level=3}
+SELECT * FROM terms WHERE owner = 'thalorna-note-lore-tarvenanclt' AND common
+```
+
+See the [[lore-tarvenanclt#glossary|cultural glossary]] and the [[skill-tarvenlng#dictionary|language dictionary]].
+
+## Read On {#read-on}
 
 - [[place-tarvenirgn|Tarvénia Region]] and [[affiliation-kingdmtrvn|the Kingdom of Tarvénia]] for the five regions and the High King
 - [[lore-tarvenanclt|The Tarvenans]] for courage as a trade, honor and what a person owes
@@ -71,13 +117,11 @@ A newcomer hears lines from these at the oath stone, at the fire and at the hors
 - [[affiliation-frctyvlthr|The Free City of Valthari]] and [[affiliation-kngdmstrth|Asturath]] for the coast and the mountains
 - [[skill-tarvenlng|Tarveni]] for the tongue and its names
 
-## Glossary
-
-Ardin, Solden and Bit are loanwords from [[lore-vylarianclt#glossary|Viléria]].
+**For the Game Master** · [[doc-tarveniagm|Tarvénia (GM)]]
 
 ## Everything in Tarvénia {#everything-in-tarvenirgn}
 
-The lists below are built from the notes themselves. Together they name every polity, culture, region, settlement and site of Tarvénia that has a note, and a note written later joins them without an edit to this guide.
+[Polities](#tarvenirgn-polities) · [Cultures and peoples](#tarvenirgn-cultures) · [Regions](#tarvenirgn-regions) · [Cities and towns](#tarvenirgn-towns) · [Villages](#tarvenirgn-villages) · [Sites, features and routes](#tarvenirgn-sites) · [People](#tarvenirgn-people)
 
 ### Polities {#tarvenirgn-polities}
 
@@ -87,12 +131,12 @@ The Kingdom of Tarvénia, a loose confederation, comes first. The kingdoms, free
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'tarvenirgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'tarvenirgn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -101,26 +145,27 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 held(addr) AS (
   SELECT p.address.canonical
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
     AND EXISTS (
       SELECT 1
       FROM notes l
       JOIN lands ON l.address.canonical = lands.addr
       WHERE (l.data.government IN (p.address.canonical, p.documentation)
              OR list_contains(p.data.range, l.address.canonical))
-        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+        AND l.state = 'full' AND l.documents IS NULL AND NOT list_contains(coalesce(l.tags, []), 'gm')
     )
     AND NOT EXISTS (
       SELECT 1
       FROM notes o
-      WHERE list_contains(p.data.range, o.address.canonical)
+      WHERE o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
+        AND list_contains(p.data.range, o.address.canonical)
         AND o.address.canonical NOT IN (SELECT addr FROM lands)
     )
 ),
@@ -136,13 +181,13 @@ tiered AS (
          coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
-          WHERE list_contains(p.data.parents, q.address.canonical) AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
+          WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
          CASE WHEN p.name.full LIKE 'Kingdom of Tarv%' THEN 1 WHEN p.name.full LIKE 'Kingdom of %' THEN 2 WHEN p.name.full LIKE 'Free City of %' OR p.name.full LIKE 'Free Territory of %' OR p.name.full LIKE 'Temple City of %' THEN 3 WHEN p.name.full LIKE 'Council of %' THEN 4 ELSE 5 END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT CASE tier WHEN 1 THEN 'The Kingdom of Tarvénia' WHEN 2 THEN 'The kingdoms' WHEN 3 THEN 'Free cities, free territories and temple cities' WHEN 4 THEN 'Councils' WHEN 5 THEN 'Other polities' ELSE 'Other polities' END AS _section,
        slug AS _ref,
@@ -163,12 +208,12 @@ Each culture below has its own note, with its customs.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'tarvenirgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'tarvenirgn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -180,12 +225,12 @@ SELECT c.address.slug AS _ref,
 FROM notes c
 WHERE c.type = 'lore'
   AND c.subType = 'culture'
-  AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
   AND c.address.canonical IN (
     SELECT x.data.culture
     FROM notes x
     JOIN lands ON x.address.canonical = lands.addr
-    WHERE x.data.culture IS NOT NULL
+    WHERE x.data.culture IS NOT NULL AND x.state = 'full' AND x.documents IS NULL AND NOT list_contains(coalesce(x.tags, []), 'gm')
   )
 ORDER BY c.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -198,12 +243,12 @@ Each region is listed under the polity that governs it.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'tarvenirgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'tarvenirgn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -213,9 +258,10 @@ grp(addr, label) AS (
   SELECT p.address.canonical,
          coalesce((SELECT q.name.full FROM notes q
                    WHERE q.address.canonical = p.data.parents[1]
+                     AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')
                      AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -224,9 +270,10 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'tarvenirgn'
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -238,12 +285,12 @@ Each settlement is listed under the polity that governs it, largest first. The W
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'tarvenirgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'tarvenirgn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -253,9 +300,10 @@ grp(addr, label) AS (
   SELECT p.address.canonical,
          coalesce((SELECT q.name.full FROM notes q
                    WHERE q.address.canonical = p.data.parents[1]
+                     AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')
                      AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -265,14 +313,15 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
             ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND (r.subType = 'district' OR (r.subType = 'settlement' AND r.data.type IN ('metropolis', 'city', 'town')))
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -284,12 +333,12 @@ Villages and hamlets are counted under their polity, and each one is named in th
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'tarvenirgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'tarvenirgn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -304,11 +353,11 @@ JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
   AND g.type = 'affiliation'
   AND g.subType = 'polity'
-  AND NOT list_contains(coalesce(g.tags, []), 'gm')
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 WHERE r.type = 'place'
   AND r.subType = 'settlement'
   AND (r.data.type IS NULL OR r.data.type NOT IN ('metropolis', 'city', 'town'))
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 GROUP BY g.address.slug, g.name.full, g.nameSort
 ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -321,12 +370,12 @@ Ruins, landmarks, natural features, buildings and routes of the land, by kind.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'tarvenirgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'tarvenirgn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -337,12 +386,29 @@ SELECT r.address.slug AS _ref,
        r.subType AS "Kind",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 WHERE r.type = 'place'
   AND r.subType IN ('site', 'feature', 'structure', 'route')
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
 ```
+
+### People {#tarvenirgn-people}
+
+```sql
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Person", n.data.occupation AS "Occupation"
+FROM notes n
+WHERE n.type = 'being' AND n.subType IN ('npc', 'character')
+  AND n.data.culture = 'thalorna-note-lore-tarvenanclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Orders {#tarvenirgn-orders}
+
+For oath hearings see [[affiliation-ordrsldwrd|the Sealed Word]], for the gate [[affiliation-twinbldrdr|the Twinblade Order]] and for the city [[affiliation-ordershnvw|the Ashen Vow]].
