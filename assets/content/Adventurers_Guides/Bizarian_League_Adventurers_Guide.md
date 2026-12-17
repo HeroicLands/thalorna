@@ -26,13 +26,28 @@ data: {packFolder: adventurersguides, culture: byzarianclt}
 >
 > At the door the buyer asked whether the seller would carry his spring silk. The seller said he would, on the same terms.
 
-_From [[lore-byzarianclt|the Bizarians]] and [[affiliation-byzarianlg|the Bizarian League]]._
+From [[lore-byzarianclt|the Bizarians]] and [[affiliation-byzarianlg|the Bizarian League]].
 
 **The merchants still had a day.** That's why they could ask an arbitrator to reset the delivery date. The buyer has one more stop to make before sunset. He promised the silk to a third house, and he needs that house to agree to a new date too. Once the deadline passes, the debt stands.
 
-Would you hire the same seller again? In the [[affiliation-byzarianlg|Bizarian League]], you know something valuable about him now. He came to the hearing in time for you both to act. A counting-house apprentice learns from [[lore-wardensayings|The Sayings of the First Warden]] to declare a fault just as promptly. If the wool is damp, tell the buyer before the sale, even if it costs your master money.
+Would you hire the same seller again? In the [[affiliation-byzarianlg|Bizarian League]], you know something valuable about him now. He came to the hearing in time for you both to act. A counting-house apprentice learns to declare a fault just as promptly. If the wool is damp, tell the buyer before the sale, even if it costs your master money.
 
-Caravans cross a high plateau between the eastern passes and the western sea. A bale of silk can change hands several times on the way. In the [[place-karvashion2|caravan yards of Karvashion]], ask the scribe to read your terms aloud. Change the bargain while you still can, before the seals go on.
+Caravans cross a high plateau between the eastern passes and the western sea. A bale of silk can change hands several times on the way. In the caravan yards of [[place-karvashion2|Karvashion]]{lang="biza"}, ask the scribe to read your terms aloud. Change the bargain while you still can, before the seals go on.
+
+: On terms
+
+In your first month at a counting house you copy out [[lore-wardensayings|The Sayings of the First Warden]].
+
+::: {.verse form=sayings work=terms lang=en}
+Write it down. Then have it read aloud. Then seal it./
+.The man who seals what he has not heard has bought a bale in a sack.
+:::
+
+::: {.verse form=sayings work=terms lang=biza}
+Zervarin, darzarin taret, toteir sfradarin‼/
+.Anerit er sfradarin teir heir uf akherin/
+.esh anerit er agorarin zalvin en zharzhel.
+:::
 
 ## A Character from Here {#a-character-from-here}
 
@@ -50,10 +65,10 @@ See [[lore-byzarianclt#house-guild-and-name|your household, apprenticeship and g
 ## At a Glance {#at-a-glance}
 
 Where
-: About 1,200,000 people live in the [[place-byzariargn|Bizaria Region]], in eastern [[place-heladrgn|Hellád]]. Follow the coast of the [[place-vylarianse|Vilérian Sea]] to the straits and climb inland from the ports.
+: About 1,200,000 people live in the [[place-byzariargn|Bizaria]]{lang="biza"} Region, in eastern [[place-heladrgn|Hellád]]{lang="helo"}. Follow the coast of the [[place-vylarianse|Vilérian Sea]] to the straits and climb inland from the ports.
 
 Where to begin
-: [[place-nesthiros2|Nesthiros]] for ships, [[place-khryshteikhos2|Krusteikhos]] for banking, Karvashion for a caravan east or south. [[place-orashion2|Órashion]] has the forges and [[place-argyrteikhos2|Argirteikhos]] guards the main eastern pass.
+: [[place-nesthiros2|Nesthiros]]{lang="biza"} for ships, [[place-khryshteikhos2|Krusteikhos]]{lang="biza"} for banking, [Karvashion]{lang="biza"} for a caravan east or south. [[place-orashion2|Órashion]]{lang="biza"} has the forges and [[place-argyrteikhos2|Argirteikhos]]{lang="biza"} guards the main eastern pass.
 
 Who decides
 : Each city-state keeps its courts, guard and council. Both parties to a contract choose an arbitrator. The guilds enforce the decision. Imperial officers control the passes, tariffs and military muster.
@@ -62,7 +77,7 @@ Work and pay
 : Herders supply wool and hides. Mining towns sell iron, copper and silver. Caravans bring silk, spices and incense. The five cities strike their own coins and keep accounts in [[lore-vylrncrncy|Vilérian Currency]].
 
 Speech and worship
-: Traders write the [[skill-byzarnlng|Bizarian Language]] in [[skill-helnkscrpt|Helónika]]. Monks of the [[affiliation-eastrnrite|Eastern Rite]] keep the civic festivals. Temples of the [[affiliation-ashanpnthn|Ashaian Pantheon]] serve many families on the caravan roads.
+: Traders write the [[skill-byzarnlng|Bizarian Language]] in [[skill-helnkscrpt|Helónika]]{lang="helo"}. Monks of the [[affiliation-eastrnrite|Eastern Rite]] keep the civic festivals. Temples of [[affiliation-ashanpnthn|the Twelve of the Flame]] serve many families on the caravan roads.
 
 The year
 : [[lore-helladcal|101 of the Free Cities]], or 640 AF.
@@ -73,15 +88,15 @@ Start an introduction with your craft and the name of the person who taught you.
 
 A second examination admits you as a journeyman. To take pupils of your own, present an original piece of work to the masters and win their vote. In the [[affiliation-crtgrphrsgldbyzrnlg|Cartographers' Guild]], the person chairing that council is a woman. A master seals civil maps in red wax and military ones in black. The [[place-crtgrphcarch|Cartographic Archive]] keeps the charts.
 
-Suppose your father has saved a place for you in the family counting house. Do you take it? [[being-alykosmpsn|Alikos Bridutis]], the son of a silk trader, went against his father's wishes and apprenticed himself to a healer. At [[place-selimara|Selímara]] he teaches young physicians. He gives the patient his diagnosis before he tells anyone else in the family.
+Suppose your father has saved a place for you in the family counting house. Do you take it? [[being-alykosmpsn|Alikos Bridutis]]{lang="biza"}, the son of a silk trader, went against his father's wishes and apprenticed himself to a healer. At [[place-selimara|Selímara]]{lang="biza"} he teaches young physicians. He gives the patient his diagnosis before he tells anyone else in the family.
 
 ### Who feeds the cities?
 
-On the plateau the seasons decide when a family moves its sheep. [[being-smrnorenkt|Samarina Oreinikot]] raises fine wool there under her own name. A winter loss can leave a herder short of the weight promised to a buyer. A buyer on the coast may already have sold that wool to a shipper.
+On the plateau the seasons decide when a family moves its sheep. [[being-smrnorenkt|Samarina Oreinikot]]{lang="biza"} raises fine wool there under her own name. A winter loss can leave a herder short of the weight promised to a buyer. A buyer on the coast may already have sold that wool to a shipper.
 
 Upland families resent being talked down to by the towns that buy their wool. The ports depend on the uplands for clothes and food. On the coast, families of several peoples have married into one another for generations. In the caravan towns, [[lore-dunhariclt|Dunhari]] and Khazrini merchants keep their own speech, faiths and laws in their quarters.
 
-That difference matters when a sale goes wrong. In Karvashion a Dunhari merchant and a local house dispute a sale. The merchant's quarter claims the right to hear the case. The house wants the city's court.
+That difference matters when a sale goes wrong. In [Karvashion]{lang="biza"} a Dunhari merchant and a local house dispute a sale. The merchant's quarter claims the right to hear the case. The house wants the city's court.
 
 ## How to settle a quarrel
 
@@ -91,15 +106,15 @@ If you break a leg and can't deliver on time, **go together before the payment o
 
 Your standing in town matters too. A freeman appears on the city's register and can trade in its markets and plead in its courts. A resident has the city's protection without those rights. Someone struck from the register loses protection and every contract becomes void. A monastery can still offer shelter.
 
-A ruling can settle the money and leave two sisters unable to speak. In Órashion, [[being-helnmystks|Bazia Lokios]] of [[affiliation-sacredforge|the Sacred Forge]] helps families make peace after a betrayal. She shows her own scars to people ashamed of theirs.
+A ruling can settle the money and leave two sisters unable to speak. In [Órashion]{lang="biza"}, [[being-helnmystks|Bazia Lokios]]{lang="biza"} of [[affiliation-sacredforge|the Sacred Forge]] helps families make peace after a betrayal. She shows her own scars to people ashamed of theirs.
 
 ## A year on the road
 
 At the [Feast of Thresholds]{.name data-type="lore/gathering"}, spouses renew their vows and merchants renew agreements before witnesses. Stay up the night before at a monastery. After each verse of [[lore-firstterms|The Hymn of the First Terms]], the whole congregation answers with the words of a guarantor.
 
-In spring the priests of [[affiliation-pozeras|Pozeras]] anoint travelers before they leave. Come home at the autumn equinox and you can contribute to the next set of guides and maps. People gather the stories of journeys completed safely. What would you tell them about the well where you stopped last?
+In spring the priests of [[affiliation-pozeras|Pozeras]]{lang="vyl"} anoint travelers before they leave. Come home at the autumn equinox and you can contribute to the next set of guides and maps. People gather the stories of journeys completed safely. What would you tell them about the well where you stopped last?
 
-In late autumn families light black candles in the windows and speak the names of the dead. If your house has a tomb at [[place-nykhtion|Nikhtion]], someone has to keep up the payments for its care. Listen to the widow in [[lore-silkkeeping|The Keeping of the Silk House]] for what that duty costs a family.
+In late autumn families light black candles in the windows and speak the names of the dead. If your house has a tomb at [[place-nykhtion|Nikhtion]]{lang="biza"}, someone has to keep up the payments for its care. Listen to the widow in [[lore-silkkeeping|The Keeping of the Silk House]] for what that duty costs a family.
 
 ## Before You Go {#before-you-go}
 
@@ -107,21 +122,21 @@ In late autumn families light black candles in the windows and speak the names o
 
 A caravanserai is a fortified inn with room for merchants, drivers and animals. The master feeds a guest before naming a price. Enjoy the food. There's still a bill to agree on.
 
-| Occasion          | Say                 | Meaning         |
-| ----------------- | ------------------- | --------------- |
-| Meeting           | _Kairet_            | Hello.          |
-| Receiving a guest | _Kelir hikatin_     | Welcome.        |
-| Giving thanks     | _Dorasirarin toum_  | Thank you.      |
-| Answering thanks  | _Aneghir dorashin_  | You're welcome. |
-| Parting           | _Érkharin in sotin_ | Go safely.      |
+| Occasion          | Say                              | Meaning         |
+| ----------------- | -------------------------------- | --------------- |
+| Meeting           | [Kairet]{lang="biza"}            | Hello.          |
+| Receiving a guest | [Kelir hikatin]{lang="biza"}     | Welcome.        |
+| Giving thanks     | [Dorasirarin toum]{lang="biza"}  | Thank you.      |
+| Answering thanks  | [Aneghir dorashin]{lang="biza"}  | You're welcome. |
+| Parting           | [Érkharin in sotin]{lang="biza"} | Go safely.      |
 
 **Introductions.** Give your trade, then your master or guild. If you're traveling without a guild, name the captain, company or house you answer to. A given name comes before a house name. Use the office if you're unsure how to address an official. See the [[doc-titlelexcn|Title Lexicon]].
 
-A house name ends in a sharp consonant. The ending names a trade (_-ákit_), a place (_-íkot_), a forebear (_-ídek_) or an eastern founder (_-zát_). Say Karvashion _kahr-vah-SHEE-ohn_ and Órashion _OH-rah-shee-ohn_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+A house name ends in a sharp consonant. The ending names a trade ([-ákit]{lang="biza"}), a place ([-íkot]{lang="biza"}), a forebear ([-ídek]{lang="biza"}) or an eastern founder ([-zát]{lang="biza"}). Say [Karvashion]{lang="biza"} (kahr-vah-SHEE-ohn) and [Órashion]{lang="biza"} (OH-rah-shee-ohn). See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 ### What a day's pay buys {#prices}
 
-Eight silver Bits make an Ardin. A common meal can take a day's pay. A night's lodging costs at least as much again.
+Eight silver Bits make an [Ardin]{lang="vyl"}. A common meal can take a day's pay. A night's lodging costs at least as much again.
 
 | Goods or work         | Bits |
 | --------------------- | ---: |
@@ -133,31 +148,31 @@ Eight silver Bits make an Ardin. A common meal can take a day's pay. A night's l
 
 **At the border.** Allow for the League's toll and the imperial tariff. Keep the load and its paperwork together. For a disputed measure, coin or quality, ask for the Warden of the Weights. Drawing a map of a League fortification without guild oversight is treason.
 
-## The Road Through Bizaria
+## The Road Through [Bizaria]{lang="biza"}
 
 From the sea the land rises to a plateau and then to mountains. Goods from the east travel the other way.
 
-**For a ship**, start on the fortress island of Nesthiros. Its admiralty shares power with the council. Try [[place-chrysamar|Krisamar]] for a quick turnaround and warehouses or [[place-kostaros|Kostaros]] for a smaller harbor. The road inland from Nesthiros climbs to Krusteikhos. The [[place-merchanthall|Merchant Hall of Krusteikhos]] houses both the exchange and the League council.
+**For a ship**, start on the fortress island of [Nesthiros]{lang="biza"}. Its admiralty shares power with the council. Try [[place-chrysamar|Krisamar]]{lang="biza"} for a quick turnaround and warehouses or [[place-kostaros|Kostaros]]{lang="biza"} for a smaller harbor. The road inland from [Nesthiros]{lang="biza"} climbs to [Krusteikhos]{lang="biza"}. The Merchant Hall of [[place-merchanthall|Krusteikhos]]{lang="biza"} houses both the exchange and the League council.
 
-**For a craft**, visit [[place-byzaris|Bizaris]]. The heads of twelve guilds govern the town. Hideworkers buy leather from the southern uplands. For metalwork take the road toward Órashion, where the guild masters sit as equals with the merchant princes. Beyond the forges lie the independent clans of the [[place-vezhnrholds|Vezhnur Holds]].
+**For a craft**, visit [[place-byzaris|Bizaris]]{lang="biza"}. The heads of twelve guilds govern the town. Hideworkers buy leather from the southern uplands. For metalwork take the road toward [Órashion]{lang="biza"}, where the guild masters sit as equals with the merchant princes. Beyond the forges lie the independent clans of the [[place-vezhnrholds|Vezhnur]]{lang="biza"} Holds.
 
-**For a guide**, ask a master of one of Karvashion's caravanserais. The masters sit on the city council. They can make an introduction, find lodging or arrange help for the road.
+**For a guide**, ask a master of one of [Karvashion]{lang="biza"}'s caravanserais. The masters sit on the city council. They can make an introduction, find lodging or arrange help for the road.
 
 ### The Marches
 
 The five cities pay together to guard three frontier districts called marches. Each city sends conscripts. The League council appoints the lords of the northern and eastern frontiers.
 
-**East.** The [[place-eastrnmrch|Eastern March]] descends from Argirteikhos toward the [[place-khzryndsrtrgn|Khazrin Desert]]. Snow closes the passes from late autumn to spring. Raiders threaten supply wagons. Keep to the paved pass road with forts a day's march apart. Refill at the foothill springs before leaving for the oases. The monks of the [[place-eastgatehse|House of the East Gate]] keep the crossing records and speak with the peoples beyond.
+**East.** The [[place-eastrnmrch|Eastern March]] descends from [Argirteikhos]{lang="biza"} toward the [[place-khzryndsrtrgn|Khazrin]]{lang="khaz"} Desert. Snow closes the passes from late autumn to spring. Raiders threaten supply wagons. Keep to the paved pass road with forts a day's march apart. Refill at the foothill springs before leaving for the oases. The monks of the [[place-eastgatehse|House of the East Gate]] keep the crossing records and speak with the peoples beyond.
 
-**North.** From Krusteikhos follow the grain wagons through the [[place-northrnmrch|Northern March]] toward [[place-velanthrgn|Velanthia]]. Wagons come south from late summer until snow closes the pass. For horses, take the drove road farther east.
+**North.** From [Krusteikhos]{lang="biza"} follow the grain wagons through the [[place-northrnmrch|Northern March]] toward [[place-velanthrgn|Velanthia]]{lang="velt"}. Wagons come south from late summer until snow closes the pass. For horses, take the drove road farther east.
 
-**South.** Village councils hold the [[place-southrnmrch|Southern March]] in common. From Karvashion follow the wells and customs posts toward [[place-dunharargn|Dunhara]]. Beyond the border of the [[affiliation-kngdmmrdd|Kingdom of Amradad]], drovers reach [[place-shorvakhend|Shorvakhend]] in an hour on horseback.
+**South.** Village councils hold the [[place-southrnmrch|Southern March]] in common. From [Karvashion]{lang="biza"} follow the wells and customs posts toward [[place-dunharargn|Dunhara]]{lang="dunh"}. Beyond the border of the Kingdom of [[affiliation-kngdmmrdd|Amradad]]{lang="dunh"}, drovers reach [[place-shorvakhend|Shorvakhend]]{lang="dunh"} in an hour on horseback.
 
 ## Glossary {#glossary}
 
 A **charter** sets out a trade's rights and duties. A **seal** is a master's personal mark. The **register** records who holds the freedom of a city.
 
-The **Ardin** is silver, the **Bit** cut silver and the **Solden** gold. For large sums the [[affiliation-danvar|Danvar]] issue paper money called **scrip**.
+An [Ardin]{lang="vyl"} is silver, a **Bit** cut silver and a [Solden]{lang="vyl"} gold. For large sums the [[affiliation-danvar|Danvar]]{lang="vyl"} issue paper money called **scrip**.
 
 ```sql {layout=glossary section-level=3}
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-byzarianclt' AND common
@@ -174,10 +189,10 @@ Why are there imperial officers on a League road?
 : Follow [[lore-heladcompact|the pact of the five cities]] through [[lore-heladeastwar|the Eastern War]] and the claims of the [[affiliation-vylarinmpr|Vilérian Empire]]. Compare [[lore-fivedefects|The Five Defects]], the story told to apprentices.
 
 Who holds the seal?
-: Compare the governments of [[affiliation-khryshteikhos|Krusteikhos]], [[affiliation-nesthiros|Nesthiros]], [[affiliation-karvashion|Karvashion]], [[affiliation-argyrteikhos|Argirteikhos]] and [[affiliation-orashion|Órashion]]. For a licensed magical trade see [[affiliation-ordoarcanis|Thordimalon]].
+: Compare the governments of [[affiliation-khryshteikhos|Krusteikhos]]{lang="biza"}, [[affiliation-nesthiros|Nesthiros]]{lang="biza"}, [[affiliation-karvashion|Karvashion]]{lang="biza"}, [[affiliation-argyrteikhos|Argirteikhos]]{lang="biza"} and [[affiliation-orashion|Órashion]]{lang="biza"}. For a licensed magical trade see [[affiliation-ordoarcanis|Thordimalon]]{lang="vyl"}.
 
 What do they sing at the forts?
-: Try [[lore-twosealed|The Song of the Two-Sealed]]. The monks tell another story in [[lore-lifekitvarn|Kitvarion of the Gate]].
+: Try [[lore-twosealed|The Song of the Two-Sealed]]. The monks tell another story in [[lore-lifekitvarn|Kitvarion]]{lang="biza"} of the Gate.
 
 **For the Game Master** · [[doc-byzariagm|Bizarian League (GM)]]
 
