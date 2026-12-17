@@ -45,11 +45,7 @@ Merchants from [[place-nepaxel|Ne' P'ashel]] send goods down the river for the p
 
 ## Politics {#present}
 
-[[being-chakulish|Ch'akul Ish]] is the Ne'kalmah and keeps the city's fleet, and the fleet is his and so are the cords that count it. The inspectors who come to Ts'alam Ne' come by appointment and count the warehouses he shows them, and he is said to keep a second set of cords they never see. The waterfront half quarrels over cargo, wharf space and pay more than any other part of the south. A fisherman's son who owns three trading canoes can build in the upper city, and the priesthood takes its levy from every cargo.
-
-## History {#history}
-
-A white shrine stands on every headland of the coast north and south of the port, each in sight of the next, and the ships sail from one to the next and never out of sight of one. The port is ruled for the Ts'enmah by a lord of the sea, the Ne'kalmah, who keeps the city's fleet and pays its tribute to the capital in metal, cacao and feathers. The shore shrines belong to the road priests of Shilan Ish'lan.
+[[being-chakulish|Ch'akul Ish]] is the Ne'kalmah. He is said to keep a second set of cords that the inspectors never see. A fisherman's son who owns three trading canoes can build in the upper city, and the priesthood takes its levy from every cargo.
 
 ## See Also {#see-also}
 

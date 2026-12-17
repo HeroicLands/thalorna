@@ -14,7 +14,7 @@ The Sleeping Pyramid, Kul'qat Ishan, lies in the sand seas of northern [[place-c
 
 ## History {#history}
 
-The pyramid is five smooth tiers of steep plastered sides, painted white and banded with red, with a stair on its north face and a small square shrine on top. The dunes bury it and uncover it, and no two years show the same part of it. A winter of hard west winds strips it to its third tier or lower, and the first spring storm from the east begins to bury it again. Painted jars stand along the walls of its cleared rooms, some of them full of dust that was once grain. Nobody names the people who built it.
+Nobody names the people who built it.
 
 ## The Pyramid
 
@@ -34,7 +34,7 @@ The traders say the pyramid shows itself after a winter of hard west winds, and 
 
 ## Current Situation {#present}
 
-Most years only the small white shrine shows on the dune crest. After a winter of hard west winds the dune moves off and the five painted tiers stand clear, and the northern traders who find it uncovered take what they can carry from the clear rooms. The rooms of the lower tiers are full of sand to the ceiling, and a party that digs into one brings the sand above it down on its own heads. The traders say to leave before the wind turns.
+After a winter of hard west winds the dune moves off and the five painted tiers stand clear, and the northern traders who find it uncovered take what they can carry from the clear rooms. The rooms of the lower tiers are full of sand to the ceiling, and a party that digs into one brings the sand above it down on its own heads. The traders say to leave before the wind turns.
 
 ## See Also {#see-also}
 

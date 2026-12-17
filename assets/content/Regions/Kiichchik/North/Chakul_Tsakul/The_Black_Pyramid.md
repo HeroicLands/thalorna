@@ -14,7 +14,7 @@ The Black Pyramid, Kul'qat P'uqan, stands at the closed end of the deepest box c
 
 ## History {#history}
 
-The lower tiers keep their shape, with blocks fitted without mortar so close that no blade goes between them, and each tier is faced with a band of carving: a row of masked heads in profile, all facing the stair. The upper faces are fused and run like wax, and the last mile of the canyon floor is a road of fused gravel. Nobody names the builders. Nal'uk K'anul keeps his hoard in the temple on the top, and the bones along the glazed road are the thieves and dragon-slayers who came before.
+Nobody names the builders.
 
 ## The Canyon
 
@@ -32,7 +32,7 @@ Nobody comes to the Black Pyramid but thieves and those who come to kill the dra
 
 ## Current Situation {#present}
 
-Nal'uk K'anul keeps his hoard in the temple on the top, and the hoard spills from the doorway onto the stair. Nobody comes but thieves and those who come to kill the dragon, and their bones lie in drifts on the glazed road. The guides of the badlands take a party to the mouth of the canyon and no further, and the traders who leave goods at the foot of one mesa call the pyramid the dragon's house.
+Nal'uk K'anul keeps his hoard in the temple on the top, and the hoard spills from the doorway onto the stair.
 
 ## See Also {#see-also}
 

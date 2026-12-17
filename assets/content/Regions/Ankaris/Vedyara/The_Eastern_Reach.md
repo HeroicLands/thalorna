@@ -3,7 +3,7 @@ shortcode: estrnreach
 name: {full: The Eastern Reach}
 type: place
 subType: feature
-description: "The arc of the Grazian range that turns east toward Tantsou—narrower than the Southern Wall, colder, and crossed by the two passes the Hvarn keep."
+description: "The arc of the Grazian range that turns east toward Tantsou: narrower than the Southern Wall, colder, and crossed by the two passes the Hvarn keep."
 tags: [mountain, frontier, inland]
 data:
   lore: []
@@ -15,7 +15,7 @@ data:
 
 The [Eastern Reach]{.name ref=place-estrnreach} is where [[place-graznmntns|the Grazian Mountains]] leave the [[place-vedyarargn|Vedyara Region]]'s northern margin and swing east toward the western frontier of [[place-tantsouregin|Tantsou]]. It is the overland barrier between the two great eastern civilizations, and the only reason either of them has ever had to think about the other.
 
-The Reach is lower than [[place-sthrnwall|the Southern Wall]] and narrower, which does not make it kinder. What it lacks in altitude it makes up in weather. A [[affiliation-hvarnguides|Hvarn]] **Fort-carrier**, walking a lowland factor up toward the cols, says it in two sentences: "The storms come up the eastern valleys with no warning you will notice. Count the season in days, as you would count a meal, because the Wall's weeks are not ours." Two crossings serve it—[[place-jnanadvar|Jnanadvar]], which envoys and scholars use, and [[place-shankhadvr|Shankhadvar]] under [[place-kalashkhr|Kalashikhar]], which almost nobody uses—and both are Hvarn ground.
+The Reach is lower than [[place-sthrnwall|the Southern Wall]] and narrower, which does not make it kinder. What it lacks in altitude it makes up in weather. A [[affiliation-hvarnguides|Hvarn]] **Fort-carrier**, walking a lowland factor up toward the cols, says it in two sentences: "The storms come up the eastern valleys with no warning you will notice. Count the season in days, as you would count a meal, because the Wall's weeks are not ours." Two crossings serve it: [[place-jnanadvar|Jnanadvar]], which envoys and scholars use, and [[place-shankhadvr|Shankhadvar]] under [[place-kalashkhr|Kalashikhar]], which almost nobody uses. Both are Hvarn ground.
 
 ## The Gorges and the Forest
 
@@ -29,7 +29,7 @@ Below the Gorges the ground falls into forest that no janpoda has ever sent an a
 
 ## Converging Interests {#present}
 
-Two crossings serve the Reach and both are Hvarn ground: [[place-jnanadvar|Jnanadvar]], which envoys and scholars use, and [[place-shankhadvr|Shankhadvar]], which almost nobody uses. Between them the ice dragon [[being-listener|the Listener]] holds the high glaciers, and the Hvarn guides steer their parties round his ground. The smithing clans of [[place-slvrgorges|the Silver Gorges]] hold their workings by prerogatives older than the charter of [[affiliation-shikhalaya|Shikhalaya]] that supposedly grants them. Below the Gorges the forest has never received an assembly from any janpoda, and rumors of [[lore-flksenali|Senali]] enclaves there and Khazari halls above the tree line are old, consistent and unconfirmed. [[affiliation-tantsouempr|Tantsou]] keeps the way-station [[place-kwisen|Kwisen]] beyond the throat of Jnanadvar and takes a documented interest in who comes through it; its frontier officers hold an accurate register of every Vedyari caravan.
+Between the two crossings the ice dragon [[being-listener|the Listener]] holds the high glaciers, and the Hvarn guides steer their parties round his ground. Tantsou's frontier officers hold an accurate register of every Vedyari caravan that crosses the Reach.
 
 ## See Also {#see-also}
 

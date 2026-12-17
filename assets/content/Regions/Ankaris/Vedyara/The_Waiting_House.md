@@ -34,7 +34,7 @@ The house's difficulty is not the court. It is the gap between the conch and the
 
 ## The Present {#present}
 
-The house holds sealed parcels for a fee, by the day, for any house that asks. Parcels go in at the ground-floor counter under their owners' seals and are entered on the ledger as storage; the seals are honored and no consignment has been lost in four generations. The Kulena of the quarter holds the house's charter in his records, the crown's assay has no interest in a building that neither cuts nor sells, and two of the [Nine Houses]{.name data-type="affiliation"} use it regularly. Strangers arrive at all hours carrying small things they do not open.
+Two of the [Nine Houses]{.name data-type="affiliation"} use the house regularly, and the Kulena of the quarter holds its charter.
 
 ## See Also {#see-also}
 

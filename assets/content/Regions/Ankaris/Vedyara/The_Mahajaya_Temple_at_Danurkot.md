@@ -32,10 +32,10 @@ The temple deals with the cremation-ground priests outside the walls at arm's le
 
 ## The Present {#present}
 
-The temple's great hall is where the sabhra meets, and its senior priest convenes it. The bowmen-priests keep the Watch of the Bow-String the night before any major engagement involving Danurkot graduates, for every engagement they hear of in time. A janpoda of thirty thousand people has graduates in the field of half a dozen kingdoms at once, and the Watch is the observance that costs. The **Ritrija** households sit in and around the temple, made wealthy by janpoda standards by the donations of academy graduates, and the four academy masters sit with the senior priest at every formal session of the sabhra. The temple deals with the cremation-ground priests outside the walls at arm's length.
+The bowmen-priests keep the Watch of the Bow-String for every engagement they hear of in time.
 
 ## See Also {#see-also}
 
 - [[place-bowfort|The Bow-Fort]] · [[place-danurkot|Danurkot]]
-- [[affiliation-mahajaya|Mahajaya]]—the preserver-goddess
+- [[affiliation-mahajaya|Mahajaya]]: the preserver-goddess
 - [[affiliation-dnrktjnpd|Danurkot Janpoda]]

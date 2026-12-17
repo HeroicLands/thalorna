@@ -16,13 +16,13 @@ It is a disc two paces across that rises out of the shrine floor. It is not set 
 
 ## History {#history}
 
-Nothing else touches the disc. It has never been marked by the mallet, cracked by frost or moved, and two generations of the families have tried to lift it out to see what lies beneath. It does not come up. The shrine's walls are scratched with the names of those who struck it and the counts of their harvests. The fortress's cords cover four centuries, and every terraced slope within a day's walk of the pass has slid at least once in them. The eastern slope below the shrine never has.
+The shrine's walls are scratched with the names of those who struck the disc and the counts of their harvests. The fortress's cords cover four centuries.
 
 ## The Note
 
 At every planting the eldest of the terrace families climbs to the shrine at dawn and strikes the disc once with a wooden mallet. It gives one flat note with no echo, a sound more felt in the chest than heard, and the families plant that day. The note has always been the same. For the last two plantings it has not: it is duller, shorter and harder to feel, though the disc looks and feels exactly as it always has.
 
-Nothing else touches it. It has never been marked by the mallet, cracked by frost or moved by anything, and two generations of the families have tried to lift it out to see what lies beneath. It does not come up. The shrine's walls are scratched over with the names of those who struck it and the counts of their harvests, and the scratching stops at the disc's edge.
+Nothing else touches it. It has never been marked by the mallet, cracked by frost or moved by anything, and two generations of the families have tried to lift it out to see what lies beneath. It does not come up. The scratching on the shrine's walls stops at the disc's edge.
 
 ## Who Keeps It
 
@@ -32,11 +32,11 @@ The terrace families hold that the note calls the rain. In their account, the fi
 
 ## What Is There Now {#present}
 
-The terrace families strike the disc at every planting, and for the last two plantings the note has been duller and shorter. The shrine-keeper means to have a disc of steel cast at [[place-nekiahkul|Ne' Ki'ahkul]] and laid over the Rain-Drum to be beaten instead. The terrace families want nothing laid on it, and each side names the year that proves its point. To the families a dull note means a dry year, and the last two have frightened them more than any raid.
+The terrace families strike the disc at every planting, and for the last two plantings the note has been duller and shorter. The shrine-keeper means to have a disc of steel cast at [[place-nekiahkul|Ne' Ki'ahkul]] and laid over the Rain-Drum to be beaten instead. The terrace families want nothing laid on it, and each side names the year that proves its point.
 
 ## Hooks {#hooks}
 
-- **The steel disc.** The shrine-keeper means to have a disc of steel cast at [[place-nekiahkul|Ne' Ki'ahkul]], laid over the Rain-Drum and beaten instead, so that the note rings true again. The terrace families want nothing laid on it at all. A party carrying goods up the pass is asked to bring the steel up, and asked by the families to lose it on the way.
+- **The steel disc.** The shrine-keeper wants the note to ring true again. The terrace families want nothing laid on the Rain-Drum at all. A party carrying goods up the pass is asked to bring the steel up, and asked by the families to lose it on the way.
 - **The two years.** The rains at the last two plantings were one good and one poor. Each side of the quarrel tells the party the year that proves its point, and each wants the party to say so to the lord of the lower half.
 - **The slide.** A terraced slope across the valley came down in the last rains and buried a village's fields. The eastern families want the Rain-Drum struck out of season, which has never been done, and the shrine-keeper refuses.
 

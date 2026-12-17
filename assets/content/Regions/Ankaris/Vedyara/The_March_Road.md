@@ -3,7 +3,7 @@ shortcode: marchroad
 name: {full: The March Road}
 type: place
 subType: feature
-description: "The road round the western end of the Grazian wall—the one way into Vedyara that crosses no pass, and the one a steppe host came down."
+description: "The road round the western end of the Grazian wall: the one way into Vedyara that crosses no pass, and the one a steppe host came down."
 tags: [frontier, caravan, inland]
 data:
   lore: []
@@ -33,7 +33,7 @@ Four centuries ago a steppe host, [[lore-hndrdbnnrs|the Storm of the Hundred Ban
 
 ## Converging Interests {#present}
 
-The road is the oldest trade route Vedyara has and the one that moves in bulk: grain and salt by the wagon, for eight months of the year. It is priced by the stage between water, and escort is sold by the stage. A caravan that will not pay for escort across the last stage usually pays a sheikh instead, and the two cost within a little of each other. East and inland go horses, hides, wool, dates and coast-pan salt; west and outward go cotton, grain, worked metal, sugar and the goods of the river country. Pilgrims travel both ways under [[affiliation-bhumipal|Bhumipal]]'s treaty with the Kingdom and pay nothing. Every fort on the road was built with a steppe host in mind, and the road bends south round [[place-lantustal|Lantustal]] and is chained there at sunset.
+The road is the oldest trade route Vedyara has and the one that moves in bulk: grain and salt by the wagon, for eight months of the year. It is priced by the stage between water, and escort is sold by the stage. Every fort on the road was built with a steppe host in mind, and the road bends south round [[place-lantustal|Lantustal]] and is chained there at sunset.
 
 ## See Also {#see-also}
 

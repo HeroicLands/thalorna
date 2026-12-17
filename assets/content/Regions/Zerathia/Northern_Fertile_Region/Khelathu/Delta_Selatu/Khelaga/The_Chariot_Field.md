@@ -44,7 +44,7 @@ The chariot corps broke here against a Vilérian army in 2407 ST (297 AF), and t
 
 ## What Is There Now {#present}
 
-Boatmen do not moor on the western shore of the western channel. On the anniversary and on any night when the water stands, the presences the boatmen call hunters appear and kill, and a body found at the edge in the morning is something the town has seen. Each year the chariot families set lamps afloat at dusk along the channel for their dead, and the Vilérian pit lies on the same bank under the mound the reeds have taken. Vilérian envoys ask leave to visit their own dead, and the court treats the request as a lever. A Reading held at the edge quiets the field for the night it is held and no longer.
+Boatmen do not moor on the western shore of the western channel. On the anniversary and on any night when the water stands, the presences the boatmen call hunters appear and kill, and a body found at the edge in the morning is something the town has seen.
 
 ## Hooks {#hooks}
 

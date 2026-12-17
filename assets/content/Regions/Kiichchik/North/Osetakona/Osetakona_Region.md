@@ -3,7 +3,7 @@ shortcode: osetakonargn
 name: {full: Osetakona Region, demonym: Osetakona}
 type: place
 subType: region
-description: "Lakes, rivers, portage routes and maple forest running to the eastern ocean—the land of the Maple People, in Northern Kì'ìch'chik."
+description: "Lakes, rivers, portage routes and maple forest running to the eastern ocean: the land of the Maple People, in Northern Kì'ìch'chik."
 tags: [region]
 data:
   borders:
@@ -67,7 +67,7 @@ The Maple People's canoes carry copper, furs, maple sugar and dried fish along t
 
 ## Current Situation {#present}
 
-The great council of the Grove sits at Ostakaten, the Kettle, in the Falls Country. The Grove contests [[place-hanalxilanrgn|Ha'nal Shi'lan]] with the One Fire to the southwest, and its canoes carry copper, furs, maple sugar and dried fish along the waterways to the frontier and beyond. Its copper reaches every corner of the north, and the One Fire's engravers depend on it.
+The Grove contests [[place-hanalxilanrgn|Ha'nal Shi'lan]] with the One Fire to the southwest.
 
 ## See Also {#see-also}
 
