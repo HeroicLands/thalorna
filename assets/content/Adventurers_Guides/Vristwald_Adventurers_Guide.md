@@ -82,11 +82,11 @@ At the center of the forest stands [[place-vethwald|Vethwald]]{lang="varo"}, the
 
 ## Three Seats, No Throne
 
-Each of the three village elders is a [[lore-frodradrnk|Frodrád]]{lang="varo"}. Together they form the council, with one vote apiece. Which seat holds the most influence varies from village to village. At [Grimholt]{lang="varo"} the Other Chief has the strongest voice because the landing depends on honest accounts. In [[place-dunkelwald|Dunkelwald]]{lang="varo"} the Shaman keeps the oldest rites.
+The three [[lore-frodradrnk|village elders]] form the council, with one vote apiece. Which seat holds the most influence varies from village to village. At [Grimholt]{lang="varo"} the Other Chief has the strongest voice because the landing depends on honest accounts. In [[place-dunkelwald|Dunkelwald]]{lang="varo"} the Shaman keeps the oldest rites.
 
 The [Weskár]{lang="varo"} (Shaman) chooses and trains an apprentice. Band leaders compete for the War Chief's seat by their deeds. The village chooses an Other Chief from the assistants who have proved themselves hearing matters of trade, custom and inheritance. A village can withdraw support from any elder.
 
-Below the seats runs a ladder of standing. A [Druthmund]{lang="varo"} is a full member of a kindred, holding a true name earned at [eth-kethrun]{lang="varo"}, the rite of adulthood, through a deed of significance. A [Hrodthúl]{lang="varo"} has earned a position of responsibility, such as a Shaman's apprentice or a hunting-band leader. An [Edrimund]{lang="varo"} is free and sheltered by a household not of their blood, without a voice at the moot. An [Othmund]{lang="varo"} is enslaved and answers to the mistress of the house. At the bottom stands the [Vristrith]{lang="varo"}, cast out by their own kin and claimed by nobody, owed neither shelter nor vengeance.
+Below the seats runs a ladder of standing. A [Druthmund]{lang="varo"} is a full member of a kindred, holding a true name earned at [eth-kethrun]{lang="varo"}, the rite of adulthood, through a deed of significance. A deed of renown can earn you a [[lore-hrodthulrnk|position of trust]] as a Shaman's apprentice or a hunting-band leader. An [Edrimund]{lang="varo"} is free and sheltered by a household not of their blood, without a voice at the moot. An [Othmund]{lang="varo"} is enslaved and answers to the mistress of the house. At the bottom stands the [Vristrith]{lang="varo"}, cast out by their own kin and claimed by nobody, owed neither shelter nor vengeance.
 
 Only imminent danger lets several villages' elders meet, acclaim a common War Chief and call a muster, and that command ends with the response. The brief unity has broken more than one Vilérian legion without leaving a government behind it.
 
