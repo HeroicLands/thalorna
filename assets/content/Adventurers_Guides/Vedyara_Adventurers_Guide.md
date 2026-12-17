@@ -26,7 +26,7 @@ Every caravan off the pass stops first at the fortress in the gorge, and yours d
 
 > At first light, the air in the northern pass stings your nose. Pine smoke curls above a shrine built low into the rock: a walled court and a hall where travelers crowd in from the cold. Below, the stone walls of [[place-suryagarha|Suryagarha]] close across the gorge. Beyond them, rice terraces catch the sun one green step at a time.
 >
-> In the caravan yard, yaks kneel beside lowland horses while carters call for rope and smiths strike iron. The air smells of wet wool, charcoal, and hot grain. A dark-skinned trader in indigo cotton counts bales while a porter in a russet wool cloak calls for room. A woman with warm brown skin, a black braid, and a saffron shawl brings you a steaming bowl. "Welcome to Suryagarha. I am [Chandira]{.name data-type="being/npc"} of this city, of the [Antarsena]{.name data-type="affiliation/lineage"} kulpa—my lineage. I keep the guest kitchen. Eat first; tell me what brings you here afterward." Only then do you hear that a customs clerk holds your caravan's pass-token while two merchants dispute the weight of a load. Your employer asks you to find the shrine's crossing register before the clerk sets the date. The road south is opening; will you be on it?
+> In the caravan yard, yaks kneel beside lowland horses while carters call for rope and smiths strike iron. The air smells of wet wool, charcoal, and hot grain. A dark-skinned trader in indigo cotton counts bales while a porter in a russet wool cloak calls for room. A woman with warm brown skin, a black braid, and a saffron shawl brings you a steaming bowl. "Welcome to Suryagarha. I am [Chandira]{.name data-type="being/npc"} of this city, of the [Antarsena]{.name data-type="affiliation/lineage"} kulpa, my lineage. I keep the guest kitchen. Eat first; tell me what brings you here afterward." Only then do you hear that a customs clerk holds your caravan's pass-token while two merchants dispute the weight of a load. Your employer asks you to find the shrine's crossing register before the clerk sets the date. The road south is opening; will you be on it?
 
 This is one entrance to [[place-vedyarargn|Vedyara]]. Follow the rivers south and the fortresses give way to rice fields and village assemblies; keep going and the same language carries you into a harbor where gemcutters, sailors, and merchant houses bargain over the next voyage.
 
@@ -164,3 +164,275 @@ Choose the road that catches your interest and begin there. The [[place-vedyarar
 ## Glossary
 
 These are the Vedyari words a traveler meets most often. They are written plain in these pages, the way a Vedyari says them.
+
+## Everything in Vedyara {#everything-in-vedyarargn}
+
+Use these lists to find places, peoples and governments linked to Vedyara. Follow a name to open its entry.
+
+### Polities {#vedyarargn-polities}
+
+A janpoda is a temple-republic, a group of villages federated around a temple. The confederation of janpodas comes first, then the janpodas, then the kingdoms, cities and estates.
+
+```sql {section-level=4}
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'vedyarargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+pedges(child, parent) AS (
+  SELECT p.address.canonical, unnest(p.data.parents)
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+),
+held(addr) AS (
+  SELECT p.address.canonical
+  FROM notes p
+  WHERE p.type = 'affiliation'
+    AND p.subType = 'polity'
+    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND EXISTS (
+      SELECT 1
+      FROM notes l
+      JOIN lands ON l.address.canonical = lands.addr
+      WHERE (l.data.government IN (p.address.canonical, p.documentation)
+             OR list_contains(p.data.range, l.address.canonical))
+        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+    )
+    AND NOT EXISTS (
+      SELECT 1
+      FROM notes o
+      WHERE list_contains(p.data.range, o.address.canonical)
+        AND o.address.canonical NOT IN (SELECT addr FROM lands)
+    )
+),
+inland(addr) AS (
+  SELECT addr FROM held
+  UNION
+  SELECT pedges.parent
+  FROM pedges
+  JOIN inland ON pedges.child = inland.addr
+),
+tiered AS (
+  SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
+         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
+          FROM notes q
+          WHERE list_contains(p.data.parents, q.address.canonical) AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
+         CASE WHEN p.name.full LIKE 'Janpodas of %' THEN 1 WHEN p.name.full LIKE '%Janpoda%' THEN 2 ELSE 3 END AS tier
+  FROM notes p
+  JOIN inland ON p.address.canonical = inland.addr
+  WHERE p.type = 'affiliation'
+    AND p.subType = 'polity'
+    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+)
+SELECT CASE tier WHEN 1 THEN 'The confederation' WHEN 2 THEN 'The janpodas' WHEN 3 THEN 'Kingdoms, cities and estates' ELSE 'Kingdoms, cities and estates' END AS _section,
+       slug AS _ref,
+       pname AS "Polity",
+       within AS "Within",
+
+       CASE WHEN people IS NULL THEN NULL ELSE format('{:,}', people::BIGINT) END AS "People",
+       overview AS "Overview"
+FROM tiered
+ORDER BY tier, psort COLLATE NOACCENT.NOCASE
+```
+
+### Cultures and peoples {#vedyarargn-cultures}
+
+Each culture below has its own note, with its customs.
+
+```sql
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'vedyarargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+)
+SELECT c.address.slug AS _ref,
+       c.name.full AS "Culture",
+       c.description AS "Overview"
+FROM notes c
+WHERE c.type = 'lore'
+  AND c.subType = 'culture'
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  AND c.address.canonical IN (
+    SELECT x.data.culture
+    FROM notes x
+    JOIN lands ON x.address.canonical = lands.addr
+    WHERE x.data.culture IS NOT NULL
+  )
+ORDER BY c.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Regions {#vedyarargn-regions}
+
+Each region is listed under the polity that governs it.
+
+```sql {section-level=4}
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'vedyarargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+grp(addr, label) AS (
+  SELECT p.address.canonical,
+         coalesce((SELECT q.name.full FROM notes q
+                   WHERE q.address.canonical = p.data.parents[1]
+                     AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+)
+SELECT coalesce(grp.label, 'Under no single polity') AS _section,
+       r.address.slug AS _ref,
+       r.name.full AS "Region",
+       r.description AS "Overview"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+LEFT JOIN grp ON grp.addr = g.address.canonical
+WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'vedyarargn'
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Cities and towns {#vedyarargn-towns}
+
+Each settlement is listed under the polity that governs it, largest first. The Within column names the region it lies in.
+
+```sql {section-level=4}
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'vedyarargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+grp(addr, label) AS (
+  SELECT p.address.canonical,
+         coalesce((SELECT q.name.full FROM notes q
+                   WHERE q.address.canonical = p.data.parents[1]
+                     AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+)
+SELECT coalesce(grp.label, 'Under no single polity') AS _section,
+       r.address.slug AS _ref,
+       r.name.full AS "Settlement",
+       coalesce(r.data.type, r.subType) AS "Kind",
+       CASE WHEN r.data.population.apparent IS NULL THEN NULL
+            ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
+       (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
+        FROM notes w
+        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+       r.description AS "Overview"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+LEFT JOIN grp ON grp.addr = g.address.canonical
+WHERE r.type = 'place' AND (r.subType = 'district' OR (r.subType = 'settlement' AND r.data.type IN ('metropolis', 'city', 'town')))
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Villages {#vedyarargn-villages}
+
+Villages and hamlets are counted under their polity, and each one is named in the last column. Villages with no public polity are counted in one row of their own.
+
+```sql
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'vedyarargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+)
+SELECT g.address.slug AS _ref,
+       coalesce(g.name.full, 'Villages with no public polity') AS "Polity",
+       count(*) AS "Villages",
+       string_agg('[[' || r.address.slug || '|' || r.name.full || ']]', ', ' ORDER BY r.nameSort) AS "Names"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.type = 'affiliation'
+  AND g.subType = 'polity'
+  AND NOT list_contains(coalesce(g.tags, []), 'gm')
+WHERE r.type = 'place'
+  AND r.subType = 'settlement'
+  AND (r.data.type IS NULL OR r.data.type NOT IN ('metropolis', 'city', 'town'))
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+GROUP BY g.address.slug, g.name.full, g.nameSort
+ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Sites and features {#vedyarargn-sites}
+
+Ruins, landmarks, natural features and buildings of the land, by kind.
+
+```sql
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'vedyarargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+)
+SELECT r.address.slug AS _ref,
+       r.name.full AS "Place",
+       r.subType AS "Kind",
+       (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
+        FROM notes w
+        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+       r.description AS "Overview"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+WHERE r.type = 'place'
+  AND r.subType IN ('site', 'feature', 'structure', 'route')
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
+```

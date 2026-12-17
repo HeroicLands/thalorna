@@ -3,12 +3,12 @@ shortcode: taruzeladvguide
 name: {full: Taruzel Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A player and GM introduction to the island city-states of the Confederation of Taruzelian States—their harbors, houses, guilds and quarrels, and the ways a campaign begins there.
+description: A player and GM introduction to the island city-states of the Confederation of Taruzelian States, with their harbors, houses, guilds and quarrels, and the ways a campaign begins there.
 tags: []
 data: {packFolder: adventurersguides, culture: taruzelianclt}
 ---
 
-> Late in the afternoon your ship clears the last breakwater, and [[place-besikar2|Besikar]] opens across the water all at once. The [Grand Harbor]{.name data-type="place/feature"} is a deep blue bowl ringed by fortified islands and crowded with hulls at anchor, their furled sails gone amber in the low sun. The sea breeze cools the sweat at your collar, but the quay stones still give back the day's heat through your boots. Along the waterfront the [Guild Quarter]{.name data-type="place/site"} stands in a row of marble faces—warehouses, counting houses, guild halls with bronze doors—and behind it the old city climbs in a jumble of tile roofs, washing lines and the domed roofs of covered bazaars. The air smells of tar, roasting coffee, cumin and fish laid out on wet stone. On the northern arm of the harbor, shipwrights' mallets keep time; in a dry-dock by the water a captured Vilérian warship sits on her keel blocks with her gilded stern flaking, and boys climb her props.
+> Late in the afternoon your ship clears the last breakwater, and [[place-besikar2|Besikar]] opens across the water all at once. The [Grand Harbor]{.name data-type="place/feature"} is a deep blue bowl ringed by fortified islands and crowded with hulls at anchor, their furled sails gone amber in the low sun. The sea breeze cools the sweat at your collar, but the quay stones still give back the day's heat through your boots. Along the waterfront the [Guild Quarter]{.name data-type="place/site"} stands in a row of marble faces: warehouses, counting houses and guild halls with bronze doors. Behind it the old city climbs in a jumble of tile roofs, washing lines and the domed roofs of covered bazaars. The air smells of tar, roasting coffee, cumin and fish laid out on wet stone. On the northern arm of the harbor, shipwrights' mallets keep time; in a dry-dock by the water a captured Vilérian warship sits on her keel blocks with her gilded stern flaking, and boys climb her props.
 >
 > Porters with rope pads on their shoulders run bales down the gangplanks while a customs clerk chalks a mark on each one. A broad-shouldered captain with gray in her braid argues freight with a factor in a blue silk coat, and a hill man in a goat-hair cloak, a curved knife at his belt, watches the bargaining without a word. A young woman with olive skin, black curls pinned under a green scarf and an ink-stained thumb crosses the planks toward you, a clerk at her heel with a brass coffee pot. "_Yutalush zarutan belginu_," she says, the merchants' blessing that wishes you fair winds and profitable voyages. "I am [Nadiya Pasharuni]{.name data-type="being/npc"}, of the house of [Pashar]{.name data-type="affiliation/lineage"}, and I keep its accounts on this quay. Sit. Drink." The cup is small and the coffee thick and sweet. Only after the second cup does she name a wage for guarding a cargo to [[place-qudumel2|Kudumel]], an insultingly low one, and wait, smiling, for you to argue.
 
@@ -18,7 +18,7 @@ data: {packFolder: adventurersguides, culture: taruzelianclt}
 
 ## Choose a Harbor
 
-Learn the harbor before you learn the city. Each of the five city-states keeps its own laws, militia and council, so a cargo lawful at one quay is contraband at the next. Smuggling and legal arbitrage—profiting from the gap between two cities' rules—are respectable trades here, and a party that learns the gaps has work in every port.
+Learn the harbor before you learn the city. Each of the five city-states keeps its own laws, militia and council, so a cargo lawful at one quay is contraband at the next. Smuggling and legal arbitrage, both of which profit from the gap between two cities' rules, are respectable trades here, and a party that learns the gaps has work in every port.
 
 - Besikar is the richest city and the Confederation's capital in all but name. The [[affiliation-grandcouncil|Grand Council]] meets there, the great guilds keep their headquarters in the Guild Quarter, and the old city behind the marble is a maze of tenements and bazaars where the dock workers live. Come here for money, intrigue and patrons.
 - [[place-yamuzel2|Yamuzel]] holds the narrows at the heart of the archipelago under its [[place-straitfortress|Strait Fortress]], builds the Confederation's warships, and runs on pride where Besikar runs on money. Its admirals' families govern it, and its [Veterans' Quarter]{.name data-type="place/site"} houses the sailors and marines who won the war and never received what they were promised. Come here for the navy and the anger.
@@ -55,7 +55,7 @@ Beneath them, the [[affiliation-vezakuni|Vezakuni]] at Besikar charters the guil
 Inside a city, standing follows the register. A freeman of the city may trade in its markets and plead in its courts; a resident lives and works under its protection without that freedom; the unfree are bound in service or debt. Above the freemen stand the guild masters, the house factors who run a great house's ships and warehouses, and the house heads who elect the councils. A person struck from the roll loses every charter and every contract at once.
 
 :::secret {title="The three guilds"}
-**For the GM:** The three guilds need each other and trust nothing about each other. The Compact finances voyages that the League protects; the League resents the Compact's purse and keeps a romantic attachment to the war's ideals; both quietly buy the Merchantry's information. Any cargo, debt or witness that moves between them gives a party three patrons with three different reasons to want it delivered—or lost.
+**For the GM:** The three guilds need each other and trust nothing about each other. The Compact finances voyages that the League protects; the League resents the Compact's purse and keeps a romantic attachment to the war's ideals; both quietly buy the Merchantry's information. Any cargo, debt or witness that moves between them gives a party three patrons with three different reasons to want it delivered, or lost.
 :::
 
 ## The Bargain and the House
@@ -79,7 +79,7 @@ Spiced meats, flatbreads, honeyed pastries and strong coffee are the food of eve
 
 ## Coin and Scrip
 
-Land with Vilérian traveler's notes and the first moneylender you visit pushes them back across the table. The [[lore-trzlncrncy|Taruzelian currency]] uses the Vilérian denominations—1 Solden is 160 Ardin, and 1 Ardin is 8 Bits—but the coins are struck in Taruzel and banked through the [[affiliation-merazuni|Merazuni]], the treasury the Kubasum runs. The Taruzelian Solden is about 7 percent light by the Vilérian standard. It passes at face value anywhere in the islands; a Vilérian or Khelathi changer weighs it and pays less. Merazuni scrip is honored at any Merazuni-affiliated moneylender in the Confederation and at no Vilérian house, and the reverse holds too. A merchant crossing between the two converts through coin, usually at the Helionite houses that keep accounts on both sides.
+Land with Vilérian traveler's notes and the first moneylender you visit pushes them back across the table. The [[lore-trzlncrncy|Taruzelian currency]] uses the Vilérian denominations (1 Solden is 160 Ardin, and 1 Ardin is 8 Bits), but the coins are struck in Taruzel and banked through the [[affiliation-merazuni|Merazuni]], the treasury the Kubasum runs. The Taruzelian Solden is about 7 percent light by the Vilérian standard. It passes at face value anywhere in the islands; a Vilérian or Khelathi changer weighs it and pays less. Merazuni scrip is honored at any Merazuni-affiliated moneylender in the Confederation and at no Vilérian house, and the reverse holds too. A merchant crossing between the two converts through coin, usually at the Helionite houses that keep accounts on both sides.
 
 ## The Anger Under the Coast
 
@@ -179,3 +179,238 @@ Campaigns start well from a debt. A house calls in a loan from a captain who can
 ## Glossary
 
 Ardin, Solden and Bit are loanwords from [[lore-vylarianclt#glossary|Viléria]].
+
+## Everything in Taruzel {#everything-in-taruzelrgn}
+
+The lists below are built from the notes themselves. Together they name every polity, culture, region, city, town and site of Taruzel that has a note, and a note of one of these kinds written later joins them without an edit to this guide.
+
+### Polities {#taruzelrgn-polities}
+
+The confederation comes first, then the city-states that form it, then the councils and guild boards that govern towns inside the city-states.
+
+```sql {section-level=4}
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'taruzelrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+pedges(child, parent) AS (
+  SELECT p.address.canonical, unnest(p.data.parents)
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+),
+held(addr) AS (
+  SELECT p.address.canonical
+  FROM notes p
+  WHERE p.type = 'affiliation'
+    AND p.subType = 'polity'
+    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND EXISTS (
+      SELECT 1
+      FROM notes l
+      JOIN lands ON l.address.canonical = lands.addr
+      WHERE (l.data.government IN (p.address.canonical, p.documentation)
+             OR list_contains(p.data.range, l.address.canonical))
+        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+    )
+    AND NOT EXISTS (
+      SELECT 1
+      FROM notes o
+      WHERE list_contains(p.data.range, o.address.canonical)
+        AND o.address.canonical NOT IN (SELECT addr FROM lands)
+    )
+),
+inland(addr) AS (
+  SELECT addr FROM held
+  UNION
+  SELECT pedges.parent
+  FROM pedges
+  JOIN inland ON pedges.child = inland.addr
+),
+tiered AS (
+  SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
+         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
+          FROM notes q
+          WHERE list_contains(p.data.parents, q.address.canonical) AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
+         CASE WHEN coalesce(len(p.data.parents), 0) = 0 THEN 1 WHEN NOT EXISTS (SELECT 1 FROM notes q WHERE q.address.canonical = p.data.parents[1] AND coalesce(len(q.data.parents), 0) > 0) THEN 2 ELSE 3 END AS tier
+  FROM notes p
+  JOIN inland ON p.address.canonical = inland.addr
+  WHERE p.type = 'affiliation'
+    AND p.subType = 'polity'
+    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+)
+SELECT CASE tier WHEN 1 THEN 'The confederation' WHEN 2 THEN 'The city-states' WHEN 3 THEN 'Councils and guild boards' ELSE 'Councils and guild boards' END AS _section,
+       slug AS _ref,
+       pname AS "Polity",
+       within AS "Within",
+
+       CASE WHEN people IS NULL THEN NULL ELSE format('{:,}', people::BIGINT) END AS "People",
+       overview AS "Overview"
+FROM tiered
+ORDER BY tier, psort COLLATE NOACCENT.NOCASE
+```
+
+### Cultures and peoples {#taruzelrgn-cultures}
+
+Each culture below has its own note, with its customs.
+
+```sql
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'taruzelrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+)
+SELECT c.address.slug AS _ref,
+       c.name.full AS "Culture",
+       c.description AS "Overview"
+FROM notes c
+WHERE c.type = 'lore'
+  AND c.subType = 'culture'
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  AND c.address.canonical IN (
+    SELECT x.data.culture
+    FROM notes x
+    JOIN lands ON x.address.canonical = lands.addr
+    WHERE x.data.culture IS NOT NULL
+  )
+ORDER BY c.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Regions {#taruzelrgn-regions}
+
+Each region is listed under the polity that governs it.
+
+```sql {section-level=4}
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'taruzelrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+grp(addr, label) AS (
+  SELECT p.address.canonical,
+         coalesce((SELECT q.name.full FROM notes q
+                   WHERE q.address.canonical = p.data.parents[1]
+                     AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+)
+SELECT coalesce(grp.label, 'Under no single polity') AS _section,
+       r.address.slug AS _ref,
+       r.name.full AS "Region",
+       r.description AS "Overview"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+LEFT JOIN grp ON grp.addr = g.address.canonical
+WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'taruzelrgn'
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Cities and towns {#taruzelrgn-towns}
+
+Each settlement is listed under the polity that governs it, largest first. The Within column names the region it lies in.
+
+```sql {section-level=4}
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'taruzelrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+grp(addr, label) AS (
+  SELECT p.address.canonical,
+         coalesce((SELECT q.name.full FROM notes q
+                   WHERE q.address.canonical = p.data.parents[1]
+                     AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+)
+SELECT coalesce(grp.label, 'Under no single polity') AS _section,
+       r.address.slug AS _ref,
+       r.name.full AS "Settlement",
+       coalesce(r.data.type, r.subType) AS "Kind",
+       CASE WHEN r.data.population.apparent IS NULL THEN NULL
+            ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
+       (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
+        FROM notes w
+        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+       r.description AS "Overview"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+LEFT JOIN grp ON grp.addr = g.address.canonical
+WHERE r.type = 'place' AND (r.subType = 'district' OR (r.subType = 'settlement' AND r.data.type IN ('metropolis', 'city', 'town')))
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Sites and features {#taruzelrgn-sites}
+
+Ruins, landmarks, natural features and buildings of the land, by kind.
+
+```sql
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'taruzelrgn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+)
+SELECT r.address.slug AS _ref,
+       r.name.full AS "Place",
+       r.subType AS "Kind",
+       (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
+        FROM notes w
+        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+       r.description AS "Overview"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+WHERE r.type = 'place'
+  AND r.subType IN ('site', 'feature', 'structure', 'route')
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
+```
