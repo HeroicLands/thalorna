@@ -279,19 +279,19 @@ Family first, and then patrons. A lord may intercede for his dead man and it is 
 
 ## When a Person Dies {#when-a-person-dies}
 
-Only the two parties to an entry can close it, and a dead man attests nothing. This is why the dying are attended so hard, and why the work at a bedside is not comfort but settlement.
+While a man lives, only the two parties to an entry can close it. Once he dies, he can no longer attest to a settlement. This is why the dying are attended so hard, and why the work at a bedside is not comfort but settlement.
 
 The physician's first duty is to say plainly and early that a man is dying, and concealing it is prosecuted, because it steals the time he needs. Then the household gathers what is open. A creditor is brought to say _I require no more_. A debt long avoided is acknowledged aloud so that an heir may take it up. A betrothed woman is asked whether she releases him. A brother he undertook to forgive is fetched, and asked.
 
-_"He died open"_ means he died leaving undertakings that nobody can now resolve. _"She closed well"_ means nothing she had taken on was left undetermined: some performed, some settled, some released, some taken up by a daughter, and every one of them written before she died.
+_"He died open"_ means he died with promises still unsettled. _"She closed well"_ means nothing she had taken on was left undetermined: some performed, some settled, some released, some taken up by a daughter, and every one of them written before she died.
 
-Anyone may refuse. A neighbor, a rival, a woman who was slighted twenty years ago may stand at a Reading, be asked, and say no. It costs them nothing, it is entirely lawful, and it condemns the man. That power sits in the hands of every ordinary person in the valley, and it is used. It is the most frightening thing about living among the Khelathi, and it is the doctrine working as it is meant to.
+After his death, a creditor may still release an entry at the Reading. Anyone may also refuse. A neighbor, a rival, a woman who was slighted twenty years ago may stand at a Reading, be asked, and say no. It costs them nothing, and it is entirely lawful. A refused entry stays open unless the estate can cover it or an heir can and will assume it. An undertaking that is the person himself cannot pass to the estate or to an heir, so only performance or release closes it. An entry left open condemns the man. The power to refuse sits in the hands of every ordinary person in the valley, and it is used. It is the most frightening thing about living among the Khelathi, and it is the doctrine working as it is meant to.
 
 One kind of promise death completes rather than breaks. A man who undertook never to tell, never to retaliate, never to claim, has kept it to the end, and the entry closes with him unbreached. The Khelathi find that consoling: a poor man with one long-kept silence has discharged the hardest undertaking there is.
 
 A release is not free either, which is why refusing is so common. Being owed is an asset a person carries into the _Zulaten_, and a release writes it off. So a household will offer payment for one and nobody thinks that shabby, and the people who give a release for nothing are remembered for it by name.
 
-Two decisions are made aloud at a Closing and the household hears both. The dying man says _what he calls in and what he leaves open_: what he calls in passes to his heirs, and what he leaves open goes with him. A man who calls in much leaves his children much and goes down with little owed; one who leaves everything open goes down owed, as the Reading counsels, arrives wealthy, and leaves a house with nothing to start on. Then the heir is asked _whether he will assume_ what the estate could not cover. Both are lawful, both happen, and both are watched by everyone who will live with the answer.
+Two decisions are made aloud and the household hears both. At the Closing, the dying man sorts the claims owed to him and says _what he calls in and what he leaves open_. What he calls in passes to his heirs, and what he leaves open goes with him. A man who calls in much leaves his children much and goes down with little owed; one who leaves everything open goes down owed, as the Reading counsels, arrives wealthy, and leaves a house with nothing to start on. After his death, at the Reading, the heir is asked _whether he will assume_ what the estate could not cover. Both are lawful, both happen, and both are watched by everyone who will live with the answer.
 
 [[lore-readingweigh|The Reading at the Weighing]] puts the question to the creditors:
 
@@ -347,11 +347,11 @@ A finding is also the most abused instrument in the valley. It strips a living m
 
 The property of a dead man closes his open entries before anything passes to anybody. An heir takes the residue and never the gross. Khelathi heirs name what they were left by the residue alone, because the gross is not a real number.
 
-Where the estate falls short, the heir is asked (in public, at the Reading, with the creditor present) whether he will assume the remainder. If he assumes, the entry closes in the dead man's account and opens in his: his father goes in clean and he is poorer. If he declines, his father goes in short on that entry, and the creditor must take a release to close his own side and eat the loss.
+Where the estate falls short, the heir is asked (in public, at the Reading, with the creditor present) whether he will assume the remainder. If he assumes, the entry closes in the dead man's account and opens in his: his father goes in clean and he is poorer. If he declines, his father goes in short on that entry, and the creditor eats the loss.
 
 So the choice is not about money. It is whether to let a father go in short, said aloud in front of the household. A man spends his last years closing chiefly to spare his son that question. Guilt does not descend: an assumed entry opens clean in the heir's own account, and a father's failure is never a flaw in his son's. Debt descends, by consent, and debt is survivable.
 
-Obligations owed _to_ the dead are simply assets. A debtor is not released by his creditor's death, and the executor's letters go out across three selatu in the fortnight after a Reading.
+Obligations owed _to_ a dead man that he called in at his Closing are simply assets. A debtor is not released by his creditor's death, and the executor's letters go out across three selatu in the fortnight after a Reading.
 
 ## House, Club, Temple
 
