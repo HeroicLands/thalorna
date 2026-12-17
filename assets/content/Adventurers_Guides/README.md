@@ -19,7 +19,9 @@ Each guide has four jobs.
 | [Character creation companion](#the-character-creation-companion) | Who could I be if I grew up here? | Choose or roll a home, upbringing, training, occupation and ties to people who matter                |
 | [GM companion](#the-gm-companion)                                 | How do I run this place?          | A first session, competing interests, secrets, scenarios, encounters and consequences                |
 
-Keep both player pages safe to share in full. Put adventures, campaign starts, encounter procedures and hidden explanations on the GM page. A public shortage of grain belongs in the guide. Who falsified the receipts belongs with the GM. Read the sources' `:::secret` blocks to check what the public account might give away. Keep spoilers out of both player pages, including descriptions, table rows and link labels. A GM companion carries the `gm` tag and contains no secret blocks.
+Keep both player pages safe to share in full. Put adventures, campaign starts, encounter procedures and hidden explanations on the GM page. A public shortage of grain belongs in the guide. Who falsified the receipts belongs with the GM. A GM companion carries the `gm` tag and contains no secret blocks.
+
+When drawing a scene or character beginning from a dossier's hooks, check every source for the `gm` tag, `.secret` sections and `:::secret` blocks. Check each factual claim against a public passage in a player-facing source. Check that the details together do not give away a hidden motive or outcome. Keep spoilers out of both player pages, including descriptions, table rows and link labels.
 
 Link each companion back to the guide. Link to character creation beside the first character choices. Put a clearly marked GM link at the end of **Read On**, before the complete index. If a companion is missing, use an existing useful destination such as the culture's article or the Game Master Portal and identify the gap in the pull request with a link to the issue tracking it. Never publish a dead link.
 
@@ -52,7 +54,9 @@ Open with the story, follow it with an explanation and offer a way into play ear
 
 ### The hook
 
-Start with an unheaded blockquote. Its job is to make someone want the next paragraph. About 150 to 300 words often works. Give a longer scene room when the turn earns it. Keep reference links and explanatory asides out of the action. Credit the public accounts in a plain attribution line beneath the scene. For example, `— From [[lore-khelathiclt#when-a-person-dies|the customs of the deathbed]] and [[lore-readingweigh|The Reading at the Weighing]].`
+Start with an unheaded blockquote. Its job is to make someone want the next paragraph. About 150 to 300 words often works. Give a longer scene room when the turn earns it. Introduce people by what they do in the scene, such as the navigator or the pupil. Keep reference links and explanatory asides out of the action. In the first paragraph after the credit, give each identified person's full name, link it to the public note where one exists and explain any unfamiliar terms from the scene in plain words.
+
+Credit the public accounts in a plain attribution line beneath the scene. For example, `— From [[lore-khelathiclt#when-a-person-dies|the customs of the deathbed]] and [[lore-readingweigh|The Reading at the Weighing]].`
 
 Sketch several possible moments. Try different emotions. A victory, a discovery, a kindness, a public embarrassment or an extraordinary sight can be as compelling as terror. Choose the moment that depends most on how life works here. Use third person and past tense as a starting point. Choose another voice when the scene benefits from it. An arrival earns its place when something happens on arrival.
 
@@ -86,7 +90,7 @@ Offer a brief prompt or a small **choose or roll** table. In **A Character from 
 
 ### A work of their own
 
-Choose a few lines of a recorded song, oath, prayer, proverb, inscription or other work that speaks to the opening. Who uses these words, and when? Give enough context to follow the excerpt and explain any unfamiliar turn of phrase in the passage beside it. Keep the work itself intact.
+Choose a few lines of a recorded song, oath, prayer, proverb, inscription or other work that speaks to the opening. Who uses these words, and when? Give enough context to follow the excerpt. Keep the work itself intact. In the guide prose immediately after it, introduce any new names in full, link them to public notes where available and explain unfamiliar words or turns of phrase. A link alone leaves the meaning unexplained.
 
 - **Show the writing where the people write.** For a culture whose script has a face, show the work as a picture of the thing that carries it: a carved wall, a tablet, a scroll or a page. Draw the picture in code from the script's face, as `utils/banner-meqes` draws the memorial of Meqes VI from the Khelathi-zethu glyphs. A generated picture cannot write an invented script, so the provenance of the picture is `ai: false`. Use a picture the corpus already has before making one. Use `data.banner` when the work appears in the page banner, as in [Tantsou](Tantsou_Adventurers_Guide.md). Otherwise place the picture beside the words. Show it once. A new picture is a separate, reviewed task.
 - **Give the words beneath the picture.** Set the lines in Rómandon, marked with their language, and in the reader's language, so a reader can say them aloud, search for them and read them without the picture. A verse keeps its lines. Copy the words from the note that holds the work, never retranslate them, and link to that note for the whole work.
@@ -258,7 +262,7 @@ Use the resolved `terms` relation where available. Select by culture membership 
 
 ### Spelling and names
 
-Follow [Pronouncing Thalorna](../Lore/Pronouncing_Thalorna.md) for spelling and sounds and the gazetteer's [name rules](../README-gazeteer.md#mark-every-name) for first use. Use the full display name on first prose use and link it to the indexed note where one exists. Later mentions may use a familiar short form. For a subject without a note, use a typed `.name` span on first use. For the note's own proper name, use a `.name` span with `ref=` and no self-link.
+Follow [Pronouncing Thalorna](../Lore/Pronouncing_Thalorna.md) for spelling and sounds and the gazetteer's [name rules](../README-gazeteer.md#mark-every-name) for first use. For a subject introduced by role in the opening or named in a quotation, first use falls in the guide prose immediately afterward. Use the full display name on first prose use and link it to the indexed note where one exists. Later mentions may use a familiar short form. For a subject without a note, use a typed `.name` span on first use. For the note's own proper name, use a `.name` span with `ref=` and no self-link.
 
 Mark every word or name from a setting language with its language, including later mentions. Add `lang` to an existing name span. A common word such as `[gezan]{lang="khel"}` takes the same language mark each time. Check the dictionary and the language's own spelling and case in quoted speech. Never use italics to signal a foreign word. Names for places and peoples in the reader's own language take no language mark. Explain a familiar word with a local meaning, such as “entry,” where it occurs.
 
