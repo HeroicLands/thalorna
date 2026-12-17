@@ -26,7 +26,15 @@ The captain of the forts keeps two sets of rolls: the one he shows the prince ea
 
 ## Ways In
 
-Most parties arrive by river with someone else's errand. A merchant house wants a witness to the port-warden's audit, since the prince has raised the toll in a thin year. The quarter's silver for the wardens of the frontier forts waits at the mint for an escort up the river road. A lowland wagon master loading for the passes needs a go-between with the March's customs officers and the Sevret riders. A fur boat from Vristwald brings a boatwoman who wants a second opinion on the grade her bales were given. If you come from Velanthia, you might be a barge-hand who knows every toll-house, a rider of a Host whose pay is late, an unsown son who rode out of his father's field, a man of the Muster hired out for a season, a monk's pupil who copies the customary law, a factor's clerk who counts wagons at a gate, a ransom runner between a fort and the ford, or a younger child of a lowland hall sent to a monastery to learn to read. A Charvad person stands outside the grades, as the unsown do; at a crossing it may call or recite if one of its bodies carries a knot of the turn, and give a body to the persons' assembly that answers the fields if it has one to spare.
+Most parties arrive by river with someone else's errand. A merchant house wants a witness to the port-warden's audit, since the prince has raised the toll in a thin year. The quarter's silver for the wardens of the frontier forts waits at the mint for an escort up the river road. A lowland wagon master loading for the passes needs a go-between with the March's customs officers and the Sevret riders. A fur boat from Vristwald brings a boatwoman who wants a second opinion on the grade her bales were given.
+
+Choose a local connection for each errand.
+
+- On the roads and rivers, a barge-hand knows every toll-house. A factor's clerk counts wagons at a gate. A ransom runner moves between the fort and the ford.
+- A rider waits for the Host's late pay. An unsown son has ridden out of his father's field. A man of the Muster has the Holders' leave to hire out for a season.
+- A monk's pupil copies the customary law. A lowland hall sends a younger child to a monastery to learn to read.
+
+A Charvad person stands outside the grades, as the unsown do. At a crossing it may call or recite if one of its bodies carries a knot of the turn. If it has a body to spare it can send one to the persons' assembly that answers the fields.
 
 ### Claims on the party
 
@@ -67,7 +75,7 @@ The campaign frame is [[scenario-hrvstpy|The Harvest Pay]].
 
 ### On the marsh
 
-On the Grukarholm side a party is hired by the margin, never by the nests. A fur hunter must be across the cause-walk before the thaw closes it and has no village to stop in. A Varokh war-band offers its service for the season, and a warden has no silver to pay it. A river-trader asks at a landing where the Necrotic Mire was last seen, and the answer decides whether the boat goes in. At Zvek Bregad the canoes lie on the bank at dusk and the one man on the watch is hours from the hill. At Mevrobor, small Grukar crossed the hamlet's ditch last summer for the first time in a generation, and their tracks ran downstream, away from the nest on the ridge; the hamlet wants to know what crossed before its young people go down to the forts with the paths to the nest.
+On the Grukarholm side a party is hired by the margin, never by the nests. A fur hunter must be across the cause-walk before the thaw closes it and has no village to stop in. A Varokh war-band offers its service for the season, and a warden has no silver to pay it. A river-trader asks at a landing where the Necrotic Mire was last seen, and the answer decides whether the boat goes in. At Zvek Bregad the canoes lie on the bank at dusk and the one man on the watch is hours from the hill. At Mevrobor, small Grukar crossed the hamlet's ditch last summer for the first time in a generation, and their tracks ran downstream, away from the nest on the ridge. The hamlet wants to know what crossed before its young people go down to the forts with the paths to the nest.
 
 Two adventures begin on the margin:
 

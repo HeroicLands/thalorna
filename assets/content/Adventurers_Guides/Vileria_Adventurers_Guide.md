@@ -18,7 +18,7 @@ data: {packFolder: adventurersguides, culture: vylarianclt}
 >
 > "This is home."
 >
-> "It was when I was a girl."
+> "It's yours, Father."
 >
 > She had a room beyond the boundary now, near the workshop. There were six of them sharing it. The roof let in the rain.
 >
@@ -126,7 +126,7 @@ The account in [[lore-thebargain|The Bargain]] says the Republic offered to free
 
 The [[affiliation-arldnpnthn|Aureldian Pantheon]] comprises the state faiths, and its Twelve give Orzara the number of its great public squares. [[lore-ardavondty|Árdavon]], keeper of the gates, lord of order and justice, is patron of the empire in name. On top of the pantheon sits the [[affiliation-imperialcult|Imperial Cult]], the veneration of dead Orzoi as divine or half-divine. Its temples stand in every city, and taking part is a religious act and a declaration of loyalty in one gesture, and it binds subjects of every faith to one ritual of allegiance.
 
-Beneath that order, Vilérian religion is busy and fickle. The capital is a bazaar of cults: [[affiliation-ashanpnthn|Ashaian fire-shrines]] draw fashionable devotees, [[affiliation-asguardian|Asguardian warrior-cults]] draw officers, and Helionite mysteries draw curious aristocrats. The dead of the capital lie outside the _thrima_ in the [[place-necropolisorzara|Necropolis]], tended jointly by the clergy of the [[affiliation-selmoros|Faith of Sélmoros]], which venerates the Silent Judge, and the Asguardian priests of [[affiliation-nahild|Nahild]], whose deeper vaults are spoken of in lowered voices. The schismatic faith of [[affiliation-blackflame|the Black Flame]], which holds that fire purifies and the strong should rule, works through hidden shrines.
+Beneath that order, Vilérian religion is busy and fickle. The capital is a bazaar of cults: [[affiliation-ashanpnthn|Ashaian fire-shrines]] draw fashionable devotees, [[affiliation-asguardian|Asguardian warrior-cults]] draw officers, and Helionite mysteries draw curious aristocrats. The dead of the capital lie outside the _thrima_ in the [[place-necropolisorzara|Necropolis]]. The clergy of the [[affiliation-selmoros|Faith of Sélmoros]], which venerates the Silent Judge, tend the graves with the Asguardian priests of [[affiliation-nahild|Nahild]]. People speak of the deeper vaults in lowered voices. The schismatic faith of [[affiliation-blackflame|the Black Flame]], which holds that fire purifies and the strong should rule, works through hidden shrines.
 
 ## Orzara
 
@@ -148,7 +148,7 @@ West of the provinces the [[place-kervaron|Kervaron Spine]] rises, which the Sen
 
 A newcomer hears lines from these at the patron's door, in court and on the march:
 
-- [[lore-walkedline|The Walking of the Line]] is the book of the court epic the grammar schools teach first, the Senator's walking of the sacred boundary around the six hills, and it gives its own reason for the Founder's statue carrying no name.
+- [[lore-walkedline|The Walking of the Line]] opens the grammar schools' lessons in the court epic. The Senator walks the sacred boundary around the six hills. The poem gives its own reason for the Founder's statue carrying no name.
 - [[lore-firewords|The Words Kept from the Fire]] gathers the rules of a jurist of the Republic, and its last rule is taught to every student of law: "What is not written was not done."
 - [[lore-morningcall|The Morning Call]] is a client-poet's satire on the patron's door, read after dinner on the Heights by the very houses it mocks.
 - [[lore-goldbandsng|The Song of the Gold Band]] is a legion's road-song of the eagle taken out of the reeds, learned by its recruits before the oath.
@@ -254,7 +254,17 @@ tiered AS (
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
           WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
-         CASE WHEN p.name.full LIKE '% Empire' THEN 1 WHEN p.name.full LIKE 'Province of %' THEN 2 WHEN p.name.full LIKE 'Tevran of %' THEN 3 WHEN p.name.full LIKE 'Holy Kingdom of %' THEN 4 ELSE 5 END AS tier
+         CASE
+           WHEN p.address.canonical = 'thalorna-note-affiliation-vylarinmpr' THEN 1
+           WHEN p.address.canonical IN (
+             'thalorna-note-affiliation-provinclys',
+             'thalorna-note-affiliation-provincvld',
+             'thalorna-note-affiliation-provnchyln',
+             'thalorna-note-affiliation-provncmktr') THEN 2
+           WHEN p.address.canonical = 'thalorna-note-affiliation-tevranaelissium' THEN 3
+           WHEN p.address.canonical = 'thalorna-note-affiliation-hlykngdmnrtm' THEN 4
+           ELSE 5
+         END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'

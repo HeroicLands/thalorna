@@ -14,7 +14,7 @@ data: {packFolder: adventurersguides, culture: khazrynclt}
 
 ## Ways In
 
-A party can come down the spur with a caravan to Kethramír, over the Descent to Mernagord, or up from Amradad in an exile house's service. A Tellumi character might be a water-engineer's apprentice in Zargandur's quarter, a Delkoshekh's clerk who reads the old hand, a younger child of an exile court who has never seen the city the house claims, or a settler's child from Vahurdash who knows every stretch of the channel.
+A party can come down the spur with a caravan to Kethramír, over the Descent to Mernagord, or up from Amradad in an exile house's service. A Tellumi character might be a water-engineer's apprentice in Zargandur's quarter or a Delkoshekh's clerk who reads the old hand. The party might also include a younger child of an exile court who has never seen the city the house claims, or a settler's child from Vahurdash who knows every stretch of the channel.
 
 At the first gate ask about the party's ties. **Which house did your family stand to? Where are its tablets? What do you owe the magistrate, and what do you keep from him?**
 

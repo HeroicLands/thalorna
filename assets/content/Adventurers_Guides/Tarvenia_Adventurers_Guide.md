@@ -93,7 +93,7 @@ The western border with [[place-provenzrgn|Provénzia]] is fought over every sum
 A newcomer hears lines from these at the oath stone, at the fire and at the horse fair:
 
 - [[lore-lowerendsong|The Song of the Lower End]] is the long poem Asturath sings after supper of the twelve masterless men who held the Horn Gorge, sung in the voice of the herd boy who carried stone there.
-- [[lore-thresholdroll|The Roll at the Thresholds]] is the muster a crossbow company says at its oath stone at the turning of the year, where the dead are answered for by the man who marched beside them and each of the living answers for himself: [Here, and kept.]{.verse}
+- [[lore-thresholdroll|The Roll at the Thresholds]] is the muster a crossbow company recites at its oath stone at the turn of the year. Each man answers for himself and for the dead who marched beside him. [Here, and kept.]{.verse}
 - [[lore-motheryesno|The Mother's Yes and No]] is the wise-women's winter tale of the Mother in the caves, and the reason a Tarvenan swears on a stone and not on a book.
 - [[lore-lightatfront|The Light at the Front]] is told only on the night the lanterns are set on the thresholds, of the crossbowman who carried eleven dead men's pay home.
 - [[lore-adepthail|The Adept and the Hail]] is the hill farms' comic tale of the mage who sold a valley a contract against the hail, and was paid exactly what it said.
@@ -121,7 +121,7 @@ See the [[lore-tarvenanclt#glossary|cultural glossary]] and the [[skill-tarvenln
 
 ## Everything in Tarvénia {#everything-in-tarvenirgn}
 
-[Polities](#tarvenirgn-polities) · [Cultures and peoples](#tarvenirgn-cultures) · [Regions](#tarvenirgn-regions) · [Cities and towns](#tarvenirgn-towns) · [Villages](#tarvenirgn-villages) · [Sites, features and routes](#tarvenirgn-sites) · [People](#tarvenirgn-people)
+[Polities](#tarvenirgn-polities) · [Cultures and peoples](#tarvenirgn-cultures) · [Regions](#tarvenirgn-regions) · [Cities and towns](#tarvenirgn-towns) · [Villages](#tarvenirgn-villages) · [Sites, features and routes](#tarvenirgn-sites) · [People](#tarvenirgn-people) · [Orders](#tarvenirgn-orders)
 
 ### Polities {#tarvenirgn-polities}
 
@@ -182,7 +182,24 @@ tiered AS (
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
           WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
-         CASE WHEN p.name.full LIKE 'Kingdom of Tarv%' THEN 1 WHEN p.name.full LIKE 'Kingdom of %' THEN 2 WHEN p.name.full LIKE 'Free City of %' OR p.name.full LIKE 'Free Territory of %' OR p.name.full LIKE 'Temple City of %' THEN 3 WHEN p.name.full LIKE 'Council of %' THEN 4 ELSE 5 END AS tier
+         CASE
+           WHEN p.address.canonical = 'thalorna-note-affiliation-kingdmtrvn' THEN 1
+           WHEN p.address.canonical IN (
+             'thalorna-note-affiliation-kingdmlnrk',
+             'thalorna-note-affiliation-kngdmstrth',
+             'thalorna-note-affiliation-kngdmglvrn') THEN 2
+           WHEN p.address.canonical IN (
+             'thalorna-note-affiliation-frtrtryskrth',
+             'thalorna-note-affiliation-frctyvlthr',
+             'thalorna-note-affiliation-tmplplthms') THEN 3
+           WHEN p.address.canonical IN (
+             'thalorna-note-affiliation-cncldrgls',
+             'thalorna-note-affiliation-cnclhrthm',
+             'thalorna-note-affiliation-cnclthrgl',
+             'thalorna-note-affiliation-cnclolvstr',
+             'thalorna-note-affiliation-cnclnbrls') THEN 4
+           ELSE 5
+         END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'

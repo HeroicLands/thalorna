@@ -116,7 +116,7 @@ The year turns at the seasons with rites of its own. [Weskskald]{.name data-type
 
 Nothing in the forest is written, so its learning is what its reciters hold word for word. These works are heard most often, and their lines turn up in ordinary talk:
 
-- [[lore-giantslayers|The Lay of the Giant Slayers]] tells how the people came out of the east to a wood the giants held; it is given at Waldburg under the market peace, and a Deepwood reciter answers it there that the people came out of the oaks.
+- [[lore-giantslayers|The Lay of the Giant Slayers]] tells how the people came out of the east to a wood the giants held. At Waldburg under the market peace, a Deepwood reciter answers the lay with another account. The people came out of the oaks.
 - [[lore-feudcord|The Lay of the Feud-Cord]] is recited before the three seats when a kindred means to refuse a settlement, and its three winters of killing over one refused price are the case for restitution over feud.
 - [[lore-oakwardens|The Tally of the Oak Wardens]] is the roll the Eichthúl clan recites at the deep-winter gathering called Weskskald. It includes the dead beneath the Nordheim posts at [[place-hrindstead|Hrindstead]].
 - [[lore-mahnrythlament|The Mahnreth Lament]] is raised every year at the turning into _grema_ over a mound that holds nobody, for the people the Grukar took, and it is the one lament held word for word.
@@ -125,7 +125,7 @@ Nothing in the forest is written, so its learning is what its reciters hold word
 
 ## Neighbors and Dangers
 
-The Grukar are the enemy no oath, hospitality or ransom reaches. A nest makes terms only through its Sha and keeps them only while they pay it, and the Varokh kill a Sha on sight rather than hear one, so no captive is ransomed and the Varokh the Grukar take are eaten. [[lore-mahnrythlament|The Mahnreth Lament]] says it once and never again: [The Grukar take no ransom. There is nobody to carry it to.]{.verse} Every Grukar colony answers to its own spawner, so what comes out of their country is an endless scatter of small raids, and a colony that outgrows its ground can wake deep in Vristwald's own forest.
+The Grukar are the enemy no oath, hospitality or ransom reaches. A nest makes terms only through its Sha and keeps them only while they pay it. The Varokh kill a Sha on sight. There is no ransom between them. The Grukar eat the Varokh they take. [[lore-mahnrythlament|The Mahnreth Lament]] says it once and never again: [The Grukar take no ransom. There is nobody to carry it to.]{.verse} Every Grukar colony answers to its own spawner, so what comes out of their country is an endless scatter of small raids, and a colony that outgrows its ground can wake deep in Vristwald's own forest.
 
 The people of the [[place-nrdlndsrgn|Nordlands Region]] to the north and west share Pelwar ancestry, martial values and a good deal of custom with the Varokh, and the two peoples trade, intermarry and raid each other in turn. Twelve years ago Nordmal settlers planted hall-posts at [[place-hrindstead|Hrindstead]] in a grove the [Eichthúl]{.name data-type="affiliation/lineage"} clan claims, and the Eichthúl burned the first stockade. The oaks remain a claim neither people can give up; the [[lore-nrdhmhstry|Nordheim histories]] tell the Nordmal side.
 

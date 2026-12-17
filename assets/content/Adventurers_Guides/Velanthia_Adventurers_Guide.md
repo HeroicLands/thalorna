@@ -56,14 +56,14 @@ Work and faith
 
 Your father gives you a place in a **sowing**, the sons and daughters who go through life together. Ask a neighbor which sowing they belong to before you ask their age. A boy can stand beside bearded men in the same row.
 
-| Grade    | What changes for you                                                                           |
-| -------- | ---------------------------------------------------------------------------------------------- |
-| Gleaners | You enter the turn as a child.                                                                 |
-| Watch    | You tend herds and dogs.                                                                       |
-| Muster   | You ride for the field and cannot marry.                                                       |
-| Sowers   | You can marry and your household receives strips.                                              |
-| Holders  | Men allot land and call the Muster. Women keep the seed barn and measure a widow's seed first. |
-| Seated   | You hear appeals. You cannot bear arms.                                                        |
+| Grade    | What changes for you                                                                                                                   |
+| -------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Gleaners | You enter the turn as a child.                                                                                                         |
+| Watch    | Boys tend herds and dogs. Girls keep poultry and flax and learn the seed count.                                                        |
+| Muster   | Men ride for the field and need the Holders' leave to hire out. Women guard the seed barn and keep the signal fire. Neither may marry. |
+| Sowers   | You can marry and your household receives strips.                                                                                      |
+| Holders  | Men allot land and call the Muster. Women keep the seed barn and measure a widow's seed first.                                         |
+| Seated   | Men and women hear appeals. Men may no longer bear arms.                                                                               |
 
 **When your sowing leaves the Seated**, your household gets one more term of seven harvests. By the end of that term your sons' sowing reaches the Sowers. Their households take strips and you live on them. If you have no son in the turn, you give up the strips at the end of the grace period. The seed barn feeds the elders of your household. A widow keeps her husband's rights on the same terms.
 
@@ -236,7 +236,11 @@ tiered AS (
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
           WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
-         CASE WHEN p.name.full LIKE 'Princedom of %' THEN 1 WHEN p.name.full LIKE '% Host' THEN 2 ELSE 3 END AS tier
+         CASE
+           WHEN list_contains(p.tags, 'princedom') THEN 1
+           WHEN list_contains(p.tags, 'host') THEN 2
+           ELSE 3
+         END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'
@@ -436,4 +440,4 @@ ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
 
 ### People on the marsh
 
-The people of the margin are humans with their own reasons. [[being-krvgrlrvkv|Karvogor Lervikov]] is the warden of Torvogor Fort, who keeps the bell and the roll for the landing. [[being-brvnbrvkv|Brevana Brevekov]] sets the village's wounds and goes down to the landing with a cart after a raid. [[being-brlndvshv|Brelana Duvashov]] poles a flat boat up the slow rivers with salt, iron and needles, asking at each landing where the marsh has moved, and [[being-skgrdbrshv|Sokogor Dobrashov]] is a Tarvál Host rider lent to Sedrovod Fort as a tracker. From the Skathwald villages, [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]] is a Varokh fur hunter who works the margins of the Drowned Country, and [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]] is a young woman of [[place-hildholt|Hildholt]] who walked out of a village that a raiding party took.
+The people of the margin are humans with their own reasons. [[being-krvgrlrvkv|Karvogor Lervikov]] is the warden of Torvogor Fort, who keeps the bell and the roll for the landing. [[being-brvnbrvkv|Brevana Brevekov]] sets the village's wounds and goes down to the landing with a cart after a raid. [[being-brlndvshv|Brelana Duvashov]] poles a flat boat up the slow rivers with salt, iron and needles, asking at each landing where the marsh has moved, and [[being-skgrdbrshv|Sokogor Dobrashov]] is a Tarvál Host rider lent to Sedrovod Fort as a tracker. From the Skathwald villages, [[being-skthrkrvndvth|Skathrik ira Vandvith wur Mahnreth]] is a Varokh fur hunter who works the margins of the Drowned Country. [[being-wlfrnrfrdrnd|Wulfrún ira Frodrúnd wur Hildholt]] is a young woman of [[place-hildholt|Hildholt]] who walked out of a village that a raiding party took.

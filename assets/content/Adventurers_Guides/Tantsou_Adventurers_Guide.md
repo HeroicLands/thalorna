@@ -12,7 +12,7 @@ data: {packFolder: adventurersguides, culture: tantsouclt}
 >
 > First a stain on the bare far bank, then shapes on the moonlit ice, then hundreds of men coming over the river in no order at all. Nothing grew on either bank, not a bush, not a stump. There was nothing to hide behind, and they did not try. The wall stood above them, old stone cut deep with signs, shining pale under the moon.
 >
-> Nobody on the wall shouted. A clerk in a padded blue coat walked behind the soldiers with a brush, checking the wooden tablet at each man's belt and writing him down by his description. Second Son of the Ropemaker of the Clan of Reeds at the Ford, of Jenshou. He came to the foreigner the captain had taken on because the roll was short. No tablet hung at the foreigner's belt. The clerk's brush stopped over the page, then moved on.
+> Nobody on the wall shouted. A clerk in a padded blue coat walked behind the soldiers with a brush. He checked the wooden tablet at each man's belt and wrote down what it said. _Second Son of the Ropemaker of the Clan of Reeds at the Ford, of Jenshou._ He came to the foreigner the captain had taken on because the roll was short. No tablet hung at the foreigner's belt. The clerk's brush stopped over the page, then moved on.
 >
 > The dead reached the wall and climbed. They climbed badly, hands slipping on the carved stone, falling onto the ones below and rising again. On the tower the garrison's sorcerer laid both palms on the parapet. She was a girl of perhaps seventeen in a silk coat too fine for the wall, the seal of the house that owned her stitched at her shoulder. Her lips moved. All along the wall the climbing dead fell away at once, as though the stone had shrugged.
 >
@@ -243,7 +243,19 @@ tiered AS (
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
           WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
-         CASE WHEN p.name.full LIKE 'Empire of %' THEN 1 WHEN p.name.full LIKE '% Province' THEN 2 WHEN p.name.full LIKE 'Enclave of %' THEN 3 WHEN p.name.full LIKE '% Hold' THEN 4 ELSE 5 END AS tier
+         CASE
+           WHEN p.address.canonical = 'thalorna-note-affiliation-tantsouempr' THEN 1
+           WHEN list_contains(p.tags, 'province') THEN 2
+           WHEN p.address.canonical IN (
+             'thalorna-note-affiliation-nclvrvkkst',
+             'thalorna-note-affiliation-nclvkkst',
+             'thalorna-note-affiliation-nclvnlpst') THEN 3
+           WHEN p.address.canonical IN (
+             'thalorna-note-affiliation-tanvdurakhhld',
+             'thalorna-note-affiliation-garngurazhld',
+             'thalorna-note-affiliation-nalpnugarhld') THEN 4
+           ELSE 5
+         END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'

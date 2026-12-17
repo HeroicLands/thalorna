@@ -140,9 +140,9 @@ Where can I travel?
 What do the villages remember?
 : Start with the [[lore-unnumbrdage|Unnumbered Age]] and follow the history to the [[lore-agepatrons|Age of Patrons]]. Try these performances at home or at the temple.
 
-- [[lore-measuringcord|The Measuring Cord]] is the temple school's recitation of how the world was measured, taught to children before their letters; it is why a clerk who gives short measure has stolen from the goddess Mahajaya and not from the buyer, and why death leaves a gap one breath long.
-- [[lore-ferrymanford|The Ferryman at the Ford]] is the upper-river villages' legend of the ancestor of the Mahanodi kings and the stone they turned face-down, told at the hearth on the one night they send nobody to Rajepur, and every child of the upper river can say its oath to feed the man who holds the ford for all.
-- The [[lore-rcitkngsmhnd|Recitation of the Kings of Mahanodi]] opens every session of Rajepur's sabhra, and with [[lore-fortydays|The Forty Days]] it is how Rajepur remembers the kingdom it ended; its six worsening kings are the standard Vedyari account of how a kingdom fails.
+- [[lore-measuringcord|The Measuring Cord]] is the temple school's recitation of how the world was measured, taught to children before their letters. It explains why a clerk who gives short measure steals from the goddess Mahajaya. It also explains why death leaves a gap one breath long.
+- [[lore-ferrymanford|The Ferryman at the Ford]] is the upper-river villages' legend of the ancestor of the Mahanodi kings and the stone they turned face-down. They tell it at the hearth on the one night they send nobody to Rajepur. Every child of the upper river can say its oath to feed the man who holds the ford for all.
+- The [[lore-rcitkngsmhnd|Recitation of the Kings of Mahanodi]] opens every session of Rajepur's sabhra. Together with [[lore-fortydays|The Forty Days]] it tells how Rajepur ended the kingdom. Its six worsening kings are the standard Vedyari account of how a kingdom fails.
 - [[lore-borrowedlamp|The Borrowed Lamp]] is the Agmi-pantra's song of the season its founder spent on Olurtaran with a widow's threshold lamp, sung every autumn over the fire that relights every priest's ember-vessel.
 - [[lore-fivegrounds|The Five Grounds]] is the march companies' lament for the kingdom that died at Lantustal, sung in winter inside Ludrapur, and every man present joins its close.
 - [[lore-therecall|The Recall]] is the dialogue Danurkot reads at the [Festival of the Returning]{.name data-type="lore/gathering"}, two brothers of one bow on either side of the gorge at [[place-sharamukha|Sharamukha]], and it teaches every returning archer which duty comes first.
@@ -212,7 +212,11 @@ tiered AS (
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
           WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
-         CASE WHEN p.name.full LIKE 'Janpodas of %' THEN 1 WHEN p.name.full LIKE '%Janpoda%' THEN 2 ELSE 3 END AS tier
+         CASE
+           WHEN p.address.canonical = 'thalorna-note-affiliation-janpdsvdyr' THEN 1
+           WHEN list_contains(p.data.parents, 'thalorna-note-affiliation-janpdsvdyr') THEN 2
+           ELSE 3
+         END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'

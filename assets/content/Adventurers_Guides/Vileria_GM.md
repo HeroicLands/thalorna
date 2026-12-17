@@ -29,13 +29,25 @@ Six kinds of party find work in the empire, and each carries a grievance the cap
 | Hired escorts of a claimant         | Every claimant needs silver for a gift to the imperial guard |
 | Agents of a Salkalon shipping house | Trade across the strait with the empire's old province       |
 
-A party can arrive by sea at Delalara, by grain ship up the Vilaris, over the Kervaron passes, or down the old paved roads from provinces the empire no longer holds. A Vilérian character might be a veteran newly discharged a citizen, a _Lusel_ whose family bought a commission he never wanted, a _therman_ of the Order sent to a provincial chapter, a scribe whose fine hand has drawn the wrong patron, or a resident whose waiver ends with a master's death. At the first gate, court, or dinner, three questions place a character in the empire: **Are you a citizen? Whom do you serve? Whose guest are you?**
+A party can arrive by sea at Delalara, by grain ship up the Vilaris, over the Kervaron passes, or down the old paved roads from provinces the empire no longer holds. A Vilérian character might be a veteran newly discharged a citizen, a _Lusel_ whose family bought a commission he never wanted or a _therman_ of the Order sent to a provincial chapter. Consider a scribe whose fine hand has drawn the wrong patron, or a resident whose waiver ends with a master's death. At the first gate, court, or dinner, three questions place a character in the empire: **Are you a citizen? Whom do you serve? Whose guest are you?**
 
 Campaigns start well from the forms. A patron needs a client to stand beside him in court. A household's waiver is about to lapse, and its servants must find a new master or leave the city. A child in a market town has shown talent nobody reported. A _Hundar Maldor_ wants proof that his examination was rigged. A grain convoy is late and the Circles are turning ugly.
 
-A forged waiver, a commission bought with worthless scrip, a pension paid short, or an unregistered mage in a _kurthos_'s household each tests whether the forms still hold, and each draws the Watch, the Sekran, or the Senate's lobbies into the answer.
+A forged waiver, a commission bought with worthless scrip, a pension paid short, or an unregistered mage in a _kurthos_'s household can test whether the forms still hold. Which of the Watch, the Sekran or the Senate's lobbies gets involved?
 
-These ways in are written as scenarios. [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]] is the campaign frame for a season in Orzara, and it gathers the capital's three: [[scenario-sndbnthcrst|The Sand Beneath the Crust]] for the late grain convoy and the granaries, [[scenario-hlfwrdshrt|Half a Ward Short]] for a pension paid short on the Circles, and [[scenario-prmsndcoin|The Promise and the Coin]] for the Guard's donative. Each province and the holy kingdom has its own: [[scenario-rdtsrks|The Road to Soraks]] in Alessa, [[scenario-rtbfrwddng|The Rite Before the Wedding]] in Hilen, [[scenario-lttrnbdypnd|The Letter Nobody Opened]] in Moktur, [[scenario-hllsndrfrtrs|The Hulls Under the Fortress]] from Salkalon across the strait, and [[scenario-bxsldkngsrng|A Box Sealed with the King's Ring]] in Nartun.
+[[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]] brings three scenarios together in a season in Orzara.
+
+- [[scenario-sndbnthcrst|The Sand Beneath the Crust]] for the late grain convoy and the granaries
+- [[scenario-hlfwrdshrt|Half a Ward Short]] for a pension paid short on the Circles
+- [[scenario-prmsndcoin|The Promise and the Coin]] for the Guard's donative
+
+Each province and the holy kingdom has a scenario of its own.
+
+- [[scenario-rdtsrks|The Road to Soraks]] in Alessa
+- [[scenario-rtbfrwddng|The Rite Before the Wedding]] in Hilen
+- [[scenario-lttrnbdypnd|The Letter Nobody Opened]] in Moktur
+- [[scenario-hllsndrfrtrs|The Hulls Under the Fortress]] from Salkalon across the strait
+- [[scenario-bxsldkngsrng|A Box Sealed with the King's Ring]] in Nartun.
 
 | Party concept                       | Where it starts                                                                                            |
 | ----------------------------------- | ---------------------------------------------------------------------------------------------------------- |

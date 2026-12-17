@@ -75,7 +75,7 @@ The egg-keepers and elders raise the hatchlings together. A youngster learns to 
 
 **Address.** Say "seneschal" or use the house name. Calling someone a Wyrmhand reduces them to the work of their hands. Use the Taqra name the household gives you. Say Taqra _TAHK-rah_. See [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
 
-**What Gets a Stranger into Trouble**
+### What Gets a Stranger into Trouble
 
 - Leave the eggs in the lair and the name-stones in the outer galleries untouched.
 - Never ask where the dragon means to die. That question alone can mark you as a mage's agent.
@@ -93,13 +93,13 @@ A Wyrmhand is one character with one body: an ordinary SoHL being, made and roll
 
 **The body.** Eight to ten feet from snout to tail-tip, five to seven feet when reared, three hundred to four hundred and fifty pounds. It walks and runs on four clawed legs, about as fast as a human runs, and rears on its hind legs and tail to work, talk or fight. It has two kinds of arm, a pair of wings, a throat sac for the low voice, and ears as sharp as a dog's.
 
-**Two kinds of arms.** The fine hands, two small arms at the chest with four clawed fingers each, one set against the others, do everything a human hand does with a pen, a chisel, a lock or a knot, and lift little. The great arms, two thick, boneless arms from the shoulders with a scythe-claw at each end, lift more than a strong man can, coil round a load or a weapon haft and lock it with the claw, and strike with the claw. A Wyrmhand writes with its fine hands while it carries with its great arms, and fights with the great arms while its hands hold a slate, a shield-strap or nothing.
+**Two kinds of arms.** The fine hands grow from two small arms at the chest. Each has four clawed fingers, one set against the others. They lift little but can use a pen, carve with a chisel, open a lock or tie a knot. Two thick, boneless arms grow from the shoulders. These great arms can lift more than a strong man can. Each can coil around a load or a weapon haft and lock it with a scythe-claw. The claw can also strike. A Wyrmhand writes with its fine hands while it carries with its great arms, and fights with the great arms while its hands hold a slate, a shield-strap or nothing.
 
 **Climbing and gliding.** It climbs any rock with a crack in it, carrying a load, faster than it walks on the flat. From a height it glides: a mile and more from a high cliff in still air, with a light load. It cannot rise into the air on its wings beyond a few yards, and a heavy load, a wet wing or a strong wind brings it down short.
 
 ### Rolls at the table
 
-- The body, its attributes and its techniques are on the [[being-wyrmhand|Wyrmhand]] note. Make your character from it. Its body structure has a head, two great arms, two fine hands, wings, a body, forelegs, hind legs and a tail, and each great arm and each fine hand can hold an item, so a Wyrmhand holds four things at once.
+- The body, its attributes and its techniques are on the [[being-wyrmhand|Wyrmhand]] note. Make your character from it. The body has the head, both sets of arms, wings, trunk, forelegs, hind legs and tail. Each great arm and each fine hand can hold an item. That gives you four things in hand at once.
 - Roll the attributes as the note gives them: as for a human, with Strength 3d6+4 for the great arms, Endurance 3d6+1 and Agility 3d6+2 for the four legs and the climb. Size and weight follow the body above.
 - A climb rolls Climbing at +20 on rock, and a sheer face with no crack still needs a rope.
 - A glide rolls Acrobatics, for distance, landing and steering in wind, at about one foot down for every six forward.

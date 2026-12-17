@@ -3,14 +3,16 @@ shortcode: adventurersguides
 name: {full: "Adventurer's Guides"}
 type: doc
 subType: reference
-description: Every Adventurer's Guide, the player and GM introductions that each open one land or people of Thalorna and end with the ways a campaign begins there.
+description: Find a people or place to play, choose a character and learn the customs a newcomer needs on the first day.
 tags: []
 data: {packFolder: adventurersguides}
 ---
 
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-An Adventurer's Guide is a travel guide for play: a player and GM introduction to one culture, whether a realm, a stretch of desert or one of the peoples older than humankind. Each guide speaks to you as a newcomer, shows what makes its country its own, and ends with the ways a campaign begins there. A guide offers a way in, and the notes it links hold the detail.
+Each Adventurer's Guide introduces a land or a people of Thalorna. Start with the story, then choose someone who grew up there or someone arriving for the first time. **Before You Go** covers practical questions such as how to greet a host and what to offer in trade. Follow the links in **Read On** for more, or go straight to the index to find a village or a guild.
+
+Where a character creation companion is available, look for it beside the first character choices. Game Masters can follow the marked link at the end of **Read On** to a separate companion or the [[doc-thlgmdesk|Game Master Portal]].
 
 ## Where to begin {#where-to-begin}
 
@@ -45,6 +47,8 @@ SELECT address.slug AS _ref,
 FROM notes
 WHERE type = 'doc'
   AND subType = 'settingguide'
+  AND state = 'full'
+  AND documents IS NULL
   AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY nameSort COLLATE NOACCENT.NOCASE
 ```
