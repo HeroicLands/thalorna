@@ -33,9 +33,11 @@ Neither account settles the question beyond the last shrine. Compare [[lore-chum
 
 ### The Round Turns
 
-The round of fifty-two years is near its turning. When it turns, every fire is put out and drawn again from the sun, and the high priest of every city carries a coal of the new fire to Kul'taq'an to choose the next Q'emul Tq'an. Ish'ilankul's high priests have been chosen at every conclave, and each realm is spending what it holds to change the choice or keep it: K'ankul its day-tables, Ne'ok Ba'ate the one road south, Shelem the feathers every Sun Lord needs for the rites.
+The fifty-two-year round is about to turn. Every fire goes out and is drawn again from the sun. Each city's high priest carries a coal of the new fire to Kul'taq'an to choose the next Q'emul Tq'an.
 
-A party with no city of its own is useful to everyone: to walk beside the litter of the high priest of [[place-nechakalkul|Ne' Ch'akalkul]], to buy plumes on the rivers, or to carry Ish'bal Tsa'ku's gifts south by hand.
+Every conclave so far has chosen a high priest of Ish'ilankul. Each realm has something to spend on keeping or changing that outcome. K'ankul has the day-tables. Ne'ok Ba'ate holds the one road south. Shelem has the feathers every Sun Lord needs for the rites.
+
+Parties without a city of their own have a choice of employers. They can escort the high priest of [[place-nechakalkul|Ne' Ch'akalkul]], buy plumes on the rivers or carry Ish'bal Tsa'ku's gifts south by hand.
 
 The errand to buy plumes on the rivers runs as the scenario [[scenario-plumesnewfire|Plumes Before the New Fire]].
 
@@ -63,11 +65,11 @@ The frame opens at the gate with the scenario [[scenario-namesouthgate|A Name at
 | The Star House                       | never to vouch for a day it cannot compute                    | a day opened to suit a war-leader                       |
 | The woman who came back              | a _tq'anil_, and a party that saw her return to speak for her | the sentence the Severers say still stands on her       |
 
-[[scenario-thscndknt|The Second Knot]] runs one season at the gate as one campaign, from the waiting in the court to the return of the travelers who go south to the Seven Houses and the Playing House.
+[[scenario-thscndknt|The Second Knot]] runs one season at the gate as a campaign. Begin with the wait in the court. End with the travelers' return from the Seven Houses and the Playing House.
 
 ### Any Road but the Fast Net
 
-[[being-tsltlishkksh|Ts'ultel Ishkul K'ushi]], Sun Lord of K'ankul, believes the dispatch at Kul'taq'an reads more than it carries. He wants a letter taken to [[being-ishkulnktsl|Ishkul Ne'ok Ts'ultel]], Sun Lord of Ne'ok Ba'ate, by any road but the fast net, and he pays a party to say nothing of where it is going. Every way around the dispatch is watched by somebody: the Carried Road, the island's canoes, and the River Houses' canoe-men, faster on the rivers than any runner.
+[[being-tsltlishkksh|Ts'ultel Ishkul K'ushi]], Sun Lord of K'ankul, believes the dispatch at Kul'taq'an reads more than it carries. He wants a letter taken to [[being-ishkulnktsl|Ishkul Ne'ok Ts'ultel]], Sun Lord of Ne'ok Ba'ate, by any road but the fast net. He pays the party to keep its destination quiet. Someone watches every alternative, including the Carried Road, the island's canoes and the River Houses' canoe-men. On the rivers they can beat any runner.
 
 | Party                                       | Wants                                                       | Fears                                                  |
 | ------------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------ |
@@ -77,8 +79,8 @@ The frame opens at the gate with the scenario [[scenario-namesouthgate|A Name at
 | Tsul Q'aptel Shelem, Ilkanmah of Ts'okilkul | every K'ankul cargo landed on his beach                     | the island taking the cargo                            |
 | Ish'bal Ne'ok K'ushi, ruler of the island   | her canoes answering to her alone                           | another canoe broken on the reef off Ts'okilkul        |
 
-The Island of Swallows already carries letters around the Speaking Road. Sealed gourds come out to the island from the Sun Lord of Ne'ok Ba'ate by his own messengers, and the war canoes of the island's ruler carry them on, unopened, to his envoys and allies along the coast. She knows what they are and leaves them sealed. He promises to ask nothing of her fleet beyond what she offers.
+The Island of Swallows already carries letters around the Speaking Road. Sealed gourds come out to the island from the Sun Lord of Ne'ok Ba'ate by his own messengers. The island ruler's war canoes carry them on, unopened, to his envoys and allies along the coast. She knows what they are and leaves them sealed. He promises to ask nothing of her fleet beyond what she offers.
 
-The reef off Ts'okilkul has not moved. The Ilkanmah has twice had the true lamps covered and a false third window lit when an island canoe was expected, and the cargo that washed ashore is in his storehouses.
+The reef off Ts'okilkul has not moved. The Ilkanmah has twice had the true lamps covered and a false third window lit when an island canoe was expected. The cargo that washed ashore is in his storehouses.
 
 For other adventures see the [[doc-thlgmdesk|Game Master Portal]].

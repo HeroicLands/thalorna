@@ -26,7 +26,7 @@ data: {packFolder: adventurersguides, culture: osketclt}
 >
 > “For that to stop.”
 
-_From [[lore-morningwords|The Morning Words]] and [[place-oskhelt|the market at Oskhelt]]._
+_From [[lore-osketclt|the guide-mother's duties]] and [[place-oskhelt|the market at Oskhelt]]._
 
 **Only the guide-mother can open her family's road.** She knows how much a shelf of ice has shifted, what a yak can carry across it and where the last party lost a man. You can negotiate the fee all morning. You still need her word to leave.
 
@@ -80,7 +80,7 @@ One of the pleasures of a long evening indoors is hearing how somebody else mana
 
 ### How a daughter learns
 
-A guide-mother teaches the daughter who will hold the road a few instructions at each stage. [Read the peak and not the sky.]{.verse} The reason takes longer to learn. At Tsokhar [[being-nshng|Nushang]] can tell you whether her road will take a party today. She owes a traveler no explanation.
+In [[lore-morningwords|The Morning Words]] a guide-mother teaches her daughter a few instructions at each stage. [Read the peak and not the sky.]{.verse} The reason takes longer to learn. At Tsokhar [[being-nshng|Nushang]] can tell you whether her road will take a party today. She owes a traveler no explanation.
 
 A son learns the ground by walking it under someone else's orders. [[being-ubrn|Ubren]] carries loads and guides on Suryadvar. A road-holder like [[being-dolkarharanc|Dolkar Haranchu]] answers for every person he takes across. An untimely start can cost a merchant a year's trade and a road-holder a life.
 
