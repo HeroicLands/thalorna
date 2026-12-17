@@ -133,7 +133,7 @@ Read or paraphrase this as the party nears the rim, late in the day:
 
 **NPCs and threats.**
 
-- [The Listener]{.name data-type="being/creature"}. [[being-tereb|A tereb]] who sat down at the wound long ago and listened to the void until he became more of it than of himself. He was a priest or a sorcerer; no living person knows. He speaks without sound, in the party's own voices. He offers bargains: a lost child returned, a dead partner's name, knowledge of [[lore-theshadow|the Shadow]]. His tactics are temptation first and a surge of the dead second. He cannot leave the wound's edge. He is not the wound, only its keeper, and killing him does not close it.
+- [The Listener]{.name data-type="being/creature"}. [[being-tereb|A tereb]] who keeps the wound. He speaks without sound, in the party's own voices. He offers bargains: a lost child returned, a dead partner's name, knowledge of [[lore-theshadow|the Shadow]]. His tactics are temptation first and a surge of the dead second. He cannot leave the wound's edge.
 
 **Player choices.**
 

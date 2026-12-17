@@ -408,17 +408,17 @@ He asks one question of every bargain the War Chief makes with outsiders: who gi
 
 **The band.** He has stood at every muster since, and the War Chief keeps him close because the band trusts him.
 
-**Now.** He trains the younger fighters and puts his one question to every bargain the War Chief makes with outsiders.
+**Now.** He trains the younger fighters.
 
 ## Psyche
 
 ### Personality
 
-He thrives in battle and is sometimes overly aggressive.
+He is quick to fight and slow to speak.
 
 ### Motivation
 
-Dorghár asks who gives the orders before a bargain is sealed, not after, and he stands no watch until somebody answers him. At drill he works the young fighters as hard as he fights, to have them ready for the next muster, and he cannot tell whether his aggression is teaching them or marking them.
+At drill Dorghár works the young fighters as hard as he fights, to have them ready for the next muster, and he cannot tell whether his aggression is teaching them or marking them.
 
 ### Strengths
 
@@ -435,7 +435,7 @@ Dorghár stands with Thornhaven’s war-band and guards its households when dang
 ### Allies
 
 - **Thornhaven’s households**: They provide his food and gear when he serves their defense.
-- **The War Chief**: He keeps Dorghár close because the band trusts him.
+- **The War Chief**: Leads the band and makes its bargains with outsiders.
 
 ### Enemies
 

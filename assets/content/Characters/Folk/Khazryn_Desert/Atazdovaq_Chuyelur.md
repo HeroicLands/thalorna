@@ -56,7 +56,7 @@ Atazdovaq is restless, proud of his name and careful in front of the old woman w
 
 ### Motivation
 
-He wants the raids the union of the northern steppe offers and does not want to cross the singer, who refuses to sing a living man into the song of the uniter.
+The union of the northern steppe offers raids, and the singer refuses to sing a living man into the song of the uniter.
 
 ### Strengths
 

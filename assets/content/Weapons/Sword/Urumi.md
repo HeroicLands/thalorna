@@ -91,4 +91,4 @@ sohl:
         defense: {blockMod: 0, counterstrikeMod: 0}
 ---
 
-A whip of flexible blades—one or many—coiled around a hilt or grip, the urumi is a specialist's weapon requiring years of conditioning. The wielder cracks the blades outward in a controlled spiral, striking from unexpected angles at multiple foes. Only the truly skilled dare draw this steel without marking their own flesh.
+A whip of flexible blades, one or many, coiled around a hilt or grip, the urumi is a specialist's weapon requiring years of conditioning. The wielder cracks the blades outward in a controlled spiral, striking from unexpected angles at multiple foes. Only the truly skilled dare draw the urumi without marking their own flesh.

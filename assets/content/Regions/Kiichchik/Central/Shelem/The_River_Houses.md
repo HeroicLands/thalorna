@@ -95,7 +95,7 @@ Nelush Puq'em's factor in Tsa'mash has agreed with a trading house of the market
 
 ## Quarrels and Debts {#present}
 
-The families compete for every forest trader, every buyer in the north and every seat on the town council. [[being-chakulneshlm|Ch'akul Ne' Shelem]], head of the family with the most dugouts on the river, is this year's Ts'omeshmah of [[place-tsalukul|Ts'alukul]]. His rival on the council is [[being-nelushpuqem|Nelush Puq'em]], a P'ik'ulmah whose family has fewer dugouts and the best factor in [[place-tsamash|Tsa'mash]]. The merchant guild of Ish'ilankul sends caravans under its Ch'eshmah and wants to buy at the forest's edge upriver of the landings, and the families keep the rivers closed to it, so a northern caravan that hires its own canoes finds that no forest trader sells to it twice. The families pay the relay stations of [[affiliation-chumishlan|the Speaking Road]] on the rivers and mean their payments to buy something, and the Road's law says no runner may be delayed. A family that will not accept the council's judgment finds no canoe-man in the town who will paddle for it. Each year the council renews its trade agreements and gifts with the north, and the renewal settles which northern court each family favors.
+Each year's renewal of the council's trade agreements and gifts with the north settles which northern court each family favors.
 
 ## See Also {#see-also}
 

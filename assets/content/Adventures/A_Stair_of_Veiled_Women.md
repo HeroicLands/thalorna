@@ -133,7 +133,7 @@ The flank of a dune in the morning, with the wind still moving sand off the top 
 
 #### What the Keeper holds
 
-**Clues and rewards.** The Keeper is bound to the Shadow as the dead of the vault are, and she was bound willingly. The king bargained with a thing outside creation for time. The thing asked for the household, one by one. The keeper agreed to be the last. The door is the way the Shadow comes to collect, and the keeper's will is what holds it. The signet in her hand is the king's seal, and the seal is the door's lock.
+**Clues and rewards.** The king bargained with a thing outside creation for time. The thing asked for the household, one by one. The keeper agreed to be the last. The door is the way the Shadow comes to collect, and the keeper's will is what holds it. The signet in her hand is the king's seal, and the seal is the door's lock.
 
 **Consequences.** Kill her and the door opens. Take the signet and she wakes, enraged. Leave her and the door stays shut.
 

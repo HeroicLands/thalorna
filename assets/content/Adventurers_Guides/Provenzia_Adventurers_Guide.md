@@ -8,7 +8,23 @@ tags: []
 data: {packFolder: adventurersguides, culture: provenzianclt}
 ---
 
-Provénzia Adventurer's Guide opens at the harbor:
+> By the second bell of the festival everybody on the street wore a ribbon: green for the glassmakers' house, blue for the shippers, saffron for the notaries. They walked in knots of ten and twenty behind a patron, and the ribbons said whose.
+>
+> The young man had none. He had a good coat, a good smile and a letter in his sleeve addressed to a man who had died in the spring.
+>
+> At the first door, a wine-merchant's, the porter admired his coat so graciously that the young man was still being admired as the door closed. At the second, a steward said the household was honored, and the door shut on the last word. At the third the doorkeeper said nothing at all. He looked over the young man's shoulder at the street, and the young man spoke to his profile for a while before he stopped.
+>
+> A fourth door opened and a train of twenty came out in saffron. The press carried the young man back against a wall, where somebody's elbow caught him, and nobody looked down. They flowed around him.
+>
+> At the end of the street, under a low arch, an old woman in a plain gray gown sat on a stool outside a plain door. She wore one ribbon, in a color the young man did not know.
+>
+> "You are cold," she said.
+>
+> She took a ribbon from her sleeve and tied it on his arm without asking his name. Two men who had stepped around him a moment before stepped aside to let him through.
+
+_From [[lore-provenzianclt|The Provénzians]] and [[place-provenzrgn|Provénzia]]._
+
+That street lay in a city of Provénzia. You come into Válaren by sea, in the heat of an afternoon.
 
 > The ship comes into [[place-valarencity|Válaren]] in the full heat of the afternoon, and the light off the harbor is so white that you squint at the city through your fingers. White stone rises from the water in tiers, every gallery shuttered in green or blue against the sun, and the breeze off the [[place-vylarianse|Vilérian Sea]] carries tar, hot dust and the sweetness of fruit going soft in the sun. The quay is loud. Porters argue the weight of a crate in quick, rising voices that sound like a quarrel and end in laughter; a boy runs past with a basket of peaches packed in straw, each one wrapped in its own leaf; a glassblower's runner carries a rack of green goblets on his head and calls a running string of compliments to anyone who steps out of his way. A merchant in a doublet slashed with saffron silk reads a letter under an awning while a clerk at his elbow fans him with a ledger.
 >

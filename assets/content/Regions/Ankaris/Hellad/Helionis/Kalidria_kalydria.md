@@ -138,7 +138,7 @@ Kalidria's strength lies in influence and not in arms. The patron families use a
 
 ## Current Situation {#present}
 
-Kalidria holds two of the twelve hinterland towns: [[place-jalimea|Jalimea]], whose pigments the painters buy, and [[place-zarakia|Zarakia]], whose hired swords the patron families keep. Some of those swords follow [[affiliation-blackflame|the Black Flame]], and Zarakia's garrison has not decided whether that is a danger or a convenience.
+Of the twelve hinterland towns Kalidria holds [[place-jalimea|Jalimea]], whose pigments the painters buy, and [[place-zarakia|Zarakia]], whose hired swords the patron families keep. Some of those swords follow [[affiliation-blackflame|the Black Flame]], and Zarakia's garrison has not decided whether that is a danger or a convenience.
 
 ## Commerce and Currency {#commerce}
 

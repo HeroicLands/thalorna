@@ -32,11 +32,11 @@ The ground has been the seat of the confederation's twelve-yearly assembly for a
 
 ## What Is There Now {#present}
 
-Nobody lives on the plain. Between assemblies it carries one temple, [[place-sangema|Sangema]], a landing and a great deal of grass, and the temple's standing occupation is surveying the ground afresh for the next assembly, work that takes the better part of two years. "You do not inherit the Melka ground," a priest of Sangema tells a newcomer to the survey; "you measure it again." The grazing is let to the villages of the reach on the understanding that the herds come off the plain in the year before an assembly and that nothing is built. Pilgrims come in the intervening years in ones and twenties, and the bathing place at the confluence is held sacred whether the confederation is sitting or not. At the assembly a quarter of a million people stand on the ground, and the four circuits camp apart, each on the reach nearest its own water.
+At the assembly a quarter of a million people stand on the ground, and the four circuits camp apart, each on the reach nearest its own water.
 
 ## See Also {#see-also}
 
 - [[place-mahanodi|The Mahanodi]] · [[place-vedyarargn|Vedyara Region]]
-- [[place-sangema|Sangema]]—the temple on the ground
-- [[affiliation-janpdsvdyr|Janpodas of Vedyara]]—the confederation that meets here
-- [[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}—a scenario set here
+- [[place-sangema|Sangema]]: the temple on the ground
+- [[affiliation-janpdsvdyr|Janpodas of Vedyara]]: the confederation that meets here
+- [[scenario-lastmelka|The Last Melka of Mahaprasoda]]{.show}: a scenario set here

@@ -38,7 +38,7 @@ The party enters the shrine, passes the blood gate, the fire pits and the altar,
 - **The blood gate.** A stone door carved with the Flame's signs opens only to the blood of a willing devotee. The blood need not be fresh, and the bodies of Kaldin's soldiers at the gate carry plenty.
 - **The fire pits.** Narrow, crumbling paths cross pits of smoldering coals. A misstep is a fall into the embers and grievous burns. The Flame's prayers on the walls name the path, for anyone who knows them.
 - **The altar.** An altar that looks like a place of worship bursts into flaming gas when anyone who does not know the Flame's rites approaches, filling the chamber with fire. The right prayer disarms it.
-- **The guardian.** In the last great chamber, wreathed in shadow and flickering light, stands a towering flame-wreathed being, a devil to the Aureldian faiths, bound by the zealots' priests to keep the maul. It strikes with terrible strength and fire and is not hurt by ordinary weapons. It lets pass anyone who has come through the Flame's tests and shows a devotee's rites. It is held by the binding's commands: invoked with the right phrases of the Flame, it falters, and regains itself if the party does not act quickly.
+- **The guardian.** In the last great chamber stands a towering flame-wreathed being, a devil to the Aureldian faiths, bound by the zealots' priests to keep the maul. It strikes with terrible strength and fire and is not hurt by ordinary weapons. It lets pass anyone who has come through the Flame's tests and shows a devotee's rites. It is held by the binding's commands: invoked with the right phrases of the Flame, it falters, and regains itself if the party does not act quickly.
 
 **Who wants it.** [[being-kaldinlnvl|Kaldin al Lénavel na Leravren]] wants it in the faith's keeping. [[being-kilanilvrl|Kilan]] wanted it to take the vale. The Knights of the Forge want it out of the Flame's hands. [[being-darisenlrn|Darisen al Olrun]], a Limor of [[affiliation-selmoros|Sélmoros]], wants it laid in a Sélmoran crypt so that the dead it made can be given their rites, and the field with them.
 
@@ -93,7 +93,7 @@ The stone door stands in the back of the cave mouth, carved with the Flame's sig
 
 **Purpose.** The great danger of the shrine.
 
-**Situation.** A large chamber wreathed in shadow, lit by flickering ember-light. The guardian stands in its center and turns toward the party.
+**Situation.** A large chamber lit by flickering ember-light. The guardian stands in its center and turns toward the party.
 
 **NPCs and threats.** The bound guardian, towering and wreathed in flame, which attacks the unworthy with strength and fire and is not harmed by ordinary weapons.
 
@@ -109,7 +109,7 @@ The stone door stands in the back of the cave mouth, carved with the Flame's sig
 
 **Purpose.** The choice.
 
-**Situation.** The last chamber, wreathed in shadow and ember-light. The maul rests on a stone pedestal ringed with inscriptions of its power and history, beside an altar stained with old blood. It draws the eye.
+**Situation.** The last chamber. The maul rests on a stone pedestal ringed with inscriptions of its power and history, beside an altar stained with old blood. It draws the eye.
 
 **NPCs and threats.** The maul itself. Anyone who touches it without the Flame's rites is burned by the fire in its handle, which the inscriptions call the Flame's curse. Visions and whispers promise power to whoever takes up its purpose.
 

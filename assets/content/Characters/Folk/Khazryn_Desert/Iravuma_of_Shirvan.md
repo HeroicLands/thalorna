@@ -44,7 +44,7 @@ Iravuma of Shirvan holds the office of Steward of the Exile Court of the [[affil
 
 ### Personality
 
-Iravuma is quick and spare, moving a string of clay beads as she thinks. She is courteous and does not forget a favor.
+Iravuma is courteous and does not forget a favor.
 
 ### Motivation
 

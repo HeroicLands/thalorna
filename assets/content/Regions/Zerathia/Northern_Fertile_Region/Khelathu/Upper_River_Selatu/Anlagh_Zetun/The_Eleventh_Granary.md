@@ -40,13 +40,9 @@ A Reading held for the unnamed at the edge quiets the field for the night it is 
 - **The starving,** in a famine year, who have heard the dome is full.
 - **The Halzi'a's wardens,** who walk the wall and keep the door bricked.
 
-## Layers {#history}
-
-The granary was sealed in 2298 ST (188 AF), when the Halzi'a of the selat broke the god-king's guard at its gates and the dead of both sides were shut inside without rites ([[lore-sealedgran|the Battle of the Sealed Granaries]]).
-
 ## What Is There Now {#present}
 
-The door stays bricked and plastered, and the Halzi'a's wardens walk the wall. Each anniversary the selat throws bread over it, and the poor of [[place-amqelulegez|Amqelu-Legez]] eat what lands outside. The dome's thinness follows hunger, and the selat's granaries stand low: in a lean year the wall sweats, the guard on the row hears grain poured inside, and the stored wheat in the neighboring domes spoils first. The tallies do not balance, and a clerk who works the row night after night can lose his sleep and his nerve. A Reading quiets the field for the night it is held and cannot end it.
+The door stays bricked and plastered. Each anniversary the selat throws bread over it, and the poor of [[place-amqelulegez|Amqelu-Legez]] eat what lands outside. The selat's granaries stand low. The stored wheat in the neighboring domes spoils first. The tallies do not balance, and a clerk who works the row night after night can lose his sleep and his nerve. A Reading quiets the field for the night it is held and cannot end it.
 
 ## Hooks {#hooks}
 

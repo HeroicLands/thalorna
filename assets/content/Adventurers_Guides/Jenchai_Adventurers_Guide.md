@@ -3,36 +3,40 @@ shortcode: jenchaiadvguide
 name: {full: Jenchai Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "Every road to the Emperor crosses one lord's ferry. Find a place in a village or a great hall and learn when to speak at a mountain shrine."
+description: "A retainer waits three days in the snow for his lord to release him from an order. Find your place in a village, a great hall or a summit shrine."
 tags: []
 data: {packFolder: adventurersguides, culture: jenchaiclt}
 ---
 
-> The carter counted the bales a third time while his daughter watched the man with the brush. The man had written down the name of their party, the load of rice and the two of them. The ferry was half full.
+> On the third morning the snow lay deep enough on the retainer's shoulders to keep its shape when he breathed.
 >
-> "Shall I put down your business at court?"
+> He knelt on the paving before the hall gate with his house blade on the stone at his right hand and both palms flat on his knees. The gate had opened and closed forty times since he knelt, for carters, a priest and a woman with a tray of cups, and each had gone round him through the drift.
 >
-> "It's the Emperor's rice," her father said.
+> On the first morning his lord had ridden out of that gate at the head of his men, reined in over the kneeling man and said, "Wait here." He had gone on to the court.
 >
-> "I have that." The brush hovered over the roll. "Does the young woman have business of her own?"
+> Now a steward came out, bowing. "The lord is at his meal," he said. "He asks what you do at his gate."
 >
-> She felt for the letter in her sleeve. The fold had worn soft all the way from home. On the other bank she could see the men of the garrison warming their hands over a brazier.
+> The retainer put his forehead nearly to the snow. "If the lord permits a worthless man one word," he said. "I was told to wait."
 >
-> "If I have a letter for the Emperor, do you open it?"
+> He said nothing more. His fingers had gone the color of candle wax.
 >
-> "No."
+> The steward went in. Then both leaves of the gate swung wide, and the lord came out in his house coat and felt socks and stood in the snow. He looked at the sword on the ground, and at the hands.
 >
-> "Who keeps the roll?"
+> "I said that," the lord said. "Rise."
 >
-> "My lord of Muwojai."
+> The retainer did not move.
 >
-> Her father had one foot on the plank. He looked back at her. The man dipped his brush again.
+> "I release you from the word."
+>
+> Only then did the man put a hand out to the gatepost, and the guards came forward to take his arms.
 
-_From [[place-zujufrry|The Zuju Ferry]] and [[affiliation-jenchaiempr|the Jenchai court and its estates]]._
+_From [[lore-jenchaiclt|The Jenchai]] and [[place-jenchairgn|the Jenchai Region]]._
 
-Every petition to the Emperor goes over that river. The lord of [[affiliation-muwojaidmn|Muwojai]] can learn who went to court even when the seal stays whole. At Zuju you give your party's name and size. You can keep your errand to yourself.
+The retainer has kept his lord's word better than the lord remembered it. In [[place-jenchairgn|Jenchai]], a lord can give a retainer a name, a seat in the hall and enough rice to feed a family. In return the retainer owes him a lifetime of service. What would you do if the order you had to obey put someone else in danger?
 
-In [[place-jenchairgn|Jenchai]], whom you serve matters as much as what you carry. The Emperor can grant a lord the right to rule a mountain. Getting a cart of the Emperor's own rice across that mountain takes the lord's help.
+Visitors have reason to learn whose word counts too. The Emperor can grant a lord the right to rule a mountain. Getting a cart of the [[affiliation-jenchaiempr|Emperor's own rice]] across that mountain takes the lord's help.
+
+Every road to court crosses the [[place-zujufrry|Zuju Ferry]]. The lord of [[affiliation-muwojaidmn|Muwojai]] can learn who went to court even when the seal on a letter stays whole. Give the clerk your party's name and size. You can keep your errand to yourself.
 
 ## A Character from Here {#a-character-from-here}
 
@@ -105,7 +109,7 @@ The [[lore-tanchei|Tanchei]] look after the shrine's lands and record what the v
 
 ## A Throne Short of Rice
 
-The people of Jenchai say heaven took the right to rule from mainland Tantsou and gave it to their Emperor. They call that right the [[lore-mandatehvn|Celestial Mandate]]. The islanders point to their unbroken imperial line. On the mainland the islands still count as a rebel province.
+The people of Jenchai say heaven took the right to rule from mainland Tantsou and gave it to their Emperor. They call that right the [[lore-mandatehvn|Celestial Mandate]]. The islanders point to their unbroken imperial line. They point to the wars and conquests that broke the dynasties of Tantsou. The mainland still counts the islands as a rebel province, nine centuries after they broke away.
 
 That line came close to breaking in the [[lore-empseatwar|War of the Empty Seat]]. [[being-fuzoretired|Fuzo]] gave up the throne to secure the peace. His son [[being-weilengjnch|Weileng]] was eleven. Now twenty, he must support his father's household as well as his own. Each great lord collects the income from one village for the court and forwards as much as he chooses. In 639 AF the court received 4,100 bales against expenses of 9,000.
 

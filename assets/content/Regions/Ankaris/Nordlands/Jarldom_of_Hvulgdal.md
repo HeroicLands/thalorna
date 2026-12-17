@@ -45,11 +45,11 @@ The Jarldom of Hvulgdal is the dale of [[place-hvulgdal|Hvulgdal]] under **Jarl 
 
 ## How It Governs {#how-it-governs}
 
-The jarl rules the dale and leaves the harvests of her lands to her steward, [[being-flrnrvsdkpr|Flirnorv Seedkeeper]]. A quarrel over seed-corn or a share of the threshing comes to the steward before it reaches the jarl, and the dale accepts his word on it. A trader who wants more of the surplus bargains with the steward rather than the jarl.
+The jarl rules the dale and leaves the harvests of her lands to her steward, [[being-flrnrvsdkpr|Flirnorv Seedkeeper]]. The steward settles the dale's disputes over seed-corn and threshing, and a trader who wants more of the surplus bargains with him rather than with the jarl.
 
 ## Current Situation {#present}
 
-The farming year runs through Flirnorv Seedkeeper on Jarl Hlaskinda's authority, from the sowing to the winter store and the market.
+Traders who want more of the dale's surplus than the steward will release say the jarl's name ought to shorten the bargain.
 
 ## History {#history}
 

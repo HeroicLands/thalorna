@@ -457,7 +457,7 @@ Gulranah is a tall, slender woman of 6'1" with light olive skin, dark brown hair
 
 ### Early Years
 
-Born to the [Gazvan clan]{.name data-type="affiliation/lineage"} in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] during a season of great drought, Gulranah was drawn to fire and ash from early childhood. While other children played at buying and selling, she watched the charcoalers turn wood into charcoal. Her mother, a respected herbalist named [Pezhinah Gazvan]{.name data-type="being/npc"}, saw where the girl's bent lay and, rather than resist it as unseemly, arranged apprenticeship with the master charcoaler **[Zalmor Kharvan]{.name data-type="being/npc"} of the [Northern Kiln]{.name data-type="place/structure"}**—a rare honor for a child of noble guild-standing.
+Born to the [Gazvan clan]{.name data-type="affiliation/lineage"} in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] during a season of great drought, Gulranah was drawn to fire and ash from early childhood. While other children played at buying and selling, she watched the charcoalers turn wood into charcoal. Her mother, a respected herbalist named [Pezhinah Gazvan]{.name data-type="being/npc"}, saw where the girl's bent lay and, rather than resist it as unseemly, arranged apprenticeship with the master charcoaler **[Zalmor Kharvan]{.name data-type="being/npc"} of the [Northern Kiln]{.name data-type="place/structure"}**, a rare honor for a child of noble guild-standing.
 
 ### Training and Mastery
 
@@ -465,7 +465,7 @@ In twelve seasons under the exacting Zalmor, Gulranah learned how air, heat and 
 
 ### Present Standing
 
-At twenty-eight winters, Gulranah is known for her kilns throughout Amradad's trading districts. The realm's best smiths seek her charcoal for its purity and for the steady heat it gives. The herbalists, and above all the disciples of [Zúrathra's Fertility Rites]{.name data-type="lore/custom"}, prize it for ceremonial fires. Her reputation and the demands of her work keep her much alone, and outsiders sometimes take her solitude for arrogance.
+At twenty-eight winters, Gulranah is known for her kilns throughout Amradad's trading districts. The realm's best smiths seek her charcoal for its purity and for the steady heat it gives. The herbalists, and above all the disciples of [Zúrathra's Fertility Rites]{.name data-type="lore/custom"}, prize it for ceremonial fires. Her reputation and the demands of her work keep her much alone.
 
 ## Psyche
 
@@ -498,20 +498,20 @@ Keen Perception
 
 ### Weaknesses
 
-Extreme Reclusiveness
-: Retreats from social interaction for weeks or months, isolating herself to dangerous degrees and damaging the dealings her trade depends on
+Seclusion
+: Shuts herself away for weeks or months at a time, and the dealings her trade depends on suffer for it
 
-Poor Communication
+Few Words
 : Struggles to put her knowledge or needs into words; answers in single words that frustrate would-be allies and patrons
 
-Inflexibility
+Stubbornness
 : Refuses to adapt methods even when alternatives might suit clients better; her way is the only way
 
-Emotional Detachment
-: Forms few human ties; tends to judge people as either useful or irrelevant to her work
+Coldness Toward Others
+: Forms few ties with people, and judges each person as either useful to her work or beside the point
 
-Vulnerability to Obsession
-: Once fixated on a problem or improvement, neglects all other aspects of life and work until resolution
+Fixation
+: Once she fastens on a problem or an improvement, she neglects everything else in her life and work until it is solved
 
 ## Social
 

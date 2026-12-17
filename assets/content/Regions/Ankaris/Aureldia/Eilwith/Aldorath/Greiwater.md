@@ -40,7 +40,7 @@ their knowledge as closely as any guild.
 
 ## The Present {#present}
 
-Ships are being lost on the bar below the town in weather that should not sink them. [[being-kenwinhighmo|Kenwin Haimor]], lord captain of the harbor guard, suspects smuggling or worse, and keeps the date, the master and the weather of every hull that clears the bar and does not reach Reivònmuur. Every hull bound for the mainland still calls at [[place-ravenmoor|Reivònmuur]] to be inspected, and the town complies without exception.
+Ships are being lost on the bar below the town in weather that should not sink them. [[being-kenwinhighmo|Kenwin Haimor]], lord captain of the harbor guard, suspects smuggling or worse, and keeps the date, the master and the weather of every hull that clears the bar and does not reach Reivònmuur.
 
 ## See Also {#see-also}
 

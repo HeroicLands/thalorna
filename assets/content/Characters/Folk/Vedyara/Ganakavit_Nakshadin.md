@@ -411,7 +411,7 @@ Ganakavit holds the office of **Ganoka** in [[affiliation-dnrktjnpd|The Janpoda 
 
 ## Background
 
-Ganakavit studied the calendar at the temple of [[place-danurkot|Danurkot]] and became Ganoka of the Bow-Fort Janpoda. He keeps the survey of the fields, computes each village's share of the water and fixes the ritual calendar.
+Ganakavit studied the calendar at the temple of [[place-danurkot|Danurkot]] and became Ganoka of the Bow-Fort Janpoda.
 
 [[being-annavelshali|Annavel Shalidar]] reads the flood-marks better than he does, and the sabhra has taken her reading over his more than once. He wants the figures reconciled, not won.
 

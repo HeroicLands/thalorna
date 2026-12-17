@@ -295,6 +295,6 @@ Creativity
 - **Stand still.** It hunts by the tremor of feet. A party that stands still and silent gives it nothing to strike at, and a party that scatters and runs gives it a target for every man.
 - **Hard ground.** It needs deep loose sand or soft rock to move through, and is not found on the gravel reaches, on the salt or in the stone uplands. A string that keeps to the gravel, the salt or the stone is not hunted from below.
 - **A walk.** A string that must cross wurm country does it in the cold hours at a walk, with the camels' feet muffled in sacking.
-- **The wound.** Wounded, it sinks and does not come back that day. No one at the wells can name a wurm killed on open sand.
+- **The wound.** No one at the wells can name a wurm killed on open sand.
 - **The cavern.** In a cavern it cannot sink, and it fights with everything it has. A passage with a wurm in it is a passage to leave, at a walk.
   :::

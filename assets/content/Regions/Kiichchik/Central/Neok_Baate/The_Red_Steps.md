@@ -12,11 +12,11 @@ data: {lore: [], parents: [neokbaatergn], population: {actual: 0}, packFolder: n
 
 On the eastern slopes of [[place-neokbaatergn|Ne'ok Ba'ate]], where the rains come in off the sea and fall for half the year, a stepped platform rises out of the rainforest on the shoulder of an old volcano. Its stair was plastered red once, and the plaster still holds in long runs between the roots, so that the steps show red through the green from the valley below. The builders called it Kul'qat Ts'umul, the red pyramid, _kul'qat_ the sacred peak and _ts'umul_ red. The few who know the valley call it the Red Steps.
 
-It is a binding temple of [[affiliation-puqilchaqun|P'uqil Ch'akun]]: walls far thicker than they need be, a sanctum anchored into the bedrock of the slope, and an interior that was once packed with offerings to keep the storm-serpent sated. The serpent-keepers lodged duplicate codices in its sealed chamber, as they do in every such temple, so that something of the count would survive the end of the age. When the city that kept it lost the road to it, the temple was shut, and the rainforest took the road.
+It is a binding temple of [[affiliation-puqilchaqun|P'uqil Ch'akun]]: walls far thicker than they need be, a sanctum anchored into the bedrock of the slope, and an interior that was once packed with offerings to keep the storm-serpent sated. The serpent-keepers lodged duplicate codices in its sealed chamber, as they do in every such temple, so that something of the count would survive the end of the age.
 
 ## History {#history}
 
-The temple was raised as a binding temple of P'uqil Ch'akun and kept by a city of the isthmus, which sent its offerings up the processional way from the river landing. When that city lost the road to it, the offerings stopped, the serpent-keepers shut the temple with its codices and its seal-stone still in the sealed chamber, and the rainforest took the road. The builder-priests who last looked into the chamber found its guardian lying still, and the Warden of the Ruins at [[place-netsumul|Ne' Ts'umul]] entered it in the register of shut temples as failed. The serpent-keepers' seal-stone has not been presented for inspection since.
+The temple was raised as a binding temple of P'uqil Ch'akun and kept by a city of the isthmus, which sent its offerings up the processional way from the river landing. When that city lost the road to it, the offerings stopped, the serpent-keepers shut the temple with its codices and its seal-stone still in the sealed chamber, and the rainforest took the road. The builder-priests who last looked into the chamber found its guardian lying still, and the Warden of the Ruins at [[place-netsumul|Ne' Ts'umul]] entered it in the register of shut temples as failed.
 
 ## The Building
 
@@ -61,7 +61,7 @@ The register is wrong. The guardian never failed. With the Storm's Eye lying in 
 ## Who Knows of It
 
 - **The serpent-keepers of Ne' Ts'umul** know the temple holds duplicate codices and a seal-stone of their branch, the Storm's Eye, and that the seal-stone has not been presented for inspection at the turning of the [[lore-itsaniclndr#tsuqal|Ts'uqal Cycle]] since the temple was shut.
-- **The Warden of the Ruins** keeps the register that calls the guardian dead.
+
 - **The hunters of the valley** do not walk on old paving anywhere on the slope, and they say so as a rule of the forest rather than as a story.
 
 ## Reaching It
@@ -70,7 +70,7 @@ By the eastern trail from the highland valleys toward the coast, which climbs th
 
 ## Current Situation {#present}
 
-The temple is shut and forgotten. The eastern trail passes below it, and the red of the stair through the trees is the only sign of it. The Warden of the Ruins at [[place-netsumul|Ne' Ts'umul]] keeps its register, which records the guardian as failed. The serpent-keepers of Ne' Ts'umul know that the temple holds duplicate codices and the Storm's Eye, and that the seal-stone has not been presented for inspection since the temple was shut. The hunters of the valley do not walk on old paving anywhere on the slope.
+The temple is shut and forgotten. The people who know of it are named under Who Knows of It, and the register that calls its guardian dead has not been corrected.
 
 ## See Also {#see-also}
 

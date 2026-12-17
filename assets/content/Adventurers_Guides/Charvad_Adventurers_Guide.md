@@ -3,36 +3,32 @@ shortcode: charvadadvguide
 name: {full: Charvad Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "Four blind gliders speak with one voice. Play a Charvad person, carry a message in a friend’s voice or bring the whole party across a river alive."
+description: "A hawk takes one glider and a Charvad person loses its vote. Play a mind shared by several bodies, call a debate or carry a message in a friend’s voice."
 tags: []
 data: {packFolder: adventurersguides, culture: charvadclt}
 ---
 
-> The ferryman caught the rope and pulled the boat in close. Three small gray animals scrambled aboard. The fourth hung from a branch above the landing, working a knot loose with its feet.
+> The guard at the mouth of the hollow had sworn the persons' oath, so she stood without a lamp. The persons had no use for one.
 >
-> "I'll come back for you," he called up to it.
+> They came in over the ridge at dusk, in knots of four and six and eight, gliding between the oaks with no more noise than falling leaves. Each knot settled on a lone tree and hung there, a field's width from the next. The calling began. It was not speech so much as a chord, voices in four places at once, rising and answering.
 >
-> "You won't," said the one on the prow.
+> Each person gave its name and its number. "At eight." "At six." "At seven." The guard knew the roll by now. When the person on the last oak spoke, she heard it before she understood it.
 >
-> He laughed. "You can keep the fare till I do."
+> "At four."
 >
-> "Pull us in," said the one on the bench.
+> Last night it had said five. A hawk had taken a body at sundown. The calling stopped. Then every person on the ridge shifted on its branch at once, with a long rustle. Nobody had spoken a word against anything.
 >
-> "It's a short crossing."
+> One by one the bodies dropped from the trees into the hollow behind her, each person giving one. They lay in a heap and did not move. A person at four hung in its tree and gave nothing.
 >
-> From the branch came a perfect imitation of the ferryman's own voice. "I'll come back for you."
+> For a time there was only the wind in the oak leaves. Then, from the hollow, one voice began to speak out of many mouths, slowly, as if it had only just woken.
 >
-> "See? You have my word."
->
-> The animal in the bottom of the boat put six feet against his bare ankle. Its fur was shaking.
->
-> "When you get back," all four said together, "who are you going to give it to?"
+> She kept her back to it and watched the dark road.
 
-_From [[lore-flkcharvad|Charvad Folk]] and [[lore-charvadclt#ending|what happens when a person ends]]._
+_From [[lore-charvadclt|the Charvad]] and [[place-zhtvsh|Zhitavesh]]._
 
-**There's one passenger.** A [[lore-charvadclt|Charvad]] person is a single mind shared by four to eight blind gliders. Each glider is a [[being-skavel|Skavel]]. A river between the bodies can break their connection. If the boat takes three across and leaves one behind, the ferryman has four animals and his passenger is gone.
+**The hawk cost that person its vote.** A [[lore-flkcharvad|Charvad person]] is one mind shared by four to eight blind gliders. Each glider is a [[being-skavel|Skavel]]. A person needs four bodies together to keep thinking. With five it can spare one for the assembly. There the bodies from many persons form a single mind to decide a question.
 
-If you're the ferryman, wait for the fourth body. If you're the passenger, you can repeat every promise the ferryman ever made you in his own voice. You recognize him by his breath, his walk and his heartbeat.
+At four you can still call the debate. Let one body stray beyond reach, though, and you [[lore-charvadclt#ending|cease to exist]]. That's why a ferryman on the edge of the groves has to count passengers carefully. A river between the bodies can break their connection. If three are aboard and the fourth still hangs from the bank, wait.
 
 ## A Character from Here {#a-character-from-here}
 

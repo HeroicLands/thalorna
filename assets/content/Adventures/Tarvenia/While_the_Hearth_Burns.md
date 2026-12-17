@@ -140,7 +140,7 @@ The arcs run in the order of the season or out of it, and each moves the choosin
 
 ## The Season Clock
 
-The frame runs from the thaw that opens the plateau road to the first snow, with the hearth lit. It gives no calendar day, and nobody in it decides when Ularrek dies. The arcs run in the order of the season or out of it, so the order of the strike, the coast, the terms and the solstice meadow is the Game Master's.
+It gives no calendar day, and nobody in it decides when Ularrek dies. The arcs run in the order of the season or out of it, so the order of the strike, the coast, the terms and the solstice meadow is the Game Master's.
 
 | Stage               | What happens without the party                                                                                                                                                                  | What the party can still do                                                       |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |

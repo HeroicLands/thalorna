@@ -14,7 +14,7 @@ The Ash Stair, Pu'talal K'aipuk (the stair of ash), is the first day in [[place-
 
 ## History {#history}
 
-The Stair has been the first day of the waste for every party the gate has knotted. The dead who stand in the ash on its lower terraces are travelers who stopped to wait out a storm and were buried standing, and nobody digs them out. The wind uncovers new ones every season and buries others.
+The Stair has been the first day of the waste for every party the gate has knotted.
 
 ## The Descent
 
@@ -32,7 +32,7 @@ More parties turn back on the Stair than anywhere else in the waste. A party see
 
 ## What Is There Now {#present}
 
-The terraces are soft and slide, and an ash-storm can rise in the time it takes to eat. The dead stand in the ash on the lower terraces, roped in lines, and nobody digs them out. More parties turn back here than anywhere else in the waste, and the cord-keeper at the gate knots each of them home like any other returners.
+The terraces are soft and slide, and an ash-storm can rise in the time it takes to eat.
 
 ## See Also {#see-also}
 

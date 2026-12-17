@@ -7875,7 +7875,7 @@ Provenzal is soft and sung, the coast speech of courtly verse. Its consonants we
 
 Provenzal is marked by a high proportion of sonorant consonants and open vowel patterns, giving it a naturally melodic quality:
 
-**Consonants:** The language favors liquid consonants (l, r), nasals (m, n), the voiced fricative v and z, and the affricate j. Hard stops are softened in connected speech—intervocalic stops often become fricatives or nasals (Vilari _Arka_ becomes Provenzal _Arva_). The language shows no clear uvular fricatives or emphatic consonants. Word-final consonants are rare, often elided in casual speech.
+**Consonants:** The language favors liquid consonants (l, r), nasals (m, n), the voiced fricative v and z, and the affricate j. Hard stops are softened in connected speech: intervocalic stops often become fricatives or nasals (Vilari _Arka_ becomes Provenzal _Arva_). The language shows no clear uvular fricatives or emphatic consonants. Word-final consonants are rare, often elided in casual speech.
 
 **Vowels:** Provenzal employs five primary vowels. Speakers often color a vowel through the nose, particularly in words borrowed from or influenced by Élavendri speech. The coloring is optional and never tells two words apart, and the plain vowel is always correct. Diphthongs are common (ai, ei, oi, au, ou) and serve both phonetic and expressive purposes.
 
@@ -7969,41 +7969,41 @@ Provenzal is written in the [[skill-semrnscrpt|Semaron]], the Vilérian alphabet
 
 The borrowing shows where the letters run out. The Semaron sets one sign to one sound and has no sign for a nasal vowel, so Provenzal's nasal coloring arrived with nothing of its own to be written in. Provenzal scribes set the imperial curl above a vowel to show a nasal; the curl belongs to the Semaron spelling, and the transliteration on these pages writes no nasal vowels. A Vilérian reading a Provenzal page therefore reads every nasal as a long vowel, which is the most frequent misreading in cross-border correspondence and the reason a careful Provenzal clerk spells a nasal out in full whenever the letter is bound for an imperial reader.
 
-True literacy is confined to the clergy, professional scribes, and perhaps a third of the nobility (courtly culture values refinement, and literate lords are admired, but many still rely on personal secretaries). Provénzia lives by trade, and its merchant guildsmen often possess functional literacy—enough to recognize trade marks, prices, and simple labels—but even wealthy traders rely on scribes and solicitors for contracts, correspondence, and formal documents. The vast majority of the population cannot read or write. The language's close association with poetry and song means that many non-literate speakers can recite and compose in Provenzal through oral tradition alone.
+True literacy is confined to the clergy, professional scribes, and perhaps a third of the nobility (courtly culture values refinement, and literate lords are admired, but many still rely on personal secretaries). Provénzia lives by trade, and its merchant guildsmen often possess functional literacy (enough to recognize trade marks, prices, and simple labels) but even wealthy traders rely on scribes and solicitors for contracts, correspondence, and formal documents. The vast majority of the population cannot read or write. The language's close association with poetry and song means that many non-literate speakers can recite and compose in Provenzal through oral tradition alone.
 
 ## Élavendri Influence
 
 Centuries of contact with [[skill-elvndrlng|Élavendri]] speakers along the northern border have shaped Provenzal in its vocabulary, its sounds and its poetic grammar:
 
-**Borrowed Vocabulary:** Provenzal has absorbed Élavendri words wholesale in the domains of art, emotion, magic, and nature—areas where the Pelwar southern tongues had limited vocabulary. Key borrowings include:
+**Borrowed Vocabulary:** Provenzal has absorbed Élavendri words wholesale in the domains of art, emotion, magic, and nature, areas where the Pelwar southern tongues had limited vocabulary. Key borrowings include:
 
-_tel_ (light, beauty—from Élavendri _thel_)
+_tel_ (light, beauty; from Élavendri _thel_)
 : used in poetry and courtly speech where the native Pelwar _lucherne_ sounds too prosaic
 
-_sil_ (song, enchantment—from Élavendri _-síl_)
+_sil_ (song, enchantment; from Élavendri _-síl_)
 : the sílador tradition uses this word rather than the Pelwar _chanvor_
 
-_daren_ (memory, deep-knowing—from Élavendri _daren_)
+_daren_ (memory, deep-knowing; from Élavendri _daren_)
 : no Pelwar equivalent exists for this concept of embodied memory
 
-_ael_ (light, radiance—from Élavendri _-ael_)
+_ael_ (light, radiance; from Élavendri _-ael_)
 : appears in personal names and poetic compounds: _aelcore_ "radiant heart," _aelvois_ "bright voice"
 
-_thal_ (shadow, mystery—from Élavendri _-thal_)
+_thal_ (shadow, mystery; from Élavendri _-thal_)
 : used in literary and magical contexts: _thalnuit_ "shadow-night," _thalrev_ "mystery-dream"
 
-_ve_ (truly, in truth—from Élavendri particle _ve_)
+_ve_ (truly, in truth; from Élavendri particle _ve_)
 : an emphatic particle used in oaths and poetry
 
-**Phonological Traces:** The Élavendri nasal vowels entered Provenzal through these borrowings and spread to native words by analogy—this is the origin of Provenzal's nasal vowels, which set it apart from Vilari and [[skill-tarvenlng|Tarveni]].
+**Phonological Traces:** The Élavendri nasal vowels entered Provenzal through these borrowings and spread to native words by analogy: this is the origin of Provenzal's nasal vowels, which set it apart from Vilari and [[skill-tarvenlng|Tarveni]].
 
-**Poetic Grammar:** Provenzal poetry freely employs Élavendri word order (VSO) and the Élavendri copula _en_ alongside native Provenzal _ez_. The use of _en_ in verse is considered elevated and archaic—a sílador who can work Élavendri phrasing into Provenzal song shows mastery of both traditions.
+**Poetic Grammar:** Provenzal poetry freely employs Élavendri word order (VSO) and the Élavendri copula _en_ alongside native Provenzal _ez_. The use of _en_ in verse is considered elevated and archaic: a sílador who can work Élavendri phrasing into Provenzal song shows mastery of both traditions.
 
 ## Historical Development
 
 Provenzal developed from Proto-Pelwar stock through a different path than Vilari, maintaining more direct contact with the fey-speaking populations to the north. The language absorbed significant Élavendri vocabulary, particularly in domains of art, emotion, and magic. Vilari speakers still find enough of it familiar for trade and diplomacy.
 
-Unlike Vilari's imperial standardization, Provenzal evolved through artistic and commercial competition among city-states. This led to a language more resistant to formal regulation—there is no official "High Provenzal" equivalent to Vilari's imperial register.
+Unlike Vilari's imperial standardization, Provenzal evolved through artistic and commercial competition among city-states. This led to a language more resistant to formal regulation: there is no official "High Provenzal" equivalent to Vilari's imperial register.
 
 ## Regional Dialects
 
@@ -8019,16 +8019,16 @@ Unlike Vilari's imperial standardization, Provenzal evolved through artistic and
 : "Love is the light of the soul." (From a famous sílador poem; note the Élavendri borrowing _tel_ "light/beauty" preferred over native _luerne_, and the poetic copula _en_ from Élavendri rather than native _ez_.)
 
 "Brave jhorne genthe korthe. que la preja soie talv vei."
-: "Good day, noble companion; may peace be with you." (Formal greeting; _jhorne_ "day," _preja_ "peace," _soie_ "be" (from _evren_ "to be"), _talv_ "with." Pure Provenzal—no Élavendri borrowings in everyday speech.)
+: "Good day, noble companion; may peace be with you." (Formal greeting; _jhorne_ "day," _preja_ "peace," _soie_ "be" (from _evren_ "to be"), _talv_ "with." Pure Provenzal: no Élavendri borrowings in everyday speech.)
 
 "Me vei athore d'un aelcore verdhen."
-: "I love you with a sincere radiant heart." (Courtly declaration; _aelcore_ is a hybrid compound—Élavendri _ael-_ "radiance" + Provenzal _core_ "heart." This kind of compound is characteristic of the sílador register.)
+: "I love you with a sincere radiant heart." (Courtly declaration; _aelcore_ is a hybrid compound: Élavendri _ael-_ "radiance" + Provenzal _core_ "heart." This kind of compound is characteristic of the sílador register.)
 
 "Narthe-me de vei thraves!"
 : "Tell me of your travels!" (Invitation to conversation, common in merchant settings; _narthe_ imperative of _narthen_ "to tell," _thraves_ "travels." Plain commercial Provenzal, no Élavendri influence.)
 
 "Le sil en daren, le thalrev en tel."
-: "Song is memory, shadow-dream is light." (High poetic register, heavily Élavendri-influenced; _sil_ "song/enchantment," _daren_ "deep-knowing," _thalrev_ "shadow-dream," _tel_ "light"—all borrowed from Élavendri. The copula _en_ and balanced structure echo Élavendri poetic forms.)
+: "Song is memory, shadow-dream is light." (High poetic register, heavily Élavendri-influenced; _sil_ "song/enchantment," _daren_ "deep-knowing," _thalrev_ "shadow-dream," _tel_ "light", all borrowed from Élavendri. The copula _en_ and balanced structure echo Élavendri poetic forms.)
 
 ## Related Languages
 
@@ -8040,11 +8040,11 @@ The relationship to [[skill-nordmalng|Nordmal Language]] and [[skill-varokhlng|V
 
 Given names are often chosen for their sound as much as for their meaning. Double names (Pál-ara, Bór-vel) are common among nobility, each part carrying meaning or honoring ancestors.
 
-Provenzal naming allows more variation and personal choice than naming in the other Pelwar-speaking regions. A person might be known by multiple names in different contexts—a formal name, a merchant's name, and a sílador's name are all acceptable. Married women commonly retain their birth names rather than adopting their husband's, a practice unique among the [[place-midhalnrgn|Midhalión cultures]].
+Provenzal naming allows more variation and personal choice than naming in the other Pelwar-speaking regions. A person might be known by multiple names in different contexts: a formal name, a merchant's name, and a sílador's name are all acceptable. Married women commonly retain their birth names rather than adopting their husband's, a practice unique among the [[place-midhalnrgn|Midhalión cultures]].
 
 The tradition of "love names" is widespread: a person might grant an intimate friend or lover a special private name not used in public. Using a love name in public is a serious breach of intimacy.
 
-Élavendri influence is visible in Provenzal naming—the morphemes _-ael_ (light/radiance), _th-_ (shadow/mystery), and _-aen_ (flowing/becoming) appear frequently in given names, particularly in the northern Nordavene tradition where Élavendri contact is strongest. A name like _Lánael_ or _Brénael_ marks a family that values the fey-touched poetic tradition; a name like _Thalyra_ or _Tharyn_ suggests mystery and depth.
+Élavendri influence is visible in Provenzal naming: the morphemes _-ael_ (light/radiance), _th-_ (shadow/mystery), and _-aen_ (flowing/becoming) appear frequently in given names, particularly in the northern Nordavene tradition where Élavendri contact is strongest. A name like _Lánael_ or _Brénael_ marks a family that values the fey-touched poetic tradition; a name like _Thalyra_ or _Tharyn_ suggests mystery and depth.
 
 ### Name Lists
 
@@ -8064,7 +8064,7 @@ Revotandis, Zedimis, Ortemandis, Malvotis, Talotis, Kiramis, Melvarandis, Tulemi
 
 In a merchant's house in [[place-jalnazdal|Jalnasdal]], a boy of twelve is learning to say the same thing twice. His tutor gives him a word, _nasdal_, the court where his father's suits are heard, and then its learned twin, _nasdalo_, the court of record the notaries write in; then _docheme_, a speech, and _dochemo_, an oration of the kind the academies teach. By the end of the lesson he can hear which of the two a man has chosen, and why, and what it says about him. That is most of what a Provénzian education is for.
 
-This is the word-hoard of Provenzal, the tongue of the Provénzians. It is the daughter of ancient Vilari that changed most in its sounds. It made articles of all three of the old pointing words, softened its consonants between vowels and let the `n` between two vowels fall, leaving the vowel before it nasal. It has taken words twice from outside. The empire's law books gave it a learned layer, so that many words stand in two forms, the inherited one and the one the notaries took back. The fey-touched north gave it the words for light, dream, longing and song, which is why its lyric sounds like no other tongue's.
+This is the word-hoard of Provenzal, the tongue of the Provénzians. It is the daughter of ancient Vilari that changed most in its sounds. It made articles of all three of the old pointing words, softened its consonants between vowels and let the `n` between two vowels fall, leaving the vowel before it nasal. It has taken words twice from outside. The empire's law books gave it a learned layer, so that many words stand in two forms, the inherited one and the one the notaries took back. The fey-touched north gave it the words for light, dream, longing and song, which is why its lyric has its own sound.
 
 ## How to read the dictionary {#how-to-read-the-dictionary}
 
@@ -8243,7 +8243,7 @@ The three pointing words of the ancient tongue all became articles, and a Prové
 
 ## Attested names {#attested-names}
 
-Every name in the scope of the Provenzal tongue—the Provénzians, their cities, valleys and offices, the tongue itself—with every note where it is met. A name in the reader's tongue is listed so that the register is complete, and it is not built. A Provenzal name whose **Built from** cell shows `—` is one the lexicon does not yet make.
+Every name in the scope of the Provenzal tongue (the Provénzians, their cities, valleys and offices, the tongue itself) with every note where it is met. A name in the reader's tongue is listed so that the register is complete, and it is not built. A Provenzal name whose **Built from** cell shows `—` is one the lexicon does not yet make.
 
 ### Tongues
 

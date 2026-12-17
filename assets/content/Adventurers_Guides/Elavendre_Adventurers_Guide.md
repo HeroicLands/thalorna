@@ -3,34 +3,34 @@ shortcode: elavendreadvguide
 name: {full: Élavendre Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "A bard names a debt at a child’s feast. Find out what a house owes its dead, how to ask for a teacher and where the queen’s word stops."
+description: "A bard sings her house's ancestry at the edge of the forest. Find out what a house owes its dead, how to ask for a teacher and where the queen's word stops."
 tags: []
 data: {packFolder: adventurersguides, culture: elavendriclt}
 ---
 
-> The child slept through the harp and woke when the strings went quiet.
+> At dusk the crown's riders drew rein where the pasture ended.
 >
-> The bard had begun the long list of names. At the end of each line she took a breath and began again with the name she'd just sung. The girl holding the baby could keep up for six mothers and fathers. After that she had to watch her grandfather's lips.
+> The grass there was cropped short by sheep. Ahead of them the beeches began, old and close together, and the light under them was already blue. There was no wall, no ditch and no stone.
 >
-> Then the bard came to the boy another house had taken in and raised. His own house had promised to send a child in return.
+> The captain sat his horse with both hands on the pommel. "This is as far as we go," he said, not to anyone.
 >
-> "We still owe them one," her grandfather whispered.
+> The bard rode up beside him, a tall woman in a moss-green cloak with a strip of birch bark knotted at her collar. She got down, lifted her harp from her back and walked forward alone.
 >
-> The girl looked down at the baby.
+> A man stepped out from behind the first trunk, a Warden in lichen-brown with a staff held across his body. He did not speak. The staff was answer enough.
 >
-> "Who are they?"
+> She stopped an arm's length from it. She put her fingers to the strings and sang the line of the House of Hálvireth, name by name, back to the old blood. Her voice was low, and it carried across the grass to the riders. It took a long time. The captain's horse shifted and was quieted. Wind moved in the beech leaves in time with the harp.
 >
-> "There's nobody left."
+> When she reached the last name the Warden lowered the staff a hand's breadth. "Sung well," he said.
 >
-> "Then why does she keep singing it?"
->
-> Her grandfather held out his arms for the baby. "You sing the next name. I want to hear if you know it."
+> She bowed. She turned and walked back across the cropped grass, and the riders made room for her. Behind her the Warden stayed at the edge of the trees until the last of the light was gone.
 
-_From [[lore-hlvrthline|The Line of the House of Hálvireth]] and [[affiliation-hsehalvireth#present|the debt to a foster family]]._
+_From [[affiliation-kngdmlvndr|Élavendre]], [[affiliation-alndnwrdns|the Áelendan Wardens]], [[lore-treelinelay|The Lay of the Tree Line]] and [[lore-hlvrthline|The Line of the House of Hálvireth]]._
 
-A debt of honor can outlive the person who made the promise. The [[affiliation-hsehalvireth|House of Hálvireth]] owes a foster child to a family whose line has ended. Its bard sings the debt whenever she recites the line. If you belong to the house, that's part of your inheritance.
+The Warden praised the song. **He never invited the bard across.** In the [[affiliation-kngdmlvndr|Kingdom of Élavendre]], the queen's authority ends at the tree line. Even a house that traces its descent to the [[lore-aelendnppl|Áelendan]], the peoples of the high country, needs their leave to enter.
 
-In the [[affiliation-kngdmlvndr|Kingdom of Élavendre]], a song at a feast can be evidence. A noble house wants to prove it descends from the [[lore-aelendnppl|Áelendan]], the peoples of the high country. At the autumn fair its bard can sing the line within hearing of families who remember the same ancestors differently. As a guest, listen for the moment the song changes languages.
+A debt of honor can outlive the person who made the promise. The [[affiliation-hsehalvireth|House of Hálvireth]] owes [[affiliation-hsehalvireth#present|a foster child]] to a family whose line has ended. Its bard sings the debt whenever she recites the line. If you belong to the house, that's part of your inheritance.
+
+At the autumn fair a song can count as evidence. A bard can sing the line within hearing of families who remember the same ancestors differently. As a guest, listen for the moment the song changes languages.
 
 ## A Character from Here {#a-character-from-here}
 

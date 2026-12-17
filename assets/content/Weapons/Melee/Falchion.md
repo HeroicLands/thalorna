@@ -92,4 +92,4 @@ sohl:
         defense: {block: {modifier: -5}, counterstrike: {modifier: -5}}
 ---
 
-A single-edged blade curved slightly forward with a blade spine that thickens toward the tip, the falchion splits the difference between saber and cleaver. The weight favors the cutting edge, making it deadly in the overhand chop while retaining enough geometry for a cautious thrust. Soldiers and ships' crews alike carry this steel.
+A single-edged blade curved slightly forward with a blade spine that thickens toward the tip, the falchion splits the difference between saber and cleaver. The weight favors the cutting edge, making it deadly in the overhand chop while retaining enough geometry for a cautious thrust. Soldiers and ships' crews alike carry the falchion.

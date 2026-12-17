@@ -115,11 +115,11 @@ The High Judge of the Temple, [[being-dumarsrfrs|Dumares Rafiros]], holds a regi
 
 ## Standing and Relations
 
-Standing in Marthelea is the common Helionite ladder, from the citizen by descent down to the sojourner who pays tax without a vote. Marthelea is aligned with the [[affiliation-arldnpnthn|Aureldian pantheon]], and it shares the [[skill-helonclng|Helonik tongue]], its gods and its festivals with the other six city-states.
+The common Helionite ranks apply in Marthelea, from the citizen by descent down to the sojourner who pays tax without a vote. Marthelea is aligned with the [[affiliation-arldnpnthn|Aureldian pantheon]], and it shares the [[skill-helonclng|Helonik tongue]], its gods and its festivals with the other six city-states.
 
 ## Current Situation {#present}
 
-Marthelea holds two of the twelve hinterland towns, [[place-hadrithon|Hadrithon]], whose marble builds the temple, and [[place-sufanos|Sufanos]], whose alum and sulfur the dyers and fire-makers buy. Marauders take the oxen and grain on Hadrithon's road, and a following of [[affiliation-blackflame|the Black Flame]] keeps a shrine at Sufanos. The council and the temple's High Judge divide the work of rule between them.
+Two of the twelve hinterland towns belong to Marthelea: [[place-hadrithon|Hadrithon]], whose marble builds the temple, and [[place-sufanos|Sufanos]], whose alum and sulfur the dyers and fire-makers buy. Marauders take the oxen and grain on Hadrithon's road, and a following of [[affiliation-blackflame|the Black Flame]] keeps a shrine at Sufanos. The council and the temple's High Judge divide the work of rule between them.
 
 ## History {#history}
 

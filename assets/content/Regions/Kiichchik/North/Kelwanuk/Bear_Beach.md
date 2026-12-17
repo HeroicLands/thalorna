@@ -49,9 +49,7 @@ The houses stand in a double row on the sandspit, the only village on the coast 
 
 ## History {#history}
 
-Twenty years ago Lamekis was a minor village of a minor house. The Strand began as beads sent by the chiefs of the northern Shell-Bead People so that the Cedar war canoes would leave their towns alone, and the Bear House became the house that receives it. Yaldukita is the third of his house to hold its highest name, and the first to turn the Strand and the captive market into feasts the whole coast must answer.
-
-Twenty years ago Bear Beach was a minor village of a minor house. Yaldukita, Gives Wealth, is the third of his house to hold its highest name and the first to make it matter. He has given two feasts in four years greater than anything the Eagle House has answered, and his Keeper of the Count, Tsamalkalu, has kept the Bear House's count for thirty years. The house receives the Northern Strand of beads each spring for the whole coast.
+Twenty years ago Lamekis was a minor village of a minor house. Then the Bear House became the house that receives the Strand, and Yaldukita, the first of his house to make its highest name matter, turned the Strand and the captive market into feasts the whole coast must answer.
 
 ## See Also {#see-also}
 

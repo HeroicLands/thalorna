@@ -3,36 +3,34 @@ shortcode: aelwythadvguide
 name: {full: Eilwìth Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "A passenger hears the price of leaving an heirloom at the inspection quay. Choose a home among the island’s four realms or follow the reed boats beyond their borders."
+description: "A captain tries to slip past the inspection quay in fog. Choose a home among the island’s four realms or follow the reed boats beyond their borders."
 tags: []
 data: {packFolder: adventurersguides, culture: aelwythanclt}
 ---
 
-> "How much did your mother pay for it?"
+> The master of the cog had a chest below that he would not name, and he did not mean to stop at Reivònmuur. He ordered the lantern doused and the ship put about toward the open coast.
 >
-> The boy looked down at the little wooden horse on the felt tray. One ear was missing. The paint had worn off the saddle.
+> Fog lay on the water so thick that the crew could not see the bowsprit. The sound of the sea against the hull was close and flat. They had run an hour in the dark when a bell began to ring on the starboard bow, small and patient. A boat came out of the mist with a gray lantern in her stern.
 >
-> "She made it."
+> The officer in her was a woman in a long charcoal coat with a brass chain of office at her throat. She did not raise her voice. "Reivònmuur is the other way, captain."
 >
-> "Then what would it cost you to have another made?"
+> The master looked at the chain, and at the second man in the boat, who held a tray lined with gray felt. He gave the order to come about.
 >
-> His father named a price. The harbor officer offered twice as much. It was more money than the boy had ever been allowed to hold.
+> Off the east beam, on a shore nobody on board could see, small lights were moving in the heather. They moved in a line at a walking pace. There was no road there.
 >
-> "You said you wanted anything we couldn't explain," he said.
+> Nobody on the cog looked. The mate stood with his face turned to the boat's lantern. A cabin boy at the rail began to turn his head, and the mate put a hand on his hair and turned it back.
 >
-> "I did."
->
-> "I told you why it only has one ear."
->
-> His father put a hand on his shoulder. Out in the anchorage their ship was hauling up the last of the boats. They had spent half the morning getting permission to take the wool ashore.
->
-> "It's the other ear," the officer said. "Tell me again what you heard."
+> The officer did not look either. She watched the cog come round, and when it was steady on its heading she let her boat fall astern. The lights on the moor stopped.
 
-_From [[place-ravenmoor#the-compulsory-call|the inspection of curiosities at Reivònmuur]]._
+_From [[place-eilwith|Eilwìth]], [[affiliation-dunavarsynod|the Synod]] and [[lore-reevesthrees|the Reeve's Threes]]._
 
-You can get a fair price for a thing you'd never sell. The [[affiliation-dunavarsynod|Dúnavarre Synod]] requires ships crossing between the island and the mainland to call at [[place-ravenmoor|Reivònmuur]] in both directions. Its officers examine anything that might be magical, including things a sailor can't explain. They often keep the object and offer compensation. You can refuse in principle.
+The captain knew what skipping that harbor could cost his ruler. The [[affiliation-dunavarsynod|Dúnavarre Synod]] requires ships crossing between [[place-eilwith|Eilwìth]] and the mainland to call at [[place-ravenmoor|Reivònmuur]] in both directions. The Synod can withdraw a realm's court mages if its ships skip the harbor.
+
+At the [[place-ravenmoor#the-compulsory-call|inspection quay]], officers examine anything that might be magical, including things a sailor can't explain. They often keep the object and offer compensation. You can refuse in principle.
 
 If you made the crossing to sell wool, the detour costs time. If you're coming home with a family treasure, decide what you're prepared to leave on the quay. The northern run between Stormveld and the Nordlands is a different voyage. Ships on that run go straight to the north coast.
+
+As for the lights, take your cue from the mate. The fae are strong in the wild country here. Even the borders of the realms bend around some of their haunts.
 
 ## A Character from Here {#a-character-from-here}
 

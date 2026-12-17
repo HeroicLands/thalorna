@@ -3,40 +3,32 @@ shortcode: hvarnadvguide
 name: {full: Hvarn Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "A mountain crossing goes to a different household each winter. Learn to hire a guide, hear the roll of the dead and tell the house what you did on the rope."
+description: "Forty people bring one man home from a gorge. Learn to hire a guide, hear the roll of the dead and tell the house what you did on the rope."
 tags: [draft]
 data: {packFolder: adventurersguides, culture: hvarnclt}
 ---
 
-> Halfway along the rope the boy ran out of things to say.
+> Forty people stood on one rope in the snow at the lip of the gorge, each with both hands on it.
 >
-> His sister kept feeding him another arm's length at a time. He took each length between his greasy hands and drew it through, twisting the strands apart a little with his thumbs.
+> The bone-bringer went down on the end. The people at the rim could hear him in the cold shaded air: boots on rock, the creak of the line, then a long silence. Nobody spoke. A girl of about ten held the rope between her mother and a man old enough to be her grandfather, her lips moving. She was saying the saying at the rope, to herself, for something to say.
 >
-> "What you did," she prompted.
+> At the bottom of the gorge the man they had come for lay under the lip of a ledge with snow in his beard. He had gone down in the autumn with a party. The hearth that had lost him had had no road since.
 >
-> "Say I."
+> The bone-bringer did not touch him. He stood up in the blue shadow and called the place aloud, up the wall, before he did anything else. He named the shelf, the bend, the wide place and the drop beneath the second ledge. The rim called it back. Then every voice on the rope said it again, one after another down the line, until the place was held in forty mouths.
 >
-> "What the rope did?"
+> Only then did he tie the body to the rope.
 >
-> "Say we." He wiped his nose on his sleeve. "We went up to the shelf last summer."
+> "Who found him?" a woman called down. It was the widow's voice.
 >
-> "Who went up?"
+> "We," the bone-bringer said.
 >
-> "You and Father. And I went up with the beasts."
->
-> "Where did you leave them?"
->
-> "At the snow."
->
-> She gave him another length. The coil in his lap had grown so high that he had to peer over it to see her.
->
-> "I took the beasts as far as the snow," he said. "You crossed."
->
-> "We crossed," she said, and handed him the end of the rope.
+> They hauled together, hand over hand, and did not stop until he lay in the snow at the rim.
 
-_From [[lore-hvarnclt|Hvarn life at the winter hearth]] and [[lore-ropesayings|The Sayings at the Rope]]._
+_From [[lore-hvarnclt|the Hvarn]], [[lore-rollupshelf|The Roll of the Upper Shelf]] and [[lore-ropesayings|The Sayings at the Rope]]._
 
-That boy has a job on the mountain. He still has a long way to go before he can say he crossed it. Among the [[affiliation-hvarnguides|Hvarn]], the guide who takes a party up on one rope must answer for every missing traveler. A drover who turned back with the beasts can tell the winter council exactly who went on. Sometimes a household needs that witness before it can earn another season's pay.
+Forty people can now tell the widow exactly where they found her husband. Among the [[affiliation-hvarnguides|Hvarn]], the roll of the dead records where each body lay. A child who takes the dead man's name learns that place. A guide leading you across the mountains learns where the ground gives way.
+
+The Bone-bringer says "we" because it took everyone on the rope to bring the man up. The **hearth**, or household, responsible for the crossing has lost its turn to guide travelers for pay. Bringing him home can help the household make its case when the winter council shares out the crossings again.
 
 ## A Character from Here {#a-character-from-here}
 

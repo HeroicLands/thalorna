@@ -1,11 +1,11 @@
 ---
 shortcode: khelathuadvguide
-name: { full: Au'Khelathu Adventurer's Guide }
+name: {full: Au'Khelathu Adventurer's Guide}
 type: doc
 subType: settingguide
 description: A dying boatman asks a woman to forgive him. Follow the river through Au'Khelathu, make a Khelathi character and find out what a promise costs the living and the dead.
 tags: []
-data: { packFolder: adventurersguides, culture: khelathiclt }
+data: {packFolder: adventurersguides, culture: khelathiclt}
 ---
 
 > The old boatman had enough breath left to blow a fly off his lip. His son bent close to hear what he wanted.
@@ -50,7 +50,7 @@ Choose a beginning or roll a d4. The first three give you a home on the river. T
 
 | d4  | Who are you?                                                                                                    | What do you do now?                                                                                                              |
 | --- | --------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| 1   | Your mother grows barley at [[place-anlaghthawu\|Anlagh-Thawu]]. She paid to teach you the script of contracts. | Your employer holds the land. When your mother asks you to check her neighbors' leases, where do you meet?         |
+| 1   | Your mother grows barley at [[place-anlaghthawu\|Anlagh-Thawu]]. She paid to teach you the script of contracts. | Your employer holds the land. When your mother asks you to check her neighbors' leases, where do you meet?                       |
 | 2   | You ferry mourners at [[place-khelzuret\|Khelzuret]]. You can bring a boat alongside in the dark.               | Your brother wants one last crossing tonight. Why is he waiting on the bank where you leave the dead?                            |
 | 3   | You make jointed toys. Your old master taught you to carve the little servants people take to the grave.        | A child recognizes one on your bench. Do you tell her who ordered it?                                                            |
 | 4   | You came from [[affiliation-cnfdrtntrzlnstts\|Taruzel]] to interpret for your aunt at the docks.                | The captain promised her safe passage. The clerk has written down passage for her goods. Which language do you use to interrupt? |

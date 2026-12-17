@@ -33,7 +33,7 @@ Outside the bar is the roadstead, open water on a shelving bottom with no shelte
 
 ## The Yards
 
-[[affiliation-chendrapur|Chendrapur]]'s war-galleys are built here and laid up here. The yards stand on the firm ground above the marsh on the east side of the channel, and they belong to the crown and not to any of the [Nine Houses]{.name data-type="affiliation"}—the one considerable thing in the land that does. A galley is built over about two years, is worked for twenty, and is broken up in the yard that built it.
+[[affiliation-chendrapur|Chendrapur]]'s war-galleys are built here and laid up here. The yards stand on the firm ground above the marsh on the east side of the channel, and they belong to the crown and not to any of the [Nine Houses]{.name data-type="affiliation"}; it is the one considerable thing in the land that does. A galley is built over about two years, is worked for twenty, and is broken up in the yard that built it.
 
 The merchant houses build their coasting hulls and the great deep-water merchant hulls on the west side, in yards they own outright, and the two sides of the channel keep separate shrenis, separate feasts and separate opinions about who is the more skilled. The crown has never had cause to settle it.
 
@@ -45,13 +45,13 @@ The [[affiliation-ordoarcanis|Thordimalon]] keeps one licensed factor here, and 
 
 ## Stations at the Waterside
 
-The town keeps the coast's habit of ignoring station, and keeps it more thoroughly than any other port. A crew signs on at the quay and nobody asks to see a wrist. The stevedores are drawn from whoever is standing on the beach at dawn. Men who could not draw water from a well fifty miles inland handle the cargo that feeds the temples that would refuse them, and the temples of Chendramukhva—there are four, all small—have long since stopped saying anything about it.
+The town keeps the coast's habit of ignoring station, and keeps it more thoroughly than any other port. A crew signs on at the quay and nobody asks to see a wrist. The stevedores are drawn from whoever is standing on the beach at dawn. Men who could not draw water from a well fifty miles inland handle the cargo that feeds the temples that would refuse them, and the temples of Chendramukhva (there are four, all small) have long since stopped saying anything about it.
 
-What the town does not have is any way for a man to stay. A deck is a place to be, not a place to belong. A runaway who reaches Chendramukhva is safe until the season ends and is safe afterward only if he sails.
+What the town does not have is any way for a man to stay. A runaway who reaches Chendramukhva is safe until the season ends and is safe afterward only if he sails.
 
 ## The Present {#present}
 
-[[affiliation-chendrapur|Chendrapur]] and the Loom-Council of [[affiliation-vyalendra2|Vyalendra]] have not agreed this season's hire of the galleys, so the crown's war-galleys stay in the east-side yards and the cloth they would carry to sea stacks upriver at [[place-nilatir|Nilatir]]. A half-built deep-water hull in the yards there would carry the cloth without the galleys, and its builder is looking for a master. The Council has renewed the license of the [[affiliation-ordoarcanis|Thordimalon]]'s factor for the year, in the same ceremony as every year.
+[[affiliation-chendrapur|Chendrapur]] and the Loom-Council of [[affiliation-vyalendra2|Vyalendra]] have not agreed this season's hire of the galleys, so the crown's war-galleys stay in the east-side yards and the cloth they would carry to sea stacks upriver at [[place-nilatir|Nilatir]]. A half-built deep-water hull in the yards there would carry the cloth without the galleys, and its builder is looking for a master.
 
 ## See Also {#see-also}
 

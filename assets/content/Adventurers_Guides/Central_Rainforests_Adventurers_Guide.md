@@ -3,36 +3,36 @@ shortcode: rainforestadvguide
 name: {full: Central Rainforests Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "A child catches her first fish and has to give it back. Learn where to ask for a guide, what to offer at the falls and when to tell your hosts why you came."
+description: "Two boats meet in a channel too narrow to pass. Learn what to offer at the falls, where to hire a guide and when to tell your hosts why you came."
 tags: []
 data: {packFolder: adventurersguides, culture: bikoclt}
 ---
 
-> The little girl felt the fish kick against the basket and yelled for her mother.
+> The two dugouts met at the bend after dark, nose to nose in a channel too narrow for both.
 >
-> "Did you help her?" her mother asked the boy in the next canoe.
+> Mist lay on the Old River. The canoe coming down held six paddlers and a load of honey and ivory under leaf covers. A woman sat in the bow with a northern glass bead in her ear. The canoe coming up held five paddlers and a man standing, one hand on the gunwale, who was a Morola. A foreigner rode in the downstream boat. He heard the two bows touch with a dull knock.
 >
-> He looked offended. "She wouldn't let me."
+> Nobody spoke. The frogs along both banks had stopped. Somewhere under the black water between the boats, something large turned over and did not come up.
 >
-> They all came down to the landing to see it. It was big enough to feed the three strangers who had come up the river that afternoon. One of them was already holding out a knife.
+> "Who goes back?" the foreigner whispered.
 >
-> The girl put both hands around the fish. It twisted in her grip and slapped her in the face with its tail. She got down on her belly on the wet boards and lowered it into the river.
+> "Not me," the woman said, without heat. She rested a hand on the leaf covers. "This is Lihola honey. I do not tell the Morola what to do."
 >
-> For a moment the fish lay quite still between her hands. Then it was gone.
+> "And he?"
 >
-> The stranger put his knife away. "Was there something wrong with it?"
+> "He does not tell the Lihola."
 >
-> "It was her first," her mother said.
+> Both crews sat with their paddles across their knees. Eyes shone in the branches overhead and went out.
 >
-> The girl sat up, dripping, and looked at her brother.
+> Then the woman took a bowl of smoked fish from the bottom of the boat and held it out across the water. The man looked at the bowl for a long time. He took it.
 >
-> "Now I'll have the paddle back."
+> His canoe slid back and aside, not one hand's breadth farther than it needed to. The honey passed. Nobody had said who gave way, and the mist closed over the place.
 
-_From [[lore-luwandoclt#the-four-standings-and-the-leader|growing up among the river-keepers]] and [[lore-luwandoclt#what-the-forest-is|the custom of the first fish]]._
+_From [[lore-bikoclt|the Biko]], [[affiliation-liholatribe|the Lihola Tribe]] and [[affiliation-morolatribe|the Morola Tribe]]._
 
-A Luwando child becomes a member of the band by catching a fish alone and returning it to the river. **The girl has a voice now.** The strangers get supper anyway. The river brought them, and the Luwando believe the river expects its guests to eat.
+The bowl lets both crews get on with the journey. Neither has to take orders from the other. On the [[place-luwabolu|Old River]] the Lihola send honey and ivory downstream. The Morola carry boats and cargo past the falls. At the landing they agree on a share of the load before anyone lifts a boat.
 
-If you come by dugout, you have three nights of food and shelter before anyone asks your business. If you grew up here, you know the first fish of every catch goes back, even on a day when you have three extra mouths to feed.
+If you're a guest of the Lihola, you can eat for three nights before anyone asks your business. If you grew up among these river-keepers, you know the [[lore-luwandoclt#what-the-forest-is|first fish of every catch]] goes back, even on a day when you have three extra mouths to feed. A child earns [[lore-luwandoclt#the-four-standings-and-the-leader|a voice in the band]] by catching a fish alone and returning it to the river.
 
 The [[place-cntrlrnfrsts|Central Rainforests]] stretch across the middle of [[place-xerathia|Zerathia]]. You can travel from one end to the other speaking the same language. The next landing can have entirely different ideas about what you owe for supper.
 

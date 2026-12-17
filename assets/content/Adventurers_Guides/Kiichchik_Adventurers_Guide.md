@@ -8,6 +8,28 @@ tags: []
 data: {packFolder: adventurersguides, culture: kiichchikclt}
 ---
 
+> The ship had been three weeks out of sight of any shrine, and the master had lost count of the days somewhere in the second.
+>
+> At dusk the cliff came up gray out of the haze, with the white wall along its top and the temple at its edge, and the master took the helm himself. He looked for the two lamps, one above the other, that marked the gap in the reef. The windows were dark.
+>
+> He stood the ship off outside the surf, and the crew sat along the rail and watched the shore.
+>
+> Nothing moved on the beach. The stair up the cliff was empty, and no smoke rose from the temple.
+>
+> Then a voice carried thinly down the stair and across the water. A young priest stood at its foot with a basket of cords on his hip and one hand cupped at his mouth.
+>
+> "What day did you sail?"
+>
+> The master did not answer. He looked at the mate, and the mate looked at the cook. The cook began to count on his fingers, his lips moving. The boy beside him folded down his thumbs one at a time. They disagreed at the second week and started again.
+>
+> On the cliff, two men in plain mantles climbed to the temple's seaward windows with tapers. Behind the upper window a lamp took, and then a second behind the window below it. The two yellow lights stood in line above the crew's heads.
+>
+> The crew were still counting. At the foot of the stair the priest waited for the number.
+
+_From [[place-tzokilkul|Ts'okilkul]], [[lore-itsaniclndr|The Itsani Calendar]] and [[affiliation-chumishlan|The Speaking Road]]._
+
+You come in to the same cliff on another evening, when the lamps are lit.
+
 > The ship has had no land in sight for more days than anyone aboard will count aloud, and at dusk the coast comes up all at once: a gray cliff with a line of white wall along its top, a temple at the edge, and below it a bar of surf where a reef breaks the swell. Your master follows a trading canoe in. As the light goes, a lamp is lit behind each of two small windows in the temple's seaward wall, one above the other, and the canoe-master ahead lines them up and runs straight through a gap in the white water onto a beach crowded with long dugouts. Porters in plain cotton mantles carry bales of feathers and bundles of red resin up a stair cut in the cliff. At its foot a young road priest with a pierced earlobe sits beside a basket of cords, knotting each load as it passes and saying its count under his breath. The air smells of salt fish, wet rope and copal smoke from the temple above.
 >
 > A broad man with a weathered, cheerful face comes down the sand toward you, barefoot, in a cotton cloak edged with green feathers, with two men behind him who carry steel at their belts. He stops at arm's length and lifts an open hand. "_Ch'ulun nal'esh_," he says, the cities' ordinary welcome: come, good. "[[being-tslqptlshlm|Tsul Q'aptel Shelem]], Ilkanmah of [[place-tzokilkul|Ts'okilkul]], who holds this shore for the Sun Lord." A boy hurries up with a gourd cup of something dark and foaming that smells of pepper, and the Ilkanmah drinks from it first and holds it out to you. When you have drunk, he nods to the young priest, who has already begun to count your bales. "Now," he says, "what day did you sail from?"

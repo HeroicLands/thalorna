@@ -48,7 +48,7 @@ If you are one, tell the commander the reason before he finds it. The skill is t
 
 ## The Order Now {#present}
 
-The Zab'kuzu are former soldiers of [[place-aukhelathrgq|Au'Khelathu]] whose names the military struck from its records, and they keep company with one another because no other order will have them. Each seeks work on the strength of his skill. A commander with a hard assignment and few soldiers might hire one, and a commander with a good name to keep might not. A veteran who tells the commander the reason for the stripping before he learns it elsewhere is the better placed.
+The Zab'kuzu are former soldiers of [[place-aukhelathrgq|Au'Khelathu]] whose names the military struck from its records, and they keep company with one another because no other order will have them. A veteran who tells a commander the reason for the stripping before he learns it elsewhere is the better placed.
 
 ## See Also {#see-also}
 

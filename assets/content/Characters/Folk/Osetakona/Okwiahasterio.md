@@ -62,7 +62,7 @@ Okwiahasterio is a hunter in a speaker's seat. He is direct, patient with the hu
 
 ### Motivation
 
-He wants the reader left to sit at his river and the bands left welcome at his fires. He holds that the Pine People's summers are too short to live without the bands' meat and the bands' winter knowledge, and that a village which turns its guests away does not stay a village.
+He holds that the Pine People's summers are too short to live without the bands' meat and the bands' winter knowledge, and that a village which turns its guests away does not stay a village.
 
 ### Strengths
 

@@ -31,7 +31,7 @@ Messages from [[affiliation-ixilankul|Ish'ilankul]] that reach [[place-kankul2|K
 
 ## Politics {#present}
 
-The priesthood claims large portions of the herds and the grain harvests as tribute or tithe. Little wealth leaves the realm, and most of it sits in temple treasuries or is consumed in ritual. The city lives by provisioning the expeditions that stage at [[place-qptlulneok|Q'aptel'ul Ne'ok]] and by exporting fine wool north. The priesthood controls the waters of the sacred lake of [[place-ixkulchalix|Ishkul Ch'alish]] entirely, and only those properly blessed venture onto it.
+The priesthood controls the waters of the sacred lake of [[place-ixkulchalix|Ishkul Ch'alish]] entirely, and only those properly blessed venture onto it.
 
 ## History {#history}
 

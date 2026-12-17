@@ -167,9 +167,9 @@ Read or paraphrase this on the gift road, a day short of the Court's valley:
 - _Guile:_ trade the King's secret to the highest bidder.
 - _Parley:_ ask the Speaker where the trail goes.
 
-**Clues and rewards.** The treasure is modest: ivory, dye, hardwood and the iron, but no coin, which the interior does not use. The Speaker's account is the true reward. The gifts feed the hunters who patrol the rim of [[place-slntclrng|the Silent Clearing]], where the forest's undead rise. The King's night hunts are patrols. His leopard-shape walks the rim in the dark, where torchlight would draw the dead.
+**Clues and rewards.** The treasure is modest: ivory, dye, hardwood and the iron, but no coin, which the interior does not use. The Speaker's account is the true reward. The gifts feed the hunters who patrol the rim of [[place-slntclrng|the Silent Clearing]], where the forest's undead rise.
 
-**Consequences.** The twist: the Court is not a tyrant. It is a watch. The neighbors give out of fear of the King, and the gifts keep a wall against the dead, with the King as its sentry. The rite will fail within a few years, and the Court knows it.
+**Consequences.** The twist: the Court is not a tyrant. It is a watch. The rite will fail within a few years, and the Court knows it.
 
 **If bypassed.** If the party leaves, the Speaker finds them on the trail and asks them to carry a message to the Sengala.
 

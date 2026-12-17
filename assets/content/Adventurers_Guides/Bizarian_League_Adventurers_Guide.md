@@ -3,42 +3,36 @@ shortcode: byzariaadvguide
 name: {full: Bizarian League Adventurer's Guide, en: [Bizaria Adventurer's Guide]}
 type: doc
 subType: settingguide
-description: "A wool buyer asks an apprentice to ruin a sale. Find your trade, settle a quarrel and choose a road through the five cities of the Bizarian League."
+description: "A fallen bridge puts two trading houses at risk. Find your trade, settle a quarrel and choose a road through the five cities of the Bizarian League."
 tags: []
 data: {packFolder: adventurersguides, culture: byzarianclt}
 ---
 
-> The buyer put her nose to the wool and drew a long breath.
+> The arbitrator's scribe read both sets of terms aloud, as the custom was, in a voice with no hurry in it. Two men sat on the near bench, one with a green sash and one with a brass seal on a cord, and neither looked at the other.
 >
-> "It's wet," she said.
+> Ten weeks before, the man with the seal had promised to deliver forty bales of eastern silk by the last day of the month. The contract said that weather, flood and the fall of a bridge were no excuse. A bridge on the plateau road fell. A runner brought word that the silk would arrive two days late. The month had one day left.
 >
-> The apprentice looked over at his master. The old man was helping a driver get a camel to its feet.
+> The scribe read what the seller would owe for lateness. It was more than his warehouse and his house together. The scribe read what the buyer would owe. He had sold the silk on to a third house before it came, and had promised that house the same day. It was more than his counting room.
 >
-> "Where?"
+> The scribe added both figures on a wax tablet and read the sum aloud. Then he put down the stylus.
 >
-> She handed him her knife. He slit the binding, pushed his hand in up to the elbow and brought out a fistful of damp gray fleece.
+> The man with the seal looked at his own seal on the page. The man with the sash looked at his. Each of them nodded.
 >
-> "Now," she said, "sell me the wool."
+> "The clause is clear," the seller said.
 >
-> He looked down the yard. The same camel was on its knees again.
+> "I read it three times before I sealed it," the buyer said.
 >
-> "It's wet in the middle," he began.
+> The arbitrator named a new schedule. Both men asked to have it sealed before sunset.
 >
-> "How many bales?"
->
-> He could feel the heat coming up his neck. They had been at it since breakfast. The scribe had already read the agreement aloud and the wax was softening in a little pot.
->
-> "I can tell you by supper."
->
-> The buyer smiled. She pushed her knife across the table.
->
-> "Start with the ones I picked out myself."
+> At the door the buyer asked whether the seller would carry his spring silk. The seller said he would, on the same terms.
 
-_From [[lore-wardensayings|The Sayings of the First Warden]] and [[place-karvashion2|the caravan yards of Karvashion]]._
+_From [[lore-byzarianclt|the Bizarians]] and [[affiliation-byzarianlg|the Bizarian League]]._
 
-The buyer might gladly pay for damp wool. She needs to know how much of the weight is water. **The apprentice has to declare the fault before the sale.** If the price drops, his master loses money. Hide the fault and the master risks the good name of every trader who uses the same guild seal.
+**The merchants still had a day.** A broken bridge gives neither of them an excuse. While there's time left on the contract, they can go together to an arbitrator they both trust and agree to new dates. Once the deadline passes, the debt stands.
 
-In the [[affiliation-byzarianlg|Bizarian League]], caravans cross a high plateau between the eastern passes and the western sea. The wool you buy here can change hands several times before anyone spins it. As a local trader you stake your livelihood on the words your scribe reads out. As a visitor you get to hear them, ask questions and change the bargain before the seals go on.
+Would you hire the same seller again? In the [[affiliation-byzarianlg|Bizarian League]], you know something valuable about him now. He came to the hearing in time for you both to act. A counting-house apprentice learns from [[lore-wardensayings|The Sayings of the First Warden]] to declare a fault just as promptly. If the wool is damp, tell the buyer before the sale, even if it costs your master money.
+
+Caravans cross a high plateau between the eastern passes and the western sea. A bale of silk can change hands several times on the way. In the [[place-karvashion2|caravan yards of Karvashion]], ask the scribe to read your terms aloud. Change the bargain while you still can, before the seals go on.
 
 ## A Character from Here {#a-character-from-here}
 

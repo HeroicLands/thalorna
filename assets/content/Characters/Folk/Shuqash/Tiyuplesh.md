@@ -64,7 +64,7 @@ He grew up in the fishing town above the shelf, where families from every town c
 
 ### Personality
 
-Courteous to grief, generous to the priests' house, gray and unhurried.
+He is unhurried.
 
 ### Motivation
 
@@ -101,9 +101,3 @@ No one declared.
 1. **A dead companion.** A party that brings a strand for a dead companion to the Crossing Shore is treated with every kindness, and pays for each of them.
 2. **The Feast of Strands.** Tiyuplesh hires the party to help house and feed the mourners at the Feast of Strands, when every bed in the town is taken.
 3. **The ridge.** A party that wants to be carried out to the ridge at the end of the shelf, where the priests send the strands, is told courteously by Tiyuplesh what the town takes for each part of the way.
-
-:::secret {title="The strands on the shelf"}
-
-On winter nights at the lowest tides the town's divers bring up the strands sent for the dead from the pools of the shelf, and Tiyuplesh and the priests divide them. A party that walks the shelf at night in winter sees something the town will pay a great deal to keep unseen.
-
-:::

@@ -36,17 +36,17 @@ About 190 AF the coalition of Gomarga and the river kingdom of Purnatir met on t
 
 ## What Is There Now {#present}
 
-By day the slope is coarse grass and bone, and the drovers' children play at its edge. Elephant skulls and long bones work up out of the soil after every rain, and the villages along its foot build them into walls, well-heads and cattle-pen corners, so a village wall in the district is as likely to be ivory-white at the base as stone. In the first storms of the monsoon the field repeats: drums sound along the slope where no drummer stands and elephants trumpet in the dark loud enough to carry for miles. A traveler caught on the slope after dark hears the battle all round him, with the ground shaking under a charge that never arrives, and nobody has been harmed by anything on it. Living elephants refuse the slope at any season. The Gomargi droveway goes round the southern end, a day longer than the straight line, and the villages keep their doors shut on the field's side through the monsoon. Nobody tends the field.
+Living elephants refuse the slope at any season. Nobody tends the field, and a lineage claims it has grown.
 
 ## Hooks {#hooks}
 
 - **The tusks under the cairn.** A Kulena's house in [[place-chendrapur2|Chendrapur]] wants the tusks of a famous war-elephant said to lie under a cairn at the center of the slope. Digging there takes more than one day, and the house wants it done by night, when nobody will see the hole.
 - **The war-chest.** A court asks for a Threshold-keeper's warrant to question a dead general about the war-chest Purnatir lost on the field. The warrant is refused on both its grounds at once, war and trade, and the claimant starts looking for someone less particular.
-- **A night's wages.** A droveway keeper offers good money to anyone who will spend nine nights on the slope counting what passes, because a lineage claims the field has grown.
+- **A night's wages.** A droveway keeper offers good money to anyone who will spend nine nights on the slope counting what passes.
 
 ## See Also {#see-also}
 
-- [[lore-fieldelephnt|The Field of Elephants]]—the battle that made it
-- [[lore-bloodfield|Blood-fields]]—what a _shorukshetra_ is
-- [[being-vdyrnelphnt|Vedyaran Elephant]]—the beasts that broke both lines
+- [[lore-fieldelephnt|The Field of Elephants]]: the battle that made it
+- [[lore-bloodfield|Blood-fields]]: what a _shorukshetra_ is
+- [[being-vdyrnelphnt|Vedyaran Elephant]]: the beasts that broke both lines
 - [[place-vandyabhumi|Vandyabhumi]] · [[affiliation-gomarga|Gomarga]]

@@ -70,7 +70,7 @@ He takes any slight to the embassy's precedence as his own, and he argues a poin
 
 ### Companions
 
-- [[being-thaekliamaelvri|Lady Thaeklia Maelvri]]: the aide, from whom he takes the forms of the eastern courts.
+- [[being-thaekliamaelvri|Lady Thaeklia Maelvri]]: the aide.
 
 ### Patrons
 

@@ -3,7 +3,7 @@ shortcode: dnrktjnpd
 name: {full: The Janpoda of the Bow-Fort, vedy: [danurkot janpoda], demonym: Danurkoti}
 type: affiliation
 subType: polity
-description: The temple-republic of Danurkot—the villages of the upper Sarveda valley federated around the ancient bow-fort and its great temple of Mahajaya, governed by a sabhra with an unusually strong Sentija presence and famed across Vedyara for its archery academies.
+description: The temple-republic of Danurkot, the villages of the upper Sarveda valley federated around the ancient bow-fort and its great temple of Mahajaya, governed by a sabhra with an unusually strong Sentija presence and famed across Vedyara for its archery academies.
 tags: []
 data:
   templatePriority: null
@@ -17,7 +17,7 @@ data:
       - level: 0
         title: Bihra
         description: >-
-          A Bihra—an outcaste, one outside the order—is put out of the janpoda's order by the sabhra, barred from the temples and the village and owed no protection.
+          A Bihra (an outcaste, one outside the order) is put out of the janpoda's order by the sabhra, barred from the temples and the village and owed no protection.
       - level: 1
         title: Bonded Servant
         description: >-
@@ -25,11 +25,11 @@ data:
       - level: 2
         title: Karmija
         description: >-
-          Born to the serving tarona—cultivators, artisans and laborers who hold their place by work rather than by rite.
+          Born to the serving tarona: cultivators, artisans and laborers who hold their place by work rather than by rite.
       - level: 3
         title: Danhija
         description: >-
-          Born to the productive tarona—merchants, herders and landholders, whose tithes in coin and goods sustain the temple and its granary.
+          Born to the productive tarona: merchants, herders and landholders, whose tithes in coin and goods sustain the temple and its granary.
       - level: 4
         title: Sentija
         description: >-
@@ -81,7 +81,7 @@ data:
   packFolder: vedyara
 sohl: {system: {commonSkills: [vedyarlng]}}
 
-# terran_analog: "Medieval South Indian temple-republic with a martial specialty—Chola-era village federation centered on a fortified temple complex, distinguished by hereditary archery training traditions"
+# terran_analog: "Medieval South Indian temple-republic with a martial specialty: Chola-era village federation centered on a fortified temple complex, distinguished by hereditary archery training traditions"
 ---
 
 The [danurkot janpoda]{.name ref=affiliation-dnrktjnpd lang="vedy"} trains the archers of every kingdom in [[place-vedyarargn|Vedyara]], and it will train a student of any station, the lowest included. It is the federation of the villages of the upper [[place-sarvedarivr|Sarveda valley]], governed jointly through the great hall of **[[place-dnrktemple|The Mahajaya Temple at Danurkot]]** inside [[place-bowfort|the Bow-Fort]] at [[place-danurkot|Danurkot]], the "Bow-Fort" the janpoda takes its name from. The janpoda holds the land of [[place-danurkotjnpd|Danurkot Janpoda]].
@@ -176,17 +176,17 @@ The foundations are their work. The unmortared blocks are older than the janpoda
 ## Hooks
 
 - **A field across the border.** A **Karmija** graduate of [[place-highdraw|the High Draw]] holds land in his own name inside the janpoda, as every graduate may, and has bought a field across the border in a patron kingdom whose court will not register it. He asks the party to put his case before that kingdom's Dandanayeka.
-- **A contract refused.** [[place-hiddenstring|The Hidden String]] has refused a patron kingdom's contract as dishonorable, and its master is the only judge of that. The kingdom's retainer feeds a good part of the janpoda's Sentija households, and its envoy asks the party to learn what the master knows about the contract that the envoy does not.
-- **Both hosts.** Two of Danurkot's patron kingdoms are arming against each other, and academy graduates serve in both hosts. The four masters answer together on war and have not agreed, and the senior priest of the Mahajaya temple asks the party to carry the masters' word to the graduates on both sides the day it is given.
+- **A contract refused.** The envoy of the patron kingdom asks the party to learn what the master of [[place-hiddenstring|the Hidden String]] knows about the refused contract that the envoy does not.
+- **Both hosts.** The senior priest of the Mahajaya temple asks the party to carry the masters' word to the graduates on both sides the day it is given.
 
 ## See Also
 
-- [[lore-hghlndfndn|The Highland Foundations]]—the founding of the four academies, dated
-- [[place-danurkotjnpd|Danurkot Janpoda]]—the land the janpoda holds
-- [[place-danurkot|Danurkot]]—the bow-fort town itself
+- [[lore-hghlndfndn|The Highland Foundations]]: the founding of the four academies, dated
+- [[place-danurkotjnpd|Danurkot Janpoda]]: the land the janpoda holds
+- [[place-danurkot|Danurkot]]: the bow-fort town itself
 - [[place-bowfort|The Bow-Fort]] and [[place-dnrktemple|its Mahajaya temple]]
-- [[affiliation-janpdsvdyr|Janpodas of Vedyara]]—parent confederation
-- [[affiliation-vyalendra2|Vyalendra]]—the city whose watch Danurkot commands
-- [[affiliation-vrnkpnthn|Varnuka Pantheon]]—religious tradition
-- [[place-vedyarargn|Vedyara]]—parent region
-- [[skill-vedyarlng|Vedyari]]—language
+- [[affiliation-janpdsvdyr|Janpodas of Vedyara]]: parent confederation
+- [[affiliation-vyalendra2|Vyalendra]]: the city whose watch Danurkot commands
+- [[affiliation-vrnkpnthn|Varnuka Pantheon]]: religious tradition
+- [[place-vedyarargn|Vedyara]]: parent region
+- [[skill-vedyarlng|Vedyari]]: language

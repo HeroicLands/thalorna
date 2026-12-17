@@ -90,7 +90,7 @@ The boat-holders of the first winter house.
 
 ## Plot Hooks
 
-1. **The whales' word.** Tikumalu wants the whales' word, said aloud, that his great-grandfather did no wrong. He asks the party to persuade Walrus Place to share the benches.
+1. **The whales' word.** Tikumalu asks the party to persuade Walrus Place to share the benches.
 2. **Two boats east.** Tikumalu sends two boats east every spring and needs crew. He asks the party to sign on.
 3. **The widow's words.** Tikumalu asks the party to persuade the widow Nagaqkali to stop speaking against the voyages east.
 4. **The silent house.** At the Recital of Shares Tikumalu's house recites the whale of the Taking and [[being-kilnaqaklu|Kilnaqaklu]]'s sits silent, and Tikumalu asks the party to learn why that house sends no boats east.

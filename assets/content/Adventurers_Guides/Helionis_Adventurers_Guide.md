@@ -3,34 +3,34 @@ shortcode: helionisadvguide
 name: {full: Helionis Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "The ship sails and a magistrate stays on the quay. Choose a city, find a teacher and learn who gets to speak in the seven assemblies of Helionis."
+description: "A magistrate offers to row the ship he's accused of putting at risk. Choose a city, find a teacher and learn who gets to speak in the assemblies of Helionis."
 tags: []
 data: {packFolder: adventurersguides, culture: helioniteclt}
 ---
 
-> The porter got his fee in advance. By the time he had carried the magistrate's chest from the harbor to the market square and back twice, he wished he'd asked for more.
+> The jeering began before the herald had finished reading the charge.
 >
-> "How many pages now?" he asked.
+> The hillside above the harbor was packed with citizens, shoulder to shoulder, and every one of them could pull an oar. The man on the speaker's stone was a former arsir of Pelagora, the magistrate who had given his name to a year. He was charged with letting green timber into the keels of two galleys he had paid for. The accuser had spoken. The auditor had read the year aloud against the oath on Árdavon's altar. Olive stones began to land on the arsir's cloak.
 >
-> "One," said the magistrate.
+> He did not wipe them off. He stood with his forearms bare and his palms out, and the callus on them showed from the back of the crowd.
 >
-> The auditor ran a finger down a column of figures. Beside him a priest waited in the shade. The magistrate stood in full sun, dressed for sea.
+> "Rotten timber!" someone shouted, and the hill answered. "Sold the fleet!" "Sit down!" A fishmonger with a basket on her hip was stamping in time. Two old men near the front were laughing.
 >
-> From the harbor came the first long pull of the oars. The porter set the chest down.
+> The herald banged his staff. The arsir waited until the noise ran down to a mutter, and then he waited a little longer.
 >
-> "I have a place on that ship," the magistrate said.
+> "Then I will take the first oar in the first of them," he said, "and any man who thinks the keel will fail may take the second."
 >
-> "You had a place on the wall last year," said the auditor. "Who paid for the timber?"
+> For a breath there was no sound at all.
 >
-> By the time they found the entry, the ship was clear of the headland.
+> Then a boy at the back began to laugh. A rower from the third bench stood and called, "I will take it!" Another man shouted that he would take the third. The herald raised his staff for the count of hands, and the whole hill went up.
 >
-> The priest held out his hand for the book. The porter sat down on the chest.
->
-> "Now," he said, "who pays for the walk home?"
+> The arsir picked an olive stone off his sleeve and set it on the speaker's stone.
 
-_From [[affiliation-ctysttshlns|the magistrates' oaths]] and [[lore-helioniteclt#what-deeds-earn-and-wrongs-cost|the auditor's hold]]._
+_From [[lore-helioniteclt|the Helionites]] and [[affiliation-pelagora|Pelagora]]._
 
-The ship was free to sail. **The magistrate had to stay.** At the start of a term, a magistrate swears at an altar to take charge of something specific, perhaps the defenses of a town. At the end an auditor checks the accounts against that promise. Until the auditor clears the magistrate and the priest accepts the oath back, the magistrate can't leave town.
+The people judging the magistrate may have to put to sea in those galleys. In [[affiliation-pelagora|Pelagora]] the citizens who vote for a voyage also pull the oars. The magistrate has offered to share their risk.
+
+Every magistrate begins a term with [[affiliation-ctysttshlns|an oath at an altar]] to take charge of something specific, perhaps the defenses of a town. At the end an auditor checks the accounts against that promise. Until the auditor clears the magistrate and the priest accepts the oath back, the [[lore-helioniteclt#what-deeds-earn-and-wrongs-cost|auditor's hold]] keeps the magistrate in town. A ship can sail without him.
 
 In [[place-helionis|Helionis]] you defend your work where other people can question you. The **agorin**, the public market square, is a place to argue about the price of timber and the duties of a magistrate. If you grew up here, you learned early who gets to join the argument. If you came from abroad to settle here, you may have to find a citizen to speak for you.
 

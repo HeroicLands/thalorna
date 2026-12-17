@@ -3,7 +3,7 @@ shortcode: madustan
 name: {full: The Capital of the Philosopher-Kings, vedy: [madustan]}
 type: place
 subType: site
-description: "The capital of the philosopher-kings, roofless and unquarried on open pasture in the middle of the plateau—the place a civilization counts its years from and almost nobody has seen."
+description: "The capital of the philosopher-kings, roofless and unquarried on open pasture in the middle of the plateau: the place a civilization counts its years from and almost nobody has seen."
 tags: [ruin, inland]
 data: {lore: [], parents: [vandyabhumi], population: {actual: null}, packFolder: vedyara}
 
@@ -34,11 +34,11 @@ That reign standardized Classical [[skill-vedyarlng|Vedyari]] and produced the c
 
 ## Layers {#history}
 
-Madustan was raised by the philosopher-kings whose reign fixed Classical Vedyari and started the year-count every Vedyari court and temple still keeps ([[lore-stndrdmdstn|the Standardization at Madustan]], 480 BF by the western reckoning, the first year of [[lore-agekingdoms|the Age of Kingdoms]]). The inscriptions in the ruin are cut in the standardized hand, at the moment the language stopped changing. The city was abandoned and not sacked, over the better part of nine centuries and slowly enough that the abandonment is not remembered as an event, and it was never quarried. What survives is the street grid, the walls to the height of a man and the tanks, which were cut when the city was and still hold; under the plateau's law the tanks are two drover lineages' watering places, and the walls are the stonework standing between them.
+Madustan was raised by the philosopher-kings whose reign fixed Classical Vedyari and started the year-count every Vedyari court and temple still keeps ([[lore-stndrdmdstn|the Standardization at Madustan]], 480 BF by the western reckoning, the first year of [[lore-agekingdoms|the Age of Kingdoms]]). The city was abandoned and not sacked, over the better part of nine centuries and slowly enough that the abandonment is not remembered as an event, and it was never quarried. What survives is the street grid, the walls to the height of a man and the tanks, which were cut when the city was and still hold.
 
 ## What Is There Now {#present}
 
-The city stands roofless on open pasture, its walls at the height of a man over most of the circuit and its street grid legible from the ridge above. Nobody keeps it, charges for it or prevents anything, and no road leads there. A visitor hires a drover and rides, four days from the nearest sabhra town. The tanks still hold and are the only part with an owner: under the plateau's law a well is heritable, divisible and pledgeable and the ground around it is not, so in the court of [[affiliation-gomarga|Gomarga]] the city is a set of watering places belonging to two drover lineages. Both water stock inside the circuit through the dry months, and one holds its share by a pledge it produces. The [[affiliation-agmipantra|Agmi-pantra]]'s priests, who camp anywhere on the road, will not camp inside its walls. The inscriptions are in the standardized hand of Classical [[skill-vedyarlng|Vedyari]], and scholars go there to see them cut on a wall with a cow tied to it.
+The city stands roofless on open pasture, its walls at the height of a man over most of the circuit and its street grid legible from the ridge above. Nobody keeps it, charges for it or prevents anything, and no road leads there. A visitor hires a drover and rides, four days from the nearest sabhra town.
 
 ## See Also {#see-also}
 

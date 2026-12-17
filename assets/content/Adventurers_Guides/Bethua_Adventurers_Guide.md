@@ -3,40 +3,36 @@ shortcode: bethuaadvguide
 name: {full: Bethua Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "A shipwright knows what it costs to mend a hull. Who can promise his work? Choose a Bethuan House, follow its grain to the coast and learn whose word opens a water gate."
+description: "A captain's son steps ashore with a sword. Learn whose word counts on a Bethuan quay, in a shipyard and at the water gates inland."
 tags: []
 data: {packFolder: adventurersguides, culture: bethuanclt}
 ---
 
-> "Take her out and she'll sink," the shipwright said.
+> The captain's son had been told to wait for his father. He did not wait. He was twenty-two, he had sailed since he was nine, and he swung down the gangplank at Bethura alone, with his father's sword at his hip.
 >
-> The captain squatted beside him under the hull. He could put the tip of his little finger into the seam. He asked the shipwright what it would cost to put right.
+> The quay did not stop for him. Porters rolled oil jars down the planks, and a woman in gray with a wax tablet marked each jar as it passed. But the two women at the head of the quay, in bronze and white linen, turned their spears a hand's breadth. Not toward the ship. Toward him.
 >
-> They went over the hull together. By the time they came round to the bow, the captain had a price he liked and the shipwright had a list of timber as long as his arm.
+> He slowed. A bare-chested man with a jar on his shoulder stepped around him without raising his eyes. The young man looked along the quay and saw that no one else on it carried steel.
 >
-> "Done," said the captain.
+> The taller Spear-Sister reached him first. Her voice was polite. "Whose man are you?"
 >
-> "Ask my sister."
+> "I am no one's. I am the master's son."
 >
-> "I just spent half the morning asking you."
+> "Then who answers for the sword?"
 >
-> "You wanted to know what she needs."
+> He opened his mouth and had nothing to put in it.
 >
-> His sister was down by the water, watching two men roll jars of oil onto a lighter. She listened to the captain, took the list from her brother and ran a finger down it.
+> A woman in a blue mantle was already walking toward them with a clerk at each shoulder. She did not hurry. "House Khalath-Mara," she said to the Spear-Sisters. "He is ours while his ship lies here." She held out her hand, palm up. It took him a moment to understand that she meant the sword.
 >
-> "Yes," she said. "That's what it costs."
+> He gave it to her. A clerk wrapped it in cloth and sealed the case. The spears went back to the ground.
 >
-> "Then when can he start?"
->
-> She pointed out into the bay. Three ships lay at anchor, their sails the same deep purple.
->
-> "Which of those would you like me to keep waiting?"
+> He walked up the quay a step behind the woman in the blue mantle, and nobody looked at him at all.
 
-_From [[lore-bethuanclt#the-place-of-men|the law and customs of the House]] and [[place-bethura|the quays of Bethura]]._
+_From [[lore-bethuanclt|the Bethuans]], [[affiliation-spearsisterhood|the Spear-Sisterhood]] and [[place-bethura|Bethura]]._
 
-The shipwright can put a price on every plank. **He can't sell you his own labor.** In the [[affiliation-mtrrchybth|Matriarchy of Bethua]], a man works for the woman who holds him. A House owns its workshops, orchards and ships. Its head, the Dómissa or House-Mother, chooses a daughter to inherit her authority.
+The woman in blue has taken responsibility for a stranger carrying a sword. In the [[affiliation-mtrrchybth|Matriarchy of Bethua]], a Bethuan man outside the warrior order called the Spadai faces the death penalty for possessing one. A foreign man can trade in his own name here. How far the [[lore-bethuanclt#the-place-of-men|law on men]] applies to his weapons is a question for the guards. **Leave your sword aboard.**
 
-If you're the sister, your brother's skill can make your fortune. You may also have promised his time three times over. If you're the captain, find out who can commit the House before you promise your crew a sailing date.
+If you grew up here, "Whose man are you?" has an ordinary answer. A man works for the woman who holds him. A shipwright can put a price on every plank, but only his mistress can promise you his labor. A House owns its workshops, orchards and ships. Its head, the Dómissa or House-Mother, chooses a daughter to inherit her authority.
 
 On the north coast of [[place-xerathia|Zerathia]], the Houses ship wine and oil across the sea. A few days inland, a whole village can depend on one underground channel. Even the woman who owns every field in sight needs someone else's leave to open a water gate.
 

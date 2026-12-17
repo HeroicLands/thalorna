@@ -40,7 +40,7 @@ Rukyitboq Uruvolur holds the office of War Captain among the [[affiliation-rwlst
 
 ## Background
 
-A band's riders are a handful of men, and he leads them to guard the band's secret water. He drives off any stranger who comes near it. He has driven off two Qibudur riders and a Bizarian surveyor without drawing blood, because a body at the water is a thing the next stranger could follow.
+He leads the band's riders to guard its secret water. He draws no blood there, because a body at the water is a thing the next stranger could follow.
 
 ## Psyche
 

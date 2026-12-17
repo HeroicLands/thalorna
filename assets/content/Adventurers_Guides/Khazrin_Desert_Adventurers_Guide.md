@@ -3,10 +3,28 @@ shortcode: khazrynadvguide
 name: {full: Khazrin Desert Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A player and GM introduction to the Khazrin Desert—the camel road to Tantsou and the independent tribes who sell it a stretch at a time, the owned waters, the ruins and the four blood lands, and the ways a campaign begins there.
+description: A player and GM introduction to the Khazrin Desert, covering the camel road to Tantsou and the independent tribes who sell it a stretch at a time, the owned waters, the ruins and the four blood lands, and the ways a campaign begins there.
 tags: []
 data: {packFolder: adventurersguides, culture: sowidesclt}
 ---
+
+> The boy had filled one skin.
+>
+> The caravan had reached the spring at dusk with the camels groaning and the water-skins flat. The master had looked at the pole by the pool, a horse skull lashed to its top, and said they would go on at dawn. The boy was fourteen and thirsty. He went down while the master's back was turned and filled a skin at the stone. A camel grazed the edge of the pool, and the water lay flat and clear under the pole.
+>
+> The riders came over the ridge at dawn, while the string knelt to be loaded, a dozen of them, from three sides at once. They did not shout. They walked their horses down and sat in a ring around the camp until the master came out of his tent with his tokens in his hand. None was cut with the sign of this tribe.
+>
+> A gray-haired rider on a dun mare did the counting. She counted one full skin. She counted the camels, and looked a long time at the one with mud on its lips. Then she named a price in silver. The master named another. They went back and forth three times in flat voices.
+>
+> "And one to stay," the rider said, "until the rest is paid."
+>
+> The master looked along his men. He looked at the boy.
+>
+> The caravan left by the east track. The boy sat by the skull-pole with his hands on his knees. The camel with the muddy lips stood beside him.
+
+_From [[lore-ownedoasis|The Owned Oasis]] and [[lore-sowidesclt|The Sovidur]]._
+
+That spring lay on the long road across the Khazrin. You come to your own camp on the seventh morning out from the Eastern March.
 
 > On the seventh morning out from the last caravanserai of the [[place-eastrnmrch|Eastern March]], the frost is still white on the grass when the camels are made to kneel. Ninety of them wait along the track, shaggy two-humped beasts shedding their winter wool in brown clumps, loaded with silver in sealed bags and amber packed in straw, and behind them a herd of horses steams and stamps. The air smells of dung smoke, crushed wormwood and wet felt. On a rise above a spring stand a dozen black tents and a pole with a horse skull lashed to its top, its empty eyes turned west toward you. Below them a boy whistles a flock of sheep away from the water, two women strain mare's milk through a cloth, and an old man with one gray braid sits on a saddle by a tent door, knotting a cord as he counts your camels.
 >

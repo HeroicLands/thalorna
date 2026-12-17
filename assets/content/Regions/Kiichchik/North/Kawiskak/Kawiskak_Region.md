@@ -76,7 +76,7 @@ Each winter band of the Spruce People holds its own ground, and each comes down 
 
 ## Current Situation {#present}
 
-The bands hold their own winter ground and come down to a summer lake when the ice goes out. No Spruce band belongs to the [[affiliation-redstncmpct|Red Stone Compact]], and none has sent anyone to its council. At the Loon Lake eight bands meet below the treeline, and a starving family of Barren-Ground People has stayed there since last winter. The northern bands come south to the Fish Lake each summer to trade with the Grass People.
+Two matters are open: the starving Barren-Ground family at the Loon Lake, and the Spruce bands' distance from the Red Stone Compact. The Bands and Their Lakes and Borders give the detail.
 
 ## See Also {#see-also}
 

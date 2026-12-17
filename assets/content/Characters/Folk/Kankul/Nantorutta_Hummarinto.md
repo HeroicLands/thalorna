@@ -62,7 +62,7 @@ Nantorutta is dry, watchful and very still. She speaks seldom and is not often h
 
 ### Motivation
 
-She wants the edge kept and the hearths told truly what lies beyond it, and she wants them never to have to be told that the line has failed.
+She also wants the hearths never to have to be told that the line has failed.
 
 ### Strengths
 

@@ -3,38 +3,32 @@ shortcode: dunharaadvguide
 name: {full: Dunhara Adventurer's Guide}
 type: doc
 subType: settingguide
-description: "A guide has finished his eleven days of work. His tribe still owes a guest protection. Learn to cross the open desert and take a caravan through the gates of Amradad."
+description: "Two riders draw swords at a well. Find out what a poet can settle, how long salt protects a guest and where a caravan changes escorts."
 tags: []
 data: {packFolder: adventurersguides, culture: dunhariclt}
 ---
 
-> On the eleventh morning the guide took his pay in grain and iron. He had brought the caravan to the last well before the city, just as he had promised. The king's riders were waiting.
+> The two riders reached the well from opposite sides at the same hour of the evening, and both reined in.
 >
-> A girl at the trough waved to him. He waved back. Then he saw who was helping her water the camels.
+> One was grizzled and sat his camel like a post. The other was young and rode with his chin up. They knew each other's saddles. Their grandfathers had killed each other's grandfathers, and the blood was still owed. Both swords were out before the camels had finished kneeling.
 >
-> "Your brother?" the caravan master asked.
+> Women stopped with leather buckets half drawn. A herd of goats went on drinking. Nobody at the well drew a breath.
 >
-> "My mother's youngest."
+> Behind the tents an old man began to recite.
 >
-> "Then come and eat with us. He's brought meat."
+> He did not look at the riders. He recited the Laws of the Well in a dry, carrying voice. Enemies water their herds in turn. No steel is drawn where the water can see it. Then he went on to the settlement of an older feud, and the camels it cost, and the names of the men who had made it. The young rider's grip loosened. The old rider listened with his jaw set.
 >
-> The guide looked toward the rear of the caravan. A man in a faded blue coat was rolling his bedding. He had seen the young rider too.
+> A woman came out of the nearest tent with a flat round of bread. She broke it, pressed a pinch of gray salt into the torn edge, and held it out to the young man. She was the old rider's kinswoman.
 >
-> "How long since we left my tent?" the guide asked him.
+> The young man looked at the bread. He looked at the sword in his own hand. The poet had not stopped.
 >
-> "Eleven days."
->
-> "And how many did I name when you ate my salt?"
->
-> The man told him.
->
-> The guide handed the reins to the girl and went to tell his brother who was under his protection.
+> He ate. The old rider put up his blade.
 
-_From [[lore-dunhariclt#salt|the duties of a host]] and [[place-ghavulavad#lodging|hospitality at the oasis]]._
+_From [[lore-dunhariclt|the Dunhari]], [[affiliation-dunhartrbs|the Dunhara Tribes]] and [[place-ghavulavad|Ghavulavad]]._
 
-**The guide's wages buy eleven days of work. His salt binds the whole tribe for the time he named.** Even a blood enemy who eats a tribe's salt has its protection against the host's own kin. The pledge starts with the meal and runs for a stated number of days after departure. Ask for the count before you leave.
+The old rider's kinswoman has made his enemy a guest. The law of the well protects both men while they water their herds. **The salt protects the young rider even after he leaves.** The whole tribe owes him that protection, including the man with the sword.
 
-In the [[place-dunharargn|Dunhara Region]], herders move between wells their grandparents knew. The escort for your caravan changes as you cross from one tribe's territory to the next. A host's duty can follow you well beyond that handover. As the guest, you owe your host the courtesy of leaving your own feud outside the tent.
+In the [[place-dunharargn|Dunhara Region]], herders move between wells their grandparents knew. At [[place-ghavulavad#lodging|Ghavulavad]] you can hire a guide for one stretch of the journey. Your escort changes at the edge of the tribe's territory. The [[lore-dunhariclt#salt|salt pledge]] starts with the meal and runs for a stated number of days after departure. Ask for the count before you leave. And leave your own feud outside the tent.
 
 ## A Character from Here {#a-character-from-here}
 

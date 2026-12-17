@@ -14,7 +14,7 @@ Mirror Mountain, Ha'kin Ts'ultel, is a low hill in [[place-ashcountry|the Ash Co
 
 ## History {#history}
 
-Nobody names who set up the slabs. The returners' accounts at the gate speak of voices on the hill that answer to the names of men who went in seasons ago, and the black glass a returner wears at the throat marks a warrior who has seen his death.
+Nobody names who set up the slabs.
 
 ## Walking the Mirrors
 
@@ -28,7 +28,7 @@ A traveler who cannot choose does not come out. Parties wait at the foot of the 
 
 ## What Is There Now {#present}
 
-The slabs stand in no order and flash in the sun like water. A warrior who walks between them sees every death he might die and must choose one, and the returners say he walks out on the far side proof against all but that one. Many wear a shard of the glass at the throat and do not say what they chose. Parties wait at the foot of the hill for a companion who has not chosen, hear him calling among the slabs, and do not go in after him.
+The slabs stand in no order and flash in the sun like water. A warrior who walks between them sees every death he might die and must choose one, and the returners say he walks out on the far side proof against all but that one. Many wear a shard of the glass at the throat and do not say what they chose.
 
 ## See Also {#see-also}
 

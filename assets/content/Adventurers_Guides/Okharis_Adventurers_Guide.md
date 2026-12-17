@@ -8,6 +8,24 @@ tags: []
 data: {packFolder: adventurersguides, culture: okharinclt}
 ---
 
+> The raid came out of the hills an hour before dawn, while the cattle were still lying down.
+>
+> Nobody saw the riders until the herd moved. A bellow rose from the far end of the pasture. Then the whole dark mass of the herd got to its feet together, and the ground began to shake. A score of small horses came out of the gully with torches and hide shields and drove the animals east at a gallop.
+>
+> The herders ran out of their reed huts with spears and ox-goads, their foreheads still gray with ash from the night fire. A boy of twelve threw himself across the lead heifer's neck and was dragged forty yards before he let go.
+>
+> An old woman in a calfskin cloak stood at the pasture gate and did not move. The animals poured past her on both sides. Her lips moved. Her son shouted at her to get clear, and she counted on, past a hundred, past two hundred, past the red bull with the broken horn, until the last of them went by at a trot, a lame cow, trying to keep up.
+>
+> Then there was only dust. It hung red-gold in the new light and drifted east.
+>
+> "Three hundred and eleven," the old woman said, once, aloud.
+>
+> The trail ran straight into the morning, wide as a road and trampled flat, with the dung steaming in it. A child could have followed it. Three men were already saddling, and the boy who had held the heifer's neck was running to take the fourth horse.
+
+_From [[lore-okharinclt|The Okharin]] and [[affiliation-okharis|Okharis]]._
+
+You come into Okharis behind a herd, at the end of an afternoon.
+
 > You come into [[place-kaljekor|The Golden Flame]], which everyone there calls Kaljekor, in the last heat of the afternoon, walking behind a herd. The dust the cattle raise hangs red-gold in the low sun, it is in your teeth and the creases of your hands, and the lowing of a thousand animals rolls ahead of you into the town. Then the pyramid stands up out of the haze, terrace on terrace of red sandstone, and every terrace is a market: awnings of striped cloth, copper pans flashing, bolts of linen and stacked hides, and at the top a thin column of smoke going straight up into the still air. The festival has filled the place. Herdsmen with spears and wool cloaks crowd the lower steps, foreheads smeared gray with ashmark; a priest-noble in a collar of beaten gold is carried through them in a chair, and nobody makes room until he is nearly on top of them. Merchants up from Au'Khelathu weigh silver on hand scales. Children run between the legs of the cattle, and somewhere a drum is keeping time for dancers you cannot see.
 >
 > A tall woman with close-cropped hair and a cloak of brown and white calfskin pushes out of the crowd, an ox-goad over one shoulder and a gourd in her hand. She counts the herd as it passes her, lips moving, before she looks at you. "_okharé, ne thalé_," she says, loud and cheerful, a greeting that hails you as one of the people: Okharik one, greetings. "[Ádhora]{.name data-type="being/npc"}, of the line of [Kithma]{.name data-type="affiliation/lineage"}, of the [Tálumeng]{.name data-type="affiliation/lineage"}, of Kaljekor." She pulls the stopper from the gourd with her teeth and hands it to you, and it is soured milk, cold from the shade, while her herders stand by watching to see you drink.

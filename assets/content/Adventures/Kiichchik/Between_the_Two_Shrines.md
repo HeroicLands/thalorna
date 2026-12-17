@@ -27,11 +27,11 @@ Outside [[place-tsamash|Tsa'mash]], [[being-tshlishkpqm|Toshel Ishkul Puq'em]] h
 
 ## What Is Really Happening {#what-is-really-happening}
 
-The Speaking Road carries two distinct posts. Ordained runners carry the fast closed relay through the central dispatch. The slow open post moves with travelers between road shrines. A Trial Runner learns on that slow post; Tsul is unordained. The public law forbids a lord to hinder a runner and punishes a runner who mishandles a cord. Do not turn that wording into a settled ruling about this youth, these injuries or an involuntary loss. Puq'em demands that the facts be heard before anyone names a punishment.
+The Speaking Road carries two distinct posts. Ordained runners carry the fast closed relay through the central dispatch. The slow open post moves with travelers between road shrines. A Trial Runner learns on that slow post; Tsul is unordained. The public law forbids a lord to hinder a runner and punishes a runner who mishandles a cord. Puq'em demands that the facts be heard before anyone names a punishment.
 
 Toshel sends Puq'em a sealed bundle of his own shrine's departure and arrival comparisons: evidence of late letters and altered outer cords. The readable plain cord outside names sender, receiver and purpose. Every road priest who handles that cord may read it. The bundle itself stays sealed under the slow post's practice. Its contents concern delivery failures; they establish neither a conspiracy nor the reason for each delay.
 
-[[being-kshishtmchkl|K'ushi Ishtem Ch'akul]] hears the outer cord read at Toshel's shrine while dressed as a pilgrim. She wants the comparisons before Puq'em sees them. She follows Tsul with a hired carrier, claiming the dispatch needs to inspect the bundle. Tsul recognizes her voice from training visits and refuses. The carrier shoves him; both fall down the slope. The carrier dies. Tsul breaks his ankle and crawls under an overhang. K'ushi climbs down, retrieves the bundle and leaves him. These are her decisions. The scenario supplies no order from her superior or from the whole sun branch.
+[[being-kshishtmchkl|K'ushi Ishtem Ch'akul]] hears the outer cord read at Toshel's shrine while dressed as a pilgrim. She wants the comparisons before Puq'em sees them. She follows Tsul with a hired carrier, claiming the dispatch needs to inspect the bundle. Tsul recognizes her voice from training visits and refuses. The carrier shoves him; both fall down the slope. The carrier dies. Tsul breaks his ankle and crawls under an overhang. K'ushi climbs down, retrieves the bundle and leaves him. She acts on her own decision.
 
 She hides the bundle at an abandoned drying shelter on the grove path. With her carrier dead and no copying supplies at hand, she spends the rest of the day obtaining a pot, a fresh wrapper and writing materials from the market without drawing attention to the cord. She returns after dark and waits for morning light to copy; at the start of the search she heats water to open the bundle and make a replacement wrapping. She means to carry her copy to the dispatch and return the original to the slow road under an innocent traveler's name. The dead carrier's body and the living runner make that plan dangerous.
 
@@ -106,7 +106,7 @@ Bring Tsul to Toshel for care or take him onward with a litter. Puq'em hears the
 
 The party chooses what to deliver: an intact original, an opened original with an exact custody account, a copy marked as a copy, or testimony without papers. Opening the bundle themselves yields readable shrine comparisons only with a road priest's help. It sacrifices the claim that their custody preserves the seal. Delivering it sealed protects that evidence but leaves its contents unknown to the party. Secretly substituting K'ushi's copy obscures which hands alter the record and risks harming Tsul's account.
 
-Puq'em pays the searchers for the work agreed, including recovery of a body if Tsul dies through events at the table. He asks permission before naming Tsul as the witness in a complaint. Tsul can accept that risk, remain under Toshel's care while others testify, or ask for ordinary carrying work instead of another trial stage. The scenario fixes no legal outcome for him. The clash over which net owns this message remains a case for the existing hierarchy, not a new universal rule.
+Puq'em pays the searchers for the work agreed, including recovery of a body if Tsul dies through events at the table. He asks permission before naming Tsul as the witness in a complaint. Tsul can accept that risk, remain under Toshel's care while others testify, or ask for ordinary carrying work instead of another trial stage. The clash over which net owns this message goes to the existing hierarchy.
 
 ## Clues and Routes {#clues}
 
@@ -130,14 +130,14 @@ Start at the first step when the party accepts the search. Advance after a subst
 | Third  | She departs uphill; a mantle shows briefly above the white stones                 | Cut across the grove to the road, or recover the shelter evidence       |
 | Fourth | She reaches the white road to Kul'taq'an among travelers; Tsul faints from thirst | Rescue with care; pursue through the receiver rather than a blind chase |
 
-The clock stops at the last step. It does not kill Tsul or erase every clue on a schedule. If the party does nothing at all, no search reaches the overhang: he dies of exposure, K'ushi returns an altered parcel and Toshel reports a lost runner. That is the unopposed course, not a consequence of one failed check.
+The clock stops at the last step. It does not kill Tsul or erase every clue on a schedule. If the party does nothing at all, no search reaches the overhang: he dies of exposure, K'ushi returns an altered parcel and Toshel reports a lost runner.
 
 > [!TIP]
 > Sound the relay drums during the rescue. Their uninterrupted rhythm makes the difference between the two roads audible. A fast runner does not break his stage to investigate; the party can ask a waiting station keeper for news of travelers and anyone seen on the slope, without inspecting or stopping a runner.
 
 ## Aftermath {#aftermath}
 
-A rescued Tsul has a voice in what happens next. A recovered original with documented custody supports a narrow accusation against K'ushi; it supplies no evidence that every Reader orders violence. A copy alone preserves useful comparisons while leaving room for disputed authorship. A dead carrier deserves an account too: recovering him identifies the fatal fall without converting him into an unknown mastermind.
+A rescued Tsul has a voice in what happens next. A recovered original with documented custody supports an accusation against K'ushi alone. A copy alone preserves useful comparisons while leaving room for disputed authorship. A dead carrier deserves an account too: recovering him identifies the fatal fall.
 
 Toshel gives the party a meal and speaks of its work to travelers. Puq'em offers future paid searches if it protects his pupil. Ne' offers access to the relevant travel portion rather than her entire collection. If K'ushi escapes, she knows the party's methods and may approach with a bargain over her copy; if captured, she asks to face the evidence at a shrine rather than disappear on the road. None of these outcomes ends the quarrel between the posts.
 

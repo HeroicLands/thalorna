@@ -26,7 +26,7 @@ Where the Tantsou Region is a continental civilization of imperial bureaucracy a
 
 ## Geography
 
-The archipelago takes its name—"Nine Mountains"—from its nine volcanic peaks, eight on the great island and one on the lesser island at the strait's mouth. Each peak is the center and the emblem of the province around it, and each province is named for a feature of its mountain. The great mountains rise straight out of the sea, their shoulders terraced for rice and their summits kept for shrines. Between them, coastal plains are narrow but intensively cultivated; interior valleys hold forests of cedar, pine, and sacred bamboo. The north is harsh and cold, the south mild, and the east faces the open ocean. The Emperor's own mountain, [[place-zojai|Zojai]], stands in the interior of the great island, with the capital [[place-lengwou|Lengwou]] on its lowest slope and the observatory mountain [[place-zijai|Zijai]] beside it.
+The archipelago takes its name, "Nine Mountains", from its nine volcanic peaks, eight on the great island and one on the lesser island at the strait's mouth. Each peak is the center and the emblem of the province around it, and each province is named for a feature of its mountain. The great mountains rise straight out of the sea, their shoulders terraced for rice and their summits kept for shrines. Between them, coastal plains are narrow but intensively cultivated; interior valleys hold forests of cedar, pine, and sacred bamboo. The north is harsh and cold, the south mild, and the east faces the open ocean. The Emperor's own mountain, [[place-zojai|Zojai]], stands in the interior of the great island, with the capital [[place-lengwou|Lengwou]] on its lowest slope and the observatory mountain [[place-zijai|Zijai]] beside it.
 
 [[place-easternstrt|The Eastern Strait]], separating Jenchai from the mainland, is the archipelago's chief defense. Its sudden storms and shifting currents have wrecked Tantsou invasion fleets again and again, and they have taught the islanders to meet the sea with something closer to reverence than mastery. Shrines to the storm-aspect of the [[affiliation-tengwouronglei|Celestial Order]] stand at every headland of note.
 
@@ -36,17 +36,17 @@ The climate is temperate with a sharp maritime character: wet summers, mild wint
 
 ## Peoples and Culture
 
-The Jenchai are descended from Tantsou stock—their language, script, calendar, and caste categories still echo the mainland—but nine centuries of separation have produced a distinct people. They are, on average, harder-edged than mainland Tantsou: a society that lives on narrow terraces between steep mountains and dangerous seas has little patience for administrative abstraction. Physical discipline, personal loyalty, and refined aesthetic practice are the virtues the culture prizes most.
+The Jenchai are descended from Tantsou stock (their language, script, calendar, and caste categories still echo the mainland) but nine centuries of separation have produced a distinct people. They are, on average, harder-edged than mainland Tantsou: a society that lives on narrow terraces between steep mountains and dangerous seas has little patience for administrative abstraction. Physical discipline, personal loyalty, and refined aesthetic practice are the virtues the culture prizes most.
 
 Jenchai poetry, calligraphy, ceramics, blade-work, tea-craft and garden design stand among the best in [[place-worldthlrn|Thalorna]], and its retainers study these arts as spiritual practices. The same retainers carry out their lords' raids and reprisals. The Jenchai hold the two together as one discipline, and as the mark of a people that kept the Mandate while the mainland lost it.
 
-The **caste system** inherited from Tantsou still organizes formal society, but it has been bent around feudal reality. The warrior lords rule; the [[lore-wanduo|Wandwo]] sorcerers, central to mainland power, appear here only as subordinate retainers in individual lords' service. Personal names are granted more freely among the retainer classes than on the mainland—a mark of service rather than of rare deeds.
+The **caste system** inherited from Tantsou still organizes formal society, but it has been bent around feudal reality. The warrior lords rule; the [[lore-wanduo|Wandwo]] sorcerers, central to mainland power, appear here only as subordinate retainers in individual lords' service. Personal names are granted more freely among the retainer classes than on the mainland, a mark of service rather than of rare deeds.
 
 The Jenchai call every ritual death, ordered or chosen, [Rwising]{.name data-type="lore/custom"}, the mainland's word for the ordered one; the mainland calls the chosen death [[lore-tseising|Tseising]]. On the islands a Rwising is a means of speech: it can express protest, preserve a secret, demonstrate loyalty to a fallen lord, or simply assert that honor outweighs life. It is taken seriously enough that a lord ordering a subordinate's Rwising stakes his own reputation on the judgment.
 
 ## Religion
 
-The islands' faith is a divergent form of the Celestial Order. The broad pantheon—[[lore-tanzhodty|Tanzho]], the Celestial Dragon, and [[lore-weizhuodty|Weizhwo]], the Jade Sovereign, [[lore-raoguidty|Raugwi]], the Minister of Storms, [[lore-youweidty|Youbwi]], Keeper of the Jade Seal, the [[lore-fvlmntlrds|Five Elemental Lords]]—is recognizable, but interpretation has fragmented along regional and domain lines. Coastal provinces elevate the storm and sea aspects; mountain provinces emphasize earth and metal; island shrines host cults specific to their locality. Each Great Lord claims some portion of heavenly favor for his own line, and the Mandate of Heaven—which in Tantsou is held singularly by the Emperor—has fractured into competing local claims; the Emperor's is the one claim to the whole.
+The islands' faith is a divergent form of the Celestial Order. The broad pantheon ([[lore-tanzhodty|Tanzho]], the Celestial Dragon, and [[lore-weizhuodty|Weizhwo]], the Jade Sovereign, [[lore-raoguidty|Raugwi]], the Minister of Storms, [[lore-youweidty|Youbwi]], Keeper of the Jade Seal, the [[lore-fvlmntlrds|Five Elemental Lords]]) is recognizable, but interpretation has fragmented along regional and domain lines. Coastal provinces elevate the storm and sea aspects; mountain provinces emphasize earth and metal; island shrines host cults specific to their locality. Each Great Lord claims some portion of heavenly favor for his own line, and the Mandate of Heaven, which in Tantsou is held singularly by the Emperor, has fractured into competing local claims; the Emperor's is the one claim to the whole.
 
 The ceremonial Emperor of Jenchai holds the symbolic center of this fragmented theology, and the Great Lords pursue their regional pieties around him.
 
@@ -54,7 +54,7 @@ Each summit shrine is kept by the domain's Tanchei, who hold the mountain record
 
 ## Politics and Power
 
-Real authority lies with the eight **Dauzhwo**—Great Lords—who rule their provinces as effectively independent fiefdoms, each with its own army, justice, taxes, and foreign policy. Below them sit the **Shwizhwo**, lesser lords who pledge personal allegiance in exchange for land. The **Rongleng Tengzhei** ("Son of Heaven of Ten Thousand Dawns") sits at the ceremonial apex, distributing honor but commanding nothing.
+Real authority lies with the eight **Dauzhwo**, the Great Lords, who rule their provinces as effectively independent fiefdoms, each with its own army, justice, taxes, and foreign policy. Below them sit the **Shwizhwo**, lesser lords who pledge personal allegiance in exchange for land. The **Rongleng Tengzhei** ("Son of Heaven of Ten Thousand Dawns") sits at the ceremonial apex, distributing honor but commanding nothing.
 
 The current balance rests on three or four roughly equal Dauzhwo, none willing to risk open war against a coalition of the others. Every generation or so this balance collapses into open civil war before a new equilibrium emerges; the last collapse was the [[lore-empseatwar|War of the Empty Seat]], 629–632 AF ([[lore-hstryjenchai|The History of Jenchai]]). The office of Teng Ja, the Emperor's sword-arm and the one lord the others obey while it is held, has stood vacant since 629 AF, and the race to fill it drives the politics of the eight domains. See [[affiliation-jenchaiempr|Jenchai]] for the detailed political structure.
 
@@ -76,9 +76,9 @@ Each Great Lord controls trade within his own domain; the Emperor does not. The 
 
 ## Relations with Neighboring Regions
 
-The **west**, across the strait, is Tantsou—the rejected motherland. Raids along the Tantsou coast are a standing institution of Jenchai policy, and the Great Lords openly claim sovereignty over coastal territories that were once part of their ancestral province. The Empire treats this as piracy and insurrection; Jenchai treats it as the rightful reclamation of lands heaven intended for them.
+The **west**, across the strait, is Tantsou, the rejected motherland. Raids along the Tantsou coast are a standing institution of Jenchai policy, and the Great Lords openly claim sovereignty over coastal territories that were once part of their ancestral province. The Empire treats this as piracy and insurrection; Jenchai treats it as the rightful reclamation of lands heaven intended for them.
 
-To the **south**, Jenchai trading ships reach Vedyara and sometimes Zerathian ports, participating in the wider eastern and Vilérian commerce from a safe distance—the archipelago is far enough east that no western power has ever seriously projected military force against it.
+To the **south**, Jenchai trading ships reach Vedyara and sometimes Zerathian ports, participating in the wider eastern and Vilérian commerce from a safe distance: the archipelago is far enough east that no western power has ever sent an army against it.
 
 To the **north**, the archipelago's outer islands trail off into frozen seas the Jenchai rarely cross. What lies beyond is mostly legend.
 

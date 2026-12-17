@@ -66,7 +66,7 @@ Pawatinisa is thin, direct and impatient with what she calls the lake's shame. S
 
 ### Motivation
 
-She wants the strangers tested in front of the whole lake so that nobody need be afraid of them or of the old shame. She thinks a lake that will not look is a lake afraid of what it might see.
+She thinks a lake that will not look is a lake afraid of what it might see.
 
 ### Strengths
 

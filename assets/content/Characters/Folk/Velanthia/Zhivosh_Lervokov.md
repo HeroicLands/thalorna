@@ -60,8 +60,6 @@ He started the tale that the prince means to take the oaks of [[place-hrsoks|Hor
 
 **Formation.** He is a miller's son of the lowland river who learned the trade at the stones and the trade of talk at the inn.
 
-**The place.** He drinks at the quay inns of the port, where the river's news is heard first.
-
 **Now.** He holds a purse of lowland silver and the goodwill of the quay inns.
 
 ## Psyche

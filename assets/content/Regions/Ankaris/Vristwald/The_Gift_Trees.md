@@ -36,7 +36,7 @@ The bargain broke again this spring. Three young hunters who had left Dunkelwald
 
 ## Dangerous Neighbors {#dangerous-neighbors}
 
-While the bargain holds, the goblins are a toll. While it is broken, they are the most dangerous thing in the Deepwood: snares and pits along every path, poisoned darts from the canopy, and every camp robbed in the night. A goblin keeps a bargain exactly as long as keeping it is more amusing than breaking it, and the Varokh say a goblin's word is good until it gets bored.
+While the bargain holds, the goblins are a toll. While it is broken, they are the most dangerous thing in the Deepwood: snares and pits along every path, poisoned darts from the canopy, and every camp robbed in the night. A goblin keeps a bargain exactly as long as keeping it is more amusing than breaking it.
 
 ## What a Party Finds {#what-a-party-finds}
 
