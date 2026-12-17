@@ -8,7 +8,7 @@ tags: [printable]
 data: {packFolder: handouts}
 ---
 
-A handout of [[sweetwellmadu|A Cup Before Questions]].
+A handout of [[scenario-sweetwellmadu|A Cup Before Questions]].
 
 **Words used in the oath.**
 
