@@ -255,6 +255,15 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
     delete meta.data.roman;
     meta.data.fields = meta.data.fields.slice(0, 3);
     meta.data.affixes = meta.data.affixes.filter((affix) => !PLACE_ENDINGS.includes(affix.form));
+    // The name tables also give these four names, now in the register.
+    assert.deepEqual(
+        meta.data.register.splice(-4),
+        ["koaluithei", "luithei", "korivani", "luathin"].map((name) => ({
+            name,
+            tongue: "kalihari",
+            kind: "given",
+        })),
+    );
     meta.data.register = withoutApprovedKinds(meta.data.register);
     assert.equal(hash(meta), "981c88da5dd11d7ef158fe0592a8f0bf6b7eaa6335c65f7f8ea4f43c38210d98");
     const body = REVISED_BODY_LINES.reduce(
