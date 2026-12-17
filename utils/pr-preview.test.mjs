@@ -10,7 +10,7 @@ import { sharedWorkflowPin } from "./shared-workflow-pin.mjs";
 const repository = "HeroicLands/thalorna";
 const sha = "a".repeat(40);
 // Commit of the shared repository that the contract checkouts and `trusted-ref` use.
-const revision = "37b1fa7cb6eb63fe6e54531e66a4d0ca61094442";
+const revision = "8c5ce296839f6befde1ad763a93a49b9d3bb7cc3";
 // Commit of the shared workflows that the preview jobs call.
 const shared = sharedWorkflowPin();
 const event = (action, changes) => ({

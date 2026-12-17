@@ -228,8 +228,7 @@ the commit pinned in `pr-preview.yml`:
 
 ```sh
 git clone https://git.pupluppy.org/HeroicLands/.github.git trusted-preview-contracts
-git -C trusted-preview-contracts checkout --detach \
-  "$(grep -m1 'trusted-ref:' .gitea/workflows/pr-preview.yml | awk '{print $2}')"
+git -C trusted-preview-contracts checkout --detach 8c5ce296839f6befde1ad763a93a49b9d3bb7cc3
 node --test utils/pr-preview.test.mjs
 ```
 
