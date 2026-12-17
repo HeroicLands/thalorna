@@ -3,10 +3,26 @@ shortcode: kalipsaadvguide
 name: {full: Kalipsa Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to Kalipsa—its harbor and its houses, its law of the sea and its guest's rule, and the ways a campaign begins there.
+description: A short player and GM introduction to Kalipsa, with its harbor and its houses, its law of the sea and its guest's rule, and the ways a campaign begins there.
 tags: []
 data: {packFolder: adventurersguides, culture: kalipsanclt}
 ---
+
+> The gale came out of the north after dark, and by midnight the Lantern on the headland was the only thing on the sea that stayed where it was.
+>
+> The grain ship came in under it without a pilot. At the second hour of the night she struck.
+>
+> The bell on the lower quay began before the crash had reached the town. One man worked the rope, and then another took it from him. Coaster crews came out of the cook-shops and ran down the steps. A woman who owned three hulls sent her own boat out first, loaded for the morning tide, and tipped the dried fish out of it onto the stones.
+>
+> They took thirty-one people off the Hounds in boats built for coves, rowing across black water under the Lantern. They carried them up the steps in blankets. The cook-shops filled with strangers, and the stew pots went back on.
+>
+> The grain ship's master sat on a bench in the nearest shop, his hands shaking too hard to hold a cup. A tally-man from the Customs House came to the door with his slate and began to write the ship's name. The cook, a thick woman with flour to her elbows, put a bowl of smoked fish in spiced oil into the master's hands, and a spoon in the bowl.
+>
+> The tally-man looked at the spoon. He set the slate down on the sill and waited in the doorway, rain running off his hat, until the bowl was empty. Then he picked up the slate again.
+
+_From [[place-lantrnklps|The Lantern of Kalipsa]], [[lore-sealaw|The Sea-Law]] and [[affiliation-calypsa|Kalipsa]]._
+
+You reach Kalipsa on a quieter morning, and the first thing you see is the same light.
 
 > You come up on deck in the gray before dawn, after a night of open sea, and the first thing you see is the light: a steady yellow star low on the water ahead, where there should be no star. By the time the sky behind you is pale the island is under it, a dark hump with cliffs white with birds, and the light is a square tower on a headland. The master has hove to. Spray comes over the rail cold enough to make your teeth ache, the hull smells of tar and wet grain, and off the bow a line of black rocks shows and vanishes in the swell. Nobody on deck is talking. They are watching a small boat come out from under the headland, four oars and a man standing in the stern.
 >

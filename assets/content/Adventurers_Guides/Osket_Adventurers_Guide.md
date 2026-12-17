@@ -3,10 +3,30 @@ shortcode: osketadvguide
 name: {full: Osket Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to the Osket—the hereditary guide-lineages who hold the western and central crossings of the Grazian wall and the one road nobody else can find.
+description: A short player and GM introduction to the Osket, the hereditary guide-lineages who hold the western and central crossings of the Grazian wall and the one road nobody else can find.
 tags: [draft]
 data: {packFolder: adventurersguides, culture: osketclt}
 ---
+
+> The snow came sideways at the fork, and the caravan stopped because the yak in front would not go on.
+>
+> Eleven lowlanders had come up behind forty yaks, and one old woman had walked in front since dawn with a knotted hide cord looped twice around her wrist. At the fork she looked at the left track, which was broad and well trodden and led down, and at the right, which was narrow, half buried and led up.
+>
+> She raised her cord arm toward the right. "Go," she said, in the road-pidgin.
+>
+> The caravan-master, a lowlander with ice in his beard, shouted that the left track had been trodden that morning. He shouted that his cargo was promised in the Khazrin by a set day. He asked her how she knew. He asked it twice, and then with his hands.
+>
+> She looked at his boots, his hands, the sky behind him. "Go," she said again.
+>
+> He told her the drifts on the right would take his cargo. She did not argue. She started up the right-hand track with her back to him. The Osket men who walked beside the yaks lifted their loads without being told and fell in behind her, until the master stood alone at the fork.
+>
+> Then a sound came out of the white on the left: a long tearing, a pause, and a great soft thump that the ground carried up through his boots. The left track filled slowly with powder.
+>
+> He did not ask again. He took up his own load.
+
+_From [[affiliation-osketguides|The Osket]] and [[lore-morningwords|The Morning Words]]._
+
+The Osket lead caravans over the Grazian wall. You climb to their market village, Oskhelt, on the fourth morning out of Suryagarha.
 
 > You reach [[place-oskhelt|Oskhelt]] on the fourth morning of the climb from [[place-suryagarha|Suryagarha]], so high that the air is thin as water and the sun burns your face while your fingers stay numb. The village is stacked up the south-facing slope like a flight of gray steps: stone houses roofed in slate and green turf, each one sharing a wall with the next, yaks lowing and shifting in the dark beast-floors beneath the living-floors. It is market season, and the slope is loud with it. Smiths work three deep at the forges, hammering shoes onto yak hooves in showers of orange sparks. Caravan-masters from the lowlands, bundled in quilted cotton, squat in the open across from Osket men in heavy felt who listen, say little and never hurry. A boy shifts bales from a mule onto a yak, two to a side, and his father reties every knot after him without a word. The smell is of dung smoke, hot iron and butter tea.
 >
@@ -20,7 +40,7 @@ data: {packFolder: adventurersguides, culture: osketclt}
 
 Anyone who reaches an Osket door is fed and housed, without payment and without exception, and the hearth-warden who keeps the winter stores answers for it. Only the roadless are refused: a man who sells a road is put out of every hearth and taken over the wall by nobody.
 
-An Osket tells an outsider what to do and not why. The tongue marks on every verb whether the speaker saw a thing, was told it or infers it. The road-pidgin lowlanders learn has about two hundred words—loads, weather, halt, go, water, rope, dead—and carries none of those marks, so a guide's "the pass is open" in pidgin says nothing about how he knows. The Osket keep records in knotted cords of hide, read by nobody outside the blood; a stolen cord is a length of knotted hide.
+An Osket tells an outsider what to do and not why. The tongue marks on every verb whether the speaker saw a thing, was told it or infers it. The road-pidgin lowlanders learn has about two hundred words (loads, weather, halt, go, water, rope, dead) and carries none of those marks, so a guide's "the pass is open" in pidgin says nothing about how he knows. The Osket keep records in knotted cords of hide, read by nobody outside the blood; a stolen cord is a length of knotted hide.
 
 ## What the Hearths Tell
 

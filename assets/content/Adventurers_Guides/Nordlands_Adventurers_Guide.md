@@ -3,10 +3,32 @@ shortcode: nordlandsadvguide
 name: {full: Nordlands Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A player and GM introduction to the Nordlands—its five kingdoms, its halls and tings, its near gods, the conquered plain of Stormveld, and the ways a campaign begins there.
+description: A player and GM introduction to the Nordlands, covering its five kingdoms, its halls and tings, its near gods, the conquered plain of Stormveld, and the ways a campaign begins there.
 tags: []
 data: {packFolder: adventurersguides, culture: nordheimnclt}
 ---
+
+> By the fourth horn the benches were loud, and the young man at the end of the near bench was loudest.
+>
+> He stood on the bench with his cup in the air. The hall had come to hear a skald, but it was listening to him. "Before the ice is out of the fjord," he said, "I will bring back a whale's tooth for every cup in this hall!"
+>
+> The hall roared. Somebody shouted that there were forty cups at least, and the young man shouted back that he could count.
+>
+> Then the skald set down his own cup. He was a lean man who had been sitting so still that half the hall had forgotten him. He stood and said the sentence back in a flat voice, the same words in the same order, and ended it with "for every cup in this hall." Nobody had asked him to.
+>
+> The laughter went out bench by bench, starting at the far end. The young man's mother looked into the flames.
+>
+> "I was drunk," the young man said.
+>
+> "You were," said an old woman by the lamp. She did not say it unkindly.
+>
+> He looked down at his cup. His sister took it from him, filled it and gave it back, and he drank it standing.
+>
+> At the high seat the host said nothing. He took a knife from his belt and cut a notch in the edge of the table, among the older ones. Then the skald sat, and the hall began, quietly, to eat again.
+
+_From [[lore-nordheimnclt|The Nordheimn]], [[lore-kinhalcrdt|Kin and Hall Credit]] and [[affiliation-skaldscrcl|The Skalds' Circle]]._
+
+You come to the Nordlands by sea, up the fjord to Knalthstead, in the first hours after sunrise.
 
 > The sun has been up for hours when your ship rounds the last headland, though by any southern reckoning it is barely morning. The fjord runs inland between walls of gray granite streaked with meltwater, so still that each oar-stroke leaves a ring on it, and the wind off the snowfields stings your ears and tastes of iron. Then the water widens and [[place-knalthstead|Knalthstead]] stands on its slope: a long timber rampart, turf roofs smoking behind it, and above them the king's hall, its gable-ends carved and tarred black. On the strand below, longships that wintered under cover are being run back into the water on rollers, and the crews hauling them sing to keep the pull together.
 >
