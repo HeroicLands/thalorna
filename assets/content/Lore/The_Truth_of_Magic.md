@@ -7,9 +7,7 @@ tags: [arcane, metaphysics, gm]
 data: {packFolder: settinglore}
 ---
 
-:::secret
 For evidence and optional campaign readings, the [[doc-thlgmdesk|Thalorna Game Master Portal]] leads to the Mysteries toolkit.
-:::
 
 This note sets out one reading of what magic is, beside the accounts the traditions give of themselves. It is a worked reading, not the setting's answer. The evidence it starts from belongs to the setting and can be met at the table; the explanation belongs to the campaign, and the Game Master takes it, takes a tradition's own account instead, or leaves the question open. The choice is laid out in the GM notes at the end of this note.
 

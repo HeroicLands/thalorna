@@ -7,9 +7,7 @@ tags: [religion, theology, metaphysics, gm]
 data: {packFolder: settinglore}
 ---
 
-:::secret
 For evidence and optional campaign readings, the [[doc-thlgmdesk|Thalorna Game Master Portal]] leads to the Mysteries toolkit.
-:::
 
 ## Religion and Gods Are Not the Same Thing
 

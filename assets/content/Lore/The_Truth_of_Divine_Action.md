@@ -9,9 +9,7 @@ data: {packFolder: settinglore}
 # terran_analog: demi-divine figures are comparable to Beowulf or Gilgamesh in real-world myth; transitional campaigns match the shape of many great fantasy stories in real-world literature.
 ---
 
-:::secret
 For evidence and optional campaign readings, the [[doc-thlgmdesk|Thalorna Game Master Portal]] leads to the Mysteries toolkit.
-:::
 
 > **GM-only document.** This file describes how the gods of [[place-worldthlrn|Thalorna]] engage with the material world (through what mechanisms, under what constraints, with what limitations) given the non-intervention principle established in [[doc-godsrelign|Gods and Religion]]. Where that document focuses on what religions are and how they function, this document focuses on the divine layer itself: the politics, agents, and structural constraints that shape what the gods can and cannot do. The document assumes familiarity with [[doc-magictruth|Magic Truth]] and [[doc-godsrelign|Gods and Religion]]; the cosmology established there is presupposed throughout.
 
