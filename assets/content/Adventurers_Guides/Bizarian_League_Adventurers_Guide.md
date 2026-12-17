@@ -26,7 +26,7 @@ data: {packFolder: adventurersguides, culture: byzarianclt}
 >
 > At the door the buyer asked whether the seller would carry his spring silk. The seller said he would, on the same terms.
 
-From [[lore-byzarianclt|the Bizarians]] and [[affiliation-byzarianlg|the Bizarian League]].
+From [[lore-byzarianclt|Bizarian]]{lang="biza"} custom and [[affiliation-byzarianlg|the Bizarian League]].
 
 **The merchants still had a day.** That's why they could ask an arbitrator to reset the delivery date. The buyer has one more stop to make before sunset. He promised the silk to a third house, and he needs that house to agree to a new date too. Once the deadline passes, the debt stands.
 
@@ -77,7 +77,7 @@ Work and pay
 : Herders supply wool and hides. Mining towns sell iron, copper and silver. Caravans bring silk, spices and incense. The five cities strike their own coins and keep accounts in [[lore-vylrncrncy|Vilérian Currency]].
 
 Speech and worship
-: Traders write the [[skill-byzarnlng|Bizarian Language]] in [[skill-helnkscrpt|Helónika]]{lang="helo"}. Monks of the [[affiliation-eastrnrite|Eastern Rite]] keep the civic festivals. Temples of [[affiliation-ashanpnthn|the Twelve of the Flame]] serve many families on the caravan roads.
+: Traders write [[skill-byzarnlng|Bizarian]]{lang="biza"} in [[skill-helnkscrpt|Helónika]]{lang="helo"}. Monks of the [[affiliation-eastrnrite|Eastern Rite]] keep the civic festivals. Temples of [[affiliation-ashanpnthn|the Twelve of the Flame]] serve many families on the caravan roads.
 
 The year
 : [[lore-helladcal|101 of the Free Cities]], or 640 AF.
@@ -94,9 +94,9 @@ Suppose your father has saved a place for you in the family counting house. Do y
 
 On the plateau the seasons decide when a family moves its sheep. [[being-smrnorenkt|Samarina Oreinikot]]{lang="biza"} raises fine wool there under her own name. A winter loss can leave a herder short of the weight promised to a buyer. A buyer on the coast may already have sold that wool to a shipper.
 
-Upland families resent being talked down to by the towns that buy their wool. The ports depend on the uplands for clothes and food. On the coast, families of several peoples have married into one another for generations. In the caravan towns, [[lore-dunhariclt|Dunhari]] and Khazrini merchants keep their own speech, faiths and laws in their quarters.
+Upland families resent being talked down to by the towns that buy their wool. The ports depend on the uplands for clothes and food. On the coast, families of several peoples have married into one another for generations. In the caravan towns, [[lore-dunhariclt|dunhari]]{lang="dunh"} and Khazrini merchants keep their own speech, faiths and laws in their quarters.
 
-That difference matters when a sale goes wrong. In [Karvashion]{lang="biza"} a Dunhari merchant and a local house dispute a sale. The merchant's quarter claims the right to hear the case. The house wants the city's court.
+That difference matters when a sale goes wrong. In [Karvashion]{lang="biza"} a [dunhari]{lang="dunh"} merchant and a local house dispute a sale. The merchant's quarter claims the right to hear the case. The house wants the city's court.
 
 ## How to settle a quarrel
 
@@ -132,7 +132,7 @@ A caravanserai is a fortified inn with room for merchants, drivers and animals. 
 
 **Introductions.** Give your trade, then your master or guild. If you're traveling without a guild, name the captain, company or house you answer to. A given name comes before a house name. Use the office if you're unsure how to address an official. See the [[doc-titlelexcn|Title Lexicon]].
 
-A house name ends in a sharp consonant. The ending names a trade ([-ákit]{lang="biza"}), a place ([-íkot]{lang="biza"}), a forebear ([-ídek]{lang="biza"}) or an eastern founder ([-zát]{lang="biza"}). Say [Karvashion]{lang="biza"} (kahr-vah-SHEE-ohn) and [Órashion]{lang="biza"} (OH-rah-shee-ohn). See [[doc-prnncthlrn|Pronouncing Thalorna]].
+Most house names end in a sharp consonant. The last four letters of [Lofikot]{lang="biza"} point to a place, those of [Stesidek]{lang="biza"} to a forebear. Other endings name a trade or an eastern founder. A few houses keep the founder's own name unchanged. Say [Karvashion]{lang="biza"} (kahr-vah-SHEE-ohn) and [Órashion]{lang="biza"} (OH-rah-shee-ohn). See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 ### What a day's pay buys {#prices}
 
@@ -148,7 +148,7 @@ Eight silver Bits make an [Ardin]{lang="vyl"}. A common meal can take a day's pa
 
 **At the border.** Allow for the League's toll and the imperial tariff. Keep the load and its paperwork together. For a disputed measure, coin or quality, ask for the Warden of the Weights. Drawing a map of a League fortification without guild oversight is treason.
 
-## The Road Through [Bizaria]{lang="biza"}
+## The Road Through [Bizaria]{lang="biza"} {#the-road-through-bizaria}
 
 From the sea the land rises to a plateau and then to mountains. Goods from the east travel the other way.
 
@@ -162,11 +162,11 @@ From the sea the land rises to a plateau and then to mountains. Goods from the e
 
 The five cities pay together to guard three frontier districts called marches. Each city sends conscripts. The League council appoints the lords of the northern and eastern frontiers.
 
-**East.** The [[place-eastrnmrch|Eastern March]] descends from [Argirteikhos]{lang="biza"} toward the [[place-khzryndsrtrgn|Khazrin]]{lang="khaz"} Desert. Snow closes the passes from late autumn to spring. Raiders threaten supply wagons. Keep to the paved pass road with forts a day's march apart. Refill at the foothill springs before leaving for the oases. The monks of the [[place-eastgatehse|House of the East Gate]] keep the crossing records and speak with the peoples beyond.
+**East.** The [[place-eastrnmrch|Eastern March]] descends from [Argirteikhos]{lang="biza"} toward the [[place-khzryndsrtrgn|Khazrin Desert]]. Snow closes the passes from late autumn to spring. Raiders threaten supply wagons. Keep to the paved pass road with forts a day's march apart. Refill at the foothill springs before leaving for the oases. The monks of the [[place-eastgatehse|House of the East Gate]] keep the crossing records and speak with the peoples beyond.
 
 **North.** From [Krusteikhos]{lang="biza"} follow the grain wagons through the [[place-northrnmrch|Northern March]] toward [[place-velanthrgn|Velanthia]]{lang="velt"}. Wagons come south from late summer until snow closes the pass. For horses, take the drove road farther east.
 
-**South.** Village councils hold the [[place-southrnmrch|Southern March]] in common. From [Karvashion]{lang="biza"} follow the wells and customs posts toward [[place-dunharargn|Dunhara]]{lang="dunh"}. Beyond the border of the Kingdom of [[affiliation-kngdmmrdd|Amradad]]{lang="dunh"}, drovers reach [[place-shorvakhend|Shorvakhend]]{lang="dunh"} in an hour on horseback.
+**South.** Village councils hold the [[place-southrnmrch|Southern March]] in common. From [Karvashion]{lang="biza"} follow the wells and customs posts toward [[place-dunharargn|dunhara]]{lang="dunh"}. Beyond the border of the Kingdom of [[affiliation-kngdmmrdd|amradad]]{lang="dunh"}, drovers reach [[place-shorvakhend|shorvakhend]]{lang="dunh"} in an hour on horseback.
 
 ## Glossary {#glossary}
 
@@ -178,7 +178,7 @@ An [Ardin]{lang="vyl"} is silver, a **Bit** cut silver and a [Solden]{lang="vyl"
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-byzarianclt' AND common
 ```
 
-Look up [[lore-byzarianclt#glossary|Bizarian offices]], [[lore-vylarianclt#glossary|Vilérian money words]] or the [[skill-byzarnlng#dictionary|Bizarian dictionary]].
+Look up [[lore-byzarianclt#glossary|the offices of the League]], [[lore-vylarianclt#glossary|Vilérian money words]] or the [[skill-byzarnlng#dictionary|Bizarian]]{lang="biza"} dictionary.
 
 ## Read On {#read-on}
 

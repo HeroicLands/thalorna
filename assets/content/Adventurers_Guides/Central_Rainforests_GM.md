@@ -12,15 +12,15 @@ data: {packFolder: adventurersguides, culture: bikoclt}
 
 ## First session on the Old River {#first-session}
 
-At [[place-liholacamp|Lihola Camp]], [[being-kobolulihola|Kobolu Lihola]] needs two paddlers to take ivory to [[place-morolalanding|Morola Landing]]. The fish run keeps the Lihola at home. Kobolu needs the return load of iron to supply the camp for the year.
+At [[place-liholacamp|lihola]]{lang="ekpe"} Camp, [[being-kobolulihola|kobolu lihola]]{lang="ekpe"} needs two paddlers to take ivory to [[place-morolalanding|morola]]{lang="ekpe"} Landing. The fish run keeps the [lihola]{lang="ekpe"} at home. [kobolu]{lang="ekpe"} needs the return load of iron to supply the camp for the year.
 
-Ask who knows Kobolu or has traded at the gorge. Let the paddlers bargain over the return date and decide what to keep for gifts. At the first falls, the porters weigh the load. Ask the party what share it offers. Word of the payment travels ahead to the next landing. Even a crew that loses its load in the white water owes the carry.
+Ask who knows [kobolu]{lang="ekpe"} or has traded at the gorge. Let the paddlers bargain over the return date and decide what to keep for gifts. At the first falls, the porters weigh the load. Ask the party what share it offers. Word of the payment travels ahead to the next landing. Even a crew that loses its load in the white water owes the carry.
 
 ## Crossing the forest {#crossing-the-forest}
 
 Use [[doc-rainforestadvguide#crossing-the-forest|the stages of the Old River]] in either direction. A downstream stage takes one or two days. Allow two to four upstream. A local guide covers one reach. Ask through the trade-keeper and pay half the fee in goods at the landing, half on return. The guide sets the return date and owes the party nothing beyond it.
 
-The Kirola and Morola expect a larger gift on the way out. With a Luwando host the gift is voluntary on the fourth day. A refusal ends the exchange on that stage until someone asks the party a question it can answer.
+The [kirola]{lang="ekpe"} and [morola]{lang="ekpe"} expect a larger gift on the way out. With a [luwando]{lang="ekpe"} host the gift is voluntary on the fourth day. A refusal ends the exchange on that stage until someone asks the party a question it can answer.
 
 ### Exposure
 
@@ -51,10 +51,10 @@ Roll a d10 for each stage in either direction. Roll again for each night ashore.
 
 ## Adventures {#adventures}
 
-**Court.** In [[scenario-trbtlpdkng|The Unseen King of the Spotted Court]], a gift caravan takes on porters a day short of [[place-lpdkngcrt|The Leopard King's Court]]. [[being-dagbekpalula|Dagbe Kpalula]] tests visitors with small questions. [[being-ndokokpalula|Ndoko Kpalula]] asks what they saw on the lower terrace.
+**Court.** In [[scenario-trbtlpdkng|The Unseen King of the Spotted Court]], a gift caravan takes on porters a day short of [[place-lpdkngcrt|The Leopard King's Court]]. [[being-dagbekpalula|dagbe kpalula]]{lang="ekpe"} tests visitors with small questions. [[being-ndokokpalula|ndoko kpalula]]{lang="ekpe"} asks what they saw on the lower terrace.
 
-**Flooded temple.** A salvage crew sends a woman ashore with iron to buy a guide. [[being-siniluwala|Sini Luwala]] wants her turned away without a fight. In [[scenario-whlsdrwnzgrt|Hands That Never Stop Turning]], withered hands turn bronze prayer wheels as the water rises.
+**Flooded temple.** A salvage crew sends a woman ashore with iron to buy a guide. [[being-siniluwala|sini luwala]]{lang="ekpe"} wants her turned away without a fight. In [[scenario-whlsdrwnzgrt|Hands That Never Stop Turning]], withered hands turn bronze prayer wheels as the water rises.
 
-**Interior.** Begin [[scenario-hshcrclslnt|The Hush at the Heart of the Wood]] at the rim of [[place-slntclrng|The Silent Clearing]]. For the wider consequences of changing river levels see [[doc-zumeleshgm|Where the Zumelesh Rises (GM)]].
+**Interior.** Begin [[scenario-hshcrclslnt|The Hush at the Heart of the Wood]] at the rim of [[place-slntclrng|The Silent Clearing]]. For the wider consequences of changing river levels see Where the [[doc-zumeleshgm|zumelesh]]{lang="khel"} Rises (GM).
 
-**At the edges.** [[being-danokirola|Dano Kirola]] needs a messenger for a headman whose cattle are on the forest edge. [[being-sepobalola|Sepo Balola]] needs a rider to learn why iron from the Sengala post is late.
+**At the edges.** [[being-danokirola|dano kirola]]{lang="ekpe"} needs a messenger for a headman whose cattle are on the forest edge. [[being-sepobalola|sepo balola]]{lang="ekpe"} needs a rider to learn why iron from the [sengala]{lang="nyal"} post is late.

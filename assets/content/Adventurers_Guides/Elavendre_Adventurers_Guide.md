@@ -18,17 +18,31 @@ data: {packFolder: adventurersguides, culture: elavendriclt}
 >
 > A man stepped out from behind the first trunk, a Warden in lichen-brown with a staff held across his body. He did not speak. The staff was answer enough.
 >
-> She stopped an arm's length from it. She put her fingers to the strings and sang the line of the House of Hálvireth, name by name, back to the old blood. Her voice was low, and it carried across the grass to the riders. It took a long time. The captain's horse shifted and was quieted. Wind moved in the beech leaves in time with the harp.
+> She stopped an arm's length from it. She put her fingers to the strings and sang the line of the House of [Hálvireth]{lang="elav"}, name by name, back to the old blood. Her voice was low, and it carried across the grass to the riders. It took a long time. The captain's horse shifted and was quieted. Wind moved in the beech leaves in time with the harp.
 >
 > When she reached the last name the Warden lowered the staff a hand's breadth. "Sung well," he said.
 >
 > She bowed. She turned and walked back across the cropped grass, and the riders made room for her. Behind her the Warden stayed at the edge of the trees until the last of the light was gone.
 
-_From [[affiliation-kngdmlvndr|Élavendre]], [[affiliation-alndnwrdns|the Áelendan Wardens]], [[lore-treelinelay|The Lay of the Tree Line]] and [[lore-hlvrthline|The Line of the House of Hálvireth]]._
+From [[affiliation-kngdmlvndr|Élavendre]]{lang="elav"}, the [[affiliation-alndnwrdns|áelendan]]{lang="aele"} Wardens, and [[lore-treelinelay|The Lay of the Tree Line]].
 
-The Warden praised the song. **He never invited the bard across.** In the [[affiliation-kngdmlvndr|Kingdom of Élavendre]], the queen's authority ends at the tree line. Even a house that traces its descent to the [[lore-aelendnppl|Áelendan]], the peoples of the high country, needs their leave to enter.
+The Warden praised the song. **He never invited the bard across.** In the Kingdom of [[affiliation-kngdmlvndr|Élavendre]]{lang="elav"}, the queen's authority ends at the tree line. Even a house that traces its descent to the [[lore-aelendnppl|áelendan]]{lang="aele"}, the peoples of the high country, needs their leave to enter.
 
-Listen for Lothel's name in the song. The house of Orethan raised him. He owed the family [[affiliation-hsehalvireth#present|a foster child in return]]. The song says Orethan's line ran out before he paid. A debt of honor can outlive the person who made the promise. If you belong to the [[affiliation-hsehalvireth|House of Hálvireth]], that debt is part of your inheritance.
+: A debt in the family line
+
+In [[lore-hlvrthline|the song of his house]], the bard names the parents of [Lothel]{.name data-type="being/npc" lang="elav"} and the family that raised him.
+
+::: {.verse form=sirnerne work=debt lang=en}
+[Lothel]{lang="elav"}, fostered in the house of [Orethan]{.name data-type="affiliation/lineage" lang="elav"}, who owed [Orethan]{lang="elav"} a fosterling, and [Orethan]{lang="elav"}'s line ran out before it was paid; the debt is the line's, and owed; child of [Méreval]{.name data-type="being/npc" lang="elav"} and of [Sírtala]{lang="elav"}./
+[Méreval]{lang="elav"}, a trader on the river, who married [Sírtala]{lang="elav"}.
+:::
+
+::: {.verse form=sirnerne work=debt lang=elav}
+Lothel, íthathen Orethan gene, mólthathen gene gyerth Orethan uk íthakenlon, reik dúlkathen al kenrison Orethan thren déisnathen gene, al molthon dárkathen al sírnerne, reik mólthathen gene, kenlon threl Méreval reik threl Sírtala./
+Méreval, uk geirdand rith al lántheve, thálmathen gene Sírtala.
+:::
+
+A debt of honor can outlive the person who made the promise. If you belong to the House of [[affiliation-hsehalvireth|Hálvireth]]{lang="elav"}, that debt is part of your inheritance. You owe [[affiliation-hsehalvireth#present|a foster child in return]], and the song says there is nobody left to receive one.
 
 At the autumn fair a song can count as evidence. A bard can sing the line within hearing of families who remember the same ancestors differently. As a guest, listen for the moment the song changes languages.
 
@@ -48,27 +62,27 @@ See [[lore-elavendriclt#the-line-at-every-age|growing up in a house]] and [[skil
 ## At a Glance {#at-a-glance}
 
 Where
-: The [[place-elavendre|Élavendre Region]] lies on the western coast of [[place-ankrscntnnt|Ankaris]]. About two million people live in the region. Farms line the river basins below the wooded mountains.
+: The [[place-elavendre|Élavendre]]{lang="elav"} Region lies on the western coast of [[place-ankrscntnnt|Ankaris]]. About two million people live in the region. Farms line the river basins below the wooded mountains.
 
 Who rules
-: Queen [[being-aurenthekir|Áurenthe Kírethel]] rules the towns, farmland and coast. The [[affiliation-groveconcl|Grove Council]] speaks for rural custom. The [[affiliation-alndnwrdns|Áelendan Wardens]] guard the sacred groves, deep forest and mountain interior.
+: Queen [[being-aurenthekir|Áurenthe Kírethel]]{lang="elav"} rules the towns, farmland and coast. The [[affiliation-groveconcl|Grove Council]] speaks for rural custom. The [[affiliation-alndnwrdns|áelendan]]{lang="aele"} Wardens guard the sacred groves, deep forest and mountain interior.
 
 Where to start
-: [[place-beravel|Péravel]] for a patron, [[place-liranel|Liranel]] for a forest guide and [[place-elanmere|Elanmere]] for trade with the high country.
+: [[place-beravel|Péravel]]{lang="elav"} for a patron, [[place-liranel|Liranel]]{lang="elav"} for a forest guide and [[place-elanmere|Elanmere]]{lang="elav"} for trade with the high country.
 
 Work and pay
 : Barges carry hill wool to the city. Glassworkers, weavers and instrument makers trade there. Carry [[lore-vylrncrncy|Vilérian Currency]].
 
 Speech and worship
-: Clerks write [[skill-elvndrlng|Élavendri]] in [[skill-semrnscrpt|Semaron]]. Many families honor [[lore-lusiniadty|Lusinia]] and [[lore-zunelasdty|Zunelas]] among the gods of the [[affiliation-arldnpnthn|Aureldian Pantheon]]. They also keep the customs of the local grove.
+: Clerks write [[skill-elvndrlng|Élavendri]]{lang="elav"} in [[skill-semrnscrpt|Semaron]]{lang="vyl"}. Many families honor [[lore-lusiniadty|Lusinia]]{lang="elav"} and [[lore-zunelasdty|Zunelas]]{lang="vyl"} among the gods of the [[affiliation-arldnpnthn|Aureldian Pantheon]]. They also keep the customs of the local grove.
 
 ## Whose names get sung?
 
 The [[affiliation-bardicolgs|Bardic Colleges]] keep the genealogies of the great houses. A house pays for proof of its descent. A student learns to perform the line and to speak on a patron's behalf. A bard of standing can do enough harm with a satire for the law to count it as a weapon.
 
-[[being-kelviraaulir|Kélvira Áulirnde]] sings for Hálvireth. Her house traces its line to a highland woman who came down to the basin and married a river trader. The highland families at the fair keep a different account. So far nobody has stood up to dispute the recital.
+[[being-kelviraaulir|Kélvira Áulirnde]]{lang="elav"} sings for [Hálvireth]{lang="elav"}. Her house traces its line to a highland woman who came down to the basin and married a river trader. The highland families at the fair keep a different account. So far nobody has stood up to dispute the recital.
 
-A family that can't pay the Colleges has other ways to keep its names alive. [[being-ylthklmrth|Jalith Kálmereth]] grew up among performers in Liranel. She travels with ballads of ordinary people whose lives lie outside the great genealogies. At home a family can plant a tree for one of its dead and sing a lament at the cairn.
+A family that can't pay the Colleges has other ways to keep its names alive. [[being-ylthklmrth|Jalith Kálmereth]]{lang="elav"} grew up among performers in [Liranel]{lang="elav"}. She travels with ballads of ordinary people whose lives lie outside the great genealogies. At home a family can plant a tree for one of its dead and sing a lament at the cairn.
 
 On the inner coast, spinners tell [[lore-longthread|The Long Thread]] in turns as they work through the long evenings. It's the story of a spinner who made a bargain with a place in the woods. Along that coast people leave an unoffered name alone.
 
@@ -78,40 +92,40 @@ In a village, ask the healer about the grove. A **hedge-affiliate** is a healer,
 
 A noble family with money can employ tutors or send children to the Order's schools. A house of smaller means can turn to a bard or a grove-elder. For a child who wants to study magic from books, reading is the first hurdle. Most families rely on a scribe.
 
-The [[affiliation-ordoarcanis|Thordimalon]], also called the Arcane Order, holds the [[affiliation-univperavel|University of Péravel]]. It's the largest [[affiliation-panepistmm|Epistémion]] campus outside the [[affiliation-vylarinmpr|Vilérian Empire]]. The rector, [[being-thorenveldar|Thoren Véldarin]], receives formal petitions. The University teaches noble children, licenses the book trade and equips expeditions. Even Prince [[being-ielaraskir|Yélaras Kírethel]] studied there.
+The [[affiliation-ordoarcanis|Thordimalon]]{lang="vyl"}, also called the Arcane Order, holds the University of [[affiliation-univperavel|Péravel]]{lang="elav"}. It's the largest [[affiliation-panepistmm|Epistémion]]{lang="helo"} campus outside the [[affiliation-vylarinmpr|Vilérian Empire]]. The rector, [[being-thorenveldar|Thoren Véldarin]]{lang="elav"}, receives formal petitions. The University teaches noble children, licenses the book trade and equips expeditions. Even Prince [[being-ielaraskir|Yélaras Kírethel]]{lang="elav"} studied there.
 
-At Elanmere the [[affiliation-clgwoodsng|College of the Wood-Song]] teaches the magic of voice and story. In the thaw its older bards go uphill to hear what the Áelendan choose to sing.
+At [Elanmere]{lang="elav"} the [[affiliation-clgwoodsng|College of the Wood-Song]] teaches the magic of voice and story. In the thaw its older bards go uphill to hear what the [áelendan]{lang="aele"} choose to sing.
 
 ## Before You Go {#before-you-go}
 
-**A name in daylight.** Offer your public name, the sun name. Keep a shadow name for intimates at night. Use what your host offers and let a question about another name drop. Put an office before a personal name, as in "Rector Thoren." See the [[doc-titlelexcn|Title Lexicon]].
+**A name in daylight.** Offer your public name, the sun name. Keep a shadow name for intimates at night. Use what your host offers and let a question about another name drop. Put an office before a personal name, as in "Rector [Thoren]{lang="elav"}." See the [[doc-titlelexcn|Title Lexicon]].
 
-| Occasion         | Say                     | Meaning                       |
-| ---------------- | ----------------------- | ----------------------------- |
-| Formal greeting  | _Shalor en kir a thel_  | Welcome, friend of the light. |
-| Giving thanks    | _Leignathen munde tose_ | Thank you.                    |
-| Answering thanks | _Nond molthon_          | No debt of honor.             |
-| Parting          | _Reida rith tose_       | Peace in you.                 |
+| Occasion         | Say                                  | Meaning                       |
+| ---------------- | ------------------------------------ | ----------------------------- |
+| Formal greeting  | [Shalor en kir a thel]{lang="elav"}  | Welcome, friend of the light. |
+| Giving thanks    | [Leignathen munde tose]{lang="elav"} | Thank you.                    |
+| Answering thanks | [Nond molthon]{lang="elav"}          | No debt of honor.             |
+| Parting          | [Reida rith tose]{lang="elav"}       | Peace in you.                 |
 
-Say Péravel _PEH-rah-vehl_ and Liranel _lee-RAH-nehl_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+Say [Péravel]{lang="elav"} (PEH-rah-vehl) and [Liranel]{lang="elav"} (lee-RAH-nehl). See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 **Waiting for an answer.** Prophecy has a place in everyday decisions. A family may leave a date open while it considers a remembered line. Pressing for a firm answer is rude. Ask what needs to happen before you can agree on a day.
 
-**Supper and shelter.** A guest has a claim to a place at the fire. A family in need turns first to its house, then to the manor, temple or grove. A common inn meal costs 4–8 silver Bits, about a day's pay for common labor. A bed costs 8–16 Bits. Eight Bits make a silver Ardin. A gold Solden is worth 160 Ardin.
+**Supper and shelter.** A guest has a claim to a place at the fire. A family in need turns first to its house, then to the manor, temple or grove. A common inn meal costs 4–8 silver Bits, about a day's pay for common labor. A bed costs 8–16 Bits. Eight Bits make a silver [Ardin]{lang="vyl"}. A gold [Solden]{lang="vyl"} is worth 160 [Ardin]{lang="vyl"}.
 
 **At the tree line.** A royal letter has no force beyond the crown's boundary. The Wardens warn a trespasser once and escort them out. Turn back. If you return, a royal magistrate won't hear your complaint. Listen to [[lore-treelinelay|The Lay of the Tree Line]], sung before the monarch swears to keep that boundary.
 
 ## Where to Go
 
-**Up the river.** Péravel stands fifteen miles up [[place-beravriver|The Berav]], where the tide stops. Seek teachers in the houses the Colleges, Council and highlanders keep in the capital. For glasswork or an instrument, visit the workshops along the river.
+**Up the river.** [Péravel]{lang="elav"} stands fifteen miles up The [[place-beravriver|Berav]]{lang="elav"}, where the tide stops. Seek teachers in the houses the Colleges, Council and highlanders keep in the capital. For glasswork or an instrument, visit the workshops along the river.
 
-**For timber.** In [[place-lirve|Lirve]], Liranel's forest court issues cutting licenses. Ask [[being-lenirasrdln|Lénira Sérdalnde]] about a licensed expedition to the margins. Some guides take visitors to places where a traveler can cross into fae country. Ask exactly where your guide stops. Paths shift between visits and lights appear among the trees. The [[lore-faecourts|Fae Courts]] are said to receive only those they summon.
+**For timber.** In [[place-lirve|Lirve]]{lang="elav"}, [Liranel]{lang="elav"}'s forest court issues cutting licenses. Ask [[being-lenirasrdln|Lénira Sérdalnde]]{lang="elav"} about a licensed expedition to the margins. Some guides take visitors to places where a traveler can cross into fae country. Ask exactly where your guide stops. Paths shift between visits and lights appear among the trees. The [[lore-faecourts|Fae Courts]] are said to receive only those they summon.
 
-**For the autumn fair.** Merchants from Péravel travel a week to Elanmere at the foot of [[place-sorvanda|Sórvanda]]. Highland families camp on the lake shore for a fortnight. Go outside the walls to buy mountain cheese, hides, wool and herbs. If you hire a boat, ask where a net can go down. The boatmen believe something lives in the deep water.
+**For the autumn fair.** Merchants from [Péravel]{lang="elav"} travel a week to [Elanmere]{lang="elav"} at the foot of [[place-sorvanda|Sórvanda]]{lang="elav"}. Highland families camp on the lake shore for a fortnight. Go outside the walls to buy mountain cheese, hides, wool and herbs. If you hire a boat, ask where a net can go down. The boatmen believe something lives in the deep water.
 
 On the first night the singers give [[lore-roadsendlmnt|The Lament at the Road's End]]. The crowd sings back the names of the diggers who never came down from [[place-kngscut|the King's Cut]].
 
-**For the eastern hills.** At [[place-valdun|Valdun]] the levy of [[place-auldalon|Áuldalon]] gathers against [[lore-varokhiclt|Varokhi]] and [[lore-grukarfolk|Grukar Folk]] raiders. At a drove fair ask to hear [[lore-cohortpath|The Path the Cohort Took]]. In old hill households a guest goes first through the door.
+**For the eastern hills.** At [[place-valdun|Valdun]]{lang="elav"} the levy of [[place-auldalon|Áuldalon]]{lang="elav"} gathers against [[lore-varokhiclt|Varokhi]]{lang="varo"} and [[lore-grukarfolk|Grukar]]{lang="varo"} Folk raiders. At a drove fair ask to hear [[lore-cohortpath|The Path the Cohort Took]]. In old hill households a guest goes first through the door.
 
 ## Glossary {#glossary}
 
@@ -121,7 +135,7 @@ A **line** is the descent a house can recite. A **proof** is the Colleges' accou
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-elavendriclt' AND common
 ```
 
-See the [[lore-elavendriclt#glossary|full cultural glossary]], [[lore-vylarianclt#glossary|Vilérian coin names]] and [[skill-elvndrlng#lexicon|Élavendri Lexicon]].
+See the [[lore-elavendriclt#glossary|full cultural glossary]], [[lore-vylarianclt#glossary|Vilérian coin names]] and [[skill-elvndrlng#lexicon|Élavendri]]{lang="elav"} Lexicon.
 
 ## Read On {#read-on}
 
@@ -129,20 +143,20 @@ Can I train as a bard?
 : Start with [[affiliation-bardicolgs#what-it-controls|what the Colleges teach]] and [[lore-harproomqs|The Questions of the Harp-Room]].
 
 Who lives beyond the tree line?
-: Meet [[affiliation-aelndntrbs|the Áelendan Tribes]] and the [[lore-flksenali|Senali]]. Read [[lore-sorvandaclose|The Sórvanda Closing]] and visit [[place-eshalshldg|Ésalosa Lodge]].
+: Meet the [[affiliation-aelndntrbs|áelendan]]{lang="aele"} Tribes and the [[lore-flksenali|senali]]{lang="sina"}. Read The [[lore-sorvandaclose|Sórvanda]]{lang="elav"} Closing and visit [[place-eshalshldg|ésalosa]]{lang="aele"} Lodge.
 
 Where do the worlds meet?
-: Look up [[lore-aralwen|Araelwen]], [[place-silvrfrsts|the Silver Forests]] and [[place-elavendre#magic|magic in the region]].
+: Look up [[lore-aralwen|Araelwen]]{lang="elav"}, [[place-silvrfrsts|the Silver Forests]] and [[place-elavendre#magic|magic in the region]].
 
-**For the Game Master** · [[doc-elavendregm|Élavendre (GM)]]
+**For the Game Master** · [[doc-elavendregm|Élavendre]]{lang="elav"} (GM)
 
-## Everything in Élavendre {#everything-in-elavendre}
+## Everything in [Élavendre]{lang="elav"} {#everything-in-elavendre}
 
 Go to [polities](#elavendre-polities) · [cultures and peoples](#elavendre-cultures) · [regions](#elavendre-regions) · [cities and towns](#elavendre-towns) · [villages and hamlets](#elavendre-villages) · [sites, features and routes](#elavendre-sites) · [associations and houses](#elavendre-associations) · [people](#elavendre-people).
 
 ### Polities {#elavendre-polities}
 
-Élavendre is a kingdom. The Áelendan Tribes and the Senali enclaves are separate polities. The councils, garrison, militia, beacon families and watch that serve the crown are listed last.
+[Élavendre]{lang="elav"} is a kingdom. The [áelendan]{lang="aele"} Tribes and the [senali]{lang="sina"} enclaves are separate polities. The councils, garrison, militia, beacon families and watch that serve the crown are listed last.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (

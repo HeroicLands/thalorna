@@ -18,13 +18,13 @@ Use [[lore-byzarianclt#arbitration-instead-of-feud|the rules of arbitration]]. L
 
 ## Who pays for the southern road?
 
-The masters of [[affiliation-karvashion|Karvashion]]{lang="biza"} pay tolls to the village councils of the [[place-southrnmrch|Southern March]] and gifts to [[being-vaskan|Vaskan]]{lang="biza"}. The town needs a safe road and clean wells. [Vaskan]{lang="biza"} needs the town's grain, coin and market for wool.
+The masters of [[affiliation-karvashion|Karvashion]]{lang="biza"} pay tolls to the village councils of the [[place-southrnmrch|Southern March]] and gifts to [[being-vaskan|Vaskan]]{lang="biza"}. The town needs a safe road and clean wells. The lord needs the town's grain, coin and market for wool.
 
 For a campaign about the road, give both sides a reason to keep the League council from examining the division of revenue. Hire the party to audit the road or carry the gifts. Let them decide which payments they report to the council.
 
 ## Other adventures {#adventures}
 
-**Frontier diplomacy.** In [[scenario-trcecmpsmrch|The Truce Camps of the March]], the League has given steppe riders a winter truce. During the first spring storm, [[affiliation-grnrtrb|Gorenur]]{lang="sovi"} raiders drive the March's herd through the [[affiliation-bjlrtrb|Bujalur]]{lang="sovi"} camps. Before the thaw the League needs to know whether the [Bujalur]{lang="sovi"} have joined a new alliance.
+**Frontier diplomacy.** In [[scenario-trcecmpsmrch|The Truce Camps of the March]], the League has given steppe riders a winter truce. During the first spring storm, [[affiliation-grnrtrb|gorenur]]{lang="sovi"} raiders drive the March's herd through the [[affiliation-bjlrtrb|bujalur]]{lang="sovi"} camps. Before the thaw the League needs to know whether the [bujalur]{lang="sovi"} have joined a new alliance.
 
 **A hearing under guard.** In [[scenario-wmnwlvsgtvrd|The Woman at the Wolves' Gate]], a herdswoman names the people of [[place-trianthion|Trianthion]]{lang="biza"} outside the company compound at [[place-veridon|Veridon]]{lang="biza"}. A League official has eight days to hear her.
 

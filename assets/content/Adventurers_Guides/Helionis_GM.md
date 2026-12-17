@@ -12,9 +12,9 @@ data: {packFolder: adventurersguides, culture: helioniteclt}
 
 ## First session on the coast {#first-session}
 
-Start with [[scenario-mptyhldkstrs|The Empty Hold]]. The last grain ship of the sailing year is three weeks late to [[place-kostaros2|Kostaros]]. In ten days the assembly votes on taking the contract from the house that owns the ship. Ask who needs the grain and who speaks for the house.
+Start with [[scenario-mptyhldkstrs|The Empty Hold]]. The last grain ship of the sailing year is three weeks late to [[place-kostaros2|Kostaros]]{lang="biza"}. In ten days the assembly votes on taking the contract from the house that owns the ship. Ask who needs the grain and who speaks for the house.
 
-Let the party decide whether to seek support in the assembly or travel to the quays of [[place-myrtillos|Mirtelos]]. Make the approaching vote clear before anyone leaves. A foreign resident needs a citizen to speak in the assembly.
+Let the party decide whether to seek support in the assembly or travel to the quays of [[place-myrtillos|Mirtelos]]{lang="helo"}. Make the approaching vote clear before anyone leaves. A foreign resident needs a citizen to speak in the assembly.
 
 ## Taking an argument over the pass
 
@@ -29,12 +29,12 @@ A ruling in one city carries no force in the next. Bring an opponent from one pu
 
 At [[place-gamessanct|The Sanctuary of the Games]], the herald chosen to proclaim the truce lies dead at the altar on opening morning. The arbiters must name the guilty before the Games close. Run [[scenario-gmssnsnctry|The Games Season at the Sanctuary]].
 
-At the [[place-thyrnelbrry|Library of Thirenae]] a codex vanishes before a witness can confirm a student's discovery. The common assembly hears the loss in seven days. The Order wants the library's collections of arcane theory closed. Run [[scenario-scndwtnsthrn|The Second Witness]].
+At the Library of [[place-thyrnelbrry|Thirenae]]{lang="helo"} a codex vanishes before a witness can confirm a student's discovery. The common assembly hears the loss in seven days. The Order wants the library's collections of arcane theory closed. Run [[scenario-scndwtnsthrn|The Second Witness]].
 
 For an argument about credit, a student of the [[affiliation-cllgofethcs|College of Ethics]] may have evidence that another college taught an Order theorem first.
 
 ## The war behind the schools
 
-In the war of 335–312 BF, the cities lost control of their own mages. Their workings poisoned the land and killed on a scale no army could match. The Republic broke them with the [Dragon Riders]{.name data-type="affiliation"}. For the terms behind the victory read [[lore-dragondead|the Dragon Dead at Theradon]] and [[lore-thebargain|the Bargain]]. Old battlefields and ruined seats of the mage-warlords remain in the hills.
+In the war of 335–312 BF, the cities lost control of their own mages. Their workings poisoned the land and killed on a scale no army could match. The Republic broke them with the [Dragon Riders]{.name data-type="affiliation"}. For the terms behind the victory read the Dragon Dead at [[lore-dragondead|Theradon]]{lang="helo"} and [[lore-thebargain|the Bargain]]. Old battlefields and ruined seats of the mage-warlords remain in the hills.
 
-Keep the distinction between teaching and practice local. In Thirenae and Theradon the Reader of the Line can rule on the particular act the party witnessed. See [[lore-heladconcordat|the Concordat of Theory]].
+Keep the distinction between teaching and practice local. In [Thirenae]{lang="helo"} and [Theradon]{lang="helo"} the Reader of the Line can rule on the particular act the party witnessed. See [[lore-heladconcordat|the Concordat of Theory]].

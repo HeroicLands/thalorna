@@ -28,48 +28,68 @@ data: {packFolder: adventurersguides, culture: kaliharanclt}
 >
 > "Tell them where the bird went."
 
-_From [[lore-kaliharanclt|Kaliharan household practice]] and the homeward flight of the [[being-dsksft|Dusk Swift]]._
+From [[lore-kaliharanclt|kaliharan]]{lang="kali"} household practice and the homeward flight of the [[being-dsksft|Dusk Swift]].
 
-A count like that can outlive both people who made it. At six or seven a Kaliharan child begins watching one small part of the world. The child remembers what changes there, tells the household and adds to the record for life. One day someone else will have to tell it all the way through.
+A count like that can outlive both people who made it. At six or seven a [kaliharan]{lang="kali"} child begins watching one small part of the world. The child remembers what changes there, tells the household and adds to the record for life. One day someone else will have to tell it all the way through.
 
 That habit matters on the quay too. A pilot knows how the water usually runs across a reef. A harbor warden can hold an entire cargo while a question about it goes unanswered. And if you're the merchant who asked the question, you may already have had an answer as exact as the girl's.
+
+: The first account
+
+At Dry-Turn, before a child of the interior gets an account to keep, the eldest recites [[lore-whatwasgiven|The Account of What Was Given]].
+
+::: {.verse form=account work=first lang=en}
+This is not my account./
+This is the first account. It is the island's./
+Every account on the island is held because this one is held./
+Sit where you can hear. Keep your hands still./
+When it is done you will be given your own.
+:::
+
+::: {.verse form=account work=first lang=kali}
+nu vaei sai silivaar ia ni./
+vaei sai silivaar thinal. vaei mi ia kalihara./
+vaarei manei silivaar lo ir kalihara miri vaarei manei silivaar sai./
+soruvei vi ir sirana, thunarei vi niruei ir mi‼ nu tharorei vi valua ia vi‼/
+lirua thoruroa ia mi mirarei ni silivaar ia vi a vi.
+:::
 
 ## A Character from Here {#a-character-from-here}
 
 What do you notice before anyone else does? Pick a place you know well, someone who relies on your memory and a change you have yet to explain. Choose or roll a d4 for an example.
 
-| d4  | Your place and your ties                                                                                                                   | Your choice                                                                                     |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
-| 1   | At the reef village of [[place-vaelukoa\|Vailukoa]] your aunt taught you to mend nets and recognize a fish by the scales it leaves behind. | Your catch has changed. How many mornings do you watch before you suggest moving the nets?      |
-| 2   | Your mother taught you the birds of a lakeside terrace. She still keeps the count from her doorway.                                        | The water has reached the garden wall. What can you move without disturbing the nesting birds?  |
-| 3   | You learned two foreign scripts copying contracts in [[place-vashuran\|Vasuran]]. Your neighbor has asked you to read a bargain aloud.     | The merchant wants a quick signature. Do you stop to explain a word you've seen used two ways?  |
-| 4   | You're a foreign ship's carpenter. The captain counts on you to judge how much fresh water the casks can hold.                             | The quickest route home risks weeks without wind. Will you give up cargo space for extra water? |
+| d4  | Your place and your ties                                                                                                                                | Your choice                                                                                     |
+| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| 1   | At the reef village of [[place-vaelukoa\|vailukoa]]{lang="kali"} your aunt taught you to mend nets and recognize a fish by the scales it leaves behind. | Your catch has changed. How many mornings do you watch before you suggest moving the nets?      |
+| 2   | Your mother taught you the birds of a lakeside terrace. She still keeps the count from her doorway.                                                     | The water has reached the garden wall. What can you move without disturbing the nesting birds?  |
+| 3   | You learned two foreign scripts copying contracts in [[place-vashuran\|vasuran]]{lang="kali"}. Your neighbor has asked you to read a bargain aloud.     | The merchant wants a quick signature. Do you stop to explain a word you've seen used two ways?  |
+| 4   | You're a foreign ship's carpenter. The captain counts on you to judge how much fresh water the casks can hold.                                          | The quickest route home risks weeks without wind. Will you give up cargo space for extra water? |
 
 Choose a [[lore-kaliharanclt|household and a part to tend]], then find your home in the [directory](#everything-in-kalihara). A visitor needs a reason to stay at the coast. The ports offer work for interpreters, guards, gem dealers and anyone who knows a ship.
 
 ## At a Glance {#at-a-glance}
 
 Where?
-: [[place-klhrcntnnt|Kalihara]] lies in the western ocean, about a week's sail beyond the western strait of the [[place-vylarianse|Vilérian Sea]] in fair weather. About three million people live on the island. Forest rises from the coast to [[place-klhrring|the Ring]], a circle of volcanic peaks around a great inland basin.
+: [[place-klhrcntnnt|kalihara]]{lang="kali"} lies in the western ocean, about a week's sail beyond the western strait of the [[place-vylarianse|Vilérian Sea]] in fair weather. About three million people live on the island. Forest rises from the coast to [[place-klhrring|the Ring]], a circle of volcanic peaks around a great inland basin.
 
 Who receives a ship?
 : The [[affiliation-wardensapproaches|Wardens of the Approaches]] send the pilot. At anchor you answer to the Harbor-Warden. A merchant who owns half the cargo still has to wait for the warden to release it.
 
 Who speaks for the island?
-: The [[affiliation-councilisland|Council of the Island]] sits at [[place-ilovanu|Ilovanu]]. Only its Speaker may answer a foreign power. The [[affiliation-tharivaan#the-ithakan|Ithakan]], the island's custodians, advise on the care of what the households have inherited. Civil decisions belong to the councils.
+: The [[affiliation-councilisland|Council of the Island]] sits at [[place-ilovanu|ilovanu]]{lang="kali"}. Only its Speaker may answer a foreign power. The [[affiliation-tharivaan#the-ithakan|ithakan]]{lang="kali"}, the island's custodians, advise on the care of what the households have inherited. Civil decisions belong to the councils.
 
 What do people speak?
-: [[skill-kalihrlng|Kalihari]] at home and [[skill-valtarlng|Valtari]] along the quays. In Ilovanu a trader often speaks [[skill-taruzelilng|Taruzeli]] too.
+: [[skill-kalihrlng|kalihari]]{lang="kali"} at home and [[skill-valtarlng|Valtari]]{lang="valt"} along the quays. In [ilovanu]{lang="kali"} a trader often speaks [[skill-taruzelilng|Taruzeli]] too.
 
 What buys a cargo?
-: Goods, coin by weight and letters of credit that Ilovanu's merchant houses honor among themselves. Inland, households use [[lore-bartercnmy|barter]] and credit within the family line. See [[affiliation-kalihara#commerce|Commerce and Currency]].
+: Goods, coin by weight and letters of credit that [ilovanu]{lang="kali"}'s merchant houses honor among themselves. Inland, households use [[lore-bartercnmy|barter]] and credit within the family line. See [[affiliation-kalihara#commerce|Commerce and Currency]].
 
 What do people believe?
-: [[affiliation-tharivaan|Thari-vaan]] means the Living Whole. In this tradition every part of the world affects all the rest. There are no gods to petition. At the port, some Kaliharan families worship alongside their neighbors at an [[affiliation-arldnpnthn|Aureldian temple]].
+: [[affiliation-tharivaan|thari-vaan]]{lang="kali"} means the Living Whole. In this tradition every part of the world affects all the rest. There are no gods to petition. At the port, some [kaliharan]{lang="kali"} families worship alongside their neighbors at an [[affiliation-arldnpnthn|Aureldian temple]].
 
 ## One Garden over a Lifetime
 
-The islanders reckon they have been watching the same island for nearly 10,000 years. A few minutes at dawn with the insects on a leaf is enough for today's part of that watch. They call it **silkari**. Caring for the garden is **vaan-ari**. Keeping a practice exactly as you learned it and teaching it just as carefully is **kaan-vaar**.
+The islanders reckon they have been watching the same island for nearly 10,000 years. A few minutes at dawn with the insects on a leaf is enough for today's part of that watch. They call it [silkari]{lang="kali"}. Caring for the garden is [vaan-ari]{lang="kali"}. Keeping a practice exactly as you learned it and teaching it just as carefully is [kaan-vaar]{lang="kali"}.
 
 Take the burrows that riddle the banks of a terrace. The terrace mole is the size of a dog. Its runs drain the bank, and the family leaves them open. A newcomer with a spade can undo a great deal of tending in an afternoon.
 
@@ -79,9 +99,9 @@ When a keeper of a garden dies, the person who takes it over learns the whole ac
 
 ### When would you change a practice?
 
-A family tending a shore can spend a lifetime learning what counts as an unusual tide. Give up an old method too soon and you lose what made those years comparable. Wait too long and you may have a poorer shore to hand on. Kaliharans disagree over how much evidence is enough and who should decide, the people living beside the water or the custodians who teach the practice.
+A family tending a shore can spend a lifetime learning what counts as an unusual tide. Give up an old method too soon and you lose what made those years comparable. Wait too long and you may have a poorer shore to hand on. How much evidence is enough? Who should decide, the people living beside the water or the custodians who teach the practice? Families disagree on both counts.
 
-Children chosen for the sanctuaries leave home between eight and twelve. They spend fifteen to twenty years learning the seasons, agriculture and the care of ancient structures. On the quay, the same appetite for accuracy can make a living. [[being-ilmnnlr|Ilumanei Naoliru]] learned five scripts and now draws up contracts in Vasuran. A porter gets the same care as a merchant. Some wealthy clients think he takes that principle too far.
+Children chosen for the sanctuaries leave home between eight and twelve. They spend fifteen to twenty years learning the seasons, agriculture and the care of ancient structures. On the quay, the same appetite for accuracy can make a living. [[being-ilmnnlr|ilumanei naoliru]]{lang="kali"} learned five scripts and now draws up contracts in [vasuran]{lang="kali"}. A porter gets the same care as a merchant. Some wealthy clients think he takes that principle too far.
 
 ### A year by the rains
 
@@ -102,44 +122,44 @@ Deepwater
 ## Before You Go {#before-you-go}
 
 At the gangplank
-: _Theiluori koruvei availith_ welcomes an arrival. It means "Bright canopy shelters the graceful one." Say _Larovei ni vi_ for thank you. _San miralo_ answers thanks. It means "no debt" and leaves the rest of your bargain intact.
+: [theiluori koruvei availith]{lang="kali"} welcomes an arrival. It means "Bright canopy shelters the graceful one." Say [larovei ni vi]{lang="kali"} for thank you. [san miralo]{lang="kali"} answers thanks. It means "no debt" and leaves the rest of your bargain intact.
 
 Which name?
-: Use the full name a Kaliharan gives you. Only members of Koaluithei's household call her Luithei. If you try it, she gives you "Koaluithei" back once. Use it, ask forgiveness with _Laru sulurei vi ni_ and expect a formal conversation. Say Ilovanu as _i-lo-VA-nu_. See [[skill-kalihrlng#making-names|Kalihari names]] and [[doc-prnncthlrn|Pronouncing Thalorna]].
+: Use the full name a [kaliharan]{lang="kali"} gives you. Only members of [koaluithei]{lang="kali"}'s household call her [luithei]{lang="kali"}. If you try it, she gives you "[koaluithei]{lang="kali"}" back once. Use it, ask forgiveness with [laru sulurei vi ni]{lang="kali"} and expect a formal conversation. Say [ilovanu]{lang="kali"} as i-lo-VA-nu. See [[skill-kalihrlng#making-names|kalihari]]{lang="kali"} names and [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 An exact answer
 : Ask when a cargo was unloaded and you may learn the hour without learning which warehouse holds it. Ask for the warehouse next. Repeating your first question is a poor way to get the rest of the story.
 
 An agreement
-: Households keep their records by [[skill-vaarthari|trained memory]]. The most accomplished can hear a bargain and attest to its terms years later. A contract between a port household and a foreign trader goes into the High Registry at Ilovanu in a foreign script.
+: Households keep their records by [[skill-vaarthari|trained memory]]. The most accomplished can hear a bargain and attest to its terms years later. A contract between a port household and a foreign trader goes into the High Registry at [ilovanu]{lang="kali"} in a foreign script.
 
 Food and shelter
 : Inland the terraces feed the island and the household provides shelter. A visiting crew needs provisions for the wait offshore and a place in the foreign quarter once ashore. Even a prosperous port merchant seldom gets permission to go inland. The rare foreigner admitted through [[place-klhrcldpss|the Cloud Pass]] goes blindfolded.
 
 ## Four Ports and the Voyage Home
 
-[[place-telvari|Thilvari]], the pilots' islet
+[[place-telvari|thilvari]]{lang="kali"}, the pilots' islet
 : Wait offshore on the town side of the islet. The pilot comes out by boat. The current can run across the wind. There is no foreign quarter here and you sleep aboard. A visitor who lands goes only as far as the boat harbor.
 
-[[place-ilovanu|Ilovanu]], the usual landfall
+[[place-ilovanu|ilovanu]]{lang="kali"}, the usual landfall
 : Eighteen thousand people live behind the natural breakwaters. Look for cloves, cardamom and colored stones in the foreign quarter. Three merchant families hold the warehouses. Their councils meet above the quay at the [[affiliation-housefactors|House of Factors]]. A factor is a merchant's agent.
 
-[[place-nalurithan|Nalurithan]], a day's sail along the coast
-: The island's own coasters fill the nearer berths. To come straight here from Thilvari, bring a factor's letter bought at Ilovanu on an earlier voyage. Otherwise go to Ilovanu first. The merchant houses of Nalurithan compete with the very families who issue the letters.
+[[place-nalurithan|nalurithan]]{lang="kali"}, a day's sail along the coast
+: The island's own coasters fill the nearer berths. To come straight here from [thilvari]{lang="kali"}, bring a factor's letter bought at [ilovanu]{lang="kali"} on an earlier voyage. Otherwise go to [ilovanu]{lang="kali"} first. The merchant houses of [nalurithan]{lang="kali"} compete with the very families who issue the letters.
 
-[[place-vashuran|Vasuran]], two days south of Ilovanu by sea
-: The Taruzelian crews lodge along a single street. Once the clerk has counted the cargo, go to the warden's hall at its head. The quick Valtari here borrows so heavily from Taruzeli that even a trader from Ilovanu has to learn its rhythms.
+[[place-vashuran|vasuran]]{lang="kali"}, two days south of [ilovanu]{lang="kali"} by sea
+: The [taruzelian]{lang="taru"} crews lodge along a single street. Once the clerk has counted the cargo, go to the warden's hall at its head. The quick [Valtari]{lang="valt"} here borrows so heavily from Taruzeli that even a trader from [ilovanu]{lang="kali"} has to learn its rhythms.
 
 ### Getting home
 
-Allow two or three weeks to sail east against the wind in good weather. The northern detour can save a week if you reach the westerlies. First you have to cross the [[place-dldrmsea|Doldrum Sea]], where a ship can drift for weeks in dead air while the water spoils. Shipowners in [[place-midhalnrgn|Midhalión]] reckon one return voyage in eight never comes home.
+Allow two or three weeks to sail east against the wind in good weather. The northern detour can save a week if you reach the westerlies. First you have to cross the [[place-dldrmsea|Doldrum Sea]], where a ship can drift for weeks in dead air while the water spoils. Shipowners in [[place-midhalnrgn|midhalión]]{lang="nord"} reckon one return voyage in eight never comes home.
 
 ## Glossary {#glossary}
 
-Ithakan
+[ithakan]{lang="kali"}
 : Custodians trained from childhood to tend the island's ancient structures.
 
-Ithasul
+[ithasul]{lang="kali"}
 : The smooth gray substance of those structures. It gives a little under the hand and takes no tool mark.
 
 ```sql {layout=glossary section-level=3}
@@ -147,7 +167,7 @@ SELECT * FROM terms WHERE owner = 'thalorna-note-lore-kaliharanclt' AND common
   AND lower(name) NOT IN ('ithakan', 'ithasul')
 ```
 
-See the [[lore-kaliharanclt#glossary|island glossary]] and [[skill-kalihrlng#lexicon|Kalihari dictionary]].
+See the [[lore-kaliharanclt#glossary|island glossary]] and [[skill-kalihrlng#lexicon|kalihari]]{lang="kali"} dictionary.
 
 ## Read On {#read-on}
 
@@ -158,17 +178,17 @@ How much can one household remember?
 : [[lore-handingaccount|The Handing of the Account]] follows sixty years on a terrace.
 
 Who can chart the return voyage?
-: [[being-olvlthlr|Olivail Ithaluor]] learned the tides and the stars on the pilots' islet.
+: [[being-olvlthlr|olivail ithaluor]]{lang="kali"} learned the tides and the stars on the pilots' islet.
 
-**For the Game Master** · [[doc-kaliharagm|Kalihara (GM)]]
+**For the Game Master** · [[doc-kaliharagm|kalihara]]{lang="kali"} (GM)
 
-## Everything in Kalihara {#everything-in-kalihara}
+## Everything in [kalihara]{lang="kali"} {#everything-in-kalihara}
 
 Go to [polities](#kalihara-polities) · [cultures and peoples](#kalihara-cultures) · [regions](#kalihara-regions) · [cities and towns](#kalihara-towns) · [villages and hamlets](#kalihara-villages) · [sites and features](#kalihara-sites) · [associations and houses](#kalihara-associations) · [people](#kalihara-people).
 
 ### Polities {#kalihara-polities}
 
-Kalihara is one island polity. Its districts are assemblies of delegates from lineage villages and market towns.
+[kalihara]{lang="kali"} is one island polity. Its districts are assemblies of delegates from lineage villages and market towns.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (

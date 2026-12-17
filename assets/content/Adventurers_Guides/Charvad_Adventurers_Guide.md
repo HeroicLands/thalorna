@@ -26,9 +26,9 @@ data: {packFolder: adventurersguides, culture: charvadclt}
 >
 > She turned her back to the hollow and watched the dark road.
 
-_From [[lore-charvadclt|the Charvad]] and [[place-zhtvsh|Zhitavesh]]._
+From the [[lore-charvadclt|Charvad]]{lang="velt"} and [[place-zhtvsh|Zhitavesh]]{lang="velt"}.
 
-**The hawk cost that person its vote.** A [[lore-flkcharvad|Charvad person]] is one mind shared by four to eight blind gliders. Each glider is a [[being-skavel|Skavel]]. A person needs four bodies together to keep thinking. With five it can spare one for the assembly. The bodies in the hollow share one mind until they reach a decision. They can't move or speak until they part.
+**The hawk cost that person its vote.** A [[lore-flkcharvad|Charvad]]{lang="velt"} person is one mind shared by four to eight blind gliders. Each glider is a [[being-skavel|Skavel]]{lang="velt"}. A person needs four bodies together to keep thinking. With five it can spare one for the assembly. The bodies in the hollow share one mind until they reach a decision. They can't move or speak until they part.
 
 At four you can still call the debate. Let one body stray beyond reach, though, and you [[lore-charvadclt#ending|cease to exist]]. That's why a ferryman on the edge of the groves has to count passengers carefully. A river between the bodies can break their connection. If three are aboard and the fourth still hangs from the bank, wait.
 
@@ -43,12 +43,12 @@ Choose a beginning or roll a d4. Play one person in the first three. The fourth 
 | 3   | You count wagons by ear at four. A human clerk reads your contracts to you.                               | Your clerk offers you work on the far bank. How do you get all four bodies there?     |
 | 4   | You're a carter from the grain towns. You know how to mend a net and your oldest customer hunts with one. | Do you take its offer to guide you through the ravines or stay on the wagon road?     |
 
-For a full character, go to [Playing a Charvad](#playing-a-charvad). For a quick answer see [travel and greetings](#before-you-go), [the glossary](#glossary) or [people and places](#everything-in-charvad).
+For a full character, [make your person](#playing-a-charvad). For a quick answer see [travel and greetings](#before-you-go), [the glossary](#glossary) or [people and places](#everything-in-charvad).
 
 ## At a Glance {#at-a-glance}
 
 Where
-: In the oak groves and wooded ravines of [[place-velanthrgn|Velanthia]]'s forest-steppe. Start at [[place-zhtvsh|Zhitavesh]] in the grain country or travel east to [[place-longbalks|The Long Balks]].
+: In the oak groves and wooded ravines of [[place-velanthrgn|Velanthia]]{lang="velt"}'s forest-steppe. Start at [[place-zhtvsh|Zhitavesh]]{lang="velt"} in the grain country or travel east to [[place-longbalks|The Long Balks]].
 
 Who decides
 : A calling is a debate. Each person speaks in turn from a separate tree. For a decision each person with at least five bodies can send one to an assembly. A person at four has no vote.
@@ -65,6 +65,16 @@ The year
 ## Who taught you to speak?
 
 A new person wakes when at least four young bodies join. The persons who gave those bodies call out the new name across a field. Every person within hearing sings back its own name and number. That's how you first learn who lives nearby.
+
+: Two names sung from the trees
+
+The givers [[lore-charvadclt#names|choose a name for the chord]] it makes in several voices, but a farmer hears two familiar words in it.
+
+[[being-teshosvel|Teshosvel]]{lang="velt"}
+: Quiet light.
+
+[[being-sedrozhit|Sedrozhit]]{lang="velt"}
+: Gray grain.
 
 Your givers teach you to hunt, work and speak from a field away. They come close to hand over food. Too many persons close together leave them dizzy. A crowded human market has a different drawback. You have to guard your ears against the noise.
 
@@ -88,7 +98,7 @@ One knot lets the caller recite the last term's law. Two on the same body let it
 
 ## Before You Go {#before-you-go}
 
-**A greeting.** The host says "Dobrogesh," meaning "good guest." Say it back. A person adds its name and number, as in "[[being-teshosvel|Teshosvel]], at four." It's polite to ask the number. Say _doh-BROH-gehsh_. For thanks use _brapor_ and answer with _dizho_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+**A greeting.** The host says "[Dobrogesh]{lang="velt"}," meaning "good guest." Say it back. A person adds its name and number, as in "[Teshosvel]{lang="velt"}, at four." It's polite to ask the number. Say it doh-BROH-gehsh. For thanks use [brapor]{lang="velt"} and answer with [dizho]{lang="velt"}. See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 **At the door.** Leave it open while your guest is inside. Keep every body on the same side of a wall, iron door or river. Never lure a body away to talk in private. Cutting it off is an assault. For lodging, ask someone the innkeeper knows to vouch for the person.
 
@@ -98,15 +108,15 @@ One knot lets the caller recite the last term's law. Two on the same body let it
 
 ## Where to Go
 
-For paid work, visit [[place-hundredpaces|The Hundred Paces]], a meadow by the river gate of Zhitavesh. Each yard stands a hundred paces from the next. Teshosvel counts wagons at the gate. [[being-sedrozhit|Sedrozhit]], the district's envoy, hears the prices struck in the grain square on market mornings.
+For paid work, visit [[place-hundredpaces|The Hundred Paces]], a meadow by the river gate of [Zhitavesh]{lang="velt"}. Each yard stands a hundred paces from the next. [Teshosvel]{lang="velt"} counts wagons at the gate. [Sedrozhit]{lang="velt"}, the district's envoy, hears the prices struck in the grain square on market mornings.
 
 For a hunter's life, travel a day east to the Long Balks. Persons den high in hollow oaks. Ask before approaching a hunt and stay out of the ravine heads where assemblies meet. After harvest, listen from the fields as the hunters call the names of those who ended during the year, three times each.
 
-## Playing a Charvad {#playing-a-charvad}
+## Playing a [Charvad]{lang="velt"} {#playing-a-charvad}
 
 ### Make the person
 
-1. Choose [[lore-charvadclt#names|a name]] of two Velanthian roots joined with _o_. End on the second root. Leave off _gor_.
+1. Choose [[lore-charvadclt#names|a name]] of two Velanthian roots. Join them with the vowel o and stop at the second root. The last three letters of [Teshogor]{lang="velt"} mark a man's name. For a person, try [Teshosvel]{lang="velt"}.
 2. Choose four to eight bodies. Five to seven is a usual start. Four is risky and eight suggests wealth.
 3. Decide whether you're a mind-keeper or a body-mourner. Choose a home in town or among the groves.
 4. Name the persons who gave you bodies. Trace the line of givers back as far as you know and mark which ones are still alive.
@@ -119,7 +129,7 @@ Use a cohort, a roster of actors that belong together. The cohort sheet is exper
 
 **Mind.** Roll Reasoning, Will, Creativity, Aura, Empathy, Eloquence and Morality as for a human adult. Give the mind no physical attributes, token or gear. Put learned skills here, including languages, crafts, weapon skills, Awareness, Tracking, Initiative and Spirit. A new person has a youth's skills. A person decades old has an adult's experience. Bodies age. The mind keeps what it learns.
 
-**Bodies.** Use the [[being-skavel|Skavel]] for each. Give each a distinct shortcode and a number. Track Strength, Endurance, Dexterity, Agility, Perception, Scent, Voice, wounds and health separately. Keep Climbing, Acrobatics, Jumping, Dodge, Stealth, Shock, Claw and Bite on the body. Use the mind's mental attributes, Awareness, Initiative and Spirit for all joined bodies. Set Stealth by hand using the body's Agility and the mind's Will.
+**Bodies.** Use the [[being-skavel|Skavel]]{lang="velt"} for each. Give each a distinct shortcode and a number. Track Strength, Endurance, Dexterity, Agility, Perception, Scent, Voice, wounds and health separately. Keep Climbing, Acrobatics, Jumping, Dodge, Stealth, Shock, Claw and Bite on the body. Use the mind's mental attributes, Awareness, Initiative and Spirit for all joined bodies. Set Stealth by hand using the body's Agility and the mind's Will.
 
 **Counting.** Count living, joined bodies on the Members tab. The sheet total includes the mind, subordinates and dead bodies. Mark young and temporarily separated bodies as subordinates. Young take weeks to join and the number never exceeds eight. If at least four stayed together, count a separated body again when it rejoins them. If fewer than four remained, the character ended.
 
@@ -151,7 +161,7 @@ A **person** is the mind and all its joined bodies. Its **number** counts those 
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-charvadclt' AND common
 ```
 
-See [[lore-charvadclt#glossary|Charvad terms]], [[lore-velanthclt#glossary|the farmers' words]] and the [[skill-velanthlng#lexicon|Velanthian Lexicon]].
+See [[lore-charvadclt#glossary|Charvad]]{lang="velt"} terms, [[lore-velanthclt#glossary|the farmers' words]] and the [[skill-velanthlng#lexicon|Velanthian Lexicon]].
 
 ## Read On {#read-on}
 
@@ -162,11 +172,11 @@ Where do new bodies come from?
 : Read about [[lore-charvadclt#rearing|rearing young]] and [[lore-charvadclt#the-weak|care for a person in need]].
 
 Who else lives here?
-: The [[doc-velanthiaadvguide|Velanthia Adventurer's Guide]] introduces the farmers, princes and monasteries.
+: The [[doc-velanthiaadvguide|Velanthia]]{lang="velt"} Adventurer's Guide introduces the farmers, princes and monasteries.
 
-**For the Game Master** · [[doc-charvadgm|Charvad (GM)]]
+**For the Game Master** · [[doc-charvadgm|Charvad]]{lang="velt"} (GM)
 
-## Everything about the Charvad {#everything-in-charvad}
+## Everything about the [Charvad]{lang="velt"} {#everything-in-charvad}
 
 From [[place-hundredpaces|the river meadow]] go to [[place-zhtvsh|the grain town]], [[place-longbalks|the ravines]] or [[place-velanthrgn|the region]]. Find [a person](#charvad-people) below. For the wider district see [[doc-velanthiaadvguide#everything-in-velanthrgn|the Velanthian directory]].
 

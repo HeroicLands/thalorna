@@ -10,13 +10,13 @@ data: {packFolder: adventurersguides, culture: helioniteclt}
 
 > The jeering began before the herald had finished reading the charge.
 >
-> The hillside above the harbor was packed with citizens, shoulder to shoulder, and every one of them could pull an oar. The man on the speaker's stone was a former arsir of Pelagora, the magistrate who had given his name to a year. He was charged with letting green timber into the keels of two galleys he had paid for. The accuser had spoken. The auditor had read the year aloud against the oath on Árdavon's altar. Olive stones began to land on the arsir's cloak.
+> The hillside above the harbor was packed with citizens, shoulder to shoulder, and every one of them could pull an oar. The man on the speaker's stone was a former [arsir]{lang="helo"} of [Pelagora]{lang="helo"}, the magistrate who had given his name to a year. He was charged with letting green timber into the keels of two galleys he had paid for. The accuser had spoken. The auditor had read the year aloud against the oath at the altar of the Keeper of the Gates. Olive stones began to land on the [arsir]{lang="helo"}'s cloak.
 >
 > He did not wipe them off. He stood with his forearms bare and his palms out, and the callus on them showed from the back of the crowd.
 >
 > "Rotten timber!" someone shouted, and the hill answered. "Sold the fleet!" "Sit down!" A fishmonger with a basket on her hip was stamping in time. Two old men near the front were laughing.
 >
-> The herald banged his staff. The arsir waited until the noise ran down to a mutter, and then he waited a little longer.
+> The herald banged his staff. The [arsir]{lang="helo"} waited until the noise ran down to a mutter, and then he waited a little longer.
 >
 > "Then I will take the first oar in the first of them," he said, "and any man who thinks the keel will fail may take the second."
 >
@@ -24,15 +24,15 @@ data: {packFolder: adventurersguides, culture: helioniteclt}
 >
 > Then a boy at the back began to laugh. A rower from the third bench stood and called, "I will take it!" Another man shouted that he would take the third. The herald raised his staff for the count of hands, and the whole hill went up.
 >
-> The arsir picked an olive stone off his sleeve and set it on the speaker's stone.
+> The [arsir]{lang="helo"} picked an olive stone off his sleeve and set it on the speaker's stone.
 
-_From [[lore-helioniteclt|the Helionites]] and [[affiliation-pelagora|Pelagora]]._
+From [[lore-helioniteclt|the Helionites]] and [[affiliation-pelagora|Pelagora]]{lang="helo"}.
 
-The people judging the magistrate may have to put to sea in those galleys. In [[affiliation-pelagora|Pelagora]] the citizens who vote for a voyage also pull the oars. The magistrate has offered to share their risk.
+The people judging the magistrate may have to put to sea in those galleys. In [[affiliation-pelagora|Pelagora]]{lang="helo"} the citizens who vote for a voyage also pull the oars. The magistrate has offered to share their risk.
 
-Even if the vote goes his way, the magistrate still needs the priest's leave to sail. At the start of his term he swore [[affiliation-ctysttshlns|an oath at Árdavon's altar]] to take charge of a public duty. At the end the auditor checks his accounts against that promise. The [[lore-helioniteclt#what-deeds-earn-and-wrongs-cost|auditor's hold]] keeps him in town until the auditor clears him and the priest takes back the oath. The ship can sail without him.
+Even if the vote goes his way, the magistrate still needs the priest's leave to sail. At the start of his term he swore [[affiliation-ctysttshlns|an oath at the altar]] to take charge of a public duty. At the end the auditor checks his accounts against that promise. The [[lore-helioniteclt#what-deeds-earn-and-wrongs-cost|auditor's hold]] keeps him in town until the auditor clears him and the priest takes back the oath. The ship can sail without him.
 
-In [[place-helionis|Helionis]] you defend your work where other people can question you. The **agorin**, the public market square, is a place to argue about the price of timber and the duties of a magistrate. If you grew up here, you learned early who gets to join the argument. If you came from abroad to settle here, you may have to find a citizen to speak for you.
+In [[place-helionis|Helionis]]{lang="helo"} you defend your work where other people can question you. The [agorin]{lang="helo"}, the public market square, is a place to argue about the price of timber and the duties of a magistrate. If you grew up here, you learned early who gets to join the argument. If you came from abroad to settle here, you may have to find a citizen to speak for you.
 
 ## A Character from Here {#a-character-from-here}
 
@@ -50,30 +50,30 @@ For a household and an education see [[lore-helioniteclt#house-clan-and-friends|
 ## At a Glance {#at-a-glance}
 
 Where
-: The hills east of [[place-vylariargn|Viléria]], in [[place-heladrgn|Hellád]]. About 1.2 million people live in the region. Its short southwest coast faces [[place-taruzelrgn|Taruzel]] across the [[place-vylarianse|Vilérian Sea]].
+: The hills east of [[place-vylariargn|Viléria]]{lang="vyl"}, in [[place-heladrgn|Hellád]]{lang="helo"}. About 1.2 million people live in the region. Its short southwest coast faces [[place-taruzelrgn|taruzel]]{lang="taru"} across the [[place-vylarianse|Vilérian Sea]].
 
 Who decides
-: The [[affiliation-ctysttshlns|City-States of Helionis]] cooperate for defense and festivals. Each keeps its own laws. For a market dispute seek the agóranir, the local market warden.
+: The City-States of [[affiliation-ctysttshlns|Helionis]]{lang="helo"} cooperate for defense and festivals. Each keeps its own laws. For a market dispute seek the [agóranir]{lang="helo"}, the local market warden.
 
 Where to begin
-: [[place-pelagora2|Pelagora]] for a ship, [[place-thyrenae2|Thirenae]] for a teacher and [[place-kalydria2|Kalidria]] for the stage.
+: [[place-pelagora2|Pelagora]]{lang="helo"} for a ship, [[place-thyrenae2|Thirenae]]{lang="helo"} for a teacher and [[place-kalydria2|Kalidria]]{lang="helo"} for the stage.
 
 Work and pay
 : Olive terraces, shipyards, trade and the schools. Local mints strike silver to [[lore-vylrncrncy|Vilérian standards]].
 
 Speech and worship
-: People write the [[skill-helonclng|Helonik Language]] in [[skill-helnkscrpt|Helónika]]. Each city honors a patron among the gods of the [[affiliation-arldnpnthn|Aureldian Pantheon]].
+: People write the [[skill-helonclng|Helonik Language]] in [[skill-helnkscrpt|Helónika]]{lang="helo"}. Each city honors a patron among the gods of the [[affiliation-arldnpnthn|Aureldian Pantheon]].
 
 The year
 : [[lore-helladcal|101 of the Free Cities]], or 640 AF. Old families may put both dates on a deed.
 
 ## Who gets a hearing?
 
-Citizenship comes by descent through the father's line. A citizen has a vote and owes military service. A council chosen by lot prepares the assembly's business for a year. Nobody serves on it twice. The strátimor commands the city's forces and can win election again and again.
+Citizenship comes by descent through the father's line. A citizen has a vote and owes military service. A council chosen by lot prepares the assembly's business for a year. Nobody serves on it twice. The [strátimor]{lang="helo"} commands the city's forces and can win election again and again.
 
 A **sojourner** is a foreign resident who pays taxes and can be called up to fight. Sojourners cannot vote or own land. Renew your oath each year at the [Feast of Thresholds]{.name data-type="lore/gathering"} or lose your standing. A freedman can work and trade but can never join the assembly. The household may also include enslaved people.
 
-Sojourners, freedmen and slaves are barred from the agorin. Some citizens ask how a city can make public debate a duty and exclude so many of the people who live there. A student from abroad can earn a prized education and spend a lifetime here without a vote.
+Sojourners, freedmen and slaves are barred from the [agorin]{lang="helo"}. Some citizens ask how a city can make public debate a duty and exclude so many of the people who live there. A student from abroad can earn a prized education and spend a lifetime here without a vote.
 
 A citizen can lose standing too. A court can strip someone of civic honor. That person still lives among the neighbors who passed judgment and can enter neither the assembly, the square nor the temples.
 
@@ -81,25 +81,41 @@ A citizen can lose standing too. A court can strip someone of civic honor. That 
 
 An argument can end in a public rebuke and an invitation to dinner. Take the invitation. Admitting you can't defend a claim leaves room to hear the other case. Letting an error pass in silence goes against what a citizen owes the city.
 
-A family tests a baby's name by calling it across a room. Can it carry in the assembly? Boys train at the gymnasium and serve in the militia. A city's patron of the gymnasium, the ghimarir, pays for it out of his own pocket.
+A family tests a baby's name by calling it across a room. Can it carry in the assembly? Boys train at the gymnasium and serve in the militia. A city's patron of the gymnasium, the [ghimarir]{lang="helo"}, pays for it out of his own pocket.
 
-What a daughter can do depends on the city. Some cities restrict women to the household. Others admit women to scholarship and public affairs. [[being-theldnkhldr|Théldina Khalidra]] entered the [[affiliation-slvrvlacdmy|Academy of the Silver Veil]] at twelve. Eight years of music, poetry, dance, rhetoric and social training prepare a graduate for work as a hetairin, an educated companion and adviser. Graduates keep in touch across the borders of rival cities.
+What a daughter can do depends on the city. Some cities restrict women to the household. Others admit women to scholarship and public affairs. [[being-theldnkhldr|Théldina Khalidra]]{lang="helo"} entered the [[affiliation-slvrvlacdmy|Academy of the Silver Veil]] at twelve. Eight years of music, poetry, dance, rhetoric and social training prepare a graduate for work as a [hetairin]{lang="helo"}, an educated companion and adviser. Graduates keep in touch across the borders of rival cities.
+
+: The first year at the Academy
+
+At twelve a girl learns her first lines by heart from [[lore-veillessons|The Lessons of the Silver Veil]].
+
+::: {.verse form=precepts work=listen lang=en}
+Listen to the man who speaks last. He has been waiting./
+Listen to the man who does not speak. He is waiting still./
+:::
+
+::: {.verse form=precepts work=listen lang=helo}
+Akrotharin anerith, heir rhéthasin telesth‼/
+Heir menarin edheth makrir khronin./
+Akrotharin anerith, heir uf rhéthasin‼/
+Heir menarin ethel makrir khronin./
+:::
 
 ## Gods, games and the dead
 
-A priesthood can be a civic office. Priests of the [[affiliation-ardavon|Faith of Árdavon]] witness oaths. In [[place-korinthea2|Marthelea]] priest-judges hear cases at the [[place-tmplrdvn|Temple of Árdavon]]. A merchant and a noble can bring a quarrel over honor there. The temple decides what the city's rules mean in the case before it.
+A priesthood can be a civic office. Priests of the [[affiliation-ardavon|Keeper of the Gates]] witness oaths. In [[place-korinthea2|Marthelea]]{lang="helo"} priest-judges hear cases at the [[place-tmplrdvn|god's temple]]. A merchant and a noble can bring a quarrel over honor there. The temple decides what the city's rules mean in the case before it.
 
-At [[place-gamessanct|The Sanctuary of the Games]], heralds swear a truce. Cities that fight over a pass can send runners to race together and wrestlers to meet under the same rules. The days of competition include ritual, theater and feasting. A singer from each city tells the story of its founding ship. Thirenae sends [[lore-keelburning|The Burning of the Keel]].
+At [[place-gamessanct|The Sanctuary of the Games]], heralds swear a truce. Cities that fight over a pass can send runners to race together and wrestlers to meet under the same rules. The days of competition include ritual, theater and feasting. A singer from each city tells the story of its founding ship. [Thirenae]{lang="helo"} sends [[lore-keelburning|The Burning of the Keel]].
 
 Even at war a herald is inviolable. After a battle the loser's herald walks onto the field under truce and asks for the dead. The warden of crossings records the field, the day, the bodies requested and the bodies returned. [[lore-firstasking|The Herald Who Asked for the Dead]] gives the words of the request.
 
-For worship in a smaller company, the [[affiliation-mystrshlns|Mysteries of Helionis]] offer their initiates teachings in stages. Membership in some of these societies carries political influence too.
+For worship in a smaller company, the Mysteries of [[affiliation-mystrshlns|Helionis]]{lang="helo"} offer their initiates teachings in stages. Membership in some of these societies carries political influence too.
 
 ## Where can I study magic?
 
-The [[affiliation-panepistmm|Epistémion]] is a federation of schools with its original seat at Thirenae. The [[affiliation-cllgofethcs|College of Ethics]] belongs to it. The college that studied magic became the [[affiliation-ordoarcanis|Thordimalon]], also called the Arcane Order.
+The [[affiliation-panepistmm|Epistémion]]{lang="helo"} is a federation of schools with its original seat at [Thirenae]{lang="helo"}. The [[affiliation-cllgofethcs|College of Ethics]] belongs to it. The college that studied magic became the [[affiliation-ordoarcanis|Thordimalon]]{lang="vyl"}, also called the Arcane Order.
 
-**Check the local agreement before you teach or study magic outside the Order.** Several cities allow unlicensed study of theory. Permission to debate a spell gives you no license to cast it. In Thirenae and [[place-theradon2|Theradon]], a magistrate called the Reader of the Line can rule on a single act. The city draws the Reader's name by lot from teachers who hold no license from the Order.
+**Check the local agreement before you teach or study magic outside the Order.** Several cities allow unlicensed study of theory. Permission to debate a spell gives you no license to cast it. In [Thirenae]{lang="helo"} and [[place-theradon2|Theradon]]{lang="helo"}, a magistrate called the Reader of the Line can rule on a single act. The city draws the Reader's name by lot from teachers who hold no license from the Order.
 
 Suppose a pupil asks you to show that your calculation works. Before you give a demonstration, read [[lore-heladconcordat|the Concordat of Theory]]. A practitioner without a license can face [[affiliation-sekran|The Arcane Inquisition]].
 
@@ -107,31 +123,31 @@ Suppose a pupil asks you to show that your calculation works. Before you give a 
 
 **Introductions.** Name your city. Give your own name and your family name. Friends shorten the given name to its first two syllables and keep the stress. Use the full name or the office until you're invited to do otherwise. See [[skill-helonclng#naming-traditions|Helonik names]] and the [[doc-titlelexcn|Title Lexicon]].
 
-| Occasion          | Say                  | Meaning         |
-| ----------------- | -------------------- | --------------- |
-| Meeting           | _Khaireth_           | Hello.          |
-| Receiving a guest | _Kelir hikathin_     | Welcome.        |
-| Giving thanks     | _Dorasirarin thu_    | Thank you.      |
-| Answering thanks  | _Aneghir dorasin_    | You're welcome. |
-| Parting           | _Érkharin in sothin_ | Go safely.      |
+| Occasion          | Say                               | Meaning         |
+| ----------------- | --------------------------------- | --------------- |
+| Meeting           | [Khaireth]{lang="helo"}           | Hello.          |
+| Receiving a guest | [Kelir hikathin]{lang="helo"}     | Welcome.        |
+| Giving thanks     | [Dorasirarin thu]{lang="helo"}    | Thank you.      |
+| Answering thanks  | [Aneghir dorasin]{lang="helo"}    | You're welcome. |
+| Parting           | [Érkharin in sothin]{lang="helo"} | Go safely.      |
 
-Say Pelagora _peh-lah-GOH-rah_ and Kalidria _kah-lee-DREE-ah_. A plain _k_ works for _kh_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+Say [Pelagora]{lang="helo"} (peh-lah-GOH-rah) and [Kalidria]{lang="helo"} (kah-lee-DREE-ah). You can start [Khaireth]{lang="helo"} with the same sound as [Kalidria]{lang="helo"}. See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
-**In company.** Address a hetairin as a trained companion. Calling her a courtesan is an insult. If you have a grievance, give the other party a chance to answer before witnesses. Concealing an injury compounds the wrong.
+**In company.** Address a [hetairin]{lang="helo"} as a trained companion. Calling her a courtesan is an insult. If you have a grievance, give the other party a chance to answer before witnesses. Concealing an injury compounds the wrong.
 
-**Money.** A common inn meal costs 4–8 silver Bits, the wages of a day of common labor. A bed costs 8–16 Bits. Eight Bits make a silver Ardin. One gold Solden is worth 160 Ardin.
+**Money.** A common inn meal costs 4–8 silver Bits, the wages of a day of common labor. A bed costs 8–16 Bits. Eight Bits make a silver [Ardin]{lang="vyl"}. One gold [Solden]{lang="vyl"} is worth 160 [Ardin]{lang="vyl"}.
 
 **On the road.** Summers are hot and dry, winters mild and rainy. A valley road over a pass can take you into another city-state's jurisdiction. Check local rules again, especially before teaching magic. Give a herald safe passage even if the city that sent him is at war with yours.
 
 ## Seven cities to choose from
 
-**For a berth**, sail into Pelagora. [[affiliation-pelagora|Its citizens]] vote on war and trade and serve in the fleet or militia. In the [[affiliation-kostaros2|City-State of Kostaros]], the coastal strip includes both [[place-kostaros2|Kostaros]] and [[place-myrtillos|Mirtelos]]. Check a ship's destination carefully. The Bizarian port also called [[place-kostaros|Kostaros]] is a separate town founded by the city-state.
+**For a berth**, sail into [Pelagora]{lang="helo"}. [[affiliation-pelagora|Its citizens]] vote on war and trade and serve in the fleet or militia. In the City-State of [[affiliation-kostaros2|Kostaros]]{lang="biza"}, the coastal strip includes both [[place-kostaros2|Kostaros]]{lang="biza"} and [[place-myrtillos|Mirtelos]]{lang="helo"}. Check a ship's destination carefully. The [Bizarian]{lang="biza"} port also called [[place-kostaros|Kostaros]]{lang="biza"} is a separate town founded by the city-state.
 
-**For a manuscript**, go inland to the [[place-thyrnelbrry|Library of Thirenae]]. A council of senior scholars and heads of old families governs [[affiliation-thyrenae|Thirenae]]. The city honors [[lore-marendasdty|Marendas]], keeper of wisdom. In [[affiliation-theradon|Theradon]] teachers and pupils debate in hillside colonnades. Its libraries hold some of the oldest texts in the west.
+**For a manuscript**, go inland to the Library of [[place-thyrnelbrry|Thirenae]]{lang="helo"}. A council of senior scholars and heads of old families governs [[affiliation-thyrenae|Thirenae]]{lang="helo"}. The city honors [[lore-marendasdty|Marendas]]{lang="biza"}, keeper of wisdom. In [[affiliation-theradon|Theradon]]{lang="helo"} teachers and pupils debate in hillside colonnades. Its libraries hold some of the oldest texts in the west.
 
-**For a play**, get to [[affiliation-kalydria|Kalidria]] before the festival fills the inns. Patron families compete to fund productions. The city honors [[lore-zunelasdty|Zunelas]], patron of artists. Watch [[lore-unreceived|The Unreceived]] for a quarrel with [[affiliation-korinthea|Marthelea]] played out on the stage.
+**For a play**, get to [[affiliation-kalydria|Kalidria]]{lang="helo"} before the festival fills the inns. Patron families compete to fund productions. The city honors [[lore-zunelasdty|Zunelas]]{lang="vyl"}, patron of artists. Watch [[lore-unreceived|The Unreceived]] for a quarrel with [[affiliation-korinthea|Marthelea]]{lang="helo"} played out on the stage.
 
-**For public service**, compare the temple courts of Marthelea with [[place-athenikos2|Ghenthos]]. The [[affiliation-athenikos|city-state]] names each year for its presiding officer, the arsir. Learn whose name to look for before trying to date an account.
+**For public service**, compare the temple courts of [Marthelea]{lang="helo"} with [[place-athenikos2|Ghenthos]]{lang="helo"}. The [[affiliation-athenikos|city-state]] names each year for its presiding officer, the [arsir]{lang="helo"}. Learn whose name to look for before trying to date an account.
 
 ## Glossary {#glossary}
 
@@ -145,24 +161,24 @@ See [[lore-helioniteclt#glossary|the full cultural glossary]], [[lore-vylariancl
 
 ## Read On {#read-on}
 
-What do the schools argue about?
-: Start with [[lore-silentdinner|The Dinner of the Silent Passage]] on the fate of the dead. For a companion's education read [[lore-veillessons|The Lessons of the Silver Veil]].
+What do the schools teach about death?
+: Start with [[lore-silentdinner|The Dinner of the Silent Passage]] on the fate of the dead.
 
 Why does a free city strike imperial money?
-: Read [[lore-helionscnq|The Conquest of Helionis]] and [[affiliation-ctysttshlns#history|the history of the cities]]. For the academies see [[lore-panepistfnd|the founding of the Epistémion]].
+: Read The Conquest of [[lore-helionscnq|Helionis]]{lang="helo"} and [[affiliation-ctysttshlns#history|the history of the cities]]. For the academies see the founding of the [[lore-panepistfnd|Epistémion]]{lang="helo"}.
 
 Who feeds the towns?
 : Try [[lore-terracemsrs|The Measures of the Terraces]] for the farmer's year and [[place-helionis#hinterland|the country beyond the walls]].
 
-**For the Game Master** · [[doc-helionisgm|Helionis (GM)]]
+**For the Game Master** · [[doc-helionisgm|Helionis]]{lang="helo"} (GM)
 
-## Everything in Helionis {#everything-in-helionis}
+## Everything in [Helionis]{lang="helo"} {#everything-in-helionis}
 
 Go to [polities](#helionis-polities) · [cultures and peoples](#helionis-cultures) · [regions](#helionis-regions) · [cities and towns](#helionis-towns) · [sites and features](#helionis-sites) · [associations and houses](#helionis-associations) · [people](#helionis-people).
 
 ### Polities {#helionis-polities}
 
-Helionis is a confederation of independent city-states. The confederation is listed first, and the city-states follow in their own section.
+[Helionis]{lang="helo"} is a confederation of independent city-states. The confederation is listed first, and the city-states follow in their own section.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (

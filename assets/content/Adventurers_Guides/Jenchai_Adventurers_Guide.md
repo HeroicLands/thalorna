@@ -30,13 +30,13 @@ data: {packFolder: adventurersguides, culture: jenchaiclt}
 >
 > Only then did the man put a hand out to the gatepost, and the guards came forward to take his arms.
 
-_From [[lore-jenchaiclt|The Jenchai]] and [[place-jenchairgn|the Jenchai Region]]._
+From The [[lore-jenchaiclt|jenchai]]{lang="jurt"} and the [[place-jenchairgn|jenchai]]{lang="jurt"} Region.
 
-The retainer has kept his lord's word better than the lord remembered it. In [[place-jenchairgn|Jenchai]], a lord can give a retainer a name, a seat in the hall and enough rice to feed a family. In return the retainer owes him a lifetime of service. Suppose you're the steward. Do you interrupt your lord at his meal or leave the man kneeling in the snow?
+The retainer has kept his lord's word better than the lord remembered it. In [[place-jenchairgn|jenchai]]{lang="jurt"}, a lord can give a retainer a name, a seat in the hall and enough rice to feed a family. In return the retainer owes him a lifetime of service. Suppose you're the steward. Do you interrupt your lord at his meal or leave the man kneeling in the snow?
 
 Visitors have reason to learn whose word counts too. The Emperor can grant a lord the right to rule a mountain. Getting a cart of the [[affiliation-jenchaiempr|Emperor's own rice]] across that mountain takes the lord's help.
 
-Every road to court crosses the [[place-zujufrry|Zuju Ferry]]. The lord of [[affiliation-muwojaidmn|Muwojai]] can learn who went to court even when the seal on a letter stays whole. Give the clerk your party's name and size. You can keep your errand to yourself.
+Every road to court crosses the [[place-zujufrry|zuju]]{lang="jurt"} Ferry. The lord of [[affiliation-muwojaidmn|muwojai]]{lang="jurt"} can learn who went to court even when the seal on a letter stays whole. Give the clerk your party's name and size. You can keep your errand to yourself.
 
 ## A Character from Here {#a-character-from-here}
 
@@ -54,13 +54,13 @@ For a local character, choose a [[lore-jenchaiclt|household and a duty]] and fin
 ## At a Glance {#at-a-glance}
 
 How many mountains?
-: Nine volcanic peaks on two islands east of [[affiliation-tantsouempr|Tantsou]], home to about 500,000 people. Eight mountains are domains, each held by a house. The ninth, [[place-zojai|Zojai]], belongs to the Emperor.
+: Nine volcanic peaks on two islands east of [[affiliation-tantsouempr|tantsou]]{lang="tant"}, home to about 500,000 people. Eight mountains are domains, each held by a house. The ninth, [[place-zojai|zojai]]{lang="jurt"}, belongs to the Emperor.
 
 Who rules?
-: A great lord called a _Dauzhwo_ leads each of the eight houses. Each lord has his own army, courts, taxes and often a fleet. The Emperor has a household guard. He cannot leave Zojai.
+: A great lord called a [dauzhwo]{lang="jurt"} leads each of the eight houses. Each lord has his own army, courts, taxes and often a fleet. The Emperor has a household guard. He cannot leave [zojai]{lang="jurt"}.
 
 Where is court?
-: [[place-lengwou|Lengwou]], the Dawn Court, sits low on the slope below the palace. Foreign ambassadors go as far as the capital. The upper slope is closed to them.
+: [[place-lengwou|lengwou]]{lang="jurt"}, the Dawn Court, sits low on the slope below the palace. Foreign ambassadors go as far as the capital. The upper slope is closed to them.
 
 What do people speak?
 : [[skill-jurthatlng|Jurthati]]. Your first verb tells everyone who ranks above whom.
@@ -69,11 +69,15 @@ How do you reckon pay?
 : A **bale** is enough rice to feed one adult for a year. A retainer counts pay in bales. A village can pay its share in fish, salt, charcoal or other local produce.
 
 When does the year turn?
-: The islands keep the [[lore-clndrstrlgy|mainland calendar]]. Families clean their shrines and burn the year's spent spirit paper. At first light on New Year's Day the Emperor performs the Dawn Rite at [[place-zojaishrn|Zojai's summit shrine]].
+: The islands keep the [[lore-clndrstrlgy|mainland calendar]]. Families clean their shrines and burn the year's spent spirit paper. At first light on New Year's Day the Emperor performs the Dawn Rite at [[place-zojaishrn|zojai]]{lang="jurt"}'s summit shrine.
 
 ## The Household and the Hall
 
-At dawn, sweep the shrine, light the brazier and set out food for the ancestors. In a retainer's house there's one more tablet to feed, for the family of the lord. In the courtyard the morning drill has begun. The same hall teaches sword work, formal writing and how to fit a thought into a counted verse.
+At dawn, sweep the shrine, light the brazier and set out food for the ancestors. In a retainer's house there's one more tablet to feed, for the family of the lord. In the courtyard the morning drill has begun.
+
+: First frost on the strait
+
+In your lord's hall you learn sword work, formal writing and how to fit a thought into a counted verse.
 
 ::: {.verse form=counted-verse lang=en work=jenchai-guide}
 First frost on the strait./
@@ -97,44 +101,44 @@ A commoner ordinarily has no granted name. War service can win one. At ten, ever
 
 For every ten parts of the village assessment, four go to whoever holds the village and six stay at home. The village also owes thirty days of labor each year on the castle, roads and fields. When a neighbor can no longer work, other households cover those days. If the harvest comes up short, the headman answers for everyone and the village carries the debt together.
 
-Most disputes stay with the headman and elders. A quarrel between villages, a case involving a retainer or a crime of blood goes to the lord's judge. A village that pays in full has the right to stay on its land. Outside these bonds live the [[lore-noutsou|Nwitsou]], slaves and outcasts who have no such claim on a lord.
+Most disputes stay with the headman and elders. A quarrel between villages, a case involving a retainer or a crime of blood goes to the lord's judge. A village that pays in full has the right to stay on its land. Outside these bonds live the [[lore-noutsou|nwitsou]]{lang="jurt"}, slaves and outcasts who have no such claim on a lord.
 
 ### On either side of the shrine gate
 
 At each summit shrine, a woman of the ruling house dances to a drum. At every shrine except the Emperor's, a few others join her. Fever has seized them, and they can come from any caste. As they dance, a voice speaks through them. It claims to be the mountain or one of the lord's dead.
 
-These dancers are the [[affiliation-ninwo|Ninwo]]. Inside the gate a Ninwo outranks every minister. While the voice speaks, even the lord kneels. Outside the gate she has the standing of her birth. A lord's sister gives up her granted name and any marriage to take her seat at the shrine. A possession can leave her exhausted for days.
+These dancers are the [[affiliation-ninwo|ninwo]]{lang="jurt"}. Inside the gate a [ninwo]{lang="jurt"} outranks every minister. While the voice speaks, even the lord kneels. Outside the gate she has the standing of her birth. A lord's sister gives up her granted name and any marriage to take her seat at the shrine. A possession can leave her exhausted for days.
 
-The [[lore-tanchei|Tanchei]] look after the shrine's lands and record what the voice says. People disagree about who speaks. A lord can leave a question and its answer under seal, for the day a voice claims to be his after his death.
+The [[lore-tanchei|tanchei]]{lang="jurt"} look after the shrine's lands and record what the voice says. People disagree about who speaks. A lord can leave a question and its answer under seal, for the day a voice claims to be his after his death.
 
 ## A Throne Short of Rice
 
-The people of Jenchai say heaven took the right to rule from mainland Tantsou and gave it to their Emperor. They call that right the [[lore-mandatehvn|Celestial Mandate]]. The islanders trace an unbroken imperial line back to the governor who led the [[lore-jenchaiscs|secession]]. They point to the wars and conquests that broke the dynasties of Tantsou. The mainland still counts the islands as a rebel province. For nine centuries the two shores have traded raids as well as goods.
+The people of [jenchai]{lang="jurt"} say heaven took the right to rule from mainland [tantsou]{lang="tant"} and gave it to their Emperor. They call that right the [[lore-mandatehvn|Celestial Mandate]]. The islanders trace an unbroken imperial line back to the governor who led the [[lore-jenchaiscs|secession]]. They point to the wars and conquests that broke the dynasties of [tantsou]{lang="tant"}. The mainland still counts the islands as a rebel province. For nine centuries the two shores have traded raids as well as goods.
 
-Jenchai's own line came close to breaking in the [[lore-empseatwar|War of the Empty Seat]]. [[being-fuzoretired|Fuzo]] gave up the throne to secure the peace. His son [[being-weilengjnch|Weileng]] was eleven. Now twenty, he must support his father's household as well as his own. Each great lord collects the income from one village for the court and forwards as much as he chooses. In 639 AF the court received 4,100 bales against expenses of 9,000.
+[jenchai]{lang="jurt"}'s own line came close to breaking in the [[lore-empseatwar|War of the Empty Seat]]. [[being-fuzoretired|fuzo]]{lang="jurt"} gave up the throne to secure the peace. His son [[being-weilengjnch|weileng]]{lang="jurt"} was eleven. Now twenty, he must support his father's household as well as his own. Each great lord collects the income from one village for the court and forwards as much as he chooses. In 639 AF the court received 4,100 bales against expenses of 9,000.
 
 Whenever a mountain changes hands, the Emperor issues the document that recognizes its new lord. He also sets the order of the envoys at the Dawn Rite. One step nearer the front can be worth a winter's bargaining.
 
-His greatest gift is the office of _Teng Ja_, Heaven's Blade. This lord speaks for the Emperor and can keep the peace between the houses by force. The office has stood empty since [[being-henwohojujai|Hojujai Henwo]] died in 629 AF. It goes to a lord the Emperor chooses. A son has no right to inherit it.
+His greatest gift is the office of [teng ja]{lang="jurt"}, Heaven's Blade. This lord speaks for the Emperor and can keep the peace between the houses by force. The office has stood empty since [[being-henwohojujai|hojujai henwo]]{lang="jurt"} died in 629 AF. It goes to a lord the Emperor chooses. A son has no right to inherit it.
 
 ### Where the eight houses stand
 
 The Strait
-: [[affiliation-shuiwojaidmn|Shuiwojai]] has the largest army and fleet. Its lord [[being-henzoshuiwo|Henzo]] has covered the court's shortfall in silver for three years and petitioned for the office. [[affiliation-rinjaidmn|Rinjai]], the raiders' island, backs him.
+: [[affiliation-shuiwojaidmn|shuiwojai]]{lang="jurt"} has the largest army and fleet. Its lord [[being-henzoshuiwo|henzo]]{lang="jurt"} has covered the court's shortfall in silver for three years and petitioned for the office. [[affiliation-rinjaidmn|rinjai]]{lang="jurt"}, the raiders' island, backs him.
 
 The loyalists
-: [[affiliation-hojujaidmn|Hojujai]] holds the burning mountain. [[being-reweihojujai|Hojujai Rewei]] rules for her fourteen-year-old son. She and Muwojai, which holds the roads to court, want the office kept for him or left empty.
+: [[affiliation-hojujaidmn|hojujai]]{lang="jurt"} holds the burning mountain. [[being-reweihojujai|hojujai rewei]]{lang="jurt"} rules for her fourteen-year-old son. She and [muwojai]{lang="jurt"}, which holds the roads to court, want the office kept for him or left empty.
 
 The independent houses
-: [[affiliation-zenjaidmn|Zenjai]] needs grain in the cold north. [[affiliation-wojaidmn|Wojai]] has the best harbor in the islands. Either can tip the balance. The swordsmiths of [[affiliation-tsuijaidmn|Tsuijai]] work the iron mountain. [[affiliation-wejaidmn|Wejai]] holds the typhoon coast. Both houses are still free to choose.
+: [[affiliation-zenjaidmn|zenjai]]{lang="jurt"} needs grain in the cold north. [[affiliation-wojaidmn|wojai]]{lang="jurt"} has the best harbor in the islands. Either can tip the balance. The swordsmiths of [[affiliation-tsuijaidmn|tsuijai]]{lang="jurt"} work the iron mountain. [[affiliation-wejaidmn|wejai]]{lang="jurt"} holds the typhoon coast. Both houses are still free to choose.
 
 ## Before You Go {#before-you-go}
 
 Greet a host
-: _Rayo meno_ means hello. _Rayo nou_ welcomes someone into your company. Say _Zan chu tsen un kai_ for thank you. The reply is _Shui ji_, a small task.
+: [rayo meno]{lang="jurt"} means hello. [rayo nou]{lang="jurt"} welcomes someone into your company. Say [zan chu tsen un kai]{lang="jurt"} for thank you. The reply is [shui ji]{lang="jurt"}, a small task.
 
 Give the house first
-: In [[being-wojaidoja|Wojai Doja]], Wojai is the house and Doja the lord. Say Jenchai as _JEN-chye_, with the last syllable rhyming with eye. See [[skill-jurthatlng#making-names|Jurthati names]] and [[doc-prnncthlrn|Pronouncing Thalorna]].
+: In [[being-wojaidoja|wojai doja]]{lang="jurt"}, [wojai]{lang="jurt"} is the house and [doja]{lang="jurt"} the lord. Say [jenchai]{lang="jurt"} as JEN-chye, with the last syllable rhyming with eye. See [[skill-jurthatlng#making-names|Jurthati names]] and [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 In a hall
 : Wait for your seat. Moving closer to the lord claims a favor he may never have granted. If you've taken the wrong place, stand and ask to be shown yours. In an audience, whoever speaks first has asked for something.
@@ -143,27 +147,27 @@ To refuse
 : Name the difficulty. "My lord, the road is closed to me" can mean "I cannot do it." When a lord names a difficulty, listen for a refusal. "Does my lord answer?" is as far as you can press him.
 
 To disagree
-: A retainer can put an objection humbly once. An oath binds the house for generations. At the extreme, a ritual death called _Rwising_ can protest an order. The lord has to answer for it before the hall.
+: A retainer can put an objection humbly once. An oath binds the house for generations. At the extreme, a ritual death called [ruizi]{lang="jurt"} can protest an order. The lord has to answer for it before the hall.
 
 At the shrine
-: Address a Ninwo inside the gate as you would a lord. Never interrupt the voice. Down in the hall, follow the order of seats there.
+: Address a [ninwo]{lang="jurt"} inside the gate as you would a lord. Never interrupt the voice. Down in the hall, follow the order of seats there.
 
 ### From the strait to court
 
-Allow a day or two to cross the [[place-easternstrt|Eastern Strait]]. Island raiders lie in wait off mainland harbors when the rice ships sail. Tantsou sends patrols and, from time to time, an invasion fleet. Storms and currents have [[place-easternstrt#the-wrecked-fleets|wrecked every one of those fleets]].
+Allow a day or two to cross the [[place-easternstrt|Eastern Strait]]. Island raiders lie in wait off mainland harbors when the rice ships sail. [tantsou]{lang="tant"} sends patrols and, from time to time, an invasion fleet. Storms and currents have [[place-easternstrt#the-wrecked-fleets|wrecked every one of those fleets]].
 
-Mainland traders bring tea, silver, jade and bronze and take home blades, lacquer, silk, dried fish and salt. Your ship needs permission from the house that controls each stretch of water. Rinjai's raiders watch the mouth. Shuiwojai's fleet holds the water off [[place-rojai|Rojai]].
+Mainland traders bring tea, silver, jade and bronze and take home blades, lacquer, silk, dried fish and salt. Your ship needs permission from the house that controls each stretch of water. [rinjai]{lang="jurt"}'s raiders watch the mouth. [shuiwojai]{lang="jurt"}'s fleet holds the water off [[place-rojai|rojai]]{lang="jurt"}.
 
 Give your port of departure at the quay. In the storm months leave the drowned soldiers' gear where it lies. Pilots refuse to carry a mainland soldier's sword or a company seal. A crew that finds one aboard throws it over at the first headland.
 
-At [[place-yuwu|Yuwu]], the largest castle town, the Woju families enter the berths on the bay of [[place-yujai|Yujai]]. For court, take the road to Zuju and have your count ready for the ferry clerk. For a winter journey north to [[place-buiwu|Buiwu]], remember that Zenjai gets one harvest a year. Find out who is feeding your party before you promise to bring extra hands.
+At [[place-yuwu|yuwu]]{lang="jurt"}, the largest castle town, the [woju]{lang="jurt"} families enter the berths on the bay of [[place-yujai|yujai]]{lang="jurt"}. For court, take the road to [zuju]{lang="jurt"} and have your count ready for the ferry clerk. For a winter journey north to [[place-buiwu|buiwu]]{lang="jurt"}, remember that [zenjai]{lang="jurt"} gets one harvest a year. Find out who is feeding your party before you promise to bring extra hands.
 
 ## Glossary {#glossary}
 
-_Dauzhwo_
+[dauzhwo]{lang="jurt"}
 : The great lord of one of the eight domains.
 
-_Teng Ja_
+[teng ja]{lang="jurt"}
 : Heaven's Blade, the great lord empowered to keep the peace for the Emperor.
 
 ```sql {layout=glossary section-level=3}
@@ -175,23 +179,23 @@ See the [[lore-jenchaiclt#glossary|islands' glossary]] and [[skill-jurthatlng#le
 ## Read On {#read-on}
 
 Why do the two shores claim the same right?
-: [[lore-hstryjenchai|The History of Jenchai]] tells how the province broke away.
+: The History of [[lore-hstryjenchai|jenchai]]{lang="jurt"} tells how the province broke away.
 
 What does a lord owe his people?
-: [[lore-jenchaiclt|Jenchai life]] follows service through childhood, disgrace and death.
+: [[lore-jenchaiclt|jenchai]]{lang="jurt"} life follows service through childhood, disgrace and death.
 
 Who speaks for a mountain?
-: [[affiliation-ninwo|The Ninwo]] describes the seat a woman inherits and the fever that can call anyone.
+: The [[affiliation-ninwo|ninwo]]{lang="jurt"} describes the seat a woman inherits and the fever that can call anyone.
 
-**For the Game Master** · [[doc-jenchaigm|Jenchai (GM)]]
+**For the Game Master** · [[doc-jenchaigm|jenchai]]{lang="jurt"} (GM)
 
-## Everything in Jenchai {#everything-in-jenchai}
+## Everything in [jenchai]{lang="jurt"} {#everything-in-jenchai}
 
 Go to [polities](#jenchai-polities) · [cultures and peoples](#jenchai-cultures) · [regions](#jenchai-regions) · [cities and towns](#jenchai-towns) · [sites and features](#jenchai-sites) · [associations and houses](#jenchai-associations) · [people](#jenchai-people).
 
 ### Polities {#jenchai-polities}
 
-Jenchai is an empire of domains. Each domain belongs to a great house.
+[jenchai]{lang="jurt"} is an empire of domains. Each domain belongs to a great house.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (
@@ -367,7 +371,7 @@ ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLL
 
 ### Cities and towns {#jenchai-towns}
 
-The eight castle towns and the capital appear below. For smaller villages, follow the domain in [Polities](#jenchai-polities). For example, [[affiliation-zenjaidmn|Zenjai]] lists the northern settlements, and [[place-zujufrry|the ferry]] describes Zuju village.
+The eight castle towns and the capital appear below. For smaller villages, follow the domain in [Polities](#jenchai-polities). For example, [[affiliation-zenjaidmn|zenjai]]{lang="jurt"} lists the northern settlements, and [[place-zujufrry|the ferry]] describes [zuju]{lang="jurt"} village.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (

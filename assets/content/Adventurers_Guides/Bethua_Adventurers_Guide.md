@@ -28,11 +28,11 @@ data: {packFolder: adventurersguides, culture: bethuanclt}
 >
 > He walked up the quay a step behind the woman in the blue mantle, and nobody looked at him at all.
 
-From [[lore-bethuanclt|the Bethuans]], [[affiliation-spearsisterhood|the Spear-Sisterhood]] and [[place-bethura|Bethura]]{lang="beth"}.
+From [[lore-bethuanclt|Bethuan]]{lang="beth"} custom, [[affiliation-spearsisterhood|the Spear-Sisterhood]] and [[place-bethura|Bethura]]{lang="beth"}.
 
 House [Khalath-Mara]{lang="beth"} now holds the sword and answers for the young man until his ship leaves. If you're the captain's son, what will you owe the woman in blue when you come back for your father's sword?
 
-In the Matriarchy of [[affiliation-mtrrchybth|Bethua]]{lang="beth"}, a Bethuan man outside the warrior order called the [[affiliation-spadai|Spadai]]{lang="beth"} faces the death penalty for possessing a weapon. A foreign man can trade in his own name here. How far the [[lore-bethuanclt#the-place-of-men|law on men]] applies to his weapons is a question for the guards. **Leave your sword aboard.**
+In the Matriarchy of [[affiliation-mtrrchybth|Bethua]]{lang="beth"}, a [Bethuan]{lang="beth"} man outside the warrior order called the [[affiliation-spadai|Spadai]]{lang="beth"} faces the death penalty for possessing a weapon. A foreign man can trade in his own name here. How far the [[lore-bethuanclt#the-place-of-men|law on men]] applies to his weapons is a question for the guards. **Leave your sword aboard.**
 
 If you grew up here, "Whose man are you?" has an ordinary answer. A man works for the woman who holds him. A shipwright can put a price on every plank, but only his mistress can promise you his labor. A House owns its workshops, orchards and ships. Its head, the [Dómissa]{lang="beth"} or House-Mother, chooses a daughter to inherit her authority.
 
@@ -61,12 +61,12 @@ Choose a beginning or roll a d4. The first three start in [Bethua]{lang="beth"}.
 | 3   | You drill the women of a village levy. Your daughter can beat you with a spear.                           | Do you urge her to join the [[affiliation-spearsisterhood\|Spear-Sisterhood]] or ask her to stay and train the next recruits? |
 | 4   | You came from abroad to buy oil for your father. You can taste when a jar has turned.                     | Your father's oldest supplier offers a discount on a poor batch. What would make you accept it?                               |
 
-For upbringing and training, see [[lore-bethuanclt#the-house-at-every-age|life in a Bethuan House]]. Jump to [money and manners](#before-you-go), [titles](#glossary) or the [directory](#everything-in-bethua).
+For upbringing and training, see [[lore-bethuanclt#the-house-at-every-age|life in a House]]. Jump to [money and manners](#before-you-go), [titles](#glossary) or the [directory](#everything-in-bethua).
 
 ## At a Glance {#at-a-glance}
 
 Where
-: Find the [[place-bethuargn|Bethua]]{lang="beth"} Region between the [[place-okharisrgn|Okharis]]{lang="okha"} Region and the [[place-aukhelathrgq|Au'Khelathu]]{lang="khel"} Region, on the southern shore of the [[place-vylarianse|Vilérian Sea]]. About three million people live here. Only one in twenty lives in a town or city.
+: Find the [[place-bethuargn|Bethua]]{lang="beth"} Region between the [[place-okharisrgn|okharis]]{lang="okha"} Region and the [[place-aukhelathrgq|au'khelathu]]{lang="khel"} Region, on the southern shore of the [[place-vylarianse|Vilérian Sea]]. About three million people live here. Only one in twenty lives in a town or city.
 
 Where to begin
 : [[place-bethura|Bethura]]{lang="beth"} for a berth or a letter of credit, [[place-ashira|Oshira]]{lang="beth"} for oil and wine, [[place-sehela|Sehela]]{lang="beth"} for the grain fields.
@@ -75,19 +75,19 @@ Who rules
 : [[being-amithenakrvn|Amithena]]{lang="beth"} of House [Kervanion]{lang="beth"} is the [Metrissa]{lang="beth"}, queen and high priestess. Your House-Mother hears family disputes. The governor of a canton, or province, holds the local courts and sets water quotas.
 
 Work and pay
-: Ships, farms and workshops belong to Houses. The realm uses [[lore-aukhlthcrncy|Khelathi weights and money]]. For a large payment ask whose seal stands behind it.
+: Ships, farms and workshops belong to Houses. The realm uses [[lore-aukhlthcrncy|khelathi]]{lang="khel"} weights and money. For a large payment ask whose seal stands behind it.
 
 Speech and worship
-: People write [[skill-bethunlng|Bethuan]] in a local form of [[skill-helnkscrpt|Helónika]]{lang="helo"}. The high priestesses of three goddesses share in government. Sailors, soldiers and smiths also worship gods of their own trades.
+: People write [[skill-bethunlng|Bethuan]]{lang="beth"} in a local form of [[skill-helnkscrpt|Helónika]]{lang="helo"}. The high priestesses of three goddesses share in government. Sailors, soldiers and smiths also worship gods of their own trades.
 
 The year
-: In 640 AF the neighboring empire counts [[lore-khelathclndr|2750 from the First Occasion]]. Bethuan clerks borrow much of their calendar vocabulary from the east.
+: In 640 AF the neighboring empire counts [[lore-khelathclndr|2750 from the First Occasion]]. [Bethuan]{lang="beth"} clerks borrow much of their calendar vocabulary from the east.
 
 ## Whose name goes on the roll?
 
 A daughter takes her mother's House name. If you're born a son, the clerk enters you under your mother's House too. Your mother answers for you first, then the matriarch, then the wife or mistress to whom you're bound. You can't own property or inherit it. The woman responsible for you must speak for you in court.
 
-Even a freeborn man is property in Bethuan law. Some men are slaves bought and sold outright. A fine craftsman may earn the courtesy title [kiris]{lang="beth"}, meaning master. The title gives him no legal rights.
+Even a freeborn man is property in [Bethuan]{lang="beth"} law. Some men are slaves bought and sold outright. A fine craftsman may earn the courtesy title [kiris]{lang="beth"}, meaning master. The title gives him no legal rights.
 
 One place a man speaks in his own name is at the end of his life. A priest of the Faith of [[affiliation-selmoros|Sélmoros]]{lang="elav"} hears his last testimony. The temple records it under his own name. The women who open a new well read The Testimony of [[lore-risakostest|Rísakos]]{lang="beth"}, a digger who cared very much about that distinction.
 
@@ -97,7 +97,7 @@ A girl in a prosperous House can learn to read the rolls and draft a warrant. A 
 
 Your mother can choose any of her daughters to follow her. She names her heir in public. A daughter passed over usually takes a lesser office in the House. Imagine spending years learning to keep the books, then handing the seal to your youngest sister. Would you trust anyone else to keep the accounts for her?
 
-Free girls learn the spear and [[skill-charissa|Kharessa]]{lang="beth"}, a fighting art of kicks and open hands. The Spear-Sisterhood trains women from youth. The only Bethuan men allowed arms are the [Spadai]{lang="beth"}, sworn eunuch-warriors whom the crown equips. A mother can put her son forward for the order.
+Free girls learn the spear and [[skill-charissa|Kharessa]]{lang="beth"}, a fighting art of kicks and open hands. The Spear-Sisterhood trains women from youth. The only [Bethuan]{lang="beth"} men allowed arms are the [Spadai]{lang="beth"}, sworn eunuch-warriors whom the crown equips. A mother can put her son forward for the order.
 
 [Dorashos]{lang="beth"}, the warrior in the song, went among angry oarsmen with his sword sheathed and named their mothers' Houses. The men went back to work. Within a week the Houses opened their granaries.
 
@@ -107,7 +107,7 @@ At [Sehela]{lang="beth"}, House [Khalithon]{.name data-type="affiliation/lineage
 
 A steward keeps the House's list of tenants and shares. A priestess opens the gates. If your barley starts to dry out before your turn, you have a good reason to ask both women for help. They disagree about who has the last word. Open the gate yourself out of turn and you answer to the Order.
 
-The neighboring Empire of [[affiliation-empireakhlth|Au'Khelathu]]{lang="khel"} has had two low floods in a row. Its people need grain. [Sehela]{lang="beth"}'s water comes from the hills, so its farmers have a surplus.
+The neighboring Empire of [[affiliation-empireakhlth|au'khelathu]]{lang="khel"} has had two low floods in a row. Its people need grain. [Sehela]{lang="beth"}'s water comes from the hills, so its farmers have a surplus.
 
 The [[affiliation-councilhouses|Council of Houses]] wants to sell. The empire helped [Bethua]{lang="beth"} win its freedom, and the sale would bring money into the Houses. The [[affiliation-sacredcollege|Sacred College]] wants to keep the grain in [Bethua]{lang="beth"} against a dry year. The [Metrissa]{lang="beth"} has to choose. For [[being-tazithakhlthn|Tázitha]]{lang="beth"} of House [Khalithon]{lang="beth"}, a sale means a profit for her House and a smaller reserve for her tenants.
 
@@ -123,11 +123,11 @@ For a question the accounts can't settle, a House may consult the oracle of [[af
 
 ## Before You Go {#before-you-go}
 
-**At the quay.** A Bethuan woman gives her House before her own name. Follow her example if you represent a House. Put the title before the name. "Good morning, [Dómissa]{lang="beth"} [Tázitha]{lang="beth"}. I speak for my House." Ask for the woman who can seal the bargain. If you've already settled a price with a man, take the terms to her for agreement. See the [[doc-titlelexcn|Title Lexicon]].
+**At the quay.** A [Bethuan]{lang="beth"} woman gives her House before her own name. Follow her example if you represent a House. Put the title before the name. "Good morning, [Dómissa]{lang="beth"} [Tázitha]{lang="beth"}. I speak for my House." Ask for the woman who can seal the bargain. If you've already settled a price with a man, take the terms to her for agreement. See the [[doc-titlelexcn|Title Lexicon]].
 
-A foreign man can make a contract in his own name here. Expect cool treatment and honor the authority of the woman across the table. A foreign woman can trade directly with her. Official representatives of [Au'Khelathu]{lang="khel"} receive particular courtesy regardless of sex.
+A foreign man can make a contract in his own name here. Expect cool treatment and honor the authority of the woman across the table. A foreign woman can trade directly with her. Official representatives of [au'khelathu]{lang="khel"} receive particular courtesy regardless of sex.
 
-**Arms.** For a Bethuan man outside the [Spadai]{lang="beth"}, possessing a weapon or armor carries the death penalty. Martial training is forbidden too. If you're a foreign man, leave your sword and armor aboard. The guards on the quay have to decide how the law applies to you.
+**Arms.** For a [Bethuan]{lang="beth"} man outside the [Spadai]{lang="beth"}, possessing a weapon or armor carries the death penalty. Martial training is forbidden too. If you're a foreign man, leave your sword and armor aboard. The guards on the quay have to decide how the law applies to you.
 
 **Words to listen for.** The [en-telekas]{lang="beth"} is the quay, a [khabetun]{lang="beth"} a bonded warehouse and the [et-degan]{lang="beth"} the customs charge on your goods. Say [Bethua]{lang="beth"} (beh-THOO-ah), [Bethura]{lang="beth"} (beh-THOO-rah) and [Dómissa]{lang="beth"} (DOH-mee-sah). See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
@@ -135,11 +135,11 @@ A foreign man can make a contract in his own name here. Expect cool treatment an
 
 A [gezan]{lang="khel"} weighs ten [qelu]{lang="khel"}. Name the metal as well as the weight. One silver [qelu]{lang="khel"} buys as much as ten copper [qelu]{lang="khel"}.
 
-| At Khelathi rates     | Copper [qelu]{lang="khel"} |
-| --------------------- | -------------------------: |
-| Common inn meal       |                        2–4 |
-| Day of common labor   |                        2–4 |
-| Night at a common inn |                         10 |
+| At [khelathi]{lang="khel"} rates | Copper [qelu]{lang="khel"} |
+| -------------------------------- | -------------------------: |
+| Common inn meal                  |                        2–4 |
+| Day of common labor              |                        2–4 |
+| Night at a common inn            |                         10 |
 
 A bed alone can cost several days' pay. For larger sums, [[affiliation-bthntrdhss|The Bethuan Trade-Houses]] issue letters of credit. A Great House accepts another Great House's letter. Ask before taking a Junior House's paper out of its own city.
 
@@ -159,12 +159,12 @@ A **House** is the kin group that owns the property and answers for its members.
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-bethuanclt' AND common
 ```
 
-See the [[lore-bethuanclt#glossary|Bethuan glossary]] for offices and waterworks, the [[lore-khelathiclt#glossary|Khelathi glossary]] for borrowed terms and the [[skill-bethunlng#dictionary|Bethuan dictionary]] for words in both registers.
+See the [[lore-bethuanclt#glossary|full cultural glossary]] for offices and waterworks, the [[lore-khelathiclt#glossary|khelathi]]{lang="khel"} glossary for borrowed terms and the [[skill-bethunlng#dictionary|Bethuan]]{lang="beth"} dictionary for words in both registers.
 
 ## Read On {#read-on}
 
 Choosing a name?
-: Start with [[skill-bethunlng#naming-traditions|names at home and in public]] and [[lore-bethuanclt|Bethuan customs]].
+: Start with [[skill-bethunlng#naming-traditions|names at home and in public]] and [[lore-bethuanclt|household customs]].
 
 Who can speak for a House?
 : Read [[lore-headofroll|The Head of the Roll]] at the taking of a seal. For the oarsmen's answer try How [[lore-jubenoswine|Júbenos]]{lang="beth"} Sold the Captain's Wine.

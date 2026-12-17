@@ -8,11 +8,11 @@ tags: []
 data: {packFolder: adventurersguides, culture: aelwythanclt}
 ---
 
-> The master of the cog had a chest below that he would not name, and he did not mean to stop at Reivònmuur. He ordered the lantern doused and the ship put about toward the open coast.
+> The master of the cog had a chest below that he would not name, and he did not mean to stop at [Reivònmuur]{lang="aelw"}. He ordered the lantern doused and the ship put about toward the open coast.
 >
 > Fog lay on the water so thick that the crew could not see the bowsprit. The sound of the sea against the hull was close and flat. They had run an hour in the dark when a bell began to ring on the starboard bow, small and patient. A boat came out of the mist with a gray lantern in her stern.
 >
-> The officer in her was a woman in a long charcoal coat with a brass chain of office at her throat. She did not raise her voice. "Reivònmuur is the other way, captain."
+> The officer in her was a woman in a long charcoal coat with a brass chain of office at her throat. She did not raise her voice. "[Reivònmuur]{lang="aelw"} is the other way, captain."
 >
 > Beside the officer a man held a tray lined with gray felt. The master looked at the chain, then at the tray. He gave the order to come about.
 >
@@ -22,15 +22,33 @@ data: {packFolder: adventurersguides, culture: aelwythanclt}
 >
 > The officer did not look either. She watched the cog come round, and when it was steady on its heading she let her boat fall astern. The lights on the moor stopped.
 
-_From [[place-eilwith|Eilwìth]], [[affiliation-dunavarsynod|the Synod]] and [[lore-reevesthrees|the Reeve's Threes]]._
+From [[place-eilwith|Eilwìth]]{lang="aelw"}, [[affiliation-dunavarsynod|the Synod]] and [[lore-reevesthrees|the Reeve's Threes]].
 
-The officer reminded the captain where the harbor lay. **The order to turn came from the captain.** The [[affiliation-dunavarsynod|Dúnavarre Synod]] requires ships crossing between [[place-eilwith|Eilwìth]] and the mainland to call at [[place-ravenmoor|Reivònmuur]] in both directions. If a realm lets its ships skip the harbor, the Synod can call its court mages home. The ruler who loses those advisers can't hire replacements.
+The officer reminded the captain where the harbor lay. **The order to turn came from the captain.** The [[affiliation-dunavarsynod|Dúnavarre]]{lang="aelw"} Synod requires ships crossing between [[place-eilwith|Eilwìth]]{lang="aelw"} and the mainland to call at [[place-ravenmoor|Reivònmuur]]{lang="aelw"} in both directions. If a realm lets its ships skip the harbor, the Synod can call its court mages home. The ruler who loses those advisers can't hire replacements.
 
 At the [[place-ravenmoor#the-compulsory-call|inspection quay]], officers examine anything that might be magical, including things a sailor can't explain. They often keep the object and offer compensation. You can refuse in principle.
 
-If you made the crossing to sell wool, the detour costs time. If you're coming home with a family treasure, decide what you're prepared to leave on the quay. The northern run between Stormveld and the Nordlands is a different voyage. Ships on that run go straight to the north coast.
+If you made the crossing to sell wool, the detour costs time. If you're coming home with a family treasure, decide what you're prepared to leave on the quay. The northern run between [Stormveld]{lang="aelw"} and the [[place-nrdlndsrgn|nordlands]]{lang="nord"} is a different voyage. Ships on that run go straight to the north coast.
 
 As for the lights, take your cue from the mate. The fae are strong in the wild country here. Even the borders of the realms bend around some of their haunts.
+
+: A drover in the fog
+
+The young drover in [[lore-roadstops|The Ballad of the Road That Stops]] is taking his master's cattle to the fair.
+
+::: {.verse form=ballad work=fog lang=en}
+The fog came up out of the low ground,/
+As it comes up from the west;/
+He could not see the foremost beast,/
+Nor his hand upon his breast./
+:::
+
+::: {.verse form=ballad work=fog lang=aelw}
+Òp fròm dhò bog dhò fog keim forth,/
+Àz fog kòmeth fròm dhò west,/
+Tìl lost wòz dhò formost òv dhò kain,/
+Ànd hìz hànd òpón hìz brest.
+:::
 
 ## A Character from Here {#a-character-from-here}
 
@@ -48,79 +66,79 @@ Choose a [[lore-aelwythanclt#the-years-of-a-life|household and first post]]. Jum
 ## At a Glance {#at-a-glance}
 
 Where
-: [[place-eilwith|Eilwìth]] lies about 230 miles northwest of [[place-elavendre|Élavendre]], off the western coast of [[place-ankrscntnnt|Ankaris]]. About 670,000 people live on the island. Old forest covers a third of it.
+: [[place-eilwith|Eilwìth]]{lang="aelw"} lies about 230 miles northwest of [[place-elavendre|Élavendre]]{lang="elav"}, off the western coast of [[place-ankrscntnnt|Ankaris]]. About 670,000 people live on the island. Old forest covers a third of it.
 
 Who rules
-: Four realms share the coasts. The Synod governs the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]]. The other courts employ advisers from [[affiliation-ordoarcanis|Thordimalon]], the mages' order. The Synod can withdraw them.
+: Four realms share the coasts. The Synod governs the Kingdom of [[affiliation-kingdmdnvr|Dúnavarre]]{lang="aelw"}. The other courts employ advisers from [[affiliation-ordoarcanis|Thordimalon]]{lang="vyl"}, the mages' order. The Synod can withdraw them.
 
 Where to begin
-: [[place-wraymouth|Reimauth]] for harbor work, [[place-dunmere|Dùnmir]] for the king's court and [[place-koldmere|Koldmir]] for a boat on [[place-eilissa|Lake Eilìssa]].
+: [[place-wraymouth|Reimauth]]{lang="aelw"} for harbor work, [[place-dunmere|Dùnmir]]{lang="aelw"} for the king's court and [[place-koldmere|Koldmir]]{lang="aelw"} for a boat on Lake [[place-eilissa|Eilìssa]]{lang="aelw"}.
 
 Work and pay
 : Grain and wool come from the eastern estates. Fishing, shipping and trade support the ports. Take [[lore-vylrncrncy|Vilérian Currency]].
 
 Speech and worship
-: Use [[skill-aelwthlng|Eilwìthi]] at home. Educated travelers may know [[skill-elvndrlng|Élavendri]] and use [[skill-vylarilng|Vilari]] for lasting records. Temple worship and gifts at local stones can be part of the same day's duties.
+: Use [[skill-aelwthlng|Eilwìthi]] at home. Educated travelers may know [[skill-elvndrlng|Élavendri]]{lang="elav"} and use [[skill-vylarilng|Vilari]]{lang="vyl"} for lasting records. Temple worship and gifts at local stones can be part of the same day's duties.
 
 ## Whose land do you work?
 
-East of the lake, four in five people in the [[affiliation-kngdmldrth|Kingdom of Aldorath]] are bound to the land and its lord. Your household works the lord's fields and its own strips. You can inherit a holding from your parents. The lord's court decides what you owe for it.
+East of the lake, four in five people in the Kingdom of [[affiliation-kngdmldrth|Aldorath]]{lang="aelw"} are bound to the land and its lord. Your household works the lord's fields and its own strips. You can inherit a holding from your parents. The lord's court decides what you owe for it.
 
 If a neighbor disputes a custom, listen to the reeve, the officer who knows the manor's duties by heart. He begins with a saying from [[lore-reevesthrees|The Reeve's Threes]]. At midwinter, listen to [[lore-kingswassail|The Wassail at Kings-hollow]]. The tenants stand at the door of the royal hall and ask for the one tree they're allowed to cut.
 
-Even a king needs consent. At Dùnmir, King [[being-aldrikdrthng|Aldrik Drething]] wants his barons to accept his young son as heir while Aldrik still reigns.
+Even a king needs consent. At [Dùnmir]{lang="aelw"}, King [[being-aldrikdrthng|Aldrik Drething]]{lang="aelw"} wants his barons to accept his young son as heir while [Aldrik]{lang="aelw"} still reigns.
 
 ### The autumn fair
 
-The drove fair at [[place-ashford|Ashford]] gives a serf a rare right to travel far from the manor. Families bring wool and cattle to sell. Stay for [[lore-hildricplay|The Play of Hildrik and the Grukar]] in the inn yards. The drovers act out a war the frontier has little hope of ending.
+The drove fair at [[place-ashford|Ashford]]{lang="aelw"} gives a serf a rare right to travel far from the manor. Families bring wool and cattle to sell. Stay for [[lore-hildricplay|the play]] of [Hildrik]{lang="aelw"} and the [Grukar]{lang="varo"} in the inn yards. The drovers act out a war the frontier has little hope of ending.
 
-A poor harvest reaches beyond the manor too. The same bad weather takes the household's grain and the lord's. The ports of the west and the markets of Dúnavarre depend on those crops.
+A poor harvest reaches beyond the manor too. The same bad weather takes the household's grain and the lord's. The ports of the west and the markets of [Dúnavarre]{lang="aelw"} depend on those crops.
 
 ### A village outside the realms
 
-At Koldmir the villagers own their farms and graze animals together on the moor. Reed bundles and fish dry on racks above the beach. The lake supplies both the thatch on your roof and the fish for supper.
+At [Koldmir]{lang="aelw"} the villagers own their farms and graze animals together on the moor. Reed bundles and fish dry on racks above the beach. The lake supplies both the thatch on your roof and the fish for supper.
 
-[[being-elfithwgdn|Elfith Wigden]], the reed-reeve, keeps the boats and sets the cutting. The village claims the reed beds east of its shore. [[place-brynwold|Brinwold]] disputes the claim. There is no line on the water to tell the cutters where to stop.
+[[being-elfithwgdn|Elfith Wigden]]{lang="aelw"}, the reed-reeve, keeps the boats and sets the cutting. The village claims the reed beds east of its shore. [[place-brynwold|Brinwold]]{lang="aelw"} disputes the claim. There is no line on the water to tell the cutters where to stop.
 
 At dusk, if you have something to ask of the lake, leave bread at the four stones by the shore. The faithful of the [[affiliation-arldnpnthn|Aureldian Pantheon]] also tend household shrines and seek a priest's counsel. In late autumn, families who lost someone to the woods without a grave have [[lore-windownaming|The Naming at the Window]], a lament spoken over a black candle.
 
 ## Before You Go {#before-you-go}
 
-**On arrival.** Bring your cargo list and tell the officers about anything you can't account for. [[being-taliravenvl|Talira Venavel]], Warden of the Ports, decides which relics may cross. A ship sailing from the west of the island to the mainland still has to make the detour. Plan the return journey through the same harbor.
+**On arrival.** Bring your cargo list and tell the officers about anything you can't account for. [[being-taliravenvl|Talira Venavel]]{lang="aelw"}, Warden of the Ports, decides which relics may cross. A ship sailing from the west of the island to the mainland still has to make the detour. Plan the return journey through the same harbor.
 
-| Occasion            | Say                       | Meaning         |
-| ------------------- | ------------------------- | --------------- |
-| Meeting             | _Gùd dei_                 | Hello.          |
-| Receiving a guest   | _Welkòm_                  | Welcome.        |
-| Thanking one person | _Ai thàngk dhii_          | Thank you.      |
-| Answering thanks    | _Ìt ìz not wùrth thàngks_ | You're welcome. |
-| Parting             | _Ferwél_                  | Goodbye.        |
+| Occasion            | Say                                    | Meaning         |
+| ------------------- | -------------------------------------- | --------------- |
+| Meeting             | [Gùd dei]{lang="aelw"}                 | Hello.          |
+| Receiving a guest   | [Welkòm]{lang="aelw"}                  | Welcome.        |
+| Thanking one person | [Ai thàngk dhii]{lang="aelw"}          | Thank you.      |
+| Answering thanks    | [Ìt ìz not wùrth thàngks]{lang="aelw"} | You're welcome. |
+| Parting             | [Ferwél]{lang="aelw"}                  | Goodbye.        |
 
-**Names.** Give the personal name first. A byname often tells you where a family comes from. The ending _-ing_ marks kin. Use a title before the name, as in "King Aldrik," or address a stranger by office. See [[skill-aelwthlng#names|island names]] and the [[doc-titlelexcn|Title Lexicon]].
+**Names.** Give the personal name first. A byname often tells you where a family comes from. The last three letters of [Drething]{lang="aelw"} mark kinship. Use a title before the name, as in "King [Aldrik]{lang="aelw"}," or address a stranger by office. See [[skill-aelwthlng#names|island names]] and the [[doc-titlelexcn|Title Lexicon]].
 
-**Saying it aloud.** Eilwìth is _AYL-with_. The _ì_ sounds like the vowel in _sit_ and the _th_ like the one in _thin_. See [[skill-aelwthlng#pronunciation|Eilwìthi sounds]] and [[doc-prnncthlrn|Pronouncing Thalorna]].
+**Saying it aloud.** Say [Eilwìth]{lang="aelw"} as AYL-with, with the vowel of sit and the last sound of both. See [[skill-aelwthlng#pronunciation|Eilwìthi sounds]] and [[doc-prnncthlrn|Pronouncing Thalorna]].
 
-**At a common inn.** A meal costs 4–8 silver Bits, about a day's common wages. A bed costs 8–16 Bits. Eight Bits make one silver Ardin. A gold Solden buys 160 Ardin.
+**At a common inn.** A meal costs 4–8 silver Bits, about a day's common wages. A bed costs 8–16 Bits. Eight Bits make one silver [Ardin]{lang="vyl"}. A gold [Solden]{lang="vyl"} buys 160 [Ardin]{lang="vyl"}.
 
-**After dark.** Local warnings tell you to keep moving where roads divide, leave the lake unnamed and avoid counting the standing stones. For a road to avoid ask a drover for [[lore-roadstops|The Ballad of the Road That Stops]]. The old stone causeway ends at a bank of oaks.
+**After dark.** Local warnings tell you to keep moving where roads divide, leave the lake unnamed and avoid counting the standing stones. The old stone causeway in the drover's ballad ends at a bank of oaks.
 
 ## Where to Go, and What to Fear
 
-**For a court hearing**, stay at Reivònmuur. The Synod makes the laws and hears cases. [[being-velisndorrvl|Velisande Orravel]] presides. In the west and southwest, the [[affiliation-repblcndrth|Republic of Ondareth]] has a senate and sells public offices. Its first senator, [[being-harwingrymr|Harwin Greimor]], wants another term. For a meeting between the two realms, try [[place-veldareth|Veldareth]].
+**For a court hearing**, stay at [Reivònmuur]{lang="aelw"}. The Synod makes the laws and hears cases. [[being-velisndorrvl|Velisande Orravel]]{lang="aelw"} presides. In the west and southwest, the Republic of [[affiliation-repblcndrth|Ondareth]]{lang="aelw"} has a senate and sells public offices. Its first senator, [[being-harwingrymr|Harwin Greimor]]{lang="aelw"}, wants another term. For a meeting between the two realms, try [[place-veldareth|Veldareth]]{lang="aelw"}.
 
-**For the high valleys**, start at [[place-sunnerslade|Sunnersleid]], where the shelter of the [[place-ironfells|Aiòrnfells]] lets grapes ripen for wine. [[place-caerwynd|Kaerwiind]] watches the mountain approaches. In the [[place-vardainvalleys|Vardain Valleys]], the [[lore-vardain|Vardain]] live under the protection of the [[lore-flkkhazar|Khazár Folk]] of [[place-vorgald|Vorgald]]. [[being-davrimhssk|Davrim Hessek]] speaks for the valleys at the weighing yard below the gate.
+**For the high valleys**, start at [[place-sunnerslade|Sunnersleid]]{lang="aelw"}, where the shelter of the [[place-ironfells|Aiòrnfells]]{lang="aelw"} lets grapes ripen for wine. [[place-caerwynd|Kaerwiind]]{lang="aelw"} watches the mountain approaches. In the [[place-vardainvalleys|Vardain]]{lang="aelw"} Valleys, the [[lore-vardain|Vardain]]{lang="aelw"} live under the protection of the [[lore-flkkhazar|khazár]]{lang="khaz"} Folk of [[place-vorgald|Vorgald]]{lang="aelw"}. [[being-davrimhssk|Davrim Hessek]]{lang="aelw"} speaks for the valleys at the weighing yard below the gate.
 
-On the northern plain, the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] relies on the labor of thralls, people held as property. The Nordmen took the plain sixty years ago. See [[lore-stormveldtkn|the taking of Stormveld]] for the war that prompted the harbor inspections.
+On the northern plain, the Jarldom of [[affiliation-jrldmstrmvld|Stormveld]]{lang="aelw"} relies on the labor of thralls, people held as property. The [Nordmen]{lang="varo"} took the plain sixty years ago. See the taking of [[lore-stormveldtkn|Stormveld]]{lang="aelw"} for the war that prompted the harbor inspections.
 
-**For the western forests**, find out whose ground you intend to cross. The tribes of the [[place-pshtrwldrns|Peshtar Wilderness]] answer to none of the four realms. The [[affiliation-durrask|Durrask]] of the [[place-thornwold|Thornwold]] raid neighboring estates. [[lore-grukaraelwyth|The Grukar of Eilwìth]] have lived in the island's old forest for nearly seven centuries. The [[lore-flksenali|Senali]] receive no visitors at [[place-hallowwood|Seirasto]] on the south coast.
+**For the western forests**, find out whose ground you intend to cross. The tribes of the [[place-pshtrwldrns|peshtar]]{lang="pesh"} Wilderness answer to none of the four realms. The [[affiliation-durrask|durrask]]{lang="pesh"} of the [[place-thornwold|Thornwold]]{lang="aelw"} raid neighboring estates. The [[lore-grukaraelwyth|Grukar]]{lang="varo"} of [Eilwìth]{lang="aelw"} have lived in the island's old forest for nearly seven centuries. The [[lore-flksenali|senali]]{lang="sina"} receive no visitors at [[place-hallowwood|seirasto]]{lang="sina"} on the south coast.
 
 ### Whose orders do you accept? {#campaign}
 
-The [[affiliation-justbladeordr|Order of the Just Blade]] serves as Dúnavarre's army. From [[place-kelivren|Kelivren]] it drives a road into [[place-teilvari|Teilvari]], home of the [[affiliation-saelvri|Seilvri]]. The Synod calls its war a crusade. The Seilvri defend their homes. If you serve the Order, decide which promises you made in your own name and what orders you would refuse.
+The [[affiliation-justbladeordr|Order of the Just Blade]] serves as [Dúnavarre]{lang="aelw"}'s army. From [[place-kelivren|Kelivren]]{lang="aelw"} it drives a road into [[place-teilvari|teilvari]]{lang="pesh"}, home of the [[affiliation-saelvri|seilvri]]{lang="pesh"}. The Synod calls its war a crusade. The [seilvri]{lang="pesh"} defend their homes. If you serve the Order, decide which promises you made in your own name and what orders you would refuse.
 
 ## Glossary {#glossary}
 
-The **compulsory call** is the stop at Reivònmuur on a mainland voyage in either direction. A **jarl** is a lord in the northern tradition. A **thrall** is an enslaved person.
+The **compulsory call** is the stop at [Reivònmuur]{lang="aelw"} on a mainland voyage in either direction. A **jarl** is a lord in the northern tradition. A **thrall** is an enslaved person.
 
 ```sql {layout=glossary section-level=3}
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-aelwythanclt' AND common
@@ -131,26 +149,26 @@ See the [[lore-aelwythanclt#glossary|island glossary]], [[lore-vylarianclt#gloss
 ## Read On {#read-on}
 
 Who lives beyond the four realms?
-: Meet the [[lore-kelgarclt|Kelgar]], [[lore-bradharclt|Bradhar]], [[lore-lonagarclt|Lonagar]], [[lore-durraskclt|Durrask]] and [[lore-seilvriclt|Seilvri]].
+: Meet the [[lore-kelgarclt|kelgar]]{lang="pesh"}, [[lore-bradharclt|bradhar]]{lang="pesh"}, [[lore-lonagarclt|lonagar]]{lang="pesh"}, [[lore-durraskclt|durrask]]{lang="pesh"} and [[lore-seilvriclt|seilvri]]{lang="pesh"}.
 
 What do you owe a neighbor?
-: Compare [[lore-aelwythanclt#when-the-harvest-fails|a bad year on a manor]] with [[place-koldmere#the-holding|the farms at Koldmir]].
+: Compare [[lore-aelwythanclt#when-the-harvest-fails|a bad year on a manor]] with the farms at [[place-koldmere#the-holding|Koldmir]]{lang="aelw"}.
 
 Why leave bread at a crossroads?
-: Read [[lore-coldfordhead|The Head at Koldford]] and the observances of [[lore-silentpassage|the Festival of the Silent Passage]].
+: Read The Head at [[lore-coldfordhead|Koldford]]{lang="aelw"} and the observances of [[lore-silentpassage|the Festival of the Silent Passage]].
 
 Why do the ships come here?
 : Follow [[place-ravenmoor#the-compulsory-call|the inspection at the harbor]] or explore [[place-eilwith|the island's history and geography]].
 
-**For the Game Master** · [[doc-aelwythgm|Eilwìth (GM)]]
+**For the Game Master** · [[doc-aelwythgm|Eilwìth]]{lang="aelw"} (GM)
 
-## Everything in Eilwìth {#everything-in-eilwith}
+## Everything in [Eilwìth]{lang="aelw"} {#everything-in-eilwith}
 
 Go to [polities](#eilwith-polities) · [cultures and peoples](#eilwith-cultures) · [regions](#eilwith-regions) · [cities and towns](#eilwith-towns) · [villages and hamlets](#eilwith-villages) · [sites, features and routes](#eilwith-sites) · [associations and houses](#eilwith-associations) · [people](#eilwith-people).
 
 ### Polities {#eilwith-polities}
 
-Eilwìth holds kingdoms, a republic, a free city and a jarldom. Vorgald Hold is a Khazari polity of the eastern heights. The tribes are listed last.
+[Eilwìth]{lang="aelw"} holds kingdoms, a republic, a free city and a jarldom. [Vorgald]{lang="aelw"} Hold is a [khazari]{lang="khaz"} polity of the eastern heights. The tribes are listed last.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (

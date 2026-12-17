@@ -24,11 +24,25 @@ data: {packFolder: adventurersguides, culture: dunhariclt}
 >
 > He ate. The old rider put up his blade.
 
-_From [[lore-dunhariclt|the Dunhari]], [[affiliation-dunhartrbs|the Dunhara Tribes]] and [[place-ghavulavad|Ghavulavad]]._
+From the [[lore-dunhariclt|dunhari]]{lang="dunh"}, the [[affiliation-dunhartrbs|dunhara]]{lang="dunh"} Tribes and [[place-ghavulavad|ghavulavad]]{lang="dunh"}.
 
 The old rider's kinswoman has made his enemy a guest. The law of the well protects both men while they water their herds. **The salt protects the young rider even after he leaves.** The whole tribe owes him that protection, including the man with the sword.
 
-In the [[place-dunharargn|Dunhara Region]], herders move between wells their grandparents knew. At [[place-ghavulavad#lodging|Ghavulavad]] you can hire a guide for one stretch of the journey. Your escort changes at the edge of the tribe's territory. The [[lore-dunhariclt#salt|salt pledge]] starts with the meal and runs for a stated number of days after departure. Ask for the count before you leave. And leave your own feud outside the tent.
+In the [[place-dunharargn|dunhara]]{lang="dunh"} Region, herders move between wells their grandparents knew. At [[place-ghavulavad#lodging|ghavulavad]]{lang="dunh"} you can hire a guide for one stretch of the journey. Your escort changes at the edge of the tribe's territory. The [[lore-dunhariclt#salt|salt pledge]] starts with the meal and runs for a stated number of days after departure. Ask for the count before you leave. And leave your own feud outside the tent.
+
+: At the edge of the fire
+
+The poet of [[lore-blackstonesode|The Ode of the Black Stones]] tells how his grandfather, down to his last camel, received a guest.
+
+::: {.verse form=sharvend work=fire lang=en}
+And a man came in at evening from the south, on foot, with no beast at all, and his feet were blistered and his lips were cracked, and he stood/
+at the edge of the firelight, and he did not ask, because a man in that state does not ask. He stood./
+:::
+
+::: {.verse form=sharvend work=fire lang=dunh}
+ev narav pavar mavend ve nemovar vosh sovem pavram ev gholvaz, nev narev zelem, ev pavem re yaz hazvam vorem, ev lavev re yaz qervav vorem, ev yaz seder ve tarvash re nemzar,/
+ev yaz vez sevraz, gharam narav le evor vez sevraz. yaz seder, nevar./
+:::
 
 ## A Character from Here {#a-character-from-here}
 
@@ -41,24 +55,24 @@ Choose a beginning or roll a d4. Start among the tents, inside the walls or on t
 | 3   | You tend the king's remounts. Your sister has a gift for calming a frightened horse.                          | Do you ask her to join you or help her find a place with a caravan?     |
 | 4   | You've come over the mountains from abroad. You can read a cargo list and your employer needs an interpreter. | Will you speak for the whole caravan or only for the goods you counted? |
 
-For the household and its duties see [[lore-dunhariclt|Dunhari customs]]. For the road, jump to [greetings and costs](#before-you-go), [the glossary](#glossary) or the [directory](#everything-in-dunhara).
+For the household and its duties see [[lore-dunhariclt|dunhari]]{lang="dunh"} customs. For the road, jump to [greetings and costs](#before-you-go), [the glossary](#glossary) or the [directory](#everything-in-dunhara).
 
 ## At a Glance {#at-a-glance}
 
 Where
-: From the eastern shore of the [[place-vylarianse|Vilérian Sea]] toward [[place-vedyarargn|Vedyara]]. About three million people live in the region. Two million live in [[place-amradadrgn|Amradad]], the settled northwest.
+: From the eastern shore of the [[place-vylarianse|Vilérian Sea]] toward [[place-vedyarargn|vedyara]]{lang="vedy"}. About three million people live in the region. Two million live in [[place-amradadrgn|amradad]]{lang="dunh"}, the settled northwest.
 
 Who rules
-: Most Dunhari live under the king, the _Shebarader_, [[being-smrdnsvdr|Samardan Sivadar]]. The [[affiliation-dunhartrbs|Dunhara Tribes]] of the open desert answer to their own sheikhs.
+: Most [dunhari]{lang="dunh"} live under the king, the [shebarader]{lang="dunh"}, [[being-smrdnsvdr|samardan sivadar]]{lang="dunh"}. The [[affiliation-dunhartrbs|dunhara]]{lang="dunh"} Tribes of the open desert answer to their own sheikhs.
 
 Where to start
-: [[place-ghavulavad|Ghavulavad]] for a guide, [[place-tahrodan|Tahrodan]] for a caravan, [[place-shebarakhend|Shebarakhend]] for court or study and [[place-valmakhend|Valmakhend]] for a passage by sea.
+: [[place-ghavulavad|ghavulavad]]{lang="dunh"} for a guide, [[place-tahrodan|tahrodan]]{lang="dunh"} for a caravan, [[place-shebarakhend|shebarakhend]]{lang="dunh"} for court or study and [[place-valmakhend|valmakhend]]{lang="dunh"} for a passage by sea.
 
 Work and pay
 : Herds, gardens, the escort trade and tolls. Carry goods to exchange in camp and [[lore-vylrncrncy|Vilérian Currency]] in town.
 
 Speech and worship
-: Nomads keep law in spoken verse. Clerks write the [[skill-dunharlng|Dunhari Language]] from right to left in [[skill-qalzscrscrpt|Qalezu]]. Among worshipers of the [[affiliation-ashanpnthn|Ashaian Pantheon]], an oath at a fire binds you in law.
+: Nomads keep law in spoken verse. Clerks write the [[skill-dunharlng|dunhari]]{lang="dunh"} Language from right to left in [[skill-qalzscrscrpt|qalezu]]{lang="khel"}. Among worshipers of [[affiliation-ashanpnthn|the Twelve of the Flame]], an oath at a fire binds you in law.
 
 ## Who Speaks for a Tribe
 
@@ -66,65 +80,65 @@ A household shares a tent and a herd. Its head speaks for everyone at a meeting.
 
 A sheikh needs descent, personal standing and the elders' consent to keep his place. A quarrel over a well can outlast several sheikhs. Each tribe brings its account in verse before poets of a third tribe. The poets judge which account holds up.
 
-A public recitation can end a feud. The settlement might be payment in livestock, a marriage, a shared pilgrimage or a formal apology from one sheikh to another. Listen to [[lore-dervunlament|the Lament of Dervun]] for a sister's account of counting the camels paid for her brother.
+A public recitation can end a feud. The settlement might be payment in livestock, a marriage, a shared pilgrimage or a formal apology from one sheikh to another. Listen to the Lament of [[lore-dervunlament|dervun]]{lang="dunh"} for a sister's account of counting the camels paid for her brother.
 
-At Ghavulavad, [[being-shrnzkhnsh|Sharanaz Khonash]] keeps the peace and the speaking order at the common council. The Speaker can't force a decision. The [[affiliation-kngdmmrdd|Kingdom of Amradad]] offers grain and iron in return for escorts. The [[affiliation-gvndrcnfd|Gavandar Confederation]] sells lambs at the kingdom's pens and wants an agreement. Below Tahrodan the [[affiliation-drkrncnfd|Darkaran Confederation]] refuses to hand a caravan to men it counts among its blood enemies.
+At [ghavulavad]{lang="dunh"}, [[being-shrnzkhnsh|sharanaz khonash]]{lang="dunh"} keeps the peace and the speaking order at the common council. The Speaker can't force a decision. The Kingdom of [[affiliation-kngdmmrdd|amradad]]{lang="dunh"} offers grain and iron in return for escorts. The [[affiliation-gvndrcnfd|gavandar]]{lang="dunh"} Confederation sells lambs at the kingdom's pens and wants an agreement. Below [tahrodan]{lang="dunh"} the [[affiliation-drkrncnfd|darkaran]]{lang="dunh"} Confederation refuses to hand a caravan to men it counts among its blood enemies.
 
 ### A garden under the palms
 
-The garden families of Ghavulavad grow barley, onions and fodder under the date palms. Boys draw water from the well all day. Each walled plot gets its turn at the channels. The gardens can't grow enough grain for the town. If you're feeding a household here, the price of a sack of barley matters as much as the terms the envoys offer.
+The garden families of [ghavulavad]{lang="dunh"} grow barley, onions and fodder under the date palms. Boys draw water from the well all day. Each walled plot gets its turn at the channels. The gardens can't grow enough grain for the town. If you're feeding a household here, the price of a sack of barley matters as much as the terms the envoys offer.
 
-A caravan brings a market. Exchange dates for iron and wool for salt. A guide earns a fee for the tribe, which can spend it before the tents come down. When the poets compete, ask for [[lore-blackstonesode|The Ode of the Black Stones]]. A grandfather kills his last camel to feed a guest from a tribe at feud with his own.
+A caravan brings a market. Exchange dates for iron and wool for salt. A guide earns a fee for the tribe, which can spend it before the tents come down. When the poets compete, listen for the end of the ode. The poet's grandfather kills his last camel to feed the stranger at his fire. The guest belongs to a tribe at feud with his own.
 
 ## Who reads the weather?
 
-Before moving a herd, a chieftain asks a wind-reader of the [[affiliation-strmcltsbzhrms|Storm Cults of Bazhrámish]] to read the sky. An apprentice learns from a lineage of practitioners. At Ghavulavad, [[being-firavdprsk|Firavad Paresak]] knows the herbs and the rites his tribe relies on.
+Before moving a herd, a chieftain asks a wind-reader of the Storm Cults of [[affiliation-strmcltsbzhrms|bazhrámish]]{lang="dunh"} to read the sky. An apprentice learns from a lineage of practitioners. At [ghavulavad]{lang="dunh"}, [[being-firavdprsk|firavad paresak]]{lang="dunh"} knows the herbs and the rites his tribe relies on.
 
-At the height of storm season young warriors compete at wrestling, horsemanship and spear throwing. At the turns of the seasons the elders gather at the [[place-stoneofranaz|Stone of Ranaz]] to recognize people through whom they believe the storm god speaks. A recognized speaker can overrule a chieftain on a religious matter.
+At the height of storm season young warriors compete at wrestling, horsemanship and spear throwing. At the turns of the seasons the elders gather at the Stone of [[place-stoneofranaz|ranaz]]{lang="dunh"} to recognize people through whom they believe the storm god speaks. A recognized speaker can overrule a chieftain on a religious matter.
 
 The same hill shrine draws [[affiliation-wrrscrcldnhrtrbs|The Warrior's Circle]], acclaimed fighters from across the tribes. They renew the indigo of their armbands there. The Circle can ride against an outside enemy. It refuses to judge quarrels between tribes. For the reasons, read [[lore-circlrefusl|the two refusals]].
 
 ## Before You Go {#before-you-go}
 
-**Names.** Give your own name, then your clan or tribe. Use the office when you meet a governor or a sheikh. See [[skill-dunharlng#naming-traditions|Dunhari names]] and the [[doc-titlelexcn|Title Lexicon]]. Say Tahrodan _tah-ROH-dahn_ and Amradad _ahm-RAH-dahd_.
+**Names.** Give your own name, then your clan or tribe. Use the office when you meet a governor or a sheikh. See [[skill-dunharlng#naming-traditions|dunhari]]{lang="dunh"} names and the [[doc-titlelexcn|Title Lexicon]]. Say [tahrodan]{lang="dunh"} (tah-ROH-dahn) and [amradad]{lang="dunh"} (ahm-RAH-dahd).
 
-| Occasion          | Say                     | Meaning               |
-| ----------------- | ----------------------- | --------------------- |
-| Meeting           | _Gholav ar tesh_        | Safety with you.      |
-| Receiving a guest | _Tesh gholmer vorem_    | You are a guest here. |
-| Giving thanks     | _Vev ramev varum_       | Thank you.            |
-| Answering thanks  | _Vev lamvar varum_      | My pleasure.          |
-| Parting           | _Tesh ar gholav ravrez_ | Go with safety.       |
+| Occasion          | Say                                  | Meaning               |
+| ----------------- | ------------------------------------ | --------------------- |
+| Meeting           | [gholav ar tesh]{lang="dunh"}        | Safety with you.      |
+| Receiving a guest | [tesh gholmer vorem]{lang="dunh"}    | You are a guest here. |
+| Giving thanks     | [vev ramev varum]{lang="dunh"}       | Thank you.            |
+| Answering thanks  | [vev lamvar varum]{lang="dunh"}      | My pleasure.          |
+| Parting           | [tesh ar gholav ravrez]{lang="dunh"} | Go with safety.       |
 
-See [[doc-prnncthlrn|Pronouncing Thalorna]] for the sounds of _gh_ and _kh_.
+See [[doc-prnncthlrn|Pronouncing Thalorna]] for the two sounds at the start of [ghavulavad]{lang="dunh"} and [khuqet-miglet]{lang="khel"}.
 
-**A bed in camp.** Ghavulavad has no inn. Stay in the tents of the tribe whose guide you hire. Without a guide, you're the Water-Warden's guest for one night. Find a host by morning or camp outside the palms. While you're a guest, don't share a fire with your host's enemies.
+**A bed in camp.** [ghavulavad]{lang="dunh"} has no inn. Stay in the tents of the tribe whose guide you hire. Without a guide, you're the Water-Warden's guest for one night. Find a host by morning or camp outside the palms. While you're a guest, don't share a fire with your host's enemies.
 
-**A bed in town.** Eight silver Bits make an Ardin. The gold Solden is worth 160 Ardin. At the standard rates a meal at a common inn costs 4–8 Bits, as much as a day of common labor earns. A bed costs 8–16 Bits. Beyond the towns, rely on barter and credit among kin.
+**A bed in town.** Eight silver Bits make an [Ardin]{lang="vyl"}. The gold [Solden]{lang="vyl"} is worth 160 [Ardin]{lang="vyl"}. At the standard rates a meal at a common inn costs 4–8 Bits, as much as a day of common labor earns. A bed costs 8–16 Bits. Beyond the towns, rely on barter and credit among kin.
 
-**On the sand.** Plan for killing heat in summer and freezing nights in winter. A windstorm can bury a camp in minutes. At the [[place-palefloor|Pale Floor]], the [[affiliation-shvndcnfd|Shavend Confederation]] ties sleepers to the tent pole during storm season. To the southwest, ask the [[affiliation-shzdcnfd|Ashazad Confederation]] about contested wells at [[place-khuqetmiglet|Khuqet-Miglet]].
+**On the sand.** Plan for killing heat in summer and freezing nights in winter. A windstorm can bury a camp in minutes. At the [[place-palefloor|Pale Floor]], the [[affiliation-shvndcnfd|shavend]]{lang="dunh"} Confederation ties sleepers to the tent pole during storm season. To the southwest, ask the [[affiliation-shzdcnfd|ashazad]]{lang="dunh"} Confederation about contested wells at [[place-khuqetmiglet|khuqet-miglet]]{lang="khel"}.
 
 ## The Walled Country
 
-**Taking a load through Tahrodan?** When the king's riders take over, ask the departing guide how many days of salt protection remain. Roads from the [[place-byzariargn|Bizaria Region]], the [[place-khzryndsrtrgn|Khazrin Desert Region]] and [[place-marchroad|the March Road]] meet below the fortress. For a fresh mount, look for [[being-rudavahfrd|Rudavah Farrud]], who trains cavalry horses outside the city.
+**Taking a load through [tahrodan]{lang="dunh"}?** When the king's riders take over, ask the departing guide how many days of salt protection remain. Roads from the [[place-byzariargn|Bizaria]]{lang="biza"} Region, the [[place-khzryndsrtrgn|Khazrin Desert Region]] and [[place-marchroad|the March Road]] meet below the fortress. For a fresh mount, look for [[being-rudavahfrd|rudavah farrud]]{lang="dunh"}, who trains cavalry horses outside the city.
 
-Clerks weigh, count and seal the loads at the gate. Goods under a fire-temple's seal pass untaxed. The governor, [[being-ghzrnmzhn|Ghezrun Mazhen]], wants the seals opened. The priests consider searching an offering sacrilege. Before taking responsibility for a bale, find out whose seal it carries.
+Clerks weigh, count and seal the loads at the gate. Goods under a fire-temple's seal pass untaxed. The governor, [[being-ghzrnmzhn|ghezrun mazhen]]{lang="dunh"}, wants the seals opened. The priests consider searching an offering sacrilege. Before taking responsibility for a bale, find out whose seal it carries.
 
-**Taking ship?** Go down to Valmakhend. [[being-venradzrdn|Venrad Azardan]] pilots difficult passages. The ferries of the [[affiliation-balinuni|Balinuni]] cross the strait in a day to [[place-qudumel2|Kudumel]] and [[place-pashinar|Pashinar]].
+**Taking ship?** Go down to [valmakhend]{lang="dunh"}. [[being-venradzrdn|venrad azardan]]{lang="dunh"} pilots difficult passages. The ferries of the [[affiliation-balinuni|balinuni]]{lang="taru"} cross the strait in a day to [[place-qudumel2|kudumel]]{lang="taru"} and [[place-pashinar|pashinar]]{lang="taru"}.
 
-**Looking for a teacher?** In Shebarakhend, follow the garden walls to the [[place-shbracadmies|Academies of Shebarakhend]] and the [[place-grtfiretmpl|Great Fire-Temple of Amradad]]. The great houses consult astrologers before marriages and journeys. Four princely houses of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]] keep courts in exile here and compete for the best teachers. The kingdom bars the exiles from military action.
+**Looking for a teacher?** In [shebarakhend]{lang="dunh"}, follow the garden walls to the Academies of [[place-shbracadmies|shebarakhend]]{lang="dunh"} and the Great Fire-Temple of [[place-grtfiretmpl|amradad]]{lang="dunh"}. The great houses consult astrologers before marriages and journeys. Four princely houses of the [[affiliation-khzrncnfdrtn|tellumi]]{lang="telu"} Confederation keep courts in exile here and compete for the best teachers. The kingdom bars the exiles from military action.
 
-**Selling a herd?** Try [[place-qarvelakhend|Qarvelakhend]], where the kingdom buys livestock from the tribes. Farther east the walled towns of [[place-threeseas|the Three Seas]] guard the shores of the salt lakes against raiders.
+**Selling a herd?** Try [[place-qarvelakhend|qarvelakhend]]{lang="dunh"}, where the kingdom buys livestock from the tribes. Farther east the walled towns of [[place-threeseas|the Three Seas]] guard the shores of the salt lakes against raiders.
 
 ## Glossary {#glossary}
 
-_Shebarader_ means king. A _tagemader_ governs a town or oasis for him. The _nuzgader_ inspects the markets. After you share salt, the **count** tells you how many days your host promises to protect you.
+[shebarader]{lang="dunh"} means king. A [tagemader]{lang="dunh"} governs a town or oasis for him. The [nuzgader]{lang="dunh"} inspects the markets. After you share salt, the **count** tells you how many days your host promises to protect you.
 
 ```sql {layout=glossary section-level=3}
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-dunhariclt' AND common
 ```
 
-See the [[lore-dunhariclt#glossary|full cultural glossary]] and [[skill-dunharlng#lexicon|Dunhari Lexicon]].
+See the [[lore-dunhariclt#glossary|full cultural glossary]] and [[skill-dunharlng#lexicon|dunhari]]{lang="dunh"} Lexicon.
 
 ## Read On {#read-on}
 
@@ -135,17 +149,17 @@ Why does the kingdom need the tribes?
 : Follow [[place-dunharargn#roads-and-trade|the caravan trade]] and [[affiliation-kngdmmrdd#history|the kingdom's history]].
 
 What do you hear on a winter night?
-: Try [[lore-hadushantelling|The Telling of Hadushan the Kinless]] or [[lore-lastguestreading|The Last Guest]].
+: Try The Telling of [[lore-hadushantelling|hadushan]]{lang="dunh"} the Kinless or [[lore-lastguestreading|The Last Guest]].
 
 **For the Game Master** · [[doc-thlgmdesk|Game Master Portal]]
 
-## Everything in Dunhara {#everything-in-dunhara}
+## Everything in [dunhara]{lang="dunh"} {#everything-in-dunhara}
 
 Go to [polities](#dunhara-polities) · [cultures and peoples](#dunhara-cultures) · [regions](#dunhara-regions) · [cities and towns](#dunhara-towns) · [settlements](#dunhara-villages) · [sites and features](#dunhara-sites) · [associations and houses](#dunhara-associations) · [people](#dunhara-people).
 
 ### Polities {#dunhara-polities}
 
-The Kingdom of Amradad is a walled kingdom. The Dunhara Tribes are the nomadic confederations of the open desert. The confederations, tribes, camps and a bench of judging poets follow.
+The Kingdom of [amradad]{lang="dunh"} is a walled kingdom. The [dunhara]{lang="dunh"} Tribes are the nomadic confederations of the open desert. The confederations, tribes, camps and a bench of judging poets follow.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (
