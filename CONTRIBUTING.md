@@ -46,11 +46,9 @@ request.
 4. **Verify it.** At minimum `npm run build` must succeed, which compiles every note
    into its pack and validates the link manifest. Site changes should additionally
    build: `npm run build:site`. For publishing helper or workflow changes, run
-   the bounded fixtures with `node --test utils/site-publication.test.mjs` and
-   `node --test utils/pr-preview.test.mjs`, and format/lint only the changed
-   files. The preview fixture requires a pinned helper checkout; see
-   [publishing](docs/publishing.md) for the checkout commands and deployment
-   contract. The normal CI gate supplies the full site build.
+   the bounded fixture with `node --test utils/site-publication.test.mjs`, and
+   format/lint only the changed files. See [publishing](docs/publishing.md) for
+   the deployment contract. The normal CI gate supplies the full site build.
 5. **Format**: `npm run format:check` must be clean for the files you touched.
 6. **Commit** in Conventional-Commits style, and **open a pull request** with
    `Closes #<n>` and a what/why description.
@@ -538,12 +536,6 @@ to `main`, a nightly run or a manual run requires all three to succeed. On a `WI
 aggregate runs a short guard and fails, so the required check blocks the merge. Remove the prefix
 with `earl pr ready`; it starts fresh required checks before scheduling a merge.
 Changing the title by hand does not start those checks. Release tags run the site
-publication workflow and no Lint jobs. The preview controller runs separately
-for pull request lifecycle events; eligible labeled same-repository requests
-run preview build and publication jobs, and closure runs cleanup. After a PR is
-retargeted, automatic close cleanup requires the controller fix on its target
-branch; otherwise dispatch `cleanup` from `main` with the closed PR number and
-full head SHA. Fork previews are unsupported. The utility test job checks out the pinned shared preview
-contracts before running the preview fixture.
+publication workflow and no Lint jobs.
 
 Check the workflow gating locally with `node --test utils/wip-workflows.test.mjs`.
