@@ -20,7 +20,7 @@ data: {packFolder: adventurersguides, culture: kalipsanclt}
 >
 > The tally-man looked at the spoon. He set the slate down on the sill and waited in the doorway, rain running off his hat, until the bowl was empty. Then he picked up the slate again.
 
-_From [[place-lantrnklps|The Lantern of Kalipsa]], [[lore-sealaw|The Sea-Law]] and [[affiliation-calypsa|Kalipsa]]._
+From [[place-lantrnklps|The Lantern of Kalipsa]], [[lore-sealaw|The Sea-Law]] and [[affiliation-calypsa|Kalipsa]].
 
 The cook has put the master under the city's protection. Eat at a Kalipsan table or take a berth in the harbor and you're a guest. The courts punish a crime against you twice as heavily as the same crime against a citizen.
 
@@ -44,7 +44,7 @@ Choose [[lore-kalipsanclt|a house and the obligations that go with it]]. For a q
 ## At a Glance {#at-a-glance}
 
 Where
-: Look seventy-five miles north of [[place-elavendre|Élavendre]], west of the mouth of [[place-liserebay|Lísere Bay]]. The harbor faces east.
+: Look seventy-five miles north of [[place-elavendre|Élavendre]]{lang="elav"}, west of the mouth of [[place-liserebay|Lísere]]{lang="elav"} Bay. The harbor faces east.
 
 People
 : Of the 45,000 people on [[place-calypsaisle|The Isle of Kalipsa]], 28,000 live in [[place-calypsacity|the port]]. The other 17,000 live on [[place-calypsashore|The South Shore]] and the slopes above it.
@@ -56,7 +56,7 @@ Trade
 : Ships bring the grain the island needs. Villages send fish and dye to the city. Carry [[lore-vylrncrncy|Vilérian silver]] for small purchases.
 
 Speech and faith
-: Speak [[skill-nordmalng|Nordmal]] in the old city and [[skill-valtarlng|Valtari]] in the market. The sailors' temple on the quay belongs to the [[affiliation-pozeras|Faith of Pozeras]].
+: Speak [[skill-nordmalng|Nordmal]] in the old city and [[skill-valtarlng|Valtari]]{lang="valt"} in the market. The sailors' temple on the quay belongs to the Faith of [[affiliation-pozeras|Pozeras]]{lang="vyl"}.
 
 Year
 : [[lore-commoncal|640 AF]]. A spring census opens the sailing year. The houses elect a Harbormaster this spring.
@@ -77,15 +77,21 @@ Before a voyage, the master and crew make an offering at the Wayfarer's altar. T
 
 Autumn fog can delay the grain ships. Your family may spend days waiting on [[place-oldmole|the Old Mole]], the harbor breakwater, between their second offering and yours.
 
-The Kalipsi believe a drowned sailor wanders in the fog until the house that sent him to sea reads his name aloud at the temple on the quay. Hear the roll in [[lore-pozerascrew|Pozeras Calls the Crew Home]].
+At dusk your house takes the roll out to the Mole. Someone calls the names in the order you boarded, the master's last. Miss one and you have to start again. The Kalipsi believe a drowned sailor wanders in the fog until the house has the name read aloud at the temple.
 
-Some old families also honor the gods of the north. At sea a crew can keep the [[affiliation-thrunvald|Faith of Thrunvald]] very quietly. At a winter wedding you can sing a hymn with one side of the family and a northern drinking song with the other. Try the smoked fish with olive oil and southern spices.
+: The calling from the Mole
+
+On the day your name goes on the roll, the master tells you [[lore-pozerascrew#tale|how a woman on the rocks called the Wayfarer’s drowned crew home]].
+
+> She called eleven. The twelfth was the steersman, and he was her son, and she could not say it. To say it on the rocks was to say he was drowned. So she stopped. And the ship stopped where it was, in the fog, a stone's throw out, and the steersman stood at the rail beside the god, and neither of them could come in.
+
+Some old families also honor the gods of the north. At sea a crew can keep the Faith of [[affiliation-thrunvald|Thrunvald]]{lang="nord"} very quietly. At a winter wedding you can sing a hymn with one side of the family and a northern drinking song with the other. Try the smoked fish with olive oil and southern spices.
 
 ### Water for the dye vats
 
 No river runs on the island. City roofs drain into cisterns. When the cisterns run low, city carters go over the ridge to buy water by the cask.
 
-At [Dvonvík]{.name data-type="place/settlement"} the villagers sold water this dry summer. At [Vrellnes]{.name data-type="place/settlement"} the dyers need the spring for their vats. Their elder, [[being-hvurnvrthm|Hvurnrinna Vrathumak]], locked the spring-house. The carters came home empty.
+At [Dvonvík]{.name data-type="place/settlement" lang="nord"} the villagers sold water this dry summer. At [Vrellnes]{.name data-type="place/settlement" lang="nord"} the dyers need the spring for their vats. Their elder, [[being-hvurnvrthm|Hvurnrinna Vrathumak]]{lang="nord"}, locked the spring-house. The carters came home empty.
 
 The city claims the springs for the whole island. The villagers claim them by the same custom that gives them their coves. They supply crews to the navy in wartime. Their fishing boats earn them no votes on the Council.
 
@@ -101,31 +107,31 @@ A verdict has no legal force abroad. Defy one and no company in Kalipsa offers y
 
 ### Three ships short at the spring count
 
-Three ships belonging to [[affiliation-hsenorodari|Norodari]] went down in the autumn fog. [[affiliation-bondsyndcts|The Bond Syndicates]] have refused payment. A master who refuses a required pilot can cost the owners their claim. The hearing concerns what happened off the headland.
+Three ships belonging to [[affiliation-hsenorodari|Norodari]]{lang="valt"} went down in the autumn fog. [[affiliation-bondsyndcts|The Bond Syndicates]] have refused payment. A master who refuses a required pilot can cost the owners their claim. The hearing concerns what happened off the headland.
 
-Both sides want [[being-thilmrlthm|Thilminda Ralthumak]], a master arbitrator, in the third chair. A payment could help Norodari replace ships before the census. On census day the houses dress the ships with flags and the whole city walks the quays to see the count.
+Both sides want [[being-thilmrlthm|Thilminda Ralthumak]]{lang="nord"}, a master arbitrator, in the third chair. A payment could help [Norodari]{lang="valt"} replace ships before the census. On census day the houses dress the ships with flags and the whole city walks the quays to see the count.
 
-Harbormaster [[being-hrundthrsk|Hrundselda Thraskumak]] must certify the count. Her three years are up and she can't serve the next term. [[being-knilthtvrn|Knilthorv Tvarnidrok]] wants the office for the old houses. [[being-kubasornrd|Kubasor Norodari]] needs votes to stop him.
+Harbormaster [[being-hrundthrsk|Hrundselda Thraskumak]]{lang="nord"} must certify the count. Her three years are up and she can't serve the next term. [[being-knilthtvrn|Knilthorv Tvarnidrok]]{lang="nord"} wants the office for the old houses. [[being-kubasornrd|Kubasor Norodari]]{lang="valt"} needs votes to stop him.
 
 ## Before You Go {#before-you-go}
 
 ### At the door
 
-| Occasion        | Nordmal           | Meaning       |
-| --------------- | ----------------- | ------------- |
-| Greeting        | _Fridma tiv thuv_ | Peace to you. |
-| Host's welcome  | _Komri inn_       | Come inside.  |
-| Thanks          | _Ir threg thuv_   | Thank you.    |
-| Reply to thanks | _Miv hleva_       | With joy.     |
-| Parting         | _Gang miv fridma_ | Go in peace.  |
+| Occasion        | Nordmal                        | Meaning       |
+| --------------- | ------------------------------ | ------------- |
+| Greeting        | [fridma tiv thuv]{lang="nord"} | Peace to you. |
+| Host's welcome  | [komri inn]{lang="nord"}       | Come inside.  |
+| Thanks          | [ir threg thuv]{lang="nord"}   | Thank you.    |
+| Reply to thanks | [miv hleva]{lang="nord"}       | With joy.     |
+| Parting         | [gang miv fridma]{lang="nord"} | Go in peace.  |
 
-**Address.** Give your name and the house you represent. Try "Harbormaster Hrundselda Thraskumak" for a formal introduction. See [[skill-nordmalng#naming-traditions|Nordmal names]] and the [[doc-titlelexcn|Title Lexicon]]. Say Kalipsa _kah-LEEP-sah_ and Nordmal _NOHRD-mahl_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+**Address.** Give your name and the house you represent. Try "Harbormaster [Hrundselda Thraskumak]{lang="nord"}" for a formal introduction. See [[skill-nordmalng#naming-traditions|Nordmal names]] and the [[doc-titlelexcn|Title Lexicon]]. Say Kalipsa _kah-LEEP-sah_ and Nordmal _NOHRD-mahl_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
 **Bargain as hard as you like.** A bad price is your loss. Breaking a guest's trust can cost a foreigner entry to the harbor for life.
 
-**Money.** An Ogdel is a silver coin also called a Bit. Eight make one Ardin.
+**Money.** An [Ogdel]{lang="vyl"} is a silver coin also called a Bit. Eight make one [Ardin]{lang="vyl"}.
 
-A gold Solden is worth 160 Ardin. These are [[lore-vylrncrncy|ordinary Vilérian prices]] in silver Bits.
+A gold [Solden]{lang="vyl"} is worth 160 [Ardin]{lang="vyl"}. These are [[lore-vylrncrncy|ordinary Vilérian prices]] in silver Bits.
 
 | Goods or work          | Bits |
 | ---------------------- | ---: |
@@ -133,19 +139,19 @@ A gold Solden is worth 160 Ardin. These are [[lore-vylrncrncy|ordinary Vilérian
 | Meal at a common inn   |  4–8 |
 | Night at a common inn  | 8–16 |
 
-A day's wages may cover supper alone. Ask your house about a bed. On the quay the paper of the [[affiliation-danvar|Danvar]] moneylenders also passes for coin.
+A day's wages may cover supper alone. Ask your house about a bed. On the quay the paper of the [[affiliation-danvar|Danvar]]{lang="vyl"} moneylenders also passes for coin.
 
-**Magic.** The [[affiliation-ordoarcanis|Thordimalon]] has a local agent. The city treats magic as a trade and recognizes no authority of the Order here. Keep your practice discreet.
+**Magic.** The [[affiliation-ordoarcanis|Thordimalon]]{lang="vyl"} has a local agent. The city treats magic as a trade and recognizes no authority of the Order here. Keep your practice discreet.
 
 ## Which shore do you need?
 
-**From the mainland**, take [[place-kalipsarun|the Kalipsa Run]] from [[place-sarmelis|Sarmelis]]. Allow two days under sail. There's nowhere to land between bay and island. A coaster carries five days of bread and water.
+**From the mainland**, take [[place-kalipsarun|the Kalipsa Run]] from [[place-sarmelis|Sarmelis]]{lang="elav"}. Allow two days under sail. There's nowhere to land between bay and island. A coaster carries five days of bread and water.
 
 **Off the headland**, wait for the pilot before you pass [The Hounds]{.name data-type="place/feature"}, the rocks off the harbor mouth. On a clear night wait under [[place-lantrnklps|The Lantern of Kalipsa]] until morning. In fog listen for the pilots' horn even at night. The Council sets a pilot's fee and a separate fine for entering without one. Refusing a pilot can also void a bond.
 
-**At the quay**, customs officers check your cargo list and set your dues. Moving goods to another ship costs more than landing them here. Sell or move stored goods within a season to avoid a steep tariff. For shipbuilding work try the yards of [[affiliation-hsethraskumak|Thraskumak]] below the northern headland.
+**At the quay**, customs officers check your cargo list and set your dues. Moving goods to another ship costs more than landing them here. Sell or move stored goods within a season to avoid a steep tariff. For shipbuilding work try the yards of [[affiliation-hsethraskumak|Thraskumak]]{lang="nord"} below the northern headland.
 
-**For the villages**, take the cart road over the ridge. Allow half a day to Dvonvík. Continue by pony or on foot along the cliff paths. Rain makes them treacherous. You can row around the headlands in a day if the wind allows. A westerly gale stops the boats.
+**For the villages**, take the cart road over the ridge. Allow half a day to [Dvonvík]{lang="nord"}. Continue by pony or on foot along the cliff paths. Rain makes them treacherous. You can row around the headlands in a day if the wind allows. A westerly gale stops the boats.
 
 ## Glossary {#glossary}
 
@@ -156,7 +162,7 @@ For coins see the [[lore-vylarianclt#glossary|Vilérian glossary]]. For everyday
 ## Read On {#read-on}
 
 Why can the Harbormaster serve only one term?
-: Read [[lore-calypsacivilwar|The Civil War of Kalipsa]] and compare the fortunes of [[affiliation-hsetvarnidrok|Tvarnidrok]] and [[affiliation-hsenorodari|Norodari]].
+: Read [[lore-calypsacivilwar|The Civil War of Kalipsa]] and compare the fortunes of [[affiliation-hsetvarnidrok|Tvarnidrok]]{lang="nord"} and [[affiliation-hsenorodari|Norodari]]{lang="valt"}.
 
 Who works the approaches?
 : Meet [[being-glurvmilhvr|the pilot who boards your ship]] and [[being-snurvdrskr|the keeper who tends the light]]. See [[place-oldmole|the stonework that shelters the harbor]].

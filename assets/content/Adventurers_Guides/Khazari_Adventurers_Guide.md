@@ -16,21 +16,21 @@ data: {packFolder: adventurersguides, culture: khazariclt}
 >
 > The guardian pressed the seam of the door with the heel of her hand. She did not strike it. The slab, which every child in the valley had taken for a shadow, moved inward on its own weight.
 >
-> The first Khazár to come out stopped on the sill with her head tilted. She breathed in through the slits at her neck: barley, oxen, and a crowd of people standing very still. The farmers lowered their eyes, though she had none to meet. Then she turned her smooth face toward the guardian and made a sound too high for most of them to hear, and the guardian answered it.
+> The first [Khazár]{lang="khaz"} to come out stopped on the sill with her head tilted. She breathed in through the slits at her neck: barley, oxen, and a crowd of people standing very still. The farmers lowered their eyes, though she had none to meet. Then she turned her smooth face toward the guardian and made a sound too high for most of them to hear, and the guardian answered it.
 >
 > Inside the rock a voice began to read out numbers. It was the tally of the sacks, read to a city that had not finished waking.
 
-_From [[lore-flkkhazar|The Khazari]]._
+From The [[lore-flkkhazar|Khazari]]{lang="khaz"}.
 
-The voice inside the cliff is counting how long the city can stay awake. A Khazari **hold** stands high in the mountains where the stone and ore are good and the soil is poor. Human farmers in the valleys fill its storehouses. A full store buys the city about ten waking years.
+The voice inside the cliff is counting how long the city can stay awake. A [Khazari]{lang="khaz"} **hold** stands high in the mountains where the stone and ore are good and the soil is poor. Human farmers in the valleys fill its storehouses. A full store buys the city about ten waking years.
 
-Most of the Khazari sleep for about twenty years at a stretch. They eat nothing and don't age. The woman on the sill slept through all nineteen winters. The guardian lived through every one. If the hold chooses you for a full watch, **the friends you grew up with wake up twenty years younger than you are**.
+Most of the [Khazari]{lang="khaz"} sleep for about twenty years at a stretch. They eat nothing and don't age. The woman on the sill slept through all nineteen winters. The guardian lived through every one. If the hold chooses you for a full watch, **the friends you grew up with wake up twenty years younger than you are**.
 
 ## A Character from Here {#a-character-from-here}
 
-One of the Khazari is a Khazár. You have no eyes. You can follow a companion's footsteps through stone and read a carved name by touch. For an ink letter you'll want a friend.
+One of the [Khazari]{lang="khaz"} is a [Khazár]{lang="khaz"}. You have no eyes. You can follow a companion's footsteps through stone and read a carved name by touch. For an ink letter you'll want a friend.
 
-Choose a beginning or roll a d4. The first three are Khazari. The last brings a human visitor to the market below a hold.
+Choose a beginning or roll a d4. The first three are [Khazari]{lang="khaz"}. The last brings a human visitor to the market below a hold.
 
 | d4  | Your life                                                                                                       | Your decision                                                                                           |
 | --- | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
@@ -39,26 +39,26 @@ Choose a beginning or roll a d4. The first three are Khazari. The last brings a 
 | 3   | You build defenses for the empire. Your oldest friend commands a gate.                                          | A shorter cut would save your friend a month of work. How do you show her what it would cost the stone? |
 | 4   | You buy fine tools for your sister's shop. You can tell a good spring by touch.                                 | Your sister wants to meet the maker. How do you explain where the road ends?                            |
 
-Choose your [[skill-khazarlng#naming-traditions|name and family craft]] and explore [[lore-khazariclt|life in a waking hold]]. For your senses and equipment see [Playing a Khazár](#playing-a-khazar). Jump to [gate customs](#before-you-go), [words](#glossary) or [the directory](#everything-in-khazari).
+Choose your [[skill-khazarlng#naming-traditions|name and family craft]] and explore [[lore-khazariclt|life in a waking hold]]. See [how to play your senses and choose equipment](#playing-a-khazar). Jump to [gate customs](#before-you-go), [words](#glossary) or [the directory](#everything-in-khazari).
 
 ## At a Glance {#at-a-glance}
 
 Where
-: Try the northwestern mountains of the [[affiliation-tantsouempr|Empire of Tantsou]] for service alongside Khazari engineers. On [[place-eilwith|Eilwìth]] trade stops at [[place-vargate|Vargeit]].
+: Try the northwestern mountains of the Empire of [[affiliation-tantsouempr|Tantsou]]{lang="tant"} for service alongside [Khazari]{lang="khaz"} engineers. On [[place-eilwith|Eilwìth]]{lang="aelw"} trade stops at [[place-vargate|Vargeit]]{lang="aelw"}.
 
 Who speaks
-: The elders of the houses sit as equals. At [[affiliation-garngurazhld|Garn-guráz Hold]], [[being-khardanbntkhbn|Khardan Bant-khubán]] gives the council's answer at the gate. During a slumber the guardians decide urgent questions.
+: The elders of the houses sit as equals. At [[affiliation-garngurazhld|Garn-guráz]]{lang="khaz"} Hold, [[being-khardanbntkhbn|Khardan Bant-khubán]]{lang="khaz"} gives the council's answer at the gate. During a slumber the guardians decide urgent questions.
 
 Work and food
 : Farmers bring grain, cheese and fuel. Ask for wire, instruments and fine tools in the market. In a lean month ask your house for bread first, then the hold.
 
 Speech and writing
-: Speak [[skill-khazarlng|Khazari]] and read [[skill-drthrkscrpt|Pirzath]] by touch. Carve a lasting record or press letters into wax for an everyday account.
+: Speak [[skill-khazarlng|Khazari]]{lang="khaz"} and read [[skill-drthrkscrpt|Pirzath]]{lang="khaz"} by touch. Carve a lasting record or press letters into wax for an everyday account.
 
 Years
 : The common calendar gives [[lore-commoncal|640 AF]]. Give your age in years awake. A life of 90 to 110 waking years can span 270 to 330 calendar years.
 
-## Playing a Khazár {#playing-a-khazar}
+## Playing a [Khazár]{lang="khaz"} {#playing-a-khazar}
 
 ### How you know a room
 
@@ -68,7 +68,7 @@ You feel sunlight on your bare skin and can tell which way it falls. You can't m
 
 **In a crowd**, noise blurs the shapes around you. A great roar closes the folds of your ears. Fresh snow, wool and thick curtains absorb sound. You might recognize an uncovered tool across a bench and miss one under a blanket beside you.
 
-**At close quarters**, the six slits on your neck let you breathe air, smell and speak. Your mouth is for eating. Another Khazár can smell your fear or delight. Courtesy means leaving the feeling unmentioned.
+**At close quarters**, the six slits on your neck let you breathe air, smell and speak. Your mouth is for eating. Another [Khazár]{lang="khaz"} can smell your fear or delight. Courtesy means leaving the feeling unmentioned.
 
 You can usually smell a nearby human's intent to deceive. A sincere mistake gives no warning. Illness and strong scents can muddy the evidence. If someone asks you to witness a bargain, say when you can smell a reason for doubt.
 
@@ -80,7 +80,7 @@ You can walk upright or travel on all fours. Pack your tools in a harness so you
 
 ### Counting in sixteens
 
-Count on all your digits and you reach sixteen, one girm. At the storehouse a tally of _zik_ girm _bep bozd_ means two sixteens and four more. A human clerk writes **36 sacks**. Sixteen sixteens make one vazath, or 256.
+Count on all your digits and you reach sixteen, one [girm]{lang="khaz"}. At the storehouse a tally of [zik girm bep bozd]{lang="khaz"} means two sixteens and four more. A human clerk writes **36 sacks**. Sixteen sixteens make one [vazath]{lang="khaz"}, or 256. Seven on a slate is [fozd]{enc=khazpirzathenc} ([fozd]{lang="khaz"}).
 
 ## The first cut
 
@@ -94,7 +94,7 @@ What if your hands fail you? A worker with a burned hand and a fine ear can teac
 
 ### What a house remembers
 
-Every Khazár belongs to a house. Each house belongs to one of seven clans. A clan has houses in many holds. A request from your clan can put you at odds with the elders of your own hold.
+Every [Khazár]{lang="khaz"} belongs to a house. Each house belongs to one of seven clans. A clan has houses in many holds. A request from your clan can put you at odds with the elders of your own hold.
 
 For a hearing you go down into the mountain. The keepers read the relevant records aloud. If an elder remembers a different account, the record stands. A descendant who mends a faulty passage can set the maker's record right even after death.
 
@@ -104,43 +104,57 @@ Think of the guardian who decided how much to pay the farmers through twenty har
 
 On the cliff face people sing together in the warmth. For a great oath or the turning of the year the whole hold goes down to its deepest sanctuary. The elders lead the rites. In a waking they read the year's craft records. In a slumber the guardians read the tally of the stores.
 
-The Khazari remember [Puthakun]{.name data-type="being/npc"} as the servant of [[lore-goddreams|the God of Dreams]] who brought the seven clans to safety. In [[lore-clanscrossing|The Crossing of the Clans]] they give thanks by counting the survivors.
+The [Khazari]{lang="khaz"} remember [Puthakun]{.name data-type="being/npc" lang="khaz"} as the servant of [[lore-goddreams|the God of Dreams]] who brought the seven clans to safety.
 
-[He brought them out alive, and the count is the whole of what we say to him./No song is sung to him. The count is sung. Hear it: seven.]{.verse}
+: The count of the seven clans
 
-At a funeral the hold keeps mullán, silence over the dead. Leave the tools and weapons kept in memory of the dead untouched. No outsider may handle them, in Tantsou or anywhere else.
+On the lead sheet that preserves [[lore-clanscrossing#song|The Crossing of the Clans]], the last word of this passage is [fozd]{enc=khazpirzathenc} ([fozd]{lang="khaz"}, seven).
+
+::: {.verse form=habad lang=en work=clans}
+He brought them out alive, and the count is the whole of what we say to him./
+No song is sung to him. The count is sung. Hear it: seven.
+:::
+
+::: {.verse form=habad lang=khaz work=clans}
+puthakun rugán vogun parimez./
+gazun thuf hubád habad tev puthakun,/
+gazun hubád kamv, taghív gandh./
+vesun khumád‼ fozd.
+:::
+
+At a funeral the hold keeps [mullán]{lang="khaz"}, silence over the dead. Leave the tools and weapons kept in memory of the dead untouched. No outsider may handle them, in [Tantsou]{lang="tant"} or anywhere else.
 
 ## Before You Go {#before-you-go}
 
 ### A few words at the gate
 
-| Occasion | Speak first                       | Answer                             |
-| -------- | --------------------------------- | ---------------------------------- |
-| Greeting | _Dalk tasím._ The stone is sound. | _Ramk tasím._ The course is sound. |
-| Farewell | _Dalk durákh._ The stone holds.   | _Ramk durákh._ The course holds.   |
-| Thanks   | _Gaz huváz._ I owe.               | _Ves thuf huváz._ You owe nothing. |
+| Occasion | Speak first                                    | Answer                                          |
+| -------- | ---------------------------------------------- | ----------------------------------------------- |
+| Greeting | [dalk tasím]{lang="khaz"}. The stone is sound. | [ramk tasím]{lang="khaz"}. The course is sound. |
+| Farewell | [dalk durákh]{lang="khaz"}. The stone holds.   | [ramk durákh]{lang="khaz"}. The course holds.   |
+| Thanks   | [gaz huváz]{lang="khaz"}. I owe.               | [ves thuf huváz]{lang="khaz"}. You owe nothing. |
 
-A course is a layer of stone. If you've done harm, _Gaz thurágh, gaz munád_ means "I did wrong. I will mend it." Say it when you mean to make the repair. See the [[skill-khazarlng#phrasebook|phrasebook]].
+A course is a layer of stone. If you've done harm, [gaz thurágh, gaz munád]{lang="khaz"} means "I did wrong. I will mend it." Say it when you mean to make the repair. See the [[skill-khazarlng#phrasebook|phrasebook]].
 
-**Names.** In [[being-valdantnvgrz|Valdan Tanv-guráz]], Valdan is the given name and Tanv-guráz is the house. Ask for the Speaker at the Gate when you need the hold's answer. See the [[doc-titlelexcn|Title Lexicon]]. Say Khazari _khah-ZAH-ree_ and Khazár _khah-ZAHR_. A plain _k_ works for _kh_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+**Names.** In [[being-valdantnvgrz|Valdan Tanv-guráz]]{lang="khaz"}, [Valdan]{lang="khaz"} is the given name and [Tanv-guráz]{lang="khaz"} is the house. Ask for the Speaker at the Gate when you need the hold's answer. See the [[doc-titlelexcn|Title Lexicon]]. Say [Khazari]{lang="khaz"} _khah-ZAH-ree_ and [Khazár]{lang="khaz"} _khah-ZAHR_. A plain _k_ works for _kh_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
 
-**Hospitality.** A crowd of humans smells overwhelming. If your guest declines the hearth, take the bench and cup outside. Meet in an open yard or doorway and keep the visit short. A traveling Khazár usually sleeps outside town.
+**Hospitality.** A crowd of humans smells overwhelming. If your guest declines the hearth, take the bench and cup outside. Meet in an open yard or doorway and keep the visit short. A traveling [Khazár]{lang="khaz"} usually sleeps outside town.
 
-**Asking for work.** Say what you need the stone to do. Let the master decide where to cut. The Khazari take pride in making new words from their own language. Explain an unfamiliar tool by its use before offering a foreign name.
+**Asking for work.** Say what you need the stone to do. Let the master decide where to cut. The [Khazari]{lang="khaz"} take pride in making new words from their own language. Explain an unfamiliar tool by its use before offering a foreign name.
 
-**At a quiet cliff**, walk up slowly and keep your voice down. You can speak to the human wardens and the Khazari guardians during a slumber. Give them your request at the gate. Don't ask for directions to the inner passages or to see the sleepers.
+**At a quiet cliff**, walk up slowly and keep your voice down. You can speak to the human wardens and the [Khazari]{lang="khaz"} guardians during a slumber. Give them your request at the gate. Don't ask for directions to the inner passages or to see the sleepers.
 
-**Keep [[lore-grukarfolk|Grukar]] away from a hold.** The Khazari kill them on sight. A Grukar army once killed all 30,000 people of a sleeping city. The sealed city still stands. The holds read [[lore-khazarturn|The Fall of Khazartúrn]] aloud to this day.
+**Keep [[lore-grukarfolk|Grukar]]{lang="aelw"} away from a hold.** The [Khazari]{lang="khaz"} kill them on sight. A [Grukar]{lang="aelw"} army once killed all 30,000 people of a sleeping city. The sealed city still stands. The holds read The Fall of [[lore-khazarturn|Khazartúrn]]{lang="khaz"} aloud to this day.
 
 ## Where the road ends
 
-**To work with engineers**, try [[place-garnguraz|Garn-guráz]] in Tantsou. About 1,500 Khazari belong to the stronghold, including those away in imperial service. Around 5,000 [[lore-nouwen|Nouwen]] farm the terraces below. The empire employs engineers and officers. The elders still govern the hold.
+**To work with engineers**, try [[place-garnguraz|Garn-guráz]]{lang="khaz"} in [Tantsou]{lang="tant"}. About 1,500 [Khazari]{lang="khaz"} belong to the stronghold, including those away in imperial service. Around 5,000 [[lore-nouwen|Nouwen]]{lang="tant"} farm the terraces below. The empire employs engineers and officers. The elders still govern the hold.
 
-**To buy tools**, take the caravan road from [[place-ashford|Ashford]] or [[place-greywater|Greiwater]] to Vargeit. The climb is nearly 6,000 feet and snow shuts the road for a third of the year. In town you can pay for food and a bed. Corral your animals below town.
+**To buy tools**, take the caravan road from [[place-ashford|Ashford]]{lang="aelw"} or [[place-greywater|Greiwater]]{lang="aelw"} to [Vargeit]{lang="aelw"}. The climb is nearly 6,000 feet and snow shuts the road for a third of the year. In town you can pay for food and a bed. Corral your animals below town.
 
 The [[lore-vardain|Vardain]] sell the tools as their own work. Let the claim stand if you want to trade. Only their factors go on to the [Weighing Yard]{.name data-type="place/site"}. No payment buys a visitor passage.
 
-The Vardain supply [[place-vorgald|Vorgald]] with food. The Khazari sheltered people who escaped the conquest of the plain and still protect the valleys. Local farmers see engineers during a waking. A visitor's business stays in the market.
+The Vardain supply [[place-vorgald|Vorgald]]{lang="khaz"} with food. The [Khazari]{lang="khaz"} sheltered people who escaped the conquest of the plain and still protect the valleys. Local farmers see engineers during a waking. A visitor's business stays in the market.
 
 ## Glossary {#glossary}
 
@@ -150,7 +164,7 @@ A **waking** lasts as long as the food holds out. A **slumber** lasts until the 
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-khazariclt' AND common
 ```
 
-See the [[lore-khazariclt#glossary|full cultural glossary]] and the [[skill-khazarlng#lexicon|Khazari Lexicon]].
+See the [[lore-khazariclt#glossary|full cultural glossary]] and the [[skill-khazarlng#lexicon|Khazari]]{lang="khaz"} Lexicon.
 
 ## Read On {#read-on}
 
@@ -161,20 +175,20 @@ Can an elder be wrong?
 : Try [[lore-vargfukar|The Finding at the Far Edge]], [[lore-clansquarrel|The Quarrel of the Clans]] and [[lore-balvfunad|The Going of the Exile]].
 
 How did the holds shape human lives?
-: Follow [[lore-longnhrtnc|the history of human service]] and [[lore-elderraces|the place of the elder peoples in Tantsou]]. For the grief the holds still share, read [[lore-sealingcity|The Sealing of the City]].
+: Follow [[lore-longnhrtnc|the history of human service]] and the place of the elder peoples in [[lore-elderraces|Tantsou]]{lang="tant"}. For the grief the holds still share, read [[lore-sealingcity|The Sealing of the City]].
 
-**For the Game Master** · [[doc-khazarigm|Khazari (GM)]]
+**For the Game Master** · [[doc-khazarigm|Khazari]]{lang="khaz"} (GM)
 
-## Everything about the Khazari {#everything-in-khazari}
+## Everything about the [Khazari]{lang="khaz"} {#everything-in-khazari}
 
 [holds and neighbors](#khazari-holds) · [places](#khazari-places) · [people](#khazari-people)
 
 ### Holds and neighbors {#khazari-holds}
 
-- On Eilwìth, compare [[affiliation-vrgldhld|Vorgald Hold]] with [[place-vardainvalleys|the Vardain Valleys]].
-- In Tantsou, see [[affiliation-garngurazhld|the elders of Garn-guráz]] and [[place-tantsouwall|the Palewall]].
-- In [[place-vedyarargn|Vedyara]], accounts of [[affiliation-talgnugarhld|Talg-nugár Hold]] reach outsiders as rumors.
-- In [[place-xerathia|Zerathia]], see [[affiliation-mgrthbdhld|Magar-thubád Hold]] and its farming community.
+- On [Eilwìth]{lang="aelw"}, compare [[affiliation-vrgldhld|Vorgald]]{lang="khaz"} Hold with [[place-vardainvalleys|the Vardain Valleys]].
+- In [Tantsou]{lang="tant"}, see the elders of [[affiliation-garngurazhld|Garn-guráz]]{lang="khaz"} and [[place-tantsouwall|the Palewall]].
+- In [[place-vedyarargn|Vedyara]]{lang="vedy"}, accounts of [[affiliation-talgnugarhld|Talg-nugár]]{lang="khaz"} Hold reach outsiders as rumors.
+- In [[place-xerathia|Zerathia]]{lang="sina"}, see [[affiliation-mgrthbdhld|Magar-thubád]]{lang="khaz"} Hold and its farming community.
 
 ### Places {#khazari-places}
 

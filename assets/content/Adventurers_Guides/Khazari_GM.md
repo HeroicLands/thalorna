@@ -14,9 +14,9 @@ data: {packFolder: adventurersguides, culture: khazariclt}
 
 ## A first session on the road {#first-session}
 
-Run [[scenario-lampswenlorne|Pale Lamps on the Crown Road]] for a party from the valleys or a party with a Khazari interest in the dead. Before play read [[scenario-lampswenlorne#hooks|the request for the ledger]] and [[scenario-lampswenlorne#scenes|the first two scenes]].
+Run [[scenario-lampswenlorne|Pale Lamps on the Crown Road]] for a party from the valleys or a party with a [Khazari]{lang="khaz"} interest in the dead. Before play read [[scenario-lampswenlorne#hooks|the request for the ledger]] and [[scenario-lampswenlorne#scenes|the first two scenes]].
 
-[[being-mirlatssm|Mirla Tessem]] keeps the names of the dead at [[place-threndale|Threndeil]]. She wants a ledger from [[place-wenlornestage|Wenlorne Stage]]. The Khazari say it lists the people who passed the gate in the last year of the war. Ask whose name the party hopes to find.
+[[being-mirlatssm|Mirla Tessem]]{lang="aelw"} keeps the names of the dead at [[place-threndale|Threndeil]]{lang="aelw"}. She wants a ledger from [[place-wenlornestage|Wenlorne]]{lang="aelw"} Stage. The [Khazari]{lang="khaz"} say it lists the people who passed the gate in the last year of the war. Ask whose name the party hopes to find.
 
 At dusk the lamps burn without heat. Offer the shelter of the house and give the party time to examine the road. The woods hold a real danger. The dead reeve believes his oath requires him to keep every guest inside until the road is safe.
 
@@ -33,13 +33,13 @@ When the party first approaches a hold, use its established circumstances. If th
 
 The guardians call the waking when the stores can feed the hold. Decide how long the waking takes. An attack never gives enough warning to rouse the sleepers in time. When the city wakes, read out the tally and the decisions made in its name. Give a returning elder a chance to challenge the terms.
 
-**At [[place-vorgald|Vorgald]]**, keep visitors in [[place-vargate|Vargeit]] in either season of the hold. The Vardain factors carry goods up. Farmers can meet engineers during a waking. See [[affiliation-vrgldhld#present|the demand on the granaries]] for the Speaker's question to the Reeve.
+**At [[place-vorgald|Vorgald]]{lang="khaz"}**, keep visitors in [[place-vargate|Vargeit]]{lang="aelw"} in either season of the hold. The Vardain factors carry goods up. Farmers can meet engineers during a waking. See [[affiliation-vrgldhld#present|the demand on the granaries]] for the Speaker's question to the Reeve.
 
-## A Khazár at the table {#senses}
+## A [Khazár]{lang="khaz"} at the table {#senses}
 
-Use [[doc-khazariadvguide#playing-a-khazar|the senses and equipment]] in ordinary play. Ask for Awareness when something is faint or hidden. Deafness impairs a Khazár as blindness does a human. A cracked cliff can offer a Khazár a climb where the human members of the party need rope.
+Use [[doc-khazariadvguide#playing-a-khazar|the senses and equipment]] in ordinary play. Ask for Awareness when something is faint or hidden. Deafness impairs a [Khazár]{lang="khaz"} as blindness does a human. A cracked cliff can offer a [Khazár]{lang="khaz"} a climb where the human members of the party need rope.
 
-Tell a Khazár's player without a roll when a human within smelling range intends to deceive. A sincere error gives no warning. Judge interference from illness, scent or drugs using [[lore-flkkhazar#lie-sense|the limits of the sense]]. A Khazár can smell Grukar only at close range and unevenly in tunnels. Grukar can feel the vibration of a Khazár sounding the ground.
+Tell a [Khazár]{lang="khaz"}'s player without a roll when a human within smelling range intends to deceive. A sincere error gives no warning. Judge interference from illness, scent or drugs using [[lore-flkkhazar#lie-sense|the limits of the sense]]. A [Khazár]{lang="khaz"} can smell [Grukar]{lang="aelw"} only at close range and unevenly in tunnels. [Grukar]{lang="aelw"} can feel the vibration of a [Khazár]{lang="khaz"} sounding the ground.
 
 ## Further starts {#encounters}
 
@@ -49,6 +49,6 @@ Choose an encounter to suit the party's errand.
 - A flawed passage in a human mine carries a forebear's name. The house wants a guide for the workers who can mend it. Who takes responsibility for the first cut?
 - A human lord has farmed a sleeping hold's valley for twenty years. When the hold wakes, let the party choose whose account of the agreement to carry to the elders.
 
-For a longer search, read [[lore-thecrossing|The Crossing]]. After the fall of Khazartúrn the Senali recovered [[miscgear-secondvoice|the Second Voice]]. The two peoples agreed to keep it together on Eilwìth. Six ships sailed from Élavendre and vanished with it. Vorgald still waits. Leave the fate of the ships open.
+For a longer search, read [[lore-thecrossing|The Crossing]]. After the fall of [Khazartúrn]{lang="khaz"} the [Senali]{lang="sina"} recovered [[miscgear-secondvoice|the Second Voice]]. The two peoples agreed to keep it together on [Eilwìth]{lang="aelw"}. Six ships sailed from [Élavendre]{lang="elav"} and vanished with it. [Vorgald]{lang="khaz"} still waits. Leave the fate of the ships open.
 
 See the [[doc-thlgmdesk|Game Master Portal]] for other adventures.
