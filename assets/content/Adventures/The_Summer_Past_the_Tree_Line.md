@@ -104,7 +104,7 @@ The stake is the crown's ceiling. Élavendren legitimacy runs through the old bl
 
 ## The Season Clock {#season-clock}
 
-The frame runs one season, from the thaw to the autumn fair at Elanmere. Three dates drive it: the thaw, the prince's summer and the autumn fair. The arcs place the Lirve stage in the spring. The notes give no calendar day, and they do not date when the Order's camps lose men or when the Wardens come to Péravel beyond saying it follows the thaw.
+The arcs place the Lirve stage in the spring. The notes give no calendar day, and they do not date when the Order's camps lose men or when the Wardens come to Péravel beyond saying it follows the thaw.
 
 | Stage                       | What happens without the party                                                                                                                                                                                                            | What the party can still do                                                         |
 | --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |

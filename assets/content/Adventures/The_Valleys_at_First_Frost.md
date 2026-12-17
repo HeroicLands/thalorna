@@ -162,7 +162,7 @@ Read or paraphrase:
 
 **Purpose.** The north's demand. Bring the wall into the valley and change the valley-mother's arithmetic.
 
-**Situation.** A wall-sworn man, [[being-voghaltolizghtkr|Voghaltoliz Ghotakur]], comes out of the forest on foot, three weeks after the men left, with a frostbitten hand and a message. The stretch of the wall that fell last winter has fallen further. Ghotaqtoliz wants every boy of the valleys who can carry a stone sent north at once. Voghaltoliz will not say what came through the gap before the men closed it, and his face says enough.
+**Situation.** A wall-sworn man, [[being-voghaltolizghtkr|Voghaltoliz Ghotakur]], comes out of the forest on foot, three weeks after the men left, with a frostbitten hand and a message. He carries the dovaq's order to send north at once every boy of the valleys who can carry a stone. Voghaltoliz will not say what came through the gap before the men closed it, and his face says enough.
 
 **NPCs and threats.**
 

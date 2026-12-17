@@ -32,7 +32,7 @@ Early symptoms include eye irritation, discharge, pain, and swelling of the eyel
 
 ### Progression
 
-Repeated infections cause scarring of the inner eyelid, leading to trichiasis (inward turning of the eyelashes). Progressive scarring of the cornea from trichiasis can lead to opacification and blindness if left untreated.
+Progressive scarring of the cornea from trichiasis can lead to opacification and blindness if left untreated.
 
 ### Treatment
 

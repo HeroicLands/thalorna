@@ -76,7 +76,7 @@ She is impatient with caution and with anyone slower than she is, and the househ
 ### Companions
 
 - [[being-loristaravel|Loris Taravel]]: the translator, who shares the embassy's negotiations with her.
-- [[being-kadylemcudavel|Kadilem Kúdavel]]: the herald, who takes the forms of the eastern courts from her.
+- [[being-kadylemcudavel|Kadilem Kúdavel]]: the herald.
 
 ### Patrons
 

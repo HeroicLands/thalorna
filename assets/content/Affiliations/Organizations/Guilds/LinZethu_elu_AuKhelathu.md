@@ -53,7 +53,7 @@ A clerk without the certificate can copy a text. He cannot make one that a court
 
 ## Relations
 
-The guild's two great relations are with the library it holds and the offices that rely on its work. [[affiliation-lutzethu|Lut-Zethu]], the Imperial Library, is held by the guild's Keeper, who grants or refuses a reader's permission. The courts and ministries treat a certified scribe's document as the original record, and the guild's value to them is that they do not have to ask.
+The guild's two great relations are with the library it holds and the offices that rely on its work. The guild's Keeper holds [[affiliation-lutzethu|Lut-Zethu]]. The courts and ministries treat a certified scribe's document as the original record, and the guild's value to them is that they do not have to ask.
 
 ## Commerce and Currency
 

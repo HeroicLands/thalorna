@@ -128,7 +128,7 @@ The Forks on a gray morning, smoke rising from the earth lodges that still stand
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-Kohanipo answers late, and his answer satisfies neither side. The Forks keeps its pits shut against the Coyote band, the band trades at Bison Ford at a worse price, and Kanwewiwe takes his warriors east in the spring to bring back the thirty-one his own way. The One Fire's war party comes back up the river in the summer, and the village it reaches is not the Coyote band's.
+With Kohanipo's late answer, the Forks keeps its pits shut against the Coyote band, the band trades at Bison Ford at a worse price, and Kanwewiwe takes his warriors east in the spring to bring back the thirty-one his own way. The One Fire's war party comes back up the river in the summer, and the village it reaches is not the Coyote band's.
 
 ## Aftermath {#aftermath}
 

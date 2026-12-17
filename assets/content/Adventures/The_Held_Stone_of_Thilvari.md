@@ -226,7 +226,7 @@ A stranger of the Silkari Circle
 
 The ship waits off Thilvari until a pilot comes out late and takes it to Ilovanu, where the Harbor-Warden holds its cargo for inquiry and releases it after the Council sits.
 
-Luathin's pilots find Korivani on the coast path north of Reithovani and take the held stone back to Thilvari. The Council sits without it and hears from the Warden that the approaches hold. Korivani is struck off the roll at the end of the season, and the corps and the Council hear that a pilot lost the ship. The House pays the master again, and the second unpiloted landfall goes into the register as piloted.
+Luathin's pilots find Korivani on the coast path north of Reithovani and take the held stone back to Thilvari. Korivani is struck off the roll at the end of the season, and the corps and the Council hear that a pilot lost the ship. The House pays the master again, and the second unpiloted landfall goes into the register as piloted.
 
 ## Aftermath {#aftermath}
 

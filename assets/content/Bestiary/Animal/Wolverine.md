@@ -244,7 +244,7 @@ A compact, heavily muscled animal in a dense brown coat of excellent insulation.
 
 ## In the Land
 
-Wolverines range the cold forest and mountains of the Nordlands, the high taiga of Vristwald and the upper valleys of the Grazian Mountains. A wolverine holds a huge range for its size, alone, and travels it in all weathers, covering miles in a day. It eats carrion, small animals and the kills of wolves, and caches what it cannot finish under snow or stones.
+A wolverine holds a huge range for its size, alone, and travels it in all weathers, covering miles in a day. It eats carrion, small animals and the kills of wolves, and caches what it cannot finish under snow or stones.
 
 ## Key Behaviors
 

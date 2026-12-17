@@ -89,7 +89,7 @@ The system carries a mind of this kind by a workaround: make the mind as a being
 
 **Senses.** A person has no sight. Light, color, faces and writing are nothing to it, and the dark is nothing either. It hears everything: a mouse under leaves, a footstep behind a wall, a whisper across a courtyard, a lie in a heartbeat, the fear in a breath. It knows a human by gait, breath and heartbeat. It reads nothing, and has a human read to it; a Charvad character should have a reader it trusts, or learn the shapes of a few marks by touch, cut deep in wood. In a loud place, a smithy, a mill, a market, a battle, it guards its ears and is the duller for it: its hearing is no better than a human's then, and it judges and moves more slowly.
 
-**Voices.** A person speaks aloud, in Velanthian, in one voice or several at once, and it can mimic any sound it has heard: a voice, a dog, a bell, a crowd. It can call from four places at once to drive a quarry, throw a guard's voice down a corridor, or repeat a bargain word for word in the bargainer's own voice.
+**Voices.** A person can mimic any sound it has heard: a voice, a dog, a bell, a crowd. It can call from four places at once to drive a quarry, throw a guard's voice down a corridor, or repeat a bargain word for word in the bargainer's own voice.
 
 **Hands and work.** Each body has six gripping feet and a strong bite. A person climbs anything with a grip on it, glides down from any height, carries a little between its bodies, knots rope, works a latch, and moves counters on a board by touch. It wears no armor and wields no sword; a bow takes two bodies to draw and a third to aim. A fight with it is a fight with one mind in four to eight places, dropping from above.
 
@@ -109,7 +109,7 @@ The system carries a mind of this kind by a workaround: make the mind as a being
 
 1. Choose a name of two Velanthian roots joined with _o_, ending on the second root, never on _gor_.
 2. Choose a number, five to seven; four is a hard start and eight a rich one.
-3. Make the mind: roll its mind attributes as for a human adult (Reasoning, Will, Creativity, Aura, Empathy, Eloquence and Morality, and no physical attribute), and let its age set its skills and memory (a fresh person has a youth's skills, a person of a few decades an adult's, an old person more than any human lives to gain), and give it Spirit, which the bodies roll from the mind. It holds no gear, weapons, armor or carried goods. Set by hand every skill base that reads a physical attribute.
+3. Make the mind: roll its mind attributes as for a human adult (Reasoning, Will, Creativity, Aura, Empathy, Eloquence and Morality, and no physical attribute), and let its age set its skills and memory (a fresh person has a youth's skills, a person of a few decades an adult's, an old person more than any human lives to gain), and give it Spirit, which the bodies roll from the mind. It holds no gear, weapons, armor or carried goods.
 4. Make one Skavel actor per body, each with a shortcode of its own, its physical attributes, wounds, bodily skills and the items it carries, and build the cohort by hand: the mind as director and leader, the bodies as members, every carried item shared with the cohort.
 5. Choose mind-keeper or body-mourner, and whether it is a town person, wearing the thread, or a ravine person.
 6. Name its givers and its giving-line, and whether any of them still lives.

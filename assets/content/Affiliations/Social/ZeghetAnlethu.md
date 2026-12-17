@@ -50,7 +50,7 @@ What the necropoli still hold is either published for scholarship or sold, and t
 
 ## The Fellowship Now {#present}
 
-The Relic Hunters go into the old tombs and necropoli of [[place-aukhelathrgq|Au'Khelathu]] after what they still hold, some for a publishable find and some for a sellable one. The fellowship does not choose between the two motives, and its scholars and dealers share a banner and nothing else. Members race one another to the same tombs, and a tomb one of them opens is picked clean fast. The watch-priests who hold the ground above the tombs are the people the hunters must pass.
+The Relic Hunters go into the old tombs and necropoli of [[place-aukhelathrgq|Au'Khelathu]] after what they still hold, some for a publishable find and some for a sellable one. The fellowship does not choose between the two motives, and its scholars and dealers share a banner and nothing else. Members race one another to the same tombs, and a tomb one of them opens is picked clean fast.
 
 ## See Also {#see-also}
 

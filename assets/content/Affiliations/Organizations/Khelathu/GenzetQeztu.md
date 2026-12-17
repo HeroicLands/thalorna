@@ -59,7 +59,7 @@ If you serve under the council's commanders, learn whose students they are. The 
 
 ## The Order Now {#present}
 
-The council seats the senior commanders of [[affiliation-empireakhlth|Au'Khelathu]] in session, and retired officers sit among them. It commands nothing; it advises, and its advice carries weight with the officers its members trained. A general counsels his former students, and they carry that counsel into the next campaign. A field commander who ignores it risks little at once, but finds promotion and support harder to come by from officers who remember being overruled. Standing in the council rests on reputation as much as on current rank, so a retired commander of the frontier can outweigh a serving one.
+In session, a retired general counsels his former students, and they carry that counsel into the next campaign.
 
 ## See Also {#see-also}
 

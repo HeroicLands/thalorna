@@ -226,7 +226,7 @@ Read or paraphrase:
 
 **Purpose.** The ruling. Bring the account before the arbitrator and let the terms decide who bears the loss.
 
-**Situation.** The hearing sits in Krisamar on the tenth day. The arbitrator's scribe reads the terms aloud before anyone argues. House Valdris's factor and the consignee's factor sit on either side. The arbitrator asks first what took the load, and then whether the house's guards rode.
+**Situation.** The hearing sits in Krisamar on the tenth day. House Valdris's factor and the consignee's factor sit on either side. The arbitrator asks first what took the load, and then whether the house's guards rode.
 
 **NPCs and threats.**
 

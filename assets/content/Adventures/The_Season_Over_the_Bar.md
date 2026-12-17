@@ -77,7 +77,7 @@ The bodies
 | The Khelathi factors                        | Their walled street at Chendramukhva, with its own well and weights, kept | None the frame gives; the Vedyari houses have never found a way around their rates                                     |
 | [[being-jslvrdb\|Jasili Varidaba]]          | Crews made up at her counter in the eleven weeks of the season            | A season that opens late or short                                                                                      |
 
-Every master wants the first sailing given by the hour his own reckoning gives. The Ganoka gives it by the Reckoners' College's computed year, and the Purohata holds it by the Surta temple's sighting, a day later.
+Every master wants the first sailing given by the hour his own reckoning gives.
 
 ## The Season Clock
 

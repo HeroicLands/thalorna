@@ -155,7 +155,7 @@ The arcs run in the road's order or out of it, and each moves the choosing wheth
 
 ## The Season Clock
 
-The frame runs from the first sailing across the Zupumun to the weeks when the spring caravans fill Kethramír's yards. Distances are in a loaded camel's days; a rider on a good horse takes about half.
+Distances are in a loaded camel's days; a rider on a good horse takes about half.
 
 | Stage                       | What happens without the party                                                                                                                                                         | What the party can still do                                                                   |
 | --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
