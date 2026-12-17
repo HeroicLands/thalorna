@@ -48,7 +48,7 @@ Evrimai is a Delkoshekh and the Keeper of the Tablets of the [[affiliation-hseus
 
 ### Personality
 
-Evrimai is round and deliberate, with a clear carrying voice and a stylus tucked behind one ear. He keeps the forms with the patience of a man who thinks they are the substance.
+He keeps the forms with the patience of a man who thinks they are the substance.
 
 ### Motivation
 

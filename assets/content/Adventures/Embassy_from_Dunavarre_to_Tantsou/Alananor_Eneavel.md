@@ -70,7 +70,7 @@ He trusts his own preparations over anyone's judgment, a physician's included, a
 
 ### Companions
 
-- [[being-nhelynvelthravel|Nelin Vélthravel]]: the embassy's physician, who prescribes what Alananor prepares.
+- [[being-nhelynvelthravel|Nelin Vélthravel]]: the embassy's physician.
 
 ### Patrons
 

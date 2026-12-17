@@ -40,7 +40,7 @@ Rukdovaq Voghalur holds the office of War Captain among the [[affiliation-vghlrt
 
 ## Background
 
-The Voghalur riders follow him because he has never taken a gift from anyone, and no Tantsou silk has touched him. He leads the riders of the hardest tribe on the eastern road, keeps the words of the three great unions by heart, and has been told to count the riders who ride west to find the gathering man's camp.
+No Tantsou silk has touched him. He leads the riders of the hardest tribe on the eastern road and keeps the words of the three great unions by heart.
 
 ## Psyche
 

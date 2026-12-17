@@ -54,7 +54,7 @@ What she wants is to be owed nothing by any chief and to owe none of them anythi
 
 ## Background
 
-Dimasnilkwa is a woman of the Wolf House at Wolf Beach, where the inlets end and the grease is rendered, and a power of the sea took her in a fever at fifteen and taught her to go to the Village of the Dead. She learned the healers' ways from the older healers of the inlets, and the northern houses have sent for her since she brought back the souls they could not, while she keeps her own house at the head of the longest inlet.
+Wolf Beach is where the inlets end and the grease is rendered. She learned the healers' ways from the older healers of the inlets, and the northern houses have sent for her since she brought back the souls they could not, while she keeps her own house at the head of the longest inlet.
 
 She learned that the dead keep accounts as well, and she treats a soul's passage as owed to no chief and to no house.
 

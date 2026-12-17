@@ -8,7 +8,31 @@ tags: []
 data: {packFolder: adventurersguides, culture: jenchaiclt}
 ---
 
-The islanders hold that heaven withdrew the [[lore-mandatehvn|Celestial Mandate]] from the mainland and gave it to their own Emperor, whose line has not broken, and they point to the mainland's dynasties, broken by conquest and civil war, as the proof. The mainland calls this a rebel province's boast, and the two have fought a low war across the strait since the province seceded some nine centuries ago.
+> On the third morning the snow lay deep enough on the retainer's shoulders to keep its shape when he breathed.
+>
+> He knelt on the paving before the hall gate with his house blade on the stone at his right hand and both palms flat on his knees. The gate had opened and closed forty times since he knelt, for carters, a priest and a woman with a tray of cups, and each had gone round him through the drift.
+>
+> On the first morning his lord had ridden out of that gate at the head of his men, reined in over the kneeling man and said, "Wait here." He had gone on to the court.
+>
+> Now a steward came out, bowing. "The lord is at his meal," he said. "He asks what you do at his gate."
+>
+> The retainer put his forehead nearly to the snow. "If the lord permits a worthless man one word," he said. "I was told to wait."
+>
+> He said nothing more. His fingers had gone the color of candle wax.
+>
+> The steward went in. Then both leaves of the gate swung wide, and the lord came out in his house coat and felt socks and stood in the snow. He looked at the sword on the ground, and at the hands.
+>
+> "I said that," the lord said. "Rise."
+>
+> The retainer did not move.
+>
+> "I release you from the word."
+>
+> Only then did the man put a hand out to the gatepost, and the guards came forward to take his arms.
+
+_From [[lore-jenchaiclt|The Jenchai]] and [[place-jenchairgn|the Jenchai Region]]._
+
+That gate stood on one of the nine mountains. You come to them by sea, a stranger with a letter that someone will want to read.
 
 > The ship comes into the bay of [[place-yujai|Yujai]] on the turn of the tide, and the whole shore is a stage. Quays run the length of the northern side, and the water between them is thick with hulls: coasters riding low with salt, a lacquer-laden [[doc-vesseljunks|junk]] from the strait, a foreign ship at anchor with its flag run down. The air smells of tar, wet rope and drying fish. Carters shout at the foot of the customs hall. Porters trot up the planks with bales on their backs and trot down empty. Above it all a spur of the mountain carries a long hall with a roof the color of old pewter, and every window in it looks at the water.
 >
@@ -27,6 +51,8 @@ kei ja ⟦HWO⟧ ⟦MONG⟧ ⟦GWIN⟧.
 :::
 
 The [[place-jenchairgn|Jenchai Region]] is nine volcanic mountains on two islands: eight on one great island and one on a lesser island at the mouth of the strait that divides them from the mainland, with about 500,000 people between them. The islanders call it Teyan Jenjai, the Nine Mountains Above the Clouds of Heaven, and they mean the name as a ranking. Each mountain is a domain held by a house, each house is led by a great lord called a _Dauzhwo_, and each lord has his own army, his own justice, his own taxes and often his own fleet. Above them stands one Emperor, who commands a household guard and nothing else.
+
+The islanders hold that heaven withdrew the [[lore-mandatehvn|Celestial Mandate]] from the mainland and gave it to their own Emperor, whose line has not broken, and they point to the mainland's dynasties, broken by conquest and civil war, as the proof. The mainland calls this a rebel province's boast, and the two have fought a low war across the strait since the province seceded some nine centuries ago.
 
 **The one thing to understand first: faith kept is the whole of virtue.** A Jenchai stands where his lord's word puts him, and his worth is the faith he keeps with that lord. Evil is faith broken, and the person the Jenchai fear most is the one who belongs to no lord at all. Doja's question at the mooring roll, whose letter you carry, asks whom you serve. The retainer who does as he is told, argues once in the humble form and serves one name for fifty years is the admired man of the islands. The lord's wife who holds the keys of the hall until the heir is of age and then gives them up is the admired woman. Everything below runs on that bond, and so does every quarrel in this guide.
 

@@ -40,7 +40,7 @@ Rukkharu Budakur holds the office of Clan Head among the [[affiliation-bdkrtrb|B
 
 ## Background
 
-**The clan.** He heads one of the four Budakur clans, and it holds its own wells and riders and its share of the Empire's pay. His share is counted by a tally older than any clan head, and he has never disputed it.
+**The clan.** He heads one of the four Budakur clans, and it holds its own wells and riders and its share of the Empire's pay.
 
 **The son.** His son is his clan's surety at the Tantsou garrison, and he rides to the pass twice a year to see the boy. The garrison feeds and teaches the surety until another son takes his place.
 

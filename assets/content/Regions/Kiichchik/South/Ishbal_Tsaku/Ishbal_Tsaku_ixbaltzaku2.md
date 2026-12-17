@@ -31,11 +31,7 @@ The highlands export worked gold and silver, in ceremonial vessels, jewelry and 
 
 ## Politics {#present}
 
-The priesthood's control of trade is absolute. Tribute flows constantly to the temples, no major transaction goes unwatched, and the priests take their religious levy from every one. A message from the Ch'alish Tq'an reaches the realm in three to four days. The highland cities hold the river systems, and the rulers of [[place-nepaxel|Ne' P'ashel]], the river-junction city, exact tribute from merchants passing to the coast.
-
-## History {#history}
-
-The city is the uppermost reach of the south, fully integrated into the unified Itsani Pantheon, and the celestial calendar governs planting and harvest, pilgrimage and trade. The highlands export worked gold and silver, steel blades and breastplates, and iron and copper implements. The great southern white road runs up to it from Ne'ok Ba'ate.
+The realm's politics are the priesthood's control of trade and the tribute of the river cities, both set out under Who Governs.
 
 ## See Also {#see-also}
 

@@ -410,7 +410,7 @@ Padmasuri holds the office of **Rojni** in [[affiliation-bharyastan|the Kingdom 
 
 ### The Present
 
-She is sixty-four and keeps the hall's keys at her belt. The tribute is renewed at every succession, the Maharava is old, and the martial council has passed over an heir once before for staying home. Her husband is the Maharava [[being-pritivita|Pritivita]], her son is the Yuvarava [[being-kritakana|Kritakana]], and she watches every muster as a mother and as the Rojni.
+The tribute is renewed at every succession, the Maharava is old, and the martial council has passed over an heir once before for staying home. Her husband is the Maharava [[being-pritivita|Pritivita]], her son is the Yuvarava [[being-kritakana|Kritakana]], and she watches every muster as a mother and as the Rojni.
 
 ## Psyche
 
@@ -425,7 +425,7 @@ She wants the household's stores intact through every spring's escort. The escor
 ### Strengths
 
 The Keeper of the Hall
-: Her household feeds four hundred horsemen without complaint, and the Samontas know the hall's door is always open to their riders.
+: Her household feeds four hundred horsemen, and the hall's door is open to the Samontas' riders.
 
 The Queen's Voice
 : She speaks at court on her own revenues, and the Samontas must answer her.

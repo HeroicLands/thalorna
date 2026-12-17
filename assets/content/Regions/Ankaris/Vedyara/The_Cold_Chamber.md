@@ -28,11 +28,11 @@ The keeper who knows the room's virtue to a day has never had occasion to think 
 
 ## The Present {#present}
 
-The room keeps palm-leaf dry through a monsoon, in a country where leaf goes soft in a wet season and rots in three, and nobody can say how a slab of anything does it. No rite is performed in it and no offering made. It holds the kingdom-period originals: the dynastic chronicle in its first hand, the treaties with polities that no longer exist, and the dissolution decree, which is read out once a year at the [Day of the Dissolution]{.name data-type="lore/gathering"} and returned the same evening. The correspondence shelf holds Shemapal Rajapali's letters about further dissolutions, kept there because the room is the driest in the complex. The library's thirty-year recopying cycle is never applied to the originals. The keeper knows the room's virtue to a day, visiting scholars are told which room the originals are in and not why, and the north wall leans out of true by a degree nobody has corrected.
+The north wall leans out of true by a degree nobody has corrected.
 
 ## See Also {#see-also}
 
-- [[place-rajavalilib|The Rajavali Library]]—the archive it is the oldest part of
-- [[place-himashila|Himashila]]—the warm slab at the head of the Chandramahi
-- [[place-shunydvar|The Empty Door]]—the standing wall with an oval opening on the Guides' Road
+- [[place-rajavalilib|The Rajavali Library]]: the archive it is the oldest part of
+- [[place-himashila|Himashila]]: the warm slab at the head of the Chandramahi
+- [[place-shunydvar|The Empty Door]]: the standing wall with an oval opening on the Guides' Road
 - [[place-rajepur|Rajepur]]

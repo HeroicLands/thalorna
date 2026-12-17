@@ -46,17 +46,17 @@ Ayulkal, Moon Arriving, is a grandmother of a valley village above [[place-tulis
 
 At the end of this summer the thirty-first, her daughter's daughter, drowned at the cove. At the [Acorn Gathering]{.name data-type="lore/gathering"} the Sky Elder, [[being-tiyupliq|Tiyupliq]], asked the valley headmen to forbid the grandmothers' cove, and the headman of Tulishwil, [[being-ayullesh|Ayullesh]], refused while the priests charge for their day. The priests have not lowered their price, and Ayulkal has promised her next grandchild the walk over the pass.
 
-She is sixty-eight, small and bent, and she does not explain herself to strangers. She knows the valley's plants better than anyone in it, and a party that needs a poison named, a fever broken or a root found in the oak country has nobody better to ask. A party sent by the priests to stop her finds the whole village between her house and the path.
+She is sixty-eight, small and bent, and she does not explain herself to strangers.
 
 ## Background
 
-She grew up in a valley village above Oak Place and learned the roots, and the walk over the pass to the cove, from the grandmother who raised her, in the valley way and without a priest. She has taken her grandchildren over the pass since, and she knows the valley's plants better than anyone in it.
+She grew up in a valley village above Oak Place and learned the roots, and the walk over the pass to the cove, from the grandmother who raised her, in the valley way and without a priest. She has taken her grandchildren over the pass since.
 
 ## Psyche
 
 ### Personality
 
-Ayulkal is small, bent and stubborn. She does not explain herself to strangers and does not apologize to priests. She grieves the drowned girl and has promised the walk to the next child, and neither fact softens the other.
+Ayulkal is stubborn and does not apologize to priests. She grieves the drowned girl and has promised the walk to the next child, and neither fact softens the other.
 
 ### Motivation
 
@@ -68,7 +68,7 @@ Plants
 : She knows the valley's plants better than anyone in it and can name a poison, break a fever or find a root.
 
 The whole village
-: A party sent to stop her finds the whole village between her house and the path.
+: The village stands behind her against the priests.
 
 The cove
 : She has taken thirty children there and reads the water by its look.
@@ -79,7 +79,7 @@ The drowned girl
 : The thirty-first child drowned at the cove, and she cannot say what was wrong with the day.
 
 Reading by eye
-: She has always read the tide by the look of the water, and the priests read it from the moon.
+: She reads the tide by the look of the water and does not trust the priests' reading from the moon.
 
 ## Social
 
@@ -103,4 +103,4 @@ The grandmothers of the valley villages who take their own grandchildren over th
 
 1. **A poison named.** A party that needs a poison named, a fever broken or a root found in the oak country has nobody better to ask than Ayulkal.
 2. **The priests' errand.** A party sent by the priests to stop Ayulkal answers to Ayullesh first, and finds the whole village between her house and the path.
-3. **Reading the tide.** Ayulkal asks the party how the priests read the tide from the moon, because she has always read it by the look of the water. Ayullesh wants the answer carried to Kulaiwil with his words.
+3. **Reading the tide.** Ayulkal asks the party how the priests read the tide from the moon. Ayullesh wants the answer carried to Kulaiwil with his words.

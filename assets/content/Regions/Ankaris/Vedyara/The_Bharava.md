@@ -3,7 +3,7 @@ shortcode: bharavarivr
 name: {full: The Bharava}
 type: place
 subType: feature
-description: "The eastern river—out of the ice above the Silver Gorges, through the gold highlands and the temple-controlled forests, to the coast; the pilgrim road runs its whole length."
+description: "The eastern river: out of the ice above the Silver Gorges, through the gold highlands and the temple-controlled forests, to the coast; the pilgrim road runs its whole length."
 tags: [river, forest, inland]
 data: {lore: [], parents: [vedyarargn], population: {actual: null}, packFolder: vedyara}
 ---
@@ -22,11 +22,11 @@ The pilgrim road runs the whole length of the river, sea to ice, and the hostels
 
 ## Converging Interests {#present}
 
-The pilgrim road runs the whole length of the river, from sea to ice, and hostels endowed out of forest products make the walk possible. A great many people whose devotion would not survive the cost of the journey make it on other people's charity, and that is part of the observance. The highland janpoda that sits on the richest of the gold is wealthy by any standard and philosophically embarrassed about it, and buyers who come up for the gold find the embarrassment admirable or exasperating according to how much they came to buy. Below the highlands the forest is held by temple-domains and no janpoda, so no assembly sits and no sabhra meets there. The peoples who gather the forest products are described in the lowland records only in the aggregate.
+The gold funds the highland temples, the forest products endow the hostels of the pilgrim road, and the road runs past both.
 
 ## See Also {#see-also}
 
 - [[place-bhrvprbhav|Bharavaprabhava]] · [[place-estrnreach|the Eastern Reach]] · [[place-vedyarargn|Vedyara Region]]
 - [[place-chandrmahi|The Chandramahi]] · [[place-sarvedarivr|the Sarveda]] · [[place-mahanodi|the Mahanodi]]
 - [[place-bharavamukha|Bharavamukha]]
-- [[scenario-kptdeadsorhupur|A Lamp Offered by Dry Hands]]{.show}—a scenario set here
+- [[scenario-kptdeadsorhupur|A Lamp Offered by Dry Hands]]{.show}: a scenario set here

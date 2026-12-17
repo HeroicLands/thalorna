@@ -24,7 +24,7 @@ Six centuries ago a wealthy family tried to buy an amendment to the panning roll
 
 ## The Present {#present}
 
-[[being-podmaskaneka|Podmashri Kaneka-Hasta]], a woman in her fifties, holds the temple. She is reckoned the most politically able of the three senior priests, is the convening priest by the rotation as it stands, and is expected to be a major voice at the next [Mahva-Melka]{.name data-type="lore/gathering"}. The gold comes to the temple's treasury every month of every year, which gives it a weight the constitution never granted, and the priests of the other two temples say so at intervals. One quarter of everything the mountain yields is deposited as the common share, against famine, irrigation works and whatever else the sabhra authorizes. Gold over a household's cap is taken into the treasury, earns a small return and comes back on request.
+The gold comes to the temple's treasury every month of every year, which gives it a weight the constitution never granted, and the priests of the other two temples say so at intervals.
 
 ## See Also {#see-also}
 

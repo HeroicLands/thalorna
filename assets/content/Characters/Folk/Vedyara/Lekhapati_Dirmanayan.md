@@ -412,7 +412,7 @@ Lekhapati holds the office of **Smiritibhara** in [[affiliation-mddlsrvdjnpd|Mid
 
 ## Background
 
-Lekhapati trained as a copyist at [[place-dirmapur|Dirmapur]] and became Smiritibhara, the Memory-Keeper of the Middle Sarveda Janpoda. He holds its genealogies, boundary records and precedents and recites them when the sabhra asks.
+Lekhapati trained as a copyist at [[place-dirmapur|Dirmapur]] and became Smiritibhara, the Memory-Keeper of the Middle Sarveda Janpoda.
 
 The janpoda's copy of the last Melka's roll goes to the Melka Ground with its Circuit-Speaker. He wants the roll complete and its copies correct.
 

@@ -18,13 +18,13 @@ In the dry months the river drops along the quarter-mile stair of [[place-chendr
 
 ## What Is Said of Them
 
-The temples hold that the older city was the god's before it was the crown's, which is why the temples are older than the crown. Masons from the country around [[place-bowfort|the Bow-Fort]] who have seen the stair say the work reminds them of the Bow-Fort's foundation courses, and the Chandrapuri cutters say it reminds them of nothing. Nobody has set the two side by side, and no record connects them.
+Masons from the country around [[place-bowfort|the Bow-Fort]] who have seen the stair say the work reminds them of the Bow-Fort's foundation courses, and the Chandrapuri cutters say it reminds them of nothing. Nobody has set the two side by side, and no record connects them.
 
 Nothing in the lower courses has harmed anyone. The cutters who work above them treat them as a floor.
 
 ## Layers {#history}
 
-The lower courses are older than any record of the city. The [[lore-unnumbrdage|Unnumbered Age]] lists them among the stones nobody laid within memory, and no account connects them to any other work. The temples of the Varnuka say the older city was the god's before it was the crown's, and that is why the temples are older than the crown. The city above them is built to the present plan: the oldest court of the Moon House sits on the courses, and a rule older than any charter forbids its rebuilding, which kept the plain square intact while the palace grew round it. The nine quarters and the settlement between the crown and the Nine Houses are about 232 AF and later ([[lore-moonsettle|the Moon House Settlement]]), and the cellars of several Houses are floored with the old stone and walled with the new.
+The lower courses are older than any record of the city. The [[lore-unnumbrdage|Unnumbered Age]] lists them among the stones nobody laid within memory, and no account connects them to any other work. The temples of the Varnuka say the older city was the god's before it was the crown's, and that is why the temples are older than the crown. The city above them is built to the present plan: the oldest court of the Moon House sits on the courses, and a rule older than any charter forbids its rebuilding, which kept the plain square intact while the palace grew round it. The nine quarters and the settlement between the crown and the Nine Houses are about 232 AF and later ([[lore-moonsettle|the Moon House Settlement]]).
 
 ## What Is There Now {#present}
 
@@ -38,5 +38,5 @@ The old stone is a floor until someone breaks through it. The crown claims every
 ## See Also {#see-also}
 
 - [[place-chendrapur2|Chendrapur]] · [[place-moonhouse|the Moon House]]
-- [[lore-unnumbrdage|The Unnumbered Age]]—the age of stones nobody laid within memory
-- [[place-bowfort|The Bow-Fort]]—another work of unmortared courses
+- [[lore-unnumbrdage|The Unnumbered Age]]: the age of stones nobody laid within memory
+- [[place-bowfort|The Bow-Fort]]: another work of unmortared courses

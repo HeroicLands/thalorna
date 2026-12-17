@@ -47,13 +47,13 @@ Generations of watchers have kept the Clearing with bell-posts, a ring of burned
 
 ## What Is There Now {#present}
 
-The Quiet Dead rise from the gray soil at dusk and walk outward along the game trails until the sun puts them down. The bell-posts around the rim keep their clapperless bells, the ring of burned earth is scorched each season, and a warden whom strangers seldom see renews the ash-marked paths. Hunters patrol the rim with torches and oil as readily as spears, and keep out of sight of strangers.
+The Quiet Dead rise from the gray soil at dusk and walk outward along the game trails until the sun puts them down.
 
 :::secret {title="Who keeps the rim"}
 The rim hunters serve [[place-lpdkngcrt|the Leopard King's Court]].
 :::
 
-The forest tribes teach their children to turn back at the first silence, and a hunter who loses his birdsong turns around and does not discuss the reason. Northern scholars file the place with the other rumors of the interior.
+Northern scholars file the place with the other rumors of the interior.
 
 ## See Also {#see-also}
 

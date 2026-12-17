@@ -8,6 +8,26 @@ tags: []
 data: {packFolder: adventurersguides, culture: charvadclt}
 ---
 
+> The guard at the mouth of the hollow had sworn the persons' oath, so she stood without a lamp. The persons had no use for one.
+>
+> They came in over the ridge at dusk, in knots of four and six and eight, gliding between the oaks with no more noise than falling leaves. Each knot settled on a lone tree and hung there, a field's width from the next. The calling began. It was not speech so much as a chord, voices in four places at once, rising and answering.
+>
+> Each person gave its name and its number. "At eight." "At six." "At seven." The guard knew the roll by now. When the person on the last oak spoke, she heard it before she understood it.
+>
+> "At four."
+>
+> Last night it had said five. A hawk had taken a body at sundown. The calling stopped. Then every person on the ridge shifted on its branch at once, with a long rustle. Nobody had spoken a word against anything.
+>
+> One by one the bodies dropped from the trees into the hollow behind her, each person giving one. They lay in a heap and did not move. A person at four hung in its tree and gave nothing.
+>
+> For a time there was only the wind in the oak leaves. Then, from the hollow, one voice began to speak out of many mouths, slowly, as if it had only just woken.
+>
+> She kept her back to it and watched the dark road.
+
+_From [[lore-charvadclt|the Charvad]] and [[place-zhtvsh|Zhitavesh]]._
+
+Few strangers ever see an assembly. Most meet the Charvad at the river gate of Zhitavesh, and you come to it on foot at first light.
+
 > You reach the river gate of Zhitavesh at first light, on foot behind a grain wagon, and the town is still shut. Mist lies on the river meadow below the wall, and out of it, low and without a sound, come shapes you take at first for blown sacking: each a round, furred body the size of a cat with six thin limbs flung out around it and a sail of gray-brown skin stretched between them. They come in knots, four together, then six, then eight, each knot well apart from the next, and each settles on its own stretch of the wall on all six feet at once. The carter beside you does not look up. A bell rings, the gate opens, and four of the shapes drop from the wall to the gate: one onto the cart-rail, one onto the gatepost where a board of wooden counters is nailed, two onto the planks of the gate itself. They have no faces. Each carries, on a neck that turns half round, a great pale ear like the bell of a horn, and each has a red wool thread tied round one limb. One ear turns to the carter, one to the axle as it groans under the load, one to the horses' feet, and on the gatepost a six-toed foot shifts a counter by touch. Nobody has said a word.
 >
 > Then all four ears turn to you at once. "Dobrogesh," says the one on the gatepost, in a quiet voice, and the one on the rail finishes in the same voice, and then all four say the rest together, a chord of one voice in four places: "Teshosvel, at four." The words are the greeting of the river country, good guest, and the name, and a number you do not yet understand. When you answer, the one on the gatepost moves another counter. "One walker, no load, a quick heart," the voice says from the planks. "Go in. Keep to the left of the wagon; the second horse is going to kick."
@@ -89,7 +109,7 @@ The system carries a mind of this kind by a workaround: make the mind as a being
 
 **Senses.** A person has no sight. Light, color, faces and writing are nothing to it, and the dark is nothing either. It hears everything: a mouse under leaves, a footstep behind a wall, a whisper across a courtyard, a lie in a heartbeat, the fear in a breath. It knows a human by gait, breath and heartbeat. It reads nothing, and has a human read to it; a Charvad character should have a reader it trusts, or learn the shapes of a few marks by touch, cut deep in wood. In a loud place, a smithy, a mill, a market, a battle, it guards its ears and is the duller for it: its hearing is no better than a human's then, and it judges and moves more slowly.
 
-**Voices.** A person speaks aloud, in Velanthian, in one voice or several at once, and it can mimic any sound it has heard: a voice, a dog, a bell, a crowd. It can call from four places at once to drive a quarry, throw a guard's voice down a corridor, or repeat a bargain word for word in the bargainer's own voice.
+**Voices.** A person can mimic any sound it has heard: a voice, a dog, a bell, a crowd. It can call from four places at once to drive a quarry, throw a guard's voice down a corridor, or repeat a bargain word for word in the bargainer's own voice.
 
 **Hands and work.** Each body has six gripping feet and a strong bite. A person climbs anything with a grip on it, glides down from any height, carries a little between its bodies, knots rope, works a latch, and moves counters on a board by touch. It wears no armor and wields no sword; a bow takes two bodies to draw and a third to aim. A fight with it is a fight with one mind in four to eight places, dropping from above.
 
@@ -109,7 +129,7 @@ The system carries a mind of this kind by a workaround: make the mind as a being
 
 1. Choose a name of two Velanthian roots joined with _o_, ending on the second root, never on _gor_.
 2. Choose a number, five to seven; four is a hard start and eight a rich one.
-3. Make the mind: roll its mind attributes as for a human adult (Reasoning, Will, Creativity, Aura, Empathy, Eloquence and Morality, and no physical attribute), and let its age set its skills and memory (a fresh person has a youth's skills, a person of a few decades an adult's, an old person more than any human lives to gain), and give it Spirit, which the bodies roll from the mind. It holds no gear, weapons, armor or carried goods. Set by hand every skill base that reads a physical attribute.
+3. Make the mind: roll its mind attributes as for a human adult (Reasoning, Will, Creativity, Aura, Empathy, Eloquence and Morality, and no physical attribute), and let its age set its skills and memory (a fresh person has a youth's skills, a person of a few decades an adult's, an old person more than any human lives to gain), and give it Spirit, which the bodies roll from the mind. It holds no gear, weapons, armor or carried goods.
 4. Make one Skavel actor per body, each with a shortcode of its own, its physical attributes, wounds, bodily skills and the items it carries, and build the cohort by hand: the mind as director and leader, the bodies as members, every carried item shared with the cohort.
 5. Choose mind-keeper or body-mourner, and whether it is a town person, wearing the thread, or a ravine person.
 6. Name its givers and its giving-line, and whether any of them still lives.

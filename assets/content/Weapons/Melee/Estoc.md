@@ -128,4 +128,4 @@ sohl:
         defense: {block: {modifier: 0}, counterstrike: {modifier: 0}}
 ---
 
-A stiff, narrow blade tapering to a rigid point, the estoc seeks the seams and gaps of plate without mercy. The blade often lacks sharp edges—a thrusting weapon entire—and is hilted for the controlled lunge. Knights in full harness favor this steel for the way it pierces where broader swords would shatter against tempered joints.
+A stiff, narrow blade tapering to a rigid point, the estoc seeks the seams and gaps of plate without mercy. The blade often lacks sharp edges (a thrusting weapon entire) and is hilted for the controlled lunge. Knights in full harness favor the estoc for the way it pierces where broader swords would shatter against tempered joints.

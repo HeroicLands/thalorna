@@ -98,7 +98,7 @@ Courtesy to the buyer
 
 ### Affiliations
 
-- [[affiliation-bearhouse|Bear House]]: He holds a small name of the house and is one of its war canoe captains.
+- [[affiliation-bearhouse|Bear House]]: He holds a small name of the house.
 - [[affiliation-kelwanuk|Cedar People]]: He is a young noble of the Cedar People.
 
 ## Plot Hooks

@@ -50,7 +50,7 @@ He is a small, bow-legged man with a voice like gravel, and he has guided more e
 
 ## Background
 
-Shelem Ishtem Tsul took the wall at Q'aptel'ul Ne'ok after a life before it that no brother of the Wall-Sworn can name, and the Keeper of the Wall-Names gave him the name he carries. He learned the flats of the Q'aptel Tsa'kul Region by guiding expeditions across them, and the order made him its First because no brother has crossed them oftener.
+He took the wall after a life before it that no brother of the Wall-Sworn can name. He learned the flats of the Q'aptel Tsa'kul Region by guiding expeditions across them, and the order made him its First because no brother has crossed them oftener.
 
 Whatever he left behind, he is known by the wall-name now, and he guides across the flats as the order's proof that a wall-name can stand for a life.
 

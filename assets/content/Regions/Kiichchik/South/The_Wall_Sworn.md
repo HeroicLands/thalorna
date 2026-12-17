@@ -82,7 +82,7 @@ The First of the Wall is [[being-shlmishtmtsl|Shelem Ishtem Tsul]], a small, bow
 
 **The Severers.** The Severers wait at the gate of Q'aptel'ul Ne'ok for every returning band's ledger, and they look hard at the Wall-Sworn who come in with it. A Blood-Denied brother may hold the wall, but the Severers hold that the sentence still stands on him, and the order holds that the wall-name stands on him instead.
 
-**The outfitters.** The merchants who sell to the expeditions sell guides of their own as well, men who have crossed the flats once or twice. The Wall-Sworn call them the quickest way onto the flats and the slowest way back.
+**The outfitters.** The merchants who sell to the expeditions sell guides of their own as well, men who have crossed the flats once or twice. The merchants charge less for these guides than the Wall-Sworn charge for an escort. The Wall-Sworn call them the quickest way onto the flats and the slowest way back.
 
 ## What a Party Can Ask of Them
 
@@ -93,7 +93,7 @@ The First of the Wall is [[being-shlmishtmtsl|Shelem Ishtem Tsul]], a small, bow
 
 ## What It Wants Now {#present}
 
-The order wants to keep the wall manned and the flats crossed. [[being-shlmishtmtsl|Shelem Ishtem Tsul]] is First of the Wall at [[place-qptlulneok|Q'aptel'ul Ne'ok]] and has guided more expeditions to the gate than any brother living. The garrison lord, [[being-tsulishkul|Tsul Ishkul]], confirms the First and counts the Wall-Sworn among his stores, and the order holds that its wall-names bind a man more closely than his lord does. Two orders are its rivals. The Blood-Workers hold the same walls and march with the same expeditions and do not eat with them, and the Severers wait at the gate for each returning band's ledger and look hard at every Wall-Sworn who comes in with it. The Severers say a sentence still stands on a Blood-Denied brother, and the Wall-Sworn say the wall-name stands on him instead. Merchants who sell the expeditions their own guides undercut the order's escorts, and the Wall-Sworn call them the quickest way onto the flats and the slowest way back.
+The order wants to keep the wall manned and the flats crossed. The garrison lord, [[being-tsulishkul|Tsul Ishkul]], confirms the First and counts the Wall-Sworn among his stores, and the order holds that its wall-names bind a man more closely than his lord does.
 
 ## See Also {#see-also}
 

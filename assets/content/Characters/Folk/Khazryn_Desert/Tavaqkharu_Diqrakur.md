@@ -58,7 +58,7 @@ He is the tribe's account of its feuds, and no dispute over a row survives his w
 
 ### Weaknesses
 
-He raises no stone without a witness, and a kill nobody saw stays unrecorded however the tribe feels.
+He gives no ground on the rule, so a family whose dead has no witness gets no stone from him.
 
 ## Social
 

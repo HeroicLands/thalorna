@@ -426,7 +426,7 @@ Mudravik holds the office of **Mudrakara** in [[affiliation-adanshreni|The Adans
 
 ## Background
 
-Mudravik learned the burin as an apprentice in the seal-makers' line of the Adanshreni and became its head, the Mudrakara. The line forges seals, charters and letters of credit, and is the most closely watched in the shrena.
+Mudravik learned the burin as an apprentice in the seal-makers' line of the Adanshreni and became its head, the Mudrakara.
 
 He wants the shrena's seals beyond forgery.
 

@@ -8,6 +8,24 @@ tags: []
 data: {packFolder: adventurersguides, culture: nyalubaclt}
 ---
 
+> The drums at the baobab had been talking since sunrise, and by noon nobody in the market was buying anything.
+>
+> The Sengala trader sat on his bales in northern blue with a cup in his hand and laughed with everyone else, though the laugh had begun to crack at the edges. The griot stood in the middle of the ring, a gray-haired woman with a staff and a boy at her feet holding a drum. The crowd had cleared a space for her without being asked.
+>
+> "Yesterday," she said, "in the second hour after noon, at the fish-seller's mat, you said this."
+>
+> She said it in his own voice. She gave the same lift on the second word and the same small cough before the last. "For the price of a cow I will carry your whole catch to the northern towns myself, and I will not ask a bead for the road."
+>
+> The market came apart. Women ululated. The boy struck the drum on the last word of the promise, and from far across the grass another drum took it up and sent it on to the next village.
+>
+> The Kolembozi fisherman stood up from his mat. He had been very quiet all morning. He set down two baskets of smoked fish in front of the trader, then two more, then another two.
+>
+> The trader looked at the baskets. He looked at the griot, who did not smile. Then he spat into his palm and held it out, and the fisherman struck it, and the dancers took the ring and began to move.
+
+_From [[affiliation-nylbtrblntn|The Nyáluba Tribal Nation]] and [[lore-nyalubaclt|The Nyáluba]]._
+
+The market stood in the shade of a baobab in the Southern Savannahs. You come to it across the dry grass, following the sound of a drum.
+
 > The baobab comes into sight long before the village does: a gray trunk as wide as a house, its bare branches spread against a white dry-season sky like roots turned upward. By the time you reach its shade the heat has pressed the color out of everything but the red dust on your legs. Round the tree spreads a market. A tall [[affiliation-ruwozi|Ruwozi]] herder with a single lion's tooth on a thong at his throat leans on his staff beside a knot of cattle, debating the price of a heifer in long, unhurried sentences. A woman whose hair is braided close in a pattern of lines and knots sets out baskets of sorghum. [[affiliation-kolembozi|Kolembozi]] fishermen from the eastern wetlands have spread papyrus mats with smoked fish and gray cakes of salt; a [[affiliation-sengala|Sengala]] trader in a cloth of northern blue lays out iron hoe-blades and glass beads, and a quiet [[affiliation-ngonzi|Ngonzi]] smith keeps his small gold ornaments wrapped until a buyer asks. From somewhere beyond the grass comes the sound of a drum, rising and falling in phrases like speech, and from nearer a second drum answers it.
 >
 > Under the baobab sits a young woman in an ochre wrap, an old man asleep beside her with his chin on his chest. She rises when she sees you, puts her right hand flat to her breastbone, and says, "_Nyalu mi-bóo_," the Nyáluban greeting: the Nyáluba greet you. Then, slowly, so that you can follow, "I am [Zenda]{.name data-type="being/npc"}, of the [Ndánga-Sólembe]{.name data-type="affiliation/lineage"}, of the [[affiliation-lobwezi|Lobwezi]], under the Pact." She asks your name, and your father's, and where you slept last night. She repeats all three back to you exactly, twice, her lips moving a third time after she has finished.

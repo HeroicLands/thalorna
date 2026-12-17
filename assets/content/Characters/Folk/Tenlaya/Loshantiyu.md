@@ -59,7 +59,7 @@ He is dignified, even-tempered and watchful, and he settles a quarrel by sitting
 
 ### Motivation
 
-He wants a peaceful summer and the stone cut without blood, so that his nation's year at the quarry is remembered well.
+He wants his nation's year at the quarry remembered well.
 
 ### Strengths
 

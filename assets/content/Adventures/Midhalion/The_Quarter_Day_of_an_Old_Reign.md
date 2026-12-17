@@ -176,7 +176,7 @@ The frame runs through one season in Orzara. The notes fix two days, the quarter
 | The donative    | The Guard Camp expects the donative on the day of the adoption, and more watch-captains lean toward the man who pays now.                                                   | Weigh a promise against coin in the cookshops.                                              |
 | The adoption    | The Orzas grows weaker, and the adoption is not yet made.                                                                                                                   | Carry a piece of leverage, a witness or a vote to the Heights.                              |
 
-The quarter day returns with a higher price on every roll-over. A party that closes one gap opens another, because the house that pays for the closing names its price.
+The quarter day returns with a higher price on every roll-over.
 
 ## Ways In {#ways-in}
 

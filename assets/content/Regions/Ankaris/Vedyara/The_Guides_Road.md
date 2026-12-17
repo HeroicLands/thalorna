@@ -3,7 +3,7 @@ shortcode: gudesroad
 name: {full: The Guides' Road}
 type: place
 subType: feature
-description: "The sixth crossing—no fortress, no toll, no shrine and no blessing; the road the Osket keep between the two western doors and take a lowlander over blindfold."
+description: "The sixth crossing: no fortress, no toll, no shrine and no blessing; the road the Osket keep between the two western doors and take a lowlander over blindfold."
 tags: [pass, caravan, inland]
 data:
   culture: osketclt
@@ -33,7 +33,7 @@ The [[place-shunydvar|Shunyadvar]] stands on the col, and every Osket crossing w
 
 ## Converging Interests {#present}
 
-The road is on no register at [[place-suryagarha|Suryagarha]], and the [[affiliation-shikhalaya|Shikhalayan]] crown holds that it does not exist, though its own wardens know perfectly well that it is there. [[affiliation-osketguides|The Osket]] use it whenever they please, and it is open when the western doors are shut and shut when nothing else is. A lowlander crosses hooded, on foot, holding a cord, and arrives a month and a half later with no idea where he has been. What it carries is passage for people and packets that cannot be seen to cross, paid in advance and in gold, and it is worth more per pound than anything that goes by [[place-suryadvar|Suryadvar]]. The [[place-pssshrines|Pass-Shrines]] bless it for nobody, and the reasons given for the refusal change. A lowlander who learned the road would be worth killing and an Osket who sold it would be worth more; the Osket deal with the second case themselves and do not discuss how.
+The road is on no register at [[place-suryagarha|Suryagarha]], and the [[affiliation-shikhalaya|Shikhalayan]] crown holds that it does not exist, though its own wardens know perfectly well that it is there. What it carries is passage for people and packets that cannot be seen to cross, paid in advance and in gold, and it is worth more per pound than anything that goes by [[place-suryadvar|Suryadvar]]. The [[place-pssshrines|Pass-Shrines]] bless it for nobody, and the reasons given for the refusal change.
 
 ## Hooks {#hooks}
 

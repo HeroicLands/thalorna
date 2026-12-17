@@ -3,10 +3,30 @@ shortcode: dunharaadvguide
 name: {full: Dunhara Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to Dunhara, the tribes of the open desert and the walled Kingdom of Amradad—salt, feud, poets, storm-readers, tolls, exile courts, and the ways a campaign begins among them.
+description: A short player and GM introduction to Dunhara, the tribes of the open desert and the walled Kingdom of Amradad, salt, feud, poets, storm-readers, tolls, exile courts, and the ways a campaign begins among them.
 tags: []
 data: {packFolder: adventurersguides, culture: dunhariclt}
 ---
+
+> The two riders reached the well from opposite sides at the same hour of the evening, and both reined in.
+>
+> One was grizzled and sat his camel like a post. The other was young and rode with his chin up. They knew each other's saddles. Their grandfathers had killed each other's grandfathers, and the blood was still owed. Both swords were out before the camels had finished kneeling.
+>
+> Women stopped with leather buckets half drawn. A herd of goats went on drinking. Nobody at the well drew a breath.
+>
+> Behind the tents an old man began to recite.
+>
+> He did not look at the riders. He recited the Laws of the Well in a dry, carrying voice. Enemies water their herds in turn. No steel is drawn where the water can see it. Then he went on to the settlement of an older feud, and the camels it cost, and the names of the men who had made it. The young rider's grip loosened. The old rider listened with his jaw set.
+>
+> A woman came out of the nearest tent with a flat round of bread. She broke it, pressed a pinch of gray salt into the torn edge, and held it out to the young man. She was the old rider's kinswoman.
+>
+> The young man looked at the bread. He looked at the sword in his own hand. The poet had not stopped.
+>
+> He ate. The old rider put up his blade.
+
+_From [[lore-dunhariclt|the Dunhari]], [[affiliation-dunhartrbs|the Dunhara Tribes]] and [[place-ghavulavad|Ghavulavad]]._
+
+Every oasis in the desert has such a well. Your caravan comes to Ghavulavad, where the tribes' council meets, an hour before dusk.
 
 > The caravan comes into [[place-ghavulavad|Ghavulavad]] an hour before dusk, when the heat lets go of the sand and the dunes to the south turn the color of an old copper pot. Palms crowd a hollow in the gravel plain, and the air under them is cool enough to make you shiver; it smells of wet earth, dung smoke and crushed dates. Black goat-hair tents run out from the water in long rows. Camels kneel and complain while boys haul dripping leather buckets up from the well. A woman in an indigo veil weighs a bolt of red wool against a sack of salt; a herder with sun-cracked hands drives goats through the press; a broad-shouldered warrior with a strip of deep-blue leather bound round his left arm watches the newcomers without seeming to. Behind the tents a man is reciting verse, and everyone within earshot has stopped talking to hear it.
 >

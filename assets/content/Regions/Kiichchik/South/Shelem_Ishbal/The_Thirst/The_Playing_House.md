@@ -14,7 +14,7 @@ The Playing House, Ts'ulam Ch'alish, is a ballcourt in [[place-thethirst|the Thi
 
 ## History {#history}
 
-The court is larger than the great court of any city in Kì'ìch'chik Continent, and it is swept clean though nobody keeps it. The game played in it is the game of the cities' own courts, with a heavy ball of black rubber kept off the ground with the hips. Nobody names who raised it. A challenger states his stake aloud before the first throw.
+Nobody names who raised it.
 
 ## The Players
 
@@ -34,7 +34,7 @@ A challenger who loses pays his stake from his own side: a boon lost costs a thi
 
 ## What Is There Now {#present}
 
-The court is swept though nobody keeps it, and at dusk the tall players come out and wait at the far end of the alley for a challenger. A challenger states his stake aloud before the first throw: a boon, a life or a name. Returners who won a boon come home with it and do not say how. A returner who lost his name is known only by his gate-name, and his family speaks of him as though he had died.
+The court is swept though nobody keeps it, and at dusk the tall players come out and wait at the far end of the alley for a challenger.
 
 ## See Also {#see-also}
 

@@ -49,7 +49,7 @@ The hill-nomads of the western margins destroyed the last Galezkara army here in
 
 ## What Is There Now {#present}
 
-The field is worst in the weeks after the flood goes down in Gelet, when the ground is wet and the planted fields run to its edge. The army is heard on it then: the scream of men at their last work, a column calling a road home. The surveyors of Lenen-Nezut, who walk every other field in the selat each spring, do not walk it, and a survey rod staked on it overnight is found moved in the morning. A priest of Hezmu'iri holds a Reading at its edge each Gelet, and the field is as it was the morning after. The house of Tha'Ulgau makes its yearly offering, and the villages on its edge shut their doors on the field's side after dark. Nobody farms it, and its render stays remitted.
+The surveyors of Lenen-Nezut, who walk every other field in the selat each spring, do not walk it, and a survey rod staked on it overnight is found moved in the morning. A priest of Hezmu'iri holds a Reading at its edge each Gelet, and the field is as it was the morning after. The house of Tha'Ulgau makes its yearly offering, and the villages on its edge shut their doors on the field's side after dark. Nobody farms it, and its render stays remitted.
 
 ## Hooks {#hooks}
 
@@ -65,7 +65,7 @@ GM hook: **The soul-hunters.** The rumor at the edge of the field is true, and t
 
 ## See Also {#see-also}
 
-- [[lore-thaulgau|The Coming of the Tha'Ulgau]]—the battle that made it
-- [[lore-hillhouse|The Closing of the Hill House]]—the end of the house that took the throne
-- [[lore-bloodfield|Blood-fields]]—what a _zelqezat_ is
+- [[lore-thaulgau|The Coming of the Tha'Ulgau]]: the battle that made it
+- [[lore-hillhouse|The Closing of the Hill House]]: the end of the house that took the throne
+- [[lore-bloodfield|Blood-fields]]: what a _zelqezat_ is
 - [[place-lenennezut|Lenen-Nezut]] · [[lore-hezmuiridty|Hezmu'iri]]

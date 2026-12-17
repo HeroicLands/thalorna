@@ -38,7 +38,7 @@ Olurtaran is the oldest dated blood-field in Vedyara. About 300 BF the second of
 
 ## What Is There Now {#present}
 
-The east bank has been quiet since the [[affiliation-agmipantra|Agmi-pantra]]'s founder burned it, and the sect comes back once in every twelve years to light its common fire there. A trader drowned at the ford last season, and his heirs are finding that [[affiliation-thresholdkeepers|the Threshold-keepers]] will not ask him where the money went: the question is one of trade, and the ground is a war's.
+The east bank has been quiet since the [[affiliation-agmipantra|Agmi-pantra]]'s founder burned it, and the sect comes back once in every twelve years to light its common fire there.
 
 ## Hooks {#hooks}
 
@@ -48,7 +48,7 @@ The east bank has been quiet since the [[affiliation-agmipantra|Agmi-pantra]]'s 
 
 ## See Also {#see-also}
 
-- [[lore-unburnford|The Unburned Ford]] · [[lore-kindlford|the Kindling at the Ford]]—the slaughter and the fire
-- [[affiliation-agmipantra|Agmi-pantra]]—the sect that keeps the east bank
-- [[lore-bloodfield|Blood-fields]]—what a _shorukshetra_ is
+- [[lore-unburnford|The Unburned Ford]] · [[lore-kindlford|the Kindling at the Ford]]: the slaughter and the fire
+- [[affiliation-agmipantra|Agmi-pantra]]: the sect that keeps the east bank
+- [[lore-bloodfield|Blood-fields]]: what a _shorukshetra_ is
 - [[place-mahanodi|The Mahanodi]] · [[place-rajepurjnpd|Rajepur Janpoda]]

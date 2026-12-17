@@ -3,7 +3,7 @@ shortcode: kngdmnrdhm
 name: {full: Kingdom of Nordheim, demonym: Nordheimian}
 type: affiliation
 subType: polity
-description: "Vast Nordmen kingdom of the far north, dominated by Asguardian worship and seafaring tradition—realm of harsh winters, fearless raiders, and deep-rooted clan honor."
+description: "Vast Nordmen kingdom of the far north, dominated by Asguardian worship and seafaring tradition, a realm of harsh winters, fearless raiders, and deep-rooted clan honor."
 data:
   lang: nord
   templatePriority: null
@@ -27,7 +27,7 @@ data:
         title: Lidmadur
         lore: lidmadurrnk
         description: >-
-          Free but answering through a following rather than a clan—a freed thrall still bound to his former master, a hall-less dreng, or a settled outsider—so his word carries no weight on the assembly's floor.
+          Free but answering through a following rather than a clan: a freed thrall still bound to his former master, a hall-less dreng, or a settled outsider. His word carries no weight on the assembly's floor.
       - level: 3
         title: Bundi
         lore: bondirnk
@@ -37,7 +37,7 @@ data:
         title: Hringberi
         lore: hringberirnk
         description: >-
-          Given a named seat by a hall—at the lord's table, the high seat, or the door nearest the fell—and heard before a common bundi when the hall is deciding.
+          Given a named seat by a hall (at the lord's table, the high seat, or the door nearest the fell) and heard before a common bundi when the hall is deciding.
       - level: 5
         title: King
         lore: konungrnk
@@ -176,7 +176,7 @@ sohl: {system: {commonSkills: [nordmalng]}}
 
 "The king owns less than you think and answers for more," a landvordur (king's reeve) tells the Vilérian factor riding the dues circuit with him out of [[place-knalthstead|Knalthstead]] for the first time. "He holds the realm while the ting keeps handing back his arm-ring. Every hall we stop at tonight knows that, and every one of them will tell me whether he is still worth the dues."
 
-The Kingdom of Nordheim holds the land of [[place-nordheim|Nordheim]], on the northwestern coast of the [[place-nrdlndsrgn|Nordlands]], and it is the largest and first-ranked of the five [[lore-nordheimnclt|Nordmen]] kingdoms. About 650,000 people live under its crown, more than half again as many as in any of its sister kingdoms—the [[affiliation-kingdomlgn|Kingdom of Malagna]], the [[affiliation-kingdmnrgd|Kingdom of Norgaad]], the [[affiliation-kingdmtrgd|Kingdom of Targud]] and the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]]. Nordheim holds [[place-domsey|Domsei]], the island where all five meet every seventh year, and its king usually convenes them. An outsider knows it for its longship fleets.
+The Kingdom of Nordheim holds the land of [[place-nordheim|Nordheim]], on the northwestern coast of the [[place-nrdlndsrgn|Nordlands]], and it is the largest and first-ranked of the five [[lore-nordheimnclt|Nordmen]] kingdoms. About 650,000 people live under its crown, more than half again as many as in any of its sister kingdoms: the [[affiliation-kingdomlgn|Kingdom of Malagna]], the [[affiliation-kingdmnrgd|Kingdom of Norgaad]], the [[affiliation-kingdmtrgd|Kingdom of Targud]] and the [[affiliation-kngdmvthgrd|Kingdom of Vithgard]]. Nordheim holds [[place-domsey|Domsei]], the island where all five meet every seventh year, and its king usually convenes them. An outsider knows it for its longship fleets.
 
 ## How Nordheim Is Ruled
 
@@ -252,11 +252,9 @@ Nordheim strikes no coin. Where a deal is made in money, the money is [[lore-vyl
 
 ## Current Situation {#present}
 
-The succession is the kingdom's open question. Hvarnorv is old, has two grown grandsons and has named neither, and the ting at Knalthstead will not be asked to choose between them while he lives. Each grandson has jarls who would sit behind him at the next sitting on [[place-domsey|Domsei]], and each knows which seats those are.
+The succession is the kingdom's open question, and the next sitting is held on [[place-domsey|Domsei]].
 
-The edges of the kingdom press as well. Inland, the blight from [[place-haulonna|Thalmdal]] spreads into the highland clans' hunting grounds. To the south, [[place-hrindstead|Hrindstead]] stands in an oak grove the [[lore-varokhiclt|Varokh]] claim as their own, and the forests of [[place-vrystwald|Vristwald]] remain ground where Nordheim's settlers and the Varokh tribes compete. [[affiliation-kingdomlgn|Malagna]] stays the rival for leadership of the Nordmen, and the landvordur ride the dues circuit through halls that weigh each season whether the king is still worth what they pay.
-
-Through all of it the longship fleets sail, the court at Knalthstead names its nidings and reckons its wergilds, and the king keeps his realm for as long as the ting keeps handing back his arm-ring.
+The edges of the kingdom press as well. The blight from [[place-haulonna|Thalmdal]] spreads into the highland clans' hunting grounds, and the Varokh keep pressing in the south. [[affiliation-kingdomlgn|Malagna]] stays the rival for leadership of the Nordmen, and the landvordur ride the dues circuit through halls that weigh each season whether the king is still worth what they pay.
 
 ## History {#history}
 

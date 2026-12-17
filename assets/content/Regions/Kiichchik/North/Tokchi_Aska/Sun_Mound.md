@@ -45,12 +45,6 @@ Two Shell Chiefs have already sent canoes down the gulf coast, farther than any 
 
 :::
 
-## History {#history}
-
-Hayo Pokta is young by the standards of its people. The Fire Holder Tamoska the Gatherer founded it five Fire Holders ago on a site no earlier Holder had used, and the great mound was raised in his lifetime by the towns that had just taken his coal. The mound of the Second Gathering, a day's paddle downriver, took four lifetimes to build and is now empty.
-
-The Fire Holder Tamoska the Gatherer founded the town five Fire Holders ago on a site no earlier Holder had used, and the great mound was raised in his lifetime by the towns that had just taken his coal. The mound is never finished: the work crews of the clans carry earth up its ramp every morning of the dry season to raise the summit.
-
 ## See Also {#see-also}
 
 [[affiliation-tokchiaska|Tokchi Aska]]

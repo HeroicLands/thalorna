@@ -59,7 +59,7 @@ He is bold, vain and quick-witted, and better liked by his warriors than by thei
 
 ### Motivation
 
-He wants the feathers to reach the coast, and his name to reach the court as the man who brought them.
+He wants the court to know him as the man who brought them.
 
 ### Strengths
 

@@ -53,11 +53,7 @@ The Ts'enmah knows that the court of Ish'ilankul wants K'ankul's partnership red
 
 ## Politics {#present}
 
-[[being-tsltlishkksh|Ts'ultel Ishkul K'ushi]], a former court reckoner, is the Ts'enmah. The Star House is not his, and he feeds its reckoners, guards its tower and takes the credit for its tables. The city's rivals in the reckoning are [[place-nechakalkul|Ne' Ch'akalkul]] and its neighbors, and the contest is one of discoveries and buildings rather than armies. K'ankul stands in the Ish'ilankul court's sights as a partner of the faith that some there would reduce to plain tribute.
-
-## History {#history}
-
-The Star House computes the day-tables for every city the cords reach, and the standing of the realm among the others rests on that work. The city's pale limestone temples, palaces and causeways were raised from the stone that lies a hand's depth under the lowland soil, and the white roads out to the temple groups were laid straight through the jungle. The Ts'enmah of the present, Ts'ultel Ishkul K'ushi, was a court reckoner before his brother died.
+[[being-tsltlishkksh|Ts'ultel Ishkul K'ushi]] is the Ts'enmah. The Star House is not his, and he feeds its reckoners, guards its tower and takes the credit for its tables. The city's rivals in the reckoning are [[place-nechakalkul|Ne' Ch'akalkul]] and its neighbors, and the contest is one of discoveries and buildings rather than armies. K'ankul stands in the Ish'ilankul court's sights as a partner of the faith that some there would reduce to plain tribute.
 
 ## See Also {#see-also}
 

@@ -42,7 +42,7 @@ Atazbiiloq Khaaqidur holds the office of Elder Kin among the [[affiliation-khqdr
 
 Atazbiiloq is an elder brother of the last dovaq of the [[affiliation-khqdrtrb|Khaaqidur]]. The sky-gold passes to the youngest of a dovaq's children, so it went past him to his youngest brother, and from that brother to his own youngest child, [[being-khaaqidlunkhqdr|Khaaqidlun Khaaqidur]]. As the eldest living of the line passed over, he holds the office of Elder Kin. Her two elder brothers lead the riders on raids and feuds on their own word, but the tribe rides under another's banner only on his word and the dovaq's together. He sits at her right in the smoke tent at Dujar and speaks before her, and he has no voice at the moot beyond a householder's.
 
-He has seen a city, which few in the tribe can say, and the collar of beaten gold he wears under his coat is the one piece of the tribe's gold that has been where other people live.
+The collar of beaten gold is the one piece of the tribe's gold that has been where other people live.
 
 ## Psyche
 

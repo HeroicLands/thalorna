@@ -43,7 +43,7 @@ There are perhaps a dozen Great Houses. Among them stand House Khalath-Mara, the
 
 ## How It Decides {#how-it-decides}
 
-Each session the Council chooses a Speaker of the Council by consensus from the matriarchs present. She presides, frames the questions and announces the rulings, and the office rotates; the federation has no standing chief, and its members prefer it that way. The Council sets the standing protocols by which the Houses recognize each other's letters of credit, adjudicates commercial disputes between Houses, coordinates federation-wide diplomatic positions, and admits or expels member houses.
+Each session the Council chooses a Speaker of the Council by consensus from the matriarchs present. She presides, frames the questions and announces the rulings, and the office rotates; the federation has no standing chief, and its members prefer it that way. The Council sets the rules by which the Houses honor each other's letters of credit, judges commercial disputes between Houses, settles the federation's common position toward foreign powers, and admits or expels member houses.
 
 ## The Present {#present}
 

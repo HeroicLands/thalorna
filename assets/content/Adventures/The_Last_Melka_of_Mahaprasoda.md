@@ -93,7 +93,7 @@ The bodies
 
 ## The Season Clock {#season-clock}
 
-The frame runs through the eight years before the gathering and ends on the ground. The first thirty days of the gathering are observances and the last ten are the confederation's business. The notes give no calendar day for any stage and no order within the last ten days.
+The frame runs through the eight years before the gathering and ends on the ground. The notes give no calendar day for any stage and no order within the last ten days.
 
 | Stage                  | What happens without the party                                                                                                                                                                                                                                                                                                     | What the party can still do                                                                                                       |
 | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |

@@ -112,7 +112,7 @@ The frame runs through one open season. The doors do not shut together, so the s
 | The Copper-Door shuts     | The Copper-Door shuts a week before the Sun-Door. A caravan that has not crossed waits for the Sun-Door or a year.                                                     | Bring a caravan through in time, or get its pass-token redated.              |
 | The Sun-Door shuts        | The last caravan crosses or waits a year. The Sangra-fort has stood the season at thirty men. A new face in the Gorges may have fallen in.                             | Bring up the rest of the garrison, or give a witness of a fall to the clans. |
 
-The wall then stays closed for months, and what the open weeks did not settle waits a year. The hour for the acclamation falls in the closed season by the computed year and a day into the open season by the sighted one.
+The wall then stays closed for months, and what the open weeks did not settle waits a year.
 
 ## Ways In
 

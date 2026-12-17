@@ -58,7 +58,7 @@ A party bringing a strand for its dead to the shelf may be given her as the prie
 
 ## Background
 
-She is one of the chief's kin at Crossing Shore, and her family lent the priests' house forty strands with her. She learned the sky, the tides, the calendar and the calling of the names in the astronomer-priests' house at the head of the path, and the families who bring strands for their dead to the shelf ask for her by name.
+She learned the sky, the tides, the calendar and the calling of the names in the astronomer-priests' house at the head of the path, and the families who bring strands for their dead to the shelf ask for her by name.
 
 ## Psyche
 
@@ -101,9 +101,3 @@ No one declared.
 1. **A strand for the dead.** A party bringing a strand for its dead to the shelf at Crossing Shore may be given Sitiqyush as the priest who sends it, and she gives it more time than the house pays her for.
 2. **A tide named.** Sitiqyush reads the tides for the canoe masters of the channel, and asks a party that has sailed far seas how the tides run on its own shores.
 3. **The day cord.** Sitiqyush is to carry a new bead for the day cord at Kulaiwil to the Reckoning, ground from a shell that comes only from the outer islands. She asks the party to fetch it.
-
-:::secret {title="The strands on the shelf"}
-
-The strands Sitiqyush sends for the dead settle on a shelf the lowest tides uncover, and the town's divers bring them up at night for the chief and the priests to divide. She has stopped spending her share. A party that offers her a way to end the dives without ending the Feast of Strands has her full attention.
-
-:::

@@ -83,7 +83,7 @@ Every spring, when the winter storms end, the Canoe Kin open the sea road at the
 
 **The chiefs.** Every chief wants more of every cargo and a lower price for every plank, and the Kin sell to all of them and belong to none. Kulaiwil's chief takes a bead in ten of every cargo that lands on her beach, and the canoe masters land there anyway, because Kulaiwil buys more than anywhere else.
 
-**The Cedar People.** The [[affiliation-kelwanuk|Cedar People]]'s war canoes, each cut from a single cedar, come south in the summers for slaves, and their trading canoes come in the autumn for beads. The Canoe Kin carry the coast's beads north as the [Northern Strand]{.name data-type="lore/custom"}, and one canoe master, [[being-sitiqnush|Sitiqnush]] of [[place-tikoqhipay|North Door]], sails north three times a year to buy captives back from the Bear House at [[place-lamekis|Bear Beach]].
+**The Cedar People.** The [[affiliation-kelwanuk|Cedar People]]'s war canoes, each cut from a single cedar, come south in the summers for slaves, and their trading canoes come in the autumn for beads. The Canoe Kin carry the coast's beads north as the [Northern Strand]{.name data-type="lore/custom"}, and one canoe master, [[being-sitiqnush|Sitiqnush]] of [[place-tikoqhipay|North Door]], sails north three times a year to buy captives back from the [[affiliation-bearhouse|Bear House]] at [[place-lamekis|Bear Beach]].
 
 ## What a Party Can Ask of Them
 
@@ -94,7 +94,7 @@ Every spring, when the winter storms end, the Canoe Kin open the sea road at the
 
 ## The Present Quarrel {#present}
 
-The Kin is wanted by every chief and answers to none. Each chief wants more of every cargo and a lower price for every plank, and the Canoe Kin sell to all and belong to none, so a chief who presses them too hard finds that no canoe lands on his beach that spring. The chief of Kulaiwil takes a bead in ten of every cargo that lands on her beach, and the canoe masters land there anyway because Kulaiwil buys more than anywhere else. The [[affiliation-kelwanuk|Cedar People]]'s war canoes come south in the summers for slaves, and their trading canoes come in the autumn for beads. The Kin carry the coast's beads north as the Northern Strand, and [[being-sitiqnush|Sitiqnush]] of [[place-tikoqhipay|North Door]] sails north three times a year to buy captives back from the [[affiliation-bearhouse|Bear House]] at [[place-lamekis|Bear Beach]]. Someone outside the Kin who builds a plank canoe has it broken up on the beach, and no chief stops the Kin's men. Every spring the Canoe Kin open the sea road at the First Crossing and race to Bead Island, and the winning crew takes a strand from every chief.
+The quarrel is between the chiefs, who want more of every cargo and a lower price for every plank, and the Kin, who choose which beach each canoe lands on. Standing and Rivals set out how each side holds its ground.
 
 ## See Also {#see-also}
 

@@ -120,7 +120,7 @@ The Order's camp in the fold of the pasture, an hour before the Wardens change t
 
 ## If the Party Does Nothing {#if-the-party-does-nothing}
 
-Ermin's men haul on the rope at the change of the watch, bring up its cut end and send a second man down. Orpeth is hurt at the ring. Marenne rings the alarm to the Spine, and a company of Wardens arrives within three days. The second man comes up gray and silent after a quarter of an hour at the lip, and Taldor is never seen again.
+Ermin's men send a second man down. Orpeth is hurt at the ring. Marenne rings the alarm to the Spine, and a company of Wardens arrives within three days. The second man comes up gray and silent after a quarter of an hour at the lip, and Taldor is never seen again.
 
 ## Aftermath {#aftermath}
 

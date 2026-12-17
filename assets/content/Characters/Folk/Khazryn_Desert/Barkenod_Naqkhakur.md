@@ -46,7 +46,7 @@ Barkenod is the Housemaster of a winter house at Jonkhiq, the cluster of mud-bri
 
 ### Personality
 
-Barkenod is round, calm and clean-booted, with a barley-miller's powdered sleeves. He finds most disputes smaller when they are counted in sacks.
+He finds most disputes smaller when they are counted in sacks.
 
 ### Motivation
 

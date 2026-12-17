@@ -36,11 +36,11 @@ Pelvuna Sherkemun is a 39-year-old woman who stands 5'4" tall and is of medium b
 
 # Dossier {#dossier}
 
-Pelvuna Sherkemun holds the office of Copyist of the Court of the [[affiliation-hsekethramir|House of Kethramír]]. She lives at the exile court in [[place-shebarakhend|Shebarakhend]]. She copies the house's commentary and law for the schools of Amradad and the ports and for the caravans going east. A copy that leaves her desk is signed in a small mark in the margin of the last leaf.
+Pelvuna Sherkemun holds the office of Copyist of the Court of the [[affiliation-hsekethramir|House of Kethramír]]. She lives at the exile court in [[place-shebarakhend|Shebarakhend]]. She copies the house's commentary and law for the schools of [[affiliation-kngdmmrdd|Amradad]] and the ports and for the caravans going east. A copy that leaves her desk is signed in a small mark in the margin of the last leaf.
 
 ## Background
 
-She copies the house's commentary and law for the schools of [[affiliation-kngdmmrdd|Amradad]] and the ports and for the caravans going east, at a desk at the exile court in [[place-shebarakhend|Shebarakhend]]. A copy that leaves her desk is signed in a small mark in the margin of the last leaf, and she knows where every copy goes.
+She knows where every copy goes.
 
 ## Psyche
 

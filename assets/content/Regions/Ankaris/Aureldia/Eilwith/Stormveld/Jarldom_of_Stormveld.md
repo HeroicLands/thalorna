@@ -213,7 +213,7 @@ The thralls have risen twice, and neither rising reached its second year. About 
 
 ## How Stormveld Is Ruled {#how-it-is-ruled}
 
-Stormveld is a loose confederation of jarldoms. Each jarl rules his own territory with near-complete autonomy, with his own hall, levy and moot, and owes nominal allegiance to a [[lore-highjarlrnk|High Jarl]] (_Hofudvald_) elected from among their number. The High Jarl holds only the authority the jarls lend him. His chief work is to coordinate defense and to settle disputes between the jarldoms, and the elections for the post are contentious affairs that occasionally descend into armed contests.
+Stormveld is a loose confederation of jarldoms. Each jarl rules his own territory with near-complete autonomy, with his own hall, levy and moot, and owes nominal allegiance to a [[lore-highjarlrnk|High Jarl]] (_Hofudvald_) elected from among their number. The High Jarl holds only the authority the jarls lend him. His chief work is to coordinate defense and to settle disputes between the jarldoms, and an election for the post sometimes ends in armed contests.
 
 The common offices are the Nordmen's own. A hersvald leads a district's men to the muster. A Lawspeaker recites the law at the moot and declares what it is. A skald keeps a hall's memory, and a _skipstjori_ commands a ship and answers for her in the levy, and a _harbor-reeve_ keeps a haven's tolls and disputes. Three offices belong to the confederation's common life: the _Hirvstjori_ is marshal of the High Jarl's household men and master of the common muster, the _Truce-Warden_ holds the peace declared for the moot and may kill to keep it, and the _Host-Caller_ bears the war-arrow that summons the jarldoms to a common muster.
 
@@ -272,7 +272,7 @@ The Nordmen of Stormveld worship the [[affiliation-asguardian|Asguardian Pantheo
 
 ## Relations
 
-Relations with the southern Eilwìthan kingdoms alternate between uneasy peace and open raiding, depending on the temperament of whoever holds the High Jarl's seat. The [[affiliation-kngdmldrth|Kingdom of Aldorath]] bears the brunt of Stormveld's aggression, with the mountain ranges between the two polities forming a contested frontier. The [[lore-flkkhazar|Khazari]] holds hidden in those same mountains are a source of wonder and occasional tension: the Nordmen respect the Deep Folk's craft but covet the mountain passes they control.
+Relations with the southern Eilwìthan kingdoms swing between peace and open raiding, depending on the temperament of whoever holds the High Jarl's seat. The [[affiliation-kngdmldrth|Kingdom of Aldorath]] suffers most from Stormveld's raids, with the mountain ranges between the two polities forming a contested frontier. The [[lore-flkkhazar|Khazari]] holds hidden in those same mountains are a cause of wonder and some friction: the Nordmen respect the Deep Folk's craft but covet the mountain passes they control.
 
 A Nordmen foothold under four hundred sea-miles from the Élavendren coast is a fact every realm on the island understands, and none has been willing or able to do anything about it. It is much of why [[affiliation-kingdmdnvr|Dúnavarre]] keeps the [[affiliation-justbladeordr|Order of the Just Blade]] at strength, and it is why the island's quarrels between Aldorath and Dúnavarre look so parochial to outsiders. It is a standing reason for [[affiliation-kngdmlvndr|Élavendre]]'s implacable hostility to the Nordmen, since the nearest large island to its coast is now an eighth occupied by them.
 
@@ -284,7 +284,7 @@ This is also why the **[[affiliation-dunavarsynod|Synod]]**'s compulsory call at
 
 ## Commerce and Currency
 
-The Jarldom strikes no coin, and where a deal is made in money it is made in the same [[lore-vylrncrncy|Vilérian]]—Solden, Ardin and Bit—that the five kingdoms use, because the jarls brought their purses and their habits across the water together. A hall's real wealth is counted the northern way, in cattle, hulls, thralls and the running obligations of [[lore-kinhalcrdt|hall credit]], and a Nordheim kinsman settling a debt at Stormveil is as likely to be paid in barley as in silver. The one difference from home is the island itself: the moneylenders of the southern Eilwìthan realms are chartered under [[affiliation-danvar|the Danvar]], so a jarl selling a season's grain south can take Vilérian paper for it when the sum is too large to carry, and turn it into coin before it goes north, where no hall honors it.
+The Jarldom strikes no coin, and where a deal is made in money it is made in the same [[lore-vylrncrncy|Vilérian]] coinage (Solden, Ardin and Bit) that the five kingdoms use, because the jarls brought their purses and their habits across the water together. A hall's real wealth is counted the northern way, in cattle, hulls, thralls and the running obligations of [[lore-kinhalcrdt|hall credit]], and a Nordheim kinsman settling a debt at Stormveil is as likely to be paid in barley as in silver. The one difference from home is the island itself: the moneylenders of the southern Eilwìthan realms are chartered under [[affiliation-danvar|the Danvar]], so a jarl selling a season's grain south can take Vilérian paper for it when the sum is too large to carry, and turn it into coin before it goes north, where no hall honors it.
 
 ## Holdings {#holdings}
 

@@ -365,13 +365,13 @@ sohl:
 
 # Appearance {#appearance}
 
-Hvirnorv stands 5'10" with a gaunt, wasted frame. In undeath, his pale skin has become translucent, showing the dark veins that web beneath like cracks in old parchment. His black hair hangs lank and lifeless past his shoulders, and his black eyes seem to absorb the light around them. His features are sharp and cadaverous—sunken cheeks, a thin hooked nose, bloodless lips drawn tight over teeth, and brows like slashes of charcoal. A chill emanates from his presence that no cloak can ward against, and plants wilt visibly when he passes. Hvirnorv wears robes of black and deep violet, trimmed with silver thread that traces necromantic sigils. The corrupted [Heart of Judgment]{.name data-type="miscgear"} hangs from a chain at his chest, pulsing with a sickly light. His hands, once a scholar's, are now tipped with nails grown long and dark as talons.
+Hvirnorv stands 5'10" with a gaunt, wasted frame. In undeath, his pale skin has become translucent, showing the dark veins that web beneath like cracks in old parchment. His black hair hangs lank and lifeless past his shoulders, and his black eyes seem to absorb the light around them. His features are sharp and cadaverous: sunken cheeks, a thin hooked nose, bloodless lips drawn tight over teeth, and brows like slashes of charcoal. A chill emanates from his presence that no cloak can ward against, and plants wilt visibly when he passes. Hvirnorv wears robes of black and deep violet, trimmed with silver thread that traces necromantic sigils. The corrupted [Heart of Judgment]{.name data-type="miscgear"} hangs from a chain at his chest, pulsing with a sickly light. His hands, once a scholar's, are now tipped with nails grown long and dark as talons.
 
 # Dossier {#dossier}
 
-Hvirnorv was once a powerful and malevolent human sorcerer dedicated to [[lore-nahilddty|Nahild]], feared across the lands for his mastery of dark magic. Obsessed with the secrets of death, he practiced forbidden rituals, sacrificing countless innocents in his quest for power, and his name became a byword for terror. Above all, Hvirnorv wanted to escape mortality. His saga tells how Nahild offered him a chance to become one of her favored servants—a Nightwight, a [[being-tereb|tereb]] in the learned word—in return for his immortal soul. Hvirnorv eagerly accepted, embracing his new existence as an [[lore-undead|Undead]] (Helspawn) sorcerer with even greater powers.
+Hvirnorv was once a powerful and malevolent human sorcerer dedicated to [[lore-nahilddty|Nahild]], feared across the lands for his mastery of dark magic. Obsessed with the secrets of death, he practiced forbidden rituals, sacrificing countless innocents in his quest for power, and his name became a byword for terror. Above all, Hvirnorv wanted to escape mortality. His saga tells how Nahild offered him a chance to become one of her favored servants (a Nightwight, a [[being-tereb|tereb]] in the learned word) in return for his immortal soul. Hvirnorv eagerly accepted, embracing his new existence as an [[lore-undead|Undead]] (Helspawn) sorcerer with even greater powers.
 
-The most infamous saga of Hvirnorv the Deathmage recounts his assault on a grand temple of [[affiliation-eidgar|Eidgar]]. Nahild, desiring to undermine [[lore-eidgardty|Eidgar]]'s influence, tasked Hvirnorv with retrieving the Heart of Judgment, a relic said to discern and destroy evil. Hvirnorv created an army of [[lore-haugverdir|hrúmverdir]]—mindless Helspawn soldiers—and descended upon the temple under cover of night. The priests of Eidgar fought valiantly but were no match for Hvirnorv's necromantic powers. He confronted the High Priest, bound him in chains of shadow, desecrated the Heart of Judgment, and made the High Priest into the lowest of his hrúmverdir, leaving the temple in ruins.
+The most infamous saga of Hvirnorv the Deathmage recounts his assault on a grand temple of [[affiliation-eidgar|Eidgar]]. Nahild, desiring to undermine [[lore-eidgardty|Eidgar]]'s influence, tasked Hvirnorv with retrieving the Heart of Judgment, a relic said to discern and destroy evil. Hvirnorv created an army of [[lore-haugverdir|hrúmverdir]], mindless Helspawn soldiers, and descended upon the temple under cover of night. The priests of Eidgar fought, and Hvirnorv's necromantic powers overcame them. He confronted the High Priest, bound him in chains of shadow, desecrated the Heart of Judgment, and made the High Priest into the lowest of his hrúmverdir, leaving the temple in ruins.
 
 ## Where the Songs Leave It {#now}
 
@@ -381,11 +381,11 @@ The temple of Eidgar he razed stands burned, and its priests keep an empty niche
 
 ### Personality
 
-Hvirnorv plans coldly and feels no remorse. He views living beings as raw materials and dead ones as tools, and he counts his own followers expendable. He is brilliant and takes pleasure in the elegance of a well-executed plan, and what he calls elegant includes acts of extreme cruelty. The one vestige of his former humanity is a fascination with beautiful objects—he collects art, jewelry, and fine craftsmanship.
+Hvirnorv plans coldly and feels no remorse. He views living beings as raw materials and dead ones as tools, and he counts his own followers expendable. He is brilliant and takes pleasure in the elegance of a well-executed plan, and what he calls elegant includes acts of extreme cruelty. The one vestige of his former humanity is a fascination with beautiful objects: he collects art, jewelry, and fine craftsmanship.
 
 ### Motivation
 
-Hvirnorv seeks complete dominion over death itself, answering to no one—not even Nahild. His service to the goddess is a means to an end; he gathers power and knowledge in order to pass beyond undeath itself and become something entirely new. He is driven by a bottomless hunger for power and the conviction that mortality was a prison he has escaped only partially.
+Hvirnorv seeks complete dominion over death itself, answering to no one, not even Nahild. His service to the goddess is a means to an end; he gathers power and knowledge in order to pass beyond undeath itself and become something entirely new. He wants power without limit, and he holds that mortality was a prison he has escaped only partially.
 
 ### Strengths
 
@@ -397,19 +397,19 @@ Hvirnorv can raise armies of the dead, bind spirits, drain life force, and proje
 
 ### Patrons
 
-**Nahild herself**—In the saga, the goddess of the underworld considers Hvirnorv her most effective mortal agent, though she is well aware of his ambitions. She provides him with dark power and commands while keeping a watchful eye on his loyalty.
+**Nahild herself**: In the saga, the goddess of the underworld considers Hvirnorv her most effective mortal agent, though she is well aware of his ambitions. She provides him with dark power and commands while keeping a watchful eye on his loyalty.
 
-**The [[affiliation-nghtwghtcncl|Nightwight Council]]**—A cabal of Helspawn lords who serve Nahild and recognize Hvirnorv as their most powerful member. They provide him with Helspawn servants and intelligence.
+**The [[affiliation-nghtwghtcncl|Nightwight Council]]**: A cabal of Helspawn lords who serve Nahild and recognize Hvirnorv as their most powerful member. They provide him with Helspawn servants and intelligence.
 
 ### Enemies
 
-[The Temple of Eidgar]{.name data-type="place/structure"}—The entire faith of Eidgar has sworn to destroy Hvirnorv for the desecration of their temple. Their finest warriors and most powerful blessings are dedicated to this purpose.
+[The Temple of Eidgar]{.name data-type="place/structure"}: The entire faith of Eidgar has sworn to destroy Hvirnorv for the desecration of their temple. Their finest warriors and most powerful blessings are dedicated to this purpose.
 
-**The [[lore-flksenali|Senali]] of [[place-haulonna|Haulonna]]**—The Senali whose grove was later devastated by [[being-hlskmylsvrtrnr|Hlusmil]] under Hvirnorv's indirect influence seek to eliminate all of Nahild's champions.
+**The [[lore-flksenali|Senali]] of [[place-haulonna|Haulonna]]**: The Senali whose grove was later devastated by [[being-hlskmylsvrtrnr|Hlusmil]] under Hvirnorv's indirect influence seek to eliminate all of Nahild's champions.
 
-The riding judges of [[place-logthul|Logthul]]—They hold the standing the songs give [[being-vrldrvonhnd|Vraldorv One-Hand]], who swore an oath to bring the necromancer to justice, and they count Hvirnorv the first quarry of that oath.
+The riding judges of [[place-logthul|Logthul]]: They hold the standing the songs give [[being-vrldrvonhnd|Vraldorv One-Hand]], who swore an oath to bring the necromancer to justice, and they count Hvirnorv the first quarry of that oath.
 
-The healers of [[place-frodfjall|Frodfjall]]—The healers of the Temple of Frodvin, who count [[being-brldsldsnsblsng|Brildselda Sun-Blessed]] the most gifted of their line, keep a healing that threatens his Helspawn legions. Hvirnorv has marked the temple for destruction.
+The healers of [[place-frodfjall|Frodfjall]]: The healers of the Temple of Frodvin, who count [[being-brldsldsnsblsng|Brildselda Sun-Blessed]] the most gifted of their line, keep a healing that threatens his Helspawn legions. Hvirnorv has marked the temple for destruction.
 
 ## Plot Hooks
 

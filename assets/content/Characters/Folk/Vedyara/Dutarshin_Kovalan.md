@@ -426,7 +426,7 @@ Dutarshin holds the office of **Dutsa** in [[affiliation-adanshreni|The Adanshre
 
 ## Background
 
-Dutarshin came to the Adanshreni from the clerks of the Moon City and is trusted with the shrena's letters because he reads them without remembering. He carries the shrena's business to courts, to the temples and to the Twilight House.
+Dutarshin came to the Adanshreni from the clerks of the Moon City and is trusted with the shrena's letters because he reads them without remembering.
 
 The shrena's charter is a matter of its standing. A young ruler intends to let it lapse, and he is the envoy the shrena sends to prevent it.
 

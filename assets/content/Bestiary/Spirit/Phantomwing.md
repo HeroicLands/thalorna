@@ -265,7 +265,7 @@ Its cry is grief made sound. Those who hear it close are overwhelmed by sorrow a
 
 ### Phasing
 
-It is only partly in the material world. Ordinary weapons pass through it with little effect; magic, holy power and blessed weapons strike it fully.
+It is only partly in the material world.
 
 ### Aerial Mastery
 

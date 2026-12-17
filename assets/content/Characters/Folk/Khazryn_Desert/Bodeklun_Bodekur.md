@@ -52,7 +52,7 @@ A dovaq of the northern steppe is gathering tribes, and his riders have come to 
 
 ### Personality
 
-Bodeklun speaks slowly and stops at the end of each clause, as one used to being heard to the last word. She is stubborn, fair and wary of anything that sounds like a swearing.
+She is stubborn, fair and wary of anything that sounds like a swearing.
 
 ### Motivation
 

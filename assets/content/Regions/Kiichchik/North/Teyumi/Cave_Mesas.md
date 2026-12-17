@@ -38,7 +38,7 @@ The Cave Mesas are the Turquoise People's frontier with the mountains and the pl
 
 ## Current Situation {#present}
 
-Three short summers have left the mesa-top towns short of corn, and most towns now live in the alcoves, which their elders call warmer and their young men call easier to hold. Storerooms have been raided, and a granary in a side canyon was burned last winter. The Grass People's bands come to the eastern mesas in autumn to trade meat and hides for corn and cloth, and a few of their young men winter in the cliff towns as guests. The mesas send corn, pottery and painted mugs south.
+No raider has been caught, and the cliff towns still blame the Dry.
 
 ## See Also {#see-also}
 

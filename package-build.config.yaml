@@ -965,6 +965,9 @@ exceptions:
     - rule: coverage.homed-being
       address: place-iken
       reason: "Owner decision (thalorna#2922, 2026-12-17): the notes name only an unnamed Fort-Commander; no resident whose home is Iken is named, none is invented, and a GM adds one at the table."
+    - rule: coverage.homed-being
+      address: place-harholt
+      reason: "Owner decision (thalorna#2922, 2026-12-17): the notes name no resident whose home is Harholt, only the elders who muster there; none is invented, and a GM adds one at the table."
     - rule: coverage.archetype-warrior
       address: place-aureldirgn
       reason: The Aureldia root holds no settlement of its own; its people live in Eilwìth, Kalipsa, Élavendre, Provénzia and Tarvénia, which cover every archetype and count them.
