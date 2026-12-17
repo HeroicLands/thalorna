@@ -71,3 +71,294 @@ The adventure is [[scenario-klhrdvntrs|The Held Stone of Thilvari]]{.show}. The 
 
 [[skill-kalihrlng|Kalihari]]
 : the language, its names and how a household name is formed
+
+## Everything in Kalihara {#everything-in-kalihara}
+
+The lists below are built from the notes themselves. Together they name every polity, culture, region, settlement and site of Kalihara, and a note written later joins them without an edit to this guide.
+
+### Polities {#kalihara-polities}
+
+Kalihara is one island polity. Its districts are assemblies of delegates from lineage villages and market towns.
+
+```sql {section-level=4}
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'klhrcntnnt' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+pedges(child, parent) AS (
+  SELECT p.address.canonical, unnest(p.data.parents)
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+),
+held(addr) AS (
+  SELECT p.address.canonical
+  FROM notes p
+  WHERE p.type = 'affiliation'
+    AND p.subType = 'polity'
+    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND EXISTS (
+      SELECT 1
+      FROM notes l
+      JOIN lands ON l.address.canonical = lands.addr
+      WHERE (l.data.government IN (p.address.canonical, p.documentation)
+             OR list_contains(p.data.range, l.address.canonical))
+        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+    )
+    AND NOT EXISTS (
+      SELECT 1
+      FROM notes o
+      WHERE list_contains(p.data.range, o.address.canonical)
+        AND o.address.canonical NOT IN (SELECT addr FROM lands)
+    )
+),
+inland(addr) AS (
+  SELECT addr FROM held
+),
+tiered AS (
+  SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
+         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         CASE WHEN coalesce(len(p.data.parents), 0) > 0 THEN 2 ELSE 1 END AS tier
+  FROM notes p
+  JOIN inland ON p.address.canonical = inland.addr
+  WHERE p.type = 'affiliation'
+    AND p.subType = 'polity'
+    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+)
+SELECT CASE tier WHEN 1 THEN 'The island polity' ELSE 'The districts' END AS _section,
+       slug AS _ref,
+       pname AS "Polity",
+       CASE WHEN people IS NULL THEN NULL ELSE format('{:,}', people::BIGINT) END AS "People",
+       overview AS "Overview"
+FROM tiered
+ORDER BY tier, psort COLLATE NOACCENT.NOCASE
+```
+
+### Cultures and peoples {#kalihara-cultures}
+
+Each culture listed here has its own note, with its customs and names.
+
+```sql
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'klhrcntnnt' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+pedges(child, parent) AS (
+  SELECT p.address.canonical, unnest(p.data.parents)
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+),
+held(addr) AS (
+  SELECT p.address.canonical
+  FROM notes p
+  WHERE p.type = 'affiliation'
+    AND p.subType = 'polity'
+    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND EXISTS (
+      SELECT 1
+      FROM notes l
+      JOIN lands ON l.address.canonical = lands.addr
+      WHERE (l.data.government IN (p.address.canonical, p.documentation)
+             OR list_contains(p.data.range, l.address.canonical))
+        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+    )
+    AND NOT EXISTS (
+      SELECT 1
+      FROM notes o
+      WHERE list_contains(p.data.range, o.address.canonical)
+        AND o.address.canonical NOT IN (SELECT addr FROM lands)
+    )
+),
+inland(addr) AS (
+  SELECT addr FROM held
+)
+SELECT k.address.slug AS _ref,
+       k.name.full AS "Culture",
+       k.description AS "Overview"
+FROM notes k
+WHERE k.type = 'lore'
+  AND k.subType = 'culture'
+  AND NOT list_contains(coalesce(k.tags, []), 'gm')
+  AND k.address.canonical IN (
+    SELECT x.data.culture
+    FROM notes x
+    JOIN lands ON x.address.canonical = lands.addr
+    WHERE x.data.culture IS NOT NULL
+    UNION
+    SELECT y.data.culture
+    FROM notes y
+    JOIN inland ON y.address.canonical = inland.addr
+    WHERE y.data.culture IS NOT NULL
+  )
+ORDER BY k.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Regions {#kalihara-regions}
+
+Each region is listed under the polity that governs it.
+
+```sql {section-level=4}
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'klhrcntnnt' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+grp(addr, label) AS (
+  SELECT p.address.canonical, p.name.full
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+)
+SELECT coalesce(grp.label, 'Under no single polity') AS _section,
+       r.address.slug AS _ref,
+       r.name.full AS "Region",
+       r.description AS "Overview"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+LEFT JOIN grp ON grp.addr = g.address.canonical
+WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'klhrcntnnt'
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Cities and towns {#kalihara-towns}
+
+Each settlement is listed under the polity that governs it, largest first. The Within column names the region it lies in.
+
+```sql {section-level=4}
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'klhrcntnnt' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+grp(addr, label) AS (
+  SELECT p.address.canonical, p.name.full
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+)
+SELECT coalesce(grp.label, 'Under no single polity') AS _section,
+       r.address.slug AS _ref,
+       r.name.full AS "Settlement",
+       coalesce(r.data.type, r.subType) AS "Kind",
+       CASE WHEN r.data.population.apparent IS NULL THEN NULL
+            ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
+       (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
+        FROM notes w
+        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+       r.description AS "Overview"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+LEFT JOIN grp ON grp.addr = g.address.canonical
+WHERE r.type = 'place' AND (r.subType = 'district' OR (r.subType = 'settlement' AND r.data.type IN ('metropolis', 'city', 'town')))
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Villages and hamlets {#kalihara-villages}
+
+Villages and hamlets are counted under their polity, and each one is named in the last column. Those with no public polity are counted in one row of their own.
+
+```sql
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'klhrcntnnt' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+)
+SELECT g.address.slug AS _ref,
+       coalesce(g.name.full, 'Villages with no public polity') AS "Polity",
+       count(*) AS "Villages",
+       string_agg('[[' || r.address.slug || '|' || r.name.full || ']]', ', ' ORDER BY r.nameSort) AS "Names"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.type = 'affiliation'
+  AND g.subType = 'polity'
+  AND NOT list_contains(coalesce(g.tags, []), 'gm')
+WHERE r.type = 'place'
+  AND r.subType = 'settlement'
+  AND (r.data.type IS NULL OR r.data.type NOT IN ('metropolis', 'city', 'town'))
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+GROUP BY g.address.slug, g.name.full, g.nameSort
+ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Sites and features {#kalihara-sites}
+
+Ruins, landmarks, natural features and buildings of the land, by kind.
+
+```sql
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'klhrcntnnt' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+)
+SELECT r.address.slug AS _ref,
+       r.name.full AS "Place",
+       r.subType AS "Kind",
+       (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
+        FROM notes w
+        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+       r.description AS "Overview"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+WHERE r.type = 'place'
+  AND r.subType IN ('site', 'feature', 'structure', 'route')
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
+```

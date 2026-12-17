@@ -103,3 +103,257 @@ Each hook above runs as a scenario:
 ## Glossary
 
 Solden, Ardin and Ogdel are loanwords from [[lore-vylarianclt#glossary|Viléria]].
+
+## Everything in Kalipsa {#everything-in-kalipsa}
+
+The lists below are built from the notes themselves. Together they name every polity, culture, region, settlement and site of Kalipsa, and a note written later joins them without an edit to this guide.
+
+### Polities {#kalipsa-polities}
+
+Kalipsa is a free city-state. Its notes hold no smaller polity.
+
+```sql {section-level=4}
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'calypsaisle' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+pedges(child, parent) AS (
+  SELECT p.address.canonical, unnest(p.data.parents)
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+),
+held(addr) AS (
+  SELECT p.address.canonical
+  FROM notes p
+  WHERE p.type = 'affiliation'
+    AND p.subType = 'polity'
+    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND EXISTS (
+      SELECT 1
+      FROM notes l
+      JOIN lands ON l.address.canonical = lands.addr
+      WHERE (l.data.government IN (p.address.canonical, p.documentation)
+             OR list_contains(p.data.range, l.address.canonical))
+        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+    )
+    AND NOT EXISTS (
+      SELECT 1
+      FROM notes o
+      WHERE list_contains(p.data.range, o.address.canonical)
+        AND o.address.canonical NOT IN (SELECT addr FROM lands)
+    )
+),
+inland(addr) AS (
+  SELECT addr FROM held
+),
+tiered AS (
+  SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
+         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         1 AS tier
+  FROM notes p
+  JOIN inland ON p.address.canonical = inland.addr
+  WHERE p.type = 'affiliation'
+    AND p.subType = 'polity'
+    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+)
+SELECT 'The free city-state' AS _section,
+       slug AS _ref,
+       pname AS "Polity",
+       CASE WHEN people IS NULL THEN NULL ELSE format('{:,}', people::BIGINT) END AS "People",
+       overview AS "Overview"
+FROM tiered
+ORDER BY tier, psort COLLATE NOACCENT.NOCASE
+```
+
+### Cultures and peoples {#kalipsa-cultures}
+
+Each culture listed here has its own note, with its customs and names.
+
+```sql
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'calypsaisle' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+pedges(child, parent) AS (
+  SELECT p.address.canonical, unnest(p.data.parents)
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+),
+held(addr) AS (
+  SELECT p.address.canonical
+  FROM notes p
+  WHERE p.type = 'affiliation'
+    AND p.subType = 'polity'
+    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND EXISTS (
+      SELECT 1
+      FROM notes l
+      JOIN lands ON l.address.canonical = lands.addr
+      WHERE (l.data.government IN (p.address.canonical, p.documentation)
+             OR list_contains(p.data.range, l.address.canonical))
+        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+    )
+    AND NOT EXISTS (
+      SELECT 1
+      FROM notes o
+      WHERE list_contains(p.data.range, o.address.canonical)
+        AND o.address.canonical NOT IN (SELECT addr FROM lands)
+    )
+),
+inland(addr) AS (
+  SELECT addr FROM held
+)
+SELECT k.address.slug AS _ref,
+       k.name.full AS "Culture",
+       k.description AS "Overview"
+FROM notes k
+WHERE k.type = 'lore'
+  AND k.subType = 'culture'
+  AND NOT list_contains(coalesce(k.tags, []), 'gm')
+  AND k.address.canonical IN (
+    SELECT x.data.culture
+    FROM notes x
+    JOIN lands ON x.address.canonical = lands.addr
+    WHERE x.data.culture IS NOT NULL
+    UNION
+    SELECT y.data.culture
+    FROM notes y
+    JOIN inland ON y.address.canonical = inland.addr
+    WHERE y.data.culture IS NOT NULL
+  )
+ORDER BY k.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Regions {#kalipsa-regions}
+
+Each region is listed under the polity that governs it.
+
+```sql {section-level=4}
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'calypsaisle' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+grp(addr, label) AS (
+  SELECT p.address.canonical, p.name.full
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+)
+SELECT coalesce(grp.label, 'Under no single polity') AS _section,
+       r.address.slug AS _ref,
+       r.name.full AS "Region",
+       r.description AS "Overview"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+LEFT JOIN grp ON grp.addr = g.address.canonical
+WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'calypsaisle'
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Cities and towns {#kalipsa-towns}
+
+Each settlement is listed under the polity that governs it, largest first. The Within column names the region it lies in.
+
+```sql {section-level=4}
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'calypsaisle' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+),
+grp(addr, label) AS (
+  SELECT p.address.canonical, p.name.full
+  FROM notes p
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+)
+SELECT coalesce(grp.label, 'Under no single polity') AS _section,
+       r.address.slug AS _ref,
+       r.name.full AS "Settlement",
+       coalesce(r.data.type, r.subType) AS "Kind",
+       CASE WHEN r.data.population.apparent IS NULL THEN NULL
+            ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
+       (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
+        FROM notes w
+        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+       r.description AS "Overview"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+LEFT JOIN grp ON grp.addr = g.address.canonical
+WHERE r.type = 'place' AND (r.subType = 'district' OR (r.subType = 'settlement' AND r.data.type IN ('metropolis', 'city', 'town')))
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Sites, features and routes {#kalipsa-sites}
+
+Ruins, landmarks, natural features, buildings and routes of the land, by kind.
+
+```sql
+WITH RECURSIVE edges(parent, addr) AS (
+  SELECT unnest(c.data.parents), c.address.canonical
+  FROM notes c
+  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+),
+lands(addr) AS (
+  SELECT r.address.canonical
+  FROM notes r
+  WHERE r.type = 'place' AND r.shortcode = 'calypsaisle' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  UNION
+  SELECT e.addr
+  FROM edges e
+  JOIN lands ON e.parent = lands.addr
+)
+SELECT r.address.slug AS _ref,
+       r.name.full AS "Place",
+       r.subType AS "Kind",
+       (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
+        FROM notes w
+        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+       r.description AS "Overview"
+FROM notes r
+JOIN lands ON r.address.canonical = lands.addr
+WHERE r.type = 'place'
+  AND r.subType IN ('site', 'feature', 'structure', 'route')
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
+```
