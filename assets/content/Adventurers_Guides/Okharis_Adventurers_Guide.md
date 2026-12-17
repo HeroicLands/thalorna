@@ -125,7 +125,7 @@ Give your name, then your lineage, clan and city in that order. A visitor can gi
 
 ### [zarhanis]{lang="okha"}, the First Flame {#zarhanis-the-first-flame}
 
-The god's name, [nkaru'thar]{enc=okhaokhathazethuenc} ([[lore-nkaruthardty|nkaru'thar]]{lang="okha"}), begins with the word for fire. You can hear that word in every line of the hymn.
+The god's name, [nkaru'thar]{enc=okhaokhathazethuenc} ([[lore-nkaruthardty|nkaru'thar]]{lang="okha"}), begins with the word for fire. You can hear that word in every line of the refrain.
 
 For a petition or pilgrimage go to [[place-zarhanis|zarhanis]]{lang="okha"}. The temple keeps [[miscgear-emberfirst|the First Ember]] alive. Pilgrims and embassies lodge in the outer court. The Oracle, [[being-ewuratebara|éwura tébara]]{lang="okha"}, has fallen silent. Until she speaks, the king will neither summon his army nor answer an embassy nor set the tribute.
 
