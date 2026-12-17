@@ -62,5 +62,7 @@ The third captive taken from New Clearing, a girl of twelve of the Sturgeon clan
 [[affiliation-osetakona|Osetakona]]
 : the Maple People and their Grove
 
-[[scenario-coppersouth|Copper Going South]]{.show}
-: a scenario set here
+:::secret
+[[scenario-coppersouth|Copper Going South]]
+: a One Fire war party burned it two autumns ago, and its war leader wants a sweetening raid raised
+:::

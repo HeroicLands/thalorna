@@ -56,8 +56,10 @@ The failing comes to Visvaan as questions for its archive. The silkan convene he
 [[place-thalari|Thal-ari]] and [[place-mirthaan|Mirthaan]]
 : two other sanctuaries of the island
 
-[[scenario-apprchshold|The Approaches Hold]]{.show}
-: the campaign frame that reaches here
+:::secret
+[[scenario-apprchshold|The Approaches Hold]]
+: a kaan-thari sent to take rubbings of the first records finds a slab that calls up no recitation in any keeper living
 
-[[scenario-walksend|The Walk's End]]{.show}
-: a scenario set here
+[[scenario-walksend|The Walk's End]]
+: its senior custodians walk the whole circuit of their region's works once in ten years
+:::

@@ -54,5 +54,7 @@ Chasise has made the voyage both ways. Two years ago he followed the coast south
 [[place-koyohasko|Koyo Hasko]]
 : the Great Shell, to which the town pays its tribute
 
-[[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}
-: a scenario set here
+:::secret
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+: one of its captains came home from a voyage south with a cast copper bell of southern make, and his Shell Chief has kept the voyage quiet
+:::

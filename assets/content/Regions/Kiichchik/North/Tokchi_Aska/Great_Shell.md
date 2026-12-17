@@ -61,5 +61,7 @@ The Shell Chiefs mean to make Sohiyo the next Fire Holder. They have told the Ho
 [[place-hayopokta|Hayo Pokta]]
 : the Sun Mound, where the coast's tribute goes
 
-[[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}
-: a scenario set here
+:::secret
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+: its Shell Chief says the House Mother's promise word for word at every New Fire: no person of the coast will again be given to a Holder's funeral
+:::

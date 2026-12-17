@@ -3,7 +3,7 @@ shortcode: kawiskakrgn
 name: {full: Kawiskak Region, demonym: Kawiskak}
 type: place
 subType: region
-description: "Spruce, rock, muskeg and ten thousand lakes between the northern grass and the treeline, with the barren grounds beyond—the land of the Spruce People, in Northern Kì'ìch'chik."
+description: "Spruce, rock, muskeg and ten thousand lakes between the northern grass and the treeline, with the barren grounds beyond: the land of the Spruce People, in Northern Kì'ìch'chik."
 tags: [region]
 data:
   borders: [{to: tenlayargn, bearing: S}, {to: osetakonargn, bearing: SE}]
@@ -125,5 +125,7 @@ The bands hold their own winter ground and come down to a summer lake when the i
 [[lore-ostinak|Givers]]
 : the faith: the animals that give themselves, reading the water and the serving night
 
-[[scenario-fatbeforelake|The Serving Night Before the Lake]]{.show}
-: a scenario set here
+:::secret
+[[scenario-fatbeforelake|The Serving Night Before the Lake]]
+: the Spruce People's family bands come in from their winter grounds to fish the summer lake and settle the year's quarrels
+:::

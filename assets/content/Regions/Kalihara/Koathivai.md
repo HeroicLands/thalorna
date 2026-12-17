@@ -70,5 +70,7 @@ The town is a day along the shore from [[place-ithorianu|Ithorinu]] by the paths
 [[place-vaanari|Vaanari]]
 : the gathering town to the south
 
-[[scenario-hourunnamed|The Hour Not Named]]{.show}
-: a scenario set here
+:::secret
+[[scenario-hourunnamed|The Hour Not Named]]
+: its lowest terraces lie under the Bowl Lake, and two people of standing give two different causes for the loss
+:::

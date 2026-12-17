@@ -66,5 +66,7 @@ The Falls People host the council and feed it, and they say so. The other nation
 [[place-kahnionrgn|Western Lakes]]
 : the copper country beyond the falls
 
-[[scenario-coppersouth|Copper Going South]]{.show}
-: a scenario set here
+:::secret
+[[scenario-coppersouth|Copper Going South]]
+: Hammerstone's copper goes south to the One Fire's traders every summer by way of it and the rivers
+:::

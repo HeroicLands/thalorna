@@ -69,5 +69,7 @@ The bundle lodge at the center of the village keeps the oldest bundle on the riv
 [[place-tenlayargn|Tenlaya Region]]
 : the grasslands
 
-[[scenario-pitsatforks|The Pits at the Forks]]{.show}
-: a scenario set here
+:::secret
+[[scenario-pitsatforks|The Pits at the Forks]]
+: its bundle keeper has kept the Corn Hoe for thirty winters, and what he answers will bind both sides
+:::

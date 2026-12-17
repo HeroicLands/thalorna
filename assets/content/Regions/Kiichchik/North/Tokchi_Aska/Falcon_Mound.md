@@ -60,5 +60,7 @@ Naksochi wants a war, and wants it before the Fire Holder dies. A victory would 
 [[place-hayopokta|Hayo Pokta]]
 : the Sun Mound, downriver
 
-[[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}
-: a scenario set here
+:::secret
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+: its Mound Chief is quietly warning the band leaders he trades with against the Falcon Chief's war
+:::

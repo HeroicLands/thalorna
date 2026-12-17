@@ -53,5 +53,7 @@ The nine houses face the strait in one long row, and behind them the forest begi
 [[affiliation-kelwanuk|Kelwanuk]]
 : the Cedar People and the order of seats
 
-[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]{.show}
-: a scenario set here
+:::secret
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+: its Adze House sells war canoes to any house that pays
+:::

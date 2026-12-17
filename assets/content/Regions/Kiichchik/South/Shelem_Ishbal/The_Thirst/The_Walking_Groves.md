@@ -40,11 +40,13 @@ Each grove stands ringed around its spring, kept by its small keepers, who are r
 [[place-xelemixbalrgn|Shelem Ish'bal Region]]
 : the distances of the waste
 
-[[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
-: the adventure of a woman who plays the Playing House for a boon
+:::secret
+[[scenario-boonsentence|A Boon Named in a Sentence]]
+: a party that greets a grove's keepers before drinking may be told the way to the Playing House
 
-[[scenario-everyhouse|The Far Door of Every House]]{.show}
-: the adventure of a party sworn to pass the Seven Houses in order
+[[scenario-everyhouse|The Far Door of Every House]]
+: a party near death from thirst may come on one of them, once, by chance
+:::
 
 # The Truth of the Walking Groves {#truth .secret}
 

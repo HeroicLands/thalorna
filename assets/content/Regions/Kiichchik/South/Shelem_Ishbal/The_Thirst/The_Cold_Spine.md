@@ -51,11 +51,13 @@ The ridge is cold at noon, and the walkers of the plains stand on its north-west
 [[place-xelemixbalrgn|Shelem Ish'bal Region]]
 : the waste
 
-[[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
-: the adventure of a woman who plays the Playing House for a boon
+:::secret
+[[scenario-boonsentence|A Boon Named in a Sentence]]
+: things that walk like men and are not men come nearer to a party that stops on the plains around it
 
-[[scenario-everyhouse|The Far Door of Every House]]{.show}
-: the adventure of a party sworn to pass the Seven Houses in order
+[[scenario-everyhouse|The Far Door of Every House]]
+: the returners' accounts tell every party to camp against the south-east face of its longest stretch
+:::
 
 # The Truth of the Cold Spine {#truth .secret}
 

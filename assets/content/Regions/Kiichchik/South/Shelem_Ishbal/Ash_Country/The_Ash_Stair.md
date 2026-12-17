@@ -45,18 +45,18 @@ The terraces are soft and slide, and an ash-storm can rise in the time it takes 
 [[place-boilingground|The Boiling Ground]]
 : the next landmark, two days south
 
-[[scenario-namesouthgate|A Name at the South Gate]]{.show}
-: a scenario set here
-
-[[scenario-everyhouse|The Far Door of Every House]]{.show}
-: a scenario that passes here
-
-[[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
-: the adventure of a woman who plays the Playing House for a boon
-
 :::secret
 [[scenario-thscndknt|The Second Knot]]
 : the first day's descent of the journey south, with the House of Frost a week below, where the band, if it marches, pours its blood
+
+[[scenario-namesouthgate|A Name at the South Gate]]
+: a woman of the Blood-Denied camp knows the stretch of the Ash Country beyond it better than any account a party can buy
+
+[[scenario-everyhouse|The Far Door of Every House]]
+: a week below it the House of Frost keeps a fire that burns only on blood poured into it
+
+[[scenario-boonsentence|A Boon Named in a Sentence]]
+: a day's descent of soft terraces, with the dead standing roped in the ash below
 :::
 
 # The Truth of the Ash Stair {#truth .secret}

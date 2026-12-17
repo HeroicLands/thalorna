@@ -59,10 +59,10 @@ The town is plain and quiet. There is little music, little painted stone and alm
 [[affiliation-tsumulob|The Blood-Workers]]
 : the order that keeps its southern garrison here
 
-[[scenario-namesouthgate|A Name at the South Gate]]{.show}
-: a scenario set here
-
 :::secret
 [[scenario-thscndknt|The Second Knot]]
 : the captain of the Blood-Workers' garrison here wants his bands to come back from the south, and the Severers' inspections of their ledgers insult him
+
+[[scenario-namesouthgate|A Name at the South Gate]]
+: the Wall-Sworn guide parties across the flats to the gate, and one of their brothers has been named as a priest who fled the Blood-Denied sentence
 :::

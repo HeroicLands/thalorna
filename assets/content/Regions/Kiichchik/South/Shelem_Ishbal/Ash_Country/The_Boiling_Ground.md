@@ -34,5 +34,7 @@ The basin boils as it always does, and the vents still open without warning. Eve
 [[place-ashstair|The Ash Stair]]
 : the descent two days north
 
-[[scenario-everyhouse|The Far Door of Every House]]{.show}
-: the adventure of a party sworn to pass the Seven Houses in order
+:::secret
+[[scenario-everyhouse|The Far Door of Every House]]
+: the House of Night stands two days below the Ash Stair, as far south as the Boiling Ground
+:::

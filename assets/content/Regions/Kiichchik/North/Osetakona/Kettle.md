@@ -54,5 +54,7 @@ Where the council sits matters. The Dawn People want the next Kettle closer to t
 [[lore-osetakonaclt|Osetakona]]
 : the culture, the councils and the dead's kettle
 
-[[scenario-coppersouth|Copper Going South]]{.show}
-: a scenario set here
+:::secret
+[[scenario-coppersouth|Copper Going South]]
+: the great council of the Maple People sits here for the last time before the Kettle moves
+:::

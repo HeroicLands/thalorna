@@ -74,9 +74,6 @@ The temple is shut and forgotten. The eastern trail passes below it, and the red
 
 ## See Also {#see-also}
 
-[[scenario-redstepsrainfst|The Red Steps in the Eastern Rainforest]]{.show}
-: a scenario set here
-
 [[place-neokbaatergn|Ne'ok Ba'ate Region]]
 : the isthmus and its eastern rainforest
 
@@ -88,6 +85,11 @@ The temple is shut and forgotten. The eastern trail passes below it, and the red
 
 [[lore-dreadspawncrtr|Khezmelu]]
 : the Living Works of the Builder
+
+:::secret
+[[scenario-redstepsrainfst|The Red Steps in the Eastern Rainforest]]
+: a landslide takes the trail, and the only shelter from the rain is the red stair up to the temple
+:::
 
 # The Truth of Kul'qat Ts'umul {#truth .secret}
 

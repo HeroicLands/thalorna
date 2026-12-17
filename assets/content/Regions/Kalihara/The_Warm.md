@@ -73,5 +73,7 @@ The work answers whom it answers, and not by rank. A bondservant may be answered
 [[affiliation-tharivaan|Thari-vaan]]
 : the custodians, their ranks and the Bearer of the Crisis
 
-[[scenario-walksend|The Walk's End]]{.show}
-: a scenario set here
+:::secret
+[[scenario-walksend|The Walk's End]]
+: a kaan-sili's drawing of it does not lie over the archive's oldest drawing
+:::

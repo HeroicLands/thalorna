@@ -3,7 +3,7 @@ shortcode: shuqhalaqrgn
 name: {full: Bead Coast, shuq: [shuq halaq], demonym: Shuq Halaqash}
 type: place
 subType: region
-description: "Gold summer hills, kelp-filled waters and a channel of islands on the western coast of Northern Kì'ìch'chik—the beaches and bead islands of the Shell-Bead People."
+description: "Gold summer hills, kelp-filled waters and a channel of islands on the western coast of Northern Kì'ìch'chik: the beaches and bead islands of the Shell-Bead People."
 tags: [region]
 data:
   culture: shuqashclt
@@ -70,5 +70,7 @@ The [[affiliation-bearhouse|Bear House]] of the Cedar People receives the Northe
 [[place-northkiichchik|Northern Kì'ìch'chik]]
 : the enclosing region
 
-[[scenario-cupbasketprice|A Day for the Price of a Basket]]{.show}
-: a scenario set here
+:::secret
+[[scenario-cupbasketprice|A Day for the Price of a Basket]]
+: the astronomer-priests of the coast name the day and the tide for a child's first dive, for a fee in beads
+:::

@@ -58,5 +58,7 @@ The Other Fire was never put out. A day's walk up a side valley, in a house that
 [[place-hayopokta|Hayo Pokta]]
 : the Sun Mound, whose coal the town's own Keeper carries
 
-[[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}
-: a scenario set here
+:::secret
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+: Tinkapi keeps a coal of the rival Eastern Fire Holder's fire alive in case the funeral splits the nation
+:::

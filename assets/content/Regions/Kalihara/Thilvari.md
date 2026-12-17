@@ -3,7 +3,7 @@ shortcode: telvari
 name: {full: Thilvari, demonym: Thilvarin}
 type: place
 subType: settlement
-description: "A town of twelve hundred on an islet off Kalihara's eastern approaches—the pilots' island, where a foreign ship waits for the Kaliharan who will take her in."
+description: "A town of twelve hundred on an islet off Kalihara's eastern approaches, the pilots' island, where a foreign ship waits for the Kaliharan who will take her in."
 tags: [town, island]
 data:
   lore: []
@@ -14,7 +14,7 @@ data:
   type: town
   packFolder: kalihara
   government: kalihara
-  notes: "A town of twelve hundred on an islet off Kalihara's eastern approaches—the pilots' island, where a foreign ship waits for the Kaliharan who will take her in."
+  notes: "A town of twelve hundred on an islet off Kalihara's eastern approaches, the pilots' island, where a foreign ship waits for the Kaliharan who will take her in."
 ---
 
 ## Overview {#overview}
@@ -65,8 +65,10 @@ The pilots are chosen from those the current-stones answer, and the failing has 
 [[place-telvaristone|The Thilvari Stone]]
 : the greatest of the current-stones, across the islet from the town
 
-[[scenario-klhrdvntrs|The Held Stone of Thilvari]]{.show}
-: a scenario set here
+:::secret
+[[scenario-klhrdvntrs|The Held Stone of Thilvari]]
+: the party's ship has waited off the pilots' islet since dawn, and no pilot has come out to her
 
-[[scenario-apprchshold|The Approaches Hold]]{.show}
-: the campaign frame that reaches here
+[[scenario-apprchshold|The Approaches Hold]]
+: the arc that opens the frame: a foreign hull lies off the islet and no pilot comes out to it
+:::

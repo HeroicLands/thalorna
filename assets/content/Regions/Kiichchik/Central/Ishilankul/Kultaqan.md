@@ -75,16 +75,16 @@ The city grew around the vent at the [[place-tzomalchalix|Sacred Foundation]], w
 [[place-ixilankulrgn|Ish'ilankul Region]]
 : the plateau and its cities
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
-: a scenario set here
-
-[[scenario-runnerbetween|Between the Two Shrines]]{.show}
-: a search for a missing Trial Runner whose message is addressed to the Master of Runners
-
-[[scenario-thecornerstones|The Corner Stones]]{.show}
-: a treaty-hunt adventure near the plateau boundary
-
 :::secret
 [[scenario-clsghtthrnd|The Close of the Eightieth Round]]
 : the holy city where the high priests carry their coals and choose the next Q'emul Tq'an, and where the central hall keeps an extra copy of every cord
+
+[[scenario-plumesnewfire|Plumes Before the New Fire]]
+: its Sun Lord wants plumes to dress his warriors before the new fire as no other city's are, and the price from Shelem is climbing
+
+[[scenario-runnerbetween|Between the Two Shrines]]
+: a search for a missing Trial Runner whose message is addressed to the Master of Runners
+
+[[scenario-thecornerstones|The Corner Stones]]
+: a treaty-hunt adventure near the plateau boundary
 :::

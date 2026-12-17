@@ -64,5 +64,7 @@ The copper of the lake comes out of the ground pure, and the smiths of Hammersto
 [[place-tionhsekargn|Southern Rivers]]
 : the River People, who want the copper kept from the One Fire
 
-[[scenario-coppersouth|Copper Going South]]{.show}
-: a scenario set here
+:::secret
+[[scenario-coppersouth|Copper Going South]]
+: its speaker does not know which answer his own kettle holder wants him to give on the copper
+:::

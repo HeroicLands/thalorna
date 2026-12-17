@@ -89,16 +89,16 @@ The Thirst quarrels over its springs. A party crosses it from spring to spring, 
 [[place-longwinter|The Long Winter]]
 : the frozen south beyond it
 
-[[scenario-namesouthgate|A Name at the South Gate]]{.show}
-: a scenario set here
-
-[[scenario-everyhouse|The Far Door of Every House]]{.show}
-: a scenario set here
-
-[[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
-: a scenario set here
-
 :::secret
 [[scenario-thscndknt|The Second Knot]]
 : Ulom Ishtem does not know where the springs lie, and they lie a week apart
+
+[[scenario-namesouthgate|A Name at the South Gate]]
+: returners in the gate's court sell the springs of it, and the gate's own cord of a spring costs more
+
+[[scenario-everyhouse|The Far Door of Every House]]
+: the springs lie a week apart, and the House of Teeth and the House of Flame stand in its north
+
+[[scenario-boonsentence|A Boon Named in a Sentence]]
+: a ballcourt of red stone larger than the great court of any city stands swept clean though no one tends it
 :::

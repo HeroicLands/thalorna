@@ -157,16 +157,16 @@ No one lives in the waste to quarrel over it, and the bodies that send people in
 [[place-xelemixbal2|The Dead Jaguar]]
 : the place the waste is named for
 
-[[scenario-namesouthgate|A Name at the South Gate]]{.show}
-: a scenario set here
-
-[[scenario-everyhouse|The Far Door of Every House]]{.show}
-: a scenario set here
-
-[[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
-: a scenario set here
-
 :::secret
 [[scenario-thscndknt|The Second Knot]]
 : another band came back from the waste with half its men, and the Blood-Workers' captain wants its field ledger found before the Severers ask for it
+
+[[scenario-namesouthgate|A Name at the South Gate]]
+: every party bound for the waste leaves by the south gate of Shelem Ch'alish, and only those seeking the priests' blessing must wait for an opened day
+
+[[scenario-everyhouse|The Far Door of Every House]]
+: a warrior who swears to pass all the Seven Houses in order has sworn the boldest oath the region allows
+
+[[scenario-boonsentence|A Boon Named in a Sentence]]
+: a Blood-Denied woman goes south again from the gate to play the tall players of the Playing House for a boon
 :::

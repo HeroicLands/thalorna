@@ -44,12 +44,12 @@ The court is swept though nobody keeps it, and at dusk the tall players come out
 [[place-xelemixbalrgn|Shelem Ish'bal Region]]
 : the oaths a warrior swears in the waste
 
-[[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
-: a scenario set here
-
 :::secret
 [[scenario-thscndknt|The Second Knot]]
 : Ulom Ishtem comes here with one companion who has received no priest's blessing, and plays at dusk for her second knot
+
+[[scenario-boonsentence|A Boon Named in a Sentence]]
+: tall players come out onto its red-stone ballcourt at dusk, and a challenger states his stake aloud before the first throw
 :::
 
 # The Truth of the Playing House {#truth .secret}

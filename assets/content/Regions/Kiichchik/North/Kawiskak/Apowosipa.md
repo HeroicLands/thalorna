@@ -61,5 +61,7 @@ The strangers are the lake's question this winter. The water-reader of the Loon 
 [[lore-ostinak|Givers]]
 : the faith: reading the water, going over and the serving night
 
-[[scenario-fatbeforelake|The Serving Night Before the Lake]]{.show}
-: a scenario set here
+:::secret
+[[scenario-fatbeforelake|The Serving Night Before the Lake]]
+: a starving family has wintered here on the lake keeper's stores, and the Loon band's water-reader wants a serving night held for them
+:::

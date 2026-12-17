@@ -54,8 +54,10 @@ The returners' accounts tell every party to find the Sill, and every party that 
 [[affiliation-tzuqilixbal|Ts'uqil Ish'bal]]
 : the death-walkers who warn parties to keep silent on it
 
-[[scenario-everyhouse|The Far Door of Every House]]{.show}
-: the adventure of a party sworn to pass the Seven Houses in order
+:::secret
+[[scenario-everyhouse|The Far Door of Every House]]
+: it runs four days below the Ash Stair, with the House of Glass farther south in the Ash Country
+:::
 
 # The Truth of the Quiet Sill {#truth .secret}
 

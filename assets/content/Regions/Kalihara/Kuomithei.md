@@ -61,5 +61,7 @@ The village lies a day's climb east of the head of [[place-klhrsthstr|the Southe
 [[place-mirthaan|Mirthaan]]
 : the sanctuary that trains the wind-stone custodians
 
-[[scenario-apprchshold|The Approaches Hold]]{.show}
-: the campaign frame that reaches here
+:::secret
+[[scenario-apprchshold|The Approaches Hold]]
+: the crest arc: every hillside round the village has come down in the rains except the slope under its grove-stone, and the Master of the Terraces wants to know why
+:::

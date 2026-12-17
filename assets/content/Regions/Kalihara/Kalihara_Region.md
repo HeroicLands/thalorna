@@ -3,7 +3,7 @@ shortcode: kaliharargn
 name: {full: Kalihara Region, demonym: Kaliharan}
 type: place
 subType: region
-description: The inhabited country of the island of Kalihara—jungle lowlands, terraced river valleys, a ring of tall mountains and a great central bowl with a lake, held by a single civilization that counts nearly a hundred centuries of facing inward.
+description: "The inhabited country of the island of Kalihara: jungle lowlands, terraced river valleys, a ring of tall mountains and a great central bowl with a lake, held by a single civilization that counts nearly a hundred centuries of facing inward."
 tags: [region]
 data:
   lore:
@@ -95,9 +95,6 @@ The region's people have lived on the island for as long as their record runs, a
 [[place-vaelukoa|Vailukoa]]
 : the reef village where the island's pilots are raised
 
-[[scenario-apprchshold|The Approaches Hold]]{.show}
-: the campaign frame that reaches here
-
 [[lore-hstrykalihara|The History of Kalihara]]
 : the island's history as one account
 
@@ -106,3 +103,8 @@ The region's people have lived on the island for as long as their record runs, a
 
 [[place-manoroa|Manoroa]], [[place-sorinei|Sorinei]] and [[place-kalorakaan|Kalorakaan]]
 : market towns of the coasts
+
+:::secret
+[[scenario-apprchshold|The Approaches Hold]]
+: the frame that runs from a foreign hull waiting off Thilvari for a pilot who does not come to the sanctuary on the Massif, while the island's works fail
+:::

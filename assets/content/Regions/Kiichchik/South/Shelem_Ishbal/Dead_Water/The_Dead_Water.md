@@ -62,5 +62,7 @@ The Dead Water quarrels over what is carried out of it. The water of the Sweet W
 [[place-longwinter|The Long Winter]]
 : the frozen south
 
-[[scenario-namesouthgate|A Name at the South Gate]]{.show}
-: a scenario set here
+:::secret
+[[scenario-namesouthgate|A Name at the South Gate]]
+: returners in the gate's court sell accounts of what can be carried out of it
+:::

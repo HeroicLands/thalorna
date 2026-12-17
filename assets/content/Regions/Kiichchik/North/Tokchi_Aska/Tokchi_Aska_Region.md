@@ -3,7 +3,7 @@ shortcode: tokchiaskargn
 name: {full: Tokchi Aska Region, en: [One Fire Region, Ts'uma No'tun Region], demonym: Tokchi Aska}
 type: place
 subType: region
-description: "The great river valley, the old eastern ranges, and the swamps and shell coasts of the south—the land of the One Fire, in Northern Kì'ìch'chik."
+description: "The great river valley, the old eastern ranges, and the swamps and shell coasts of the south: the land of the One Fire, in Northern Kì'ìch'chik."
 tags: [region]
 data:
   borders: [{to: hanalxilanrgn, bearing: NE}, {to: tenlayargn, bearing: W}]
@@ -83,5 +83,7 @@ The One Fire contests [[place-hanalxilanrgn|Ha'nal Shi'lan]] with the Maple Peop
 [[place-northkiichchik|Northern Kì'ìch'chik]]
 : the enclosing region
 
-[[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}
-: a scenario set here
+:::secret
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+: the Fire Holder of the One Fire is dying, and the Keepers of the Fire want him buried with a full following
+:::

@@ -62,5 +62,7 @@ The Red Stone Compact meets each summer at the Red Quarry in the northeast, and 
 [[affiliation-redstncmpct|Red Stone Compact]]
 : the peace sworn at the Red Quarry
 
-[[scenario-pitsatforks|The Pits at the Forks]]{.show}
-: a scenario set here
+:::secret
+[[scenario-pitsatforks|The Pits at the Forks]]
+: the hunting bands come in off the grass in autumn to the earth-lodge villages on the rivers to trade meat and robes for corn
+:::

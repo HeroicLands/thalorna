@@ -62,10 +62,10 @@ The war canoes carry more than escorts. Sealed gourds come out to the island fro
 [[affiliation-xaqikhanal|Faith of Shaq'ik Ha'nal]]
 : the goddess of the island's spring
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
-: a scenario set here
-
 :::secret
 [[scenario-clsghtthrnd|The Close of the Eightieth Round]]
 : its ruler wants her war canoes to answer to her alone, and they carry the sealed gourds of Ne'ok Ba'ate's Sun Lord along the coast
+
+[[scenario-plumesnewfire|Plumes Before the New Fire]]
+: its ruler sends her war canoes where she chooses, and the Sun Lord of Ne'ok Ba'ate sends sealed gourds to her by sea
 :::

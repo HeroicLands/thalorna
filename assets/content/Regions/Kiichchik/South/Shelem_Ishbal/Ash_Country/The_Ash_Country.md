@@ -94,16 +94,16 @@ The Ash Country quarrels over what comes out of it. The keepers of the storehous
 [[place-thethirst|The Thirst]]
 : the desert to the south-west
 
-[[scenario-namesouthgate|A Name at the South Gate]]{.show}
-: a scenario set here
-
-[[scenario-everyhouse|The Far Door of Every House]]{.show}
-: a scenario set here
-
-[[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
-: a scenario set here
-
 :::secret
 [[scenario-thscndknt|The Second Knot]]
 : the field ledger of a band that came back with half its men is still lost somewhere in this country
+
+[[scenario-namesouthgate|A Name at the South Gate]]
+: returners in the gate's court sell paths through it to the waiting parties
+
+[[scenario-everyhouse|The Far Door of Every House]]
+: the line of the Seven Houses runs south from it into the Thirst, with the houses a few days apart and no road between them
+
+[[scenario-boonsentence|A Boon Named in a Sentence]]
+: Ulom Ishtem knows it and not the Thirst, and goes down through it by the line she knows
 :::

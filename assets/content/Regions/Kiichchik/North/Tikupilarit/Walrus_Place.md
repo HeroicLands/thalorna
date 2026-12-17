@@ -50,5 +50,7 @@ Whale Point has sent no share of its whales to Kavrumiq since the Recital of Sha
 [[place-tikumanikrgn|Ice Coast]]
 : the coast, the ice edge and the islands
 
-[[scenario-sharenotsent|The Share Not Sent]]{.show}
-: a scenario set here
+:::secret
+[[scenario-sharenotsent|The Share Not Sent]]
+: its speaker called an old killing a gift taken and not answered, and Whale Point has sent it no share of its whales since
+:::

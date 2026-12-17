@@ -44,5 +44,7 @@ The descendants of the two children [Kilnaqivi]{.name data-type="being/npc"}, St
 [[place-tikumanikrgn|Ice Coast]]
 : the coast and the ice edge
 
-[[scenario-sharenotsent|The Share Not Sent]]{.show}
-: a scenario set here
+:::secret
+[[scenario-sharenotsent|The Share Not Sent]]
+: it has sent no share of its whales to Walrus Place since the speaker's words about the old killing
+:::

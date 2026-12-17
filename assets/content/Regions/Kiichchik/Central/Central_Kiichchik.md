@@ -69,10 +69,10 @@ The heartland has one religion and one priesthood. The [[affiliation-itsanpnthn|
 [[place-northkiichchik|Northern Kì'ìch'chik]], [[place-southkiichchik|Southern Kì'ìch'chik]]
 : the northern and southern reaches
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
-: a scenario set here
-
 :::secret
 [[scenario-clsghtthrnd|The Close of the Eightieth Round]]
 : in the last year before the Living Flame, a Sun Lord wants a letter carried around the fast post
+
+[[scenario-plumesnewfire|Plumes Before the New Fire]]
+: its four realms each spend what the plateau cannot do without to change or keep the choice of the next Q'emul Tq'an
 :::

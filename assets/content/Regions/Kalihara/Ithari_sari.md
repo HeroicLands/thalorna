@@ -68,5 +68,7 @@ Ithari-sari is reached the way Visvaan is: by water, half a day in the Marivoal'
 [[lore-itharisul|Ithasul]]
 : the substance of the works
 
-[[scenario-walksend|The Walk's End]]{.show}
-: a scenario set here
+:::secret
+[[scenario-walksend|The Walk's End]]
+: the floor on the Massif's western shoulder where every Tenth-Year Walk ends, and where the senior custodians walk it at the last tending
+:::

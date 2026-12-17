@@ -58,8 +58,10 @@ The village is a day along the southern shore from the terrace country, and no r
 [[place-vashuran|Vasuran]]
 : the port at the foot of the gorge
 
-[[scenario-apprchshold|The Approaches Hold]]{.show}
-: the campaign frame that reaches here
+:::secret
+[[scenario-apprchshold|The Approaches Hold]]
+: the Gap arc: the work the lineage holds drifts, and the Kuithori have begun to tend it at an hour the procedure does not name
 
-[[scenario-hourunnamed|The Hour Not Named]]{.show}
-: a scenario set here
+[[scenario-hourunnamed|The Hour Not Named]]
+: the lineage argues whether a live work can be given up, and lamps move on the sill at night
+:::

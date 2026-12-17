@@ -51,5 +51,7 @@ In late autumn, when the first winter storm closes the sea road to the islands a
 [[place-shuqwil|Shuqwil]]
 : Bead Place, across the channel on Bead Island
 
-[[scenario-cupbasketprice|A Day for the Price of a Basket]]{.show}
-: a scenario set here
+:::secret
+[[scenario-cupbasketprice|A Day for the Price of a Basket]]
+: the quarrel over the grandmothers' cove comes to the Reckoning here
+:::

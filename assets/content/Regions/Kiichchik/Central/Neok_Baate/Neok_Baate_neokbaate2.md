@@ -64,10 +64,10 @@ The city grew where the one road over the volcanic spine crosses its saddle, and
 [[place-centralkiichchik|Central Kì'ìch'chik]]
 : the four realms of the heartland
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
-: a scenario set here
-
 :::secret
 [[scenario-clsghtthrnd|The Close of the Eightieth Round]]
 : its Sun Lord wants the isthmus cities to agree on what they send to Ish'ilankul and sends his letters in sealed gourds by his own household
+
+[[scenario-plumesnewfire|Plumes Before the New Fire]]
+: its Sun Lord knows his letters pass through priests' hands and trusts a sealed gourd carried by his own household more than any runner
 :::

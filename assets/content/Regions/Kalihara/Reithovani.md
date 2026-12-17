@@ -50,8 +50,10 @@ Reithovani lies along the coast path south of Ilovanu, half a day's walk through
 [[place-kaliharargn|Kalihara Region]]
 : the island's country
 
-[[scenario-klhrdvntrs|The Held Stone of Thilvari]]{.show}
-: a scenario set here
+:::secret
+[[scenario-klhrdvntrs|The Held Stone of Thilvari]]
+: a village that keeps its shutters closed beside a bone-white fishing-stone, where a pilot who should not be there is found
 
-[[scenario-apprchshold|The Approaches Hold]]{.show}
-: the campaign frame that reaches here
+[[scenario-apprchshold|The Approaches Hold]]
+: the custodian whose fishing-stone has gone white and whose village will not say what she did over it
+:::

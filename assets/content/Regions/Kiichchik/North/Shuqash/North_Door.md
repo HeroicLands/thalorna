@@ -48,5 +48,7 @@ In autumn the Cedar People come to Tikoq Hipai to trade in peace, and their cano
 [[affiliation-kelwanuk|Kelwanuk]]
 : the Cedar People, to the north
 
-[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]{.show}
-: a scenario set here
+:::secret
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+: its canoe master buys captives back from the Bear House three times a year
+:::

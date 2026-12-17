@@ -3,7 +3,7 @@ shortcode: tikumanikrgn
 name: {full: Ice Coast, tiku: [tiku manik], demonym: Tiku Manikrit}
 type: place
 subType: region
-description: "Low capes, cliff islands and a shallow sea that freezes every winter, on the far northwestern coast of Northern Kì'ìch'chik—the hunting shore of the Ice-Edge People."
+description: "Low capes, cliff islands and a shallow sea that freezes every winter, on the far northwestern coast of Northern Kì'ìch'chik: the hunting shore of the Ice-Edge People."
 tags: [region]
 data:
   borders: [{to: kelwanukrgn, bearing: S}]
@@ -59,5 +59,7 @@ The coast is quiet and its edges are not. Crews still go east from Whale Point e
 [[place-kelwanukrgn|Kelwanuk Region]]
 : the Cedar People's fjords to the south
 
-[[scenario-sharenotsent|The Share Not Sent]]{.show}
-: a scenario set here
+:::secret
+[[scenario-sharenotsent|The Share Not Sent]]
+: an animal goes home only when its meat has reached every house it is owed to, and every midwinter each village recites where the year's shares went
+:::

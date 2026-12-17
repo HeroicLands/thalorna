@@ -59,5 +59,7 @@ The salmon run is the pulse of the village's year. In late summer the whole vill
 [[place-northkiichchik|Northern Kì'ìch'chik]]
 : the northern nations
 
-[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]{.show}
-: a scenario set here
+:::secret
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+: its Eagle House has one season to answer the Bear House's feast or lose the first seat on the Cedar coast
+:::

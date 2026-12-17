@@ -50,5 +50,7 @@ Hipal Halaq lives on the Feast of Strands. Families from every town come to the 
 [[place-shuqhalaqrgn|Bead Coast]]
 : the coast, the channel and the islands
 
-[[scenario-cupbasketprice|A Day for the Price of a Basket]]{.show}
-: a scenario set here
+:::secret
+[[scenario-cupbasketprice|A Day for the Price of a Basket]]
+: the town's divers bring up the strands given to the sea from the pools of the shelf, and the chief and the priests divide them at night
+:::

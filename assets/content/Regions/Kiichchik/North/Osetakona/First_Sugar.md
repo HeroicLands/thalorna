@@ -62,5 +62,7 @@ First Sugar has moved six times in eleven generations, and it has never moved ou
 [[lore-osetakonaclt|Osetakona]]
 : the culture, and the story of the first sugar
 
-[[scenario-coppersouth|Copper Going South]]{.show}
-: a scenario set here
+:::secret
+[[scenario-coppersouth|Copper Going South]]
+: Osetarahion of the Rapids People has offered it as the Kettle's new place, and sent sugar to every Falls kettle holder with the offer
+:::

@@ -55,5 +55,7 @@ Tulishwil keeps its wealth in granaries and its safety in a watch fire. A boy of
 [[place-kulaywil|Kulaiwil]]
 : Canoe Place, over the pass on the coast
 
-[[scenario-cupbasketprice|A Day for the Price of a Basket]]{.show}
-: a scenario set here
+:::secret
+[[scenario-cupbasketprice|A Day for the Price of a Basket]]
+: its headman answers that he will forbid the grandmothers' cove in the year a priest names the day for a valley child for the price of a basket
+:::

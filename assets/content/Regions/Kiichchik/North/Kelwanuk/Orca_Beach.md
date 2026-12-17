@@ -67,5 +67,7 @@ Between two black rocks at the north end of the beach, nobody draws up a canoe a
 [[lore-nakpulalas|Meeting]]
 : the faith, and the debt owed to a slave of Malkisis
 
-[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]{.show}
-: a scenario set here
+:::secret
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+: its Orca House frees a slave before the guests at each of its feasts, and the Eagle House's people have twice walked out rather than accept the gift
+:::

@@ -71,5 +71,7 @@ The Fire Holder Tamoska the Gatherer founded the town five Fire Holders ago on a
 [[place-hanalxilanrgn|Ha'nal Shi'lan]]
 : the frontier the One Fire contests to the northeast
 
-[[scenario-goesupwithsun|Who Goes Up with the Sun]]{.show}
-: a scenario set here
+:::secret
+[[scenario-goesupwithsun|Who Goes Up with the Sun]]
+: the Fire Holder lies dying in the Holders' houses on the great mound, and the quarrel over who goes with him has begun
+:::

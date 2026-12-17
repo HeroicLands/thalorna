@@ -3,7 +3,7 @@ shortcode: tenlayargn
 name: {full: Tenlaya Region, demonym: Tenlaya}
 type: place
 subType: region
-description: "The great grassland and its migrating herds, the river villages and the dry country beyond the mountains—the land of the Grass People, at the center of Northern Kì'ìch'chik."
+description: "The great grassland and its migrating herds, the river villages and the dry country beyond the mountains: the land of the Grass People, at the center of Northern Kì'ìch'chik."
 tags: [region]
 data:
   borders:
@@ -77,5 +77,7 @@ The bands trade with the villages above all, at an autumn trading that is part m
 [[place-tansheyawa|Tanshe Yawa]]
 : the largest of the river villages, where the herds ford the river
 
-[[scenario-pitsatforks|The Pits at the Forks]]{.show}
-: a scenario set here
+:::secret
+[[scenario-pitsatforks|The Pits at the Forks]]
+: the autumn trading opens when the Corn Hoe breaks open the first cache pit, which binds every village to open its own
+:::

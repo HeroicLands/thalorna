@@ -55,10 +55,10 @@ The town stands where four tributaries of the Misty River come together, on moun
 [[place-xelemrgn|Shelem Region]]
 : the river-bound jungle
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
-: a scenario set here
-
 :::secret
 [[scenario-clsghtthrnd|The Close of the Eightieth Round]]
 : its speaker wants to know who is selling feathers below the landing price, and his rival on the council has the best agent in the market
+
+[[scenario-plumesnewfire|Plumes Before the New Fire]]
+: its speaker has heard that river feathers sell in Tsa'mash below every landing's price, and wants to know whose they are
 :::

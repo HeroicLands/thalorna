@@ -62,5 +62,7 @@ A trade is possible. The One Fire's towns would ransom their own people for robe
 [[affiliation-tokchiaska|One Fire]]
 : the mound towns down the river
 
-[[scenario-pitsatforks|The Pits at the Forks]]{.show}
-: a scenario set here
+:::secret
+[[scenario-pitsatforks|The Pits at the Forks]]
+: the village means to shut its cache pits against the Coyote band whose raid brought the One Fire down on it
+:::

@@ -59,5 +59,7 @@ The Grandmother House kept its ladders up through all nine years of the [Year of
 [[lore-lumaponu|Rain Road]]
 : the faith of the storerooms, and the Dry Search
 
-[[scenario-searchcnynfst|A Search at the Canyon Feast]]{.show}
-: a scenario set here
+:::secret
+[[scenario-searchcnynfst|A Search at the Canyon Feast]]
+: its rain chief wants the company elders to search every town for dry hearts at the canyon feast
+:::

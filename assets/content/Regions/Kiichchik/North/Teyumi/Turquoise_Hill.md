@@ -52,5 +52,7 @@ People are in them. A band of the Dry, expelled from their towns in the last two
 [[place-yaahosa|Yaahosa]]
 : the Grandmother House, which names the digging turns
 
-[[scenario-searchcnynfst|A Search at the Canyon Feast]]{.show}
-: a scenario set here
+:::secret
+[[scenario-searchcnynfst|A Search at the Canyon Feast]]
+: the deep pits on the eastern hill have gone quiet, and a work party heard something moving below the lowest brace
+:::

@@ -67,5 +67,7 @@ Twenty years ago Bear Beach was a minor village of a minor house. Yaldukita, Giv
 [[affiliation-kelwanuk|Kelwanuk]]
 : the Cedar People and the order of seats
 
-[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]{.show}
-: a scenario set here
+:::secret
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+: the Bear House gives its third great feast in four years, with its chief's storehouses filled with blankets, grease, copper and shell beads
+:::

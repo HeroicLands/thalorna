@@ -59,5 +59,7 @@ The River People accuse the One Fire of raiding their valleys under cover of sto
 [[place-kahnionrgn|Western Lakes]]
 : the copper country whose trade the River People want stopped
 
-[[scenario-coppersouth|Copper Going South]]{.show}
-: a scenario set here
+:::secret
+[[scenario-coppersouth|Copper Going South]]
+: its River People ask the council for the fourth time to stop the copper of the Western Lakes going south
+:::

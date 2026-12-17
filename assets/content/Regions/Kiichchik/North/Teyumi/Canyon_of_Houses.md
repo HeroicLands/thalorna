@@ -3,7 +3,7 @@ shortcode: hosaoyalargn
 name: {full: Canyon of Houses, teyu: [hosa oyala], demonym: Hosa Oyalami}
 type: place
 subType: region
-description: "A canyon of great houses with storerooms cut into both its walls, at the heart of the Teyumi Region, with the turquoise hills to the north—the storehouse and market of the Turquoise People, where every town lodges and trades its corn after the harvest."
+description: "A canyon of great houses with storerooms cut into both its walls, at the heart of the Teyumi Region, with the turquoise hills to the north. It is the storehouse and market of the Turquoise People, where every town lodges and trades its corn after the harvest."
 tags: [region]
 data:
   culture: teyumiclt
@@ -61,5 +61,7 @@ Three short summers have left many towns drawing on the corn they lodged here, a
 [[lore-lumaponu|Rain Road]]
 : the faith whose oldest storerooms the canyon keeps
 
-[[scenario-searchcnynfst|A Search at the Canyon Feast]]{.show}
-: a scenario set here
+:::secret
+[[scenario-searchcnynfst|A Search at the Canyon Feast]]
+: three summers have come up short of rain, and the towns gather for the canyon feast
+:::

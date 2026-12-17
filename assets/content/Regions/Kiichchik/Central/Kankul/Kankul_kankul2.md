@@ -76,10 +76,10 @@ The Star House computes the day-tables for every city the cords reach, and the s
 [[place-centralkiichchik|Central Kì'ìch'chik]]
 : the four realms of the heartland
 
-[[scenario-plumesnewfire|Plumes Before the New Fire]]{.show}
-: a scenario set here
-
 :::secret
 [[scenario-clsghtthrnd|The Close of the Eightieth Round]]
 : its Sun Lord believes the central hall reads more letters than it carries, and wants one carried to Ne'ok Ba'ate that no priest reads
+
+[[scenario-plumesnewfire|Plumes Before the New Fire]]
+: the Star House computes the day-tables here, and its Sun Lord wants to know what the envoy from Ish'ilankul means to ask
 :::

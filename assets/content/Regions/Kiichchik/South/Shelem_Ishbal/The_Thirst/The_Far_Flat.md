@@ -36,8 +36,10 @@ The salt is as bright and flat as ever, and the far mountain stays as far. Most 
 [[place-xelemixbalrgn|Shelem Ish'bal Region]]
 : the distances of the waste
 
-[[scenario-everyhouse|The Far Door of Every House]]{.show}
-: the adventure of a party sworn to pass the Seven Houses in order
+:::secret
+[[scenario-everyhouse|The Far Door of Every House]]
+: the House of Wings stands east of it, and a party crosses the hall in silence under a roof alive with bats
+:::
 
 # The Truth of the Far Flat {#truth .secret}
 

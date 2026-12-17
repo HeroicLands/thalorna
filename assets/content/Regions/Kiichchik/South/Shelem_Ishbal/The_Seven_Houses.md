@@ -53,12 +53,12 @@ Each house keeps its rule and takes its price, and the returners' accounts knott
 [[place-xelemixbalrgn|Shelem Ish'bal Region]]
 : the oaths a warrior swears in the waste
 
-[[scenario-everyhouse|The Far Door of Every House]]{.show}
-: a scenario set here
-
 :::secret
 [[scenario-thscndknt|The Second Knot]]
 : a party sworn to pass all seven houses goes south beside a band of priest-soldiers
+
+[[scenario-everyhouse|The Far Door of Every House]]
+: each house is a long hall of fitted gray stone with a door at each end, and the first six charge a price to come out of the far door
 :::
 
 # The Truth of the Seven Houses {#truth .secret}

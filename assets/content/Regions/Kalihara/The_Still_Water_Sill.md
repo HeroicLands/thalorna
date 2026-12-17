@@ -59,5 +59,7 @@ The sill is a day along the southern shore of the lake from the terrace country,
 [[lore-itharisul|Ithasul]]
 : the substance of the works, and the states a work passes through
 
-[[scenario-hourunnamed|The Hour Not Named]]{.show}
-: a scenario set here
+:::secret
+[[scenario-hourunnamed|The Hour Not Named]]
+: lamps move on it in the night, and at dawn the custodian of Mirthaan asks the party what it saw
+:::

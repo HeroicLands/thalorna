@@ -56,8 +56,10 @@ Thilvari is reached by sea, and the stone is a walk across the islet from the to
 [[lore-itharisul|Ithasul]]
 : the substance of the works, and the states a work passes through
 
-[[scenario-klhrdvntrs|The Held Stone of Thilvari]]{.show}
-: a scenario set here
+:::secret
+[[scenario-klhrdvntrs|The Held Stone of Thilvari]]
+: someone with no right to it has lifted the palm-sized held stone of the greatest of the current-stones out of the pilots' keeping
 
-[[scenario-apprchshold|The Approaches Hold]]{.show}
-: the campaign frame that reaches here
+[[scenario-apprchshold|The Approaches Hold]]
+: the greatest of the current-stones stands on the far side of the pilots' islet, and no foreigner has seen it
+:::

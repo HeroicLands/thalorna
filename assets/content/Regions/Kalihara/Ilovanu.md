@@ -3,7 +3,7 @@ shortcode: ilovanu
 name: {full: Ilovanu, demonym: Ilovanun}
 type: place
 subType: settlement
-description: "The principal port of Kalihara on the island's eastern coast—spice and gem entrepôt, seat of the island's Council, and the one place on the island most foreigners ever see."
+description: "The principal port of Kalihara on the island's eastern coast: spice and gem entrepôt, seat of the island's Council, and the one place on the island most foreigners ever see."
 tags: [port, settlement]
 data:
   lore: []
@@ -21,7 +21,7 @@ data:
   type: city
   packFolder: kalihara
   government: kalihara
-  notes: "The principal port of Kalihara on the island's eastern coast—spice and gem entrepôt, seat of the island's Council, and the one place on the island most foreigners ever see."
+  notes: "The principal port of Kalihara on the island's eastern coast: spice and gem entrepôt, seat of the island's Council, and the one place on the island most foreigners ever see."
 ---
 
 ## Overview {#overview}
@@ -90,8 +90,10 @@ The island's quarrels reach the city from inland. The Avoluthei, who hold the ro
 [[skill-valtarlng|Valtari]]
 : the harbor pidgin of the quay
 
-[[scenario-klhrdvntrs|The Held Stone of Thilvari]]{.show}
-: a scenario set here
+:::secret
+[[scenario-klhrdvntrs|The Held Stone of Thilvari]]
+: the port on the eastern coast where the Council of the Island sits, and where the Harbor-Warden entered the master's earlier landfall as piloted
 
-[[scenario-apprchshold|The Approaches Hold]]{.show}
-: the campaign frame that reaches here
+[[scenario-apprchshold|The Approaches Hold]]
+: the quay arc: the House wants the pilots' fees lowered and the Warden wants them kept
+:::

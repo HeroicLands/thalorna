@@ -3,7 +3,7 @@ shortcode: kelwanukrgn
 name: {full: Kelwanuk Region, demonym: Kelwanuk}
 type: place
 subType: region
-description: "Western fjords, cedar rainforest and salmon rivers between the sea and a wall of volcanic peaks—the land of the Cedar People, on the far western coast of Northern Kì'ìch'chik."
+description: "Western fjords, cedar rainforest and salmon rivers between the sea and a wall of volcanic peaks: the land of the Cedar People, on the far western coast of Northern Kì'ìch'chik."
 tags: [region]
 data:
   borders: [{to: tikumanikrgn, bearing: N}]
@@ -79,5 +79,7 @@ The coast holds three countries, and the argument over slavery and war canoes ru
 [[place-yatsalargn|Outer Islands]]
 : the great islands across the strait
 
-[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]{.show}
-: a scenario set here
+:::secret
+[[scenario-thirdfeastbb|The Third Feast at Bear Beach]]
+: every house that eats at either fire chooses a side in a quarrel over where the Bear House's wealth comes from
+:::

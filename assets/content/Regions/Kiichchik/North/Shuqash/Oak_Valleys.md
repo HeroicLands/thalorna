@@ -3,7 +3,7 @@ shortcode: tulishlumuqrgn
 name: {full: Oak Valleys, shuq: [tulish lumuq], demonym: Tulishash}
 type: place
 subType: region
-description: "Oak-studded foothills, a great reed-marsh valley and the snow mountains beyond it—the acorn-and-basket country of the Shell-Bead People, behind the western coast of Northern Kì'ìch'chik."
+description: "Oak-studded foothills, a great reed-marsh valley and the snow mountains beyond it: the acorn-and-basket country of the Shell-Bead People, behind the western coast of Northern Kì'ìch'chik."
 tags: [region]
 data:
   culture: shuqashclt
@@ -61,5 +61,7 @@ The valleys pay no Northern Strand and keep no watchers on headlands. They keep 
 [[place-northkiichchik|Northern Kì'ìch'chik]]
 : the enclosing region
 
-[[scenario-cupbasketprice|A Day for the Price of a Basket]]{.show}
-: a scenario set here
+:::secret
+[[scenario-cupbasketprice|A Day for the Price of a Basket]]
+: the grandmothers take their grandchildren over the pass to a cove on days they choose, and a valley girl drowned there at the end of the summer
+:::

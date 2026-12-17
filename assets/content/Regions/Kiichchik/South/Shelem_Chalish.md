@@ -79,16 +79,16 @@ The gate is working. [[being-tsultelne|Ts'ultel Ne']] rules the court, and the Q
 [[affiliation-tzuqilixbal|Ts'uqil Ish'bal]]
 : the death-walkers who recite for the departing
 
-[[scenario-namesouthgate|A Name at the South Gate]]{.show}
-: a scenario set here
-
-[[scenario-everyhouse|The Far Door of Every House]]{.show}
-: a scenario that sets out from here
-
-[[scenario-boonsentence|A Boon Named in a Sentence]]{.show}
-: a scenario that sets out from here
-
 :::secret
 [[scenario-thscndknt|The Second Knot]]
 : three disputes wait on rulings the gate has not made, and a Blood-Denied woman stands at the north gate with no second knot
+
+[[scenario-namesouthgate|A Name at the South Gate]]
+: the gate's priests bless a party's departure only on a day they call opened, and such a day can be weeks away
+
+[[scenario-everyhouse|The Far Door of Every House]]
+: the party goes out through the south gate with a band of the Blood-Workers marching beside it
+
+[[scenario-boonsentence|A Boon Named in a Sentence]]
+: Ulom Ishtem, back from the south, means to go out through the gate again to play at the Playing House for a boon
 :::

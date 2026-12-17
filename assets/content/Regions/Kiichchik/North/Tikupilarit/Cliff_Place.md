@@ -44,5 +44,7 @@ Napamiq lives by one animal and buys the rest. The island has little besides wal
 [[place-tikumanikrgn|Ice Coast]]
 : the coast and its islands
 
-[[scenario-sharenotsent|The Share Not Sent]]{.show}
-: a scenario set here
+:::secret
+[[scenario-sharenotsent|The Share Not Sent]]
+: its shaman went beneath to ask the whales, and will tell what they said only at a Telling held by both villages together
+:::
