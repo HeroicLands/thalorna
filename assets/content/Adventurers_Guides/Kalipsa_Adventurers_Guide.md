@@ -3,125 +3,199 @@ shortcode: kalipsaadvguide
 name: {full: Kalipsa Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to Kalipsa—its harbor and its houses, its law of the sea and its guest's rule, and the ways a campaign begins there.
+description: "A girl counts the names of the drowned. Come ashore at Kalipsa, join a shipping house or bring a cargo through the fog."
 tags: []
 data: {packFolder: adventurersguides, culture: kalipsanclt}
 ---
 
-> You come up on deck in the gray before dawn, after a night of open sea, and the first thing you see is the light: a steady yellow star low on the water ahead, where there should be no star. By the time the sky behind you is pale the island is under it, a dark hump with cliffs white with birds, and the light is a square tower on a headland. The master has hove to. Spray comes over the rail cold enough to make your teeth ache, the hull smells of tar and wet grain, and off the bow a line of black rocks shows and vanishes in the swell. Nobody on deck is talking. They are watching a small boat come out from under the headland, four oars and a man standing in the stern.
+> The clerk came down to the quay to read the names of the drowned. A girl followed him all the way from the counting room, singing them.
 >
-> He comes up the side as if it were a stair, a broad, gray-bearded man in an oiled coat with a brass badge on a cord at his throat, and he looks at the rocks before he looks at anyone. "_Fridma tiv thuv_," he says to the master, and then to you, because you are the stranger: peace to you. "[[being-glurvmilhvr|Glurvmil Hvurnaruk]], pilot of Kalipsa, of the lower quay." He puts out a hand for the master's papers, reads the name of the house that sent the hull, and nods at the rocks without turning his head. "Those are [the Hounds]{.name data-type="place/feature"}. I take you in, or you wait for the fog to lift and take yourselves. The fee is the same."
+> He tried walking faster. She kept up.
+>
+> "Can't you find something else to sing?"
+>
+> "You left one out."
+>
+> At the temple steps he spread the roll across his knee. She put a finger on the first name and sang again. The tune was a dance the sailors liked. She had to fit three men into the last bar.
+>
+> "There," he said. "All of them."
+>
+> "My brother went too."
+>
+> "Your brother came home. I saw him on the quay."
+>
+> "He came home on the first ship. They wanted another hand on the second."
+>
+> Behind them on the steps the families were getting to their feet. The clerk looked up at the open door of the temple.
+>
+> "Did you see him go aboard?"
+>
+> She took the roll out of his hands.
+>
+> "Show me where to put him."
 
-[[affiliation-calypsa|Kalipsa]] is a free port on a steep island in the cold sea, seventy-five miles off the northern coast of [[place-elavendre|Élavendre]] and a day and a night's sail from the mouth of [[place-liserebay|Lísere Bay]]. Some forty-five thousand people live on the [[place-calypsaisle|Isle of Kalipsa]], most of them in the city on its harbor, and the island feeds none of them. Kalipsa eats what it buys, pays tribute to nobody, owes fealty to nobody, and keeps a navy out of all proportion to its size to make sure it stays that way. Its seafaring houses govern it through the [[affiliation-captnscncl|Captains' Council]], and they measure everyone, themselves first, by the tonnage of their hulls.
+_From [[lore-kalipsanclt|Kalipsan customs for the drowned]] and [[lore-pozerascrew|Pozeras Calls the Crew Home]]._
 
-**The one thing to understand first: in Kalipsa, a guest is not robbed.** The moment you have eaten at a Kalipsan table or been given a berth in the harbor you are under the city's protection, and a wrong done to you is judged twice as heavily as the same wrong done to a citizen. The rule runs the other way too. Bargaining here is the hardest on the northern coasts, and a bargain lost is no disgrace. Breaking the trust of a house that took you in is, and no hull in the harbor carries a stranger who has done it.
+The Kalipsi believe a drowned sailor wanders in the fog until the house that sent him to sea reads his name aloud at the temple on the quay. Before you sail, the master checks your name against the crew roll at the gangway. You name someone there to take your share of the voyage if you die.
 
-## What You Meet First
+A house in [[affiliation-calypsa|Kalipsa]] is a family in the shipping business. It can take you in by birth, marriage or contract. **Put your name on the house roll and you share in its voyages. You also answer for its debts.**
 
-The pilot brings you in between the headland and the head of [[place-oldmole|the Old Mole]], and the harbor opens behind the mole as still as a pond. Before your hull touches the quay the Harbormaster's customs officers are aboard with a slate, taking the manifest and setting the dues. They are quick, exact and impossible to flatter. A cargo landed pays a modest tariff, a cargo passed on to another hull pays more, and a cargo left in a warehouse longer than a season pays so much that nobody leaves one.
+If you're here for a night, a place at supper matters almost as much. Eat at a Kalipsan table or take a berth in the harbor and you're a guest under the city's protection. The courts punish a crime against you twice as heavily as the same crime against a citizen.
 
-> The customs officer is a young woman with ink on her fingers and a voice that carries the length of the deck. She asks what you brought, writes it down, asks whether you mean to sell it here or carry it on, and writes that down too. When you ask how long you may stay, she looks up for the first time. "As long as you pay your berth," she says. "Nobody here asks why."
+## A Character from Here {#a-character-from-here}
 
-The old city at the top of the slope speaks [[skill-nordmalng|Nordmal]], and so do the docks and the villages. The markets of the lower quay speak [[skill-valtarlng|Valtari]], the harbor pidgin of the inner sea, and anyone from Provénzia, Élavendre or the [[affiliation-byzarianlg|Bizarian League]] is understood without much trouble. The money is [[lore-vylrncrncy|Vilérian]]: the Solden, the Ardin and the Ogdel, and the paper of the [[affiliation-danvar|Danvar]] moneylenders, which is as good on the quay as coin.
+Choose a beginning or roll a d4.
 
-The kitchens serve smoked fish with southern spice and olive oil. The wine comes from the terraces above the city and is, by its drinkers' own admission, indifferent. Weddings mix Nordmen drinking-songs with Aureldian hymns, and a wedding in the old city in winter goes on for three days.
+| d4  | Your work                                                                                      | Your choice                                                                  |
+| --- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| 1   | You check crews against the roll for your mother's house.                                      | Your brother wants to sail for a rival. Do you make the introduction?        |
+| 2   | Your aunt taught you to extract dye from shellfish on the south coast.                         | How much of the village spring water can you spare for the city this summer? |
+| 3   | You mend nets now. You know how to bring a ship home in fog.                                   | Which of your old crew would you trust to teach your daughter?               |
+| 4   | You came from the mainland to buy grain for a friend. You can reckon freight in two languages. | A local house offers you a contract. What would it take to make you stay?    |
 
-## Where to Go
+Choose [[lore-kalipsanclt|a house and the obligations that go with it]]. For a quick answer see [manners and prices](#before-you-go), [terms](#glossary) or [the island directory](#everything-in-kalipsa).
 
-**[[place-calypsacity|The city]]** climbs from the quays to the walled old city in tiers of gray stone. The quay is where the business is: the customs house with the Council chamber above it, the syndicates' counting-rooms, the temple of [[affiliation-pozeras|the Faith of Pozeras]], the Wayfarer's, where every master gives before a voyage, and [[place-sealawhall|the Sea-Law Hall]], whose doors stand open on every hearing day for anyone who wants to listen. The lower quay is the coasters' harbor and the market, and the yards of [[affiliation-hsethraskumak|Thraskumak]] lie under the headland at the north end, where the navy's hulls are built.
+## At a Glance {#at-a-glance}
 
-**[[place-oldmole|The Old Mole]]** closes the harbor, a breakwater of great squared blocks laid without mortar, older than any date the city will admit to. Several of its stones are carved with characters nobody living can read. The city's tradition says refugees from a forgotten Helionite colony built it, and that is the only account there is. A storm this winter turned one of the old blocks and uncovered a carved face nobody had seen, and the masons and the [[affiliation-ordoarcanis|Thordimalon]]'s factor are arguing over it.
+Where
+: Look seventy-five miles north of [[place-elavendre|Élavendre]], west of the mouth of [[place-liserebay|Lísere Bay]]. The harbor faces east.
 
-**[[place-lantrnklps|The Lantern of Kalipsa]]**, on the northern headland, has been relit every night for longer than anyone remembers. Its keeper's office is hereditary, and its keeper's word on what the light showed on a given night is taken at the Sea-Law Hall without a second witness.
+People
+: Of the 45,000 people on [[place-calypsaisle|The Isle of Kalipsa]], 28,000 live in [[place-calypsacity|the port]]. The other 17,000 live on [[place-calypsashore|The South Shore]] and the slopes above it.
 
-**[[place-calypsashore|The South Shore]]**, over the ridge, is the island that is not the city: fishing villages in the southern coves, the dye-vats of [Vrellnes]{.name data-type="place/settlement"} that stain the rocks red, and the upland steadings where goats graze on the turf below the bare ridge. The villages speak an older Nordmal than the city, choose their own elders, and have no voice on the Council. After this summer's drought they are not pleased with the city.
+Government
+: The heads of shipping houses sit on the [[affiliation-captnscncl|Captains' Council]]. Take a cargo dispute to [[place-sealawhall|the Sea-Law Hall]] and a theft to the Harbormaster's officers.
 
-**[[place-kalipsarun|The Kalipsa Run]]** is how most people arrive and how most leave: two days across from [[place-sarmelis|Sarmelis]] on the southern shore of Lísere Bay, carrying grain and fish west and everything else east, with a good deal of it never entered at the Élavendren crown's tally-house.
+Trade
+: Ships bring the grain the island needs. Villages send fish and dye to the city. Carry [[lore-vylrncrncy|Vilérian silver]] for small purchases.
 
-## The Council and the Houses
+Speech and faith
+: Speak [[skill-nordmalng|Nordmal]] in the old city and [[skill-valtarlng|Valtari]] in the market. The sailors' temple on the quay belongs to the [[affiliation-pozeras|Faith of Pozeras]].
 
-> On the morning of the census the whole city walks the quays. Every hull is dressed with flags at its berth, and the Customs Officer's tally-men go from berth to berth with their slates while the crews stand at the rails. A Councilor in a fur-trimmed coat stops beside you to watch a tally-man count a new coaster's tonnage, and says nothing at all until the man has written the figure down. Then he walks on without a word, and the master of the coaster spits over the side.
+Year
+: [[lore-commoncal|640 AF]]. A spring census opens the sailing year. The houses elect a Harbormaster this spring.
 
-The Captains' Council is the heads of the seafaring houses, about a dozen great ones and twice as many lesser, and every house's voices are its tonnage at the spring census. A house that loses three ships in a season can lose its seat within the year, and a house that opens a new trade can win one. The Council elects a Harbormaster from its own members for a single three-year term, and no Harbormaster may serve the next. The present Harbormaster, [[being-hrundthrsk|Hrundselda Thraskumak]], is a shipwright, and her term ends at the spring sitting of 640.
+## A place on the roll
 
-That election is what everyone on the quay is talking about. [[affiliation-hsetvarnidrok|Tvarnidrok]], the oldest house, leads the old houses and wants the office. [[affiliation-hsenorodari|The Norodari]], who rose in a decade on the fur trade through Sarmelis, lead the newer houses and want to stop them. Three Norodari hulls went down in the autumn fog, and whether [[affiliation-bondsyndcts|the Bond Syndicates]] must pay for them is before the Sea-Law Hall. The answer decides how many hulls the Norodari bring to the census, and so who wins.
+If you grow up in a shipping house, its clerks teach you letters and arithmetic. Its masters teach you the sea. The pilots' guild keeps the fine points of the harbor approaches for its own pupils. Even the best master takes a pilot here.
 
-The [[lore-sealaw|Sea-Law]] is the city's law of ships and cargoes, bonds and losses, and nobody has ever written it down. A small caste of professional arbitrators keeps it by recitation and recites it at every hearing. Its verdicts bind nobody outside the city, and they are honored across half the northern shipping world anyway, because a house that defies one finds that no syndicate in Kalipsa will write its bonds again.
+Imagine you've made enough on the summer voyage to buy a share in a coaster. You get a share of the profit and pay part of the costs. In spring your house gets to count its share of the ship's tonnage in the census. The greater the tonnage, the more votes the house has on the Council.
 
-## What Gets a Newcomer into Trouble
+What if you never sail again? A sailor badly hurt at sea can count on work for life watching the quay, mending nets or counting cargo. A guild keeps money aside for its members. With neither house nor guild you can still get one meal a day at the Wayfarer's temple.
 
-- **Breaking a guest's trust.** If a house has fed you or given you a berth, a wrong you do it is judged as heavily as a wrong done to you. Foreigners are refused the harbor for life for it.
-- **Entering without a pilot.** A master who brings a hull past the Hounds without one pays the Council's fine if he lives, and the syndicates will not pay his bond if he does not.
-- **Leaving cargo in a warehouse.** Past a season the tariff is ruinous on purpose. Sell it, ship it or give it away.
-- **Invoking the Arcane Order.** The city's position is that the [[affiliation-ordoarcanis|Thordimalon]]'s authority stops at the waterline. Discreet magic is nobody's business; a mage who makes it the city's business is asked to leave.
-- **Assuming the villages are the city's.** The South Shore families hold their coves and their springs by their own custom, and they say so.
+### Two visits to the altar
 
-## People to Meet
+Before a voyage, the master and crew make an offering at the Wayfarer's altar. They give again on their return. Your family goes on the day you sail and the day you're due. In autumn the grain ships come in through fog. For a family waiting on [[place-oldmole|the Old Mole]], the harbor breakwater, your family may give its offering days before you can give yours.
 
-The Harbormaster whose term is ending, the heads of the old houses and the new, and the arbitrator neither side trusts: these are the people a party meets first in Kalipsa, and most of them want something.
+Some old families also honor the gods of the north. At sea a crew can keep the [[affiliation-thrunvald|Faith of Thrunvald]] very quietly. At a winter wedding you can sing a hymn with one side of the family and a northern drinking song with the other. Try the smoked fish with olive oil and southern spices.
 
-- [[being-hrundthrsk|Hrundselda Thraskumak]], Harbormaster of Kalipsa and head of the shipwrights' house of Thraskumak, is in the last year of her single term and must certify the census that decides who follows her.
-- [[being-knilthtvrn|Knilthorv Tvarnidrok]], head of Tvarnidrok, the oldest house on the Captains' Council, leads the old houses' party and means to be elected Harbormaster at the spring sitting.
-- [[being-kubasornrd|Kubasor Norodari]], head of the Norodari, who rose in a decade on the fur trade through Sarmelis, leads the newer houses on the Council and means to keep the old houses from the Harbormaster's chain.
-- [[being-thilmrlthm|Thilminda Ralthumak]], a master arbitrator of the Sea-Law Hall, has sat forty years at the hearings and has never been bought; both parties to the hearing on the lost Norodari hulls want her in the third chair and neither trusts her.
-- [[being-vraldkrldd|Vraldselda Kruldidrok]], syndic of the Syndicate of the Gull, writes most of the bonds on the Kalipsa Run and has refused the Norodari bonds on three hulls lost in the autumn fog.
-- [[being-knurvhnrvn|Knurvorv Hnirvendik]], Guild Master of the pilots, licenses them, keeps the pilots' boat on its station and holds that none of the three Norodari masters lost in the fog took a pilot.
-- [[being-glurvmilhvr|Glurvmil Hvurnaruk]], a licensed pilot of the lower quay, boards incoming hulls off the Hounds and brings them in under the Lantern, and has never lost a hull he took.
-- [[being-snurvdrskr|Snurvinda Druskaruk]], hereditary keeper of the Lantern of Kalipsa, has trimmed its olive-oil lamps every night for twenty years and refuses the fish oil the Council's treasurers want burned in their place.
-- [[being-hvurnvrthm|Hvurnrinna Vrathumak]], elder of Vrellnes on the South Shore, locked the village spring-house against the city's water-carts in the dry summer and has told the other villages to do the same.
-- [[being-ralthannrulth|Ralthann Rultharuk]], Kalipsa's master mason, wants the shifted block of the Old Mole wedged before another storm opens the harbor works.
-- [[being-marvindnalth|Marvinda Naltharuk]], the Thordimalon's Kalipsan factor, seeks time to copy the newly exposed carving on the Old Mole before repairs cover it.
+### Water for the dye vats
 
-## Ways In
+No river runs on the island. City roofs drain into cisterns. When the cisterns run low, city carters go over the ridge to buy water by the cask.
 
-- **The election of 640.** The party leaders of the Captains' Council hire outsiders to find leverage, votes and tonnage before the spring sitting, where Hrundselda Thraskumak's term ends and she may not stand again. The campaign frame that joins the hearing, the census and the levy.
-- **A count nobody bought.** The Harbormaster needs strangers to walk the quays beside the tally-men at the spring census and count every hull, because the competing houses dispute the count. The adventure joins the census to the pending losses.
-- **The lost hulls.** The Norodari want proof that the pilots' boat was off its station on the eastern approaches the nights their hulls went down, and a witness from Sarmelis who saw the masters leave.
-- **The locked spring.** The city's water-carters want an escort to the South Shore, where the elder of Vrellnes has barred the village spring-house, and the villages want witnesses to their claim that the springs belong to them. The adventure begins at the barred spring-house.
-- **The carved stone.** The Order's factor will pay well for copies of the face the storm uncovered on the Old Mole, taken at low water before the masons wedge the stone, and the watch does not let anyone onto the outer ledge at night. The adventure gives the party a tide in which to make its copy.
+At [Dvonvík]{.name data-type="place/settlement"} the villagers sold water this dry summer. At [Vrellnes]{.name data-type="place/settlement"} the dyers need the spring for their vats. Their elder, [[being-hvurnvrthm|Hvurnrinna Vrathumak]], locked the spring-house. The carters came home empty.
 
-:::secret {title="Scenarios that begin here"}
-Each hook above runs as a scenario:
+The city claims the springs for the whole island. The villagers claim them by the same custom that gives them their coves. They supply crews to the navy in wartime. Their fishing boats earn them no votes on the Council.
 
-- The election of 640. [[scenario-sprngsttng|The Spring Sitting of 640]]{.show}
-- A count nobody bought. [[scenario-kalipsahulls|The Third Night and the Spring Count]]{.show}
-- The lost hulls. [[scenario-kalipsahulls|The Third Night and the Spring Count]]{.show}
-- The locked spring. [[scenario-vrellnesspring|The Key Above the Dye Vats]]{.show}
-- The carved stone. [[scenario-oldmoleface|Before the Stone Is Covered]]{.show}
-  :::
-- **The Run.** A Kalipsan factor at the outer quay of Sarmelis needs a cargo of furs carried across before the crown's cutters come down the bay, and his master is in the sheriff's hall. [[place-kalipsarun|The Kalipsa Run]] describes the crossing and its hazards.
+After the autumn fishing, boat owners choose an elder. Ask the elder to settle a quarrel about nets or a place to haul up a boat. A dispute worth more than a boat goes over the ridge to court.
 
-## Where to Read Next
+## Who pays for a lost cargo?
 
-- [[place-calypsaisle|The Isle of Kalipsa]] and [[affiliation-calypsa|the city-state]] for the island, the Council, the fleet and the neighbors
-- [[lore-kalipsanclt|The Kalipsi]] for the house and the hull, the guest's rule and what a person owes
-- [[affiliation-captnscncl|The Captains' Council]] and its houses, [[affiliation-hsetvarnidrok|Tvarnidrok]], [[affiliation-hsethraskumak|Thraskumak]] and [[affiliation-hsenorodari|the Norodari]]
-- [[lore-sealaw|The Sea-Law]], [[place-sealawhall|the Sea-Law Hall]] and [[affiliation-bondsyndcts|the Bond Syndicates]] for the law and the bonds
-- [[place-kalipsarun|The Kalipsa Run]] and [[place-sarmelis|Sarmelis]] for the crossing to the mainland
-- [[skill-nordmalng|Nordmal]] and [[skill-valtarlng|Valtari]] for the speech of the old city and the market
+Suppose the master throws your grain overboard to save the ship. Under [[lore-sealaw|Sea-Law]], everyone whose property the master saved helps pay you back. The arbitrators work out how much each owes from the value saved. Even the owner of the ship pays a share.
 
-## Glossary
+You and the other party each choose one arbitrator. Those two choose a third. Anyone can listen at the hall. The arbitrators learn the rules and earlier verdicts by reciting them for seven years. Nobody may write the law down.
 
-Solden, Ardin and Ogdel are loanwords from [[lore-vylarianclt#glossary|Viléria]].
+A verdict has no legal force abroad. Defy one and no company in Kalipsa offers you another bond, the promise to pay for a loss at sea. Without a bond a house can't borrow against its ships. It may have to sell them.
+
+### Three ships short at the spring count
+
+Three ships belonging to [[affiliation-hsenorodari|Norodari]] went down in the autumn fog. [[affiliation-bondsyndcts|The Bond Syndicates]] have refused payment. A master who refuses a required pilot can cost the owners their claim. The hearing concerns what happened off the headland.
+
+Both sides want [[being-thilmrlthm|Thilminda Ralthumak]], a master arbitrator, in the third chair. A payment could help Norodari replace ships before the census. On census day the houses dress the ships with flags and the whole city walks the quays to see the count.
+
+Harbormaster [[being-hrundthrsk|Hrundselda Thraskumak]] must certify the count. Her three years are up and she can't serve the next term. [[being-knilthtvrn|Knilthorv Tvarnidrok]] wants the office for the old houses. [[being-kubasornrd|Kubasor Norodari]] needs votes to stop him.
+
+## Before You Go {#before-you-go}
+
+### At the door
+
+| Occasion        | Nordmal           | Meaning       |
+| --------------- | ----------------- | ------------- |
+| Greeting        | _Fridma tiv thuv_ | Peace to you. |
+| Host's welcome  | _Komri inn_       | Come inside.  |
+| Thanks          | _Ir threg thuv_   | Thank you.    |
+| Reply to thanks | _Miv hleva_       | With joy.     |
+| Parting         | _Gang miv fridma_ | Go in peace.  |
+
+**Address.** Give your name and the house you represent. Try "Harbormaster Hrundselda Thraskumak" for a formal introduction. See [[skill-nordmalng#naming-traditions|Nordmal names]] and the [[doc-titlelexcn|Title Lexicon]]. Say Kalipsa _kah-LEEP-sah_ and Nordmal _NOHRD-mahl_. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+
+**Bargain as hard as you like.** A bad price is your loss. Breaking a guest's trust can cost a foreigner entry to the harbor for life.
+
+**Money.** An Ogdel is a silver coin also called a Bit. Eight make one Ardin.
+
+A gold Solden is worth 160 Ardin. These are [[lore-vylrncrncy|ordinary Vilérian prices]] in silver Bits.
+
+| Goods or work          | Bits |
+| ---------------------- | ---: |
+| One day's common labor |  4–8 |
+| Meal at a common inn   |  4–8 |
+| Night at a common inn  | 8–16 |
+
+A day's wages may cover supper alone. Ask your house about a bed. On the quay the paper of the [[affiliation-danvar|Danvar]] moneylenders also passes for coin.
+
+**Magic.** The [[affiliation-ordoarcanis|Thordimalon]] has a local agent. The city treats magic as a trade and recognizes no authority of the Order here. Keep your practice discreet.
+
+## Which shore do you need?
+
+**From the mainland**, take [[place-kalipsarun|the Kalipsa Run]] from [[place-sarmelis|Sarmelis]]. Allow two days under sail. There's nowhere to land between bay and island. A coaster carries five days of bread and water.
+
+**Off the headland**, wait for the pilot before you pass [The Hounds]{.name data-type="place/feature"}, the rocks off the harbor mouth. On a clear night wait under [[place-lantrnklps|The Lantern of Kalipsa]] until morning. In fog listen for the pilots' horn even at night. The Council sets a pilot's fee and a separate fine for entering without one. Refusing a pilot can also void a bond.
+
+**At the quay**, customs officers check your cargo list and set your dues. Moving goods to another ship costs more than landing them here. Sell or move stored goods within a season to avoid a steep tariff. For shipbuilding work try the yards of [[affiliation-hsethraskumak|Thraskumak]] below the northern headland.
+
+**For the villages**, take the cart road over the ridge. Allow half a day to Dvonvík. Continue by pony or on foot along the cliff paths. Rain makes them treacherous. You can row around the headlands in a day if the wind allows. A westerly gale stops the boats.
+
+## Glossary {#glossary}
+
+A **house** takes kin and contracted members into a single business. A **factor** buys or sells on its behalf. A **bond** covers a ship or cargo against loss under agreed conditions. The **census** counts shipping tonnage for the vote.
+
+For coins see the [[lore-vylarianclt#glossary|Vilérian glossary]]. For everyday words see [[skill-nordmalng#vocabulary|Nordmal vocabulary]].
+
+## Read On {#read-on}
+
+Why can the Harbormaster serve only one term?
+: Read [[lore-calypsacivilwar|The Civil War of Kalipsa]] and compare the fortunes of [[affiliation-hsetvarnidrok|Tvarnidrok]] and [[affiliation-hsenorodari|Norodari]].
+
+Who works the approaches?
+: Meet [[being-glurvmilhvr|the pilot who boards your ship]] and [[being-snurvdrskr|the keeper who tends the light]]. See [[place-oldmole|the stonework that shelters the harbor]].
+
+Who speaks for the coves?
+: Find [[place-calypsashore#settlements|the villages]] and follow [[place-calypsashore#present|the argument over water]].
+
+**For the Game Master** · [[doc-thlgmdesk|Game Master Portal]]
 
 ## Everything in Kalipsa {#everything-in-kalipsa}
 
-The lists below are built from the notes themselves. Together they name every polity, culture, region, settlement and site of Kalipsa, and a note written later joins them without an edit to this guide.
+[polities](#kalipsa-polities) · [cultures and peoples](#kalipsa-cultures) · [regions](#kalipsa-regions) · [cities and towns](#kalipsa-towns) · [sites, features and routes](#kalipsa-sites) · [houses and associations](#kalipsa-associations) · [people](#kalipsa-people)
+
+Find the smaller communities in [[place-calypsashore#settlements|the South Shore villages]].
 
 ### Polities {#kalipsa-polities}
 
-Kalipsa is a free city-state. Its notes hold no smaller polity.
+The city-state governs the whole island.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'calypsaisle' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'calypsaisle' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -130,26 +204,31 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 held(addr) AS (
   SELECT p.address.canonical
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
     AND EXISTS (
       SELECT 1
       FROM notes l
       JOIN lands ON l.address.canonical = lands.addr
       WHERE (l.data.government IN (p.address.canonical, p.documentation)
              OR list_contains(p.data.range, l.address.canonical))
-        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+        AND l.state = 'full' AND l.documents IS NULL
+  AND NOT list_contains(coalesce(l.tags, []), 'gm')
     )
     AND NOT EXISTS (
       SELECT 1
       FROM notes o
       WHERE list_contains(p.data.range, o.address.canonical)
+      AND o.state = 'full' AND o.documents IS NULL
+  AND NOT list_contains(coalesce(o.tags, []), 'gm')
         AND o.address.canonical NOT IN (SELECT addr FROM lands)
     )
 ),
@@ -164,7 +243,8 @@ tiered AS (
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT 'The free city-state' AS _section,
        slug AS _ref,
@@ -177,18 +257,18 @@ ORDER BY tier, psort COLLATE NOACCENT.NOCASE
 
 ### Cultures and peoples {#kalipsa-cultures}
 
-Each culture listed here has its own note, with its customs and names.
-
 ```sql
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'calypsaisle' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'calypsaisle' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -197,26 +277,31 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 held(addr) AS (
   SELECT p.address.canonical
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
     AND EXISTS (
       SELECT 1
       FROM notes l
       JOIN lands ON l.address.canonical = lands.addr
       WHERE (l.data.government IN (p.address.canonical, p.documentation)
              OR list_contains(p.data.range, l.address.canonical))
-        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+        AND l.state = 'full' AND l.documents IS NULL
+  AND NOT list_contains(coalesce(l.tags, []), 'gm')
     )
     AND NOT EXISTS (
       SELECT 1
       FROM notes o
       WHERE list_contains(p.data.range, o.address.canonical)
+      AND o.state = 'full' AND o.documents IS NULL
+  AND NOT list_contains(coalesce(o.tags, []), 'gm')
         AND o.address.canonical NOT IN (SELECT addr FROM lands)
     )
 ),
@@ -229,17 +314,22 @@ SELECT k.address.slug AS _ref,
 FROM notes k
 WHERE k.type = 'lore'
   AND k.subType = 'culture'
+  AND k.state = 'full' AND k.documents IS NULL
   AND NOT list_contains(coalesce(k.tags, []), 'gm')
   AND k.address.canonical IN (
     SELECT x.data.culture
     FROM notes x
     JOIN lands ON x.address.canonical = lands.addr
     WHERE x.data.culture IS NOT NULL
+      AND x.state = 'full' AND x.documents IS NULL
+  AND NOT list_contains(coalesce(x.tags, []), 'gm')
     UNION
     SELECT y.data.culture
     FROM notes y
     JOIN inland ON y.address.canonical = inland.addr
     WHERE y.data.culture IS NOT NULL
+      AND y.state = 'full' AND y.documents IS NULL
+  AND NOT list_contains(coalesce(y.tags, []), 'gm')
   )
 ORDER BY k.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -252,12 +342,14 @@ Each region is listed under the polity that governs it.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'calypsaisle' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'calypsaisle' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -266,7 +358,8 @@ lands(addr) AS (
 grp(addr, label) AS (
   SELECT p.address.canonical, p.name.full
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -275,8 +368,11 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL
+  AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'calypsaisle'
+  AND r.state = 'full' AND r.documents IS NULL
   AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -289,12 +385,14 @@ Each settlement is listed under the polity that governs it, largest first. The W
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'calypsaisle' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'calypsaisle' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -303,7 +401,8 @@ lands(addr) AS (
 grp(addr, label) AS (
   SELECT p.address.canonical, p.name.full
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL
+  AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -313,13 +412,17 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
             ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL
+  AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL
+  AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND (r.subType = 'district' OR (r.subType = 'settlement' AND r.data.type IN ('metropolis', 'city', 'town')))
+  AND r.state = 'full' AND r.documents IS NULL
   AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -332,12 +435,14 @@ Ruins, landmarks, natural features, buildings and routes of the land, by kind.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL
+  AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'calypsaisle' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'calypsaisle' AND r.state = 'full' AND r.documents IS NULL
+  AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -348,12 +453,40 @@ SELECT r.address.slug AS _ref,
        r.subType AS "Kind",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL
+  AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 WHERE r.type = 'place'
   AND r.subType IN ('site', 'feature', 'structure', 'route')
+  AND r.state = 'full' AND r.documents IS NULL
   AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Houses and associations {#kalipsa-associations}
+
+```sql
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Group", n.subType AS "Kind"
+FROM notes n
+WHERE n.type = 'affiliation' AND n.subType <> 'polity'
+  AND n.data.culture = 'thalorna-note-lore-kalipsanclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.subType, n.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### People {#kalipsa-people}
+
+```sql
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Person", n.data.occupation AS "Occupation"
+FROM notes n
+WHERE n.type = 'being' AND n.subType IN ('npc', 'character')
+  AND n.data.culture = 'thalorna-note-lore-kalipsanclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
 ```
