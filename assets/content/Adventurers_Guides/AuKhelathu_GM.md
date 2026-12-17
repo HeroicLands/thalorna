@@ -1,11 +1,11 @@
 ---
 shortcode: khelathugm
-name: { full: Au'Khelathu (GM), en: [Au'Khelathu Game Master's Companion] }
+name: {full: Au'Khelathu (GM), en: [Au'Khelathu Game Master's Companion]}
 type: doc
 subType: settingguide
 description: Run a first session on the Zumelesh, follow the grain through the empire's accounts, and choose adventures and encounters for the river, the marches and the burial grounds.
 tags: [gm]
-data: { packFolder: adventurersguides, culture: khelathiclt }
+data: {packFolder: adventurersguides, culture: khelathiclt}
 ---
 
 **[[doc-khelathuadvguide|What your players see]]** opens at a boatman's bedside. Share it with [[doc-khelathichargen|Creating a Khelathi Character]]. Ask each player who helped them learn their trade. Ask which of those people could get them out of bed before dawn.
@@ -152,7 +152,7 @@ Roll a d6 when the party puts in, takes on cargo or meets another craft in a nar
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1   | A funeral barge needs the channel. Its pilot asks the party to back into shallows where a loaded boat might ground. Who goes ashore with a line?                                                              |
 | 2   | A merchant offers a meal for witnessing a delivery. The first sacks are already inside. Ask exactly how much the party can swear to.                                                                          |
-| 3   | A child calls a passenger by a near name and holds out a pair of sandals. The passenger begs you to push off without them.                                                                             |
+| 3   | A child calls a passenger by a near name and holds out a pair of sandals. The passenger begs you to push off without them.                                                                                    |
 | 4   | A [[being-hppptms\|hippopotamus]] surfaces between two boats. The trailing boat is drifting closer. Cut the tow or risk hauling it clear?                                                                     |
 | 5   | A [[being-crcdl\|crocodile]] lies by the water stair. The last boat is loading from the steps. A porter offers his cart for a longer trip to the next landing.                                                |
 | 6   | In [[place-garshebztslt\|Gar-Shebazet]], reed-cutters abandon a skiff on the [[being-swmpglm\|Swampgolem]]'s stretch of marsh. Elsewhere a snag has opened the skiff's bottom. Its crew wants the tools back. |

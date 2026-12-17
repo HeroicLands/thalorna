@@ -26,7 +26,7 @@ Qadurum Basharuni is 60 years old. He has a broad face, close-cut gray hair, bro
 
 # Dossier {#dossier}
 
-Qadurum is First of the [[affiliation-gldbrdshrmn|Guild Board of Sharimun]], in the second year of his three-year term. His house cuts the largest quarry terrace above [[place-sharimun|Sharimun]]. The quarry seats vote with him, giving him reliable support within the seven-member board.
+Qadurum is First of the [[affiliation-gldbrdshrmn|Guild Board of Sharimun]], in the second year of his three-year term. His house cuts the largest quarry terrace above [[place-sharimun|Sharimun]]. The quarry seats vote with him, so he can count on them in the seven-member board.
 
 He wants the town’s quays, lodgings and workshops to profit from the Arbitrators’ sessions without a local quarrel driving merchants away. His board licenses the town’s trades, sets harbor dues and pays for the beacon. Its magistrates judge the town’s cases. The [[affiliation-cnfdrtntrzlnstts|Confederation]]’s Arbitrators across the square answer to the [[affiliation-grandcouncil|Grand Council]] alone; his seal grants him no say in their court.
 
@@ -50,7 +50,7 @@ He wants the quarry houses to keep their influence and the town’s business to 
 
 ### Strengths
 
-He can mobilize suppliers, teams and votes. He understands what a delayed cargo costs and which local office can actually remedy it.
+He can call on suppliers, work teams and votes. He understands what a delayed cargo costs and which local office can actually remedy it.
 
 ### Weaknesses
 

@@ -425,6 +425,6 @@ Creativity
 
 - **The eyrie.** It kills those who climb toward the eyrie and lets pass those who do not. A string kept to the road under the crag, with the goat left on the rock, is let through.
 - **Numbers.** Against many it stays high, strikes the weak and the separated, and leaves if the odds turn; it does not die for a meal. A party that keeps together and leaves no one at its edge gives it nothing to take, and it goes. Only in defense of the eyrie or the young does it fight until it cannot.
-- **The ground.** In the air nothing but another gryphon matches it. It lands for a foe it respects, and there it fights with both fore-talons, circling and using rock and slope, and takes to the air again when that serves it.
+- **The ground.** It lands for a foe it respects, and there it fights with both fore-talons, circling and using rock and slope, and takes to the air again when that serves it.
 - **Memory.** It remembers a face, and it holds a grudge for life and gratitude for as long. A man who wronged it is remembered for it, and so is a man who was kind to it.
   :::

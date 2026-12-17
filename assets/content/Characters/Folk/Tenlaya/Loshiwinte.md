@@ -44,7 +44,7 @@ Loshiwinte is a 55-year-old woman who stands 5'4" tall with a medium build. She 
 
 Loshiwinte, Gives Corn, is a lodge owner (_moshenka_) of [[place-kopenmokin|Flint Hill]], the northernmost village of the [[affiliation-tenlaya|Grass People]], under the bluffs whose flint is the best on the plains. The pits belong to the lodge owners, each lodge to its own stretch of the bluff, passed from mother to daughter with the lodge, and Loshiwinte's stretch is the largest. A band that wants to dig asks the lodge owner whose ground it is, pays her in meat or robes, and digs. Nobody refuses a band, and nobody digs without asking. She speaks for the pits at the autumn trading.
 
-She is a broad, cheerful woman of fifty-five who has set her own flint on the arrows of three husbands and outlived two of them, and she is said to know the worth of a flint blank by its sound when she drops it. A band that digs on her ground unasked has its blanks taken off it at the foot of the bluff, and she enjoys telling the story afterward, because it is always a young war leader in a hurry.
+She is a broad, cheerful woman of fifty-five who has set her own flint on the arrows of three husbands and outlived two of them. A band that digs on her ground unasked has its blanks taken off it at the foot of the bluff, and she enjoys telling the story afterward, because it is always a young war leader in a hurry.
 
 Flint Hill is also the last village up the river, and when the northern bands come back in autumn from trading with the [[lore-kawiskakclt|Spruce People]] beyond the aspen country, Flint Hill trades for their furs, birch-bark canoes and northern copper first, and she bargains first among the lodge owners.
 
@@ -64,7 +64,7 @@ She wants the bluff kept with the lodges that own it, and every band asking befo
 
 ### Strengths
 
-She owns the largest stretch of the flint bluff and bargains first among the lodge owners.
+She judges a flint blank by the sound it makes when she drops it.
 
 ### Weaknesses
 

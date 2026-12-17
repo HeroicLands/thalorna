@@ -56,7 +56,7 @@ She knows what he has not admitted. Each strand buys less every year, the debts 
 
 ## Background
 
-Yaldukita was raised at the mouth of the South River, where the Northern Strand arrives each spring. He took the name when the Bear House was small among the coast's houses and has made it matter by giving feasts the Eagle House has not matched, and by selling captives to any house that can pay.
+Yaldukita was raised at the mouth of the South River, where the Northern Strand arrives each spring. He took the name when the Bear House was small among the coast's houses.
 
 His house has been rising since he took its name, and he has found that the surest way to rise is to give more than the house above him can answer.
 
@@ -73,7 +73,7 @@ He wants the first seat on the coast, and his house remembered as the one that t
 ### Strengths
 
 Feasts
-: He has given two feasts in four years that the Eagle House has not answered.
+: Each guest at his feasts receives a strand of the northern beads, in the order of seats.
 
 Canoes and captives
 : His war canoes and his beach supply him with the gifts he gives.

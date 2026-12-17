@@ -393,7 +393,7 @@ Creativity
 :::secret
 
 - **The ground.** A drake that comes down to bait on the ground is killed there. One that drops from a branch and goes straight back up with the kid is not.
-- **The trees.** On the ground it is a competent fighter and no more, and it does not stay on the ground by choice. In the trees it chooses the place and the moment, and the hunters do not go after it there.
+- **The trees.** In the trees it chooses the place and the moment, and the hunters do not go after it there.
 - **The hollow.** In winter it dens in a hollow trunk and is seldom seen. Cornered there, or wounded so that it cannot climb, it fights to the end, with the tail-spine and the hind talons as much as the jaws.
 - **Memory.** A drake hurt in a fight it could leave, leaves, and remembers who hurt it.
   :::

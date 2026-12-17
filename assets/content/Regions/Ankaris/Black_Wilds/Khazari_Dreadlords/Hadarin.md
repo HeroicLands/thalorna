@@ -37,7 +37,7 @@ The compact that joined the [[lore-flksenali|Senali]] and the [[lore-flkkhazar|K
 
 A traveler from the north gave the council a large artifact of unknown ore, which the Khazari now call _Dhamv-vulád_ and the Senali _Naldumervel_. The council kept it in its own custody. Its members spent more and more time alone with it, and their minds were warped. Then the council became undead and killed hundreds in the city, and the dead rose within moments to kill others.
 
-Hadarin was one of the twelve original elders who became Dreadlords, and one of the four who were destroyed over the millennia in untold battles. Human champions of Tantsou replaced the four. The Dreadlords were sentient, ancient and rivals of one another.
+Hadarin was one of the twelve original elders who became Dreadlords, and one of the four who were destroyed in battle over the millennia. Human champions of Tantsou replaced the four. The Dreadlords were sentient, ancient and rivals of one another.
 
 Everything Hadarin knew as a councillor passed to the Sovereign when he rose, and nothing that came after his destruction takes it back. His knowledge dated from before the Wall.
 
@@ -49,7 +49,7 @@ The black artifact, _Dhamv-vulád_, and the white artifact, _Malz-bugán_, were 
 
 ### Personality
 
-Hadarin was sentient and ancient. A risen Elder remembers having been Senali or Khazár, and whether it meant anything to him is not known.
+A risen Elder remembers having been Senali or Khazár, and whether it meant anything to him is not known.
 
 ### Motivation
 

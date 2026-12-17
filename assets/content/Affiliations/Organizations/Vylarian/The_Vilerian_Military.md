@@ -147,7 +147,7 @@ The organization runs from theater-level formations down to four-man fire teams,
 | **Masal**   | Squad / mess group                                | 8               | 2 _Kelani_                  | Masar     |
 | **Kelan**   | Fire team—the smallest tactical maneuver element  | 4               | —                           | Kelor     |
 
-Making the four-man **Kelan** the basic tactical element is a Vilérian practice that sets the imperial army apart from earlier Aureldian and pre-conquest Taruzelian forces. A Kelan can advance on its own, two men moving while two cover them, and the two teams of a _Masal_ cover each other's advance in turn. Field manuals credit the practice to a long-dead military reformer, who may be real or invented, since the manuals disagree.
+Making the four-man **Kelan** the smallest unit that fights as a body is a Vilérian practice that sets the imperial army apart from earlier Aureldian and pre-conquest Taruzelian forces. A Kelan can advance on its own, two men moving while two cover them, and the two teams of a _Masal_ cover each other's advance in turn. The drill books credit the practice to a long-dead military reformer, who may be real or invented, since the books disagree.
 
 ## The Two Tracks
 
@@ -283,7 +283,7 @@ The commission price tables below are denominated in Soldeni as the unit of acco
 | **Kamdor**       | **appointed**     | -               | -               | -              |
 | **Sodar Orzas**  | **appointed**     | -               | -               | -              |
 
-**appointed**: not for sale—appointed by Orzas\
+**appointed**: not for sale; appointed by Orzas\
 **Politically Opposed**: Commissions unavailable
 
 ### Where the Commission Payment Goes

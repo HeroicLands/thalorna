@@ -22,6 +22,6 @@ sohl:
 #   name: Veil
 ---
 
-To cast Mystic Cloak, the caster weaves a dense cocoon of psychic interference around the target, and no mental or spiritual sense can see through it. Scrying slides off it like water off oiled leather, and a probe of the target's feelings meets a blank. Even the plain sense of presence that psychically sensitive people develop—feeling that someone is nearby—finds nothing. To spiritual perception, the cloaked person is not there.
+To cast Mystic Cloak, the caster weaves a dense cocoon of unseen interference around the target, and no mental or spiritual sense can see through it. Scrying slides off it like water off oiled leather, and a probe of the target's feelings meets a blank. Even the plain sense of presence that gifted people develop (feeling that someone is nearby) finds nothing. To spiritual perception, the cloaked person is not there.
 
 The cloak covers everything the target carries and every magical effect on them, so their enchanted items and active spells are hidden from arcane scrutiny as well. Once woven it needs no concentration, but the weaving slowly unravels under the steady press of the psychic currents around it, and the caster must renew it from time to time. The cloak hides everything, and that is its chief limit: while it lasts, the cloaked person cannot receive a mental message, receive healing that works through the feelings, or share in a bond of minds.

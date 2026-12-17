@@ -7068,8 +7068,6 @@ Tantsou is built of single syllables set side by side. Each syllable is short an
 
 The sound of Tantsou is sung. A syllable is an **initial** and a **final**. It opens on a consonant, rests on an open vowel, a vowel pair or a vowel after a gliding _w_ or _y_, and may close on a soft _-n_ or _-ng_. No hard stop ends a syllable, so speech runs on in a flowing line.
 
-Its words are written in the setting's one guide; see [[doc-prnncthlrn|Pronouncing Thalorna]].
-
 Speakers lift and lower their voices as they sing a line, but the roman writes no tone, and saying every syllable on a level voice, with only its stress, is correct.
 
 ---
@@ -7330,7 +7328,7 @@ Tantsou employs a **logographic writing system** in which each character represe
 
 **Cursive Script ([[skill-tengchouscript|Dou Chou]], "the Record of the Road"):** A more rapid, connected hand used for administrative and mercantile purposes. Simplified character forms reduce the stroke count while preserving legibility for trained scribes.
 
-**Literacy:** True literacy—the ability to read and compose continuous text—is confined to the nobility (30-50%), the priesthood, the imperial bureaucracy, and professional scribes. Formal education in classical characters requires 10-15 years of study. Even in major urban centers, most merchants and guildsmen possess only functional recognition of common characters—enough for trade marks, numerals, and familiar signs—and rely on scribes for contracts and correspondence. The vast majority of the population is non-literate.
+**Literacy:** True literacy, the ability to read and compose continuous text, is confined to the nobility (30-50%), the priesthood, the imperial bureaucracy, and professional scribes. Formal education in classical characters requires 10-15 years of study. Even in major urban centers, most merchants and guildsmen possess only functional recognition of common characters (enough for trade marks, numerals, and familiar signs) and rely on scribes for contracts and correspondence. The vast majority of the population is non-literate.
 
 ## Historical Development
 
@@ -7340,7 +7338,7 @@ Tantsou is a language isolate with no widely-accepted external relatives. Older 
 
 **Literary Standardization (~1,200 years ago):** A major literary standardization fixed the characters and their meanings in the _[Dau Chou]{.name data-type="lore"}_ ("Great Record"). This standardization has held; scholars can read texts 2,000 years old with only minor difficulty.
 
-**Modern Tantsou:** The spoken language has undergone some phonological change—a drifting melody, minor vowel shifts—but the conservative writing system and the prestige of a classical education have kept the language stable.
+**Modern Tantsou:** The spoken language has undergone some phonological change (a drifting melody, minor vowel shifts) but the conservative writing system and the prestige of a classical education have kept the language stable.
 
 ## Regional Dialects
 
@@ -7356,7 +7354,7 @@ Tantsou is a language isolate with no widely-accepted external relatives. Older 
 
 Before a name is bestowed, a scholar or priest often consults the astrological and classical texts, for a naming is an important occasion. Tantsou names are meant to bring good fortune by invoking favorable qualities, celestial principles or virtuous ancestors.
 
-Names follow a **family-name-first pattern**. The family name (_zhau_) precedes the given name, creating names of two to four compound elements. Given names are constructed from the vocabulary through compounding—a name like _Tuija_ ("Iron Blade") or _Lwoleng_ ("Lotus-Dawn") is simultaneously a name and a meaningful phrase. A name is written as one word.
+Names follow a **family-name-first pattern**. The family name (_zhau_) precedes the given name, creating names of two to four compound elements. Given names are constructed from the vocabulary through compounding: a name like _Tuija_ ("Iron Blade") or _Lwoleng_ ("Lotus-Dawn") is simultaneously a name and a meaningful phrase. A name is written as one word.
 
 **Male given names** often incorporate elements associated with strength, virtue, or celestial forces: _dau_ (great), _wo_ (warrior), _zho_ (dragon), _jing_ (gold), _chei_ (scholar), _rau_ (thunder).
 
@@ -7396,8 +7394,6 @@ Names follow a **family-name-first pattern**. The family name (_zhau_) precedes 
 In local tradition, the Celestial Order of [[affiliation-tantsouempr|Tantsou]] calls itself the _Tengwou Rong Lei_, the celestial court of a myriad spirits, and every piece of that name is a word a farmer uses: _teng_ is the sky over his field, _wou_ the magistrate's hall, _rong_ the count past counting, lei the breath in his chest. Tantsou builds its names by setting such words side by side, and the empire's castes, gods, bureaus, months and generals are all made this way. This page is the word-hoard of the tongue: the words, the rules a new word is built by, and the register of every name the setting gives in Tantsou, and in the Celestial Order.
 
 A Tantsou root is a single syllable, and a compound reads modifier first: _zha_ is life and _zho_ is the dragon, so Zhazho, life-dragon, is the dragon-born caste of the Emperor's family. A name or a caste is written as one word; a title, an office or an institution is written as separate words, as in _Teng Gwi_, the celestial minister.
-
-The sound of Tantsou is sung. Every syllable opens on a consonant, rests on an open vowel, a vowel pair or a vowel after a gliding _w_ or _y_, and may close on a soft _-n_ or _-ng_; no hard stop ends a word. The roman writes no tone, and a level voice is correct.
 
 ## How to read the dictionary {#how-to-read-the-dictionary}
 

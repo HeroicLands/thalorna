@@ -451,15 +451,15 @@ Zerofon began as a soldier of the city watch of [[place-tyrellan|Tirellan]], one
 
 **The Jailer's Burden**
 
-At twenty, after a street fight in which a suspect's blade notched his ear, Zerofon left street patrol for the prisons. He went up the rock road to [Kezrora]{.name data-type="place/structure"}, the province's great prison on the crag above [[place-sanctara|Ulthora]], and the post of jailer there—the guard supervisor who runs the prison day to day—carries much authority and responsibility. In his eighteen years in the post he has been known for fairness and consistency, and for keeping order without excessive violence. He reads prisoners well: he sees the hierarchies and tensions that grow among men held together, and he handles them carefully, knowing that one mistake can bring a riot and deaths.
+At twenty, after a street fight in which a suspect's blade notched his ear, Zerofon left street patrol for the prisons. He went up the rock road to [Kezrora]{.name data-type="place/structure"}, the province's great prison on the crag above [[place-sanctara|Ulthora]], and the post of jailer there, the guard supervisor who runs the prison day to day, carries much authority and responsibility. In his eighteen years in the post he has been known for fairness and consistency, and for keeping order without excessive violence. He reads prisoners well: he sees the hierarchies and tensions that grow among men held together, and he handles them carefully, knowing that one mistake can bring a riot and deaths.
 
 **The Iron Structure**
 
-In nearly two decades Zerofon has become the ruler of Kezrora in all but name. The warden, a _kurthos_'s cousin who visits once a month, defers to his judgment on how prisoners are classed, on security and on discipline. Younger guards look to him for guidance and teaching. Even the prisoners, who hate their captors, know him for a man of rigid principle whose responses are consistent and predictable and who is never cruel on a whim. Zerofon is hard, and he is just.
+In nearly two decades Zerofon has become the ruler of Kezrora in all but name. The warden, a _kurthos_'s cousin who visits once a month, defers to his judgment on how prisoners are classed, on security and on discipline. Younger guards look to him for guidance and teaching. Even the prisoners, who hate their captors, know him for a man of rigid principle whose responses are consistent and predictable and who is never cruel on a whim.
 
-**The Approaching Obsolescence**
+**The Changing Trade**
 
-At thirty-eight winters, Zerofon sees his trade changing. The younger guards, trained in ever more elaborate methods of control and watching, treat imprisonment as a problem of arrangement more than of men. They speak of new systems, new chains and new locks that promise to spare the constant attention Zerofon has made his life's work. Nobody has said it to him, but he senses that his post may be done away with, and new devices that do more with fewer men at lower cost put in its place. The prospect does not frighten him; to him it means that the way of life he has known is coming to its end.
+At thirty-eight winters, Zerofon sees his trade changing. The younger guards, trained in ever more elaborate methods of control and watching, treat imprisonment as a matter of arranging cells and watches more than of dealing with men. They speak of new chains and new locks that promise to spare the constant attention Zerofon has made his life's work. Nobody has said it to him, but he senses that his post may be done away with and locks and chains that need fewer men put in its place. The prospect does not frighten him; to him it means that the way of life he has known is coming to its end.
 
 ## Psyche
 
@@ -469,11 +469,11 @@ Zerofon is disciplined, sparing of feeling and devoted to principle. He speaks l
 
 Zerofon believes his work matters: that keeping order, enforcing consequences and holding those judged dangerous are moral necessities. The belief carries him through the grimness of the daily work and keeps him from the cynicism common among men in his trade.
 
-He is capable of compassion, and he keeps it in check so that it does not weaken his hold on the prison. On rare occasions he grants a small mercy—slightly better treatment, or a quiet word of encouragement to a prisoner honestly trying to reform—because he holds that stripping a prisoner of all dignity serves no purpose. He grants these mercies carefully, and never in a way that could look like weakness or inconsistency.
+He is capable of compassion, and he keeps it in check so that it does not weaken his hold on the prison. On rare occasions he grants a small mercy (slightly better treatment, or a quiet word of encouragement to a prisoner honestly trying to reform) because he holds that stripping a prisoner of all dignity serves no purpose. He grants these mercies carefully, and never in a way that could look like weakness or inconsistency.
 
 ### Motivation
 
-Zerofon believes that order comes before every other good, and that his work, unpleasant as it is, keeps that order. He has taken to heart the teaching of the twelve faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] on organization and structure, and he sees himself as the servant of a cosmic law and consequence. He seeks neither glory nor advancement, only to do his duty as well and as honestly as he can. As he grows older, he knows that what he leaves behind is the consistency of his principles and the respect of the men who served under him.
+Zerofon believes that order comes before every other good, and that his work, unpleasant as it is, keeps that order. He has taken to heart the teaching of the twelve faiths of the [[affiliation-arldnpnthn|Aureldian Pantheon]] on organization and structure, and he sees himself as the servant of a cosmic law and consequence. He seeks neither glory nor advancement, only to do his duty as well and as honestly as he can.
 
 ### Strengths
 
@@ -491,8 +491,8 @@ Integrity
 
 ### Weaknesses
 
-Inflexibility
-: Zerofon's commitment to consistent application of rules sometimes prevents him from recognizing when situations call for flexibility or when circumstances have changed enough to justify different approaches.
+Rigidity
+: Zerofon applies the rules the same way every time. He sometimes fails to see that a case calls for a different answer, or that circumstances have changed enough to justify one.
 
 Emotional Distance
 : His discipline and reserve, useful in his work, keep him from growing close to anyone. He finds it hard to speak to what other people feel.

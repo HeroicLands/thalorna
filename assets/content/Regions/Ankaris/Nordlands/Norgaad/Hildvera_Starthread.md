@@ -25,7 +25,7 @@ Hildvera is spare and straight-backed, with fine-boned hands, a silver thimble o
 
 # Dossier {#dossier}
 
-Hildvera Starthread works among the craftspeople of [[place-asgarthul|Asgarthul]] whose linen-and-silk wedding gown held the light of the northern stars. She takes commissions from the jarl's hall and from visitors who come to the town for its handiwork.
+Hildvera Starthread works among the craftspeople of [[place-asgarthul|Asgarthul]] who made the jarl's linen-and-silk wedding gown. She takes commissions from the jarl's hall and from visitors who come to the town for its handiwork.
 
 She values craftsmanship above rank and says so to anyone who commissions her. The jarl's patronage keeps her frame filled, and she trains apprentices from the inland farms.
 
@@ -61,7 +61,7 @@ Her eyes are failing, and she conceals it. She is also unwilling to take a commi
 
 ### Patrons
 
-- The jarl of Asgarthul: his hall commissions the finest work and keeps her frame filled, and his pride in the gown is the reason her name is known.
+- The jarl of Asgarthul: his pride in the gown is the reason her name is known.
 
 ### Enemies
 

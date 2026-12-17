@@ -357,6 +357,6 @@ Creativity
 
 - **The line.** A shield-wall that does not break, a line of fire and deep snow under men on skis beat a pack. The archers stand in the middle of the line, not at its edge, because the first warg takes the archer.
 - **The dogs.** A pack lures the dogs out first. Dogs kept in, stock inside the palisade at dusk, two men on the gate and nobody on the forest paths alone in winter leave it little to take.
-- **The alone and the young.** A warg alone is careful and follows a man for days. A pack with young in the den fights anything to the death.
-- **Memory.** A warg lives forty years and more and remembers every man who has hurt it, by scent and by face. A pack that has been scattered gathers again by its low howl.
+- **The alone.** A warg alone is careful and follows a man for days.
+- **Gathering.** A pack that has been scattered gathers again by its low howl.
   :::

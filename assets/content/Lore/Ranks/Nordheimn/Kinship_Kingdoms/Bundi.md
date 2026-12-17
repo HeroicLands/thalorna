@@ -12,11 +12,11 @@ A bundi's odel land is his because his father's was. No jarl granted it, so no j
 
 ## What This Standing Is
 
-A bundi is a free farmer of full clan membership, holding his own odel land—land held by inheritance and not by grant. He attends the ting, speaks there in his own name, and is heard in the assembly that settles disputes and proclaims law.
+A bundi is a free farmer of full clan membership, holding his own odel land, which is land held by inheritance and not by grant. He attends the ting, speaks there in his own name, and is heard in the assembly that settles disputes and proclaims law.
 
 ## How the Law Treats a Person Here
 
-The ting's decision binds him and binds the jarl over him alike, and a jarl who ignores it has quarreled with every bundi in his province. The bundi is the polity's full member: the north counts its masters, its priests and its clan members at one level, and the bundi stands at the floor of that level on the Nordmal ladder.
+A jarl who ignores the ting's decision has quarreled with every bundi in his province. The bundi is the polity's full member: the north counts its masters, its priests and its clan members at one level, and the bundi stands at the floor of that level on the Nordmal ladder.
 
 ## Privileges
 
@@ -24,12 +24,12 @@ He bears arms, speaks at the ting in his own name, and holds his odel land by in
 
 ## Obligations
 
-He answers the muster when it is called and pays the dues his kingdom sets. Where a kingdom holds a standing watch—the rotating fort-duty of [[affiliation-kingdmtrgd|Targud]] against the [[lore-grukarfolk|Grukar]] is the worked case—the muster this rank owes is that watch.
+He answers the muster when it is called and pays the dues his kingdom sets. Where a kingdom holds a standing watch (the rotating fort-duty of [[affiliation-kingdmtrgd|Targud]] against the [[lore-grukarfolk|Grukar]] is the worked case) the muster this rank owes is that watch.
 
 ## Offices Open at This Standing
 
-A hersvald's muster, a landvordur's witness at a mark-walk, and a hirvman's oath—the last of which raises him to [[lore-hringberirnk|Hringberi]], because the ring a hirvman takes comes with the higher standing.
+A hersvald's muster, a landvordur's witness at a mark-walk, and a hirvman's oath. The last of these raises him to [[lore-hringberirnk|Hringberi]], because the ring a hirvman takes comes with the higher standing.
 
 ## Where This Standing Is Held
 
-The five kingdoms—[[affiliation-kngdmnrdhm|Kingdom of Nordheim]], [[affiliation-kingdomlgn|Kingdom of Malagna]], [[affiliation-kingdmnrgd|Kingdom of Norgaad]], [[affiliation-kingdmtrgd|Kingdom of Targud]], and [[affiliation-kngdmvthgrd|Vithgard]]—hold this standing under one Nordmal law, and the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] holds it under the same name.
+The five kingdoms, [[affiliation-kngdmnrdhm|Kingdom of Nordheim]], [[affiliation-kingdomlgn|Kingdom of Malagna]], [[affiliation-kingdmnrgd|Kingdom of Norgaad]], [[affiliation-kingdmtrgd|Kingdom of Targud]] and [[affiliation-kngdmvthgrd|Vithgard]], hold this standing under one Nordmal law, and the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] holds it under the same name.

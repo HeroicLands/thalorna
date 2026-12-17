@@ -164,4 +164,4 @@ sohl:
         defense: {block: {modifier: 0}, counterstrike: {modifier: 0}}
 ---
 
-A wide, flat blade sharpened on both edges and hilted simply for a single strong grip, the broadsword excels at the chopping cut. Its broad face sheds water and grime alike, and the heft concentrates force in the slashing stroke. Footmen prize this blade for its reliability and the way it bites through lightly armored flesh.
+A wide, flat blade sharpened on both edges and hilted simply for a single strong grip, the broadsword excels at the chopping cut. Its broad face sheds water and grime alike, and the heft concentrates force in the slashing stroke. Footmen prize the broadsword for its reliability and the way it bites through lightly armored flesh.
