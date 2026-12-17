@@ -3,26 +3,100 @@ shortcode: vylariaadvguide
 name: {full: Viléria Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A player and GM introduction to the Vilérian Empire, with Orzara, the four provinces, the legions, the Thordimalon, the citizenship, and the ways a campaign begins there.
+description: A veteran comes home to Orzara and his daughter packs to leave. Learn who can stay in the capital, what a pension buys and how to find a patron.
 tags: []
 data: {packFolder: adventurersguides, culture: vylarianclt}
 ---
 
-> The grain ship noses in to the [[place-wharvesorz|Wharves]] an hour after dawn, and [[place-orzara|Orzara City]] rises over you in tiers. Six hills of white marble, red tile and gilded bronze climb from the river, and the low sun sets the domes on the highest of them burning gold. Along the great avenue on the far slope the night's lamps still glow, cold and blue against the daylight, though no flame burns in them. The air is mild and already warm on your face. It smells of river mud and tar, of brine and gutted fish from the market sheds, of hot bread, and of the woodsmoke of a hundred thousand hearths.
+> His daughter had left him the good bed. The mattress smelled of the lavender she had packed between the blankets. In twenty years of sleeping beside other men's boots he had forgotten how much room a man could take up.
 >
-> The quay stones are wet and worn hollow by centuries of feet. Porters swarm aboard before the lines are made fast, calling the count of sacks in a quick, rhythmic chant, and handcarts rattle away over the paving toward stairs so steep they are half ladders. At the foot of the gangplank a gray-haired watchman in a scuffed leather jack, a red horsehair crest on his helmet, leans on his cudgel and looks at every face that comes down. A Taruzelian factor in saffron-and-green striped silk argues weights with a customs clerk, who answers by reading the tariff aloud from a wax tablet, clause by clause, without once raising his voice. A senator's chair goes by on the river road on the shoulders of eight bearers, its purple curtains drawn, and the crowd parts for it without being asked. Beyond it a fountain at the heart of a vast paved circle throws its water higher than your masts.
+> She was tying her shoes.
 >
-> A man of middle years steps out of the press: a long, sun-browned face, green eyes, black hair receding from his brow, a good wool mantle with wax on its cuffs. He takes in your boots, your belts and your blades, and bows to exactly the depth they deserve. "_Dela sormakanis dáemza-tor_," he says, the formal greeting of trade: the merchant grants you honor. "I am [[being-hrphsrchrns|Harfos Orkarenis]], chandler, of [[place-aelissium|Elissara]], citizen of the Empire. Whom do you serve, and whose guests are you?" He listens to your answer with his head tilted, nods as if a small sum has come out right, and only then points to six crates of beeswax candles stacked on the quay. A steward on the [[place-heightsorz|Heights]] is waiting for them, four hundred steps up, and [[affiliation-citywatchorz|the City Watch]] clears strangers from the Wharves at dusk.
+> "Where are you going?"
+>
+> "Home."
+>
+> "This is home."
+>
+> "It was when I was a girl."
+>
+> She had a room beyond the boundary now, near the workshop. There were six of them sharing it. The roof let in the rain.
+>
+> "I'm a citizen," he said. He fetched the papers from under the mattress and spread them on the table. "Your mother can live here as long as she likes."
+>
+> "I know."
+>
+> "Then stay tonight. Nobody's going to turn out a soldier's daughter."
+>
+> She looked down at the little red crest on the helmet he had brought home from his new post with the Watch.
+>
+> "Who do you think does the turning out?"
 
-The [[affiliation-vylarinmpr|Vilérian Empire]] once ruled most of [[place-midhalnrgn|Midhalión]] and now holds four provinces on a warm peninsula above the [[place-vylarianse|Vilérian Sea]]: [[affiliation-provinclys|Alessa]] around the capital, [[affiliation-provnchyln|Hilen]] that feeds it, [[affiliation-provincvld|Salkalon]] that sails for it, and [[affiliation-provncmktr|Moktur]] that guards it from the northern forests. Some 21 million people live under the Orzas, the emperor, and nearly all of them live under laws written in [[skill-vylarilng|Vilari]], judged in courts that allow appeal, and dated by a calendar that begins with the empire itself. The empire is smaller than its maps and poorer than its monuments, and it governs as though neither were true.
+_From [[doc-vylrnctznshp|Vilérian Citizenship]] and [[place-orzara|the boundary of Orzara]]._
 
-**The one thing to understand before anything else: in Viléria, the forms are the government.** A magistrate whose writ nobody fears can still convene a court that everybody attends, because attending is what is done, and a surprising amount of the empire runs on exactly that. A Vilérian settles precedence early in any encounter and is easy once it is settled. Say who you are, whom you serve, and whose guest you are before anyone has to ask, and every door in the city opens a little wider. The forms also keep the dragons off the page. The capital's commonest story puts something of theirs sealed beneath the palace, and by the one account that survives, the only trace the chancery of the [Vilérian Republic]{.name data-type="affiliation/polity"} kept of the matter was a yearly line for a thing its docket named by a number ([[lore-thebargain|The Bargain]]).
+His wife keeps citizenship for life. His daughter has it only while she depends on him. Once she's on her own, she needs a right to stay in the capital in her own name.
+
+In the [[affiliation-vylarinmpr|Vilérian Empire]] most people are residents. You can be born here, pay taxes here and spend every working day inside Orzara. **Without citizenship or a court waiver, you sleep outside the boundary.** The [[affiliation-citywatchorz|City Watch]] recruits the veterans who enforce that rule.
+
+## A Character from Here {#a-character-from-here}
+
+**On the stairs.** Your father taught you to keep accounts before you left his household. You copy letters for a senator. Would you enter his service for a room inside the boundary?
+
+**On the river.** You brought a grain ship up from the coast for a foreign merchant. You can spot a short delivery. Whose guest are you when you go ashore, and whose count do you trust?
+
+See [[lore-vylarianclt|Vilérian households and patrons]] or [[affiliation-vylrnmltry|service in the legions]]. Jump to [travel and manners](#before-you-go) or [the directory](#everything-in-vylariargn).
+
+## At a Glance {#at-a-glance}
+
+Where
+: Four provinces on a warm peninsula of [[place-midhalnrgn|Midhalión]] overlook the [[place-vylarianse|Vilérian Sea]]. Some 21 million people live in the empire.
+
+Authority
+: The Orzas (emperor), [[being-zrmlshlrkls|Zarmelas Helarkales]], rules from Orzara. The [[affiliation-seldan|Seldan]] is the Senate. The [[affiliation-verdanorzara|city courts]] register waivers.
+
+Where to start
+: [[place-wharvesorz|The Wharves]] for cargo, [[place-heightsorz|the Heights]] for wealthy patrons and [[place-warrensorz|the Warrens]] for veterans' households.
+
+Speech and year
+: The courts conduct business in [[skill-vylarilng|Vilari]]. The [[lore-commoncal|Vilérian Calendar]] counts 640 AF from the founding of the empire.
+
+## Before You Go {#before-you-go}
+
+**Greetings.** Say _Dayon nardelon_ for hello. A host says _Dayon lokandon_ to welcome you. Give thanks with _Orfenon memramen_. The reply is _Ar nezora yarezor_.
+
+**Names.** Give your name, whom you serve and whose guest you are. Say Orzara _ohr-ZAH-rah_. See [[skill-vylarilng|the language guide]], [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
+
+**At the boundary.** Use a gate-road across the [Clearance]{.name data-type="place/feature"}, the hundred feet of swept ground around the city. Cross elsewhere and the Watch can take you for a thief. Your employer can sponsor a waiver through the courts. It expires the moment your service ends.
+
+**At a patron's door.** A client calls in the morning and attends to the patron's interests. If you came with a letter of introduction, give the writer's name before asking for a favor. You can hear [[lore-morningcall|The Morning Call]], a satire on the whole business, after supper on the Heights.
+
+### What a day's pay buys {#prices}
+
+Eight silver Bits make one Ardin. Each Bit, also called an Ogdel, is a wedge cut from an Ardin. A gold Solden is worth 160 Ardin. Carry small silver to market.
+
+| Goods or work            | Bits |
+| ------------------------ | ---: |
+| Loaf of common rye bread |    2 |
+| Pint of beer             |    4 |
+| Meal at a common inn     |  4–8 |
+| One day's common labor   |  4–8 |
+| Bed at a common inn      | 8–16 |
+
+One day's wages can go on a single meal. Check where you can sleep before you spend the rest. For larger sums, moneylenders issue paper notes against the treasury. See [[lore-vylrncrncy|Vilérian currency]].
+
+## Citizen and Resident
+
+Only the nobility passes citizenship to its heirs. A commoner can earn it through military service or receive a rare grant from the Senate. A boy can take the oath at fifteen or later. After twenty years of service he leaves a citizen. A recruit who joins at fifteen leaves at thirty-five.
+
+The centuries of the northern march sing the promise on the road, in [[lore-goldbandsng|the Song of the Gold Band]]: [Twenty years under the eagle, and then the door,/.one door, and the army holds it open.]{.verse}
+
+Citizens can appeal to the imperial tribunals. They have a right to trial and protection from the lash. Veterans also receive the **dole**, a pension based on rank at discharge. The throne borrows from the great houses of [[affiliation-danvar|the Bankers' Guild]] to pay it. Even a veteran with steady work can struggle to make rent when the payment falls short.
 
 ## A Republic, an Empire, and a Long Afternoon
 
-The [Vilérian Republic]{.name data-type="affiliation/polity"} was founded around 650 BF by patrician families who overthrew the last king (see [[lore-vylarirpbl|the Establishment of the Vilérian Republic]]). It grew into the master of the Vilérian Sea, and in [[lore-helionscnq|the conquest of Helionis]], from 335 to 312 BF, it broke the most powerful mages of the west with the [Dragon Riders]{.name data-type="affiliation"}, warriors bonded to dragons whose presence makes spells misfire. The war led to the founding of the [[affiliation-ordoarcanis|Thordimalon]], the Arcane Order. The Order received its charter in 73 BF. That charter is [[lore-kandrol|the Kandrol]], the terms the surviving masters drafted and the Senate accepted. In Year 1 a _kurthos_ (senator) backed by the legions and the Order seized supreme power ([[lore-thefounding|The Founding]]), and [[lore-commoncal|the Vilérian Calendar]] of western Ankaris counts from that year. It is now 640 AF.
+Patrician families founded the [[lore-vylarirpbl|Vilérian Republic]] around 650 BF. During [[lore-helionscnq|the conquest of Helionis]] its armies rode to war with the [Dragon Riders]{.name data-type="affiliation"}. The [[affiliation-ordoarcanis|Thordimalon]], the Arcane Order, received its charter in 73 BF. In [[lore-thefounding|the founding year]] a senator seized power with the support of the legions and the Order.
 
-[[lore-empirdclne|The decline]] began about two centuries ago. The [[place-provenzrgn|Provénzia Region]] and the [[place-tarvenirgn|Tarvénia Region]] went their own ways, raiders pressed down from [[place-vrystwald|Vristwald]], and twelve years ago [[affiliation-cnfdrtntrzlnstts|Taruzel]], the richest eastern province, won its independence when the [[affiliation-empireakhlth|Empire of Au'Khelathu]] quietly paid for the rebellion and a Vilérian squadron was destroyed at [[place-tamzirshoals|Tamzir Shoals]]. The defeat festers in the [[affiliation-seldan|Seldan]], the Senate, and the officer corps. The Senate still lists the lost provinces among its territories.
+The Senate still lists lost territories among the provinces. Twelve years ago [[affiliation-cnfdrtntrzlnstts|Taruzel]] won independence after the defeat of an imperial squadron at [[place-tamzirshoals|the Tamzir Shoals]]. The merchants of [[place-helionis|Helionis]] have good reason to know which ports honor whose paper.
 
 ## Who Holds Power
 
@@ -32,43 +106,21 @@ The old offices are still filled. A _tavos_ (consul) presides over the year. A _
 
 In the capital, the inspectors of the [[affiliation-aediles|Pelthralon]] can shutter a shop, fine its keeper, or order a building pulled down, and bribing them is one of the city's oldest industries. Below the Senate the daily state runs through the [[affiliation-imprlscrblgld|Imperial Scribal Guild]], the tax courts of [[affiliation-tolvan|the Tolvan]] and the treasury of [[affiliation-tarmex|the Tarmeks Orzan]]. The capital beyond the Inner Wall answers to the five _veramusoi_ (curators of the city) of the [[affiliation-verdanorzara|Verdan Orzara]]. The guilds answer to [[affiliation-tevran|the Tevran Maldor]].
 
-## Citizen and Resident
-
-The deepest line in Vilérian society is not between rich and poor but between citizen and resident. Most people under the empire are residents, born to it and taxed by it with no share in it. A veteran-citizen draws the dole, a pension in coin graded by the rank he left the legion with. Citizens have the right to live inside the capital's boundary, the _thrima_. They may appeal their cases up to the imperial tribunals, and they may expect a trial and a clean death, never the lash.
-
-Only nobles pass citizenship to their heirs. Commoners earn it through the legions or, rarely, receive it from the Senate. A boy takes the legion's oath no earlier than his fifteenth birthday and serves twenty years, and if he lives he walks out a citizen at thirty-five. The centuries of the northern march sing the promise on the road, in [[lore-goldbandsng|the Song of the Gold Band]]: [Twenty years under the eagle, and then the door,/.one door, and the army holds it open.]{.verse} A veteran's wife keeps citizenship for life. His children have honorary citizenship while they depend on him. His sons need legion service or a Senate grant to become citizens in their own right.
-
-So the citizen body of Orzara is an old soldiers' city, and the [[affiliation-citywatchorz|City Watch]] that polices it is drawn from veteran-citizens.
-
-> On the Heights the last light goes red behind the hills. The steward of the house counts the candle crates twice, then writes your names onto a waiver in a small, square hand, presses his master's seal into the wax beside them, and dates it. He does not hand it to you. He folds it into his own sleeve, and tells you to be at the kitchen door at first light.
-
-A resident who wants to sleep inside the capital needs a waiver from the courts, almost always as the servant of someone who matters, and it ends when the service ends. That is why most of the city's working people live beyond the [Clearance]{.name data-type="place/feature"}, the swept strip a hundred feet wide that rings Orzara where a wall would stand. The dole is also the throne's great fear. Living inside the bounds is so dear that virtually every citizen needs it, the throne pays for it by borrowing from the great houses of [[affiliation-danvar|the Danvar]], and nothing is put by. As the treasury thins, arrears and short payments creep into the pension, and a missed dole is the spark every prudent Orzas dreads. [[doc-vylrnctznshp|Vilérian Citizenship]] sets out the whole bargain.
-
 ## The Legions
 
-Every Vilérian schoolchild learns the four words that open the military manual: _Zel orkaima thalentor uthrime_, "beneath the eagle stand the borders." Each legion carries an orkaima, a gilt eagle on a pole, and a legion that loses it is disbanded.
+Each legion carries an orkaima, a gilded eagle on a pole. A legion that loses its eagle faces disbandment. Two routes lead to promotion. Nobles buy commissions. Commoners earn rank through service. The two routes meet at the _Vallar_, a commoner promoted to officer for distinguished service.
 
-What a newcomer has to grasp about the [[affiliation-vylrnmltry|legions]] is that each one holds two armies in one mess hall. The noble track buys its commissions, from _Kadel_ at fifteen to _Vandraks_ in command, at prices set by the family's estate: _ethlen_ (Gilded), _ankren_ (Silver), _thurden_ (Bronze), or _pelerenos_ (Elevated). The commoner track earns every rank from _Yunar_ to _Hundar Maldor_, and no coin changes hands at any promotion. The two meet at a single rank, the _Vallar_, a commoner raised to officer for distinguished service perhaps twice in a decade. An eighteen-year-old _Lusel_ outranks a fifty-year-old _Hundar Maldor_ on paper, and every unwritten rule of the army says he takes the _Hundar Maldor_'s counsel. A _Lusel_ who ignores it and gets his men cut up is quietly sent home.
-
-The reform after the Taruzelian war, an examination set by the _Dukran_ and a panel of generals, tightened only the commoner's road into the officer ranks, and the senior centurions count it an insult. Mercenaries, often Tarvenan or Nordmen, fill gaps in the line, and the loyalty of the auxiliaries has been a live question since Taruzelian units defected.
-
-:::secret {title="The two tracks"}
-**For the GM:** The gap between the tracks is the best tension in the empire: a noble who needs a centurion's counsel and cannot be seen to take it, or a _Hundar Maldor_ failed by an examination rigged against him. Hooks built on it, among them a rigged examination, a bought commission and a lost orkaima that may have been found, are set out in [[affiliation-vylrnmltry|The Vilérian Military]].
-:::
+An eighteen-year-old noble officer outranks a fifty-year-old senior centurion. The young officer is still expected to take the centurion's advice. Since the Taruzelian war only commoners face an extra examination on the way to a commission. The senior centurions regard it as an insult.
 
 ## The Thordimalon
 
-Magic in Viléria belongs to the state. Under the Kandrol only members of the Order may practice, research, or teach arcane lore, and every child who shows talent must be reported and enrolled. A practitioner outside it is a rogue mage, hunted by [[affiliation-sekran|The Arcane Inquisition]] (the Sekran), the Order's enforcement arm, whose sekeroi (inquirers) prefer recruitment, then confiscation, then restriction, then prison, and kill only at the end of that list. Ordinary Vilérians regard the Order as one more arm of government; provincials find that unnerving.
+Under [[lore-kandrol|the Kandrol]], the Order's charter, only members may practice, research or teach arcane lore. A child with talent must be reported and enrolled. A student may never teach even a sister a single trick. [[affiliation-sekran|The Arcane Inquisition]] pursues unlicensed practitioners and tries recruitment first.
 
-The ranks run from _kosthemos_, a newly inducted child, through _galethos_ (student) and _therman_ (adept) to marendos (master), the governing rank. Above them the _holmarendoi_ (prelates) sit on the [Verdan Maldor]{.name data-type="affiliation/governmental"}, and the _zetmarendos_ (archmaster) presides for life. Two rules bind every member: draw no attention to the Order, and never teach magic to an outsider, not even a single trick to a sister. Its chapter houses wear the seal of the [[affiliation-panepistmm|Epistémion]] and teach law and mathematics to the children of the gentry. Most Vilérians never see a spell cast. The capital is the exception: glow-lamps light the great avenues, and in [[place-palvar|Palvar]], the Grand Palace, the clockwork legionaries and gilded provinces of the [[place-magngndorery|Grand Orrery]] parade past the throne at the great hours for every ambassador to see.
+The chapter houses teach law and mathematics under the seal of the [[affiliation-panepistmm|Epistémion]]. In Orzara look for glow-lamps along the avenues. At [[place-palvar|the Grand Palace]] the [[place-magngndorery|Grand Orrery]] parades clockwork legionaries past the throne.
 
 Two silences sit at the root of the Order, and scholars who pursue either are discouraged. In 75 BF an unchanneled release killed most of the Republic's arcanists, gathered with their books in the Alessan country to be registered ([[lore-recensio|the Therona of Alessa]]). The land is fenced at the Order's charge to this day. Around 45 BF the Dragon Riders were disbanded and the [[place-eyriearvel|Eyrie of the Dragon Riders]], under the palace hill, was sealed. The reason given is that the dragons made the Order's work impossible. The Helionite academies hold that there were never any dragons, and the [[lore-aelendnppl|Áelendan peoples]] hold that the mounts were drakes.
 
-The dragons were real, and the Republic owes them a debt. In 330 BF it took the workshop of a mage-warlord from [[place-theradon2|Theradon]] and found the souls of dead dragons bound in lead-sealed jars ([[lore-dragondead|The Dragon Dead at Theradon]]). The Republic offered to return the souls if the dragons fought its war. The two sides renewed the lease each year, and at each renewal the Republic released a share of the souls bound in the jars. It kept the remaining souls in their jars. No one wrote down the terms ([[lore-thebargain|The Bargain]]). Each year a magistrate approved money to keep the jars. The entry identified them only by a number. Around 45 BF the Republic refused to renew the lease or release the remaining souls. The killing of the dragons followed ([[lore-ridersdisb|The Lease Refused]]). The yearly entries proved the Republic owed the dragons their dead, so the Republic suppressed those records. It still holds the jars.
-
-:::secret {title="The dragons"}
-**For the GM:** After the release at Alessa, [[affiliation-kandral|the Arcane Magistracy]] (the Kandral) counted its holdings again. Some were missing. The Sekran's first assignment remains open. It must find out what happened at Alessa and who was responsible.
-:::
+The account in [[lore-thebargain|The Bargain]] says the Republic offered to free the souls of dead dragons bound in jars at [[lore-dragondead|Theradon]]. In exchange the dragons fought its war. Each year the Republic freed a share of the souls until it [[lore-ridersdisb|refused to renew the agreement]]. The remaining souls are still sealed in the jars. In Orzara people say the jars lie beneath the palace.
 
 ## The Gods and the Cult
 
@@ -92,27 +144,6 @@ Choose [[affiliation-provnchyln|Hilen]] for land and the people who own it. Its 
 
 West of the provinces the [[place-kervaron|Kervaron Spine]] rises, which the Senate lists as imperial territory and the Áelendan hold as the sacred dwelling of [[affiliation-firstgods|the First Gods]]. Merchants crossing its passes pay the clans an informal passage-gift, and nobody calls it a toll. To the north lies the [[affiliation-hlykngdmnrtm|Holy Kingdom of Nartun]], Vilari-speaking and independent, whose people practice the Aureldian faiths with an intensity that makes Vilérian priests uncomfortable.
 
-```sql
-SELECT address.slug AS _ref,
-       name.full AS "Settlement",
-       data.population.apparent AS "People"
-FROM notes
-WHERE type = 'place'
-  AND subType = 'settlement'
-  AND data.culture = 'thalorna-note-lore-vylarianclt'
-  AND data.population.apparent >= 9000
-  AND NOT list_contains(coalesce(tags, []), 'gm')
-ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
-```
-
-## Money and the Law
-
-The [[lore-vylrncrncy|Vilérian currency]] is the standard coinage of western Ankaris. The Solden is a thick gold coin worth 160 silver Ardini, rare enough that pulling one out at a market stall is the financial equivalent of drawing a sword. The Ardin is what the city runs on: one buys four loaves of common bread. The Ogdel, called the Bit, is a wedge of silver cut from an Ardin along the eight lines struck into its back, and it buys a loaf, a pint, or a porter's tip. Large sums move in scrip, paper notes issued by the moneylenders against the treasury.
-
-The law is the empire's one unambiguous gift to the world: codified, written, and appealable. A Vilérian's first instinct in a dispute is to reach for a legal remedy where any other people on the continent would reach for a knife or a kinsman. He is often disappointed, and he tries anyway.
-
-Several things get a newcomer into trouble. Remarking on the decay is a real discourtesy, true or not; Vilérians are far more caustic about it among themselves than a foreigner would dare to be. Crossing the Clearance anywhere but at a gate-road gets you taken for a thief. A foreigner who will not be placed makes his hosts uneasy, and is still owed his welcome, by the rule every student of law learns from [[lore-firewords|the Words Kept from the Fire]]: "A stranger who will not be placed is placed at the bottom, and owed everything." Patronage runs private life as thoroughly as law runs public life: a client attends his patron in the morning and carries his interests, and the obligation binds in practice if not in court.
-
 ## What the City Recites
 
 A newcomer hears lines from these at the patron's door, in court and on the march:
@@ -135,59 +166,19 @@ The banker is [[being-amrzvlds|Amarza Veldis]], whose house holds more of the th
 
 On the road a party meets [[being-phltsklfts|Filezos Klethes]], who buys strangers' suppers at the Two Seals in Alessar. In Nartun the king is [[being-klvrsdrns|Kelvaras Daronis]]. The Holy Mother who anointed him is [[being-ilvnssrkls|Ilvenas Sarkelis]].
 
-A scribe of the Imperial Scribal Guild, a herald who knows every genealogy in the Senate, and a jailer in a frontier fortress have their own reasons to need a party. These Vilérians offer places to begin:
+## Glossary {#glossary}
 
-```sql
-SELECT address.slug AS _ref,
-       name.full AS "Person",
-       data.occupation AS "Occupation"
-FROM notes
-WHERE type = 'being'
-  AND data.culture = 'thalorna-note-lore-vylarianclt'
-  AND subType IN ('npc', 'character')
-  AND state = 'full'
-  AND NOT list_contains(coalesce(tags, []), 'gm')
-ORDER BY name.full COLLATE NOCASE
+The **thrima** is the sacred boundary of the capital. A **waiver** is permission to live inside it while you serve a sponsor.
+
+```sql {layout=glossary section-level=3}
+SELECT * FROM terms WHERE owner = 'thalorna-note-lore-vylarianclt' AND common
 ```
 
-## Ways In
+See the [[lore-vylarianclt#glossary|cultural glossary]] and the [[skill-vylarilng#dictionary|language dictionary]].
 
-Six kinds of party find work in the empire, and each carries a grievance the capital shares.
+## Read On {#read-on}
 
-| Party concept                       | What binds it to the present                                   |
-| ----------------------------------- | -------------------------------------------------------------- |
-| Discharged veterans                 | Pensions the pay-halls cannot meet in full                     |
-| Grain-convoy guards                 | A river that runs low while the city's bread runs thin         |
-| Retainers of a house in debt        | An old ruler, no adopted heir and lenders at the door          |
-| Provincial envoys                   | Provinces that answer the capital slowly                       |
-| Hired escorts of a claimant         | A Guard whose donative every claimant must find the silver for |
-| Agents of a Salkalon shipping house | Trade across the strait with the empire's old province         |
-
-A party can arrive by sea at Delalara, by grain ship up the Vilaris, over the Kervaron passes, or down the old paved roads from provinces the empire no longer holds. A Vilérian character might be a veteran newly discharged a citizen, a _Lusel_ whose family bought a commission he never wanted, a _therman_ of the Order sent to a provincial chapter, a scribe whose fine hand has drawn the wrong patron, or a resident whose waiver ends with a master's death. At the first gate, court, or dinner, three questions place a character in the empire: **Are you a citizen? Whom do you serve? Whose guest are you?**
-
-Campaigns start well from the forms. A patron needs a client to stand beside him in court. A household's waiver is about to lapse, and its servants must find a new master or leave the city. A child in a market town has shown talent nobody reported. A _Hundar Maldor_ wants proof that his examination was rigged. A grain convoy is late and the Circles are turning ugly.
-
-:::secret {title="What tests the forms"}
-**For the GM:** A forged waiver, a commission bought with worthless scrip, a pension paid short, or an unregistered mage in a _kurthos_'s household each tests whether the forms still hold, and each draws the Watch, the Sekran, or the Senate's lobbies into the answer.
-:::
-
-:::secret {title="How the ways in fit together"}
-**For the GM:** These ways in are written as scenarios. [[scenario-qrtrdyoldrgn|The Quarter Day of an Old Reign]]{.show} is the campaign frame for a season in Orzara, and it gathers the capital's three: [[scenario-sndbnthcrst|The Sand Beneath the Crust]]{.show} for the late grain convoy and the granaries, [[scenario-hlfwrdshrt|Half a Ward Short]]{.show} for a pension paid short on the Circles, and [[scenario-prmsndcoin|The Promise and the Coin]]{.show} for the Guard's donative. Each province and the holy kingdom has its own: [[scenario-rdtsrks|The Road to Soraks]]{.show} in Alessa, [[scenario-rtbfrwddng|The Rite Before the Wedding]]{.show} in Hilen, [[scenario-lttrnbdypnd|The Letter Nobody Opened]]{.show} in Moktur, [[scenario-hllsndrfrtrs|The Hulls Under the Fortress]]{.show} from Salkalon across the strait, and [[scenario-bxsldkngsrng|A Box Sealed with the King's Ring]]{.show} in Nartun.
-
-| Party concept                       | Where it starts                                                                                                          |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| Discharged veterans                 | [[scenario-hlfwrdshrt\|Half a Ward Short]]{.show}                                                                        |
-| Grain-convoy guards                 | [[scenario-sndbnthcrst\|The Sand Beneath the Crust]]{.show}                                                              |
-| Retainers of a house in debt        | [[scenario-qrtrdyoldrgn\|The Quarter Day of an Old Reign]]{.show}                                                        |
-| Provincial envoys                   | [[scenario-rtbfrwddng\|The Rite Before the Wedding]]{.show} or [[scenario-lttrnbdypnd\|The Letter Nobody Opened]]{.show} |
-| Hired escorts of a claimant         | [[scenario-prmsndcoin\|The Promise and the Coin]]{.show}                                                                 |
-| Agents of a Salkalon shipping house | [[scenario-hllsndrfrtrs\|The Hulls Under the Fortress]]{.show}                                                           |
-
-:::
-
-## Where to Read Next
-
-Begin with a landing, a patron, and a waiver with a date on it, and follow the questions into the setting:
+Which office can answer your question?
 
 - [[affiliation-vylarinmpr|The Vilérian Empire]] for the state, its history, its provinces, and its relations
 - [[lore-hstrymdhln|The History of Viléria and Midhalión]] for the ages from the kings to the Shoals, and what each left owing
@@ -198,9 +189,11 @@ Begin with a landing, a patron, and a waiver with a date on it, and follow the q
 - [[place-vylariargn|The Viléria Region]] for the land, the roads, and the Kervaron Spine
 - [[skill-vylarilng|Vilari]], [[lore-vylrncrncy|the currency]], and [[affiliation-arldnpnthn|the Aureldian Pantheon]] for the systems a campaign touches most
 
+**For the Game Master** · [[doc-vylariagm|Viléria (GM)]]
+
 ## Everything in Viléria {#everything-in-vylariargn}
 
-The lists below are built from the notes themselves. Together they name every polity, culture, region, settlement and site of Viléria that has a note, and a note written later joins them without an edit to this guide.
+[Polities](#vylariargn-polities) · [Cultures and peoples](#vylariargn-cultures) · [Regions](#vylariargn-regions) · [Cities and towns](#vylariargn-towns) · [Villages](#vylariargn-villages) · [Sites, features and routes](#vylariargn-sites) · [Organizations and lineages](#vylariargn-groups) · [People](#vylariargn-people)
 
 ### Polities {#vylariargn-polities}
 
@@ -210,12 +203,12 @@ The empire comes first, then its provinces. The Tevran of Elissara is the guild 
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'vylariargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'vylariargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -224,26 +217,27 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 held(addr) AS (
   SELECT p.address.canonical
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
     AND EXISTS (
       SELECT 1
       FROM notes l
       JOIN lands ON l.address.canonical = lands.addr
       WHERE (l.data.government IN (p.address.canonical, p.documentation)
              OR list_contains(p.data.range, l.address.canonical))
-        AND NOT list_contains(coalesce(l.tags, []), 'gm')
+        AND l.state = 'full' AND l.documents IS NULL AND NOT list_contains(coalesce(l.tags, []), 'gm')
     )
     AND NOT EXISTS (
       SELECT 1
       FROM notes o
-      WHERE list_contains(p.data.range, o.address.canonical)
+      WHERE o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
+        AND list_contains(p.data.range, o.address.canonical)
         AND o.address.canonical NOT IN (SELECT addr FROM lands)
     )
 ),
@@ -259,13 +253,13 @@ tiered AS (
          coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
-          WHERE list_contains(p.data.parents, q.address.canonical) AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
+          WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
          CASE WHEN p.name.full LIKE '% Empire' THEN 1 WHEN p.name.full LIKE 'Province of %' THEN 2 WHEN p.name.full LIKE 'Tevran of %' THEN 3 WHEN p.name.full LIKE 'Holy Kingdom of %' THEN 4 ELSE 5 END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT CASE tier WHEN 1 THEN 'The empire' WHEN 2 THEN 'The provinces' WHEN 3 THEN 'The guild council of Elissara' WHEN 4 THEN 'The holy kingdom' WHEN 5 THEN 'Other polities' ELSE 'Other polities' END AS _section,
        slug AS _ref,
@@ -286,12 +280,12 @@ Each culture below has its own note, with its customs.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'vylariargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'vylariargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -303,12 +297,12 @@ SELECT c.address.slug AS _ref,
 FROM notes c
 WHERE c.type = 'lore'
   AND c.subType = 'culture'
-  AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
   AND c.address.canonical IN (
     SELECT x.data.culture
     FROM notes x
     JOIN lands ON x.address.canonical = lands.addr
-    WHERE x.data.culture IS NOT NULL
+    WHERE x.data.culture IS NOT NULL AND x.state = 'full' AND x.documents IS NULL AND NOT list_contains(coalesce(x.tags, []), 'gm')
   )
 ORDER BY c.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -321,12 +315,12 @@ Each region is listed under the polity that governs it.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'vylariargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'vylariargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -336,9 +330,10 @@ grp(addr, label) AS (
   SELECT p.address.canonical,
          coalesce((SELECT q.name.full FROM notes q
                    WHERE q.address.canonical = p.data.parents[1]
+                     AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')
                      AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -347,9 +342,10 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'vylariargn'
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -361,12 +357,12 @@ Each settlement is listed under the polity that governs it, largest first. The W
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'vylariargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'vylariargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -376,9 +372,10 @@ grp(addr, label) AS (
   SELECT p.address.canonical,
          coalesce((SELECT q.name.full FROM notes q
                    WHERE q.address.canonical = p.data.parents[1]
+                     AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')
                      AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -388,14 +385,15 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
             ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND (r.subType = 'district' OR (r.subType = 'settlement' AND r.data.type IN ('metropolis', 'city', 'town')))
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -407,12 +405,12 @@ Villages and hamlets are counted under their polity, and each one is named in th
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'vylariargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'vylariargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -427,11 +425,11 @@ JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
   AND g.type = 'affiliation'
   AND g.subType = 'polity'
-  AND NOT list_contains(coalesce(g.tags, []), 'gm')
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 WHERE r.type = 'place'
   AND r.subType = 'settlement'
   AND (r.data.type IS NULL OR r.data.type NOT IN ('metropolis', 'city', 'town'))
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 GROUP BY g.address.slug, g.name.full, g.nameSort
 ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -444,12 +442,12 @@ Ruins, landmarks, natural features, buildings and routes of the land, by kind.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'vylariargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'vylariargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -460,12 +458,38 @@ SELECT r.address.slug AS _ref,
        r.subType AS "Kind",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 WHERE r.type = 'place'
   AND r.subType IN ('site', 'feature', 'structure', 'route')
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Organizations and lineages {#vylariargn-groups}
+
+```sql
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Name", n.subType AS "Kind"
+FROM notes n
+WHERE n.type = 'affiliation' AND n.subType IN ('guild', 'order', 'fellowship', 'lineage')
+  AND n.data.culture = 'thalorna-note-lore-vylarianclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.subType, n.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### People {#vylariargn-people}
+
+```sql
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Person", n.data.occupation AS "Occupation"
+FROM notes n
+WHERE n.type = 'being' AND n.subType IN ('npc', 'character')
+  AND n.data.culture = 'thalorna-note-lore-vylarianclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
 ```
