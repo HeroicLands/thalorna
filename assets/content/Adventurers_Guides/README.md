@@ -246,7 +246,7 @@ Keep the authoritative `data.glossary` entries on the culture or affiliation tha
 
 Show the culture's `common: true` terms, up to a dozen, using the resolved `terms` relation where available. Select by culture membership and common status, check the owning notes and present the relevant senses once. Ranks and offices keep their descriptions on their affiliations. A common title can be marked for inclusion without duplicating the office description. For a loanword, link to its owner. If a surface cannot generate the subset, supply a concise, source-checked reading aid in the guide and report the limitation. Never create a second glossary dataset on the guide.
 
-Follow the gazetteer's spelling rules across the corpus. Set common words in roman type. Italicize other in-world words that are not names. Names and plain English terms stay in roman. Explain ordinary words such as _entry_ locally without registering them as global terms.
+Follow the gazetteer's spelling rules across the corpus. Mark every in-world word and name with its language, `[gezan]{lang="khel"}`, so the build sets it in the Rómandon face, and never italicize it: common words are marked like any other. Words of the reader's language take no mark. Explain ordinary words such as _entry_ locally without registering them as global terms.
 
 ### Queries and directories
 
