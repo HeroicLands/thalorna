@@ -120,7 +120,7 @@ Two low floods have reached the cataract country, and the garrisons have felt th
 
 Ankethet Wal'Enraku runs Zu-Zalu-Legulu by what he can field. The tribal embassies that bring tribute up the river-road are fewer, the cattle-peoples beyond the cataract press harder on the border, and the toll-house collects less than the garrison spends. He sends the capital the share of the gold that he says a dry year allows, and he decides nothing in writing. He says the border war that never quite ends is quiet, and that the quiet costs more than usual.
 
-At Qelt-Len every convoy is counted twice, once by the Steward's clerks and once by the quartermasters of the forts, and the second count is the shorter each season. Kuzlegir Azu'Qehetu sends his render north a season late and enters the shortfall as stores issued to the forts. His officers hold that a throne which cannot keep the river should keep the garrisons at the cataract fed, and he words that sentence for the capital as a request. A lost convoy leaves a fort on half rations, and the dry-season raiders on the cataract road know it.
+At Qelt-Len every convoy is counted twice, once by the Steward's clerks and once by the quartermasters of the forts, and the second count is the shorter each season. Kuzlegir Azu'Qehetu sends his render north a season late and enters the shortfall as stores issued to the forts. His officers hold that a throne which cannot keep the river should keep the garrisons at the cataract fed, and he words that sentence for the capital as a request.
 
 At Linmut, Minraqi Zu'Lemetu has known for two years that the river is short. His boatmen report the stage before any priest reads the Measure, the barges from downstream carry less, and the boats from upstream carry less ivory and gold because the southern road is thin. He sends the capital the stage and leaves out the sum.
 
@@ -182,7 +182,7 @@ At Linmut the patron is [[affiliation-wethur|the Faith of Weth'ur]], whose god k
 ## Hooks {#hooks}
 
 - **The requisition.** [[being-ankethetwalen|Ankethet Wal'Enraku]] needs Zel-Zalu's barley and Zel-Zalu needs to eat; someone must carry terms between the fortress and the town before the quarrel turns.
-- **The convoy escort.** [[being-kuzlegirazuq|Kuzlegir Azu'Qehetu]] wants the convoys on the cataract road escorted through the dry season, because one lost convoy leaves a fort on half rations.
+- **The convoy escort.** [[being-kuzlegirazuq|Kuzlegir Azu'Qehetu]] wants the convoys on the cataract road escorted through the dry season.
 - **The stage without the sum.** The capital's clerks want the toll figures of Linmut that [[being-minraqizulem|Minraqi Zu'Lemetu]] leaves out of his letters.
 - **The boatmen's word.** The southern boatmen held at Yath-Legulu, in [[being-ankethetwalen|Ankethet Wal'Enraku]]'s march, are the only people at the cataract who have seen the forest river this season, and the river-factors want what they say carried to someone in the capital.
 
