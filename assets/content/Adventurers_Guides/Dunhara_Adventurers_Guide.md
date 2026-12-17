@@ -124,7 +124,7 @@ Clerks weigh, count and seal the loads at the gate. Goods under a fire-temple's 
 
 ## Glossary {#glossary}
 
-_Shebarader_ means king. A _tagemader_ governs a town or oasis for him. The _nuzgader_ inspects the markets. The **count** after a meal of salt is the number of days of protection your host names.
+_Shebarader_ means king. A _tagemader_ governs a town or oasis for him. The _nuzgader_ inspects the markets. After you share salt, the **count** tells you how many days your host promises to protect you.
 
 ```sql {layout=glossary section-level=3}
 SELECT * FROM terms WHERE owner = 'thalorna-note-lore-dunhariclt' AND common
@@ -206,7 +206,7 @@ inland(addr) AS (
 ),
 tiered AS (
   SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
-         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         p.data.territorial_population.apparent AS people,
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
           WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,

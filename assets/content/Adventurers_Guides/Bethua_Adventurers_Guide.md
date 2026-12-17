@@ -113,7 +113,7 @@ For a question the accounts can't settle, a House may consult the oracle of [[af
 
 ## Before You Go {#before-you-go}
 
-**At the quay.** A Bethuan woman gives her House before her own name. Follow her example if you represent a House. Use the title before the name, as in "Dómissa Tázitha." Ask for the woman who can seal the bargain. If you've already settled a price with a man, take the terms to her for agreement. See the [[doc-titlelexcn|Title Lexicon]].
+**At the quay.** A Bethuan woman gives her House before her own name. Follow her example if you represent a House. Put the title before the name. "Good morning, Dómissa Tázitha. I speak for my House." Ask for the woman who can seal the bargain. If you've already settled a price with a man, take the terms to her for agreement. See the [[doc-titlelexcn|Title Lexicon]].
 
 A foreign man can make a contract in his own name here. Expect cool treatment and honor the authority of the woman across the table. A foreign woman can trade directly with her. Official representatives of Au'Khelathu receive particular courtesy regardless of sex.
 
@@ -219,7 +219,7 @@ inland(addr) AS (
 ),
 tiered AS (
   SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
-         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         p.data.territorial_population.apparent AS people,
          1 AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr

@@ -201,7 +201,7 @@ inland(addr) AS (
 ),
 tiered AS (
   SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
-         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         p.data.territorial_population.apparent AS people,
          CASE WHEN p.shortcode IN ('kngdmldrth','kingdmdnvr') THEN 1 WHEN p.shortcode IN ('repblcndrth','freeveldareth','jrldmstrmvld') THEN 2 WHEN list_contains(coalesce(p.tags, []), 'tribe') THEN 4 ELSE 3 END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr

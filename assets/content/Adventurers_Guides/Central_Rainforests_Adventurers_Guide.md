@@ -219,7 +219,7 @@ inland(addr) AS (
 ),
 tiered AS (
   SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
-         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         p.data.territorial_population.apparent AS people,
          CASE WHEN p.shortcode IN ('nclvslmrst', 'nclvtalvst') THEN 2 ELSE 1 END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
