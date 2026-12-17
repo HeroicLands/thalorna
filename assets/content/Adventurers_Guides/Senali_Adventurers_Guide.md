@@ -3,59 +3,210 @@ shortcode: senaliadvguide
 name: {full: Senali Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to the Senali—the elder people who live bound to their groves, met at the edge of their enclaves through Áelendan intermediaries, and the ways a campaign reaches them.
+description: "Life in a living grove, the cost of traveling far from its roots and the people who carry words between Senali and human neighbors."
 tags: []
 data: {packFolder: adventurersguides, culture: senaliclt}
 ---
 
-> The path you came up by is gone. You turned to look back from the last hour of the climb and saw only birch and bramble where the track had been, a root-fall across it that was not there when you passed, and you understand that the wood has been watching you since you entered it. Ahead the trees open onto a long grass slope with nowhere to hide on it, and the light under the birches moves as the branches open and close above, though no wind stirs them. The air smells of crushed fern and cold water. Your boots are soaked with dew, your breath smokes, and the only sound is a stream you cannot see and the creak of the Áelendan escort's bow case as she walks ahead of you.
+> The old singer could still tell her which way the rain had been falling.
 >
-> At the top stands a court of fitted gray stone, its joints so close that moss has not found them. It is older than the trees that have grown up around it, the work of some people before the Senali, who raise nothing in stone and let it stand. Three figures wait there. They are smaller than any of your party, the tallest of them no higher than your shoulder, slight and long in the limb, and on their wrists and throats a faint grain shows under the skin, like the grain of wood under a thin varnish. Their ears rise long and pointed through their hair, and their eyebrows grow so long that at the outer edges they fall almost like bangs, braided and bound with fine colored thread. Two are young, and one of those came down out of the birches as you climbed, hand over hand and foot over foot, and has a lidded box of dark earth at his feet with a pale root showing at its rim. The third does not step off the stone at all, and she speaks to your escort in a voice so slow and level that each word seems to wait for the next. Your escort listens with her head bowed. Then she turns, a broad woman in a cloak of undyed wool with a bone-handled knife at her belt and gray braids bound in leather, and gives you the words exactly as she received them, pitch and pause and all. "_Luuro nuuva liseriho_." Then, in plain words: starlight sings on still water. "I am [Kírnala]{.name data-type="being/npc"}, of the [Dhárgandi]{.name data-type="affiliation/polity"}—those of Dhargan. I carry." She steps aside so that you stand facing them, and waits for you to answer.
+> He sang the sound it made on the leaves above the sickbed. He sang the voice of the child who had asked him to move the bowl to catch the drops. He sang the sound of the bowl filling, a little higher with every drop, until the rain stopped.
+>
+> At the end he asked her to sing it back.
+>
+> She had come up from the valley to learn a song for her people. She had expected a long one, something about the first days of the wood. This one was shorter than the walk from her house to the ford.
+>
+> She sang it twice. The second time he closed his eyes.
+>
+> “I can carry it,” she said. “But I can't promise to keep it. I'm already older than my mother lived to be.”
+>
+> “I know,” he said. “That's why I asked you.”
 
-The [[lore-flksenali|Senali]], by their own account the eldest of the speaking peoples, came to [[place-worldthlrn|Thalorna]] from some prior realm roughly eight thousand years ago, when the humans they found here lived in bands without cities or letters. Each of them lives bound to a grove: a single web of root and fungus under an old forest, which bears them, holds them and lets them go only so far. They are smaller than humans, slight and grain-skinned, at home in the branches of their groves, and they live for thousands of years while the grove lives, and away from it too long they sicken and die. They grow what they live in, and what they make they sing. Fewer than one in ten thousand of the world's people is a Senalo, and most humans never see one. A path that leads into a grove uninvited is closed behind the traveler by the forest itself, and comes out somewhere else.
+_From [[lore-flksenali#memory|Senali memory]] and [[lore-senaliclt|the songs the Senali give]]._
 
-**The one thing to understand first: the wood is the people.** A tree felled in a grove is a wound in the Senali bound to it, and a grove cut back far enough loses its people. The Senalo you meet on a road or at a grove's edge is nearly always one of the young, because the old cannot leave the grove, and the old decide. What they decide reaches you through the people the Senali trust to carry, because the Senali do not treat with human powers directly. In [[place-elavendre|Élavendre]] the royal family and aristocracy hold the formal relation, but day to day the Senali deal with the [[lore-aelendnppl|Áelendan]], and the Áelendan carry their words exactly, adding nothing, and never claim to speak for them. A warning, a refusal, the return of something taken: all of it passes through an Áelendan who was asked to carry it.
+A Senalo can live for thousands of years and forgets nothing. Sing a memory whole and give it to someone else to hold, and you can leave it alone. Once in a while the person asked to take it is human, precisely because a human can forget.
 
-## What You Meet First
+One member of the [[lore-flksenali|Senali]] is a **Senalo**. The other half of a Senalo's life is a grove, a living web of roots and fungus under an old forest. At home you can feel where a tree is failing. Stay away too long and your own body begins to fail. **The people who know the world outside are the young. The elders who decide what to do about it can no longer travel.**
 
-Élavendre holds three enclaves. [[place-ethalosse|Ethalosse]], at the eastern edge of the [[place-alndntrblnds|Áelendan Tribal Lands]], is the smallest, about seventy Senali, and the only one placed for access: it is where the Senali do business with the world, and the one enclave a human has a realistic hope of being invited to. [[place-aelirosse|Aelirosse]], deep in [[place-silvrfrsts|the Silver Forests]], is home to about a hundred and twenty, with dwellings worked into living silver birch, and its Áelendan neighbors come and go without ceremony. [[place-serenthale|Serenthale]] faces the western sea in [[place-lirve|Lirve]], keeps to itself even from the Áelendan, and is guided to by nobody.
+## A Character from Here {#a-character-from-here}
 
-Elsewhere the welcome is thinner. On [[place-eilwith|Eilwìth]] the Senali of [[place-hallowwood|Seirasto]] tolerate embassies from [[affiliation-kingdmdnvr|Dúnavarre]], welcome Élavendre and receive the Áelendan above all; after the break they held the whole island under a Senali king, together with the [[lore-flkkhazar|Khazari]], until he was killed at [[place-threesisters|the Three Sisters]]. Enclaves are known in [[place-vrystwald|Vristwald]] too. The court of [[affiliation-tantsouempr|Tantsou]] keeps a formal contact with its enclaves that exists nowhere else.
+Choose a beginning or roll a d4. See [[lore-senaliclt|life in an enclave]] and [[lore-flksenali#the-pull|how age limits a journey]] before choosing a home.
 
-A Senalo carries a given name and a lineage name, the name of the hearth that keeps it, and is called by the whole given name always; an epithet is added after it and never replaces it. [[lore-saunari|The Oak-Warden's Sayings]], which every Oak-Pupil of Aelirosse learns, give the reason in a lover's terms: [.Call the one you love by the whole name, and let it fall in your mouth as a call does./.She hears which it is before the word is finished; the fall is so that she can.]{.verse}
+| d4  | Who relies on you?                                                                                                      | Your decision                                                                    |
+| --- | ----------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| 1   | You're a young Senalo abroad. Your hearth entrusted you with a living root and you know how to tend it.                 | Try the promising soil here or carry it farther from the road and the axe?       |
+| 2   | You're an Oak-Pupil of Aelirosse. Your teacher has shown you how to sit at a sickbed and read a dream.                  | Stay with a sick friend or go to the margin to ask a human neighbor for news?    |
+| 3   | You're an Áelendan asked to carry a refusal. You can repeat every pause. Your cousin urgently needs a different answer. | Deliver it and leave, or offer to carry a fresh request back?                    |
+| 4   | You're a visiting forester. Your patron holds a charter and trusts you to mark a safe cutting line.                     | Ask for an audience at the forest edge or urge your patron to give up the grant? |
 
-## What Gets a Stranger into Trouble
+Find [a greeting and the rules of a visit](#before-you-go), [an enclave](#where-to-go), [common words](#glossary) or [the directory](#everything-in-senali).
 
-Do not cut, burn or break so much as a limb inside a grove, and do not count on your own magic there: a working that is not the Senali's own does not start inside a grove, with no misfire and no backlash, only silence. That silence makes a grove a refuge for people fleeing the Order, and no walking dead crosses a grove's edge either. Do not ask about the Khazari. The two elder peoples parted after a Senali outlaw destroyed the Khazari hold of [[lore-khazarturn|Khazartúrn]] in 2427 BF. The one attempt to mend the break, on Eilwìth, ended when the Senali walked away from the Khazari at the Three Sisters, and they have not spoken since, except in Tantsou, where the two peoples, cut off alike from their kindred across the wider world, have a bond with each other; a scholar who presses the question meets a silence cold enough to end the conversation for good. Do not bring the [[affiliation-ordoarcanis|Thordimalon]]: it has tried to study Senalian arts and failed, and the [[affiliation-alndnwrdns|Áelendan Wardens]] who patrol the approaches turn its people back at the tree line. And do not mistake the Senali for [[lore-faecourts|the Fae Courts]]. The Senali keep ordinary ground in this world and speak of the deeper places beyond them as something they do not rule. [[lore-ellevirsa|Guest-Right]], the song sung over a guest's first night at Aelirosse, says of the fae and their deeper places: [We do not go there./.It was theirs before we came, and we have never said otherwise.]{.verse}
+## At a Glance {#at-a-glance}
 
-## Songs the Senali Give
+**People and country**
+: Fewer than one person in ten thousand worldwide is a Senalo. Enclaves lie in old forests on several continents. A grove and its people together make one enclave.
 
-A few Senali works have reached human hands, and each is a key to how the Senali think:
+**First contact**
+: In [[place-elavendre|Élavendre]] seek an [[lore-aelendnppl|Áelendan]] intermediary for [[place-ethalosse|Ethalosse]]. On [[place-eilwith|Eilwìth]] the Senali keep [[place-hallowwood|Seirasto]]. In [[affiliation-tantsouempr|Tantsou]] some serve the imperial court.
 
-- [[lore-ellevirsa|Guest-Right]] tells how the Senali came into a valley that was not theirs and left it open to the human bands, and its saying is the welcome a guest owes to whoever comes after.
-- [[lore-saunari|The Oak-Warden's Sayings]] are an Oak-Warden's counsel to the Oak-Pupil he taught, on groves, dreams, the sick and the near humans, each opening on the same question.
-- [[lore-theasking|The Asking]] is the Senali lay of the herdsman Dhargan, who sat four days at the wood's edge and asked, and it is sung to the Áelendan as the story of their own beginning.
-- [[lore-seventowers|The Seven Towers]] mourns a city of light cut into a cliff, and breaks off at the word that would name the renegade.
-- [[lore-lamenthaulonna|The Lament of Haulonna]] is sung in Seirasto whenever word comes from the north, and calls the captive dead who cannot turn to answer.
-- [[lore-gatheringend|The Gathering on the End]] is the open convocation on how the world ends, and when the court at [[place-beravel|Péravel]] asked for its answer in one word, the reply was that it had not agreed.
+**Authority**
+: The hearths choose a keeper by every voice. Lords earn their standing by deeds. The elders gather at the heart of the wood. No one speaks for every grove.
 
-A Senalo forgets nothing, and the songs are how they bear it: a memory sung whole and given to a second mouth can be set down. Now and then a Senalo asks a human to keep a memory, because a human can forget.
+**Work**
+: Tend the water and trees, repair storm damage, guide the paths, nurse the sick and carry living roots to new ground. Some groves trade and teach. Others turn every visitor away.
 
-## Ways In
+**Speech and belief**
+: [[skill-senalilng|Senali]]. Song, craft and magic all belong to what the Senali call [[lore-flksenali#the-numinous|the numinous]], the living whole they sense through the grove.
 
-An Arcane Order chapterhouse in [[place-beravel|Péravel]] holds an object taken from a grove, and an Áelendan elder has been asked to carry its return. A warning comes down from Ethalosse about a disturbed site, and the party is the nearest help the elder can find. A bard of [[affiliation-bardicolgs|the Bardic Colleges]] wants to know why [[lore-seventowers|The Seven Towers]] breaks off where it does. In the deep interior of [[affiliation-kngdmnrdhm|Nordheim]], the destroyed enclave of [[place-haulonna|Haulonna]] still holds its people's spirits captive, and the Senali have not forgotten it.
+**Time**
+: [[lore-commoncal|640 AF]]. By their own account the Senali came to [[place-worldthlrn|Thalorna]] from another realm some eight thousand years ago. They found humans here already.
 
-A young Senalo needs a cutting carried to new ground before it dies in its box, and the road runs through country where a Senalo is distrusted. A Senalo has stayed abroad too long and is sickening in an inn far from the grove, and someone has to carry the Senalo home before the sickness passes the point where the grove can heal it. A lord's charter to fell a stretch of old forest reaches the party's patron, and nobody at court has said aloud whose lives it ends. Above all, a grove the Senali left stands somewhere near, still keeping out the dead and fading year by year; a village has sheltered in it for generations, the edge is creeping inward, and every faction in the district has a use for what is left.
+## Growing a home
 
-## Where to Read Next
+A Senalo stands about three and a half to four and a half feet tall. The long fingers and grasping toes make the branches as useful as any path. On the ground you walk upright. In the trees you go on all fours. Look at the wrist or the throat and you can see the grain of the grove under the skin.
 
-- [[lore-flksenali|The Senali]] for their nature, their groves, their history and their dealings with humanity
-- [[place-ethalosse|Ethalosse]], [[place-aelirosse|Aelirosse]] and [[place-serenthale|Serenthale]] for the enclaves of Élavendre
-- [[lore-aelendnppl|The Áelendan]] for the people who carry
-- [[lore-seventowers|The Seven Towers]] for a song the Senali gave
-- [[skill-senalilng|The Senali language]] and [[skill-senalilng#lexicon|its lexicon]] for names and words
-- [[lore-longnhrtnc|The Long Inheritance]] for what humanity learned by watching them
+You can wait a century for a living tree to take the shape of a hall. It takes centuries for the forest to grow new ground. Only there can a child be born. The child takes the name of a hearth, the lineage that will keep it. Losing ground can cost a whole generation its children.
 
-## Glossary
+An Oak-Pupil at [[place-aelirosse|Aelirosse]] learns to notice where the water runs short and to sit beside a sick person without filling the silence. The same teacher can help you read a dream. An elder at home knows the state of the forest all at once. A day's walk away, that knowledge has already begun to fade.
 
-Tradition Keeper is a term from [[lore-elavendriclt#glossary|Élavendre]].
+People who share a wood share pleasures as well as work. At Aelirosse the Áelendan come to some Senali observances and the Senali to theirs. A long friendship can grow into fosterage or marriage. Humans and Senali cannot have children together. In Tantsou a new colleague's first evening on the imperial roll is the occasion for a funny story, [[lore-longroad|The Long Road]].
+
+At death the hearth lays the body in the earth and plants a tree over it. If a friend dies abroad, bring the body home if you can. For those still living, even love of a place or a person abroad has a cost in years.
+
+### How far can you go?
+
+| Age                     | Time away                                                   |
+| ----------------------- | ----------------------------------------------------------- |
+| First few centuries     | Years at a stretch, with periods at home to recover         |
+| About a thousand years  | A season at most                                            |
+| Past about two thousand | The grove's edge. Even a few days beyond it bring sickness. |
+| The oldest              | They stay inside the wood, away even from the edge.         |
+
+A traveler carries a cutting, a living root with its fungus in the grove's own earth. Keep it damp, shaded and safe from frost. It eases the pull home. Out of the ground it lasts a year or two at best. Planted in time, it can grow into a new grove after centuries of care.
+
+Watch for pale grain and skin cracking along it. Then come long sleep and cold, numb hands and feet. **Take the traveler home while the grove can still heal them.** Once wounds stop closing and the eyes cloud, recovery is past.
+
+A young envoy who has found good soil may want to trust the farmers there to protect a cutting. An elder who remembers the last clearing may want to wait. In another century the farmers will be gone and the elder will still remember.
+
+## Before You Go {#before-you-go}
+
+### Who is speaking?
+
+In Élavendre the royal house keeps the formal relationship. In practice an Áelendan who has been asked to carry a message repeats the speaker's words exactly. A carrier has no authority to change a refusal or promise a different answer.
+
+At Ethalosse a Senalo may greet you with _Luuro nuuva liseriho_. Your escort can repeat the greeting and translate it as “Starlight sings on still water.” Then the escort gives **their own** name and people. Listen for the change of speaker before you address either one.
+
+Try _seh-NAH-lee_ and _seh-NAH-loh_. See [[doc-prnncthlrn|Pronouncing Thalorna]] and [[skill-senalilng|spoken Senali]].
+
+| Occasion          | Say                | Meaning          |
+| ----------------- | ------------------ | ---------------- |
+| A short greeting  | _Luuro nuuva_      | Starlight sings  |
+| Receiving a guest | _Aukkenni ehi ovu_ | I take you in    |
+| Thanking a host   | _Tavessi ehi ovu_  | I thank you      |
+| Answering thanks  | _Eho aume_         | There is nothing |
+| Parting           | _Nuuva ovuho_      | Starlight on you |
+
+Give a Senalo the whole given name, even in affection. The hearth name follows it in a formal introduction. An epithet comes after the name and never replaces it. [[being-ansorulamasse|Ansorula Masserinto]] receives the carriers at Ethalosse. Address her as Ansorula. See the [[doc-titlelexcn|Title Lexicon]].
+
+[[lore-saunari|The Oak-Warden's Sayings]] put it this way. [.Call the one you love by the whole name, and let it fall in your mouth as a call does./.She hears which it is before the word is finished; the fall is so that she can.]{.verse}
+
+### A night's shelter
+
+Arrange supplies and hire a guide before leaving the human settlements. Allow extra food for a path that turns you out on the wrong side of the wood. Money can pay a guide to the margins. Admission depends on an invitation.
+
+At Aelirosse [[lore-ellevirsa|Guest-Right]] is sung over a guest on the first night. It tells how the Senali found others already living in their valley. The welcome you receive is one you owe to whoever comes after you.
+
+### Inside the wood
+
+**Leave the trees unharmed.** A charter to fell timber can be a death sentence. Cut a grove back far enough and the Senali bound to it die, the oldest first. In the Silver Forests the law forbids felling any standing silver birch.
+
+**Outside magic falls silent.** A village charm and a mage's working both fail to start. There is no backlash. A grove can shelter someone fleeing the [[affiliation-ordoarcanis|Arcane Order]], also called the Thordimalon. The fugitive gives up the use of their own magic inside it.
+
+**Leave the Arcane Order behind.** The [[affiliation-alndnwrdns|Áelendan Wardens]] patrol the approaches and turn its people back. An uninvited party can walk in circles for days.
+
+**The dead usually stop at the edge.** Corpses laid inside stay at rest. [[place-haulonna|Haulonna]] in Nordheim is the one known breach of the rule against the walking dead. Even an abandoned grove can shelter the living, though its boundary shrinks year by year.
+
+**The Fae Courts are separate.** The Senali make no claim to the deeper places of the [[lore-faecourts|fae]]. [We do not go there./.It was theirs before we came, and we have never said otherwise.]{.verse}
+
+### Why leave the past alone?
+
+The [[lore-oldcompact|Old Compact]] bound the Senali and the [[lore-flkkhazar|Khazari]] for twenty-eight centuries. The destruction of Khazartúrn in 2427 BF ended it. Neither people welcomes questions about the cause.
+
+Later, on Eilwìth, some of each people tried to make peace. They ruled the island together under a Senali king. He died at the [[place-threesisters|Three Sisters]] in 984 BF. The Senali withdrew and left the Khazari to finish the war. That ended the island alliance. In Tantsou the two peoples remain close neighbors.
+
+## Where to go {#where-to-go}
+
+**For an audience**, try [[place-ethalosse|Ethalosse]] on the eastern edge of the [[place-alndntrblnds|Áelendan Tribal Lands]]. About seventy Senali live there. An earlier people built the stone court where the carriers meet. The Senali left it standing and grew their homes around it.
+
+**For the songs**, about 120 Senali live at [[place-aelirosse|Aelirosse]] among the [[place-silvrfrsts|Silver Forests]]. Their Áelendan neighbors come and go freely. Many songs now held by the [[affiliation-bardicolgs|Bardic Colleges]] first left the forest in those neighbors' keeping.
+
+**On the western sea**, [[place-serenthale|Serenthale]] in [[place-lirve|Lirve]] keeps apart even from the Áelendan. Nobody guides outsiders there.
+
+**On Eilwìth**, [[place-hallowwood|Seirasto]] receives the Áelendan most warmly, welcomes Élavendre and tolerates embassies from [[affiliation-kingdmdnvr|Dúnavarre]]. See [the other forests](#everything-in-senali) for the enclaves farther afield.
+
+## Glossary {#glossary}
+
+```sql {layout=glossary section-level=3}
+SELECT * FROM terms WHERE owner = 'thalorna-note-lore-senaliclt' AND common
+```
+
+See the [[lore-senaliclt#glossary|full cultural glossary]] and the [[skill-senalilng#lexicon|Senali dictionary]]. The [[lore-elavendriclt#glossary|Élavendren]] call the people who preserve the songs Tradition Keepers.
+
+## Read On {#read-on}
+
+- **Which name belongs to the hearth?** See [[skill-senalilng#naming-traditions|names and lineages]].
+- **Why do the Áelendan carry?** Hear [[lore-theasking|The Asking]] and follow [[lore-longnhrtnc|what humanity learned from watching the Senali]].
+- **Which memories can a song keep?** Listen to [[lore-seventowers|The Seven Towers]], [[lore-onewhostays|The Praise of the One Who Stays]] and [[lore-lamenthaulonna|The Lament of Haulonna]].
+- **How will the world end?** [[lore-gatheringend|The Gathering on the End]] records a debate still open after centuries.
+
+**For the Game Master** · [[doc-senaligm|Senali (GM)]]
+
+## Everything about the Senali {#everything-in-senali}
+
+[forests by region](#senali-forests) · [places](#senali-places) · [powers](#senali-associations) · [people](#senali-people)
+
+### Forests by region {#senali-forests}
+
+- [[place-elavendre|Élavendre]] and [[place-eilwith|Eilwìth]] have [several approaches](#where-to-go). Enclaves are also known in [[place-vrystwald|Vristwald]].
+- In [[affiliation-tantsouempr|Tantsou]] the mountain woods inside the [[place-tantsouwall|Palewall]] include [[place-eikkasto|Eikkasto]], [[place-nelpesto|Nelpesto]], [[place-orvakkasto|Orvakkasto]] and the ruined [[place-kalpisto|Kalpisto]].
+- Across [[place-kiichchik|Kì'ìch'chik]], find [[place-hersellonku|Hersellonku]] in northern pine, [[place-lirnasto|Lirnasto]] in the central jungle and [[place-ilkaivesto|Ilkaivesto]] in the southern swamp.
+- In [[place-cntrlrnfrsts|Zerathia's Central Rainforests]] the [[place-benttrails|Bent Trails]] surround [[affiliation-nclvslmrst|Solmeristo]]. The [[place-foglake|Fog Lake]] lies in [[affiliation-nclvtalvst|Talvesto]]. Neither enclave has a standing arrangement with a human power.
+
+### Places {#senali-places}
+
+```sql
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Place", n.subType AS "Kind"
+FROM notes n
+WHERE n.type = 'place'
+  AND n.data.culture = 'thalorna-note-lore-senaliclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.subType, n.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Powers {#senali-associations}
+
+```sql
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Power", n.subType AS "Kind"
+FROM notes n
+WHERE n.type = 'affiliation'
+  AND n.data.culture = 'thalorna-note-lore-senaliclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.subType, n.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### People {#senali-people}
+
+```sql
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Person", n.data.occupation AS "Occupation"
+FROM notes n
+WHERE n.type = 'being' AND n.subType IN ('npc', 'character')
+  AND n.data.culture = 'thalorna-note-lore-senaliclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
+```
