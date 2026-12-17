@@ -51,7 +51,7 @@ The Taruzelians of the Eastern Quarter live in the middle of this by waiver. Sin
 
 ## Who Rules and Keeps Order
 
-The _therkos_ holds the province for the emperor, commanding its garrison, its revenue and its courts. The present _therkos_ is [[being-krvthsrvthnds|Korvathas Revothandis]], a _kurthos_ (senator) of an old house of the capital in his second year, sent to Salkalon by a Senate that wanted the province governed by a man with no ships of his own. He holds an audience every morning in the hall of the Governor's House and is careful to receive the shipping houses and the admirals' officers on alternate days. He has renewed every Taruzelian waiver so far, a fortnight late.
+The _therkos_ holds the province for the emperor, commanding its garrison, its revenue and its courts. The present _therkos_ is [[being-krvthsrvthnds|Korvathas Revothandis]], a _kurthos_ (senator) of an old house of the capital in his second year, sent to Salkalon by a Senate that wanted the province governed by a man with no ships of his own. He holds an audience every morning in the hall of the Governor's House and is careful to receive the shipping houses and the admirals' officers on alternate days. Until this spring he renewed every Taruzelian waiver a fortnight late.
 
 The province's officers keep their offices round the forum:
 
@@ -70,7 +70,7 @@ Order on the waterfront rests on the houses. Each house keeps quay-masters and w
 
 ## The Present {#present}
 
-Delalara trades with the enemy and is governed by a man chosen to have no ships. The _therkos_, Korvathas Revothandis, has renewed every Taruzelian waiver so far, a fortnight late, and one factor's waiver has not come this spring at all while three houses owe him money. Ornetha Venthelis is sending the houses' treaty petition to Orzara by a trusted hand, and the admirals' men at the Orzara Gate watch who carries it. The customs farmer, Solteras Tharozates, bid more than any _tolar_ before him and collects accordingly, and a Hilen wine merchant has paid twice on one cargo. A ship reported lost off the Tamzir Shoals has been seen in [[place-qudumel2|Kudumel]] repainted, and the slaver Devorin works from a dock no harbor-master admits to.
+Delalara trades with the enemy and is governed by a man chosen to have no ships. The _therkos_, Korvathas Revothandis, renewed every Taruzelian waiver a fortnight late until this spring, and one factor is still waiting for his while three houses owe him money. Ornetha Venthelis is sending the houses' treaty petition to Orzara by a trusted hand, and the admirals' men at the Orzara Gate watch who carries it. The customs farmer, Solteras Tharozates, bid more than any _tolar_ before him and collects accordingly, and a Hilen wine merchant has paid twice on one cargo. A ship reported lost off the Tamzir Shoals has been seen in [[place-qudumel2|Kudumel]] repainted, and the slaver Devorin works from a dock no harbor-master admits to.
 
 ## Where a Party Lodges {#lodging}
 
@@ -87,7 +87,7 @@ The war that cost the city most was Taruzel's. The islands rose in 627 ([[lore-t
 ## Hooks {#hooks}
 
 - **The cask taxed twice.** A wine merchant of Hilen has been charged the customs twice on the same cargo, once at the arcade and once at a warehouse door by men with the Customs House's chalk. He wants a party to find out whether the second set of clerks is Solteras Tharozates's or someone else's.
-- **The late waiver.** One factor's waiver has not been renewed this spring, and his month is half gone. He asks a party to learn why from the Governor's House, and meanwhile to keep his ledgers safe from the three houses that owe him money.
+- **The late waiver.** This spring one Taruzelian factor is still waiting for his waiver. Three shipping houses owe him money. If the governor refuses him, he will have a month to leave. He asks a party to learn why from the Governor's House, and meanwhile to keep his ledgers safe from the houses that owe him.
 - **The ship that was lost.** A Delalara ship reported lost off the [[place-tamzirshoals|Tamzir Shoals]] last autumn ruined the forty shareholders of her voyage. A sailor back from [[place-qudumel2|Kudumel]] swears he saw her there in spring, repainted, under another name. The shareholders want her found, and the house that sold the sea-loans on her wants her to stay lost.
 - **The hidden dock.** The slaver [Devorin]{.name data-type="being/npc"} works from a dock somewhere along the mile of quays that no harbor-master admits to. A sailor's child has gone missing from the waterfront, and her mother has heard that a party took his money last month.
 - **The petition.** Ornetha Venthelis is sending the houses' petition for a trade treaty to Orzara by a trusted hand rather than by the post, because last year's reached the Senate a month late and opened. She hires a party to carry it, and the admirals' men at the Orzara Gate know the party's faces by morning.

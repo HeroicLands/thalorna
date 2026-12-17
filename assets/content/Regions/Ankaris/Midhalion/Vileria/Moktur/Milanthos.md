@@ -18,7 +18,7 @@ data:
 
 ## Overview {#overview}
 
-Milanthos is a farming village on the rural circuit of [[place-tyrellan|Tirellan]] in [[place-moktur|Moktur]], and one of the places [[being-azendsdmtr|Azendas Damator]], Senior Priest of [[affiliation-lizelas|Lizelas]] in the Tirellan region, visits on his rounds. Its farmers leave part of their harvest at the temple, and they do it because they believe the priest's blessing turns into a harvest that keeps them alive.
+Milanthos is a farming village on the rural circuit of [[place-tyrellan|Tirellan]] in [[place-moktur|Moktur]], and one of the places [[being-azendsdmtr|Azendas Damator]], Senior Priest of [[affiliation-lizelas|Lizelas]] in the Tirellan region, visits on his rounds. The farmers set aside part of their harvest for the temple because they believe the priest's blessing keeps them fed.
 
 ## Arriving
 
@@ -68,6 +68,6 @@ Milanthos has no inn. A party is lodged by Pirkelos in the upper room of the Blo
 
 # The Truth of Milanthos {#truth .secret}
 
-The temple's share never leaves the village. For nine harvests the sheaves the households carry to the Blockhouse have stayed there, threshed and stored in sealed jars in the tower's cellar and in two pits dug under its floor, and the receipts Azendas sends to the temple in Tirellan record a fraction of them. The rest is a famine store for the whole circuit. Azendas and Pirkelos agreed it between them in the year the imperial road's last bridge below the provincial boundary fell, and the caravans that brought southern grain in a bad year stopped coming. In the wet summer three years ago the store fed four villages through the winter, and the families who ate from it believe that Lizelas sent the grain by her priest.
+The temple's share never reaches Tirellan. For nine harvests the sheaves the households carry to the Blockhouse have stayed there, threshed and stored in sealed jars in the tower's cellar and in two pits dug under its floor, and the receipts Azendas sends to the temple in Tirellan record a fraction of them. The rest is a famine store for the whole circuit. Azendas and Pirkelos agreed it between them in the year the imperial road's last bridge below the provincial boundary fell, and the caravans that brought southern grain in a bad year stopped coming. In the wet summer three years ago the store fed four villages through the winter, and the families who ate from it believe that Lizelas sent the grain by her priest.
 
 What the auditor's books show is that Milanthos gives the temple less than any village on the circuit and that its priest's blessings are worth the least. What is in the cellar is two winters' bread for a thousand people, taken from the temple and from the emperor's tithe on the temple's grain, and enough to have Azendas stripped of his rank and Pirkelos tried for theft. Every household in Milanthos knows, and none has told.
