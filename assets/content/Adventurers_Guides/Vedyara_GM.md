@@ -50,10 +50,12 @@ Offer these leads together. If the party splits, cut between the boat and the st
 
 **A rescue at [[place-uttaratir|Uttaratir]].** Ask whose kin are waiting on the far bank. [[being-naukartirvas|Naukar Tirvasa]] needs hands to steady the loads on the last ferry. The rope is fraying. Do they put someone on the rope or leave a load behind? Once the river closes, the village lives on its stores for four months.
 
-**A customs inquiry at [[place-suryagarha|Suryagarha]].** The party's employer wants the shrine's crossing register. Two merchants dispute a load's weight, and the customs clerk holds the pass-token. The date he sets is the date their caravan may cross. A delay can mean a year's wait. Choose what the register can prove for this game.
+**A customs inquiry at [[place-suryagarha|Suryagarha]].** Two merchants dispute a bill for pack beasts from an earlier crossing this season. The customs-house weighs every bale, but how many beasts carried the goods over the pass? Start at [[place-pssshrines|The Pass-Shrines]] before the caravan begins its descent. Anyone who can read may ask to see the current register. The keeper sends no copy down. Who reads it for the merchants?
 
-- It records the same bale at a lower weight. The porter wants the party to open it in front of both merchants.
-- It records two crossings under the same mark. The merchants may be arguing about different loads. Who can find the other bale before the clerk sets the date?
+Down in the city, the customs clerk sets the date on the pass-token for the return trip. A delay can mean a year's wait. Choose what the register shows.
+
+- One merchant declared fewer beasts at customs than the keeper counted. The drover says the extra beasts carried nothing. Who pays for them?
+- Two parties crossed on different days for the same employer. Which trip does the bill cover? Can the party find the second drover before the clerk sets the date?
 
 **A court dispute over gold.** A patron sends the party to witness a weighing at [[place-suvargeri|Suvargeri]]. [[affiliation-ganokashalda|The Reckoners' College]] calculates the calendar. Priests set it by observation. Put their dates a day apart and ask which day the party attends. The first delegation can finish before the second arrives. The town keeps its own treasury outside the merchants' agreement. See [[lore-mdstncnt|The Madustan Count]] and [[lore-vdyrnbnkng|Vedyaran Banking]].
 
