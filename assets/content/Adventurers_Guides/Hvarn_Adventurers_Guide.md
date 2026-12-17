@@ -3,65 +3,170 @@ shortcode: hvarnadvguide
 name: {full: Hvarn Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to the Hvarn—the drovers who keep the two eastern crossings of the Grazian wall, winter under one roof, and go down for their dead.
+description: "A mountain crossing goes to a different household each winter. Learn to hire a guide, hear the roll of the dead and tell the house what you did on the rope."
 tags: [draft]
 data: {packFolder: adventurersguides, culture: hvarnclt}
 ---
 
-> You climb the last of the head-valley into [[place-nurvhrn|Nurvharn]] in the blue hour after sunset, with the first hard frost squeaking under your boots and your breath freezing in your scarf. There is no village to see, only a long low hump of turf, white with old snow, running across the valley floor like a sleeping animal. Smoke leaks from a dozen holes along its back. A door of bound planks opens and lets out heat, the smell of yak butter and wet wool, and a roar of voices. Inside, the long house runs away from you into firelit dimness: hearth after hearth along a packed-earth floor swept clean as a table, children asleep in heaps of hides, a girl working grease into a coil of rope, two old men bent over a broken pack-saddle, a woman stirring a pot and arguing with three people at once without looking up from it. Nobody here has a room of their own, and nobody seems to want one.
+> Halfway along the rope the boy ran out of things to say.
 >
-> A broad man with frost still in his beard pushes through the crowd toward you. He speaks lowland [[skill-vedyarlng|Vedyari]], slow and careful. "[Hevrel]{.name data-type="being/npc"}, of the [Klemverd hearth]{.name data-type="affiliation/lineage"}. Fort-carrier." Then, without being asked: "The first Hevrel was found under the upper shelf of [[place-jnanadvar|Jnanadvar]]." He takes your pack off your shoulders before you can object, sets you down at his hearth between his daughter and a sleeping dog, and puts a bowl of barley and butter in your hands. The janpodas' seal is in its box, he says, nodding toward the dark end of the house, and you can see it after you have eaten.
+> His sister kept feeding him another arm's length at a time. He took each length between his greasy hands and drew it through, twisting the strands apart a little with his thumbs.
+>
+> "What you did," she prompted.
+>
+> "Say I."
+>
+> "What the rope did?"
+>
+> "Say we." He wiped his nose on his sleeve. "We went up to the shelf last summer."
+>
+> "Who went up?"
+>
+> "You and Father. And I went up with the beasts."
+>
+> "Where did you leave them?"
+>
+> "At the snow."
+>
+> She gave him another length. The coil in his lap had grown so high that he had to peer over it to see her.
+>
+> "I took the beasts as far as the snow," he said. "You crossed."
+>
+> "We crossed," she said, and handed him the end of the rope.
 
-[[affiliation-hvarnguides|The Hvarn]] are nine thousand drovers who keep the two crossings of [[place-estrnreach|the Eastern Reach]], where [[place-graznmntns|the Grazian Mountains]] swing east from the [[place-vedyarargn|Vedyara Region]] toward the [[place-tantsouregin|Tantsou Region]]. Through the open season their hearths are scattered across the high pastures with the pack-beasts; through the closed months the whole people lives at Nurvharn, under one turf roof. They are poor by any lowland measure. They are also the best-connected people on the wall: they feed the one fort the temple-republics keep, they carry the scholars and envoys who cross by Jnanadvar, and about forty lowlanders speak their tongue.
+_From [[lore-hvarnclt|Hvarn life at the winter hearth]] and [[lore-ropesayings|The Sayings at the Rope]]._
 
-**The one thing to understand first: nobody owns a road here.** The Hvarn share the crossings out each winter. In the weeks after midwinter the hearth-heads sit in the middle of the long house and say aloud, in front of everyone, who walks which crossing in the coming season and what each hearth still owes another. The council has no power to compel anyone, and it needs none: nobody who ignored it would be given a road. A party hiring Hvarn guides is hiring whoever the winter council chose, and the fee goes to the guide's hearth.
+That boy has a job on the mountain. He still has a long way to go before he can say he crossed it. Among the [[affiliation-hvarnguides|Hvarn]], the guide who takes a party up on one rope must answer for every missing traveler. A drover who turned back with the beasts can tell the winter council exactly who went on. Sometimes a household needs that witness before it can earn another season's pay.
 
-## The Party and the Roll
+## A Character from Here {#a-character-from-here}
 
-Hvarn work is roped work, and the language marks in its verbs whether a man did a thing himself or as one of a party. A reach-guide answers to the council for anyone who does not come back. The drovers who kept the beasts on the lower stages are not held to have crossed at all.
+Start with a hearth, the people who eat at one fire. Which of them taught you a trade? Which one would you hate to contradict in public? If you're visiting, decide who arranged the journey and how long they'll wait for you.
 
-The Hvarn go down for their dead. The bone-bringer recovers a body from the eastern gorges wherever recovery is possible, records where it was found, and recites the whole roll at the winter council, where anyone may correct him from the floor. Children are named from the roll. A Hvarn asked about his name answers with a place, and the roll is the best map of where the ground fails that anyone has.
+Choose or roll a d4 for a starting idea. These are four examples.
 
-## What the House Recites
+| d4  | Your place                                                                                  | What do you do?                                                                                                         |
+| --- | ------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| 1   | You grew up with the pack animals. Your sister has just taken her first party up the shelf. | You know a saddle sore when you see one. Do you unload her best beast or lead it back down with its pack?               |
+| 2   | An old guide taught you to mend rope while your leg healed.                                 | You remember her account of a fall differently. Do you speak up when the house hears it?                                |
+| 3   | You're a lowland clerk. Your employer renews the contract to feed the mountain fort.        | You can reckon how much grain a train can carry. Will you promise a date before you've spoken to the guides?            |
+| 4   | A scholar hired you to carry manuscripts across the mountains.                              | You can keep paper dry in a storm. With another day lost to weather, do you send word home or turn back with the books? |
 
-Nothing is written, so what the Hvarn keep they say aloud, and anyone may put it right from the floor. These are heard most often in the long house:
+Choose a name from the [[skill-hvarnlng#making-names|Hvarn tongue]] and a place for the person who bore it before you. See [[lore-hvarnclt|the hearths and their obligations]] for a childhood here, or find a traveling companion in the [directory](#everything-in-hvarn).
 
-- [[lore-rollupshelf|The Roll of the Upper Shelf]] walks the upper shelf of Jnanadvar place by place with the dead found at each, and it is the best map of where the shelf fails that anyone has.
-- [[lore-tworoofs|The Telling of the Two Roofs]] tells how two fires wintered under one roof, said their dead to each other and shared the road out as payment.
-- [[lore-hvarnaccount|The Account of Tudzelv]] is the model account a Reach-guide gives the council for a person lost, and it teaches what the floor asks.
-- [[lore-ropesayings|The Sayings at the Rope]] are said while ropes are greased in winter, one to each arm-length, from the Storm-reader's word to the debt said aloud: [A debt not said/is a body not brought up.]{.verse}
-- [[lore-droveralone|The Drover Who Went Over Alone]] is the comic telling of a Drover who crossed by himself and was told he did not cross.
-- [[lore-hvarnrollnight|When the Roll Is Longer Than the Night]] is asked at the close of the recitation, and every hearth answers it its own way.
+## At a Glance {#at-a-glance}
 
-## Places and Dangers
+Where?
+: The [[place-estrnreach|Eastern Reach]] of the [[place-graznmntns|Grazian Mountains]], between [[place-vedyarargn|Vedyara]] and [[place-tantsouregin|Tantsou]]. About 9,000 Hvarn share the work of two crossings.
 
-- [[place-nurvhrn|Nurvharn]] is the winter house and the council's seat. Lowlanders come only for the renewal of the fort contract, every third year, and nobody has been invited to stay the winter in four centuries.
-- [[place-jnanadvar|Jnanadvar]], the scholars' door, takes a month and a half to reach Tantsou's western frontier, where the Tantsou way-station of [[place-kwisen|Kwisen]] records every traveler in a register no Vedyari has been allowed to see.
-- [[place-shankhadvr|Shankhadvar]], the conch-door, is the worst crossing on the wall: a shelf above an unmeasured gorge, two months to anywhere, two or three parties in a good year.
-- [[place-sangrafort|The Sangra-fort]] on the conch-door col holds sixty men and lives on Hvarn pack-trains. [[affiliation-shikhalaya|Shikhalaya]] resents the arrangement, and the Hvarn decline to discuss it.
-- The storms of the Reach come up the eastern valleys without warning, and a storm-reader's refusal ends a day's travel.
+Who can hire a guide?
+: Ask which hearth drew your road at [[place-nurvhrn|Nurvharn]], the winter village. The hearth-heads assign the work after midwinter. An offer out of turn goes before them.
 
-## Ways In
+Who can stop a journey?
+: The **Storm-reader**. A refusal closes the road for the day, even to the commander of [[place-sangrafort|the Sangra-fort]].
 
-A party can come up with a lowland factor for the contract renewal, or be hired over Jnanadvar with an astronomer and a crate of manuscripts. A hearth that lost a party has no road until the council says so, and its people need work, a witness or the body back. The roll records where every Hvarn dead was found; a body that is missing from the gorges, or a name that the roll cannot place, is a mystery the whole long house will want solved before midwinter.
+What do people speak?
+: [[skill-hvarnlng|Hvarn]]. About forty lowlanders speak it. The officer who arranges supplies for the fort speaks fluent [[skill-vedyarlng|Vedyari]].
 
-## Where to Read Next
+What pays for the winter?
+: [[lore-bartercnmy|Barter]] and the fees paid to the hearths. In autumn the drovers take wool, butter and worked horn down to [[place-ushtraber|Ushtra-ber]] for grain.
 
-[[lore-hvarnclt|The Hvarn]]
-: the two halves of the year, the rotation and the roll
+What rites can a visitor join?
+: Take the road rite at the [[place-pssshrines|summit shrines]]. The Hvarn keep the names of their own religious practices to themselves.
 
-[[affiliation-hvarnguides|The Hvarn hearths]]
-: ranks and offices from the unhoused to the winter-speaker
+## One Roof until the Thaw
 
-[[place-estrnreach|The Eastern Reach]]
-: the crossings, the gorges and the weather
+The first hard frost brings the families down from the high pastures. You can walk through eleven households at Nurvharn without once putting a foot outdoors. The pot needs stirring. Two old men have a broken saddle between them. A child lies asleep in a heap of hides while the adults settle a quarrel that began a valley away in summer.
 
-[[skill-hvarnlng|The Hvarn tongue]]
-: paired forms, short heavy words and names from the roll
+Every fire has room for another mouth. The family can take in a stranger or a widow's children, feed them and give them the hearth name. A blood relative has a share of the winter store. A person taken in has to depend on what the family puts in the pot. At the other extreme are the Unhoused, people the council has put out for a fault it named in public. No hearth feeds them. In the closed months that can kill.
 
-[[lore-osketclt|The Osket]]
-: the other guide-people of the wall
+When the thaw comes, the hearths scatter again. A drover keeps the lower paths with the beasts. A **Roadwalker** goes higher under a guide's care and learns the weather. The reward for an apprentice's season is a place at the fire. The fee for the journey goes home to the whole household.
 
-## Glossary
+In the west, the [[lore-osketclt|Osket]] can hand a profitable road down to their children. Here the two roads together bring in too little for that. A hearth that draws the harder one twice running has a claim on the others. Each winter the Turn-keeper recalls those debts aloud. A hearth that ignores the council gets no road.
 
-Janpoda is a loanword from [[lore-vedyariclt#glossary|Vedyara]].
+### Where was your name found?
+
+The **roll** is the account of the dead recovered from the eastern gorges. In winter the Bone-bringer recites it. Anyone who remembers a detail differently can interrupt. A child takes a name from the roll and learns to give the place where the dead person lay.
+
+Listen to [[lore-rollupshelf|The Roll of the Upper Shelf]] before you go up. It follows the path in walking order. At the Knee, the broad stretch on the inside of the bend looks easy. The warning passed down to the children is to look behind the snow.
+
+The roll also names the hearth responsible for each crossing. Does hearing that name keep the next party safe? Or does it make a family pay for a death every winter? A household that loses a party must wait for the council to give it another road. Work, a witness or a body brought home can help its case. Each recovery puts people back on the rope above the same drop.
+
+## Before You Go {#before-you-go}
+
+Meet your hosts
+: Say _Vrem edv_ for hello. A host receiving you can say _Vrem vrok_, welcome. After the meal, _Zhav zevn dzeln havd_ means thank you. _Niv drelv_ answers thanks. It means it was a small task.
+
+Give a name
+: "Hevrel, of the Klemverd hearth. Fort-carrier." Ask about his name and the answer is "Under the upper shelf of Jnanadvar." The first Hevrel was found there. Say Nurvharn as _NUR-vharn_. See [[doc-prnncthlrn|Pronouncing Thalorna]] for the consonants.
+
+Mind the difference between "I" and "we"
+: _Ev hvol uz vrek_ means I go there myself. _Ev hvol uz vhord_ means I go there with the party. If you claimed too much, say where you turned back and who went on. [[lore-hvarnaccount|The Account of Tudzelv]] shows the questions people in the long house ask a guide.
+
+Food and a bed
+: At the contract renewal, Hevrel takes a visitor's pack and serves barley and butter. That meal comes with the visit. Arrange the return journey before you set out. Lowland agents have made the trip for four centuries without an invitation to stay the winter.
+
+Business at the fort
+: Every third year the agents come up to renew the biggest contract the Hvarn have. After the meal Hevrel shows them the seal of the temple-republics in its box. The contract pays Hvarn pack trains to feed sixty soldiers on the pass. Neighboring [[affiliation-shikhalaya|Shikhalaya]] resents the arrangement. The guides decline to discuss it.
+
+### Which crossing?
+
+[[place-jnanadvar|Jnanadvar, the Scholars' Door]]
+: Allow a month and a half to the western frontier of Tantsou. Scholars and envoys come this way. At [[place-kwisen|Kwisen]] the frontier station records each traveler. No Vedyari has been allowed to inspect that register.
+
+[[place-shankhadvr|Shankhadvar, the Conch-Door]]
+: Allow two months for a through journey. A shelf runs above a gorge of unknown depth. Two or three parties get through in a good year. The fort stands on the pass. Supplying it is a shorter undertaking than going all the way across.
+
+A change of weather
+: Storms come up the eastern valleys with little warning. Even family ties have to wait. Rhevzhen of the Shulner hearth has relatives in the garrison. She once refused the commander's request for a crossing in a week the Storm-reader had closed. On the first clear day she took the supplies up herself.
+
+## Glossary {#glossary}
+
+Janpoda
+: The [[lore-vedyariclt#glossary|Vedyari]] word for a temple-republic. The [[affiliation-janpdsvdyr|janpodas]] keep the fort that Hvarn pack trains supply.
+
+```sql {layout=glossary section-level=3}
+SELECT * FROM terms WHERE owner = 'thalorna-note-lore-hvarnclt' AND common
+```
+
+See the [[lore-hvarnclt#glossary|borrowed words]] and [[skill-hvarnlng#lexicon|Hvarn dictionary]].
+
+## Read On {#read-on}
+
+Why does the council sit at the seam in the roof?
+: [[lore-tworoofs|The Telling of the Two Roofs]] follows two fires through a single storm.
+
+Can you cross alone?
+: [[lore-droveralone|The Drover Who Went Over Alone]] is the Hvurnash household's joke at its own expense.
+
+What do children ask on the longest night?
+: Every hearth has an answer in [[lore-hvarnrollnight|When the Roll Is Longer Than the Night]].
+
+**For the Game Master** · [[doc-thlgmdesk|Game Master Portal]]
+
+## Everything about the Hvarn {#everything-in-hvarn}
+
+The [[affiliation-hvarnguides|winter council]] assigns the crossings. The list includes places in the Reach and Hvarn country elsewhere in the mountains. At [[place-hvolvern|Hvolvern]] on the Tantsou side, the valley farmers speak Hvarn but live apart from the long house. Visitors must turn back below the cliff.
+
+Go to [places](#hvarn-places) · [people](#hvarn-people).
+
+### Places {#hvarn-places}
+
+```sql
+SELECT p.address.slug AS _ref, p.name.full AS "Place", p.subType AS "Kind"
+FROM notes p
+WHERE p.type = 'place'
+  AND (list_contains(p.data.parents, 'thalorna-note-place-estrnreach') OR p.data.culture = 'thalorna-note-lore-hvarnclt')
+  AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
+ORDER BY p.subType, p.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### People {#hvarn-people}
+
+```sql
+SELECT n.address.slug AS _ref, n.name.full AS "Person", n.data.occupation AS "Occupation"
+FROM notes n
+WHERE n.type = 'being' AND n.subType IN ('npc', 'character')
+  AND n.data.culture = 'thalorna-note-lore-hvarnclt'
+  AND n.state = 'full' AND n.documents IS NULL AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
+```
