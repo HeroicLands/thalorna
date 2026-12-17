@@ -7316,6 +7316,10 @@ data:
       class: "n"
       field: "Craft: weaving, wood-shaping, healing and the hand"
       gloss: "the thin smoke"
+    - form: luuro nuuva liseriho
+      class: call
+      field: "Kin, hearth, the person and the body"
+      gloss: "starlight sings on still water, a greeting between friends"
   icon: icon-speaking
   templatePriority: null
   parent: sohl-note-skill-lang

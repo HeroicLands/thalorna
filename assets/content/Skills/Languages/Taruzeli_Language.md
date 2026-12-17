@@ -7306,6 +7306,7 @@ data:
     - {name: tasirun, tongue: taruzeli, built: [tasir-, -un], gloss: where it is salted}
     - {name: bibudun, tongue: taruzeli, built: [bibud-, -un], gloss: where it is large}
     - {name: pazasar, tongue: taruzeli, built: [pazas-, -ar], gloss: where the lookout is kept}
+    - {name: pazasuni, tongue: taruzeli, kind: body, built: [pazas-, "-uni"]}
   retired:
     - {form: Tamavar, instead: Besikar, why: one letter from an Earth word}
     - {form: Kethara, instead: Yamuzel, why: an Earth word}

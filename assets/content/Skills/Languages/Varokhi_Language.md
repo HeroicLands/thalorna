@@ -5012,6 +5012,23 @@ data:
       class: v
       field: Everyday speech
       gloss: "to hang something from a peg, a beam or a cord"
+    - form: edrimund
+      class: n
+      field: Standing words
+      gloss: "a free person without kin, sheltered by a household"
+    - form: frodrád
+      class: n
+      field: Standing words
+      gloss: a holder of one of the three seats that govern a village
+    - form: hrodthúl
+      class: n
+      field: Standing words
+      gloss: one who assists the elders on the strength of a deed that earned renown
+    - form: frithmund
+      class: n
+      field: Standing words
+      gloss: keeper of the peace at a meeting or seasonal market
+      built: [frith-, "-mund"]
   elements:
     - {form: arn-, position: opening, sense: an eagle, examples: [Arnthúl, Arnmund, Arnwin]}
     - form: ar-
@@ -5374,6 +5391,26 @@ data:
       built: [thorn-, -il]
       gloss: the younger of the thorn
     - {name: Grimhelm, tongue: varokhi, kind: given, built: [grim-, -helm], gloss: the fierce helm}
+    - {name: Athalwa, tongue: varokhi, kind: given}
+    - {name: Balthhelm, tongue: varokhi, kind: byname}
+    - {name: Bludtusk, tongue: varokhi, kind: byname}
+    - {name: Frithhaven, tongue: varokhi, kind: place}
+    - {name: Frodrúnd, tongue: varokhi, kind: byname}
+    - {name: Grimak, tongue: varokhi, kind: place}
+    - {name: Harholt, tongue: varokhi, kind: place}
+    - {name: Hildholt, tongue: varokhi, kind: place}
+    - {name: Hildvith, tongue: varokhi, kind: byname}
+    - {name: Mahnreth, tongue: varokhi, kind: place}
+    - {name: Radholt, tongue: varokhi, kind: place}
+    - {name: Skathhreth, tongue: varokhi, kind: place}
+    - {name: Sundwira, tongue: varokhi, kind: given}
+    - {name: Theodburg, tongue: varokhi, kind: place}
+    - {name: Thornak, tongue: varokhi, kind: given}
+    - {name: Vandgrund, tongue: varokhi, kind: place}
+    - {name: Vandvith, tongue: varokhi, kind: byname}
+    - {name: Vethar, tongue: varokhi, kind: given}
+    - {name: Vithrúnd, tongue: varokhi, kind: byname}
+    - {name: Wulfrún, tongue: varokhi, kind: given}
   retired:
     - {form: Wíthar, instead: Wíthgar, why: "an Earth word, a man's name"}
     - {form: Aelwyth, instead: Eilwìth, why: respelled to Pronouncing Thalorna}
