@@ -2,7 +2,7 @@
 
 A guide is the **top-level index of a land**. Its opening gives a stranger a feel for life among its people. Its closing section, [Everything in the land](#everything-in-the-land), gives a route to every public place, power, community and person there. A land can be home to several peoples, and a people can live in several lands.
 
-Give a GM a page to share with the whole table. A newcomer should be able to read the guide, imagine someone they want to play and join a first scene without following a link. During play, the same page should settle a question about a word, a custom or a journey in a few seconds.
+Give a GM a page to share with the whole table. A newcomer should be able to read the opening, imagine someone they want to play and join a first scene without following a link. During play, the same page should settle a question about a word, a custom or a journey in a few seconds.
 
 Each guide has four jobs.
 
