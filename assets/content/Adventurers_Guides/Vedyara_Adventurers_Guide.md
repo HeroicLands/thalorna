@@ -1,11 +1,11 @@
 ---
 shortcode: vedyaraadventurersguide
-name: {full: Vedyara Adventurer's Guide}
+name: { full: Vedyara Adventurer's Guide }
 type: doc
 subType: settingguide
 description: A girl sings to a dying pilgrim. Follow the river from the lamp to the burning ground, choose a household and find a road through Vedyara.
 tags: []
-data: {packFolder: adventurersguides, culture: vedyariclt}
+data: { packFolder: adventurersguides, culture: vedyariclt }
 ---
 
 > Two men were carrying a bundle of cane up the river stair, calling for room. The one in front walked backward. Halfway up they had to put it down.
@@ -51,11 +51,37 @@ Jump to [the people and the land](#at-a-glance), [greetings and money](#before-y
 
 ## At a Glance {#at-a-glance}
 
-The land
-: [[place-graznmntns|The Grazian Mountains]] rise above the northern passes. About 110 million people live between the peaks and the three coasts. [[place-mahanodi|The Mahanodi]] crosses the central plain to the eastern sea.
+Along the whole northern edge of Vedyara the [[place-graznmntns|The Grazian Mountains]] stand like a wall of ice, the highest peaks in Thalorna, and no realm claims them. Four great rivers leave the glaciers at four holy springs, and everything the land has comes down from that wall: the snowmelt, the gods said to live on the peaks, the floods that lay fresh mud on the plains. South of the ice the rivers cross wide floodplains, a dry tableland where wells are property and the ground is not, and six hundred miles of temple forest, and they reach three seas: the sun's sea to the east, the monsoon's sea to the south, the sea of evening to the west.
 
-Who decides
-: A king holds the northern pass at [[place-suryagarha|Suryagarha]]. Around Rajepur a group of villages governs itself through a temple. Such a republic is a [janpoda]{lang="vedy"}. No king rules the whole land.
+No one rules all of it. Kings hold the northern passes such as [[place-suryagarha|Suryagarha]] and the western march; two city-states answer to a Maharava and a council; temple estates keep the forest; and most of the people live in villages that govern themselves as a [janpoda]{lang="vedy"}, a few at a time, in the hall of their shared temple. Once in twelve years the villages gather, and when they have gathered they command nobody.
+
+A hundred and ten million people live between the ice and the water, and the whole land waits on the rain. When the monsoon comes it closes the eastern sea for four months, and the rivers rise to meet it.
+
+## Economy
+
+In the last fair weeks before the rains, [Prituraja Samudraya]{.name lang="vedy"}, captain-merchant of [Nilatir]{.name lang="vedy"}, sells cloth off his own deck in the roadstead at the Moon-Mouth. The [Khelathi]{.name lang="khel"} factor tries the greeting from his primer, every word ending open: "[Vastuna karmata vanisa?]{lang="vedy"}"
+
+"Eat first." A boy brings rice. "Delta rice, two crops a year off that mud." Prituraja cuts the cord on the bale. "Vyalendra hall cloth, under the lead seal of the shrena that wove it; the seal is their word on the dye. The indigo comes from the valleys above the city, where the vats stain the air, and nobody weaves this pattern anywhere else while its master lives. Three days down the river road, a season in the yards at Nilatir, down the coast in my hull."
+
+"There is cheaper blue."
+
+"Karpasagram, on the Sarveda. Cotton off front-room looms. It clothes a janpoda."
+
+The factor sets a cut stone on the bale. Prituraja does not look at his wrist; a ship's master never asks. "Up the Chandramahi, out of the Collective's own workings. Sawn in one village, polished in the next, set in the Moon City. You paid every village."
+
+The factor opens a purse of copper, and Prituraja shakes his head. "Nuk. Vyalendra tomra: worth its face up the river, scrap here. Silver chendra, or a Collective letter." He turns the seal-ring on his thumb. "When the rains come nothing lies in this roadstead, and nothing crosses the eastern sea for four months. Nu kalnu orsa."
+
+## Worship
+
+The evening before Danvika walks the pilgrim road, her household sits at the hearth in Bharavamukha. She greets her grandmother the old way, every word ending open: "Agarana dulipati, vandikana."
+
+The cord lies across her knees. She ties the first knot and names it aloud: Mahajaya's temple at Lower Suvargeri, with the jewelers' quarter at its gate. The second for Middle Suvargeri, where the month's gold is read aloud by weight at the new moon. The third for Upper Suvargeri, where the two highest streams meet. The last she pulls tight for Bharavaprabhava, the spring under the Eastern Reach where the river first flowed. Four knots for six hundred miles.
+
+Her mother fills a pouch with millet: a pinch for the Pavanajitras at every crossroads and every ford. Above the door hangs the black conch that sounded when Danvika was born. On its shelf beside the door the threshold lamp stands unlit and ready, and the copper Coin of Passage with it, so that no death will find this house scrambling.
+
+"At every temple gate they will read your wrist before they ask your name," her grandmother says. "Let them. The hostels feed you, and any house on the road feeds a stranger before it asks him anything. When you come home, Danvi, untie it here, and say each shrine aloud as it comes loose."
+
+Her small brother, new to the temple school, recites the only verse he has: "That is why we do it unwillingly and do it well."
 
 Where to find work
 : [[place-chendrapur2|The Moon City]] for gems and ships, [[place-vyalendra3|The City of Ten Thousand Looms]] for cotton and cloth, [[place-muktoshvara|Muktoshvara]] for the boats that carry pyre-wood.
@@ -68,11 +94,21 @@ The year
 
 ## The cord over the marks {#the-wrist}
 
-Hold out your left hand, palm up. Eight days after your birth, when your family names you, two signs are cut inside the wrist. The first gives your inherited station, your [tarona]{lang="vedy"}. The second gives your [kulpa]{lang="vedy"}, the kin within it. When two households arrange a marriage, the bride's family shows the marks and the groom's shows the accounts. In a village the elders look for a match within the same lineage.
+The pilgrim lay three days in the temple's guest-shed with a fever, and nobody came for him. On the fourth morning the priest said what a household says when there is no one else, and a boy ran down to the hamlet below the wall for the song-keeper.
 
-A single stroke runs through both of Narsuli's signs. In an orthodox village that stroke bars her from the temple, the court and the well. Her people set the stones that tell two farms apart. The farmers trust them to put the stones back after a flood. Neither farm can pass them a cup and use it again.
+At the gate the keeper reads wrists, with a young apprentice at his elbow. Everyone coming in holds out the left one, palm up. A farmer with a basket of millet turns his to the light. Two signs are cut small inside it, one above the other, pale as old scars.
 
-Join the Quiet Song and sit with a stranger until the last breath. At the next gathering a song-keeper winds an undyed cord over your marks. Narsuli gives the same cord to a priest as to a girl from the hamlet. At a temple gate she unwinds her own. Outside, she winds it on again.
+"Karmija," the keeper says, and rests his thumb beside the upper sign. "And the line he was born into." The apprentice reads the lower sign after him, lips moving. The farmer goes through to the court.
+
+A woman from the coast holds out a wrist as smooth as the inside of a shell. The keeper reads that too. "The well is on your left," he tells her. "Wait for someone to show you a seat." The apprentice waits for an explanation, and none comes.
+
+Then the song-keeper reaches the gate. A gray cord is wound over her left wrist, worn soft. She unwinds it without being asked twice. There are two signs, and a single stroke cut through both.
+
+"Outcaste," the apprentice says, very quietly. The keeper doesn't correct him. His thumb stays at his side, and he doesn't look at her face.
+
+He looks at the guest-shed beyond the wall, and says, "Bring him out."
+
+They carry the pilgrim to the gatehouse on his mat. An acolyte lights a clay lamp and sets it on the step. The song-keeper sits in the doorway a pace from the flame, and begins to sing so low that it never leans.
 
 ### What the children recite
 
