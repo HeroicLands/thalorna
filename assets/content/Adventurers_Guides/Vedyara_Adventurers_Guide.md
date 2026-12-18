@@ -42,11 +42,37 @@ Along the whole northern edge of Vedyara the [[place-graznmntns|Grazian Mountain
 
 No one rules all of it. Kings hold the northern passes such as [[place-suryagarha|Suryagarha]] and the western march; two city-states answer to a Maharava and a council; temple estates keep the forest; and most of the people live in villages that govern themselves as a [janpoda]{lang="vedy"}, a few at a time, in the hall of their shared temple. Once in twelve years the villages gather, and when they have gathered they command nobody.
 
-A hundred and ten million people live between the ice and the water, and the whole land waits on the rain. When the monsoon comes it closes the eastern sea for four months, and the rivers rise to meet it. The temples count this year as 196 of [[lore-agepatrons|the Age of Patrons]] by [[lore-mdstncnt|the Madustan Count]]; the rest of the world calls it [[lore-commoncal|640 AF]].
+A hundred and ten million people live between the ice and the water, and the whole land waits on the rain. When the monsoon comes it closes the eastern sea for four months, and the rivers rise to meet it.
+
+## Economy
+
+In the last fair weeks before the rains, [Prituraja Samudraya]{.name lang="vedy"}, captain-merchant of [Nilatir]{.name lang="vedy"}, sells cloth off his own deck in the roadstead at the Moon-Mouth. The [Khelathi]{.name lang="khel"} factor tries the greeting from his primer, every word ending open: "[Vastuna karmata vanisa?]{lang="vedy"}"
+
+"Eat first." A boy brings rice. "Delta rice, two crops a year off that mud." Prituraja cuts the cord on the bale. "Vyalendra hall cloth, under the lead seal of the shrena that wove it; the seal is their word on the dye. The indigo comes from the valleys above the city, where the vats stain the air, and nobody weaves this pattern anywhere else while its master lives. Three days down the river road, a season in the yards at Nilatir, down the coast in my hull."
+
+"There is cheaper blue."
+
+"Karpasagram, on the Sarveda. Cotton off front-room looms. It clothes a janpoda."
+
+The factor sets a cut stone on the bale. Prituraja does not look at his wrist; a ship's master never asks. "Up the Chandramahi, out of the Collective's own workings. Sawn in one village, polished in the next, set in the Moon City. You paid every village."
+
+The factor opens a purse of copper, and Prituraja shakes his head. "Nuk. Vyalendra tomra: worth its face up the river, scrap here. Silver chendra, or a Collective letter." He turns the seal-ring on his thumb. "When the rains come nothing lies in this roadstead, and nothing crosses the eastern sea for four months. Nu kalnu orsa."
+
+## Worship
+
+The evening before Danvika walks the pilgrim road, her household sits at the hearth in Bharavamukha. She greets her grandmother the old way, every word ending open: "Agarana dulipati, vandikana."
+
+The cord lies across her knees. She ties the first knot and names it aloud: Mahajaya's temple at Lower Suvargeri, with the jewelers' quarter at its gate. The second for Middle Suvargeri, where the month's gold is read aloud by weight at the new moon. The third for Upper Suvargeri, where the two highest streams meet. The last she pulls tight for Bharavaprabhava, the spring under the Eastern Reach where the river first flowed. Four knots for six hundred miles.
+
+Her mother fills a pouch with millet: a pinch for the Pavanajitras at every crossroads and every ford. Above the door hangs the black conch that sounded when Danvika was born. On its shelf beside the door the threshold lamp stands unlit and ready, and the copper Coin of Passage with it, so that no death will find this house scrambling.
+
+"At every temple gate they will read your wrist before they ask your name," her grandmother says. "Let them. The hostels feed you, and any house on the road feeds a stranger before it asks him anything. When you come home, Danvi, untie it here, and say each shrine aloud as it comes loose."
+
+Her small brother, new to the temple school, recites the only verse he has: "That is why we do it unwillingly and do it well."
 
 ## The cord over the marks {#the-wrist}
 
-Narsuli is sixty-two now. A pilgrim lay three days in the temple's guest-shed at Rajepur with a fever, and nobody came for him. On the fourth morning the priest said what a household says when there is no one else, and a boy ran down to the hamlet below the wall for the song-keeper.
+The pilgrim lay three days in the temple's guest-shed with a fever, and nobody came for him. On the fourth morning the priest said what a household says when there is no one else, and a boy ran down to the hamlet below the wall for the song-keeper.
 
 At the gate the keeper reads wrists, with a young apprentice at his elbow. Everyone coming in holds out the left one, palm up. A farmer with a basket of millet turns his to the light. Two signs are cut small inside it, one above the other, pale as old scars.
 
@@ -54,13 +80,13 @@ At the gate the keeper reads wrists, with a young apprentice at his elbow. Every
 
 A woman from the coast holds out a wrist as smooth as the inside of a shell. The keeper reads that too. "The well is on your left," he tells her. "Wait for someone to show you a seat." The apprentice waits for an explanation, and none comes.
 
-Then Narsuli reaches the gate. A gray cord is wound over her left wrist, worn soft. She unwinds it without being asked twice. There are two signs, and a single stroke cut through both.
+Then the song-keeper reaches the gate. A gray cord is wound over her left wrist, worn soft. She unwinds it without being asked twice. There are two signs, and a single stroke cut through both.
 
 "Outcaste," the apprentice says, very quietly. The keeper doesn't correct him. His thumb stays at his side, and he doesn't look at her face.
 
 He looks at the guest-shed beyond the wall, and says, "Bring him out."
 
-They carry the pilgrim to the gatehouse on his mat. An acolyte lights a clay lamp and sets it on the step. She sits in the doorway a pace from the flame, and begins to sing so low that it never leans.
+They carry the pilgrim to the gatehouse on his mat. An acolyte lights a clay lamp and sets it on the step. The song-keeper sits in the doorway a pace from the flame, and begins to sing so low that it never leans.
 
 ### What the children recite
 
@@ -95,18 +121,6 @@ Devotees of [[affiliation-kalavrata|the Gatekeeper of Death]] keep a stranger's 
 In the cold season her neighbors carry cane to the presses at [[place-gudagram|Gudagram]], as she did as a girl. You can smell the boiling sugar all through the village. The pale sugar takes a second boiling and a long wait for it to settle. On the coast it brings twice the price of the dark.
 
 Once a year the people of Rajepur gather to hear how they put an end to their kings. Inside the temple wall the whole town hears the history and the decree read through, and renews its compact with a cup of river water. Outside, the eldest of Narsuli's hamlet fills a cup from the same river and passes it round. Narsuli stands beside the elder and sings nothing. The songs belong at a lamp.
-
-## At the hearth {#the-hearth}
-
-The evening before Danvika walks the pilgrim road, her household sits at the hearth in Bharavamukha. She greets her grandmother the old way, every word ending open: "Agarana dulipati, vandikana."
-
-The cord lies across her knees. She ties the first knot and names it aloud: Mahajaya's temple at Lower Suvargeri, with the jewelers' quarter at its gate. The second for Middle Suvargeri, where the month's gold is read aloud by weight at the new moon. The third for Upper Suvargeri, where the two highest streams meet. The last she pulls tight for Bharavaprabhava, the spring under the Eastern Reach where the river first flowed. Four knots for six hundred miles.
-
-Her mother fills a pouch with millet: a pinch for the Pavanajitras at every crossroads and every ford. Above the door hangs the black conch that sounded when Danvika was born. On its shelf beside the door the threshold lamp stands unlit and ready, and the copper Coin of Passage with it, so that no death will find this house scrambling.
-
-"The hostels will feed you," her grandmother says, "and any house on the road feeds a stranger before it asks him anything. When you come home, Danvi, untie it here, and say each shrine aloud as it comes loose."
-
-Her small brother, new to the temple school, recites the only verse he has: "That is why we do it unwillingly and do it well."
 
 ## A boatload of wood {#the-wood}
 
@@ -154,20 +168,6 @@ Twice he turned down a living from the villages. A man fed whether anyone crosse
 
 The villages pay Naukar out of the common fund. If you're good with rope, the place to be when the water comes up is beside him.
 
-## Where the cloth comes from {#the-cloth}
-
-In the last fair weeks before the rains, [Prituraja Samudraya]{.name lang="vedy"}, captain-merchant of [Nilatir]{.name lang="vedy"}, sells cloth off his own deck in the roadstead at the Moon-Mouth. The [Khelathi]{.name lang="khel"} factor tries the greeting from his primer, every word ending open: "[Vastuna karmata vanisa?]{lang="vedy"}"
-
-"Eat first." A boy brings rice. "Delta rice, two crops a year off that mud." Prituraja cuts the cord on the bale. "Vyalendra cloth, under the lead seal of the shrena that wove it; the seal is their word on the dye. The indigo comes from the valleys above the city, where the vats stain the air, and nobody weaves this pattern anywhere else while its master lives. Three days down the river road, a season in the yards at Nilatir, down the coast in my hull."
-
-"There is cheaper blue."
-
-"Karpasagram, on the Sarveda. Cotton off front-room looms. It clothes a janpoda."
-
-The factor sets a cut stone on the bale. Prituraja does not look at his wrist; a ship's master never asks. "Up the Chandramahi, out of the Collective's own workings. Sawn in one village, polished in the next, set in the Moon City. You paid every village."
-
-The factor opens a purse of copper, and Prituraja shakes his head. "Nuk. Vyalendra tomra: worth its face up the river, scrap here. Silver chendra, or a Collective letter." He turns the seal-ring on his thumb. "When the rains come nothing lies in this roadstead. Nu kalnu orsa."
-
 ## Before You Go {#before-you-go}
 
 **At the door.** Give your village, your lineage and your trade, in that order. Use the full given name and clan name until someone offers you a shorter name. You may hear [[being-pdmvldnrkrt|Podmavoli Danurkirti]]'s mother call her "[podmi]{lang="vedy"}." Wait for her to offer you the name herself.
@@ -185,6 +185,8 @@ The factor opens a purse of copper, and Prituraja shakes his head. "Nuk. Vyalend
 | Taking leave         | [nu kalnu orsa]{lang="vedy"}               | Be well.                       |
 
 Say [vedyara]{lang="vedy"} (vehd-YAH-rah) and [dorma]{lang="vedy"} (DOHR-mah). Give the first sound in [bharava]{lang="vedy"} a breath after the b. See [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
+
+**The year.** The temples count this year as 196 of [[lore-agepatrons|the Age of Patrons]] by [[lore-mdstncnt|the Madustan Count]]; abroad it is [[lore-commoncal|640 AF]].
 
 **At market.** When you collect your wages, turn over a copper [tomra]{lang="vedy"}. Whose treasury stamped it? Spend it on bread where the stamp is good. Across the border it may buy only its weight in copper. Carry silver to change or ask which merchant house honors your letter of credit.
 
