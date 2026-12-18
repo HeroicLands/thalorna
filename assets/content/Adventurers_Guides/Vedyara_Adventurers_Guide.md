@@ -34,7 +34,7 @@ In a [[lore-vedyariclt|Vedyari]] house the family lights a lamp when the last il
 
 Now she's the song-keeper of the hamlet below [[place-rajepur|Rajepur]], on the central river of the [[place-vedyarargn|Vedyara Region]]. Downstream, families who must burn their dead today can't afford the wood. There's a whole stack of it in her hamlet. Outcaste hands have touched it.
 
-Jump to [the land](#at-a-glance), [greetings and money](#before-you-go), [travel](#choose-a-road), [making a character](#a-character-from-here), [common words](#glossary) or [the index](#everything-in-vedyarargn).
+Jump to [the land](#at-a-glance), [greetings and money](#before-you-go), [travel](#choose-a-road), [common words](#glossary) or [the index](#everything-in-vedyarargn).
 
 ## At a Glance {#at-a-glance}
 
@@ -211,19 +211,6 @@ A battlefield where the dead lie unburned is a [[lore-bloodfield|blood-field]], 
 ### Other old sites
 
 The march companies winter at [[place-ludrapur|Ludrapur]], a burned capital. A bronze bell hangs above the bricked doors of [[place-tirnuhall|The Silenced Hall of Tirnugram]]. On the plateau, [[place-madustan|The Capital of the Philosopher-Kings]] gives the calendar its name.
-
-## A Character from Here {#a-character-from-here}
-
-You have met the people of one reach of the river. Choose a beginning among them or roll a d4. For a family and a trade, see [[lore-vedyariclt|the stations and household customs]].
-
-| d4  | Your people and your work                                                                   | What do you do?                                                                                                    |
-| --- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| 1   | Your family sets boundary stones after the floods. You know the songs Narsuli teaches.      | Your first stranger is dying in a house where nobody will take a cup from you. Who can help you tend the lamp?     |
-| 2   | Your mother keeps a boat for carrying wood. You know where to find dry timber in the rains. | Your neighbors need a pyre. Whose wood can you ask for today?                                                      |
-| 3   | You splice the ferry rope. Your household grows millet on the far bank.                     | The rope is fraying. Who still needs to cross before the river rises?                                              |
-| 4   | A temple scribe taught you to read the records of the burning ground.                       | Your kin want to know who supplied the wood at an old funeral. If the record stops at the fee, who might remember? |
-
-Coming from abroad? You came down the coast as a factor's clerk, and the factor has fallen ill in the guest-shed at Rajepur with nobody of his own to keep the lamp. Who do you send for?
 
 ## Glossary {#glossary}
 

@@ -10,7 +10,7 @@ data: {packFolder: adventurersguides, culture: vedyariclt}
 
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-**[[doc-vedyaraadventurersguide|What your players see]]** opens on a girl singing to a dying pilgrim. Share the [[doc-vedyaraadventurersguide#a-character-from-here|character choices]] and ask who in the party has carried wood to a funeral. Who supplied it?
+**[[doc-vedyaraadventurersguide|What your players see]]** opens on a girl singing to a dying pilgrim. Ask who in the party has carried wood to a funeral. Who supplied it?
 
 Start with [the boatload of wood](#first-session) for a local party. The household needs help today, and a singer, a boat hand and a temple student can all help in different ways. For newcomers on the road, try [the cup at the gate](#adventures).
 
