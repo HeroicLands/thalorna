@@ -46,7 +46,7 @@ A farmer with a basket of millet turns his wrist to the light. Two signs are cut
 
 "[karmija]{lang="vedy"}," the keeper says to the boy, and rests his thumb beside the first sign. The farmer belongs to the laboring station. "Now tell me the line he was born into."
 
-The apprentice reads the second sign, lips moving. The farmer goes through to the court. He has to read both the [tarona]{lang="vedy"}, or station, and the [kulpa]{lang="vedy"}, the kin within it. The farmer need never say a word.
+The apprentice reads the second sign, lips moving. The farmer goes through to the court. The apprentice has to read both the [tarona]{lang="vedy"}, or station, and the [kulpa]{lang="vedy"}, the kin within it. The farmer need never say a word.
 
 A woman from across the sea holds out a wrist as smooth as the inside of a shell. The keeper reads that too.
 
@@ -63,6 +63,8 @@ The keeper looks at the guest shed beyond the wall. A sick man lies there whose 
 "Bring him out."
 
 They carry the man to the gatehouse on his mat. Narsuli winds the cord back over her marks and sits down outside. An acolyte sets a clay lamp on the step.
+
+An Outcaste sitter may touch neither the lamp, the vessel nor the dying person. A sitter of station or someone from the dying person's household can tend the lamp.
 
 "Who's staying to feed it?" she asks.
 
@@ -214,7 +216,7 @@ In the telling, Taranpal's sons and their sons held more than the ford. They hel
 
 One king sent word up the river. He had built a new town, Rajepur, and a fine sandstone altar beside his palace. The villages were to come down and see a priest anoint him with oil.
 
-They went up the hill instead. They lifted the mason's stone out of its hollow, carried it down one terrace and laid it face-down under the turf. Nobody else would stand on it to be made king by their hands. They said the oath over it, the second half louder than the first.
+They went up the hill instead. They lifted the mason's stone out of its hollow, carried it down to the second terrace and laid it face-down under the turf. Nobody else would stand on it to be made king by their hands. They said the oath over it, the second half louder than the first.
 
 Much later another king stopped hearing the upper villages' petitions. The villagers came to the ford Taranpal had kept. In their telling they came to say the second half of the oath. The chronicle calls it a rising.
 
