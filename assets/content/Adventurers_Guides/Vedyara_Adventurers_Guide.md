@@ -26,11 +26,11 @@ data: {packFolder: adventurersguides, culture: vedyariclt}
 >
 > The pilgrim turned his head a little on the stone. The girl went on singing just as softly.
 
-From [[being-nrsludvoro#dossier|a song-keeper's first vigil]] and [[affiliation-quietsong#worship|the custom of sitting at a stranger's lamp]].
+_From [[being-nrsludvoro#dossier|a song-keeper's first vigil]] and [[affiliation-quietsong#worship|the custom of sitting at a stranger's lamp]]._
 
-[[affiliation-quietsong|The Quiet Song]] is a company of Outcastes, people born outside the order that gives every family its work. When someone is dying with no kin to keep the lamp, they come, sit the vigil and sing him out, for nothing. The girl was [[being-nrsludvoro|Narsuli Udvoro]]. The song was for the pilgrim. This is how the Quiet Song teach a newcomer: "Keep your voice under the flame. If the flame moves, you are too loud."
+The Quiet Song is a company of Outcastes: people born outside the order that gives every family its work. When a pilgrim dies with no kin within a month's walk, they come, light a lamp and sing him out, for nothing. The girl was [[being-nrsludvoro|Narsuli Udvoro]]. The song was for the pilgrim. This is how [[affiliation-quietsong|the Quiet Song]] teach a newcomer: "Keep your voice under the flame. If the flame moves, you are too loud."
 
-In a [[lore-vedyariclt|Vedyari]] house the family lights a lamp when the last illness begins. While it burns you put down a quarrel, even one you have every right to finish.
+In a [[lore-vedyariclt|Vedyari]] house the family lights a lamp when the last illness begins. While it burns you put down a quarrel, even one you have every right to finish. If you have nobody to keep the lamp for you, the singers of the Quiet Song come for nothing.
 
 Now she's the song-keeper of the hamlet below [[place-rajepur|Rajepur]], on the central river of the [[place-vedyarargn|Vedyara Region]]. Downstream, families who must burn their dead today can't afford the wood. There's a whole stack of it in her hamlet. Outcaste hands have touched it.
 
