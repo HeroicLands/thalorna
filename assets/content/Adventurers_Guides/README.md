@@ -25,7 +25,7 @@ When drawing a scene or character beginning from a dossier's hooks, check every 
 
 Link each companion back to the guide. Link to character creation beside the first character choices. Put a clearly marked GM link at the end of **Read On**, before the complete index. If a companion is missing, use an existing useful destination such as the culture's article or the Game Master Portal and identify the gap in the pull request with a link to the issue tracking it. Never publish a dead link.
 
-Aim for about half an hour of reading before the reference lists. Give a scene room to unfold. Let someone take a risk, make an offer, wait for an answer or carry the news home. A shorter guide earns no extra credit. Cut repeated explanations, office lists, festival calendars and history that has no bearing on a present choice. Give returning readers direct links to character creation and the index.
+Aim for a satisfying two-minute introduction and well under half an hour for the whole guide, usually 2,000 to 3,000 words of authored prose. Cut office lists, festival calendars and history that has no bearing on a present choice before cutting scenes. These are editing targets. Let someone with a character in mind go straight to creation, and someone looking for a village skip straight to the index.
 
 ## Before drafting
 
@@ -35,7 +35,7 @@ Keep brief working notes outside the published pages. For each important fact, r
 
 ### Choose the people and the moments
 
-1. **Find the central idea.** Read what the culture calls good and evil, whom it admires and what its people sing, pray or joke about. Put the idea in your working notes. Use it to choose scenes. Keep the statement itself in your notes. If two cultures tell their stories through the same kind of promise or accounting, check what belongs to each. In [Selowe](../Lore/Cultures/Selowe.md), “bring them home” connects a pupil honored for turning the canoe back, a family fetching a stranded relative and a voyage for the dead. Let those acts speak for themselves.
+1. **Find the central idea.** Read what the culture calls good and evil, whom it admires and what its people sing, pray or joke about. Put the idea in your working notes. Use it to choose scenes. In [Selowe](../Lore/Cultures/Selowe.md), “bring them home” connects a pupil honored for turning the canoe back, a family fetching a stranded relative and a voyage for the dead. Let those acts speak for themselves.
 2. **Follow several people from the notes**, usually two to four. Choose ordinary people whose public lives a player could share. Vary occupation and standing, age, means, convictions and the roles open to them. Who benefits from the custom? Who pays for it? Whose account would a village elder leave out? Compare the occupations in other guides. Choose a clerk only when the work itself matters here. Leave a figure whose story depends on a secret to the GM.
 3. **Find a present trouble that reaches a household.** Show the first decision it forces and return to it when the stakes change. When the river falls short of the fields, which ones can the family plant? At the next meal, whose grain is on the table? Carry the question into a character beginning without settling it for the player.
 4. **Choose a shape that fits.** Follow a voyage, a growing season, a festival night or the stages of a life. A sale can take the story from one trade to the next. For each moment, jot down the person, the act or spoken line that carries it, and its source. Cut the corresponding catalog. Put a welcome at the door, a price at a purchase and a prayer where someone needs help.
@@ -46,25 +46,15 @@ A **claim** establishes a fact others can rely on, such as a law, price, ritual,
 
 Distinguish law from courtesy, common practice from obligation, and belief from observed fact. Attribute competing accounts. Preserve unresolved mysteries. Check words such as _always_, _never_ and _only_ against the exceptions. Ordinary Khelathi family promises usually go unwritten. The obligation recorded when a child is named matters to a player creating a parent. A grain debt can pass to another person. A promise to speak at someone's hearing cannot.
 
-If the sources conflict or leave a material gap, **report the conflicting passages or missing evidence to the editor**. Use the uncontested portion, qualify the claim where supported or omit it. Leave proposed explanations outside the notes. Establish a missing fact in the appropriate culture or place note first, in a separately authorized change. Never make a guide appear complete by inventing canon.
-
-## The portrait test
-
-Give a reader the player guide alone. Ask them to describe the character they would play. What do they take for granted? What do they find beautiful? What makes a life good? What do they fear, and what would they refuse to do even at a cost? Which choice facing their household draws them into play?
-
-Make a second portrait independently from the source notes. Compare the two. Different trades and opinions are welcome. If the guide misses a conviction, erases a disagreement or implies a freedom the person lacks, find the moment that gives the wrong impression and rewrite it. Keep this reading separate from the checks of spelling, markup and links.
+If the sources conflict or leave a material gap, **report the conflicting passages or missing evidence to the editor**. Use the uncontested portion, qualify the claim where supported or omit it. Leave proposed explanations outside the notes. Change a reference article only when the assignment authorizes that change. Never make a guide appear complete by inventing canon.
 
 ## The Adventurer's Guide
 
-**Show the culture through people.** Use a short stretch of narration when a stranger needs to know who someone is, what a thing is called or what is happening. Let the people carry the meaning in what they do, say, eat, refuse and leave unsaid. When a paragraph begins “The people believe,” look for the choice that belief changes. Ask the same question of an accurate paragraph about a court nobody visits or a prayer nobody says.
-
-Start with the hook. Follow the people through the body of the guide, with a work of their own where it matters to them. Head those sections with what happens there. In [Vedyara](Vedyara_Adventurers_Guide.md), **A boatload of wood** takes a family to the burning ground and **The last ferry** takes the story upriver. These scenes take the place of separate surveys of daily life, offices, worship and trade.
-
-Give practical help and routes once the reader knows the place. Leave every invitation to choose a character or decide what to do until the people, the trouble and the cost of the choice are clear. Finish with the glossary, reading links and index. Keep the familiar lookup headings and anchors.
+Open with the story, follow it with an explanation and offer a way into play early. Keep familiar lookup headings and anchors. Arrange the remaining material around what this culture asks of a player. Use as many explanatory sections as earn their place. Give them headings that make sense to someone who has never heard the local terminology.
 
 ### The hook
 
-Start with an unheaded blockquote. Its job is to make someone want the next paragraph. About 150 to 300 words often works. Give a longer scene room when the turn earns it. Introduce people by what they do in the scene, such as the navigator or the pupil. Keep reference links and explanatory asides out of the action. Explain unfamiliar words as soon as a reader needs them. Give a person's full name and public link when the guide first names them in prose. A porter can remain a porter.
+Start with an unheaded blockquote. Its job is to make someone want the next paragraph. About 150 to 300 words often works. Give a longer scene room when the turn earns it. Introduce people by what they do in the scene, such as the navigator or the pupil. Keep reference links and explanatory asides out of the action. In the first paragraph after the credit, give each identified person's full name, link it to the public note where one exists and explain any unfamiliar terms from the scene in plain words.
 
 Credit the public accounts in a plain attribution line beneath the scene. For example, `— From [[lore-khelathiclt#when-a-person-dies|the customs of the deathbed]] and [[lore-readingweigh|The Reading at the Weighing]].`
 
@@ -73,7 +63,7 @@ Sketch several possible moments. Try different emotions. A victory, a discovery,
 Study the effect of these openings. Vary the means of achieving it.
 
 - In [Welcome to Thalorna](../Welcome_to_Thalorna/Welcome_to_Thalorna.md), the fall of the city should free the dragons' dead. The mage can always name another city.
-- In [Vedyara](Vedyara_Adventurers_Guide.md), the porters take their bundle up the far side of the stair. A woman with a jar kneels beside the girl they avoided.
+- In [Tantsou](Tantsou_Adventurers_Guide.md), a signal fire receives no answer. The clerk records the silence.
 - In [Au'Khelathu](AuKhelathu_Adventurers_Guide.md), a woman refuses a dying man his release. Nobody argues with her.
 
 Dialogue, opposed desires and an unfinished action are useful options. A scene can resolve its immediate problem and leave the larger consequence open. Compare the opening action, mood and final gesture across the guides. Try a loud or comic opening where the sources warrant it. Return to something the scene puts at stake later in the guide.
@@ -84,13 +74,19 @@ Dialogue, opposed desires and an unfinished action are useful options. A scene c
 2. What makes this moment memorable and particular to these people or this place?
 3. What makes you want to read on?
 
-If the only question is what an unfamiliar word means, revise. If changing the names lets the scene happen anywhere, find a more distinctive detail.
+If the only question is what an unfamiliar word means, revise. If changing the names lets the scene happen anywhere, find a more distinctive detail. Save the cultural explanation for the guide.
 
-### Help a stranger follow the scene
+### Answer the question the story raises
 
-A brief introduction can put a name to what the reader has just seen. In Vedyara, the singers sit with a dying stranger who has nobody to tend the lamp. Narsuli is learning their songs. Give the lesson in the words a singer uses at the door. “Keep your voice under the flame. If the flame moves, you are too loud.”
+Switch to a warm, direct guide voice. Address the reader as _you_. Supply the fact that makes the choice intelligible in the first passage after the story. Leave the characters' fates open. At the boatman's bedside the woman refuses silver and stays to hold his hand. What does forgiving him cost her? Explain what she expects to live on after death. Why she stays can remain a mystery.
 
-Carry the question into another scene. Who feeds the lamp if the singer may touch neither the lamp nor the dying person? At a temple gate a boy looks up at the keeper. The keeper hands him the oil. Check the whole guide this way, including sections you kept from an earlier draft. A line of dialogue that recites a list still leaves the people with nothing to do.
+Locate the people in the world and show how the land shapes their lives. Give one memorable idea its practical consequence for a local and a visitor. A short bold sentence can help. Avoid making every guide recite the same formula. For the Charvad, explain what counts as one person. For the Talimari, establish how people communicate underwater. For the Vedyari, show what an inherited station changes at the village well.
+
+### A Character from Here
+
+Give a player a choice in the opening couple of minutes. Draw beginnings from the people and present trouble the guide shows. Vary trades and standing. Give each beginning a relationship, something useful the character can do and a decision that remains theirs. Give a visitor a reason to come. A sentence outside the table can do that.
+
+Offer a brief prompt or a small **choose or roll** table. In **A Character from Here**, the [Au'Khelathu guide](AuKhelathu_Adventurers_Guide.md) offers a ferry hand who can bring a boat alongside in the dark. Why is your brother waiting on the bank where you leave the dead? A player can stop here with someone to play. Link to the character companion for a fuller background. Leave the party's first commission to the GM.
 
 ### A work of their own
 
@@ -105,13 +101,25 @@ For example, the [Au'Khelathu guide](AuKhelathu_Adventurers_Guide.md) follows it
 
 **Native script earns its place by use.** Show native writing only where a reader can do something with it: match it to the picture beside it, or meet it again on the same page and recognize it. A name in its own writing beside the picture that shows it passes; the same name in a lookup row, or a god's name with nothing to match it to, is decoration and stays out. When a name passes, put the native writing first and the Rómandon name, with its link, in parentheses after it. Copy the writing the corpus records, such as a cartouche in an inscription or an encoding note's example. Never put native writing inside a link label.
 
-### Follow the people through the land
+### At a Glance
 
-Give the reader enough geography to follow the journey. Place the village on its river when the first boat leaves. Put the mountains and the snowmelt beside a ferry rope that has to last until the flood. Explain who governs when someone takes a petition to the hall. Work the present year, local calendar and season into a date that matters. Link the region and relevant destinations, and include a locator map where available.
+Use a short, linked definition list. Include a locator map when available and a plain description of how to find the place without one. Check scale and scope. A region's population can include several peoples. Select the places most useful or distinctive for play, including small settlements, sacred sites, crossings and ports.
 
-Check the scope of a population or a claim about a people. A land can include several peoples. A scattered community may meet at a host's house or a gathering ground. Give only the names the scene needs and let the directory hold the full list.
+| Look up              | Include when supported                                                             |
+| -------------------- | ---------------------------------------------------------------------------------- |
+| Where and who        | Location, neighboring peoples, population with its scope, seasonal range or routes |
+| History              | What happened to put the present choice in front of these people                   |
+| Authority            | Who governs, who actually hears a petition, and relevant neighboring powers        |
+| Chief places         | A few linked destinations with a brief reason to remember each                     |
+| Livelihood and money | Principal work, goods, coin, weights, credit or exchange                           |
+| Speech and belief    | Languages, scripts, major faiths and traditions                                    |
+| The year             | Local reckoning alongside the setting's present year, with a calendar link         |
 
-Show what makes a good life here. When someone faces a difficult choice, whose example comes to mind? Bring the man and woman the culture admires into the telling where the sources record them. Put pride, shame and fear to work in what people do, refuse or keep quiet about. Show why a duty matters, who pays for it and where a person can understand a custom and object to it. Trace connections between the admired figures and the trouble in front of a household today. On the Selowe islands a line sends a canoe for its own. Who comes for the person with no line?
+Adapt the list to the society. A dispersed people may have hosts and meeting grounds in place of a capital. Omit unsupported rows.
+
+### Living here
+
+Show what makes a good life here. When someone faces a difficult choice, whose example comes to mind? Bring the man and woman the culture admires into the telling where the sources record them. Put pride, shame and fear to work in what people do, refuse or keep quiet about. Show how someone can understand a custom and object to it. On the Selowe islands a line sends a canoe for its own. Who comes for the person with no line?
 
 Make room for beauty and pleasure. What does someone wear on a feast day? What part of a song does everyone join in? Show a meal, a piece of work worth admiring or what a home looks like at the end of the day. Let a joke be funny. Introduce a group through the people in it before adding the name to remember. Save full rolls of clans and offices for the index.
 
@@ -134,12 +142,6 @@ Organize destinations by the choices a traveler actually faces. Follow a river, 
 
 For example, a scribe seeking old temple records has reason to go upriver. A foreign trader needing an interpreter may prefer the delta. Include paths to smaller communities, rural estates, strongholds and landmarks where they exist. Link to the index for a specific address.
 
-### A Character from Here
-
-Put the choices after the routes. Check every prompt against the pages above it. Has the reader met someone doing this work, seen the custom that bears on it and learned what the household stands to lose? Move a question later if the guide has still to supply its meaning.
-
-Draw beginnings from people of different trades and standing. Give each a relationship, something useful the character can do and a decision that remains theirs. Offer a short prompt or a small **choose or roll** table. A visitor belongs here when the same trouble reaches someone from abroad. Link to the character companion for a fuller background. Leave the party's first commission to the GM.
-
 ### Glossary
 
 Explain unfamiliar words at first use and show the common terms **on this page**. Give a short meaning useful in play, with pronunciation or a plural where helpful. For example, on a Selowe voyage, `[selou]{lang="selw"}` is the navigator and `[selo]{lang="selw"}` is the sea-road. Explain ordinary words used in a special sense in the surrounding prose.
@@ -148,7 +150,7 @@ Follow the short list with separate links to the full cultural glossary and the 
 
 ### Read On
 
-Organize links by the questions that remain. Give each destination a clear purpose and link to the precise section when possible. “Choosing a name?” can lead to naming customs and the relevant lexicon. “Who can hear my petition?” can lead to the local court. Across the scenes, practical help and **Read On**, check for routes into geography and climate, settlements, history, society, government, diplomacy, military affairs, religion, the arts, language, magic, calendar and economy where the sources cover them. A useful link lets someone decide whether to follow it.
+Organize links by the questions that remain. Give each destination a clear purpose and link to the precise section when possible. “Choosing a name?” can lead to naming customs and the relevant lexicon. “Who can hear my petition?” can lead to the local court. Between **At a Glance** and **Read On**, check for routes into geography and climate, settlements, history, society, government, diplomacy, military affairs, religion, the arts, language, magic, calendar and economy where the sources cover them. A useful link lets someone decide whether to follow it.
 
 End this section with the GM link. Keep its label free of surprises.
 
@@ -156,7 +158,7 @@ End this section with the GM link. Keep its label free of surprises.
 
 End with **Everything in** followed by the land's name. Give direct jumps to the generated lists of polities, cultures and peoples, regions, settlements, sites, associations, houses and people. Use the land's own terms for each tier and explain unfamiliar labels. Include guilds, orders, fellowships and lineages. Use collapsible sections where supported.
 
-Group towns under the power that governs them and show public populations, largest first, where recorded. Leave room for independent settlements. Link to the polity's own account for detail. For a polity with a full account, pair key settlements with their estates. For a polity with a settlement index, use the index's own size threshold and its recorded total and urban populations. Keep a path to the smaller places too.
+Group towns under the power that governs them and show public populations, largest first, where recorded. Leave room for independent settlements. Link to the polity's own account for detail. A full account pairs key settlements with their estates. An index gives total and urban populations and lists towns over its stated size threshold. Keep a path to the smaller places too.
 
 Every relevant public note needs a path from the guide. A regional index can lead to a manor, a faith to its temples, a guild to its members and a language to its dictionary. A culture can span several regions and share its home with other peoples. Check both directions.
 
@@ -226,7 +228,7 @@ Follow the [content conventions](../README.md) for addresses, folders and public
 - **GM companion.** Use the same type, subtype, culture and folder, with `tags: [gm]`. Use the guide's stem plus `gm` for the shortcode, such as `khelathugm`. Give `name.full` the form _Au'Khelathu (GM)_ and include _Au'Khelathu Game Master's Companion_ in `name.en`. Check that only the player guide appears in the public guide list.
 - **Character companion.** Use `type: doc`, `subType: chargen` and `data.packFolder: adventurersguides`. Supply the required `data.culture` address. Set `data.guide` to the public guide for that culture when available. For example, pair `culture: khelathiclt` with `guide: doc-khelathuadvguide`.
 
-Keep lookup anchors predictable. Use `## Before You Go {#before-you-go}`, `## A Character from Here {#a-character-from-here}`, `## Glossary {#glossary}` and `## Read On {#read-on}`. Preserve existing inbound anchors when renaming headings. For the index use `## Everything in <Land> {#everything-in-<region shortcode>}` and stable subsection anchors. For a people spanning several lands, name the index for the people and give routes to each region.
+Keep lookup anchors predictable. Use `## At a Glance {#at-a-glance}`, `## Before You Go {#before-you-go}`, `## A Character from Here {#a-character-from-here}`, `## Glossary {#glossary}` and `## Read On {#read-on}`. Preserve existing inbound anchors when renaming headings. For the index use `## Everything in <Land> {#everything-in-<region shortcode>}` and stable subsection anchors. For a people spanning several lands, name the index for the people and give routes to each region.
 
 ### Character data
 
@@ -260,7 +262,7 @@ Use the resolved `terms` relation where available. Select by culture membership 
 
 ### Spelling and names
 
-Follow [Pronouncing Thalorna](../Lore/Pronouncing_Thalorna.md) for spelling and sounds and the gazetteer's [name rules](../README-gazeteer.md#mark-every-name) for first use. For a subject introduced by role in the opening or named in a quotation, first use falls where the guide next names that subject in prose. Use the full display name on first prose use and link it to the indexed note where one exists. Later mentions may use a familiar short form. For a subject without a note, use a typed `.name` span on first use. For the note's own proper name, use a `.name` span with `ref=` and no self-link.
+Follow [Pronouncing Thalorna](../Lore/Pronouncing_Thalorna.md) for spelling and sounds and the gazetteer's [name rules](../README-gazeteer.md#mark-every-name) for first use. For a subject introduced by role in the opening or named in a quotation, first use falls in the guide prose immediately afterward. Use the full display name on first prose use and link it to the indexed note where one exists. Later mentions may use a familiar short form. For a subject without a note, use a typed `.name` span on first use. For the note's own proper name, use a `.name` span with `ref=` and no self-link.
 
 Mark every word or name from a setting language with its language, including later mentions. Add `lang` to an existing name span. A common word such as `[gezan]{lang="khel"}` takes the same language mark each time. Check the dictionary and the language's own spelling and case in quoted speech. Never use italics to signal a foreign word. Names for places and peoples in the reader's own language take no language mark. Explain a familiar word with a local meaning, such as “entry,” where it occurs.
 
@@ -290,11 +292,16 @@ On both public pages apply the GM exclusion to **every** `notes` or `entries` re
 
 Use place ancestry for geographic coverage and culture membership for people and organizations. Verify the actual relations for the land. Adapt groupings, tiers, labels and inclusion rules. Copying the Khelathi political tiers to a confederation gives it an empire and provinces it may never have had. Check shared territories, ungoverned places, villages, districts, estates, fortifications and sites outside the main region. If a reliable relation is absent, use a direct link and report the missing field.
 
+## The portrait test
+
+Give a reader the player guide alone. Ask them to describe the character they would play. What do they take for granted? What do they find beautiful? What makes a life good? What do they fear, and what would they refuse to do even at a cost? Which choice facing their household draws them into play?
+
+Make a second portrait independently from the source notes. Compare the two. Different trades and opinions are welcome. If the guide misses a conviction, erases a disagreement or implies a freedom the person lacks, find the moment that gives the wrong impression and rewrite it. Keep this reading separate from the checks of spelling, markup and links.
+
 ## Before you finish
 
 - [ ] Read the hook alone. Identify what happens, what is distinctive and why the next paragraph matters. Check its credit, the transition and where the story pays off. Note the opening action, mood and final gesture in the pull request for comparison with other guides.
-- [ ] Run [the portrait test](#the-portrait-test) before review. Record both portraits in the pull request. Check what the guide leaves out or makes too easy.
-- [ ] Read up to each player question. Find the person, the work and the stakes that make the choice intelligible. Check that a visitor offered an opening has a reason to care about the same trouble.
+- [ ] Stop after the introduction. Suggest both a local character and a visitor, with a useful ability, a relationship and a decision. Find the present trouble again in a later decision. Compare who can act and who bears the cost.
 - [ ] Find the work of their own. Check that its words match the note that holds the work, that it has Rómandon and a translation beneath any picture, that the picture was drawn from a face, not generated, and that every piece of native writing on the page passes the test of use.
 - [ ] Play one exchange. Find a greeting, a reply and a refusal where recorded. Look up a safe form of address, a likely mistake and any known remedy. Compare a meal with a day's work, choose a route for the season and find the sign of danger.
 - [ ] Build a character by choice and another by rolling. Follow prerequisites, test table boundaries and confirm every path leads to a playable result. Distinguish sample odds from population estimates.
