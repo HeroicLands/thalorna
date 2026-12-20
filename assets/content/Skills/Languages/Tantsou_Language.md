@@ -424,6 +424,78 @@ data:
       gloss: dream
       concept: dream
       native: [{text: 󱁅, enc: tanttengchouenc}]
+    - form: dyau
+      class: v
+      field: Doing and describing
+      gloss: to break; to shatter; to split apart
+      concept: [break, shatter]
+      native: [{text: 󱅌, enc: tanttengchouenc}]
+    - form: nyau
+      class: v
+      field: Heaven, law and the order of things
+      gloss: to betray; to turn against one's lord
+      concept: [betray, rebel]
+      native: [{text: 󱅍, enc: tanttengchouenc}]
+    - form: gwing
+      class: n
+      field: Heaven, law and the order of things
+      gloss: omen; a portent of what will come
+      concept: [omen, portent]
+      native: [{text: 󱅎, enc: tanttengchouenc}]
+    - form: man
+      class: v
+      field: Doing and describing
+      gloss: to serve; to obey a lord
+      concept: [serve, obey]
+      native: [{text: 󱅏, enc: tanttengchouenc}]
+    - form: ding
+      class: n
+      field: Heaven, law and the order of things
+      gloss: seal; a stamp that makes an act official, also to seal
+      concept: [seal, stamp]
+      native: [{text: 󱅐, enc: tanttengchouenc}]
+    - form: two
+      class: v
+      field: Doing and describing
+      gloss: to petition; to file a formal request with an office
+      concept: [petition, request-formal]
+      native: [{text: 󱅑, enc: tanttengchouenc}]
+    - form: zhwi
+      class: n
+      field: Heaven, law and the order of things
+      gloss: standard form; a pattern or model that others follow
+      concept: [pattern, standard]
+      native: [{text: 󱅒, enc: tanttengchouenc}]
+    - form: gwei
+      class: n
+      field: Needs and common things
+      gloss: herb; a medicinal plant
+      concept: [herb, medicinal-plant]
+      native: [{text: 󱅓, enc: tanttengchouenc}]
+    - form: gwau
+      class: n
+      field: Needs and common things
+      gloss: yew; the evergreen tree
+      concept: [yew]
+      native: [{text: 󱅔, enc: tanttengchouenc}]
+    - form: gwai
+      class: n
+      field: Sky, land and the elements
+      gloss: ridge; a cliff face along a mountain line
+      concept: [ridge, cliff]
+      native: [{text: 󱅕, enc: tanttengchouenc}]
+    - form: gwa
+      class: n
+      field: People, rank and office
+      gloss: the Khazari; the stone-holding Elder people of the north
+      concept: [khazari]
+      native: [{text: 󱅖, enc: tanttengchouenc}]
+    - form: feng
+      class: n
+      field: People, rank and office
+      gloss: the Senali; the forest-keeping Elder people of the north
+      concept: [senali]
+      native: [{text: 󱅗, enc: tanttengchouenc}]
     - form: "hwenlei"
       class: "n"
       field: "Heaven, law and the order of things"
@@ -1626,6 +1698,7 @@ data:
       gloss: joy; felt delight and happiness
       concept: [joy, happiness]
       field: Senses and passions
+      native: [{text: 󱄟, enc: tanttengchouenc}]
     - form: han
       class: n
       gloss: pain; physical hurting and, in compounds of the heart, emotional distress
@@ -1705,33 +1778,43 @@ data:
       gloss: to feel; to experience a bodily or emotional impression
       concept: feel-verb
       field: Senses and passions
+      native: [{text: 󱄠, enc: tanttengchouenc}]
     - form: chin
       class: n
       gloss: fear; apprehension of danger
       concept: fear
       field: Senses and passions
       native: [{text: 󱄉, enc: tanttengchouenc}]
-    - {form: dye, class: n, gloss: sadness; sorrow, concept: sadness, field: Senses and passions}
+    - form: dye
+      class: n
+      gloss: sadness; sorrow
+      concept: sadness
+      field: Senses and passions
+      native: [{text: 󱅈, enc: tanttengchouenc}]
     - form: dan
       class: n
       gloss: anger; angry feeling
       concept: anger
       field: Senses and passions
+      native: [{text: 󱄡, enc: tanttengchouenc}]
     - form: din
       class: n
       gloss: hatred; lasting hostile feeling
       concept: hatred
       field: Senses and passions
+      native: [{text: 󱄢, enc: tanttengchouenc}]
     - form: deng
       class: n
       gloss: shame; felt dishonor or humiliation
       concept: shame
       field: Senses and passions
+      native: [{text: 󱄣, enc: tanttengchouenc}]
     - form: fo
       class: n
       gloss: conviction; subjective certainty, whether the belief is true or false; confidence in one's own capacity or an expected outcome
       concept: [confidence, certainty]
       field: Senses and passions
+      native: [{text: 󱄤, enc: tanttengchouenc}]
     - form: dwen
       class: n
       gloss: concern; caring attention to another's welfare
@@ -1764,12 +1847,22 @@ data:
       class: n
       gloss: body; the physical body of a living being
       field: Heaven, law and the order of things
+      native: [{text: 󱄥, enc: tanttengchouenc}]
     - form: mwi
       class: adj
       gloss: empty; containing none of the thing in question
       field: Doing and describing
-    - {form: mye, class: adj, gloss: full; filled to capacity, field: Doing and describing}
-    - {form: men, class: n, gloss: inside; interior, field: "Heaven, law and the order of things", native: [{text: 󱃞, enc: tanttengchouenc}]}
+      native: [{text: 󱄦, enc: tanttengchouenc}]
+    - form: mye
+      class: adj
+      gloss: full; filled to capacity
+      field: Doing and describing
+      native: [{text: 󱅋, enc: tanttengchouenc}]
+    - form: men
+      class: n
+      gloss: inside; interior
+      field: "Heaven, law and the order of things"
+      native: [{text: 󱃞, enc: tanttengchouenc}]
     - form: meng
       class: n
       gloss: outside; exterior
@@ -1785,6 +1878,7 @@ data:
       class: n
       gloss: weight; heaviness
       field: Heaven, law and the order of things
+      native: [{text: 󱄧, enc: tanttengchouenc}]
     - form: nai
       class: n
       gloss: upper part; region above
@@ -1809,6 +1903,7 @@ data:
       class: n
       gloss: point; a particular spot or position
       field: Heaven, law and the order of things
+      native: [{text: 󱄨, enc: tanttengchouenc}]
     - form: ben
       class: v
       gloss: to need; to require for a purpose or for wellbeing
@@ -1826,6 +1921,7 @@ data:
       gloss: to wait; to stay while expecting someone or something; as a request, wait
       concept: [wait, expression-wait]
       field: Doing and describing
+      native: [{text: 󱄩, enc: tanttengchouenc}]
     - form: bwen
       class: v
       gloss: to remain; to stay as or where one is
@@ -1837,7 +1933,12 @@ data:
       gloss: to help; to assist another in doing or enduring something; as an urgent request, help
       concept: [help, expression-help]
       field: Doing and describing
-    - {form: gi, class: v, gloss: to keep; to preserve or maintain, field: Doing and describing, native: [{text: 󱃧, enc: tanttengchouenc}]}
+      native: [{text: 󱄪, enc: tanttengchouenc}]
+    - form: gi
+      class: v
+      gloss: to keep; to preserve or maintain
+      field: Doing and describing
+      native: [{text: 󱃧, enc: tanttengchouenc}]
     - form: gei
       class: v
       gloss: to seek; to search for someone or something
@@ -1849,6 +1950,7 @@ data:
       gloss: command; an instruction that someone is to obey
       concept: command-noun
       field: People, rank and office
+      native: [{text: 󱄫, enc: tanttengchouenc}]
     - form: ging
       class: n
       gloss: value; worth in use or exchange
@@ -1859,6 +1961,7 @@ data:
       gloss: hard; resistant to pressure or bending
       concept: hard-texture
       field: Senses and passions
+      native: [{text: 󱄬, enc: tanttengchouenc}]
     - form: gwen
       class: adj
       gloss: soft; yielding to pressure
@@ -1870,11 +1973,13 @@ data:
       gloss: quick; fast in movement or in carrying out an act
       concept: fast
       field: Doing and describing
+      native: [{text: 󱄭, enc: tanttengchouenc}]
     - form: kei
       class: adj
       gloss: slow; taking much time to move or act
       concept: slow
       field: Doing and describing
+      native: [{text: 󱄮, enc: tanttengchouenc}]
     - form: kau
       class: adj
       gloss: long; extending far in space or time
@@ -1892,52 +1997,72 @@ data:
       gloss: wide; broad from side to side
       concept: wide
       field: Doing and describing
+      native: [{text: 󱄯, enc: tanttengchouenc}]
     - form: king
       class: adj
       gloss: narrow; restricted from side to side
       concept: narrow
       field: Doing and describing
+      native: [{text: 󱄰, enc: tanttengchouenc}]
     - form: kyau
       class: n
       gloss: strength; physical power or capacity to exert force
       field: Heaven, law and the order of things
-    - {form: fi, class: adj, gloss: cold; at a low temperature, concept: cold, field: The body}
+      native: [{text: 󱄱, enc: tanttengchouenc}]
+    - form: fi
+      class: adj
+      gloss: cold; at a low temperature
+      concept: cold
+      field: The body
+      native: [{text: 󱅉, enc: tanttengchouenc}]
     - form: fau
       class: adj
       gloss: hot; at a high temperature
       concept: hot
       field: Needs and common things
+      native: [{text: 󱄲, enc: tanttengchouenc}]
     - form: fwi
       class: adj
       gloss: healthy; hale, bodily well
       concept: healthy
       field: The body
-    - {form: fwo, class: adj, gloss: sick; ill, concept: sick, field: The body}
+      native: [{text: 󱄳, enc: tanttengchouenc}]
+    - form: fwo
+      class: adj
+      gloss: sick; ill
+      concept: sick
+      field: The body
+      native: [{text: 󱅊, enc: tanttengchouenc}]
     - form: fye
       class: v
       gloss: to injure; to cause bodily damage or pain
       concept: hurt-verb
       field: The body
+      native: [{text: 󱄴, enc: tanttengchouenc}]
     - form: fan
       class: v
       gloss: to grow; to increase in size or develop with life
       concept: grow
       field: Needs and common things
+      native: [{text: 󱄵, enc: tanttengchouenc}]
     - form: fing
       class: v
       gloss: to leave; to depart a place or person
       concept: leave
       field: Doing and describing
+      native: [{text: 󱄶, enc: tanttengchouenc}]
     - form: fwen
       class: v
       gloss: to happen; to occur
       concept: happen
       field: Doing and describing
+      native: [{text: 󱄷, enc: tanttengchouenc}]
     - form: fyau
       class: v
       gloss: to trade; to exchange goods or services
       concept: trade
       field: Doing and describing
+      native: [{text: 󱄸, enc: tanttengchouenc}]
     - form: hing yau
       class: n
       gloss: appearance; the visible form or look of someone or something
@@ -2000,6 +2125,7 @@ data:
       class: n
       gloss: salt; the edible mineral used to season food
       field: Heaven, law and the order of things
+      native: [{text: 󱄹, enc: tanttengchouenc}]
     - form: bai rwo
       class: n
       gloss: saltiness; the flavor of salt, used to describe a salty thing
@@ -2292,6 +2418,7 @@ data:
       class: n
       gloss: fatigue; bodily weariness after effort or loss of rest
       field: Heaven, law and the order of things
+      native: [{text: 󱄺, enc: tanttengchouenc}]
     - form: gau
       class: n
       gloss: stone; rock, the hard mineral material
@@ -2302,6 +2429,7 @@ data:
       class: n
       gloss: grain; a small discrete particle or speck
       field: Heaven, law and the order of things
+      native: [{text: 󱄻, enc: tanttengchouenc}]
     - form: sye
       class: n
       gloss: fiber; a slender strand, including a textile thread
@@ -2324,16 +2452,19 @@ data:
       gloss: animal; beast, an animal other than a person in ordinary usage
       concept: [animal, beast]
       field: Sky, land and the elements
+      native: [{text: 󱄼, enc: tanttengchouenc}]
     - form: shing
       class: n
       gloss: fish; an animal that lives in water and swims with fins
       concept: fish
       field: Sky, land and the elements
+      native: [{text: 󱄽, enc: tanttengchouenc}]
     - form: bye
       class: n
       gloss: seed; a reproductive seed of a plant
       concept: seed
       field: Sky, land and the elements
+      native: [{text: 󱄾, enc: tanttengchouenc}]
     - form: tin
       class: v
       gloss: to strike; to hit with a blow
@@ -2345,14 +2476,17 @@ data:
       gloss: to change; to turn into a different state or form
       concept: change-verb
       field: Doing and describing
+      native: [{text: 󱄿, enc: tanttengchouenc}]
     - form: cho
       class: v
       gloss: to join; to connect things or come together
       field: Doing and describing
+      native: [{text: 󱅀, enc: tanttengchouenc}]
     - form: cha
       class: v
       gloss: to send; to cause a person or thing to go to a destination
       field: Doing and describing
+      native: [{text: 󱅁, enc: tanttengchouenc}]
     - form: nong ja hing yui kai
       class: v
       gloss: "An ordinary sighted person can discern the blade in the stated viewing conditions: the blade is visible. Replace ja, blade, with the target object; this concerns its present discernibility, not an eyesight examination"
@@ -3394,6 +3528,7 @@ data:
       gloss: different; unlike in identity, form or quality
       concept: different
       field: Doing and describing
+      native: [{text: 󱅂, enc: tanttengchouenc}]
     - form: shyau
       class: adj
       gloss: same; identical in identity or in the respect being compared
@@ -3417,6 +3552,7 @@ data:
       gloss: less; smaller in quantity or degree
       concept: less
       field: Color and number
+      native: [{text: 󱅃, enc: tanttengchouenc}]
     - form: san
       class: part
       gloss: "at; in; on. A place or spatial noun precedes this particle: the house interior followed by this particle means inside the house"
@@ -4695,10 +4831,12 @@ data:
       class: n
       gloss: evidence; an observation or account that supports a claim
       field: Heaven, law and the order of things
+      native: [{text: 󱅄, enc: tanttengchouenc}]
     - form: jai
       class: n
       gloss: duty; obligation to perform an act
       field: Heaven, law and the order of things
+      native: [{text: 󱅅, enc: tanttengchouenc}]
     - form: bwo
       class: adj
       gloss: false; untrue; unreal when describing an apparent thing that does not exist
@@ -4710,11 +4848,13 @@ data:
       gloss: a human; a member of humankind, as distinct from the other speaking folk
       concept: human
       field: People, rank and office
+      native: [{text: 󱅆, enc: tanttengchouenc}]
     - form: gin
       class: adj
       gloss: natural; arising through the ordinary workings of living things or the physical world
       concept: natural
       field: Heaven, law and the order of things
+      native: [{text: 󱅇, enc: tanttengchouenc}]
     - form: mong dei
       class: call
       gloss: no; a general negative reply, literally is not so, used to deny an answer or reject a proposal
