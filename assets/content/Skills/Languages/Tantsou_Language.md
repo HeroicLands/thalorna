@@ -1620,6 +1620,7 @@ data:
       gloss: sensation; sensory awareness of an impression
       concept: sensation
       field: Senses and passions
+      native: [{text: 󱃵, enc: tanttengchouenc}]
     - form: hei
       class: n
       gloss: joy; felt delight and happiness
@@ -1630,62 +1631,75 @@ data:
       gloss: pain; physical hurting and, in compounds of the heart, emotional distress
       concept: pain
       field: The body
+      native: [{text: 󱃩, enc: tanttengchouenc}]
     - form: heng
       class: adj
       gloss: true; real; corresponding to what actually is
       concept: ["true", real]
       field: Doing and describing
+      native: [{text: 󱃤, enc: tanttengchouenc}]
     - form: lai
       class: adj
       gloss: good; favorable or ethically right in the context named
       concept: [good, right-ethical]
       field: Doing and describing
+      native: [{text: 󱃡, enc: tanttengchouenc}]
     - form: lau
       class: adj
       gloss: bad; harmful or ethically wrong in the context named
       concept: [bad, wrong-ethical]
       field: Doing and describing
+      native: [{text: 󱃪, enc: tanttengchouenc}]
     - form: lin
       class: n
       gloss: association; company; a bond between people
       field: Heaven, law and the order of things
+      native: [{text: 󱃥, enc: tanttengchouenc}]
     - form: yen
       class: n
       gloss: occasion; a particular moment or instance
       concept: moment
       field: Heaven, law and the order of things
+      native: [{text: 󱃚, enc: tanttengchouenc}]
     - form: long
       class: n
       gloss: time; duration
       concept: time
       field: Heaven, law and the order of things
+      native: [{text: 󱃝, enc: tanttengchouenc}]
     - form: yeng
       class: n
       gloss: thought; an idea entertained in the mind
       field: Heaven, law and the order of things
+      native: [{text: 󱃮, enc: tanttengchouenc}]
     - form: yui
       class: n
       gloss: ability; capacity to perform an act
       field: Heaven, law and the order of things
+      native: [{text: 󱃨, enc: tanttengchouenc}]
     - form: zhyau
       class: n
       gloss: permission; leave granted to perform an act
       field: Heaven, law and the order of things
+      native: [{text: 󱄈, enc: tanttengchouenc}]
     - form: jwo
       class: n
       gloss: thing; an object, matter or affair
       concept: thing
       field: Heaven, law and the order of things
+      native: [{text: 󱃛, enc: tanttengchouenc}]
     - form: jwen
       class: n
       gloss: cause; reason that explains an event
       concept: [cause, reason]
       field: Heaven, law and the order of things
+      native: [{text: 󱃱, enc: tanttengchouenc}]
     - form: jyau
       class: n
       gloss: intention; an aim deliberately held; a deliberate aim or an intended act, named as the intention itself
       concept: purpose
       field: Heaven, law and the order of things
+      native: [{text: 󱃲, enc: tanttengchouenc}]
     - form: chye
       class: v
       gloss: to feel; to experience a bodily or emotional impression
@@ -1696,6 +1710,7 @@ data:
       gloss: fear; apprehension of danger
       concept: fear
       field: Senses and passions
+      native: [{text: 󱄉, enc: tanttengchouenc}]
     - {form: dye, class: n, gloss: sadness; sorrow, concept: sadness, field: Senses and passions}
     - form: dan
       class: n
@@ -1721,25 +1736,30 @@ data:
       class: n
       gloss: concern; caring attention to another's welfare
       field: Heaven, law and the order of things
+      native: [{text: 󱄂, enc: tanttengchouenc}]
     - form: ren
       class: n
       gloss: part; portion of a whole
       concept: part
       field: Heaven, law and the order of things
+      native: [{text: 󱃟, enc: tanttengchouenc}]
     - form: reng
       class: n
       gloss: limit; boundary or point beyond which something does not extend
       field: Heaven, law and the order of things
+      native: [{text: 󱃬, enc: tanttengchouenc}]
     - form: ring
       class: n
       gloss: side; a direction or aspect relative to something
       concept: direction
       field: Heaven, law and the order of things
+      native: [{text: 󱃭, enc: tanttengchouenc}]
     - form: ryau
       class: n
       gloss: name; the word or words by which someone or something is called
       concept: name-noun
       field: People, rank and office
+      native: [{text: 󱃾, enc: tanttengchouenc}]
     - form: mau
       class: n
       gloss: body; the physical body of a living being
@@ -1749,16 +1769,18 @@ data:
       gloss: empty; containing none of the thing in question
       field: Doing and describing
     - {form: mye, class: adj, gloss: full; filled to capacity, field: Doing and describing}
-    - {form: men, class: n, gloss: inside; interior, field: "Heaven, law and the order of things"}
+    - {form: men, class: n, gloss: inside; interior, field: "Heaven, law and the order of things", native: [{text: 󱃞, enc: tanttengchouenc}]}
     - form: meng
       class: n
       gloss: outside; exterior
       field: Heaven, law and the order of things
+      native: [{text: 󱄄, enc: tanttengchouenc}]
     - form: ming
       class: n
       gloss: extent; length or reach along an axis; the distance or spatial extent between two points
       concept: distance
       field: Heaven, law and the order of things
+      native: [{text: 󱃼, enc: tanttengchouenc}]
     - form: myau
       class: n
       gloss: weight; heaviness
@@ -1767,18 +1789,22 @@ data:
       class: n
       gloss: upper part; region above
       field: Heaven, law and the order of things
+      native: [{text: 󱃣, enc: tanttengchouenc}]
     - form: nan
       class: n
       gloss: lower part; region below
       field: Heaven, law and the order of things
+      native: [{text: 󱃽, enc: tanttengchouenc}]
     - form: neng
       class: n
       gloss: front; region in front; in time compounds, the earlier part
       field: Heaven, law and the order of things
+      native: [{text: 󱃫, enc: tanttengchouenc}]
     - form: ning
       class: n
       gloss: rear; region behind; in time compounds, the later part
       field: Heaven, law and the order of things
+      native: [{text: 󱃠, enc: tanttengchouenc}]
     - form: nwen
       class: n
       gloss: point; a particular spot or position
@@ -1788,11 +1814,13 @@ data:
       gloss: to need; to require for a purpose or for wellbeing
       concept: need-verb
       field: Doing and describing
+      native: [{text: 󱃷, enc: tanttengchouenc}]
     - form: bing
       class: v
       gloss: to stop; to cease an act or motion; as an urgent request, stop
       concept: [stop, expression-stop]
       field: Doing and describing
+      native: [{text: 󱄀, enc: tanttengchouenc}]
     - form: bong
       class: v
       gloss: to wait; to stay while expecting someone or something; as a request, wait
@@ -1803,12 +1831,13 @@ data:
       gloss: to remain; to stay as or where one is
       concept: remain
       field: Doing and describing
+      native: [{text: 󱃰, enc: tanttengchouenc}]
     - form: byau
       class: v
       gloss: to help; to assist another in doing or enduring something; as an urgent request, help
       concept: [help, expression-help]
       field: Doing and describing
-    - {form: gi, class: v, gloss: to keep; to preserve or maintain, field: Doing and describing}
+    - {form: gi, class: v, gloss: to keep; to preserve or maintain, field: Doing and describing, native: [{text: 󱃧, enc: tanttengchouenc}]}
     - form: gei
       class: v
       gloss: to seek; to search for someone or something
@@ -1824,6 +1853,7 @@ data:
       class: n
       gloss: value; worth in use or exchange
       field: Heaven, law and the order of things
+      native: [{text: 󱃸, enc: tanttengchouenc}]
     - form: gong
       class: adj
       gloss: hard; resistant to pressure or bending
@@ -1834,6 +1864,7 @@ data:
       gloss: soft; yielding to pressure
       concept: soft
       field: Senses and passions
+      native: [{text: 󱄃, enc: tanttengchouenc}]
     - form: gyau
       class: adj
       gloss: quick; fast in movement or in carrying out an act
@@ -1849,11 +1880,13 @@ data:
       gloss: long; extending far in space or time
       concept: long
       field: Doing and describing
+      native: [{text: 󱃹, enc: tanttengchouenc}]
     - form: kou
       class: adj
       gloss: short; extending little in space or time
       concept: short
       field: Doing and describing
+      native: [{text: 󱃺, enc: tanttengchouenc}]
     - form: kan
       class: adj
       gloss: wide; broad from side to side
@@ -2244,14 +2277,17 @@ data:
       class: v
       gloss: to separate; to part or release one thing from another
       field: Doing and describing
+      native: [{text: 󱃻, enc: tanttengchouenc}]
     - form: yau
       class: n
       gloss: shape; form or outward configuration
       field: Heaven, law and the order of things
+      native: [{text: 󱃜, enc: tanttengchouenc}]
     - form: zhye
       class: n
       gloss: work; an activity or task performed with effort
       field: Heaven, law and the order of things
+      native: [{text: 󱃢, enc: tanttengchouenc}]
     - form: swo
       class: n
       gloss: fatigue; bodily weariness after effort or loss of rest
@@ -2270,16 +2306,19 @@ data:
       class: n
       gloss: fiber; a slender strand, including a textile thread
       field: Heaven, law and the order of things
+      native: [{text: 󱄆, enc: tanttengchouenc}]
     - form: sha
       class: n
       gloss: sun; the sun seen in the sky
       concept: sun
       field: Sky, land and the elements
+      native: [{text: 󱃳, enc: tanttengchouenc}]
     - form: shwen
       class: n
       gloss: plant; a living thing that grows rooted in the ground
       concept: plant
       field: Sky, land and the elements
+      native: [{text: 󱄅, enc: tanttengchouenc}]
     - form: song
       class: n
       gloss: animal; beast, an animal other than a person in ordinary usage
@@ -2300,6 +2339,7 @@ data:
       gloss: to strike; to hit with a blow
       concept: hit
       field: Doing and describing
+      native: [{text: 󱄇, enc: tanttengchouenc}]
     - form: tyau
       class: v
       gloss: to change; to turn into a different state or form
@@ -3324,26 +3364,31 @@ data:
       gloss: I; me, the speaker
       concept: i
       field: Doing and describing
+      native: [{text: 󱄐, enc: tanttengchouenc}]
     - form: shye
       class: pron
       gloss: you; the person or persons addressed
       concept: you-reference
       field: Doing and describing
+      native: [{text: 󱄕, enc: tanttengchouenc}]
     - form: wye
       class: dem
       gloss: this; these, the near or currently indicated referent
       concept: [this, these]
       field: Doing and describing
+      native: [{text: 󱄍, enc: tanttengchouenc}]
     - form: shei
       class: dem
       gloss: that; those, a farther or previously indicated referent
       concept: [that, those]
       field: Doing and describing
+      native: [{text: 󱄋, enc: tanttengchouenc}]
     - form: sheng
       class: adj
       gloss: other; additional or distinct from the person or thing in question
       concept: other
       field: Doing and describing
+      native: [{text: 󱃯, enc: tanttengchouenc}]
     - form: shong
       class: adj
       gloss: different; unlike in identity, form or quality
@@ -3354,16 +3399,19 @@ data:
       gloss: same; identical in identity or in the respect being compared
       concept: same
       field: Doing and describing
+      native: [{text: 󱃿, enc: tanttengchouenc}]
     - form: so
       class: adj
       gloss: whole; all, the complete thing or the entire relevant set
       concept: [whole, all]
       field: Color and number
+      native: [{text: 󱃦, enc: tanttengchouenc}]
     - form: swi
       class: adj
       gloss: more; greater in quantity or degree
       concept: more
       field: Color and number
+      native: [{text: 󱃴, enc: tanttengchouenc}]
     - form: rye
       class: adj
       gloss: less; smaller in quantity or degree
@@ -3373,73 +3421,88 @@ data:
       class: part
       gloss: "at; in; on. A place or spatial noun precedes this particle: the house interior followed by this particle means inside the house"
       field: Doing and describing
+      native: [{text: 󱄊, enc: tanttengchouenc}]
     - form: swen
       class: part
       gloss: "from; out of. The source precedes swen: zhong swen, from the house"
       field: Doing and describing
+      native: [{text: 󱄒, enc: tanttengchouenc}]
     - form: tswo
       class: part
       gloss: "to; toward. The goal precedes tswo: zhong tswo, toward the house"
       field: Doing and describing
+      native: [{text: 󱄎, enc: tanttengchouenc}]
     - form: tswi
       class: part
       gloss: "than; compared with. The comparison standard precedes tswi: len tswi swi nong means more people than two"
       concept: than
       field: Doing and describing
+      native: [{text: 󱄏, enc: tanttengchouenc}]
     - form: win
       class: part
       gloss: "with; together with. The companion precedes win: gen win, with the teacher"
       field: Doing and describing
+      native: [{text: 󱄚, enc: tanttengchouenc}]
     - form: wing
       class: part
       gloss: "for; for the sake or purpose of. The beneficiary or purpose precedes wing: zhei wing, for the child"
       concept: for-purpose
       field: Doing and describing
+      native: [{text: 󱄗, enc: tanttengchouenc}]
     - form: wi
       class: conj
       gloss: and; linking the two named items or clauses
       concept: and
       field: Doing and describing
+      native: [{text: 󱄔, enc: tanttengchouenc}]
     - form: tsa
       class: conj
       gloss: or; marking alternatives
       concept: or
       field: Doing and describing
+      native: [{text: 󱄓, enc: tanttengchouenc}]
     - form: tsau
       class: conj
       gloss: but; contrasting the two named items or clauses
       concept: but
       field: Doing and describing
+      native: [{text: 󱄖, enc: tanttengchouenc}]
     - form: tso
       class: conj
       gloss: because; following the cause clause. Yan shou jong tso nong zhong bwen means because rain falls, people stay home
       concept: because
       field: Doing and describing
+      native: [{text: 󱄜, enc: tanttengchouenc}]
     - form: syau
       class: conj
       gloss: if; following the condition. Yan shou jong syau nong zhong bwen means if rain falls, people stay home
       concept: if
       field: Doing and describing
+      native: [{text: 󱄙, enc: tanttengchouenc}]
     - form: tsin
       class: pron
       gloss: "what; the unknown person, thing or value asked about. A following noun specifies its kind: tsin nong, what person, asks who"
       concept: [question-what, expression-what]
       field: Doing and describing
+      native: [{text: 󱄌, enc: tanttengchouenc}]
     - form: wau
       class: num
       gloss: some; an unspecified nonzero portion or number
       concept: some
       field: Color and number
+      native: [{text: 󱄑, enc: tanttengchouenc}]
     - form: wui
       class: part
       gloss: whether; the closing marker of a yes-or-no question. Shye nau wui means do you come?
       concept: question-polar
       field: Doing and describing
+      native: [{text: 󱄘, enc: tanttengchouenc}]
     - form: bau
       class: call
       gloss: yes; affirmation of a question or acceptance of a proposal
       concept: yes
       field: Doing and describing
+      native: [{text: 󱄛, enc: tanttengchouenc}]
     - form: mong wan
       class: num
       gloss: zero; a tally containing no units
@@ -4627,6 +4690,7 @@ data:
       class: n
       gloss: possibility; a chance that an event can occur, independent of anyone's ability or permission
       field: Heaven, law and the order of things
+      native: [{text: 󱃶, enc: tanttengchouenc}]
     - form: hyau
       class: n
       gloss: evidence; an observation or account that supports a claim
@@ -4640,6 +4704,7 @@ data:
       gloss: false; untrue; unreal when describing an apparent thing that does not exist
       concept: ["false", unreal]
       field: Doing and describing
+      native: [{text: 󱄁, enc: tanttengchouenc}]
     - form: gwan
       class: n
       gloss: a human; a member of humankind, as distinct from the other speaking folk
