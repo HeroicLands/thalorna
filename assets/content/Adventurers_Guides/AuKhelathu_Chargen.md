@@ -5,7 +5,10 @@ type: doc
 subType: reference
 description: Choose or roll a home on the Zumelesh, the household that raised you, a trade, a name and a promise that takes you away.
 tags: []
-data: {packFolder: adventurersguides}
+data:
+  packFolder: adventurersguides
+  culture: khelathiclt
+  banner: artthalorna-none-image-khelathubnr
 ---
 
 "I make toys. The last one I made was a little man with a hoe. My mother took him across the river yesterday to work for my father."

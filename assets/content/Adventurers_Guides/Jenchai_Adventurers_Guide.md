@@ -5,7 +5,10 @@ type: doc
 subType: settingguide
 description: A player and GM introduction to Jenchai, the Nine Mountains east of Tantsou, where eight great lords hold the mountains, a young Emperor holds the court, and the vacant office of Teng Ja is the contest of the year.
 tags: []
-data: {packFolder: adventurersguides, culture: jenchaiclt}
+data:
+  packFolder: adventurersguides
+  culture: jenchaiclt
+  banner: artthalorna-none-image-easternstraitpoem
 ---
 
 > On the third morning the snow lay deep enough on the retainer's shoulders to keep its shape when he breathed.
@@ -57,6 +60,12 @@ The islanders hold that heaven withdrew the [[lore-mandatehvn|Celestial Mandate]
 **The one thing to understand first: faith kept is the whole of virtue.** A Jenchai stands where his lord's word puts him, and his worth is the faith he keeps with that lord. Evil is faith broken, and the person the Jenchai fear most is the one who belongs to no lord at all. Doja's question at the mooring roll, whose letter you carry, asks whom you serve. The retainer who does as he is told, argues once in the humble form and serves one name for fifty years is the admired man of the islands. The lord's wife who holds the keys of the hall until the heir is of age and then gives them up is the admired woman. Everything below runs on that bond, and so does every quarrel in this guide.
 
 **The second thing: the islands hold that the mountains speak, and only on the summit.** At every summit shrine a woman of the lord's house, and at every shrine but the Emperor's a few people of any caste seized by a fever beside her, dance to a drum until a voice comes on them that names itself as the lord's dead or the mountain. These are the [[affiliation-ninwo|Ninwo]], and they carry every rite the realm needs: the receiving of a new lord, the closing of each domain's year and the answer to the Emperor at the Dawn Rite. Inside the shrine gate a Ninwo outranks every minister you will ever bargain with, and a lord kneels to put a question. Outside it she has the standing of her birth and no name, and the same ministers sit above her in the hall. The islanders do not agree on what speaks through her, and what the voice says moves a house's standing for the year.
+
+## Images
+
+![[artthalorna-none-image-geesestanzapoem|Landscape with Flying Geese, with a Stanza of the Song of the Unnumbered Tower]]
+
+![[artthalorna-none-image-tsaigenforgepoem|The Forge of Tsaigen]]
 
 ## Eight Houses and a Court
 

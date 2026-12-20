@@ -111,6 +111,18 @@ Vary the scale of explanation. Begin with a concrete sight, sound, smell, action
 
 For an organization, name what a group does, what it wants, why it wants it, who helps it, and who stands in its way. Give important people the same depth. For creatures, explain their place in the environment and their relationship with neighboring communities. These connections make the notes useful for play without requiring every entry to contain an explicit adventure hook.
 
+## Let people have faults
+
+Give the inhabitants of every culture in Thalorna the full range of human temperament. Some are generous, some grasping. Some take their obligations seriously, some resent them, and some have discovered how profitable it can be to insist that other people fulfill theirs.
+
+A person may sincerely believe in an established order, benefit from it, enjoy its privileges and defend it vigorously. A person disadvantaged by that order may be spiteful, dishonest, ambitious or cruel. Neither wealth nor poverty, privilege nor exclusion, is a reliable guide to character.
+
+Resist the temptation to supply every disagreeable act with a sympathetic explanation. People sometimes do things because they are profitable, because they are enjoyable, because they dislike someone or because they believe they can get away with them.
+
+Show what a fault costs someone. A ferryman who bears a grudge can see a man running for the landing and push off a moment early. The same ferryman might risk his life to bring a stranger ashore in a flood.
+
+Give prospective player characters the same latitude. Leave room for ambition, vanity, resentment, appetite, cowardice and revenge alongside affection, loyalty, courage and duty. A character sketch can establish what someone has already done and leave the player to decide what happens next.
+
 ## Write sentences a reader understands on the first pass
 
 The prose of these notes is adult reference writing. A note's sentences average
@@ -1616,7 +1628,8 @@ fraud.
    without a self-link. Use `ref=` with the note's address, for example
    `[Azlet'kutu]{.name ref=affiliation-azletkutu lang="khel"}`. Add the language
    when it is not the prose language. Common-noun subjects stay ordinary nouns.
-5. **Later name mentions use plain text or language marks, with natural aliases allowed.**
+5. **Later mentions may use natural aliases.** Use plain text for English
+   names unless the Affiliation rule below calls for italics.
    Remove repeated semantic name marks or links, while judging useful structural,
    topic and navigation links by their role. Keep the language mark on every
    later mention of a name from a setting language.
@@ -1654,10 +1667,19 @@ Three things are not names:
 - **Emphasis on a word, a sentence or a clause.** Bold and italics carry
   emphasis independently of name marking.
 
-Italics have one use: stress a speaker would actually give, which is rare in
-prose. An ordinary word set in italics because it seemed important (_the
-mountains_, _the coast_, _eight million_) is as distracting as a stray bold, and
-it is the commonest mark of careless prose.
+**Affiliation names.** Italicize the English name of an Affiliation
+(`type: affiliation`) in prose only when it would otherwise appear in
+ordinary type. A link, bold styling (including a `.name` span) or a
+distinctive language typeface already distinguishes the name. Keep generic
+references in ordinary type.
+
+For example, write `[[affiliation-quietsong|The Quiet Song]]` on first use,
+`the _Quiet Song_` on a later mention and `the movement` for a generic
+reference.
+
+**Emphasis.** Reserve italic emphasis for stress a speaker would actually
+give. Avoid italicizing ordinary words simply because they seem important
+(_the mountains_, _the coast_, _eight million_).
 
 **An in-world word is never italic; it is marked with its language every time:**
 `[habad]{lang="khaz"}`, `[filnath]{lang="khaz"}`, `[gezan]{lang="khel"}`.
@@ -1668,6 +1690,17 @@ language. The build sets a word in that face only when the word is marked, and
 an unmarked in-world word looks like a word of the reader's language. The mark is checked against the language's dictionary, so a word is in
 the dictionary before a note uses it. Italic citations of in-world words in
 older notes are converted to marks when the note is next edited.
+
+**Inline translations of dialogue.** Put the spoken words in quotation
+marks and mark the setting language with `lang`.
+Keep the translation in the same paragraph, after any speaker attribution.
+Italicize only the translation and omit quotation marks around it.
+
+```markdown
+"[Vastuna karmata vanisa?]{lang="vedy"}" he asks carefully. _May the transaction bring prosperity?_
+
+"Eat first," says Prituraja.
+```
 
 **A culture's common words** are the in-world terms, a dozen at most, that
 players and GMs are expected to know. They are listed in the **Glossary** of the

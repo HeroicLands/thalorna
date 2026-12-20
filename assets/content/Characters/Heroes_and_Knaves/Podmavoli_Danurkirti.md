@@ -1,6 +1,6 @@
 ---
 shortcode: pdmvldnrkrt
-name: {full: Podmavoli Danurkirti, given: Podmavoli, clan: Danurkirti, vedy: [podmi]}
+name: {full: Podmavoli Danurkirti, given: Podmavoli, clan: Danurkirti, en: [Ink], vedy: [podmi]}
 type: being
 subType: character
 description: "A cartographer and scholar of Suvargeri who writes her commentary at an academy of Chendrapur and is drawing the Great Map for the Assembly of the Compact."
@@ -462,6 +462,8 @@ Podmavoli is a small woman of 5'2" and light build, with warm caramel skin, blac
 Podmavoli was born into the merchant family [Danurkirti]{.name data-type="affiliation/lineage"} in [[place-suvargeri|Suvargeri]], the gold-bearing temple-republic of the upper [[place-bharavarivr|Bharava]]. Her father kept a spice house and had little time for a daughter who drew buildings on the account-books. Her mother, who never called her anything but Podmi, gave her a box of colors. At twelve she was studying the mathematics of perspective and proportion, and her formal training came under Master [Anonda]{.name data-type="being/npc"}, a cartographer whose maps merchants, captains and great houses prized.
 
 She keeps her workshop in Suvargeri and goes down each dry season to an academy of [[place-chendrapur2|Chendrapur]], where she writes her commentary on the [Gold Constitution]{.name data-type="lore/law"}. It is read across the Vedyari classical tradition. Her maps carry watercolor washes, ochre for deserts and wave-lines for coasts, and they are accurate as well as beautiful.
+
+Among the foreign captains who buy her charts, she goes by the [[skill-vedyarlng#trade-names|trade name]] Ink. When asked how she came by it, she holds up both hands.
 
 ## The Great Map
 

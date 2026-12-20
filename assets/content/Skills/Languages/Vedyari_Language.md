@@ -7934,6 +7934,7 @@ data:
     - {name: tejanand, tongue: vedyari, built: [surta, tejva, mahva, anonda]}
     - {name: podmavoli, tongue: vedyari, built: [podma, avoli]}
     - {name: podmi, tongue: calling, built: [podmavoli]}
+    - {name: Ink, tongue: translation}
     - {name: danurkirti, tongue: vedyari, built: [danur, bedra, kirta, rajva]}
     - {name: pallovi, tongue: vedyari}
     - {name: draviksha, tongue: vedyari}
@@ -8790,6 +8791,14 @@ Formal address often includes patronymic constructions (_-suta_, _-vaya_: "offsp
 
 Beside the formal name, every Vedyari has a _calling name_, a short form of the given name used by kin and friends and offered rather than taken: _Podmavoli_ is _Podmi_ at home. It keeps the first one or two syllables of the given name and closes on _-u_, _-i_ or _-a_, or doubles the first syllable. The lexicon named below gives the rule in full, with the calling names the setting records.
 
+### Trade Names {#trade-names}
+
+A Vedyari who regularly works with foreigners may choose a _trade name_, usually a short word familiar to the people who will use it. A sailor might choose Moon, Blue or Spoon in the language of the port where he spends the winter. Some names recall a childhood incident or a favorite possession. Others are simply easy to say across a crowded quay.
+
+The bearer chooses the word freely. It need bear no relation in sound or meaning to the given name. A trade name carries no implication of intimacy and has no standing in court or temple.
+
+For example, [[being-pdmvldnrkrt|Podmavoli Danurkirti]] takes her calling name, [Podmi]{lang="vedy"}, from the first part of [Podmavoli]{lang="vedy"}. She takes her trade name, Ink, from the stains on her fingers.
+
 ## Lexicon
 
 The words of Vedyari, the rules a word is built by and a register of every Vedyari name the setting uses stand in the [[skill-vedyarlng#lexicon|Vedyari Lexicon]].
@@ -9135,9 +9144,9 @@ A person from a place takes _-i_: a [[place-rajepur|Rajepur]] man is a Rajepuri,
 
 **A vessel** is named for what it does or what is done to it: the coasting trader is _gentuta_, the tied one, for its sewn planks; the great merchantman is _utroka_, the riser; the river barge _bhornoka_, the carrier; the war galley _bhaundoka_, the fighter; and the great ship of the long passage _samedrin_, the sea-keeper.
 
-### Calling names
+### Calling names {#calling-names}
 
-A woman entered on the temple roll as _Podmavoli_ answers to _Podmi_ in her mother's kitchen. The long name is the formal one: it stands in records, in the temple and before a court, and it is the name a stranger uses. The short one is the _calling name_, used by kin and friends, and it is offered, never taken; the [[lore-vedyariclt|Vedyari]] culture note says what follows from that. Every calling name is cut from the given name by one rule, and it is never made from the clan name.
+A woman entered on the temple roll as [Podmavoli Danurkirti]{lang="vedy"} answers to [Podmi]{lang="vedy"} in her mother's kitchen. A stranger uses her full name unless she offers another. The [[lore-vedyariclt#names-and-introductions|courtesies of address]] distinguish a calling name, reserved for kin and friends, from a trade name she may offer to anyone. Every calling name is cut from the given name alone.
 
 **Counting syllables.** A syllable is counted by its vowel. Each vowel and diphthong is one syllable, so _Pritimaja_ has four: _pri·ti·ma·ja_. A single consonant between two vowels opens the second syllable; where several stand together, the first closes the syllable before and the rest open the next, as in _chan·dre·li_. A seam adds nothing of its own: where the joining has merged two vowels into one, as _podma_ and _avoli_ merge in _podmavoli_, the merged vowel is a single syllable, _pod·ma·vo·li_.
 

@@ -237,7 +237,7 @@ In the bamboo the light falls in vertical bars. The fresh pug-mark in the mud is
 
 # Dossier {#dossier}
 
-The Tiger is the largest cat, three to three and a half feet at the shoulder and nine to twelve feet long, four hundred to six hundred sixty pounds, a lone ambush hunter of jungle, tall grass, river margin and mountain forest. It lives in [[place-vedyarargn|Vedyara]] and the forested hills of [[place-tantsouregin|Tantsou]]. In the south it is sacred to the god of destruction and transformation, and its image is on temple walls, warrior shields and thrones. Killing one is either a supreme feat or a sacrilege, depending on the circumstances and the priesthood consulted.
+The Tiger is the largest cat, three to three and a half feet at the shoulder and nine to twelve feet long, four hundred to six hundred sixty pounds, a lone ambush hunter of jungle, tall grass, river margin and mountain forest. It lives in [[place-vedyarargn|Vedyara]] and the forested hills of [[place-tantsouregin|Tantsou]]. In Vedyara it is sacred to [[lore-rasikaradty|Rasikara]], the Flame of Renewal, and its image is on temple walls, warrior shields and thrones. Killing one is either a supreme feat or a sacrilege, depending on the circumstances and the priesthood consulted.
 
 ## Presentation
 
@@ -251,9 +251,13 @@ Tigers live in the jungle, tall grass, river margins and mountain forests of Ved
 
 Tigers live alone, a male holding twenty to forty square miles that he defends against rival males by calls, scent and sometimes a fight that kills both. A female's range is smaller and lies within his. They are active at dawn, dusk and night and rest by day in dense cover near water. They swim and lie in water readily. They hunt by ambush, locating prey by ear and scent, stalking for an hour or more to within thirty or fifty feet, and rushing the last ten to twenty yards. They kill with a bite to the throat or the back of the neck, and against big prey hook the animal down with a forepaw or hamstring it. They eat sixty to eighty pounds at a sitting and stay near a big carcass for days, dragging it to cover. A man-eater, usually an injured or old tiger that finds people easier to kill than deer, learns when villagers go to the well and which paths they take to the fields, and has taken victims from huts, boats and armed hunting parties.
 
-## What the Villages Do
+## What the Villages Do {#what-the-villages-do}
 
-The tiger is sacred to the god of destruction and transformation, and its image is on temple walls, shields and thrones. Villages on the jungle edge live within hearing of one and accept losses of stock as a toll. A human killed is met with grief and religious resignation, and the villagers raise a shrine at the spot. A man-eater, usually an old or injured animal, is hunted by the king's huntsmen, and killing one is a deed of heroism. Villagers walk to the fields in groups and wear masks on the back of the head.
+In Vedyara a village that loses cattle to a tiger may count the loss as a toll. Where a tiger has killed a person, the family raises a shrine. The king's huntsmen track down man-eaters, and killing one is a deed of heroism.
+
+In some villages along the [[place-mahanodi|Mahanodi]], when a tiger has been seen near the fields, the field hands walk out together. The last in line ties a wooden mask of Rasikara to the back of the head. A flame rises from a broken circle on the brow. Before setting out, someone at home rubs ash from the hearth into the carving.
+
+Some say a tiger hesitates to strike the face of its own god. Others say the painted eyes give it the impression that it has been seen. Whoever wears the mask undertakes to let nobody fall behind. If a child stops to mend a sandal, the whole line waits.
 
 ## Signs
 

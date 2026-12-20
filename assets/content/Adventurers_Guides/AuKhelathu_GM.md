@@ -5,7 +5,10 @@ type: doc
 subType: settingguide
 description: Run a first session on the Zumelesh, follow the grain through the empire's accounts, and choose adventures and encounters for the river, the marches and the burial grounds.
 tags: [gm]
-data: {packFolder: adventurersguides, culture: khelathiclt}
+data:
+  packFolder: adventurersguides
+  culture: khelathiclt
+  banner: artthalorna-none-image-khelathubnr
 ---
 
 **[[doc-khelathuadvguide|What your players see]]** opens at a boatman's bedside. Share it with [[doc-khelathichargen|Creating a Khelathi Character]]. Ask each player who helped them learn their trade. Ask which of those people could get them out of bed before dawn.

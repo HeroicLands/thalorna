@@ -120,9 +120,17 @@ Marriage is within the kulpa, arranged between households and settled by the eld
 
 A life climbs a ladder that the temple marks with the conch. The black conch sounds at a birth, at coming of age and at the last breath, and the household's own rungs sit between. An infant is named at eight days. A child hears [[lore-measuringcord|the Measuring Cord]] on the first morning of a year, before the letters and before the count. The young are taught a trade or a classical curriculum by a master, or a bow at [[place-danurkot|Danurkot]], where the academy's first lesson is that the station of the man beside you changes nothing inside the walls. A young adult is married within the kulpa and takes a place in the household's work. An adult sits in the sabhra when the village's turn comes, and holds a use-right in the janpoda's land. The old are _stovira_, elders, whose standing in the kulpa grows as their strength fails, and a Ritrija may walk out as an ascetic. The dying are the household's, with the lamp, and then the [[lore-kalavratadty|Kalavrata]]'s.
 
-## Two Names
+## Names and Introductions {#names-and-introductions}
 
-The temple school teaches names next, and its Ritrija gives the lesson as a warning. "You will learn two names for everyone here, and you will be given the second one late, if at all. The formal name—the given name and the clan, [[being-pdmvldnrkrt|Podmavoli Danurkirti]] in full—is what the temple writes in its rolls and what a court reads out, and it is what you say to anyone you have not been asked to call otherwise. The short one is the _calling name_, cut from the given name, and it belongs to kin and friends: her mother calls her Podmi. It is offered, never taken. Use a calling name nobody gave you and you have claimed a closeness you were not granted, and that is a presumption the household will remember." The rule a calling name is cut by stands in the [[skill-vedyarlng#lexicon|Vedyari Lexicon]].
+The temple school teaches names next, and its [Ritrija]{lang="vedy"} gives the lesson as a warning.
+
+"Suppose I send you to the house of [[being-pdmvldnrkrt|Podmavoli Danurkirti]] to collect a map. Her mother answers the door and calls up the stairs, '[Podmi]{lang="vedy"}, the children are here.' When the cartographer comes down, what do you call her?"
+
+"Podmavoli Danurkirti."
+
+Until she invites you to call her something else, you use the full name the temple writes in its rolls and the court reads aloud. The [[skill-vedyarlng#calling-names|calling name]], shortened from the given name, belongs to kin and friends. To use it uninvited is to claim a closeness you have yet to be granted, a presumption the household will remember.
+
+Down at the quays a foreign captain may know the cartographer only as Ink. Merchants, sailors, guides and others who work with foreigners often choose a [[skill-vedyarlng#trade-names|trade name]] that their customers can pronounce and remember. A captain may call her Ink on their first acquaintance and still be waiting for an invitation to call her [Podmi]{lang="vedy"} twenty years later.
 
 ## Water, Food and the Touched Thing
 
