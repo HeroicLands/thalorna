@@ -90,7 +90,7 @@ jobs:
     internal:
         needs: build
         if: ${{ needs.build.outputs.mode == 'internal' }}
-        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-site.yml@8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
+        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-site.yml@f0b4919bba1abe59bfca280bca1405f5634ee36e # main
         with:
             artifact-name: thalorna-site-publication
             package: thalorna

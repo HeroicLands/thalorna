@@ -39,7 +39,7 @@ permissions:
 
 jobs:
     release:
-        uses: HeroicLands/.github/.gitea/workflows/release-foundry-package.yml@8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
+        uses: HeroicLands/.github/.gitea/workflows/release-foundry-package.yml@f0b4919bba1abe59bfca280bca1405f5634ee36e # main
         with:
             package-kind: module
         # The release bot opens the Version Packages pull request, so its
