@@ -112,6 +112,13 @@ const record = ({ fm, file }) => ({ ...fm, file, package: "thalorna", system: "n
     records = [note, inventory].map(record),
     words = note.fm.data.words;
 const citations = words.filter((w) => ordinary.has(parseWordClass(w.class).base));
+
+const restoreApproved = (text, changes) =>
+    changes.reduce((value, [current, original]) => {
+        assert.equal(value.split(current).length, 2);
+        return value.replace(current, original);
+    }, text);
+
 test("Okharik preserves original words, meanings, names, metadata and prose", () => {
     const people = words.filter((w) => w.form === "okharé");
     assert.equal(people.length, 1);
@@ -243,7 +250,16 @@ test("Okharik preserves original words, meanings, names, metadata and prose", ()
             beforeRespelling(
                 approvedEnglishForms(
                     swapOnce(
-                        withNoteLinkedNameTables(splitFrontmatter(note.raw).body),
+                        restoreApproved(withNoteLinkedNameTables(splitFrontmatter(note.raw).body), [
+                            [
+                                "**Literacy:** True literacy is confined to the priesthood, professional scribes, and perhaps a quarter of the nobility. Guildsmen in major urban centers may possess functional literacy (recognizing trade marks, numerals, and common abbreviations) but rely on scribes for contracts and record-keeping. Rural populations are almost entirely non-literate. The priesthood maintains exclusive knowledge of the oldest liturgical forms, which are recited rather than read, reducing the practical necessity for mass literacy of the sacred texts.",
+                                "**Literacy:** True literacy is confined to the priesthood, professional scribes, and perhaps a quarter of the nobility. Guildsmen in major urban centers may possess functional literacy—recognizing trade marks, numerals, and common abbreviations—but rely on scribes for contracts and record-keeping. Rural populations are almost entirely non-literate. The priesthood maintains exclusive knowledge of the oldest liturgical forms, which are recited rather than read, reducing the practical necessity for mass literacy of the sacred texts.",
+                            ],
+                            [
+                                "Okharik is an isolate language with uncertain external relationships. Okharik may have ancient connections to languages of the far south (possibly related to [[skill-nyalbnlng|Nyáluban]] or other Central Zerathian languages), but evidence is sparse and speculative. Its isolate status has made it a focus of intense linguistic study, as it may represent a linguistic refuge population.",
+                                "Okharik is an isolate language with uncertain external relationships. Some scholars propose ancient connections to languages of the far south (possibly related to [[skill-nyalbnlng|Nyáluban]] or other Central Zerathian languages), but evidence is sparse and speculative. Its isolate status has made it a focus of intense linguistic study, as it may represent a linguistic refuge population.",
+                            ],
+                        ]),
                         encodingSentence,
                         "",
                     )

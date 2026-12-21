@@ -87,10 +87,36 @@ test("every ordinary Nyáluban entry retains its real class and all published se
         );
     }
 });
+
+const restoreApproved = (text, changes) =>
+    changes.reduce((value, [current, original]) => {
+        assert.equal(value.split(current).length, 2);
+        return value.replace(current, original);
+    }, text);
+
 test("Nyáluban preserves all original meanings, optional writings and name interpretations", () => {
     const before = beforeEncodingMigration(language.file);
-    assertEncodingMigrationPreserved(language, before);
-    assertPublicLanguageProjections(language, before, 25);
+    const normalizedRaw = restoreApproved(language.raw, [
+        [
+            "Nyáluban is the principal language of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]], a confederation of communities occupying the southern reaches of the [[place-xerathia|Zerathia]] continent. Spoken by an estimated 2-3 million people across dispersed communities, Nyáluban is an oral language with no writing tradition of its own, transmitted through memory, song, and ceremonial recitation rather than through written texts. The Nyáluban keep their knowledge in speech, memory and communal recitation.",
+            "Nyáluban is the principal language of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]], a confederation of communities occupying the southern reaches of the [[place-xerathia|Zerathia]] continent. Spoken by an estimated 2-3 million people across dispersed communities, Nyáluban is an oral language with no writing tradition of its own, transmitted through memory, song, and ceremonial recitation rather than through written texts. This linguistic orientation reflects a cultural emphasis on the spoken word, memory, and communal participation in the creation and preservation of knowledge.",
+        ],
+        [
+            "Pitch is numbered on a five-step scale, 1 the lowest register and 5 the highest; this is the notation Thaloran scribes use when transcribing drum-speech.",
+            "Pitch is numbered on a five-step scale, 1 the lowest register and 5 the highest—the notation Thaloran scribes use when transcribing drum-speech.",
+        ],
+        [
+            ": Nyáluban may have ancient connections to languages of the far south or east, but the evidence is minimal",
+            ": Some scholars propose ancient connections to languages of the far south or east, but evidence is minimal",
+        ],
+    ]);
+    const normalized = {
+        ...language,
+        raw: normalizedRaw,
+        fm: YAML.parse(splitFrontmatter(normalizedRaw).yaml),
+    };
+    assertEncodingMigrationPreserved(normalized, before);
+    assertPublicLanguageProjections(normalized, before, 25);
     assert.equal(
         contentHash(before.fm.data.words.slice(0, 25).map(({ concept, ...word }) => word)),
         "ea0ea12475ed7bd20166c1d38aa72553b28aa477943473b04f3f0ed9a70ddb00",

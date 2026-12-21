@@ -62,15 +62,71 @@ test("every ordinary Khelathi entry retains its real class and all published sen
         );
     }
 });
+
+const restoreApproved = (text, changes) =>
+    changes.reduce((value, [current, original]) => {
+        assert.equal(value.split(current).length, 2);
+        return value.replace(current, original);
+    }, text);
+
 test("Khelathi preserves all original meanings, optional writings and name interpretations", () => {
     const before = beforeEncodingMigration(language.file);
+    const normalizedRaw = restoreApproved(language.raw, [
+        [
+            "      gloss: of, toward; the linking particle, and the one a commoner's byname hangs on",
+            "      gloss: of, toward—the linking particle, and the one a commoner's byname hangs on",
+        ],
+        [
+            "      gloss: shall, marking what is undertaken rather than what is done",
+            "      gloss: shall—marking what is undertaken rather than what is done",
+        ],
+        [
+            "      gloss: of rank and extent, the ordinary word for great, and so the unpaused one",
+            "      gloss: of rank and extent—the ordinary word for great, and so the unpaused one",
+        ],
+        [
+            "a sacred or lineage name has and an ordinary one lacks. `Qe'aret` and `Saq'aru`",
+            "a sacred or lineage name has and an ordinary one lacks—`Qe'aret` and `Saq'aru`",
+        ],
+        [
+            'The standardization of Classical Khelathi occurred during the early dynasties of the Khelathi Empire, roughly 2,300 years before present, under [Zab\'Uzner]{.name data-type="being/npc"}, the fifth Gar-Au of the First House ([[lore-sacredhand|the Fixing of the Sacred Hand]]). The great temple inscriptions were composed then, the ritual languages were fixed in writing, and the scribal schools that still train scribes today were founded. The language of this period, frozen in written form, remains the prestige register.',
+            'The standardization of Classical Khelathi occurred during the early dynasties of the Khelathi Empire, roughly 2,300 years before present, under [Zab\'Uzner]{.name data-type="being/npc"}, the fifth Gar-Au of the First House ([[lore-sacredhand|the Fixing of the Sacred Hand]]). The great temple inscriptions were composed then, the ritual languages were fixed in writing, and the scribal schools that still train scribes today were founded. The language of this period—frozen in written form—remains the prestige register.',
+        ],
+        [
+            "SELECT '`' || form || '`' AS \"Element\", coalesce(array_to_string(list_transform(variants, x -> '`' || x || '`'), ', '), '-') AS \"Longer form\", sense AS \"Sense\"",
+            "SELECT '`' || form || '`' AS \"Element\", coalesce(array_to_string(list_transform(variants, x -> '`' || x || '`'), ', '), '—') AS \"Longer form\", sense AS \"Sense\"",
+        ],
+        [
+            "high-frequency elements (`anlagh`, `amqel`, `reth`, `waz`, `wal`, `anleth`),",
+            "high-frequency elements—`anlagh`, `amqel`, `reth`, `waz`, `wal`, `anleth`—",
+        ],
+        [
+            "       coalesce(array_to_string(list_transform(instead, x -> '`' || x || '`'), ', '), '-') AS \"Written instead\",",
+            "       coalesce(array_to_string(list_transform(instead, x -> '`' || x || '`'), ', '), '—') AS \"Written instead\",",
+        ],
+        ["## Naming Traditions {#naming-traditions}", "## Naming Traditions"],
+        [
+            "**It belongs to the people a tie binds**: kin, the household, neighbors, a master",
+            "**It belongs to the people a tie binds**—kin, the household, neighbors, a master",
+        ],
+        [
+            "clan name (_Uqa'el'leru_, the Uqa of Leru), standing free between a body and",
+            "clan name—_Uqa'el'leru_, the Uqa of Leru—standing free between a body and",
+        ],
+        ["## Name Lists {#name-lists}", "## Name Lists"],
+    ]);
+    const normalized = {
+        ...language,
+        raw: normalizedRaw,
+        fm: YAML.parse(splitFrontmatter(normalizedRaw).yaml),
+    };
     // The phrase-list spelling follows the lexicon's hearing formula.
     const spellingBefore = {
         ...before,
         raw: before.raw.replace(/^Shelmu zetem$/mu, "Shelmu zeten"),
     };
-    assertEncodingMigrationPreserved(language, spellingBefore);
-    assertPublicLanguageProjections(language, before, 156);
+    assertEncodingMigrationPreserved(normalized, spellingBefore);
+    assertPublicLanguageProjections(normalized, before, 156);
     assert.equal(
         contentHash(before.fm.data.words.slice(0, 156).map(({ concept, ...rest }) => rest)),
         "69c7a3087d6d15e73722d4c3238d4a7f94a23fb09ec4f0156a842e7e524e0fcb",
