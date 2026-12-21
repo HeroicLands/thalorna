@@ -10530,6 +10530,26 @@ data:
     - {name: skarrholt, tongue: other}
     - {name: vargmoot, tongue: other}
     - {name: stennvik, tongue: other}
+    - {name: amarza, tongue: vylari, kind: given}
+    - {name: ardelen, tongue: vylari, kind: byname}
+    - {name: brakarates, tongue: vylari, kind: byname}
+    - {name: dalmeras, tongue: vylari, kind: given}
+    - {name: daronis, tongue: vylari, kind: byname}
+    - {name: halzoras, tongue: vylari, kind: given}
+    - {name: helarkales, tongue: vylari, kind: byname}
+    - {name: ilvenas, tongue: vylari, kind: given}
+    - {name: kandrol, tongue: vylari}
+    - {name: kelvaras, tongue: vylari, kind: given}
+    - {name: kolvenas, tongue: vylari, kind: given}
+    - {name: mardovanes, tongue: vylari, kind: byname}
+    - {name: paldor, tongue: vylari, kind: place}
+    - {name: sarkelis, tongue: vylari, kind: byname}
+    - {name: sathemar, tongue: vylari, kind: given}
+    - {name: torzemos, tongue: vylari, kind: given}
+    - {name: varkalenis, tongue: vylari, kind: byname}
+    - {name: vendaren, tongue: vylari, kind: byname}
+    - {name: zarmelas, tongue: vylari, kind: given}
+    - {name: viléria, tongue: vylari, kind: place}
   retired:
     - {form: Campus Vylaris, instead: Vilarpolthamis, why: an Earth phrase for the city commons}
     - {form: Viridarium, instead: Velmiros, why: an Earth word for the city green}

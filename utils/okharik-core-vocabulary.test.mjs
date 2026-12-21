@@ -440,6 +440,19 @@ const approvedRegisterRows = () => [
     { name: "Tarembe", tongue: "okharik", kind: "place" },
     { name: "Thumbel", tongue: "okharik", kind: "place" },
     { name: "Ukhedo", tongue: "okharik", kind: "given" },
+    { name: "Kithma Rembi", tongue: "okharik", kind: "given" },
+    { name: "Mbika Pánawe", tongue: "okharik", kind: "given" },
+    { name: "Bérathi Kárambi", tongue: "okharik", kind: "given" },
+    { name: "Ezoro Jándaka", tongue: "okharik", kind: "given" },
+    { name: "Kwathor Mbasu", tongue: "okharik", kind: "given" },
+    { name: "Mbeleth Órungi", tongue: "okharik", kind: "given" },
+    { name: "Ngoro Mbúlawe", tongue: "okharik", kind: "given" },
+    { name: "Nyora Lémberi", tongue: "okharik", kind: "given" },
+    { name: "Omilo Tárombu", tongue: "okharik", kind: "given" },
+    { name: "Éwura Tébara", tongue: "okharik", kind: "given" },
+    { name: "Fúmbari Mákora", tongue: "okharik", kind: "given" },
+    { name: "Omare Sónkara", tongue: "okharik", kind: "given" },
+    { name: "Ngalu Rómara", tongue: "okharik", kind: "given" },
     ...settlementRegisterRows(),
 ];
 /** Settlement names coined for the Okharis tables, each a head word and a word of belonging. */
@@ -522,7 +535,7 @@ function originalDigest(fm) {
 const cloneFm = () => structuredClone(note.fm);
 const approvedNames = new Set(approvedRegisterRows().map((r) => romanCase(r).name));
 test("Okharik register additions are exactly the approved rows", () => {
-    assert.equal(approvedRegisterRows().length, 12 + settlementRegisterRows().length);
+    assert.equal(approvedRegisterRows().length, 25 + settlementRegisterRows().length);
     assert.equal(originalDigest(note.fm), ORIGINAL_DIGEST);
     const present = note.fm.data.register.filter((r) => approvedNames.has(r.name));
     assert.deepEqual(present.map((r) => r.name).sort(), [...approvedNames].sort());

@@ -6480,6 +6480,13 @@ data:
     - {name: Thuavail, tongue: kalihari, built: [thua-, vail-], gloss: swift gleam}
     - {name: Reivail, tongue: kalihari, built: [rei-, vail-], gloss: old gleam}
     - {name: Theivail, tongue: kalihari, built: [thei-, vail-], gloss: bright gleam}
+    - {name: koaluithei, tongue: kalihari, kind: given}
+    - {name: luithei, tongue: kalihari, kind: given}
+    - {name: korivani, tongue: kalihari, kind: given}
+    - {name: luathin, tongue: kalihari, kind: given}
+    - {name: ithovali, tongue: kalihari, kind: given}
+    - {name: theimanu, tongue: kalihari, kind: given}
+    - {name: kuomanei, tongue: kalihari, kind: byname}
   retired:
     - {form: Sinale, instead: Senali, why: "respelled to Pronouncing Thalorna"}
     - {form: Sinalean, instead: Senalian, why: "respelled to Pronouncing Thalorna"}

@@ -256,7 +256,32 @@ test("Kalihari keeps the complete original stock, body and reserved interpretati
     delete meta.data.roman;
     meta.data.fields = meta.data.fields.slice(0, 3);
     meta.data.affixes = meta.data.affixes.filter((affix) => !PLACE_ENDINGS.includes(affix.form));
-    meta.data.register = withoutApprovedKinds(meta.data.register);
+    // The name tables also give these six personal names and the lineage name Kuomanei.
+    const addedNames = [
+        "koaluithei",
+        "luithei",
+        "korivani",
+        "luathin",
+        "ithovali",
+        "theimanu",
+        "kuomanei",
+    ];
+    assert.deepEqual(
+        meta.data.register.filter((row) => addedNames.includes(row.name)),
+        [
+            ...["koaluithei", "luithei", "korivani", "luathin", "ithovali", "theimanu"].map(
+                (name) => ({
+                    name,
+                    tongue: "kalihari",
+                    kind: "given",
+                }),
+            ),
+            { name: "kuomanei", tongue: "kalihari", kind: "byname" },
+        ],
+    );
+    meta.data.register = withoutApprovedKinds(
+        meta.data.register.filter((row) => !addedNames.includes(row.name)),
+    );
     assert.equal(hash(meta), "981c88da5dd11d7ef158fe0592a8f0bf6b7eaa6335c65f7f8ea4f43c38210d98");
     const body = REVISED_BODY_LINES.reduce(
         (text, [original, revised]) => text.replace(revised, original),

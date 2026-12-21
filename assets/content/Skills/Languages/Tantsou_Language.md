@@ -5943,6 +5943,11 @@ data:
       gloss: "sigil; a sign of sorcery carved into stone, literally sorcery blade path"
       built: [dwo, ja, dou]
       field: "Heaven, law and the order of things"
+    - form: leigen
+      class: n
+      field: "People, rank and office"
+      gloss: "spirit master, a priest who deals with spirits"
+      built: [lei, gen]
   icon: icon-speaking
   templatePriority: null
   parent: sohl-note-skill-lang

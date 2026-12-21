@@ -20,6 +20,7 @@ languages:
     dunh: { tag: art-x-dunh, note: skill-dunharlng }
     ekpe: { tag: art-x-ekpe, note: skill-ekpelulng }
     elav: { tag: art-x-elav, note: skill-elvndrlng }
+    eska: { tag: art-x-eska, note: skill-eskarilng }
     gruk: { tag: art-x-gruk, note: skill-grukarlng }
     helo: { tag: art-x-helo, note: skill-helonclng }
     hvar: { tag: art-x-hvar, note: skill-hvarnlng }
