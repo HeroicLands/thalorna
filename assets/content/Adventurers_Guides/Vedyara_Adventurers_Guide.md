@@ -227,7 +227,7 @@ Much of a Vedyari's devotion takes place outside the temple. A master builder co
 
 When the rains have passed, the pilgrim hostels begin to fill.
 
-In the little port of [[place-bharavamukha|Bharavamukha]], a young woman named [jasili]{.name data-type="being/npc" lang="vedy"} sits beside the hearth with a length of cord across her knees. Tomorrow she sets out on the pilgrim road.
+In the little port of [[place-bharavamukha|Bharavamukha]], a young woman named [Jasili]{.name data-type="being/npc" lang="vedy"} sits beside the hearth with a length of cord across her knees. Tomorrow she sets out on the pilgrim road.
 
 She is going to walk the length of the [[place-bharavarivr|Bharava]], from the sea to the ice. Six hundred miles of forest lie between her and the highlands, and beyond the highlands lies [[place-bhrvprbhav|Bharavaprabhava]], the sacred spring beneath the glacier where the river begins.
 
@@ -720,7 +720,7 @@ There are some six thousand temple republics in Vedyara. Many share a river with
 
 Once every twelve years, a quarter of a million pilgrims gather on [[place-melkaground|the Melka Ground]] for forty days of worship and deliberation. The first thirty days belong to the gods. In the last ten, the priests and elders of the republics settle boundary disputes, agree upon the sharing of river waters and establish the terms of trade for the next twelve years. Decisions are reached by consensus. No republic is compelled to abide by them, but few can afford to lose the goodwill of their neighbors.
 
-The gathering is called the [mahva-melka]{.name data-type="lore/gathering" lang="vedy"}. The republics send their delegations according to the river from which they draw their water. The kingdoms and the great cities of Chendrapur and Vyalendra have seats of their own.
+The gathering is called the [Mahva-Melka]{.name data-type="lore/gathering" lang="vedy"}. The republics send their delegations according to the river from which they draw their water. The kingdoms and the great cities of Chendrapur and Vyalendra have seats of their own.
 
 Preparations occupy the better part of two years.
 
