@@ -47,6 +47,10 @@ Merchants from [[place-nepaxel|Ne' P'ashel]] send goods down the river for the p
 
 [[being-chakulish|Ch'akul Ish]] is the Ne'kalmah. He is said to keep a second set of cords that the inspectors never see. A fisherman's son who owns three trading canoes can build in the upper city, and the priesthood takes its levy from every cargo.
 
+## History {#history}
+
+The earliest records on the realm's cords already show the priests taking a levy on cargo. See the history of [[affiliation-ixbaltzaku#history|Ish'bal Tsa'ku]].
+
 ## See Also {#see-also}
 
 [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]]

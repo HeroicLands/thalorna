@@ -45,6 +45,10 @@ Two Shell Chiefs have already sent canoes down the gulf coast, farther than any 
 
 :::
 
+## History {#history}
+
+The overview tells how Tamoska the Gatherer founded Hayo Pokta. The history of [[affiliation-tokchiaska#history|Tokchi Aska]] explains how the One Fire came together as a kingdom and broke apart, and when Hayo Pokta became its seat.
+
 ## See Also {#see-also}
 
 [[affiliation-tokchiaska|Tokchi Aska]]

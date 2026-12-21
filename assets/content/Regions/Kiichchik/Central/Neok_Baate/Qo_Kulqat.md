@@ -44,6 +44,10 @@ The great vein behind the city is nearly worked out. The miners have followed it
 
 A Ts'enmah rules the city by descent, and names his heir in a public rite while the heir is still a child. Q'o Kul'qat pays tribute to [[affiliation-ixilankul|Ish'ilankul]], in jade, on its own day and by its own envoy, and it admits no steward from any other city to count it. It makes its own wars and its own peace. Its chosen enemy is Kul'taq'an. In the war month the war-leaders of Kul'taq'an come down off the plateau to take captives in the city's fields, and the captive-takers of the second pyramid go up to take theirs, and each city tries to ransom its nobles from the other and is refused.
 
+## History {#history}
+
+Q'o Kul'qat records its rulers on the carved stones described under The Carvers. For the history of the isthmus, see [[affiliation-neokbaate#history|Ne'ok Ba'ate]].
+
 ## See Also {#see-also}
 
 [[lore-housename|The House Name]]

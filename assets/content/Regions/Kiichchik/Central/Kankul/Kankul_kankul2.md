@@ -55,6 +55,10 @@ The Ts'enmah knows that the court of Ish'ilankul wants K'ankul's partnership red
 
 [[being-tsltlishkksh|Ts'ultel Ishkul K'ushi]] is the Ts'enmah. The Star House is not his, and he feeds its reckoners, guards its tower and takes the credit for its tables. The city's rivals in the reckoning are [[place-nechakalkul|Ne' Ch'akalkul]] and its neighbors, and the contest is one of discoveries and buildings rather than armies. K'ankul stands in the Ish'ilankul court's sights as a partner of the faith that some there would reduce to plain tribute.
 
+## History {#history}
+
+The city's white stone and its Star House are described in the sections above. K'ankul is the seat of the realm of the same name. See the history of the realm of [[affiliation-kankul#history|K'ankul]].
+
 ## See Also {#see-also}
 
 [[affiliation-kankul|K'ankul]]

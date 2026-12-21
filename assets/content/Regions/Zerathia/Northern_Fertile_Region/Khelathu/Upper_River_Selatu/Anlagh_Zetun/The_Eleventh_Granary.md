@@ -17,15 +17,15 @@ data:
 
 The Eleventh Granary stands at the end of the granary row of [[place-anlaghzetun|Anlagh-Zetun]], a dome like the others, with its door bricked and plastered over. It is a _zelqezat_ (a blood-field, "the place of a battle left unread"), the second in Khelathi memory, and it is a withering one: the grain around it spoils.
 
-## How It Was Made
+## How It Was Made {#history}
 
-In 2298 ST (188 AF) the Halzi'a of the selat broke the god-king's guard at the granary gates ([[lore-sealedgran|the Battle of the Sealed Granaries]]). Several thousand lay dead between the domes, the guard and the levies together, and the living had no grain to pay the embalmers. One granary had been emptied to feed the guard, and the dead of both sides were thrown into it and shut in, with no rite said and no name entered. The selat meant to open it when the rites could be paid for. It never has.
+In 2298 ST (188 AF) the Halzi'a, lord of the district called the selat, broke the god-king's guard at the granary gates ([[lore-sealedgran|the Battle of the Sealed Granaries]]). Several thousand lay dead between the domes, the guard and the levies together, and the living had no grain to pay the embalmers. One granary had been emptied to feed the guard, and the dead of both sides were thrown into it and shut in, with no rite said and no name entered. The selat meant to open it when the rites could be paid for. It never has.
 
 ## What Is There
 
 The field is a **withering, contained**. The kind comes out of what the dead died wanting, and they died wanting grain: in the granaries beside the eleventh the stored wheat spoils first, the dry domes breed rot and weevil, and the tallies never balance. The sickness does not spread past the granary row. The wheatland around the city is as rich as any in the basin.
 
-Its thinness is **moderate**, and it follows hunger and not the season. In a full year it is a bricked dome with a bad name. In a lean year the wall sweats, and the guard on the row hears grain poured inside. Anyone who lingers meets the dead's one fixation, and sleepers within sight of the dome dream the gates: the crush, the hunger and the hands. Nothing on the field kills by its own hand. A clerk who works the row night after night can lose his sleep and his nerve, and the worst cases are scribes who hear a count that is not there.
+The field poses a moderate danger. Hunger determines how dangerous it is, whatever the season. In a full year it is a bricked dome with a bad name. In a lean year the wall sweats, and the guard on the row hears grain poured inside. Anyone who lingers meets the dead's one fixation, and sleepers within sight of the dome dream the gates: the crush, the hunger and the hands. Nothing on the field kills by its own hand. A clerk who works the row night after night can lose his sleep and his nerve, and the worst cases are scribes who hear a count that is not there.
 
 ## The Bread for the Gate
 

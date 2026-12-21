@@ -40,6 +40,10 @@ Tsa'mash is ruled by a Ts'enmah chosen from its royal line by four P'eshalmah an
 False cacao is moving through the market in quantity. It is made in a workshop in the potters' ward: good beans are opened, emptied, packed with gray clay and closed with a smear of wax, so that they look and weigh almost right. The workshop belongs to a trading house of P'enqal's own quarter, and two of the market judges have been paid to look at the beans in a complaint and find them sound. A buyer who breaks a bean open with a thumbnail can see the clay.
 :::
 
+## History {#history}
+
+The city's name and its rock are explained in the overview. The history of the plateau's city-states, Tsa'mash among them, is told in [[affiliation-ixilankul#history|Ish'ilankul]].
+
 ## See Also {#see-also}
 
 [[place-kultaqan|Kul'taq'an]]

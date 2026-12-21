@@ -40,6 +40,10 @@ Ne' Ish has found that the day-tables [[affiliation-ishilanshulum|the Star House
 
 A Ts'enmah rules Ne' Ch'akalkul by descent and names his heir in a public rite while the heir is still a child. Kulmah hold the lesser seats in the jungle around the city, and the court reckoner and the keeper of the stones are both kin of the royal house. Like every city of K'ankul, Ne' Ch'akalkul competes with its neighbors in discoveries rather than in war, and its Ts'enmah measures his reign by the calculations he has announced.
 
+## History {#history}
+
+The court reckoners' long watch of K'inish'ilan is told under The Reckoners. The step they watch from has its own history in [[place-smoothstep#history|The Smooth Step]].
+
 ## See Also {#see-also}
 
 [[place-smoothstep|The Smooth Step]]

@@ -47,6 +47,10 @@ The lake's southern shore is closed. Its reeds have died back over a long reach,
 
 The open question in the city is the southern shore, closed to pilgrims, and the priestess's report on its water, which the priests keep from them.
 
+## History {#history}
+
+The priesthood's long hold on the sacred lake is part of the history of [[affiliation-kuxiixbal#history|K'ushi Ish'bal]].
+
 ## See Also {#see-also}
 
 [[affiliation-kuxiixbal|K'ushi Ish'bal]]
