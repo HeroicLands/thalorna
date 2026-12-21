@@ -7,7 +7,7 @@ description: "The snow peak, first and highest of the seven peaks of the Tellumi
 tags: [mountain]
 data:
   lore: []
-  parents: [graznmntns]
+  parents: [graznmntns, khzryndsrtrgn]
   population: {actual: null}
   culture: khazrynclt
   packFolder: khazryndesert

@@ -7,7 +7,7 @@ description: "A lived-in Khazari hold in a limestone range, fed by the farming c
 tags: [mountain]
 data:
   lore: [flkkhazar]
-  parents: []
+  parents: [cntrlrnfrsts]
   population: {actual: 400}
   type: village
   market: subsistence

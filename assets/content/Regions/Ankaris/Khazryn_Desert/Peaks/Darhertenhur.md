@@ -7,7 +7,7 @@ description: "The red peak, fifth of the seven peaks of the Tellumi roll, whose 
 tags: [mountain]
 data:
   lore: []
-  parents: [graznmntns]
+  parents: [graznmntns, khzryndsrtrgn]
   population: {actual: null}
   culture: khazrynclt
   packFolder: khazryndesert

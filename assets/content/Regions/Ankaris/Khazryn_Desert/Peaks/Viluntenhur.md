@@ -7,7 +7,7 @@ description: "The white peak, second of the seven peaks of the Tellumi roll, eas
 tags: [mountain]
 data:
   lore: []
-  parents: [graznmntns]
+  parents: [graznmntns, khzryndsrtrgn]
   population: {actual: null}
   culture: khazrynclt
   packFolder: khazryndesert

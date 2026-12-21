@@ -66,6 +66,7 @@ data:
           Recoverer of the dead from the gorges, and keeper of where each was found. Held by a Roadwalker or a Reach-guide.
         heldBy: 4
   seat: nurvhrn
+  range: [vedyarargn]
   population: {actual: 9000}
   territorial_population: {actual: 9000}
   economy: [lore-bartercnmy]

@@ -7,7 +7,7 @@ description: "A labyrinth of cut passages climbing into the Grazian Mountains fr
 tags: []
 data:
   lore: []
-  parents: [graznmntns]
+  parents: [graznmntns, khzryndsrtrgn]
   population: {actual: 0}
   packFolder: khazryndesert
   culture: khazrynclt

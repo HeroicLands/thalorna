@@ -7,7 +7,7 @@ description: "Forgotten caverns, cut passages and sealed halls under the glacier
 tags: []
 data:
   lore: []
-  parents: [graznmntns]
+  parents: [graznmntns, khzryndsrtrgn]
   population: {actual: 0}
   packFolder: khazryndesert
   culture: khazrynclt

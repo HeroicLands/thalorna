@@ -7,7 +7,7 @@ description: "Thrunvald’s sacred seamount on the Nordheim coast, shared by his
 tags: [asguardian]
 data:
   lore: []
-  parents: []
+  parents: [nrdlndsrgn]
   population: {actual: null}
   packFolder: nordlands
   culture: nordheimnclt

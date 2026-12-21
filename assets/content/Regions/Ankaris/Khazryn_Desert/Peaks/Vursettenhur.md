@@ -7,7 +7,7 @@ description: "The wind peak, sixth of the seven peaks of the Tellumi roll, at th
 tags: [mountain]
 data:
   lore: []
-  parents: [graznmntns]
+  parents: [graznmntns, khzryndsrtrgn]
   population: {actual: null}
   culture: khazrynclt
   packFolder: khazryndesert

@@ -7,7 +7,7 @@ description: "The sun peak, fourth of the seven peaks of the Tellumi roll, above
 tags: [mountain]
 data:
   lore: []
-  parents: [graznmntns]
+  parents: [graznmntns, khzryndsrtrgn]
   population: {actual: null}
   culture: khazrynclt
   packFolder: khazryndesert
