@@ -56,7 +56,6 @@ data:
   population: {actual: 52000}
   territorial_population: {actual: 52000}
   settlementMode: full
-  unit: mountain
   settlements:
     - settlement: Gouwu
       shortcode: gouwu
