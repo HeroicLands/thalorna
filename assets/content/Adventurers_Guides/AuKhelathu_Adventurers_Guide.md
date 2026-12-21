@@ -63,7 +63,7 @@ And there is one obligation upon which the whole country depends. It is the duty
 
 ![[image-khelathubnr|The memorial of Meqes VI, carved in Khelathi-zethu]]{size=full-width}
 
-The Khelathi read from right to left. Two gold ovals stand out in the top row of the inscription. The first gold oval contains the name of the newly crowned [Meqes VII]{.name data-type="being/npc" lang="khel"}. The second contains the name of the man whose accomplishments this wall commemorates, [⟦HOUSE_OF VERTICAL_JOINER THRONE BEGIN_ENCLOSURE WEIGH HORIZONTAL_JOINER SURVEY SAIL VERTICAL_JOINER SIX END_ENCLOSURE⟧]{enc=zxxzethuenc} ([Gar-Au Meqes VI]{.name data-type="being/npc" lang="khel"}). Count the strokes beneath the sail in each oval. Seven for the new sovereign, six for the old.
+The Khelathi read from right to left. Two gold ovals stand out in the top row of the inscription. The first gold oval contains the name of the newly crowned [meqes 7]{.name data-type="being/npc" lang="khel"}. The second contains the name of the man whose accomplishments this wall commemorates, [⟦HOUSE_OF VERTICAL_JOINER THRONE BEGIN_ENCLOSURE WEIGH HORIZONTAL_JOINER SURVEY SAIL VERTICAL_JOINER SIX END_ENCLOSURE⟧]{enc=zxxzethuenc} ([gar-au meqes 6]{.name data-type="being/npc" lang="khel"}). Count the strokes beneath the sail in each oval. Seven for the new sovereign, six for the old.
 
 In the second band from the bottom, archers hunt lions and river-horses. Beside them two men kneel with their hands outstretched before a granary.
 
