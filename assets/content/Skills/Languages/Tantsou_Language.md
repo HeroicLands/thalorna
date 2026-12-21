@@ -428,73 +428,62 @@ data:
       class: v
       field: Doing and describing
       gloss: to break; to shatter; to split apart
-      concept: [break, shatter]
+      concept: break
       native: [{text: 󱅌, enc: tanttengchouenc}]
     - form: nyau
       class: v
       field: Heaven, law and the order of things
       gloss: to betray; to turn against one's lord
-      concept: [betray, rebel]
       native: [{text: 󱅍, enc: tanttengchouenc}]
     - form: gwing
       class: n
       field: Heaven, law and the order of things
       gloss: omen; a portent of what will come
-      concept: [omen, portent]
       native: [{text: 󱅎, enc: tanttengchouenc}]
     - form: man
       class: v
       field: Doing and describing
       gloss: to serve; to obey a lord
-      concept: [serve, obey]
       native: [{text: 󱅏, enc: tanttengchouenc}]
     - form: ding
       class: n
       field: Heaven, law and the order of things
       gloss: seal; a stamp that makes an act official, also to seal
-      concept: [seal, stamp]
       native: [{text: 󱅐, enc: tanttengchouenc}]
     - form: two
       class: v
       field: Doing and describing
       gloss: to petition; to file a formal request with an office
-      concept: [petition, request-formal]
       native: [{text: 󱅑, enc: tanttengchouenc}]
     - form: zhwi
       class: n
       field: Heaven, law and the order of things
       gloss: standard form; a pattern or model that others follow
-      concept: [pattern, standard]
       native: [{text: 󱅒, enc: tanttengchouenc}]
     - form: gwei
       class: n
       field: Needs and common things
       gloss: herb; a medicinal plant
-      concept: [herb, medicinal-plant]
       native: [{text: 󱅓, enc: tanttengchouenc}]
     - form: gwau
       class: n
       field: Needs and common things
       gloss: yew; the evergreen tree
-      concept: [yew]
       native: [{text: 󱅔, enc: tanttengchouenc}]
     - form: gwai
       class: n
       field: Sky, land and the elements
       gloss: ridge; a cliff face along a mountain line
-      concept: [ridge, cliff]
       native: [{text: 󱅕, enc: tanttengchouenc}]
     - form: gwa
       class: n
       field: People, rank and office
       gloss: the Khazari; the stone-holding Elder people of the north
-      concept: [khazari]
       native: [{text: 󱅖, enc: tanttengchouenc}]
     - form: feng
       class: n
       field: People, rank and office
       gloss: the Senali; the forest-keeping Elder people of the north
-      concept: [senali]
       native: [{text: 󱅗, enc: tanttengchouenc}]
     - form: "hwenlei"
       class: "n"
