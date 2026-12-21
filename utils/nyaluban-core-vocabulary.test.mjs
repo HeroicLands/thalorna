@@ -183,7 +183,7 @@ test("Nyáluban publishes every citation and uses borrowed Qalezu only when expl
     const { renderRuns, scanRuns } =
         await import("@heroiclands/package-build/engine/content-scripts");
     const { fontOutlines } = await import("@heroiclands/package-build/engine/font-outlines");
-    const { resolveScriptFonts } = await import("@heroiclands/package-build/engine/script-fonts");
+    const { scriptFonts } = await import("./font-pin.mjs");
     const key = "thalorna-note-skill-" + language.fm.shortcode;
     const published = insertLexicalSections(
         splitFrontmatter(language.raw).body,
@@ -208,7 +208,7 @@ test("Nyáluban publishes every citation and uses borrowed Qalezu only when expl
     assert(context.wordBooks.has(lang));
     assert(context.lexicons.has(lang));
     const map = encodingReference("nyal", { font: "qalezu-hand" }).encoding;
-    const face = resolveScriptFonts(process.cwd()).faces.get("qalezu-hand");
+    const face = scriptFonts().faces.get("qalezu-hand");
     assert.equal(language.fm.data.writtenIn, undefined);
     assert.equal(map.name, "thalorna-note-doc-nyalqalezuenc");
     assert.equal(map.font, "qalezu-hand");

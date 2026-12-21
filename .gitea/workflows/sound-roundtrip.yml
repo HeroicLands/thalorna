@@ -18,11 +18,15 @@ jobs:
               with:
                   node-version: ${{ vars.CI_NODE_VERSION || '24' }}
             - run: npm ci
+            # The fonts zip pinned under `fonts:` in package-build.config.yaml.
+            - name: Fetch the pinned fonts
+              run: node utils/font-pin.mjs
             - name: Record provenance
               run: |
                   mkdir -p build/sound-report
                   git rev-parse HEAD > build/sound-report/revision.txt
-                  npm ls @heroiclands/package-build @heroiclands/fonts --json > build/sound-report/dependencies.json
+                  npm ls @heroiclands/package-build --json > build/sound-report/dependencies.json
+                  node -e 'const YAML = require("yaml"); const fs = require("node:fs"); const { fonts } = YAML.parse(fs.readFileSync("package-build.config.yaml", "utf8")); fs.writeFileSync("build/sound-report/fonts.json", JSON.stringify(fonts, null, 4) + "\n");'
             - name: Check diagnostic fixtures
               run: node --test utils/sound-roundtrip.test.mjs > build/sound-report/fixtures.txt 2>&1
             - name: Check sound round trips

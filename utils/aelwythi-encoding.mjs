@@ -1,7 +1,7 @@
 /* Copyright (c) 2026 Tom Rodriguez ("Toasty") — <toasty@heroiclands.org>
  * SPDX-License-Identifier: GPL-3.0-or-later */
 
-/** Read the actual encoding document and its installed font-owned glyph codes. */
+/** Read the actual encoding document and its pinned font-owned glyph codes. */
 import fs from "node:fs";
 import YAML from "yaml";
 import { encodeWithLanguage } from "@heroiclands/package-build/engine/encoding-language";

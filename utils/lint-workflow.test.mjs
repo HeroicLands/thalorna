@@ -269,15 +269,28 @@ test("native geometry pins one font revision while language guards use installed
     assert.equal(workflow.jobs.fonts.needs, "gate");
     assert.match(step("fonts", "Install Thalorna dependencies").run, /npm ci/);
     assert.doesNotMatch(step("build", "Veldikko").run, /npm ci|git .*fetch|--fonts/);
+    const release = step("fonts", "Fetch the pinned fonts release");
+    assert.match(release.run, /node utils\/font-pin\.mjs/);
+    assert.match(release.run, /FONTS_DIR=.*GITHUB_ENV/);
+    assert.match(release.run, /::error/);
+    const guardsRelease = step("guards", "Fetch the pinned fonts release");
+    assert.match(guardsRelease.run, /node utils\/font-pin\.mjs/);
+    assert.ok(
+        workflow.jobs.guards.steps.indexOf(guardsRelease) <
+            workflow.jobs.guards.steps.indexOf(step("guards", "Run the utility tests")),
+    );
+    for (const job of ["fonts", "guards"])
+        for (const entry of workflow.jobs[job].steps)
+            assert.doesNotMatch(entry.run ?? "", /deps fetch|build:deps|@heroiclands\/fonts/);
     const geometry = workflow.jobs.fonts.steps.filter((entry) =>
         /native fixtures and geometry$/.test(entry.name ?? ""),
     );
     assert.equal(geometry.length, 8);
     for (const entry of geometry) {
-        assert.match(
-            entry.run,
-            /--font \"?\$GITHUB_WORKSPACE\/node_modules\/@heroiclands\/fonts\/fonts\//,
+        assert.ok(
+            workflow.jobs.fonts.steps.indexOf(release) < workflow.jobs.fonts.steps.indexOf(entry),
         );
+        assert.match(entry.run, /--font \"?\$FONTS_DIR\/fonts\//);
         assert.doesNotMatch(entry.run, /--note|--map-note/);
     }
     const forms = step("fonts", "Shape every lexicon form through its encoding document").run;

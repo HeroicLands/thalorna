@@ -13,7 +13,7 @@
  *
  * The spelling documents must agree with `utils/veldikko-spelling.mjs`.
  * Senali's forms also match the independent `utils/veldikko-reference.mjs`
- * spelling model, using code points from the installed font's glyph metadata.
+ * spelling model, using code points from the pinned font's glyph metadata.
  *
  * Findings are written `file:line:column: error: message`, the path first and
  * relative to the working directory, to stderr; the summary goes to stdout and

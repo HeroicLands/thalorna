@@ -11,7 +11,7 @@ import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics"
 import { coreReport } from "@heroiclands/package-build/engine/core-report";
 import { dictionaryAndTermRows } from "@heroiclands/package-build/engine/dictionary-rows";
 import { fontOutlines } from "@heroiclands/package-build/engine/font-outlines";
-import { resolveScriptFonts } from "@heroiclands/package-build/engine/script-fonts";
+import { scriptFonts } from "./font-pin.mjs";
 import { wordRows } from "@heroiclands/package-build/engine/word-rows";
 import { WORD_CLASS_BASES, parseWordClass } from "@heroiclands/package-build/engine/word-classes";
 import { checkLanguageWords } from "@heroiclands/package-build/engine/language-words";
@@ -151,7 +151,7 @@ test("four loves, bodily sensation, emotion and epistemic claims stay distinct",
 test("Semaron mapping and its actual face draw every core expression", () => {
     const spelling = note(notePath("doc-elavsemaronenc"));
     const map = encodingReference("vyl", { font: "semaron-kuriale" }).encoding;
-    const face = resolveScriptFonts(process.cwd()).faces.get(map.font);
+    const face = scriptFonts().faces.get(map.font);
     const outlines = fontOutlines(face.file);
     const box = outlines.glyph("c".codePointAt(0)).index;
     assert.equal(map.language, "vyl");

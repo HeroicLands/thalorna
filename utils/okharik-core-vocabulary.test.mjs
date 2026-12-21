@@ -50,6 +50,7 @@ import {
 import { SOURCES } from "./earth-words.mjs";
 import { notePath } from "./note-index.mjs";
 import { withNoteLinkedNameTables } from "./name-table-query.mjs";
+import { withPinnedFonts } from "./font-pin.mjs";
 /** Women's names respelled away from Earth words, each current spelling and the one it replaced. */
 const respelled = [
     ["Sashira", "Sashi"],
@@ -395,7 +396,7 @@ test("configured Okharik stays Roman and enforces its real wordbook and language
     assert.equal(key, "okha");
     assert.equal(setting.tag, "art-x-okha");
     assert.equal(note.fm.data.writtenIn, undefined);
-    const ctx = runContext({ ...config, rootDir: process.cwd() }, records);
+    const ctx = runContext(withPinnedFonts(config), records);
     assert(ctx.wordBooks.has(key));
     for (let w of citations) {
         const result = renderRuns("[" + w.form + "]{lang=" + key + "}", ctx);

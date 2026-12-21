@@ -10,7 +10,7 @@ import { encodeWithLanguage } from "@heroiclands/package-build/engine/encoding-l
 import { encodingReference, referenceContext } from "./encoding-reference.mjs";
 import { renderRuns } from "@heroiclands/package-build/engine/content-scripts";
 import { fontOutlines } from "@heroiclands/package-build/engine/font-outlines";
-import { resolveScriptFonts } from "@heroiclands/package-build/engine/script-fonts";
+import { scriptFonts } from "./font-pin.mjs";
 import { lintNote } from "@heroiclands/package-build/engine/frontmatter-lint";
 import { ENGINE_NOTE_SCHEMAS } from "@heroiclands/package-build/engine/note-schemas";
 import { NOTE_SCHEMAS } from "@heroiclands/package-build/sohl/note-schemas";
@@ -98,7 +98,7 @@ test("the Élavendri words with a stressed i before e render through their real 
     }));
     const config = YAML.parse(fs.readFileSync("package-build.config.yaml", "utf8"));
     const context = referenceContext({ ...config, rootDir: process.cwd() }, records);
-    const face = resolveScriptFonts(process.cwd()).faces.get("semaron-kuriale");
+    const face = scriptFonts().faces.get("semaron-kuriale");
     const outlines = fontOutlines(face.file);
     const box = outlines.glyph("c".codePointAt(0)).index;
     for (const [form, codes] of expected) {

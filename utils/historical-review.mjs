@@ -110,6 +110,70 @@ async function installedVersion(sourceRoot, name) {
     throw new Error(`missing toolchain evidence: ${name} is not installed in the source`);
 }
 
+/** One scalar of a YAML mapping, without its quotes. */
+function yamlScalar(text, key) {
+    const match = new RegExp(
+        `(?:^|[\\s{,])${key}:[ \\t]*("[^"\\n]*"|'[^'\\n]*'|[^\\s,}#]+)`,
+        "m",
+    ).exec(text);
+    return match?.[1].replace(/^(["'])(.*)\1$/, "$2");
+}
+
+/**
+ * The `url` and `sha256` of the fonts zip the source pins under `fonts:` in
+ * its `package-build.config.yaml`. This script runs from a checkout with no
+ * installed packages, so it reads the entry without a YAML library: in block
+ * form, one key on each indented line, or in flow form on the `fonts:` line.
+ *
+ * @param {string} sourceRoot - The source checkout.
+ * @returns {Promise<{url: string, sha256: string}|undefined>} The pin, or
+ *   `undefined` when the source pins no fonts.
+ * @throws {Error} When the entry names no HTTPS `url` or no SHA-256.
+ */
+async function fontsPin(sourceRoot) {
+    let text;
+    try {
+        text = await fs.readFile(path.join(sourceRoot, "package-build.config.yaml"), "utf8");
+    } catch {
+        return undefined;
+    }
+    const lines = text.split(/\r?\n/);
+    const start = lines.findIndex((line) => /^fonts:/.test(line));
+    if (start < 0) return undefined;
+    const entry = [lines[start].slice("fonts:".length)];
+    for (const line of lines.slice(start + 1)) {
+        if (line.trim() && !/^\s/.test(line)) break;
+        entry.push(line);
+    }
+    const body = entry.filter((line) => !/^\s*#/.test(line)).join("\n");
+    const url = yamlScalar(body, "url");
+    const sha256 = yamlScalar(body, "sha256");
+    if (!/^https:\/\//.test(url ?? "") || !/^[0-9a-f]{64}$/.test(sha256 ?? ""))
+        throw new Error(
+            "missing toolchain evidence: the source's `fonts` entry names no HTTPS url and SHA-256",
+        );
+    return { url, sha256 };
+}
+
+/**
+ * The version of the fonts the source builds with. A pinned zip named
+ * `fonts-<version>.zip` gives that version, and any other name the first
+ * twelve digits of its SHA-256, as package-build names it. A source that pins
+ * no zip gives the version of its installed `@heroiclands/fonts`.
+ *
+ * @param {string} sourceRoot - The source checkout.
+ * @returns {Promise<string>} The version.
+ */
+async function fontsVersion(sourceRoot) {
+    const pin = await fontsPin(sourceRoot);
+    if (!pin) return installedVersion(sourceRoot, "@heroiclands/fonts");
+    const name = path.posix.basename(new URL(pin.url).pathname);
+    const version = /^fonts-(.+)\.zip$/.exec(name)?.[1];
+    return version && /^[A-Za-z0-9][A-Za-z0-9.+_-]*$/.test(version) && !version.includes("..") ?
+            version
+        :   pin.sha256.slice(0, 12);
+}
+
 const EXTERNAL = /^(?:https?:)?\/\//i;
 const SPACE = /[\t\n\f\r ]/;
 const RAW_TEXT = new Set(["script", "style", "textarea", "title", "xmp", "iframe"]);
@@ -614,7 +678,7 @@ export async function collectProvenance({
         throw new Error("missing toolchain evidence: the source has no package-lock.json");
     }
     const packageBuild = await installedVersion(sourceRoot, "@heroiclands/package-build");
-    const fonts = await installedVersion(sourceRoot, "@heroiclands/fonts");
+    const fonts = await fontsVersion(sourceRoot);
     const evidence = await fontEvidence(siteRoot);
     if (!evidence.included.length)
         throw new Error("missing font evidence: the built site contains no font files");

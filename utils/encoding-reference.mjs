@@ -1,7 +1,7 @@
 /* Copyright (c) 2026 Tom Rodriguez ("Toasty") — <toasty@heroiclands.org>
  * SPDX-License-Identifier: GPL-3.0-or-later */
 
-/** Actual language encoding documents and the selected installed font's codes. */
+/** Actual language encoding documents and the selected pinned font's codes. */
 import fs from "node:fs";
 import { noteFilesWhere } from "./note-index.mjs";
 import YAML from "yaml";
@@ -10,6 +10,7 @@ import { runContext } from "@heroiclands/package-build/engine/content-scripts";
 import { encodingFor } from "@heroiclands/package-build/engine/encoding-lexicon";
 import { encodeWithLanguage } from "@heroiclands/package-build/engine/encoding-language";
 import { fontCodes } from "@heroiclands/package-build/engine/encoding-notes";
+import { withPinnedFonts } from "./font-pin.mjs";
 
 export function readEncodingNote(file) {
     const raw = fs.readFileSync(file, "utf8");
@@ -30,7 +31,7 @@ export function encodingDocuments() {
 }
 /**
  * Compile indexed encoding and language declarations together, including family ancestors.
- * @param {object} config - Package configuration and installed-font root.
+ * @param {object} config - Package configuration; the pinned fonts are read from its root.
  * @param {object[]} [records] - Indexed or {fm,file,raw} records overriding source records by Address.
  * @returns {ReturnType<typeof runContext>} The published context with compiler findings intact.
  */
@@ -38,9 +39,7 @@ export function referenceContext(config, records = []) {
     languageNotes ??= languageFiles().map(readEncodingNote);
     const all = [...encodingDocuments(), ...languageNotes, ...records].map(recordOf);
     const byAddress = new Map(all.map((record) => [`${record.type}-${record.shortcode}`, record]));
-    return runContext({ ...config, rootDir: config.rootDir ?? process.cwd() }, [
-        ...byAddress.values(),
-    ]);
+    return runContext(withPinnedFonts(config), [...byAddress.values()]);
 }
 export function languageAlias(
     note,
@@ -62,7 +61,7 @@ export function languageAlias(
  * @param {object[]} [options.records] - Source records overriding indexed notes by Address.
  * @param {object} [options.config] - Package configuration; defaults to package-build.config.yaml.
  * @returns {object} The document, compiled encoding, context, font codes, selection and encode function.
- * @throws {Error} If selection is ambiguous, unavailable or names an absent installed font.
+ * @throws {Error} If selection is ambiguous, unavailable or names a face the pinned fonts lack.
  * An unavailable selection retains the compiler's located errors in error.findings.
  */
 export function encodingReference(
@@ -94,7 +93,7 @@ export function encodingReference(
     const fonts = ctx.fonts;
     const codes = fontCodes(fonts, encoding.font);
     const face = fonts.faces.get(encoding.font);
-    if (!face) throw new Error(`Missing installed face ${encoding.font}`);
+    if (!face) throw new Error(`Missing pinned face ${encoding.font}`);
     return {
         language: alias,
         spelling: own,

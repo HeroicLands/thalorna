@@ -109,7 +109,7 @@ jobs:
                                       guards=true
                                   fi
                                   # Font, lexicon and encoding inputs of the font guards: the guards and
-                                  # their helpers, the font package pin, the revision in this workflow,
+                                  # their helpers, the fonts pin, the revision in this workflow,
                                   # the language configuration, and every language or encoding note.
                                   # Once the decision is true the later files need no further check.
                                   if [ "$fonts" = false ]; then
@@ -252,6 +252,11 @@ jobs:
               if: ${{ steps.modules.outputs.cache-hit != 'true' }}
               run: npm ci --cache "$RUNNER_TEMP/npm-cache"
 
+            # The utility tests read the faces of the release zip pinned under
+            # `fonts:` in package-build.config.yaml.
+            - name: Fetch the pinned fonts release
+              run: node utils/font-pin.mjs
+
             # A named person the prose leans on resolves to a note.
             - name: Check reference people
               run: npm run lint:reference-people
@@ -285,7 +290,9 @@ jobs:
 
     # Every Khazari, Nordmal and Khelathi word in this pull request's language
     # notes is set through its font; a word the font cannot set fails by name.
-    # Native geometry uses FONTS_REVISION; language spellings use installed public encoders.
+    # Native geometry runs the FONTS_REVISION guards on the fonts pinned under
+    # `fonts:` in package-build.config.yaml; language spellings use installed
+    # public encoders.
     fonts:
         name: Font lexicon guards
         needs: gate
@@ -311,6 +318,18 @@ jobs:
             - name: Install Thalorna dependencies
               run: npm ci --cache "$RUNNER_TEMP/npm-cache"
 
+            # The release zip pinned under `fonts:` in package-build.config.yaml,
+            # checked against its SHA-256 and extracted where package-build reads
+            # it. It is fetched alone: `package-build deps fetch` also downloads
+            # the dependency indexes, which these guards do not read.
+            - name: Fetch the pinned fonts release
+              run: |
+                  if ! dir=$(node utils/font-pin.mjs); then
+                      echo "::error file=package-build.config.yaml::The fonts zip pinned under fonts: could not be downloaded or does not match its SHA-256; the error above names the URL and the reason."
+                      exit 1
+                  fi
+                  echo "FONTS_DIR=$dir" >> "$GITHUB_ENV"
+
             # Only the shaping/outline libraries used by the pinned native guards.
             - name: Install the guards' packages
               run: |
@@ -322,49 +341,49 @@ jobs:
               if: ${{ !cancelled() }}
               run: >-
                   "$RUNNER_TEMP/venv/bin/python" "$RUNNER_TEMP/fonts/tools/pirzath/guard.py"
-                  --font "$GITHUB_WORKSPACE/node_modules/@heroiclands/fonts/fonts/PirzathCarved-Regular.ttf"
+                  --font "$FONTS_DIR/fonts/PirzathCarved-Regular.ttf"
 
             - name: Pirzath Hand native fixtures and geometry
               if: ${{ !cancelled() }}
               run: >-
                   "$RUNNER_TEMP/venv/bin/python" "$RUNNER_TEMP/fonts/tools/pirzath-hand/guard.py"
-                  --font "$GITHUB_WORKSPACE/node_modules/@heroiclands/fonts/fonts/PirzathHand-Regular.ttf"
+                  --font "$FONTS_DIR/fonts/PirzathHand-Regular.ttf"
 
             - name: Thuravark Carved native fixtures and geometry
               if: ${{ !cancelled() }}
               run: >-
                   "$RUNNER_TEMP/venv/bin/python" "$RUNNER_TEMP/fonts/tools/thuravark-carved/guard.py"
-                  --font "$GITHUB_WORKSPACE/node_modules/@heroiclands/fonts/fonts/ThuravarkCarved-Regular.ttf"
+                  --font "$FONTS_DIR/fonts/ThuravarkCarved-Regular.ttf"
 
             - name: Qalezu Hand native fixtures and geometry
               if: ${{ !cancelled() }}
               run: >-
                   "$RUNNER_TEMP/venv/bin/python" "$RUNNER_TEMP/fonts/tools/qalezu-hand/guard.py"
-                  --font "$GITHUB_WORKSPACE/node_modules/@heroiclands/fonts/fonts/QalezuHand-Regular.ttf"
+                  --font "$FONTS_DIR/fonts/QalezuHand-Regular.ttf"
 
             - name: Semaron Kuriale native fixtures and geometry
               if: ${{ !cancelled() }}
               run: >-
                   "$RUNNER_TEMP/venv/bin/python" "$RUNNER_TEMP/fonts/tools/semaron-kuriale/guard.py"
-                  --font "$GITHUB_WORKSPACE/node_modules/@heroiclands/fonts/fonts/SemaronKuriale-Regular.ttf"
+                  --font "$FONTS_DIR/fonts/SemaronKuriale-Regular.ttf"
 
             - name: Helónika native fixtures and geometry
               if: ${{ !cancelled() }}
               run: >-
                   "$RUNNER_TEMP/venv/bin/python" "$RUNNER_TEMP/fonts/tools/helonika/guard.py"
-                  --font "$GITHUB_WORKSPACE/node_modules/@heroiclands/fonts/fonts/HelonikaBook-Regular.ttf"
+                  --font "$FONTS_DIR/fonts/HelonikaBook-Regular.ttf"
 
             - name: Vedyakshara Classical native fixtures and geometry
               if: ${{ !cancelled() }}
               run: >-
                   "$RUNNER_TEMP/venv/bin/python" "$RUNNER_TEMP/fonts/tools/vedyakshara/guard.py"
-                  --font "$GITHUB_WORKSPACE/node_modules/@heroiclands/fonts/fonts/VedyaksharaClassical-Regular.ttf"
+                  --font "$FONTS_DIR/fonts/VedyaksharaClassical-Regular.ttf"
 
             - name: Veldikko native fixtures and geometry
               if: ${{ !cancelled() }}
               run: >-
                   "$RUNNER_TEMP/venv/bin/python" "$RUNNER_TEMP/fonts/tools/veldikko/guard.py"
-                  --font "$GITHUB_WORKSPACE/node_modules/@heroiclands/fonts/fonts/Veldikko-Regular.ttf"
+                  --font "$FONTS_DIR/fonts/Veldikko-Regular.ttf"
 
             - name: Independent spelling model expectations
               if: ${{ !cancelled() }}

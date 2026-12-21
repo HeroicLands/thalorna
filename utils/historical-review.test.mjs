@@ -99,8 +99,26 @@ test("a checkout at another commit is rejected", async () => {
 
 const SHA = "5aaab64f666c8125b3039b25e5e16eac04c44c08";
 
-/** A source tree with its toolchain installed and a built site. */
-async function built({ fonts = true, toolchain = true, packageFonts = true } = {}) {
+const FONTS_SHA256 = "639ed45ed3da5ba37ef61c185b55f140c7acd057039b1b2a6c6272598c369c51";
+
+/** The `fonts` entry of a source configuration, in each form the review reads. */
+const FONTS_PINS = {
+    block:
+        "fonts:\n" +
+        "    # The fonts release.\n" +
+        "    url: https://github.com/HeroicLands/fonts/releases/download/v2.1.9/fonts-2.1.9.zip\n" +
+        `    sha256: "${FONTS_SHA256}"\n` +
+        "    mirrors:\n" +
+        "        - https://downloads.example.org/fonts/fonts-2.1.9.zip\n",
+    flow: `fonts: { url: "https://downloads.example.org/fonts/release.zip", sha256: ${FONTS_SHA256} }\n`,
+    broken: "fonts:\n    url: https://downloads.example.org/fonts/fonts-2.1.9.zip\n",
+};
+
+/**
+ * A source tree with its toolchain installed and a built site. `pin` names
+ * the form of its `fonts` entry, or `none` for a source that pins no fonts.
+ */
+async function built({ fonts = true, toolchain = true, pin = "block", packageFonts = false } = {}) {
     const root = await scratch();
     const source = path.join(root, "source");
     const site = path.join(source, "build/site");
@@ -144,6 +162,11 @@ async function built({ fonts = true, toolchain = true, packageFonts = true } = {
         await fs.mkdir(pkg, { recursive: true });
         await fs.writeFile(path.join(pkg, "package.json"), '{"version":"23.11.0"}');
     }
+    if (pin !== "none")
+        await fs.writeFile(
+            path.join(source, "package-build.config.yaml"),
+            `contentPackage: thalorna\n${FONTS_PINS[pin]}stats:\n    lastModifiedBy: x\n`,
+        );
     if (packageFonts) {
         const pkg = path.join(source, "node_modules/@heroiclands/fonts");
         await fs.mkdir(pkg, { recursive: true });
@@ -157,7 +180,8 @@ const shas = { requested: SHA, validated: SHA, actual: SHA };
 test("missing toolchain or font evidence is rejected", async () => {
     for (const [options, message] of [
         [{ toolchain: false }, /package-build is not installed/],
-        [{ packageFonts: false }, /fonts is not installed/],
+        [{ pin: "none" }, /@heroiclands\/fonts is not installed/],
+        [{ pin: "broken" }, /`fonts` entry names no HTTPS url and SHA-256/],
         [{ fonts: false }, /no font files/],
     ]) {
         const { root, source, site } = await built(options);
@@ -179,6 +203,26 @@ test("missing toolchain or font evidence is rejected", async () => {
         );
     } finally {
         await fs.rm(root, { recursive: true, force: true });
+    }
+});
+
+test("the fonts version comes from the pin, or from the installed package without one", async () => {
+    for (const [options, version] of [
+        [{ pin: "block", packageFonts: true }, "2.1.9"],
+        [{ pin: "flow" }, FONTS_SHA256.slice(0, 12)],
+        [{ pin: "none", packageFonts: true }, "1.4.1"],
+    ]) {
+        const { root, source, site } = await built(options);
+        try {
+            const provenance = await collectProvenance({
+                sourceRoot: source,
+                siteRoot: site,
+                ...shas,
+            });
+            assert.equal(provenance.fonts.version, version);
+        } finally {
+            await fs.rm(root, { recursive: true, force: true });
+        }
     }
 });
 
@@ -211,7 +255,7 @@ test("a complete build stages and verifies, and tampering is rejected", async ()
         });
         assert.equal(provenance.minPages, 2);
         assert.equal(provenance.packageBuild.version, "23.11.0");
-        assert.equal(provenance.fonts.version, "1.4.1");
+        assert.equal(provenance.fonts.version, "2.1.9");
         assert.equal(provenance.fonts.included.length, 1);
         assert.equal(provenance.externalFonts.verified, false);
         assert.equal(provenance.externalFonts.status, "unresolved");

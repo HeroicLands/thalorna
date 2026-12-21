@@ -152,7 +152,7 @@ test("the actual published list and configured Qalezu renderer cover every ordin
     const { renderRuns, scanRuns } =
         await import("@heroiclands/package-build/engine/content-scripts");
     const { fontOutlines } = await import("@heroiclands/package-build/engine/font-outlines");
-    const { resolveScriptFonts } = await import("@heroiclands/package-build/engine/script-fonts");
+    const { scriptFonts } = await import("./font-pin.mjs");
     const key = "thalorna-note-skill-" + language.fm.shortcode;
     const published = insertLexicalSections(
         splitFrontmatter(language.raw).body,
@@ -177,7 +177,7 @@ test("the actual published list and configured Qalezu renderer cover every ordin
     assert(context.wordBooks.has(lang));
     assert(context.lexicons.has(lang));
     const map = encodingReference("dunh").encoding;
-    const face = resolveScriptFonts(process.cwd()).faces.get(map.font);
+    const face = scriptFonts().faces.get(map.font);
     assert.equal(map.language, "dunh");
     const native = serializeLexicon(context.lexicons.get(lang));
     const outlines = fontOutlines(face.file);

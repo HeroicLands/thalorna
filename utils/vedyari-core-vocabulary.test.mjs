@@ -21,7 +21,7 @@ import {
 } from "@heroiclands/package-build/engine/note-vocabulary";
 import { renderRuns, scanRuns } from "@heroiclands/package-build/engine/content-scripts";
 import { fontOutlines } from "@heroiclands/package-build/engine/font-outlines";
-import { resolveScriptFonts } from "@heroiclands/package-build/engine/script-fonts";
+import { scriptFonts } from "./font-pin.mjs";
 import {
     lexicalSectionsFor,
     insertLexicalSections,
@@ -95,7 +95,7 @@ test("Vedyari declarations satisfy the actual schema, word and name contracts", 
 
 test("all ordinary words and expressions render through the actual Vedyakshara map and drawn font", () => {
     const map = encodingReference("vedy").encoding;
-    const face = resolveScriptFonts(process.cwd()).faces.get("vedyakshara-classical");
+    const face = scriptFonts().faces.get("vedyakshara-classical");
     const outlines = fontOutlines(face.file);
     const box = outlines.glyph("x".codePointAt(0)).index;
     const config = YAML.parse(fs.readFileSync("package-build.config.yaml", "utf8"));

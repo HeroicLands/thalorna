@@ -2,8 +2,11 @@
  * SPDX-License-Identifier: GPL-3.0-or-later */
 import test from "node:test";
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
+import zlib from "node:zlib";
 import YAML from "yaml";
+import { fetchFonts, withPinnedFonts } from "./font-pin.mjs";
 import { CONTENT_DIR, notePath, forgetNoteIndex, frontmatterOf } from "./note-index.mjs";
 import { compileEncoding, decodeText } from "@heroiclands/package-build/engine/encoding";
 import {
@@ -29,11 +32,51 @@ const note = (type, shortcode, data, subType) => {
         raw: `---\n${YAML.stringify(fm)}---\n`,
     };
 };
-const config = {
+const config = withPinnedFonts({
     contentPackage: "thalorna",
-    rootDir: process.cwd(),
     languages: { test: { tag: "qaa", note: "skill-child" } },
-};
+});
+
+/** A zip archive of uncompressed members, enough for a fixture fonts release. */
+function storedZip(members) {
+    const locals = [];
+    const centrals = [];
+    let offset = 0;
+    for (const [name, content] of Object.entries(members)) {
+        const data = Buffer.from(content);
+        const fileName = Buffer.from(name);
+        const crc = zlib.crc32(data);
+        const local = Buffer.alloc(30);
+        local.writeUInt32LE(0x04034b50, 0);
+        local.writeUInt16LE(20, 4);
+        local.writeUInt16LE(0x21, 12);
+        local.writeUInt32LE(crc, 14);
+        local.writeUInt32LE(data.length, 18);
+        local.writeUInt32LE(data.length, 22);
+        local.writeUInt16LE(fileName.length, 26);
+        const central = Buffer.alloc(46);
+        central.writeUInt32LE(0x02014b50, 0);
+        central.writeUInt16LE(20, 4);
+        central.writeUInt16LE(20, 6);
+        central.writeUInt16LE(0x21, 14);
+        central.writeUInt32LE(crc, 16);
+        central.writeUInt32LE(data.length, 20);
+        central.writeUInt32LE(data.length, 24);
+        central.writeUInt16LE(fileName.length, 28);
+        central.writeUInt32LE(offset, 42);
+        locals.push(local, fileName, data);
+        centrals.push(central, fileName);
+        offset += local.length + fileName.length + data.length;
+    }
+    const directory = Buffer.concat(centrals);
+    const end = Buffer.alloc(22);
+    end.writeUInt32LE(0x06054b50, 0);
+    end.writeUInt16LE(centrals.length / 2, 8);
+    end.writeUInt16LE(centrals.length / 2, 10);
+    end.writeUInt32LE(directory.length, 12);
+    end.writeUInt32LE(offset, 16);
+    return Buffer.concat([...locals, directory, end]);
+}
 const guide = note("doc", "prnncthlrn", { sounds: { letters: ["a", "e"] } });
 const script = note(
     "skill",
@@ -426,6 +469,12 @@ test("invalid arguments fail and the manual workflow keeps failures", () => {
     assert.match(workflow, /if: always\(\)/);
     assert.doesNotMatch(workflow, /continue-on-error|pull_request:|push:|secrets\./);
     assert.match(workflow, /npm run check:sound-roundtrip/);
+    assert.match(workflow, /node utils\/font-pin\.mjs/);
+    assert.ok(
+        workflow.indexOf("node utils/font-pin.mjs") <
+            workflow.indexOf("node --test utils/sound-roundtrip.test.mjs"),
+    );
+    assert.doesNotMatch(workflow, /@heroiclands\/fonts/);
     assert.match(workflow, /contents: read/);
     assert.match(workflow, /timeout-minutes: 30/);
     assert.match(workflow, /retention-days: 30/);
@@ -450,14 +499,6 @@ test("CLI reads indexed fixtures and reports exact and ambiguous conversions", a
             "node_modules/@heroiclands/package-build/package.json",
             JSON.stringify({ version: "25.9.0" }),
         );
-        write(
-            "node_modules/@heroiclands/fonts/package.json",
-            JSON.stringify({
-                name: "@heroiclands/fonts",
-                version: "1.0.0",
-                exports: { "./package.json": "./package.json" },
-            }),
-        );
         const missing = [
             ["doc-extra0", "skill-valtarlng", "skill-semrnscrpt", "semaron-kuriale"],
             ["doc-extra1", "skill-vylarilng", "skill-thrvrknscrpt", "thuravark-carved-bound"],
@@ -473,13 +514,8 @@ test("CLI reads indexed fixtures and reports exact and ambiguous conversions", a
         const languages = Object.fromEntries(
             languageNames.map((name, i) => [`l${i}`, { tag: `qaa-x-${i}`, note: `skill-${name}` }]),
         );
-        write(
-            "package-build.config.yaml",
-            YAML.stringify({ contentPackage: "thalorna", languages }),
-        );
-        write(
-            "node_modules/@heroiclands/fonts/fonts.json",
-            JSON.stringify({
+        const release = storedZip({
+            "fonts.json": JSON.stringify({
                 families: fonts.map((font) => ({
                     family: font,
                     class: `hl-${font}`,
@@ -489,7 +525,25 @@ test("CLI reads indexed fixtures and reports exact and ambiguous conversions", a
                     ],
                 })),
             }),
+        });
+        const pin = {
+            url: "https://downloads.example.org/fonts/fonts-1.0.0.zip",
+            sha256: createHash("sha256").update(release).digest("hex"),
+        };
+        write(
+            "package-build.config.yaml",
+            YAML.stringify({ contentPackage: "thalorna", fonts: pin, languages }),
         );
+        const requested = [];
+        const extracted = await fetchFonts(root, {
+            fetch: async (url) => {
+                requested.push(String(url));
+                return new Response(release);
+            },
+            cacheDir: path.join(root, "download-cache"),
+        });
+        assert.deepEqual(requested, [pin.url]);
+        assert.equal(extracted, path.join(root, "build/cache/metadata/.fonts", pin.sha256));
         writeNote(guide);
         for (const name of scripts) {
             const associated = [
@@ -541,6 +595,7 @@ test("CLI reads indexed fixtures and reports exact and ambiguous conversions", a
             encoding: "utf8",
         });
         assert.equal(success.status, 0, success.stderr);
+        assert.match(success.stdout, /; package-build 25\.9\.0; fonts 1\.0\.0\n/);
         for (const shortcode of ["aeleveldikkoenc", "khazpirzathcarvedenc"]) {
             const file = path.join(root, notePath(`doc-${shortcode}`, root));
             fs.renameSync(file, `${file}.saved`);

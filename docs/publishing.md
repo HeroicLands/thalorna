@@ -197,9 +197,11 @@ The artifact `thalorna-review-pages-<sha>` is kept for three days and holds:
 - `manifest.json`, the path, size and SHA-256 of every file under `site/`.
 - `package-lock.json`, a copy of the source lockfile.
 - `provenance.json`, with the requested, validated and actual SHAs; the
-  `min-pages` threshold the build passed; the lockfile's path and hash; the installed `@heroiclands/package-build` and
-  `@heroiclands/fonts` versions; the hash of every font file in `site/`; and an
-  `externalFonts` record of what the pages and styles load from elsewhere.
+  `min-pages` threshold the build passed; the lockfile's path and hash; the
+  installed `@heroiclands/package-build` version; the version of the fonts,
+  pinned under `fonts:` in the configuration; the hash of every font file in
+  `site/`; and an `externalFonts` record of what the pages and styles load from
+  elsewhere.
 
 `externalFonts` always has `verified: false`, because nothing external is
 fetched. Its fields are:

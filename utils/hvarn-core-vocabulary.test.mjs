@@ -66,6 +66,7 @@ import {
 } from "@heroiclands/package-build/engine/note-vocabulary";
 import { SOURCES } from "./earth-words.mjs";
 import { notePath } from "./note-index.mjs";
+import { withPinnedFonts } from "./font-pin.mjs";
 const hash = (o) =>
     createHash("sha256")
         .update(typeof o === "string" ? o : JSON.stringify(o))
@@ -286,7 +287,7 @@ test("configured Hvarn stays Roman and enforces its real wordbook and language t
     assert.equal(key, "hvar");
     assert.equal(setting.tag, "art-x-hvar");
     assert.equal(note.fm.data.writtenIn, undefined);
-    const ctx = runContext({ ...config, rootDir: process.cwd() }, records);
+    const ctx = runContext(withPinnedFonts(config), records);
     assert(ctx.wordBooks.has(key));
     for (let w of citations) {
         const result = renderRuns("[" + w.form + "]{lang=" + key + "}", ctx);

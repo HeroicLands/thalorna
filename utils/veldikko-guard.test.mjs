@@ -305,7 +305,7 @@ test("an acute on a held vowel's or diphthong's second letter splits it", () => 
     assert.equal(referenceWithPerformance("pái", convertVeldikko), sign(P, A, STRESS, I));
 });
 
-/** The Senali program compiled with the installed font's codes. */
+/** The Senali program compiled with the pinned font's codes. */
 function senali() {
     return compileEncoding(
         { language: "sina", font: "veldikko", ...generateEncoding("senali") },

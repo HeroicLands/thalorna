@@ -30,6 +30,7 @@ import {
 } from "./encoding-preservation.mjs";
 import { notePath } from "./note-index.mjs";
 import { withNoteLinkedNameTables } from "./name-table-query.mjs";
+import { withPinnedFonts } from "./font-pin.mjs";
 function note(file) {
     const raw = fs.readFileSync(file, "utf8");
     return { raw, file, fm: YAML.parse(splitFrontmatter(raw).yaml) };
@@ -300,7 +301,7 @@ test("Tantsou Roman citations retain the configured language without an invented
     const { runContext, renderRuns } =
         await import("@heroiclands/package-build/engine/content-scripts");
     const config = YAML.parse(fs.readFileSync("package-build.config.yaml", "utf8"));
-    const ctx = runContext({ ...config, rootDir: process.cwd() }, records);
+    const ctx = runContext(withPinnedFonts(config), records);
     for (const word of words) {
         const rendered = renderRuns(`[${word.form}]{lang=tant}`, ctx);
         assert.deepEqual(rendered.errors, [], word.form);
@@ -553,7 +554,7 @@ test("Jurthati publishes every own meaning and its actual Roman citation", async
     const { runContext, renderRuns } =
         await import("@heroiclands/package-build/engine/content-scripts");
     const config = YAML.parse(fs.readFileSync("package-build.config.yaml", "utf8"));
-    const ctx = runContext({ ...config, rootDir: process.cwd() }, daughterRecords);
+    const ctx = runContext(withPinnedFonts(config), daughterRecords);
     const section = lexicalSectionsFor(daughterRecords).get("thalorna-note-skill-jurthatlng");
     const rendered = insertLexicalSections(splitFrontmatter(daughter.raw).body, section).markdown;
     for (const w of daughter.fm.data.words.filter((w) =>

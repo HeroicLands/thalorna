@@ -25,7 +25,7 @@ import {
     BEING_LOOK_VOCABULARY,
 } from "@heroiclands/package-build/engine/note-vocabulary";
 import { fontOutlines } from "@heroiclands/package-build/engine/font-outlines";
-import { resolveScriptFonts } from "@heroiclands/package-build/engine/script-fonts";
+import { scriptFonts } from "./font-pin.mjs";
 import { notePath } from "./note-index.mjs";
 
 const read = (file) => {
@@ -171,7 +171,7 @@ test("Élavendri declarations use the installed word and frontmatter contracts",
 test("ordinary core expressions have actual Semaron outlines", () => {
     const spelling = read(notePath("doc-elavsemaronenc"));
     const map = encodingReference("elav").encoding;
-    const face = resolveScriptFonts(process.cwd()).faces.get(map.font);
+    const face = scriptFonts().faces.get(map.font);
     const outlines = fontOutlines(face.file);
     const box = outlines.glyph("c".codePointAt(0)).index;
     for (const { word } of ordinary.filter(({ word }) => ids(word).length)) {
@@ -233,7 +233,7 @@ test("Élavendri publishes nearest meanings and recognizes inherited words in ma
     const [[key, definition]] = configured;
     assert(context.wordBooks.has(key));
     assert(context.lexicons.has(key));
-    const face = resolveScriptFonts(process.cwd()).faces.get(map.font);
+    const face = scriptFonts().faces.get(map.font);
     const native = serializeLexicon(context.lexicons.get(key));
     const attributes = `lang=${key} enc=${map.name} font=${face.slug}`;
     const scanned = scanRuns(`[${bindings("yes")[0].word.form}]{${attributes}}`, context);

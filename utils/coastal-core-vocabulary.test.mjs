@@ -25,7 +25,7 @@ import {
     BEING_LOOK_VOCABULARY,
 } from "@heroiclands/package-build/engine/note-vocabulary";
 import { fontOutlines } from "@heroiclands/package-build/engine/font-outlines";
-import { resolveScriptFonts } from "@heroiclands/package-build/engine/script-fonts";
+import { scriptFonts } from "./font-pin.mjs";
 import { notePath } from "./note-index.mjs";
 
 const read = (file) => {
@@ -221,7 +221,7 @@ test("Provenzal prints nearest senses and renders ordinary words through its con
     assert(context.wordBooks.has(key));
     assert(context.lexicons.has(key));
     const map = encodingReference("prov").encoding;
-    const face = resolveScriptFonts(process.cwd()).faces.get(map.font);
+    const face = scriptFonts().faces.get(map.font);
     const outlines = fontOutlines(face.file);
     const box = outlines.glyph("c".codePointAt(0)).index;
     const native = serializeLexicon(context.lexicons.get(key));
@@ -509,7 +509,7 @@ test("Tarveni uses its actual configured lexicon and Semaron font", async () => 
     assert(context.wordBooks.has(key));
     assert(context.lexicons.has(key));
     const map = encodingReference("tarv").encoding;
-    const face = resolveScriptFonts(process.cwd()).faces.get(map.font);
+    const face = scriptFonts().faces.get(map.font);
     const outlines = fontOutlines(face.file);
     const box = outlines.glyph("c".codePointAt(0)).index;
     const native = serializeLexicon(context.lexicons.get(key));

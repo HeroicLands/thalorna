@@ -9,6 +9,7 @@ import { execFileSync } from "node:child_process";
 import { parseAddress, isAddressTuple } from "@heroiclands/package-build/engine/address";
 import YAML from "yaml";
 import { noteIndex, CONTENT_DIR, parseFrontmatter } from "./note-index.mjs";
+import { scriptFonts, withPinnedFonts } from "./font-pin.mjs";
 import {
     positionOfFrontmatterPath,
     splitFrontmatter,
@@ -558,22 +559,20 @@ export function main(argv) {
                 diagnostic: { file: configFile, line: position.line, column: position.col },
             });
         }
-        const config = { ...parsedConfig, rootDir: root, configSourceRaw };
+        const config = withPinnedFonts({ ...parsedConfig, configSourceRaw }, root);
         const { records, errors } = loadRecords(root);
         const revision = execFileSync("git", ["rev-parse", "HEAD"], {
             cwd: root,
             encoding: "utf8",
         }).trim();
-        const versions = ["package-build", "fonts"].map((name) => {
-            const manifest = JSON.parse(
-                fs.readFileSync(
-                    path.join(root, "node_modules", "@heroiclands", name, "package.json"),
-                    "utf8",
-                ),
-            );
-            return `${name} ${manifest.version}`;
-        });
-        console.log(`Revision: ${revision}; ${versions.join("; ")}`);
+        const packageBuild = JSON.parse(
+            fs.readFileSync(
+                path.join(root, "node_modules", "@heroiclands", "package-build", "package.json"),
+                "utf8",
+            ),
+        ).version;
+        const fonts = scriptFonts(root).version;
+        console.log(`Revision: ${revision}; package-build ${packageBuild}; fonts ${fonts}`);
         const result = checkSoundRoundtrips({ config, records });
         const findings = [...errors, ...result.findings];
         writeFindingReport(root, findings);

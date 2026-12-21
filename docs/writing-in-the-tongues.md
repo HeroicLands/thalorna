@@ -918,7 +918,8 @@ transcription; Eilwìthi also has an orthographic Semaron mapping.
 | Khelathi-zethu | `Skills/Scripts/Khelathi_zethu_Script.md`  | `khelathi-zethu-glyphs`          | none                          | right to left |
 
 The other script notes state no `data.script`, so no face and no mapping draws
-them. Every face is a face of `@heroiclands/fonts`; `font=` names it by its
+them. Every face is a face of the fonts, pinned under `fonts:` in the
+configuration; `font=` names it by its
 class without `hl-` (`hl-semaron-kuriale` is `font=semaron-kuriale`), or one of
 the generic families `mono`, `serif` and `sans`.
 
@@ -1146,10 +1147,10 @@ A native Nordmal span:
   one edit from a declared name draws a warning that names the declared one.
 - **`.nativefont`** requires an explicit `lang=` on the same construct. It
   selects native presentation using the language defaults and local overrides.
-- **`font=`** is a face of `@heroiclands/fonts` or a generic family. An unknown
-  name is an error that suggests the nearest face. A package that has not
-  installed `@heroiclands/fonts` cannot name a face. Without `.nativefont`,
-  only `mono`, `serif` and `sans` are allowed.
+- **`font=`** is a face of the fonts, pinned under `fonts:` in the
+  configuration, or a generic family. An unknown name is an error that suggests
+  the nearest face. A package that pins no fonts cannot name a face. Without
+  `.nativefont`, only `mono`, `serif` and `sans` are allowed.
 - **`map=`** is the `data.map.name` of a mapping note. A `font=` with `map=` is
   one of the faces the mapping lists. A `map=` requires `.nativefont`.
 
@@ -1531,24 +1532,9 @@ entry whose senses take different characters and is not split.
 A note records Unicode characters, and nothing else. Which keyboard typed them
 is the author's business, and the markdown and the build neither know nor care.
 
-`@heroiclands/fonts` ships, under `keyboards/`:
-
-- **macOS layouts** in `keyboards/macos/HeroicLands.bundle`: HL Semaron,
-  HL Pirzath, HL Thuravark and HL Qalezu. Copy the bundle to
-  `~/Library/Keyboard Layouts/`, log out and in, and add each layout under
-  System Settings, Keyboard, Text Input, Input Sources.
-- **Windows layouts**: `keyboards/windows/<script>.klc`, the Microsoft Keyboard
-  Layout Creator source of each layout. The installer is built on Windows.
-- **Linux layouts**: `keyboards/linux/hl_<script>`, XKB symbols files.
-- **Emacs input methods**: `keyboards/emacs/heroiclands-<script>.el`, a Quail
-  input method per script. Put the directory on `load-path`, evaluate
-  `(require 'heroiclands-semaron)`, then `M-x set-input-method RET heroiclands-semaron`.
-  Emacs has no Option key, so Option+x is typed `\` and then the key x types.
-- **Zethu** has an Emacs input method only, `heroiclands-zethu`, typed by sign
-  id (`08-001` inserts that sign), because its signs far outnumber a keyboard's
-  keys. `keyboards/zethu.md` lists the ids.
-- **Cheatsheets**: `keyboards/<script>.md` gives each key, its Emacs sequence,
-  its code point, its glyph and its kind.
+The fonts, pinned under `fonts:` in the configuration, ship no keyboard layouts
+or input methods. Their `fonts.json` lists every character of each face with its
+code point.
 
 A passage typed natively needs `.nativefont`, an explicit `lang=` and a
 configured or explicit face. Its configured or explicit map still applies,
@@ -1557,9 +1543,9 @@ the map convert it keeps the source readable and diffable, so it is the usual
 choice for a language with a dictionary.
 
 **Seeing the characters.** A script's code points draw only in a face that draws
-them: the separate faces of `@heroiclands/fonts` (Semaron Kuriale, the Pirzath
-faces, Thuravark Carved, Qalezu Hand, Khelathi Zethu Glyphs). In an editor or a
-viewer that does not use one of them the characters show as boxes. A combined
+them: the separate faces of the fonts, pinned under `fonts:` in the
+configuration (Semaron Kuriale, the Pirzath faces, Thuravark Carved, Qalezu
+Hand, Khelathi Zethu Glyphs). In an editor or a viewer that does not use one of them the characters show as boxes. A combined
 editor font that carries every script and the roman text is not available; set
 the editor to the face of the script being typed. A mapping note's rows carry a
 trailing comment with each row's code points (`# U+F0230`) so the note reads in
@@ -1683,7 +1669,7 @@ Notes on the table:
   ```
 
   Senali's scalars are also compared with the independent local reference
-  converter, using glyph code points from the installed fonts package. An absent,
+  converter, using glyph code points from the pinned fonts. An absent,
   malformed or incompatible index is an error; the guard never rebuilds it. The guard
   loads the index once for both languages and reads a language note only to
   locate a finding. The two encoding documents also receive their generated-program

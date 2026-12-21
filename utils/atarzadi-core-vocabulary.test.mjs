@@ -188,7 +188,7 @@ test("Atárzadi publishes every ordinary meaning and its essential usage", async
 });
 test("Atárzadi uses its real Qalezu face, configured wordbook and drawable glyphs", async () => {
     const { renderRuns } = await import("@heroiclands/package-build/engine/content-scripts");
-    const { resolveScriptFonts } = await import("@heroiclands/package-build/engine/script-fonts");
+    const { scriptFonts } = await import("./font-pin.mjs");
     const { fontOutlines } = await import("@heroiclands/package-build/engine/font-outlines");
     const spelling = read(notePath("doc-atarqalezuenc"));
     const config = YAML.parse(fs.readFileSync("package-build.config.yaml", "utf8"));
@@ -205,7 +205,7 @@ test("Atárzadi uses its real Qalezu face, configured wordbook and drawable glyp
     assert(ctx.wordBooks.has(key));
     assert(ctx.lexicons.has(key));
     const map = encodingReference("atar").encoding,
-        face = resolveScriptFonts(process.cwd()).faces.get(map.font);
+        face = scriptFonts().faces.get(map.font);
     const native = serializeLexicon(ctx.lexicons.get(key)),
         outlines = fontOutlines(face.file);
     function mapped(form) {

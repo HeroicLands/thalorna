@@ -15,6 +15,7 @@ import { NOTE_SCHEMAS } from "@heroiclands/package-build/sohl/note-schemas";
 import { NOTE_VOCABULARY } from "@heroiclands/package-build/engine/note-vocabulary";
 import { WORD_CLASS_BASES, parseWordClass } from "@heroiclands/package-build/engine/word-classes";
 import { notePath } from "./note-index.mjs";
+import { withPinnedFonts } from "./font-pin.mjs";
 
 const read = (file) => {
     const raw = fs.readFileSync(file, "utf8");
@@ -181,7 +182,7 @@ test("Peshtari citations stay in its wordbook", async () => {
     const [key, setting] = Object.entries(config.languages).find(
         ([, v]) => v.note === "skill-" + note.fm.shortcode,
     );
-    const ctx = runContext({ ...config, rootDir: process.cwd() }, records);
+    const ctx = runContext(withPinnedFonts(config), records);
     assert(ctx.wordBooks.has(key));
     for (const w of citations) {
         const result = renderRuns("[" + w.form + "]{lang=" + key + "}", ctx);

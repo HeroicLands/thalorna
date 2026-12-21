@@ -20,7 +20,7 @@
 import fs from "node:fs";
 import YAML from "yaml";
 import { fontCodes } from "@heroiclands/package-build/engine/encoding-notes";
-import { resolveScriptFonts } from "@heroiclands/package-build/engine/script-fonts";
+import { scriptFonts } from "./font-pin.mjs";
 import { fileURLToPath } from "node:url";
 import { notePath } from "./note-index.mjs";
 
@@ -295,7 +295,7 @@ const SENALI_DIPHTHONGS = ["ai", "au", "ia", "eo", "oi", "ou", "ui", "uo", "ei",
 const SENALI_VOWELS = "aeiouyìáéíóúýǎâǐîǔû";
 
 /** Selected font metadata is the only glyph-code table. */
-export const GLYPH_CODES = fontCodes(resolveScriptFonts(process.cwd()), "veldikko");
+export const GLYPH_CODES = fontCodes(scriptFonts(), "veldikko");
 const codesFor = new Map(Object.entries(GLYPH_CODES).map(([name, text]) => [text, name]));
 
 /** Generate the public encoding program from the shared spelling convention. */
@@ -307,7 +307,7 @@ export function generateEncoding(tongue) {
         if (match === "-" && to === " " && !Object.keys(condition).length) continue;
         const emit = [...to].map((char) => {
             const code = codesFor.get(char);
-            if (!code) throw new Error(`The installed Veldikko font has no code for ${char}`);
+            if (!code) throw new Error(`The pinned Veldikko font has no code for ${char}`);
             return code;
         });
         if (Object.keys(condition).length) {

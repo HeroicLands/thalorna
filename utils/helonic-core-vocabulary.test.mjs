@@ -110,7 +110,7 @@ test("Helonic expressions reach the published dictionary with their usage", asyn
 test("Helonic expressions render through their actual Helonika map and font", async () => {
     const { renderRuns } = await import("@heroiclands/package-build/engine/content-scripts");
     const { fontOutlines } = await import("@heroiclands/package-build/engine/font-outlines");
-    const { resolveScriptFonts } = await import("@heroiclands/package-build/engine/script-fonts");
+    const { scriptFonts } = await import("./font-pin.mjs");
     const spelling = note(notePath("doc-helohelonikaenc"));
     const config = YAML.parse(fs.readFileSync("package-build.config.yaml", "utf8"));
     const ctx = referenceContext({ ...config, rootDir: process.cwd() }, [
@@ -118,7 +118,7 @@ test("Helonic expressions render through their actual Helonika map and font", as
         { ...spelling.fm, file: spelling.file, package: "thalorna", system: "note" },
     ]);
     const map = encodingReference("helo").encoding;
-    const face = resolveScriptFonts(process.cwd()).faces.get("helonika-book");
+    const face = scriptFonts().faces.get("helonika-book");
     const native = serializeLexicon(ctx.lexicons.get("helo"));
     const outlines = fontOutlines(face.file);
     for (const word of words)
@@ -326,8 +326,7 @@ for (const child of daughters) {
             await import("@heroiclands/package-build/engine/lexical-sections");
         const { renderRuns } = await import("@heroiclands/package-build/engine/content-scripts");
         const { fontOutlines } = await import("@heroiclands/package-build/engine/font-outlines");
-        const { resolveScriptFonts } =
-            await import("@heroiclands/package-build/engine/script-fonts");
+        const { scriptFonts } = await import("./font-pin.mjs");
         const key = `thalorna-note-skill-${child.fm.shortcode}`;
         const record = familyByKey.get(key);
         const selected = nearestWords(record);
@@ -354,7 +353,7 @@ for (const child of daughters) {
             ([, value]) => value.note === `skill-${child.fm.shortcode}`,
         )[0];
         const map = encodingReference(tag).encoding,
-            face = resolveScriptFonts(process.cwd()).faces.get(map.font);
+            face = scriptFonts().faces.get(map.font);
         const native = serializeLexicon(ctx.lexicons.get(tag));
         const outlines = fontOutlines(face.file),
             box = outlines.glyph("c".codePointAt(0))?.index;

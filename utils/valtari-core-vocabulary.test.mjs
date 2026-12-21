@@ -20,7 +20,7 @@ import {
     NOTE_VOCABULARY,
     BEING_LOOK_VOCABULARY,
 } from "@heroiclands/package-build/engine/note-vocabulary";
-import { resolveScriptFonts } from "@heroiclands/package-build/engine/script-fonts";
+import { scriptFonts } from "./font-pin.mjs";
 import { fontOutlines } from "@heroiclands/package-build/engine/font-outlines";
 import { notePath } from "./note-index.mjs";
 
@@ -165,7 +165,7 @@ test("Valtari uses the actual configured wordbook and drawable Helonika", async 
     assert(context.wordBooks.has(key));
     assert(context.lexicons.has(key));
     const map = encodingReference("valt", { font: "helonika-book" }).encoding,
-        face = resolveScriptFonts(process.cwd()).faces.get(map.font),
+        face = scriptFonts().faces.get(map.font),
         outlines = fontOutlines(face.file),
         box = outlines.glyph("c".codePointAt(0)).index,
         native = serializeLexicon(context.lexicons.get(key)),

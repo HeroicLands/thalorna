@@ -21,6 +21,7 @@ import {
 import { SOURCES } from "./earth-words.mjs";
 import { notePath } from "./note-index.mjs";
 import { withNoteLinkedNameTables } from "./name-table-query.mjs";
+import { withPinnedFonts } from "./font-pin.mjs";
 
 const read = (file) => {
     const raw = fs.readFileSync(file, "utf8");
@@ -138,7 +139,7 @@ test("Kalihari uses its configured Roman wordbook without an invented native map
     const { renderRuns, runContext, scanRuns } =
         await import("@heroiclands/package-build/engine/content-scripts");
     const config = YAML.parse(fs.readFileSync("package-build.config.yaml", "utf8")),
-        context = runContext({ ...config, rootDir: process.cwd() }, records),
+        context = runContext(withPinnedFonts(config), records),
         selected = Object.entries(config.languages).filter(
             ([, entry]) => entry.note === `${language.fm.type}-${language.fm.shortcode}`,
         );

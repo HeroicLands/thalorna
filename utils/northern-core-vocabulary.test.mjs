@@ -233,7 +233,7 @@ test("Nordmal publishes the ordinary citations and their essential usage", async
 test("configured Nordmal runs use the real Thuravark wordbook, face and glyph outlines", async () => {
     const { renderRuns } = await import("@heroiclands/package-build/engine/content-scripts");
     const { fontOutlines } = await import("@heroiclands/package-build/engine/font-outlines");
-    const { resolveScriptFonts } = await import("@heroiclands/package-build/engine/script-fonts");
+    const { scriptFonts } = await import("./font-pin.mjs");
     const spelling = read(notePath("doc-nordthuravarkenc"));
     const config = YAML.parse(fs.readFileSync("package-build.config.yaml", "utf8"));
     const [key, configured] = Object.entries(config.languages).find(
@@ -249,7 +249,7 @@ test("configured Nordmal runs use the real Thuravark wordbook, face and glyph ou
     assert(ctx.lexicons.has(key));
     assert(ctx.wordBooks.has(key));
     const map = encodingReference("nord").encoding;
-    const face = resolveScriptFonts(process.cwd()).faces.get(map.font);
+    const face = scriptFonts().faces.get(map.font);
     const native = serializeLexicon(ctx.lexicons.get(key));
     const outlines = fontOutlines(face.file);
     function mappedWithOutlines(form) {
@@ -472,7 +472,7 @@ test("Varokhi publishes every actual citation and its essential meaning", async 
 
 test("Varokhi uses its real Semaron face, configured wordbook and drawable glyphs", async () => {
     const { renderRuns } = await import("@heroiclands/package-build/engine/content-scripts");
-    const { resolveScriptFonts } = await import("@heroiclands/package-build/engine/script-fonts");
+    const { scriptFonts } = await import("./font-pin.mjs");
     const { fontOutlines } = await import("@heroiclands/package-build/engine/font-outlines");
     const spelling = read(notePath("doc-elavsemaronenc"));
     const config = YAML.parse(fs.readFileSync("package-build.config.yaml", "utf8"));
@@ -489,7 +489,7 @@ test("Varokhi uses its real Semaron face, configured wordbook and drawable glyph
     assert(ctx.wordBooks.has(key));
     assert(ctx.lexicons.has(key));
     const map = encodingReference("varo").encoding,
-        face = resolveScriptFonts(process.cwd()).faces.get(map.font);
+        face = scriptFonts().faces.get(map.font);
     const native = serializeLexicon(ctx.lexicons.get(key)),
         outlines = fontOutlines(face.file);
     function mapped(form) {

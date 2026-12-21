@@ -4,8 +4,8 @@
 /** Independent Senali spelling model, adapted from the author's OFL-1.1 script
  * fonts tools/veldikko/convert.mjs
  * at 3ec43cd207ba13072a0806421a2a62efb7aabca6. Glyph values come from the
- * installed font manifest, independently of the authored encoding document. */
-import { resolveScriptFonts } from "@heroiclands/package-build/engine/script-fonts";
+ * pinned fonts manifest, independently of the authored encoding document. */
+import { scriptFonts } from "./font-pin.mjs";
 
 class Unmappable extends Error {
     constructor(letter, offset) {
@@ -38,7 +38,7 @@ const DIGRAPHS = new Set(["dh", "ng"]);
 const BREAKS = new Set([" ", "\t", "\n", "-"]);
 
 /** Bind the reference model to published glyph metadata, without an encoding reader. */
-export function veldikkoTable(fonts = resolveScriptFonts(process.cwd())) {
+export function veldikkoTable(fonts = scriptFonts()) {
     const family = fonts.manifest?.families.find((entry) => entry.family === "Veldikko");
     if (!family) throw new Error("Installed fonts have no Veldikko glyph metadata");
     const glyphs = new Map(

@@ -11,6 +11,7 @@ import { parseWordClass, WORD_CLASS_BASES } from "@heroiclands/package-build/eng
 import { REGISTER_KINDS } from "@heroiclands/package-build/engine/language-terms";
 import { notePath } from "./note-index.mjs";
 import { withNoteLinkedNameTables } from "./name-table-query.mjs";
+import { withPinnedFonts } from "./font-pin.mjs";
 const read = (file) => {
     const raw = fs.readFileSync(file, "utf8");
     return { file, raw, fm: YAML.parse(splitFrontmatter(raw).yaml) };
@@ -206,7 +207,7 @@ test("the actual published list and configured Roman wordbook accept ordinary Os
         ([, value]) => value.note === `${language.fm.type}-${language.fm.shortcode}`,
     );
     assert.equal(language.fm.data.writtenIn, undefined);
-    const context = runContext({ ...config, rootDir: process.cwd() }, [record]);
+    const context = runContext(withPinnedFonts(config), [record]);
     assert(context.wordBooks.has(lang));
     const scan = scanRuns(`[${ordinary[0].form}]{lang=${lang}}`, context);
     assert.deepEqual(scan.errors, []);

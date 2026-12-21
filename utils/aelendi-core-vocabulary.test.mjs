@@ -11,7 +11,7 @@ import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics"
 import { coreReport } from "@heroiclands/package-build/engine/core-report";
 import { dictionaryAndTermRows } from "@heroiclands/package-build/engine/dictionary-rows";
 import { fontOutlines } from "@heroiclands/package-build/engine/font-outlines";
-import { resolveScriptFonts } from "@heroiclands/package-build/engine/script-fonts";
+import { scriptFonts } from "./font-pin.mjs";
 import { renderRuns, scanRuns } from "@heroiclands/package-build/engine/content-scripts";
 import { wordRows } from "@heroiclands/package-build/engine/word-rows";
 import { WORD_CLASS_BASES, parseWordClass } from "@heroiclands/package-build/engine/word-classes";
@@ -166,7 +166,7 @@ test("every borrowed word names a real Senali source", () => {
 test("Veldikko mapping and its actual face draw every core expression", () => {
     const spelling = note(notePath("doc-aeleveldikkoenc"));
     const map = encodingReference("aele", { font: "veldikko" }).encoding;
-    const face = resolveScriptFonts(process.cwd()).faces.get(map.font);
+    const face = scriptFonts().faces.get(map.font);
     const outlines = fontOutlines(face.file);
     assert.equal(map.language, "aele");
     for (const word of language.fm.data.words) {
@@ -216,7 +216,7 @@ test("the coined affirmative keeps its native shape and actual configured render
     assert.deepEqual(phrase.built, [word.form, "tenri"]);
     const spelling = note(notePath("doc-aeleveldikkoenc"));
     const map = encodingReference("aele", { font: "veldikko" }).encoding;
-    const face = resolveScriptFonts(process.cwd()).faces.get(map.font);
+    const face = scriptFonts().faces.get(map.font);
     const outlines = fontOutlines(face.file);
     const config = YAML.parse(fs.readFileSync("package-build.config.yaml", "utf8"));
     const context = referenceContext({ ...config, rootDir: process.cwd() }, [
