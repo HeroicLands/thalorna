@@ -3,7 +3,7 @@
 """Render the Khelathi temple banner (khelathubnr) from a sign sequence.
 
     python render.py [--sequence PATH] [--out DIR] [--name STEM] [--font PATH]
-                     [--ss N] [--empty] [--crops]
+                     [--ss N] [--empty] [--crops] [--png FILE [--size WIDTHxHEIGHT]]
 
 The whole picture is drawn here: a starred ceiling, an architrave with a painted band, a
 kheker frieze, two banded papyrus columns, a cream gypsum wall with six registers between
@@ -1344,7 +1344,19 @@ def main():
     ap.add_argument("--ss", type=int, default=3, help="supersampling factor (default 3)")
     ap.add_argument("--empty", action="store_true", help="draw the scene without the signs")
     ap.add_argument("--crops", action="store_true", help="also write 100%% crops: a register, the oval, a vignette and a column")
+    ap.add_argument("--png", type=Path, default=None, help="write only this PNG, at the design size or at --size, and nothing else")
+    ap.add_argument("--size", default=None, help="WIDTHxHEIGHT of the --png file; the picture is resized to it with a Lanczos filter")
     args = ap.parse_args()
+    if args.size and not args.png:
+        ap.error("--size needs --png")
+    size = None
+    if args.size:
+        try:
+            size = tuple(int(n) for n in args.size.split("x"))
+            if len(size) != 2 or min(size) < 1:
+                raise ValueError
+        except ValueError:
+            ap.error("--size is WIDTHxHEIGHT in whole pixels, such as 1152x494")
 
     enc = json.loads(args.encoding.read_text(encoding="utf-8"))
     load_paint(args.paint)
@@ -1355,6 +1367,12 @@ def main():
         stem += "-empty"
     sc = render(glyphs, registers, scenes, args.ss, args.empty)
     img = sc.finish()
+    if args.png:
+        if size and size != img.size:
+            img = img.resize(size, Image.LANCZOS)
+        args.png.parent.mkdir(parents=True, exist_ok=True)
+        img.save(args.png)
+        return 0
     args.out.mkdir(parents=True, exist_ok=True)
     png, webp = args.out / f"{stem}.png", args.out / f"{stem}.webp"
     img.save(png, optimize=True)

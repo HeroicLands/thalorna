@@ -1,0 +1,38 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# The Khelathi temple banner, drawn entirely in code by utils/banner-meqes from
+# the Khelathi Zethu Glyphs face. The design size is the size the script draws;
+# the script resizes its picture to the width and height the profile asks for.
+#
+# utils/banner-meqes/zethu holds the font's sign table and paint maps. They must
+# come from the same release of the face as the pinned fonts zip.
+
+kind: drawn
+address: thalorna-none-image-khelathubnr
+format: webp
+quality: 90
+size: { width: 1792, height: 768 }
+script:
+    interpreter: python3
+    file: utils/banner-meqes/render.py
+    args:
+        [
+            "--sequence",
+            "{input:sequence}",
+            "--encoding",
+            "{input:encoding}",
+            "--paint",
+            "{input:paint}",
+            "--font",
+            "{font:khelathi-zethu-glyphs}",
+            "--size",
+            "{width}x{height}",
+            "--png",
+            "{output}",
+        ]
+inputs:
+    sequence: utils/banner-meqes/sign-sequence.json
+    encoding: utils/banner-meqes/zethu/encoding.json
+    paint: utils/banner-meqes/zethu/paint.json
+fonts: [khelathi-zethu-glyphs]
+requirements: utils/banner-meqes/requirements.txt

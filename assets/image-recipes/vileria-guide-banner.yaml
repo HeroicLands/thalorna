@@ -1,0 +1,291 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# The Maison Carrée, Nismes, with the Inscription of the Seldan
+# Work: Seldan ul verosai ol Orzara; note: thalorna-note-doc-vylariaadvguide
+# Rights: CC-BY-SA-4.0.
+# Encoding the lettering was written in: vylsemaronenc; the code points below are its output.
+# Not expressible in a composed recipe, so not drawn here:
+#   - retouching: three clone patches (the figure in the temple door, the lettering on the theater's frieze, the carved scrolls under the inscription); the recipe cuts the engraving as it is
+#   - ink texture: chipped edges, uneven bite, alternating-row density and the pale lip under the cut
+#   - perspective warp: each glyph is set upright at a point on the sloping band, so the lettering follows the slope but does not rotate or foreshorten
+#   - glyph jitter: seeded offset, rotation and density per glyph
+#   - stroke weight: the strokes were thickened (weight 7); the recipe draws the face's own weight
+#   - glyph spacing: the old script spread the glyphs by their advance widths; the recipe sets one cell per glyph at the old position
+
+kind: composed
+address: thalorna-none-image-vileriaguidebanner
+format: webp
+size: { width: 1792, height: 768 }
+master: assets/masters/non-ai/paintings/the-maison-carree-nismes.png#sha256:56146ce7787e8c6ff6f450094dbdf3fae8dcc31e9d67ce98a3406f273c9ae81a
+crop: { left: 980, top: 940, width: 2077, height: 890 }
+text:
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0210"] }
+      x: 448.24
+      y: 275.62
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0203"] }
+      x: 474.46
+      y: 277.07
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F020A"] }
+      x: 497.04
+      y: 278.32
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0202"] }
+      x: 518.7
+      y: 279.52
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0200"] }
+      x: 540.33
+      y: 280.72
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F020C"] }
+      x: 561.27
+      y: 281.87
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0268"] }
+      x: 578.3
+      y: 282.82
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0212"] }
+      x: 592.36
+      y: 283.59
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F020A"] }
+      x: 610.38
+      y: 284.59
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0268"] }
+      x: 626.02
+      y: 285.46
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0213"] }
+      x: 644.41
+      y: 286.47
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0203"] }
+      x: 669.73
+      y: 287.87
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F020F"] }
+      x: 691.97
+      y: 289.1
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F020D"] }
+      x: 713
+      y: 290.27
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0210"] }
+      x: 738.03
+      y: 291.65
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0200"] }
+      x: 761.25
+      y: 292.93
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0207"] }
+      x: 778.01
+      y: 293.86
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0268"] }
+      x: 790.85
+      y: 294.57
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F020D"] }
+      x: 808.27
+      y: 295.54
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F020A"] }
+      x: 829.64
+      y: 296.72
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0268"] }
+      x: 845.29
+      y: 297.58
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F020D"] }
+      x: 862.7
+      y: 298.55
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F020F"] }
+      x: 883.73
+      y: 299.71
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0216"] }
+      x: 902.62
+      y: 300.75
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0200"] }
+      x: 921.81
+      y: 301.82
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F020F"] }
+      x: 941.03
+      y: 302.88
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69
+    - font: semaron-kuriale
+      direction: horizontal
+      lines:
+          - { codes: ["F0200"] }
+      x: 960.25
+      y: 303.94
+      size: 22.26
+      pitch: 22.26
+      color: "#56524d"
+      opacity: 0.69

@@ -1,0 +1,152 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# Inn and Travelers in Snowy Mountains, with the Tantsou Guide Poem
+# Work: The Tantsou Adventurer's Guide poem; note: thalorna-note-doc-tantsouadvguide
+# Rights: CC-BY-SA-4.0.
+# Encoding the lettering was written in: tanttengchouenc; the code points below are its output.
+# Not expressible in a composed recipe, so not drawn here:
+#   - seals: 'tan tsou' (square, intaglio), 'chou sei' (oval, relief), vermilion paste with edge wear
+#   - ink texture: the paper-grain and wash fields that vary the ink's density across the page
+#   - per-glyph jitter: seeded changes of size, rotation, ink density and position, with a brush blur
+#   - stroke weight: the strokes were thickened (weight 3, 5); the recipe draws the face's own weight
+#   - ink density: the old range 0.9 to 0.97 per glyph is now one opacity of 0.935
+#   - glyph placement: the old script centred each glyph's ink box in its cell; the recipe sets by the face's metrics
+
+kind: composed
+address: thalorna-none-image-tantsouguidepoem
+format: webp
+size: { width: 2480, height: 3428 }
+master: assets/masters/non-ai/paintings/inn-and-travelers-in-snowy-mountains.png#sha256:c9ff90d9af6c3b9b6a4ec49982708135690e868336b84f94932c08934ae41c0f
+text:
+    # poem
+    - font: teng-chou
+      direction: vertical
+      lines:
+          - {
+                codes:
+                    [
+                        "F1013",
+                        "F1004",
+                        "F1055",
+                        "F109C",
+                        "F10AE",
+                        "F109C",
+                        "F10AE",
+                        "F10A0",
+                        "F10C3",
+                    ],
+            } # teng tou kwo chwo shau, chwo shau mong lwen.
+          - {
+                codes:
+                    [
+                        "F1093",
+                        "F1093",
+                        "F102A",
+                        "F1042",
+                        "F109C",
+                        "F10A9",
+                        "F1093",
+                        "F1093",
+                        "F109C",
+                        "F1042",
+                        "F102B",
+                        "F108D",
+                        "F10A9",
+                    ],
+            } # tsi tsi tsou tsei chwo kai, tsi tsi chwo tsei zhau kin kai.
+          - { codes: ["F1055", "F1022", "F10CB", "F10BD", "F1056", "F1022", "F10CB", "F10AD"] } # kwo gwi tei ra, shwi gwi tei dwi,
+          - {
+                codes:
+                    [
+                        "F1096",
+                        "F109A",
+                        "F1044",
+                        "F1036",
+                        "F108B",
+                        "F103E",
+                        "F1093",
+                        "F1044",
+                        "F10A0",
+                        "F10BF",
+                    ],
+            } # fei gou nye, dou zhong chou tsi nye mong shin.
+          - { codes: ["F101E", "F1000", "F1089", "F1006", "F10B7"] } # rong ho zheng chai rwen.
+          - {
+                codes:
+                    [
+                        "F1093",
+                        "F1093",
+                        "F108C",
+                        "F102B",
+                        "F1002",
+                        "F1093",
+                        "F1093",
+                        "F1087",
+                        "F1043",
+                    ],
+            } # tsi tsi sen zhau mou, tsi tsi gan wan,
+          - {
+                codes:
+                    [
+                        "F1043",
+                        "F1055",
+                        "F1033",
+                        "F10BB",
+                        "F10AC",
+                        "F10AD",
+                        "F1056",
+                        "F1044",
+                        "F10BC",
+                    ],
+            } # wan kwolei gwin, zhan dwi shwi nye hai.
+          - {
+                codes:
+                    [
+                        "F1043",
+                        "F10A0",
+                        "F10A9",
+                        "F10AB",
+                        "F1013",
+                        "F1004",
+                        "F10AB",
+                        "F10A0",
+                        "F10C3",
+                    ],
+            } # wan mong kai nau, teng tou nau mong lwen.
+          - {
+                codes:
+                    [
+                        "F10A0",
+                        "F1062",
+                        "F10B0",
+                        "F1028",
+                        "F10A0",
+                        "F10A8",
+                        "F102B",
+                        "F108D",
+                        "F10BD",
+                        "F10A0",
+                        "F10C3",
+                    ],
+            } # mong yei ya nong mong dei. zhau kin ra mong lwen.
+      x: 2365
+      y: 110
+      size: 90
+      step: 92
+      pitch: 94
+      color: "#2c1f18"
+      opacity: 0.94
+      blend: multiply
+    # colophon
+    - font: teng-chou
+      direction: vertical
+      lines:
+          - { codes: ["F1036", "F108B", "F103E"] } # dou zhong chou
+      x: 1497
+      y: 125
+      size: 64
+      step: 70
+      pitch: 64
+      color: "#2c1f18"
+      opacity: 0.94
+      blend: multiply

@@ -1,0 +1,82 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# Landscape with Flying Geese, with a Stanza of the Song of the Unnumbered Tower
+# Work: A stanza of The Song of the Unnumbered Tower; note: thalorna-note-lore-unnumberedtwr
+# Rights: CC-BY-SA-4.0.
+# Encoding the lettering was written in: tanttengchouenc; the code points below are its output.
+# Not expressible in a composed recipe, so not drawn here:
+#   - seals: 'cheng wou' (square, intaglio), 'tan tsou' (oval, relief), 'zhai' (round, intaglio), vermilion paste with edge wear
+#   - ink texture: the paper-grain and wash fields that vary the ink's density across the page
+#   - per-glyph jitter: seeded changes of size, rotation, ink density and position, with a brush blur
+#   - stroke weight: the strokes were thickened (weight 3, 5); the recipe draws the face's own weight
+#   - ink density: the old range 0.9 to 0.97 per glyph is now one opacity of 0.935
+#   - glyph placement: the old script centred each glyph's ink box in its cell; the recipe sets by the face's metrics
+
+kind: composed
+address: thalorna-none-image-geesestanzapoem
+format: webp
+size: { width: 2140, height: 2092 }
+master: assets/masters/non-ai/paintings/landscape-with-flying-geese.png#sha256:6014d13d2a0b269f7c532f28cc7215af59c765cdf6c54e9b7aa5d7e9b5129e5c
+text:
+    # poem
+    - font: teng-chou
+      direction: vertical
+      lines:
+          - { codes: ["F1002", "F1009", "F1048", "F1055", "F1006", "F10AB"] } # mou you, zhai kwo chai nau.
+          - { codes: ["F10A4", "F1006", "F10AB", "F1052", "F1004", "F10AA"] } # na chai nau, chyau tou rou,
+          - { codes: ["F1022", "F103E", "F10A0", "F10A9", "F1004"] } # gwi chou mong kai tou.
+          - { codes: ["F1050", "F1031", "F100B", "F10C0"] } # cheng wou nou ka.
+          - {
+                codes:
+                    [
+                        "F1055",
+                        "F1029",
+                        "F1028",
+                        "F100B",
+                        "F10B2",
+                        "F1091",
+                        "F10AE",
+                        "F1028",
+                        "F1027",
+                        "F103E",
+                        "F10AC",
+                    ],
+            } # kwo nwi nong nou tsing. ban shau nong zhei chou zhan.
+          - { codes: ["F1091", "F10AE", "F1028", "F1027", "F1091", "F10B2"] } # ban shau nong zhei ban tsing.
+          - {
+                codes:
+                    [
+                        "F1048",
+                        "F10A0",
+                        "F1051",
+                        "F102B",
+                        "F1002",
+                        "F10A0",
+                        "F10A9",
+                        "F1089",
+                        "F10AA",
+                    ],
+            } # zhai mong jong. zhau mou mong kai, zheng rou.
+          - { codes: ["F10A0", "F109C", "F1050", "F1031", "F10A0", "F1028", "F1043", "F10AF"] } # mong chwo cheng wou, mong nong wan tsyau.
+          - { codes: ["F1048", "F1043", "F10AF", "F101B", "F1043", "F10AF"] } # zhai wan tsyau, jen wan tsyau.
+      x: 2050
+      y: 30
+      size: 60
+      step: 62
+      pitch: 80
+      color: "#2c1f18"
+      opacity: 0.94
+      blend: multiply
+    # colophon
+    - font: teng-chou
+      direction: vertical
+      lines:
+          - { codes: ["F1002", "F1009"] } # mou you
+      x: 1285
+      y: 70
+      size: 44
+      step: 48
+      pitch: 44
+      color: "#2c1f18"
+      opacity: 0.94
+      blend: multiply

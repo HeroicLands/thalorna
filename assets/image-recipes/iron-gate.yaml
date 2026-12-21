@@ -1,0 +1,68 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# Landscape, with the Closing Verse of the Last Record of Iron Gate
+# Work: The closing verse of The Last Record of Iron Gate of the Winter Mountain; note: thalorna-note-lore-lastrecordiron
+# Rights: CC-BY-SA-4.0.
+# Encoding the lettering was written in: tanttengchouenc; the code points below are its output.
+# Not expressible in a composed recipe, so not drawn here:
+#   - seals: 'tui sen' (square, intaglio), 'kwo chou' (oval, relief), 'sen' (round, intaglio), vermilion paste with edge wear
+#   - ink texture: the paper-grain and wash fields that vary the ink's density across the page
+#   - per-glyph jitter: seeded changes of size, rotation, ink density and position, with a brush blur
+#   - stroke weight: the strokes were thickened (weight 3, 5); the recipe draws the face's own weight
+#   - ink density: the old range 0.9 to 0.97 per glyph is now one opacity of 0.935
+#   - glyph placement: the old script centred each glyph's ink box in its cell; the recipe sets by the face's metrics
+
+kind: composed
+address: thalorna-none-image-irongatepoem
+format: webp
+size: { width: 2060, height: 3090 }
+master: assets/masters/non-ai/paintings/landscape.png#sha256:9a984df36fe2d9c0351dcd314482e90d82fcb384a68da28c07f89e2b59faa123
+text:
+    # poem
+    - font: teng-chou
+      direction: vertical
+      lines:
+          - { codes: ["F1055", "F1044", "F100D", "F1006", "F1036", "F1063", "F108C", "F10BB"] } # kwo nye, zhen chai dou hau sen gwin,
+          - { codes: ["F10A0", "F10C0", "F108C", "F1093", "F1028", "F10A0", "F10AB"] } # mong ka sen, tsi nong mong nau.
+          - { codes: ["F108C", "F1043", "F10A8", "F108C", "F1093", "F1043", "F10A8"] } # sen wan dei. sen tsi wan dei.
+          - { codes: ["F1020", "F1056", "F108C", "F10AC"] } # zhwo shwi sen zhan,
+          - {
+                codes:
+                    [
+                        "F1006",
+                        "F100B",
+                        "F108B",
+                        "F1055",
+                        "F1033",
+                        "F1087",
+                        "F101A",
+                        "F1018",
+                        "F107F",
+                        "F10A9",
+                    ],
+            } # chai nou zhong kwolei gan, leng bwi ta kai.
+          - { codes: ["F10A0", "F10C0", "F10A0", "F10C1", "F10BB"] } # mong ka, mong seng gwin.
+          - { codes: ["F108C", "F10B9"] } # sen gye.
+          - { codes: ["F1043", "F104A", "F1020", "F1043", "F10AC", "F108C", "F10AC"] } # wan sou zhwo, wan zhan, sen zhan.
+          - { codes: ["F1043", "F10AF", "F1043", "F10AF", "F10C3", "F1055", "F103E", "F10C3"] } # wan tsyau‼ wan tsyau lwen, kwo chou lwen.
+      x: 2010
+      y: 30
+      size: 48
+      step: 50
+      pitch: 54
+      color: "#2c1f18"
+      opacity: 0.94
+      blend: multiply
+    # colophon
+    - font: teng-chou
+      direction: vertical
+      lines:
+          - { codes: ["F104D", "F1044", "F1001", "F1009"] } # zhin nye, jing you
+      x: 1890
+      y: 580
+      size: 40
+      step: 44
+      pitch: 40
+      color: "#2c1f18"
+      opacity: 0.94
+      blend: multiply

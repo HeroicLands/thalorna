@@ -35,6 +35,8 @@ reviewed step.
 | `--font PATH`     | the font; the default is `../fonts/fonts/KhelathiZethuGlyphs-Regular.ttf`                                     |
 | `--encoding PATH` | the sign table; the default is `../fonts/tools/khelathi-zethu-glyphs/encoding.json`                           |
 | `--paint PATH`    | the paint maps, with `paint.py` beside them; the default is `../fonts/tools/khelathi-zethu-glyphs/paint.json` |
+| `--png FILE`      | writes only this PNG, with no WebP and no crops, and nothing else; the image recipe uses it                   |
+| `--size WxH`      | with `--png`, resizes the picture to this size with a Lanczos filter                                          |
 | `--ss N`          | supersampling factor, 3 by default                                                                            |
 | `--empty`         | draws the wall without the signs                                                                              |
 | `--crops`         | also writes 100% crops of the first register, the first cord oval, the first vignette and the left column     |
@@ -57,6 +59,15 @@ arbitrary order, marked `"test": true`. It is not the inscription.
 build/banner-meqes/.venv/bin/python utils/banner-meqes/render.py \
   --sequence utils/banner-meqes/test-sequence.json --crops
 ```
+
+## The image recipe
+
+`assets/image-recipes/khelathubnr.yaml` declares this script as the drawn recipe for
+`thalorna-none-image-khelathubnr`. The build passes the pinned face, the sign sequence and the files in
+`zethu/`: the font's `encoding.json`, `paint.json` and `paint.py`. These three are copies from the
+`fonts` repository's `tools/khelathi-zethu-glyphs/`. The copy of `paint.py` carries its own small
+`label_font`, because the original imports the fonts repository's `render.py`. A new release of the face
+needs fresh copies of all three files.
 
 ## The sign sequence
 

@@ -1,0 +1,35 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# Poem by Gon-Chūnagon Sadaie, with A Verse of the Forge of Tsaigen
+# Work: A Verse of the Forge of Tsaigen; note: thalorna-note-lore-tsaigenverse
+# Rights: CC-BY-SA-4.0.
+# Encoding the lettering was written in: jurttengchouenc; the code points below are its output.
+# Not expressible in a composed recipe, so not drawn here:
+#   - seals: 'jenjai chu' (cartouche, intaglio), 'tsuijai' (square, intaglio), vermilion paste with edge wear
+#   - ink texture: the paper-grain and wash fields that vary the ink's density across the page
+#   - per-glyph jitter: seeded changes of size, rotation, ink density
+#   - stroke weight: the strokes were thickened (weight 5); the recipe draws the face's own weight
+#   - ink density: the old range 0.95 to 0.98 per glyph is now one opacity of 0.965
+#   - glyph placement: the old script centred each glyph's ink box in its cell; the recipe sets by the face's metrics
+
+kind: composed
+address: thalorna-none-image-tsaigenforgepoem
+format: webp
+size: { width: 3660, height: 2460 }
+master: assets/masters/non-ai/paintings/poem-by-gon-chunagon-sadaie.png#sha256:9a5b41d5cc0ac5836cd32e796c90e64a54717f23d05361b6d77f3a8cd86bf3bc
+text:
+    # poem
+    - font: teng-chou
+      direction: vertical
+      lines:
+          - { codes: ["F100D", "F1009", "F1011", "F1006"] } # ⟦ZHEN⟧ yu tsuijai.
+          - { codes: ["F108C", "F204E", "F1000", "F10BA"] } # sen ri ⟦HO⟧ yen,
+          - { codes: ["F1042", "F102E", "F2002", "F2056", "F2044", "F2048"] } # tsei ja un bome.
+      x: 3450
+      y: 100
+      size: 96
+      step: 104
+      pitch: 124
+      color: "#1e1916"
+      opacity: 0.96
+      blend: multiply

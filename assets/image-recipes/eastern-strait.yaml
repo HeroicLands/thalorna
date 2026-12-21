@@ -1,0 +1,35 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# The Whirlpools in Naruto Strait, with A Verse of the Eastern Strait
+# Work: A Verse of the Eastern Strait; note: thalorna-note-lore-straitverse
+# Rights: CC-BY-SA-4.0.
+# Encoding the lettering was written in: jurttengchouenc; the code points below are its output.
+# Not expressible in a composed recipe, so not drawn here:
+#   - seals: 'jenjai chu' (cartouche, intaglio), 'rija' (square, intaglio), vermilion paste with edge wear
+#   - ink texture: the paper-grain and wash fields that vary the ink's density across the page
+#   - per-glyph jitter: seeded changes of size, rotation, ink density
+#   - stroke weight: the strokes were thickened (weight 5); the recipe draws the face's own weight
+#   - ink density: the old range 0.95 to 0.98 per glyph is now one opacity of 0.965
+#   - glyph placement: the old script centred each glyph's ink box in its cell; the recipe sets by the face's metrics
+
+kind: composed
+address: thalorna-none-image-easternstraitpoem
+format: webp
+size: { width: 2920, height: 1365 }
+master: assets/masters/non-ai/paintings/the-whirlpools-in-naruto-strait-awa-province-awa-naruto-no-fukei.png#sha256:4f669f49054a867903296c31f0283469d387c87ac474dd821fcc1d85317b60f5
+text:
+    # poem
+    - font: teng-chou
+      direction: vertical
+      lines:
+          - { codes: ["F1005", "F1009", "F100C", "F1018", "F10A8"] } # we yu ⟦WONG⟧ bui dei.
+          - { codes: ["F10C6", "F102E", "F2006", "F2039", "F1036", "F1057"] } # rija kino du hi,
+          - { codes: ["F1042", "F202C", "F2056", "F2002", "F2056", "F200B"] } # tsei chin un gi.
+      x: 2390
+      y: 53
+      size: 76
+      step: 84
+      pitch: 108
+      color: "#1e1916"
+      opacity: 0.96
+      blend: multiply

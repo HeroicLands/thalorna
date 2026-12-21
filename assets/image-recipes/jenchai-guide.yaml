@@ -1,0 +1,35 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# A Bridge in a Snowy Landscape, with the Jenchai Guide Poem
+# Work: The Jenchai Adventurer's Guide poem; note: thalorna-note-doc-jenchaiadvguide
+# Rights: CC-BY-SA-4.0.
+# Encoding the lettering was written in: jurttengchouenc; the code points below are its output.
+# Not expressible in a composed recipe, so not drawn here:
+#   - seals: 'jenjai chu' (cartouche, intaglio), 'buijai' (square, intaglio), vermilion paste with edge wear
+#   - ink texture: the paper-grain and wash fields that vary the ink's density across the page
+#   - per-glyph jitter: seeded changes of size, rotation, ink density
+#   - stroke weight: the strokes were thickened (weight 5); the recipe draws the face's own weight
+#   - ink density: the old range 0.95 to 0.98 per glyph is now one opacity of 0.965
+#   - glyph placement: the old script centred each glyph's ink box in its cell; the recipe sets by the face's metrics
+
+kind: composed
+address: thalorna-none-image-jenchaiguidepoem
+format: webp
+size: { width: 2004, height: 2915 }
+master: assets/masters/non-ai/paintings/a-bridge-in-a-snowy-landscape.png#sha256:6dad18c55f21d6d8afdb8b59b40d8cecdceb5fe9e3530e686fbda6856bdd7687
+text:
+    # poem
+    - font: teng-chou
+      direction: vertical
+      lines:
+          - { codes: ["F2006", "F2039", "F1003", "F100E", "F10C2"] } # kino shu ⟦CHUEN⟧ chou.
+          - { codes: ["F1013", "F1007", "F101B", "F1006"] } # teyan jen chai,
+          - { codes: ["F1093", "F102E", "F102F", "F10A0", "F10BB"] } # kei ja ⟦HUO⟧ ⟦MONG⟧ ⟦GWEN⟧.
+      x: 548
+      y: 150
+      size: 129
+      step: 138
+      pitch: 163
+      color: "#1e1916"
+      opacity: 0.96
+      blend: multiply
