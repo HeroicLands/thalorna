@@ -6545,20 +6545,20 @@ The five Nordmen kingdoms maintained relative political independence, preventing
 
 ## Sample Phrases
 
-"Hersvald kallar tingit."
-: "The host-wielder calls the assembly." (Plain statement, showing the enclitic article `-it` on a neuter noun.)
+[fridma tiv thuv]{lang="nord"}
+: Hello; peace to you. A greeting addressed to another person.
 
-"Ver gangum í fridi."
-: "We come in peace." (Formal diplomatic formula; _fridi_ comes from _fridur_, the peace a hall owes a guest.)
+[komri inn]{lang="nord"}
+: Welcome; come inside. Use this to welcome a guest.
 
-"Thrunvald vakir, ulfar thirsta!"
-: "The Thunder-Wielder wakes, the wolves thirst!" (Battle cry, bound by its alliteration on _th_ rather than by rhyme.)
+[gang miv fridma]{lang="nord"}
+: Goodbye; go in peace. A farewell to a departing person.
 
-"Tvau skip, ein ferd."
-: "Two ships, one voyage." (The word _tvau_ "two", said of two people who answer for one another.)
+[ir spurni, nod vatna‼]{lang="nord"}
+: Please give water. [ir spurni]{lang="nord"} introduces a courteous request.
 
-"Stóraldit lifir í steini ok í minni."
-: "The saga lives in stone and in memory." (Two parallel phrases; _minni_ is memory recited, not memory written.)
+[ir sken gnum.]{lang="nord"}
+: I see the pot. A plain statement puts the subject before the verb and the object after it.
 
 ## Vocabulary
 

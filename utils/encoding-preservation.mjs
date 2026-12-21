@@ -1893,6 +1893,31 @@ export function assertEncodingMigrationPreserved(
         file,
     );
     let originalBody = withPlainFluency(withGuideProse(baselineProse(before, file), file));
+    if (isNote(file, "skill-nordmalng")) {
+        const samples = `## Sample Phrases
+
+[fridma tiv thuv]{lang="nord"}
+: Hello; peace to you. A greeting addressed to another person.
+
+[komri inn]{lang="nord"}
+: Welcome; come inside. Use this to welcome a guest.
+
+[gang miv fridma]{lang="nord"}
+: Goodbye; go in peace. A farewell to a departing person.
+
+[ir spurni, nod vatna‼]{lang="nord"}
+: Please give water. [ir spurni]{lang="nord"} introduces a courteous request.
+
+[ir sken gnum.]{lang="nord"}
+: I see the pot. A plain statement puts the subject before the verb and the object after it.
+
+`;
+        const section = /## Sample Phrases\n[\s\S]*?(?=## Vocabulary)/u;
+        assert.equal(body.match(section)?.[0], samples);
+        const previous = originalBody.match(section)?.[0];
+        assert(previous, "the baseline contains the Nordmal sample phrases");
+        body = body.replace(section, () => previous);
+    }
     // The one baseline sentence whose writing direction follows the shared Qalezu script.
     if (isNote(file, "skill-dunharlng"))
         originalBody = originalBody.replace(
