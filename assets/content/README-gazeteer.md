@@ -1628,8 +1628,8 @@ fraud.
    without a self-link. Use `ref=` with the note's address, for example
    `[Azlet'kutu]{.name ref=affiliation-azletkutu lang="khel"}`. Add the language
    when it is not the prose language. Common-noun subjects stay ordinary nouns.
-5. **Later mentions may use natural aliases.** Use plain text for English
-   names unless the Affiliation rule below calls for italics.
+5. **Later mentions may use natural aliases.** Use plain text for names in the reader’s
+   language unless the Affiliation rule below calls for italics.
    Remove repeated semantic name marks or links, while judging useful structural,
    topic and navigation links by their role. Keep the language mark on every
    later mention of a name from a setting language.
@@ -1667,7 +1667,7 @@ Three things are not names:
 - **Emphasis on a word, a sentence or a clause.** Bold and italics carry
   emphasis independently of name marking.
 
-**Affiliation names.** Italicize the English name of an Affiliation
+**Affiliation names.** Italicize an Affiliation name in the reader’s language
 (`type: affiliation`) in prose only when it would otherwise appear in
 ordinary type. A link, bold styling (including a `.name` span) or a
 distinctive language typeface already distinguishes the name. Keep generic

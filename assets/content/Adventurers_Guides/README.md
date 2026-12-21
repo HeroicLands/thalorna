@@ -261,7 +261,7 @@ Plan journal pages as you outline. An H1 opens a page automatically. In `# Befor
 - For writing on an object, use the actual script face and attested text. See `utils/banner-meqes` for rendering glyphs in code. Record provenance accurately. Show native writing where readers can match or recognize it, followed by the linked Rómandon form in parentheses. Keep native writing outside link labels.
 - Give the attested Rómandon and translation as readable text. Preserve the source's words, line breaks and verse markup. Group versions with the same `work=` value. Link the full work. For an oral tradition, identify who passes it on. Label a retelling and never reconstruct a missing original.
 - Follow [Pronouncing Thalorna](../Lore/Pronouncing_Thalorna.md) and the [name rules](../README-gazeteer.md#mark-every-name). At first prose use after the hook, link the full name or use a typed `.name` span for an unindexed subject. Use `ref=` for the note's own name. Mark setting-language forms with `lang` on each occurrence. Preserve and report conflicting attested spellings.
-- Italicize an English Affiliation name only when it would otherwise appear in ordinary type. A link, boldface or a distinctive language face already sets it apart.
+- Italicize an Affiliation name in the reader’s language only when it would otherwise appear in ordinary type. A link, boldface or a distinctive language face already sets it apart.
 - Put a spoken phrase in quotation marks. Follow the speaker attribution with the italicized translation in the same paragraph. For example, `"[Vastuna karmata vanisa?]{lang="vedy"}" he asks carefully. _May the transaction bring prosperity?_`
 
 ### Character data
